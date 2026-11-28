@@ -144,7 +144,9 @@ export default function Perfil() {
             </span>
             <span className={s.editalTextos}>
               <span className={s.editalTitulo}>Preparatório de redação</span>
-              <span className={s.editalStatus}>Mini-curso, temas da FAU e correção da sua redação</span>
+              <span className={s.editalStatus}>
+                Mini-curso, temas da FAU e correção da sua redação
+              </span>
             </span>
             <IconeTraco nome="chevron" tamanho={22} />
           </button>
@@ -161,6 +163,25 @@ export default function Perfil() {
             </span>
             <IconeTraco nome="chevron" tamanho={22} />
           </button>
+
+          {/palmital/i.test(u.concurso?.nome ?? '') ? (
+            <button
+              type="button"
+              className={s.edital}
+              onClick={() => navegar('/descubra-seu-cargo')}
+            >
+              <span className={s.editalIcone}>
+                <Imagem nome="icone-localizacao" tamanho={34} />
+              </span>
+              <span className={s.editalTextos}>
+                <span className={s.editalTitulo}>Encontre o seu cargo</span>
+                <span className={s.editalStatus}>
+                  Requisitos, salário, vagas e o que cai, cargo por cargo
+                </span>
+              </span>
+              <IconeTraco nome="chevron" tamanho={22} />
+            </button>
+          ) : null}
 
           <TituloSecao>Conquistas</TituloSecao>
           <ul className={s.conquistas}>

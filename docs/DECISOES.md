@@ -473,6 +473,7 @@ O cadastro continua sem teste (D35). O dono libera, aluno por aluno, um teste de
   - Bacharel em TI aparece com nome literal.
   - O Anexo I não cita o conselho de Arquiteto, Farmacêutico e Neuropediatra.
 - **Fora:** levar o cargo escolhido para o cadastro e guardar métricas de uso.
+- **No app (28/11/2026, pedido do dono):** a ferramenta passa a abrir também no app nativo e para o aluno logado ("Encontre o seu cargo", atalhos em Aprender e Perfil quando o concurso é o de Palmital). Perfil e requisitos viram perguntas uma a uma no formato da lição (topo com progresso, a Capi pergunta, respostas em cartões). Para o aluno com acesso, o resultado traz "ESTUDAR PARA ESTE CARGO", que troca o cargo de estudo (o mesmo `PATCH /me` das Configurações) e abre a trilha. No app nativo, sem login, não há compra nem cadastro (D20): só o link para entrar.
 
 ## D45. Cargos do edital de Palmital no app, sem perder questões (18/11/2026, pedido do dono)
 

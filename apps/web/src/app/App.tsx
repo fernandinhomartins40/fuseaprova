@@ -25,7 +25,7 @@ const ExclusaoDeConta = lazy(() =>
 );
 const Pagamento = EH_APP ? Vazio : lazy(() => import('../telas/Pagamento'));
 const Apostilas = EH_APP ? Vazio : lazy(() => import('../telas/apostilas/Apostilas'));
-const DescubraCargo = EH_APP ? Vazio : lazy(() => import('../telas/edital/DescubraCargo'));
+const DescubraCargo = lazy(() => import('../telas/edital/DescubraCargo'));
 const Onboarding = lazy(() => import('../telas/Onboarding'));
 const Aprender = lazy(() => import('../telas/Aprender'));
 const SobreConcurso = lazy(() => import('../telas/SobreConcurso'));
@@ -174,12 +174,8 @@ export function Rotas() {
         ) : (
           <Route path="/apostilas" element={<Apostilas />} />
         )}
-        {/* D44: ferramenta pública do edital de Palmital, sem login (só no site). */}
-        {EH_APP ? (
-          <Route path="/descubra-seu-cargo" element={<Navigate to="/" replace />} />
-        ) : (
-          <Route path="/descubra-seu-cargo" element={<DescubraCargo />} />
-        )}
+        {/* D44: ferramenta do edital de Palmital, sem login; no app também (pedido do dono, 28/11). */}
+        <Route path="/descubra-seu-cargo" element={<DescubraCargo />} />
 
         {EH_APP ? (
           <>

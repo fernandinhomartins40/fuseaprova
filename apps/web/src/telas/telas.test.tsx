@@ -442,6 +442,22 @@ ${paragrafo}`);
     expect(await screen.findByRole('button', { name: 'VERIFICAR' })).toBeInTheDocument();
   }, 20000);
 
+  it('Encontre o seu cargo no app: perguntas uma a uma e ESTUDAR PARA ESTE CARGO leva à trilha', async () => {
+    const api = ligarApiSimulada();
+    await api.cenario('edital');
+    abrir('/descubra-seu-cargo?cargo=406'); // Motorista
+    expect(await screen.findByText('Pergunta 1 de 5')).toBeInTheDocument();
+    for (let i = 2; i <= 6; i++) {
+      const resposta = screen
+        .getAllByRole('button')
+        .find((b) => b.hasAttribute('aria-pressed'))!;
+      await userEvent.click(resposta);
+      if (i <= 5) expect(await screen.findByText(`Pergunta ${i} de 5`)).toBeInTheDocument();
+    }
+    await userEvent.click(await screen.findByRole('button', { name: 'ESTUDAR PARA ESTE CARGO' }));
+    await waitFor(() => expect(local).toBe('/aprender'));
+  }, 20000);
+
   it('modal "O edital saiu! Confirme seu cargo" aparece e some ao confirmar', async () => {
     const api = ligarApiSimulada();
     await api.cenario('edital');

@@ -1,6 +1,6 @@
 import { useMemo, useState, type ReactNode } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
-import { useMutation } from '@tanstack/react-query';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { useMutation, useQueryClient } from '@tanstack/react-query';
 import {
   AREAS_ACS,
   CARGOS_PALMITAL,
@@ -27,6 +27,8 @@ import {
   type SituacaoCargo,
 } from '@fuse/shared/palmital2026';
 import { chamar, mensagemDeErro } from '../../api/cliente';
+import { CHAVES, useConcurso, useMe } from '../../api/consultas';
+import { EH_APP, ORIGEM_API } from '../../nativo/plataforma';
 import {
   BarraProgresso,
   Botao3D,
@@ -36,8 +38,12 @@ import {
   Cartao,
   Chip,
   IconeTraco,
+  Imagem,
   Pagina,
+  useToast,
+  type PoseCapi,
 } from '../../ui';
+import l from '../licao/Licao.module.css';
 import s from './DescubraCargo.module.css';
 
 type Respostas = Partial<Record<string, RespostaRequisito>>;
@@ -62,6 +68,13 @@ const ICONE_SITUACAO: Record<SituacaoCargo | 'sem_resposta', string> = {
   sem_resposta: '❓',
 };
 
+const POSE_SITUACAO: Record<SituacaoCargo, PoseCapi> = {
+  atende: 'celebrando',
+  pendente: 'incentivando',
+  confirmar: 'explicando',
+  nao_atende: 'incentivando',
+};
+
 const dataBR = (iso: string) => iso.split('-').reverse().join('/');
 
 /**
@@ -74,6 +87,9 @@ export default function DescubraCargo() {
   const [etapa, setEtapa] = useState<Etapa>(cargo ? 'perguntas' : 'inicio');
   const [perfil, setPerfil] = useState<PerfilCandidato | null>(null);
   const [respostas, setRespostas] = useState<Respostas>({});
+  // Dentro do app (aluno com acesso), o resultado leva direto à trilha do cargo.
+  const me = useMe({ semRedirecionar: true });
+  const aluno = me.data?.acesso ? me.data : null;
 
   function abrirCargo(c: CargoPalmital) {
     setRespostas(perfil ? respostasDoPerfil(c, perfil) : {});
@@ -104,6 +120,7 @@ export default function DescubraCargo() {
         aoRefazer={() => setEtapa('perguntas')}
         aoOutro={() => (perfil ? setEtapa('sugestoes') : setEtapa('lista'))}
         aoDescobrir={() => setEtapa('perfil')}
+        meuCargo={aluno ? (aluno.cargo?.id ?? '') : null}
       />
     );
   if (etapa === 'lista') return <ListaCargos aoVoltar={voltarInicio} aoEscolher={abrirCargo} />;
@@ -124,6 +141,7 @@ export default function DescubraCargo() {
     );
   return (
     <Inicio
+      voltarPara={aluno ? '/aprender' : EH_APP ? '/' : null}
       aoEscolher={() => {
         setPerfil(null);
         setEtapa('lista');
@@ -135,21 +153,31 @@ export default function DescubraCargo() {
 
 /* ---------------------------------------------------------------------------------- início */
 
-function Inicio({ aoEscolher, aoDescobrir }: { aoEscolher: () => void; aoDescobrir: () => void }) {
+function Inicio({
+  voltarPara,
+  aoEscolher,
+  aoDescobrir,
+}: {
+  voltarPara: string | null;
+  aoEscolher: () => void;
+  aoDescobrir: () => void;
+}) {
   const inscricao = DATAS_PALMITAL.find((d) => d.fonte === 'Item 5.3')!;
   const prova = DATAS_PALMITAL.find((d) => d.fonte.startsWith('Itens 10.1'))!;
   return (
-    <Pagina rotulo="Descubra seu cargo">
+    <Pagina rotulo="Encontre o seu cargo">
+      {voltarPara ? <CabecalhoVoltar para={voltarPara} titulo="Encontre o seu cargo" /> : null}
       <div className={s.pilha}>
         <Capi
           pose="boas-vindas"
-          tamanho={130}
+          tamanho={120}
+          carregamento="eager"
           fala="Eu leio o edital com você e mostro, cargo por cargo, se você pode concorrer."
         />
-        <h1 className={s.titulo}>Descubra seu cargo no concurso de Palmital</h1>
+        <h1 className={s.titulo}>Encontre o seu cargo no concurso de Palmital</h1>
         <p className={s.texto}>
-          Responda algumas perguntas e veja se você atende aos requisitos, quanto paga, como é a
-          prova e o que cai. Grátis e sem cadastro, com base no edital nº 01/2026 da FAU.
+          Veja se você atende aos requisitos, quanto paga, como é a prova e o que cai, com base no
+          edital nº 01/2026 da FAU.
         </p>
         <div className={s.chips}>
           <Chip variante="marca">49 cargos</Chip>
@@ -158,14 +186,85 @@ function Inicio({ aoEscolher, aoDescobrir }: { aoEscolher: () => void; aoDescobr
           </Chip>
           <Chip variante="azul">Prova {dataBR(prova.inicio)}</Chip>
         </div>
-        <Botao3D onClick={aoDescobrir}>Me ajude a descobrir</Botao3D>
-        <Botao3D variante="secundario" onClick={aoEscolher}>
-          Já sei o cargo
-        </Botao3D>
+        <button type="button" className={s.escolha} onClick={aoDescobrir}>
+          <span className={s.escolhaIcone}>
+            <Imagem nome="icone-dica" tamanho={34} />
+          </span>
+          <span className={s.escolhaTextos}>
+            <strong>Me ajude a descobrir</strong>
+            <span>Conte a sua escolaridade e a sua CNH e veja os cargos para você</span>
+          </span>
+          <IconeTraco nome="chevron" tamanho={22} />
+        </button>
+        <button type="button" className={s.escolha} onClick={aoEscolher}>
+          <span className={s.escolhaIcone}>
+            <Imagem nome="icone-alvo" tamanho={34} />
+          </span>
+          <span className={s.escolhaTextos}>
+            <strong>Já sei o meu cargo</strong>
+            <span>Confira os requisitos, as vagas, a prova e o que cai</span>
+          </span>
+          <IconeTraco nome="chevron" tamanho={22} />
+        </button>
         <PergunteAoEdital />
         <Rodape />
       </div>
     </Pagina>
+  );
+}
+
+/** Topo no formato da lição: fechar, nome da etapa e barra de progresso. */
+function TopoPasso({
+  titulo,
+  valor,
+  aoFechar,
+}: {
+  titulo: string;
+  valor: number;
+  aoFechar: () => void;
+}) {
+  return (
+    <header className={l.topo}>
+      <button type="button" className={l.fechar} aria-label="Fechar" onClick={aoFechar}>
+        <IconeTraco nome="fechar" tamanho={26} espessura={2.6} />
+      </button>
+      <div className={l.progresso}>
+        <span className={l.progressoTexto}>{titulo}</span>
+        <BarraProgresso valor={valor} rotulo={`Progresso: ${titulo}`} fina />
+      </div>
+      <span className={l.espacoDireita} />
+    </header>
+  );
+}
+
+/** A Capi faz a pergunta num balão, como no enunciado da lição. */
+function Fala({ children, pose = 'explicando' }: { children: ReactNode; pose?: PoseCapi }) {
+  return (
+    <div className={l.enunciado}>
+      <Capi pose={pose} tamanho={84} carregamento="eager" className={l.enunciadoCapi} />
+      <h1 className={[l.balao, s.fala].join(' ')}>{children}</h1>
+    </div>
+  );
+}
+
+function Resposta({
+  marcada,
+  aoTocar,
+  children,
+}: {
+  marcada: boolean;
+  aoTocar: () => void;
+  children: ReactNode;
+}) {
+  return (
+    <button
+      type="button"
+      className={[s.resposta, marcada ? s.respostaMarcada : ''].join(' ')}
+      aria-pressed={marcada}
+      onClick={aoTocar}
+    >
+      {children}
+    </button>
   );
 }
 
@@ -188,6 +287,7 @@ function Perfil({
   aoVoltar: () => void;
   aoConcluir: (p: PerfilCandidato) => void;
 }) {
+  const [i, setI] = useState(0);
   const [escolaridade, setEscolaridade] = useState<Escolaridade | null>(
     inicial?.escolaridade ?? null,
   );
@@ -195,95 +295,87 @@ function Perfil({
   const [cnh, setCnh] = useState<CategoriaCnh[]>(inicial?.cnh ?? []);
   const alternar = <T,>(lista: T[], v: T) =>
     lista.includes(v) ? lista.filter((x) => x !== v) : [...lista, v];
+  const etapas = ['escolaridade', ...(escolaridade === 'superior' ? ['curso'] : []), 'cnh'];
+  const etapa = etapas[Math.min(i, etapas.length - 1)];
+  const anterior =
+    i > 0 ? (
+      <button type="button" className={s.anterior} onClick={() => setI(i - 1)}>
+        <IconeTraco nome="voltar" tamanho={18} /> Voltar
+      </button>
+    ) : null;
   return (
-    <Pagina rotulo="Seu perfil">
-      <CabecalhoVoltar aoVoltar={aoVoltar} titulo="Seu perfil" />
-      <div className={s.pilha}>
-        <p className={s.texto}>
-          Conte o que você já tem (ou vai ter até a posse). Nada disso é guardado.
-        </p>
-        <fieldset className={s.grupo}>
-          <legend className={s.legenda}>Até onde você estudou?</legend>
-          {ESCOLARIDADES.map(([v, t]) => (
-            <Opcao
-              key={v}
-              tipo="radio"
-              nome="escolaridade"
-              marcado={escolaridade === v}
-              aoMarcar={() => setEscolaridade(v)}
-            >
-              {t}
-            </Opcao>
-          ))}
-        </fieldset>
-        {escolaridade === 'superior' && (
-          <fieldset className={s.grupo}>
-            <legend className={s.legenda}>Qual é a sua graduação? (pode marcar mais de uma)</legend>
-            <p className={s.ajuda}>
-              Se o seu curso não aparece, deixe tudo desmarcado: em cada cargo você poderá digitar o
-              nome.
-            </p>
-            {(Object.entries(CURSOS_SUPERIORES) as [CursoSuperior, string][]).map(([v, t]) => (
-              <Opcao
+    <Pagina comRodapeFixo={etapa !== 'escolaridade'} rotulo="Seu perfil">
+      <TopoPasso titulo="Seu perfil" valor={i / etapas.length} aoFechar={aoVoltar} />
+      {etapa === 'escolaridade' ? (
+        <>
+          <Fala>Até onde você estudou?</Fala>
+          <p className={s.ajuda}>
+            Conte o que você já tem (ou vai ter até a posse). Nada disso é guardado.
+          </p>
+          <div className={s.respostas}>
+            {ESCOLARIDADES.map(([v, t]) => (
+              <Resposta
                 key={v}
-                tipo="checkbox"
-                nome="curso"
-                marcado={cursos.includes(v)}
-                aoMarcar={() => setCursos(alternar(cursos, v))}
+                marcada={escolaridade === v}
+                aoTocar={() => {
+                  setEscolaridade(v);
+                  setI(1);
+                }}
               >
                 {t}
-              </Opcao>
-            ))}
-          </fieldset>
-        )}
-        <fieldset className={s.grupo}>
-          <legend className={s.legenda}>Você tem CNH? Marque as categorias</legend>
-          <div className={s.linhaCnh}>
-            {CNHS.map((c) => (
-              <Opcao
-                key={c}
-                tipo="checkbox"
-                nome="cnh"
-                marcado={cnh.includes(c)}
-                aoMarcar={() => setCnh(alternar(cnh, c))}
-              >
-                {c}
-              </Opcao>
+              </Resposta>
             ))}
           </div>
-        </fieldset>
-        <Botao3D
-          disabled={!escolaridade}
-          onClick={() =>
-            escolaridade &&
-            aoConcluir({ escolaridade, cursos: escolaridade === 'superior' ? cursos : [], cnh })
-          }
-        >
-          Ver cargos para mim
-        </Botao3D>
-      </div>
+        </>
+      ) : etapa === 'curso' ? (
+        <>
+          <Fala>Qual é a sua graduação?</Fala>
+          <p className={s.ajuda}>
+            Pode marcar mais de uma. Se o seu curso não aparece, é só continuar: em cada cargo você
+            poderá digitar o nome.
+          </p>
+          <div className={s.respostas}>
+            {(Object.entries(CURSOS_SUPERIORES) as [CursoSuperior, string][]).map(([v, t]) => (
+              <Resposta
+                key={v}
+                marcada={cursos.includes(v)}
+                aoTocar={() => setCursos(alternar(cursos, v))}
+              >
+                {t}
+              </Resposta>
+            ))}
+          </div>
+          <div className={l.rodape}>
+            <Botao3D onClick={() => setI(i + 1)}>CONTINUAR</Botao3D>
+            {anterior}
+          </div>
+        </>
+      ) : (
+        <>
+          <Fala>Você tem carteira de motorista (CNH)?</Fala>
+          <p className={s.ajuda}>Marque as categorias que você tem. Se não tem, é só continuar.</p>
+          <div className={s.linhaCnh}>
+            {CNHS.map((c) => (
+              <Resposta key={c} marcada={cnh.includes(c)} aoTocar={() => setCnh(alternar(cnh, c))}>
+                {c}
+              </Resposta>
+            ))}
+          </div>
+          <div className={l.rodape}>
+            <Botao3D
+              disabled={!escolaridade}
+              onClick={() =>
+                escolaridade &&
+                aoConcluir({ escolaridade, cursos: escolaridade === 'superior' ? cursos : [], cnh })
+              }
+            >
+              {cnh.length ? 'VER CARGOS PARA MIM' : 'NÃO TENHO CNH, VER CARGOS'}
+            </Botao3D>
+            {anterior}
+          </div>
+        </>
+      )}
     </Pagina>
-  );
-}
-
-function Opcao({
-  tipo,
-  nome,
-  marcado,
-  aoMarcar,
-  children,
-}: {
-  tipo: 'radio' | 'checkbox';
-  nome: string;
-  marcado: boolean;
-  aoMarcar: () => void;
-  children: ReactNode;
-}) {
-  return (
-    <label className={[s.opcao, marcado ? s.opcaoMarcada : ''].join(' ')}>
-      <input type={tipo} name={nome} checked={marcado} onChange={aoMarcar} />
-      <span>{children}</span>
-    </label>
   );
 }
 
@@ -437,29 +529,31 @@ function Perguntas({
   ];
   return (
     <Pagina rotulo={`Requisitos de ${cargo.nome}`}>
-      <CabecalhoVoltar aoVoltar={() => (i === 0 ? aoVoltar() : setI(i - 1))} titulo={cargo.nome} />
+      <TopoPasso titulo={cargo.nome} valor={i / total} aoFechar={aoVoltar} />
       <div className={s.pilha}>
-        <BarraProgresso valor={i / total} rotulo={`Pergunta ${i + 1} de ${total}`} />
         <p className={s.ajuda}>
           Pergunta {i + 1} de {total}
         </p>
-        <h1 className={s.pergunta}>{p.texto}</h1>
+        <Fala>{p.texto}</Fala>
         {p.ajuda && <p className={s.texto}>{p.ajuda}</p>}
-        <Citacao fonte={p.fonte}>{p.citacao}</Citacao>
         {p.id === 'residencia' && <BuscaBairro />}
-        <div className={s.botoes}>
+        <div className={s.respostas}>
           {opcoes.map(([v, t]) => (
-            <Botao3D
-              key={v}
-              variante={respostas[p.id] === v ? 'primario' : 'claro'}
-              onClick={() => responder(v)}
-              aria-pressed={respostas[p.id] === v}
-            >
+            <Resposta key={v} marcada={respostas[p.id] === v} aoTocar={() => responder(v)}>
               {t}
-            </Botao3D>
+            </Resposta>
           ))}
         </div>
         {p.cursoLivre && <CursoLivre cargo={cargo} pergunta={p} aoSugerir={responder} />}
+        <details className={s.detalhes}>
+          <summary>O que diz o edital</summary>
+          <Citacao fonte={p.fonte}>{p.citacao}</Citacao>
+        </details>
+        {i > 0 ? (
+          <button type="button" className={s.anterior} onClick={() => setI(i - 1)}>
+            <IconeTraco nome="voltar" tamanho={18} /> Pergunta anterior
+          </button>
+        ) : null}
       </div>
     </Pagina>
   );
@@ -580,12 +674,15 @@ function Resultado({
   aoRefazer,
   aoOutro,
   aoDescobrir,
+  meuCargo,
 }: {
   cargo: CargoPalmital;
   respostas: Respostas;
   aoRefazer: () => void;
   aoOutro: () => void;
   aoDescobrir: () => void;
+  /** Id do cargo do aluno com acesso ('' sem cargo); null fora do app do aluno. */
+  meuCargo: string | null;
 }) {
   const a = avaliarCargo(cargo, respostas);
   const t = TEXTOS_CARGOS[String(cargo.codigo) as keyof typeof TEXTOS_CARGOS];
@@ -593,18 +690,29 @@ function Resultado({
   const url =
     typeof window === 'undefined'
       ? ''
-      : `${window.location.origin}/descubra-seu-cargo?cargo=${cargo.codigo}`;
+      : `${EH_APP ? ORIGEM_API : window.location.origin}/descubra-seu-cargo?cargo=${cargo.codigo}`;
   const whatsapp = `https://wa.me/?text=${encodeURIComponent(`Veja o que o edital de Palmital pede para ${cargo.nome}: ${url}`)}`;
   return (
     <Pagina rotulo={`Resultado: ${cargo.nome}`}>
       <CabecalhoVoltar aoVoltar={aoRefazer} titulo={cargo.nome} />
       <div className={s.pilha}>
         <div className={[s.veredito, COR_SITUACAO[a.situacao]].join(' ')} role="status">
-          <p className={s.vereditoTitulo}>
-            {ICONE_SITUACAO[a.situacao]} {a.titulo}
-          </p>
-          <p>{a.resumo}</p>
+          <Capi
+            pose={POSE_SITUACAO[a.situacao]}
+            tamanho={84}
+            pular={a.situacao === 'atende'}
+            carregamento="eager"
+            className={s.vereditoCapi}
+          />
+          <div>
+            <p className={s.vereditoTitulo}>
+              {ICONE_SITUACAO[a.situacao]} {a.titulo}
+            </p>
+            <p>{a.resumo}</p>
+          </div>
         </div>
+
+        {meuCargo !== null ? <EstudarCargo cargo={cargo} meuCargo={meuCargo} /> : null}
 
         <Cartao>
           <h2 className={s.subtitulo}>Seus requisitos</h2>
@@ -772,20 +880,32 @@ function Resultado({
           </ul>
         </Cartao>
 
-        <div className={s.chamada}>
-          <Capi pose="incentivando" tamanho={96} />
-          <p className={s.destaque}>Agora é estudar para passar.</p>
-          <p className={s.texto}>
-            O Fuse Aprova tem trilha, revisão e simulados no estilo da FAU para {cargo.nome}, do
-            jeito que cai em Palmital.
-          </p>
-          <a className={s.botaoLink} href="/">
-            Conhecer o Fuse Aprova
-          </a>
-          <Link className={s.linkSimples} to="/cadastro">
-            Criar minha conta
-          </Link>
-        </div>
+        {meuCargo !== null ? null : EH_APP ? (
+          <div className={s.chamada}>
+            <p className={s.destaque}>Já é aluno do Fuse Aprova?</p>
+            <p className={s.texto}>
+              Entre para estudar com a trilha e os simulados de {cargo.nome}.
+            </p>
+            <Link className={s.botaoLink} to="/entrar">
+              Entrar
+            </Link>
+          </div>
+        ) : (
+          <div className={s.chamada}>
+            <Capi pose="incentivando" tamanho={96} />
+            <p className={s.destaque}>Agora é estudar para passar.</p>
+            <p className={s.texto}>
+              O Fuse Aprova tem trilha, revisão e simulados no estilo da FAU para {cargo.nome}, do
+              jeito que cai em Palmital.
+            </p>
+            <a className={s.botaoLink} href="/">
+              Conhecer o Fuse Aprova
+            </a>
+            <Link className={s.linkSimples} to="/cadastro">
+              Criar minha conta
+            </Link>
+          </div>
+        )}
 
         <PergunteAoEdital cargo={cargo} />
 
@@ -805,6 +925,47 @@ function Resultado({
         <Rodape />
       </div>
     </Pagina>
+  );
+}
+
+/** No app do aluno: troca o cargo de estudo para o cargo do resultado e abre a trilha. */
+function EstudarCargo({ cargo, meuCargo }: { cargo: CargoPalmital; meuCargo: string }) {
+  const concurso = useConcurso();
+  const qc = useQueryClient();
+  const navegar = useNavigate();
+  const toast = useToast();
+  // Os cargos do app têm o nome exato do edital (cargosApp.ts, D45).
+  const doApp = concurso.data?.cargos.find((c) => !c.generico && c.nome === cargo.nome);
+  const mudar = useMutation({
+    mutationFn: (cargoId: string) => chamar('meAtualizar', { corpo: { cargoId } }),
+    onSuccess: (novo) => {
+      qc.setQueryData(CHAVES.me, novo);
+      void qc.invalidateQueries({ queryKey: CHAVES.trilha });
+      toast(`Pronto! Agora você estuda para ${cargo.nome}.`, 'sucesso');
+      navegar('/aprender');
+    },
+    onError: (e) => toast(mensagemDeErro(e), 'erro'),
+  });
+  if (!doApp) return null;
+  const ehMeu = doApp.id === meuCargo;
+  return (
+    <div className={s.chamada}>
+      <p className={s.destaque}>
+        {ehMeu ? 'Este já é o seu cargo no app' : 'Quer estudar para este cargo?'}
+      </p>
+      <p className={s.texto}>
+        {ehMeu
+          ? `A sua trilha e os seus simulados já seguem a prova de ${cargo.nome}.`
+          : `A trilha e os simulados passam a seguir a prova de ${cargo.nome}. O que você já estudou continua guardado.`}
+      </p>
+      {ehMeu ? (
+        <Botao3D onClick={() => navegar('/aprender')}>IR PARA A MINHA TRILHA</Botao3D>
+      ) : (
+        <Botao3D carregando={mudar.isPending} onClick={() => mudar.mutate(doApp.id)}>
+          ESTUDAR PARA ESTE CARGO
+        </Botao3D>
+      )}
+    </div>
   );
 }
 

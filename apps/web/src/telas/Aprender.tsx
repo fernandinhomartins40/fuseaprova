@@ -218,6 +218,24 @@ export default function Aprender() {
         </button>
       )}
 
+      {/* D44: o "Descubra seu cargo" só existe para o edital de Palmital. */}
+      {/palmital/i.test(u.concurso?.nome ?? '') ? (
+        <button
+          type="button"
+          className={s.desempenho}
+          onClick={() => navegar('/descubra-seu-cargo')}
+        >
+          <span className={s.desempenhoIcone}>
+            <Imagem nome="icone-localizacao" tamanho={34} />
+          </span>
+          <span className={s.desempenhoCorpo}>
+            <span className={s.desempenhoTitulo}>Encontre o seu cargo</span>
+            <span className={s.desempenhoTexto}>Veja se você atende ao edital e o que cai</span>
+          </span>
+          <IconeTraco nome="chevron" tamanho={22} />
+        </button>
+      ) : null}
+
       <h2 className={s.secaoTitulo}>Sua trilha</h2>
       {trilha.isPending ? (
         <Carregando />
