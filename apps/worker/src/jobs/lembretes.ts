@@ -2,7 +2,7 @@
  * Lembretes por Web Push (PRD 8.5), a cada 5 min: quem marcou o lembrete naquele horário,
  * com a meta do dia ainda não cumprida, no máximo 1 push por dia.
  *
- * D30: o texto e a tela vêm da mesma regra do app nativo (`escolherLembrete`, em @fuse/shared):
+ * D30: o texto e a tela vêm da mesma regra do app nativo (`lembreteDoDia`, em @fuse/shared):
  * erros vencidos → /revisar/praticar, tema fraco → /reforco/praticar?assunto=…, prova perto →
  * treino inteligente etc. Todo push leva `url` com uma rota da lista fechada.
  */
@@ -15,7 +15,7 @@ import {
   diaSP,
   diferencaDias,
   dominioDoAssunto,
-  escolherLembrete,
+  lembreteDoDia,
   horaMinutoSP,
   inicioDoDiaSP,
   JANELA_DOMINIO,
@@ -29,7 +29,7 @@ import type { Db, Log } from '../util.js';
 const { usuarios, pushInscricoes, sessoesEstudo, revisoes, questoes, tentativas, assuntos, concursos } = schema;
 
 /** Revisões vencidas de questões publicadas. */
-async function contarRevisoesVencidas(db: Db, usuarioId: string, agora: Date): Promise<number> {
+export async function contarRevisoesVencidas(db: Db, usuarioId: string, agora: Date): Promise<number> {
   const [r] = await db
     .select({ n: count() })
     .from(revisoes)
@@ -156,16 +156,21 @@ export async function enviarLembretes(db: Db, enviador: EnviadorPush, agora: Dat
     const dataProva = concurso[0]?.dataProva ?? null;
     const diasParaProva = dataProva ? diferencaDias(dataProva, hoje) : null;
     if (diasParaProva === 0) continue; // dia da prova: sem lembrete (D30)
-    const texto = escolherLembrete({
-      revisoes: vencidas,
-      ofensiva,
-      diasParaProva: diasParaProva !== null && diasParaProva > 0 ? diasParaProva : null,
-      tema,
-      temaMaisFraco: tema !== null,
-      trilhaConcluida: false,
-      diaSemana: diaDaSemana(hoje),
-      indice: 0,
-    });
+    // Sentimos sua falta: com 2+ dias sem estudar, só nos dias 2, 3, 5, 7, 14 e 30 da ausência.
+    const texto = lembreteDoDia(
+      {
+        revisoes: vencidas,
+        ofensiva,
+        diasParaProva: diasParaProva !== null && diasParaProva > 0 ? diasParaProva : null,
+        tema,
+        temaMaisFraco: tema !== null,
+        trilhaConcluida: false,
+        diaSemana: diaDaSemana(hoje),
+        indice: 0,
+      },
+      u.ultimoDiaEstudo ? diferencaDias(hoje, u.ultimoDiaEstudo) : null,
+    );
+    if (!texto) continue;
     const payload = JSON.stringify({
       titulo: texto.titulo,
       corpo: texto.corpo,

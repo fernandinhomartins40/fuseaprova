@@ -130,6 +130,7 @@ export const NOMES_JOBS: Record<string, string> = {
   'limpar-sessoes': 'Limpeza de sessões',
   backup: 'Backup do banco',
   'enviar-comunicacoes': 'Envio de comunicações',
+  'email-volta': 'E-mails de volta',
 };
 
 export const nomeJob = (job: string) => NOMES_JOBS[job] ?? job;

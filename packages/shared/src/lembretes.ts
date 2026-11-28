@@ -11,7 +11,10 @@
  * - hoje fica de fora se a meta do dia já foi cumprida;
  * - mais 1 aviso de "ofensiva em risco" às 21:00, só hoje e só se ele ainda não estudou
  *   (no máximo 2 por dia);
- * - no dia da prova, nenhum lembrete.
+ * - no dia da prova, nenhum lembrete;
+ * - "sentimos sua falta" (28/11/2026, pedido do dono): com 2 dias ou mais sem estudar, o lembrete
+ *   só sai nos dias 2, 3, 5, 7, 14 e 30 da ausência, com texto de volta; depois de 30 dias, nada.
+ *   O plano do app nativo já agenda essa sequência (ela some quando o aluno volta a abrir o app).
  */
 import {
   diaDaSemana,
@@ -209,6 +212,89 @@ export function avisoOfensiva(ofensiva: number): TextoLembrete {
   };
 }
 
+/* ------------------------------------------------------------- sentimos sua falta */
+
+/** Dias sem estudar em que sai o lembrete de volta (nos outros dias da ausência, nada). */
+export const DIAS_VOLTA = [2, 3, 5, 7, 14, 30] as const;
+/** Depois disto, nenhum lembrete até o aluno voltar. */
+export const DIAS_MAX_VOLTA = 30;
+
+/**
+ * Texto de volta para quem está há `dias` sem estudar. Usa tipos que o app instalado já conhece
+ * ('trilha' e 'revisao_vencida'), então funciona sem versão nova nas lojas.
+ */
+export function textoVolta(
+  dias: number,
+  c: { revisoes: number; diasParaProva: number | null },
+): TextoLembrete {
+  const prova = c.diasParaProva;
+  const trilha = (titulo: string, corpo: string): TextoLembrete => ({
+    tipo: 'trilha',
+    titulo,
+    corpo,
+    rota: ROTA_DO_TIPO.trilha({ tema: null }),
+  });
+  if (dias <= 2)
+    return trilha(
+      'A Capi sentiu sua falta',
+      'Ontem ficou sem estudo. Uma lição de 5 minutos hoje e você volta ao ritmo.',
+    );
+  if (dias === 3)
+    return c.revisoes > 0
+      ? {
+          tipo: 'revisao_vencida',
+          titulo: 'Faz 3 dias que você não estuda',
+          corpo: `${plural(c.revisoes, 'erro está esperando', 'erros estão esperando')} revisão. Bora rever?`,
+          rota: ROTA_DO_TIPO.revisao_vencida({ tema: null }),
+        }
+      : trilha(
+          'Faz 3 dias que você não estuda',
+          'Sua próxima lição está te esperando. Bora voltar?',
+        );
+  if (dias < 7)
+    return trilha(
+      `Faz ${dias} dias sem estudar`,
+      prova !== null
+        ? `Faltam ${prova} dias para a prova. Uma lição hoje já faz diferença.`
+        : 'Uma lição rápida hoje já faz diferença.',
+    );
+  if (dias < 14)
+    return trilha(
+      'Faz uma semana que você não estuda',
+      'Quem estuda um pouco por dia chega melhor na prova. Volte hoje com uma lição.',
+    );
+  if (dias < 30)
+    return trilha(
+      'Faz 2 semanas sem estudar',
+      'A Capi guardou o seu progresso. Recomece com uma lição de 5 minutos.',
+    );
+  return trilha(
+    'Ainda dá tempo de voltar',
+    prova !== null
+      ? `Faltam ${prova} dias para a prova. Vamos recomeçar juntos?`
+      : 'Seu progresso continua aqui. Vamos recomeçar juntos?',
+  );
+}
+
+/**
+ * Lembrete de um dia levando em conta a ausência. `diasSemEstudar` null = nunca estudou (rotina).
+ * Devolve null nos dias da ausência sem lembrete. Na reta final (até 3 dias da prova), vale sempre
+ * o treino da rotina.
+ */
+export function lembreteDoDia(
+  c: ContextoLembrete,
+  diasSemEstudar: number | null,
+  revisoesPendentes: number = c.revisoes,
+): TextoLembrete | null {
+  const retaFinal = c.diasParaProva !== null && c.diasParaProva <= 3;
+  if (diasSemEstudar === null || diasSemEstudar < 2 || retaFinal) return escolherLembrete(c);
+  if (!(DIAS_VOLTA as readonly number[]).includes(diasSemEstudar)) return null;
+  return textoVolta(diasSemEstudar, {
+    revisoes: revisoesPendentes,
+    diasParaProva: c.diasParaProva,
+  });
+}
+
 /* ------------------------------------------------------------------ plano */
 
 export const DIAS_PLANO_LEMBRETES = 7;
@@ -235,6 +321,9 @@ export interface EntradaPlanoLembretes {
   temasFracos: readonly TemaFracoLembrete[];
   trilhaConcluida: boolean;
   dataProva: Dia | null;
+  /** Último dia com estudo (São Paulo); conta a ausência. Sem ele, conta a partir de hoje. */
+  ultimoDiaEstudo?: Dia | null;
+  /** Quantos dias planejar (testes). Padrão: até o fim da sequência de volta. */
   dias?: number;
 }
 
@@ -254,26 +343,39 @@ export function planejarLembretes(e: EntradaPlanoLembretes): ItemPlanoLembrete[]
   const limite = e.agora.getTime() + MS_MINUTO;
   const itens: ItemPlanoLembrete[] = [];
   let temasUsados = 0;
+  // O plano supõe que o aluno não volta: de 2 dias sem estudar em diante, só os lembretes de volta.
+  // Quando ele abre o app, o plano é refeito do zero.
+  const base = e.ultimoDiaEstudo ?? hoje;
+  const total =
+    e.dias ??
+    Math.max(DIAS_PLANO_LEMBRETES, diferencaDias(somarDias(base, DIAS_MAX_VOLTA), hoje) + 1);
+  let revisoesPendentes = e.revisoesVencidas;
 
-  for (let i = 0; i < (e.dias ?? DIAS_PLANO_LEMBRETES); i++) {
+  for (let i = 0; i < total; i++) {
     const dia = somarDias(hoje, i);
     const quando = instanteSP(dia, e.hora);
     const prova = e.dataProva ? diferencaDias(e.dataProva, dia) : null;
+    const doDia = i === 0 ? e.revisoesVencidas : (e.revisoesPorDia[dia] ?? 0);
+    if (i > 0) revisoesPendentes += doDia;
     if (prova === 0) continue; // dia da prova: nada de lembrete
     if (quando.getTime() > limite && !(i === 0 && e.metaCumpridaHoje)) {
       const tema = e.temasFracos.length ? e.temasFracos[temasUsados % e.temasFracos.length]! : null;
-      const texto = escolherLembrete({
-        revisoes: i === 0 ? e.revisoesVencidas : (e.revisoesPorDia[dia] ?? 0),
-        ofensiva: i === 0 ? e.ofensiva : 0,
-        diasParaProva: prova !== null && prova > 0 ? prova : null,
-        tema,
-        temaMaisFraco: temasUsados % Math.max(1, e.temasFracos.length) === 0,
-        trilhaConcluida: e.trilhaConcluida,
-        diaSemana: diaDaSemana(dia),
-        indice: i,
-      });
-      if (texto.tipo === 'tema_fraco') temasUsados++;
-      itens.push({ ...texto, quando });
+      const texto = lembreteDoDia(
+        {
+          revisoes: doDia,
+          ofensiva: i === 0 ? e.ofensiva : 0,
+          diasParaProva: prova !== null && prova > 0 ? prova : null,
+          tema,
+          temaMaisFraco: temasUsados % Math.max(1, e.temasFracos.length) === 0,
+          trilhaConcluida: e.trilhaConcluida,
+          diaSemana: diaDaSemana(dia),
+          indice: i,
+        },
+        diferencaDias(dia, base),
+        revisoesPendentes,
+      );
+      if (texto?.tipo === 'tema_fraco') temasUsados++;
+      if (texto) itens.push({ ...texto, quando });
     }
     if (i === 0 && !e.estudouHoje && e.ofensiva >= OFENSIVA_MINIMA_AVISO) {
       const aviso = instanteSP(dia, HORA_AVISO_OFENSIVA);

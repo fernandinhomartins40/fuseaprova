@@ -11,6 +11,7 @@ import {
   registrarSinal,
   temComunicacaoNaFila,
   verificarAlertas,
+  enviarEmailsVolta,
   enviarLembretes,
   executarBackup,
   expirarPix,
@@ -103,6 +104,9 @@ export function definirJobs(d: DependenciasWorker): DefinicaoJob[] {
         );
       },
     },
+    job('email-volta', () =>
+      enviarEmailsVolta(d.db, { email: d.email ?? null, appUrl: d.appUrl ?? 'http://localhost:5173', log: d.log }, agora()),
+    ),
     job('alertas', () =>
       verificarAlertas(
         d.db,

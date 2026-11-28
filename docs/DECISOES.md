@@ -565,3 +565,13 @@ Colunas novas em `simulados`: `modo`, `situacao` (corrigido, nao_concluido ou de
   - **Rota e limites:** `POST /redacao/aulas/:id/passos/:passo/avaliar`, com teto de 40 por hora e 120 por dia por aluno, e 5.000 por dia no geral. A avaliação não gasta a cota das 3 correções.
   - **Progresso e XP:** a trilha fica na aba Aprender, com a próxima aula liberada ao concluir. O servidor guarda só a conclusão (tabela `redacao_aulas`, migração 0022) e dá XP só na primeira vez: 5 pela conclusão e mais 10 sem erro nas checagens.
   - **Conteúdo:** fica em `servicos/redacao/curso.ts`. O resumo de cada aula sai das explicações e dos exemplos.
+
+## D50. "Sentimos sua falta": lembretes para quem parou de estudar (28/11/2026, pedido do dono)
+
+- **Problema:** em 28/11, 14 dos 23 alunos com acesso estavam há 3 dias ou mais sem estudar, e 10 há 7 dias ou mais. Os lembretes da D30 não falavam da ausência. No app, o plano de 7 dias só era refeito quando o aluno abria o app, então quem sumia parava de receber depois de uma semana.
+- **Regra (`lembreteDoDia`, @fuse/shared):** com 2 dias ou mais sem estudar, o lembrete do dia só sai nos dias 2, 3, 5, 7, 14 e 30 da ausência, com texto de volta ("A Capi sentiu sua falta", "Faz 3 dias que você não estuda" e as revisões que esperam, "Faz uma semana…", "Ainda dá tempo de voltar"). Nos outros dias da ausência não sai nada, e depois de 30 dias nada até ele voltar. Na reta final (até 3 dias da prova), vale sempre o treino da rotina. Continua no máximo 1 lembrete por dia, mais o aviso da ofensiva.
+- **App nativo, sem versão nova:** o plano de `GET /me/lembretes` passou a ir até 30 dias depois do último estudo: rotina hoje e amanhã, depois a sequência de volta. O app já agenda o que recebe e refaz o plano ao abrir e ao voltar para o app. Os textos de volta usam tipos que o app instalado conhece (`trilha` e `revisao_vencida`).
+- **Site (Web Push):** o worker usa a mesma regra com o `ultimo_dia_estudo` real.
+- **E-mail (job `email-volta`, 10:00):** quem tem acesso e os lembretes ligados (notificações e horário) e está há exatamente 3, 7 ou 14 dias sem estudar recebe "Faz X dias que você não estuda". O rodapé ensina a desligar em Configurações. Não precisa de coluna nova, porque o job roda uma vez por dia.
+- **Opt-out respeitado:** quem desligou as notificações ou não escolheu horário não recebe nenhum desses avisos (decisão recomendada ao dono, 28/11).
+- **Limite conhecido:** no app, a conta da ausência vale desde a última vez que ele foi aberto. Quem estuda só pelo site e tem o app instalado pode receber um "faz X dias" indevido até abrir o app.

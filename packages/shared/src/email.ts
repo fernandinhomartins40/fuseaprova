@@ -201,3 +201,47 @@ export function emailComunicacao(d: {
   const texto = `${ola}\n\n${d.mensagem}\n\nAcesse: ${url}\n\n${sair}`;
   return { assunto: d.assunto, html, texto };
 }
+
+/** Dias sem estudar em que sai o e-mail "sentimos sua falta" (28/11/2026). */
+export const DIAS_EMAIL_VOLTA = [3, 7, 14] as const;
+
+/**
+ * "Sentimos sua falta" por e-mail, para quem ligou os lembretes de estudo e está há 3, 7 ou 14
+ * dias sem estudar. Leva no rodapé como deixar de receber.
+ */
+export function emailVolta(d: {
+  nome: string;
+  dias: number;
+  revisoes: number;
+  diasParaProva: number | null;
+  appUrl: string;
+}): { assunto: string; html: string; texto: string } {
+  const app = semBarraFinal(d.appUrl);
+  const ola = `Olá, ${primeiroNome(d.nome)}!`;
+  const tempo = d.dias >= 14 ? '2 semanas' : d.dias >= 7 ? 'uma semana' : `${d.dias} dias`;
+  const assunto = `Faz ${tempo} que você não estuda`;
+  const partes = [
+    `A Capi sentiu sua falta! Faz ${tempo} que você não estuda no Fuse Aprova.`,
+    ...(d.revisoes > 0
+      ? [
+          `${d.revisoes === 1 ? '1 erro está esperando' : `${d.revisoes} erros estão esperando`} revisão. Rever no tempo certo é o que fixa o conteúdo.`,
+        ]
+      : []),
+    ...(d.diasParaProva !== null && d.diasParaProva > 0
+      ? [`Faltam ${d.diasParaProva} dias para a prova.`]
+      : []),
+    d.dias >= 14
+      ? 'Seu progresso continua guardado. Recomece com uma lição de 5 minutos.'
+      : 'Uma lição leva só 5 minutos. Que tal voltar hoje?',
+  ];
+  const url = `${app}/aprender`;
+  const sair = `Você recebe este e-mail porque ligou os lembretes de estudo. Para não receber mais, desligue as notificações em ${app}/configuracoes.`;
+  const mensagem = partes.join('\n\n');
+  const html = layoutEmail(
+    assunto,
+    `${pEmail(escHtml(ola))}\n${paragrafosHtml(mensagem)}\n${botaoEmail(url, 'VOLTAR A ESTUDAR')}`,
+    { appUrl: app, capi: 'incentivando', previa: partes[0], rodapeExtra: `${escHtml(sair)}<br>` },
+  );
+  const texto = `${ola}\n\n${mensagem}\n\nAcesse: ${url}\n\n${sair}`;
+  return { assunto, html, texto };
+}

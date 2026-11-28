@@ -1275,6 +1275,12 @@ export const JOBS_WORKER = [
     descricao: 'Fila de e-mail e push do superadmin (só registra quando há fila)',
   },
   {
+    nome: 'email-volta',
+    titulo: 'E-mails de volta',
+    cron: '0 10 * * *',
+    descricao: 'Avisa por e-mail quem ligou os lembretes e está há 3, 7 ou 14 dias sem estudar',
+  },
+  {
     nome: 'alertas',
     titulo: 'Alertas por e-mail',
     cron: '*/15 * * * *',

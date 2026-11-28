@@ -1,13 +1,16 @@
 import { describe, expect, it } from 'vitest';
 import {
   avisoOfensiva,
+  DIAS_VOLTA,
   escolherLembrete,
+  lembreteDoDia,
   normalizarRotaNotificacao,
   planejarLembretes,
   ROTA_DO_TIPO,
   ROTAS_NOTIFICACAO,
   rotaNotificacaoValida,
   rotaReforcoDoTema,
+  textoVolta,
   TIPOS_LEMBRETE,
   type ContextoLembrete,
   type EntradaPlanoLembretes,
@@ -164,17 +167,26 @@ describe('planejarLembretes', () => {
     expect(planejarLembretes(base({ acesso: false }))).toEqual([]);
   });
 
-  it('7 dias no horário de São Paulo, 1 por dia, todos com rota válida', () => {
+  it('rotina hoje e amanhã e, sem estudo, a sequência de volta até 30 dias; rotas válidas', () => {
     const p = planejarLembretes(base());
-    expect(p).toHaveLength(7);
+    expect(p.map((i) => i.quando.toISOString().slice(0, 10))).toEqual([
+      '2026-11-03',
+      '2026-11-04',
+      '2026-11-05', // 2 dias sem estudar
+      '2026-11-06', // 3
+      '2026-11-08', // 5
+      '2026-11-10', // 7
+      '2026-11-17', // 14
+      '2026-12-03', // 30
+    ]);
     expect(p[0]!.quando.toISOString()).toBe('2026-11-03T22:00:00.000Z');
-    expect(p[6]!.quando.toISOString()).toBe('2026-11-09T22:00:00.000Z');
+    expect(p[2]!.titulo).toBe('A Capi sentiu sua falta');
+    expect(p[5]!.titulo).toBe('Faz uma semana que você não estuda');
+    expect(p[7]!.titulo).toBe('Ainda dá tempo de voltar');
     for (const i of p) {
       expect(rotaNotificacaoValida(i.rota)).toBe(true);
       expect(ItemLembrete.parse({ ...i, quando: i.quando.toISOString() })).toBeTruthy();
     }
-    // domingo (08/11) é o resumo da semana
-    expect(p[5]).toMatchObject({ tipo: 'resumo_semana' });
     expect(
       LembretesResposta.safeParse({
         ativo: true,
@@ -187,6 +199,20 @@ describe('planejarLembretes', () => {
     ).toBe(false);
   });
 
+  it('ausência conta do último dia de estudo; depois de 30 dias, nada', () => {
+    // estudou em 30/10: hoje (03/11) são 4 dias, sem lembrete
+    const p = planejarLembretes(base({ ultimoDiaEstudo: '2026-10-30' }));
+    expect(p.map((i) => [i.quando.toISOString().slice(0, 10), i.titulo])).toEqual([
+      ['2026-11-04', 'Faz 5 dias sem estudar'],
+      ['2026-11-06', 'Faz uma semana que você não estuda'],
+      ['2026-11-13', 'Faz 2 semanas sem estudar'],
+      ['2026-11-29', 'Ainda dá tempo de voltar'],
+    ]);
+    expect(planejarLembretes(base({ ultimoDiaEstudo: '2026-09-01' }))).toEqual([]);
+    // estudou hoje: a rotina de hoje e de amanhã continua
+    expect(planejarLembretes(base({ ultimoDiaEstudo: '2026-11-03', dias: 2 }))).toHaveLength(2);
+  });
+
   it('hoje fica de fora se a meta foi cumprida ou o horário passou', () => {
     expect(planejarLembretes(base({ metaCumpridaHoje: true }))[0]!.quando.toISOString()).toBe(
       '2026-11-04T22:00:00.000Z',
@@ -197,49 +223,59 @@ describe('planejarLembretes', () => {
   });
 
   it('revisões de hoje e dos próximos dias, temas fracos em rodízio', () => {
-    const p = planejarLembretes(
-      base({
-        revisoesVencidas: 3,
-        revisoesPorDia: { '2026-11-05': 2 },
-        temasFracos: [
-          { assuntoId: ID, nome: 'Crase' },
-          { assuntoId: ID2, nome: 'Regra de três' },
-        ],
-      }),
-    );
-    expect(p.map((i) => i.tipo)).toEqual([
+    const entrada = base({
+      revisoesVencidas: 3,
+      revisoesPorDia: { '2026-11-05': 2 },
+      temasFracos: [
+        { assuntoId: ID, nome: 'Crase' },
+        { assuntoId: ID2, nome: 'Regra de três' },
+      ],
+    });
+    const p = planejarLembretes(entrada);
+    expect(p.slice(0, 4).map((i) => i.tipo)).toEqual([
       'revisao_vencida',
       'tema_fraco',
-      'revisao_agendada',
-      'tema_fraco',
-      'tema_fraco',
-      'tema_fraco',
-      'tema_fraco',
+      'trilha', // 2 dias sem estudar: volta
+      'revisao_vencida', // 3 dias: as revisões acumuladas (3 + 2)
     ]);
     expect(p[1]!.titulo).toBe('Reforce Crase: seu ponto mais fraco');
-    expect(p[3]!.titulo).toBe('Reforce Regra de três');
-    expect(p[3]!.rota).toBe(`/reforco/praticar?assunto=${ID2}`);
-    expect(p[4]!.titulo).toBe('Reforce Crase: seu ponto mais fraco');
+    expect(p[3]!.corpo).toBe('5 erros estão esperando revisão. Bora rever?');
+    expect(p[3]!.rota).toBe('/revisar/praticar');
+    // quem estuda todo dia: o rodízio dos temas segue (o plano é refeito a cada abertura)
+    const amanha = planejarLembretes({
+      ...entrada,
+      agora: new Date('2026-11-04T10:00:00-03:00'),
+      ultimoDiaEstudo: '2026-11-04',
+      revisoesVencidas: 0,
+      temasFracos: [{ assuntoId: ID2, nome: 'Regra de três' }],
+      dias: 1,
+    });
+    expect(amanha[0]!.rota).toBe(`/reforco/praticar?assunto=${ID2}`);
   });
 
   it('dia da prova sem lembrete; contagem regressiva antes', () => {
     const p = planejarLembretes(base({ dataProva: '2026-11-05' }));
-    expect(p.map((i) => i.quando.toISOString().slice(0, 10))).toEqual([
+    expect(p.slice(0, 3).map((i) => i.quando.toISOString().slice(0, 10))).toEqual([
       '2026-11-03',
       '2026-11-04',
       '2026-11-06',
-      '2026-11-07',
-      '2026-11-08',
-      '2026-11-09',
     ]);
     expect(p[0]!.titulo).toBe('Faltam 2 dias para a prova');
     expect(p[1]!.titulo).toBe('A prova é amanhã');
     expect(p[2]!.tipo).not.toBe('prova_perto');
+    // reta final vale mesmo na ausência (estudou há 10 dias)
+    const r = planejarLembretes(base({ dataProva: '2026-11-05', ultimoDiaEstudo: '2026-10-24' }));
+    expect(r.map((i) => i.titulo)).toEqual([
+      'Faltam 2 dias para a prova',
+      'A prova é amanhã',
+      'Faz 2 semanas sem estudar',
+      'Ainda dá tempo de voltar',
+    ]);
   });
 
   it('aviso da ofensiva às 21:00, só hoje e só se não estudou (máximo 2 por dia)', () => {
     const p = planejarLembretes(base({ ofensiva: 6 }));
-    expect(p).toHaveLength(8);
+    expect(p).toHaveLength(9);
     expect(p[0]!.titulo).toBe('Ofensiva de 6 dias: não pare agora');
     expect(p[1]).toMatchObject({ tipo: 'ofensiva_risco' });
     expect(p[1]!.quando.toISOString()).toBe('2026-11-04T00:00:00.000Z');
@@ -250,12 +286,12 @@ describe('planejarLembretes', () => {
     }
     expect(Math.max(...porDia.values())).toBeLessThanOrEqual(2);
     // já estudou, ofensiva pequena, lembrete tarde demais ou aviso já passou: sem aviso
-    expect(planejarLembretes(base({ ofensiva: 6, estudouHoje: true }))).toHaveLength(7);
-    expect(planejarLembretes(base({ ofensiva: 1 }))).toHaveLength(7);
-    expect(planejarLembretes(base({ ofensiva: 6, hora: '20:30' }))).toHaveLength(7);
+    expect(planejarLembretes(base({ ofensiva: 6, estudouHoje: true }))).toHaveLength(8);
+    expect(planejarLembretes(base({ ofensiva: 1 }))).toHaveLength(8);
+    expect(planejarLembretes(base({ ofensiva: 6, hora: '20:30' }))).toHaveLength(8);
     expect(
       planejarLembretes(base({ ofensiva: 6, agora: new Date('2026-11-03T21:30:00-03:00') })),
-    ).toHaveLength(6);
+    ).toHaveLength(7);
     // meta cumprida, mas a ofensiva ainda não contou hoje: só o aviso hoje
     const s = planejarLembretes(base({ ofensiva: 6, metaCumpridaHoje: true }));
     expect(s[0]).toMatchObject({ tipo: 'ofensiva_risco' });
@@ -263,5 +299,43 @@ describe('planejarLembretes', () => {
 
   it('respeita o número de dias pedido', () => {
     expect(planejarLembretes(base({ dias: 2 }))).toHaveLength(2);
+  });
+});
+
+describe('sentimos sua falta', () => {
+  it('textos de volta por dias de ausência, sempre com rota válida', () => {
+    const sem = { revisoes: 0, diasParaProva: null };
+    const prova = { revisoes: 0, diasParaProva: 40 };
+    expect(textoVolta(2, sem).titulo).toBe('A Capi sentiu sua falta');
+    expect(textoVolta(3, sem)).toMatchObject({ tipo: 'trilha', rota: '/aprender' });
+    expect(textoVolta(3, { revisoes: 1, diasParaProva: null })).toMatchObject({
+      tipo: 'revisao_vencida',
+      corpo: '1 erro está esperando revisão. Bora rever?',
+    });
+    expect(textoVolta(5, sem).corpo).toBe('Uma lição rápida hoje já faz diferença.');
+    expect(textoVolta(5, prova).corpo).toBe(
+      'Faltam 40 dias para a prova. Uma lição hoje já faz diferença.',
+    );
+    expect(textoVolta(7, sem).titulo).toBe('Faz uma semana que você não estuda');
+    expect(textoVolta(14, sem).titulo).toBe('Faz 2 semanas sem estudar');
+    expect(textoVolta(30, sem).corpo).toBe('Seu progresso continua aqui. Vamos recomeçar juntos?');
+    expect(textoVolta(30, prova).corpo).toBe(
+      'Faltam 40 dias para a prova. Vamos recomeçar juntos?',
+    );
+    for (const d of DIAS_VOLTA)
+      for (const c of [sem, prova, { revisoes: 4, diasParaProva: null }])
+        expect(rotaNotificacaoValida(textoVolta(d, c).rota)).toBe(true);
+  });
+
+  it('lembreteDoDia: rotina, dia de volta, dia sem nada e reta final', () => {
+    expect(lembreteDoDia(ctx(), null)!.tipo).toBe('trilha');
+    expect(lembreteDoDia(ctx({ revisoes: 2, indice: 0 }), 1)!.tipo).toBe('revisao_vencida');
+    expect(lembreteDoDia(ctx(), 2)!.titulo).toBe('A Capi sentiu sua falta');
+    expect(lembreteDoDia(ctx(), 4)).toBeNull();
+    expect(lembreteDoDia(ctx(), 31)).toBeNull();
+    expect(lembreteDoDia(ctx({ diasParaProva: 2 }), 9)!.tipo).toBe('prova_perto');
+    expect(lembreteDoDia(ctx({ revisoes: 0 }), 3, 6)!.corpo).toBe(
+      '6 erros estão esperando revisão. Bora rever?',
+    );
   });
 });

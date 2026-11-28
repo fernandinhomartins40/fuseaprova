@@ -1,5 +1,5 @@
 /**
- * D30: plano de lembretes dos próximos 7 dias (GET /me/lembretes). Guarda: exigirAcesso.
+ * D30: plano de lembretes (rotina e, sem estudo, a sequência de volta até 30 dias) (GET /me/lembretes). Guarda: exigirAcesso.
  *
  * O servidor é a fonte da verdade: o texto e a tela de cada notificação saem do progresso real
  * do aluno (revisões vencidas e agendadas, temas fracos, ofensiva, meta do dia e data da prova).
@@ -8,7 +8,7 @@
 import { and, eq, gt, lte } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import {
-  DIAS_PLANO_LEMBRETES,
+  DIAS_MAX_VOLTA,
   diaSP,
   MS_DIA,
   planejarLembretes,
@@ -32,7 +32,7 @@ async function revisoesPorDia(
   usuarioId: string,
   agora: Date,
 ): Promise<Record<Dia, number>> {
-  const ate = new Date(agora.getTime() + (DIAS_PLANO_LEMBRETES + 1) * MS_DIA);
+  const ate = new Date(agora.getTime() + (DIAS_MAX_VOLTA + 1) * MS_DIA);
   const linhas = await deps.db
     .select({ venceEm: revisoes.venceEm })
     .from(revisoes)
@@ -88,6 +88,7 @@ export async function montarLembretes(
     temasFracos,
     trilhaConcluida: desempenho.resumo.trilhaConcluida,
     dataProva: concurso?.dataProva ?? null,
+    ultimoDiaEstudo: u.ultimoDiaEstudo,
   });
   return {
     ativo: true,

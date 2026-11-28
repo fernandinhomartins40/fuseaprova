@@ -11,6 +11,7 @@ import { definirJobs } from '../src/agenda.js';
 import {
   enviarComunicacoes,
   enviarLembretes,
+  enviarEmailsVolta,
   executarBackup,
   expirarPix,
   fecharLiga,
@@ -241,6 +242,42 @@ describe('lembretes (a cada 5 min)', () => {
     expect(r.inscricoesRemovidas).toBe(1);
     expect(await b.db.select().from(pushInscricoes).where(eq(pushInscricoes.usuarioId, a.id))).toHaveLength(0);
   });
+  it('sentimos sua falta: 2 dias sem estudar recebe o texto de volta; 4 dias, nada', async () => {
+    const a = await aluno({ lembreteHora: '18:00', ultimoDiaEstudo: '2026-11-18' });
+    await b.db.insert(pushInscricoes).values({ usuarioId: a.id, endpoint: `https://push.exemplo.com/v${a.id}`, p256dh: 'k', auth: 'a' });
+    const { e, enviados } = enviadorFalso();
+    await enviarLembretes(b.db, e, new Date('2026-11-20T18:00:00-03:00'));
+    expect(JSON.parse(enviados[0]!.payload)).toMatchObject({ titulo: 'A Capi sentiu sua falta', url: '/aprender' });
+    enviados.length = 0;
+    const r = await enviarLembretes(b.db, e, new Date('2026-11-22T18:00:00-03:00'));
+    expect(r.candidatos).toBe(1);
+    expect(enviados).toHaveLength(0);
+  });
+});
+
+describe('e-mail de volta (3, 7 e 14 dias sem estudar)', () => {
+  it('só quem ligou os lembretes e está num dos marcos; falha de um não para os outros', async () => {
+    await b.db.update(usuarios).set({ lembreteHora: null });
+    const agora = new Date('2026-11-25T10:00:00-03:00');
+    const tres = await aluno({ lembreteHora: '19:00', ultimoDiaEstudo: '2026-11-22' });
+    const sete = await aluno({ lembreteHora: '19:00', ultimoDiaEstudo: '2026-11-18' });
+    await aluno({ lembreteHora: '19:00', ultimoDiaEstudo: '2026-11-21' }); // 4 dias
+    await aluno({ lembreteHora: null, ultimoDiaEstudo: '2026-11-22' }); // sem lembrete
+    await aluno({ lembreteHora: '19:00', notificacoes: false, ultimoDiaEstudo: '2026-11-22' });
+    await aluno({ lembreteHora: '19:00', acesso: false, ultimoDiaEstudo: '2026-11-22' });
+    const enviados: { para: string; assunto: string; texto: string }[] = [];
+    const email = {
+      async enviar(m: { para: string; assunto: string; html: string; texto: string }) {
+        if (m.para === sete.email) throw new Error('caixa cheia');
+        enviados.push(m);
+      },
+    };
+    const r = await enviarEmailsVolta(b.db, { email, appUrl: 'https://app.x' }, agora);
+    expect(r).toEqual({ candidatos: 2, enviados: 1, falhas: 1 });
+    expect(enviados[0]).toMatchObject({ para: tres.email, assunto: 'Faz 3 dias que você não estuda' });
+    expect(enviados[0]!.texto).toContain('https://app.x/configuracoes');
+    expect(await enviarEmailsVolta(b.db, { email: null, appUrl: 'x' }, agora)).toEqual({ desligado: 'e-mail não configurado' });
+  });
 });
 
 describe('backup e agendamento', () => {
@@ -281,6 +318,7 @@ describe('backup e agendamento', () => {
       'limpar-sessoes': '0 3 * * *',
       backup: '30 3 * * *',
       'enviar-comunicacoes': '* * * * *',
+      'email-volta': '0 10 * * *',
       alertas: '*/15 * * * *',
     });
     expect(jobs.map((j) => j.nome)).toEqual(JOBS_WORKER.map((j) => j.nome));

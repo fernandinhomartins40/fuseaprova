@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { AREA_DO_PAPEL, NOMES_PAPEL, PAPEIS, podeEstudar, podeGerirConteudo, podeGerirNegocio } from './dominio.js';
-import { avisoEmail, botaoEmail, CORES_EMAIL, emailComunicacao, escHtml, layoutEmail, notaEmail, paragrafosHtml, reciboEmail } from './email.js';
+import { avisoEmail, botaoEmail, CORES_EMAIL, emailComunicacao, emailVolta, escHtml, layoutEmail, notaEmail, paragrafosHtml, reciboEmail } from './email.js';
 import {
   AprovarManualEntrada,
   AprovarManualPedidoEntrada,
@@ -137,6 +137,23 @@ describe('e-mail (layout compartilhado)', () => {
     expect(e.html).toContain('https://app.x/aprender');
     expect(e.texto).toContain('https://app.x/configuracoes');
     expect(emailComunicacao({ nome: 'Ana', assunto: 'a', mensagem: 'b', link: '/liga', appUrl: 'https://app.x' }).html).toContain('https://app.x/liga');
+  });
+
+  it('e-mail de volta: tempo, revisões, prova e como deixar de receber', () => {
+    const b = { nome: 'Marina Souza', revisoes: 0, diasParaProva: null, appUrl: 'https://app.x/' };
+    const tres = emailVolta({ ...b, dias: 3, revisoes: 1, diasParaProva: 40 });
+    expect(tres.assunto).toBe('Faz 3 dias que você não estuda');
+    expect(tres.texto).toContain('Olá, Marina!');
+    expect(tres.texto).toContain('1 erro está esperando revisão');
+    expect(tres.texto).toContain('Faltam 40 dias para a prova.');
+    expect(tres.texto).toContain('https://app.x/aprender');
+    expect(tres.html).toContain('https://app.x/configuracoes');
+    expect(emailVolta({ ...b, dias: 7, revisoes: 4 }).assunto).toBe('Faz uma semana que você não estuda');
+    expect(emailVolta({ ...b, dias: 7, revisoes: 4 }).texto).toContain('4 erros estão esperando');
+    const q = emailVolta({ ...b, dias: 14, diasParaProva: 0 });
+    expect(q.assunto).toBe('Faz 2 semanas que você não estuda');
+    expect(q.texto).toContain('Seu progresso continua guardado');
+    expect(q.texto).not.toContain('Faltam');
   });
 
   it('usa a logo e a Capi do próprio domínio, o botão turquesa e o recibo da marca', () => {
