@@ -108,6 +108,8 @@ export const CenaGancho: React.FC<PropsCena> = ({ falas, duracao }) => {
       <Efeito nome="whoosh" em={a.ini - 14} volume={0.3} />
       <Efeito nome="pop" em={em(a, 0.25) + 6} volume={0.5} />
       <Efeito nome="whoosh" em={em(a, 0.62)} volume={0.25} />
+      {/* crédito exigido pela licença ODbL dos dados do mapa */}
+      <div style={{ position: 'absolute', right: 70, top: 1615, fontFamily: fonte.corpo, fontWeight: 700, fontSize: 19, color: 'rgba(255,255,255,0.55)' }}>Mapa: © OpenStreetMap contributors</div>
       <Aviso />
     </Mapa>
   );
