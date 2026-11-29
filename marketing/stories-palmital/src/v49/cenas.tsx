@@ -1,5 +1,5 @@
 import React from 'react';
-import { AbsoluteFill, interpolate, random, useCurrentFrame } from 'remotion';
+import { AbsoluteFill, interpolate, useCurrentFrame } from 'remotion';
 import { Aviso, Em, limita, PropsCena } from '../comum';
 import { Efeito, useMola } from '../componentes';
 import { cores } from '../contagem';
@@ -9,139 +9,153 @@ import { cor, fonte } from '../tema';
 import { Cartao } from '../v7/cenas';
 import { FundoVivo } from '../vivo';
 
-// V49 · "Plantão" — a TV antiga liga com chiado e entra o PLANTÃO: saiu o concurso da Prefeitura de Palmital;
+// V49 · "Plantão" — a TV de tela plana liga na vinheta do PLANTÃO e corta para o jornal: saiu o concurso da Prefeitura de Palmital;
 // três cartas viram com o jeito de se preparar; o celular gira com as telas reais; o cartão gira e solta as 6 parcelas.
 // Voz Lucas. Paleta: azul-marinho de estúdio com o vermelho do plantão.
 
 const VERMELHO = '#E5262B';
 
-/** Estúdio: marinho com uma luz que deriva, grade em perspectiva no chão e partículas subindo. */
-const Estudio: React.FC<{ luz?: string; children?: React.ReactNode }> = ({ luz = 'rgba(229,38,43,0.45)', children }) => {
+/** Estúdio: marinho limpo com uma luz que deriva devagar e vinheta nas bordas. */
+const Estudio: React.FC<{ luz?: string; children?: React.ReactNode }> = ({ luz = 'rgba(229,38,43,0.35)', children }) => {
   const frame = useCurrentFrame();
-  const lx = 540 + Math.sin(frame / 45) * 260;
+  const lx = 540 + Math.sin(frame / 60) * 200;
   return (
-    <AbsoluteFill style={{ background: 'linear-gradient(180deg, #0A1230 0%, #14215A 55%, #070C22 100%)', overflow: 'hidden' }}>
-      <div style={{ position: 'absolute', left: lx - 700, top: 500, width: 1400, height: 1400, borderRadius: '50%', background: `radial-gradient(circle, ${luz} 0%, transparent 62%)` }} />
-      <svg width="1080" height="1920" style={{ position: 'absolute', inset: 0, opacity: 0.22 }}>
-        {Array.from({ length: 13 }, (_, i) => (
-          <line key={`v${i}`} x1={540 + (i - 6) * 40} y1={1180} x2={540 + (i - 6) * 260} y2={1920} stroke="#7FA7FF" strokeWidth={2} />
-        ))}
-        {Array.from({ length: 8 }, (_, i) => {
-          const z = ((i / 8 + frame / 240) % 1) ** 2;
-          return <line key={`h${i}`} x1={0} y1={1180 + z * 740} x2={1080} y2={1180 + z * 740} stroke="#7FA7FF" strokeWidth={2} />;
-        })}
-      </svg>
-      {Array.from({ length: 22 }, (_, i) => {
-        const y = 1920 - ((frame * (1 + random(`v${i}`) * 2) + random(`y${i}`) * 1920) % 2000);
-        return <div key={i} style={{ position: 'absolute', left: random(`x${i}`) * 1080, top: y, width: 6, height: 6, borderRadius: '50%', background: '#fff', opacity: 0.15 + random(`o${i}`) * 0.35 }} />;
-      })}
+    <AbsoluteFill style={{ background: 'linear-gradient(180deg, #0A1230 0%, #13205A 55%, #070C22 100%)', overflow: 'hidden' }}>
+      <div style={{ position: 'absolute', left: lx - 700, top: 560, width: 1400, height: 1400, borderRadius: '50%', background: `radial-gradient(circle, ${luz} 0%, transparent 62%)` }} />
+      <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(0,0,0,0.45) 100%)' }} />
       {children}
     </AbsoluteFill>
   );
 };
 
-/** Pílula de informação com ícone redondo; entra com mola no quadro `em`. */
-const Pilula: React.FC<{ texto: string; em: number; marca?: string; icone: React.ReactNode }> = ({ texto, em: t0, marca = VERMELHO, icone }) => {
-  const p = useMola(t0, { damping: 12, stiffness: 170 });
+/* O plantão de verdade: TV de tela plana, vinheta, estúdio, tarja e letreiro ------- */
+const LETREIRO = 'SAIU O CONCURSO DA PREFEITURA DE PALMITAL   •   49 CARGOS   •   INSCRIÇÕES ATÉ 27/12   •   PROVA EM 21/02   •   ';
+const W = 952;
+const H = 536;
+const sai = { ...limita, easing: (x: number) => 1 - (1 - x) ** 3 };
+
+/** Vinheta do plantão: vermelho com faixas de luz cruzando e a palavra que se fecha no centro. */
+const Vinheta: React.FC<{ f: number }> = ({ f }) => {
+  const esp = interpolate(f, [0, 16], [60, 10], sai);
+  const esc = interpolate(f, [0, 16], [1.25, 1], sai);
   return (
-    <div style={{ display: 'flex', alignItems: 'center', gap: 16, padding: '14px 30px 14px 14px', borderRadius: 999, background: 'linear-gradient(180deg, #FFFFFF, #EEF1F7)', boxShadow: 'inset 0 -5px 0 rgba(0,0,0,0.07), 0 18px 34px rgba(0,0,0,0.4)', transform: `scale(${interpolate(p, [0, 1], [0.4, 1])}) translateY(${(1 - p) * 60}px)`, opacity: Math.min(1, p * 2.5) }}>
-      <div style={{ width: 64, height: 64, borderRadius: '50%', background: `radial-gradient(circle at 35% 30%, ${marca}CC, ${marca})`, boxShadow: 'inset 0 -4px 0 rgba(0,0,0,0.2)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>{icone}</div>
-      <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 50, lineHeight: 1, color: cor.tinta, whiteSpace: 'nowrap', paddingTop: 6 }}>{texto}</div>
-    </div>
-  );
-};
-
-const ic = (d: string) => (
-  <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
-    <path d={d} />
-  </svg>
-);
-const ICONE = {
-  pessoas: ic('M16 20v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 10a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 20v-2a4 4 0 0 0-3-3.9M16 2.1a4 4 0 0 1 0 7.8'),
-  calendario: ic('M3 5h18v16H3zM16 3v4M8 3v4M3 10h18'),
-  lapis: ic('M4 20h4L20 8l-4-4L4 16zM14 6l4 4'),
-};
-
-/* A TV de tubo ---------------------------------------------------------------- */
-const TICKER = 'SAIU O CONCURSO DA PREFEITURA DE PALMITAL  •  49 CARGOS  •  INSCRIÇÕES ATÉ 27/12  •  PROVA EM 21/02  •  ';
-
-const Tela: React.FC<{ liga: number }> = ({ liga }) => {
-  const frame = useCurrentFrame();
-  const f = frame - liga;
-  const linha = interpolate(f, [0, 3, 7], [0, 0.012, 1], limita);
-  const chiado = f >= 4 && f < 16;
-  const pulso = 1 + Math.sin(f / 6) * 0.015;
-  return (
-    <div style={{ position: 'absolute', inset: 0, borderRadius: 46, overflow: 'hidden', background: '#0B0D10' }}>
-      {f >= 0 && (
-        <div style={{ position: 'absolute', inset: 0, transform: `scaleY(${linha})`, background: f < 4 ? '#fff' : 'transparent' }}>
-          {chiado && (
-            <div style={{ position: 'absolute', inset: 0, background: `repeating-radial-gradient(circle at ${random(`cx${f}`) * 600}px ${random(`cy${f}`) * 440}px, #E8E8E8 0 1px, #3A3A3A 2px 3px, #9A9A9A 4px 5px)` }} />
-          )}
-          {f >= 16 && (
-            <div style={{ position: 'absolute', inset: 0, background: `radial-gradient(circle at 50% 40%, #FF4A4F, ${VERMELHO} 45%, #7A0B10)` }}>
-              <div style={{ position: 'absolute', left: 26, top: 22, display: 'flex', alignItems: 'center', gap: 10, fontFamily: fonte.corpo, fontWeight: 900, fontSize: 26, letterSpacing: 3, color: '#fff' }}>
-                <div style={{ width: 18, height: 18, borderRadius: '50%', background: '#fff', opacity: Math.floor(f / 12) % 2 ? 0.25 : 1 }} />
-                AO VIVO
-              </div>
-              <div style={{ position: 'absolute', left: 0, right: 0, top: 104, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 104, lineHeight: 1, color: '#fff', letterSpacing: 2, textShadow: '0 8px 0 rgba(0,0,0,0.25)', transform: `scale(${interpolate(f, [16, 26], [1.6, 1], limita) * pulso})` }}>
-                PLANTÃO
-              </div>
-              <div style={{ position: 'absolute', left: 0, right: 0, top: 236, textAlign: 'center', fontFamily: fonte.corpo, fontWeight: 900, fontSize: 30, letterSpacing: 2, color: 'rgba(255,255,255,0.92)', opacity: interpolate(f, [24, 32], [0, 1], limita) }}>
-                PREFEITURA DE PALMITAL
-              </div>
-              <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 74, background: '#0E0F14', borderTop: `5px solid ${cor.ouro}`, overflow: 'hidden' }}>
-                <div style={{ position: 'absolute', left: 0, top: 14, whiteSpace: 'nowrap', fontFamily: fonte.corpo, fontWeight: 900, fontSize: 34, color: cor.ouro, transform: `translateX(${600 - (f - 16) * 7}px)` }}>
-                  {TICKER.repeat(3)}
-                </div>
-              </div>
-            </div>
-          )}
-        </div>
-      )}
-      {/* linhas de varredura, vinheta do tubo e reflexo do vidro */}
-      <div style={{ position: 'absolute', inset: 0, background: 'repeating-linear-gradient(180deg, rgba(0,0,0,0.16) 0 2px, transparent 2px 5px)', transform: `translateY(${(frame % 5) * 1}px)` }} />
-      <div style={{ position: 'absolute', inset: 0, borderRadius: 46, boxShadow: 'inset 0 0 70px 18px rgba(0,0,0,0.65)' }} />
-      <div style={{ position: 'absolute', left: -40, top: -120, width: 420, height: 320, borderRadius: '50%', background: 'linear-gradient(160deg, rgba(255,255,255,0.28), transparent 60%)', transform: 'rotate(-18deg)' }} />
-    </div>
-  );
-};
-
-const TV: React.FC<{ entra: number; liga: number }> = ({ entra, liga }) => {
-  const frame = useCurrentFrame();
-  const p = useMola(entra, { damping: 12, stiffness: 120 });
-  const balanco = Math.sin(frame / 26) * 1.5;
-  const knob = (giro: number) => (
-    <div style={{ width: 84, height: 84, borderRadius: '50%', background: 'radial-gradient(circle at 35% 30%, #F5F1E8, #B9B2A2 60%, #6E6758)', boxShadow: 'inset 0 -4px 6px rgba(0,0,0,0.35), 0 6px 10px rgba(0,0,0,0.45)', position: 'relative', transform: `rotate(${giro}deg)` }}>
-      <div style={{ position: 'absolute', left: 38, top: 8, width: 8, height: 26, borderRadius: 4, background: '#3A352C' }} />
-    </div>
-  );
-  return (
-    <div style={{ position: 'relative', width: 820, height: 640, transform: `scale(${interpolate(p, [0, 1], [0.55, 1])}) translateY(${(1 - p) * 500}px) rotate(${(1 - p) * -10 + balanco}deg)`, opacity: Math.min(1, p * 2) }}>
-      {/* antenas */}
-      {[-1, 1].map((l) => (
-        <div key={l} style={{ position: 'absolute', left: 405, top: -150, width: 8, height: 190, borderRadius: 4, background: 'linear-gradient(90deg, #8E939C, #E8EBF0, #8E939C)', transformOrigin: '50% 100%', transform: `rotate(${l * (28 + Math.sin(frame / 18 + l) * 3)}deg)` }}>
-          <div style={{ position: 'absolute', left: -8, top: -14, width: 24, height: 24, borderRadius: '50%', background: 'radial-gradient(circle at 35% 30%, #fff, #9AA0AA)' }} />
-        </div>
+    <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 50%, #F0353B 0%, #B5101A 55%, #5E0509 100%)', overflow: 'hidden' }}>
+      {[0, 1, 2].map((i) => (
+        <div key={i} style={{ position: 'absolute', top: -100, height: H + 200, width: 60 + i * 40, left: interpolate(f, [i * 3, 22 + i * 3], [-300, W + 200]), background: 'linear-gradient(90deg, transparent, rgba(255,255,255,0.55), transparent)', transform: 'skewX(-24deg)' }} />
       ))}
-      <div style={{ position: 'absolute', left: 340, top: 10, width: 140, height: 50, borderRadius: '70px 70px 0 0', background: 'linear-gradient(180deg, #4A4F5A, #23262D)' }} />
-      {/* gabinete */}
-      <div style={{ position: 'absolute', left: 0, top: 50, width: 820, height: 560, borderRadius: 64, background: 'linear-gradient(160deg, #F2543F 0%, #C4271F 45%, #7E1210 100%)', boxShadow: 'inset 0 4px 0 rgba(255,255,255,0.35), inset 0 -12px 0 rgba(0,0,0,0.25), 0 60px 90px rgba(0,0,0,0.55)' }}>
-        <div style={{ position: 'absolute', left: 34, top: 34, width: 600, height: 492, borderRadius: 54, background: 'linear-gradient(180deg, #2B2E35, #121419)', boxShadow: 'inset 0 6px 14px rgba(0,0,0,0.7)', padding: 24 }}>
-          <div style={{ position: 'relative', width: '100%', height: '100%' }}>
-            <Tela liga={liga} />
+      <div style={{ position: 'absolute', left: 0, right: 0, top: H / 2 + 70, height: 6, background: '#fff', transform: `scaleX(${interpolate(f, [2, 14], [0, 1], sai)})`, opacity: 0.9 }} />
+      <div style={{ position: 'absolute', left: 0, right: 0, top: H / 2 - 92, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 150, lineHeight: 1, letterSpacing: esp, color: '#fff', transform: `scale(${esc})`, opacity: interpolate(f, [2, 8], [0, 1], limita), textShadow: '0 10px 30px rgba(0,0,0,0.35)' }}>
+        PLANTÃO
+      </div>
+    </div>
+  );
+};
+
+/** O estúdio do jornal: telão de LED ao fundo, o edital com o carimbo de publicado, tarja e letreiro. */
+const Jornal: React.FC<{ f: number }> = ({ f }) => {
+  const frame = useCurrentFrame();
+  const doc = interpolate(f, [4, 20], [0, 1], sai);
+  const carimbo = interpolate(f, [26, 32], [2.4, 1], sai);
+  const tarja = interpolate(f, [10, 22], [0, 1], sai);
+  const barra = interpolate(f, [16, 30], [0, 1], sai);
+  const sub = interpolate(f, [26, 38], [0, 1], sai);
+  const varre = ((frame % 120) / 120) * (W + 600) - 300;
+  return (
+    <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, #0B1E4F 0%, #0F2F78 60%, #081638 100%)', overflow: 'hidden' }}>
+      {/* telão de LED: painéis com uma luz que varre */}
+      <div style={{ position: 'absolute', left: 0, top: 0, width: W, height: 360, display: 'grid', gridTemplateColumns: 'repeat(6, 1fr)', gap: 6, padding: 6, opacity: 0.55 }}>
+        {Array.from({ length: 18 }, (_, i) => (
+          <div key={i} style={{ borderRadius: 4, background: `linear-gradient(180deg, rgba(77,141,255,${0.18 + (i % 3) * 0.06}), rgba(20,60,160,0.12))` }} />
+        ))}
+      </div>
+      <div style={{ position: 'absolute', top: 0, height: 360, left: varre, width: 220, background: 'linear-gradient(90deg, transparent, rgba(140,190,255,0.25), transparent)', transform: 'skewX(-18deg)' }} />
+      {/* o edital */}
+      <div style={{ position: 'absolute', left: 92, top: 74, width: 210, height: 270, borderRadius: 10, background: '#FBFAF6', boxShadow: '0 20px 40px rgba(0,0,0,0.45)', padding: '22px 20px', transform: `translateY(${(1 - doc) * 60}px) rotate(${-6 + Math.sin(frame / 30) * 1.2}deg)`, opacity: doc }}>
+        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 30, color: cor.tinta, textAlign: 'center' }}>EDITAL</div>
+        <div style={{ fontFamily: fonte.corpo, fontWeight: 800, fontSize: 13, color: cor.muted, textAlign: 'center', marginBottom: 12 }}>Prefeitura de Palmital</div>
+        {[1, 0.9, 1, 0.75, 1, 0.85, 0.6].map((w, i) => (
+          <div key={i} style={{ height: 8, width: `${w * 100}%`, borderRadius: 4, background: '#D9D5CB', marginBottom: 10 }} />
+        ))}
+        <div style={{ position: 'absolute', left: 16, top: 150, padding: '4px 12px', border: '5px solid #D21F26', borderRadius: 8, color: '#D21F26', fontFamily: fonte.display, fontWeight: 800, fontSize: 30, transform: `rotate(-14deg) scale(${carimbo})`, opacity: f >= 26 ? 0.92 : 0, background: 'rgba(251,250,246,0.6)' }}>
+          PUBLICADO
+        </div>
+      </div>
+      <div style={{ position: 'absolute', left: 370, top: 118, opacity: doc, transform: `translateX(${(1 - doc) * 40}px)` }}>
+        <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 24, letterSpacing: 5, color: cor.ouro }}>CONCURSO PÚBLICO</div>
+        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 66, lineHeight: 1.02, color: '#fff', marginTop: 8 }}>
+          Prefeitura
+          <br />
+          de Palmital
+        </div>
+      </div>
+      {/* selos de canto: ao vivo e hora */}
+      <div style={{ position: 'absolute', left: 22, top: 20, display: 'flex', alignItems: 'center', gap: 8, padding: '6px 14px', borderRadius: 6, background: VERMELHO, fontFamily: fonte.corpo, fontWeight: 900, fontSize: 20, letterSpacing: 2, color: '#fff' }}>
+        <div style={{ width: 12, height: 12, borderRadius: '50%', background: '#fff', opacity: Math.floor(frame / 15) % 2 ? 0.3 : 1 }} />
+        AO VIVO
+      </div>
+      <div style={{ position: 'absolute', right: 22, top: 20, padding: '6px 14px', borderRadius: 6, background: 'rgba(0,0,0,0.45)', fontFamily: fonte.corpo, fontWeight: 900, fontSize: 20, letterSpacing: 2, color: '#fff' }}>12:00</div>
+      {/* tarja: PLANTÃO + manchete + linha fina */}
+      <div style={{ position: 'absolute', left: 0, top: 372, width: W }}>
+        <div style={{ display: 'flex', alignItems: 'stretch', height: 72 }}>
+          <div style={{ display: 'flex', alignItems: 'center', padding: '4px 22px 0', background: VERMELHO, fontFamily: fonte.display, fontWeight: 800, fontSize: 34, color: '#fff', transform: `translateX(${(tarja - 1) * 260}px)`, zIndex: 1 }}>PLANTÃO</div>
+          <div style={{ flex: 1, display: 'flex', alignItems: 'center', padding: '4px 22px 0', background: '#fff', clipPath: `inset(0 ${(1 - barra) * 100}% 0 0)`, fontFamily: fonte.display, fontWeight: 800, fontSize: 33, color: cor.tinta, whiteSpace: 'nowrap', overflow: 'hidden' }}>
+            Saiu o concurso da Prefeitura de Palmital
           </div>
         </div>
-        <div style={{ position: 'absolute', left: 660, top: 60, width: 130, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 34 }}>
-          {knob(interpolate(frame, [liga - 10, liga], [-120, 30], limita))}
-          {knob(-40 + Math.sin(frame / 40) * 4)}
-          <div style={{ width: 104, height: 170, borderRadius: 18, background: 'repeating-linear-gradient(180deg, #5A0E0C 0 8px, #9D1D18 8px 16px)', boxShadow: 'inset 0 3px 8px rgba(0,0,0,0.5)' }} />
+        <div style={{ display: 'inline-block', padding: '7px 22px', background: '#0A1A44', fontFamily: fonte.corpo, fontWeight: 800, fontSize: 24, color: '#fff', opacity: sub, transform: `translateY(${(1 - sub) * -20}px)` }}>
+          49 cargos · Inscrições até 27/12 · Prova em 21/02
         </div>
-        <div style={{ position: 'absolute', left: 0, right: 0, top: 0, height: 60, borderRadius: '64px 64px 0 0', background: 'linear-gradient(180deg, rgba(255,255,255,0.22), transparent)' }} />
       </div>
-      {[150, 600].map((x) => (
-        <div key={x} style={{ position: 'absolute', left: x, top: 600, width: 70, height: 40, background: 'linear-gradient(180deg, #3A3D45, #15171C)', clipPath: 'polygon(15% 0, 85% 0, 100% 100%, 0 100%)' }} />
-      ))}
+      {/* letreiro */}
+      <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 44, background: '#05091A', borderTop: `3px solid ${cor.ouro}`, overflow: 'hidden', display: 'flex' }}>
+        <div style={{ flex: 'none', zIndex: 1, padding: '0 14px', display: 'flex', alignItems: 'center', background: cor.ouro, fontFamily: fonte.corpo, fontWeight: 900, fontSize: 20, letterSpacing: 2, color: cor.tinta }}>ÚLTIMAS</div>
+        <div style={{ whiteSpace: 'nowrap', fontFamily: fonte.corpo, fontWeight: 900, fontSize: 22, lineHeight: '41px', color: '#fff', transform: `translateX(${W - f * 5}px)` }}>{LETREIRO.repeat(3)}</div>
+      </div>
+    </div>
+  );
+};
+
+/** Tela da TV: apagada, liga num clarão, roda a vinheta e corta para o estúdio com uma cortina branca. */
+const Transmissao: React.FC<{ liga: number }> = ({ liga }) => {
+  const frame = useCurrentFrame();
+  const f = frame - liga;
+  const CORTE = 34;
+  const cortina = interpolate(f, [CORTE - 6, CORTE + 6], [-1, 1], limita);
+  return (
+    <div style={{ position: 'absolute', inset: 0, background: '#050608', overflow: 'hidden' }}>
+      {f >= 0 && f < CORTE && <Vinheta f={f} />}
+      {f >= CORTE && <Jornal f={f - CORTE} />}
+      {f >= CORTE - 6 && f <= CORTE + 6 && <div style={{ position: 'absolute', top: 0, bottom: 0, width: W * 1.2, left: cortina * W * 1.1 - W * 0.1, background: 'linear-gradient(90deg, transparent, #fff 25%, #fff 75%, transparent)', transform: 'skewX(-18deg)' }} />}
+      {f >= 0 && <div style={{ position: 'absolute', inset: 0, background: '#fff', opacity: interpolate(f, [0, 6], [0.9, 0], limita) }} />}
+    </div>
+  );
+};
+
+/** TV de tela plana: moldura fina, reflexo no vidro e pé de alumínio. */
+const TV: React.FC<{ entra: number; liga: number }> = ({ entra, liga }) => {
+  const frame = useCurrentFrame();
+  const p = useMola(entra, { damping: 15, stiffness: 120 });
+  return (
+    <div style={{ position: 'relative', width: W + 28, transform: `perspective(2000px) translateY(${(1 - p) * 300 + Math.sin(frame / 40) * 4}px) rotateX(${(1 - p) * 30}deg) scale(${interpolate(p, [0, 1], [0.85, 1])})`, opacity: Math.min(1, p * 2) }}>
+      <div style={{ position: 'relative', width: W + 28, height: H + 28, padding: 14, borderRadius: 18, background: 'linear-gradient(180deg, #1C1F26, #0A0B0E)', boxShadow: '0 0 0 2px #2E323B, 0 50px 90px rgba(0,0,0,0.6)' }}>
+        <div style={{ position: 'relative', width: W, height: H, borderRadius: 4, overflow: 'hidden' }}>
+          <Transmissao liga={liga} />
+          <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(125deg, rgba(255,255,255,0.10) 0%, transparent 35%)' }} />
+        </div>
+      </div>
+      <div style={{ width: 150, height: 34, margin: '0 auto', background: 'linear-gradient(90deg, #5A5F69, #B9BEC8, #5A5F69)' }} />
+      <div style={{ width: 380, height: 14, margin: '0 auto', borderRadius: 8, background: 'linear-gradient(90deg, #5A5F69, #C9CED8, #5A5F69)', boxShadow: '0 16px 26px rgba(0,0,0,0.5)' }} />
+    </div>
+  );
+};
+
+/** Dado do concurso: número grande e legenda, num cartão branco alinhado. */
+const Dado: React.FC<{ valor: string; legenda: string; em: number; marca: string }> = ({ valor, legenda, em: t0, marca }) => {
+  const p = useMola(t0, { damping: 13, stiffness: 170 });
+  return (
+    <div style={{ width: 300, padding: '24px 0 18px', borderRadius: 30, background: 'linear-gradient(180deg, #FFFFFF, #EEF1F7)', borderTop: `8px solid ${marca}`, boxShadow: '0 20px 40px rgba(0,0,0,0.4)', textAlign: 'center', transform: `translateY(${(1 - p) * 120}px) scale(${interpolate(p, [0, 1], [0.7, 1])})`, opacity: Math.min(1, p * 2.5) }}>
+      <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 76, lineHeight: 1, color: cor.tinta }}>{valor}</div>
+      <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 26, letterSpacing: 2, color: marca, marginTop: 6 }}>{legenda}</div>
     </div>
   );
 };
@@ -149,26 +163,24 @@ const TV: React.FC<{ entra: number; liga: number }> = ({ entra, liga }) => {
 /* 1. Plantão: saiu o concurso ------------------------------------------------- */
 export const CenaGancho: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
+  const liga = a.ini + 4;
   return (
     <Estudio>
       <Cabeca texto="Saiu o / *concurso!*" em={a.ini} tamanho={128} faixa={VERMELHO} corFaixa={cor.branco} />
-      <Em y={740}>
-        <div style={{ transform: 'scale(0.88)', transformOrigin: '50% 0' }}>
-          <TV entra={a.ini - 8} liga={a.ini + 6} />
-        </div>
+      <Em y={690}>
+        <TV entra={a.ini - 10} liga={liga} />
       </Em>
-      <div style={{ position: 'absolute', left: 0, top: 1350, width: 1080, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 22 }}>
-        <div style={{ display: 'flex', gap: 22 }}>
-          <Pilula texto="49 cargos" em={em(a, 0.5)} icone={ICONE.pessoas} />
-          <Pilula texto="Prova 21/02" em={em(a, 0.82)} icone={ICONE.lapis} marca={cor.laranjaVivo} />
-        </div>
-        <Pilula texto="Inscrições até 27/12" em={em(a, 0.95)} icone={ICONE.calendario} marca={cor.azul} />
+      <div style={{ position: 'absolute', left: 0, top: 1380, width: 1080, display: 'flex', justifyContent: 'center', gap: 30 }}>
+        <Dado valor="49" legenda="CARGOS" em={em(a, 0.5)} marca={VERMELHO} />
+        <Dado valor="27/12" legenda="INSCRIÇÕES" em={em(a, 0.68)} marca={cor.azul} />
+        <Dado valor="21/02" legenda="PROVA" em={em(a, 0.86)} marca={cor.laranjaVivo} />
       </div>
-      <Efeito nome="whoosh" em={a.ini - 8} volume={0.35} />
-      <Efeito nome="ding" em={a.ini + 22} volume={0.5} />
+      <Efeito nome="whoosh" em={a.ini - 10} volume={0.35} />
+      <Efeito nome="whoosh" em={liga} volume={0.4} />
+      <Efeito nome="ding" em={liga + 12} volume={0.5} />
       <Efeito nome="pop" em={em(a, 0.5)} volume={0.4} />
-      <Efeito nome="pop" em={em(a, 0.82)} volume={0.4} />
-      <Efeito nome="pop" em={em(a, 0.95)} volume={0.4} />
+      <Efeito nome="pop" em={em(a, 0.68)} volume={0.4} />
+      <Efeito nome="pop" em={em(a, 0.86)} volume={0.4} />
       <Aviso />
     </Estudio>
   );
@@ -189,7 +201,7 @@ const Carta: React.FC<{ i: number; em: number }> = ({ i, em: t0 }) => {
   const giro = interpolate(p, [0, 1], [180, 0]);
   const frente = giro < 90;
   return (
-    <div style={{ width: 300, height: 450, transform: `perspective(1400px) rotateY(${giro}deg) translateY(${Math.sin(frame / 20 + i * 2) * 10 + (1 - p) * -120}px) rotate(${(i - 1) * 4}deg)`, opacity: Math.min(1, p * 3) }}>
+    <div style={{ width: 300, height: 450, transform: `perspective(1400px) rotateY(${giro}deg) translateY(${Math.sin(frame / 20 + i * 2) * 10 + (1 - p) * -120}px)`, opacity: Math.min(1, p * 3) }}>
       {frente ? (
         <div style={{ position: 'relative', width: '100%', height: '100%', borderRadius: 40, background: 'linear-gradient(180deg, #FFFFFF, #EEF1F7)', boxShadow: 'inset 0 -8px 0 rgba(0,0,0,0.06), 0 40px 60px rgba(0,0,0,0.45)', display: 'flex', flexDirection: 'column', alignItems: 'center', paddingTop: 50 }}>
           <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 28, letterSpacing: 4, color: cor.muted }}>PASSO {i + 1}</div>
@@ -212,7 +224,7 @@ const Carta: React.FC<{ i: number; em: number }> = ({ i, em: t0 }) => {
   );
 };
 
-/** Barra até a prova: enche um terço a cada passo falado; a bandeira de 21/02 espera no fim. */
+/** Barra até a prova: enche um terço a cada passo falado, de "hoje" até "prova 21/02". */
 const Progresso: React.FC<{ quando: number[] }> = ({ quando }) => {
   const frame = useCurrentFrame();
   const enche = interpolate(frame, [quando[0], quando[0] + 12, quando[1], quando[1] + 12, quando[2], quando[2] + 12], [0, 1 / 3, 1 / 3, 2 / 3, 2 / 3, 1], limita);
@@ -225,11 +237,10 @@ const Progresso: React.FC<{ quando: number[] }> = ({ quando }) => {
           <div key={k} style={{ position: 'absolute', left: `${(k / 3) * 100}%`, top: -8, width: 6, height: 60, borderRadius: 3, background: 'rgba(255,255,255,0.5)' }} />
         ))}
       </div>
-      <div style={{ position: 'absolute', right: 6, top: -112, transformOrigin: '100% 100%', transform: `rotate(${Math.sin(frame / 8) * 3}deg)` }}>
-        <div style={{ width: 8, height: 130, borderRadius: 4, background: '#E5E7EB' }} />
-        <div style={{ position: 'absolute', right: 8, top: 0, padding: '8px 16px', background: 'linear-gradient(180deg, #F87171, #DC2626)', color: '#fff', fontFamily: fonte.display, fontWeight: 800, fontSize: 32, whiteSpace: 'nowrap', boxShadow: '0 8px 16px rgba(0,0,0,0.4)' }}>Prova 21/02</div>
+      <div style={{ display: 'flex', justifyContent: 'space-between', marginTop: 18, fontFamily: fonte.corpo, fontWeight: 900, fontSize: 32, letterSpacing: 2, color: 'rgba(255,255,255,0.8)' }}>
+        <span>HOJE</span>
+        <span style={{ color: enche >= 0.99 ? '#4ADE80' : 'rgba(255,255,255,0.8)', transform: `scale(${1 + Math.max(0, Math.sin(Math.min(Math.PI, (frame - quando[2] - 12) / 5))) * 0.15})`, transformOrigin: '100% 50%' }}>PROVA 21/02</span>
       </div>
-      <div style={{ marginTop: 22, textAlign: 'center', fontFamily: fonte.corpo, fontWeight: 900, fontSize: 32, letterSpacing: 3, color: 'rgba(255,255,255,0.85)' }}>SEU CAMINHO ATÉ A PROVA</div>
     </div>
   );
 };
@@ -258,13 +269,15 @@ export const CenaPreparar: React.FC<PropsCena> = ({ falas }) => {
 };
 
 /* 3. Já vem pronto: o celular com as telas reais ------------------------------- */
-const Etiqueta: React.FC<{ texto: string; em: number; lado: 1 | -1; y: number }> = ({ texto, em: t0, lado, y }) => {
-  const frame = useCurrentFrame();
-  const p = useMola(t0, { damping: 12, stiffness: 160 });
+/** Item da coluna ao lado do celular: número, texto e um traço que liga ao aparelho. */
+const Etiqueta: React.FC<{ n: number; texto: string; em: number; y: number }> = ({ n, texto, em: t0, y }) => {
+  const p = useMola(t0, { damping: 13, stiffness: 160 });
   return (
-    <div style={{ position: 'absolute', top: y, [lado < 0 ? 'right' : 'left']: lado < 0 ? 680 : 640, transform: `translateX(${(1 - p) * lado * 300}px) translateY(${Math.sin(frame / 18 + y) * 6}px)`, opacity: Math.min(1, p * 2) }}>
-      <div style={{ padding: '18px 30px', borderRadius: 26, background: 'linear-gradient(180deg, #FFFFFF, #EEF1F7)', boxShadow: 'inset 0 -5px 0 rgba(0,0,0,0.07), 0 20px 40px rgba(0,0,0,0.45)', fontFamily: fonte.display, fontWeight: 800, fontSize: 44, lineHeight: 1.05, color: cor.tinta, whiteSpace: 'nowrap', borderLeft: lado > 0 ? `10px solid ${cor.laranjaVivo}` : undefined, borderRight: lado < 0 ? `10px solid ${cor.laranjaVivo}` : undefined }}>
-        {texto}
+    <div style={{ position: 'absolute', top: y, left: 560, display: 'flex', alignItems: 'center', transform: `translateX(${(1 - p) * 260}px)`, opacity: Math.min(1, p * 2) }}>
+      <div style={{ width: 40 * p, height: 4, borderRadius: 2, background: cor.ouro, marginRight: 14 }} />
+      <div style={{ display: 'flex', alignItems: 'center', gap: 16, width: 420, padding: '16px 20px', borderRadius: 26, background: 'linear-gradient(180deg, #FFFFFF, #EEF1F7)', boxShadow: '0 20px 40px rgba(0,0,0,0.45)' }}>
+        <div style={{ flex: 'none', width: 56, height: 56, borderRadius: 18, background: `linear-gradient(180deg, ${cor.laranjaVivo}, ${cor.laranja})`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 34, color: '#fff', paddingTop: 4 }}>{n}</div>
+        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 42, lineHeight: 1.05, color: cor.tinta, whiteSpace: 'nowrap', paddingTop: 4 }}>{texto}</div>
       </div>
     </div>
   );
@@ -278,7 +291,7 @@ export const CenaApp: React.FC<PropsCena> = ({ falas, duracao }) => {
   return (
     <Estudio luz="rgba(255,194,51,0.35)">
       <Cabeca texto="No Fuse Aprova, / *já vem pronto.*" em={a.ini} tamanho={108} faixa={cor.ouro} />
-      <div style={{ position: 'absolute', left: 540 - 195, top: 680, transform: `translateY(${(1 - cel) * 1100 + Math.sin(frame / 22) * 8}px) perspective(1600px) rotateY(${(1 - cel) * 70 + Math.sin(frame / 30) * 10}deg) rotateX(4deg)` }}>
+      <div style={{ position: 'absolute', left: 120, top: 690, transform: `translateY(${(1 - cel) * 1100 + Math.sin(frame / 22) * 8}px) perspective(1600px) rotateY(${(1 - cel) * 70 + 10 + Math.sin(frame / 30) * 6}deg) rotateX(4deg)` }}>
         <CelularApp
           largura={390}
           fim={duracao}
@@ -289,9 +302,9 @@ export const CenaApp: React.FC<PropsCena> = ({ falas, duracao }) => {
           ]}
         />
       </div>
-      <Etiqueta texto="Trilha do cargo" em={quando[0]} lado={-1} y={800} />
-      <Etiqueta texto="+10 mil questões" em={quando[1]} lado={1} y={1020} />
-      <Etiqueta texto="Simulados" em={quando[2]} lado={-1} y={1240} />
+      <Etiqueta n={1} texto="Trilha do cargo" em={quando[0]} y={840} />
+      <Etiqueta n={2} texto="+10 mil questões" em={quando[1]} y={1010} />
+      <Etiqueta n={3} texto="Simulados" em={quando[2]} y={1180} />
       <Efeito nome="whoosh" em={a.ini - 6} volume={0.35} />
       {quando.map((q) => (
         <Efeito key={q} nome="pop" em={q} volume={0.35} />

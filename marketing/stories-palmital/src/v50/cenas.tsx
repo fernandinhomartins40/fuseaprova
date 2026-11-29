@@ -8,82 +8,59 @@ import { CelularApp } from '../campanha/CelularApp';
 import { cor, fonte } from '../tema';
 import { Cartao } from '../v7/cenas';
 import { FundoVivo } from '../vivo';
+import * as OSM from './palmital';
 
-// V50 · "A rota até a prova" — o mapa se abre e o alfinete cai em Palmital; a estrada se desenha com as paradas
+// V50 · "A rota até a prova" — a câmera desce sobre o mapa real de Palmital e o alfinete cai na Praça Matriz; a estrada passa pelos pórticos
 // (inscrição até 27/12, estudo diário, prova 21/02); o celular vira o GPS; a maquininha soma 6x de R$ 32,83.
 // Voz Raquel. Paleta: verde de mapa com dourado.
 
 const OURO = '#FFC233';
 
-/** Fundo de mapa: verde profundo, curvas de nível que respiram e uma luz dourada que passeia. */
+/** Fundo: verde profundo com uma luz dourada que passeia devagar e vinheta nas bordas. */
 const Mapa: React.FC<{ children?: React.ReactNode }> = ({ children }) => {
   const frame = useCurrentFrame();
   return (
     <AbsoluteFill style={{ background: 'linear-gradient(180deg, #0B3A2C 0%, #0E5A44 55%, #06261C 100%)', overflow: 'hidden' }}>
-      <div style={{ position: 'absolute', left: 540 + Math.cos(frame / 50) * 300 - 650, top: 700 + Math.sin(frame / 40) * 120, width: 1300, height: 1300, borderRadius: '50%', background: 'radial-gradient(circle, rgba(255,194,51,0.28), transparent 60%)' }} />
-      <svg width="1080" height="1920" style={{ position: 'absolute', inset: 0 }}>
-        {Array.from({ length: 9 }, (_, k) => {
-          const cx = [200, 860, 520][k % 3];
-          const cy = [700, 1100, 1650][k % 3];
-          const r = 90 + Math.floor(k / 3) * 120 + Math.sin(frame / 30 + k) * 8;
-          const pts = Array.from({ length: 40 }, (_, i) => {
-            const a = (i / 40) * Math.PI * 2;
-            const w = 1 + Math.sin(a * 3 + k) * 0.12;
-            return `${cx + Math.cos(a) * r * 1.4 * w},${cy + Math.sin(a) * r * w}`;
-          }).join(' ');
-          return <polygon key={k} points={pts} fill="none" stroke="rgba(255,255,255,0.08)" strokeWidth={3} />;
-        })}
-      </svg>
+      <div style={{ position: 'absolute', left: 540 + Math.cos(frame / 60) * 220 - 650, top: 700 + Math.sin(frame / 50) * 100, width: 1300, height: 1300, borderRadius: '50%', background: 'radial-gradient(circle, rgba(255,194,51,0.22), transparent 60%)' }} />
+      <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(0,0,0,0.4) 100%)' }} />
       {children}
     </AbsoluteFill>
   );
 };
 
-/* 1. O mapa se abre e o alfinete cai em Palmital ------------------------------ */
-const Terreno: React.FC = () => (
-  <svg width="1200" height="1200" viewBox="0 0 1200 1200">
-    <defs>
-      <linearGradient id="v50terra" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stopColor="#B8E59A" />
-        <stop offset="0.5" stopColor="#8FD07A" />
-        <stop offset="1" stopColor="#5FB062" />
-      </linearGradient>
-    </defs>
-    <rect width="1200" height="1200" rx="60" fill="url(#v50terra)" />
-    {Array.from({ length: 14 }, (_, i) => (
-      <rect key={i} x={120 + random(`qx${i}`) * 900} y={120 + random(`qy${i}`) * 900} width={60 + random(`qw${i}`) * 90} height={50 + random(`qh${i}`) * 70} rx={10} fill={i % 3 ? '#E9F5DE' : '#F7E7C4'} opacity={0.75} />
-    ))}
-    <path d="M -20 300 C 250 380, 380 180, 620 300 S 980 520, 1220 420" fill="none" stroke="#5DB7E8" strokeWidth={46} strokeLinecap="round" />
-    <path d="M -20 300 C 250 380, 380 180, 620 300 S 980 520, 1220 420" fill="none" stroke="#9AD7F5" strokeWidth={14} strokeLinecap="round" opacity={0.7} />
-    {[
-      'M 0 760 L 1200 700',
-      'M 600 0 L 640 1200',
-      'M 120 1200 L 980 0',
-    ].map((d) => (
-      <g key={d}>
-        <path d={d} stroke="#F5F2EA" strokeWidth={30} />
-        <path d={d} stroke="#D9D2C0" strokeWidth={4} strokeDasharray="24 20" />
-      </g>
-    ))}
-    {Array.from({ length: 24 }, (_, i) => (
-      <circle key={i} cx={60 + random(`ax${i}`) * 1080} cy={60 + random(`ay${i}`) * 1080} r={18 + random(`ar${i}`) * 16} fill="#3E9A4C" opacity={0.85} />
-    ))}
+/* 1. O mapa real de Palmital: a câmera desce sobre a Praça Matriz ------------------ */
+/** Ruas de Palmital no estilo navegação noturna (dados do OpenStreetMap), centradas na Praça Matriz (840, 840). */
+const Cidade: React.FC<{ rota: number; brilho: number }> = ({ rota, brilho }) => (
+  <svg width="1680" height="1680" viewBox="0 0 1680 1680">
+    <rect width="1680" height="1680" fill="#0F3A2D" />
+    <path d={OSM.VERDE} fill="#17583F" />
+    <path d={OSM.CINZA} fill="#164536" />
+    <path d={OSM.SERVICO} fill="none" stroke="#2A5E4C" strokeWidth={4} strokeLinecap="round" strokeLinejoin="round" />
+    <path d={OSM.FERROVIA} fill="none" stroke="#6E8F82" strokeWidth={5} />
+    <path d={OSM.FERROVIA} fill="none" stroke="#0F3A2D" strokeWidth={3} strokeDasharray="10 10" />
+    <path d={OSM.RUA} fill="none" stroke="#0A2A20" strokeWidth={15} strokeLinecap="round" strokeLinejoin="round" />
+    <path d={OSM.RUA} fill="none" stroke="#3C7A63" strokeWidth={10} strokeLinecap="round" strokeLinejoin="round" />
+    <path d={OSM.PRINCIPAL} fill="none" stroke="#0A2A20" strokeWidth={22} strokeLinecap="round" strokeLinejoin="round" />
+    <path d={OSM.PRINCIPAL} fill="none" stroke="#C99A3A" strokeWidth={16} strokeLinecap="round" strokeLinejoin="round" />
+    <path d={OSM.PRACA} fill="#3FAF6E" stroke="#8FE3AE" strokeWidth={3} style={{ filter: `drop-shadow(0 0 ${12 * brilho}px rgba(143,227,174,0.9))` }} />
+    <path d={OSM.IGREJA} fill="#F4EDE0" />
+    <path d={OSM.ROTA} fill="none" stroke={OURO} strokeWidth={14} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={`${rota} 1`} style={{ filter: 'drop-shadow(0 0 10px rgba(255,194,51,0.9))' }} opacity={rota > 0 ? 1 : 0} />
   </svg>
 );
 
 const Alfinete: React.FC<{ em: number }> = ({ em: t0 }) => {
   const frame = useCurrentFrame();
-  const p = useMola(t0, { damping: 8, stiffness: 160 });
+  const p = useMola(t0, { damping: 9, stiffness: 160 });
   const f = frame - t0;
   return (
     <div style={{ position: 'relative', width: 0, height: 0 }}>
-      {[0, 14, 28].map((d) => {
-        const r = interpolate(f - 10 - d, [0, 40], [0, 1], limita);
-        return <div key={d} style={{ position: 'absolute', left: -180 * r, top: -60 * r, width: 360 * r, height: 120 * r, borderRadius: '50%', border: `6px solid rgba(255,255,255,${0.8 * (1 - r)})` }} />;
+      {[0, 16, 32].map((d) => {
+        const r = interpolate(f - 8 - d, [0, 40], [0, 1], limita);
+        return <div key={d} style={{ position: 'absolute', left: -170 * r, top: -60 * r, width: 340 * r, height: 120 * r, borderRadius: '50%', border: `5px solid rgba(255,194,51,${0.9 * (1 - r)})` }} />;
       })}
-      <div style={{ position: 'absolute', left: -50, top: -14, width: 100, height: 28, borderRadius: '50%', background: 'rgba(0,0,0,0.35)', filter: 'blur(6px)', transform: `scale(${p})` }} />
-      <div style={{ position: 'absolute', left: -75, top: -210, width: 150, height: 210, transform: `translateY(${(1 - p) * -700}px)`, opacity: f >= 0 ? 1 : 0 }}>
-        <svg width="150" height="210" viewBox="0 0 150 210">
+      <div style={{ position: 'absolute', left: -40, top: -12, width: 80, height: 24, borderRadius: '50%', background: 'rgba(0,0,0,0.45)', filter: 'blur(6px)', transform: `scale(${p})` }} />
+      <div style={{ position: 'absolute', left: -60, top: -170, width: 120, height: 170, transform: `translateY(${(1 - p) * -700}px)`, opacity: f >= 0 ? 1 : 0 }}>
+        <svg width="120" height="170" viewBox="0 0 150 210">
           <defs>
             <radialGradient id="v50pino" cx="0.35" cy="0.3" r="0.8">
               <stop offset="0" stopColor="#FF8A80" />
@@ -96,8 +73,11 @@ const Alfinete: React.FC<{ em: number }> = ({ em: t0 }) => {
           <ellipse cx="52" cy="44" rx="16" ry="10" fill="rgba(255,255,255,0.45)" transform="rotate(-30 52 44)" />
         </svg>
       </div>
-      <div style={{ position: 'absolute', left: -150, top: 30, width: 300, textAlign: 'center', opacity: interpolate(f, [12, 22], [0, 1], limita), transform: `translateY(${interpolate(f, [12, 22], [20, 0], limita)}px)` }}>
-        <span style={{ padding: '10px 26px', borderRadius: 18, background: '#fff', fontFamily: fonte.display, fontWeight: 800, fontSize: 44, color: cor.tinta, boxShadow: '0 12px 24px rgba(0,0,0,0.35)' }}>Palmital</span>
+      <div style={{ position: 'absolute', left: -200, top: 34, width: 400, display: 'flex', justifyContent: 'center', opacity: interpolate(f, [10, 20], [0, 1], limita), transform: `translateY(${interpolate(f, [10, 20], [20, 0], limita)}px)` }}>
+        <div style={{ padding: '12px 26px 10px', borderRadius: 20, background: '#fff', boxShadow: '0 14px 28px rgba(0,0,0,0.45)', textAlign: 'center' }}>
+          <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 46, lineHeight: 1, color: cor.tinta }}>Palmital</div>
+          <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 24, letterSpacing: 1, color: '#15803D', marginTop: 4 }}>Praça Matriz</div>
+        </div>
       </div>
     </div>
   );
@@ -106,94 +86,183 @@ const Alfinete: React.FC<{ em: number }> = ({ em: t0 }) => {
 export const CenaGancho: React.FC<PropsCena> = ({ falas, duracao }) => {
   const [a] = falas;
   const frame = useCurrentFrame();
-  const abre = useMola(a.ini - 10, { damping: 16, stiffness: 70 });
-  const desenha = interpolate(frame, [em(a, 0.55), em(a, 0.95)], [0, 1], limita);
+  const voo = interpolate(frame, [a.ini - 14, em(a, 0.45)], [0, 1], { ...limita, easing: (x) => 1 - (1 - x) ** 3 });
+  const rota = interpolate(frame, [em(a, 0.62), em(a, 0.98)], [0, 1], { ...limita, easing: (x) => x * x * (3 - 2 * x) });
+  const deriva = interpolate(frame, [0, duracao], [0, 1]);
+  // a câmera desce do alto, inclina como um GPS e vai girando devagar em volta da praça
+  const esc = interpolate(voo, [0, 1], [0.42, 1.18]) + deriva * 0.06;
+  const incl = interpolate(voo, [0, 1], [0, 48]);
+  const giro = interpolate(voo, [0, 1], [-35, -12]) + deriva * 8;
   return (
     <Mapa>
+      <div style={{ position: 'absolute', inset: 0, perspective: 1500, perspectiveOrigin: '540px 1150px' }}>
+        <div style={{ position: 'absolute', left: 540 - 840, top: 1150 - 840, width: 1680, height: 1680, transformOrigin: '840px 840px', transform: `rotateX(${incl}deg) rotateZ(${giro}deg) scale(${esc})`, opacity: interpolate(frame, [a.ini - 14, a.ini - 4], [0, 1], limita), WebkitMaskImage: 'radial-gradient(circle at 50% 50%, #000 38%, transparent 62%)' }}>
+          <Cidade rota={rota} brilho={interpolate(frame, [em(a, 0.2), em(a, 0.3)], [0, 1], limita)} />
+        </div>
+      </div>
+      <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, #0B3A2C 0%, rgba(11,58,44,0.85) 26%, transparent 40%, transparent 78%, rgba(6,38,28,0.92) 92%)' }} />
       <Cabeca texto="Saiu o / *edital!*" em={a.ini} tamanho={128} faixa={OURO} />
-      <div style={{ position: 'absolute', left: 540 - 600, top: 1090 - 600, width: 1200, height: 1200, transform: `perspective(1400px) rotateX(${interpolate(abre, [0, 1], [10, 52])}deg) rotateZ(${interpolate(abre, [0, 1], [-30, -12]) + Math.sin(frame / 60) * 2}deg) scale(${interpolate(abre, [0, 1], [0.3, 0.68]) + interpolate(frame, [0, duracao], [0, 0.05])})`, opacity: Math.min(1, abre * 2), filter: 'drop-shadow(0 60px 60px rgba(0,0,0,0.5))' }}>
-        <Terreno />
-        <svg width="1200" height="1200" style={{ position: 'absolute', inset: 0 }}>
-          <path d="M 600 600 C 640 480, 820 470, 860 330 S 900 120, 1000 60" fill="none" stroke={OURO} strokeWidth={22} strokeLinecap="round" strokeDasharray="1 44" pathLength={1000} strokeDashoffset={0} opacity={desenha > 0 ? 1 : 0} style={{ strokeDasharray: `${desenha * 1000} 1000` }} />
-        </svg>
+      <div style={{ position: 'absolute', left: 540, top: 1150 }}>
+        <Alfinete em={em(a, 0.25)} />
       </div>
-      <div style={{ position: 'absolute', left: 540, top: 1090 }}>
-        <Alfinete em={em(a, 0.2)} />
-      </div>
-      <Efeito nome="whoosh" em={a.ini - 10} volume={0.3} />
-      <Efeito nome="pop" em={em(a, 0.2) + 6} volume={0.5} />
-      <Efeito nome="whoosh" em={em(a, 0.55)} volume={0.25} />
+      <Efeito nome="whoosh" em={a.ini - 14} volume={0.3} />
+      <Efeito nome="pop" em={em(a, 0.25) + 6} volume={0.5} />
+      <Efeito nome="whoosh" em={em(a, 0.62)} volume={0.25} />
       <Aviso />
     </Mapa>
   );
 };
 
-/* 2. A estrada com as três paradas ------------------------------------------- */
-// estrada em perspectiva: t = 0 perto (embaixo), t = 1 longe (em cima)
-const ponto = (t: number) => ({ x: 540 + Math.sin(t * Math.PI * 2.1 + 0.3) * 250 * (1 - t * 0.55), y: 1600 - t * 820, w: 170 - t * 120 });
-
-const Estrada: React.FC<{ t: number }> = ({ t }) => {
-  const N = 80;
-  const pts = Array.from({ length: N + 1 }, (_, i) => ponto(i / N));
-  const borda = (lado: number) => pts.map((p) => `${p.x + (lado * p.w) / 2},${p.y}`);
-  const forma = [...borda(-1), ...borda(1).reverse()].join(' ');
-  const feito = pts.filter((_, i) => i / N <= t);
-  return (
-    <svg width="1080" height="1920" style={{ position: 'absolute', inset: 0 }}>
-      <defs>
-        <linearGradient id="v50asfalto" x1="0" y1="1" x2="0" y2="0">
-          <stop offset="0" stopColor="#3B4048" />
-          <stop offset="1" stopColor="#5B616B" />
-        </linearGradient>
-      </defs>
-      <polygon points={forma} fill="url(#v50asfalto)" stroke="#E9E4D4" strokeWidth={6} />
-      <polyline points={pts.map((p) => `${p.x},${p.y}`).join(' ')} fill="none" stroke="rgba(255,255,255,0.55)" strokeWidth={6} strokeDasharray="26 22" />
-      {feito.length > 1 && <polyline points={feito.map((p) => `${p.x},${p.y}`).join(' ')} fill="none" stroke={OURO} strokeWidth={16} strokeLinecap="round" style={{ filter: 'drop-shadow(0 0 12px rgba(255,194,51,0.9))' }} />}
-    </svg>
-  );
-};
-
-const PARADAS = [
-  { t: 0.12, texto: 'Inscrição', sub: 'até 27/12', c: cor.azul, lado: -1 },
-  { t: 0.5, texto: 'Estudo diário', sub: 'pelo seu cargo', c: cor.laranjaVivo, lado: 1 },
-  { t: 0.93, texto: 'Prova', sub: '21/02', c: '#E5262B', lado: 1 },
+/* 2. A estrada em perspectiva, com os pórticos verdes de rodovia --------------------- */
+// Mundo: s = distância ao longo da estrada, u = lateral (meia pista = 1,3), altura em unidades da câmera (olho = 1).
+const HZ = 1000; // linha do horizonte
+const K = 900; // distância focal em px
+const MEIA = 1.3;
+const curva = (s: number) => 3.6 * Math.sin(s * 0.055) + 1.6 * Math.sin(s * 0.021 + 1);
+const PORTICOS = [
+  { s: 24, titulo: 'INSCRIÇÃO', sub: 'até 27/12' },
+  { s: 48, titulo: 'ESTUDO DIÁRIO', sub: 'pelo seu cargo' },
+  { s: 72, titulo: 'PROVA', sub: '21/02', fim: true },
 ];
+const PARA = 5.6; // distância em que o carro "para" diante de cada pórtico
 
-const Parada: React.FC<{ i: number; em: number }> = ({ i, em: t0 }) => {
-  const frame = useCurrentFrame();
-  const p = useMola(t0, { damping: 10, stiffness: 170 });
-  const s = PARADAS[i];
-  const q = ponto(s.t);
-  const esc = 1 - s.t * 0.2;
+const Estrada: React.FC<{ cam: number }> = ({ cam }) => {
+  const camX = curva(cam + 1.2);
+  const proj = (s: number, u: number, h = 0) => {
+    const z = s - cam;
+    return { x: 540 + ((curva(s) + u - camX) * K) / z, y: HZ + ((1 - h) * K) / z, k: K / z, z };
+  };
+  const L = 0.6;
+  const perto = cam + 0.75;
+  // pontos ao longo da estrada, de longe para perto; cada faixa é um polígono só (sem emendas entre trechos)
+  const ss: number[] = [];
+  for (let s = Math.floor(perto / L) * L + 70; s > perto; s -= L) ss.push(s);
+  ss.push(perto);
+  const tira = (u0: number, u1: number, fill: string, key: string) => {
+    const ida = ss.map((s) => proj(s, u0));
+    const volta = ss.map((s) => proj(s, u1)).reverse();
+    return <polygon key={key} points={[...ida, ...volta].map((p) => `${p.x},${p.y}`).join(' ')} fill={fill} />;
+  };
+  const faixas: React.ReactNode[] = [
+    tira(-MEIA - 0.35, MEIA + 0.35, '#9C9A8E', 'a'), // acostamento
+    tira(-MEIA, MEIA, '#3B3F46', 'p'),
+    tira(-0.85, -0.45, '#35383E', 'r1'), // marcas de pneu
+    tira(0.45, 0.85, '#35383E', 'r2'),
+    tira(-MEIA + 0.06, -MEIA + 0.14, '#F2F2EE', 'e'),
+    tira(MEIA - 0.14, MEIA - 0.06, '#F2F2EE', 'd'),
+  ];
+  // faixa central amarela tracejada: 2 trechos pintados, 2 vazios
+  for (const s of ss) {
+    const n = Math.round(s / L);
+    if (n % 4 >= 2 || s === perto) continue;
+    const fim = Math.max(s - L, perto);
+    const p = [proj(s, -0.05), proj(s, 0.05), proj(fim, 0.05), proj(fim, -0.05)];
+    faixas.push(<polygon key={'c' + n} points={p.map((q) => `${q.x},${q.y}`).join(' ')} fill="#FFC233" />);
+  }
+  // árvores e balizadores nas margens, de longe para perto
+  const objetos: { z: number; el: React.ReactNode }[] = [];
+  const passo = 3;
+  for (let s = Math.ceil(cam / passo) * passo + 66; s > cam + 0.9; s -= passo) {
+    const i = Math.round(s / passo);
+    for (const lado of [-1, 1]) {
+      const u = lado * (MEIA + 2.6 + random(`u${i}${lado}`) * 3);
+      const base = proj(s, u);
+      const r = (0.55 + random(`r${i}${lado}`) * 0.35) * base.k;
+      objetos.push({ z: base.z, el: <g key={`t${i}${lado}`}><rect x={base.x - r * 0.08} y={base.y - r * 1.1} width={r * 0.16} height={r * 1.1} fill="#4A3424" /><ellipse cx={base.x} cy={base.y - r * 1.5} rx={r * 0.75} ry={r * 0.9} fill={random(`c${i}${lado}`) > 0.5 ? '#1E5A2C' : '#256B33'} /></g> });
+      const pb = proj(s, lado * (MEIA + 0.5));
+      objetos.push({ z: pb.z, el: <rect key={`b${i}${lado}`} x={pb.x - pb.k * 0.04} y={pb.y - pb.k * 0.5} width={pb.k * 0.08} height={pb.k * 0.5} fill="#F2F2EE" stroke="#E5262B" strokeWidth={pb.k * 0.015} /> });
+    }
+  }
+  // pórticos: dois pilares e a viga; a placa é desenhada em HTML por cima
+  const porticos = PORTICOS.map((p) => {
+    const z = p.s - cam;
+    if (z < 0.9 || z > 70) return null;
+    const e = proj(p.s, -MEIA - 0.5), d = proj(p.s, MEIA + 0.5), te = proj(p.s, -MEIA - 0.5, 3.1), td = proj(p.s, MEIA + 0.5, 3.1);
+    const w = 0.09 * e.k;
+    return (
+      <g key={p.s}>
+        <rect x={e.x - w / 2} y={te.y} width={w} height={e.y - te.y} fill="#B9BEC6" />
+        <rect x={d.x - w / 2} y={td.y} width={w} height={d.y - td.y} fill="#B9BEC6" />
+        <rect x={te.x} y={te.y - w * 0.6} width={td.x - te.x} height={w * 1.2} fill="#9AA0A8" />
+      </g>
+    );
+  });
   return (
-    <div style={{ position: 'absolute', left: q.x + s.lado * (q.w / 2 + 20), top: q.y, transform: `translate(${s.lado > 0 ? 0 : -100}%, -100%) scale(${esc * p})`, transformOrigin: s.lado > 0 ? '0 100%' : '100% 100%' }}>
-      <div style={{ padding: '16px 28px', borderRadius: 26, background: 'linear-gradient(180deg, #FFFFFF, #EEF1F7)', borderTop: `10px solid ${s.c}`, boxShadow: '0 22px 40px rgba(0,0,0,0.45)', textAlign: 'center', transform: `rotate(${Math.sin(frame / 16 + i) * 1.5}deg)` }}>
-        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 50, lineHeight: 1, color: cor.tinta, whiteSpace: 'nowrap' }}>{s.texto}</div>
-        <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 34, color: s.c, whiteSpace: 'nowrap', marginTop: 6 }}>{s.sub}</div>
-      </div>
-      <div style={{ width: 12, height: 70, margin: s.lado > 0 ? '0 0 0 30px' : '0 30px 0 auto', background: 'linear-gradient(90deg, #6B7280, #E5E7EB, #6B7280)' }} />
-    </div>
+    <>
+      <svg width="1080" height="1920" style={{ position: 'absolute', inset: 0 }}>
+        <defs>
+          <linearGradient id="v50ceu" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#0B3A2C" />
+            <stop offset="0.62" stopColor="#1D6A4C" />
+            <stop offset="0.9" stopColor="#E9B566" />
+            <stop offset="1" stopColor="#FFD58A" />
+          </linearGradient>
+          <linearGradient id="v50nevoa" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#F3C77E" stopOpacity="0.85" />
+            <stop offset="1" stopColor="#F3C77E" stopOpacity="0" />
+          </linearGradient>
+        </defs>
+        <rect x={0} y={0} width={1080} height={HZ} fill="url(#v50ceu)" />
+        <circle cx={540 - camX * 40} cy={HZ - 30} r={70} fill="#FFE3A8" opacity={0.9} />
+        {[
+          { c: '#1F5B40', a: 60, f: 0.004, o: 0.1, p: 18 },
+          { c: '#174A33', a: 40, f: 0.007, o: 2, p: 30 },
+        ].map((m, i) => (
+          <polygon key={i} fill={m.c} points={[...Array.from({ length: 28 }, (_, k) => { const x = k * 40; const xx = x + camX * m.p; return `${x},${HZ - m.a * (0.55 + 0.45 * Math.sin(xx * m.f * 6 + m.o)) - 6}`; }), `1080,${HZ}`, `0,${HZ}`].join(' ')} />
+        ))}
+        <rect x={0} y={HZ} width={1080} height={920} fill="#2A7030" />
+        {faixas}
+        <rect x={0} y={HZ} width={1080} height={160} fill="url(#v50nevoa)" />
+        {objetos.sort((p, q) => q.z - p.z).map((o) => o.el)}
+        {porticos}
+      </svg>
+      {PORTICOS.map((p) => {
+        const z = p.s - cam;
+        if (z < 0.9 || z > 70) return null;
+        const c = proj(p.s, 0, 3.0);
+        const esc = (c.k * 3.6) / 640; // placa de 3,6 unidades de largura, desenhada com 640 px
+        return (
+          <div key={p.s} style={{ position: 'absolute', left: c.x, top: c.y, width: 640, transformOrigin: '50% 0', transform: `translateX(-50%) scale(${esc})`, opacity: interpolate(z, [50, 62], [1, 0], limita) }}>
+            <div style={{ border: '8px solid #fff', outline: `10px solid ${p.fim ? '#0B5130' : '#0A5A33'}`, borderRadius: 18, background: p.fim ? 'linear-gradient(180deg, #0E7A45, #0A5A33)' : 'linear-gradient(180deg, #0C6E3D, #0A5A33)', padding: '26px 30px 22px', textAlign: 'center', boxShadow: '0 20px 40px rgba(0,0,0,0.35)' }}>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 22 }}>
+                <svg width="70" height="70" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" style={{ flex: "none" }}>
+                  {p.fim ? <path d="M5 21V4M5 4h11l-2 4 2 4H5" /> : <path d="M12 20V5M6 11l6-6 6 6" />}
+                </svg>
+                <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: p.titulo.length > 10 ? 72 : 92, lineHeight: 1, color: '#fff', paddingTop: 8, whiteSpace: 'nowrap' }}>{p.titulo}</div>
+              </div>
+              <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 68, lineHeight: 1.1, color: p.fim ? cor.ouro : '#fff', opacity: 0.95 }}>{p.sub}</div>
+            </div>
+          </div>
+        );
+      })}
+    </>
   );
 };
 
 export const CenaRota: React.FC<PropsCena> = ({ falas }) => {
   const [a, b, c] = falas;
   const frame = useCurrentFrame();
-  const quando = [a.ini + 4, b.ini + 4, c.ini + 4];
-  const t = interpolate(frame, [a.ini - 6, quando[0] + 6, b.ini, quando[1] + 8, c.ini, quando[2] + 10], [0, PARADAS[0].t, PARADAS[0].t, PARADAS[1].t, PARADAS[1].t, PARADAS[2].t], { ...limita, easing: (x) => x * x * (3 - 2 * x) });
-  const carro = ponto(t);
+  const P = PORTICOS.map((p) => p.s - PARA);
+  // anda rápido entre os pórticos e quase para diante de cada um enquanto a fala dele toca
+  const anda = interpolate(
+    frame,
+    [0, a.ini + 10, b.ini - 4, b.ini + 18, c.ini - 4, c.ini + 18],
+    [P[0] - 26, P[0], P[0] + 0.4, P[1], P[1] + 0.4, P[2]],
+    { ...limita, easing: (x) => 1 - (1 - x) ** 3 },
+  );
+  const cam = anda + Math.max(0, frame - (c.ini + 18)) * 0.012;
+  const balanco = Math.sin(frame / 7) * 1.5;
   return (
     <Mapa>
+      <div style={{ position: 'absolute', inset: 0, transform: `translateY(${balanco}px)` }}>
+        <Estrada cam={cam} />
+      </div>
+      <div style={{ position: 'absolute', left: 0, top: 0, width: 1080, height: 700, background: 'linear-gradient(180deg, rgba(11,58,44,0.95) 0%, rgba(11,58,44,0.7) 60%, transparent)' }} />
       <Cabeca texto="A sua rota / *até a prova.*" em={a.ini} tamanho={116} faixa={OURO} />
-      <Estrada t={t} />
-      {quando.map((q, i) => (
-        <Parada key={i} i={i} em={q} />
+      {[a.ini + 4, b.ini + 8, c.ini + 8].map((q) => (
+        <Efeito key={q} nome="whoosh" em={q - 14} volume={0.3} />
       ))}
-      <div style={{ position: 'absolute', left: carro.x - 34, top: carro.y - 34, width: 68, height: 68, borderRadius: '50%', background: 'radial-gradient(circle at 35% 30%, #FFE79A, #FFC233 55%, #C98A00)', border: '6px solid #fff', boxShadow: `0 0 0 ${10 + Math.sin(frame / 4) * 6}px rgba(255,194,51,0.35), 0 12px 24px rgba(0,0,0,0.45)`, transform: `scale(${1 - t * 0.35})` }} />
-      {quando.map((q) => (
-        <Efeito key={q} nome="pop" em={q} volume={0.4} />
-      ))}
-      <Efeito nome="ding" em={quando[2] + 4} volume={0.45} />
+      <Efeito nome="ding" em={c.ini + 16} volume={0.45} />
       <Aviso />
     </Mapa>
   );
@@ -321,7 +390,7 @@ export const CenaOferta: React.FC<PropsCena> = ({ falas }) => {
   return (
     <Mapa>
       <Cabeca texto="R$ 197 / *em até 6x.*" em={a.ini} tamanho={124} faixa={OURO} />
-      <div style={{ position: 'absolute', left: 540 - 220, top: 960, transformOrigin: '50% 0', transform: `translateY(${(1 - maq) * 900}px) rotate(${-4 + Math.sin(frame / 30) * 1.5}deg) scale(0.88)` }}>
+      <div style={{ position: 'absolute', left: 540 - 220, top: 920, transformOrigin: '50% 0', transform: `translateY(${(1 - maq) * 900}px) rotate(${-4 + Math.sin(frame / 30) * 1.5}deg) scale(0.78)` }}>
         <Maquininha visor={['R$ 197,00', '6x R$ 32,83', 'SEM JUROS']} t={t} recibo={recibo} teclas={teclas} />
         {[0, 8, 16].map((d) => {
           const r = interpolate(frame - toque - d, [0, 24], [0, 1], limita);
@@ -331,7 +400,7 @@ export const CenaOferta: React.FC<PropsCena> = ({ falas }) => {
       <div style={{ position: 'absolute', left: 540 - 224, top: 900, transform: `translateY(${cartaoY}px) scale(0.8) rotate(8deg)`, transformOrigin: '0 0', opacity: frame > toque - 26 && frame < toque + 32 ? 1 : 0 }}>
         <Cartao em={toque - 30} />
       </div>
-      <Em y={1470}>
+      <Em y={1500}>
         <div style={{ padding: '16px 36px', borderRadius: 999, background: 'linear-gradient(180deg, #F87171, #DC2626)', color: '#fff', fontFamily: fonte.display, fontWeight: 800, fontSize: 46, boxShadow: '0 9px 0 #991B1B, 0 20px 30px rgba(0,0,0,0.4)', transform: `translateY(${(1 - depois) * 260}px)`, opacity: Math.min(1, depois * 2) }}>
           Depois de 05/12: R$ 297
         </div>
