@@ -399,7 +399,8 @@ export const CenaOferta: React.FC<PropsCena> = ({ falas }) => {
           return <div key={d} style={{ position: 'absolute', left: 220 - 200 * r, top: 175 - 120 * r, width: 400 * r, height: 240 * r, borderRadius: '50%', border: `6px solid rgba(124,255,176,${0.9 * (1 - r)})`, pointerEvents: 'none' }} />;
         })}
       </div>
-      <div style={{ position: 'absolute', left: 540 - 224, top: 900, transform: `translateY(${cartaoY}px) scale(0.8) rotate(8deg)`, transformOrigin: '0 0', opacity: frame > toque - 26 && frame < toque + 32 ? 1 : 0 }}>
+      {/* aproximação: o cartão só encosta na borda de cima, sem cobrir o visor */}
+      <div style={{ position: 'absolute', left: 560, top: 760, transform: `translate(${-cartaoY * 0.5}px, ${cartaoY}px) perspective(1200px) rotateX(18deg) rotate(-10deg) scale(0.55)`, transformOrigin: '0 0', opacity: frame > toque - 26 && frame < toque + 32 ? 1 : 0 }}>
         <Cartao em={toque - 30} />
       </div>
       <Em y={1500}>

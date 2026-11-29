@@ -3,6 +3,7 @@
   "nomeVoz": "Raquel",
   "modelo": "eleven_v4",
   "semente": 501,
+  "sementes": { "app:1": 777, "fecho:1": 777 },
   "ajustes": {
     "stability": 0.45,
     "similarity_boost": 0.8,
