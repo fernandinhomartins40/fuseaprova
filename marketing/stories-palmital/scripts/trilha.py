@@ -214,8 +214,12 @@ _CAMPANHA = [  # (bpm, groove, tom, menor, brilho)
     (122, 'disco', 0, False, 1.2), (128, 'funk', 9, True, 0.95), (114, 'house', 4, False, 1.0), (136, 'funk', 11, False, 1.1),
     (120, 'house', 7, True, 0.85), (118, 'disco', 2, False, 1.25), (106, 'house', 9, False, 0.9), (140, 'trap', 0, True, 0.85),
     (124, 'disco', 5, False, 1.15), (132, 'funk', 3, True, 0.9), (100, 'house', 2, True, 0.8),
+    (0, '', 0, False, 0), (0, '', 0, False, 0),  # v47/v48 usam a trilha do v21
+    (128, 'funk', 2, False, 1.15), (118, 'house', 7, False, 1.1), (124, 'disco', 9, True, 1.0),  # v49 plantão, v50 rota, v51 notificação
 ]
 for _n, (_bpm, _g, _tom, _menor, _brilho) in enumerate(_CAMPANHA, start=24):
+    if not _bpm:
+        continue
     _ac = _MENOR if _menor else _MAIOR
     ESTILOS[f'v{_n}'] = dict(bpm=_bpm, acordes=[[60 + _tom + x for x in a] for a in _ac],
                              baixos=[36 + _tom + a[0] - (12 if _tom + a[0] > 6 else 0) for a in _ac],

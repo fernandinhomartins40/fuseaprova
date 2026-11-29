@@ -1,0 +1,47 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v51/voz-gancho-1.wav",
+      "segundos": 6.859,
+      "texto": "Atenção, Palmital: saiu o concurso da Prefeitura. Inscrições abertas até vinte e sete de dezembro."
+    }
+  ],
+  "preparar": [
+    {
+      "arquivo": "audio/v51/voz-preparar-1.wav",
+      "segundos": 2.203,
+      "texto": "E agora, como se preparar?"
+    },
+    {
+      "arquivo": "audio/v51/voz-preparar-2.wav",
+      "segundos": 5.517,
+      "texto": "Escolha o seu cargo, treine com questões da banca e revise até não errar mais."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v51/voz-app-1.wav",
+      "segundos": 7.191,
+      "texto": "No Fuse Aprova, você faz tudo isso no celular, em lições curtas, no seu ritmo, até o dia da prova."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v51/voz-oferta-1.wav",
+      "segundos": 6.664,
+      "texto": "Até cinco de dezembro, sai por cento e noventa e sete reais, em até seis vezes sem juros no cartão."
+    },
+    {
+      "arquivo": "audio/v51/voz-oferta-2.wav",
+      "segundos": 2.681,
+      "texto": "Depois, duzentos e noventa e sete."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v51/voz-fecho-1.wav",
+      "segundos": 6.625,
+      "texto": "Garanta o seu no link da bio. Fuse Aprova, o preparatório do concurso da Prefeitura de Palmital."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "voz": "GDzHdQOi6jjf8zaXhCYD",
+  "nomeVoz": "Raquel",
+  "modelo": "eleven_v4",
+  "semente": 501,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "falas": {
+    "gancho": [
+      "Saiu o edital do concurso da Prefeitura de Palmital. E a sua rota até a prova começa agora."
+    ],
+    "rota": [
+      "Primeiro, faça a inscrição até vinte e sete de dezembro.",
+      "Depois, estude pelo seu cargo, todo dia, um pouco.",
+      "Até a prova, em vinte e um de fevereiro."
+    ],
+    "app": [
+      "O Fuse Aprova é o seu guia: questões da banca FAU, com explicação, e revisão do que você erra."
+    ],
+    "oferta": [
+      "Até cinco de dezembro, você garante por cento e noventa e sete reais, em até seis vezes sem juros no cartão.",
+      "Depois, duzentos e noventa e sete."
+    ],
+    "fecho": [
+      "Garanta o seu no link da bio. Fuse Aprova, o preparatório do concurso da Prefeitura de Palmital."
+    ]
+  }
+}

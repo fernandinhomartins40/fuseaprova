@@ -1,0 +1,36 @@
+{
+  "voz": "ORgG8rwdAiMYRug8RJwR",
+  "nomeVoz": "Ana Alice",
+  "modelo": "eleven_v4",
+  "semente": 511,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "falas": {
+    "gancho": [
+      "Atenção, Palmital: saiu o concurso da Prefeitura. Inscrições abertas até vinte e sete de dezembro."
+    ],
+    "preparar": [
+      "E agora, como se preparar?",
+      "Escolha o seu cargo, treine com questões da banca e revise até não errar mais."
+    ],
+    "app": [
+      "No Fuse Aprova, você faz tudo isso no celular, em lições curtas, no seu ritmo, até o dia da prova."
+    ],
+    "oferta": [
+      "Até cinco de dezembro, sai por cento e noventa e sete reais, em até seis vezes sem juros no cartão.",
+      "Depois, duzentos e noventa e sete."
+    ],
+    "fecho": [
+      "Garanta o seu no link da bio. Fuse Aprova, o preparatório do concurso da Prefeitura de Palmital."
+    ]
+  }
+}

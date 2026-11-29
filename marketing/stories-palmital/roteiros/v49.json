@@ -1,0 +1,35 @@
+{
+  "voz": "7lu3ze7orhWaNeSPowWx",
+  "nomeVoz": "Lucas",
+  "modelo": "eleven_v4",
+  "semente": 491,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "falas": {
+    "gancho": [
+      "Saiu o concurso da Prefeitura de Palmital. São quarenta e nove cargos, e a prova é em vinte e um de fevereiro."
+    ],
+    "preparar": [
+      "Pra se preparar, o caminho é: estudar o conteúdo do seu cargo, treinar com questões da banca e revisar o que você erra."
+    ],
+    "app": [
+      "No Fuse Aprova, isso já vem pronto: a trilha do seu cargo, mais de dez mil questões e simulados no formato da prova."
+    ],
+    "oferta": [
+      "Até cinco de dezembro, sai por cento e noventa e sete reais, em até seis vezes sem juros no cartão.",
+      "Depois, duzentos e noventa e sete."
+    ],
+    "fecho": [
+      "Garanta o seu no link da bio. Fuse Aprova, o preparatório do concurso da Prefeitura de Palmital."
+    ]
+  }
+}

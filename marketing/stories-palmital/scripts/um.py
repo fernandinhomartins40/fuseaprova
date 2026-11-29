@@ -15,6 +15,7 @@ RASCUNHO = pathlib.Path(sys.argv[3]) if len(sys.argv) > 3 else RAIZ / 'out' / 'q
 DIAS = {23: '25-11', 24: '25-11', 25: '25-11', 26: '25-11'}
 for i, d in enumerate(['26-11', '27-11', '28-11', '29-11', '30-11', '01-12', '02-12', '03-12', '04-12', '05-12']):
     DIAS[27 + 2 * i] = DIAS[28 + 2 * i] = d
+DIAS.update({49: 'novos', 50: 'novos', 51: 'novos'})  # 'Saiu o concurso' (plantão, rota, notificação)
 
 
 def roda(*cmd: str) -> None:
@@ -80,6 +81,7 @@ if __name__ == '__main__':
         dia = DIAS[n]
         pasta = RAIZ / 'out' / 'campanha-ate-05-12' / dia
         ordem = sorted(k for k, d in DIAS.items() if d == dia).index(n) + 1
+        pasta.mkdir(parents=True, exist_ok=True)
         destino = pasta / f'{ordem}-{v}.mp4'
         destino.write_bytes((RAIZ / 'out' / f'{v}-final.mp4').read_bytes())
         print('copiado:', destino)

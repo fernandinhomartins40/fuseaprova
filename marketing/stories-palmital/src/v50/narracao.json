@@ -1,0 +1,52 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v50/voz-gancho-1.wav",
+      "segundos": 6.623,
+      "texto": "Saiu o edital do concurso da Prefeitura de Palmital. E a sua rota até a prova começa agora."
+    }
+  ],
+  "rota": [
+    {
+      "arquivo": "audio/v50/voz-rota-1.wav",
+      "segundos": 3.785,
+      "texto": "Primeiro, faça a inscrição até vinte e sete de dezembro."
+    },
+    {
+      "arquivo": "audio/v50/voz-rota-2.wav",
+      "segundos": 3.925,
+      "texto": "Depois, estude pelo seu cargo, todo dia, um pouco."
+    },
+    {
+      "arquivo": "audio/v50/voz-rota-3.wav",
+      "segundos": 2.539,
+      "texto": "Até a prova, em vinte e um de fevereiro."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v50/voz-app-1.wav",
+      "segundos": 6.538,
+      "texto": "O Fuse Aprova é o seu guia: questões da banca FAU, com explicação, e revisão do que você erra."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v50/voz-oferta-1.wav",
+      "segundos": 6.64,
+      "texto": "Até cinco de dezembro, você garante por cento e noventa e sete reais, em até seis vezes sem juros no cartão."
+    },
+    {
+      "arquivo": "audio/v50/voz-oferta-2.wav",
+      "segundos": 2.595,
+      "texto": "Depois, duzentos e noventa e sete."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v50/voz-fecho-1.wav",
+      "segundos": 6.451,
+      "texto": "Garanta o seu no link da bio. Fuse Aprova, o preparatório do concurso da Prefeitura de Palmital."
+    }
+  ]
+}
