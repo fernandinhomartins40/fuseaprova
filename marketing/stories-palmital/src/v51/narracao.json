@@ -21,7 +21,7 @@
   "app": [
     {
       "arquivo": "audio/v51/voz-app-1.wav",
-      "segundos": 7.191,
+      "segundos": 7.214,
       "texto": "No Fuse Aprova, você faz tudo isso no celular, em lições curtas, no seu ritmo, até o dia da prova."
     }
   ],
@@ -40,7 +40,7 @@
   "fecho": [
     {
       "arquivo": "audio/v51/voz-fecho-1.wav",
-      "segundos": 6.625,
+      "segundos": 6.56,
       "texto": "Garanta o seu no link da bio. Fuse Aprova, o preparatório do concurso da Prefeitura de Palmital."
     }
   ]

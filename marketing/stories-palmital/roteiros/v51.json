@@ -32,5 +32,9 @@
     "fecho": [
       "Garanta o seu no link da bio. Fuse Aprova, o preparatório do concurso da Prefeitura de Palmital."
     ]
+  },
+  "sementes": {
+    "app:1": 777,
+    "fecho:1": 777
   }
 }

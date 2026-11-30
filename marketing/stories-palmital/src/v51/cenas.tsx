@@ -33,7 +33,8 @@ const Noite: React.FC<{ children?: React.ReactNode }> = ({ children }) => {
 };
 
 /* 1. O celular vibra e as notificações chegam na tela de bloqueio ------------------ */
-const NOTIFICACOES = [
+export type Notif = { titulo: string; texto: string; frac: number };
+const NOTIFICACOES: Notif[] = [
   { titulo: 'Saiu o edital!', texto: 'Concurso da Prefeitura de Palmital', frac: 0.05 },
   { titulo: '49 cargos', texto: 'Inscrições abertas no site da FAU', frac: 0.42 },
   { titulo: 'Inscrições até 27/12', texto: 'Não deixe para a última hora', frac: 0.72 },
@@ -41,8 +42,7 @@ const NOTIFICACOES = [
 ];
 const ALTURA_NOTIF = 120;
 
-const Notificacao: React.FC<{ i: number; p: number; y: number }> = ({ i, p, y }) => {
-  const n = NOTIFICACOES[i];
+const Notificacao: React.FC<{ n: Notif; p: number; y: number }> = ({ n, p, y }) => {
   return (
     <div style={{ position: 'absolute', left: 16, right: 16, top: y, display: 'flex', alignItems: 'center', gap: 16, padding: '16px 18px', borderRadius: 30, background: 'rgba(255,255,255,0.9)', boxShadow: '0 14px 30px rgba(10,4,30,0.35)', transform: `translateY(${(1 - p) * -70}px) scale(${interpolate(p, [0, 1], [0.9, 1])})`, opacity: Math.min(1, p * 2) }}>
       <div style={{ flex: 'none', width: 72, height: 72, borderRadius: 20, background: `linear-gradient(180deg, ${LARANJA}, ${cor.laranja})`, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
@@ -61,10 +61,10 @@ const Notificacao: React.FC<{ i: number; p: number; y: number }> = ({ i, p, y })
 };
 
 /** Celular na tela de bloqueio: acende, mostra a hora e recebe as notificações (a mais nova entra no topo). */
-const Bloqueio: React.FC<{ acende: number; quando: number[] }> = ({ acende, quando }) => {
+const Bloqueio: React.FC<{ acende: number; quando: number[]; notifs: Notif[] }> = ({ acende, quando, notifs }) => {
   const frame = useCurrentFrame();
   const luz = interpolate(frame, [acende, acende + 8], [0, 1], limita);
-  const molas = [useMola(quando[0], { damping: 14, stiffness: 170 }), useMola(quando[1], { damping: 14, stiffness: 170 }), useMola(quando[2], { damping: 14, stiffness: 170 }), useMola(quando[3], { damping: 14, stiffness: 170 })];
+  const molas = [useMola(quando[0] ?? 99999, { damping: 14, stiffness: 170 }), useMola(quando[1] ?? 99999, { damping: 14, stiffness: 170 }), useMola(quando[2] ?? 99999, { damping: 14, stiffness: 170 }), useMola(quando[3] ?? 99999, { damping: 14, stiffness: 170 })];
   const treme = quando.reduce((s, t) => s + (frame >= t && frame < t + 10 ? Math.sin((frame - t) * 2.6) * (10 - (frame - t)) * 1.2 : 0), 0);
   return (
     <div style={{ position: 'relative', width: 560, height: 1000, borderRadius: 86, padding: 16, background: 'linear-gradient(145deg, #6B6F7A 0%, #1D1F24 38%, #0E0F12 62%, #454953 100%)', boxShadow: '0 0 0 2px rgba(255,255,255,0.18) inset, 0 60px 100px rgba(0,0,0,0.55)', transform: `translateX(${treme}px) rotate(${treme * 0.12}deg)` }}>
@@ -79,10 +79,10 @@ const Bloqueio: React.FC<{ acende: number; quando: number[] }> = ({ acende, quan
           <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 140, lineHeight: 1, letterSpacing: -2 }}>12:00</div>
         </div>
         <div style={{ position: 'absolute', left: 0, right: 0, top: 300, opacity: luz }}>
-          {NOTIFICACOES.map((_, i) => {
+          {notifs.map((n, i) => {
             // cada notificação nova empurra as anteriores para baixo
             const y = molas.slice(i + 1).reduce((s, m) => s + m * (ALTURA_NOTIF + 12), 0);
-            return frame >= quando[i] ? <Notificacao key={i} i={i} p={molas[i]} y={y} /> : null;
+            return frame >= quando[i] ? <Notificacao key={i} n={n} p={molas[i]} y={y} /> : null;
           })}
         </div>
         {/* lanterna, câmera e barra de início */}
@@ -97,15 +97,15 @@ const Bloqueio: React.FC<{ acende: number; quando: number[] }> = ({ acende, quan
   );
 };
 
-export const CenaGancho: React.FC<PropsCena> = ({ falas }) => {
+export const CenaGancho: React.FC<PropsCena & { titulo?: string; notifs?: Notif[] }> = ({ falas, titulo = 'Atenção, / *Palmital!*', notifs = NOTIFICACOES }) => {
   const [a] = falas;
-  const quando = NOTIFICACOES.map((n) => em(a, n.frac));
+  const quando = notifs.map((n) => em(a, n.frac));
   const cel = useMola(a.ini - 10, { damping: 15, stiffness: 110 });
   return (
     <Noite>
-      <Cabeca texto="Atenção, / *Palmital!*" em={a.ini} tamanho={124} faixa={LARANJA} corFaixa={cor.branco} />
+      <Cabeca texto={titulo} em={a.ini} tamanho={124} faixa={LARANJA} corFaixa={cor.branco} />
       <div style={{ position: 'absolute', left: 540 - 280, top: 640, transform: `translateY(${(1 - cel) * 1000}px)` }}>
-        <Bloqueio acende={quando[0] - 4} quando={quando} />
+        <Bloqueio acende={quando[0] - 4} quando={quando} notifs={notifs} />
       </div>
       {quando.map((q) => (
         <Efeito key={q} nome="pop" em={q} volume={0.45} />

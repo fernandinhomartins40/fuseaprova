@@ -83,7 +83,7 @@ const Alfinete: React.FC<{ em: number }> = ({ em: t0 }) => {
   );
 };
 
-export const CenaGancho: React.FC<PropsCena> = ({ falas, duracao }) => {
+export const CenaGancho: React.FC<PropsCena & { titulo?: string }> = ({ falas, duracao, titulo = 'Saiu o / *edital!*' }) => {
   const [a] = falas;
   const frame = useCurrentFrame();
   const voo = interpolate(frame, [a.ini - 14, em(a, 0.45)], [0, 1], { ...limita, easing: (x) => 1 - (1 - x) ** 3 });
@@ -101,7 +101,7 @@ export const CenaGancho: React.FC<PropsCena> = ({ falas, duracao }) => {
         </div>
       </div>
       <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, #0B3A2C 0%, rgba(11,58,44,0.85) 26%, transparent 40%, transparent 78%, rgba(6,38,28,0.92) 92%)' }} />
-      <Cabeca texto="Saiu o / *edital!*" em={a.ini} tamanho={128} faixa={OURO} />
+      <Cabeca texto={titulo} em={a.ini} tamanho={128} faixa={OURO} />
       <div style={{ position: 'absolute', left: 540, top: 1150 }}>
         <Alfinete em={em(a, 0.25)} />
       </div>
