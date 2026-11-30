@@ -1,0 +1,37 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v68/voz-gancho-1.wav",
+      "segundos": 5.884,
+      "texto": "Até quando vai a inscrição? Até vinte e sete de dezembro. Ou seja: faltam nove dias."
+    }
+  ],
+  "meio": [
+    {
+      "arquivo": "audio/v68/voz-meio-1.wav",
+      "segundos": 6.781,
+      "texto": "Com pouco tempo, cada hora conta. Estude no alvo: o edital do seu cargo, questões da banca e revisão."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v68/voz-app-1.wav",
+      "segundos": 5.178,
+      "texto": "No Fuse Aprova, cada questão vem com explicação, e o que você erra volta na revisão."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v68/voz-oferta-1.wav",
+      "segundos": 4.453,
+      "texto": "O acesso completo sai por duzentos e noventa e sete reais, à vista no Pix."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v68/voz-fecho-1.wav",
+      "segundos": 4.387,
+      "texto": "O link tá na bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    }
+  ]
+}

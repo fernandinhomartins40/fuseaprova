@@ -1,0 +1,37 @@
+{
+  "voz": "GDzHdQOi6jjf8zaXhCYD",
+  "nomeVoz": "Raquel",
+  "modelo": "eleven_v4",
+  "semente": 878,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Como estudar?",
+  "dia": "04/12",
+  "falas": {
+    "gancho": [
+      "Tá pesquisando como estudar pro concurso da Prefeitura de Palmital? Então olha isso."
+    ],
+    "meio": [
+      "A resposta é constância: um pouco por dia, todo dia, até a prova."
+    ],
+    "app": [
+      "O Fuse Aprova monta esse plano pra você, em lições curtas, pela trilha do seu cargo."
+    ],
+    "oferta": [
+      "Amanhã é o último dia do valor promocional: cento e noventa e sete reais, em até seis vezes sem juros.",
+      "Depois do dia cinco, duzentos e noventa e sete."
+    ],
+    "fecho": [
+      "Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    ]
+  }
+}

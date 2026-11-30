@@ -1,0 +1,36 @@
+{
+  "voz": "7lu3ze7orhWaNeSPowWx",
+  "nomeVoz": "Lucas",
+  "modelo": "eleven_v4",
+  "semente": 983,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "A contagem continua",
+  "dia": "19/12",
+  "falas": {
+    "gancho": [
+      "A contagem continua: faltam oito dias pra acabar a inscrição do concurso da Prefeitura de Palmital."
+    ],
+    "meio": [
+      "Com cinco questões por dia, em três semanas você já treinou mais de cem."
+    ],
+    "app": [
+      "No Fuse Aprova, o treino é com questões no estilo da banca FAU e simulados no formato da prova."
+    ],
+    "oferta": [
+      "O acesso completo sai por duzentos e noventa e sete reais no Pix, e libera assim que o pagamento é confirmado."
+    ],
+    "fecho": [
+      "Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital."
+    ]
+  }
+}

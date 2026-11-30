@@ -1,0 +1,37 @@
+{
+  "voz": "7lu3ze7orhWaNeSPowWx",
+  "nomeVoz": "Lucas",
+  "modelo": "eleven_v4",
+  "semente": 871,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Chegou no grupo",
+  "dia": "03/12",
+  "falas": {
+    "gancho": [
+      "Já chegou no grupo da família: saiu o concurso da Prefeitura de Palmital. E a pergunta é uma só: por onde começar?"
+    ],
+    "meio": [
+      "O preparo tem três peças: o conteúdo do seu cargo, as questões da banca e a revisão do que você erra."
+    ],
+    "app": [
+      "No Fuse Aprova, as três peças já vêm encaixadas, direto no seu celular."
+    ],
+    "oferta": [
+      "Até cinco de dezembro, o acesso completo sai por cento e noventa e sete reais, em até seis vezes sem juros.",
+      "Depois, duzentos e noventa e sete."
+    ],
+    "fecho": [
+      "Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital."
+    ]
+  }
+}

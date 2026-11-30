@@ -1,0 +1,36 @@
+{
+  "voz": "2CECaLAGTS5NRGxgbcxr",
+  "nomeVoz": "Davi Andrei",
+  "modelo": "eleven_v4",
+  "semente": 948,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Dada a largada",
+  "dia": "14/12",
+  "falas": {
+    "gancho": [
+      "Valendo! Faltam treze dias pra acabar a inscrição, e quem larga agora chega mais preparado."
+    ],
+    "meio": [
+      "Três passos: faça a inscrição, estude todo dia e treine com simulados no formato da prova."
+    ],
+    "app": [
+      "No Fuse Aprova, os três passos já vêm organizados pra você, do primeiro dia até a prova."
+    ],
+    "oferta": [
+      "O acesso completo sai por duzentos e noventa e sete reais no Pix, e libera assim que o pagamento é confirmado."
+    ],
+    "fecho": [
+      "O link tá na bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    ]
+  }
+}

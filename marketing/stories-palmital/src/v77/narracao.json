@@ -1,0 +1,37 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v77/voz-gancho-1.wav",
+      "segundos": 4.181,
+      "texto": "É hoje: último dia de inscrição no concurso da Prefeitura de Palmital."
+    }
+  ],
+  "meio": [
+    {
+      "arquivo": "audio/v77/voz-meio-1.wav",
+      "segundos": 5.457,
+      "texto": "Faça a inscrição hoje, no site da FAU. Depois, são cinquenta e seis dias até a prova."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v77/voz-app-1.wav",
+      "segundos": 5.539,
+      "texto": "E aproveite: garanta também o seu preparatório no Fuse Aprova, pra buscar a sua vaga na Prefeitura."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v77/voz-oferta-1.wav",
+      "segundos": 5.748,
+      "texto": "O acesso completo sai por duzentos e noventa e sete reais no Pix, e libera assim que o pagamento é confirmado."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v77/voz-fecho-1.wav",
+      "segundos": 5.736,
+      "texto": "Então são dois passos: faça a sua inscrição no site da FAU, e garanta o seu preparatório no link da bio."
+    }
+  ]
+}

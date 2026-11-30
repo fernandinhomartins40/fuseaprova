@@ -41,7 +41,7 @@ const Vinheta: React.FC<{ f: number; palavra: string }> = ({ f, palavra }) => {
   );
 };
 
-const Jornal: React.FC<{ f: number; selo: string; manchete: string; sub: string; letreiro: string; doc: string; carimbo: string }> = ({ f, selo, manchete, sub, letreiro, doc: tituloDoc, carimbo: textoCarimbo }) => {
+const Jornal: React.FC<{ f: number; selo: string; manchete: string; sub: string; letreiro: string; doc: string; carimbo: string; bloco: [string, string, string] }> = ({ f, selo, manchete, sub, letreiro, doc: tituloDoc, carimbo: textoCarimbo, bloco }) => {
   const frame = useCurrentFrame();
   const doc = interpolate(f, [4, 20], [0, 1], sai);
   const carimbo = interpolate(f, [26, 32], [2.4, 1], sai);
@@ -59,18 +59,18 @@ const Jornal: React.FC<{ f: number; selo: string; manchete: string; sub: string;
       <div style={{ position: 'absolute', top: 0, height: 360, left: varre, width: 220, background: 'linear-gradient(90deg, transparent, rgba(140,190,255,0.25), transparent)', transform: 'skewX(-18deg)' }} />
       <div style={{ position: 'absolute', left: 92, top: 74, width: 210, height: 270, borderRadius: 10, background: '#FBFAF6', boxShadow: '0 20px 40px rgba(0,0,0,0.45)', padding: '22px 20px', transform: `translateY(${(1 - doc) * 60}px) rotate(${-6 + Math.sin(frame / 30) * 1.2}deg)`, opacity: doc }}>
         <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 30, color: cor.tinta, textAlign: 'center' }}>{tituloDoc}</div>
-        <div style={{ fontFamily: fonte.corpo, fontWeight: 800, fontSize: 13, color: cor.muted, textAlign: 'center', marginBottom: 12 }}>Prefeitura de Palmital</div>
+        <div style={{ fontFamily: fonte.corpo, fontWeight: 800, fontSize: 13, color: cor.muted, textAlign: 'center', marginBottom: 12 }}>{`${bloco[1]} ${bloco[2]}`}</div>
         <Linhas n={7} altura={8} gap={10} />
         <div style={{ position: 'absolute', left: 10, top: 150, padding: '4px 12px', border: '5px solid #D21F26', borderRadius: 8, color: '#D21F26', fontFamily: fonte.display, fontWeight: 800, fontSize: textoCarimbo.length > 9 ? 24 : 30, whiteSpace: 'nowrap', transform: `rotate(-14deg) scale(${carimbo})`, opacity: f >= 26 ? 0.92 : 0, background: 'rgba(251,250,246,0.6)' }}>
           {textoCarimbo}
         </div>
       </div>
       <div style={{ position: 'absolute', left: 370, top: 118, opacity: doc, transform: `translateX(${(1 - doc) * 40}px)` }}>
-        <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 24, letterSpacing: 5, color: cor.ouro }}>CONCURSO PÚBLICO</div>
+        <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 24, letterSpacing: 5, color: cor.ouro }}>{bloco[0]}</div>
         <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 66, lineHeight: 1.02, color: '#fff', marginTop: 8 }}>
-          Prefeitura
+          {bloco[1]}
           <br />
-          de Palmital
+          {bloco[2]}
         </div>
       </div>
       <div style={{ position: 'absolute', left: 22, top: 20, display: 'flex', alignItems: 'center', gap: 8, padding: '6px 14px', borderRadius: 6, background: VERMELHO, fontFamily: fonte.corpo, fontWeight: 900, fontSize: 20, letterSpacing: 2, color: '#fff' }}>
@@ -92,7 +92,7 @@ const Jornal: React.FC<{ f: number; selo: string; manchete: string; sub: string;
   );
 };
 
-export const GTV: React.FC<PropsGancho & { vinheta: string; selo: string; manchete: string; sub: string; letreiro: string; doc?: string; carimbo?: string }> = ({ falas, pal, titulo, vinheta, selo, manchete, sub, letreiro, doc = 'EDITAL', carimbo = 'PUBLICADO' }) => {
+export const GTV: React.FC<PropsGancho & { vinheta: string; selo: string; manchete: string; sub: string; letreiro: string; doc?: string; carimbo?: string; bloco?: [string, string, string] }> = ({ falas, pal, titulo, vinheta, selo, manchete, sub, letreiro, doc = 'EDITAL', carimbo = 'PUBLICADO', bloco = ['CONCURSO PÚBLICO', 'Prefeitura', 'de Palmital'] }) => {
   const [a] = falas;
   const frame = useCurrentFrame();
   const liga = a.ini + 4;
@@ -108,7 +108,7 @@ export const GTV: React.FC<PropsGancho & { vinheta: string; selo: string; manche
           <div style={{ width: W + 28, height: H + 28, padding: 14, borderRadius: 18, background: 'linear-gradient(180deg, #1C1F26, #0A0B0E)', boxShadow: '0 0 0 2px #2E323B, 0 50px 90px rgba(0,0,0,0.6)' }}>
             <div style={{ position: 'relative', width: W, height: H, borderRadius: 4, overflow: 'hidden', background: '#050608' }}>
               {f >= 0 && f < CORTE && <Vinheta f={f} palavra={vinheta} />}
-              {f >= CORTE && <Jornal f={f - CORTE} selo={selo} manchete={manchete} sub={sub} letreiro={letreiro} doc={doc} carimbo={carimbo} />}
+              {f >= CORTE && <Jornal f={f - CORTE} selo={selo} manchete={manchete} sub={sub} letreiro={letreiro} doc={doc} carimbo={carimbo} bloco={bloco} />}
               {f >= CORTE - 6 && f <= CORTE + 6 && <div style={{ position: 'absolute', top: 0, bottom: 0, width: W * 1.2, left: cortina * W * 1.1 - W * 0.1, background: 'linear-gradient(90deg, transparent, #fff 25%, #fff 75%, transparent)', transform: 'skewX(-18deg)' }} />}
               {f >= 0 && <div style={{ position: 'absolute', inset: 0, background: '#fff', opacity: interpolate(f, [0, 6], [0.9, 0], limita) }} />}
               <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(125deg, rgba(255,255,255,0.10) 0%, transparent 35%)' }} />
@@ -157,13 +157,13 @@ export const GCalendario: React.FC<PropsGancho & { dia: number; mes?: number; fa
           {[3, 2, 1].map((k) => (
             <div key={k} style={{ position: 'absolute', left: k * 3, top: 150 + k * 8, width: 600 - k * 6, height: 520, borderRadius: '0 0 34px 34px', background: k % 2 ? '#E4DFD3' : '#EDE8DD' }} />
           ))}
-          <Folha d={atual} style={{ transform: `scale(${1 + (frame >= chegou ? (1 - pulo) * 0.06 : 0)})` }} />
+          <Folha d={voando >= 0 ? atual + 1 : atual} style={{ transform: `scale(${1 + (frame >= chegou ? (1 - pulo) * 0.06 : 0)})` }} />
           {/* círculo vermelho de caneta em volta do número */}
           <svg width="600" height="520" viewBox="0 0 600 520" style={{ position: 'absolute', left: 0, top: 150 }}>
             <ellipse cx="300" cy="215" rx="230" ry="150" fill="none" stroke={VERMELHO} strokeWidth="12" strokeLinecap="round" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - circulo} transform="rotate(-6 300 215)" opacity={0.9} />
           </svg>
           {voando >= 0 ? (
-            <Folha d={atual} style={{ transformOrigin: '50% 0%', transform: `rotateX(${interpolate(voando, [0, passo], [0, 110])}deg) translateY(${interpolate(voando, [0, passo], [0, -120])}px) rotate(${interpolate(voando, [0, passo], [0, -12])}deg)`, opacity: interpolate(voando, [0, passo], [1, 0.2]) }} />
+            <Folha d={atual} style={{ transformOrigin: '50% 0%', transform: `rotateX(${interpolate(voando, [0, passo], [0, 110])}deg) translateY(${interpolate(voando, [0, passo], [0, -120])}px) rotate(${interpolate(voando, [0, passo], [0, -12])}deg)`, opacity: voando >= passo - 1 ? 0 : 1 }} />
           ) : null}
           {/* topo: mês e argolas */}
           <div style={{ position: 'absolute', left: 0, top: 0, width: 600, height: 160, borderRadius: '34px 34px 0 0', background: `linear-gradient(180deg, #F0353B, #B5101A)`, boxShadow: 'inset 0 -6px 0 rgba(0,0,0,0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 76, letterSpacing: 6, color: '#fff', paddingTop: 20 }}>
@@ -210,8 +210,8 @@ export const GPlacas: React.FC<PropsGancho & { de: number; para: number; rotulo:
   return (
     <Fundo p={pal}>
       <Cabeca texto={titulo} em={a.ini} tamanho={120} faixa={pal.destaque} corFaixa={pal.tintaDestaque} />
-      <Em y={700}>
-        <div style={{ padding: '44px 54px 40px', borderRadius: 50, background: 'linear-gradient(180deg, #1A1C22, #0C0D10)', boxShadow: '0 0 0 3px #2E323B, inset 0 2px 0 rgba(255,255,255,0.08), 0 60px 90px rgba(0,0,0,0.6)', transform: `translateY(${(1 - caixa) * 600}px)`, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
+      <Em y={640}>
+        <div style={{ padding: '36px 54px 24px', borderRadius: 50, background: 'linear-gradient(180deg, #1A1C22, #0C0D10)', boxShadow: '0 0 0 3px #2E323B, inset 0 2px 0 rgba(255,255,255,0.08), 0 60px 90px rgba(0,0,0,0.6)', transform: `translateY(${(1 - caixa) * 600}px)`, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
           <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 36, letterSpacing: 12, color: cor.ouro, marginBottom: 26 }}>FALTAM</div>
           <div style={{ display: 'flex', gap: 22 }}>
             {[0, 1].map((k) => (
@@ -221,7 +221,7 @@ export const GPlacas: React.FC<PropsGancho & { de: number; para: number; rotulo:
           <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 84, letterSpacing: 10, color: '#fff', marginTop: 24 }}>{rotulo}</div>
         </div>
       </Em>
-      <Em y={1460}>
+      <Em y={1490}>
         <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 52, lineHeight: 1.1, color: '#fff', textAlign: 'center', whiteSpace: 'pre-line', opacity: Math.min(1, leg * 2), transform: `translateY(${(1 - leg) * 60}px)` }}>{legenda}</div>
       </Em>
       <Efeito nome="whoosh" em={a.ini - 6} volume={0.35} />
@@ -262,11 +262,11 @@ export const GJornalImpresso: React.FC<PropsGancho & { manchete: string; data: s
   return (
     <Fundo p={pal}>
       <Cabeca texto={titulo} em={a.ini} tamanho={120} faixa={pal.destaque} corFaixa={pal.tintaDestaque} />
-      <Em y={680}>
-        <div style={{ width: 800, padding: '34px 40px 36px', background: 'linear-gradient(180deg, #F7F3E8, #ECE6D6)', boxShadow: '0 60px 90px rgba(0,0,0,0.55)', borderRadius: 6, transform: `perspective(1800px) rotate(${(1 - t) * 900 - 3 + Math.sin(frame / 40) * 0.6}deg) scale(${interpolate(t, [0, 1], [0.08, 1])}) rotateX(${(1 - t) * 20 + 4}deg)`, opacity: t > 0 ? 1 : 0 }}>
+      <Em y={650}>
+        <div style={{ width: 800, padding: '28px 40px 30px', background: 'linear-gradient(180deg, #F7F3E8, #ECE6D6)', boxShadow: '0 60px 90px rgba(0,0,0,0.55)', borderRadius: 6, transform: `perspective(1800px) rotate(${(1 - t) * 900 - 3 + Math.sin(frame / 40) * 0.6}deg) scale(${interpolate(t, [0, 1], [0.08, 1])}) rotateX(${(1 - t) * 20 + 4}deg)`, opacity: t > 0 ? 1 : 0 }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', borderBottom: '4px solid #2D2F36', paddingBottom: 6 }}>
-            <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 58, letterSpacing: 2, color: '#2D2F36' }}>Notícias da Cidade</div>
-            <div style={{ padding: '6px 14px 2px', background: VERMELHO, fontFamily: fonte.display, fontWeight: 800, fontSize: 28, color: '#fff' }}>EDIÇÃO EXTRA</div>
+            <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 50, whiteSpace: 'nowrap', color: '#2D2F36' }}>Notícias da Cidade</div>
+            <div style={{ padding: '6px 14px 2px', background: VERMELHO, fontFamily: fonte.display, fontWeight: 800, fontSize: 26, whiteSpace: 'nowrap', color: '#fff' }}>EDIÇÃO EXTRA</div>
           </div>
           <div style={{ fontFamily: fonte.corpo, fontWeight: 800, fontSize: 22, color: '#6B6558', margin: '8px 0 14px', borderBottom: '2px solid #CFC7B3', paddingBottom: 8 }}>{data}</div>
           <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 70, lineHeight: 1, color: '#1E1F25', whiteSpace: 'pre-line', marginBottom: 18 }}>{manchete}</div>
@@ -281,7 +281,7 @@ export const GJornalImpresso: React.FC<PropsGancho & { manchete: string; data: s
           </div>
         </div>
       </Em>
-      <Dados y={1420} itens={dadosConcurso(a, pal)} />
+      <Dados y={1450} itens={dadosConcurso(a, pal)} />
       <Efeito nome="whoosh" em={a.ini - 8} volume={0.45} />
       <Efeito nome="ding" em={a.ini + 22} volume={0.45} />
       {popDados(a)}
@@ -352,7 +352,7 @@ export const GConversa: React.FC<PropsGancho & { grupo: string; mensagens: Mensa
   const cel = useMola(a.ini - 10, { damping: 15, stiffness: 110 });
   const quando = mensagens.map((m) => em(a, m.frac));
   const molas = [0, 1, 2, 3, 4].map((i) => useMola(quando[i] ?? 99999, { damping: 14, stiffness: 180 })); // eslint-disable-line react-hooks/rules-of-hooks
-  const ALT = 150;
+  const alto = (m: Mensagem) => (m.de ? 30 : 0) + Math.ceil(m.texto.length / 21) * 41 + 30 + 18;
   // quantas já chegaram: o balão "digitando" aparece 14 quadros antes de cada uma
   const proxima = quando.findIndex((q) => frame < q);
   const digitando = proxima >= 0 && frame >= quando[proxima] - 14 && !mensagens[proxima].eu;
@@ -360,7 +360,7 @@ export const GConversa: React.FC<PropsGancho & { grupo: string; mensagens: Mensa
     <Fundo p={pal}>
       <Cabeca texto={titulo} em={a.ini} tamanho={120} faixa={pal.destaque} corFaixa={pal.tintaDestaque} />
       <div style={{ position: 'absolute', left: 540 - 300, top: 630, transform: `translateY(${(1 - cel) * 1000}px) perspective(1600px) rotateY(${-6 + Math.sin(frame / 40) * 2}deg)` }}>
-        <div style={{ width: 600, height: 1020, borderRadius: 86, padding: 16, background: 'linear-gradient(145deg, #6B6F7A 0%, #1D1F24 38%, #0E0F12 62%, #454953 100%)', boxShadow: '0 0 0 2px rgba(255,255,255,0.18) inset, 0 60px 100px rgba(0,0,0,0.55)' }}>
+        <div style={{ width: 600, height: 980, borderRadius: 86, padding: 16, background: 'linear-gradient(145deg, #6B6F7A 0%, #1D1F24 38%, #0E0F12 62%, #454953 100%)', boxShadow: '0 0 0 2px rgba(255,255,255,0.18) inset, 0 60px 100px rgba(0,0,0,0.55)' }}>
           <div style={{ position: 'relative', width: '100%', height: '100%', borderRadius: 72, overflow: 'hidden', background: 'linear-gradient(180deg, #EFE9E1, #E6DED3)' }}>
             <div style={{ position: 'absolute', left: 0, right: 0, top: 0, height: 170, background: '#1F2937', display: 'flex', alignItems: 'flex-end', padding: '0 30px 22px', gap: 18 }}>
               <div style={{ width: 74, height: 74, borderRadius: '50%', background: `linear-gradient(180deg, ${cor.laranjaVivo}, ${cor.laranja})`, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
@@ -373,10 +373,10 @@ export const GConversa: React.FC<PropsGancho & { grupo: string; mensagens: Mensa
             </div>
             <div style={{ position: 'absolute', left: 206 + 16, top: 24 - 16, width: 116, height: 34, borderRadius: 17, background: '#000' }} />
             {/* balões: os novos entram por baixo e empurram os antigos pra cima */}
-            <div style={{ position: 'absolute', left: 0, right: 0, bottom: 120, height: 680 }}>
+            <div style={{ position: 'absolute', left: 0, right: 0, bottom: 124, height: 640 }}>
               {mensagens.map((m, i) => {
                 if (frame < quando[i]) return null;
-                const sobe = molas.slice(i + 1, mensagens.length).reduce((s, v) => s + v * ALT, 0);
+                const sobe = mensagens.slice(i + 1).reduce((s, x, k) => s + molas[i + 1 + k] * alto(x), 0);
                 const p = molas[i];
                 return (
                   <div key={i} style={{ position: 'absolute', bottom: sobe, [m.eu ? 'right' : 'left']: 24, maxWidth: 440, padding: '14px 22px 16px', borderRadius: m.eu ? '28px 28px 6px 28px' : '28px 28px 28px 6px', background: m.eu ? '#FFE3CC' : '#FFFFFF', boxShadow: '0 4px 10px rgba(0,0,0,0.12)', transform: `scale(${interpolate(p, [0, 1], [0.6, 1])})`, transformOrigin: m.eu ? '100% 100%' : '0% 100%', opacity: Math.min(1, p * 2) }}>
@@ -385,13 +385,6 @@ export const GConversa: React.FC<PropsGancho & { grupo: string; mensagens: Mensa
                   </div>
                 );
               })}
-              {digitando ? (
-                <div style={{ position: 'absolute', bottom: -96, left: 24, padding: '18px 24px', borderRadius: '28px 28px 28px 6px', background: '#fff', display: 'flex', gap: 10 }}>
-                  {[0, 1, 2].map((k) => (
-                    <div key={k} style={{ width: 14, height: 14, borderRadius: '50%', background: '#9CA3AF', transform: `translateY(${Math.sin(frame / 3 + k) * 4}px)` }} />
-                  ))}
-                </div>
-              ) : null}
             </div>
             <div style={{ position: 'absolute', left: 20, right: 20, bottom: 26, height: 76, borderRadius: 38, background: '#fff', display: 'flex', alignItems: 'center', padding: '0 28px', fontFamily: fonte.corpo, fontWeight: 700, fontSize: 28, color: '#9CA3AF' }}>Mensagem</div>
           </div>
@@ -450,6 +443,8 @@ export const GBusca: React.FC<PropsGancho & { consulta: string; resultados: { ti
       </Em>
       <Efeito nome="whoosh" em={a.ini - 10} volume={0.3} />
       <Efeito nome="pop" em={clique} volume={0.45} />
+      <Dados y={1400} itens={dadosConcurso(a, pal)} />
+      {popDados(a)}
       <Aviso />
     </Fundo>
   );
@@ -463,8 +458,10 @@ export const GEnvelope: React.FC<PropsGancho & { tipo?: 'envelope' | 'presente';
   const abre = interpolate(frame, [a.ini + 10, a.ini + 24], [0, 1], sai);
   const sobe = useMola(a.ini + 22, { damping: 14, stiffness: 110 });
   const presente = tipo === 'presente';
+  // a carta só aparece da base do envelope para cima
   const Carta = (
-    <div style={{ position: 'absolute', left: 60, top: 40, width: 600, height: 640, padding: '44px 46px', borderRadius: 18, background: 'linear-gradient(180deg, #FFFFFF, #F6F3EC)', boxShadow: '0 20px 40px rgba(0,0,0,0.3)', transform: `translateY(${interpolate(sobe, [0, 1], [380, -330])}px)` }}>
+    <div style={{ position: 'absolute', left: 0, right: 0, top: -900, bottom: 12, overflow: 'hidden' }}>
+    <div style={{ position: 'absolute', left: 60, top: 940, width: 600, height: 640, padding: '44px 46px', borderRadius: 18, background: 'linear-gradient(180deg, #FFFFFF, #F6F3EC)', boxShadow: '0 20px 40px rgba(0,0,0,0.3)', transform: `translateY(${interpolate(sobe, [0, 1], [380, -330])}px)` }}>
       <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 28, letterSpacing: 6, color: cor.laranja }}>{cabecalho}</div>
       <div style={{ height: 4, width: 90, borderRadius: 2, background: cor.laranjaVivo, margin: '14px 0 26px' }} />
       {linhas.map((l, i) => {
@@ -479,6 +476,7 @@ export const GEnvelope: React.FC<PropsGancho & { tipo?: 'envelope' | 'presente';
         );
       })}
     </div>
+    </div>
   );
   return (
     <Fundo p={pal}>
@@ -491,7 +489,7 @@ export const GEnvelope: React.FC<PropsGancho & { tipo?: 'envelope' | 'presente';
             <div style={{ position: 'absolute', left: 0, right: 0, top: 120, bottom: 0, borderRadius: '0 0 24px 24px', background: 'linear-gradient(180deg, #E5262B, #B3161C)', boxShadow: 'inset 0 6px 0 rgba(255,255,255,0.15)' }} />
             <div style={{ position: 'absolute', left: 330, top: 120, width: 60, bottom: 0, background: 'linear-gradient(90deg, #E8B21C, #FFD54A, #E8B21C)' }} />
             {/* tampa que salta */}
-            <div style={{ position: 'absolute', left: -20, top: -10, width: 760, height: 130, borderRadius: 20, background: 'linear-gradient(180deg, #F0353B, #C0161C)', boxShadow: '0 16px 24px rgba(0,0,0,0.35)', transform: `translate(${abre * 260}px, ${-abre * 420}px) rotate(${abre * 24}deg)` }}>
+            <div style={{ position: 'absolute', left: -20, top: -10, width: 760, height: 130, borderRadius: 20, background: 'linear-gradient(180deg, #F0353B, #C0161C)', boxShadow: '0 16px 24px rgba(0,0,0,0.35)', transform: `translate(${abre * 900}px, ${-abre * 160}px) rotate(${abre * 40}deg)`, opacity: abre >= 1 ? 0 : 1, zIndex: 5 }}>
               <div style={{ position: 'absolute', left: 350, top: 0, width: 60, height: '100%', background: 'linear-gradient(90deg, #E8B21C, #FFD54A, #E8B21C)' }} />
               <div style={{ position: 'absolute', left: 300, top: -70, width: 160, height: 90 }}>
                 <div style={{ position: 'absolute', left: 0, top: 10, width: 80, height: 70, borderRadius: '50% 10% 50% 50%', border: '16px solid #FFD54A', transform: 'rotate(-20deg)' }} />
@@ -568,14 +566,14 @@ export const GPartidas: React.FC<PropsGancho & { linhas: { destino: string; data
             <span>STATUS</span>
           </div>
           {linhas.map((l, i) => {
-            const t = em(a, 0.2 + i * 0.25);
+            const t = em(a, 0.12 + i * 0.18);
             return (
-              <div key={l.destino} style={{ display: 'flex', alignItems: 'center', padding: '12px 6px', borderBottom: '2px solid #1B1E24' }}>
+              <div key={l.destino} style={{ display: 'flex', alignItems: 'center', padding: '26px 6px', borderBottom: '2px solid #1B1E24' }}>
                 <div style={{ width: 400 }}>
-                  <Letras texto={l.destino} assenta={t} tam={34} />
+                  <Letras texto={l.destino} assenta={t} tam={42} />
                 </div>
                 <div style={{ width: 200 }}>
-                  <Letras texto={l.data} assenta={t + 6} tam={34} cor="#fff" />
+                  <Letras texto={l.data} assenta={t + 6} tam={40} cor="#fff" />
                 </div>
                 <div style={{ opacity: frame >= t + 18 ? 1 : 0, padding: '8px 16px 4px', borderRadius: 10, background: l.corStatus ?? '#15803D', fontFamily: fonte.display, fontWeight: 800, fontSize: 30, color: '#fff', whiteSpace: 'nowrap', transform: `scale(${frame >= t + 18 ? 1 + Math.max(0, 1 - (frame - t - 18) / 6) * 0.2 : 1})`, boxShadow: l.corStatus === VERMELHO && Math.floor(frame / 10) % 2 ? `0 0 24px ${VERMELHO}` : 'none' }}>
                   {l.status}
@@ -587,15 +585,17 @@ export const GPartidas: React.FC<PropsGancho & { linhas: { destino: string; data
       </Em>
       <Efeito nome="whoosh" em={a.ini - 10} volume={0.35} />
       {linhas.map((_, i) => (
-        <Efeito key={i} nome="pop" em={em(a, 0.2 + i * 0.25) + 18} volume={0.4} />
+        <Efeito key={i} nome="pop" em={em(a, 0.12 + i * 0.18) + 18} volume={0.4} />
       ))}
+      <Dados y={1330} itens={dadosConcurso(a, pal)} />
+      {popDados(a)}
       <Aviso />
     </Fundo>
   );
 };
 
 /* Outdoor na estrada à noite: os refletores acendem ------------------------------------ */
-export const GOutdoor: React.FC<PropsGancho & { linha1: string; linha2: string; rodape: string }> = ({ falas, pal, titulo, linha1, linha2, rodape }) => {
+export const GOutdoor: React.FC<PropsGancho & { linha1: string; linha2: string; rodape: string; sobre?: string }> = ({ falas, pal, titulo, linha1, linha2, rodape, sobre = 'CONCURSO DE PALMITAL' }) => {
   const [a] = falas;
   const frame = useCurrentFrame();
   const acende = a.ini + 14;
@@ -625,7 +625,7 @@ export const GOutdoor: React.FC<PropsGancho & { linha1: string; linha2: string; 
         ))}
         <div style={{ position: 'relative', height: 500, borderRadius: 14, border: '14px solid #2B2F37', background: `linear-gradient(135deg, ${cor.laranjaVivo}, ${cor.laranja})`, overflow: 'hidden', filter: `brightness(${0.25 + luz * 0.75})` }}>
           <div style={{ position: 'absolute', right: -120, top: -120, width: 460, height: 460, borderRadius: '50%', background: 'rgba(255,255,255,0.12)' }} />
-          <div style={{ position: 'absolute', left: 54, top: 56, fontFamily: fonte.corpo, fontWeight: 900, fontSize: 32, letterSpacing: 6, color: 'rgba(255,255,255,0.85)' }}>PREFEITURA DE PALMITAL</div>
+          <div style={{ position: 'absolute', left: 54, top: 56, fontFamily: fonte.corpo, fontWeight: 900, fontSize: 32, letterSpacing: 6, color: 'rgba(255,255,255,0.85)' }}>{sobre}</div>
           <div style={{ position: 'absolute', left: 50, top: 110, fontFamily: fonte.display, fontWeight: 800, fontSize: 120, lineHeight: 0.98, color: '#fff', textShadow: '0 8px 0 rgba(0,0,0,0.12)' }}>
             {linha1}
             <br />
@@ -728,10 +728,10 @@ export const GLargada: React.FC<PropsGancho & { grito: string; legenda: string }
           })}
         </div>
       </div>
-      <Em y={1300}>
-        <div style={{ padding: '14px 50px 6px', borderRadius: 30, background: 'linear-gradient(180deg, #4ADE80, #16A34A)', boxShadow: '0 12px 0 #0F5F2D, 0 30px 50px rgba(0,0,0,0.4)', fontFamily: fonte.display, fontWeight: 800, fontSize: 110, color: '#fff', transform: `scale(${grit}) rotate(${(1 - grit) * -10 - 3}deg)`, opacity: Math.min(1, grit * 3) }}>{grito}</div>
+      <Em y={1265}>
+        <div style={{ padding: '10px 50px 2px', borderRadius: 30, background: 'linear-gradient(180deg, #4ADE80, #16A34A)', boxShadow: '0 12px 0 #0F5F2D, 0 30px 50px rgba(0,0,0,0.4)', fontFamily: fonte.display, fontWeight: 800, fontSize: 110, color: '#fff', transform: `scale(${grit}) rotate(${(1 - grit) * -10 - 3}deg)`, opacity: Math.min(1, grit * 3) }}>{grito}</div>
       </Em>
-      <Em y={1500}>
+      <Em y={1520}>
         <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 46, color: '#fff', textAlign: 'center', whiteSpace: 'pre-line', lineHeight: 1.1, opacity: Math.min(1, leg * 2), transform: `translateY(${(1 - leg) * 50}px)` }}>{legenda}</div>
       </Em>
       <Efeito nome="whoosh" em={a.ini - 10} volume={0.3} />

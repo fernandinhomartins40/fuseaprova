@@ -1,0 +1,37 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v72/voz-gancho-1.wav",
+      "segundos": 4.809,
+      "texto": "A areia tá correndo: faltam cinco dias pra acabar a inscrição do concurso de Palmital."
+    }
+  ],
+  "meio": [
+    {
+      "arquivo": "audio/v72/voz-meio-1.wav",
+      "segundos": 6.306,
+      "texto": "Não precisa de horas: quinze minutos por dia, com lição, questões e revisão, já te colocam no ritmo."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v72/voz-app-1.wav",
+      "segundos": 4.744,
+      "texto": "O Fuse Aprova organiza esses quinze minutos pra você, todo dia, até a prova."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v72/voz-oferta-1.wav",
+      "segundos": 4.395,
+      "texto": "O acesso completo sai por duzentos e noventa e sete reais, à vista no Pix."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v72/voz-fecho-1.wav",
+      "segundos": 5.078,
+      "texto": "O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital."
+    }
+  ]
+}

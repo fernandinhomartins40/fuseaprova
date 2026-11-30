@@ -1,0 +1,42 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v52/voz-gancho-1.wav",
+      "segundos": 6.051,
+      "texto": "Palmital, a contagem começou: faltam vinte e cinco dias pra acabar a inscrição do concurso da Prefeitura."
+    }
+  ],
+  "meio": [
+    {
+      "arquivo": "audio/v52/voz-meio-1.wav",
+      "segundos": 6.6,
+      "texto": "Inscrição até vinte e sete de dezembro. Prova em vinte e um de fevereiro. Dá tempo, se você começar agora."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v52/voz-app-1.wav",
+      "segundos": 6.165,
+      "texto": "No Fuse Aprova, você segue a trilha do seu cargo, treina com questões no estilo da banca FAU e revisa o que errou."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v52/voz-oferta-1.wav",
+      "segundos": 5.846,
+      "texto": "Até cinco de dezembro, tudo isso sai por cento e noventa e sete reais, em até seis vezes sem juros."
+    },
+    {
+      "arquivo": "audio/v52/voz-oferta-2.wav",
+      "segundos": 2.48,
+      "texto": "Depois, duzentos e noventa e sete."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v52/voz-fecho-1.wav",
+      "segundos": 4.316,
+      "texto": "O link tá na bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    }
+  ]
+}

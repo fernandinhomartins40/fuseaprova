@@ -1,0 +1,36 @@
+{
+  "voz": "GDzHdQOi6jjf8zaXhCYD",
+  "nomeVoz": "Raquel",
+  "modelo": "eleven_v4",
+  "semente": 1018,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Um presente",
+  "dia": "24/12",
+  "falas": {
+    "gancho": [
+      "Na véspera de Natal, que tal um presente pro seu futuro? Faltam três dias pra acabar a inscrição de Palmital."
+    ],
+    "meio": [
+      "Quem deixa pra janeiro corre no fim. Quem começa agora estuda com calma e revisa com tempo."
+    ],
+    "app": [
+      "O Fuse Aprova é o presente certo: trilha do seu cargo, questões da banca e simulados."
+    ],
+    "oferta": [
+      "O acesso completo sai por duzentos e noventa e sete reais, no Pix."
+    ],
+    "fecho": [
+      "Garanta o seu no link da bio. E o Fuse Aprova deseja um feliz Natal pra você e sua família."
+    ]
+  }
+}

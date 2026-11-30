@@ -1,0 +1,37 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v74/voz-gancho-1.wav",
+      "segundos": 7.018,
+      "texto": "Na véspera de Natal, que tal um presente pro seu futuro? Faltam três dias pra acabar a inscrição de Palmital."
+    }
+  ],
+  "meio": [
+    {
+      "arquivo": "audio/v74/voz-meio-1.wav",
+      "segundos": 6.309,
+      "texto": "Quem deixa pra janeiro corre no fim. Quem começa agora estuda com calma e revisa com tempo."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v74/voz-app-1.wav",
+      "segundos": 6.179,
+      "texto": "O Fuse Aprova é o presente certo: trilha do seu cargo, questões da banca e simulados."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v74/voz-oferta-1.wav",
+      "segundos": 4.385,
+      "texto": "O acesso completo sai por duzentos e noventa e sete reais, no Pix."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v74/voz-fecho-1.wav",
+      "segundos": 6.288,
+      "texto": "Garanta o seu no link da bio. E o Fuse Aprova deseja um feliz Natal pra você e sua família."
+    }
+  ]
+}

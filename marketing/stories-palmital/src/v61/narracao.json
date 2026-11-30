@@ -1,0 +1,37 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v61/voz-gancho-1.wav",
+      "segundos": 6.264,
+      "texto": "Atenção, passageiros com destino à Prefeitura de Palmital: a inscrição segue aberta por mais dezesseis dias."
+    }
+  ],
+  "meio": [
+    {
+      "arquivo": "audio/v61/voz-meio-1.wav",
+      "segundos": 4.57,
+      "texto": "Daqui até a prova são setenta e dois dias. Tempo bom pra quem começa agora."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v61/voz-app-1.wav",
+      "segundos": 5.477,
+      "texto": "No Fuse Aprova, a viagem já vem planejada: trilha do seu cargo, simulados e revisão."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v61/voz-oferta-1.wav",
+      "segundos": 4.443,
+      "texto": "O acesso completo sai por duzentos e noventa e sete reais, à vista no Pix."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v61/voz-fecho-1.wav",
+      "segundos": 5.537,
+      "texto": "Embarque pelo link da bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital."
+    }
+  ]
+}

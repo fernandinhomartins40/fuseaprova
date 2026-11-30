@@ -39,12 +39,12 @@ VIDEOS = [
         'app': ['No Fuse Aprova, as três peças já vêm encaixadas, direto no seu celular.'],
         'oferta': ['Até cinco de dezembro, o acesso completo sai por cento e noventa e sete reais, em até seis vezes sem juros.', 'Depois, duzentos e noventa e sete.'],
         'fecho': [FECHO_A]}, 'Saiu o concurso e a pergunta é: por onde começar? Conteúdo do cargo, questões da banca e revisão, tudo no Fuse Aprova. R$ 197 em até 6x até 05/12.'),
-    (54, '04/12', 'Todo mundo pesquisando', {
-        'gancho': ['Em Palmital, todo mundo tá pesquisando a mesma coisa: como estudar pro concurso da Prefeitura.'],
+    (54, '04/12', 'Como estudar?', {
+        'gancho': ['Tá pesquisando como estudar pro concurso da Prefeitura de Palmital? Então olha isso.'],
         'meio': ['A resposta é constância: um pouco por dia, todo dia, até a prova.'],
         'app': ['O Fuse Aprova monta esse plano pra você, em lições curtas, pela trilha do seu cargo.'],
-        'oferta': ['Faltam dois dias pro valor promocional: cento e noventa e sete reais, em até seis vezes sem juros.', 'Depois do dia cinco, duzentos e noventa e sete.'],
-        'fecho': ['Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital.']}, 'Como estudar para o concurso de Palmital? Constância: um pouco por dia, todo dia. Faltam 2 dias para o valor de R$ 197 em até 6x.'),
+        'oferta': ['Amanhã é o último dia do valor promocional: cento e noventa e sete reais, em até seis vezes sem juros.', 'Depois do dia cinco, duzentos e noventa e sete.'],
+        'fecho': ['Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital.']}, 'Como estudar para o concurso de Palmital? Constância: um pouco por dia, todo dia. Amanhã é o último dia do valor de R$ 197 em até 6x.'),
     (55, '05/12', 'Última hora', {
         'gancho': ['Última hora: hoje é o último dia do Fuse Aprova por cento e noventa e sete reais.'],
         'meio': ['Antes da meia-noite: escolha o seu cargo, garanta o preparatório e comece a trilha ainda hoje.'],
@@ -59,19 +59,19 @@ VIDEOS = [
         'fecho': [FECHO_A]}, 'Faltam 21 dias para acabar a inscrição do concurso da Prefeitura de Palmital. Degrau por degrau até a prova, com o Fuse Aprova.'),
     (57, '07/12', 'Mire no seu cargo', {
         'gancho': ['Palmital, faltam vinte dias pra encerrar a inscrição do concurso da Prefeitura. São quarenta e nove cargos.'],
-        'meio': ['Não estude tudo de tudo. Mire no que cai pro seu cargo: português, matemática e as matérias específicas.'],
+        'meio': ['Não estude tudo de tudo. Mire no seu alvo: o edital, o seu cargo e as questões da banca.'],
         'app': ['O Fuse Aprova lê o edital com você e te ajuda a achar o seu cargo.'],
         'oferta': [OFERTA_PIX],
         'fecho': [FECHO_B]}, 'São 49 cargos no concurso de Palmital. Mire no seu: o Fuse Aprova lê o edital com você e ajuda a achar o seu cargo.'),
     (58, '08/12', 'Lembrete do dia', {
         'gancho': ['Lembrete do dia: faltam dezenove dias pra acabar a inscrição do concurso de Palmital.'],
         'meio': ['Quinze minutos por dia já fazem diferença: uma lição, algumas questões e a revisão do que você errou.'],
-        'app': ['O Fuse Aprova te lembra todo dia e traz de volta o que você errou, no tempo certo.'],
+        'app': ['O Fuse Aprova tem lembretes de estudo e traz de volta o que você errou, no tempo certo.'],
         'oferta': ['Tudo isso por duzentos e noventa e sete reais, à vista no Pix.'],
-        'fecho': [FECHO_A]}, 'Faltam 19 dias para a inscrição acabar. 15 minutos por dia já fazem diferença. O Fuse Aprova te lembra todo dia.'),
+        'fecho': [FECHO_A]}, 'Faltam 19 dias para a inscrição acabar. 15 minutos por dia já fazem diferença. O Fuse Aprova tem lembretes de estudo e revisão dos erros.'),
     (59, '09/12', 'Edição extra', {
         'gancho': ['Edição extra: o concurso da Prefeitura de Palmital tem quarenta e nove cargos, e faltam dezoito dias pra se inscrever.'],
-        'meio': ['Quem faz um pouco todo dia vê o número de questões crescer semana após semana.'],
+        'meio': ['Com dez questões por dia, em quatro semanas são duzentas e oitenta questões feitas.'],
         'app': ['No Fuse Aprova são mais de dez mil questões no estilo da banca, cada uma com explicação.'],
         'oferta': ['O acesso completo sai por duzentos e noventa e sete reais, no Pix.'],
         'fecho': ['O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital.']}, 'Edição extra: 49 cargos e 18 dias para se inscrever no concurso de Palmital. Mais de 10 mil questões com explicação no Fuse Aprova.'),
@@ -85,7 +85,7 @@ VIDEOS = [
         'gancho': ['Atenção, passageiros com destino à Prefeitura de Palmital: a inscrição segue aberta por mais dezesseis dias.'],
         'meio': ['Daqui até a prova são setenta e dois dias. Tempo bom pra quem começa agora.'],
         'app': ['No Fuse Aprova, a viagem já vem planejada: trilha do seu cargo, simulados e revisão.'],
-        'oferta': ['A passagem completa sai por duzentos e noventa e sete reais, à vista no Pix.'],
+        'oferta': ['O acesso completo sai por duzentos e noventa e sete reais, à vista no Pix.'],
         'fecho': ['Embarque pelo link da bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital.']}, 'Destino: Prefeitura de Palmital. Inscrição aberta por mais 16 dias e 72 dias até a prova. Embarque no Fuse Aprova.'),
     (62, '12/12', 'Tá na placa', {
         'gancho': ['Tá até na placa: faltam quinze dias pra acabar a inscrição do concurso de Palmital.'],
@@ -113,10 +113,10 @@ VIDEOS = [
         'fecho': [FECHO_A]}, 'Lembrete: faltam 12 dias para a inscrição de Palmital. Um bloco de estudo por dia, no seu ritmo, com o Fuse Aprova.'),
     (66, '16/12', 'Urgente', {
         'gancho': ['Urgente: faltam onze dias pra acabar a inscrição do concurso da Prefeitura de Palmital.'],
-        'meio': ['Na prova, cada parte conta: português, matemática e as matérias do seu cargo.'],
+        'meio': ['Na prova, cada ponto conta. Comece pela base: português, matemática e conhecimentos gerais.'],
         'app': ['No Fuse Aprova, você treina cada parte com questões no estilo da banca FAU.'],
         'oferta': ['Tudo isso por duzentos e noventa e sete reais, à vista no Pix.'],
-        'fecho': [FECHO_B]}, 'Urgente: faltam 11 dias para a inscrição do concurso de Palmital. Treine cada parte da prova no estilo da banca FAU.'),
+        'fecho': [FECHO_B]}, 'Urgente: faltam 11 dias para a inscrição do concurso de Palmital. Comece pela base e treine no estilo da banca FAU.'),
     (67, '17/12', 'Faltam 10 dias', {
         'gancho': ['No grupo do trabalho, a conversa é uma só: faltam dez dias pra acabar a inscrição do concurso de Palmital.'],
         'meio': ['Coloca na lista da semana: fazer a inscrição, escolher o cargo e estudar quinze minutos por dia.'],
@@ -131,14 +131,14 @@ VIDEOS = [
         'fecho': [FECHO_B]}, 'A inscrição do concurso de Palmital vai até 27/12: faltam 9 dias. Estude no alvo com o Fuse Aprova.'),
     (69, '19/12', 'A contagem continua', {
         'gancho': ['A contagem continua: faltam oito dias pra acabar a inscrição do concurso da Prefeitura de Palmital.'],
-        'meio': ['Começando hoje, em três semanas você já terá treinado mais de cem questões, um pouquinho por dia.'],
+        'meio': ['Com cinco questões por dia, em três semanas você já treinou mais de cem.'],
         'app': ['No Fuse Aprova, o treino é com questões no estilo da banca FAU e simulados no formato da prova.'],
         'oferta': [OFERTA_PIX],
-        'fecho': [FECHO_A]}, 'Faltam 8 dias para a inscrição acabar. Um pouquinho por dia e, em 3 semanas, mais de 100 questões treinadas.'),
+        'fecho': [FECHO_A]}, 'Faltam 8 dias para a inscrição acabar. Com 5 questões por dia, em 3 semanas você já treinou mais de 100.'),
     (70, '20/12', 'Uma semana', {
         'gancho': ['Vinte de dezembro. Falta uma semana pra acabar a inscrição do concurso de Palmital.'],
         'meio': ['Daqui a uma semana, fecha a inscrição. E depois, sessenta e três dias até a prova.'],
-        'app': ['Com o Fuse Aprova, cada um desses dias vira uma lição da trilha do seu cargo.'],
+        'app': ['No Fuse Aprova, cada um desses dias vira uma lição da trilha do seu cargo.'],
         'oferta': ['Tudo isso por duzentos e noventa e sete reais, no Pix.'],
         'fecho': ['O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital.']}, 'Falta 1 semana para a inscrição do concurso de Palmital acabar. Depois, 63 dias até a prova. Cada dia, uma lição.'),
     (71, '21/12', 'Seu celular avisou', {
@@ -210,8 +210,12 @@ def gerar() -> None:
         anterior = json.loads(arq.read_text(encoding='utf-8')) if arq.exists() else {}
         roteiro = dict(voz=voz, nomeVoz=nome, modelo='eleven_v4', semente=500 + n * 7, ajustes=AJUSTES,
                        pronuncia={'Fuse': 'Fúzi', 'Aprova': 'Aprôva', 'FAU': 'Fáu'}, titulo=titulo, dia=dia, falas=falas)
-        if anterior.get('sementes') and anterior.get('falas') == falas:
-            roteiro['sementes'] = anterior['sementes']  # mantém as sementes que o confere_nome achou
+        # mantém as sementes que o confere_nome achou, nas falas que não mudaram
+        velhas = {f'{c}:{i + 1}': t for c, l in anterior.get('falas', {}).items() for i, t in enumerate(l)}
+        novas = {f'{c}:{i + 1}': t for c, l in falas.items() for i, t in enumerate(l)}
+        sementes = {k: x for k, x in anterior.get('sementes', {}).items() if velhas.get(k) == novas.get(k)}
+        if sementes:
+            roteiro['sementes'] = sementes
         arq.write_text(json.dumps(roteiro, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         pasta = RAIZ / 'src' / v
         pasta.mkdir(exist_ok=True)
@@ -244,6 +248,12 @@ def voz(v: str) -> None:
     narr = RAIZ / 'src' / v / 'narracao.json'
     if not narr.exists():
         roda('scripts/narracao.py', v)
+    # regrava só as falas cujo texto mudou no roteiro depois da gravação
+    falas = json.loads((RAIZ / 'roteiros' / f'{v}.json').read_text(encoding='utf-8'))['falas']
+    gravadas = json.loads(narr.read_text(encoding='utf-8'))
+    mudou = [f'{c}:{i + 1}' for c, l in falas.items() for i, t in enumerate(l) if t not in [g['texto'] for g in gravadas[c][i:i + 1]]]
+    if mudou:
+        roda('scripts/narracao.py', v, '--so', *mudou)
     roda('scripts/confere_nome.py', v)
     roda('scripts/trilha.py', v)
     sys.path.insert(0, str(RAIZ / 'scripts'))

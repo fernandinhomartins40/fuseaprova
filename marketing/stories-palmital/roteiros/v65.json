@@ -1,0 +1,36 @@
+{
+  "voz": "7lu3ze7orhWaNeSPowWx",
+  "nomeVoz": "Lucas",
+  "modelo": "eleven_v4",
+  "semente": 955,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Chegou um lembrete",
+  "dia": "15/12",
+  "falas": {
+    "gancho": [
+      "Chegou um lembrete pra você: faltam doze dias pra acabar a inscrição do concurso de Palmital."
+    ],
+    "meio": [
+      "Monte a semana assim: um bloco de estudo por dia, sem pular. Sete dias, sete blocos."
+    ],
+    "app": [
+      "O Fuse Aprova cabe na rotina: lições curtas, no seu ritmo, no intervalo ou em casa."
+    ],
+    "oferta": [
+      "O acesso completo sai por duzentos e noventa e sete reais, à vista no Pix."
+    ],
+    "fecho": [
+      "Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital."
+    ]
+  }
+}

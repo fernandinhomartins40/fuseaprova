@@ -1,0 +1,39 @@
+{
+  "voz": "2CECaLAGTS5NRGxgbcxr",
+  "nomeVoz": "Davi Andrei",
+  "modelo": "eleven_v4",
+  "semente": 920,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Anota aí",
+  "dia": "10/12",
+  "falas": {
+    "gancho": [
+      "Anota aí: inscrição até vinte e sete de dezembro, prova em vinte e um de fevereiro, e quarenta e nove cargos."
+    ],
+    "meio": [
+      "Errou uma questão? Ela volta na revisão, até você acertar."
+    ],
+    "app": [
+      "O Fuse Aprova explica cada erro na hora e guarda a questão pra você revisar depois."
+    ],
+    "oferta": [
+      "O acesso completo sai por duzentos e noventa e sete reais no Pix."
+    ],
+    "fecho": [
+      "Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    ]
+  },
+  "sementes": {
+    "fecho:1": 777
+  }
+}

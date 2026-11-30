@@ -1,0 +1,36 @@
+{
+  "voz": "2CECaLAGTS5NRGxgbcxr",
+  "nomeVoz": "Davi Andrei",
+  "modelo": "eleven_v4",
+  "semente": 976,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Até quando?",
+  "dia": "18/12",
+  "falas": {
+    "gancho": [
+      "Até quando vai a inscrição? Até vinte e sete de dezembro. Ou seja: faltam nove dias."
+    ],
+    "meio": [
+      "Com pouco tempo, cada hora conta. Estude no alvo: o edital do seu cargo, questões da banca e revisão."
+    ],
+    "app": [
+      "No Fuse Aprova, cada questão vem com explicação, e o que você erra volta na revisão."
+    ],
+    "oferta": [
+      "O acesso completo sai por duzentos e noventa e sete reais, à vista no Pix."
+    ],
+    "fecho": [
+      "O link tá na bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    ]
+  }
+}

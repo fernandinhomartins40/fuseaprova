@@ -1,0 +1,37 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v59/voz-gancho-1.wav",
+      "segundos": 7.981,
+      "texto": "Edição extra: o concurso da Prefeitura de Palmital tem quarenta e nove cargos, e faltam dezoito dias pra se inscrever."
+    }
+  ],
+  "meio": [
+    {
+      "arquivo": "audio/v59/voz-meio-1.wav",
+      "segundos": 5.784,
+      "texto": "Com dez questões por dia, em quatro semanas são duzentas e oitenta questões feitas."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v59/voz-app-1.wav",
+      "segundos": 6.029,
+      "texto": "No Fuse Aprova são mais de dez mil questões no estilo da banca, cada uma com explicação."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v59/voz-oferta-1.wav",
+      "segundos": 4.42,
+      "texto": "O acesso completo sai por duzentos e noventa e sete reais, no Pix."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v59/voz-fecho-1.wav",
+      "segundos": 5.881,
+      "texto": "O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital."
+    }
+  ]
+}

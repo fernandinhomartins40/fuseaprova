@@ -1,0 +1,37 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v57/voz-gancho-1.wav",
+      "segundos": 6.008,
+      "texto": "Palmital, faltam vinte dias pra encerrar a inscrição do concurso da Prefeitura. São quarenta e nove cargos."
+    }
+  ],
+  "meio": [
+    {
+      "arquivo": "audio/v57/voz-meio-1.wav",
+      "segundos": 5.954,
+      "texto": "Não estude tudo de tudo. Mire no seu alvo: o edital, o seu cargo e as questões da banca."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v57/voz-app-1.wav",
+      "segundos": 3.936,
+      "texto": "O Fuse Aprova lê o edital com você e te ajuda a achar o seu cargo."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v57/voz-oferta-1.wav",
+      "segundos": 5.979,
+      "texto": "O acesso completo sai por duzentos e noventa e sete reais no Pix, e libera assim que o pagamento é confirmado."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v57/voz-fecho-1.wav",
+      "segundos": 4.446,
+      "texto": "O link tá na bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    }
+  ]
+}

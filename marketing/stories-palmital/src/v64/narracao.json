@@ -1,0 +1,37 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v64/voz-gancho-1.wav",
+      "segundos": 5.349,
+      "texto": "Valendo! Faltam treze dias pra acabar a inscrição, e quem larga agora chega mais preparado."
+    }
+  ],
+  "meio": [
+    {
+      "arquivo": "audio/v64/voz-meio-1.wav",
+      "segundos": 6.115,
+      "texto": "Três passos: faça a inscrição, estude todo dia e treine com simulados no formato da prova."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v64/voz-app-1.wav",
+      "segundos": 5.65,
+      "texto": "No Fuse Aprova, os três passos já vêm organizados pra você, do primeiro dia até a prova."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v64/voz-oferta-1.wav",
+      "segundos": 5.976,
+      "texto": "O acesso completo sai por duzentos e noventa e sete reais no Pix, e libera assim que o pagamento é confirmado."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v64/voz-fecho-1.wav",
+      "segundos": 4.458,
+      "texto": "O link tá na bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    }
+  ]
+}

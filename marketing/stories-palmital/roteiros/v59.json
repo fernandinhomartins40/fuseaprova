@@ -1,0 +1,36 @@
+{
+  "voz": "ORgG8rwdAiMYRug8RJwR",
+  "nomeVoz": "Ana Alice",
+  "modelo": "eleven_v4",
+  "semente": 913,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Edição extra",
+  "dia": "09/12",
+  "falas": {
+    "gancho": [
+      "Edição extra: o concurso da Prefeitura de Palmital tem quarenta e nove cargos, e faltam dezoito dias pra se inscrever."
+    ],
+    "meio": [
+      "Com dez questões por dia, em quatro semanas são duzentas e oitenta questões feitas."
+    ],
+    "app": [
+      "No Fuse Aprova são mais de dez mil questões no estilo da banca, cada uma com explicação."
+    ],
+    "oferta": [
+      "O acesso completo sai por duzentos e noventa e sete reais, no Pix."
+    ],
+    "fecho": [
+      "O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital."
+    ]
+  }
+}

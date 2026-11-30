@@ -1,0 +1,37 @@
+{
+  "voz": "2CECaLAGTS5NRGxgbcxr",
+  "nomeVoz": "Davi Andrei",
+  "modelo": "eleven_v4",
+  "semente": 864,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "A contagem começou",
+  "dia": "02/12",
+  "falas": {
+    "gancho": [
+      "Palmital, a contagem começou: faltam vinte e cinco dias pra acabar a inscrição do concurso da Prefeitura."
+    ],
+    "meio": [
+      "Inscrição até vinte e sete de dezembro. Prova em vinte e um de fevereiro. Dá tempo, se você começar agora."
+    ],
+    "app": [
+      "No Fuse Aprova, você segue a trilha do seu cargo, treina com questões no estilo da banca FAU e revisa o que errou."
+    ],
+    "oferta": [
+      "Até cinco de dezembro, tudo isso sai por cento e noventa e sete reais, em até seis vezes sem juros.",
+      "Depois, duzentos e noventa e sete."
+    ],
+    "fecho": [
+      "O link tá na bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    ]
+  }
+}

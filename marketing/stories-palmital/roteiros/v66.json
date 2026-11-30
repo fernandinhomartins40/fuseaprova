@@ -1,0 +1,39 @@
+{
+  "voz": "GDzHdQOi6jjf8zaXhCYD",
+  "nomeVoz": "Raquel",
+  "modelo": "eleven_v4",
+  "semente": 962,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Urgente",
+  "dia": "16/12",
+  "falas": {
+    "gancho": [
+      "Urgente: faltam onze dias pra acabar a inscrição do concurso da Prefeitura de Palmital."
+    ],
+    "meio": [
+      "Na prova, cada ponto conta. Comece pela base: português, matemática e conhecimentos gerais."
+    ],
+    "app": [
+      "No Fuse Aprova, você treina cada parte com questões no estilo da banca FAU."
+    ],
+    "oferta": [
+      "Tudo isso por duzentos e noventa e sete reais, à vista no Pix."
+    ],
+    "fecho": [
+      "O link tá na bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    ]
+  },
+  "sementes": {
+    "fecho:1": 777
+  }
+}

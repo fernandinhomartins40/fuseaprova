@@ -1,0 +1,37 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v71/voz-gancho-1.wav",
+      "segundos": 5.807,
+      "texto": "Seu celular tá avisando: faltam seis dias pra acabar a inscrição do concurso de Palmital."
+    }
+  ],
+  "meio": [
+    {
+      "arquivo": "audio/v71/voz-meio-1.wav",
+      "segundos": 6.882,
+      "texto": "O segredo é revisar: a questão que você erra hoje volta depois, até virar acerto."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v71/voz-app-1.wav",
+      "segundos": 6.056,
+      "texto": "O Fuse Aprova faz isso sozinho: guarda os seus erros e traz de volta no tempo certo."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v71/voz-oferta-1.wav",
+      "segundos": 5.039,
+      "texto": "O acesso completo sai por duzentos e noventa e sete reais, à vista no Pix."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v71/voz-fecho-1.wav",
+      "segundos": 5.836,
+      "texto": "Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    }
+  ]
+}

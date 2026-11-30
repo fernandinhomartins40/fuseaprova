@@ -1,0 +1,37 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v60/voz-gancho-1.wav",
+      "segundos": 6.885,
+      "texto": "Anota aí: inscrição até vinte e sete de dezembro, prova em vinte e um de fevereiro, e quarenta e nove cargos."
+    }
+  ],
+  "meio": [
+    {
+      "arquivo": "audio/v60/voz-meio-1.wav",
+      "segundos": 3.936,
+      "texto": "Errou uma questão? Ela volta na revisão, até você acertar."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v60/voz-app-1.wav",
+      "segundos": 4.947,
+      "texto": "O Fuse Aprova explica cada erro na hora e guarda a questão pra você revisar depois."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v60/voz-oferta-1.wav",
+      "segundos": 3.808,
+      "texto": "O acesso completo sai por duzentos e noventa e sete reais no Pix."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v60/voz-fecho-1.wav",
+      "segundos": 5.097,
+      "texto": "Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    }
+  ]
+}

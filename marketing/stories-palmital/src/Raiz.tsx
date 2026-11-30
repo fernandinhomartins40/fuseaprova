@@ -54,6 +54,32 @@ import * as v48 from './v48';
 import * as v49 from './v49';
 import * as v50 from './v50';
 import * as v51 from './v51';
+import * as v52 from './v52';
+import * as v53 from './v53';
+import * as v54 from './v54';
+import * as v55 from './v55';
+import * as v56 from './v56';
+import * as v57 from './v57';
+import * as v58 from './v58';
+import * as v59 from './v59';
+import * as v60 from './v60';
+import * as v61 from './v61';
+import * as v62 from './v62';
+import * as v63 from './v63';
+import * as v64 from './v64';
+import * as v65 from './v65';
+import * as v66 from './v66';
+import * as v67 from './v67';
+import * as v68 from './v68';
+import * as v69 from './v69';
+import * as v71 from './v71';
+import * as v72 from './v72';
+import * as v73 from './v73';
+import * as v74 from './v74';
+import * as v75 from './v75';
+import * as v76 from './v76';
+import * as v77 from './v77';
+import * as v70 from './v70';
 import * as aula1 from './aula1';
 import * as aula2 from './aula2';
 import * as videoaula1 from './videoaula1';
@@ -112,6 +138,32 @@ const videos = [
   { id: 'v49', ...v49 },
   { id: 'v50', ...v50 },
   { id: 'v51', ...v51 },
+  { id: 'v52', ...v52 },
+  { id: 'v53', ...v53 },
+  { id: 'v54', ...v54 },
+  { id: 'v55', ...v55 },
+  { id: 'v56', ...v56 },
+  { id: 'v57', ...v57 },
+  { id: 'v58', ...v58 },
+  { id: 'v59', ...v59 },
+  { id: 'v60', ...v60 },
+  { id: 'v61', ...v61 },
+  { id: 'v62', ...v62 },
+  { id: 'v63', ...v63 },
+  { id: 'v64', ...v64 },
+  { id: 'v65', ...v65 },
+  { id: 'v66', ...v66 },
+  { id: 'v67', ...v67 },
+  { id: 'v68', ...v68 },
+  { id: 'v69', ...v69 },
+  { id: 'v71', ...v71 },
+  { id: 'v72', ...v72 },
+  { id: 'v73', ...v73 },
+  { id: 'v74', ...v74 },
+  { id: 'v75', ...v75 },
+  { id: 'v76', ...v76 },
+  { id: 'v77', ...v77 },
+  { id: 'v70', ...v70 },
   { id: 'aula1', ...aula1 },
   { id: 'aula2', ...aula2 },
   { id: 'videoaula1', ...videoaula1 },

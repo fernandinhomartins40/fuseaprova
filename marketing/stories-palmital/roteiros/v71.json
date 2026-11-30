@@ -1,0 +1,36 @@
+{
+  "voz": "ORgG8rwdAiMYRug8RJwR",
+  "nomeVoz": "Ana Alice",
+  "modelo": "eleven_v4",
+  "semente": 997,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Seu celular avisou",
+  "dia": "21/12",
+  "falas": {
+    "gancho": [
+      "Seu celular tá avisando: faltam seis dias pra acabar a inscrição do concurso de Palmital."
+    ],
+    "meio": [
+      "O segredo é revisar: a questão que você erra hoje volta depois, até virar acerto."
+    ],
+    "app": [
+      "O Fuse Aprova faz isso sozinho: guarda os seus erros e traz de volta no tempo certo."
+    ],
+    "oferta": [
+      "O acesso completo sai por duzentos e noventa e sete reais, à vista no Pix."
+    ],
+    "fecho": [
+      "Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    ]
+  }
+}

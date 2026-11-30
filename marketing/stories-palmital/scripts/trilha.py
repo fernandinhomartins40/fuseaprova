@@ -224,6 +224,14 @@ for _n, (_bpm, _g, _tom, _menor, _brilho) in enumerate(_CAMPANHA, start=24):
     ESTILOS[f'v{_n}'] = dict(bpm=_bpm, acordes=[[60 + _tom + x for x in a] for a in _ac],
                              baixos=[36 + _tom + a[0] - (12 if _tom + a[0] > 6 else 0) for a in _ac],
                              bumbo=0.58, baixo=0.32, brilho=_brilho, chimbal=0.8, semente=200 + _n * 7, groove=_g)
+# v52–v77: série "Saiu o concurso" — repete as batidas da campanha em outra ordem e em outro tom
+for _n in range(52, 78):
+    _bpm, _g, _tom, _menor, _brilho = _CAMPANHA[((_n - 52) * 5) % 23]
+    _tom = (_tom + 3 + _n % 4) % 12
+    _ac = _MENOR if _menor else _MAIOR
+    ESTILOS[f'v{_n}'] = dict(bpm=_bpm, acordes=[[60 + _tom + x for x in a] for a in _ac],
+                             baixos=[36 + _tom + a[0] - (12 if _tom + a[0] > 6 else 0) for a in _ac],
+                             bumbo=0.58, baixo=0.32, brilho=_brilho, chimbal=0.8, semente=200 + _n * 7, groove=_g)
 # Videoaulas por dados: uma trilha por matéria, gerada uma vez só.
 ESTILOS['portugues'] = ESTILOS['aula1']
 ESTILOS['matematica'] = ESTILOS['aula2']

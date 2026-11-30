@@ -1,0 +1,36 @@
+{
+  "voz": "ORgG8rwdAiMYRug8RJwR",
+  "nomeVoz": "Ana Alice",
+  "modelo": "eleven_v4",
+  "semente": 1025,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Feliz Natal",
+  "dia": "25/12",
+  "falas": {
+    "gancho": [
+      "Feliz Natal, Palmital! E um lembrete de presente: faltam só dois dias pra acabar a inscrição do concurso."
+    ],
+    "meio": [
+      "O preparo cabe numa caixa só: trilha do cargo, questões, simulados e revisão."
+    ],
+    "app": [
+      "No Fuse Aprova, tudo isso fica no seu celular, pra estudar no seu ritmo."
+    ],
+    "oferta": [
+      "O acesso completo sai por duzentos e noventa e sete reais, à vista no Pix."
+    ],
+    "fecho": [
+      "O link tá na bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    ]
+  }
+}

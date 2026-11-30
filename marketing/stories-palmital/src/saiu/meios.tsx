@@ -101,15 +101,15 @@ export const MEscada: React.FC<PropsMeio & { degraus: string[]; topo: string }> 
   const frame = useCurrentFrame();
   const n = degraus.length;
   const qs = marcas(falas, n + 1, 0.12, 0.88);
-  const ALT = 150;
-  const LARG = 230;
+  const ALT = 185;
+  const LARG = 240;
   const x0 = 540 - (LARG * (n + 1)) / 2;
   const base = 1560;
   // bolinha que pula de degrau em degrau
   const k = interpolate(frame, qs.flatMap((q) => [q, q + 10]), qs.flatMap((_, i) => [i, i + 1]).map((v) => v - 1), limita);
   const salto = Math.abs(Math.sin((k % 1) * Math.PI)) * 60;
-  const bx = x0 + (Math.max(0, k) + 0.5) * LARG;
-  const by = base - (Math.max(0, k) + 1) * ALT - 40 - salto;
+  const bx = x0 + (Math.max(0, k) + 0.3) * LARG;
+  const by = base - (Math.max(0, k) + 1) * ALT - 72 - salto;
   return (
     <Fundo p={pal}>
       {cabeca(titulo, falas[0].ini, pal)}
@@ -123,7 +123,7 @@ export const MEscada: React.FC<PropsMeio & { degraus: string[]; topo: string }> 
           </div>
         );
       })}
-      <svg width="90" height="120" viewBox="0 0 90 120" style={{ position: 'absolute', left: x0 + n * LARG + LARG / 2 - 30, top: base - (n + 1) * ALT - 120 }}>
+      <svg width="90" height="120" viewBox="0 0 90 120" style={{ position: 'absolute', left: x0 + n * LARG + LARG * 0.55, top: base - (n + 1) * ALT - 120, opacity: interpolate(frame, [qs[n] + 2, qs[n] + 8], [0, 1], limita) }}>
         <line x1="10" y1="4" x2="10" y2="120" stroke="#fff" strokeWidth="6" strokeLinecap="round" />
         <path d={`M12 8 Q45 ${0 + Math.sin(frame / 6) * 6} 80 14 L80 54 Q45 ${46 + Math.sin(frame / 6) * 6} 12 48Z`} fill="#E5262B" />
       </svg>
@@ -193,7 +193,6 @@ export const MGrafico: React.FC<PropsMeio & { barras: number[]; rotulos: string[
   const max = Math.max(...barras);
   const ALT = 560;
   const ultima = qs[qs.length - 1] + 14;
-  const seta = interpolate(frame, [ultima, ultima + 16], [0, 1], sai);
   return (
     <Fundo p={pal}>
       {cabeca(titulo, falas[0].ini, pal)}
@@ -218,9 +217,6 @@ export const MGrafico: React.FC<PropsMeio & { barras: number[]; rotulos: string[
               <div key={r} style={{ width: 120, textAlign: 'center', fontFamily: fonte.corpo, fontWeight: 900, fontSize: 26, color: cor.muted }}>{r}</div>
             ))}
           </div>
-          <svg width="940" height="840" viewBox="0 0 940 840" style={{ position: 'absolute', left: 0, top: 0 }}>
-            <path d={`M120 ${730 - (barras[0] / max) * ALT - 40} Q470 ${640 - ALT * 0.5} 800 ${730 - ALT - 40}`} fill="none" stroke={cor.verde} strokeWidth="8" strokeLinecap="round" strokeDasharray="1 1" pathLength={1} strokeDashoffset={1 - seta} opacity={0.9} />
-          </svg>
         </div>
       </Em>
       {pops(qs)}
@@ -230,42 +226,45 @@ export const MGrafico: React.FC<PropsMeio & { barras: number[]; rotulos: string[
   );
 };
 
-/* Quebra-cabeça: três peças voam e se encaixam -------------------------------------- */
-const PECA = 'M0 0 H150 C150 -40 210 -40 210 0 H360 V150 C320 150 320 210 360 210 V360 H0Z';
-export const MQuebra: React.FC<PropsMeio & { pecas: string[]; selo: string }> = ({ falas, pal, titulo, pecas, selo }) => {
+/* Quebra-cabeça: três peças empilhadas; a aba de cada uma entra no encaixe da de baixo */
+const PL = 760; // largura e altura da peça
+const PA = 240;
+const caminhoPeca = (i: number, n: number) => {
+  const topo = i > 0 ? `H320 C300 70 460 70 440 0 H${PL}` : `H${PL}`;
+  const base = i < n - 1 ? `H440 C460 ${PA + 70} 300 ${PA + 70} 320 ${PA} H0` : 'H0';
+  return `M0 0 ${topo} V${PA} ${base} Z`;
+};
+export const MQuebra: React.FC<PropsMeio & { pecas: string[]; icones: string[]; selo: string }> = ({ falas, pal, titulo, pecas, icones, selo }) => {
   const frame = useCurrentFrame();
-  const qs = marcas(falas, 3, 0.2, 0.75);
-  const pos = [
-    { x: 160, y: 760, dx: -700, dy: -200, r: -40 },
-    { x: 520, y: 760, dx: 700, dy: -300, r: 30 },
-    { x: 340, y: 1110, dx: 0, dy: 800, r: 60 },
-  ];
-  const fecha = qs[2] + 18;
+  const n = pecas.length;
+  const qs = marcas(falas, n, 0.2, 0.75);
+  const fecha = qs[n - 1] + 18;
   const brilho = useMola(fecha, { damping: 10, stiffness: 180 });
   return (
     <Fundo p={pal}>
       {cabeca(titulo, falas[0].ini, pal)}
-      {pecas.slice(0, 3).map((t, i) => {
+      {pecas.map((t, i) => {
         const p = interpolate(frame, [qs[i] - 4, qs[i] + 14], [0, 1], sai);
-        const c = CORES[i];
-        const o = pos[i];
         return (
-          <div key={t} style={{ position: 'absolute', left: o.x, top: o.y, width: 400, height: 360, transform: `translate(${(1 - p) * o.dx}px, ${(1 - p) * o.dy}px) rotate(${(1 - p) * o.r}deg)`, opacity: Math.min(1, p * 3), filter: 'drop-shadow(0 24px 30px rgba(0,0,0,0.45))' }}>
-            <svg width="400" height="400" viewBox="-20 -60 420 440" style={{ position: 'absolute', left: -20, top: -60 }}>
-              <path d={PECA} fill={c} stroke="rgba(255,255,255,0.5)" strokeWidth="6" />
-              <path d={PECA} fill="url(#brilhoPeca)" />
+          <div key={t} style={{ position: 'absolute', left: 540 - PL / 2, top: 690 + i * PA, width: PL, height: PA, transform: `translate(${(1 - p) * (i % 2 ? 1000 : -1000)}px, ${(1 - p) * 160}px) rotate(${(1 - p) * (i % 2 ? 24 : -24)}deg)`, opacity: Math.min(1, p * 3) }}>
+            <svg width={PL} height={PA + 80} viewBox={`0 0 ${PL} ${PA + 80}`} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible' }}>
               <defs>
-                <linearGradient id="brilhoPeca" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stopColor="rgba(255,255,255,0.3)" />
-                  <stop offset="1" stopColor="rgba(0,0,0,0.12)" />
+                <linearGradient id={`peca${i}`} x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stopColor="rgba(255,255,255,0.28)" />
+                  <stop offset="1" stopColor="rgba(0,0,0,0.14)" />
                 </linearGradient>
               </defs>
+              <path d={caminhoPeca(i, n)} fill={CORES[i % 4]} />
+              <path d={caminhoPeca(i, n)} fill={`url(#peca${i})`} stroke="rgba(255,255,255,0.75)" strokeWidth="5" strokeLinejoin="round" />
             </svg>
-            <div style={{ position: 'absolute', left: 0, top: 0, width: 360, height: 360, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 50, lineHeight: 1.02, color: '#fff', textAlign: 'center', whiteSpace: 'pre-line', textShadow: '0 4px 0 rgba(0,0,0,0.15)' }}>{t}</div>
+            <div style={{ position: 'absolute', left: 44, top: PA / 2 - 48, width: 96, height: 96, borderRadius: 30, background: 'rgba(255,255,255,0.2)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+              <Icone d={ICONES[icones[i]]} tamanho={60} traco={2.4} />
+            </div>
+            <div style={{ position: 'absolute', left: 170, right: 20, top: i > 0 ? 24 : 0, height: PA, display: 'flex', alignItems: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 58, lineHeight: 1.02, color: '#fff' }}>{t}</div>
           </div>
         );
       })}
-      <Em y={1510}>
+      <Em y={1480}>
         <div style={{ padding: '14px 40px 8px', borderRadius: 999, background: 'linear-gradient(180deg, #4ADE80, #16A34A)', boxShadow: '0 10px 0 #0F5F2D, 0 20px 30px rgba(0,0,0,0.4)', fontFamily: fonte.display, fontWeight: 800, fontSize: 50, color: '#fff', whiteSpace: 'nowrap', transform: `scale(${brilho})`, opacity: Math.min(1, brilho * 2) }}>{selo}</div>
       </Em>
       {qs.map((q) => (
@@ -281,33 +280,33 @@ export const MQuebra: React.FC<PropsMeio & { pecas: string[]; selo: string }> = 
 export const MLinha: React.FC<PropsMeio & { pontos: { rotulo: string; data: string; nota?: string }[] }> = ({ falas, pal, titulo, pontos }) => {
   const frame = useCurrentFrame();
   const qs = marcas(falas, pontos.length, 0.1, 0.8);
-  const x = (i: number) => 140 + (800 * i) / (pontos.length - 1);
+  const x = (i: number) => 190 + (700 * i) / (pontos.length - 1);
   const anda = interpolate(frame, qs.flatMap((q) => [q, q + 14]), qs.flatMap((_, i) => [Math.max(0, i - 1), i]), limita);
   const linha = interpolate(frame, [qs[0], qs[qs.length - 1] + 10], [0, 1], limita);
   return (
     <Fundo p={pal}>
       {cabeca(titulo, falas[0].ini, pal)}
-      <div style={{ position: 'absolute', left: 140, top: 1046, width: 800, height: 16, borderRadius: 8, background: 'rgba(255,255,255,0.15)' }} />
-      <div style={{ position: 'absolute', left: 140, top: 1046, width: 800 * linha, height: 16, borderRadius: 8, background: `linear-gradient(90deg, ${cor.ouro}, ${cor.laranjaVivo})`, boxShadow: '0 0 24px rgba(255,138,76,0.6)' }} />
+      <div style={{ position: 'absolute', left: 190, top: 1106, width: 700, height: 16, borderRadius: 8, background: 'rgba(255,255,255,0.15)' }} />
+      <div style={{ position: 'absolute', left: 190, top: 1106, width: 700 * linha, height: 16, borderRadius: 8, background: `linear-gradient(90deg, ${cor.ouro}, ${cor.laranjaVivo})`, boxShadow: '0 0 24px rgba(255,138,76,0.6)' }} />
       {pontos.map((pt, i) => {
         const p = useMola(qs[i], { damping: 11, stiffness: 180 }); // eslint-disable-line react-hooks/rules-of-hooks
         const acima = i % 2 === 0;
         const c = i === pontos.length - 1 ? cor.verde : i === 0 ? cor.laranjaVivo : cor.azul;
         return (
           <React.Fragment key={pt.rotulo}>
-            <div style={{ position: 'absolute', left: x(i) - 40, top: 1014, width: 80, height: 80, borderRadius: '50%', background: '#fff', border: `12px solid ${c}`, transform: `scale(${p})`, boxShadow: '0 10px 20px rgba(0,0,0,0.4)' }} />
-            <div style={{ position: 'absolute', left: x(i) - 160, width: 320, top: acima ? 720 : 1140, display: 'flex', justifyContent: 'center', opacity: Math.min(1, p * 2), transform: `translateY(${(1 - p) * (acima ? -60 : 60)}px)` }}>
+            <div style={{ position: 'absolute', left: x(i) - 40, top: 1074, width: 80, height: 80, borderRadius: '50%', background: '#fff', border: `12px solid ${c}`, transform: `scale(${p})`, boxShadow: '0 10px 20px rgba(0,0,0,0.4)' }} />
+            <div style={{ position: 'absolute', left: x(i) - 160, width: 320, top: acima ? 800 : 1204, display: 'flex', justifyContent: 'center', opacity: Math.min(1, p * 2), transform: `translateY(${(1 - p) * (acima ? -60 : 60)}px)` }}>
               <div style={{ padding: '20px 26px 18px', borderRadius: 30, ...cartaoBranco, borderTop: `8px solid ${c}`, textAlign: 'center', minWidth: 260 }}>
                 <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 26, letterSpacing: 3, color: c }}>{pt.rotulo}</div>
-                <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 72, lineHeight: 1, color: cor.tinta, paddingTop: 6 }}>{pt.data}</div>
+                <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 84, lineHeight: 1, color: cor.tinta, paddingTop: 6 }}>{pt.data}</div>
                 {pt.nota ? <div style={{ fontFamily: fonte.corpo, fontWeight: 800, fontSize: 24, color: cor.muted, marginTop: 4 }}>{pt.nota}</div> : null}
               </div>
             </div>
-            <div style={{ position: 'absolute', left: x(i) - 2, top: acima ? 1000 - 40 : 1094, width: 4, height: 40, background: 'rgba(255,255,255,0.4)', opacity: p }} />
+            <div style={{ position: 'absolute', left: x(i) - 2, top: acima ? 1020 : 1154, width: 4, height: 52, background: 'rgba(255,255,255,0.4)', opacity: p }} />
           </React.Fragment>
         );
       })}
-      <div style={{ position: 'absolute', left: x(anda) - 30, top: 960, fontSize: 0 }}>
+      <div style={{ position: 'absolute', left: x(anda) - 30, top: 1026, fontSize: 0 }}>
         <svg width="60" height="60" viewBox="0 0 24 24" style={{ filter: 'drop-shadow(0 6px 8px rgba(0,0,0,0.4))' }}>
           <path d="M12 22s7-6.4 7-12a7 7 0 0 0-14 0c0 5.6 7 12 7 12z" fill="#E5262B" stroke="#fff" strokeWidth="1.5" />
           <circle cx="12" cy="10" r="2.6" fill="#fff" />
@@ -319,47 +318,55 @@ export const MLinha: React.FC<PropsMeio & { pontos: { rotulo: string; data: stri
   );
 };
 
-/* Revisão: a carta errada volta e, na segunda vez, vira acerto ------------------------- */
-export const MRevisao: React.FC<PropsMeio & { pergunta: string; dica: string }> = ({ falas, pal, titulo, pergunta, dica }) => {
+/* Revisão: a questão errada sai, volta e, na segunda vez, vira acerto (a 1ª opção é a errada; a 3ª, a certa) */
+export const MRevisao: React.FC<PropsMeio & { pergunta: string; opcoes: [string, string, string] }> = ({ falas, pal, titulo, pergunta, opcoes }) => {
   const frame = useCurrentFrame();
-  const qs = marcas(falas, 3, 0.15, 0.8);
   const entra = useMola(falas[0].ini - 6, { damping: 14, stiffness: 120 });
-  // 0: aparece; 1: errou e sai para a pilha de revisão; 2: volta e acerta
-  const sai1 = interpolate(frame, [qs[1], qs[1] + 14], [0, 1], sai);
-  const volta = interpolate(frame, [qs[2] - 10, qs[2] + 6], [0, 1], sai);
-  const errou = frame >= qs[0] + 14 && frame < qs[2];
-  const acertou = frame >= qs[2] + 8;
-  const x = interpolate(sai1, [0, 1], [0, 900]) * (1 - volta);
-  const rot = interpolate(sai1, [0, 1], [0, 24]) * (1 - volta);
-  const c = acertou ? '#16A34A' : errou ? '#DC2626' : cor.tinta;
+  const ini = falas[0].ini;
+  const dur = falas[falas.length - 1].fim - ini;
+  const erra = Math.round(ini + dur * 0.12);
+  const some = Math.round(ini + dur * 0.38);
+  const acerta = Math.round(ini + dur * 0.78);
+  const x = interpolate(frame, [some, some + 12, some + 13, some + 28], [0, 1100, -1100, 0], limita);
+  const errou = frame >= erra && frame < some + 13;
+  const acertou = frame >= acerta;
+  const etapas = [
+    { t: 'Errou', em: erra, c: '#DC2626' },
+    { t: 'Revisou', em: some + 20, c: cor.azul },
+    { t: 'Acertou', em: acerta, c: '#16A34A' },
+  ];
   return (
     <Fundo p={pal}>
-      {cabeca(titulo, falas[0].ini, pal)}
-      {/* pilha "revisão" à direita */}
-      <div style={{ position: 'absolute', right: -80, top: 900, width: 260, height: 380, borderRadius: 34, background: 'rgba(255,255,255,0.08)', border: '4px dashed rgba(255,255,255,0.35)', display: 'flex', alignItems: 'center', justifyContent: 'center', transform: 'rotate(8deg)' }}>
-        <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 28, letterSpacing: 3, color: 'rgba(255,255,255,0.6)', transform: 'rotate(-90deg)', whiteSpace: 'nowrap' }}>VOLTA NA REVISÃO</div>
-      </div>
-      <Em y={720}>
-        <div style={{ width: 820, padding: '40px 44px 44px', borderRadius: 46, ...cartaoBranco, border: `6px solid ${acertou ? '#4ADE80' : errou ? '#F87171' : 'transparent'}`, transform: `translateX(${x}px) rotate(${rot}deg) translateY(${(1 - entra) * 700}px)` }}>
-          <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 26, letterSpacing: 3, color: cor.muted }}>QUESTÃO</div>
-          <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 50, lineHeight: 1.1, color: cor.tinta, margin: '10px 0 28px' }}>{pergunta}</div>
-          {['A', 'B', 'C'].map((l, i) => {
+      {cabeca(titulo, ini, pal)}
+      <Em y={690}>
+        <div style={{ width: 860, padding: '40px 44px 34px', borderRadius: 46, ...cartaoBranco, border: `6px solid ${acertou ? '#4ADE80' : errou ? '#F87171' : 'transparent'}`, transform: `translate(${x}px, ${(1 - entra) * 900}px) rotate(${x / 60}deg)` }}>
+          <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 26, letterSpacing: 3, color: cor.muted }}>QUESTÃO DE EXEMPLO</div>
+          <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 52, lineHeight: 1.08, color: cor.tinta, margin: '10px 0 28px' }}>{pergunta}</div>
+          {opcoes.map((o, i) => {
             const marcada = (errou && i === 0) || (acertou && i === 2);
-            const bg = marcada ? (acertou ? '#E9F8EE' : '#FDECEC') : '#F4F5F8';
+            const c = acertou ? '#16A34A' : '#DC2626';
             return (
-              <div key={l} style={{ display: 'flex', alignItems: 'center', gap: 18, padding: '16px 20px', marginBottom: 14, borderRadius: 22, background: bg, border: `3px solid ${marcada ? c : '#E2E4EA'}` }}>
-                <div style={{ width: 52, height: 52, borderRadius: 16, background: marcada ? c : '#fff', border: marcada ? 'none' : '3px solid #D3D7E0', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 30, color: marcada ? '#fff' : cor.muted, paddingTop: 4 }}>{l}</div>
-                <div style={{ flex: 1, height: 14, borderRadius: 7, background: '#D9DCE4', maxWidth: [420, 360, 460][i] }} />
+              <div key={o} style={{ display: 'flex', alignItems: 'center', gap: 20, padding: '18px 20px', marginBottom: 16, borderRadius: 24, background: marcada ? (acertou ? '#E9F8EE' : '#FDECEC') : '#F4F5F8', border: `4px solid ${marcada ? c : '#E2E4EA'}` }}>
+                <div style={{ width: 60, height: 60, borderRadius: 18, background: marcada ? c : '#fff', boxShadow: 'inset 0 0 0 3px rgba(0,0,0,0.08)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 34, color: marcada ? '#fff' : cor.muted, paddingTop: 4 }}>{'ABC'[i]}</div>
+                <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 44, lineHeight: 1, color: cor.tinta, paddingTop: 6 }}>{o}</div>
               </div>
             );
           })}
-          <div style={{ marginTop: 10, minHeight: 60, fontFamily: fonte.display, fontWeight: 800, fontSize: 40, color: c }}>{acertou ? 'Acertou na revisão!' : errou ? dica : ' '}</div>
         </div>
       </Em>
-      <Efeito nome="pop" em={qs[0] + 14} volume={0.4} />
-      <Efeito nome="whoosh" em={qs[1]} volume={0.35} />
-      <Efeito nome="whoosh" em={qs[2] - 10} volume={0.35} />
-      <Efeito nome="ding" em={qs[2] + 8} volume={0.5} />
+      <div style={{ position: 'absolute', left: 0, top: 1440, width: 1080, display: 'flex', justifyContent: 'center', gap: 22 }}>
+        {etapas.map((e, i) => {
+          const p = interpolate(frame, [e.em, e.em + 10], [0, 1], sai);
+          return (
+            <div key={e.t} style={{ display: 'flex', alignItems: 'center', gap: 14, padding: '16px 26px 12px', borderRadius: 28, background: e.c, boxShadow: '0 14px 26px rgba(0,0,0,0.4)', fontFamily: fonte.display, fontWeight: 800, fontSize: 44, lineHeight: 1, color: '#fff', opacity: p, transform: `scale(${interpolate(p, [0, 1], [0.6, 1])})` }}>
+              {i + 1}. {e.t}
+            </div>
+          );
+        })}
+      </div>
+      <Efeito nome="pop" em={erra} volume={0.4} />
+      <Efeito nome="whoosh" em={some} volume={0.35} />
+      <Efeito nome="ding" em={acerta} volume={0.5} />
       <Aviso />
     </Fundo>
   );
@@ -425,15 +432,15 @@ export const MComparativo: React.FC<PropsMeio & { esq: string; dir: string; pare
     const bom = lado === 1;
     return (
       <div style={{ width: 450, padding: '30px 26px 20px', borderRadius: 40, background: bom ? 'linear-gradient(180deg, #FFFFFF, #EFFAF3)' : 'rgba(255,255,255,0.1)', border: bom ? '5px solid #4ADE80' : '4px solid rgba(255,255,255,0.2)', boxShadow: bom ? '0 40px 70px rgba(0,0,0,0.45)' : 'none', transform: `translateY(${(1 - p) * 600}px) scale(${bom ? 1.03 : 0.97})`, opacity: Math.min(1, p * 2) }}>
-        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 48, color: bom ? cor.verde : 'rgba(255,255,255,0.8)', textAlign: 'center', marginBottom: 18 }}>{bom ? dir : esq}</div>
+        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 46, whiteSpace: 'nowrap', color: bom ? cor.verde : 'rgba(255,255,255,0.8)', textAlign: 'center', marginBottom: 18 }}>{bom ? dir : esq}</div>
         {pares.map((par, i) => {
           const pi = interpolate(frame, [qs[i + 1] + (bom ? 6 : 0), qs[i + 1] + (bom ? 16 : 10)], [0, 1], sai);
           return (
-            <div key={par[lado]} style={{ display: 'flex', alignItems: 'center', gap: 14, padding: '16px 14px', marginBottom: 12, borderRadius: 22, background: bom ? '#E9F8EE' : 'rgba(0,0,0,0.2)', opacity: pi, transform: `translateX(${(1 - pi) * (bom ? 40 : -40)}px)` }}>
+            <div key={par[lado]} style={{ display: 'flex', alignItems: 'center', gap: 14, minHeight: 172, padding: '16px 16px', marginBottom: 18, borderRadius: 26, background: bom ? '#E9F8EE' : 'rgba(0,0,0,0.2)', opacity: pi, transform: `translateX(${(1 - pi) * (bom ? 40 : -40)}px)` }}>
               <div style={{ flex: 'none', width: 46, height: 46, borderRadius: 14, background: bom ? '#16A34A' : '#7F1D1D', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                 <Icone d={bom ? ICONES.check : 'M6 6l12 12M18 6L6 18'} tamanho={28} traco={3.4} />
               </div>
-              <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 36, lineHeight: 1.05, color: bom ? cor.tinta : 'rgba(255,255,255,0.75)', paddingTop: 4 }}>{par[lado]}</div>
+              <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 42, lineHeight: 1.05, color: bom ? cor.tinta : 'rgba(255,255,255,0.75)', paddingTop: 4 }}>{par[lado]}</div>
             </div>
           );
         })}
@@ -465,14 +472,23 @@ export const MCaixa: React.FC<PropsMeio & { itens: { t: string; icone: string }[
     <Fundo p={pal}>
       {cabeca(titulo, falas[0].ini, pal)}
       {itens.map((it, i) => {
-        const cai = interpolate(frame, [qs[i], qs[i] + 18], [0, 1], { ...limita, easing: (x) => x * x });
-        const mostra = interpolate(frame, [qs[i] - 10, qs[i]], [0, 1], sai);
-        const x = 540 - 210 + (i % 2) * 120 - 60 + i * 20;
+        // o cartão fica na grade de cima; só o ícone dele cai na caixa
+        const mostra = interpolate(frame, [qs[i] - 4, qs[i] + 8], [0, 1], sai);
+        const cai = interpolate(frame, [qs[i] + 8, qs[i] + 22], [0, 1], { ...limita, easing: (x) => x * x });
+        const x = 90 + (i % 2) * 460;
+        const y = 690 + Math.floor(i / 2) * 140;
         return (
-          <div key={it.t} style={{ position: 'absolute', left: x, top: interpolate(cai, [0, 1], [700, 1150]), display: 'flex', alignItems: 'center', gap: 14, padding: '14px 22px 12px', borderRadius: 26, background: '#fff', boxShadow: '0 16px 28px rgba(0,0,0,0.4)', transform: `rotate(${(i % 2 ? 1 : -1) * (6 + cai * 10)}deg) scale(${mostra})`, opacity: cai > 0.95 ? 0 : 1 }}>
-            <Marca icone={it.icone} tamanho={56} />
-            <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 40, color: cor.tinta, whiteSpace: 'nowrap', paddingTop: 4 }}>{it.t}</div>
-          </div>
+          <React.Fragment key={it.t}>
+            {cai > 0 && cai < 1 ? (
+              <div style={{ position: 'absolute', left: interpolate(cai, [0, 1], [x + 20, 505]), top: interpolate(cai, [0, 1], [y + 20, 1160]), transform: `rotate(${cai * 160}deg)` }}>
+                <Marca icone={it.icone} tamanho={70} />
+              </div>
+            ) : null}
+            <div style={{ position: 'absolute', left: x, top: y, width: 440, height: 116, display: 'flex', alignItems: 'center', gap: 18, padding: '0 22px', borderRadius: 30, ...cartaoBranco, transform: `scale(${interpolate(mostra, [0, 1], [0.6, 1])})`, opacity: mostra }}>
+              <Marca icone={it.icone} tamanho={68} />
+              <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 40, lineHeight: 1, color: cor.tinta, whiteSpace: 'nowrap', paddingTop: 6 }}>{it.t}</div>
+            </div>
+          </React.Fragment>
         );
       })}
       <div style={{ position: 'absolute', left: 540 - 340, top: 1120, width: 680, height: 400, transform: `translateY(${(1 - caixa) * 700}px)` }}>
@@ -481,7 +497,7 @@ export const MCaixa: React.FC<PropsMeio & { itens: { t: string; icone: string }[
         <div style={{ position: 'absolute', left: 0, right: 0, top: 160, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 58, color: '#FFF6E8', textShadow: '0 4px 0 rgba(0,0,0,0.2)' }}>{rotulo}</div>
         {/* abas abertas que fecham */}
         {[-1, 1].map((l) => (
-          <div key={l} style={{ position: 'absolute', top: -2, [l < 0 ? 'left' : 'right']: 0, width: 340, height: 120, background: 'linear-gradient(180deg, #D99A5B, #B57440)', transformOrigin: l < 0 ? '0% 0%' : '100% 0%', transform: `rotateX(${interpolate(tampa, [0, 1], [180, 0])}deg) rotateZ(${l * interpolate(tampa, [0, 1], [-25, 0])}deg)`, borderRadius: 6, zIndex: tampa > 0.5 ? 2 : 0, opacity: 0.98 }} />
+          <div key={l} style={{ position: 'absolute', top: -2, [l < 0 ? 'left' : 'right']: 0, width: 340, height: 120, background: 'linear-gradient(180deg, #D99A5B, #B57440)', transformOrigin: l < 0 ? '0% 0%' : '100% 0%', transform: `rotateX(${interpolate(tampa, [0, 1], [180, 0])}deg) rotateZ(${l * interpolate(tampa, [0, 1], [-8, 0])}deg)`, borderRadius: 6, zIndex: tampa > 0.5 ? 2 : 0, opacity: 0.98 }} />
         ))}
         <div style={{ position: 'absolute', left: 540 - 540 + 250, top: -90, width: 180, height: 180, borderRadius: '50%', background: 'radial-gradient(circle at 35% 30%, #4ADE80, #15803D)', border: '8px solid #fff', boxShadow: '0 16px 28px rgba(0,0,0,0.4)', transform: `scale(${selo}) rotate(${(1 - selo) * -40}deg)`, display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 3 }}>
           <Icone d={ICONES.check} tamanho={100} traco={3.4} />

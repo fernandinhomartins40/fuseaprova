@@ -94,7 +94,7 @@ export const Item: React.FC<{ texto: string; em: number; x: number; y: number; i
   return (
     <div style={{ position: 'absolute', left: x, top: y, display: 'flex', alignItems: 'center', gap: 16, width: largura, padding: '16px 20px', borderRadius: 28, background: 'linear-gradient(180deg, #FFFFFF, #EEF1F7)', boxShadow: '0 20px 40px rgba(0,0,0,0.42)', transform: `translateX(${(1 - p) * (de === 'direita' ? 320 : -320)}px) translateY(${Math.sin(frame / 22 + y) * 4}px)`, opacity: Math.min(1, p * 2) }}>
       <Marca icone={icone} n={n} tamanho={58} />
-      <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: tam, lineHeight: 1.05, color: cor.tinta, whiteSpace: 'nowrap', paddingTop: 4 }}>{texto}</div>
+      <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: texto.length > 15 ? tam - 6 : tam, lineHeight: 1.05, color: cor.tinta, whiteSpace: 'nowrap', paddingTop: 4 }}>{texto}</div>
     </div>
   );
 };

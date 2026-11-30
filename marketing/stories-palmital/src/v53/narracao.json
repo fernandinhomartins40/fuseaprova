@@ -1,0 +1,42 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v53/voz-gancho-1.wav",
+      "segundos": 7.018,
+      "texto": "Já chegou no grupo da família: saiu o concurso da Prefeitura de Palmital. E a pergunta é uma só: por onde começar?"
+    }
+  ],
+  "meio": [
+    {
+      "arquivo": "audio/v53/voz-meio-1.wav",
+      "segundos": 6.15,
+      "texto": "O preparo tem três peças: o conteúdo do seu cargo, as questões da banca e a revisão do que você erra."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v53/voz-app-1.wav",
+      "segundos": 4.504,
+      "texto": "No Fuse Aprova, as três peças já vêm encaixadas, direto no seu celular."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v53/voz-oferta-1.wav",
+      "segundos": 6.095,
+      "texto": "Até cinco de dezembro, o acesso completo sai por cento e noventa e sete reais, em até seis vezes sem juros."
+    },
+    {
+      "arquivo": "audio/v53/voz-oferta-2.wav",
+      "segundos": 2.406,
+      "texto": "Depois, duzentos e noventa e sete."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v53/voz-fecho-1.wav",
+      "segundos": 5.704,
+      "texto": "Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital."
+    }
+  ]
+}

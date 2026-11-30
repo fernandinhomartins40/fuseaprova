@@ -1,0 +1,36 @@
+{
+  "voz": "7lu3ze7orhWaNeSPowWx",
+  "nomeVoz": "Lucas",
+  "modelo": "eleven_v4",
+  "semente": 899,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Mire no seu cargo",
+  "dia": "07/12",
+  "falas": {
+    "gancho": [
+      "Palmital, faltam vinte dias pra encerrar a inscrição do concurso da Prefeitura. São quarenta e nove cargos."
+    ],
+    "meio": [
+      "Não estude tudo de tudo. Mire no seu alvo: o edital, o seu cargo e as questões da banca."
+    ],
+    "app": [
+      "O Fuse Aprova lê o edital com você e te ajuda a achar o seu cargo."
+    ],
+    "oferta": [
+      "O acesso completo sai por duzentos e noventa e sete reais no Pix, e libera assim que o pagamento é confirmado."
+    ],
+    "fecho": [
+      "O link tá na bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    ]
+  }
+}

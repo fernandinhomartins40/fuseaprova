@@ -1,0 +1,40 @@
+{
+  "voz": "ORgG8rwdAiMYRug8RJwR",
+  "nomeVoz": "Ana Alice",
+  "modelo": "eleven_v4",
+  "semente": 885,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Última hora",
+  "dia": "05/12",
+  "falas": {
+    "gancho": [
+      "Última hora: hoje é o último dia do Fuse Aprova por cento e noventa e sete reais."
+    ],
+    "meio": [
+      "Antes da meia-noite: escolha o seu cargo, garanta o preparatório e comece a trilha ainda hoje."
+    ],
+    "app": [
+      "Você leva a trilha do seu cargo, simulados no formato da prova e explicação em cada questão."
+    ],
+    "oferta": [
+      "Só hoje: cento e noventa e sete reais, em até seis vezes sem juros no cartão.",
+      "Amanhã, duzentos e noventa e sete."
+    ],
+    "fecho": [
+      "O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital."
+    ]
+  },
+  "sementes": {
+    "gancho:1": 777
+  }
+}

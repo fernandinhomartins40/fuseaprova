@@ -1,0 +1,42 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v55/voz-gancho-1.wav",
+      "segundos": 6.165,
+      "texto": "Última hora: hoje é o último dia do Fuse Aprova por cento e noventa e sete reais."
+    }
+  ],
+  "meio": [
+    {
+      "arquivo": "audio/v55/voz-meio-1.wav",
+      "segundos": 6.595,
+      "texto": "Antes da meia-noite: escolha o seu cargo, garanta o preparatório e comece a trilha ainda hoje."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v55/voz-app-1.wav",
+      "segundos": 5.998,
+      "texto": "Você leva a trilha do seu cargo, simulados no formato da prova e explicação em cada questão."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v55/voz-oferta-1.wav",
+      "segundos": 5.635,
+      "texto": "Só hoje: cento e noventa e sete reais, em até seis vezes sem juros no cartão."
+    },
+    {
+      "arquivo": "audio/v55/voz-oferta-2.wav",
+      "segundos": 2.587,
+      "texto": "Amanhã, duzentos e noventa e sete."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v55/voz-fecho-1.wav",
+      "segundos": 5.747,
+      "texto": "O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital."
+    }
+  ]
+}

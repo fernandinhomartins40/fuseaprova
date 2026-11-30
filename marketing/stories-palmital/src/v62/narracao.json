@@ -1,0 +1,37 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v62/voz-gancho-1.wav",
+      "segundos": 5.209,
+      "texto": "Tá até na placa: faltam quinze dias pra acabar a inscrição do concurso de Palmital."
+    }
+  ],
+  "meio": [
+    {
+      "arquivo": "audio/v62/voz-meio-1.wav",
+      "segundos": 8.748,
+      "texto": "Sem plano, você estuda o que aparece e esquece. Com plano, estuda o que cai, revisa os erros e sabe o próximo passo."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v62/voz-app-1.wav",
+      "segundos": 5.721,
+      "texto": "O Fuse Aprova é esse plano: você abre o app e sabe exatamente o que estudar hoje."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v62/voz-oferta-1.wav",
+      "segundos": 3.816,
+      "texto": "Tudo isso por duzentos e noventa e sete reais, no Pix."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v62/voz-fecho-1.wav",
+      "segundos": 5.455,
+      "texto": "Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    }
+  ]
+}

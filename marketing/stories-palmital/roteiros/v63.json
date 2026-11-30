@@ -1,0 +1,36 @@
+{
+  "voz": "ORgG8rwdAiMYRug8RJwR",
+  "nomeVoz": "Ana Alice",
+  "modelo": "eleven_v4",
+  "semente": 941,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Duas semanas",
+  "dia": "13/12",
+  "falas": {
+    "gancho": [
+      "Faltam duas semanas pra acabar a inscrição do concurso da Prefeitura de Palmital."
+    ],
+    "meio": [
+      "O kit do preparo é simples: a trilha do cargo, questões da banca, simulados e revisão."
+    ],
+    "app": [
+      "No Fuse Aprova, o kit inteiro cabe no celular, com lições curtas e videoaulas."
+    ],
+    "oferta": [
+      "O kit completo sai por duzentos e noventa e sete reais, no Pix."
+    ],
+    "fecho": [
+      "O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital."
+    ]
+  }
+}

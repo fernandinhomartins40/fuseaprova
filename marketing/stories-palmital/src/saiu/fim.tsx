@@ -15,28 +15,28 @@ import { Fundo, Icone, ICONES, Item, Marca, marcas, Paleta, Pilula, sai } from '
 
 type PropsBase = PropsCena & { pal: Paleta; titulo: string };
 export type Preco = { valor: string; detalhe: string; depois?: string };
-export const P197: Preco = { valor: 'R$ 197', detalhe: 'em até 6x de R$ 32,83 sem juros', depois: 'Depois de 05/12: R$ 297' };
+export const P197: Preco = { valor: 'R$ 197', detalhe: 'em até 6x de R$\u00a032,83 sem juros', depois: 'Depois de 05/12: R$ 297' };
 export const P297: Preco = { valor: 'R$ 297', detalhe: 'à vista no Pix' };
 
 /* App: celular com as telas reais e itens ao lado (coluna) ou em volta (centro) ------- */
-export const AApp: React.FC<PropsBase & { itens: { t: string; icone?: string }[]; telas: TipoTela[]; modo?: 'coluna' | 'centro' }> = ({ falas, duracao, pal, titulo, itens, telas, modo = 'coluna' }) => {
+export const AApp: React.FC<PropsBase & { itens: { t: string; icone?: string }[]; telas: TipoTela[]; modo?: 'coluna' | 'direita' }> = ({ falas, duracao, pal, titulo, itens, telas, modo = 'coluna' }) => {
   const frame = useCurrentFrame();
   const [a] = falas;
   const cel = useMola(a.ini - 6, { damping: 14, stiffness: 110 });
-  const qs = marcas(falas, itens.length, 0.28, 0.82);
+  const qs = marcas(falas, itens.length, 0.18, 0.6);
   const trocas = [a.ini, ...qs.slice(1)];
-  const centro = modo === 'centro';
+  const direita = modo === 'direita';
   return (
     <Fundo p={pal}>
       <Cabeca texto={titulo} em={a.ini} tamanho={110} faixa={pal.destaque} corFaixa={pal.tintaDestaque} />
-      <div style={{ position: 'absolute', left: centro ? 540 - 200 : 110, top: 680, transform: `translateY(${(1 - cel) * 1100 + Math.sin(frame / 22) * 8}px) perspective(1600px) rotateY(${(1 - cel) * 70 + (centro ? Math.sin(frame / 30) * 8 : 10 + Math.sin(frame / 30) * 6)}deg) rotateX(4deg)` }}>
-        <CelularApp largura={400} fim={duracao} telas={telas.map((tipo, i) => ({ tipo, em: trocas[Math.min(i, trocas.length - 1)] }))} />
+      <div style={{ position: 'absolute', left: direita ? 570 : 110, top: 680, transform: `translateY(${(1 - cel) * 1100 + Math.sin(frame / 22) * 8}px) perspective(1600px) rotateY(${(1 - cel) * 70 + ((direita ? -10 : 10) + Math.sin(frame / 30) * 6)}deg) rotateX(4deg)` }}>
+        <CelularApp comNav largura={400} fim={duracao} telas={telas.map((tipo, i) => ({ tipo, em: trocas[Math.min(i, trocas.length - 1)] }))} />
       </div>
       {itens.map((it, i) =>
-        centro ? (
-          <Item key={it.t} texto={it.t} icone={it.icone} n={it.icone ? undefined : i + 1} em={qs[i]} x={i % 2 ? 560 : 60} y={800 + i * 200} largura={460} de={i % 2 ? 'direita' : 'esquerda'} tam={40} />
+        direita ? (
+          <Item key={it.t} texto={it.t} icone={it.icone} n={it.icone ? undefined : i + 1} em={qs[i]} x={60} y={830 + i * 170} largura={450} de="esquerda" />
         ) : (
-          <Item key={it.t} texto={it.t} icone={it.icone} n={it.icone ? undefined : i + 1} em={qs[i]} x={570} y={830 + i * 170} largura={430} />
+          <Item key={it.t} texto={it.t} icone={it.icone} n={it.icone ? undefined : i + 1} em={qs[i]} x={560} y={830 + i * 170} largura={450} />
         ),
       )}
       <Efeito nome="whoosh" em={a.ini - 6} volume={0.35} />
@@ -101,12 +101,12 @@ export const ORecibo: React.FC<PropsBase & { preco: Preco; itens: string[]; pilu
   const [a, b] = falas;
   const imp = useMola(a.ini - 8, { damping: 15, stiffness: 120 });
   const sai1 = interpolate(frame, [a.ini + 4, em(a, 0.75)], [0, 1], limita);
-  const ALT = 260 + itens.length * 66 + 230;
+  const ALT = 255 + itens.length * 66 + 200;
   const quandoPilula = b ? b.ini + 2 : em(a, 0.85);
   return (
     <Fundo p={pal}>
       <Cabeca texto={titulo} em={a.ini} tamanho={116} faixa={pal.destaque} corFaixa={pal.tintaDestaque} />
-      <div style={{ position: 'absolute', left: 540 - 360, top: 600, width: 720, transform: `translateY(${(1 - imp) * -700}px)` }}>
+      <div style={{ position: 'absolute', left: 540 - 360, top: 640, width: 720, transform: `translateY(${(1 - imp) * 60}px)`, opacity: Math.min(1, imp * 2) }}>
         {/* impressora */}
         <div style={{ position: 'relative', zIndex: 2, height: 120, borderRadius: 34, background: 'linear-gradient(180deg, #3A3F48, #1B1D22)', boxShadow: 'inset 0 3px 0 rgba(255,255,255,0.2), 0 30px 50px rgba(0,0,0,0.5)' }}>
           <div style={{ position: 'absolute', left: 80, right: 80, bottom: 26, height: 14, borderRadius: 7, background: '#08090B' }} />
@@ -168,7 +168,7 @@ export const OPix: React.FC<PropsBase & { preco: Preco }> = ({ falas, pal, titul
   return (
     <Fundo p={pal}>
       <Cabeca texto={titulo} em={a.ini} tamanho={116} faixa={pal.destaque} corFaixa={pal.tintaDestaque} />
-      <div style={{ position: 'absolute', left: 540 - 280, top: 630, transform: `translateY(${(1 - cel) * 1000}px) perspective(1600px) rotateY(${Math.sin(frame / 34) * 5}deg)` }}>
+      <div style={{ position: 'absolute', left: 540 - 280, top: 635, transformOrigin: '50% 0', transform: `translateY(${(1 - cel) * 1000}px) perspective(1600px) rotateY(${Math.sin(frame / 34) * 5}deg) scale(0.97)` }}>
         <div style={{ width: 560, height: 1000, borderRadius: 86, padding: 16, background: 'linear-gradient(145deg, #6B6F7A 0%, #1D1F24 38%, #0E0F12 62%, #454953 100%)', boxShadow: '0 0 0 2px rgba(255,255,255,0.18) inset, 0 60px 100px rgba(0,0,0,0.55)' }}>
           <div style={{ position: 'relative', width: '100%', height: '100%', borderRadius: 72, overflow: 'hidden', background: '#F6F7FB', display: 'flex', flexDirection: 'column', alignItems: 'center', paddingTop: 90 }}>
             <div style={{ position: 'absolute', left: 206, top: 24, width: 116, height: 34, borderRadius: 17, background: '#000' }} />
@@ -192,7 +192,7 @@ export const OPix: React.FC<PropsBase & { preco: Preco }> = ({ falas, pal, titul
                 <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 42, color: cor.verde, opacity: ok }}>Acesso liberado</div>
               </div>
             </div>
-            <div style={{ marginTop: 34, padding: '18px 0 14px', width: 440, borderRadius: 24, background: `linear-gradient(180deg, ${cor.laranjaVivo}, ${cor.laranja})`, boxShadow: `0 8px 0 ${cor.laranjaSombra}`, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 38, color: '#fff' }}>Copiar código Pix</div>
+            <div style={{ marginTop: 34, padding: '18px 0 14px', width: 440, borderRadius: 24, background: `linear-gradient(180deg, ${cor.laranjaVivo}, ${cor.laranja})`, boxShadow: `0 8px 0 ${cor.laranjaSombra}`, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 38, color: '#fff' }}>{frame >= pago ? 'Começar a estudar' : 'Copiar código Pix'}</div>
           </div>
         </div>
       </div>
@@ -203,7 +203,7 @@ export const OPix: React.FC<PropsBase & { preco: Preco }> = ({ falas, pal, titul
   );
 };
 
-/* Oferta 4: ingresso com canhoto (destaca no fim) ------------------------------------ */
+/* Oferta 4: passe de acesso ao preparatório, com canhoto (destaca no fim) ------------------------------------ */
 export const OIngresso: React.FC<PropsBase & { preco: Preco; pilula?: string }> = ({ falas, pal, titulo, preco, pilula }) => {
   const frame = useCurrentFrame();
   const [a, b] = falas;
@@ -215,14 +215,14 @@ export const OIngresso: React.FC<PropsBase & { preco: Preco; pilula?: string }> 
   return (
     <Fundo p={pal}>
       <Cabeca texto={titulo} em={a.ini} tamanho={116} faixa={pal.destaque} corFaixa={pal.tintaDestaque} />
-      <div style={{ position: 'absolute', left: 540 - 470, top: 760, width: 940, height: 520, transform: `perspective(1800px) translateY(${(1 - entra) * 900}px) rotateX(${(1 - entra) * 40 + 8}deg) rotate(${-4 + Math.sin(frame / 36) * 1}deg)`, filter: 'drop-shadow(0 50px 60px rgba(0,0,0,0.5))' }}>
+      <div style={{ position: 'absolute', left: 540 - 470, top: 760, width: 940, height: 520, transform: `perspective(1800px) translateY(${(1 - entra) * 900}px) rotateX(${(1 - entra) * 40 + 8}deg) rotate(${-3 + Math.sin(frame / 36) * 1}deg) scale(0.92)`, filter: 'drop-shadow(0 50px 60px rgba(0,0,0,0.5))' }}>
         <div style={{ position: 'absolute', left: 0, top: 0, width: 680, height: 520, borderRadius: '36px 0 0 36px', overflow: 'hidden', background: `linear-gradient(135deg, ${cor.laranjaVivo}, ${cor.laranja} 60%, #8A2E07)`, padding: '50px 54px' }}>
           <div style={{ position: 'absolute', right: -140, top: -140, width: 420, height: 420, borderRadius: '50%', border: '3px solid rgba(255,255,255,0.15)' }} />
-          <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 28, letterSpacing: 6, color: 'rgba(255,255,255,0.8)' }}>INGRESSO · ACESSO COMPLETO</div>
-          <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 70, lineHeight: 1, color: '#fff', marginTop: 18 }}>
-            Preparatório
+          <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 28, letterSpacing: 6, color: 'rgba(255,255,255,0.8)' }}>ACESSO COMPLETO</div>
+          <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 84, lineHeight: 1, color: '#fff', marginTop: 18, whiteSpace: 'nowrap' }}>
+            Fuse Aprova
             <br />
-            <span style={{ color: '#FFE08A' }}>Prefeitura de Palmital</span>
+            <span style={{ color: '#FFE08A', fontSize: 58 }}>Preparatório Palmital</span>
           </div>
           <div style={{ display: 'flex', gap: 30, marginTop: 36 }}>
             {[['PROVA', '21/02'], ['BANCA', 'FAU'], ['CARGOS', '49']].map(([r, v]) => (
@@ -235,7 +235,7 @@ export const OIngresso: React.FC<PropsBase & { preco: Preco; pilula?: string }> 
           <div style={{ position: 'absolute', top: 0, bottom: 0, left: `${brilho}%`, width: 90, background: 'linear-gradient(90deg, transparent, rgba(255,255,255,0.35), transparent)', transform: 'skewX(-20deg)' }} />
         </div>
         {/* canhoto */}
-        <div style={{ position: 'absolute', left: 680, top: 0, width: 260, height: 520, borderRadius: '0 36px 36px 0', background: 'linear-gradient(180deg, #FFFFFF, #F1EEE6)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', transform: `translate(${destaca * 60}px, ${destaca * 30}px) rotate(${destaca * 10}deg)`, transformOrigin: '0% 100%' }}>
+        <div style={{ position: 'absolute', left: 680, top: 0, width: 260, height: 520, borderRadius: '0 36px 36px 0', background: 'linear-gradient(180deg, #FFFFFF, #F1EEE6)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', transform: `translate(${destaca * 16}px, ${destaca * 6}px) rotate(${destaca * 3}deg)`, transformOrigin: '0% 100%' }}>
           <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 24, letterSpacing: 3, color: cor.muted }}>VALOR</div>
           <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 82, color: cor.laranja, lineHeight: 1.05 }}>{preco.valor.replace('R$ ', '')}</div>
           <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 26, color: cor.muted }}>reais</div>

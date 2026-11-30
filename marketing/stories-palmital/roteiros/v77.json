@@ -1,0 +1,39 @@
+{
+  "voz": "7lu3ze7orhWaNeSPowWx",
+  "nomeVoz": "Lucas",
+  "modelo": "eleven_v4",
+  "semente": 1039,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "É hoje",
+  "dia": "27/12",
+  "falas": {
+    "gancho": [
+      "É hoje: último dia de inscrição no concurso da Prefeitura de Palmital."
+    ],
+    "meio": [
+      "Faça a inscrição hoje, no site da FAU. Depois, são cinquenta e seis dias até a prova."
+    ],
+    "app": [
+      "E aproveite: garanta também o seu preparatório no Fuse Aprova, pra buscar a sua vaga na Prefeitura."
+    ],
+    "oferta": [
+      "O acesso completo sai por duzentos e noventa e sete reais no Pix, e libera assim que o pagamento é confirmado."
+    ],
+    "fecho": [
+      "Então são dois passos: faça a sua inscrição no site da FAU, e garanta o seu preparatório no link da bio."
+    ]
+  },
+  "sementes": {
+    "app:1": 901
+  }
+}

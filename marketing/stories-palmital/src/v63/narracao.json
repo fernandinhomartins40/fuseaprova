@@ -1,0 +1,37 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v63/voz-gancho-1.wav",
+      "segundos": 4.817,
+      "texto": "Faltam duas semanas pra acabar a inscrição do concurso da Prefeitura de Palmital."
+    }
+  ],
+  "meio": [
+    {
+      "arquivo": "audio/v63/voz-meio-1.wav",
+      "segundos": 6.464,
+      "texto": "O kit do preparo é simples: a trilha do cargo, questões da banca, simulados e revisão."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v63/voz-app-1.wav",
+      "segundos": 5.747,
+      "texto": "No Fuse Aprova, o kit inteiro cabe no celular, com lições curtas e videoaulas."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v63/voz-oferta-1.wav",
+      "segundos": 4.361,
+      "texto": "O kit completo sai por duzentos e noventa e sete reais, no Pix."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v63/voz-fecho-1.wav",
+      "segundos": 5.869,
+      "texto": "O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital."
+    }
+  ]
+}

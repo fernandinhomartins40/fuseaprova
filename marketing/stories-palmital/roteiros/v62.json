@@ -1,0 +1,36 @@
+{
+  "voz": "GDzHdQOi6jjf8zaXhCYD",
+  "nomeVoz": "Raquel",
+  "modelo": "eleven_v4",
+  "semente": 934,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Tá na placa",
+  "dia": "12/12",
+  "falas": {
+    "gancho": [
+      "Tá até na placa: faltam quinze dias pra acabar a inscrição do concurso de Palmital."
+    ],
+    "meio": [
+      "Sem plano, você estuda o que aparece e esquece. Com plano, estuda o que cai, revisa os erros e sabe o próximo passo."
+    ],
+    "app": [
+      "O Fuse Aprova é esse plano: você abre o app e sabe exatamente o que estudar hoje."
+    ],
+    "oferta": [
+      "Tudo isso por duzentos e noventa e sete reais, no Pix."
+    ],
+    "fecho": [
+      "Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    ]
+  }
+}

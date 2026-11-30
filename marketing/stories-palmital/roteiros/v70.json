@@ -1,0 +1,39 @@
+{
+  "voz": "GDzHdQOi6jjf8zaXhCYD",
+  "nomeVoz": "Raquel",
+  "modelo": "eleven_v4",
+  "semente": 990,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Uma semana",
+  "dia": "20/12",
+  "falas": {
+    "gancho": [
+      "Vinte de dezembro. Falta uma semana pra acabar a inscrição do concurso de Palmital."
+    ],
+    "meio": [
+      "Daqui a uma semana, fecha a inscrição. E depois, sessenta e três dias até a prova."
+    ],
+    "app": [
+      "No Fuse Aprova, cada um desses dias vira uma lição da trilha do seu cargo."
+    ],
+    "oferta": [
+      "Tudo isso por duzentos e noventa e sete reais, no Pix."
+    ],
+    "fecho": [
+      "O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital."
+    ]
+  },
+  "sementes": {
+    "fecho:1": 901
+  }
+}

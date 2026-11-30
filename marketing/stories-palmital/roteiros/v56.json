@@ -1,0 +1,36 @@
+{
+  "voz": "2CECaLAGTS5NRGxgbcxr",
+  "nomeVoz": "Davi Andrei",
+  "modelo": "eleven_v4",
+  "semente": 892,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Faltam 21 dias",
+  "dia": "06/12",
+  "falas": {
+    "gancho": [
+      "Seis de dezembro. Faltam vinte e um dias pra acabar a inscrição do concurso de Palmital."
+    ],
+    "meio": [
+      "Primeiro a inscrição. Depois, estudo todo dia e simulados. Degrau por degrau, até a prova."
+    ],
+    "app": [
+      "No Fuse Aprova, cada degrau já está pronto: trilha do cargo, mais de dez mil questões e simulados."
+    ],
+    "oferta": [
+      "O acesso completo sai por duzentos e noventa e sete reais, à vista no Pix."
+    ],
+    "fecho": [
+      "Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital."
+    ]
+  }
+}
