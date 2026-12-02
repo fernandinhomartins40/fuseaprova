@@ -11,6 +11,7 @@ import { CenaGancho as TelaBloqueio, Notif } from '../v51/cenas';
 import { PALETAS as P } from './base';
 import { AApp, FDoisPassos, FPadrao, OEtiqueta, OHoje, OIngresso, OPix, ORecibo, P197, P297 } from './fim';
 import { GAmpulheta, GBusca, GCalendario, GConversa, GCortica, GEnvelope, GJornalImpresso, GLargada, GOutdoor, GPartidas, GPlacas, GTV } from './ganchos';
+import { GMatte, MSocial } from './campanha';
 import { MAgenda, MAlvo, MCaixa, MCartas, MChecklist, MComparativo, MCronometro, MEscada, MGrafico, MLinha, MQuebra, MRevisao } from './meios';
 
 // Visual de cada vídeo da série "Saiu o concurso" (v52–v77). Os textos falados ficam em scripts/saiu.py.
@@ -211,7 +212,22 @@ export const VIDEOS: Record<string, Config> = {
     gancho: (p) => <GTV {...p} pal={P.marinho} titulo="É hoje, / *Palmital!*" vinheta="PLANTÃO" selo="PLANTÃO" manchete="Hoje é o último dia de inscrição" sub="Concurso da Prefeitura de Palmital · 49 cargos" letreiro="ÚLTIMO DIA DE INSCRIÇÃO   •   FAÇA A SUA NO SITE DA FAU   •   PROVA EM 21/02" carimbo="ÚLTIMO DIA" />,
     meio: (p) => <MLinha {...p} pal={P.marinho} titulo="Depois / *de hoje.*" pontos={[{ rotulo: 'INSCRIÇÃO', data: '27/12', nota: 'último dia' }, { rotulo: 'PROVA', data: '21/02', nota: 'faltam 56 dias' }]} />,
     app: (p) => <AApp {...p} pal={P.marinho} titulo="Busque / *a sua vaga.*" modo="direita" itens={[{ t: 'Trilha do cargo', icone: 'trilha' }, { t: 'Questões da FAU', icone: 'questao' }, { t: 'Simulados', icone: 'simulado' }]} telas={['trilha', 'questao', 'simulado']} />,
-    oferta: (p) => <OPix {...p} pal={P.marinho} titulo="Inscrição / *e preparo.*" preco={P297} />,
+    oferta: (p) => <OPix {...p} pal={P.marinho} titulo="Garanta / *o seu preparo.*" preco={P297} />,
     fecho: (p) => <FDoisPassos {...p} pal={P.marinho} />,
   }, 1),
+  // D51: campanha da amostra grátis e do concurso cultural (fora do calendário diário)
+  v78: v({
+    gancho: (p) => <GEnvelope {...p} pal={P.ameixa} titulo="Concurso / *cultural!*" tipo="presente" cabecalho="VALE 3 ACESSOS" linhas={['3 acessos completos', 'Resultado em 10/12', 'Vence a mais criativa']} />,
+    meio: (p) => <MSocial {...p} pal={P.ameixa} titulo="Como / *participar.*" comentario="Quero passar pra dar uma vida melhor pra minha família @ana @bia @carla" passos={[{ t: 'Siga o perfil', icone: 'check' }, { t: 'Comente', icone: 'explica' }, { t: 'Marque 3 amigos', icone: 'cargo' }, { t: 'Reposte nos Stories', icone: 'revisao' }]} />,
+    app: (p) => <AApp {...p} pal={P.ameixa} titulo="Estude / *grátis já.*" itens={[{ t: 'Trilha do cargo', icone: 'trilha' }, { t: '20 questões grátis', icone: 'questao' }, { t: 'Questão explicada', icone: 'explica' }]} telas={['trilha', 'licao', 'questao']} />,
+    oferta: (p) => <GCalendario {...p} pal={P.noite} titulo="Resultado / *em 10/12.*" dia={10} faltam="10/12" legenda={'resultado no\nInstagram'} />,
+    fecho: (p) => <FPadrao {...p} manchete="Participe / *agora!*" acao="Ver o regulamento" paleta="roxo" />,
+  }, 2),
+  v79: v({
+    gancho: (p) => <GMatte {...p} pal={P.petroleo} titulo="Estude / *grátis.*" palavra="GRÁTIS" legenda="20 questões · sem Pix e sem cartão" />,
+    meio: (p) => <MCartas {...p} pal={P.petroleo} titulo="Três passos / *e pronto.*" cartas={[{ t: 'Crie a\nconta', icone: 'celular' }, { t: 'Escolha\no cargo', icone: 'alvo' }, { t: 'Faça 20\nquestões', icone: 'questao' }]} />,
+    app: (p) => <AApp {...p} pal={P.petroleo} titulo="Veja como / *funciona.*" modo="direita" itens={[{ t: 'Trilha do cargo', icone: 'trilha' }, { t: 'Questão explicada', icone: 'explica' }, { t: 'Sem Pix e cartão', icone: 'check' }]} telas={['trilha', 'questao', 'erro']} />,
+    oferta: (p) => <GConversa {...p} pal={P.verde} titulo="Grupo / *de estudos.*" grupo="Estudos Palmital" mensagens={[{ de: 'Fuse Aprova', texto: 'Questão do dia: qual palavra está correta?', frac: 0.05 }, { de: 'Fuse Aprova', texto: 'A) excessão   B) exceção', frac: 0.32 }, { de: 'Fuse Aprova', texto: 'Resposta: B, exceção. Amanhã tem mais!', frac: 0.62 }]} />,
+    fecho: (p) => <FPadrao {...p} manchete="Comece / *grátis hoje.*" acao="Estudar grátis" paleta="turquesa" />,
+  }, 3),
 };

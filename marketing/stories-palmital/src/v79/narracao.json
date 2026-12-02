@@ -1,0 +1,37 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v79/voz-gancho-1.wav",
+      "segundos": 6.142,
+      "texto": "Agora dá pra estudar grátis pro concurso da Prefeitura de Palmital. Sem Pix e sem cartão."
+    }
+  ],
+  "meio": [
+    {
+      "arquivo": "audio/v79/voz-meio-1.wav",
+      "segundos": 6.434,
+      "texto": "Crie a sua conta, escolha o seu cargo e faça vinte questões no estilo da banca, com explicação."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v79/voz-app-1.wav",
+      "segundos": 5.077,
+      "texto": "No Fuse Aprova, você vê na prática como é estudar pela trilha do seu cargo."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v79/voz-oferta-1.wav",
+      "segundos": 5.88,
+      "texto": "E tem mais: entre no grupo de estudos no WhatsApp e receba uma questão comentada por dia."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v79/voz-fecho-1.wav",
+      "segundos": 4.964,
+      "texto": "O link tá na bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    }
+  ]
+}

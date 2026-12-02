@@ -122,7 +122,7 @@ export const Manchete: React.FC<{
               const estilo: React.CSSProperties = { fontFamily: fonte.display, fontWeight: 800, fontSize: tamanho, lineHeight: 1.08, whiteSpace: 'nowrap', padding: u.d ? `0 ${pad}px` : 0 };
               return (
                 <span key={i} style={{ display: 'inline-block', overflow: 'hidden', paddingBottom: tamanho * 0.1, marginBottom: -tamanho * 0.1, marginLeft: u.d ? -pad * 0.5 : 0, marginRight: u.d ? -pad * 0.5 : 0 }}>
-                  <span style={{ position: 'relative', display: 'inline-block', transform: `translateY(${(1 - p) * 115}%)` }}>
+                  <span style={{ position: 'relative', display: 'inline-block', transform: `translateY(${(1 - p) * 115}%)`, filter: p < 0.98 ? `blur(${(1 - p) * 5}px)` : undefined }}>
                     <span style={{ ...estilo, color: corTexto, display: 'inline-block' }}>{u.t}</span>
                     {u.d ? (
                       <span

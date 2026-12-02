@@ -1,0 +1,37 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v78/voz-gancho-1.wav",
+      "segundos": 5.805,
+      "texto": "Concurso cultural no Instagram: três acessos completos ao preparatório do concurso de Palmital."
+    }
+  ],
+  "meio": [
+    {
+      "arquivo": "audio/v78/voz-meio-1.wav",
+      "segundos": 7.411,
+      "texto": "Pra participar: siga o perfil, comente por que você quer passar, marque três amigos e reposte o vídeo nos Stories."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v78/voz-app-1.wav",
+      "segundos": 5.64,
+      "texto": "E enquanto o resultado não sai, já dá pra estudar grátis: vinte questões na trilha do seu cargo."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v78/voz-oferta-1.wav",
+      "segundos": 5.385,
+      "texto": "O resultado sai no dia dez de dezembro. As três respostas mais criativas ganham."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v78/voz-fecho-1.wav",
+      "segundos": 5.302,
+      "texto": "O regulamento tá no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    }
+  ]
+}

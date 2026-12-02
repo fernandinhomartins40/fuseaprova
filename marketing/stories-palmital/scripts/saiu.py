@@ -23,7 +23,7 @@ FECHO_A = 'Garanta o seu no link da bio. O Fuse Aprova é o preparatório do con
 FECHO_B = 'O link tá na bio. O Fuse Aprova é o preparatório do concurso de Palmital.'
 OFERTA_297 = 'O acesso completo sai por duzentos e noventa e sete reais, à vista no Pix.'
 OFERTA_PIX = 'O acesso completo sai por duzentos e noventa e sete reais no Pix, e libera assim que o pagamento é confirmado.'
-TAGS = '#Palmital #ConcursoPalmital #PrefeituraDePalmital #ConcursoPúblico #FuseAprova'
+TAGS = '#ConcursoPalmital #PrefeituraDePalmital #Palmital #FuseAprova #ConcursoPublico'
 
 # (n, dia, título, falas por cena, legenda do post)
 VIDEOS = [
@@ -32,159 +32,181 @@ VIDEOS = [
         'meio': ['Inscrição até vinte e sete de dezembro. Prova em vinte e um de fevereiro. Dá tempo, se você começar agora.'],
         'app': ['No Fuse Aprova, você segue a trilha do seu cargo, treina com questões no estilo da banca FAU e revisa o que errou.'],
         'oferta': ['Até cinco de dezembro, tudo isso sai por cento e noventa e sete reais, em até seis vezes sem juros.', 'Depois, duzentos e noventa e sete.'],
-        'fecho': [FECHO_B]}, 'Faltam 25 dias para acabar a inscrição do concurso da Prefeitura de Palmital. Até 05/12, o Fuse Aprova sai por R$ 197 em até 6x sem juros. Link na bio!'),
+        'fecho': [FECHO_B]}, '⏳ A contagem começou: faltam 25 dias para acabar a inscrição do concurso de Palmital.\nDá tempo de começar agora! Fuse Aprova por R$ 197 em até 6x sem juros, até 05/12.\n👉 Link na bio!'),
     (53, '03/12', 'Chegou no grupo', {
         'gancho': ['Já chegou no grupo da família: saiu o concurso da Prefeitura de Palmital. E a pergunta é uma só: por onde começar?'],
         'meio': ['O preparo tem três peças: o conteúdo do seu cargo, as questões da banca e a revisão do que você erra.'],
         'app': ['No Fuse Aprova, as três peças já vêm encaixadas, direto no seu celular.'],
         'oferta': ['Até cinco de dezembro, o acesso completo sai por cento e noventa e sete reais, em até seis vezes sem juros.', 'Depois, duzentos e noventa e sete.'],
-        'fecho': [FECHO_A]}, 'Saiu o concurso e a pergunta é: por onde começar? Conteúdo do cargo, questões da banca e revisão, tudo no Fuse Aprova. R$ 197 em até 6x até 05/12.'),
+        'fecho': [FECHO_A]}, '💬 Chegou no grupo: saiu o concurso de Palmital! Mas por onde começar?\nConteúdo do cargo, questões da banca e revisão num lugar só. R$ 197 em até 6x até 05/12.\n👉 Link na bio!'),
     (54, '04/12', 'Como estudar?', {
         'gancho': ['Tá pesquisando como estudar pro concurso da Prefeitura de Palmital? Então olha isso.'],
         'meio': ['A resposta é constância: um pouco por dia, todo dia, até a prova.'],
         'app': ['O Fuse Aprova monta esse plano pra você, em lições curtas, pela trilha do seu cargo.'],
         'oferta': ['Amanhã é o último dia do valor promocional: cento e noventa e sete reais, em até seis vezes sem juros.', 'Depois do dia cinco, duzentos e noventa e sete.'],
-        'fecho': ['Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital.']}, 'Como estudar para o concurso de Palmital? Constância: um pouco por dia, todo dia. Amanhã é o último dia do valor de R$ 197 em até 6x.'),
+        'fecho': ['Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital.']}, '🔎 Como estudar para o concurso da Prefeitura de Palmital? Um pouco por dia, todo dia.\nAmanhã é o último dia do Fuse Aprova por R$ 197 em até 6x. Depois, R$ 297.\n👉 Link na bio!'),
     (55, '05/12', 'Última hora', {
         'gancho': ['Última hora: hoje é o último dia do Fuse Aprova por cento e noventa e sete reais.'],
         'meio': ['Antes da meia-noite: escolha o seu cargo, garanta o preparatório e comece a trilha ainda hoje.'],
         'app': ['Você leva a trilha do seu cargo, simulados no formato da prova e explicação em cada questão.'],
         'oferta': ['Só hoje: cento e noventa e sete reais, em até seis vezes sem juros no cartão.', 'Amanhã, duzentos e noventa e sete.'],
-        'fecho': ['O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital.']}, 'ÚLTIMO DIA! Só hoje o Fuse Aprova sai por R$ 197 em até 6x sem juros no cartão. Amanhã, R$ 297. Link na bio.'),
+        'fecho': ['O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital.']}, '🚨 Última hora: hoje é o último dia do Fuse Aprova por R$ 197!\nPrepare-se para o concurso de Palmital em até 6x sem juros, só até meia-noite. Amanhã, R$ 297.\n👉 Link na bio!'),
     (56, '06/12', 'Faltam 21 dias', {
         'gancho': ['Seis de dezembro. Faltam vinte e um dias pra acabar a inscrição do concurso de Palmital.'],
         'meio': ['Primeiro a inscrição. Depois, estudo todo dia e simulados. Degrau por degrau, até a prova.'],
         'app': ['No Fuse Aprova, cada degrau já está pronto: trilha do cargo, mais de dez mil questões e simulados.'],
         'oferta': [OFERTA_297],
-        'fecho': [FECHO_A]}, 'Faltam 21 dias para acabar a inscrição do concurso da Prefeitura de Palmital. Degrau por degrau até a prova, com o Fuse Aprova.'),
+        'fecho': [FECHO_A]}, '📅 Faltam 21 dias para acabar a inscrição do concurso da Prefeitura de Palmital.\nDegrau por degrau até a prova: trilha, questões e simulados por R$ 297 no Pix.\n👉 Link na bio!'),
     (57, '07/12', 'Mire no seu cargo', {
         'gancho': ['Palmital, faltam vinte dias pra encerrar a inscrição do concurso da Prefeitura. São quarenta e nove cargos.'],
         'meio': ['Não estude tudo de tudo. Mire no seu alvo: o edital, o seu cargo e as questões da banca.'],
         'app': ['O Fuse Aprova lê o edital com você e te ajuda a achar o seu cargo.'],
         'oferta': [OFERTA_PIX],
-        'fecho': [FECHO_B]}, 'São 49 cargos no concurso de Palmital. Mire no seu: o Fuse Aprova lê o edital com você e ajuda a achar o seu cargo.'),
+        'fecho': [FECHO_B]}, '🎯 São 49 cargos no concurso de Palmital. Qual é o seu?\nO Fuse Aprova ajuda você a achar o seu cargo no edital. R$ 297 no Pix. Inscrições até 27/12!\n👉 Link na bio!'),
     (58, '08/12', 'Lembrete do dia', {
         'gancho': ['Lembrete do dia: faltam dezenove dias pra acabar a inscrição do concurso de Palmital.'],
         'meio': ['Quinze minutos por dia já fazem diferença: uma lição, algumas questões e a revisão do que você errou.'],
         'app': ['O Fuse Aprova tem lembretes de estudo e traz de volta o que você errou, no tempo certo.'],
         'oferta': ['Tudo isso por duzentos e noventa e sete reais, à vista no Pix.'],
-        'fecho': [FECHO_A]}, 'Faltam 19 dias para a inscrição acabar. 15 minutos por dia já fazem diferença. O Fuse Aprova tem lembretes de estudo e revisão dos erros.'),
+        'fecho': [FECHO_A]}, '📲 Lembrete do dia: faltam 19 dias para acabar a inscrição do concurso de Palmital.\n15 minutos por dia já fazem diferença. Acesso completo por R$ 297 no Pix.\n👉 Link na bio!'),
     (59, '09/12', 'Edição extra', {
         'gancho': ['Edição extra: o concurso da Prefeitura de Palmital tem quarenta e nove cargos, e faltam dezoito dias pra se inscrever.'],
         'meio': ['Com dez questões por dia, em quatro semanas são duzentas e oitenta questões feitas.'],
         'app': ['No Fuse Aprova são mais de dez mil questões no estilo da banca, cada uma com explicação.'],
         'oferta': ['O acesso completo sai por duzentos e noventa e sete reais, no Pix.'],
-        'fecho': ['O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital.']}, 'Edição extra: 49 cargos e 18 dias para se inscrever no concurso de Palmital. Mais de 10 mil questões com explicação no Fuse Aprova.'),
+        'fecho': ['O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital.']}, '🗞️ Edição extra: 49 cargos e 18 dias para se inscrever no concurso de Palmital!\nTreine com +10 mil questões explicadas, no estilo da banca, por R$ 297 no Pix.\n👉 Link na bio!'),
     (60, '10/12', 'Anota aí', {
         'gancho': ['Anota aí: inscrição até vinte e sete de dezembro, prova em vinte e um de fevereiro, e quarenta e nove cargos.'],
         'meio': ['Errou uma questão? Ela volta na revisão, até você acertar.'],
         'app': ['O Fuse Aprova explica cada erro na hora e guarda a questão pra você revisar depois.'],
         'oferta': ['O acesso completo sai por duzentos e noventa e sete reais no Pix.'],
-        'fecho': ['Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital.']}, 'Anota aí: inscrição até 27/12, prova em 21/02, 49 cargos. E no Fuse Aprova, o erro volta na revisão até você acertar.'),
+        'fecho': ['Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital.']}, '📌 Anota aí: inscrição até 27/12 e prova prevista para 21/02 no concurso de Palmital.\nErrou? A questão volta na revisão. Acesso completo por R$ 297 no Pix.\n👉 Link na bio!'),
     (61, '11/12', 'Destino: Prefeitura', {
         'gancho': ['Atenção, passageiros com destino à Prefeitura de Palmital: a inscrição segue aberta por mais dezesseis dias.'],
         'meio': ['Daqui até a prova são setenta e dois dias. Tempo bom pra quem começa agora.'],
         'app': ['No Fuse Aprova, a viagem já vem planejada: trilha do seu cargo, simulados e revisão.'],
         'oferta': ['O acesso completo sai por duzentos e noventa e sete reais, à vista no Pix.'],
-        'fecho': ['Embarque pelo link da bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital.']}, 'Destino: Prefeitura de Palmital. Inscrição aberta por mais 16 dias e 72 dias até a prova. Embarque no Fuse Aprova.'),
+        'fecho': ['Embarque pelo link da bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital.']}, '🛫 Destino: Prefeitura de Palmital! Faltam 16 dias para acabar a inscrição.\nTrilha do cargo, simulados e revisão para a sua viagem até a prova. R$ 297 no Pix.\n👉 Link na bio!'),
     (62, '12/12', 'Tá na placa', {
         'gancho': ['Tá até na placa: faltam quinze dias pra acabar a inscrição do concurso de Palmital.'],
         'meio': ['Sem plano, você estuda o que aparece e esquece. Com plano, estuda o que cai, revisa os erros e sabe o próximo passo.'],
         'app': ['O Fuse Aprova é esse plano: você abre o app e sabe exatamente o que estudar hoje.'],
         'oferta': ['Tudo isso por duzentos e noventa e sete reais, no Pix.'],
-        'fecho': ['Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital.']}, 'Faltam 15 dias para a inscrição de Palmital acabar. Estude com plano: o Fuse Aprova diz o que estudar hoje.'),
+        'fecho': ['Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital.']}, '🪧 Tá na placa: faltam 15 dias para acabar a inscrição do concurso de Palmital.\nCom um plano, você sabe o que estudar hoje. Comece por R$ 297 no Pix.\n👉 Link na bio!'),
     (63, '13/12', 'Duas semanas', {
         'gancho': ['Faltam duas semanas pra acabar a inscrição do concurso da Prefeitura de Palmital.'],
         'meio': ['O kit do preparo é simples: a trilha do cargo, questões da banca, simulados e revisão.'],
         'app': ['No Fuse Aprova, o kit inteiro cabe no celular, com lições curtas e videoaulas.'],
         'oferta': ['O kit completo sai por duzentos e noventa e sete reais, no Pix.'],
-        'fecho': ['O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital.']}, 'Duas semanas para a inscrição acabar. Trilha, questões, simulados e revisão: o kit completo do preparo no Fuse Aprova.'),
+        'fecho': ['O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital.']}, '📦 Faltam duas semanas para acabar a inscrição do concurso de Palmital.\nO kit cabe no celular: trilha, questões, simulados e videoaulas por R$ 297 no Pix.\n👉 Link na bio!'),
     (64, '14/12', 'Dada a largada', {
         'gancho': ['Valendo! Faltam treze dias pra acabar a inscrição, e quem larga agora chega mais preparado.'],
         'meio': ['Três passos: faça a inscrição, estude todo dia e treine com simulados no formato da prova.'],
         'app': ['No Fuse Aprova, os três passos já vêm organizados pra você, do primeiro dia até a prova.'],
         'oferta': [OFERTA_PIX],
-        'fecho': [FECHO_B]}, 'Valendo! Faltam 13 dias para a inscrição do concurso de Palmital. Inscreva-se, estude todo dia e treine com simulados.'),
+        'fecho': [FECHO_B]}, '🏁 Valendo! Faltam 13 dias para acabar a inscrição do concurso da Prefeitura de Palmital.\nInscreva-se, estude todo dia e treine com simulados. Fuse Aprova por R$ 297 no Pix.\n👉 Link na bio!'),
     (65, '15/12', 'Chegou um lembrete', {
         'gancho': ['Chegou um lembrete pra você: faltam doze dias pra acabar a inscrição do concurso de Palmital.'],
         'meio': ['Monte a semana assim: um bloco de estudo por dia, sem pular. Sete dias, sete blocos.'],
         'app': ['O Fuse Aprova cabe na rotina: lições curtas, no seu ritmo, no intervalo ou em casa.'],
         'oferta': [OFERTA_297],
-        'fecho': [FECHO_A]}, 'Lembrete: faltam 12 dias para a inscrição de Palmital. Um bloco de estudo por dia, no seu ritmo, com o Fuse Aprova.'),
+        'fecho': [FECHO_A]}, '✉️ Chegou um lembrete: faltam 12 dias para acabar a inscrição do concurso de Palmital.\nUm bloco de estudo por dia, no seu ritmo. Acesso completo por R$ 297 no Pix.\n👉 Link na bio!'),
     (66, '16/12', 'Urgente', {
         'gancho': ['Urgente: faltam onze dias pra acabar a inscrição do concurso da Prefeitura de Palmital.'],
         'meio': ['Na prova, cada ponto conta. Comece pela base: português, matemática e conhecimentos gerais.'],
         'app': ['No Fuse Aprova, você treina cada parte com questões no estilo da banca FAU.'],
         'oferta': ['Tudo isso por duzentos e noventa e sete reais, à vista no Pix.'],
-        'fecho': [FECHO_B]}, 'Urgente: faltam 11 dias para a inscrição do concurso de Palmital. Comece pela base e treine no estilo da banca FAU.'),
+        'fecho': [FECHO_B]}, '📢 Urgente: faltam 11 dias para acabar a inscrição do concurso de Palmital!\nComece pela base e treine no estilo da banca FAU. R$ 297 no Pix.\n👉 Link na bio!'),
     (67, '17/12', 'Faltam 10 dias', {
         'gancho': ['No grupo do trabalho, a conversa é uma só: faltam dez dias pra acabar a inscrição do concurso de Palmital.'],
         'meio': ['Coloca na lista da semana: fazer a inscrição, escolher o cargo e estudar quinze minutos por dia.'],
         'app': ['O Fuse Aprova te ajuda a achar o seu cargo no edital e já começa a trilha com você.'],
         'oferta': ['O acesso completo sai por duzentos e noventa e sete reais, no Pix.'],
-        'fecho': [FECHO_A]}, 'Faltam 10 dias! Inscrição, cargo escolhido e 15 minutos por dia. O Fuse Aprova ajuda a achar o seu cargo no edital.'),
+        'fecho': [FECHO_A]}, '👀 A conversa no grupo é uma só: faltam 10 dias para acabar a inscrição em Palmital!\nEscolha o cargo e estude 15 minutos por dia. Fuse Aprova por R$ 297 no Pix.\n👉 Link na bio!'),
     (68, '18/12', 'Até quando?', {
         'gancho': ['Até quando vai a inscrição? Até vinte e sete de dezembro. Ou seja: faltam nove dias.'],
         'meio': ['Com pouco tempo, cada hora conta. Estude no alvo: o edital do seu cargo, questões da banca e revisão.'],
         'app': ['No Fuse Aprova, cada questão vem com explicação, e o que você erra volta na revisão.'],
         'oferta': [OFERTA_297],
-        'fecho': [FECHO_B]}, 'A inscrição do concurso de Palmital vai até 27/12: faltam 9 dias. Estude no alvo com o Fuse Aprova.'),
+        'fecho': [FECHO_B]}, '❓ Até quando vai a inscrição do concurso de Palmital? Até 27/12: faltam 9 dias!\nEstude no alvo: conteúdo do cargo, questões da banca e revisão. R$ 297 no Pix.\n👉 Link na bio!'),
     (69, '19/12', 'A contagem continua', {
         'gancho': ['A contagem continua: faltam oito dias pra acabar a inscrição do concurso da Prefeitura de Palmital.'],
         'meio': ['Com cinco questões por dia, em três semanas você já treinou mais de cem.'],
         'app': ['No Fuse Aprova, o treino é com questões no estilo da banca FAU e simulados no formato da prova.'],
         'oferta': [OFERTA_PIX],
-        'fecho': [FECHO_A]}, 'Faltam 8 dias para a inscrição acabar. Com 5 questões por dia, em 3 semanas você já treinou mais de 100.'),
+        'fecho': [FECHO_A]}, '🔢 Faltam 8 dias para acabar a inscrição do concurso da Prefeitura de Palmital.\n5 questões por dia = mais de 100 em 3 semanas. Comece por R$ 297 no Pix.\n👉 Link na bio!'),
     (70, '20/12', 'Uma semana', {
         'gancho': ['Vinte de dezembro. Falta uma semana pra acabar a inscrição do concurso de Palmital.'],
-        'meio': ['Daqui a uma semana, fecha a inscrição. E depois, sessenta e três dias até a prova.'],
+        'meio': ['Daqui a uma semana, fecha a inscrição. E, contando de hoje, são sessenta e três dias até a prova.'],
         'app': ['No Fuse Aprova, cada um desses dias vira uma lição da trilha do seu cargo.'],
         'oferta': ['Tudo isso por duzentos e noventa e sete reais, no Pix.'],
-        'fecho': ['O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital.']}, 'Falta 1 semana para a inscrição do concurso de Palmital acabar. Depois, 63 dias até a prova. Cada dia, uma lição.'),
+        'fecho': ['O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital.']}, '🗓️ Falta 1 semana para acabar a inscrição do concurso de Palmital!\nAproveite cada dia até a prova com a trilha do seu cargo. R$ 297 no Pix.\n👉 Link na bio!'),
     (71, '21/12', 'Seu celular avisou', {
         'gancho': ['Seu celular tá avisando: faltam seis dias pra acabar a inscrição do concurso de Palmital.'],
         'meio': ['O segredo é revisar: a questão que você erra hoje volta depois, até virar acerto.'],
         'app': ['O Fuse Aprova faz isso sozinho: guarda os seus erros e traz de volta no tempo certo.'],
         'oferta': [OFERTA_297],
-        'fecho': ['Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital.']}, 'Faltam 6 dias para a inscrição! E o segredo do estudo é revisar: no Fuse Aprova, o erro volta até virar acerto.'),
+        'fecho': ['Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital.']}, '📳 Seu celular avisou: faltam 6 dias para acabar a inscrição em Palmital!\nO segredo é revisar: no Fuse Aprova, o que você erra volta no tempo certo. R$ 297 no Pix.\n👉 Link na bio!'),
     (72, '22/12', 'A areia tá correndo', {
         'gancho': ['A areia tá correndo: faltam cinco dias pra acabar a inscrição do concurso de Palmital.'],
         'meio': ['Não precisa de horas: quinze minutos por dia, com lição, questões e revisão, já te colocam no ritmo.'],
         'app': ['O Fuse Aprova organiza esses quinze minutos pra você, todo dia, até a prova.'],
         'oferta': [OFERTA_297],
-        'fecho': ['O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital.']}, 'Faltam 5 dias para a inscrição de Palmital. 15 minutos por dia já te colocam no ritmo.'),
+        'fecho': ['O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital.']}, '⌛ A areia tá correndo: faltam 5 dias para acabar a inscrição do concurso de Palmital.\n15 minutos por dia já colocam você no ritmo. Fuse Aprova por R$ 297 no Pix.\n👉 Link na bio!'),
     (73, '23/12', 'Notícia do dia', {
         'gancho': ['Notícia do dia: faltam quatro dias pra acabar a inscrição do concurso da Prefeitura de Palmital.'],
         'meio': ['O caminho é este: inscrição até vinte e sete, trilha do cargo todo dia e simulados antes da prova.'],
         'app': ['No Fuse Aprova, esse caminho já vem pronto, degrau por degrau.'],
         'oferta': ['O acesso completo sai por duzentos e noventa e sete reais no Pix.'],
-        'fecho': ['Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital.']}, 'Faltam 4 dias para a inscrição do concurso de Palmital. Comece antes do Natal, degrau por degrau.'),
+        'fecho': ['Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital.']}, '📰 Notícia do dia: faltam 4 dias para acabar a inscrição do concurso de Palmital!\nComece antes do Natal, degrau por degrau, por R$ 297 no Pix.\n👉 Link na bio!'),
     (74, '24/12', 'Um presente', {
         'gancho': ['Na véspera de Natal, que tal um presente pro seu futuro? Faltam três dias pra acabar a inscrição de Palmital.'],
         'meio': ['Quem deixa pra janeiro corre no fim. Quem começa agora estuda com calma e revisa com tempo.'],
         'app': ['O Fuse Aprova é o presente certo: trilha do seu cargo, questões da banca e simulados.'],
         'oferta': ['O acesso completo sai por duzentos e noventa e sete reais, no Pix.'],
-        'fecho': ['Garanta o seu no link da bio. E o Fuse Aprova deseja um feliz Natal pra você e sua família.']}, 'Um presente para o seu futuro: faltam 3 dias para a inscrição de Palmital. Feliz Natal, de toda a equipe Fuse Aprova!'),
+        'fecho': ['Garanta o seu no link da bio. E o Fuse Aprova deseja um feliz Natal pra você e sua família.']}, '🎁 Que tal um presente para o seu futuro? Faltam 3 dias para a inscrição em Palmital acabar!\nComece a estudar com calma por R$ 297 no Pix. Feliz Natal para você e sua família!\n👉 Link na bio!'),
     (75, '25/12', 'Feliz Natal', {
         'gancho': ['Feliz Natal, Palmital! E um lembrete de presente: faltam só dois dias pra acabar a inscrição do concurso.'],
         'meio': ['O preparo cabe numa caixa só: trilha do cargo, questões, simulados e revisão.'],
         'app': ['No Fuse Aprova, tudo isso fica no seu celular, pra estudar no seu ritmo.'],
         'oferta': [OFERTA_297],
-        'fecho': [FECHO_B]}, 'Feliz Natal, Palmital! Faltam só 2 dias para a inscrição do concurso da Prefeitura. Boas festas e bons estudos!'),
+        'fecho': [FECHO_B]}, '🎄 Feliz Natal, Palmital! Faltam só 2 dias para acabar a inscrição do concurso da Prefeitura.\nTrilha, questões, simulados e revisão no seu celular. R$ 297 no Pix.\n👉 Link na bio!'),
     (76, '26/12', 'Última chamada', {
         'gancho': ['Última chamada: a inscrição do concurso de Palmital acaba amanhã, vinte e sete de dezembro.'],
         'meio': ['Hoje ainda dá tempo: separe os documentos, faça a inscrição e garanta o seu preparatório.'],
         'app': ['Depois da inscrição, o Fuse Aprova te acompanha todo dia até a prova.'],
         'oferta': [OFERTA_297],
-        'fecho': [FECHO_A]}, 'ÚLTIMA CHAMADA: a inscrição do concurso de Palmital acaba amanhã, 27/12. Faça a sua e garanta o seu preparatório.'),
+        'fecho': [FECHO_A]}, '📣 Última chamada: amanhã, 27/12, acaba a inscrição do concurso de Palmital!\nFaça a sua no site da FAU e garanta também o preparatório Fuse Aprova por R$ 297 no Pix.\n👉 Link na bio!'),
     (77, '27/12', 'É hoje', {
         'gancho': ['É hoje: último dia de inscrição no concurso da Prefeitura de Palmital.'],
         'meio': ['Faça a inscrição hoje, no site da FAU. Depois, são cinquenta e seis dias até a prova.'],
         'app': ['E aproveite: garanta também o seu preparatório no Fuse Aprova, pra buscar a sua vaga na Prefeitura.'],
         'oferta': [OFERTA_PIX],
-        'fecho': ['Então são dois passos: faça a sua inscrição no site da FAU, e garanta o seu preparatório no link da bio.']}, 'HOJE é o último dia de inscrição no concurso da Prefeitura de Palmital! Faça a sua no site da FAU e aproveite para garantir o seu preparatório no Fuse Aprova.'),
+        'fecho': ['Então são dois passos: faça a sua inscrição no site da FAU, e garanta o seu preparatório no link da bio.']}, '🚨 É hoje! Último dia de inscrição no concurso da Prefeitura de Palmital.\n1️⃣ Inscreva-se na prova pelo site da FAU.\n2️⃣ Garanta também o seu preparatório Fuse Aprova: R$ 297 no Pix.\n👉 Preparatório no link da bio!'),
 ]
-ANTERIORES = [(49, '29/11', 'Plantão'), (50, '30/11', 'A rota até a prova'), (51, '01/12', 'Notificação')]
+# Campanha da amostra grátis e do concurso cultural (D51, 01/12): fora do calendário diário, postar quando quiser.
+EXTRAS = [
+    (78, 'campanha', 'Concurso cultural', {
+        'gancho': ['Concurso cultural no Instagram: três acessos completos ao preparatório do concurso de Palmital.'],
+        'meio': ['Pra participar: siga o perfil, comente por que você quer passar, marque três amigos e reposte o vídeo nos Stories.'],
+        'app': ['E enquanto o resultado não sai, já dá pra estudar grátis: vinte questões na trilha do seu cargo.'],
+        'oferta': ['O resultado sai no dia dez de dezembro. As três respostas mais criativas ganham.'],
+        'fecho': ['O regulamento tá no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital.']},
+     '🎁 CONCURSO CULTURAL: 3 acessos completos ao preparatório do concurso de Palmital!\n1️⃣ Siga o perfil\n2️⃣ Comente: por que você quer passar no concurso de Palmital?\n3️⃣ Marque 3 amigos\n4️⃣ Reposte este vídeo nos Stories marcando o perfil\nResultado em 10/12. Regulamento no link da bio. Esta ação não tem vínculo com o Instagram.'),
+    (79, 'campanha', 'Estude grátis', {
+        'gancho': ['Agora dá pra estudar grátis pro concurso da Prefeitura de Palmital. Sem Pix e sem cartão.'],
+        'meio': ['Crie a sua conta, escolha o seu cargo e faça vinte questões no estilo da banca, com explicação.'],
+        'app': ['No Fuse Aprova, você vê na prática como é estudar pela trilha do seu cargo.'],
+        'oferta': ['E tem mais: entre no grupo de estudos no WhatsApp e receba uma questão comentada por dia.'],
+        'fecho': [FECHO_B]},
+     '📚 Agora dá pra estudar GRÁTIS para o concurso da Prefeitura de Palmital!\nCrie a conta, escolha o seu cargo e faça 20 questões no estilo da banca, com explicação. Sem Pix e sem cartão.\n💬 E entre no grupo de estudos: uma questão comentada por dia.\n👉 Link na bio!'),
+]
+ANTERIORES = [
+    (49, '29/11', 'Plantão', '📺 Plantão: saiu o concurso da Prefeitura de Palmital! São 49 cargos, com prova prevista para 21/02.\nEstude pela trilha do seu cargo por R$ 197 em até 6x sem juros, até 05/12.\n👉 Link na bio!'),
+    (50, '30/11', 'A rota até a prova', '🗺️ Saiu o edital, e a sua rota até a prova da Prefeitura de Palmital começa agora.\nQuestões da banca com explicação e revisão dos erros: R$ 197 em até 6x até 05/12. Depois, R$ 297.\n👉 Link na bio!'),
+    (51, '01/12', 'Notificação', '🔔 Atenção, Palmital: inscrições abertas até 27/12 no concurso da Prefeitura!\nEstude pelo celular, em lições curtas e no seu ritmo. R$ 197 em até 6x até 05/12.\n👉 Link na bio!'),
+]
+POSTS = ANTERIORES + [(n, d, t, leg) for n, d, t, _, leg in VIDEOS]  # usado também por scripts/legendas2.py
 SOBRA = '{ gancho: 25, meio: 15, app: 15, oferta: 20, fecho: 45 }'
 
 
@@ -195,11 +217,11 @@ def dia_pasta(dia: str) -> str:
 def gerar() -> None:
     assert [n for n, *_ in VIDEOS] == list(range(52, 78))
     calendario = ['# Série "Saiu o concurso": um vídeo por dia (29/11 a 27/12)', '',
-                  'Os arquivos estão nesta pasta com a data no nome (`dd-mm-vNN.mp4`). Sugestão: postar às 12h.',
+                  'Os arquivos estão nesta pasta com a data no nome (`dd-mm-vNN.mp4`). Sugestão: postar às 15h até 05/12 (a outra campanha sai às 12h e 19h) e às 12h depois.',
                   'Até 05/12 os vídeos falam de R$ 197 em até 6x; a partir de 06/12, de R$ 297 no Pix.', '',
                   '| Dia | Vídeo | Título |', '|---|---|---|']
-    calendario += [f'| {d} | v{n} | {t} |' for n, d, t in ANTERIORES]
-    for i, (n, dia, titulo, falas, legenda) in enumerate(VIDEOS):
+    calendario += [f'| {d} | v{n} | {t} |' for n, d, t, _ in ANTERIORES]
+    for i, (n, dia, titulo, falas, legenda) in enumerate(VIDEOS + EXTRAS):
         v = f'v{n}'
         texto = ' '.join(t for lista in falas.values() for t in lista).lower()
         assert 'salário' not in texto and 'aprovad' not in texto and 'garantimos' not in texto, v
@@ -229,10 +251,14 @@ def gerar() -> None:
             f"export const linha = montarLinha(narracao, ['gancho', 'meio', 'app', 'oferta', 'fecho'], {{}}, true, {SOBRA});\n\n"
             f"export const Video = criarVideo({{ linha, componentes: {{ ...VIDEOS.{v}.cenas, marca: CenaMarca }}, transicoes: VIDEOS.{v}.transicoes, trilha: 'audio/{v}/trilha.wav' }});\n",
             encoding='utf-8')
-        calendario.append(f'| {dia} | {v} | {titulo} |')
+        if n <= 77:
+            calendario.append(f'| {dia} | {v} | {titulo} |')
     calendario += ['', '## Legendas para o post', '']
-    for n, dia, titulo, _, legenda in VIDEOS:
+    for n, dia, titulo, legenda in POSTS:
         calendario += [f'**{dia} · v{n} · {titulo}**', '', f'{legenda}', '', TAGS, '']
+    calendario += ['## Campanha (postar quando quiser)', '']
+    for n, _, titulo, _, legenda in EXTRAS:
+        calendario += [f'**v{n} · {titulo}**', '', legenda, '', TAGS, '']
     calendario += ['Aviso em todo vídeo: o Fuse Aprova não tem vínculo com a FAU-Unicentro nem com a Prefeitura de Palmital.', '']
     SAIDA.mkdir(parents=True, exist_ok=True)
     (SAIDA / 'CALENDARIO.md').write_text('\n'.join(calendario), encoding='utf-8')
@@ -263,7 +289,7 @@ def voz(v: str) -> None:
 
 def final(v: str) -> None:
     n = int(v[1:])
-    dia = {n2: d for n2, d, *_ in VIDEOS} | {n2: d for n2, d, _ in ANTERIORES}
+    dia = {n2: d for n2, d, *_ in VIDEOS + EXTRAS} | {n2: d for n2, d, *_ in ANTERIORES}
     roda('scripts/render.py', v)
     SAIDA.mkdir(parents=True, exist_ok=True)
     destino = SAIDA / f'{dia_pasta(dia[n])}-{v}.mp4'

@@ -1,0 +1,36 @@
+{
+  "voz": "GDzHdQOi6jjf8zaXhCYD",
+  "nomeVoz": "Raquel",
+  "modelo": "eleven_v4",
+  "semente": 1046,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Concurso cultural",
+  "dia": "campanha",
+  "falas": {
+    "gancho": [
+      "Concurso cultural no Instagram: três acessos completos ao preparatório do concurso de Palmital."
+    ],
+    "meio": [
+      "Pra participar: siga o perfil, comente por que você quer passar, marque três amigos e reposte o vídeo nos Stories."
+    ],
+    "app": [
+      "E enquanto o resultado não sai, já dá pra estudar grátis: vinte questões na trilha do seu cargo."
+    ],
+    "oferta": [
+      "O resultado sai no dia dez de dezembro. As três respostas mais criativas ganham."
+    ],
+    "fecho": [
+      "O regulamento tá no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+    ]
+  }
+}

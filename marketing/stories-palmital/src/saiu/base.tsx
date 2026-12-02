@@ -39,6 +39,14 @@ export const Fundo: React.FC<{ p: Paleta; luz?: string; children?: React.ReactNo
         : null}
       <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(0,0,0,0.45) 100%)' }} />
       {children}
+      {/* grão de filme por cima de tudo (tira a cara de digital); muda a cada quadro */}
+      <svg width="1080" height="1920" style={{ position: 'absolute', inset: 0, pointerEvents: 'none', mixBlendMode: 'overlay', opacity: 0.32 }}>
+        <filter id={`grao${frame % 8}`}>
+          <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed={frame % 8} stitchTiles="stitch" />
+          <feColorMatrix type="saturate" values="0" />
+        </filter>
+        <rect width="1080" height="1920" filter={`url(#grao${frame % 8})`} />
+      </svg>
     </AbsoluteFill>
   );
 };
