@@ -11,10 +11,12 @@ import json
 import re
 import subprocess
 
-from saiu import POSTS, RAIZ, SAIDA, TAGS, dia_pasta
+from saiu import EXTRAS, POSTS, RAIZ, SAIDA, TAGS, dia_pasta
 
 SEMANA = ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado', 'Domingo']
-TOTAL = len(POSTS)
+# D51: os vídeos da campanha entram como 2º post do dia, às 19h (arquivo campanha-vNN.mp4).
+QUANDO_EXTRA = {79: '02/12', 78: '03/12'}
+TOTAL = len(POSTS) + len(EXTRAS)
 
 
 def capa(arq) -> str:
@@ -24,13 +26,19 @@ def capa(arq) -> str:
     return 'data:image/jpeg;base64,' + base64.b64encode(jpg).decode()
 
 
-capas, dias = {}, []
-for n, dia, titulo, legenda in POSTS:
+capas, dias, arquivos = {}, {}, {}
+posts = [(n, dia, None, titulo, legenda, f'{dia_pasta(dia)}-v{n}.mp4') for n, dia, titulo, legenda in POSTS]
+posts += [(n, QUANDO_EXTRA[n], '19h', titulo, legenda, f'campanha-v{n}.mp4') for n, _, titulo, _, legenda in EXTRAS]
+for n, dia, hora, titulo, legenda, arq in posts:
     d, m = map(int, dia.split('/'))
-    hora = '15h' if (m, d) <= (12, 5) else '12h'  # até 05/12 a outra campanha já ocupa 12h e 19h
-    capas[str(n)] = capa(SAIDA / f'{dia_pasta(dia)}-v{n}.mp4')
-    dias.append({'d': dia, 's': SEMANA[datetime.date(2026, m, d).weekday()], 'p': [[hora, str(n), titulo, legenda]]})
-assert [int(x['p'][0][1]) for x in dias] == list(range(49, 78))
+    hora = hora or ('15h' if (m, d) <= (12, 5) else '12h')  # até 05/12 a outra campanha já ocupa 12h e 19h
+    capas[str(n)] = capa(SAIDA / arq)
+    arquivos[str(n)] = arq
+    dias.setdefault(dia, {'d': dia, 's': SEMANA[datetime.date(2026, m, d).weekday()], 'p': []})['p'].append([hora, str(n), titulo, legenda])
+dias = sorted(dias.values(), key=lambda x: x['d'][3:] + x['d'][:2])
+for x in dias:
+    x['p'].sort()
+assert sorted(int(p[1]) for x in dias for p in x['p']) == list(range(49, 80))
 
 html = (RAIZ / 'out' / 'campanha-ate-05-12' / 'LEGENDAS.html').read_text(encoding='utf-8')
 
@@ -49,9 +57,9 @@ def bloco(padrao: str, novo: str) -> None:
 
 bloco(r'^const CAPAS = .*?;$', f'const CAPAS = {json.dumps(capas)};')
 bloco(r'^const TAGS = .*?;$', f"const TAGS = '{TAGS}';")
-bloco(r'^const DIAS = \[.*?^\];$', f'const DIAS = {json.dumps(dias, ensure_ascii=False, indent=1)};')
+bloco(r'^const DIAS = \[.*?^\];$', f'const DIAS = {json.dumps(dias, ensure_ascii=False, indent=1)};' + '\n' + f'const ARQS = {json.dumps(arquivos)};')
 bloco(r'<p>24 vídeos do preparatório.*?</p>',
-      f'<p>{TOTAL} vídeos, um por dia, de 29/11 a 27/12, o último dia de inscrição no concurso da Prefeitura de Palmital. Escolha os vídeos '
+      f'<p>{TOTAL} vídeos de 29/11 a 27/12, o último dia de inscrição no concurso da Prefeitura de Palmital: um por dia e, em 02 e 03/12, mais o da amostra grátis e o do concurso cultural. Escolha os vídeos '
       'uma vez e, em cada dia, toque em <b>Postar</b>: a legenda é copiada e, se o celular permitir, o vídeo já vai para o Instagram. '
       'Se não, escolha o vídeo na galeria e cole a legenda. Depois, marque como postado.</p>')
 bloco(r'    <h3>⚠️ No dia 06/12</h3>.*?(?=\n  </div>)',
@@ -62,12 +70,9 @@ troca('<h1>Legendas da campanha <b>R$ 197</b></h1>', '<h1>Legendas 2: <b>Saiu o 
 troca('1-v23.mp4, 2-v24.mp4…', '29-11-v49.mp4, 30-11-v50.mp4…')
 troca('(1-v23.mp4 → 23)', '(29-11-v49.mp4 → 49)')
 troca("'legendas-197-postados'", "'legendas-2-postados'")  # não mistura com os postados da primeira página
-troca('`${pasta(x.d)}/${i+1}-v${v}.mp4`', '`${pasta(x.d)}-v${v}.mp4`')
-troca('`${i+1}-v${p[1]}.mp4`', '`${pasta(x.d)}-v${p[1]}.mp4`')
-troca('x.p.forEach((p, i) =>', 'x.p.forEach(p =>')
-troca('<span class="ordem">${i+1}º post do dia</span>', '<span class="ordem">📅 ${x.d}</span>')
-troca('.map(([h, v, t, leg], i) => {', '.map(([h, v, t, leg]) => {')
-troca(' · ${x.p.length}</small>', ' · v${x.p[0][1]}</small>')
+troca('`${pasta(x.d)}/${i+1}-v${v}.mp4`', 'ARQS[v]')
+troca('`${i+1}-v${p[1]}.mp4`', 'ARQS[p[1]]')
+troca(' · ${x.p.length}</small>', ' · ${x.p.map(p => "v" + p[1]).join("+")}</small>')
 troca("|| `capas/v${v}.jpg`", '')
 troca('de 24 postados', f'de {TOTAL} postados', 2)
 troca('postados.size / 24', f'postados.size / {TOTAL}')

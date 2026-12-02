@@ -16,7 +16,7 @@ const cartaoBranco: React.CSSProperties = { background: 'linear-gradient(180deg,
 /* Três cartas que viram com os passos ------------------------------------------------ */
 export const MCartas: React.FC<PropsMeio & { cartas: { t: string; icone: string }[] }> = ({ falas, pal, titulo, cartas }) => {
   const frame = useCurrentFrame();
-  const qs = marcas(falas, cartas.length, 0.2, 0.8);
+  const qs = marcas(falas, cartas.length, 0.04, 0.62); // a 1ª carta entra logo: sem tela parada só com o título
   return (
     <Fundo p={pal}>
       {cabeca(titulo, falas[0].ini, pal)}
