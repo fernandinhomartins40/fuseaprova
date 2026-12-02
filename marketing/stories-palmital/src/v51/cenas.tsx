@@ -75,7 +75,7 @@ const Bloqueio: React.FC<{ acende: number; quando: number[]; notifs: Notif[] }> 
       <div style={{ position: 'relative', width: '100%', height: '100%', borderRadius: 72, overflow: 'hidden', background: '#05040A' }}>
         <div style={{ position: 'absolute', inset: 0, opacity: luz, background: 'radial-gradient(circle at 30% 18%, #FF9A5C 0%, #C2378A 42%, #3B1E8F 76%, #1A0B3D 100%)' }} />
         <div style={{ position: 'absolute', left: 0, right: 0, top: 84, textAlign: 'center', opacity: luz, color: '#fff' }}>
-          <div style={{ fontFamily: fonte.corpo, fontWeight: 800, fontSize: 26, opacity: 0.9 }}>Palmital · SP</div>
+          <div style={{ fontFamily: fonte.corpo, fontWeight: 800, fontSize: 26, opacity: 0.9 }}>Palmital · PR</div>
           <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 140, lineHeight: 1, letterSpacing: -2 }}>12:00</div>
         </div>
         <div style={{ position: 'absolute', left: 0, right: 0, top: 300, opacity: luz }}>

@@ -391,7 +391,7 @@ export const GPartidas: React.FC<PropsGancho & { linhas: { destino: string; data
               <Icone d="M2 16l20-6-2-3-7 2-6-6-2 1 4 6-5 2-2-2-2 1z" cor={cor.tinta} tamanho={40} traco={2.2} />
             </div>
             <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 54, letterSpacing: 4, color: '#FFD54A', paddingTop: 6 }}>PARTIDAS</div>
-            <div style={{ marginLeft: 'auto', fontFamily: fonte.corpo, fontWeight: 900, fontSize: 30, color: 'rgba(255,255,255,0.6)' }}>Palmital · SP</div>
+            <div style={{ marginLeft: 'auto', fontFamily: fonte.corpo, fontWeight: 900, fontSize: 30, color: 'rgba(255,255,255,0.6)' }}>Palmital · PR</div>
           </div>
           <div style={{ display: 'flex', fontFamily: fonte.corpo, fontWeight: 900, fontSize: 22, letterSpacing: 3, color: 'rgba(255,255,255,0.45)', padding: '0 6px 10px', borderBottom: '2px solid #2B2F37', marginBottom: 18 }}>
             <span style={{ width: 400 }}>DESTINO</span>
