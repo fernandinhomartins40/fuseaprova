@@ -328,7 +328,9 @@ describe('registro de rotas (PRD 10)', () => {
   });
 
   it('conteúdo usa a guarda de acesso e o /admin usa a de conteúdo (D24)', () => {
-    expect(ROTAS.trilha.guarda).toBe('acesso');
+    // D51: a amostra grátis abre só a trilha e as lições; o resto do conteúdo segue pago
+    expect(rotasComGuarda('amostra').sort()).toEqual(['concurso', 'guia', 'licaoAbrirBau', 'licaoIniciar', 'sessaoConcluir', 'sessaoDica', 'sessaoResponder', 'trilha']);
+    for (const n of ['revisaoIniciar', 'simuladosListar', 'liga', 'offlinePacote'] as const) if (n in ROTAS) expect(ROTAS[n].guarda, n).toBe('acesso');
     expect(rotasComGuarda('conteudo').every((n) => ROTAS[n].caminho.startsWith('/admin'))).toBe(true);
     expect(rotasComGuarda('webhook')).toEqual(['webhookAsaas']);
   });
