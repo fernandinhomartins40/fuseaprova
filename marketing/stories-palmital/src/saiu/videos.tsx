@@ -11,7 +11,6 @@ import { CenaGancho as TelaBloqueio, Notif } from '../v51/cenas';
 import { PALETAS as P } from './base';
 import { AApp, FDoisPassos, FPadrao, OEtiqueta, OHoje, OIngresso, OPix, ORecibo, P197, P297 } from './fim';
 import { GAmpulheta, GBusca, GCalendario, GConversa, GCortica, GEnvelope, GJornalImpresso, GLargada, GOutdoor, GPartidas, GPlacas, GTV } from './ganchos';
-import { GMatte, MSocial } from './campanha';
 import { MAgenda, MAlvo, MCaixa, MCartas, MChecklist, MComparativo, MCronometro, MEscada, MGrafico, MLinha, MQuebra, MRevisao } from './meios';
 
 // Visual de cada vídeo da série "Saiu o concurso" (v52–v77). Os textos falados ficam em scripts/saiu.py.
@@ -215,17 +214,17 @@ export const VIDEOS: Record<string, Config> = {
     oferta: (p) => <OPix {...p} pal={P.marinho} titulo="Garanta / *o seu preparo.*" preco={P297} />,
     fecho: (p) => <FDoisPassos {...p} pal={P.marinho} />,
   }, 1),
-  // D51: campanha da amostra grátis e do concurso cultural (fora do calendário diário)
+  // D51: campanha da amostra grátis e do sorteio (fora do calendário diário)
   v78: v({
-    gancho: (p) => <GEnvelope {...p} pal={P.ameixa} titulo="Concurso / *cultural!*" tipo="presente" cabecalho="VALE 3 ACESSOS" linhas={['3 acessos completos', 'Resultado em 10/12', 'Vence a mais criativa']} />,
-    meio: (p) => <MSocial {...p} pal={P.ameixa} titulo="Como / *participar.*" comentario="Quero passar pra dar uma vida melhor pra minha família @ana @bia @carla" passos={[{ t: 'Siga o perfil', icone: 'check' }, { t: 'Comente', icone: 'explica' }, { t: 'Marque 3 amigos', icone: 'cargo' }, { t: 'Reposte nos Stories', icone: 'revisao' }]} />,
-    app: (p) => <AApp {...p} pal={P.ameixa} titulo="Estude / *grátis já.*" itens={[{ t: 'Trilha do cargo', icone: 'trilha' }, { t: '20 questões grátis', icone: 'questao' }, { t: 'Questão explicada', icone: 'explica' }]} telas={['trilha', 'licao', 'questao']} />,
-    oferta: (p) => <GCalendario {...p} pal={P.noite} titulo="Resultado / *em 10/12.*" dia={10} faltam="10/12" legenda={'resultado no\nInstagram'} />,
-    fecho: (p) => <FPadrao {...p} manchete="Participe / *agora!*" acao="Ver o regulamento" paleta="roxo" />,
+    gancho: (p) => <GTV {...p} pal={P.marinho} titulo="Sorteio, / *Palmital!*" vinheta="SORTEIO" selo="SORTEIO" manchete="Sorteio de 3 acessos ao preparatório" sub="Concurso da Prefeitura de Palmital · sorteio em 10/12" letreiro="SIGA O PERFIL   •   MARQUE 3 AMIGOS   •   REPOSTE NOS STORIES   •   SORTEIO AO VIVO EM 10/12" doc="SORTEIO" carimbo="3 ACESSOS" bloco={['SORTEIO', '3 acessos', 'ao preparatório']} dados={[['3', 'ACESSOS'], ['10/12', 'SORTEIO'], ['GRÁTIS', 'PARTICIPAR']]} />,
+    meio: (p) => <MChecklist {...p} pal={P.marinho} titulo="Como / *participar.*" painel="Para participar" tarefas={['Siga o perfil', 'Marque 3 amigos', 'Reposte nos Stories']} />,
+    app: (p) => <AApp {...p} pal={P.cobalto} titulo="Estude / *grátis já.*" itens={[{ t: 'Trilha do cargo', icone: 'trilha' }, { t: '20 questões grátis', icone: 'questao' }, { t: 'Questão explicada', icone: 'explica' }]} telas={['trilha', 'licao', 'questao']} />,
+    oferta: (p) => <GCalendario {...p} pal={P.vinho} titulo="Sorteio / *em 10/12.*" dia={10} faltam="10/12" legenda={'sorteio\nao vivo'} />,
+    fecho: (p) => <FPadrao {...p} manchete="Participe / *agora!*" acao="Ver as regras" paleta="azul" />,
   }, 2),
   v79: v({
-    gancho: (p) => <GMatte {...p} pal={P.petroleo} titulo="Estude / *grátis.*" palavra="GRÁTIS" legenda="20 questões · sem Pix e sem cartão" />,
-    meio: (p) => <MCartas {...p} pal={P.petroleo} titulo="Três passos / *e pronto.*" cartas={[{ t: 'Crie a\nconta', icone: 'celular' }, { t: 'Escolha\no cargo', icone: 'alvo' }, { t: 'Faça 20\nquestões', icone: 'questao' }]} />,
+    gancho: (p) => <TelaBloqueio {...p} titulo="Estude / *grátis.*" notifs={notifs([{ titulo: '20 questões grátis', texto: 'Na trilha do seu cargo', frac: 0.05 }, { titulo: 'Sem Pix e sem cartão', texto: 'É só criar a conta e começar', frac: 0.42 }, { titulo: 'Concurso de Palmital', texto: 'Comece hoje a se preparar', frac: 0.74 }])} />,
+    meio: (p) => <GPlacas {...p} pal={P.petroleo} titulo="Questões / *grátis.*" topo="GRÁTIS" de={0} para={20} rotulo="QUESTÕES" legenda={'na trilha do seu cargo,\ncom explicação'} />,
     app: (p) => <AApp {...p} pal={P.petroleo} titulo="Veja como / *funciona.*" modo="direita" itens={[{ t: 'Trilha do cargo', icone: 'trilha' }, { t: 'Questão explicada', icone: 'explica' }, { t: 'Sem Pix e cartão', icone: 'check' }]} telas={['trilha', 'questao', 'erro']} />,
     oferta: (p) => <GConversa {...p} pal={P.verde} titulo="Grupo / *de estudos.*" grupo="Estudos Palmital" mensagens={[{ de: 'Fuse Aprova', texto: 'Questão do dia: qual palavra está correta?', frac: 0.05 }, { de: 'Fuse Aprova', texto: 'A) excessão   B) exceção', frac: 0.32 }, { de: 'Fuse Aprova', texto: 'Resposta: B, exceção. Amanhã tem mais!', frac: 0.62 }]} />,
     fecho: (p) => <FPadrao {...p} manchete="Comece / *grátis hoje.*" acao="Estudar grátis" paleta="turquesa" />,

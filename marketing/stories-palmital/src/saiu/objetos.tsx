@@ -69,11 +69,12 @@ export const Calendario3D: React.FC<{ chega: number; t0: number; passo: number; 
           ))}
           <FolhaDia dia={dia} mes={mes} semana={semana(dia)} z={0.32} curva={0.04} />
           {folhas.map(({ d, f, ergue, cai }, i) => {
-            if (f > 30) return null;
+            // a folha levanta pouco e cai de frente para a câmera, acelerando, até sair de cena (de lado parecia um pau)
+            if (f > 22) return null;
             const l = i % 2 ? 1 : -1;
             return (
-              <group key={d} position={[l * cai * 0.13, cai * 0.1 - cai * cai * 0.026, 0.34 + (voltas - i) * 0.012 + cai * 0.17]} rotation={[cai * -0.05, l * cai * 0.02, l * cai * -0.015]}>
-                <FolhaDia dia={d} mes={mes} semana={semana(d)} ang={ergue * 0.42} curva={0.04 + ergue * 0.75} />
+              <group key={d} position={[l * cai * 0.08, cai * 0.05 - cai * cai * 0.05, 0.34 + (voltas - i) * 0.012 + cai * 0.12]} rotation={[cai * 0.012, 0, l * cai * -0.02]}>
+                <FolhaDia dia={d} mes={mes} semana={semana(d)} ang={ergue * 0.2} curva={0.04 + ergue * 0.3} />
               </group>
             );
           })}
@@ -259,11 +260,11 @@ export const Placa3D: React.FC<{ de: string; para: string; em: number; w: number
 };
 
 /** Relógio de placas dos ganchos de contagem: gabinete, dois números e os textos FALTAM / DIAS. */
-export const RelogioPlacas3D: React.FC<{ chega: number; vira: number; de: string; para: string; rotulo: string }> = ({ chega, vira, de, para, rotulo }) => {
+export const RelogioPlacas3D: React.FC<{ chega: number; vira: number; de: string; para: string; rotulo: string; topo?: string }> = ({ chega, vira, de, para, rotulo, topo = 'FALTAM' }) => {
   const frame = useCurrentFrame();
   const p = useMola(chega, { damping: 15, stiffness: 95 });
   const bate = frame > vira + 14 ? Math.sin((frame - vira - 14) * 1.1) * Math.exp(-(frame - vira - 14) / 6) : 0;
-  const falta = useTextura(520, 80, (c, w, h) => escreve(c, 'FALTAM', w / 2, h / 2, { tam: 46, corpo: true, cor: '#FFC233', espaco: 16 }), 'faltam', 2);
+  const falta = useTextura(520, 80, (c, w, h) => escreve(c, topo, w / 2, h / 2, { tam: 46, corpo: true, cor: '#FFC233', espaco: 16 }), topo, 2);
   const dias = useTextura(520, 110, (c, w, h) => escreve(c, rotulo, w / 2, h / 2, { tam: 86, cor: '#fff', espaco: 12 }), rotulo, 2);
   return (
     <group position={[0, -(1 - p) * 12, 0]}>

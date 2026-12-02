@@ -14,23 +14,23 @@
     "Aprova": "Aprôva",
     "FAU": "Fáu"
   },
-  "titulo": "Concurso cultural",
+  "titulo": "Sorteio",
   "dia": "campanha",
   "falas": {
     "gancho": [
-      "Concurso cultural no Instagram: três acessos completos ao preparatório do concurso de Palmital."
+      "Sorteio no Instagram: três acessos completos ao preparatório do concurso de Palmital."
     ],
     "meio": [
-      "Pra participar: siga o perfil, comente por que você quer passar, marque três amigos e reposte o vídeo nos Stories."
+      "Pra participar: siga o perfil, marque três amigos nos comentários e reposte o vídeo nos Stories."
     ],
     "app": [
-      "E enquanto o resultado não sai, já dá pra estudar grátis: vinte questões na trilha do seu cargo."
+      "E enquanto o sorteio não sai, já dá pra estudar grátis: vinte questões na trilha do seu cargo."
     ],
     "oferta": [
-      "O resultado sai no dia dez de dezembro. As três respostas mais criativas ganham."
+      "O sorteio é no dia dez de dezembro, ao vivo. Cada comentário com três amigos novos vale mais uma chance."
     ],
     "fecho": [
-      "O regulamento tá no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+      "As regras estão no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital."
     ]
   }
 }

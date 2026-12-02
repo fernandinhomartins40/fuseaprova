@@ -27,7 +27,7 @@ secoes: list[tuple[str, str, list[tuple[str, str]]]] = []  # (id, título, [(ró
 secoes.append(('links', 'Links da campanha', [
     ('Link da bio (coloque no Instagram)', f'https://{SITE}/links'),
     ('Grupo de estudos (vai no vídeo e nas mensagens)', f'https://{SITE}/grupo'),
-    ('Regulamento do concurso cultural', f'https://{SITE}/concurso-cultural'),
+    ('Regras do sorteio', f'https://{SITE}/sorteio'),
     ('Estudar grátis (cadastro direto)', f'https://{SITE}/cadastro'),
 ]))
 
@@ -52,17 +52,17 @@ for i, q in enumerate(escolhidas):
 secoes.append(('avisos', 'Avisos de prazo (grupo e Stories)', [
     ('04/12 · amanhã acaba o valor promocional', f'⏰ Amanhã, 05/12, é o último dia do preparatório Fuse Aprova por R$ 197 em até 6x sem juros.\nAntes, faça 20 questões grátis e veja como funciona: https://{SITE}/cadastro'),
     ('05/12 · último dia do valor', '🚨 HOJE é o último dia do Fuse Aprova por R$ 197 em até 6x sem juros, até 23h59.\nGaranta pelo link da bio.'),
-    ('10/12 · resultado do concurso cultural', '🎉 Saiu o resultado do concurso cultural! Os 3 vencedores já foram avisados por mensagem direta. Obrigado a todos que participaram!\nQuem não ganhou ainda pode estudar grátis: 20 questões na trilha do seu cargo, pelo link da bio.'),
+    ('10/12 · resultado do sorteio', '🎉 Saiu o resultado do sorteio! Os 3 sorteados já foram avisados por mensagem direta. Obrigado a todos que participaram!\nQuem não ganhou ainda pode estudar grátis: 20 questões na trilha do seu cargo, pelo link da bio.'),
     ('18/12 a 20/12 · chegada do 13º', f'💰 O 13º caiu? Invista no seu futuro: o concurso da Prefeitura de Palmital tem 49 cargos e a prova é em 21/02.\nComece grátis com 20 questões: https://{SITE}/cadastro'),
     ('26/12 · amanhã acabam as inscrições', '⏰ AMANHÃ, 27/12, acabam as inscrições do concurso da Prefeitura de Palmital, no site da FAU. Não deixe para a última hora!'),
     ('27/12 · último dia de inscrição', '🚨 HOJE é o último dia de inscrição no concurso da Prefeitura de Palmital!\n1️⃣ Faça a sua no site da FAU.\n2️⃣ Garanta também o seu preparatório Fuse Aprova pelo link da bio.'),
 ]))
 
-secoes.append(('concurso', 'Concurso cultural', [
-    ('Legenda do post (vídeo V78, fixe no perfil)', '🎁 CONCURSO CULTURAL: 3 acessos completos ao preparatório do concurso de Palmital!\n\n1️⃣ Siga o perfil\n2️⃣ Comente: por que você quer passar no concurso de Palmital?\n3️⃣ Marque 3 amigos diferentes\n4️⃣ Reposte este vídeo nos Stories marcando o perfil (perfil aberto)\n\nVencem as 3 respostas mais criativas. Resultado em 10/12.\nRegulamento no link da bio. Esta ação não é patrocinada nem associada ao Instagram.\n\n#ConcursoPalmital #PrefeituraDePalmital #Palmital #FuseAprova #ConcursoCultural'),
-    ('Texto para os Stories (por cima do vídeo)', '🎁 Concurso cultural: 3 acessos grátis! Regras no post fixado 👆'),
-    ('Mensagem direta para cada vencedor', 'Oi! 🎉 Sua resposta foi uma das 3 escolhidas no concurso cultural do Fuse Aprova! Você ganhou 1 acesso completo ao preparatório do concurso de Palmital.\nPara liberar, me mande: nome completo, e-mail e celular. Você tem 3 dias para responder. Parabéns!'),
-    ('Como apurar (passo a passo)', f'1. Todo dia, abra as menções do perfil e tire print de quem repostou nos Stories (elas somem em 24 h).\n2. No dia 10, abra o post no computador, copie todos os comentários e cole em {SITE}/super/concurso-cultural.\n3. A tela mostra quem cumpriu as regras. Marque o repost de quem está nos prints.\n4. Escolha as 3 melhores respostas na ordem (1º, 2º e 3º) e toque em "Revelar os vencedores". Grave a tela ou passe em live.\n5. Libere o acesso dos vencedores no painel, como pagamento manual (forma "outro", observação "concurso cultural").'),
+secoes.append(('sorteio', 'Sorteio', [
+    ('Legenda do post (vídeo V78, fixe no perfil)', '🎁 SORTEIO: 3 acessos completos ao preparatório do concurso de Palmital!\n\n1️⃣ Siga o perfil\n2️⃣ Marque 3 amigos nos comentários (cada comentário com 3 amigos novos vale mais uma chance)\n3️⃣ Reposte este vídeo nos Stories marcando o perfil (perfil aberto)\n\nSorteio ao vivo em 10/12. Regras no link da bio. Esta ação não é patrocinada nem associada ao Instagram.\n\n#ConcursoPalmital #PrefeituraDePalmital #Palmital #FuseAprova #Sorteio'),
+    ('Texto para os Stories (por cima do vídeo)', '🎁 Sorteio de 3 acessos grátis! Regras no post fixado 👆'),
+    ('Mensagem direta para cada sorteado', 'Oi! 🎉 Você foi sorteado no sorteio do Fuse Aprova e ganhou 1 acesso completo ao preparatório do concurso de Palmital!\nPara liberar, me mande: nome completo, e-mail e celular. Você tem 3 dias para responder. Parabéns!'),
+    ('Como sortear (passo a passo)', '1. Todo dia, abra as menções do perfil e tire print de quem repostou nos Stories (elas somem em 24 h).\n2. No dia 10, abra o post no computador, copie todos os comentários e cole em fuseaprova.com.br/super/sorteio.\n3. A tela conta as chances de cada pessoa. Marque o repost de quem está nos prints.\n4. Toque em Sortear os 3 ganhadores e revele na roleta, tocando na tela. Grave a tela ou passe em live.\n5. Libere o acesso dos sorteados no painel, como pagamento manual (forma outro, observação sorteio).'),
 ]))
 
 secoes.append(('amostra', 'Mensagens para quem fez a amostra e não pagou', [
@@ -71,7 +71,7 @@ secoes.append(('amostra', 'Mensagens para quem fez a amostra e não pagou', [
 ]))
 
 PROMPTS = [
-    ('Post quadrado · concurso cultural', 'Arte publicitária quadrada 1080x1080, estilo 3D moderno e limpo, fundo roxo profundo com luz suave de estúdio e partículas de bokeh. No centro, uma caixa de presente vermelha brilhante com laço dourado se abrindo, de onde sobe um cartão branco com três selos verdes de check. Título em português, fonte arredondada e pesada, branco com destaque turquesa: "CONCURSO CULTURAL". Subtítulo: "3 acessos ao preparatório do concurso de Palmital". Faixa inferior: "Resultado em 10/12". Sem logotipos de redes sociais, sem marcas de terceiros, sem pessoas reais. Iluminação cinematográfica, sombras suaves, alta nitidez.'),
+    ('Post quadrado · sorteio', 'Arte publicitária quadrada 1080x1080, estilo 3D moderno e limpo, fundo roxo profundo com luz suave de estúdio e partículas de bokeh. No centro, uma caixa de presente vermelha brilhante com laço dourado se abrindo, de onde sobe um cartão branco com três selos verdes de check. Título em português, fonte arredondada e pesada, branco com destaque turquesa: "SORTEIO". Subtítulo: "3 acessos ao preparatório do concurso de Palmital". Faixa inferior: "Sorteio ao vivo em 10/12". Sem logotipos de redes sociais, sem marcas de terceiros, sem pessoas reais. Iluminação cinematográfica, sombras suaves, alta nitidez.'),
     ('Story 9:16 · estude grátis', 'Arte vertical 1080x1920 para Stories, estilo 3D premium, fundo azul-petróleo escuro com brilho laranja suave. Um smartphone moderno flutuando inclinado mostra uma tela de app de estudos com uma trilha de lições em círculos coloridos. Atrás dele, a palavra gigante "GRÁTIS" em letras 3D brancas com reflexo. Texto: "Estude grátis para o concurso de Palmital" e "20 questões · sem Pix e sem cartão". Espaço livre no topo e na base (zonas seguras do Stories). Sem logos de terceiros, sem pessoas reais, tipografia arredondada, cores laranja #FF6A1F e turquesa #22C3B5.'),
     ('Story 9:16 · grupo de estudos', 'Arte vertical 1080x1920, estilo 3D moderno, fundo verde-escuro com luz dourada difusa. Um celular mostra uma conversa de grupo genérica (sem logotipo de aplicativo) com o balão "Questão do dia" e alternativas A e B. Ao redor, ícones 3D flutuando: livro, lápis, check verde e relógio. Texto grande: "Grupo de estudos grátis" e "Uma questão comentada por dia · Concurso de Palmital". Visual limpo, alto contraste, tipografia arredondada pesada, sem marcas de terceiros, sem pessoas reais.'),
     ('Post quadrado · contagem das inscrições', 'Arte quadrada 1080x1080, estilo 3D realista, um calendário de mesa vermelho e branco sobre um pedestal escuro com friso de luz laranja, a folha mostrando o dia "27" com círculo de caneta vermelha, uma folha voando. Fundo vinho escuro com luz de estúdio. Texto: "Inscrições até 27/12" e "Concurso da Prefeitura de Palmital". Tipografia arredondada pesada, branco e amarelo #FFC233. Sem logos de terceiros, sem pessoas reais, sombras suaves, alta nitidez.'),
@@ -116,7 +116,7 @@ for sid, titulo, itens in secoes:
     partes.append(f'<section id="{sid}"><h2>{html.escape(titulo)}</h2>{"".join(blocos)}</section>')
 menu = ''.join(f'<a href="#{sid}">{html.escape(t.split(" · ")[0] if sid.startswith("q") else t)}</a>' for sid, t, _ in secoes if not sid.startswith('q') or sid == 'q0')
 pagina = f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kit da campanha de dezembro</title><style>{css}</style></head><body>
-<header><h1>Kit da campanha de dezembro</h1><p>Amostra grátis, grupo de estudos e concurso cultural. Toque em Copiar e cole no WhatsApp, no Instagram ou no Codex.</p></header>
+<header><h1>Kit da campanha de dezembro</h1><p>Amostra grátis, grupo de estudos e sorteio. Toque em Copiar e cole no WhatsApp, no Instagram ou no Codex.</p></header>
 <nav aria-label="Seções">{menu}</nav><main>{''.join(partes)}</main><script>{js}</script></body></html>"""
 SAIDA.parent.mkdir(parents=True, exist_ok=True)
 SAIDA.write_text(pagina, encoding='utf-8')

@@ -82,7 +82,7 @@ export const CelularApp: React.FC<{
             lineHeight: 1.4,
           }}
         >
-          <T key={i} t={(comNav && i > 0 ? 14 : 0) + Math.max(0, frame - atual.em) * Math.max(1, 64 / Math.max(1, ate - atual.em))} d={Math.max(64, ate - atual.em)} linhas={atual.linhas} cor={atual.cor} rodape={atual.rodape} />
+          <T key={i} t={(comNav ? 14 : 0) + Math.max(0, frame - atual.em) * Math.max(1, 64 / Math.max(1, ate - atual.em))} d={Math.max(64, ate - atual.em)} linhas={atual.linhas} cor={atual.cor} rodape={atual.rodape} />
         </div>
         {comNav ? <Base tela={atual.tipo} escala={escala} /> : null}
         <div style={{ position: 'absolute', top: largura * 0.025, left: '50%', width: largura * 0.28, height: largura * 0.07, marginLeft: -largura * 0.14, borderRadius: 999, background: '#0b0b0d' }} />

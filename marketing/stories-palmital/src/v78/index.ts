@@ -1,4 +1,4 @@
-// v78 · série "Saiu o concurso" · campanha · "Concurso cultural" — gerado por scripts/saiu.py (visual em src/saiu/videos.tsx)
+// v78 · série "Saiu o concurso" · campanha · "Sorteio" — gerado por scripts/saiu.py (visual em src/saiu/videos.tsx)
 import { CenaMarca } from '../comum';
 import { montarLinha } from '../linhaDoTempo';
 import { VIDEOS } from '../saiu/videos';

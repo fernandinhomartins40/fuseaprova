@@ -184,15 +184,15 @@ VIDEOS = [
         'oferta': [OFERTA_PIX],
         'fecho': ['Então são dois passos: faça a sua inscrição no site da FAU, e garanta o seu preparatório no link da bio.']}, '🚨 É hoje! Último dia de inscrição no concurso da Prefeitura de Palmital.\n1️⃣ Inscreva-se na prova pelo site da FAU.\n2️⃣ Garanta também o seu preparatório Fuse Aprova: R$ 297 no Pix.\n👉 Preparatório no link da bio!'),
 ]
-# Campanha da amostra grátis e do concurso cultural (D51, 01/12): fora do calendário diário, postar quando quiser.
+# Campanha da amostra grátis e do sorteio (D51, 01/12): fora do calendário diário, postar quando quiser.
 EXTRAS = [
-    (78, 'campanha', 'Concurso cultural', {
-        'gancho': ['Concurso cultural no Instagram: três acessos completos ao preparatório do concurso de Palmital.'],
-        'meio': ['Pra participar: siga o perfil, comente por que você quer passar, marque três amigos e reposte o vídeo nos Stories.'],
-        'app': ['E enquanto o resultado não sai, já dá pra estudar grátis: vinte questões na trilha do seu cargo.'],
-        'oferta': ['O resultado sai no dia dez de dezembro. As três respostas mais criativas ganham.'],
-        'fecho': ['O regulamento tá no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital.']},
-     '🎁 CONCURSO CULTURAL: 3 acessos completos ao preparatório do concurso de Palmital!\n1️⃣ Siga o perfil\n2️⃣ Comente: por que você quer passar no concurso de Palmital?\n3️⃣ Marque 3 amigos\n4️⃣ Reposte este vídeo nos Stories marcando o perfil\nResultado em 10/12. Regulamento no link da bio. Esta ação não tem vínculo com o Instagram.'),
+    (78, 'campanha', 'Sorteio', {
+        'gancho': ['Sorteio no Instagram: três acessos completos ao preparatório do concurso de Palmital.'],
+        'meio': ['Pra participar: siga o perfil, marque três amigos nos comentários e reposte o vídeo nos Stories.'],
+        'app': ['E enquanto o sorteio não sai, já dá pra estudar grátis: vinte questões na trilha do seu cargo.'],
+        'oferta': ['O sorteio é no dia dez de dezembro, ao vivo. Cada comentário com três amigos novos vale mais uma chance.'],
+        'fecho': ['As regras estão no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital.']},
+     '🎁 SORTEIO: 3 acessos completos ao preparatório do concurso de Palmital!\n1️⃣ Siga o perfil\n2️⃣ Marque 3 amigos nos comentários (cada comentário com 3 amigos novos vale mais uma chance)\n3️⃣ Reposte este vídeo nos Stories marcando o perfil\nSorteio ao vivo em 10/12. Regras no link da bio. Esta ação não tem vínculo com o Instagram.'),
     (79, 'campanha', 'Estude grátis', {
         'gancho': ['Agora dá pra estudar grátis pro concurso da Prefeitura de Palmital. Sem Pix e sem cartão.'],
         'meio': ['Crie a sua conta, escolha o seu cargo e faça vinte questões no estilo da banca, com explicação.'],

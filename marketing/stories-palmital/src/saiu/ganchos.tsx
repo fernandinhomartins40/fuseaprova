@@ -94,7 +94,7 @@ const Jornal: React.FC<{ f: number; selo: string; manchete: string; sub: string;
   );
 };
 
-export const GTV: React.FC<PropsGancho & { vinheta: string; selo: string; manchete: string; sub: string; letreiro: string; doc?: string; carimbo?: string; bloco?: [string, string, string] }> = ({ falas, pal, titulo, vinheta, selo, manchete, sub, letreiro, doc = 'EDITAL', carimbo = 'PUBLICADO', bloco = ['CONCURSO PÚBLICO', 'Prefeitura', 'de Palmital'] }) => {
+export const GTV: React.FC<PropsGancho & { vinheta: string; selo: string; manchete: string; sub: string; letreiro: string; doc?: string; carimbo?: string; bloco?: [string, string, string]; dados?: [string, string][] }> = ({ falas, pal, titulo, vinheta, selo, manchete, sub, letreiro, doc = 'EDITAL', carimbo = 'PUBLICADO', bloco = ['CONCURSO PÚBLICO', 'Prefeitura', 'de Palmital'], dados }) => {
   const [a] = falas;
   const frame = useCurrentFrame();
   const liga = a.ini + 4;
@@ -120,7 +120,7 @@ export const GTV: React.FC<PropsGancho & { vinheta: string; selo: string; manche
           <div style={{ width: 380, height: 14, margin: '0 auto', borderRadius: 8, background: 'linear-gradient(90deg, #5A5F69, #C9CED8, #5A5F69)', boxShadow: '0 16px 26px rgba(0,0,0,0.5)' }} />
         </div>
       </Em>
-      <Dados y={1380} itens={dadosConcurso(a, pal)} />
+      <Dados y={1380} itens={dados ? dadosConcurso(a, pal).map((d, i) => ({ ...d, valor: dados[i]![0], legenda: dados[i]![1] })) : dadosConcurso(a, pal)} />
       <Efeito nome="whoosh" em={a.ini - 10} volume={0.35} />
       <Efeito nome="whoosh" em={liga} volume={0.4} />
       <Efeito nome="ding" em={liga + 12} volume={0.5} />
@@ -171,7 +171,7 @@ export const FaixaFaltam: React.FC<{ em: number; y: number; faltam: string; lege
 };
 
 /* Placas de aeroporto: o número de dias vira ------------------------------------------- */
-export const GPlacas: React.FC<PropsGancho & { de: number; para: number; rotulo: string; legenda: string }> = ({ falas, pal, titulo, de, para, rotulo, legenda }) => {
+export const GPlacas: React.FC<PropsGancho & { de: number; para: number; rotulo: string; legenda: string; topo?: string }> = ({ falas, pal, titulo, de, para, rotulo, legenda, topo }) => {
   const [a] = falas;
   const vira = em(a, 0.28);
   const dois = (n: number) => String(n).padStart(2, '0');
@@ -179,7 +179,7 @@ export const GPlacas: React.FC<PropsGancho & { de: number; para: number; rotulo:
   return (
     <Fundo p={pal}>
       <Palco tom={pal.destaque}>
-        <RelogioPlacas3D chega={a.ini - 8} vira={vira} de={dois(de)} para={dois(para)} rotulo={rotulo} />
+        <RelogioPlacas3D chega={a.ini - 8} vira={vira} de={dois(de)} para={dois(para)} rotulo={rotulo} topo={topo} />
       </Palco>
       <Cabeca texto={titulo} em={a.ini} tamanho={120} faixa={pal.destaque} corFaixa={pal.tintaDestaque} />
       <Em y={1505}>

@@ -59,7 +59,7 @@ bloco(r'^const CAPAS = .*?;$', f'const CAPAS = {json.dumps(capas)};')
 bloco(r'^const TAGS = .*?;$', f"const TAGS = '{TAGS}';")
 bloco(r'^const DIAS = \[.*?^\];$', f'const DIAS = {json.dumps(dias, ensure_ascii=False, indent=1)};' + '\n' + f'const ARQS = {json.dumps(arquivos)};')
 bloco(r'<p>24 vídeos do preparatório.*?</p>',
-      f'<p>{TOTAL} vídeos de 29/11 a 27/12, o último dia de inscrição no concurso da Prefeitura de Palmital: um por dia e, em 02 e 03/12, mais o da amostra grátis e o do concurso cultural. Escolha os vídeos '
+      f'<p>{TOTAL} vídeos de 29/11 a 27/12, o último dia de inscrição no concurso da Prefeitura de Palmital: um por dia e, em 02 e 03/12, mais o da amostra grátis e o do sorteio. Escolha os vídeos '
       'uma vez e, em cada dia, toque em <b>Postar</b>: a legenda é copiada e, se o celular permitir, o vídeo já vai para o Instagram. '
       'Se não, escolha o vídeo na galeria e cole a legenda. Depois, marque como postado.</p>')
 bloco(r'    <h3>⚠️ No dia 06/12</h3>.*?(?=\n  </div>)',
