@@ -1,0 +1,38 @@
+{
+  "voz": "Pxxu743NJcLUqO1QxfD6",
+  "nomeVoz": "Isabela",
+  "modelo": "eleven_v4",
+  "semente": 1060,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "O grupo",
+  "dia": "campanha",
+  "falas": {
+    "gancho": [
+      "Palmital... tem um grupo no WhatsApp que pouca gente conhece.",
+      "E quem já está lá dentro estuda todo dia pro concurso da Prefeitura."
+    ],
+    "meio": [
+      "Todo dia, às oito da manhã, chega uma questão da mesma banca da prova."
+    ],
+    "app": [
+      "E às oito da noite, a resposta. Comentada."
+    ],
+    "oferta": [
+      "Não custa nada, vai até o dia da prova, e você só precisa entrar e estudar."
+    ],
+    "fecho": [
+      "O link do grupo está na bio.",
+      "Mas não conta pra todo mundo."
+    ]
+  }
+}

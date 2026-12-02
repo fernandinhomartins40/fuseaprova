@@ -15,7 +15,7 @@ from saiu import EXTRAS, POSTS, RAIZ, SAIDA, TAGS, dia_pasta
 
 SEMANA = ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado', 'Domingo']
 # D51: os vídeos da campanha entram como 2º post do dia, às 21h (12h e 19h são da outra campanha até 05/12) (arquivo campanha-vNN.mp4).
-QUANDO_EXTRA = {79: '02/12', 78: '03/12'}
+QUANDO_EXTRA = {79: '02/12', 78: '03/12', 80: '04/12'}
 TOTAL = len(POSTS) + len(EXTRAS)
 
 
@@ -38,7 +38,7 @@ for n, dia, hora, titulo, legenda, arq in posts:
 dias = sorted(dias.values(), key=lambda x: x['d'][3:] + x['d'][:2])
 for x in dias:
     x['p'].sort()
-assert sorted(int(p[1]) for x in dias for p in x['p']) == list(range(49, 80))
+assert sorted(int(p[1]) for x in dias for p in x['p']) == list(range(49, 81))
 
 html = (RAIZ / 'out' / 'campanha-ate-05-12' / 'LEGENDAS.html').read_text(encoding='utf-8')
 

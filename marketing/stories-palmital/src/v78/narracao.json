@@ -2,36 +2,36 @@
   "gancho": [
     {
       "arquivo": "audio/v78/voz-gancho-1.wav",
-      "segundos": 5.336,
-      "texto": "Sorteio no Instagram: três acessos completos ao preparatório do concurso de Palmital."
+      "segundos": 8.483,
+      "texto": "Atenção, Palmital! Este é o vídeo oficial do sorteio de três acessos completos ao preparatório do concurso da Prefeitura."
     }
   ],
   "meio": [
     {
       "arquivo": "audio/v78/voz-meio-1.wav",
-      "segundos": 6.14,
-      "texto": "Pra participar: siga o perfil, marque três amigos nos comentários e reposte o vídeo nos Stories."
+      "segundos": 7.864,
+      "texto": "Pra participar é simples: siga o perfil, comente neste vídeo marcando três amigos e reposte este vídeo nos seus Stories."
     }
   ],
   "app": [
     {
       "arquivo": "audio/v78/voz-app-1.wav",
-      "segundos": 5.671,
-      "texto": "E enquanto o sorteio não sai, já dá pra estudar grátis: vinte questões na trilha do seu cargo."
+      "segundos": 7.109,
+      "texto": "E enquanto o sorteio não sai, você já pode estudar grátis: são vinte questões na trilha do seu cargo."
     }
   ],
   "oferta": [
     {
       "arquivo": "audio/v78/voz-oferta-1.wav",
-      "segundos": 6.758,
-      "texto": "O sorteio é no dia dez de dezembro, ao vivo. Cada comentário com três amigos novos vale mais uma chance."
+      "segundos": 8.128,
+      "texto": "O sorteio acontece no dia dez de dezembro, ao vivo. E cada comentário com três amigos novos vale mais uma chance."
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/v78/voz-fecho-1.wav",
-      "segundos": 5.5,
-      "texto": "As regras estão no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital."
+      "segundos": 8.188,
+      "texto": "Comente agora neste vídeo. As regras estão no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital."
     }
   ]
 }

@@ -7,10 +7,11 @@ import type { TransitionPresentation } from '@remotion/transitions';
 import type { PropsCena } from '../comum';
 import { cor } from '../tema';
 import { CenaGancho as MapaPalmital } from '../v50/cenas';
-import { CenaGancho as TelaBloqueio, Notif } from '../v51/cenas';
+import { CenaGancho as TelaBloqueio, type Notif } from '../v51/cenas';
 import { PALETAS as P } from './base';
 import { AApp, FDoisPassos, FPadrao, OEtiqueta, OHoje, OIngresso, OPix, ORecibo, P197, P297 } from './fim';
 import { GAmpulheta, GBusca, GCalendario, GConversa, GCortica, GEnvelope, GJornalImpresso, GLargada, GOutdoor, GPartidas, GPlacas, GTV } from './ganchos';
+import { MFecho, MGancho, MGratis, MManha, MNoite } from './misterio';
 import { MAgenda, MAlvo, MCaixa, MCartas, MChecklist, MComparativo, MCronometro, MEscada, MGrafico, MLinha, MQuebra, MRevisao } from './meios';
 
 // Visual de cada vídeo da série "Saiu o concurso" (v52–v77). Os textos falados ficam em scripts/saiu.py.
@@ -229,4 +230,6 @@ export const VIDEOS: Record<string, Config> = {
     oferta: (p) => <GConversa {...p} pal={P.verde} titulo="Grupo / *de estudos.*" grupo="Estudos Palmital" mensagens={[{ de: 'Fuse Aprova', texto: 'Questão do dia: qual palavra está correta?', frac: 0.05 }, { de: 'Fuse Aprova', texto: 'A) excessão   B) exceção', frac: 0.32 }, { de: 'Fuse Aprova', texto: 'Resposta: B, exceção. Amanhã tem mais!', frac: 0.62 }]} />,
     fecho: (p) => <FPadrao {...p} manchete="Comece / *grátis hoje.*" acao="Estudar grátis" paleta="turquesa" />,
   }, 3),
+  // v80: só o grupo, sem marca e sem oferta (vídeo "misterioso" de teste)
+  v80: { cenas: { gancho: MGancho, meio: MManha, app: MNoite, oferta: MGratis, fecho: MFecho }, transicoes: [fade(), fade(), fade(), fade()] },
 };

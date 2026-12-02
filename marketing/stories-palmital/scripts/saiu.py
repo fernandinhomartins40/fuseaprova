@@ -201,7 +201,16 @@ EXTRAS = [
         'oferta': ['E tem mais: entre no grupo de estudos no WhatsApp e receba uma questão comentada por dia.'],
         'fecho': [FECHO_B]},
      '📚 Agora dá pra estudar GRÁTIS para o concurso da Prefeitura de Palmital!\nCrie a conta, escolha o seu cargo e faça 20 questões no estilo da banca, com explicação. Sem Pix e sem cartão.\n💬 E entre no grupo de estudos: uma questão comentada por dia.\n👉 Link na bio!'),
+    # v80: só o grupo, sem falar do Fuse Aprova e sem oferecer produto (teste: o grupo sozinho atrai mais?)
+    (80, 'campanha', 'O grupo', {
+        'gancho': ['Palmital... tem um grupo no WhatsApp que pouca gente conhece.', 'E quem já está lá dentro estuda todo dia pro concurso da Prefeitura.'],
+        'meio': ['Todo dia, às oito da manhã, chega uma questão da mesma banca da prova.'],
+        'app': ['E às oito da noite, a resposta. Comentada.'],
+        'oferta': ['Não custa nada, vai até o dia da prova, e você só precisa entrar e estudar.'],
+        'fecho': ['O link do grupo está na bio.', 'Mas não conta pra todo mundo.']},
+     '🤫 Tem um grupo de estudos para o concurso da Prefeitura de Palmital que pouca gente conhece.\n📌 Uma questão da banca todo dia às 8h\n✅ A resposta comentada às 20h\nSem custo, até o dia da prova (21/02).\n👉 Link do grupo na bio.'),
 ]
+SEM_MARCA = {80}  # sem a logo no fim e sem o nome na narração
 ANTERIORES = [
     (49, '29/11', 'Plantão', '📺 Plantão: saiu o concurso da Prefeitura de Palmital! São 49 cargos, com prova prevista para 21/02.\nEstude pela trilha do seu cargo por R$ 197 em até 6x sem juros, até 05/12.\n👉 Link na bio!'),
     (50, '30/11', 'A rota até a prova', '🗺️ Saiu o edital, e a sua rota até a prova da Prefeitura de Palmital começa agora.\nQuestões da banca com explicação e revisão dos erros: R$ 197 em até 6x até 05/12. Depois, R$ 297.\n👉 Link na bio!'),
@@ -228,6 +237,7 @@ def gerar() -> None:
         assert 'salário' not in texto and 'aprovad' not in texto and 'garantimos' not in texto, v
         assert ('197' in legenda) == (n <= 55), v  # R$ 197 só até 05/12
         assert ('cento e noventa e sete' in texto) == (n <= 55), v
+        assert n not in SEM_MARCA or not any(x in texto + legenda.lower() for x in ('fuse', 'r$', 'reais')), v
         voz, nome = VOZ_CAMPANHA if n >= 78 else VOZES[(i + 3) % 4]  # a roda segue a dos anteriores: 49 Lucas, 50 Raquel, 51 Ana Alice, 52 Davi…
         arq = RAIZ / 'roteiros' / f'{v}.json'
         anterior = json.loads(arq.read_text(encoding='utf-8')) if arq.exists() else {}
@@ -244,13 +254,13 @@ def gerar() -> None:
         pasta.mkdir(exist_ok=True)
         (pasta / 'index.ts').write_text(
             f'// {v} · série "Saiu o concurso" · {dia} · "{titulo}" — gerado por scripts/saiu.py (visual em src/saiu/videos.tsx)\n'
-            "import { CenaMarca } from '../comum';\n"
-            "import { montarLinha } from '../linhaDoTempo';\n"
+            + ('' if n in SEM_MARCA else "import { CenaMarca } from '../comum';\n")
+            + "import { montarLinha } from '../linhaDoTempo';\n"
             "import { VIDEOS } from '../saiu/videos';\n"
             "import { criarVideo } from '../Video';\n"
             "import narracao from './narracao.json';\n\n"
-            f"export const linha = montarLinha(narracao, ['gancho', 'meio', 'app', 'oferta', 'fecho'], {{}}, true, {SOBRA});\n\n"
-            f"export const Video = criarVideo({{ linha, componentes: {{ ...VIDEOS.{v}.cenas, marca: CenaMarca }}, transicoes: VIDEOS.{v}.transicoes, trilha: 'audio/{v}/trilha.wav' }});\n",
+            f"export const linha = montarLinha(narracao, ['gancho', 'meio', 'app', 'oferta', 'fecho'], {{}}, {'false' if n in SEM_MARCA else 'true'}, {SOBRA});\n\n"
+            f"export const Video = criarVideo({{ linha, componentes: {{ ...VIDEOS.{v}.cenas{'' if n in SEM_MARCA else ', marca: CenaMarca'} }}, transicoes: VIDEOS.{v}.transicoes, trilha: 'audio/{v}/trilha.wav' }});\n",
             encoding='utf-8')
         if n <= 77:
             calendario.append(f'| {dia} | {v} | {titulo} |')
