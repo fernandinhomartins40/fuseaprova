@@ -2,46 +2,36 @@
   "gancho": [
     {
       "arquivo": "audio/v80/voz-gancho-1.wav",
-      "segundos": 4.707,
-      "texto": "Palmital... tem um grupo no WhatsApp que pouca gente conhece."
-    },
-    {
-      "arquivo": "audio/v80/voz-gancho-2.wav",
-      "segundos": 4.587,
-      "texto": "E quem já está lá dentro estuda todo dia pro concurso da Prefeitura."
+      "segundos": 5.339,
+      "texto": "Atenção, Palmital! Tem grupo de estudos grátis no WhatsApp pro concurso da Prefeitura!"
     }
   ],
   "meio": [
     {
       "arquivo": "audio/v80/voz-meio-1.wav",
-      "segundos": 4.904,
-      "texto": "Todo dia, às oito da manhã, chega uma questão da mesma banca da prova."
+      "segundos": 6.809,
+      "texto": "Todo dia, às oito da manhã, chega uma questão da banca da prova. E às oito da noite, a resposta comentada."
     }
   ],
   "app": [
     {
       "arquivo": "audio/v80/voz-app-1.wav",
-      "segundos": 3.703,
-      "texto": "E às oito da noite, a resposta. Comentada."
+      "segundos": 3.712,
+      "texto": "Pra entrar é fácil: toque no link da bio e entre no grupo."
     }
   ],
   "oferta": [
     {
       "arquivo": "audio/v80/voz-oferta-1.wav",
-      "segundos": 5.238,
-      "texto": "Não custa nada, vai até o dia da prova, e você só precisa entrar e estudar."
+      "segundos": 3.102,
+      "texto": "É grátis, todo dia, até o dia da prova."
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/v80/voz-fecho-1.wav",
-      "segundos": 1.896,
-      "texto": "O link do grupo está na bio."
-    },
-    {
-      "arquivo": "audio/v80/voz-fecho-2.wav",
-      "segundos": 2.089,
-      "texto": "Mas não conta pra todo mundo."
+      "segundos": 3.608,
+      "texto": "Corre, que o link tá na bio! Entra agora e bora estudar!"
     }
   ]
 }

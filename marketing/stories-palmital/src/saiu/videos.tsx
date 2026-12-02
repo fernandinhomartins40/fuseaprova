@@ -11,7 +11,7 @@ import { CenaGancho as TelaBloqueio, type Notif } from '../v51/cenas';
 import { PALETAS as P } from './base';
 import { AApp, FDoisPassos, FPadrao, OEtiqueta, OHoje, OIngresso, OPix, ORecibo, P197, P297 } from './fim';
 import { GAmpulheta, GBusca, GCalendario, GConversa, GCortica, GEnvelope, GJornalImpresso, GLargada, GOutdoor, GPartidas, GPlacas, GTV } from './ganchos';
-import { MFecho, MGancho, MGratis, MManha, MNoite } from './misterio';
+import { FGrupo, semMarca } from './grupo';
 import { MAgenda, MAlvo, MCaixa, MCartas, MChecklist, MComparativo, MCronometro, MEscada, MGrafico, MLinha, MQuebra, MRevisao } from './meios';
 
 // Visual de cada vídeo da série "Saiu o concurso" (v52–v77). Os textos falados ficam em scripts/saiu.py.
@@ -230,6 +230,12 @@ export const VIDEOS: Record<string, Config> = {
     oferta: (p) => <GConversa {...p} pal={P.verde} titulo="Grupo / *de estudos.*" grupo="Estudos Palmital" mensagens={[{ de: 'Fuse Aprova', texto: 'Questão do dia: qual palavra está correta?', frac: 0.05 }, { de: 'Fuse Aprova', texto: 'A) excessão   B) exceção', frac: 0.32 }, { de: 'Fuse Aprova', texto: 'Resposta: B, exceção. Amanhã tem mais!', frac: 0.62 }]} />,
     fecho: (p) => <FPadrao {...p} manchete="Comece / *grátis hoje.*" acao="Estudar grátis" paleta="turquesa" />,
   }, 3),
-  // v80: só o grupo, sem marca e sem oferta (vídeo "misterioso" de teste)
-  v80: { cenas: { gancho: MGancho, meio: MManha, app: MNoite, oferta: MGratis, fecho: MFecho }, transicoes: [fade(), fade(), fade(), fade()] },
+  // v80: só o grupo, sem marca e sem oferta (teste: o grupo sozinho atrai mais?)
+  v80: v({
+    gancho: semMarca((p) => <GConversa {...p} pal={P.verde} titulo="Grupo grátis / *no WhatsApp!*" grupo="Estudos Palmital" mensagens={[{ de: 'Equipe', texto: '📌 Questão do dia: qual palavra está correta?', frac: 0.08 }, { de: 'Equipe', texto: 'A) excessão   B) exceção', frac: 0.4 }, { de: 'Equipe', texto: '✅ Resposta: B, exceção!', frac: 0.72 }]} />),
+    meio: semMarca((p) => <TelaBloqueio {...p} titulo="Todo dia / *no celular.*" notifs={notifs([{ app: 'ESTUDOS PALMITAL', titulo: '📌 8h · Questão do dia', texto: 'Uma questão da banca da prova', frac: 0.05 }, { app: 'ESTUDOS PALMITAL', titulo: '✅ 20h · A resposta', texto: 'Comentada, com a explicação', frac: 0.55 }])} />),
+    app: semMarca((p) => <MChecklist {...p} pal={P.petroleo} titulo="Como / *entrar.*" painel="É fácil" tarefas={['Toque no link da bio', 'Entre no grupo', 'Estude todo dia']} />),
+    oferta: semMarca((p) => <MLinha {...p} pal={P.verde} titulo="Grátis / *até a prova.*" pontos={[{ rotulo: 'HOJE', data: 'Entre', nota: 'no grupo' }, { rotulo: 'TODO DIA', data: '8h e 20h' }, { rotulo: 'PROVA', data: '21/02' }]} />),
+    fecho: semMarca(FGrupo),
+  }, 1),
 };

@@ -97,7 +97,7 @@ export const CelularApp: React.FC<{
  * Moldura de celular com a proporção real (19,5:9), aro de titânio, botões, ilha, barra de status e reflexo
  * do vidro. O conteúdo é desenhado em `base` px de largura e escala para caber na tela.
  */
-export const MolduraCelular: React.FC<{ largura: number; base: number; fundo: string; claro?: boolean; hora?: string; style?: React.CSSProperties; children: React.ReactNode }> = ({ largura, base, fundo, claro = true, hora = '12:00', style, children }) => {
+export const MolduraCelular: React.FC<{ largura: number; base: number; fundo: string; claro?: boolean; style?: React.CSSProperties; children: React.ReactNode }> = ({ largura, base, fundo, claro = true, style, children }) => {
   const frame = useCurrentFrame();
   const borda = largura * 0.032;
   const dentro = largura - borda * 2;
@@ -117,7 +117,7 @@ export const MolduraCelular: React.FC<{ largura: number; base: number; fundo: st
         <div style={{ position: 'absolute', left: 0, top: 0, width: base, height: alturaTela / escala, transform: `scale(${escala})`, transformOrigin: '0 0' }}>{children}</div>
         {/* barra de status e ilha */}
         <div style={{ position: 'absolute', left: 0, right: 0, top: 0, height: largura * 0.1, display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: `0 ${largura * 0.085}px`, fontFamily: 'system-ui, sans-serif', fontWeight: 700, fontSize: largura * 0.036, color: tinta }}>
-          <span>{hora}</span>
+          <span>12:00</span>
           <span style={{ display: 'flex', gap: largura * 0.012, alignItems: 'center' }}>
             {[0.35, 0.55, 0.75, 1].map((h) => (
               <span key={h} style={{ width: largura * 0.008, height: largura * 0.026 * h, borderRadius: 2, background: tinta, alignSelf: 'flex-end' }} />

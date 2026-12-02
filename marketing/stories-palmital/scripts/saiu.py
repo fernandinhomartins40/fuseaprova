@@ -19,6 +19,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / 'out' / 'saiu-o-concurso'
 AJUSTES = {'stability': 0.45, 'similarity_boost': 0.8, 'use_speaker_boost': True, 'speed': 1.1}
 VOZ_CAMPANHA = ('Pxxu743NJcLUqO1QxfD6', 'Isabela')  # voz comercial e elegante dos vídeos de campanha (78+)
+VOZ_GRUPO = ('uSLIsyEZR0zap18vVyEt', 'João')  # masculina, animada e comercial (pedido do dono para o vídeo do grupo)
 VOZES = [('7lu3ze7orhWaNeSPowWx', 'Lucas'), ('GDzHdQOi6jjf8zaXhCYD', 'Raquel'), ('ORgG8rwdAiMYRug8RJwR', 'Ana Alice'), ('2CECaLAGTS5NRGxgbcxr', 'Davi Andrei')]
 FECHO_A = 'Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital.'
 FECHO_B = 'O link tá na bio. O Fuse Aprova é o preparatório do concurso de Palmital.'
@@ -203,12 +204,12 @@ EXTRAS = [
      '📚 Agora dá pra estudar GRÁTIS para o concurso da Prefeitura de Palmital!\nCrie a conta, escolha o seu cargo e faça 20 questões no estilo da banca, com explicação. Sem Pix e sem cartão.\n💬 E entre no grupo de estudos: uma questão comentada por dia.\n👉 Link na bio!'),
     # v80: só o grupo, sem falar do Fuse Aprova e sem oferecer produto (teste: o grupo sozinho atrai mais?)
     (80, 'campanha', 'O grupo', {
-        'gancho': ['Palmital... tem um grupo no WhatsApp que pouca gente conhece.', 'E quem já está lá dentro estuda todo dia pro concurso da Prefeitura.'],
-        'meio': ['Todo dia, às oito da manhã, chega uma questão da mesma banca da prova.'],
-        'app': ['E às oito da noite, a resposta. Comentada.'],
-        'oferta': ['Não custa nada, vai até o dia da prova, e você só precisa entrar e estudar.'],
-        'fecho': ['O link do grupo está na bio.', 'Mas não conta pra todo mundo.']},
-     '🤫 Tem um grupo de estudos para o concurso da Prefeitura de Palmital que pouca gente conhece.\n📌 Uma questão da banca todo dia às 8h\n✅ A resposta comentada às 20h\nSem custo, até o dia da prova (21/02).\n👉 Link do grupo na bio.'),
+        'gancho': ['Atenção, Palmital! Tem grupo de estudos grátis no WhatsApp pro concurso da Prefeitura!'],
+        'meio': ['Todo dia, às oito da manhã, chega uma questão da banca da prova. E às oito da noite, a resposta comentada.'],
+        'app': ['Pra entrar é fácil: toque no link da bio e entre no grupo.'],
+        'oferta': ['É grátis, todo dia, até o dia da prova.'],
+        'fecho': ['Corre, que o link tá na bio! Entra agora e bora estudar!']},
+     '💬 Grupo de estudos GRÁTIS no WhatsApp para o concurso da Prefeitura de Palmital!\n📌 Uma questão da banca todo dia às 8h\n✅ A resposta comentada às 20h\nTodo dia, até a prova (21/02).\n👉 Entre pelo link da bio!'),
 ]
 SEM_MARCA = {80}  # sem a logo no fim e sem o nome na narração
 ANTERIORES = [
@@ -238,7 +239,7 @@ def gerar() -> None:
         assert ('197' in legenda) == (n <= 55), v  # R$ 197 só até 05/12
         assert ('cento e noventa e sete' in texto) == (n <= 55), v
         assert n not in SEM_MARCA or not any(x in texto + legenda.lower() for x in ('fuse', 'r$', 'reais')), v
-        voz, nome = VOZ_CAMPANHA if n >= 78 else VOZES[(i + 3) % 4]  # a roda segue a dos anteriores: 49 Lucas, 50 Raquel, 51 Ana Alice, 52 Davi…
+        voz, nome = VOZ_GRUPO if n in SEM_MARCA else VOZ_CAMPANHA if n >= 78 else VOZES[(i + 3) % 4]  # a roda segue a dos anteriores: 49 Lucas, 50 Raquel, 51 Ana Alice, 52 Davi…
         arq = RAIZ / 'roteiros' / f'{v}.json'
         anterior = json.loads(arq.read_text(encoding='utf-8')) if arq.exists() else {}
         roteiro = dict(voz=voz, nomeVoz=nome, modelo='eleven_v4', semente=500 + n * 7, ajustes=AJUSTES,

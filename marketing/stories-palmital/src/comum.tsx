@@ -153,10 +153,12 @@ export const CenaMarca: React.FC<PropsCena> = () => {
 };
 
 /** Aviso legal no rodapé (obrigatório nas peças de venda). */
-export const Aviso: React.FC<{ corTexto?: string; texto?: string }> = ({ corTexto = 'rgba(255,255,255,0.8)', texto = 'Fuse Aprova não tem vínculo com a FAU-Unicentro nem com a Prefeitura de Palmital.' }) => (
+/** Texto do aviso; um vídeo sem marca (v80) troca pelo Provider. */
+export const TextoAviso = React.createContext('Fuse Aprova não tem vínculo com a FAU-Unicentro nem com a Prefeitura de Palmital.');
+export const Aviso: React.FC<{ corTexto?: string }> = ({ corTexto = 'rgba(255,255,255,0.8)' }) => (
   <AbsoluteFill style={{ justifyContent: 'flex-end', alignItems: 'center', paddingBottom: SEGURO_BASE - 110 }}>
     <div style={{ fontFamily: fonte.corpo, fontWeight: 700, fontSize: 22, color: corTexto, textAlign: 'center', padding: '0 80px' }}>
-      {texto}
+      {React.useContext(TextoAviso)}
     </div>
   </AbsoluteFill>
 );

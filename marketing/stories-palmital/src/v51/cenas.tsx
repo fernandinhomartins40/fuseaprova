@@ -33,7 +33,7 @@ const Noite: React.FC<{ children?: React.ReactNode }> = ({ children }) => {
 };
 
 /* 1. O celular vibra e as notificações chegam na tela de bloqueio ------------------ */
-export type Notif = { titulo: string; texto: string; frac: number };
+export type Notif = { titulo: string; texto: string; frac: number; app?: string }; // app: outro remetente (sem a marca), ícone verde de conversa
 const NOTIFICACOES: Notif[] = [
   { titulo: 'Saiu o edital!', texto: 'Concurso da Prefeitura de Palmital', frac: 0.05 },
   { titulo: '49 cargos', texto: 'Inscrições abertas no site da FAU', frac: 0.42 },
@@ -45,12 +45,12 @@ const ALTURA_NOTIF = 120;
 const Notificacao: React.FC<{ n: Notif; p: number; y: number }> = ({ n, p, y }) => {
   return (
     <div style={{ position: 'absolute', left: 16, right: 16, top: y, display: 'flex', alignItems: 'center', gap: 16, padding: '16px 18px', borderRadius: 30, background: 'rgba(255,255,255,0.9)', boxShadow: '0 14px 30px rgba(10,4,30,0.35)', transform: `translateY(${(1 - p) * -70}px) scale(${interpolate(p, [0, 1], [0.9, 1])})`, opacity: Math.min(1, p * 2) }}>
-      <div style={{ flex: 'none', width: 72, height: 72, borderRadius: 20, background: `linear-gradient(180deg, ${LARANJA}, ${cor.laranja})`, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-        <Img src={staticFile('img/icone-localizacao.webp')} style={{ width: 50, height: 50 }} />
+      <div style={{ flex: 'none', width: 72, height: 72, borderRadius: 20, background: n.app ? 'linear-gradient(180deg, #3BE07F, #1FA855)' : `linear-gradient(180deg, ${LARANJA}, ${cor.laranja})`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 40 }}>
+        {n.app ? '💬' : <Img src={staticFile('img/icone-localizacao.webp')} style={{ width: 50, height: 50 }} />}
       </div>
       <div style={{ flex: 1, minWidth: 0 }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', fontFamily: fonte.corpo, fontWeight: 900, fontSize: 19, letterSpacing: 1.5, color: cor.muted }}>
-          <span>FUSE APROVA</span>
+          <span>{n.app ?? 'FUSE APROVA'}</span>
           <span>agora</span>
         </div>
         <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 36, lineHeight: 1.08, color: cor.tinta, paddingTop: 2, whiteSpace: 'nowrap' }}>{n.titulo}</div>
