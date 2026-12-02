@@ -21,7 +21,7 @@ import { contar, iso, isoOuNull, type Db } from '../util.js';
 import { licoesConcluidasHoje, ofensivaHoje } from './progresso.js';
 import { questaoVisivel } from './questoes.js';
 
-const { sessoesEstudo, tentativas, usuarios, revisoes, questoes, concursos, cargos, ligasMembros } = schema;
+const { sessoesEstudo, usuarios, revisoes, questoes, concursos, cargos, ligasMembros } = schema;
 
 export type Concurso = typeof schema.concursos.$inferSelect;
 export type Cargo = typeof schema.cargos.$inferSelect;

@@ -58,6 +58,9 @@ test.describe('Acessibilidade (axe)', () => {
     }
     await cadastrarViaApi(page, novaConta('axepix'));
     await page.goto('/pagamento');
+    await auditar(page, '/pagamento (antes do Pix)');
+    // D51: o Pix só é gerado no botão
+    await page.getByRole('button', { name: 'PAGAR COM PIX' }).click();
     await expect(page.getByAltText(/QR Code do Pix/)).toBeVisible();
     await auditar(page, '/pagamento');
   });
