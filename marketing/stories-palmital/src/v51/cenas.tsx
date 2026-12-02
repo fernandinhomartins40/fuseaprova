@@ -4,7 +4,7 @@ import { Aviso, Em, limita, PropsCena } from '../comum';
 import { Efeito, useMola } from '../componentes';
 import { cores } from '../contagem';
 import { Cabeca, em, FechoPalmital } from '../campanha/Cabeca';
-import { CelularApp } from '../campanha/CelularApp';
+import { CelularApp, MolduraCelular } from '../campanha/CelularApp';
 import { cor, fonte } from '../tema';
 import { Cartao } from '../v7/cenas';
 import { FundoVivo } from '../vivo';
@@ -67,12 +67,8 @@ const Bloqueio: React.FC<{ acende: number; quando: number[]; notifs: Notif[] }> 
   const molas = [useMola(quando[0] ?? 99999, { damping: 14, stiffness: 170 }), useMola(quando[1] ?? 99999, { damping: 14, stiffness: 170 }), useMola(quando[2] ?? 99999, { damping: 14, stiffness: 170 }), useMola(quando[3] ?? 99999, { damping: 14, stiffness: 170 })];
   const treme = quando.reduce((s, t) => s + (frame >= t && frame < t + 10 ? Math.sin((frame - t) * 2.6) * (10 - (frame - t)) * 1.2 : 0), 0);
   return (
-    <div style={{ position: 'relative', width: 560, height: 1000, borderRadius: 86, padding: 16, background: 'linear-gradient(145deg, #6B6F7A 0%, #1D1F24 38%, #0E0F12 62%, #454953 100%)', boxShadow: '0 0 0 2px rgba(255,255,255,0.18) inset, 0 60px 100px rgba(0,0,0,0.55)', transform: `translateX(${treme}px) rotate(${treme * 0.12}deg)` }}>
-      {[{ t: 200, h: 70 }, { t: 300, h: 110 }].map((b) => (
-        <div key={b.t} style={{ position: 'absolute', left: -6, top: b.t, width: 6, height: b.h, borderRadius: 3, background: '#3A3D45' }} />
-      ))}
-      <div style={{ position: 'absolute', right: -6, top: 260, width: 6, height: 140, borderRadius: 3, background: '#3A3D45' }} />
-      <div style={{ position: 'relative', width: '100%', height: '100%', borderRadius: 72, overflow: 'hidden', background: '#05040A' }}>
+    <MolduraCelular largura={496} base={528} fundo="#05040A" style={{ transform: `translateX(${treme}px) rotate(${treme * 0.12}deg)` }}>
+      <div style={{ position: 'relative', width: '100%', height: '100%' }}>
         <div style={{ position: 'absolute', inset: 0, opacity: luz, background: 'radial-gradient(circle at 30% 18%, #FF9A5C 0%, #C2378A 42%, #3B1E8F 76%, #1A0B3D 100%)' }} />
         <div style={{ position: 'absolute', left: 0, right: 0, top: 84, textAlign: 'center', opacity: luz, color: '#fff' }}>
           <div style={{ fontFamily: fonte.corpo, fontWeight: 800, fontSize: 26, opacity: 0.9 }}>Palmital · PR</div>
@@ -87,13 +83,10 @@ const Bloqueio: React.FC<{ acende: number; quando: number[]; notifs: Notif[] }> 
         </div>
         {/* lanterna, câmera e barra de início */}
         {[-1, 1].map((l) => (
-          <div key={l} style={{ position: 'absolute', bottom: 60, [l < 0 ? 'left' : 'right']: 50, width: 74, height: 74, borderRadius: '50%', background: 'rgba(255,255,255,0.18)', backdropFilter: 'blur(6px)', opacity: luz }} />
+          <div key={l} style={{ position: 'absolute', bottom: 70, [l < 0 ? 'left' : 'right']: 50, width: 74, height: 74, borderRadius: '50%', background: 'rgba(255,255,255,0.18)', backdropFilter: 'blur(6px)', opacity: luz }} />
         ))}
-        <div style={{ position: 'absolute', left: 190, bottom: 18, width: 148, height: 8, borderRadius: 4, background: 'rgba(255,255,255,0.85)', opacity: luz }} />
-        <div style={{ position: 'absolute', left: 206, top: 24, width: 116, height: 34, borderRadius: 17, background: '#000' }} />
-        <div style={{ position: 'absolute', left: -80, top: -80, width: 420, height: 420, borderRadius: '50%', background: 'linear-gradient(160deg, rgba(255,255,255,0.14), transparent 60%)' }} />
       </div>
-    </div>
+    </MolduraCelular>
   );
 };
 
@@ -104,7 +97,7 @@ export const CenaGancho: React.FC<PropsCena & { titulo?: string; notifs?: Notif[
   return (
     <Noite>
       <Cabeca texto={titulo} em={a.ini} tamanho={124} faixa={LARANJA} corFaixa={cor.branco} />
-      <div style={{ position: 'absolute', left: 540 - 280, top: 640, transform: `translateY(${(1 - cel) * 1000}px)` }}>
+      <div style={{ position: 'absolute', left: 540 - 248, top: 598, transform: `translateY(${(1 - cel) * 1100}px)` }}>
         <Bloqueio acende={quando[0] - 4} quando={quando} notifs={notifs} />
       </div>
       {quando.map((q) => (

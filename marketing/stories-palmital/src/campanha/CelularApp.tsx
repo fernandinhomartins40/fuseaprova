@@ -92,3 +92,45 @@ export const CelularApp: React.FC<{
     </div>
   );
 };
+
+/**
+ * Moldura de celular com a proporção real (19,5:9), aro de titânio, botões, ilha, barra de status e reflexo
+ * do vidro. O conteúdo é desenhado em `base` px de largura e escala para caber na tela.
+ */
+export const MolduraCelular: React.FC<{ largura: number; base: number; fundo: string; claro?: boolean; style?: React.CSSProperties; children: React.ReactNode }> = ({ largura, base, fundo, claro = true, style, children }) => {
+  const frame = useCurrentFrame();
+  const borda = largura * 0.032;
+  const dentro = largura - borda * 2;
+  const alturaTela = dentro * (2532 / 1170);
+  const escala = dentro / base;
+  const tinta = claro ? '#fff' : '#111';
+  const botao = (lado: 'esq' | 'dir', topo: number, alto: number) => (
+    <div style={{ position: 'absolute', [lado === 'esq' ? 'left' : 'right']: -largura * 0.011, top: topo, width: largura * 0.014, height: alto, borderRadius: 4, background: 'linear-gradient(90deg, #6a6f7a, #2a2d33 60%, #4a4e57)' }} />
+  );
+  return (
+    <div style={{ position: 'relative', width: largura, height: alturaTela + borda * 2, borderRadius: largura * 0.15, padding: borda, background: 'linear-gradient(145deg, #8a8f99 0%, #2a2c31 22%, #121317 50%, #2a2c31 78%, #6f747e 100%)', boxShadow: `0 0 0 1.5px rgba(255,255,255,0.22) inset, 0 0 0 ${largura * 0.009}px #050506 inset, 0 ${largura * 0.07}px ${largura * 0.14}px rgba(0,0,0,0.45), 0 ${largura * 0.02}px ${largura * 0.035}px rgba(0,0,0,0.35)`, ...style }}>
+      {botao('esq', alturaTela * 0.15, alturaTela * 0.045)}
+      {botao('esq', alturaTela * 0.23, alturaTela * 0.085)}
+      {botao('esq', alturaTela * 0.33, alturaTela * 0.085)}
+      {botao('dir', alturaTela * 0.25, alturaTela * 0.13)}
+      <div style={{ position: 'relative', width: dentro, height: alturaTela, borderRadius: largura * 0.12, overflow: 'hidden', background: fundo }}>
+        <div style={{ position: 'absolute', left: 0, top: 0, width: base, height: alturaTela / escala, transform: `scale(${escala})`, transformOrigin: '0 0' }}>{children}</div>
+        {/* barra de status e ilha */}
+        <div style={{ position: 'absolute', left: 0, right: 0, top: 0, height: largura * 0.1, display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: `0 ${largura * 0.085}px`, fontFamily: 'system-ui, sans-serif', fontWeight: 700, fontSize: largura * 0.036, color: tinta }}>
+          <span>12:00</span>
+          <span style={{ display: 'flex', gap: largura * 0.012, alignItems: 'center' }}>
+            {[0.35, 0.55, 0.75, 1].map((h) => (
+              <span key={h} style={{ width: largura * 0.008, height: largura * 0.026 * h, borderRadius: 2, background: tinta, alignSelf: 'flex-end' }} />
+            ))}
+            <span style={{ marginLeft: largura * 0.012, width: largura * 0.05, height: largura * 0.024, borderRadius: largura * 0.007, border: `${largura * 0.003}px solid ${tinta}`, padding: largura * 0.003, opacity: 0.95 }}>
+              <span style={{ display: 'block', width: '78%', height: '100%', borderRadius: 2, background: tinta }} />
+            </span>
+          </span>
+        </div>
+        <div style={{ position: 'absolute', top: largura * 0.025, left: '50%', width: largura * 0.3, height: largura * 0.075, marginLeft: -largura * 0.15, borderRadius: 999, background: '#050506' }} />
+        <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none', background: `linear-gradient(115deg, transparent ${18 + Math.sin(frame / 60) * 6}%, rgba(255,255,255,0.13) ${30 + Math.sin(frame / 60) * 6}%, transparent ${42 + Math.sin(frame / 60) * 6}%)` }} />
+        <div style={{ position: 'absolute', left: '50%', bottom: largura * 0.018, width: largura * 0.3, height: largura * 0.011, marginLeft: -largura * 0.15, borderRadius: 99, background: claro ? 'rgba(255,255,255,0.85)' : 'rgba(0,0,0,0.75)' }} />
+      </div>
+    </div>
+  );
+};

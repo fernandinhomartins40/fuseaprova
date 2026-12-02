@@ -1,0 +1,182 @@
+<title>Envios do Grupo Palmital</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: uma coluna de envio: o painel "Hoje" no topo e a agenda até a prova embaixo, dia a dia. */
+@font-face { font-family: 'Baloo 2'; font-weight: 800; src: url(data:font/woff2;base64,__BALOO__) format('woff2'); font-display: swap; }
+@font-face { font-family: 'Nunito'; font-weight: 700; src: url(data:font/woff2;base64,__NUNITO7__) format('woff2'); font-display: swap; }
+@font-face { font-family: 'Nunito'; font-weight: 900; src: url(data:font/woff2;base64,__NUNITO9__) format('woff2'); font-display: swap; }
+:root {
+  --bg: #F6F7F9; --card: #FFFFFF; --ink: #2D2F36; --muted: #6B7079; --line: #E5E7EB;
+  --orange: #D9480F; --orange-soft: #FFF1E8; --green: #15803D; --green-soft: #E7F6EC;
+  --zap: #1F7A4D; --bolha: #E9F8EE; --gold-soft: #FFF6DB; --gold-ink: #8A5A00;
+  --display: 'Baloo 2', 'Nunito', system-ui, sans-serif; --texto: 'Nunito', system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #15171C; --card: #1F2229; --ink: #ECEDF0; --muted: #A2A7B0; --line: #30343D;
+  --orange: #FF7A3D; --orange-soft: #3A2418; --green: #4CBF73; --green-soft: #183323;
+  --zap: #3DBE7A; --bolha: #1B3326; --gold-soft: #3A3016; --gold-ink: #F3C969; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #15171C; --card: #1F2229; --ink: #ECEDF0; --muted: #A2A7B0; --line: #30343D;
+  --orange: #FF7A3D; --orange-soft: #3A2418; --green: #4CBF73; --green-soft: #183323;
+  --zap: #3DBE7A; --bolha: #1B3326; --gold-soft: #3A3016; --gold-ink: #F3C969; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font: 700 15px/1.5 var(--texto); }
+.pagina { max-width: 720px; margin: 0 auto; padding-block: 20px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 22px; }
+h1, h2 { font-family: var(--display); font-weight: 800; line-height: 1.1; margin: 0; text-wrap: balance; }
+h1 { font-size: 1.9rem; }
+h2 { font-size: 1.35rem; }
+.topo { display: grid; gap: 6px; }
+.selo { font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--orange); font-weight: 900; }
+.sub { color: var(--muted); margin: 0; }
+.contagem { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: 999px; font-size: .85rem; font-weight: 900; background: var(--orange-soft); color: var(--orange); font-variant-numeric: tabular-nums; }
+.chip.ok { background: var(--green-soft); color: var(--green); }
+.chip.atraso { background: var(--gold-soft); color: var(--gold-ink); }
+.hoje { background: var(--card); border: 2px solid var(--orange); border-radius: 20px; padding: 18px; display: grid; gap: 16px; }
+.hoje .cab { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.msg { display: grid; gap: 10px; }
+.msg + .msg { border-top: 1px solid var(--line); padding-top: 16px; }
+.msg-cab { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.hora { font-family: var(--display); font-size: 1.15rem; color: var(--orange); font-variant-numeric: tabular-nums; }
+.rotulo { font-weight: 900; }
+.feito { margin-left: auto; }
+.bolha { background: var(--bolha); border-radius: 4px 16px 16px 16px; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywhere; font-weight: 700; max-height: 13.5em; overflow: auto; }
+.acoes { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.botao { appearance: none; border: 0; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 0 18px; border-radius: 14px; font: 900 .95rem var(--texto); letter-spacing: .02em; }
+.zap { background: var(--zap); color: #fff; box-shadow: 0 4px 0 color-mix(in srgb, var(--zap) 60%, #000); }
+.zap:active { transform: translateY(3px); box-shadow: 0 1px 0 color-mix(in srgb, var(--zap) 60%, #000); }
+.copiar { background: transparent; color: var(--ink); border: 2px solid var(--line); }
+.marcar { display: inline-flex; align-items: center; gap: 8px; font-weight: 900; cursor: pointer; padding: 8px 4px; }
+.marcar input { width: 22px; height: 22px; accent-color: var(--green); }
+.botao:focus-visible, .marcar input:focus-visible, summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.pendentes { display: grid; gap: 8px; }
+.pendentes button { justify-self: start; }
+.agenda { display: grid; gap: 10px; }
+.mes { font-family: var(--display); font-size: 1.1rem; color: var(--muted); margin: 10px 0 0; }
+details.dia { background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+details.dia > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; align-items: center; padding: 12px 14px; }
+details.dia > summary::-webkit-details-marker { display: none; }
+.dia-data { font-weight: 900; font-variant-numeric: tabular-nums; }
+.dia-tema { color: var(--muted); font-size: .85rem; grid-column: 1; }
+.dia-estado { grid-row: 1 / span 2; grid-column: 2; }
+details.dia[open] > summary { border-bottom: 1px solid var(--line); }
+details.dia .corpo { padding: 14px; display: grid; gap: 16px; }
+details.dia.passado:not(.completo) { border-color: var(--gold-ink); }
+details.dia.hoje-dia { border: 2px solid var(--orange); }
+.aviso-copia { color: var(--green); font-size: .85rem; }
+.rodape { color: var(--muted); font-size: .85rem; margin: 0; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<main class="pagina">
+  <header class="topo">
+    <span class="selo">Grupo de estudos · Concurso de Palmital</span>
+    <h1>Envios do grupo</h1>
+    <p class="sub">Toque em <b>Enviar no WhatsApp</b>, escolha o grupo e envie. Depois marque como enviada para não repetir.</p>
+    <div class="contagem" id="contagem"></div>
+  </header>
+  <section class="pendentes" id="pendentes" hidden></section>
+  <section class="hoje" id="hoje" aria-label="Envios de hoje"></section>
+  <section aria-label="Agenda até a prova">
+    <h2>Agenda até a prova</h2>
+    <div class="agenda" id="agenda"></div>
+  </section>
+  <p class="rodape">Questões reais de provas da FAU, com a resposta comentada. O Fuse Aprova não tem vínculo com a FAU-Unicentro nem com a Prefeitura de Palmital.</p>
+</main>
+
+<script>
+/*DADOS*/
+const CHAVE = 'grupo-palmital-enviados';
+const MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+let enviados = {};
+try { enviados = JSON.parse(localStorage.getItem(CHAVE) || '{}'); } catch { enviados = {}; }
+const salvar = () => { try { localStorage.setItem(CHAVE, JSON.stringify(enviados)); } catch { /* segue só nesta aba */ } };
+// "hoje" no fuso de São Paulo, como as regras de dia do app
+const hojeSP = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo' }).format(new Date());
+
+const el = (tag, attrs = {}, ...filhos) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) k === 'class' ? (e.className = v) : k.startsWith('on') ? e.addEventListener(k.slice(2), v) : e.setAttribute(k, v);
+  for (const f of filhos) if (f != null) e.append(f);
+  return e;
+};
+const chave = (dia, m) => `${dia.data}:${m.id}`;
+
+function blocoMsg(dia, m) {
+  const id = chave(dia, m);
+  const caixa = el('input', { type: 'checkbox', id: `c-${id}` });
+  caixa.checked = !!enviados[id];
+  caixa.addEventListener('change', () => { caixa.checked ? (enviados[id] = Date.now()) : delete enviados[id]; salvar(); desenhar(); });
+  const nota = el('span', { class: 'aviso-copia', 'aria-live': 'polite' });
+  const bolha = el('div', { class: 'bolha' }, m.texto);
+  const copiar = el('button', { class: 'botao copiar', type: 'button', onclick: async () => {
+    try { await navigator.clipboard.writeText(m.texto); nota.textContent = 'Copiada. Cole no grupo.'; }
+    catch { const r = document.createRange(); r.selectNodeContents(bolha); const s = getSelection(); s.removeAllRanges(); s.addRange(r); nota.textContent = 'Texto selecionado: copie e cole no grupo.'; }
+  } }, 'Copiar');
+  return el('div', { class: 'msg' },
+    el('div', { class: 'msg-cab' },
+      el('span', { class: 'hora' }, m.hora), el('span', { class: 'rotulo' }, m.rotulo),
+      el('span', { class: `chip feito ${enviados[id] ? 'ok' : ''}` }, enviados[id] ? 'Enviada' : 'A enviar')),
+    bolha,
+    el('div', { class: 'acoes' },
+      el('a', { class: 'botao zap', href: `https://wa.me/?text=${encodeURIComponent(m.texto)}`, target: '_blank', rel: 'noopener' }, 'Enviar no WhatsApp'),
+      copiar,
+      el('label', { class: 'marcar', for: `c-${id}` }, caixa, 'Já enviei'),
+      nota));
+}
+
+function desenhar() {
+  const dias = window.DIAS;
+  const prova = dias[dias.length - 1].data;
+  const iHoje = dias.findIndex((d) => d.data === hojeSP);
+  const faltam = Math.round((new Date(prova) - new Date(hojeSP)) / 864e5);
+  const total = dias.reduce((t, d) => t + d.msgs.length, 0);
+  const feitas = dias.reduce((t, d) => t + d.msgs.filter((m) => enviados[chave(d, m)]).length, 0);
+  const atrasadas = dias.filter((d) => d.data < hojeSP).flatMap((d) => d.msgs.filter((m) => !enviados[chave(d, m)]).map((m) => ({ d, m })));
+
+  const cont = document.getElementById('contagem');
+  cont.replaceChildren(
+    el('span', { class: 'chip' }, faltam > 0 ? `Faltam ${faltam} dias para a prova (21/02)` : faltam === 0 ? 'Hoje é a prova' : 'A prova já passou'),
+    el('span', { class: 'chip ok' }, `${feitas} de ${total} enviadas`),
+    atrasadas.length ? el('span', { class: 'chip atraso' }, `${atrasadas.length} atrasadas`) : null);
+
+  const pend = document.getElementById('pendentes');
+  pend.hidden = !atrasadas.length;
+  if (atrasadas.length) {
+    const primeiro = atrasadas[0].d;
+    pend.replaceChildren(
+      el('p', { class: 'sub' }, `Ficaram mensagens sem marcar em dias anteriores (a mais antiga é de ${primeiro.rotulo}).`),
+      el('button', { class: 'botao copiar', type: 'button', onclick: () => { const x = document.getElementById(`d-${primeiro.data}`); x.open = true; x.scrollIntoView({ block: 'start', behavior: 'smooth' }); } }, 'Ver a primeira atrasada'));
+  }
+
+  const hoje = document.getElementById('hoje');
+  const dHoje = iHoje >= 0 ? dias[iHoje] : null;
+  hoje.replaceChildren(dHoje
+    ? el('div', { class: 'cab' }, el('h2', {}, `Hoje · ${dHoje.rotulo}`), el('span', { class: 'chip' }, dHoje.tema))
+    : el('h2', {}, hojeSP < dias[0].data ? 'Os envios começam em 02/12' : 'Fim da agenda: a prova já passou'),
+    ...(dHoje ? dHoje.msgs.map((m) => blocoMsg(dHoje, m)) : []));
+
+  const agenda = document.getElementById('agenda');
+  const abertos = new Set([...agenda.querySelectorAll('details[open]')].map((x) => x.id));
+  const filhos = [];
+  let mesAtual = '';
+  for (const d of dias) {
+    const mes = MESES[Number(d.data.slice(5, 7)) - 1] + ' de ' + d.data.slice(0, 4);
+    if (mes !== mesAtual) { filhos.push(el('h3', { class: 'mes' }, mes[0].toUpperCase() + mes.slice(1))); mesAtual = mes; }
+    const n = d.msgs.filter((m) => enviados[chave(d, m)]).length;
+    const completo = n === d.msgs.length;
+    const estado = completo ? el('span', { class: 'chip ok' }, 'Tudo enviado')
+      : d.data < hojeSP ? el('span', { class: 'chip atraso' }, `${d.msgs.length - n} sem enviar`)
+      : el('span', { class: 'chip' }, `${d.msgs.length} ${d.msgs.length === 1 ? 'mensagem' : 'mensagens'}`);
+    const det = el('details', { class: `dia ${d.data < hojeSP ? 'passado' : ''} ${completo ? 'completo' : ''} ${d.data === hojeSP ? 'hoje-dia' : ''}`, id: `d-${d.data}` },
+      el('summary', {}, el('span', { class: 'dia-data' }, d.rotulo), el('span', { class: 'dia-tema' }, d.tema + (d.msgs.some((m) => m.id === 'aviso') ? ' · com aviso' : '')), el('span', { class: 'dia-estado' }, estado)));
+    det.addEventListener('toggle', () => { if (det.open && !det.querySelector('.corpo')) det.append(el('div', { class: 'corpo' }, ...d.msgs.map((m) => blocoMsg(d, m)))); }, { once: false });
+    if (abertos.has(det.id)) { det.open = true; det.append(el('div', { class: 'corpo' }, ...d.msgs.map((m) => blocoMsg(d, m)))); }
+    filhos.push(det);
+  }
+  agenda.replaceChildren(...filhos);
+}
+
+(window.DIAS ? Promise.resolve() : fetch('dias.json').then((r) => r.json()).then((d) => { window.DIAS = d; }))
+  .then(desenhar)
+  .catch(() => { document.getElementById('hoje').textContent = 'Não consegui carregar a agenda. Recarregue a página.'; });
+</script>

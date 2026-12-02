@@ -3,6 +3,7 @@ import { interpolate, random, useCurrentFrame } from 'remotion';
 import { Aviso, Em, limita, PropsCena } from '../comum';
 import { Efeito, useMola } from '../componentes';
 import { Cabeca, em } from '../campanha/Cabeca';
+import { MolduraCelular } from '../campanha/CelularApp';
 import { cor, fonte } from '../tema';
 import { Ampulheta3D, Calendario3D, RelogioPlacas3D } from './objetos';
 import { Cortica3D, Envelope3D, Jornal3D, Outdoor3D, Presente3D, Semaforo3D } from './objetos2';
@@ -244,9 +245,9 @@ export const GConversa: React.FC<PropsGancho & { grupo: string; mensagens: Mensa
   return (
     <Fundo p={pal}>
       <Cabeca texto={titulo} em={a.ini} tamanho={120} faixa={pal.destaque} corFaixa={pal.tintaDestaque} />
-      <div style={{ position: 'absolute', left: 540 - 300, top: 630, transform: `translateY(${(1 - cel) * 1000}px) perspective(1600px) rotateY(${-6 + Math.sin(frame / 40) * 2}deg)` }}>
-        <div style={{ width: 600, height: 980, borderRadius: 86, padding: 16, background: 'linear-gradient(145deg, #6B6F7A 0%, #1D1F24 38%, #0E0F12 62%, #454953 100%)', boxShadow: '0 0 0 2px rgba(255,255,255,0.18) inset, 0 60px 100px rgba(0,0,0,0.55)' }}>
-          <div style={{ position: 'relative', width: '100%', height: '100%', borderRadius: 72, overflow: 'hidden', background: 'linear-gradient(180deg, #EFE9E1, #E6DED3)' }}>
+      <div style={{ position: 'absolute', left: 540 - 248, top: 598, transform: `translateY(${(1 - cel) * 1100}px) perspective(1600px) rotateY(${-6 + Math.sin(frame / 40) * 2}deg)` }}>
+        <MolduraCelular largura={496} base={568} fundo="linear-gradient(180deg, #EFE9E1, #E6DED3)">
+          <div style={{ position: 'relative', width: '100%', height: '100%' }}>
             <div style={{ position: 'absolute', left: 0, right: 0, top: 0, height: 170, background: '#1F2937', display: 'flex', alignItems: 'flex-end', padding: '0 30px 22px', gap: 18 }}>
               <div style={{ width: 74, height: 74, borderRadius: '50%', background: `linear-gradient(180deg, ${cor.laranjaVivo}, ${cor.laranja})`, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                 <Icone d="M16 19v-1a4 4 0 0 0-8 0v1M12 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM21 19v-1a3 3 0 0 0-3-3M3 19v-1a3 3 0 0 1 3-3" tamanho={44} />
@@ -256,9 +257,13 @@ export const GConversa: React.FC<PropsGancho & { grupo: string; mensagens: Mensa
                 <div style={{ fontFamily: fonte.corpo, fontWeight: 700, fontSize: 22, color: 'rgba(255,255,255,0.65)' }}>{digitando ? 'digitando…' : 'online'}</div>
               </div>
             </div>
-            <div style={{ position: 'absolute', left: 206 + 16, top: 24 - 16, width: 116, height: 34, borderRadius: 17, background: '#000' }} />
+            {/* topo da conversa: data e o aviso do grupo, para a tela não abrir vazia */}
+            <div style={{ position: 'absolute', left: 0, right: 0, top: 200, display: 'grid', justifyItems: 'center', gap: 18, fontFamily: fonte.corpo, fontWeight: 800 }}>
+              <div style={{ padding: '6px 18px', borderRadius: 12, background: 'rgba(255,255,255,0.85)', fontSize: 22, color: '#6B7079' }}>HOJE</div>
+              <div style={{ maxWidth: 470, padding: '12px 20px', borderRadius: 14, background: '#FFF6DB', fontSize: 23, lineHeight: 1.3, color: '#8A5A00', textAlign: 'center' }}>Só a equipe envia mensagens neste grupo. Questão de manhã, resposta à noite.</div>
+            </div>
             {/* balões: os novos entram por baixo e empurram os antigos pra cima */}
-            <div style={{ position: 'absolute', left: 0, right: 0, bottom: 124, height: 640 }}>
+            <div style={{ position: 'absolute', left: 0, right: 0, bottom: 136, height: 860 }}>
               {mensagens.map((m, i) => {
                 if (frame < quando[i]) return null;
                 const sobe = mensagens.slice(i + 1).reduce((s, x, k) => s + molas[i + 1 + k] * alto(x), 0);
@@ -271,9 +276,9 @@ export const GConversa: React.FC<PropsGancho & { grupo: string; mensagens: Mensa
                 );
               })}
             </div>
-            <div style={{ position: 'absolute', left: 20, right: 20, bottom: 26, height: 76, borderRadius: 38, background: '#fff', display: 'flex', alignItems: 'center', padding: '0 28px', fontFamily: fonte.corpo, fontWeight: 700, fontSize: 28, color: '#9CA3AF' }}>Mensagem</div>
+            <div style={{ position: 'absolute', left: 20, right: 20, bottom: 44, height: 76, borderRadius: 38, background: '#fff', display: 'flex', alignItems: 'center', padding: '0 28px', fontFamily: fonte.corpo, fontWeight: 700, fontSize: 28, color: '#9CA3AF' }}>Mensagem</div>
           </div>
-        </div>
+        </MolduraCelular>
       </div>
       <Efeito nome="whoosh" em={a.ini - 10} volume={0.3} />
       {quando.map((q) => (

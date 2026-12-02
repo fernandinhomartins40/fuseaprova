@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo } from 'react';
-import { interpolate, useCurrentFrame } from 'remotion';
+import { Easing, interpolate, useCurrentFrame } from 'remotion';
 import * as THREE from 'three';
 import { limita } from '../comum';
 import { useMola } from '../componentes';
@@ -46,10 +46,12 @@ export const Calendario3D: React.FC<{ chega: number; t0: number; passo: number; 
     const k = 1 + (i / 43) * 0.06;
     return [Math.cos(a) * 2.3 * k, Math.sin(a) * 1.42 * k, 0] as V3;
   }), []);
-  // cada folha começa `passo` quadros depois da anterior: levanta em 6 quadros e cai
+  // cada folha começa `passo` quadros depois da anterior e dá a volta na espiral até ficar atrás do bloco
+  const VOLTA_FOLHA = 12;
   const folhas = Array.from({ length: voltas }, (_, i) => {
     const f = frame - t0 - i * passo;
-    return { d: dia - voltas + i, f, ergue: interpolate(f, [0, 6], [0, 1], { ...limita, easing: suave }), cai: Math.max(0, f - 5) };
+    const k = interpolate(f, [0, VOLTA_FOLHA], [0, 1], { ...limita, easing: Easing.inOut(Easing.cubic) });
+    return { d: dia - voltas + i, f, k };
   });
   return (
     <group position={[0, 0.0 - (1 - p) * 11, 0]}>
@@ -68,14 +70,11 @@ export const Calendario3D: React.FC<{ chega: number; t0: number; passo: number; 
             <Folha key={i} w={CW + 0.02 * i} h={CH + 0.03 * i} pos={[0, 0, 0.3 - i * 0.025]} cor={i % 2 ? '#E7E1D3' : '#F5F1E8'} curva={0.03} />
           ))}
           <FolhaDia dia={dia} mes={mes} semana={semana(dia)} z={0.32} curva={0.04} />
-          {folhas.map(({ d, f, ergue, cai }, i) => {
-            // a folha levanta pouco e cai de frente para a câmera, acelerando, até sair de cena (de lado parecia um pau)
-            if (f > 22) return null;
-            const l = i % 2 ? 1 : -1;
+          {folhas.map(({ d, f, k }, i) => {
+            // vira em volta da espiral como calendário de mesa de verdade; a ponta de baixo atrasa (papel)
+            if (f > VOLTA_FOLHA + 2) return null;
             return (
-              <group key={d} position={[l * cai * 0.08, cai * 0.05 - cai * cai * 0.05, 0.34 + (voltas - i) * 0.012 + cai * 0.12]} rotation={[cai * 0.012, 0, l * cai * -0.02]}>
-                <FolhaDia dia={d} mes={mes} semana={semana(d)} ang={ergue * 0.2} curva={0.04 + ergue * 0.3} />
-              </group>
+              <FolhaDia key={d} dia={d} mes={mes} semana={semana(d)} z={0.34 + (voltas - i) * 0.012} ang={k * (Math.PI * 2 - 0.55)} curva={0.04 - Math.sin(k * Math.PI) * 2.2} />
             );
           })}
           {/* círculo de caneta */}
