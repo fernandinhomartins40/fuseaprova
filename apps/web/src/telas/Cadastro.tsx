@@ -17,11 +17,11 @@ export default function Cadastro() {
         pose="incentivando"
         tamanho={86}
         className={s.capi}
-        fala="Crie sua conta, pague no Pix e comece a estudar na hora."
+        fala="Crie sua conta e comece agora: as primeiras 20 questões são grátis."
         carregamento="eager"
       />
       <FormularioCadastro
-        textoBotao="Criar conta e gerar o Pix"
+        textoBotao="Criar conta e começar grátis"
         aoConcluir={(sessao) => navegar(rotaDoProximo(sessao.proximo), { replace: true })}
         rodape={
           <>

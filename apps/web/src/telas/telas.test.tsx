@@ -44,7 +44,7 @@ describe('telas do aluno contra a API simulada', () => {
     const api = ligarApiSimulada();
     await api.cenario('novo');
     const { container } = abrir('/cadastro');
-    const botao = await screen.findByRole('button', { name: /Criar conta e gerar o Pix/ });
+    const botao = await screen.findByRole('button', { name: /Criar conta e começar grátis/ });
     await userEvent.type(screen.getByLabelText('Nome completo'), 'Marina');
     await userEvent.type(screen.getByLabelText('CPF'), '11111111111');
     await userEvent.click(botao);
@@ -94,17 +94,21 @@ describe('telas do aluno contra a API simulada', () => {
     expect(screen.getAllByRole('link', { name: 'Entrar' }).length).toBeGreaterThan(0);
   });
 
-  it('conta sem pagamento é levada ao /pagamento e vê o Pix; pagar libera e vai ao onboarding', async () => {
+  it('D51: sem pagamento estuda a amostra; no /pagamento o Pix só nasce no botão e pagar libera', async () => {
     const api = ligarApiSimulada();
     await api.cenario('semAcesso');
-    abrir('/aprender');
-    await waitFor(() => expect(local).toBe('/pagamento'));
+    const amostra = abrir('/aprender');
+    await waitFor(() => expect(local).toBe('/onboarding'));
+    amostra.unmount();
+    abrir('/pagamento');
     // Com mais de um concurso aberto, o aluno escolhe antes de ver o Pix (D21).
     expect(await screen.findByText('Para qual concurso você vai estudar?')).toBeInTheDocument();
     await userEvent.click(
       screen.getByRole('button', { name: /Prefeitura Municipal de Cidade Exemplo/ }),
     );
-    // D38: escolhido o concurso, o Pix nasce sozinho, sem tocar em botão.
+    // D51: o Pix só nasce quando a pessoa toca em pagar.
+    expect(screen.queryByAltText(/QR Code do Pix/)).not.toBeInTheDocument();
+    await userEvent.click(await screen.findByRole('button', { name: 'PAGAR COM PIX' }));
     expect(await screen.findByAltText(/QR Code do Pix/)).toBeInTheDocument();
     expect(screen.getByText('Pix copia e cola')).toBeInTheDocument();
     expect(screen.getByText(/Quando o edital sair/)).toBeInTheDocument();
@@ -115,12 +119,11 @@ describe('telas do aluno contra a API simulada', () => {
     ).toBeInTheDocument();
   }, 10000);
 
-  it('D35: sem teste grátis, o cadastro vai direto ao Pix', async () => {
+  it('D51: o cadastro abre a amostra grátis, sem gerar Pix', async () => {
     const api = ligarApiSimulada();
     await api.cenario('novo');
     abrir('/cadastro');
-    expect(await screen.findByText(/pague no Pix e comece a estudar na hora/)).toBeInTheDocument();
-    expect(screen.queryByText(/grátis/)).not.toBeInTheDocument();
+    expect(await screen.findByText(/as primeiras 20 questões são grátis/)).toBeInTheDocument();
     await userEvent.type(screen.getByLabelText('Nome completo'), 'Marina Souza');
     await userEvent.type(screen.getByLabelText('E-mail'), 'nova@email.com');
     await userEvent.type(screen.getByLabelText('Celular'), '42998765432');
@@ -128,9 +131,8 @@ describe('telas do aluno contra a API simulada', () => {
     await userEvent.type(screen.getByLabelText('Senha'), 'senhaforte');
     await userEvent.type(screen.getByLabelText('Confirmar senha'), 'senhaforte');
     await userEvent.click(screen.getByRole('checkbox'));
-    await userEvent.click(screen.getByRole('button', { name: /Criar conta e gerar o Pix/ }));
-    await waitFor(() => expect(local).toBe('/pagamento'));
-    expect(screen.queryByText(/grátis/)).not.toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: /Criar conta e começar grátis/ }));
+    await waitFor(() => expect(local).toBe('/onboarding'));
     await limparTudo();
   });
 
@@ -139,7 +141,7 @@ describe('telas do aluno contra a API simulada', () => {
     const ua = vi.spyOn(navigator, 'userAgent', 'get').mockReturnValue('Mozilla/5.0 (Linux; Android 14)');
     await api.cenario('semAcesso');
     const semPagar = abrir('/aprender');
-    await waitFor(() => expect(local).toBe('/pagamento'));
+    await waitFor(() => expect(local).toBe('/onboarding'));
     expect(screen.queryByText('Baixe o app no Google Play')).not.toBeInTheDocument();
     semPagar.unmount();
     await limparTudo();
@@ -178,6 +180,7 @@ describe('telas do aluno contra a API simulada', () => {
     });
     expect(opcao).toHaveTextContent('R$ 397,00');
     await userEvent.click(opcao);
+    await userEvent.click(await screen.findByRole('button', { name: 'PAGAR COM PIX' }));
     expect(await screen.findByAltText(/QR Code do Pix/)).toBeInTheDocument();
     expect(
       screen.getByText(/Acesso ao Concurso Municipal de Vila Modelo 2026/),
@@ -202,6 +205,7 @@ describe('telas do aluno contra a API simulada', () => {
     await userEvent.click(continuar);
     // Pix do concurso adicional
     await waitFor(() => expect(local).toBe('/pagamento'));
+    await userEvent.click(await screen.findByRole('button', { name: 'PAGAR COM PIX' }));
     expect(await screen.findByAltText(/QR Code do Pix/)).toBeInTheDocument();
     expect(screen.getAllByText('R$ 197').length).toBeGreaterThan(0);
     await api.fn('/api/__mock/pagar', { method: 'POST' });

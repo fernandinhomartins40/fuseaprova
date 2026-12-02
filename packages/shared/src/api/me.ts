@@ -41,6 +41,8 @@ export const MeResposta = ContadoresUsuario.extend({
   acessoPago: z.boolean(),
   /** D39: fim do teste de 24 h liberado pelo superadmin; null para quem pagou ou nunca teve. */
   testeAte: z.string().nullable(),
+  /** D51: amostra grátis de quem ainda não tem acesso; null para quem tem. */
+  amostra: z.object({ usadas: z.number().int(), limite: z.number().int() }).nullable(),
   avatar: Avatar,
   concurso: z
     .object({

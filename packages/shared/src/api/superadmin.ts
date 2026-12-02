@@ -1171,6 +1171,12 @@ export const ConfiguracoesProduto = z.object({
     tom: z.enum(TOM_AVISO),
   }),
   avisoEdital: z.string().trim().max(600),
+  /** D51: convite do grupo de estudos da vez (fuseaprova.com.br/grupo leva até ele); vazio = sem grupo. */
+  grupoEstudos: z
+    .string()
+    .trim()
+    .default('')
+    .refine((v) => v === '' || /^https:\/\/chat\.whatsapp\.com\/[A-Za-z0-9]+$/.test(v), 'Cole o link de convite do grupo, como https://chat.whatsapp.com/AbC123.'),
 });
 export type ConfiguracoesProduto = z.output<typeof ConfiguracoesProduto>;
 
@@ -1204,6 +1210,8 @@ export const ConfigPublicaResposta = z.object({
   precoDeCentavos: z.number().int().nullable(),
   /** D43: último dia (AAAA-MM-DD, São Paulo) do cartão em até 6x; null = só Pix. */
   cartaoAte: z.string().nullable().default(null),
+  /** D51: convite do grupo de estudos da vez; null = sem grupo agora. */
+  grupoEstudos: z.string().nullable().default(null),
 });
 export type ConfigPublicaResposta = z.infer<typeof ConfigPublicaResposta>;
 

@@ -22,13 +22,13 @@ const liberar = (id: string, cookie = sup.cookie) => t.chamar('superUsuarioTeste
 describe('teste de 24 h liberado pelo superadmin (D39)', () => {
   it('o cadastro continua sem teste; o botão libera 24 h e o acesso vence sozinho', async () => {
     const a = await t.cadastrar();
-    expect((await t.chamar('trilha', { cookie: a.cookie })).statusCode).toBe(402);
+    expect((await t.chamar('revisao', { cookie: a.cookie })).statusCode).toBe(402);
 
     const r = await liberar(a.id);
     expect(r.statusCode, r.body).toBe(200);
     const fim = new Date(t.relogio.agora().getTime() + DURACAO_TESTE_LIBERADO_MS).toISOString();
     expect(r.json()).toEqual({ ok: true, testeAte: fim });
-    expect((await t.chamar('trilha', { cookie: a.cookie })).statusCode).toBe(200);
+    expect((await t.chamar('revisao', { cookie: a.cookie })).statusCode).toBe(200);
     expect((await t.chamar('meObter', { cookie: a.cookie })).json()).toMatchObject({ acesso: true, acessoPago: false, testeAte: fim });
 
     const lista = (await t.chamar('superUsuariosListar', { cookie: sup.cookie, query: { q: a.email } })).json();
@@ -41,7 +41,7 @@ describe('teste de 24 h liberado pelo superadmin (D39)', () => {
     expect(pacote.expiraEm).toBe(fim);
 
     t.relogio.avancar(DURACAO_TESTE_LIBERADO_MS + 1000);
-    expect((await t.chamar('trilha', { cookie: a.cookie })).statusCode).toBe(402);
+    expect((await t.chamar('revisao', { cookie: a.cookie })).statusCode).toBe(402);
     const login = await t.chamar('authLogin', { corpo: { email: a.email, senha: a.senha } });
     expect(login.json()).toMatchObject({ proximo: 'pagamento', usuario: { acesso: false } });
   });
@@ -76,10 +76,10 @@ describe('teste de 24 h liberado pelo superadmin (D39)', () => {
   it('revogar encerra o teste na hora', async () => {
     const a = await t.cadastrar();
     await liberar(a.id);
-    expect((await t.chamar('trilha', { cookie: a.cookie })).statusCode).toBe(200);
+    expect((await t.chamar('revisao', { cookie: a.cookie })).statusCode).toBe(200);
     const r = await t.chamar('superUsuarioTesteRevogar', { cookie: sup.cookie, params: { id: a.id } });
     expect(r.statusCode, r.body).toBe(200);
-    expect((await t.chamar('trilha', { cookie: a.cookie })).statusCode).toBe(402);
+    expect((await t.chamar('revisao', { cookie: a.cookie })).statusCode).toBe(402);
     expect((await usuario(t, a.id)).testeAte).toBeNull();
     const [aud] = await t.db.select().from(schema.auditoria).where(eq(schema.auditoria.acao, 'usuario.teste_revogar'));
     expect(aud).toMatchObject({ alvo: `usuario:${a.id}` });

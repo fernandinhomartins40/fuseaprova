@@ -18,7 +18,8 @@ beforeAll(async () => {
 }, 60_000);
 afterAll(() => t.fechar());
 
-const trilha = async (a: Aluno) => (await t.chamar('trilha', { cookie: a.cookie })).statusCode;
+// D51: a trilha abriu para a amostra grátis; a revisão segue exigindo acesso pago.
+const trilha = async (a: Aluno) => (await t.chamar('revisao', { cookie: a.cookie })).statusCode;
 const me = async (a: Aluno) => (await t.chamar('meObter', { cookie: a.cookie })).json();
 const linhas = (a: Aluno) => t.db.select().from(schema.usuariosConcursos).where(eq(schema.usuariosConcursos.usuarioId, a.id));
 const voltarAoMes = (a: Aluno, meses: number) => {
@@ -131,7 +132,7 @@ describe('sem teste grátis (D35)', () => {
     const u = await usuario(t, r.json().usuario.id);
     expect(u.testeAte).toBeNull();
     const cookie = cookies.find((c) => c.startsWith('fuse_sessao'))!.split(';')[0]!;
-    expect((await t.chamar('trilha', { cookie })).statusCode).toBe(402);
+    expect((await t.chamar('revisao', { cookie })).statusCode).toBe(402);
     expect((await t.chamar('meObter', { cookie })).json()).toMatchObject({ acesso: false, acessoPago: false, testeAte: null });
   });
 

@@ -11,6 +11,7 @@ import {
   nomeComSobrenomeAbreviado,
   normalizarVidas,
   ocultarCpf,
+  QUESTOES_AMOSTRA,
   temAcessoAoEstudo,
   VIDAS_MAX,
 } from '@fuse/shared';
@@ -20,7 +21,7 @@ import { contar, iso, isoOuNull, type Db } from '../util.js';
 import { licoesConcluidasHoje, ofensivaHoje } from './progresso.js';
 import { questaoVisivel } from './questoes.js';
 
-const { usuarios, revisoes, questoes, concursos, cargos, ligasMembros } = schema;
+const { tentativas, usuarios, revisoes, questoes, concursos, cargos, ligasMembros } = schema;
 
 export type Concurso = typeof schema.concursos.$inferSelect;
 export type Cargo = typeof schema.cargos.$inferSelect;
@@ -101,6 +102,12 @@ export async function cargoDoUsuario(db: Db, u: Pick<Usuario, 'cargoId'>): Promi
   return c ?? null;
 }
 
+/** D51: questões que o aluno já respondeu (a amostra grátis conta por aqui). */
+export async function questoesDaAmostra(db: Db, usuarioId: string): Promise<number> {
+  const [r] = await db.select({ n: count() }).from(tentativas).where(eq(tentativas.usuarioId, usuarioId));
+  return Number(r?.n ?? 0);
+}
+
 export async function montarMe(
   db: Db,
   u: Usuario & { sessaoDoisFatoresEm?: Date | null },
@@ -136,6 +143,7 @@ export async function montarMe(
     acesso: temAcessoAoEstudo(u, agora),
     acessoPago: u.acesso,
     testeAte: u.acesso ? null : isoOuNull(u.testeAte),
+    amostra: temAcessoAoEstudo(u, agora) ? null : { usadas: await questoesDaAmostra(db, u.id), limite: QUESTOES_AMOSTRA },
     avatar: { iniciais: iniciais(u.nome), cor: corDoAvatar(u.id) },
     concurso: concurso
       ? {

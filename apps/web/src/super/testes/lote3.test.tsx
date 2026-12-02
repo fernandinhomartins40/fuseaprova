@@ -46,7 +46,7 @@ function sistema(extra: Record<string, unknown> = {}) {
 
 const CONFIG = {
   'GET /super/configuracoes': {
-    valores: { suporteWhatsapp: '', suporteEmail: '', manutencao: { ativa: false, mensagem: '' }, aviso: { ativo: false, texto: '', tom: 'info' }, avisoEdital: '' },
+    valores: { suporteWhatsapp: '', suporteEmail: '', manutencao: { ativa: false, mensagem: '' }, aviso: { ativo: false, texto: '', tom: 'info' }, avisoEdital: '', grupoEstudos: '' },
     precoCentavos: 39700,
     atualizadoEm: null,
     atualizadoPor: null,

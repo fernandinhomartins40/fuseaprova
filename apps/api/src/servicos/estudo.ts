@@ -5,6 +5,9 @@ import { and, asc, count, eq, gt, lte, max, sql } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import {
   calcularCombo,
+  FOLGA_AMOSTRA,
+  QUESTOES_AMOSTRA,
+  temAcessoAoEstudo,
   comboVisivel,
   diaSP,
   desafioAprovado,
@@ -51,7 +54,7 @@ import {
 import { provasDoFoco, questaoDasProvas, type Foco } from './foco.js';
 import { carregarQuestoes, cifrarCorrecao, emOrdem, questaoVisivel } from './questoes.js';
 import { calcularTrilha, tituloDaLicao, type Licao, type Secao, type Unidade } from './trilha.js';
-import { salvarVidas, vidasAtuais } from './usuario.js';
+import { questoesDaAmostra, salvarVidas, vidasAtuais } from './usuario.js';
 
 const {
   questoes,
@@ -253,6 +256,8 @@ export async function iniciarLicao(
 ): Promise<IniciarSessaoResposta> {
   const { db } = deps;
   const c = await licaoAbrivel(db, usuario, licaoId);
+  if (!temAcessoAoEstudo(usuario, agora) && (await questoesDaAmostra(db, usuario.id)) >= QUESTOES_AMOSTRA)
+    throw falha('amostra_esgotada');
   if (c.licao.tipo === 'bau') throw falha('conflito', 'Toque no baú para abrir.');
   const tipo = c.licao.tipo === 'desafio' ? 'desafio' : 'licao';
   return db.transaction(async (tx) => {
@@ -441,6 +446,9 @@ export async function responder(
       // Repetição (mesmo id_cliente ou questão já respondida): devolve o mesmo resultado, sem efeitos.
       acertou = anterior.acertou;
     } else {
+      // D51: a lição começada antes do limite pode terminar; depois disso, só pagando.
+      if (!temAcessoAoEstudo(u, agora) && (await questoesDaAmostra(tx, u.id)) >= QUESTOES_AMOSTRA + FOLGA_AMOSTRA)
+        throw falha('amostra_esgotada');
       if (q.gabaritoReal === null)
         throw falha('conflito', 'Essa questão foi anulada. Siga para a próxima.');
       acertou = e.resposta === q.gabarito;

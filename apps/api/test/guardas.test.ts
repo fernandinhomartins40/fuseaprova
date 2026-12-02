@@ -20,7 +20,7 @@ describe('guardas (PRD 8.2, critério 12: 402 em toda rota de conteúdo)', () =>
 
   it('há rotas de conteúdo e todas exigem acesso', () => {
     expect(conteudo.length).toBeGreaterThan(20);
-    for (const n of ['trilha', 'licaoIniciar', 'revisao', 'simuladoCriar', 'offlinePacote', 'syncTentativas', 'liga'] as const) {
+    for (const n of ['revisao', 'simuladoCriar', 'offlinePacote', 'syncTentativas', 'liga'] as const) {
       expect(conteudo).toContain(n);
     }
   });

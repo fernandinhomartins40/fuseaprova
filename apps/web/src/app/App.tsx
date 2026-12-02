@@ -32,6 +32,10 @@ const SobreConcurso = lazy(() => import('../telas/SobreConcurso'));
 const Guia = lazy(() => import('../telas/Guia'));
 const Licao = lazy(() => import('../telas/licao/Licao'));
 const Revisar = lazy(() => import('../telas/Revisar'));
+import { SoAssinantes } from '../telas/Amostra';
+const Links = lazy(() => import('../telas/campanha/Campanha').then((m) => ({ default: m.Links })));
+const Grupo = lazy(() => import('../telas/campanha/Campanha').then((m) => ({ default: m.Grupo })));
+const ConcursoCultural = lazy(() => import('../telas/campanha/Campanha').then((m) => ({ default: m.ConcursoCultural })));
 const Simulado = lazy(() => import('../telas/simulado/Simulado'));
 const SimuladoProva = lazy(() => import('../telas/simulado/SimuladoProva'));
 const Redacao = lazy(() => import('../telas/redacao/Redacao'));
@@ -176,6 +180,14 @@ export function Rotas() {
         )}
         {/* D44: ferramenta do edital de Palmital, sem login; no app também (pedido do dono, 28/11). */}
         <Route path="/descubra-seu-cargo" element={<DescubraCargo />} />
+        {/* D51: campanha de dezembro (bio, grupo de estudos, concurso cultural), sem login e fora do app nativo. */}
+        {!EH_APP ? (
+          <>
+            <Route path="/links" element={<Links />} />
+            <Route path="/grupo" element={<Grupo />} />
+            <Route path="/concurso-cultural" element={<ConcursoCultural />} />
+          </>
+        ) : null}
 
         {EH_APP ? (
           <>
@@ -202,7 +214,7 @@ export function Rotas() {
         <Route
           path="/onboarding"
           element={
-            <Guarda nivel="acesso">
+            <Guarda nivel="amostra">
               <Onboarding />
             </Guarda>
           }
@@ -210,25 +222,25 @@ export function Rotas() {
 
         <Route
           element={
-            <Guarda nivel="acesso">
+            <Guarda nivel="amostra">
               <Sincronizador />
               <LayoutAbas />
             </Guarda>
           }
         >
           <Route path="/aprender" element={<Aprender />} />
-          <Route path="/revisar" element={<Revisar />} />
-          <Route path="/simulado" element={<Simulado />} />
-          <Route path="/liga" element={<Liga />} />
-          <Route path="/perfil" element={<Perfil />} />
+          <Route path="/revisar" element={<SoAssinantes titulo="Revisar" rotulo="Revisar"><Revisar /></SoAssinantes>} />
+          <Route path="/simulado" element={<SoAssinantes titulo="Simulado" rotulo="Simulado"><Simulado /></SoAssinantes>} />
+          <Route path="/liga" element={<SoAssinantes titulo="Liga" rotulo="Liga"><Liga /></SoAssinantes>} />
+          <Route path="/perfil" element={<SoAssinantes titulo="Perfil" rotulo="Perfil"><Perfil /></SoAssinantes>} />
           {/* D29: central de desempenho, com a navegação inferior das abas. */}
-          <Route path="/desempenho" element={<Desempenho />} />
+          <Route path="/desempenho" element={<SoAssinantes titulo="Desempenho" rotulo="Desempenho"><Desempenho /></SoAssinantes>} />
         </Route>
 
         <Route
           path="/concurso"
           element={
-            <Guarda nivel="acesso">
+            <Guarda nivel="amostra">
               <SobreConcurso />
             </Guarda>
           }
@@ -236,7 +248,7 @@ export function Rotas() {
         <Route
           path="/guia/:unidadeId"
           element={
-            <Guarda nivel="acesso">
+            <Guarda nivel="amostra">
               <Guia />
             </Guarda>
           }
@@ -244,7 +256,7 @@ export function Rotas() {
         <Route
           path="/licao/:id"
           element={
-            <Guarda nivel="acesso">
+            <Guarda nivel="amostra">
               <Sincronizador />
               <Licao />
             </Guarda>

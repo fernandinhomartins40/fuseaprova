@@ -144,14 +144,14 @@ describe('guardas por capacidade (S-01, S-02, S-13)', () => {
     expect(p).not.toHaveProperty('vendasHoje');
   });
 
-  it('imagens das questões: aluno com acesso e equipe de conteúdo; aluno sem pagar 402; superadmin sem 2FA 403', async () => {
+  it('imagens das questões: aluno (com acesso ou na amostra, D51) e equipe de conteúdo; superadmin sem 2FA 403', async () => {
     const url = '/api/arquivos/uploads/3f0c7a8e-2b1d-4c5e-9f00-0123456789ab.png';
     const semPagar = await t.cadastrar();
     const st = async (cookie: string) => (await t.app.inject({ method: 'GET', url, headers: { cookie } })).statusCode;
     expect(await st(alunoPago.cookie)).toBe(404); // passou da guarda (arquivo não existe)
     expect(await st(adm.cookie)).toBe(404);
     expect(await st(sup.cookie)).toBe(404);
-    expect(await st(semPagar.cookie)).toBe(402);
+    expect(await st(semPagar.cookie)).toBe(404); // D51: a amostra grátis mostra as imagens das questões
     expect(await st(supSem2fa.cookie)).toBe(403);
     expect((await t.app.inject({ method: 'GET', url })).statusCode).toBe(401);
   });
@@ -194,7 +194,7 @@ describe('troca de papel recalcula o acesso pelos pedidos (S-05) e o último sup
     expect(login.statusCode).toBe(200);
     expect(login.json()).toMatchObject({ proximo: 'pagamento', area: 'aluno' });
     const cookie = login.headers['set-cookie']!.toString().split(';')[0]!;
-    expect((await t.chamar('trilha', { cookie })).statusCode).toBe(402);
+    expect((await t.chamar('revisao', { cookie })).statusCode).toBe(402);
     const aud = (await t.chamar('superAuditoria', { cookie: sup.cookie, query: { alvo: `usuario:${s2.id}`, acao: 'usuario.papel' } })).json();
     expect(aud.itens[0]).toMatchObject({ antes: { papel: 'superadmin', acesso: true }, depois: { papel: 'aluno', acesso: false } });
   });
@@ -211,7 +211,7 @@ describe('troca de papel recalcula o acesso pelos pedidos (S-05) e o último sup
     expect((await usuario(t, a.id)).acesso).toBe(true);
     const login = await t.chamar('authLogin', { corpo: { email: a.email, senha: a.senha } });
     const cookie = login.headers['set-cookie']!.toString().split(';')[0]!;
-    expect((await t.chamar('trilha', { cookie })).statusCode).toBe(200);
+    expect((await t.chamar('revisao', { cookie })).statusCode).toBe(200);
   });
 
   it('último superadmin: rebaixar, bloquear ou excluir o único ativo dá 409', async () => {

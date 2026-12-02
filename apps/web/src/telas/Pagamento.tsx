@@ -112,19 +112,7 @@ export default function Pagamento() {
     }
   }, [qc, concursoPedido]);
 
-  // D38: o Pix nasce sozinho ao abrir a tela (cadastrou, vê o QR Code). Espera a lista de concursos
-  // para não cobrar o concurso errado de quem ainda precisa escolher; uma vez só por visita.
-  const autoGerado = useRef(false);
-  const prontoParaGerar =
-    estado === 'inicial' &&
-    !!me.data &&
-    (!!concursoPedido || (!me.data.acessoPago && !!lista.data && !lista.isFetching)) &&
-    !precisaEscolher;
-  useEffect(() => {
-    if (!prontoParaGerar || autoGerado.current) return;
-    autoGerado.current = true;
-    void gerar();
-  }, [prontoParaGerar, gerar]);
+  // D51: o Pix só nasce quando a pessoa toca em pagar (antes, D38, nascia ao abrir a tela).
 
   // Polling do status a cada 4 s.
   const status = useQuery({
@@ -279,8 +267,8 @@ export default function Pagamento() {
     <Pagina>
       {concursoPedido ? (
         <CabecalhoVoltar para="/meus-concursos" titulo="Liberar concurso" />
-      ) : me.data?.acesso && !me.data.acessoPago ? (
-        // D39: no teste de 24 h, dá para voltar à trilha sem pagar agora.
+      ) : (me.data?.acesso && !me.data.acessoPago) || me.data?.amostra ? (
+        // D39/D51: no teste de 24 h ou na amostra grátis, dá para voltar à trilha sem pagar agora.
         <CabecalhoVoltar para="/aprender" />
       ) : (
         <CabecalhoVoltar semVoltar />
@@ -295,7 +283,11 @@ export default function Pagamento() {
         />
       ) : null}
       <h1 className={s.titulo}>
-        {concursoPedido ? 'Libere este concurso' : 'Comece sua preparação'}
+        {concursoPedido
+          ? 'Libere este concurso'
+          : me.data?.amostra && me.data.amostra.usadas >= me.data.amostra.limite
+            ? 'Você concluiu a amostra grátis!'
+            : 'Comece sua preparação'}
       </h1>
       <p className={s.subtitulo}>
         {pix
@@ -389,9 +381,10 @@ export default function Pagamento() {
       ) : estado === 'inicial' ? (
         precisaEscolher ? null : (
           <section className={s.gerarPix}>
-            <p>Preparando o seu código Pix…</p>
+            <h2 className={s.cartaoTitulo}>Pague com Pix</h2>
+            <p>O acesso libera na hora, assim que o pagamento é confirmado.</p>
             <Botao3D disabled={!me.data || lista.isFetching} onClick={() => void gerar()}>
-              GERAR PIX
+              PAGAR COM PIX
             </Botao3D>
           </section>
         )

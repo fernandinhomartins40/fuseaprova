@@ -33,6 +33,7 @@ const Comunicacao = lazy(() => import('./telas/Comunicacao'));
 const Sistema = lazy(() => import('./telas/Sistema'));
 const Precos = lazy(() => import('./telas/Precos'));
 const Auditoria = lazy(() => import('./telas/Auditoria'));
+const ConcursoCultural = lazy(() => import('./telas/ConcursoCultural'));
 
 function NaoEncontrada() {
   return (
@@ -107,6 +108,7 @@ export function RotasSuper({ appCliente, papel: papelFixo }: { appCliente?: Quer
               <Route path="usuarios/:id" element={<UsuarioFicha />} />
               <Route path="equipe" element={<Equipe />} />
               <Route path="comunicacao" element={<Comunicacao />} />
+              <Route path="concurso-cultural" element={<ConcursoCultural />} />
               <Route path="sistema" element={<Sistema />} />
               <Route path="auditoria" element={<Auditoria />} />
               <Route path="*" element={<NaoEncontrada />} />

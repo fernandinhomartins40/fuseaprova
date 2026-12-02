@@ -67,7 +67,7 @@ describe('Pix das apostilas (D34)', () => {
     await comprar(a);
     expect(await status(a)).toMatchObject({ comprado: true, status: 'pago' });
     expect(t.mailer.enviados.at(-1)!.assunto).toMatch(/apostilas/i);
-    expect((await t.chamar('trilha', { cookie: a.cookie })).statusCode).toBe(402);
+    expect((await t.chamar('revisao', { cookie: a.cookie })).statusCode).toBe(402);
     expect((await usuario(t, a.id)).acesso).toBe(false);
     expect((await t.chamar('meObter', { cookie: a.cookie })).json().acessoPago).toBe(false);
     // Já comprado: não gera outro Pix.

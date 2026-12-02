@@ -1,0 +1,92 @@
+/* D51: amostra grátis — mesma linguagem do herói da trilha (petróleo) e do cartão de oferta. */
+.banner {
+  margin-top: 14px;
+  display: grid;
+  gap: 12px;
+  padding: 18px;
+  border-radius: var(--fa-r-2xl);
+  background: radial-gradient(circle at 90% 0%, #0b6d74 0%, var(--fa-petroleo) 70%);
+  color: #fff;
+}
+.banner.acabou {
+  background: radial-gradient(circle at 90% 0%, #ff8a4c 0%, var(--fa-laranja) 70%);
+}
+.bannerTopo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.selo {
+  font-size: 12.5px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+}
+.conta {
+  font-size: 14px;
+  font-weight: 800;
+}
+.bannerTitulo {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+.titulo {
+  font-size: var(--fa-t-titulo);
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+.convite {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  padding: 22px 18px;
+  border-radius: var(--fa-r-2xl);
+  background: var(--fa-branco, #fff);
+  border: 1.5px solid var(--fa-line);
+  text-align: center;
+}
+.conviteTitulo {
+  font-size: 22px;
+  font-weight: 800;
+}
+.conviteTexto {
+  color: var(--fa-ink-2);
+  font-size: 15.5px;
+}
+.lista {
+  display: grid;
+  gap: 10px;
+  justify-self: stretch;
+  margin: 4px 0 6px;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+.lista li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+}
+.check {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--fa-laranja);
+  color: #fff;
+  flex: none;
+}
+.voltar {
+  display: block;
+  margin-top: 6px;
+  text-align: center;
+  font-weight: 800;
+  color: var(--fa-petroleo);
+}

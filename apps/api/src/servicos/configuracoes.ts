@@ -24,6 +24,7 @@ export function valoresPadrao(config: Config): ValoresProduto {
     manutencao: { ativa: false, mensagem: '' },
     aviso: { ativo: false, texto: '', tom: 'info' },
     avisoEdital: AVISO_EDITAL,
+    grupoEstudos: '',
   };
 }
 
@@ -80,5 +81,6 @@ export function configPublica(v: ValoresProduto, precos: PrecosProduto, cartaoAt
     precoAdicionalCentavos: precos.precoAdicionalCentavos,
     precoDeCentavos: precos.precoDeCentavos,
     cartaoAte,
+    grupoEstudos: v.grupoEstudos || null,
   };
 }

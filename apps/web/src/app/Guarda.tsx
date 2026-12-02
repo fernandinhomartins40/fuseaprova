@@ -6,11 +6,13 @@ import { loginParaCaminho } from './areaPainel';
 import { useMe } from '../api/consultas';
 import { Carregando, ErroTela } from '../ui';
 import { rotaInicial } from './rotaInicial';
+import { EH_APP } from '../nativo/plataforma';
 
 /**
  * Guardas do lado da PWA (espelham as da API, que é quem decide de verdade):
  * - login: precisa de sessão (senão /entrar);
- * - acesso: precisa de pagamento (senão /pagamento) e de onboarding feito;
+ * - acesso: precisa de pagamento (senão a trilha da amostra) e de onboarding feito;
+ * - amostra (D51): aluno com acesso ou na amostra grátis (só na web), com onboarding feito;
  * - painel (D24): admin ou superadmin (senão a casa do papel). Superadmin sem 2FA nesta
  *   sessão vai para /super/2fa; o admin não tem 2FA (P-09). O que cada papel vê dentro do
  *   painel é decidido pelo módulo do /super (e, de verdade, pela API).
@@ -20,7 +22,7 @@ export function Guarda({
   nivel,
   children,
 }: {
-  nivel: 'login' | 'acesso' | 'painel';
+  nivel: 'login' | 'acesso' | 'amostra' | 'painel';
   children: ReactNode;
 }) {
   const me = useMe();
@@ -49,8 +51,8 @@ export function Guarda({
     }
     return <>{children}</>;
   }
-  if (nivel === 'acesso') {
-    if (!u.acesso) return <Navigate to={rotaInicial(u)} replace />;
+  if (nivel === 'acesso' || nivel === 'amostra') {
+    if (!u.acesso && (nivel === 'acesso' || EH_APP || !u.amostra)) return <Navigate to={rotaInicial(u)} replace />;
     if (!u.onboardingConcluido && pathname !== '/onboarding')
       return <Navigate to="/onboarding" replace />;
   }

@@ -121,6 +121,10 @@ export function exigirGuarda(def: DefinicaoRota, req: FastifyRequest, deps: Deps
       if (!podeEstudar(u.papel)) throw falha('proibido');
       if (!temAcessoAoEstudo(u, deps.relogio.agora())) throw falha('sem_acesso');
       return;
+    case 'amostra': // D51: trilha e lições abertas ao aluno sem acesso; o limite fica em iniciarLicao/responder
+      if (!u) throw falha('nao_autenticado');
+      if (!podeEstudar(u.papel)) throw falha('proibido');
+      return;
     case 'conteudo': // D24: admin, ou superadmin com 2FA
       exigirConteudo(u);
       return;
@@ -139,7 +143,7 @@ export function exigirGuarda(def: DefinicaoRota, req: FastifyRequest, deps: Deps
  * equipe já recebeu 403 da guarda, então não há exceção por papel aqui.
  */
 async function exigirForaDeManutencao(def: DefinicaoRota, deps: Deps): Promise<void> {
-  if (def.guarda !== 'acesso') return;
+  if (def.guarda !== 'acesso' && def.guarda !== 'amostra') return;
   const { valores } = await lerConfiguracoes(deps.db, deps.config);
   if (valores.manutencao.ativa) {
     throw falha('manutencao', valores.manutencao.mensagem || undefined);

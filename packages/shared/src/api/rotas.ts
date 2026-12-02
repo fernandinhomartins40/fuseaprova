@@ -43,6 +43,7 @@ export type Guarda =
   | 'login'
   | 'aluno'
   | 'acesso'
+  | 'amostra'
   | 'conteudo'
   | 'webhook'
   | 'superadmin'
@@ -315,21 +316,21 @@ export const ROTAS = {
   concurso: rota({
     metodo: 'GET',
     caminho: '/concurso',
-    guarda: 'acesso',
+    guarda: 'amostra',
     descricao: 'Dados do concurso, status do edital e cargos.',
     resposta: cont.ConcursoResposta,
   }),
   trilha: rota({
     metodo: 'GET',
     caminho: '/trilha',
-    guarda: 'acesso',
+    guarda: 'amostra',
     descricao: 'Unidades, seções e lições com o estado do aluno.',
     resposta: cont.TrilhaResposta,
   }),
   guia: rota({
     metodo: 'GET',
     caminho: '/guia/:unidadeId',
-    guarda: 'acesso',
+    guarda: 'amostra',
     descricao: 'Dicas de todas as lições da unidade.',
     params: cont.GuiaUnidadeParams,
     resposta: cont.GuiaResposta,
@@ -339,7 +340,7 @@ export const ROTAS = {
   licaoIniciar: rota({
     metodo: 'POST',
     caminho: '/licoes/:id/iniciar',
-    guarda: 'acesso',
+    guarda: 'amostra',
     descricao: 'Sorteia as questões (5 ou 10 no desafio) e cria a sessão de estudo.',
     params: IdParams,
     resposta: est.IniciarSessaoResposta,
@@ -347,7 +348,7 @@ export const ROTAS = {
   licaoAbrirBau: rota({
     metodo: 'POST',
     caminho: '/licoes/:id/abrir-bau',
-    guarda: 'acesso',
+    guarda: 'amostra',
     descricao: 'Abre o baú (+20 gemas) quando as lições anteriores estão concluídas.',
     params: IdParams,
     resposta: est.AbrirBauResposta,
@@ -355,7 +356,7 @@ export const ROTAS = {
   sessaoResponder: rota({
     metodo: 'POST',
     caminho: '/sessoes/:id/responder',
-    guarda: 'acesso',
+    guarda: 'amostra',
     descricao: 'Responde uma questão: gabarito, explicação, XP, vidas e combo.',
     params: est.SessaoParams,
     corpo: est.ResponderEntrada,
@@ -364,7 +365,7 @@ export const ROTAS = {
   sessaoDica: rota({
     metodo: 'POST',
     caminho: '/sessoes/:id/dica',
-    guarda: 'acesso',
+    guarda: 'amostra',
     descricao: 'Gasta 5 gemas e devolve a dica da questão.',
     params: est.SessaoParams,
     corpo: est.DicaEntrada,
@@ -501,7 +502,7 @@ export const ROTAS = {
   sessaoConcluir: rota({
     metodo: 'POST',
     caminho: '/sessoes/:id/concluir',
-    guarda: 'acesso',
+    guarda: 'amostra',
     descricao: 'Fecha a sessão: resumo, ofensiva e conquistas.',
     params: est.SessaoParams,
     resposta: est.ConcluirSessaoResposta,

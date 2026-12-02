@@ -121,10 +121,15 @@ function TelaLicao({ modo }: { modo: ModoLicao }) {
       setFase(sx.dica ? 'dica' : 'questao');
       inicioQuestao.current = Date.now();
     } catch (e) {
+      // D51: a amostra grátis acabou; segue para garantir o preparatório.
+      if (e instanceof ErroApi && e.codigo === 'amostra_esgotada') {
+        navegar('/pagamento?amostra=1', { replace: true });
+        return;
+      }
       setErro(mensagemDeErro(e));
       setFase('erro');
     }
-  }, [me.data, modo, disciplina, origem, antecipar, assunto, id]);
+  }, [navegar, me.data, modo, disciplina, origem, antecipar, assunto, id]);
 
   useEffect(() => {
     if (iniciado.current || !me.data) return;
@@ -178,6 +183,10 @@ function TelaLicao({ modo }: { modo: ModoLicao }) {
         })
         .catch((e) => toast(mensagemDeErro(e), 'erro'));
     } catch (e) {
+      if (e instanceof ErroApi && e.codigo === 'amostra_esgotada') {
+        navegar('/pagamento?amostra=1', { replace: true });
+        return;
+      }
       toast(mensagemDeErro(e), 'erro');
     } finally {
       setVerificando(false);

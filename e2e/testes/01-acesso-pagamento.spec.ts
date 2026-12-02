@@ -30,13 +30,15 @@ test.describe('Acesso e pagamento Pix', () => {
     await page.getByLabel('Confirmar senha').fill('senha-forte-123');
     await expect(page.getByText('As senhas coincidem.')).toBeVisible();
     await page.getByLabel(/Li e aceito/).check();
-    await page.getByRole('button', { name: 'Criar conta e gerar o Pix' }).click();
+    await page.getByRole('button', { name: 'Criar conta e começar grátis' }).click();
 
-    // D35: sem teste grátis, a conta nova vai direto ao Pix e não estuda antes de pagar.
-    await expect(page).toHaveURL(/\/pagamento$/);
-    expect((await page.request.get('/api/trilha')).status()).toBe(402);
+    // D51: a conta nova abre a amostra grátis (trilha liberada, revisão segue paga) e o Pix só nasce no botão.
+    await expect(page).toHaveURL(/\/onboarding$/);
+    expect((await page.request.get('/api/trilha')).status()).toBe(200);
+    expect((await page.request.get('/api/revisao')).status()).toBe(402);
+    await page.goto('/pagamento');
     await expect(page.getByText('R$ 397', { exact: false }).first()).toBeVisible();
-    // D38: o Pix nasce sozinho ao abrir a tela, sem tocar em botão.
+    await page.getByRole('button', { name: 'PAGAR COM PIX' }).click();
     const qr = page.getByAltText('QR Code do Pix de R$ 397,00');
     await expect(qr).toBeVisible();
     expect(await qr.getAttribute('src')).toMatch(/^data:image\/png;base64,/);
@@ -68,27 +70,17 @@ test.describe('Acesso e pagamento Pix', () => {
     expect((await page.request.get('/api/trilha')).status()).toBe(200);
   });
 
-  test('sem pagamento: rotas de conteúdo dão 402 e a PWA manda para /pagamento', async ({ page }) => {
+  test('sem pagamento (D51): trilha na amostra; o resto dá 402 e as abas pagas mostram o convite', async ({ page }) => {
     await cadastrarViaApi(page, novaConta('semPix'));
-    for (const rota of [
-      '/api/concurso',
-      '/api/trilha',
-      '/api/revisao',
-      '/api/simulados',
-      '/api/liga',
-      '/api/perfil/estatisticas',
-      '/api/offline/pacote',
-    ]) {
+    for (const rota of ['/api/concurso', '/api/trilha']) expect((await page.request.get(rota)).status(), rota).toBe(200);
+    for (const rota of ['/api/revisao', '/api/simulados', '/api/liga', '/api/perfil/estatisticas', '/api/offline/pacote']) {
       const r = await page.request.get(rota);
       expect(r.status(), rota).toBe(402);
       const corpo = (await r.json()) as { erro: string; codigo?: string };
       expect(corpo.erro).toBeTruthy();
     }
-    for (const rota of ['/aprender', '/revisar', '/simulado', '/liga', '/perfil']) {
-      await page.goto(rota);
-      await expect(page, rota).toHaveURL(/\/pagamento$/);
-    }
-    await expect(page.getByRole('heading', { name: 'Comece sua preparação' })).toBeVisible();
+    await page.goto('/aprender');
+    await expect(page).toHaveURL(/\/onboarding$/);
   });
 
   test('webhook: token errado dá 401 e o repetido 5 vezes não duplica nada', async ({ page }) => {

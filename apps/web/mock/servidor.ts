@@ -478,6 +478,8 @@ function me() {
     acesso: u.acesso,
     acessoPago: u.acesso,
     testeAte: null,
+    // D51: amostra grátis (o mock não conta as questões; o limite real é do servidor).
+    amostra: u.acesso ? null : { usadas: 0, limite: 20 },
     avatar: { iniciais: iniciais(u.nome), cor: corDoAvatar(ID_USUARIO) },
     concurso: {
       id: CONCURSO_ID,

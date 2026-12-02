@@ -9,3 +9,11 @@ export const DURACAO_TESTE_LIBERADO_MS = 24 * 3600_000;
 export function temAcessoAoEstudo(u: { acesso: boolean; testeAte?: Date | null }, agora: Date): boolean {
   return u.acesso || (!!u.testeAte && u.testeAte > agora);
 }
+
+/**
+ * D51: amostra grátis. Sem acesso, o aluno estuda a trilha do cargo até responder esta quantidade de
+ * questões (contadas em `tentativas`). Depois, o início de lição responde 402 `amostra_esgotada`.
+ */
+export const QUESTOES_AMOSTRA = 20;
+/** Folga para terminar a lição começada antes do limite (cada lição tem até 10 questões). */
+export const FOLGA_AMOSTRA = 10;

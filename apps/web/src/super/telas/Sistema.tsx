@@ -306,6 +306,15 @@ function Configuracoes() {
                 erro={campos.suporteWhatsapp}
               />
               <CampoTexto rotulo="E-mail do suporte" type="email" value={v.suporteEmail} onChange={(e) => setV({ ...v, suporteEmail: e.target.value })} erro={campos.suporteEmail} />
+              <CampoTexto
+                rotulo="Grupo de estudos do WhatsApp (link de convite da vez)"
+                inputMode="url"
+                placeholder="https://chat.whatsapp.com/…"
+                value={v.grupoEstudos}
+                onChange={(e) => setV({ ...v, grupoEstudos: e.target.value })}
+                erro={campos.grupoEstudos}
+              />
+              <p className={a.suave}>Quando o grupo encher, cole aqui o link do próximo. O endereço fuseaprova.com.br/grupo passa a levar para ele.</p>
               <Marcar rotulo="Modo manutenção (o app mostra o aviso e bloqueia o estudo)" checked={v.manutencao.ativa} onChange={(e) => setV({ ...v, manutencao: { ...v.manutencao, ativa: e.target.checked } })} />
               <CampoArea rotulo="Mensagem da manutenção" rows={2} maxLength={300} value={v.manutencao.mensagem} onChange={(e) => setV({ ...v, manutencao: { ...v.manutencao, mensagem: e.target.value } })} />
               <Marcar rotulo="Mostrar aviso no app" checked={v.aviso.ativo} onChange={(e) => setV({ ...v, aviso: { ...v.aviso, ativo: e.target.checked } })} />

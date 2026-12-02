@@ -62,7 +62,13 @@ export const MENU: GrupoMenu[] = [
   { grupo: 'Conta Asaas', itens: [{ para: 'asaas', rotulo: 'Conta Asaas', icone: 'asaas' }] },
   { grupo: 'Usuários', itens: [{ para: 'usuarios', rotulo: 'Usuários', icone: 'usuarios' }] },
   { grupo: 'Equipe', itens: [{ para: 'equipe', rotulo: 'Equipe', icone: 'equipe' }] },
-  { grupo: 'Comunicação', itens: [{ para: 'comunicacao', rotulo: 'Comunicação', icone: 'comunicacao' }] },
+  {
+    grupo: 'Comunicação',
+    itens: [
+      { para: 'comunicacao', rotulo: 'Comunicação', icone: 'comunicacao' },
+      { para: 'concurso-cultural', rotulo: 'Concurso cultural', icone: 'comunicacao' },
+    ],
+  },
   GRUPO_CONTEUDO,
   {
     grupo: 'Sistema',
@@ -99,6 +105,7 @@ const NAV_CELULAR: Record<'superadmin' | 'admin', NavCelular> = {
           { para: 'precos', rotulo: 'Preços e cupons', icone: 'pagamentos' },
           { para: 'equipe', rotulo: 'Equipe', icone: 'equipe' },
           { para: 'comunicacao', rotulo: 'Comunicação', icone: 'comunicacao' },
+          { para: 'concurso-cultural', rotulo: 'Concurso cultural', icone: 'comunicacao' },
           { para: 'webhooks', rotulo: 'Webhooks', icone: 'webhooks' },
           { para: 'sistema', rotulo: 'Sistema', icone: 'sistema' },
           { para: 'auditoria', rotulo: 'Auditoria', icone: 'auditoria' },

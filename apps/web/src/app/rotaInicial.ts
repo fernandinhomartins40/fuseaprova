@@ -10,5 +10,6 @@ export function rotaInicial(u: { papel: string; acesso: boolean }): string {
   if (EH_APP) return u.acesso ? '/aprender' : '/acesso';
   if (u.papel === 'superadmin') return '/super';
   if (podeGerirConteudo(u.papel)) return '/super/conteudo';
-  return u.acesso ? '/aprender' : '/pagamento';
+  // D51: sem pagar, o aluno estuda a amostra grátis na trilha.
+  return '/aprender';
 }

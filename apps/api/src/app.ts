@@ -231,14 +231,13 @@ export async function criarApp(opcoes: OpcoesApp): Promise<FastifyInstance> {
     }
   });
 
-  // Imagens dos enunciados (upload do admin). D24: para o aluno com acesso e para a equipe de
+  // Imagens dos enunciados (upload do admin). D24/D51: para o aluno (com acesso ou na amostra) e para a equipe de
   // conteúdo (admin, ou superadmin com 2FA), que precisa vê-las na curadoria.
   app.get<{ Params: { nome: string } }>('/api/arquivos/uploads/:nome', async (req, reply) => {
     const u = req.usuario;
     if (!u) throw new ErroHttp('nao_autenticado');
     if (podeGerirConteudo(u.papel)) exigirConteudo(u);
     else if (!podeEstudar(u.papel)) throw new ErroHttp('proibido');
-    else if (!temAcessoAoEstudo(u, deps.relogio.agora())) throw new ErroHttp('sem_acesso');
     const nome = req.params.nome;
     if (!/^[0-9a-f-]{36}\.(png|jpg|webp|gif)$/.test(nome)) throw new ErroHttp('nao_encontrado');
     try {
@@ -259,6 +258,7 @@ export async function criarApp(opcoes: OpcoesApp): Promise<FastifyInstance> {
     if (!u) throw new ErroHttp('nao_autenticado');
     if (podeGerirConteudo(u.papel)) exigirConteudo(u);
     else if (!podeEstudar(u.papel)) throw new ErroHttp('proibido');
+    // D51: a amostra grátis não inclui as videoaulas.
     else if (!temAcessoAoEstudo(u, deps.relogio.agora())) throw new ErroHttp('sem_acesso');
     const slug = req.params.slug;
     if (!SlugVideoaula.safeParse(slug).success) throw new ErroHttp('nao_encontrado');

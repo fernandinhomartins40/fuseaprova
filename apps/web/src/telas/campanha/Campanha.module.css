@@ -1,0 +1,137 @@
+/* D51: páginas públicas da campanha (bio, grupo, concurso cultural): visual do app, coluna de celular. */
+.tela {
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  padding: calc(18px + env(safe-area-inset-top)) 20px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.topo {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+}
+.selo {
+  font-size: 13px;
+  font-weight: 900;
+  color: var(--fa-petroleo);
+  background: var(--fa-turquesa-soft);
+  border-radius: 999px;
+  padding: 5px 14px;
+}
+.titulo {
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.1;
+  text-align: center;
+  text-wrap: balance;
+}
+.destaque {
+  color: var(--fa-laranja);
+}
+.sub {
+  text-align: center;
+  color: var(--fa-ink-2);
+  font-size: 16px;
+  font-weight: 700;
+}
+.capi {
+  display: flex;
+  justify-content: center;
+}
+.botoes {
+  display: grid;
+  gap: 12px;
+}
+.botaoLink {
+  display: block;
+  padding: 16px;
+  border-radius: var(--fa-r-lg, 16px);
+  background: #1faa53;
+  box-shadow: 0 4px 0 #157a3b;
+  color: #fff;
+  font-weight: 900;
+  font-size: 17px;
+  text-align: center;
+  text-decoration: none;
+}
+.lista {
+  display: grid;
+  gap: 10px;
+  margin: 6px 0 0;
+  padding: 16px;
+  list-style: none;
+  border-radius: var(--fa-r-2xl);
+  border: 1.5px solid var(--fa-line);
+  background: #fff;
+}
+.lista li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+}
+.check {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--fa-laranja);
+  color: #fff;
+  flex: none;
+}
+.nota {
+  font-size: 14px;
+  color: var(--fa-ink-2);
+  text-align: center;
+}
+.passos {
+  display: grid;
+  gap: 10px;
+}
+.passo {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 14px;
+  border-radius: var(--fa-r-xl, 18px);
+  background: #fff;
+  border: 1.5px solid var(--fa-line);
+}
+.numero {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  background: var(--fa-petroleo);
+  color: #fff;
+  font-weight: 900;
+}
+.regulamento {
+  padding: 16px;
+  border-radius: var(--fa-r-2xl);
+  background: var(--fa-marfim, #faf6ef);
+  font-size: 14.5px;
+}
+.regulamento h2 {
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+.regulamento ol {
+  display: grid;
+  gap: 8px;
+  padding-left: 18px;
+}
+.legal {
+  margin-top: auto;
+  padding-top: 10px;
+  font-size: 12px;
+  color: var(--fa-ink-2);
+  text-align: center;
+}

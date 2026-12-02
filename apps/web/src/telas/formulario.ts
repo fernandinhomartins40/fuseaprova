@@ -18,8 +18,8 @@ export function rotaDoProximo(p: ProximoPasso): string {
   if (EH_APP)
     return p === 'pagamento' ? '/acesso' : p === 'onboarding' ? '/onboarding' : '/aprender';
   switch (p) {
-    case 'pagamento':
-      return '/pagamento';
+    case 'pagamento': // D51: a amostra grátis abre a trilha (a guarda leva ao onboarding antes)
+      return '/aprender';
     case 'onboarding':
       return '/onboarding';
     case 'conteudo':

@@ -33,6 +33,7 @@ export const CODIGOS_ERRO = {
   nao_autenticado: 401,
   webhook_token_invalido: 401,
   sem_acesso: 402,
+  amostra_esgotada: 402,
   proibido: 403,
   nao_encontrado: 404,
   conta_existente: 409,
@@ -71,6 +72,7 @@ export const MENSAGENS_ERRO: Record<CodigoErro, string> = {
   webhook_token_invalido: 'Token do webhook inválido.',
   // Sem citar pagamento: o app nativo também mostra esta mensagem (regras das lojas, D20 e D32).
   sem_acesso: 'Seu acesso não está ativo.',
+  amostra_esgotada: 'Você terminou as questões grátis. Garanta o preparatório para continuar.',
   proibido: 'Você não tem permissão para isso.',
   nao_encontrado: 'Não encontramos o que você procurou.',
   conta_existente: 'Já existe uma conta com este e-mail ou CPF. Entre com sua senha.',
