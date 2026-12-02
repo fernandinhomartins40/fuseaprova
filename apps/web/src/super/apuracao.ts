@@ -1,10 +1,11 @@
 /**
- * D51: apuração do concurso cultural do Instagram. Lê o texto colado dos comentários do post e confere
- * as regras (3 perfis diferentes marcados, sem marcar a si mesmo nem o promotor, 1 participação por pessoa).
+ * D51: apuração do sorteio do Instagram. Lê o texto colado dos comentários do post e conta as chances:
+ * cada comentário que marca 3 perfis diferentes vale 1 chance, e a mesma pessoa não pode repetir um
+ * perfil que já marcou em outro comentário. Não vale marcar a si mesmo nem o perfil do promotor.
  * Funciona só no navegador: o Instagram não entrega comentários nem reposts sem um app aprovado pela Meta.
  */
 
-export type Participacao = { usuario: string; texto: string; marcados: string[]; valida: boolean; motivo: string | null };
+export type Participante = { usuario: string; chances: number; marcados: string[]; recusados: string[] };
 
 const PERFIL = /^@?([a-z0-9._]{1,30})$/i;
 // Linhas que o Instagram mistura no texto copiado (tempo, curtidas, botões).
@@ -25,20 +26,41 @@ export function lerComentarios(bruto: string): { usuario: string; texto: string 
   return saida.filter((c) => c.texto);
 }
 
-export function apurar(bruto: string, promotor: string): Participacao[] {
+export function apurar(bruto: string, promotor: string): Participante[] {
   const prom = promotor.replace(/^@/, '').toLowerCase();
-  const vistos = new Map<string, Participacao>();
+  const por = new Map<string, Participante>();
   for (const c of lerComentarios(bruto)) {
     if (c.usuario === prom) continue;
-    const marcados = [...new Set([...c.texto.matchAll(/@([a-z0-9._]{1,30})/gi)].map((m) => m[1]!.toLowerCase().replace(/\.$/, '')))].filter(
-      (m) => m !== c.usuario && m !== prom,
+    const p = por.get(c.usuario) ?? { usuario: c.usuario, chances: 0, marcados: [], recusados: [] };
+    por.set(c.usuario, p);
+    const novos = [...new Set([...c.texto.matchAll(/@([a-z0-9._]{1,30})/gi)].map((m) => m[1]!.toLowerCase().replace(/\.$/, '')))].filter(
+      (m) => m !== c.usuario && m !== prom && !p.marcados.includes(m),
     );
-    const resposta = c.texto.replace(/@[a-z0-9._]+/gi, '').trim();
-    const motivo = marcados.length < 3 ? `marcou ${marcados.length} perfil(is) diferente(s); precisa de 3` : resposta.length < 10 ? 'sem resposta à pergunta' : null;
-    const p: Participacao = { usuario: c.usuario, texto: c.texto, marcados, valida: !motivo, motivo };
-    const antes = vistos.get(c.usuario);
-    // 1 participação por pessoa: vale o primeiro comentário válido.
-    if (!antes || (!antes.valida && p.valida)) vistos.set(c.usuario, p);
+    if (novos.length >= 3) {
+      p.chances += 1;
+      p.marcados.push(...novos);
+    } else {
+      p.recusados.push(c.texto);
+    }
   }
-  return [...vistos.values()];
+  return [...por.values()];
+}
+
+/** Sorteia `n` pessoas diferentes, com peso pelas chances. `aleatorio` devolve um número em [0, 1). */
+export function sortear(lista: { usuario: string; chances: number }[], n: number, aleatorio: () => number): string[] {
+  const urna = lista.flatMap((p) => Array.from({ length: p.chances }, () => p.usuario));
+  const ganhadores: string[] = [];
+  while (ganhadores.length < n) {
+    const restantes = urna.filter((u) => !ganhadores.includes(u));
+    if (!restantes.length) break;
+    ganhadores.push(restantes[Math.floor(aleatorio() * restantes.length)]!);
+  }
+  return ganhadores;
+}
+
+/** Aleatório criptográfico do navegador (o sorteio não pode ser previsível). */
+export function aleatorioSeguro(): number {
+  const v = new Uint32Array(1);
+  crypto.getRandomValues(v);
+  return v[0]! / 2 ** 32;
 }

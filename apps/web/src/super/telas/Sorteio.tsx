@@ -1,0 +1,169 @@
+/**
+ * /super/sorteio (D51): apuração e sorteio dos 3 acessos do Instagram.
+ * Tudo fica neste navegador (localStorage): cola os comentários do post, a tela conta as chances
+ * (1 por comentário com 3 perfis novos), a equipe marca quem repostou nos Stories (conferido nas
+ * menções) e o sorteio sai com aleatório criptográfico, numa roleta em tela cheia para gravar ou live.
+ */
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { Botao, CampoArea, CampoTexto, Marcar, Selo, estilos as a } from '../../admin/componentes/ui';
+import { Confete } from '../../ui';
+import { Pagina } from '../componentes';
+import { aleatorioSeguro, apurar, sortear } from '../apuracao';
+import s from './Sorteio.module.css';
+
+const CHAVE = 'fuse-sorteio';
+const PREMIOS = 3;
+type Salvo = { colado: string; promotor: string; repost: string[]; ganhadores: string[] };
+const VAZIO: Salvo = { colado: '', promotor: '@fuseaprova', repost: [], ganhadores: [] };
+
+function ler(): Salvo {
+  try {
+    return { ...VAZIO, ...(JSON.parse(localStorage.getItem(CHAVE) ?? '{}') as Partial<Salvo>) };
+  } catch {
+    return VAZIO;
+  }
+}
+
+export default function Sorteio() {
+  const [d, setD] = useState<Salvo>(ler);
+  const [roleta, setRoleta] = useState(false);
+  useEffect(() => {
+    try {
+      localStorage.setItem(CHAVE, JSON.stringify(d));
+    } catch {
+      /* sem armazenamento: segue só na memória */
+    }
+  }, [d]);
+  const lista = useMemo(() => apurar(d.colado, d.promotor), [d.colado, d.promotor]);
+  const comChance = lista.filter((p) => p.chances > 0);
+  const aptos = comChance.filter((p) => d.repost.includes(p.usuario));
+  const totalChances = aptos.reduce((t, p) => t + p.chances, 0);
+  const alternarRepost = (u: string) => setD((x) => ({ ...x, repost: x.repost.includes(u) ? x.repost.filter((v) => v !== u) : [...x.repost, u] }));
+  const todos = () => setD((x) => ({ ...x, repost: comChance.map((p) => p.usuario) }));
+
+  function sortearAgora() {
+    setD((x) => ({ ...x, ganhadores: sortear(aptos, PREMIOS, aleatorioSeguro) }));
+    setRoleta(true);
+  }
+
+  return (
+    <Pagina titulo="Sorteio" subtitulo="Sorteio dos 3 acessos no Instagram: cole os comentários do post, marque quem repostou nos Stories e sorteie.">
+      <div className={s.grade}>
+        <section className={s.item} aria-label="Comentários">
+          <CampoTexto rotulo="Perfil do promotor (fica fora do sorteio)" value={d.promotor} onChange={(e) => setD({ ...d, promotor: e.target.value })} />
+          <CampoArea
+            rotulo="Comentários do post (copie todos no Instagram e cole aqui)"
+            ajuda='Aceita "usuario: comentário" por linha ou o texto copiado direto do Instagram (nome numa linha, comentário embaixo).'
+            rows={10}
+            value={d.colado}
+            onChange={(e) => setD({ ...d, colado: e.target.value })}
+          />
+          <p className={a.suave}>
+            {lista.length} pessoas comentaram · {comChance.length} com chance · {aptos.length} aptas (repostaram) · {totalChances} chances na urna
+          </p>
+          {comChance.length ? (
+            <Botao pequeno onClick={todos}>
+              Marcar o repost de todos (só se você conferiu)
+            </Botao>
+          ) : null}
+        </section>
+
+        <section aria-label="Participantes">
+          <ul className={s.lista}>
+            {lista.map((p) => (
+              <li key={p.usuario} className={`${s.item} ${p.chances ? '' : s.fora}`}>
+                <div className={s.cabeca}>
+                  <strong>@{p.usuario}</strong>
+                  {p.chances ? <Selo tom="sucesso">{p.chances === 1 ? '1 chance' : `${p.chances} chances`}</Selo> : <Selo tom="aviso">não marcou 3 perfis novos</Selo>}
+                  {d.ganhadores.includes(p.usuario) ? <Selo tom="info">Sorteado</Selo> : null}
+                </div>
+                {p.marcados.length ? <p className={s.texto}>Marcou: {p.marcados.map((m) => `@${m}`).join(' ')}</p> : null}
+                {p.chances ? <Marcar rotulo="Repostou nos Stories (conferido nas menções)" checked={d.repost.includes(p.usuario)} onChange={() => alternarRepost(p.usuario)} /> : null}
+              </li>
+            ))}
+          </ul>
+        </section>
+      </div>
+
+      <div className={s.rodape}>
+        <p className={a.suave}>O sorteio usa o aleatório criptográfico do navegador. Cada chance é um bilhete na urna, e a mesma pessoa não ganha duas vezes.</p>
+        <Botao variante="primario" disabled={aptos.length === 0} onClick={sortearAgora}>
+          Sortear os {PREMIOS} ganhadores
+        </Botao>
+        {d.ganhadores.length ? <Botao onClick={() => setRoleta(true)}>Ver a roleta de novo</Botao> : null}
+        <Botao onClick={() => window.confirm('Apagar a apuração deste navegador?') && setD(VAZIO)}>Limpar</Botao>
+      </div>
+      {d.ganhadores.length ? (
+        <p className={s.resultado}>
+          Ganhadores: {d.ganhadores.map((g, i) => `${i + 1}º @${g}`).join(' · ')}
+        </p>
+      ) : null}
+
+      {roleta ? <Roleta nomes={aptos.map((p) => p.usuario)} ganhadores={d.ganhadores} aoFechar={() => setRoleta(false)} /> : null}
+    </Pagina>
+  );
+}
+
+/** Roleta em tela cheia: os nomes correm rápido e freiam até parar no sorteado, um prêmio por toque. */
+function Roleta({ nomes, ganhadores, aoFechar }: { nomes: string[]; ganhadores: string[]; aoFechar: () => void }) {
+  const [rodada, setRodada] = useState(0); // quantos já foram revelados
+  const [girando, setGirando] = useState(false);
+  const [nome, setNome] = useState('???');
+  const timer = useRef<number | null>(null);
+  const fim = rodada >= ganhadores.length && !girando;
+
+  function girar() {
+    if (girando || rodada >= ganhadores.length) return;
+    setGirando(true);
+    const alvo = ganhadores[rodada]!;
+    const passos = 34;
+    let k = 0;
+    const passo = () => {
+      k += 1;
+      if (k >= passos) {
+        setNome(alvo);
+        setGirando(false);
+        setRodada((r) => r + 1);
+        return;
+      }
+      setNome(nomes[Math.floor(Math.random() * nomes.length)] ?? alvo);
+      // freia como objeto real: o intervalo cresce no fim
+      timer.current = window.setTimeout(passo, 40 + 520 * (k / passos) ** 3);
+    };
+    passo();
+  }
+  useEffect(() => () => void (timer.current && window.clearTimeout(timer.current)), []);
+  useEffect(() => {
+    const tecla = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') aoFechar();
+      if (e.key === ' ' || e.key === 'Enter') girar();
+    };
+    window.addEventListener('keydown', tecla);
+    return () => window.removeEventListener('keydown', tecla);
+  });
+
+  return (
+    <div className={s.palco} role="dialog" aria-modal="true" aria-label="Sorteio" onClick={girar}>
+      <div className={s.luz} aria-hidden="true" />
+      <p className={s.sobre}>SORTEIO · 3 ACESSOS AO PREPARATÓRIO · FUSE APROVA</p>
+      <h2 className={s.manchete}>{fim ? 'Parabéns aos ganhadores!' : girando ? 'Sorteando…' : `${rodada + 1}º acesso`}</h2>
+      {!fim ? (
+        <div className={`${s.visor} ${girando ? s.girando : ''}`} aria-live="polite">
+          @{nome}
+        </div>
+      ) : null}
+      <ol className={s.podio}>
+        {ganhadores.slice(0, rodada).map((g, i) => (
+          <li key={g} className={`${s.vencedor} ${i === rodada - 1 && !fim ? s.novo : ''}`}>
+            <span className={s.lugar}>{i + 1}º</span>
+            <span className={s.nome}>@{g}</span>
+          </li>
+        ))}
+      </ol>
+      {fim ? <Confete duracaoMs={4000} /> : !girando ? <p className={s.dica}>Toque na tela (ou espaço) para sortear</p> : null}
+      <button type="button" className={s.fechar} onClick={(e) => (e.stopPropagation(), aoFechar())}>
+        Fechar
+      </button>
+    </div>
+  );
+}

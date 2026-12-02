@@ -7,10 +7,10 @@ import s from './Campanha.module.css';
 
 /**
  * D51: páginas públicas da campanha de dezembro (sem login, só na web):
- * /links (página da bio), /grupo (leva ao grupo de estudos da vez) e /concurso-cultural (regulamento).
+ * /links (página da bio), /grupo (leva ao grupo de estudos da vez) e /sorteio (regras do sorteio).
  */
 
-/** Data do resultado do concurso cultural (São Paulo). */
+/** Data do sorteio (São Paulo). */
 export const RESULTADO_CONCURSO = '10/12/2026';
 export const PERFIL_INSTAGRAM = '@fuseaprova';
 const TAGS = 'Concurso da Prefeitura de Palmital';
@@ -51,8 +51,8 @@ export function Links() {
             ENTRAR NO GRUPO DE ESTUDOS
           </Botao3D>
         ) : null}
-        <Botao3D variante="laranja" onClick={() => navegar('/concurso-cultural')}>
-          CONCURSO CULTURAL: 3 ACESSOS
+        <Botao3D variante="laranja" onClick={() => navegar('/sorteio')}>
+          SORTEIO: 3 ACESSOS
         </Botao3D>
         <Botao3D variante="claro" onClick={() => navegar('/entrar')}>
           JÁ TENHO CONTA
@@ -107,17 +107,16 @@ export function Grupo() {
   );
 }
 
-/** /concurso-cultural: regulamento (concurso cultural, sem sorteio: vence a melhor resposta). */
-export function ConcursoCultural() {
+/** /sorteio: regras do sorteio dos 3 acessos (resultado ao vivo no Instagram). */
+export function Sorteio() {
   const navegar = useNavigate();
   return (
-    <Moldura titulo={<>Concurso cultural: <span className={s.destaque}>3 acessos ao preparatório</span></>} sub={`Resultado em ${RESULTADO_CONCURSO}, no Instagram ${PERFIL_INSTAGRAM}.`}>
+    <Moldura titulo={<>Sorteio: <span className={s.destaque}>3 acessos ao preparatório</span></>} sub={`Sorteio em ${RESULTADO_CONCURSO}, ao vivo no Instagram ${PERFIL_INSTAGRAM}.`}>
       <section className={s.passos} aria-label="Como participar">
         {[
           ['Siga', `o perfil ${PERFIL_INSTAGRAM} no Instagram.`],
-          ['Responda', 'nos comentários do post do concurso: "Por que você quer passar no concurso de Palmital?"'],
-          ['Marque 3 amigos', 'diferentes no mesmo comentário (perfis reais, sem repetir).'],
-          ['Reposte nos Stories', `o vídeo do concurso marcando ${PERFIL_INSTAGRAM}, com o seu perfil aberto até o resultado.`],
+          ['Marque 3 amigos', 'diferentes num comentário do post do sorteio. Cada comentário com 3 amigos novos vale mais uma chance.'],
+          ['Reposte nos Stories', `o vídeo do sorteio marcando ${PERFIL_INSTAGRAM}, com o seu perfil aberto até o sorteio.`],
         ].map(([t, d], i) => (
           <div key={t} className={s.passo}>
             <span className={s.numero}>{i + 1}</span>
@@ -128,16 +127,15 @@ export function ConcursoCultural() {
         ))}
       </section>
       <section className={s.regulamento} aria-labelledby="reg">
-        <h2 id="reg">Regulamento</h2>
+        <h2 id="reg">Regras</h2>
         <ol>
-          <li>Promotor: Fuse Aprova (fuseaprova.com.br). Período de participação: da publicação do post até 09/12/2026, às 23h59 (horário de Brasília).</li>
-          <li>É um concurso cultural, de caráter exclusivamente recreativo e cultural: não há sorteio nem compra obrigatória. Vencem as 3 respostas mais criativas e originais à pergunta "Por que você quer passar no concurso de Palmital?".</li>
-          <li>Cada pessoa participa com 1 comentário. Comentários repetidos, copiados, ofensivos ou de perfis falsos são desconsiderados.</li>
-          <li>Para valer, o comentário precisa marcar 3 perfis diferentes, e o participante precisa seguir o perfil e repostar o vídeo nos Stories marcando {PERFIL_INSTAGRAM}. A repostagem é conferida pela equipe nos finalistas.</li>
-          <li>A comissão julgadora da equipe Fuse Aprova escolhe as respostas por criatividade, originalidade e clareza. A decisão é final.</li>
-          <li>Prêmio: 1 acesso completo ao preparatório do concurso da Prefeitura de Palmital para cada um dos 3 vencedores, pessoal e intransferível, sem troca por dinheiro. Quem já tiver comprado e vencer recebe o valor pago de volta.</li>
-          <li>Resultado em {RESULTADO_CONCURSO} no Instagram {PERFIL_INSTAGRAM}. Os vencedores são avisados por mensagem direta e têm 3 dias para responder; sem resposta, a vaga passa para a próxima resposta escolhida.</li>
-          <li>Os dados dos vencedores (nome, e-mail, CPF e celular) servem só para liberar o acesso, conforme a Política de privacidade.</li>
+          <li>Promotor: Fuse Aprova (fuseaprova.com.br). Participação: da publicação do post até 09/12/2026, às 23h59 (horário de Brasília). Participação gratuita, sem compra.</li>
+          <li>Cada comentário que marca 3 perfis reais e diferentes vale 1 chance. Não vale repetir um perfil que você já marcou, marcar a si mesmo, nem perfis falsos.</li>
+          <li>Para concorrer, é preciso seguir o perfil e repostar o vídeo nos Stories marcando {PERFIL_INSTAGRAM}. A repostagem é conferida pela equipe.</li>
+          <li>Sorteio em {RESULTADO_CONCURSO}, ao vivo, por sistema com aleatório criptográfico. A mesma pessoa não ganha duas vezes.</li>
+          <li>Prêmio: 1 acesso completo ao preparatório do concurso da Prefeitura de Palmital para cada um dos 3 sorteados, pessoal e intransferível, sem troca por dinheiro. Quem já tiver comprado e for sorteado recebe o valor pago de volta.</li>
+          <li>Os sorteados são avisados por mensagem direta e têm 3 dias para responder; sem resposta, é feito um novo sorteio para aquela vaga.</li>
+          <li>Os dados dos sorteados (nome, e-mail, CPF e celular) servem só para liberar o acesso, conforme a Política de privacidade.</li>
           <li>Esta ação não é patrocinada, endossada, administrada nem associada ao Instagram ou à Meta. O Fuse Aprova não tem vínculo com a FAU-Unicentro nem com a Prefeitura de Palmital.</li>
         </ol>
       </section>

@@ -66,7 +66,7 @@ export const MENU: GrupoMenu[] = [
     grupo: 'Comunicação',
     itens: [
       { para: 'comunicacao', rotulo: 'Comunicação', icone: 'comunicacao' },
-      { para: 'concurso-cultural', rotulo: 'Concurso cultural', icone: 'comunicacao' },
+      { para: 'sorteio', rotulo: 'Sorteio', icone: 'comunicacao' },
     ],
   },
   GRUPO_CONTEUDO,
@@ -105,7 +105,7 @@ const NAV_CELULAR: Record<'superadmin' | 'admin', NavCelular> = {
           { para: 'precos', rotulo: 'Preços e cupons', icone: 'pagamentos' },
           { para: 'equipe', rotulo: 'Equipe', icone: 'equipe' },
           { para: 'comunicacao', rotulo: 'Comunicação', icone: 'comunicacao' },
-          { para: 'concurso-cultural', rotulo: 'Concurso cultural', icone: 'comunicacao' },
+          { para: 'sorteio', rotulo: 'Sorteio', icone: 'comunicacao' },
           { para: 'webhooks', rotulo: 'Webhooks', icone: 'webhooks' },
           { para: 'sistema', rotulo: 'Sistema', icone: 'sistema' },
           { para: 'auditoria', rotulo: 'Auditoria', icone: 'auditoria' },

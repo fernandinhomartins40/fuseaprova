@@ -35,7 +35,7 @@ const Revisar = lazy(() => import('../telas/Revisar'));
 import { SoAssinantes } from '../telas/Amostra';
 const Links = lazy(() => import('../telas/campanha/Campanha').then((m) => ({ default: m.Links })));
 const Grupo = lazy(() => import('../telas/campanha/Campanha').then((m) => ({ default: m.Grupo })));
-const ConcursoCultural = lazy(() => import('../telas/campanha/Campanha').then((m) => ({ default: m.ConcursoCultural })));
+const Sorteio = lazy(() => import('../telas/campanha/Campanha').then((m) => ({ default: m.Sorteio })));
 const Simulado = lazy(() => import('../telas/simulado/Simulado'));
 const SimuladoProva = lazy(() => import('../telas/simulado/SimuladoProva'));
 const Redacao = lazy(() => import('../telas/redacao/Redacao'));
@@ -180,12 +180,13 @@ export function Rotas() {
         )}
         {/* D44: ferramenta do edital de Palmital, sem login; no app também (pedido do dono, 28/11). */}
         <Route path="/descubra-seu-cargo" element={<DescubraCargo />} />
-        {/* D51: campanha de dezembro (bio, grupo de estudos, concurso cultural), sem login e fora do app nativo. */}
+        {/* D51: campanha de dezembro (bio, grupo de estudos, sorteio), sem login e fora do app nativo. */}
         {!EH_APP ? (
           <>
             <Route path="/links" element={<Links />} />
             <Route path="/grupo" element={<Grupo />} />
-            <Route path="/concurso-cultural" element={<ConcursoCultural />} />
+            <Route path="/sorteio" element={<Sorteio />} />
+            <Route path="/concurso-cultural" element={<Navigate to="/sorteio" replace />} />
           </>
         ) : null}
 

@@ -156,3 +156,25 @@
     animation: none;
   }
 }
+.resultado {
+  margin-top: 12px;
+  font-weight: 800;
+}
+.visor {
+  min-width: min(720px, 92vw);
+  padding: 26px 30px;
+  border-radius: 26px;
+  background: linear-gradient(180deg, #ffffff, #eef1f7);
+  color: var(--fa-ink);
+  font-size: clamp(34px, 6vw, 64px);
+  font-weight: 900;
+  text-align: center;
+  box-shadow: 0 0 0 5px #ffc233, 0 0 80px rgba(255, 194, 51, 0.45), 0 30px 60px rgba(0, 0, 0, 0.5);
+}
+.girando {
+  filter: blur(1.2px);
+  transform: scale(0.98);
+}
+.novo {
+  box-shadow: 0 0 0 4px #ffc233, 0 24px 60px rgba(255, 194, 51, 0.45);
+}
