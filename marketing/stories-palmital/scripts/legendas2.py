@@ -14,7 +14,7 @@ import subprocess
 from saiu import EXTRAS, POSTS, RAIZ, SAIDA, TAGS, dia_pasta
 
 SEMANA = ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado', 'Domingo']
-# D51: os vídeos da campanha entram como 2º post do dia, às 19h (arquivo campanha-vNN.mp4).
+# D51: os vídeos da campanha entram como 2º post do dia, às 21h (12h e 19h são da outra campanha até 05/12) (arquivo campanha-vNN.mp4).
 QUANDO_EXTRA = {79: '02/12', 78: '03/12'}
 TOTAL = len(POSTS) + len(EXTRAS)
 
@@ -28,7 +28,7 @@ def capa(arq) -> str:
 
 capas, dias, arquivos = {}, {}, {}
 posts = [(n, dia, None, titulo, legenda, f'{dia_pasta(dia)}-v{n}.mp4') for n, dia, titulo, legenda in POSTS]
-posts += [(n, QUANDO_EXTRA[n], '19h', titulo, legenda, f'campanha-v{n}.mp4') for n, _, titulo, _, legenda in EXTRAS]
+posts += [(n, QUANDO_EXTRA[n], '21h', titulo, legenda, f'campanha-v{n}.mp4') for n, _, titulo, _, legenda in EXTRAS]
 for n, dia, hora, titulo, legenda, arq in posts:
     d, m = map(int, dia.split('/'))
     hora = hora or ('15h' if (m, d) <= (12, 5) else '12h')  # até 05/12 a outra campanha já ocupa 12h e 19h
