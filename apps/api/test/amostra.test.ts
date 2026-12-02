@@ -16,10 +16,11 @@ const cargo = async (cookie: string) => {
   await t.chamar('meAtualizar', { cookie, corpo: { cargoId: c!.id, onboardingConcluido: true } });
 };
 
-/** Grava `n` tentativas antigas para o aluno, como se ele já tivesse respondido. */
+/** Grava uma sessão antiga com `n` questões entregues ao aluno (a amostra conta as entregues). */
 async function gastar(id: string, n: number) {
   const qs = await t.db.select({ id: schema.questoes.id }).from(schema.questoes).limit(n);
-  await t.db.insert(schema.tentativas).values(qs.map((q) => ({ usuarioId: id, questaoId: q.id, resposta: 'A' as const, acertou: false })));
+  expect(qs.length).toBe(n);
+  await t.db.insert(schema.sessoesEstudo).values({ usuarioId: id, tipo: 'licao', questoes: qs.map((q) => q.id), concluidaEm: new Date() });
 }
 
 describe('amostra grátis (D51)', () => {
@@ -51,6 +52,40 @@ describe('amostra grátis (D51)', () => {
     const nova = await t.chamar('licaoIniciar', { cookie: a.cookie, params: { id: await licaoAtual(t, a.cookie) } });
     expect(nova.statusCode).toBe(402);
     expect(nova.json().codigo).toBe('amostra_esgotada');
+  });
+
+  it('abrir e abandonar lições não renova a amostra: conta as questões entregues, não as respondidas', async () => {
+    const a = await t.cadastrar();
+    await cargo(a.cookie);
+    let entregues = 0;
+    for (let i = 0; i < 20; i++) {
+      const r = await t.chamar('licaoIniciar', { cookie: a.cookie, params: { id: await licaoAtual(t, a.cookie) } });
+      if (r.statusCode === 402) break;
+      expect(r.statusCode, r.body).toBe(200);
+      entregues += r.json().questoes.length; // abandona sem responder
+    }
+    expect(entregues).toBeGreaterThanOrEqual(QUESTOES_AMOSTRA);
+    expect(entregues).toBeLessThan(QUESTOES_AMOSTRA + FOLGA_AMOSTRA);
+    expect((await t.chamar('meObter', { cookie: a.cookie })).json().amostra.usadas).toBe(entregues);
+  });
+
+  it('pedidos em paralelo no limite abrem no máximo uma lição', async () => {
+    const a = await t.cadastrar();
+    await cargo(a.cookie);
+    await gastar(a.id, QUESTOES_AMOSTRA - 1);
+    const id = await licaoAtual(t, a.cookie);
+    const rs = await Promise.all(Array.from({ length: 5 }, () => t.chamar('licaoIniciar', { cookie: a.cookie, params: { id } })));
+    expect(rs.filter((r) => r.statusCode === 200)).toHaveLength(1);
+  });
+
+  it('o guia de teoria só abre a unidade que o aluno já alcança', async () => {
+    const a = await t.cadastrar();
+    await cargo(a.cookie);
+    const trilha = (await t.chamar('trilha', { cookie: a.cookie })).json();
+    const ids: string[] = trilha.unidades.map((u: { id: string }) => u.id);
+    const codigos = await Promise.all(ids.map(async (id) => (await t.chamar('guia', { cookie: a.cookie, params: { unidadeId: id } })).statusCode));
+    expect(codigos).toContain(200);
+    if (ids.length > 1) expect(codigos).toContain(402);
   });
 
   it('responder também trava depois da folga, e quem paga segue sem limite', async () => {

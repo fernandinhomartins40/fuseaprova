@@ -5,8 +5,9 @@ import { inArray } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import type { ConcursoResposta, GuiaResposta } from '@fuse/shared/api';
 import type { Registrador } from '../http/registrar.js';
-import { existe } from '../http/erros.js';
-import { estruturaDaTrilha, montarTrilhaResposta, secaoNaTrilha, tituloDaLicao } from '../servicos/trilha.js';
+import { temAcessoAoEstudo } from '@fuse/shared';
+import { existe, falha } from '../http/erros.js';
+import { calcularTrilha, estruturaDaTrilha, montarTrilhaResposta, secaoNaTrilha, tituloDaLicao } from '../servicos/trilha.js';
 import { concursoDoUsuario } from '../servicos/usuario.js';
 import { concursoAbertoPorId, montarConcursoResposta } from '../servicos/concursos.js';
 
@@ -25,7 +26,12 @@ export function rotasConteudo(r: Registrador): void {
 
   r.rota('trilha', async ({ usuario, deps, agora }) => montarTrilhaResposta(deps.db, usuario, agora));
 
-  r.rota('guia', async ({ usuario, params, deps }): Promise<GuiaResposta> => {
+  r.rota('guia', async ({ usuario, params, deps, agora }): Promise<GuiaResposta> => {
+    // D51: na amostra grátis, só o guia da unidade que o aluno já pode abrir (o resto da teoria é do preparatório).
+    if (!temAcessoAoEstudo(usuario, agora)) {
+      const t = await calcularTrilha(deps.db, usuario);
+      if (!t || ![...t.nos.values()].some((n) => n.unidade.id === params.unidadeId && n.podeAbrir)) throw falha('amostra_esgotada');
+    }
     const estrutura = existe(await estruturaDaTrilha(deps.db, usuario));
     const x = existe(
       estrutura.unidades.find((u) => u.unidade.id === params.unidadeId),

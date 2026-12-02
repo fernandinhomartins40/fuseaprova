@@ -256,12 +256,13 @@ export async function iniciarLicao(
 ): Promise<IniciarSessaoResposta> {
   const { db } = deps;
   const c = await licaoAbrivel(db, usuario, licaoId);
-  if (!temAcessoAoEstudo(usuario, agora) && (await questoesDaAmostra(db, usuario.id)) >= QUESTOES_AMOSTRA)
-    throw falha('amostra_esgotada');
   if (c.licao.tipo === 'bau') throw falha('conflito', 'Toque no baú para abrir.');
   const tipo = c.licao.tipo === 'desafio' ? 'desafio' : 'licao';
   return db.transaction(async (tx) => {
     const u = await travarUsuario(tx, usuario.id);
+    // D51: dentro da trava do usuário, para pedidos em paralelo não abrirem várias lições com a mesma contagem.
+    if (!temAcessoAoEstudo(u, agora) && (await questoesDaAmostra(tx, u.id)) >= QUESTOES_AMOSTRA)
+      throw falha('amostra_esgotada');
     if (tipo === 'licao') {
       // Vidas não travam o treino: quem pagou estuda sem esperar recarga.
       await salvarVidas(tx, u, vidasAtuais(u, agora));

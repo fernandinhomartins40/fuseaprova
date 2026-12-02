@@ -21,7 +21,7 @@ import { contar, iso, isoOuNull, type Db } from '../util.js';
 import { licoesConcluidasHoje, ofensivaHoje } from './progresso.js';
 import { questaoVisivel } from './questoes.js';
 
-const { tentativas, usuarios, revisoes, questoes, concursos, cargos, ligasMembros } = schema;
+const { sessoesEstudo, tentativas, usuarios, revisoes, questoes, concursos, cargos, ligasMembros } = schema;
 
 export type Concurso = typeof schema.concursos.$inferSelect;
 export type Cargo = typeof schema.cargos.$inferSelect;
@@ -102,9 +102,16 @@ export async function cargoDoUsuario(db: Db, u: Pick<Usuario, 'cargoId'>): Promi
   return c ?? null;
 }
 
-/** D51: questões que o aluno já respondeu (a amostra grátis conta por aqui). */
+/**
+ * D51: questões que o servidor já entregou ao aluno (a amostra grátis conta por aqui). Conta as entregues,
+ * não as respondidas: a lição chega inteira ao aparelho, com a correção, e abandonar e abrir de novo
+ * sorteia outras; contando só as respondidas, dava para ver o banco todo sem nunca passar de 20.
+ */
 export async function questoesDaAmostra(db: Db, usuarioId: string): Promise<number> {
-  const [r] = await db.select({ n: count() }).from(tentativas).where(eq(tentativas.usuarioId, usuarioId));
+  const [r] = await db
+    .select({ n: sql<string>`coalesce(sum(cardinality(${sessoesEstudo.questoes})), 0)` })
+    .from(sessoesEstudo)
+    .where(eq(sessoesEstudo.usuarioId, usuarioId));
   return Number(r?.n ?? 0);
 }
 
