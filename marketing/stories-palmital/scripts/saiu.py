@@ -18,6 +18,7 @@ import sys
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / 'out' / 'saiu-o-concurso'
 AJUSTES = {'stability': 0.45, 'similarity_boost': 0.8, 'use_speaker_boost': True, 'speed': 1.1}
+VOZ_CAMPANHA = ('Pxxu743NJcLUqO1QxfD6', 'Isabela')  # voz comercial e elegante dos vídeos de campanha (78+)
 VOZES = [('7lu3ze7orhWaNeSPowWx', 'Lucas'), ('GDzHdQOi6jjf8zaXhCYD', 'Raquel'), ('ORgG8rwdAiMYRug8RJwR', 'Ana Alice'), ('2CECaLAGTS5NRGxgbcxr', 'Davi Andrei')]
 FECHO_A = 'Garanta o seu no link da bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital.'
 FECHO_B = 'O link tá na bio. O Fuse Aprova é o preparatório do concurso de Palmital.'
@@ -187,12 +188,12 @@ VIDEOS = [
 # Campanha da amostra grátis e do sorteio (D51, 01/12): fora do calendário diário, postar quando quiser.
 EXTRAS = [
     (78, 'campanha', 'Sorteio', {
-        'gancho': ['Sorteio no Instagram: três acessos completos ao preparatório do concurso de Palmital.'],
-        'meio': ['Pra participar: siga o perfil, marque três amigos nos comentários e reposte o vídeo nos Stories.'],
-        'app': ['E enquanto o sorteio não sai, já dá pra estudar grátis: vinte questões na trilha do seu cargo.'],
-        'oferta': ['O sorteio é no dia dez de dezembro, ao vivo. Cada comentário com três amigos novos vale mais uma chance.'],
-        'fecho': ['As regras estão no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital.']},
-     '🎁 SORTEIO: 3 acessos completos ao preparatório do concurso de Palmital!\n1️⃣ Siga o perfil\n2️⃣ Marque 3 amigos nos comentários (cada comentário com 3 amigos novos vale mais uma chance)\n3️⃣ Reposte este vídeo nos Stories marcando o perfil\nSorteio ao vivo em 10/12. Regras no link da bio. Esta ação não tem vínculo com o Instagram.'),
+        'gancho': ['Atenção, Palmital! Este é o vídeo oficial do sorteio de três acessos completos ao preparatório do concurso da Prefeitura.'],
+        'meio': ['Pra participar é simples: siga o perfil, comente neste vídeo marcando três amigos e reposte este vídeo nos seus Stories.'],
+        'app': ['E enquanto o sorteio não sai, você já pode estudar grátis: são vinte questões na trilha do seu cargo.'],
+        'oferta': ['O sorteio acontece no dia dez de dezembro, ao vivo. E cada comentário com três amigos novos vale mais uma chance.'],
+        'fecho': ['Comente agora neste vídeo. As regras estão no link da bio. O Fuse Aprova é o preparatório do concurso de Palmital.']},
+     '🎁 VÍDEO OFICIAL DO SORTEIO: 3 acessos completos ao preparatório do concurso de Palmital!\nPara participar:\n1️⃣ Siga o perfil\n2️⃣ Comente neste vídeo marcando 3 amigos (cada comentário com 3 amigos novos vale mais uma chance)\n3️⃣ Reposte este vídeo nos seus Stories marcando o perfil\n📅 Sorteio ao vivo em 10/12. Regras no link da bio. Esta ação não tem vínculo com o Instagram.'),
     (79, 'campanha', 'Estude grátis', {
         'gancho': ['Agora dá pra estudar grátis pro concurso da Prefeitura de Palmital. Sem Pix e sem cartão.'],
         'meio': ['Crie a sua conta, escolha o seu cargo e faça vinte questões no estilo da banca, com explicação.'],
@@ -227,7 +228,7 @@ def gerar() -> None:
         assert 'salário' not in texto and 'aprovad' not in texto and 'garantimos' not in texto, v
         assert ('197' in legenda) == (n <= 55), v  # R$ 197 só até 05/12
         assert ('cento e noventa e sete' in texto) == (n <= 55), v
-        voz, nome = VOZES[(i + 3) % 4]  # a roda segue a dos anteriores: 49 Lucas, 50 Raquel, 51 Ana Alice, 52 Davi…
+        voz, nome = VOZ_CAMPANHA if n >= 78 else VOZES[(i + 3) % 4]  # a roda segue a dos anteriores: 49 Lucas, 50 Raquel, 51 Ana Alice, 52 Davi…
         arq = RAIZ / 'roteiros' / f'{v}.json'
         anterior = json.loads(arq.read_text(encoding='utf-8')) if arq.exists() else {}
         roteiro = dict(voz=voz, nomeVoz=nome, modelo='eleven_v4', semente=500 + n * 7, ajustes=AJUSTES,
@@ -235,7 +236,7 @@ def gerar() -> None:
         # mantém as sementes que o confere_nome achou, nas falas que não mudaram
         velhas = {f'{c}:{i + 1}': t for c, l in anterior.get('falas', {}).items() for i, t in enumerate(l)}
         novas = {f'{c}:{i + 1}': t for c, l in falas.items() for i, t in enumerate(l)}
-        sementes = {k: x for k, x in anterior.get('sementes', {}).items() if velhas.get(k) == novas.get(k)}
+        sementes = {k: x for k, x in anterior.get('sementes', {}).items() if velhas.get(k) == novas.get(k) and anterior.get('voz') == voz}
         if sementes:
             roteiro['sementes'] = sementes
         arq.write_text(json.dumps(roteiro, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

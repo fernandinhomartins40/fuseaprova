@@ -216,11 +216,11 @@ export const VIDEOS: Record<string, Config> = {
   }, 1),
   // D51: campanha da amostra grátis e do sorteio (fora do calendário diário)
   v78: v({
-    gancho: (p) => <GTV {...p} pal={P.marinho} titulo="Sorteio, / *Palmital!*" vinheta="SORTEIO" selo="SORTEIO" manchete="Sorteio de 3 acessos ao preparatório" sub="Concurso da Prefeitura de Palmital · sorteio em 10/12" letreiro="SIGA O PERFIL   •   MARQUE 3 AMIGOS   •   REPOSTE NOS STORIES   •   SORTEIO AO VIVO EM 10/12" doc="SORTEIO" carimbo="3 ACESSOS" bloco={['SORTEIO', '3 acessos', 'ao preparatório']} dados={[['3', 'ACESSOS'], ['10/12', 'SORTEIO'], ['GRÁTIS', 'PARTICIPAR']]} />,
-    meio: (p) => <MChecklist {...p} pal={P.marinho} titulo="Como / *participar.*" painel="Para participar" tarefas={['Siga o perfil', 'Marque 3 amigos', 'Reposte nos Stories']} />,
+    gancho: (p) => <GTV {...p} pal={P.marinho} titulo="Vídeo oficial / *do sorteio!*" vinheta="SORTEIO" selo="OFICIAL" manchete="Este é o vídeo oficial do sorteio" sub="3 acessos ao preparatório do concurso de Palmital · sorteio em 10/12" letreiro="SIGA O PERFIL   •   COMENTE NESTE VÍDEO MARCANDO 3 AMIGOS   •   REPOSTE ESTE VÍDEO NOS STORIES   •   SORTEIO AO VIVO EM 10/12" doc="SORTEIO" carimbo="3 ACESSOS" bloco={['SORTEIO', '3 acessos', 'ao preparatório']} dados={[['3', 'ACESSOS'], ['10/12', 'SORTEIO'], ['GRÁTIS', 'PARTICIPAR']]} />,
+    meio: (p) => <MChecklist {...p} pal={P.marinho} titulo="Como / *participar.*" painel="Para participar" tarefas={['Siga o perfil', 'Comente marcando 3 amigos', 'Reposte este vídeo']} />,
     app: (p) => <AApp {...p} pal={P.cobalto} titulo="Estude / *grátis já.*" itens={[{ t: 'Trilha do cargo', icone: 'trilha' }, { t: '20 questões grátis', icone: 'questao' }, { t: 'Questão explicada', icone: 'explica' }]} telas={['trilha', 'licao', 'questao']} />,
     oferta: (p) => <GCalendario {...p} pal={P.vinho} titulo="Sorteio / *em 10/12.*" dia={10} faltam="10/12" legenda={'sorteio\nao vivo'} />,
-    fecho: (p) => <FPadrao {...p} manchete="Participe / *agora!*" acao="Ver as regras" paleta="azul" />,
+    fecho: (p) => <FPadrao {...p} manchete="Comente / *neste vídeo!*" acao="Ver as regras" paleta="azul" />,
   }, 2),
   v79: v({
     gancho: (p) => <TelaBloqueio {...p} titulo="Estude / *grátis.*" notifs={notifs([{ titulo: '20 questões grátis', texto: 'Na trilha do seu cargo', frac: 0.05 }, { titulo: 'Sem Pix e sem cartão', texto: 'É só criar a conta e começar', frac: 0.42 }, { titulo: 'Concurso de Palmital', texto: 'Comece hoje a se preparar', frac: 0.74 }])} />,
