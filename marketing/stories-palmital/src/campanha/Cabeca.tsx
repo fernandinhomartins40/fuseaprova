@@ -9,6 +9,8 @@ import { Manchete, Surge } from '../v8/cinema';
 // só para esse concurso, e isso tem que estar explícito em toda cena), o título centrado na mesma altura e o fecho.
 
 export const CONCURSO = 'Concurso da Prefeitura de Palmital';
+/** Texto do selo; o vídeo do grupo (v80) troca pelo Provider. */
+export const TextoSelo = React.createContext(CONCURSO);
 
 /** Selo de vidro com o pino de localização: deixa claro, em toda cena, para qual concurso é o preparatório. */
 export const SeloPalmital: React.FC<{ em: number; claro?: boolean }> = ({ em: t0, claro }) => {
@@ -35,7 +37,7 @@ export const SeloPalmital: React.FC<{ em: number; claro?: boolean }> = ({ em: t0
       }}
     >
       <Img src={staticFile('img/icone-localizacao.webp')} style={{ width: 54, height: 54 }} />
-      <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 37, letterSpacing: 1, color: claro ? cor.tinta : cor.branco, whiteSpace: 'nowrap' }}>{CONCURSO}</div>
+      <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 37, letterSpacing: 1, color: claro ? cor.tinta : cor.branco, whiteSpace: 'nowrap' }}>{React.useContext(TextoSelo)}</div>
       <div style={{ position: 'absolute', top: 0, bottom: 0, left: `${brilho}%`, width: 80, background: 'linear-gradient(90deg, transparent, rgba(255,255,255,0.45), transparent)', transform: 'skewX(-20deg)' }} />
     </div>
   );
