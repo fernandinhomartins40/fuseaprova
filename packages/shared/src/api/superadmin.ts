@@ -1296,12 +1296,3 @@ export const JOBS_WORKER = [
   },
 ] as const;
 export type NomeJobWorker = (typeof JOBS_WORKER)[number]['nome'];
-
-/** D51: comentários do post do sorteio, lidos pela API oficial do Instagram da conta da marca. */
-export const SorteioComentariosEntrada = z.object({
-  link: z
-    .string()
-    .trim()
-    .regex(/instagram\.com\/(?:[\w.]+\/)?(?:p|reel|tv)\/[\w-]+/i, 'Cole o link de uma publicação do Instagram.'),
-});
-export const SorteioComentariosResposta = z.object({ texto: z.string(), comentarios: z.number().int() });

@@ -27,8 +27,6 @@ export interface Config {
   velomail: { apiKey: string; url: string };
   /** D44: IA da ferramenta pública do edital (Fusai, formato OpenAI). Sem chave, a IA fica desligada. */
   fusai: { apiKey: string; baseUrl: string; modelo: string };
-  /** D51: token da API do Instagram da conta da marca (comentários do sorteio). */
-  instagramToken: string;
   vapid: { publica: string; privada: string; assunto: string };
   arquivosDir: string;
   /** D41: o nginx entrega as videoaulas (X-Accel-Redirect); sem isso, o Node envia o arquivo. */
@@ -88,7 +86,6 @@ export function lerConfig(env: NodeJS.ProcessEnv = process.env): Config {
       baseUrl: (env.FUSAI_BASE_URL ?? 'https://api.fusai.com.br/v1').replace(/\/+$/, ''),
       modelo: env.FUSAI_MODELO ?? 'fuse/deepseek-chat',
     },
-    instagramToken: env.INSTAGRAM_TOKEN ?? '',
     vapid: {
       publica: env.VAPID_PUBLIC_KEY ?? '',
       privada: env.VAPID_PRIVATE_KEY ?? '',

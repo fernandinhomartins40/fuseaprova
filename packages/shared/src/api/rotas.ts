@@ -1035,15 +1035,6 @@ export const ROTAS = {
     resposta: sa.ConfigPublicaResposta,
   }),
 
-  superSorteioComentarios: rota({
-    metodo: 'POST',
-    caminho: '/super/sorteio/comentarios',
-    guarda: 'superadmin',
-    descricao: 'Lê os comentários de um post do Instagram da marca pela API oficial (D51).',
-    corpo: sa.SorteioComentariosEntrada,
-    resposta: sa.SorteioComentariosResposta,
-    limite: { max: 20, janelaMs: 15 * MIN, por: 'usuario' },
-  }),
   super2faStatus: rota({
     metodo: 'GET',
     caminho: '/super/2fa',
