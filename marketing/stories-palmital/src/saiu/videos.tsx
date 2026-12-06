@@ -58,7 +58,7 @@ export const VIDEOS: Record<string, Config> = {
     gancho: (p) => <GTV {...p} pal={P.marinho} titulo="Atenção, / *Palmital!*" vinheta="ATENÇÃO" selo="ATÉ 21/12" manchete="Valor promocional até 21/12" sub="Fuse Aprova por R$ 197 · em até 6x sem juros" letreiro="VALOR PROMOCIONAL ATÉ 21/12   •   DEPOIS, R$ 297   •   INSCRIÇÕES ATÉ 27/12   •   PROVA EM 21/02" doc="OFERTA" carimbo="ATÉ 21/12" bloco={['PREPARATÓRIO', 'Fuse', 'Aprova']} />,
     meio: (p) => <MChecklist {...p} pal={P.marinho} titulo="Sua lista / *de hoje.*" painel="Para hoje" tarefas={['Escolher o seu cargo', 'Garantir o preparatório', 'Começar a trilha hoje']} />,
     app: (p) => <AApp {...p} pal={P.marinho} titulo="Você leva / *tudo isso.*" modo="direita" itens={[{ t: 'Trilha do cargo', icone: 'trilha' }, { t: 'Simulados', icone: 'simulado' }, { t: 'Questão explicada', icone: 'explica' }]} telas={['trilha', 'simulado', 'questao']} />,
-    oferta: (p) => <OHoje {...p} pal={P.marinho} titulo="Só até / *21/12.*" preco={P197} palavra="ATÉ 21/12" pilula="Depois: R$ 297" />,
+    oferta: (p) => <OHoje {...p} pal={P.marinho} titulo="Só até / *21/12.*" preco={P197} palavra="21/12" pilula="Depois: R$ 297" />,
     fecho: (p) => <FPadrao {...p} manchete="Garanta / *até 21/12.*" acao="Garantir por R$ 197" paleta="azul" />,
   }, 3),
   v56: v({
