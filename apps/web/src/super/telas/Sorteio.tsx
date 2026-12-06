@@ -1,6 +1,6 @@
 /**
  * /super/sorteio (D51): apuração e sorteio dos 3 acessos do Instagram.
- * Tudo fica neste navegador (localStorage): cola os comentários do post, a tela conta as chances
+ * Tudo fica neste navegador (localStorage): cola os comentários do post (o favorito "Copiar comentários" lê todos no instagram.com), a tela conta as chances
  * (1 por comentário com 3 perfis novos), a equipe marca quem repostou nos Stories (conferido nas
  * menções) e o sorteio sai com aleatório criptográfico, numa roleta em tela cheia para gravar ou live.
  */
@@ -9,6 +9,7 @@ import { Botao, CampoArea, CampoTexto, Marcar, Selo, estilos as a } from '../../
 import { Confete } from '../../ui';
 import { Pagina } from '../componentes';
 import { aleatorioSeguro, apurar, sortear } from '../apuracao';
+import { LINK_FAVORITO } from '../favorito';
 import s from './Sorteio.module.css';
 
 const CHAVE = 'fuse-sorteio';
@@ -51,8 +52,22 @@ export default function Sorteio() {
       <div className={s.grade}>
         <section className={s.item} aria-label="Comentários">
           <CampoTexto rotulo="Perfil do promotor (fica fora do sorteio)" value={d.promotor} onChange={(e) => setD({ ...d, promotor: e.target.value })} />
+          <div className={a.suave}>
+            <p>
+              <strong>Pegar todos os comentários sem copiar um por um:</strong> arraste este botão para a barra de favoritos do navegador do computador
+              (uma vez só):{' '}
+              <a
+                ref={(el) => el?.setAttribute('href', LINK_FAVORITO)}
+                onClick={(e) => e.preventDefault()}
+                style={{ padding: '4px 10px', borderRadius: 8, background: '#D9480F', color: '#fff', fontWeight: 700, textDecoration: 'none' }}
+              >
+                Copiar comentários
+              </a>
+            </p>
+            <p>Depois abra o post do sorteio no instagram.com (logado), clique no favorito, espere ler tudo, toque em "Copiar e fechar" e cole aqui embaixo.</p>
+          </div>
           <CampoArea
-            rotulo="Comentários do post (copie todos no Instagram e cole aqui)"
+            rotulo="Comentários do post (pelo favorito ou copiados à mão)"
             ajuda='Aceita "usuario: comentário" por linha ou o texto copiado direto do Instagram (nome numa linha, comentário embaixo).'
             rows={10}
             value={d.colado}
