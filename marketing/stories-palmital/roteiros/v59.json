@@ -27,10 +27,13 @@
       "No Fuse Aprova são mais de dez mil questões no estilo da banca, cada uma com explicação."
     ],
     "oferta": [
-      "O acesso completo sai por duzentos e noventa e sete reais, no Pix."
+      "Até vinte e um de dezembro, o acesso completo sai por cento e noventa e sete reais, em até seis vezes sem juros."
     ],
     "fecho": [
       "O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital."
     ]
+  },
+  "sementes": {
+    "fecho:1": 777
   }
 }

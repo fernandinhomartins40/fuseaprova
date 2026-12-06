@@ -23,13 +23,13 @@
   "oferta": [
     {
       "arquivo": "audio/v54/voz-oferta-1.wav",
-      "segundos": 6.628,
-      "texto": "Amanhã é o último dia do valor promocional: cento e noventa e sete reais, em até seis vezes sem juros."
+      "segundos": 5.71,
+      "texto": "Até vinte e um de dezembro, sai por cento e noventa e sete reais, em até seis vezes sem juros."
     },
     {
       "arquivo": "audio/v54/voz-oferta-2.wav",
-      "segundos": 3.271,
-      "texto": "Depois do dia cinco, duzentos e noventa e sete."
+      "segundos": 2.606,
+      "texto": "Depois, duzentos e noventa e sete."
     }
   ],
   "fecho": [

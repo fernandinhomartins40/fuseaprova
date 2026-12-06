@@ -27,11 +27,14 @@
       "No Fuse Aprova, você segue a trilha do seu cargo, treina com questões no estilo da banca FAU e revisa o que errou."
     ],
     "oferta": [
-      "Até cinco de dezembro, tudo isso sai por cento e noventa e sete reais, em até seis vezes sem juros.",
+      "Até vinte e um de dezembro, tudo isso sai por cento e noventa e sete reais, em até seis vezes sem juros.",
       "Depois, duzentos e noventa e sete."
     ],
     "fecho": [
       "O link tá na bio. O Fuse Aprova é o preparatório do concurso de Palmital."
     ]
+  },
+  "sementes": {
+    "fecho:1": 333
   }
 }

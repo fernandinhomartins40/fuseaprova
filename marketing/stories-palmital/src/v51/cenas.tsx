@@ -235,7 +235,7 @@ export const CenaOferta: React.FC<PropsCena> = ({ falas }) => {
       <Cabeca texto="Parcele / *em até 6x.*" em={a.ini} tamanho={124} faixa={LARANJA} corFaixa={cor.branco} />
       <Em y={680}>
         <div style={{ position: 'relative', width: 900, padding: '34px 50px 50px', borderRadius: 50, background: 'linear-gradient(180deg, #FFFFFF, #F4F1FB)', boxShadow: 'inset 0 -10px 0 rgba(0,0,0,0.05), 0 50px 90px rgba(10,4,30,0.6)', transform: `translateY(${(1 - painel) * 200}px) scale(${interpolate(painel, [0, 1], [0.8, 1])})`, opacity: Math.min(1, painel * 2) }}>
-          <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 28, letterSpacing: 3, color: cor.muted }}>VALOR PROMOCIONAL ATÉ 05/12</div>
+          <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 28, letterSpacing: 3, color: cor.muted }}>VALOR PROMOCIONAL ATÉ 21/12</div>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
             <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 120, lineHeight: 1.05, color: cor.laranja }}>R$ 197</div>
             <div style={{ padding: '14px 28px 10px', borderRadius: 999, background: 'linear-gradient(180deg, #4ADE80, #16A34A)', color: '#fff', fontFamily: fonte.display, fontWeight: 800, fontSize: 44, boxShadow: '0 8px 0 #0F5F2D', transform: `scale(${interpolate(semJuros, [0, 1], [0.3, 1])})`, opacity: Math.min(1, semJuros * 3) }}>
@@ -265,7 +265,7 @@ export const CenaOferta: React.FC<PropsCena> = ({ falas }) => {
       </div>
       <Em y={1510}>
         <div style={{ padding: '16px 36px', borderRadius: 999, background: 'linear-gradient(180deg, #F87171, #DC2626)', color: '#fff', fontFamily: fonte.display, fontWeight: 800, fontSize: 46, boxShadow: '0 9px 0 #991B1B, 0 20px 30px rgba(0,0,0,0.4)', transform: `translateY(${(1 - depois) * 260}px)`, opacity: Math.min(1, depois * 2) }}>
-          Depois de 05/12: R$ 297
+          Depois de 21/12: R$ 297
         </div>
       </Em>
       <Efeito nome="whoosh" em={a.ini - 6} volume={0.3} />

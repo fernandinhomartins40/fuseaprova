@@ -14,8 +14,12 @@ import subprocess
 from saiu import EXTRAS, POSTS, RAIZ, SAIDA, TAGS, dia_pasta
 
 SEMANA = ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado', 'Domingo']
-# D51: os vídeos da campanha entram como 2º post do dia, às 21h (12h e 19h são da outra campanha até 05/12) (arquivo campanha-vNN.mp4).
-QUANDO_EXTRA = {79: '02/12', 78: '03/12', 80: '04/12'}
+# 06/12: cronograma refeito a partir de hoje (sorteio passou para 14/12 e o R$ 197 foi até 21/12). Os vídeos de antes
+# de 06/12 falam do R$ 197 "até 05/12" e saem da página; os extras entram hoje e amanhã (arquivo campanha-vNN.mp4).
+DESDE = 56
+QUANDO_EXTRA = {78: ('06/12', '19h30'), 80: ('06/12', '20h'), 79: ('07/12', '21h')}
+HORA = {56: '21h'}  # hoje o 56 vai depois do sorteio e do grupo
+POSTS = [x for x in POSTS if x[0] >= DESDE]
 TOTAL = len(POSTS) + len(EXTRAS)
 
 
@@ -27,18 +31,17 @@ def capa(arq) -> str:
 
 
 capas, dias, arquivos = {}, {}, {}
-posts = [(n, dia, None, titulo, legenda, f'{dia_pasta(dia)}-v{n}.mp4') for n, dia, titulo, legenda in POSTS]
-posts += [(n, QUANDO_EXTRA[n], '21h', titulo, legenda, f'campanha-v{n}.mp4') for n, _, titulo, _, legenda in EXTRAS]
+posts = [(n, dia, HORA.get(n, '12h'), titulo, legenda, f'{dia_pasta(dia)}-v{n}.mp4') for n, dia, titulo, legenda in POSTS]
+posts += [(n, *QUANDO_EXTRA[n], titulo, legenda, f'campanha-v{n}.mp4') for n, _, titulo, _, legenda in EXTRAS]
 for n, dia, hora, titulo, legenda, arq in posts:
     d, m = map(int, dia.split('/'))
-    hora = hora or ('15h' if (m, d) <= (12, 5) else '12h')  # até 05/12 a outra campanha já ocupa 12h e 19h
     capas[str(n)] = capa(SAIDA / arq)
     arquivos[str(n)] = arq
     dias.setdefault(dia, {'d': dia, 's': SEMANA[datetime.date(2026, m, d).weekday()], 'p': []})['p'].append([hora, str(n), titulo, legenda])
 dias = sorted(dias.values(), key=lambda x: x['d'][3:] + x['d'][:2])
 for x in dias:
     x['p'].sort()
-assert sorted(int(p[1]) for x in dias for p in x['p']) == list(range(49, 81))
+assert sorted(int(p[1]) for x in dias for p in x['p']) == list(range(DESDE, 81))
 
 html = (RAIZ / 'out' / 'campanha-ate-05-12' / 'LEGENDAS.html').read_text(encoding='utf-8')
 
@@ -59,16 +62,16 @@ bloco(r'^const CAPAS = .*?;$', f'const CAPAS = {json.dumps(capas)};')
 bloco(r'^const TAGS = .*?;$', f"const TAGS = '{TAGS}';")
 bloco(r'^const DIAS = \[.*?^\];$', f'const DIAS = {json.dumps(dias, ensure_ascii=False, indent=1)};' + '\n' + f'const ARQS = {json.dumps(arquivos)};')
 bloco(r'<p>24 vídeos do preparatório.*?</p>',
-      f'<p>{TOTAL} vídeos de 29/11 a 27/12, o último dia de inscrição no concurso da Prefeitura de Palmital: um por dia e, em 02 e 03/12, mais o da amostra grátis e o do sorteio. Escolha os vídeos '
+      f'<p>{TOTAL} vídeos de 06/12 a 27/12, o último dia de inscrição no concurso da Prefeitura de Palmital. Hoje (06/12): o vídeo oficial do sorteio (fixe no perfil), o do grupo de estudos e o do dia; amanhã, mais o da amostra grátis. Depois, um por dia às 12h. Escolha os vídeos '
       'uma vez e, em cada dia, toque em <b>Postar</b>: a legenda é copiada e, se o celular permitir, o vídeo já vai para o Instagram. '
       'Se não, escolha o vídeo na galeria e cole a legenda. Depois, marque como postado.</p>')
 bloco(r'    <h3>⚠️ No dia 06/12</h3>.*?(?=\n  </div>)',
-      '    <h3>⚠️ No dia 06/12</h3>\n    Antes de postar o vídeo 56, confira se o site já cobra R$ 297 no Pix. '
-      'Os vídeos e as legendas de 06/12 a 27/12 anunciam esse valor.')
+      '    <h3>⚠️ Preço e sorteio</h3>\n    Até 21/12 os vídeos anunciam R$ 197 em até 6x sem juros. No dia 22/12, antes de postar o vídeo 72, '
+      'confira se o site já cobra R$ 297 no Pix. O sorteio é ao vivo no dia 14/12.')
 troca('<title>Legendas da campanha R$ 197 · Fuse Aprova</title>', '<title>Legendas 2 · Saiu o concurso · Fuse Aprova</title>')
 troca('<h1>Legendas da campanha <b>R$ 197</b></h1>', '<h1>Legendas 2: <b>Saiu o concurso</b></h1>')
-troca('1-v23.mp4, 2-v24.mp4…', '29-11-v49.mp4, 30-11-v50.mp4…')
-troca('(1-v23.mp4 → 23)', '(29-11-v49.mp4 → 49)')
+troca('1-v23.mp4, 2-v24.mp4…', '06-12-v56.mp4, 07-12-v57.mp4…')
+troca('(1-v23.mp4 → 23)', '(06-12-v56.mp4 → 56)')
 troca("'legendas-197-postados'", "'legendas-2-postados'")  # não mistura com os postados da primeira página
 troca('`${pasta(x.d)}/${i+1}-v${v}.mp4`', 'ARQS[v]')
 troca('`${i+1}-v${p[1]}.mp4`', 'ARQS[p[1]]')

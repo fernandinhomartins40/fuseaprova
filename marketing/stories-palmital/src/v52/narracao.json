@@ -23,8 +23,8 @@
   "oferta": [
     {
       "arquivo": "audio/v52/voz-oferta-1.wav",
-      "segundos": 5.846,
-      "texto": "Até cinco de dezembro, tudo isso sai por cento e noventa e sete reais, em até seis vezes sem juros."
+      "segundos": 5.832,
+      "texto": "Até vinte e um de dezembro, tudo isso sai por cento e noventa e sete reais, em até seis vezes sem juros."
     },
     {
       "arquivo": "audio/v52/voz-oferta-2.wav",
@@ -35,7 +35,7 @@
   "fecho": [
     {
       "arquivo": "audio/v52/voz-fecho-1.wav",
-      "segundos": 4.316,
+      "segundos": 4.431,
       "texto": "O link tá na bio. O Fuse Aprova é o preparatório do concurso de Palmital."
     }
   ]

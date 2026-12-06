@@ -23,14 +23,14 @@
   "oferta": [
     {
       "arquivo": "audio/v59/voz-oferta-1.wav",
-      "segundos": 4.42,
-      "texto": "O acesso completo sai por duzentos e noventa e sete reais, no Pix."
+      "segundos": 7.288,
+      "texto": "Até vinte e um de dezembro, o acesso completo sai por cento e noventa e sete reais, em até seis vezes sem juros."
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/v59/voz-fecho-1.wav",
-      "segundos": 5.881,
+      "segundos": 5.655,
       "texto": "O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital."
     }
   ]

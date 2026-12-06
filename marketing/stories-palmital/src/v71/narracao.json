@@ -23,8 +23,13 @@
   "oferta": [
     {
       "arquivo": "audio/v71/voz-oferta-1.wav",
-      "segundos": 5.039,
-      "texto": "O acesso completo sai por duzentos e noventa e sete reais, à vista no Pix."
+      "segundos": 5.97,
+      "texto": "Hoje é o último dia: cento e noventa e sete reais, em até seis vezes sem juros."
+    },
+    {
+      "arquivo": "audio/v71/voz-oferta-2.wav",
+      "segundos": 2.539,
+      "texto": "Amanhã, duzentos e noventa e sete."
     }
   ],
   "fecho": [

@@ -14,27 +14,24 @@
     "Aprova": "Aprôva",
     "FAU": "Fáu"
   },
-  "titulo": "Última hora",
+  "titulo": "Até 21/12",
   "dia": "05/12",
   "falas": {
     "gancho": [
-      "Última hora: hoje é o último dia do Fuse Aprova por cento e noventa e sete reais."
+      "Atenção, Palmital: o Fuse Aprova por cento e noventa e sete reais vai só até vinte e um de dezembro."
     ],
     "meio": [
-      "Antes da meia-noite: escolha o seu cargo, garanta o preparatório e comece a trilha ainda hoje."
+      "Não deixe pra última hora: escolha o seu cargo, garanta o preparatório e comece a trilha ainda hoje."
     ],
     "app": [
       "Você leva a trilha do seu cargo, simulados no formato da prova e explicação em cada questão."
     ],
     "oferta": [
-      "Só hoje: cento e noventa e sete reais, em até seis vezes sem juros no cartão.",
-      "Amanhã, duzentos e noventa e sete."
+      "Até vinte e um de dezembro: cento e noventa e sete reais, em até seis vezes sem juros no cartão.",
+      "Depois, duzentos e noventa e sete."
     ],
     "fecho": [
       "O link tá na bio. O Fuse Aprova é o preparatório do concurso da Prefeitura de Palmital."
     ]
-  },
-  "sementes": {
-    "gancho:1": 777
   }
 }

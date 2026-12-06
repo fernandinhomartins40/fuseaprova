@@ -11,11 +11,11 @@ import { FundoVivo } from '../vivo';
 import { Fundo, Icone, ICONES, Item, Marca, marcas, Paleta, Pilula, sai } from './base';
 
 // App, oferta e fecho do kit "Saiu o concurso".
-// Até 05/12: R$ 197 em até 6x sem juros no cartão (ou Pix). De 06/12 em diante: R$ 297 no Pix (o cartão sai do ar, CARTAO_ATE).
+// Até 21/12 (prorrogado em 06/12): R$ 197 em até 6x sem juros no cartão (ou Pix). De 22/12 em diante: R$ 297 no Pix (o cartão sai do ar, CARTAO_ATE).
 
 type PropsBase = PropsCena & { pal: Paleta; titulo: string };
 export type Preco = { valor: string; detalhe: string; depois?: string };
-export const P197: Preco = { valor: 'R$ 197', detalhe: 'em até 6x de R$\u00a032,83 sem juros', depois: 'Depois de 05/12: R$ 297' };
+export const P197: Preco = { valor: 'R$ 197', detalhe: 'em até 6x de R$\u00a032,83 sem juros', depois: 'Depois de 21/12: R$ 297' };
 export const P297: Preco = { valor: 'R$ 297', detalhe: 'à vista no Pix' };
 
 /* App: celular com as telas reais e itens ao lado (coluna) ou em volta (centro) ------- */
