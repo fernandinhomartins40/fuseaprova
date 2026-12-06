@@ -11,7 +11,7 @@ import s from './Campanha.module.css';
  */
 
 /** Data do sorteio (São Paulo). */
-export const RESULTADO_CONCURSO = '10/12/2026';
+export const RESULTADO_CONCURSO = '14/12/2026';
 export const PERFIL_INSTAGRAM = '@fuseaprova';
 const TAGS = 'Concurso da Prefeitura de Palmital';
 
