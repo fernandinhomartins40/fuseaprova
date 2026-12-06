@@ -1,10 +1,12 @@
 /**
  * /super/sorteio (D51): apuração e sorteio dos 3 acessos do Instagram.
- * Tudo fica neste navegador (localStorage): cola os comentários do post, a tela conta as chances
+ * Tudo fica neste navegador (localStorage): cola o link do post (a API busca os comentários) ou os comentários, a tela conta as chances
  * (1 por comentário com 3 perfis novos), a equipe marca quem repostou nos Stories (conferido nas
  * menções) e o sorteio sai com aleatório criptográfico, numa roleta em tela cheia para gravar ou live.
  */
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { useMutation } from '@tanstack/react-query';
+import { api, mensagemDeErro } from '../../admin/api';
 import { Botao, CampoArea, CampoTexto, Marcar, Selo, estilos as a } from '../../admin/componentes/ui';
 import { Confete } from '../../ui';
 import { Pagina } from '../componentes';
@@ -13,8 +15,8 @@ import s from './Sorteio.module.css';
 
 const CHAVE = 'fuse-sorteio';
 const PREMIOS = 3;
-type Salvo = { colado: string; promotor: string; repost: string[]; ganhadores: string[] };
-const VAZIO: Salvo = { colado: '', promotor: '@fuseaprova', repost: [], ganhadores: [] };
+type Salvo = { link: string; colado: string; promotor: string; repost: string[]; ganhadores: string[] };
+const VAZIO: Salvo = { link: '', colado: '', promotor: '@fuseaprova', repost: [], ganhadores: [] };
 
 function ler(): Salvo {
   try {
@@ -27,6 +29,10 @@ function ler(): Salvo {
 export default function Sorteio() {
   const [d, setD] = useState<Salvo>(ler);
   const [roleta, setRoleta] = useState(false);
+  const buscar = useMutation({
+    mutationFn: () => api('superSorteioComentarios', { corpo: { link: d.link } }),
+    onSuccess: (r) => setD((x) => ({ ...x, colado: r.texto })),
+  });
   useEffect(() => {
     try {
       localStorage.setItem(CHAVE, JSON.stringify(d));
@@ -47,12 +53,23 @@ export default function Sorteio() {
   }
 
   return (
-    <Pagina titulo="Sorteio" subtitulo="Sorteio dos 3 acessos no Instagram: cole os comentários do post, marque quem repostou nos Stories e sorteie.">
+    <Pagina titulo="Sorteio" subtitulo="Sorteio dos 3 acessos no Instagram: cole o link do post para buscar os comentários, marque quem repostou nos Stories e sorteie.">
       <div className={s.grade}>
         <section className={s.item} aria-label="Comentários">
           <CampoTexto rotulo="Perfil do promotor (fica fora do sorteio)" value={d.promotor} onChange={(e) => setD({ ...d, promotor: e.target.value })} />
+          <CampoTexto
+            rotulo="Link do post do sorteio"
+            placeholder="https://www.instagram.com/p/..."
+            value={d.link}
+            onChange={(e) => setD({ ...d, link: e.target.value })}
+          />
+          <Botao pequeno disabled={!d.link.trim() || buscar.isPending} onClick={() => buscar.mutate()}>
+            {buscar.isPending ? 'Buscando os comentários…' : 'Buscar os comentários'}
+          </Botao>
+          {buscar.isError ? <p role="alert">{mensagemDeErro(buscar.error)}</p> : null}
+          {buscar.data ? <p className={a.suave}>{buscar.data.comentarios} comentários trazidos do Instagram.</p> : null}
           <CampoArea
-            rotulo="Comentários do post (copie todos no Instagram e cole aqui)"
+            rotulo="Comentários do post (vêm pelo link ou cole aqui)"
             ajuda='Aceita "usuario: comentário" por linha ou o texto copiado direto do Instagram (nome numa linha, comentário embaixo).'
             rows={10}
             value={d.colado}

@@ -56,6 +56,7 @@ export const CODIGOS_ERRO = {
   codigo_invalido: 400,
   ultimo_superadmin: 409,
   asaas_indisponivel: 502,
+  instagram_indisponivel: 502,
   ia_indisponivel: 503,
   manutencao: 503,
   banco_indisponivel: 503,
@@ -97,6 +98,7 @@ export const MENSAGENS_ERRO: Record<CodigoErro, string> = {
   codigo_invalido: 'Código inválido ou expirado. Confira o app autenticador e tente de novo.',
   ultimo_superadmin: 'Não é possível remover o último superadmin ativo.',
   asaas_indisponivel: 'O Asaas não respondeu agora. Tente de novo em alguns minutos.',
+  instagram_indisponivel: 'Não foi possível ler os comentários no Instagram. Confira o token e o link e tente de novo.',
   ia_indisponivel:
     'A assistente não respondeu agora. O resto da ferramenta continua funcionando; tente de novo em alguns minutos.',
   manutencao: 'O Fuse Aprova está em manutenção. Volte em alguns minutos.',
