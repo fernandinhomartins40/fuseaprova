@@ -109,6 +109,14 @@ function blocoMsg(dia, m) {
   const nota = el('span', { class: 'aviso-copia', 'aria-live': 'polite' });
   const bolha = el('div', { class: 'bolha' }, m.texto);
   const copiar = el('button', { class: 'botao copiar', type: 'button', onclick: async () => {
+    // Arquivo aberto do celular (file://) não tem navigator.clipboard: copia por uma caixa de texto escondida.
+    const classica = () => {
+      const t = document.createElement('textarea');
+      t.value = m.texto; t.readOnly = true; t.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
+      document.body.appendChild(t); t.focus(); t.select(); t.setSelectionRange(0, t.value.length);
+      const ok = document.execCommand('copy'); t.remove(); return ok;
+    };
+    if (classica()) { nota.textContent = 'Copiada. Cole no grupo.'; return; }
     try { await navigator.clipboard.writeText(m.texto); nota.textContent = 'Copiada. Cole no grupo.'; }
     catch { const r = document.createRange(); r.selectNodeContents(bolha); const s = getSelection(); s.removeAllRanges(); s.addRange(r); nota.textContent = 'Texto selecionado: copie e cole no grupo.'; }
   } }, 'Copiar');
