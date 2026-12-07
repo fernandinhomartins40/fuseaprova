@@ -11,14 +11,14 @@
   },
   "pronuncia": {
     "Fuse": "Fúzi",
-    "Aprova": "Aprôva",
+    "Aprova": "a próva",
     "FAU": "Fáu"
   },
   "titulo": "Resposta do dia (grupo)",
   "dia": "grupo",
   "falas": {
     "abre": [
-      "Lembra da questão de hoje? Olha a resposta."
+      "Lembra da questão de hoje?"
     ],
     "A": [
       "Se você marcou a letra A, acertou! Parabéns, você está mais perto da sua aprovação."
@@ -37,6 +37,234 @@
     ],
     "cta": [
       "Quer treinar mais? Acesse Fuse Aprova ponto com ponto bê érre, barra cadastro. Cadastre-se já e comece a estudar com vinte questões grátis na trilha do seu cargo."
+    ],
+    "q0": [
+      "A construção civil é historicamente um dos setores que mais gera empregos no Brasil. Atualmente, a empresa remanescente de uma das maiores empreiteiras que já existiu no Brasil é responsável pela construção da ponte de Guaratuba, no Paraná. Qual das alternativas abaixo se refere a essa empresa?"
+    ],
+    "q1": [
+      "A soma das idades de Matheus e Rafaela é igual a trinta anos. Rafaela é a mais jovem e tem dois terços da idade de Matheus, sendo assim, a diferença de idade entre eles é de:"
+    ],
+    "q2": [
+      "Assinale a alternativa cuja palavra seja oxítona:"
+    ],
+    "q3": [
+      "Dona Arlete vende doce de abóbora caseiro em potes de dois vírgula cinco quilos. Se o valor de cada pote é de quarenta e cinco reais, o valor do quilo do doce é vendido por:"
+    ],
+    "q4": [
+      "O etanol brasileiro é reconhecido globalmente como um biocombustível sustentável, com produção iniciada em larga escala na década de mil novecentos e setenta por meio do Programa Nacional do Álcool (Proálcool). Qual das alternativas abaixo se refere à principal matéria-prima utilizada na produção do etanol no Brasil?"
+    ],
+    "q5": [
+      "Uma bebida era vendida em garrafas de um litro, após uma análise de mercado a empresa resolveu vender em uma nova embalagem, com capacidade de setecentos e cinquenta mililitros. Qual é o valor percentual de redução que ocorreu entre o volume da garrafa de um litro para a atual garrafa comercializada?"
+    ],
+    "q6": [
+      "A sequência dez, doze, dezesseis, vinte e quatro, e assim por diante, segue um padrão lógico e desta forma o próximo elemento da sequência é igual a:"
+    ],
+    "q7": [
+      "Assinale a alternativa correta de acordo com a norma-padrão:"
+    ],
+    "q8": [
+      "Qual das opções abaixo se refere ao principal órgão responsável pela organização das eleições no Brasil? Assinale a alternativa correta:"
+    ],
+    "q9": [
+      "A região do Sudoeste do Paraná tem tido casa vez mais destaque na produção de carpas e principalmente tilápia. Qual das alternativas abaixo se refere ao nome utilizado para designar a criação de peixes?"
+    ],
+    "q10": [
+      "Porto Barreiro está localizado no estado do Paraná, região Sul do Brasil. O município integra um bioma conhecido por sua biodiversidade e por ser um dos mais ameaçados do país, caracterizado por florestas densas e espécies endêmicas. Qual das alternativas abaixo se refere a este bioma?"
+    ],
+    "q11": [
+      "Em uma promoção o quilo de carne de frango custa sete reais e oitenta centavos. Para aproveitar a promoção um cliente comprou oito vírgula cinco quilos desta carne. Desta forma, pagou por esta quantidade o valor de:"
+    ],
+    "q12": [
+      "Uma caixa de água retangular tem dimensões de um metro e meio de comprimento, um metro de largura e um metro e vinte de altura. Com base nestas informações o volume em litros deste caixa é igual a:"
+    ],
+    "q13": [
+      "Assinale a alternativa cuja palavra em destaque foi empregada no sentido conotativo:"
+    ],
+    "q14": [
+      "Assinale a alternativa que apresente a justificativa correta para o emprego da crase no período: O posto de medição de gás de Sudzha foi a última rota pela qual o gás natural russo foi entregue à Europa pela Ucrânia."
+    ],
+    "q15": [
+      "Assinale a alternativa correta quanto ao número de fonemas das palavras acesso e capital, respectivamente:"
+    ],
+    "q16": [
+      "Assinale a alternativa que apresente o processo de formação da palavra carros-bombas:"
+    ],
+    "q17": [
+      "Assinale a alternativa cuja palavra esteja incorretamente dividida:"
+    ],
+    "q18": [
+      "Bettina nasceu no dia dezesseis de janeiro de dois mil e vinte e três, uma segunda-feira, e ela precisa retornar após trinta e cinco dias para uma nova consulta. Em que dia da semana vai ser a consulta de Bettina?"
+    ],
+    "q19": [
+      "Qual estado da federação abaixo faz fronteira com o município de Tijucas do Sul? Assinale a alternativa correta:"
+    ],
+    "q20": [
+      "Uma das formas comuns de fazer concreto é a um, dois, três: uma parte de cimento, duas partes de areia e três partes de pedra brita. Considerando que foram utilizadas vinte partes de areia para preparar uma quantidade de concreto, quantas partes de pedra brita devem ser colocadas utilizando a proporção acima mencionada?"
+    ],
+    "q21": [
+      "As dimensões continentais de um país como o Brasil e as diferenças históricas e linguísticas deram origem a grandes regiões que agrupam os estados da federação. Qual das alternativas abaixo se refere a um estado da região Norte do Brasil?"
+    ],
+    "q22": [
+      "Um quilo de pinhão tem aproximadamente cento e vinte sementes. Usando como base esta informação, se uma caixa tem dois mil e setecentos sementes de pinhão, o seu peso é de:"
+    ],
+    "q23": [
+      "Um dos mais icônicos grupos de humor da televisão brasileira era chamado de Os Trapalhões. Qual das opções abaixo se refere aos nomes artísticos dos principais integrantes deste grupo?"
+    ],
+    "q24": [
+      "O Brasil é um país imenso e com diversas diferenças regionais. Qual das alternativas abaixo se refere à capital de um estado brasileiro localizado na região Nordeste?"
+    ],
+    "q25": [
+      "Assinale a alternativa que apresente palavra paroxítona:"
+    ],
+    "q26": [
+      "Uma determinada qualidade de café após passar pelo processo de secagem reduz seu peso em vinte por cento. Após este processo o café é colocado em sacas de cinquenta quilos. Se um produtor vendeu quinhentas sacas deste café, a quantidade de café que utilizou antes do processo de secagem é igual a:"
+    ],
+    "q27": [
+      "Assinale a alternativa cuja palavra não possua dígrafo:"
+    ],
+    "q28": [
+      "A função R de x igual a menos dois x ao quadrado, mais mil x, tem seu ponto de máximo quando o valor de x é igual a:"
+    ],
+    "q29": [
+      "Complete as lacunas e posteriormente assinale a alternativa correta. O lacuna, localizado em Céu Azul, preserva acervos da colonização polonesa e ucraniana. Já o lacuna promove oficinas de artesanato tradicional."
+    ],
+    "q30": [
+      "Assinale a alternativa cuja divisão silábica da palavra esteja incorreta:"
+    ],
+    "q31": [
+      "O volume de uma caixa de papelão é igual a trinta e um mil duzentos e cinquenta centímetros cúbicos. Se a base desta caixa é quadrada e sua altura é de cinquenta centímetros, qual é a área da base desta caixa?"
+    ],
+    "q32": [
+      "Assinale a alternativa em que a vírgula foi empregada de forma correta:"
+    ],
+    "q33": [
+      "Um hotel fazenda está sendo construído e ele vai possuir oitenta chalés para hospedar os visitantes. Estes chalés vão ser numerados de um a oitenta e o número fixado na porta é feito por peças individuais, cada uma representa um algarismo. Assim o total de peças do número oito que vãos ser utilizadas é igual a:"
+    ],
+    "q34": [
+      "Um cantor brasileiro, conhecido como o 'Rei do Rock Brasileiro', ficou famoso com sucessos como 'Metamorfose Ambulante' e 'Maluco Beleza'. Ele também era chamado de 'Maluco Beleza' por seu estilo único e por misturar músicas com temas sobre liberdade e misticismo. Qual é o nome desse artista?"
+    ],
+    "q35": [
+      "Assinale a alternativa que apresente um sinônimo adequado para o termo em destaque no período: \"Um integrante da Defesa Civil de Campo Largo viu a situação do caminhão desgovernado e chegou a ligar o giroflex para alertar outros motoristas\"."
+    ],
+    "q36": [
+      "Pedro, Tiago e Gabriella realizaram uma aposta e ganharam novecentos reais. Pedro contribuiu com dois reais, Tiago com três reais e Gabriella com quatro reais. Como a divisão do prêmio será proporcional ao valor investido, a parte que Gabriella receberá é igual a:"
+    ],
+    "q37": [
+      "Assinale a alternativa que apresenta concordância nominal de forma correta:"
+    ],
+    "q38": [
+      "Uma compra de materiais de limpeza feita pela Dona Maria teve o custo de oitenta e dois reais e setenta e cinco centavos, se ela pagou com uma nota de duzentos reais o seu troco foi de:"
+    ],
+    "q39": [
+      "A Usina Hidrelétrica de Itaipu, reconhecida como uma das maiores geradoras de energia limpa do mundo, está localizada na fronteira entre Brasil e Paraguai, próxima ao município de Céu Azul. Qual é o principal rio relacionado à sua operação?"
+    ],
+    "q40": [
+      "Assinale a alternativa correta, com todas as modificações necessárias se passarmos o pronome ela para o plural no período: Por isso, ela negou o segundo registro."
+    ],
+    "q41": [
+      "Em uma panificadora cem gramas de uma torta de limão é vendida por seis reais e oitenta centavos. Se um cliente pagou vinte e quatro reais e quarenta e oito centavos por um pedaço testa torta, o peso deste pedaço em gramas é igual a:"
+    ],
+    "q42": [
+      "Assinale a alternativa cuja palavra não seja proparoxítona:"
+    ],
+    "q43": [
+      "O programa vacina total esperava vacinar mil pessoas em uma ação no bairro Viva Feliz, mas vacinou três quartos do valor esperado. Assim a quantidade de pessoas vacinadas neste dia é igual a:"
+    ],
+    "q44": [
+      "Uma atriz brasileira nascida em mil novecentos e quarenta, e que teve uma carreira de sucesso na televisão, teatro e cinema, faleceu em dois mil e vinte e três. Ela ficou conhecida por seus papéis icônicos em novelas e séries de televisão, incluindo \"Rainha da Sucata\" e \"Sai de Baixo\". Qual das alternativas se refere a essa pessoa?"
+    ],
+    "q45": [
+      "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão da Língua Portuguesa:"
+    ],
+    "q46": [
+      "A sequência três, sete, onze, quinze, dezenove, e assim por diante, segue um padrão lógico. Esta sequência possui um termo geral, onde para cada valor de n atribuído, gera um dos elementos da sequência. Considerando estas informações, o termo geral desta sequência é igual a:"
+    ],
+    "q47": [
+      "Assinale a alternativa cuja palavra seja proparoxítona:"
+    ],
+    "q48": [
+      "Um fisioterapeuta realiza atendimentos a domicílio e cobra oitenta reais cada visita, ele paga oito por cento de impostos de cada uma das visitas que realiza. Se em um mês realizou dezesseis atendimentos desta forma o valor total pago de impostos foi de:"
+    ],
+    "q49": [
+      "Uma atleta paranaense da ginástica competiu nas Olimpíadas de dois mil e vinte e quatro, retornando ao país com a medalha de bronze por equipes. Qual das alternativas se refere a esta atleta?"
+    ],
+    "q50": [
+      "Assinale a alternativa que não apresente palavra proparoxítona:"
+    ],
+    "q51": [
+      "A secretaria de saúde do município xis registrou o número de atendimentos realizados ao longo de cinco dias seguidos na primeira semana de abril. Os valores foram: sessenta e dois, quarenta e seis, cinquenta e oito, cinquenta e quatro e quarenta e quatro. Com base nestes dados, o valor da média e da mediana de atendimentos, respectivamente, é igual a:"
+    ],
+    "q52": [
+      "Assinale a alternativa que apresente a função sintática exercida pelos termos em destaque no período: \"Apesar das manifestações clínicas, a Organização Mundial da Saúde define o climatério como uma etapa biológica e não patológica\"."
+    ],
+    "q53": [
+      "Em um campeonato de futsal o jogador Matheus marcou, respectivamente, três, dois, um, quatro, dois e três gols nos primeiros seis jogos que sua equipe disputou. Com base nestas rodadas iniciais, a média de gols deste jogador é igual a:"
+    ],
+    "q54": [
+      "Qual santo é celebrado como padroeiro de Céu Azul, com festividades realizadas em maio?"
+    ],
+    "q55": [
+      "Assinale a alternativa que apresente termo que possa substituir a conjunção em destaque no período, mantendo as mesmas relações de sentido: \"Elas estão expostas às mesmas condições que causaram a morte dos botos. Portanto, também é uma questão de saúde humana\", destaca Marina."
+    ],
+    "q56": [
+      "Em um setor da empresa xis, dois funcionários têm salário de mil oitocentos e vinte e um reais, outros quatro ganham dois mil quatrocentos e sessenta reais e os outros três ganham três mil novecentos e sessenta reais. Considerando estes dados, a média salarial neste setor é igual a:"
+    ],
+    "q57": [
+      "Assinale a alternativa que apresente palavra oxítona:"
+    ],
+    "q58": [
+      "Eugênio recebeu um projeto para instalar placas solares em sua residência. Serão instaladas vinte e cinco placas retangulares com dimensões de um por um vírgula sessenta e cinco metros cada uma. Com base nestes dados, a área total que estas placas vão ocupar corresponde a:"
+    ],
+    "q59": [
+      "Preencha as lacunas e assinale a alternativa correta. Um dos principais roteiros de ecoturismo em Quarto Centenário é o lacuna, conhecido por suas formações rochosas únicas, localizado próximo ao lacuna."
+    ],
+    "q60": [
+      "Assinale a alternativa que apresente a função sintática exercida pelos termos em destaque no período: \"Segundo dados do Painel de Arboviroses do Ministério da Saúde atualizados nesta quarta-feira, o país registrou mil e vinte mortes nas primeiras treze semanas deste ano\"."
+    ],
+    "q61": [
+      "Ao iniciar uma atividade física uma pessoa conseguia correr por oitocentos e cinquenta metros. Após dez meses de atividade agora corre cinco vírgula um quilômetros. Desta forma quantas vezes em relação ao seu início ela aumentou o trajeto de corrida?"
+    ],
+    "q62": [
+      "Embora estivesse cansado, o candidato compareceu à prova. A oração destacada estabelece, em relação à oração principal, uma ideia de:"
+    ],
+    "q63": [
+      "Um apartamento tem seu valor à vista negociado por trezentos e vinte mil reais, ou como segunda opção vinte por cento, de entrada referente ao valor à vista e mais sessenta parcelas mensais de cinco mil e novecentos reais. Se ele foi negociado na opção com entrada e parcelamento, o valor total em reais que o comprador vai pagar é igual a:"
+    ],
+    "q64": [
+      "Qual das alternativas se refere a um dos mais populares jornalistas paranaenses, com uma sólida carreira de décadas na erre pê cê tevê, e depois uma transferência para a ríqui tevê para atuar como âncora do \"Balanço Geral\"?"
+    ],
+    "q65": [
+      "Assinale a alternativa correta, com todas as modificações necessárias, se passarmos a palavra método para o plural no período: \"Experimente esse método ecológico e desfrute de uma casa mais saudável e aconchegante\"."
+    ],
+    "q66": [
+      "Uma taxa que todo contribuinte paga é dada pela função P de x igual a quatrocentos e cinquenta, mais dois vírgula cinco x. Se pago em dia, o valor é de quatrocentos e cinquenta reais, onde x representa a quantidade de dias pagos em atraso. Se um contribuinte pagou no total quinhentos e cinquenta reais, o número de dias de atraso neste pagamento foi de:"
+    ],
+    "q67": [
+      "Assinale a alternativa que apresente o processo de formação da palavra \"força-tarefa\":"
+    ],
+    "q68": [
+      "Ao lançar dois dados e somar os números das faces superiores, os possíveis resultados são: dois, três, quatro, cinco, seis, sete, oito, nove, dez, onze e doze. Destes resultados, aquele que tem mais combinações possíveis para aparecer é a soma de número:"
+    ],
+    "q69": [
+      "Os institutos oficiais do Estado possuem diversas classificações geográficas importantes para definir políticas públicas para os municípios. Qual é a região geográfica imediata do município de Janiópolis?"
+    ],
+    "q70": [
+      "Assinale a alternativa que apresente a justificativa adequada para o emprego da vírgula no período: \"Em dezembro de dois mil e vinte e três, um ataque nesses moldes matou um homem e deixou outros dois feridos no centro de Paris\"."
+    ],
+    "q71": [
+      "Um financiamento habitacional no valor de trezentos e sessenta mil reais pode ser pago em trinta anos com parcelas fixas de mil e seiscentos reais. Se calcularmos a diferença entre o valor total pago pelas prestações e o valor financiado o resultado é igual a:"
+    ],
+    "q72": [
+      "Assinale a alternativa cuja palavra possua prefixo em sua estrutura:"
+    ],
+    "q73": [
+      "Em um tratamento de saúde Seu Getúlio precisa tomar três comprimidos por dia ao longo de sessenta dias. Se o medicamento é vendido somente em caixas com sete unidades cada, quantas caixas no mínimo ele deve comprar para realizar o tratamento?"
+    ],
+    "q74": [
+      "Nos anos oitenta e noventa, um homem de voz marcante apresentava o Jornal Nacional na tevê Globo. Ele foi um dos primeiros apresentadores daquele jornal e ficou famoso por ler as notícias com seriedade e profissionalismo. Qual é o nome dele?"
+    ],
+    "q75": [
+      "Assinale a alternativa correta considerando as palavras humano e grupo respectivamente:"
     ]
   },
   "sementes": {

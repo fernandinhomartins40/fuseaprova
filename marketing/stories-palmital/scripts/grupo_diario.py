@@ -109,7 +109,7 @@ def montar(qs: list) -> list:
             else:
                 manha, noite = mensagens_questao(qs[i], d)
             msgs += [{'id': 'manha', 'hora': '8h', 'rotulo': 'Questão do dia', 'texto': manha},
-                     {'id': 'noite', 'hora': '20h', 'rotulo': f'Resposta comentada + vídeo {d:%d-%m}-resposta.mp4', 'texto': noite}]
+                     {'id': 'noite', 'hora': '20h', 'rotulo': f'Resposta comentada + vídeo {d:%Y-%m-%d}-resposta.mp4', 'texto': noite}]
         if dia_txt(d) in AVISOS:
             hora, texto = AVISOS[dia_txt(d)]
             msgs.insert(1 if msgs else 0, {'id': 'aviso', 'hora': hora, 'rotulo': 'Aviso', 'texto': texto})

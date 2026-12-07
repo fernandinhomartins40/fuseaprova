@@ -41,12 +41,14 @@ const VH = 797; // viewport capturado (844 do iPhone menos 47 da barra de status
 const TOPO_APP = 47;
 const LARG = 600; // largura do celular no vídeo
 const TOPO_CEL = 650;
+const INICIO_ENUN = 52;
 const suave = Easing.bezier(0.45, 0, 0.2, 1);
 const saida = Easing.bezier(0.16, 1, 0.3, 1);
 
 /** Linha do tempo de uma questão (a mesma conta serve para a duração da composição). */
 export const tempos = (d: DadoResposta) => {
-  const leitura = Math.min(270, Math.max(140, Math.round(110 + d.nEnun * 0.55)));
+  // a voz lê o enunciado (começa em INICIO_ENUN); só rola para as alternativas depois que ela termina
+  const leitura = Math.max(Math.min(270, Math.max(140, Math.round(110 + d.nEnun * 0.55))), INICIO_ENUN + quadros(voz[`q${d.n}`][0]) + 16 - 40);
   const tScroll = 40 + leitura;
   const tAlt = tScroll + 52;
   const tVer = tAlt + 34;
@@ -113,6 +115,9 @@ export const RespostaDia: React.FC<{ n: number }> = ({ n }) => {
       {frame >= t.tCta - 4 ? <Convite em={t.tCta} /> : null}
       <Sequence from={10} layout="none">
         <Html5Audio src={staticFile(voz.abre[0].arquivo)} />
+      </Sequence>
+      <Sequence from={INICIO_ENUN} layout="none">
+        <Html5Audio src={staticFile(voz[`q${n}`][0].arquivo)} />
       </Sequence>
       <Sequence from={t.tFolha + 12} layout="none">
         <Html5Audio src={staticFile(voz[d.gab][0].arquivo)} />
