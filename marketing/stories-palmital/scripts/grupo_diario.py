@@ -147,5 +147,7 @@ if __name__ == '__main__':
     dados = json.dumps(dias, ensure_ascii=False)
     (pasta / 'dias.json').write_text(dados, encoding='utf-8')
     (pasta / 'index.html').write_text(modelo.replace('/*DADOS*/', ''), encoding='utf-8')
-    (SAIDA / 'GRUPO-DIARIO.html').write_text(modelo.replace('/*DADOS*/', f'window.DIAS = {dados};'), encoding='utf-8')
+    # arquivo avulso: sem o charset, o navegador do celular lê como Windows-1252 e quebra acentos e emojis
+    cabeca = '<!doctype html>\n<html lang="pt-BR">\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
+    (SAIDA / 'GRUPO-DIARIO.html').write_text(cabeca + modelo.replace('/*DADOS*/', f'window.DIAS = {dados};'), encoding='utf-8')
     print(pasta / 'index.html', SAIDA / 'GRUPO-DIARIO.html', len(dias), 'dias')

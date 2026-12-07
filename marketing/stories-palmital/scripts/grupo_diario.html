@@ -137,7 +137,7 @@ function desenhar() {
   cont.replaceChildren(
     el('span', { class: 'chip' }, faltam > 0 ? `Faltam ${faltam} dias para a prova (21/02)` : faltam === 0 ? 'Hoje é a prova' : 'A prova já passou'),
     el('span', { class: 'chip ok' }, `${feitas} de ${total} enviadas`),
-    atrasadas.length ? el('span', { class: 'chip atraso' }, `${atrasadas.length} atrasadas`) : null);
+    atrasadas.length ? el('span', { class: 'chip atraso' }, `${atrasadas.length} atrasadas`) : '');
 
   const pend = document.getElementById('pendentes');
   pend.hidden = !atrasadas.length;
