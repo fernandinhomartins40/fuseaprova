@@ -45,13 +45,18 @@
       "arquivo": "audio/v81/voz-oferta-1.wav",
       "segundos": 11.887,
       "texto": "A taxa é de cem, cento e cinquenta ou duzentos reais, conforme a escolaridade do cargo. Pague o boleto em qualquer banco até vinte e oito de dezembro. Pix não vale."
+    },
+    {
+      "arquivo": "audio/v81/voz-oferta-2.wav",
+      "segundos": 12.419,
+      "texto": "Ainda não sabe qual cargo escolher? Use o Encontre o seu cargo: você conta a sua escolaridade e vê os cargos em que pode concorrer, antes de fazer a inscrição. É grátis e sem cadastro."
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/v81/voz-fecho-1.wav",
-      "segundos": 7.676,
-      "texto": "A inscrição vai até vinte e sete de dezembro. E o passo a passo do seu cargo tá grátis no Fuse Aprova, pelo link da bio."
+      "segundos": 6.955,
+      "texto": "A inscrição vai até vinte e sete de dezembro. O Encontre o seu cargo tá no Fuse Aprova, pelo link da bio."
     }
   ]
 }

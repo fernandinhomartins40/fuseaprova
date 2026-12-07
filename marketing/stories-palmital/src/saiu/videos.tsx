@@ -12,7 +12,7 @@ import { PALETAS as P } from './base';
 import { AApp, FDoisPassos, FPadrao, OEtiqueta, OHoje, OIngresso, OPix, ORecibo, P197, P297 } from './fim';
 import { GAmpulheta, GBusca, GCalendario, GConversa, GCortica, GEnvelope, GJornalImpresso, GLargada, GOutdoor, GPartidas, GPlacas, GTV } from './ganchos';
 import { FGrupo, GAbertura, semMarca } from './grupo';
-import { SiteReal } from './siteReal';
+import { SiteReal, TaxaECargo } from './siteReal';
 import { MAgenda, MAlvo, MCaixa, MCartas, MChecklist, MComparativo, MCronometro, MEscada, MGrafico, MLinha, MQuebra, MRevisao } from './meios';
 
 // Visual de cada vídeo da série "Saiu o concurso" (v52–v77). Os textos falados ficam em scripts/saiu.py.
@@ -242,9 +242,9 @@ export const VIDEOS: Record<string, Config> = {
   // v81: como fazer a inscrição (Edital nº 01/2026, itens 3.1 e 5.2 a 5.12; botões do site da FAU em 07/12)
   v81: v({
     gancho: (p) => <GConversa {...p} pal={P.petroleo} titulo="Como faz a / *inscrição?*" grupo="Família" mensagens={[{ de: 'Tia Cida', texto: 'Alguém sabe fazer a inscrição do concurso?', frac: 0.04 }, { de: 'Pedro', texto: 'Qual é o site?', frac: 0.4 }, { eu: true, texto: 'Eu te mostro o passo a passo!', frac: 0.75 }]} />,
-    meio: (p) => <SiteReal {...p} pal={P.cobalto} titulo="No site / *da FAU.*" passos={[{ img: 'home', url: 'concursosfau.com.br', de: 0, ate: 0, digita: true }, { img: 'home', url: 'concursosfau.com.br', de: 0, ate: 1350, alvo: [104, 1870, 121, 55], zoom: 2.2 }, { img: 'concurso', url: 'concursosfau.com.br/novo/concurso/pmpal', de: 0, ate: 1300, alvo: [87, 1913, 646, 48], zoom: 1.25 }]} />,
-    app: (p) => <SiteReal {...p} pal={P.vinho} titulo="Faça o / *cadastro.*" passos={[{ img: 'inscricao', url: 'concursosfau.com.br/novo/inscricao/pmpal', de: 0, ate: 0, alvo: [298, 372, 195, 48], zoom: 2.2 }, { img: 'cadastro', url: 'concursosfau.com.br/novo/inscricao/pmpal', de: 180, ate: 1000, rolaTudo: true }, { img: 'cadastro', url: 'concursosfau.com.br/novo/inscricao/pmpal', de: 1000, ate: 1150, alvo: [112, 1848, 596, 48], zoom: 1.4 }]} />,
-    oferta: (p) => <MLinha {...p} pal={P.marinho} titulo="A taxa / *no boleto.*" pontos={[{ rotulo: 'FUNDAMENTAL', data: 'R$ 100' }, { rotulo: 'MÉDIO/TÉCNICO', data: 'R$ 150' }, { rotulo: 'SUPERIOR', data: 'R$ 200', nota: 'pague até 28/12' }]} />,
-    fecho: (p) => <FPadrao {...p} manchete="Inscrição / *até 27/12.*" acao="Ver o passo a passo" paleta="turquesa" />,
+    meio: (p) => <SiteReal {...p} pal={P.cobalto} titulo="No site / *da FAU.*" passos={[{ img: 'home', rotulo: 'Digite o endereço', de: 0, ate: 0, digita: true }, { img: 'home', rotulo: 'Toque em Saiba mais', de: 0, ate: 1350, alvo: [104, 1870, 121, 55], zoom: 2.2 }, { img: 'concurso', rotulo: 'Inscreva-se aqui', de: 0, ate: 1300, alvo: [87, 1913, 646, 48], zoom: 1.25 }]} />,
+    app: (p) => <SiteReal {...p} pal={P.vinho} primeiro={4} titulo="Faça o / *cadastro.*" passos={[{ img: 'inscricao', rotulo: 'Primeira inscrição', de: 0, ate: 0, alvo: [298, 372, 195, 48], zoom: 2.2 }, { img: 'cadastro', rotulo: 'Preencha o cadastro', de: 180, ate: 1050, rolaTudo: true }, { img: 'cadastro', rotulo: 'Cadastrar e continuar', de: 1050, ate: 1200, alvo: [112, 1848, 596, 48], zoom: 1.4 }]} />,
+    oferta: (p) => <TaxaECargo {...p} pal={P.marinho} palCargo={P.petroleo} titulo="A taxa / *no boleto.*" pontos={[{ rotulo: 'FUNDAMENTAL', data: 'R$ 100' }, { rotulo: 'MÉDIO/TÉCNICO', data: 'R$ 150' }, { rotulo: 'SUPERIOR', data: 'R$ 200', nota: 'pague até 28/12' }]} />,
+    fecho: (p) => <FPadrao {...p} manchete="Inscrição / *até 27/12.*" acao="Encontre o seu cargo" paleta="turquesa" />,
   }, 3),
 };
