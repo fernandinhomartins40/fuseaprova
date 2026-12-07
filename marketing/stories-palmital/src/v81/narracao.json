@@ -1,0 +1,37 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v81/voz-gancho-1.wav",
+      "segundos": 5.346,
+      "texto": "Não sabe como fazer a inscrição no concurso da Prefeitura de Palmital? Olha o passo a passo."
+    }
+  ],
+  "meio": [
+    {
+      "arquivo": "audio/v81/voz-meio-1.wav",
+      "segundos": 12.819,
+      "texto": "A inscrição é só pela internet, no site concursos FAU ponto com ponto bê érre. Em concursos abertos, toque em Prefeitura Municipal de Palmital, e depois em inscreva-se aqui."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v81/voz-app-1.wav",
+      "segundos": 7.31,
+      "texto": "Faça o seu cadastro, escolha o seu cargo com atenção, porque depois não dá pra trocar, e gere o boleto."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v81/voz-oferta-1.wav",
+      "segundos": 11.887,
+      "texto": "A taxa é de cem, cento e cinquenta ou duzentos reais, conforme a escolaridade do cargo. Pague o boleto em qualquer banco até vinte e oito de dezembro. Pix não vale."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v81/voz-fecho-1.wav",
+      "segundos": 7.676,
+      "texto": "A inscrição vai até vinte e sete de dezembro. E o passo a passo do seu cargo tá grátis no Fuse Aprova, pelo link da bio."
+    }
+  ]
+}

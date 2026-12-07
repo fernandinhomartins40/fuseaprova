@@ -227,15 +227,23 @@ export const VIDEOS: Record<string, Config> = {
     gancho: (p) => <TelaBloqueio {...p} titulo="Estude / *grátis.*" notifs={notifs([{ titulo: '20 questões grátis', texto: 'Na trilha do seu cargo', frac: 0.05 }, { titulo: 'Sem Pix e sem cartão', texto: 'É só criar a conta e começar', frac: 0.42 }, { titulo: 'Concurso de Palmital', texto: 'Comece hoje a se preparar', frac: 0.74 }])} />,
     meio: (p) => <GPlacas {...p} pal={P.petroleo} titulo="Questões / *grátis.*" topo="GRÁTIS" de={0} para={20} rotulo="QUESTÕES" legenda={'na trilha do seu cargo,\ncom explicação'} />,
     app: (p) => <AApp {...p} pal={P.petroleo} titulo="Veja como / *funciona.*" modo="direita" itens={[{ t: 'Trilha do cargo', icone: 'trilha' }, { t: 'Questão explicada', icone: 'explica' }, { t: 'Sem Pix e cartão', icone: 'check' }]} telas={['trilha', 'questao', 'erro']} />,
-    oferta: (p) => <GConversa {...p} pal={P.verde} titulo="Grupo / *de estudos.*" grupo="Estudos Palmital" mensagens={[{ de: 'Fuse Aprova', texto: 'Questão do dia: qual palavra está correta?', frac: 0.05 }, { de: 'Fuse Aprova', texto: 'A) excessão   B) exceção', frac: 0.32 }, { de: 'Fuse Aprova', texto: 'Resposta: B, exceção. Amanhã tem mais!', frac: 0.62 }]} />,
+    oferta: (p) => <GConversa {...p} pal={P.verde} aviso="Só a equipe envia mensagens neste grupo. Questão de manhã, resposta à noite." titulo="Grupo / *de estudos.*" grupo="Estudos Palmital" mensagens={[{ de: 'Fuse Aprova', texto: 'Questão do dia: qual palavra está correta?', frac: 0.05 }, { de: 'Fuse Aprova', texto: 'A) excessão   B) exceção', frac: 0.32 }, { de: 'Fuse Aprova', texto: 'Resposta: B, exceção. Amanhã tem mais!', frac: 0.62 }]} />,
     fecho: (p) => <FPadrao {...p} manchete="Comece / *grátis hoje.*" acao="Estudar grátis" paleta="turquesa" />,
   }, 3),
   // v80: só o grupo, sem marca e sem oferta (teste: o grupo sozinho atrai mais?)
   v80: v({
     gancho: semMarca(GAbertura),
-    meio: semMarca((p) => <GConversa {...p} pal={P.verde} titulo="Questão da banca / *todo dia.*" grupo="Concurso Palmital" mensagens={[{ de: '8h · Questão do dia', texto: '📌 Qual palavra está correta?', frac: 0.05 }, { de: 'Equipe', texto: 'A) excessão   B) exceção', frac: 0.22 }, { de: '20h · Resposta', texto: '✅ B, exceção! Amanhã tem mais.', frac: 0.6 }]} />),
+    meio: semMarca((p) => <GConversa {...p} pal={P.verde} aviso="Só a equipe envia mensagens neste grupo. Questão de manhã, resposta à noite." titulo="Questão da banca / *todo dia.*" grupo="Concurso Palmital" mensagens={[{ de: '8h · Questão do dia', texto: '📌 Qual palavra está correta?', frac: 0.05 }, { de: 'Equipe', texto: 'A) excessão   B) exceção', frac: 0.22 }, { de: '20h · Resposta', texto: '✅ B, exceção! Amanhã tem mais.', frac: 0.6 }]} />),
     app: semMarca((p) => <MChecklist {...p} pal={P.petroleo} titulo="Como / *entrar.*" painel="É fácil" tarefas={['Toque no link da bio', 'Entre no grupo', 'Estude todo dia']} />),
     oferta: semMarca((p) => <MLinha {...p} pal={P.verde} titulo="Grátis / *até a prova.*" pontos={[{ rotulo: 'HOJE', data: 'Entre', nota: 'no grupo' }, { rotulo: 'TODO DIA', data: '8h e 20h' }, { rotulo: 'PROVA', data: '21/02' }]} />),
     fecho: semMarca(FGrupo),
   }, 1),
+  // v81: como fazer a inscrição (Edital nº 01/2026, itens 3.1 e 5.2 a 5.12; botões do site da FAU em 07/12)
+  v81: v({
+    gancho: (p) => <GConversa {...p} pal={P.petroleo} titulo="Como faz a / *inscrição?*" grupo="Família" mensagens={[{ de: 'Tia Cida', texto: 'Alguém sabe fazer a inscrição do concurso?', frac: 0.04 }, { de: 'Pedro', texto: 'Qual é o site?', frac: 0.4 }, { eu: true, texto: 'Eu te mostro o passo a passo!', frac: 0.75 }]} />,
+    meio: (p) => <GBusca {...p} pal={P.cobalto} titulo="Entre no / *site da FAU.*" consulta="www.concursosfau.com.br" resultados={[{ titulo: '1. Concursos abertos', texto: 'Só pela internet, até 27/12 às 23h59' }, { titulo: '2. Prefeitura Municipal de Palmital', texto: 'Toque no concurso' }, { titulo: '3. Inscreva-se aqui', texto: 'Primeira vez? Cadastro completo' }]} />,
+    app: (p) => <MEscada {...p} pal={P.vinho} titulo="Cadastro, cargo / *e boleto.*" degraus={['Cadastro', 'Seu\ncargo', 'Boleto']} topo={'Inscrição\nfeita'} />,
+    oferta: (p) => <MLinha {...p} pal={P.marinho} titulo="A taxa / *no boleto.*" pontos={[{ rotulo: 'FUNDAMENTAL', data: 'R$ 100' }, { rotulo: 'MÉDIO/TÉCNICO', data: 'R$ 150' }, { rotulo: 'SUPERIOR', data: 'R$ 200', nota: 'pague até 28/12' }]} />,
+    fecho: (p) => <FPadrao {...p} manchete="Inscrição / *até 27/12.*" acao="Ver o passo a passo" paleta="turquesa" />,
+  }, 3),
 };

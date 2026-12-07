@@ -1,0 +1,36 @@
+{
+  "voz": "Pxxu743NJcLUqO1QxfD6",
+  "nomeVoz": "Isabela",
+  "modelo": "eleven_v4",
+  "semente": 1067,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Como se inscrever",
+  "dia": "campanha",
+  "falas": {
+    "gancho": [
+      "Não sabe como fazer a inscrição no concurso da Prefeitura de Palmital? Olha o passo a passo."
+    ],
+    "meio": [
+      "A inscrição é só pela internet, no site concursos FAU ponto com ponto bê érre. Em concursos abertos, toque em Prefeitura Municipal de Palmital, e depois em inscreva-se aqui."
+    ],
+    "app": [
+      "Faça o seu cadastro, escolha o seu cargo com atenção, porque depois não dá pra trocar, e gere o boleto."
+    ],
+    "oferta": [
+      "A taxa é de cem, cento e cinquenta ou duzentos reais, conforme a escolaridade do cargo. Pague o boleto em qualquer banco até vinte e oito de dezembro. Pix não vale."
+    ],
+    "fecho": [
+      "A inscrição vai até vinte e sete de dezembro. E o passo a passo do seu cargo tá grátis no Fuse Aprova, pelo link da bio."
+    ]
+  }
+}

@@ -17,7 +17,7 @@ SEMANA = ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado', 'Domingo'
 # 06/12: cronograma refeito a partir de hoje (sorteio passou para 14/12 e o R$ 197 foi até 21/12). Os vídeos de antes
 # de 06/12 falam do R$ 197 "até 05/12" e saem da página; os extras entram hoje e amanhã (arquivo campanha-vNN.mp4).
 DESDE = 56
-QUANDO_EXTRA = {78: ('06/12', '19h30'), 80: ('06/12', '20h'), 79: ('07/12', '21h')}
+QUANDO_EXTRA = {78: ('06/12', '19h30'), 80: ('06/12', '20h'), 79: ('07/12', '21h'), 81: ('07/12', '18h')}
 HORA = {56: '21h'}  # hoje o 56 vai depois do sorteio e do grupo
 POSTS = [x for x in POSTS if x[0] >= DESDE]
 TOTAL = len(POSTS) + len(EXTRAS)
@@ -41,7 +41,7 @@ for n, dia, hora, titulo, legenda, arq in posts:
 dias = sorted(dias.values(), key=lambda x: x['d'][3:] + x['d'][:2])
 for x in dias:
     x['p'].sort()
-assert sorted(int(p[1]) for x in dias for p in x['p']) == list(range(DESDE, 81))
+assert sorted(int(p[1]) for x in dias for p in x['p']) == list(range(DESDE, 82))
 
 html = (RAIZ / 'out' / 'campanha-ate-05-12' / 'LEGENDAS.html').read_text(encoding='utf-8')
 

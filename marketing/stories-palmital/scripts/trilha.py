@@ -225,7 +225,7 @@ for _n, (_bpm, _g, _tom, _menor, _brilho) in enumerate(_CAMPANHA, start=24):
                              baixos=[36 + _tom + a[0] - (12 if _tom + a[0] > 6 else 0) for a in _ac],
                              bumbo=0.58, baixo=0.32, brilho=_brilho, chimbal=0.8, semente=200 + _n * 7, groove=_g)
 # v52–v77: série "Saiu o concurso" — repete as batidas da campanha em outra ordem e em outro tom
-for _n in range(52, 81):  # 78–79: campanha da amostra grátis e do concurso cultural (D51)
+for _n in range(52, 82):  # 78–79: campanha da amostra grátis e do concurso cultural (D51)
     _bpm, _g, _tom, _menor, _brilho = _CAMPANHA[((_n - 52) * 5) % 23]
     _tom = (_tom + 3 + _n % 4) % 12
     _ac = _MENOR if _menor else _MAIOR

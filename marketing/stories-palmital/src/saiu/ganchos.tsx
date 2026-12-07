@@ -232,7 +232,8 @@ export const GCortica: React.FC<PropsGancho & { notas: string[] }> = ({ falas, p
 
 /* Celular com conversa de grupo -------------------------------------------------------- */
 export type Mensagem = { de?: string; texto: string; eu?: boolean; frac: number };
-export const GConversa: React.FC<PropsGancho & { grupo: string; mensagens: Mensagem[] }> = ({ falas, pal, titulo, grupo, mensagens }) => {
+/** `aviso`: faixa amarela de grupo só de administradores (só nos vídeos do grupo de estudos). */
+export const GConversa: React.FC<PropsGancho & { grupo: string; mensagens: Mensagem[]; aviso?: string }> = ({ falas, pal, titulo, grupo, mensagens, aviso }) => {
   const [a] = falas;
   const frame = useCurrentFrame();
   const cel = useMola(a.ini - 10, { damping: 15, stiffness: 110 });
@@ -260,7 +261,7 @@ export const GConversa: React.FC<PropsGancho & { grupo: string; mensagens: Mensa
             {/* topo da conversa: data e o aviso do grupo, para a tela não abrir vazia */}
             <div style={{ position: 'absolute', left: 0, right: 0, top: 200, display: 'grid', justifyItems: 'center', gap: 18, fontFamily: fonte.corpo, fontWeight: 800 }}>
               <div style={{ padding: '6px 18px', borderRadius: 12, background: 'rgba(255,255,255,0.85)', fontSize: 22, color: '#6B7079' }}>HOJE</div>
-              <div style={{ maxWidth: 470, padding: '12px 20px', borderRadius: 14, background: '#FFF6DB', fontSize: 23, lineHeight: 1.3, color: '#8A5A00', textAlign: 'center' }}>Só a equipe envia mensagens neste grupo. Questão de manhã, resposta à noite.</div>
+              {aviso ? <div style={{ maxWidth: 470, padding: '12px 20px', borderRadius: 14, background: '#FFF6DB', fontSize: 23, lineHeight: 1.3, color: '#8A5A00', textAlign: 'center' }}>{aviso}</div> : null}
             </div>
             {/* balões: os novos entram por baixo e empurram os antigos pra cima */}
             <div style={{ position: 'absolute', left: 0, right: 0, bottom: 136, height: 860 }}>
