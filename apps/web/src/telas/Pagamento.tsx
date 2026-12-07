@@ -454,7 +454,9 @@ export default function Pagamento() {
         <section className={s.cartao} aria-label="Pagar no cartão de crédito">
           <h2 className={s.cartaoTitulo}>Prefere o cartão de crédito?</h2>
           <p className={s.cartaoTexto}>
-            Em até {PARCELAS_CARTAO_MAX}x sem juros, só até {cartaoAte.split('-').reverse().join('/')}.
+            {/* CARTAO_ATE=9999-12-31 é o cartão sem prazo (pedido do dono em 06/12): não mostra data */}
+            Em até {PARCELAS_CARTAO_MAX}x sem juros
+            {cartaoAte < '9999' ? `, só até ${cartaoAte.split('-').reverse().join('/')}` : ''}.
           </p>
           <label className={s.cartaoRotulo} htmlFor="parcelas">
             Parcelas
