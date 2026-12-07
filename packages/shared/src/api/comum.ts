@@ -260,7 +260,7 @@ export const Avatar = z.object({ iniciais: z.string(), cor: z.string() });
 export const AulaQuestao = z.object({
   titulo: z.string().trim().min(1, 'Informe o título.').max(160),
   /** O conceito em poucas frases simples (aceita **negrito**). */
-  texto: z.string().trim().min(1, 'Escreva o texto da aula.').max(1500),
+  texto: z.string().trim().min(1, 'Escreva o texto da aula.').max(2000),
   exemplos: z.array(z.string().trim().min(1).max(500)).max(6),
   macete: z.string().trim().max(400).nullable().optional(),
   atencao: z.string().trim().max(400).nullable().optional(),
