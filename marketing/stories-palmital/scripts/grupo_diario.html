@@ -101,6 +101,32 @@ const el = (tag, attrs = {}, ...filhos) => {
 };
 const chave = (dia, m) => `${dia.data}:${m.id}`;
 
+// Copia o texto exato (quebras de linha e emojis). Com o arquivo aberto do celular (file://) não há
+// navigator.clipboard, então o evento "copy" grava o texto direto, sem depender do que está selecionado.
+function copiaClassica(texto) {
+  const gravar = (e) => { e.clipboardData.setData('text/plain', texto); e.preventDefault(); };
+  const t = document.createElement('textarea');
+  t.value = texto;
+  t.contentEditable = 'true';
+  t.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;font-size:16px';
+  document.body.appendChild(t);
+  const r = document.createRange(); r.selectNodeContents(t);
+  const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+  t.focus(); t.setSelectionRange(0, texto.length);
+  document.addEventListener('copy', gravar);
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch { ok = false; }
+  document.removeEventListener('copy', gravar);
+  t.remove(); s.removeAllRanges();
+  return ok;
+}
+async function copiarTexto(texto) {
+  if (navigator.clipboard && window.isSecureContext) {
+    try { await navigator.clipboard.writeText(texto); return true; } catch { /* cai na clássica */ }
+  }
+  return copiaClassica(texto);
+}
+
 function blocoMsg(dia, m) {
   const id = chave(dia, m);
   const caixa = el('input', { type: 'checkbox', id: `c-${id}` });
@@ -109,16 +135,8 @@ function blocoMsg(dia, m) {
   const nota = el('span', { class: 'aviso-copia', 'aria-live': 'polite' });
   const bolha = el('div', { class: 'bolha' }, m.texto);
   const copiar = el('button', { class: 'botao copiar', type: 'button', onclick: async () => {
-    // Arquivo aberto do celular (file://) não tem navigator.clipboard: copia por uma caixa de texto escondida.
-    const classica = () => {
-      const t = document.createElement('textarea');
-      t.value = m.texto; t.readOnly = true; t.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
-      document.body.appendChild(t); t.focus(); t.select(); t.setSelectionRange(0, t.value.length);
-      const ok = document.execCommand('copy'); t.remove(); return ok;
-    };
-    if (classica()) { nota.textContent = 'Copiada. Cole no grupo.'; return; }
-    try { await navigator.clipboard.writeText(m.texto); nota.textContent = 'Copiada. Cole no grupo.'; }
-    catch { const r = document.createRange(); r.selectNodeContents(bolha); const s = getSelection(); s.removeAllRanges(); s.addRange(r); nota.textContent = 'Texto selecionado: copie e cole no grupo.'; }
+    if (await copiarTexto(m.texto)) { nota.textContent = 'Copiada com a formatação. Cole no grupo.'; return; }
+    { const r = document.createRange(); r.selectNodeContents(bolha); const s = getSelection(); s.removeAllRanges(); s.addRange(r); nota.textContent = 'Texto selecionado: copie e cole no grupo.'; }
   } }, 'Copiar');
   return el('div', { class: 'msg' },
     el('div', { class: 'msg-cab' },
