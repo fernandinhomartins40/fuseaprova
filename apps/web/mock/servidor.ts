@@ -7,7 +7,9 @@
  * Cenários: GET /api/__mock/cenario?nome=novo|semAcesso|equipe|apostilasCompradas|onboarding|aluno|revisaoVazia|ligaInicial|ligaResultado|edital|semVidas
  * Pagamento: POST /api/__mock/pagar confirma o Pix pendente (simula o webhook do Asaas).
  * Apostilas (D34): cenário apostilasCompradas; POST /api/__mock/pagar-apostilas confirma o Pix delas.
+ * Vídeos do diário do grupo (marketing): com VITRINE_QUESTAO=<arquivo.json>, a lição atual abre com essa questão.
  */
+import { existsSync, readFileSync } from 'node:fs';
 import {
   AREAS_CARGO,
   AVISO_EDITAL,
@@ -373,7 +375,7 @@ function paraAluno(q: QuestaoMock, revisao = false, id = q.id): QuestaoParaAluno
   return {
     id,
     origem: 'autoral',
-    chipOrigem: 'Questão Fuse Aprova',
+    chipOrigem: (q as QuestaoVitrine).chipOrigem ?? 'Questão Fuse Aprova',
     provaOrigem: null,
     disciplina: d,
     assunto: { id: q.assuntoId, nome: q.assunto },
@@ -734,6 +736,13 @@ function questoesDaLicao(assuntoId: string, n: number, offset: number): QuestaoM
   return out;
 }
 
+/** Questão real do diário do grupo, lida a cada lição (o arquivo muda entre uma captura e outra). */
+type QuestaoVitrine = QuestaoMock & { chipOrigem?: string };
+function questaoVitrine(): QuestaoVitrine | null {
+  const arq = process.env.VITRINE_QUESTAO;
+  return arq && existsSync(arq) ? (JSON.parse(readFileSync(arq, 'utf8')) as QuestaoVitrine) : null;
+}
+
 const H: Partial<Record<NomeRota, Handler>> = {
   authCadastro: ({ corpo }) => {
     const c = corpo as { nome: string; email: string; cpf: string; celular: string };
@@ -1075,11 +1084,13 @@ const H: Partial<Record<NomeRota, Handler>> = {
     if (achado.l.tipo === 'bau') throw new Falha(409, 'conflito', 'Use abrir-bau.');
     const tipo = achado.l.tipo === 'desafio' ? 'desafio' : 'licao';
     const qs = questoesDaLicao(achado.s.assunto.id, achado.l.tamanho, achado.l.ordem);
+    const vitrine = questaoVitrine();
+    if (vitrine) qs.splice(0, 1, vitrine);
     return iniciarSessaoEstudo(
       tipo,
       achado.l.id,
       qs,
-      tipo === 'desafio' ? null : achado.s.assunto.dica,
+      tipo === 'desafio' || vitrine ? null : achado.s.assunto.dica,
       achado.l.titulo,
       achado.l.tamanho,
     );
