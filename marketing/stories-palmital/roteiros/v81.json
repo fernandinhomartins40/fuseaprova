@@ -18,13 +18,17 @@
   "dia": "campanha",
   "falas": {
     "gancho": [
-      "Não sabe como fazer a inscrição no concurso da Prefeitura de Palmital? Olha o passo a passo."
+      "Não sabe fazer a inscrição no concurso da Prefeitura de Palmital? Vem comigo, que eu te mostro no site de verdade."
     ],
     "meio": [
-      "A inscrição é só pela internet, no site concursos FAU ponto com ponto bê érre. Em concursos abertos, toque em Prefeitura Municipal de Palmital, e depois em inscreva-se aqui."
+      "A inscrição é só pela internet. Abra o navegador e digite: concursos FAU ponto com ponto bê érre.",
+      "Desça até concursos abertos e toque em saiba mais, na Prefeitura Municipal de Palmital.",
+      "Aqui ficam o edital e o cronograma. Desça até o fim e toque em inscreva-se aqui."
     ],
     "app": [
-      "Faça o seu cadastro, escolha o seu cargo com atenção, porque depois não dá pra trocar, e gere o boleto."
+      "Se é a sua primeira vez, toque em primeira inscrição.",
+      "Preencha o cadastro completo: nome, CPF, endereço, celular, e-mail e uma senha. Guarde essa senha.",
+      "No final, marque que concorda com as normas do edital e toque em cadastrar e continuar. Depois, escolha o seu cargo com atenção, porque não dá pra trocar, e gere o boleto."
     ],
     "oferta": [
       "A taxa é de cem, cento e cinquenta ou duzentos reais, conforme a escolaridade do cargo. Pague o boleto em qualquer banco até vinte e oito de dezembro. Pix não vale."

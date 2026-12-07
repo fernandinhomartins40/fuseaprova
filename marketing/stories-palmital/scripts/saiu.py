@@ -212,9 +212,9 @@ EXTRAS = [
      '💬 Grupo de estudos GRÁTIS no WhatsApp para o concurso da Prefeitura de Palmital!\n📌 Uma questão da banca todo dia às 8h\n✅ A resposta comentada às 20h\nTodo dia, até a prova (21/02).\n👉 Entre pelo link da bio!'),
     # v81 (07/12): como fazer a inscrição, tudo do Edital nº 01/2026 (itens 3.1, 5.2 a 5.12) e dos botões do site da FAU
     (81, 'campanha', 'Como se inscrever', {
-        'gancho': ['Não sabe como fazer a inscrição no concurso da Prefeitura de Palmital? Olha o passo a passo.'],
-        'meio': ['A inscrição é só pela internet, no site concursos FAU ponto com ponto bê érre. Em concursos abertos, toque em Prefeitura Municipal de Palmital, e depois em inscreva-se aqui.'],
-        'app': ['Faça o seu cadastro, escolha o seu cargo com atenção, porque depois não dá pra trocar, e gere o boleto.'],
+        'gancho': ['Não sabe fazer a inscrição no concurso da Prefeitura de Palmital? Vem comigo, que eu te mostro no site de verdade.'],
+        'meio': ['A inscrição é só pela internet. Abra o navegador e digite: concursos FAU ponto com ponto bê érre.', 'Desça até concursos abertos e toque em saiba mais, na Prefeitura Municipal de Palmital.', 'Aqui ficam o edital e o cronograma. Desça até o fim e toque em inscreva-se aqui.'],
+        'app': ['Se é a sua primeira vez, toque em primeira inscrição.', 'Preencha o cadastro completo: nome, CPF, endereço, celular, e-mail e uma senha. Guarde essa senha.', 'No final, marque que concorda com as normas do edital e toque em cadastrar e continuar. Depois, escolha o seu cargo com atenção, porque não dá pra trocar, e gere o boleto.'],
         'oferta': ['A taxa é de cem, cento e cinquenta ou duzentos reais, conforme a escolaridade do cargo. Pague o boleto em qualquer banco até vinte e oito de dezembro. Pix não vale.'],
         'fecho': ['A inscrição vai até vinte e sete de dezembro. E o passo a passo do seu cargo tá grátis no Fuse Aprova, pelo link da bio.']},
      '📝 Como fazer a inscrição no concurso da Prefeitura de Palmital:\n1️⃣ Entre em www.concursosfau.com.br\n2️⃣ Concursos abertos > Prefeitura Municipal de Palmital > Inscreva-se aqui\n3️⃣ Faça o cadastro e escolha o seu cargo (depois não dá para trocar)\n4️⃣ Gere o boleto: R$ 100 (fundamental), R$ 150 (médio/técnico) ou R$ 200 (superior)\n5️⃣ Pague em qualquer banco até 28/12. Pix, transferência e depósito não valem.\n📅 Inscrições até 27/12 às 23h59.\n👉 Passo a passo do seu cargo, grátis, no link da bio (Encontre o seu cargo).\nFonte: Edital nº 01/2026, itens 3.1 e 5.2 a 5.12.'),

@@ -2,22 +2,42 @@
   "gancho": [
     {
       "arquivo": "audio/v81/voz-gancho-1.wav",
-      "segundos": 5.346,
-      "texto": "Não sabe como fazer a inscrição no concurso da Prefeitura de Palmital? Olha o passo a passo."
+      "segundos": 7.298,
+      "texto": "Não sabe fazer a inscrição no concurso da Prefeitura de Palmital? Vem comigo, que eu te mostro no site de verdade."
     }
   ],
   "meio": [
     {
       "arquivo": "audio/v81/voz-meio-1.wav",
-      "segundos": 12.819,
-      "texto": "A inscrição é só pela internet, no site concursos FAU ponto com ponto bê érre. Em concursos abertos, toque em Prefeitura Municipal de Palmital, e depois em inscreva-se aqui."
+      "segundos": 7.6,
+      "texto": "A inscrição é só pela internet. Abra o navegador e digite: concursos FAU ponto com ponto bê érre."
+    },
+    {
+      "arquivo": "audio/v81/voz-meio-2.wav",
+      "segundos": 6.307,
+      "texto": "Desça até concursos abertos e toque em saiba mais, na Prefeitura Municipal de Palmital."
+    },
+    {
+      "arquivo": "audio/v81/voz-meio-3.wav",
+      "segundos": 6.345,
+      "texto": "Aqui ficam o edital e o cronograma. Desça até o fim e toque em inscreva-se aqui."
     }
   ],
   "app": [
     {
       "arquivo": "audio/v81/voz-app-1.wav",
-      "segundos": 7.31,
-      "texto": "Faça o seu cadastro, escolha o seu cargo com atenção, porque depois não dá pra trocar, e gere o boleto."
+      "segundos": 4.072,
+      "texto": "Se é a sua primeira vez, toque em primeira inscrição."
+    },
+    {
+      "arquivo": "audio/v81/voz-app-2.wav",
+      "segundos": 8.929,
+      "texto": "Preencha o cadastro completo: nome, CPF, endereço, celular, e-mail e uma senha. Guarde essa senha."
+    },
+    {
+      "arquivo": "audio/v81/voz-app-3.wav",
+      "segundos": 12.768,
+      "texto": "No final, marque que concorda com as normas do edital e toque em cadastrar e continuar. Depois, escolha o seu cargo com atenção, porque não dá pra trocar, e gere o boleto."
     }
   ],
   "oferta": [
