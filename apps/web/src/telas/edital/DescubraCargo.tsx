@@ -44,6 +44,7 @@ import {
   type PoseCapi,
 } from '../../ui';
 import l from '../licao/Licao.module.css';
+import { ComoSeInscrever } from './ComoSeInscrever';
 import s from './DescubraCargo.module.css';
 
 type Respostas = Partial<Record<string, RespostaRequisito>>;
@@ -206,6 +207,7 @@ function Inicio({
           </span>
           <IconeTraco nome="chevron" tamanho={22} />
         </button>
+        <ComoSeInscrever />
         <PergunteAoEdital />
         <Rodape />
       </div>
@@ -713,6 +715,9 @@ function Resultado({
         </div>
 
         {meuCargo !== null ? <EstudarCargo cargo={cargo} meuCargo={meuCargo} /> : null}
+
+        {/* quem atende aos requisitos já vê o passo a passo aberto */}
+        <ComoSeInscrever cargo={cargo} aberto={a.situacao === 'atende'} />
 
         <Cartao>
           <h2 className={s.subtitulo}>Seus requisitos</h2>
