@@ -4,6 +4,7 @@ Uso:
   python scripts/trilha.py v2     # gera public/audio/v2/trilha.wav no estilo do v2
   python scripts/trilha.py sfx    # gera os efeitos (whoosh, ding, pop)
 """
+import json
 import sys
 import pathlib
 import wave
@@ -384,5 +385,9 @@ if __name__ == '__main__':
         grava('sfx-pop.wav', pop())
     else:
         usa_estilo(alvo)
+        # vídeo longo (ex.: v81, 81 s) não pode ficar sem música no fim: a trilha cobre a fala + 20 s de cenas e logo
+        _narr = RAIZ / 'src' / alvo / 'narracao.json'
+        if _narr.exists():
+            DURACAO = max(DURACAO, sum(f['segundos'] for c in json.loads(_narr.read_text(encoding='utf-8')).values() for f in c) + 20)
         (SAIDA / alvo).mkdir(parents=True, exist_ok=True)
         grava(f'{alvo}/trilha.wav', trilha())

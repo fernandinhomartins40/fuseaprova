@@ -7,7 +7,7 @@ import { cor, fonte } from '../tema';
 import { Fundo } from './base';
 import type { PropsMeio } from './meios';
 
-// v81: o site real da FAU (capturas de 07/12/2026 num iPhone 13, 390 px de largura) dentro de um celular, com
+// v81: o site real da FAU (capturas de 07/12/2026 num tablet, 820 px de largura) dentro de um tablet, com
 // rolagem, zoom no botão, destaque e toque. Um passo por fala; as coordenadas são em px CSS da página capturada.
 
 export type PassoSite = {
@@ -23,8 +23,9 @@ export type PassoSite = {
   rolaTudo?: boolean;
 };
 
-const ESCALA = 2; // px do vídeo por px CSS: a tela do celular tem 780 px = 390 CSS
-const TELA = { x: 150, y: 590, w: 780, h: 1150 };
+const LARGURA = 820; // px CSS da página capturada
+const TELA = { x: 64, y: 590, w: 952, h: 1020 }; // termina acima do Aviso (SEGURO_BASE - 110)
+const ESCALA = TELA.w / LARGURA; // px do vídeo por px CSS
 const BARRA = 92;
 const suave = Easing.bezier(0.45, 0, 0.2, 1);
 
@@ -36,9 +37,10 @@ export const SiteReal: React.FC<PropsMeio & { passos: PassoSite[] }> = ({ falas,
   return (
     <Fundo p={pal}>
       <Cabeca texto={titulo} em={falas[0].ini} tamanho={110} faixa={pal.destaque} corFaixa={pal.tintaDestaque} />
-      {/* corpo do celular */}
-      <div style={{ position: 'absolute', left: TELA.x - 22, top: TELA.y - 22, width: TELA.w + 44, height: TELA.h + 44, borderRadius: 96, background: 'linear-gradient(160deg, #3A3F4B, #14161C)', boxShadow: '0 50px 90px rgba(0,0,0,0.55), inset 0 0 0 3px rgba(255,255,255,0.12)' }} />
-      <div style={{ position: 'absolute', left: TELA.x, top: TELA.y, width: TELA.w, height: TELA.h, borderRadius: 76, overflow: 'hidden', background: '#fff' }}>
+      {/* corpo do tablet, com a câmera na borda de cima */}
+      <div style={{ position: 'absolute', left: TELA.x - 30, top: TELA.y - 30, width: TELA.w + 60, height: TELA.h + 60, borderRadius: 60, background: 'linear-gradient(160deg, #3A3F4B, #14161C)', boxShadow: '0 50px 90px rgba(0,0,0,0.55), inset 0 0 0 3px rgba(255,255,255,0.12)' }} />
+      <div style={{ position: 'absolute', left: TELA.x + TELA.w / 2 - 7, top: TELA.y - 20, width: 14, height: 14, borderRadius: 7, background: '#0B0D12', boxShadow: 'inset 0 0 0 3px #262A33' }} />
+      <div style={{ position: 'absolute', left: TELA.x, top: TELA.y, width: TELA.w, height: TELA.h, borderRadius: 32, overflow: 'hidden', background: '#fff' }}>
         {/* barra de endereço do navegador */}
         <div style={{ position: 'absolute', left: 0, right: 0, top: 0, height: BARRA, background: '#F1F3F6', borderBottom: '2px solid #E1E4EA', display: 'flex', alignItems: 'center', padding: '0 26px', zIndex: 3 }}>
           <div style={{ flex: 1, height: 60, borderRadius: 30, background: '#fff', border: '2px solid #D9DDE4', display: 'flex', alignItems: 'center', gap: 14, padding: '0 22px', fontFamily: fonte.corpo, fontWeight: 800, fontSize: 30, color: '#30343B', whiteSpace: 'nowrap', overflow: 'hidden' }}>
@@ -75,8 +77,8 @@ const Pagina: React.FC<{ passo: PassoSite; ini: number; fim: number; visivel: nu
   const [ox, oy] = a ? [(a[0] + a[2] / 2) * ESCALA, (a[1] + a[3] / 2) * ESCALA] : [0, 0];
   return (
     <div style={{ position: 'absolute', left: 0, right: 0, top: BARRA, bottom: 0, overflow: 'hidden', opacity: visivel }}>
-      <div style={{ position: 'absolute', left: 0, top: 0, width: 390 * ESCALA, transformOrigin: `${ox}px ${oy}px`, transform: `translateY(${-y * ESCALA}px) scale(${z})` }}>
-        <Img src={staticFile(`img/fau/${passo.img}.jpg`)} style={{ width: 390 * ESCALA, display: 'block' }} />
+      <div style={{ position: 'absolute', left: 0, top: 0, width: LARGURA * ESCALA, transformOrigin: `${ox}px ${oy}px`, transform: `translateY(${-y * ESCALA}px) scale(${z})` }}>
+        <Img src={staticFile(`img/fau/${passo.img}.jpg`)} style={{ width: LARGURA * ESCALA, display: 'block' }} />
         {a ? (
           <>
             <div style={{ position: 'absolute', left: a[0] * ESCALA - 10, top: a[1] * ESCALA - 10, width: a[2] * ESCALA + 20, height: a[3] * ESCALA + 20, borderRadius: 26, border: `7px solid ${cor.laranjaVivo}`, boxShadow: `0 0 0 ${8 + Math.sin(frame / 5) * 4}px rgba(255,106,31,0.25)`, opacity: brilho }} />
