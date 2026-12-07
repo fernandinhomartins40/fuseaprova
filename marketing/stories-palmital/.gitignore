@@ -5,3 +5,5 @@ out/
 public/audio/
 public/telas/
 __pycache__/
+# Capturas do app para os vídeos de resposta do grupo (127 MB): refazer com e2e/_cap.cjs + scripts/respdia.py dados.
+public/img/respdia/

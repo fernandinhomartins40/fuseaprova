@@ -1,0 +1,45 @@
+{
+  "voz": "Pxxu743NJcLUqO1QxfD6",
+  "nomeVoz": "Isabela",
+  "modelo": "eleven_v4",
+  "semente": 1067,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Resposta do dia (grupo)",
+  "dia": "grupo",
+  "falas": {
+    "abre": [
+      "Lembra da questão de hoje? Olha a resposta."
+    ],
+    "A": [
+      "Se você marcou a letra A, acertou! Parabéns, você está mais perto da sua aprovação."
+    ],
+    "B": [
+      "Se você marcou a letra B, acertou! Parabéns, você está mais perto da sua aprovação."
+    ],
+    "C": [
+      "Se você marcou a letra C, acertou! Parabéns, você está mais perto da sua aprovação."
+    ],
+    "D": [
+      "Se você marcou a letra D, acertou! Parabéns, você está mais perto da sua aprovação."
+    ],
+    "E": [
+      "Se você marcou a letra E, acertou! Parabéns, você está mais perto da sua aprovação."
+    ],
+    "cta": [
+      "Quer treinar mais? Acesse Fuse Aprova ponto com ponto bê érre, barra cadastro. Cadastre-se já e comece a estudar com vinte questões grátis na trilha do seu cargo."
+    ]
+  },
+  "sementes": {
+    "cta:1": 2027
+  }
+}

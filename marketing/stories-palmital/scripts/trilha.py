@@ -235,6 +235,7 @@ for _n in range(52, 82):  # 78–79: campanha da amostra grátis e do concurso c
                              bumbo=0.58, baixo=0.32, brilho=_brilho, chimbal=0.8, semente=200 + _n * 7, groove=_g)
 # Videoaulas por dados: uma trilha por matéria, gerada uma vez só.
 ESTILOS['portugues'] = ESTILOS['aula1']
+ESTILOS['respdia'] = ESTILOS['v79']  # vídeos de resposta do diário do grupo
 ESTILOS['matematica'] = ESTILOS['aula2']
 
 

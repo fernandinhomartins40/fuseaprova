@@ -2,6 +2,7 @@ import './fontes';
 import React from 'react';
 import { Composition, Still } from 'remotion';
 import { Arte } from './arte/Arte';
+import { metaResposta, RespostaDia } from './respdia/RespostaDia';
 import { ALTURA, FPS, LARGURA } from './tema';
 import * as v1 from './v1';
 import * as v2 from './v2';
@@ -184,6 +185,7 @@ export const Raiz: React.FC = () => (
     {videos.map((v) => (
       <Composition key={v.id} id={v.id} component={v.Video} durationInFrames={v.linha.duracao} fps={FPS} width={LARGURA} height={ALTURA} />
     ))}
+    <Composition id="respdia" component={RespostaDia} calculateMetadata={metaResposta} defaultProps={{ n: 0 }} durationInFrames={900} fps={FPS} width={LARGURA} height={ALTURA} />
     <Still id="arte-feed" component={Arte} width={1080} height={1350} />
     <Still id="arte-story" component={Arte} width={1080} height={1920} defaultProps={{ story: true }} />
   </>
