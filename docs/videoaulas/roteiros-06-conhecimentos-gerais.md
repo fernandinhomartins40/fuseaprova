@@ -7,7 +7,7 @@ Regra D27: sem nome da prefeitura do concurso nem da banca nas telas. Cidades ci
 ---
 
 ## VA-116 · Relevo, regiões e polos do Paraná
-`parana-relevo-regioes` · História e geografia do Paraná · 21 questões · lote 16
+`parana-relevo-regioes` · História e geografia do Paraná · 21 questões · lote 22
 
 1. **relevo**
    - "De leste para oeste, o Paraná tem a planície litorânea, a Serra do Mar e três planaltos, como degraus de uma escada."
@@ -27,7 +27,7 @@ Regra D27: sem nome da prefeitura do concurso nem da banca nas telas. Cidades ci
 ---
 
 ## VA-117 · Fronteiras e divisas do Paraná
-`parana-fronteiras` · História e geografia do Paraná · 18 questões · lote 16
+`parana-fronteiras` · História e geografia do Paraná · 18 questões · lote 22
 
 1. **divisas**
    - "O Paraná faz divisa com São Paulo ao norte, Santa Catarina ao sul e Mato Grosso do Sul a oeste."
@@ -69,7 +69,7 @@ Regra D27: sem nome da prefeitura do concurso nem da banca nas telas. Cidades ci
 ---
 
 ## VA-119 · Rios do Paraná e como raciocinar sobre a hidrografia
-`parana-rios` · Realidade municipal · 24 questões · lote 17
+`parana-rios` · Realidade municipal · 24 questões · lote 22
 
 1. **grandes**
    - "Quase todos os rios do Paraná correm para o oeste, rumo ao rio Paraná. É por isso que nascem perto da serra e atravessam o estado."
@@ -89,7 +89,7 @@ Regra D27: sem nome da prefeitura do concurso nem da banca nas telas. Cidades ci
 ---
 
 ## VA-120 · Município, distrito e emancipação
-`municipio-distrito-emancipacao` · Realidade municipal · 18 questões · lote 17
+`municipio-distrito-emancipacao` · Realidade municipal · 18 questões · lote 22
 
 1. **distrito**
    - "Distrito é uma divisão do território do município, criada por lei municipal. Ele faz parte do município, e não é outro município."
@@ -129,7 +129,7 @@ Regra D27: sem nome da prefeitura do concurso nem da banca nas telas. Cidades ci
 ---
 
 ## VA-122 · Colonização do Sudoeste e do Oeste do Paraná
-`colonizacao-sudoeste-oeste` · Realidade municipal · 14 questões · lote 17
+`colonizacao-sudoeste-oeste` · Realidade municipal · 14 questões · lote 22
 
 1. **origem**
    - "Entre as décadas de 1940 e 1960, milhares de famílias do Rio Grande do Sul e de Santa Catarina vieram para o Sudoeste e o Oeste do Paraná, em busca de terra."

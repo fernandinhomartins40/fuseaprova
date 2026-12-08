@@ -25,7 +25,7 @@ BNCC, gestão escolar, ECA, assistência social, Código Florestal, trânsito, o
 ---
 
 ## VA-075 · ECA: quem é criança e quem garante os direitos
-`eca-artigos-iniciais` · ECA · 32 questões · lote 12
+`eca-artigos-iniciais` · ECA · 32 questões · lote 21
 
 1. **idade**
    - "Para o ECA, criança tem até 12 anos incompletos. Adolescente, de 12 a 18. Em casos excepcionais, a lei vale até os 21."
@@ -47,7 +47,7 @@ BNCC, gestão escolar, ECA, assistência social, Código Florestal, trânsito, o
 ---
 
 ## VA-076 · ECA: os cinco capítulos dos direitos fundamentais
-`eca-direitos-fundamentais` · ECA · 17 questões · lote 12
+`eca-direitos-fundamentais` · ECA · 17 questões · lote 22
 
 1. **cinco**
    - "O ECA organiza os direitos fundamentais em cinco capítulos."
@@ -68,7 +68,7 @@ BNCC, gestão escolar, ECA, assistência social, Código Florestal, trânsito, o
 ---
 
 ## VA-078 · Gestão escolar democrática
-`gestao-escolar-democratica` · Gestão escolar e PPP · 21 questões · lote 13
+`gestao-escolar-democratica` · Gestão escolar e PPP · 21 questões · lote 21
 
 1. **mudanca**
    - "Com a redemocratização, a ideia de administrar a escola deu lugar à de gestão, mais ampla e participativa."
@@ -113,7 +113,7 @@ BNCC, gestão escolar, ECA, assistência social, Código Florestal, trânsito, o
 ---
 
 ## VA-080 · Infrações de trânsito: natureza, pontos e penalidades
-`ctb-natureza-infracoes` · Legislação de trânsito (CTB) · 63 questões · lote 13
+`ctb-natureza-infracoes` · Legislação de trânsito (CTB) · 63 questões · lote 21
 
 1. **natureza**
    - "Toda infração tem uma natureza: leve, média, grave ou gravíssima."
@@ -122,16 +122,19 @@ BNCC, gestão escolar, ECA, assistência social, Código Florestal, trânsito, o
    - "Pontos: leve, 3. Média, 4. Grave, 5. Gravíssima, 7."
    - "Multas: 88,38, 130,16, 195,23 e 293,47 reais."
    - _tela:_ tabela natureza × pontos × multa.
-3. **tres-partes**
+3. **suspensao**
+   - "A habilitação é suspensa ao somar, em 12 meses, 20 pontos com duas gravíssimas, 30 com uma gravíssima ou 40 sem nenhuma."
+   - _tela:_ três degraus 20 · 30 · 40.
+4. **tres-partes**
    - "A banca separa três coisas: a natureza, a penalidade, como multa ou suspensão, e a medida administrativa, como retenção do veículo ou recolhimento da habilitação."
    - _tela:_ três colunas.
-4. **multiplicador**
+5. **multiplicador**
    - "Algumas gravíssimas têm a multa multiplicada, por 3, 5, 10 ou mais. Leia com atenção se aparece 'vezes'."
    - _tela:_ "× 3 · × 5 · × 10".
 
 **Resumo:** "3, 4, 5, 7 pontos" · "Natureza ≠ penalidade ≠ medida administrativa".
 
-> ⚖️ CTB, arts. 256, 258, 259 e 269 (valores da Lei 13.281/2016).
+> ⚖️ CTB, arts. 256, 258, 259, 261 e 269. Conferido em 08/12/2026 no Planalto (texto compilado): multas do art. 258 com a redação da Lei 13.281/2016 (sem mudança posterior), pontos do art. 259 e suspensão por 20/30/40 pontos do art. 261, I (Lei 14.071/2020).
 
 ---
 
@@ -395,7 +398,7 @@ BNCC, gestão escolar, ECA, assistência social, Código Florestal, trânsito, o
 ---
 
 ## VA-113 · EPI e EPC
-`epi-epc` · Segurança do trabalho e NRs · 28 questões · lote 16
+`epi-epc` · Segurança do trabalho e NRs · 28 questões · lote 21
 
 1. **epi**
    - "EPI é o equipamento de proteção individual: usado pela pessoa, como capacete, luva, óculos e protetor auricular."
@@ -412,7 +415,7 @@ BNCC, gestão escolar, ECA, assistência social, Código Florestal, trânsito, o
 
 **Resumo:** "EPI: na pessoa" · "EPC: no ambiente e primeiro" · "EPI gratuito, com CA".
 
-> ⚖️ NR-6.
+> ⚖️ NR-6 (texto de 2025), conferida em 08/12/2026: a organização fornece EPI gratuito, adequado ao risco, só o aprovado (CA), e orienta e treina (6.5.1); o trabalhador usa, cuida da limpeza, guarda e conservação e comunica dano ou extravio (6.6.1). A prioridade da proteção coletiva vem da hierarquia de medidas da NR-01 (1.5.5.1.2).
 
 ---
 

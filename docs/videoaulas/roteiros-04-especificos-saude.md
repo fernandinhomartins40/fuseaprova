@@ -26,7 +26,7 @@ SUS, Atenção Básica, assistência farmacêutica, cálculo de medicação, far
 ---
 
 ## VA-054 · Política Nacional de Atenção Básica: princípios e diretrizes
-`pnab-principios-diretrizes` · Atenção Básica (PNAB) · 28 questões · lote 9
+`pnab-principios-diretrizes` · Atenção Básica (PNAB) · 28 questões · lote 21
 
 1. **porta**
    - "A Atenção Básica é a porta de entrada preferencial do SUS e coordena o cuidado na rede."
@@ -49,7 +49,7 @@ SUS, Atenção Básica, assistência farmacêutica, cálculo de medicação, far
 ---
 
 ## VA-055 · Saúde da Família, apoio matricial e equipes multiprofissionais
-`saude-da-familia-matricial` · Atenção Básica (PNAB) · 24 questões · lote 9
+`saude-da-familia-matricial` · Atenção Básica (PNAB) · 24 questões · lote 21
 
 1. **equipe**
    - "A equipe de Saúde da Família tem, no mínimo, médico, enfermeiro, auxiliar ou técnico de enfermagem e agentes comunitários de saúde."
@@ -62,12 +62,12 @@ SUS, Atenção Básica, assistência farmacêutica, cálculo de medicação, far
    - "A ideia é trabalhar junto, e não só encaminhar."
    - _tela:_ duas equipes de mãos dadas.
 4. **emulti**
-   - "Esse apoio já foi feito pelos NASF. Desde 2023, são as equipes multiprofissionais, as eMulti."
+   - "Esse apoio era feito pelos NASF. Desde 2023, com a Portaria 635, ele é feito pelas equipes multiprofissionais, as eMulti."
    - _tela:_ "NASF → eMulti (2023)".
 
 **Resumo:** "Equipe mínima: médico, enfermeiro, técnico e ACS" · "Matriciar = trabalhar junto e ensinar".
 
-> ⚖️ Portaria GM/MS 635/2023 (eMulti); conferir o número de pessoas por equipe na norma vigente antes de citá-lo.
+> ⚖️ Portaria GM/MS 635/2023 (eMulti), conferida em 08/12/2026 no Saúde Legis: institui as eMulti (Ampliada, Complementar e Estratégica), que atuam de forma complementar e integrada às equipes da APS, com apoio matricial, discussão de casos e atendimento compartilhado. A portaria não cita o NASF; a fala diz só que o apoio "era feito pelos NASF". Equipe mínima da eSF: PNAB 2017.
 
 ---
 
@@ -281,7 +281,7 @@ SUS, Atenção Básica, assistência farmacêutica, cálculo de medicação, far
 ---
 
 ## VA-108 · Lei 8.080 e Lei 8.142: o que cada uma trata
-`lei-8080-8142` · SUS: Leis 8.080 e 8.142/1990 · 29 questões · lote 11
+`lei-8080-8142` · SUS: Leis 8.080 e 8.142/1990 · 29 questões · lote 21
 
 1. **duas**
    - "As duas leis orgânicas da saúde são de 1990."
@@ -294,7 +294,7 @@ SUS, Atenção Básica, assistência farmacêutica, cálculo de medicação, far
    - "Conferência de Saúde a cada 4 anos e Conselho de Saúde permanente e deliberativo, com metade das vagas para usuários."
    - _tela:_ conferência e conselho com 50% de usuários.
 4. **repasse**
-   - "Para receber recursos fundo a fundo, o município precisa ter fundo de saúde, conselho, plano de saúde e relatório de gestão."
+   - "Para receber recursos fundo a fundo, o município precisa ter, entre outros requisitos, fundo de saúde, conselho, plano de saúde e relatório de gestão."
    - _tela:_ checklist com os quatro itens.
 
 **Resumo:** "8.080 = organização" · "8.142 = participação e recursos".
@@ -324,7 +324,7 @@ SUS, Atenção Básica, assistência farmacêutica, cálculo de medicação, far
 ---
 
 ## VA-110 · Princípios doutrinários e organizativos do SUS
-`sus-principios` · SUS: princípios e diretrizes · 24 questões · lote 12
+`sus-principios` · SUS: princípios e diretrizes · 24 questões · lote 21
 
 1. **doutrinarios**
    - "Os princípios doutrinários dizem o que o SUS promete: universalidade, equidade e integralidade."

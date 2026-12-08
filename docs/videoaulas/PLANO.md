@@ -255,15 +255,15 @@ O lote exato de cada vídeo está no índice (§9).
 | VA-048 | Aumentos e reduções sucessivos | `aumentos-sucessivos` | 7 | 4 | no ar | [02-matematica](roteiros-02-matematica.md) |
 | VA-049 | Sequências que se repetem | `sequencias-repetitivas` | 7 | 4 | no ar | [02-matematica](roteiros-02-matematica.md) |
 | VA-050 | Sistemas de equações | `sistemas-de-equacoes` | 5 | 4 | no ar | [02-matematica](roteiros-02-matematica.md) |
-| VA-051 | Teoria das três idades dos arquivos | `arquivo-tres-idades` | 23 | 5 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
+| VA-051 | Teoria das três idades dos arquivos | `arquivo-tres-idades` | 23 | 22 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
 | VA-052 | Métodos de arquivamento | `metodos-de-arquivamento` | 15 | 5 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
 | VA-053 | Sistemas de distribuição de medicamentos no hospital | `distribuicao-de-medicamentos` | 19 | 9 | roteiro | [04-especificos-saude](roteiros-04-especificos-saude.md) |
-| VA-054 | Política Nacional de Atenção Básica: princípios e diretrizes | `pnab-principios-diretrizes` | 28 | 9 | roteiro | [04-especificos-saude](roteiros-04-especificos-saude.md) |
-| VA-055 | Saúde da Família, apoio matricial e equipes multiprofissionais | `saude-da-familia-matricial` | 24 | 9 | roteiro | [04-especificos-saude](roteiros-04-especificos-saude.md) |
+| VA-054 | Política Nacional de Atenção Básica: princípios e diretrizes | `pnab-principios-diretrizes` | 28 | 21 | roteiro | [04-especificos-saude](roteiros-04-especificos-saude.md) |
+| VA-055 | Saúde da Família, apoio matricial e equipes multiprofissionais | `saude-da-familia-matricial` | 24 | 21 | roteiro | [04-especificos-saude](roteiros-04-especificos-saude.md) |
 | VA-056 | BNCC na Educação Infantil: eixos, direitos e campos de experiência | `bncc-educacao-infantil` | 15 | 12 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
 | VA-057 | Em que grupo fica cada conta | `contas-grupos-natureza` | 22 | 5 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
-| VA-058 | Restos a pagar processados e não processados | `restos-a-pagar` | 36 | 5 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
-| VA-059 | Receita orçamentária e dívida ativa | `receita-orcamentaria-divida-ativa` | 31 | 5 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
+| VA-058 | Restos a pagar processados e não processados | `restos-a-pagar` | 36 | 21 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
+| VA-059 | Receita orçamentária e dívida ativa | `receita-orcamentaria-divida-ativa` | 31 | 22 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
 | VA-060 | Etapas da despesa: empenho, liquidação e pagamento | `etapas-da-despesa` | 24 | 5 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
 | VA-061 | Depreciação e valor contábil líquido | `depreciacao-valor-contabil` | 22 | 6 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
 | VA-062 | Créditos adicionais | `creditos-adicionais` | 21 | 6 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
@@ -274,17 +274,17 @@ O lote exato de cada vídeo está no índice (§9).
 | VA-067 | Lei do orçamento: o que pode e o que não pode | `lei-do-orcamento` | 15 | 6 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
 | VA-068 | Contas do prefeito: parecer prévio e julgamento | `parecer-previo-contas-prefeito` | 16 | 7 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
 | VA-069 | Cálculo de medicação: volume, porcentagem e gotejamento | `calculo-de-medicacao` | 17 | 10 | roteiro | [04-especificos-saude](roteiros-04-especificos-saude.md) |
-| VA-070 | Lançamento tributário e decadência | `lancamento-decadencia` | 33 | 7 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
+| VA-070 | Lançamento tributário e decadência | `lancamento-decadencia` | 33 | 21 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
 | VA-071 | Suspensão, extinção e exclusão do crédito | `suspensao-extincao-exclusao` | 27 | 7 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
 | VA-072 | Imunidades e regras do IPTU | `imunidades-iptu` | 22 | 7 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
 | VA-073 | Taxa: quando pode ser cobrada | `taxa-requisitos` | 20 | 7 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
 | VA-074 | Obrigação tributária e sujeito passivo | `obrigacao-tributaria` | 19 | 7 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
-| VA-075 | ECA: quem é criança e quem garante os direitos | `eca-artigos-iniciais` | 32 | 12 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
-| VA-076 | ECA: os cinco capítulos dos direitos fundamentais | `eca-direitos-fundamentais` | 17 | 12 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
+| VA-075 | ECA: quem é criança e quem garante os direitos | `eca-artigos-iniciais` | 32 | 21 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
+| VA-076 | ECA: os cinco capítulos dos direitos fundamentais | `eca-direitos-fundamentais` | 17 | 22 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
 | VA-077 | Vias de administração de medicamentos | `vias-de-administracao` | 15 | 10 | roteiro | [04-especificos-saude](roteiros-04-especificos-saude.md) |
-| VA-078 | Gestão escolar democrática | `gestao-escolar-democratica` | 21 | 13 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
+| VA-078 | Gestão escolar democrática | `gestao-escolar-democratica` | 21 | 21 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
 | VA-079 | Código Florestal: APP e Reserva Legal | `codigo-florestal-app` | 16 | 13 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
-| VA-080 | Infrações de trânsito: natureza, pontos e penalidades | `ctb-natureza-infracoes` | 63 | 13 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
+| VA-080 | Infrações de trânsito: natureza, pontos e penalidades | `ctb-natureza-infracoes` | 63 | 21 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
 | VA-081 | Vias e velocidade máxima sem placa | `ctb-vias-velocidade` | 32 | 13 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
 | VA-082 | Definições de veículos no CTB | `ctb-definicoes-veiculos` | 29 | 13 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
 | VA-083 | Sistema Nacional de Trânsito: quem faz o quê | `ctb-sistema-nacional` | 27 | 14 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
@@ -294,7 +294,7 @@ O lote exato de cada vídeo está no índice (§9).
 | VA-087 | Placas de trânsito pela mensagem | `ctb-placas` | 19 | 14 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
 | VA-088 | Gestos e apitos do agente de trânsito | `ctb-gestos-agente` | 15 | 15 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
 | VA-089 | Lei 8.662: competência e atribuição privativa | `lei-8662-atribuicoes` | 16 | 15 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
-| VA-090 | Limite de despesa com pessoal na LRF | `lrf-limite-pessoal` | 28 | 8 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
+| VA-090 | Limite de despesa com pessoal na LRF | `lrf-limite-pessoal` | 28 | 22 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
 | VA-091 | Relatórios fiscais: RREO e RGF | `lrf-rreo-rgf` | 16 | 8 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
 | VA-092 | Contrato administrativo na Lei 14.133 | `contrato-administrativo` | 18 | 8 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
 | VA-093 | Excel: datas, contagem e posição | `excel-funcoes` | 19 | 8 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
@@ -309,24 +309,24 @@ O lote exato de cada vídeo está no índice (§9).
 | VA-102 | Luzes e símbolos do painel de máquinas | `painel-de-maquinas` | 15 | 15 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
 | VA-103 | LOAS e NOB-SUAS: objetivos, princípios e diretrizes | `loas-nob-suas` | 18 | 15 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
 | VA-104 | Funções da assistência social, CRAS e CREAS | `suas-funcoes-cras-creas` | 18 | 15 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
-| VA-105 | Pronomes de tratamento e vocativo | `pronomes-de-tratamento` | 27 | 9 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
+| VA-105 | Pronomes de tratamento e vocativo | `pronomes-de-tratamento` | 27 | 22 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
 | VA-106 | Atos oficiais: reconheça pela função | `atos-oficiais` | 21 | 9 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
 | VA-107 | Documentos do cidadão e da administração | `requerimento-e-edital` | 15 | 9 | roteiro | [03-especificos-gestao-publica](roteiros-03-especificos-gestao-publica.md) |
-| VA-108 | Lei 8.080 e Lei 8.142: o que cada uma trata | `lei-8080-8142` | 29 | 11 | roteiro | [04-especificos-saude](roteiros-04-especificos-saude.md) |
+| VA-108 | Lei 8.080 e Lei 8.142: o que cada uma trata | `lei-8080-8142` | 29 | 21 | roteiro | [04-especificos-saude](roteiros-04-especificos-saude.md) |
 | VA-109 | Lei 8.080: os princípios do artigo 7º | `lei-8080-art7` | 18 | 12 | roteiro | [04-especificos-saude](roteiros-04-especificos-saude.md) |
-| VA-110 | Princípios doutrinários e organizativos do SUS | `sus-principios` | 24 | 12 | roteiro | [04-especificos-saude](roteiros-04-especificos-saude.md) |
+| VA-110 | Princípios doutrinários e organizativos do SUS | `sus-principios` | 24 | 21 | roteiro | [04-especificos-saude](roteiros-04-especificos-saude.md) |
 | VA-111 | Terapia ocupacional na saúde mental | `to-saude-mental` | 16 | 12 | roteiro | [04-especificos-saude](roteiros-04-especificos-saude.md) |
 | VA-112 | RAPS: componentes e pontos de atenção | `raps-componentes` | 17 | 12 | roteiro | [04-especificos-saude](roteiros-04-especificos-saude.md) |
-| VA-113 | EPI e EPC | `epi-epc` | 28 | 16 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
+| VA-113 | EPI e EPC | `epi-epc` | 28 | 21 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
 | VA-114 | EPI para cada parte do corpo | `epi-por-parte-do-corpo` | 15 | 16 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
 | VA-115 | Código de Ética do Assistente Social | `codigo-de-etica-servico-social` | 22 | 16 | roteiro | [05-especificos-social-educacao-operacional](roteiros-05-especificos-social-educacao-operacional.md) |
-| VA-116 | Relevo, regiões e polos do Paraná | `parana-relevo-regioes` | 21 | 16 | roteiro | [06-conhecimentos-gerais](roteiros-06-conhecimentos-gerais.md) |
-| VA-117 | Fronteiras e divisas do Paraná | `parana-fronteiras` | 18 | 16 | roteiro | [06-conhecimentos-gerais](roteiros-06-conhecimentos-gerais.md) |
+| VA-116 | Relevo, regiões e polos do Paraná | `parana-relevo-regioes` | 21 | 22 | roteiro | [06-conhecimentos-gerais](roteiros-06-conhecimentos-gerais.md) |
+| VA-117 | Fronteiras e divisas do Paraná | `parana-fronteiras` | 18 | 22 | roteiro | [06-conhecimentos-gerais](roteiros-06-conhecimentos-gerais.md) |
 | VA-118 | Povos indígenas do Paraná | `parana-povos-indigenas` | 5 | 17 | roteiro | [06-conhecimentos-gerais](roteiros-06-conhecimentos-gerais.md) |
-| VA-119 | Rios do Paraná e como raciocinar sobre a hidrografia | `parana-rios` | 24 | 17 | roteiro | [06-conhecimentos-gerais](roteiros-06-conhecimentos-gerais.md) |
-| VA-120 | Município, distrito e emancipação | `municipio-distrito-emancipacao` | 18 | 17 | roteiro | [06-conhecimentos-gerais](roteiros-06-conhecimentos-gerais.md) |
+| VA-119 | Rios do Paraná e como raciocinar sobre a hidrografia | `parana-rios` | 24 | 22 | roteiro | [06-conhecimentos-gerais](roteiros-06-conhecimentos-gerais.md) |
+| VA-120 | Município, distrito e emancipação | `municipio-distrito-emancipacao` | 18 | 22 | roteiro | [06-conhecimentos-gerais](roteiros-06-conhecimentos-gerais.md) |
 | VA-121 | Feriados, ponto facultativo e datas comemorativas | `feriados-ponto-facultativo` | 16 | 17 | roteiro | [06-conhecimentos-gerais](roteiros-06-conhecimentos-gerais.md) |
-| VA-122 | Colonização do Sudoeste e do Oeste do Paraná | `colonizacao-sudoeste-oeste` | 14 | 17 | roteiro | [06-conhecimentos-gerais](roteiros-06-conhecimentos-gerais.md) |
+| VA-122 | Colonização do Sudoeste e do Oeste do Paraná | `colonizacao-sudoeste-oeste` | 14 | 22 | roteiro | [06-conhecimentos-gerais](roteiros-06-conhecimentos-gerais.md) |
 | VA-123 | Atrativos turísticos do Paraná | `parana-atrativos-turisticos` | 11 | 18 | roteiro | [06-conhecimentos-gerais](roteiros-06-conhecimentos-gerais.md) |
 | VA-124 | Toponímia: de onde vêm os nomes dos lugares | `toponimia` | 11 | 18 | roteiro | [06-conhecimentos-gerais](roteiros-06-conhecimentos-gerais.md) |
 | VA-125 | Eleições municipais e Câmara de Vereadores | `eleicoes-municipais` | 10 | 18 | roteiro | [06-conhecimentos-gerais](roteiros-06-conhecimentos-gerais.md) |

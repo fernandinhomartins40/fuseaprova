@@ -7,7 +7,7 @@ Arquivologia, contabilidade geral e pública, controle externo, direito tributá
 ---
 
 ## VA-051 · Teoria das três idades dos arquivos
-`arquivo-tres-idades` · Arquivologia · 23 questões · lote 5
+`arquivo-tres-idades` · Arquivologia · 23 questões · lote 22
 
 1. **ideia**
    - "Os documentos passam por três fases. O que define a fase é o uso, e não a idade em anos."
@@ -70,7 +70,7 @@ Arquivologia, contabilidade geral e pública, controle externo, direito tributá
 ---
 
 ## VA-058 · Restos a pagar processados e não processados
-`restos-a-pagar` · Contabilidade pública · 36 questões · lote 5
+`restos-a-pagar` · Contabilidade pública · 36 questões · lote 21
 
 1. **ideia**
    - "Restos a pagar são as despesas empenhadas no ano que não foram pagas até 31 de dezembro."
@@ -90,10 +90,12 @@ Arquivologia, contabilidade geral e pública, controle externo, direito tributá
 
 **Resumo:** "Restos = empenhado − pago" · "Processado: já liquidado" · "Pagar restos é extraorçamentário".
 
+> ⚖️ MCASP: a página do Tesouro não abriu na conferência de 08/12/2026. O roteiro não cita edição e usa só conceitos que não mudaram entre as edições (processado = liquidado; pagamento de restos é dispêndio extraorçamentário). Conferir a edição vigente antes de citar número de edição.
+
 ---
 
 ## VA-059 · Receita orçamentária e dívida ativa
-`receita-orcamentaria-divida-ativa` · Contabilidade pública · 31 questões · lote 5
+`receita-orcamentaria-divida-ativa` · Contabilidade pública · 31 questões · lote 22
 
 1. **ideia**
    - "Receita orçamentária é o dinheiro que fica com o ente e financia o orçamento: tributos, transferências, serviços."
@@ -306,7 +308,7 @@ Arquivologia, contabilidade geral e pública, controle externo, direito tributá
 ---
 
 ## VA-070 · Lançamento tributário e decadência
-`lancamento-decadencia` · Direito tributário · 33 questões · lote 7
+`lancamento-decadencia` · Direito tributário · 33 questões · lote 21
 
 1. **lancamento**
    - "Lançamento é o ato do fisco que constitui o crédito tributário. Ele olha para trás: usa a lei do dia do fato gerador."
@@ -415,7 +417,7 @@ Arquivologia, contabilidade geral e pública, controle externo, direito tributá
 ---
 
 ## VA-090 · Limite de despesa com pessoal na LRF
-`lrf-limite-pessoal` · Lei de Responsabilidade Fiscal · 28 questões · lote 8
+`lrf-limite-pessoal` · Lei de Responsabilidade Fiscal · 28 questões · lote 22
 
 1. **ideia**
    - "A LRF limita a despesa com pessoal a uma parte da receita corrente líquida, a RCL."
@@ -432,7 +434,7 @@ Arquivologia, contabilidade geral e pública, controle externo, direito tributá
 
 **Resumo:** "Município: 60% (54 + 6)" · "90% alerta, 95% prudencial".
 
-> ⚖️ LC 101/2000, arts. 19, 20 e 22.
+> ⚖️ LC 101/2000, arts. 19, 20, 22 e 59. Conferido em 08/12/2026 no Planalto: 60% para municípios (art. 19, III), 6% Legislativo e 54% Executivo (art. 20, III), prudencial de 95% (art. 22, parágrafo único) e alerta em 90% (art. 59, § 1º, II); sem redação nova nesses dispositivos.
 
 ---
 
@@ -502,7 +504,7 @@ Arquivologia, contabilidade geral e pública, controle externo, direito tributá
 ---
 
 ## VA-105 · Pronomes de tratamento e vocativo
-`pronomes-de-tratamento` · Redação oficial · 27 questões · lote 9
+`pronomes-de-tratamento` · Redação oficial · 27 questões · lote 22
 
 1. **excelencia**
    - "Vossa Excelência é para altas autoridades: presidente, governador, prefeito, ministros, parlamentares e juízes."
@@ -520,7 +522,7 @@ Arquivologia, contabilidade geral e pública, controle externo, direito tributá
 
 **Resumo:** "Excelência para altas autoridades" · "Senhoria para os demais" · "Verbo na 3ª pessoa".
 
-> ⚖️ Manual de Redação da Presidência da República, 3ª edição (2018).
+> ⚖️ Manual de Redação da Presidência da República, 3ª edição (2018). No Executivo federal, o Decreto 9.758/2019 adotou "senhor" como tratamento único entre agentes públicos; a aula segue o Manual, que é o que as provas cobram.
 
 ---
 
