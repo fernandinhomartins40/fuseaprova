@@ -1353,3 +1353,356 @@ Fonoaudiologia · 10 questões · fila nº 814
 **Questões-alvo:** 0113195e-16cb-5b11-9232-94b6f22dfb29 · f489ec2e-2b3b-5aac-b489-08eea27eccb9 · 0302057e-c27e-59c7-9be2-2a305c2ac830
 
 > Fonte: Douglas, *Fisiologia aplicada à Fonoaudiologia*; Bianchini, *Articulação temporomandibular: implicações, limitações e possibilidades fonoaudiológicas*. Tema clínico, sem norma oficial.
+
+---
+
+## VA-1041 · Testes psicológicos: personalidade, atenção, inteligência e outros construtos
+`testes-personalidade-x-testes-atencao`
+<!-- fila n=818 -->
+Avaliação psicológica e testes · 10 questões · fila nº 818
+
+1. **construto**
+   - "Todo teste psicológico mede um construto: aquilo que se quer avaliar, como atenção, inteligência ou personalidade. Escolher o teste é, antes de tudo, saber qual construto se procura."
+   - _tela:_ [classificação em caixas] prateleira com caixas etiquetadas: atenção, inteligência, personalidade, visomotor.
+2. **satepsi**
+   - "Só podem ser usados os testes com parecer favorável no SATEPSI, o sistema do Conselho Federal de Psicologia. E cada teste vale para uma faixa de idade: teste de adulto não serve para criança."
+   - _tela:_ [cartão de lei] selo "SATEPSI · favorável" e uma régua de idade embaixo.
+3. **personalidade**
+   - "Para personalidade há dois grupos. Os inventários, com perguntas de autorrelato, como os de cinco fatores. E os projetivos e expressivos, em que a pessoa desenha, monta cores ou interpreta manchas, como Pfister, Wartegg, Zulliger, Rorschach e o PMK."
+   - _tela:_ [tabela comparativa] inventário × projetivo: questionário × manchas de tinta e pirâmide colorida.
+4. **atencao**
+   - "Testes de atenção medem a capacidade de achar estímulos-alvo no meio de distratores, com tempo marcado. Há atenção concentrada, dividida e alternada."
+   - _tela:_ [contador] grade de símbolos com um cronômetro; alguns símbolos são circulados.
+5. **inteligencia**
+   - "Inteligência geral é medida por matrizes, como as de Raven: completar um padrão lógico que falta."
+   - _tela:_ [classificação em caixas] matriz 3×3 com a última peça faltando.
+6. **outros**
+   - "E há os que medem percepção e coordenação visomotora, como o Bender, em que a criança copia figuras. Ou construtos como desenvolvimento e resiliência infantil."
+   - _tela:_ [classificação em caixas] figuras geométricas sendo copiadas a lápis.
+7. **pergunta**
+   - "Pergunta-relâmpago: um teste em que a pessoa monta pirâmides com quadrados coloridos mede atenção ou personalidade?"
+   - _tela:_ [pergunta-relâmpago] pirâmide colorida gira entre duas caixas.
+
+**Resumo:** "Primeiro o construto, depois o teste" · "Só com parecer favorável no SATEPSI" · "Idade do teste tem que bater".
+
+**Questões-alvo:** 04c83efb-e537-57d6-9d61-42ef62e6debe · b3d75ce2-99a1-5c26-b5cf-3e8856d1b5fc · c08ac833-4c72-52db-bbcd-c95e5e2fe4b4
+
+> Fonte: Resolução CFP 31/2022 (avaliação psicológica e SATEPSI); lista de testes favoráveis em satepsi.cfp.org.br. ⚖️ A lista do SATEPSI muda: conferir a situação e a faixa etária de cada teste citado antes de gravar.
+
+---
+
+## VA-1042 · Resina composta: matriz, carga, silano e a contração
+`resinas-compostas-monomeros-carga-aditivos`
+<!-- fila n=827 -->
+Odontologia clínica · 13 questões · fila nº 827
+
+1. **tres**
+   - "Toda resina composta tem três partes básicas: a matriz orgânica, a carga inorgânica e o agente de união que liga as duas."
+   - _tela:_ [classificação em caixas] três camadas encaixando: gel, pedrinhas e uma cola.
+2. **matriz**
+   - "A matriz é feita de monômeros dimetacrilatos, como o Bis-GMA. Ele é uma molécula grande, pesada e muito viscosa. Por isso se mistura um monômero menor e fluido, como o TEGDMA, para dar consistência de trabalho."
+   - _tela:_ [tabela comparativa] Bis-GMA × TEGDMA: molécula grande e grossa × pequena e fluida.
+3. **carga**
+   - "A carga são partículas de vidro ou sílica. Elas aumentam a resistência, dão radiopacidade e diminuem a contração."
+   - _tela:_ [classificação em caixas] partículas caindo na matriz com três selos: força, raio X, menos contração.
+4. **silano**
+   - "O silano é o agente de união: cola a carga na matriz. Sem ele, as partículas se soltariam."
+   - _tela:_ [fluxograma] partícula ← silano → matriz, com um elo de corrente.
+5. **contracao**
+   - "Na polimerização, as moléculas pequenas se juntam numa grande e o volume encolhe. Quanto mais monômero e menos carga, maior a contração. Por isso se insere em pequenos incrementos."
+   - _tela:_ [contador] bloco de resina encolhendo; ao lado, camadas finas sendo empilhadas.
+6. **tipos**
+   - "Pelo tamanho da carga, as resinas são micropartículas, híbridas e nanoparticuladas. As híbridas misturam tamanhos e servem para dentes anteriores e posteriores."
+   - _tela:_ [tabela comparativa] três frascos com grãos de tamanhos diferentes.
+7. **pergunta**
+   - "Pergunta-relâmpago: aumentar a carga da resina aumenta ou diminui a contração?"
+   - _tela:_ [pergunta-relâmpago] seta de contração balança.
+
+**Resumo:** "Matriz + carga + silano" · "Bis-GMA é viscoso, TEGDMA dilui" · "Mais carga, menos contração".
+
+**Questões-alvo:** 829ab92b-e418-5be8-96a9-b7663c21717d · a0c57d62-0a9b-51c1-a74c-e2394ae12a1d · 24183498-ae06-5c28-9fc1-7ec274f41dc9
+
+> Fonte: Anusavice, *Phillips: Materiais Dentários*, capítulo de resinas compostas; Baratieri, *Odontologia restauradora*. Tema técnico, sem norma oficial.
+
+---
+
+## VA-1043 · Avaliação vocal: perceptiva, medidas e o que é essencial
+`conceitos-avaliacao-vocal`
+<!-- fila n=830 -->
+Fonoaudiologia · 9 questões · fila nº 830
+
+1. **objetivo**
+   - "Avaliar a voz é descrever o perfil vocal da pessoa e descobrir quanto o comportamento vocal pesa na disfonia. É trabalho de fono e médico juntos."
+   - _tela:_ [fluxograma] paciente → fono (ouvido) e médico (laringe) → diagnóstico.
+2. **perceptiva**
+   - "A base é a análise perceptivo-auditiva: o fono ouve e descreve a qualidade da voz, se rouca, soprosa, tensa, e quanto."
+   - _tela:_ [contador] orelha estilizada e uma escala de 0 a 3.
+3. **pitch**
+   - "Duas palavras que confundem. Pitch é a sensação de altura, grave ou agudo, ligada à frequência. Loudness é a sensação de intensidade, forte ou fraco."
+   - _tela:_ [tabela comparativa] pitch × loudness: notas subindo × volume aumentando.
+4. **tmf**
+   - "O tempo máximo de fonação mede quanto tempo a pessoa sustenta uma vogal. É simples, não invasivo e avalia a eficiência do fechamento da glote."
+   - _tela:_ [contador] cronômetro correndo enquanto um "aaaa" se estende.
+5. **sz**
+   - "A relação s/z compara o tempo do 's' com o do 'z'. Perto de 1 é o esperado. Se o 'z', que usa a voz, dura bem menos, suspeite de problema nas pregas."
+   - _tela:_ [contador] duas barras, s e z, e a divisão dando perto de 1.
+6. **essencial**
+   - "O essencial na clínica: perceptivo-auditiva, medidas como o tempo máximo de fonação, relação corpo e voz, e, para quem usa a voz no trabalho, observar no local. Exame eletrofisiológico não faz parte da rotina básica."
+   - _tela:_ [classificação em caixas] quatro itens entram em "essencial"; um eletrodo fica do lado de fora.
+7. **pergunta**
+   - "Pergunta-relâmpago: a sensação de voz forte ou fraca se chama pitch ou loudness?"
+   - _tela:_ [pergunta-relâmpago] as duas palavras piscam.
+
+**Resumo:** "Perceptivo-auditiva é a base" · "Pitch = altura · loudness = intensidade" · "TMF e s/z medem eficiência glótica".
+
+**Questões-alvo:** 259ea6ad-ab90-5dec-8b12-cb19fbf38522 · 1dba650f-6286-5873-9c6c-fd9ebfea9c8b · 28cf75d6-ad38-5f72-8dd8-7700939ebfea
+
+> Fonte: Behlau (org.), *Voz: o livro do especialista*, vol. 1, capítulo de avaliação; consenso de avaliação perceptivo-auditiva (CAPE-V). Tema clínico, sem norma oficial. ⚖️ Valores de referência do TMF variam por sexo e idade: o roteiro não os cita.
+
+---
+
+## VA-1044 · Cultura, clima e estrutura organizacional
+`cultura-clima-estrutura-organizacional`
+<!-- fila n=831 -->
+Psicologia organizacional e do trabalho · 9 questões · fila nº 831
+
+1. **tres**
+   - "Três ideias que andam juntas numa organização: cultura, clima e estrutura. Parecem iguais, mas não são."
+   - _tela:_ [classificação em caixas] prédio com três camadas: alicerce, ar e vigas.
+2. **cultura**
+   - "Cultura é o jeito de ser da organização: valores, crenças e regras não escritas que passam de geração em geração. Muda devagar. Schein a divide em artefatos visíveis, valores declarados e pressupostos que ninguém questiona."
+   - _tela:_ [pirâmide] iceberg: artefatos na ponta, valores no meio, pressupostos no fundo.
+3. **clima**
+   - "Clima é como as pessoas percebem e sentem o ambiente agora. É a temperatura do momento: muda rápido, com um chefe novo ou uma demissão."
+   - _tela:_ [contador] termômetro subindo e descendo.
+4. **estrutura**
+   - "Estrutura é como o trabalho é dividido e coordenado: hierarquia, setores, quem responde a quem. Aparece no organograma."
+   - _tela:_ [fluxograma] organograma se desenhando.
+5. **socializacao**
+   - "Quando alguém chega, a organização o socializa na cultura. Na socialização por investidura, ela confirma e aproveita o que o novato já traz. No despojamento, ela tenta apagar traços dele para moldá-lo."
+   - _tela:_ [tabela comparativa] investidura × despojamento: peça encaixando como está × peça sendo lixada.
+6. **linha**
+   - "Em gestão de pessoas, linha e staff dividem tarefas. A linha, o gerente, decide. O staff, o RH, assessora: faz triagem, treina, sugere."
+   - _tela:_ [tabela comparativa] linha × staff: martelo de decisão × prancheta de apoio.
+7. **pergunta**
+   - "Pergunta-relâmpago: uma pesquisa sobre como a equipe se sente este mês mede cultura ou clima?"
+   - _tela:_ [pergunta-relâmpago] termômetro e iceberg piscam.
+
+**Resumo:** "Cultura: valores profundos" · "Clima: percepção do momento" · "Estrutura: organograma" · "Linha decide, staff assessora".
+
+**Questões-alvo:** 41bbc9f6-57fe-50ed-8405-5eb9f4cfc701 · 4998d33c-4c51-56f4-a8a6-a48bc71c69fc · 0d3897b8-17e6-5712-860e-650b35775fbc
+
+> Fonte: Schein, *Cultura organizacional e liderança*; Chiavenato, *Gestão de pessoas* (linha e staff, socialização); Van Maanen e Schein (tipos de socialização). Tema teórico, sem norma oficial.
+
+---
+
+## VA-1045 · Grupo terapêutico: fatores terapêuticos e papéis
+`fatores-terapeuticos-dinamica-grupo`
+<!-- fila n=834 -->
+Psicologia clínica e psicoterapias · 9 questões · fila nº 834
+
+1. **por-que**
+   - "Por que o grupo ajuda? Porque nele acontecem coisas que a terapia a dois não oferece. Os autores chamam isso de fatores terapêuticos."
+   - _tela:_ [classificação em caixas] roda de cadeiras com ícones aparecendo no centro.
+2. **yalom**
+   - "Yalom listou vários. Esperança, ao ver outro melhorar. Universalidade, perceber que não está sozinho. Altruísmo, ajudar o outro. Coesão, o sentimento de pertencer."
+   - _tela:_ [classificação em caixas] quatro cartões entram: estrela, mãos dadas, presente, laço.
+3. **aprendizagem**
+   - "E mais: aprendizagem interpessoal, imitar comportamentos, reviver a família de um jeito corrigido e a catarse, pôr para fora emoções guardadas."
+   - _tela:_ [classificação em caixas] mais quatro cartões completam a roda.
+4. **validacao**
+   - "Um termo que cai em prova é validação consensual: conferir a própria visão das coisas com a dos colegas, e assim corrigir distorções."
+   - _tela:_ [cartão de lei] balões de pensamento se comparando e um deles se ajustando.
+5. **papeis**
+   - "Os membros assumem papéis complementares. O porta-voz diz o que o grupo sente. O bode expiatório recebe a culpa. O sabotador resiste à tarefa. E a vestal vigia a moral e os bons costumes, e em excesso trava o grupo."
+   - _tela:_ [classificação em caixas] quatro silhuetas na roda, cada uma com uma etiqueta.
+6. **lider**
+   - "A liderança pode aparecer de várias formas, e nem sempre é do terapeuta. Ele coordena e interpreta o que circula."
+   - _tela:_ [fluxograma] setas circulando entre as cadeiras e passando pelo coordenador.
+7. **pergunta**
+   - "Pergunta-relâmpago: descobrir que outras pessoas têm o mesmo problema é qual fator?"
+   - _tela:_ [pergunta-relâmpago] o cartão de mãos dadas pisca.
+
+**Resumo:** "Esperança, universalidade, altruísmo, coesão" · "Validação consensual corrige distorções" · "Porta-voz, bode expiatório, sabotador, vestal".
+
+**Questões-alvo:** dbb23b44-e4bb-53fa-918e-0b5155cccd4f · e4cd67e2-2fb5-5799-bf44-4167e004506d · 56ee90c5-2df3-5d8a-af11-a10169c1af59
+
+> Fonte: Yalom e Leszcz, *Psicoterapia de grupo: teoria e prática*; Zimerman, *Fundamentos básicos das grupoterapias* (papéis e fatores). Tema teórico, sem norma oficial.
+
+---
+
+## VA-1046 · Fissura labiopalatina: classificação, cirurgias e fala
+`fissura-labiopalatina-conceitos-basicos`
+<!-- fila n=835 -->
+Fonoaudiologia · 9 questões · fila nº 835
+
+1. **o-que**
+   - "A fissura labiopalatina é uma abertura no lábio, no palato ou nos dois, porque os processos do rosto não se fundiram durante a gestação. É uma das malformações congênitas mais comuns."
+   - _tela:_ [fluxograma] peças do rosto embrionário se aproximando; uma não encaixa.
+2. **spina**
+   - "No Brasil, a classificação mais usada é a de Spina, que toma como referência o forame incisivo, um furinho atrás dos dentes da frente."
+   - _tela:_ [mapa animado] céu da boca visto de baixo, com o forame incisivo marcado.
+3. **tipos**
+   - "Pré-forame: lábio e rebordo, à frente do forame. Pós-forame: só o palato, atrás dele. Transforame: do lábio ao fim do palato, atravessando tudo."
+   - _tela:_ [tabela comparativa] três desenhos do palato com a fenda em posições diferentes.
+4. **cirurgias**
+   - "As cirurgias têm nomes próprios. Queiloplastia fecha o lábio. Palatoplastia fecha o palato."
+   - _tela:_ [cartão de lei] dois cartões: "queilo = lábio" e "palato = céu da boca".
+5. **fala**
+   - "Na fala, o problema mais frequente é a hipernasalidade: o ar escapa pelo nariz porque o véu do palato não fecha bem. A criança também pode criar articulações compensatórias, como golpes de glote."
+   - _tela:_ [fluxograma] ar saindo pela boca e escapando pelo nariz.
+6. **velo**
+   - "Atenção à diferença: quando falta tecido no palato mole, é insuficiência velofaríngea, e a solução é cirurgia ou prótese. A fonoterapia sozinha não cria tecido."
+   - _tela:_ [tabela comparativa] falta de tecido × falta de movimento, com "cirurgia/prótese" e "fono" nas colunas.
+7. **pergunta**
+   - "Pergunta-relâmpago: uma fissura que atinge só o palato, atrás do forame, é de que tipo?"
+   - _tela:_ [pergunta-relâmpago] o forame pisca no mapa do palato.
+
+**Resumo:** "Spina: pré, trans e pós-forame" · "Queiloplastia: lábio · palatoplastia: palato" · "Hipernasalidade é a alteração mais comum".
+
+**Questões-alvo:** 7a8a14c5-de53-544a-bd7d-be52e2a93171 · 23bc9586-d3d6-5570-866e-84dd15f4771f · 365bad48-99ef-592c-856c-87575456a423
+
+> Fonte: Spina et al., 1972 (classificação); Hospital de Reabilitação de Anomalias Craniofaciais (HRAC-USP), protocolos de fonoaudiologia; Trindade e Silva Filho, *Fissuras labiopalatinas: uma abordagem interdisciplinar*. Tema clínico, sem norma oficial.
+
+---
+
+## VA-1047 · PEATE: integridade da via auditiva e limiar eletrofisiológico
+`peate-integridade-via-auditiva-limiar`
+<!-- fila n=836 -->
+Fonoaudiologia · 9 questões · fila nº 836
+
+1. **potenciais**
+   - "Potencial evocado auditivo é a resposta elétrica do cérebro a um som, captada por eletrodos na cabeça. A pessoa não precisa responder nada."
+   - _tela:_ [fluxograma] fone → som → eletrodos → ondas no monitor.
+2. **latencia**
+   - "Eles se separam pelo tempo de resposta. Bem curtinho, de 1 a 3 milissegundos, é a eletrococleografia: cóclea e começo do nervo. Até uns 10 milissegundos, o PEATE, do tronco encefálico. Depois vêm os de média e longa latência, como o P300, mais cognitivo."
+   - _tela:_ [linha do tempo] régua de milissegundos com três trechos: ECochG, PEATE, P300.
+3. **ondas**
+   - "O PEATE mostra ondas numeradas. As principais são a I, a III e a V. O que importa é o tempo em que cada uma aparece e o intervalo entre elas."
+   - _tela:_ [contador] traçado com picos I, III e V marcados.
+4. **integridade**
+   - "Primeira aplicação: integridade da via. Ondas atrasadas sugerem lesão depois da cóclea, como tumor do nervo auditivo, neuropatia auditiva, ou servem para avaliar coma e morte encefálica."
+   - _tela:_ [classificação em caixas] caixa "integridade" com ícones de nervo, tumor e cérebro.
+5. **limiar**
+   - "Segunda aplicação: limiar eletrofisiológico. Abaixa-se o som até a onda V sumir. Isso estima o grau da perda em quem não consegue responder, como bebês."
+   - _tela:_ [contador] volume descendo; a onda V encolhe até sumir.
+6. **separar**
+   - "Para não confundir: integridade diz se o caminho funciona e onde falha. Limiar diz quanto a pessoa ouve, o grau."
+   - _tela:_ [tabela comparativa] integridade × limiar: "onde" × "quanto".
+7. **pergunta**
+   - "Pergunta-relâmpago: um exame que registra a resposta entre 1 e 3 milissegundos, da cóclea, é o PEATE?"
+   - _tela:_ [pergunta-relâmpago] a régua pisca no primeiro trecho.
+
+**Resumo:** "ECochG: 1–3 ms · PEATE: tronco · P300: longa" · "Integridade: onde falha" · "Limiar: o grau".
+
+**Questões-alvo:** 05044a01-b5a5-531e-9ef7-bba26bf703fa · 15b6028e-91e4-5d82-8717-303cf7325220 · 23f10b48-f296-5b42-b5d9-50edf8ee335e
+
+> Fonte: Conselho Federal de Fonoaudiologia, *Guia de orientação na avaliação audiológica*, vol. 2 (eletrofisiologia); Matas e Magliaro, *Tratado de audiologia*. Tema clínico, sem norma oficial.
+
+---
+
+## VA-1048 · Sinais e sintomas de disfagia
+`sintomas-disfagia`
+<!-- fila n=838 -->
+Fonoaudiologia · 9 questões · fila nº 838
+
+1. **o-que**
+   - "Disfagia é a dificuldade de engolir. Pode vir de nascença, de doença neurológica, de causa mecânica ou emocional."
+   - _tela:_ [classificação em caixas] quatro origens em volta de um copo.
+2. **alta**
+   - "A disfagia orofaríngea, ou alta, acontece na boca e na garganta. A esofágica, ou baixa, depois que o alimento passou da garganta."
+   - _tela:_ [fluxograma] boca → faringe → esôfago, com a divisão alta e baixa.
+3. **sinais**
+   - "Os sinais mais comuns: engasgo e tosse durante a refeição, dificuldade de começar a engolir, sensação de comida parada na garganta, comida voltando pelo nariz, dor ao engolir e voz molhada depois de engolir."
+   - _tela:_ [classificação em caixas] seis cartões vermelhos de alerta, um a um.
+4. **consequencia**
+   - "As consequências são sérias: perda de peso, desidratação e pneumonia por aspiração, quando o alimento vai para o pulmão."
+   - _tela:_ [fluxograma] gota de líquido desviando para a traqueia e chegando ao pulmão.
+5. **risco**
+   - "Algumas condições aumentam o risco: traqueostomia, sonolência ou rebaixamento de consciência, AVC, Parkinson e idade avançada."
+   - _tela:_ [classificação em caixas] ícones de traqueostomia, cérebro e idoso.
+6. **nao**
+   - "E o que não é sintoma de disfagia? Troca de sons na fala, que é distúrbio fonológico, ou problema da tuba auditiva. São outras áreas."
+   - _tela:_ [classificação em caixas] dois cartões cinza caem fora da caixa de disfagia.
+7. **exames**
+   - "Para confirmar, além da avaliação clínica, existem a videofluoroscopia e a videoendoscopia da deglutição."
+   - _tela:_ [tabela comparativa] raio X em movimento × câmera pelo nariz.
+8. **pergunta**
+   - "Pergunta-relâmpago: voz molhada logo após beber água é sinal de alerta?"
+   - _tela:_ [pergunta-relâmpago] onda sonora com gotas pisca.
+
+**Resumo:** "Alta: boca e faringe · baixa: esôfago" · "Engasgo, tosse, voz molhada, regurgitação nasal" · "Risco: pneumonia aspirativa".
+
+**Questões-alvo:** c04aa268-9587-513a-a4d5-747bdfdcd3d9 · 0fc9dedb-d41e-53a7-ab2e-b7d222c60780 · 1b6a529b-8e7d-58a9-8936-b22f68bfb966
+
+> Fonte: Furkim e Santini, *Disfagias orofaríngeas*; MS, *Guia de cuidados para a pessoa idosa* e *Diretrizes de atenção à reabilitação da pessoa com AVC* (bvsms.saude.gov.br), seção de disfagia.
+
+---
+
+## VA-1049 · Agente de combate às endemias: educar, vistoriar e encaminhar
+`acoes-educativas-ace`
+<!-- fila n=841 -->
+Atribuições do agente de combate às endemias · 12 questões · fila nº 841
+
+1. **lei**
+   - "As atribuições do agente de combate às endemias estão na Lei 11.350, de 2006, reforçada em 2018. O centro do trabalho é prevenir e controlar doenças com a comunidade."
+   - _tela:_ [cartão de lei] "Lei 11.350/2006" com um agente de colete e prancheta.
+2. **educar**
+   - "Educar é a primeira ferramenta. O agente orienta a família a eliminar criadouros, explica a doença e mobiliza a comunidade, em reunião, escola e mutirão."
+   - _tela:_ [classificação em caixas] agente conversando numa porta, numa escola e numa praça.
+3. **vistoria**
+   - "Ele vistoria imóveis de todo tipo, casa, comércio, terreno baldio, borracharia, procurando e eliminando focos. Usa larvicida quando a eliminação mecânica não resolve."
+   - _tela:_ [mapa animado] quarteirão com imóveis variados recebendo um check.
+4. **encaminhar**
+   - "Não é papel dele diagnosticar nem receitar. Diante de alguém com sintomas, ele encaminha à unidade de saúde e comunica a equipe."
+   - _tela:_ [tabela comparativa] "encaminhar e comunicar" em verde × "consultar e receitar" riscado.
+5. **zona**
+   - "O trabalho é organizado por zoneamento: cada agente fica com uma zona fixa de imóveis, visitada em ciclos. Assim ele conhece o território e as pessoas."
+   - _tela:_ [mapa animado] bairro dividido em zonas coloridas, cada uma com um agente.
+6. **integracao**
+   - "E ele trabalha junto com o agente comunitário de saúde, no mesmo território, dividindo informações."
+   - _tela:_ [fluxograma] ACE ↔ ACS ↔ unidade de saúde.
+7. **pergunta**
+   - "Pergunta-relâmpago: o agente encontra um morador com febre e manchas. Ele mesmo indica o remédio?"
+   - _tela:_ [pergunta-relâmpago] a coluna riscada pisca.
+
+**Resumo:** "Educar, vistoriar, eliminar focos" · "Encaminhar, não tratar" · "Zona fixa, em ciclos".
+
+**Questões-alvo:** cb00cf03-dd22-54b5-8bb7-c5523c7abe07 · 43251d18-a576-5bf0-bf49-dec498a6057d · 5f86767b-b9e7-5492-9ea8-3cce264a43f7
+
+> Fonte: Lei 11.350/2006, arts. 3º e 4º-A, com a redação da Lei 13.595/2018 (planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11350.htm); *Diretrizes Nacionais para a Prevenção e Controle de Epidemias de Dengue* (MS, 2009). ⚖️ O tamanho da zona (800 a 1.000 imóveis nas diretrizes de 2009): conferir antes de pôr número na tela.
+
+---
+
+## VA-1050 · Apraxia de fala ou disartria?
+`apraxia-fala-x-disartria`
+<!-- fila n=856 -->
+Fonoaudiologia · 8 questões · fila nº 856
+
+1. **dois**
+   - "Apraxia de fala e disartria são distúrbios motores da fala de origem neurológica. A diferença está em onde a coisa falha."
+   - _tela:_ [fluxograma] cérebro planeja → nervo leva → músculo executa.
+2. **disartria**
+   - "Na disartria, o problema é na execução: o músculo está fraco, lento, rígido ou descoordenado. Afeta respiração, voz, ressonância e articulação."
+   - _tela:_ [fluxograma] a etapa "músculo executa" fica vermelha.
+3. **tipos**
+   - "Há vários tipos. A espástica vem do neurônio motor superior. A flácida, do inferior. A atáxica, do cerebelo. A hipocinética, como no Parkinson."
+   - _tela:_ [classificação em caixas] quatro caixas com o local da lesão em cada uma.
+4. **apraxia**
+   - "Na apraxia, o músculo funciona. O que falha é o planejamento e a programação da sequência de movimentos. É como saber tocar cada nota, mas não conseguir montar a música."
+   - _tela:_ [fluxograma] a etapa "cérebro planeja" fica vermelha; os músculos seguem verdes.
+5. **sinais**
+   - "Pistas da apraxia: erros que mudam a cada tentativa, tateio da boca procurando a posição, piora com palavras longas, e fala automática melhor que a voluntária. Na disartria, o erro é mais constante."
+   - _tela:_ [tabela comparativa] apraxia × disartria: "inconsistente, tateia" × "constante, fraca e lenta".
+6. **infancia**
+   - "Na criança, existe a apraxia de fala na infância: fala muito limitada, e quanto maior a palavra, mais difícil."
+   - _tela:_ [contador] palavra crescendo sílaba a sílaba e a dificuldade subindo.
+7. **pergunta**
+   - "Pergunta-relâmpago: lentidão e fraqueza dos músculos da fala apontam para apraxia ou disartria?"
+   - _tela:_ [pergunta-relâmpago] as duas colunas piscam.
+
+**Resumo:** "Disartria: executar (músculo)" · "Apraxia: planejar (sem fraqueza)" · "Apraxia erra de forma inconsistente".
+
+**Questões-alvo:** b9a5a429-0917-5232-826b-84cdac2fdcc2 · 796e9ed9-15d3-599b-aa6a-fc645986991f · 0e5107e2-5ea3-5b16-9f9d-4de8e74388ea
+
+> Fonte: Darley, Aronson e Brown, *Motor Speech Disorders* (1975); Duffy, *Motor Speech Disorders*; ASHA, *Childhood Apraxia of Speech* (2007). Tema clínico, sem norma oficial.
