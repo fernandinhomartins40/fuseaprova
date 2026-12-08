@@ -1706,3 +1706,347 @@ Fonoaudiologia · 8 questões · fila nº 856
 **Questões-alvo:** b9a5a429-0917-5232-826b-84cdac2fdcc2 · 796e9ed9-15d3-599b-aa6a-fc645986991f · 0e5107e2-5ea3-5b16-9f9d-4de8e74388ea
 
 > Fonte: Darley, Aronson e Brown, *Motor Speech Disorders* (1975); Duffy, *Motor Speech Disorders*; ASHA, *Childhood Apraxia of Speech* (2007). Tema clínico, sem norma oficial.
+
+---
+
+## VA-1051 · Transtorno da personalidade narcisista
+`transtorno-personalidade-narcisista`
+<!-- fila n=866 -->
+Psicopatologia e transtornos mentais · 8 questões · fila nº 866
+
+1. **personalidade**
+   - "Antes do narcisista, o que é um transtorno de personalidade? É um jeito duradouro e rígido de pensar, sentir e agir, que foge muito do esperado na cultura da pessoa e causa sofrimento ou prejuízo. Começa na adolescência ou no início da vida adulta."
+   - _tela:_ [linha do tempo] linha reta e rígida a partir da adolescência, sem curvas.
+2. **grupos**
+   - "O DSM divide esses transtornos em três grupos. O narcisista está no grupo B, o dos dramáticos e emotivos, junto com o antissocial, o borderline e o histriônico."
+   - _tela:_ [classificação em caixas] três caixas A, B e C; a B acende com quatro nomes.
+3. **tripe**
+   - "O narcisista tem um tripé: grandiosidade, necessidade de admiração e falta de empatia."
+   - _tela:_ [pirâmide] tripé com uma coroa, um espelho e um coração apagado.
+4. **sinais**
+   - "Na prática: acha que é especial e só deve conviver com gente especial; sente que merece tratamento diferente, como se as regras valessem para os outros; usa as pessoas; inveja ou acha que é invejado; é arrogante."
+   - _tela:_ [classificação em caixas] cartões com cada traço entrando em volta da coroa.
+5. **fragil**
+   - "Por trás da pose existe uma autoestima frágil: crítica dói muito e pode gerar raiva ou vergonha."
+   - _tela:_ [cartão de lei] espelho rachado por trás de uma coroa.
+6. **pergunta**
+   - "Pergunta-relâmpago: o transtorno narcisista está em qual grupo do DSM, A, B ou C?"
+   - _tela:_ [pergunta-relâmpago] as três caixas piscam.
+
+**Resumo:** "Transtorno de personalidade: padrão rígido e duradouro" · "Narcisista: grupo B" · "Grandiosidade, admiração, sem empatia".
+
+**Questões-alvo:** 6abbd27c-caa6-5173-933b-6c62745052bf · 3bc0dc49-31ff-5f9a-966c-248cd6888649 · 25eba44c-440a-5058-bba2-6140fe2f7c71
+
+> Fonte: APA, *DSM-5-TR* (2022), transtornos da personalidade e critérios do narcisista. Tema clínico, sem norma oficial. A questão sobre transtorno da linguagem no DSM fica no vídeo de TDL (VA-1012).
+
+---
+
+## VA-1052 · Controle, eliminação e erradicação de doenças
+`controle-eliminacao-erradicacao-doencas`
+<!-- fila n=867 -->
+Vigilância em saúde · 11 questões · fila nº 867
+
+1. **escada**
+   - "Na luta contra uma doença existem três degraus de ambição: controlar, eliminar e erradicar."
+   - _tela:_ [pirâmide] escada de três degraus com uma bandeira no topo.
+2. **controle**
+   - "Controle é reduzir a incidência ou a prevalência a um nível aceitável, graças a ações e programas. A doença continua existindo, mas sob vigilância."
+   - _tela:_ [contador] gráfico de casos descendo e parando numa linha baixa.
+3. **eliminacao**
+   - "Eliminação é chegar a zero caso novo numa região, mas o agente ainda existe no mundo. Por isso as ações continuam: a doença pode voltar se chegar de fora."
+   - _tela:_ [mapa animado] um país fica verde, enquanto outros ainda têm pontos vermelhos.
+4. **erradicacao**
+   - "Erradicação é o agente sumir do planeta, e as medidas podem parar. O exemplo clássico é a varíola, declarada erradicada em 1980."
+   - _tela:_ [mapa animado] o globo inteiro fica verde, e um carimbo "1980" aparece.
+5. **quarentena**
+   - "Dois termos vizinhos: isolamento é separar o doente. Quarentena é restringir a pessoa sadia que foi exposta, durante o período em que poderia transmitir."
+   - _tela:_ [tabela comparativa] isolamento × quarentena: pessoa doente × pessoa sadia exposta.
+6. **ace**
+   - "O agente de combate às endemias trabalha junto com o agente comunitário e a Atenção Primária, e divulga à comunidade sinais, sintomas e medidas de prevenção."
+   - _tela:_ [fluxograma] ACE ↔ ACS ↔ equipe, com um megafone.
+7. **pergunta**
+   - "Pergunta-relâmpago: o sarampo sem casos num país, mas circulando em outros. Está eliminado ou erradicado?"
+   - _tela:_ [pergunta-relâmpago] o mapa pisca entre um país verde e um mundo com pontos.
+
+**Resumo:** "Controle: reduzir" · "Eliminação: zero na região" · "Erradicação: zero no mundo" · "Quarentena: sadio exposto".
+
+**Questões-alvo:** 25f19cfd-dfec-5e83-9a14-26446bd59360 · 70a24bea-5359-5486-81ee-0bf22eb9d45b · 75a53158-927b-5290-a577-6330dd42ff7d
+
+> Fonte: MS, *Guia de Vigilância em Saúde*, glossário (gov.br/saude); OMS, certificação da erradicação da varíola (1980); Lei 11.350/2006 com a redação da Lei 13.595/2018.
+
+---
+
+## VA-1053 · Processamento do filme: revelador, fixador e os defeitos
+`processamento-filme-funcoes-componentes-fixador`
+<!-- fila n=868 -->
+Radiologia e proteção radiológica · 11 questões · fila nº 868
+
+1. **etapas**
+   - "No filme convencional, a imagem só aparece depois do processamento: revelação, lavagem, fixação, lavagem final e secagem."
+   - _tela:_ [fluxograma] cinco tanques em fila com o filme passando de um a outro.
+2. **revelador**
+   - "O revelador transforma os cristais de prata que receberam radiação em prata metálica preta. É ele que faz a imagem aparecer."
+   - _tela:_ [classificação em caixas] cristais atingidos viram pontos pretos.
+3. **fixador**
+   - "O fixador tira os cristais que não foram expostos, deixando aquelas áreas claras, e torna a imagem permanente. Nele há quatro peças: o agente fixador, o tiossulfato; o conservante, o sulfito; o acidificante, que para a revelação; e o endurecedor, que protege a emulsão."
+   - _tela:_ [tabela comparativa] quatro linhas: tiossulfato, sulfito, ácido, endurecedor, com a função ao lado.
+4. **claro**
+   - "Imagem clara demais costuma vir do revelador: frio, fraco, oxidado, vencido, ou tempo curto. Fixador contaminado com revelador também atrapalha."
+   - _tela:_ [contador] termômetro do revelador baixo e uma radiografia pálida.
+5. **mancha**
+   - "Mancha amarelada ou marrom com o tempo vem da fixação ou da lavagem mal feitas, ou de colgadura suja."
+   - _tela:_ [classificação em caixas] radiografia ganhando manchas, com o relógio da lavagem riscado.
+6. **digital**
+   - "Na radiografia digital não há químico nem câmara escura. A imagem é feita de pixels, a menor unidade da imagem."
+   - _tela:_ [contador] zoom numa imagem até aparecerem os quadradinhos.
+7. **pergunta**
+   - "Pergunta-relâmpago: qual banho tira os cristais que não foram expostos?"
+   - _tela:_ [pergunta-relâmpago] os tanques piscam.
+
+**Resumo:** "Revelador: faz a imagem" · "Fixador: limpa e fixa" · "Clara: problema no revelador · manchada: lavagem e fixação".
+
+**Questões-alvo:** 2e013742-4872-5d92-8753-9dea9b63cef8 · a75a67a3-c0db-5986-98f8-ae4c2629928c · beb3c9a7-7111-56b1-9e2e-ac374a85b789
+
+> Fonte: Whaites, *Princípios de radiologia odontológica*; Bontrager, *Tratado de posicionamento radiográfico*, capítulo de processamento. Tema técnico, sem norma oficial; proteção radiológica na RDC Anvisa 611/2022.
+
+---
+
+## VA-1054 · Barreiras no consultório: para que servem e como usar
+`servem-barreiras-consultorio`
+<!-- fila n=869 -->
+Biossegurança e central de material e esterilização · 11 questões · fila nº 869
+
+1. **cadeia**
+   - "No consultório, o micróbio viaja pelas mãos, pelos respingos e pelas superfícies. Barreira é tudo que corta esse caminho."
+   - _tela:_ [fluxograma] boca do paciente → mão → botão da cadeira → próximo paciente, com uma tesoura cortando a cadeia.
+2. **epi**
+   - "A primeira barreira é no corpo: luva, máscara, óculos, gorro e avental. Protegem o profissional e o paciente."
+   - _tela:_ [classificação em caixas] silhueta vestindo cada EPI.
+3. **superficie**
+   - "A segunda é nas superfícies difíceis de limpar: alças do refletor, botões, encosto, mangueiras. Cobre-se com filme plástico e troca-se a cada paciente."
+   - _tela:_ [contador] filme plástico envolvendo a alça do refletor e sendo trocado.
+4. **desinfeccao**
+   - "Onde não há barreira, desinfecção entre um paciente e outro, a concorrente. E no fim do dia, a limpeza terminal. Uma não substitui a outra."
+   - _tela:_ [linha do tempo] dia de trabalho com pequenas faíscas entre pacientes e uma grande no fim.
+5. **saneante**
+   - "Desinfetante funciona como manda o fabricante: diluição certa, tempo de contato e superfície limpa antes, porque sujeira e biofilme atrapalham. Misturar produtos por conta própria é proibido: pode anular o efeito ou gerar gás tóxico."
+   - _tela:_ [tabela comparativa] frasco com rótulo e cronômetro × dois frascos misturados com fumaça.
+6. **descartavel**
+   - "E o descartável é de uso único. Agulha e seringa não se reaproveitam, nem limpas."
+   - _tela:_ [cartão de lei] seringa com um selo "uso único".
+7. **pergunta**
+   - "Pergunta-relâmpago: a alça do refletor foi coberta com filme. Depois do paciente, o que se faz?"
+   - _tela:_ [pergunta-relâmpago] o filme plástico pisca.
+
+**Resumo:** "EPI no corpo, filme nas superfícies" · "Desinfecção concorrente e limpeza terminal" · "Saneante: siga o rótulo, nunca misture".
+
+**Questões-alvo:** 1074d045-fedc-5a4c-b4f9-27ef3962938f · 44bd5fc9-0908-569b-a9c5-d69ce8e9d4e7 · c5775aa5-c851-5737-9ade-72a149ffd9db
+
+> Fonte: Anvisa, *Serviços odontológicos: prevenção e controle de riscos*, 2006 (bvsms.saude.gov.br/bvs/publicacoes/manual_odonto.pdf); Anvisa, *Segurança do paciente em serviços de saúde: limpeza e desinfecção de superfícies*, 2012. ⚖️ Conferir se o manual odontológico teve edição nova.
+
+---
+
+## VA-1055 · Gagueira ou disfluência comum?
+`disfluencias-tipicas-gagueira-x-outras-disfluencias`
+<!-- fila n=872 -->
+Fonoaudiologia · 7 questões · fila nº 872
+
+1. **todo**
+   - "Todo mundo tropeça na fala às vezes. O que diferencia a gagueira é o tipo de tropeço e quanto ele aparece."
+   - _tela:_ [classificação em caixas] duas caixas: "comuns" e "típicas da gagueira".
+2. **tipicas**
+   - "As disfluências típicas da gagueira são: repetir som ou sílaba, como 'pa-pa-pato'; repetir palavra de uma sílaba; prolongar um som; bloquear, quando o som trava; e pausas tensas no meio da palavra."
+   - _tela:_ [classificação em caixas] cartões vermelhos com exemplos escritos entram na caixa "típicas".
+3. **comuns**
+   - "As comuns são as de qualquer falante: hesitação, interjeição como 'é…', revisão, palavra não terminada e repetição de palavras grandes ou frases."
+   - _tela:_ [classificação em caixas] cartões cinza entram na caixa "comuns".
+4. **criterio**
+   - "Um critério muito usado: gagueira quando as disfluências típicas passam de 3% das sílabas faladas."
+   - _tela:_ [contador] amostra de fala com o contador chegando a 3%.
+5. **infantil**
+   - "E a disfluência do desenvolvimento? Aparece entre 2 e 6 anos, dura pouco, acontece em palavras inteiras e vem sem tensão no corpo ou na voz."
+   - _tela:_ [tabela comparativa] criança relaxada × criança com tensão no rosto.
+6. **tensao**
+   - "Tensão, piscar, mexer a cabeça junto com o bloqueio: esses concomitantes físicos apontam para gagueira."
+   - _tela:_ [classificação em caixas] ícones de olho piscando e mão fechada.
+7. **pergunta**
+   - "Pergunta-relâmpago: um 'é…' no meio da frase é disfluência típica da gagueira?"
+   - _tela:_ [pergunta-relâmpago] o cartão "é…" balança entre as duas caixas.
+
+**Resumo:** "Típicas: repetição de som, prolongamento, bloqueio" · "Comuns: hesitação, interjeição, revisão" · "Mais de 3% de típicas".
+
+**Questões-alvo:** 9966856f-76ff-5a9b-a955-c859e787bb57 · f11bc34c-a096-5da9-afe7-5220acddfd00 · 12156de4-3465-5d8f-bd32-12703991fbd1
+
+> Fonte: Andrade, *Protocolo de Fluência* (ABFW); Instituto Brasileiro de Fluência (gagueira.org.br). Tema clínico, sem norma oficial.
+
+---
+
+## VA-1056 · ECA: entrega voluntária, poder familiar, tutela e adoção
+`entrega-voluntaria-poder-familiar-tutela-adocao`
+<!-- fila n=873 -->
+Estatuto da Criança e do Adolescente (ECA) · 7 questões · fila nº 873
+
+1. **familia**
+   - "O ECA quer a criança, de preferência, na própria família. Família substituta é exceção, e vem de três formas: guarda, tutela ou adoção."
+   - _tela:_ [pirâmide] família natural no topo; abaixo, três caixas: guarda, tutela, adoção.
+2. **poder**
+   - "O poder familiar é exercido igualmente pelo pai e pela mãe. E falta de dinheiro, sozinha, não é motivo para perder ou suspender esse poder: a família deve ser incluída em programas de apoio."
+   - _tela:_ [cartão de lei] "ECA, art. 23" com uma moeda riscada.
+3. **entrega**
+   - "A gestante ou mãe que quer entregar o filho para adoção tem direito de ser encaminhada à Justiça da Infância, sem constrangimento. É a entrega voluntária, que protege mãe e bebê."
+   - _tela:_ [fluxograma] mãe → equipe de saúde → Justiça da Infância, com um escudo.
+4. **desistencia**
+   - "Se ela desistir em audiência, a criança fica com a família, e a Justiça determina acompanhamento por um tempo."
+   - _tela:_ [linha do tempo] seta volta para a família, com um calendário de acompanhamento.
+5. **tutela**
+   - "A tutela é para quem tem menos de 18 anos. Exige que antes o poder familiar tenha sido perdido ou suspenso, e traz junto o dever de guarda."
+   - _tela:_ [tabela comparativa] guarda × tutela: "cuidado" × "cuidado + representação, sem poder familiar dos pais".
+6. **adocao**
+   - "A adoção é medida excepcional e irrevogável. O adotante tem de ter mais de 18 anos e ser pelo menos 16 anos mais velho que o adotado."
+   - _tela:_ [contador] duas idades e a diferença de 16 piscando.
+7. **pergunta**
+   - "Pergunta-relâmpago: uma família muito pobre pode perder o poder familiar só por isso?"
+   - _tela:_ [pergunta-relâmpago] a moeda riscada pisca.
+
+**Resumo:** "Família substituta: guarda, tutela, adoção" · "Pobreza não tira poder familiar" · "Entrega voluntária com apoio da Justiça" · "Adoção irrevogável".
+
+**Questões-alvo:** 1de20c31-d6fd-5c7a-a3c1-5bc951266525 · 4972c0cc-5cdd-5ae0-904a-3c80079954cf · 7c1bbbc4-01b6-59b5-a377-2377ede9b87e
+
+> Fonte: ECA, Lei 8.069/1990, arts. 19-A, 21, 23, 28, 36, 39 e 42, com a redação da Lei 13.509/2017 (planalto.gov.br/ccivil_03/leis/l8069.htm). ⚖️ Conferir o prazo do acompanhamento após a desistência (180 dias, art. 19-A, § 8º).
+
+---
+
+## VA-1057 · Os oito estágios de Erikson
+`estagios-erikson-idade-cada`
+<!-- fila n=875 -->
+Desenvolvimento e aprendizagem · 7 questões · fila nº 875
+
+1. **ideia**
+   - "Para Erik Erikson, a gente se desenvolve a vida inteira, em oito estágios. Cada um traz uma crise entre duas forças, e o meio social pesa muito no resultado."
+   - _tela:_ [linha do tempo] régua do nascimento à velhice com oito marcos.
+2. **epigenetico**
+   - "Ele chama isso de princípio epigenético: as etapas já vêm previstas, numa ordem, mas o jeito como se cumprem depende da sociedade."
+   - _tela:_ [fluxograma] semente com oito folhas que crescem conforme sol e chuva.
+3. **infancia**
+   - "Bebê: confiança contra desconfiança. De 1 a 3 anos, autonomia contra vergonha e dúvida, a época de controlar o próprio corpo. De 3 a 6, iniciativa contra culpa."
+   - _tela:_ [linha do tempo] três primeiros marcos acendem com bebê, criança andando, criança brincando.
+4. **escola**
+   - "Na idade escolar, diligência, também chamada produtividade, contra inferioridade."
+   - _tela:_ [linha do tempo] quarto marco com caderno e lápis.
+5. **adolescencia**
+   - "Na adolescência, identidade contra confusão de identidade: quem sou eu?"
+   - _tela:_ [linha do tempo] quinto marco com um espelho e um ponto de interrogação.
+6. **adulto**
+   - "Adulto jovem: intimidade contra isolamento. Meia-idade: generatividade contra estagnação. Velhice: integridade contra desespero."
+   - _tela:_ [linha do tempo] últimos três marcos com casal, família e idoso.
+7. **pergunta**
+   - "Pergunta-relâmpago: uma criança de 2 anos aprendendo a usar o banheiro sozinha está em que crise?"
+   - _tela:_ [pergunta-relâmpago] o segundo marco pisca.
+
+**Resumo:** "Confiança · autonomia · iniciativa · diligência" · "Identidade · intimidade · generatividade · integridade".
+
+**Questões-alvo:** 28cdc191-7e5c-5a70-a835-c957b6fdf564 · 0f93c276-467f-5896-b88f-249b90a73f3a · 117982e3-f103-51b4-ad96-7b45ad25708d
+
+> Fonte: Erikson, *Infância e sociedade* e *Identidade: juventude e crise*. Tema teórico, sem norma oficial; idades aproximadas.
+
+---
+
+## VA-1058 · Implante coclear: quem pode, quem não pode e o papel do fono
+`indicacao-implante-coclear`
+<!-- fila n=876 -->
+Fonoaudiologia · 7 questões · fila nº 876
+
+1. **o-que**
+   - "O implante coclear é um aparelho colocado por cirurgia que estimula direto o nervo auditivo. Ele substitui a função da cóclea que não funciona."
+   - _tela:_ [fluxograma] microfone externo → processador → eletrodo dentro da cóclea → nervo.
+2. **indicacao**
+   - "É indicado para perda auditiva neurossensorial severa a profunda, nos dois ouvidos, quando o aparelho auditivo comum não traz benefício suficiente."
+   - _tela:_ [contador] audiograma descendo até a faixa severa e profunda, e um aparelho comum riscado.
+3. **crianca**
+   - "Na criança com surdez desde o nascimento, quanto mais cedo, melhor, porque o cérebro está aprendendo a ouvir. Por isso existe a triagem neonatal."
+   - _tela:_ [linha do tempo] régua de idade com o começo da infância em destaque.
+4. **contra**
+   - "Contraindicações clássicas: ausência da cóclea ou do nervo auditivo nos dois lados; e adolescente ou adulto surdo desde cedo que nunca foi reabilitado pela fala, porque o cérebro já se organizou sem som."
+   - _tela:_ [classificação em caixas] cartões vermelhos: "sem cóclea", "sem nervo", "pré-lingual adulto sem reabilitação oral".
+5. **posling**
+   - "Já o adulto que ficou surdo depois de aprender a falar, o pós-lingual, costuma ser um bom candidato, em qualquer idade."
+   - _tela:_ [tabela comparativa] pré-lingual × pós-lingual: "ficou surdo antes de falar" × "depois de falar".
+6. **fono**
+   - "O fonoaudiólogo atua em todas as etapas: antes da cirurgia, na avaliação; durante, nas medidas objetivas; e depois, na ativação, nos mapeamentos e na terapia."
+   - _tela:_ [linha do tempo] três fases com o ícone do fono em todas.
+7. **pergunta**
+   - "Pergunta-relâmpago: perda auditiva leve tem indicação de implante coclear?"
+   - _tela:_ [pergunta-relâmpago] o audiograma pisca na faixa leve.
+
+**Resumo:** "Severa a profunda bilateral, sem ganho com AASI" · "Contra: sem cóclea ou nervo; pré-lingual adulto sem oralidade" · "Fono em todas as etapas".
+
+**Questões-alvo:** 6366638d-c0ea-56dd-b711-810ad395f0c9 · e25f0fec-284a-576e-9505-194235d04c82 · 9a12bba9-b310-5af8-ae76-d8acbbbbaae3
+
+> Fonte: Portaria SAS/MS 2.776/2014, diretrizes de atenção especializada às pessoas com deficiência auditiva no SUS (bvsms.saude.gov.br/bvs/saudelegis/gm/2014/prt2776_18_12_2014.html). ⚖️ Conferir se a portaria foi consolidada ou alterada e as idades de indicação vigentes.
+
+---
+
+## VA-1059 · Abordagens em psicoterapia: Beck, esquemas, Rogers e Bion
+`psicologia-clinica-psicoterapias`
+<!-- fila n=882 -->
+Psicologia clínica e psicoterapias · 7 questões · fila nº 882
+
+1. **varias**
+   - "Psicoterapia não é uma só. Cada abordagem tem uma ideia de onde nasce o sofrimento e de como mudar."
+   - _tela:_ [classificação em caixas] quatro portas com nomes de abordagens.
+2. **beck**
+   - "Na terapia cognitiva de Beck, o foco são os pensamentos automáticos e as crenças distorcidas. Mudando o jeito de pensar, mudam a emoção e o comportamento."
+   - _tela:_ [fluxograma] situação → pensamento → emoção → comportamento, com o pensamento destacado.
+3. **esquemas**
+   - "A terapia focada nos esquemas, de Jeffrey Young, amplia a cognitiva para padrões que vêm da infância e se repetem. É usada em casos mais crônicos, como transtornos de personalidade."
+   - _tela:_ [linha do tempo] padrão nascendo na infância e se repetindo como ondas.
+4. **rogers**
+   - "Carl Rogers criou a abordagem centrada na pessoa. Todo organismo tende a se realizar, e o terapeuta oferece três condições: empatia, aceitação positiva incondicional e congruência. Rogers não montou um esquema de fases do desenvolvimento."
+   - _tela:_ [classificação em caixas] planta crescendo com três raios de sol: empatia, aceitação, congruência.
+5. **bion**
+   - "Para os grupos, Bion propôs que todo grupo funciona em dois planos: o grupo de trabalho, consciente, voltado à tarefa; e por baixo, os pressupostos básicos, inconscientes: dependência, luta e fuga, e acasalamento."
+   - _tela:_ [pirâmide] iceberg: "grupo de trabalho" em cima, três pressupostos embaixo.
+6. **pergunta**
+   - "Pergunta-relâmpago: aceitação positiva incondicional é conceito de qual autor?"
+   - _tela:_ [pergunta-relâmpago] as quatro portas piscam.
+
+**Resumo:** "Beck: pensamentos e crenças" · "Young: esquemas da infância" · "Rogers: empatia, aceitação, congruência" · "Bion: trabalho × pressupostos básicos".
+
+**Questões-alvo:** 192b06e6-2069-587c-887f-fcb32948985a · b7fb2af8-a515-5d8b-8ad7-0e754f261ece · 23ac5fb8-8226-571e-b0a0-04bdf38b9eef
+
+> Fonte: Beck, *Terapia cognitiva: teoria e prática*; Young, Klosko e Weishaar, *Terapia do esquema*; Rogers, *Tornar-se pessoa*; Bion, *Experiências com grupos*. Tema teórico, sem norma oficial.
+
+---
+
+## VA-1060 · Acidente com material biológico: o que fazer
+`acidente-material-biologico-fazer`
+<!-- fila n=884 -->
+Biossegurança e central de material e esterilização · 10 questões · fila nº 884
+
+1. **prevenir**
+   - "O melhor acidente é o que não acontece: EPI completo, vacina contra hepatite B em dia, descarte do perfurocortante na caixa rígida e nunca reencapar agulha com as duas mãos."
+   - _tela:_ [classificação em caixas] quatro escudos: luva, seringa de vacina, caixa amarela, agulha com tampa riscada.
+2. **o-que-e**
+   - "Acidente é picada, corte, ou respingo de sangue e secreção em olho, boca ou pele ferida."
+   - _tela:_ [classificação em caixas] três ícones: agulha, bisturi, gota no olho.
+3. **lavar**
+   - "Primeiro passo, na hora: lavar a pele com água e sabão em abundância. Mucosa, com água ou soro fisiológico."
+   - _tela:_ [fluxograma] mão debaixo da torneira; olho recebendo soro.
+4. **nao**
+   - "O que não fazer: espremer o local, que aumenta a lesão, nem usar álcool, éter ou produtos cáusticos."
+   - _tela:_ [classificação em caixas] mão espremendo o dedo e frascos riscados em vermelho.
+5. **procurar**
+   - "Depois, procurar atendimento imediatamente. A profilaxia contra o HIV, se indicada, deve começar o quanto antes, de preferência nas primeiras 2 horas, no máximo em 72. O paciente-fonte também é avaliado."
+   - _tela:_ [linha do tempo] relógio com 2 h em verde e 72 h em vermelho.
+6. **notificar**
+   - "E sempre notificar, mesmo sem sangramento visível: comunicação de acidente de trabalho e ficha no SINAN."
+   - _tela:_ [cartão de lei] ficha de notificação com o carimbo "obrigatório".
+7. **pergunta**
+   - "Pergunta-relâmpago: depois de uma picada de agulha, espremer o dedo ajuda?"
+   - _tela:_ [pergunta-relâmpago] a mão espremendo pisca.
+
+**Resumo:** "Lavar com água e sabão, sem espremer" · "Atendimento já: PEP até 72 h, ideal em 2 h" · "Sempre notificar".
+
+**Questões-alvo:** 5f47e292-7793-5483-9009-5747baf7de0d · 80838b11-82cc-5883-aad7-f93a0d740990 · 2519e845-0392-59c2-88fd-5efae132239d
+
+> Fonte: MS, *PCDT para Profilaxia Pós-Exposição (PEP) de Risco à Infecção pelo HIV, IST e Hepatites Virais* (gov.br/aids, edição vigente); NR-32 (Ministério do Trabalho); Portaria de Consolidação 4/2017 (acidente com material biológico na lista de notificação). ⚖️ Conferir a edição atual do PCDT PEP.
