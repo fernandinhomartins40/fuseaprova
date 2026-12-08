@@ -4096,10 +4096,12 @@
   "area": "Matemática",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2501 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "logica-proposicional",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 303,
@@ -4109,10 +4111,12 @@
   "area": "Matemática",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2502 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "operacoes-conjuntos",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 304,
@@ -4122,8 +4126,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2503 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4133,7 +4137,9 @@
    "Títulos mundiais do Brasil",
    "Campeões brasileiros da Fórmula 1",
    "Pilotos brasileiros de Fórmula 1"
-  ]
+  ],
+  "slug_roteiro": "pontos-atualidades-1",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 305,
@@ -4143,8 +4149,8 @@
   "area": "Matemática",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2504 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4154,7 +4160,9 @@
    "Parte em relação ao total",
    "Depreciação ano a ano",
    "Quem não atingiu"
-  ]
+  ],
+  "slug_roteiro": "pontos-porcentagem-1",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 306,
@@ -4164,8 +4172,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2505 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4175,7 +4183,9 @@
    "Âncoras e repórteres da TV brasileira",
    "Grupos de humor da TV brasileira",
    "Apresentadores da TV brasileira e seus programas"
-  ]
+  ],
+  "slug_roteiro": "pontos-atualidades-19",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 307,
@@ -4185,8 +4195,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2506 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4196,7 +4206,9 @@
    "Ídolos do futebol brasileiro e seus clubes",
    "Craques do futebol e seus nomes verdadeiros",
    "Grandes empresários brasileiros"
-  ]
+  ],
+  "slug_roteiro": "pontos-atualidades-2",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 308,
@@ -4206,8 +4218,8 @@
   "area": "Português",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2507 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4215,7 +4227,9 @@
    "Verbos que pedem a preposição \"a\"",
    "Preposição antes do pronome relativo",
    "Chegar e ir: a preposição do destino"
-  ]
+  ],
+  "slug_roteiro": "pontos-regencia-verbal-nominal-1",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 309,
@@ -4225,8 +4239,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2508 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4236,7 +4250,9 @@
    "Boxe olímpico",
    "Atletas brasileiras e suas modalidades",
    "Sedes dos Jogos Pan-Americanos"
-  ]
+  ],
+  "slug_roteiro": "pontos-atualidades-10",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 310,
@@ -4246,8 +4262,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2509 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4257,7 +4273,9 @@
    "Refinarias da Petrobras e operações policiais",
    "Câmeras corporais na polícia",
    "Políticos brasileiros e casos recentes"
-  ]
+  ],
+  "slug_roteiro": "pontos-atualidades-6",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 311,
@@ -4267,8 +4285,8 @@
   "area": "Português",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2510 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4277,7 +4295,9 @@
    "Ortografia: g/j, lh/li, ç/ss",
    "Texto argumentativo",
    "Denotação e conotação"
-  ]
+  ],
+  "slug_roteiro": "pontos-ortografia-1",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 312,
@@ -4287,8 +4307,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2511 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4298,7 +4318,9 @@
    "Símbolos municipais",
    "Brasões municipais e seus símbolos",
    "Símbolos da terra nos brasões do Paraná"
-  ]
+  ],
+  "slug_roteiro": "pontos-realidade-municipal-2",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 313,
@@ -4308,8 +4330,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2512 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4319,7 +4341,9 @@
    "Ciclo do café no Norte do Paraná",
    "Apelidos de cidades",
    "Clubes de futebol do Paraná"
-  ]
+  ],
+  "slug_roteiro": "pontos-realidade-municipal-4",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 314,
@@ -4329,8 +4353,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2513 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4340,7 +4364,9 @@
    "Santuários e locais de peregrinação",
    "Biomas e regiões turísticas do Oeste paranaense",
    "Regiões geográficas do Paraná"
-  ]
+  ],
+  "slug_roteiro": "pontos-realidade-municipal-6",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 315,
@@ -4350,8 +4376,8 @@
   "area": "Português",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2514 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4359,7 +4385,9 @@
    "Pagar, perdoar e informar",
    "Esquecer, lembrar e simpatizar",
    "Namorar, custar e implicar"
-  ]
+  ],
+  "slug_roteiro": "pontos-regencia-verbal-nominal-2",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 316,
@@ -4369,8 +4397,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2515 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4380,7 +4408,9 @@
    "Esportes de ação: surfe e skate",
    "O Brasil no Oscar",
    "Paratletas e o caso Pistorius"
-  ]
+  ],
+  "slug_roteiro": "pontos-atualidades-11",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 317,
@@ -4390,8 +4420,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2516 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4401,7 +4431,9 @@
    "Otan: expansão após a guerra na Ucrânia",
    "Tarifas e guerra comercial",
    "Fabricantes de aviões no mundo"
-  ]
+  ],
+  "slug_roteiro": "pontos-atualidades-13",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 318,
@@ -4411,8 +4443,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2517 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4422,7 +4454,9 @@
    "COP30 e a polêmica do chanceler alemão",
    "COP30",
    "COP30 em Belém"
-  ]
+  ],
+  "slug_roteiro": "pontos-atualidades-7",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 319,
@@ -4432,8 +4466,8 @@
   "area": "Português",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2518 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4442,7 +4476,9 @@
    "Haver e fazer impessoais",
    "Concordância nominal básica",
    "Verbo concorda com o sujeito"
-  ]
+  ],
+  "slug_roteiro": "pontos-concordancia-verbal-1",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 320,
@@ -4452,8 +4488,8 @@
   "area": "Matemática",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2519 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4463,7 +4499,9 @@
    "Fração com arredondamento para cima",
    "2 de cada 5",
    "Dividir o que sobrou"
-  ]
+  ],
+  "slug_roteiro": "pontos-fracoes-decimais-1",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 321,
@@ -4473,8 +4511,8 @@
   "area": "Português",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2520 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4484,7 +4522,9 @@
    "Inferência em poemas",
    "Opinião e justificativa",
    "Conclusões possíveis"
-  ]
+  ],
+  "slug_roteiro": "pontos-interpretacao-texto-1",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 322,
@@ -4494,8 +4534,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2521 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4505,7 +4545,9 @@
    "Parques nacionais e onde ficam",
    "Unidades de conservação e onde ficam",
    "Terras indígenas e crises sanitárias"
-  ]
+  ],
+  "slug_roteiro": "pontos-meio-ambiente-1",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 323,
@@ -4515,8 +4557,8 @@
   "area": "Matemática",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2522 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4526,7 +4568,9 @@
    "Descobrir o número de pessoas",
    "Comparar lucros",
    "Lucro por unidade"
-  ]
+  ],
+  "slug_roteiro": "pontos-operacoes-problemas-5",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 324,
@@ -4536,8 +4580,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2523 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4547,7 +4591,9 @@
    "Ministros da Fazenda e da Economia",
    "Acordo Mercosul-União Europeia",
    "Acordos do Mercosul"
-  ]
+  ],
+  "slug_roteiro": "pontos-politica-economia-2",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 325,
@@ -4557,8 +4603,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2524 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4568,7 +4614,9 @@
    "Instrumentos de participação popular",
    "Jornada de trabalho do servidor",
    "Perda do cargo do servidor estável"
-  ]
+  ],
+  "slug_roteiro": "pontos-realidade-municipal-7",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 326,
@@ -4578,8 +4626,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2525 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4589,7 +4637,9 @@
    "Países do Oriente Médio",
    "Oriente Médio: capitais e símbolos nacionais",
    "Grupos armados do Oriente Médio e da África"
-  ]
+  ],
+  "slug_roteiro": "pontos-atualidades-12",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 327,
@@ -4599,8 +4649,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2526 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4610,7 +4660,9 @@
    "Clássicos do cinema brasileiro",
    "Design brasileiro: os irmãos Campana",
    "Tênis brasileiro: ídolos e novas promessas"
-  ]
+  ],
+  "slug_roteiro": "pontos-atualidades-18",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 328,
@@ -4620,8 +4672,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2527 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4631,7 +4683,9 @@
    "Partidos e eleição presidencial de 2022",
    "Eleição americana de 2024 e mulheres na política",
    "Imigração ilegal: termos usados"
-  ]
+  ],
+  "slug_roteiro": "pontos-atualidades-20",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 329,
@@ -4641,8 +4695,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2528 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4652,7 +4706,9 @@
    "Bandas brasileiras dos anos 1990",
    "Mulheres brasileiras influentes",
    "Crise das grandes livrarias brasileiras"
-  ]
+  ],
+  "slug_roteiro": "pontos-atualidades-3",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 330,
@@ -4662,8 +4718,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2529 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4672,7 +4728,9 @@
    "Atores veteranos da TV brasileira",
    "Jornalistas regionais x narradores esportivos",
    "Músicos gaúchos e cantores populares"
-  ]
+  ],
+  "slug_roteiro": "pontos-cultura-brasileira-2",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 331,
@@ -4682,8 +4740,8 @@
   "area": "Matemática",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2530 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4692,7 +4750,9 @@
    "Promoção leve mais",
    "Pontuação por resultado",
    "Cento e dúzia"
-  ]
+  ],
+  "slug_roteiro": "pontos-operacoes-problemas-7",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 332,
@@ -4702,8 +4762,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2531 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4713,7 +4773,9 @@
    "Polos industriais do Paraná",
    "Corredores bioceânicos na América do Sul",
    "Ministras e políticas brasileiras: quem é quem"
-  ]
+  ],
+  "slug_roteiro": "pontos-politica-economia-1",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 333,
@@ -4723,8 +4785,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2532 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4734,7 +4796,9 @@
    "Grandes redes de varejo do Brasil",
    "Grandes empresas brasileiras e estrangeiras",
    "Recuperação judicial e falência de grandes empresas"
-  ]
+  ],
+  "slug_roteiro": "pontos-politica-economia-3",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 334,
@@ -4744,8 +4808,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2533 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4755,7 +4819,9 @@
    "Montadoras no ABC paulista",
    "Indústria de defesa brasileira",
    "Caso Banco Master"
-  ]
+  ],
+  "slug_roteiro": "pontos-politica-economia-4",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 335,
@@ -4765,8 +4831,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2534 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4776,7 +4842,9 @@
    "Cooperação policial internacional",
    "G20 e a presidência rotativa",
    "Presidência da Câmara dos Deputados"
-  ]
+  ],
+  "slug_roteiro": "pontos-politica-economia-6",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 336,
@@ -4786,8 +4854,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2535 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4797,7 +4865,9 @@
    "Quem financia e quem fiscaliza",
    "Grandes obras de infraestrutura no Brasil",
    "Debate sobre a escala de trabalho"
-  ]
+  ],
+  "slug_roteiro": "pontos-politica-economia-8",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 337,
@@ -4807,8 +4877,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2536 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4818,7 +4888,9 @@
    "Datas cívicas do Brasil",
    "Festas religiosas x eventos culturais",
    "Festas tradicionais"
-  ]
+  ],
+  "slug_roteiro": "pontos-realidade-municipal-1",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 338,
@@ -4828,8 +4900,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2537 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4839,7 +4911,9 @@
    "Serras do Brasil e os degraus do Paraná",
    "Unidades de conservação no Centro-Sul do Paraná",
    "Tipos de unidade de conservação"
-  ]
+  ],
+  "slug_roteiro": "pontos-realidade-municipal-3",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 339,
@@ -4849,8 +4923,8 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2538 (17)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -4860,7 +4934,9 @@
    "Licença por luto (nojo)",
    "Licença à servidora gestante",
    "Adicionais pagos ao servidor"
-  ]
+  ],
+  "slug_roteiro": "pontos-realidade-municipal-8",
+  "arquivo_roteiro": "17"
  },
  {
   "n": 340,
@@ -6298,10 +6374,12 @@
   "area": "Obras/ambiente",
   "cargos": "9: Arquiteto Urbanista, Técnico de Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1701 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "quem-pode-propor-emenda-lei-organica",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 412,
@@ -6510,8 +6588,8 @@
   "area": "Gestão pública",
   "cargos": "9: Fiscal de Tributos, Técnico de Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2101 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6521,7 +6599,9 @@
    "Características da isenção tributária",
    "Regras do CTN sobre isenção e anistia",
    "Certidões negativas"
-  ]
+  ],
+  "slug_roteiro": "pontos-direito-tributario-5",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 424,
@@ -6531,8 +6611,8 @@
   "area": "Saúde",
   "cargos": "10: Agente Sanitário, Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Técnico de Enfermagem, Agente de Combate a Endemias",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1301 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6542,7 +6622,9 @@
    "Critérios de dengue grave",
    "Sorotipos da dengue e risco de forma grave",
    "Como as viroses são agrupadas pela forma de transmissão"
-  ]
+  ],
+  "slug_roteiro": "pontos-doencas-transmissiveis-1",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 425,
@@ -6552,8 +6634,8 @@
   "area": "Saúde",
   "cargos": "11: Agente Sanitário, Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Agente Comunitário de Saúde, Técnico de Enfermagem, Agente de Combate a Endemias",
   "alunos": 8,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1302 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6563,7 +6645,9 @@
    "Calendário de vacinação da criança",
    "O papel do agente comunitário na vacinação",
    "Vacina, imunização e sistema imunológico"
-  ]
+  ],
+  "slug_roteiro": "pontos-imunizacao-2",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 426,
@@ -6573,10 +6657,12 @@
   "area": "Educação",
   "cargos": "2: Psicólogo, Professor Licenciatura Plena",
   "alunos": 10,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2102 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "eca-digital-lei-15-211-2025",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 427,
@@ -6586,8 +6672,8 @@
   "area": "Saúde",
   "cargos": "10: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Nutricionista, Agente Comunitário de Saúde, Técnico de Enfermagem",
   "alunos": 8,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1303 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6597,7 +6683,9 @@
    "Derrame pleural parapneumônico",
    "Tipos de anemia e como decifrar o nome",
    "Violência e maus-tratos contra crianças"
-  ]
+  ],
+  "slug_roteiro": "pontos-saude-crianca-6",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 428,
@@ -6607,8 +6695,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2103 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6618,7 +6706,9 @@
    "As diferenças entre alunos na escola",
    "Cuidar e educar na escola",
    "Adorno: educação, emancipação e barbárie"
-  ]
+  ],
+  "slug_roteiro": "pontos-fundamentos-educacao-1",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 429,
@@ -6628,8 +6718,8 @@
   "area": "Saúde",
   "cargos": "9: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Agente Comunitário de Saúde, Técnico de Enfermagem",
   "alunos": 8,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1304 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6639,7 +6729,9 @@
    "Insulina e glicose",
    "Síndrome metabólica",
    "Dislipidemia e risco cardiovascular"
-  ]
+  ],
+  "slug_roteiro": "pontos-doencas-cronicas-nao-transmissiveis-2",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 430,
@@ -6649,8 +6741,8 @@
   "area": "Saúde",
   "cargos": "9: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Agente Comunitário de Saúde, Técnico de Enfermagem",
   "alunos": 8,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1305 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6660,7 +6752,9 @@
    "Triagem neonatal: o que o teste do pezinho pesquisa",
    "Classificação das doenças diarreicas pelo tempo",
    "Posição e pega na amamentação: orientações às gestantes"
-  ]
+  ],
+  "slug_roteiro": "pontos-saude-crianca-5",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 431,
@@ -6670,8 +6764,8 @@
   "area": "Saúde",
   "cargos": "7: Enfermeiro, Odontólogo, Agente Comunitário de Saúde, Atendente de Farmácia, Técnico de Enfermagem, Auxiliar Consultório Dentário",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1306 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6681,7 +6775,9 @@
    "Biossegurança: barreiras e cuidados",
    "Biossegurança na farmácia: EPI e condutas",
    "Biossegurança no dia a dia da farmácia"
-  ]
+  ],
+  "slug_roteiro": "pontos-biosseguranca-central-material-esterilizacao-1",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 432,
@@ -6691,10 +6787,12 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2104 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "diretrizes-curriculares-nacionais-educacao-basica-2013",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 433,
@@ -6704,8 +6802,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2105 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6715,7 +6813,9 @@
    "Profissionalização e formação docente",
    "Reconhecendo as concepções pedagógicas",
    "Liberalismo clássico e John Locke"
-  ]
+  ],
+  "slug_roteiro": "pontos-fundamentos-educacao-6",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 434,
@@ -6725,8 +6825,8 @@
   "area": "Saúde",
   "cargos": "8: Farmacêutico, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Agente Comunitário de Saúde, Atendente de Farmácia",
   "alunos": 6,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1307 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6736,7 +6836,9 @@
    "Tipos de reações adversas a medicamentos",
    "Como reduzir reações adversas em idosos internados",
    "Por que combinar antirretrovirais"
-  ]
+  ],
+  "slug_roteiro": "pontos-farmacologia-5",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 435,
@@ -6746,8 +6848,8 @@
   "area": "Saúde",
   "cargos": "8: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Agente Comunitário de Saúde",
   "alunos": 7,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1308 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6757,7 +6859,9 @@
    "Território e vínculo",
    "Planejamento e monitoramento na Unidade de Saúde",
    "Tipos de procura na UBS"
-  ]
+  ],
+  "slug_roteiro": "pontos-atencao-basica-pnab-1",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 436,
@@ -6767,8 +6871,8 @@
   "area": "Saúde",
   "cargos": "8: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Agente Comunitário de Saúde",
   "alunos": 7,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1309 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6778,7 +6882,9 @@
    "Normas e manuais de procedimentos",
    "Diretrizes da Política Nacional de Promoção da Saúde",
    "Portaria 750/2019 e o DigiSUS Gestor"
-  ]
+  ],
+  "slug_roteiro": "pontos-planejamento-saude-2",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 437,
@@ -6788,8 +6894,8 @@
   "area": "Gestão pública",
   "cargos": "9: Técnico de Controle, Auxiliar Administrativo",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2106 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6798,7 +6904,9 @@
    "Conceitos da auditoria interna",
    "Quando o auditor modifica a opinião",
    "Probabilidade simples: casos favoráveis sobre casos possíveis"
-  ]
+  ],
+  "slug_roteiro": "pontos-auditoria-1",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 438,
@@ -6808,8 +6916,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2107 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6818,7 +6926,9 @@
    "Direito à liberdade (art. 16 do ECA)",
    "Direito à educação no ECA",
    "Faltas e evasão escolar"
-  ]
+  ],
+  "slug_roteiro": "pontos-estatuto-crianca-adolescente-eca-1",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 439,
@@ -6828,10 +6938,12 @@
   "area": "Saúde",
   "cargos": "4: Enfermeiro, Técnico de Enfermagem, Auxiliar Consultório Dentário",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1001 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "embalagem-autoclave-precisa-ter",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 440,
@@ -6841,8 +6953,8 @@
   "area": "Saúde",
   "cargos": "9: Enfermeiro, Fisioterapeuta, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Agente Comunitário de Saúde",
   "alunos": 7,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1310 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6852,7 +6964,9 @@
    "Puberdade feminina: telarca e outros marcos",
    "Causas das cardiopatias congênitas",
    "Desnutrição: marasmo, kwashiorkor e inanição"
-  ]
+  ],
+  "slug_roteiro": "pontos-saude-crianca-7",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 441,
@@ -6862,8 +6976,8 @@
   "area": "Saúde",
   "cargos": "10: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Nutricionista, Agente Comunitário de Saúde, Técnico de Enfermagem",
   "alunos": 8,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1311 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6873,7 +6987,9 @@
    "Doença mão-pé-boca: tipo de agente causador",
    "Síndrome hemolítico-urêmica e microangiopatias trombóticas",
    "Síndrome nefrótica na criança"
-  ]
+  ],
+  "slug_roteiro": "pontos-saude-crianca-1",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 442,
@@ -6883,8 +6999,8 @@
   "area": "Saúde",
   "cargos": "6: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Técnico de Enfermagem",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1312 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6894,7 +7010,9 @@
    "Como ler a sorologia da hepatite B",
    "Causas de doença crônica do fígado e cirrose",
    "Esteatose hepática"
-  ]
+  ],
+  "slug_roteiro": "pontos-clinica-medica-18",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 443,
@@ -6904,8 +7022,8 @@
   "area": "Gestão pública",
   "cargos": "9: Técnico de Controle, Auxiliar Administrativo",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2108 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6915,7 +7033,9 @@
    "Equilíbrio econômico-financeiro: reajuste e repactuação",
    "Modos de disputa na licitação e como eles se chamam",
    "Ato oficial que inicia o processo de licitação"
-  ]
+  ],
+  "slug_roteiro": "pontos-licitacoes-lei-14-133-1",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 444,
@@ -6925,10 +7045,12 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2109 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "mudou-obrigatoriedade-escolar",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 445,
@@ -6938,8 +7060,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2110 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6949,7 +7071,9 @@
    "Formação de professores para a inclusão",
    "BNCC, equidade e inclusão",
    "Adaptação e flexibilização curricular"
-  ]
+  ],
+  "slug_roteiro": "pontos-educacao-especial-inclusiva-1",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 446,
@@ -6959,8 +7083,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2111 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6969,7 +7093,9 @@
    "Corpo e dança ao longo da história",
    "Dança, autoria e notação (debates contemporâneos)",
    "Nova dança: anos 1950"
-  ]
+  ],
+  "slug_roteiro": "pontos-ensino-arte-danca-1",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 447,
@@ -6979,8 +7105,8 @@
   "area": "Saúde",
   "cargos": "9: Agente Sanitário, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Nutricionista, Agente Comunitário de Saúde, Agente de Combate a Endemias",
   "alunos": 6,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1313 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -6989,7 +7115,9 @@
    "Alimentação adequada e saudável como direito",
    "Promoção da saúde",
    "Modelo transteórico: estágios da mudança de comportamento"
-  ]
+  ],
+  "slug_roteiro": "pontos-promocao-saude-1",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 448,
@@ -6999,8 +7127,8 @@
   "area": "Saúde",
   "cargos": "8: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Técnico de Enfermagem",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1314 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7009,7 +7137,9 @@
    "Classificação de Hinchey para diverticulite",
    "Critérios de Atlanta para pancreatite aguda",
    "Deiscência"
-  ]
+  ],
+  "slug_roteiro": "pontos-clinica-cirurgica-4",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 449,
@@ -7019,8 +7149,8 @@
   "area": "Saúde",
   "cargos": "10: Enfermeiro, Farmacêutico, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Agente Comunitário de Saúde, Atendente de Farmácia",
   "alunos": 7,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1315 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7030,7 +7160,9 @@
    "Remédios contra parasitas",
    "Termos de segurança dos remédios",
    "Prefixos e sufixos dos nomes de remédios"
-  ]
+  ],
+  "slug_roteiro": "pontos-farmacologia-2",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 450,
@@ -7040,8 +7172,8 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1316 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7051,7 +7183,9 @@
    "Exercício e hipertensão",
    "Exercício e diabetes tipo 2",
    "Exercício físico e sistemas de energia"
-  ]
+  ],
+  "slug_roteiro": "pontos-atividade-fisica-saude-1",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 451,
@@ -7061,8 +7195,8 @@
   "area": "Saúde",
   "cargos": "4: Agente Sanitário, Enfermeiro, Agente Comunitário de Saúde",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1317 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7072,7 +7206,9 @@
    "Grupo CESP de bactérias",
    "Doenças de veiculação hídrica",
    "Doenças transmitidas por alimentos"
-  ]
+  ],
+  "slug_roteiro": "pontos-doencas-transmissiveis-7",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 452,
@@ -7082,8 +7218,8 @@
   "area": "Saúde",
   "cargos": "9: Enfermeiro, Fisioterapeuta, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Técnico em Radiologia",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1318 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7093,7 +7229,9 @@
    "Atlas, áxis e os movimentos da coluna cervical",
    "Regiões da coluna e da bacia",
    "Osso do quadril x bacia (pelve)"
-  ]
+  ],
+  "slug_roteiro": "pontos-anatomia-fisiologia-1",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 453,
@@ -7103,8 +7241,8 @@
   "area": "Gestão pública",
   "cargos": "9: Técnico de Controle, Auxiliar Administrativo",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2112 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7113,7 +7251,9 @@
    "Funções do mouse",
    "Ferramentas de segurança e suas funções",
    "Funções das teclas do teclado"
-  ]
+  ],
+  "slug_roteiro": "pontos-nocoes-informatica-2",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 454,
@@ -7123,8 +7263,8 @@
   "area": "Gestão pública",
   "cargos": "9: Técnico de Controle, Auxiliar Administrativo",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2113 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7134,7 +7274,9 @@
    "Conduta do servidor diante de situações de risco ou indisciplina",
    "Ética ao falar do emprego anterior",
    "Superação de conflitos nas organizações"
-  ]
+  ],
+  "slug_roteiro": "pontos-relacoes-humanas-comunicacao-trabalho-1",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 455,
@@ -7144,8 +7286,8 @@
   "area": "Saúde",
   "cargos": "7: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1319 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7155,7 +7297,9 @@
    "Critérios da síndrome metabólica",
    "Síndrome nefrótica x síndrome nefrítica",
    "Síndrome de Wolff-Parkinson-White"
-  ]
+  ],
+  "slug_roteiro": "pontos-clinica-medica-4",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 456,
@@ -7165,8 +7309,8 @@
   "area": "Saúde",
   "cargos": "7: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1320 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7176,7 +7320,9 @@
    "Doenças benignas da mama",
    "Anticoncepcional combinado e doenças do fígado",
    "Hiperêmese gravídica"
-  ]
+  ],
+  "slug_roteiro": "pontos-ginecologia-obstetricia-10",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 457,
@@ -7186,8 +7332,8 @@
   "area": "Saúde",
   "cargos": "7: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1321 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7197,7 +7343,9 @@
    "Placenta prévia",
    "Abortamento e gestação ectópica",
    "Gravidez ectópica"
-  ]
+  ],
+  "slug_roteiro": "pontos-ginecologia-obstetricia-2",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 458,
@@ -7207,8 +7355,8 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1322 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7218,7 +7366,9 @@
    "Cistite não complicada",
    "Artrite reumatoide: diagnóstico e tratamento",
    "Artrite após infecção: artrites reativas e outras"
-  ]
+  ],
+  "slug_roteiro": "pontos-clinica-medica-23",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 459,
@@ -7228,8 +7378,8 @@
   "area": "Saúde",
   "cargos": "8: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Agente Comunitário de Saúde",
   "alunos": 7,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1323 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7238,7 +7388,9 @@
    "Inimputabilidade penal e transtorno mental",
    "Quadros psiquiátricos com psicose e outras condições com nomes parecidos",
    "Siglas dos transtornos do neurodesenvolvimento e do comportamento"
-  ]
+  ],
+  "slug_roteiro": "pontos-saude-mental-3",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 460,
@@ -7248,10 +7400,12 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2114 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "estrutura-referencial-curricular-parana",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 461,
@@ -7261,8 +7415,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2115 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7272,7 +7426,9 @@
    "Componentes do plano de ensino",
    "Ensino crítico, diálogo e realidade do aluno",
    "A didática da Pedagogia Histórico-Crítica (Gasparin)"
-  ]
+  ],
+  "slug_roteiro": "pontos-didatica-avaliacao-2",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 462,
@@ -7282,8 +7438,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2116 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7293,7 +7449,9 @@
    "Atendimento integral nos CMEIs",
    "Desenvolvimento integral (ECA e LDB)",
    "Estágios de Piaget"
-  ]
+  ],
+  "slug_roteiro": "pontos-educacao-infantil-1",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 463,
@@ -7303,8 +7461,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2117 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7314,7 +7472,9 @@
    "Entrada e saída: momento de vínculo com as famílias",
    "Participação das famílias nas creches",
    "Órgãos públicos e suas funções"
-  ]
+  ],
+  "slug_roteiro": "pontos-educacao-infantil-4",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 464,
@@ -7324,8 +7484,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2118 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7335,7 +7495,9 @@
    "Educação: história e desafios atuais",
    "Da colônia ao Império: marcos da educação",
    "Os clássicos da Sociologia da Educação"
-  ]
+  ],
+  "slug_roteiro": "pontos-fundamentos-educacao-4",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 465,
@@ -7345,8 +7507,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2119 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7356,7 +7518,9 @@
    "Coordenação pedagógica",
    "Avaliação institucional",
    "Planos de carreira docente"
-  ]
+  ],
+  "slug_roteiro": "pontos-gestao-escolar-ppp-1",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 466,
@@ -7366,8 +7530,8 @@
   "area": "Gestão pública",
   "cargos": "8: Técnico de Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2120 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7377,7 +7541,9 @@
    "Fluxo de caixa projetado",
    "Operação de ARO",
    "Aquisição de imobilizado"
-  ]
+  ],
+  "slug_roteiro": "pontos-contabilidade-publica-2",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 467,
@@ -7387,8 +7553,8 @@
   "area": "Gestão pública",
   "cargos": "10: Profissional em TI, Técnico de Controle, Auxiliar Administrativo",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2121 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7397,7 +7563,9 @@
    "Para que servem os sites",
    "Como saber se um site é seguro",
    "Equipamentos e conceitos de rede"
-  ]
+  ],
+  "slug_roteiro": "pontos-nocoes-informatica-3",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 468,
@@ -7407,8 +7575,8 @@
   "area": "Saúde",
   "cargos": "8: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Técnico de Enfermagem",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1324 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7418,7 +7586,9 @@
    "Distúrbios do sódio",
    "Gasometria: componente respiratório e metabólico",
    "Doenças degenerativas do disco e da coluna"
-  ]
+  ],
+  "slug_roteiro": "pontos-clinica-medica-20",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 469,
@@ -7428,8 +7598,8 @@
   "area": "Saúde",
   "cargos": "7: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Agente Comunitário de Saúde, Técnico de Enfermagem",
   "alunos": 7,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1325 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7438,7 +7608,9 @@
    "Atividade física e saúde (OMS)",
    "Doença crônica x doença transmissível",
    "Classificação da tosse por duração e por tipo"
-  ]
+  ],
+  "slug_roteiro": "pontos-doencas-cronicas-nao-transmissiveis-3",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 470,
@@ -7448,8 +7620,8 @@
   "area": "Saúde",
   "cargos": "9: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Agente Comunitário de Saúde, Técnico de Enfermagem",
   "alunos": 8,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1326 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7458,7 +7630,9 @@
    "Marcadores da hepatite B",
    "Riscos em enchentes",
    "Tétano neonatal"
-  ]
+  ],
+  "slug_roteiro": "pontos-doencas-transmissiveis-11",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 471,
@@ -7468,8 +7642,8 @@
   "area": "Saúde",
   "cargos": "6: Enfermeiro, Farmacêutico, Odontólogo, Psicólogo, Técnico de Enfermagem",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1327 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7478,7 +7652,9 @@
    "Calcular a vazão de uma infusão",
    "Recrutamento interno x externo",
    "Código de Ética Odontológica: sigilo e publicidade"
-  ]
+  ],
+  "slug_roteiro": "pontos-legislacao-profissional-odontologia-1",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 472,
@@ -7488,8 +7664,8 @@
   "area": "Saúde",
   "cargos": "7: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1328 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7499,7 +7675,9 @@
    "Febre prolongada no adulto jovem: raciocínio",
    "Pancitopenia sem blastos: raciocínio diagnóstico",
    "Plaquetas baixas e sangramentos na pele"
-  ]
+  ],
+  "slug_roteiro": "pontos-clinica-medica-7",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 473,
@@ -7509,8 +7687,8 @@
   "area": "Saúde",
   "cargos": "7: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1329 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7520,7 +7698,9 @@
    "Raquitismo: causas, quadro clínico e exames",
    "Bronquiolite: causas e fisiopatologia",
    "Vírus Sincicial Respiratório (VSR) em crianças"
-  ]
+  ],
+  "slug_roteiro": "pontos-saude-crianca-4",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 474,
@@ -7530,8 +7710,8 @@
   "area": "Saúde",
   "cargos": "8: Agente Sanitário, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Agente Comunitário de Saúde, Agente de Combate a Endemias",
   "alunos": 6,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1330 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7541,7 +7721,9 @@
    "Modelos de atenção à saúde no Brasil",
    "Saúde pública no Brasil Império (século XIX)",
    "Saúde pública na República Velha"
-  ]
+  ],
+  "slug_roteiro": "pontos-historia-saude-publica-brasil-1",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 475,
@@ -7551,8 +7733,8 @@
   "area": "Gestão pública",
   "cargos": "9: Técnico de Controle, Auxiliar Administrativo",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2122 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7561,7 +7743,9 @@
    "Inventário de estoques",
    "Por que se mantêm estoques na logística",
    "Classificação de materiais"
-  ]
+  ],
+  "slug_roteiro": "pontos-administracao-materiais-1",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 476,
@@ -7571,8 +7755,8 @@
   "area": "Saúde",
   "cargos": "9: Agente Sanitário, Farmacêutico, Fisioterapeuta, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Técnico de Enfermagem",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1331 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7581,7 +7765,9 @@
    "Cuidado para quem tem doença que ameaça a vida",
    "Cuidados na manipulação de quimioterápicos",
    "Resíduos perigosos (NBR 10004)"
-  ]
+  ],
+  "slug_roteiro": "pontos-atencao-domiciliar-1",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 477,
@@ -7591,8 +7777,8 @@
   "area": "Gestão pública",
   "cargos": "9: Fiscal de Tributos, Técnico de Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2123 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7602,7 +7788,9 @@
    "Depreciação linear",
    "Erros de registro contábil",
    "Conciliação bancária: por que os saldos divergem"
-  ]
+  ],
+  "slug_roteiro": "pontos-contabilidade-geral-1",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 478,
@@ -7612,8 +7800,8 @@
   "area": "Saúde",
   "cargos": "9: Agente Sanitário, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Nutricionista, Técnico de Enfermagem, Agente de Combate a Endemias",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1332 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7623,7 +7811,9 @@
    "Protozoários, bactérias e vermes: formas de transmissão",
    "Prevenção da toxoplasmose na gestação",
    "Transmissão horizontal e vertical"
-  ]
+  ],
+  "slug_roteiro": "pontos-doencas-transmissiveis-3",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 479,
@@ -7633,8 +7823,8 @@
   "area": "Saúde",
   "cargos": "9: Agente Sanitário, Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Agente de Combate a Endemias",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1333 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7644,7 +7834,9 @@
    "O que a epidemiologia estuda",
    "Grupos de zoonoses de relevância para a saúde pública",
    "Acidentes por serpentes peçonhentas no Brasil"
-  ]
+  ],
+  "slug_roteiro": "pontos-vigilancia-saude-3",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 480,
@@ -7654,8 +7846,8 @@
   "area": "Saúde",
   "cargos": "5: Enfermeiro, Psicólogo, Agente Comunitário de Saúde, Técnico de Enfermagem",
   "alunos": 6,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1334 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7664,7 +7856,9 @@
    "Direitos e deveres dos usuários da saúde (Portaria de Consolidação nº 1)",
    "Carta dos Direitos dos Usuários da Saúde (Portaria 1.820/2009)",
    "Redes de Atenção à Saúde: estrutura operacional"
-  ]
+  ],
+  "slug_roteiro": "pontos-sus-principios-diretrizes-1",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 481,
@@ -7674,8 +7868,8 @@
   "area": "Saúde",
   "cargos": "9: Agente Sanitário, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Psicólogo, Agente Comunitário de Saúde, Agente de Combate a Endemias",
   "alunos": 7,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1335 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7684,7 +7878,9 @@
    "Agente comunitário de saúde: a origem",
    "Medicina preventiva, comunitária e saúde coletiva",
    "Primeiras ações sanitárias no Brasil colonial"
-  ]
+  ],
+  "slug_roteiro": "pontos-historia-saude-publica-brasil-2",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 482,
@@ -7694,8 +7890,8 @@
   "area": "Saúde",
   "cargos": "9: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Técnico de Enfermagem, Auxiliar Consultório Dentário",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1336 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7705,7 +7901,9 @@
    "Síndrome mão-pé-boca",
    "Prefixos endo- e exo-",
    "Prevenção da transmissão do HIV"
-  ]
+  ],
+  "slug_roteiro": "pontos-doencas-transmissiveis-8",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 483,
@@ -7715,8 +7913,8 @@
   "area": "Saúde",
   "cargos": "9: Enfermeiro, Fisioterapeuta, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Técnico de Enfermagem",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1337 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7726,7 +7924,9 @@
    "Agentes que afetam o olfato no trabalho",
    "Dermatofitoses (micoses de pele) e o trabalho",
    "Candidíase e doença relacionada ao trabalho"
-  ]
+  ],
+  "slug_roteiro": "pontos-saude-trabalhador-1",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 484,
@@ -7736,8 +7936,8 @@
   "area": "Saúde",
   "cargos": "6: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Técnico de Enfermagem",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1338 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7747,7 +7947,9 @@
    "Trauma abdominal fechado e estabilidade hemodinâmica",
    "Queimaduras na infância: epidemiologia e reposição de líquidos",
    "Fórmula de Parkland: cálculo passo a passo"
-  ]
+  ],
+  "slug_roteiro": "pontos-urgencia-emergencia-1",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 485,
@@ -7757,8 +7959,8 @@
   "area": "Saúde",
   "cargos": "6: Agente Sanitário, Enfermeiro, Agente Comunitário de Saúde, Técnico de Enfermagem, Agente de Combate a Endemias",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1339 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7768,7 +7970,9 @@
    "O programa Hiperdia",
    "Responsabilização sanitária",
    "Declaração de Alma-Ata (1978)"
-  ]
+  ],
+  "slug_roteiro": "pontos-atencao-basica-pnab-2",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 486,
@@ -7778,8 +7982,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2124 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7788,7 +7992,9 @@
    "Como decifrar siglas de documentos educacionais",
    "Resoluções do CNE e a educação básica",
    "Identificando um documento educacional pelas pistas do texto"
-  ]
+  ],
+  "slug_roteiro": "pontos-bncc-base-nacional-comum-1",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 487,
@@ -7798,8 +8004,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2125 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7809,7 +8015,9 @@
    "Critérios para escolher os conteúdos de ensino",
    "O que compõe os conteúdos de ensino",
    "Vínculo entre professores e alunos"
-  ]
+  ],
+  "slug_roteiro": "pontos-didatica-avaliacao-1",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 488,
@@ -7819,8 +8027,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2126 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7829,7 +8037,9 @@
    "O que são as Diretrizes Curriculares Nacionais",
    "Metodologias ativas",
    "Articulação entre documentos"
-  ]
+  ],
+  "slug_roteiro": "pontos-didatica-avaliacao-4",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 489,
@@ -7839,8 +8049,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2127 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7849,7 +8059,9 @@
    "Capital cultural (Bourdieu)",
    "Avaliação mediadora na Educação Infantil (Jussara Hoffmann)",
    "O brincar segundo diferentes autores"
-  ]
+  ],
+  "slug_roteiro": "pontos-didatica-avaliacao-5",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 490,
@@ -7859,8 +8071,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2128 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7870,7 +8082,9 @@
    "Estudantes com TEA na escola",
    "Ensinar estudantes com deficiência intelectual",
    "Preconceito, estigma e exclusão"
-  ]
+  ],
+  "slug_roteiro": "pontos-educacao-especial-inclusiva-2",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 491,
@@ -7880,8 +8094,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2129 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7891,7 +8105,9 @@
    "Escola Nova: aprender fazendo",
    "Educação formal, não formal e informal",
    "Educação no regime militar (1964 a 1985)"
-  ]
+  ],
+  "slug_roteiro": "pontos-fundamentos-educacao-2",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 492,
@@ -7901,8 +8117,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2130 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7912,7 +8128,9 @@
    "Correntes de pensamento e seus criadores",
    "Saviani e as teorias da educação",
    "Autores e suas teorias educacionais"
-  ]
+  ],
+  "slug_roteiro": "pontos-fundamentos-educacao-3",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 493,
@@ -7922,8 +8140,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2131 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7933,7 +8151,9 @@
    "Diretrizes Curriculares Nacionais (DCN)",
    "Colonização do Brasil",
    "O primeiro sistema de ensino no Brasil"
-  ]
+  ],
+  "slug_roteiro": "pontos-fundamentos-educacao-5",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 494,
@@ -7943,8 +8163,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2132 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7953,7 +8173,9 @@
    "Manifesto dos Pioneiros de 1932",
    "Alfabetização e letramento",
    "Ética e sigilo do educador"
-  ]
+  ],
+  "slug_roteiro": "pontos-fundamentos-educacao-7",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 495,
@@ -7963,8 +8185,8 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1340 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7974,7 +8196,9 @@
    "Câncer de colo do útero",
    "Preventivo do colo do útero",
    "Conduta na lesão de baixo grau do colo (LSIL)"
-  ]
+  ],
+  "slug_roteiro": "pontos-ginecologia-obstetricia-6",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 496,
@@ -7984,8 +8208,8 @@
   "area": "Saúde",
   "cargos": "8: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Técnico de Enfermagem",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1341 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -7994,7 +8218,9 @@
    "Síndrome de realimentação",
    "Doença diverticular dos cólons",
    "Manobras com nome próprio na cirurgia e na clínica"
-  ]
+  ],
+  "slug_roteiro": "pontos-clinica-cirurgica-6",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 497,
@@ -8004,8 +8230,8 @@
   "area": "Saúde",
   "cargos": "8: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Técnico de Enfermagem",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1342 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -8015,7 +8241,9 @@
    "Pneumonia comunitária e grupos de risco",
    "Uso racional de antibióticos",
    "Interpretação dos testes de sífilis e tratamento"
-  ]
+  ],
+  "slug_roteiro": "pontos-doencas-transmissiveis-9",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 498,
@@ -8025,8 +8253,8 @@
   "area": "Saúde",
   "cargos": "4: Enfermeiro, Nutricionista, Agente Comunitário de Saúde",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1343 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -8036,7 +8264,9 @@
    "Doenças respiratórias crônicas na Atenção Primária",
    "Grupos de doenças crônicas pelo sistema afetado",
    "Tipos de hipertensão pelo local onde a pressão sobe"
-  ]
+  ],
+  "slug_roteiro": "pontos-doencas-cronicas-nao-transmissiveis-1",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 499,
@@ -8046,10 +8276,12 @@
   "area": "Operacional",
   "cargos": "6: Mecânico de Máquinas Pesadas, Agente Coletor de Resíduos, Lavador de Veículos, Pedreiro, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1702 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "ferramentas-rocagem-perfuracao",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 500,
@@ -8059,8 +8291,8 @@
   "area": "Saúde",
   "cargos": "7: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1344 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -8070,7 +8302,9 @@
    "Sinais de pele da dermatomiosite",
    "Classes de medicamentos usados na pele",
    "Onicólise: o que é e por que acontece"
-  ]
+  ],
+  "slug_roteiro": "pontos-dermatologia-1",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 501,
@@ -8080,8 +8314,8 @@
   "area": "Saúde",
   "cargos": "7: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Odontólogo, Técnico de Enfermagem",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1345 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -8091,7 +8325,9 @@
    "Sinais de engasgo",
    "Engasgo em adultos: manobra de desobstrução",
    "Termos de urgência: síndromes e processos do corpo"
-  ]
+  ],
+  "slug_roteiro": "pontos-urgencia-emergencia-2",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 502,
@@ -8101,8 +8337,8 @@
   "area": "Saúde",
   "cargos": "7: Farmacêutico, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra, Odontólogo",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1346 (14)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -8112,7 +8348,9 @@
    "Ajuste de aminoglicosídeos em neonatos",
    "Tipos de reação alérgica",
    "Riscos dos anestésicos tópicos para dentição em bebês"
-  ]
+  ],
+  "slug_roteiro": "pontos-farmacologia-10",
+  "arquivo_roteiro": "14"
  },
  {
   "n": 503,
@@ -8163,8 +8401,8 @@
   "area": "Gestão pública",
   "cargos": "9: Técnico de Controle, Auxiliar Administrativo",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2133 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -8172,7 +8410,9 @@
    "Cuidados na armazenagem",
    "Benefícios de uma boa armazenagem",
    "Etapas de uma compra pública"
-  ]
+  ],
+  "slug_roteiro": "pontos-administracao-materiais-2",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 506,
@@ -8182,8 +8422,8 @@
   "area": "Gestão pública",
   "cargos": "9: Técnico de Controle, Auxiliar Administrativo",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2134 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -8191,7 +8431,9 @@
    "Tombamento de bens",
    "Função compras",
    "Modais de transporte"
-  ]
+  ],
+  "slug_roteiro": "pontos-administracao-materiais-3",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 507,
@@ -8201,8 +8443,8 @@
   "area": "Gestão pública",
   "cargos": "9: Técnico de Controle, Auxiliar Administrativo",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2135 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -8212,7 +8454,9 @@
    "Qualidades da comunicação eficiente",
    "Comunicação verbal e não verbal",
    "Tipos de comunicação: interpessoal e organizacional"
-  ]
+  ],
+  "slug_roteiro": "pontos-atendimento-publico-1",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 508,
@@ -8222,8 +8466,8 @@
   "area": "Gestão pública",
   "cargos": "9: Técnico de Controle, Auxiliar Administrativo",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2136 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -8232,7 +8476,9 @@
    "Folha de pagamento: obrigações, proventos e descontos",
    "Como funciona a folha de pagamento",
    "Juros simples x juros compostos"
-  ]
+  ],
+  "slug_roteiro": "pontos-departamento-pessoal-folha-pagamento-1",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 509,
@@ -8242,8 +8488,8 @@
   "area": "Gestão pública",
   "cargos": "9: Técnico de Controle, Auxiliar Administrativo",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2137 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -8252,7 +8498,9 @@
    "Perfeição, validade e eficácia do ato administrativo",
    "Contratos administrativos",
    "LINDB e as decisões do poder público"
-  ]
+  ],
+  "slug_roteiro": "pontos-direito-administrativo-2",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 510,
@@ -8262,8 +8510,8 @@
   "area": "Gestão pública",
   "cargos": "9: Técnico de Controle, Auxiliar Administrativo",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2138 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -8271,7 +8519,9 @@
    "Admissão e integração de novos funcionários",
    "Admissão no serviço público",
    "Fontes de recrutamento"
-  ]
+  ],
+  "slug_roteiro": "pontos-gestao-pessoas-1",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 511,
@@ -8281,8 +8531,8 @@
   "area": "Gestão pública",
   "cargos": "9: Técnico de Controle, Auxiliar Administrativo",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2139 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -8292,7 +8542,9 @@
    "Como estimar o preço de uma contratação",
    "Regras de edital para serviços contínuos com mão de obra exclusiva",
    "Garantia contratual: modalidades, percentuais e liberação"
-  ]
+  ],
+  "slug_roteiro": "pontos-licitacoes-lei-14-133-2",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 512,
@@ -8322,8 +8574,8 @@
   "area": "Gestão pública",
   "cargos": "10: Fiscal de Tributos, Técnico de Controle, Auxiliar Administrativo",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2140 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -8331,7 +8583,9 @@
    "Tipos de sanção: administrativa x penal",
    "Publicidade e propaganda nas vias públicas (posturas municipais)",
    "Propaganda sonora e locais que exigem sossego"
-  ]
+  ],
+  "slug_roteiro": "pontos-lei-organica-municipal-1",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 514,
@@ -8425,8 +8679,8 @@
   "area": "Gestão pública",
   "cargos": "8: Técnico de Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2141 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -8435,7 +8689,9 @@
    "Elementos do processo de comunicação",
    "Ruídos causados pelo receptor",
    "Comunicação interna"
-  ]
+  ],
+  "slug_roteiro": "pontos-comunicacao-organizacional-1",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 519,
@@ -8445,8 +8701,8 @@
   "area": "Gestão pública",
   "cargos": "8: Técnico de Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2142 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -8455,7 +8711,9 @@
    "Atos potenciais no Balanço Patrimonial",
    "Dívida ativa recebida",
    "Ingressos e dispêndios extraorçamentários"
-  ]
+  ],
+  "slug_roteiro": "pontos-contabilidade-publica-5",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 520,
@@ -8507,10 +8765,12 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2143 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "pedagogia-historico-critica-pratica-pedagogica",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 523,
@@ -8520,8 +8780,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2144 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -8530,7 +8790,9 @@
    "Escola como laboratório de democracia (Dewey)",
    "Paradigma conservador x paradigma emergente (Behrens)",
    "O uso do livro didático"
-  ]
+  ],
+  "slug_roteiro": "pontos-didatica-avaliacao-3",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 524,
@@ -8540,8 +8802,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2145 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -8549,7 +8811,9 @@
    "Balé Stagium",
    "Dança na China e no Japão antigos",
    "Atribuições de um cargo de instrutor ou professor de dança"
-  ]
+  ],
+  "slug_roteiro": "pontos-ensino-arte-danca-3",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 525,
@@ -8559,8 +8823,8 @@
   "area": "Educação",
   "cargos": "1: Professor Licenciatura Plena",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2146 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -8569,7 +8833,9 @@
    "Documentos que orientam a educação",
    "História e cultura afro-brasileira e indígena na escola",
    "Lei 12.796/2013 e o art. 3º da LDB"
-  ]
+  ],
+  "slug_roteiro": "pontos-legislacao-educacional-1",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 526,
@@ -8621,10 +8887,12 @@
   "area": "Gestão pública",
   "cargos": "9: Técnico de Controle, Fiscal de Obras",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-2147 (16)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "anulacao-revogacao-quem-pode",
+  "arquivo_roteiro": "16"
  },
  {
   "n": 529,
@@ -9724,10 +9992,12 @@
   "area": "Operacional",
   "cargos": "3: Mecânico de Máquinas Pesadas, Motorista, Operador de Máquinas",
   "alunos": 0,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1703 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "pecas-comandam-ciclo-motor",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 583,
@@ -10577,8 +10847,8 @@
   "area": "Operacional",
   "cargos": "6: Mecânico de Máquinas Pesadas, Agente Coletor de Resíduos, Lavador de Veículos, Motorista, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1704 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -10588,7 +10858,9 @@
    "Componentes da direção",
    "Trambulador e componentes do câmbio",
    "Came e seguidor: transformação de movimento"
-  ]
+  ],
+  "slug_roteiro": "pontos-mecanica-basica-2",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 627,
@@ -10681,8 +10953,8 @@
   "area": "Operacional",
   "cargos": "5: Agente Coletor de Resíduos, Lavador de Veículos, Pedreiro, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1705 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -10692,7 +10964,9 @@
    "Tipos de desempenadeira e suas funções",
    "Prumada",
    "Tipos de prego e seus usos"
-  ]
+  ],
+  "slug_roteiro": "pontos-construcao-civil-5",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 632,
@@ -10702,8 +10976,8 @@
   "area": "Operacional",
   "cargos": "5: Eletricista, Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1706 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -10713,7 +10987,9 @@
    "Equipotencialização: deixar tudo no mesmo potencial",
    "Frequência da rede de distribuição",
    "Tensões da rede de distribuição"
-  ]
+  ],
+  "slug_roteiro": "pontos-eletricidade-basica-1",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 633,
@@ -10723,8 +10999,8 @@
   "area": "Operacional",
   "cargos": "5: Agente Coletor de Resíduos, Lavador de Veículos, Pedreiro, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1707 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -10734,7 +11010,9 @@
    "Aspirador industrial",
    "Horário da faxina geral em copas e cozinhas",
    "Características de um bom cabo de rodo"
-  ]
+  ],
+  "slug_roteiro": "pontos-limpeza-conservacao-6",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 634,
@@ -10797,10 +11075,12 @@
   "area": "Saúde",
   "cargos": "3: Agente Comunitário de Saúde, Atendente de Farmácia, Auxiliar Consultório Dentário",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1002 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "grupos-residuos-saude-destino",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 638,
@@ -10810,10 +11090,12 @@
   "area": "Saúde",
   "cargos": "3: Agente Sanitário, Agente Comunitário de Saúde, Agente de Combate a Endemias",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1003 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "identificar-doencas-pelo-agente-pela-transmissao",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 639,
@@ -10851,10 +11133,12 @@
   "area": "Saúde",
   "cargos": "1: Agente Comunitário de Saúde",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1004 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "niveis-territorio-saude-familia",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 642,
@@ -10864,10 +11148,12 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1708 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "epis-dia-dia-cozinha",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 643,
@@ -10877,10 +11163,12 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1709 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "tirar-po-moveis-madeira",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 644,
@@ -10927,10 +11215,12 @@
   "area": "Operacional",
   "cargos": "3: Mecânico de Máquinas Pesadas, Motorista, Operador de Máquinas",
   "alunos": 0,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1710 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "grandes-sistemas-veiculo",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 647,
@@ -10955,8 +11245,8 @@
   "area": "Operacional",
   "cargos": "6: Mecânico de Máquinas Pesadas, Agente Coletor de Resíduos, Lavador de Veículos, Pedreiro, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1711 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -10966,7 +11256,9 @@
    "Limpeza segura de equipamentos elétricos",
    "Manutenção segura em sistema hidráulico",
    "Guarda segura de ferramentas perfurocortantes"
-  ]
+  ],
+  "slug_roteiro": "pontos-seguranca-trabalho-nrs-3",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 649,
@@ -11327,10 +11619,12 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1712 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "acidentes-trabalho-comuns",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 668,
@@ -11340,10 +11634,12 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1713 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "organizacao-local-trabalho-efeitos",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 669,
@@ -11353,8 +11649,8 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1714 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -11364,7 +11660,9 @@
    "Tipos de café e como são preparados",
    "Do grão ao café pronto para preparar",
    "Congelamento de alimentos"
-  ]
+  ],
+  "slug_roteiro": "pontos-copa-cozinha-1",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 670,
@@ -11429,10 +11727,12 @@
   "area": "Saúde",
   "cargos": "1: Fonoaudiólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1005 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "disfonias-funcionais-organofuncionais-organicas",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 674,
@@ -11551,10 +11851,12 @@
   "area": "Saúde",
   "cargos": "1: Psicólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1006 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "previdencia-saude-publica-linha-tempo",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 681,
@@ -11564,8 +11866,8 @@
   "area": "Operacional",
   "cargos": "5: Mecânico de Máquinas Pesadas, Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1715 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -11574,7 +11876,9 @@
    "Bota-fora licenciado",
    "Recicláveis na varrição",
    "Reciclagem e meio ambiente"
-  ]
+  ],
+  "slug_roteiro": "pontos-gerenciamento-residuos-coleta-seletiva-5",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 682,
@@ -11584,8 +11888,8 @@
   "area": "Operacional",
   "cargos": "5: Eletricista, Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1716 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -11595,7 +11899,9 @@
    "NR-10: vestimentas para trabalho com eletricidade",
    "Níveis de tensão elétrica na NR-10",
    "Eletricidade: dispositivos de bloqueio e travamento"
-  ]
+  ],
+  "slug_roteiro": "pontos-seguranca-trabalho-nrs-1",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 683,
@@ -11625,10 +11931,12 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Psicólogo",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1007 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "decreto-7-508-2011-conceitos-acesso",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 685,
@@ -11638,10 +11946,12 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1008 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "equipes-multiprofissionais-aps-2023",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 686,
@@ -11817,8 +12127,8 @@
   "area": "Operacional",
   "cargos": "6: Mecânico de Máquinas Pesadas, Agente Coletor de Resíduos, Lavador de Veículos, Motorista, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1717 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -11828,7 +12138,9 @@
    "Oficina: manutenção, segurança e organização",
    "Cuidado e limpeza de ferramentas mecânicas",
    "Ferramentas do borracheiro"
-  ]
+  ],
+  "slug_roteiro": "pontos-mecanica-basica-9",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 695,
@@ -11838,10 +12150,12 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1718 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "condicoes-inseguras-atos-inseguros",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 696,
@@ -11851,8 +12165,8 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1719 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -11862,7 +12176,9 @@
    "Tipos de limpeza",
    "Princípios básicos de limpeza",
    "Instrumentos e materiais básicos de limpeza"
-  ]
+  ],
+  "slug_roteiro": "pontos-limpeza-conservacao-4",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 697,
@@ -11872,10 +12188,12 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1720 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "quem-deve-exigir-uso-epi",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 698,
@@ -11885,10 +12203,12 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1721 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "seguranca-durante-limpeza-pisos",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 699,
@@ -11898,10 +12218,12 @@
   "area": "Saúde",
   "cargos": "4: Agente Sanitário, Enfermeiro, Agente de Combate a Endemias",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1009 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "taxas-indicadores-saude",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 700,
@@ -11911,10 +12233,12 @@
   "area": "Operacional",
   "cargos": "2: Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1722 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "vigilancia-patrimonial-portaria",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 701,
@@ -11944,10 +12268,12 @@
   "area": "Saúde",
   "cargos": "1: Agente Comunitário de Saúde",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1010 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "estagios-poluicao-agua",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 703,
@@ -11957,10 +12283,12 @@
   "area": "Saúde",
   "cargos": "1: Agente Comunitário de Saúde",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1011 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "prematuridade-riscos-neurologicos-recem-nascido",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 704,
@@ -11970,10 +12298,12 @@
   "area": "Saúde",
   "cargos": "1: Fonoaudiólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1012 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "transtorno-desenvolvimento-linguagem-tdl-sinais",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 705,
@@ -11998,10 +12328,12 @@
   "area": "Saúde",
   "cargos": "2: Agente Sanitário, Agente de Combate a Endemias",
   "alunos": 0,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1013 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "tipos-notificacao-vigilancia",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 707,
@@ -12066,10 +12398,12 @@
   "area": "Saúde",
   "cargos": "3: Farmacêutico, Agente Comunitário de Saúde, Atendente de Farmácia",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1014 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "formas-farmaceuticas-uso-vaginal-retal",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 711,
@@ -12079,10 +12413,12 @@
   "area": "Saúde",
   "cargos": "3: Farmacêutico, Agente Comunitário de Saúde, Atendente de Farmácia",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1015 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "paracetamol-age",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 712,
@@ -12145,8 +12481,8 @@
   "area": "Operacional",
   "cargos": "5: Agente Coletor de Resíduos, Lavador de Veículos, Pedreiro, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1723 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -12155,7 +12491,9 @@
    "Materiais que suportam calor intenso",
    "Materiais do encanador (hidráulica)",
    "O que é pé-direito na construção"
-  ]
+  ],
+  "slug_roteiro": "pontos-construcao-civil-6",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 716,
@@ -12165,8 +12503,8 @@
   "area": "Operacional",
   "cargos": "5: Agente Coletor de Resíduos, Lavador de Veículos, Pedreiro, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1724 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -12175,7 +12513,9 @@
    "Quantidade de tijolos por metro quadrado",
    "Tijolo refratário: onde usar",
    "Conversão de polegadas para milímetros"
-  ]
+  ],
+  "slug_roteiro": "pontos-construcao-civil-8",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 717,
@@ -12205,8 +12545,8 @@
   "area": "Operacional",
   "cargos": "5: Mecânico de Máquinas Pesadas, Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1725 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -12216,7 +12556,9 @@
    "Destino do lixo de banheiro",
    "Chorume e higiene na coleta de lixo",
    "Fim do expediente"
-  ]
+  ],
+  "slug_roteiro": "pontos-limpeza-conservacao-7",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 719,
@@ -12226,8 +12568,8 @@
   "area": "Operacional",
   "cargos": "5: Agente Coletor de Resíduos, Lavador de Veículos, Operador de Máquinas, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1726 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -12237,7 +12579,9 @@
    "Higiene pessoal do operador",
    "Higiene do trabalho: objetivo e caráter",
    "Doença do trabalho e doenças que a lei não considera como tal"
-  ]
+  ],
+  "slug_roteiro": "pontos-seguranca-trabalho-nrs-2",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 720,
@@ -12247,10 +12591,12 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1727 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "calcados-piso-molhado",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 721,
@@ -12260,10 +12606,12 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1728 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "luvas-protecao-material-certo-cada-risco",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 722,
@@ -12273,8 +12621,8 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1729 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -12283,7 +12631,9 @@
    "Etapas do preparo do peixe",
    "Derivados do leite: doces e salgados",
    "Eletrodomésticos de cozinha"
-  ]
+  ],
+  "slug_roteiro": "pontos-copa-cozinha-2",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 723,
@@ -12293,8 +12643,8 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1730 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -12304,7 +12654,9 @@
    "Cuidados para proteger quem recolhe o lixo",
    "Tipos de lixo e riscos",
    "O que é lixo orgânico"
-  ]
+  ],
+  "slug_roteiro": "pontos-gerenciamento-residuos-coleta-seletiva-1",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 724,
@@ -12314,8 +12666,8 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1731 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -12324,7 +12676,9 @@
    "Rejeitos não recicláveis",
    "Entulho de obra ou material reciclável?",
    "Destino do entulho de construção"
-  ]
+  ],
+  "slug_roteiro": "pontos-gerenciamento-residuos-coleta-seletiva-3",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 725,
@@ -12334,8 +12688,8 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1732 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -12344,7 +12698,9 @@
    "Serviços em cemitérios",
    "Cera pastosa",
    "Palha de aço: numeração das bitolas"
-  ]
+  ],
+  "slug_roteiro": "pontos-limpeza-conservacao-10",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 726,
@@ -12354,8 +12710,8 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1733 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -12365,7 +12721,9 @@
    "Quando limpar locais de alimentação",
    "Limpeza sem levantar poeira",
    "Aspiração de poeira fina"
-  ]
+  ],
+  "slug_roteiro": "pontos-limpeza-conservacao-3",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 727,
@@ -12493,10 +12851,12 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1016 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "processo-enfermagem-etapas",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 734,
@@ -12506,10 +12866,12 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1017 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "tempos-infusao-intravenosa-faixas-definicoes",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 735,
@@ -12558,10 +12920,12 @@
   "area": "Saúde",
   "cargos": "1: Fonoaudiólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1018 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "triagem-auditiva-neonatal-regras-gerais",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 739,
@@ -12589,8 +12953,8 @@
   "area": "Operacional",
   "cargos": "6: Mecânico de Máquinas Pesadas, Agente Coletor de Resíduos, Lavador de Veículos, Pedreiro, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1734 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -12599,7 +12963,9 @@
    "Lavadora de alta pressão",
    "Instrumentos de medição em mecânica",
    "Prumo e nível"
-  ]
+  ],
+  "slug_roteiro": "pontos-ferramentas-manutencao-predial-3",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 741,
@@ -12609,8 +12975,8 @@
   "area": "Operacional",
   "cargos": "6: Agente Coletor de Resíduos, Lavador de Veículos, Operador de Máquinas, Pedreiro, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1735 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -12619,7 +12985,9 @@
    "Cargas suspensas: regra de segurança",
    "Classes de incêndio e extintores",
    "Acesso a locais altos: improvisos"
-  ]
+  ],
+  "slug_roteiro": "pontos-seguranca-trabalho-nrs-6",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 742,
@@ -12714,10 +13082,12 @@
   "area": "Saúde",
   "cargos": "1: Psicólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1019 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "influencias-marcos-luta-antimanicomial",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 748,
@@ -12742,10 +13112,12 @@
   "area": "Operacional",
   "cargos": "3: Mecânico de Máquinas Pesadas, Motorista, Operador de Máquinas",
   "alunos": 0,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1736 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "cuidados-responsavel-pelos-freios",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 750,
@@ -12755,10 +13127,12 @@
   "area": "Operacional",
   "cargos": "3: Mecânico de Máquinas Pesadas, Motorista, Operador de Máquinas",
   "alunos": 0,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1737 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "tempos-motor-admissao-compressao-combustao-escape",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 751,
@@ -12768,10 +13142,12 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1738 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "brincadeiras-mau-gosto-trabalho",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 752,
@@ -12781,8 +13157,8 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1739 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -12791,7 +13167,9 @@
    "Postura profissional diante de uma irregularidade",
    "Animais peçonhentos e o ambiente",
    "Reaproveitar: quando é seguro?"
-  ]
+  ],
+  "slug_roteiro": "pontos-gerenciamento-residuos-coleta-seletiva-6",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 753,
@@ -12801,8 +13179,8 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1740 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -12812,7 +13190,9 @@
    "Segurança na limpeza de rios e córregos",
    "Boas práticas e segurança na limpeza do local de trabalho",
    "Benefícios da organização no trabalho"
-  ]
+  ],
+  "slug_roteiro": "pontos-limpeza-conservacao-1",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 754,
@@ -12843,8 +13223,8 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1741 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -12854,7 +13234,9 @@
    "Atribuições do auxiliar de operação e manutenção",
    "Limpeza de portas e janelas",
    "Limpeza de eletrodomésticos da cozinha"
-  ]
+  ],
+  "slug_roteiro": "pontos-limpeza-conservacao-5",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 756,
@@ -12864,8 +13246,8 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1742 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -12874,7 +13256,9 @@
    "Destino da areia acumulada nas ruas",
    "Reúso de água",
    "Água sanitária"
-  ]
+  ],
+  "slug_roteiro": "pontos-limpeza-conservacao-8",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 757,
@@ -12884,8 +13268,8 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1743 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -12894,7 +13278,9 @@
    "Peróxido de hidrogênio (água oxigenada) na limpeza",
    "Material de consumo x material permanente",
    "O que o fabricante informa no rótulo"
-  ]
+  ],
+  "slug_roteiro": "pontos-limpeza-conservacao-9",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 758,
@@ -12904,10 +13290,12 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1744 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "produtos-corrosivos-limpeza",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 759,
@@ -12971,8 +13359,8 @@
   "area": "Operacional",
   "cargos": "2: Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1745 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -12981,7 +13369,9 @@
    "Atribuições do vigia e de outros cargos",
    "Abordagem de veículo à noite: segurança do vigia",
    "Responsabilidade do vigia pelo fechamento do prédio"
-  ]
+  ],
+  "slug_roteiro": "pontos-seguranca-patrimonial-rotinas-vigia-1",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 763,
@@ -12991,10 +13381,12 @@
   "area": "Saúde",
   "cargos": "2: Farmacêutico, Técnico de Enfermagem",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1020 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "posologia-1-gota-quilo",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 764,
@@ -13004,10 +13396,12 @@
   "area": "Saúde",
   "cargos": "1: Fonoaudiólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1021 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "aquisicao-sons-fala",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 765,
@@ -13017,10 +13411,12 @@
   "area": "Saúde",
   "cargos": "1: Fonoaudiólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1022 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "habilidades-processamento-auditivo-central",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 766,
@@ -13084,8 +13480,8 @@
   "area": "Operacional",
   "cargos": "5: Agente Coletor de Resíduos, Lavador de Veículos, Pedreiro, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1746 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -13094,7 +13490,9 @@
    "Sistemas de cobertura (telhados)",
    "Caimento do piso em áreas molhadas",
    "Instalação de bacia sanitária"
-  ]
+  ],
+  "slug_roteiro": "pontos-construcao-civil-10",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 770,
@@ -13104,8 +13502,8 @@
   "area": "Operacional",
   "cargos": "5: Agente Coletor de Resíduos, Lavador de Veículos, Pedreiro, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1747 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -13114,7 +13512,9 @@
    "Limpeza da caixa d'água",
    "Serra mármore: o que ela corta",
    "Atribuições do pedreiro"
-  ]
+  ],
+  "slug_roteiro": "pontos-construcao-civil-9",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 771,
@@ -13124,8 +13524,8 @@
   "area": "Operacional",
   "cargos": "5: Mecânico de Máquinas Pesadas, Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1748 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -13134,7 +13534,9 @@
    "Converter polegadas em milímetros",
    "Numeração das lixas",
    "Ferramentas elétricas para cortar madeira"
-  ]
+  ],
+  "slug_roteiro": "pontos-ferramentas-manutencao-predial-2",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 772,
@@ -13144,8 +13546,8 @@
   "area": "Operacional",
   "cargos": "5: Mecânico de Máquinas Pesadas, Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1749 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -13154,7 +13556,9 @@
    "Chaves de aperto",
    "Vedação de conexões hidráulicas",
    "Qualidade da solda a ponto"
-  ]
+  ],
+  "slug_roteiro": "pontos-ferramentas-manutencao-predial-4",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 773,
@@ -13164,10 +13568,12 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1023 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "cateterismo-vesical-acontece-depois",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 774,
@@ -13177,10 +13583,12 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1024 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "classificacao-pressao-arterial-diretriz-2025",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 775,
@@ -13190,10 +13598,12 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1025 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "colostro-leite-transicao-leite-maduro",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 776,
@@ -13203,10 +13613,12 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1026 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "tipos-banho-cuidado-enfermagem",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 777,
@@ -13216,10 +13628,12 @@
   "area": "Saúde",
   "cargos": "1: Agente Comunitário de Saúde",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1027 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "cadastro-domiciliar-cadastro-individual-atencao-basica",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 778,
@@ -13229,10 +13643,12 @@
   "area": "Saúde",
   "cargos": "1: Agente Comunitário de Saúde",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1028 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "fases-sifilis-adquirida",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 779,
@@ -13242,10 +13658,12 @@
   "area": "Saúde",
   "cargos": "1: Agente Comunitário de Saúde",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1029 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "pacto-pela-saude-pacto-pela-vida",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 780,
@@ -13274,10 +13692,12 @@
   "area": "Saúde",
   "cargos": "1: Agente Comunitário de Saúde",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1030 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "pre-natal-puerperio-puericultura-quem-acompanha",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 782,
@@ -13287,10 +13707,12 @@
   "area": "Saúde",
   "cargos": "3: Farmacêutico, Odontólogo, Auxiliar Consultório Dentário",
   "alunos": 0,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1031 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "deveres-farmaceutico-codigo-etica",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 783,
@@ -13300,10 +13722,12 @@
   "area": "Saúde",
   "cargos": "2: Agente Sanitário, Agente de Combate a Endemias",
   "alunos": 0,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1032 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "ciclo-vida-aedes-aegypti",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 784,
@@ -13343,10 +13767,12 @@
   "area": "Saúde",
   "cargos": "1: Fonoaudiólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1033 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "audiometria-tonal-via-aerea-via-ossea",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 787,
@@ -13389,10 +13815,12 @@
   "area": "Saúde",
   "cargos": "2: Enfermeiro",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1034 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "caracteristicas-doutrina-principios-sus",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 790,
@@ -13402,10 +13830,12 @@
   "area": "Operacional",
   "cargos": "2: Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1750 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "composicao-cipa",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 791,
@@ -13415,10 +13845,12 @@
   "area": "Saúde",
   "cargos": "2: Enfermeiro",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1035 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "conselhos-conferencias-saude-principio",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 792,
@@ -13449,10 +13881,12 @@
   "area": "Saúde",
   "cargos": "2: Enfermeiro",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1036 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "recomendacoes-prevencao-lesao-pressao",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 794,
@@ -13490,10 +13924,12 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1751 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "atitude-diante-ordem-servico",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 797,
@@ -13503,10 +13939,12 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1752 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "boas-maneiras-gratidao-trabalho",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 798,
@@ -13516,10 +13954,12 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1753 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "logistica-reversa-x-reciclagem-comum",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 799,
@@ -13529,8 +13969,8 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1754 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -13539,7 +13979,9 @@
    "Atribuições do cozinheiro",
    "Formas de servir legumes e verduras",
    "Banho-maria: quando usar"
-  ]
+  ],
+  "slug_roteiro": "pontos-copa-cozinha-3",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 800,
@@ -13549,8 +13991,8 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1755 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -13559,7 +14001,9 @@
    "Destinação adequada (PNRS, Lei 12.305/2010)",
    "Destinação de resíduos orgânicos de jardim",
    "Destino ecológico dos restos de comida"
-  ]
+  ],
+  "slug_roteiro": "pontos-gerenciamento-residuos-coleta-seletiva-2",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 801,
@@ -13569,8 +14013,8 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1756 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -13579,7 +14023,9 @@
    "Lixeira da cozinha",
    "Lixeira em copas e cozinhas",
    "Regras de higiene das lixeiras"
-  ]
+  ],
+  "slug_roteiro": "pontos-gerenciamento-residuos-coleta-seletiva-4",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 802,
@@ -13589,8 +14035,8 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1757 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -13599,7 +14045,9 @@
    "Como conservar frutas por mais tempo",
    "Materiais adequados em área de alimentos",
    "Materiais adequados na cozinha profissional"
-  ]
+  ],
+  "slug_roteiro": "pontos-higiene-manipulacao-alimentos-1",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 803,
@@ -13609,8 +14057,8 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1758 (15)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-pacote",
   "concurso": null,
   "topicos": [
@@ -13619,7 +14067,9 @@
    "Controle de pragas e armazenamento",
    "Filtros de café: descartável ou reutilizável",
    "Informações obrigatórias nas embalagens"
-  ]
+  ],
+  "slug_roteiro": "pontos-higiene-manipulacao-alimentos-2",
+  "arquivo_roteiro": "15"
  },
  {
   "n": 804,
@@ -13746,10 +14196,12 @@
   "area": "Saúde",
   "cargos": "1: Fonoaudiólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1037 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "abrir-fechar-glote-musculos-laringe",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 811,
@@ -13759,10 +14211,12 @@
   "area": "Saúde",
   "cargos": "1: Fonoaudiólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1038 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "alteracoes-fases-mastigacao",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 812,
@@ -13772,10 +14226,12 @@
   "area": "Saúde",
   "cargos": "1: Fonoaudiólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1039 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "higiene-vocal-habitos-ajudam-prejudicam",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 813,
@@ -13798,10 +14254,12 @@
   "area": "Saúde",
   "cargos": "1: Fonoaudiólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1040 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "musculos-abrem-fecham-mandibula",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 815,
@@ -13866,10 +14324,12 @@
   "area": "Saúde",
   "cargos": "1: Psicólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1041 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "testes-personalidade-x-testes-atencao",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 819,
@@ -14012,10 +14472,12 @@
   "area": "Saúde",
   "cargos": "2: Odontólogo, Auxiliar Consultório Dentário",
   "alunos": 0,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1042 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "resinas-compostas-monomeros-carga-aditivos",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 828,
@@ -14053,10 +14515,12 @@
   "area": "Saúde",
   "cargos": "1: Fonoaudiólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1043 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "conceitos-avaliacao-vocal",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 831,
@@ -14066,10 +14530,12 @@
   "area": "Saúde",
   "cargos": "1: Psicólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1044 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "cultura-clima-estrutura-organizacional",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 832,
@@ -14105,10 +14571,12 @@
   "area": "Saúde",
   "cargos": "1: Psicólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1045 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "fatores-terapeuticos-dinamica-grupo",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 835,
@@ -14118,10 +14586,12 @@
   "area": "Saúde",
   "cargos": "1: Fonoaudiólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1046 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "fissura-labiopalatina-conceitos-basicos",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 836,
@@ -14131,10 +14601,12 @@
   "area": "Saúde",
   "cargos": "1: Fonoaudiólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1047 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "peate-integridade-via-auditiva-limiar",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 837,
@@ -14164,10 +14636,12 @@
   "area": "Saúde",
   "cargos": "1: Fonoaudiólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1048 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "sintomas-disfagia",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 839,
@@ -14210,10 +14684,12 @@
   "area": "Saúde",
   "cargos": "2: Agente Sanitário, Agente de Combate a Endemias",
   "alunos": 0,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1049 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "acoes-educativas-ace",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 842,
@@ -14498,10 +14974,12 @@
   "area": "Saúde",
   "cargos": "1: Fonoaudiólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1050 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "apraxia-fala-x-disartria",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 857,
@@ -14674,10 +15152,12 @@
   "area": "Saúde",
   "cargos": "1: Psicólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1051 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "transtorno-personalidade-narcisista",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 867,
@@ -14687,10 +15167,12 @@
   "area": "Saúde",
   "cargos": "2: Agente Sanitário, Agente de Combate a Endemias",
   "alunos": 0,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1052 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "controle-eliminacao-erradicacao-doencas",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 868,
@@ -14700,10 +15182,12 @@
   "area": "Saúde",
   "cargos": "2: Técnico em Radiologia, Auxiliar Consultório Dentário",
   "alunos": 0,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1053 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "processamento-filme-funcoes-componentes-fixador",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 869,
@@ -14713,10 +15197,12 @@
   "area": "Saúde",
   "cargos": "2: Odontólogo, Auxiliar Consultório Dentário",
   "alunos": 0,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1054 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "servem-barreiras-consultorio",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 870,
@@ -14759,10 +15245,12 @@
   "area": "Saúde",
   "cargos": "1: Fonoaudiólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1055 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "disfluencias-tipicas-gagueira-x-outras-disfluencias",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 873,
@@ -14772,10 +15260,12 @@
   "area": "Saúde",
   "cargos": "1: Psicólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1056 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "entrega-voluntaria-poder-familiar-tutela-adocao",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 874,
@@ -14798,10 +15288,12 @@
   "area": "Saúde",
   "cargos": "1: Psicólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1057 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "estagios-erikson-idade-cada",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 876,
@@ -14811,10 +15303,12 @@
   "area": "Saúde",
   "cargos": "1: Fonoaudiólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1058 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "indicacao-implante-coclear",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 877,
@@ -14925,10 +15419,12 @@
   "area": "Saúde",
   "cargos": "1: Psicólogo",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1059 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "psicologia-clinica-psicoterapias",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 883,
@@ -14951,10 +15447,12 @@
   "area": "Saúde",
   "cargos": "2: Odontólogo, Auxiliar Consultório Dentário",
   "alunos": 0,
-  "roteiro": null,
-  "estado": "sem-roteiro",
+  "roteiro": "VA-1060 (13)",
+  "estado": "roteiro-pronto",
   "tipo": "novo-tema",
-  "concurso": null
+  "concurso": null,
+  "slug_roteiro": "acidente-material-biologico-fazer",
+  "arquivo_roteiro": "13"
  },
  {
   "n": 885,
