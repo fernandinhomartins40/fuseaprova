@@ -2435,3 +2435,177 @@ Itens 301+ da [fila-videos.json](../plano-conteudo/fila-videos.json) das áreas 
 
 > Questões-alvo: 7fd9d13d-3be7-5c4f-996b-98e5986b5b44, f7101c73-a214-5978-aca5-029537f7c8ba, 00ae436c-a5a1-5320-b4f8-c07971814caa
 > Fonte: Cartilha de Segurança para Internet (cartilha.cert.br), fascículo de códigos maliciosos; ABNT NBR ISO/IEC 27002 (segurança física e lógica).
+
+---
+
+## VA-2179 · Estatuto da Pessoa com Deficiência: conceito, saúde e trabalho
+`estatuto-pessoa-deficiencia-saude-trabalho-finalidade` · Direitos da pessoa com deficiência · 13 questões · lote 0
+<!-- fila n=678 -->
+
+1. **finalidade-conceito**
+   - "A Lei Brasileira de Inclusão, a treze mil cento e quarenta e seis, de dois mil e quinze, existe para assegurar e promover, em igualdade de condições, os direitos e liberdades da pessoa com deficiência, visando à inclusão e à cidadania."
+   - "Pessoa com deficiência é quem tem impedimento de longo prazo, físico, mental, intelectual ou sensorial, que, em interação com barreiras, pode obstruir a participação plena na sociedade."
+   - _tela:_ **cartão de lei** do art. 2º com as palavras "longo prazo" e "barreiras" grifadas em rosa. Uma pessoa em cadeira de rodas diante de uma escada que vira rampa: a barreira é que some.
+2. **avaliacao**
+   - "Quando necessária, a avaliação é biopsicossocial, feita por equipe multiprofissional. Olha os impedimentos do corpo, os fatores socioambientais e pessoais, a limitação nas atividades e a restrição de participação."
+   - "Quem cria os instrumentos dessa avaliação é o Poder Executivo."
+   - _tela:_ **classificação em caixas**: quatro caixas da avaliação em volta da pessoa; um selo "Poder Executivo" carimba o formulário.
+3. **igualdade-capacidade**
+   - "Discriminação é qualquer distinção ou exclusão por causa da deficiência, inclusive recusar adaptação razoável. A pessoa não é obrigada a usar benefício de ação afirmativa."
+   - "E a deficiência não afeta a capacidade civil: casar, ter filhos, conservar a fertilidade, adotar, exercer a guarda."
+   - _tela:_ **tabela comparativa**: "direito" × "escolha" (ação afirmativa é opção). Fala 2: ícones de aliança, berço e família acendem sob o título "capacidade plena".
+4. **saude**
+   - "Na saúde, a atenção é integral, em todos os níveis de complexidade, pelo SUS. E a pessoa só é atendida sem consentimento prévio em caso de risco de morte ou emergência de saúde."
+   - _tela:_ **pirâmide e níveis**: atenção básica, especializada e hospitalar, todas acesas; ao lado, um termo de consentimento com a exceção "risco de morte" destacada.
+5. **trabalho-tea**
+   - "No trabalho, a pessoa com deficiência tem direito ao trabalho de sua livre escolha, em ambiente acessível e inclusivo, com igualdade de oportunidades."
+   - "E a pessoa com transtorno do espectro autista é considerada pessoa com deficiência para todos os efeitos legais, e pode ter a carteira de identificação, a Ciptea."
+   - _tela:_ **cartão**: uma mesa de trabalho adaptada. Fala 2: a carteira Ciptea com o símbolo do autismo e a Lei 12.764/2012. ⚖️
+6. **relampago**
+   - "Pergunta-relâmpago: prioridade para quem tem mais de sessenta anos está na Lei Brasileira de Inclusão? Não: está no Estatuto da Pessoa Idosa. A LBI garante prioridade à pessoa com deficiência."
+   - _tela:_ **pergunta-relâmpago** com dois livros, LBI e Estatuto da Pessoa Idosa, e o contador de três segundos.
+
+**Resumo:** "Longo prazo + barreiras" · "Capacidade civil plena" · "Autismo é deficiência para todos os efeitos".
+
+> Questões-alvo: 17f75443-1ab7-51b4-a01a-fb86aa2a5d3c, 66ad2f68-8ec6-52fe-85e6-9c7c5fa0d178, 00f1cf2b-85f7-5ffc-b15b-992dda0c7861, b699ca0e-2551-592c-8819-87b4204e21a7, 1de35c8f-b129-5b8c-a5ed-2dbe11f4dc5a, 7c95f28a-edc7-5746-96ab-196d4b8305b1, 72bf9d26-9705-53e3-ba76-10a0d982cc69, 8183957a-fd2a-5b4d-9111-63684ea79e70, 8af59b30-9055-5ca5-8e64-c1cb605c2caf, d9898585-be91-5264-99ca-e0890ac809ca, 1b1c9907-295d-58f0-b3ad-d5344a83af1b, ee5a16d1-892f-52e8-899d-03c9db06b1af, 4cce2d62-2477-5b50-9c42-aa4338e3fe83
+> Fonte: Lei 13.146/2015, arts. 1º a 9º, 13, 15, 18 e 34 (planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm); Lei 12.764/2012, arts. 1º, §2º, e 3º-A (Ciptea, incluído pela Lei 13.977/2020). ⚖️ Conferir a validade da Ciptea no texto atual.
+
+---
+
+## VA-2180 · Pontos que mais caem: ética com colegas, chefia e sigilo
+`pontos-etica-servico-publico-1` · Ética no serviço público · 3 questões · lote 0
+<!-- fila n=679 -->
+
+1. **abertura**
+   - "Três pontos de ética no serviço público, do jeito que a banca cobra para o administrativo."
+   - _tela:_ **cartão**: uma balança azul sobre uma mesa de repartição.
+2. **colegas-chefia**
+   - "Com colegas e chefia, a conduta ética é respeito e cooperação. Julgar e comentar atitudes de colegas e superiores pelas costas é antiético. Elogiar o bom trabalho e ficar fora de fofoca é correto."
+   - _tela:_ **tabela comparativa**: verde (elogio, cooperação, discrição) × vermelho (julgamento, fofoca).
+3. **empregados**
+   - "Na relação de quem chefia com os subordinados, são antiéticos a injustiça, o nepotismo, o favoritismo e o assédio moral ou sexual. O esperado é respeito e consideração."
+   - _tela:_ **classificação em caixas**: quatro caixas vermelhas com os desvios e uma caixa verde "respeito e consideração".
+4. **sigilo**
+   - "O que acontece no trabalho fica no trabalho, mesmo depois do expediente. Informação do serviço não se comenta com amigos, com políticos nem com ninguém de fora."
+   - _tela:_ **cartão**: a porta da repartição se fechando com um cadeado e o relógio marcando fim do expediente.
+
+**Resumo:** "Não julgue colegas pelas costas" · "Nepotismo e assédio são antiéticos" · "Sigilo também fora do expediente".
+
+> Questões-alvo: 24e6424b-4974-544e-a9d8-ef13fbed0482, b6c4411c-c8c6-5ad5-93aa-9913babdb900, b72a593e-c39c-5942-80fc-d2427673c5ba
+> Fonte: Decreto 1.171/1994, Seção I, regras VI e X, e Seção II, XIV (planalto.gov.br/ccivil_03/decreto/d1171.htm), como referência geral de conduta; Súmula Vinculante 13 do STF (nepotismo).
+
+---
+
+## VA-2181 · Projeto profissional e projeto societário no Serviço Social
+`projeto-profissional-projeto-societario` · Fundamentos do serviço social · 15 questões · lote 0
+<!-- fila n=709 -->
+
+1. **societario**
+   - "José Paulo Netto chama de projetos societários as propostas coletivas para a sociedade inteira, que expressam interesses de classes. Todo projeto profissional se vincula a algum projeto societário."
+   - _tela:_ **pirâmide e níveis**: projeto societário como base larga, projeto profissional apoiado nela.
+2. **profissional**
+   - "O projeto profissional é construído pelo sujeito coletivo da categoria. Ele traz a autoimagem da profissão, elege valores, define objetivos e funções, formula requisitos para o exercício e normas de comportamento, e baliza a relação com usuários, outras profissões e instituições."
+   - _tela:_ **classificação em caixas**: seis caixas rosas encaixadas como blocos de um prédio chamado "projeto profissional".
+3. **etico-politico**
+   - "O projeto ético-político do Serviço Social tem no seu núcleo a liberdade como valor ético central, entendida como escolher entre alternativas concretas. Daí o compromisso com a autonomia, a emancipação e a plena expansão dos indivíduos."
+   - "Ele se vincula a um projeto de nova ordem social, sem dominação nem exploração de classe, etnia e gênero."
+   - _tela:_ **cartão** com a palavra "liberdade" no centro e três palavras orbitando: autonomia, emancipação, expansão dos indivíduos.
+4. **materializacao**
+   - "Esse projeto se materializa em três peças: o Código de Ética de mil novecentos e noventa e três, a Lei de Regulamentação, oito mil seiscentos e sessenta e dois, também de noventa e três, e as Diretrizes Curriculares da ABEPSS, de noventa e seis."
+   - _tela:_ **linha do tempo**: 1993 Código de Ética e Lei 8.662 → 1996 Diretrizes Curriculares, os três documentos se juntando num tripé.
+5. **metodo**
+   - "Na leitura de Netto sobre Marx, teoria é a reprodução, no pensamento, do movimento real do objeto, e a sociedade burguesa é uma totalidade concreta e dinâmica. Método não é um conjunto de regras formais aplicadas de fora."
+   - _tela:_ **tabela comparativa**: "método como receita" (riscado) × "método como reprodução do movimento real" (espiral em movimento).
+6. **planejamento**
+   - "Para Mioto, o planejamento é elemento do qual a ação profissional não pode abrir mão: é ele que permite projetar a ação a partir do conhecimento da realidade."
+   - _tela:_ **fluxograma**: conhecer a realidade → planejar → projetar a ação.
+
+**Resumo:** "Projeto profissional se vincula a um societário" · "Liberdade é o valor central" · "Código, Lei 8.662 e Diretrizes".
+
+> Questões-alvo: 0a63384c-0a0a-5841-ab9d-e498af6c38ff, ed58528c-8a79-53e8-8ec2-7cd0c2ac6bf6, 7b6318cb-c2a8-5b8d-bb41-6c4e00cdc718, e90dab8e-be0d-577f-9446-eb0fb335bcf9, 285c9767-9311-51e5-94b1-484ea6f5d238, de35e001-c602-5b07-b0b2-c0fd7487b402, e65a3802-9b83-5562-97b3-2341ce246666, 5be0cd14-b83f-5b57-a5e5-aa5670fe4bd2, 1dd38423-0f36-57af-96df-84895512178d, 4a49af08-098d-5b48-aeb1-d4e2b4ce3a8c, 5c6f89ef-ca66-5834-90f0-1e83131bc592, 5d9df906-f1fa-5d9a-a097-900aa50ae7fe, 4cdda95e-1d7b-5c90-8759-a370686e0c1a, e456b7aa-ed06-57a9-a29c-9c69e351bf15, b4bbccaa-5e16-5a9a-9148-6cd4c8e48d8b
+> Fonte: Netto, A construção do projeto ético-político do Serviço Social (1999); Netto, Introdução ao estudo do método de Marx; Iamamoto, O Serviço Social na contemporaneidade; Mioto (2009); Código de Ética do/a Assistente Social (Res. CFESS 273/1993); Lei 8.662/1993.
+
+---
+
+## VA-2182 · Pontos que mais caem: FPM, orçamento participativo e indicadores do gasto
+`pontos-orcamento-publico-1` · Orçamento público · 3 questões · lote 0
+<!-- fila n=727 -->
+
+1. **abertura**
+   - "Três pontos de orçamento público: uma transferência, uma forma de participação e quatro palavras que começam com E."
+   - _tela:_ **cartão**: um cofre azul com três gavetas.
+2. **fpm**
+   - "O Fundo de Participação dos Municípios é a parte que a União repassa aos municípios da arrecadação do imposto de renda e do IPI. É transferência constitucional e, em regra, não tem destino amarrado: entra no caixa geral."
+   - "Mas atenção: como é receita de impostos, ela entra na base dos mínimos de saúde e de educação."
+   - _tela:_ **fluxograma**: IR e IPI → União → fatia do FPM → caixa do município, com duas setas finas para "base de cálculo de saúde e educação". ⚖️
+3. **participativo**
+   - "Orçamento participativo é a população ajudando a decidir onde investir, em assembleias e plenárias. Ele não tira do Legislativo o papel de votar o orçamento: soma a voz do cidadão ao processo."
+   - _tela:_ **linha do tempo** do ciclo: assembleias nos bairros → prioridades → proposta do Executivo → votação na Câmara.
+4. **indicadores**
+   - "Para medir o desempenho do gasto, quatro Es: economicidade, gastar menos pelo mesmo; eficiência, fazer mais com o recurso; eficácia, cumprir a meta; e efetividade, mudar de fato a realidade."
+   - _tela:_ **classificação em caixas**: quatro caixas com a letra E e um ícone cada (cofrinho, engrenagem, alvo, comunidade sorrindo); publicidade e rentabilidade são barradas.
+
+**Resumo:** "FPM: sem vinculação específica" · "Participativo soma o cidadão" · "Economicidade, eficiência, eficácia e efetividade".
+
+> Questões-alvo: 17fc60bd-839d-5b3f-b075-111ec31908be, ee8c5bf9-da21-53c5-879a-42547afd232a, b4151e9a-6fec-56d9-becd-68b6272060f4
+> Fonte: CF/1988, arts. 159, I, b, d, e f, 165, 198, §2º, III, e 212; LC 141/2012, art. 7º. ⚖️ A EC 132/2023 muda a composição do FPM com o imposto seletivo: conferir o art. 159 vigente.
+
+---
+
+## VA-2183 · Pontos que mais caem: estratégia, centralização e as habilidades de Katz
+`pontos-teoria-geral-administracao-2` · Teoria geral da administração · 3 questões · lote 0
+<!-- fila n=728 -->
+
+1. **abertura**
+   - "Três pontos de teoria da administração, cada um com uma lista curta para decorar."
+   - _tela:_ **cartão**: um tabuleiro de xadrez azul em cima de uma mesa de escritório.
+2. **estrategia**
+   - "Estratégia vem do mundo militar: aplicar forças em larga escala contra um inimigo. Na empresa, é mobilizar todos os recursos, de forma global, para atingir os objetivos de longo prazo."
+   - _tela:_ **mapa animado** de batalha que se transforma num organograma com setas em direção a um alvo.
+3. **centralizacao**
+   - "Centralizar põe as decisões no topo. Vantagens: decide quem tem visão global, as decisões ficam mais coerentes e se evita retrabalho. Desvantagens: decisões mais lentas e longe do problema."
+   - "E centralizar aumenta a supervisão sobre as decisões, não diminui."
+   - _tela:_ **tabela comparativa**: centralização (pirâmide com um ponto de decisão) × descentralização (vários pontos), com prós e contras entrando em cada lado.
+4. **katz**
+   - "Robert Katz diz que o administrador precisa de três habilidades: técnicas, para fazer o trabalho; humanas, para lidar com pessoas; e conceituais, para enxergar a organização como um todo."
+   - "Quanto mais alto o cargo, mais pesa a conceitual; quanto mais baixo, mais pesa a técnica."
+   - _tela:_ **pirâmide e níveis**: três faixas inclinadas, técnica larga embaixo e estreita em cima, conceitual ao contrário, humana igual em todos os níveis.
+
+**Resumo:** "Estratégia: todos os recursos rumo ao objetivo" · "Centralizar aumenta a supervisão" · "Katz: técnica, humana e conceitual".
+
+> Questões-alvo: d698a1e2-a866-51a6-a282-510d645e8fef, 7a6018eb-951a-5f97-8262-45e647b37bc4, b8ce5709-b676-54bf-934f-c783ec1f1ce6
+> Fonte: Chiavenato, Introdução à teoria geral da administração; Katz, Skills of an effective administrator (1955). Conteúdo conceitual.
+
+---
+
+## VA-2184 · O que muda quando o débito vai para a dívida ativa
+`efeitos-inscricao-divida-ativa` · Direito tributário · 14 questões · lote 0
+<!-- fila n=735 -->
+
+1. **o-que-e**
+   - "Dívida ativa tributária é o crédito que não foi pago no prazo e foi inscrito pela repartição competente, depois de esgotado o prazo para pagamento. A inscrição gera a certidão de dívida ativa, que é o título para a execução fiscal."
+   - _tela:_ **fluxograma**: lançamento → notificação → prazo vence sem pagamento → inscrição → certidão de dívida ativa → execução fiscal.
+2. **termo**
+   - "O termo de inscrição traz: nome do devedor e dos corresponsáveis, a quantia e a forma de calcular os juros, a origem, a natureza e o fundamento legal do débito, a data da inscrição e o processo de origem."
+   - "Se houver falha no termo ou na certidão, ela pode ser corrigida até a decisão de primeira instância, com a substituição da certidão."
+   - _tela:_ **cartão de lei** dos arts. 202 e 203 do CTN, com os campos do termo acendendo num formulário.
+3. **presuncao**
+   - "A dívida regularmente inscrita tem presunção de certeza e liquidez e vale como prova pré-constituída. Mas a presunção é relativa: o devedor pode derrubá-la com prova inequívoca."
+   - "E os juros de mora que continuam correndo não tiram a liquidez da dívida."
+   - _tela:_ **classificação em caixas**: um selo "certeza e liquidez" com o rótulo "relativa"; uma lupa com "prova inequívoca" racha o selo.
+4. **efeitos**
+   - "Depois da inscrição, continuam correndo juros e multa, e a dívida pode ser parcelada e cobrada administrativamente. O contribuinte não consegue certidão negativa enquanto ela estiver em aberto."
+   - "E vender ou onerar bens depois da inscrição, sem reservar o suficiente para pagar, faz presumir fraude."
+   - _tela:_ **tabela comparativa**: "continua" (juros, multa, parcelamento) × "fica bloqueado" (certidão negativa). Fala 2: uma placa "vende-se" com o carimbo "fraude presumida".
+5. **prazos-sigilo**
+   - "A cobrança prescreve em cinco anos, contados da constituição definitiva do crédito. Os livros fiscais devem ser guardados até a prescrição dos créditos a que se referem."
+   - "E o sigilo fiscal não impede divulgar as inscrições em dívida ativa."
+   - _tela:_ **linha do tempo** de cinco anos com o marco "constituição definitiva"; uma caixa de livros fiscais guardada até o fim da linha; um cartaz "lista de inscritos" sem cadeado.
+6. **fiscalizacao**
+   - "A legislação de fiscalização vale para todos, inclusive imunes e isentos. A fiscalização pode examinar qualquer contribuinte, e não valem normas que limitem o direito de examinar livros e documentos."
+   - _tela:_ **classificação em caixas**: empresas, igrejas e entidades isentas na mesma fila de fiscalização, com um auditor de prancheta.
+
+**Resumo:** "Certidão de dívida ativa é título executivo" · "Presunção relativa de certeza e liquidez" · "Prescreve em 5 anos".
+
+> Questões-alvo: 7718f6a0-cf4e-5a92-ab86-aae46c9a4f5b, 2eaa868d-6892-5f1d-a720-573a2f64e5a4, a9e10f4a-2d62-5b81-be10-94e410cfe1cb, 6ff4d470-b64f-5d31-b07b-c0cac7c112d0, 4fd89131-3aa8-5b68-acc5-7180ce036928, 476ff966-10fe-51ab-abf6-271f6247a0e5, 6a68bbae-1419-546c-97a1-18ee594f865f, 987fc0ce-914d-5205-8ba3-298460388cca, a8b7e9e7-a0a4-5bb7-94a4-1253abbdf9b8, 1ca67527-fb0e-583e-a8b8-5c4fc8c12706, bd5faa33-0a39-5c13-b986-76ac7849a6e5, 1491bbe9-c7fa-5e5f-99b2-46509d24a840, 5cf68a81-291b-5539-a3e6-340255acb89a, c7c17cca-9bee-5505-b31c-2dd565551cd3
+> Fonte: CTN, arts. 174, 185, 194, 195, 198, §3º, e 201 a 204 (planalto.gov.br/ccivil_03/leis/l5172compilado.htm); Lei 6.830/1980, arts. 2º e 3º. Duas questões citam valores de códigos tributários de outros municípios (UFM e percentual de encargo): o vídeo não usa esses números.
