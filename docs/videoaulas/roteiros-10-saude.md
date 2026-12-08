@@ -1506,3 +1506,311 @@ Roteiros da fila `docs/plano-conteudo/fila-videos.json` com área "Saúde". Form
 **Questões-alvo:** 59d81a6c-6624-5859-96d0-fffa4d6111fb · b1691e8e-0227-5463-be17-9e2cd542ea6f · b34ea8b5-75cd-5e07-acc3-364b2fd159e9 · dadead8c-9595-5460-9495-8eba7280cecf
 
 > Fonte: Sociedade Brasileira de Urologia, diretrizes de litíase urinária (portaldaurologia.org.br); sem norma do MS a conferir.
+
+---
+
+## VA-250 · Feridas: os termos do leito, do exsudato e da cicatrização
+`termos-feridas` (slug da fila: `termos-sobre-feridas-lesoes`) · Procedimentos de enfermagem · 11 questões · fila nº 245
+
+1. **ferida**
+   - "Ferida é qualquer interrupção da integridade da pele, por causa externa, como corte, ou interna, como má circulação."
+   - _tela:_ [cartão de lei] pele inteira se abrindo, com o rótulo "ferida".
+2. **leito**
+   - "Olhe a cor do leito. Vermelho vivo e granuloso é tecido de granulação: bom sinal, a ferida está fechando. Amarelo e mole é esfacelo. Preto e seco é necrose, a escara."
+   - _tela:_ [classificação em caixas] três caixas coloridas: vermelho · amarelo · preto.
+3. **exsudato**
+   - "O líquido que sai é o exsudato: seroso, claro; sanguinolento, com sangue; serossanguinolento, mistura; purulento, com pus."
+   - _tela:_ [tabela comparativa] quatro gotas de cores diferentes.
+4. **intercorrencias**
+   - "Deiscência é a sutura que se abre. Miíase é a presença de larvas de mosca na ferida."
+   - _tela:_ [classificação em caixas] sutura se abrindo · larva.
+5. **cicatrizacao**
+   - "Na cicatrização, o fibroblasto produz colágeno. Primeira intenção: bordas juntas, como na cirurgia. Segunda intenção: a ferida fica aberta e enche de granulação de baixo para cima. Terceira: deixa aberta e fecha depois."
+   - _tela:_ [linha do tempo] três tiras: bordas unidas · aberta enchendo · aberta e depois fechada.
+6. **pergunta**
+   - "Pergunta-relâmpago: leito vermelho vivo e granuloso é sinal bom ou ruim?"
+   - _tela:_ [pergunta-relâmpago] leito vermelho pulsando.
+
+**Resumo:** "Vermelho: granulação · amarelo: esfacelo · preto: necrose" · "Deiscência: sutura abre · miíase: larvas" · "1ª, 2ª e 3ª intenção".
+
+**Questões-alvo:** 9031275b-17c6-5b6b-a58c-17ae7fbfd3db · 34d6f231-d0f3-557d-80db-9c1b2cdd6f26 · 123ca82e-dce8-5a75-9e3e-997bfb70f4a9
+
+> Fonte: Ministério da Saúde, *Manual do Pé Diabético* e *Protocolos de feridas da Atenção Básica* (bvsms.saude.gov.br); lesão por pressão em detalhe no VA-212.
+
+---
+
+## VA-251 · Rastreamento do câncer do colo do útero: do papanicolau ao teste de HPV
+`rastreamento-colo-utero-hpv` (slug da fila: `ginecologia-obstetricia-conceitos-basicos`, genérico demais) · Saúde da mulher · 11 questões · fila nº 246
+
+1. **causa**
+   - "O câncer do colo do útero é causado, quase sempre, pela infecção persistente pelo HPV de alto risco. Por isso ele pode ser prevenido e achado cedo."
+   - _tela:_ [fluxograma] HPV → lesão precursora → câncer, com anos entre as etapas.
+2. **antigo**
+   - "No modelo antigo, o exame era o papanicolau, de 25 a 64 anos: dois exames anuais normais e depois um a cada três anos."
+   - _tela:_ [linha do tempo] 25 anos → anual, anual → a cada 3 anos → 64.
+3. **novo**
+   - "A diretriz de 2025 do INCA troca o papanicolau pelo teste de DNA-HPV, na mesma faixa, de 25 a 64 anos. Se o teste der negativo, o próximo é em cinco anos."
+   - _tela:_ [linha do tempo] 2025 "DNA-HPV · negativo → 5 anos".
+4. **positivo**
+   - "Se der positivo para os tipos 16 ou 18, vai direto à colposcopia. Para outros tipos de alto risco, a mesma amostra faz a citologia, que decide o próximo passo."
+   - _tela:_ [fluxograma] HPV + → 16/18: colposcopia · outros: citologia.
+5. **especiais**
+   - "Situações especiais: gestante segue a mesma regra. Quem nunca teve relação sexual não rastreia. Mulher com HIV ou imunossuprimida começa mais cedo e faz com mais frequência. E alteração em células glandulares, o AGC, vai para colposcopia."
+   - _tela:_ [classificação em caixas] quatro caixas: gestante · sem relação · imunossuprimida · AGC.
+6. **pergunta**
+   - "Pergunta-relâmpago: teste de DNA-HPV negativo aos 35 anos. Quando repetir?"
+   - _tela:_ [pergunta-relâmpago] calendário virando páginas.
+
+**Resumo:** "25 a 64 anos" · "DNA-HPV negativo: 5 anos" · "Papanicolau: 2 anuais, depois de 3 em 3".
+
+**Questões-alvo:** 1a53c644-d00f-5f2e-a92c-999c3ccde1e1 · 1af038e8-b53d-5d98-8f83-e7e27b7f4085 · 35a170f2-3833-5530-8b7f-85f935757e19
+
+> ⚖️ INCA, *Diretrizes Brasileiras para o Rastreamento do Câncer do Colo do Útero*, 3ª ed., vol. 1 (2025), teste DNA-HPV de 25 a 64 anos a cada 5 anos (ninho.inca.gov.br), conferido em 08/12/2026; conferir a conduta para HPV positivo e para imunossuprimidas no texto antes de gravar. O pacote genérico também traz apojadura, herpes na gestação e pílulas (fila nº 160 e próximas).
+
+---
+
+## VA-252 · O ACS, a família e o cadastro: o que diz a lei
+`acs-familia-cadastro` (slug da fila: `familia-registro-civil-trabalho-acs`) · Atribuições do agente comunitário de saúde · 11 questões · fila nº 247
+
+1. **familia**
+   - "O ACS trabalha com a família, a primeira e mais importante influência na vida das pessoas. É nela que se aprendem hábitos que protegem ou prejudicam a saúde."
+   - _tela:_ [cartão de lei] casa com uma família dentro e o ACS na porta.
+2. **cadastro**
+   - "Tudo começa pelo cadastro das famílias da microárea: quem mora, idade, condições da casa, quem tem doença crônica. Esse cadastro precisa ficar sempre atualizado e serve para a equipe planejar."
+   - _tela:_ [fluxograma] visita → cadastro → dados da equipe → planejamento.
+3. **lei**
+   - "A Lei 11.350, alterada em 2018, diz que a prioridade é a visita domiciliar casa a casa, buscando quem tem sinal de doença e encaminhando à unidade."
+   - _tela:_ [cartão de lei] "Lei 11.350/2006, art. 3º, § 2º" com *casa a casa* em destaque.
+4. **tipicas**
+   - "Atividades típicas: diagnóstico demográfico e sociocultural, registro das visitas para planejamento, mobilização da comunidade, acompanhamento de gestantes, crianças, idosos e grupos de risco, e das condicionalidades de programas sociais, junto com o CRAS."
+   - _tela:_ [classificação em caixas] seis caixas com ícones.
+5. **equipe**
+   - "Na equipe de Saúde da Família, o ACS faz parte da composição mínima, e as visitas seguem a necessidade de cada família."
+   - _tela:_ [pirâmide] equipe com médico, enfermeiro, técnico e ACS, o ACS em destaque.
+6. **pergunta**
+   - "Pergunta-relâmpago: acompanhar a frequência escolar e a vacina de quem recebe benefício social é tarefa do ACS?"
+   - _tela:_ [pergunta-relâmpago] cartão de benefício e caderneta de vacina.
+
+**Resumo:** "Cadastro sempre atualizado" · "Visita casa a casa é prioridade" · "Condicionalidades com o CRAS".
+
+**Questões-alvo:** 0c69481e-bf08-5c60-93c2-e0ce120902fd · 4bdcd7e8-6520-5735-976d-cc2080e0b0bd · 5d9e47d3-163d-5b41-a486-cb610c147dbf · 754b9cd8-62f6-5449-aca7-04e502af2e90
+
+> Fonte: Lei 11.350/2006, art. 3º, com a redação da Lei 13.595/2018 (planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11350.htm), conferida em 08/12/2026. O registro de nascimentos e óbitos estava na redação original de 2006 e foi revogado em 2018: questão antiga pode cobrá-lo. PNAB: Portaria 2.436/2017.
+
+---
+
+## VA-253 · Hepatites virais: A, B, C, D e E
+`hepatites-virais-abcde` (slug da fila: `hepatites-virais-populacoes-transmissao-diagnostico`) · Doenças transmissíveis · 6 questões · fila nº 251
+
+1. **duas-vias**
+   - "As hepatites virais se dividem pela via de transmissão. A e E passam pela boca: água e comida contaminadas. B, C e D passam pelo sangue e por relação sexual."
+   - _tela:_ [classificação em caixas] duas caixas: boca (A, E) · sangue e sexo (B, C, D).
+2. **a**
+   - "A hepatite A é aguda e não vira crônica. Tem vacina, e saneamento básico previne."
+   - _tela:_ [cartão de lei] copo d'água com "A · não cronifica · vacina".
+3. **b**
+   - "A hepatite B é a mais importante na transmissão sexual. O vírus é resistente: sobrevive no sangue seco por dias, por isso é risco para quem trabalha com agulha. Uma única exposição pode infectar."
+   - "Quem pega ao nascer quase sempre fica crônico; quem pega adulto, em geral cura. Tem vacina."
+   - _tela:_ [tabela comparativa] recém-nascido: cronifica muito × adulto: cronifica pouco.
+4. **c**
+   - "A hepatite C passa principalmente pelo sangue, como agulha e seringa compartilhadas. Cronifica muito e é grande causa de cirrose. Não tem vacina, mas tem tratamento com cura."
+   - _tela:_ [fluxograma] seringa compartilhada → crônica → cirrose, com o remédio cortando a seta.
+5. **d-e**
+   - "A D só infecta quem já tem a B: a vacina da B protege das duas."
+   - "O diagnóstico na UBS é rápido: teste para B e teste para C, com uma gota de sangue."
+   - _tela:_ [classificação em caixas] B com a D presa nela · dois testes rápidos.
+6. **pergunta**
+   - "Pergunta-relâmpago: qual hepatite passa pela água e não cronifica?"
+   - _tela:_ [pergunta-relâmpago] gota de água com as cinco letras.
+
+**Resumo:** "A e E: boca" · "B: sexual, vacina, risco ocupacional" · "C: sangue, cirrose, tem cura" · "D: só com B".
+
+**Questões-alvo:** 13da4ee0-30e2-5424-85af-0ed49baa825f · b2b3b85a-f62d-5756-8f1a-372d5f20d17d · 27e7bc37-b505-55e7-9906-4c0d4d658633 · 7d9fc8bd-fbd4-50c0-9e3d-3c633c74bb9f
+
+> Fonte: Ministério da Saúde, página Hepatites Virais e *PCDT Hepatite B e Coinfecções* e *PCDT Hepatite C e Coinfecções* (gov.br/aids).
+
+---
+
+## VA-254 · O que um código de ética profissional regula
+`codigo-etica-o-que-regula` (slug da fila: `que-regula-um-codigo-etica`) · Ética profissional na saúde · 9 questões · fila nº 253
+
+1. **ideia**
+   - "Um código de ética não ensina técnica nem remédio. Ele diz como o profissional deve se comportar."
+   - _tela:_ [tabela comparativa] código de ética: conduta × manual técnico: procedimento.
+2. **enfermagem**
+   - "O Código de Ética dos Profissionais de Enfermagem é a Resolução Cofen 564, de 2017. Ele traz os direitos, os deveres e as proibições, e as infrações e penalidades."
+   - _tela:_ [cartão de lei] "Resolução Cofen 564/2017" com três pilares: direitos · deveres · proibições.
+3. **tres**
+   - "Direito é o que o profissional pode exigir, como recusar uma ordem que fere a lei. Dever é o que ele tem de fazer, como registrar o cuidado no prontuário. Proibição é o que não pode, como administrar remédio sem conhecer a ação e os riscos."
+   - _tela:_ [classificação em caixas] um exemplo caindo em cada pilar.
+4. **penalidades**
+   - "As penalidades vão subindo: advertência verbal, multa, censura, suspensão do exercício e cassação do direito de exercer."
+   - _tela:_ [pirâmide] escada de cinco degraus, da advertência à cassação.
+5. **nutricao**
+   - "Outras profissões seguem a mesma lógica. O nutricionista, por exemplo, tem o Código de Ética e Conduta de 2018, que regula inclusive a publicidade e as redes sociais, e proíbe usar sorteio de consulta como propaganda."
+   - _tela:_ [tabela comparativa] enfermagem: Cofen 564/2017 × nutrição: CFN 599/2018.
+6. **pergunta**
+   - "Pergunta-relâmpago: um código de ética regula efeitos colaterais de remédios?"
+   - _tela:_ [pergunta-relâmpago] frasco de remédio ao lado do código.
+
+**Resumo:** "Direitos, deveres e proibições" · "Penalidades: advertência → cassação" · "Enfermagem: Cofen 564/2017".
+
+**Questões-alvo:** b2142a0f-e50c-5dbf-841a-56b37e27c321 · 17e9820c-c49d-5b9a-85f2-2d40e77f7226 · 080b38e3-9442-5a3b-a22e-2d8cd02c86e7 · 64391846-6694-52f3-ba4d-e30d5f478600
+
+> ⚖️ Resolução Cofen 564/2017, art. 113 (penalidades), em cofen.gov.br; Resolução CFN 599/2018 (Código de Ética e Conduta do Nutricionista), em cfn.org.br. Conferir se houve alteração antes de gravar.
+
+---
+
+## VA-255 · Sistema Nacional de Vigilância Sanitária: União, estado e município
+`snvs-tres-esferas` (slug da fila: `sistema-nacional-vigilancia-sanitaria-tres`) · Vigilância em saúde · 14 questões · fila nº 255
+
+1. **sistema**
+   - "A vigilância sanitária no Brasil é um sistema, o SNVS, com as três esferas de governo trabalhando juntas. Ele foi organizado pela Lei 9.782, de 1999."
+   - _tela:_ [pirâmide] três andares: União · estados · municípios.
+2. **uniao**
+   - "Na União, a Anvisa, uma autarquia ligada ao Ministério da Saúde. Ela coordena o sistema, faz as normas nacionais, registra os produtos e controla portos, aeroportos e fronteiras."
+   - _tela:_ [cartão de lei] "Lei 9.782/1999 · Anvisa" e ícones de avião, navio e caixa de remédio.
+3. **estado-municipio**
+   - "O estado coordena e apoia no seu território. O município executa o dia a dia: inspeciona a padaria, a farmácia e o salão, e dá o alvará sanitário."
+   - _tela:_ [fluxograma] Anvisa → estado → município → estabelecimento.
+4. **conceitos**
+   - "Três conceitos que caem: risco é a chance de um produto ou serviço causar dano. Inspeção é a avaliação técnica do estabelecimento, que termina num julgamento. Registro é o ato que aprova o produto, publicado no Diário Oficial."
+   - _tela:_ [tabela comparativa] risco · inspeção · registro.
+5. **fronteira**
+   - "Nos portos e aeroportos, a vigilância sanitária barra doença que vem de fora: fiscaliza viajantes, cargas e meios de transporte, sobretudo em epidemia no exterior."
+   - _tela:_ [cartão de lei] avião pousando com um escudo verde-água.
+6. **pergunta**
+   - "Pergunta-relâmpago: quem dá o alvará sanitário para a farmácia do bairro?"
+   - _tela:_ [pergunta-relâmpago] os três andares piscam.
+
+**Resumo:** "Anvisa: normas, registro, portos e aeroportos" · "Município: inspeção e alvará" · "Lei 9.782/1999".
+
+**Questões-alvo:** 105301d7-9bfd-5505-829b-79a1d66b5205 · 2ee5751e-89c7-5a74-8c80-809f6f220ed6 · 411754c8-d844-5659-91d0-b47f3216fd9a · 47486892-5f17-5a56-9b1c-0c4386d8719e
+
+> Fonte: Lei 9.782/1999, arts. 1º a 7º (planalto.gov.br/ccivil_03/leis/l9782.htm); conceito de vigilância sanitária no VA-201.
+
+---
+
+## VA-256 · Política Nacional de Promoção da Saúde: diretrizes e temas transversais
+`pnps-diretrizes-temas` (slug da fila: `politica-nacional-promocao-saude-diretrizes`) · SUS: princípios e diretrizes · 10 questões · fila nº 260
+
+1. **onde**
+   - "Depois dos valores e princípios, a PNPS de 2014 diz como agir: as diretrizes, os temas transversais e os temas prioritários."
+   - _tela:_ [pirâmide] três andares: diretrizes · temas transversais · temas prioritários.
+2. **diretrizes**
+   - "Diretrizes: cooperação dentro e fora do setor saúde, planejamento no território, gestão democrática e transparente, governança sustentável, pesquisa, formação permanente, promoção da saúde na atenção básica e gestão intersetorial na rede."
+   - _tela:_ [classificação em caixas] oito cartões aparecendo.
+3. **transversais**
+   - "Temas transversais são as lentes que atravessam tudo: determinantes sociais e equidade, desenvolvimento sustentável, produção de saúde e cuidado, ambientes e territórios saudáveis, vida no trabalho, e cultura da paz e direitos humanos."
+   - _tela:_ [classificação em caixas] seis lentes coloridas sobre o mapa.
+4. **prioritarios**
+   - "Temas prioritários são as ações: alimentação saudável, atividade física, enfrentamento do tabaco, do álcool e outras drogas, mobilidade segura, cultura da paz, desenvolvimento sustentável e educação permanente."
+   - _tela:_ [classificação em caixas] ícones: prato · tênis · cigarro riscado · garrafa riscada · carro.
+5. **vizinhas**
+   - "Cuidado com as políticas vizinhas. A de Humanização tem a transversalidade, estar em todas as políticas. A de Práticas Integrativas, de 2006, inclui acupuntura e plantas medicinais. E a Carta de Ottawa, de 1986, é o marco mundial da promoção."
+   - _tela:_ [tabela comparativa] PNPS · PNH · PNPIC, com uma palavra-chave cada.
+6. **pergunta**
+   - "Pergunta-relâmpago: 'cultura da paz e direitos humanos' aparece como tema de qual política?"
+   - _tela:_ [pergunta-relâmpago] três cartões virando.
+
+**Resumo:** "8 diretrizes · 6 temas transversais" · "Prioritários: comida, atividade, tabaco, álcool, trânsito" · "PNH: transversalidade".
+
+**Questões-alvo:** 2f96e439-2615-59f4-a0ee-3770b114cd8e · a336a905-d461-5ac8-be2d-197ff6c7c87a · aa500e11-9651-55a2-bfd2-8a591a8f82f8 · b3c50ea6-5d7e-551f-97ba-50c3f92c0884
+
+> Fonte: Portaria GM/MS 2.446/2014, arts. 5º, 8º e 10, consolidada na Portaria de Consolidação nº 2/2017, Anexo I (bvsms.saude.gov.br), conferida em 08/12/2026; PNPIC: Portaria 971/2006. Valores e princípios no VA-213.
+
+---
+
+## VA-257 · SIAB: as fichas A, B, C e D
+`siab-fichas` (slug da fila: `siab-ficha-acompanhamento-por-grupo`) · Sistemas de informação e e-SUS · 10 questões · fila nº 261
+
+1. **o-que**
+   - "O SIAB era o sistema de informação da atenção básica. Os dados vinham de fichas de cadastro e de acompanhamento e viravam relatórios."
+   - _tela:_ [fluxograma] fichas → digitação → relatórios.
+2. **a**
+   - "Ficha A: cadastro da família, com quem mora e as condições da casa."
+   - _tela:_ [classificação em caixas] caixa A com uma casa.
+3. **b**
+   - "Fichas B: acompanhamento de grupos, em visita domiciliar. B-GES, gestantes. B-HA, hipertensos. B-DIA, diabéticos. B-TB, tuberculose. B-HAN, hanseníase."
+   - _tela:_ [classificação em caixas] caixa B abrindo em cinco subfichas com siglas.
+4. **c-d**
+   - "Ficha C: acompanhamento da criança, a partir do cartão da criança. Ficha D: registro de atividades, procedimentos e notificações do profissional."
+   - "Não existe ficha E: se aparecer, é invenção."
+   - _tela:_ [classificação em caixas] caixas C e D; uma caixa "E" riscada.
+5. **relatorios**
+   - "Os relatórios consolidam tudo: SSA2 e SSA4, da situação de saúde, PMA2 e PMA4, da produção, e A1 a A4, do cadastro."
+   - "Hoje o SIAB foi substituído pelo e-SUS APS, mas as provas ainda cobram as fichas."
+   - _tela:_ [linha do tempo] SIAB → 2013 e-SUS AB / SISAB.
+6. **pergunta**
+   - "Pergunta-relâmpago: o acompanhamento domiciliar do diabético ficava em qual ficha?"
+   - _tela:_ [pergunta-relâmpago] subfichas da caixa B piscam.
+
+**Resumo:** "A: cadastro" · "B: grupos (GES, HA, DIA, TB, HAN)" · "C: criança · D: atividades".
+
+**Questões-alvo:** 4faeaa2e-ee05-52eb-a837-27720a11e5cf · 6a530545-ca11-50fd-a24b-c8a5c1d608a8 · 7a225d7f-1c3f-5d9f-aec6-044602c6f6d9 · 09aeee1f-183d-538c-aebb-9e2f7651e9e6
+
+> Fonte: Ministério da Saúde, *SIAB: manual do sistema de informação de atenção básica* (1998/2003, bvsms.saude.gov.br); substituição pelo SISAB/e-SUS AB na Portaria GM/MS 1.412/2013.
+
+---
+
+## VA-258 · Prefixos usados na saúde
+`prefixos-saude` (slug da fila: `prefixos-usados-saude`) · Terminologia em saúde · 10 questões · fila nº 262
+
+1. **ideia**
+   - "O prefixo é a peça da frente da palavra. Ele diz quanto, onde ou como."
+   - _tela:_ [classificação em caixas] palavra com a primeira peça destacada.
+2. **falta**
+   - "A ou an indica ausência: afasia, sem fala; anúria, sem urina. Dis indica dificuldade: dispneia, dificuldade para respirar."
+   - _tela:_ [tabela comparativa] a/an: ausência × dis: dificuldade.
+3. **quantidade**
+   - "Hipo é abaixo e hiper é acima: hipotensão, hipertensão. Bradi é lento e taqui é rápido: bradicardia, taquicardia. Oligo é pouco e poli é muito: oligúria, poliúria."
+   - _tela:_ [tabela comparativa] três pares em balanças.
+4. **lugar**
+   - "Epi é sobre: epiderme, a camada de cima da pele. Endo é dentro: endoscopia. Peri é em volta: pericárdio. Ecto é fora."
+   - _tela:_ [pirâmide] círculos concêntricos com endo no centro, peri em volta, epi em cima, ecto fora.
+5. **metade**
+   - "Hemi é metade: hemiplegia, paralisia de um lado do corpo. Orto é reto ou correto: ortopneia, falta de ar que melhora sentado."
+   - _tela:_ [classificação em caixas] corpo dividido ao meio · pessoa sentada.
+6. **pergunta**
+   - "Pergunta-relâmpago: bradipneia quer dizer respiração lenta ou rápida?"
+   - _tela:_ [pergunta-relâmpago] pulmão com um relógio.
+
+**Resumo:** "A/an: ausência · dis: dificuldade" · "Hipo/hiper · bradi/taqui · oligo/poli" · "Epi: sobre · endo: dentro · peri: em volta".
+
+**Questões-alvo:** 2ef325b4-8d47-53f2-a401-6a352bd4d238 · 4f90213e-13de-5240-9460-128682e2461d · 209825ad-1865-556f-b61b-bf41bb445926
+
+> Fonte: Terminologia médica de uso corrente (radicais greco-latinos); sem norma a conferir. Sufixos no VA-244.
+
+---
+
+## VA-259 · Por que uma doença entra na lista de notificação compulsória
+`criterios-notificacao-compulsoria` (slug da fila: `criterios-para-lista-notificacao-compulsoria`) · Vigilância em saúde · 11 questões · fila nº 263
+
+1. **lista**
+   - "A lista nacional de notificação compulsória diz quais doenças e agravos todo serviço, público ou privado, tem de comunicar. Para entrar nela, a doença passa por critérios."
+   - _tela:_ [cartão de lei] prancheta "lista nacional" com caixas de seleção.
+2. **magnitude**
+   - "Magnitude: quantas pessoas a doença atinge, em casos e mortes."
+   - "Potencial de disseminação: a capacidade de se espalhar e virar surto."
+   - _tela:_ [contador] boneco se multiplicando em muitos.
+3. **transcendencia**
+   - "Transcendência: o peso da doença além do número, pela gravidade, pela relevância social e pelo custo econômico."
+   - _tela:_ [classificação em caixas] três pesos numa balança: gravidade · social · economia.
+4. **vulnerabilidade**
+   - "Vulnerabilidade: existem vacina ou medida que funcionam para controlar? E também os compromissos internacionais, como o Regulamento Sanitário Internacional, e qualquer agravo novo ou inusitado."
+   - _tela:_ [classificação em caixas] escudo · globo · ponto de interrogação.
+5. **prazo**
+   - "A lista separa o prazo: notificação imediata, em até 24 horas, e notificação semanal."
+   - _tela:_ [tabela comparativa] imediata: 24 h × semanal.
+6. **outras**
+   - "E não confunda os tipos de vigilância: lixo, água e criadouro de mosquito no ambiente são da vigilância ambiental."
+   - _tela:_ [classificação em caixas] torneira e pneu com água caindo na caixa "ambiental".
+7. **pergunta**
+   - "Pergunta-relâmpago: uma doença que mata pouco, mas deixa sequela grave e custa caro. Que critério pesa?"
+   - _tela:_ [pergunta-relâmpago] a balança pende.
+
+**Resumo:** "Magnitude: quantos" · "Disseminação: espalha" · "Transcendência: peso social e econômico" · "Imediata: 24 h".
+
+**Questões-alvo:** 8ee6f2a0-739d-5970-8f98-4b12a1de5ad5 · b6b6b846-dfde-5e69-bfad-d0b821313fb7 · cef4abaf-836a-5877-b137-4f5ec2d1c5aa · dfed0186-c9ca-5353-a46a-c5ec11e46f08
+
+> ⚖️ Ministério da Saúde, *Guia de Vigilância em Saúde* (critérios) e lista nacional no Anexo 1 do Anexo V da Portaria de Consolidação nº 4/2017, atualizada por portarias posteriores (gov.br/saude); não citar doenças da lista sem conferir a versão vigente.
