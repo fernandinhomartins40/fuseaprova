@@ -44,12 +44,22 @@ import {
   travarUsuario,
   verificarConquistas,
 } from './progresso.js';
+import { pacoteDoConcurso, primeiraQueBasta, temasDoEditalNo } from '@fuse/shared/editais';
 import { assuntosForaDoCargo, provasDoCargo } from './foco.js';
 import { carregarQuestoes, emOrdem, questaoVisivel } from './questoes.js';
 import { concursoDoUsuario, modoEdital } from './usuario.js';
 
-const { simulados, cargos, questoes, disciplinas, secoes, unidades, sessoesEstudo, tentativas } =
-  schema;
+const {
+  simulados,
+  cargos,
+  questoes,
+  disciplinas,
+  secoes,
+  unidades,
+  sessoesEstudo,
+  tentativas,
+  assuntos,
+} = schema;
 
 export type Simulado = typeof schema.simulados.$inferSelect;
 
@@ -158,9 +168,15 @@ export async function criarSimulado(
         };
 
     const cands = await db
-      .select({ id: questoes.id, slug: disciplinas.slug, prova: questoes.provaOrigemId })
+      .select({
+        id: questoes.id,
+        slug: disciplinas.slug,
+        prova: questoes.provaOrigemId,
+        assunto: assuntos.slug,
+      })
       .from(questoes)
       .innerJoin(disciplinas, eq(disciplinas.id, questoes.disciplinaId))
+      .innerJoin(assuntos, eq(assuntos.id, questoes.assuntoId))
       .where(
         and(
           questaoVisivel(),
@@ -172,16 +188,31 @@ export async function criarSimulado(
       )
       // Ordem estável: o sorteio depende só do rng, não da ordem física das linhas.
       .orderBy(asc(questoes.id));
-    const porBloco: Partial<Record<SlugDisciplina, string[]>> = {};
-    for (const c of cands) (porBloco[c.slug] ??= []).push(c.id);
     // D46: as específicas saem das provas da profissão do cargo; se não bastarem, vale a área inteira.
     // Não depende do foco da trilha: cargo com as questões num tema só (ex.: Fonoaudiólogo) também usa.
+    // D52: a autoral (sem prova) já passou pelo filtro do assunto e conta como do cargo.
     const provas = new Set(await provasDoCargo(db, cargo.concursoId, cargo.nome));
-    const daProfissao = cands
-      // D52: a autoral (sem prova) já passou pelo filtro do assunto e conta como do cargo.
-      .filter((c) => c.slug === 'especificos' && (c.prova === null || provas.has(c.prova)))
-      .map((c) => c.id);
-    if (daProfissao.length >= dist.especificos) porBloco.especificos = daProfissao;
+    const daProfissao = (c: (typeof cands)[number]) => c.prova === null || provas.has(c.prova);
+    // D54: cada bloco sorteia dos temas que o edital pede do cargo quando eles bastam.
+    const temas = temasDoEditalNo(pacoteDoConcurso(concurso?.slug), cargo.nome);
+    const porBloco: Partial<Record<SlugDisciplina, readonly string[]>> = {};
+    for (const b of ORDEM_BLOCOS) {
+      const doBloco = cands.filter((c) => c.slug === b);
+      const lista = new Set(temas?.[b] ?? []);
+      const doEdital = doBloco.filter((c) => lista.has(c.assunto));
+      const ids = (l: typeof cands) => l.map((c) => c.id);
+      porBloco[b] = primeiraQueBasta(
+        b === 'especificos'
+          ? [
+              ids(doEdital.filter(daProfissao)),
+              ids(doEdital),
+              ids(doBloco.filter(daProfissao)),
+              ids(doBloco),
+            ]
+          : [ids(doEdital), ids(doBloco)],
+        dist[b],
+      );
+    }
     const montagem = montarSimulado(porBloco, dist, deps.rng);
     if (!montagem.ok) {
       const falta = montagem.faltando

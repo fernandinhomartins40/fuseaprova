@@ -18,12 +18,14 @@ import {
   type NoDaTrilha,
 } from '@fuse/shared';
 import type { TrilhaResposta, UnidadeTrilha } from '@fuse/shared/api';
+import { pacoteDoConcurso, primeiroOsDoEdital, temasDoEditalNo } from '@fuse/shared/editais';
 import type { Usuario } from '../contexto.js';
 import { agrupar, type Db } from '../util.js';
 import { assuntosForaDoAluno, focoDoAluno, type Foco } from './foco.js';
 import { concursoDoUsuario, modoEdital, type Concurso } from './usuario.js';
 
-const { unidades, secoes, licoes, disciplinas, progressoLicoes, assuntos, tentativas, questoes, revisoes } = schema;
+const { unidades, secoes, licoes, disciplinas, progressoLicoes, assuntos, tentativas, questoes, revisoes, cargos } =
+  schema;
 
 export type Unidade = typeof schema.unidades.$inferSelect;
 export type Secao = typeof schema.secoes.$inferSelect;
@@ -83,6 +85,11 @@ export async function estruturaDaTrilha(
     ? await db.select().from(licoes).where(inArray(licoes.secaoId, idsS)).orderBy(asc(licoes.ordem))
     : [];
   const licoesPorSecao = agrupar(ls, (l) => l.secaoId);
+  // D54: os temas que o edital pede do cargo vêm primeiro (comuns e área do cargo; extras como antes).
+  const temas = opcoes.semFoco ? null : await temasDoEditalDoAluno(db, concurso, u.cargoId);
+  const slugDoAssunto = temas
+    ? await slugsDosAssuntos(db, ss.map((s) => s.assuntoId))
+    : new Map<string, string>();
   const secoesPorUnidade = agrupar(ss, (s) => s.unidadeId);
   const secoesCom = new Map<string, { secao: Secao; licoes: Licao[] }[]>();
   for (const x of us) {
@@ -92,9 +99,15 @@ export async function estruturaDaTrilha(
     }));
     // D46: na área do cargo, só os temas do foco; o desafio vai para a última seção que ficou.
     const assuntosDoFoco = foco && x.unidade.area === foco.area ? foco.assuntos : null;
+    const doCargo = temas && (x.unidade.area === null || x.unidade.area === u.area);
+    const lista = doCargo ? new Set(temas[x.disciplina.slug]) : null;
+    const doEdital = (s: Secao) => lista !== null && lista.has(slugDoAssunto.get(s.assuntoId) ?? '');
+    // O tema que o edital pede fica mesmo fora do foco D46 (as lições usam o tema inteiro).
     const secoesDaUnidade = focarSecoes(
-      todas,
-      (s) => !fora.has(s.assuntoId) && (!assuntosDoFoco || assuntosDoFoco.has(s.assuntoId)),
+      lista ? primeiroOsDoEdital(todas, (t) => doEdital(t.secao)) : todas,
+      (s) =>
+        !fora.has(s.assuntoId) &&
+        (!assuntosDoFoco || assuntosDoFoco.has(s.assuntoId) || doEdital(s)),
     );
     // Unidade que ficou sem nenhum tema sai da trilha (a que não perdeu nada fica como antes).
     const filtrada = assuntosDoFoco !== null || secoesDaUnidade.length < todas.length;
@@ -122,6 +135,23 @@ export async function estruturaDaTrilha(
     foco,
     unidades: ordemUnidades.map((id) => ({ ...porId.get(id)!, secoes: secoesCom.get(id)! })),
   };
+}
+
+/** D54: os temas do edital do cargo do aluno (null = sem pacote, cargo genérico ou sem cargo). */
+async function temasDoEditalDoAluno(db: Db, concurso: Concurso, cargoId: string | null | undefined) {
+  const pacote = pacoteDoConcurso(concurso.slug);
+  if (!pacote || !cargoId) return null;
+  const [c] = await db.select({ nome: cargos.nome }).from(cargos).where(eq(cargos.id, cargoId));
+  return temasDoEditalNo(pacote, c?.nome);
+}
+
+async function slugsDosAssuntos(db: Db, ids: string[]): Promise<Map<string, string>> {
+  if (ids.length === 0) return new Map();
+  const rs = await db
+    .select({ id: assuntos.id, slug: assuntos.slug })
+    .from(assuntos)
+    .where(inArray(assuntos.id, [...new Set(ids)]));
+  return new Map(rs.map((r) => [r.id, r.slug]));
 }
 
 /** No modo edital, seções "Fora do edital" saem da trilha (continuam no Guia). */

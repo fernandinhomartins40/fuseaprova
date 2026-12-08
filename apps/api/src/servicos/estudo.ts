@@ -51,7 +51,7 @@ import {
   travarUsuario,
   verificarConquistas,
 } from './progresso.js';
-import { provasDoFoco, questaoDasProvas, type Foco } from './foco.js';
+import { MIN_QUESTOES_TEMA, provasDoFoco, questaoDasProvas, type Foco } from './foco.js';
 import { carregarQuestoes, cifrarCorrecao, emOrdem, questaoVisivel } from './questoes.js';
 import { calcularTrilha, tituloDaLicao, type Licao, type Secao, type Unidade } from './trilha.js';
 import { questoesDaAmostra, salvarVidas, vidasAtuais } from './usuario.js';
@@ -108,7 +108,9 @@ export async function candidatasDoAssunto(
     )
     // Ordem estável: o sorteio depende só do rng, não da ordem física das linhas.
     .orderBy(asc(questoes.id));
-  if (provas && rows.length === 0) return candidatasDoAssunto(db, usuarioId, assuntoId, area);
+  // D54: tema sem uma lição de questões das provas do cargo (ex.: pedido pelo edital) usa o tema inteiro.
+  if (provas && rows.length < MIN_QUESTOES_TEMA)
+    return candidatasDoAssunto(db, usuarioId, assuntoId, area);
   return rows.map((r) => ({
     id: r.id,
     vezesRespondida: Number(r.vezes ?? 0),
