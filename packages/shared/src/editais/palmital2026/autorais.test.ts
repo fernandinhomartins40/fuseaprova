@@ -8,6 +8,7 @@ import {
   codigoDoCargoPalmital,
 } from './autorais.js';
 import { CARGOS_PALMITAL } from './cargos.js';
+import { numeroDaAlternativa, ordenarAlternativas } from './autorais.js';
 
 const R = ASSUNTOS_AUTORAIS_PALMITAL;
 const fora = (chave: string, codigo: number | null, visiveis = 10) =>
@@ -141,5 +142,43 @@ describe('assuntos autorais de Palmital (D52)', () => {
         questoes: [{ ...q, alternativas: fora }],
       }).success,
     ).toBe(false);
+  });
+});
+
+describe('ordem das alternativas autorais (D52)', () => {
+  const alt = (textos: string[]) => textos.map((texto, i) => ({ letra: 'ABCDE'[i]!, texto }));
+
+  it('embaralha com semente: o gabarito acompanha e a mesma entrada dá a mesma ordem', () => {
+    const entrada = alt(['certa', 'b', 'c', 'd', 'e']);
+    const r = ordenarAlternativas(entrada, 'A', 'enunciado 1');
+    expect(r).toEqual(ordenarAlternativas(entrada, 'A', 'enunciado 1'));
+    expect(r.alternativas.find((a) => a.letra === r.gabarito)!.texto).toBe('certa');
+    expect(r.alternativas.map((a) => a.letra).join('')).toBe('ABCDE');
+    // A sequência repetida dos arquivos (E, C, A, D, B...) não sobrevive: 50 enunciados, gabaritos variados.
+    const gabs = new Set(
+      Array.from({ length: 50 }, (_, i) => ordenarAlternativas(entrada, 'A', `q${i}`).gabarito),
+    );
+    expect(gabs.size).toBe(5);
+  });
+
+  it('só números: ordem crescente', () => {
+    const r = ordenarAlternativas(alt(['1961.', '1929.', 'R$ 1.250,50', '12%', '-3']), 'B', 'x');
+    expect(r.alternativas.map((a) => a.texto)).toEqual([
+      '-3',
+      '12%',
+      'R$ 1.250,50',
+      '1929.',
+      '1961.',
+    ]);
+    expect(r.gabarito).toBe('D');
+    expect(numeroDaAlternativa('12 metros')).toBeNull();
+  });
+
+  it('alternativa que cita outra mantém a ordem', () => {
+    const entrada = alt(['x', 'y', 'z', 'A e B estão corretas.', 'Todas as anteriores.']);
+    expect(ordenarAlternativas(entrada, 'D', 's')).toEqual({
+      alternativas: entrada,
+      gabarito: 'D',
+    });
   });
 });

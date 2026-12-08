@@ -17,6 +17,7 @@ import {
   ArquivoAutoral,
   ASSUNTOS_AUTORAIS_PALMITAL,
   cargosDivergentes,
+  ordenarAlternativas,
   type AssuntoAutoral,
 } from '@fuse/shared/palmital2026';
 import type { BancoDados } from '../cliente.js';
@@ -32,7 +33,13 @@ import {
 } from '../schema/tabelas.js';
 import { CONCURSO_PALMITAL } from '../seed/dados-base.js';
 import { idFixo } from '../seed/ids.js';
-import { LICOES_NORMAIS_POR_SECAO, TITULO_AREA, TITULO_UNIDADE } from './pacote.js';
+import {
+  FORMATO_PACOTE,
+  LICOES_NORMAIS_POR_SECAO,
+  TITULO_AREA,
+  TITULO_UNIDADE,
+  validarPacote,
+} from './pacote.js';
 
 interface PlanoUnidade {
   chave: string;
@@ -150,16 +157,14 @@ export async function garantirEstruturaAutoral(
       })),
       { ordem: LICOES_NORMAIS_POR_SECAO + 1, tipo: 'bau' as const, titulo: 'Baú' },
     ];
-    await tx
-      .insert(licoes)
-      .values(
-        plano.map((l) => ({
-          id: idFixo(`licao:${secaoId}:${l.ordem}`),
-          secaoId,
-          tamanho: 5,
-          ...l,
-        })),
-      );
+    await tx.insert(licoes).values(
+      plano.map((l) => ({
+        id: idFixo(`licao:${secaoId}:${l.ordem}`),
+        secaoId,
+        tamanho: 5,
+        ...l,
+      })),
+    );
     resumo.secoes++;
     resumo.licoes += plano.length;
     unidadesMexidas.add(unidadeId);
@@ -248,13 +253,55 @@ async function autoraisPorStatus(db: BancoDados): Promise<Record<string, number>
   return Object.fromEntries(rows.map((r) => [r.status, Number(r.n)]));
 }
 
-/** Valida os arquivos e devolve os problemas (vazio = ok). */
+/** A questão como entra no banco: alternativas na ordem final e o gabarito que as acompanha. */
+function questaoFinal(assunto: string, q: ArquivoAutoral['questoes'][number]) {
+  const regra = ASSUNTOS_AUTORAIS_PALMITAL[assunto]!;
+  return {
+    ...ordenarAlternativas(q.alternativas, q.gabarito, idQuestaoAutoral(assunto, q.enunciado)),
+    regra,
+    areas: areasDoAssuntoAutoral(regra),
+    dificuldade: q.dificuldade ?? 2,
+    textoApoio: q.textoApoio ?? null,
+    enunciado: q.enunciado,
+    // A fonte é a lei (nunca uma prova real): o aluno a vê no fim da explicação.
+    explicacao: `${q.explicacao}
+
+Fonte: ${q.fonte}`,
+    aula: q.aula ?? null,
+    dica: q.dica ?? q.aula?.macete ?? null,
+    dicaBolso: q.dicaBolso ?? q.aula?.atencao ?? q.aula?.macete ?? null,
+  };
+}
+
+/**
+ * Valida os arquivos e devolve os problemas (vazio = ok): o Zod do formato e, depois, o mesmo
+ * validador do `conteudo:aplicar`, com a questão já na forma final.
+ */
 export function validarArquivosAutorais(arquivos: readonly ArquivoLido[]): string[] {
   return arquivos.flatMap((a) => {
     const r = ArquivoAutoral.safeParse(a.conteudo);
-    return r.success
-      ? []
-      : r.error.issues.map((i) => `${a.caminho}: ${i.path.join('.') || '(arquivo)'}: ${i.message}`);
+    if (!r.success)
+      return r.error.issues.map(
+        (i) => `${a.caminho}: ${i.path.join('.') || '(arquivo)'}: ${i.message}`,
+      );
+    const regra = ASSUNTOS_AUTORAIS_PALMITAL[r.data.assunto]!;
+    const pacote = {
+      formato: FORMATO_PACOTE,
+      assuntos: [{ disciplina: regra.disciplina, slug: regra.slug, nome: regra.nome }],
+      provas: [{ url: a.caminho, cargo: '', ano: null, orgao: '' }],
+      questoes: r.data.questoes.map((q, i) => {
+        const f = questaoFinal(r.data.assunto, q);
+        return {
+          ...f,
+          prova: a.caminho,
+          numero: i + 1,
+          disciplina: regra.disciplina,
+          assunto: regra.slug,
+          status: 'rascunho' as const,
+        };
+      }),
+    };
+    return validarPacote(pacote).map((e) => `${a.caminho}: ${e}`);
   });
 }
 
@@ -322,7 +369,7 @@ export async function importarAutorais(
       ),
     );
     for (const { assunto, id, q } of valores) {
-      const regra = ASSUNTOS_AUTORAIS_PALMITAL[assunto]!;
+      const { regra, ...f } = questaoFinal(assunto, q);
       await tx
         .insert(questoes)
         .values({
@@ -332,17 +379,7 @@ export async function importarAutorais(
           numeroOrigem: null,
           disciplinaId: idDisciplina.get(regra.disciplina)!,
           assuntoId: idAssunto.get(assunto)!,
-          areas: areasDoAssuntoAutoral(regra),
-          dificuldade: q.dificuldade ?? 2,
-          textoApoio: q.textoApoio ?? null,
-          enunciado: q.enunciado,
-          alternativas: q.alternativas,
-          gabarito: q.gabarito,
-          // A fonte é a lei (nunca uma prova real): o aluno a vê no fim da explicação.
-          explicacao: `${q.explicacao}\n\nFonte: ${q.fonte}`,
-          aula: q.aula ?? null,
-          dica: q.dica ?? q.aula?.macete ?? null,
-          dicaBolso: q.dicaBolso ?? q.aula?.atencao ?? q.aula?.macete ?? null,
+          ...f,
           status: 'rascunho',
         })
         .onConflictDoNothing();

@@ -11,6 +11,7 @@
  */
 import { z } from 'zod';
 import { Alternativa, AulaQuestao, ZLetra } from '../../api/comum.js';
+import { criarRng, embaralhar } from '../../aleatorio.js';
 import { AREAS_CARGO, type AreaCargo, type SlugDisciplina } from '../../dominio.js';
 import { AREA_DO_CARGO_PALMITAL } from './cargosApp.js';
 import { CARGOS_PALMITAL } from './cargos.js';
@@ -231,4 +232,49 @@ export function cargosDivergentes(arquivo: Pick<ArquivoAutoral, 'assunto' | 'car
   const ordena = (c: readonly number[] | 'todos') =>
     c === 'todos' ? c : [...c].sort((a, b) => a - b).join(',');
   return ordena(regra) !== ordena(arquivo.cargos);
+}
+
+/** Valor de uma alternativa só com número ("1929.", "R$ 1.250,50", "12%"); null se tiver texto. */
+export function numeroDaAlternativa(texto: string): number | null {
+  const t = texto
+    .trim()
+    .replace(/\.$/, '')
+    .replace(/^R\$\s*/, '')
+    .replace(/\s*%$/, '');
+  if (!/^-?(\d{1,3}(\.\d{3})+|\d+)(,\d+)?$/.test(t)) return null;
+  return Number(t.replace(/\./g, '').replace(',', '.'));
+}
+
+/** Alternativa que cita outra ("todas as anteriores", "A e B") não pode mudar de lugar. */
+const citaOutra = (t: string) =>
+  /\b(todas|nenhuma)\s+(as|das)\s+(anteriores|alternativas|acima)\b/i.test(t) ||
+  /\b[Aa]lternativas?\s+[A-E]\b|\b[A-E]\s+e\s+[A-E]\b/.test(t);
+
+/**
+ * Os arquivos autorais repetem a sequência de gabaritos (E, C, A, D, B...). A ordem final sai de
+ * um embaralhamento com semente no enunciado (mesma entrada, mesma ordem: idempotente); números
+ * vão em ordem crescente, e quem cita outra alternativa fica como veio. O gabarito acompanha.
+ */
+export function ordenarAlternativas(
+  alternativas: readonly { letra: string; texto: string }[],
+  gabarito: string,
+  semente: string,
+): {
+  alternativas: { letra: (typeof LETRAS_ALT)[number]; texto: string }[];
+  gabarito: (typeof LETRAS_ALT)[number];
+} {
+  const certa = alternativas.find((a) => a.letra === gabarito)!;
+  const numeros = alternativas.map((a) => numeroDaAlternativa(a.texto));
+  let ordem: readonly { letra: string; texto: string }[];
+  if (alternativas.some((a) => citaOutra(a.texto))) ordem = alternativas;
+  else if (numeros.every((n) => n !== null))
+    ordem = alternativas
+      .map((a, i) => ({ a, n: numeros[i]! }))
+      .sort((x, y) => x.n - y.n)
+      .map((x) => x.a);
+  else ordem = embaralhar(alternativas, criarRng(semente));
+  return {
+    alternativas: ordem.map((a, i) => ({ letra: LETRAS_ALT[i]!, texto: a.texto })),
+    gabarito: LETRAS_ALT[ordem.indexOf(certa)]!,
+  };
 }
