@@ -2388,3 +2388,341 @@ Higiene e manipulação de alimentos · 16 questões · fila nº 931
 **Questões-alvo:** 2bd1154d-2ff0-529c-b41c-25a08b777e0d · 01aeda63-87c0-5f5b-a650-06f5e4003f46 · 24c85189-3ada-5ab2-8d03-c22a9d36b192
 
 > Fonte: RDC Anvisa 216/2004, itens 4.8.9 a 4.8.16 (bvsms.saude.gov.br/bvs/saudelegis/anvisa/2004/res0216_15_09_2004.html). ⚖️ Conferir se a 216/2004 foi substituída na consolidação de normas de alimentos da Anvisa.
+
+---
+
+## VA-1071 · Nutrição clínica: B12, leptina e o IMC do idoso
+`nutricao-clinica-conceitos-frequentes`
+<!-- fila n=932 -->
+Nutrição clínica · 16 questões · fila nº 932
+
+1. **tres**
+   - "Três conceitos de nutrição clínica que aparecem toda hora: a vitamina B12, os hormônios da fome e o IMC na pessoa idosa."
+   - _tela:_ [classificação em caixas] três caixas: comprimido vermelho, cérebro, balança.
+2. **b12**
+   - "A vitamina B12, ou cobalamina, tem cobalto na molécula e vem de alimentos de origem animal. Para ser absorvida, precisa do fator intrínseco, produzido no estômago."
+   - _tela:_ [fluxograma] carne, ovo e leite → estômago com o fator intrínseco → intestino → sangue.
+3. **falta**
+   - "Na falta, aparece anemia com glóbulos grandes, a megaloblástica, e problemas nos nervos, como formigamento. Correm mais risco veganos, idosos e quem fez cirurgia no estômago."
+   - _tela:_ [tabela comparativa] glóbulo normal × glóbulo grande, e três ícones de grupos de risco.
+4. **leptina**
+   - "Leptina é um hormônio produzido pela gordura do corpo. Ela avisa o cérebro que há energia guardada e dá saciedade. A grelina, do estômago, faz o contrário: dá fome."
+   - _tela:_ [tabela comparativa] leptina × grelina: célula de gordura com "chega" × estômago com "fome".
+5. **imc**
+   - "O IMC é o peso dividido pela altura ao quadrado. No adulto, de 18,5 a menos de 25 é adequado."
+   - _tela:_ [contador] fórmula montando: peso ÷ altura².
+6. **idoso**
+   - "Mas no idoso, a partir de 60 anos, a régua do SISVAN muda: até 22 é baixo peso; acima de 22 e abaixo de 27, adequado; 27 ou mais, sobrepeso. O idoso perde músculo, e a régua compensa isso."
+   - _tela:_ [pirâmide] duas réguas lado a lado, adulto e idoso, com faixas de cores diferentes.
+7. **pergunta**
+   - "Pergunta-relâmpago: um IMC de 23 num adulto de 30 anos e num idoso de 70. A classificação é a mesma?"
+   - _tela:_ [pergunta-relâmpago] o número 23 pisca sobre as duas réguas.
+
+**Resumo:** "B12: origem animal, precisa do fator intrínseco" · "Leptina: saciedade · grelina: fome" · "IMC do idoso: ≤ 22 baixo, ≥ 27 sobrepeso".
+
+**Questões-alvo:** 4f04a8bb-7997-5eee-b189-0fd221b33ee5 · 1d310eaa-f758-5502-8276-1db619ca43c3 · 1b36566f-f223-5c3d-badb-36e9e9802119
+
+> Fonte: MS, *Orientações para a coleta e análise de dados antropométricos em serviços de saúde: Norma Técnica do SISVAN*, 2011 (bvsms.saude.gov.br/bvs/publicacoes/orientacoes_coleta_analise_dados_antropometricos.pdf), pontos de corte de Lipschitz para idosos. ⚖️ Conferir se o SISVAN mudou os pontos de corte do idoso.
+
+---
+
+## VA-1072 · Odontopediatria: radiografia de dente de leite e dose de anestésico
+`endodontia-urgencias-diagnostico`
+<!-- fila n=934 -->
+Odontologia clínica · 8 questões · fila nº 934
+
+1. **crianca**
+   - "Atender criança muda duas contas: o que se vê na radiografia e quanto anestésico se pode usar."
+   - _tela:_ [tabela comparativa] radiografia × tubete de anestésico.
+2. **germe**
+   - "Na radiografia do dente de leite, aparece logo abaixo o germe do dente permanente, que vai substituí-lo. Isso é normal."
+   - _tela:_ [fluxograma] dente decíduo com o germe permanente crescendo embaixo.
+3. **rizolise**
+   - "A raiz do dente de leite vai sendo reabsorvida: é a rizólise, um processo fisiológico. Em dente permanente saudável, reabsorção de raiz não é normal."
+   - _tela:_ [linha do tempo] raiz encurtando ao longo dos anos enquanto o permanente sobe.
+4. **estruturas**
+   - "Espaço periodontal e lâmina dura existem nos dois, decíduo e permanente."
+   - _tela:_ [classificação em caixas] contorno escuro e linha branca em volta das duas raízes.
+5. **dose**
+   - "Quanto ao anestésico, a dose máxima depende do peso da criança e do anestésico escolhido, não da idade nem do número de dentes. Cada sal tem um limite em miligramas por quilo."
+   - _tela:_ [contador] balança infantil multiplicando por uma etiqueta "mg/kg".
+6. **conta**
+   - "Por isso, antes de começar, faça a conta: limite por quilo vezes o peso, e veja quantos tubetes isso dá. Criança pequena chega ao limite com poucos tubetes."
+   - _tela:_ [contador] tubetes sendo contados até acender um alerta.
+7. **pergunta**
+   - "Pergunta-relâmpago: duas crianças de 6 anos, uma com 18 e outra com 30 quilos. O limite de anestésico é o mesmo?"
+   - _tela:_ [pergunta-relâmpago] duas balanças com pesos diferentes.
+
+**Resumo:** "Germe do permanente sob o decíduo é normal" · "Rizólise: só no decíduo" · "Dose máxima: peso × limite do sal".
+
+**Questões-alvo:** 1ed0d16b-a745-5f02-b42c-ce0760e1f680 · 1998d5be-e010-5659-8e3a-a92a540d50fc · 0bbc293e-504b-5a97-b5ea-7fbc71c164ad
+
+> Fonte: Malamed, *Manual de anestesia local* (doses máximas por kg); Whaites, *Princípios de radiologia odontológica*. Tema clínico, sem norma oficial. O slug fala em endodontia, mas as questões cobram radiologia e anestesia infantil; a geometria radiográfica fica no VA de ampliação (fila nº 1185).
+
+---
+
+## VA-1073 · Substâncias irrigadoras em endodontia
+`substancias-irrigadoras-endodontia`
+<!-- fila n=937 -->
+Odontologia clínica · 8 questões · fila nº 937
+
+1. **por-que**
+   - "A lima limpa o canal só onde toca. O resto, os cantos e as ramificações, quem limpa é o líquido de irrigação."
+   - _tela:_ [fluxograma] canal em corte, lima no centro e o líquido entrando nos cantos.
+2. **hipoclorito**
+   - "O campeão é o hipoclorito de sódio. Ele mata micróbios e dissolve tecido orgânico. O cuidado: é tóxico se passar da ponta da raiz."
+   - _tela:_ [classificação em caixas] frasco de hipoclorito com dois selos: antimicrobiano e dissolve tecido; um alerta na ponta da raiz.
+3. **clorexidina**
+   - "A clorexidina também é antimicrobiana e fica agindo por mais tempo, mas não dissolve tecido. Misturada com o hipoclorito, forma um precipitado marrom: entre um e outro, lava-se o canal."
+   - _tela:_ [tabela comparativa] hipoclorito × clorexidina, e um tubo onde os dois se misturam e escurecem.
+4. **edta**
+   - "O EDTA é um quelante: remove a parte mineral da lama que fica nas paredes, a smear layer. Ele completa o hipoclorito, que cuida da parte orgânica."
+   - _tela:_ [classificação em caixas] parede do canal com uma camada de lama sendo lavada.
+5. **pui**
+   - "A irrigação ultrassônica passiva agita o líquido com uma ponta fina vibrando livre, sem encostar na parede. Ela é feita depois do preparo do canal."
+   - _tela:_ [contador] ponta vibrando no centro do canal com ondas no líquido, sem tocar as paredes.
+6. **protese**
+   - "E fora do canal? O hipoclorito também desinfeta prótese removível, mas pode clarear o acrílico e corroer a parte metálica."
+   - _tela:_ [tabela comparativa] prótese antes × depois, com o acrílico desbotado e o metal manchado.
+7. **pergunta**
+   - "Pergunta-relâmpago: qual irrigante dissolve tecido orgânico: hipoclorito ou clorexidina?"
+   - _tela:_ [pergunta-relâmpago] os dois frascos piscam.
+
+**Resumo:** "Hipoclorito: mata e dissolve" · "Clorexidina: mata, não dissolve" · "EDTA: tira a parte mineral" · "PUI: ponta livre".
+
+**Questões-alvo:** 1615ffee-994c-5a8c-85bc-c6bea03c1827 · 7197a702-20aa-51c3-8b2e-e0084f8b93a1 · 84a50e85-9f47-5ba2-bcbb-c4fc6ff5f128
+
+> Fonte: Lopes e Siqueira, *Endodontia: biologia e técnica*, capítulo de irrigação; van der Sluis et al., revisão sobre irrigação ultrassônica passiva (Int Endod J, 2007). Tema técnico, sem norma oficial.
+
+---
+
+## VA-1074 · Leishmaniose visceral: o controle integrado
+`controle-integrado-leishmaniose-visceral`
+<!-- fila n=938 -->
+Vigilância em saúde · 5 questões · fila nº 938
+
+1. **ciclo**
+   - "A leishmaniose visceral é transmitida pelo mosquito-palha, o Lutzomyia longipalpis. Na cidade, o principal reservatório é o cão."
+   - _tela:_ [fluxograma] mosquito-palha → cão → mosquito → pessoa.
+2. **diferente**
+   - "E aqui está a diferença do Aedes: a larva do mosquito-palha não vive na água. Ela cresce no chão úmido, com folhas, fezes de animais e restos orgânicos."
+   - _tela:_ [tabela comparativa] Aedes × mosquito-palha: pneu com água × quintal com folhas e esterco.
+3. **ambiente**
+   - "Por isso o manejo ambiental é central: limpar quintais, recolher folhas e fezes, afastar abrigos de animais da casa."
+   - _tela:_ [mapa animado] quintal sendo limpo, folhas sumindo.
+4. **vetor**
+   - "Contra o adulto, usa-se inseticida de efeito residual nas paredes de casas e abrigos de animais. É a aplicação de adulticida."
+   - _tela:_ [classificação em caixas] pulverizador borrifando uma parede.
+5. **cao**
+   - "Nos cães, o programa prevê diagnóstico, coleira impregnada com inseticida em áreas definidas e as medidas da norma do Ministério para o cão positivo."
+   - _tela:_ [classificação em caixas] cão com coleira e um tubo de exame.
+6. **pessoa**
+   - "E nas pessoas: diagnóstico e tratamento cedo. Febre longa, barriga crescida pelo baço e fígado aumentados, emagrecimento: suspeite."
+   - _tela:_ [classificação em caixas] termômetro, barriga aumentada e balança descendo.
+7. **pergunta**
+   - "Pergunta-relâmpago: tirar pneus com água do quintal controla o mosquito-palha?"
+   - _tela:_ [pergunta-relâmpago] pneu com água e quintal com folhas piscam.
+
+**Resumo:** "Vetor: mosquito-palha · reservatório urbano: cão" · "Larva no solo úmido com matéria orgânica" · "Ambiente, inseticida residual, cão e diagnóstico precoce".
+
+**Questões-alvo:** c33f6cd7-5468-595f-95e3-3975405db4bf · a7d8e1f2-25b2-5c87-ba42-7d59062b2190 · 6bca2131-4cd1-54ff-9466-b3c3402b8be6
+
+> Fonte: MS, *Manual de vigilância e controle da leishmaniose visceral*, 2014 (bvsms.saude.gov.br/bvs/publicacoes/manual_vigilancia_controle_leishmaniose_visceral_1edicao.pdf); *Guia de Vigilância em Saúde*, 6ª ed. ⚖️ As medidas para o cão positivo (eutanásia, tratamento autorizado, coleiras) mudaram por notas técnicas: o roteiro não detalha; conferir antes de gravar.
+
+---
+
+## VA-1075 · Alimentos de origem animal: contaminação, micotoxinas e conservação
+`inspecao-qualidade-alimentos-origem-animal`
+<!-- fila n=939 -->
+Medicina veterinária · 15 questões · fila nº 939
+
+1. **inspecao**
+   - "Carne, leite, ovo, pescado e mel só chegam à mesa com segurança se forem inspecionados. No Brasil, existem os serviços de inspeção federal, estadual e municipal."
+   - _tela:_ [pirâmide] três selos empilhados: SIF, SIE, SIM.
+2. **cruzada**
+   - "O perigo mais comum é a contaminação cruzada: a tábua que cortou o frango cru e, sem lavar, recebe a salada. Bactérias como Campylobacter e Salmonella, típicas da carne de aves, passam para o alimento pronto."
+   - _tela:_ [fluxograma] frango cru → tábua → salada, com micróbios pulando de um para outro.
+3. **toxina**
+   - "Outras agem por toxina. O Staphylococcus aureus vem das mãos e cresce em alimento manipulado e esquecido em temperatura ambiente. O Clostridium perfringens gosta de grandes panelas de carne resfriadas devagar. O Bacillus cereus, do arroz cozido guardado errado."
+   - _tela:_ [tabela comparativa] três bactérias com o alimento típico de cada uma.
+4. **micotoxina**
+   - "Nos grãos da ração, o risco são as micotoxinas, venenos de fungos, como a aflatoxina. Para confirmar e medir com precisão, o padrão-ouro é a cromatografia líquida com espectrometria de massas. Testes rápidos servem para triagem."
+   - _tela:_ [classificação em caixas] grão com bolor → aparelho de laboratório com um selo "confirmação".
+5. **hpp**
+   - "E a alta pressão, o HPP? É conservação sem calor: mata muitas bactérias, preserva sabor, mas não destrói esporos. Por isso o produto continua na geladeira."
+   - _tela:_ [tabela comparativa] HPP × pasteurização: "sem calor, sem matar esporos, refrigerado" × "com calor".
+6. **pergunta**
+   - "Pergunta-relâmpago: o processamento por alta pressão dispensa a geladeira?"
+   - _tela:_ [pergunta-relâmpago] embalagem fora da geladeira pisca.
+
+**Resumo:** "SIF, SIE, SIM" · "Contaminação cruzada: Campylobacter e Salmonella das aves" · "Micotoxina: confirmação por cromatografia com massas" · "HPP não mata esporo".
+
+**Questões-alvo:** 86f33729-c4bd-5943-84a4-91995e0c8f03 · c79c4794-55bb-5ca7-95bb-e5f9a17d300c · 04f9a0d1-0e2c-5064-9922-e74f48379833
+
+> Fonte: Lei 1.283/1950 e RIISPOA, Decreto 9.013/2017 (planalto.gov.br); Lei 7.889/1989 (inspeção estadual e municipal); *Manual integrado de vigilância, prevenção e controle de doenças transmitidas por alimentos* (MS, 2010).
+
+---
+
+## VA-1076 · AASI: peças, parâmetros e molde
+`aasi-pecas-parametros-eletroacusticos`
+<!-- fila n=941 -->
+Fonoaudiologia · 5 questões · fila nº 941
+
+1. **o-que**
+   - "O AASI é o aparelho de amplificação sonora individual: o aparelho auditivo. Ele capta o som, amplifica e entrega na orelha."
+   - _tela:_ [fluxograma] onda entra pequena e sai grande.
+2. **pecas**
+   - "As peças são quatro: microfone, que capta; amplificador, que aumenta; receptor, que é o alto-falante; e a pilha ou bateria."
+   - _tela:_ [classificação em caixas] aparelho desmontado com as quatro peças etiquetadas.
+3. **parametros**
+   - "Peça não é parâmetro. Os três parâmetros eletroacústicos mais importantes são: ganho, resposta de frequência e saída máxima."
+   - _tela:_ [tabela comparativa] peças × parâmetros, com uma barreira entre as colunas.
+4. **ganho**
+   - "Ganho é quanto o aparelho aumenta: a diferença, em decibéis, entre o som que entra e o que sai. Resposta de frequência é em quais tons ele amplifica mais. Saída máxima é o teto: o som mais forte que ele entrega, para não machucar."
+   - _tela:_ [contador] gráfico com uma curva de ganho e uma linha de teto.
+5. **molde**
+   - "O molde liga o aparelho à orelha. Pode ser de acrílico ou de silicone; o silicone é mais macio e veda melhor, útil em crianças e perdas maiores. Com graves preservados, usa-se adaptação aberta, que deixa a orelha ventilada."
+   - _tela:_ [tabela comparativa] molde fechado × adaptação aberta, com setas de ar.
+6. **pergunta**
+   - "Pergunta-relâmpago: o microfone é peça ou parâmetro do AASI?"
+   - _tela:_ [pergunta-relâmpago] o microfone balança entre as duas colunas.
+
+**Resumo:** "Peças: microfone, amplificador, receptor, pilha" · "Parâmetros: ganho, resposta de frequência, saída máxima".
+
+**Questões-alvo:** 3660a616-4300-5ff2-abe9-273f2aa54cc5 · 90e5e329-acfd-5f6b-88fb-dd804435c4f7 · bbe1bdd0-8e77-53ae-9942-55c12caee6f0
+
+> Fonte: Almeida e Iorio, *Próteses auditivas: fundamentos teóricos e aplicações clínicas*; Portaria SAS/MS 2.776/2014 (concessão de AASI no SUS). Tema clínico.
+
+---
+
+## VA-1077 · Psicopatologia: psicomotricidade, desrealização e despersonalização
+`alteracoes-psicomotricidade`
+<!-- fila n=942 -->
+Psicopatologia e transtornos mentais · 5 questões · fila nº 942
+
+1. **exame**
+   - "No exame do estado mental, o profissional observa várias funções: consciência, humor, pensamento, sensopercepção, e também a psicomotricidade, o jeito como a pessoa se move."
+   - _tela:_ [classificação em caixas] painel com várias funções; "psicomotricidade" acende.
+2. **mais-menos**
+   - "A psicomotricidade pode estar acelerada, na agitação psicomotora, comum na mania. Ou lentificada, como na depressão grave. No extremo, o estupor: a pessoa quase não se mexe nem responde."
+   - _tela:_ [contador] velocímetro indo do máximo ao zero.
+3. **catatonia**
+   - "Na catatonia aparecem sinais curiosos: ficar em posições estranhas por muito tempo, flexibilidade cérea, negativismo, repetir os gestos do outro."
+   - _tela:_ [classificação em caixas] silhueta parada numa pose e outra imitando um gesto.
+4. **corpo**
+   - "Cenestesia é o sentir o próprio corpo por dentro. Ela se altera em quadros como depressão grave, anorexia nervosa e esquizofrenia."
+   - _tela:_ [fluxograma] sinais do corpo subindo ao cérebro, com algumas setas tremidas.
+5. **real**
+   - "Duas palavras parecidas. Desrealização: o mundo parece estranho, irreal, até a própria casa. Despersonalização: estranho é o próprio eu, como se a pessoa se visse de fora."
+   - _tela:_ [tabela comparativa] casa distorcida × pessoa olhando para si mesma de fora.
+6. **pergunta**
+   - "Pergunta-relâmpago: alguém diz que a rua dele parece um cenário falso. Desrealização ou despersonalização?"
+   - _tela:_ [pergunta-relâmpago] as duas imagens piscam.
+
+**Resumo:** "Agitação · lentificação · estupor · catatonia" · "Desrealização: o mundo estranho" · "Despersonalização: o eu estranho".
+
+**Questões-alvo:** 6656f1df-6c5e-586e-b05f-cd595dec113e · 26ac3718-b9ed-5d1f-8492-b3f02aa30f5c · 8aab30bd-4c9f-5cae-ba63-af5dbaac6483
+
+> Fonte: Dalgalarrondo, *Psicopatologia e semiologia dos transtornos mentais*, 3ª ed., capítulos de psicomotricidade e de vivência do eu. Tema clínico, sem norma oficial.
+
+---
+
+## VA-1078 · A boca e a garganta do bebê nos primeiros meses
+`boca-garganta-bebe-primeiros-meses`
+<!-- fila n=943 -->
+Fonoaudiologia · 5 questões · fila nº 943
+
+1. **diferente**
+   - "A boca do recém-nascido não é uma boca de adulto em miniatura. Ela é desenhada para mamar."
+   - _tela:_ [tabela comparativa] perfil de bebê × perfil de adulto.
+2. **lingua**
+   - "A língua ocupa quase toda a boca e encosta nos lábios e no palato. A mandíbula é pequena em relação ao crânio."
+   - _tela:_ [classificação em caixas] corte lateral com a língua grande e a mandíbula curta.
+3. **bochecha**
+   - "Nas bochechas há almofadas de gordura, as sucking pads, que dão firmeza para sugar."
+   - _tela:_ [classificação em caixas] bochechas com dois círculos destacados.
+4. **laringe**
+   - "A laringe fica alta, e a epiglote quase encosta no palato mole. Isso protege a via aérea e faz o bebê respirar pelo nariz enquanto mama."
+   - _tela:_ [fluxograma] ar entrando pelo nariz enquanto o leite desce por trás.
+5. **bloco**
+   - "Língua e mandíbula ainda se movem juntas, em bloco. Separar esses movimentos vem com a maturação e a introdução de alimentos."
+   - _tela:_ [linha do tempo] meses avançando e as duas peças se separando.
+6. **prematuro**
+   - "No prematuro, o fonoaudiólogo da UTI neonatal estimula primeiro a sucção não nutritiva, no dedo enluvado ou na mama vazia, até o bebê coordenar sugar, engolir e respirar. Depois vem a alimentação pela boca e a amamentação."
+   - _tela:_ [fluxograma] dedo enluvado → mama vazia → mamada completa.
+7. **pergunta**
+   - "Pergunta-relâmpago: no recém-nascido, língua e mandíbula se movem juntas ou separadas?"
+   - _tela:_ [pergunta-relâmpago] as duas peças piscam.
+
+**Resumo:** "Língua grande, mandíbula pequena, sucking pads" · "Laringe alta: respira pelo nariz" · "Prematuro: sucção não nutritiva primeiro".
+
+**Questões-alvo:** 0f2c4169-43bc-5161-9ef6-169adbaf7f00 · 5a27dde6-5d47-5c6c-b824-243d011a135a · 8cbf7b31-ddc4-50f4-8cb3-0f2f3e8aa0b6
+
+> Fonte: MS, *Atenção humanizada ao recém-nascido: Método Canguru*, manual técnico, 3ª ed. (bvsms.saude.gov.br); Hernandez, *Fonoaudiologia em neonatologia*. Tema clínico.
+
+---
+
+## VA-1079 · Dislexia do desenvolvimento: características e sinais
+`caracteristicas-dislexia-desenvolvimento`
+<!-- fila n=944 -->
+Fonoaudiologia · 5 questões · fila nº 944
+
+1. **o-que**
+   - "Dislexia é um transtorno específico de aprendizagem, de origem neurobiológica. A criança tem dificuldade para reconhecer palavras com precisão e rapidez, decodificar e soletrar."
+   - _tela:_ [cartão de lei] livro aberto com letras que tremem.
+2. **nao-e**
+   - "Não é falta de inteligência, nem problema de visão ou audição, nem falta de ensino. Ela acontece mesmo com tudo isso em ordem."
+   - _tela:_ [classificação em caixas] três caixas riscadas: inteligência, visão, audição.
+3. **fonologico**
+   - "O coração do problema é fonológico: ligar a letra ao som e manipular os sons das palavras."
+   - _tela:_ [fluxograma] letra "B" ligada ao som /b/ com um fio que falha.
+4. **cedo**
+   - "Antes de ler, entre 4 e 5 anos, já dá para desconfiar: dificuldade com rimas, para separar sílabas, para lembrar nomes de cores e letras."
+   - _tela:_ [linha do tempo] régua com 4–5 anos destacada e ícones de rima.
+5. **escola**
+   - "Na escola: leitura lenta e cheia de erros, trocas e omissões de letras na escrita, e compreensão prejudicada porque a energia vai toda para decifrar. Já dificuldade em desenhar letras é mais da coordenação motora."
+   - _tela:_ [tabela comparativa] leitura lenta e trocas × letra feia, com a segunda fora da caixa.
+6. **lei**
+   - "Desde 2021, a Lei 14.254 garante acompanhamento integral a estudantes com dislexia e TDAH, com identificação precoce e apoio na escola."
+   - _tela:_ [cartão de lei] "Lei 14.254/2021" com uma mochila.
+7. **pergunta**
+   - "Pergunta-relâmpago: uma criança de 5 anos que não percebe que 'gato' rima com 'pato' mostra um sinal de quê?"
+   - _tela:_ [pergunta-relâmpago] duas palavras que rimam piscam.
+
+**Resumo:** "Neurobiológica, sem déficit intelectual" · "Núcleo fonológico: letra ↔ som" · "Sinal precoce: rimas" · "Lei 14.254/2021".
+
+**Questões-alvo:** 1076515a-0430-5735-a654-6f2d5cf041d3 · 274863c4-1139-5e62-90f7-06f194f23b94 · 57874c31-9fc8-5e77-93cd-84e965b75aea
+
+> Fonte: Lei 14.254/2021 (planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14254.htm); International Dyslexia Association, definição de 2002; ABD (dislexia.org.br).
+
+---
+
+## VA-1080 · Exames audiológicos objetivos: timpanometria, emissões e P300
+`exames-audiologicos-objetivos`
+<!-- fila n=945 -->
+Fonoaudiologia: audiologia · 5 questões · fila nº 945
+
+1. **objetivo**
+   - "Exame objetivo é aquele em que o paciente não precisa responder. A máquina mede a resposta do corpo. Serve para bebês, crianças pequenas e quem não colabora."
+   - _tela:_ [classificação em caixas] bebê dormindo com fones e um monitor.
+2. **timpano**
+   - "A timpanometria mede como o tímpano e os ossinhos se movem quando a pressão no ouvido muda. O desenho é uma curva."
+   - _tela:_ [contador] curva timpanométrica se desenhando.
+3. **curvas**
+   - "Curva A, com pico no centro: normal. B, plana, sem pico: sugere líquido atrás do tímpano. C, com pico deslocado para pressão negativa: tuba auditiva que não ventila bem. Ar e Ad são picos baixos ou altos demais."
+   - _tela:_ [tabela comparativa] três curvas lado a lado: pico central, linha reta, pico à esquerda.
+4. **emissoes**
+   - "As emissões otoacústicas captam o eco que as células ciliadas externas da cóclea produzem. Se o eco existe, essas células funcionam."
+   - _tela:_ [fluxograma] som entra, cóclea devolve um eco pequeno.
+5. **p300**
+   - "O P300 é um potencial de longa latência. Ele aparece quando a pessoa percebe um som diferente no meio de sons repetidos. Exige atenção e memória: é o mais cognitivo dos potenciais."
+   - _tela:_ [linha do tempo] sequência de bipes iguais e um diferente, com um pico surgindo depois.
+6. **pergunta**
+   - "Pergunta-relâmpago: uma criança com otite e líquido na orelha média. Que curva se espera?"
+   - _tela:_ [pergunta-relâmpago] as três curvas piscam.
+
+**Resumo:** "Timpanometria: A normal, B líquido, C pressão negativa" · "Emissões: células ciliadas externas" · "P300: longa latência, cognitivo".
+
+**Questões-alvo:** 077c63c5-b3ea-549f-8fd1-364685943db7 · 90b94fc1-7ea7-518b-a4af-639f728c2b6b · aad8e9b6-ef85-5841-90bf-e8b2ea0ff75c
+
+> Fonte: Jerger (1970), classificação das curvas; Conselho Federal de Fonoaudiologia, *Guia de orientação na avaliação audiológica*, vols. 1 e 2. Tema clínico.
