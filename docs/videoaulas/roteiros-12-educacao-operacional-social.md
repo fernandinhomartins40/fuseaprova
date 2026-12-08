@@ -1342,7 +1342,7 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) de
    - "Na avaliação secundária, converse: o que aconteceu, o que sente, se tem doença ou alergia. E observe da cabeça aos pés."
    - _tela:_ **linha do tempo** do atendimento: primária → secundária → equipe chega.
 4. **condutas**
-   - "Desmaio é a perda rápida dos sentidos por falta temporária de sangue no cérebro. Suspeita de hemorragia interna: deite a vítima, afrouxe a roupa, aqueça com cobertor e, se vomitar, vire a cabeça de lado. Nada de comida, bebida ou cigarro."
+   - "Desmaio é a perda rápida dos sentidos por falta temporária de sangue no cérebro. Em qualquer vítima à espera do socorro: mantenha deitada, aquecida e em repouso, sem comida nem bebida, e confira a respiração."
    - _tela:_ **tabela comparativa**: faça ✓ × não faça ✗.
 5. **pergunta**
    - "Pergunta-relâmpago: no acidente de trabalho, o que vem primeiro, o socorro ou a papelada? O socorro."
@@ -1352,3 +1352,262 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) de
 
 > 🎯 Questões-alvo: d06e9b32-cfc4-5f18-a6d5-d8158cac986f, de534b18-f99e-5f83-b26f-d423e3c965b6, e5677374-20e5-5382-aaf4-6441bc4a800d, dd7e550e-f9c8-5c86-b829-0bb57fab1f5e, e7829690-635b-5d2d-b348-48b9eef2b98e
 > ⚖️ Manual de Primeiros Socorros do Ministério da Saúde/Fiocruz; protocolos de suporte básico do SAMU (gov.br/saude). Diferença para o VA-604: aqui, a sequência da avaliação.
+
+---
+
+## VA-651 · Lógica de programação: do algoritmo à orientação a objetos
+`logica-programacao` · Noções de informática · 6 questões · fila n.º 170 · Educação (roxo)
+
+1. **algoritmo**
+   - "Algoritmo é uma sequência lógica de passos para resolver um problema, como uma receita de bolo."
+   - _tela:_ **fluxograma** clássico: início → passo 1 → passo 2 → fim.
+2. **estruturas**
+   - "Três estruturas básicas. Sequência: um passo depois do outro. Condicional, o 'se': tomar decisão. E repetição, o laço: for repete um número de vezes, while repete enquanto a condição for verdadeira."
+   - "O break interrompe o laço."
+   - _tela:_ **classificação em caixas**: sequência, decisão (losango), repetição (seta circular).
+3. **booleana**
+   - "Na lógica booleana: AND só é verdadeiro se os dois forem; OR é verdadeiro se pelo menos um for; NOT inverte. Resolva primeiro o parêntese."
+   - _tela:_ **tabela comparativa** verdade × falso para AND, OR e NOT.
+4. **python**
+   - "Em Python, print mostra algo na tela. Listas são mutáveis: dá para mudar os itens depois de criadas."
+   - _tela:_ tela de código estilizada com print e uma lista mudando.
+5. **objetos**
+   - "Na orientação a objetos, a classe é o molde. Atributos são as características; métodos, as ações. Encapsulamento esconde os detalhes internos e protege os dados."
+   - _tela:_ **pirâmide**: classe no topo → atributos e métodos → objeto.
+
+**Resumo:** "Algoritmo: passos em ordem" · "Sequência, decisão e repetição" · "NOT inverte" · "Atributo: característica".
+
+> 🎯 Questões-alvo: 81b9f1ad-7b6e-5cd1-a439-32bad5b9ca63, 5df6d565-f72c-5375-bea1-851db0ff986d, 7f340cd4-0ad8-582f-b0c1-4da6fbaeb284, 9a1879b7-e16b-5e3d-82b7-a2bf7af28a81, ea38bf42-ab5e-5aef-9ed8-177a9866bbef
+> ⚖️ Conteúdo técnico, sem norma. Apoio: documentação oficial do Python (docs.python.org/pt-br).
+
+---
+
+## VA-652 · Educação especial: do modelo médico à inclusão
+`educacao-saude-trabalho-intersetorial` · Educação especial inclusiva · 6 questões · fila n.º 174 · Educação (roxo)
+
+1. **modelos**
+   - "Por muito tempo, valeu o modelo médico: a deficiência era um problema da pessoa, a ser tratado, e o caminho era a separação em instituições especiais."
+   - "Hoje vale o modelo social: deficiência é o encontro de um impedimento com as barreiras do ambiente. O foco passa a ser tirar as barreiras."
+   - _tela:_ **linha do tempo**: segregação → integração → inclusão, com a escola comum no fim.
+2. **lei**
+   - "A Lei Brasileira de Inclusão, de 2015, traz essa ideia: a pessoa com deficiência tem impedimento de longo prazo que, com diversas barreiras, pode obstruir a sua participação plena."
+   - _tela:_ **cartão de lei** "Lei 13.146/2015 · art. 2º", com "barreiras" destacada.
+3. **tecnologia-assistiva**
+   - "Tecnologia assistiva são recursos, estratégias e serviços que dão autonomia e acesso ao currículo: lupa, prancha de comunicação, software leitor de tela. E não é só para deficiência física."
+   - _tela:_ **classificação em caixas** com objetos de tecnologia assistiva.
+4. **intersetorial**
+   - "Educação e saúde trabalham juntas, cada uma no seu papel. O atendimento clínico não substitui o trabalho pedagógico, e a prevenção junta escola, saúde e assistência para reduzir fatores de risco."
+   - _tela:_ **fluxograma**: escola ⇄ unidade de saúde ⇄ assistência social, com o aluno no centro.
+5. **autonomia**
+   - "O objetivo final é a autonomia: experiências que ensinem a decidir e a viver de forma independente, com o apoio que for preciso."
+   - _tela:_ **pergunta-relâmpago**: "autonomia = tirar o apoio?" → "não".
+
+**Resumo:** "Do modelo médico ao social" · "Deficiência + barreira" · "Tecnologia assistiva amplia o acesso" · "Saúde não substitui a escola".
+
+> 🎯 Questões-alvo: 448f50c4-9d64-579c-9858-97e006de6fa7, 47cea63d-a8eb-5880-94a4-26cdbb45709d, 8d781b06-3887-5661-9082-047a477dfa9a, ed19671c-6d2a-552c-a7b3-4f188cee6f2c, eea0f2f8-fa42-51b0-a0e6-2f3eb90a24e8
+> ⚖️ Lei 13.146/2015 (LBI), arts. 2º e 3º, III; Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva (MEC, 2008); Decreto 6.286/2007 (Programa Saúde na Escola). Fontes: planalto.gov.br; portal.mec.gov.br.
+> Slug mantido da fila, embora o tema seja mais amplo que "intersetorial".
+
+---
+
+## VA-653 · BNCC: competências, habilidades e o código de cada habilidade
+`bncc-competencias-organizacao` · BNCC (Base Nacional Comum Curricular) · 6 questões · fila n.º 175 · Educação (roxo)
+
+1. **competencia**
+   - "Na BNCC, competência não é decorar nem é sinônimo de objetivo. É mobilizar, de forma integrada, conhecimentos, habilidades, atitudes e valores."
+   - _tela:_ **fluxograma**: quatro peças se encaixando numa só.
+2. **nao-substitui**
+   - "As competências não substituem os conhecimentos acumulados pela humanidade. Elas usam esses conhecimentos, e atravessam todo o currículo, não um componente só."
+   - _tela:_ **tabela comparativa**: "substitui conteúdo" ✗ × "mobiliza conteúdo" ✓.
+3. **organizacao**
+   - "A organização vai do geral ao específico: dez competências gerais, competências das áreas, dos componentes e, por fim, as habilidades, que são as aprendizagens de cada ano."
+   - _tela:_ **pirâmide** de quatro níveis.
+4. **codigo**
+   - "Cada habilidade tem um código. Por exemplo, EF01LP01: EF é Ensino Fundamental, 01 é o primeiro ano, LP é Língua Portuguesa, e o último número é a ordem da habilidade."
+   - _tela:_ **classificação em caixas**: o código se separando em quatro blocos coloridos.
+5. **sistemas**
+   - "A BNCC diz o que é essencial; os sistemas e as escolas decidem como ensinar, conforme a sua realidade."
+   - _tela:_ **mapa** do Brasil com currículos diferentes saindo da mesma base.
+
+**Resumo:** "Competência: conhecimento em ação" · "Gerais → área → componente → habilidade" · "EF01LP01: etapa, ano, componente, ordem".
+
+> 🎯 Questões-alvo: 4c334cbc-40b7-5e25-9c2a-64874cf9d237, 30d81a69-d455-5e55-8caa-24ebe37ab696, 1fa64352-f283-577f-bc34-072b2f32d787, 2c780f15-59ec-5c23-ace3-033eba029a31, 28bd1320-a9ed-5cdc-8d17-3cf6c5781316
+> ⚖️ BNCC, Introdução e "A estrutura da BNCC" (código alfanumérico das habilidades). Fonte: basenacionalcomum.mec.gov.br. Diferença para o VA-636: aqui, o conceito e a estrutura; lá, a lista das dez.
+
+---
+
+## VA-654 · Espanhol: subjuntivo, pretérito perfecto e outras classes
+`tempos-modos-verbais-espanhol` · Língua espanhola · 6 questões · fila n.º 176 · Educação (roxo)
+
+1. **subjuntivo**
+   - "Depois de 'que' com sentido de desejo ou pedido, o espanhol usa o presente do subjuntivo: 'que se termine', 'que se escriba'. Verbo em ar vira e; verbo em er e ir vira a."
+   - _tela:_ **tabela comparativa**: indicativo × subjuntivo, com a vogal trocando de cor.
+2. **perfecto**
+   - "Haber no presente mais particípio forma o pretérito perfecto compuesto do indicativo: 'he ido', 'ha aumentado'. É a ação passada ligada ao presente."
+   - _tela:_ **linha do tempo** com a ação passada e uma seta até o "hoy".
+3. **infinitivo**
+   - "O infinitivo pode fazer papel de substantivo. Em 'Leer es bueno', o infinitivo é o sujeito."
+   - _tela:_ **classificação em caixas**: a frase separada em sujeito e predicado.
+4. **classes**
+   - "Hacia, entre, desde e hasta são preposições. E advérbios de dúvida: quizás, tal vez, acaso e a lo mejor."
+   - _tela:_ **classificação em caixas**: preposições × advérbios de dúvida.
+5. **pergunta**
+   - "Pergunta-relâmpago: 'tal vez' expressa certeza ou dúvida? Dúvida."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Que + desejo → subjuntivo" · "Haber + particípio = perfecto compuesto" · "Quizás, tal vez: dúvida".
+
+> 🎯 Questões-alvo: 855a2f67-af00-5ed8-903f-14fda1c1f85b, be6174fe-2a96-59d5-b698-2e2959627e23, c00c6764-9756-5868-9839-ddd54380eb8e, ebbcf538-a55f-5aaf-ab43-713168de0d2c, ef6b976a-d4d5-513b-80cc-6878a4af1895
+> ⚖️ Conteúdo gramatical, sem norma. Apoio: RAE (rae.es). Exemplos autorais, sem letra de música. Conferir a pronúncia espanhola da voz.
+
+---
+
+## VA-655 · Estado de choque: tipos, sinais e o que fazer
+`tipos-choque-suas-causas` · Primeiros socorros · 13 questões · fila n.º 187 · Operacional (laranja)
+
+1. **o-que-e**
+   - "Choque é quando o sangue não chega direito aos órgãos. Pode aparecer depois de hemorragia, queimadura grave, esmagamento, choque elétrico, envenenamento, infarto ou dor muito forte."
+   - _tela:_ **fluxograma**: causa → pouco sangue nos órgãos → choque.
+2. **tipos**
+   - "O tipo depende da causa. Hipovolêmico ou hemorrágico: perda de sangue ou de líquidos. Cardiogênico: o coração não bombeia direito."
+   - "Anafilático: reação alérgica grave. Neurogênico: lesão no sistema nervoso. Séptico: infecção."
+   - _tela:_ **classificação em caixas**: cinco caixas com ícone da causa.
+3. **sinais**
+   - "Sinais: pele fria, pálida e pegajosa, suor frio, pulso rápido e fraco, respiração rápida, sede, fraqueza e confusão."
+   - _tela:_ **contador** de pulso acelerando e termômetro descendo.
+4. **conduta**
+   - "O que fazer: chamar o 192, deitar a vítima, manter aquecida com um cobertor e não dar nada para beber. Se não houver trauma, as pernas podem ficar um pouco elevadas."
+   - _tela:_ **tabela comparativa**: faça ✓ × não faça ✗.
+5. **desmaio**
+   - "E o desmaio é diferente: é uma perda rápida e passageira dos sentidos, com fraqueza, tontura e palidez. Mas na dúvida, trate como urgência."
+   - _tela:_ **pergunta-relâmpago**: "choque ou desmaio?" com as duas imagens.
+
+**Resumo:** "Hipovolêmico: perda de sangue" · "Cardiogênico: coração · anafilático: alergia" · "Pele fria e pulso rápido" · "Deitar, aquecer, nada de beber".
+
+> 🎯 Questões-alvo: 97570788-82bb-5867-bae3-a4e3a1f72246, cd1baf99-fef6-54c3-8a6f-5ce8b3ea0b3b, ce54571d-e688-5122-b672-964ca07a4716, e49bc227-bf5f-5493-8fa6-2d29097703a7, f23af0c7-382b-5040-905b-b687b27d646f
+> ⚖️ Manual de Primeiros Socorros do Ministério da Saúde/Fiocruz; protocolos de suporte básico do SAMU 192 (gov.br/saude).
+
+---
+
+## VA-656 · Autonomia docente com fundamento
+`autonomia-docente-com-fundamento` · Didática e avaliação · 5 questões · fila n.º 201 · Educação (roxo)
+
+1. **lei**
+   - "A autonomia do professor tem base na lei: liberdade de aprender, ensinar e pesquisar, e pluralismo de ideias e de concepções pedagógicas."
+   - _tela:_ **cartão de lei** com a CF, art. 206, II e III, e a LDB, art. 3º, II e III.
+2. **com-fundamento**
+   - "Mas autonomia não é fazer de qualquer jeito. A prática precisa de fundamento: currículo, PPP, objetivos claros e planejamento."
+   - _tela:_ **pirâmide**: fundamentos na base (lei, currículo, PPP) → planejamento → escolhas do professor no topo.
+3. **dois-extremos**
+   - "Dois extremos errados: o professor que ignora as normas e o gestor que impõe tudo e tira toda a escolha do professor."
+   - _tela:_ **tabela comparativa**: "sem regra nenhuma" ✗ × "tudo imposto" ✗ × "autonomia fundamentada" ✓.
+4. **didatica**
+   - "Por isso a Didática não é só aplicar técnicas. Ensinar é um processo criativo e crítico, que exige reflexão e intenção. Nenhuma prática é neutra."
+   - _tela:_ **fluxograma**: refletir → planejar → agir → refletir.
+
+**Resumo:** "Liberdade de ensinar e pluralismo" · "Autonomia com fundamento" · "Nenhuma prática é neutra".
+
+> 🎯 Questões-alvo: 31817ea7-5ae7-5d9a-927e-65e8b695c8b7, 5c1c7fe0-e8da-584c-bdf9-e03db3593730, 5d071f7c-e809-5f16-994c-41b54effd89b, 60b4b0d2-902f-516d-a920-e47ddcd9f9cf, ce0233ff-dcad-5186-b971-76e339ed5026
+> ⚖️ CF, art. 206, II e III; LDB, art. 3º, II e III. Fonte: planalto.gov.br.
+
+---
+
+## VA-657 · Onde o pedagogo atua: dentro e fora da escola
+`espacos-nao-escolares-atuacao-pedagogo` · Didática e avaliação · 5 questões · fila n.º 202 · Educação (roxo)
+
+1. **escola**
+   - "Na escola, o pedagogo atua na docência, na gestão, na coordenação pedagógica, na orientação e no planejamento."
+   - _tela:_ **classificação em caixas**: cinco funções dentro de um prédio escolar.
+2. **fora**
+   - "Fora dela, nos espaços não escolares: hospitais, empresas, ONGs, projetos sociais, assistência social, sistema prisional, museus e editoras."
+   - _tela:_ **mapa** da cidade com ícones de cada espaço acendendo.
+3. **tres-educacoes**
+   - "Formal é a da escola, com currículo e certificado. Não formal é organizada, mas fora da escola, como num projeto social. Informal acontece na vida, na família e na convivência."
+   - _tela:_ **tabela comparativa** de três colunas.
+4. **educacao-social**
+   - "Educação social é a atuação pedagógica em programas e projetos sociais. Não é o mesmo que educação do campo nem tarefa da escola para indisciplina."
+   - _tela:_ **pergunta-relâmpago**: "educação social = educação do campo?" → "não".
+5. **trabalho**
+   - "E educação e trabalho se ligam: a educação forma os sujeitos que produzem, mas não existe só para o mercado."
+   - _tela:_ **fluxograma**: educação ⇄ trabalho, com "cidadania" no meio.
+
+**Resumo:** "Pedagogo: dentro e fora da escola" · "Formal, não formal e informal" · "Educação social: programas e projetos".
+
+> 🎯 Questões-alvo: 09ed8dad-62ac-5bc0-9962-7cfdbee2a6ec, 31e93579-8cc5-5ac9-b53f-26d6b4f41b5c, 77c36bbc-e21b-585b-b054-62c5e40416c8, 97925d1d-a876-5a09-b010-ea6891447bdf, b4dac48a-ba8f-55cc-9781-980cb6d35f59
+> ⚖️ Resolução CNE/CP 1/2006 (DCN do curso de Pedagogia), arts. 4º e 5º (atuação em espaços escolares e não escolares). Fonte: portal.mec.gov.br.
+
+---
+
+## VA-658 · Tendências pedagógicas: o que cada uma valoriza
+`tendencias-pedagogicas-que-cada-uma` · Didática e avaliação · 5 questões · fila n.º 203 · Educação (roxo)
+
+1. **tradicional**
+   - "Tradicional: o centro é o professor e o conteúdo pronto. O aluno recebe e reproduz. Em Arte, por exemplo, avalia precisão, capricho e cópia do modelo."
+   - _tela:_ **tabela comparativa** que se monta, linha "tradicional": centro, método, avaliação.
+2. **escola-nova**
+   - "Escola Nova: o centro é o aluno. Métodos ativos, experiência e o lema 'aprender a aprender'."
+   - _tela:_ a tabela ganha a linha "Escola Nova".
+3. **tecnicista-humanista**
+   - "Tecnicista: técnica, eficiência e objetivos medidos. Humanista: a pessoa inteira, com o professor como facilitador."
+   - _tela:_ mais duas linhas na tabela.
+4. **critica**
+   - "Sociocultural ou libertadora: diálogo e a realidade do aluno, como em Freire. Histórico-crítica: o conteúdo científico ligado à prática social, com sistematização coletiva do conhecimento."
+   - _tela:_ as últimas linhas completam a tabela.
+5. **mizukami**
+   - "Mizukami organiza o ensino em cinco abordagens: tradicional, comportamentalista, humanista, cognitivista e sociocultural."
+   - _tela:_ **classificação em caixas**: cinco caixas numeradas; **pergunta-relâmpago** "aprender a aprender?" → "Escola Nova".
+
+**Resumo:** "Tradicional: conteúdo · Escola Nova: aluno" · "Tecnicista: técnica" · "Críticas: realidade e transformação".
+
+> 🎯 Questões-alvo: 1ab724d3-ab29-5393-a017-fb2077970091, 6785e4c1-2b83-575e-a602-73cd1768eb2c, 9cbe3b68-2519-51fe-8a63-3e5071cda407, db694f1a-4858-568c-9155-6a93860769f0, e0e20a44-4d0c-5361-9a82-0c7ed1c87d7b
+> ⚖️ Tema teórico, sem norma. Autores: Mizukami, Ensino: as abordagens do processo; Libâneo; Saviani. Diferença para o VA-639: lá, a classificação; aqui, o que cada uma valoriza.
+
+---
+
+## VA-659 · Altas habilidades ou superdotação e o AEE
+`altas-habilidades-ou-superdotacao` · Educação especial inclusiva · 5 questões · fila n.º 204 · Educação (roxo)
+
+1. **publico**
+   - "A educação especial é uma modalidade, oferecida de preferência na rede regular, para três públicos: estudantes com deficiência, com transtornos globais do desenvolvimento e com altas habilidades ou superdotação."
+   - _tela:_ **classificação em caixas**: três caixas sob a faixa "educação especial".
+2. **transversal**
+   - "Desde a política de 2008, ela é transversal: atravessa todos os níveis, etapas e modalidades. Não é uma escola à parte."
+   - _tela:_ **pirâmide** das etapas com uma faixa vertical cortando todas.
+3. **aee**
+   - "O Atendimento Educacional Especializado complementa ou suplementa a formação, e não substitui a sala comum. Acontece de preferência na sala de recursos multifuncionais, no contraturno."
+   - _tela:_ **fluxograma**: sala comum (manhã) + sala de recursos (tarde).
+4. **superdotacao**
+   - "Para quem tem altas habilidades, o AEE é suplementar: enriquecimento curricular, aprofundamento e desafios. A LDB também permite a aceleração dos estudos."
+   - "Sem estímulo, esse aluno pode se desmotivar."
+   - _tela:_ **tabela comparativa**: complementar (deficiência e TGD) × suplementar (altas habilidades).
+
+**Resumo:** "Três públicos da educação especial" · "Preferencialmente na rede regular" · "AEE complementa ou suplementa" · "Altas habilidades: enriquecimento".
+
+> 🎯 Questões-alvo: 13382f9e-d8af-52ff-ae5a-1ded771544f0, 52f71ad2-d7eb-5db7-9e1a-38daf9b6286e, a29e5855-ff72-574f-81c6-e8a0919eac2c, ced56fdf-f7c0-5e40-b2c5-a74bf63bdfa8, e49b2df4-7849-5479-a558-d4de3e9e49d9
+> ⚖️ LDB, arts. 58 e 59, II (Lei 12.796/2013); Decreto 7.611/2011, art. 2º; Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva (2008). Fontes: planalto.gov.br; portal.mec.gov.br.
+
+---
+
+## VA-660 · O conceito amplo de educação na LDB
+`conceito-amplo-educacao-ldb` · LDB (Lei 9.394/1996) · 5 questões · fila n.º 205 · Educação (roxo)
+
+1. **artigo-1**
+   - "O artigo 1º da LDB começa largo: a educação abrange os processos formativos da vida familiar, da convivência humana, do trabalho, das instituições de ensino e pesquisa, dos movimentos sociais e das manifestações culturais."
+   - _tela:_ **mapa** de uma cidade com seis lugares acendendo: casa, praça, trabalho, escola, associação e festa.
+2. **escolar**
+   - "Mas a LDB disciplina só a educação escolar, a que acontece nas instituições de ensino. E essa deve se vincular ao mundo do trabalho e à prática social."
+   - _tela:_ **pirâmide** invertida: educação ampla → educação escolar (o foco da lei).
+3. **finalidade**
+   - "O artigo 2º diz que a educação é dever da família e do Estado, e busca o pleno desenvolvimento do educando, o preparo para a cidadania e a qualificação para o trabalho."
+   - _tela:_ **cartão de lei** com o art. 2º.
+4. **numero**
+   - "E o número da lei: 9.394, de 20 de dezembro de 1996. Não confunda com o ECA, que é 8.069, de 1990."
+   - _tela:_ **tabela comparativa** LDB × ECA.
+5. **pergunta**
+   - "Pergunta-relâmpago: aprender numa associação de bairro é educação para a LDB? Sim, no sentido amplo do artigo 1º."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Educação acontece em todo lugar" · "A LDB regula a escolar" · "Lei 9.394/1996".
+
+> 🎯 Questões-alvo: f145bad3-cacd-5b85-94a6-2e4b6674c5dc, fcff50fb-17ee-59a3-827a-97efb5b8d7c6, 06af71ba-ac7c-5960-8fa5-5c6889f64aae, 09c7a23e-8df8-59e6-914b-49d39225d638, 36d11b1b-dc7b-56b6-8653-fd035f4d95c6
+> ⚖️ LDB, arts. 1º e 2º. Fonte: planalto.gov.br, conferido em 08/12/2026.
