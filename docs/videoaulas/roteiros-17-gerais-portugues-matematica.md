@@ -670,3 +670,333 @@ Itens da [fila-videos.json](../plano-conteudo/fila-videos.json) com área "Geral
 > Fonte: KOCH, Ingedore; ELIAS, Vanda. *Ler e compreender os sentidos do texto*. Contexto; FIORIN, José Luiz; SAVIOLI, Francisco Platão. *Para entender o texto*. Ática.
 
 ---
+
+## VA-2521 · Pontos que mais caem: Meio ambiente 1 (clima, biomas e parques)
+`pontos-meio-ambiente-1` · Meio ambiente · 8 questões · lote 0
+<!-- fila n=322 -->
+
+0. **abertura**
+   - "Clima, biomas e áreas protegidas: seis pontos de meio ambiente que caem em prova."
+   - _tela:_ **mapa animado** do Brasil verde com seis ícones.
+1. **el-nino-la-nina**
+   - "El Niño é o aquecimento anormal das águas do Oceano Pacífico perto da linha do Equador. No Brasil, costuma trazer chuva forte no Sul e seca no Norte e no Nordeste."
+   - "La Niña é o contrário: o Pacífico esfria, e os efeitos se invertem, com mais risco de estiagem no Sul."
+   - _tela:_ **mapa animado** do Pacífico ficando vermelho, e setas sobre o Brasil: nuvens de chuva no Sul, sol forte no Norte. Fala 2: o Pacífico fica azul e os ícones trocam de lugar.
+2. **biomas**
+   - "O Brasil tem seis biomas: Amazônia, Cerrado, Caatinga, Mata Atlântica, Pantanal e Pampa. A Mata Atlântica, que cobre quase todo o Paraná, é um dos mais ameaçados: restam pequenos pedaços da floresta original."
+   - _tela:_ **mapa animado** com os seis biomas coloridos um a um; a Mata Atlântica pisca com o selo "mais ameaçado".
+3. **parques-nacionais**
+   - "Parque nacional é a unidade de conservação federal mais conhecida. No Paraná, o mais famoso é o Parque Nacional do Iguaçu, com as Cataratas, no extremo oeste. Fora do estado: Lençóis Maranhenses no Maranhão, Serra da Capivara no Piauí, Tijuca no Rio e São Joaquim em Santa Catarina."
+   - "Em 2024, os Lençóis Maranhenses viraram Patrimônio Natural da Humanidade pela Unesco."
+   - _tela:_ **mapa animado** com pinos dos parques, cada um com o estado. Fala 2: **cartão** "Unesco · julho de 2024" sobre as dunas.
+4. **araucaria-perobas**
+   - "A floresta com araucárias, chamada Floresta Ombrófila Mista, quase sumiu. Para protegê-la, foram criadas unidades no Paraná, e no noroeste do estado fica a Reserva Biológica das Perobas, federal, criada em 2006. ⚖️"
+   - _tela:_ **classificação em caixas** de tipos de unidade (parque, reserva biológica, estação ecológica) com a araucária na caixa "reserva biológica".
+5. **yanomami**
+   - "Em 2023, veio a público uma crise humanitária na Terra Indígena Yanomami, em Roraima: fome, malária e rios contaminados por mercúrio, usado pelo garimpo ilegal de ouro."
+   - _tela:_ **fluxograma**: garimpo ilegal → mercúrio no rio → peixe contaminado → saúde das aldeias, com o mapa de Roraima ao fundo.
+
+**Resumo:** "El Niño: chuva no Sul, seca no Norte" · "Seis biomas; Mata Atlântica ameaçada" · "Iguaçu no Paraná, Lençóis no Maranhão".
+
+> Questões-alvo: 4234dc99-19fc-5e83-8fac-e295d807c70b, 3676d66a-bec7-50ed-a686-c0d5ac080738, 42583d80-0d8b-5ba0-8e9d-0dfeb7623ccf, 5bc14083-e8b9-5979-abfa-4a9c84d909b4, 91db07f0-d47a-5fa6-92e7-cc92edf1f359, bf23cf5f-570b-578a-8f42-162d1918edb6, c21925f6-970b-5684-9862-35b36971f257, c596c1d8-cede-5d89-846d-3d5159fa40f9
+> Fonte: INPE/CPTEC (El Niño e La Niña); IBGE, Biomas (2019); ICMBio (gov.br/icmbio, parques e reservas); Unesco (whc.unesco.org, Lençóis Maranhenses, 2024); Agência Brasil (emergência Yanomami, janeiro de 2023). ⚖️ Ano de criação da Rebio das Perobas.
+
+---
+
+## VA-2522 · Pontos que mais caem: Operações e problemas 5 (consumo, unitário e lucro)
+`pontos-operacoes-problemas-5` · Operações e problemas · 8 questões · lote 0
+<!-- fila n=323 -->
+
+0. **abertura**
+   - "Seis problemas do dia a dia que se resolvem com as quatro operações. A chave é saber qual conta fazer."
+   - _tela:_ **cartões** com os seis tópicos e os sinais +, −, ×, ÷.
+1. **consumo-acumulado**
+   - "Consumo por dia, de vários, por vários dias: multiplique tudo. 20 animais comem 300 gramas cada por dia. Por dia são 6 mil gramas, 6 quilos. Em 30 dias, 180 quilos."
+   - "Atenção à unidade: gramas viram quilos dividindo por mil."
+   - _tela:_ **fluxograma**: 300 g × 20 = 6.000 g → ÷ 1.000 = 6 kg → × 30 = 180 kg.
+2. **combustivel**
+   - "Combustível: divida a distância pelo rendimento. Um carro faz 5 quilômetros por litro e vai a uma cidade a 200 quilômetros, ida e volta. São 400 quilômetros: 400 dividido por 5, 80 litros. A 6 reais o litro, 480 reais."
+   - "O erro comum é esquecer a volta."
+   - _tela:_ **mapa** com duas cidades e uma seta indo e outra voltando; **contador** 400 km → 80 L → R$ 480. Fala 2: a seta de volta pisca.
+3. **valor-unitario**
+   - "Valor unitário é o total dividido pela quantidade. 48 cadernos por 2.400 reais: 50 reais cada. E quantas voltas de 500 metros dá uma corrida de 3 mil? 3.000 dividido por 500, 6 voltas."
+   - _tela:_ **contador**: 2.400 ÷ 48 = 50. Fala 2: pista de corrida com 6 voltas marcadas.
+4. **numero-de-pessoas**
+   - "Para descobrir quantas pessoas: total dividido pelo valor de cada uma. Uma conta de 900 reais, 45 por pessoa: 20 pessoas. Com esse número, você calcula qualquer outro gasto do grupo."
+   - _tela:_ **pessoas em grade**: 20 bonecos aparecendo enquanto 900 ÷ 45 se resolve.
+5. **comparar-lucros**
+   - "Para comparar pedidos, calcule o lucro de cada um. Lucro de 100 por banco e 250 por mesa. Pedido 1: 5 bancos e 2 mesas, 500 mais 500, mil. Pedido 2: 3 bancos e 3 mesas, 300 mais 750, 1.050. O segundo dá mais."
+   - _tela:_ **tabela comparativa** pedido × conta × lucro, com o maior lucro acendendo.
+6. **lucro-por-unidade**
+   - "Lucro por unidade é preço de venda menos custo. Compra a 2 e vende a 5: lucro de 3 por unidade. Para lucrar 90, precisa vender 90 dividido por 3, 30 unidades."
+   - _tela:_ **fluxograma**: venda 5 − custo 2 = 3 → 90 ÷ 3 = 30.
+
+**Resumo:** "Por dia, por cabeça, por dias: multiplica" · "Ida e volta conta duas vezes" · "Lucro por unidade = venda − custo".
+
+> Questões-alvo: c21e6499-c024-51e5-97e0-76dab87e3bbc, db94c570-5468-5e3a-a5e0-9b4477310b6e, e4e7e665-2c20-53f9-b2f9-3d428a5a831f, 5cf32539-4ead-5d2b-92ae-d375a6b9bb0d, 7182d32c-e667-555f-8ab4-30014f10242c, 3b98b19a-7092-56fd-9b3e-5e565c4bbb40, 4a51279a-3f9b-5ad2-9eb4-1d4d5366827f, d4124c21-651d-5f34-989a-5e24f7e03ac3
+> Fonte: exemplos autorais, números conferidos (300 × 20 × 30 = 180.000 g = 180 kg; 400 ÷ 5 × 6 = 480; 2.400 ÷ 48 = 50; 3.000 ÷ 500 = 6; 900 ÷ 45 = 20; 500 + 500 = 1.000 e 300 + 750 = 1.050; 90 ÷ 3 = 30).
+
+---
+
+## VA-2523 · Pontos que mais caem: Política e economia 2 (STF, Fazenda e Mercosul)
+`pontos-politica-economia-2` · Política e economia · 8 questões · lote 0
+<!-- fila n=324 -->
+
+0. **abertura**
+   - "Quem é quem na política e nos acordos do Brasil. Seis pontos, só com fatos."
+   - _tela:_ **cartões** com os seis tópicos sobre fundo de Praça dos Três Poderes estilizada.
+1. **stf-escolha**
+   - "O Supremo Tribunal Federal tem 11 ministros. O presidente da República indica, o Senado sabatina e precisa aprovar por maioria absoluta, 41 votos dos 81 senadores."
+   - "Em abril de 2026 aconteceu algo raro: o Senado rejeitou um indicado, Jorge Messias, para a vaga de Luís Roberto Barroso. Não acontecia desde 1894."
+   - _tela:_ **fluxograma**: presidente indica → CCJ sabatina → plenário vota (41 de 81) → nomeação. Fala 2: o último passo fica vermelho, com "29/04/2026" e "1894" numa **linha do tempo** curta.
+2. **stf-ministros**
+   - "Depois dos ataques às sedes dos Três Poderes, em 8 de janeiro de 2023, o ministro Alexandre de Moraes conduziu as decisões para desfazer acampamentos e investigar financiadores."
+   - _tela:_ **linha do tempo** com "08/01/2023" e ícones de prédio, martelo e lupa.
+3. **ex-presidentes**
+   - "Fernando Collor, que sofreu impeachment em 1992, foi condenado pelo STF em 2023 por corrupção passiva e lavagem de dinheiro. Foi preso em 2025 e depois passou para a prisão domiciliar."
+   - _tela:_ **linha do tempo** de Collor: 1990 posse → 1992 afastamento → 2023 condenação → 2025 prisão e domiciliar.
+4. **ministros-fazenda**
+   - "No governo iniciado em 2023, o Ministério da Economia voltou a se chamar Ministério da Fazenda. O ministro foi Fernando Haddad, ex-prefeito de São Paulo e ex-ministro da Educação. ⚖️ No governo anterior, o ministro da Economia era Paulo Guedes."
+   - _tela:_ **tabela comparativa**: governo × nome do ministério × ministro, montando em duas linhas.
+5. **vizinhos**
+   - "Na Argentina, o presidente é Javier Milei, desde dezembro de 2023. Houve casos de brasileiros barrados em aeroportos argentinos sob a suspeita de serem 'falsos turistas'."
+   - _tela:_ **mapa animado** da América do Sul com a Argentina em destaque e um avião sendo parado no portão.
+6. **mercosul**
+   - "O Mercosul reúne Brasil, Argentina, Paraguai, Uruguai e, desde 2024, a Bolívia. Depois de mais de 25 anos de negociação, o acordo com a União Europeia foi assinado em janeiro de 2026, em Assunção. O Congresso brasileiro aprovou em março, e a parte comercial passou a valer de forma provisória."
+   - "Antes, em 2025, o bloco já tinha fechado acordo com a EFTA, a associação de Suíça, Noruega, Islândia e Liechtenstein. ⚖️"
+   - _tela:_ **mapa animado** com os países do Mercosul e uma linha até a Europa; **linha do tempo** 1999 (início) → 17/01/2026 (assinatura) → 03/2026 (Congresso). Fala 2: a linha ganha um ramo até os quatro países da EFTA.
+
+**Resumo:** "STF: presidente indica, Senado aprova com 41" · "Messias rejeitado em 2026" · "Mercosul–UE assinado em 2026".
+
+> Questões-alvo: df60124d-a6b1-5a7f-8557-c78db8ba5e3f, 0a7dbf1a-8e13-58bf-b4ed-d7dc37cf69ec, 42e08ad5-0339-5349-a170-9553cd11fbc5, f0f5040d-4b81-52bc-a4c3-bc04c12251c5, f99f5fcd-5367-5ddc-9944-4dea67743e30, 0cfe64aa-ecb4-590f-b98b-7aeec6e6ec46, 2e1f0572-181a-5817-8a17-e0d1899b60c5, ab3ce6c9-e4d6-537d-8d4e-ecb12d0d4403
+> Fonte: Agência Senado (senado.leg.br/noticias, 29/04/2026: rejeição de Jorge Messias, 42 votos contra); Constituição Federal, arts. 101 e 52, III, a; gov.br/siscomex, acordo Mercosul–União Europeia (assinado em 17/01/2026); agenciagov.ebc.com.br, comunicado conjunto da assinatura. ⚖️ Conferir se Haddad continua no cargo na data da gravação e a data de assinatura do acordo com a EFTA (gov.br/mdic).
+
+---
+
+## VA-2524 · Pontos que mais caem: participação popular, servidor e usinas do Iguaçu
+`pontos-realidade-municipal-7` · Realidade municipal · 8 questões · lote 0
+<!-- fila n=325 -->
+
+0. **abertura**
+   - "Três assuntos que toda Lei Orgânica e todo estatuto repetem, e um de geografia do Paraná."
+   - _tela:_ **cartões** com os quatro tópicos.
+1. **plebiscito-referendo**
+   - "O povo decide de três jeitos diretos. Plebiscito é a consulta antes: primeiro o povo diz sim ou não, depois se faz a lei. Referendo é depois: a lei já existe e o povo confirma ou rejeita."
+   - "E a iniciativa popular é quando os próprios cidadãos apresentam um projeto de lei, com assinaturas."
+   - "Para mudar os limites de um município, a Constituição exige plebiscito com a população interessada antes da lei estadual."
+   - _tela:_ **linha do tempo** com a lei no meio: plebiscito à esquerda (antes), referendo à direita (depois). Fala 2: uma pilha de assinaturas vira um projeto. Fala 3: mapa de dois municípios com a linha de divisa piscando e uma urna.
+2. **jornada**
+   - "A Constituição limita a jornada a 8 horas por dia e 44 por semana. Cada estatuto de servidor pode fixar um limite menor, e muitos municípios usam 40 horas semanais, com regras próprias para plantão e revezamento."
+   - _tela:_ **contador** semanal: 44 h (teto da Constituição) e uma barra menor "estatuto local", com ⚖️ "confira o seu estatuto".
+3. **perda-do-cargo**
+   - "O servidor estável, depois de 3 anos de exercício, só perde o cargo em casos previstos: sentença judicial transitada em julgado, processo administrativo com ampla defesa, ou avaliação periódica de desempenho, na forma de lei complementar."
+   - "Há ainda um quarto caso, mais raro: corte de pessoal quando a despesa passa do limite da Lei de Responsabilidade Fiscal."
+   - _tela:_ **cartão de lei** "CF, art. 41, § 1º" com os três incisos acendendo; Fala 2: um quarto cartão "art. 169, § 4º" entra ao lado.
+4. **usinas-do-iguacu**
+   - "O rio Iguaçu corta o Paraná de leste a oeste e tem uma escada de usinas: Foz do Areia, Segredo, Salto Santiago, Salto Osório, Salto Caxias e Baixo Iguaçu. Os lagos dessas usinas viraram praias de água doce em várias cidades."
+   - "Itaipu não está no Iguaçu: está no rio Paraná. E Belo Monte fica no Pará."
+   - _tela:_ **mapa animado** do rio Iguaçu com as usinas surgindo como degraus de leste a oeste e um guarda-sol num dos lagos. Fala 2: Itaipu aparece no rio Paraná, fora da linha do Iguaçu.
+
+**Resumo:** "Plebiscito antes, referendo depois" · "Estável perde o cargo em casos da Constituição" · "Itaipu é no rio Paraná".
+
+> Questões-alvo (conceito): 5e339985-6977-52a6-992d-acf0d8d870a9, bfd2a719-eae3-5739-812f-d2c71ff2db5a, ce8cb512-211b-50d5-beb0-4f5103936422, deea33e9-88e7-5402-8efb-e93801143d80, 6edb67ef-33ca-53e7-a6df-7e61aa5fb903, 23a01778-ffea-543d-b294-27193c671bbd, 35eb3f1a-e9ae-5ca4-9118-331619c0d275. A de Porto Amazonas está em [Fora de vídeo](#fora-de-vídeo).
+> Fonte: Constituição Federal, arts. 7º, XIII; 14; 18, § 4º; 39, § 3º; 41, § 1º; 169, § 4º (planalto.gov.br); Lei 9.709/1998 (plebiscito e referendo); Copel (copel.com, usinas do rio Iguaçu). ⚖️ Ordem e nomes atuais das usinas.
+
+---
+
+## VA-2525 · Pontos que mais caem: Atualidades 12 (Oriente Médio e The Best)
+`pontos-atualidades-12` · Atualidades · 7 questões · lote 0
+<!-- fila n=326 -->
+
+0. **abertura**
+   - "O Oriente Médio aparece toda hora em Atualidades. Cinco pontos para se localizar no mapa, e um de futebol."
+   - _tela:_ **mapa animado** do Oriente Médio entrando com zoom a partir do globo.
+1. **regiao**
+   - "Oriente Médio é a região entre o leste do Mar Mediterrâneo e o Golfo Pérsico: Israel, territórios palestinos, Líbano, Síria, Jordânia, Iraque, Irã, Arábia Saudita e os países do Golfo. Egito e Turquia ficam na borda."
+   - _tela:_ **mapa animado** com os países acendendo um a um e o nome em cada um.
+2. **israel-hamas**
+   - "Em 7 de outubro de 2023, o Hamas, grupo armado que controlava a Faixa de Gaza, atacou o sul de Israel. Israel respondeu com uma guerra em Gaza. A população de Gaza é palestina."
+   - _tela:_ **linha do tempo** com "07/10/2023" e o mapa de Israel com a Faixa de Gaza em destaque.
+3. **gaza-fronteiras**
+   - "A Faixa de Gaza faz fronteira com Israel e, ao sul, com o Egito, pela passagem de Rafah. Foi por ali que brasileiros resgatados saíram de Gaza em 2023."
+   - _tela:_ **mapa animado** aproximado de Gaza com a passagem de Rafah piscando e uma seta saindo para o Egito.
+4. **libano**
+   - "Em outubro de 2024, com a guerra entre Israel e o Hezbollah, o Brasil fez a operação Raízes do Cedro, com voos de Beirute, capital do Líbano, para São Paulo. O cedro é o símbolo da bandeira libanesa."
+   - _tela:_ **cartão** com a bandeira do Líbano (cedro em destaque) e uma rota de avião Beirute → São Paulo.
+5. **grupos-armados**
+   - "Para não confundir os grupos: Hamas, em Gaza; Hezbollah, no Líbano; Estado Islâmico, que atuou na Síria e no Iraque; Boko Haram, na Nigéria, na África."
+   - _tela:_ **tabela comparativa** grupo × onde atua, com um pino no mapa para cada linha.
+6. **the-best**
+   - "No futebol, Vinícius Júnior, do Real Madrid, foi eleito o melhor jogador do mundo no prêmio The Best da FIFA de 2024. O último brasileiro antes dele tinha sido Kaká, em 2007, quando o prêmio ainda tinha outro nome."
+   - _tela:_ **linha do tempo** de brasileiros eleitos: Romário 1994, Ronaldo, Rivaldo, Ronaldinho, Kaká 2007 e Vini Jr. 2024, com o troféu acendendo no fim.
+
+**Resumo:** "Gaza: palestinos, fronteira com Israel e Egito" · "Hamas em Gaza, Hezbollah no Líbano" · "Vini Jr., The Best 2024".
+
+> Questões-alvo: 081b064c-c8bc-51fe-ad6d-178cc5543dd4, 08d61c21-313d-5f1e-be76-9954ef01e16a, 2bc45798-7c23-530b-812b-0fe913e6ed18, 5626e18c-3427-538b-b6b3-a4da2bcfe763, b670e47f-c8fe-5b47-af42-78c79ed6362b, c23658d4-1a85-5f3f-8c88-b4343702dacb, f274cc50-8a3c-53ae-84ed-e2fb213c1aee
+> Fonte: gov.br/mre (Operação Raízes do Cedro, 2024; repatriação de Gaza, 2023); FIFA (fifa.com, The Best 2024). ⚖️ Conferir a lista de brasileiros premiados (Romário 1994, Ronaldo 1996, 1997 e 2002, Rivaldo 1999, Ronaldinho 2004 e 2005, Kaká 2007).
+
+---
+
+## VA-2526 · Pontos que mais caem: Atualidades 18 (cultura, tênis e o rio Tocantins)
+`pontos-atualidades-18` · Atualidades · 7 questões · lote 0
+<!-- fila n=327 -->
+
+0. **abertura**
+   - "Cinema, design, tênis e uma tragédia numa ponte: seis pontos de Atualidades."
+   - _tela:_ **cartões** com os seis tópicos.
+1. **ponte-tocantins**
+   - "Em dezembro de 2024, desabou a ponte Juscelino Kubitschek, na BR-226, sobre o rio Tocantins. Ela ligava o Maranhão ao Tocantins, e 14 pessoas morreram."
+   - "O rio Tocantins serve de divisa entre estados em vários trechos. Por isso, ponte sobre ele costuma ligar dois estados."
+   - _tela:_ **mapa animado** do rio Tocantins com os estados dos dois lados e a ponte se partindo no ponto da divisa Maranhão–Tocantins. Fala 2: o rio acende como linha de divisa.
+2. **olhar-de-cinema**
+   - "Curitiba tem um festival internacional de cinema, o Olhar de Cinema. A edição de 2024, a 13ª, foi entre junho e julho, com sessões em vários espaços da cidade. ⚖️"
+   - _tela:_ **mapa animado** do Paraná com o pino em Curitiba e uma claquete.
+3. **cinema-brasileiro**
+   - "No fim de 2024 estreou 'O Auto da Compadecida 2', continuação das aventuras de João Grilo e Chicó, em Taperoá, no sertão da Paraíba. A história vem da peça de Ariano Suassuna."
+   - _tela:_ **linha do tempo** 1955 (peça) → 2000 (filme) → 2024 (continuação), com um chapéu de couro.
+4. **irmaos-campana**
+   - "Os irmãos Fernando e Humberto Campana ficaram famosos no design por transformar materiais simples e reaproveitados, como cordas, bichos de pelúcia e retalhos, em móveis de arte. ⚖️"
+   - _tela:_ **fluxograma**: corda, pelúcia e retalho → cadeira de design, com os materiais girando até virar o móvel.
+5. **tenis**
+   - "No tênis, Gustavo Kuerten, o Guga, é o único brasileiro que chegou a número 1 do mundo, em 2000, e ganhou três vezes Roland Garros. Hoje a grande promessa é João Fonseca, carioca nascido em 2006."
+   - _tela:_ **linha do tempo** Guga: 1997, 2000 e 2001 em Roland Garros, número 1 em 2000; depois uma raquete passa para "João Fonseca".
+6. **crimes-contra-criancas**
+   - "E nas notícias policiais, a lei brasileira trata como crime grave guardar material de abuso sexual infantil e o estupro de vulnerável, que é qualquer ato sexual com menor de 14 anos. Em 2023, um ator conhecido foi condenado por esses crimes."
+   - _tela:_ **cartão de lei** "ECA, art. 241-B" e "Código Penal, art. 217-A", sem imagens de pessoas.
+
+**Resumo:** "Ponte do Tocantins: MA e TO, 2024" · "Guga, único número 1" · "Campana: material simples vira arte".
+
+> Questões-alvo: 22347bd3-fb4e-55d3-a7d8-a421ffbb4c82, 74c663ea-fd4c-5140-87c2-cad3e7a78bd4, 7616cc73-b7ce-547a-bff4-8f440c8678a2, 88192ac6-005e-5254-b7c6-e39a7ec8b6d7, c955a112-63f1-5fad-82e9-d5220cd875ee, caf77d12-375f-5c39-80f7-1fb918853136, fdc8dca4-4a9d-5da1-899d-90a11688cfea
+> Fonte: Agência Brasil (desabamento da ponte JK, 22/12/2024); ECA (Lei 8.069/1990, art. 241-B) e Código Penal, art. 217-A (planalto.gov.br); ATP (atptour.com, ranking). ⚖️ Datas e local do Olhar de Cinema 2024 (olhardecinema.com.br) e a obra recente de Humberto Campana citada na questão.
+
+---
+
+## VA-2527 · Pontos que mais caem: Atualidades 20 (Amazônia, eleições e TV)
+`pontos-atualidades-20` · Atualidades · 7 questões · lote 0
+<!-- fila n=328 -->
+
+0. **abertura**
+   - "Seis pontos de Atualidades que misturam política, Amazônia e televisão."
+   - _tela:_ **cartões** com os seis tópicos.
+1. **dom-e-bruno**
+   - "Em junho de 2022, o jornalista britânico Dom Phillips e o indigenista brasileiro Bruno Pereira foram assassinados no Vale do Javari, no Amazonas, perto da fronteira com o Peru e a Colômbia. A região tem a maior concentração de povos isolados do mundo."
+   - _tela:_ **mapa animado** do oeste do Amazonas com o Vale do Javari destacado e as fronteiras com Peru e Colômbia.
+2. **violencia-amazonia**
+   - "O caso mostrou a violência ligada à pesca ilegal, ao garimpo e ao tráfico em terras indígenas. Para eliminar alternativas, lembre que nomes como Munduruku, Kayapó e Guajajara são de povos indígenas, não do vale onde o crime ocorreu."
+   - _tela:_ **classificação em caixas**: "lugar" (Vale do Javari) × "povos indígenas" (Munduruku, Kayapó, Guajajara).
+3. **eleicao-2022**
+   - "Na eleição presidencial de 2022, o segundo turno foi entre Lula, do PT, o Partido dos Trabalhadores, e Jair Bolsonaro, do PL, o Partido Liberal. Lula venceu."
+   - _tela:_ **tabela comparativa** candidato × partido × sigla, montada em duas linhas, com a urna ao centro.
+4. **eleicao-eua-2024**
+   - "Nos Estados Unidos, em 2024, o presidente Joe Biden desistiu da reeleição, e a vice, Kamala Harris, de ascendência indiana e jamaicana, virou a candidata democrata. Donald Trump, republicano, venceu."
+   - "Não confunda: Claudia Sheinbaum é a presidente do México, Giorgia Meloni é a primeira-ministra da Itália."
+   - _tela:_ **linha do tempo** 2024: Biden desiste → Kamala candidata → eleição em novembro → Trump eleito. Fala 2: **tabela** mulher × país × cargo.
+5. **imigracao**
+   - "Na fronteira entre o México e os Estados Unidos, quem cobra para atravessar imigrantes de forma ilegal é chamado de 'coiote'."
+   - _tela:_ **mapa animado** da fronteira México–EUA com uma linha tracejada cruzando e a palavra "coiote" num balão.
+6. **duplas-tv**
+   - "E na TV brasileira: Pedro e Bino eram os caminhoneiros do seriado 'Carga Pesada'. Didi e Dedé eram dos Trapalhões, e Chaves e Kiko são do seriado mexicano 'Chaves'."
+   - _tela:_ **tabela** dupla × programa × profissão, com um caminhão na linha de Pedro e Bino.
+
+**Resumo:** "Dom e Bruno: Vale do Javari, 2022" · "2022: PT × PL" · "Coiote atravessa a fronteira".
+
+> Questões-alvo: 0b4dee3f-1c00-525d-a42e-0b9e6dc4259b, 3d1a4601-a139-55a3-a94a-4456b00da7ac, 4342017c-1de0-5246-86bc-a7d578b40688, 76579ac6-b5d7-5991-9c07-03b3f4371c93, 7eeb845c-3c47-58e5-beb1-561fb0181827, bc59fb7c-d688-596c-9551-cc17338dccab, e262a057-5d8a-5a4d-b88f-7740abf009b8
+> Fonte: Agência Brasil (caso Dom Phillips e Bruno Pereira, junho de 2022); TSE (tse.jus.br, resultado de 2022); Memória Globo (Carga Pesada).
+
+---
+
+## VA-2528 · Pontos que mais caem: Atualidades 3 (música e mulheres em destaque)
+`pontos-atualidades-3` · Atualidades · 7 questões · lote 0
+<!-- fila n=329 -->
+
+0. **abertura**
+   - "Cantoras, bandas e mulheres que viraram notícia: seis pontos de Atualidades."
+   - _tela:_ **cartões** com os seis tópicos e um disco de vinil girando ao fundo.
+1. **cantoras-mpb**
+   - "Gal Costa, baiana de Salvador, uma das maiores vozes da MPB e da Tropicália, morreu em novembro de 2022, com quase 60 anos de carreira."
+   - _tela:_ **linha do tempo** de Gal: 1965 (início) → Tropicália → 2022, com o mapa da Bahia.
+2. **rainha-do-rock**
+   - "Rita Lee, a 'Rainha do Rock', fez parte dos Mutantes e é autora de 'Ovelha Negra'. Morreu em maio de 2023."
+   - "Para separar os estilos: Elis Regina e Maria Bethânia são MPB; Cássia Eller, rock e MPB; Marisa Monte, pop e MPB."
+   - _tela:_ **cartão** com uma guitarra e "Mutantes · Ovelha Negra · 2023". Fala 2: **classificação em caixas** por estilo, com as cantoras caindo.
+3. **rock-brasileiro**
+   - "O Capital Inicial, de Brasília, liderado por Dinho Ouro Preto, comemorou 40 anos com turnê em 2023. De fora, o Red Hot Chili Peppers, banda de Los Angeles, também tocou no Brasil naquele ano."
+   - _tela:_ **mapa animado** do Brasil com o pino em Brasília e um **contador** "40 anos".
+4. **anos-1990**
+   - "Os Mamonas Assassinas, de Guarulhos, fizeram sucesso enorme com humor e roupas coloridas. Em março de 1996, todos morreram num acidente de avião. Em 2026, a tragédia completou 30 anos."
+   - _tela:_ **linha do tempo** 1995 (disco) → 1996 (acidente) → 2026 (30 anos).
+5. **mulheres-influentes**
+   - "Em 2023, duas brasileiras entraram em listas internacionais de pessoas influentes: Tarciana Medeiros, primeira mulher a presidir o Banco do Brasil em mais de 200 anos, e a ministra do Meio Ambiente, Marina Silva."
+   - _tela:_ **cartões** com o perfil das duas e os selos "Banco do Brasil · 1808" e "Meio Ambiente".
+6. **livrarias**
+   - "As grandes redes de livrarias entraram em crise com a venda pela internet. Em 2023, a Livraria Cultura teve a falência decretada, e editoras recolheram os livros das prateleiras da loja de São Paulo. A Saraiva também fechou lojas e pediu recuperação judicial."
+   - _tela:_ **fluxograma**: venda online cresce → lojas físicas perdem cliente → recuperação judicial → falência, com prateleiras se esvaziando.
+
+**Resumo:** "Gal Costa 2022, Rita Lee 2023" · "Mamonas: 30 anos do acidente em 2026" · "Tarciana Medeiros, primeira no Banco do Brasil".
+
+> Questões-alvo: 6d1de0cc-a534-5d4a-b3f8-6ed213d90f4a, 434ae6c5-0a44-5fc1-925d-82c92e83994e, 5aacd3ac-521e-58c8-8d02-5617e9e76f58, ac40794c-3ebb-5796-b1d8-351cb899e425, ae638fc1-0368-5fd3-bcf5-899ccb5ed69d, d93eac04-4787-50f2-aaa3-75d15312aed4, fcde52b4-4744-56c5-ba31-2d2e65b4e659
+> Fonte: Agência Brasil (morte de Gal Costa, 09/11/2022; morte de Rita Lee, 08/05/2023; falência da Livraria Cultura, fevereiro de 2023); Banco do Brasil (bb.com.br, posse de Tarciana Medeiros, janeiro de 2023); revista Time, lista TIME100 2023 ⚖️.
+
+---
+
+## VA-2529 · Pontos que mais caem: Cultura brasileira 2 (atores, atrizes e comunicadores)
+`pontos-cultura-brasileira-2` · Cultura brasileira · 7 questões · lote 0
+<!-- fila n=330 -->
+
+0. **abertura**
+   - "Muitas questões pedem o nome de um artista que morreu ou foi premiado. Cinco pontos com o truque de ligar o nome ao papel."
+   - _tela:_ **cartões** com os cinco tópicos e uma claquete.
+1. **premiadas-exterior**
+   - "Fernanda Torres ganhou o Globo de Ouro de melhor atriz em 2025 por 'Ainda Estou Aqui' e foi indicada ao Oscar. Bem antes, em 1986, já tinha levado o prêmio de melhor atriz em Cannes."
+   - _tela:_ **linha do tempo** 1986 (Cannes) → 2025 (Globo de Ouro e indicação ao Oscar), com troféus acendendo.
+2. **atrizes-veteranas**
+   - "Três atrizes que partiram em 2023 e 2024: Aracy Balabanian, a Dona Cassandra de 'Sai de Baixo', em 2023. Elisângela, de novelas desde os anos 1960, em novembro de 2023. E Jandira Martini, a Zoraide de 'O Clone', em janeiro de 2024."
+   - "Dica: a questão quase sempre cita um papel famoso. Ligue o papel à atriz."
+   - _tela:_ **tabela comparativa** atriz × papel marcante × ano, montando linha a linha.
+3. **atores-veteranos**
+   - "Pedro Paulo Rangel, de novelas como 'O Cravo e a Rosa' e 'A Indomada', morreu em dezembro de 2022. Para eliminar: Antônio Fagundes, Stênio Garcia e José de Abreu seguem vivos ⚖️."
+   - _tela:_ **cartão** com uma máscara de teatro e "dezembro de 2022".
+4. **comunicadores-pr**
+   - "No Paraná, Jasson Goulart fez carreira de décadas na RPC e depois foi para a RIC, como âncora do 'Balanço Geral'. Já Milton Leite, Everaldo Marques e André Henning são narradores esportivos de alcance nacional."
+   - _tela:_ **classificação em caixas**: "jornalismo no Paraná" × "narradores esportivos", com microfones caindo em cada caixa.
+5. **musicos-gauchos**
+   - "Bebeto Alves, cantor e compositor gaúcho de Uruguaiana, com mais de 30 discos, morreu em 2022. Milionário e José Rico eram dupla sertaneja, e Amado Batista é cantor romântico de Goiás."
+   - _tela:_ **mapa animado** do Brasil com o pino em Uruguaiana e os outros nomes em suas regiões.
+
+**Resumo:** "Fernanda Torres: Globo de Ouro 2025" · "Na dúvida, ligue o papel à atriz" · "Narrador esportivo não é âncora".
+
+> Questões-alvo: 065ed8bf-243d-5041-a9cd-c2b6ca205c6f, 0894b3c3-e8d0-5fb5-8c5a-7337a23ffb08, 2441763f-d2d4-51b5-9de4-0ea7dd1a6cfa, 500f3f9b-6243-5c17-9136-2fe46a8eaed0, 5d987f8a-773a-5131-a737-66cb6e224ad7, be8dc6e4-b6c3-5fc9-8bda-2d152dd5a190, f2a0355e-25d6-56cc-ad5c-13b7951d9797
+> Fonte: Agência Brasil (mortes de Pedro Paulo Rangel, dez. 2022; Aracy Balabanian, ago. 2023; Elisângela, nov. 2023; Jandira Martini, jan. 2024; Globo de Ouro de Fernanda Torres, 05/01/2025). ⚖️ Conferir se os atores citados como vivos continuam vivos na data da gravação.
+
+---
+
+## VA-2530 · Pontos que mais caem: Operações e problemas 7 (contas do dia a dia)
+`pontos-operacoes-problemas-7` · Operações e problemas · 7 questões · lote 0
+<!-- fila n=331 -->
+
+0. **abertura**
+   - "Cinco contas de rotina que a prova adora: estoque, litros, promoção, pontos e dúzias."
+   - _tela:_ **cartões** com os cinco tópicos.
+1. **em-sequencia**
+   - "Quando entra e sai, faça na ordem. Um estoque tem 1.500 caixas. Saem 320, ficam 1.180. Chegam 200, vão a 1.380. Saem 150, sobram 1.230."
+   - "Ou some todas as saídas, some todas as entradas e faça uma conta só: 1.500 mais 200 menos 470, 1.230."
+   - _tela:_ **linha do tempo** do estoque com setas verdes (entrada) e vermelhas (saída) e o número mudando a cada passo. Fala 2: duas colunas, entradas e saídas, e o resultado igual.
+2. **litros-mililitros**
+   - "Um litro tem mil mililitros. Para passar de litro para mililitro, multiplique por mil. 8,5 litros são 8.500 mililitros. Se cada copo leva 250, são 8.500 dividido por 250, 34 copos."
+   - _tela:_ **contador**: 8,5 L × 1.000 = 8.500 mL → ÷ 250 = 34, com uma jarra enchendo copos.
+3. **promocao-leve-mais**
+   - "Na promoção 'compre 10, leve 12', cada grupo pago traz 12 unidades. Para ter 600, quantos grupos? 600 dividido por 12, 50 grupos. Você paga 50 vezes 10, 500 unidades."
+   - _tela:_ **pessoas em grade** de pacotes: blocos de 10 azuis + 2 dourados, repetidos até 600, e o **contador** de pagos parando em 500.
+4. **pontuacao**
+   - "Pontos por resultado: multiplique cada resultado pelo seu valor e some. Vitória vale 3, empate 1, derrota 0. Com 8 vitórias, 5 empates e 3 derrotas: 24 mais 5 mais 0, 29 pontos."
+   - _tela:_ **tabela** resultado × quantidade × pontos, com a soma no rodapé.
+5. **cento-e-duzia**
+   - "Cento é 100. Dúzia é 12, e meia dúzia, 6. Três dúzias de pães são 36. Divididos por 9 pessoas, 4 para cada."
+   - _tela:_ **cartões** "cento = 100", "dúzia = 12", "meia dúzia = 6"; depois 36 pães sendo distribuídos em 9 pratos.
+
+**Resumo:** "Entrou soma, saiu subtrai" · "Litro × 1.000 = mililitro" · "Leve mais: divida pelo grupo inteiro".
+
+> Questões-alvo: 01d024e8-92cc-5aea-b23e-c22f24499899, 2739f403-9b88-5491-b412-9c123075f295, ecc9cf86-260f-5ad4-bca9-bfd9caf9006a, 65472b78-954d-5246-802a-7cb0616ae095, 2e0153ca-bf9d-5bd3-a425-9115caf60144, 656b7118-8ef9-557a-aa92-f3f2a67f8418, e9043e15-d0b5-5197-9519-9f09bad630e2
+> Fonte: exemplos autorais, números conferidos (1.500 − 320 + 200 − 150 = 1.230; 8.500 ÷ 250 = 34; 600 ÷ 12 = 50 e 50 × 10 = 500; 8 × 3 + 5 = 29; 36 ÷ 9 = 4).
+
+---
