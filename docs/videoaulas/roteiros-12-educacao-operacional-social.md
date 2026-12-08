@@ -945,8 +945,8 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) de
    - "Branco, lixo de serviço de saúde. Roxo, radioativo. Cinza, o que não é reciclável ou está contaminado."
    - _tela:_ **tabela comparativa** cor × material, completando as dez.
 4. **macete**
-   - "Macete: VeVe, vidro no verde. AmMe, amarelo é metal. PaPA, papel no azul. E o plástico fica no vermelho."
-   - _tela:_ as letras iniciais piscando junto da cor.
+   - "Um macete: vidro e verde começam com V. As outras três, repita em par: azul e papel, vermelho e plástico, amarelo e metal."
+   - _tela:_ a letra V piscando em "vidro" e "verde"; depois os três pares lado a lado.
 5. **depois**
    - "Coleta seletiva não termina na lixeira: o material separado vai para triagem e reciclagem, e não para o mesmo destino do lixo comum."
    - _tela:_ **fluxograma**: lixeira → caminhão da coleta seletiva → triagem → reciclagem.
@@ -976,8 +976,8 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) de
    - "Além das dez gerais, cada área e cada componente tem as suas competências específicas, como as da Educação Física."
    - _tela:_ **pirâmide**: 10 gerais no topo → competências de área → de componente → habilidades.
 5. **pergunta**
-   - "Pergunta-relâmpago: quantas competências gerais? Dez."
-   - _tela:_ **pergunta-relâmpago** com o número 10.
+   - "Pergunta-relâmpago: empatia e cooperação é competência geral ou habilidade de um componente? Competência geral."
+   - _tela:_ **pergunta-relâmpago** com os dois rótulos.
 
 **Resumo:** "Competência: conhecimento em ação" · "10 competências gerais" · "Formação humana integral".
 
@@ -1081,7 +1081,7 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) de
    - "Tudo o que a escola faz, de projeto a evento, precisa estar respaldado no PPP. E nada disso fica na gaveta: é vivido por todos."
    - _tela:_ **fluxograma**: atividade → PPP confere → acontece.
 5. **pergunta**
-   - "Pergunta-relâmpago: o documento que normatiza a escola é o PPP ou o regimento? O regimento."
+   - "Pergunta-relâmpago: as regras de uso da biblioteca da escola ficam em qual documento? No regimento."
    - _tela:_ **pergunta-relâmpago**.
 
 **Resumo:** "PPP: identidade" · "Regimento: normas" · "PPC: conteúdos" · "PTD: plano do professor".
