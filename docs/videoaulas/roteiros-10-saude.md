@@ -616,3 +616,587 @@ Roteiros da fila `docs/plano-conteudo/fila-videos.json` com área "Saúde". Form
 **Questões-alvo:** 2a0d4a3c-888d-5cdb-b304-f75a06a811ca · 7b406e2a-265c-5650-96cb-9241558e10fc · ab4c6c60-d2d0-5b00-a9f6-c88b4b2f50dc · c46e4b0e-43bf-5da0-bef0-4391eea1b8cd
 
 > ⚖️ Calendário Nacional de Vacinação (gov.br/saude, assunto Calendário Nacional de Vacinação); conferir a lista vigente antes de gravar (a pólio oral foi trocada pela injetável).
+
+---
+
+## VA-221 · Diarreia na criança: avaliar a desidratação e escolher o plano A, B ou C
+`diarreia-desidratacao-planos` (slug da fila: `pediatria-urgencias-doencas-comuns`, genérico demais) · Pediatria · 10 questões · fila nº 177
+
+1. **avaliar**
+   - "Na criança com diarreia, a primeira pergunta é: ela está desidratada? A história e o exame físico são indispensáveis."
+   - _tela:_ [cartão de lei] criança com uma lupa sobre os olhos, a boca e a pele.
+2. **sinais**
+   - "Sinais de desidratação: sede, olhos fundos, choro sem lágrimas, boca seca, irritação e a prega da pele que demora a voltar."
+   - _tela:_ [classificação em caixas] seis ícones acendendo.
+3. **planos**
+   - "O Ministério da Saúde usa três planos. Plano A: sem desidratação, trata em casa com mais líquido, soro de reidratação oral e zinco."
+   - "Plano B: com desidratação, a criança toma o soro oral na unidade, em algumas horas, e é reavaliada. Plano C: desidratação grave, hidratação na veia."
+   - _tela:_ [fluxograma] avaliar → A casa · B unidade · C veia, com cores verde, amarela e vermelha.
+4. **grave**
+   - "Gravidade: criança largada, que não consegue beber, com a prega voltando muito devagar, é plano C."
+   - _tela:_ [classificação em caixas] caixa vermelha com os três sinais.
+5. **sangue**
+   - "Diarreia com sangue pede atenção. Em criança, depois de uma diarreia por *E. coli*, a síndrome hemolítico-urêmica junta anemia, plaquetas baixas e rim parando de funcionar."
+   - _tela:_ [pirâmide] tríade em triângulo: anemia · plaquetas ↓ · rim.
+6. **pergunta**
+   - "Pergunta-relâmpago: criança com olhos fundos e sede, mas que bebe bem. Que plano?"
+   - _tela:_ [pergunta-relâmpago] os três semáforos piscam.
+
+**Resumo:** "A: casa · B: soro na unidade · C: veia" · "SHU: anemia, plaquetas baixas, rim".
+
+**Questões-alvo:** 956f21f5-e7b2-5001-9dd4-c01955978794 · 3f9219d5-ae6b-5b14-8f3e-e69158158209 · 3ff902e2-5d87-5bcd-a9d1-8616a3a6b1d9
+
+> ⚖️ Ministério da Saúde, cartaz *Manejo do Paciente com Diarreia* (gov.br/saude); conferir volumes e dose do zinco no cartaz vigente antes de pôr números na tela.
+
+---
+
+## VA-222 · Gota e pseudogota: dois cristais na articulação
+`gota-pseudogota` (slug da fila: `reumatologia-principais-doencas`, genérico demais) · Ortopedia e reumatologia · 10 questões · fila nº 178
+
+1. **cristal**
+   - "Gota e pseudogota são artrites causadas por cristais que se depositam dentro da articulação."
+   - _tela:_ [tabela comparativa] duas colunas vazias: gota × pseudogota.
+2. **gota**
+   - "Na gota, o cristal é de urato, que vem do ácido úrico alto. A crise clássica é no dedão do pé, de madrugada: vermelho, inchado e com dor forte."
+   - _tela:_ [tabela comparativa] coluna "gota": urato · dedão do pé · agulhas.
+3. **pseudogota**
+   - "Na pseudogota, o cristal é de pirofosfato de cálcio. Ataca mais o joelho e o punho de idosos. Na radiografia, a cartilagem fica marcada de cálcio: é a condrocalcinose."
+   - _tela:_ [tabela comparativa] coluna "pseudogota": pirofosfato · joelho · condrocalcinose.
+4. **diagnostico**
+   - "Quem confirma é o líquido tirado da articulação: no microscópio, urato tem forma de agulha; pirofosfato, de losango."
+   - _tela:_ [classificação em caixas] agulha × losango no microscópio.
+5. **tratamento**
+   - "Na gota, ajudam perder peso, cortar álcool, sobretudo cerveja, e moderar carne vermelha, frutos do mar e bebidas adoçadas, ricos em purinas ou frutose."
+   - "O remédio que baixa o ácido úrico começa em dose baixa e sobe aos poucos, para não disparar novas crises."
+   - _tela:_ [fluxograma] balança ↓ · cerveja ✗ · dose baixa → sobe devagar.
+6. **pergunta**
+   - "Pergunta-relâmpago: cristal em forma de losango no joelho de um idoso. Gota ou pseudogota?"
+   - _tela:_ [pergunta-relâmpago] losango brilhando.
+
+**Resumo:** "Gota: urato, dedão, agulha" · "Pseudogota: pirofosfato, joelho, losango".
+
+**Questões-alvo:** 7f1a1f63-936b-5fd2-adad-965ab929ce62 · 928540d4-db08-5636-a62b-9af02c574d5b
+
+> Fonte: Sociedade Brasileira de Reumatologia, recomendações para gota (reumatologia.org.br); sem norma do MS a conferir. O pacote genérico também traz nervo radial, osteossarcoma e colo do fêmur, que ficam para a fila seguinte.
+
+---
+
+## VA-223 · Sistemas de informação do SUS: SINAN, SIM, SINASC e companhia
+`sistemas-informacao-sus` (slug da fila: `sinan-notificacao-doencas-agravos`) · Sistemas de informação e e-SUS · 12 questões · fila nº 179
+
+1. **dado**
+   - "Dado é o número bruto, sem tratamento. Informação é o dado organizado. Indicador é a conta que permite comparar, como a taxa por mil habitantes."
+   - _tela:_ [pirâmide] três degraus: dado → informação → indicador.
+2. **sinan**
+   - "O SINAN é o Sistema de Informação de Agravos de Notificação. Nele entram as doenças e agravos de notificação compulsória, a partir da ficha de notificação."
+   - _tela:_ [cartão de lei] ficha de notificação entrando no computador "SINAN".
+3. **sim-sinasc**
+   - "O SIM guarda as mortes, e o documento de base é a Declaração de Óbito. O SINASC guarda os nascimentos, a partir da Declaração de Nascido Vivo."
+   - _tela:_ [tabela comparativa] SIM: óbito × SINASC: nascido vivo.
+4. **outros**
+   - "O SIH registra as internações, pela AIH. O SIA, os atendimentos ambulatoriais. E o e-SUS APS registra o trabalho das UBS, no lugar do antigo SIAB."
+   - _tela:_ [classificação em caixas] quatro caixas com as siglas e um ícone cada.
+5. **morbidade**
+   - "Dados de morbidade, de quem adoece, são os mais usados na vigilância, porque mostram o problema cedo. Os de mortalidade chegam depois."
+   - _tela:_ [linha do tempo] adoecer → internar → morrer, com o alarme no primeiro ponto.
+6. **pergunta**
+   - "Pergunta-relâmpago: um caso de dengue confirmado vai para qual sistema?"
+   - _tela:_ [pergunta-relâmpago] as siglas giram.
+
+**Resumo:** "SINAN: notificação" · "SIM: óbito · SINASC: nascimento" · "SIH: internação".
+
+**Questões-alvo:** 29aab5de-9c20-59c3-b851-93bf21d02961 · 5ffe8a12-fede-5252-a0a8-4425c9cb73cb · 2fb2a53f-bcaa-5828-a5d7-f96bf03e41c6 · 94eb954c-89e5-5e6c-8e23-c1595e0fc2ad
+
+> Fonte: Ministério da Saúde, *Guia de Vigilância em Saúde* (gov.br/saude) e portal do SINAN (portalsinan.saude.gov.br).
+
+---
+
+## VA-224 · As leis do SUS: Lei 8.080, Lei 8.142 e Decreto 7.508
+`leis-do-sus-8080-8142-7508` (slug da fila: `sus-leis-principios-organizacao`) · SUS: Leis 8.080 e 8.142/1990 · 9 questões · fila nº 181
+
+1. **tres**
+   - "Três normas organizam o SUS. Cada uma responde a uma pergunta diferente."
+   - _tela:_ [linha do tempo] set/1990 Lei 8.080 → dez/1990 Lei 8.142 → 2011 Decreto 7.508.
+2. **8080**
+   - "A Lei 8.080 é a Lei Orgânica: diz o que o SUS faz e como se organiza. Princípios, competências de cada esfera, vigilância, saúde do trabalhador."
+   - _tela:_ [cartão de lei] "Lei 8.080 · o que e como".
+3. **8142**
+   - "A Lei 8.142 trata de duas coisas: participação da comunidade e repasse de dinheiro entre governos."
+   - "A participação acontece em duas instâncias: a Conferência de Saúde, a cada quatro anos, e o Conselho de Saúde, permanente e deliberativo, com metade das vagas para usuários."
+   - _tela:_ [tabela comparativa] Conferência: 4 em 4 anos · propõe × Conselho: permanente · delibera · 50% usuários.
+4. **conass**
+   - "A mesma lei põe o Conass, dos secretários estaduais, e o Conasems, dos municipais, dentro do Conselho Nacional de Saúde."
+   - _tela:_ [classificação em caixas] mesa do Conselho Nacional com as duas cadeiras.
+5. **7508**
+   - "O Decreto 7.508 regulamenta a 8.080: cria as regiões de saúde e as portas de entrada, que são a atenção primária, a urgência, a atenção psicossocial e os serviços especiais de acesso aberto."
+   - "Ele também traz a RENASES, a lista de ações e serviços, e a RENAME, a lista de medicamentos."
+   - _tela:_ [fluxograma] quatro portas dando para a mesma região de saúde.
+6. **pergunta**
+   - "Pergunta-relâmpago: conselho de saúde está em qual lei?"
+   - _tela:_ [pergunta-relâmpago] três cartões virando.
+
+**Resumo:** "8.080: o que e como" · "8.142: participação e dinheiro" · "7.508: regiões e portas de entrada".
+
+**Questões-alvo:** 49dca612-def0-5772-a305-0c63eb725b47 · 18f6d307-0d88-56a2-a0c0-2cc7f92c2f50 · ce05f275-b84e-531b-bcf9-485ea6239ea1 · 9462a457-6369-5ee5-bf86-062a0eaa53bc · 15e46753-a731-53a6-8c30-6b51604c0074
+
+> Fonte: Lei 8.142/1990, art. 1º e §§ (planalto.gov.br/ccivil_03/leis/l8142.htm); Decreto 7.508/2011, arts. 2º e 9º (planalto.gov.br); paridade dos usuários na Resolução CNS 453/2012.
+
+---
+
+## VA-225 · O que cada onda do eletrocardiograma representa
+`ondas-eletrocardiograma` (slug da fila: `que-cada-onda-eletrocardiograma-representa`) · Clínica médica · 7 questões · fila nº 183
+
+1. **ondas**
+   - "Um batimento normal desenha no ECG as ondas P, Q, R, S e T. Cada pedaço é um momento da eletricidade do coração."
+   - _tela:_ [linha do tempo] traçado desenhando-se, com as letras surgindo.
+2. **p**
+   - "A onda P é a despolarização dos átrios, o estímulo que faz os átrios contraírem."
+   - _tela:_ [linha do tempo] P acende, átrios pulsam no coração ao lado.
+3. **pr**
+   - "O intervalo PR é o tempo do início dos átrios até o início dos ventrículos, a passagem pelo nó atrioventricular. Normal: de 0,12 a 0,20 segundo."
+   - _tela:_ [contador] régua entre P e QRS marcando 0,12 a 0,20 s.
+4. **qrs**
+   - "O QRS é a despolarização dos ventrículos. É estreito, até cerca de 0,10 segundo. E a repolarização dos átrios? Acontece ao mesmo tempo e fica escondida dentro do QRS."
+   - _tela:_ [cartão de lei] QRS grande, com uma onda pequena sumindo atrás dele.
+5. **t**
+   - "O segmento ST e a onda T mostram a repolarização dos ventrículos, a recuperação. Às vezes surge uma onda U depois da T, comum com potássio baixo."
+   - _tela:_ [tabela comparativa] P: átrio despolariza · QRS: ventrículo despolariza · T: ventrículo repolariza.
+6. **pergunta**
+   - "Pergunta-relâmpago: qual onda não aparece no ECG porque está escondida?"
+   - _tela:_ [pergunta-relâmpago] o traçado pisca.
+
+**Resumo:** "P: átrios" · "QRS: ventrículos despolarizam" · "T: ventrículos repolarizam" · "Repolarização atrial: dentro do QRS".
+
+**Questões-alvo:** 062a66f9-61a1-54da-908e-6ccd971b0c18 · 3e1606dd-3d94-58a4-8b12-896360b84f7a · 6d320563-5392-5b32-bf70-692b58e0fa3a · ea4f4d28-ea41-5488-a996-c25e5a7cbf51
+
+> Fonte: Sociedade Brasileira de Cardiologia, *Diretrizes sobre Análise e Emissão de Laudos Eletrocardiográficos* (2016/2022, publicacoes.cardiol.br); sem norma do MS.
+
+---
+
+## VA-226 · Rastreamento do câncer de mama: quem faz mamografia e quando
+`rastreamento-cancer-mama` (slug da fila: `rastreamento-cancer-mama-mamografia-grupos`) · Saúde da mulher · 7 questões · fila nº 184
+
+1. **rastrear**
+   - "Rastrear é procurar o câncer em quem não tem sintoma. Na mama, o exame é a mamografia."
+   - _tela:_ [cartão de lei] mamógrafo com o rótulo "sem sintomas".
+2. **faixa**
+   - "No SUS, o rastreamento de rotina é para mulheres de 50 a 74 anos, com mamografia a cada dois anos."
+   - _tela:_ [linha do tempo] régua de idade com a faixa 50–74 acesa e "a cada 2 anos".
+3. **mudanca**
+   - "Isso mudou em 2025. Antes a faixa era de 50 a 69. Agora vai até 74, e de 40 a 49 anos a mulher pode fazer o exame se quiser, decidindo junto com o profissional."
+   - _tela:_ [linha do tempo] "até 2025: 50–69" → "2025: 50–74 + 40–49 sob demanda".
+4. **risco**
+   - "Mulher de risco alto, como quem tem mãe ou irmã com câncer de mama jovem, ou mutação genética, não segue a régua comum: o acompanhamento começa antes e é individual."
+   - _tela:_ [classificação em caixas] risco habitual × risco alto.
+5. **sintoma**
+   - "E quem tem sintoma, como nódulo ou secreção com sangue, não está em rastreamento: vai para investigação, em qualquer idade."
+   - _tela:_ [fluxograma] tem sintoma? sim → investigar · não → régua por idade.
+6. **pergunta**
+   - "Pergunta-relâmpago: mulher de 58 anos, sem queixa. De quanto em quanto tempo faz a mamografia?"
+   - _tela:_ [pergunta-relâmpago] relógio na régua.
+
+**Resumo:** "50 a 74 anos, a cada 2 anos" · "40 a 49: sob demanda" · "Sintoma = investigar".
+
+**Questões-alvo:** fa4f9d44-526c-50be-91df-ad1ab4dcb7c8
+
+> ⚖️ Nota Técnica nº 626/2025 do Ministério da Saúde (publicada pelo INCA, ninho.inca.gov.br) e lei de dezembro de 2025 que garante mamografia pelo SUS a partir dos 40 anos (agenciabrasil.ebc.com.br, 12/2025); conferir o número da lei antes de citar. Provas anteriores a 2025 usam a faixa 50–69: o vídeo explica a mudança. As outras questões do pacote são de colo do útero e ficam para um vídeo próprio.
+
+---
+
+## VA-227 · Farmacocinética: meia-vida, constante de eliminação, clearance e volume
+`farmacocinetica-parametros` (slug da fila: `parametros-farmacocineticos-meia-vida-k`) · Farmacologia · 8 questões · fila nº 185
+
+1. **meia-vida**
+   - "Meia-vida é o tempo para a concentração do remédio no sangue cair pela metade."
+   - _tela:_ [contador] barra de 100% caindo para 50, 25, 12,5.
+2. **cinco**
+   - "Depois de umas cinco meias-vidas, quase todo o remédio saiu. E, com doses repetidas, é também em umas cinco meias-vidas que o nível se estabiliza."
+   - _tela:_ [linha do tempo] cinco degraus até "~97%".
+3. **clearance**
+   - "Clearance, ou depuração, é o volume de plasma limpo do remédio por unidade de tempo, por exemplo mililitros por minuto."
+   - _tela:_ [cartão de lei] filtro limpando um copo de plasma, "mL/min".
+4. **volume**
+   - "Volume de distribuição mostra se o remédio fica no sangue ou se espalha pelos tecidos. Quanto maior, mais espalhado."
+   - "E a constante de eliminação, o k, é a fração eliminada por unidade de tempo. Meia-vida é 0,693 dividido por k."
+   - _tela:_ [tabela comparativa] Vd: espalha · k: fração por hora · t½ = 0,693 ÷ k.
+5. **rim**
+   - "Se o rim ou o fígado falham, o clearance cai e a meia-vida aumenta. Para não acumular, ou se reduz a dose, ou se aumenta o intervalo entre as doses."
+   - _tela:_ [fluxograma] clearance ↓ → meia-vida ↑ → dose menor ou intervalo maior.
+6. **iv**
+   - "Biodisponibilidade é quanto do remédio chega à circulação. Na veia, é sempre 100%."
+   - _tela:_ [contador] seringa na veia com "100%".
+7. **pergunta**
+   - "Pergunta-relâmpago: remédio com meia-vida de 4 horas. Quanto resta depois de 8 horas?"
+   - _tela:_ [pergunta-relâmpago] relógio e a barra caindo.
+
+**Resumo:** "Meia-vida: cai pela metade" · "5 meias-vidas: sai ou estabiliza" · "Clearance ↓ → meia-vida ↑".
+
+**Questões-alvo:** 76e90b00-99ce-5090-a4f6-c04fef91ede7 · a4593308-d1dc-52dd-90c7-df599b0dab44 · 907a9d0a-7b50-59bb-8832-3382c087fb6c
+
+> Fonte: conceito de farmacologia básica (Goodman & Gilman; Rang & Dale); sem norma a conferir.
+
+---
+
+## VA-228 · Verminoses e outras parasitoses pelo nome popular
+`verminoses-nomes-populares` (slug da fila: `verminoses-seus-nomes-populares`) · Doenças transmissíveis · 8 questões · fila nº 186
+
+1. **ideia**
+   - "Muita questão troca o nome científico pelo nome do povo. Vamos ligar os pares."
+   - _tela:_ [tabela comparativa] duas colunas: nome científico × nome popular.
+2. **lombriga**
+   - "Ascaridíase é a lombriga. Teníase é a solitária, da carne mal passada. E os ovos da tênia, engolidos, causam a cisticercose."
+   - _tela:_ [tabela comparativa] três pares se ligando com linhas.
+3. **amarelao**
+   - "Ancilostomíase é o amarelão, o verme que entra pelo pé descalço e causa anemia. Esquistossomose é a barriga-d'água, pega em água doce com caramujo."
+   - _tela:_ [tabela comparativa] pé descalço · barriga inchada.
+4. **oxiuro**
+   - "Enterobíase, ou oxiurose, dá coceira no ânus à noite, comum em criança."
+   - _tela:_ [tabela comparativa] mais um par: oxiúro · coceira noturna.
+5. **nao-verme**
+   - "Cuidado com os intrusos. Bicho-de-pé é uma pulga. Sarna é um ácaro. E malária, também chamada de maleita ou impaludismo, é causada por um protozoário, não por verme."
+   - _tela:_ [classificação em caixas] caixa "não é verme": pulga · ácaro · protozoário.
+6. **leishmaniose**
+   - "A leishmaniose tem duas formas: a tegumentar, de pele e mucosa, e a visceral, o calazar."
+   - _tela:_ [classificação em caixas] pele × órgãos internos.
+7. **pergunta**
+   - "Pergunta-relâmpago: barriga-d'água é o nome popular de qual doença?"
+   - _tela:_ [pergunta-relâmpago] gota de água com um caramujo.
+
+**Resumo:** "Lombriga: ascaridíase · Solitária: teníase" · "Amarelão: ancilostomíase · Barriga-d'água: esquistossomose" · "Maleita: protozoário".
+
+**Questões-alvo:** 35168817-68f2-5b4d-a39c-e90196b12244 · 6244c15a-5b36-5f94-9260-0838c9609e0c · 6a2845a5-d7c5-5648-ad65-3843d415b5f9 · d5e52d27-b371-544b-ae62-f090a057732e
+
+> Fonte: Ministério da Saúde, *Doenças infecciosas e parasitárias: guia de bolso* e *Guia de Vigilância em Saúde* (bvsms.saude.gov.br).
+
+---
+
+## VA-229 · Modalidades de CAPS: porte, público e horário
+`modalidades-caps` (slug da fila: `modalidades-caps-porte-publico-funcionamento`) · Saúde mental e RAPS · 10 questões · fila nº 190
+
+1. **o-que**
+   - "O CAPS é o serviço aberto e comunitário da rede de saúde mental. Atende sofrimento psíquico grave e persistente, e uso de álcool e outras drogas."
+   - _tela:_ [cartão de lei] fachada do CAPS com a porta aberta.
+2. **porte**
+   - "A modalidade depende do tamanho da população. CAPS I: acima de 15 mil habitantes. CAPS II: acima de 70 mil. CAPS III: acima de 150 mil."
+   - _tela:_ [pirâmide] três degraus: 15 mil · 70 mil · 150 mil.
+3. **24h**
+   - "O CAPS III funciona 24 horas, inclusive fim de semana e feriado, com acolhimento noturno."
+   - _tela:_ [contador] relógio girando 24 h sobre o degrau do CAPS III.
+4. **ad**
+   - "O CAPS AD é para álcool e outras drogas, acima de 70 mil habitantes. O CAPS AD III também é 24 horas, acima de 150 mil."
+   - _tela:_ [tabela comparativa] CAPS AD: 70 mil × CAPS AD III: 150 mil · 24 h.
+5. **i**
+   - "O CAPS i, com i minúsculo, é o infantojuvenil: crianças e adolescentes, acima de 70 mil habitantes."
+   - _tela:_ [classificação em caixas] caixa "i = infância e adolescência".
+6. **pergunta**
+   - "Pergunta-relâmpago: qual CAPS atende de madrugada, o II ou o III?"
+   - _tela:_ [pergunta-relâmpago] lua sobre os degraus.
+
+**Resumo:** "I: 15 mil · II: 70 mil · III: 150 mil, 24 h" · "AD: drogas · i: crianças e adolescentes".
+
+**Questões-alvo:** 28755dee-2e80-58e3-b06a-24386a93d42a · 3e77e164-587a-5fa9-a082-040c5532e461 · 86cc8897-3f54-55ea-8ac3-8ea80cf0278f · 8e4a3829-cc44-5101-9103-b84cbdab79d6
+
+> Fonte: Portaria de Consolidação nº 3/2017, Anexo V, art. 7º, § 4º (origem: Portaria 3.088/2011), conferida em bvsms.saude.gov.br em 08/12/2026. O CAPS AD IV (Portaria 3.588/2017) foi revogado pela Portaria GM/MS 757/2023: não citar.
+
+---
+
+## VA-230 · Anemia da doença crônica: como ler os exames de ferro
+`anemia-doenca-cronica-ferro` (slug da fila: `exames-ferro-anemia-doenca-cronica`) · Clínica médica · 9 questões · fila nº 191
+
+1. **o-que**
+   - "A anemia da doença crônica aparece em quem tem inflamação por muito tempo: infecção crônica, artrite reumatoide, câncer ou doença dos rins."
+   - _tela:_ [classificação em caixas] quatro ícones de doença levando à mesma gota de sangue.
+2. **mecanismo**
+   - "A inflamação aumenta a hepcidina, um hormônio que tranca o ferro nos depósitos. Tem ferro guardado, mas ele não chega à medula para fazer hemácia."
+   - _tela:_ [fluxograma] inflamação → hepcidina ↑ → cadeado no depósito → medula sem ferro.
+3. **exames**
+   - "Por isso os exames mostram ferro no sangue baixo, mas ferritina normal ou alta, porque o estoque está cheio. A capacidade de ligar ferro, a transferrina, fica normal ou baixa."
+   - _tela:_ [tabela comparativa] coluna "doença crônica": ferro ↓ · ferritina ↑ ou normal · transferrina ↓ ou normal.
+4. **ferropriva**
+   - "Na falta de ferro de verdade é o contrário: ferritina baixa, porque o estoque acabou, e transferrina alta, buscando ferro."
+   - _tela:_ [tabela comparativa] segunda coluna "ferropriva": ferritina ↓ · transferrina ↑.
+5. **forma**
+   - "A anemia da doença crônica costuma ser normocítica e normocrômica, hemácia de tamanho e cor normais. Hemácia grande, macrocítica, faz pensar em falta de B12 ou de ácido fólico."
+   - _tela:_ [classificação em caixas] três tamanhos de hemácia: pequena · normal · grande.
+6. **pergunta**
+   - "Pergunta-relâmpago: ferritina alta com ferro sérico baixo combina com qual anemia?"
+   - _tela:_ [pergunta-relâmpago] as duas colunas piscam.
+
+**Resumo:** "Doença crônica: ferritina normal ou alta" · "Ferropriva: ferritina baixa, transferrina alta" · "Culpada: hepcidina".
+
+**Questões-alvo:** 098d2ece-54e6-5310-a179-de078086ab90 · 15d2f5e2-6e0d-578f-adc3-09dfc0d63dab · 1a9b8d8f-79e5-5be2-902c-d020b43da60e · 4f5b98f4-ba89-5b8b-b75d-d3d7b3e5d76a
+
+> Fonte: conceito de clínica médica (Harrison; Manual MSD); sem norma do MS a conferir.
+
+---
+
+## VA-231 · Retocolite ulcerativa × doença de Crohn
+`retocolite-x-crohn` (slug da fila: `retocolite-ulcerativa-doenca-crohn`) · Clínica médica · 9 questões · fila nº 192
+
+1. **dii**
+   - "Retocolite ulcerativa e doença de Crohn são as doenças inflamatórias intestinais. Causa exata desconhecida, com genética, imunidade e ambiente. Atingem homens e mulheres por igual, em geral jovens."
+   - _tela:_ [tabela comparativa] duas colunas: retocolite × Crohn.
+2. **onde**
+   - "A retocolite começa no reto e sobe pelo intestino grosso sem pular trechos. O Crohn pode aparecer da boca ao ânus, em trechos salteados, e gosta do fim do intestino delgado, o íleo terminal."
+   - _tela:_ [classificação em caixas] dois tubos digestivos: um pintado contínuo a partir do reto, outro com manchas salteadas.
+3. **profundidade**
+   - "A retocolite inflama só a mucosa, a camada de dentro. O Crohn atravessa a parede toda, por isso forma fístulas e estreitamentos."
+   - _tela:_ [pirâmide] camadas da parede: uma acende só a de dentro, a outra acende todas.
+4. **sintomas**
+   - "Na retocolite, o sinal típico é diarreia com sangue e muco. No Crohn, dor abdominal, perda de peso e fístula perto do ânus."
+   - _tela:_ [tabela comparativa] sangue · muco × dor · peso ↓ · fístula.
+5. **cigarro**
+   - "Um detalhe que cai: o cigarro piora o Crohn. Na retocolite, curiosamente, o fumo parece proteger, o que não quer dizer que se deva fumar."
+   - _tela:_ [tabela comparativa] cigarro: Crohn ↑ × retocolite ↓.
+6. **pergunta**
+   - "Pergunta-relâmpago: inflamação que atravessa a parede e forma fístula. Qual das duas?"
+   - _tela:_ [pergunta-relâmpago] as duas colunas piscam.
+
+**Resumo:** "Retocolite: reto para cima, contínua, mucosa" · "Crohn: boca ao ânus, salteado, parede toda".
+
+**Questões-alvo:** bb2559e4-f74e-5181-9593-3239ed962b5f · 7c663959-1368-574b-8c5d-44a843207791 · b3d73f75-68ce-52d1-9d9e-a4b3497cc461 · a4804cbc-1bb5-53d8-be3b-2c6bee709610
+
+> Fonte: Ministério da Saúde, *PCDT Doença de Crohn* e *PCDT Retocolite Ulcerativa* (gov.br/conitec).
+
+---
+
+## VA-232 · O farmacêutico responsável técnico e a Lei 13.021
+`farmaceutico-responsavel-tecnico` (slug da fila: `responsabilidade-farmaceutico-responsavel-tecnico`) · Assistência farmacêutica no SUS · 11 questões · fila nº 198
+
+1. **lei**
+   - "A Lei 13.021, de 2014, mudou o jeito de ver a farmácia: ela deixou de ser só comércio e passou a ser unidade de prestação de serviços de assistência à saúde."
+   - _tela:_ [cartão de lei] "Lei 13.021/2014" com *unidade de prestação de serviços* em destaque.
+2. **tipos**
+   - "A lei divide as farmácias em dois tipos: sem manipulação, que é a drogaria, e com manipulação."
+   - _tela:_ [classificação em caixas] duas caixas: sem manipulação · com manipulação.
+3. **presenca**
+   - "O farmacêutico é o responsável técnico e tem de estar presente durante todo o horário de funcionamento."
+   - _tela:_ [contador] relógio do horário de funcionamento com o farmacêutico em todas as horas.
+4. **atendente**
+   - "O atendente de farmácia ajuda: recebe, organiza e guarda os produtos, e atende o público sob supervisão."
+   - "Ele não troca a receita, não manipula, não orienta tratamento sozinho e não assume a responsabilidade técnica."
+   - _tela:_ [tabela comparativa] atendente: ✓ receber, guardar, apoiar × ✗ trocar receita, manipular, orientar sozinho.
+5. **farmaceutico**
+   - "Ao farmacêutico cabem a dispensação com orientação, a farmacovigilância, a guarda dos controlados e o cuidado com o uso racional dos remédios."
+   - _tela:_ [fluxograma] receita → avaliação → dispensação → orientação.
+6. **pergunta**
+   - "Pergunta-relâmpago: o farmacêutico pode sair e deixar o atendente responsável pela farmácia?"
+   - _tela:_ [pergunta-relâmpago] balcão com o farmacêutico saindo.
+
+**Resumo:** "Farmácia = serviço de saúde" · "Farmacêutico presente o tempo todo" · "Atendente apoia, não substitui".
+
+**Questões-alvo:** 027927bc-da30-5c74-83ff-1326b3c6a3f6 · 1b810296-e55f-50dd-a411-58b95f7e2197 · 1ea17677-05ed-5ef1-be47-6667e8d10caf · 246b657b-9da0-5590-9cf5-1a77237fdd55
+
+> Fonte: Lei 13.021/2014, arts. 3º, 5º e 6º (planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13021.htm).
+
+---
+
+## VA-233 · Resíduos de serviços de saúde: os grupos A, B, C, D e E
+`residuos-servicos-saude-grupos` (slug da fila: `classificacao-residuos-saude`) · Gerenciamento de resíduos e coleta seletiva · 11 questões · fila nº 199
+
+1. **cinco**
+   - "Lixo de serviço de saúde se separa em cinco grupos, de A a E. Cada um tem saco, símbolo e destino próprios."
+   - _tela:_ [classificação em caixas] cinco lixeiras com as letras.
+2. **a-b-c**
+   - "A: infectante, com risco biológico, como sangue e peças com secreção, em saco branco leitoso. B: químico, como remédio vencido e reagente. C: radioativo."
+   - _tela:_ [classificação em caixas] três lixeiras acendem com os símbolos de risco biológico, químico e radiação.
+3. **d**
+   - "D: comum, igual ao lixo de casa, que pode ir para reciclagem, como papel e restos de comida."
+   - _tela:_ [classificação em caixas] lixeira D com as cores da coleta seletiva.
+4. **e**
+   - "E: perfurocortante, como agulha, lâmina e ampola quebrada. Vai em caixa rígida, resistente a furo, nunca em saco plástico."
+   - "Mesmo em casa, caco de vidro vai em pote ou caixa rígida, e não em saquinho."
+   - _tela:_ [tabela comparativa] caixa rígida ✓ × saco plástico ✗.
+5. **tratamento**
+   - "O tratamento depende do grupo: autoclave, desinfecção química, trituração e incineração. Agulha e seringa usadas são resíduo de risco, que segue para tratamento como a incineração, e não para o lixo comum."
+   - _tela:_ [fluxograma] coleta → tratamento (autoclave · incineração) → destino final.
+6. **pergunta**
+   - "Pergunta-relâmpago: luva com sangue vai em qual grupo?"
+   - _tela:_ [pergunta-relâmpago] luva caindo sobre as cinco lixeiras.
+
+**Resumo:** "A biológico · B químico · C radioativo" · "D comum · E perfurocortante em caixa rígida".
+
+**Questões-alvo:** 6268b6e2-9545-5fc6-9525-50f6cb24fd28 · b169e81a-fa5d-50bf-b7a0-65a16d88334e · ebd3a7a0-8236-5029-87d0-0b00385afcb7 · ede277af-7204-5fc3-93bd-4acc63550f0f
+
+> ⚖️ RDC Anvisa nº 222/2018, que revogou a RDC 306/2004 (gov.br/anvisa). Questões antigas citam a RDC 306; os cinco grupos seguem os mesmos.
+
+---
+
+## VA-234 · Genérico, similar e referência: o nome dos remédios
+`generico-similar-referencia` (slug da fila: `nome-generico-comercial-medicamento-referencia`) · Farmacologia · 9 questões · fila nº 200
+
+1. **dois-nomes**
+   - "Todo remédio tem o nome do princípio ativo, a substância que age, e pode ter um nome comercial, a marca do laboratório."
+   - _tela:_ [tabela comparativa] princípio ativo × nome de marca, numa caixa de remédio.
+2. **referencia**
+   - "Medicamento de referência é o inovador, o primeiro registrado, que provou eficácia e segurança. Ele tem nome de marca."
+   - _tela:_ [cartão de lei] caixa com estrela "referência".
+3. **generico**
+   - "O genérico tem o mesmo princípio ativo, dose e forma, e provou ser bioequivalente ao de referência. Por isso é intercambiável. Na caixa vem só o nome do princípio ativo e a tarja com o G."
+   - _tela:_ [classificação em caixas] caixa com o "G" e a palavra "intercambiável".
+4. **similar**
+   - "O similar também tem o mesmo princípio ativo, mas é vendido com nome de marca. Os que passaram pelos testes de equivalência entram numa lista de intercambiáveis."
+   - _tela:_ [tabela comparativa] referência · genérico · similar, três colunas.
+5. **classe**
+   - "Outra pergunta frequente é a classe pelo nome: antineoplásico trata câncer, anti-hipertensivo trata pressão alta, antiviral trata vírus, antibiótico trata bactéria."
+   - _tela:_ [classificação em caixas] quatro classes com ícone.
+6. **pergunta**
+   - "Pergunta-relâmpago: na caixa aparece só o princípio ativo e uma tarja amarela com G. Que tipo de remédio é?"
+   - _tela:_ [pergunta-relâmpago] caixa girando.
+
+**Resumo:** "Referência: o inovador" · "Genérico: bioequivalente, intercambiável" · "Similar: tem marca".
+
+**Questões-alvo:** b480def9-91ac-573f-adb5-41c7f8ec2522 · 576f33f0-9bf1-5a00-b944-d2566743015e · 61c96f3b-77fc-50ca-85eb-55c0164706d5 · b9b9a8c6-d7fa-53d7-9945-d7b4cfe5c793
+
+> Fonte: Lei 9.787/1999, art. 3º (planalto.gov.br/ccivil_03/leis/l9787.htm); similar intercambiável na RDC Anvisa 58/2014.
+
+---
+
+## VA-235 · Vias de administração das vacinas
+`vias-administracao-vacinas` · Imunização · 13 questões · fila nº 211
+
+1. **quatro**
+   - "As vacinas do calendário usam quatro vias: oral, intradérmica, subcutânea e intramuscular."
+   - _tela:_ [pirâmide] corte da pele com as camadas: epiderme, derme, tecido subcutâneo, músculo.
+2. **oral**
+   - "Oral: a do rotavírus, em gotas na boca."
+   - _tela:_ [classificação em caixas] caixa "oral" com conta-gotas.
+3. **id**
+   - "Intradérmica: a BCG, contra a tuberculose. Dose bem pequena, de 0,1 mililitro, no braço direito, ao nascer, de preferência ainda na maternidade."
+   - _tela:_ [contador] seringa de 0,1 mL entrando rasinha na derme.
+4. **sc**
+   - "Subcutânea: as de vírus vivo atenuado aplicadas com agulha, como tríplice viral, varicela e febre amarela."
+   - _tela:_ [classificação em caixas] agulha na camada de gordura, com três frascos.
+5. **im**
+   - "Intramuscular: a maioria das outras, como penta, hepatite B, pneumocócica, meningocócica, dupla adulto, gripe e HPV. Em bebê, na coxa; em criança maior e adulto, no deltoide."
+   - _tela:_ [tabela comparativa] bebê: coxa × adulto: deltoide.
+6. **pergunta**
+   - "Pergunta-relâmpago: qual vacina do calendário vai na derme, a camada mais rasa onde se aplica injeção?"
+   - _tela:_ [pergunta-relâmpago] a derme pisca.
+
+**Resumo:** "Oral: rotavírus" · "Intradérmica: BCG, 0,1 mL" · "Subcutânea: tríplice viral, varicela, febre amarela" · "O resto: músculo".
+
+**Questões-alvo:** 240aff21-619f-567f-bcea-8c7f2776ca4f · 269690dc-40f3-51cc-887a-ba41b5b1f33c · 339fd69f-1a63-5135-b74a-43675e20f2c6 · 3d2eefe2-6dd8-551e-a8df-8ad72c745a46
+
+> ⚖️ Ministério da Saúde, *Manual de Normas e Procedimentos para Vacinação* e Calendário Técnico Nacional de Vacinação (gov.br/saude/vacinacao); conferir a via de cada vacina na versão vigente antes de gravar.
+
+---
+
+## VA-236 · Siglas das IST: o que significam IST, HIV e HPV
+`siglas-ist-hiv-hpv` (slug da fila: `siglas-doencas-que-ist`) · Doenças transmissíveis · 6 questões · fila nº 213
+
+1. **ist**
+   - "IST quer dizer infecção sexualmente transmissível. O Ministério da Saúde trocou DST por IST porque a pessoa pode ter a infecção sem sintoma nenhum, sem 'doença' aparente."
+   - _tela:_ [linha do tempo] ~DST~ → 2016 IST.
+2. **hiv**
+   - "HIV é o vírus da imunodeficiência humana. Aids é a doença que ele causa quando derruba a defesa do corpo."
+   - _tela:_ [tabela comparativa] HIV: o vírus × aids: a doença.
+3. **hpv**
+   - "HPV é o papilomavírus humano. Infecta pele e mucosa e pode causar verrugas genitais, o condiloma, com cara de couve-flor, e câncer, como o do colo do útero."
+   - _tela:_ [cartão de lei] H · P · V, cada letra virando uma palavra.
+4. **intrusas**
+   - "Quando a questão mistura siglas, separe: HAS é hipertensão, DPOC é doença pulmonar, ELA é doença neurológica, IRC é insuficiência renal. Nenhuma delas é IST."
+   - _tela:_ [classificação em caixas] caixa "IST" × caixa "outras siglas".
+5. **trico**
+   - "A tricomoníase também é IST: causa corrimento e coceira na mulher e pode não dar sintoma no homem. Trata-se o casal."
+   - _tela:_ [classificação em caixas] casal com o ícone de tratamento duplo.
+6. **pergunta**
+   - "Pergunta-relâmpago: o que quer dizer a letra P em HPV?"
+   - _tela:_ [pergunta-relâmpago] a letra P pulsa.
+
+**Resumo:** "IST: infecção sexualmente transmissível" · "HIV: vírus · aids: doença" · "HPV: papilomavírus humano".
+
+**Questões-alvo:** 4ab1862b-6835-5184-a5e1-5c4392401fe7 · c4e3c014-66a6-5b9c-8090-751eb0853bfe · de9ca58a-d5e3-56a9-9f6d-ae874d5128e9 · e9fcb02f-185b-5055-b481-66b9f24643d5
+
+> Fonte: Ministério da Saúde, *PCDT para Atenção Integral às Pessoas com IST* (gov.br/aids); troca de DST por IST no Decreto 8.901/2016.
+
+---
+
+## VA-237 · Vacinas na gestação: o que pode e o que não pode
+`vacinas-na-gestacao` (slug da fila: `vacinas-gestacao-que-pode-que`) · Imunização · 6 questões · fila nº 214
+
+1. **regra**
+   - "A regra geral: na gravidez, vacina de vírus vivo atenuado não pode. Vacina inativada, de pedaço do micróbio ou de toxina, pode."
+   - _tela:_ [tabela comparativa] vivo atenuado ✗ × inativada ✓.
+2. **nao**
+   - "Não pode: tríplice viral, tetra viral e varicela. A de febre amarela só em situação especial, avaliando o risco."
+   - _tela:_ [classificação em caixas] caixa vermelha com os frascos.
+3. **sim**
+   - "Pode e é recomendada: dupla adulto, a dT, e a dTpa, que protege o bebê da coqueluche, a partir da 20ª semana, em toda gestação."
+   - _tela:_ [linha do tempo] gestação de 0 a 40 semanas, marco na 20ª.
+4. **mais**
+   - "Também: hepatite B, gripe, covid, e, desde o fim de 2025, a vacina contra o vírus sincicial respiratório, a partir da 28ª semana, que protege o bebê da bronquiolite."
+   - _tela:_ [linha do tempo] marco na 28ª semana com o pulmão de um bebê.
+5. **inativada**
+   - "E a raiva? A vacina é de vírus inativado. Se houver exposição, a gestante pode e deve tomar."
+   - _tela:_ [cartão de lei] frasco "raiva · vírus inativado · pode".
+6. **pergunta**
+   - "Pergunta-relâmpago: a vacina que protege contra sarampo, caxumba e rubéola pode ser dada à gestante?"
+   - _tela:_ [pergunta-relâmpago] frasco entre as caixas verde e vermelha.
+
+**Resumo:** "Vivo atenuado: não" · "dTpa a partir de 20 semanas" · "VSR a partir de 28 semanas".
+
+**Questões-alvo:** 54d3e5f6-449e-5958-9bf4-d5775605f0d9 · 65ae7536-6515-521f-9ede-d1881040a016 · ca47d127-18ef-5b02-81fc-6d2364e91948 · 58596afd-6f9f-5b09-ac07-11bf4d223bbf
+
+> Fonte: Calendário Técnico Nacional de Vacinação da Gestante (gov.br/saude/pt-br/vacinacao/calendario-tecnico) e *Estratégia de vacinação contra o VSR em gestantes* (gov.br/saude), conferidos em 08/12/2026.
+
+---
+
+## VA-238 · Limpeza, desinfecção, esterilização, antissepsia e assepsia
+`limpeza-desinfeccao-esterilizacao` (slug da fila: `limpeza-desinfeccao-esterilizacao-antissepsia-assepsia`) · Biossegurança e central de material e esterilização · 10 questões · fila nº 215
+
+1. **escada**
+   - "Os termos formam uma escada, do que tira menos ao que tira tudo."
+   - _tela:_ [pirâmide] escada de três degraus: limpeza → desinfecção → esterilização.
+2. **limpeza**
+   - "Limpeza: tira a sujeira, de forma mecânica e/ou química, com água, detergente e fricção. Vem sempre antes de tudo."
+   - _tela:_ [pirâmide] primeiro degrau com escova e detergente.
+3. **desinfeccao**
+   - "Desinfecção: elimina os micro-organismos de objetos e superfícies, menos os esporos."
+   - "Esterilização: elimina todas as formas de vida, inclusive os esporos. É o caso da autoclave."
+   - _tela:_ [pirâmide] degraus 2 e 3, com o esporo resistindo no segundo e sumindo no terceiro.
+4. **pele**
+   - "Antissepsia é na pele, na mucosa ou em tecido vivo: elimina ou inibe os micro-organismos, como o álcool antes da injeção."
+   - _tela:_ [tabela comparativa] objeto: desinfecção × pele: antissepsia.
+5. **assepsia**
+   - "Assepsia é o conjunto de cuidados para não deixar o micróbio chegar, como campo estéril e luva estéril. E descontaminação é o conjunto de limpeza, desinfecção ou esterilização que torna o objeto seguro para manusear."
+   - _tela:_ [classificação em caixas] escudo "impedir a entrada" × balde "tornar seguro".
+6. **pergunta**
+   - "Pergunta-relâmpago: passar álcool no braço antes da vacina é desinfecção ou antissepsia?"
+   - _tela:_ [pergunta-relâmpago] algodão no braço.
+
+**Resumo:** "Limpeza → desinfecção (sem esporos) → esterilização (tudo)" · "Antissepsia: tecido vivo" · "Assepsia: impedir a contaminação".
+
+**Questões-alvo:** 0d5ed4f6-0088-589e-8a9c-f9911b19dd95 · 4e5db73f-5e3a-5063-b472-88d91bf3b983 · 6a6f41f2-e1aa-5e14-94d3-5f01893349e6 · 7088317a-1d0d-51fd-a091-5ef14388867b
+
+> Fonte: Anvisa, *Serviços Odontológicos: Prevenção e Controle de Riscos* (2006) e RDC 15/2012 (processamento de produtos para saúde), em gov.br/anvisa.
+
+---
+
+## VA-239 · Dislipidemia: tipos, causas e sinais no corpo
+`dislipidemia-sinais-causas` (slug da fila: `dislipidemia-fatores-risco-cardiovascular`) · Clínica médica · 8 questões · fila nº 216
+
+1. **o-que**
+   - "Dislipidemia é gordura do sangue fora do lugar: LDL ou triglicérides altos, ou HDL baixo. Ela acelera a aterosclerose."
+   - _tela:_ [contador] artéria estreitando com placa amarela.
+2. **risco**
+   - "Fatores de risco maiores: diabetes, hipertensão, tabagismo e a própria dislipidemia. Alguns mudam, como o cigarro; outros não, como idade e história familiar."
+   - _tela:_ [tabela comparativa] mutáveis × imutáveis.
+3. **secundaria**
+   - "Antes de culpar só a genética, procure causas secundárias: hipotireoidismo, diabetes descompensado, doença dos rins, álcool e remédios como diurético tiazídico e corticoide."
+   - _tela:_ [classificação em caixas] cinco caixas com as causas.
+4. **sinais**
+   - "Quase sempre não dá sintoma. Mas há sinais: LDL muito alto pode formar xantomas nos tendões e arco corneano em gente jovem. Triglicérides muito altos dão xantomas eruptivos e sangue com aspecto de leite."
+   - _tela:_ [tabela comparativa] LDL: tendão · arco no olho × triglicérides: pele · soro leitoso.
+5. **meta**
+   - "A meta de LDL não é um número único: quanto maior o risco cardiovascular, menor o alvo. E tudo começa pelo estilo de vida: dieta, atividade física e parar de fumar."
+   - _tela:_ [pirâmide] risco baixo → muito alto, com o alvo de LDL descendo.
+6. **pergunta**
+   - "Pergunta-relâmpago: paciente com hipotireoidismo e colesterol alto. Qual é a primeira suspeita de causa?"
+   - _tela:_ [pergunta-relâmpago] tireoide piscando.
+
+**Resumo:** "LDL ↑, TG ↑ ou HDL ↓" · "Causas secundárias: tireoide, diabetes, rim, remédios" · "Meta de LDL depende do risco".
+
+**Questões-alvo:** 185e9972-a95c-56c4-a86d-8b62650b5cfd · 378ec19f-8454-5960-86d9-3e7b0f14afbc · 8d439000-5c5e-5e31-b242-e2728a7038a4 · 93676f4a-41e5-5d00-88c0-49f0bf2dae8b
+
+> ⚖️ Sociedade Brasileira de Cardiologia, *Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose* (versão 2025, publicacoes.cardiol.br); não citar números de meta sem conferir a tabela vigente.
