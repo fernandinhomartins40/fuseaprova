@@ -97,13 +97,9 @@ P2 e P3 (Agente Sanitário, Endemias, Técnico de Controle, códigos de ética d
 - Rodar o relatório `cli foco:cargo` antes e depois.
 - O app não muda de tela: é só dado e regra.
 
-## Calendário até 09/12
+## Ordem de execução
 
-| Quando | O quê |
-|---|---|
-| 07/12 (noite) | A1 e D1 começam. C1 e C2 começam os resumos. B1 confere os roteiros. |
-| 08/12 | A2 e A3. B0. B2, o lote 21. C1 e C2 com as questões em rascunho para o dono revisar. C3 começa. |
-| 09/12 | B3, o lote 22. C3 e C4. Revisão do dono, publicação e deploy. |
+Sem calendário: as frentes correm em paralelo até o limite da sessão e continuam na próxima. Vídeos seguem a fila de [FABRICA-VIDEOS.md](FABRICA-VIDEOS.md).
 
 ## Riscos
 
