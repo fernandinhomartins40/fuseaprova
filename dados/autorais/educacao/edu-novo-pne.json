@@ -1,0 +1,791 @@
+{
+ "assunto": "edu-novo-pne",
+ "nome": "Novo PNE 2026-2036 (Lei 15.388/2026)",
+ "cargos": [
+  "201"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "De acordo com a Lei nº 15.388/2026, o Plano Nacional de Educação (PNE) tem duração de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "5 anos, contados da publicação da lei."
+    },
+    {
+     "letra": "B",
+     "texto": "prazo indeterminado, até a aprovação de novo plano."
+    },
+    {
+     "letra": "C",
+     "texto": "10 anos, contados de 1º de janeiro de 2025."
+    },
+    {
+     "letra": "D",
+     "texto": "4 anos, coincidindo com o mandato presidencial."
+    },
+    {
+     "letra": "E",
+     "texto": "10 anos, contados da publicação da lei."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 1º aprova o PNE \"com duração de 10 (dez) anos a contar da publicação desta Lei\", para cumprir o art. 214 da Constituição.",
+   "aula": {
+    "titulo": "O que é o Novo PNE",
+    "texto": "O **Plano Nacional de Educação** é a lei que planeja a educação do país por **10 anos**, contados da publicação. O novo PNE é a **Lei 15.388/2026** (vale de 2026 a 2036) e cumpre o **art. 214 da Constituição**. No Anexo I, ele tem **19 objetivos**, cada um com **metas** e **estratégias**.",
+    "exemplos": [
+     "O PNE anterior era a Lei 13.005/2014.",
+     "Metas têm letra (1.a, 3.a); estratégias têm número (1.1, 7.18).",
+     "Diretriz orienta; objetivo é a mudança esperada; meta mede; estratégia é a ação."
+    ],
+    "macete": "D-O-M-E: Diretriz, Objetivo, Meta, Estratégia, do mais geral ao mais concreto.",
+    "atencao": "Meta é a que tem **número e prazo**: é o que permite verificar o alcance do objetivo."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), art. 1º. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Segundo o art. 2º da Lei nº 15.388/2026, as \"referências qualitativas e quantitativas que permitem verificar o alcance das mudanças expressas nos objetivos, dentro de intervalo de tempo determinado\" são as:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "diretrizes."
+    },
+    {
+     "letra": "B",
+     "texto": "estratégias."
+    },
+    {
+     "letra": "C",
+     "texto": "metas."
+    },
+    {
+     "letra": "D",
+     "texto": "objetivos gerais."
+    },
+    {
+     "letra": "E",
+     "texto": "conferências."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 2º, III, define metas como referências qualitativas e quantitativas com prazo. Diretrizes são orientações gerais; objetivos são as mudanças esperadas; estratégias são as ações propostas aos governos.",
+   "aula": {
+    "titulo": "O que é o Novo PNE",
+    "texto": "O **Plano Nacional de Educação** é a lei que planeja a educação do país por **10 anos**, contados da publicação. O novo PNE é a **Lei 15.388/2026** (vale de 2026 a 2036) e cumpre o **art. 214 da Constituição**. No Anexo I, ele tem **19 objetivos**, cada um com **metas** e **estratégias**.",
+    "exemplos": [
+     "O PNE anterior era a Lei 13.005/2014.",
+     "Metas têm letra (1.a, 3.a); estratégias têm número (1.1, 7.18).",
+     "Diretriz orienta; objetivo é a mudança esperada; meta mede; estratégia é a ação."
+    ],
+    "macete": "D-O-M-E: Diretriz, Objetivo, Meta, Estratégia, do mais geral ao mais concreto.",
+    "atencao": "Meta é a que tem **número e prazo**: é o que permite verificar o alcance do objetivo."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), art. 2º. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "No Novo PNE (Lei nº 15.388/2026), as \"ações propostas aos governos das diferentes esferas federativas para atingir os objetivos e as metas\" correspondem às:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "estratégias."
+    },
+    {
+     "letra": "B",
+     "texto": "metas."
+    },
+    {
+     "letra": "C",
+     "texto": "diretrizes."
+    },
+    {
+     "letra": "D",
+     "texto": "objetivos."
+    },
+    {
+     "letra": "E",
+     "texto": "projeções do Inep."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "É a definição de estratégias do art. 2º, IV.",
+   "aula": {
+    "titulo": "O que é o Novo PNE",
+    "texto": "O **Plano Nacional de Educação** é a lei que planeja a educação do país por **10 anos**, contados da publicação. O novo PNE é a **Lei 15.388/2026** (vale de 2026 a 2036) e cumpre o **art. 214 da Constituição**. No Anexo I, ele tem **19 objetivos**, cada um com **metas** e **estratégias**.",
+    "exemplos": [
+     "O PNE anterior era a Lei 13.005/2014.",
+     "Metas têm letra (1.a, 3.a); estratégias têm número (1.1, 7.18).",
+     "Diretriz orienta; objetivo é a mudança esperada; meta mede; estratégia é a ação."
+    ],
+    "macete": "D-O-M-E: Diretriz, Objetivo, Meta, Estratégia, do mais geral ao mais concreto.",
+    "atencao": "Meta é a que tem **número e prazo**: é o que permite verificar o alcance do objetivo."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), art. 2º, IV. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Quantos objetivos o Anexo I da Lei nº 15.388/2026 (Novo PNE) apresenta?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "10"
+    },
+    {
+     "letra": "B",
+     "texto": "12"
+    },
+    {
+     "letra": "C",
+     "texto": "17"
+    },
+    {
+     "letra": "D",
+     "texto": "19"
+    },
+    {
+     "letra": "E",
+     "texto": "20"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O Anexo I tem 19 objetivos, do Objetivo 1 (creche e pré-escola) ao Objetivo 19 (qualidade e equidade nas condições de oferta, com o financiamento). Não confunda: o art. 4º lista 12 objetivos gerais e o art. 3º, 17 diretrizes; o PNE de 2014 tinha 20 metas.",
+   "aula": {
+    "titulo": "O que é o Novo PNE",
+    "texto": "O **Plano Nacional de Educação** é a lei que planeja a educação do país por **10 anos**, contados da publicação. O novo PNE é a **Lei 15.388/2026** (vale de 2026 a 2036) e cumpre o **art. 214 da Constituição**. No Anexo I, ele tem **19 objetivos**, cada um com **metas** e **estratégias**.",
+    "exemplos": [
+     "O PNE anterior era a Lei 13.005/2014.",
+     "Metas têm letra (1.a, 3.a); estratégias têm número (1.1, 7.18).",
+     "Diretriz orienta; objetivo é a mudança esperada; meta mede; estratégia é a ação."
+    ],
+    "macete": "D-O-M-E: Diretriz, Objetivo, Meta, Estratégia, do mais geral ao mais concreto.",
+    "atencao": "Meta é a que tem **número e prazo**: é o que permite verificar o alcance do objetivo."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), Anexo I. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Segundo a Lei nº 15.388/2026, os Municípios deverão publicar seus planos de educação, por lei específica e em consonância com o PNE, no prazo de até:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "6 meses da publicação do PNE."
+    },
+    {
+     "letra": "B",
+     "texto": "15 meses da publicação do PNE."
+    },
+    {
+     "letra": "C",
+     "texto": "12 meses da publicação do PNE."
+    },
+    {
+     "letra": "D",
+     "texto": "24 meses da publicação do PNE."
+    },
+    {
+     "letra": "E",
+     "texto": "5 anos da publicação do PNE."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 34 fixa até 12 meses para Estados e DF e até 15 meses para os Municípios. O art. 6º exige que os planos sejam elaborados mediante lei específica, de duração decenal.",
+   "aula": {
+    "titulo": "Planos estaduais e municipais",
+    "texto": "Estados, DF e Municípios devem ter **planos decenais de educação aprovados por lei específica**, alinhados ao PNE e feitos com participação da comunidade. Prazo: **12 meses** para Estados e DF e **15 meses** para Municípios, contados da publicação da lei nacional.",
+    "exemplos": [
+     "Plano municipal é lei aprovada pela Câmara, não decreto.",
+     "O primeiro plano de ações educacionais sai em até 6 meses após o plano de educação.",
+     "Os planos de ações são feitos a cada 2 anos."
+    ],
+    "macete": "Estado 12, Município 15.",
+    "atencao": "Decreto ou portaria não substituem a lei do plano."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), arts. 6º e 34. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Sobre os planos decenais de educação dos Estados, do Distrito Federal e dos Municípios, conforme a Lei nº 15.388/2026, é CORRETO afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "podem ser instituídos por decreto do chefe do Poder Executivo."
+    },
+    {
+     "letra": "B",
+     "texto": "são elaborados exclusivamente pelo Ministério da Educação."
+    },
+    {
+     "letra": "C",
+     "texto": "são dispensados nos Municípios com menos de 20 mil habitantes."
+    },
+    {
+     "letra": "D",
+     "texto": "têm duração de 4 anos, coincidindo com o plano plurianual."
+    },
+    {
+     "letra": "E",
+     "texto": "devem ser elaborados mediante lei específica, com participação da comunidade educacional e da sociedade civil."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 6º exige lei específica, de duração decenal, e o § 1º prevê a participação de representantes da comunidade educacional e da sociedade civil, inclusive de forma virtual, considerando as conferências de educação.",
+   "aula": {
+    "titulo": "Planos estaduais e municipais",
+    "texto": "Estados, DF e Municípios devem ter **planos decenais de educação aprovados por lei específica**, alinhados ao PNE e feitos com participação da comunidade. Prazo: **12 meses** para Estados e DF e **15 meses** para Municípios, contados da publicação da lei nacional.",
+    "exemplos": [
+     "Plano municipal é lei aprovada pela Câmara, não decreto.",
+     "O primeiro plano de ações educacionais sai em até 6 meses após o plano de educação.",
+     "Os planos de ações são feitos a cada 2 anos."
+    ],
+    "macete": "Estado 12, Município 15.",
+    "atencao": "Decreto ou portaria não substituem a lei do plano."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), art. 6º. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 15.388/2026, o monitoramento das metas do PNE pelo Inep terá publicação:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "anual, até 31 de dezembro."
+    },
+    {
+     "letra": "B",
+     "texto": "quadrienal, ao fim de cada conferência nacional."
+    },
+    {
+     "letra": "C",
+     "texto": "bienal, até 31 de março, com os índices dos 2 exercícios anteriores."
+    },
+    {
+     "letra": "D",
+     "texto": "semestral, no sítio do MEC."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas ao final da vigência do plano."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 11 determina publicação bienal, até 31 de março, dos índices de alcance das metas referentes aos 2 exercícios anteriores. A primeira publicação ocorre após 18 meses de vigência (art. 30).",
+   "aula": {
+    "titulo": "Quem acompanha o PNE",
+    "texto": "O **Inep** monitora as metas e publica os índices **a cada 2 anos, até 31 de março**. O **Fórum Nacional de Educação (FNE)** é instância **consultiva** de participação social e coordena as **conferências nacionais** (no mínimo 2, com até 4 anos de intervalo). No MEC funciona uma instância **tripartite** (União, Estados e Municípios).",
+    "exemplos": [
+     "Monitoram: MEC, CNE, comissões de educação da Câmara e do Senado e FNE.",
+     "O IBGE apoia o Inep com dados.",
+     "A primeira publicação do monitoramento sai após 18 meses de vigência."
+    ],
+    "macete": "Inep mede; FNE escuta e coordena conferências.",
+    "atencao": "O FNE é **consultivo**, não deliberativo."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), arts. 11 e 30. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "No Novo PNE, o Fórum Nacional de Educação (FNE) é definido como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "instância consultiva permanente de participação social, que acompanha as metas e coordena as conferências nacionais."
+    },
+    {
+     "letra": "B",
+     "texto": "órgão deliberativo que aprova as metas do PNE."
+    },
+    {
+     "letra": "C",
+     "texto": "autarquia responsável por calcular os indicadores das metas."
+    },
+    {
+     "letra": "D",
+     "texto": "comissão do Senado Federal encarregada de fiscalizar o PNE."
+    },
+    {
+     "letra": "E",
+     "texto": "conselho que escolhe os diretores das escolas públicas."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 10 define o FNE como instância consultiva permanente de participação social. Compete a ele acompanhar a implementação das metas e coordenar as conferências nacionais de educação. Quem calcula os indicadores é o Inep.",
+   "aula": {
+    "titulo": "Quem acompanha o PNE",
+    "texto": "O **Inep** monitora as metas e publica os índices **a cada 2 anos, até 31 de março**. O **Fórum Nacional de Educação (FNE)** é instância **consultiva** de participação social e coordena as **conferências nacionais** (no mínimo 2, com até 4 anos de intervalo). No MEC funciona uma instância **tripartite** (União, Estados e Municípios).",
+    "exemplos": [
+     "Monitoram: MEC, CNE, comissões de educação da Câmara e do Senado e FNE.",
+     "O IBGE apoia o Inep com dados.",
+     "A primeira publicação do monitoramento sai após 18 meses de vigência."
+    ],
+    "macete": "Inep mede; FNE escuta e coordena conferências.",
+    "atencao": "O FNE é **consultivo**, não deliberativo."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), art. 10. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Conforme a Lei nº 15.388/2026, as conferências nacionais de educação, durante a vigência do PNE, serão realizadas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma única vez, no último ano do plano."
+    },
+    {
+     "letra": "B",
+     "texto": "a cada 2 anos, organizadas pelo Inep."
+    },
+    {
+     "letra": "C",
+     "texto": "anualmente, sem etapas locais."
+    },
+    {
+     "letra": "D",
+     "texto": "no mínimo duas vezes, com intervalo de até 4 anos entre elas, precedidas de conferências estaduais, distritais e municipais."
+    },
+    {
+     "letra": "E",
+     "texto": "somente quando convocadas pelo Congresso Nacional."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 9º prevê no mínimo 2 conferências nacionais, precedidas das estaduais, distritais e municipais e articuladas pelo FNE. O § 1º fixa o intervalo de até 4 anos, admitindo convocação extraordinária.",
+   "aula": {
+    "titulo": "Quem acompanha o PNE",
+    "texto": "O **Inep** monitora as metas e publica os índices **a cada 2 anos, até 31 de março**. O **Fórum Nacional de Educação (FNE)** é instância **consultiva** de participação social e coordena as **conferências nacionais** (no mínimo 2, com até 4 anos de intervalo). No MEC funciona uma instância **tripartite** (União, Estados e Municípios).",
+    "exemplos": [
+     "Monitoram: MEC, CNE, comissões de educação da Câmara e do Senado e FNE.",
+     "O IBGE apoia o Inep com dados.",
+     "A primeira publicação do monitoramento sai após 18 meses de vigência."
+    ],
+    "macete": "Inep mede; FNE escuta e coordena conferências.",
+    "atencao": "O FNE é **consultivo**, não deliberativo."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), art. 9º. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "A meta 19.a do Novo PNE prevê ampliar o investimento público em educação para atingir o equivalente a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "5% do PIB até o 5º ano e 7% até o fim do decênio."
+    },
+    {
+     "letra": "B",
+     "texto": "7,5% do PIB até o 7º ano de vigência e 10% do PIB até o fim do decênio."
+    },
+    {
+     "letra": "C",
+     "texto": "10% do PIB já no 1º ano de vigência."
+    },
+    {
+     "letra": "D",
+     "texto": "10% do PIB até o 5º ano e 12% até o fim do decênio."
+    },
+    {
+     "letra": "E",
+     "texto": "25% da receita de impostos, sem metas em relação ao PIB."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A meta 19.a fixa 7,5% do PIB até o sétimo ano de vigência e 10% do PIB até o final do decênio.",
+   "aula": {
+    "titulo": "Dinheiro para a educação no PNE",
+    "texto": "A meta 19.a quer investimento público em educação de **7,5% do PIB até o 7º ano** de vigência e **10% do PIB até o fim do decênio**. O financiamento observa o **Custo Aluno Qualidade (CAQ)** e a equidade. Os **royalties do petróleo** vão para a educação, com prioridade para a **infraestrutura da educação básica**, além do mínimo constitucional.",
+    "exemplos": [
+     "O Programa Nacional de Infraestrutura Escolar destina no mínimo 85% dos recursos à educação básica.",
+     "Condições mínimas de infraestrutura e salubridade em todas as escolas até o 3º ano.",
+     "Quem descumpre o pactuado tem novos repasses do Programa suspensos."
+    ],
+    "macete": "7,5 no 7º ano; 10 no fim.",
+    "atencao": "Os 10% do PIB não são para o 5º ano de vigência."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), Anexo I, Meta 19.a. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Segundo a Lei nº 15.388/2026, a parcela da participação no resultado ou da compensação financeira pela exploração de petróleo e gás natural (Lei nº 12.858/2013) será destinada à educação pública:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "em substituição aos recursos mínimos do art. 212 da Constituição."
+    },
+    {
+     "letra": "B",
+     "texto": "somente aos Municípios com mais de 100 mil habitantes."
+    },
+    {
+     "letra": "C",
+     "texto": "exclusivamente ao ensino superior federal."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas ao pagamento de aposentadorias do magistério."
+    },
+    {
+     "letra": "E",
+     "texto": "em acréscimo aos recursos vinculados pelo art. 212 da Constituição, priorizada a infraestrutura da educação básica."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 18 destina esses recursos à educação pública, para cumprir a meta de financiamento, priorizada a infraestrutura da educação básica. O parágrafo único diz que isso ocorre em acréscimo aos recursos vinculados do art. 212 da CF.",
+   "aula": {
+    "titulo": "Dinheiro para a educação no PNE",
+    "texto": "A meta 19.a quer investimento público em educação de **7,5% do PIB até o 7º ano** de vigência e **10% do PIB até o fim do decênio**. O financiamento observa o **Custo Aluno Qualidade (CAQ)** e a equidade. Os **royalties do petróleo** vão para a educação, com prioridade para a **infraestrutura da educação básica**, além do mínimo constitucional.",
+    "exemplos": [
+     "O Programa Nacional de Infraestrutura Escolar destina no mínimo 85% dos recursos à educação básica.",
+     "Condições mínimas de infraestrutura e salubridade em todas as escolas até o 3º ano.",
+     "Quem descumpre o pactuado tem novos repasses do Programa suspensos."
+    ],
+    "macete": "7,5 no 7º ano; 10 no fim.",
+    "atencao": "Os 10% do PIB não são para o 5º ano de vigência."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), art. 18. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "O Programa Nacional de Infraestrutura Escolar, criado pela Lei nº 15.388/2026, tem entre seus objetivos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "substituir o FUNDEB no financiamento da educação básica."
+    },
+    {
+     "letra": "B",
+     "texto": "construir uma universidade federal em cada Município até o fim do plano."
+    },
+    {
+     "letra": "C",
+     "texto": "garantir, até o final do terceiro ano de vigência do PNE, as condições mínimas de infraestrutura de funcionamento e salubridade de todas as escolas públicas de educação básica."
+    },
+    {
+     "letra": "D",
+     "texto": "financiar apenas escolas privadas sem fins lucrativos."
+    },
+    {
+     "letra": "E",
+     "texto": "destinar no máximo 50% dos seus recursos à educação básica."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 22, I, prevê as condições mínimas até o final do terceiro ano de vigência. O art. 24 manda destinar no mínimo 85% dos recursos do Programa à educação básica.",
+   "aula": {
+    "titulo": "Dinheiro para a educação no PNE",
+    "texto": "A meta 19.a quer investimento público em educação de **7,5% do PIB até o 7º ano** de vigência e **10% do PIB até o fim do decênio**. O financiamento observa o **Custo Aluno Qualidade (CAQ)** e a equidade. Os **royalties do petróleo** vão para a educação, com prioridade para a **infraestrutura da educação básica**, além do mínimo constitucional.",
+    "exemplos": [
+     "O Programa Nacional de Infraestrutura Escolar destina no mínimo 85% dos recursos à educação básica.",
+     "Condições mínimas de infraestrutura e salubridade em todas as escolas até o 3º ano.",
+     "Quem descumpre o pactuado tem novos repasses do Programa suspensos."
+    ],
+    "macete": "7,5 no 7º ano; 10 no fim.",
+    "atencao": "Os 10% do PIB não são para o 5º ano de vigência."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), arts. 21 a 24. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Conforme a Lei nº 15.388/2026, o financiamento da educação pública básica observará, entre outros pontos, o:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Custo Aluno Qualidade (CAQ), de que trata o art. 211, § 7º, da Constituição Federal."
+    },
+    {
+     "letra": "B",
+     "texto": "Índice de Preços ao Consumidor, como único critério de repasse."
+    },
+    {
+     "letra": "C",
+     "texto": "número de servidores administrativos de cada rede."
+    },
+    {
+     "letra": "D",
+     "texto": "resultado das eleições municipais."
+    },
+    {
+     "letra": "E",
+     "texto": "valor das mensalidades das escolas privadas da região."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 17, III, inclui o Custo Aluno Qualidade (CAQ), previsto no art. 211, § 7º, da CF, ao lado da equidade e dos padrões nacionais de qualidade.",
+   "aula": {
+    "titulo": "Dinheiro para a educação no PNE",
+    "texto": "A meta 19.a quer investimento público em educação de **7,5% do PIB até o 7º ano** de vigência e **10% do PIB até o fim do decênio**. O financiamento observa o **Custo Aluno Qualidade (CAQ)** e a equidade. Os **royalties do petróleo** vão para a educação, com prioridade para a **infraestrutura da educação básica**, além do mínimo constitucional.",
+    "exemplos": [
+     "O Programa Nacional de Infraestrutura Escolar destina no mínimo 85% dos recursos à educação básica.",
+     "Condições mínimas de infraestrutura e salubridade em todas as escolas até o 3º ano.",
+     "Quem descumpre o pactuado tem novos repasses do Programa suspensos."
+    ],
+    "macete": "7,5 no 7º ano; 10 no fim.",
+    "atencao": "Os 10% do PIB não são para o 5º ano de vigência."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), art. 17. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "A meta 3.a do Novo PNE estabelece que, até o quinto ano de vigência do plano, no mínimo 80% das crianças estejam alfabetizadas ao final do:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "último ano da pré-escola."
+    },
+    {
+     "letra": "B",
+     "texto": "primeiro ano do ensino fundamental."
+    },
+    {
+     "letra": "C",
+     "texto": "terceiro ano do ensino fundamental."
+    },
+    {
+     "letra": "D",
+     "texto": "segundo ano do ensino fundamental."
+    },
+    {
+     "letra": "E",
+     "texto": "quinto ano do ensino fundamental."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A meta 3.a fixa a alfabetização ao final do segundo ano do ensino fundamental: no mínimo 80% das crianças até o quinto ano de vigência e todas até o final do decênio.",
+   "aula": {
+    "titulo": "Metas da educação básica",
+    "texto": "Algumas metas que mais caem: **creche** para 100% da demanda manifesta e ao menos 60% das crianças de até 3 anos; **pré-escola universal** até o 2º ano de vigência; **alfabetização ao fim do 2º ano** do fundamental (80% até o 5º ano de vigência, todas até o fim); acesso universal à escola de **6 a 17 anos** até o 3º ano.",
+    "exemplos": [
+     "Meta 1.c: pré-escola (4 e 5 anos) universal.",
+     "Meta 3.b: matemática adequada ao fim do 2º ano.",
+     "Meta 4.d: 90% concluindo o ensino médio na idade regular."
+    ],
+    "macete": "Alfabetizar: 2º ano do fundamental, 80% no 5º ano do plano.",
+    "atencao": "O PNE de 2014 falava em alfabetizar até o fim do **3º** ano; o novo fala em **2º**."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), Anexo I, Meta 3.a. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Em relação à educação infantil, o Novo PNE (Lei nº 15.388/2026) prevê:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "universalizar a creche para todas as crianças de 0 a 3 anos até o 2º ano de vigência."
+    },
+    {
+     "letra": "B",
+     "texto": "universalizar, até o segundo ano de vigência, o acesso à pré-escola para todas as crianças de 4 a 5 anos."
+    },
+    {
+     "letra": "C",
+     "texto": "tornar a creche obrigatória a partir de 1 ano de idade."
+    },
+    {
+     "letra": "D",
+     "texto": "atender somente 30% das crianças de até 3 anos."
+    },
+    {
+     "letra": "E",
+     "texto": "extinguir a pré-escola, incorporando-a ao ensino fundamental."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A meta 1.c manda universalizar a pré-escola (4 e 5 anos) até o segundo ano de vigência. Para a creche, a meta 1.a prevê atender 100% da demanda manifesta e, no país, ao menos 60% das crianças de até 3 anos até o fim do plano.",
+   "aula": {
+    "titulo": "Metas da educação básica",
+    "texto": "Algumas metas que mais caem: **creche** para 100% da demanda manifesta e ao menos 60% das crianças de até 3 anos; **pré-escola universal** até o 2º ano de vigência; **alfabetização ao fim do 2º ano** do fundamental (80% até o 5º ano de vigência, todas até o fim); acesso universal à escola de **6 a 17 anos** até o 3º ano.",
+    "exemplos": [
+     "Meta 1.c: pré-escola (4 e 5 anos) universal.",
+     "Meta 3.b: matemática adequada ao fim do 2º ano.",
+     "Meta 4.d: 90% concluindo o ensino médio na idade regular."
+    ],
+    "macete": "Alfabetizar: 2º ano do fundamental, 80% no 5º ano do plano.",
+    "atencao": "O PNE de 2014 falava em alfabetizar até o fim do **3º** ano; o novo fala em **2º**."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), Anexo I, Metas 1.a e 1.c. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Segundo a meta 6.a do Novo PNE, a oferta de matrículas em tempo integral, na perspectiva da educação integral, deve ter jornada mínima de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "5 horas diárias ou 25 semanais."
+    },
+    {
+     "letra": "B",
+     "texto": "6 horas diárias ou 30 semanais."
+    },
+    {
+     "letra": "C",
+     "texto": "9 horas diárias ou 45 semanais."
+    },
+    {
+     "letra": "D",
+     "texto": "8 horas diárias ou 40 semanais."
+    },
+    {
+     "letra": "E",
+     "texto": "7 horas diárias ou 35 semanais."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A meta 6.a fala em jornada mínima de 7 horas diárias ou 35 horas semanais, preferencialmente em turno único.",
+   "aula": {
+    "titulo": "Tempo integral e educação digital",
+    "texto": "Tempo integral, no PNE, é jornada de **no mínimo 7 horas diárias ou 35 semanais**. A meta 6.a chega a **65% das escolas públicas e 50% dos estudantes** no fim do plano. O objetivo 7 trata da **educação digital**: conectividade de alta velocidade com wi-fi e as 3 dimensões da BNCC: **pensamento computacional, mundo digital e cultura digital**.",
+    "exemplos": [
+     "Até o 5º ano de vigência: tempo integral em 50% das escolas, para 35% dos estudantes.",
+     "Internet: 50% das escolas no 2º ano, 75% no 5º, todas no fim.",
+     "Estratégia 7.18: diretrizes do CNE para plataformas e IA, respeitando a LGPD e o ECA Digital."
+    ],
+    "macete": "7 horas por dia = 35 por semana.",
+    "atencao": "Tempo integral não é \"6 horas\": o mínimo é 7."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), Anexo I, Meta 6.a. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "O Objetivo 7 do Novo PNE trata da educação digital e menciona as três dimensões estabelecidas na BNCC para essa área, que são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "alfabetização, letramento e numeramento."
+    },
+    {
+     "letra": "B",
+     "texto": "robótica, programação e jogos eletrônicos."
+    },
+    {
+     "letra": "C",
+     "texto": "pensamento computacional, mundo digital e cultura digital."
+    },
+    {
+     "letra": "D",
+     "texto": "internet, hardware e software."
+    },
+    {
+     "letra": "E",
+     "texto": "leitura, escrita e oralidade digitais."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O Objetivo 7 e a meta 7.b citam as 3 dimensões da BNCC para a educação digital: pensamento computacional, mundo digital e cultura digital.",
+   "aula": {
+    "titulo": "Tempo integral e educação digital",
+    "texto": "Tempo integral, no PNE, é jornada de **no mínimo 7 horas diárias ou 35 semanais**. A meta 6.a chega a **65% das escolas públicas e 50% dos estudantes** no fim do plano. O objetivo 7 trata da **educação digital**: conectividade de alta velocidade com wi-fi e as 3 dimensões da BNCC: **pensamento computacional, mundo digital e cultura digital**.",
+    "exemplos": [
+     "Até o 5º ano de vigência: tempo integral em 50% das escolas, para 35% dos estudantes.",
+     "Internet: 50% das escolas no 2º ano, 75% no 5º, todas no fim.",
+     "Estratégia 7.18: diretrizes do CNE para plataformas e IA, respeitando a LGPD e o ECA Digital."
+    ],
+    "macete": "7 horas por dia = 35 por semana.",
+    "atencao": "Tempo integral não é \"6 horas\": o mínimo é 7."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), Anexo I, Objetivo 7 e Meta 7.b. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "A meta 17.c do Novo PNE prevê planos de carreira, estabelecidos em lei, para os profissionais do magistério, adotados como referência o piso salarial nacional e o limite máximo de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2/3 da carga horária para atividades de interação com os educandos."
+    },
+    {
+     "letra": "B",
+     "texto": "1/2 da carga horária para atividades de interação com os educandos."
+    },
+    {
+     "letra": "C",
+     "texto": "3/4 da carga horária para atividades de interação com os educandos."
+    },
+    {
+     "letra": "D",
+     "texto": "1/3 da carga horária para atividades de interação com os educandos."
+    },
+    {
+     "letra": "E",
+     "texto": "toda a carga horária para atividades de interação com os educandos."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A meta 17.c fixa o máximo de 2/3 (dois terços) da carga horária em interação com os educandos. O restante fica para outras atividades, como planejamento.",
+   "aula": {
+    "titulo": "Profissionais da educação e gestão democrática",
+    "texto": "O objetivo 17 trata dos profissionais: **formação superior específica para todos os docentes** até o 5º ano de vigência; rendimento do magistério **equiparado** ao de outros profissionais de mesma escolaridade; **plano de carreira em lei** com piso e **máximo de 2/3 da carga horária com os alunos**; no máximo **30% sem cargo efetivo**. O objetivo 18 trata da **gestão democrática**.",
+    "exemplos": [
+     "Pedagogia para educação infantil e anos iniciais; licenciatura na área para os demais.",
+     "Meta 18.a: diretor escolhido por processo seletivo técnico, com escuta da comunidade.",
+     "Meta 18.b: conselho escolar em todas as escolas públicas (Lei 14.644/2023)."
+    ],
+    "macete": "1/3 da jornada fica para planejar, estudar e corrigir.",
+    "atencao": "A meta 18.a não fala em eleição direta pura nem em indicação política: é seleção técnica + escuta."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), Anexo I, Meta 17.c. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Sobre a valorização dos profissionais da educação no Novo PNE, assinale a alternativa CORRETA.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A meta 17.a dispensa a formação superior para professores da educação infantil."
+    },
+    {
+     "letra": "B",
+     "texto": "O PNE proíbe que o rendimento do magistério seja comparado ao de outras ocupações."
+    },
+    {
+     "letra": "C",
+     "texto": "A meta 17.d permite que até 70% dos profissionais do magistério estejam sem cargo efetivo."
+    },
+    {
+     "letra": "D",
+     "texto": "A meta 17.a prevê que, até o quinto ano de vigência, todos os docentes da educação básica tenham formação específica em nível superior."
+    },
+    {
+     "letra": "E",
+     "texto": "O PNE não trata de planos de carreira."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A meta 17.a prevê formação superior específica para todos os docentes até o 5º ano de vigência: pedagogia para a educação infantil e os anos iniciais, licenciatura na área para os demais. A 17.d limita a 30% os profissionais sem cargo efetivo, e a 17.b busca equiparar o rendimento ao de outras ocupações com escolaridade equivalente.",
+   "aula": {
+    "titulo": "Profissionais da educação e gestão democrática",
+    "texto": "O objetivo 17 trata dos profissionais: **formação superior específica para todos os docentes** até o 5º ano de vigência; rendimento do magistério **equiparado** ao de outros profissionais de mesma escolaridade; **plano de carreira em lei** com piso e **máximo de 2/3 da carga horária com os alunos**; no máximo **30% sem cargo efetivo**. O objetivo 18 trata da **gestão democrática**.",
+    "exemplos": [
+     "Pedagogia para educação infantil e anos iniciais; licenciatura na área para os demais.",
+     "Meta 18.a: diretor escolhido por processo seletivo técnico, com escuta da comunidade.",
+     "Meta 18.b: conselho escolar em todas as escolas públicas (Lei 14.644/2023)."
+    ],
+    "macete": "1/3 da jornada fica para planejar, estudar e corrigir.",
+    "atencao": "A meta 18.a não fala em eleição direta pura nem em indicação política: é seleção técnica + escuta."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), Anexo I, Metas 17.a a 17.d. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Quanto à gestão democrática, a meta 18.a do Novo PNE estabelece que os diretores de escolas públicas sejam selecionados:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "por livre indicação do prefeito ou do governador."
+    },
+    {
+     "letra": "B",
+     "texto": "por processo seletivo fundamentado em critérios técnicos de mérito e desempenho, seguido de escuta da comunidade escolar."
+    },
+    {
+     "letra": "C",
+     "texto": "exclusivamente por eleição direta entre os estudantes."
+    },
+    {
+     "letra": "D",
+     "texto": "por sorteio entre os professores efetivos."
+    },
+    {
+     "letra": "E",
+     "texto": "pelo Conselho Nacional de Educação."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A meta 18.a prevê processo seletivo com critérios técnicos de mérito e desempenho, seguido de escuta da comunidade escolar. A meta 18.b exige conselhos escolares em todas as escolas públicas.",
+   "aula": {
+    "titulo": "Profissionais da educação e gestão democrática",
+    "texto": "O objetivo 17 trata dos profissionais: **formação superior específica para todos os docentes** até o 5º ano de vigência; rendimento do magistério **equiparado** ao de outros profissionais de mesma escolaridade; **plano de carreira em lei** com piso e **máximo de 2/3 da carga horária com os alunos**; no máximo **30% sem cargo efetivo**. O objetivo 18 trata da **gestão democrática**.",
+    "exemplos": [
+     "Pedagogia para educação infantil e anos iniciais; licenciatura na área para os demais.",
+     "Meta 18.a: diretor escolhido por processo seletivo técnico, com escuta da comunidade.",
+     "Meta 18.b: conselho escolar em todas as escolas públicas (Lei 14.644/2023)."
+    ],
+    "macete": "1/3 da jornada fica para planejar, estudar e corrigir.",
+    "atencao": "A meta 18.a não fala em eleição direta pura nem em indicação política: é seleção técnica + escuta."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), Anexo I, Meta 18.a. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  }
+ ]
+}

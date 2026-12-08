@@ -1,0 +1,401 @@
+{
+ "assunto": "edu-dcn-2013",
+ "nome": "Diretrizes Curriculares Nacionais da Educação Básica (2013)",
+ "cargos": [
+  "201"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Segundo as Diretrizes Curriculares Nacionais Gerais para a Educação Básica (Res. CNE/CEB nº 4/2010), na Educação Básica é necessário considerar as dimensões do educar e do cuidar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "como tarefas separadas, cabendo o cuidar apenas à creche."
+    },
+    {
+     "letra": "B",
+     "texto": "somente quando houver profissional de saúde na escola."
+    },
+    {
+     "letra": "C",
+     "texto": "como responsabilidade exclusiva da família."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas na educação especial."
+    },
+    {
+     "letra": "E",
+     "texto": "em sua inseparabilidade, tendo como centralidade o educando."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 6º manda considerar as dimensões do educar e do cuidar \"em sua inseparabilidade\", recuperando a centralidade do educando, pessoa em formação.",
+   "aula": {
+    "titulo": "DCN Gerais: a base de tudo",
+    "texto": "As **DCN Gerais para a Educação Básica** (Res. CNE/CEB 4/2010, reunidas no livro do MEC de **2013**) tratam a Educação Básica como um conjunto **orgânico, sequencial e articulado**. Pilares: **educar e cuidar são inseparáveis**; a escola de **qualidade social** tem como centro o **estudante e a aprendizagem**.",
+    "exemplos": [
+     "Qualidade social: acesso, inclusão, permanência e sucesso.",
+     "Padrão mínimo de qualidade: Custo Aluno-Qualidade inicial (CAQi).",
+     "Tempo integral: jornada de no mínimo 7 horas."
+    ],
+    "macete": "2010 é a resolução; 2013 é o livro que reúne as diretrizes.",
+    "atencao": "Cuidar não é tarefa só da Educação Infantil: vale para toda a Educação Básica."
+   },
+   "fonte": "Resolução CNE/CEB nº 4, de 13/07/2010 (Diretrizes Curriculares Nacionais Gerais para a Educação Básica; DOU de 14/07/2010), publicada em BRASIL. MEC/SEB/DICEI. Diretrizes Curriculares Nacionais da Educação Básica. Brasília, 2013, art. 6º. Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "De acordo com as DCN Gerais para a Educação Básica, a base nacional comum e a parte diversificada do currículo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "devem constituir dois blocos distintos, com disciplinas próprias para cada parte."
+    },
+    {
+     "letra": "B",
+     "texto": "são opcionais para as escolas municipais."
+    },
+    {
+     "letra": "C",
+     "texto": "não podem se constituir em dois blocos distintos, devendo ser organicamente planejadas e geridas."
+    },
+    {
+     "letra": "D",
+     "texto": "são idênticas em todas as regiões do país."
+    },
+    {
+     "letra": "E",
+     "texto": "aplicam-se somente ao Ensino Médio."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 14, § 3º, diz que elas \"não podem se constituir em dois blocos distintos\", mas devem ser organicamente planejadas e geridas. O art. 15 diz que a parte diversificada enriquece e complementa a base comum com as características regionais e locais.",
+   "aula": {
+    "titulo": "Currículo: base comum e parte diversificada",
+    "texto": "A **base nacional comum** e a **parte diversificada** não podem ser **dois blocos separados**: são planejadas juntas. A parte diversificada traz as características **regionais e locais**. **Transversalidade** é a dimensão **didático-pedagógica**; **interdisciplinaridade**, a abordagem **epistemológica**.",
+    "exemplos": [
+     "Base comum: Língua Portuguesa, Matemática, mundo físico e social, Arte (com música), Educação Física, Ensino Religioso.",
+     "História e culturas afro-brasileira e indígena na base comum.",
+     "Pelo menos 20% da carga horária para projetos interdisciplinares eletivos."
+    ],
+    "macete": "Transversal = como ensinar (didática); interdisciplinar = como conhecer (epistemologia).",
+    "atencao": "Parte diversificada não é \"disciplina extra\" isolada."
+   },
+   "fonte": "Resolução CNE/CEB nº 4, de 13/07/2010 (Diretrizes Curriculares Nacionais Gerais para a Educação Básica; DOU de 14/07/2010), publicada em BRASIL. MEC/SEB/DICEI. Diretrizes Curriculares Nacionais da Educação Básica. Brasília, 2013, arts. 14 e 15. Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Conforme as DCN Gerais para a Educação Básica, a transversalidade e a interdisciplinaridade:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "diferem e se complementam: a transversalidade refere-se à dimensão didático-pedagógica, e a interdisciplinaridade, à abordagem epistemológica dos objetos de conhecimento."
+    },
+    {
+     "letra": "B",
+     "texto": "são sinônimos e podem ser usadas indistintamente."
+    },
+    {
+     "letra": "C",
+     "texto": "são proibidas na organização curricular."
+    },
+    {
+     "letra": "D",
+     "texto": "aplicam-se apenas à Educação Infantil."
+    },
+    {
+     "letra": "E",
+     "texto": "referem-se, ambas, somente à avaliação externa."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 13, §§ 5º e 6º, diz que a transversalidade difere da interdisciplinaridade e que ambas se complementam. A primeira se refere à dimensão didático-pedagógica; a segunda, à abordagem epistemológica.",
+   "aula": {
+    "titulo": "Currículo: base comum e parte diversificada",
+    "texto": "A **base nacional comum** e a **parte diversificada** não podem ser **dois blocos separados**: são planejadas juntas. A parte diversificada traz as características **regionais e locais**. **Transversalidade** é a dimensão **didático-pedagógica**; **interdisciplinaridade**, a abordagem **epistemológica**.",
+    "exemplos": [
+     "Base comum: Língua Portuguesa, Matemática, mundo físico e social, Arte (com música), Educação Física, Ensino Religioso.",
+     "História e culturas afro-brasileira e indígena na base comum.",
+     "Pelo menos 20% da carga horária para projetos interdisciplinares eletivos."
+    ],
+    "macete": "Transversal = como ensinar (didática); interdisciplinar = como conhecer (epistemologia).",
+    "atencao": "Parte diversificada não é \"disciplina extra\" isolada."
+   },
+   "fonte": "Resolução CNE/CEB nº 4, de 13/07/2010 (Diretrizes Curriculares Nacionais Gerais para a Educação Básica; DOU de 14/07/2010), publicada em BRASIL. MEC/SEB/DICEI. Diretrizes Curriculares Nacionais da Educação Básica. Brasília, 2013, art. 13, §§ 4º a 6º. Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Segundo as DCN Gerais para a Educação Básica, o Ensino Fundamental:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tem 8 anos, divididos em duas fases de 4 anos."
+    },
+    {
+     "letra": "B",
+     "texto": "começa obrigatoriamente aos 7 anos."
+    },
+    {
+     "letra": "C",
+     "texto": "tem 9 anos, com 4 anos iniciais e 5 anos finais."
+    },
+    {
+     "letra": "D",
+     "texto": "tem 9 anos, com 5 anos iniciais e 4 anos finais, e matrícula obrigatória a partir dos 6 anos."
+    },
+    {
+     "letra": "E",
+     "texto": "é facultativo para crianças de 6 a 10 anos."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Os arts. 21 e 23 descrevem o Ensino Fundamental de 9 anos, com matrícula obrigatória a partir dos 6 anos: anos iniciais (5 anos, em regra de 6 a 10 anos de idade) e anos finais (4 anos, de 11 a 14).",
+   "aula": {
+    "titulo": "Etapas e modalidades",
+    "texto": "Etapas: **Educação Infantil** (creche até 3 anos e 11 meses; pré-escola de 2 anos), **Ensino Fundamental** de **9 anos** (5 iniciais e 4 finais) e **Ensino Médio** (mínimo de 3 anos). Modalidades: EJA, **Educação Especial** (transversal), Profissional e Tecnológica, do Campo, Indígena, a Distância e Quilombola.",
+    "exemplos": [
+     "Anos iniciais: em regra, 6 a 10 anos; finais: 11 a 14.",
+     "Foco na alfabetização ao longo dos 3 primeiros anos do fundamental.",
+     "Educação do Campo: calendário pelo ciclo agrícola e pedagogia da alternância."
+    ],
+    "macete": "9 anos = 5 + 4.",
+    "atencao": "Educação Especial é **modalidade transversal**, não etapa."
+   },
+   "fonte": "Resolução CNE/CEB nº 4, de 13/07/2010 (Diretrizes Curriculares Nacionais Gerais para a Educação Básica; DOU de 14/07/2010), publicada em BRASIL. MEC/SEB/DICEI. Diretrizes Curriculares Nacionais da Educação Básica. Brasília, 2013, arts. 21 e 23. Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "As DCN Gerais para a Educação Básica caracterizam a Educação Especial como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "etapa da Educação Básica posterior ao Ensino Fundamental."
+    },
+    {
+     "letra": "B",
+     "texto": "modalidade transversal a todos os níveis, etapas e modalidades, parte integrante da educação regular e prevista no projeto político-pedagógico."
+    },
+    {
+     "letra": "C",
+     "texto": "sistema paralelo, oferecido só em escolas especiais."
+    },
+    {
+     "letra": "D",
+     "texto": "modalidade restrita à Educação Infantil."
+    },
+    {
+     "letra": "E",
+     "texto": "serviço substitutivo da classe comum."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 29 define a Educação Especial como modalidade transversal e parte integrante da educação regular, prevista no PPP. O AEE é complementar ou suplementar à escolarização, não substitutivo.",
+   "aula": {
+    "titulo": "Etapas e modalidades",
+    "texto": "Etapas: **Educação Infantil** (creche até 3 anos e 11 meses; pré-escola de 2 anos), **Ensino Fundamental** de **9 anos** (5 iniciais e 4 finais) e **Ensino Médio** (mínimo de 3 anos). Modalidades: EJA, **Educação Especial** (transversal), Profissional e Tecnológica, do Campo, Indígena, a Distância e Quilombola.",
+    "exemplos": [
+     "Anos iniciais: em regra, 6 a 10 anos; finais: 11 a 14.",
+     "Foco na alfabetização ao longo dos 3 primeiros anos do fundamental.",
+     "Educação do Campo: calendário pelo ciclo agrícola e pedagogia da alternância."
+    ],
+    "macete": "9 anos = 5 + 4.",
+    "atencao": "Educação Especial é **modalidade transversal**, não etapa."
+   },
+   "fonte": "Resolução CNE/CEB nº 4, de 13/07/2010 (Diretrizes Curriculares Nacionais Gerais para a Educação Básica; DOU de 14/07/2010), publicada em BRASIL. MEC/SEB/DICEI. Diretrizes Curriculares Nacionais da Educação Básica. Brasília, 2013, art. 29. Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Nas DCN Gerais para a Educação Básica, a Educação Básica do Campo prevê, entre outras adequações:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "calendário escolar idêntico ao das escolas urbanas, sem exceções."
+    },
+    {
+     "letra": "B",
+     "texto": "matrícula apenas de filhos de proprietários rurais."
+    },
+    {
+     "letra": "C",
+     "texto": "proibição de conteúdos ligados ao trabalho rural."
+    },
+    {
+     "letra": "D",
+     "texto": "oferta exclusiva a distância."
+    },
+    {
+     "letra": "E",
+     "texto": "adequação do calendário escolar às fases do ciclo agrícola e às condições climáticas, admitida a pedagogia da alternância."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 35 prevê a organização escolar própria, com calendário adequado ao ciclo agrícola e às condições climáticas. O art. 36 acolhe a pedagogia da terra e a pedagogia da alternância.",
+   "aula": {
+    "titulo": "Etapas e modalidades",
+    "texto": "Etapas: **Educação Infantil** (creche até 3 anos e 11 meses; pré-escola de 2 anos), **Ensino Fundamental** de **9 anos** (5 iniciais e 4 finais) e **Ensino Médio** (mínimo de 3 anos). Modalidades: EJA, **Educação Especial** (transversal), Profissional e Tecnológica, do Campo, Indígena, a Distância e Quilombola.",
+    "exemplos": [
+     "Anos iniciais: em regra, 6 a 10 anos; finais: 11 a 14.",
+     "Foco na alfabetização ao longo dos 3 primeiros anos do fundamental.",
+     "Educação do Campo: calendário pelo ciclo agrícola e pedagogia da alternância."
+    ],
+    "macete": "9 anos = 5 + 4.",
+    "atencao": "Educação Especial é **modalidade transversal**, não etapa."
+   },
+   "fonte": "Resolução CNE/CEB nº 4, de 13/07/2010 (Diretrizes Curriculares Nacionais Gerais para a Educação Básica; DOU de 14/07/2010), publicada em BRASIL. MEC/SEB/DICEI. Diretrizes Curriculares Nacionais da Educação Básica. Brasília, 2013, arts. 35 e 36. Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Segundo as DCN Gerais para a Educação Básica, são elementos constitutivos para a operacionalização das diretrizes:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o livro didático, o uniforme e a merenda escolar."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas o calendário escolar e a matriz curricular."
+    },
+    {
+     "letra": "C",
+     "texto": "o projeto político-pedagógico e o regimento escolar; o sistema de avaliação; a gestão democrática e a organização da escola; o professor e o programa de formação docente."
+    },
+    {
+     "letra": "D",
+     "texto": "o vestibular e o ENEM."
+    },
+    {
+     "letra": "E",
+     "texto": "a avaliação externa, exclusivamente."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "É exatamente o que lista o art. 42.",
+   "aula": {
+    "titulo": "PPP e regimento escolar",
+    "texto": "O **projeto político-pedagógico** é **construção coletiva** e \"mais do que um documento\". Deve ter diagnóstico da realidade, concepções, perfil dos sujeitos, gestão democrática, formação continuada e acompanhamento das avaliações internas e externas. O **regimento escolar**, aprovado pela comunidade, é um instrumento de execução do PPP.",
+    "exemplos": [
+     "Elementos para operacionalizar as DCN: PPP e regimento; avaliação; gestão democrática; professor e formação.",
+     "O PPP articula-se aos planos de educação nacional, estadual e municipal.",
+     "Gestão democrática é obrigatória no ensino público."
+    ],
+    "macete": "PPP diz o que a escola quer ser; regimento diz as regras para chegar lá.",
+    "atencao": "PPP feito só pela direção contraria as DCN."
+   },
+   "fonte": "Resolução CNE/CEB nº 4, de 13/07/2010 (Diretrizes Curriculares Nacionais Gerais para a Educação Básica; DOU de 14/07/2010), publicada em BRASIL. MEC/SEB/DICEI. Diretrizes Curriculares Nacionais da Educação Básica. Brasília, 2013, art. 42. Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "De acordo com as DCN Gerais para a Educação Básica, a avaliação no ambiente educacional compreende três dimensões básicas, que são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "avaliação da aprendizagem; avaliação institucional interna e externa; avaliação de redes de Educação Básica."
+    },
+    {
+     "letra": "B",
+     "texto": "prova, trabalho e recuperação."
+    },
+    {
+     "letra": "C",
+     "texto": "avaliação diagnóstica, somativa e classificatória."
+    },
+    {
+     "letra": "D",
+     "texto": "autoavaliação, avaliação dos pais e avaliação dos colegas."
+    },
+    {
+     "letra": "E",
+     "texto": "avaliação do diretor, do professor e do aluno."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 46 define as 3 dimensões: avaliação da aprendizagem, avaliação institucional interna e externa e avaliação de redes de Educação Básica.",
+   "aula": {
+    "titulo": "Avaliação nas DCN",
+    "texto": "Três dimensões: **avaliação da aprendizagem**, **avaliação institucional interna e externa** e **avaliação de redes**. Na **Educação Infantil**: acompanhamento e registro, **sem promoção**. No fundamental e no médio: o **formativo predomina** sobre o quantitativo. A **progressão continuada** \"jamais\" é **promoção automática**.",
+    "exemplos": [
+     "Recuperação contínua e concomitante é obrigatória.",
+     "Avaliação institucional interna: anual, prevista no PPP.",
+     "Avaliação de redes: periódica, feita por órgãos externos."
+    ],
+    "macete": "Qualitativo acima do quantitativo; processo acima da prova final.",
+    "atencao": "Promoção e classificação valem em qualquer ano, **exceto o primeiro** do fundamental."
+   },
+   "fonte": "Resolução CNE/CEB nº 4, de 13/07/2010 (Diretrizes Curriculares Nacionais Gerais para a Educação Básica; DOU de 14/07/2010), publicada em BRASIL. MEC/SEB/DICEI. Diretrizes Curriculares Nacionais da Educação Básica. Brasília, 2013, art. 46. Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Conforme as DCN Gerais para a Educação Básica, a avaliação na Educação Infantil é realizada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "por provas que decidem a promoção para o Ensino Fundamental."
+    },
+    {
+     "letra": "B",
+     "texto": "por notas bimestrais de 0 a 10."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas por avaliações externas nacionais."
+    },
+    {
+     "letra": "D",
+     "texto": "mediante acompanhamento e registro do desenvolvimento da criança, sem o objetivo de promoção, mesmo para o acesso ao Ensino Fundamental."
+    },
+    {
+     "letra": "E",
+     "texto": "somente ao final da pré-escola, com caráter classificatório."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 47, § 3º, prevê acompanhamento e registro do desenvolvimento da criança, \"sem o objetivo de promoção, mesmo em se tratando de acesso ao Ensino Fundamental\".",
+   "aula": {
+    "titulo": "Avaliação nas DCN",
+    "texto": "Três dimensões: **avaliação da aprendizagem**, **avaliação institucional interna e externa** e **avaliação de redes**. Na **Educação Infantil**: acompanhamento e registro, **sem promoção**. No fundamental e no médio: o **formativo predomina** sobre o quantitativo. A **progressão continuada** \"jamais\" é **promoção automática**.",
+    "exemplos": [
+     "Recuperação contínua e concomitante é obrigatória.",
+     "Avaliação institucional interna: anual, prevista no PPP.",
+     "Avaliação de redes: periódica, feita por órgãos externos."
+    ],
+    "macete": "Qualitativo acima do quantitativo; processo acima da prova final.",
+    "atencao": "Promoção e classificação valem em qualquer ano, **exceto o primeiro** do fundamental."
+   },
+   "fonte": "Resolução CNE/CEB nº 4, de 13/07/2010 (Diretrizes Curriculares Nacionais Gerais para a Educação Básica; DOU de 14/07/2010), publicada em BRASIL. MEC/SEB/DICEI. Diretrizes Curriculares Nacionais da Educação Básica. Brasília, 2013, art. 47, § 3º. Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Sobre a progressão no Ensino Fundamental, as DCN Gerais para a Educação Básica estabelecem que as escolas organizadas por série podem adotar a progressão continuada, que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "equivale à promoção automática de todos os estudantes."
+    },
+    {
+     "letra": "B",
+     "texto": "jamais deve ser entendida como promoção automática, pois supõe tratar o conhecimento como processo em construção."
+    },
+    {
+     "letra": "C",
+     "texto": "só é permitida no Ensino Médio."
+    },
+    {
+     "letra": "D",
+     "texto": "dispensa a avaliação do processo de ensino-aprendizagem."
+    },
+    {
+     "letra": "E",
+     "texto": "impede a recuperação de estudos."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 51 admite a progressão continuada, \"jamais entendida como promoção automática\". O art. 48 exige recuperação contínua e concomitante e avaliação com prevalência dos aspectos qualitativos.",
+   "aula": {
+    "titulo": "Avaliação nas DCN",
+    "texto": "Três dimensões: **avaliação da aprendizagem**, **avaliação institucional interna e externa** e **avaliação de redes**. Na **Educação Infantil**: acompanhamento e registro, **sem promoção**. No fundamental e no médio: o **formativo predomina** sobre o quantitativo. A **progressão continuada** \"jamais\" é **promoção automática**.",
+    "exemplos": [
+     "Recuperação contínua e concomitante é obrigatória.",
+     "Avaliação institucional interna: anual, prevista no PPP.",
+     "Avaliação de redes: periódica, feita por órgãos externos."
+    ],
+    "macete": "Qualitativo acima do quantitativo; processo acima da prova final.",
+    "atencao": "Promoção e classificação valem em qualquer ano, **exceto o primeiro** do fundamental."
+   },
+   "fonte": "Resolução CNE/CEB nº 4, de 13/07/2010 (Diretrizes Curriculares Nacionais Gerais para a Educação Básica; DOU de 14/07/2010), publicada em BRASIL. MEC/SEB/DICEI. Diretrizes Curriculares Nacionais da Educação Básica. Brasília, 2013, arts. 48 e 51. Questão autoral (Fuse Aprova)."
+  }
+ ]
+}

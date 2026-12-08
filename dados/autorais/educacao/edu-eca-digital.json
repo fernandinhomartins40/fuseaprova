@@ -1,0 +1,402 @@
+{
+ "assunto": "edu-eca-digital",
+ "nome": "ECA Digital (Lei 15.211/2025)",
+ "cargos": [
+  "201",
+  "121"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "O Estatuto Digital da Criança e do Adolescente (Lei nº 15.211/2025) aplica-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas a empresas com sede no Brasil."
+    },
+    {
+     "letra": "B",
+     "texto": "somente a jogos eletrônicos vendidos em lojas físicas."
+    },
+    {
+     "letra": "C",
+     "texto": "somente a adolescentes entre 16 e 18 anos."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas a escolas públicas que usam plataformas digitais."
+    },
+    {
+     "letra": "E",
+     "texto": "a todo produto ou serviço de tecnologia da informação direcionado a crianças e adolescentes ou de acesso provável por eles, independentemente de onde seja desenvolvido ou operado."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 1º alcança todo produto ou serviço de tecnologia da informação direcionado a crianças e adolescentes no País ou de acesso provável por eles, \"independentemente de sua localização, desenvolvimento, fabricação, oferta, comercialização e operação\".",
+   "aula": {
+    "titulo": "O que é o ECA Digital",
+    "texto": "A **Lei 15.211/2025** é o **Estatuto Digital da Criança e do Adolescente**. Protege crianças e adolescentes em **ambientes digitais** e vale para produtos e serviços de tecnologia **direcionados** a eles ou de **acesso provável** por eles, **onde quer que a empresa esteja**. Entrou em vigor em **17/03/2026** e se aplica **junto** com o ECA de 1990 e a LGPD.",
+    "exemplos": [
+     "Redes sociais, apps, jogos on-line, lojas de aplicativos e sistemas operacionais.",
+     "Conceitos de criança e adolescente: os do art. 2º do ECA.",
+     "Fiscalização: autoridade administrativa autônoma (a ANPD, pelo Decreto 12.622/2025)."
+    ],
+    "macete": "ECA \"de sempre\" + mundo digital = ECA Digital.",
+    "atencao": "O ECA Digital **não revoga** o ECA de 1990."
+   },
+   "fonte": "Lei nº 15.211, de 17/09/2025 (Estatuto Digital da Criança e do Adolescente), art. 1º. Texto oficial atualizado: https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html (também em planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Sobre a relação entre o ECA Digital (Lei nº 15.211/2025) e o Estatuto da Criança e do Adolescente (Lei nº 8.069/1990), é CORRETO afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o ECA Digital revogou integralmente o ECA de 1990."
+    },
+    {
+     "letra": "B",
+     "texto": "o ECA Digital considera criança quem tem até 16 anos."
+    },
+    {
+     "letra": "C",
+     "texto": "o ECA Digital adota os conceitos de criança e de adolescente do art. 2º do ECA e deve ser aplicado em conjunto com ele."
+    },
+    {
+     "letra": "D",
+     "texto": "o ECA de 1990 deixou de valer para ambientes digitais."
+    },
+    {
+     "letra": "E",
+     "texto": "as duas leis tratam de assuntos sem nenhuma relação."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 2º, § 1º, aplica os conceitos de criança e adolescente do art. 2º do ECA. Os arts. 3º e 5º mandam observar também o ECA, a LGPD e o Código de Defesa do Consumidor.",
+   "aula": {
+    "titulo": "O que é o ECA Digital",
+    "texto": "A **Lei 15.211/2025** é o **Estatuto Digital da Criança e do Adolescente**. Protege crianças e adolescentes em **ambientes digitais** e vale para produtos e serviços de tecnologia **direcionados** a eles ou de **acesso provável** por eles, **onde quer que a empresa esteja**. Entrou em vigor em **17/03/2026** e se aplica **junto** com o ECA de 1990 e a LGPD.",
+    "exemplos": [
+     "Redes sociais, apps, jogos on-line, lojas de aplicativos e sistemas operacionais.",
+     "Conceitos de criança e adolescente: os do art. 2º do ECA.",
+     "Fiscalização: autoridade administrativa autônoma (a ANPD, pelo Decreto 12.622/2025)."
+    ],
+    "macete": "ECA \"de sempre\" + mundo digital = ECA Digital.",
+    "atencao": "O ECA Digital **não revoga** o ECA de 1990."
+   },
+   "fonte": "Lei nº 15.211, de 17/09/2025 (Estatuto Digital da Criança e do Adolescente), arts. 2º, § 1º, 3º e 5º. Texto oficial atualizado: https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html (também em planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Segundo o ECA Digital, os produtos ou serviços de tecnologia direcionados a crianças e adolescentes devem, desde a concepção, garantir por padrão:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a configuração no modelo mais protetivo disponível em relação à privacidade e à proteção de dados pessoais."
+    },
+    {
+     "letra": "B",
+     "texto": "a configuração menos restritiva, para não prejudicar a experiência do usuário."
+    },
+    {
+     "letra": "C",
+     "texto": "o compartilhamento automático da localização com outros usuários."
+    },
+    {
+     "letra": "D",
+     "texto": "a reprodução automática de vídeos sem limite de tempo."
+    },
+    {
+     "letra": "E",
+     "texto": "a publicidade personalizada a partir do perfil do usuário."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 7º exige, por padrão, a configuração mais protetiva disponível de privacidade e dados. Configurações menos protetivas só por escolha informada (§ 1º).",
+   "aula": {
+    "titulo": "Proteção por padrão",
+    "texto": "Os serviços devem vir, **desde a concepção**, na configuração **mais protetiva** de privacidade e dados. Devem evitar o **uso compulsivo**, respeitar a **classificação indicativa** e oferecer **supervisão parental**: limite de tempo, restrição de contato com desconhecidos, controle de compras e da geolocalização, tudo em **português**.",
+    "exemplos": [
+     "Reprodução automática e recompensas por tempo de uso devem ser limitadas.",
+     "Os pais podem ver com quais adultos a criança conversa.",
+     "É proibido design que manipule o usuário para desligar as proteções."
+    ],
+    "macete": "Começa no máximo de proteção; baixar é escolha informada.",
+    "atencao": "Produto de monitoramento infantil deve **avisar a criança** que ela está sendo monitorada."
+   },
+   "fonte": "Lei nº 15.211, de 17/09/2025 (Estatuto Digital da Criança e do Adolescente), art. 7º. Texto oficial atualizado: https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html (também em planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Para impedir o acesso de crianças e adolescentes a conteúdo impróprio ou proibido para menores de 18 anos, o ECA Digital determina a adoção de mecanismos confiáveis de verificação de idade:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma única vez, no cadastro, admitida a autodeclaração."
+    },
+    {
+     "letra": "B",
+     "texto": "somente para usuários estrangeiros."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas quando houver denúncia de terceiros."
+    },
+    {
+     "letra": "D",
+     "texto": "a cada acesso do usuário ao conteúdo, vedada a autodeclaração."
+    },
+    {
+     "letra": "E",
+     "texto": "a critério exclusivo do fornecedor, sem regras."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 9º, § 1º, exige mecanismos confiáveis de verificação de idade a cada acesso, vedada a autodeclaração.",
+   "aula": {
+    "titulo": "Verificação de idade e redes sociais",
+    "texto": "Para conteúdo **impróprio a menores de 18** (como pornografia), a verificação de idade deve ser **confiável, a cada acesso**, e a **autodeclaração é proibida**. Nas redes, contas de quem tem **até 16 anos** devem estar **vinculadas à conta de um responsável legal**. Baixar app depende do **consentimento dos pais**: o silêncio não autoriza.",
+    "exemplos": [
+     "Clicar em \"tenho 18 anos\" não basta.",
+     "Os dados da verificação de idade só servem para isso.",
+     "Indício de conta irregular: a rede suspende e abre apelação."
+    ],
+    "macete": "Até 16: conta ligada ao responsável.",
+    "atencao": "O limite do vínculo é **16**, não 18."
+   },
+   "fonte": "Lei nº 15.211, de 17/09/2025 (Estatuto Digital da Criança e do Adolescente), art. 9º. Texto oficial atualizado: https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html (também em planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "De acordo com o ECA Digital, no âmbito das redes sociais e serviços direcionados a esse público, os usuários ou contas de crianças e adolescentes de até 16 anos devem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ser excluídos sem aviso."
+    },
+    {
+     "letra": "B",
+     "texto": "estar vinculados ao usuário ou à conta de um de seus responsáveis legais."
+    },
+    {
+     "letra": "C",
+     "texto": "ser liberados para alterar todas as configurações de privacidade."
+    },
+    {
+     "letra": "D",
+     "texto": "usar apenas nome falso."
+    },
+    {
+     "letra": "E",
+     "texto": "ser monitorados pela polícia."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 24 exige que contas de crianças e adolescentes de até 16 anos estejam vinculadas à conta de um de seus responsáveis legais.",
+   "aula": {
+    "titulo": "Verificação de idade e redes sociais",
+    "texto": "Para conteúdo **impróprio a menores de 18** (como pornografia), a verificação de idade deve ser **confiável, a cada acesso**, e a **autodeclaração é proibida**. Nas redes, contas de quem tem **até 16 anos** devem estar **vinculadas à conta de um responsável legal**. Baixar app depende do **consentimento dos pais**: o silêncio não autoriza.",
+    "exemplos": [
+     "Clicar em \"tenho 18 anos\" não basta.",
+     "Os dados da verificação de idade só servem para isso.",
+     "Indício de conta irregular: a rede suspende e abre apelação."
+    ],
+    "macete": "Até 16: conta ligada ao responsável.",
+    "atencao": "O limite do vínculo é **16**, não 18."
+   },
+   "fonte": "Lei nº 15.211, de 17/09/2025 (Estatuto Digital da Criança e do Adolescente), art. 24. Texto oficial atualizado: https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html (também em planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Assinale a alternativa que apresenta uma prática VEDADA pelo ECA Digital.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Oferecer ferramentas para os pais limitarem o tempo de uso."
+    },
+    {
+     "letra": "B",
+     "texto": "Disponibilizar informações sobre supervisão parental em língua portuguesa."
+    },
+    {
+     "letra": "C",
+     "texto": "Remover conteúdo de exploração sexual e comunicar às autoridades."
+    },
+    {
+     "letra": "D",
+     "texto": "Informar a faixa etária indicada do produto no momento do acesso."
+    },
+    {
+     "letra": "E",
+     "texto": "Utilizar técnicas de perfilamento para direcionar publicidade comercial a crianças e adolescentes."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 22 veda o perfilamento (e também a análise emocional e a realidade aumentada, estendida ou virtual) para direcionar publicidade comercial a esse público. As demais práticas são deveres previstos na lei.",
+   "aula": {
+    "titulo": "Publicidade, jogos e adultização",
+    "texto": "É proibido usar **perfilamento** (e também análise emocional e realidade virtual ou aumentada) para direcionar **publicidade** a crianças e adolescentes. São proibidas as **caixas de recompensa (loot boxes)** em jogos para esse público. É proibido **monetizar ou impulsionar** conteúdo que retrate crianças de forma **erotizada**.",
+    "exemplos": [
+     "Anúncio montado a partir do histórico de navegação da criança: proibido.",
+     "Baú pago com prêmio surpresa no jogo infantil: proibido.",
+     "Ganhar dinheiro com vídeo que \"adultiza\" criança: proibido."
+    ],
+    "macete": "Criança não é alvo de anúncio sob medida.",
+    "atencao": "A proibição de perfil para publicidade alcança também os dados coletados na verificação de idade."
+   },
+   "fonte": "Lei nº 15.211, de 17/09/2025 (Estatuto Digital da Criança e do Adolescente), arts. 8º, 18, 22 e 27. Texto oficial atualizado: https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html (também em planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Em relação aos jogos eletrônicos direcionados a crianças e adolescentes ou de acesso provável por eles, o ECA Digital:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "libera as caixas de recompensa (loot boxes) mediante aviso."
+    },
+    {
+     "letra": "B",
+     "texto": "proíbe qualquer jogo on-line para menores de 18 anos."
+    },
+    {
+     "letra": "C",
+     "texto": "veda as caixas de recompensa (loot boxes)."
+    },
+    {
+     "letra": "D",
+     "texto": "exige que todos os jogos sejam gratuitos."
+    },
+    {
+     "letra": "E",
+     "texto": "não trata de jogos eletrônicos."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 20 veda as caixas de recompensa oferecidas em jogos direcionados a crianças e adolescentes ou de acesso provável por eles. O art. 21 ainda limita, por padrão, a interação com outros usuários.",
+   "aula": {
+    "titulo": "Publicidade, jogos e adultização",
+    "texto": "É proibido usar **perfilamento** (e também análise emocional e realidade virtual ou aumentada) para direcionar **publicidade** a crianças e adolescentes. São proibidas as **caixas de recompensa (loot boxes)** em jogos para esse público. É proibido **monetizar ou impulsionar** conteúdo que retrate crianças de forma **erotizada**.",
+    "exemplos": [
+     "Anúncio montado a partir do histórico de navegação da criança: proibido.",
+     "Baú pago com prêmio surpresa no jogo infantil: proibido.",
+     "Ganhar dinheiro com vídeo que \"adultiza\" criança: proibido."
+    ],
+    "macete": "Criança não é alvo de anúncio sob medida.",
+    "atencao": "A proibição de perfil para publicidade alcança também os dados coletados na verificação de idade."
+   },
+   "fonte": "Lei nº 15.211, de 17/09/2025 (Estatuto Digital da Criança e do Adolescente), arts. 20 e 21. Texto oficial atualizado: https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html (também em planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Segundo o ECA Digital, o conteúdo que viola direitos de crianças e adolescentes deve ser retirado pelo fornecedor, independentemente de ordem judicial, assim que for comunicado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pela vítima, por seus representantes, pelo Ministério Público ou por entidades representativas de defesa dos direitos de crianças e adolescentes."
+    },
+    {
+     "letra": "B",
+     "texto": "por qualquer pessoa, inclusive de forma anônima."
+    },
+    {
+     "letra": "C",
+     "texto": "somente por decisão do Supremo Tribunal Federal."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas pelo próprio autor do conteúdo."
+    },
+    {
+     "letra": "E",
+     "texto": "exclusivamente pela escola onde a criança estuda."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 29 prevê a retirada sem ordem judicial quando a comunicação vier da vítima, de seus representantes, do Ministério Público ou de entidades de defesa. O § 2º veda a denúncia anônima.",
+   "aula": {
+    "titulo": "Retirada de conteúdo e denúncias",
+    "texto": "Conteúdo que viola direitos de crianças e adolescentes deve ser **retirado sem ordem judicial** quando comunicado pela **vítima, seus representantes, o Ministério Público ou entidades de defesa**. A notificação precisa identificar o conteúdo e o autor: **denúncia anônima é vedada**. Quem publicou tem direito a **recurso**. Exploração, abuso, sequestro e aliciamento devem ser **removidos e comunicados às autoridades**.",
+    "exemplos": [
+     "Conteúdo jornalístico e com controle editorial não entra nesse procedimento.",
+     "O usuário é avisado do motivo e se a análise foi humana ou automática.",
+     "Abuso de denúncia pode levar a suspensão da conta."
+    ],
+    "macete": "Notificou com identificação: retira; o autor pode recorrer.",
+    "atencao": "Não precisa de ordem judicial, mas a notificação **não** pode ser anônima."
+   },
+   "fonte": "Lei nº 15.211, de 17/09/2025 (Estatuto Digital da Criança e do Adolescente), art. 29. Texto oficial atualizado: https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html (também em planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Sobre as sanções previstas no ECA Digital, assinale a alternativa CORRETA.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A multa simples pode chegar a 50% do faturamento mundial da empresa."
+    },
+    {
+     "letra": "B",
+     "texto": "Não há previsão de multa, apenas de advertência."
+    },
+    {
+     "letra": "C",
+     "texto": "A advertência é aplicada exclusivamente pelo Ministério Público."
+    },
+    {
+     "letra": "D",
+     "texto": "A suspensão temporária e a proibição das atividades são aplicadas pelo Poder Judiciário."
+    },
+    {
+     "letra": "E",
+     "texto": "A multa não tem limite de valor por infração."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Pelo art. 35, § 5º, advertência e multa são aplicadas pela autoridade administrativa autônoma; suspensão temporária e proibição das atividades, pelo Poder Judiciário. A multa vai até 10% do faturamento do grupo no Brasil ou, sem faturamento, de R$ 10 a R$ 1.000 por usuário, limitada a R$ 50 milhões por infração.",
+   "aula": {
+    "titulo": "Sanções",
+    "texto": "As sanções são: **advertência** (com até 30 dias para corrigir), **multa** de até **10% do faturamento no Brasil** ou de R$ 10 a R$ 1.000 por usuário, **limitada a R$ 50 milhões por infração**, **suspensão temporária** e **proibição** das atividades. Advertência e multa: **autoridade administrativa**. Suspensão e proibição: **Poder Judiciário**.",
+    "exemplos": [
+     "Empresa estrangeira: a filial no Brasil responde pela multa.",
+     "Os valores são corrigidos pelo IPCA.",
+     "As multas vão, por 5 anos, para o Fundo Nacional para a Criança e o Adolescente."
+    ],
+    "macete": "Leve (advertência e multa) com a autoridade; pesada (suspensão e proibição) com o juiz.",
+    "atencao": "A regulamentação não pode criar **vigilância massiva**."
+   },
+   "fonte": "Lei nº 15.211, de 17/09/2025 (Estatuto Digital da Criança e do Adolescente), art. 35. Texto oficial atualizado: https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html (também em planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Entre os fundamentos para o uso de produtos ou serviços de tecnologia por crianças e adolescentes, o ECA Digital inclui:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a exploração comercial como forma de inclusão digital."
+    },
+    {
+     "letra": "B",
+     "texto": "a promoção da educação digital, com foco na cidadania e no senso crítico para o uso seguro e responsável da tecnologia."
+    },
+    {
+     "letra": "C",
+     "texto": "a prevalência dos interesses econômicos dos fornecedores."
+    },
+    {
+     "letra": "D",
+     "texto": "a dispensa de transparência no tratamento de dados."
+    },
+    {
+     "letra": "E",
+     "texto": "a proibição total do uso de internet até os 18 anos."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 4º lista, entre os fundamentos, a proteção integral, a prevalência absoluta dos interesses da criança e do adolescente, a proteção contra a exploração comercial e, no inciso VIII, a promoção da educação digital para o uso seguro e responsável.",
+   "aula": {
+    "titulo": "O que é o ECA Digital",
+    "texto": "A **Lei 15.211/2025** é o **Estatuto Digital da Criança e do Adolescente**. Protege crianças e adolescentes em **ambientes digitais** e vale para produtos e serviços de tecnologia **direcionados** a eles ou de **acesso provável** por eles, **onde quer que a empresa esteja**. Entrou em vigor em **17/03/2026** e se aplica **junto** com o ECA de 1990 e a LGPD.",
+    "exemplos": [
+     "Redes sociais, apps, jogos on-line, lojas de aplicativos e sistemas operacionais.",
+     "Conceitos de criança e adolescente: os do art. 2º do ECA.",
+     "Fiscalização: autoridade administrativa autônoma (a ANPD, pelo Decreto 12.622/2025)."
+    ],
+    "macete": "ECA \"de sempre\" + mundo digital = ECA Digital.",
+    "atencao": "O ECA Digital **não revoga** o ECA de 1990."
+   },
+   "fonte": "Lei nº 15.211, de 17/09/2025 (Estatuto Digital da Criança e do Adolescente), art. 4º. Texto oficial atualizado: https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html (também em planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm). Questão autoral (Fuse Aprova)."
+  }
+ ]
+}
