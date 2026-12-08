@@ -2084,3 +2084,291 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) co
 
 > 🎯 Questões-alvo: c66cd20f-36df-5ac1-88f8-c04fd460da21, a74a4d08-357c-52ff-8e48-8cc653b0efd5, 7065fc78-740d-5180-ad20-fbb58ce0f853, 884e20ce-2726-5fee-a6b9-8706119beb33, 0911f669-29ce-513c-87f5-7a3bd1005279, c6886ec5-6c87-50f9-b63f-3fd73699d6a7, 46047874-e57c-5c1c-a16e-ea67d7f76c5f, 13151f7e-5513-53e2-955c-4de36080058a, b8671f93-3550-5ab4-8a2c-dab3ba241715, bec62242-8928-53b4-88ac-204c14fbf9c3
 > ⚖️ Conteúdo técnico, sem norma.
+
+---
+
+## VA-1771 · Ferramentas do pedreiro e de outros ofícios
+`ferramentas-pedreiro-x-ferramentas-outros-oficios` · Construção civil · 12 questões · fila n.º 842 · Operacional (laranja)
+<!-- fila n=842 -->
+
+1. **alvenaria**
+   - "Para levantar parede de tijolo: colher de pedreiro para a massa, linha de náilon para alinhar as fiadas, prumo para a vertical, nível e régua de alumínio para conferir. E a brocha molha os tijolos antes de assentar, para não secarem a massa."
+   - _tela:_ **fluxograma** da parede subindo: brocha → massa com colher → tijolo → linha → prumo e régua.
+2. **reto**
+   - "O que garante parede reta é linha, prumo de mão ou de pêndulo e régua. O ponteiro é para quebrar concreto e abrir rasgo, não para alinhar."
+   - _tela:_ **classificação em caixas**: conferem (linha, prumo, régua) × quebram (ponteiro, talhadeira).
+3. **desempenadeira**
+   - "A desempenadeira de aço aplica, nivela e alisa argamassa, massa corrida e gesso."
+   - _tela:_ parede ficando lisa sob a desempenadeira.
+4. **ceramica**
+   - "No assentamento de cerâmica: cortador ou riscador, esquadro, nível e marreta de borracha para acomodar a peça. A desempenadeira usada é a dentada, para a argamassa colante."
+   - _tela:_ **tabela comparativa**: kit de cerâmica × kit de alvenaria, com as peças entrando.
+5. **solo**
+   - "Para furar o solo: picareta e chibanca soltam a terra dura; o enxadão cava. A cavadeira articulada, a boca de lobo, faz furo redondo e rápido, como o de mourão de cerca."
+   - _tela:_ **pergunta-relâmpago**: cavadeira abrindo um buraco redondo enquanto as outras ferramentas esperam.
+6. **intrusa**
+   - "E a goiva é ferramenta de entalhe em madeira, de carpinteiro e artesão, não de pedreiro."
+   - _tela:_ goiva saindo da caixa do pedreiro e indo para a bancada de madeira.
+
+**Resumo:** "Brocha molha o tijolo" · "Linha, prumo e régua: parede reta" · "Cavadeira: furo redondo" · "Goiva é de madeira".
+
+> 🎯 Questões-alvo: f7fc6797-41f6-5204-bb15-a9f70bd45046, 40fc243c-b423-5481-bf6f-85cf2670b1cc, 67bf6847-a7ae-5416-b2d7-386800030e42, 77e1b219-2958-5771-9a93-544124ba8f1c, 3d085253-c87a-5adc-b03a-6e3d00799763, 4339741b-1729-5e4e-84c8-521fcc7c5905
+> ⚖️ Conteúdo técnico, sem norma. Diferença para o VA-1702: lá é uso e conservação; aqui, a ferramenta de cada etapa da obra.
+
+---
+
+## VA-1772 · Pontos que mais caem: mecânica básica (1)
+`pontos-mecanica-basica-1` · Mecânica básica · 12 questões · fila n.º 843 · Operacional (laranja)
+<!-- fila n=843 -->
+
+1. **abertura**
+   - "Óleo, filtros, superaquecimento e desgaste do motor. Seis pontos."
+   - _tela:_ painel do veículo com seis luzes de alerta.
+2. **cuidado**
+   - "O motor dura mais com troca de óleo e de filtros no prazo, combustível de qualidade e sem forçar com ele frio."
+   - _tela:_ **linha do tempo** de quilometragem com as trocas marcadas.
+3. **oleo**
+   - "Além de lubrificar, o óleo ajuda a resfriar, limpa por dentro e veda a folga entre anel e cilindro."
+   - _tela:_ **classificação em caixas**: lubrifica, resfria, limpa, veda.
+4. **filtros**
+   - "O filtro de ar barra poeira e insetos; o de óleo retém partículas de metal; o de combustível, a sujeira do tanque. Todos têm prazo de troca, não se espera o carro parar."
+   - _tela:_ **tabela comparativa**: filtro × o que segura.
+5. **temperatura**
+   - "Luz vermelha de temperatura acesa: pare em local seguro, desligue o motor e espere esfriar para verificar. Não acelere, não siga viagem e não ponha água fria com o motor fervendo."
+   - _tela:_ **fluxograma**: luz acende → parar → desligar → esperar esfriar → verificar.
+6. **desgaste**
+   - "Fumaça azul constante, óleo sumindo, compressão baixa e pressão no cárter: sinal de anéis e cilindros gastos. O óleo está passando para a câmara e queimando."
+   - _tela:_ pistão em corte com anel gasto e óleo subindo.
+7. **pecas-e-palavras**
+   - "Peças: a biela liga o pistão ao virabrequim pelo pino; o coletor de escape recolhe os gases que saem do motor; no diesel moderno, pressão baixa no rail pode vir de bico injetor vazando para o retorno."
+   - _tela:_ **pergunta-relâmpago**: "biela liga o quê ao quê?" com a peça girando.
+
+**Resumo:** "Óleo e filtros no prazo" · "Luz vermelha: pare e desligue" · "Fumaça azul: anéis gastos" · "Biela: pistão ao virabrequim".
+
+> 🎯 Questões-alvo: e3592f37-1f9f-5fa5-acf9-648a8fd525c7, 6eedf75b-2f9a-5fc0-919f-b0524c6932c0, aa1af3fd-77b2-58c2-9710-6146e1087931, ba4c8c74-ef73-5fb9-b202-83b9135192bd, ad18f73d-6081-5460-9a02-f01ad6eac54a, 8c00ba31-46f3-5b11-9fe9-4c50ae3dcb2d, 98d356d4-f4ac-5242-a975-83007c74bb61, a72e3dca-9557-503e-85a3-5b11f2782306, eb368303-ccea-5e4c-acc8-aae3d4616bea, 5c398cd5-4c11-5d49-aa90-78e5ce9597be
+> ⚖️ Conteúdo técnico, sem norma.
+
+---
+
+## VA-1773 · Pontos que mais caem: mecânica básica (4)
+`pontos-mecanica-basica-4` · Mecânica básica · 8 questões · fila n.º 845 · Operacional (laranja)
+<!-- fila n=845 -->
+
+1. **abertura**
+   - "Rodas, freio a ar, o trabalho do mecânico, combustível e diesel. Seis pontos."
+   - _tela:_ caminhão em vista de cima com seis marcadores.
+2. **angulos**
+   - "Vista de cima, se as rodas da frente apontam para dentro, isso é convergência; para fora, divergência. Vista de frente, a inclinação da roda é a cambagem. Balanceamento é outra coisa: distribui o peso da roda para ela não vibrar."
+   - _tela:_ **tabela comparativa** com três diagramas: convergência, divergência e cambagem.
+3. **freio-ar**
+   - "No freio a ar, quem transforma pressão de ar em força nas rodas é a cuíca, a câmara de freio. A válvula governadora liga e desliga a carga do compressor; travada, o compressor fica sempre carregando e a pressão sobe demais."
+   - _tela:_ **fluxograma**: compressor → governadora → reservatórios → cuíca → sapatas.
+4. **mecanico**
+   - "O mecânico examina o veículo direto ou com aparelhos, desmonta, limpa, troca peças, regula e testa. Tudo isso é atribuição dele."
+   - _tela:_ **linha do tempo**: diagnóstico → desmontagem → troca → montagem → teste.
+5. **pressao-combustivel**
+   - "Pressão de combustível que sobe ao normal e cai a zero com o sistema desligado: a válvula de retenção da bomba ou o regulador está vazando. O teste é estrangular a mangueira e ver de que lado a pressão se segura."
+   - _tela:_ **contador** de manômetro caindo e depois parando quando a mangueira é pinçada.
+6. **combustiveis-freios**
+   - "Combustíveis do país: gasolina, etanol, diesel, biodiesel e gás natural; o flex aceita gasolina e etanol em qualquer mistura. E freio fraco, que puxa para um lado, trepida ou faz barulho pede oficina."
+   - _tela:_ bombas de combustível lado a lado e um ícone de freio piscando.
+7. **velas-aquecimento**
+   - "No diesel, a vela de aquecimento não solta faísca: ela esquenta a câmara para facilitar a partida no frio."
+   - _tela:_ **pergunta-relâmpago**: vela de ignição (faísca) × vela de aquecimento (incandescente).
+
+**Resumo:** "Para dentro: convergência" · "Cuíca: ar vira força" · "Pressão que cai: retenção ou regulador" · "Vela do diesel só aquece".
+
+> 🎯 Questões-alvo: 984e4bcd-6cd8-5732-9cc5-7618cae02559, de5e26fb-1bf6-58da-a6f0-b06e20d4208b, f7a22949-d3f3-599d-baf6-426f67674df2, 0b8738a4-456c-5e21-9b2e-19a7bd4c9fe9, 29267e90-b0d2-5298-8e27-929d3a9f5a2e, cc9bc51a-5e5f-580d-b31e-f197a10301e2, eb9cc7b4-5687-5fa8-b7ff-185badddcbb4, b40d8735-dd38-5033-bb27-29d618aea3ec
+> ⚖️ Conteúdo técnico. Atribuições do mecânico: CBO 9144 (mtecbo.gov.br).
+
+---
+
+## VA-1774 · Pontos que mais caem: noções de informática (6)
+`pontos-nocoes-informatica-6` · Noções de informática · 4 questões · fila n.º 846 · Operacional (laranja)
+<!-- fila n=846 -->
+
+1. **abertura**
+   - "Quatro termos de internet e segurança que caem em prova."
+   - _tela:_ navegador com quatro abas, cada uma com um ícone.
+2. **cookies**
+   - "Cookies são pequenos arquivos que o site grava no seu computador para lembrar o que você fez: login, carrinho, preferências. Cache guarda cópias de páginas e imagens para abrir mais rápido."
+   - _tela:_ **tabela comparativa**: cookie (lembra você) × cache (acelera a página).
+3. **ids**
+   - "O IDS é o sistema de detecção de intrusão. Ele vigia a rede, compara com o comportamento normal, grava registros e, no modo ativo, reage, por exemplo bloqueando login depois de tentativas erradas. Apagar arquivo por conta própria não é a função dele."
+   - _tela:_ **fluxograma**: tráfego → sensor → comparação → alerta e registro → bloqueio.
+4. **trojan**
+   - "O cavalo de Troia se disfarça de programa útil. Depois de instalado, abre portas dos fundos para invasores, espiona e rouba dados. É ameaça séria, sim."
+   - _tela:_ presente abrindo e de dentro saindo um cadeado quebrado e um olho espião.
+5. **virtualizacao**
+   - "Virtualizar um servidor é criar várias máquinas virtuais dentro de um único servidor físico. É a base da computação em nuvem."
+   - _tela:_ **pergunta-relâmpago**: um servidor se dividindo em quatro caixinhas, cada uma com um sistema.
+
+**Resumo:** "Cookie lembra, cache acelera" · "IDS detecta e registra" · "Trojan: porta dos fundos" · "Várias máquinas virtuais num servidor".
+
+> 🎯 Questões-alvo: c987d628-627d-520f-bbe5-b2ce8fd4ea36, 50201222-c132-5eb4-bb5e-c554a3109ed0, 418d9f79-f50d-5bd9-a574-266c5eede3cc, 351a9e00-835a-5a20-aa69-93ce97f223a5
+> ⚖️ Cartilha de Segurança para Internet do CERT.br (cartilha.cert.br), fascículos de códigos maliciosos e de navegação.
+
+---
+
+## VA-1775 · Pontos que mais caem: prevenção e combate a incêndio (1)
+`pontos-prevencao-combate-incendio-1` · Prevenção e combate a incêndio · 4 questões · fila n.º 847 · Operacional (laranja)
+<!-- fila n=847 -->
+
+1. **abertura**
+   - "Gás, iluminação de emergência, extintor certo e onde ele fica. Quatro pontos."
+   - _tela:_ corredor com placa de saída, luminária de emergência e extintor.
+2. **gas**
+   - "Vazamento de gás: abrir portas e janelas, não acionar nada elétrico, levar o botijão para local aberto, se der, tirar as pessoas sem tumulto e ligar para os bombeiros, no 193. O 192 é do SAMU."
+   - _tela:_ **classificação em caixas**: 193 bombeiros × 192 SAMU, com o telefone discando.
+3. **iluminacao**
+   - "A iluminação de emergência acende sozinha quando falta energia e mostra o caminho da saída. As regras dos bombeiros pedem autonomia de pelo menos uma hora, pontos de luz próximos, a no máximo uns quinze metros, e fiação protegida."
+   - _tela:_ **contador**: luz caindo, luminárias acendendo e um cronômetro de 1 hora.
+4. **classe**
+   - "Fogo em quadro elétrico é classe C: use pó químico seco ou gás carbônico, que não conduzem eletricidade. Água e espuma, nunca."
+   - _tela:_ **tabela comparativa**: CO2 e pó ✓ × água e espuma ✗, com um raio.
+5. **onde-fica**
+   - "E o extintor fica fixado na parede, sinalizado e sem obstáculo. Atrás da porta, em gaveta ou dentro de armário ninguém acha na hora."
+   - _tela:_ **pergunta-relâmpago**: extintor sumindo dentro de um armário e reaparecendo na parede.
+
+**Resumo:** "Bombeiros: 193" · "Emergência: no mínimo 1 hora" · "Elétrico: pó ou CO2" · "Extintor na parede, visível".
+
+> 🎯 Questões-alvo: 652fa153-9937-5aa0-9b8f-6491995490e7, a6a3b6fc-2b56-5f61-be0d-a6c11443fa40, 6c476571-b77d-5dd9-8ee7-aa6e9b46a98f, 40a8a788-92ab-50da-b1c5-5b77899ece78
+> ⚖️ NR-23 (proteção contra incêndios); normas técnicas dos Corpos de Bombeiros estaduais sobre iluminação de emergência e extintores. ⚖️ Conferir antes de gravar a autonomia mínima e a distância entre pontos na norma de procedimento técnico do Corpo de Bombeiros do estado da prova (a questão cita a NPT 018); o vídeo diz "as regras dos bombeiros" sem número.
+
+---
+
+## VA-1776 · Pontos que mais caem: relações humanas no trabalho (3)
+`pontos-relacoes-humanas-comunicacao-trabalho-3` · Relações humanas e comunicação no trabalho · 4 questões · fila n.º 848 · Operacional (laranja)
+<!-- fila n=848 -->
+
+1. **abertura**
+   - "Reunião, cargo, pessoa nervosa e palavras de cortesia. Quatro pontos."
+   - _tela:_ sala de reunião com uma mesa e quatro cadeiras acendendo.
+2. **reuniao**
+   - "Na reunião: chegar no horário, pedir a palavra antes de opinar, pedir licença para sair e usar por favor e obrigado. Assunto pessoal fica para depois."
+   - _tela:_ **classificação em caixas**: ✓ quatro atitudes × ✗ "assunto pessoal".
+3. **atribuicoes**
+   - "O auxiliar de serviços gerais executa: limpeza, manutenção, serviços braçais, lavanderia, conforme o planejamento do setor. Planejar o serviço é de quem coordena."
+   - _tela:_ **tabela comparativa**: executar × planejar.
+4. **pessoa-nervosa**
+   - "Pessoa alterada no atendimento: mantenha a calma, tente resolver sem alarde, chame um superior ou a segurança se precisar. Levantar a voz e bater de frente piora tudo."
+   - _tela:_ **fluxograma**: ouvir → acalmar → resolver ou chamar apoio.
+5. **cortesia**
+   - "E cada expressão tem sua hora: com licença, ao entrar ou passar; por favor, ao pedir; obrigado, ao receber; desculpe, depois de errar."
+   - _tela:_ **pergunta-relâmpago**: "desculpe minha gafe": antes ou depois do erro?
+
+**Resumo:** "Reunião: pontual e pedindo a palavra" · "Auxiliar executa, chefia planeja" · "Calma diante do nervoso" · "Desculpa depois do erro".
+
+> 🎯 Questões-alvo: d5e1e027-3190-5a92-b3e7-3bcb99662246, 6864acc1-38bb-512b-a2e1-353a20380e16, d73a62c0-1e3a-525a-b3ba-046635a5f6ff, d6612df0-717a-5704-9cb9-420de75c6c0e
+> ⚖️ Conteúdo de comportamento, sem norma.
+
+---
+
+## VA-1777 · Pontos que mais caem: vigilância patrimonial e portaria (1)
+`pontos-vigilancia-patrimonial-portaria-1` · Vigilância patrimonial e portaria · 4 questões · fila n.º 849 · Operacional (laranja)
+<!-- fila n=849 -->
+
+1. **abertura**
+   - "Crachá, atribuições, registro de veículo e rádio. Quatro pontos de portaria."
+   - _tela:_ guarita com cancela, rádio e prancheta.
+2. **cracha**
+   - "O documento que fica visível no uniforme e mostra nome e cargo é o crachá funcional. Carteira de trabalho e identidade ficam guardadas."
+   - _tela:_ **classificação em caixas**: crachá no peito × documentos na carteira.
+3. **atribuicoes**
+   - "O agente de portaria recepciona e controla a entrada de pessoas, registra retirada de chaves, materiais e veículos, comunica-se por rádio e zela pela segurança do prédio. Fechar via pública e policiar a rua não é função dele."
+   - _tela:_ **tabela comparativa**: dentro do órgão ✓ × rua e via pública ✗.
+4. **veiculos**
+   - "Na entrada de veículo de visitante, anote placa, marca, modelo e cor. Tipo de combustível não identifica ninguém."
+   - _tela:_ ficha de registro sendo preenchida campo a campo.
+5. **codigo-q**
+   - "No rádio, o código Q encurta a conversa: QAP, na escuta; QTC, mensagem; QTH, local; QSL, entendido; QSM, repita a mensagem."
+   - _tela:_ **pergunta-relâmpago**: rádio com cinco códigos rolando e o significado de cada um.
+
+**Resumo:** "Crachá visível" · "Portaria cuida do órgão, não da rua" · "Placa, marca, modelo, cor" · "QSM: repita".
+
+> 🎯 Questões-alvo: f814e320-91dd-5d13-be84-a204e1d64855, db31d0e9-0bb7-50d8-9ec8-2c4005594120, 6b4a27bf-2978-5145-ac5b-37565e4a258c, 9e331e78-94de-5662-97c9-f887d7770908
+> ⚖️ Código Q: padrão internacional de radiocomunicação (UIT), usado pela Anatel em radioamador (gov.br/anatel). Sem norma para a rotina de portaria.
+
+---
+
+## VA-1778 · Pontos que mais caem: segurança patrimonial e rotina do vigia (2)
+`pontos-seguranca-patrimonial-rotinas-vigia-2` · Segurança patrimonial e rotinas do vigia · 6 questões · fila n.º 854 · Operacional (laranja)
+<!-- fila n=854 -->
+
+1. **abertura**
+   - "Veículos, documentos, achados e crime perto do posto. Cinco pontos."
+   - _tela:_ pátio à noite com a guarita acesa.
+2. **registro**
+   - "Nenhum veículo entra ou sai do pátio sem registro, nem o carro oficial do chefe. Anota-se placa, modelo, nome do condutor, data e horário. Validade da CNH não é com o vigia."
+   - _tela:_ **tabela comparativa**: anotar ✓ × não é da portaria, com a ficha sendo preenchida.
+3. **pernoite**
+   - "Com os veículos que dormem no pátio, a tarefa do vigia é zelar pela segurança deles. Lavar, encerar e conferir óleo é de outra equipe."
+   - _tela:_ **classificação em caixas**: "vigiar" × "manutenção e limpeza".
+4. **documento**
+   - "Documento oficial traz o brasão da República. Foto, nome e número aparecem em qualquer papel; o brasão mostra que foi emitido por órgão público."
+   - _tela:_ carteira de identidade com o brasão em destaque sob uma lupa.
+5. **achados**
+   - "Achou carteira com dinheiro e documentos de alguém de fora? Comunique imediatamente o superior imediato, que dá o encaminhamento."
+   - _tela:_ **fluxograma**: achar → não mexer → comunicar o superior → registrar.
+6. **crime**
+   - "Crime na frente do posto: chamar a polícia, avisar os superiores e, se houver vítima, chamar SAMU ou bombeiros e prestar primeiros socorros. Perseguir o criminoso, ainda mais com veículo do órgão, nunca."
+   - _tela:_ **pergunta-relâmpago**: chave de um carro oficial com um X e o telefone 190 aceso.
+
+**Resumo:** "Todo veículo é registrado" · "Vigia zela, não lava" · "Brasão: documento oficial" · "Crime: 190, sem perseguição".
+
+> 🎯 Questões-alvo: 6d9b2001-bb07-5587-bb63-733f9dd63864, 76113aa3-560c-5419-b7c6-d6e7a9b6c27c, de51a545-dae2-5ca7-8aba-644afb725302, 225047a8-e2f2-5ed9-98f6-00829d209231, dd661c82-92af-5da5-9979-e16b1faa2624, f4840313-358f-5352-8ffd-c727cff09a4e
+> ⚖️ Código Civil, art. 1.233 (coisa achada). Rotina do vigia: sem norma.
+
+---
+
+## VA-1779 · Pancada na cabeça e convulsão: o que fazer
+`fratura-cranio-condutas-primeiros-socorros` · Primeiros socorros · 10 questões · fila n.º 885 · Operacional (laranja)
+<!-- fila n=885 -->
+
+1. **gravidade**
+   - "Fratura de crânio é grave porque o cérebro pode ser atingido. Toda pancada forte na cabeça é tratada também como possível lesão no pescoço."
+   - _tela:_ **cartão** com a silhueta da cabeça e da coluna cervical acendendo juntas.
+2. **sinais**
+   - "Sinais de alerta: sangue ou líquido claro saindo pelo nariz ou ouvido, manchas roxas em volta dos olhos ou atrás da orelha, sonolência, confusão e vômito."
+   - _tela:_ **classificação em caixas** com quatro sinais surgindo.
+3. **o-que-fazer**
+   - "O que fazer: ligar 192, manter a cabeça e o pescoço alinhados e parados, afrouxar a roupa no pescoço, agasalhar a vítima. Sangramento no couro cabeludo: compressa limpa sem apertar onde parece afundado. Líquido saindo do ouvido não se tampa."
+   - _tela:_ **fluxograma**: 192 → imobilizar cabeça e pescoço → afrouxar roupa → agasalhar → vigiar respiração.
+4. **o-que-nao-fazer**
+   - "O que não fazer: mover a cabeça, apertar a roupa do pescoço, dar líquido ou comida. Se vomitar, vire o corpo inteiro de lado, em bloco."
+   - _tela:_ **tabela comparativa**: faça × não faça.
+5. **convulsao**
+   - "Convulsão é um distúrbio no cérebro que causa contrações involuntárias, movimentos desordenados e, em geral, perda da consciência. Proteja a cabeça, afaste objetos, não segure a pessoa e não ponha nada na boca. Passou, vire de lado."
+   - _tela:_ **pergunta-relâmpago**: "colocar algo na boca?" com um X vermelho.
+
+**Resumo:** "Cabeça e pescoço parados" · "Afrouxar, agasalhar, 192" · "Não tampe o ouvido" · "Convulsão: proteja, não segure".
+
+> 🎯 Questões-alvo: dcdcc2e0-4596-51ef-861d-a6ce794c1331, 7653ae38-5023-5ede-85f7-2225ae146831, 44a497e0-55cf-526e-bf4a-8f9070048012, 70432bf0-39c5-5b05-92cd-0d404300d03e, bfc493d9-b799-56f8-a9a4-dc8587e5a9bc
+> ⚖️ Ministério da Saúde, Protocolos de Suporte Básico de Vida do SAMU 192 (trauma cranioencefálico e crise convulsiva), gov.br/saude. ⚖️ As questões trazem listas antigas ("cabeça levemente levantada/abaixada", "apoiar em local firme"); o vídeo segue o protocolo atual (cabeça e pescoço alinhados e imóveis) e não comenta as alternativas.
+
+---
+
+## VA-1780 · Alimentação e ignição: como o combustível vira força
+`motor-diesel-inflama-combustivel` · Mecânica básica · 10 questões · fila n.º 886 · Operacional (laranja)
+<!-- fila n=886 -->
+
+1. **alimentacao**
+   - "O sistema de alimentação leva ar e combustível ao motor na dose e na hora certas. A bomba puxa o combustível do tanque; nos motores antigos a mistura era feita no carburador, nos atuais a injeção eletrônica calcula."
+   - _tela:_ **fluxograma**: tanque → bomba → filtro → carburador ou injeção → cilindro.
+2. **gasolina-diesel**
+   - "Na gasolina e no etanol, quem acende a mistura é a faísca da vela, e o distribuidor, nos motores antigos, era peça do sistema elétrico de ignição. No diesel não há faísca: o ar é tão comprimido que esquenta e o diesel injetado pega fogo sozinho."
+   - _tela:_ **tabela comparativa**: ciclo com faísca × ciclo diesel, com termômetro subindo na compressão.
+3. **sangria**
+   - "Se o tanque do diesel secou ou a máquina ficou muito tempo parada, entra ar na linha. Antes de dar partida, sangre o sistema de combustível para tirar o ar."
+   - _tela:_ bolhas de ar saindo por um parafuso de sangria até o diesel sair limpo.
+4. **qualidade**
+   - "Combustível adulterado estraga bicos, bomba e motor. Abasteça em posto confiável."
+   - _tela:_ **classificação em caixas**: bico limpo × bico entupido.
+5. **no-posto**
+   - "E a parada no posto é a hora de conferir óleo, água, fluido de freio, pneus e faróis. Sentiu cheiro forte de combustível? Pode haver vazamento: procure a oficina."
+   - _tela:_ **pergunta-relâmpago**: nariz farejando e uma gota pingando sob o carro.
+
+**Resumo:** "Bomba leva, injeção dosa" · "Diesel queima por compressão" · "Tanque secou: sangrar" · "Cheiro forte: vazamento".
+
+> 🎯 Questões-alvo: 751cb2e6-8d6b-55c4-9fd9-06a4200a7d8c, d5515d9e-b61c-5481-b010-99ff9d6ecd3d, a6d89dcb-bae1-55f4-8dee-027297cca61b, 7e7ee1b9-7131-50e7-b77b-e96527fb4d94, fd71e5f0-ae2d-5985-9817-637edc63ab3d, 3457c8a2-f84b-5c60-bcd8-a0f782b6eaec
+> ⚖️ Conteúdo técnico, sem norma. Diferença para o VA-1737: lá são os quatro tempos; aqui, como o combustível chega e acende.
