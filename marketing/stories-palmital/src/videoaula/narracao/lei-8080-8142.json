@@ -9,7 +9,7 @@
       }
     }
   ],
-  "8080": [
+  "lei-8080": [
     {
       "arquivo": "audio/lei-8080-8142/voz-8080-1.wav",
       "segundos": 13.951,
@@ -24,7 +24,7 @@
       }
     }
   ],
-  "8142": [
+  "lei-8142": [
     {
       "arquivo": "audio/lei-8080-8142/voz-8142-1.wav",
       "segundos": 6.249,

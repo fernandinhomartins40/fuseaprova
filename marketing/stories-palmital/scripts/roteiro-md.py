@@ -37,6 +37,7 @@ def falas_do_md(corpo: str) -> tuple[dict[str, list[str]], list[str]]:
         fala = re.match(r'^\s+- "(.+)"\s*$', linha)
         if cena:
             atual = cena[1]
+            assert not atual.isdigit(), f'cena "{atual}": nome só com números o JavaScript põe na frente das outras'
             falas[atual] = []
         elif fala and atual:
             falas[atual].append(fala[1])

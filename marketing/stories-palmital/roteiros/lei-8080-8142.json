@@ -17,10 +17,10 @@
     "duas": [
       "As duas leis orgânicas da saúde são de 1990."
     ],
-    "8080": [
+    "lei-8080": [
       "A 8.080 organiza o SUS: objetivos, atribuições, princípios, campo de atuação e a participação privada, que é complementar, por contrato ou convênio."
     ],
-    "8142": [
+    "lei-8142": [
       "A 8.142 trata da participação da comunidade e dos repasses de recursos.",
       "Conferência de Saúde a cada 4 anos e Conselho de Saúde permanente e deliberativo, com metade das vagas para usuários."
     ],
@@ -58,7 +58,7 @@
         }
       ]
     },
-    "8080": {
+    "lei-8080": {
       "blocos": [
         {
           "tipo": "rotulo",
@@ -106,7 +106,7 @@
         }
       ]
     },
-    "8142": {
+    "lei-8142": {
       "blocos": [
         {
           "tipo": "rotulo",

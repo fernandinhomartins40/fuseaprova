@@ -9,7 +9,7 @@
           { "titulo": "Lei 8.142", "texto": "1990", "em": "são de 1990" }
         ] }
       ] },
-      "8080": { "blocos": [
+      "lei-8080": { "blocos": [
         { "tipo": "rotulo", "texto": "Lei 8.080" },
         { "tipo": "palavras", "texto": "*Organiza* o SUS", "tamanho": 80 },
         { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 38, "itens": [
@@ -21,7 +21,7 @@
         { "tipo": "chip", "texto": "Privado: complementar", "em": "participação privada", "tamanho": 32 },
         { "tipo": "chip", "texto": "Por contrato ou convênio", "em": "por contrato", "tamanho": 32 }
       ] },
-      "8142": { "blocos": [
+      "lei-8142": { "blocos": [
         { "tipo": "rotulo", "texto": "Lei 8.142" },
         { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 38, "itens": [
           { "titulo": "Participação da comunidade", "em": "participação" },

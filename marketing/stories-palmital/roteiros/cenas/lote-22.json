@@ -280,7 +280,7 @@
       "vocativo": { "blocos": [
         { "tipo": "rotulo", "texto": "Vocativo" },
         { "tipo": "frase", "legenda": "Chefes de Poder", "texto": "*Excelentíssimo Senhor*", "em": "'Excelentíssimo", "tamanho": 46 },
-        { "tipo": "chip", "texto": "Ex.: Presidente da República,", "em": "como o presidente", "tamanho": 36 },
+        { "tipo": "chip", "texto": "Ex.: Presidente da República", "em": "como o presidente", "tamanho": 36 },
         { "tipo": "frase", "legenda": "Demais autoridades", "texto": "*Senhor* Prefeito,", "em": "Para as demais", "tamanho": 50 },
         { "tipo": "chip", "texto": "Cargo + vírgula", "em": "com vírgula", "tamanho": 40 }
       ] },

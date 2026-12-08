@@ -286,10 +286,10 @@ SUS, Atenção Básica, assistência farmacêutica, cálculo de medicação, far
 1. **duas**
    - "As duas leis orgânicas da saúde são de 1990."
    - _tela:_ dois livros.
-2. **8080**
+2. **lei-8080**
    - "A 8.080 organiza o SUS: objetivos, atribuições, princípios, campo de atuação e a participação privada, que é complementar, por contrato ou convênio."
    - _tela:_ livro 8.080 com "organização".
-3. **8142**
+3. **lei-8142**
    - "A 8.142 trata da participação da comunidade e dos repasses de recursos."
    - "Conferência de Saúde a cada 4 anos e Conselho de Saúde permanente e deliberativo, com metade das vagas para usuários."
    - _tela:_ conferência e conselho com 50% de usuários.
