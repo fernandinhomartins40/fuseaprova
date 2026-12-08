@@ -34,8 +34,10 @@ export function focarSecoes<S, L extends { tipo: string }>(
   const ficam: { secao: S; licoes: L[] }[] = [];
   const desafios: L[] = [];
   for (const s of secoes) {
-    if (aceita(s.secao)) ficam.push({ secao: s.secao, licoes: [...s.licoes] });
-    else desafios.push(...s.licoes.filter((l) => l.tipo === 'desafio'));
+    // D54: a seção pode ter mudado de lugar (temas do edital primeiro): o desafio vai sempre ao fim.
+    desafios.push(...s.licoes.filter((l) => l.tipo === 'desafio'));
+    if (aceita(s.secao))
+      ficam.push({ secao: s.secao, licoes: s.licoes.filter((l) => l.tipo !== 'desafio') });
   }
   ficam[ficam.length - 1]?.licoes.push(...desafios);
   return ficam;

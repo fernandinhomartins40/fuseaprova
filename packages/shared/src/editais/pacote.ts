@@ -39,6 +39,12 @@ export interface PacoteEdital {
   /** D52: a chave é o `assunto` dos arquivos `dados/autorais/<concurso>/*.json`. */
   assuntosAutorais: Readonly<Record<string, AssuntoAutoral>>;
   unidadeLeisLocais: UnidadeLeisLocais | null;
+  /**
+   * D54: slugs dos assuntos que o conteúdo programático pede de cada cargo, por disciplina. A
+   * trilha põe estes temas primeiro e o simulado sorteia deles quando bastam. Cargo fora daqui
+   * fica como antes.
+   */
+  temasDoEdital: Readonly<Record<number, Readonly<Record<SlugDisciplina, readonly string[]>>>>;
 }
 
 /**
@@ -53,6 +59,28 @@ export const ASSUNTOS_LEI_DE_OUTRO_MUNICIPIO: ReadonlySet<string> = new Set([
   'codigo-de-obras-e-posturas-municipal',
   'codigo-de-posturas',
 ]);
+
+/** D54: os temas do edital de um cargo do app pelo nome (null = sem pacote, genérico ou sem dados). */
+export function temasDoEditalNo(
+  p: PacoteEdital | null,
+  nome: string | null | undefined,
+): Readonly<Record<SlugDisciplina, readonly string[]>> | null {
+  const codigo = p && nome ? codigoDoCargo(p, nome) : null;
+  return codigo === null ? null : (p!.temasDoEdital[codigo] ?? null);
+}
+
+/**
+ * D54: os itens do edital primeiro, os outros depois, cada grupo na ordem em que veio (a trilha
+ * não muda de ordem à toa: quem está no meio de uma unidade continua no mesmo ponto).
+ */
+export function primeiroOsDoEdital<T>(itens: readonly T[], doEdital: (item: T) => boolean): T[] {
+  return [...itens.filter(doEdital), ...itens.filter((i) => !doEdital(i))];
+}
+
+/** D54: a primeira lista de candidatas que basta para `n` questões (senão, a última). */
+export function primeiraQueBasta<T>(listas: readonly (readonly T[])[], n: number): readonly T[] {
+  return listas.find((l) => l.length >= n) ?? listas[listas.length - 1] ?? [];
+}
 
 /** Código do edital pelo nome do cargo (null = cargo genérico, de antes do edital). */
 export function codigoDoCargo(p: PacoteEdital, nome: string): number | null {
