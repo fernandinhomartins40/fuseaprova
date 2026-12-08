@@ -375,7 +375,7 @@ function paraAluno(q: QuestaoMock, revisao = false, id = q.id): QuestaoParaAluno
   return {
     id,
     origem: 'autoral',
-    chipOrigem: (q as QuestaoVitrine).chipOrigem ?? 'Questão Fuse Aprova',
+    chipOrigem: (q as QuestaoVitrine).chipOrigem ?? 'Questão autoral Fuse',
     provaOrigem: null,
     disciplina: d,
     assunto: { id: q.assuntoId, nome: q.assunto },

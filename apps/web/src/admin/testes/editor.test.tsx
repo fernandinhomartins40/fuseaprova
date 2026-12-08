@@ -114,7 +114,7 @@ describe('Pré-visualização no formato da tela de Pergunta', () => {
     renderizarAdmin(`/super/conteudo/questoes/${IDS.q1}`);
     const previa = await screen.findByRole('region', { name: 'Pré-visualização da tela de Pergunta' });
 
-    expect(within(previa).getByTestId('chip-origem')).toHaveTextContent('Questão Fuse Aprova');
+    expect(within(previa).getByTestId('chip-origem')).toHaveTextContent('Questão autoral Fuse');
     const balao = within(previa).getByTestId('balao-enunciado');
     expect(within(balao).getByText('crase').tagName).toBe('STRONG');
     const alternativas = within(previa).getAllByRole('radio');

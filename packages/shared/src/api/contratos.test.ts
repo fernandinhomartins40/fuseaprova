@@ -197,7 +197,7 @@ describe('outros contratos', () => {
     const questao: z.input<typeof QuestaoParaAluno> = {
       id: uuid,
       origem: 'autoral',
-      chipOrigem: 'Questão Fuse Aprova',
+      chipOrigem: 'Questão autoral Fuse',
       provaOrigem: null,
       disciplina: { id: uuid, slug: 'portugues', nome: 'Língua Portuguesa', cor: '#000' },
       assunto: { id: uuid, nome: 'Crase' },

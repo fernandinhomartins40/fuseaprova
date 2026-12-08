@@ -1,6 +1,6 @@
 /**
  * Conteúdo da API simulada (dev:mock). Todas as questões aqui são AUTORAIS, de exemplo,
- * e aparecem como "Questão Fuse Aprova". Nenhuma é atribuída a prova real.
+ * e aparecem como "Questão autoral Fuse". Nenhuma é atribuída a prova real.
  */
 import type { Letra, SlugDisciplina } from '@fuse/shared';
 

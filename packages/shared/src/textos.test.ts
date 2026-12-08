@@ -100,7 +100,7 @@ describe('copy (PRD 11)', () => {
     expect(textoChipOrigem({ origem: 'fau_real', orgao: 'Câmara de Irati', ano: null })).toBe(
       'Prova anterior',
     );
-    expect(textoChipOrigem({ origem: 'autoral' })).toBe('Questão Fuse Aprova');
+    expect(textoChipOrigem({ origem: 'autoral' })).toBe('Questão autoral Fuse');
   });
 
   it('status do edital', () => {

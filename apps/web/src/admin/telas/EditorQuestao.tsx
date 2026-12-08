@@ -440,7 +440,7 @@ function FormularioQuestao({ questao }: { questao: QuestaoAdmin | null }) {
               </div>
             ) : (
               <p className={s.suave}>
-                Questão autoral: aparece como “Questão Fuse Aprova” e nunca é atribuída a
+                Questão autoral: aparece como “Questão autoral Fuse” e nunca é atribuída a
                 uma prova real.
               </p>
             )}

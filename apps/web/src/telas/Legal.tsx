@@ -147,7 +147,7 @@ export function Termos() {
         </p>
         <p>
           O app usa <strong>questões de provas anteriores, que são públicas</strong>, e questões
-          autorais marcadas como “Questão Fuse Aprova”. O titular de qualquer conteúdo pode pedir a <strong>remoção</strong> pelo
+          autorais marcadas como “Questão autoral Fuse”. O titular de qualquer conteúdo pode pedir a <strong>remoção</strong> pelo
           atendimento, e ela é feita rapidamente.
         </p>
 

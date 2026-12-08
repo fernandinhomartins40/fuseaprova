@@ -280,7 +280,7 @@ export const SlugVideoaula = z
 export const QuestaoParaAluno = z.object({
   id: Uuid,
   origem: ZOrigemQuestao,
-  /** "Prova anterior · Ano" ou "Questão Fuse Aprova" (D27: sem nome de banca nem de órgão). */
+  /** "Prova anterior · Ano" ou "Questão autoral Fuse" (D27: sem nome de banca nem de órgão). */
   chipOrigem: z.string(),
   provaOrigem: z
     .object({ orgao: z.string(), ano: z.number().int().nullable(), cargo: z.string().nullable() })

@@ -128,9 +128,9 @@ export interface OrigemExibicao {
   ano?: number | null;
 }
 
-/** Chip de origem: "Prova anterior · {Ano}" ou "Questão Fuse Aprova". */
+/** Chip de origem: "Prova anterior · {Ano}" ou "Questão autoral Fuse". */
 export function textoChipOrigem(o: OrigemExibicao): string {
-  if (o.origem === 'autoral') return 'Questão Fuse Aprova';
+  if (o.origem === 'autoral') return 'Questão autoral Fuse';
   return ['Prova anterior', o.ano ? String(o.ano) : null].filter(Boolean).join(' · ');
 }
 
