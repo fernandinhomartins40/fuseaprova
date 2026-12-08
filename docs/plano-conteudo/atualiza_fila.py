@@ -22,6 +22,15 @@ for num, (nome, da_area) in ARQS.items():
     for x, (va, slug) in zip(itens, rots):
         x.update(roteiro=f'{va} ({num})', slug_roteiro=slug, arquivo_roteiro=num, estado='roteiro-pronto' if x['estado'] == 'sem-roteiro' else x['estado'])
     print(nome, len(rots), 'roteiros')
+# Arquivos da fábrica a partir do 13 marcam o item da fila em cada roteiro: <!-- fila n=123 --> logo abaixo do cabeçalho.
+por_n = {x['n']: x for x in fila}
+for arq in sorted((RAIZ / 'docs/videoaulas').glob('roteiros-1[3-9]-*.md')) + sorted((RAIZ / 'docs/videoaulas').glob('roteiros-[2-9][0-9]-*.md')):
+    num = arq.name[9:11]
+    rots = re.findall(r'^## (VA-\d+) · .*\n`([a-z0-9-]+)`.*\n<!-- fila n=(\d+) -->', arq.read_text(encoding='utf-8'), re.M)
+    for va, slug, n in rots:
+        x = por_n[int(n)]
+        x.update(roteiro=f'{va} ({num})', slug_roteiro=slug, arquivo_roteiro=num, estado='roteiro-pronto' if x['estado'] == 'sem-roteiro' else x['estado'])
+    print(arq.name, len(rots), 'roteiros')
 FILA.write_text(json.dumps(fila, ensure_ascii=False, indent=1), encoding='utf-8')
 from collections import Counter
 print(Counter(x['estado'] for x in fila))
