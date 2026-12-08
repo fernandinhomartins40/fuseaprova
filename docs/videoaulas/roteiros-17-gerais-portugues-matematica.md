@@ -1647,3 +1647,317 @@ Itens da [fila-videos.json](../plano-conteudo/fila-videos.json) com área "Geral
 > Fonte: Agência Brasil (show de Lady Gaga em Copacabana, 03/05/2025; Madonna, 04/05/2024; leitura de Fernanda Montenegro, agosto de 2024); Recording Academy (grammy.com, 67ª edição). ⚖️ Público oficial dos shows.
 
 ---
+
+## VA-2551 · Pontos que mais caem: Atualidades 5 (Itaipu, Amazônia e petróleo)
+`pontos-atualidades-5` · Atualidades · 6 questões · lote 0
+<!-- fila n=352 -->
+
+0. **abertura**
+   - "Da usina na fronteira até o petróleo na foz do Amazonas: seis pontos."
+   - _tela:_ **mapa animado** do Brasil com dois focos: oeste do Paraná e litoral norte.
+1. **itaipu-paraguai**
+   - "Itaipu é binacional: metade do Brasil, metade do Paraguai, criada pelo Tratado de Itaipu, de 1973. A relação entre os dois países carrega a memória da Guerra do Paraguai, no século 19."
+   - "Em 2025, veio a público que um órgão de inteligência brasileiro tinha invadido sistemas do governo paraguaio durante a negociação das tarifas de Itaipu, o que gerou crise diplomática. ⚖️"
+   - _tela:_ **mapa animado** da barragem dividida em duas cores, com "Tratado de 1973" e, ao fundo, uma **linha do tempo** 1864–1870 (guerra). Fala 2: um cadeado digital se abrindo entre as duas bandeiras.
+2. **ava-guarani**
+   - "A construção de Itaipu alagou terras onde viviam os Avá-Guarani, que foram retirados sem reparação. Nos últimos anos, Itaipu reconheceu essa dívida e firmou acordos para comprar terras para essas comunidades. ⚖️"
+   - _tela:_ **linha do tempo** 1982 (formação do lago) → acordos recentes, com o lago cobrindo aldeias no mapa.
+3. **yanomami-fronteira**
+   - "A Terra Indígena Yanomami fica em Roraima e no Amazonas, na fronteira com a Venezuela. Do outro lado da fronteira também vivem Yanomami."
+   - _tela:_ **mapa animado** do extremo norte com a área Yanomami atravessando a fronteira e os dois estados nomeados.
+4. **fronteiras-amazonia**
+   - "Na Amazônia, o Brasil faz fronteira com Venezuela, Guiana, Suriname, Guiana Francesa, Colômbia, Peru e Bolívia. Equador e Chile não fazem fronteira com o Brasil."
+   - _tela:_ **mapa animado** da América do Sul com os vizinhos do norte acendendo e Equador e Chile em cinza.
+5. **margem-equatorial**
+   - "A Margem Equatorial é a nova fronteira do petróleo no Brasil: uma faixa do mar que vai do Amapá ao Rio Grande do Norte, incluindo a bacia da Foz do Amazonas. A exploração divide opiniões por causa do risco ambiental."
+   - _tela:_ **mapa animado** do litoral norte com a faixa da Margem Equatorial destacada e uma plataforma.
+6. **raoni**
+   - "Em 2025, o cacique Raoni Metuktire, líder Kayapó e símbolo da defesa da Amazônia, pediu ao presidente Lula que não explorasse petróleo na foz do rio Amazonas."
+   - _tela:_ **cartão** com um cocar estilizado e o mapa da foz do Amazonas.
+
+**Resumo:** "Itaipu: Brasil e Paraguai, 1973" · "Yanomami: Roraima e Amazonas" · "Margem Equatorial: Amapá ao RN".
+
+> Questões-alvo: 47e64e37-124d-5ceb-bd19-a539af2baaed, 532a78dc-a5a6-50f0-a1e0-0bd19e1e7e75, 7cf119fd-4fb9-59ed-bf42-354f28e191f8, 7dccc5fd-4a8b-5334-a014-62d3d8166d5b, 8b5b9626-ed1e-5f6e-aab9-8ece77382f3b, d2d5fcb3-d4bf-553f-aae8-076038b81a10
+> Fonte: itaipu.gov.br (tratado e relação com os Avá-Guarani); ANP (gov.br/anp, bacias da Margem Equatorial); FUNAI (TI Yanomami); Agência Brasil (encontro de Raoni com Lula, 2025; caso da Abin e Paraguai, março de 2025). ⚖️ Termos atuais do acordo Itaipu–Avá-Guarani e do caso da inteligência.
+
+---
+
+## VA-2552 · Pontos que mais caem: Atualidades 8 (tornado, Nobel e política sul-americana)
+`pontos-atualidades-8` · Atualidades · 6 questões · lote 0
+<!-- fila n=353 -->
+
+0. **abertura**
+   - "Clima extremo no Paraná, Nobel da Paz, presidentes e artilheiros: seis pontos."
+   - _tela:_ **cartões** com os seis tópicos.
+1. **tornado-2025**
+   - "Em 7 de novembro de 2025, um tornado com ventos acima de 250 quilômetros por hora atingiu o centro-sul do Paraná e destruiu quase toda a área urbana de Rio Bonito do Iguaçu. Houve mortes e centenas de feridos, e o governo decretou calamidade pública."
+   - "Calamidade pública é o nível mais grave: quando a cidade não consegue responder sozinha. Situação de emergência é um nível abaixo."
+   - _tela:_ **mapa animado** do Paraná com um funil girando sobre o centro-sul e um **contador** de vento. Fala 2: **pirâmide e níveis**: situação de emergência embaixo, calamidade pública no topo.
+2. **nobel-da-paz**
+   - "O Nobel da Paz de 2025 foi para María Corina Machado, engenheira e líder da oposição na Venezuela, pela luta por eleições livres no país."
+   - _tela:_ **cartão** com medalha e o mapa da Venezuela, "outubro de 2025 · Oslo".
+3. **presidentes-america-do-sul**
+   - "Em julho de 2024, depois da eleição na Venezuela, houve crise diplomática entre o argentino Javier Milei e o venezuelano Nicolás Maduro, e o Brasil passou a cuidar da embaixada argentina em Caracas."
+   - _tela:_ **mapa animado** com Argentina e Venezuela ligadas por um raio, e o Brasil no meio com um escudo.
+4. **odebrecht-america-latina**
+   - "O escândalo da Odebrecht, que pagou propinas a políticos em vários países, atingiu fortemente o Peru. Em 2025, a ex-primeira-dama peruana Nadine Heredia, condenada no caso, recebeu asilo no Brasil e veio num avião da FAB."
+   - _tela:_ **mapa animado** com o Peru aceso e uma rota de avião até Brasília.
+5. **presidentes-militares**
+   - "Os presidentes do regime militar, de 1964 a 1985, foram Castelo Branco, Costa e Silva, Médici, Geisel e Figueiredo. Em dezembro de 1968, no governo Costa e Silva, veio o AI-5, o ato mais duro do regime. Deodoro e Floriano foram militares, mas no começo da República."
+   - _tela:_ **linha do tempo** 1964 → 1985 com os cinco nomes e o "AI-5 · 13/12/1968" em vermelho; Deodoro e Floriano aparecem em 1889, fora da faixa.
+6. **artilheiros-copa**
+   - "Os maiores artilheiros do Brasil em Copas são Ronaldo, com 15 gols, Pelé, com 12, e, empatados com 9, Ademir, Vavá e Jairzinho. ⚖️"
+   - _tela:_ **contador** em barras com bolas: 15, 12 e 9.
+
+**Resumo:** "Tornado de 2025: calamidade no centro-sul do PR" · "Nobel da Paz 2025: María Corina Machado" · "AI-5: Costa e Silva, 1968".
+
+> Questões-alvo: 2868dd4e-9504-5913-a0a8-d4bd7082ab8d, 7d4e56d2-6cc2-5225-9696-c3134f193098, 95d69025-daf4-5e69-92b5-913243329ae8, 1cb7bfae-8794-56a2-a9c8-8fcb67677a35, 725a3581-8fc2-51c7-851f-fb3ef973d225, f649c983-117e-5533-a7f8-841c6444aac1
+> Fonte: Agência Brasil (tornado em 07/11/2025: 6 mortos, ventos acima de 250 km/h); gov.br/mdr (relatório da operação, 13/11/2025); nobelprize.org (Paz 2025); gov.br/mre (custódia da embaixada argentina, agosto de 2024; asilo de Nadine Heredia, abril de 2025). ⚖️ Gols em Copas atualizados depois do Mundial de 2026.
+
+---
+
+## VA-2553 · Pontos que mais caem: Atualidades 9 (energia, papas e história política)
+`pontos-atualidades-9` · Atualidades · 6 questões · lote 0
+<!-- fila n=354 -->
+
+0. **abertura**
+   - "Energia nuclear, obras do governo, papas e ideias políticas do século 20: seis pontos."
+   - _tela:_ **cartões** com os seis tópicos.
+1. **energia-nuclear**
+   - "As usinas nucleares do Brasil ficam em Angra dos Reis, no Rio de Janeiro: Angra 1 e Angra 2 funcionam, e Angra 3 está em obras há décadas, com debate sobre terminar ou não."
+   - _tela:_ **mapa animado** do litoral do Rio com três prédios de reator; o terceiro aparece em andaime.
+2. **novo-pac**
+   - "O Novo PAC, lançado em 2023, é o programa federal de investimento em infraestrutura. É dividido em eixos, como transporte, energia, saúde e educação, e soma dinheiro público e privado."
+   - _tela:_ **classificação em caixas** com os eixos e duas fontes de dinheiro, "público" e "privado", enchendo as caixas.
+3. **papas**
+   - "Jorge Mario Bergoglio, argentino, foi eleito em 2013 e se tornou o Papa Francisco, o primeiro das Américas. Ele morreu em abril de 2025, e em maio foi eleito Leão XIV, Robert Prevost, nascido nos Estados Unidos e com longa missão no Peru."
+   - _tela:_ **linha do tempo** 2013 → 2025, com o nome de batismo virando nome papal em cada ponto e os mapas da Argentina, dos EUA e do Peru.
+4. **papas-recentes**
+   - "Antes de Francisco veio Bento XVI, o alemão Joseph Ratzinger, papa de 2005 a 2013. Ele foi o primeiro em séculos a renunciar e morreu em 2022. Antes dele, João Paulo II, polonês, de 1978 a 2005."
+   - _tela:_ **linha do tempo** 1978 → 2005 → 2013 → 2025, com as bandeiras da Polônia, Alemanha e Argentina.
+5. **totalitarismos**
+   - "Os regimes totalitários do século 20 controlavam tudo: o Estado, a imprensa e a vida das pessoas. O nazismo, na Alemanha de Hitler, tinha como saudação o braço direito estendido. Hoje, fazer apologia do nazismo é crime no Brasil."
+   - _tela:_ **tabela comparativa** regime × país × líder (nazismo, fascismo, stalinismo); ao fim, **cartão de lei** "Lei 7.716/1989, art. 20".
+6. **doutrina-monroe**
+   - "A Doutrina Monroe, de 1823, resumida em 'a América para os americanos', era contra a interferência europeia no continente. Ela voltou ao debate com a política externa de Donald Trump para a América Latina. ⚖️"
+   - _tela:_ **linha do tempo** 1823 → hoje, com o mapa das Américas e um escudo afastando navios europeus.
+
+**Resumo:** "Angra 3 em obras" · "Francisco 2013–2025; Leão XIV" · "Monroe: a América para os americanos".
+
+> Questões-alvo: 5a0420e9-a2b3-5cc9-a321-587379d525f7, d4eb8dbb-a000-5484-9d58-a68237c781d2, 134ed5f1-f1d0-5823-9b6a-d7c85dfdf7d1, 28dc5091-d7c7-5544-820b-456833f97458, 83b50ffd-a137-5d31-84e6-fdf26539e4f0, ed5c4e7c-51da-5007-b0da-4631f7639b20
+> Fonte: Eletronuclear (eletronuclear.gov.br); Decreto 11.632/2023 (Novo PAC, planalto.gov.br); vatican.va (pontífices); Lei 7.716/1989 (planalto.gov.br); Agência Brasil (morte do Papa Francisco, 21/04/2025; eleição de Leão XIV, 08/05/2025).
+
+---
+
+## VA-2554 · Pontos que mais caem: Coesão e coerência 1 (conectivos e retomadas)
+`pontos-coesao-coerencia-1` · Coesão e coerência · 6 questões · lote 0
+<!-- fila n=355 -->
+
+0. **abertura**
+   - "Coesão é a costura do texto: palavras que ligam ideias e retomam o que já foi dito. Cinco pontos."
+   - _tela:_ **cartão** com frases soltas sendo costuradas por uma linha.
+1. **conclusao**
+   - "'Por isso', 'portanto', 'logo' e 'assim' trazem conclusão: o que vem depois é consequência do que veio antes. 'Choveu a semana inteira; por isso, o rio subiu.'"
+   - "Teste: troque por 'portanto'. Se o sentido continua, é conclusão."
+   - _tela:_ **fluxograma**: causa → "por isso" → consequência. Fala 2: o conectivo é trocado por "portanto" e a frase continua acesa.
+2. **adicao**
+   - "'Além disso', 'também' e 'não só… mas também' somam uma informação nova na mesma direção."
+   - _tela:_ **cartões** empilhando: ideia 1 + "além disso" + ideia 2.
+3. **condicao-e-oposicao**
+   - "'Se' e 'caso' indicam condição: uma coisa depende da outra. 'Mas', 'porém', 'contudo' e 'no entanto' indicam oposição: a segunda ideia vai contra a expectativa da primeira."
+   - _tela:_ **tabela comparativa**: condição × oposição, com os conectivos de cada coluna e uma seta que se dobra na coluna da oposição.
+4. **retomada**
+   - "Pronomes retomam palavras para não repetir. 'A cidade cresceu, e ela precisa de mais escolas': 'ela' retoma 'a cidade'. Para achar a quem o pronome se refere, procure a palavra anterior que combina em gênero e número e faz sentido."
+   - _tela:_ **fluxograma** com uma seta saindo de "ela" e voltando até "cidade"; palavras candidatas erradas ficam cinzas.
+5. **verbos-e-pronomes**
+   - "Leia também os verbos. Particípios como 'analisada' e 'revisada' concordam com a palavra que recebem a ação. Se o texto diz 'a informação precisa ser analisada', quem é analisada é a informação."
+   - _tela:_ **cartão** com "analisada" e uma linha ligando à palavra "informação", ambas no feminino singular.
+
+**Resumo:** "Por isso e portanto: conclusão" · "Mas e no entanto: oposição" · "Pronome retoma a palavra que combina".
+
+> Questões-alvo: 615f47df-85ed-5ea0-8559-18660bf4c70b, 618993ca-5964-5573-8243-97c97515dd95, 7ec309c5-1bd6-57a3-932b-9b73c98aae1c, ccf1b7b2-d6d7-56ba-a0e5-c56022b6d188, dbd149be-e1a2-5fd6-bae4-afababdcca22, dd1f4282-99e7-5dad-8db2-9b04b95f6f7a
+> Fonte: KOCH, Ingedore. *A coesão textual*. Contexto; BECHARA, *Moderna Gramática Portuguesa* (conjunções coordenativas e subordinativas).
+
+---
+
+## VA-2555 · Pontos que mais caem: Cultura brasileira 1 (novelas e cinema)
+`pontos-cultura-brasileira-1` · Cultura brasileira · 6 questões · lote 0
+<!-- fila n=356 -->
+
+0. **abertura**
+   - "Autores de novela, cinema premiado e grandes nomes da dramaturgia: seis pontos."
+   - _tela:_ **cartões** com os seis tópicos e uma claquete.
+1. **benedito-ruy-barbosa**
+   - "Benedito Ruy Barbosa, autor das sagas do campo, como 'Pantanal', 'Renascer', 'O Rei do Gado' e 'Terra Nostra', morreu em julho de 2026, aos 95 anos."
+   - _tela:_ **linha do tempo** das novelas (1990, 1993, 1996, 1999) sobre uma paisagem de fazenda, terminando em "07/07/2026".
+2. **manoel-carlos**
+   - "Manoel Carlos, o autor das 'Helenas', protagonistas com esse nome em várias de suas novelas, como 'Laços de Família' e 'Mulheres Apaixonadas', morreu em janeiro de 2026, aos 92 anos. ⚖️"
+   - _tela:_ **cartões** em sequência, cada um com "Helena" e o nome de uma novela.
+3. **cazuza**
+   - "Cazuza, cantor carioca do Barão Vermelho e da carreira solo, autor de 'Exagerado', 'Ideologia' e 'O Tempo Não Para', morreu em 1990. Em 2026, foi o homenageado do Prêmio da Música Brasileira."
+   - _tela:_ **linha do tempo** 1982 (Barão Vermelho) → 1985 (solo) → 1990, com títulos de músicas surgindo.
+4. **cinema-recente**
+   - "No cinema, 'O Agente Secreto', de Kleber Mendonça Filho, com Wagner Moura, foi premiado em Cannes em 2025 e foi destaque no Grande Otelo, o prêmio da Academia Brasileira de Cinema, em 2026. ⚖️"
+   - _tela:_ **cartão** com troféu e "Cannes 2025 · Grande Otelo 2026".
+5. **fernanda-montenegro-oscar**
+   - "Fernanda Montenegro foi a primeira brasileira indicada ao Oscar de melhor atriz, em 1999, por 'Central do Brasil'. A filha dela, Fernanda Torres, foi a segunda, em 2025."
+   - _tela:_ **linha do tempo** 1999 → 2025 com duas estatuetas em contorno e o laço de mãe e filha.
+6. **lea-garcia**
+   - "Léa Garcia, grande atriz negra, nascida em 1933, morreu em 2023. Ela atuou em 'Orfeu Negro', filme de 1959 que ganhou o Oscar de filme estrangeiro pela França e a Palma de Ouro em Cannes."
+   - _tela:_ **cartão** com rolo de filme, "Orfeu Negro · 1959" e o selo do Oscar.
+
+**Resumo:** "Benedito: novelas do campo" · "Manoel Carlos: as Helenas" · "Fernanda Montenegro: primeira indicada ao Oscar".
+
+> Questões-alvo: 4b43ba76-6cc4-5911-9dc5-c4adf60cf3bd, badb31c6-809b-505d-8325-d126d4a64e29, 970b61e6-2057-5b37-8397-992913ebc29f, f0a8bbc5-1d85-546a-9a5f-97cc94cf6dbe, 0ac6d854-40c1-58ec-8bc0-f717bd18932c, 7db6b6a1-13d8-5edc-9694-326867791ef2
+> Fonte: Agência Brasil, "Morre aos 95 anos o dramaturgo Benedito Ruy Barbosa" (07/07/2026); Academia Brasileira de Cinema (academiabrasileiradecinema.com.br, Grande Otelo 2026); Prêmio da Música Brasileira (2026). ⚖️ Data da morte de Manoel Carlos e o resultado de "O Agente Secreto" no Grande Otelo.
+
+---
+
+## VA-2556 · Pontos que mais caem: História do Brasil 1 (regiões, presidentes e cientistas)
+`pontos-historia-brasil-1` · História do Brasil · 6 questões · lote 0
+<!-- fila n=357 -->
+
+0. **abertura**
+   - "Muitas questões começam com o ano de criação de uma cidade e perguntam o que acontecia no Brasil ou no mundo. Cinco pontos para responder com segurança."
+   - _tela:_ **linha do tempo** longa do século 20 com cinco marcadores.
+1. **regioes**
+   - "O Brasil tem cinco regiões. Norte: Acre, Amapá, Amazonas, Pará, Rondônia, Roraima e Tocantins. Centro-Oeste: Goiás, Mato Grosso, Mato Grosso do Sul e Distrito Federal. Sudeste: SP, RJ, MG e ES. Sul: PR, SC e RS. E o Nordeste, com nove estados."
+   - _tela:_ **mapa animado** do Brasil com as regiões pintando uma a uma e as siglas dos estados.
+2. **grandes-eventos**
+   - "Ligue o período ao evento mundial. Primeira Guerra: 1914 a 1918, no governo de Venceslau Brás. Segunda Guerra: 1939 a 1945, com Getúlio Vargas. Revolução Francesa: 1789. Revolução Chinesa: 1949."
+   - _tela:_ **linha do tempo** com os eventos mundiais em cima e os presidentes brasileiros embaixo, alinhados pelo ano.
+3. **impeachment**
+   - "Dois presidentes sofreram impeachment: Fernando Collor, em 1992, que renunciou antes do julgamento final, e Dilma Rousseff, em 2016. No impeachment, a Câmara autoriza e o Senado julga."
+   - _tela:_ **fluxograma**: denúncia → Câmara autoriza (2/3) → Senado julga (2/3) → afastamento; dois marcadores, 1992 e 2016.
+4. **decadas**
+   - "Para os anos 1990: Plano Real em 1994, Fernando Henrique presidente a partir de 1995, privatizações e a reeleição aprovada em 1997."
+   - _tela:_ **linha do tempo** da década com ícones de moeda, faixa presidencial e urna.
+5. **presidentes-e-cientistas**
+   - "Presidentes da República Velha, como Afonso Pena, e da era Vargas aparecem com frequência. E na ciência: Oswaldo Cruz, que combateu a febre amarela; Carlos Chagas, que descobriu a doença de Chagas; Bertha Lutz, cientista e líder do voto feminino; e Vital Brazil, do soro contra veneno de cobra."
+   - _tela:_ **tabela comparativa** cientista × contribuição, com um ícone por linha: mosquito, barbeiro, urna, cobra.
+
+**Resumo:** "Cinco regiões, 26 estados e o DF" · "1ª Guerra com Venceslau Brás" · "Impeachment: Collor 1992 e Dilma 2016".
+
+> Questões-alvo: 67356b54-c409-5f3a-84db-b2cffc219046, 559a05ee-5c8f-5163-9d5c-b120e53b683c, c0fe2a48-5b79-5b84-8cd6-657975ba72fb, d2507205-6c22-5310-83d8-13881fb259d7, fd9db05b-12d0-5cd0-9ed6-74a1ad20f33b, 0c7db730-54ef-55e3-af51-57e27fc38c44
+> Fonte: IBGE (regiões); Biblioteca da Presidência (biblioteca.presidencia.gov.br, galeria dos presidentes); Constituição Federal, arts. 51, I, 52, I e 86; Fiocruz (fiocruz.br, Oswaldo Cruz e Carlos Chagas).
+
+---
+
+## VA-2557 · Pontos que mais caem: Paraná 1 (imigração, Campos Gerais e estradas)
+`pontos-historia-geografia-parana-1` · História e geografia do Paraná · 6 questões · lote 0
+<!-- fila n=358 -->
+
+0. **abertura**
+   - "Quem colonizou o Paraná, onde ficam os parques mais famosos e como ler o nome de uma rodovia: cinco pontos."
+   - _tela:_ **mapa animado** do Paraná com bandeiras de imigração e ícones de parque.
+1. **imigracao-ucraniana-polonesa**
+   - "A partir do fim do século 19, ucranianos e poloneses vieram para o Centro-Sul do Paraná. Prudentópolis é conhecida como a cidade com a maior comunidade de descendentes de ucranianos do Brasil, com igrejas de cúpula e a tradição das pêssankas, os ovos pintados."
+   - _tela:_ **mapa animado** do Centro-Sul com a bandeira da Ucrânia e uma igreja de cúpula dourada; ao lado, um ovo decorado.
+2. **imigracao-italiana-gaucha**
+   - "Já o oeste e o sudoeste foram ocupados, a partir dos anos 1940 e 1950, por famílias vindas do Rio Grande do Sul e de Santa Catarina, muitas descendentes de italianos e alemães."
+   - _tela:_ **mapa animado** com setas saindo do RS e de SC para o oeste do Paraná, e as bandeiras da Itália e da Alemanha.
+3. **campos-gerais-parques**
+   - "Nos Campos Gerais ficam dois parques famosos: Vila Velha, em Ponta Grossa, com as formações de arenito, e o Guartelá, em Tibagi, com o cânion do rio Iapó, um dos maiores do país."
+   - _tela:_ **mapa animado** dos Campos Gerais com dois pinos; fotos estilizadas de arenito e cânion.
+4. **outros-parques**
+   - "Fora dos Campos Gerais: Parque Nacional do Iguaçu, no oeste; Superagui e Ilha do Mel, no litoral; Ilha Grande, no rio Paraná, no noroeste."
+   - _tela:_ **classificação em caixas** por região: Campos Gerais, oeste, litoral, noroeste, com os parques caindo.
+5. **rodovias**
+   - "Nas siglas de rodovia, BR é federal e PR é estadual. Quando aparece PRC, é uma rodovia estadual que coincide com o traçado planejado de uma BR. O DER-PR cuida das estaduais, como as obras de duplicação que ligam o Centro-Sul ao Centro do estado."
+   - _tela:_ **cartões** de placa: "BR · federal", "PR · estadual", "PRC · estadual coincidente"; depois uma estrada sendo duplicada.
+
+**Resumo:** "Ucranianos no Centro-Sul" · "Vila Velha e Guartelá: Campos Gerais" · "BR federal, PR estadual".
+
+> Questões-alvo: ac6212a7-0a34-5ad5-bb96-52093993852e, 57d757ec-831e-57c0-9140-4210d53bce7b, 927c2196-da04-56d5-b11e-e1294f195b4b, 62e32b51-0f71-5ed1-be06-4fb2246272b9, 76506f00-d899-5523-ae2a-9f5b2a355d65, 8be046e8-6f44-5d4e-ac4c-efe14f4d134b
+> Fonte: Instituto Água e Terra (iat.pr.gov.br, parques estaduais); DER-PR (der.pr.gov.br, nomenclatura e obras); SEED-PR, Dia a Dia Educação (imigração no Paraná). ⚖️ Nome atual do cânion do Guartelá (rio Iapó) e a rodovia citada na questão 927c2196.
+
+---
+
+## VA-2558 · Pontos que mais caem: Paraná 2 (litoral e ocupação do Sudoeste)
+`pontos-historia-geografia-parana-2` · História e geografia do Paraná · 6 questões · lote 0
+<!-- fila n=359 -->
+
+0. **abertura**
+   - "Do litoral ao Sudoeste: como o Paraná foi ocupado. Cinco pontos."
+   - _tela:_ **mapa animado** do Paraná com o litoral e o Sudoeste acesos.
+1. **ilha-do-mel**
+   - "A Ilha do Mel, no litoral, pertence a Paranaguá. Não entra carro, tem o Farol das Conchas e a Fortaleza de Nossa Senhora dos Prazeres, do século 18. Marajó é no Pará, e Itamaracá em Pernambuco."
+   - _tela:_ **mapa animado** da baía de Paranaguá com a ilha, um farol e uma fortaleza; as outras ilhas aparecem riscadas no mapa do Brasil.
+2. **marcha-para-o-oeste**
+   - "Nos anos 1930 e 1940, o governo Getúlio Vargas lançou a 'Marcha para o Oeste', política para povoar o interior do país. No Paraná, ela chegou ao Sudoeste."
+   - _tela:_ **linha do tempo** 1937–1945 (Estado Novo) com setas avançando no mapa do Brasil para o oeste.
+3. **cango**
+   - "Em 1943, o governo criou a Colônia Agrícola Nacional General Osório, a CANGO, que distribuía lotes a colonos no Sudoeste. Muitos vinham do Rio Grande do Sul e de Santa Catarina."
+   - "Em 1957, conflitos de terra com companhias colonizadoras levaram à Revolta dos Posseiros, que terminou com a regularização das terras."
+   - _tela:_ **fluxograma**: CANGO → lotes → colonos gaúchos e catarinenses. Fala 2: **linha do tempo** 1943 → 1957 (revolta) → titulação das terras.
+4. **sudoeste-hoje**
+   - "Hoje o Sudoeste é marcado pela agricultura familiar, com criação de aves, porcos e gado de leite, e pela produção de grãos. Francisco Beltrão e Pato Branco são as cidades-polo."
+   - _tela:_ **mapa animado** do Sudoeste com ícones de frango, porco, vaca e grão, e pinos nas duas cidades-polo.
+5. **estimar-distancias**
+   - "Para estimar distâncias no Paraná, lembre: o estado tem uns 650 quilômetros de leste a oeste. De Curitiba até o Sudoeste são mais ou menos 400 a 500 quilômetros de estrada; até Foz do Iguaçu, cerca de 640. ⚖️"
+   - _tela:_ **mapa animado** com uma régua de Curitiba até o oeste e marcações de quilômetros.
+
+**Resumo:** "Ilha do Mel é de Paranaguá" · "Marcha para o Oeste: Vargas" · "CANGO, 1943, povoou o Sudoeste".
+
+> Questões-alvo: a4230bb0-4477-512d-af45-e1601348b8cf, f762794c-3a08-56f2-9e36-210b5a16fc03, 932fe190-36e4-5de5-a6f9-c5d67d40ab3f, b0a4679f-28dd-5f70-b63b-322ed86773f0, b22ce85c-1055-5bf7-97e4-68cfd69a5007, e1131f9c-6634-562c-9bbc-e0ed84a3ab42
+> Fonte: SEED-PR, Dia a Dia Educação (CANGO e Revolta dos Posseiros); IAT (Ilha do Mel); DER-PR (mapa rodoviário, distâncias). ⚖️ Distâncias rodoviárias a conferir no mapa oficial.
+
+---
+
+## VA-2559 · Pontos que mais caem: Paraná 3 (sesmarias, tropeiros e revoltas)
+`pontos-historia-geografia-parana-3` · História e geografia do Paraná · 6 questões · lote 0
+<!-- fila n=360 -->
+
+0. **abertura**
+   - "Como a terra foi distribuída, por onde passavam as tropas e onde aconteceu cada revolta: quatro pontos."
+   - _tela:_ **mapa animado** do Paraná antigo, em tom de papel envelhecido.
+1. **sesmarias**
+   - "No Brasil colonial, o rei de Portugal doava grandes lotes de terra, as sesmarias, para quem se comprometesse a ocupar e produzir. Nos Campos Gerais, as sesmarias viraram grandes fazendas de gado."
+   - _tela:_ **mapa animado** com grandes retângulos de terra sendo carimbados com a coroa portuguesa e bois surgindo dentro deles.
+2. **caminho-de-viamao**
+   - "O principal caminho das tropas era o Caminho de Viamão, que ia do Rio Grande do Sul até Sorocaba, em São Paulo, onde havia a grande feira de muares. Ele cortava os Campos Gerais."
+   - "Outros caminhos, como o dos Diamantes e o Caminho Novo, ficavam em Minas e no Rio, ligados ao ouro."
+   - _tela:_ **mapa animado** do Sul e Sudeste com a linha do Viamão acendendo do RS a Sorocaba; Fala 2: os outros caminhos aparecem em cinza em Minas e no Rio.
+3. **pousos-viram-cidades**
+   - "Os tropeiros paravam em pousos para descansar e engordar os animais. Muitos pousos viraram vilas e depois cidades nos Campos Gerais, como Ponta Grossa, Castro, Palmeira e Lapa."
+   - _tela:_ **linha do tempo** de um pouso: acampamento → capela → vila → cidade.
+4. **revoltas-por-regiao**
+   - "Cada revolta tem seu lugar. No Sudoeste do Paraná: a Revolta dos Posseiros, de 1957, por terra. No Rio Grande do Sul: a Farroupilha. Na Bahia: Sabinada, Malês e Canudos. No Maranhão: a Balaiada. No Rio de Janeiro: a Revolta da Chibata, dos marinheiros."
+   - _tela:_ **mapa animado** do Brasil com um pino por revolta e o ano; o Paraná acende por último com "1957".
+
+**Resumo:** "Sesmaria: terra doada pelo rei" · "Viamão: do RS a Sorocaba" · "Posseiros: Sudoeste do Paraná, 1957".
+
+> Questões-alvo: 34de9ed8-75ca-5be4-9441-f2fbe6fcadf9, 5a8e8226-c900-54c9-8051-54b92ad25e86, 5b7220c2-4c61-53b6-b620-9e5aca478055, a0aaea40-ad86-511d-bab4-20bf9b319913, c5826efd-135c-501e-9e47-b48dfa6a9994, fbab06ad-43ff-5946-87ba-68b1057ccae7
+> Fonte: SEED-PR, Dia a Dia Educação (tropeirismo, sesmarias e Revolta dos Posseiros); Museu Paranaense (museuparanaense.pr.gov.br).
+
+---
+
+## VA-2560 · Pontos que mais caem: Paraná 4 (litoral, polícias e história)
+`pontos-historia-geografia-parana-4` · História e geografia do Paraná · 6 questões · lote 0
+<!-- fila n=361 -->
+
+0. **abertura**
+   - "Ponte nova no litoral, polícias, esporte escolar e como datar a história: cinco pontos."
+   - _tela:_ **cartões** com os cinco tópicos.
+1. **ponte-de-guaratuba**
+   - "No litoral do Paraná, a travessia da baía de Guaratuba, entre Guaratuba e Matinhos, era feita pelo ferry boat. A ponte, esperada há mais de 30 anos, foi construída para ligar as duas cidades por terra. ⚖️"
+   - _tela:_ **mapa animado** da baía com um ferry cruzando e, em seguida, a ponte se desenhando por cima.
+2. **policias**
+   - "Cada polícia tem sua função. A Militar faz o policiamento nas ruas. A Civil investiga crimes. A Científica faz perícia. E a Polícia Penal, criada pela Constituição em 2019, cuida dos presídios, tarefa que antes era de agentes penitenciários."
+   - _tela:_ **tabela comparativa** polícia × função, com um ícone em cada linha; a Polícia Penal entra por último com "2019".
+3. **jogos-escolares**
+   - "Os Jogos Escolares do Paraná, os JEPs, são a competição do governo do estado para estudantes de 12 a 17 anos, com fases municipais, regionais e estadual. Os Jogos Abertos são para atletas adultos."
+   - _tela:_ **pirâmide e níveis**: municipal → regional → estadual, com uma medalha no topo.
+4. **periodos-e-municipios**
+   - "A maioria dos municípios do oeste e do Sudoeste do Paraná foi criada já na República, entre as décadas de 1950 e 1990, depois que essas regiões foram ocupadas. Cidades do litoral e dos Campos Gerais são bem mais antigas, da época colonial."
+   - _tela:_ **linha do tempo** dupla: litoral e Campos Gerais nos séculos 17 e 18; oeste e Sudoeste nos anos 1950 a 1990.
+5. **energia-na-historia**
+   - "No século 19, os barcos a remo deram lugar aos barcos a vapor, movidos a lenha, nos rios do Paraná. A energia elétrica só se espalhou no século 20, e a eólica e a solar são bem mais recentes."
+   - _tela:_ **linha do tempo** de fontes de energia: remo → vapor → eletricidade → eólica e solar.
+
+**Resumo:** "Ponte de Guaratuba substitui o ferry" · "Polícia Penal: presídios" · "Oeste e Sudoeste: municípios da República".
+
+> Questões-alvo: 9e93e297-f44d-5e6b-8613-69bcdae6e3be, 4729ce1a-7540-5ee2-aeec-0b35895c86ac, 568327ee-e5f0-509d-ab9a-df8e77765f81, 9ba18764-0020-5540-901f-c5328a499907, bcb5c7c8-2648-5842-a19d-a1543688aa77, ebf3cb6d-9854-5101-aaff-5281d74f6798
+> Fonte: Constituição Federal, art. 144, VI (EC 104/2019, Polícia Penal); aen.pr.gov.br (Ponte de Guaratuba; Jogos Escolares do Paraná); IBGE Cidades (datas de criação de municípios). ⚖️ Situação atual da Ponte de Guaratuba (data de inauguração).
+
+---
