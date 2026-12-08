@@ -1,0 +1,776 @@
+{
+  "assunto": "palmital-zoneamento-parcelamento",
+  "nome": "Zoneamento e Parcelamento do Solo de Palmital (LC 08/2023 e LC 06/2023)",
+  "cargos": [
+    "305",
+    "103",
+    "307"
+  ],
+  "questoes": [
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 08/2023 de Palmital, que dispõe sobre o Zoneamento de Uso e Ocupação do Solo Urbano da Sede, zoneamento é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o conjunto de normas sobre a construção de edifícios, como escadas, portas e instalações."
+        },
+        {
+          "letra": "B",
+          "texto": "a divisão do território do Município em zonas, visando conferir a cada uma usos e adensamentos diferenciados, em função do sistema viário, da topografia e da infraestrutura existente."
+        },
+        {
+          "letra": "C",
+          "texto": "a subdivisão de gleba em lotes destinados à edificação, com abertura de novas vias."
+        },
+        {
+          "letra": "D",
+          "texto": "a unificação de lotes urbanos com aproveitamento do sistema viário existente."
+        },
+        {
+          "letra": "E",
+          "texto": "o cadastro dos imóveis urbanos para cobrança do IPTU."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 3º define zoneamento como a divisão do território do Município em zonas, conferindo a cada uma usos e adensamentos diferenciados, em função do sistema viário, da topografia e da infraestrutura existente. As demais alternativas descrevem código de obras, loteamento, remembramento e cadastro fiscal.",
+      "aula": {
+        "titulo": "O que é zoneamento",
+        "texto": "A cidade não pode misturar tudo em qualquer lugar: uma indústria barulhenta ao lado de uma escola gera conflito. O **zoneamento** organiza a cidade em pedaços, cada um com regras próprias sobre o que pode funcionar ali e quanto se pode construir.",
+        "exemplos": [
+          "Uma zona industrial concentra fábricas longe das casas.",
+          "Uma zona residencial prioriza moradias e comércio que não faça barulho.",
+          "Áreas verdes públicas são reservadas para praças e parques."
+        ],
+        "macete": "Zoneamento responde: \"o que pode e quanto pode, em cada pedaço da cidade?\"",
+        "atencao": "Não confunda zoneamento (uso do solo) com loteamento (divisão de terra em lotes)."
+      },
+      "fonte": "LC 08/2023 (Zoneamento; renumerada LC 09/2023), art. 3º"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 08/2023 de Palmital, que dispõe sobre o Zoneamento de Uso e Ocupação do Solo Urbano da Sede, os loteamentos de interesse social, promovidos por iniciativa pública ou privada, poderão ter lote mínimo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "125 m²."
+        },
+        {
+          "letra": "B",
+          "texto": "200 m²."
+        },
+        {
+          "letra": "C",
+          "texto": "250 m²."
+        },
+        {
+          "letra": "D",
+          "texto": "300 m²."
+        },
+        {
+          "letra": "E",
+          "texto": "360 m²."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 10 permite lote mínimo de 300 m² nos loteamentos de interesse social, obedecidos os demais requisitos legais sobre Zonas Especiais de Interesse Social.",
+      "aula": {
+        "titulo": "Loteamento de interesse social",
+        "texto": "Loteamento de **interesse social** é feito para famílias de baixa renda. A lei admite lotes menores do que os comuns para baratear a moradia, sem deixar de exigir infraestrutura mínima.",
+        "exemplos": [
+          "Programas habitacionais da Prefeitura costumam usar Zonas Especiais de Interesse Social (ZEIS).",
+          "Na ZEIS, a Lei de Parcelamento admite exigir só a infraestrutura mínima."
+        ],
+        "macete": null,
+        "atencao": "O Código de Obras traz 125 m² para terreno privativo de residência em série; é outra regra."
+      },
+      "fonte": "LC 08/2023 (Zoneamento; renumerada LC 09/2023), art. 10"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 08/2023 de Palmital, que dispõe sobre o Zoneamento de Uso e Ocupação do Solo Urbano da Sede, a Área Urbana da Sede de Palmital é subdividida em zonas. NÃO consta entre elas a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Zona de Interesse Turístico (ZIT)."
+        },
+        {
+          "letra": "B",
+          "texto": "Zona de Comércio e de Serviço (ZCS)."
+        },
+        {
+          "letra": "C",
+          "texto": "Zona Industrial (ZI)."
+        },
+        {
+          "letra": "D",
+          "texto": "Zona de Expansão Urbana (ZEU)."
+        },
+        {
+          "letra": "E",
+          "texto": "Zona Histórica Central (ZHC)."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 12 lista: ZIT, ZRC (Residencial e Comercial), ZCS, ZI, ZR (Residencial), ZEU, APP (Preservação Permanente) e AVP (Área Verde Pública). Não existe Zona Histórica Central.",
+      "aula": {
+        "titulo": "As zonas da sede de Palmital",
+        "texto": "A lei de zoneamento de Palmital divide a área urbana da sede em **oito** zonas e áreas, com siglas. Algumas são de moradia e comércio, uma é industrial, uma é reservada para o crescimento futuro e duas protegem o meio ambiente e o lazer.",
+        "exemplos": [
+          "As ruas Maximiliano Vicentin, XV de Novembro e Escrivã Egleci Gomes Camparini aparecem na descrição das zonas comerciais.",
+          "A zona turística fica ao norte e liga-se à produção local, como erva-mate e apicultura."
+        ],
+        "macete": "Decore as siglas em grupos: moradia/comércio, indústria, expansão, ambiente.",
+        "atencao": null
+      },
+      "fonte": "LC 08/2023 (Zoneamento; renumerada LC 09/2023), art. 12"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 08/2023 de Palmital, que dispõe sobre o Zoneamento de Uso e Ocupação do Solo Urbano da Sede, a Área de Expansão Urbana somente poderá ser parcelada e ocupada após a Zona Residencial atingir, do total de ocupação definida na lei:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "50%."
+        },
+        {
+          "letra": "B",
+          "texto": "60%."
+        },
+        {
+          "letra": "C",
+          "texto": "70%."
+        },
+        {
+          "letra": "D",
+          "texto": "80%."
+        },
+        {
+          "letra": "E",
+          "texto": "100%."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O § 6º do art. 12 diz que a área de expansão urbana somente poderá ser parcelada e ocupada após a Zona Residencial atingir 80% (oitenta por cento) do total de ocupação definida na lei.",
+      "aula": {
+        "titulo": "Crescer primeiro onde já há infraestrutura",
+        "texto": "Abrir loteamentos longe do centro, deixando vazios no meio da cidade, encarece água, asfalto e transporte. Por isso a lei só libera a **área de expansão** quando a zona residencial já estiver bem ocupada.",
+        "exemplos": [
+          "O Plano Diretor também fala em evitar ociosidade da infraestrutura.",
+          "A Zona Residencial tem entre seus objetivos ocupar vazios urbanos."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "LC 08/2023 (Zoneamento; renumerada LC 09/2023), art. 12, § 6º"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 08/2023 de Palmital, que dispõe sobre o Zoneamento de Uso e Ocupação do Solo Urbano da Sede, para proteção dos recursos hídricos, as faixas de preservação dos cursos d’água nas áreas urbanas e das nascentes serão, respectivamente, de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15 m para cada lado das margens e 30 m de raio."
+        },
+        {
+          "letra": "B",
+          "texto": "30 m para cada lado das margens e 50 m de raio."
+        },
+        {
+          "letra": "C",
+          "texto": "50 m para cada lado das margens e 100 m de raio."
+        },
+        {
+          "letra": "D",
+          "texto": "30 m no total e 50 m no total."
+        },
+        {
+          "letra": "E",
+          "texto": "20 m para cada lado das margens e 40 m de raio."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 14 fixa largura mínima de 30 metros para cada lado das margens dos cursos d’água urbanos e faixa de 50 metros de raio no entorno das nascentes, consideradas áreas de preservação permanente, não edificáveis e não impermeabilizáveis.",
+      "aula": {
+        "titulo": "Faixas de proteção de rios e nascentes",
+        "texto": "Na beira de rios e em volta de nascentes a vegetação segura o solo e protege a água. Por isso essas faixas são **áreas de preservação permanente**: não se constrói nem se impermeabiliza.",
+        "exemplos": [
+          "A Lei de Parcelamento de Palmital repete os mesmos números para loteamentos.",
+          "A medida do rio é contada de cada lado; a da nascente, em raio."
+        ],
+        "macete": "Rio: lado a lado. Nascente: círculo.",
+        "atencao": "A lei municipal cita o Código Florestal de 1965 (Lei 4.771/65), que já foi revogado pela Lei 12.651/2012."
+      },
+      "fonte": "LC 08/2023 (Zoneamento; renumerada LC 09/2023), art. 14"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 08/2023 de Palmital, que dispõe sobre o Zoneamento de Uso e Ocupação do Solo Urbano da Sede, os usos atuais, consolidados na vigência da legislação anterior e admitidos pela nova lei, são classificados como usos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "permitidos."
+        },
+        {
+          "letra": "B",
+          "texto": "permissíveis."
+        },
+        {
+          "letra": "C",
+          "texto": "tolerados."
+        },
+        {
+          "letra": "D",
+          "texto": "proibidos."
+        },
+        {
+          "letra": "E",
+          "texto": "especiais."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 21 classifica os usos em: permitidos (adequados, sem restrições); permissíveis (admitidos se regulamentados pela administração); tolerados (usos atuais, consolidados na legislação anterior, admitidos pela lei); e proibidos (nocivos, perigosos ou incompatíveis).",
+      "aula": {
+        "titulo": "Os quatro tipos de uso do solo",
+        "texto": "A lei classifica cada atividade em cada zona em **quatro categorias**. A diferença está em quanto a atividade combina com a zona e se ela já existia antes da lei.",
+        "exemplos": [
+          "Uma casa na zona residencial é o caso mais simples.",
+          "Uma atividade que depende de consulta aos órgãos competentes fica numa categoria intermediária.",
+          "Uma indústria poluidora perto de nascentes cai na categoria mais restritiva."
+        ],
+        "macete": "Pense na palavra: quem \"tolera\" aceita algo que já estava lá.",
+        "atencao": null
+      },
+      "fonte": "LC 08/2023 (Zoneamento; renumerada LC 09/2023), art. 21"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 08/2023 de Palmital, que dispõe sobre o Zoneamento de Uso e Ocupação do Solo Urbano da Sede, o valor que deve ser multiplicado pela área do terreno para se obter a área máxima a construir denomina-se:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "taxa de ocupação."
+        },
+        {
+          "letra": "B",
+          "texto": "taxa de impermeabilização."
+        },
+        {
+          "letra": "C",
+          "texto": "fração mínima."
+        },
+        {
+          "letra": "D",
+          "texto": "recuo frontal."
+        },
+        {
+          "letra": "E",
+          "texto": "coeficiente de aproveitamento."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 22 define coeficiente de aproveitamento como o valor que, multiplicado pela área do terreno, dá a área máxima a construir. A taxa de ocupação é o percentual da projeção da edificação sobre a área do lote.",
+      "aula": {
+        "titulo": "Índices urbanísticos",
+        "texto": "Os índices dizem **quanto** se pode construir num lote. Um mede quanto do chão do lote a construção cobre (vista de cima); outro mede a área total que se pode construir somando todos os andares.",
+        "exemplos": [
+          "Lote de 400 m² com índice 1 permite somar 400 m² de área construída.",
+          "Uma casa térrea de 200 m² num lote de 400 m² cobre metade do chão do lote."
+        ],
+        "macete": "Cobertura do chão é percentual; área total é multiplicação.",
+        "atencao": null
+      },
+      "fonte": "LC 08/2023 (Zoneamento; renumerada LC 09/2023), art. 22"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 08/2023 de Palmital, que dispõe sobre o Zoneamento de Uso e Ocupação do Solo Urbano da Sede, os alvarás de localização e funcionamento de estabelecimentos comerciais, de serviço ou industriais serão concedidos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sempre por prazo indeterminado, sem possibilidade de cassação."
+        },
+        {
+          "letra": "B",
+          "texto": "a título precário ou com prazo determinado, podendo ser cassados a qualquer momento, sem indenização, caso ocorra descumprimento."
+        },
+        {
+          "letra": "C",
+          "texto": "somente após aprovação da Câmara Municipal."
+        },
+        {
+          "letra": "D",
+          "texto": "com direito a indenização em caso de cassação."
+        },
+        {
+          "letra": "E",
+          "texto": "apenas a estabelecimentos instalados antes da lei."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O parágrafo único do art. 24 diz que esses alvarás serão concedidos sempre a título precário ou com prazo determinado, podendo ser cassados a qualquer momento, sem indenização, em caso de descumprimento.",
+      "aula": {
+        "titulo": "Alvará de funcionamento",
+        "texto": "O alvará de funcionamento autoriza uma empresa a funcionar num endereço. Ele depende de a atividade **combinar com a zona**. Mudar de endereço ou de ramo exige nova verificação.",
+        "exemplos": [
+          "Abrir uma oficina numa zona onde ela é proibida impede o alvará.",
+          "Mudança de ramo só é autorizada se não contrariar a lei de zoneamento."
+        ],
+        "macete": "\"Precário\" quer dizer que pode ser retirado.",
+        "atencao": null
+      },
+      "fonte": "LC 08/2023 (Zoneamento; renumerada LC 09/2023), art. 24, parágrafo único"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 08/2023 de Palmital, que dispõe sobre o Zoneamento de Uso e Ocupação do Solo Urbano da Sede, entre os objetivos da Área Verde Pública (AVP) está:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "estimular o adensamento com edifícios residenciais."
+        },
+        {
+          "letra": "B",
+          "texto": "priorizar a instalação de indústrias."
+        },
+        {
+          "letra": "C",
+          "texto": "proibir o parcelamento do solo."
+        },
+        {
+          "letra": "D",
+          "texto": "permitir loteamentos de interesse social."
+        },
+        {
+          "letra": "E",
+          "texto": "concentrar o comércio atacadista."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O § 8º do art. 12 lista, entre os objetivos da Área Verde Pública, proteger e ampliar a cobertura vegetal, incentivar o lazer ambiental, apoiar a educação ambiental, proibir o parcelamento do solo e permitir a construção de equipamentos públicos.",
+      "aula": {
+        "titulo": "Áreas verdes da cidade",
+        "texto": "As áreas verdes públicas são destinadas a **lazer e contato com a natureza**: praças, parques, lagos, nascentes e ciclovias. Em Palmital, a lei prevê um Parque Municipal ligado por ciclovias.",
+        "exemplos": [
+          "Uma praça arborizada é área verde pública.",
+          "Uma trilha ao longo de um rio, com ciclovia, também."
+        ],
+        "macete": null,
+        "atencao": "Na área verde podem entrar equipamentos públicos, mas não loteamentos."
+      },
+      "fonte": "LC 08/2023 (Zoneamento; renumerada LC 09/2023), art. 12, § 8º"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital, que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, a subdivisão de gleba em lotes destinados à edificação, com aproveitamento do sistema viário existente, sem abertura de novas vias nem prolongamento das existentes, chama-se:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "loteamento."
+        },
+        {
+          "letra": "B",
+          "texto": "remembramento."
+        },
+        {
+          "letra": "C",
+          "texto": "arruamento."
+        },
+        {
+          "letra": "D",
+          "texto": "desmembramento."
+        },
+        {
+          "letra": "E",
+          "texto": "loteamento fechado."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 4º define desmembramento como a subdivisão de gleba em lotes, aproveitando o sistema viário existente, sem abrir novas vias ou logradouros. Loteamento exige abertura ou prolongamento de vias; remembramento é a unificação de lotes.",
+      "aula": {
+        "titulo": "Loteamento, desmembramento e remembramento",
+        "texto": "A diferença principal está nas **ruas**: quando é preciso abrir ou prolongar ruas, é um tipo de parcelamento; quando as ruas já existem, é outro. Juntar lotes é o caminho inverso.",
+        "exemplos": [
+          "Dividir uma fazenda urbana em 200 lotes abrindo ruas novas.",
+          "Dividir um terreno de esquina em dois lotes de frente para ruas que já existem.",
+          "Juntar dois lotes vizinhos para fazer um só."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), arts. 2º e 4º"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital, que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, gleba é a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "área de terra que ainda não foi objeto de parcelamento do solo para fins urbanos."
+        },
+        {
+          "letra": "B",
+          "texto": "área de terra resultante de parcelamento do solo para fins urbanos."
+        },
+        {
+          "letra": "C",
+          "texto": "área de terra subdividida em lotes, resultante do traçado do arruamento."
+        },
+        {
+          "letra": "D",
+          "texto": "área de terra doada ao Município para praças."
+        },
+        {
+          "letra": "E",
+          "texto": "área de terra onde é vedada a edificação."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 4º define gleba como a área de terra que ainda não foi objeto de parcelamento do solo para fins urbanos. Lote é o resultado do parcelamento; quadra é a área subdividida em lotes pelo arruamento; área non aedificandi é onde não se pode construir.",
+      "aula": {
+        "titulo": "Gleba, quadra e lote",
+        "texto": "Pense numa sequência: a terra **antes** de ser dividida, depois o bloco cercado por ruas, e por fim cada terreno que vai para um dono.",
+        "exemplos": [
+          "Uma chácara grande dentro do perímetro urbano, ainda inteira.",
+          "Um quarteirão do centro.",
+          "O terreno de 360 m² de uma casa."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 4º"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital, que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, não será permitido o parcelamento do solo para fins urbanos em terrenos com declividade igual ou superior a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15%, sem exceção."
+        },
+        {
+          "letra": "B",
+          "texto": "20%, sem exceção."
+        },
+        {
+          "letra": "C",
+          "texto": "25%, salvo autorização da Câmara."
+        },
+        {
+          "letra": "D",
+          "texto": "30%, salvo se atendidas as exigências específicas das autoridades competentes."
+        },
+        {
+          "letra": "E",
+          "texto": "45%, salvo licença ambiental."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 7º proíbe o parcelamento em terrenos com declividade igual ou superior a trinta por cento, salvo se atendidas as exigências específicas das autoridades competentes.",
+      "aula": {
+        "titulo": "Onde não se pode lotear",
+        "texto": "A lei proíbe parcelar terrenos **perigosos ou ambientalmente frágeis**: alagadiços, aterrados com lixo, muito inclinados, com geologia ruim, em áreas de risco, perto de nascentes e em fundos de vale.",
+        "exemplos": [
+          "Terreno que alaga em toda chuva forte.",
+          "Área onde houve aterro com material nocivo à saúde.",
+          "Encosta muito íngreme sujeita a deslizamento."
+        ],
+        "macete": null,
+        "atencao": "A regra da declividade tem uma ressalva; leia até o fim."
+      },
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 7º (inciso sobre declividade)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital, que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, é vedado o parcelamento em faixa, para cada lado das faixas de domínio ou segurança de redes de alta tensão, ferrovias, rodovias e dutos, de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15 m."
+        },
+        {
+          "letra": "B",
+          "texto": "20 m."
+        },
+        {
+          "letra": "C",
+          "texto": "25 m."
+        },
+        {
+          "letra": "D",
+          "texto": "30 m."
+        },
+        {
+          "letra": "E",
+          "texto": "50 m."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 7º proíbe o parcelamento em faixa de 15 m (quinze metros) para cada lado das faixas de domínio ou segurança de redes de alta tensão, ferrovias, rodovias e dutos, salvo maiores exigências.",
+      "aula": {
+        "titulo": "Faixa ao lado de rodovias e redes",
+        "texto": "Ao lado de rodovias, ferrovias, linhas de alta tensão e dutos a lei reserva uma **faixa sem lotes**, por segurança e para futuras ampliações. A via marginal do loteamento também tem largura mínima fixada no art. 8º.",
+        "exemplos": [
+          "Uma linha de transmissão de energia cortando a gleba.",
+          "Uma rodovia estadual passando ao lado do loteamento."
+        ],
+        "macete": "O número da faixa e o da via marginal são iguais nessa lei.",
+        "atencao": null
+      },
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 7º (inciso sobre faixas de domínio)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital, que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, as áreas públicas a serem doadas ao Município no loteamento não serão inferiores a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15% da área total a ser parcelada."
+        },
+        {
+          "letra": "B",
+          "texto": "20% da área total a ser parcelada."
+        },
+        {
+          "letra": "C",
+          "texto": "25% da área total a ser parcelada."
+        },
+        {
+          "letra": "D",
+          "texto": "30% da área total a ser parcelada."
+        },
+        {
+          "letra": "E",
+          "texto": "35% da área total a ser parcelada."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 8º fixa as áreas públicas em no mínimo 35% (trinta e cinco por cento) da área total a ser parcelada. Outro inciso do mesmo artigo exige que preservação ambiental, equipamentos comunitários e lazer somem pelo menos 15%.",
+      "aula": {
+        "titulo": "O que o loteador doa ao Município",
+        "texto": "Quem loteia transfere ao Município, sem custo, as **áreas públicas**: ruas, praças, áreas para escolas e postos de saúde, áreas de preservação. A lei fixa um percentual mínimo do total.",
+        "exemplos": [
+          "As ruas do loteamento entram nas áreas públicas.",
+          "Área sob linha de transmissão conta como área de arruamento."
+        ],
+        "macete": "Há dois percentuais no art. 8º: o total de áreas públicas e a soma de preservação, equipamentos e lazer.",
+        "atencao": null
+      },
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 8º (incisos sobre áreas públicas)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital, que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, no loteamento, a cada certo número de lotes parcelados, um deverá ser doado ao Município, com área igual ou superior à área média dos lotes. Esse número é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "30."
+        },
+        {
+          "letra": "B",
+          "texto": "40."
+        },
+        {
+          "letra": "C",
+          "texto": "50."
+        },
+        {
+          "letra": "D",
+          "texto": "60."
+        },
+        {
+          "letra": "E",
+          "texto": "100."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 8º determina que a cada 30 lotes parcelados, um seja doado ao Município, com área igual ou superior à área média dos lotes.",
+      "aula": {
+        "titulo": "Contrapartidas do loteador",
+        "texto": "Além das ruas e praças, a lei de Palmital pede ao loteador **lotes para o Município**, numa proporção fixa, e manda executar infraestrutura completa: asfalto, galerias pluviais, água, esgoto, energia, iluminação em LED e arborização.",
+        "exemplos": [
+          "Um loteamento de 90 lotes gera doação proporcional de lotes.",
+          "A iluminação exigida é em LED."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 8º (inciso sobre doação de lotes)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital, que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, o comprimento da quadra, salvo nos loteamentos para fins industriais, chácaras e sítios de recreio, não poderá ser superior a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "150 m."
+        },
+        {
+          "letra": "B",
+          "texto": "180 m."
+        },
+        {
+          "letra": "C",
+          "texto": "200 m."
+        },
+        {
+          "letra": "D",
+          "texto": "250 m."
+        },
+        {
+          "letra": "E",
+          "texto": "300 m."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 8º limita o comprimento da quadra a 150 m (cento e cinquenta metros), exceto nos loteamentos industriais, de chácaras e sítios de recreio, em que o Município define a extensão.",
+      "aula": {
+        "titulo": "Tamanho das quadras",
+        "texto": "Quadras muito compridas obrigam o pedestre a andar muito para dobrar a esquina e prejudicam o trânsito. Por isso a lei limita o **comprimento da quadra**. A Lei do Sistema Viário também fixa a distância entre vias.",
+        "exemplos": [
+          "Uma quadra comprida demais vira um \"paredão\" sem passagem.",
+          "Loteamentos de chácaras têm regra própria, definida pelo Município."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 8º (inciso sobre comprimento da quadra)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital, que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, as diretrizes gerais de loteamento expedidas pelo órgão competente vigorarão pelo prazo máximo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "60 dias."
+        },
+        {
+          "letra": "B",
+          "texto": "90 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "120 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "180 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "2 anos."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 11 diz que as diretrizes gerais vigoram pelo prazo máximo de 180 (cento e oitenta) dias da expedição, após o que prescrevem e o processo é arquivado. O prazo para o Município fornecê-las é de 60 dias (art. 10, § 2º).",
+      "aula": {
+        "titulo": "Diretrizes de loteamento",
+        "texto": "Antes de projetar o loteamento, o dono pede ao Município as **diretrizes**: se a área pode ser loteada, quais ruas respeitar, quais áreas doar, quais obras fazer. Há um prazo para o Município responder e outro de validade das diretrizes.",
+        "exemplos": [
+          "A licença prévia do Instituto Água e Terra (IAT) entra nas diretrizes.",
+          "As diretrizes indicam as áreas de preservação de rios e nascentes."
+        ],
+        "macete": null,
+        "atencao": "Não confunda o prazo para fornecer as diretrizes com o prazo de validade delas."
+      },
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), arts. 10, § 2º, e 11"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital, que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, no Termo de Compromisso, o proprietário se obriga a executar as obras dos projetos complementares no prazo máximo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6 meses."
+        },
+        {
+          "letra": "B",
+          "texto": "1 ano."
+        },
+        {
+          "letra": "C",
+          "texto": "2 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "4 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "5 anos."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 16 obriga o loteador a executar, no prazo máximo de 2 (dois) anos, conforme o cronograma físico-financeiro, as obras dos projetos complementares. Como garantia, ele dá em caução área de valor equivalente a pelo menos uma vez e meia o custo das obras.",
+      "aula": {
+        "titulo": "Termo de Compromisso e caução",
+        "texto": "Para garantir que as obras do loteamento sejam feitas, o loteador assina um **Termo de Compromisso** e dá em garantia (caução) terrenos. Se não cumprir, o Município faz as obras e fica com os terrenos caucionados.",
+        "exemplos": [
+          "Lotes caucionados não podem ser vendidos.",
+          "A caução é liberada depois da vistoria final favorável."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 16"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital, que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, todo loteamento fechado deverá ser circundado por cerca ou muro de alvenaria com altura máxima de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,80 m."
+        },
+        {
+          "letra": "B",
+          "texto": "2,00 m."
+        },
+        {
+          "letra": "C",
+          "texto": "2,50 m."
+        },
+        {
+          "letra": "D",
+          "texto": "4,00 m."
+        },
+        {
+          "letra": "E",
+          "texto": "3,00 m."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 30 exige que o loteamento fechado seja circundado por cerca ou muro de alvenaria com altura máxima de 3 m (três metros). Onde o muro der para via pública, deve recuar 3 m do meio-fio para formar passeio (§ 2º).",
+      "aula": {
+        "titulo": "Loteamento fechado",
+        "texto": "Loteamento fechado tem **muro e controle de acesso**, mas suas ruas e praças continuam públicas: os moradores recebem concessão de direito real de uso e cuidam da manutenção. Se não cuidarem, perdem a concessão e o muro é derrubado.",
+        "exemplos": [
+          "A associação de moradores mantém iluminação, ruas e coleta interna.",
+          "A área de preservação deve ficar fora do muro."
+        ],
+        "macete": null,
+        "atencao": "A medida do art. 30 é altura máxima, não mínima."
+      },
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 30"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital, que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, quem efetuar loteamento, desmembramento ou desdobro sem autorização do Executivo Municipal fica sujeito a multa correspondente a 100 vezes a Unidade Fiscal do Município (UFM). Em caso de reincidência específica, o proprietário sofrerá:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "advertência por escrito, apenas."
+        },
+        {
+          "letra": "B",
+          "texto": "multa em dobro do valor inicial, além da suspensão de sua licença para o exercício do parcelamento ou remembramento do solo."
+        },
+        {
+          "letra": "C",
+          "texto": "multa reduzida à metade, se pagar em 15 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "perda automática da propriedade do imóvel."
+        },
+        {
+          "letra": "E",
+          "texto": "apenas a cassação do alvará, sem nova multa."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O § 3º do art. 38 prevê, na reincidência específica, multa em dobro do valor inicial e suspensão da licença para o exercício do parcelamento ou remembramento. O § 2º diz que pagar a multa não sana a infração.",
+      "aula": {
+        "titulo": "Punições do parcelamento irregular",
+        "texto": "Lotear sem autorização é grave: gera lotes sem infraestrutura e sem registro. A lei prevê **cassação de alvará, embargo e multa**, e endurece a punição para quem repete a infração. Servidor que facilita licença irregular também é punido.",
+        "exemplos": [
+          "Vender lotes de um loteamento não aprovado.",
+          "Dividir um terreno sem projeto aprovado."
+        ],
+        "macete": null,
+        "atencao": "Pagar a multa não regulariza o loteamento."
+      },
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 38, §§ 1º a 3º"
+    }
+  ]
+}

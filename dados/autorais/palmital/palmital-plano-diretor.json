@@ -1,0 +1,392 @@
+{
+  "assunto": "palmital-plano-diretor",
+  "nome": "Plano Diretor de Palmital (LC 04/2023, Sistema Viário e Macrozoneamento)",
+  "cargos": [
+    "103",
+    "307",
+    "305"
+  ],
+  "questoes": [
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 04/2023, que institui a revisão do Plano Diretor do Município de Palmital, integram o Plano Diretor diversas leis. NÃO está entre elas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a Lei do Perímetro Urbano."
+        },
+        {
+          "letra": "B",
+          "texto": "a Lei do Parcelamento do Solo."
+        },
+        {
+          "letra": "C",
+          "texto": "o Código Tributário Municipal."
+        },
+        {
+          "letra": "D",
+          "texto": "o Código de Obras."
+        },
+        {
+          "letra": "E",
+          "texto": "o Código de Posturas."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 4º lista como integrantes do Plano Diretor: Lei do Perímetro Urbano, Lei do Uso e Ocupação do Solo, Lei do Parcelamento do Solo, Lei do Sistema Viário, Código de Obras, Código de Posturas e Lei do Macrozoneamento. O Código Tributário não está na lista.",
+      "aula": {
+        "titulo": "O \"pacote\" do Plano Diretor",
+        "texto": "O Plano Diretor é a lei-mãe do planejamento da cidade, e ele vem acompanhado de **leis complementares** que detalham cada parte: onde fica a área urbana, como dividir terrenos, como desenhar ruas, como construir e como usar os espaços públicos.",
+        "exemplos": [
+          "A lei do sistema viário classifica as ruas em arterial, coletora e local.",
+          "A lei do macrozoneamento divide também a área rural."
+        ],
+        "macete": "Pergunte se a lei trata de território e construção.",
+        "atencao": null
+      },
+      "fonte": "LC 04/2023 (Plano Diretor; renumerada LC 05/2023), art. 4º"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 04/2023, que institui a revisão do Plano Diretor do Município de Palmital, entre as diretrizes da política de proteção e preservação ambiental está desenvolver programas para atingir, por habitante, de área verde acessível a toda a população, como exigido pela Organização Mundial de Saúde:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8 m²."
+        },
+        {
+          "letra": "B",
+          "texto": "10 m²."
+        },
+        {
+          "letra": "C",
+          "texto": "15 m²."
+        },
+        {
+          "letra": "D",
+          "texto": "20 m²."
+        },
+        {
+          "letra": "E",
+          "texto": "12 m²."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 16, inciso VII, prevê programas para atingir 12 m² (doze metros quadrados) de área verde por habitante, citando a OMS. A Lei Orgânica, alterada pela Emenda 12/2023 (art. 117-C), fala em índice mínimo de 15 m² por habitante no perímetro urbano.",
+      "aula": {
+        "titulo": "Área verde por habitante",
+        "texto": "Área verde por habitante é a soma de praças, parques e bosques públicos dividida pela população. Quanto maior, melhor para o clima, o lazer e a saúde. As leis de Palmital trazem **metas numéricas** para isso.",
+        "exemplos": [
+          "Uma cidade com 13 mil habitantes e 130 mil m² de praças tem 10 m² por habitante.",
+          "Parques lineares ao longo de rios ajudam a aumentar o índice."
+        ],
+        "macete": null,
+        "atencao": "O Plano Diretor e a Lei Orgânica de Palmital trazem números diferentes; veja qual lei a questão pede."
+      },
+      "fonte": "LC 04/2023 (Plano Diretor; renumerada LC 05/2023), art. 16, VII"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 04/2023, que institui a revisão do Plano Diretor do Município de Palmital, o macrozoneamento é composto da:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Macrozona Central, Macrozona Industrial e Macrozona Rural."
+        },
+        {
+          "letra": "B",
+          "texto": "Macrozona de Produção Rural, Macrozona de Recuperação e Preservação Ambiental e Macrozona Urbana."
+        },
+        {
+          "letra": "C",
+          "texto": "Macrozona de Expansão, Macrozona Turística e Macrozona Urbana."
+        },
+        {
+          "letra": "D",
+          "texto": "Macrozona Norte, Macrozona Sul e Macrozona Central."
+        },
+        {
+          "letra": "E",
+          "texto": "Macrozona de Mineração, Macrozona Agrícola e Macrozona Comercial."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 34 diz que o macrozoneamento é composto da Macrozona de Produção Rural, da Macrozona de Recuperação e Preservação Ambiental e da Macrozona Urbana.",
+      "aula": {
+        "titulo": "Macrozoneamento",
+        "texto": "Macrozoneamento é o zoneamento **do município inteiro**, incluindo o campo, em grandes áreas. Depois, cada macrozona é detalhada por outras leis: a área urbana pelo zoneamento da sede; a rural pela lei do macrozoneamento.",
+        "exemplos": [
+          "A produção de soja e leite fica na área rural.",
+          "As matas na beira dos rios são áreas de preservação.",
+          "A sede da cidade concentra as funções urbanas."
+        ],
+        "macete": "Três grandes usos: produzir, preservar, morar na cidade.",
+        "atencao": null
+      },
+      "fonte": "LC 04/2023 (Plano Diretor; renumerada LC 05/2023), art. 34"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 04/2023, que institui a revisão do Plano Diretor do Município de Palmital, os imóveis localizados nas áreas de incidência do direito de preempção, quando colocados à venda, deverão ser oferecidos ao Município, que terá preferência na aquisição pelo prazo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "um ano."
+        },
+        {
+          "letra": "B",
+          "texto": "dois anos."
+        },
+        {
+          "letra": "C",
+          "texto": "três anos."
+        },
+        {
+          "letra": "D",
+          "texto": "cinco anos."
+        },
+        {
+          "letra": "E",
+          "texto": "dez anos."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 46 dá ao Município preferência pelo prazo de cinco anos, independentemente do número de alienações. Recebida a notificação do proprietário, o Município tem trinta dias para manifestar interesse (art. 48).",
+      "aula": {
+        "titulo": "Direito de preempção",
+        "texto": "**Preempção** é a preferência do Município para comprar um imóvel quando o dono decide vendê-lo, em áreas definidas por lei. Serve, por exemplo, para regularização fundiária, moradia popular, praças e equipamentos públicos.",
+        "exemplos": [
+          "O dono que recebe proposta de compra notifica o Município antes de vender.",
+          "A notificação vai com a proposta do comprador, com preço e condições."
+        ],
+        "macete": null,
+        "atencao": "O prazo da preferência é diferente do prazo para o Município responder à notificação."
+      },
+      "fonte": "LC 04/2023 (Plano Diretor; renumerada LC 05/2023), arts. 46 e 48"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 04/2023, que institui a revisão do Plano Diretor do Município de Palmital, no IPTU progressivo no tempo, aplicado ao proprietário que descumprir a obrigação de parcelar, edificar ou utilizar o imóvel, a alíquota de cada ano não excederá a duas vezes o valor do ano anterior, respeitada a alíquota máxima de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15%."
+        },
+        {
+          "letra": "B",
+          "texto": "5%."
+        },
+        {
+          "letra": "C",
+          "texto": "10%."
+        },
+        {
+          "letra": "D",
+          "texto": "20%."
+        },
+        {
+          "letra": "E",
+          "texto": "25%."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O § 1º do art. 54 limita a alíquota a duas vezes a do ano anterior, respeitado o máximo de quinze por cento, majorada por cinco anos consecutivos. Depois disso, o Município pode desapropriar com pagamento em títulos da dívida pública (art. 55).",
+      "aula": {
+        "titulo": "IPTU progressivo no tempo",
+        "texto": "É um instrumento contra o **terreno parado** à espera de valorização. Primeiro o dono é notificado para parcelar, construir ou usar o imóvel; se não cumprir, o IPTU sobe ano a ano; persistindo, o imóvel pode ser desapropriado.",
+        "exemplos": [
+          "Um terreno vazio no centro, com toda a infraestrutura, por anos sem uso.",
+          "A notificação do dono é averbada no cartório de registro de imóveis."
+        ],
+        "macete": "Notificar, aumentar o IPTU por 5 anos, desapropriar.",
+        "atencao": null
+      },
+      "fonte": "LC 04/2023 (Plano Diretor; renumerada LC 05/2023), art. 54, § 1º"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 04/2023, que institui a revisão do Plano Diretor do Município de Palmital, o Município outorgará o título de concessão de uso especial para fins de moradia àquele que possuir como seu, por cinco anos, ininterruptamente e sem oposição, imóvel público municipal utilizado para moradia, com área inferior ou igual a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "125 m²."
+        },
+        {
+          "letra": "B",
+          "texto": "150 m²."
+        },
+        {
+          "letra": "C",
+          "texto": "200 m²."
+        },
+        {
+          "letra": "D",
+          "texto": "250 m²."
+        },
+        {
+          "letra": "E",
+          "texto": "360 m²."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 65 exige posse de cinco anos, ininterrupta e sem oposição, de imóvel público municipal com área de até 250 m², usado para moradia do possuidor ou de sua família. É vedada a quem tem outro imóvel ou já recebeu o benefício.",
+      "aula": {
+        "titulo": "Concessão de uso especial para moradia",
+        "texto": "Imóvel público **não pode ser usucapido**. Para quem mora há anos num terreno público pequeno, a lei oferece outra saída: a **concessão de uso** para moradia, que garante o direito de morar sem passar a propriedade.",
+        "exemplos": [
+          "Família que vive há muitos anos numa área pública municipal.",
+          "Quando não dá para separar o terreno de cada família, a concessão pode ser coletiva."
+        ],
+        "macete": null,
+        "atencao": "Quem já tem outro imóvel urbano ou rural não recebe a concessão."
+      },
+      "fonte": "LC 04/2023 (Plano Diretor; renumerada LC 05/2023), art. 65"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 04/2023, que institui a revisão do Plano Diretor do Município de Palmital, o Conselho da Cidade (CONCIDADE), órgão colegiado de natureza deliberativa e consultiva, será constituído por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sete conselheiros, todos do Poder Executivo Municipal."
+        },
+        {
+          "letra": "B",
+          "texto": "nove conselheiros, um por vereador."
+        },
+        {
+          "letra": "C",
+          "texto": "doze conselheiros, metade do poder público e metade da sociedade."
+        },
+        {
+          "letra": "D",
+          "texto": "quinze conselheiros indicados pelo Prefeito."
+        },
+        {
+          "letra": "E",
+          "texto": "dez conselheiros titulares e respectivos suplentes, sendo quatro representantes do Poder Público, três dos movimentos sociais e populares e três de trabalhadores, empresários, entidades profissionais, acadêmicas e ONGs."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 72 compõe o CONCIDADE com dez conselheiros titulares e suplentes: quatro do Poder Público (um do Executivo Estadual, dois do Executivo Municipal e um do Legislativo Municipal), três dos movimentos sociais e populares e três de trabalhadores, empresários, entidades profissionais, acadêmicas, conselhos e ONGs.",
+      "aula": {
+        "titulo": "O Conselho da Cidade",
+        "texto": "O **CONCIDADE** acompanha o Plano Diretor: opina sobre mudanças nas leis urbanísticas, aprova empreendimentos de grande impacto e decide casos omissos. As leis de Palmital mandam levar a ele as dúvidas do Código de Obras e da Lei de Parcelamento.",
+        "exemplos": [
+          "Um empreendimento de impacto significativo passa pelo CONCIDADE.",
+          "Os casos omissos do Código de Obras são avaliados com o CONCIDADE."
+        ],
+        "macete": null,
+        "atencao": "A soma das três bancadas tem de fechar o total de conselheiros."
+      },
+      "fonte": "LC 04/2023 (Plano Diretor; renumerada LC 05/2023), arts. 71 e 72"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 04/2023, que institui a revisão do Plano Diretor do Município de Palmital, o Plano Diretor deverá ser revisto, quanto aos resultados da aplicação de suas diretrizes e instrumentos, a cada:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dois anos."
+        },
+        {
+          "letra": "B",
+          "texto": "quatro anos."
+        },
+        {
+          "letra": "C",
+          "texto": "cinco anos."
+        },
+        {
+          "letra": "D",
+          "texto": "oito anos."
+        },
+        {
+          "letra": "E",
+          "texto": "quinze anos."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 75 manda rever o Plano Diretor a cada cinco anos. (O Estatuto da Cidade, Lei 10.257/2001, art. 40, § 3º, exige revisão pelo menos a cada dez anos; a lei de Palmital adotou prazo menor.)",
+      "aula": {
+        "titulo": "Revisão do Plano Diretor",
+        "texto": "A cidade muda: cresce, perde população, ganha estradas. Por isso o Plano Diretor tem **prazo de revisão**. A lei federal (Estatuto da Cidade) fixa um prazo máximo, e o município pode adotar prazo menor.",
+        "exemplos": [
+          "A revisão de Palmital de 2023 substituiu o plano de 2011 (Lei 852/2011).",
+          "Projetos protocolados antes da lei nova seguem a lei da época do protocolo."
+        ],
+        "macete": null,
+        "atencao": "Não responda com o prazo do Estatuto da Cidade quando a questão pede o da lei municipal."
+      },
+      "fonte": "LC 04/2023 (Plano Diretor; renumerada LC 05/2023), art. 75"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 07/2023 de Palmital, que dispõe sobre o Sistema Viário Básico, as vias locais da sede devem apresentar largura total de 12 m, sendo de caixa de rolamento:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5 m."
+        },
+        {
+          "letra": "B",
+          "texto": "7 m."
+        },
+        {
+          "letra": "C",
+          "texto": "9 m."
+        },
+        {
+          "letra": "D",
+          "texto": "10,5 m."
+        },
+        {
+          "letra": "E",
+          "texto": "13 m."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º, § 2º, diz que as vias locais têm 12 m de largura total, sendo 7 m de caixa de rolamento e 2,50 m de passeio. A via arterial tem 20 m (13 m de rolamento) e as coletoras, 18 m (12 m de rolamento).",
+      "aula": {
+        "titulo": "Hierarquia das vias da sede",
+        "texto": "A lei classifica as ruas pela **função**: a arterial leva o grande fluxo pelo centro; as coletoras recolhem o trânsito dos bairros e levam à arterial; as locais dão acesso aos lotes. Quanto mais importante a via, mais larga.",
+        "exemplos": [
+          "Em Palmital, a via arterial engloba as ruas Maximiliano Vicentin, XV de Novembro e Escrivã Egleci Gomes Camparini.",
+          "Ruas não indicadas no mapa são consideradas vias locais."
+        ],
+        "macete": "Arterial > coletora > local, em largura e em fluxo.",
+        "atencao": null
+      },
+      "fonte": "LC 07/2023 (Sistema Viário; renumerada LC 08/2023), art. 5º, § 2º"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 10/2023 de Palmital, que dispõe sobre o Macrozoneamento do Município, a Zona de Ocupação Restrita (ZOR), formada por áreas ocupadas assentadas em áreas de proteção permanente, tem como objetivo promover a gradual desocupação dessas áreas, garantindo às famílias a relocação para a Zona de Ocupação, no prazo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 anos."
+        },
+        {
+          "letra": "B",
+          "texto": "2 anos."
+        },
+        {
+          "letra": "C",
+          "texto": "5 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "15 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "20 anos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 5º da LC 10/2023 prevê a gradual desocupação da Zona de Ocupação Restrita em prazo de 10 (dez) anos, com relocação das famílias para a Zona de Ocupação, além de proibir novo parcelamento e ocupação.",
+      "aula": {
+        "titulo": "Macrozonas rurais e de proteção",
+        "texto": "A lei do macrozoneamento divide o território em zonas como Ocupação, Ocupação Restrita, Amortecimento, Preservação Permanente, Uso Restrito e zonas aptas à agropecuária. Ela cita os rios **Piquiri, Cantu e Logrador** entre os que têm faixas de preservação.",
+        "exemplos": [
+          "A Zona de Amortecimento permite só circulação de pedestres por trilhas.",
+          "A Zona de Uso Restrito busca o modelo de Reserva Particular do Patrimônio Natural (RPPN) e o ICMS Ecológico."
+        ],
+        "macete": null,
+        "atencao": "Não confunda a Zona de Ocupação (onde a população vive) com a de Ocupação Restrita (em área de proteção)."
+      },
+      "fonte": "LC 10/2023 (Macrozoneamento; renumerada LC 11/2023), art. 5º"
+    }
+  ]
+}
