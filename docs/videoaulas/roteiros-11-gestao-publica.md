@@ -1078,3 +1078,275 @@ Administração, orçamento, contabilidade pública, tributário, LRF, licitaç�
 
 > Questões-alvo: 506dfd1c-75a8-5c20-a8dd-1a3bffb7ded4, 51c14053-23ee-53de-ad4c-6bde484f3a91
 > Fonte: NBC TG 47 (receita de contrato com cliente) e Lei 6.404/1976, art. 187 (estrutura da DRE): planalto.gov.br/ccivil_03/leis/l6404consol.htm
+
+---
+
+## VA-441 · Formatação e fecho no padrão ofício
+`formatacao-documentos-padrao-oficio` · Redação oficial · 7 questões · lote 0
+
+1. **papel**
+   - "O padrão ofício tem medidas fixas. Papel A4, de vinte e nove vírgula sete por vinte e um centímetros."
+   - "Margem esquerda de no mínimo três centímetros, direita de um e meio, superior e inferior de dois."
+   - _tela:_ **classificação em caixas** em forma de folha A4: as medidas surgem nas bordas, cada margem com a sua cota, como uma planta técnica.
+2. **areas**
+   - "Na primeira página, o cabeçalho ocupa cinco centímetros a partir do topo. O rodapé fica nos dois centímetros de baixo."
+   - "A fonte é Calibri ou Carlito: doze no texto, onze nas citações e dez nas notas de rodapé. Pode imprimir dos dois lados, e aí as margens se espelham."
+   - _tela:_ **tabela comparativa** que se monta: "onde" × "medida" (cabeçalho 5 cm, rodapé 2 cm, texto 12, citação 11, nota 10). Fala 2: a folha vira e as margens trocam de lado.
+3. **numeracao**
+   - "A numeração das páginas só é obrigatória a partir da segunda. E destaque se faz com negrito, sem exagero. Nada de sublinhado ou tudo em maiúsculas."
+   - _tela:_ **cartões**: três folhas lado a lado; a primeira sem número, as outras com "2" e "3" no rodapé. Um sublinhado é riscado em vermelho.
+4. **fechos**
+   - "O manual aboliu os antigos quinze fechos e deixou só dois. Para autoridade de hierarquia superior, inclusive o Presidente da República: Respeitosamente."
+   - "Para a mesma hierarquia, hierarquia inferior e os demais casos: Atenciosamente."
+   - _tela:_ **pirâmide e níveis**: degrau de cima com "Respeitosamente" e degraus do mesmo nível e de baixo com "Atenciosamente". Os quinze fechos antigos caem como folhas.
+5. **memorando**
+   - "E o memorando? Na terceira edição, ele deixou de existir como tipo separado. Comunicação entre setores do mesmo órgão também é ofício."
+   - _tela:_ **linha do tempo**: segunda edição com "memorando" → terceira edição, de dois mil e dezoito, com o carimbo "agora é ofício".
+
+**Resumo:** "Margens: 3 à esquerda, 1,5 à direita, 2 em cima e embaixo" · "Fonte 12, citação 11, nota 10" · "Respeitosamente para cima, Atenciosamente para o resto".
+
+> Questões-alvo: 169c392b-cd34-505a-91eb-2e36feb64400, 92e6a282-4111-5aa1-8073-f8a8cf9cbbb7, aeec004f-af63-5afb-bd7d-849cee2f2beb, b2addec3-b686-5832-b93d-bd35f0f457c0
+> Fonte: Manual de Redação da Presidência da República, 3ª ed., itens 5 (padrão ofício), 5.1.7 (fechos), 5.1.9 (numeração) e 5.2 (formatação), conferido no texto do manual em 08/12/2026.
+> ⚖️ A fonte do padrão ofício é Calibri ou Carlito, e não Times New Roman, na versão atual da 3ª edição. Conferir de novo antes de gravar.
+
+---
+
+## VA-442 · Trabalho em equipe
+`vantagens-trabalho-equipe` · Relações humanas e comunicação no trabalho · 7 questões · lote 0
+
+1. **conceito**
+   - "Equipe não é só um grupo de pessoas juntas. É um grupo pequeno, com habilidades que se completam, comprometido com um objetivo comum e uns com os outros."
+   - _tela:_ **tabela comparativa** que se monta: "grupo" (pessoas juntas, metas individuais) × "equipe" (habilidades complementares, objetivo comum, compromisso mútuo). Peças de quebra-cabeça se encaixam na coluna "equipe".
+2. **vantagens**
+   - "As vantagens: a informação circula melhor, porque a equipe favorece franqueza, confiança e respeito. Pontos de vista diferentes são debatidos e as decisões ficam melhores."
+   - "A responsabilidade é dividida, a criatividade aumenta e o resultado do conjunto supera a soma dos esforços isolados."
+   - _tela:_ **classificação em caixas**: caixa verde "vantagens" recebendo os cartões. Fala 2: **contador** mostrando 1 + 1 + 1 = mais que 3.
+3. **requisitos**
+   - "Para a equipe funcionar, precisa de propósito claro, prazos e recursos conhecidos por todos, papéis definidos, comunicação aberta e confiança."
+   - _tela:_ **fluxograma** em círculo: propósito → papéis → comunicação → confiança → resultados, acendendo com a fala.
+4. **armadilha**
+   - "Desconfie quando a alternativa disser que o trabalho em equipe aumenta os conflitos sem solução, concentra as decisões numa pessoa só ou diminui o comprometimento. É o contrário."
+   - _tela:_ **classificação em caixas**: caixa vermelha "não é vantagem" recebendo esses três cartões com um X.
+5. **relampago**
+   - "Pergunta-relâmpago: discordar dentro da equipe é sinal de fracasso? Não. Debate com respeito melhora a decisão."
+   - _tela:_ **pergunta-relâmpago** com o contador de três segundos.
+
+**Resumo:** "Equipe: habilidades que se completam" · "Objetivo comum e confiança" · "O conjunto rende mais que a soma".
+
+> Questões-alvo: 0cdaecea-b8f7-5583-8957-87feabf19631, 4f0c755b-4428-5a54-9e02-8d0aa85faca2, a89a1d19-dae2-5871-8662-09dd33703deb, b5846524-e39b-5202-804a-71d2005a82b8
+> Fonte: conteúdo conceitual de comportamento organizacional, sem norma legal.
+
+---
+
+## VA-443 · Regimes, investidura, posse e exercício
+`servidores-publicos-regimes-investidura-posse` · Servidores públicos · 7 questões · lote 0
+
+1. **tipos**
+   - "Em sentido amplo, servidores públicos são as pessoas que trabalham para o Estado com vínculo e salário pago pelos cofres públicos. São três grupos."
+   - "Estatutários, que ocupam cargo e seguem um estatuto. Empregados públicos, que ocupam emprego e seguem a CLT. E temporários, contratados por prazo certo para necessidade temporária de excepcional interesse público."
+   - _tela:_ **classificação em caixas**: três caixas, cada uma com um crachá: "cargo · estatuto", "emprego · CLT", "função temporária · prazo".
+2. **ingresso**
+   - "A porta de entrada em cargo efetivo ou emprego público é o concurso, de provas ou de provas e títulos. A exceção é o cargo em comissão, de livre nomeação e exoneração, para direção, chefia e assessoramento."
+   - _tela:_ **cartão de lei**: "CF, art. 37, II e V" com "concurso" e "livre nomeação e exoneração" destacados.
+3. **etapas**
+   - "Depois da aprovação, a sequência é esta. Nomeação: o ato que chama o aprovado. Posse: a pessoa aceita o cargo e assina o termo. É com a posse que acontece a investidura."
+   - "Exercício: é o começo do trabalho de fato."
+   - _tela:_ **fluxograma**: aprovação → nomeação → posse (selo "investidura") → exercício. Cada caixa acende com a palavra.
+4. **prazos**
+   - "No estatuto federal, a posse deve acontecer em até trinta dias da nomeação, e o exercício em até quinze dias da posse. Quem não toma posse no prazo tem a nomeação tornada sem efeito."
+   - "Cada município tem o próprio estatuto, então confira os prazos da lei local."
+   - _tela:_ **linha do tempo** com dois intervalos: nomeação → 30 dias → posse → 15 dias → exercício. Fala 2: um selo "confira o estatuto do município".
+
+**Resumo:** "Estatutário, empregado público e temporário" · "Investidura acontece com a posse" · "Nomeação, posse e exercício, nessa ordem".
+
+> Questões-alvo: 09412564-bf17-5f31-84ad-20d77f95937f, 862f998d-39d6-564e-a1f8-53ca5d7b9d7f, abc9a5c9-b127-50bf-9f22-43051b701c73, adb6a0ff-f429-550a-a46c-f4a89cd4fb16
+> Fonte: CF, art. 37, II, V e IX; Lei 8.112/1990, arts. 7º, 13 e 15 (planalto.gov.br/ccivil_03/leis/l8112cons.htm).
+> ⚖️ Os prazos citados são do estatuto federal. Se o estatuto de Palmital tiver prazos diferentes, troque a cena **prazos** pelos números da lei municipal.
+
+---
+
+## VA-444 · Sindicância e processo disciplinar
+`sindicancia-processo-administrativo-disciplinar` · Servidores públicos · 7 questões · lote 0
+
+1. **ideia**
+   - "Quando surge a notícia de uma irregularidade no serviço, a autoridade é obrigada a apurar. Os dois caminhos são a sindicância e o processo administrativo disciplinar, o PAD."
+   - _tela:_ **fluxograma** que nasce de um envelope "denúncia" e se divide em duas setas: sindicância e PAD.
+2. **sindicancia**
+   - "A sindicância é a apuração mais rápida. No modelo federal, que muitos estatutos municipais seguem, ela dura até trinta dias, prorrogáveis por mais trinta."
+   - "E pode terminar de três jeitos: arquivamento, uma pena leve, como advertência ou suspensão curta, ou a abertura de um PAD."
+   - _tela:_ **linha do tempo** de 30 + 30 dias; na fala 2, a linha termina em três caixas: arquivar, pena leve, abrir PAD.
+3. **pad**
+   - "O PAD é obrigatório para as penas graves, como a demissão. Ele passa por instauração, inquérito, com defesa e provas, e julgamento. Sempre com contraditório e ampla defesa."
+   - _tela:_ **fluxograma** de três fases: instauração → inquérito (defesa, provas, relatório) → julgamento. Um escudo "ampla defesa" acompanha toda a linha.
+4. **prescricao**
+   - "A ação disciplinar também prescreve. No modelo federal: cinco anos para demissão, dois anos para suspensão e cento e oitenta dias para advertência."
+   - "Abrir sindicância ou PAD interrompe a contagem."
+   - _tela:_ **classificação em caixas**: três caixas por gravidade (grave, média, leve) com os prazos 5 anos, 2 anos e 180 dias. Fala 2: um botão de pausa sobre o relógio.
+
+**Resumo:** "Sindicância: rápida, pode virar PAD" · "PAD: obrigatório para pena grave" · "Prescrição: 5 anos, 2 anos, 180 dias".
+
+> Questões-alvo: 0de5eec8-d58c-58c4-8ef1-4f817968644c, a103da65-748a-5e81-891d-45c77ed35434, b2f68035-2094-526c-b836-30e68b4cec0a, c3c2db6e-e06c-5a00-97c5-80362a6416c2
+> Fonte: Lei 8.112/1990, arts. 142, 143, 145, 146, 151 e 152 (planalto.gov.br/ccivil_03/leis/l8112cons.htm).
+> ⚖️ As quatro questões-alvo são de estatutos de outros municípios, que seguem o modelo federal. O vídeo ensina só o modelo federal, sem citar município. Conferir o estatuto de Palmital antes de gravar; se divergir, dizer que os prazos variam conforme o estatuto.
+
+---
+
+## VA-445 · Código de ética: as regras de base
+`codigo-etica-regras-deontologicas` · Ética no serviço público · 7 questões · lote 0
+
+1. **vida-privada**
+   - "O código de ética do servidor, o Decreto mil cento e setenta e um, começa pelas regras deontológicas, as regras de dever."
+   - "Uma delas: a vida privada do servidor pode influenciar a vida profissional e o conceito dele na repartição."
+   - _tela:_ **cartão de lei**: "Decreto 1.171/1994, Seção I". Fala 2: uma casa e um prédio público ligados por uma ponte.
+2. **moralidade**
+   - "Moralidade não é só seguir a lei. É o equilíbrio entre a legalidade e a finalidade do ato, que é o bem comum."
+   - "E o servidor decide não só entre o legal e o ilegal, mas entre o honesto e o desonesto."
+   - _tela:_ **tabela comparativa**: balança com "legalidade" e "finalidade" equilibradas. Fala 2: duas linhas de escolhas, "legal × ilegal" e "honesto × desonesto", com a segunda maior.
+3. **publicidade**
+   - "A publicidade dos atos é requisito de eficácia e de moralidade. O sigilo só cabe em casos excepcionais, como segurança nacional, investigação policial ou interesse superior do Estado."
+   - _tela:_ **classificação em caixas**: uma caixa grande "público" e uma caixa pequena, com cadeado, "sigilo: só exceções", que recebe três cartões.
+4. **remuneracao**
+   - "O salário do servidor é pago com tributos de todos, inclusive dele mesmo. Por isso o serviço mal prestado é uma forma de desrespeito ao cidadão."
+   - "E nada de presentes ou vantagens para fazer o próprio trabalho."
+   - _tela:_ **fluxograma** circular: cidadão paga tributo → cofre público → salário do servidor → serviço ao cidadão. Fala 2: uma caixa de presente com um X.
+5. **comissao**
+   - "Quem cuida disso é a Comissão de Ética, e a pena que ela aplica é a censura."
+   - _tela:_ **cartões**: carimbo "censura" batendo num documento.
+
+**Resumo:** "Vida privada pesa na vida profissional" · "Publicidade é regra, sigilo é exceção" · "A comissão de ética aplica censura".
+
+> Questões-alvo: 436db148-5564-5345-83fa-e9588fa54697, 5af86ae5-82cb-5d7e-92ad-5a63176566ad, 5674f2ec-9192-56c5-afae-3bc784e266f9, 1869071e-5df3-5424-805f-cd1d725f596a
+> Fonte: Decreto 1.171/1994, Seção I (II, III, IV, VI, VII e XXII) e Seção III (XV, g): planalto.gov.br/ccivil_03/decreto/d1171.htm
+> Slug da fila era `etica-servico-publico`; trocado para não repetir VA-407 e VA-417, que cobrem posturas, deveres e proibições.
+
+---
+
+## VA-446 · Operação de crédito por antecipação de receita
+`operacao-credito-por-antecipacao-receita` · Lei de Responsabilidade Fiscal · 8 questões · lote 0
+
+1. **ideia**
+   - "Às vezes o dinheiro do ano vai entrar, mas ainda não entrou, e falta caixa para pagar as contas. A ARO é um empréstimo de curto prazo que antecipa essa receita."
+   - _tela:_ **linha do tempo** de um ano: receita chegando mais tarde e despesas antes; um empréstimo "ARO" preenche o buraco no meio.
+2. **calendario**
+   - "A Lei de Responsabilidade Fiscal impõe um calendário. A ARO só pode ser feita a partir do décimo dia do ano."
+   - "E tem de ser quitada, com juros e encargos, até o dia dez de dezembro do mesmo ano."
+   - _tela:_ **linha do tempo** com dois marcos fixos: "10 de janeiro: pode começar" e "10 de dezembro: tem de estar paga".
+3. **proibicoes**
+   - "É proibida enquanto existir outra ARO não paga. É proibida no último ano de mandato do prefeito. E os juros têm de ser prefixados ou ligados à taxa básica, sem outros encargos."
+   - _tela:_ **classificação em caixas**: caixa vermelha "proibido" com três cartões: "outra ARO aberta", "último ano do mandato", "encargos extras".
+4. **escrituracao**
+   - "Outra regra da mesma lei que costuma cair junto: a despesa e os compromissos são registrados pelo regime de competência, e não pelo de caixa."
+   - _tela:_ **tabela comparativa**: "competência ✓" × "caixa ✗" para despesa, com o cartão de lei "LC 101, art. 50, II".
+5. **relampago**
+   - "Pergunta-relâmpago: o mandato termina em dezembro. Pode fazer ARO em março desse último ano? Não. No último ano do mandato, a ARO é proibida."
+   - _tela:_ **pergunta-relâmpago** com calendário do último ano riscado.
+
+**Resumo:** "ARO: a partir de 10 de janeiro" · "Quitar até 10 de dezembro" · "Proibida no último ano do mandato".
+
+> Questões-alvo: 31ee0445-2701-52b9-9f25-f73005232ea7, 42e5030b-5f70-52be-86ad-efad770c907f, 71720485-a862-5c02-bced-f2867d5993ca, becd14ca-5752-5c3e-bbb2-cfc87916ebd5
+> Fonte: LC 101/2000, arts. 38 e 50, II: planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm (conferido em 08/12/2026).
+
+---
+
+## VA-447 · Componentes do computador e periféricos
+`componentes-computador-perifericos` · Noções de informática · 6 questões · lote 0
+
+1. **dentro**
+   - "Dentro do gabinete, a caixa que muita gente chama de computador, estão as peças principais. O processador executa as instruções e processa os dados. É o cérebro."
+   - "A placa-mãe liga todas as peças. A fonte de alimentação dá energia."
+   - _tela:_ **classificação em caixas**: gabinete aberto em corte; cada peça acende com o nome e a função.
+2. **memorias**
+   - "A memória RAM é a memória de trabalho. Ela é volátil: desligou, apagou."
+   - "A ROM é memória só de leitura e não é volátil: guarda as instruções de partida mesmo sem energia. HD e SSD guardam os arquivos de forma permanente."
+   - _tela:_ **tabela comparativa** que se monta: RAM (volátil, trabalho), ROM (não volátil, leitura), HD e SSD (armazenamento). Na fala 1, um botão de desligar apaga a RAM.
+3. **perifericos**
+   - "Os periféricos ficam em volta. Entrada manda dados para o computador: teclado, mouse, scanner, microfone. Saída mostra o resultado: monitor, impressora, caixa de som."
+   - "Entrada e saída faz os dois: tela sensível ao toque e impressora multifuncional."
+   - "Pen drive e HD externo também levam e trazem dados, por isso muita prova os põe em entrada e saída, ou chama de dispositivos de armazenamento."
+   - _tela:_ **classificação em caixas** com setas: "entrada" (seta para dentro), "saída" (seta para fora) e "entrada e saída" (seta dupla). Os aparelhos caem em cada caixa. Fala 3: pen drive e HD externo entram na seta dupla com uma etiqueta "armazenamento".
+4. **relampago**
+   - "Pergunta-relâmpago: a impressora multifuncional, que também digitaliza, é de quê? De entrada e saída."
+   - _tela:_ **pergunta-relâmpago** com o contador de três segundos.
+
+**Resumo:** "Processador executa, placa-mãe liga" · "RAM volátil, ROM não volátil" · "Entrada, saída ou os dois".
+
+> Questões-alvo: 1d122aaf-9443-51f8-b427-03bbbbe9f738, 20a8c843-d501-56cb-a342-98400d0f0538, 3b236e04-ae6d-5136-bbf2-897b0d0317c7, 722bc982-1aa0-5e69-9a8a-0e8e6889adeb
+> Fonte: conteúdo técnico de informática, sem norma legal. Complementa o VA-402.
+
+---
+
+## VA-448 · Onde guardar os materiais
+`locais-guarda-materiais` · Administração de materiais · 6 questões · lote 0
+
+1. **almoxarifado**
+   - "O almoxarifado é o local que guarda os materiais de uso e consumo do dia a dia da organização: papel, caneta, produto de limpeza, peças."
+   - "Ele recebe, guarda, controla e entrega os materiais aos setores."
+   - "Um bom almoxarifado é limpo, organizado, protegido e tem controle de entrada e saída de tudo o que guarda."
+   - _tela:_ **cartões**: prateleiras com caixas etiquetadas. Fala 2: **fluxograma** curto: receber → guardar → controlar → entregar. Fala 3: quatro selos aparecem nas prateleiras: limpo, organizado, protegido, controlado.
+2. **outros**
+   - "Outros locais têm usos próprios. Silo guarda grãos a granel. Depósito guarda volumes maiores ou produtos acabados. Docas são áreas de carga e descarga. Armazém alfandegado guarda mercadoria importada ou para exportar, sob controle da Receita."
+   - _tela:_ **classificação em caixas**: quatro ícones (silo, galpão, cais com caminhão, armazém com selo da alfândega), cada um com o seu uso.
+3. **compras**
+   - "Antes de guardar, é preciso comprar. Cotação é pesquisar e comparar preços com fornecedores. Orçamento é o documento que o fornecedor entrega com o preço."
+   - _tela:_ **tabela comparativa**: "cotação" (ato de pesquisar preços) × "orçamento" (documento com o preço), com três propostas lado a lado.
+4. **relampago**
+   - "Pergunta-relâmpago: a prefeitura precisa guardar papel sulfite para os setores. Onde? No almoxarifado."
+   - "E se fosse uma carga de milho a granel? Aí o lugar seria o silo."
+   - _tela:_ **pergunta-relâmpago** com o contador de três segundos; na fala 2, segunda pergunta com o ícone do silo.
+
+**Resumo:** "Almoxarifado: consumo do dia a dia" · "Silo: grãos; alfandegado: importação" · "Cotação: pesquisar preços".
+
+> Questões-alvo: 23f6e823-5e2f-54a0-9735-12887d502795, 5bd0bd78-7b06-5261-b6b5-7e3d0ed357c6, 8ef28fd9-59f3-54d8-8128-5a8eca25c187, a1472bcf-26e2-5313-8f0e-c6ebeeea3111
+> Fonte: conteúdo conceitual de administração de materiais, sem norma legal.
+
+---
+
+## VA-449 · Arquivo: conceito, finalidade e consulta
+`arquivo-conceito-finalidade-funcao` · Arquivologia · 6 questões · lote 0
+
+1. **conceito**
+   - "Arquivo é a acumulação ordenada de documentos criados ou recebidos por uma instituição ou pessoa durante as suas atividades, e guardados pela utilidade que podem ter no futuro."
+   - _tela:_ **cartões**: documentos nascendo das atividades de um escritório e se empilhando em ordem numa estante.
+2. **finalidade**
+   - "A finalidade é servir à administração, que precisa da informação para decidir. Com o tempo, o arquivo passa a servir também à história."
+   - "E a função é tornar a informação disponível a quem precisa."
+   - _tela:_ **linha do tempo**: documento novo, usado pelo gestor → documento antigo, consultado pelo pesquisador.
+3. **diferencas**
+   - "Arquivo não é biblioteca nem museu. A biblioteca reúne publicações compradas ou doadas, por assunto. O museu reúne objetos. O arquivo guarda documentos que nasceram das atividades de quem os produziu."
+   - _tela:_ **tabela comparativa** que se monta com três colunas: arquivo (produzido pela atividade), biblioteca (publicações), museu (objetos).
+4. **consulta**
+   - "A consulta pode ser direta ou indireta. Direta: você vai à gaveta e acha, sem índice. Indireta: precisa consultar um índice antes, como no método numérico."
+   - _tela:_ **fluxograma** de dois caminhos: pessoa → gaveta (direta); pessoa → índice → gaveta (indireta).
+5. **atividades**
+   - "As atividades do arquivo são receber, registrar, organizar, guardar, preservar e disponibilizar. Rasurar ou descartar sem critério nunca é atividade do arquivo."
+   - _tela:_ **classificação em caixas**: seis verbos na caixa verde; "rasurar" cai na vermelha com um X.
+
+**Resumo:** "Arquivo nasce das atividades" · "Serve à administração e à história" · "Indireta: precisa de índice".
+
+> Questões-alvo: 22a27e55-e48f-5242-9049-515c89898278, 6f44e0ad-6369-5fbe-a081-4a86259e84f0, 902bdcb4-5e61-5726-a993-2f8c8debbe73, 9c7a9cde-a153-5099-b931-0e68bbfb8a4c
+> Fonte: Lei 8.159/1991, art. 2º (planalto.gov.br/ccivil_03/leis/l8159.htm); Dicionário Brasileiro de Terminologia Arquivística (Arquivo Nacional, 2005). Complementa o VA-420.
+
+---
+
+## VA-450 · Provisão de férias e de décimo terceiro
+`saldo-provisao-ferias` · Contabilidade geral · 7 questões · lote 0
+
+1. **ideia**
+   - "Pelo regime de competência, o direito a férias e a décimo terceiro nasce mês a mês, mesmo que o pagamento seja só lá na frente. Por isso a entidade registra uma provisão todo mês."
+   - "A provisão é uma dívida no Passivo, e o outro lado é uma despesa do mês."
+   - _tela:_ **linha do tempo** de doze meses; em cada mês cai um bloquinho numa pilha chamada "provisão". Fala 2: a pilha ganha o rótulo "Passivo" e cada bloquinho deixa uma marca "despesa".
+2. **conta**
+   - "O saldo da provisão se calcula assim: saldo inicial, mais o que foi provisionado no período, menos o que foi baixado, ou seja, as férias que foram gozadas e pagas."
+   - "Exemplo inventado: começou com cem mil, provisionou trinta mil, baixou vinte mil. Saldo final: cento e dez mil."
+   - _tela:_ **contador e percentuais**: a conta aparece linha a linha: 100.000 + 30.000 − 20.000 = 110.000.
+3. **decimo**
+   - "No décimo terceiro, a provisão do mês é um doze avos do salário. O adiantamento pago durante o ano reduz o que ainda se deve."
+   - _tela:_ **barra** dividida em doze fatias; uma fatia acende por mês. Um pagamento de adiantamento apaga parte da barra.
+4. **folha**
+   - "E na folha de pagamento, atenção: o INSS descontado do empregado não é despesa da entidade. É dinheiro do empregado que ela vai repassar, então vai para o Passivo. Já o INSS patronal é despesa da entidade."
+   - _tela:_ **tabela comparativa**: "INSS do empregado" (desconto, só Passivo) × "INSS patronal" (despesa e Passivo).
+
+**Resumo:** "Provisão: despesa do mês e dívida no Passivo" · "Saldo: inicial + provisão − baixas" · "INSS descontado não é despesa".
+
+> Questões-alvo: 3d0c6ef0-a85c-5802-95fc-42fb8a446476, 6bfa3269-3cbd-5078-a6f1-f210665d7dd1, 732cf2d1-01fa-5b2a-9840-91ae37da96e1, 80cb817b-1850-5776-ae7b-4a471ef113ae
+> Fonte: NBC TG 00 (regime de competência) e NBC TG 33 (benefícios a empregados), CFC: cfc.org.br. No setor público, MCASP (STN), Parte II.
