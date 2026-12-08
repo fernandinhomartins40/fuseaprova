@@ -1000,3 +1000,324 @@ Itens da [fila-videos.json](../plano-conteudo/fila-videos.json) com área "Geral
 > Fonte: exemplos autorais, números conferidos (1.500 − 320 + 200 − 150 = 1.230; 8.500 ÷ 250 = 34; 600 ÷ 12 = 50 e 50 × 10 = 500; 8 × 3 + 5 = 29; 36 ÷ 9 = 4).
 
 ---
+
+## VA-2531 · Pontos que mais caem: Política e economia 1 (BRICS, blocos e corredores)
+`pontos-politica-economia-1` · Política e economia · 7 questões · lote 0
+<!-- fila n=332 -->
+
+0. **abertura**
+   - "O Brasil no mundo: blocos, siglas e rotas. Seis pontos de política e economia."
+   - _tela:_ **mapa animado** do globo com o Brasil aceso e linhas saindo para outros países.
+1. **organizacoes**
+   - "Cada organização tem um papel. A ONU cuida da paz e da cooperação entre quase todos os países. O FMI empresta dinheiro a países em crise. A OEA reúne os países das Américas. E o Mercosul é um bloco econômico da América do Sul."
+   - _tela:_ **tabela comparativa** sigla × para que serve × quem participa, montada linha a linha.
+2. **mercosul-origem**
+   - "O Mercosul nasceu em 1991, com o Tratado de Assunção, assinado por Brasil, Argentina, Paraguai e Uruguai."
+   - _tela:_ **linha do tempo** com "1991 · Assunção" e as quatro bandeiras entrando.
+3. **bric-brics**
+   - "A sigla BRIC foi criada em 2001 por um economista de um banco americano, Jim O'Neill, para reunir quatro grandes economias emergentes: Brasil, Rússia, Índia e China. Em 2011 entrou a África do Sul, o 'S'."
+   - "Desde 2024, o grupo cresceu, com Egito, Etiópia, Irã e Emirados Árabes, e depois a Indonésia. ⚖️ Juntos, reúnem quase metade da população do mundo."
+   - _tela:_ **linha do tempo** 2001 (sigla) → 2009 (primeira cúpula) → 2011 (+ África do Sul) → 2024 (ampliação). Fala 2: **contador** de países subindo e um globo com metade das pessoas acesas.
+4. **corredores-bioceanicos**
+   - "Corredor bioceânico é uma rota por terra que liga o Atlântico ao Pacífico, para o Brasil exportar mais rápido para a Ásia. Um deles, a Rota de Capricórnio, ligaria o porto de Paranaguá, no Paraná, aos portos do norte do Chile, passando por Paraguai e Argentina."
+   - _tela:_ **mapa animado** da América do Sul com uma linha cruzando o continente de Paranaguá ao Chile, e um navio em cada ponta.
+5. **polos-industriais-pr**
+   - "O Paraná tem polos industriais fortes: automóveis na região de Curitiba, agroindústria no oeste e no norte, e madeira, papel e pneus nos Campos Gerais. Em 2025, uma fabricante chinesa de pneus anunciou sua primeira fábrica na América do Sul no estado. ⚖️"
+   - _tela:_ **mapa animado** do Paraná com ícones por região: carro, grão, árvore e pneu.
+6. **ministras**
+   - "E quem é quem: Marina Silva é a ministra do Meio Ambiente e Mudança do Clima, ligada ao Fundo Amazônia, que recebe doações de outros países para proteger a floresta."
+   - _tela:_ **cartão** com o ministério e uma árvore, e moedas de bandeiras estrangeiras caindo num cofre "Fundo Amazônia".
+
+**Resumo:** "Mercosul: Assunção, 1991" · "BRIC em 2001, S em 2011" · "Bioceânico liga Atlântico e Pacífico".
+
+> Questões-alvo: 6bf349ad-0119-5a99-9cb9-21b2c194e227, ed4fdbe4-fba6-5560-a0c0-abaa453190ad, 013f69e8-b5f1-5b69-8414-f788a2b6e265, 21127784-71b7-5e95-9212-4d8ebd79e574, 24ebf410-1a84-5294-9c1e-76b09f22676f, 264cad63-a200-5b9e-b26a-ccfa7994a273, 37fd06f9-7e23-5a22-8052-815c479590ad
+> Fonte: gov.br/mre (BRICS e Mercosul); mercosur.int (Tratado de Assunção, 26/03/1991); Fundo Amazônia (fundoamazonia.gov.br); Governo do Paraná (aen.pr.gov.br, Corredor Bioceânico e anúncio da fábrica de pneus, 2025). ⚖️ Lista atual de membros plenos do BRICS e cidade da fábrica de pneus.
+
+---
+
+## VA-2532 · Pontos que mais caem: Política e economia 3 (comércio e grandes empresas)
+`pontos-politica-economia-3` · Política e economia · 7 questões · lote 0
+<!-- fila n=333 -->
+
+0. **abertura**
+   - "Para onde o Brasil vende, por onde sai a carga e quais empresas viram notícia. Seis pontos."
+   - _tela:_ **cartões** com os seis tópicos e um navio cargueiro ao fundo.
+1. **mercosul-membros**
+   - "Fundadores do Mercosul: Brasil, Argentina, Paraguai e Uruguai, em 1991. A Venezuela entrou depois e está suspensa desde 2016. A Bolívia virou membro pleno em 2024."
+   - _tela:_ **mapa animado** com quatro países fundadores acesos, a Venezuela em cinza com o selo "suspensa" e a Bolívia acendendo com "2024".
+2. **parceiros**
+   - "O maior parceiro comercial do Brasil é a China, desde 2009. Depois vêm os Estados Unidos e a Argentina."
+   - _tela:_ **contador** em barras: China, EUA, Argentina, com a da China bem maior.
+3. **portos**
+   - "O porto de Santos, em São Paulo, é o maior do Brasil e lidera a exportação de soja e milho. Paranaguá, no Paraná, é um dos maiores do país em grãos. ⚖️"
+   - _tela:_ **mapa animado** do litoral com Santos e Paranaguá, e caminhões de grãos chegando aos dois.
+4. **empresas-brasileiras**
+   - "Algumas empresas brasileiras são referência no mundo: a WEG, de Santa Catarina, em motores elétricos; a Embraer, em aviões; a Gerdau, em aço. Pratt & Whitney, Rolls-Royce e General Electric são estrangeiras."
+   - _tela:_ **classificação em caixas**: "brasileira" × "estrangeira", com os logos genéricos caindo e uma bandeira em cada caixa.
+5. **varejo**
+   - "Em janeiro de 2023, a Americanas revelou inconsistências contábeis de cerca de 20 bilhões de reais e pediu recuperação judicial, com dívidas declaradas de mais de 40 bilhões."
+   - _tela:_ **linha do tempo** curta: anúncio do rombo → queda das ações → pedido de recuperação, com um carrinho de compras se partindo.
+6. **recuperacao-judicial**
+   - "Recuperação judicial é o processo em que uma empresa em crise pede à Justiça um prazo para renegociar dívidas e continuar funcionando. Se não der certo, vem a falência, que encerra a empresa e vende os bens para pagar os credores."
+   - "Grandes casos recentes: Oi, Americanas, Odebrecht, hoje Novonor, e Saraiva."
+   - _tela:_ **fluxograma**: crise → pedido à Justiça → plano aprovado pelos credores → empresa segue; e um desvio "plano falha → falência".
+
+**Resumo:** "Mercosul: 4 fundadores, Bolívia em 2024" · "China, maior parceira" · "Recuperação judicial antes da falência".
+
+> Questões-alvo: f2670d5b-8326-5374-89d2-03b1992f77bc, 21e95320-7d75-5d11-b0ca-f62f22a6744a, 3e1df831-9a36-59da-a9c6-c6a0ea7686f9, 59006458-1178-5221-8c83-09e88be57945, 674f99e4-fee7-585c-b151-4f58f5d02db1, 6edd14c3-e076-581c-be2d-1d032e4b4f22, 8baf2043-8a9a-53cd-9da1-3b20780fab3d
+> Fonte: gov.br/mdic, Comex Stat (parceiros comerciais); ANTAQ (gov.br/antaq, movimentação de portos); Lei 11.101/2005 (recuperação judicial e falência, planalto.gov.br); Agência Brasil (Americanas, janeiro de 2023). ⚖️ Ranking atual de soja e milho por porto e a empresa responsável pela ponte de Guaratuba.
+
+---
+
+## VA-2533 · Pontos que mais caem: Política e economia 4 (montadoras, aviação e bancos)
+`pontos-politica-economia-4` · Política e economia · 7 questões · lote 0
+<!-- fila n=334 -->
+
+0. **abertura**
+   - "Carros, aviões, armas e bancos: seis pontos de economia que viram questão."
+   - _tela:_ **cartões** com os seis tópicos.
+1. **montadoras-origem**
+   - "Ligue a montadora ao país. Volkswagen, Mercedes-Benz e BMW são alemãs. Fiat é italiana, hoje no grupo Stellantis. Ford e GM são americanas. Volvo é sueca."
+   - "Em 2024, a Volkswagen anunciou 9 bilhões de reais de investimento no Brasil para 2026 a 2028."
+   - _tela:_ **tabela comparativa** montadora × país, com a bandeira acendendo em cada linha. Fala 2: **contador** "R$ 9 bi · 2026–2028".
+2. **asiaticas**
+   - "Toyota, Honda, Nissan e Mitsubishi são japonesas. Hyundai é sul-coreana. BYD, JAC e Great Wall são chinesas. No fim de 2023, a chinesa BYD passou a Tesla e virou a maior vendedora de carros elétricos do mundo num trimestre."
+   - "Em 2024, Honda e Nissan anunciaram estudos de fusão, mas a negociação foi encerrada no início de 2025."
+   - _tela:_ **mapa animado** da Ásia com logos genéricos em Japão, Coreia e China. Fala 2: duas engrenagens se aproximam e se afastam.
+3. **abc-paulista**
+   - "O ABC paulista, na Grande São Paulo, foi o berço da indústria automobilística a partir dos anos 1950. Nas reestruturações recentes, montadoras fecharam ou mudaram fábricas da região, como a Toyota em São Bernardo do Campo. ⚖️"
+   - _tela:_ **linha do tempo** 1950 (primeiras fábricas) → hoje (fábricas fechando), com o mapa do ABC.
+4. **embraer-aviacao**
+   - "A Embraer, de São José dos Campos, vende jatos comerciais, executivos e militares para companhias de vários países, como o cargueiro militar C-390, comprado por países da Europa e da Ásia. ⚖️"
+   - _tela:_ **mapa animado** do mundo com rotas saindo de São José dos Campos para os países compradores.
+5. **defesa**
+   - "A Avibras, fabricante brasileira de foguetes e sistemas de defesa, entrou em crise e em recuperação judicial. Entre 2024 e 2026, grupos privados negociaram a compra da empresa. ⚖️"
+   - _tela:_ **fluxograma**: crise → recuperação judicial → proposta de compra, com o ícone de um foguete.
+6. **banco-master**
+   - "Em novembro de 2025, o Banco Central decretou a liquidação do Banco Master, do empresário Daniel Vorcaro. Antes, o BRB, o Banco de Brasília, tinha tentado comprar o Master, e o Banco Central vetou o negócio. O caso virou alvo da Polícia Federal e do Congresso."
+   - "Liquidação extrajudicial é quando o Banco Central fecha um banco sem condições de continuar e nomeia um liquidante para pagar os credores."
+   - _tela:_ **linha do tempo**: tentativa de compra pelo BRB → veto do BC → liquidação em novembro de 2025 → investigações. Fala 2: **fluxograma** BC → liquidante → credores.
+
+**Resumo:** "VW alemã, Toyota japonesa, BYD chinesa" · "ABC: berço das montadoras" · "Master liquidado pelo BC em 2025".
+
+> Questões-alvo: 4fb58910-4b99-5e2a-8164-7963effca971, b75b5bda-1c26-5817-8639-6321544c4099, fa7a3c6a-4919-5b77-b05d-04e47870e8ca, 376d37ad-42e8-5e17-af70-2612f0309fba, bf836c3f-b174-5c51-ad47-c078a3291159, dd2479ee-bc45-5992-830b-3e02303ccbac, e420971f-2882-548a-b453-8b5d0fd09c5a
+> Fonte: Banco Central (bcb.gov.br, liquidação do Banco Master, 18/11/2025); cnnbrasil.com.br e istoedinheiro.com.br (caso Master, consultados em 08/12/2026); Agência Brasil (investimento da Volkswagen, fevereiro de 2024). ⚖️ Compradora da Avibras, fábrica da Toyota no ABC e os países dos negócios da Embraer em 2025 (Malásia e Japão, segundo a questão 376d37ad): conferir em fonte oficial antes de gravar.
+
+---
+
+## VA-2534 · Pontos que mais caem: Política e economia 6 (Poderes, mandatos e G20)
+`pontos-politica-economia-6` · Política e economia · 7 questões · lote 0
+<!-- fila n=335 -->
+
+0. **abertura**
+   - "Como funcionam os Poderes e quem ocupou cargos-chave. Seis pontos."
+   - _tela:_ **cartões** com os seis tópicos sobre a silhueta da Praça dos Três Poderes.
+1. **tres-poderes-tse**
+   - "Executivo governa, com o presidente e os ministros, inclusive o da Defesa. Legislativo faz as leis. Judiciário julga. As eleições são organizadas pela Justiça Eleitoral, cujo órgão máximo é o Tribunal Superior Eleitoral, o TSE, que faz parte do Judiciário."
+   - _tela:_ **pirâmide e níveis** com três colunas; o TSE aparece dentro da coluna do Judiciário com uma urna eletrônica.
+2. **inelegibilidade**
+   - "Em junho de 2023, o TSE declarou o ex-presidente Jair Bolsonaro inelegível por oito anos, por abuso de poder político e uso indevido dos meios de comunicação."
+   - _tela:_ **linha do tempo** "junho de 2023" com uma barra de oito anos se estendendo à frente.
+3. **perda-de-mandato**
+   - "Um parlamentar pode perder o mandato de dois jeitos: pela própria Casa, por quebra de decoro, depois de passar pelo Conselho de Ética e pelo plenário; ou pela Justiça Eleitoral, quando o registro ou a eleição são anulados."
+   - _tela:_ **fluxograma** com dois caminhos: Conselho de Ética → plenário → cassação; Justiça Eleitoral → decisão → perda do mandato. Ao lado, **cartão de lei** "CF, art. 55".
+4. **camara**
+   - "Arthur Lira, de Alagoas, presidiu a Câmara dos Deputados de 2021 a 2025. Em fevereiro de 2025, Hugo Motta, da Paraíba, assumiu."
+   - _tela:_ **linha do tempo** da presidência da Câmara com os dois nomes e o mapa do Nordeste marcando os estados.
+5. **g20**
+   - "O G20 reúne as maiores economias do mundo, e a presidência roda a cada ano. A Índia presidiu em 2023 e passou ao Brasil, que presidiu em 2024 e fez a cúpula no Rio de Janeiro. Depois vieram a África do Sul, em 2025, e os Estados Unidos, em 2026."
+   - _tela:_ **linha do tempo** em roda com as bandeiras: Índia → Brasil → África do Sul → EUA.
+6. **justica-e-cooperacao**
+   - "José Gregori, defensor dos direitos humanos na ditadura e ministro da Justiça no governo Fernando Henrique, morreu em 2023, aos 92 anos. E em novembro de 2023, o Brasil sediou a assinatura do Tratado de Brasília, que criou a Ameripol, a comunidade das polícias das Américas, para cooperação contra o crime."
+   - _tela:_ **cartão** com a balança da Justiça e "1931–2023". Fala 2: **mapa animado** das Américas com distintivos se ligando por linhas.
+
+**Resumo:** "TSE é Judiciário" · "Cassação: Casa ou Justiça Eleitoral" · "G20: Índia → Brasil → África do Sul".
+
+> Questões-alvo: 01c5a1d2-7174-5c58-a39b-aab8a7e49934, 0783c3ee-b205-54f3-9d1a-ff3dcc9f6e87, 14f5143c-a4f3-52d1-aa99-52a3b5914739, 5e58d391-3028-508b-bb98-7b18214276c4, 745fb5ad-645a-521c-ac26-dd708167b276, ad3d0388-1f8f-57de-a94c-0c161d33a475, f823dbef-5133-5bb4-9ff4-ad91188e8f08
+> Fonte: Constituição Federal, arts. 2º, 55 e 118 a 121 (planalto.gov.br); TSE (tse.jus.br, julgamento de 30/06/2023); Câmara dos Deputados (camara.leg.br, presidentes); gov.br/mre (presidências do G20); gov.br/mj (Tratado de Brasília e Ameripol, novembro de 2023).
+
+---
+
+## VA-2535 · Pontos que mais caem: Política e economia 8 (governos, obras e trabalho)
+`pontos-politica-economia-8` · Política e economia · 7 questões · lote 0
+<!-- fila n=336 -->
+
+0. **abertura**
+   - "Quem governa, quem paga a obra, quem fiscaliza e o debate da escala de trabalho. Seis pontos."
+   - _tela:_ **cartões** com os seis tópicos.
+1. **governo-parana**
+   - "O governador do Paraná eleito em 2018 e reeleito em 2022 é Carlos Massa Júnior, o Ratinho Júnior. O vice é Darci Piana. O mandato vai até o fim de 2026."
+   - _tela:_ **mapa animado** do Paraná com o Palácio Iguaçu e a **linha do tempo** 2019 → 2026 com os dois mandatos.
+2. **eleicao-2022**
+   - "Na política nacional, a socióloga Rosângela da Silva, a Janja, é a primeira-dama desde 2023. Simone Tebet foi candidata a presidente em 2022, ficou em terceiro e depois virou ministra do Planejamento."
+   - _tela:_ **cartões** que viram: nome na frente, cargo no verso.
+3. **escandalos-rj**
+   - "No Rio de Janeiro, em 2022, o caso da 'folha secreta' da Fundação Ceperj investigou pagamentos em dinheiro a pessoas sem função comprovada, os chamados funcionários fantasmas, no governo de Cláudio Castro. ⚖️"
+   - _tela:_ **fluxograma**: folha de pagamento paralela → saque em dinheiro → funcionário fantasma, com uma pasta carimbada "investigação".
+4. **financia-fiscaliza**
+   - "Numa obra federal, cada órgão tem um papel. O BNDES e a Caixa financiam, emprestando dinheiro. O Tribunal de Contas da União, o TCU, fiscaliza como o dinheiro público é gasto. E a CGU faz o controle interno do governo."
+   - _tela:_ **tabela comparativa**: órgão × papel (financia ou fiscaliza), com um cofre para BNDES e Caixa e uma lupa para TCU e CGU.
+5. **infraestrutura**
+   - "Entre as grandes obras de logística estão ferrovias para levar grãos aos portos, como a Transnordestina e a Ferrogrão, e a ampliação de portos e rodovias. ⚖️"
+   - _tela:_ **mapa animado** do Brasil com trilhos sendo desenhados do interior até o litoral.
+6. **escala-6x1**
+   - "No trabalho, cresceu o debate sobre a escala 6 por 1: seis dias de trabalho para um de folga. Uma proposta de emenda à Constituição, a PEC da escala 6x1, propõe reduzir a jornada e acabar com essa escala. ⚖️"
+   - "Não confunda com a PEC das Domésticas, de 2013, que deu direitos trabalhistas às empregadas domésticas, nem com a PEC do Teto de Gastos, de 2016."
+   - _tela:_ **calendário** de uma semana com seis dias cinza e um verde; depois a proposta muda a proporção. Fala 2: **linha do tempo** com as outras PECs e seus anos.
+
+**Resumo:** "Paraná: Ratinho Jr. e Darci Piana" · "BNDES financia, TCU fiscaliza" · "6x1: seis dias por um de folga".
+
+> Questões-alvo: 2d3289ab-92c9-5576-8a60-f069c9f5799c, bac96547-745e-5eb7-9c83-66a431c2652c, 0aa433b5-407e-5120-9f3e-3147058de3dc, 150a839b-b29a-5904-9461-442bf818ebb0, 45dbdfe5-fabc-50d2-90b5-e36936eac668, 54ae72d1-8bb8-5ad5-9d83-7446fbbe330e, cd4f1db5-77b0-5283-8783-ea7575363776
+> Fonte: TSE (resultado de 2022); Constituição Federal, arts. 70 e 71 (TCU); EC 72/2013 e EC 95/2016 (planalto.gov.br); Câmara dos Deputados (camara.leg.br, tramitação da PEC sobre a escala 6x1). ⚖️ Situação atual da PEC 6x1, das ferrovias citadas e do caso Ceperj antes de gravar.
+
+---
+
+## VA-2536 · Pontos que mais caem: tropeirismo, datas cívicas e festas
+`pontos-realidade-municipal-1` · Realidade municipal · 7 questões · lote 0
+<!-- fila n=337 -->
+
+0. **abertura**
+   - "Muita cidade do Paraná nasceu de um pouso de tropeiros. Três pontos que servem para a história de qualquer município."
+   - _tela:_ **mapa animado** do Paraná com uma tropa de mulas atravessando de sul a norte.
+1. **tropeirismo**
+   - "Tropeirismo foi o ciclo em que tropeiros levavam gado e mulas do Rio Grande do Sul até a feira de Sorocaba, em São Paulo, nos séculos 18 e 19. O caminho principal era o Caminho de Viamão, que cortava os Campos Gerais."
+   - "Onde as tropas paravam para descansar, os pousos, surgiram vilas que viraram cidades, como Castro, Lapa, Palmeira e Ponta Grossa."
+   - _tela:_ **mapa animado** com a linha do Caminho de Viamão do RS a Sorocaba. Fala 2: pontos de pouso viram pequenas casas e depois cidades ao longo da linha.
+2. **bandeirantes-x-tropeiros**
+   - "Não confunda com os bandeirantes. Bandeirantes, como Fernão Dias, Raposo Tavares e Borba Gato, saíam de São Paulo nos séculos 17 e 18 para caçar indígenas e procurar ouro. Tropeiros eram comerciantes de animais."
+   - _tela:_ **tabela comparativa** A × B: bandeirante (século 17, ouro e captura, sertão) × tropeiro (séculos 18 e 19, gado e mulas, caminho para Sorocaba).
+3. **datas-civicas**
+   - "Muitas ruas têm nome de data cívica. 7 de Setembro: Independência, 1822. 15 de Novembro: Proclamação da República, 1889. 21 de Abril: Tiradentes. 22 de Abril: chegada dos portugueses, 1500."
+   - _tela:_ **linha do tempo** com placas de rua: "Av. 7 de Setembro", "Rua 15 de Novembro", cada uma ligada ao evento.
+4. **festas**
+   - "Para separar festa religiosa de evento cultural: romaria, procissão e festa de padroeiro são religiosas e homenageiam um santo. Festival de música, feira agropecuária e caminhada na natureza são eventos culturais ou econômicos."
+   - "Muitas cidades do interior fazem a Festa do Colono e do Motorista, em julho, que homenageia quem trabalha no campo e nas estradas. O Dia do Colono e o Dia do Motorista são 25 de julho."
+   - _tela:_ **classificação em caixas**: "religiosa" (romaria, procissão, padroeiro) × "cultural ou econômica" (festival, feira, caminhada). Fala 2: **cartão** "25 de julho" com um trator e um caminhão.
+
+**Resumo:** "Pouso de tropeiro virou cidade" · "Bandeirante buscava ouro; tropeiro levava mulas" · "Romaria é religiosa".
+
+> Questões-alvo (conceito): ba68a8bc-bab6-548b-988b-e6df84453c54, 0fd1d39c-179d-5631-8892-c4289b272ae1. As demais são fatos de um município e estão em [Fora de vídeo](#fora-de-vídeo).
+> Fonte: Museu Paranaense e SEED-PR (Dia a Dia Educação: tropeirismo e Caminho de Viamão); Lei 662/1949 e Lei 10.607/2002 (feriados nacionais); Lei 5.496/1968 ⚖️ (Dia do Colono, 25 de julho).
+
+---
+
+## VA-2537 · Pontos que mais caem: relevo, rodovias, terras indígenas e unidades de conservação do Paraná
+`pontos-realidade-municipal-3` · Realidade municipal · 7 questões · lote 0
+<!-- fila n=338 -->
+
+0. **abertura**
+   - "Quatro pontos do Paraná que aparecem em provas de cidades do Centro-Sul."
+   - _tela:_ **mapa animado** do Paraná com o Centro-Sul destacado.
+1. **degraus-e-serras**
+   - "O Paraná sobe em degraus de leste a oeste. Entre o segundo e o terceiro planalto há uma escarpa, a Serra Geral, que no centro-sul do estado se chama Serra da Esperança. ⚖️"
+   - "Para eliminar alternativas: Mantiqueira e Caparaó ficam no Sudeste, o Espinhaço em Minas e na Bahia, e o Rio do Rastro em Santa Catarina."
+   - _tela:_ **corte de relevo** em degraus com a escarpa entre o 2º e o 3º planalto acendendo e o nome "Serra da Esperança". Fala 2: **mapa animado** do Brasil com as outras serras em seus estados.
+2. **tipos-de-unidade**
+   - "Nas unidades de proteção integral, a natureza fica protegida e só se permite uso indireto, como turismo e pesquisa. São cinco tipos: estação ecológica, reserva biológica, parque, monumento natural e refúgio de vida silvestre."
+   - "O monumento natural protege um lugar raro ou de grande beleza, como uma cachoeira ou uma formação de pedra."
+   - _tela:_ **classificação em caixas** com as cinco caixas da proteção integral; uma cachoeira cai na caixa "monumento natural".
+3. **terras-indigenas**
+   - "A maior terra indígena do Paraná é a de Rio das Cobras, no centro-oeste, com aldeias Kaingang e Guarani. Uma terra indígena pode ocupar parte de mais de um município. ⚖️"
+   - _tela:_ **mapa animado** do Paraná com a área de Rio das Cobras e linhas de divisa municipal cortando-a.
+4. **concessoes**
+   - "As rodovias do Paraná passaram por novas concessões a partir de 2023, divididas em lotes, cada um com uma concessionária e novas praças de pedágio. ⚖️"
+   - _tela:_ **mapa animado** com as rodovias pintadas por lote e ícones de praça de pedágio.
+
+**Resumo:** "Serra da Esperança: entre o 2º e o 3º planalto" · "Monumento natural é proteção integral" · "Rio das Cobras: maior TI do Paraná".
+
+> Questões-alvo (conceito): be7749e6-9b53-5eaa-ad10-e493a73bca1f, e47caf57-cc83-53c6-aef6-cacf9412b399. As demais estão em [Fora de vídeo](#fora-de-vídeo).
+> Fonte: Lei 9.985/2000 (SNUC), art. 8º; MINEROPAR/ITCG (relevo do Paraná); FUNAI (gov.br/funai, Terra Indígena Rio das Cobras); ANTT (gov.br/antt, novas concessões do Paraná). ⚖️ Lotes, concessionárias atuais e a TI como "a maior do estado".
+
+---
+
+## VA-2538 · Pontos que mais caem: direitos e deveres do servidor no estatuto
+`pontos-realidade-municipal-8` · Realidade municipal · 7 questões · lote 0
+<!-- fila n=339 -->
+
+0. **abertura**
+   - "Todo município tem um estatuto do servidor. Os números mudam de cidade para cidade, mas a lógica é a mesma. Seis pontos, com a regra federal como referência."
+   - _tela:_ **cartão** "Estatuto do servidor" e um selo: "confira os números do seu município".
+1. **provimento-vacancia**
+   - "Provimento é como alguém entra ou volta ao cargo: nomeação, reintegração, reversão, aproveitamento, recondução, readaptação. Vacância é como o cargo fica vago: exoneração, demissão, aposentadoria, falecimento, promoção."
+   - "E o recém-nomeado passa pelo estágio probatório: três anos de avaliação antes da estabilidade."
+   - _tela:_ **tabela comparativa** A × B: "entra no cargo" × "cargo fica vago", com setas de entrada e saída. Fala 2: **linha do tempo** de 3 anos com "estágio probatório → estável".
+2. **abandono**
+   - "Faltar mais de 30 dias seguidos, sem justificativa, é abandono de cargo. A pena é a demissão, depois de processo administrativo."
+   - _tela:_ **calendário** com 30 dias riscados em vermelho e o carimbo "abandono de cargo · demissão".
+3. **licenca-gestante**
+   - "A Constituição garante à gestante licença de 120 dias, sem prejuízo do salário. Muitos entes ampliam para 180 dias."
+   - _tela:_ **contador** 120 dias com uma extensão tracejada até 180, marcada "pode ampliar".
+4. **luto-nojo**
+   - "Na morte de parente próximo, o servidor tem a licença por luto, chamada de 'nojo'. Na lei federal são 8 dias; os estatutos municipais fixam o próprio prazo. ⚖️"
+   - _tela:_ **cartão** com "nojo = luto" e um calendário com o número em branco preenchido pelo estatuto.
+5. **licenca-premio**
+   - "Licença-prêmio é um afastamento remunerado, geralmente de três meses, concedido a cada período de anos de serviço, como cinco anos. Ela foi extinta na lei federal, mas continua em muitos estatutos municipais."
+   - _tela:_ **linha do tempo** com blocos de cinco anos e um prêmio de 3 meses ao fim de cada bloco.
+6. **adicionais**
+   - "Adicional de insalubridade paga o trabalho que expõe a saúde a agentes nocivos, como ruído, produto químico ou material biológico. Periculosidade é risco de vida, como inflamáveis e eletricidade. E o adicional noturno é para quem trabalha à noite."
+   - _tela:_ **classificação em caixas**: insalubridade (saúde: frasco químico, vírus), periculosidade (vida: chama, raio), noturno (lua).
+
+**Resumo:** "Provimento entra, vacância sai" · "30 dias de falta: abandono" · "Insalubridade é risco à saúde".
+
+> Questões-alvo: 1a1dc53d-4a72-504c-a8ee-271f14c0651b, 1d80c7dc-6db2-5227-8a67-46244b796152, 2d1bb35a-4788-5758-94d6-56c498180013, 223a83a1-d5f7-5e93-a1df-1cbaaec8d641, 04799d2d-c5c7-594e-82ff-ce73fb3016cc, c34c5b1c-18d6-5dec-a2b0-8318bd7e19f8, d5704640-5739-5f1b-b1e4-f5110e40fed4
+> Fonte: Constituição Federal, arts. 7º, XVIII, 39, § 3º e 41 (planalto.gov.br); Lei 8.112/1990, arts. 8º, 33, 97, 132, II, 138 e 207 (planalto.gov.br). Os prazos municipais das questões vêm das leis de cada cidade (ver [Fora de vídeo](#fora-de-vídeo)).
+
+---
+
+## VA-2539 · Pontos que mais caem: estágio probatório, campo, culinária e desastres
+`pontos-realidade-municipal-9` · Realidade municipal · 7 questões · lote 0
+<!-- fila n=340 -->
+
+0. **abertura**
+   - "Cinco pontos que misturam o estatuto do servidor com a vida no interior do Paraná."
+   - _tela:_ **cartões** com os cinco tópicos.
+1. **estagio-probatorio**
+   - "O estágio probatório dura três anos e avalia assiduidade, disciplina, iniciativa, produtividade e responsabilidade. Ele fica suspenso, ou seja, o relógio para, em alguns afastamentos, como licença para cuidar de pessoa doente da família ou para atividade política, e volta a contar no retorno."
+   - _tela:_ **linha do tempo** de três anos com um cronômetro que pausa durante um bloco cinza "afastamento" e retoma depois. ⚖️ "confira a lista do seu estatuto".
+2. **criacoes**
+   - "Cada criação tem um nome terminado em 'cultura'. Peixes: piscicultura. Abelhas: apicultura. Aves: avicultura. Porcos: suinocultura. Bois: bovinocultura. No oeste e no sudoeste do Paraná, a piscicultura de tilápia cresceu muito."
+   - _tela:_ **tabela** animal × nome, com o ícone de cada bicho; a linha da tilápia acende sobre o mapa do oeste do Paraná.
+3. **arvores-mata-atlantica**
+   - "Na Mata Atlântica, algumas árvores ficam gigantes e centenárias: figueiras, perobas, jequitibás e a araucária, símbolo do Paraná. Uma árvore assim vira patrimônio porque sobreviveu ao desmatamento."
+   - _tela:_ **classificação em caixas**: "árvores nativas gigantes" (figueira, peroba, jequitibá, araucária) × "frutíferas de quintal" (laranjeira, goiabeira, pitangueira).
+4. **pratos-tipicos**
+   - "Para ligar prato e lugar, pense na região e nos imigrantes. Barreado: litoral do Paraná. Acarajé: Bahia. Pato no tucupi: Pará. Bolo de rolo: Pernambuco. Pratos poloneses e ucranianos, como o pierogi, são comuns no Centro-Sul do Paraná; os italianos, como a polenta e as massas, no oeste e no sudoeste."
+   - _tela:_ **mapa animado** do Brasil com pratos pousando em cada estado; depois um zoom no Paraná com bandeiras de imigração por região.
+5. **desastres**
+   - "No Brasil, os desastres naturais mais comuns são enchentes, deslizamentos, estiagens e vendavais, que destelham casas e derrubam árvores, além de granizo no Sul. Terremotos fortes, tsunamis e tufões não fazem parte da nossa realidade."
+   - _tela:_ **classificação em caixas**: "acontece no Brasil" (enchente, deslizamento, seca, vendaval, granizo) × "não é da nossa realidade" (tsunami, terremoto forte, tufão).
+
+**Resumo:** "Probatório: 3 anos, pausa em afastamentos" · "Peixe = piscicultura" · "Prato típico segue região e imigração".
+
+> Questões-alvo (conceito): 269f91e4-6132-56d7-8b22-45ad7c8e1685, 0b890409-3754-59a8-aa33-ea101458c143. As demais estão em [Fora de vídeo](#fora-de-vídeo).
+> Fonte: Lei 8.112/1990, art. 20, §§ 1º e 5º (planalto.gov.br); Atlas Brasileiro de Desastres Naturais (gov.br/mdr, Defesa Civil); IDR-Paraná (piscicultura no oeste e sudoeste).
+
+---
+
+## VA-2540 · Pontos que mais caem: Sintaxe 1 (sujeito, predicado e período)
+`pontos-sintaxe-1` · Sintaxe · 7 questões · lote 0
+<!-- fila n=341 -->
+
+0. **abertura**
+   - "Sintaxe é a função de cada palavra na frase. Quatro pontos que resolvem a maioria das questões."
+   - _tela:_ **cartão** com uma frase desmontada em blocos coloridos.
+1. **sujeito-e-predicado**
+   - "Para achar o sujeito, pergunte ao verbo: quem? 'As crianças da vila brincaram no parque.' Quem brincou? As crianças da vila: sujeito simples, um só núcleo, 'crianças'. Todo o resto é o predicado."
+   - "Se o verbo indica ação, o predicado é verbal. Se liga o sujeito a uma qualidade, com 'ser', 'estar', 'parecer', é nominal: 'as crianças estavam felizes'."
+   - _tela:_ **classificação em caixas**: sujeito (azul) × predicado (verde), com a frase-exemplo se dividindo. Fala 2: **tabela comparativa** verbal × nominal, com o verbo de ligação piscando.
+2. **objeto**
+   - "Objeto completa o verbo. Sem preposição, é direto: 'comprei pão'. Com preposição exigida pelo verbo, é indireto: 'gosto de pão'. E um verbo no infinitivo pode ser sujeito: 'Correr faz bem'. O que faz bem? Correr."
+   - _tela:_ **fluxograma**: verbo → precisa de complemento? → com preposição (indireto) ou sem (direto). Fala 2: "Correr" ganha a etiqueta "sujeito".
+3. **aposto-e-adjetiva**
+   - "Aposto explica um nome e vem entre vírgulas: 'Curitiba, capital do Paraná, é fria'. Oração adjetiva começa com 'que' e se refere a um nome antes: 'o livro que comprei'. O 'que' retoma a palavra anterior."
+   - _tela:_ **cartões**: o aposto se encaixa entre duas vírgulas; depois uma seta sai do "que" e aponta para "livro".
+4. **conectivos-e-adverbios**
+   - "Cada conectivo tem um sentido. 'Embora' é concessão: uma ideia contrária que não impede a outra. 'Pois' e 'porque', explicação ou causa. 'Não só… mas também', adição. E palavras como 'aqui', 'aí' e 'lá' são advérbios de lugar."
+   - _tela:_ **tabela comparativa** conectivo × sentido × exemplo inventado, montada linha a linha; ao fim, um mapa com "aqui, aí, lá".
+
+**Resumo:** "Sujeito: pergunte quem ao verbo" · "Embora = concessão" · "Aposto entre vírgulas explica o nome".
+
+> Questões-alvo: 0075c138-fac1-55d0-8ad6-729941d2dfcf, 0c67c726-2043-5bde-8299-481434ed9ddb, 2baf7ee3-97d1-5413-8743-9d5bb142d494, 6b8cef9f-67b1-58a4-ac38-74faf9efa2f9, 742124d3-1af2-5b54-b733-22250e8dba33, c310c716-7f42-57f8-be0e-1eca1106d718, 48c9c0e4-7931-527e-a1e2-3031bb09c9d7
+> Fonte: BECHARA, *Moderna Gramática Portuguesa*; CUNHA e CINTRA, *Nova Gramática do Português Contemporâneo*; Nomenclatura Gramatical Brasileira (Portaria MEC 36/1959).
+
+---
