@@ -349,3 +349,670 @@ Itens da fila `docs/plano-conteudo/fila-videos.json` com área "Saúde" e tipo `
 **Questões-alvo:** c3391fd5-2246-5070-9822-a28cb64f0a88 · b8dd02f6-e68b-57b0-afb0-30d46111ff65 · bc05c827-a000-5d77-bd9f-a568e1620cc4 · e540a9a9-2501-58c6-850f-6a1814a13d59 · f28a536b-f6e8-5104-a2ec-b34bac7b317e · 42636578-792e-5f44-a6a1-0a4e637b6143 · cd3ce3e6-b0ec-5816-9491-cc38740ea668
 
 > Fonte: *Caderneta da Criança*, MS, 2024 (marcos do desenvolvimento; gov.br/saude); Caderno de Atenção Básica nº 33, 2012; Manual MSD (cardiopatias congênitas, desnutrição). ⚖️ As idades dos marcos variam entre fontes: usar as da Caderneta da Criança vigente.
+
+---
+
+## VA-1311 · Pontos que mais caem: documentos, prematuro, respiração e rins da criança
+`pontos-saude-crianca-1` · Saúde da criança · 6 questões · fila nº 441
+<!-- fila n=441 -->
+
+1. **abertura**
+   - "Seis pontos da criança: o primeiro documento, a idade corrigida, a respiração normal, a mão-pé-boca e duas doenças do rim."
+   - _tela:_ [classificação em caixas] maternidade, calendário, pulmão, mão, rim e rim de novo em seis caixas.
+2. **dnv**
+   - "Quem nasce no hospital sai com a Declaração de Nascido Vivo, a DNV, emitida pelo próprio estabelecimento. Com ela, a família vai ao cartório fazer o registro civil e tirar a certidão de nascimento, de graça."
+   - _tela:_ [fluxograma] maternidade → DNV → cartório → certidão.
+3. **idade-corrigida**
+   - "Prematuro é quem nasce antes de 37 semanas. Para avaliar o crescimento e o desenvolvimento, usa-se a idade corrigida: desconta da idade as semanas que faltaram para chegar a 40."
+   - "Ela é usada nos primeiros anos, até a criança alcançar as outras."
+   - _tela:_ [contador] "idade − (40 − semanas ao nascer)" com um exemplo: 6 meses, nasceu com 32 semanas → 4 meses. ⚖️
+4. **respiracao**
+   - "Criança respira mais rápido que adulto, e o normal cai com a idade. Respiração rápida é 60 ou mais no menor de 2 meses, 50 ou mais de 2 a 11 meses e 40 ou mais de 1 a 4 anos."
+   - _tela:_ [tabela comparativa] três faixas de idade com o limite em respirações por minuto.
+5. **mao-pe-boca**
+   - "A doença mão-pé-boca é causada por vírus, os enterovírus, como o Coxsackie. Pega pelas fezes e pela saliva, e dá febre, aftas e bolinhas nas mãos e nos pés."
+   - _tela:_ [cartão de lei] mão, pé e boca com bolinhas; rótulo *vírus*.
+6. **rins**
+   - "Síndrome hemolítico-urêmica tem uma tríade: anemia por quebra de hemácias, plaquetas baixas e lesão do rim. Na criança, costuma vir depois de diarreia com sangue por E. coli produtora de toxina."
+   - "Já a síndrome nefrótica é perda grande de proteína na urina, albumina baixa no sangue e inchaço. Na criança, a causa mais comum é a lesão mínima, mais em meninos de 2 a 6 anos."
+   - _tela:_ [tabela comparativa] hemolítico-urêmica: hemácia quebrada + plaqueta baixa + rim × nefrótica: proteína na urina + albumina baixa + inchaço.
+
+**Resumo:** "DNV vem da maternidade; certidão, do cartório" · "Idade corrigida desconta o que faltou para 40 semanas" · "Nefrótica: proteína na urina e inchaço".
+
+**Questões-alvo:** 8bbe3f1b-d443-5da6-a5b2-720b98cd2381 · 930224f9-30fe-581d-ab32-196d0f9b190d · 323d1a5b-5fe1-56f8-b186-aa23e15f2fb9 · b5e90e3c-98c2-5bc0-a4db-7b5022bcfb1a · 01c34f7a-e007-59ce-b919-f4bfcc2f93d2 · c3462ac5-c1e4-5d0c-9ede-7e0323df8bfb
+
+> Fonte: Lei 12.662/2012 (DNV) e Lei 6.015/1973, art. 30 (gratuidade do registro; planalto.gov.br); MS, *Atenção à saúde do recém-nascido*, vol. 4, e *Caderneta da Criança*, 2024 (idade corrigida); AIDPI Criança, 2017 (respiração rápida). ⚖️ Até que idade se corrige: a Caderneta fala em até 2 anos; conferir.
+
+---
+
+## VA-1312 · Pontos que mais caem: hepatites, cirrose e fígado gorduroso
+`pontos-clinica-medica-18` · Clínica médica · 11 questões · fila nº 442
+<!-- fila n=442 -->
+
+1. **abertura**
+   - "Clínica médica em cinco pontos: diagnóstico diferencial e embolia, os tipos de hepatite, a sorologia da hepatite B, a cirrose e o fígado gorduroso."
+   - _tela:_ [classificação em caixas] fígado no centro e cinco cartões.
+2. **diferencial-embolia**
+   - "Diagnóstico diferencial é ir descartando as doenças parecidas até sobrar a certa."
+   - "E embolia é algo que viaja no sangue e entope um vaso. Pode ser coágulo, gordura, ar ou líquido amniótico."
+   - _tela:_ [classificação em caixas] vaso entupido por quatro êmbolos diferentes: coágulo · gordura · bolha de ar · líquido amniótico.
+3. **tipos-hepatite**
+   - "Hepatite é inflamação do fígado. Pode ser viral, de A a E, alcoólica, por remédio, a medicamentosa, ou autoimune, quando o corpo ataca o próprio fígado."
+   - "Na hepatite C, o tratamento hoje é por comprimidos, os antivirais de ação direta, por algumas semanas, e cura a maioria."
+   - _tela:_ [tabela comparativa] causas da hepatite em quatro linhas, com ícone de vírus, copo, comprimido e escudo virado. ⚖️
+4. **sorologia-b**
+   - "Sorologia da hepatite B, letra por letra. HBsAg positivo: o vírus está lá. Anti-HBs: proteção, por vacina ou por cura. Anti-HBc: a pessoa já teve contato com o vírus. HBeAg: o vírus está se multiplicando."
+   - "Vacinado tem só anti-HBs. Curado tem anti-HBc e anti-HBs. HBsAg por mais de seis meses é hepatite B crônica."
+   - _tela:_ [tabela comparativa] marcadores nas linhas e três colunas: vacinado · curado · crônico, com ✓ acendendo.
+5. **cirrose**
+   - "Cirrose é o fígado trocando o tecido normal por cicatriz e nódulos, depois de anos de agressão. As causas mais comuns são álcool, hepatites B e C e gordura no fígado. Há também as raras: hemocromatose, doença de Wilson, alfa-1 antitripsina e colangite."
+   - "Cirrose sem causa achada é a criptogênica. A gravidade se mede pelo Child-Pugh; a fila do transplante, pelo MELD."
+   - _tela:_ [cartão de lei] fígado liso virando nodular; dois selos: Child-Pugh = gravidade · MELD = fila.
+6. **esteatose**
+   - "Esteatose é gordura no fígado. Álcool causa, mas não é a única causa: hoje a principal é a metabólica, de obesidade, diabetes e gordura alta no sangue."
+   - "No começo não dá sintoma. O tratamento é perder peso aos poucos e fazer exercício, e o escore FIB-4 ajuda a ver quem precisa de exame de fibrose."
+   - _tela:_ [fluxograma] fígado gordo → inflamação → fibrose → cirrose, com a seta voltando por "perder peso".
+
+**Resumo:** "HBsAg: vírus presente · anti-HBs: protegido" · "Child-Pugh mede gravidade; MELD, a fila" · "Esteatose não é só álcool".
+
+**Questões-alvo:** ab460d74-328f-5c40-97bb-33593c810d6a · 2df431b5-a184-503d-902f-95422f6a60ec · b07c10bd-4fca-5a79-b86c-c4c45ec4609a · 1dd59bf2-d382-58cd-bea5-cc2815402a9b · 7344c63b-1daf-5017-b5e7-c1e905ebc24a · 7ff277e2-6b73-5fcf-a885-067fc1abc49a · fc0382a2-0697-52cd-8b9b-ceadf25decc8 · 0ec9b394-34a4-54e9-a99c-4dbcdcc28703 · 218ab5de-e00f-565a-b337-b07f439aeac4 · 3b692614-0635-59fa-8609-f2a5ece65de1 · fcbc328e-dbe4-51a8-8e3e-59ca9b1922f6
+
+> Fonte: MS, PCDT Hepatite B e coinfecções, 2023, e PCDT Hepatite C e coinfecções, 2019 (gov.br/aids); *Manual técnico para o diagnóstico das hepatites virais*, 2018 (bvsms). ⚖️ Esquema e duração do tratamento da hepatite C mudam por situação clínica: o vídeo não cita duração.
+
+---
+
+## VA-1313 · Pontos que mais caem: prevenção, alimentação, estilo de vida e mudança de hábito
+`pontos-promocao-saude-1` · Promoção da saúde · 7 questões · fila nº 447
+<!-- fila n=447 -->
+
+1. **abertura**
+   - "Promoção da saúde em cinco pontos: prevenir × curar, check-up, alimentação como direito, estilo de vida e os estágios da mudança."
+   - _tela:_ [classificação em caixas] coração com cinco folhas em volta.
+2. **preventiva**
+   - "A medicina preventiva age antes da doença: vacina, exame periódico, educação em saúde. A curativa age depois, quando a doença já chegou."
+   - "O check-up é a avaliação de rotina, com exames escolhidos pela idade, pelo sexo e pela história da pessoa e da família."
+   - _tela:_ [tabela comparativa] antes da doença (escudo) × depois da doença (curativo).
+3. **pnan**
+   - "Pela Política Nacional de Alimentação e Nutrição, alimentação adequada é um direito humano. Ela respeita o lado biológico e o social, a cultura de cada um, é acessível, variada, segura e sustentável."
+   - _tela:_ [cartão de lei] prato colorido cercado pelas palavras *biológico · social · cultural · acessível · sustentável*.
+4. **estilo**
+   - "Fatores modificáveis do estilo de vida são os que dá para mudar: fumo, álcool em excesso, sedentarismo, má alimentação, estresse. Idade e genética não mudam."
+   - "Qualidade de vida é visão holística: a pessoa percebe seu bem-estar pela saúde, mas também pela família, pelo trabalho, pela cultura e pelo ambiente."
+   - _tela:_ [tabela comparativa] modificáveis (cigarro, copo, sofá) × não modificáveis (idade, DNA).
+5. **adolescente**
+   - "Com adolescentes, o foco é a decisão consciente: a primeira relação acontece quando a pessoa se sente preparada, sem pressão de amigos. E a camisinha previne gravidez e também infecções sexualmente transmissíveis."
+   - _tela:_ [classificação em caixas] três cartões: escolha própria · sem pressão · camisinha = gravidez + IST.
+6. **transteorico**
+   - "O modelo transteórico diz que a mudança de hábito tem cinco estágios, em ordem: pré-contemplação, quando nem pensa em mudar; contemplação, quando pensa; preparação, quando se organiza; ação, quando muda; e manutenção, quando sustenta."
+   - _tela:_ [linha do tempo] escada de cinco degraus com os nomes subindo; uma seta de recaída volta para baixo.
+
+**Resumo:** "Preventiva antes, curativa depois" · "Alimentação adequada é direito" · "Pré-contemplação → contemplação → preparação → ação → manutenção".
+
+**Questões-alvo:** d0defdd1-8790-52b9-a57a-aeba17cd0d1e · 96a4fd11-a8eb-58e4-aa8f-a23dc86c947b · f4a472dc-b0f3-5ac9-ac92-c790b46aa633 · 31a7afdf-a490-548a-bdf8-3ce9059fd1eb · 78910fdf-f79c-5199-ac89-fbe0ac437acd · e282ca8b-cb5a-5f06-a94d-ae61ee9bcb8b · 1a4347f0-aa1d-5560-89d4-a0756a6d9ad6
+
+> Fonte: PNAN, Portaria 2.715/2011 (bvsms); MS, *Guia alimentar para a população brasileira*, 2014; Prochaska e DiClemente, modelo transteórico; OMS (WHOQOL) para qualidade de vida.
+
+---
+
+## VA-1314 · Pontos que mais caem: queimado, hérnias, diverticulite, pancreatite e deiscência
+`pontos-clinica-cirurgica-4` · Clínica cirúrgica · 8 questões · fila nº 448
+<!-- fila n=448 -->
+
+1. **abertura**
+   - "Clínica cirúrgica em cinco pontos: a fórmula do queimado, as hérnias, a diverticulite, a pancreatite e a ferida que abre."
+   - _tela:_ [classificação em caixas] abdome em silhueta com cinco marcadores.
+2. **parkland**
+   - "Para o grande queimado, a fórmula de Parkland: 4 mililitros vezes o peso vezes a porcentagem queimada, nas primeiras 24 horas. Metade nas primeiras 8 horas, contadas da queimadura, e a outra metade nas 16 seguintes."
+   - "Atenção: só entram queimaduras de segundo e terceiro grau. Primeiro grau não conta."
+   - _tela:_ [contador] "4 × peso × % SCQ" com um relógio dividido em 8 h e 16 h; o 1º grau some da soma.
+3. **hernias**
+   - "Hérnia é um órgão escapando por um ponto fraco da parede. A inguinal fica acima da dobra da virilha; a femoral, logo abaixo; a epigástrica, na linha do meio acima do umbigo."
+   - "Encarcerada é a que não volta. Estrangulada é a que corta o sangue do intestino: aí é cirurgia de urgência."
+   - _tela:_ [mapa animado] abdome com os pontos de cada hérnia; um laço vermelho aperta a alça "estrangulada".
+4. **nyhus**
+   - "A classificação de Nyhus organiza as hérnias da virilha: tipos I e II são indiretas, o III se divide em direta, indireta grande e femoral, e o IV é a hérnia que voltou depois de operada."
+   - _tela:_ [tabela comparativa] I · II · IIIA · IIIB · IIIC · IV, cada linha com uma palavra-chave. ⚖️
+5. **hinchey**
+   - "Na diverticulite complicada, a escala de Hinchey sobe com a gravidade: I, abscesso perto do intestino; II, abscesso mais longe, na pelve ou atrás do peritônio; III, peritonite com pus; IV, peritonite com fezes."
+   - _tela:_ [pirâmide] quatro degraus escurecendo de I a IV.
+6. **atlanta**
+   - "Pancreatite aguda pelos critérios de Atlanta: precisa de dois de três. Dor típica na barriga, amilase ou lipase acima de três vezes o normal, e imagem compatível."
+   - _tela:_ [contador] três caixas; duas acendem e aparece "2 de 3".
+7. **deiscencia**
+   - "Deiscência é a ferida operatória que se abre, separando as bordas. Infecção, desnutrição, diabetes, fumo e força em cima do corte aumentam o risco."
+   - _tela:_ [cartão de lei] incisão com pontos se soltando e as cinco causas ao lado.
+
+**Resumo:** "Parkland: 4 × peso × % (2º e 3º grau)" · "Estrangulada é urgência" · "Atlanta: 2 de 3".
+
+**Questões-alvo:** 602c426c-0a07-5c5b-8ba6-e96728e51064 · 41beb380-b4d8-5277-a68c-f5dbd25f8f91 · cbca70db-34eb-55f1-8139-efd001060226 · 3f547578-a2ee-5af7-b3e9-1b912d5e80a6 · 44715f5f-28d5-56ef-9f58-dd4153e03cd6 · f6637bc2-8d30-5832-8a7d-b859e9e45d4b · f29d6dbb-4897-5ed7-98b9-5b7389efd002 · 06a01237-1fac-5361-a5fb-64110994ff20
+
+> Fonte: MS, *Cartilha para tratamento de emergência das queimaduras*, 2012 (bvsms); Atlanta revisada, 2012 (Banks et al., *Gut*); Hinchey, 1978; Nyhus, 1993; Sabiston, *Tratado de cirurgia*.
+
+---
+
+## VA-1315 · Pontos que mais caem: classes de remédio e nomes que confundem
+`pontos-farmacologia-2` · Farmacologia · 6 questões · fila nº 449
+<!-- fila n=449 -->
+
+1. **abertura**
+   - "Farmacologia em cinco pontos: diurético, remédio para parar de fumar, remédio de verme, os nomes 'anti' e a diferença entre efeito colateral e reação adversa. E um bônus sobre o Alzheimer."
+   - _tela:_ [classificação em caixas] seis frascos coloridos numa prateleira.
+2. **diuretico**
+   - "Diurético faz o rim eliminar mais sal e água. Por isso serve para pressão alta, insuficiência cardíaca e inchaço."
+   - _tela:_ [fluxograma] rim → mais urina → menos volume no vaso → pressão desce.
+3. **tabagismo**
+   - "Para parar de fumar, o SUS usa como primeira linha a reposição de nicotina, em adesivo, goma ou pastilha, e a bupropiona, um antidepressivo que reduz a vontade de fumar. Sempre junto com o apoio do grupo."
+   - _tela:_ [tabela comparativa] adesivo e goma × comprimido de bupropiona, com uma roda de conversa embaixo. ⚖️
+4. **vermes**
+   - "Praziquantel é o remédio de escolha para os vermes chatos: a esquistossomose, outros trematódeos e cestódeos, como a tênia. Ivermectina, albendazol e mebendazol cobrem os vermes redondos."
+   - _tela:_ [tabela comparativa] verme chato → praziquantel × verme redondo → albendazol e ivermectina.
+5. **nomes**
+   - "Nome de classe se lê pelo pedaço. Antimicótico e antifúngico são a mesma coisa: contra fungo. Anti-histamínico é contra alergia. Mucolítico quebra o muco e afina o catarro."
+   - _tela:_ [tabela comparativa] *anti* + *mico* = contra fungo · *muco* + *lítico* = quebra muco.
+6. **efeitos**
+   - "Efeito colateral é qualquer efeito não pretendido na dose normal, que pode até ser bom. Reação adversa é o efeito nocivo e não intencional na dose normal."
+   - _tela:_ [tabela comparativa] colateral: bom ou ruim × adversa: só ruim, com a dose normal marcada nas duas.
+7. **alzheimer**
+   - "No Alzheimer, rivastigmina, donepezila e galantamina bloqueiam a enzima que destrói a acetilcolina, para sobrar mais dela no cérebro. Ajustar a dose depende de por onde cada remédio sai do corpo: rim ou fígado."
+   - _tela:_ [fluxograma] enzima bloqueada; bolinhas de acetilcolina se acumulam na sinapse.
+
+**Resumo:** "Diurético: pressão, coração e inchaço" · "Praziquantel: esquistossomose e tênia" · "Adversa é sempre nociva".
+
+**Questões-alvo:** 91f420fa-a1bc-5380-94f0-e61d7d57d110 · 6a9c12f2-9d8d-5f2d-bfa1-0db3f6f059fe · 58c563e7-2c8c-5147-b405-127765d8b244 · e8d14d79-f962-5662-a916-bcdf75f7f440 · b3244114-5e4a-50bb-908f-bf156c0782dc · d7bbf10c-897c-5c6a-ab25-45b2a96585d9
+
+> Fonte: MS, PCDT do Tabagismo, 2020 (gov.br/saude); RENAME 2024; OMS, definições de farmacovigilância (Anvisa, gov.br/anvisa). ⚖️ Conferir se o PCDT vigente mantém a bupropiona como primeira linha junto da reposição de nicotina.
+
+---
+
+## VA-1316 · Pontos que mais caem: exercício para pressão alta, diabetes, obesidade e reabilitação
+`pontos-atividade-fisica-saude-1` · Atividade física e saúde · 13 questões · fila nº 450
+<!-- fila n=450 -->
+
+1. **abertura**
+   - "Exercício como remédio, em cinco pontos: obesidade, pressão alta, diabetes, reabilitação e os sistemas de energia."
+   - _tela:_ [classificação em caixas] tênis no centro com cinco cartões.
+2. **obesidade**
+   - "Obesidade é desequilíbrio entre o que se come e o que se gasta, e tem várias causas: alimentação, sedentarismo, família, ambiente. Na criança, atravessa todas as classes sociais."
+   - "O exercício aumenta o gasto, ajuda a queimar gordura e melhora a insulina e a pressão. Não é só lazer."
+   - _tela:_ [contador] balança com entra × sai; o prato do gasto desce com o exercício.
+3. **hipertensao**
+   - "Pressão alta, no consultório, é 140 por 90 ou mais, medida em duas ocasiões."
+   - "Para baixar a pressão, o exercício aeróbico é o principal: caminhar, pedalar, nadar, de três a cinco vezes por semana, em intensidade moderada. O de força entra como complemento."
+   - _tela:_ [cartão de lei] "≥ 140 / 90" e um calendário com 3 a 5 dias marcados com tênis. ⚖️
+4. **diabetes**
+   - "No diabetes tipo 2, o exercício baixa a hemoglobina glicada e melhora a ação da insulina. Aeróbico, cerca de 150 minutos por semana. Musculação, duas a três vezes por semana, em dias não seguidos."
+   - _tela:_ [linha do tempo] semana com aeróbico espalhado e força em dias alternados.
+5. **reabilitacao**
+   - "Na reabilitação, a regra é progressão. Primeiro controla a dor, depois ganha movimento e alongamento, e só então fortalece."
+   - "No tornozelo torcido, o treino de equilíbrio vai de dois pés para um pé e de olhos abertos para olhos fechados. No ombro com impacto, fortalecimento progressivo dos rotadores, nada de imobilizar."
+   - _tela:_ [fluxograma] dor → movimento → força; ao lado, boneco em dois pés → um pé → olhos fechados.
+6. **energia**
+   - "O músculo tem três sistemas de energia. O da creatina-fosfato, para esforços de segundos. O glicolítico, para um ou dois minutos intensos. E o aeróbico, que usa oxigênio, gordura e glicose, para atividade longa e moderada, como a caminhada."
+   - _tela:_ [tabela comparativa] três linhas: segundos · até 2 min · longo, com um ícone de raio, chama e pulmão.
+
+**Resumo:** "Hipertensão: 140/90 em duas medidas" · "Aeróbico é o principal contra a pressão" · "Força no diabetes: 2 a 3 vezes, dias alternados".
+
+**Questões-alvo:** 3e9a473e-e3be-57a9-b0aa-92134f5856bf · 77a9928c-a689-5766-b4fc-f54e901e72b1 · 3358b40f-657e-586d-a157-d6930545c9ae · 835eed3f-92fa-5bcf-9f6a-ff7bbc48f374 · dce5fd95-dd3a-5959-b2f3-06f45c65f6b7 · 154b6397-8964-5912-89c9-685ebe82e8a4 · 2a1e7100-9005-5fe0-8afd-6b8fcb36d6af · 1cc6009b-4068-5ed1-9dda-5c9bee46e695 · 24659eee-075f-5f9a-9cdd-18466afd3cb7 · 2c25ac2a-c0ca-5698-99da-3fbb15079d74 · 61016b5b-12bd-5d40-b557-0ee7e47a9d83 · 8771f1b9-2893-59be-ae1e-987cc8484b27 · f1c1b751-34eb-5172-a73c-2f7c519e76d2
+
+> Fonte: Diretriz Brasileira de Hipertensão Arterial 2025 (SBC/SBH/SBN); Diretriz da Sociedade Brasileira de Diabetes 2024 (exercício no DM2); MS, *Guia de atividade física para a população brasileira*, 2021 (bvsms). ⚖️ Conferir na Diretriz de 2025 a nova faixa de "pré-hipertensão" e a frequência recomendada do aeróbico.
+
+---
+
+## VA-1317 · Pontos que mais caem: diarreia, vermes, água e alimento contaminados
+`pontos-doencas-transmissiveis-7` · Doenças transmissíveis · 12 questões · fila nº 451
+<!-- fila n=451 -->
+
+1. **abertura**
+   - "Doenças do intestino e da água em cinco pontos: o que é diarreia aguda, quem causa, a lombriga, as doenças da água e as do alimento."
+   - _tela:_ [classificação em caixas] copo d'água, prato, intestino, verme e bactéria.
+2. **dda**
+   - "Doença diarreica aguda é três ou mais evacuações em 24 horas, com fezes mais moles e mais vezes que o normal. Dura até 14 dias."
+   - "Ela se espalha pela água e pelo alimento contaminados e por mãos sujas; moscas e baratas ajudam. Saneamento derruba os casos."
+   - _tela:_ [contador] "3 ou mais em 24 h" e uma régua de 14 dias; moscas pousando num prato.
+3. **agentes**
+   - "Três grupos causam diarreia. Bactérias: Vibrio da cólera, Shigella, Salmonella, E. coli. Vírus: rotavírus, norovírus, adenovírus, astrovírus. Parasitas: Giardia e Entamoeba."
+   - _tela:_ [classificação em caixas] três caixas: bactéria · vírus · parasita, com os nomes caindo em cada uma.
+4. **ascaris**
+   - "A lombriga, Ascaris lumbricoides, é um verme que se pega engolindo ovos da terra, da água ou da verdura mal lavada. Quase sempre não dá sintoma."
+   - "Na passagem pelo pulmão pode causar a síndrome de Löffler, com tosse. Muitos vermes podem entupir o intestino. E ela não é doença de notificação compulsória."
+   - _tela:_ [fluxograma] ovo → intestino → pulmão (tosse) → intestino de novo; um bolo de vermes trava a alça.
+5. **agua**
+   - "Nas doenças pela água, cuidado com o agente. Cólera: bactéria Vibrio cholerae. Febre tifoide: bactéria Salmonella Typhi. Leptospirose: bactéria Leptospira, pela urina do rato na enchente. Giardíase e amebíase: protozoários. Hepatite A: vírus."
+   - _tela:_ [tabela comparativa] doença · agente · tipo; a linha "leptospirose = bactéria" ganha destaque.
+6. **alimentos-cesp**
+   - "Doenças transmitidas por alimento: salmonelose, botulismo, intoxicação por estafilococo e por Clostridium. Dengue e febre amarela não entram, são do mosquito."
+   - "E um detalhe de laboratório: o grupo CESP reúne Citrobacter, Enterobacter, Serratia e Providencia, bactérias que resistem a vários antibióticos."
+   - _tela:_ [cartão de lei] marmita com quatro etiquetas; ao lado, a sigla *C-E-S-P* letra por letra.
+
+**Resumo:** "Diarreia aguda: 3 ou mais em 24 h" · "Leptospirose é bactéria" · "Lombriga: ovos engolidos".
+
+**Questões-alvo:** e2534ba6-0e1f-5c8e-83f4-f23394ebc1f9 · f6e6f230-9425-5778-b940-a4f7dc425b61 · cbcd95e1-6967-5bb5-98c6-5074d998c64a · e7c0da76-5817-5886-a931-a401041a451a · 28134dff-6b10-5333-a727-0fafbeed1704 · 2d590e8e-8ef6-508f-83a3-d654b80d9323 · e3591e5c-72a4-58a5-a6c5-43f2fd698ba4 · 4b61b751-67ee-5f2b-aed7-dd186f06eeef · b3d90405-3c4c-51aa-aa0c-f0a2d15aeb0a · 30b62e18-0d5f-51cd-b5d2-a30af335b1bd · 0c8a98cb-25c3-51f0-9f86-90bff891db41 · 8b93bb37-50fa-5924-bf20-ae839738e59a
+
+> Fonte: MS, *Guia de vigilância em saúde*, 6ª ed., 2023 (doenças diarreicas agudas, leptospirose, cólera, febre tifoide); MS, *Doenças infecciosas e parasitárias: guia de bolso*, 8ª ed., 2010 (ascaridíase); MS, *Manual integrado de vigilância das DTA*, 2010 (bvsms).
+
+---
+
+## VA-1318 · Pontos que mais caem: pulmões, coluna, bacia e movimentos
+`pontos-anatomia-fisiologia-1` · Anatomia e fisiologia · 8 questões · fila nº 452
+<!-- fila n=452 -->
+
+1. **abertura**
+   - "Anatomia em cinco pontos: os pulmões, os dermátomos, os movimentos, a coluna cervical e a bacia."
+   - _tela:_ [classificação em caixas] esqueleto em silhueta com cinco regiões acesas.
+2. **pulmoes**
+   - "São dois pulmões, e o direito é maior: tem três lobos. O esquerdo tem dois, porque abre espaço para o coração. Entre eles fica o mediastino, acima do diafragma."
+   - _tela:_ [mapa animado] tórax com pulmão direito em 3 partes, esquerdo em 2 e o coração encaixado.
+3. **dermatomos**
+   - "Cada nervo da coluna sai entre duas vértebras e cuida de uma faixa de pele, o dermátomo. Essa organização em segmentos se chama metameria, e ajuda a achar onde está a lesão pela região que dói ou perdeu sensibilidade."
+   - _tela:_ [classificação em caixas] corpo listrado em faixas coloridas ligadas à coluna.
+4. **movimentos**
+   - "Flexão diminui o ângulo da articulação; extensão aumenta. Abdução afasta do meio do corpo; adução aproxima. Rotação gira no eixo longo do osso. Circundução combina todos."
+   - "E no antebraço: pronação vira a palma para trás ou para baixo; supinação, para a frente ou para cima, como quem segura uma sopa."
+   - _tela:_ [tabela comparativa] pares de movimento com bonecos; a palma girando com uma tigela de sopa.
+5. **atlas-axis**
+   - "No pescoço, a primeira vértebra é o atlas, um anel sem corpo que segura o crânio. A segunda é o áxis, com uma ponta chamada dente, ou processo odontoide, que encaixa no atlas e permite girar a cabeça, o movimento do 'não'."
+   - _tela:_ [cartão de lei] C1 em anel, C2 com o dente encaixando; a cabeça gira dizendo "não".
+6. **bacia**
+   - "O osso do quadril, cada um dos lados, é a fusão de três: ílio, ísquio e púbis. A bacia, ou pelve, junta os dois ossos do quadril com o sacro e o cóccix, que ficam no final da coluna."
+   - _tela:_ [tabela comparativa] quadril = ílio + ísquio + púbis × bacia = 2 quadris + sacro + cóccix.
+
+**Resumo:** "Pulmão direito: 3 lobos" · "Áxis tem o dente e gira a cabeça" · "Quadril: ílio, ísquio e púbis".
+
+**Questões-alvo:** b478d7cf-228c-5af3-98b5-639d140baba7 · 0faa01a4-1853-593a-a43f-bf2edd0d27d2 · 4a0678ee-08f6-5172-8474-03ffaff161c5 · 84d8d019-c126-5965-ba47-c51e5899aaf4 · e2815010-8aeb-5ef2-8e79-02aeccf4c48a · 192b9c5b-b058-5bbf-9cf0-96b2df740b05 · 70bde298-6e2f-5126-ab17-ae4097825dba · 81bd1c50-d220-5090-9b8e-892d35c875d0
+
+> Fonte: Dangelo e Fattini, *Anatomia humana sistêmica e segmentar*; Moore, *Anatomia orientada para a clínica*.
+
+---
+
+## VA-1319 · Pontos que mais caem: ausculta, DPOC, alcalose, rins e WPW
+`pontos-clinica-medica-4` · Clínica médica · 9 questões · fila nº 455
+<!-- fila n=455 -->
+
+1. **abertura**
+   - "Clínica médica em cinco pontos: os ruídos do pulmão, a DPOC, a alcalose metabólica, nefrótica × nefrítica e a síndrome de Wolff-Parkinson-White. E um lembrete da síndrome metabólica."
+   - _tela:_ [classificação em caixas] estetoscópio, pulmão, gota de sangue, rim e coração.
+2. **ausculta**
+   - "Ruídos do pulmão se dividem em contínuos e descontínuos. Contínuos: o sibilo, agudo, um chiado, e o ronco, grave. Descontínuos são os estertores, estalos curtos, finos ou grossos."
+   - _tela:_ [tabela comparativa] contínuo: sibilo agudo · ronco grave × descontínuo: estertor fino · grosso, com uma onda sonora para cada.
+3. **dpoc**
+   - "DPOC é a limitação do ar que não volta ao normal, quase sempre por cigarro. O exame que confirma é a espirometria: VEF1 sobre CVF abaixo de 0,7 depois do broncodilatador. A obstrução não se reverte por completo."
+   - "Lábios franzidos e músculos do pescoço trabalhando são sinais de doença avançada, não do começo."
+   - _tela:_ [contador] espirômetro marcando "VEF1/CVF < 0,70 após broncodilatador".
+4. **alcalose**
+   - "Alcalose metabólica é pH alto com bicarbonato alto. Vômito e diurético causam, porque fazem perder ácido, cloro e potássio, e a falta de cloro e de potássio mantém o problema."
+   - "O pulmão compensa respirando menos, e o gás carbônico sobe."
+   - _tela:_ [fluxograma] vômito e diurético → perde H⁺, Cl⁻ e K⁺ → bicarbonato sobe → respira menos → CO₂ sobe.
+5. **rins-metabolica**
+   - "Nefrótica e nefrítica: na nefrótica, o rim perde muita proteína e a marca é o inchaço. Na nefrítica, a marca é sangue na urina e pressão alta."
+   - "E na síndrome metabólica, entram cintura, triglicerídeo, HDL, pressão e glicose. Peso e LDL não são critério."
+   - _tela:_ [tabela comparativa] nefrótica: proteína + edema × nefrítica: sangue + pressão; embaixo, os cinco critérios com ~peso~ e ~LDL~ riscados.
+6. **wpw**
+   - "Na síndrome de Wolff-Parkinson-White existe um caminho elétrico a mais entre átrio e ventrículo. No eletro, o PR fica curto e aparece a onda delta. Ele pode causar taquicardia."
+   - _tela:_ [fluxograma] coração com o caminho normal e um atalho vermelho; traçado com a rampa da onda delta.
+
+**Resumo:** "Sibilo agudo, ronco grave" · "DPOC: VEF1/CVF < 0,7 após broncodilatador" · "WPW: PR curto e onda delta".
+
+**Questões-alvo:** 45557dfc-5a3d-5620-8cc6-93502747f73c · f2678e04-2dee-58dd-ae93-e8db4bf9dc95 · 0e8c747c-7324-5b2b-95ae-3c8be34d8f41 · 250d2089-9ea7-5dc4-9a3b-ee37979e493e · 5e19b926-b56c-56dd-9fa9-9e77b2530380 · e4782e3c-4178-574e-be3d-d31bea149a4d · cf0edf96-9ce1-57f4-a882-0142180dbb97 · 37ea1e40-5868-5fbb-bf4c-a6ca3946ed62 · d74436ff-2ddc-56df-a339-0f6a9a953c34
+
+> Fonte: MS, PCDT da DPOC, 2021 (gov.br/conitec); GOLD 2024; Caderno de Atenção Básica nº 25, *Doenças respiratórias crônicas*, 2010 (bvsms); I Diretriz Brasileira de Síndrome Metabólica (SBC).
+
+---
+
+## VA-1320 · Pontos que mais caem: DIU, bolsa rota, mama, pílula e hiperêmese
+`pontos-ginecologia-obstetricia-10` · Ginecologia e obstetrícia · 9 questões · fila nº 456
+<!-- fila n=456 -->
+
+1. **abertura**
+   - "Ginecologia e obstetrícia em cinco pontos: quando não usar DIU, bolsa rota, o nódulo de mama, a pílula e o fígado, e a hiperêmese."
+   - _tela:_ [classificação em caixas] útero, gota, mama, cartela de pílula e balde.
+2. **diu**
+   - "O DIU não pode ser colocado com gravidez, infecção pélvica ativa, sangramento sem explicação ou útero com malformação que deforma a cavidade. Ser jovem ou nunca ter tido filho não impede."
+   - _tela:_ [classificação em caixas] cartões vermelhos ✗ para as contraindicações e um verde ✓ "idade e nuliparidade".
+3. **bolsa-rota**
+   - "Bolsa rota quer dizer que a bolsa de água, as membranas que envolvem o bebê, se rompeu, e o líquido está saindo."
+   - _tela:_ [cartão de lei] útero com a bolsa e uma fissura; gota azul escorrendo.
+4. **mama**
+   - "Nódulo de mama que merece investigação: qualquer um depois dos 50, o que persiste por mais de um ciclo depois dos 30, o duro e fixo, a secreção com sangue de um só mamilo e a pele em casca de laranja ou retraída."
+   - "Na jovem, o nódulo móvel e borrachudo costuma ser fibroadenoma, benigno. Mas o autoexame não substitui a mamografia, e um BI-RADS 5 pede biópsia."
+   - _tela:_ [tabela comparativa] alerta (fixo, duro, retração) × provável benigno (móvel, borrachudo, jovem); embaixo, uma régua BI-RADS de 0 a 6 com o 5 em vermelho. ⚖️
+5. **pilula-figado**
+   - "A pílula combinada tem estrogênio. Ela é contraindicada em quem tem adenoma no fígado, porque o hormônio pode fazer o tumor crescer e sangrar."
+   - _tela:_ [cartão de lei] fígado com um nódulo; a cartela de pílula combinada recebe um ✗.
+6. **hiperemese**
+   - "Hiperêmese gravídica não é o enjoo comum. É vômito que não para, com perda de peso e desidratação. Pode exigir internação e soro na veia."
+   - _tela:_ [tabela comparativa] enjoo comum × hiperêmese: perda de peso, desidratação, internação.
+
+**Resumo:** "DIU: idade não impede" · "Nódulo fixo e duro: investigar" · "Pílula combinada: não com adenoma hepático".
+
+**Questões-alvo:** 817cffc4-b205-536c-972b-df9b1d6d1083 · c4ae03dd-ca80-5c65-8b61-278728555a46 · 3284162e-ee42-5ef0-bcc6-eefef49bf417 · 5e2e9a19-cf85-592c-93a6-daa6ccb7b010 · 854f5f5a-e8f2-58a1-973f-9089c4894eff · 94cc5f21-ccc1-5428-b327-6bac2af8f703 · 91699aca-bd75-5912-b810-1f6bc3ec12bf · 54119cf3-498c-5acb-8bc8-e0cb12082dc0 · e5edb154-993c-57e0-884e-75283466a853
+
+> Fonte: OMS, *Critérios médicos de elegibilidade para uso de contraceptivos*, 5ª ed., 2015; INCA, *Diretrizes para a detecção precoce do câncer de mama*, 2015, e sinais de alerta (inca.gov.br); MS, *Gestação de alto risco*, 2022 (bvsms). ⚖️ A faixa do rastreamento por mamografia no SUS foi ampliada em 2025: conferir antes de gravar se for citada.
+
+---
+
+## VA-1321 · Pontos que mais caem: sangramento na gravidez, aborto e ectópica
+`pontos-ginecologia-obstetricia-2` · Ginecologia e obstetrícia · 9 questões · fila nº 457
+<!-- fila n=457 -->
+
+1. **abertura**
+   - "Obstetrícia em cinco pontos: anticoncepção na amamentação, ingurgitamento, descolamento × placenta prévia, aborto e gravidez ectópica."
+   - _tela:_ [classificação em caixas] gestante em silhueta com cinco marcadores.
+2. **contracepcao**
+   - "Quem amamenta não deve usar pílula combinada nos primeiros meses: o estrogênio pode reduzir o leite e aumenta o risco de trombose logo depois do parto. Pílula só de progesterona, implante, DIU e camisinha podem."
+   - _tela:_ [tabela comparativa] ✗ combinada · ✓ progesterona · ✓ implante · ✓ DIU · ✓ barreira. ⚖️
+3. **ingurgitamento**
+   - "Ingurgitamento é o peito cheio demais, duro e dolorido, quando o leite não é retirado direito. É uma complicação da amamentação, como a fissura e a mastite. Colostro e lóquios são normais."
+   - _tela:_ [classificação em caixas] complicações (ingurgitamento, fissura, mastite) × normais (colostro, lóquios).
+4. **placenta**
+   - "Sangramento no fim da gravidez: dois quadros. Placenta prévia: a placenta está sobre o colo; o sangue é vermelho-vivo e sem dor. Não se faz toque vaginal."
+   - "Descolamento prematuro: a placenta se solta antes da hora; dói muito, o útero fica duro, o sangue é escuro e o bebê sofre. Liga-se à pressão alta e pode dar distúrbio de coagulação."
+   - _tela:_ [tabela comparativa] prévia: indolor, vermelho-vivo × descolamento: dor, útero duro, sangue escuro.
+5. **aborto**
+   - "Abortamento tem fases. Ameaça: sangra, mas o colo está fechado e o embrião vivo. Inevitável: o colo abriu. Depois, incompleto ou completo, conforme sobra ou não material no útero."
+   - "Colo que abre sem dor no segundo trimestre faz pensar em insuficiência do colo."
+   - _tela:_ [linha do tempo] ameaça → inevitável → incompleto/completo, com o colo desenhado fechado e depois aberto.
+6. **ectopica**
+   - "Gravidez ectópica é a que se implanta fora do útero, quase sempre na trompa. Diagnóstico: beta-hCG seriado e ultrassom transvaginal."
+   - "Quanto mais tarde se descobre, maior o risco de romper e sangrar por dentro. Com a mulher estável e a trompa íntegra, há remédio, o metotrexato; rompida, é cirurgia."
+   - _tela:_ [fluxograma] beta-hCG + ultrassom → estável e íntegra: metotrexato · rompida: cirurgia.
+
+**Resumo:** "Amamentando: sem pílula combinada" · "Prévia não dói; descolamento dói" · "Ectópica: beta-hCG + ultrassom".
+
+**Questões-alvo:** 31660866-7336-5a9b-8d51-1dc5a0ade1c9 · e79c2cc3-84c4-5449-beb8-57a9812d4a48 · 1e8e4fa6-474d-5f43-b848-85e3efb735cb · a54b72db-e419-5db3-9f2a-a162f951688d · 9ce172a9-3739-5849-a62a-08f033daa7bd · b5a1c2a1-31e7-596f-9a49-5aa104a9c9c2 · a44fe8e1-538a-5fa0-b5e9-877169c0ef03 · 1d34753e-65f3-51ec-9113-690bc0cc4ffc · c5e0ca43-9fe9-57c0-8352-5a9273c51b32
+
+> Fonte: MS, *Gestação de alto risco*, 2022, e *Atenção humanizada ao abortamento*, 2011 (bvsms); OMS, critérios de elegibilidade de contraceptivos, 2015; Caderno de Atenção Básica nº 23 (ingurgitamento). ⚖️ Prazo exato da pílula combinada na lactação (OMS: evitar antes de 6 meses).
+
+---
+
+## VA-1322 · Pontos que mais caem: hemograma, próstata, cistite e artrites
+`pontos-clinica-medica-23` · Clínica médica · 12 questões · fila nº 458
+<!-- fila n=458 -->
+
+1. **abertura**
+   - "Clínica médica em cinco pontos: o hemograma da infecção, a próstata aumentada, a cistite, a artrite reumatoide e a artrite reativa."
+   - _tela:_ [classificação em caixas] tubo de sangue, próstata, bexiga, mão e joelho.
+2. **hemograma**
+   - "No hemograma, infecção por bactéria costuma dar leucocitose com desvio à esquerda: muitos neutrófilos jovens, os bastões. Vírus costuma dar linfócitos altos, e na mononucleose aparecem linfócitos atípicos."
+   - _tela:_ [tabela comparativa] bactéria: neutrófilos e bastões × vírus: linfócitos.
+3. **hpb**
+   - "Hiperplasia prostática benigna é a próstata aumentada sem câncer, cada vez mais comum com a idade. Ela aperta a uretra: jato fraco, esforço, sensação de não esvaziar, levantar à noite. Pode travar a urina de vez: retenção."
+   - "O PSA sobe também na hiperplasia, não é exclusivo do câncer. O tratamento começa com remédio: alfabloqueador relaxa o colo da bexiga, e a finasterida diminui a próstata com o tempo."
+   - _tela:_ [fluxograma] próstata crescendo e apertando o tubo; dois remédios com o efeito ao lado.
+4. **cistite**
+   - "Cistite não complicada na mulher jovem: ardor, vontade frequente, urgência e dor no pé da barriga, sem febre nem dor nas costas. O diagnóstico é clínico, e o tratamento curto pode começar sem esperar a cultura. Fosfomicina em dose única ou nitrofurantoína são opções."
+   - _tela:_ [cartão de lei] bexiga com quatro sintomas e dois ✗ em "febre" e "dor lombar". ⚖️
+5. **ar**
+   - "Artrite reumatoide é autoimune, mais em mulheres. Pega as pequenas articulações das mãos e dos pés dos dois lados, poupa as pontas dos dedos e dá rigidez de manhã por mais de uma hora. Fator reumatoide e anti-CCP ajudam; PCR e VHS sobem."
+   - "O remédio âncora é o metotrexato. HLA-B27 não é dela: é das espondiloartrites."
+   - _tela:_ [mapa animado] duas mãos com as mesmas juntas acesas dos dois lados; o cartão HLA-B27 sai para outra caixa.
+6. **reativa**
+   - "Artrite reativa, a antiga síndrome de Reiter, aparece semanas depois de uma infecção genital ou intestinal: articulação inflamada, olho vermelho e uretrite. 'Não pode ver, não pode urinar, não pode andar.'"
+   - _tela:_ [classificação em caixas] olho · uretra · joelho, acendendo juntos.
+
+**Resumo:** "Bactéria: desvio à esquerda" · "PSA sobe também na hiperplasia" · "Reiter: olho, uretra e joelho".
+
+**Questões-alvo:** 358096d2-4668-58ca-9eb1-c93d680fe802 · 8a4851c5-a61f-5ae9-ad01-0658ff97facb · 256e5595-fcdd-56ad-97bd-a568bcf281ac · 292196d8-f5b4-5db8-99e4-32c28ff4ba16 · 748028ce-a031-5484-b1e6-4600913e82fb · d4df1dc3-aee1-5d25-ba5f-056ae580ffb3 · c5af1817-5585-5643-b854-bf582a1f5554 · 27a99c3b-25b1-5a5f-8d26-1448c3d8329a · 4533b688-387e-5f60-a352-21c9215d9bb8 · 4b01aae7-fe9a-57c1-9077-ad3aac9bacc8 · 623ab43d-191a-5d52-ae2e-a049a7e4c576 · ecdc6a9d-2f82-511d-8dd0-51d104f973de
+
+> Fonte: MS, PCDT da Artrite Reumatoide, 2021 (gov.br/conitec); SBU, diretriz de HPB; Febrasgo/SBI, infecção urinária não complicada. ⚖️ Conferir esquema de primeira linha da cistite na fonte nacional vigente.
+
+---
+
+## VA-1323 · Pontos que mais caem: cuidado em saúde mental, siglas e inimputabilidade
+`pontos-saude-mental-3` · Saúde mental · 6 questões · fila nº 459
+<!-- fila n=459 -->
+
+1. **abertura**
+   - "Saúde mental em cinco pontos: itinerário terapêutico, tecnologias leves, acolhimento na visita, esquizofrenia e as siglas. E o que é inimputabilidade."
+   - _tela:_ [classificação em caixas] cabeça em silhueta com cinco balões.
+2. **itinerario**
+   - "Itinerário terapêutico é o caminho que a pessoa e a família percorrem buscando cuidado: a benzedeira, a farmácia, a UBS, o hospital. Conhecer esse caminho ajuda a equipe a montar um projeto de cuidado que não fique centrado só na doença."
+   - _tela:_ [mapa animado] trilha pontilhada passando por vários lugares até a UBS.
+3. **tecnologias**
+   - "Merhy divide as tecnologias do cuidado em três. Duras: máquinas e equipamentos. Leve-duras: os saberes organizados, como a clínica. Leves: as relações, o vínculo, o acolhimento, a escuta. Em saúde mental, as leves são o centro."
+   - _tela:_ [pirâmide] três camadas: dura (máquina) · leve-dura (livro) · leve (duas mãos), a última brilhando.
+4. **acolhimento**
+   - "Acolher na visita domiciliar é escutar sem julgar, respeitar o tempo da pessoa, guardar sigilo e criar vínculo. Não é dar conselho pronto nem decidir por ela."
+   - _tela:_ [tabela comparativa] ✓ escutar · ✓ sigilo · ✓ vínculo × ✗ julgar · ✗ decidir pela pessoa.
+5. **esquizofrenia-siglas**
+   - "Esquizofrenia é transtorno com psicose: perde o contato com a realidade, ouve vozes, tem delírios, e também perde motivação e expressão das emoções."
+   - "Siglas que caem: TEA é o transtorno do espectro autista, com dificuldade de comunicação e interação e comportamentos repetitivos. TDAH é desatenção e hiperatividade. TOD é o transtorno opositor desafiador."
+   - _tela:_ [cartão de lei] três crachás: TEA · TDAH · TOD, cada um com a palavra-chave.
+6. **inimputavel**
+   - "Inimputável é quem, por doença mental, era totalmente incapaz de entender que o ato era errado ou de se controlar na hora do fato. Isso precisa ser comprovado por perícia. Ter um diagnóstico, sozinho, não basta."
+   - _tela:_ [cartão de lei] "Código Penal, art. 26" com *entender* e *determinar-se* em destaque.
+
+**Resumo:** "Tecnologia leve é relação e vínculo" · "TEA: comunicação e repetição" · "Inimputável: perícia prova a incapacidade".
+
+**Questões-alvo:** 666aa214-a508-56e3-bd47-94e748fcaba8 · 62fb1997-eebc-596c-9359-2fdacf1ef797 · 65563462-df07-5b9d-b955-5598ecba9b52 · 2e0721e2-0be0-57b0-99c7-b79612d2e18e · 1315ae9c-7634-54c5-b58b-bf8b5a2eb57f · 6e8f294e-82be-50f7-b5e4-37e7167c77a8
+
+> Fonte: Código Penal, art. 26 (planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm); Merhy, *Saúde: a cartografia do trabalho vivo*, 2002; Caderno de Atenção Básica nº 34, *Saúde mental*, 2013 (bvsms); DSM-5-TR.
+
+---
+
+## VA-1324 · Pontos que mais caem: pleura, ascite, sódio e gasometria
+`pontos-clinica-medica-20` · Clínica médica · 7 questões · fila nº 468
+<!-- fila n=468 -->
+
+1. **abertura**
+   - "Clínica médica em cinco pontos: o que se acumula na pleura, transudato × exsudato, o líquido da barriga, o sódio, a gasometria e a dor nas costas."
+   - _tela:_ [classificação em caixas] pulmão, abdome, gota de sal, seringa de gasometria e coluna.
+2. **pleura**
+   - "A pleura tem duas camadas. O nome muda com o que entra entre elas: ar é pneumotórax, sangue é hemotórax, pus é empiema, linfa é quilotórax."
+   - _tela:_ [tabela comparativa] pulmão com o espaço pleural enchendo de ar, sangue, pus e linfa, com o nome de cada um.
+3. **transudato**
+   - "Líquido pleural pode ser transudato ou exsudato. Pelos critérios de Light, é exsudato se a proteína ou o LDH do líquido estiverem altos em relação ao sangue."
+   - "Transudato vem de pressão ou de proteína baixa: insuficiência cardíaca e cirrose. Exsudato vem de inflamação: pneumonia, tuberculose e câncer."
+   - _tela:_ [tabela comparativa] transudato: coração e fígado × exsudato: infecção e tumor; os três critérios de Light em letras pequenas.
+4. **ascite**
+   - "No líquido da barriga, a ascite, usa-se o GASA: albumina do sangue menos a do líquido. Igual ou acima de 1,1, é hipertensão portal, como na cirrose. Abaixo de 1,1, o problema está no peritônio. E ADA alta faz pensar em tuberculose."
+   - _tela:_ [contador] régua do GASA com a marca 1,1 dividindo "portal" e "peritônio".
+5. **sodio-gaso**
+   - "Hipernatremia é sódio alto no sangue; hiponatremia, sódio baixo."
+   - "Na gasometria, o pH diz se é acidose ou alcalose. O gás carbônico mostra o lado respiratório; o bicarbonato, o lado metabólico. Na acidose metabólica, calcula-se o ânion gap."
+   - _tela:_ [fluxograma] pH → acidose ou alcalose → CO₂ (respiratório) ou HCO₃⁻ (metabólico).
+6. **coluna**
+   - "E a dor nas costas: a maioria dos adultos vai ter pelo menos uma crise na vida, e a lombar é uma das maiores causas de afastamento do trabalho. O disco desgasta com a idade e pode herniar e apertar o nervo."
+   - _tela:_ [mapa animado] coluna com um disco escapando e encostando no nervo.
+
+**Resumo:** "Ar na pleura: pneumotórax" · "Transudato: coração e fígado" · "GASA ≥ 1,1: hipertensão portal".
+
+**Questões-alvo:** da32c185-aa8b-599e-a10c-75bec17219a0 · af004820-af24-5f1e-8974-044d1c5e93fb · 9f11040c-fe91-59da-9b5d-a45901096d89 · ede0fdfc-4d36-5631-832c-8d03caa41a67 · 967faffc-605a-551f-a0ab-6148757884ee · 9ee19e8b-4159-5afe-bb60-310fd9cb8000 · 7a0d9245-c31b-5f3d-8d22-4a11672d5a7c
+
+> Fonte: Light, 1972 (critérios do líquido pleural); Harrison, *Medicina interna*; Manual MSD (distúrbios do sódio e ácido-base).
+
+---
+
+## VA-1325 · Pontos que mais caem: complicações do diabetes, diagnóstico da pressão alta e tosse
+`pontos-doencas-cronicas-nao-transmissiveis-3` · Doenças crônicas não transmissíveis · 6 questões · fila nº 469
+<!-- fila n=469 -->
+
+1. **abertura**
+   - "Doenças crônicas em cinco pontos: complicações do diabetes, diagnóstico da pressão alta, a recomendação de atividade física, crônica × transmissível e a tosse."
+   - _tela:_ [classificação em caixas] glicosímetro, manguito, tênis, vírus e pulmão.
+2. **diabetes**
+   - "As complicações pequenas do diabetes, as microvasculares, são três: olho, rim e nervo. Retinopatia, nefropatia e neuropatia. O rastreio é anual."
+   - "A neuropatia típica dá queimação e dormência nos pés, pior à noite. E, quando aparece albumina na urina, os remédios da família do enalapril, os IECA, protegem o rim."
+   - _tela:_ [classificação em caixas] olho · rim · pé, acendendo; um escudo IECA sobre o rim.
+3. **hipertensao**
+   - "Pressão alta no consultório é 140 por 90 ou mais, em duas ocasiões. Na medida em casa, a MRPA, o limite é mais baixo: média de 130 por 80 ou mais."
+   - "Albumina na urina já é lesão de órgão-alvo, e muda o risco do paciente."
+   - _tela:_ [tabela comparativa] consultório ≥ 140/90 × casa ≥ 130/80. ⚖️
+4. **atividade**
+   - "A OMS recomenda para adultos de 150 a 300 minutos por semana de atividade moderada, ou 75 a 150 de vigorosa, e fortalecimento muscular duas vezes por semana. Não é só aeróbico."
+   - _tela:_ [contador] relógio enchendo até 150–300 min e dois halteres no calendário.
+5. **cronica**
+   - "Doença crônica é a que dura muito e progride devagar. Ela pode ser transmissível, como HIV, tuberculose e hanseníase, ou não, como diabetes. Algumas têm cura, outras só controle."
+   - _tela:_ [tabela comparativa] crônica transmissível × crônica não transmissível, com exemplos.
+6. **tosse**
+   - "A tosse se classifica pelo tempo: aguda até 3 semanas, subaguda de 3 a 8, crônica acima de 8. E pelo tipo: seca ou com catarro."
+   - _tela:_ [linha do tempo] régua de semanas com as marcas 3 e 8.
+
+**Resumo:** "Micro do diabetes: olho, rim e nervo" · "Consultório 140/90; casa 130/80" · "Tosse crônica: mais de 8 semanas".
+
+**Questões-alvo:** 7a4cf6ed-5c7f-5cf1-867a-b14d8e24d5fc · 2354f5f0-f71e-51c7-94fb-a7ef26052338 · eecb8591-f325-5fe7-8efe-8ae59921fb7b · f092791d-1647-506c-91a2-bf93abb0fb7f · 23aa493c-3d01-5f02-9979-10b2bea815cd · 09259487-86a3-5ef7-aefe-8f4052980592
+
+> Fonte: Diretriz Brasileira de Hipertensão Arterial 2025; Diretriz da SBD 2024; OMS, *Diretrizes sobre atividade física e comportamento sedentário*, 2020; Diretrizes brasileiras para o manejo da tosse crônica (SBPT, 2006). ⚖️ Conferir o corte da MRPA na Diretriz de 2025.
+
+---
+
+## VA-1326 · Pontos que mais caem: bicho-geográfico, piolho, enchente e tétano neonatal
+`pontos-doencas-transmissiveis-11` · Doenças transmissíveis · 5 questões · fila nº 470
+<!-- fila n=470 -->
+
+1. **abertura**
+   - "Cinco pontos de doenças transmissíveis: o bicho-geográfico, o piolho, um marcador da hepatite B, as doenças da enchente e o tétano do recém-nascido."
+   - _tela:_ [classificação em caixas] pé na areia, pente, tubo de sangue, casa alagada e umbigo.
+2. **larva**
+   - "Cão e gato com Ancylostoma soltam ovos nas fezes. Na areia úmida eles viram larvas que entram pela pele do pé. É a larva migrans cutânea, o bicho-geográfico, que desenha um caminho que coça."
+   - _tela:_ [fluxograma] cachorro → areia → larva → pé com trilha sinuosa.
+3. **pediculose**
+   - "Pediculose é infestação por piolho. Sarna, a escabiose, é por ácaro. Não confunda."
+   - _tela:_ [tabela comparativa] piolho = pediculose × ácaro = escabiose.
+4. **anti-hbc**
+   - "Na hepatite B, o anti-HBc total positivo quer dizer que a pessoa já teve contato com o vírus, antes ou agora. Para saber qual, olha-se o HBsAg: positivo, a infecção está presente."
+   - _tela:_ [tabela comparativa] anti-HBc = contato · HBsAg = vírus presente.
+5. **enchente**
+   - "Enchente traz quatro riscos. Leptospirose: bactéria na urina do rato, entra por cortes e mucosas. Diarreia: água e comida com esgoto. Tétano: ferida suja. E a hepatite A, que é vírus, não bactéria, pela água contaminada."
+   - _tela:_ [classificação em caixas] casa alagada com quatro cartões; "hepatite A = vírus" pisca.
+6. **tetano-neonatal**
+   - "Tétano neonatal atinge o bebê nos primeiros 28 dias. A bactéria, Clostridium tetani, vive na terra e no intestino de animais e entra pelo coto do umbigo mal cuidado. Não passa de pessoa para pessoa."
+   - "A prevenção é vacinar a gestante e cuidar do umbigo com higiene."
+   - _tela:_ [fluxograma] terra → instrumento sujo → coto umbilical; escudo "vacina da gestante" bloqueando.
+
+**Resumo:** "Bicho-geográfico vem de cão e gato" · "Hepatite A é vírus" · "Tétano neonatal não é contagioso".
+
+**Questões-alvo:** a26e17e1-c12c-535e-9598-049b9a1193c3 · 92fdfe95-4313-5c15-95b1-f220577ac37c · 1ab15dc7-792b-53dc-9622-4050f0074004 · 56e8e215-87bb-5b8a-aeaa-f08215d19dd1 · c1bdd1ec-7509-5c3d-bc45-ca78f1ff09d8
+
+> Fonte: MS, *Guia de vigilância em saúde*, 6ª ed., 2023 (tétano neonatal, leptospirose, hepatites); MS, *Doenças infecciosas e parasitárias: guia de bolso*, 2010 (larva migrans, pediculose); MS, orientações para enchentes (gov.br/saude).
+
+---
+
+## VA-1327 · Pontos que mais caem: ética odontológica, tipos de estudo e contas de dose
+`pontos-legislacao-profissional-odontologia-1` · Legislação profissional da odontologia · Cálculo de medicação · 10 questões · fila nº 471
+<!-- fila n=471 -->
+
+1. **abertura**
+   - "Cinco pontos misturados que caem em saúde: sigilo e publicidade no código de ética odontológica, tipos de estudo, vazão de soro, ajuste de dose no rim e recrutamento."
+   - _tela:_ [classificação em caixas] dente, lupa, gotejador, rim e crachá.
+2. **sigilo**
+   - "No Código de Ética Odontológica, o sigilo continua depois da morte do paciente. Mas o prontuário pode ser entregue nas hipóteses que a lei prevê, como para a família."
+   - "Revelar não é quebra de sigilo quando há justa causa: avisar doença de notificação compulsória, falar ao responsável por paciente incapaz, atuar em perícia nos limites dela ou se defender."
+   - _tela:_ [tabela comparativa] cadeado fechado (sigilo) com quatro chaves de exceção: notificação · responsável legal · perícia · defesa.
+3. **publicidade**
+   - "Na publicidade, é proibido prometer resultado, oferecer vantagem para atrair paciente e expor paciente identificável fora do que o código permite. Imagem de paciente só com autorização e dentro das regras do conselho."
+   - _tela:_ [cartão de lei] celular com um post; carimbos ✗ "resultado garantido" e ✗ "brinde". ⚖️
+4. **estudos**
+   - "Tipos de estudo. Coorte acompanha expostos e não expostos e vê quem adoece; pode ser retrospectiva, com prontuários antigos. Caso-controle parte de quem já tem o desfecho e olha para trás. Ensaio clínico randomizado sorteia quem recebe o tratamento. Transversal é a foto de um momento: mede prevalência."
+   - _tela:_ [linha do tempo] quatro setas: coorte → para a frente · caso-controle ← para trás · ensaio → com sorteio · transversal = um ponto só.
+5. **vazao**
+   - "Vazão em mililitros por hora é volume dividido pelo tempo. Seiscentos mililitros em seis horas: cem mililitros por hora."
+   - "No rim fraco, o remédio que sai pela urina se acumula. Por isso a dose diminui ou o intervalo aumenta, conforme o clearance de creatinina."
+   - _tela:_ [contador] "600 mL ÷ 6 h = 100 mL/h"; ao lado, um rim com a barra de clearance baixando.
+6. **recrutamento**
+   - "Recrutamento interno aproveita quem já está na casa: é mais rápido, barato e motiva. A desvantagem é trazer poucas ideias novas. O externo renova, mas custa mais e exige integrar o novato."
+   - _tela:_ [tabela comparativa] interno × externo: custo, rapidez, ideias novas.
+
+**Resumo:** "Sigilo continua após a morte" · "Coorte vai da exposição ao desfecho" · "Vazão = volume ÷ tempo".
+
+**Questões-alvo:** b60529a7-9c06-5b78-a151-d3a0cdfa1b43 · 71b839af-8b24-5433-9560-e2295a45117f · f3da93bc-5ac4-5775-a267-9eaeb6711180 · 3dab4f3f-8be5-5da7-9ffb-fccd8a08ba0a · 4e6066c3-f64c-5f43-8d21-f3bf91924ff6 · 9b70a0b0-9f46-50bb-8e9c-ba3271c59903 · 69c661d6-7d9a-58ee-9d7a-ae5a33c0adb6 · 04266141-4b49-54d4-8287-84efdd9409ce · e7236af7-77af-5741-b401-556ffcfa1a90 · e854fbde-4b5e-5752-bb31-d6cf7487da2b
+
+> Fonte: Código de Ética Odontológica, Resolução CFO 118/2012, arts. 14 e 44 (website.cfo.org.br), e Resolução CFO 196/2019 (imagens em publicidade); Rouquayrol, *Epidemiologia & saúde*; Chiavenato, *Gestão de pessoas*. ⚖️ Conferir o que a Resolução CFO 196/2019 passou a permitir em fotos de paciente.
+
+---
+
+## VA-1328 · Pontos que mais caem: febre reumática, tipos de febre e plaquetas baixas
+`pontos-clinica-medica-7` · Clínica médica · 8 questões · fila nº 472
+<!-- fila n=472 -->
+
+1. **abertura**
+   - "Clínica médica em cinco pontos: febre reumática e os critérios de Jones, os tipos de febre, a febre prolongada, a medula vazia e as plaquetas baixas."
+   - _tela:_ [classificação em caixas] coração, termômetro, lupa, osso e gota de sangue.
+2. **jones**
+   - "Febre reumática vem semanas depois de uma dor de garganta por estreptococo. Os critérios de Jones maiores são cinco: cardite, poliartrite migratória, coreia, eritema marginado e nódulos sob a pele."
+   - "Os menores: febre, dor articular, VHS ou PCR altos e PR alongado no eletro. Diagnóstico: prova do estreptococo mais dois maiores, ou um maior e dois menores. A coreia sozinha já basta."
+   - _tela:_ [tabela comparativa] maiores × menores; a caixa "coreia" brilha com o selo "sozinha basta".
+3. **profilaxia**
+   - "A cardite é a forma mais grave, e a válvula mais atingida é a mitral. Depois do surto, a penicilina benzatina de tempos em tempos evita novos ataques."
+   - _tela:_ [fluxograma] garganta → estreptococo → coração; escudo de penicilina bloqueando o retorno.
+4. **febre**
+   - "Febre é o termostato do cérebro, o hipotálamo, ajustado para cima. Hipertermia é o calor subir sem o termostato mudar, como na insolação."
+   - "Febre intermitente vai e volta: volta ao normal pelo menos uma vez por dia. Remitente cai, mas não normaliza. Contínua fica alta o tempo todo."
+   - _tela:_ [contador] três gráficos de temperatura lado a lado: intermitente · remitente · contínua.
+5. **prolongada**
+   - "Na febre prolongada, o hemograma dá pistas. Eosinófilos altos fazem pensar em verme, alergia ou alguns tumores."
+   - _tela:_ [cartão de lei] hemograma com a linha "eosinófilos ↑" e três ícones ao lado.
+6. **sangue**
+   - "Pancitopenia é tudo baixo: hemácias, leucócitos e plaquetas. Sem células jovens anormais, os blastos, pensa-se em aplasia: a medula está quase vazia na biópsia."
+   - "Já a púrpura trombocitopênica imune derruba só as plaquetas, muitas vezes depois de uma virose: manchinhas roxas, sangramento de nariz, e o resto do exame normal."
+   - _tela:_ [tabela comparativa] aplasia: tudo baixo, medula vazia × PTI: só plaquetas baixas.
+
+**Resumo:** "Coreia sozinha fecha febre reumática" · "Intermitente volta ao normal todo dia" · "PTI: só plaqueta baixa".
+
+**Questões-alvo:** 7b7456f4-722e-558e-9622-4642b9be4ccf · e9a54982-000f-500d-9a01-a293b2d4496f · 791033d3-9d4e-5128-89e4-587c691a75eb · 58843d20-2987-5cdf-9096-07747ea60b79 · cbb3e1a3-760d-5b17-ab42-c7c0238264b3 · aefe4d0e-7703-50b2-ba79-5e836ba0c776 · f7faa2d4-7e55-5c3c-bf0b-609f5cb081ce · 09a20125-c7b6-5860-8a5d-d15507323984
+
+> Fonte: Critérios de Jones revisados (AHA, 2015); Diretrizes brasileiras para o diagnóstico, tratamento e prevenção da febre reumática (SBC, 2009); Manual MSD (febre, aplasia, PTI).
+
+---
+
+## VA-1329 · Pontos que mais caem: barriga do bebê, raquitismo e bronquiolite
+`pontos-saude-crianca-4` · Saúde da criança · 8 questões · fila nº 473
+<!-- fila n=473 -->
+
+1. **abertura**
+   - "Saúde da criança em cinco pontos: gastrosquise, massa na barriga, hepatite na criança, raquitismo e bronquiolite."
+   - _tela:_ [classificação em caixas] bebê com cinco ícones: umbigo, barriga, fígado, osso, pulmão.
+2. **gastrosquise**
+   - "Gastrosquise é um buraco na parede da barriga do feto, ao lado do umbigo, por onde o intestino sai e fica solto no líquido amniótico, sem membrana. Na onfalocele, o intestino sai pelo próprio umbigo, coberto por uma membrana."
+   - _tela:_ [tabela comparativa] gastrosquise: ao lado, sem cobertura × onfalocele: no umbigo, com saco.
+3. **massa**
+   - "Massa na barriga é uma das formas mais comuns de um tumor sólido aparecer na criança, mas a maioria das massas é benigna. Entre as malignas, as mais lembradas são o neuroblastoma e o tumor de Wilms, do rim."
+   - _tela:_ [classificação em caixas] barriga com uma massa; duas etiquetas: neuroblastoma · Wilms.
+4. **hepatite**
+   - "Na hepatite da criança, a prevenção é higiene: lavar mãos e alimentos. O fígado se regenera bem, mas quando a destruição é maciça ele falha: é a hepatite fulminante, que pode precisar de transplante."
+   - _tela:_ [fluxograma] fígado sadio → inflamado → se recupera; um desvio vermelho para "fulminante".
+5. **raquitismo**
+   - "Raquitismo é o osso da criança que não se mineraliza direito na placa de crescimento, em geral por falta de vitamina D. No adulto, o mesmo problema se chama osteomalácia."
+   - "No raio X, a ponta dos ossos longos fica alargada e irregular."
+   - _tela:_ [cartão de lei] osso longo com a placa de crescimento em destaque; sol e vitamina D ao lado.
+6. **bronquiolite**
+   - "Bronquiolite é a infecção viral dos bronquíolos, as vias aéreas pequenas, em menores de 2 anos. O principal vírus é o sincicial respiratório, o VSR."
+   - "Começa como resfriado, com coriza e febre baixa, e depois vem chiado e cansaço. Em prematuros e menores de 2 meses pode haver pausas na respiração. O tratamento é de suporte: oxigênio e hidratação."
+   - _tela:_ [linha do tempo] dia 1 resfriado → dia 3 chiado → sinais de alerta; ícone do VSR no canto.
+
+**Resumo:** "Gastrosquise: sem membrana, ao lado do umbigo" · "Raquitismo: falta de vitamina D" · "Bronquiolite: VSR, menor de 2 anos".
+
+**Questões-alvo:** a00158d3-6907-53e7-be5c-970a624f486b · e982b06b-aa1e-55db-93f7-184697072ab2 · ce35439b-0eba-57a0-b0d3-bf9dfca841bb · fb0adfb2-f4e4-5840-929b-d195cc037f6a · e1bc2d59-5038-51b0-b039-a5c46352aa8a · 0a623f53-66e9-5b71-beba-e418351e7a0f · 79e44058-e2c1-5813-8560-2704772ceae8 · c4e193f6-ded5-5356-a359-340762c4108f
+
+> Fonte: Sociedade Brasileira de Pediatria, diretrizes de bronquiolite viral aguda (2017) e de raquitismo; INCA, câncer infantojuvenil (inca.gov.br); Manual MSD (gastrosquise, onfalocele). ⚖️ A prevenção do VSR no SUS (nirsevimabe e vacina na gestante) mudou em 2025: só citar se conferido.
+
+---
+
+## VA-1330 · Pontos que mais caem: história da saúde pública até o SUS
+`pontos-historia-saude-publica-brasil-1` · História da saúde pública no Brasil · 6 questões · fila nº 474
+<!-- fila n=474 -->
+
+1. **abertura**
+   - "A história da saúde pública no Brasil em seis paradas: Império, República Velha, os modelos, a Previdência, a Reforma Sanitária e as normas do SUS."
+   - _tela:_ [linha do tempo] régua de 1850 a 2006 com seis marcos.
+2. **imperio**
+   - "No Império, as epidemias puxavam as mudanças. Depois da grande epidemia de febre amarela, foi criada em 1850 a Junta Central de Higiene Pública."
+   - _tela:_ [linha do tempo] marco 1850 com um navio no porto e um mosquito.
+3. **republica**
+   - "Na República Velha, a prioridade era sanear portos e cidades e combater febre amarela, varíola e peste com campanhas, à força se preciso. É o modelo campanhista, de Oswaldo Cruz."
+   - "A Revolta da Vacina, em 1904, foi contra a vacinação obrigatória da varíola, não contra uma proibição."
+   - _tela:_ [cartão de lei] "1904: vacina obrigatória" com uma multidão ao fundo; ~proibição~ riscada.
+4. **inamps**
+   - "Antes do SUS, a assistência médica ficava com o INAMPS, o Instituto Nacional de Assistência Médica da Previdência Social. Só era atendido quem tinha carteira assinada e contribuía. É o modelo previdenciário."
+   - _tela:_ [tabela comparativa] INAMPS: só contribuintes × SUS: todos, com uma carteira de trabalho virando um cartão SUS.
+5. **reforma**
+   - "Quem empurrou a criação do SUS foi o Movimento da Reforma Sanitária, que levou suas ideias à 8ª Conferência Nacional de Saúde, em 1986. A Constituição de 1988 criou o SUS, e as Leis 8.080 e 8.142, de 1990, o organizaram."
+   - _tela:_ [linha do tempo] 1986 → 1988 → 1990, com os três documentos.
+6. **normas**
+   - "Depois vieram as normas operacionais: as NOB dos anos 90, que passaram serviços para os municípios e financiaram a atenção básica, e a NOAS, de 2001, que tratou da regionalização. Em 2006 veio a primeira Política Nacional de Atenção Básica."
+   - _tela:_ [linha do tempo] NOB 93 · NOB 96 · NOAS 2001 · PNAB 2006. ⚖️
+
+**Resumo:** "Antes do SUS: INAMPS, só contribuintes" · "Reforma Sanitária → 8ª Conferência → 1988" · "Revolta da Vacina: contra a obrigatoriedade".
+
+**Questões-alvo:** 7e99b187-affd-5c26-b9c7-20c28fe7d798 · 0ace4978-d839-5a37-83e6-3a52558f2b6d · e9f00458-986f-5755-8145-0dec18ab31a9 · 8f4d35c3-c8e9-5fa0-8636-cbb9cde96a25 · cd06274f-3daa-5be5-8837-a4cd1d9d5bb2 · d44108ab-0675-5082-8906-df5df30a9df0
+
+> Fonte: Lei 8.080/1990 e Lei 8.142/1990 (planalto.gov.br); MS, *SUS: a saúde do Brasil*, 2011, e Fiocruz, linha do tempo da saúde pública (portal.fiocruz.br); NOAS-SUS 01/2001, Portaria 95/2001. ⚖️ Conferir qual NOB institucionalizou o PACS e o PSF (a NOB 96 criou o PAB; a questão cita a "NOB 01/98").
