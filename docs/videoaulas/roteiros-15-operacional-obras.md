@@ -1797,3 +1797,290 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) co
 
 > 🎯 Questões-alvo: fcdbfcdd-a4ef-50c1-8129-b4571f5546dc, 871bdeb8-df4e-5177-bc18-19db41fe6839, 00c6dd8a-a023-5bdc-99cf-7966826ce398, bb34dfed-78bc-5f41-94f6-425238d044af, 0e953117-28d7-558b-8dd9-f24284d82d5d
 > ⚖️ Conteúdo técnico; controle biológico com joaninhas conforme publicações da Embrapa (embrapa.br). Classificação de fertilizantes: Decreto 4.954/2004 (orgânico e mineral), planalto.gov.br.
+
+---
+
+## VA-1761 · Pontos que mais caem: jardinagem e manejo de plantas (2)
+`pontos-jardinagem-manejo-plantas-2` · Jardinagem e manejo de plantas · 5 questões · fila n.º 806 · Operacional (laranja)
+<!-- fila n=806 -->
+
+1. **abertura**
+   - "Roçadeira, grama, formigas e pulgões. Quatro pontos de quem cuida de praça."
+   - _tela:_ praça com grama alta e uma roçadeira entrando.
+2. **fios**
+   - "O fio da roçadeira é escolhido pela espessura. Fino, até uns 2 milímetros, para aparador elétrico e grama leve. Médio, de 2,4 a 2,7, para roçadeira de média potência, grama densa e mato leve. Grosso, acima de 3, para máquina profissional e mato pesado."
+   - _tela:_ **pirâmide** de três fios, do fino ao grosso, com a vegetação ficando mais pesada.
+3. **grama**
+   - "O ritmo de corte da grama depende do tipo de grama, da chuva, do sol e do solo. O número de visitantes da praça não faz a grama crescer."
+   - _tela:_ **classificação em caixas**: quatro fatores acendem; "visitantes" fica cinza.
+4. **formigas**
+   - "Para afastar formiga do tronco, passa-se cal hidratada na parte de baixo da árvore. Tinta, verniz e esmalte fecham a casca e fazem mal à planta."
+   - _tela:_ tronco recebendo a faixa branca de cal e as formigas dando meia-volta.
+5. **pulgoes**
+   - "E contra pulgão, um defensivo natural: folhas de fumo de molho em água, borrifadas nas folhas. Sem produto químico."
+   - _tela:_ **pergunta-relâmpago**: borrifador com calda de fumo e pulgões sumindo de uma folha.
+
+**Resumo:** "Fio médio: 2,4 a 2,7 mm" · "Grama: tipo, chuva, sol e solo" · "Cal no tronco afasta formiga" · "Calda de fumo contra pulgão".
+
+> 🎯 Questões-alvo: 8f320c46-b4ec-57c4-b1a1-8a5cbcf33de5, c988e771-0cc2-5fe2-b709-5f2bc6c226cb, 3c1060b6-5f5b-5396-a545-938b310fb4e3, bd23051a-f866-5501-ad0e-fff48aad36eb, 862ad96d-671e-581a-8029-2f908604b775
+> ⚖️ Conteúdo técnico, sem norma. Faixas de fio conforme catálogos de fabricantes de roçadeiras (sem citar marca). Calda de fumo: Embrapa, receitas de defensivos alternativos; usar com luva, porque a nicotina é tóxica.
+
+---
+
+## VA-1762 · Pontos que mais caem: jardinagem e manejo de plantas (3)
+`pontos-jardinagem-manejo-plantas-3` · Jardinagem e manejo de plantas · 5 questões · fila n.º 807 · Operacional (laranja)
+<!-- fila n=807 -->
+
+1. **abertura**
+   - "Poda, rega, defensivos e terra para mudas. Quatro pontos."
+   - _tela:_ calendário de jardinagem com quatro marcadores.
+2. **poda**
+   - "A maioria das plantas é podada no inverno, quando cresce pouco e perde menos seiva. Na primavera, ela brota com força."
+   - "A poda de formação dá à planta jovem a forma desejada: o número de galhos e a altura certa."
+   - _tela:_ **linha do tempo** das estações com a tesoura no inverno e brotos na primavera; árvore jovem ganhando forma.
+3. **rega**
+   - "A pior hora para regar é com o sol a pino, das dez às dezesseis: a água evapora e as gotas podem queimar as folhas. Melhor bem cedo ou no fim da tarde."
+   - _tela:_ **contador** de relógio com a faixa das 10 às 16 em vermelho.
+4. **defensivos**
+   - "Cada defensivo tem seu alvo: inseticida mata inseto e larva; fungicida, fungo; herbicida, erva daninha."
+   - _tela:_ **tabela comparativa**: produto × alvo, com inseto, cogumelo e mato.
+5. **mudas**
+   - "A terra do saquinho de muda precisa de húmus, que é matéria orgânica, e de um pouco de argila, que segura o torrão e a água. Areia demais esfarela e seca."
+   - _tela:_ **pergunta-relâmpago**: saquinho de muda em corte com camadas de húmus e argila.
+
+**Resumo:** "Poda: inverno" · "Não regue sob sol forte" · "Inseticida, fungicida, herbicida" · "Muda: húmus e argila".
+
+> 🎯 Questões-alvo: 350d2ead-b270-5cb5-a56a-dc7d5717cf25, 01616f97-556a-5648-a3cb-ad18341dd537, e2bbb4ae-ec77-5ecb-b90f-91c0b06045ca, 4197878e-bd26-5772-a6fc-928f90befe14, d711866d-411b-563a-a2eb-947fff5de715
+> ⚖️ Conteúdo técnico, sem norma (Embrapa, manuais de arborização urbana). Poda de árvore em via pública depende de autorização municipal: o vídeo fala só da época.
+
+---
+
+## VA-1763 · Pontos que mais caem: relações humanas no trabalho (2)
+`pontos-relacoes-humanas-comunicacao-trabalho-2` · Relações humanas e comunicação no trabalho · 5 questões · fila n.º 808 · Operacional (laranja)
+<!-- fila n=808 -->
+
+1. **abertura**
+   - "Comportamento, convivência e ética. Quatro pontos."
+   - _tela:_ equipe em volta de uma mesa, balões de fala surgindo.
+2. **evitar**
+   - "Palavras que a banca usa para o que se deve evitar: indolência e lassidão, que são preguiça e moleza; e escarnecer, que é zombar do colega."
+   - _tela:_ **classificação em caixas**: dicionário abrindo com as três palavras e o significado.
+3. **convivencia**
+   - "Para conviver bem: respeitar opiniões e conversar de forma construtiva. Crítica em público, fofoca e 'verdades' jogadas na cara afastam a equipe."
+   - _tela:_ **tabela comparativa**: aproxima × afasta.
+4. **bom-profissional**
+   - "Com os colegas, o bom profissional mostra atenção, discrição, eficiência e zelo, e é pontual e assíduo."
+   - _tela:_ **contador** de quatro estrelas acendendo.
+5. **achados**
+   - "Achou uma carteira com documentos e dinheiro no serviço? Comunique logo ao superior e entregue tudo. Quem acha coisa alheia tem o dever de devolver ao dono ou à autoridade."
+   - _tela:_ **fluxograma**: achar → não mexer no conteúdo → comunicar a chefia → devolver.
+
+**Resumo:** "Evite indolência e escárnio" · "Diálogo, não fofoca" · "Achou? Comunique e devolva".
+
+> 🎯 Questões-alvo: e329a98d-f859-56a4-873e-088289bf205a, 367b852b-8b5d-5ab2-8660-c90112d43f39, e296a086-5e55-5b66-9557-1aa2f05996c1, 5a22702a-0d5f-5642-b514-3850a2460e83, 78998e9c-ab55-595b-aab1-d97c2a57651c
+> ⚖️ Código Civil, art. 1.233 (quem acha coisa alheia perdida deve restituí-la ao dono ou entregá-la à autoridade); Código Penal, art. 169, parágrafo único, II (apropriação de coisa achada). Fonte: planalto.gov.br.
+
+---
+
+## VA-1764 · Hemorragias: externa, interna e por órgão
+`hemorragia-externa-interna-orgao` · Primeiros socorros · 14 questões · fila n.º 819 · Operacional (laranja)
+<!-- fila n=819 -->
+
+1. **tipos**
+   - "Hemorragia é perda de sangue. Externa é a que se vê, saindo por um ferimento. Interna é a que acontece dentro do corpo: não se vê o sangue, e por isso é mais difícil de perceber."
+   - _tela:_ **tabela comparativa**: externa (corte visível) × interna (silhueta com mancha escura por dentro).
+2. **externa**
+   - "Na externa: proteja as mãos com luva ou saco plástico, cubra o ferimento com pano limpo ou gaze e aperte com firmeza. Depois, prenda a compressa com uma atadura ou tira de pano e mantenha a vítima parada."
+   - _tela:_ **fluxograma**: luva → compressa limpa → pressão firme → atadura → chamar 192.
+3. **interna**
+   - "Suspeita de hemorragia interna: pele fria e pálida, pulso rápido, sede, tontura. Deite a vítima, afrouxe a roupa, cubra com um agasalho, vire a cabeça de lado se vomitar e confira a respiração até o socorro chegar. Nada de compressa quente."
+   - _tela:_ **classificação em caixas**: ✓ deitar, afrouxar, aquecer com cobertor, virar de lado × ✗ compressa quente, dar água.
+4. **por-orgao**
+   - "Pelo órgão: sangue vermelho vivo, em golfadas, depois de tosse, vem do pulmão. Sangue escuro no vômito, depois de enjoo, vem do estômago. E pancada da cabeça no painel do carro costuma causar sangramento pelo nariz."
+   - _tela:_ **mapa** do corpo com pulmão, estômago e nariz acendendo, cada um com sua cor de sangue.
+5. **pergunta**
+   - "Pergunta-relâmpago: na externa, aperta-se de leve ou com firmeza? Com firmeza."
+   - _tela:_ **pergunta-relâmpago** com a mão pressionando a compressa.
+
+**Resumo:** "Externa: compressa e pressão firme" · "Interna: deitar, aquecer, vigiar" · "Pulmão: vermelho vivo com tosse" · "Ligue 192".
+
+> 🎯 Questões-alvo: b8cd913a-31bc-5a10-a8fd-a451c69cc310, 6c4ed6c4-7f36-53e6-9a04-31040ba77671, f60116dd-4695-57ba-87d4-371867f16b54, f0efd2b4-711a-5a3b-a5a2-3effcfcadd34, fd54b531-25f8-5eb6-a7ae-ad5844ba8e4c
+> ⚖️ Ministério da Saúde, Protocolos de Suporte Básico de Vida do SAMU 192 (BC 10, hemorragias; gov.br/saude). ⚖️ Atenção: uma questão fala em "pressione levemente" e outra em "cabeça mais baixa que o corpo"; o protocolo atual pede pressão direta firme e só "deitar a vítima". O vídeo segue o protocolo e não comenta as alternativas.
+
+---
+
+## VA-1765 · Pontos que mais caem: direito previdenciário e atendimento (1)
+`pontos-direito-previdenciario-1` · Direito previdenciário · 4 questões · fila n.º 821 · Operacional (laranja)
+<!-- fila n=821 -->
+
+1. **abertura**
+   - "Um ponto de atendimento e dois da lei da Previdência sobre acidente de trabalho."
+   - _tela:_ telefone de mesa ao lado de um **cartão de lei** "Lei 8.213/1991".
+2. **telefone**
+   - "Ligaram para alguém que não está? Anote o recado, tente localizar a pessoa no prédio, diga o melhor horário para encontrá-la e avise quando ela chegar. Telefone pessoal e endereço do colega não se passam."
+   - _tela:_ **fluxograma**: atender → procurar → anotar recado → avisar; bloco "dado pessoal" com cadeado.
+3. **doenca**
+   - "A lei diz o que não é doença do trabalho: a degenerativa, a própria da idade, a que não incapacita e a endêmica da região, salvo se o trabalho expôs a pessoa a ela."
+   - _tela:_ **classificação em caixas**: quatro cartas caindo na caixa "não é doença do trabalho".
+4. **equiparacao**
+   - "E a lei equipara ao acidente de trabalho situações fora do posto: acidente no trajeto entre casa e trabalho; em viagem a serviço; cumprindo ordem da empresa; ou prestando serviço espontâneo para evitar prejuízo a ela. Também o acidente que não foi a causa única, mas contribuiu para a lesão."
+   - _tela:_ **mapa** com casa, ônibus, empresa e estrada de viagem ligados por linhas, todos com o selo "equiparado".
+5. **pergunta**
+   - "Pergunta-relâmpago: torceu o pé no caminho de casa para o trabalho. Equipara? Sim, é o acidente de trajeto."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Recado sim, dado pessoal não" · "4 exclusões da doença do trabalho" · "Trajeto, viagem e ordem: equiparados".
+
+> 🎯 Questões-alvo: 6be3d171-8fea-5c9a-a62f-2db021f85726, afe7deca-9391-5f8e-8c4b-8a2c3e6b26fe, 0c642ee0-ad03-5a78-8bdd-3f4d4a748e49, 6fdc7741-a949-51bd-a012-9ca6101e4b59
+> ⚖️ Lei 8.213/1991, art. 20, § 1º, e art. 21, I e IV, "a" a "d". Fonte: planalto.gov.br/ccivil_03/leis/l8213cons.htm. Dados pessoais: Lei 13.709/2018 (LGPD).
+
+---
+
+## VA-1766 · Operação segura de máquinas pesadas
+`operacao-segura-maquinas` · Operação de máquinas · 27 questões · fila n.º 822 · Operacional (laranja)
+<!-- fila n=822 -->
+
+1. **antes**
+   - "Antes de ligar: volta de inspeção na máquina, níveis, pneus ou esteiras, e o cinto de segurança em bom estado e ajustado. Se a máquina tombar, é o cinto que mantém o operador dentro da cabine protegida."
+   - _tela:_ **fluxograma** da volta de inspeção ao redor da retroescavadeira, terminando no cinto.
+2. **pessoas**
+   - "Na máquina só vai o operador, no assento. Levar gente na caçamba, na concha ou no estribo é proibido."
+   - _tela:_ **classificação em caixas**: assento ✓ × concha, caçamba, estribo ✗.
+3. **distancia**
+   - "Distância de outras máquinas e de pessoas é a que permite reagir, frear ou desviar com segurança, considerando velocidade, terreno e visibilidade. Não existe um metro mágico."
+   - _tela:_ **mapa** de canteiro com um raio de segurança se ajustando conforme a velocidade.
+4. **declive**
+   - "Em declive, o centro de gravidade manda: velocidade baixa, implemento perto do chão, sem manobra brusca, subindo e descendo em linha reta. Nunca em ponto morto."
+   - _tela:_ **contador** de inclinação: trator com implemento alto balançando × baixo estável.
+5. **sair**
+   - "Para sair do assento, mesmo por um minuto: parar, baixar o implemento no chão, freio de estacionamento, motor desligado e chave retirada."
+   - _tela:_ **linha do tempo** em cinco passos, com a chave saindo da ignição.
+6. **fim**
+   - "No fim do dia, a máquina é limpa e os resíduos retirados. Lama acumulada esconde vazamentos e trincas."
+   - _tela:_ **pergunta-relâmpago**: "saiu da máquina com o motor ligado?" e um X vermelho.
+
+**Resumo:** "Cinto sempre" · "Ninguém na concha" · "Declive: implemento baixo e devagar" · "Saiu: implemento no chão, motor desligado".
+
+> 🎯 Questões-alvo: 67472131-c393-5000-b75b-6f13e0a492e2, 3c9d5f1f-1f8c-5875-9d30-28fd259a1cfc, 6c7fba4a-088b-5c46-aa98-51b92942a257, 7a358894-fb20-5bd4-919c-1b24e73adb82, 3d357ae7-e002-5e63-9418-58ad6f7b7965, 66e289ca-a5f9-5234-8beb-80b67d4eddc7
+> ⚖️ NR-12, Anexo XI (máquinas autopropelidas: cinto, estrutura de proteção na capotagem, proibição de transporte de pessoas fora do posto); NR-31, item 31.12 (máquinas agrícolas). Fonte: gov.br/trabalho-e-emprego.
+
+---
+
+## VA-1767 · Pontos que mais caem: direito administrativo para cargos técnicos (1)
+`pontos-direito-administrativo-1-2` · Direito administrativo · 9 questões · fila n.º 823 · Operacional (laranja)
+<!-- fila n=823 -->
+
+1. **abertura**
+   - "Seis temas de direito que caem até em prova técnica: acessibilidade, química, improbidade, pregão, estrutura da administração e tributos da cidade."
+   - _tela:_ seis **cartões de lei** em leque.
+2. **desenho-universal**
+   - "O Desenho Universal tem sete princípios: uso equitativo, uso flexível, uso simples e intuitivo, informação de fácil percepção, tolerância ao erro, baixo esforço físico e tamanho e espaço para aproximação e uso."
+   - _tela:_ **classificação em caixas**: sete ícones (porta larga, maçaneta de alavanca, placa em braile, rampa…) encaixando em cada princípio.
+3. **quimicos**
+   - "Vocabulário de risco químico: toxicidade é o poder de causar dano; agente tóxico é a substância que causa; toxicidade aguda é o efeito logo após uma exposição curta; mutagênico altera o material genético; teratogênico causa malformação no bebê em gestação."
+   - _tela:_ **tabela comparativa** que se monta: termo × significado × ícone.
+4. **improbidade**
+   - "Improbidade administrativa, desde 2021, exige dolo, a intenção. São três tipos: enriquecimento ilícito, dano ao erário e violação aos princípios. Divergência na interpretação da lei não é improbidade, e o herdeiro responde só até o valor da herança."
+   - _tela:_ **pirâmide** com os três tipos e um selo "dolo" na base.
+5. **pregao**
+   - "O pregão serve para comprar bens e serviços comuns, qualquer que seja o valor. O julgamento é por menor preço ou maior desconto, com lances, e a forma preferida é a eletrônica. Hoje ele está na Lei 14.133."
+   - _tela:_ **linha do tempo**: Lei 10.520/2002 → Lei 14.133/2021 → 30/12/2023, a antiga sai de cena.
+6. **estrutura**
+   - "Administração direta: o próprio ente, com seus ministérios e secretarias, sem personalidade própria. Indireta: autarquias, fundações públicas, empresas públicas e sociedades de economia mista, cada uma com personalidade jurídica."
+   - _tela:_ **fluxograma** em árvore: ente → direta (secretarias) / indireta (quatro caixas).
+7. **tributos**
+   - "Tributos do município: IPTU, ITBI e ISS, que incide sobre serviços como engenharia e obra, mais taxas, como a de coleta de lixo e a de fiscalização de obras, e a contribuição de melhoria."
+   - _tela:_ **pergunta-relâmpago**: carimbo "municipal" batendo em IPTU, ITBI, ISS e taxas; IPVA voando para o Estado.
+
+**Resumo:** "7 princípios do Desenho Universal" · "Improbidade exige dolo" · "Pregão: bem comum, menor preço" · "Município: IPTU, ITBI, ISS e taxas".
+
+> 🎯 Questões-alvo: ff87995b-8340-5bdc-8164-59d26e659240, d3b6f298-2124-5661-a694-8654ec28fcdf, 1c3e1828-f75b-5e95-8239-228bb785a99c, 5292985b-6f77-518b-9426-cad4c350c61c, aa719e76-38db-5912-be86-6eda87f2c281, ff18c545-aef3-5ea4-8adc-f0a6c8f01c50, 6bae510e-342c-5b40-8694-4c9a0fc2a3a0, d02af420-e31b-51e6-95e8-09f30f27d0c6, 1e225a41-8b14-5c6b-b8ff-69c65cd14aee
+> ⚖️ Lei 8.429/1992 com a Lei 14.230/2021 (arts. 1º, §§ 1º e 8º; 8º; 9º a 11); Lei 14.133/2021, art. 6º, XLI, e art. 17, § 2º (pregão, forma eletrônica preferencial); Decreto-Lei 200/1967, art. 4º; CF, arts. 145 e 156; Decreto 5.296/2004, art. 8º, IX (desenho universal). Fonte: planalto.gov.br.
+> ⚠️ **Normas que mudaram:** a Lei 10.520/2002 (pregão), citada nas questões, foi revogada pela Lei 14.133/2021 a partir de 30/12/2023; a regra de bem comum e menor preço continua. O ISS será substituído pelo IBS (EC 132/2023, LC 214/2025), com transição de 2029 a 2032 e extinção em 2033: o vídeo diz "hoje" ao falar do ISS.
+
+---
+
+## VA-1768 · Arrefecimento: o sistema que segura a febre do motor
+`componentes-sistema-arrefecimento` · Mecânica básica · 13 questões · fila n.º 824 · Operacional (laranja)
+<!-- fila n=824 -->
+
+1. **para-que**
+   - "A queima gera muito calor. O sistema de arrefecimento tira esse calor e evita que o motor superaqueça e se estrague."
+   - _tela:_ **contador** de temperatura do motor subindo e o ponteiro sendo segurado na faixa ideal.
+2. **componentes**
+   - "A bomba d'água faz o líquido circular pelo motor; a válvula termostática decide quando ele vai ao radiador; o radiador, com a ajuda da ventoinha, joga o calor no ar; o reservatório de expansão guarda a reserva."
+   - _tela:_ **fluxograma** circular: motor → termostática → radiador e ventoinha → bomba → motor.
+3. **aditivo**
+   - "Na água do radiador vai aditivo específico, na proporção do fabricante. Ele evita ferrugem e oxidação por dentro e muda os pontos de fervura e de congelamento. Água pura oxida as peças."
+   - _tela:_ **tabela comparativa**: com aditivo (canal limpo) × sem aditivo (canal com ferrugem).
+4. **intercooler**
+   - "Motor com turbo tem também o intercooler: um radiador que resfria o ar comprimido antes de entrar no motor. Ar mais frio é mais denso e queima melhor."
+   - _tela:_ ar quente saindo do turbo, passando pelo intercooler e ficando azul.
+5. **cuidados**
+   - "Cuidados: olho no marcador de temperatura, nível conferido com o motor frio a cada abastecimento, mangueira sem vazamento e nunca abrir o reservatório quente: o líquido sai fervendo."
+   - _tela:_ **pergunta-relâmpago**: mão indo à tampa com o motor quente e o aviso "pare".
+
+**Resumo:** "Bomba circula, termostática decide, radiador esfria" · "Aditivo evita oxidação" · "Intercooler esfria o ar do turbo".
+
+> 🎯 Questões-alvo: aa42dcca-a7bd-5aef-a94d-6459085c3b32, 096679ae-8d00-580f-a04f-82be72f202bb, 7466b671-6488-54a7-9c68-27c48b61a648, 21d91d6a-a700-5fec-90c1-7e0c4cdb74aa, 8ded60f7-c7ca-5599-bee1-630def780325, 010a882a-2709-5652-b556-d3e058d14452
+> ⚖️ Conteúdo técnico, sem norma.
+
+---
+
+## VA-1769 · Manutenção preventiva e corretiva
+`manutencao-preventiva-corretiva` · Mecânica básica · 13 questões · fila n.º 825 · Operacional (laranja)
+<!-- fila n=825 -->
+
+1. **diferenca**
+   - "Manutenção corretiva é consertar depois que quebrou. Preventiva é cuidar antes, no prazo do fabricante, por quilômetro ou hora de uso. A preventiva sai mais barata porque evita que o problema cresça."
+   - _tela:_ **tabela comparativa**: preventiva (calendário, custo baixo) × corretiva (guincho, custo alto).
+2. **inspecao-diaria**
+   - "Antes de sair, o motorista confere: combustível, nível do óleo, líquido de arrefecimento, pneus, luzes e freios. Alinhamento e troca de pastilhas são da oficina."
+   - _tela:_ **fluxograma** da volta ao veículo com seis pontos marcados.
+3. **oleo**
+   - "O óleo reduz o atrito entre as peças, ajuda a resfriar e limpa o motor por dentro. Ele não dá potência por si só."
+   - _tela:_ duas engrenagens raspando a seco × girando lisas com uma película de óleo.
+4. **sinais**
+   - "Sinais de que a lubrificação vai mal: completar óleo toda hora, fumaça azulada no escapamento, luz de pressão do óleo acesa e barulho de metal batendo. Hora da oficina."
+   - _tela:_ **classificação em caixas**: quatro alertas, cada um com ícone, caindo em "oficina já".
+5. **pneus-torque**
+   - "Pneu se calibra frio, porque o ar quente infla e engana a leitura. E o aperto certo de porcas e parafusos se confere com o torquímetro."
+   - _tela:_ **pergunta-relâmpago**: calibrador no pneu com um termômetro marcando "frio".
+
+**Resumo:** "Preventiva: antes de quebrar" · "Óleo, água, pneu e luz antes de sair" · "Fumaça azul: queima de óleo" · "Calibre frio".
+
+> 🎯 Questões-alvo: 7905d50f-d8ec-5e95-97ac-22f4a05513de, 0e83e3b1-2254-5a8b-a7f5-14fd52b26557, eed0f646-cc2d-5b9a-b2fe-a43925106164, 2a43d964-8702-5488-b598-bcfcec732cfd, 16f59949-b422-569f-b59a-23c629244d57, 074d9c22-8878-54d5-ba4f-5c588603cb68
+> ⚖️ Conteúdo técnico. CTB, art. 230, XVIII, e art. 27 (verificação das condições do veículo antes de sair). Fonte: planalto.gov.br.
+
+---
+
+## VA-1770 · Pontos que mais caem: mecânica básica (7)
+`pontos-mecanica-basica-7` · Mecânica básica · 13 questões · fila n.º 826 · Operacional (laranja)
+<!-- fila n=826 -->
+
+1. **abertura**
+   - "Hidráulica, ar comprimido, partida, sensores, correias e escapamento. Seis pontos."
+   - _tela:_ vista explodida de um veículo com seis etiquetas.
+2. **hidraulico**
+   - "Sistema hidráulico usa fluido sob pressão, geralmente óleo, para gerar força e movimento. A válvula reguladora mantém a pressão constante. No freio a ar, se ela travar carregando, a válvula de segurança dos reservatórios dispara e solta o excesso."
+   - _tela:_ **fluxograma**: bomba → válvula reguladora → cilindro; ramo "pressão demais" → válvula de segurança.
+3. **amortecedor**
+   - "O amortecedor controla o movimento da mola e impede que o carro fique balançando."
+   - _tela:_ **tabela comparativa**: mola sozinha (sobe e desce várias vezes) × com amortecedor (para logo).
+4. **partida**
+   - "Na partida, quem dá a eletricidade ao motor de arranque é a bateria. Com o motor funcionando, o alternador gera energia e recarrega a bateria."
+   - _tela:_ **linha do tempo**: chave → bateria → motor de arranque → motor liga → alternador recarrega.
+5. **sensores**
+   - "Sensores informam a central eletrônica. O sensor MAP mede a pressão no coletor de admissão, para a central calcular quanto combustível injetar."
+   - _tela:_ coletor de admissão com o sensor MAP enviando um sinal à central.
+6. **correias**
+   - "A correia dentada sincroniza o comando com o virabrequim, sem deslizar nenhum dente. As correias em V e poli-V tocam alternador, bomba e ar-condicionado."
+   - _tela:_ **classificação em caixas**: dentada (sincronismo) × em V (acessórios).
+7. **escapamento**
+   - "O escapamento leva os gases para trás, o catalisador reduz os gases tóxicos e o silencioso abafa o ruído. Óleo lubrificante não tem nada com ele."
+   - _tela:_ **pergunta-relâmpago**: escapamento com três funções acendendo e uma intrusa apagada.
+
+**Resumo:** "Válvula reguladora mantém a pressão" · "Bateria dá a partida" · "MAP: pressão da admissão" · "Dentada sincroniza".
+
+> 🎯 Questões-alvo: c66cd20f-36df-5ac1-88f8-c04fd460da21, a74a4d08-357c-52ff-8e48-8cc653b0efd5, 7065fc78-740d-5180-ad20-fbb58ce0f853, 884e20ce-2726-5fee-a6b9-8706119beb33, 0911f669-29ce-513c-87f5-7a3bd1005279, c6886ec5-6c87-50f9-b63f-3fd73699d6a7, 46047874-e57c-5c1c-a16e-ea67d7f76c5f, 13151f7e-5513-53e2-955c-4de36080058a, b8671f93-3550-5ab4-8a2c-dab3ba241715, bec62242-8928-53b4-88ac-204c14fbf9c3
+> ⚖️ Conteúdo técnico, sem norma.
