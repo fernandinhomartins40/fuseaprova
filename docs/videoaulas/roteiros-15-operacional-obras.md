@@ -1743,3 +1743,57 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) co
 
 > 🎯 Questões-alvo: 4cbb7ff4-98a5-5bf7-a8a5-e8f576db847b, cf38574d-2fce-5b1d-85a3-b0fd83db532f, dbf9be85-b5c7-577f-a913-47cb20913902, 8487bad7-c171-5cc2-bab8-d0fd0de22e5b, 2d60698c-0665-538c-83d3-1baa2bbd88df
 > ⚖️ Anvisa, RDC 216/2004, item 4.3 (controle de vetores e pragas) e RDC 727/2022 (rotulagem de alimentos embalados). Fonte: gov.br/anvisa.
+
+---
+
+## VA-1759 · Pontos que mais caem: higiene pessoal (1)
+`pontos-higiene-pessoal-1` · Higiene pessoal · 5 questões · fila n.º 804 · Operacional (laranja)
+<!-- fila n=804 -->
+
+1. **abertura**
+   - "Álcool, mãos, unhas e dentes. Quatro pontos de higiene pessoal."
+   - _tela:_ pia com sabonete, frasco de álcool em gel e escova.
+2. **alcool**
+   - "Para as mãos, o álcool é o de 70 por cento, em gel. Com essa mistura de água, ele penetra no micróbio e mata. O de 96 ou o absoluto evapora rápido demais e resseca; o metílico é tóxico; o combustível não é para pele."
+   - _tela:_ **tabela comparativa** de frascos: 70% gel ✓; 46%, 96%, metílico e combustível ✗.
+3. **maos**
+   - "A ordem é: lavar com água e sabonete, secar e, depois, passar o álcool em gel. Sabonete limpa; o álcool desinfeta. Ácido e produto de limpeza nunca vão na pele."
+   - _tela:_ **fluxograma**: lavar → secar → álcool 70% → pronto para comer.
+4. **unhas**
+   - "Unhas curtas e limpas, aparadas com cortador ou alicate próprio. Faca, canivete e estilete cortam a pele e infeccionam."
+   - _tela:_ **classificação em caixas**: ✓ cortador e alicate × ✗ faca, canivete, estilete.
+5. **dentes**
+   - "Escovar várias vezes ao dia previne cárie, tártaro e doença da gengiva e deixa o hálito bom. Mas não acaba de vez com os problemas: fio dental e consulta ao dentista continuam."
+   - _tela:_ **pergunta-relâmpago**: "escovar resolve tudo para sempre?" com a resposta aparecendo como selo "não".
+
+**Resumo:** "Mãos: álcool 70% em gel" · "Lava, seca, desinfeta" · "Unha: cortador" · "Escovar ajuda, não resolve sozinho".
+
+> 🎯 Questões-alvo: b61f0c3f-7e7b-5789-a52d-1078719a197d, 9e869172-9f02-55f9-a303-16c1aa2b05f0, 45500f0a-1a81-5d96-9dcf-aa2d6dc963a7, a0f198a9-86b0-58d4-acf7-1ed77cc33343, 656c4153-9711-5089-9563-a9e39aecd245
+> ⚖️ Anvisa, RDC 42/2010 (preparação alcoólica para fricção das mãos) e manual "Segurança do paciente: higienização das mãos" (gov.br/anvisa). Diferença para o VA-675: lá o foco é a rotina da higiene bucal.
+
+---
+
+## VA-1760 · Pontos que mais caem: jardinagem e manejo de plantas (1)
+`pontos-jardinagem-manejo-plantas-1` · Jardinagem e manejo de plantas · 5 questões · fila n.º 805 · Operacional (laranja)
+<!-- fila n=805 -->
+
+1. **abertura**
+   - "Ferramentas, pragas, solo e adubo do jardim. Cinco pontos."
+   - _tela:_ canteiro de praça com ferramentas encostadas.
+2. **ferramentas**
+   - "No jardim: enxada capina, foice e tesourão podam, ancinho junta grama cortada e folhas. Enxó é de carpinteiro, para desbastar madeira."
+   - _tela:_ **classificação em caixas**: jardim × carpintaria, com a enxó mudando de caixa.
+3. **controle-pragas**
+   - "Contra pulgão há três caminhos: o químico, com inseticida; o natural, com calda de sabão, de fumo ou de cinzas; e o biológico, soltando joaninhas, que comem os pulgões."
+   - _tela:_ **tabela comparativa**: químico × natural × biológico, com frasco, calda e joaninha.
+4. **solo**
+   - "Solo arenoso não segura água nem adubo. Ali vão bem as plantas de clima seco, como os cactos. Planta que gosta de umidade sofre."
+   - _tela:_ **mapa** em corte de solo: areia com a água escorrendo e um cacto feliz.
+5. **adubo**
+   - "Adubo orgânico vem de restos de grama, poda e cozinha, que viram composto. O mineral, ou químico, vem da indústria, em pó, granulado ou líquido."
+   - _tela:_ **pergunta-relâmpago**: composteira e saco de adubo químico; "qual é orgânico?".
+
+**Resumo:** "Ancinho junta, enxó é de madeira" · "Químico, natural ou biológico" · "Areia: cacto" · "Resto de grama vira adubo orgânico".
+
+> 🎯 Questões-alvo: fcdbfcdd-a4ef-50c1-8129-b4571f5546dc, 871bdeb8-df4e-5177-bc18-19db41fe6839, 00c6dd8a-a023-5bdc-99cf-7966826ce398, bb34dfed-78bc-5f41-94f6-425238d044af, 0e953117-28d7-558b-8dd9-f24284d82d5d
+> ⚖️ Conteúdo técnico; controle biológico com joaninhas conforme publicações da Embrapa (embrapa.br). Classificação de fertilizantes: Decreto 4.954/2004 (orgânico e mineral), planalto.gov.br.
