@@ -351,3 +351,322 @@ Itens da [fila-videos.json](../plano-conteudo/fila-videos.json) com área "Geral
 > Fonte: Academia Brasileira de Letras, VOLP (academia.org.br/nossa-lingua/busca-no-vocabulario); Acordo Ortográfico de 1990 (Decreto 6.583/2008); BECHARA, *Moderna Gramática Portuguesa*.
 
 ---
+
+## VA-2511 · Pontos que mais caem: como o município se organiza
+`pontos-realidade-municipal-2` · Realidade municipal · 9 questões · lote 0
+<!-- fila n=312 -->
+
+0. **abertura**
+   - "Toda Lei Orgânica, de qualquer cidade, segue a mesma lógica. Quatro pontos que servem para o seu município."
+   - _tela:_ **cartão** "Lei Orgânica = a 'constituição' da cidade" e quatro etiquetas.
+1. **poderes**
+   - "O município tem só dois poderes: o Executivo, chefiado pelo prefeito, eleito pelo voto direto, e o Legislativo, que é a Câmara de Vereadores."
+   - "Não existe Judiciário municipal. O juiz da comarca é do Poder Judiciário do estado. E o Ministério Público não é um poder."
+   - _tela:_ **tabela comparativa**: União (3 poderes) × estado (3) × município (2), com a coluna "Judiciário" do município apagada. Fala 2: o martelo de juiz desliza para a coluna do estado.
+2. **simbolos**
+   - "A Lei Orgânica também define os símbolos do município: o brasão, a bandeira e o hino. Eles somam-se aos símbolos do estado e do país."
+   - _tela:_ **classificação em caixas** "símbolo municipal" × "não é símbolo": brasão, bandeira e hino entram; prefeitura, praça e diário oficial ficam de fora.
+3. **defesa-civil**
+   - "A defesa civil municipal cuida de prevenir, preparar e responder a desastres, como enchente e vendaval. A lei federal de 2012 prevê um sistema em cada nível: o Sistema Nacional, os estaduais e o Sistema Municipal de Proteção e Defesa Civil."
+   - _tela:_ **fluxograma** em ciclo: prevenção → mitigação → preparação → resposta → recuperação. Ao fim, **pirâmide e níveis**: nacional, estadual, municipal.
+4. **ler-um-brasao**
+   - "E como ler um brasão? Cada desenho conta a história da cidade. Trator, enxada, ramo de trigo ou de café falam do trabalho no campo. Serra, rio e pinheiro falam da paisagem. Coroa em forma de muralha, no alto, indica que é um município."
+   - "Na prova, pense no que a cidade produz e onde fica. Elimine o que não combina, como navio numa cidade longe do mar."
+   - _tela:_ **classificação em caixas** com um brasão genérico desmontado: "trabalho" (trator, trigo), "paisagem" (serra, rio, araucária), "cidade" (coroa mural). Fala 2: um navio é arrastado para fora e riscado.
+
+**Resumo:** "Município: Executivo e Legislativo" · "Brasão, bandeira e hino" · "Brasão conta trabalho e paisagem".
+
+> Questões-alvo (conceito): 857875fc-d465-517a-b0d2-ae1ed43c5621, 94c473cc-5776-5008-bf3e-ca45c3952d4a, bccd8203-8c37-5222-a1ca-001f31098e7d, c51aa400-691e-5fb6-86e5-7fc555dc1680. As de brasões e a do ginásio estão em [Fora de vídeo](#fora-de-vídeo).
+> Fonte: Constituição Federal, arts. 18, 29 e 31 (planalto.gov.br); Lei 12.608/2012, arts. 3º a 8º (Política Nacional de Proteção e Defesa Civil).
+
+---
+
+## VA-2512 · Pontos que mais caem: café, conservação e futebol no Paraná
+`pontos-realidade-municipal-4` · Realidade municipal · 9 questões · lote 0
+<!-- fila n=313 -->
+
+0. **abertura**
+   - "Três assuntos do Paraná que aparecem em prova de muita cidade do interior."
+   - _tela:_ **mapa animado** do Paraná, verde, com três ícones: grão de café, árvore e bola.
+1. **ciclo-do-cafe**
+   - "Entre as décadas de 1930 e 1960, o café ocupou o Norte do Paraná. Companhias colonizadoras dividiram a terra em lotes, e famílias de vários estados e imigrantes vieram plantar."
+   - "Muitas cidades do norte e do Vale do Ivaí nasceram nesse período. Em 1975, uma geada forte, a 'geada negra', destruiu os cafezais, e a região passou para a soja, o trigo e o gado."
+   - _tela:_ **mapa animado** do norte do estado sendo pintado de verde-café década a década. Fala 2: **linha do tempo** com o floco de neve em 1975 e os ícones de soja e trigo tomando o lugar.
+2. **unidades-de-conservacao**
+   - "Áreas verdes protegidas por lei se chamam unidades de conservação. Há dois grupos. Proteção integral: a natureza fica quase intocada, como a estação ecológica, a reserva biológica e o parque."
+   - "Uso sustentável: dá para usar com regras, como a área de proteção ambiental e a floresta nacional. A estação ecológica é a mais restrita: serve à pesquisa, e a visita é só educativa."
+   - _tela:_ **classificação em caixas**: "proteção integral" × "uso sustentável", com os tipos caindo em cada caixa e um cadeado na estação ecológica.
+3. **clubes-parana**
+   - "No futebol do Paraná, os três grandes da capital são Athletico, Coritiba e Paraná Clube. No interior, destacam-se o Londrina e o Operário Ferroviário, de Ponta Grossa, apelidado de Fantasma, que já disputou a Série B."
+   - _tela:_ **mapa animado** com pinos em Curitiba (três escudos genéricos), Londrina e Ponta Grossa; um fantasminha aparece no pino de Ponta Grossa.
+
+**Resumo:** "Café no Norte até a geada de 1975" · "Proteção integral × uso sustentável" · "Operário, o Fantasma de Ponta Grossa".
+
+> Questões-alvo (conceito): 2f6e9b48-b6af-5fe0-85f3-03b37bb86fe4, ea6ffc44-d51d-5e34-b8d8-53e19dae819e, 1a368493-6369-5721-9871-6516b0f3268d, 3db40c47-ffaf-5367-939b-7b178acf57bc. As de fatos de um só município estão em [Fora de vídeo](#fora-de-vídeo).
+> Fonte: Lei 9.985/2000 (SNUC), arts. 7º a 21 (planalto.gov.br); Instituto Água e Terra (iat.pr.gov.br, unidades de conservação); Museu Paranaense / SEED-PR (ocupação do Norte do Paraná). ⚖️ Ano da geada negra (18/07/1975): conferir no IDR-Paraná.
+
+---
+
+## VA-2513 · Pontos que mais caem: economia e regiões do Paraná
+`pontos-realidade-municipal-6` · Realidade municipal · 9 questões · lote 0
+<!-- fila n=314 -->
+
+0. **abertura**
+   - "Quatro pontos sobre o Paraná que ajudam em questão de qualquer cidade do interior."
+   - _tela:_ **mapa animado** do Paraná com quatro ícones: folha de fumo, mapa dividido, árvore e engrenagem.
+1. **fumo-centro-sul**
+   - "No Centro-Sul e no Sudeste do Paraná, o fumo é cultura forte. É plantado por famílias em pequenas propriedades, com contrato com a indústria, que compra a safra. As folhas secam em estufas antes da entrega."
+   - _tela:_ **fluxograma**: pequena propriedade → plantio → estufa → indústria, com o mapa do Centro-Sul destacado ao fundo.
+2. **regioes-geograficas**
+   - "O Paraná tem regiões com nome próprio. Os Campos Gerais ficam no Segundo Planalto, com campos e relevo suave ondulado, em torno de Ponta Grossa. O Norte Pioneiro fica na divisa com São Paulo. O Vale do Ribeira, no leste, é a região mais montanhosa e úmida."
+   - _tela:_ **mapa animado** com as regiões acendendo uma a uma, e um corte de relevo mostrando o degrau dos Campos Gerais.
+3. **biomas-turismo**
+   - "Quase todo o Paraná está na Mata Atlântica, que inclui a floresta com araucárias e os campos. O Cerrado aparece só em manchas no norte e nos Campos Gerais. Pampa, Pantanal e Caatinga não estão no estado."
+   - "E o estado é dividido em regiões turísticas. A do extremo oeste se chama 'Cataratas do Iguaçu e Caminhos ao Lago de Itaipu'. ⚖️"
+   - _tela:_ **classificação em caixas**: "biomas do Paraná" (Mata Atlântica grande, Cerrado pequeno) × "fora do Paraná" (Pampa, Pantanal, Caatinga, riscados). Fala 2: **mapa animado** do oeste com cataratas e o lago.
+4. **economia-local**
+   - "Quando a pergunta é o setor que mais pesa numa cidade pequena do interior, pense no que ela tem. Longe do mar, não há indústria naval. Sem grande porto nem minério, não há siderúrgica nem fábrica de carros."
+   - "No Oeste, o forte são as cooperativas agroindustriais: soja, milho, frango e ovos. Granja e grão andam juntos."
+   - _tela:_ **classificação em caixas**: "combina" (grãos, granjas, cooperativa, confecção) × "não combina" (navio, siderurgia, montadora), cada item caindo com um som. Fala 2: **fluxograma** grão → ração → granja → frigorífico.
+
+**Resumo:** "Fumo no Centro-Sul" · "Paraná é Mata Atlântica" · "Elimine o setor que não combina com a cidade".
+
+> Questões-alvo (conceito): d20b554a-a2df-5295-aefe-d7f5b02cf365, f8c72763-ed08-5ee2-95d3-e096c1f2439b, f89e6ce3-2540-50a1-8eb7-f33a99b3ca97, 25d32c25-166b-5f7e-8094-6d868a29ab8d, acb901bf-c7b1-511d-9da6-021268357b68. As de fatos de um só município estão em [Fora de vídeo](#fora-de-vídeo).
+> Fonte: IBGE, Mapa de Biomas do Brasil (2019); IPARDES (ipardes.pr.gov.br, regiões e economia); Secretaria do Turismo do Paraná (turismo.pr.gov.br, regiões turísticas). ⚖️ Nome atual da região turística do oeste.
+
+---
+
+## VA-2514 · Pontos que mais caem: Regência verbal 2 (verbos traiçoeiros)
+`pontos-regencia-verbal-nominal-2` · Regência verbal e nominal · 9 questões · lote 0
+<!-- fila n=315 -->
+
+0. **abertura**
+   - "Quatro grupos de verbos em que a fala do dia a dia e a norma-padrão brigam."
+   - _tela:_ **tabela** com as colunas "no dia a dia" × "na norma" e quatro linhas vazias.
+1. **preferir**
+   - "Preferir já quer dizer 'querer mais'. Então nada de 'preferir mais', e nada de 'do que'. Prefere-se uma coisa a outra: prefiro café a chá."
+   - _tela:_ **cartão** que se corrige: "prefiro ~~mais~~ café ~~do que~~ chá" → "prefiro café **a** chá".
+2. **pagar-perdoar-informar**
+   - "Pagar e perdoar: a coisa vai sem preposição, a pessoa vai com 'a'. Paguei a conta ao garçom. Perdoei a dívida ao amigo."
+   - "Informar tem dois jeitos certos: informar alguém de algo, ou informar algo a alguém. Informei o cliente do horário, ou informei o horário ao cliente. Só não pode usar as duas preposições juntas."
+   - _tela:_ **tabela comparativa** que se monta: verbo × "coisa (sem prep.)" × "pessoa (com a)". Fala 2: duas setas para "informar", cada uma com sua estrutura, e um X na mistura.
+3. **esquecer-lembrar-simpatizar**
+   - "Esquecer e lembrar: ou sem pronome e sem preposição, 'esqueci a chave', ou com os dois, 'esqueci-me da chave'. Misturar, como 'esqueci da chave', a norma não aceita."
+   - "Já simpatizar não tem pronome: simpatizo com a ideia. 'Me simpatizo' está errado."
+   - _tela:_ **classificação em caixas**: "sem me, sem de" e "com me, com de" (certas) × "metade de cada" (riscada). Fala 2: **cartão** "simpatizar com" e o "me" sendo removido.
+4. **namorar-custar**
+   - "Namorar é direto, sem 'com': ela namora o vizinho. E custar, no sentido de ser difícil, tem como sujeito a coisa difícil: custou-me aceitar. Não é 'eu custei a aceitar'."
+   - _tela:_ **cartões** que viram: frase do dia a dia na frente, forma padrão no verso, com o sujeito sublinhado em "custou-me aceitar".
+
+**Resumo:** "Prefere-se uma coisa a outra" · "Paga-se algo a alguém" · "Esqueci a chave ou esqueci-me da chave".
+
+> Questões-alvo: autoral:comuns/comum-regencia#4, #7, #8, #9, #10, #11, #12, #13, #14
+> Fonte: LUFT, Celso Pedro. *Dicionário Prático de Regência Verbal*. Ática; BECHARA, *Moderna Gramática Portuguesa*.
+
+---
+
+## VA-2515 · Pontos que mais caem: Atualidades 11 (surfe, skate, paratletas e Oscar)
+`pontos-atualidades-11` · Atualidades · 8 questões · lote 0
+<!-- fila n=316 -->
+
+0. **abertura**
+   - "Seis pontos de esporte e cultura que voltam sempre em Atualidades."
+   - _tela:_ **cartões** com os seis tópicos.
+1. **quadro-de-medalhas**
+   - "O quadro de medalhas se ordena primeiro pelo número de ouros. Quem tem mais ouro fica na frente, mesmo com menos medalhas no total. Só no empate se olha a prata, e depois o bronze."
+   - "No Pan de Santiago, em 2023, o Brasil bateu o recorde de medalhas: 205 no total. E também o recorde de ouros num Pan fora de casa."
+   - _tela:_ **tabela comparativa** de dois países inventados: A com 10 ouros e 30 medalhas fica acima de B com 8 ouros e 50 medalhas. Fala 2: **contador** subindo até 205.
+2. **modalidades-olimpicas**
+   - "Entre as modalidades olímpicas em que o Brasil tem tradição de medalhas estão o judô, o vôlei, a vela, a ginástica e o skate. Futsal, boliche, bilhar e críquete não estão no programa olímpico."
+   - _tela:_ **classificação em caixas**: "olímpico" × "não olímpico", com os ícones caindo.
+3. **acao-surfe-skate**
+   - "No surfe, Gabriel Medina foi o primeiro brasileiro campeão mundial, em 2014, aos 20 anos, e ganhou de novo em 2018 e 2021. ⚖️ Depois vieram Ítalo Ferreira, campeão em 2019 e ouro olímpico em Tóquio, e Filipe Toledo, campeão em 2022 e 2023."
+   - "No skate, a Rayssa Leal, a 'Fadinha', ganhou prata em Tóquio aos 13 anos e bronze em Paris."
+   - _tela:_ **linha do tempo** do surfe: 2014, 2018, 2019, 2021, 2022, 2023, cada ano com o nome do campeão. Fala 2: **cartão** da Fadinha com "prata 2021 · bronze 2024".
+4. **atletas-brasileiras**
+   - "Para não errar a associação: Maria Lenk é natação, Fernanda Garay é vôlei, Natália Falavigna é taekwondo e Marta é futebol."
+   - _tela:_ **tabela** atleta × esporte, montando linha por linha com o ícone do esporte.
+5. **oscar**
+   - "Em 2025, 'Ainda Estou Aqui', de Walter Salles, foi o primeiro filme brasileiro a ganhar o Oscar de melhor filme internacional. Ele conta a história de Eunice Paiva, vivida por Fernanda Torres, que foi indicada a melhor atriz."
+   - "'Central do Brasil' e 'Cidade de Deus' foram indicados antes, mas não ganharam."
+   - _tela:_ **linha do tempo** do Brasil no Oscar: 1999 (indicação) → 2004 (indicações) → 2025 (estatueta dourada acende).
+6. **paratletas**
+   - "Gabriel Araújo, o Gabrielzinho, da natação, foi eleito o melhor paratleta do mundo de 2024 pelo jornal francês L'Équipe, depois de três ouros em Paris. ⚖️"
+   - "E Oscar Pistorius, velocista sul-africano que corria com próteses, foi o primeiro amputado das duas pernas a disputar uma Olimpíada, em 2012. No ano seguinte, matou a namorada e foi condenado por homicídio."
+   - _tela:_ **cartão** com medalhas de ouro e o logo genérico de jornal. Fala 2: **linha do tempo** de Pistorius: Londres 2012 → 2013 → condenação, com a bandeira da África do Sul.
+
+**Resumo:** "Quadro de medalhas: ouro primeiro" · "Medina, Ítalo e Toledo no surfe" · "Ainda Estou Aqui: Oscar em 2025".
+
+> Questões-alvo: 2b67ce4a-3b21-532f-afb1-ceff5da137d2, 40d5c5eb-cb68-5650-9c31-81bf2f3d4894, 4906933f-ceb1-50f1-87b4-b50288557ab2, 58efeffb-a923-5a35-8411-d599e08057c4, 8933bc6e-b593-588e-8778-a21414979c10, bdf11ace-603e-5562-9ab1-92ea8b367c04, c661b2d0-9a2a-592b-bfa7-d2665aeada2b, e0cb0e88-ec3b-5f82-9a4b-55f7281c5270
+> Fonte: COB (cob.org.br, Santiago 2023); CPB (cpb.org.br, Paris 2024); Academia de Artes e Ciências Cinematográficas (oscars.org, 97ª edição, 02/03/2025); WSL (worldsurfleague.com, campeões mundiais). ⚖️ A questão e0cb0e88 fala em Medina com quatro títulos; a WSL lista três (2014, 2018, 2021): conferir e, se for o caso, registrar defeito na revisão de questões.
+
+---
+
+## VA-2516 · Pontos que mais caem: Atualidades 13 (conflitos e economia mundial)
+`pontos-atualidades-13` · Atualidades · 8 questões · lote 0
+<!-- fila n=317 -->
+
+0. **abertura**
+   - "Guerra e comércio no mundo: seis pontos, com quem é quem em cada um."
+   - _tela:_ **mapa animado** do mundo com seis pinos.
+1. **gaza**
+   - "Em outubro de 2023, o grupo Hamas atacou Israel, e Israel respondeu com uma ofensiva na Faixa de Gaza. O bloqueio levou a uma das piores crises de fome e de deslocamento do século."
+   - _tela:_ **mapa animado** de Israel e da Faixa de Gaza, com a **linha do tempo** começando em "07/10/2023".
+2. **sudao**
+   - "No Sudão, desde abril de 2023, o exército luta contra um grupo paramilitar, as Forças de Apoio Rápido, a RSF. Milhões fugiram, sobretudo para os vizinhos Chade e Egito."
+   - _tela:_ **mapa animado** do nordeste da África com setas saindo do Sudão para o Chade e o Egito.
+3. **siria**
+   - "Na Síria, a guerra civil começou em 2011, com protestos contra o governo de Bashar al-Assad na Primavera Árabe. Em dezembro de 2024, uma ofensiva rebelde liderada pelo grupo HTS tomou Damasco, e Assad fugiu para a Rússia."
+   - _tela:_ **linha do tempo** 2011 (protestos) → 2024 (queda de Assad), com o mapa da Síria mudando de cor.
+4. **ucrania-otan**
+   - "A Rússia invadiu a Ucrânia em fevereiro de 2022. A guerra virou teste de tecnologia, como os drones kamikazes usados contra a rede elétrica."
+   - "Com medo da Rússia, dois países vizinhos deixaram a neutralidade e entraram na Otan, a aliança militar do Ocidente: a Finlândia, em 2023, e a Suécia, em 2024."
+   - _tela:_ **mapa animado** da Europa: seta da Rússia para a Ucrânia e um drone cruzando. Fala 2: a Finlândia e depois a Suécia ganham a cor da Otan, com os anos.
+5. **tarifas**
+   - "Em 2025, os Estados Unidos, maior economia do mundo, aumentaram as tarifas de importação contra vários parceiros, inclusive o Brasil. Tarifa é um imposto sobre o produto que vem de fora: encarece a importação e protege a indústria local."
+   - _tela:_ **fluxograma**: produto importado → alfândega com "+ tarifa" → preço maior na prateleira.
+6. **avioes**
+   - "Na aviação, três gigantes: a americana Boeing, a europeia Airbus e a brasileira Embraer, de São José dos Campos, forte em jatos regionais e executivos. A Bombardier é canadense."
+   - _tela:_ **tabela comparativa** fabricante × país, com uma bandeira em cada linha e um avião decolando na linha da Embraer.
+
+**Resumo:** "Gaza 2023, Sudão 2023, Síria 2024" · "Finlândia e Suécia na Otan" · "Embraer é brasileira".
+
+> Questões-alvo: 005f863a-0e66-5344-9ffd-a7637a8b4c33, 04504399-336d-5bf9-b4b7-e27cff66f49a, 164b171a-9d30-58bb-9cd2-ef80601a960c, 5b16561c-8969-5be3-8e5b-93c216bc44cc, 622e1de4-86e7-589d-8fac-7902318f9082, cbb8920a-b744-57a5-91d9-2f313e5b7601, d5586521-ae3d-5ede-9489-9ec773418815, efee7558-bcf2-5401-b283-147cd763b2b6
+> Fonte: Agência Brasil (agenciabrasil.ebc.com.br: queda de Assad em 08/12/2024; adesão da Suécia à Otan em 07/03/2024; tarifas dos EUA em 2025); ACNUR (acnur.org, Sudão); Otan (nato.int, países membros).
+
+---
+
+## VA-2517 · Pontos que mais caem: Atualidades 7 (COP30, SinPatinhas e Brasília)
+`pontos-atualidades-7` · Atualidades · 8 questões · lote 0
+<!-- fila n=318 -->
+
+0. **abertura**
+   - "A conferência do clima no Brasil, o RG dos animais e outros pontos que caem em Atualidades."
+   - _tela:_ **cartões** com os tópicos e um globo verde ao fundo.
+1. **cop30**
+   - "COP é a conferência anual da ONU sobre mudança do clima. A 30ª, a COP30, foi em novembro de 2025, em Belém, no Pará. Foi a primeira numa cidade da Amazônia e marcou os dez anos do Acordo de Paris."
+   - "Não confunda com a Rio+20, de 2012, sobre desenvolvimento sustentável, nem com a cúpula do G20, que reúne as maiores economias."
+   - _tela:_ **mapa animado** do Brasil com o pino em Belém e a floresta ao redor; **linha do tempo** 2015 (Acordo de Paris) → 2025 (COP30). Fala 2: **classificação em caixas** "clima (COP)" × "outros encontros" (Rio+20, G20, Fórum Econômico).
+2. **cop30-polemica**
+   - "Durante a COP30, o chanceler da Alemanha, Friedrich Merz, gerou polêmica ao dizer que os jornalistas alemães ficaram felizes de deixar Belém. A fala teve resposta de autoridades brasileiras."
+   - _tela:_ **cartão** com a bandeira da Alemanha, um balão de fala e o pino de Belém. ⚖️
+3. **sinpatinhas**
+   - "O SinPatinhas é o Cadastro Nacional de Animais Domésticos, lançado em abril de 2025 pelo Ministério do Meio Ambiente. Ele dá um RG gratuito a cães e gatos, feito pela internet com a conta gov.br."
+   - "O cadastro é voluntário, vale para animal com ou sem microchip, e a carteirinha tem um QR Code que mostra só o telefone do tutor."
+   - _tela:_ **fluxograma**: login gov.br → dados do animal e foto → carteirinha com QR Code. Fala 2: **cartões** "gratuito", "voluntário", "cães e gatos", "com ou sem chip".
+4. **palacios-animais**
+   - "Na troca de governo, em 2023, a morte de carpas do lago do Palácio da Alvorada virou polêmica: os peixes tinham sido presente do imperador do Japão. ⚖️"
+   - "Lembre os palácios: Alvorada é a residência do presidente, Planalto é o local de trabalho, e Jaburu é a residência do vice."
+   - _tela:_ **tabela comparativa** palácio × função, com o desenho de cada prédio. Fala 2 antes, fala 1 depois: um lago com carpas no Alvorada.
+5. **cinebiografias**
+   - "E no cinema, as cinebiografias brasileiras: 'Mussum, o Filmis', de 2023, conta a vida do trapalhão Mussum. 'Minha Fama de Mau' é sobre Erasmo Carlos, e 'Marighella', sobre o guerrilheiro."
+   - _tela:_ **tabela** filme × biografado, com um rolo de filme passando.
+
+**Resumo:** "COP30: Belém, novembro de 2025" · "SinPatinhas: RG gratuito de cães e gatos" · "Alvorada é a casa do presidente".
+
+> Questões-alvo: ab21554e-6abc-5fc9-bd0d-125e031c3e79, 5710d102-1ffa-5cce-9abf-28ab8c8bfc47, 072ffd4f-507c-58d6-ad53-48bbdb1a3776, ce58731c-ff2e-5bcf-8a7e-ac66d79a24a5, 3566a88d-b5e2-58e0-89b0-8d4aa5e24d29, f00b3278-c430-5dac-b808-885ddd69bffd, 0cae9a26-c75a-5a44-acaa-8621d539cd3d, e1330c0c-0cb5-560b-b035-e6f119fc9e47
+> Fonte: Agência Brasil, "Saiba como funciona o SinPatinhas" (abril de 2025); gov.br/mma, perguntas e respostas sobre o SinPatinhas (Lei 15.046/2024); cop30.br e gov.br/planalto (COP30 em Belém, 10 a 21/11/2025). ⚖️ Fala de Merz e o caso das carpas: conferir data e detalhes na Agência Brasil antes de gravar.
+
+---
+
+## VA-2518 · Pontos que mais caem: Concordância 1
+`pontos-concordancia-verbal-1` · Concordância verbal · Concordância nominal · Acentuação gráfica · 8 questões · lote 0
+<!-- fila n=319 -->
+
+0. **abertura**
+   - "Concordância é fazer as palavras combinarem. Cinco pontos que a prova cobra sempre."
+   - _tela:_ **cartão** com duas peças de quebra-cabeça se encaixando e cinco etiquetas.
+1. **verbo-e-sujeito**
+   - "O verbo concorda com o sujeito em número e pessoa. 'A meta é crescer' vai para o plural como 'as metas são crescer'. Se o sujeito vira 'nós', o verbo vira 'nós': nós queríamos."
+   - "Cuidado: só mude o que depende do sujeito. O resto da frase fica como está."
+   - _tela:_ **fluxograma**: o sujeito muda para o plural e uma seta puxa o verbo junto; as outras palavras ficam cinzas, paradas.
+2. **concordancia-nominal**
+   - "Artigo, adjetivo e numeral acompanham o substantivo: as cadeiras novas, os dois alunos. E 'anexo' é adjetivo: concorda com o que vem anexado. Seguem anexas as notas. Segue anexo o recibo."
+   - _tela:_ **tabela comparativa**: substantivo × anexo, com "notas → anexas" e "recibo → anexo" acendendo juntos.
+3. **haver-fazer**
+   - "Haver no sentido de existir e fazer indicando tempo não têm sujeito. Ficam sempre no singular: havia muitas pessoas; faz cinco anos. E o verbo que acompanha também fica no singular: deve haver soluções."
+   - "Já existir tem sujeito e vai para o plural: existem soluções."
+   - _tela:_ **classificação em caixas**: "sempre singular" (haver = existir, fazer = tempo) × "concorda" (existir), com exemplos caindo. "Houveram" e "fazem anos" aparecem riscados.
+4. **oracao-restritiva**
+   - "Vírgula também muda o sentido. 'Os funcionários que chegaram cedo ganharam folga': só os que chegaram cedo. É restritiva e não tem vírgula."
+   - "Com vírgulas, 'os funcionários, que chegaram cedo, ganharam folga', quer dizer todos. E nunca separe o sujeito do verbo com uma vírgula só."
+   - _tela:_ **tabela comparativa** A × B: sem vírgula (um grupo destacado dentro da multidão) × com vírgulas (a multidão toda acesa). Fala 2: uma vírgula solta entre sujeito e verbo é arrancada.
+5. **monossilabos-tonicos**
+   - "E o acento dos monossílabos: os tônicos terminados em a, e, o, seguidos ou não de s, levam acento. Pá, pé, nós, três. Já 'jovens' é paroxítona terminada em 'ens': sem acento."
+   - _tela:_ **cartões** com pá, pé, pó e mais "jovens" sem acento numa caixa à parte.
+
+**Resumo:** "Verbo acompanha o sujeito" · "Haver e fazer de tempo: singular" · "Restritiva não tem vírgula".
+
+> Questões-alvo: 5000a7ce-9c7c-533e-8385-468dfc8da32d, 0fab25d9-ec4c-58ec-9974-9afff7bd4fde, 11c05312-bb15-50f2-9b57-2f76b01e011c, 3abbcf5a-6bc3-5be9-b386-dd32e8651d52, 3eb9c23a-0f38-5c08-98f3-21db9eb0e735, d29a40bf-5f2b-527f-8634-4230ed397bd3, f8b2ebb8-39f3-50fb-9b8a-b0062f9014c2, fbf803ad-4374-5125-861f-8278c9389c68
+> Fonte: BECHARA, *Moderna Gramática Portuguesa*; CUNHA, Celso; CINTRA, Lindley. *Nova Gramática do Português Contemporâneo*; Acordo Ortográfico (Decreto 6.583/2008), bases VIII e IX.
+
+---
+
+## VA-2519 · Pontos que mais caem: Frações e decimais 1
+`pontos-fracoes-decimais-1` · Frações e decimais · 8 questões · lote 0
+<!-- fila n=320 -->
+
+0. **abertura**
+   - "Fração é parte de um inteiro. Seis situações que a prova repete, todas com números de exemplo."
+   - _tela:_ **cartão** com uma pizza dividida e seis etiquetas.
+1. **fracao-de-um-total**
+   - "Para achar uma fração de um total, divida pelo de baixo e multiplique pelo de cima. 3 de cada 8 de 400 pessoas: 400 dividido por 8 dá 50. Vezes 3, 150."
+   - _tela:_ **pessoas em grade**: 8 bonecos com 3 coloridos; depois a grade se multiplica até 400 e o **contador** marca 150.
+2. **somar-e-o-resto**
+   - "Quando o total é dividido em várias frações e a pergunta é o que sobra, calcule cada parte e subtraia. De 120 metros, um quarto vai para um uso e um sexto para outro. Um quarto de 120 é 30. Um sexto é 20. Sobram 120 menos 50, 70."
+   - "Ou some as frações com o mesmo denominador: um quarto é 3 doze avos, um sexto é 2 doze avos. Total 5 doze avos, sobram 7 doze avos de 120, que é 70."
+   - _tela:_ **barra** de 120 sendo pintada: 30 de uma cor, 20 de outra, e o resto, 70, acende. Fala 2: as frações trocam de roupa para doze avos e somam.
+3. **quanto-falta**
+   - "Quanto falta para encher? O inteiro menos o que já tem. Um tanque com 5 oitavos ocupados precisa de 3 oitavos para ficar cheio."
+   - _tela:_ tanque dividido em 8 faixas, 5 azuis e 3 vazias piscando.
+4. **aumentar-uma-fracao**
+   - "Aumentar um quarto é somar um quarto do próprio valor. 80 mais um quarto de 80: 80 mais 20, 100."
+   - _tela:_ **fluxograma**: 80 → (÷ 4) → 20 → (+ 80) → 100.
+5. **arredondar-para-cima**
+   - "Se a fração dá número quebrado de pessoas ou votos, pense no mínimo necessário. Dois terços de 25 é 16,66. Como não existe 0,66 de pessoa, o mínimo para chegar a dois terços é 17."
+   - _tela:_ **contador** 16,66 com o "0,66" virando uma pessoa inteira e o número saltando para 17.
+6. **dividir-o-que-sobrou**
+   - "Três amigos dividiriam 12 fatias, 4 para cada. Um comeu só 2. As 2 que ele deixou foram divididas pelos outros dois: cada um comeu 4 mais 1, 5 fatias. Em fração da pizza: 5 de 12, cinco doze avos."
+   - _tela:_ pizza de 12 fatias com três cores; duas fatias do primeiro migram, uma para cada amigo, e a fração 5/12 aparece.
+
+**Resumo:** "Divide pelo de baixo, multiplica pelo de cima" · "Sobra = inteiro menos as partes" · "Pessoa quebrada? Arredonda para cima".
+
+> Questões-alvo: 16a04be2-e47f-5e37-8fdc-3785400db8f4, 3460484f-bb60-58b4-a797-20060417c023, 55fd16ec-bb6e-52b2-8e04-bee52be8ea75, 609f4031-6320-50f0-a053-4c6286117a7b, 85cf13e0-0acd-52ca-aa11-3d15eb028c2d, a0c50d4d-0fa0-5c13-b535-f854cf341233, ca55276f-5d77-5384-b09a-da420e44c6b2, daada23c-4214-5284-b67a-91e01860ad75
+> Fonte: exemplos autorais, números conferidos (400 ÷ 8 × 3 = 150; 30 + 20 = 50 e 120 − 50 = 70; 7/12 × 120 = 70; 80 + 20 = 100; 2/3 × 25 = 16,67 → 17; 4 + 1 = 5 de 12).
+
+---
+
+## VA-2520 · Pontos que mais caem: Interpretação de texto 1
+`pontos-interpretacao-texto-1` · Interpretação de texto · 8 questões · lote 0
+<!-- fila n=321 -->
+
+0. **abertura**
+   - "Interpretar é ler o que o texto diz e o que ele deixa entender, sem inventar. Seis pontos para acertar."
+   - _tela:_ **cartão** com uma lupa sobre um parágrafo e seis etiquetas.
+1. **ideia-central**
+   - "A ideia central é a frase que resume o texto todo, não um detalhe. Pergunte: se eu tivesse uma linha para contar o texto, o que diria?"
+   - "Desconfie das alternativas com 'sempre', 'nunca', 'apenas' e 'exclusivamente'. Quase sempre exageram o que o texto disse."
+   - _tela:_ **pirâmide e níveis**: ideia central no topo, detalhes embaixo. Fala 2: as palavras "sempre", "nunca", "apenas", "exclusivamente" caem com um selo vermelho "exagero".
+2. **opiniao-e-justificativa**
+   - "A opinião é o que o autor defende. A justificativa vem depois de palavras como 'pois', 'porque' e 'já que'. 'O parque deve abrir à noite, porque muita gente só tem esse horário livre': a justificativa é a parte depois do 'porque'."
+   - _tela:_ **fluxograma**: opinião → "porque" → justificativa, com a frase de exemplo dividida em duas cores.
+3. **confronto-de-argumentos**
+   - "Quando o texto mostra quem é a favor e quem é contra, com 'por outro lado' ou 'no entanto', o objetivo é confrontar argumentos e fazer o leitor pensar, não defender um lado só."
+   - _tela:_ **tabela comparativa** A × B, "a favor" × "contra", com uma balança no meio que fica equilibrada.
+4. **inferencia**
+   - "Inferir é concluir pelas pistas. 'Maria olhou o céu escuro e pegou o guarda-chuva'. O texto não diz que vai chover, mas dá para inferir que ela acha que vai."
+   - "A inferência precisa de apoio no texto. Se a alternativa vai além das pistas, é invenção."
+   - _tela:_ **cartões**: pista 1 (céu escuro) + pista 2 (guarda-chuva) = conclusão. Fala 2: uma alternativa exagerada flutua para fora do quadro do texto.
+5. **inferencia-poema**
+   - "No poema, a linguagem é figurada. Leia a imagem: quando um poeta compara o amor a uma chama, está falando de algo intenso, que pode acabar. Pense no que a imagem sugere, não no sentido literal."
+   - _tela:_ **cartão** com uma chama que cresce e depois diminui, e as palavras "intenso" e "passageiro" surgindo.
+6. **conclusoes-possiveis**
+   - "Na conclusão possível, fique com a alternativa mais moderada. Se o texto diz que um projeto ajudou, a conclusão é que ajudou, não que resolveu todos os problemas nem que foi a única causa."
+   - _tela:_ **classificação em caixas**: "o texto permite" (ajudou, contribuiu) × "vai além" (resolveu tudo, apenas por isso).
+
+**Resumo:** "Ideia central resume tudo" · "Justificativa vem depois do porque" · "Inferência tem pista no texto".
+
+> Questões-alvo: 64115360-8107-51d5-8e39-c7989b762b9a, 6889e698-a8e1-5f2a-ac48-bcf34cd92736, ac071cc5-235e-530b-bad0-dc833064f163, e3054d70-8412-5fac-8930-3e3fbe393e90, ebd3b602-899b-5926-8a36-cbb5e1e166b0, edb4102a-1feb-52e3-a505-d3a87e1691cd, fa9b9e2a-3b31-501a-8451-3e186a9ce46d, fd3e6636-4c10-565f-81a1-58032c39a3bd
+> Fonte: KOCH, Ingedore; ELIAS, Vanda. *Ler e compreender os sentidos do texto*. Contexto; FIORIN, José Luiz; SAVIOLI, Francisco Platão. *Para entender o texto*. Ática.
+
+---
