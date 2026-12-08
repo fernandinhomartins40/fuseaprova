@@ -653,3 +653,424 @@ Itens 301+ da [fila-videos.json](../plano-conteudo/fila-videos.json) das áreas 
 
 > Questões-alvo: de88347f-45ec-5590-b45a-726a381b15f5, b3d50d80-23a0-5c3b-8129-1f37abdf620c, c1771388-de04-57ec-8eae-b562b6e03f9d, b1339e4a-fcb2-5881-aedd-5429a308c5e4, 1f90afa7-8edf-5f9d-bf7f-e708d1ba00f6, b72b6ace-10b8-5ad7-b199-31cc49f7e9fd, 6697a6ab-1f4e-5ee9-8f4c-82f54d274f1e
 > Fonte: LDB, arts. 12 a 14 e 67 (planalto.gov.br/ccivil_03/leis/l9394.htm); CF/1988, art. 206, V e VI; Freire, A educação na cidade; Libâneo, Organização e gestão da escola; Veiga, Projeto político-pedagógico da escola.
+
+---
+
+## VA-2120 · Pontos que mais caem: estoque, ARO, imobilizado e resultado orçamentário
+`pontos-contabilidade-publica-2` · Contabilidade pública · 9 questões · lote 0
+<!-- fila n=466 -->
+
+1. **abertura**
+   - "Seis pontos de contabilidade pública em que a banca dá números. A chave é sempre perguntar: isso é orçamentário ou patrimonial?"
+   - _tela:_ **tabela comparativa** de duas colunas fixas que acompanha o vídeo inteiro: "orçamentário" (empenho) e "patrimonial" (ativo, passivo, VPD).
+2. **estoque**
+   - "Comprar material para estoque é despesa orçamentária quando é empenhada. Mas no patrimônio é só troca: sai dinheiro, entra estoque no ativo."
+   - "A variação patrimonial diminutiva só aparece quando o material é consumido."
+   - _tela:_ **fluxograma**: empenho (coluna orçamentária acende) → almoxarifado (ativo sobe) → consumo (VPD aparece). Caixas de material andam numa esteira azul.
+3. **resultado**
+   - "O resultado orçamentário compara receita arrecadada com despesa empenhada. Pertence ao exercício a despesa nele empenhada."
+   - "Entra tudo que é orçamentário: despesa corrente, de capital, juros, inversões e até a reserva de contingência na dotação. Já caução e depósito de terceiros são extraorçamentários e ficam fora."
+   - _tela:_ **contador e percentuais**: balança com "arrecadada" de um lado e "empenhada" do outro; o ponteiro marca superávit ou déficit. Fala 2: uma caixa "caução" é barrada na porta.
+4. **saldo-dotacao**
+   - "Saldo da dotação é quanto ainda dá para empenhar. A conta: dotação inicial, mais créditos adicionais, menos anulações, menos o que já foi empenhado."
+   - "A previsão da receita não entra nessa conta. Ela é do outro lado do balanço."
+   - _tela:_ **fluxograma** de soma: dotação inicial + créditos − anulações = dotação atualizada − empenhado = saldo, com os números se montando em fichas.
+5. **fluxo-caixa**
+   - "No fluxo de caixa projetado, o tesoureiro lança entradas e saídas dia a dia. Assim ele vê em que dias o saldo fica negativo, mesmo que o mês feche positivo."
+   - _tela:_ **linha do tempo** de um mês com uma linha de saldo que desce abaixo do zero por alguns dias e depois sobe; a faixa negativa fica vermelha.
+6. **aro**
+   - "A antecipação de receita orçamentária, a ARO, cobre falta de caixa durante o ano. O dinheiro que entra é extraorçamentário, e devolver o principal também."
+   - "Já os juros e encargos são despesa orçamentária, empenhada a cada período. A ARO tem que ser quitada até dez de dezembro, e não pode no último ano de mandato."
+   - _tela:_ **tabela comparativa**: principal (extraorçamentário, cinza) × juros (orçamentário, azul). Fala 2: **linha do tempo** com o marco "10/12" e um calendário do último ano de mandato bloqueado. ⚖️
+7. **imobilizado**
+   - "Comprou um equipamento parcelado? A despesa orçamentária é o valor total, empenhado na compra. Pagar as parcelas depois não é despesa nova."
+   - "E a depreciação mensal é variação patrimonial, não despesa orçamentária."
+   - _tela:_ **cartão**: um equipamento com etiqueta "empenho total no mês da compra"; as parcelas seguintes passam com o selo "só pagamento". Fala 2: o equipamento perde brilho aos poucos com a etiqueta "depreciação · VPD".
+
+**Resumo:** "Resultado: arrecadada menos empenhada" · "ARO: principal fora, juros dentro do orçamento" · "Depreciação não é despesa orçamentária".
+
+> Questões-alvo: e5db090e-4f39-5dec-b1c9-d015248f5e6d, d14ed751-3965-529c-bfc9-99a4d2c69654, 1e01f96f-47e1-5ef7-86fc-240b6613fe59, a2c4e9e1-57a2-515e-b709-0473def0b644, c6736940-3378-5ee9-8d30-9ce3a38b23ed, eb1661f8-bd07-59d6-b26c-0414cb20798f, 1bbfcf7c-5f1c-51d6-805f-d4f76e375de0, d7c64088-9c03-51b5-b1cd-d45250b84130, 98ccd2ef-d725-51b1-8b90-72d833cf01aa
+> Fonte: Lei 4.320/1964, arts. 3º, 35, 102 e 103 (planalto.gov.br/ccivil_03/leis/l4320.htm); LRF, art. 38 (planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm); MCASP, 11ª ed. (Tesouro Nacional), Partes I e V. ⚖️ Conferir a edição vigente do MCASP.
+
+---
+
+## VA-2121 · Pontos que mais caem: ataques, sites seguros e equipamentos de rede
+`pontos-nocoes-informatica-3` · Noções de informática · 7 questões · lote 0
+<!-- fila n=467 -->
+
+1. **abertura**
+   - "Cinco pontos de internet e segurança. Os nomes em inglês assustam, mas a ideia é simples."
+   - _tela:_ **cartão**: um globo azul de rede com um cadeado e um anzol orbitando.
+2. **ataques**
+   - "Programa malicioso, o malware, é o nome geral. Vírus, cavalo de Troia e spyware são tipos dele."
+   - "O cavalo de Troia parece um programa útil, mas abre a porta para o invasor. E negação de serviço é sobrecarregar um site até ele cair."
+   - _tela:_ **classificação em caixas**: caixa grande "malware" com caixas menores dentro (vírus, cavalo de Troia, spyware). Fala 2: um cavalo de madeira abrindo uma porta e um servidor recebendo uma avalanche de pedidos.
+3. **spoofing**
+   - "Spoofing vem do inglês spoof, fingir. É o ataque em que alguém falsifica a identidade: um endereço de e-mail, um número de rede ou um site, para se passar por quem não é."
+   - _tela:_ **tabela comparativa**: remetente verdadeiro × remetente falso, quase idênticos, com uma lupa mostrando a letra trocada.
+4. **sites**
+   - "Site é um conjunto de páginas num endereço da internet. Serve para informar, vender, prestar serviço público, ensinar."
+   - "Para saber se a conexão é segura, olhe o cadeado e o https no começo do endereço. O s é de seguro: os dados vão criptografados."
+   - _tela:_ **cartão**: barra de endereços gigante; o "https" e o cadeado pulsam. Fala 2: a letra "s" se destaca com a palavra "seguro".
+5. **rede**
+   - "Equipamentos de rede: o roteador escolhe o melhor caminho para o pacote chegar a outra rede. O hub só repete o sinal para todos."
+   - "Protocolo é o conjunto de regras que permite a comunicação. E o proxy é um servidor intermediário entre a rede interna e a externa."
+   - _tela:_ **fluxograma** de rede: computador → hub (sinal para todos) → roteador (seta escolhendo um caminho) → proxy (porteiro) → internet. Fala 2: um livro de regras "protocolo" sobre as setas.
+
+**Resumo:** "Malware é o nome geral" · "Spoofing é falsificar identidade" · "Roteador escolhe o caminho".
+
+> Questões-alvo: 30c04d69-4b03-5525-80e7-b9d8332db745, ec34fcf7-1e5a-5577-a51b-7689d52eccda, 8cc60926-741f-5245-97e1-d88316976e39, 38572d71-4f2c-5882-b38d-eb0cab894bb9, 508f1f00-ebc1-5f62-ba70-8bef9c540ddf, 67f11bef-0fc5-5499-bc0b-691eae963c33, aa6f6e87-d564-5a10-b2e6-af548ca2aff5
+> Fonte: Cartilha de Segurança para Internet (cartilha.cert.br); Tanenbaum, Redes de computadores. Sem norma legal.
+
+---
+
+## VA-2122 · Pontos que mais caem: estoque, inventário e classificação de materiais
+`pontos-administracao-materiais-1` · Administração de materiais · 7 questões · lote 0
+<!-- fila n=475 -->
+
+1. **abertura**
+   - "Cinco pontos de administração de materiais. Um deles cai três vezes seguidas: o que é inventário."
+   - _tela:_ **cartão**: prateleiras de almoxarifado em azul, com etiquetas e uma prancheta de contagem.
+2. **layout**
+   - "Arranjo físico, ou layout, é onde ficam pessoas, máquinas e materiais. É a primeira coisa que se nota ao entrar num local de trabalho, e define o fluxo e o custo da operação."
+   - _tela:_ **fluxograma** visto de cima: a mesma sala em dois arranjos; no ruim, as setas de percurso se cruzam; no bom, seguem em linha.
+3. **inventario**
+   - "Inventário físico é a contagem física dos itens em estoque. Serve para conferir se o que existe na prateleira bate com o que está no registro."
+   - "Quanto mais bate, maior a acurácia do estoque. Acurácia é o resultado; inventário é a contagem."
+   - _tela:_ **tabela comparativa**: "prateleira" × "sistema", com números que se conferem item a item; um contador de acurácia sobe até 100%.
+4. **por-que-estoque**
+   - "Por que manter estoque? Para atender bem o usuário, ganhar na compra em lote, se proteger de variação de preço e de demanda e não parar por atraso de fornecedor."
+   - _tela:_ **classificação em caixas**: cinco caixas com ícones (pessoa atendida, caminhão cheio, gráfico de preço, relógio, fábrica funcionando).
+5. **classificacao**
+   - "Classificar é juntar materiais por características parecidas. A boa classificação é abrangente, flexível e prática."
+   - "Tipos comuns: material de estoque, que se repõe sempre, e material não de estoque, comprado só quando precisa; e a curva ABC, que separa pelo valor."
+   - _tela:_ **pirâmide e níveis** da curva ABC: A no topo, poucos itens e muito valor; C na base, muitos itens e pouco valor. Fala 1: caixas se agrupando por cor.
+
+**Resumo:** "Inventário é contagem física" · "Acurácia: físico igual ao registro" · "Classificar é agrupar por semelhança".
+
+> Questões-alvo: 17d09fa1-573a-51a3-9383-18702cd056e2, 60d9f9e9-df18-5e0f-8731-db36003734ea, a4047b0e-b8a1-56fe-ad9d-b02ff59be9dd, 1c3999cc-e145-55a3-bf33-6cb95fcfb95a, 511b1cae-9864-54e0-8fb2-d4e6b9623da3, afbb6634-1b26-54b1-af62-d9df811951c3, feaa29ae-87f3-5c4e-858b-200498b0d932
+> Fonte: Viana, Administração de materiais; Dias, Administração de materiais; Slack, Administração da produção (arranjo físico); Ballou, Logística empresarial. Sem norma legal.
+
+---
+
+## VA-2123 · Pontos que mais caem: competência, depreciação, DFC e conciliação
+`pontos-contabilidade-geral-1` · Contabilidade geral · 7 questões · lote 0
+<!-- fila n=477 -->
+
+1. **abertura**
+   - "Seis pontos de contabilidade geral com conta para fazer. Nos exemplos, os números são nossos, não os da prova."
+   - _tela:_ **contador e percentuais**: uma calculadora azul com seis teclas de atalho, cada uma com o nome de um tópico.
+2. **competencia-caixa**
+   - "No regime de competência, receita e despesa entram no mês em que acontecem, recebidas ou não. No regime de caixa, só conta o que entrou ou saiu de dinheiro."
+   - "Então, receber hoje um serviço prestado no mês passado mexe no caixa, mas não no resultado por competência de hoje."
+   - _tela:_ **tabela comparativa** que se monta: cada operação entra numa linha e ganha um sinal em "competência" e outro em "caixa". Fala 2: uma seta do mês anterior traz dinheiro só para a coluna caixa.
+3. **dfc**
+   - "A Demonstração dos Fluxos de Caixa separa três atividades. Operacionais: o dia a dia. De investimento: comprar ou vender imobilizado e participações. De financiamento: empréstimos e capital dos sócios."
+   - _tela:_ **classificação em caixas**: três caixas e itens caindo nelas; "venda de um veículo da empresa" cai em investimento.
+4. **afac**
+   - "Adiantamento para futuro aumento de capital, o AFAC, é dinheiro que o dono manda antes de aumentar o capital. Se não há chance de devolução, fica no patrimônio líquido. Se puder ser devolvido, é passivo."
+   - _tela:_ **fluxograma** de decisão: AFAC → pode ser devolvido? → sim: passivo; não: patrimônio líquido. ⚖️
+5. **depreciacao**
+   - "Depreciação linear: valor do bem menos o valor residual, dividido pela vida útil. Um bem de cem mil, com residual de vinte mil e vida útil de quatro anos, deprecia vinte mil por ano."
+   - "O valor contábil é o custo menos a depreciação acumulada até a data pedida."
+   - _tela:_ **contador e percentuais**: barra do bem encolhendo ano a ano, com a fração (100 − 20) ÷ 4 = 20 se resolvendo na tela.
+6. **erros**
+   - "Achar o erro de registro é comparar o que foi lançado com o que deveria. Se passivo e despesa estão a mais, procure um lançamento que criou despesa e dívida onde não havia."
+   - _tela:_ **tabela comparativa** "lançado" × "correto", com as contas em excesso piscando em vermelho.
+7. **conciliacao**
+   - "Na conciliação bancária, o saldo da contabilidade e o do extrato podem divergir. Se a contabilidade mostra mais dinheiro que o banco, falta registrar alguma saída: um pagamento, uma tarifa, um débito automático."
+   - _tela:_ **tabela comparativa**: razão contábil × extrato, com a diferença no meio e setas mostrando as saídas não lançadas.
+
+**Resumo:** "Competência: quando acontece; caixa: quando paga" · "Venda de imobilizado é investimento" · "Depreciação: custo menos residual, dividido pela vida útil".
+
+> Questões-alvo: 17980a72-47aa-5fc0-8790-75a014a05738, 7393f4ab-c701-5725-9da5-904c395371b2, c22e52bb-62d4-58b7-ab20-43f47b7237fc, 1bc6a635-be3d-5876-addf-2b7f5eeee094, 495ba648-5648-5a8d-b9c7-dddf76415b45, db44f15c-78a4-57f4-8d29-c14bf50eecc8, 932a649e-9422-51a8-9522-6725d840995e
+> Fonte: NBC TG 03 / CPC 03 (Demonstração dos Fluxos de Caixa); NBC TG 27 / CPC 27 (imobilizado e depreciação); NBC TG Estrutura Conceitual (regime de competência); Lei 6.404/1976, art. 178 e 182. ⚖️ Conferir o tratamento do AFAC (ICPC 08 e orientação da CVM).
+
+---
+
+## VA-2124 · Pontos que mais caem: BNCC e os documentos da educação
+`pontos-bncc-base-nacional-comum-1` · BNCC · 6 questões · lote 0
+<!-- fila n=486 -->
+
+1. **abertura**
+   - "Cinco pontos sobre a BNCC e os documentos da educação. Muita questão aqui é reconhecer o documento pelo nome ou pela data."
+   - _tela:_ **cartão**: pilha de documentos roxos (LDB, PNE, DCN, BNCC, Referencial) com as siglas nas lombadas.
+2. **sigla**
+   - "BNCC é Base Nacional Comum Curricular. Cuidado com as trocas: não é Base Nacional Curricular Comum nem Base Nacional de Conteúdos."
+   - _tela:_ **classificação em caixas**: a sigla se abre em quatro palavras na ordem certa; versões trocadas aparecem e caem com um X.
+3. **resolucoes**
+   - "A BNCC da educação infantil e do fundamental foi instituída pela Resolução CNE/CP número dois, de vinte e dois de dezembro de dois mil e dezessete. A do ensino médio veio na Resolução número quatro, de dois mil e dezoito."
+   - _tela:_ **linha do tempo**: 06/04/2017 entrega do MEC ao CNE → 20/12/2017 homologação → 22/12/2017 Res. CNE/CP 2 → 2018 Res. CNE/CP 4 (ensino médio). ⚖️
+4. **pistas**
+   - "Pistas para reconhecer a BNCC num texto: entregue pelo MEC ao Conselho Nacional de Educação em abril de dois mil e dezessete, com base na Lei nove mil cento e trinta e um, que dá ao CNE o papel de órgão normativo."
+   - "E ela é o documento que define o currículo nacional: as aprendizagens essenciais. A LDB dá as bases; o PNE traz metas; a BNCC diz o que todos devem aprender."
+   - _tela:_ **tabela comparativa** com três colunas: LDB (regras gerais), PNE (metas de dez anos), BNCC (aprendizagens essenciais). Uma lupa passa pelas pistas do texto.
+5. **pensamento-critico**
+   - "Tanto a BNCC quanto o Referencial do Paraná querem pensamento crítico: analisar a informação com cuidado, comparar pontos de vista e defender conclusões com argumentos."
+   - "Decorar e repetir sem questionar é o oposto."
+   - _tela:_ **fluxograma**: informação → analisar → comparar → concluir com argumento. Um papagaio repetindo frase é riscado.
+
+**Resumo:** "Base Nacional Comum Curricular" · "Res. CNE/CP 2/2017" · "Pensar criticamente é comparar e argumentar".
+
+> Questões-alvo: 63955622-8d63-591c-bd81-72153185ad51, c63c1838-9d4d-5641-b768-a651ff8508ce, b1781438-9f25-5678-8a22-31201820bd4a, e9ebceab-e843-52c6-94da-b3fb55676914, 5655fda6-3496-5881-b1e0-eeb35e85b83b, abfc2c68-aab6-5d68-ac95-6ba7bb4ceba2
+> Fonte: Resolução CNE/CP 2/2017 e CNE/CP 4/2018 (basenacionalcomum.mec.gov.br); Lei 9.131/1995 (planalto.gov.br/ccivil_03/leis/l9131.htm); BNCC, competência geral 2; Referencial Curricular do Paraná (2018).
+
+---
+
+## VA-2125 · Pontos que mais caem: papel do professor, Bloom e Arco de Maguerez
+`pontos-didatica-avaliacao-1` · Didática e avaliação · 6 questões · lote 0
+<!-- fila n=487 -->
+
+1. **abertura**
+   - "Seis pontos de didática, com dois autores muito cobrados: Libâneo e Bloom."
+   - _tela:_ **cartão**: lousa roxa com os nomes Libâneo, Bloom e Maguerez escritos a giz.
+2. **verbos**
+   - "Para Libâneo, o papel do professor no ensino tem quatro verbos: dirigir, organizar, orientar e estimular a aprendizagem dos alunos."
+   - _tela:_ **classificação em caixas**: quatro cartões com os verbos virando um a um, em volta de um aluno no centro.
+3. **maguerez**
+   - "O Arco de Maguerez é a base da metodologia da problematização. São cinco etapas: observar a realidade, levantar os pontos-chave, teorizar, criar hipóteses de solução e aplicar na realidade."
+   - _tela:_ **linha do tempo** em arco: começa e termina na mesma linha da "realidade", com as cinco etapas no alto do arco.
+4. **bloom**
+   - "A Taxonomia de Bloom, na versão revisada, tem seis níveis de pensamento, do mais simples ao mais complexo: lembrar, entender, aplicar, analisar, avaliar e criar."
+   - "Na versão original de mil novecentos e cinquenta e seis, o topo era a avaliação. Na revisada, o topo é criar."
+   - _tela:_ **pirâmide e níveis** com os seis degraus acendendo de baixo para cima. Fala 2: os dois degraus de cima trocam de lugar com uma animação de giro.
+5. **conteudos**
+   - "Os conteúdos de ensino, para Libâneo, são mais que matéria: são conhecimentos sistematizados, habilidades e hábitos, atitudes e convicções."
+   - "E para escolher o que ensinar, o professor olha os objetivos, a relevância social, o rigor científico e se o conteúdo está ao alcance da turma. Não dá para ensinar tudo."
+   - _tela:_ **classificação em caixas**: três caixas do conteúdo. Fala 2: um funil filtra uma pilha enorme de livros e deixa passar poucos.
+6. **vinculo**
+   - "A relação entre professor e aluno interfere, e muito, na aprendizagem. Vínculo de respeito e diálogo faz parte do ensinar."
+   - _tela:_ **cartão**: professor e aluno ligados por uma linha que acende, e ao lado um gráfico de aprendizagem subindo.
+
+**Resumo:** "Dirigir, organizar, orientar e estimular" · "Bloom revisado: criar no topo" · "Maguerez: da realidade à realidade".
+
+> Questões-alvo: b9a9b159-05e9-5054-832b-cbda7f08bc85, 9924b139-5b93-5939-99f2-9df09eccd339, d96ee8b5-0789-5e52-9c14-9356c10356fd, 9621eb51-eb18-5323-8588-2003306e2fc4, d188e940-0615-512f-a204-0e0b98e63026, 48fba499-d965-5256-ba4b-cf37a46a77bd
+> Fonte: Libâneo, Didática (1991), caps. 4 e 6; Anderson e Krathwohl, taxonomia revisada (2001); Bloom (1956); Berbel, Metodologia da problematização (Arco de Maguerez). Conteúdo doutrinário.
+
+---
+
+## VA-2126 · Pontos que mais caem: práxis, metodologias ativas e documentos curriculares
+`pontos-didatica-avaliacao-4` · Didática e avaliação · 6 questões · lote 0
+<!-- fila n=488 -->
+
+1. **abertura**
+   - "Cinco conceitos que a prova de didática cobra pela definição. Vamos montar um glossário."
+   - _tela:_ **cartão**: um caderno de glossário roxo abrindo, com cinco abas.
+2. **proposta-curricular**
+   - "Proposta curricular é a organização didática e pedagógica das disciplinas e conteúdos, ligada à prática da escola. Não é só lista de conteúdo, não se copia de outra escola e não é o mesmo que a BNCC."
+   - _tela:_ **tabela comparativa**: "proposta da escola" (feita sob medida) × "BNCC" (referência nacional), com uma régua ligando as duas.
+3. **praxis**
+   - "Práxis é a união de teoria e prática. A teoria ilumina a prática, e a prática, refletida, volta a mexer na teoria, sempre olhando as relações sociais."
+   - _tela:_ **fluxograma** circular: teoria → prática → reflexão → teoria, girando sem parar.
+4. **dcn**
+   - "As Diretrizes Curriculares Nacionais são normas obrigatórias do Conselho Nacional de Educação. Organizam a educação por etapas e modalidades e orientam currículo e planejamento."
+   - _tela:_ **cartão de lei** com o selo do CNE e etiquetas de etapas (infantil, fundamental, médio) e modalidades (especial, campo, EJA, indígena).
+5. **metodologias-ativas**
+   - "Metodologias ativas colocam o aluno como protagonista, num ciclo de ação, reflexão e ação. Exemplos: aprendizagem baseada em problemas e projetos."
+   - "Mas não tiram o professor da sala nem dependem de tecnologia. O professor continua planejando e mediando, e o conteúdo científico continua importante."
+   - _tela:_ **classificação em caixas**: verde "é" (protagonismo, ação-reflexão, problemas, projetos) × vermelho "não é" (professor dispensável, só tecnologia, sem conteúdo).
+6. **articulacao**
+   - "BNCC, DCN, projeto político-pedagógico e plano de aula precisam conversar. Coerência entre a lei, o currículo, os objetivos da escola e a prática."
+   - _tela:_ **pirâmide e níveis**: DCN e BNCC no topo, PPP no meio, plano de aula na base, com uma linha de coerência passando por todos.
+
+**Resumo:** "Práxis: teoria e prática juntas" · "Metodologia ativa não dispensa o professor" · "Documentos em coerência".
+
+> Questões-alvo: f1cdaf26-39b4-5af5-967e-5b3bb1134ff5, 3113e0e5-b63f-5fa0-ad99-a91e613218d5, 943a1d1a-6d27-51df-bd72-4ad414d4c58f, 1eb3489e-75ff-57fc-b10d-393015493ac7, dac98851-4599-5f96-8829-9316ccf69170, 4f1663a5-cf3e-5611-a265-3440437e27c2
+> Fonte: Vázquez, Filosofia da práxis; Freire, Pedagogia do oprimido; Moran e Bacich, Metodologias ativas para uma educação inovadora; Resolução CNE/CEB 4/2010 (DCN Gerais); LDB, art. 9º, IV.
+
+---
+
+## VA-2127 · Pontos que mais caem: letramento, MOBRAL, capital cultural e avaliação mediadora
+`pontos-didatica-avaliacao-5` · Didática e avaliação · 6 questões · lote 0
+<!-- fila n=489 -->
+
+1. **abertura**
+   - "Cinco pontos que misturam alfabetização, história e sociologia. Cada um tem uma palavra-chave."
+   - _tela:_ **cartão**: cinco cartões roxos virados para baixo, cada um com um ponto de interrogação.
+2. **alfabetizacao-letramento**
+   - "Alfabetização é aprender o sistema de escrita: letras, sons, a relação entre eles. Letramento é usar a leitura e a escrita nas práticas sociais: ler um bilhete, um rótulo, uma notícia."
+   - "Não são a mesma coisa, mas andam juntas. Magda Soares fala em alfabetizar letrando."
+   - _tela:_ **tabela comparativa**: alfabetização (o código: A, B, C) × letramento (o uso: lista de compras, jornal, receita). Fala 2: as duas colunas se encaixam numa só.
+3. **mobral**
+   - "O MOBRAL, Movimento Brasileiro de Alfabetização, foi criado em mil novecentos e sessenta e sete, no regime militar, para alfabetizar jovens e adultos fora da escola."
+   - "Funcionou até mil novecentos e oitenta e cinco, quando foi substituído pela Fundação Educar."
+   - _tela:_ **linha do tempo**: 1967 Lei 5.379 cria o MOBRAL → 1970 começa a campanha → 1985 Fundação Educar. Ícones de adultos com caderno.
+4. **capital-cultural**
+   - "Para Pierre Bourdieu, capital cultural é o conjunto de saberes, gostos, jeito de falar e diplomas que a família passa aos filhos. Não é dinheiro e não é genético."
+   - "A escola valoriza esse capital como se fosse mérito, e assim tende a reproduzir a desigualdade."
+   - _tela:_ **classificação em caixas**: três formas do capital cultural (incorporado, objetivado, institucionalizado) com ícones de fala, livros e diploma. Fala 2: uma escada social se repete dentro da escola.
+5. **hoffmann**
+   - "Jussara Hoffmann propõe a avaliação mediadora. Na educação infantil, avaliar é acompanhar o processo de cada criança, de forma contínua, com observação e registro. Sem nota, sem prova, sem classificar."
+   - _tela:_ **fluxograma** circular: observar → registrar → refletir → replanejar, ao lado de um caderno de registros com desenhos de criança.
+6. **brincar-autores**
+   - "O brincar em vários autores: Vygotsky vê no faz de conta uma zona de desenvolvimento proximal. Piaget estuda o jogo simbólico. Para Wallon, o brincar é a própria atividade da criança."
+   - _tela:_ **tabela comparativa** com três colunas de autores e um ícone de brinquedo em cada.
+
+**Resumo:** "Alfabetizar é o código; letrar é o uso" · "Capital cultural: herança que a escola premia" · "Avaliação mediadora: acompanhar, não classificar".
+
+> Questões-alvo: 7cfad47c-afee-579a-a459-3bb9680d1303, a74c08ba-63df-5432-8356-43467bda2176, 8d474fbd-ca25-53bd-be5d-582b32243d5a, d842cca0-fe7b-5d0e-a8ba-cfa1f8a072d2, 8d7b96ce-36b7-5211-9ce8-2a86af1a052d, 71ad994e-17d8-5041-ab87-9164f4ad6fd2
+> Fonte: Magda Soares, Letramento: um tema em três gêneros; Lei 5.379/1967 (planalto.gov.br/ccivil_03/leis/1950-1969/l5379.htm); Bourdieu, Escritos de educação; Hoffmann, Avaliação mediadora; Vygotsky, A formação social da mente; Piaget, A formação do símbolo na criança.
+
+---
+
+## VA-2128 · Pontos que mais caem: barreiras, TEA e deficiência intelectual na escola
+`pontos-educacao-especial-inclusiva-2` · Educação especial inclusiva · 6 questões · lote 0
+<!-- fila n=490 -->
+
+1. **abertura**
+   - "Seis pontos de inclusão na prática da sala de aula. Repare que a resposta errada costuma segregar ou culpar o aluno."
+   - _tela:_ **cartão**: uma sala de aula vista de cima, com carteiras em roda e uma criança em cadeira de rodas no grupo.
+2. **barreiras**
+   - "Barreira à aprendizagem e à participação não está só no aluno. Ela pode estar na prática pedagógica, na organização da escola, na atitude das pessoas e na falta de acessibilidade."
+   - _tela:_ **classificação em caixas**: quatro muros (prática, organização, atitude, acessibilidade) caindo um a um em volta do aluno.
+3. **acompanhar**
+   - "Para acompanhar a criança com dificuldade, o professor observa como ela aprende e onde trava, e ajusta o ensino. Não se espera que todos aprendam do mesmo jeito e ao mesmo tempo."
+   - _tela:_ **linha do tempo** de três crianças com ritmos diferentes chegando ao mesmo objetivo por caminhos diferentes.
+4. **praticas**
+   - "Práticas inclusivas: avaliação individualizada, ensino colaborativo, flexibilização do currículo e encaminhamento para a rede de atendimento."
+   - "Separar a turma por nível para deixar claro quem está atrasado é prática excludente."
+   - _tela:_ **tabela comparativa** verde × vermelho; o cartão "separar por nível" cai na coluna vermelha com um X.
+5. **tea**
+   - "Para estudantes com transtorno do espectro autista, ajudam rotina previsível, recursos visuais e estratégias estruturadas, na escola comum."
+   - _tela:_ **cartão**: um quadro de rotina com pictogramas (chegada, leitura, lanche, parque) e a sequência acendendo.
+6. **deficiencia-intelectual**
+   - "Com deficiência intelectual, funcionam atividades concretas, mediação constante do professor e conteúdo ligado à vida real. Ele continua tendo direito ao currículo e à avaliação."
+   - _tela:_ **fluxograma**: material concreto → mediação → contexto real → aprendizagem, com o selo "currículo e avaliação para todos".
+7. **estigma**
+   - "Preconceito e estigma são construídos pela sociedade e alimentam a exclusão, inclusive dentro da escola. As políticas de inclusão também servem para superá-los."
+   - _tela:_ **cartão**: uma etiqueta "estigma" colada numa pessoa é descolada por várias mãos.
+
+**Resumo:** "Barreira também está na escola" · "TEA: rotina previsível e recursos visuais" · "Separar por nível exclui".
+
+> Questões-alvo: a7f51af1-d016-529f-809e-a7316c6450c7, 3657304d-d8f7-5123-862d-f790c2f6dca2, 1d2bb76d-efc6-5f7c-9ccf-29d39168cbb9, 0609cac1-e21a-5151-a31e-f0b9629d52de, 3f30d33a-b21d-55cd-9f3c-6c4988f34f3e, e3b0fe66-0eed-51a0-902a-97af87da0c55
+> Fonte: Lei 13.146/2015 (LBI), arts. 2º, 3º, IV, e 28 (planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm); Lei 12.764/2012 (TEA); Booth e Ainscow, Index para a inclusão; Goffman, Estigma.
+
+---
+
+## VA-2129 · Pontos que mais caem: Escola Nova, educação não formal e regime militar
+`pontos-fundamentos-educacao-2` · Fundamentos da educação · 6 questões · lote 0
+<!-- fila n=491 -->
+
+1. **abertura**
+   - "Seis pontos de fundamentos: autores da Escola Nova, tipos de educação e a escola no regime militar."
+   - _tela:_ **linha do tempo** roxa do fim do século dezenove até 1985.
+2. **crise-educacao**
+   - "Hannah Arendt fala da crise na educação e da responsabilidade dos adultos: apresentar o mundo aos novos e cuidar dele. Autores diferentes concordam que a educação tem papel estratégico na formação humana."
+   - _tela:_ **cartão**: um adulto entregando um globo a uma criança, com o nome de Arendt.
+3. **emancipacao**
+   - "Para os autores críticos, a escola pública é espaço de cultura, convivência e emancipação, que ajuda a superar desigualdades. Não é neutra, não é só controle e não é só preparo para o mercado."
+   - _tela:_ **tabela comparativa**: "emancipação" em roxo × "neutra", "controle" e "mercado" em cinza.
+4. **escola-nova-nomes**
+   - "John Dewey é o grande nome da Escola Nova: educação pela ação, contra a memorização. Maria Montessori criou a Casa das Crianças, em Roma, com material próprio para a autonomia."
+   - "No Brasil, a Escola Nova ganhou força com o Manifesto dos Pioneiros, de mil novecentos e trinta e dois, com Anísio Teixeira e Fernando de Azevedo."
+   - _tela:_ **linha do tempo** com Dewey (EUA), Montessori (Casa das Crianças, 1907) e Manifesto dos Pioneiros (1932).
+5. **aprender-fazendo**
+   - "O lema da Escola Nova é aprender fazendo. O aluno fica no centro, com interesse, experiência e atividade."
+   - _tela:_ **fluxograma**: experiência → reflexão → aprendizagem, com mãos montando um projeto.
+6. **formal-nao-formal**
+   - "Educação formal é a escolar, sistematizada, com certificado. A não formal tem intenção e organização, mas fora da escola, como em ONGs e projetos sociais. A informal acontece na vida, na família e na rua, sem planejamento."
+   - _tela:_ **classificação em caixas**: três caixas com ícones (escola, centro comunitário, casa).
+7. **regime-militar**
+   - "No regime militar veio a reforma universitária de mil novecentos e sessenta e oito e a Lei cinco mil seiscentos e noventa e dois, de setenta e um, que criou o primeiro e o segundo graus e tornou o segundo grau profissionalizante."
+   - "Foi a época da pedagogia tecnicista, dos acordos MEC-USAID e da Educação Moral e Cívica."
+   - _tela:_ **linha do tempo** 1964–1985 com os marcos 1968 (Lei 5.540), 1971 (Lei 5.692) e 1985 (fim do regime). ⚖️
+
+**Resumo:** "Dewey: aprender fazendo" · "Formal, não formal e informal" · "Lei 5.692/71: 1º e 2º graus".
+
+> Questões-alvo: 7a405021-5994-59fd-b831-62633b9792fd, e3fc3c09-e94f-5aa0-be74-0bd3b46ebf88, dcb91d68-c15b-55e3-bd71-7ea5e7d9f944, 7dc6295c-f33d-528a-ae04-98f5b7bc7250, 1449c2ce-dca4-57b2-9bd9-181f254ea161, 43d7b16a-c6b5-59cc-ae89-90c60065219a
+> Fonte: Arendt, Entre o passado e o futuro ("A crise na educação"); Dewey, Democracia e educação; Montessori, O método Montessori; Gohn, Educação não formal; Lei 5.540/1968 e Lei 5.692/1971 (planalto.gov.br); Saviani, História das ideias pedagógicas no Brasil.
+
+---
+
+## VA-2130 · Pontos que mais caem: quem é quem no pensamento educacional
+`pontos-fundamentos-educacao-3` · Fundamentos da educação · 6 questões · lote 0
+<!-- fila n=492 -->
+
+1. **abertura**
+   - "Seis blocos de quem é quem na educação. É a questão do tipo ligue o nome à ideia."
+   - _tela:_ **tabela comparativa** vazia com duas colunas, "autor" e "ideia", que vai se preenchendo ao longo do vídeo.
+2. **classicos**
+   - "Comênio escreveu a Didática Magna: ensinar tudo a todos. Rousseau, no Emílio, defende a educação de acordo com a natureza da criança."
+   - "Pestalozzi valoriza a intuição e o afeto. Herbart cria os passos formais da aula e a ideia de instrução educativa."
+   - _tela:_ **linha do tempo** com quatro retratos estilizados: Comênio (1657), Rousseau (1762), Pestalozzi (1800), Herbart (1806), cada um com sua palavra-chave.
+3. **metodo-mutuo**
+   - "No método mútuo, o professor ensina os alunos mais adiantados, os monitores, e eles ensinam os pequenos grupos. Foi usado no Brasil do século dezenove."
+   - _tela:_ **pirâmide e níveis**: professor no topo, monitores no meio, grupos de alunos na base, com setas descendo.
+4. **freire**
+   - "Paulo Freire criticava a educação bancária, em que o professor deposita conteúdo e o aluno só guarda. A proposta dele é a educação dialógica e libertadora."
+   - _tela:_ **cartão**: um cofrinho com moedas de conteúdo sendo riscado e substituído por dois balões de diálogo.
+5. **correntes**
+   - "Auguste Comte é o pai do positivismo: a ciência como única fonte de conhecimento verdadeiro. Não confundir com Marx, do materialismo histórico."
+   - _tela:_ **classificação em caixas**: "positivismo · Comte" e "materialismo histórico · Marx", com ícones de tubo de ensaio e engrenagem social.
+6. **saviani**
+   - "Dermeval Saviani, em Escola e Democracia, divide as teorias em não críticas: tradicional, nova e tecnicista; e crítico-reprodutivistas, que só denunciam a reprodução."
+   - "E propõe a sua: a Pedagogia Histórico-Crítica, que valoriza o saber sistematizado para transformar a sociedade."
+   - _tela:_ **classificação em caixas** em três colunas: não críticas, crítico-reprodutivistas e histórico-crítica, que acende por último em roxo.
+
+**Resumo:** "Comênio: ensinar tudo a todos" · "Freire contra a educação bancária" · "Saviani: Pedagogia Histórico-Crítica".
+
+> Questões-alvo: 428697a9-c8b5-5a8c-a7af-fe526af190d8, 182b90a7-5e0c-50bd-b112-7fcea9793191, 2f597e09-f875-50b1-9378-52831314f15c, 896c3881-1fcb-5a84-a651-3a566a8f6ee3, 6bca9cc0-af6e-553c-bdc7-7ae0e60b572e, 97c6649c-e712-5425-ab01-8b901afd3807
+> Fonte: Saviani, Escola e democracia (1983); Freire, Pedagogia do oprimido; Gadotti, História das ideias pedagógicas; Cambi, História da pedagogia. Conteúdo doutrinário.
+
+---
+
+## VA-2131 · Pontos que mais caem: sistemas de ensino, Delors e a educação depois de 1988
+`pontos-fundamentos-educacao-5` · Fundamentos da educação · 6 questões · lote 0
+<!-- fila n=493 -->
+
+1. **abertura**
+   - "Seis pontos de fundamentos, da colonização à Constituição de oitenta e oito."
+   - _tela:_ **linha do tempo** roxa de 1500 a 1996 com os marcos ainda apagados.
+2. **sistematica**
+   - "Libâneo separa a educação assistemática, que não é intencional e acontece na convivência, da sistemática, que é intencional e organizada, como na escola."
+   - _tela:_ **tabela comparativa**: "assistemática · sem intenção" (família na mesa) × "sistemática · com intenção" (sala de aula com plano).
+3. **colonizacao**
+   - "A colonização do Brasil não foi povoar terra vazia. Foi a chegada, invasão, ocupação e exploração de um território onde já viviam povos indígenas."
+   - _tela:_ **mapa animado** do Brasil com aldeias já presentes antes da chegada das caravelas.
+4. **primeiro-sistema**
+   - "O primeiro sistema de ensino no Brasil foi o dos jesuítas, guiado pela Ratio Studiorum."
+   - _tela:_ **cartão**: o livro Ratio Studiorum ao lado de um colégio jesuíta.
+5. **pos-1988**
+   - "A Constituição de oitenta e oito fez da educação direito de todos e dever do Estado e da família, com gestão democrática no ensino público. Depois vieram o ECA, em noventa, e a LDB, em noventa e seis."
+   - _tela:_ **linha do tempo**: CF 1988 → ECA 1990 → LDB 1996, com o art. 205 em destaque no primeiro marco.
+6. **delors**
+   - "O Relatório Delors, para a UNESCO, traz os quatro pilares da educação: aprender a conhecer, aprender a fazer, aprender a viver juntos e aprender a ser."
+   - _tela:_ **pirâmide e níveis** como templo de quatro colunas, cada uma com um pilar; trocas comuns (aprender a trabalhar, a estar) aparecem e são descartadas.
+7. **dcn**
+   - "As Diretrizes Curriculares Nacionais, reunidas pelo MEC em dois mil e treze, cobrem toda a educação básica, com diretrizes gerais e específicas para cada etapa e modalidade."
+   - _tela:_ **classificação em caixas**: uma caixa geral e, dentro dela, caixas de etapas e de modalidades.
+
+**Resumo:** "Sistemática é intencional" · "Primeiro sistema: jesuítas" · "Quatro pilares: conhecer, fazer, conviver, ser".
+
+> Questões-alvo: b2e242cc-a2ec-52ba-be6e-08f9d8b8c794, 107131aa-4f94-5425-9e8c-a55dbacba11e, e0af370a-e0ad-59f8-b2f6-c3adc61181d5, 223d0554-89cb-5e5a-8780-abea6f022557, 5cfa11b3-5e0b-5d8f-9fe5-d95a77e22051, 8492be89-f1cb-53bb-8cda-96b698ed061d
+> Fonte: Libâneo, Didática (1991); Delors (org.), Educação: um tesouro a descobrir (UNESCO, 1996); CF/1988, arts. 205 e 206 (planalto.gov.br/ccivil_03/constituicao/constituicao.htm); MEC, Diretrizes Curriculares Nacionais da Educação Básica (2013).
+
+---
+
+## VA-2132 · Pontos que mais caem: disciplinas escolares, Manifesto de 1932 e ética do educador
+`pontos-fundamentos-educacao-7` · Fundamentos da educação · 6 questões · lote 0
+<!-- fila n=494 -->
+
+1. **abertura**
+   - "Cinco pontos de fundamentos com conceitos menos conhecidos, que pegam quem não leu."
+   - _tela:_ **cartão**: cinco gavetas de arquivo roxas, cada uma com um rótulo.
+2. **codigo-disciplinar**
+   - "Código disciplinar é o que organiza uma disciplina escolar e passa de geração em geração. Ele tem três partes: um corpo de conteúdos, um discurso sobre o valor educativo dela e as práticas de ensino."
+   - _tela:_ **classificação em caixas**: três caixas encaixadas formando o bloco "disciplina": conteúdos, discurso, práticas.
+3. **disciplinas-poder**
+   - "As disciplinas escolares são vivas e são campos de poder. Grupos de profissionais disputam espaço no currículo, e a disciplina também serve para reconhecer e controlar saberes."
+   - _tela:_ **cartão**: um gráfico de pizza do currículo com fatias empurrando umas às outras.
+4. **manifesto-1932**
+   - "O Manifesto dos Pioneiros da Educação Nova, de mil novecentos e trinta e dois, defendia escola pública laica, gratuita, obrigatória e com coeducação, meninos e meninas juntos."
+   - _tela:_ **cartão de lei** estilizado do Manifesto com quatro carimbos: laica, gratuita, obrigatória, coeducação.
+5. **letramento**
+   - "Alfabetização e letramento são processos diferentes, mas que não se separam na escola. Um ensina o código, o outro ensina o uso social da escrita."
+   - _tela:_ **tabela comparativa** com as duas palavras unidas por um elo de corrente.
+6. **etica-sigilo**
+   - "Ética do educador inclui sigilo. O que se sabe sobre alunos e famílias no trabalho é tratado com cuidado e não se espalha, nem para pessoas de confiança fora da equipe."
+   - _tela:_ **cartão**: uma pasta de aluno com um cadeado e o selo "sigilo profissional".
+
+**Resumo:** "Código disciplinar: conteúdo, discurso e prática" · "1932: laica, gratuita, obrigatória" · "Sigilo é ética".
+
+> Questões-alvo: d19c297e-c059-5412-9e39-0e62ede47cc8, 918214b6-0e75-5962-9254-5df4242ec2c5, 7710f3c4-ecbf-5438-bacb-b1fcea29b24a, 99d3630c-c84a-5298-adae-9d084c4611e0, 6f9a04eb-4078-50fb-ade1-bd111484f33a, c467e528-aadc-5a52-83dd-7242528230e1
+> Fonte: Cuesta Fernández, Sociogénesis de una disciplina escolar (código disciplinar); Goodson, Currículo: teoria e história; Manifesto dos Pioneiros da Educação Nova (1932); Soares, Alfabetização e letramento.
