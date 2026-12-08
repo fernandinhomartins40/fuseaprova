@@ -44,7 +44,7 @@ import {
   travarUsuario,
   verificarConquistas,
 } from './progresso.js';
-import { provasDoCargo } from './foco.js';
+import { assuntosForaDoCargo, provasDoCargo } from './foco.js';
 import { carregarQuestoes, emOrdem, questaoVisivel } from './questoes.js';
 import { concursoDoUsuario, modoEdital } from './usuario.js';
 
@@ -145,7 +145,11 @@ export async function criarSimulado(
         cargoId: 'Escolha um cargo do edital.',
       });
     }
-    const fora = edital && concurso ? await assuntosForaDoEdital(db, concurso.id) : [];
+    const fora = [
+      ...(edital && concurso ? await assuntosForaDoEdital(db, concurso.id) : []),
+      // D52: lei de outra cidade e autoral de outro cargo.
+      ...(await assuntosForaDoCargo(db, cargo.nome)),
+    ];
     const dist = edital
       ? cargo.distribuicao
       : {
@@ -174,7 +178,8 @@ export async function criarSimulado(
     // Não depende do foco da trilha: cargo com as questões num tema só (ex.: Fonoaudiólogo) também usa.
     const provas = new Set(await provasDoCargo(db, cargo.nome));
     const daProfissao = cands
-      .filter((c) => c.slug === 'especificos' && c.prova !== null && provas.has(c.prova))
+      // D52: a autoral (sem prova) já passou pelo filtro do assunto e conta como do cargo.
+      .filter((c) => c.slug === 'especificos' && (c.prova === null || provas.has(c.prova)))
       .map((c) => c.id);
     if (daProfissao.length >= dist.especificos) porBloco.especificos = daProfissao;
     const montagem = montarSimulado(porBloco, dist, deps.rng);

@@ -1,0 +1,232 @@
+{
+  "assunto": "palmital-posturas",
+  "nome": "Código de Posturas de Palmital",
+  "cargos": [
+    "305",
+    "108"
+  ],
+  "questoes": [
+    {
+      "enunciado": "Questão de exemplo 1 sobre o Código de Posturas (fixture de teste, não é lei real).",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Primeira opção"
+        },
+        {
+          "letra": "B",
+          "texto": "Segunda opção"
+        },
+        {
+          "letra": "C",
+          "texto": "Terceira opção"
+        },
+        {
+          "letra": "D",
+          "texto": "Quarta opção"
+        },
+        {
+          "letra": "E",
+          "texto": "Quinta opção"
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Explicação de exemplo 1.",
+      "aula": {
+        "titulo": "Aula de exemplo",
+        "texto": "Texto da aula de exemplo.",
+        "exemplos": [
+          "Exemplo."
+        ],
+        "macete": "Macete de exemplo.",
+        "atencao": "Atenção de exemplo."
+      },
+      "fonte": "Fixture de teste, art. 1"
+    },
+    {
+      "enunciado": "Questão de exemplo 2 sobre o Código de Posturas (fixture de teste, não é lei real).",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Primeira opção"
+        },
+        {
+          "letra": "B",
+          "texto": "Segunda opção"
+        },
+        {
+          "letra": "C",
+          "texto": "Terceira opção"
+        },
+        {
+          "letra": "D",
+          "texto": "Quarta opção"
+        },
+        {
+          "letra": "E",
+          "texto": "Quinta opção"
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Explicação de exemplo 2.",
+      "aula": {
+        "titulo": "Aula de exemplo",
+        "texto": "Texto da aula de exemplo.",
+        "exemplos": [
+          "Exemplo."
+        ],
+        "macete": "Macete de exemplo.",
+        "atencao": "Atenção de exemplo."
+      },
+      "fonte": "Fixture de teste, art. 2"
+    },
+    {
+      "enunciado": "Questão de exemplo 3 sobre o Código de Posturas (fixture de teste, não é lei real).",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Primeira opção"
+        },
+        {
+          "letra": "B",
+          "texto": "Segunda opção"
+        },
+        {
+          "letra": "C",
+          "texto": "Terceira opção"
+        },
+        {
+          "letra": "D",
+          "texto": "Quarta opção"
+        },
+        {
+          "letra": "E",
+          "texto": "Quinta opção"
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Explicação de exemplo 3.",
+      "aula": {
+        "titulo": "Aula de exemplo",
+        "texto": "Texto da aula de exemplo.",
+        "exemplos": [
+          "Exemplo."
+        ],
+        "macete": "Macete de exemplo.",
+        "atencao": "Atenção de exemplo."
+      },
+      "fonte": "Fixture de teste, art. 3"
+    },
+    {
+      "enunciado": "Questão de exemplo 4 sobre o Código de Posturas (fixture de teste, não é lei real).",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Primeira opção"
+        },
+        {
+          "letra": "B",
+          "texto": "Segunda opção"
+        },
+        {
+          "letra": "C",
+          "texto": "Terceira opção"
+        },
+        {
+          "letra": "D",
+          "texto": "Quarta opção"
+        },
+        {
+          "letra": "E",
+          "texto": "Quinta opção"
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Explicação de exemplo 4.",
+      "aula": {
+        "titulo": "Aula de exemplo",
+        "texto": "Texto da aula de exemplo.",
+        "exemplos": [
+          "Exemplo."
+        ],
+        "macete": "Macete de exemplo.",
+        "atencao": "Atenção de exemplo."
+      },
+      "fonte": "Fixture de teste, art. 4"
+    },
+    {
+      "enunciado": "Questão de exemplo 5 sobre o Código de Posturas (fixture de teste, não é lei real).",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Primeira opção"
+        },
+        {
+          "letra": "B",
+          "texto": "Segunda opção"
+        },
+        {
+          "letra": "C",
+          "texto": "Terceira opção"
+        },
+        {
+          "letra": "D",
+          "texto": "Quarta opção"
+        },
+        {
+          "letra": "E",
+          "texto": "Quinta opção"
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Explicação de exemplo 5.",
+      "aula": {
+        "titulo": "Aula de exemplo",
+        "texto": "Texto da aula de exemplo.",
+        "exemplos": [
+          "Exemplo."
+        ],
+        "macete": "Macete de exemplo.",
+        "atencao": "Atenção de exemplo."
+      },
+      "fonte": "Fixture de teste, art. 5"
+    },
+    {
+      "enunciado": "Questão de exemplo 6 sobre o Código de Posturas (fixture de teste, não é lei real).",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Primeira opção"
+        },
+        {
+          "letra": "B",
+          "texto": "Segunda opção"
+        },
+        {
+          "letra": "C",
+          "texto": "Terceira opção"
+        },
+        {
+          "letra": "D",
+          "texto": "Quarta opção"
+        },
+        {
+          "letra": "E",
+          "texto": "Quinta opção"
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Explicação de exemplo 6.",
+      "aula": {
+        "titulo": "Aula de exemplo",
+        "texto": "Texto da aula de exemplo.",
+        "exemplos": [
+          "Exemplo."
+        ],
+        "macete": "Macete de exemplo.",
+        "atencao": "Atenção de exemplo."
+      },
+      "fonte": "Fixture de teste, art. 6"
+    }
+  ]
+}

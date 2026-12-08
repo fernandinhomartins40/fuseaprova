@@ -20,7 +20,7 @@ import {
 import type { TrilhaResposta, UnidadeTrilha } from '@fuse/shared/api';
 import type { Usuario } from '../contexto.js';
 import { agrupar, type Db } from '../util.js';
-import { focoDoAluno, type Foco } from './foco.js';
+import { assuntosForaDoAluno, focoDoAluno, type Foco } from './foco.js';
 import { concursoDoUsuario, modoEdital, type Concurso } from './usuario.js';
 
 const { unidades, secoes, licoes, disciplinas, progressoLicoes, assuntos, tentativas, questoes, revisoes } = schema;
@@ -41,7 +41,7 @@ export interface EstruturaTrilha {
 
 type AlunoTrilha = Pick<Usuario, 'concursoId' | 'area'> & Partial<Pick<Usuario, 'areasExtras' | 'cargoId'>>;
 
-/** `semFoco`: a trilha da área inteira, como antes da D46 (aceita pacote offline antigo). */
+/** `semFoco`: a trilha da área inteira, como antes da D46 e da D52 (aceita pacote offline antigo). */
 export interface OpcoesTrilha {
   semFoco?: boolean;
 }
@@ -61,6 +61,8 @@ export async function estruturaDaTrilha(
   const areas = areasDaTrilha(u.area, u.areasExtras ?? []);
   // O foco é uma melhoria: se ele falhar, a trilha sai com a área inteira, como antes da D46.
   const foco = opcoes.semFoco ? null : await focoDoAluno(db, u, concurso).catch(() => null);
+  // D52: lei de outra cidade e autoral de outro cargo saem (semFoco = a trilha de antes, inteira).
+  const fora = opcoes.semFoco ? new Set<string>() : await assuntosForaDoAluno(db, u.cargoId);
   const us = await db
     .select({ unidade: unidades, disciplina: disciplinas })
     .from(unidades)
@@ -90,12 +92,13 @@ export async function estruturaDaTrilha(
     }));
     // D46: na área do cargo, só os temas do foco; o desafio vai para a última seção que ficou.
     const assuntosDoFoco = foco && x.unidade.area === foco.area ? foco.assuntos : null;
-    const focada = assuntosDoFoco !== null;
-    const secoesDaUnidade = assuntosDoFoco
-      ? focarSecoes(todas, (s) => assuntosDoFoco.has(s.assuntoId))
-      : todas;
-    // Unidade da área do cargo sem nenhum tema do foco sai da trilha (as outras ficam como antes).
-    if (!focada || secoesDaUnidade.length > 0) secoesCom.set(x.unidade.id, secoesDaUnidade);
+    const secoesDaUnidade = focarSecoes(
+      todas,
+      (s) => !fora.has(s.assuntoId) && (!assuntosDoFoco || assuntosDoFoco.has(s.assuntoId)),
+    );
+    // Unidade que ficou sem nenhum tema sai da trilha (a que não perdeu nada fica como antes).
+    const filtrada = assuntosDoFoco !== null || secoesDaUnidade.length < todas.length;
+    if (!filtrada || secoesDaUnidade.length > 0) secoesCom.set(x.unidade.id, secoesDaUnidade);
   }
   const visiveis = us.filter((x) => secoesCom.has(x.unidade.id));
 

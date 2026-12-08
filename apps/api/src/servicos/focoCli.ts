@@ -11,16 +11,17 @@
  *
  * O relatório não mostra nome nem e-mail: o aluno aparece pelos 8 primeiros caracteres do id.
  */
-import { and, asc, desc, eq, gt, isNotNull, sql } from 'drizzle-orm';
+import { and, asc, desc, eq, gt, inArray, isNotNull, sql } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import { AREAS_CARGO } from '@fuse/shared';
-import { profissoesDoCargo } from '@fuse/shared/palmital2026';
+import { ASSUNTOS_LEI_DE_OUTRO_MUNICIPIO, profissoesDoCargo } from '@fuse/shared/palmital2026';
 import type { Usuario } from '../contexto.js';
 import { emUuids, type Db } from '../util.js';
 import { focoAtualDoAluno, questaoDasProvas, type Foco } from './foco.js';
+import { questaoVisivel } from './questoes.js';
 import { calcularTrilha, tituloDaLicao, type TrilhaCalculada } from './trilha.js';
 
-const { auditoria, cargos, disciplinas, questoes, revisoes, usuarios } = schema;
+const { assuntos, auditoria, cargos, disciplinas, questoes, revisoes, usuarios } = schema;
 
 export const ORIGEM_FOCO = 'cli:foco:cargo';
 
@@ -70,6 +71,40 @@ export async function revisoesForaDoFoco(db: Db, u: Usuario, foco: Foco): Promis
       ),
     );
   return rows.map((r) => r.questaoId);
+}
+
+export interface LinhaLeiDeOutroMunicipio {
+  cargo: string;
+  area: string;
+  /** Questões visíveis de lei municipal de outra cidade que o cargo via e saem (D52). */
+  saem: number;
+}
+
+/** D52: por cargo ativo do concurso, quantas questões de lei de outra cidade saem. Só lê. */
+export async function relatorioLeiDeOutroMunicipio(db: Db): Promise<LinhaLeiDeOutroMunicipio[]> {
+  const qs = await db
+    .select({ disciplina: disciplinas.slug, areas: questoes.areas })
+    .from(questoes)
+    .innerJoin(disciplinas, eq(disciplinas.id, questoes.disciplinaId))
+    .innerJoin(assuntos, eq(assuntos.id, questoes.assuntoId))
+    .where(and(questaoVisivel(), inArray(assuntos.slug, [...ASSUNTOS_LEI_DE_OUTRO_MUNICIPIO])));
+  const cs = await db
+    .select({ nome: cargos.nome, area: cargos.area })
+    .from(cargos)
+    .where(eq(cargos.ativo, true))
+    .orderBy(asc(cargos.nome));
+  return cs.map((c) => ({
+    cargo: c.nome,
+    area: c.area,
+    saem: qs.filter((q) => q.disciplina !== 'especificos' || q.areas.includes(c.area)).length,
+  }));
+}
+
+export function descreverLeiDeOutroMunicipio(linhas: readonly LinhaLeiDeOutroMunicipio[]): string {
+  return [
+    'Lei municipal de outra cidade (D52): questões que saem da trilha e do simulado, por cargo (continuam no banco)',
+    ...linhas.map((l) => `- ${l.cargo} (${l.area}): ${l.saem}`),
+  ].join('\n');
 }
 
 function temasDaArea(t: TrilhaCalculada | null, area: string | null): number {

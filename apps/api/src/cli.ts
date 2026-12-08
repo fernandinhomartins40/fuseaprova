@@ -32,12 +32,19 @@
  *     Tira da fila as revisões de questões de outras profissões (sem apagar), com a lista na auditoria.
  *   pnpm --filter @fuse/api cli foco:cargo --desfazer --confirmar
  *     Devolve essas revisões à fila.
+ *     O relatório também lista, por cargo, as questões de lei municipal de outra cidade que saem (D52).
+ *
+ * D52:
+ *   pnpm --filter @fuse/api cli autorais:importar <pasta> [--confirmar]
+ *     Importa as questões autorais (dados/autorais/**\/*.json) como rascunho, sem duplicar.
+ *     Sem --confirmar só mostra o antes e o que entraria.
  */
-import { existsSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import { eq } from 'drizzle-orm';
-import { conectar, migrar, schema } from '@fuse/db';
+import { conectar, descreverImportacaoAutorais, importarAutorais, migrar, schema } from '@fuse/db';
 import { normalizarEmail, validarEmail, validarNomeCompleto, SENHA_MINIMA } from '@fuse/shared';
 import {
   aplicarEditalPalmital,
@@ -47,7 +54,9 @@ import {
   publicarEditalPalmital,
 } from './servicos/editalPalmital.js';
 import {
+  descreverLeiDeOutroMunicipio,
   descreverRelatorioFoco,
+  relatorioLeiDeOutroMunicipio,
   devolverRevisoesDoFoco,
   relatorioFoco,
   retirarRevisoesForaDoFoco,
@@ -251,6 +260,8 @@ async function focoCargo(args: string[]): Promise<void> {
     if (modo === 'relatorio') {
       console.info(descreverRelatorioFoco(await relatorioFoco(conexao.db)));
       console.info('');
+      console.info(descreverLeiDeOutroMunicipio(await relatorioLeiDeOutroMunicipio(conexao.db)));
+      console.info('');
       console.info('RELATÓRIO: nada foi gravado. Para tirar da fila as revisões fora do foco: --revisoes --confirmar');
     } else if (modo === 'revisoes') {
       const r = await retirarRevisoesForaDoFoco(conexao.db, new Date());
@@ -264,6 +275,35 @@ async function focoCargo(args: string[]): Promise<void> {
   }
 }
 
+async function autoraisImportar(args: string[]): Promise<void> {
+  const { values, positionals } = parseArgs({
+    args,
+    allowPositionals: true,
+    options: { confirmar: { type: 'boolean' } },
+  });
+  const pasta = positionals[0];
+  if (!pasta) throw new Error('Uso: autorais:importar <pasta com os .json> [--confirmar]');
+  const arquivos = (readdirSync(pasta, { recursive: true }) as string[])
+    .filter((f) => f.endsWith('.json'))
+    .sort()
+    .map((f) => ({ caminho: f.replace(/\\/g, '/'), conteudo: JSON.parse(readFileSync(join(pasta, f), 'utf8')) as unknown }));
+  if (arquivos.length === 0) throw new Error(`Nenhum .json em ${pasta}.`);
+  const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
+  try {
+    if (conexao.tipo === 'pglite') await migrar(conexao);
+    const r = await importarAutorais(conexao.db, arquivos, { confirmar: Boolean(values.confirmar) });
+    console.info(descreverImportacaoAutorais(r));
+    console.info('');
+    console.info(
+      r.gravado
+        ? 'Gravado como rascunho: revise e publique no painel (/admin/questoes, origem autoral).'
+        : 'SIMULAÇÃO: nada foi gravado. Para gravar: --confirmar',
+    );
+  } finally {
+    await conexao.fechar();
+  }
+}
+
 const [comando, ...resto] = process.argv.slice(2);
 try {
   if (comando === 'admin:criar') await adminCriar(resto);
@@ -271,6 +311,7 @@ try {
   else if (comando === 'superadmin:resetar-2fa') await superadminResetar2fa(resto);
   else if (comando === 'edital:palmital') await editalPalmital(resto);
   else if (comando === 'foco:cargo') await focoCargo(resto);
+  else if (comando === 'autorais:importar') await autoraisImportar(resto);
   else {
     console.info(
       'Comandos:\n  admin:criar --email <e-mail> --nome "<nome completo>" [--senha <senha>]\n  superadmin:criar --email <e-mail> [--nome "<nome completo>"] [--senha <senha>]\n  superadmin:resetar-2fa --email <e-mail>\n  edital:palmital [--simular | --aplicar | --publicar | --desfazer] [--confirmar]\n  foco:cargo [--revisoes | --desfazer] [--confirmar]',

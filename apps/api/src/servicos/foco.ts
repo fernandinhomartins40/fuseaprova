@@ -8,16 +8,22 @@
  * banco, fica sem foco, com a área inteira como antes. As áreas extras ("Estudar também para",
  * D36) e as unidades comuns (Português, Matemática e Gerais) não mudam.
  */
-import { and, count, eq, inArray, isNotNull, sql } from 'drizzle-orm';
+import { and, count, eq, inArray, isNotNull, notInArray, sql } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import { profissaoDoNomeDeCargo, type AreaCargo, type Profissao } from '@fuse/shared';
-import { profissoesDoCargo } from '@fuse/shared/palmital2026';
+import {
+  ASSUNTOS_AUTORAIS_PALMITAL,
+  ASSUNTOS_LEI_DE_OUTRO_MUNICIPIO,
+  assuntoForaDoCargoPalmital,
+  codigoDoCargoPalmital,
+  profissoesDoCargo,
+} from '@fuse/shared/palmital2026';
 import type { Usuario } from '../contexto.js';
 import { emUuids, type Db } from '../util.js';
 import { questaoVisivel } from './questoes.js';
 import { concursoDoUsuario, modoEdital, type Concurso } from './usuario.js';
 
-const { cargos, provasOrigem, questoes, secoes, unidades } = schema;
+const { assuntos, cargos, disciplinas, provasOrigem, questoes, secoes, unidades } = schema;
 
 /** Questões do foco que um tema precisa ter para ficar na trilha: uma lição inteira (5). */
 export const MIN_QUESTOES_TEMA = 5;
@@ -52,9 +58,57 @@ export function provasDoFoco(foco: Foco | null | undefined, area: string | null)
   return foco && area === foco.area ? foco.provas : null;
 }
 
-/** Condição SQL: a questão veio de uma das `provas`. */
+/**
+ * Condição SQL: a questão veio de uma das `provas`, ou é autoral (sem prova). D52: a autoral entra
+ * no foco pelo assunto; a de outro cargo some antes, com a seção (`assuntosForaDoCargo`).
+ */
 export function questaoDasProvas(provas: readonly string[]) {
-  return emUuids(questoes.provaOrigemId, provas);
+  return sql`(${questoes.provaOrigemId} is null or ${emUuids(questoes.provaOrigemId, provas)})`;
+}
+
+/**
+ * D52: assuntos que saem da trilha e do simulado de Palmital para o cargo: lei municipal de outra
+ * cidade, assunto autoral de outros cargos e assunto autoral sem uma lição de questões publicadas.
+ */
+export async function assuntosForaDoCargo(
+  db: Db,
+  nomeDoCargo: string | null,
+): Promise<Set<string>> {
+  const codigo = nomeDoCargo ? codigoDoCargoPalmital(nomeDoCargo) : null;
+  const slugs = [
+    ...ASSUNTOS_LEI_DE_OUTRO_MUNICIPIO,
+    ...Object.values(ASSUNTOS_AUTORAIS_PALMITAL).map((a) => a.slug),
+  ];
+  const visiveis = db
+    .select({ assuntoId: questoes.assuntoId, n: count().as('n') })
+    .from(questoes)
+    .where(questaoVisivel())
+    .groupBy(questoes.assuntoId)
+    .as('visiveis');
+  const rows = await db
+    .select({ id: assuntos.id, slug: assuntos.slug, disciplina: disciplinas.slug, n: visiveis.n })
+    .from(assuntos)
+    .innerJoin(disciplinas, eq(disciplinas.id, assuntos.disciplinaId))
+    .leftJoin(visiveis, eq(visiveis.assuntoId, assuntos.id))
+    .where(inArray(assuntos.slug, slugs));
+  return new Set(
+    rows
+      .filter((r) =>
+        assuntoForaDoCargoPalmital({ ...r, visiveis: Number(r.n ?? 0) }, codigo, MIN_QUESTOES_TEMA),
+      )
+      .map((r) => r.id),
+  );
+}
+
+/** Os assuntos fora do cargo do aluno (sem cargo: só os que saem para todos). */
+export async function assuntosForaDoAluno(
+  db: Db,
+  cargoId: string | null | undefined,
+): Promise<Set<string>> {
+  const [cargo] = cargoId
+    ? await db.select({ nome: cargos.nome }).from(cargos).where(eq(cargos.id, cargoId))
+    : [];
+  return assuntosForaDoCargo(db, cargo?.nome ?? null);
 }
 
 /** Provas de origem das profissões de um cargo (vazio = cargo sem profissão conhecida). */
@@ -82,6 +136,7 @@ export async function focoDoCargo(
 ): Promise<Foco | null> {
   const provas = await provasDoCargo(db, cargo.nome);
   if (provas.length === 0) return null;
+  const fora = await assuntosForaDoCargo(db, cargo.nome);
 
   // Temas das seções da área neste concurso (no modo edital, sem as "Fora do edital").
   const temasDaArea = db
@@ -104,6 +159,8 @@ export async function focoDoCargo(
         sql`${questoes.areas} @> array[${cargo.area}]::text[]`,
         questaoDasProvas(provas),
         inArray(questoes.assuntoId, temasDaArea),
+        // D52: sem lei de outra cidade nem autoral de outro cargo.
+        fora.size ? notInArray(questoes.assuntoId, [...fora]) : undefined,
       ),
     )
     .groupBy(questoes.assuntoId);
