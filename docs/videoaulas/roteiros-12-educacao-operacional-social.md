@@ -2015,7 +2015,7 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) de
    - "E lavar as mãos é obrigatório antes de comer, depois do banheiro, ao chegar em casa e depois de mexer no lixo."
    - _tela:_ **linha do tempo** do dia com quatro momentos de lavar as mãos.
 5. **pergunta**
-   - "Pergunta-relâmpago: piolho passa pelo boné? Passa. Pelo frasco de xampu? Não."
+   - "Pergunta-relâmpago: a toalha de rosto pode ser dividida? Não: ela encosta no corpo."
    - _tela:_ **pergunta-relâmpago**.
 
 **Resumo:** "Encosta no corpo: não se divide" · "Pente, escova e boné: pessoais" · "Do frasco, sem contato: pode".
@@ -2023,3 +2023,9 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) de
 > 🎯 Questões-alvo: a9a2d9dd-e8ca-5144-a16a-4640c48505e8, c2895b06-2319-5de3-9d7b-46f13e3d0fd8, e500fd29-32e4-5aa8-ab8e-c32c34c51984, 2f942495-3f01-53f5-9193-d3298dc49b9f, 26cfead3-db38-5dbc-b76a-f2bbc9c954ac
 > ⚖️ Orientações do Ministério da Saúde sobre pediculose e higiene pessoal (gov.br/saude). Sem norma.
 > Slug revisto: a fila sugeria `que-pode-ser-dividido-nos`, cortado no meio.
+
+---
+
+## Itens da fila sem roteiro neste arquivo
+
+- **n.º 68 · `como-eca-define-crianca-adolescente`** (13 questões): repete o VA-075 (`eca-artigos-iniciais`), que já ensina as idades do art. 2º e a prioridade do art. 4º. Sugestão: ligar as questões ao VA-075 em vez de gravar outro vídeo.
