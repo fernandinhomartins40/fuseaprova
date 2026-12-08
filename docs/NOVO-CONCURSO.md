@@ -75,6 +75,7 @@ Faça como em `docs/plano-conteudo/04-legislacao-palmital.md`:
      profissoesDoCargo: PROFISSOES_DO_CARGO_<X>,
      assuntosAutorais: ASSUNTOS_AUTORAIS_<X>,
      unidadeLeisLocais: { prefixo: '<cidade>-', chave: 'trilha:leis-<cidade>', titulo: 'Leis de <Cidade>', area: 'administrativo', ordem: 19 },
+     temasDoEdital: TEMAS_DO_EDITAL_<X>, // D54, passo 6b
    };
    ```
 
@@ -88,6 +89,37 @@ O que o registro faz sozinho:
 - o foco, a trilha e o simulado do concurso usam as profissões e os assuntos autorais dele;
 - os assuntos novos de Palmital, como as "Leis de Palmital", somem da trilha do concurso novo;
 - os assuntos novos do concurso novo somem da trilha de Palmital.
+
+## 6b. Alinhar as trilhas ao edital (D54)
+
+Faça como em `docs/plano-conteudo/05-trilhas-x-edital.md`:
+
+1. **Leia o edital inteiro e os anexos.** Anote, por cargo:
+   - o nível;
+   - as fases (objetiva, títulos, prática, redação);
+   - as questões e o peso de cada disciplina;
+   - a nota mínima e o desempate;
+   - o conteúdo programático.
+
+   Responda também se o edital indica bibliografia. Distribuição e pesos ficam em `cargos.ts` (`MATERIAS_POR_NIVEL`), e o simulado já os usa.
+2. **Crie `editais/<concurso>/trilhas.ts`**, como o `palmital2026/trilhas.ts`:
+   - `TEMAS_COMUNS_<X>[nivel]`: os slugs de assunto que o edital pede em Português, Matemática e Gerais;
+   - `TEMAS_ESPECIFICOS_<X>[codigo]`: os slugs dos específicos de cada cargo;
+   - `TEMAS_DO_EDITAL_<X>`: a junção dos dois.
+
+   Use os slugs das seções do banco (consulta só de leitura) e os das autorais. Documente no comentário o que o edital tem de estranho: cargo sem conteúdo, conteúdo trocado, lei sem tema.
+3. **Ligue ao pacote:** ponha `temasDoEdital: TEMAS_DO_EDITAL_<X>` no `PacoteEdital` e copie o `palmital2026/trilhas.test.ts`. O teste confere que todo cargo tem temas e que não há temas repetidos.
+4. **Meça antes e depois:**
+   - Com uma leitura da produção, compare para cada cargo os temas do edital na trilha, os que faltam na área e os que o foco tirava.
+   - Para cada aluno, compare a lição atual antes e depois. Na produção, use o relatório `cli foco:cargo`, que só lê.
+   - Registre o resultado no relatório do concurso.
+
+O que o pacote faz sozinho:
+
+- na trilha, os temas do edital vêm primeiro e nada sai;
+- o simulado sorteia dos temas do edital quando bastam.
+
+Tema do edital que não existe na área do cargo é pauta de conteúdo (passos 3 e 5).
 
 ## 7. O concurso no banco
 
