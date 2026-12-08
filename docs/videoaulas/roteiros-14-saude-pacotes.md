@@ -1016,3 +1016,510 @@ Itens da fila `docs/plano-conteudo/fila-videos.json` com área "Saúde" e tipo `
 **Questões-alvo:** 7e99b187-affd-5c26-b9c7-20c28fe7d798 · 0ace4978-d839-5a37-83e6-3a52558f2b6d · e9f00458-986f-5755-8145-0dec18ab31a9 · 8f4d35c3-c8e9-5fa0-8636-cbb9cde96a25 · cd06274f-3daa-5be5-8837-a4cd1d9d5bb2 · d44108ab-0675-5082-8906-df5df30a9df0
 
 > Fonte: Lei 8.080/1990 e Lei 8.142/1990 (planalto.gov.br); MS, *SUS: a saúde do Brasil*, 2011, e Fiocruz, linha do tempo da saúde pública (portal.fiocruz.br); NOAS-SUS 01/2001, Portaria 95/2001. ⚖️ Conferir qual NOB institucionalizou o PACS e o PSF (a NOB 96 criou o PAB; a questão cita a "NOB 01/98").
+
+---
+
+## VA-1331 · Pontos que mais caem: atenção domiciliar, cuidados paliativos e quimioterápicos
+`pontos-atencao-domiciliar-1` · Atenção domiciliar · Cuidados paliativos · Segurança do trabalho · 7 questões · fila nº 476
+<!-- fila n=476 -->
+
+1. **abertura**
+   - "Cinco pontos: as três modalidades de atenção domiciliar, o que são cuidados paliativos, a política nacional de paliativos, a manipulação de quimioterápico e o resíduo perigoso."
+   - _tela:_ [classificação em caixas] casa, mão segurando outra, frasco roxo e lixeira com símbolo de perigo.
+2. **ad**
+   - "A atenção domiciliar tem três modalidades. AD1: paciente estável, com dificuldade de ir à unidade; quem cuida é a equipe da atenção básica, com visitas mais espaçadas."
+   - "AD2: cuidado mais frequente, pelas equipes do Serviço de Atenção Domiciliar, para evitar a internação ou abreviar a alta. AD3: igual à AD2, mas com equipamento ou procedimento especial, como ventilação."
+   - _tela:_ [pirâmide] três degraus: AD1 atenção básica · AD2 equipe do SAD · AD3 SAD + equipamento. ⚖️
+3. **paliativos**
+   - "Cuidados paliativos melhoram a qualidade de vida do paciente e da família quando a doença ameaça a vida. A equipe é multiprofissional e olha o físico, o psicológico, o social e o espiritual."
+   - _tela:_ [classificação em caixas] pessoa no centro e quatro círculos em volta: corpo · mente · família · espiritual.
+4. **pncp**
+   - "A Política Nacional de Cuidados Paliativos, de 2024, diz: começar cedo, junto com o tratamento da doença; não acelerar nem adiar a morte; respeitar crenças e valores; e respeitar a diretiva antecipada de vontade, o que a pessoa deixou registrado que quer ou não quer."
+   - _tela:_ [cartão de lei] "Portaria GM/MS 3.681/2024" com *diretiva antecipada de vontade* em destaque.
+5. **quimio**
+   - "Quimioterápico antineoplásico é perigoso para quem manipula. O preparo é em sala própria, com pressão negativa, dentro de cabine de segurança biológica, por pessoa treinada, com EPI completo. O resíduo tem descarte regulamentado."
+   - _tela:_ [fluxograma] sala com seta de ar entrando · cabine · avental e luvas · lixeira de resíduo químico.
+6. **residuo**
+   - "Resíduo perigoso, pela norma NBR 10004, tem pelo menos uma destas: inflamabilidade, corrosividade, reatividade, toxicidade ou patogenicidade. Ser biodegradável não é característica de perigo."
+   - _tela:_ [classificação em caixas] cinco losangos de perigo; um sexto, "biodegradável", sai da fila.
+
+**Resumo:** "AD1 é da atenção básica" · "Paliativo começa cedo, junto com o tratamento" · "Quimio: cabine, pressão negativa, EPI".
+
+**Questões-alvo:** c07c6c0e-bc3d-5067-9527-6fa82d7627dd · 8d3ae40e-1ee0-54bd-b844-abbf25c9574f · 192e9101-303a-534c-924c-d2332440bc9d · b0add6ee-3ef7-5eba-b9a2-0998d9caa5df · d22333a0-c39e-5e39-92c3-c24b4622b5a6 · 3f9a23eb-b719-5d68-8b6f-a39ef7873d39 · 7d7d9034-5af0-59e0-b0b4-244f6f0e8b02
+
+> Fonte: Portaria 825/2016, hoje na Portaria de Consolidação 5/2017 (atenção domiciliar; substituiu a 2.029/2011 e a 963/2013); Portaria GM/MS 3.681/2024 (PNCP); Anvisa RDC 220/2004 (terapia antineoplásica) e RDC 222/2018; ABNT NBR 10004. ⚖️ Conferir se a regra de quem atende cada modalidade segue a mesma na portaria vigente.
+
+---
+
+## VA-1332 · Pontos que mais caem: HPV, sífilis, Chagas, toxoplasmose e transmissão vertical
+`pontos-doencas-transmissiveis-3` · Doenças transmissíveis · 7 questões · fila nº 478
+<!-- fila n=478 -->
+
+1. **abertura**
+   - "Cinco pontos de doenças transmissíveis: transmissão vertical e horizontal, HPV, neurossífilis, Chagas e toxoplasmose."
+   - _tela:_ [classificação em caixas] mãe e bebê, verruga, cérebro, barbeiro e gato.
+2. **vertical**
+   - "Transmissão vertical é da mãe para o filho: na gravidez, no parto ou na amamentação. Horizontal é de pessoa para pessoa, pelo contato, pelo ar ou pelo sexo."
+   - _tela:_ [tabela comparativa] seta para baixo, mãe → filho × seta para o lado, pessoa → pessoa.
+3. **hpv**
+   - "O HPV é a infecção sexualmente transmissível que causa verrugas genitais. Alguns tipos causam câncer do colo do útero. A vacina e o preventivo são as defesas."
+   - _tela:_ [cartão de lei] vírus com duas setas: verruga · câncer de colo; escudo "vacina HPV".
+4. **neurossifilis**
+   - "A sífilis não tratada pode chegar ao sistema nervoso: é a neurossífilis. Ela pode ser assintomática, só vista no líquor, ou causar meningite, AVC, demência e a tabes dorsalis, que tira a sensibilidade e o equilíbrio."
+   - _tela:_ [classificação em caixas] cérebro e medula com quatro rótulos acendendo.
+5. **chagas**
+   - "Na doença de Chagas, o barbeiro pica, suga o sangue e faz cocô perto da picada. O protozoário, Trypanosoma cruzi, entra pela ferida quando a pessoa coça. Também pode passar por alimento contaminado, como caldo de cana e açaí."
+   - _tela:_ [fluxograma] barbeiro → picada → fezes → coceira → corrente sanguínea.
+6. **toxoplasmose**
+   - "Toxoplasmose: o protozoário vem das fezes do gato, da carne malpassada e da verdura mal lavada, e passa da mãe para o feto. Na gestante, previne-se com carne bem cozida, frutas lavadas e luva para mexer na terra."
+   - "A forma congênita pode só aparecer anos depois, nos olhos."
+   - _tela:_ [classificação em caixas] gato · bife · alface · gestante; um olho com uma mancha na retina aparece no fim.
+
+**Resumo:** "Vertical: mãe para filho" · "Chagas: fezes do barbeiro na ferida" · "Toxo: gato, carne crua, verdura suja".
+
+**Questões-alvo:** ac7fcc61-4ae5-5e17-90c0-c726db156f06 · d1e3bea2-a2cc-54b6-b512-5e1218bd7f5f · 09d7d0ef-6838-53c6-ae33-9f1c4f93d159 · 8ada1cb4-df20-5941-98c0-80fcbd66f319 · 173cb2ba-e274-5867-ade3-99e974b98213 · 15875f26-7994-5a4c-9f52-8abef3484596 · c6a4d493-f89b-50cf-beae-00962b095cb4
+
+> Fonte: MS, PCDT para atenção integral às pessoas com IST, 2022 (gov.br/aids); MS, *Guia de vigilância em saúde*, 6ª ed., 2023 (doença de Chagas, toxoplasmose gestacional e congênita).
+
+---
+
+## VA-1333 · Pontos que mais caem: surtos de alimento, zoonoses, peçonhentos e epidemiologia
+`pontos-vigilancia-saude-3` · Vigilância em saúde · 7 questões · fila nº 479
+<!-- fila n=479 -->
+
+1. **abertura**
+   - "Vigilância em saúde em cinco pontos: o surto de alimento, zoonose, os grupos de zoonoses, animais peçonhentos e o que a epidemiologia estuda."
+   - _tela:_ [classificação em caixas] marmita, cachorro, cobra, gráfico e lupa.
+2. **dta**
+   - "Num surto de doença transmitida por alimento, notifica-se já na suspeita, sem esperar o laboratório. Comensais são as pessoas que comeram a refeição. Os alimentos suspeitos são guardados e colhidos para análise, nunca jogados fora."
+   - "Vigilância epidemiológica e sanitária trabalham juntas, e o objetivo é descobrir o que causou o surto para evitar o próximo."
+   - _tela:_ [fluxograma] suspeita → notificação → lista de comensais → coleta do alimento → causa.
+3. **zoonose**
+   - "Zoonose é a doença que passa naturalmente de um animal vertebrado para o ser humano, por contato direto ou indireto. Pode ser vírus, bactéria, parasita ou fungo: raiva, leptospirose, leishmaniose."
+   - "Para a vigilância, as zoonoses se dividem em três grupos: as dos programas nacionais do Ministério, as de importância regional ou local e as emergentes ou reemergentes."
+   - _tela:_ [classificação em caixas] três caixas: programa nacional · regional/local · emergente. ⚖️
+4. **transmissao**
+   - "Contato direto é de pessoa para pessoa, sem intermediário. Indireto precisa de um meio: objeto, água, alimento ou vetor, como o mosquito e o carrapato, que dependem de clima quente e úmido."
+   - _tela:_ [tabela comparativa] direto (aperto de mão) × indireto (mosquito, copo, comida).
+5. **peconhentos**
+   - "Animais peçonhentos de interesse para a saúde pública: serpentes, escorpiões, aranhas e lagartas. Entre as serpentes, as do gênero Bothrops, as jararacas, causam a maioria dos acidentes; há ainda cascavel, surucucu e coral."
+   - _tela:_ [classificação em caixas] quatro silhuetas: cobra · escorpião · aranha · lagarta; as quatro cobras em fila embaixo.
+6. **epidemiologia**
+   - "A clínica estuda a doença na pessoa. A epidemiologia estuda grupos: como os problemas de saúde se distribuem, quanto aparecem e o que os causa. E não só infecção: também doença crônica, acidente e violência."
+   - "Doença crônica dura muito e progride devagar, e pode ou não ser transmissível."
+   - _tela:_ [tabela comparativa] clínica: uma pessoa × epidemiologia: um mapa com pontos.
+
+**Resumo:** "Surto de alimento: notifica na suspeita" · "Zoonose: do animal para o humano" · "Jararaca: mais acidentes".
+
+**Questões-alvo:** 9a629933-e386-5610-81b5-31e55a4a8c02 · 5e272b69-0794-53cf-8c7c-3c1175a02a8d · cd4f4835-76a5-5e0d-8274-8da399d40696 · 50bbfd4e-e95b-5868-9261-a843f91f0b1b · efa08e78-7f95-5468-88e3-a6296ba3589d · e392076e-30d4-596e-8adc-5d2e0eef789c · d87d74f1-b089-5cfb-8ba5-2ed32b82cf8d
+
+> Fonte: MS, *Manual integrado de vigilância, prevenção e controle de DTA*, 2010; MS, *Manual de vigilância, prevenção e controle de zoonoses*, 2016; MS, *Guia de vigilância em saúde*, 6ª ed., 2023 (acidentes por animais peçonhentos) (bvsms). ⚖️ Conferir os nomes exatos dos três grupos de zoonoses no manual de 2016.
+
+---
+
+## VA-1334 · Pontos que mais caem: princípios do SUS, direitos do usuário e redes de atenção
+`pontos-sus-principios-diretrizes-1` · SUS: princípios e diretrizes · 7 questões · fila nº 480
+<!-- fila n=480 -->
+
+1. **abertura**
+   - "SUS em quatro pontos: integralidade e hierarquização, saúde pública × saúde coletiva, os direitos do usuário e as redes de atenção."
+   - _tela:_ [classificação em caixas] cartão SUS no centro e quatro abas.
+2. **hierarquizacao**
+   - "A unidade de saúde da família é a porta de entrada e precisa estar ligada a uma rede de serviços de referência. Isso junta dois princípios: integralidade, que é cuidar de tudo o que a pessoa precisa, e hierarquização, que organiza os níveis do mais simples ao mais complexo."
+   - _tela:_ [pirâmide] UBS na base, especialidades no meio, hospital no topo, com setas de ida e volta.
+3. **coletiva**
+   - "Saúde pública olha os problemas de saúde da população em números: mortes, doenças, riscos. Saúde coletiva, um campo nascido no Brasil, amplia o olhar para as condições sociais que produzem a saúde e a doença."
+   - _tela:_ [tabela comparativa] saúde pública (gráfico de casos) × saúde coletiva (casa, trabalho, renda).
+4. **direitos**
+   - "A Carta dos Direitos dos Usuários, hoje na Portaria de Consolidação 1, garante: acesso ordenado aos serviços, tratamento adequado, atendimento humanizado e sem discriminação, e respeito a valores e cultura."
+   - "Isso inclui receber ou recusar assistência religiosa, psicológica e social, e ter sigilo das informações, mesmo depois da morte. A carta também traz deveres do usuário."
+   - _tela:_ [cartão de lei] carta com seis carimbos de direito; um sétimo, "deveres", entra no final.
+5. **ras**
+   - "As Redes de Atenção à Saúde servem para dar atenção integral, de qualidade e resolutiva, conforme as necessidades da população."
+   - "A estrutura tem cinco peças: a atenção primária, que é o centro de comunicação da rede; os pontos de atenção secundária e terciária; os sistemas de apoio; os sistemas logísticos; e o sistema de governança."
+   - _tela:_ [fluxograma] APS no centro, ligada por linhas aos outros quatro componentes.
+
+**Resumo:** "Porta de entrada + rede = integralidade e hierarquização" · "Sigilo vale mesmo após a morte" · "APS é o centro de comunicação da rede".
+
+**Questões-alvo:** abf74104-7dc5-5eb8-aaf8-377f98ed91eb · 55670234-81fb-5755-9cb2-fd4bdbe66b31 · 8cdfa960-78fe-51e6-a749-f2b31e9dc608 · 1ef0ca53-d139-5f4f-9707-cc273f3a79b5 · 0a5dd578-fc42-59db-95f5-1720a84732be · 8ffe7352-1e84-5721-9683-f10866434135 · 3e048296-3027-5b98-b24f-673a26f632fd
+
+> Fonte: Lei 8.080/1990, art. 7º (planalto.gov.br); Portaria 1.820/2009, na Portaria de Consolidação 1/2017, arts. 2º a 9º; Portaria 4.279/2010, na Portaria de Consolidação 3/2017, Anexo I (RAS).
+
+---
+
+## VA-1335 · Pontos que mais caem: da campanha colonial à saúde da família
+`pontos-historia-saude-publica-brasil-2` · História da saúde pública no Brasil · 5 questões · fila nº 481
+<!-- fila n=481 -->
+
+1. **abertura**
+   - "Mais cinco paradas da história da saúde no Brasil: a primeira campanha, a vigilância epidemiológica, a medicina preventiva, a Reforma Sanitária e o agente comunitário."
+   - _tela:_ [linha do tempo] régua de 1691 a 1994 com cinco marcos.
+2. **colonial**
+   - "O controle de vetor começou ainda na Colônia: a primeira campanha sanitária registrada foi contra a febre amarela, em Recife, em 1691."
+   - _tela:_ [linha do tempo] marco 1691 com um mosquito sobre um mapa antigo.
+3. **vigilancia**
+   - "A vigilância epidemiológica entrou oficialmente no Brasil durante a campanha de erradicação da varíola, nos anos 1960 e 70. Em 1975, uma lei criou o Sistema Nacional de Vigilância Epidemiológica."
+   - _tela:_ [cartão de lei] "Lei 6.259/1975" com uma seringa da varíola ao fundo.
+4. **preventiva**
+   - "A medicina preventiva surgiu nos Estados Unidos; depois veio a medicina comunitária. No Brasil, nos anos 70, nasceu a saúde coletiva, que estuda como a sociedade produz a doença e como os serviços se organizam."
+   - _tela:_ [linha do tempo] três etapas: preventiva (EUA) → comunitária → saúde coletiva (Brasil).
+5. **reforma**
+   - "A Reforma Sanitária nasceu nos anos 70, na luta contra a ditadura. Profissionais de saúde juntaram a discussão sobre saúde com a política, porque a maior parte da população não tinha direito à assistência."
+   - _tela:_ [cartão de lei] faixas de manifestação: "saúde é direito" e "democracia".
+6. **acs**
+   - "O agente comunitário entrou no programa nacional em 1991, o PNACS, que virou PACS. Em 1994 veio o Programa Saúde da Família, mais tarde chamado de Estratégia Saúde da Família."
+   - _tela:_ [linha do tempo] 1991 PNACS → PACS → 1994 PSF → ESF. ⚖️
+
+**Resumo:** "Primeira campanha: febre amarela, 1691" · "Vigilância nasceu com a varíola" · "ACS em 1991, Saúde da Família em 1994".
+
+**Questões-alvo:** 318756bd-240a-5123-9ef9-f630fc06077b · a1d627e2-042a-5b6d-bc56-0fdfa09cc6ef · ba7b07ff-b6b4-5adb-b867-930329ee9d4d · 5eb1e3eb-0aeb-5696-8c4f-a2f33ab8b728 · 74a4c3f4-e335-552a-849e-204c6bf7bbbd
+
+> Fonte: MS, *Guia de vigilância epidemiológica*, introdução histórica (bvsms); Lei 6.259/1975 (planalto.gov.br); MS, *Guia prático do agente comunitário de saúde*, 2009; Arouca, *O dilema preventivista*. ⚖️ Conferir os anos de PACS (1991 ou 1992) na fonte usada pela banca.
+
+---
+
+## VA-1336 · Pontos que mais caem: o que passa pelo ar, DIP, mão-pé-boca e prevenção do HIV
+`pontos-doencas-transmissiveis-8` · Doenças transmissíveis · 6 questões · fila nº 482
+<!-- fila n=482 -->
+
+1. **abertura**
+   - "Cinco pontos: doença pelo ar × pelo sangue, infecção cruzada, DIP, mão-pé-boca e prevenção do HIV. E dois prefixos."
+   - _tela:_ [classificação em caixas] nuvem de gotículas, gota de sangue, útero, mão e preservativo.
+2. **ar-sangue**
+   - "No consultório, gotículas e aerossóis espalham as doenças do ar: gripe, tuberculose, sarampo, rubéola, meningite e mononucleose. A hepatite B é diferente: passa pelo sangue, por exemplo num corte com instrumento contaminado."
+   - "Infecção cruzada é passar o micróbio entre paciente e equipe, pelo contato com a pessoa ou com objetos."
+   - _tela:_ [tabela comparativa] pelo ar (nuvem) × pelo sangue (agulha), com a hepatite B na segunda coluna.
+3. **dip**
+   - "DIP é a doença inflamatória pélvica: micróbios sobem pela vagina até o útero, as trompas e os ovários. Gonorreia e clamídia não tratadas são as causas mais comuns."
+   - _tela:_ [fluxograma] vagina → colo → útero → trompas → ovários, com setas vermelhas subindo.
+4. **maopeboca**
+   - "Mão-pé-boca é causada por vírus, o Coxsackie, um enterovírus. Não é bactéria. É muito contagiosa, pelas fezes e pela saliva, e atinge mais crianças pequenas."
+   - _tela:_ [cartão de lei] *Coxsackie = vírus*; ~bactéria~ riscado.
+5. **endo-exo**
+   - "Prefixos que caem: infecção endógena vem de dentro, de micróbios do próprio corpo. Exógena vem de fora."
+   - _tela:_ [tabela comparativa] *endo* = dentro (seta para dentro) × *exo* = fora (seta para fora).
+6. **hiv**
+   - "Prevenir o HIV é combinar estratégias: camisinha em toda relação, não dividir seringa, testar, tratar quem vive com HIV, que com carga viral indetectável não transmite pelo sexo, e usar PrEP e PEP quando indicado."
+   - _tela:_ [classificação em caixas] mandala com cinco fatias: camisinha · teste · tratamento · PrEP · PEP.
+
+**Resumo:** "Hepatite B é pelo sangue, não pelo ar" · "DIP: gonorreia e clamídia que sobem" · "Mão-pé-boca é vírus".
+
+**Questões-alvo:** 23566969-9683-594d-ba2f-c97bd30950e7 · 2c1c84b6-3d2a-598b-a58a-935fb50fb1f5 · eb481bdf-9948-585c-8820-4ad3e034a10f · 3aafedb1-0359-5fb0-8211-d969ac0400ae · 8b7d5eed-4783-5956-899d-bf257c306d11 · d3e533fe-c22e-57f3-8dc0-a19aca29c435
+
+> Fonte: Anvisa, *Serviços odontológicos: prevenção e controle de riscos*, 2006; MS, PCDT IST, 2022, e prevenção combinada do HIV (gov.br/aids); MS, nota sobre doença mão-pé-boca (gov.br/saude).
+
+---
+
+## VA-1337 · Pontos que mais caem: pulmão, ossos e pele no trabalho
+`pontos-saude-trabalhador-1` · Saúde do trabalhador · 6 questões · fila nº 483
+<!-- fila n=483 -->
+
+1. **abertura**
+   - "Saúde do trabalhador em cinco pontos: pneumoconioses, LER/DORT e como prevenir, olfato, micoses e candidíase de trabalho."
+   - _tela:_ [classificação em caixas] capacete no centro com pulmão, braço, nariz e mão em volta.
+2. **pneumoconiose**
+   - "Pneumoconiose é o nome do grupo de doenças do pulmão causadas por inalar poeira no trabalho. Silicose, da sílica; asbestose, do amianto; e a do carvão."
+   - _tela:_ [classificação em caixas] pulmão com partículas; três rótulos: sílica · amianto · carvão.
+3. **dort**
+   - "LER/DORT são lesões por uso excessivo dos músculos e tendões sem tempo de recuperação: dor, formigamento, peso, quase sempre nos braços, que aparecem aos poucos."
+   - "Prevenir é mexer no trabalho: adequar o posto, alternar tarefas, fazer pausas, rever metas e o jeito de gerenciar. Aliviar dor e relaxar músculo já é tratamento, não prevenção."
+   - _tela:_ [tabela comparativa] prevenção (posto, pausas, metas) × tratamento (alívio da dor, alongamento).
+4. **olfato**
+   - "O olfato pode ser lesado no trabalho por solventes, como benzeno e tolueno, por metais como o cádmio, por poeira de cimento e por radiação ionizante."
+   - _tela:_ [classificação em caixas] nariz com quatro fontes de exposição em volta.
+5. **micoses**
+   - "Micose de pele por dermatófito, a tinha, ataca o que tem queratina: pele, unha e pelo. Pode ser doença do trabalho em quem lida com animais, terra ou umidade. E a candidíase, pelo fungo Candida, pega quem trabalha com as mãos molhadas."
+   - _tela:_ [tabela comparativa] dermatófito: pele, unha e pelo × Candida: mãos úmidas, com ícones de luva e balde.
+
+**Resumo:** "Pneumoconiose: poeira inalada" · "Prevenir DORT é mudar o trabalho" · "Mão sempre úmida: candidíase".
+
+**Questões-alvo:** 0aca5c91-b152-5d0b-be1e-3fb725418b7f · 73b448bf-3e28-561e-ad39-9f9092f9c36c · 96e9fe2d-5121-5287-8307-0edbc5c335fd · d114c681-ae42-5d1d-8f8a-dee1f4a49443 · 38521707-482a-5b5b-82ee-b1113fcd4e03 · ec757dd5-3024-5fa9-af22-c8edceb22dab
+
+> Fonte: MS, *Doenças relacionadas ao trabalho: manual de procedimentos para os serviços de saúde*, 2001 (bvsms); Lista de Doenças Relacionadas ao Trabalho, Portaria GM/MS 1.999/2023; MS, *Dor relacionada ao trabalho: LER/DORT*, 2012.
+
+---
+
+## VA-1338 · Pontos que mais caem: síncope, trauma e queimadura
+`pontos-urgencia-emergencia-1` · Urgência e emergência · 8 questões · fila nº 484
+<!-- fila n=484 -->
+
+1. **abertura**
+   - "Urgência em cinco pontos: síncope, Glasgow, a ordem do ABCDE, trauma abdominal e queimadura."
+   - _tela:_ [classificação em caixas] ambulância no centro e cinco cartões.
+2. **sincope**
+   - "Síncope é a perda rápida e passageira da consciência por falta de sangue no cérebro inteiro: hipoperfusão cerebral difusa. A pessoa cai e volta sozinha. E a Escala de Coma de Glasgow mede o nível de consciência."
+   - _tela:_ [fluxograma] coração → pouco sangue → cérebro apaga → acorda; ao lado, o cartão "Glasgow = consciência".
+3. **abcde**
+   - "No trauma, a ordem é ABCDE: primeiro a via aérea, depois respiração, circulação, neurológico e exposição. Glasgow de 8 ou menos indica proteger a via aérea com intubação, antes de qualquer exame."
+   - _tela:_ [linha do tempo] letras A-B-C-D-E acendendo em ordem; um "≤ 8" ao lado do A.
+4. **abdome**
+   - "No trauma abdominal fechado com o paciente instável, com pressão baixa e pulso alto, não se leva para a tomografia. Usam-se exames à beira do leito, como o FAST, repõe-se volume e, se preciso, opera-se. Tomografia é para o paciente estável."
+   - "E trauma forte no peito contra o volante, mesmo com tomografia normal, pede monitor e enzimas do coração: pode haver contusão cardíaca."
+   - _tela:_ [tabela comparativa] instável: FAST e cirurgia × estável: tomografia.
+5. **queimadura**
+   - "Na queimadura, a reposição nas primeiras 24 horas é calculada por mililitros vezes peso vezes porcentagem queimada, contando só segundo e terceiro grau. A fórmula clássica de Parkland usa 4. O ATLS passou a usar números menores, 2 no adulto e 3 na criança, ajustando pela urina."
+   - "Metade nas primeiras 8 horas desde a queimadura, a outra metade nas 16 seguintes. Criança pequena ainda precisa de soro com glicose para manter o açúcar."
+   - _tela:_ [contador] "mL × kg × % SCQ"; relógio 8 h + 16 h; cartões 4 (Parkland) · 2 adulto · 3 criança (ATLS). ⚖️
+
+**Resumo:** "Síncope: falta de sangue no cérebro" · "Glasgow ≤ 8: via aérea primeiro" · "Instável não vai à tomografia".
+
+**Questões-alvo:** 2e5b4ae4-919c-59b8-a923-aafde05b1779 · ba2587b1-4479-538c-9c4b-b24ebbd4a661 · 4363a5b2-518c-5b78-a03b-8cfddedca516 · a7ed07d3-1c34-5531-8095-d63b477e0927 · cf3fe5d2-4ba2-5ace-b8ba-dd72d7717c4e · 8f713c63-c93f-5621-9ef4-a893ec3f598e · 6a62f849-d2a7-59f9-8cdc-74fdb3657fdf · 66ac1ff2-0a7d-5be2-ab9c-1b2dfdfeb2f2
+
+> Fonte: ATLS, 10ª ed. (2018) e 11ª ed. (2025); MS, *Cartilha para tratamento de emergência das queimaduras*, 2012 (bvsms); protocolos do SAMU 192 (gov.br/saude). ⚖️ Conferir na 11ª edição do ATLS os números da reposição na criança, que a questão cita.
+
+---
+
+## VA-1339 · Pontos que mais caem: Alma-Ata, acolhimento, NASF, Hiperdia e responsabilização
+`pontos-atencao-basica-pnab-2` · Atenção Básica (PNAB) · 7 questões · fila nº 485
+<!-- fila n=485 -->
+
+1. **abertura**
+   - "Atenção básica em seis pontos: Alma-Ata, a estrutura da UBS, acolhimento com equidade, responsabilização sanitária, o NASF e o Hiperdia."
+   - _tela:_ [classificação em caixas] UBS com seis janelas acendendo.
+2. **alma-ata**
+   - "Em 1978, a conferência de Alma-Ata definiu a atenção primária como cuidados essenciais, acessíveis a todos, perto de onde as pessoas vivem, com participação da comunidade. E ela vai além da consulta: inclui saneamento, alimentação e educação. O lema era 'Saúde para todos no ano 2000'."
+   - _tela:_ [cartão de lei] "Alma-Ata, 1978" com *essenciais · acessíveis · participação* em destaque.
+3. **ubs**
+   - "A infraestrutura da UBS é parte do cuidado: ambiente adequado à população do território, acessível, com espaço para acolher, atender e fazer atividades coletivas, pensado para o acesso universal e a humanização."
+   - _tela:_ [mapa animado] planta baixa simples de UBS com recepção, consultórios e sala de grupo.
+4. **acolhimento**
+   - "Acolhimento é escutar e avaliar risco e vulnerabilidade em todo encontro, e é tarefa de toda a equipe. Com equidade: quanto mais vulnerável a população, menos pessoas por equipe, para dar conta do cuidado."
+   - _tela:_ [contador] duas equipes: território vulnerável com menos bonequinhos, território menos vulnerável com mais.
+5. **responsabilizacao**
+   - "Responsabilização sanitária é a equipe responder pela saúde de toda a população do seu território, incluindo quem não procura a unidade, olhando ambiente, água, solo, cultura e condição social."
+   - _tela:_ [mapa animado] território inteiro sob um guarda-chuva da equipe, com casas, rio e terreno.
+6. **nasf-hiperdia**
+   - "O NASF apoiava as equipes com profissionais como assistente social, farmacêutico, psicólogo, veterinário, educador físico e arte-educador. Hoje esse apoio se chama eMulti."
+   - "E o Hiperdia é o programa de cadastro e acompanhamento de quem tem hipertensão e diabetes: hiper de hipertensão, dia de diabetes."
+   - _tela:_ [cartão de lei] "HIPER + DIA" com um manguito e um glicosímetro; ao lado, a roda de profissionais do apoio. ⚖️
+
+**Resumo:** "Alma-Ata: cuidados essenciais e acessíveis" · "Mais vulnerável, menos pessoas por equipe" · "Hiperdia: hipertensão e diabetes".
+
+**Questões-alvo:** 7b0134a7-143c-58b6-8ee8-9c05c169fb56 · 94e8805a-e990-5919-89d0-2c56e56c8d1e · d585c188-9621-55b1-85f7-733140e43c13 · b2a64264-9991-538f-bae5-0ea054a35b4b · b3d4630a-defb-52f4-9877-e28a9ad0e6c1 · ebb9b70e-ceba-5896-aa77-b76a7f5d0023 · f8515143-28a9-598a-9d29-a2ae276cc82d
+
+> Fonte: Declaração de Alma-Ata, 1978 (bvsms); PNAB, Portaria de Consolidação 2/2017, Anexo XXII; Portaria GM/MS 635/2023 (eMulti); Portaria 371/2002 (Hiperdia). ⚖️ Conferir a lista de profissionais da eMulti, que substituiu o NASF.
+
+---
+
+## VA-1340 · Pontos que mais caem: DIP, corrimentos e prevenção do câncer de colo
+`pontos-ginecologia-obstetricia-6` · Ginecologia e obstetrícia · 10 questões · fila nº 495
+<!-- fila n=495 -->
+
+1. **abertura**
+   - "Ginecologia em cinco pontos: DIP e seus critérios, vaginose, candidíase, câncer de colo e o rastreamento."
+   - _tela:_ [classificação em caixas] útero no centro com cinco cartões.
+2. **dip**
+   - "Doença inflamatória pélvica é a infecção que sobe da vagina para útero, trompas e ovários, em geral por gonorreia e clamídia. Os sintomas costumam começar durante ou logo depois da menstruação."
+   - "Diagnóstico: três critérios maiores, que são dor no pé da barriga, dor nos anexos e dor ao mexer o colo, mais um menor, como febre ou secreção no colo. Ou um critério elaborado, como abscesso visto na imagem. A paciente com DIU trata sem precisar tirar o dispositivo."
+   - _tela:_ [tabela comparativa] três maiores + um menor = DIP; um atalho "critério elaborado" ao lado. ⚖️
+3. **vaginose**
+   - "Vaginose bacteriana se diagnostica pelos critérios de Amsel, três de quatro: corrimento fino e homogêneo, pH acima de 4,5, teste das aminas positivo, o cheiro de peixe, e células-guia no exame a fresco. Cultura não entra."
+   - _tela:_ [contador] quatro caixas; três acendem; uma placa de cultura sai riscada.
+4. **candidiase**
+   - "Candidíase vulvovaginal: coceira forte, vermelhidão e corrimento branco em grumos, como leite coalhado. A Candida albicans causa a grande maioria. A maioria dos casos não é complicada e responde bem ao tratamento."
+   - _tela:_ [cartão de lei] fungo com o rótulo *Candida albicans* e um copo de leite coalhado.
+5. **cancer-colo**
+   - "O câncer do colo do útero é causado principalmente pelo HPV persistente. Cigarro e imunidade baixa, como no HIV, aumentam o risco. Sangrar depois da relação é sinal de alerta."
+   - _tela:_ [classificação em caixas] HPV no centro com setas de reforço: cigarro · HIV.
+6. **rastreamento**
+   - "O rastreamento é de 25 a 64 anos. No modelo antigo, o preventivo: dois anuais e, se normais, a cada três anos. O SUS está trocando pelo teste de DNA-HPV, a cada cinco anos se negativo; HPV 16 ou 18 positivo leva direto à colposcopia."
+   - "Na citologia com lesão de baixo grau, a partir dos 25 anos, repete-se o exame em seis meses."
+   - _tela:_ [linha do tempo] 25 → 64 anos com dois trilhos: preventivo (1-1-3-3) × DNA-HPV (5-5-5). ⚖️
+
+**Resumo:** "DIP: 3 maiores + 1 menor" · "Amsel: 3 de 4" · "DNA-HPV: de 5 em 5 anos".
+
+**Questões-alvo:** 02061205-6d19-5270-b2fd-a93121fe8e45 · 10e28c57-35e9-5230-a344-f2369cfa7d65 · ea2fe5c3-0817-5a96-8503-8744467db27c · 115a5169-e9de-56e2-92e4-270273d30de3 · d36e9d24-49b5-5616-929b-0ac40d8f45e7 · e4a55f2f-905b-5ca8-b1df-251931dc05fb · d27ffecc-97ce-59f6-8f57-7df29edca065 · 05476e7c-7a54-5e62-a8e1-db5cde5abaf4 · 578fc5ae-028c-5872-9ee9-96d544103e7b · d5ce04ac-ab7a-5e0c-8fb4-775782ca7f53
+
+> Fonte: MS, PCDT IST, 2022 (DIP, vaginose, candidíase; gov.br/aids); INCA, *Diretrizes brasileiras para o rastreamento do câncer do colo do útero*, 2016; Diretrizes de rastreamento com DNA-HPV, Conitec Relatório 977/2025 e implantação no SUS a partir de agosto de 2025 (gov.br/conitec; agenciagov.ebc.com.br). ⚖️ As duas regras convivem nas provas: o vídeo apresenta as duas como antiga e nova; conferir o algoritmo do HPV positivo não 16/18.
+
+---
+
+## VA-1341 · Pontos que mais caem: redução de fratura, vesícula, realimentação e manobras
+`pontos-clinica-cirurgica-6` · Clínica cirúrgica · 6 questões · fila nº 496
+<!-- fila n=496 -->
+
+1. **abertura**
+   - "Clínica cirúrgica em cinco pontos: redução cruenta e incruenta, a vesícula que se palpa sem dor, síndrome de realimentação, doença diverticular e manobras com nome próprio."
+   - _tela:_ [classificação em caixas] osso, vesícula, prato, intestino e mão.
+2. **reducao**
+   - "Redução é colocar o osso quebrado no lugar. Cruenta é aberta, com corte para expor a fratura. Incruenta é fechada, sem corte, pela manipulação de fora."
+   - _tela:_ [tabela comparativa] cruenta: bisturi e incisão × incruenta: mãos de fora alinhando o osso.
+3. **courvoisier**
+   - "Vesícula palpável e indolor, com icterícia, é o sinal de Courvoisier-Terrier. Faz pensar em tumor perto da ampola, como o da cabeça do pâncreas, que entope a via biliar devagar."
+   - _tela:_ [fluxograma] tumor na cabeça do pâncreas → bile parada → vesícula grande e sem dor.
+4. **realimentacao**
+   - "Síndrome de realimentação acontece quando alguém muito desnutrido volta a comer rápido demais. Fósforo, potássio e magnésio despencam, e falta tiamina, a vitamina B1, o que pode causar a encefalopatia de Wernicke. A prevenção é começar devagar e repor tiamina."
+   - _tela:_ [contador] três barras caindo: fósforo · potássio · magnésio; cartão "B1 = tiamina".
+5. **diverticular**
+   - "A doença diverticular aumenta com a idade. A forma hipertônica, no sigmoide, se liga mais à inflamação, a diverticulite; a forma hipotônica, mais espalhada, se liga mais ao sangramento. Hinchey III, peritonite com pus, é cirurgia, não só antibiótico."
+   - _tela:_ [tabela comparativa] hipertônica: inflamação × hipotônica: sangramento.
+6. **manobras**
+   - "Manobras com nome: Landivar tapa o anel inguinal interno e manda fazer força, para separar hérnia direta de indireta. Taxe é empurrar a hérnia de volta. Pringle aperta o pedículo do fígado para parar sangramento. Epley trata a vertigem posicional. Leopold palpa o bebê na barriga da mãe."
+   - _tela:_ [tabela comparativa] cinco nomes com um ícone cada: virilha · hérnia voltando · fígado · ouvido · gestante.
+
+**Resumo:** "Cruenta: aberta" · "Vesícula palpável e indolor: tumor periampular" · "Realimentação: fósforo cai, repor B1".
+
+**Questões-alvo:** 7183de3d-07c8-5381-826e-e50bbf4c2fff · 2032ccf6-eaa1-5e2c-82a4-f79809165d00 · 009e2d8d-bf2b-5d10-9ed8-1342ef2b0209 · 85740b89-a6b2-52a0-9136-ac102ed83458 · dbfc96dc-31b0-5650-8826-69d3a3d78657 · a0ba917d-0940-5362-9453-f322ce5ffce3
+
+> Fonte: Sabiston, *Tratado de cirurgia*; ASPEN, consenso sobre síndrome de realimentação, 2020; diretriz BRASPEN de terapia nutricional.
+
+---
+
+## VA-1342 · Pontos que mais caem: HIV, antibiótico, pneumonia e sífilis latente
+`pontos-doencas-transmissiveis-9` · Doenças transmissíveis · 6 questões · fila nº 497
+<!-- fila n=497 -->
+
+1. **abertura**
+   - "Cinco pontos: tratamento do HIV, o código B24, vírus de encefalite que viajam, pneumonia no idoso diabético, uso racional de antibiótico e sífilis latente."
+   - _tela:_ [classificação em caixas] comprimido, código, avião, pulmão e tubo de sangue.
+2. **tarv**
+   - "Toda pessoa vivendo com HIV tem indicação de terapia antirretroviral, a TARV, independente do estágio da doença e do número de CD4. Tratar cedo protege a pessoa e corta a transmissão."
+   - "Na CID-10, a doença pelo HIV vai de B20 a B24; o B24 é a doença pelo HIV não especificada."
+   - _tela:_ [cartão de lei] "TARV para todos" e um cartão de código "B20 … B24".
+3. **encefalite**
+   - "Vários vírus de encefalite que eram de poucas regiões estão se espalhando com as viagens, como o da encefalite japonesa, o do Nilo Ocidental e o chikungunya."
+   - _tela:_ [mapa animado] globo com rotas de avião espalhando pontos.
+4. **pneumonia**
+   - "Na pneumonia comunitária, o pneumococo é o principal agente. Em idoso com diabetes, entram também o Staphylococcus aureus e as bactérias gram-negativas."
+   - _tela:_ [classificação em caixas] pulmão com três etiquetas: pneumococo · S. aureus · gram-negativos.
+5. **antibiotico**
+   - "Uso racional de antibiótico: colher culturas antes da primeira dose, começar amplo quando grave e, em 48 a 72 horas, com o resultado, estreitar o espectro: é o descalonamento."
+   - "E se o rim piora, a dose de muitos antibióticos precisa ser ajustada, não mantida."
+   - _tela:_ [fluxograma] cultura → antibiótico amplo → 48–72 h → antibiótico dirigido; rim com seta de ajuste.
+6. **sifilis**
+   - "Na sífilis, o teste treponêmico fica positivo para sempre; o não treponêmico, como o VDRL, mostra atividade e serve para acompanhar a cura."
+   - "Sífilis recente, primária, secundária ou latente com menos de um ano: penicilina benzatina 2,4 milhões em dose única. Latente tardia ou de tempo desconhecido: três doses semanais, 7,2 milhões no total."
+   - _tela:_ [tabela comparativa] recente: 1 dose × tardia ou desconhecida: 3 doses semanais.
+
+**Resumo:** "TARV para todos" · "Culturas antes, descalonar depois" · "Sífilis tardia: 3 doses de benzatina".
+
+**Questões-alvo:** 3413a5e5-bcd7-57c6-86a4-12917a604f68 · ca5f8837-da60-548b-9657-25a04dce9a66 · db7d1319-b3e6-5066-8984-957b71ac3335 · cb61f2c4-0647-56df-aa90-a38045159ae7 · e09e9af3-4439-5418-843b-02b9f846d5e9 · 000c705d-b7b8-5bf1-83ca-1cdde66d8137
+
+> Fonte: MS, PCDT para manejo da infecção pelo HIV em adultos, 2024, e PCDT IST, 2022 (sífilis; gov.br/aids); CID-10 (DATASUS); Diretrizes brasileiras de pneumonia adquirida na comunidade (SBPT, 2018); Anvisa, uso racional de antimicrobianos.
+
+---
+
+## VA-1343 · Pontos que mais caem: diabetes, pressão e doenças respiratórias na visita do ACS
+`pontos-doencas-cronicas-nao-transmissiveis-1` · Doenças crônicas não transmissíveis · 9 questões · fila nº 498
+<!-- fila n=498 -->
+
+1. **abertura**
+   - "Doenças crônicas em cinco pontos: fatores de risco, tipos de diabetes, o ACS diante do diabetes, pressão alta e as doenças respiratórias crônicas."
+   - _tela:_ [classificação em caixas] agente comunitário com prancheta e cinco cartões.
+2. **fatores**
+   - "Os fatores de risco das doenças crônicas que mais caem: fumo, álcool em excesso, sedentarismo, alimentação não saudável e excesso de peso. Comer bem e se mexer são fatores de proteção."
+   - _tela:_ [tabela comparativa] risco (cigarro, copo, sofá, balança) × proteção (prato colorido, tênis).
+3. **tipos-dm**
+   - "Os tipos de diabetes mais cobrados são três: tipo 1, quando o pâncreas não produz insulina; tipo 2, quando o corpo resiste à insulina; e gestacional, que aparece na gravidez."
+   - _tela:_ [classificação em caixas] três caixas: tipo 1 · tipo 2 · gestacional.
+4. **acs-diabetes**
+   - "Na visita, o agente reforça o tratamento sem interromper insulina, orienta alimentação, atividade e cuidado com os pés e com os insumos, e reconhece sinais de piora: muita sede, muita urina, sonolência e confusão. Aí, encaminha rápido."
+   - "E orienta a pessoa com diabetes a andar com identificação do tipo de diabetes e do remédio que usa, porque a crise pode acontecer na rua."
+   - _tela:_ [fluxograma] visita → sinais de alerta → UBS; um cartão de identificação no bolso.
+5. **has**
+   - "Hipertensão arterial sistêmica é a pressão do sangue nas artérias alta de forma contínua. Costuma não dar sintoma, por isso é chamada de silenciosa."
+   - _tela:_ [cartão de lei] artéria com setas de pressão nas paredes e um manguito.
+6. **respiratorias**
+   - "Doenças respiratórias crônicas atingem as vias aéreas de cima e de baixo. As mais comuns: asma, rinite alérgica e DPOC. Os casos leves e moderados são cuidados na atenção primária."
+   - "E não confunda: a tuberculose é causada por bactéria, o bacilo de Koch, não por vírus."
+   - _tela:_ [classificação em caixas] nariz · brônquio · pulmão com os nomes; um cartão "TB = bactéria" pisca.
+
+**Resumo:** "Comer bem e se mexer protegem" · "Diabetes: tipo 1, tipo 2 e gestacional" · "Asma, rinite e DPOC leves: atenção primária".
+
+**Questões-alvo:** 4e375bef-c142-5db4-8748-b9846652da0e · 74de941c-2bde-58c8-baaa-eaf08496626a · 83055627-8283-5fd4-8609-3a1ba6daeec7 · 0c0541df-1d93-5345-8073-0c09c56ec785 · ad59f97b-a237-5f98-a9ce-7094f5898cb5 · 33278d43-d947-5283-a405-6d324a85505f · e8ced62c-762c-55f2-a235-96cb49a1f321 · 109a8727-fadf-531b-b76e-7e1d95ebd93c · 86518d64-cd5b-56e3-8acd-783759b59824
+
+> Fonte: MS, *Plano de ações estratégicas para o enfrentamento das DCNT 2021–2030* (gov.br/saude); Cadernos de Atenção Básica nº 25 (doenças respiratórias crônicas), 36 (diabetes) e 37 (hipertensão) (bvsms); *Guia prático do ACS*, 2009.
+
+---
+
+## VA-1344 · Pontos que mais caem: psoríase, urticária, tumores e unhas
+`pontos-dermatologia-1` · Dermatologia · 7 questões · fila nº 500
+<!-- fila n=500 -->
+
+1. **abertura**
+   - "Dermatologia em cinco pontos: psoríase, ceratoacantoma, urticária, dermatomiosite e as unhas. E o antisséptico das provas."
+   - _tela:_ [classificação em caixas] pele em corte com cinco etiquetas.
+2. **psoriase**
+   - "Psoríase é inflamação crônica da pele, ligada à imunidade e à genética, e não pega. A forma mais comum são placas vermelhas com escamas prateadas em cotovelos, joelhos e couro cabeludo."
+   - "Não é só pele: associa-se a artrite, obesidade e doença do coração. Estresse e infecção pioram. E o fenômeno de Koebner é surgir lesão onde a pele se machucou."
+   - _tela:_ [cartão de lei] placa escamosa no cotovelo; um arranhão vira lesão nova, com o rótulo *Koebner*.
+3. **ceratoacantoma**
+   - "Ceratoacantoma é um nódulo que cresce rápido, em semanas, com uma cratera de queratina no meio, em pele com muito sol. Pode até regredir sozinho, mas parece demais com o carcinoma espinocelular, então a conduta é retirar."
+   - _tela:_ [linha do tempo] nódulo crescendo em semanas com a cratera central; selo "retirar e examinar".
+4. **urticaria**
+   - "Urticária são placas vermelhas que coçam, por liberação de histamina. Aguda dura menos de 6 semanas; crônica, 6 semanas ou mais."
+   - _tela:_ [linha do tempo] régua de semanas com a marca 6 separando aguda e crônica.
+5. **dermatomiosite**
+   - "Dermatomiosite junta fraqueza muscular com sinais na pele: pálpebras arroxeadas, o heliótropo; caroços nos nós dos dedos, as pápulas de Gottron; e manchas com pele fina e cor irregular, a poiquilodermia, no peito e nas costas."
+   - _tela:_ [classificação em caixas] rosto, mão e tronco com cada sinal desenhado.
+6. **unhas-antisseptico**
+   - "Unhas: onicólise é a unha descolando do leito, muitas vezes por trauma. Coiloníquia é a unha em colher, ligada à falta de ferro; em criança pequena pode ser normal e não pede tratamento."
+   - "E o permanganato de potássio é usado como antisséptico em banhos e compressas."
+   - _tela:_ [tabela comparativa] onicólise: unha soltando × coiloníquia: unha em colher; um frasco roxo ao lado.
+
+**Resumo:** "Psoríase não é contagiosa" · "Urticária crônica: 6 semanas ou mais" · "Unha em colher: pense em ferro".
+
+**Questões-alvo:** 8d2e70fc-0835-5a71-882c-12efaa71f1f5 · 525a8b2a-3da8-5616-964d-67610996fd7d · 447fd10f-1773-5a17-929c-26b745ad60f9 · 528cf9eb-980a-5850-9c87-06a72ef75e74 · 53e6d2a2-17a2-5dc3-a2b0-ec5f48f77390 · 2532f451-eb13-5391-984e-3b20034ee043 · f3d353d3-770d-519a-b1b0-a3cd177d4475
+
+> Fonte: MS, PCDT da Psoríase, 2021 (gov.br/conitec); Sociedade Brasileira de Dermatologia (sbd.org.br); Azulay, *Dermatologia*.
+
+---
+
+## VA-1345 · Pontos que mais caem: choque, engasgo e trauma dental
+`pontos-urgencia-emergencia-2` · Urgência e emergência · 7 questões · fila nº 501
+<!-- fila n=501 -->
+
+1. **abertura**
+   - "Urgência em quatro pontos: tipos de choque, engasgo, síndrome compartimental e trauma nos dentes."
+   - _tela:_ [classificação em caixas] coração, garganta, perna e dente.
+2. **choque**
+   - "Choque é o sangue não chegando aos tecidos. Hipovolêmico: perdeu volume, como na hemorragia. Distributivo: os vasos se abrem demais, como na sepse e na anafilaxia. Cardiogênico: o coração falha como bomba. Obstrutivo: algo trava o caminho, como tamponamento ou embolia."
+   - _tela:_ [classificação em caixas] quatro caixas com um ícone: gota · vaso aberto · coração fraco · tampa.
+3. **engasgo**
+   - "O sinal universal do engasgo são as mãos no pescoço. No adulto consciente, a manobra de Heimlich: atrás da pessoa, punho fechado na barriga, acima do umbigo e abaixo do osso do peito, e compressões para dentro e para cima."
+   - _tela:_ [fluxograma] mãos no pescoço → socorrista por trás → punho na barriga → seta para cima.
+4. **compartimental**
+   - "Síndrome compartimental é a pressão que sobe dentro de um compartimento do músculo, por sangramento ou inchaço, e esmaga vasos e nervos. Dói muito, mais do que o esperado. É urgência."
+   - _tela:_ [cartão de lei] perna em corte com o compartimento inchando e o vaso apertado.
+5. **trauma-dental**
+   - "Trauma no dente, do mais leve ao mais grave. Concussão: dói ao bater, mas não mexe nem sai do lugar. Subluxação: mexe, sem sair do lugar. Intrusão: entrou no osso. Extrusão: saiu parcialmente. Avulsão: saiu inteiro."
+   - "Dente permanente que caiu deve ser reimplantado o quanto antes, de preferência em minutos, ou guardado em leite. Dente de leite que caiu não se reimplanta."
+   - _tela:_ [pirâmide] degraus de concussão a avulsão; um copo de leite e um ✗ sobre "reimplantar dente de leite".
+
+**Resumo:** "Sepse e anafilaxia: choque distributivo" · "Engasgo: mãos no pescoço" · "Dente de leite não se reimplanta".
+
+**Questões-alvo:** 0f9939e8-91c0-5018-a65c-9ffe77421cb9 · e1bc8beb-740e-59cb-a047-c7a4a03a8f14 · 159ae7f3-094d-53f7-9a2d-bbdbd666ca38 · 49af4492-7f73-574f-b648-92334b6f4d26 · 1f84eb09-63a8-506f-91f4-51fa357e924f · 8a769a21-4afd-522b-a783-a07e7aee7084 · ad899c68-1233-5d49-9710-210062e2a88b
+
+> Fonte: MS, protocolos do SAMU 192, suporte básico de vida (gov.br/saude); International Association of Dental Traumatology, diretrizes 2020; ATLS, 10ª ed.
+
+---
+
+## VA-1346 · Pontos que mais caem: tolerância, vitaminas, remédio no recém-nascido e anafilaxia
+`pontos-farmacologia-10` · Farmacologia · 8 questões · fila nº 502
+<!-- fila n=502 -->
+
+1. **abertura**
+   - "Farmacologia em cinco pontos: tolerância e abstinência, remédio que rouba vitamina, o recém-nascido, a anafilaxia e a pomada de dentição."
+   - _tela:_ [classificação em caixas] comprimido, vitamina, bebê, alergia e gengiva.
+2. **tolerancia**
+   - "Tolerância é precisar de doses cada vez maiores para ter o mesmo efeito. Abstinência é o corpo reagir quando o remédio para ou cai: suor, agitação, coração acelerado, diarreia. Os dois mostram dependência física, comum com opioides."
+   - _tela:_ [contador] seringa com dose subindo para o mesmo alívio; depois um gráfico com sintomas quando a dose cai.
+3. **vitamina**
+   - "Alguns remédios esgotam vitaminas. A isoniazida, da tuberculose, gasta a vitamina B6, a piridoxina, e pode dar formigamento nos pés. Por isso a B6 é dada junto."
+   - _tela:_ [fluxograma] isoniazida → B6 cai → nervo formigando; escudo "piridoxina".
+4. **neonato**
+   - "No recém-nascido, e mais no prematuro, rim e fígado ainda são imaturos. O remédio sai mais devagar, então o intervalo entre as doses aumenta."
+   - "Com a gentamicina é assim: mantém-se a dose por quilo, espaça-se o intervalo e acompanha-se o nível no sangue."
+   - _tela:_ [linha do tempo] doses de adulto bem próximas × doses do recém-nascido mais espaçadas, com um tubo de dosagem sérica. ⚖️
+5. **anafilaxia**
+   - "Anafilaxia é a alergia grave mediada por IgE, em quem já foi sensibilizado, por exemplo por remédio, alimento ou picada. Fecha a garganta, derruba a pressão, e o tratamento é adrenalina."
+   - _tela:_ [cartão de lei] anticorpo IgE em forma de Y liberando histamina; caneta de adrenalina.
+6. **denticao**
+   - "Pomada anestésica para a gengiva do bebê na fase dos dentes é perigosa. A benzocaína pode causar metemoglobinemia: o sangue não leva oxigênio direito e a criança fica arroxeada."
+   - _tela:_ [cartão de lei] bisnaga com ✗ e um bebê com lábios azulados; mordedor gelado como alternativa.
+
+**Resumo:** "Tolerância: mais dose para o mesmo efeito" · "Isoniazida gasta B6" · "Neonato: intervalo maior".
+
+**Questões-alvo:** 9f90d95f-99a0-5ab2-87cc-f8bc81d72b94 · 3dda3324-b3d9-5b91-877b-92660e33af61 · 4ee38ca6-b28f-5e38-bfc3-0ede0efb0bea · 2c44d375-6bf6-582b-a449-90f6adb61a11 · e89a7c31-5584-52a5-b9b5-9fbed4366be7 · 1fb12cad-cc52-50a9-bb51-8fca5a627d84 · a087cac5-8305-5db8-918d-985851e91bf3 · adf143f9-3217-5327-87ef-a7d3f5af8884
+
+> Fonte: MS, *Manual de recomendações para o controle da tuberculose*, 2019 (piridoxina com isoniazida); Anvisa/FDA, alerta sobre benzocaína em bebês (2018); *Neofax* e SBP para aminoglicosídeos no neonato. ⚖️ Intervalo exato da gentamicina varia com idade gestacional e dias de vida.
