@@ -201,3 +201,20 @@ O que segura a velocidade não é calendário:
 4. Os itens 301–1.497, na ordem da fila: temas, pacotes e lacunas misturados pela prioridade. Os roteiros são escritos em paralelo enquanto o render avança.
 5. Os temas sem cargo em Palmital (peso 0) já estão no fim da fila.
 6. Quando entrarem questões novas ou as excluídas forem corrigidas, rodar de novo o `gera_mapa_videos.py`: ele refaz os itens 301+ e não mexe nos 1–300.
+
+## Modo econômico (08/12/2026, pedido do dono)
+
+Lançar 7 agentes juntos estourou o limite de uso da conta três vezes. Nenhuma frente chegou ao fim. Com 745 roteiros prontos e só cerca de 80 vídeos renderizados, quem segura a fila é o render, não a escrita.
+
+Regras:
+1. **No máximo 2 agentes ao mesmo tempo.** Uma frente só começa depois que a anterior foi entregue.
+2. **Roteiristas parados** enquanto houver mais de 100 roteiros prontos sem vídeo. Quando voltarem, rodam com um modelo mais barato (Sonnet), e o Opus fica para conferir.
+3. **Render sem agente.** Um script em lote (`lote.py` + `alinha.py`) lê a fila e faz narração, alinhamento, render e checagem automática sozinho. Ele não gasta tokens, só CPU. O agente entra só para conferir uma amostra de cada pacote de 10.
+4. **Sessão nova a cada frente.** A conversa longa custa caro a cada mensagem, então o estado fica nos arquivos (fila, PLANO, memória) e não na conversa.
+
+Ordem:
+1. Terminar o alinhamento trilha × edital (1 agente).
+2. Terminar as videoaulas: os 30 vídeos -v2 e os 20 novos (1 agente). Fecha o pacote para a aprovação do dono.
+3. Deploy de Leis de Palmital + D53 + alinhamento, com o OK do dono, sem agente.
+4. Script de render em lote rodando direto pela fila, com conferência por amostra.
+5. Roteiristas só quando a fila de roteiros prontos cair abaixo de 100.
