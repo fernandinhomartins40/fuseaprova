@@ -665,3 +665,347 @@ Cálculo de medicação e gotejamento · 9 questões · fila nº 763
 **Questões-alvo:** 0f60bba2-f33a-5c1b-8277-0344361ae750 · f26e1ba6-6373-544d-9045-ececfe44ebdc · 9dab4054-92c2-57fd-8d7b-517787093ffd
 
 > Fonte: Farmacopeia Brasileira (conta-gotas padrão: 1 mL = 20 gotas de água); bula do medicamento no Bulário Eletrônico da Anvisa para a calibração "1 gota/kg". Os exemplos do roteiro são inventados e não repetem os números das questões.
+
+---
+
+## VA-1021 · Aquisição dos sons da fala: a ordem em que eles chegam
+`aquisicao-sons-fala`
+<!-- fila n=764 -->
+Fonoaudiologia · 12 questões · fila nº 764
+
+1. **fonetica**
+   - "Primeiro, duas palavras. Fonética estuda o som como ele é produzido e ouvido. Fonologia estuda como os sons funcionam na cabeça, como sistema da língua."
+   - _tela:_ [tabela comparativa] fonética × fonologia: boca e onda sonora × cérebro e peças de encaixe.
+2. **ordem**
+   - "A criança não aprende os sons todos de uma vez. Existe uma ordem, que se repete de criança para criança."
+   - _tela:_ [pirâmide] escada de quatro degraus ainda vazia.
+3. **primeiros**
+   - "Os primeiros são as plosivas e as nasais: p, b, t, d, m, n. Elas são fáceis de ver e de fazer."
+   - _tela:_ [pirâmide] primeiro degrau acende com as letras p, b, m, n.
+4. **fricativas**
+   - "Depois chegam as fricativas, aqueles sons de ar escapando, como f, v, s e z. O x e o j costumam vir um pouco depois."
+   - _tela:_ [pirâmide] segundo degrau com f, v, s, z; o x e o j entram um passo acima.
+5. **liquidas**
+   - "Por último, as líquidas, l e r, e os encontros como 'pra' e 'bla', além do r no fim da sílaba. É normal a criança trocar e omitir esses sons por um tempo."
+   - _tela:_ [pirâmide] topo da escada com l, r e o grupo "pr".
+6. **idade**
+   - "O sistema costuma estar completo entre 4 e 5 anos. Trocas que passam muito dessa idade merecem avaliação, porque podem ser um desvio fonológico."
+   - _tela:_ [linha do tempo] régua de 1 a 6 anos, com o trecho 4–5 destacado e um alerta depois dele.
+7. **pergunta**
+   - "Pergunta-relâmpago: uma criança de 2 anos ainda não fala o 'r' de 'prato'. Isso já preocupa?"
+   - _tela:_ [pergunta-relâmpago] a régua pisca nos 2 anos.
+
+**Resumo:** "Plosivas e nasais primeiro" · "Depois fricativas" · "Líquidas e encontros por último" · "Sistema completo por volta de 4 a 5 anos".
+
+**Questões-alvo:** b255ca12-dc22-574d-a7ba-741fc54b54bb · 526daddb-cb0a-553f-a95a-f90e25fe2956 · 043ae998-77f8-5cd0-96b7-e534ed35ceed
+
+> Fonte: Lamprecht et al., *Aquisição fonológica do português* (Artmed); Wertzner, *Tratado de Fonoaudiologia* (SBFa). ⚖️ As idades variam entre autores; o roteiro fala em faixas, sem idade exata por fonema.
+
+---
+
+## VA-1022 · Processamento auditivo central: as habilidades
+`habilidades-processamento-auditivo-central`
+<!-- fila n=765 -->
+Fonoaudiologia · 12 questões · fila nº 765
+
+1. **ouvir**
+   - "Ouvir não é só detectar o som. Depois que a orelha capta, o cérebro precisa entender, separar e organizar o que chegou. Isso é o processamento auditivo central."
+   - _tela:_ [fluxograma] onda sonora → orelha → caminho até o cérebro, que se acende.
+2. **maturacao**
+   - "A cóclea já nasce pronta. O caminho central, não: ele amadurece devagar, da gestação até a adolescência, e precisa de som para se formar."
+   - _tela:_ [linha do tempo] cóclea completa no nascimento; a via central se preenche ao longo dos anos.
+3. **habilidades**
+   - "As habilidades mais cobradas: localizar de onde vem o som; discriminar sons parecidos; reconhecer padrões, como ritmo e entonação; e as habilidades temporais, como perceber a ordem e os intervalos entre os sons."
+   - _tela:_ [classificação em caixas] quatro caixas: localização, discriminação, padrões, temporal.
+4. **competicao**
+   - "Tem ainda a figura-fundo: ouvir a professora com a turma conversando. E o fechamento: entender a fala mesmo cortada ou abafada."
+   - _tela:_ [tabela comparativa] figura-fundo × fechamento: voz no meio do ruído × palavra com pedaços faltando.
+5. **desenvolvimento**
+   - "No bebê, detectar o som existe desde a barriga da mãe. Localizar vem depois e melhora com os meses: primeiro para os lados, depois para baixo e para cima."
+   - _tela:_ [contador] bebê virando a cabeça em direções diferentes conforme os meses avançam.
+6. **treino**
+   - "O tratamento é o treinamento auditivo. O formal é em cabine, com estímulos controlados por equipamento. O informal usa atividades do dia a dia e jogos."
+   - _tela:_ [tabela comparativa] cabine com fone × mesa com jogos.
+7. **pergunta**
+   - "Pergunta-relâmpago: entender o professor numa sala barulhenta usa qual habilidade?"
+   - _tela:_ [pergunta-relâmpago] as caixas de habilidade piscam.
+
+**Resumo:** "Cóclea pronta, via central amadurece" · "Localizar, discriminar, padrões, temporal, figura-fundo" · "Treino formal e informal".
+
+**Questões-alvo:** 241d1c03-c7d7-52ca-9af4-5f1e7bcac1dd · 26d3ce3b-b059-5dbd-9498-1cef20c21d03 · a19b1902-9c7b-5355-8eb9-90e35052931f
+
+> Fonte: ASHA, *(Central) Auditory Processing Disorders* (2005); Pereira e Schochat, *Processamento auditivo central: manual de avaliação*; Musiek. Tema clínico, sem norma oficial.
+
+---
+
+## VA-1023 · Cateterismo vesical: intermitente, de demora e os cuidados depois
+`cateterismo-vesical-acontece-depois`
+<!-- fila n=773 -->
+Procedimentos de enfermagem · 5 questões · fila nº 773
+
+1. **o-que**
+   - "Cateterismo vesical é passar uma sonda pela uretra até a bexiga para tirar a urina."
+   - _tela:_ [fluxograma] desenho simples de uretra e bexiga, com a sonda avançando.
+2. **dois**
+   - "Há dois tipos, e a diferença está no que acontece depois. No intermitente, ou de alívio, a urina sai e a sonda é retirada na hora. No de demora, a sonda fica, presa por um balão."
+   - _tela:_ [tabela comparativa] intermitente × demora: sonda saindo × sonda ficando com o balão inflado.
+3. **fechado**
+   - "Na sonda de demora, o sistema é fechado: sonda, tubo e bolsa nunca são desconectados à toa. Cada abertura é uma porta para infecção urinária."
+   - _tela:_ [cartão de lei] circuito fechado com um cadeado sobre a conexão.
+4. **bolsa**
+   - "A bolsa fica sempre abaixo da bexiga e nunca encosta no chão. Assim a urina não volta."
+   - _tela:_ [classificação em caixas] bolsa na altura certa com sinal verde; bolsa acima da cama e no chão com sinal vermelho.
+5. **cuidado**
+   - "Fixe a sonda na coxa, faça a higiene do meato, esvazie a bolsa antes de encher e anote o volume. E retire assim que não for mais necessária."
+   - _tela:_ [fluxograma] quatro ícones em sequência: fita, água e sabão, copo medidor, prancheta.
+6. **outra**
+   - "Não confunda: sonda nasogástrica entra pelo nariz e fica no estômago. Vesical é na bexiga."
+   - _tela:_ [tabela comparativa] nariz → estômago × uretra → bexiga.
+7. **pergunta**
+   - "Pergunta-relâmpago: a sonda passou, a urina saiu e a sonda foi tirada. Que cateterismo é esse?"
+   - _tela:_ [pergunta-relâmpago] a sonda sai da bexiga em câmera lenta.
+
+**Resumo:** "Intermitente: tira na hora" · "Demora: fica, com balão" · "Sistema fechado e bolsa abaixo da bexiga".
+
+**Questões-alvo:** 630ef612-0853-50bf-8b95-afaf94aa034a · dcb24d9b-c9fd-5817-a584-a03f9f1d3597 · ea32fef8-7f5f-5a1b-8769-157d73efdabc
+
+> Fonte: Anvisa, *Medidas de prevenção de infecção relacionada à assistência à saúde*, 2017, capítulo de infecção do trato urinário (gov.br/anvisa, série Segurança do Paciente). ⚖️ Conferir a edição vigente do caderno.
+
+---
+
+## VA-1024 · Pressão arterial: a nova classificação da diretriz de 2025
+`classificacao-pressao-arterial-diretriz-2025`
+<!-- fila n=774 -->
+Doenças crônicas não transmissíveis · 5 questões · fila nº 774
+
+1. **mudou**
+   - "Em 2025, a Diretriz Brasileira de Hipertensão mudou a régua. A pressão de 12 por 8, que muita gente chamava de normal, agora é pré-hipertensão."
+   - _tela:_ [linha do tempo] régua antiga e régua nova, e o 120/80 trocando de cor.
+2. **normal**
+   - "Normal é abaixo de 120 de máxima e abaixo de 80 de mínima."
+   - _tela:_ [pirâmide] degrau verde na base: "< 120 e < 80".
+3. **pre**
+   - "Pré-hipertensão: de 120 a 139 de máxima, ou de 80 a 89 de mínima. É o sinal amarelo: mudar hábito já."
+   - _tela:_ [pirâmide] degrau amarelo: "120–139 e/ou 80–89".
+4. **estagios**
+   - "Hipertensão começa em 140 por 90. Estágio 1: 140 a 159, ou 90 a 99. Estágio 2: 160 a 179, ou 100 a 109. Estágio 3: 180 ou mais, ou 110 ou mais."
+   - _tela:_ [pirâmide] três degraus laranja, vermelho e vinho subindo.
+5. **regra**
+   - "A regra de ouro: quando a máxima cai num estágio e a mínima em outro, vale o estágio mais alto."
+   - _tela:_ [tabela comparativa] duas setas apontam para degraus diferentes; o mais alto acende.
+6. **pergunta**
+   - "Pergunta-relâmpago: 145 de máxima e 105 de mínima. Qual número manda na classificação?"
+   - _tela:_ [pergunta-relâmpago] as duas setas piscam, a de 105 fica maior.
+
+**Resumo:** "Normal < 120/80" · "Pré: 120–139/80–89" · "Estágios 1, 2 e 3 a partir de 140/90" · "Vale o mais alto".
+
+**Questões-alvo:** e5ab70bb-ab01-5a85-ad01-476a07a53280 · ef01118a-5d89-5ddc-9ee9-e8b4795621a7 · 32b63b75-d248-5c4e-be16-1d6c7ca85416
+
+> Fonte: Diretriz Brasileira de Hipertensão Arterial 2025 (SBC, SBH e SBN; Arq Bras Cardiol, 2025), tabela de classificação. **Norma mudou:** a diretriz de 2020 chamava 120–129/80–84 de normal e 130–139/85–89 de pré-hipertensão. ⚖️ Conferir no texto da SBC se o estágio 3 segue como estágio (alguns resumos tratam ≥ 180/110 só como elevação importante).
+
+---
+
+## VA-1025 · Colostro, leite de transição e leite maduro
+`colostro-leite-transicao-leite-maduro`
+<!-- fila n=775 -->
+Saúde da mulher · 5 questões · fila nº 775
+
+1. **mama**
+   - "O leite é produzido nas glândulas mamárias. E a mama começa a se preparar ainda na gravidez."
+   - _tela:_ [fluxograma] desenho simples da mama com os alvéolos acendendo.
+2. **colostro**
+   - "O primeiro leite é o colostro: grosso, amarelado, pouco em volume, mas cheio de proteína e anticorpos. Por isso é chamado de primeira vacina do bebê. Ele já se forma na metade da gestação e sai nos primeiros dias."
+   - _tela:_ [linha do tempo] gota amarela com um escudo, no trecho dos primeiros dias.
+3. **apojadura**
+   - "Entre o terceiro e o quinto dia vem a apojadura, a descida do leite: a mama enche, fica pesada e quente."
+   - _tela:_ [linha do tempo] marco "3º–5º dia" com a mama crescendo.
+4. **transicao**
+   - "Depois vem o leite de transição, por volta da primeira à segunda semana, e então o leite maduro, a partir da segunda semana."
+   - _tela:_ [linha do tempo] a gota muda de amarela para branca ao longo das semanas.
+5. **mamada**
+   - "Dentro de uma mamada também muda: o começo é mais aguado, mata a sede; o fim tem mais gordura, sustenta e engorda. Por isso o bebê precisa esvaziar uma mama antes de trocar."
+   - _tela:_ [tabela comparativa] leite anterior × posterior: copo de água × gota cremosa.
+6. **termos**
+   - "Termos de prova: primípara é a mulher que pariu uma vez; multípara, várias; nulípara, nenhuma."
+   - _tela:_ [classificação em caixas] três caixas com um, vários e zero bercinhos.
+7. **pergunta**
+   - "Pergunta-relâmpago: qual leite é chamado de primeira vacina?"
+   - _tela:_ [pergunta-relâmpago] três gotas na linha do tempo, uma pisca.
+
+**Resumo:** "Colostro → transição → maduro" · "Apojadura: 3º ao 5º dia" · "Fim da mamada tem mais gordura".
+
+**Questões-alvo:** b5979c99-88fe-5402-94c6-4941872e0540 · 6d94616e-d37e-5150-9096-bc16558532e1 · 966a4294-a97d-5565-bf5c-2b07fd366c62
+
+> Fonte: Caderno de Atenção Básica 23, *Saúde da criança: aleitamento materno e alimentação complementar*, 2ª ed., 2015 (bvsms.saude.gov.br/bvs/publicacoes/saude_crianca_aleitamento_materno_cab23.pdf). ⚖️ Os dias da transição variam entre fontes.
+
+---
+
+## VA-1026 · Tipos de banho no cuidado de enfermagem
+`tipos-banho-cuidado-enfermagem`
+<!-- fila n=776 -->
+Procedimentos de enfermagem · 5 questões · fila nº 776
+
+1. **objetivo**
+   - "O banho no hospital não é só limpeza. Ele tira sujeira e micróbios da pele, ativa a circulação, dá conforto e é a hora de olhar a pele do paciente."
+   - _tela:_ [classificação em caixas] quatro ícones: bolha de sabão, coração, travesseiro, lupa.
+2. **aspersao**
+   - "Banho de aspersão é no chuveiro, para quem anda ou pode ir de cadeira de banho."
+   - _tela:_ [classificação em caixas] caixa "aspersão" com o chuveiro.
+3. **leito**
+   - "Banho de leito é na cama, para quem não pode sair dela: acamado, em coma, com fratura ou muito fraco. Se o enfermeiro prescreveu banho de leito, o paciente não vai ao chuveiro."
+   - _tela:_ [classificação em caixas] caixa "leito" com a cama e a bacia.
+4. **imersao**
+   - "Banho de imersão é dentro da banheira, comum no recém-nascido."
+   - _tela:_ [classificação em caixas] caixa "imersão" com a banheirinha.
+5. **ordem**
+   - "No leito, a ordem é do mais limpo para o mais sujo: rosto, braços, tronco, pernas, costas e, por último, a região íntima. Troque a água quando ela esfriar ou sujar."
+   - _tela:_ [fluxograma] contorno de corpo acendendo em sequência de cima para baixo.
+6. **termos**
+   - "Termo de prova: hígido é quem está saudável, sem doença que afete o estado geral."
+   - _tela:_ [cartão de lei] cartão "hígido = sadio".
+7. **pergunta**
+   - "Pergunta-relâmpago: um paciente acamado, com prescrição de banho de leito. Onde o banho acontece?"
+   - _tela:_ [pergunta-relâmpago] as três caixas piscam.
+
+**Resumo:** "Aspersão: chuveiro" · "Leito: na cama" · "Imersão: banheira" · "Do mais limpo ao mais sujo".
+
+**Questões-alvo:** 26513a58-eeba-54aa-8280-f3fe90e6caa3 · 8e3bd450-83a6-5d91-af48-9e078f67b827 · ebe544b1-aba2-5557-8ce7-9aa244b458fa
+
+> Fonte: Potter e Perry, *Fundamentos de Enfermagem*, capítulo de higiene; procedimentos operacionais padrão de hospitais universitários da rede Ebserh (gov.br/ebserh). Tema técnico, sem norma federal específica.
+
+---
+
+## VA-1027 · Cadastro domiciliar e cadastro individual no e-SUS
+`cadastro-domiciliar-cadastro-individual-atencao-basica`
+<!-- fila n=777 -->
+Sistemas de informação e e-SUS · 5 questões · fila nº 777
+
+1. **dois**
+   - "No e-SUS da Atenção Primária, o agente comunitário cadastra duas coisas diferentes: o lugar e as pessoas."
+   - _tela:_ [tabela comparativa] casa × boneco, com as palavras "lugar" e "pessoa".
+2. **domiciliar**
+   - "O cadastro domiciliar e territorial descreve o lugar: tipo de casa, água, esgoto, lixo, energia, animais. Ele também registra quem vive em local que não é domicílio, como a população em situação de rua, que precisa ser acompanhada."
+   - _tela:_ [classificação em caixas] ficha da casa com ícones de torneira, cano, lixeira e lâmpada.
+3. **individual**
+   - "O cadastro individual descreve cada pessoa: identificação, condições de saúde, doenças, deficiência, situação sociodemográfica."
+   - _tela:_ [classificação em caixas] ficha do boneco com ícones de coração, documento e família.
+4. **app**
+   - "Para não precisar de papel, existe o e-SUS Território, o aplicativo do agente no celular ou tablet. Ele cadastra, atualiza e sincroniza, sem redigitar."
+   - _tela:_ [fluxograma] celular → nuvem → unidade de saúde, com fichas de papel sumindo.
+5. **atualizar**
+   - "Cadastro não é feito uma vez só. Mudou alguém, nasceu bebê, morreu um idoso: atualiza. E registre a visita no mesmo dia, com a memória fresca."
+   - _tela:_ [contador] calendário com um check no mesmo dia da visita.
+6. **pergunta**
+   - "Pergunta-relâmpago: a informação 'a casa não tem rede de esgoto' vai em qual cadastro?"
+   - _tela:_ [pergunta-relâmpago] a casa e o boneco piscam.
+
+**Resumo:** "Domiciliar e territorial: o lugar" · "Individual: a pessoa" · "e-SUS Território: o app do agente".
+
+**Questões-alvo:** f69a4dc6-bfed-52e7-af2c-56892ea9ec1b · ba740c86-d8ed-503f-9b33-fc69976775e8 · ea772a16-3e72-597a-9c92-3c3afa8fdf08
+
+> Fonte: *Manual do Sistema com Coleta de Dados Simplificada (CDS)* e manual do aplicativo e-SUS Território (sisaps.saude.gov.br/esus). ⚖️ Conferir a versão vigente do manual e o nome atual do aplicativo.
+
+---
+
+## VA-1028 · As fases da sífilis adquirida
+`fases-sifilis-adquirida`
+<!-- fila n=778 -->
+Doenças transmissíveis · 5 questões · fila nº 778
+
+1. **agente**
+   - "A sífilis é causada por uma bactéria em espiral, o Treponema pallidum. Só infecta o ser humano, e passa principalmente por sexo sem camisinha e da mãe para o bebê."
+   - _tela:_ [cartão de lei] bactéria espiralada com o nome.
+2. **primaria**
+   - "Fase primária: surge uma ferida no local de entrada, o cancro duro. Ela não dói, não coça, não tem pus, e some sozinha. É aí que mora a armadilha."
+   - _tela:_ [linha do tempo] primeiro trecho com uma pequena ferida que aparece e desaparece.
+3. **secundaria**
+   - "Fase secundária, semanas a meses depois: manchas pelo corpo, inclusive nas palmas das mãos e nas plantas dos pés, ínguas e mal-estar. Também some sem tratamento."
+   - _tela:_ [linha do tempo] segundo trecho com manchas nas mãos e nos pés.
+4. **latente**
+   - "Fase latente: nenhum sintoma, só o exame detecta. Se tem menos de um ano, é latente recente; mais de um ano, latente tardia."
+   - _tela:_ [linha do tempo] trecho em branco, com um tubo de exame acendendo.
+5. **terciaria**
+   - "Fase terciária, anos depois: lesões graves no coração, nos ossos e no sistema nervoso."
+   - _tela:_ [linha do tempo] último trecho com ícones de coração, osso e cérebro.
+6. **recente**
+   - "Para agrupar: primária, secundária e latente recente formam a sífilis recente. Latente tardia e terciária, a tardia. O tratamento é a penicilina benzatina."
+   - _tela:_ [tabela comparativa] recente × tardia, com as fases caindo em cada coluna.
+7. **pergunta**
+   - "Pergunta-relâmpago: a ferida sumiu sozinha. A pessoa está curada?"
+   - _tela:_ [pergunta-relâmpago] a ferida some e um interrogação aparece no lugar.
+
+**Resumo:** "Primária: cancro duro indolor" · "Secundária: manchas em palmas e plantas" · "Latente: sem sintoma" · "Terciária: órgãos".
+
+**Questões-alvo:** 6cdd1d5c-44e1-5050-be75-7d67945d2f58 · 38942c25-24d0-50ea-95d6-8737a89d47c1 · 4f041963-1eb8-5a74-8e24-109b927c5ef3
+
+> Fonte: *Protocolo Clínico e Diretrizes Terapêuticas para Atenção Integral às Pessoas com IST* (MS, 2022, gov.br/aids). ⚖️ Conferir se o PCDT foi atualizado depois de 2022.
+
+---
+
+## VA-1029 · Pacto pela Saúde: Pacto pela Vida, em Defesa do SUS e de Gestão
+`pacto-pela-saude-pacto-pela-vida`
+<!-- fila n=779 -->
+SUS: princípios e diretrizes · 5 questões · fila nº 779
+
+1. **pacto**
+   - "Em 2006, os gestores do SUS das três esferas, União, estados e municípios, assinaram o Pacto pela Saúde. Era um acordo de compromissos e metas."
+   - _tela:_ [cartão de lei] "Portaria 399/2006 · Pacto pela Saúde" com três mãos se juntando.
+2. **tres**
+   - "Ele tem três dimensões: Pacto pela Vida, Pacto em Defesa do SUS e Pacto de Gestão."
+   - _tela:_ [classificação em caixas] três caixas acendendo em sequência.
+3. **vida**
+   - "O Pacto pela Vida é o compromisso com prioridades de saúde que mudam a situação da população, com metas. Exemplos: saúde do idoso, câncer de colo do útero e de mama, mortalidade infantil e materna, e as doenças endêmicas."
+   - _tela:_ [classificação em caixas] caixa "Vida" abre com ícones de idoso, laço rosa, bebê e mosquito.
+4. **defesa**
+   - "O Pacto em Defesa do SUS é político: defender o SUS como política de Estado, mobilizar a sociedade e garantir financiamento."
+   - _tela:_ [classificação em caixas] caixa "Defesa" com um escudo.
+5. **gestao**
+   - "O Pacto de Gestão define quem faz o quê: descentralização, regionalização, financiamento, planejamento, regulação e participação social."
+   - _tela:_ [classificação em caixas] caixa "Gestão" com um organograma.
+6. **depois**
+   - "Prioridades estaduais e regionais podem se somar às nacionais. Depois, o Decreto 7.508, de 2011, trouxe o contrato entre os entes, o COAP."
+   - _tela:_ [linha do tempo] 2006 Pacto → 2011 Decreto 7.508.
+7. **pergunta**
+   - "Pergunta-relâmpago: metas de reduzir a mortalidade materna entram em qual das três dimensões?"
+   - _tela:_ [pergunta-relâmpago] as três caixas piscam.
+
+**Resumo:** "Pacto pela Saúde, 2006" · "Vida: prioridades e metas" · "Defesa: política" · "Gestão: quem faz o quê".
+
+**Questões-alvo:** 2bcf980f-d989-564f-8adc-009a6341ef2e · c890f7dc-b296-57e1-aa0f-c2d588cd34b4 · 0ccb8627-68b7-5649-91bb-9bea97381f97
+
+> Fonte: Portaria GM/MS 399/2006 (bvsms.saude.gov.br/bvs/saudelegis/gm/2006/prt0399_22_02_2006.html), hoje consolidada; Decreto 7.508/2011. ⚖️ As prioridades do Pacto pela Vida foram ampliadas em 2008 (Portaria 325/2008); o roteiro cita só as originais.
+
+---
+
+## VA-1030 · Pré-natal, puerpério e puericultura: quem acompanha quem
+`pre-natal-puerperio-puericultura-quem-acompanha`
+<!-- fila n=781 -->
+Saúde da criança · 5 questões · fila nº 781
+
+1. **tres**
+   - "Três palavras que se confundem: pré-natal, puerpério e puericultura. Cada uma acompanha uma pessoa diferente."
+   - _tela:_ [classificação em caixas] três caixas com as palavras e um ponto de interrogação.
+2. **prenatal**
+   - "Pré-natal é o acompanhamento da gestante, da descoberta da gravidez até o parto."
+   - _tela:_ [linha do tempo] barriga crescendo até o parto.
+3. **puerperio**
+   - "Puerpério é o período depois do parto, até cerca de 42 dias, em que o corpo da mulher volta ao estado de antes. A puérpera também precisa de visita e consulta."
+   - _tela:_ [linha do tempo] marco "parto" e uma faixa de 42 dias para a mãe.
+4. **puericultura**
+   - "Puericultura é o acompanhamento periódico da criança, e segue na adolescência: peso, altura, desenvolvimento, vacina, alimentação e prevenção de acidentes."
+   - _tela:_ [contador] gráfico de crescimento com consultas marcadas em pontos.
+5. **acs**
+   - "O agente comunitário faz a ponte: busca a gestante que faltou, incentiva a amamentação, confere a caderneta de vacina e avisa a equipe sobre sinal de risco."
+   - _tela:_ [fluxograma] agente com prancheta ligando casa e unidade.
+6. **idades**
+   - "E as idades da lei: pelo ECA, criança vai até 12 anos incompletos; adolescente, de 12 a 18."
+   - _tela:_ [linha do tempo] régua 0–18 dividida em 12.
+7. **pergunta**
+   - "Pergunta-relâmpago: uma mulher com 20 dias de pós-parto está em que período?"
+   - _tela:_ [pergunta-relâmpago] marcador para no dia 20.
+
+**Resumo:** "Pré-natal: gestante" · "Puerpério: mãe até ~42 dias" · "Puericultura: criança e adolescente".
+
+**Questões-alvo:** 04fae970-2ae4-5b5f-a249-2c945184c33b · 8b36e098-b1da-5ae7-b93e-6ed422c10985 · d69f4d8a-92cd-59b7-a42c-30ddd495cb84
+
+> Fonte: Caderno de Atenção Básica 32 (pré-natal de baixo risco) e 33 (saúde da criança) (bvsms.saude.gov.br); ECA, Lei 8.069/1990, art. 2º (planalto.gov.br/ccivil_03/leis/l8069.htm).
