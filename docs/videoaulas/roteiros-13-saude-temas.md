@@ -3067,3 +3067,344 @@ Medicina veterinária · 12 questões · fila nº 991
 **Questões-alvo:** 6addff01-d2c5-5e69-b838-fdf26cb138e9 · 7943777a-ae02-5357-866e-0ab31a3d9da9 · b152655d-e636-5351-8baf-e8a678f64c25
 
 > Fonte: MAPA, *Controle da raiva dos herbívoros: manual técnico* (2009) e Programa Nacional de Controle da Raiva dos Herbívoros (gov.br/agricultura); MS, *Guia de Vigilância em Saúde* (febre maculosa). ⚖️ Conferir a norma vigente do MAPA sobre notificação e vacinação.
+
+---
+
+## VA-1091 · Aerossol, gotícula e respingo: três tamanhos, três proteções
+`aerossol-spray-respingo`
+<!-- fila n=992 -->
+Biossegurança e central de material e esterilização · 6 questões · fila nº 992
+
+1. **tamanho**
+   - "Quando alguém tosse, fala ou quando a caneta de alta rotação gira, saem partículas de tamanhos diferentes. O tamanho decide até onde elas vão e como se proteger."
+   - _tela:_ [contador] três esferas de tamanhos diferentes saindo de uma boca.
+2. **aerossol**
+   - "Aerossol são partículas minúsculas, menores que 5 micrômetros. Ficam suspensas no ar por muito tempo e viajam longe. Tuberculose, sarampo e varicela passam assim. Proteção: máscara N95 ou PFF2 e ambiente ventilado."
+   - _tela:_ [mapa animado] nuvem fina se espalhando pela sala inteira; ícone da PFF2.
+3. **goticula**
+   - "Gotículas são maiores, caem a cerca de um metro. Gripe, rubéola e caxumba seguem esse caminho. Proteção: máscara cirúrgica e distância."
+   - _tela:_ [mapa animado] gotas caindo perto da boca, com uma régua de 1 metro.
+4. **respingo**
+   - "Respingo é o jato visível de sangue, saliva ou água, comum no consultório. Proteção: óculos ou protetor facial, máscara e avental."
+   - _tela:_ [classificação em caixas] jato batendo num protetor facial.
+5. **odonto**
+   - "As doenças que mais preocupam na odontologia são as do sangue e da saliva e as respiratórias: hepatites B e C, HIV, tuberculose, herpes, varicela, rubéola e caxumba. A hepatite A, que passa por água e alimento, é outra conversa."
+   - _tela:_ [tabela comparativa] coluna "sangue, saliva, ar" × coluna "água e alimento", com a hepatite A sozinha na segunda.
+6. **pergunta**
+   - "Pergunta-relâmpago: a partícula que fica horas no ar é gotícula ou aerossol?"
+   - _tela:_ [pergunta-relâmpago] a nuvem fina pisca.
+
+**Resumo:** "Aerossol < 5 µm: PFF2" · "Gotícula: ~1 m, máscara cirúrgica" · "Respingo: óculos e protetor facial".
+
+**Questões-alvo:** 3f6a76f9-c76c-5de2-a5dd-f6d6b0a6870b · 8604769c-3675-5ffa-8e14-dfffe41823ed · 99adf5b8-8225-5bc4-824e-6982caa278be
+
+> Fonte: Anvisa, *Medidas de prevenção e controle de infecções: precauções* (cartazes de precaução padrão, contato, gotículas e aerossóis, gov.br/anvisa); *Serviços odontológicos: prevenção e controle de riscos*, 2006.
+
+---
+
+## VA-1092 · Contaminação dos alimentos: física, química, biológica e cruzada
+`acesso-cozinha-contaminacao-cruzada`
+<!-- fila n=1012 -->
+Higiene e manipulação de alimentos · 11 questões · fila nº 1012
+
+1. **tres**
+   - "Um alimento pode ser contaminado de três jeitos: física, química e biológica."
+   - _tela:_ [classificação em caixas] três caixas com ícones de vidro, frasco e micróbio.
+2. **fisica**
+   - "Física é corpo estranho: caco de vidro, fio de cabelo, pedra, grampo."
+   - _tela:_ [classificação em caixas] caco e fio de cabelo caem na caixa física.
+3. **quimica**
+   - "Química é substância: resto de detergente no utensílio, agrotóxico, produto de limpeza perto da comida."
+   - _tela:_ [classificação em caixas] frasco de detergente pingando cai na caixa química.
+4. **biologica**
+   - "Biológica é ser vivo: bactéria, vírus, fungo, parasita. É a que mais causa surto."
+   - _tela:_ [classificação em caixas] micróbios e bolor caem na caixa biológica.
+5. **cruzada**
+   - "Contaminação cruzada é quando o micróbio passa de um alimento cru para um pronto, pela mão, pela tábua ou pela faca. Por isso o fluxo da cozinha vai num sentido só, do sujo para o limpo, e cru e pronto não se cruzam."
+   - _tela:_ [mapa animado] planta da cozinha com uma seta única: recebimento → pré-preparo → cocção → distribuição.
+6. **acesso**
+   - "E o acesso à área de manipulação é restrito: quem entra está paramentado e treinado. Visitante, entregador e animal, não."
+   - _tela:_ [cartão de lei] porta com a placa "acesso restrito".
+7. **pergunta**
+   - "Pergunta-relâmpago: resto de detergente no prato é contaminação física, química ou biológica?"
+   - _tela:_ [pergunta-relâmpago] as três caixas piscam.
+
+**Resumo:** "Física: objeto · química: substância · biológica: ser vivo" · "Cruzada: do cru para o pronto" · "Fluxo num sentido só".
+
+**Questões-alvo:** de38e6b4-e89c-5791-93f2-5733422bd48f · a76ba754-ad07-58b5-b223-5bbc847ed799 · 0beda72b-8fde-5ee3-8151-8b06fecf53c4
+
+> Fonte: RDC Anvisa 216/2004, itens 4.1 (edificação e fluxo) e 4.8 (preparo) (bvsms.saude.gov.br/bvs/saudelegis/anvisa/2004/res0216_15_09_2004.html). ⚖️ Conferir se a 216/2004 segue vigente.
+
+---
+
+## VA-1093 · Dente e periodonto: proteção e sustentação
+`periodonto-protecao-sustentacao`
+<!-- fila n=1015 -->
+Odontologia clínica · 11 questões · fila nº 1015
+
+1. **dente**
+   - "O dente tem camadas. Na coroa, o esmalte, o tecido mais duro do corpo. Por baixo, a dentina, que forma a maior parte do dente. No centro, a polpa, com nervos e vasos. Na raiz, o cemento por fora."
+   - _tela:_ [classificação em caixas] dente em corte com as quatro camadas acendendo.
+2. **esmalte**
+   - "O esmalte é quase todo mineral, a hidroxiapatita. Ele é o mais duro, mas não é o maior volume do dente: esse título é da dentina."
+   - _tela:_ [tabela comparativa] esmalte × dentina: "mais duro" × "mais volume".
+3. **periodonto**
+   - "Periodonto é o conjunto de tecidos em volta do dente, que o protegem e o seguram. O esmalte não faz parte dele."
+   - _tela:_ [mapa animado] dente na gengiva, com os tecidos em volta se iluminando e o esmalte cinza.
+4. **protecao**
+   - "Periodonto de proteção: a gengiva, que veda e protege."
+   - _tela:_ [pirâmide] camada de cima: gengiva.
+5. **sustentacao**
+   - "Periodonto de sustentação, ou de inserção: cemento, ligamento periodontal e osso alveolar. O ligamento são fibras que prendem o cemento ao osso, como um amortecedor."
+   - _tela:_ [pirâmide] camadas de baixo: cemento, ligamento com fibras, osso.
+6. **doenca**
+   - "A gengivite atinge só a proteção e é reversível. A periodontite destrói a sustentação, e o dente pode amolecer."
+   - _tela:_ [tabela comparativa] gengiva vermelha × osso diminuindo.
+7. **pergunta**
+   - "Pergunta-relâmpago: o ligamento periodontal é de proteção ou de sustentação?"
+   - _tela:_ [pergunta-relâmpago] as camadas piscam.
+
+**Resumo:** "Esmalte: mais duro · dentina: maior parte" · "Proteção: gengiva" · "Sustentação: cemento, ligamento, osso".
+
+**Questões-alvo:** 5b5ab9bb-b130-5e30-acdd-51c169ad3aa0 · e1bbef44-5248-52bd-ae91-11e60ebff1a0 · c7bafe04-1cef-5b75-8e52-a10cc343fec3
+
+> Fonte: Lindhe, *Tratado de periodontia clínica e implantologia oral*; Katchburian e Arana, *Histologia e embriologia oral*. Tema técnico.
+
+---
+
+## VA-1094 · Seleção de medicamentos no hospital: os critérios da comissão
+`criterios-selecionar-medicamentos-hospital`
+<!-- fila n=1018 -->
+Assistência farmacêutica no SUS · 10 questões · fila nº 1018
+
+1. **comissao**
+   - "Nenhum hospital compra todos os remédios do mercado. A Comissão de Farmácia e Terapêutica, a CFT, escolhe a lista padronizada."
+   - _tela:_ [fluxograma] mercado com centenas de caixas → comissão → prateleira enxuta.
+2. **evidencia**
+   - "O primeiro critério é ciência: eficácia e segurança comprovadas, com boa evidência. Preferência pessoal de quem prescreve não é critério."
+   - _tela:_ [classificação em caixas] estudo científico entra; um balão "eu prefiro" fica de fora.
+3. **custo**
+   - "O segundo é custo-efetividade: entre opções de eficácia parecida, a de melhor relação entre custo e resultado. Não é só o mais barato."
+   - _tela:_ [tabela comparativa] dois frascos com eficácia igual e preços diferentes.
+4. **simples**
+   - "Também conta: preferir um só princípio ativo a associações fixas, usar o nome genérico, a DCB, e manter poucas apresentações, sem perder eficácia."
+   - _tela:_ [classificação em caixas] um comprimido simples ganha de uma associação de três.
+5. **perfil**
+   - "E o perfil do hospital: as doenças que ele atende, a resistência bacteriana local e a lista nacional, a RENAME, como referência."
+   - _tela:_ [mapa animado] gráfico das doenças do hospital ao lado da RENAME.
+6. **farmaceutico**
+   - "O farmacêutico hospitalar não fica só no estoque: participa da comissão, da equipe clínica e confere pessoalmente os medicamentos de alta vigilância e os controlados."
+   - _tela:_ [classificação em caixas] farmacêutico em três lugares: comissão, beira do leito, cofre dos controlados.
+7. **pergunta**
+   - "Pergunta-relâmpago: o corpo clínico prefere uma marca. Isso basta para padronizar?"
+   - _tela:_ [pergunta-relâmpago] o balão "eu prefiro" pisca.
+
+**Resumo:** "CFT seleciona" · "Evidência de eficácia e segurança" · "Custo-efetividade, monofármaco, DCB, poucas apresentações".
+
+**Questões-alvo:** 15bdae8f-87ea-5b7a-b6cc-62aa65d9218b · 68ff4fee-0f53-590b-96b0-046acd2b2a77 · 77021dd8-dfc9-5a2c-8a48-d5e8c0033005
+
+> Fonte: MS, *Formulário Terapêutico Nacional* e RENAME vigente (gov.br/saude); Portaria GM/MS 4.283/2010 (diretrizes da farmácia hospitalar); OMS, critérios de seleção de medicamentos essenciais. ⚖️ Conferir se a Portaria 4.283/2010 foi consolidada.
+
+---
+
+## VA-1095 · Do uso à esterilização: as etapas do processamento
+`etapas-ate-esterilizacao`
+<!-- fila n=1019 -->
+Biossegurança e central de material e esterilização · 10 questões · fila nº 1019
+
+1. **ordem**
+   - "Instrumental sujo não vai direto para a autoclave. Existe uma ordem, e pular etapa compromete tudo."
+   - _tela:_ [fluxograma] esteira com estações numeradas, ainda apagadas.
+2. **limpeza**
+   - "Primeiro, a limpeza: tirar sangue, saliva e sujeira com detergente, de preferência enzimático, à mão ou em lavadora ultrassônica. Matéria orgânica protege o micróbio do vapor."
+   - _tela:_ [fluxograma] primeira estação: pia e cuba ultrassônica com bolhas.
+3. **tempo**
+   - "Quanto tempo de imersão no detergente? O que o fabricante do produto indicar. Prova que fixa minutos sem fonte costuma estar errada."
+   - _tela:_ [cartão de lei] rótulo do detergente com o tempo destacado.
+4. **secar**
+   - "Depois, enxágue, secagem e inspeção, com lupa, procurando resto de sujeira e ferrugem."
+   - _tela:_ [fluxograma] estações de enxágue, secagem e lupa acendendo.
+5. **embalar**
+   - "Então o preparo e o empacotamento, com embalagem que deixa o vapor entrar e sair, e a esterilização."
+   - _tela:_ [fluxograma] pacote fechado entrando na autoclave.
+6. **guardar**
+   - "Por fim, armazenamento em local limpo, seco e fechado, e distribuição. E lembre: o que entra em tecido ou osso, o artigo crítico, precisa ser esterilizado, não basta desinfetar."
+   - _tela:_ [classificação em caixas] armário fechado; um bisturi com selo "crítico → esterilizar".
+7. **pergunta**
+   - "Pergunta-relâmpago: a autoclave dispensa a limpeza prévia do instrumental?"
+   - _tela:_ [pergunta-relâmpago] a primeira estação pisca.
+
+**Resumo:** "Limpeza → enxágue → secagem → inspeção → preparo → esterilização → armazenamento" · "Sem limpeza, o vapor falha".
+
+**Questões-alvo:** 3ed8b506-b04f-5793-aba6-ef4d51ecccae · 408e111d-3c0a-5142-832a-305d89df2a2c · 50cd7815-e6c3-5b13-ae1a-355848171269
+
+> Fonte: RDC Anvisa 15/2012, seções de limpeza, preparo, esterilização e armazenamento (bvsms.saude.gov.br/bvs/saudelegis/anvisa/2012/rdc0015_15_03_2012.html).
+
+---
+
+## VA-1096 · Varfarina e o citocromo P450: por que o INR dispara
+`interacao-varfarina-pelo-citocromo-p450`
+<!-- fila n=1021 -->
+Farmacologia · 10 questões · fila nº 1021
+
+1. **figado**
+   - "O fígado transforma remédios em duas fases. Na fase 1, as enzimas do citocromo P450 fazem principalmente oxidação. Na fase 2, a molécula é conjugada, ganha um 'rabo' que facilita a eliminação."
+   - _tela:_ [fluxograma] remédio → fase 1 (oxidação, P450) → fase 2 (conjugação) → rim.
+2. **ativo**
+   - "A fase 1 pode até criar metabólitos ativos, que mudam a força e a duração do efeito."
+   - _tela:_ [classificação em caixas] molécula que sai da fase 1 ainda acesa.
+3. **varfarina**
+   - "A varfarina é anticoagulante, e sua parte mais potente é metabolizada pelo P450. A margem entre dose boa e sangramento é estreita: por isso se controla pelo INR."
+   - _tela:_ [contador] faixa estreita verde num termômetro de INR.
+4. **inibidor**
+   - "Se outro remédio inibe essa enzima, a varfarina se acumula, o INR sobe e o risco de sangrar aumenta. Exemplos clássicos: fluconazol, amiodarona, metronidazol."
+   - _tela:_ [fluxograma] enzima bloqueada; varfarina enchendo um reservatório; INR subindo para o vermelho.
+5. **indutor**
+   - "Se o remédio induz a enzima, como rifampicina e carbamazepina, acontece o contrário: a varfarina some mais rápido e o sangue volta a coagular demais."
+   - _tela:_ [tabela comparativa] inibidor × indutor: INR sobe × INR desce.
+6. **conduta**
+   - "Achou INR alto num paciente que começou outro remédio? A conduta é falar com o prescritor, avaliar a interação e acompanhar de perto. Não se ignora nem se resolve sozinho."
+   - _tela:_ [fluxograma] INR alto → contato com o médico → ajuste e novo exame.
+7. **pergunta**
+   - "Pergunta-relâmpago: um inibidor do P450 junto da varfarina sobe ou desce o INR?"
+   - _tela:_ [pergunta-relâmpago] a seta do INR balança.
+
+**Resumo:** "Fase 1: oxidação (P450) · fase 2: conjugação" · "Inibidor: INR sobe, sangra" · "Indutor: INR desce, coagula".
+
+**Questões-alvo:** 48a4dd95-a2d7-5294-b792-0242810cd03f · 73f30229-812b-5fae-a3f3-39f0d2861ad2 · b6ac53d6-7503-5a8e-b6a4-6fcaba4691d2
+
+> Fonte: *Formulário Terapêutico Nacional* (MS), monografia da varfarina; bula da varfarina sódica no Bulário Eletrônico da Anvisa (interações).
+
+---
+
+## VA-1097 · Anti-inflamatórios (AINEs): efeitos e interações
+`interacoes-anti-inflamatorios-aines`
+<!-- fila n=1022 -->
+Farmacologia · 10 questões · fila nº 1022
+
+1. **diferenca**
+   - "Analgésico combate a dor. Anti-inflamatório combate a inflamação, e com ela a dor. Nenhum dos dois trata infecção: isso é papel do antibiótico."
+   - _tela:_ [tabela comparativa] analgésico × anti-inflamatório × antibiótico, cada um com seu alvo.
+2. **cox**
+   - "Os AINEs inibem as enzimas COX, que fazem prostaglandinas. Algumas inibem as duas COX; outras são seletivas para a COX-2."
+   - _tela:_ [fluxograma] COX-1 e COX-2 com o comprimido bloqueando uma ou as duas.
+3. **rim**
+   - "Todos os AINEs, seletivos ou não, podem reter sal e água, reduzir a filtração dos rins e subir a pressão. Isso não é exclusividade da COX-2."
+   - _tela:_ [classificação em caixas] rim e medidor de pressão com o aviso "todos".
+4. **sangue**
+   - "Interação perigosa número um: com anticoagulantes e antiagregantes, como varfarina, aspirina e clopidogrel. Somam risco de sangramento, principalmente no estômago."
+   - _tela:_ [fluxograma] AINE + anticoagulante → gota de sangue crescendo.
+5. **outras**
+   - "Eles também tiram força dos anti-hipertensivos e podem mexer com hipoglicemiantes orais, lítio e metotrexato. Anti-histamínico não está entre as interações clássicas."
+   - _tela:_ [classificação em caixas] remédios caindo na caixa "interage" e o anti-histamínico fora.
+6. **odonto**
+   - "Na dor depois de cirurgia na boca, use a menor dose pelo menor tempo e pergunte sempre o que o paciente já toma."
+   - _tela:_ [contador] calendário curto e uma lista de remédios do paciente.
+7. **pergunta**
+   - "Pergunta-relâmpago: o anti-inflamatório trata a infecção do dente?"
+   - _tela:_ [pergunta-relâmpago] o comprimido balança sobre um micróbio.
+
+**Resumo:** "AINE inibe COX" · "Todos afetam rim e pressão" · "Com anticoagulante: sangramento" · "Reduz efeito do anti-hipertensivo".
+
+**Questões-alvo:** 54addb7b-2f70-5880-a889-c01d4d6b1673 · 1e2fdf6c-7f6a-51a3-a5fb-1c6fa8df212b · fe8b2309-24f8-580e-a27d-7a42ef1a12e0
+
+> Fonte: *Formulário Terapêutico Nacional* (MS), capítulo de anti-inflamatórios não esteroides; Andrade, *Terapêutica medicamentosa em odontologia*. Tema farmacológico.
+
+---
+
+## VA-1098 · Boas Práticas: manual, POPs e os princípios do dia a dia
+`principios-boas-praticas-fabricacao`
+<!-- fila n=1033 -->
+Higiene e manipulação de alimentos · 10 questões · fila nº 1033
+
+1. **ideia**
+   - "Boas Práticas são as regras que tornam o alimento seguro do recebimento até o prato. Num serviço de alimentação, elas viram dois documentos."
+   - _tela:_ [classificação em caixas] dois cadernos: "Manual de Boas Práticas" e "POPs".
+2. **manual**
+   - "O Manual de Boas Práticas descreve como o serviço funciona. Os POPs, procedimentos operacionais padronizados, dizem passo a passo como fazer cada tarefa, com quem faz, quanto e com que frequência."
+   - _tela:_ [tabela comparativa] manual × POP: "como a casa funciona" × "passo a passo".
+3. **acesso**
+   - "Os dois ficam acessíveis aos funcionários e à fiscalização. Documento trancado na gaveta não protege ninguém."
+   - _tela:_ [cartão de lei] caderno aberto num mural da cozinha.
+4. **pops**
+   - "A RDC 216 exige quatro POPs: higienização de instalações, equipamentos e móveis; controle de vetores e pragas; higienização do reservatório de água; e higiene e saúde dos manipuladores."
+   - _tela:_ [classificação em caixas] quatro fichas com ícones: rodo, barata riscada, caixa-d'água, mãos.
+5. **principios**
+   - "No dia a dia: separar cru de cozido, lavar utensílios sempre que preciso, guardar lixo em local próprio e tampado, e manipular em área fechada e protegida."
+   - _tela:_ [fluxograma] quatro regras aparecendo com checks.
+6. **pergunta**
+   - "Pergunta-relâmpago: o controle de pragas precisa de POP próprio?"
+   - _tela:_ [pergunta-relâmpago] a ficha da barata riscada pisca.
+
+**Resumo:** "Manual + POPs, acessíveis" · "4 POPs: instalações, pragas, reservatório, manipuladores" · "Cru longe do cozido".
+
+**Questões-alvo:** d8b23fed-25eb-5b7f-aafb-4317f6430060 · 852b391a-debc-5df8-ab56-4405b346ed1a · 2b667051-1555-53fa-b571-370feb6916e0
+
+> Fonte: RDC Anvisa 216/2004, itens 4.11 (documentação e registro) e 4.11.4 (POPs) (bvsms.saude.gov.br/bvs/saudelegis/anvisa/2004/res0216_15_09_2004.html). ⚖️ Conferir vigência da 216/2004.
+
+---
+
+## VA-1099 · Como o dente se forma e as glândulas salivares
+`anatomia-odontogenese-anestesia`
+<!-- fila n=1034 -->
+Odontologia clínica · 5 questões · fila nº 1034
+
+1. **dupla**
+   - "O dente nasce de uma conversa entre dois tecidos do embrião: o epitélio da boca e o ectomesênquima, que vem das células da crista neural."
+   - _tela:_ [fluxograma] duas camadas trocando sinais com setas de vaivém.
+2. **fases**
+   - "As fases levam nomes de forma: botão, capuz e campânula. Aos poucos, o germe ganha o desenho do dente."
+   - _tela:_ [linha do tempo] três desenhos: bolinha, chapéu, sino.
+3. **quem-faz**
+   - "Do epitélio vêm os ameloblastos, que fazem o esmalte. Do ectomesênquima vêm os odontoblastos, que fazem a dentina, e a polpa; e do folículo, o cemento, o ligamento e o osso em volta."
+   - _tela:_ [tabela comparativa] epitélio → esmalte × ectomesênquima → dentina, polpa e suporte.
+4. **esmalte**
+   - "O resultado mais duro dessa obra é o esmalte, o tecido mais duro do corpo humano, que protege a dentina."
+   - _tela:_ [contador] escala de dureza com o esmalte no topo.
+5. **glandulas**
+   - "E as glândulas salivares: as maiores são três pares. A parótida, na frente da orelha; a submandibular, abaixo da mandíbula; e a sublingual, no assoalho da boca, debaixo da língua. As menores ficam espalhadas pela mucosa."
+   - _tela:_ [mapa animado] perfil do rosto com as três glândulas acendendo.
+6. **saliva**
+   - "A saliva lubrifica, começa a digestão e protege os dentes."
+   - _tela:_ [classificação em caixas] gota de saliva com três selos.
+7. **pergunta**
+   - "Pergunta-relâmpago: a dentina é feita por ameloblastos ou por odontoblastos?"
+   - _tela:_ [pergunta-relâmpago] as duas palavras piscam.
+
+**Resumo:** "Epitélio + ectomesênquima" · "Botão, capuz, campânula" · "Ameloblasto: esmalte · odontoblasto: dentina" · "Parótida, submandibular, sublingual".
+
+**Questões-alvo:** 83064c3c-b434-52a7-b403-3f2feef9336d · a1a4f65a-c4e0-5da7-aa85-b0a186bf0282 · a24c8e2e-0412-5873-b98c-97de4a67f717
+
+> Fonte: Katchburian e Arana, *Histologia e embriologia oral*; Madeira, *Anatomia da face*. Tema técnico, sem norma oficial.
+
+---
+
+## VA-1100 · Materiais odontológicos: alginato, articaína e cuidado com o equipo
+`materiais-odontologicos`
+<!-- fila n=1036 -->
+Odontologia clínica · 5 questões · fila nº 1036
+
+1. **alginato**
+   - "O alginato é o material de moldagem mais comum. É um hidrocoloide irreversível: depois que toma presa, não volta a ser pasta. Não é elastômero."
+   - _tela:_ [classificação em caixas] pó + água → massa → molde firme, com seta de volta riscada.
+2. **agua**
+   - "O problema dele é a água. Se perde água, encolhe: é a sinérese. Se absorve água, incha: é a embebição. Nos dois casos o molde deforma."
+   - _tela:_ [tabela comparativa] molde encolhendo ao sol × molde inchando numa bacia.
+3. **vazar**
+   - "Por isso o gesso deve ser vazado logo. A estabilidade do alginato é curta."
+   - _tela:_ [contador] relógio curto ao lado do molde e do gesso.
+4. **articaina**
+   - "Entre os anestésicos locais, a articaína se destaca: começa a agir rápido, difunde bem pelos tecidos, é bem lipossolúvel e boa parte dela é desmontada já no sangue, o que diminui a toxicidade."
+   - _tela:_ [classificação em caixas] tubete com quatro selos: rápida, difusão, lipossolúvel, metabolismo no sangue.
+5. **equipo**
+   - "E os equipamentos? Compressor em local seco e ventilado, refletor limpo com produto neutro, reservatório de água do equipo limpo e desinfetado, e manutenção preventiva na data, não só quando quebra."
+   - _tela:_ [fluxograma] calendário de manutenção com ícones de compressor, refletor e garrafa do equipo.
+6. **pergunta**
+   - "Pergunta-relâmpago: o molde de alginato que ficou de molho na água muda de tamanho?"
+   - _tela:_ [pergunta-relâmpago] o molde na bacia pisca.
+
+**Resumo:** "Alginato: hidrocoloide irreversível" · "Sinérese encolhe, embebição incha: vazar logo" · "Articaína: rápida, lipossolúvel, metabolizada no sangue".
+
+**Questões-alvo:** 2fc6edcb-e88c-598e-abd7-bf3f37dccbf3 · 3ce442c8-7d48-59c1-9bd0-69ac34b490bc · 468d5ea1-0805-5899-aef6-073bacf2cc6d
+
+> Fonte: Anusavice, *Phillips: Materiais Dentários* (hidrocoloides); Malamed, *Manual de anestesia local* (articaína); Anvisa, *Serviços odontológicos: prevenção e controle de riscos* (equipamentos). Tema técnico.
