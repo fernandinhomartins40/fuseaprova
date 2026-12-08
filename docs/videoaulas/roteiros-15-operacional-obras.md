@@ -1514,3 +1514,232 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) co
 > 🎯 Questões-alvo: 1b0cacac-4348-5503-a0f9-1b3320e6de85, 57d9819e-4981-50c3-a8c8-65eda9ce1b89, d54cb401-88d8-530d-b44c-a3a35288a4c3, f5525f27-c587-57d0-a142-46a8a388bed8, 3fe5b80e-5a7b-5d54-8247-3f167ca82ed4, a10955f5-39ff-5328-8838-85a91308a899
 > ⚖️ NR-5 (Portaria MTP 422/2021, com a Portaria MTP 4.219/2022 que incluiu o assédio, Lei 14.457/2022): itens 5.3.1, 5.4.3 a 5.4.6, 5.5.1, 5.5.3, 5.5.4, 5.6.1, 5.6.7, 5.7.3, 5.7.4 e 5.9.2. Fonte: gov.br/trabalho-e-emprego (portaria MTP 422) e texto consolidado em normaslegais.com.br, conferido em 08/12/2026.
 > Exceção não dita no vídeo para não confundir: micro e pequenas empresas de grau de risco 1 e 2 podem fazer reunião bimestral (5.6.1.1).
+
+---
+
+## VA-1751 · Ordem de serviço e hierarquia: a quem recorrer
+`atitude-diante-ordem-servico` · Relações humanas e comunicação no trabalho · 5 questões · fila n.º 796 · Operacional (laranja)
+<!-- fila n=796 -->
+
+1. **cadeia**
+   - "No serviço público, cada um tem o seu chefe imediato, o encarregado. É com ele que se resolve o dia a dia: dúvida, falta de material, problema no serviço."
+   - _tela:_ **pirâmide** de hierarquia: trabalhador na base, encarregado acima, chefias no topo, com a seta curta ligando os dois primeiros.
+2. **nao-entendeu**
+   - "Não entendeu a ordem? Peça com calma e clareza para o encarregado repetir. Fazer do seu jeito ou ir embora não resolve, e pular o encarregado para falar com o prefeito ou o secretário também não."
+   - _tela:_ **fluxograma**: "entendi?" → não → perguntar ao encarregado → executar.
+3. **falta-material**
+   - "Faltou material de limpeza? Comunique o encarregado para ele providenciar a reposição. Vereador não é canal de pedido de material."
+   - _tela:_ **classificação em caixas**: ✓ encarregado × ✗ prefeito, secretário, vereador.
+4. **quem-organiza**
+   - "Quem organiza a rota, o dia e o horário do caminhão de coleta é o encarregado do serviço. O gari e o motorista executam o roteiro."
+   - _tela:_ **mapa** de bairro com a rota sendo traçada na prancheta do encarregado.
+5. **postura-e-termos**
+   - "Postura: afável, calmo e organizado. E um termo que cai: exumar é desenterrar um corpo, sempre por ordem da autoridade. Inumar é o contrário, enterrar."
+   - _tela:_ **pergunta-relâmpago**: "exumar ou inumar?" com duas setas, para cima e para baixo.
+
+**Resumo:** "Dúvida: pergunte ao encarregado" · "Falta material: encarregado" · "Rota da coleta: encarregado" · "Exumar = desenterrar".
+
+> 🎯 Questões-alvo: d67b1758-4a73-5857-9af8-15e1dbaa16d8, 53afacb8-ea16-5d2f-8d49-a151b74218b7, fbb6e6c9-92e1-546c-a35e-2b2b4d11ca3b, 9b19c28a-1edc-5e1e-a658-9cf0b8e0ab5d, 9e533d5d-3e88-5016-ae1e-611defb2ba96
+> ⚖️ Conteúdo de comportamento, sem norma. Lei 8.112/1990, art. 116, IV (dever de cumprir ordens, salvo as manifestamente ilegais) como modelo; os estatutos municipais repetem a regra.
+
+---
+
+## VA-1752 · Boas maneiras e etiqueta no trabalho
+`boas-maneiras-gratidao-trabalho` · Relações humanas e comunicação no trabalho · 5 questões · fila n.º 797 · Operacional (laranja)
+<!-- fila n=797 -->
+
+1. **basico**
+   - "Boas maneiras são pequenas: por favor, obrigado, bom dia ao entrar e até logo ao sair de uma sala com gente trabalhando. Não interromper e não tocar nas pessoas sem permissão."
+   - _tela:_ **classificação em caixas** com quatro balões de fala entrando.
+2. **etiqueta**
+   - "A etiqueta profissional deixa a convivência leve: pontualidade, higiene e boa aparência, redes sociais longe do expediente, distância de fofoca e de discussão polêmica."
+   - _tela:_ **tabela comparativa**: soma × atrapalha, com relógio, celular e balão de fofoca.
+3. **gratidao**
+   - "Gratidão vale para todos, não só para o chefe. E o favor se faz por inteiro, sem esperar troca."
+   - _tela:_ **fluxograma**: favor recebido → agradecer → retribuir quando puder; seta "só para o chefe?" com X.
+4. **congratular**
+   - "Parabéns em aniversário, promoção, formatura e meta batida. Em perda de um familiar, o gesto é outro: condolências."
+   - _tela:_ calendário com ícones de bolo, diploma e troféu; uma flor branca à parte.
+5. **humildade**
+   - "Reconhecer os próprios erros, em vez de esconder, e não demonstrar superioridade. Pensar antes de decidir e ajudar quem tem dificuldade."
+   - _tela:_ **pergunta-relâmpago**: "Errou: esconder ou reconhecer?".
+
+**Resumo:** "Por favor, obrigado, bom dia" · "Pontual e sem fofoca" · "Gratidão para todos" · "Erro se reconhece".
+
+> 🎯 Questões-alvo: 532467a7-ea53-54fe-b634-309bd67822fe, 80f850d4-0460-5885-9114-1ec37b5e64e3, 4e04e68a-e889-5746-b95f-e602ee6a582d, f018e51b-ed3a-52fc-b07a-858ee64300ae, a8673eec-1f26-5393-9264-1335c8d70da7
+> ⚖️ Conteúdo de comportamento, sem norma.
+
+---
+
+## VA-1753 · Logística reversa x reciclagem comum
+`logistica-reversa-x-reciclagem-comum` · Gerenciamento de resíduos e coleta seletiva · 5 questões · fila n.º 798 · Operacional (laranja)
+<!-- fila n=798 -->
+
+1. **diferenca**
+   - "Reciclagem comum: o material vai para a coleta seletiva e volta como matéria-prima. Logística reversa: o produto volta para quem fabricou ou vendeu, que fica responsável pelo destino."
+   - _tela:_ **tabela comparativa**: coleta seletiva (caminhão) × logística reversa (seta voltando à fábrica).
+2. **quais-voltam**
+   - "A lei obriga a logística reversa de agrotóxicos e suas embalagens, pilhas e baterias, pneus, óleos lubrificantes e embalagens, lâmpadas fluorescentes e de mercúrio, e eletroeletrônicos."
+   - _tela:_ **classificação em caixas**: seis caixas com ícones de galão, pilha, pneu, óleo, lâmpada e celular.
+3. **por-que**
+   - "Por que não vão no lixo comum? Porque têm metais pesados e produtos químicos, como a bateria de carro e a pilha. Na natureza, contaminam solo e água."
+   - _tela:_ pilha rachada vazando para o solo e a água ficando escura.
+4. **reciclaveis**
+   - "Na coleta seletiva comum: garrafa PET, lata, plástico de embalagem, sucata de ferro e papel limpo. Papel carbono não se recicla."
+   - _tela:_ **fluxograma** da coleta seletiva com o papel carbono saindo para o rejeito.
+5. **oleo**
+   - "E o óleo de fritura? Não vai na pia. Guarde em garrafa e leve a um ponto de coleta: ele vira sabão e biodiesel."
+   - _tela:_ **pergunta-relâmpago**: garrafa de óleo usado seguindo para um ponto de coleta.
+
+**Resumo:** "Reversa: volta ao fabricante" · "Pilha, pneu, lâmpada, eletrônico, agrotóxico, óleo lubrificante" · "Papel carbono: rejeito".
+
+> 🎯 Questões-alvo: 8d741bf0-0d6b-5585-84ce-6567953c3358, 050e0aa3-fd50-517f-92f6-bbcc64d2a43b, 42b66522-8cd8-5987-9dac-2ed8ded56f8d, 5e42b4c5-1d7c-5e4d-b13f-6788bd00dd0c, 4f56e3d5-422c-5b88-b47a-3c6799be9418
+> ⚖️ Lei 12.305/2010, art. 3º, XII (logística reversa) e art. 33, I a VI (produtos obrigados). Fonte: planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12305.htm.
+> Atenção: uma questão trata componente eletrônico como reciclável comum; o vídeo diz que eletroeletrônico é de logística reversa (art. 33, VI), sem citar a questão.
+
+---
+
+## VA-1754 · Pontos que mais caem: copa e cozinha (3)
+`pontos-copa-cozinha-3` · Copa e cozinha · 5 questões · fila n.º 799 · Operacional (laranja)
+<!-- fila n=799 -->
+
+1. **abertura**
+   - "Sobras, facas, cozinheiro, legumes e banho-maria. Cinco pontos."
+   - _tela:_ tábua de cozinha com cinco utensílios.
+2. **sobras**
+   - "Aproveitar sobra limpa e bem guardada é virtude: arroz do almoço vira arroz de forno ou bolinho. Isso é aproveitamento, não desperdício. O que voltou do prato do cliente é outra história: vai fora."
+   - _tela:_ **fluxograma**: sobra da panela → geladeira tampada → nova receita; sobra do prato → descarte.
+3. **facas**
+   - "Faca se afia com cuidado, guarda-se em lugar próprio com a lâmina protegida e não fica escondida numa cuba com água e sabão. Conversar gesticulando com a faca na mão é acidente esperando para acontecer."
+   - _tela:_ **classificação em caixas**: ✓ faqueiro e capa × ✗ cuba com espuma.
+4. **cozinheiro**
+   - "O cozinheiro precisa saber cortar, tornear, montar o prato e cozinhar em banho-maria. Consertar o equipamento é da manutenção."
+   - _tela:_ **tabela comparativa**: cozinheiro × manutenção.
+5. **legumes**
+   - "Legumes e verduras vão à mesa de muitas formas: crus, cozidos, refogados, em sopas, com arroz, massa e carne."
+   - _tela:_ prato girando com os legumes aparecendo em cada preparo.
+6. **banho-maria**
+   - "Banho-maria aquece devagar e por igual, com o vapor da água de baixo. É o jeito certo de derreter chocolate sem queimar."
+   - _tela:_ **pergunta-relâmpago**: panela sobre panela com vapor e chocolate derretendo.
+
+**Resumo:** "Sobra limpa vira receita" · "Faca guardada e protegida" · "Banho-maria: chocolate".
+
+> 🎯 Questões-alvo: 9c8e35d0-b57f-569e-b977-319375fefa8b, c6dcf5e1-04d5-5533-9e69-adc5bc4d9eb2, b5458dc0-803c-5822-8b4e-34111acb09d0, 2c46f16d-5744-5b1f-a81e-b9f8bafa7961, 158e5a72-0727-5795-b0ce-f9ba219b03e1
+> ⚖️ Anvisa, RDC 216/2004, item 4.8.15 (sobras e alimentos preparados: conservação e prazo). Fonte: gov.br/anvisa.
+
+---
+
+## VA-1755 · Pontos que mais caem: resíduos e coleta seletiva (2)
+`pontos-gerenciamento-residuos-coleta-seletiva-2` · Gerenciamento de resíduos e coleta seletiva · 5 questões · fila n.º 800 · Operacional (laranja)
+<!-- fila n=800 -->
+
+1. **abertura**
+   - "Para onde vai cada resíduo? Cinco destinos que a lei de resíduos organiza."
+   - _tela:_ **cartão de lei** "Lei 12.305/2010 · Política Nacional de Resíduos Sólidos".
+2. **ordem**
+   - "A lei manda seguir uma ordem: não gerar, reduzir, reutilizar, reciclar, tratar e, só no fim, dispor o rejeito em aterro. Destinação adequada inclui reutilização, reciclagem, compostagem e recuperação."
+   - _tela:_ **pirâmide** invertida da hierarquia de resíduos, do "não gerar" no topo ao "aterro" na ponta.
+3. **casa**
+   - "O lixo de casa que não foi reciclado nem compostado vai para o aterro sanitário, que é preparado e controlado. Lixão não é destino adequado."
+   - _tela:_ **tabela comparativa**: aterro sanitário (manta, drenos) × lixão (céu aberto).
+4. **organico**
+   - "Sobra de comida, grama e graveto fino: compostagem, que devolve tudo ao solo como adubo."
+   - _tela:_ **fluxograma**: cozinha e jardim → composteira → adubo.
+5. **agrotoxico**
+   - "Embalagem de agrotóxico achada no lixo de casa não vai para aterro nem reciclagem: segue a logística reversa, de volta ao ponto de recebimento."
+   - _tela:_ galão com o símbolo de perigo voltando por uma seta até a revenda.
+6. **perigosos**
+   - "E resíduo perigoso só se transporta identificado. A responsabilidade é de quem gera, de quem transporta e de quem recebe."
+   - _tela:_ **pergunta-relâmpago**: caminhão com placa de risco; "pode andar sem identificação?".
+
+**Resumo:** "Não gerar → … → aterro" · "Lixão não vale" · "Orgânico: compostagem" · "Agrotóxico: logística reversa".
+
+> 🎯 Questões-alvo: 3ab2093d-1bba-53fb-84d3-461f5a1e12b4, 5638778f-c30c-553c-b3ae-7d5eeae14c65, 49404199-3ce4-5cb3-a085-79d2ee391ac6, 06258bc9-aa48-53fe-810d-f2759c0eb8a1, ec7cce00-0c36-54e1-bab9-7ebb6b98fcf4
+> ⚖️ Lei 12.305/2010, art. 3º, VII e VIII (destinação e disposição final adequadas), art. 9º (ordem de prioridade), art. 33, I (agrotóxicos). Fonte: planalto.gov.br.
+
+---
+
+## VA-1756 · Pontos que mais caem: resíduos e coleta seletiva (4)
+`pontos-gerenciamento-residuos-coleta-seletiva-4` · Gerenciamento de resíduos e coleta seletiva · 5 questões · fila n.º 801 · Operacional (laranja)
+<!-- fila n=801 -->
+
+1. **abertura**
+   - "Saneamento, limpeza urbana e a lixeira da cozinha. Cinco pontos."
+   - _tela:_ rua limpa com uma lixeira em destaque.
+2. **saneamento**
+   - "O saneamento básico tem quatro serviços: água potável, esgoto, drenagem da chuva e limpeza urbana com manejo dos resíduos."
+   - _tela:_ **classificação em caixas**: torneira, cano de esgoto, bueiro e caminhão de lixo.
+3. **limpeza-urbana**
+   - "Limpeza urbana é serviço essencial, ligado à saúde: varrição, capina, roçada, poda, coleta e limpeza de feiras e logradouros. Segue o planejamento do município e as normas de segurança do trabalho."
+   - _tela:_ **fluxograma** dos serviços em sequência ao longo de uma avenida.
+4. **lixeira-obrigatorio**
+   - "Na cozinha, a lixeira é de material impermeável e fácil de lavar, como plástico ou aço inox, com saco plástico dentro, tampa sem frestas e pedal. Rodinha é opcional."
+   - _tela:_ **tabela comparativa**: obrigatório ✓ × opcional, com a lixeira girando.
+5. **o-que-recebe**
+   - "A lixeira da cozinha recebe o lixo da cozinha: orgânico, principalmente. Eletrônico e outros têm destino próprio."
+   - _tela:_ cascas caindo na lixeira; celular desviado.
+6. **higiene**
+   - "E a lixeira se lava por dentro e por fora sempre que precisar, e fica tampada para não atrair moscas."
+   - _tela:_ **pergunta-relâmpago**: lixeira com fresta na tampa e uma mosca entrando.
+
+**Resumo:** "Saneamento: água, esgoto, drenagem, resíduos" · "Limpeza urbana é essencial" · "Lixeira: pedal, tampa, saco, impermeável".
+
+> 🎯 Questões-alvo: 0d56b350-ea08-508a-86a5-d0e9a6ffa697, f8484c0c-1e48-505a-aa57-d0bf11348bf7, 772bcc2c-0d7f-54bc-9465-6be088b0c9bb, 6516559b-c459-59f3-a377-46fa66483a8e, 53999651-2b53-535d-ab6e-55b40fc1270d
+> ⚖️ Lei 11.445/2007, art. 3º, I, "a" a "d" e art. 7º (limpeza urbana), com redação da Lei 14.026/2020; Anvisa, RDC 216/2004, item 4.5.2 (recipientes de resíduos com tampa acionada sem contato manual). Fontes: planalto.gov.br e gov.br/anvisa.
+
+---
+
+## VA-1757 · Pontos que mais caem: higiene e manipulação de alimentos (1)
+`pontos-higiene-manipulacao-alimentos-1` · Higiene e manipulação de alimentos · 5 questões · fila n.º 802 · Operacional (laranja)
+<!-- fila n=802 -->
+
+1. **abertura**
+   - "Ovos, verduras, frutas e o material da cozinha. Cinco pontos de segurança dos alimentos."
+   - _tela:_ cesta com ovos, alface e frutas.
+2. **ovos**
+   - "Ovo trincado vai fora: a rachadura deixa entrar bactérias, como a salmonela. Caipira, de granja, resfriado ou de duas gemas podem ser usados, se estiverem íntegros e na validade."
+   - _tela:_ **classificação em caixas**: ✓ ovos inteiros × ✗ ovo com rachadura em destaque.
+3. **verduras**
+   - "Verdura servida crua é lavada em água corrente, folha por folha, e depois fica de molho em solução de água com água sanitária própria para alimentos, conforme o rótulo. Depois, enxágue."
+   - _tela:_ **fluxograma**: lavar → molho clorado → enxaguar → servir.
+4. **frutas**
+   - "Fruta dura mais com a casca, longe do sol. Descascada ou picada, perde nutrientes e estraga rápido."
+   - _tela:_ **tabela comparativa**: fruta inteira (dias) × salada de frutas (horas).
+5. **materiais**
+   - "Na cozinha, o material é liso, impermeável e lavável: aço inox, alumínio, plástico. Madeira, MDF, compensado e papelão absorvem água e guardam sujeira."
+   - _tela:_ **pergunta-relâmpago**: lixeira de inox × caixa de MDF inchada.
+
+**Resumo:** "Ovo trincado: descarte" · "Verdura crua: molho clorado" · "Fruta com casca dura mais" · "Cozinha: inox e plástico".
+
+> 🎯 Questões-alvo: 8670c79d-6fc2-52f1-9ba0-c1db88efd481, ef77b323-7d7b-52c2-a9d4-2f6e0fce1b0b, c6dd2dd0-ea85-5af7-9fe0-54f6477e1e88, fb8e17c9-3556-548e-9060-79ce796c989e, 64614fd6-9bbb-57af-8190-4106c45c5608
+> ⚖️ Anvisa, RDC 216/2004, itens 4.1.15 e 4.8.13 (superfícies laváveis e impermeáveis; higienização de hortifrutícolas com produto regularizado, conforme o fabricante). Fonte: gov.br/anvisa.
+
+---
+
+## VA-1758 · Pontos que mais caem: higiene e manipulação de alimentos (2)
+`pontos-higiene-manipulacao-alimentos-2` · Higiene e manipulação de alimentos · 5 questões · fila n.º 803 · Operacional (laranja)
+<!-- fila n=803 -->
+
+1. **abertura**
+   - "Utensílio, cozimento, pragas, filtro e rótulo. Cinco pontos."
+   - _tela:_ gaveta de cozinha abrindo.
+2. **utensilio**
+   - "Utensílio é o que se usa para preparar: balança, forma, jarra, ralador. Alimento, como a carne congelada, é ingrediente."
+   - _tela:_ **classificação em caixas**: utensílios × alimentos.
+3. **cozimento**
+   - "Arroz, feijão, canjica e carne precisam cozinhar antes de servir. Legume como a cenoura pode ir cru, depois de bem lavado."
+   - _tela:_ **tabela comparativa**: precisa de fogo × pode ser cru.
+4. **pragas**
+   - "Contra rato e barata: lixeira tampada e limpa, nada de comida na bancada, alimentos guardados fechados e afastados do teto e das paredes, e local arejado."
+   - _tela:_ **fluxograma** da cozinha segura com uma barata dando meia-volta.
+5. **filtro**
+   - "O filtro descartável de café é de papel. O reutilizável é de pano ou de nylon."
+   - _tela:_ coador de papel e coador de pano lado a lado.
+6. **rotulo**
+   - "E a validade fica no rótulo, em lugar visível, junto com ingredientes e lote."
+   - _tela:_ **pergunta-relâmpago**: embalagem girando até a validade ficar em foco.
+
+**Resumo:** "Utensílio ≠ ingrediente" · "Grãos e carne: cozinhar" · "Pragas: lixeira tampada" · "Validade no rótulo".
+
+> 🎯 Questões-alvo: 4cbb7ff4-98a5-5bf7-a8a5-e8f576db847b, cf38574d-2fce-5b1d-85a3-b0fd83db532f, dbf9be85-b5c7-577f-a913-47cb20913902, 8487bad7-c171-5cc2-bab8-d0fd0de22e5b, 2d60698c-0665-538c-83d3-1baa2bbd88df
+> ⚖️ Anvisa, RDC 216/2004, item 4.3 (controle de vetores e pragas) e RDC 727/2022 (rotulagem de alimentos embalados). Fonte: gov.br/anvisa.
