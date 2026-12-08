@@ -1213,3 +1213,304 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) co
 
 > 🎯 Questões-alvo: 14492cbc-10f7-5147-8649-bfd2c7f942bd, eaf51264-842c-5b33-8fe5-c56b76464be2, cff3a712-dc17-5ea6-ae5b-e86d669925a8, 0029721a-146a-5f72-9f3c-6dab699a1a93, 441bafba-f401-5cae-b871-e1063e94004c, 8b1a120b-90be-5afc-afb6-ae09c5ce9de9
 > ⚖️ NR-26 (sinalização de segurança) e NR-10, item 10.5 (só trabalhar em instalação desenergizada). Fonte: gov.br/trabalho-e-emprego.
+
+---
+
+## VA-1741 · Pontos que mais caem: limpeza e conservação (5)
+`pontos-limpeza-conservacao-5` · Limpeza e conservação · 6 questões · fila n.º 755 · Operacional (laranja)
+<!-- fila n=755 -->
+
+1. **abertura**
+   - "Equipamentos, spray, portas, geladeira e as tarefas de quem cuida da manutenção. Seis pontos."
+   - _tela:_ prateleira com seis itens de limpeza.
+2. **manual-eletrico**
+   - "Equipamento manual não tem motor: balde, rodo, vassoura e espanador. Enceradeira e lavadora são elétricas."
+   - _tela:_ **classificação em caixas**: manual × elétrico, com um plugue aparecendo só na segunda.
+3. **spray**
+   - "No borrifador vai produto líquido e fino: álcool, limpa-vidros, multiuso, aromatizador. Sabão pastoso ou grosso entope o bico."
+   - _tela:_ borrifador funcionando com líquido × entupindo com sabão grosso.
+4. **portas-janelas**
+   - "Portas e janelas: limpa-vidros, pano macio, rodo de vidro e luva. Óleo diesel não é produto de limpeza."
+   - _tela:_ **tabela comparativa**: ✓ kit de vidro × ✗ galão de diesel.
+5. **geladeira**
+   - "Por fora, a geladeira se limpa com multiuso sem perfume e pano macio. Palha de aço risca, e cera ou lustra-móveis deixam resíduo."
+   - _tela:_ geladeira brilhando com o pano; palha de aço saindo de cena.
+6. **onde-trabalha**
+   - "Quem faz manutenção para o órgão público trabalha em área pública: ruas, praças, parques, unidades de saúde. Lote vago de particular não é serviço público."
+   - _tela:_ **mapa** de bairro: áreas públicas em ocre, lote particular cinza com cadeado.
+7. **atribuicoes**
+   - "As tarefas do auxiliar de operação e manutenção: ajudar na limpeza pesada, de piscinas e de parques, na reforma de praças e manter o material organizado. Demarcação técnica de terreno com piquete é de outra equipe."
+   - _tela:_ **pergunta-relâmpago**: lista de tarefas com uma intrusa piscando.
+
+**Resumo:** "Manual: sem motor" · "Spray: só líquido fino" · "Geladeira: multiuso sem perfume" · "Serviço em área pública".
+
+> 🎯 Questões-alvo: 42a5d2a9-7949-5bf6-823e-e6336f6be248, 385509a3-ba47-52a0-910a-a23ac1ab2af5, f4f8f9d5-ba41-5b60-af22-ffc00c2ab30e, 57d97f2f-895f-504a-a92f-035de7ba34c5, a02f42df-d0de-5dab-bfea-22868cad1347, a7975f9c-80ab-5c6c-9e36-325af1ce2458
+> ⚖️ Conteúdo técnico, sem norma. As atribuições variam pelo edital de cada concurso; o vídeo usa só as que se repetem nas questões e não cita cidade.
+
+---
+
+## VA-1742 · Pontos que mais caem: limpeza e conservação (8)
+`pontos-limpeza-conservacao-8` · Limpeza e conservação · 6 questões · fila n.º 756 · Operacional (laranja)
+<!-- fila n=756 -->
+
+1. **abertura**
+   - "Lavadora, mármore, areia na rua, reúso de água e água sanitária. Cinco pontos."
+   - _tela:_ cinco gotas com ícones diferentes.
+2. **lavadora**
+   - "A lavadora de alta pressão é para sujeira pesada: massa, cal e crosta em calçada, piscina e piso cerâmico. Ela não encera, não aspira e não lixa."
+   - _tela:_ **tabela comparativa**: faz × não faz, com o jato abrindo uma faixa limpa.
+3. **marmore**
+   - "Mancha em bancada de mármore sai com saponáceo cremoso, com cuidado e pouca força. Produto ácido corrói a pedra."
+   - _tela:_ bancada de mármore com a mancha sumindo; frasco com símbolo de ácido riscado.
+4. **areia**
+   - "A areia que a chuva deixa no asfalto é recolhida junto com o lixo da varrição. Mandar para a boca de lobo entope a drenagem."
+   - _tela:_ **fluxograma**: varrer → pá → saco → caminhão; seta para a boca de lobo com X.
+5. **reuso**
+   - "Água de enxágue de pano serve para descarga, para lavar pátio e carroceria e para baixar a poeira do chão. Para comida e bebida, nunca."
+   - _tela:_ **classificação em caixas**: ✓ descarga, pátio, carroceria × ✗ cozinha.
+6. **agua-sanitaria**
+   - "Água sanitária tem duas ações: desinfeta, porque mata micróbios, e alveja, porque clareia. Por isso mancha roupa colorida."
+   - _tela:_ **pergunta-relâmpago**: frasco com dois selos, "desinfeta" e "alveja".
+
+**Resumo:** "Lavadora: sujeira pesada" · "Mármore: sem ácido" · "Areia vai no saco, não no bueiro" · "Água sanitária: desinfeta e alveja".
+
+> 🎯 Questões-alvo: 612c2c2f-13aa-5516-aff0-eec74a353066, b3b6d95c-eda2-5498-b32e-6dade060ccc5, c42ec889-1e6d-59cd-b6d4-29065d171edf, f9a54547-ee74-56ce-90e8-dc2e1565c08e, f31bf4f7-a0e6-5ef2-8ca5-6bd46abcbb36, 2425e448-b239-532a-8a72-4818f376fa09
+> ⚖️ Água sanitária: Anvisa, RDC 110/2016 (2,0% a 2,5% de cloro ativo, ação desinfetante e alvejante). Fonte: gov.br/anvisa. Sem citar marcas: as questões usam nomes comerciais; o vídeo fala em "saponáceo cremoso".
+
+---
+
+## VA-1743 · Pontos que mais caem: limpeza e conservação (9)
+`pontos-limpeza-conservacao-9` · Limpeza e conservação · 6 questões · fila n.º 757 · Operacional (laranja)
+<!-- fila n=757 -->
+
+1. **abertura**
+   - "Água suja, caixa d'água, água oxigenada, material de consumo e rótulo. Cinco pontos."
+   - _tela:_ balde, caixa d'água e frasco em cena.
+2. **agua-suja**
+   - "A água de torcer o pano de chão pode ser guardada para lavar piso de novo. Água suja de banheiro se joga no vaso sanitário, nunca na pia ou no box."
+   - _tela:_ **fluxograma**: balde → "pano de chão?" → lavar piso / "banheiro?" → vaso.
+3. **caixa-dagua**
+   - "A caixa d'água se lava a cada seis meses, e fica sempre tampada."
+   - _tela:_ **linha do tempo** de um ano com duas marcas de limpeza.
+4. **agua-oxigenada**
+   - "O peróxido de hidrogênio, a água oxigenada, limpa e desinfeta bancada, azulejo e geladeira, mas ataca metais: pode oxidar e manchar."
+   - _tela:_ **classificação em caixas**: ✓ azulejo, bancada × ✗ torneira de metal com mancha.
+5. **consumo**
+   - "Material de consumo é o que acaba com o uso: detergente, sabão em pó, desinfetante. Balde, rodo, carrinho e lixeira são permanentes."
+   - _tela:_ **tabela comparativa**: frascos esvaziando × balde e rodo inteiros.
+6. **fabricante**
+   - "O fabricante define no rótulo a forma de aplicar, a diluição, a validade e o EPI necessário. Quem define o preço na prateleira é a loja."
+   - _tela:_ **pergunta-relâmpago**: rótulo com quatro campos e uma etiqueta de preço flutuando fora dele.
+
+**Resumo:** "Água suja: vaso" · "Caixa d'água: a cada 6 meses" · "Água oxigenada ataca metal" · "Consumo acaba; permanente fica".
+
+> 🎯 Questões-alvo: e657bfce-0c81-5bfa-ab8a-ee00fa6598c9, b0b13584-8298-5c10-a977-2214a0065a91, 2a9322db-f09f-5036-8368-7dee7630768e, e8a16afc-f86f-5c18-b417-868a06773a32, 889b2c1a-bfc1-5280-bcb2-990a2665d693, 7cd175b5-add8-532b-bb60-a30a61bac864
+> ⚖️ Lavagem semestral da caixa d'água: recomendação das companhias de saneamento e do Ministério da Saúde (gov.br/saude). Material de consumo × permanente: Lei 4.320/1964, art. 15, § 2º, e Portaria STN 448/2002. Sem citar a companhia da questão.
+
+---
+
+## VA-1744 · Produtos fortes na limpeza: ácido, soda e o neutro
+`produtos-corrosivos-limpeza` · Limpeza e conservação · 6 questões · fila n.º 758 · Operacional (laranja)
+<!-- fila n=758 -->
+
+1. **corrosivo**
+   - "Produto corrosivo queima a pele, os olhos e as vias respiratórias. Os mais comuns na limpeza são o ácido muriático e a soda cáustica."
+   - _tela:_ **cartão** com o pictograma de corrosivo (mão e superfície sendo atacadas).
+2. **acido**
+   - "O ácido muriático é usado diluído, com luva, óculos e local ventilado, para limpar pedra rústica e remover manchas de cimento. Nunca em mármore e nunca perto do usuário."
+   - _tela:_ **fluxograma**: EPI → diluir (ácido na água, nunca o contrário) → aplicar na pedra → enxaguar bem.
+3. **talheres**
+   - "Para desinfetar talheres, servem água sanitária, cloro, álcool e vinagre diluídos. Soda cáustica não: é corrosiva e deixa resíduo perigoso."
+   - _tela:_ **classificação em caixas**: ✓ quatro frascos × ✗ soda cáustica.
+4. **neutro**
+   - "No dia a dia, o detergente neutro resolve: móveis, pisos delicados e louça. Na madeira, pano só úmido e bem torcido."
+   - _tela:_ **contador** de pH: ácido à esquerda, neutro no meio em verde, alcalino à direita.
+5. **utensilio-produto**
+   - "E não confunda: utensílio é o que se usa para limpar, como balde, rodo, vassoura e mangueira. Detergente é produto."
+   - _tela:_ **pergunta-relâmpago**: balde, rodo e detergente; "qual não é utensílio?".
+
+**Resumo:** "Ácido e soda: corrosivos" · "Ácido: diluído e com EPI" · "Neutro no dia a dia" · "Utensílio ≠ produto".
+
+> 🎯 Questões-alvo: 5c855943-951b-585a-8512-5d9e33a5c223, a7932473-1611-53fb-8af9-43b1024be66b, 13270b52-272b-5fe6-beb2-bc27bdb3b9a2, ce82d611-0b54-5e9e-93a5-673c10950122, 8685ca61-5db7-58c4-9926-2effd84c3584, 66bcafb7-1505-58d4-990a-8dad374413fe
+> ⚖️ NR-26, item 26.2 (classificação e rotulagem de produtos químicos pelo GHS, pictograma de corrosivo), gov.br/trabalho-e-emprego. Anvisa, RDC 59/2010 (saneantes).
+
+---
+
+## VA-1745 · Pontos que mais caem: segurança patrimonial e rotina do vigia (1)
+`pontos-seguranca-patrimonial-rotinas-vigia-1` · Segurança patrimonial e rotinas do vigia · 9 questões · fila n.º 762 · Operacional (laranja)
+<!-- fila n=762 -->
+
+1. **abertura**
+   - "Gás, turno, atribuições, veículo à noite e fechamento do prédio. Cinco pontos do vigia."
+   - _tela:_ prédio à noite com a lanterna do vigia varrendo a fachada.
+2. **gas**
+   - "Cheiro forte de gás: abrir portas e janelas, não acender luz nem isqueiro, não mexer em interruptor, tirar as pessoas e chamar os bombeiros. Uma faísca basta para explodir."
+   - _tela:_ **tabela comparativa**: faça (ventilar, evacuar, ligar 193) × não faça (luz, chama, interruptor).
+3. **turno**
+   - "No turno, atenção total: nada de cochilo, de rede social ou de ligação pessoal. O vigia passa o mínimo de tempo no banheiro e no vestiário, longe da vista do prédio."
+   - _tela:_ **classificação em caixas**: kit do turno (lanterna, rádio, celular, chaves, senha do alarme) × TV e redes sociais fora.
+4. **atribuicoes**
+   - "O vigia controla entrada e saída, orienta o estacionamento e verifica vazamentos e acessos. Consertar e fazer manutenção no prédio não é tarefa dele: ele comunica."
+   - _tela:_ **fluxograma**: ver problema → registrar → comunicar a manutenção.
+5. **veiculo**
+   - "Veículo chegando à noite: o vigia pede para baixar o vidro, acender a luz interna, apagar o farol e se identificar. Mandar o motorista descer e ficar de costas é abordagem policial, não do vigia."
+   - _tela:_ carro parado no portão, com quatro ícones acendendo em sequência.
+6. **fechamento**
+   - "Quando só o vigia está no prédio, conferir portas e janelas fechadas é responsabilidade dele."
+   - _tela:_ **pergunta-relâmpago**: planta baixa com janelas fechando uma a uma.
+
+**Resumo:** "Gás: ventile, sem faísca" · "Atenção total no turno" · "Vigia comunica, não conserta" · "À noite: vidro, luz, farol, identificação".
+
+> 🎯 Questões-alvo: a7448b02-341c-5dba-9655-b38acc8ea687, 023f9a98-d9f1-5a2d-93be-797f3462c08c, c635c58e-a82a-5556-8ead-88f69e223098, 673bd599-a98f-598b-a53b-6adbee26acae, 7ea29389-2d20-56c6-a5bb-9b79d8edf53e, c09a29ca-fbaa-5662-a41a-09365c820cb0, 9d5d6e91-d9f9-5cde-b0b6-ee756e69f8f6, 7096f161-7863-5970-be09-16a02d0ab549, 779b1a31-1377-57b9-b9b0-15490b2cfe88
+> ⚖️ Conduta em vazamento de GLP: orientações dos Corpos de Bombeiros e da ANP (gov.br/anp). Rotina do vigia: sem norma.
+
+---
+
+## VA-1746 · Pontos que mais caem: construção civil (10)
+`pontos-construcao-civil-10` · Construção civil · 5 questões · fila n.º 769 · Operacional (laranja)
+<!-- fila n=769 -->
+
+1. **abertura**
+   - "Selante, argamassa, telhado, caimento e vaso sanitário. Cinco pontos."
+   - _tela:_ banheiro em corte com cinco etiquetas.
+2. **selante**
+   - "O silicone neutro veda e impermeabiliza juntas: box, pia, janela. Não serve para rebocar nem nivelar."
+   - _tela:_ bisnaga aplicando um cordão de silicone na junta da pia.
+3. **argamassa**
+   - "Na argamassa, água demais deixa a massa fácil de espalhar, mas reduz a resistência depois de seca. A trabalhabilidade depende da areia, da cal, da água e dos aditivos, não de uma coisa só."
+   - _tela:_ **contador** de duas barras: água subindo, resistência descendo.
+4. **telhado**
+   - "Telhado de duas águas tem dois planos inclinados; o de quatro águas, quatro. O beiral é a parte do telhado que passa da parede e protege a fachada da chuva. Laje plana também precisa de caimento e ralo."
+   - _tela:_ **tabela comparativa**: duas águas × quatro águas, e o beiral se projetando.
+5. **caimento**
+   - "No banheiro, o piso cai para o ralo do box, onde a água corre. Nunca para a porta."
+   - _tela:_ planta baixa com setas d'água escorrendo para o ralo do box.
+6. **vaso**
+   - "A bacia sanitária é vedada no esgoto com o anel de vedação, a gaxeta de borracha ou cera. Argamassa racha e vaza."
+   - _tela:_ **pergunta-relâmpago**: corte da bacia com o anel encaixando no tubo.
+
+**Resumo:** "Silicone veda" · "Água demais, resistência de menos" · "Beiral protege a parede" · "Caimento para o ralo do box".
+
+> 🎯 Questões-alvo: 54ba14a0-2c6f-5a65-a619-011ea58105c5, b7aa7722-6af9-58d0-8417-3696cf6717ba, bd5fab5e-67e6-5dec-a7b0-57baab9ed19a, 083000cb-84bd-53df-bd05-70d884c774d1, f9ddc39c-353e-55c1-9733-5e967c4c2470
+> ⚖️ Conteúdo técnico, sem norma pública.
+
+---
+
+## VA-1747 · Pontos que mais caem: construção civil (9)
+`pontos-construcao-civil-9` · Construção civil · 5 questões · fila n.º 770 · Operacional (laranja)
+<!-- fila n=770 -->
+
+1. **abertura**
+   - "Brita, cano, caixa d'água, serra mármore e o papel do pedreiro. Cinco pontos."
+   - _tela:_ monte de brita com cinco pedras numeradas.
+2. **brita**
+   - "A brita é classificada pelo tamanho. A brita zero, ou pedrisco, tem menos de 1 centímetro; a brita 1 vai até uns 2 centímetros; quanto maior o número, maior a pedra."
+   - _tela:_ **pirâmide** de peneiras: brita 0 embaixo, brita 4 em cima, com régua.
+3. **tubos**
+   - "Nas redes de água de casas e galerias, o material mais usado hoje é o PVC: leve, barato e não enferruja. Chumbo foi abandonado porque contamina a água."
+   - _tela:_ **tabela comparativa**: PVC ✓ × chumbo ✗ e ferro com ferrugem.
+4. **caixa-dagua**
+   - "A caixa d'água se lava no máximo a cada seis meses."
+   - _tela:_ **linha do tempo** de 12 meses com duas lavagens.
+5. **serra**
+   - "A serra mármore corta pedra, granito, mármore e cerâmica, com água para baixar o pó. Madeira não: o disco trava e a serra volta contra o operador."
+   - _tela:_ **classificação em caixas**: ✓ pedras e cerâmica × ✗ tábua.
+6. **pedreiro**
+   - "O pedreiro arma andaime, faz alvenaria, reboca, nivela, impermeabiliza e abre parede para cano e fio. Desenhar a planta é do arquiteto ou engenheiro; o pedreiro lê e segue."
+   - _tela:_ **pergunta-relâmpago**: lista de tarefas com "desenhar a planta" saindo.
+
+**Resumo:** "Brita 0: menos de 1 cm" · "PVC na rede de água" · "Caixa d'água: 6 meses" · "Serra mármore não corta madeira".
+
+> 🎯 Questões-alvo: ab547f00-8820-5d4a-8be5-0fc68a3e5b52, 397c759e-9df4-5a50-be2a-2e89c9cf90f0, d3644987-a98c-5032-a52d-2f8a1e258747, 5441a49b-e9aa-5f9b-84c5-192e96ce9319, fd6f3d91-6f35-512f-899a-73cb196f7285
+> ⚖️ Atribuições do pedreiro: CBO 7152-10 (Ministério do Trabalho, mtecbo.gov.br). Tamanhos de brita: classificação comercial usual. O vídeo não fala de amianto (uma questão cita telha de amianto; extração e uso foram proibidos pelo STF, ADI 3.937/2017).
+
+---
+
+## VA-1748 · Pontos que mais caem: ferramentas e manutenção predial (2)
+`pontos-ferramentas-manutencao-predial-2` · Ferramentas e manutenção predial · 5 questões · fila n.º 771 · Operacional (laranja)
+<!-- fila n=771 -->
+
+1. **abertura**
+   - "Lima, polegada, lixa e serra. Cinco pontos da bancada."
+   - _tela:_ bancada com lima, régua dupla, lixas e serra.
+2. **lima**
+   - "A lima corta só na ida, empurrando. Primeiro desbaste, depois acabamento; um ritmo firme, de 60 a 80 golpes por minuto; e um lado de cada vez, até gastar. Nada de raspar para trás."
+   - _tela:_ **fluxograma**: desbastar → acabar; seta de ida verde, de volta cinza.
+3. **polegada**
+   - "Polegada é do sistema imperial, comum em máquina importada, e pede ferramenta em polegada. Uma polegada vale 25,4 milímetros."
+   - _tela:_ **tabela comparativa**: sistema métrico × imperial, com chave em mm e chave em polegada.
+4. **converter**
+   - "Para converter, multiplique a fração por 25,4. Um quarto de polegada: 25,4 dividido por 4, cerca de 6,35 milímetros, então broca de 6 ou 6,5."
+   - _tela:_ **contador** fazendo a conta 25,4 ÷ 4 = 6,35 na tela.
+5. **lixa**
+   - "Na lixa, o número conta os grãos: quanto menor o número, mais grossa. Lixa 80 desbasta; 150 e 220 dão acabamento."
+   - _tela:_ **pirâmide** invertida de lixas: 80 grossa em cima, 220 fina embaixo, com lupa no grão.
+6. **serra**
+   - "Para cortar tábua de forma de concreto, a ferramenta segura é a serra circular com protetor. Disco de corte em furadeira é improviso perigoso."
+   - _tela:_ **pergunta-relâmpago**: furadeira com disco adaptado × serra circular com coifa.
+
+**Resumo:** "Lima corta na ida" · "1 polegada = 25,4 mm" · "Lixa: número menor, mais grossa" · "Tábua: serra circular com protetor".
+
+> 🎯 Questões-alvo: 3a76314e-bb8a-5922-8549-1e7a7fdbee39, 112caf57-a3a7-5bb4-9c47-8916226373dd, c208343a-3b1d-5242-bfd3-e4fd3909b65e, 6fe245b7-d91b-536d-954e-bb232b7520e0, f0849fff-02ca-5f5b-93f5-584b1ede054f
+> ⚖️ NR-12 e NR-18 (proteção de serras circulares), gov.br/trabalho-e-emprego. O exemplo de conversão usa 1/4" e não refaz a conta da questão.
+
+---
+
+## VA-1749 · Pontos que mais caem: ferramentas e manutenção predial (4)
+`pontos-ferramentas-manutencao-predial-4` · Ferramentas e manutenção predial · 5 questões · fila n.º 772 · Operacional (laranja)
+<!-- fila n=772 -->
+
+1. **abertura**
+   - "Reboco, torque, chave, vedação e solda. Cinco pontos."
+   - _tela:_ caixa de ferramentas abrindo em cinco bandejas.
+2. **reboco**
+   - "A argamassa de reboco leva cimento, cal hidratada, areia fina peneirada e água limpa. Cascalho é para outra coisa: deixa a parede áspera e fraca."
+   - _tela:_ **classificação em caixas**: quatro ingredientes entrando na betoneira; cascalho barrado.
+3. **torque**
+   - "Parafuso crítico do motor, como cabeçote e mancal, é apertado com torquímetro calibrado, no valor e na ordem do fabricante. Chave de impacto e alavanca não medem força."
+   - _tela:_ **contador**: torquímetro com o ponteiro chegando ao valor e o clique.
+4. **chave-de-boca**
+   - "A chave de boca aperta e solta porcas e parafusos. Não corta, não fura, não bate e não mede."
+   - _tela:_ chave de boca girando uma porca.
+5. **vedacao**
+   - "No cano branco de água fria com rosca, a vedação é a fita veda-rosca, de teflon, enrolada no sentido da rosca. Nos de encaixe soldável, cola própria de PVC."
+   - _tela:_ **tabela comparativa**: rosca (fita) × soldável (cola de PVC).
+6. **solda**
+   - "Solda a ponto boa é contínua, resistente, flexível o bastante e do tamanho certo. Brecha e trinca na superfície são defeito."
+   - _tela:_ **pergunta-relâmpago**: dois pontos de solda lado a lado, um com fissura.
+
+**Resumo:** "Reboco: cimento, cal, areia fina" · "Torquímetro no aperto crítico" · "Rosca: fita veda-rosca" · "Solda sem brecha".
+
+> 🎯 Questões-alvo: 33ce78cd-8e31-5165-ad2e-746c04bfa230, e8f0f50b-8926-5c53-929c-34d0a2a57d5d, fe2374d7-01d9-53cf-85e3-478a633fa574, e9892896-e814-55af-a4bd-9d51bb635813, f4eec062-3924-5279-9f22-1f00930f4b8a
+> ⚖️ Conteúdo técnico, sem norma pública.
+
+---
+
+## VA-1750 · CIPA: quem forma, como elege e como funciona
+`composicao-cipa` · Segurança do trabalho e NRs · 8 questões · fila n.º 790 · Operacional (laranja)
+<!-- fila n=790 -->
+
+1. **o-que-e**
+   - "CIPA é a Comissão Interna de Prevenção de Acidentes e de Assédio. Ela observa e relata riscos, orienta os trabalhadores, discute os acidentes e pede medidas para eliminar os riscos. Desde 2022 também cuida da prevenção ao assédio sexual e à violência no trabalho."
+   - _tela:_ **cartão de lei** "NR-5 · CIPA" com a palavra "e de Assédio" sendo acrescentada.
+2. **composicao**
+   - "A CIPA tem representantes da organização, indicados por ela, e dos empregados, eleitos em voto secreto. O presidente é indicado pela organização; o vice é escolhido pelos eleitos. O mandato dura um ano, com uma reeleição."
+   - _tela:_ **tabela comparativa**: organização (indica, presidente) × empregados (elegem, vice).
+3. **eleicao**
+   - "A eleição é convocada ao menos sessenta dias antes do fim do mandato. Inscrição individual, aberta por pelo menos quinze dias, com comprovante. Se votarem menos da metade dos empregados, a votação continua no dia seguinte."
+   - _tela:_ **linha do tempo**: edital → 15 dias de inscrição → votação → 50%? → apuração.
+4. **funcionamento**
+   - "Reuniões ordinárias mensais. Vaga aberta é ocupada pelo suplente, na ordem da ata. A documentação fica guardada por cinco anos para a fiscalização."
+   - _tela:_ **contador**: 12 reuniões no ano e um arquivo com "5 anos".
+5. **treinamento**
+   - "O treinamento depende do grau de risco: 8 horas no grau 1, 12 no 2, 16 no 3 e 20 no 4. Treino feito há menos de dois anos pode ser aproveitado."
+   - _tela:_ **pirâmide** de quatro degraus: 8 h, 12 h, 16 h, 20 h.
+6. **pegadinha**
+   - "E pegadinha: pedir aumento de salário não é objetivo da CIPA. O foco dela é prevenção."
+   - _tela:_ **pergunta-relâmpago** com um cifrão sendo afastado da mesa da comissão.
+
+**Resumo:** "CIPA: acidentes e assédio" · "Presidente indicado, vice eleito" · "Mandato: 1 ano" · "Treino: 8, 12, 16, 20 h".
+
+> 🎯 Questões-alvo: 1b0cacac-4348-5503-a0f9-1b3320e6de85, 57d9819e-4981-50c3-a8c8-65eda9ce1b89, d54cb401-88d8-530d-b44c-a3a35288a4c3, f5525f27-c587-57d0-a142-46a8a388bed8, 3fe5b80e-5a7b-5d54-8247-3f167ca82ed4, a10955f5-39ff-5328-8838-85a91308a899
+> ⚖️ NR-5 (Portaria MTP 422/2021, com a Portaria MTP 4.219/2022 que incluiu o assédio, Lei 14.457/2022): itens 5.3.1, 5.4.3 a 5.4.6, 5.5.1, 5.5.3, 5.5.4, 5.6.1, 5.6.7, 5.7.3, 5.7.4 e 5.9.2. Fonte: gov.br/trabalho-e-emprego (portaria MTP 422) e texto consolidado em normaslegais.com.br, conferido em 08/12/2026.
+> Exceção não dita no vídeo para não confundir: micro e pequenas empresas de grau de risco 1 e 2 podem fazer reunião bimestral (5.6.1.1).
