@@ -2726,3 +2726,344 @@ Fonoaudiologia: audiologia · 5 questões · fila nº 945
 **Questões-alvo:** 077c63c5-b3ea-549f-8fd1-364685943db7 · 90b94fc1-7ea7-518b-a4af-639f728c2b6b · aad8e9b6-ef85-5841-90bf-e8b2ea0ff75c
 
 > Fonte: Jerger (1970), classificação das curvas; Conselho Federal de Fonoaudiologia, *Guia de orientação na avaliação audiológica*, vols. 1 e 2. Tema clínico.
+
+---
+
+## VA-1081 · Reflexo acústico: o arco, as modalidades e o que ele revela
+`reflexo-acustico-imitanciometria`
+<!-- fila n=955 -->
+Fonoaudiologia · 5 questões · fila nº 955
+
+1. **imitancio**
+   - "A imitanciometria tem duas partes: a timpanometria, que vê a mobilidade da orelha média, e a pesquisa do reflexo acústico."
+   - _tela:_ [classificação em caixas] aparelho de imitância com duas abas: curva e reflexo.
+2. **arco**
+   - "Diante de um som forte, o músculo estapédio, o menor músculo do corpo, se contrai e enrijece a cadeia de ossinhos. Por isso também se chama reflexo estapediano."
+   - _tela:_ [fluxograma] som forte → cóclea → nervo auditivo → tronco encefálico → nervo facial → estapédio.
+3. **modos**
+   - "Ele é pesquisado nas modalidades ipsilateral, no mesmo ouvido, e contralateral, estimulando um e medindo no outro, nas frequências de 500 a 4.000 hertz."
+   - _tela:_ [tabela comparativa] ipsi × contra: seta que volta para o mesmo ouvido × seta que cruza a cabeça.
+4. **nivel**
+   - "Na audição normal, ele aparece com um som bem acima do limiar, algo entre 70 e 100 decibéis acima. Não é um número fixo."
+   - _tela:_ [contador] escala de decibéis com uma faixa destacada, não um ponto.
+5. **condutiva**
+   - "Na perda condutiva, como com líquido na orelha média, o reflexo costuma estar ausente: a cadeia não se move ou o som não chega forte o bastante."
+   - _tela:_ [classificação em caixas] orelha média com líquido e o traço do reflexo plano.
+6. **coclear**
+   - "Na perda neurossensorial da cóclea, o reflexo pode continuar presente, às vezes com pouca distância do limiar. É o recrutamento. Ausência de reflexo com audição boa faz pensar em problema depois da cóclea."
+   - _tela:_ [tabela comparativa] coclear × retrococlear: reflexo presente × reflexo ausente.
+7. **pergunta**
+   - "Pergunta-relâmpago: em toda perda neurossensorial o reflexo some?"
+   - _tela:_ [pergunta-relâmpago] o traço do reflexo pisca.
+
+**Resumo:** "Estapédio contrai ao som forte" · "Ipsi e contralateral, 500 a 4.000 Hz" · "Condutiva: ausente · coclear: pode estar presente".
+
+**Questões-alvo:** 03bb58f0-4a99-5a05-9a5a-620eb213580c · 6ca1750a-7c52-5612-b47d-3c932e6ba4ef · 9db3aa5a-bd4a-5d1d-b1a2-0b6991d934f9
+
+> Fonte: Conselho Federal de Fonoaudiologia, *Guia de orientação na avaliação audiológica*, vol. 1 (imitanciometria); Jerger e Northern, *Clinical Impedance Audiometry*. Tema clínico.
+
+---
+
+## VA-1082 · Vias de administração: siglas, locais e procedimentos
+`siglas-vias-administracao-medicamentos`
+<!-- fila n=956 -->
+Procedimentos de enfermagem · 5 questões · fila nº 956
+
+1. **siglas**
+   - "Na prescrição, as vias aparecem em sigla. VO é via oral. SL, sublingual. IM, intramuscular. EV ou IV, endovenosa. SC, subcutânea. ID, intradérmica."
+   - _tela:_ [classificação em caixas] seis siglas entram, cada uma com um ícone do corpo.
+2. **venosa**
+   - "Punção venosa é furar a veia com agulha ou cateter, para colher sangue, dar remédio, soro ou sangue. Venóclise é a infusão de soro na veia, gota a gota."
+   - _tela:_ [fluxograma] braço com o garrote, a agulha entrando e o equipo pingando.
+3. **hipodermo**
+   - "Não confunda com hipodermóclise: é a infusão de soro no tecido subcutâneo, sob a pele, útil em idosos e cuidados paliativos."
+   - _tela:_ [tabela comparativa] venóclise × hipodermóclise: na veia × sob a pele.
+4. **sc**
+   - "Locais da subcutânea: face externa do braço, abdome em volta do umbigo, face anterior e externa da coxa e região das costas, acima da escápula. A batata da perna não está na lista."
+   - _tela:_ [mapa animado] contorno do corpo com quatro regiões acendendo; a panturrilha fica cinza.
+5. **im**
+   - "Locais da intramuscular: deltoide no braço, ventroglútea no quadril, vasto lateral na coxa e dorsoglútea."
+   - _tela:_ [mapa animado] outros quatro pontos acendem em outra cor.
+6. **pergunta**
+   - "Pergunta-relâmpago: a sigla SC pede aplicação no músculo ou sob a pele?"
+   - _tela:_ [pergunta-relâmpago] a sigla SC pisca entre duas camadas.
+
+**Resumo:** "VO, SL, IM, EV, SC, ID" · "Venóclise: veia · hipodermóclise: subcutâneo" · "SC: braço, abdome, coxa, escápula".
+
+**Questões-alvo:** 12c8c6cc-ebfe-54e8-a127-8372a9b98728 · 438a1562-3b9b-5f77-8b0f-9ee67e6c0cad · d27ec215-325d-5dc5-b0c3-751f01d4a700
+
+> Fonte: Potter e Perry, *Fundamentos de Enfermagem*, capítulo de administração de medicamentos; MS, *Manual de normas e procedimentos para vacinação* (2014), locais de aplicação. Tema técnico.
+
+---
+
+## VA-1083 · As técnicas clássicas de Freud e de Jung
+`tecnicas-classicas-freud-jung`
+<!-- fila n=957 -->
+Psicologia clínica e psicoterapias · 5 questões · fila nº 957
+
+1. **dupla**
+   - "Freud e Jung trabalharam juntos e depois se separaram. Cada um deixou técnicas próprias para chegar ao inconsciente."
+   - _tela:_ [tabela comparativa] duas colunas: Freud × Jung, ainda vazias.
+2. **associacao**
+   - "Em Freud, o paciente faz associação livre: fala tudo o que vem à mente, sem censurar."
+   - _tela:_ [classificação em caixas] balão de fala transbordando de palavras.
+3. **flutuante**
+   - "E o analista, do outro lado, mantém a atenção flutuante: escuta tudo por igual, sem escolher o que é importante e sem julgar. Uma técnica é o par da outra."
+   - _tela:_ [fluxograma] paciente fala livre ↔ analista escuta flutuante, com setas em vaivém.
+4. **jung-palavras**
+   - "Jung criou o teste de associação de palavras: ele dizia uma palavra e media o tempo e a reação da resposta. Hesitações revelavam complexos."
+   - _tela:_ [contador] palavra-estímulo e um cronômetro medindo a demora.
+5. **imaginacao**
+   - "E a imaginação ativa: a pessoa dialoga, acordada, com figuras que surgiram em sonhos ou fantasias, deixando o inconsciente se expressar e respondendo a ele."
+   - _tela:_ [classificação em caixas] pessoa sentada conversando com uma figura simbólica.
+6. **inconsciente**
+   - "Para Jung, além do inconsciente pessoal, existe o inconsciente coletivo, com os arquétipos, imagens comuns a toda a humanidade."
+   - _tela:_ [pirâmide] iceberg em três camadas: consciente, pessoal, coletivo.
+7. **pergunta**
+   - "Pergunta-relâmpago: o analista que escuta tudo sem selecionar usa qual técnica?"
+   - _tela:_ [pergunta-relâmpago] as duas colunas piscam.
+
+**Resumo:** "Freud: associação livre e atenção flutuante" · "Jung: associação de palavras e imaginação ativa" · "Inconsciente coletivo e arquétipos".
+
+**Questões-alvo:** dfb2362c-14e6-5b62-a9bc-d2d38ba359f1 · 0265ab50-15f5-5830-93ef-3f50b44af7d6 · 2d7f156f-61d7-513f-b4f2-a7547d4c6e9e
+
+> Fonte: Freud, *Recomendações aos médicos que exercem a psicanálise* (1912); Jung, *A natureza da psique* e *Estudos experimentais*. Tema teórico, sem norma oficial.
+
+---
+
+## VA-1084 · Teste da linguinha e a língua presa
+`teste-linguinha`
+<!-- fila n=958 -->
+Fonoaudiologia · 5 questões · fila nº 958
+
+1. **freio**
+   - "Debaixo da língua existe uma pele fininha, o frênulo lingual. Quando ele é curto, grosso ou preso muito à frente, limita os movimentos da língua. Isso se chama anquiloglossia, a língua presa."
+   - _tela:_ [cartão de lei] língua levantada mostrando o frênulo destacado.
+2. **lei**
+   - "Desde 2014, a Lei 13.002 obriga as maternidades a avaliar o frênulo de todos os recém-nascidos. É o teste da linguinha."
+   - _tela:_ [cartão de lei] "Lei 13.002/2014" com um berço.
+3. **impacto**
+   - "Por que importa? A língua presa pode atrapalhar a pega e a sucção, causar dor no peito da mãe e, mais tarde, interferir na fala e no crescimento da arcada."
+   - _tela:_ [fluxograma] língua presa → pega ruim → dor e bebê com fome.
+4. **protocolo**
+   - "Há protocolo com escores, que junta história clínica, avaliação da anatomia e da função e observação da sucção. A forma de aplicar na maternidade segue nota técnica do Ministério."
+   - _tela:_ [contador] ficha com campos sendo pontuados.
+5. **conduta**
+   - "Se o teste alterar, a família é orientada e o bebê vai para avaliação; quando indicado, faz-se a frenotomia, um pequeno corte no frênulo."
+   - _tela:_ [fluxograma] teste alterado → avaliação → frenotomia se indicada.
+6. **sinais**
+   - "E na UTI neonatal, ao passar da sonda para a boca, o fono observa sinais de alerta: tosse, cianose, queda da saturação e escape de leite. Saturação estável é sinal bom."
+   - _tela:_ [tabela comparativa] sinais de alerta em vermelho × saturação estável em verde.
+7. **pergunta**
+   - "Pergunta-relâmpago: qual é o nome técnico da língua presa?"
+   - _tela:_ [pergunta-relâmpago] o frênulo pisca.
+
+**Resumo:** "Anquiloglossia = língua presa" · "Lei 13.002/2014: teste obrigatório" · "Altera pega, sucção e fala".
+
+**Questões-alvo:** 1999df8c-12c3-510b-a71e-358375bd4cca · 44b73b9f-d1f5-59af-8bc2-7ecd5c355816 · 8da4982f-48dd-5002-8260-b243e1b4978b
+
+> Fonte: Lei 13.002/2014 (planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13002.htm); MS, Nota Técnica 35/2018-CGSCAM/DAPES/SAS/MS (uso do BTAT na maternidade); Martinelli, protocolo de avaliação do frênulo com escores para bebês. ⚖️ Conferir se a nota técnica de 2018 segue vigente.
+
+---
+
+## VA-1085 · EPI: o que é e o que não é proteção individual
+`epi-conta-protecao-individual`
+<!-- fila n=964 -->
+Biossegurança e central de material e esterilização · 7 questões · fila nº 964
+
+1. **conceito**
+   - "EPI, equipamento de proteção individual, é o dispositivo de uso pessoal que protege o trabalhador de riscos. Está na NR-6."
+   - _tela:_ [cartão de lei] "NR-6 · EPI" com uma silhueta.
+2. **odonto**
+   - "No atendimento em saúde bucal, o EPI obrigatório é: jaleco ou avental, gorro, máscara, óculos de proteção ou protetor facial, e luvas."
+   - _tela:_ [classificação em caixas] silhueta se vestindo peça por peça.
+3. **intrusos**
+   - "Agora os intrusos: barreira de filme plástico protege superfície, não pessoa. Desinfetante, álcool e sabão são produtos. Autoclave é equipamento da central. Nenhum deles é EPI."
+   - _tela:_ [classificação em caixas] filme, frasco e autoclave caem numa caixa "não é EPI".
+4. **saneantes**
+   - "Falando dos produtos de limpeza: o álcool a 70% é germicida, mas é inflamável e opacifica acrílico. O hipoclorito é instável e corrosivo. O ácido peracético, depois de diluído, perde estabilidade e corrói alguns metais."
+   - _tela:_ [tabela comparativa] três frascos com duas etiquetas cada: virtude e cuidado.
+5. **sus**
+   - "A biossegurança vale em todo serviço de saúde, não só na UTI. A NR-32 trata da segurança e saúde do trabalhador em serviços de saúde."
+   - _tela:_ [mapa animado] unidade básica, hospital e consultório, todos com o mesmo escudo.
+6. **pergunta**
+   - "Pergunta-relâmpago: a barreira plástica no botão da cadeira é EPI?"
+   - _tela:_ [pergunta-relâmpago] o filme plástico balança entre as caixas.
+
+**Resumo:** "EPI: jaleco, gorro, máscara, óculos, luvas" · "Barreira, desinfetante e autoclave não são EPI" · "NR-6 e NR-32".
+
+**Questões-alvo:** 5e701b4e-9c31-5aeb-9fe3-d01413ef79b0 · 735bf584-b6bc-51ed-b037-64abd7fbaa1f · 1affcff8-41c0-5121-b986-fa25bc32e73c
+
+> Fonte: NR-6 e NR-32 (gov.br/trabalho-e-emprego); Anvisa, *Serviços odontológicos: prevenção e controle de riscos*, 2006.
+
+---
+
+## VA-1086 · Polpa e periápice: do dente vivo à lesão na ponta da raiz
+`polpa-periapice`
+<!-- fila n=967 -->
+Odontologia clínica · 7 questões · fila nº 967
+
+1. **polpa**
+   - "A polpa é o tecido vivo dentro do dente, com nervos e vasos. Ela tem capacidade de defesa e de reparo, se a agressão for retirada a tempo."
+   - _tela:_ [fluxograma] dente em corte com a polpa pulsando em verde-água.
+2. **caminho**
+   - "A doença costuma seguir um caminho: cárie → pulpite reversível → pulpite irreversível → necrose → lesão no periápice. Mas nem toda cárie profunda termina em necrose."
+   - _tela:_ [linha do tempo] cinco estações, com um atalho de volta saindo da segunda.
+3. **periapice**
+   - "Periápice é a região em volta da ponta da raiz. Quando a polpa morre, os produtos da necrose saem por ali e inflamam o ligamento e o osso."
+   - _tela:_ [classificação em caixas] ponta da raiz com uma mancha se formando.
+4. **aguda**
+   - "A periodontite apical aguda dói ao morder e ao toque. Pode vir de polpa necrosada ou de trauma, e no começo a radiografia pode parecer normal."
+   - _tela:_ [tabela comparativa] dor forte à percussão × radiografia ainda sem mancha.
+5. **cronica**
+   - "Com o tempo, a lesão vira crônica: aparece uma área escura na radiografia, que pode ser um granuloma ou um cisto."
+   - _tela:_ [contador] mancha escura crescendo na ponta da raiz ao longo de meses.
+6. **irrigacao**
+   - "No tratamento, um cuidado prático: entre duas soluções irrigadoras que reagem, como EDTA e clorexidina, faz-se uma irrigação intermediária, com soro ou água, para não sobrar resíduo."
+   - _tela:_ [fluxograma] EDTA → soro → clorexidina.
+7. **pergunta**
+   - "Pergunta-relâmpago: a polpa consegue se recuperar se a cárie for removida cedo?"
+   - _tela:_ [pergunta-relâmpago] a polpa pisca entre verde e vermelho.
+
+**Resumo:** "Polpa repara se tratada cedo" · "Periodontite apical aguda: dor à percussão" · "Crônica: área escura na raiz" · "Irrigação intermediária entre soluções".
+
+**Questões-alvo:** 83a8ae73-4e02-5d45-a579-20c3fbdf00f8 · 80a0c9f6-5bc2-5c17-b327-cee43f021b9b · aa64348b-6979-5ac2-83fd-65ecd9a0ed03
+
+> Fonte: Lopes e Siqueira, *Endodontia: biologia e técnica*; American Association of Endodontists, terminologia diagnóstica. Tema clínico, sem norma oficial.
+
+---
+
+## VA-1087 · Câncer de boca: fatores de risco e lesões suspeitas
+`fatores-risco-cancer-boca`
+<!-- fila n=981 -->
+Odontologia clínica · 13 questões · fila nº 981
+
+1. **o-que**
+   - "O tipo mais comum de câncer de boca é o carcinoma espinocelular. Ele cresce infiltrando os tecidos e pode se espalhar para os gânglios do pescoço."
+   - _tela:_ [fluxograma] lesão na boca com raízes invadindo e uma seta para o pescoço.
+2. **fumo**
+   - "Os maiores fatores de risco: fumo, de qualquer tipo, cigarro, cachimbo ou palheiro, e álcool. Juntos, o risco se multiplica."
+   - _tela:_ [contador] cigarro + copo, e o risco subindo mais que a soma.
+3. **outros**
+   - "Também pesam: sol sem proteção, para o câncer de lábio; infecção pelo HPV; idade acima de 40 anos; alimentação pobre em frutas e verduras; e irritação crônica, como prótese mal ajustada."
+   - _tela:_ [classificação em caixas] sol, vírus, calendário, prato e prótese em volta da boca.
+4. **lesoes**
+   - "Sinais de alerta: ferida que não cicatriza em 15 dias, mancha branca que não sai raspando, a leucoplasia, e mancha vermelha, a eritroplasia, que é ainda mais suspeita."
+   - _tela:_ [tabela comparativa] ferida · mancha branca · mancha vermelha, com um relógio de 15 dias.
+5. **onde**
+   - "Os lugares mais atingidos são a língua, nas bordas, e o assoalho da boca. Por isso o autoexame olha embaixo da língua."
+   - _tela:_ [mapa animado] boca aberta com borda da língua e assoalho acendendo.
+6. **trauma**
+   - "Outro tema de prevenção que cai junto: no trauma dentário, um fator anatômico de risco é o lábio que não fecha bem sobre os dentes da frente."
+   - _tela:_ [classificação em caixas] perfil com dentes à mostra e um alerta.
+7. **pergunta**
+   - "Pergunta-relâmpago: uma ferida na boca com 3 semanas, sem dor. Esperar mais é seguro?"
+   - _tela:_ [pergunta-relâmpago] o relógio de 15 dias já passou do ponto.
+
+**Resumo:** "Fumo + álcool: risco multiplicado" · "Sol, HPV, idade > 40" · "Ferida > 15 dias, leucoplasia, eritroplasia: investigar".
+
+**Questões-alvo:** 12d40e5e-080d-5ebd-a1d8-68c9af739a35 · 096490f5-fdfd-55c4-ac45-14d958465d35 · 701f377b-263a-5aee-930d-bf4b4ca1786d
+
+> Fonte: INCA, *Câncer de boca* (gov.br/inca/pt-br/assuntos/cancer/tipos/boca), fatores de risco e sinais; MS, *Caderno de Atenção Básica 17: Saúde bucal* (2008). ⚖️ Conferir a lista atual de fatores de risco no site do INCA.
+
+---
+
+## VA-1088 · Clínica veterinária: leptospirose, nitrato e bem-estar
+`clinica-saude-animal`
+<!-- fila n=985 -->
+Medicina veterinária · 12 questões · fila nº 985
+
+1. **raciocinio**
+   - "Na clínica veterinária, a prova dá um caso e espera o raciocínio: espécie, sinais, exames e ambiente. Vamos ver três quadros clássicos."
+   - _tela:_ [fluxograma] ficha de caso → sinais → exames → diagnóstico.
+2. **lepto**
+   - "Cão sem vacina, com febre, vômito, icterícia e falha dos rins e do fígado, que bebe água de enchente ou tem contato com rato: pense em leptospirose. É zoonose, e o tratamento usa antibiótico, como a doxiciclina."
+   - _tela:_ [classificação em caixas] cão com olhos amarelados, um rim, um fígado e um rato ao fundo.
+3. **nitrato**
+   - "Bovinos que comem pasto recém-adubado, depois de seca seguida de chuva, e morrem com falta de ar e sangue cor de chocolate: intoxicação por nitrato e nitrito. O ferro da hemoglobina é oxidado e ela não leva oxigênio."
+   - _tela:_ [fluxograma] adubo → capim → rúmen → sangue marrom, com a molécula de oxigênio sem lugar.
+4. **antidoto**
+   - "O antídoto é o azul de metileno, que devolve a hemoglobina à forma que carrega oxigênio."
+   - _tela:_ [cartão de lei] frasco azul acendendo ao lado de uma gota de sangue que volta a ficar vermelha.
+5. **liberdades**
+   - "E o bem-estar? As cinco liberdades: livre de fome e sede; de desconforto; de dor e doença; de medo e estresse; e livre para expressar o comportamento natural."
+   - _tela:_ [classificação em caixas] cinco cartões com ícones.
+6. **cavalo**
+   - "Para o cavalo de baia, expressar o comportamento natural passa por companhia: ver e conviver com outros cavalos previne vícios como morder a baia."
+   - _tela:_ [mapa animado] baias com janelas entre os cavalos.
+7. **pergunta**
+   - "Pergunta-relâmpago: sangue cor de chocolate num bovino aponta para qual intoxicação?"
+   - _tela:_ [pergunta-relâmpago] a gota marrom pisca.
+
+**Resumo:** "Icterícia + rim + fígado no cão: leptospirose" · "Sangue achocolatado: nitrato · antídoto azul de metileno" · "Cinco liberdades".
+
+**Questões-alvo:** 437a2757-c604-5319-b5e8-0aa23299b4de · 2d119358-6189-5fed-bedc-5cbba9b57254 · 1afbc2c6-6678-56aa-9769-08e94958a488
+
+> Fonte: Riet-Correa et al., *Doenças de ruminantes e equídeos*; Nelson e Couto, *Medicina interna de pequenos animais*; Farm Animal Welfare Council (cinco liberdades). Tema clínico.
+
+---
+
+## VA-1089 · Cardápio da alimentação escolar: o que a regra exige
+`elaboracao-cardapios-escolares-obrigatorio`
+<!-- fila n=987 -->
+Alimentação escolar (PNAE) · 12 questões · fila nº 987
+
+1. **quem**
+   - "No Programa Nacional de Alimentação Escolar, o cardápio é feito pelo nutricionista responsável técnico. Não é escolha de quem cozinha nem do diretor."
+   - _tela:_ [cartão de lei] cardápio com a assinatura do nutricionista.
+2. **regra**
+   - "As regras do PNAE estão numa resolução do FNDE. Atenção: em 2026 saiu uma resolução nova, a de número 4, que substituiu a de 2020."
+   - _tela:_ [linha do tempo] Resolução 6/2020 → Resolução 4/2026, a primeira se apagando.
+3. **base**
+   - "O cardápio usa comida de verdade, de preferência in natura e minimamente processada, respeita a cultura e os hábitos locais e compra parte dos alimentos da agricultura familiar."
+   - _tela:_ [classificação em caixas] feira com frutas, verduras e um selo da agricultura familiar.
+4. **necessidades**
+   - "Ele precisa cobrir uma parte das necessidades nutricionais, que varia por etapa de ensino e pelo tempo que o aluno fica na escola."
+   - _tela:_ [contador] barras diferentes para meio período e período integral.
+5. **creche**
+   - "Na creche, o cardápio traz ainda a consistência das preparações, porque bebê e criança pequena estão aprendendo a mastigar, e destaca micronutrientes prioritários."
+   - _tela:_ [classificação em caixas] pratinho de bebê com três texturas: amassado, pedaços, normal.
+6. **aceitacao**
+   - "E a aceitação se mede por testes adequados à escola: escala hedônica, com carinhas, e resto-ingestão, que pesa o que voltou no prato."
+   - _tela:_ [tabela comparativa] carinhas sorrindo e tristes × balança pesando sobras.
+7. **pergunta**
+   - "Pergunta-relâmpago: quem é responsável por elaborar o cardápio da alimentação escolar?"
+   - _tela:_ [pergunta-relâmpago] a assinatura no cardápio pisca.
+
+**Resumo:** "Cardápio: nutricionista RT" · "Resolução FNDE 4/2026 substituiu a 6/2020" · "Creche: consistência e micronutrientes" · "Aceitação: escala hedônica e resto-ingestão".
+
+**Questões-alvo:** 1a1fed63-e427-5361-8aeb-685af55af329 · 3eb3e761-6957-501c-810b-3b07d65958c9 · bd78683e-92ba-5c18-a3df-16725583dc28
+
+> Fonte: Resolução CD/FNDE 4, de 26/02/2026, alterada pela Resolução 17/2026 (gov.br/fnde, legislação 2026); Lei 11.947/2009. **Norma mudou:** a Resolução CD/FNDE 6/2020 foi substituída; questões antigas citam artigos dela. ⚖️ Conferir na 4/2026 os micronutrientes prioritários da creche, os percentuais de necessidades e o mínimo da agricultura familiar antes de pôr números na tela.
+
+---
+
+## VA-1090 · Sanidade animal: raiva dos herbívoros, fasciolose e febre maculosa
+`sanidade-animal-zoonoses`
+<!-- fila n=991 -->
+Medicina veterinária · 12 questões · fila nº 991
+
+1. **programas**
+   - "Muitas doenças animais têm programa nacional do Ministério da Agricultura, porque afetam o rebanho e, às vezes, as pessoas. São as zoonoses."
+   - _tela:_ [classificação em caixas] boi, cavalo e cão ligados a uma pessoa no centro.
+2. **raiva**
+   - "Na raiva dos herbívoros, o transmissor principal é o morcego hematófago. Animal com sinais nervosos é caso suspeito: a notificação ao serviço veterinário oficial é obrigatória, e o material vai para laboratório."
+   - _tela:_ [fluxograma] morcego → bovino com sinais nervosos → notificação → laboratório.
+3. **fasciola**
+   - "Na fasciolose, o verme Fasciola hepatica vive nos ductos do fígado de ovinos e bovinos, que ficam espessados. Ela precisa de um caramujo de água para completar o ciclo, por isso aparece em áreas alagadas."
+   - _tela:_ [fluxograma] ciclo: ovo → caramujo → pasto molhado → ovelha → fígado.
+4. **maculosa**
+   - "Febre maculosa é causada por uma riquétsia, transmitida por carrapato. Atinge cães e pessoas. O antibiótico de escolha é a doxiciclina."
+   - _tela:_ [classificação em caixas] carrapato, cão e pessoa, com o frasco de doxiciclina.
+5. **cuidado**
+   - "Para o médico veterinário, a regra é sempre a mesma: suspeitou de doença de notificação, comunica o serviço oficial. Esconder ou enterrar sem avisar atrasa o controle."
+   - _tela:_ [tabela comparativa] notificar × enterrar sem avisar, com o segundo riscado.
+6. **pergunta**
+   - "Pergunta-relâmpago: qual animal é o principal transmissor da raiva para bovinos?"
+   - _tela:_ [pergunta-relâmpago] silhuetas de cão, morcego e rato piscam.
+
+**Resumo:** "Raiva dos herbívoros: morcego hematófago; notificar" · "Fasciola: fígado, precisa de caramujo" · "Febre maculosa: carrapato, doxiciclina".
+
+**Questões-alvo:** 6addff01-d2c5-5e69-b838-fdf26cb138e9 · 7943777a-ae02-5357-866e-0ab31a3d9da9 · b152655d-e636-5351-8baf-e8a678f64c25
+
+> Fonte: MAPA, *Controle da raiva dos herbívoros: manual técnico* (2009) e Programa Nacional de Controle da Raiva dos Herbívoros (gov.br/agricultura); MS, *Guia de Vigilância em Saúde* (febre maculosa). ⚖️ Conferir a norma vigente do MAPA sobre notificação e vacinação.
