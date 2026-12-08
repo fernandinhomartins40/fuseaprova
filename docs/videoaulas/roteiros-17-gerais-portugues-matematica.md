@@ -1961,3 +1961,330 @@ Itens da [fila-videos.json](../plano-conteudo/fila-videos.json) com área "Geral
 > Fonte: Constituição Federal, art. 144, VI (EC 104/2019, Polícia Penal); aen.pr.gov.br (Ponte de Guaratuba; Jogos Escolares do Paraná); IBGE Cidades (datas de criação de municípios). ⚖️ Situação atual da Ponte de Guaratuba (data de inauguração).
 
 ---
+
+## VA-2561 · Pontos que mais caem: Paraná 6 (regiões do IBGE, aquíferos e produtos com selo)
+`pontos-historia-geografia-parana-6` · História e geografia do Paraná · 6 questões · lote 0
+<!-- fila n=362 -->
+
+0. **abertura**
+   - "Como o IBGE divide o estado, o que tem debaixo do chão e o que o Paraná exporta: cinco pontos."
+   - _tela:_ **mapa animado** do Paraná com camadas: regiões, subsolo e produtos.
+1. **regioes-ibge**
+   - "Desde 2017, o IBGE divide os estados em regiões geográficas imediatas e intermediárias. A imediata é a área em que as pessoas resolvem o dia a dia: emprego, compras, médico. A intermediária reúne várias imediatas em torno de uma cidade maior."
+   - "Para descobrir a cidade principal, pense na cidade grande mais próxima. No Sudoeste do Paraná, as imediatas giram em torno de Francisco Beltrão e Pato Branco, e a intermediária em torno de Cascavel. ⚖️"
+   - _tela:_ **pirâmide e níveis**: município → região imediata → região intermediária → estado. Fala 2: **mapa animado** com o Sudoeste ligado por setas a Cascavel.
+2. **biomas**
+   - "O Paraná está quase todo na Mata Atlântica, que inclui a floresta com araucárias do Centro-Sul e os campos naturais. Pantanal, Caatinga e Amazônia ficam longe do estado."
+   - _tela:_ **mapa animado** do Brasil com a Mata Atlântica acesa sobre o Paraná.
+3. **aquiferos**
+   - "Debaixo do terceiro planalto há dois grandes aquíferos: o Serra Geral, nas rochas de basalto, mais perto da superfície, e, mais fundo, o Guarani, um dos maiores do mundo, que passa por Brasil, Paraguai, Argentina e Uruguai. Alter do Chão e Solimões são da Amazônia."
+   - _tela:_ **corte de relevo** mostrando o basalto com o Serra Geral e, abaixo, a camada do Guarani; os aquíferos amazônicos aparecem no mapa do Norte.
+4. **indicacao-geografica**
+   - "Indicação Geográfica é um selo do INPI que garante que um produto tem qualidade ligada ao lugar de origem. O Paraná tem várias, como o café do Norte Pioneiro, o mel de Ortigueira e a erva-mate de São Mateus do Sul. ⚖️"
+   - _tela:_ **mapa animado** do Paraná com selos sobre cada região e o ícone do produto.
+5. **cooperativas**
+   - "O oeste do Paraná é um dos maiores polos do agronegócio do país graças às cooperativas agroindustriais. Elas compram a produção dos associados, industrializam e exportam, principalmente carne de frango, farelo e óleo de soja, para dezenas de países."
+   - _tela:_ **fluxograma**: produtor associado → cooperativa → indústria → porto → mundo, com um globo no fim.
+
+**Resumo:** "Imediata: dia a dia; intermediária: cidade maior" · "Serra Geral e Guarani sob o 3º planalto" · "IG: produto ligado à origem".
+
+> Questões-alvo: 0b6a27ef-36c1-5591-9e27-780bbf011afb, 11958ed4-ab36-57da-ba9c-938ef6f9efe1, 4d422b98-7032-55d5-a839-86901487b0d7, 7197ee99-ca94-5b81-8477-98823ec8d1fa, da1db7d6-0700-53eb-bd5a-f8d34b38c96b, e069c8e6-fee0-5407-8824-9dce3a17ea64
+> Fonte: IBGE, Divisão Regional do Brasil em Regiões Geográficas Imediatas e Intermediárias (2017); INPI (gov.br/inpi, indicações geográficas); Instituto Água e Terra (aquíferos); Ocepar (paranacooperativo.coop.br). ⚖️ Conferir no IBGE a intermediária do Sudoeste e na lista do INPI as IGs citadas.
+
+---
+
+## VA-2562 · Pontos que mais caem: Paraná 7 (cidades-polo, transporte e Vale do Ivaí)
+`pontos-historia-geografia-parana-7` · História e geografia do Paraná · 6 questões · lote 0
+<!-- fila n=363 -->
+
+0. **abertura**
+   - "Quem manda na rede de cidades, como a safra chega ao porto e o que é o Vale do Ivaí: cinco pontos."
+   - _tela:_ **mapa animado** do Paraná com cidades ligadas por linhas.
+1. **regioes-imediatas**
+   - "Quem mora numa cidade pequena do interior viaja para a cidade-polo da sua região para consulta médica, compras e serviços. No norte, os polos são Londrina e Maringá; no oeste, Cascavel; no centro-sul, Guarapuava."
+   - _tela:_ **mapa animado** com setas saindo de cidades pequenas para os polos.
+2. **hierarquia-urbana**
+   - "O IBGE classifica as cidades pela força de atração. Curitiba é metrópole. Londrina, Maringá e Cascavel são capitais regionais, que atendem dezenas de municípios. Depois vêm os centros sub-regionais e os centros de zona. ⚖️"
+   - _tela:_ **pirâmide e níveis**: metrópole no topo, capitais regionais, centros sub-regionais, centros de zona na base.
+3. **porto-de-paranagua**
+   - "O porto de Paranaguá é o principal do Paraná e um dos maiores exportadores de grãos do Brasil. Itaguaí fica no Rio, Santarém e Barcarena no Pará, Suape em Pernambuco."
+   - _tela:_ **mapa animado** do litoral brasileiro com cada porto ligado ao seu estado.
+4. **modais**
+   - "Modal é o tipo de transporte: rodoviário, ferroviário, hidroviário, aéreo e dutoviário. No Brasil e no Paraná, a maior parte da safra vai de caminhão, pelo modal rodoviário, embora o trem e o rio sejam mais baratos para cargas grandes."
+   - _tela:_ **classificação em caixas** com os cinco modais e um **contador** em barras mostrando o rodoviário bem maior.
+5. **vale-do-ivai**
+   - "O Vale do Ivaí, no centro-norte do Paraná, leva o nome do rio Ivaí. Os municípios das regiões do Paraná se unem em associações regionais, como a do Vale do Ivaí, para planejar saúde e infraestrutura juntos."
+   - _tela:_ **mapa animado** com o rio Ivaí atravessando o estado e as cidades do vale se ligando num círculo de associação.
+
+**Resumo:** "Curitiba é metrópole" · "A safra vai de caminhão" · "Vale do Ivaí, nome do rio Ivaí".
+
+> Questões-alvo: 6c7d7e03-bd6a-5eac-8b81-f3048cf7da48, 939669ee-9ad7-5a7a-ab47-d683e0d967f7, e89aaac5-5eb8-5b6d-8968-19eb6914f5c3, 0034a389-d0fa-5a81-a72c-b4c71a0443fc, 0b553db7-3afb-56da-96da-baa4c1457328, 548f4421-ec8d-5b96-b12b-d032db94391c
+> Fonte: IBGE, REGIC 2018 (Regiões de Influência das Cidades); Portos do Paraná (portosdoparana.pr.gov.br); CNT (modais de transporte). ⚖️ Classe exata de cada cidade no REGIC 2018.
+
+---
+
+## VA-2563 · Pontos que mais caem: Meio ambiente 2 (clima extremo e mineração)
+`pontos-meio-ambiente-2` · Meio ambiente · 6 questões · lote 0
+<!-- fila n=364 -->
+
+0. **abertura**
+   - "Enchentes, ciclones, garimpo e petróleo: seis pontos de meio ambiente que viraram notícia."
+   - _tela:_ **cartões** com os seis tópicos.
+1. **mares-aquecidos**
+   - "Mar mais quente evapora mais água e alimenta chuvas mais fortes. Em outubro de 2024, chuvas extremas causaram enchentes mortais na região de Valência, na Espanha, com o Mediterrâneo muito aquecido."
+   - _tela:_ **fluxograma**: mar quente → mais evaporação → nuvens carregadas → enchente, com o mapa da Espanha e Valência destacada.
+2. **ciclone-furacao-tufao**
+   - "Ciclone, furacão e tufão são o mesmo fenômeno: uma tempestade giratória que nasce em mar quente. Muda só o nome pelo lugar. No Atlântico Norte, furacão; no Pacífico Noroeste, tufão; no Índico, ciclone, como o Mocha, que atingiu Mianmar e Bangladesh em 2023."
+   - _tela:_ **mapa animado** do mundo com três redemoinhos, cada um com o nome regional.
+3. **garimpo-mercurio**
+   - "No garimpo de ouro, o mercúrio é usado para separar o metal. Ele vai para os rios, contamina os peixes e chega a quem come, como aconteceu na Terra Yanomami."
+   - _tela:_ **fluxograma**: garimpo → mercúrio no rio → peixe → pessoa, com uma gota prateada percorrendo o caminho.
+4. **mariana-brumadinho**
+   - "Os dois maiores desastres de mineração do Brasil foram em Minas Gerais. Em Mariana, em 2015, rompeu a barragem da Samarco, empresa da Vale e da anglo-australiana BHP. Em Brumadinho, em 2019, rompeu uma barragem da Vale, com 272 mortos."
+   - _tela:_ **linha do tempo** 2015 → 2019 com o mapa de Minas e duas barragens se rompendo; **tabela** desastre × empresa.
+5. **margem-equatorial**
+   - "A Margem Equatorial, nova área de petróleo no mar, fica em frente a estados da Amazônia Legal, como Amapá e Pará, perto da foz do rio Amazonas. Por isso o debate entre explorar petróleo e proteger a Amazônia."
+   - _tela:_ **mapa animado** do litoral norte com a faixa no mar e os estados da Amazônia Legal acesos.
+6. **cidades-do-sul**
+   - "Para se localizar no Sul: em Santa Catarina, Joinville é a maior cidade, no norte do estado, perto da Serra Dona Francisca; Florianópolis é a capital; Chapecó, no oeste; Criciúma, no sul. No Rio Grande do Sul: Porto Alegre, Caxias do Sul, Passo Fundo e Erechim."
+   - _tela:_ **mapa animado** de SC e RS com pinos nas cidades.
+
+**Resumo:** "Furacão, tufão e ciclone: mesmo fenômeno" · "Garimpo usa mercúrio" · "Mariana 2015, Brumadinho 2019".
+
+> Questões-alvo: 3547c50d-d4a7-5c1f-aa25-c93cc104f419, 3b6c5321-4b04-5c25-824a-50dbbd8d1718, 6f8092d7-4ba9-5cfe-bc50-9fdd34576966, bbc870ad-ac75-53c0-87ce-e87afae4619f, d1642c33-e22b-5f47-b3ea-f4bbbd7cb797, e20b5632-6d93-5bd6-995d-9552c911d801
+> Fonte: INMET e INPE/CPTEC (ciclones tropicais); Agência Brasil (Brumadinho, 25/01/2019; Mariana, 05/11/2015; enchentes de Valência, 29/10/2024); ANP (Margem Equatorial); Ministério da Saúde (mercúrio e Yanomami).
+
+---
+
+## VA-2564 · Pontos que mais caem: Operações e problemas 1 (total, partes, tempo e saldo)
+`pontos-operacoes-problemas-1` · Operações e problemas · 6 questões · lote 0
+<!-- fila n=365 -->
+
+0. **abertura**
+   - "Seis problemas curtos com pegadinhas de leitura. Números inventados, só para ver o caminho."
+   - _tela:_ **cartões** com os seis tópicos.
+1. **contar-o-total**
+   - "Uma parede usa 30 tijolos, e ainda serão feitas mais 5 iguais. Quantos tijolos no total? Cuidado: são 5 mais a primeira, 6 paredes. 6 vezes 30, 180."
+   - _tela:_ seis paredes surgindo, a primeira com um destaque "não esqueça esta", e o **contador** 6 × 30 = 180.
+2. **metade-e-partes**
+   - "De 60 balas, metade é de morango. O resto é dividido igualmente em 3 sabores. Metade de 60 é 30. 30 dividido por 3, 10 de cada sabor."
+   - _tela:_ **barra** de 60: metade vermelha; a outra metade se parte em três blocos de 10.
+3. **triplo-e-metade**
+   - "Em janeiro, 100 vendas. Fevereiro, o triplo: 300. Março, metade de fevereiro: 150. O total dos três meses é 100 mais 300 mais 150, 550."
+   - "Leia sempre: 'metade de quê?' Aqui é de fevereiro, não de janeiro."
+   - _tela:_ **contador** em barras mês a mês, com setas "× 3" e "÷ 2" entre elas; a seta de março aponta para fevereiro.
+4. **meia-vida**
+   - "Meia-vida é o tempo para a quantidade cair pela metade. Um remédio de 80 miligramas com meia-vida de 6 horas: depois de 6 horas, 40; de 12, 20; de 18, 10. Conte quantas metades cabem no tempo."
+   - _tela:_ **linha do tempo** com marcas a cada 6 h e um frasco esvaziando pela metade em cada marca.
+5. **passar-da-meia-noite**
+   - "Saiu às 22h40 e chegou às 5h10 do dia seguinte. Quebre na meia-noite: até as 24h são 1h20. Depois, mais 5h10. Total: 6h30. Se parou 20 minutos, viajou 6h10 em movimento."
+   - _tela:_ relógio dividido em dois arcos, antes e depois da meia-noite, somando 1h20 + 5h10; um bloco de 20 min sai no fim.
+6. **saldo**
+   - "Saldo: comece com o que tinha, some as entradas e tire as saídas. Tinha 50, recebeu 1.200, pagou 400 e 330. 50 mais 1.200 é 1.250. Menos 400, 850. Menos 330, 520."
+   - _tela:_ **extrato** que se preenche linha a linha com verde para entrada e vermelho para saída, e o saldo final em destaque.
+
+**Resumo:** "Conte a primeira também" · "Metade de quê?" · "Passou da meia-noite? Quebre em duas partes".
+
+> Questões-alvo: 819d9216-5982-50a7-81d8-b85687b7613e, 86aefae2-5420-5578-8a31-476c9083d65e, 29909cd5-12d6-5fe7-abfc-e23b338e2d17, 31c55b40-cf83-51ff-a3f0-0ea79ec068a0, 33ca3579-1769-5720-aafa-e181d459339b, cea7ef39-d313-582b-a821-d93dcd4f6049
+> Fonte: exemplos autorais, números conferidos (6 × 30 = 180; 30 ÷ 3 = 10; 100 + 300 + 150 = 550; 80 → 40 → 20 → 10; 1h20 + 5h10 = 6h30 e 6h30 − 20 min = 6h10; 50 + 1.200 − 400 − 330 = 520).
+
+---
+
+## VA-2565 · Pontos que mais caem: Operações e problemas 2 (datas, parcelas e metro quadrado)
+`pontos-operacoes-problemas-2` · Operações e problemas · 6 questões · lote 0
+<!-- fila n=366 -->
+
+0. **abertura**
+   - "Calendário, compras parceladas e preço por metro quadrado: seis contas com números de exemplo."
+   - _tela:_ **cartões** com os seis tópicos.
+1. **dia-do-ano**
+   - "Qual é o 100º dia do ano? Some os meses: janeiro 31, fevereiro 28, dá 59; março 31, dá 90. Faltam 10 dias: 10 de abril. Em ano bissexto, fevereiro tem 29, e cai em 9 de abril. Nos dois casos, abril."
+   - _tela:_ **calendário** com os meses enchendo uma barra até 90 e mais 10 dias acendendo em abril.
+2. **ano-de-fundacao**
+   - "Uma escola completa 40 anos em 2030. Foi fundada em 2030 menos 40, 1990."
+   - _tela:_ **linha do tempo** com uma seta voltando 40 anos de 2030 a 1990.
+3. **multiplicar-decimais**
+   - "Seis prestações de 45 reais e 50 centavos: 45,50 vezes 6. 45 vezes 6 é 270, e 0,50 vezes 6 é 3. Total: 273 reais."
+   - _tela:_ **contador** em duas partes, 270 + 3 = 273, com as moedas de 50 centavos somando 3 reais.
+4. **somar-e-parcelar**
+   - "Compras de 52,30, 47,90 e 19,80. Somando: 120 reais. Em 3 parcelas iguais sem juros: 40 cada."
+   - _tela:_ **tabela** de compras com a soma no rodapé e a divisão em três parcelas.
+5. **entrada-parcelas-chaves**
+   - "Imóvel na planta: entrada de 20 mil, 24 parcelas de 1.500 e 50 mil na entrega das chaves. As parcelas somam 24 vezes 1.500, 36 mil. Total: 20 mais 36 mais 50, 106 mil reais."
+   - _tela:_ **fluxograma** em três blocos (entrada, parcelas, chaves) somando no fim, com uma chave dourada no último bloco.
+6. **preco-por-metro**
+   - "Preço por metro quadrado é o valor dividido pela área. Um imóvel com cômodos de 12, 9 e 4 metros quadrados tem 25 no total. Se o aluguel é 750 reais, o metro quadrado sai a 30 reais."
+   - _tela:_ planta baixa com os três cômodos somando 25 m² e o **contador** 750 ÷ 25 = 30.
+
+**Resumo:** "Some os dias dos meses" · "Ano de fundação: ano atual menos a idade" · "Preço por m² = valor ÷ área".
+
+> Questões-alvo: 8d252769-57bc-511c-97be-3d6a88c91a02, 03ed1817-b752-545c-b76f-606abff637c6, 15cf8d6a-aa23-53bd-95ec-c0fab040a8ce, 21b17236-9468-50e1-8c70-081b4ed8db51, fe83f144-0e59-521c-b2d1-7c92f1773031, 5af80f7b-1dda-524c-9767-9e1e14f0af74
+> Fonte: exemplos autorais, números conferidos (31 + 28 + 31 = 90 e 100 − 90 = 10; 2030 − 40 = 1990; 45,50 × 6 = 273; 52,30 + 47,90 + 19,80 = 120 e 120 ÷ 3 = 40; 20.000 + 36.000 + 50.000 = 106.000; 750 ÷ 25 = 30).
+
+---
+
+## VA-2566 · Pontos que mais caem: Operações e problemas 3 (unidades, peso e grupos)
+`pontos-operacoes-problemas-3` · Operações e problemas · 6 questões · lote 0
+<!-- fila n=367 -->
+
+0. **abertura**
+   - "Conversão de unidades é onde mais se erra. Seis situações, com números de exemplo."
+   - _tela:_ **cartões** com os seis tópicos e uma balança.
+1. **converter-idades**
+   - "Para comparar idades em unidades diferentes, passe tudo para anos. Um ano tem 2 semestres, 4 trimestres, 6 bimestres e 12 meses. 96 trimestres: 96 dividido por 4, 24 anos. 54 semestres: 54 dividido por 2, 27 anos."
+   - _tela:_ **tabela** unidade × quantas cabem em um ano; depois as duas idades convertidas lado a lado.
+2. **kg-em-gramas**
+   - "Um quilo tem mil gramas. Para comprar 6 quilos em pacotes de 250 gramas: 6 mil dividido por 250, 24 pacotes."
+   - _tela:_ **contador** 6 kg → 6.000 g → ÷ 250 = 24, com pacotes empilhando.
+3. **somar-gramas-e-quilos**
+   - "Antes de somar, deixe tudo na mesma unidade. 1,2 quilo, 750 gramas e 550 gramas: 1,2 mais 0,75 mais 0,55, 2,5 quilos. A 8 reais o quilo, 20 reais."
+   - _tela:_ **balança** recebendo três sacolas, cada etiqueta virando quilo antes de somar.
+4. **custo-por-ciclo**
+   - "A máquina lava até 10 quilos por ciclo, a 12 reais. Para 25 quilos, são 3 ciclos, porque 2 ciclos levam só 20. Custo: 3 vezes 12, 36 reais."
+   - _tela:_ três máquinas: duas cheias e uma com 5 kg, com o aviso "sobrou roupa? mais um ciclo".
+5. **bruto-e-tara**
+   - "Peso bruto é tudo junto; tara é o peso do recipiente; peso líquido é só a carga. Um caminhão carregado pesa 20 toneladas, e a tara é 5 mil quilos, ou 5 toneladas. A carga é 15. Se descarregar um terço da carga, sobram 10 de carga, e a balança marca 10 mais 5, 15 toneladas."
+   - _tela:_ **fluxograma**: bruto 20 t − tara 5 t = líquido 15 t → descarrega 1/3 → 10 t + 5 t = 15 t.
+6. **montar-grupos**
+   - "24 pessoas em grupos de 5 e de 4, com um só grupo de 4. Tire esse grupo: sobram 20. 20 dividido por 5, 4 grupos de 5."
+   - _tela:_ **pessoas em grade**: 4 bonecos se separam num grupo e os outros 20 se organizam em 4 filas de 5.
+
+**Resumo:** "Mesma unidade antes de somar" · "Bruto = carga + tara" · "Sobrou um pouco? Mais um ciclo".
+
+> Questões-alvo: 87b89c2b-32c6-52db-867a-8fc0edb2a7ad, 060843f7-0922-5613-8992-7ffd9b04a239, 17a5750d-1044-5fc2-85c3-c00469122aee, eb23bb1d-0b67-597e-8229-1cb7ddc39431, 3f2c549b-7a97-5594-a630-c4078f9dd535, e963a955-1e69-5199-814e-d961cc26da0d
+> Fonte: exemplos autorais, números conferidos (96 ÷ 4 = 24; 54 ÷ 2 = 27; 6.000 ÷ 250 = 24; 1,2 + 0,75 + 0,55 = 2,5 e 2,5 × 8 = 20; 25 kg → 3 ciclos × 12 = 36; 20 − 5 = 15, 15 × 2/3 = 10, 10 + 5 = 15; 24 − 4 = 20 e 20 ÷ 5 = 4).
+
+---
+
+## VA-2567 · Pontos que mais caem: Operações e problemas 4 (tempo, filas e médias)
+`pontos-operacoes-problemas-4` · Operações e problemas · 6 questões · lote 0
+<!-- fila n=368 -->
+
+0. **abertura**
+   - "Problemas com tempo, filas e capacidade. Seis jeitos de montar a conta, com números de exemplo."
+   - _tela:_ **cartões** com os seis tópicos e um relógio.
+1. **em-etapas**
+   - "Faça em partes. Uma escola tem 8 salas com 15 famílias cada, mais um ginásio para 40. Salas: 8 vezes 15, 120. Mais 40: 160 famílias."
+   - _tela:_ **fluxograma**: 8 × 15 = 120 → + 40 → 160, com salas e o ginásio enchendo.
+2. **sobra-em-segundos**
+   - "2 mil cópias a 30 por minuto: 2.000 dividido por 30 dá 66 e sobra 20 cópias. 66 minutos são 1 hora e 6 minutos. As 20 cópias que sobram levam 20 de 30 de um minuto, dois terços: 40 segundos. Total: 1h06min40s."
+   - _tela:_ **contador** dividindo 2.000 por 30, com o resto 20 virando um relógio de 40 segundos.
+3. **varios-guiches**
+   - "Com vários guichês, divida as pessoas entre eles. 120 pessoas, 4 guichês, 6 minutos por atendimento: cada guichê atende 30. 30 vezes 6, 180 minutos, 3 horas."
+   - _tela:_ quatro filas de 30 bonecos andando em paralelo e um relógio marcando 3 h.
+4. **atendimentos-por-periodo**
+   - "Quantos atendimentos cabem num período? 3 bombas, 20 minutos por carro, 10 horas abertas. Cada bomba faz 3 carros por hora, 30 em 10 horas. Três bombas: 90 carros."
+   - _tela:_ **tabela** bomba × carros por hora × horas, com o total no rodapé.
+5. **media-por-dia**
+   - "Média por dia é o total do ano dividido por 365. 73 mil casos por ano: 73.000 dividido por 365, 200 por dia."
+   - _tela:_ **calendário** anual se condensando num único dia com "200".
+6. **dobro**
+   - "Compra normal de 300 quilos a 4 reais: 1.200. Se precisar do dobro, são 600 quilos: 2.400 reais. Dobrar a quantidade dobra o valor, se o preço por quilo não muda."
+   - _tela:_ dois sacos virando quatro e o valor saltando de 1.200 para 2.400.
+
+**Resumo:** "Divida a fila entre os guichês" · "Resto da divisão vira segundos" · "Média diária: ano ÷ 365".
+
+> Questões-alvo: 069c2c84-01fb-5e8a-af6d-39fd8d6a9c88, 09d5b24c-00c4-5fd0-a576-aef150bb69a2, 147f0805-fca6-5285-b8ee-315b20bd68d1, 1d8dc122-91f0-5595-8d11-c90fb585fc96, 7509e665-e7df-57dc-9c37-ee55940b95d3, f33ec4fb-e6d7-57db-bc9b-279a0af93e83
+> Fonte: exemplos autorais, números conferidos (8 × 15 + 40 = 160; 2.000 = 66 × 30 + 20, 20/30 min = 40 s; 120 ÷ 4 × 6 = 180 min; 3 × 10 × 3 = 90; 73.000 ÷ 365 = 200; 600 × 4 = 2.400).
+
+---
+
+## VA-2568 · Pontos que mais caem: Política e economia 5 (Banco Master, tribunais e mandatos)
+`pontos-politica-economia-5` · Política e economia · 6 questões · lote 0
+<!-- fila n=369 -->
+
+0. **abertura**
+   - "Um escândalo bancário, quem garante o seu dinheiro, os tribunais superiores e a cassação de mandatos: seis pontos."
+   - _tela:_ **cartões** com os seis tópicos.
+1. **banco-master**
+   - "Entre 2025 e 2026, o caso do Banco Master, do banqueiro Daniel Vorcaro, mobilizou a Polícia Federal e o Congresso. O Banco Central decretou a liquidação do banco em novembro de 2025."
+   - _tela:_ **linha do tempo** 2025 → 2026 com um prédio de banco ganhando o carimbo "liquidação".
+2. **fgc**
+   - "Quando um banco é liquidado, o Fundo Garantidor de Créditos, o FGC, devolve aos clientes até 250 mil reais por pessoa em cada instituição, em aplicações como poupança e CDB."
+   - _tela:_ **cartão** com um guarda-chuva sobre moedas e o limite "R$ 250 mil por CPF, por instituição".
+3. **tribunais-superiores**
+   - "Cada tribunal superior tem sua área. STF: guarda a Constituição. STJ: leis federais comuns. TSE: eleições. TST: trabalho. STM: crimes militares."
+   - _tela:_ **tabela comparativa** tribunal × área, com um ícone em cada linha (constituição, livro, urna, capacete, martelo militar).
+4. **lava-jato-dallagnol**
+   - "Deltan Dallagnol ficou conhecido como procurador da República na Operação Lava Jato. Foi eleito deputado federal pelo Paraná em 2022, mas em 2023 o TSE anulou o registro da candidatura, e ele perdeu o mandato."
+   - _tela:_ **linha do tempo**: Lava Jato → eleição 2022 → decisão do TSE em 2023.
+5. **deputados-parana**
+   - "O Paraná elege 30 deputados federais. Em 2022, entre os eleitos estavam nomes como Gleisi Hoffmann e Beto Preto. ⚖️ O número de deputados de cada estado depende da população."
+   - _tela:_ **contador** "30 cadeiras" sobre o mapa do Paraná, com cadeiras se enchendo.
+6. **conselho-de-etica**
+   - "O Conselho de Ética da Câmara analisa quebra de decoro e pode recomendar a cassação, que depois vai a voto no plenário. Em abril de 2025, o deputado Glauber Braga fez greve de fome depois de um parecer pela cassação dele. ⚖️"
+   - _tela:_ **fluxograma**: representação → Conselho de Ética → parecer → plenário decide.
+
+**Resumo:** "FGC: até R$ 250 mil" · "TSE cuida de eleições" · "Cassação passa pelo Conselho de Ética e pelo plenário".
+
+> Questões-alvo: 4ff47cb9-bbef-5d5d-8281-20a91a0eb860, 0118cb02-494c-5d86-bcd4-049612f4017d, 6cd1229b-df6e-510f-9e49-df8d9bbe4b99, 7bc7b615-4c18-5671-a2aa-dfc23ec2d097, a75178aa-eabb-56f8-a356-fb39445243a4, e8c655fa-4159-5778-8d45-639722dfc99d
+> Fonte: Banco Central (liquidação do Banco Master, novembro de 2025); FGC (fgc.org.br, limite de garantia); Constituição Federal, arts. 92, 102, 105, 111, 118 e 122; TSE (caso Dallagnol, 16/05/2023); Câmara dos Deputados (Conselho de Ética). ⚖️ Lista de eleitos do PR em 2022 e o desfecho do caso Glauber Braga.
+
+---
+
+## VA-2569 · Pontos que mais caem: Política e economia 7 (Congresso, partidos e mineração)
+`pontos-politica-economia-7` · Política e economia · 6 questões · lote 0
+<!-- fila n=370 -->
+
+0. **abertura**
+   - "Quem preside o Congresso, os partidos e seus símbolos, e o que o Brasil tem de sobra no subsolo: seis pontos."
+   - _tela:_ **cartões** com os seis tópicos sobre a cúpula do Congresso.
+1. **presidencias**
+   - "Desde fevereiro de 2025, Hugo Motta, do Republicanos da Paraíba, preside a Câmara dos Deputados, e Davi Alcolumbre, do União Brasil do Amapá, preside o Senado. Antes, eram Arthur Lira e Rodrigo Pacheco."
+   - _tela:_ **tabela comparativa** Casa × antes × desde 2025, com os estados no mapa.
+2. **conferir-item-a-item**
+   - "Em questão de verdadeiro ou falso sobre a trajetória de um político, confira cada detalhe: estado, partido, cargo e ano. Um detalhe errado já torna o item falso."
+   - _tela:_ **fluxograma** de checagem: estado ✓ → partido ✓ → cargo ✗ → item falso.
+3. **simbolos-de-campanha**
+   - "Jânio Quadros fez campanha com uma vassoura, para 'varrer a corrupção', e foi eleito presidente em 1960. Renunciou em 1961, com menos de sete meses de governo. O tucano é o símbolo do PSDB."
+   - _tela:_ **cartão** com uma vassoura e a **linha do tempo** 1960 (eleição) → 1961 (renúncia).
+4. **partidos-e-bancadas**
+   - "Depois da redemocratização, muitas eleições presidenciais foram PT contra PSDB. Na última década, o cenário mudou, e o PL, Partido Liberal, elegeu a maior bancada da Câmara em 2022."
+   - _tela:_ **contador** em barras das maiores bancadas de 2022, com o PL na frente.
+5. **mineracao**
+   - "O Brasil tem as maiores reservas de nióbio do mundo, metal usado em ligas de aço, e é um dos maiores produtores de minério de ferro. Minas Gerais e Pará concentram a mineração."
+   - _tela:_ **mapa animado** com Minas e Pará acesos e ícones de minério; um **cartão** "nióbio: maior reserva do mundo".
+6. **escandalos-corporativos**
+   - "Escândalo corporativo costuma envolver fraude contábil: a empresa mostra resultados melhores do que os reais. No Brasil, o caso Americanas, de 2023, é o exemplo mais recente. Governança e auditoria servem para evitar isso."
+   - _tela:_ **fluxograma**: balanço maquiado → descoberta → queda das ações → recuperação judicial, com uma lupa de auditoria.
+
+**Resumo:** "Motta na Câmara, Alcolumbre no Senado" · "Jânio: a vassoura" · "Nióbio: maior reserva do mundo".
+
+> Questões-alvo: 075b29ea-6bb0-5e0d-a47d-f8bd8b841859, 7603ed41-dce7-57d2-aef5-546e3781a24d, 8d78c976-d414-51d5-911a-94e6ba6e8500, bd48b56d-bf93-5e00-9178-a3aff1a085a4, d0d46e8d-5d35-5975-961e-68aed519fc5d, dc52bac5-65da-5ec8-9fe2-c4d5f4c9ef73
+> Fonte: Câmara dos Deputados e Senado Federal (eleições das Mesas, 01/02/2025); TSE (bancadas eleitas em 2022); Agência Nacional de Mineração (gov.br/anm, Anuário Mineral); Biblioteca da Presidência (Jânio Quadros).
+
+---
+
+## VA-2570 · Pontos que mais caem: Política e economia 9 (comércio, eleições e petróleo)
+`pontos-politica-economia-9` · Política e economia · 6 questões · lote 0
+<!-- fila n=371 -->
+
+0. **abertura**
+   - "Imposto de compra internacional, sistema eleitoral, agronegócio e petróleo: seis pontos de 2025 e 2026."
+   - _tela:_ **cartões** com os seis tópicos.
+1. **taxa-das-blusinhas**
+   - "A chamada 'taxa das blusinhas' é o imposto de importação de 20% sobre compras internacionais online de até 50 dólares, criado por lei em 2024 e cobrado desde agosto daquele ano. Antes, essas compras eram isentas no programa Remessa Conforme."
+   - _tela:_ **linha do tempo** isenção → lei de 2024 → cobrança de 20%, com um pacote passando pela alfândega e o preço subindo.
+2. **sistemas-eleitorais**
+   - "No Brasil há dois sistemas. Majoritário: ganha quem tem mais votos; vale para presidente, governador, senador e prefeito. Proporcional: as cadeiras se dividem pelos votos de cada partido; vale para deputado e vereador."
+   - "Em 2026, cada estado elege dois senadores."
+   - _tela:_ **tabela comparativa** sistema × cargos, com uma urna em cada coluna. Fala 2: duas cadeiras do Senado acendendo sobre cada estado.
+3. **agronegocio**
+   - "O Brasil é o maior exportador mundial de soja, café, açúcar, suco de laranja e carne bovina e de frango. Em 2026, as exportações do agro bateram recorde no primeiro semestre. ⚖️"
+   - _tela:_ **mapa animado** com navios saindo do Brasil e ícones de cada produto com o selo "nº 1".
+4. **brasil-eua**
+   - "Em 2025, os Estados Unidos de Donald Trump impuseram tarifas altas a produtos brasileiros, e as relações entre os dois governos ficaram tensas, com negociações ao longo de 2026. ⚖️"
+   - _tela:_ **mapa animado** com uma linha entre Brasil e EUA ganhando uma barreira "tarifa".
+5. **protecionismo**
+   - "Protecionismo é proteger a produção nacional com tarifas e barreiras contra importados. A disputa entre Estados Unidos e China em 2025 afetou o comércio de grãos, e cooperativas do Paraná passaram a vender mais para a China. ⚖️"
+   - _tela:_ **fluxograma**: tarifa EUA ↔ China → China compra menos dos EUA → compra mais do Brasil, com sacos de soja mudando de rota.
+6. **petroleo**
+   - "A maior parte do petróleo brasileiro vem do pré-sal, no mar, nas bacias de Santos e Campos, com destaque para o Rio de Janeiro, maior produtor. A nova fronteira é a Margem Equatorial, em frente ao Amapá e ao Pará."
+   - _tela:_ **mapa animado** do litoral com o pré-sal no Sudeste e a Margem Equatorial no Norte, e plataformas em cada um.
+
+**Resumo:** "Blusinhas: 20% até 50 dólares" · "Deputado é proporcional; senador é majoritário" · "Pré-sal: Rio de Janeiro".
+
+> Questões-alvo: 434fd9d1-63b2-5eb2-9319-8f28ea3a71b3, 636250e0-188a-5f95-8b1d-6ee71bd6e83c, c3b1654e-e979-5f17-a98f-725418ee8e0d, 6e836635-5359-5669-9373-a7b6f5ed1c07, 88f7306c-0d6d-58ce-9b53-dc5ac08f6809, 4a7f7850-d2bc-5ba6-a5bf-85bf83da33e1
+> Fonte: Lei 14.902/2024 (planalto.gov.br); Código Eleitoral e Constituição Federal, arts. 45 e 46; TSE (eleições de 04/10/2026); MAPA (gov.br/agricultura, balança do agro); ANP (produção por estado). ⚖️ Situação das tarifas EUA–Brasil e o recorde do agro de 2026.
+
+---
