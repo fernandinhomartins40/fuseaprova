@@ -2242,3 +2242,196 @@ Itens 301+ da [fila-videos.json](../plano-conteudo/fila-videos.json) das áreas 
 
 > Questões-alvo: 825e1522-faad-5642-b731-aa95dcc3375f, ead02c57-48b6-5120-89c9-96619e3f953a, 614fa774-eb74-5e1e-90e6-d50546a0fab8, 57981708-4980-50bd-a176-f07d1bde5b65
 > Fonte: Manual de Redação da Presidência da República, 3ª ed. (2018), caps. 2 a 4; Decreto 9.758/2019 (formas de tratamento, planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9758.htm).
+
+---
+
+## VA-2172 · Serviço Social e reprodução das relações sociais
+`servico-social-reproducao-relacoes-sociais` · Fundamentos do serviço social · 21 questões · lote 0
+<!-- fila n=636 -->
+
+1. **iamamoto**
+   - "Marilda Iamamoto mostra que o Serviço Social só se entende dentro da história da sociedade. A profissão nasce no Brasil nos anos trinta, ligada à Igreja Católica, para responder à questão social do capitalismo industrial."
+   - "Ela é especialização do trabalho coletivo, e o assistente social é trabalhador assalariado: vende sua força de trabalho, com autonomia relativa."
+   - _tela:_ **linha do tempo** rosa: 1936 primeira escola de Serviço Social em São Paulo → anos 1940 assistência estatal → 1957 regulamentação. Fala 2: um assistente social no centro de um **fluxograma** entre empregador, usuário e Estado, com a etiqueta "autonomia relativa". ⚖️
+2. **reproducao**
+   - "No processo de produção e reprodução das relações sociais, a profissão é polarizada por interesses de classes. Atende o usuário e, ao mesmo tempo, responde a quem a contrata."
+   - "A questão social é lida a partir da lei geral da acumulação capitalista: a riqueza cresce junto com a pobreza."
+   - _tela:_ **tabela comparativa** com duas forças puxando o assistente social em direções opostas, "capital" e "trabalho". Fala 2: dois gráficos subindo juntos, riqueza e pobreza.
+3. **renovacao**
+   - "José Paulo Netto descreve a renovação do Serviço Social em três perspectivas: modernizadora, nos anos sessenta; reatualização do conservadorismo, de base fenomenológica; e intenção de ruptura, de base marxista, que leva ao projeto ético-político."
+   - _tela:_ **linha do tempo** com três ramos: Araxá e Teresópolis (modernizadora), Sumaré e Alto da Boa Vista (reatualização), Método BH (intenção de ruptura).
+4. **dimensoes**
+   - "A profissão tem três dimensões: teórico-metodológica, ético-política e técnico-operativa. Para Yolanda Guerra, a técnico-operativa é a forma de aparecer da profissão, pela qual ela é reconhecida."
+   - "E as três se pensam juntas. A prática não é aplicar teoria como receita, e a teoria não se desliga da prática."
+   - _tela:_ **pirâmide e níveis** em triângulo com as três dimensões; a técnico-operativa fica de frente para o espectador, com a etiqueta "o que aparece".
+5. **investigativa**
+   - "O Serviço Social é profissão interventiva e investigativa ao mesmo tempo. A postura de pesquisa sustenta o planejamento, que não é burocracia nem coisa espontânea: é escolha de direção com base em estudo."
+   - _tela:_ **fluxograma**: investigar → planejar → intervir → avaliar, girando.
+6. **familias-plantao**
+   - "No trabalho social com famílias, a família é vista como construção social, sem modelo único, e o trabalho exige base teórica. E o plantão social é o espaço histórico de respostas emergenciais aos usuários."
+   - _tela:_ **classificação em caixas**: várias composições de família lado a lado; ao fundo, uma porta com a placa "plantão social".
+
+**Resumo:** "Profissão na divisão sociotécnica do trabalho" · "Três perspectivas da renovação" · "Técnico-operativa é a forma de aparecer".
+
+> Questões-alvo: 6a94beef-e22d-59d6-9037-489d0e082cc3, 964c5292-5e99-564c-90ac-661891389566, 9eb37884-aa9d-5867-9f28-66709783fab1, 00112d58-c231-5aeb-b036-8c9fd48ec4a5, 248eb1f9-62fe-593f-8a9d-a6e3f39a6bb9, 03ce28c8-6813-5e32-ae1b-029b46182f75, 80f19afd-1aaa-503b-9744-3bedfa6e9599, 171b7ca4-f243-5132-b8e7-1c760e84a750, 4a527c71-4b5d-5751-8da5-8a2e6c772a48, 2bfadd0e-916c-502f-a0cb-df0442339fb7, ee087174-76d5-5cd2-aab0-a01143c8cc4f, e15e9b44-9dfe-54ca-8468-758ef29cb041, 7be1316b-7e9e-5dfc-9a5c-4190be10582f, a15bdaaa-05cd-5e27-ae3f-f703a8e69e0b, 5c73d31c-601e-558a-a890-7541d295bd1d, 5c06110a-2ee4-5062-86b1-045c3b9d3a74, 7b057980-759f-5ab7-a11a-4999b967f95a, e583adfe-7eb9-5da1-9289-5882520a58f6, c3406361-ae7b-58cb-942e-f49b81e6c5fe, 62398516-f21e-5491-a346-45e7e106486d, 66f5cf8d-b1c1-5765-b004-5a8bcfee3b6d
+> Fonte: Iamamoto e Carvalho, Relações sociais e Serviço Social no Brasil; Iamamoto, Serviço Social em tempo de capital fetiche; Netto, Ditadura e Serviço Social; Guerra, A instrumentalidade do Serviço Social; Santos, Na prática a teoria é outra?; Lei 8.662/1993. ⚖️ Conferir datas da linha do tempo (1936 e 1957, Lei 3.252).
+
+---
+
+## VA-2173 · Pontos que mais caem: firewall, detecção de intrusão e propriedade intelectual
+`pontos-nocoes-informatica-5` · Noções de informática · 4 questões · lote 0
+<!-- fila n=644 -->
+
+1. **abertura**
+   - "Quatro pontos de segurança da informação, com nomes de ferramentas que a banca troca."
+   - _tela:_ **cartão**: um muro de tijolos azuis com fogo estilizado, o firewall, protegendo uma rede.
+2. **firewall**
+   - "Firewall é a barreira entre a rede interna e a externa. Ele bloqueia o tráfego indesejado e deixa passar o permitido, de acordo com regras."
+   - _tela:_ **fluxograma**: pacotes chegando ao muro; os verdes passam e os vermelhos voltam.
+3. **access-list**
+   - "Essas regras ficam numa lista conferida antes de o pacote entrar: a lista de acesso, em inglês access list ou ACL."
+   - _tela:_ **classificação em caixas**: uma prancheta de porteiro com "permitir" e "negar" ao lado do muro.
+4. **ids**
+   - "O sistema de detecção de intrusão, o IDS, observa a rede e os sistemas atrás de sinais de ataque: login não autorizado, atividade suspeita, privilégio indevido, pedidos fora do comum."
+   - "Ele detecta e avisa. Remover vírus é trabalho do antivírus."
+   - _tela:_ **tabela comparativa**: IDS (câmera e alarme) × antivírus (vassoura removendo praga). Os quatro sinais aparecem como alertas na tela do IDS.
+5. **defesas-ameacas**
+   - "Separe defesa de ameaça. Defesas: firewall, antivírus, criptografia. Ameaças: worm, cavalo de Troia, phishing."
+   - _tela:_ **classificação em caixas**: escudos verdes de um lado e pragas vermelhas do outro.
+6. **propriedade-intelectual**
+   - "Propriedade intelectual protege as criações da mente: obras, invenções, marcas, programas de computador. Inclui os direitos autorais e a propriedade industrial."
+   - _tela:_ **pirâmide e níveis**: "propriedade intelectual" no topo, dividida em "direito autoral" (livro, música, software) e "propriedade industrial" (patente, marca).
+
+**Resumo:** "Firewall filtra por regras" · "IDS detecta e avisa" · "Propriedade intelectual protege criações".
+
+> Questões-alvo: 547df698-3a69-5710-b772-3c0b66040628, c9f2542a-34c6-5cdb-a21a-de008320de4f, ebfe1a9e-2232-5a0b-8f35-2f79aa4cb812, 32549705-9377-5c96-9178-b45ea7714628
+> Fonte: Cartilha de Segurança para Internet (cartilha.cert.br); Lei 9.610/1998 (direitos autorais); Lei 9.279/1996 (propriedade industrial); Lei 9.609/1998 (software).
+
+---
+
+## VA-2174 · Pontos que mais caem: código de posturas, alvará e passeios
+`pontos-codigo-posturas-obras-1` · Código de posturas e obras · 3 questões · lote 0
+<!-- fila n=645 -->
+
+1. **abertura**
+   - "Três pontos de código de posturas e de obras. Cada município tem o seu, mas a lógica se repete. Os números exatos, como multas e alturas, você confere no código da sua cidade."
+   - _tela:_ **cartão**: um livro "Código de Posturas" genérico, sem nome de cidade, sobre o mapa de um bairro.
+2. **multas-sancoes**
+   - "O código de posturas é poder de polícia do município. As sanções são administrativas: multa, apreensão e inutilização de produtos, interdição, cassação ou cancelamento do alvará."
+   - "Multa não paga vira dívida ativa. Reincidente é quem repete a mesma infração. E pagar a multa não livra ninguém de reparar o dano."
+   - _tela:_ **classificação em caixas**: cinco sanções em caixas azuis. Fala 2: **fluxograma** multa → não paga → dívida ativa, e um carimbo "e ainda repara o dano".
+3. **alvara**
+   - "Para abrir um negócio, o empresário pede à prefeitura o alvará de licença de localização e funcionamento. Decreto, portaria ou autorização da Câmara não fazem esse papel."
+   - _tela:_ **fluxograma**: empresário → pedido na prefeitura → vistoria → alvará na parede da loja.
+4. **muros-passeios**
+   - "Os códigos costumam obrigar o dono de terreno em rua pavimentada ou com meio-fio a construir muro e calçada no padrão da prefeitura. A altura do muro e o modelo do passeio estão no código de cada município."
+   - _tela:_ **cartão**: corte de um lote com muro e calçada; uma régua aparece com um ponto de interrogação e a legenda "consulte o código local".
+
+**Resumo:** "Posturas: sanções administrativas" · "Multa não paga vira dívida ativa" · "Abrir negócio: alvará".
+
+> Questões-alvo: 7c7c8ba3-82e8-5a70-8e13-d107e0961441, a81dee95-d60c-5ba7-b88e-c00652b92d50, ea8b2ecd-2aa4-593d-b6ef-c3667843fa3f
+> Fonte: CF/1988, art. 30, I e VIII; CTN, art. 78 (poder de polícia); Lei 6.830/1980 (dívida ativa). As questões vêm do código de posturas de outro município: o vídeo não cita seus graus de multa nem a altura do muro.
+
+---
+
+## VA-2175 · Pontos que mais caem: teoria hipodérmica, pesquisa de opinião e publicidade pública
+`pontos-comunicacao-organizacional-2` · Comunicação organizacional · 4 questões · lote 0
+<!-- fila n=650 -->
+
+1. **abertura**
+   - "Quatro pontos de comunicação: uma teoria antiga, uma ferramenta de pesquisa e uma lei de publicidade."
+   - _tela:_ **cartão**: um megafone azul voltado para uma multidão de silhuetas.
+2. **boa-comunicacao**
+   - "Boa comunicação tem objetividade, clareza e simplicidade, conhece o público e sabe ouvir. Linguagem inadequada é o contrário."
+   - _tela:_ **classificação em caixas**: quatro selos verdes e um vermelho que sai de cena.
+3. **hipodermica**
+   - "A teoria hipodérmica, ou da bala mágica, é das primeiras da comunicação, do começo do século vinte. Ela vê o público como massa passiva: a mensagem entra como uma injeção e provoca a resposta desejada."
+   - "Foi muito usada na propaganda das guerras, e depois as pesquisas mostraram que o público não é tão passivo assim."
+   - _tela:_ **fluxograma**: emissor → seringa → receptor que reage igual; na fala 2, as silhuetas começam a reagir de formas diferentes.
+4. **pesquisa**
+   - "Para saber o que a população pensa dos serviços públicos, faz-se pesquisa de opinião com uma amostra que represente a população, questionário claro e margem de erro conhecida. Não é preciso entrevistar todo mundo."
+   - _tela:_ **contador e percentuais**: uma cidade de bonequinhos de onde sai uma amostra colorida; um medidor de margem de erro aparece ao lado.
+5. **lei-12232**
+   - "A Lei doze mil duzentos e trinta e dois, de dois mil e dez, trata da licitação de serviços de publicidade por agências de propaganda. Inclui criar, planejar, produzir peças e desenvolver formas inovadoras de comunicação publicitária."
+   - "Mas proíbe incluir no mesmo contrato assessoria de imprensa, relações públicas e a realização de eventos festivos."
+   - _tela:_ **cartão de lei** do art. 2º, com duas listas: "incluídos" em verde e "vedados" (assessoria de imprensa, eventos festivos) em vermelho.
+
+**Resumo:** "Hipodérmica: público passivo" · "Pesquisa com amostra representativa" · "Lei 12.232: eventos festivos fora".
+
+> Questões-alvo: 7040246a-1bc3-56dd-96cd-bf9fd9f88e62, 9150b743-4a3a-57b0-a0f6-f74a91c4cb37, 385931ce-f791-5079-b892-0b4ff28e4e92, ad267219-4072-5940-a1c8-8f595124ac72
+> Fonte: Lei 12.232/2010, art. 2º, §§1º e 2º (planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12232.htm); Wolf, Teorias da comunicação; Lasswell. ⚖️ Conferir a redação atual do art. 2º.
+
+---
+
+## VA-2176 · Pontos que mais caem: Taylor, Fayol e os níveis de planejamento
+`pontos-teoria-geral-administracao-1` · Teoria geral da administração · 4 questões · lote 0
+<!-- fila n=651 -->
+
+1. **abertura**
+   - "Quatro pontos de teoria geral da administração. É a base que aparece em quase toda prova de gestão."
+   - _tela:_ **linha do tempo** azul: Taylor (1903–1911), Fayol (1916), Weber, relações humanas.
+2. **processos**
+   - "Os processos de uma organização se dividem em dois grupos. Os operacionais produzem e entregam o produto ou o serviço. Os gerenciais e de suporte dão sustentação: gerir pessoas, informação, recursos físicos e finanças."
+   - _tela:_ **fluxograma**: uma linha central "produção e entrega" e, embaixo, uma faixa de apoio com quatro ícones de suporte.
+3. **niveis**
+   - "Planejamento operacional é de curto prazo, detalhado, voltado para cada tarefa e feito pelos níveis de execução. O tático é de médio prazo, por áreas. O estratégico é de longo prazo, da organização inteira."
+   - _tela:_ **pirâmide e níveis** com os três andares e um relógio em cada um.
+4. **teorias**
+   - "Cada teoria tem seu foco. A Administração Científica, de Taylor, foca a racionalização do trabalho no nível operacional, o chão de fábrica. A Clássica, de Fayol, foca a estrutura. A Burocracia, a organização formal. As Relações Humanas, as pessoas."
+   - _tela:_ **tabela comparativa**: quatro teorias, quatro focos, com um ícone cada (cronômetro, organograma, carimbo, grupo de pessoas).
+5. **fayol**
+   - "Fayol diz que toda empresa tem seis funções: técnicas, comerciais, financeiras, de segurança, contábeis e administrativas. Função estratégica não está na lista dele."
+   - _tela:_ **classificação em caixas**: seis caixas em hexágono; um cartão "estratégica" tenta entrar e é barrado.
+
+**Resumo:** "Operacional produz; suporte sustenta" · "Taylor: tarefa no operacional" · "Fayol: seis funções".
+
+> Questões-alvo: 5b906bb9-c34f-5425-9aa3-3bb23b629873, 04e829b2-f3e8-557e-9451-266dd3f37645, 7696c0e9-2ae9-5513-bab1-8608fa64e1f7, 5c7c1087-564c-533e-871a-f19ee99a9fe3
+> Fonte: Chiavenato, Introdução à teoria geral da administração; Maximiano, Teoria geral da administração. Conteúdo conceitual.
+
+---
+
+## VA-2177 · Pontos que mais caem: hipóteses de escrita e métodos de alfabetização
+`pontos-alfabetizacao-letramento-1` · Alfabetização e letramento · 3 questões · lote 0
+<!-- fila n=654 -->
+
+1. **abertura**
+   - "Três pontos de alfabetização: as hipóteses da criança, quem disse o quê e os métodos."
+   - _tela:_ **cartão**: um caderno roxo com letras soltas e uma criança escrevendo.
+2. **hipoteses**
+   - "Emília Ferreiro e Ana Teberosky mostraram que a criança cria hipóteses sobre a escrita: pré-silábica, quando ainda não liga a escrita aos sons; silábica, uma letra para cada sílaba; silábico-alfabética, uma mistura; e alfabética, quando entende que cada letra representa um som."
+   - _tela:_ **linha do tempo** com a palavra "boneca" escrita em quatro fases: rabiscos, OEA, BNECA, BONECA.
+3. **autores**
+   - "A frase 'a escrita não é produto escolar, mas objeto cultural' é de Emília Ferreiro. Magda Soares é referência em letramento. Piaget, base da psicogênese; Vygotsky, da escrita como função cultural."
+   - _tela:_ **classificação em caixas**: quatro retratos estilizados e uma palavra-chave para cada.
+4. **metodos**
+   - "Os métodos de alfabetização se dividem em dois grupos. Sintéticos partem das partes para o todo: letra, sílaba, palavra. Analíticos partem do todo para as partes: palavra, frase, texto."
+   - _tela:_ **tabela comparativa** com duas setas opostas: partes → todo (sintético: alfabético, fônico, silábico) e todo → partes (analítico: palavração, sentenciação, global).
+
+**Resumo:** "Pré-silábica, silábica, silábico-alfabética, alfabética" · "Escrita é objeto cultural" · "Sintético: parte ao todo; analítico: todo à parte".
+
+> Questões-alvo: 6bcbd531-c21a-5c76-aa1a-c3db9ee4cfad, 83a41882-9e03-5a4f-98d3-054d0bad8bca, 73dae927-1fa1-5c84-9fa1-e4175ca58afb
+> Fonte: Ferreiro e Teberosky, Psicogênese da língua escrita; Soares, Alfabetização: a questão dos métodos. Conteúdo doutrinário.
+
+---
+
+## VA-2178 · Pontos que mais caem: worm, cavalo de Troia e segurança física e lógica
+`pontos-nocoes-informatica-1` · Noções de informática · 3 questões · lote 0
+<!-- fila n=655 -->
+
+1. **abertura**
+   - "Três pontos rápidos de segurança digital, para professores e todo mundo."
+   - _tela:_ **cartão**: um notebook com um escudo azul e três pragas digitais rondando.
+2. **virus-worm**
+   - "O vírus precisa de um programa hospedeiro e de alguém que o execute. O worm se espalha sozinho pela rede, sem ação humana, copiando a si mesmo."
+   - _tela:_ **tabela comparativa**: vírus (grudado num arquivo, mão clicando) × worm (minhoca saltando de computador em computador).
+3. **tipos-malware**
+   - "O cavalo de Troia se disfarça de programa legítimo e faz o mal por dentro. Keylogger grava o que você digita. Rootkit se esconde no sistema. Adware enche a tela de propaganda."
+   - _tela:_ **classificação em caixas**: quatro caixas com ícones (cavalo, teclado gravando, toupeira escondida, pop-ups).
+4. **fisica-logica**
+   - "Segurança lógica protege dados e sistemas: senhas, antivírus, backup, controle de acesso. Segurança física protege o ambiente e os equipamentos: fechaduras, câmeras, proteção contra incêndio e falta de energia."
+   - _tela:_ **tabela comparativa**: lógica (cadeado na tela) × física (cadeado na porta, extintor); ameaças caem do lado certo, com "incêndio" indo para física.
+
+**Resumo:** "Worm se espalha sozinho" · "Cavalo de Troia se disfarça" · "Incêndio é risco físico".
+
+> Questões-alvo: 7fd9d13d-3be7-5c4f-996b-98e5986b5b44, f7101c73-a214-5978-aca5-029537f7c8ba, 00ae436c-a5a1-5320-b4f8-c07971814caa
+> Fonte: Cartilha de Segurança para Internet (cartilha.cert.br), fascículo de códigos maliciosos; ABNT NBR ISO/IEC 27002 (segurança física e lógica).
