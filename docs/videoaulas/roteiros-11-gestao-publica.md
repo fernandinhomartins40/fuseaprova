@@ -273,3 +273,270 @@ Administração, orçamento, contabilidade pública, tributário, LRF, licitaç�
 
 > Questões-alvo: 56572927-1162-56cb-8fb9-44ed3e7e88a1, eed143aa-d1cf-5889-a7f4-cf1ec945c05f, 7b8e2a4b-207a-518b-8201-ff22f7157640, a7878372-1dec-51e2-ab57-29b3157e1b58
 > Fonte: teoria geral da administração (Fayol, PODC; Chandler, estrutura e estratégia), sem norma legal.
+
+---
+
+## VA-411 · Posturas que melhoram o relacionamento
+`posturas-que-melhoram-relacionamento` · Relações humanas e comunicação no trabalho · 14 questões · lote 0
+
+1. **gestos**
+   - "Bom relacionamento no trabalho se constrói com gestos pequenos e repetidos: cumprimentar todo mundo, chamar a pessoa pelo nome e usar por favor e muito obrigado."
+   - "Elogiar o trabalho bem-feito do colega também conta, e muito."
+   - "Parece pouco, mas é isso que cria confiança, e confiança é o que faz a equipe funcionar no dia difícil."
+   - _tela:_ **classificação em caixas**: caixa verde "aproxima". Cada gesto cai nela com um ícone: mão acenando, crachá com nome, balão "por favor", estrela. Fala 3: as quatro caixas se juntam num escudo "confiança".
+2. **atitudes**
+   - "Além dos gestos, as atitudes: cooperar, respeitar chefes e colegas, ser prestativo e ter iniciativa."
+   - "O profissional de hoje não fica só na rotina do cargo. Ele trabalha em equipe e ajuda a resolver os problemas do setor."
+   - _tela:_ **tabela comparativa** que se monta: "profissional de antes" (só recebe ordens, mesma rotina) × "profissional de hoje" (participa, propõe, trabalha em equipe).
+3. **afasta**
+   - "O que afasta: sarcasmo, gozação, impaciência, fofoca, indiscrição e criticar os outros na frente de todos."
+   - "Discordar pode. O problema é a forma: critique a ideia em particular e com respeito, nunca a pessoa."
+   - _tela:_ **classificação em caixas**: caixa vermelha "afasta" ao lado da verde. Fala 2: o cartão "criticar" sai da vermelha, muda para "conversar em particular" e vai para a verde.
+4. **relampago**
+   - "Pergunta-relâmpago: fazer só o que o cargo manda, e nada mais, é uma postura dinâmica? Não. É o contrário de iniciativa."
+   - _tela:_ **pergunta-relâmpago** com o contador de três segundos.
+
+**Resumo:** "Cumprimente, chame pelo nome, agradeça" · "Coopere e tenha iniciativa" · "Sarcasmo e fofoca afastam".
+
+> Questões-alvo: 14f4e6dd-6b3b-505c-9be9-4c500b6e876c, 2376131f-9915-55bb-8189-5e33849763fc, 250ae588-4d83-53fd-8057-625845de9b07, c4ca859e-c625-5963-880c-7ce9a5fa1747
+> Fonte: conteúdo conceitual de relações humanas no trabalho, sem norma legal.
+
+---
+
+## VA-412 · Os atributos da redação oficial
+`caracteristicas-redacao-oficial` · Redação oficial · 13 questões · lote 0
+
+1. **ideia**
+   - "Redação oficial é o jeito como o poder público escreve. O objetivo é um só: comunicar com clareza, para qualquer cidadão entender do mesmo jeito."
+   - "Por isso ela é diferente da literatura, do jornal e da carta pessoal."
+   - _tela:_ **cartão de lei**: capa do Manual de Redação da Presidência da República, terceira edição, com a frase "clareza máxima" destacada. Fala 2: três ícones (livro, jornal, carta) ficam cinza.
+2. **atributos**
+   - "O manual lista os atributos: clareza e precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização, e uso da norma padrão da língua."
+   - _tela:_ **classificação em caixas**: sete caixas azuis que acendem uma por vez, cada uma com um carimbo "✓".
+3. **opostos**
+   - "A prova costuma trocar um atributo pelo seu contrário. Impessoalidade vira pessoalidade. Clareza vira imprecisão. Formalidade vira informalidade. Coerência vira incoerência."
+   - "Quando aparecer o oposto, ou algo como gíria e subjetividade, desconfie."
+   - "Concisão também engana: ser conciso é dizer o máximo com o mínimo de palavras, sem cortar informação importante."
+   - _tela:_ **tabela comparativa** que se monta: coluna "atributo" à esquerda e coluna "armadilha" à direita, cada armadilha com um X vermelho. Fala 3: um parágrafo longo encolhe para uma linha, e a informação-chave continua em destaque.
+4. **impessoal**
+   - "Impessoalidade quer dizer que quem fala é o órgão, e não a pessoa. Nada de opinião, de gosto pessoal ou de intimidade com o leitor."
+   - _tela:_ **cartões**: "eu acho que" riscado; "o setor informa que" no lugar, com um carimbo de órgão.
+
+**Resumo:** "Clareza, precisão, objetividade e concisão" · "Impessoal, formal e padronizada" · "O oposto do atributo é a armadilha".
+
+> Questões-alvo: 2e8ca44d-9265-5c60-b349-8cd6238bd8ea, 5a2c0dcd-22f8-50a9-8e38-5865f360e353, 656bd173-71c2-5a3e-8b70-c024cad2d4aa, 78e2d382-0998-5c27-b798-f7d54583015a
+> Fonte: Manual de Redação da Presidência da República, 3ª ed. (2018), capítulo I, item 2, atributos da redação oficial: gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica
+
+---
+
+## VA-413 · Fases da gestão de documentos
+`fases-basicas-gestao-documentos` · Arquivologia · 12 questões · lote 0
+
+1. **ideia**
+   - "Gestão de documentos é cuidar do documento desde que ele nasce até o destino final. A lei de arquivos define como o conjunto de procedimentos de produção, tramitação, uso, avaliação e arquivamento."
+   - _tela:_ **cartão de lei**: "Lei 8.159/1991, art. 3º" com as palavras produção, tramitação, uso, avaliação e arquivamento destacadas em sequência.
+2. **fases**
+   - "São três fases básicas. Produção: o documento é criado, e só o necessário. Utilização: ele circula, é consultado e arquivado. Destinação: decide-se se ele é eliminado ou guardado para sempre."
+   - "Macete: PUD. Produção, utilização, destinação."
+   - _tela:_ **fluxograma** de três caixas ligadas por setas: produção → utilização → destinação. Na fala 2, as iniciais P·U·D ficam grandes.
+3. **instrumentos**
+   - "Dois instrumentos sustentam a gestão. O plano de classificação organiza os documentos por função e assunto."
+   - "E a tabela de temporalidade, que nasce da avaliação, diz quanto tempo cada documento fica e qual o destino: eliminação ou guarda permanente."
+   - _tela:_ **tabela comparativa** que se monta: "plano de classificação" (organiza por assunto) × "tabela de temporalidade" (prazo e destino). Fala 2: miniatura da tabela com colunas "prazo corrente", "prazo intermediário" e "destinação".
+4. **destino**
+   - "Na destinação há só dois caminhos: eliminar, depois do prazo e com autorização, ou recolher ao arquivo permanente."
+   - "Documento de valor histórico vai para o permanente e nunca mais é eliminado."
+   - _tela:_ **fluxograma** que se divide em dois: lixeira com o carimbo "autorizado" e cofre com "permanente". Fala 2: o cofre se fecha com o selo "para sempre".
+
+**Resumo:** "Produção, utilização e destinação" · "Plano de classificação organiza" · "Tabela de temporalidade dá prazo e destino".
+
+> Questões-alvo: 318cae64-37b1-5f21-a713-5a3787e66e02, 42d31d73-f1ce-5332-9178-4735775153c3, 49d7c276-5080-52ab-9e1a-cf652f81dcde, 4d80e2df-7a25-57c6-b94e-394662659d63
+> Fonte: Lei 8.159/1991, arts. 3º e 9º (planalto.gov.br/ccivil_03/leis/l8159.htm); fases conforme a doutrina arquivística (Arquivo Nacional).
+
+---
+
+## VA-414 · Para que serve cada programa do Office
+`programas-microsoft-office` · Noções de informática · 12 questões · lote 0
+
+1. **ideia**
+   - "O pacote Office é um conjunto de programas, e cada um tem uma função. A pergunta certa é: que documento eu preciso fazer?"
+   - "Responda isso e o programa aparece sozinho. É assim que a prova cobra: descreve a tarefa e pede a ferramenta."
+   - _tela:_ **classificação em caixas**: cinco caixas vazias com ícones genéricos (folha, grade, telão, envelope, nuvem). Fala 2: uma seta liga "tarefa" a "ferramenta".
+2. **principais**
+   - "Word é o editor de texto: ofício, carta, requerimento, relatório."
+   - "Excel é a planilha: tabela, cálculo, organização de dados e gráfico."
+   - "PowerPoint é a apresentação de slides."
+   - _tela:_ **classificação em caixas**: os nomes entram nas caixas certas, um por fala, com um exemplo de documento em miniatura.
+3. **outros**
+   - "Outlook cuida do e-mail e da agenda. OneDrive guarda arquivos na nuvem. Teams é para reuniões e conversas. OneNote é um caderno de anotações."
+   - _tela:_ **tabela comparativa** de duas colunas: programa × para que serve, que se monta linha a linha.
+4. **intrusos**
+   - "Cuidado com os intrusos. Firefox e Chrome são navegadores, não fazem parte do Office. Paint é do Windows. E programa de nome inventado não existe."
+   - _tela:_ **classificação em caixas**: uma caixa "fora do Office" recebe Firefox, Chrome e Paint, e um cartão de nome falso é rasgado.
+5. **relampago**
+   - "Pergunta-relâmpago: para fazer a folha de frequência com somas por mês, qual programa? A planilha, o Excel."
+   - _tela:_ **pergunta-relâmpago** com o contador de três segundos.
+
+**Resumo:** "Word: texto" · "Excel: planilha e cálculo" · "PowerPoint: slides; Outlook: e-mail".
+
+> Questões-alvo: 0fce1635-0c58-51e9-a420-fa055c383832, 2a75870a-7199-5b84-9d32-e8003d77d58a, 3d29365a-ae6a-5e5e-a8fb-348b70ec2f07, 601e3996-3b6c-5321-a19f-9fbb69a78926
+> Fonte: conteúdo de informática (Microsoft 365), sem norma legal.
+
+---
+
+## VA-415 · Pronomes de tratamento e atos oficiais
+`redacao-oficial-tratamento-atos` · Redação oficial · 12 questões · lote 0
+
+1. **padrao**
+   - "O Manual de Redação da Presidência criou o padrão ofício para uniformizar a cara e a estrutura dos documentos. Na terceira edição, aviso e memorando deixaram de ser tipos separados: tudo virou ofício."
+   - _tela:_ **linha do tempo**: segunda edição com três envelopes (ofício, aviso, memorando) → terceira edição, de dois mil e dezoito, com um envelope só, "ofício".
+2. **vocativo**
+   - "O vocativo é como você chama o destinatário. Para chefes de Poder, como o Presidente da República, usa-se Excelentíssimo Senhor. Para as demais autoridades, Senhor mais o cargo: Senhor Governador, Senhor Prefeito."
+   - "No endereçamento de quem recebe Excelência, escreve-se A Sua Excelência o Senhor, e depois o nome e o cargo."
+   - _tela:_ **pirâmide e níveis**: chefes de Poder no topo com "Excelentíssimo Senhor"; abaixo, demais autoridades com "Senhor + cargo". Fala 2: envelope com "A Sua Excelência o Senhor" escrito à mão.
+3. **abolidos**
+   - "Digníssimo e ilustríssimo foram abolidos. E Vossa Excelência é para falar com a pessoa. Sua Excelência é para falar dela."
+   - _tela:_ **tabela comparativa**: "Vossa" (falo com ela) × "Sua" (falo dela); embaixo, "Digníssimo" e "Ilustríssimo" riscados.
+4. **atos**
+   - "Alguns atos oficiais que caem muito. Portaria: a autoridade expede determinações sobre o serviço. Ata: registro do que se decidiu numa reunião. Certidão: declaração que comprova um fato a partir de um registro público. Edital: torna público um aviso ou convoca interessados."
+   - _tela:_ **classificação em caixas**: quatro caixas com carimbos (Portaria, Ata, Certidão, Edital), cada uma recebendo a sua definição curta.
+
+**Resumo:** "Tudo é ofício na terceira edição" · "Excelentíssimo só para chefes de Poder" · "Vossa: com a pessoa; Sua: sobre ela".
+
+> Questões-alvo: c96a401f-18c9-5f43-b728-7e7f285cefc6, 2554cca1-70b2-5781-a5ac-49ffa270fa8a, 5f32c6b0-b749-5944-80d9-94d294e1b572
+> Fonte: Manual de Redação da Presidência da República, 3ª ed. (2018), capítulo II (pronomes de tratamento e padrão ofício): gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica
+> Slug da fila era `redacao-oficial`; trocado por um mais específico, porque VA-412 e o tema de formatação do padrão ofício também são de redação oficial.
+
+---
+
+## VA-416 · Créditos adicionais no orçamento
+`orcamento-publico-creditos-adicionais` · Orçamento público · 12 questões · lote 0
+
+1. **ideia**
+   - "O orçamento é a lei que prevê as receitas e fixa as despesas do ano. Ele permite que o Legislativo e o cidadão fiscalizem antes, durante e depois do gasto."
+   - "Mas o ano anda e aparecem despesas que não estavam previstas, ou que ficaram com valor curto. Para isso existem os créditos adicionais."
+   - _tela:_ **cartões**: livro da lei orçamentária com "receita prevista" e "despesa fixada". Fala 2: uma folha extra é grampeada no livro com "crédito adicional".
+2. **tipos**
+   - "São três. Suplementar reforça uma despesa que já existe no orçamento, mas ficou pequena."
+   - "Especial cria uma despesa que não tinha dotação nenhuma."
+   - "Extraordinário é para despesa urgente e imprevista, como guerra, comoção interna ou calamidade pública."
+   - _tela:_ **classificação em caixas**: três caixas que entram uma por fala. Suplementar com um "+" sobre uma barra; especial com uma linha nova numa tabela; extraordinário com uma sirene.
+3. **como**
+   - "Suplementar e especial precisam de autorização em lei e são abertos por decreto do Executivo. E precisam indicar de onde vem o dinheiro."
+   - "As fontes são quatro: superávit financeiro, excesso de arrecadação, anulação de outras dotações e operações de crédito."
+   - _tela:_ **fluxograma**: lei autoriza → decreto abre → crédito disponível. Fala 2: quatro canos chegando a um reservatório com as quatro fontes.
+4. **vigencia**
+   - "Especial e extraordinário valem no ano em que foram abertos. Se a autorização sair nos últimos quatro meses do ano, eles podem ser reabertos no ano seguinte."
+   - _tela:_ **linha do tempo** de janeiro a dezembro com os últimos quatro meses destacados e uma seta passando para o ano seguinte.
+
+**Resumo:** "Suplementar reforça, especial cria" · "Extraordinário: urgente e imprevisto" · "Indique sempre a fonte do dinheiro".
+
+> Questões-alvo: 60e7de2b-fb24-53b0-b167-0f48d81d2a5a, 43be4182-8933-54a6-8c36-b7e6498305fd, 70472505-5668-5a36-9fcf-4a56ef7f8648, 05417a0c-fe9e-59fa-a311-a8ad0f4c5955
+> Fonte: Lei 4.320/1964, arts. 40 a 46 (planalto.gov.br/ccivil_03/leis/l4320.htm); CF, art. 167, V e §§ 2º e 3º.
+> Slug da fila era `orcamento-publico`; trocado porque os princípios orçamentários têm vídeo próprio (fila n 231).
+
+---
+
+## VA-417 · Deveres e proibições no código de ética do servidor
+`deveres-proibicoes-servidor-publico` · Ética no serviço público · 11 questões · lote 0
+
+1. **primados**
+   - "O código de ética do servidor federal abre com os primados maiores: dignidade, decoro, zelo, eficácia e consciência dos princípios morais."
+   - "E diz que o servidor não decide só entre o legal e o ilegal. Decide, principalmente, entre o honesto e o desonesto."
+   - _tela:_ **cartão de lei**: "Decreto 1.171/1994, Seção I" com as cinco palavras acendendo. Fala 2: balança com "honesto" pesando mais que "legal".
+2. **deveres**
+   - "Entre os deveres: tratar bem os usuários, ser cortês e atento, cumprir as tarefas com critério e rapidez, e participar dos estudos para melhorar o serviço."
+   - "Respeitar a hierarquia é dever, mas com limite: sem medo de denunciar o que estiver errado. Hierarquia não é obedecer a qualquer interesse."
+   - _tela:_ **classificação em caixas**: caixa verde "deveres" recebendo cartões. Fala 2: um degrau de hierarquia com um megafone ao lado, escrito "representar contra o erro".
+3. **proibicoes**
+   - "Entre as proibições: usar o cargo para obter favores para si ou para outros, prejudicar a imagem de colegas, deixar pessoas esperando sem motivo e usar o serviço com finalidade estranha ao interesse público."
+   - _tela:_ **classificação em caixas**: caixa vermelha "proibido" ao lado da verde, cada cartão com um carimbo.
+4. **armadilha**
+   - "Essas questões costumam copiar o texto do decreto e trocar uma palavra. Um dever vira o contrário, ou ganha um mesmo que no fim. Leia devagar."
+   - "A pena que a comissão de ética aplica é a censura."
+   - _tela:_ **tabela comparativa**: frase original do decreto × frase com a palavra trocada, com a palavra intrusa piscando em vermelho. Fala 2: carimbo "censura".
+
+**Resumo:** "Dignidade, decoro, zelo, eficácia" · "Hierarquia sem medo de denunciar" · "Cargo não é para favores".
+
+> Questões-alvo: 06783a8b-0a91-5dbe-959f-4a4b61528516, 2f43adb9-a27c-50a9-b18d-d529e3e2ba53, 3acfc7a8-cc74-5db9-a21b-dcf6d40e4b93, 3e34ff01-d0db-5f03-9344-562d8fb32220
+> Fonte: Decreto 1.171/1994, Seção I (I, II, XXII), Seção II (XIV) e Seção III (XV): planalto.gov.br/ccivil_03/decreto/d1171.htm
+
+---
+
+## VA-418 · Simples Nacional: o essencial
+`simples-nacional-regras` · Direito tributário · 11 questões · lote 0
+
+1. **ideia**
+   - "O Simples Nacional é um regime de impostos simplificado para pequenas empresas, criado pela Lei Complementar cento e vinte e três, de dois mil e seis. A empresa paga vários tributos numa guia só, todo mês."
+   - _tela:_ **cartão de lei**: "LC 123/2006" e uma guia única recebendo, por cima, as siglas dos tributos federais, o ICMS do estado e o ISS do município.
+2. **limites**
+   - "Os limites de receita bruta por ano. Microempresa: até trezentos e sessenta mil reais. Empresa de pequeno porte: acima disso até quatro milhões e oitocentos mil."
+   - "O microempreendedor individual, o MEI, vai até oitenta e um mil reais por ano."
+   - _tela:_ **contador e percentuais**: régua de receita que sobe, com marcas em 81 mil (MEI), 360 mil (ME) e 4,8 milhões (EPP).
+3. **opcao**
+   - "O Simples é uma opção, não uma obrigação. A empresa escolhe em janeiro, e a escolha vale para o ano inteiro."
+   - "E nem tudo entra na guia. Tributos como o IOF e o FGTS continuam fora."
+   - _tela:_ **linha do tempo** de um ano com janeiro destacado e um cadeado "vale o ano todo". Fala 2: IOF e FGTS saltam para fora da guia.
+4. **iss**
+   - "Quando o ISS da empresa do Simples é retido na fonte, a alíquota tem que estar informada no documento fiscal. Sem ela, aplica-se cinco por cento."
+   - "E a fiscalização não é só da União: estados e municípios também fiscalizam o que é deles."
+   - _tela:_ **cartões**: nota fiscal com o campo "alíquota do ISS" circulado. Fala 2: três brasões genéricos (União, estado, município) com lupas.
+
+**Resumo:** "ME até 360 mil, EPP até 4,8 milhões" · "Opção em janeiro, vale o ano" · "ISS retido: alíquota na nota".
+
+> Questões-alvo: 2eca95c8-0b1a-5f40-822a-cba336403bc5, 3f239360-0498-5e5a-94a2-2ad7bddb9947, 5583d38f-8fa9-56e3-b229-265ac10b0df3
+> Fonte: LC 123/2006, arts. 3º, 13, 16, 18-A §1º, 21 §4º e 33: planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm
+> ⚖️ A LC 214/2025 (reforma tributária) alterou vários artigos e há projetos para subir o teto do MEI. Conferir os valores e a lista de tributos da guia antes de gravar. Slug da fila era `simples-nacional-regras-que-mais`.
+
+---
+
+## VA-419 · Contratos administrativos na Lei 14.133
+`contratos-administrativos-lei-14-133` · Licitações (Lei 14.133/2021) · 11 questões · lote 0
+
+1. **ideia**
+   - "Contrato administrativo é o acordo entre a Administração e o fornecedor. A diferença para um contrato comum é que o poder público tem prerrogativas, porque defende o interesse público."
+   - _tela:_ **tabela comparativa**: "contrato entre particulares" (partes iguais) × "contrato administrativo" (Administração com mais poderes), com uma balança que pende para o lado público.
+2. **prerrogativas**
+   - "Pela lei, a Administração pode modificar o contrato sozinha, extinguir sozinha nos casos da lei, fiscalizar a execução, aplicar sanções e, em certos casos, ocupar provisoriamente bens e pessoal."
+   - "São as chamadas cláusulas exorbitantes. Mas sempre respeitando os direitos do contratado, como o equilíbrio econômico do contrato."
+   - _tela:_ **cartão de lei**: "Lei 14.133, art. 104" com cinco incisos que entram um a um. Fala 2: a balança volta ao meio com "equilíbrio econômico-financeiro".
+3. **limites**
+   - "A alteração unilateral tem limite: até vinte e cinco por cento do valor inicial, para acréscimo ou supressão. Em reforma de edifício ou equipamento, o acréscimo vai até cinquenta por cento."
+   - _tela:_ **contador e percentuais**: barra do contrato com uma extensão de 25% e, ao lado, outra barra com extensão de 50% marcada "reforma".
+4. **duracao**
+   - "Serviços e fornecimentos contínuos podem ter contrato de até cinco anos, prorrogável até dez."
+   - "E a garantia que a Administração pode pedir é de até cinco por cento do valor do contrato, ou até dez, se a complexidade justificar."
+   - _tela:_ **linha do tempo** com marca em cinco anos e prorrogação até dez. Fala 2: **contador** de garantia girando até 5% e, com um alerta "complexidade", até 10%.
+5. **regimes**
+   - "Nas obras, cuidado com os regimes. Na contratação integrada, o contratado faz o projeto básico e o executivo. Na semi-integrada, só o executivo."
+   - _tela:_ **classificação em caixas**: "integrada" com duas pranchas de projeto e "semi-integrada" com uma.
+
+**Resumo:** "A Administração tem prerrogativas" · "Alteração até 25%, reforma até 50%" · "Contínuos: 5 anos, até 10".
+
+> Questões-alvo: 65b21d05-36f5-5e0a-b4c5-e70754c58b63, 32321a57-5cc2-5c4b-8321-8d1430a0db6a, 019577f8-ac58-554d-9419-db65066b53b5, 0e5f68d9-55a5-53d8-ab4c-25ac58c9805f
+> Fonte: Lei 14.133/2021, arts. 6º (XXXII e XXXIII), 46, 96 a 98, 104, 106, 107 e 125: planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm
+
+---
+
+## VA-420 · Funções do arquivo
+`funcoes-arquivo` · Arquivologia · 10 questões · lote 0
+
+1. **conceito**
+   - "Arquivo é o conjunto de documentos produzidos ou recebidos por uma instituição, ou até por uma pessoa, por causa das suas atividades. Não importa o suporte: papel, foto ou arquivo digital."
+   - _tela:_ **cartão de lei**: "Lei 8.159/1991, art. 2º" com "produzidos e recebidos" e "qualquer suporte" destacados.
+2. **funcoes**
+   - "As funções do arquivo seguem uma ordem lógica. Recolher e ordenar os documentos que circulam. Avaliar e selecionar o que fica e o que pode ser eliminado. Arquivar para achar depois."
+   - "Garantir que os pedidos de documentos dos setores sejam atendidos. E conservar, protegendo os documentos contra perda e dano."
+   - _tela:_ **fluxograma** circular de cinco etapas: recolher → avaliar → arquivar → atender pedidos → conservar, acendendo junto com a fala.
+3. **objetivo**
+   - "Tudo isso tem um objetivo: dar acesso rápido à informação, para a administração decidir e para o cidadão exercer seus direitos."
+   - "Arquivo bagunçado é informação perdida. E informação perdida custa tempo, dinheiro e direitos."
+   - _tela:_ **cartões**: lupa sobre uma gaveta e dois ícones, gestor e cidadão. Fala 2: a gaveta vira uma pilha bagunçada com três etiquetas vermelhas: tempo, dinheiro, direitos.
+4. **armadilha**
+   - "Na prova, a função errada costuma vir com uma palavra contrária: desorganizar em vez de ordenar, não assegurar em vez de assegurar. É a palavra que denuncia."
+   - _tela:_ **tabela comparativa**: "ordenar" × "desorganizar", "assegurar" × "não assegurar", com a palavra errada piscando em vermelho.
+
+**Resumo:** "Recolher, avaliar, arquivar, atender, conservar" · "Objetivo: acesso rápido à informação" · "Palavra contrária denuncia o erro".
+
+> Questões-alvo: 2072a671-bc80-5971-ae4d-26b7030fdcfa, 34617d52-55f5-560f-be3c-c568cbac1aaf, 70294034-abe4-56cc-8846-b2aef3301dcc
+> Fonte: Lei 8.159/1991, arts. 1º e 2º (planalto.gov.br/ccivil_03/leis/l8159.htm); funções conforme a doutrina arquivística.
