@@ -77,7 +77,11 @@ def gerar(sec: dict, telas: dict) -> None:
 if __name__ == '__main__':
     todas = secoes()
     telas: dict = {}
-    for f in glob.glob(str(RAIZ / 'roteiros' / 'cenas' / '*.json')):
-        telas.update(json.loads(open(f, encoding='utf8').read()))
+    # Em ordem: um arquivo posterior (ex.: sincronia-v2.json) troca só as cenas e as pronúncias que traz.
+    for f in sorted(glob.glob(str(RAIZ / 'roteiros' / 'cenas' / '*.json'))):
+        for slug, t in json.loads(open(f, encoding='utf8').read()).items():
+            antes = telas.setdefault(slug, {})
+            for k, v in t.items():
+                antes[k] = {**antes.get(k, {}), **v} if isinstance(v, dict) else v
     for va in sys.argv[1:]:
         gerar(todas[va], telas)

@@ -6,12 +6,13 @@ import { BarraPercentual, Conta, Grafia, ModoVideoaula, Silabas } from '../aulas
 import { limita, PropsCena } from '../comum';
 import { Chip, Efeito, Entra, Palavras, Rotulo } from '../componentes';
 import { Fala, montarLinha, Narracao } from '../linhaDoTempo';
-import { cor, fonte } from '../tema';
+import { cor, FPS, fonte } from '../tema';
 import { criarVideo } from '../Video';
 
 // Videoaula montada só com dados: roteiros/<slug>.json traz as falas e os blocos de cada cena.
 // No celular a folha mostra o vídeo com ~290 pt de largura, por isso as letras são grandes.
 const ESCALA = 1.2;
+const ANTECIPA = 5; // quadros (~0,17 s) que o bloco entra antes da palavra marcada
 // Fundo parado de propósito: mancha e ponto em movimento gastam bits em todo quadro (docs/videoaulas/PLANO.md §4).
 
 /** Quando o bloco entra: `fala` diz em qual clipe; `em` é uma palavra daquela fala ou uma fração da duração. */
@@ -73,6 +74,10 @@ const criarCena = (nome: string, dados: CenaDados, textos: string[], paleta: [st
       const i = t.fala ?? base.fala ?? 0;
       const f: Fala = falas[i];
       const em = t.em ?? (t.fala === undefined ? base.em : undefined) ?? 0;
+      // Instante exato do alinhamento forçado, um pouco antes para a mola já estar legível quando a palavra soa.
+      const marca = typeof em === 'string' ? f.marcas?.[em] : undefined;
+      if (marca !== undefined) return f.ini + Math.round(marca * FPS) - ANTECIPA;
+      // Plano B (roteiro sem alinhamento): posição do caractere no texto escrito.
       const fracao = typeof em === 'string' ? textos[i].indexOf(em) / textos[i].length : em;
       return Math.round(f.ini + fracao * (f.fim - f.ini));
     };
@@ -85,7 +90,7 @@ const criarCena = (nome: string, dados: CenaDados, textos: string[], paleta: [st
           </Entra>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 22, width: '100%' }}>
             {(dados.linhas ?? []).map((l, i, todas) => (
-              <Cartao key={i} titulo={l} corTitulo={cor.tinta} atraso={Math.round(falas[0].ini + 12 + (i / todas.length) * (falas[0].fim - falas[0].ini))} />
+              <Cartao key={i} titulo={l} corTitulo={cor.tinta} atraso={falas[0].marcas?.[l.replace(/[.?!]+$/, '')] !== undefined ? quando({ fala: 0, em: l.replace(/[.?!]+$/, '') }) : Math.round(falas[0].ini + 12 + (i / todas.length) * (falas[0].fim - falas[0].ini))} />
             ))}
           </div>
           <Entra atraso={falas[1].ini} de="zoom">

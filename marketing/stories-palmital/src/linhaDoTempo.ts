@@ -6,9 +6,10 @@ const INTERVALO = 3; // entre falas da mesma cena
 const SAIDA = T + 5; // depois da última fala (a transição come parte disso)
 const MARCA = 50; // quadro final com a logo, sem narração
 
-export type Fala = { arquivo: string; ini: number; fim: number };
+/** `marcas`: segundos, dentro da fala, em que cada âncora `em` é dita (scripts/alinha.py). */
+export type Fala = { arquivo: string; ini: number; fim: number; marcas?: Record<string, number> };
 export type Cena = { nome: string; inicio: number; duracao: number; falas: Fala[] };
-export type Narracao = Record<string, { arquivo: string; segundos: number }[]>;
+export type Narracao = Record<string, { arquivo: string; segundos: number; marcas?: Record<string, number> }[]>;
 export type Linha = { cenas: Cena[]; duracao: number; volumeTrilha: (quadro: number) => number };
 
 /**
@@ -22,7 +23,7 @@ export const montarLinha = (narracao: Narracao, ordem: string[], minimo: Record<
     let f = ENTRADA;
     const falas = narracao[nome].map((c) => {
       const quadros = Math.ceil(c.segundos * FPS);
-      const fala = { arquivo: c.arquivo, ini: f, fim: f + quadros };
+      const fala = { arquivo: c.arquivo, ini: f, fim: f + quadros, marcas: c.marcas };
       f += Math.max(quadros + INTERVALO, minimo[nome] ?? 0);
       return fala;
     });

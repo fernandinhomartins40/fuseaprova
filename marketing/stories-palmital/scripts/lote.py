@@ -4,6 +4,9 @@ Uso:
   python scripts/lote.py 1 voz      # JSON, narração (só o que falta) e trilhas; atualiza o registro das composições
   python scripts/lote.py 1 fotos    # última imagem de cada cena em videoaulas/_trabalho/quadros/lote-1/
   python scripts/lote.py 1 render   # videoaulas/<materia>/<slug>.mp4 para conferir e subir
+  python scripts/lote.py crase,regra-de-tres render --sufixo -v2   # slugs avulsos; grava <slug>-v2.mp4
+
+Antes do render, alinha.py --conferir trava o lote: âncora sem marca ou mais de 5 s de fala sem animação nova.
 """
 import importlib.util
 import json
@@ -33,8 +36,13 @@ def registro() -> None:
     (RAIZ / 'src' / 'videoaula' / 'registro.gerado.ts').write_text('\n'.join(linhas), encoding='utf-8')
 
 
-def main(lote: int, etapa: str) -> None:
-    secoes = [s for s in roteiro_md.secoes().values() if s['lote'] == lote]
+def main(lote: str, etapa: str, extra: list[str]) -> None:
+    if lote.isdigit():
+        secoes = [s for s in roteiro_md.secoes().values() if s['lote'] == int(lote)]
+    else:
+        pedidos = lote.split(',')
+        secoes = [s for s in roteiro_md.secoes().values() if s['slug'] in pedidos]
+        assert len(secoes) == len(pedidos), f'slug sem roteiro: {set(pedidos) - {s["slug"] for s in secoes}}'
     slugs = [s['slug'] for s in secoes]
     if etapa == 'voz':
         py('scripts/roteiro-md.py', *[s['va'] for s in secoes])
@@ -45,12 +53,14 @@ def main(lote: int, etapa: str) -> None:
         for s in slugs:
             if not (RAIZ / 'src' / 'videoaula' / 'narracao' / f'{s}.json').exists():
                 py('scripts/narracao.py', s)
+            py('scripts/alinha.py', s)
         registro()
     elif etapa == 'fotos':
         subprocess.run(['node', 'scripts/fotos.mjs', str(lote), *slugs], check=True, cwd=RAIZ)
     elif etapa == 'render':
-        py('scripts/render.py', *slugs)
+        py('scripts/alinha.py', '--conferir', *slugs)  # trava: falha aqui e não renderiza nada
+        py('scripts/render.py', *slugs, *extra)
 
 
 if __name__ == '__main__':
-    main(int(sys.argv[1]), sys.argv[2])
+    main(sys.argv[1], sys.argv[2], sys.argv[3:])
