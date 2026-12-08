@@ -2372,3 +2372,301 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) co
 
 > 🎯 Questões-alvo: 751cb2e6-8d6b-55c4-9fd9-06a4200a7d8c, d5515d9e-b61c-5481-b010-99ff9d6ecd3d, a6d89dcb-bae1-55f4-8dee-027297cca61b, 7e7ee1b9-7131-50e7-b77b-e96527fb4d94, fd71e5f0-ae2d-5985-9817-637edc63ab3d, 3457c8a2-f84b-5c60-bcd8-a0f782b6eaec
 > ⚖️ Conteúdo técnico, sem norma. Diferença para o VA-1737: lá são os quatro tempos; aqui, como o combustível chega e acende.
+
+---
+
+## VA-1781 · Pontos que mais caem: segurança patrimonial e rotina do vigia (3)
+`pontos-seguranca-patrimonial-rotinas-vigia-3` · Segurança patrimonial e rotinas do vigia · 5 questões · fila n.º 896 · Operacional (laranja)
+<!-- fila n=896 -->
+
+1. **abertura**
+   - "Guarita, equipamentos, correspondência, viatura e fogo. Cinco pontos."
+   - _tela:_ guarita vista de cima, com o vigia no centro.
+2. **guarita**
+   - "Os móveis da guarita são arrumados para o vigia sair rápido numa urgência. Estética e cores da empresa não importam ali."
+   - _tela:_ **mapa** da guarita com o caminho livre até a porta destacado.
+3. **equipamentos**
+   - "Equipamentos eletrônicos que ajudam o vigia: câmeras, sensor de presença, cerca eletrificada e telefone. Lâmpada de lanterna não é equipamento eletrônico de vigilância."
+   - _tela:_ **classificação em caixas** com câmeras, sensor, cerca e telefone; a lâmpada fica de fora.
+4. **correspondencia**
+   - "Envelopes voaram com o vento? Recolha e devolva todos, fechados, ao setor de onde vieram. Abrir correspondência alheia é crime."
+   - _tela:_ **fluxograma**: recolher → não abrir → devolver ao setor.
+5. **viatura**
+   - "Viatura da polícia rodando várias vezes em volta do prédio: redobre a atenção a barulhos e movimentos. Não saia para a rua e não se esconda."
+   - _tela:_ viatura circulando e o vigia atento na guarita com um ícone de ouvido.
+6. **fogo-vizinho**
+   - "Princípio de incêndio no imóvel ao lado, fora do expediente: a primeira atitude é ligar para os bombeiros, no 193. O vigia não abandona o posto."
+   - _tela:_ **pergunta-relâmpago**: fumaça no prédio vizinho e o telefone discando 193.
+
+**Resumo:** "Guarita livre para sair" · "Envelope não se abre" · "Viatura rondando: atenção dobrada" · "Fogo: 193 primeiro".
+
+> 🎯 Questões-alvo: dcc7fc09-6d47-5763-9832-28940f5ec5a5, 5a451006-c326-5388-a723-184ca5351cdd, 1fc20489-8fb3-5f14-8eb4-bb793c5db2d6, d1948940-a028-5c89-9cc8-4e11c554251e, 03fe572c-644c-54cd-bdac-53bb484f9071
+> ⚖️ Código Penal, art. 151 (violação de correspondência), planalto.gov.br. Rotina do vigia: sem norma.
+
+---
+
+## VA-1782 · Pontos que mais caem: construção civil (1)
+`pontos-construcao-civil-1` · Construção civil · 9 questões · fila n.º 900 · Obras/ambiente (ocre)
+<!-- fila n=900 -->
+
+1. **abertura**
+   - "Solo, canteiro, cronograma, sistemas construtivos e portas. Seis pontos de obra para cargos técnicos."
+   - _tela:_ planta baixa de obra com seis marcadores.
+2. **granulometria**
+   - "A análise granulométrica, por peneiras ou por sedimentação, classifica o solo pelo tamanho das partículas: pedregulho, areia, silte e argila."
+   - _tela:_ **pirâmide** de peneiras, com grãos maiores parando em cima e menores descendo.
+3. **canteiro**
+   - "O canteiro é planejado antes da obra: circulação, estoque, equipamentos, equipes, proteção coletiva e destino dos resíduos. Resíduo também exige plano: não é atividade secundária."
+   - _tela:_ **mapa** do canteiro com áreas de estoque, baias de resíduos e circulação.
+4. **cronograma**
+   - "O diagrama de Gantt mostra as atividades em barras ao longo do tempo. O caminho crítico é a sequência de atividades sem folga: se uma atrasar, a obra inteira atrasa."
+   - _tela:_ **linha do tempo** em barras de Gantt, com as barras críticas em vermelho.
+5. **seco**
+   - "Steel frame é construção a seco com perfis leves de aço galvanizado; wood frame, com peças de madeira tratada. O conforto térmico e acústico depende das placas e do isolamento escolhidos."
+   - _tela:_ **tabela comparativa**: steel frame × wood frame, com corte da parede e lã isolante.
+6. **alvenaria**
+   - "Na alvenaria convencional, quem segura a casa são pilares e vigas, e o tijolo só fecha. Na alvenaria estrutural, as próprias paredes sustentam a construção, e não se pode quebrar parede sem projeto."
+   - _tela:_ duas casas em corte: uma com esqueleto de concreto, outra com paredes destacadas como estrutura.
+7. **porta**
+   - "E a porta tem batente, ou marco, preso na parede; alisar, ou guarnição, que cobre a junta; a folha, que abre; e as ferragens: dobradiça e fechadura."
+   - _tela:_ **pergunta-relâmpago**: porta explodida com os quatro nomes encaixando.
+
+**Resumo:** "Granulometria: tamanho dos grãos" · "Caminho crítico: sem folga" · "Steel e wood frame: a seco" · "Estrutural: a parede segura".
+
+> 🎯 Questões-alvo: 00b3cffc-6455-5738-b477-5f7a48a9571c, 167c34bd-a776-5024-8e2f-e6709152a4bc, 57569eda-7870-540d-bd92-d47718117dd0, cc427249-4102-5899-bceb-64f19d830af1, 1c83b34a-2c04-5582-b04f-d5c9be858012, 3bcf1658-6bdb-5e65-b197-d0123cc05b30, 0af68091-ffe2-5a2b-99ef-19a3a3781c8b, 50209e36-e9e7-5948-88e6-01bc07cc8e22, 0cb606d0-7ff6-54af-93d1-2a3277f104b3
+> ⚖️ Conama 307/2002 e NR-18 (canteiro e resíduos), gov.br. Desempenho: ABNT NBR 15575 (paga): o vídeo só diz que o desempenho depende do fechamento e do isolamento.
+
+---
+
+## VA-1783 · Pontos que mais caem: direção defensiva (2)
+`pontos-direcao-defensiva-2` · Direção defensiva · 9 questões · fila n.º 901 · Operacional (laranja)
+<!-- fila n=901 -->
+
+1. **abertura**
+   - "Chuva, neblina, para-brisa embaçado e luz amarela. Cinco situações de direção defensiva."
+   - _tela:_ para-brisa com gotas de chuva e o limpador passando.
+2. **aquaplanagem**
+   - "Aquaplanagem, ou hidroplanagem, é quando uma lâmina de água fica entre o pneu e o asfalto: o carro flutua e a direção não responde. Pneu gasto e velocidade alta pioram."
+   - _tela:_ **contador** de profundidade do sulco do pneu e a lâmina de água crescendo por baixo.
+3. **pista-molhada**
+   - "Na pista molhada: menos velocidade, mais distância do carro da frente e nada de movimento brusco. Se aquaplanar, tire o pé do acelerador, segure o volante reto e não pise fundo no freio."
+   - _tela:_ **fluxograma**: aquaplanou → tira o pé → volante reto → espera o pneu pegar.
+4. **neblina**
+   - "Com chuva, neblina ou cerração, a lei manda farol baixo aceso, mesmo de dia. Farol alto reflete na névoa e ofusca. Pisca-alerta é para veículo parado ou emergência, não para rodar."
+   - _tela:_ **tabela comparativa**: farol baixo ✓ × farol alto e pisca-alerta em movimento ✗, com a neblina refletindo.
+5. **embacado**
+   - "Vidro embaçado sem ar-condicionado: ventilação dirigida ao para-brisa e uma fresta nas janelas para trocar o ar."
+   - _tela:_ setas de ar subindo no para-brisa e o vidro clareando.
+6. **amarelo**
+   - "E a luz amarela pede atenção: reduza e pare, se der para parar com segurança, sem frear bruscamente. Não é sinal para acelerar."
+   - _tela:_ **pergunta-relâmpago**: semáforo no amarelo e duas setas, "acelerar" e "parar com segurança".
+
+**Resumo:** "Aquaplanagem: o carro flutua" · "Molhado: devagar e longe" · "Neblina: farol baixo" · "Amarelo: pare se der".
+
+> 🎯 Questões-alvo: fddac50b-3e25-52dd-9adb-d011901fdbc7, a18fabb0-8b43-5f3c-9646-b0a16b2d77a3, c2396b20-24e4-5ff5-acda-9f4d44338940, 88fedb04-798d-53e8-a174-06a32de0f0b1, 284d8689-ebe6-52f0-8083-e43446f4144f, 0aede7b8-4e19-5f47-9fd8-30c9c227b54b, c1870d86-314d-5aff-bb9a-8d62525107f1, e12db807-c402-5620-ba45-261c2a90e9fd, 9bb94780-3399-5a4e-a85a-cb022f943728
+> ⚖️ CTB, art. 40, I, "b" (luz baixa sob chuva, neblina ou cerração) e V (pisca-alerta só em imobilização, emergência ou quando a regulamentação determinar), texto vigente conferido em planalto.gov.br/ccivil_03/leis/l9503compilado.htm em 08/12/2026. Contran, Resolução 160/2004, Anexo II (amarelo: parar, salvo se não for possível com segurança).
+
+---
+
+## VA-1784 · Pontos que mais caem: elétrica automotiva (3)
+`pontos-eletrica-automotiva-3` · Elétrica automotiva · 9 questões · fila n.º 902 · Operacional (laranja)
+<!-- fila n=902 -->
+
+1. **abertura**
+   - "Fusível, relé, partida e sonda lambda. Cinco pontos da elétrica do veículo."
+   - _tela:_ caixa de fusíveis abrindo sob o painel.
+2. **fusivel**
+   - "O fusível é o ponto fraco de propósito: quando a corrente passa do limite, ele queima e corta o circuito. Fusível aberto, circuito parado. Colocar um de amperagem maior tira a proteção, e o chicote pode esquentar e pegar fogo."
+   - _tela:_ **fluxograma**: corrente demais → fusível queima → circuito para; ramo "fusível maior" → fio aquecendo em vermelho.
+3. **cores**
+   - "No fusível de lâmina, a amperagem vem escrita e também na cor. As mais comuns: vermelho, 10 ampères; azul, 15; amarelo, 20; verde, 30."
+   - _tela:_ **classificação em caixas**: quatro fusíveis coloridos com o número em cada um.
+4. **rele**
+   - "O relé usa uma corrente pequena para ligar uma corrente grande. Na partida, ele manda a corrente forte da bateria para o motor de arranque. Farol extra de alta potência também se liga por relé, para não queimar o interruptor."
+   - _tela:_ **tabela comparativa**: interruptor (corrente pequena) × relé (corrente grande), com setas de espessuras diferentes.
+5. **partida**
+   - "Para pegar, o motor de arranque precisa girar o motor a uma rotação mínima: na faixa de 150 a 250 rotações por minuto na gasolina, um pouco mais no álcool, que é mais difícil de queimar a frio."
+   - _tela:_ **contador** de rpm subindo até a faixa verde de partida.
+6. **lambda**
+   - "A sonda lambda mede o oxigênio que sobra no escapamento e avisa a central se a mistura está rica ou pobre. Travada em 'rica', a central corrige errado e o consumo sobe."
+   - _tela:_ **pergunta-relâmpago**: sonda no escapamento enviando sinal errado e o ponteiro de consumo disparando.
+
+**Resumo:** "Fusível queima para proteger" · "Fusível maior: risco de incêndio" · "Relé liga corrente grande" · "Lambda: oxigênio no escape".
+
+> 🎯 Questões-alvo: f3e7a37e-f597-5151-ac48-c8a80c081bcb, f3e6b986-7bcc-5723-9fee-c4eb6fce2bdd, 6de2eecf-14a6-55e6-9c4e-7d9ca83a84f1, bc60ddf1-d88d-5105-8883-a8518d9116d4, 94b7e030-ccbe-58ed-bf4c-d6f40b53c07b, 7a27e261-ce61-5ec7-82fb-54ccf4fa0cf8, 8ee40d08-f0a1-5d83-989d-1f6fa105c084, c98b3b42-595f-5c7c-9bae-141a9457652f, 07b5ed96-7275-5b4d-bd52-48565a051d29
+> ⚖️ Padrão de cores dos fusíveis de lâmina (ISO 8820-3; catálogos de fabricantes). ⚖️ Atenção: uma questão dá laranja para o fusível de 5 A, mas no padrão de lâmina o 5 A é bege/castanho-claro; o vídeo não mostra a cor do 5 A. Faixa de rotação de partida: valores de manuais técnicos, sem norma.
+
+---
+
+## VA-1785 · Pontos que mais caem: legislação de trânsito (1)
+`pontos-legislacao-transito-ctb-1` · Legislação de trânsito (CTB) · 9 questões · fila n.º 903 · Operacional (laranja)
+<!-- fila n=903 -->
+
+1. **abertura**
+   - "Velocidade, passageiros, sinistro, pisca-alerta e sinalização. Seis pontos do Código de Trânsito."
+   - _tela:_ **cartão de lei** "CTB · Lei 9.503/1997".
+2. **velocidade**
+   - "Ao regular a velocidade, o condutor olha a via, o veículo, a carga, o tempo e o trânsito, sem passar do limite. E não atrapalha os outros andando devagar demais sem motivo; antes de reduzir, confere se é seguro e sinaliza a intenção."
+   - _tela:_ **classificação em caixas**: via, veículo, carga, clima, trânsito; velocímetro no meio.
+3. **passageiros**
+   - "O condutor responde pela segurança de quem leva: cinto para todos, ninguém na caçamba ou no porta-malas e lotação dentro do que o veículo permite."
+   - _tela:_ **tabela comparativa**: ✓ cinto em todos × ✗ caçamba, tampa do porta-malas, superlotação.
+4. **sinistro**
+   - "No sinistro com vítima: socorrer ou chamar socorro, sinalizar o local, preservá-lo para a perícia e se identificar ao policial. Sem vítima, se o carro atrapalha o trânsito, tem que ser removido; deixar de fazer isso é infração média."
+   - _tela:_ **fluxograma**: há vítima? → socorro, sinalizar, preservar / não há → tirar o veículo da pista.
+5. **pisca-alerta**
+   - "Pisca-alerta: só em imobilização, emergência ou quando a regulamentação da via mandar. Não é para chuva, neblina ou trânsito lento."
+   - _tela:_ carro parado no acostamento com o pisca-alerta piscando; carro andando na neblina com o pisca riscado.
+6. **sinalizacao**
+   - "A sinalização tem subsistemas: vertical, as placas; horizontal, as faixas e marcas no chão; dispositivos auxiliares; luminosa; sonora; e gestos do agente e do condutor. As normas de como ela deve ser são do Contran."
+   - _tela:_ **pergunta-relâmpago**: placa, faixa no chão e semáforo; "quem define o padrão?" e o selo "Contran".
+
+**Resumo:** "Velocidade: via, veículo, carga, clima" · "Cinto para todos" · "Sem vítima: remova o veículo" · "Pisca-alerta: parado ou emergência".
+
+> 🎯 Questões-alvo: e6b8c350-2a53-5b08-bf8f-5c8edff479c1, 499f167f-2bf4-5221-8810-ddd4a887857b, 0662f15a-350c-5ab5-a9ef-0a40a86478d8, 24c6e90e-09ff-531a-b2f1-ee4eaf0f2449, e1c663d9-7e3c-5845-be8d-a5fc3b3ecf6f, fdb2f080-18b8-5a14-8eda-4205b4d500f3, 15018bba-79ec-568c-9af4-76a9b696d458, 8128eb2c-ad7a-5817-a731-1941a4de798a, f796567a-df60-5e9f-9aa5-d2b6cce2e21e
+> ⚖️ CTB, arts. 40, V; 43; 65; 87; 88; 91; 176; 178 (média). Texto vigente conferido em planalto.gov.br/ccivil_03/leis/l9503compilado.htm em 08/12/2026 (o termo "sinistro" vem da Lei 14.599/2023).
+
+---
+
+## VA-1786 · Pontos que mais caem: legislação de trânsito (2)
+`pontos-legislacao-transito-ctb-2` · Legislação de trânsito (CTB) · 9 questões · fila n.º 904 · Operacional (laranja)
+<!-- fila n=904 -->
+
+1. **abertura**
+   - "Quem manda na via, quem passa primeiro, quem cuida da poluição e quem pode dirigir máquina. Seis pontos."
+   - _tela:_ cruzamento visto de cima com agente, semáforo e placa.
+2. **prevalencia**
+   - "Ordem de prevalência: as ordens do agente de trânsito valem mais que tudo; depois, o semáforo; depois, os demais sinais; e os sinais valem mais que as regras gerais de circulação."
+   - _tela:_ **pirâmide**: agente no topo, semáforo, placas e marcas, regras gerais na base.
+3. **preferencia**
+   - "Sem sinalização, num cruzamento, tem preferência quem vem pela direita. Na rotatória, tem preferência quem já está circulando nela."
+   - _tela:_ **mapa** animado: rotatória com um carro girando e outro esperando para entrar.
+4. **poluicao**
+   - "Quem define os limites de gases e ruído dos veículos é o Conama. O Contran cuida dos itens de segurança."
+   - _tela:_ **tabela comparativa**: Conama (escapamento, ruído) × Contran (freio, luz, pneu).
+5. **maquinas-cnh**
+   - "Máquina e trator na via pública pedem habilitação. Trator de esteira, motoniveladora e equipamento de carga: categoria C, D ou E. Trator de roda e máquina agrícola podem ser conduzidos também com a B. E máquina de obra precisa de autorização do órgão de trânsito para circular."
+   - _tela:_ **classificação em caixas**: motoniveladora e esteira em "C, D, E"; trator de roda em "B também".
+6. **operar**
+   - "Na operação: cinto sempre e nenhum álcool ou substância psicoativa. Remédio que dá sono também pede cuidado e orientação médica."
+   - _tela:_ **pergunta-relâmpago**: copo e comprimido ao lado do volante de uma máquina, com um X.
+
+**Resumo:** "Agente > semáforo > sinais" · "Rotatória: quem está dentro" · "Poluição: Conama" · "Máquina na via: C, D ou E".
+
+> 🎯 Questões-alvo: 6aa276ec-f20f-50b0-bee2-788074cb8267, 5903a31f-089c-5fa5-ad24-4c20ffbb707b, 392a3e42-328f-5eb0-b46b-ac1548423e4a, 852eec3a-0c95-55a5-8674-1e52586af118, 654ef8cf-73b5-50c1-a480-350d04ec4495, b56c10b2-9274-57aa-9b35-8f6556776b32, 25cbe6fc-a95f-5cda-a6c8-8d641884d27b, 4b0c8a5f-2343-5ed3-a92e-420a15dffcbd, 4cd0feb9-d867-5c5d-b847-0aa76aec0719
+> ⚖️ CTB, arts. 29, III, "b" e "c"; 89; 104; 144 e parágrafo único (com redação da Lei 14.071/2020); 165. Fonte: planalto.gov.br/ccivil_03/leis/l9503compilado.htm, conferido em 08/12/2026. NR-12 (cinto em máquinas autopropelidas).
+
+---
+
+## VA-1787 · Pontos que mais caem: legislação de trânsito (4)
+`pontos-legislacao-transito-ctb-4` · Legislação de trânsito (CTB) · 9 questões · fila n.º 905 · Operacional (laranja)
+<!-- fila n=905 -->
+
+1. **abertura**
+   - "Estrangeiro, documentos, pontos, ciclista e pedestre. Cinco pontos."
+   - _tela:_ via com carro, ciclista e pedestre na faixa.
+2. **estrangeiro**
+   - "Veículo de fora do país que comete infração aqui só sai do Brasil depois de pagar ou depositar as multas e os danos que causou."
+   - _tela:_ carro com placa estrangeira parado na fronteira e um carimbo "pagar antes".
+3. **documentos-pontos**
+   - "Para dirigir: CNH válida, física ou digital, e o documento do veículo. CNH vencida há mais de 30 dias é infração gravíssima. E cada infração soma pontos: leve 3, média 4, grave 5 e gravíssima 7."
+   - _tela:_ **contador** com quatro barras: 3, 4, 5 e 7 pontos.
+4. **ciclista**
+   - "Ao passar ou ultrapassar uma bicicleta, a distância lateral mínima é de um metro e meio. O ciclista que desce e empurra a bicicleta vira pedestre em direitos e deveres."
+   - _tela:_ **tabela comparativa**: ciclista montado (1,5 m) × desmontado (pedestre), com régua entre o carro e a bike.
+5. **pedestre**
+   - "O pedestre usa a faixa ou a passarela se houver uma a até cinquenta metros. Sem faixa por perto, atravessa em linha reta, perpendicular à via, olhando a distância e a velocidade dos carros."
+   - _tela:_ **pergunta-relâmpago**: pedestre atravessando na diagonal × em linha reta; "qual é o certo?".
+
+**Resumo:** "Estrangeiro paga antes de sair" · "3, 4, 5, 7 pontos" · "Ciclista: 1,5 m" · "Pedestre: faixa a até 50 m".
+
+> 🎯 Questões-alvo: aea20f96-071d-56ca-8b30-f97ceed33799, 2bc3e98c-7fc8-5868-8551-06cad4b2ce4b, 69d5c0f6-238c-55a8-979c-26de8ee081f5, 83f637d6-dcfd-5c77-9183-7769f6b3b788, 88cfbf75-1b26-58fe-9e82-e97fe36f0d39, f5788429-2e12-5383-b304-087fe4e69073, 92c5f9af-e37a-52dd-861c-06cdb9b7650a, b3c37739-453b-5b15-87b3-289508a468a6, 5a7a2d32-ec0b-5e94-850e-6719066528b1
+> ⚖️ CTB, arts. 68, § 1º; 69, I; 119, § 1º; 159; 162, V; 201; 259. Fonte: planalto.gov.br/ccivil_03/leis/l9503compilado.htm, conferido em 08/12/2026. CNH digital: Resolução Contran 886/2021.
+
+---
+
+## VA-1788 · Mudar de faixa, ultrapassar e entrar em outra via
+`posicionar-antes-entrar-outra-via` · Legislação de trânsito (CTB) · 9 questões · fila n.º 908 · Operacional (laranja)
+<!-- fila n=908 -->
+
+1. **regras-gerais**
+   - "No Brasil, a circulação é pela direita, e todo condutor guarda distância de segurança na frente e dos lados."
+   - _tela:_ **mapa** de uma avenida com os carros à direita e faixas de distância em volta de cada um.
+2. **sinalizar**
+   - "Antes de qualquer deslocamento lateral, o condutor avisa com antecedência pela seta, ou com o gesto de braço. Buzina e pisca-alerta não servem para isso."
+   - _tela:_ **classificação em caixas**: seta e gesto de braço ✓ × buzina e pisca-alerta ✗.
+3. **entrar**
+   - "Para entrar à direita: encoste o máximo no bordo direito e faça a curva no menor espaço. À esquerda, numa via de mão dupla: aproxime-se do eixo central; de mão única, do bordo esquerdo."
+   - _tela:_ **fluxograma** visto de cima com as duas manobras desenhadas em traço animado.
+4. **ultrapassar**
+   - "Antes de ultrapassar, confira: ninguém atrás começou a ultrapassar você, quem vai à frente não sinalizou que vai ultrapassar outro, e a faixa da esquerda está livre num trecho suficiente."
+   - _tela:_ **linha do tempo** em três checagens, cada uma com um retrovisor acendendo.
+5. **ser-ultrapassado**
+   - "E quando alguém quer passar você: se está na faixa da esquerda, vá para a direita sem acelerar; nas demais faixas, fique onde está, sem acelerar."
+   - _tela:_ **pergunta-relâmpago**: carro na faixa da esquerda com outro colado atrás; "e agora?".
+
+**Resumo:** "Mão de direção: direita" · "Seta antes de mudar" · "Direita: bordo direito; esquerda: eixo" · "Sendo ultrapassado: não acelere".
+
+> 🎯 Questões-alvo: c488d509-b07e-5527-bcd9-8dea14c3617e, 7599956a-83ff-55ee-8402-a13a32180043, a63cdb1c-c25d-5f0a-858e-049f2419c06d, e39b41b8-3b31-573d-b6a1-acaceb651f31, d2ce151f-4b64-5622-95aa-ef2ccbdc2807, 77f0a661-b900-533c-b4f3-8eace1903cce
+> ⚖️ CTB, arts. 29, I, II, IX e X; 30; 35; 38. Fonte: planalto.gov.br/ccivil_03/leis/l9503compilado.htm, conferido em 08/12/2026.
+
+---
+
+## VA-1789 · Pontos que mais caem: acessibilidade, solo urbano e outros (1)
+`pontos-direitos-pessoa-deficiencia-1-2` · Direitos da pessoa com deficiência · 6 questões · fila n.º 912 · Obras/ambiente (ocre)
+<!-- fila n=912 -->
+
+1. **abertura**
+   - "Pacote variado de quem trabalha com obra e fiscalização: acessibilidade, loteamento, circuito, empresa, antivírus e fogo."
+   - _tela:_ prancheta com seis abas coloridas.
+2. **acessibilidade**
+   - "Quem projeta obra arquitetônica ou urbanística declara na anotação de responsabilidade técnica, a ART ou o RRT, que cumpriu as regras de acessibilidade. Essa exigência vem do decreto que regulamenta as leis de acessibilidade, o Decreto 5.296, de 2004."
+   - _tela:_ **cartão de lei** "Decreto 5.296/2004" carimbando uma ART.
+3. **parcelamento**
+   - "Parcelar o solo: loteamento abre ruas novas; desmembramento divide a área aproveitando as ruas que já existem; remembramento junta lotes num só."
+   - _tela:_ **tabela comparativa** em planta: área com ruas novas × área dividida na rua existente × dois lotes virando um.
+4. **circuito**
+   - "Resistências em série se somam. Em paralelo, a equivalente fica menor que a menor delas; para duas iguais, é a metade. Com a resistência total, a corrente sai da lei de Ohm: tensão dividida pela resistência."
+   - _tela:_ **fluxograma** de circuito: série (soma) e paralelo (produto sobre soma), com I = V ÷ R.
+5. **empresa**
+   - "Microempresa fatura até 360 mil reais por ano. Empresa de pequeno porte, acima disso e até 4 milhões e 800 mil."
+   - _tela:_ **contador** em régua de faturamento anual com as duas faixas.
+6. **antivirus-fogo**
+   - "Falso positivo é o antivírus acusar um programa legítimo como ameaça. E as classes de fogo são A, B, C, D e K: não existe classe para material radioativo."
+   - _tela:_ **pergunta-relâmpago**: cinco letras de classe de fogo e uma intrusa piscando.
+
+**Resumo:** "ART declara acessibilidade" · "Loteamento abre rua; desmembramento não" · "Série soma; paralelo diminui" · "ME: até R$ 360 mil".
+
+> 🎯 Questões-alvo: 73eab5fc-fdb4-5909-8941-f9dcedd3ea7c, 5e84715b-711c-55e7-8f58-f565433a7b02, 7f6024c3-8640-5223-8ae7-7812ae956836, 41abed2e-abf4-5482-8a21-aae0b53006dd, b159b37f-601a-557d-b737-06c501143e91, 8a63a188-f5e1-59a2-a4ac-2124ac010517
+> ⚖️ Decreto 5.296/2004, art. 11, § 2º; Lei 6.766/1979, art. 2º, §§ 1º e 2º (loteamento e desmembramento; remembramento é definido nas leis municipais); LC 123/2006, art. 3º, I e II. Fonte: planalto.gov.br.
+> A questão do circuito depende de imagem: o vídeo ensina o método sem os valores dela.
+
+---
+
+## VA-1790 · Pontos que mais caem: ferramentas e manutenção predial (1)
+`pontos-ferramentas-manutencao-predial-1` · Ferramentas e manutenção predial · 6 questões · fila n.º 913 · Operacional (laranja)
+<!-- fila n=913 -->
+
+1. **abertura**
+   - "Manômetro, ancinho, martelete, alicates, paquímetros e limas. Seis ferramentas, seis usos."
+   - _tela:_ painel de oficina com seis silhuetas que se preenchem.
+2. **diagnostico**
+   - "Cada medição tem seu instrumento: manômetro mede a pressão real do óleo; vacuômetro, o vácuo da admissão; compressímetro, a compressão do cilindro."
+   - _tela:_ **tabela comparativa**: instrumento × o que mede, com os mostradores girando.
+3. **ancinho**
+   - "O ancinho, ou rastelo, junta folhas soltas e grama cortada no jardim."
+   - _tela:_ ancinho puxando folhas num gramado.
+4. **demolicao**
+   - "Para quebrar calçada, furar asfalto ou remover concreto, o equipamento é o martelete demolidor. Esmerilhadeira corta e desbasta; betoneira mistura."
+   - _tela:_ **classificação em caixas**: quebrar (martelete) × cortar (esmerilhadeira) × misturar (betoneira).
+5. **alicates**
+   - "O alicate de pressão trava na peça, com regulagem da abertura e mordente com ranhuras: segura como uma pequena morsa. O universal corta, segura e dobra; o de bico alcança lugar apertado."
+   - _tela:_ três alicates abrindo e fechando, com o de pressão travando numa porca.
+6. **paquimetro-lima**
+   - "O paquímetro de bico móvel mede peças cônicas e com rebaixos. E a lima triangular é a que afia os dentes do serrote."
+   - _tela:_ **pergunta-relâmpago**: corte das limas chata, meia-cana, redonda, quadrada e triangular; "qual afia o serrote?".
+
+**Resumo:** "Manômetro: pressão do óleo" · "Martelete demole" · "Pressão: trava como morsa" · "Triangular afia serrote".
+
+> 🎯 Questões-alvo: 28d1dc63-dc88-5e5b-accc-c5f80fbca135, 7f45437d-fd66-5509-bee7-cfd7034967b5, 1a1e409a-baca-5668-b4ba-c2951d5f4836, ffded9c0-244b-5a7b-8eb8-755b57ea2ed1, 52cdf3f6-a245-5410-8c0b-721c3554f665, 60ac694a-3ce1-59e0-ad7f-21ad9cb49175
+> ⚖️ Conteúdo técnico, sem norma.
