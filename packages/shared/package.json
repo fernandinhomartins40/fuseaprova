@@ -19,6 +19,11 @@
       "@fuse/source": "./src/editais/palmital2026/index.ts",
       "types": "./dist/editais/palmital2026/index.d.ts",
       "default": "./dist/editais/palmital2026/index.js"
+    },
+    "./editais": {
+      "@fuse/source": "./src/editais/index.ts",
+      "types": "./dist/editais/index.d.ts",
+      "default": "./dist/editais/index.js"
     }
   },
   "scripts": {

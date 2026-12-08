@@ -1,14 +1,29 @@
 import { describe, expect, it } from 'vitest';
 import {
-  areasDoAssuntoAutoral,
-  ArquivoAutoral,
-  ASSUNTOS_AUTORAIS_PALMITAL,
-  assuntoForaDoCargoPalmital,
-  cargosDivergentes,
-  codigoDoCargoPalmital,
-} from './autorais.js';
+  areasDoAssuntoAutoralNo,
+  arquivoAutoralDo,
+  assuntoForaDoCargo,
+  cargosDivergentesNo,
+  codigoDoCargo,
+  numeroDaAlternativa,
+  ordenarAlternativas,
+  type AssuntoAutoral,
+} from '../pacote.js';
+import { ASSUNTOS_AUTORAIS_PALMITAL } from './autorais.js';
 import { CARGOS_PALMITAL } from './cargos.js';
-import { numeroDaAlternativa, ordenarAlternativas } from './autorais.js';
+import { PACOTE_PALMITAL_2026 as P } from './pacote.js';
+
+const codigoDoCargoPalmital = (nome: string) => codigoDoCargo(P, nome);
+// Palmital não tem prova da FAU no banco: nenhuma questão de lei municipal é do município (D53).
+const assuntoForaDoCargoPalmital = (
+  a: { disciplina: string; slug: string; visiveis: number },
+  codigo: number | null,
+  minimo: number,
+) => assuntoForaDoCargo(P, [P], { ...a, doMunicipio: 0 }, codigo, minimo);
+const areasDoAssuntoAutoral = (a: AssuntoAutoral) => areasDoAssuntoAutoralNo(P, a);
+const ArquivoAutoral = arquivoAutoralDo(P);
+const cargosDivergentes = (a: Parameters<typeof cargosDivergentesNo>[1]) =>
+  cargosDivergentesNo(P, a);
 
 const R = ASSUNTOS_AUTORAIS_PALMITAL;
 const fora = (chave: string, codigo: number | null, visiveis = 10) =>

@@ -2,3 +2,4 @@
 export * from './cargos.js';
 export * from './cargosApp.js';
 export * from './autorais.js';
+export * from './pacote.js';

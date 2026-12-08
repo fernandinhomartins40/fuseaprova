@@ -10,7 +10,7 @@ import type {
   Escolaridade as EscolaridadeCargo,
   SlugDisciplina,
 } from '../../dominio.js';
-import { profissaoDoNomeDeCargo, type Profissao } from '../../profissoes.js';
+import type { Profissao } from '../../profissoes.js';
 import {
   CARGOS_PALMITAL,
   CONHECIMENTOS_COMUNS,
@@ -146,18 +146,6 @@ export const PROFISSOES_DO_CARGO_PALMITAL: Readonly<Record<number, readonly Prof
   409: VIGIA,
   410: VIGIA,
 };
-
-/**
- * Profissões de um cargo do app pelo nome: as do edital de Palmital ou, num cargo genérico (antes
- * do edital, como "Médico" ou "Professor"), a do próprio nome. Sem profissão, o cargo fica com a
- * área inteira, como antes da D46.
- */
-export function profissoesDoCargo(nome: string): readonly Profissao[] {
-  const doEdital = CARGOS_PALMITAL.find((c) => c.nome === nome);
-  if (doEdital) return PROFISSOES_DO_CARGO_PALMITAL[doEdital.codigo] ?? [];
-  const pelaRegra = profissaoDoNomeDeCargo(nome);
-  return pelaRegra ? [pelaRegra] : [];
-}
 
 /** Cargos de nível médio que exigem curso técnico (Anexo I). */
 const COM_CURSO_TECNICO = new Set([302, 307, 308, 309]);

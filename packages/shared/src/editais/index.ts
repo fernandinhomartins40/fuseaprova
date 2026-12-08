@@ -1,0 +1,15 @@
+/**
+ * D53: registro dos editais. Concurso novo = uma pasta `editais/<concurso>/` com o `PacoteEdital`
+ * e uma linha aqui (passo a passo em docs/NOVO-CONCURSO.md).
+ */
+import type { PacoteEdital } from './pacote.js';
+import { PACOTE_PALMITAL_2026 } from './palmital2026/pacote.js';
+
+export * from './pacote.js';
+
+export const EDITAIS: readonly PacoteEdital[] = [PACOTE_PALMITAL_2026];
+
+/** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */
+export function pacoteDoConcurso(slug: string | null | undefined): PacoteEdital | null {
+  return EDITAIS.find((p) => p.slug === slug) ?? null;
+}

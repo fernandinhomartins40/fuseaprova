@@ -6,8 +6,11 @@ import {
   cargosAppPalmital,
   distribuicaoDoNivel,
   PROFISSOES_DO_CARGO_PALMITAL,
-  profissoesDoCargo,
 } from './cargosApp.js';
+import { profissoesDoCargoNo } from '../pacote.js';
+import { PACOTE_PALMITAL_2026 } from './pacote.js';
+
+const profissoesDoCargo = (nome: string) => profissoesDoCargoNo(PACOTE_PALMITAL_2026, nome);
 import { CARGOS_PALMITAL } from './cargos.js';
 
 const cargos = cargosAppPalmital();

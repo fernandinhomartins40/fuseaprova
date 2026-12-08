@@ -1009,3 +1009,347 @@ Saúde da criança · 5 questões · fila nº 781
 **Questões-alvo:** 04fae970-2ae4-5b5f-a249-2c945184c33b · 8b36e098-b1da-5ae7-b93e-6ed422c10985 · d69f4d8a-92cd-59b7-a42c-30ddd495cb84
 
 > Fonte: Caderno de Atenção Básica 32 (pré-natal de baixo risco) e 33 (saúde da criança) (bvsms.saude.gov.br); ECA, Lei 8.069/1990, art. 2º (planalto.gov.br/ccivil_03/leis/l8069.htm).
+
+---
+
+## VA-1031 · Deveres do farmacêutico no Código de Ética
+`deveres-farmaceutico-codigo-etica`
+<!-- fila n=782 -->
+Ética profissional na saúde · 11 questões · fila nº 782
+
+1. **codigo**
+   - "O Código de Ética da Profissão Farmacêutica é uma resolução do Conselho Federal de Farmácia. Atenção à versão: a de 2014 foi revogada, e hoje vale a Resolução 724, de 2022."
+   - _tela:_ [linha do tempo] 596/2014 → 711/2021 → 724/2022, só a última acesa.
+2. **centro**
+   - "O centro de tudo é o paciente. O farmacêutico deve agir em favor da vida e da saúde, com o medicamento certo, de qualidade, seguro e eficaz."
+   - _tela:_ [classificação em caixas] paciente no meio e quatro selos: qualidade, segurança, eficácia, informação.
+3. **recusar**
+   - "Ele deve recusar fazer algo contra a ética ou a lei, mesmo que o chefe mande. Ordem superior não tira a responsabilidade."
+   - _tela:_ [cartão de lei] ordem de serviço carimbada "recusado" com uma balança ao lado.
+4. **informar**
+   - "Deve informar o paciente sobre o uso correto do remédio, e não omitir informação para controlá-lo. E guarda sigilo sobre o que soube no trabalho."
+   - _tela:_ [tabela comparativa] informar × sigilo: balão de fala aberto para o paciente, cadeado para terceiros.
+5. **registro**
+   - "Os registros e documentos do que ele fez são dever dele, em qualquer vínculo, público ou privado. Isso vale também nos outros códigos da saúde, como o da odontologia."
+   - _tela:_ [classificação em caixas] prontuário com dois crachás: "serviço público" e "privado", ambos ligados ao profissional.
+6. **publicidade**
+   - "Na propaganda, nada de se comparar com colegas, prometer resultado ou expor paciente. E ele deve acompanhar o que a farmácia onde trabalha publica nas redes."
+   - _tela:_ [classificação em caixas] três anúncios riscados e um celular com uma lupa.
+7. **pergunta**
+   - "Pergunta-relâmpago: o gerente manda dispensar um remédio controlado sem receita. O que o código manda fazer?"
+   - _tela:_ [pergunta-relâmpago] a ordem de serviço pisca.
+
+**Resumo:** "Código atual: Resolução CFF 724/2022" · "Recusa ordem antiética" · "Informa, guarda sigilo, registra".
+
+**Questões-alvo:** 14098cc4-2746-50bf-9c0f-75a9d4344f14 · 1e823c25-fa4c-527d-90f0-68fee7af0e70 · 4004400c-0cc5-595e-b496-07327d6b5dda
+
+> Fonte: Resolução CFF 724/2022, Anexo (Código de Ética), art. 14 (deveres) (admin.cff.org.br); a 711/2021 revogou a 596/2014 e a 724/2022 revogou a 711/2021. **Norma mudou:** questões que citam a 596/2014 usam a numeração antiga dos artigos. ⚖️ Conferir no texto da 724 a redação exata de cada dever antes de pôr na tela.
+
+---
+
+## VA-1032 · Ciclo de vida do Aedes aegypti
+`ciclo-vida-aedes-aegypti`
+<!-- fila n=783 -->
+Doenças transmissíveis · 16 questões · fila nº 783
+
+1. **quatro**
+   - "O Aedes aegypti passa por quatro fases: ovo, larva, pupa e adulto. As três primeiras são na água; só o adulto voa."
+   - _tela:_ [fluxograma] ciclo circular com quatro desenhos e uma linha d'água cortando os três primeiros.
+2. **ovo**
+   - "A fêmea põe os ovos na parede do recipiente, logo acima da água. Seco, o ovo aguenta mais de um ano. Choveu, encheu, ele eclode."
+   - _tela:_ [contador] ovos grudados na parede de um pneu; um calendário passa 12 meses; a água sobe e eles se abrem.
+3. **larva**
+   - "A larva vive na água parada, come matéria orgânica e cresce em quatro estágios. Depois vira pupa, que não come. Do ovo ao adulto leva cerca de uma semana a dez dias."
+   - _tela:_ [linha do tempo] régua de 10 dias com larva e pupa se movendo.
+4. **adulto**
+   - "O adulto vive em média um mês. Só a fêmea pica, porque precisa de sangue para amadurecer os ovos. Pica de dia e repousa dentro de casa, em lugar escuro: atrás de cortina, embaixo da cama."
+   - _tela:_ [classificação em caixas] mosquito com patas listradas de branco; um sol e o interior de um quarto.
+5. **virus**
+   - "Ela se infecta picando alguém na fase de viremia. Depois de uns dias, o vírus chega à saliva, e aí ela transmite pelo resto da vida. Pode até passar o vírus para os ovos: é a transmissão transovariana."
+   - _tela:_ [fluxograma] pessoa doente → mosquito → período de espera → pessoa sadia; uma seta extra vai do mosquito aos ovos.
+6. **outros**
+   - "Outras espécies também importam, como o Aedes albopictus e, na mata, o Aedes scapularis, que vive mais fora das casas."
+   - _tela:_ [tabela comparativa] aegypti × outras espécies: "dentro de casa" × "quintal e mata".
+7. **pergunta**
+   - "Pergunta-relâmpago: o mosquito acabou de picar uma pessoa com dengue. Ele já transmite na próxima picada?"
+   - _tela:_ [pergunta-relâmpago] relógio de areia sobre o mosquito.
+
+**Resumo:** "Ovo → larva → pupa → adulto" · "Ovo seco resiste mais de um ano" · "Fêmea pica de dia" · "Transmite após alguns dias, pela vida toda".
+
+**Questões-alvo:** 18a6dcd6-617a-59ad-96e1-dd3680ffd138 · 1c05a615-e5ed-5e24-9a8a-b2cf493eb0d6 · 5a5e556f-b0f4-5cdc-b400-e9004523cb27
+
+> Fonte: MS/Funasa, *Dengue: instruções para pessoal de combate ao vetor – manual de normas técnicas*, 2001 (bvsms.saude.gov.br/bvs/publicacoes/funasa/man_dengue.pdf); *Diretrizes Nacionais para a Prevenção e Controle de Epidemias de Dengue* (MS, 2009). ⚖️ Período de incubação extrínseco: conferir (8 a 12 dias nas fontes do MS).
+
+---
+
+## VA-1033 · Audiometria tonal: via aérea, via óssea e o gap
+`audiometria-tonal-via-aerea-via-ossea`
+<!-- fila n=786 -->
+Fonoaudiologia · 11 questões · fila nº 786
+
+1. **limiar**
+   - "A audiometria tonal procura o limiar: o som mais fraco que a pessoa ouve em cada frequência."
+   - _tela:_ [contador] audiograma vazio; um ponto desce até onde o som some.
+2. **caminho**
+   - "O som chega à cóclea por dois caminhos. Pela via aérea, com fone, passando pela orelha externa e média. Pela via óssea, com vibrador no osso atrás da orelha, indo direto à cóclea."
+   - _tela:_ [fluxograma] dois trajetos: fone → conduto → tímpano → cóclea; vibrador → osso → cóclea.
+3. **corti**
+   - "Na cóclea fica o órgão de Corti, com as células ciliadas internas e externas, que transformam vibração em sinal para o nervo."
+   - _tela:_ [cartão de lei] cóclea em corte com o órgão de Corti destacado.
+4. **gap**
+   - "Gap é a diferença entre as duas vias. Se a aérea está pior que a óssea por mais de 10 decibéis, o problema está no caminho, na orelha externa ou média."
+   - _tela:_ [contador] duas linhas no audiograma e uma régua medindo o espaço entre elas.
+5. **tipos**
+   - "Daí os tipos de perda. Condutiva: aérea ruim, óssea boa, com gap. Neurossensorial: as duas ruins e juntas, sem gap. Mista: as duas ruins e ainda com gap."
+   - _tela:_ [tabela comparativa] três mini-audiogramas lado a lado.
+6. **ossea**
+   - "Por isso, quando a via aérea sai alterada, é obrigatório pesquisar a óssea. Sem ela não dá para dizer o tipo."
+   - _tela:_ [fluxograma] via aérea alterada → seta obrigatória → via óssea.
+7. **pergunta**
+   - "Pergunta-relâmpago: via óssea normal, via aérea em 45 decibéis. Que tipo de perda o desenho sugere?"
+   - _tela:_ [pergunta-relâmpago] audiograma com as duas linhas afastadas pisca.
+
+**Resumo:** "Aérea: caminho todo · Óssea: direto à cóclea" · "Gap > 10 dB = condutiva" · "Sem gap = neurossensorial".
+
+**Questões-alvo:** 03e089a8-714b-5e3d-ba6c-9016b889a075 · 73d75721-30b5-52d8-82aa-43408277f574 · 944e8414-5e07-5873-9cba-68d986c4210c
+
+> Fonte: Conselho Federal de Fonoaudiologia, *Guia de orientação na avaliação audiológica*, vol. 1, 2020 (fonoaudiologia.org.br). ⚖️ Conferir no guia a regra de quando a via óssea é obrigatória.
+
+---
+
+## VA-1034 · SUS: doutrina, organização e comando único
+`caracteristicas-doutrina-principios-sus`
+<!-- fila n=789 -->
+SUS: princípios e diretrizes · 8 questões · fila nº 789
+
+1. **o-que**
+   - "O Sistema Único de Saúde é o conjunto de ações e serviços públicos de saúde da União, dos estados e dos municípios. A iniciativa privada pode entrar de forma complementar."
+   - _tela:_ [pirâmide] três camadas: União, estados, municípios, com uma faixa lateral "privado complementar".
+2. **doutrina**
+   - "Os princípios doutrinários são a alma do SUS: universalidade, todo mundo tem direito; integralidade, cuidar da pessoa inteira, da prevenção à reabilitação; e equidade, dar mais a quem precisa mais."
+   - _tela:_ [classificação em caixas] três caixas com ícones de multidão, corpo inteiro e balança desigual.
+3. **organizacao**
+   - "Os organizativos dizem como montar o sistema: descentralização, regionalização e hierarquização, e participação da comunidade."
+   - _tela:_ [classificação em caixas] mais três caixas com mapa, escada e microfone.
+4. **comando**
+   - "A descentralização tem direção única em cada esfera, o comando único. Na União manda o Ministério da Saúde; no estado, a secretaria estadual; no município, a municipal."
+   - _tela:_ [fluxograma] três crachás: Ministro, Secretário Estadual, Secretário Municipal, cada um sobre seu nível.
+5. **comissoes**
+   - "E como os gestores conversam? Em duas comissões. A tripartite, a CIT, junta União, estados e municípios. A bipartite, a CIB, junta estado e municípios."
+   - _tela:_ [tabela comparativa] CIT × CIB: três cadeiras × duas cadeiras.
+6. **pergunta**
+   - "Pergunta-relâmpago: tratar diferente os desiguais para chegar à justiça é qual princípio?"
+   - _tela:_ [pergunta-relâmpago] a balança desigual pisca.
+
+**Resumo:** "Doutrina: universalidade, integralidade, equidade" · "Organização: descentralização, regionalização, participação" · "Comando único · CIT e CIB".
+
+**Questões-alvo:** ef11c9fa-9d67-5c15-9398-bc448b600281 · c85486a5-7305-5ad4-925f-1b66c380016e · 25819a12-e804-56ba-9666-a4aa754bc48e
+
+> Fonte: CF/1988, art. 198; Lei 8.080/1990, arts. 4º, 7º, 9º e 14-A (planalto.gov.br/ccivil_03/leis/l8080.htm). A equidade é doutrina na literatura do MS (*ABC do SUS*, 1990), não palavra da lei.
+
+---
+
+## VA-1035 · Conselhos e conferências de saúde: o princípio da participação
+`conselhos-conferencias-saude-principio`
+<!-- fila n=791 -->
+SUS: princípios e diretrizes · 8 questões · fila nº 791
+
+1. **principio**
+   - "Conselhos e conferências são o jeito de pôr em prática um princípio do SUS: a participação da comunidade. Quem regula isso é a Lei 8.142, de 1990."
+   - _tela:_ [cartão de lei] "Lei 8.142/1990 · participação da comunidade" com um microfone.
+2. **conferencia**
+   - "A conferência de saúde acontece a cada quatro anos, com vários segmentos da sociedade. Ela avalia a situação e propõe diretrizes."
+   - _tela:_ [linha do tempo] marcos a cada 4 anos, com um auditório cheio.
+3. **conselho**
+   - "O conselho de saúde é permanente e deliberativo. Ele formula estratégias e controla a execução da política, inclusive o dinheiro. As decisões são homologadas pelo chefe do poder."
+   - _tela:_ [tabela comparativa] conferência × conselho: "a cada 4 anos, propõe" × "permanente, delibera e fiscaliza".
+4. **paridade**
+   - "Nos dois, a representação dos usuários é paritária com o conjunto dos outros segmentos: metade são usuários; a outra metade divide trabalhadores, gestores e prestadores."
+   - _tela:_ [contador] gráfico de pizza: 50% usuários; a outra metade dividida em três.
+5. **dinheiro**
+   - "A mesma lei trata do repasse automático do Fundo Nacional de Saúde. Para receber, o ente precisa ter fundo, conselho, plano e relatório de gestão."
+   - _tela:_ [fluxograma] Fundo Nacional → moeda → município, com quatro requisitos como cadeados.
+6. **informacao**
+   - "E o direito de saber? O acesso à informação pública, inclusive sobre o SUS, é garantido pela Lei de Acesso à Informação, a 12.527 de 2011."
+   - _tela:_ [cartão de lei] "Lei 12.527/2011 · acesso à informação".
+7. **pergunta**
+   - "Pergunta-relâmpago: o conselho é paritário entre usuários e quem?"
+   - _tela:_ [pergunta-relâmpago] a pizza pisca na metade dos usuários.
+
+**Resumo:** "Conferência: 4 em 4 anos, propõe" · "Conselho: permanente, deliberativo" · "Usuários = 50%".
+
+**Questões-alvo:** cd0df8f6-d244-517b-a994-45a74f608f6e · 84e58a70-9412-53e7-9ebe-946f00588bfb · 86542f6f-433b-5ecc-a419-40639ad0d294
+
+> Fonte: Lei 8.142/1990, arts. 1º a 4º (planalto.gov.br/ccivil_03/leis/l8142.htm); Resolução CNS 453/2012 (composição dos conselhos); Lei 12.527/2011.
+
+---
+
+## VA-1036 · Lesão por pressão: como prevenir
+`recomendacoes-prevencao-lesao-pressao`
+<!-- fila n=793 -->
+Procedimentos de enfermagem · 8 questões · fila nº 793
+
+1. **causa**
+   - "Lesão por pressão nasce quando a pele e o tecido ficam espremidos entre o osso e a cama, ou a cadeira, por tempo demais. Sem sangue, o tecido morre."
+   - _tela:_ [fluxograma] corte de pele entre um osso e o colchão, com o sangue parando.
+2. **estagios**
+   - "Os estágios são escritos com algarismos arábicos: estágio 1, 2, 3 e 4. Além deles, há a lesão não classificável, a tissular profunda e as ligadas a dispositivos e a mucosas."
+   - _tela:_ [pirâmide] quatro degraus numerados 1 a 4 e três etiquetas ao lado.
+3. **profunda**
+   - "A tissular profunda engana: a pele pode estar intacta, mas vermelho-escura, roxa ou com bolha de sangue. O estrago começa por dentro, junto ao osso."
+   - _tela:_ [cartão de lei] mancha roxa na pele, com a lesão maior desenhada embaixo.
+4. **risco**
+   - "A prevenção começa avaliando o risco, com a escala de Braden, e olhando a pele todo dia, principalmente sobre os ossos: sacro, calcanhar, quadril."
+   - _tela:_ [classificação em caixas] contorno de corpo com o sacro e os calcanhares piscando.
+5. **medidas**
+   - "Depois: mudança de decúbito, em geral a cada duas horas; colchão adequado; pele limpa e seca; boa nutrição e hidratação; e nunca massagear a pele vermelha sobre o osso."
+   - _tela:_ [fluxograma] relógio de 2 horas girando o paciente; ícones de colchão, toalha, prato e um "massagem" riscado.
+6. **cisalhamento**
+   - "Cuidado ao puxar o paciente na cama: o arrasto causa cisalhamento, que rasga por dentro. Use o lençol móvel para levantar, não arrastar."
+   - _tela:_ [tabela comparativa] arrastar × levantar com lençol.
+7. **pergunta**
+   - "Pergunta-relâmpago: a pele está vermelha sobre o sacro. Massagear ajuda?"
+   - _tela:_ [pergunta-relâmpago] mão sobre a pele com um interrogação.
+
+**Resumo:** "Estágios 1 a 4, em números arábicos" · "Braden e pele todo dia" · "Mudar decúbito, não massagear".
+
+**Questões-alvo:** 206372f8-d0b4-5f49-983a-71aa377b0ea3 · 36381fd2-77cc-5260-acf4-d479b9727cd1 · 64486fc1-9067-5868-b67d-1030d77644a9
+
+> Fonte: Anvisa, Nota Técnica GVIMS/GGTES 03/2017, *Práticas seguras para prevenção de lesão por pressão* (gov.br/anvisa); NPIAP, classificação de 2016; Protocolo de prevenção de úlcera por pressão do Programa Nacional de Segurança do Paciente (MS/Anvisa/Fiocruz, 2013). ⚖️ Conferir se a nota técnica foi atualizada.
+
+---
+
+## VA-1037 · Músculos da laringe: quem abre, quem fecha e quem estica
+`abrir-fechar-glote-musculos-laringe`
+<!-- fila n=810 -->
+Fonoaudiologia · 10 questões · fila nº 810
+
+1. **glote**
+   - "A glote é o espaço entre as pregas vocais. Para respirar, ela abre. Para falar, ela fecha e as pregas vibram."
+   - _tela:_ [tabela comparativa] vista de cima da laringe: glote aberta × fechada.
+2. **abre**
+   - "Só um músculo abre a glote: o cricoaritenóideo posterior, o CAP. É o único abdutor."
+   - _tela:_ [classificação em caixas] caixa "abre" com um só músculo dentro.
+3. **fecha**
+   - "Para fechar, entram os adutores: o cricoaritenóideo lateral, o CAL, e o interaritenóideo, chamado também de aritenóideo. O tireoaritenóideo ajuda a fechar e forma o corpo da prega."
+   - _tela:_ [classificação em caixas] caixa "fecha" recebendo CAL, aritenóideo e, menor, o tireoaritenóideo.
+4. **agudo**
+   - "E o agudo? Quem estica e alonga as pregas é o cricotireóideo. Contraiu, a voz sobe."
+   - _tela:_ [contador] prega se alongando e uma nota musical subindo.
+5. **fendas**
+   - "Quando o fechamento falha, sobra uma fenda. O formato conta a causa: a triangular médio-posterior aparece com tensão excessiva da musculatura; a em ampulheta, com lesões no meio das pregas, como nódulos."
+   - _tela:_ [tabela comparativa] desenhos das fendas triangular, ampulheta e paralela.
+6. **pergunta**
+   - "Pergunta-relâmpago: qual é o único músculo que abre a glote?"
+   - _tela:_ [pergunta-relâmpago] caixa "abre" pisca.
+
+**Resumo:** "Abre: só o CAP" · "Fecha: CAL e aritenóideo" · "Agudo: cricotireóideo".
+
+**Questões-alvo:** 650d0a6e-0bbc-572c-ac6a-9a5aeb11b7e4 · 4035fa8d-bdbe-5811-a4b3-6e18caa957a5 · 4a93cc17-ca86-5c85-a69d-5fe4b4d8f857
+
+> Fonte: Behlau (org.), *Voz: o livro do especialista*, vol. 1 (anatomia e fendas glóticas); Netter, *Atlas de Anatomia Humana*. Tema clínico, sem norma oficial.
+
+---
+
+## VA-1038 · As fases da deglutição e o que observar
+`alteracoes-fases-mastigacao`
+<!-- fila n=811 -->
+Fonoaudiologia · 10 questões · fila nº 811
+
+1. **fases**
+   - "Engolir parece um gesto só, mas é dividido em fases. Os livros contam quatro ou cinco, conforme incluam ou não a fase antecipatória."
+   - _tela:_ [linha do tempo] trilho com cinco estações, a primeira em cinza claro.
+2. **antecipatoria**
+   - "A antecipatória acontece antes de pôr na boca: ver, cheirar e preparar o corpo para comer."
+   - _tela:_ [linha do tempo] primeira estação com um prato e um nariz.
+3. **preparatoria**
+   - "Na oral preparatória, a pessoa mastiga, mistura com a saliva e forma o bolo em cima da língua. É consciente e voluntária."
+   - _tela:_ [linha do tempo] segunda estação com dentes e um bolo se formando.
+4. **oral**
+   - "Na oral propriamente dita, a língua empurra o bolo para trás, até a garganta. Ainda é voluntária."
+   - _tela:_ [linha do tempo] terceira estação, língua como uma onda.
+5. **faringea**
+   - "A faríngea é reflexa: o palato fecha o nariz, a laringe sobe, a epiglote tampa a via aérea e o bolo desce. A esofágica leva o bolo até o estômago com ondas. As duas são involuntárias."
+   - _tela:_ [fluxograma] palato fecha → laringe sobe → epiglote baixa → esôfago.
+6. **avaliar**
+   - "Na avaliação, teste mais de uma consistência, observe o fechamento dos lábios e a tosse, e ouça a voz depois de engolir. Voz molhada sugere resto de alimento perto das pregas vocais."
+   - _tela:_ [classificação em caixas] copos de líquido, pastoso e sólido; uma onda sonora com gotas.
+7. **pergunta**
+   - "Pergunta-relâmpago: a mastigação acontece em qual fase?"
+   - _tela:_ [pergunta-relâmpago] as estações piscam.
+
+**Resumo:** "Antecipatória → oral preparatória → oral → faríngea → esofágica" · "Oral: voluntária · faríngea e esofágica: reflexas" · "Voz molhada é alerta".
+
+**Questões-alvo:** 61743908-f05b-5faa-8352-f3692eab2e64 · 6bfc592f-60fa-5daa-94a4-3e31ea0830f4 · c9b5c2b6-afa4-5518-b96c-15f1bce4f9c7
+
+> Fonte: Logemann, *Evaluation and Treatment of Swallowing Disorders*; Furkim e Santini, *Disfagias orofaríngeas*. Tema clínico, sem norma oficial. O slug fala em mastigação, mas as questões cobram as fases da deglutição.
+
+---
+
+## VA-1039 · Higiene vocal: o que ajuda e o que prejudica a voz
+`higiene-vocal-habitos-ajudam-prejudicam`
+<!-- fila n=812 -->
+Fonoaudiologia · 10 questões · fila nº 812
+
+1. **o-que**
+   - "Higiene vocal é o conjunto de hábitos que protegem a voz. Vale para todo mundo, e mais ainda para quem fala o dia todo."
+   - _tela:_ [classificação em caixas] duas colunas vazias: "ajuda" e "prejudica".
+2. **agua**
+   - "A campeã é a hidratação. Beber água em pequenos goles ao longo do dia, umidificar o ambiente e fazer inalação com vapor mantêm a mucosa das pregas lisa."
+   - _tela:_ [classificação em caixas] copo d'água, umidificador e vapor caem em "ajuda".
+3. **pigarro**
+   - "O pigarro parece limpar, mas bate uma prega contra a outra e machuca. Melhor engolir em seco ou tomar um gole d'água."
+   - _tela:_ [classificação em caixas] ícone de garganta raspando cai em "prejudica".
+4. **sussurro**
+   - "Sussurrar também não é repouso: força a laringe. E gritar, falar em cima de barulho ou falar durante exercício físico pesado sobrecarregam a voz."
+   - _tela:_ [classificação em caixas] sussurro, grito e esteira caem em "prejudica".
+5. **mascarar**
+   - "Spray, pastilha e descongestionante sem orientação só mascaram o sintoma, e o descongestionante ainda resseca. Fumo e bebida destilada irritam e ressecam a mucosa."
+   - _tela:_ [classificação em caixas] spray, pastilha, cigarro e copo de destilado caem em "prejudica".
+6. **leite**
+   - "Leite e derivados antes de usar a voz podem engrossar a secreção em algumas pessoas. A orientação é observar o próprio corpo."
+   - _tela:_ [cartão de lei] copo de leite com um ponto de atenção amarelo.
+7. **pergunta**
+   - "Pergunta-relâmpago: uma pessoa rouca resolve só cochichar o dia todo. Isso é repouso vocal?"
+   - _tela:_ [pergunta-relâmpago] o ícone do sussurro balança.
+
+**Resumo:** "Ajuda: água, umidade, vapor" · "Prejudica: pigarro, sussurro, grito, fumo, spray por conta própria".
+
+**Questões-alvo:** 9e577873-4852-5fc1-b35d-43a6de4a42b7 · 0811e0ad-48a0-5d7e-abdd-4cc6b1deebc6 · 1e7a31d2-36ee-5630-9af8-07ce4a5ada9a
+
+> Fonte: Behlau e Pontes, *Higiene vocal: cuidando da voz*; MS, *Distúrbio de voz relacionado ao trabalho – DVRT* (Saúde do Trabalhador, 2018, bvsms.saude.gov.br). Tema clínico.
+
+---
+
+## VA-1040 · Músculos que abrem e fecham a mandíbula
+`musculos-abrem-fecham-mandibula`
+<!-- fila n=814 -->
+Fonoaudiologia · 10 questões · fila nº 814
+
+1. **movimentos**
+   - "A mandíbula faz cinco movimentos: abrir, fechar, ir para a frente, voltar e ir para os lados. Cada um tem seus músculos."
+   - _tela:_ [classificação em caixas] crânio de perfil com cinco setas em volta da mandíbula.
+2. **fecham**
+   - "Os que fecham, ou elevam, são três: masseter, temporal e pterigóideo medial. São os músculos fortes da mordida."
+   - _tela:_ [classificação em caixas] caixa "fecha" com masseter, temporal e pterigóideo medial acendendo no crânio.
+3. **abrem**
+   - "Os que abrem, ou abaixam: o pterigóideo lateral, que também leva a mandíbula para a frente e para o lado, e os músculos abaixo do queixo, os supra-hióideos, como o digástrico."
+   - _tela:_ [classificação em caixas] caixa "abre" com o pterigóideo lateral e o digástrico.
+4. **nervo**
+   - "Quem comanda os músculos da mastigação é o nervo trigêmeo, pelo ramo mandibular. Não é o nervo facial, que cuida da expressão do rosto."
+   - _tela:_ [tabela comparativa] trigêmeo × facial: "mastigar" × "expressão".
+5. **mastigar**
+   - "Na mastigação normal, a pessoa alterna os lados. No começo o movimento é mais vertical, para quebrar; com o alimento já triturado, ganha componente lateral, para moer."
+   - _tela:_ [contador] trajetória do queixo desenhando gotas verticais que se alargam para os lados.
+6. **dtm**
+   - "Quando a articulação ou esses músculos doem, falamos em disfunção temporomandibular, a DTM. A causa é multifatorial: o tratamento é em equipe, e primeiro se alivia a dor, depois se treina a função."
+   - _tela:_ [fluxograma] dor → alívio → reeducação da função, com ícones de dentista, fono e fisioterapeuta.
+7. **pergunta**
+   - "Pergunta-relâmpago: o masseter abre ou fecha a boca?"
+   - _tela:_ [pergunta-relâmpago] o masseter pisca no crânio.
+
+**Resumo:** "Fecham: masseter, temporal, pterigóideo medial" · "Abrem: pterigóideo lateral e supra-hióideos" · "Nervo: trigêmeo".
+
+**Questões-alvo:** 0113195e-16cb-5b11-9232-94b6f22dfb29 · f489ec2e-2b3b-5aac-b489-08eea27eccb9 · 0302057e-c27e-59c7-9be2-2a305c2ac830
+
+> Fonte: Douglas, *Fisiologia aplicada à Fonoaudiologia*; Bianchini, *Articulação temporomandibular: implicações, limitações e possibilidades fonoaudiológicas*. Tema clínico, sem norma oficial.
