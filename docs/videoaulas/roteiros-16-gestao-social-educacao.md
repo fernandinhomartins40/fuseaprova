@@ -1356,3 +1356,181 @@ Itens 301+ da [fila-videos.json](../plano-conteudo/fila-videos.json) das áreas 
 
 > Questões-alvo: 269998a9-f61d-5d0b-9ba5-82fb9bea51f9, a7cf9956-d227-51dd-9b41-9645c52e0e1d, 13b28401-9921-5c79-8692-a58bcef18e52, bedc7878-1502-5774-a344-acabc578e35f, f4ee5a1e-e0f2-5902-9a95-d0ecc191927b, c5fcd158-d967-5172-ab13-8c78fc6b16b9, 57d52b4c-cad3-5efb-b7ad-daedef909fab
 > Fonte: CF/1988, art. 37, caput e §1º; Lei 12.527/2011, arts. 3º e 8º (planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm); Lei 15.263/2025 (Política Nacional de Linguagem Simples); Kunsch, Planejamento de relações públicas na comunicação integrada. ⚖️ Conferir número e texto da lei da linguagem simples no planalto.gov.br.
+
+---
+
+## VA-2142 · Pontos que mais caem: juros, dívida ativa, contas de compensação e extraorçamentário
+`pontos-contabilidade-publica-5` · Contabilidade pública · 7 questões · lote 0
+<!-- fila n=519 -->
+
+1. **abertura**
+   - "Cinco pontos de contabilidade pública. Em cada um, pergunte duas coisas: mexe no orçamento? Mexe no patrimônio?"
+   - _tela:_ **tabela comparativa** fixa de duas colunas, "orçamentário" e "patrimonial", com uma luz que acende em cada coluna conforme a fala.
+2. **juros**
+   - "Pagar uma fatura atrasada com juros de mora: os juros são despesa orçamentária, porque precisam de empenho, e também variação patrimonial diminutiva, porque o patrimônio diminui."
+   - "Já a amortização de uma dívida é despesa orçamentária, mas no patrimônio é só troca: sai dinheiro e sai a dívida."
+   - _tela:_ **tabela comparativa**: linha "juros" acende as duas colunas; linha "amortização" acende só a orçamentária, com um sinal de "troca" na patrimonial.
+3. **enfoque-patrimonial**
+   - "No enfoque patrimonial vale a competência: a variação patrimonial aumentativa ou diminutiva entra quando o fato acontece. No orçamentário, a despesa é a empenhada no exercício."
+   - "Por isso o mesmo gasto pode aparecer em meses diferentes nos dois enfoques."
+   - _tela:_ **linha do tempo** de dois meses com dois marcadores diferentes para o mesmo gasto: "empenho" num mês e "VPD" no outro.
+4. **compensacao**
+   - "Atos potenciais, que ainda podem afetar o patrimônio, como contratos e convênios a executar, garantias dadas e bens de terceiros sob guarda, ficam nas contas de compensação."
+   - _tela:_ **cartão**: o balanço patrimonial com uma faixa extra embaixo, "contas de compensação", onde caem um contrato, um selo de garantia e uma caixa de terceiros.
+5. **divida-ativa**
+   - "Receber dívida ativa: o principal é receita orçamentária, mas no patrimônio é só troca, porque o crédito já estava registrado no ativo. Os juros e a multa cobrados junto são receita orçamentária e também aumentam o patrimônio."
+   - _tela:_ **fluxograma**: crédito inscrito no ativo → recebimento → caixa. Fala 1: seta de troca no principal. Fala 2: os encargos entram com um "+" verde na coluna patrimonial.
+6. **extraorcamentario**
+   - "Ingresso extraorçamentário é dinheiro que entra só de passagem: cauções, depósitos de terceiros, retenções e a ARO. Ele não está no orçamento e vai ser devolvido."
+   - "Na ARO, o ingresso e a devolução do principal são extraorçamentários; os juros, orçamentários."
+   - _tela:_ **classificação em caixas**: uma caixa "de passagem" com caução, depósito, retenção e ARO; uma seta de saída na mesma caixa. Fala 2: só os juros pulam para a caixa "orçamentário".
+
+**Resumo:** "Juros: orçamentário e patrimonial" · "Atos potenciais: contas de compensação" · "ARO: principal extra, juros dentro".
+
+> Questões-alvo: 5bec63d1-b098-522f-a7fb-091d0eb31a01, 66b9849a-cfb1-50f9-aed6-d03ba8e60e69, 75eb49ba-b82e-510d-8cdc-c879211e25dc, 590076f9-248f-5a6d-9901-28f4a09a9ae7, 7ab1f1b3-751a-503c-bd99-40cc746153da, 3845f7cc-f824-5199-bf62-110d1b214c94, 3d8c3f6b-15f7-58fc-915d-06f00fc27826
+> Fonte: Lei 4.320/1964, arts. 3º, 35, 39 e 105, §5º (planalto.gov.br/ccivil_03/leis/l4320.htm); MCASP, 11ª ed. (Tesouro Nacional), Partes I, III e V. ⚖️ Conferir a edição vigente do MCASP.
+
+---
+
+## VA-2143 · Pedagogia histórico-crítica e prática pedagógica
+`pedagogia-historico-critica-pratica-pedagogica` · Fundamentos da educação · 5 questões · lote 0
+<!-- fila n=522 -->
+
+1. **saviani**
+   - "A Pedagogia Histórico-Crítica foi criada por Dermeval Saviani. A ideia central: a escola existe para socializar o conhecimento sistematizado, a ciência, a arte, a filosofia, com quem mais precisa dele."
+   - "Esse saber é ferramenta de emancipação. Por isso a escola não é neutra e o professor não pode deixar a aprendizagem acontecer sozinha."
+   - _tela:_ **cartão**: um baú aberto com ciência, arte e filosofia passando para as mãos de alunos. Fala 2: os carimbos "neutralidade" e "espontaneísmo" são riscados.
+2. **pratica-mediacao**
+   - "Nessa visão, a prática pedagógica é mediação intencional entre o conhecimento sistematizado e a formação humana. Não é técnica neutra nem foco só em nota."
+   - _tela:_ **fluxograma**: conhecimento sistematizado → professor (mediador) → formação humana, com a palavra "intencional" sobre a seta.
+3. **curriculo-poder**
+   - "O currículo não é lista técnica. Analisar o currículo é perguntar quais conhecimentos são valorizados, legitimados ou deixados de fora, e por quê. Cultura, identidade e poder entram nessa conversa."
+   - _tela:_ **classificação em caixas**: três pilhas de livros, uma "valorizado", outra "legitimado", e uma no chão "excluído", com uma lupa de pergunta.
+4. **interdisciplinaridade**
+   - "Interdisciplinaridade é integrar os saberes sem apagar o que cada disciplina tem de próprio. Não elimina as disciplinas e não é só pôr conteúdos lado a lado."
+   - _tela:_ **tabela comparativa**: justaposição (blocos encostados) × integração (blocos encaixados, cada um com sua cor).
+5. **freire**
+   - "E Paulo Freire, Patrono da Educação Brasileira, é a grande referência da pedagogia crítica, com a educação dialógica e libertadora. Saviani e Freire são autores diferentes, mas ambos críticos."
+   - _tela:_ **tabela comparativa** com Saviani e Freire lado a lado: "saber sistematizado" × "diálogo e conscientização", e um elo "pedagogia crítica" entre eles.
+
+**Resumo:** "Saviani: socializar o saber sistematizado" · "Prática é mediação intencional" · "Freire, Patrono da Educação".
+
+> Questões-alvo: b186c5c7-4d3b-5350-afe4-3d7be3611e88, bbba6997-180b-5a8f-a3cc-2ed037e8cd19, cd2d1c89-2f6f-574d-8714-4e8a93222719, 4a703f7c-9e0b-548d-a386-0ca5936a5531, 5111003a-538b-5890-a09d-5625d09f8114
+> Fonte: Saviani, Pedagogia histórico-crítica: primeiras aproximações; Lei 12.612/2012 (Freire Patrono da Educação Brasileira, planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12612.htm); Silva, Documentos de identidade (currículo); Fazenda, Interdisciplinaridade.
+
+---
+
+## VA-2144 · Pontos que mais caem: família, violência, Dewey, Behrens e livro didático
+`pontos-didatica-avaliacao-3` · Didática e avaliação · 5 questões · lote 0
+<!-- fila n=523 -->
+
+1. **abertura**
+   - "Cinco pontos de didática e convivência escolar. Aqui, o certo é quase sempre o coletivo e o crítico."
+   - _tela:_ **cartão**: pátio de escola desenhado a giz com cinco bandeirinhas.
+2. **violencia**
+   - "Violência na escola é demanda real e é responsabilidade de todos: equipe, famílias e rede de proteção. Evitar o assunto ou empurrar só para a família não resolve."
+   - _tela:_ **fluxograma** em roda: escola, família, rede de proteção e comunidade de mãos dadas em volta de um aluno.
+3. **familia-escola**
+   - "A formação integral depende da parceria entre família, escola e comunidade. A família não é visita só de reunião: participa do processo."
+   - _tela:_ **cartão**: duas casas (lar e escola) ligadas por uma ponte com pessoas indo e vindo.
+4. **dewey**
+   - "Para Dewey, a escola é laboratório de democracia. Aprende-se pela experiência e em coletivo, por exemplo com projetos interdisciplinares."
+   - _tela:_ **classificação em caixas**: quatro alunos em volta de uma maquete de projeto, com a palavra "democracia" sobre a mesa.
+5. **behrens**
+   - "Marilda Behrens compara dois paradigmas. O conservador, que vem da ciência de Newton e Descartes, fragmenta o saber e reúne as pedagogias tradicional, escolanovista e tecnicista."
+   - "O emergente é sistêmico e defende produção de conhecimento com autonomia, crítica e pesquisa, juntando a visão holística, a progressista e o ensino com pesquisa."
+   - _tela:_ **tabela comparativa** que se monta: conservador (peças separadas) × emergente (rede interligada), com os nomes das abordagens entrando em cada lado.
+6. **livro-didatico**
+   - "O livro didático é instrumento de consulta e de estudo, um apoio ao planejamento. Não é o único recurso da aula e não substitui o professor."
+   - _tela:_ **cartão**: um livro aberto numa mesa junto com mapa, jogo e computador, todos como apoio.
+
+**Resumo:** "Violência: responsabilidade coletiva" · "Dewey: escola como laboratório de democracia" · "Behrens: do conservador ao emergente".
+
+> Questões-alvo: 50f8394e-eece-54fa-a180-f02789507781, 4b2fb264-4545-5a6b-abd5-d5fe9aa47cb6, bab8f899-2adf-5c17-9a11-f155ee54dd80, 7a1dcd70-3bfd-56c8-8889-7b07cc8a0bd4, bda44b6f-5fdd-543c-8e5d-45bb891dfe78
+> Fonte: Behrens, O paradigma emergente e a prática pedagógica (2013); Dewey, Democracia e educação; LDB, art. 12, IX e X (promoção da cultura de paz e combate à intimidação sistemática); Lei 13.185/2015 (bullying). ⚖️ Conferir incisos do art. 12 da LDB após a Lei 14.643/2023.
+
+---
+
+## VA-2145 · Pontos que mais caem: anti-ginástica, Balé Stagium e dança no Oriente
+`pontos-ensino-arte-danca-3` · Ensino de arte e dança · 5 questões · lote 0
+<!-- fila n=524 -->
+
+1. **abertura**
+   - "Quatro pontos de dança que aparecem na prova de arte e de instrutor de dança."
+   - _tela:_ **cartão**: silhueta de bailarina em roxo girando sobre um palco vazio.
+2. **consciencia-corporal**
+   - "Técnicas de consciência corporal buscam mudar hábitos do corpo. A anti-ginástica, de Thérèse Bertherat, trabalha a musculatura posterior e a percepção do próprio corpo, sem movimentos mecânicos."
+   - "Não confundir com a eutonia, de Gerda Alexander, que trabalha o tônus muscular."
+   - _tela:_ **tabela comparativa**: anti-ginástica (corpo alongando as costas) × eutonia (corpo com ondas de tônus).
+3. **stagium**
+   - "O Balé Stagium, criado em mil novecentos e setenta e um por Marika Gidali e Décio Otero, manteve a técnica do balé clássico, mas aplicada a temas brasileiros."
+   - "No regime militar, levou a dança a lugares variados, como praças, presídios e aldeias, com linguagem acessível, e driblou a censura."
+   - _tela:_ **linha do tempo**: 1971 fundação → anos 1970 turnês pelo país. Fala 2: **mapa animado** do Brasil com pontos de apresentação acendendo em lugares inesperados.
+4. **oriente**
+   - "Na China antiga, a dança estava nas cortes imperiais, nas colheitas e nos rituais, ligada à ordem e à harmonia. No Japão, nasce de um mito: a dança diante da caverna que trouxe de volta a deusa do Sol."
+   - _tela:_ **mapa animado** do Extremo Oriente com dois cartões: China (corte e colheita) e Japão (caverna e sol saindo).
+5. **instrutor**
+   - "O instrutor ou professor de dança forma, orienta e ensina técnicas; organiza mostras; capacita monitores; coordena oficinas; e promove a iniciação profissional de quem se destaca."
+   - _tela:_ **classificação em caixas**: cinco atribuições com ícones; uma caixa "abster-se de promover iniciação" é barrada.
+
+**Resumo:** "Anti-ginástica: Bertherat" · "Stagium: balé com tema brasileiro" · "Instrutor também forma para a profissão".
+
+> Questões-alvo: f4111878-92b1-5529-b86c-539c9dbdbd6b, 47fde9d8-cf8d-5e5e-869e-9dcbd80322a3, 4d79c73d-4d99-5328-93d7-23ed92341925, f02f2f9d-f2bb-5134-a847-a29d18704040, bc5b2325-3027-5699-b181-83de66aa3d9e
+> Fonte: Bertherat, O corpo tem suas razões; Portinari, História da dança (1989); Gidali e Otero, Balé Stagium. Atribuições do cargo seguem o edital de origem. Conteúdo doutrinário.
+
+---
+
+## VA-2146 · Pontos que mais caem: leis da educação e regime de colaboração
+`pontos-legislacao-educacional-1` · Legislação educacional · 5 questões · lote 0
+<!-- fila n=525 -->
+
+1. **abertura**
+   - "Cinco pontos de legislação educacional. Comece pelo mapa das leis."
+   - _tela:_ **pirâmide e níveis**: CF no topo, LDB e PNE no meio, DCN e BNCC abaixo, planos estaduais e municipais na base.
+2. **leis**
+   - "A LDB é a Lei nove mil trezentos e noventa e quatro, de noventa e seis. O Plano Nacional de Educação é plano de dez anos. O de dois mil e quatorze foi a Lei treze mil e cinco."
+   - "Orientam o currículo: BNCC, PNE, LDB, diretrizes nacionais e estaduais, e os planos estadual e municipal de educação."
+   - _tela:_ **classificação em caixas**: cartões com número e apelido de cada lei; a palavra "decenal" sobre o PNE. ⚖️
+3. **colaboracao**
+   - "Na Constituição, União, estados e municípios organizam seus sistemas em regime de colaboração. Na prática, no Paraná, os anos iniciais do fundamental são quase todos das redes municipais, e os anos finais, da rede estadual."
+   - _tela:_ **mapa animado** do Paraná com duas camadas: anos iniciais (municipais) e anos finais (estaduais), unidas por um aperto de mãos.
+4. **afro-indigena**
+   - "O artigo vinte e seis A da LDB torna obrigatório ensinar história e cultura afro-brasileira e indígena. O objetivo é ampliar as referências culturais e ajudar a construir identidades, valorizando a diversidade."
+   - _tela:_ **cartão de lei** do art. 26-A com a linha do tempo: Lei 10.639/2003 (afro-brasileira) → Lei 11.645/2008 (inclui indígena).
+5. **art-3**
+   - "A Lei doze mil setecentos e noventa e seis acrescentou ao artigo terceiro da LDB um princípio novo: a consideração com a diversidade étnico-racial."
+   - _tela:_ **cartão de lei** do art. 3º com o inciso XII entrando no fim da lista.
+
+**Resumo:** "PNE é decenal" · "Colaboração entre redes" · "Art. 26-A: afro-brasileira e indígena".
+
+> Questões-alvo: ec0a5497-b130-5665-a661-1a627abed937, 9ce3eb08-4f28-5970-a020-110861bae7f5, 027ad24a-4d58-5fb3-ab0b-ab3762d527e3, 5b8a6dd0-c99a-5bea-a340-962e16817797, feb9f2c8-19f8-5a24-b9d7-d192781bc3d4
+> Fonte: CF/1988, arts. 211 e 214; LDB, arts. 3º, XII, 8º e 26-A (planalto.gov.br/ccivil_03/leis/l9394.htm); Lei 13.005/2014 (PNE); Referencial Curricular do Paraná (municipalização dos anos iniciais). ⚖️ O PNE 2014–2024 foi prorrogado e há novo PNE (Lei 15.388/2026, ver dados/autorais/educacao/resumos/novo-pne-lei-15388-2026.md): dizer qual está vigente na data da gravação.
+
+---
+
+## VA-2147 · Anulação e revogação: quem pode e por quê
+`anulacao-revogacao-quem-pode` · Atos administrativos · 6 questões · lote 0
+<!-- fila n=528 -->
+
+1. **diferenca**
+   - "Dois jeitos de desfazer um ato administrativo. Anulação é para o ato ilegal, com defeito. Revogação é para o ato legal que deixou de ser conveniente ou oportuno."
+   - _tela:_ **tabela comparativa** que se monta: anulação (ícone de defeito, "ilegalidade") × revogação (ícone de relógio, "conveniência e oportunidade").
+2. **quem-pode**
+   - "Anular: a própria Administração deve, e o Judiciário também pode, quando provocado. Revogar: só a Administração, porque é juízo de mérito. O juiz não revoga ato de outro poder."
+   - "É o que diz a Súmula quatrocentos e setenta e três do Supremo e a Lei nove mil setecentos e oitenta e quatro."
+   - _tela:_ **classificação em caixas**: na coluna anulação, dois prédios (Administração e Judiciário); na coluna revogação, só o prédio da Administração. Fala 2: **cartão de lei** da Súmula 473 e do art. 53.
+3. **efeitos**
+   - "A anulação volta no tempo: desfaz os efeitos desde a origem. A revogação vale daqui para frente e respeita os direitos adquiridos."
+   - _tela:_ **linha do tempo**: uma seta voltando ao início para a anulação; uma seta seguindo para frente a partir de hoje para a revogação.
+4. **limites**
+   - "A anulação de ato que beneficia alguém de boa-fé tem prazo: cinco anos. Se o ato atinge interesse de alguém, a pessoa tem direito de se defender antes."
+   - "E o servidor que recebeu de boa-fé, por erro da Administração, em regra não precisa devolver o que já recebeu."
+   - _tela:_ **contador e percentuais**: um cronômetro de 5 anos rodando ao lado do ato. Fala 2: um escudo "boa-fé" protege um envelope de pagamento. ⚖️
+5. **relampago**
+   - "Pergunta-relâmpago: o Judiciário pode revogar um ato da prefeitura porque achou a decisão ruim? Não. Pode anular se for ilegal, mas mérito é da Administração."
+   - _tela:_ **pergunta-relâmpago**: martelo do juiz parado no ar, contador de três segundos, selo "só anula".
+
+**Resumo:** "Ilegal: anula, efeito para trás" · "Inconveniente: revoga, efeito para frente" · "Juiz anula, não revoga".
+
+> Questões-alvo: 00db2b93-45c0-5812-a5e4-20a457a05497, 628ad89e-3046-5968-956e-b347624fa56b, e287ab3c-95fd-5aca-8ced-7a49d3b553a9, 15c83f4d-0824-5254-a5d6-cba6af46e1e8, 1d54c7c2-4665-54f6-81ea-574401bcf0d6, 0cb561aa-9c92-582c-8f3b-79839752cfad
+> Fonte: Súmula 473 do STF; Lei 9.784/1999, arts. 53 a 55 (planalto.gov.br/ccivil_03/leis/l9784.htm); STJ, Tema 531 (valores recebidos de boa-fé por erro de interpretação da Administração) e Tema 1009. ⚖️ Conferir a tese atual do STJ sobre devolução por erro operacional.
