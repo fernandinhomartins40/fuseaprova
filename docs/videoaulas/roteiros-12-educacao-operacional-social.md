@@ -817,3 +817,274 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) de
 
 > 🎯 Questões-alvo: 64e02283-5d1d-5754-abfc-9a51ff0aa0e4, cb504b4e-ad04-5a3d-86c8-071685d865ab, f145bad3-cacd-5b85-94a6-2e4b6674c5dc, 06af71ba-ac7c-5960-8fa5-5c6889f64aae, 09c7a23e-8df8-59e6-914b-49d39225d638
 > ⚖️ LDB, art. 4º (I a XIII; inciso XIII pela Lei 15.276/2025) e art. 5º. Fonte: planalto.gov.br/ccivil_03/leis/l9394.htm, conferido em 08/12/2026.
+
+---
+
+## VA-631 · LDB: quem faz o quê (União, estados, municípios, escola e professor)
+`ldb-incumbencias-gestao-formacao` · Legislação educacional · 9 questões · fila n.º 121 · Educação (roxo)
+
+1. **base**
+   - "A Constituição de 1988 diz que a educação é direito de todos e dever do Estado e da família. A LDB, de 1996, distribui as tarefas. A primeira LDB foi de 1961."
+   - _tela:_ **linha do tempo**: 1961, 1ª LDB → 1988, Constituição → 1996, LDB atual.
+2. **entes**
+   - "União: coordena a política nacional, faz o plano nacional e dá assistência técnica e financeira."
+   - "Estados: asseguram o ensino fundamental e oferecem, com prioridade, o ensino médio."
+   - "Municípios: organizam o próprio sistema, exercem ação redistributiva entre as suas escolas, baixam normas complementares, autorizam e supervisionam as suas escolas, e oferecem a educação infantil e, com prioridade, o fundamental."
+   - _tela:_ **tabela comparativa** que se monta: União × Estado × Município.
+3. **escola-professor**
+   - "A escola elabora a sua proposta pedagógica. O professor participa dela, elabora e cumpre o seu plano de trabalho e zela pela aprendizagem."
+   - _tela:_ **fluxograma**: sistema → escola (proposta) → professor (plano de trabalho).
+4. **autonomia**
+   - "Gestão democrática dá autonomia à escola, mas não a dispensa de seguir as normas nacionais e do sistema."
+   - _tela:_ **classificação em caixas**: escola dentro do círculo das normas.
+5. **valorizacao**
+   - "Valorização do magistério: ingresso por concurso, formação continuada, piso salarial, plano de carreira, tempo para estudo e boas condições de trabalho."
+   - _tela:_ **contador** com seis itens acendendo.
+
+**Resumo:** "Município: infantil e fundamental" · "Estado: médio com prioridade" · "Escola: proposta · professor: plano" · "Autonomia com normas".
+
+> 🎯 Questões-alvo: 2d8752e8-8204-5888-9807-fa92815b019b, d350a464-a05a-54e9-bfc3-5fb694eb22f5, 5d9ab89d-7201-57ae-8e1f-9296c24dbaa1, 36dff061-6427-5a11-8fd2-8046642b0758, 27b375eb-ff1b-5f83-82c1-ca507443ba90
+> ⚖️ CF, art. 205; LDB, arts. 9º, 10, 11 (inciso V pela Lei 15.369/2026), 12, 13, 14, 15 e 67. Fonte: planalto.gov.br, conferido em 08/12/2026.
+
+---
+
+## VA-632 · Pioneiros da dança moderna
+`pioneiros-danca-moderna` · Ensino de arte e dança · 9 questões · fila n.º 122 · Educação (roxo)
+
+1. **ruptura**
+   - "A dança moderna nasce no começo do século 20, contra as regras do balé clássico: sapatilha de ponta, espartilho e passos codificados."
+   - _tela:_ **tabela comparativa**: balé clássico (ponta, espartilho, conto de fadas) × dança moderna (pés descalços, roupa solta, emoção).
+2. **isadora**
+   - "Isadora Duncan, americana, dançava descalça, com túnica, inspirada nas ondas, no vento e na arte da Grécia Antiga."
+   - _tela:_ **linha do tempo** começa: Isadora, virada do século.
+3. **denishawn**
+   - "Em 1915, Ruth Saint Denis e Ted Shawn fundam a escola Denishawn, nos Estados Unidos. Dali saem nomes como Martha Graham e Doris Humphrey."
+   - _tela:_ **fluxograma** de árvore: Denishawn → Graham, Humphrey.
+4. **tres-nomes**
+   - "Martha Graham queria dançar os problemas do seu século, com angústia e revolta, e criou a técnica de contração e relaxamento, ligada à respiração."
+   - "Doris Humphrey trabalhou a queda e a recuperação. E na Alemanha, Mary Wigman fez a dança expressionista, muitas vezes só com percussão ou em silêncio."
+   - _tela:_ **classificação em caixas**: três retratos estilizados, cada um com a palavra-chave: "contração", "queda e recuperação", "expressionismo".
+5. **pergunta**
+   - "Pergunta-relâmpago: quem se inspirava na natureza e na Grécia? Isadora Duncan."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Moderna: contra o balé clássico" · "Isadora: descalça e natureza" · "Denishawn, 1915" · "Graham: contração · Humphrey: queda".
+
+> 🎯 Questões-alvo: da099be8-7a76-5ac7-bb95-ffc04cd6b351, 790dbb65-8f0f-5008-b0c3-474fce625ba4, 95b5b3aa-a7f4-5f88-9a84-ee05eebb6984, a1f69767-de24-5797-ac76-94290d17354d, ca382d40-47a9-5765-887a-2a11edd17015
+> ⚖️ Conteúdo de história da arte, sem norma. Apoio: BNCC, Arte, unidade temática Dança. Sem imagens reais dos artistas (direitos): usar silhuetas.
+
+---
+
+## VA-633 · Da dança da corte à dança contemporânea
+`historia-danca-corte-contemporanea` · Ensino de arte e dança · 8 questões · fila n.º 126 · Educação (roxo)
+
+1. **corte**
+   - "Na Idade Média, a Igreja via a dança com desconfiança. A saída foi uma forma 'respeitável': a dança da corte, precursora do balé clássico."
+   - _tela:_ **linha do tempo** começa: salão de castelo, "dança da corte".
+2. **bale**
+   - "O balé clássico se firma nas cortes europeias, com técnica rígida e corpos 'perfeitos': ninfas, princesas e cisnes. Reinou por mais de 200 anos."
+   - _tela:_ a linha avança: "balé clássico", silhueta em ponta.
+3. **moderna**
+   - "No começo do século 20, a dança moderna rompe com isso e busca a expressão do corpo e da emoção."
+   - _tela:_ a linha avança: "dança moderna", pés descalços.
+4. **contemporanea**
+   - "Depois vem a dança contemporânea: livre expressão do corpo e do pensamento, mistura técnicas do balé e da dança moderna e abre a dança a todos os corpos."
+   - "No Brasil, exemplos são o Grupo Corpo, a companhia de Deborah Colker e o Cena 11."
+   - _tela:_ **mapa** do Brasil com três marcadores de companhias.
+5. **comparacao**
+   - "Para não errar, compare as três: clássica é regra; moderna é emoção contra a regra; contemporânea é experimento e mistura."
+   - _tela:_ **tabela comparativa** de três colunas que se monta.
+
+**Resumo:** "Corte → balé → moderna → contemporânea" · "Contemporânea: mistura e livre expressão" · "Grupo Corpo, Deborah Colker, Cena 11".
+
+> 🎯 Questões-alvo: 179b3428-8749-521c-bcdd-b88d92512b0a, 9f4066fe-b100-5c47-a163-5f6d7240c7e0, a977be29-8cc8-58a6-9836-9d4e34db64a7, be694171-015e-52b3-bb22-2014965dafa6, e68f0771-4470-57d6-a1da-fb620a4911a4
+> ⚖️ Conteúdo de história da arte, sem norma. Apoio: BNCC, Arte, Dança.
+> Slug revisto: a fila sugeria `pioneiras-danca-moderna`, quase igual ao n.º 122; as questões tratam da história da dança até a contemporânea.
+
+---
+
+## VA-634 · Doutrina da proteção integral
+`doutrina-protecao-integral` · Estatuto da Criança e do Adolescente (ECA) · 8 questões · fila n.º 127 · Social (rosa)
+
+1. **antes**
+   - "Antes do ECA, valiam os Códigos de Menores, de 1927 e de 1979. Eles seguiam a doutrina da situação irregular: só cuidavam da criança pobre, abandonada ou infratora, com foco em controle e punição."
+   - _tela:_ **linha do tempo**: 1927 → 1979, "situação irregular", em tons cinza.
+2. **virada**
+   - "A virada vem com a Constituição de 1988, no artigo 227, a Convenção da ONU sobre os Direitos da Criança, de 1989, e o ECA, de 1990."
+   - _tela:_ a linha ganha cor: 1988 → 1989 → 1990, "proteção integral".
+3. **o-que-muda**
+   - "Com a proteção integral, toda criança e todo adolescente, sem exceção, é sujeito de direitos, e não objeto de intervenção dos adultos."
+   - "Eles estão em condição peculiar de pessoa em desenvolvimento e têm prioridade absoluta."
+   - _tela:_ **tabela comparativa**: situação irregular × proteção integral, linha por linha.
+4. **quem-protege**
+   - "A responsabilidade é compartilhada: família, sociedade e Estado. A escola também age, identificando riscos e acionando a rede de proteção, inclusive no mundo digital."
+   - _tela:_ **pirâmide** com família, sociedade e Estado sustentando a criança no topo.
+5. **pergunta**
+   - "Pergunta-relâmpago: a proteção integral vale só para crianças vulneráveis? Não: vale para todas."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Situação irregular → proteção integral" · "Sujeito de direitos" · "Prioridade absoluta" · "Família, sociedade e Estado".
+
+> 🎯 Questões-alvo: 33abbb19-f4e5-5084-adcf-a729a4d588ee, 1eff5dda-fe35-5e0c-b84b-0af389c9d14f, 2fa8a72f-c35f-5d63-a401-caae6f80b358, 3e3addf9-a808-541c-a019-53c771ffaa0f, 694e2cd2-ca83-5391-9008-5624880bbb75
+> ⚖️ CF, art. 227; Decreto 99.710/1990 (Convenção sobre os Direitos da Criança); ECA, arts. 1º, 3º, 4º e 6º; Lei 15.211/2025 (ECA Digital). Fonte: planalto.gov.br.
+> Diferença para o VA-075 (artigos iniciais): aqui o foco é a mudança de doutrina.
+
+---
+
+## VA-635 · As cores da coleta seletiva
+`padrao-cores-recipientes-lixo` · Gerenciamento de resíduos e coleta seletiva · 24 questões · fila n.º 129 · Operacional (laranja)
+
+1. **regra**
+   - "As cores das lixeiras seguem um padrão nacional, de uma resolução do Conama. Assim, qualquer pessoa sabe onde jogar cada coisa."
+   - _tela:_ **cartão de lei** "Resolução Conama nº 275/2001".
+2. **quatro-classicas**
+   - "As quatro mais famosas: azul, papel e papelão. Vermelho, plástico. Verde, vidro. Amarelo, metal."
+   - _tela:_ **classificação em caixas**: quatro lixeiras coloridas recebendo os materiais que caem.
+3. **outras**
+   - "E as outras: marrom, orgânico, como resto de comida. Preto, madeira. Laranja, resíduos perigosos, como pilhas e baterias."
+   - "Branco, lixo de serviço de saúde. Roxo, radioativo. Cinza, o que não é reciclável ou está contaminado."
+   - _tela:_ **tabela comparativa** cor × material, completando as dez.
+4. **macete**
+   - "Macete: VeVe, vidro no verde. AmMe, amarelo é metal. PaPA, papel no azul. E o plástico fica no vermelho."
+   - _tela:_ as letras iniciais piscando junto da cor.
+5. **depois**
+   - "Coleta seletiva não termina na lixeira: o material separado vai para triagem e reciclagem, e não para o mesmo destino do lixo comum."
+   - _tela:_ **fluxograma**: lixeira → caminhão da coleta seletiva → triagem → reciclagem.
+
+**Resumo:** "Azul papel · vermelho plástico" · "Verde vidro · amarelo metal" · "Marrom orgânico".
+
+> 🎯 Questões-alvo: f194b682-a5f5-57cf-976e-852b1d023f29, 5546875f-4486-5757-8dfa-ebb50b8fd15a, b12f03b3-cc2a-5ba5-853c-becf596f6ca4, b9a55e13-298f-5541-b7d2-5bbb4af28398, be212934-9f68-5812-b260-4b9454ee6cff
+> ⚖️ Resolução Conama 275/2001 (código de cores). Fonte: conama.mma.gov.br. Lei 12.305/2010 (PNRS), planalto.gov.br.
+
+---
+
+## VA-636 · As dez competências gerais da BNCC
+`competencias-gerais-bncc` · BNCC (Base Nacional Comum Curricular) · 7 questões · fila n.º 141 · Educação (roxo)
+
+1. **conceito**
+   - "Para a BNCC, competência é mobilizar conhecimentos, habilidades, atitudes e valores para resolver as demandas da vida, da cidadania e do trabalho."
+   - _tela:_ **fluxograma**: conhecimentos + habilidades + atitudes + valores → resolver problemas reais.
+2. **dez**
+   - "São dez competências gerais, que valem para toda a Educação Básica."
+   - "Conhecimento. Pensamento científico, crítico e criativo. Repertório cultural. Comunicação. Cultura digital."
+   - "Trabalho e projeto de vida. Argumentação. Autoconhecimento e autocuidado. Empatia e cooperação. Responsabilidade e cidadania."
+   - _tela:_ **contador** de 1 a 10, cada número virando um ícone.
+3. **finalidade**
+   - "O objetivo é a formação humana integral e a construção de uma sociedade justa, democrática e inclusiva. Não é uniformizar métodos nem listar só conteúdos."
+   - _tela:_ **classificação em caixas**: "formação integral" ✓ × "conteúdo mínimo" ✗ × "método único" ✗.
+4. **especificas**
+   - "Além das dez gerais, cada área e cada componente tem as suas competências específicas, como as da Educação Física."
+   - _tela:_ **pirâmide**: 10 gerais no topo → competências de área → de componente → habilidades.
+5. **pergunta**
+   - "Pergunta-relâmpago: quantas competências gerais? Dez."
+   - _tela:_ **pergunta-relâmpago** com o número 10.
+
+**Resumo:** "Competência: conhecimento em ação" · "10 competências gerais" · "Formação humana integral".
+
+> 🎯 Questões-alvo: a6de683f-54ab-58f3-abb5-b22ff1490af5, 449f332f-2eb9-54be-99f6-be417d0ce7da, 4c334cbc-40b7-5e25-9c2a-64874cf9d237, 16e0ba2d-e54e-5532-b720-f02bdd5d9283, 9c1213e4-3069-5073-8353-d47f22dd67a4
+> ⚖️ BNCC, Introdução, "Competências gerais da Educação Básica". Fonte: basenacionalcomum.mec.gov.br.
+
+---
+
+## VA-637 · O que é a Psicologia da Educação
+`que-psicologia-educacao` · Desenvolvimento e aprendizagem · 7 questões · fila n.º 142 · Educação (roxo)
+
+1. **campo**
+   - "A Psicologia da Educação junta psicologia e educação para entender como as pessoas aprendem e se desenvolvem: no pensamento, nas emoções e na vida social."
+   - _tela:_ **classificação em caixas**: dois círculos, "psicologia" e "educação", se cruzando.
+2. **para-quem**
+   - "Ela não é só para psicólogos nem só para casos clínicos. O professor usa esse conhecimento para planejar e ajudar quando há dificuldade."
+   - _tela:_ **tabela comparativa**: "consultório" × "sala de aula", com ✓ nas duas.
+3. **tres-abordagens**
+   - "As teorias da aprendizagem se dividem em três grandes abordagens."
+   - "Comportamentalista: aprender é mudar o comportamento por estímulo e reforço, como em Skinner."
+   - "Cognitivista: o aluno constrói o conhecimento, como em Piaget e Vygotsky. Humanista: o foco é a pessoa inteira e a autonomia, como em Carl Rogers."
+   - _tela:_ **pirâmide** com três faces girando, cada uma com o autor e a palavra-chave.
+4. **pergunta**
+   - "Pergunta-relâmpago: reforço e recompensa são de qual abordagem? Comportamentalista."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Como se aprende e se desenvolve" · "Serve ao professor" · "Comportamental, cognitivista e humanista".
+
+> 🎯 Questões-alvo: 213e9bd9-c73c-5c0c-a550-083720525bde, 3c99ca6f-f04b-5229-b174-419a1c32ffda, 8e4268d3-8e62-5c87-81a7-7d7986b78580, a4343762-eb73-55c2-9aa3-73fc5ab1bf0a, b74132b3-a4cf-504d-a864-007c651dd036
+> ⚖️ Tema teórico, sem norma. Apoio: Mizukami, Ensino: as abordagens do processo.
+
+---
+
+## VA-638 · Órgãos colegiados e participação na escola
+`gestao-democratica-participacao-comunidade` · Didática e avaliação · 7 questões · fila n.º 143 · Educação (roxo)
+
+1. **por-que**
+   - "A participação da comunidade não enfraquece o diretor. Ela é condição para a escola cumprir a sua função social e dividir o poder de decidir."
+   - _tela:_ **fluxograma**: decisões só do diretor ✗ → decisões colegiadas ✓.
+2. **colegiados**
+   - "Os órgãos colegiados da escola: Conselho Escolar, que reúne todos os segmentos; Associação de Pais, Mestres e Funcionários, a APMF; Grêmio Estudantil, dos alunos; e Conselho de Classe, que analisa o aprendizado de cada turma."
+   - _tela:_ **classificação em caixas**: quatro mesas redondas, cada uma com o seu grupo.
+3. **dimensoes**
+   - "A gestão escolar atua em eixos que se juntam: administrativo, pedagógico e relacional, o das pessoas."
+   - _tela:_ **pirâmide** de três lados: administrativo, pedagógico, relacional.
+4. **paro**
+   - "Vitor Paro fala em gestão colegiada, divisão de funções e partilha do poder. Princípios: ética, diálogo, decisões coletivas e formação continuada."
+   - _tela:_ **cartão** com a palavra "partilha do poder" destacada.
+5. **pergunta**
+   - "Pergunta-relâmpago: grêmio estudantil é órgão colegiado? Sim."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Participação é condição, não ameaça" · "Conselho Escolar, APMF, Grêmio, Conselho de Classe" · "Administrativo, pedagógico e relacional".
+
+> 🎯 Questões-alvo: 0e916098-5063-542d-a1f5-09cbdf8306ab, 42bf6e44-949f-5613-8276-2d41c5720c97, a2f6ac16-09db-500d-956a-b621e85f963e, ab216df6-938d-543a-8047-de4d7ba6e8a3, cdf3d799-6e95-5098-bfdf-68d9699ae531
+> ⚖️ LDB, art. 14 (Lei 14.644/2023, Conselhos Escolares); Lei 7.398/1985 (grêmios estudantis). Fonte: planalto.gov.br. Autor: Vitor Paro.
+> Diferença para o VA-078 (gestão escolar democrática): aqui o foco são os colegiados e os eixos da gestão.
+
+---
+
+## VA-639 · Tendências pedagógicas: liberais e progressistas
+`como-se-classificam-tendencias-pedagogicas` · Fundamentos da educação · 7 questões · fila n.º 144 · Educação (roxo)
+
+1. **dois-grupos**
+   - "As tendências pedagógicas se dividem em dois grandes grupos: liberais e progressistas."
+   - _tela:_ **classificação em caixas**: duas caixas grandes se abrindo.
+2. **liberais**
+   - "Liberais: tradicional, renovada, também chamada de Escola Nova, e tecnicista. Preparam o indivíduo para se adaptar à sociedade como ela é."
+   - _tela:_ **tabela comparativa** que se monta, coluna "liberais".
+3. **progressistas**
+   - "Progressistas: libertadora, de Paulo Freire; libertária; e crítico-social dos conteúdos, ou histórico-crítica. Analisam criticamente a sociedade e querem transformá-la."
+   - _tela:_ a mesma tabela, coluna "progressistas".
+4. **ordem**
+   - "No Brasil, a ordem histórica é: tradicional; depois Escola Nova, a partir dos anos 30; tecnicista, nos anos 60 e 70; e as críticas, como a histórico-crítica, a partir dos anos 80."
+   - _tela:_ **linha do tempo** com as quatro, década a década.
+5. **pergunta**
+   - "Pergunta-relâmpago: tecnicista é liberal ou progressista? Liberal."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Liberais: adaptar" · "Progressistas: transformar" · "Tradicional → Escola Nova → tecnicista → crítica".
+
+> 🎯 Questões-alvo: 75f210d9-7a10-568f-a14f-b0b44d531041, 7f05b674-4846-501e-95e1-cba93eb528a9, dac6c5e7-cf80-5c32-a470-a8600bca0651, e735faac-0011-52cb-b2d4-d8e1ab3f3f23, d408064b-abfa-5213-862c-3b9bb964bb59
+> ⚖️ Tema teórico, sem norma. Autores: Libâneo, Democratização da escola pública (1985); Saviani; Gadotti.
+
+---
+
+## VA-640 · Documentos da escola: quem é quem
+`documentos-educacao-quem-quem` · Gestão escolar e PPP · 7 questões · fila n.º 145 · Educação (roxo)
+
+1. **escada**
+   - "Muitos documentos, cada um com um papel. Do mais amplo ao mais perto da aula."
+   - "Nacionais: a LDB, o Plano Nacional de Educação e a BNCC. Da escola: projeto político-pedagógico, regimento escolar e proposta pedagógica curricular. Do professor: o plano de trabalho docente."
+   - _tela:_ **pirâmide**: nacional → escola → professor.
+2. **ppp-regimento**
+   - "O PPP é a identidade da escola: intenções, princípios e metas. O regimento escolar é o que normatiza: regras, direitos, deveres e funcionamento."
+   - _tela:_ **tabela comparativa**: PPP (identidade) × regimento (regras).
+3. **ppc-ptd**
+   - "A proposta pedagógica curricular organiza os conteúdos de cada componente. O plano de trabalho docente é o planejamento do professor para a sua turma."
+   - _tela:_ **classificação em caixas** com os nomes e siglas PPC e PTD.
+4. **um-so-rumo**
+   - "Tudo o que a escola faz, de projeto a evento, precisa estar respaldado no PPP. E nada disso fica na gaveta: é vivido por todos."
+   - _tela:_ **fluxograma**: atividade → PPP confere → acontece.
+5. **pergunta**
+   - "Pergunta-relâmpago: o documento que normatiza a escola é o PPP ou o regimento? O regimento."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "PPP: identidade" · "Regimento: normas" · "PPC: conteúdos" · "PTD: plano do professor".
+
+> 🎯 Questões-alvo: d0915a83-17da-5778-b743-6cb951b743e4, 6aafe753-e373-5991-9c14-646d0e732932, 7a25ed0e-9f00-59fa-83d4-162014100175, a10ca2b6-3d98-5aac-bbb9-a447996e6d3b, 90411892-c2a4-54be-b0ce-d4921cd8ee98
+> ⚖️ LDB, arts. 12 e 13 (planalto.gov.br). Nomes PPC e PTD conforme uso da rede paranaense (SEED-PR). Autor citado nas questões: Vitor Paro.
