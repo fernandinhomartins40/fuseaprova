@@ -2609,3 +2609,64 @@ Itens 301+ da [fila-videos.json](../plano-conteudo/fila-videos.json) das áreas 
 
 > Questões-alvo: 7718f6a0-cf4e-5a92-ab86-aae46c9a4f5b, 2eaa868d-6892-5f1d-a720-573a2f64e5a4, a9e10f4a-2d62-5b81-be10-94e410cfe1cb, 6ff4d470-b64f-5d31-b07b-c0cac7c112d0, 4fd89131-3aa8-5b68-acc5-7180ce036928, 476ff966-10fe-51ab-abf6-271f6247a0e5, 6a68bbae-1419-546c-97a1-18ee594f865f, 987fc0ce-914d-5205-8ba3-298460388cca, a8b7e9e7-a0a4-5bb7-94a4-1253abbdf9b8, 1ca67527-fb0e-583e-a8b8-5c4fc8c12706, bd5faa33-0a39-5c13-b986-76ac7849a6e5, 1491bbe9-c7fa-5e5f-99b2-46509d24a840, 5cf68a81-291b-5539-a3e6-340255acb89a, c7c17cca-9bee-5505-b31c-2dd565551cd3
 > Fonte: CTN, arts. 174, 185, 194, 195, 198, §3º, e 201 a 204 (planalto.gov.br/ccivil_03/leis/l5172compilado.htm); Lei 6.830/1980, arts. 2º e 3º. Duas questões citam valores de códigos tributários de outros municípios (UFM e percentual de encargo): o vídeo não usa esses números.
+
+---
+
+## VA-2185 · Questão social e políticas sociais: causa e resposta
+`questao-social-x-politicas-sociais` · Fundamentos do serviço social · 14 questões · lote 0
+<!-- fila n=736 -->
+
+1. **conceito**
+   - "Questão social é o conjunto das expressões das desigualdades da sociedade capitalista madura: desemprego, fome, moradia precária, violência. Não é um termo vazio: tem uma origem clara."
+   - _tela:_ **cartão** rosa com a palavra "questão social" e, em volta, ícones de desemprego, fome, casa precária e violência.
+2. **genese**
+   - "A gênese está numa contradição: a produção é coletiva, milhões trabalham juntos, mas a apropriação dos frutos é privada, fica com poucos. É a relação entre capital e trabalho."
+   - "E ela não se resolve sem a mediação do Estado."
+   - _tela:_ **fluxograma**: muitas mãos produzindo → uma pilha de produtos → um único cofre. Uma balança desequilibrada fecha a cena.
+3. **dimensoes**
+   - "Iamamoto lembra que a questão social é também rebeldia: envolve a luta dos trabalhadores por direitos. Ela tem uma dimensão estrutural e uma histórica, e suas expressões não podem ser separadas da origem comum."
+   - "Ela cruza desigualdades de classe com as de gênero, de raça e de território."
+   - _tela:_ **classificação em caixas**: duas caixas, "desigualdade" e "resistência", ligadas por uma corrente; na segunda fala, camadas de classe, gênero, raça e região se sobrepõem num mapa.
+4. **questao-racial**
+   - "No Brasil, a questão social é marcada pela escravidão: com a abolição, o Estado não criou políticas de inclusão da população negra e ainda incentivou a imigração europeia. Até hoje, a maioria dos mais pobres é negra."
+   - "E a profissão levou décadas para pôr a questão racial no centro do debate."
+   - _tela:_ **linha do tempo** de 1888 até hoje, com um **contador** que sobe até a parcela de negros entre os 10% mais pobres, segundo o IBGE.
+5. **politicas-sociais**
+   - "As políticas sociais são as respostas, as formas de enfrentar as expressões multifacetadas da questão social. A questão social é a causa; a política social é a resposta, sempre parcial e fruto de disputa."
+   - "Yazbek acrescenta o conceito de reprodução social: a forma como a sociedade se reproduz, nas relações materiais e nas ideias."
+   - _tela:_ **tabela comparativa**: "questão social" (causa, contradição) × "política social" (resposta, enfrentamento), com setas indo de uma coluna à outra.
+
+**Resumo:** "Gênese: produção coletiva, apropriação privada" · "Desigualdade e resistência" · "Política social é resposta à questão social".
+
+> Questões-alvo: 9d89cf54-b0ee-5e8e-ab0b-72cb313dbbce, 067330a2-0586-56c4-9983-8bdfae37a5b8, 723d1921-3715-5a8a-9165-aad6f5e6c608, 509d5ff6-8da9-50b5-a209-464649be3e1b, b40aff3b-467c-54ef-a23a-b76881340c13, 54122419-8188-5823-8311-e676e380f7df, 1c7095ff-5820-5209-b420-b68ba1859652, 4c123fdf-9134-5a6a-99ff-c2e6209d6e9f, 8bd2ba1e-13b6-5568-9820-3e2074d79ce8, d2c90d04-a314-5b5b-a52d-62bce237c04a, ce8342b4-b9a0-5561-9b88-2800afd7e3e7, d76e0e37-0f7a-500b-9396-0242b8a04ad1, 7783d23c-a892-59ee-960d-0fdb1c6d4fdf, 3673e20f-3e57-542f-aa14-98f68b6fa2ca
+> Fonte: Iamamoto, Serviço social em tempo de capital fetiche (2007) e Trabalho, questão social e serviço social na era das finanças; Yazbek, Pobreza e exclusão social (2009); Pastorini, A categoria "questão social" em debate; IBGE, Síntese de indicadores sociais 2020.
+
+---
+
+## VA-2186 · Seguridade social na Constituição de 1988
+`seguridade-social-brasil-constituicao-1988` · Seguridade social · 14 questões · lote 0
+<!-- fila n=737 -->
+
+1. **tripe**
+   - "A Constituição de 1988 criou a seguridade social: um conjunto de ações dos poderes públicos e da sociedade para garantir três direitos, saúde, previdência e assistência social."
+   - "Educação, habitação e trabalho são direitos sociais, mas ficam fora do tripé."
+   - _tela:_ **pirâmide e níveis**: um banquinho de três pernas com saúde, previdência e assistência; educação e moradia tentam virar a quarta perna e são barradas.
+2. **logicas**
+   - "O sistema é híbrido. A saúde é universal, para todos. A previdência segue a lógica do seguro: tem direito quem contribui. A assistência é para quem dela precisar, sem contribuição."
+   - "A lógica do seguro vem de Bismarck, na Alemanha; a lógica social, universal, vem de Beveridge, na Inglaterra."
+   - _tela:_ **tabela comparativa** com três colunas: saúde (para todos), previdência (quem contribui), assistência (quem precisar). Fala 2: dois retratos, Bismarck sobre "seguro" e Beveridge sobre "universal".
+3. **principios**
+   - "A lei lista os objetivos: universalidade da cobertura e do atendimento; mesmos benefícios para a cidade e o campo; seletividade e distributividade; irredutibilidade do valor dos benefícios; equidade no custeio; diversidade da base de financiamento; e gestão democrática, com trabalhadores, empregadores, aposentados e governo."
+   - _tela:_ **cartão de lei** do art. 194, parágrafo único, com os incisos acendendo um a um; uma armadilha comum aparece riscada: "redutibilidade".
+4. **financiamento**
+   - "Quem paga? Toda a sociedade, de forma direta e indireta: orçamentos da União, dos estados e dos municípios e contribuições de empregadores, trabalhadores, concursos de prognósticos e importadores."
+   - _tela:_ **mapa animado**: várias fontes de dinheiro correndo como rios até um reservatório chamado "orçamento da seguridade social".
+5. **critica**
+   - "Os autores críticos, como Boschetti, reconhecem o avanço, mas apontam os limites: o Brasil montou uma seguridade sustentada sobretudo na lógica do seguro e nunca chegou ao Estado de bem-estar dos países europeus."
+   - "Na América Latina, os sistemas começaram por categorias de trabalhadores e só depois se ampliaram."
+   - _tela:_ **pergunta-relâmpago**: "1988 trouxe o Estado de bem-estar europeu?"; a resposta aparece com uma balança entre conquistas e limites.
+
+**Resumo:** "Saúde, previdência e assistência" · "Universal, contributiva e para quem precisar" · "Irredutibilidade do valor dos benefícios".
+
+> Questões-alvo: a62906eb-e8e5-5013-aaba-739007c9c26b, 59de1107-fca9-58b0-b7a6-20ed403620f8, af0333e2-d7e3-5ace-8900-45d4412aa619, a7636882-b229-5aa1-b2af-f9b6b9b41fe2, d11dc882-b7fc-52cb-9019-caad57faf6f8, 816031a1-db0a-55b8-9874-f3d7198c0a14, 34455b29-6ca4-543e-aecc-b4a013a97269, da8603a1-eb24-5214-b46f-5c2f0e46feee, 1073e1ea-cb90-5ac4-ab65-e8a70ecb1178, 5c01b832-865f-5b4d-9d93-c2d81d1360b5, f8af4630-3270-5f85-909e-00391c6dbaf5, 13cd22bc-d651-5b1a-808a-c222fd0e5e21, c4583286-a060-5523-876b-6cda0e9d0173, 6668db43-7a5c-5201-8cca-797a0f655a61
+> Fonte: CF/1988, arts. 6º e 194 a 204 (planalto.gov.br/ccivil_03/constituicao/constituicao.htm); Lei 8.212/1991, art. 1º; Boschetti, Seguridade social no Brasil: conquistas e limites; CFESS, Carta de Maceió (2000).

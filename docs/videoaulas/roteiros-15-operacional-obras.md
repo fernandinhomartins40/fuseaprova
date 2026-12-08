@@ -2670,3 +2670,121 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) co
 
 > 🎯 Questões-alvo: 28d1dc63-dc88-5e5b-accc-c5f80fbca135, 7f45437d-fd66-5509-bee7-cfd7034967b5, 1a1e409a-baca-5668-b4ba-c2951d5f4836, ffded9c0-244b-5a7b-8eb8-755b57ea2ed1, 52cdf3f6-a245-5410-8c0b-721c3554f665, 60ac694a-3ce1-59e0-ad7f-21ad9cb49175
 > ⚖️ Conteúdo técnico, sem norma.
+
+---
+
+## VA-1791 · Pontos que mais caem: mecânica básica (3)
+`pontos-mecanica-basica-3` · Mecânica básica · 6 questões · fila n.º 914 · Operacional (laranja)
+<!-- fila n=914 -->
+
+1. **abertura**
+   - "Por que o motorista precisa saber mecânica, e cinco cuidados que caem na prova."
+   - _tela:_ motorista abrindo o capô com uma lista de verificação.
+2. **por-que**
+   - "O Código de Trânsito obriga a manter o veículo em boas condições, e há multa para veículo em mau estado. Além disso, como toda máquina, ele se desgasta: quem conhece percebe o defeito cedo e gasta menos."
+   - _tela:_ **cartão de lei** "CTB, art. 230, XVIII" ao lado de uma engrenagem gasta.
+3. **eletrica**
+   - "Sistema elétrico: saber onde fica a caixa de fusíveis e trocar um fusível queimado; não deixar som e luzes ligados com o motor parado; dar a partida em tentativas curtas, porque ela exige o máximo da bateria. Bateria selada não leva água."
+   - _tela:_ **classificação em caixas**: ✓ trocar fusível, partida curta × ✗ som ligado com motor parado, abrir bateria selada.
+4. **pneus**
+   - "Pneus: calibrar sempre, inclusive o estepe, na pressão do fabricante; alinhar e balancear; rodiziar; e trocar quando o sulco chegar ao indicador de desgaste. Pneu murcho gasta e desestabiliza."
+   - _tela:_ **contador** de sulco do pneu descendo até o indicador de desgaste.
+5. **reparo-lastro**
+   - "No remendo de pneu, a cola vulcanizante espera o ponto de tato seco, sem excesso, antes do remendo. E no lastro com água em pneu de trator, o máximo é cerca de 75 por cento, com a válvula no alto: o ar que sobra amortece os impactos."
+   - _tela:_ pneu de trator em corte com a água até três quartos e uma bolsa de ar em cima.
+6. **freios**
+   - "E as rodas dianteiras fazem a maior parte da frenagem, porque o peso do veículo vai para a frente quando ele freia. Por isso o freio dianteiro é mais reforçado."
+   - _tela:_ **pergunta-relâmpago**: carro freando com uma seta de peso indo para a frente.
+
+**Resumo:** "Conservar o veículo é dever" · "Partida curta poupa a bateria" · "Cola: tato seco" · "Lastro: até 75% de água".
+
+> 🎯 Questões-alvo: 1dabcbba-99f3-5bb1-a3bc-5521342121fa, 12135465-00f5-5ca0-8bee-a8b9c9175c4e, f203347f-9961-58da-914e-3cb7727cda2c, 0bd0cb33-e9d1-56c2-94e6-a47e5e468011, efce2551-962f-59c6-aa5a-b091bb894415, 4c8a2047-1b3a-5d2a-a03b-3ec0a1a19a9a
+> ⚖️ CTB, art. 230, XVIII (veículo em mau estado de conservação), planalto.gov.br. Indicador de desgaste (TWI, 1,6 mm): Resolução Contran 558/1980. Lastro de 75%: manuais de fabricantes de pneus agrícolas.
+
+---
+
+## VA-1792 · Pontos que mais caem: servidores, acessibilidade e outros (1)
+`pontos-servidores-publicos-1-2` · Servidores públicos · 6 questões · fila n.º 915 · Obras/ambiente (ocre)
+<!-- fila n=915 -->
+
+1. **abertura**
+   - "Pacote misto que cai em prova técnica: servidor, patrimônio genético, rampa, energia, grãos e bytes."
+   - _tela:_ seis ícones em grade: carteira de servidor, folha, rampa, poste, silo e chip.
+2. **servidor**
+   - "Vencimento é o valor-base do cargo; remuneração é o vencimento mais as vantagens. Cargos de atribuições iguais ou parecidas têm vencimentos iguais, a isonomia, e ninguém ganha acima do teto da Constituição."
+   - _tela:_ **tabela comparativa**: vencimento × remuneração, com blocos se empilhando até a linha do teto.
+3. **patrimonio-genetico**
+   - "Povos indígenas, comunidades tradicionais e agricultores familiares guardam conhecimento sobre plantas e animais. Quem usa esse conhecimento para fazer produto precisa repartir os benefícios com eles."
+   - _tela:_ **fluxograma**: conhecimento tradicional → pesquisa → produto → parte dos ganhos volta à comunidade.
+4. **rampa**
+   - "Rampa de pedestre tem inclinação máxima de 8,33 por cento, que é 1 para 12: para subir 1 metro, são 12 metros de rampa."
+   - _tela:_ **contador**: triângulo com 1 m de altura e 12 m de base, e o 8,33% aparecendo.
+5. **energia**
+   - "Na energia elétrica, o grupo A é de alta tensão, a partir de 2,3 quilovolts. O grupo B é de baixa tensão e se divide em residencial, rural, demais classes e iluminação pública."
+   - _tela:_ **classificação em caixas**: B1 casa, B2 sítio, B3 comércio, B4 poste.
+6. **graos-bytes**
+   - "Grão armazenado perde qualidade com mofo, fermentação, cheiro estranho e mistura de impurezas, e o calor com umidade acelera os fungos. E na informática, cada unidade vale 1.024 da anterior: 1.024 terabytes formam um petabyte."
+   - _tela:_ **pergunta-relâmpago**: escada KB → MB → GB → TB → PB, cada degrau ×1.024.
+
+**Resumo:** "Isonomia e teto" · "Conhecimento tradicional: repartir benefícios" · "Rampa: 8,33% (1:12)" · "1 PB = 1.024 TB".
+
+> 🎯 Questões-alvo: 71d971c8-0a69-5c20-b04f-ddd92ea1e698, 0594e30d-1f64-541a-8db9-f162590da3c1, 982d3c74-7f33-5130-9552-035eaaf93664, fe9bf061-65c4-529e-937e-3d680a46b75e, 46daf2e4-7be2-56de-b100-ed2f37ac9b77, f2081189-93d2-5c33-ae8b-4830102631cb
+> ⚖️ CF, art. 37, XI (teto) e art. 39, § 1º; Lei 13.123/2015 (patrimônio genético e repartição de benefícios); ANEEL, Resolução Normativa 1.000/2021, art. 2º e art. 184 (grupos A e B e subgrupos B1 a B4) — gov.br/aneel; rampa de 8,33%: ABNT NBR 9050 (dado público, repetido no guia de acessibilidade do governo federal).
+> A questão de servidor cita o estatuto de outro município: o vídeo usa só a regra da Constituição.
+
+---
+
+## VA-1793 · Pontos que mais caem: vigilância patrimonial e portaria (2)
+`pontos-vigilancia-patrimonial-portaria-2` · Vigilância patrimonial e portaria · 3 questões · fila n.º 916 · Operacional (laranja)
+<!-- fila n=916 -->
+
+1. **abertura**
+   - "Três situações da ronda: vidro quebrado, suspeita de invasão e o que o agente precisa ter à mão."
+   - _tela:_ lanterna acendendo num corredor escuro.
+2. **vidro**
+   - "Achou vidro quebrado na ronda? Primeiro investigue: houve tentativa de invasão? Tem pedra ou objeto jogado? A abertura deixa o prédio vulnerável? Depois recolha os cacos e registre. Sair para comprar vidro não é tarefa do agente."
+   - _tela:_ **fluxograma**: ver → investigar → proteger o local → recolher → registrar e comunicar.
+3. **invasao**
+   - "Suspeita de invasor de madrugada: fique em local seguro e com boa visão, acenda as luzes, chame a polícia e avise os superiores. Abandonar o posto gritando só alerta o invasor e expõe você."
+   - _tela:_ **tabela comparativa**: faça (abrigo, luz, 190, chefia) × não faça (gritar, correr atrás).
+4. **acesso**
+   - "O agente precisa de acesso ao que protege o prédio: câmeras, portão, telefone e rádio, e os registros de água e de energia. Armário pessoal dos funcionários não é da conta dele."
+   - _tela:_ **classificação em caixas**: chaveiro com chaves "portão", "quadro de luz", "registro" ✓ e "armário do colega" ✗.
+5. **pergunta**
+   - "Pergunta-relâmpago: ouviu barulho no fundo do prédio. Vai sozinho ver no escuro? Não: luz, abrigo e polícia."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Vidro quebrado: investigue antes de varrer" · "Invasão: abrigo, luz e 190" · "Acesso ao prédio, não ao armário".
+
+> 🎯 Questões-alvo: fbc9dced-314e-5bbf-99f2-08a6a9c8b0f1, f7ffb3c8-0c06-5773-9de0-d8c0ae5f1ca0, 4c97c3d8-f370-5a2b-8400-ffed53bf3279
+> ⚖️ Rotina de vigia, sem norma.
+
+---
+
+## VA-1794 · Instalação elétrica de baixa tensão: cores, bitolas e DR
+`cores-condutores-nbr-5410` · Eletricidade básica · 17 questões · fila n.º 929 · Operacional (laranja)
+<!-- fila n=929 -->
+
+1. **norma**
+   - "A norma técnica de instalações elétricas de baixa tensão vale para casas, prédios e comércio. Alta tensão e rede da concessionária têm outras normas."
+   - _tela:_ **cartão** "instalações de baixa tensão" com uma casa e um prédio; poste de alta tensão em cinza.
+2. **cores**
+   - "As cores dos fios têm função. Azul-claro é o neutro. Verde com amarelo, ou só verde, é o fio terra, de proteção. Fase pode ser preto, vermelho, marrom ou cinza, mas nunca azul-claro nem verde."
+   - _tela:_ **classificação em caixas**: três fios entrando em três caixas: neutro, terra e fase.
+3. **bitola**
+   - "Seção mínima do fio de cobre: 1,5 milímetro quadrado nos circuitos de iluminação e 2,5 nas tomadas."
+   - _tela:_ **contador**: corte de dois fios com 1,5 e 2,5 mm² e uma lâmpada e uma tomada.
+4. **dimensionar**
+   - "Para dimensionar um circuito, olha-se a corrente que o fio aguenta, a queda de tensão ao longo do cabo, a temperatura do ambiente, quantos circuitos dividem o mesmo eletroduto e a proteção certa."
+   - _tela:_ **fluxograma**: carga → corrente → fio que aguenta → queda de tensão → disjuntor.
+5. **dr**
+   - "O DR de 30 miliampères é obrigatório nos pontos molhados e expostos: banheiro, cozinha, lavanderia, área de serviço, garagem e tomadas externas. Ele desliga se houver fuga de corrente pelo corpo."
+   - _tela:_ **mapa** em planta baixa com os cômodos molhados piscando em azul.
+6. **pergunta**
+   - "Pergunta-relâmpago: abriu a caixa e viu um fio azul-claro. É fase, neutro ou terra? Neutro."
+   - _tela:_ **pergunta-relâmpago** com o fio azul-claro em destaque.
+
+**Resumo:** "Azul-claro: neutro" · "Verde-amarelo: terra" · "1,5 mm² luz, 2,5 mm² tomada" · "DR 30 mA nas áreas molhadas".
+
+> 🎯 Questões-alvo: 5da20c11-8688-5cee-aed0-ea01d307dcb9, b9ea5e56-3b8d-5f7d-ad77-b6ea38c996ed, 112c7e1d-66e6-540b-bb36-5018a1f40ad9, 1c2a5dfd-d309-54c5-acdb-fce203cc157d, 2f4fa1c5-eed3-5b7d-a577-a19c13e884cb, 3d62d9dc-607f-57b0-aecb-5f1597b6cc3b
+> ⚖️ ABNT NBR 5410 (paga): o vídeo usa só regras amplamente públicas (cores, seções mínimas, DR de 30 mA), repetidas em cartilhas oficiais, como as do Procel e das concessionárias. Sem número de item da norma.

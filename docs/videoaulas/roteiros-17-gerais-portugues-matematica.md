@@ -2288,3 +2288,61 @@ Itens da [fila-videos.json](../plano-conteudo/fila-videos.json) com área "Geral
 > Fonte: Lei 14.902/2024 (planalto.gov.br); Código Eleitoral e Constituição Federal, arts. 45 e 46; TSE (eleições de 04/10/2026); MAPA (gov.br/agricultura, balança do agro); ANP (produção por estado). ⚖️ Situação das tarifas EUA–Brasil e o recorde do agro de 2026.
 
 ---
+
+## VA-2571 · Pontos que mais caem: Porcentagem 2 (prazo, valorização e variação)
+`pontos-porcentagem-2` · Porcentagem · 6 questões · lote 0
+<!-- fila n=372 -->
+
+0. **abertura**
+   - "Cinco armadilhas de porcentagem, com números de exemplo. A pergunta-chave é sempre: por cento de quê?"
+   - _tela:_ **cartão** "% de quê?" e cinco etiquetas.
+1. **prazo-restante**
+   - "Um prazo de 600 dias, e já passaram 40%. Quanto falta? 100 menos 40, 60%. 60% de 600 é 360 dias."
+   - _tela:_ **barra** de 600 dias com 40% pintado e os 60% restantes acendendo com "360".
+2. **valorizacao-sobre-o-pago**
+   - "Comprou por 160 mil, hoje vale 200 mil. A valorização se calcula sobre o que foi pago: ganhou 40 mil, e 40 dividido por 160 dá 0,25. 25%."
+   - "Se você dividir por 200, dá 20%, e está errado: a base é o valor de partida."
+   - _tela:_ **fluxograma**: 200 − 160 = 40 → 40 ÷ 160 = 25%. Fala 2: a divisão por 200 aparece riscada.
+3. **variacao-percentual**
+   - "Variação percentual é a diferença dividida pelo valor inicial. De 2.500 para 2.200: caiu 300. 300 dividido por 2.500, 0,12. Queda de 12%."
+   - _tela:_ **contador** descendo de 2.500 a 2.200 e a fórmula (final − inicial) ÷ inicial.
+4. **porcentagem-e-divisao**
+   - "Um prêmio de 500 mil: o ganhador fica com 40% e divide o resto entre 4 pessoas. O resto é 60%, 300 mil. Dividido por 4, 75 mil para cada."
+   - _tela:_ **pizza** de 500 mil com 40% de um lado e 60% partido em quatro fatias de 75 mil.
+5. **juntar-dois-grupos**
+   - "Dois grupos de tamanhos diferentes não se juntam pela média das porcentagens. 400 homens, metade sim: 200. 600 mulheres, 70% sim: 420. Total: 620 de 1.000, 62%. A média de 50 e 70 daria 60%, e está errada."
+   - _tela:_ **tabela** grupo × total × porcentagem × quantidade; a soma 620/1.000 = 62% acende, e o "60%" aparece riscado ao lado.
+
+**Resumo:** "Valorização: divide pelo que pagou" · "Variação = diferença ÷ inicial" · "Grupos diferentes: some as quantidades".
+
+> Questões-alvo: a9c5c938-ff90-50a5-9885-5325d18f319c, ad50dc23-3d89-5b88-b136-4ea03c74e566, d80a0138-a4d7-5a0e-ae11-f6d151ab4bc4, 3dbcd3cb-6381-5125-860f-160c70f91dd8, 4abe90d1-57c0-501a-86e1-68fcafc4b431, 9460cbbd-ef0b-510f-b3a0-67d85afe21c1
+> Fonte: exemplos autorais, números conferidos (0,6 × 600 = 360; 40 ÷ 160 = 0,25; 300 ÷ 2.500 = 0,12; 0,6 × 500.000 ÷ 4 = 75.000; 200 + 420 = 620 de 1.000 = 62%).
+
+---
+
+## VA-2572 · Pontos que mais caem: escola municipal, feriados religiosos e folclore
+`pontos-realidade-municipal-10` · Realidade municipal · 6 questões · lote 0
+<!-- fila n=373 -->
+
+0. **abertura**
+   - "Três assuntos que toda cidade tem: a escola do município, os feriados religiosos e os grupos de tradição."
+   - _tela:_ **cartões** com uma escola, um calendário e uma roupa típica.
+1. **rede-municipal**
+   - "Cada nível de governo cuida de uma parte da educação. O município cuida da educação infantil, a creche e a pré-escola, e prioriza o ensino fundamental. O estado cuida do ensino médio. Por isso, escola municipal é, em geral, de crianças pequenas e do fundamental."
+   - _tela:_ **tabela comparativa** município × estado × União, com as etapas de ensino em cada coluna.
+2. **feriados-religiosos**
+   - "Além dos feriados nacionais, como 12 de outubro, dia de Nossa Senhora Aparecida, e o Natal, cada município pode ter até quatro feriados religiosos por lei municipal, contando a Sexta-feira Santa. Em geral, um deles é o dia do padroeiro ou da padroeira da cidade."
+   - _tela:_ **calendário** com os feriados nacionais em verde e quatro espaços em branco marcados "feriados do seu município", um deles com o ícone de padroeiro.
+3. **padroeiros**
+   - "Algumas devoções aparecem muito no Paraná: Nossa Senhora do Rocio é a padroeira do estado, com santuário em Paranaguá. Imaculada Conceição, Sagrado Coração de Jesus, São Sebastião e Santo Antônio são padroeiros de muitas cidades."
+   - _tela:_ **mapa animado** do Paraná com o santuário em Paranaguá e ícones de devoção espalhados.
+4. **grupos-folcloricos**
+   - "Os grupos folclóricos mantêm a tradição dos imigrantes. No Centro-Sul, grupos de dança ucraniana e polonesa, com nomes na língua de origem. No oeste e no sudoeste, os CTGs, Centros de Tradições Gaúchas. E no litoral, o fandango caiçara, com tamancos."
+   - _tela:_ **mapa animado** do Paraná com três figurinos: ucraniano no Centro-Sul, gaúcho no oeste, caiçara no litoral.
+
+**Resumo:** "Município: creche, pré-escola e fundamental" · "Até 4 feriados religiosos municipais" · "Folclore segue a imigração da região".
+
+> Questões-alvo (conceito): 66bbc204-95ff-5fa8-bb6f-7d34a66be1a5, 0ffb3672-4564-5e6b-9d64-7f339652f0be, 9f470778-7e0c-51ca-8b51-e049bf3e230c. Os nomes próprios de cada cidade estão em [Fora de vídeo](#fora-de-vídeo).
+> Fonte: Constituição Federal, art. 211, § 2º; LDB (Lei 9.394/1996), art. 11, V; Lei 9.093/1995, art. 2º (feriados religiosos); Lei estadual sobre a padroeira do Paraná ⚖️; IPHAN (fandango caiçara, Registro do Patrimônio Imaterial).
+
+---
