@@ -2426,3 +2426,276 @@ Roteiros da fila `docs/plano-conteudo/fila-videos.json` com área "Saúde". Form
 **Questões-alvo:** 45e756b8-029a-5dff-a3a0-b2652f1a6171 · e0c67baa-db1d-5451-8938-c22120e5c635 · f0018826-a80b-5303-b074-bfdf32ac32fe · a93d039c-49f3-5570-b7b3-9ecd583a3991
 
 > ⚖️ Portaria SVS/MS 344/1998 e Portaria SVS/MS 6/1999 (instruções), com as RDCs posteriores (gov.br/anvisa); conferir prazos de validade e limites de quantidade por lista antes de citar números. Listas e cores das receitas no VA-246.
+
+---
+
+## VA-280 · Pólipo de vesícula biliar: quando operar e quando só acompanhar
+`polipo-vesicula-quando-operar` (slug da fila: `polipos-vesicula-biliar-quando-operar`) · Clínica cirúrgica · 5 questões · fila nº 291
+
+1. **achado**
+   - "Pólipo de vesícula quase sempre é achado por acaso no ultrassom. A maioria é pseudopólipo de colesterol, que não vira câncer."
+   - _tela:_ [cartão de lei] vesícula no ultrassom com um pontinho na parede.
+2. **regua**
+   - "A régua é o tamanho. De 10 milímetros para cima, a recomendação é retirar a vesícula, a colecistectomia."
+   - _tela:_ [contador] régua de 0 a 15 mm, com a faixa a partir de 10 em vermelho.
+3. **menores**
+   - "Entre 6 e 9 milímetros, acompanha-se com ultrassom. Os muito pequenos, sem fator de risco, em geral não precisam de cirurgia."
+   - _tela:_ [classificação em caixas] três faixas: pequeno · 6–9 mm acompanhar · 10+ operar.
+4. **risco**
+   - "Fatores que puxam para a cirurgia mesmo abaixo de 10: crescimento no seguimento, pólipo de base larga, idade acima de 50, colangite esclerosante primária e sintomas de cólica biliar."
+   - _tela:_ [classificação em caixas] cinco placas de alerta.
+5. **dor**
+   - "Cuidado com a dor: um pólipo pequeno raramente explica dor no lado direito. Procure outra causa, como cálculo, antes de culpar o pólipo."
+   - _tela:_ [tabela comparativa] pólipo pequeno × cálculo, com a seta da dor apontando para o cálculo.
+6. **pergunta**
+   - "Pergunta-relâmpago: pólipo de 12 milímetros, sem sintomas. Acompanhar ou operar?"
+   - _tela:_ [pergunta-relâmpago] a régua pisca em 12.
+
+**Resumo:** "10 mm ou mais: operar" · "6 a 9 mm: acompanhar" · "Crescer ou base larga: operar".
+
+**Questões-alvo:** e54d4375-a5c7-5bb6-9365-4cf2acf478b1 · dd4f56e8-980d-5641-854d-6451b9ec32b0
+
+> ⚖️ Consenso europeu de pólipos de vesícula (ESGAR/EAES/EFISDS/ESGE, 2022) e Society of Radiologists in Ultrasound (2022); conferir os cortes de seguimento antes de gravar. O pacote do tema tem poucas questões de vesícula; as outras (bexiga, próstata, cólon) ficam para a fila seguinte.
+
+---
+
+## VA-281 · Perna inchada de um lado só: trombose e o que a imita
+`edema-unilateral-tvp-imitadores` (slug da fila: `inchaco-uma-perna-so-que`) · Clínica médica · 5 questões · fila nº 292
+
+1. **tvp**
+   - "Perna inchada de um lado só, com dor na panturrilha, faz pensar primeiro em trombose venosa profunda, um coágulo na veia."
+   - _tela:_ [cartão de lei] duas pernas, uma maior e vermelha.
+2. **perigo**
+   - "O perigo é o coágulo soltar e ir para o pulmão: a embolia pulmonar. A maioria das embolias vem das veias profundas das pernas."
+   - _tela:_ [fluxograma] coágulo na perna → coração → pulmão.
+3. **imitadores**
+   - "Mas várias coisas imitam a trombose: celulite, a infecção da pele; ruptura de cisto de Baker, atrás do joelho; trauma ou hematoma no músculo; insuficiência venosa crônica; e compressão de veia ou de linfático na pelve."
+   - _tela:_ [classificação em caixas] cinco caixas com ícone: pele vermelha · joelho · músculo · varizes · pelve.
+4. **bilateral**
+   - "Já o inchaço dos dois lados puxa para causas gerais: coração, rim, fígado ou remédio, como o anlodipino."
+   - _tela:_ [tabela comparativa] um lado: causa local × dois lados: causa geral.
+5. **investigar**
+   - "Para separar, usa-se a probabilidade clínica, como o escore de Wells, o D-dímero, que afasta trombose quando vem normal em quem tem baixa chance, e o ultrassom com doppler."
+   - _tela:_ [fluxograma] Wells → D-dímero → doppler.
+6. **pergunta**
+   - "Pergunta-relâmpago: inchaço nas duas pernas depois de começar anlodipino. Trombose ou efeito do remédio?"
+   - _tela:_ [pergunta-relâmpago] duas pernas e um frasco.
+
+**Resumo:** "Um lado: pensar em TVP" · "Imitadores: celulite, Baker, trauma, varizes, pelve" · "Wells, D-dímero, doppler".
+
+**Questões-alvo:** cd5cece6-4574-581a-a1ad-7e329e5f7c73 · 8e38006a-9264-52be-bd66-57014926fcac · 26fe614b-0bad-56c3-8488-57d0d88af105 · 2ed9f579-8c71-5855-9a26-47b4eddc6bad
+
+> Fonte: Manual MSD (Trombose venosa profunda) e Sociedade Brasileira de Angiologia e Cirurgia Vascular; sem norma do MS a conferir.
+
+---
+
+## VA-282 · Prolapso genital e a classificação POP-Q
+`pop-q-prolapso-genital` (slug da fila: `classificacao-pop-q-prolapso-genital`) · Ginecologia e obstetrícia · 5 questões · fila nº 293
+
+1. **o-que**
+   - "Prolapso genital é a descida da bexiga, do útero ou do reto pela vagina, quando os ligamentos e músculos de sustentação enfraquecem."
+   - _tela:_ [cartão de lei] pelve com os órgãos descendo.
+2. **sustentacao**
+   - "Quem segura: o ligamento uterossacro prende o colo atrás, no sacro. O cardinal prende o colo dos lados, na parede da pelve. E o assoalho pélvico sustenta por baixo."
+   - _tela:_ [classificação em caixas] três cabos segurando o útero: atrás · lados · embaixo.
+3. **zero**
+   - "No POP-Q, o ponto zero é o hímen. Acima dele, os números são negativos; abaixo, positivos, em centímetros."
+   - _tela:_ [linha do tempo] régua vertical com o 0 no hímen, negativos em cima e positivos embaixo.
+4. **pontos**
+   - "Os pontos: Aa e Ba na parede da frente, Ap e Bp na de trás, C no colo do útero e D no fundo de saco atrás do colo, que só existe em quem tem útero."
+   - _tela:_ [classificação em caixas] desenho da vagina com seis pontos marcados.
+5. **estadios**
+   - "Estádio 0: sem prolapso. 1: o ponto mais baixo fica mais de 1 centímetro acima do hímen. 2: entre 1 acima e 1 abaixo. 3: mais de 1 abaixo, sem sair tudo. 4: eversão completa."
+   - _tela:_ [pirâmide] cinco degraus, do 0 ao 4.
+6. **pergunta**
+   - "Pergunta-relâmpago: ponto mais baixo exatamente no hímen. Que estádio?"
+   - _tela:_ [pergunta-relâmpago] o ponto para no zero da régua.
+
+**Resumo:** "Hímen = zero" · "Aa, Ba frente · Ap, Bp trás · C colo · D fundo de saco" · "Estádios 0 a 4".
+
+**Questões-alvo:** 0158ac45-6e33-558c-b9ef-e321f00de49f · 2d53fe07-3efa-54ad-89bf-3f432cd11ddb · 0296d8b6-7e34-5f70-b252-41e4b542663f · 759e612e-534a-5dee-8a47-4a939b1c97dc
+
+> Fonte: International Continence Society, POP-Q (Bump et al., 1996), adotado pela Febrasgo; sem norma do MS a conferir.
+
+---
+
+## VA-283 · Doença hemorrágica do recém-nascido: vitamina K e o diagnóstico
+`doenca-hemorragica-recem-nascido` (slug da fila: `diagnostico-doenca-hemorragica-recem-nascido`) · Pediatria · 5 questões · fila nº 294
+
+1. **causa**
+   - "A doença hemorrágica do recém-nascido é sangramento por falta de vitamina K. O bebê nasce com pouca, e o leite materno tem pouca."
+   - _tela:_ [cartão de lei] gota de sangue com "falta de vitamina K".
+2. **fatores**
+   - "A vitamina K é necessária para o fígado fabricar os fatores de coagulação 2, 7, 9 e 10."
+   - _tela:_ [contador] os números II, VII, IX e X apagando.
+3. **formas**
+   - "Três formas. Precoce, nas primeiras 24 horas, ligada a remédios da mãe, como anticonvulsivantes. Clássica, entre o segundo e o sétimo dia, com sangue no umbigo e no intestino. Tardia, entre a 2ª e a 12ª semana, a mais grave, com sangramento no cérebro."
+   - _tela:_ [linha do tempo] 24 h · 2–7 dias · 2–12 semanas.
+4. **exames**
+   - "Nos exames, o tempo de protrombina e o TTPa ficam alargados. Mas plaquetas e fibrinogênio são normais: isso a separa de outras causas de sangramento."
+   - _tela:_ [tabela comparativa] TP ↑ · TTPa ↑ × plaquetas = · fibrinogênio =.
+5. **prevencao**
+   - "A prevenção é simples: vitamina K intramuscular logo depois do nascimento, em todo recém-nascido. Com a vitamina, o sangramento corrige."
+   - _tela:_ [fluxograma] nascimento → vitamina K IM → coagulação normal.
+6. **pergunta**
+   - "Pergunta-relâmpago: na doença hemorrágica, as plaquetas estão baixas ou normais?"
+   - _tela:_ [pergunta-relâmpago] tubo de sangue girando.
+
+**Resumo:** "Falta de vitamina K: fatores II, VII, IX, X" · "Precoce, clássica, tardia" · "TP e TTPa ↑, plaquetas normais".
+
+**Questões-alvo:** c494e572-848c-5f0b-b33d-69fa738039de · d6943383-1759-59ff-915b-4e0b5a3b8ec3
+
+> ⚖️ Ministério da Saúde, *Atenção à Saúde do Recém-Nascido*, vol. 1 (bvsms.saude.gov.br) e Sociedade Brasileira de Pediatria; conferir a dose de vitamina K por peso antes de pôr número na tela.
+
+---
+
+## VA-284 · Tumores do sistema nervoso central na infância
+`tumores-snc-infancia` (slug da fila: `tumores-sistema-nervoso-central-infancia`) · Saúde da criança · 5 questões · fila nº 295
+
+1. **peso**
+   - "Os tumores do cérebro e da medula são os tumores sólidos mais comuns na infância e a principal causa de morte por câncer em crianças. Em frequência, só perdem para as leucemias."
+   - _tela:_ [pirâmide] ranking: leucemias · tumores do SNC · outros.
+2. **onde**
+   - "Em criança, a maioria fica na parte de trás e de baixo do crânio, a fossa posterior, perto do cerebelo. Exemplos: meduloblastoma, astrocitoma do cerebelo e ependimoma."
+   - _tela:_ [cartão de lei] crânio com a fossa posterior acesa.
+3. **sinais**
+   - "O sinal mais comum é a pressão alta dentro da cabeça: dor de cabeça pela manhã, vômitos, muitas vezes em jato, e alteração no fundo de olho. Pelo cerebelo, vem o desequilíbrio ao andar."
+   - _tela:_ [classificação em caixas] quatro ícones: cabeça ao acordar · vômito · olho · passos tortos.
+4. **bebe**
+   - "No bebê, cuja moleira ainda está aberta, a cabeça cresce demais e a moleira fica abaulada."
+   - _tela:_ [tabela comparativa] criança maior: dor e vômito × bebê: cabeça cresce.
+5. **exame**
+   - "O exame de escolha é a ressonância magnética, que mostra melhor o tecido. Para ver se o tumor se espalhou, faz-se ressonância de toda a coluna e exame do líquor."
+   - _tela:_ [fluxograma] suspeita → ressonância do crânio → ressonância da coluna + líquor.
+6. **pergunta**
+   - "Pergunta-relâmpago: criança com dor de cabeça ao acordar, vômitos e desequilíbrio. Qual região do cérebro vem à mente?"
+   - _tela:_ [pergunta-relâmpago] o cerebelo pisca.
+
+**Resumo:** "Tumor sólido mais comum da infância" · "Fossa posterior" · "Cefaleia matinal, vômito, desequilíbrio · ressonância".
+
+**Questões-alvo:** 8c8457dd-f44c-515b-8d88-6e1d6b7f6c68 · 92d38fd0-d312-59bc-8f43-6976e9575ec1 · f08ef5fe-75eb-5106-811f-a02c11ea512a
+
+> Fonte: INCA, *Câncer infantojuvenil* (gov.br/inca) e Manual MSD (Tumores do sistema nervoso central em crianças).
+
+---
+
+## VA-285 · Gravidez ectópica: quando dá para tratar sem cirurgia
+`gravidez-ectopica-tratamento` (slug da fila: `gravidez-ectopica-quando-tratamento-clinico`) · Saúde da mulher · 5 questões · fila nº 296
+
+1. **o-que**
+   - "Gravidez ectópica é a gestação implantada fora do útero, quase sempre na tuba. Ela não tem como seguir e pode romper e sangrar."
+   - _tela:_ [cartão de lei] útero vazio e um ponto na tuba.
+2. **quadro**
+   - "O trio clássico: atraso menstrual, dor de um lado da barriga e sangramento vaginal. Fatores de risco: inflamação pélvica, cirurgia na tuba, ectópica anterior e reprodução assistida."
+   - _tela:_ [classificação em caixas] três ícones do trio e quatro de risco.
+3. **diagnostico**
+   - "O diagnóstico junta o beta-hCG no sangue com o ultrassom transvaginal: hormônio alto e útero vazio, com massa ao lado, falam a favor."
+   - _tela:_ [fluxograma] beta-hCG + ultrassom → útero vazio + massa anexial.
+4. **opcoes**
+   - "São três caminhos. Expectante, se o beta-hCG está baixo e caindo. Clínico, com metotrexato. E cirurgia."
+   - _tela:_ [classificação em caixas] três portas: esperar · remédio · cirurgia.
+5. **clinico**
+   - "O metotrexato serve para a paciente estável, com a tuba íntegra, massa pequena, beta-hCG não muito alto, sem batimento do embrião e que consegue voltar para os exames. Rotura ou instabilidade vão para a cirurgia."
+   - _tela:_ [tabela comparativa] metotrexato: estável, pequena, sem batimento × cirurgia: rota, instável.
+6. **seguimento**
+   - "Depois do remédio, o beta-hCG é repetido nos dias seguintes e tem de cair. Se não cai, repete a dose ou opera."
+   - _tela:_ [linha do tempo] dia 1 remédio → dia 4 → dia 7: queda do hormônio.
+7. **pergunta**
+   - "Pergunta-relâmpago: ectópica rota com pressão caindo. Metotrexato ou cirurgia?"
+   - _tela:_ [pergunta-relâmpago] as três portas piscam.
+
+**Resumo:** "Atraso, dor de um lado, sangramento" · "Metotrexato: estável, pequena, sem batimento" · "Rota ou instável: cirurgia".
+
+**Questões-alvo:** 4356942d-7e14-5ab6-b1a1-128a5325cf26 · 5ade83b1-3944-5215-9f04-9c7321868102
+
+> ⚖️ Febrasgo, protocolo *Gravidez ectópica* e Ministério da Saúde, *Manual de Gestação de Alto Risco* (2022, bvsms.saude.gov.br); conferir os cortes de beta-hCG e de tamanho da massa no protocolo antes de pôr números na tela.
+
+---
+
+## VA-286 · Pré-eclâmpsia: sinais de gravidade e conduta
+`pre-eclampsia-gravidade-conduta` (slug da fila: `pre-eclampsia-sinais-gravidade-conduta`) · Ginecologia e obstetrícia · 5 questões · fila nº 297
+
+1. **tipos**
+   - "Pressão alta na gravidez tem nomes diferentes. Crônica: já existia ou aparece antes de 20 semanas. Gestacional: aparece depois de 20 semanas, sem outros achados. Pré-eclâmpsia: depois de 20 semanas, com proteína na urina ou lesão de órgão."
+   - _tela:_ [linha do tempo] gestação com o marco de 20 semanas separando crônica de gestacional e pré-eclâmpsia.
+2. **gravidade**
+   - "Sinais de gravidade: pressão de 16 por 11 ou mais, dor de cabeça forte, visão com pontos brilhantes, dor no estômago ou do lado direito, pouca urina, falta de ar, e exames com plaquetas baixas, fígado ou rim alterados."
+   - _tela:_ [classificação em caixas] placas vermelhas acendendo uma a uma.
+3. **magnesio**
+   - "Com gravidade, entra o sulfato de magnésio, que previne e trata a convulsão, a eclâmpsia. Antes de cada dose, confere-se reflexo do joelho, respiração e urina. O antídoto é o gluconato de cálcio."
+   - _tela:_ [fluxograma] reflexo ✓ · respiração ✓ · urina ✓ → magnésio; ao lado, frasco "gluconato de cálcio".
+4. **pressao**
+   - "A pressão muito alta é baixada com remédio próprio da gestação, como hidralazina ou nifedipino. O tratamento definitivo é o parto, no momento certo para mãe e bebê."
+   - _tela:_ [tabela comparativa] baixar a pressão × tratar de vez: parto.
+5. **prevencao**
+   - "Em quem tem alto risco, o AAS em dose baixa, iniciado no começo da gestação, ajuda a prevenir a pré-eclâmpsia."
+   - _tela:_ [linha do tempo] AAS começando entre 12 e 16 semanas.
+6. **pergunta**
+   - "Pergunta-relâmpago: que remédio previne a convulsão da eclâmpsia?"
+   - _tela:_ [pergunta-relâmpago] três frascos girando.
+
+**Resumo:** "Depois de 20 semanas + proteinúria ou lesão" · "Gravidade: 160/110, cefaleia, visão, epigástrio" · "Sulfato de magnésio; antídoto: cálcio".
+
+**Questões-alvo:** 53b40719-e16a-525a-a50f-46aea039a2cc · 721e9375-6c40-5a18-b1a4-3244f7c845c8 · d862dd59-33be-5d60-9401-7ccec9eb189f · 991ae9f1-52cd-51e5-bcb1-1ead36bd4a91
+
+> ⚖️ Ministério da Saúde, *Manual de Gestação de Alto Risco* (2022) e Febrasgo, protocolo *Pré-eclâmpsia* (bvsms.saude.gov.br, febrasgo.org.br); conferir dose e período do AAS antes de gravar. Questões-alvo achadas por busca no enunciado, porque o pacote da fila trazia questões de outro tema.
+
+---
+
+## VA-287 · Ansiedade, depressão e TEA: como reconhecer cada um
+`ansiedade-depressao-tea` (slug da fila: `saude-mental-depressao-ansiedade-tea`) · Saúde mental · 5 questões · fila nº 298
+
+1. **tres**
+   - "Três quadros aparecem muito na atenção básica: ansiedade, depressão e transtorno do espectro autista. São bem diferentes."
+   - _tela:_ [tabela comparativa] três colunas vazias.
+2. **ansiedade**
+   - "Na ansiedade generalizada, a pessoa se preocupa demais, com quase tudo, e não consegue controlar, por pelo menos seis meses. Vem com inquietação, cansaço, irritação, tensão muscular e sono ruim."
+   - _tela:_ [tabela comparativa] coluna "ansiedade": preocupação · 6 meses.
+3. **depressao**
+   - "Na depressão, por pelo menos duas semanas, há tristeza ou perda do prazer, com mudanças de sono, apetite e energia."
+   - _tela:_ [tabela comparativa] coluna "depressão": tristeza · anedonia · 2 semanas.
+4. **tea**
+   - "O TEA não é transtorno do humor: é do neurodesenvolvimento. Começa cedo e junta dificuldade na comunicação e na interação social com comportamentos e interesses restritos e repetitivos."
+   - _tela:_ [tabela comparativa] coluna "TEA": comunicação · repetição · desde cedo.
+5. **niveis**
+   - "O DSM-5 classifica o TEA por nível de suporte: 1, 2 ou 3. E, no Brasil, a lei reconhece a pessoa com TEA como pessoa com deficiência, com todos os direitos."
+   - _tela:_ [pirâmide] três degraus de suporte; cartão "Lei 12.764/2012".
+6. **pergunta**
+   - "Pergunta-relâmpago: TEA é um transtorno do humor ou do neurodesenvolvimento?"
+   - _tela:_ [pergunta-relâmpago] as três colunas piscam.
+
+**Resumo:** "Ansiedade: preocupação, 6 meses" · "Depressão: tristeza ou anedonia, 2 semanas" · "TEA: neurodesenvolvimento, níveis 1 a 3".
+
+**Questões-alvo:** 837c05ce-2b54-59d8-b631-2c22355e2c37 · 0abbb3d4-8d11-515e-9836-a4d78c881f13 · 92c2e267-b13f-5010-b1c7-068bc5fdfe63 · 937477aa-0767-5c9a-93ef-94550dddad4b · 14e83869-7e4b-5a54-bbf3-266694a6a834
+
+> Fonte: DSM-5-TR; Lei 12.764/2012 (planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12764.htm). Questões-alvo achadas por busca no enunciado; o pacote da fila misturava bipolar e suicídio (ver VA-263).
+
+---
+
+## VA-288 · Zoonoses: o que são, como se classificam e qual agente causa cada uma
+`zoonoses-classificacao-agentes` (slug da fila: `zoonoses-tipo-agente-que-causa`) · Doenças transmissíveis · 5 questões · fila nº 300
+
+1. **conceito**
+   - "Zoonose é doença infecciosa que passa entre animais e pessoas."
+   - _tela:_ [cartão de lei] cachorro, gato e rato ligados a uma pessoa.
+2. **agentes**
+   - "Ela pode ter qualquer agente. Vírus: raiva, hantavirose e febre amarela. Bactéria: leptospirose e brucelose. Protozoário: toxoplasmose, leishmaniose e Chagas. Fungo: esporotricose, muito ligada a gatos."
+   - _tela:_ [classificação em caixas] quatro caixas de agente recebendo os nomes.
+3. **direcao**
+   - "Pela direção da transmissão: antropozoonose é a doença do animal que passa ao homem, como raiva e leptospirose. Zooantroponose é do homem que passa ao animal. Anfixenose circula nos dois sentidos."
+   - _tela:_ [fluxograma] setas animal → homem · homem → animal · ⇄.
+4. **ciclo**
+   - "Pelo ciclo: direta passa de um vertebrado a outro, como a raiva. Ciclozoonose precisa de mais de um vertebrado, como a tênia. Metazoonose precisa de um invertebrado, como o mosquito ou o barbeiro. Saprozoonose precisa passar pelo ambiente, pelo solo ou pela água."
+   - _tela:_ [tabela comparativa] quatro linhas: direta · ciclo · meta · sapro, com um ícone cada.
+5. **controle**
+   - "O controle é trabalho de equipe: vacinar cães e gatos contra a raiva, controlar ratos, guarda responsável dos animais e cuidado com água e alimentos."
+   - _tela:_ [classificação em caixas] seringa · ratoeira · coleira · torneira.
+6. **pergunta**
+   - "Pergunta-relâmpago: hantavirose é causada por vírus, bactéria ou protozoário?"
+   - _tela:_ [pergunta-relâmpago] rato com um ponto de interrogação.
+
+**Resumo:** "Zoonose: animal ⇄ pessoa" · "Raiva e hanta: vírus · lepto: bactéria · toxo: protozoário" · "Direta, ciclo, meta, sapro".
+
+**Questões-alvo:** 1916e232-d872-58ce-b6ba-9558b5e4744b · 2defa69d-44b5-5e0b-8f93-94812304618b · 30d0e8e6-4d27-5d55-9ed6-f478e837232c · bcd278c9-46d8-5455-b47d-bb8cafdfeec1
+
+> Fonte: Ministério da Saúde, *Manual de Vigilância, Prevenção e Controle de Zoonoses* (2016, bvsms.saude.gov.br) e *Guia de Vigilância em Saúde*. Agentes em geral no VA-214.
