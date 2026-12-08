@@ -1,0 +1,638 @@
+{
+ "assunto": "comum-conjuntos",
+ "nome": "Operações com conjuntos",
+ "cargos": [
+  "todos"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Dados os conjuntos A = {1, 2, 3, 4, 5} e B = {4, 5, 6, 7}, o conjunto A ∩ B é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "{1, 2, 3}"
+    },
+    {
+     "letra": "B",
+     "texto": "∅ (vazio)"
+    },
+    {
+     "letra": "C",
+     "texto": "{6, 7}"
+    },
+    {
+     "letra": "D",
+     "texto": "{1, 2, 3, 4, 5, 6, 7}"
+    },
+    {
+     "letra": "E",
+     "texto": "{4, 5}"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A interseção reúne os elementos comuns aos dois conjuntos: 4 e 5.",
+   "aula": {
+    "titulo": "União, interseção e diferença",
+    "texto": "**União (A ∪ B):** tudo o que está em A **ou** em B. **Interseção (A ∩ B):** só o que está em A **e** em B ao mesmo tempo. **Diferença (A − B):** o que está em A e **não** está em B. **Complementar:** o que falta para completar o conjunto universo.",
+    "exemplos": [
+     "A = {1, 2, 3} e B = {3, 4}: A ∪ B = {1, 2, 3, 4}.",
+     "A ∩ B = {3}.",
+     "A − B = {1, 2} e B − A = {4}.",
+     "Universo {1, ..., 5} e A = {1, 2, 3}: complementar de A = {4, 5}."
+    ],
+    "macete": "União junta; interseção é o \"e\"; diferença tira.",
+    "atencao": "Na união, o elemento repetido entra **uma vez só**."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: IEZZI, Gelson; MURAKAMI, Carlos. Fundamentos de matemática elementar, v. 1: conjuntos e funções. São Paulo: Atual, cap. I e II. Item do Anexo II do edital de Palmital-PR 2026 (Matemática: operação com conjuntos; diagramas lógicos)."
+  },
+  {
+   "enunciado": "Dados os conjuntos A = {1, 2, 3, 4, 5} e B = {4, 5, 6, 7}, o conjunto A ∪ B possui quantos elementos?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "5"
+    },
+    {
+     "letra": "B",
+     "texto": "6"
+    },
+    {
+     "letra": "C",
+     "texto": "7"
+    },
+    {
+     "letra": "D",
+     "texto": "9"
+    },
+    {
+     "letra": "E",
+     "texto": "11"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A ∪ B = {1, 2, 3, 4, 5, 6, 7}: 7 elementos. Os elementos 4 e 5, que estão nos dois, entram uma vez só (5 + 4 − 2 = 7).",
+   "aula": {
+    "titulo": "União, interseção e diferença",
+    "texto": "**União (A ∪ B):** tudo o que está em A **ou** em B. **Interseção (A ∩ B):** só o que está em A **e** em B ao mesmo tempo. **Diferença (A − B):** o que está em A e **não** está em B. **Complementar:** o que falta para completar o conjunto universo.",
+    "exemplos": [
+     "A = {1, 2, 3} e B = {3, 4}: A ∪ B = {1, 2, 3, 4}.",
+     "A ∩ B = {3}.",
+     "A − B = {1, 2} e B − A = {4}.",
+     "Universo {1, ..., 5} e A = {1, 2, 3}: complementar de A = {4, 5}."
+    ],
+    "macete": "União junta; interseção é o \"e\"; diferença tira.",
+    "atencao": "Na união, o elemento repetido entra **uma vez só**."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: IEZZI, Gelson; MURAKAMI, Carlos. Fundamentos de matemática elementar, v. 1: conjuntos e funções. São Paulo: Atual, cap. I e II. Item do Anexo II do edital de Palmital-PR 2026 (Matemática: operação com conjuntos; diagramas lógicos)."
+  },
+  {
+   "enunciado": "Dados os conjuntos A = {1, 2, 3, 4, 5} e B = {4, 5, 6, 7}, o conjunto A − B é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "{1, 2, 3}"
+    },
+    {
+     "letra": "B",
+     "texto": "{4, 5}"
+    },
+    {
+     "letra": "C",
+     "texto": "{6, 7}"
+    },
+    {
+     "letra": "D",
+     "texto": "{1, 2, 3, 6, 7}"
+    },
+    {
+     "letra": "E",
+     "texto": "{1, 2, 3, 4, 5}"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A − B são os elementos de A que não estão em B: 1, 2 e 3. {6, 7} seria B − A.",
+   "aula": {
+    "titulo": "União, interseção e diferença",
+    "texto": "**União (A ∪ B):** tudo o que está em A **ou** em B. **Interseção (A ∩ B):** só o que está em A **e** em B ao mesmo tempo. **Diferença (A − B):** o que está em A e **não** está em B. **Complementar:** o que falta para completar o conjunto universo.",
+    "exemplos": [
+     "A = {1, 2, 3} e B = {3, 4}: A ∪ B = {1, 2, 3, 4}.",
+     "A ∩ B = {3}.",
+     "A − B = {1, 2} e B − A = {4}.",
+     "Universo {1, ..., 5} e A = {1, 2, 3}: complementar de A = {4, 5}."
+    ],
+    "macete": "União junta; interseção é o \"e\"; diferença tira.",
+    "atencao": "Na união, o elemento repetido entra **uma vez só**."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: IEZZI, Gelson; MURAKAMI, Carlos. Fundamentos de matemática elementar, v. 1: conjuntos e funções. São Paulo: Atual, cap. I e II. Item do Anexo II do edital de Palmital-PR 2026 (Matemática: operação com conjuntos; diagramas lógicos)."
+  },
+  {
+   "enunciado": "Considere o universo U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10} e o conjunto A dos números pares de U. O complementar de A em relação a U é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "{2, 4, 6, 8, 10}"
+    },
+    {
+     "letra": "B",
+     "texto": "{0, 1, 3, 5, 7, 9}"
+    },
+    {
+     "letra": "C",
+     "texto": "{1, 2, 3, 4, 5}"
+    },
+    {
+     "letra": "D",
+     "texto": "{1, 3, 5, 7, 9}"
+    },
+    {
+     "letra": "E",
+     "texto": "∅ (vazio)"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O complementar de A é o que falta em A para completar U: os ímpares 1, 3, 5, 7 e 9. O zero não pertence a U.",
+   "aula": {
+    "titulo": "União, interseção e diferença",
+    "texto": "**União (A ∪ B):** tudo o que está em A **ou** em B. **Interseção (A ∩ B):** só o que está em A **e** em B ao mesmo tempo. **Diferença (A − B):** o que está em A e **não** está em B. **Complementar:** o que falta para completar o conjunto universo.",
+    "exemplos": [
+     "A = {1, 2, 3} e B = {3, 4}: A ∪ B = {1, 2, 3, 4}.",
+     "A ∩ B = {3}.",
+     "A − B = {1, 2} e B − A = {4}.",
+     "Universo {1, ..., 5} e A = {1, 2, 3}: complementar de A = {4, 5}."
+    ],
+    "macete": "União junta; interseção é o \"e\"; diferença tira.",
+    "atencao": "Na união, o elemento repetido entra **uma vez só**."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: IEZZI, Gelson; MURAKAMI, Carlos. Fundamentos de matemática elementar, v. 1: conjuntos e funções. São Paulo: Atual, cap. I e II. Item do Anexo II do edital de Palmital-PR 2026 (Matemática: operação com conjuntos; diagramas lógicos)."
+  },
+  {
+   "enunciado": "Em uma pesquisa com 100 moradores, 60 disseram usar a unidade de saúde do bairro, 50 disseram usar a farmácia municipal e 20 disseram usar as duas. Quantos moradores NÃO usam nenhum dos dois serviços?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0"
+    },
+    {
+     "letra": "B",
+     "texto": "10"
+    },
+    {
+     "letra": "C",
+     "texto": "20"
+    },
+    {
+     "letra": "D",
+     "texto": "30"
+    },
+    {
+     "letra": "E",
+     "texto": "40"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Usam pelo menos um: 60 + 50 − 20 = 90. Não usam nenhum: 100 − 90 = 10.",
+   "aula": {
+    "titulo": "Contando elementos com o diagrama de Venn",
+    "texto": "Para dois conjuntos: **n(A ∪ B) = n(A) + n(B) − n(A ∩ B)**. Subtrai-se a interseção porque ela foi contada duas vezes. Comece **sempre pelo meio** do diagrama (a interseção) e depois preencha as partes de fora.",
+    "exemplos": [
+     "30 gostam de suco, 20 de refrigerante, 5 dos dois: 30 + 20 − 5 = 45 gostam de pelo menos um.",
+     "Só suco: 30 − 5 = 25. Só refrigerante: 20 − 5 = 15.",
+     "Se o grupo tem 50 pessoas: 50 − 45 = 5 não gostam de nenhum."
+    ],
+    "macete": "Do meio para fora: primeiro o \"ambos\", depois o \"só\".",
+    "atencao": "\"Só A\" é diferente de \"A\": \"A\" inclui quem também está em B."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: IEZZI, Gelson; MURAKAMI, Carlos. Fundamentos de matemática elementar, v. 1: conjuntos e funções. São Paulo: Atual, cap. I e II. Item do Anexo II do edital de Palmital-PR 2026 (Matemática: operação com conjuntos; diagramas lógicos)."
+  },
+  {
+   "enunciado": "Em um grupo, 60 pessoas leem o jornal A, 50 leem o jornal B e 20 leem os dois. Quantas pessoas leem SOMENTE o jornal A?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "20"
+    },
+    {
+     "letra": "B",
+     "texto": "30"
+    },
+    {
+     "letra": "C",
+     "texto": "80"
+    },
+    {
+     "letra": "D",
+     "texto": "60"
+    },
+    {
+     "letra": "E",
+     "texto": "40"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Somente A = leitores de A menos os que leem os dois: 60 − 20 = 40.",
+   "aula": {
+    "titulo": "Contando elementos com o diagrama de Venn",
+    "texto": "Para dois conjuntos: **n(A ∪ B) = n(A) + n(B) − n(A ∩ B)**. Subtrai-se a interseção porque ela foi contada duas vezes. Comece **sempre pelo meio** do diagrama (a interseção) e depois preencha as partes de fora.",
+    "exemplos": [
+     "30 gostam de suco, 20 de refrigerante, 5 dos dois: 30 + 20 − 5 = 45 gostam de pelo menos um.",
+     "Só suco: 30 − 5 = 25. Só refrigerante: 20 − 5 = 15.",
+     "Se o grupo tem 50 pessoas: 50 − 45 = 5 não gostam de nenhum."
+    ],
+    "macete": "Do meio para fora: primeiro o \"ambos\", depois o \"só\".",
+    "atencao": "\"Só A\" é diferente de \"A\": \"A\" inclui quem também está em B."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: IEZZI, Gelson; MURAKAMI, Carlos. Fundamentos de matemática elementar, v. 1: conjuntos e funções. São Paulo: Atual, cap. I e II. Item do Anexo II do edital de Palmital-PR 2026 (Matemática: operação com conjuntos; diagramas lógicos)."
+  },
+  {
+   "enunciado": "Em uma turma de 40 alunos, 25 gostam de Matemática, 20 gostam de Português e 8 não gostam de nenhuma das duas disciplinas. Quantos alunos gostam das duas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "5"
+    },
+    {
+     "letra": "B",
+     "texto": "8"
+    },
+    {
+     "letra": "C",
+     "texto": "13"
+    },
+    {
+     "letra": "D",
+     "texto": "12"
+    },
+    {
+     "letra": "E",
+     "texto": "17"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Gostam de pelo menos uma: 40 − 8 = 32. Pela fórmula, 32 = 25 + 20 − x, então x = 45 − 32 = 13.",
+   "aula": {
+    "titulo": "Contando elementos com o diagrama de Venn",
+    "texto": "Para dois conjuntos: **n(A ∪ B) = n(A) + n(B) − n(A ∩ B)**. Subtrai-se a interseção porque ela foi contada duas vezes. Comece **sempre pelo meio** do diagrama (a interseção) e depois preencha as partes de fora.",
+    "exemplos": [
+     "30 gostam de suco, 20 de refrigerante, 5 dos dois: 30 + 20 − 5 = 45 gostam de pelo menos um.",
+     "Só suco: 30 − 5 = 25. Só refrigerante: 20 − 5 = 15.",
+     "Se o grupo tem 50 pessoas: 50 − 45 = 5 não gostam de nenhum."
+    ],
+    "macete": "Do meio para fora: primeiro o \"ambos\", depois o \"só\".",
+    "atencao": "\"Só A\" é diferente de \"A\": \"A\" inclui quem também está em B."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: IEZZI, Gelson; MURAKAMI, Carlos. Fundamentos de matemática elementar, v. 1: conjuntos e funções. São Paulo: Atual, cap. I e II. Item do Anexo II do edital de Palmital-PR 2026 (Matemática: operação com conjuntos; diagramas lógicos)."
+  },
+  {
+   "enunciado": "Em uma equipe, 30 servidores fizeram o curso X, 25 fizeram o curso Y e 10 fizeram os dois cursos. Quantos servidores fizeram EXATAMENTE um dos dois cursos?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "35"
+    },
+    {
+     "letra": "B",
+     "texto": "20"
+    },
+    {
+     "letra": "C",
+     "texto": "15"
+    },
+    {
+     "letra": "D",
+     "texto": "45"
+    },
+    {
+     "letra": "E",
+     "texto": "55"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Só X: 30 − 10 = 20. Só Y: 25 − 10 = 15. Exatamente um curso: 20 + 15 = 35.",
+   "aula": {
+    "titulo": "Contando elementos com o diagrama de Venn",
+    "texto": "Para dois conjuntos: **n(A ∪ B) = n(A) + n(B) − n(A ∩ B)**. Subtrai-se a interseção porque ela foi contada duas vezes. Comece **sempre pelo meio** do diagrama (a interseção) e depois preencha as partes de fora.",
+    "exemplos": [
+     "30 gostam de suco, 20 de refrigerante, 5 dos dois: 30 + 20 − 5 = 45 gostam de pelo menos um.",
+     "Só suco: 30 − 5 = 25. Só refrigerante: 20 − 5 = 15.",
+     "Se o grupo tem 50 pessoas: 50 − 45 = 5 não gostam de nenhum."
+    ],
+    "macete": "Do meio para fora: primeiro o \"ambos\", depois o \"só\".",
+    "atencao": "\"Só A\" é diferente de \"A\": \"A\" inclui quem também está em B."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: IEZZI, Gelson; MURAKAMI, Carlos. Fundamentos de matemática elementar, v. 1: conjuntos e funções. São Paulo: Atual, cap. I e II. Item do Anexo II do edital de Palmital-PR 2026 (Matemática: operação com conjuntos; diagramas lógicos)."
+  },
+  {
+   "enunciado": "Em um grupo de 30 trabalhadores, 18 vão ao trabalho de ônibus e 20 vão de bicicleta em algum dia da semana. Todos usam pelo menos um desses meios. Quantos usam os dois?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2"
+    },
+    {
+     "letra": "B",
+     "texto": "12"
+    },
+    {
+     "letra": "C",
+     "texto": "10"
+    },
+    {
+     "letra": "D",
+     "texto": "8"
+    },
+    {
+     "letra": "E",
+     "texto": "38"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "n(A ∪ B) = 30 = 18 + 20 − x, então x = 38 − 30 = 8.",
+   "aula": {
+    "titulo": "Contando elementos com o diagrama de Venn",
+    "texto": "Para dois conjuntos: **n(A ∪ B) = n(A) + n(B) − n(A ∩ B)**. Subtrai-se a interseção porque ela foi contada duas vezes. Comece **sempre pelo meio** do diagrama (a interseção) e depois preencha as partes de fora.",
+    "exemplos": [
+     "30 gostam de suco, 20 de refrigerante, 5 dos dois: 30 + 20 − 5 = 45 gostam de pelo menos um.",
+     "Só suco: 30 − 5 = 25. Só refrigerante: 20 − 5 = 15.",
+     "Se o grupo tem 50 pessoas: 50 − 45 = 5 não gostam de nenhum."
+    ],
+    "macete": "Do meio para fora: primeiro o \"ambos\", depois o \"só\".",
+    "atencao": "\"Só A\" é diferente de \"A\": \"A\" inclui quem também está em B."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: IEZZI, Gelson; MURAKAMI, Carlos. Fundamentos de matemática elementar, v. 1: conjuntos e funções. São Paulo: Atual, cap. I e II. Item do Anexo II do edital de Palmital-PR 2026 (Matemática: operação com conjuntos; diagramas lógicos)."
+  },
+  {
+   "enunciado": "Em uma pesquisa com 50 pessoas sobre três serviços públicos (A, B e C), obteve-se: 25 usam A, 20 usam B, 15 usam C, 8 usam A e B, 5 usam A e C, 4 usam B e C, e 2 usam os três. Quantas pessoas não usam nenhum dos três serviços?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "3"
+    },
+    {
+     "letra": "B",
+     "texto": "5"
+    },
+    {
+     "letra": "C",
+     "texto": "7"
+    },
+    {
+     "letra": "D",
+     "texto": "10"
+    },
+    {
+     "letra": "E",
+     "texto": "12"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Usam pelo menos um: 25 + 20 + 15 − 8 − 5 − 4 + 2 = 45. Não usam nenhum: 50 − 45 = 5.",
+   "aula": {
+    "titulo": "Três conjuntos",
+    "texto": "Com três conjuntos: **n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A∩B) − n(A∩C) − n(B∩C) + n(A∩B∩C)**. Soma tudo, tira as interseções de dois e devolve a de três.",
+    "exemplos": [
+     "A = 10, B = 8, C = 6; A∩B = 3, A∩C = 2, B∩C = 1; A∩B∩C = 1.",
+     "União = 10 + 8 + 6 − 3 − 2 − 1 + 1 = 19."
+    ],
+    "macete": "Soma, subtrai os pares, soma o trio.",
+    "atencao": "Esquecer de somar de volta a interseção tripla é o erro mais comum."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: IEZZI, Gelson; MURAKAMI, Carlos. Fundamentos de matemática elementar, v. 1: conjuntos e funções. São Paulo: Atual, cap. I e II. Item do Anexo II do edital de Palmital-PR 2026 (Matemática: operação com conjuntos; diagramas lógicos)."
+  },
+  {
+   "enunciado": "Quantos subconjuntos possui um conjunto com 4 elementos?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "4"
+    },
+    {
+     "letra": "B",
+     "texto": "8"
+    },
+    {
+     "letra": "C",
+     "texto": "12"
+    },
+    {
+     "letra": "D",
+     "texto": "24"
+    },
+    {
+     "letra": "E",
+     "texto": "16"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Um conjunto com n elementos tem 2ⁿ subconjuntos: 2⁴ = 16 (incluindo o vazio e o próprio conjunto).",
+   "aula": {
+    "titulo": "Pertinência, inclusão e subconjuntos",
+    "texto": "**∈ (pertence)** liga **elemento** a conjunto. **⊂ (está contido)** liga **conjunto** a conjunto. O conjunto vazio é subconjunto de qualquer conjunto. Um conjunto com **n** elementos tem **2ⁿ subconjuntos**.",
+    "exemplos": [
+     "A = {a, b}: a ∈ A e {a} ⊂ A.",
+     "Subconjuntos de {a, b}: ∅, {a}, {b}, {a, b} (2² = 4).",
+     "Em A = {1, {2}}, o elemento {2} pertence a A: {2} ∈ A."
+    ],
+    "macete": "Elemento usa ∈; conjunto dentro de conjunto usa ⊂.",
+    "atencao": "Um conjunto pode ter outro conjunto como **elemento**: aí se usa ∈."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: IEZZI, Gelson; MURAKAMI, Carlos. Fundamentos de matemática elementar, v. 1: conjuntos e funções. São Paulo: Atual, cap. I e II. Item do Anexo II do edital de Palmital-PR 2026 (Matemática: operação com conjuntos; diagramas lógicos)."
+  },
+  {
+   "enunciado": "Dado o conjunto A = {1, {2}, 3}, assinale a alternativa CORRETA.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2 ∈ A"
+    },
+    {
+     "letra": "B",
+     "texto": "{3} ∈ A"
+    },
+    {
+     "letra": "C",
+     "texto": "{2} ∈ A"
+    },
+    {
+     "letra": "D",
+     "texto": "{2} ⊂ A"
+    },
+    {
+     "letra": "E",
+     "texto": "{1, 2} ⊂ A"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Os elementos de A são 1, {2} e 3. Logo, {2} ∈ A. O número 2 sozinho não é elemento de A, por isso \"2 ∈ A\", \"{2} ⊂ A\" e \"{1, 2} ⊂ A\" estão erradas; {3} não é elemento (3 é), então \"{3} ∈ A\" está errada.",
+   "aula": {
+    "titulo": "Pertinência, inclusão e subconjuntos",
+    "texto": "**∈ (pertence)** liga **elemento** a conjunto. **⊂ (está contido)** liga **conjunto** a conjunto. O conjunto vazio é subconjunto de qualquer conjunto. Um conjunto com **n** elementos tem **2ⁿ subconjuntos**.",
+    "exemplos": [
+     "A = {a, b}: a ∈ A e {a} ⊂ A.",
+     "Subconjuntos de {a, b}: ∅, {a}, {b}, {a, b} (2² = 4).",
+     "Em A = {1, {2}}, o elemento {2} pertence a A: {2} ∈ A."
+    ],
+    "macete": "Elemento usa ∈; conjunto dentro de conjunto usa ⊂.",
+    "atencao": "Um conjunto pode ter outro conjunto como **elemento**: aí se usa ∈."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: IEZZI, Gelson; MURAKAMI, Carlos. Fundamentos de matemática elementar, v. 1: conjuntos e funções. São Paulo: Atual, cap. I e II. Item do Anexo II do edital de Palmital-PR 2026 (Matemática: operação com conjuntos; diagramas lógicos)."
+  },
+  {
+   "enunciado": "Sobre conjuntos, assinale a alternativa CORRETA.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O conjunto vazio é subconjunto de qualquer conjunto."
+    },
+    {
+     "letra": "B",
+     "texto": "Todo conjunto é subconjunto do conjunto vazio."
+    },
+    {
+     "letra": "C",
+     "texto": "O conjunto vazio não é subconjunto de nenhum conjunto."
+    },
+    {
+     "letra": "D",
+     "texto": "O conjunto vazio tem exatamente um elemento."
+    },
+    {
+     "letra": "E",
+     "texto": "Um conjunto não pode ser subconjunto de si mesmo."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O conjunto vazio está contido em qualquer conjunto, e todo conjunto é subconjunto de si mesmo. O vazio não tem elementos.",
+   "aula": {
+    "titulo": "Pertinência, inclusão e subconjuntos",
+    "texto": "**∈ (pertence)** liga **elemento** a conjunto. **⊂ (está contido)** liga **conjunto** a conjunto. O conjunto vazio é subconjunto de qualquer conjunto. Um conjunto com **n** elementos tem **2ⁿ subconjuntos**.",
+    "exemplos": [
+     "A = {a, b}: a ∈ A e {a} ⊂ A.",
+     "Subconjuntos de {a, b}: ∅, {a}, {b}, {a, b} (2² = 4).",
+     "Em A = {1, {2}}, o elemento {2} pertence a A: {2} ∈ A."
+    ],
+    "macete": "Elemento usa ∈; conjunto dentro de conjunto usa ⊂.",
+    "atencao": "Um conjunto pode ter outro conjunto como **elemento**: aí se usa ∈."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: IEZZI, Gelson; MURAKAMI, Carlos. Fundamentos de matemática elementar, v. 1: conjuntos e funções. São Paulo: Atual, cap. I e II. Item do Anexo II do edital de Palmital-PR 2026 (Matemática: operação com conjuntos; diagramas lógicos)."
+  },
+  {
+   "enunciado": "Sobre os conjuntos numéricos, assinale a alternativa CORRETA.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Todo número inteiro é natural."
+    },
+    {
+     "letra": "B",
+     "texto": "−3 é um número natural."
+    },
+    {
+     "letra": "C",
+     "texto": "√2 é um número racional."
+    },
+    {
+     "letra": "D",
+     "texto": "Todo número inteiro é racional."
+    },
+    {
+     "letra": "E",
+     "texto": "0,5 não é um número racional."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Todo inteiro pode ser escrito como fração (por exemplo, −3 = −3/1), então ℤ ⊂ ℚ. Nem todo inteiro é natural (−3 não é); √2 é irracional; 0,5 = 1/2 é racional.",
+   "aula": {
+    "titulo": "Conjuntos numéricos",
+    "texto": "Os conjuntos numéricos se encaixam: **ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ**. Naturais: 0, 1, 2, ... Inteiros: incluem os negativos. Racionais: podem ser escritos como fração de inteiros (com denominador diferente de zero). Irracionais: não podem, como √2 e π.",
+    "exemplos": [
+     "−3 é inteiro, mas não natural.",
+     "0,25 = 1/4 é racional.",
+     "√9 = 3 é natural; √2 é irracional."
+    ],
+    "macete": "Cada conjunto \"engole\" o anterior.",
+    "atencao": "Dízima periódica (0,333...) é racional: 1/3."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: IEZZI, Gelson; MURAKAMI, Carlos. Fundamentos de matemática elementar, v. 1: conjuntos e funções. São Paulo: Atual, cap. I e II. Item do Anexo II do edital de Palmital-PR 2026 (Matemática: operação com conjuntos; diagramas lógicos)."
+  },
+  {
+   "enunciado": "Considere as afirmações: \"Todo agente de saúde é servidor\" e \"Nenhum servidor é estagiário\". Conclui-se, necessariamente, que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "algum agente de saúde é estagiário."
+    },
+    {
+     "letra": "B",
+     "texto": "nenhum agente de saúde é estagiário."
+    },
+    {
+     "letra": "C",
+     "texto": "todo servidor é agente de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "algum estagiário é servidor."
+    },
+    {
+     "letra": "E",
+     "texto": "todo estagiário é agente de saúde."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O círculo dos agentes fica dentro do dos servidores, que não toca o dos estagiários. Logo, nenhum agente de saúde é estagiário. \"Todo servidor é agente\" não decorre: há servidores que não são agentes.",
+   "aula": {
+    "titulo": "Diagramas lógicos (todo, algum, nenhum)",
+    "texto": "\"**Todo A é B**\": o círculo A fica **dentro** de B. \"**Nenhum A é B**\": os círculos **não se tocam**. \"**Algum A é B**\": os círculos **se cruzam**. Conclusão válida é a que vale em **todos** os desenhos possíveis.",
+    "exemplos": [
+     "Todo cão é mamífero; Rex é cão; logo, Rex é mamífero.",
+     "Todo atleta é disciplinado; nenhum disciplinado é preguiçoso; logo, nenhum atleta é preguiçoso.",
+     "Todo médico é graduado; Lia não é graduada; logo, Lia não é médica."
+    ],
+    "macete": "Desenhe os círculos antes de olhar as alternativas.",
+    "atencao": "\"Todo A é B\" não garante \"Todo B é A\"."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: IEZZI, Gelson; MURAKAMI, Carlos. Fundamentos de matemática elementar, v. 1: conjuntos e funções. São Paulo: Atual, cap. I e II. Item do Anexo II do edital de Palmital-PR 2026 (Matemática: operação com conjuntos; diagramas lógicos)."
+  },
+  {
+   "enunciado": "Considere as afirmações: \"Todos os professores da escola são graduados\" e \"Paula não é graduada\". Conclui-se que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Paula é professora da escola."
+    },
+    {
+     "letra": "B",
+     "texto": "nada se pode concluir sobre Paula."
+    },
+    {
+     "letra": "C",
+     "texto": "Paula será graduada em breve."
+    },
+    {
+     "letra": "D",
+     "texto": "todos os graduados são professores."
+    },
+    {
+     "letra": "E",
+     "texto": "Paula não é professora da escola."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O conjunto dos professores está dentro do conjunto dos graduados. Quem está fora dos graduados também está fora dos professores. Logo, Paula não é professora da escola.",
+   "aula": {
+    "titulo": "Diagramas lógicos (todo, algum, nenhum)",
+    "texto": "\"**Todo A é B**\": o círculo A fica **dentro** de B. \"**Nenhum A é B**\": os círculos **não se tocam**. \"**Algum A é B**\": os círculos **se cruzam**. Conclusão válida é a que vale em **todos** os desenhos possíveis.",
+    "exemplos": [
+     "Todo cão é mamífero; Rex é cão; logo, Rex é mamífero.",
+     "Todo atleta é disciplinado; nenhum disciplinado é preguiçoso; logo, nenhum atleta é preguiçoso.",
+     "Todo médico é graduado; Lia não é graduada; logo, Lia não é médica."
+    ],
+    "macete": "Desenhe os círculos antes de olhar as alternativas.",
+    "atencao": "\"Todo A é B\" não garante \"Todo B é A\"."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: IEZZI, Gelson; MURAKAMI, Carlos. Fundamentos de matemática elementar, v. 1: conjuntos e funções. São Paulo: Atual, cap. I e II. Item do Anexo II do edital de Palmital-PR 2026 (Matemática: operação com conjuntos; diagramas lógicos)."
+  }
+ ]
+}

@@ -1,0 +1,957 @@
+{
+ "assunto": "comum-logica-proposicional",
+ "nome": "Lógica proposicional",
+ "cargos": [
+  "todos"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Assinale a alternativa que apresenta uma proposição.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Que horas começa o plantão?"
+    },
+    {
+     "letra": "B",
+     "texto": "Entregue o relatório até sexta-feira."
+    },
+    {
+     "letra": "C",
+     "texto": "Por favor, aguarde na recepção."
+    },
+    {
+     "letra": "D",
+     "texto": "Que manhã agradável!"
+    },
+    {
+     "letra": "E",
+     "texto": "Curitiba é a capital do Paraná."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Só \"Curitiba é a capital do Paraná\" é declarativa e pode ser julgada como verdadeira ou falsa (no caso, verdadeira). As demais são pergunta, ordem, exclamação e pedido.",
+   "aula": {
+    "titulo": "O que é proposição",
+    "texto": "Proposição é uma frase **declarativa** que pode ser julgada como **verdadeira ou falsa**, nunca as duas coisas. Perguntas, ordens, exclamações e frases com variável solta (como \"x + 1 = 5\") **não** são proposições.",
+    "exemplos": [
+     "\"O Sol é uma estrela.\" é proposição (verdadeira).",
+     "\"Londrina fica em Santa Catarina.\" é proposição (falsa).",
+     "\"Abra a janela.\" é ordem: não é proposição.",
+     "\"y é par.\" é sentença aberta: depende do valor de y."
+    ],
+    "macete": "Pergunte: \"dá para responder V ou F?\" Se sim, é proposição.",
+    "atencao": "Frase falsa continua sendo proposição. O que importa é poder julgar."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "Assinale a alternativa que apresenta uma sentença aberta, isto é, uma frase cujo valor lógico depende de uma variável.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "7 + 5 = 12."
+    },
+    {
+     "letra": "B",
+     "texto": "Todo número par é divisível por 2."
+    },
+    {
+     "letra": "C",
+     "texto": "x é maior que 4."
+    },
+    {
+     "letra": "D",
+     "texto": "Brasília é a capital do Paraná."
+    },
+    {
+     "letra": "E",
+     "texto": "3 é um número primo."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "\"x é maior que 4\" depende do valor de x: é verdadeira para x = 10 e falsa para x = 1. As outras já têm valor definido: \"7 + 5 = 12\", \"Todo número par é divisível por 2\" e \"3 é primo\" são verdadeiras; \"Brasília é a capital do Paraná\" é falsa.",
+   "aula": {
+    "titulo": "O que é proposição",
+    "texto": "Proposição é uma frase **declarativa** que pode ser julgada como **verdadeira ou falsa**, nunca as duas coisas. Perguntas, ordens, exclamações e frases com variável solta (como \"x + 1 = 5\") **não** são proposições.",
+    "exemplos": [
+     "\"O Sol é uma estrela.\" é proposição (verdadeira).",
+     "\"Londrina fica em Santa Catarina.\" é proposição (falsa).",
+     "\"Abra a janela.\" é ordem: não é proposição.",
+     "\"y é par.\" é sentença aberta: depende do valor de y."
+    ],
+    "macete": "Pergunte: \"dá para responder V ou F?\" Se sim, é proposição.",
+    "atencao": "Frase falsa continua sendo proposição. O que importa é poder julgar."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "Considere as proposições p: \"5 é ímpar\" e q: \"4 é ímpar\". Assinale a alternativa que apresenta uma proposição VERDADEIRA.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "p ou q."
+    },
+    {
+     "letra": "B",
+     "texto": "p se e somente se q."
+    },
+    {
+     "letra": "C",
+     "texto": "Se p, então q."
+    },
+    {
+     "letra": "D",
+     "texto": "Não p."
+    },
+    {
+     "letra": "E",
+     "texto": "p e q."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "p é verdadeira e q é falsa. \"p ou q\" é V, porque basta uma parte verdadeira. \"p e q\" é F; \"p ↔ q\" é F (valores diferentes); \"p → q\" é F (V → F); \"não p\" é F.",
+   "aula": {
+    "titulo": "Valor lógico dos conectivos",
+    "texto": "**E (∧)** só é verdadeiro se as duas partes forem verdadeiras. **OU (∨)** só é falso se as duas forem falsas. **Se... então (→)** só é falso no caso **V → F**. **Se e somente se (↔)** é verdadeiro quando as partes têm o **mesmo** valor.",
+    "exemplos": [
+     "\"2 é par e 3 é ímpar\": V e V = V.",
+     "\"2 é ímpar ou 3 é ímpar\": F ou V = V.",
+     "\"Se 2 é par, então 3 é par\": V → F = F.",
+     "\"2 é ímpar se e somente se 3 é par\": F ↔ F = V."
+    ],
+    "macete": "Condicional: \"Vera Fischer é Falsa\" (V → F = F).",
+    "atencao": "Se a primeira parte da condicional é falsa, a condicional é sempre verdadeira."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "Assinale a alternativa que apresenta uma proposição condicional FALSA.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Se 2 + 2 = 5, então a Lua é quadrada."
+    },
+    {
+     "letra": "B",
+     "texto": "Se 10 é par, então 10 é divisível por 2."
+    },
+    {
+     "letra": "C",
+     "texto": "Se 3 é par, então 9 é par."
+    },
+    {
+     "letra": "D",
+     "texto": "Se 7 é primo, então 7 é par."
+    },
+    {
+     "letra": "E",
+     "texto": "Se 1 é maior que 2, então 5 é maior que 1."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A condicional só é falsa quando a primeira parte é verdadeira e a segunda é falsa. Em \"Se 7 é primo, então 7 é par\", a primeira parte é V e a segunda é F. Nas outras, ou a primeira parte é falsa (e a condicional é verdadeira) ou as duas partes são verdadeiras.",
+   "aula": {
+    "titulo": "Valor lógico dos conectivos",
+    "texto": "**E (∧)** só é verdadeiro se as duas partes forem verdadeiras. **OU (∨)** só é falso se as duas forem falsas. **Se... então (→)** só é falso no caso **V → F**. **Se e somente se (↔)** é verdadeiro quando as partes têm o **mesmo** valor.",
+    "exemplos": [
+     "\"2 é par e 3 é ímpar\": V e V = V.",
+     "\"2 é ímpar ou 3 é ímpar\": F ou V = V.",
+     "\"Se 2 é par, então 3 é par\": V → F = F.",
+     "\"2 é ímpar se e somente se 3 é par\": F ↔ F = V."
+    ],
+    "macete": "Condicional: \"Vera Fischer é Falsa\" (V → F = F).",
+    "atencao": "Se a primeira parte da condicional é falsa, a condicional é sempre verdadeira."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "A proposição \"Ana é enfermeira se e somente se Bruno é médico\" é VERDADEIRA quando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ana é enfermeira e Bruno não é médico."
+    },
+    {
+     "letra": "B",
+     "texto": "Ana não é enfermeira e Bruno não é médico."
+    },
+    {
+     "letra": "C",
+     "texto": "Ana não é enfermeira e Bruno é médico."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas uma das duas partes é verdadeira."
+    },
+    {
+     "letra": "E",
+     "texto": "Bruno é médico, qualquer que seja a profissão de Ana."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A bicondicional é verdadeira quando as duas partes têm o mesmo valor lógico: ambas V ou ambas F. Quando Ana não é enfermeira e Bruno não é médico, as duas partes são falsas, então a bicondicional é verdadeira.",
+   "aula": {
+    "titulo": "Valor lógico dos conectivos",
+    "texto": "**E (∧)** só é verdadeiro se as duas partes forem verdadeiras. **OU (∨)** só é falso se as duas forem falsas. **Se... então (→)** só é falso no caso **V → F**. **Se e somente se (↔)** é verdadeiro quando as partes têm o **mesmo** valor.",
+    "exemplos": [
+     "\"2 é par e 3 é ímpar\": V e V = V.",
+     "\"2 é ímpar ou 3 é ímpar\": F ou V = V.",
+     "\"Se 2 é par, então 3 é par\": V → F = F.",
+     "\"2 é ímpar se e somente se 3 é par\": F ↔ F = V."
+    ],
+    "macete": "Condicional: \"Vera Fischer é Falsa\" (V → F = F).",
+    "atencao": "Se a primeira parte da condicional é falsa, a condicional é sempre verdadeira."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "Sabe-se que a proposição \"Paulo é agente ou Márcia é técnica\" é FALSA. Conclui-se que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Paulo é agente e Márcia é técnica."
+    },
+    {
+     "letra": "B",
+     "texto": "Paulo é agente e Márcia não é técnica."
+    },
+    {
+     "letra": "C",
+     "texto": "Paulo não é agente e Márcia é técnica."
+    },
+    {
+     "letra": "D",
+     "texto": "Paulo não é agente ou Márcia é técnica."
+    },
+    {
+     "letra": "E",
+     "texto": "Paulo não é agente e Márcia não é técnica."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A disjunção (\"ou\") só é falsa quando as duas partes são falsas. Logo, Paulo não é agente e Márcia não é técnica.",
+   "aula": {
+    "titulo": "Valor lógico dos conectivos",
+    "texto": "**E (∧)** só é verdadeiro se as duas partes forem verdadeiras. **OU (∨)** só é falso se as duas forem falsas. **Se... então (→)** só é falso no caso **V → F**. **Se e somente se (↔)** é verdadeiro quando as partes têm o **mesmo** valor.",
+    "exemplos": [
+     "\"2 é par e 3 é ímpar\": V e V = V.",
+     "\"2 é ímpar ou 3 é ímpar\": F ou V = V.",
+     "\"Se 2 é par, então 3 é par\": V → F = F.",
+     "\"2 é ímpar se e somente se 3 é par\": F ↔ F = V."
+    ],
+    "macete": "Condicional: \"Vera Fischer é Falsa\" (V → F = F).",
+    "atencao": "Se a primeira parte da condicional é falsa, a condicional é sempre verdadeira."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "A negação da proposição \"Marta é enfermeira e Paulo é médico\" é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Marta não é enfermeira e Paulo não é médico."
+    },
+    {
+     "letra": "B",
+     "texto": "Marta é enfermeira ou Paulo é médico."
+    },
+    {
+     "letra": "C",
+     "texto": "Marta não é enfermeira ou Paulo não é médico."
+    },
+    {
+     "letra": "D",
+     "texto": "Se Marta é enfermeira, então Paulo não é médico."
+    },
+    {
+     "letra": "E",
+     "texto": "Marta não é enfermeira e Paulo é médico."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Pela lei de De Morgan, nega-se cada parte e troca-se o \"e\" por \"ou\": \"Marta não é enfermeira ou Paulo não é médico\". Manter o \"e\" (\"Marta não é enfermeira e Paulo não é médico\") é um erro comum.",
+   "aula": {
+    "titulo": "Negação de proposições compostas",
+    "texto": "Para negar **E**, negue as duas partes e troque por **OU**. Para negar **OU**, negue as duas partes e troque por **E** (leis de De Morgan). Para negar **se p, então q**, mantenha p e negue q, ligando com **E**: \"p e não q\".",
+    "exemplos": [
+     "Negação de \"Faz frio e venta\": \"Não faz frio ou não venta\".",
+     "Negação de \"Estudo ou trabalho\": \"Não estudo e não trabalho\".",
+     "Negação de \"Se corro, canso\": \"Corro e não canso\"."
+    ],
+    "macete": "Negar a condicional: \"MA-NE\" (MAntém a primeira e NEga a segunda).",
+    "atencao": "A negação da condicional **não** é outra condicional."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "A negação da proposição \"Vou à reunião ou fico no posto de saúde\" é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Não vou à reunião e não fico no posto de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "Não vou à reunião ou não fico no posto de saúde."
+    },
+    {
+     "letra": "C",
+     "texto": "Vou à reunião e fico no posto de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "Se não vou à reunião, fico no posto de saúde."
+    },
+    {
+     "letra": "E",
+     "texto": "Vou à reunião e não fico no posto de saúde."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Para negar o \"ou\", nega-se cada parte e troca-se por \"e\": \"Não vou à reunião e não fico no posto de saúde\".",
+   "aula": {
+    "titulo": "Negação de proposições compostas",
+    "texto": "Para negar **E**, negue as duas partes e troque por **OU**. Para negar **OU**, negue as duas partes e troque por **E** (leis de De Morgan). Para negar **se p, então q**, mantenha p e negue q, ligando com **E**: \"p e não q\".",
+    "exemplos": [
+     "Negação de \"Faz frio e venta\": \"Não faz frio ou não venta\".",
+     "Negação de \"Estudo ou trabalho\": \"Não estudo e não trabalho\".",
+     "Negação de \"Se corro, canso\": \"Corro e não canso\"."
+    ],
+    "macete": "Negar a condicional: \"MA-NE\" (MAntém a primeira e NEga a segunda).",
+    "atencao": "A negação da condicional **não** é outra condicional."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "A negação da proposição \"Se chover, a feira será cancelada\" é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Se não chover, a feira não será cancelada."
+    },
+    {
+     "letra": "B",
+     "texto": "Não chove ou a feira é cancelada."
+    },
+    {
+     "letra": "C",
+     "texto": "Não chove e a feira é cancelada."
+    },
+    {
+     "letra": "D",
+     "texto": "Chove e a feira não é cancelada."
+    },
+    {
+     "letra": "E",
+     "texto": "Se a feira não for cancelada, não choverá."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A negação de \"se p, então q\" é \"p e não q\": mantém-se a primeira parte e nega-se a segunda, ligando com \"e\". Assim: \"Chove e a feira não é cancelada\". \"Se a feira não for cancelada, não choverá\" é a contrapositiva, que é equivalente, e não a negação.",
+   "aula": {
+    "titulo": "Negação de proposições compostas",
+    "texto": "Para negar **E**, negue as duas partes e troque por **OU**. Para negar **OU**, negue as duas partes e troque por **E** (leis de De Morgan). Para negar **se p, então q**, mantenha p e negue q, ligando com **E**: \"p e não q\".",
+    "exemplos": [
+     "Negação de \"Faz frio e venta\": \"Não faz frio ou não venta\".",
+     "Negação de \"Estudo ou trabalho\": \"Não estudo e não trabalho\".",
+     "Negação de \"Se corro, canso\": \"Corro e não canso\"."
+    ],
+    "macete": "Negar a condicional: \"MA-NE\" (MAntém a primeira e NEga a segunda).",
+    "atencao": "A negação da condicional **não** é outra condicional."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "Sabe-se que a proposição \"Se Lucas é fiscal, então Rita é contadora\" é FALSA. Pode-se concluir que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Lucas não é fiscal e Rita é contadora."
+    },
+    {
+     "letra": "B",
+     "texto": "Lucas é fiscal e Rita não é contadora."
+    },
+    {
+     "letra": "C",
+     "texto": "Lucas não é fiscal e Rita não é contadora."
+    },
+    {
+     "letra": "D",
+     "texto": "Lucas é fiscal e Rita é contadora."
+    },
+    {
+     "letra": "E",
+     "texto": "Lucas não é fiscal ou Rita é contadora."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A condicional só é falsa no caso V → F. Logo, \"Lucas é fiscal\" é verdadeira e \"Rita é contadora\" é falsa.",
+   "aula": {
+    "titulo": "Negação de proposições compostas",
+    "texto": "Para negar **E**, negue as duas partes e troque por **OU**. Para negar **OU**, negue as duas partes e troque por **E** (leis de De Morgan). Para negar **se p, então q**, mantenha p e negue q, ligando com **E**: \"p e não q\".",
+    "exemplos": [
+     "Negação de \"Faz frio e venta\": \"Não faz frio ou não venta\".",
+     "Negação de \"Estudo ou trabalho\": \"Não estudo e não trabalho\".",
+     "Negação de \"Se corro, canso\": \"Corro e não canso\"."
+    ],
+    "macete": "Negar a condicional: \"MA-NE\" (MAntém a primeira e NEga a segunda).",
+    "atencao": "A negação da condicional **não** é outra condicional."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "Uma proposição logicamente equivalente a \"Se estudo, então sou aprovado\" é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Se sou aprovado, então estudo."
+    },
+    {
+     "letra": "B",
+     "texto": "Se não estudo, então não sou aprovado."
+    },
+    {
+     "letra": "C",
+     "texto": "Estudo e não sou aprovado."
+    },
+    {
+     "letra": "D",
+     "texto": "Não estudo e sou aprovado."
+    },
+    {
+     "letra": "E",
+     "texto": "Se não sou aprovado, então não estudo."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A contrapositiva (\"se não q, então não p\") é equivalente à condicional original. \"Se sou aprovado, então estudo\" é a recíproca e \"Se não estudo, então não sou aprovado\" é a inversa; nenhuma das duas é equivalente. \"Estudo e não sou aprovado\" é a negação.",
+   "aula": {
+    "titulo": "Equivalências da condicional",
+    "texto": "\"Se p, então q\" equivale a \"Se não q, então não p\" (**contrapositiva**) e também a \"**não p ou q**\". Já \"se q, então p\" (recíproca) e \"se não p, então não q\" (inversa) **não** são equivalentes.",
+    "exemplos": [
+     "\"Se chove, levo guarda-chuva\" = \"Se não levo guarda-chuva, não chove\".",
+     "\"Se chove, levo guarda-chuva\" = \"Não chove ou levo guarda-chuva\".",
+     "\"Se levo guarda-chuva, chove\" é a recíproca: não equivale."
+    ],
+    "macete": "Contrapositiva: inverte a ordem e nega as duas.",
+    "atencao": "Inverter sem negar, ou negar sem inverter, não dá equivalência."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "Uma proposição logicamente equivalente a \"Se o servidor é estável, então foi aprovado em concurso\" é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O servidor é estável e foi aprovado em concurso."
+    },
+    {
+     "letra": "B",
+     "texto": "O servidor é estável ou não foi aprovado em concurso."
+    },
+    {
+     "letra": "C",
+     "texto": "O servidor não é estável ou foi aprovado em concurso."
+    },
+    {
+     "letra": "D",
+     "texto": "O servidor não é estável e não foi aprovado em concurso."
+    },
+    {
+     "letra": "E",
+     "texto": "Se o servidor foi aprovado em concurso, então é estável."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "\"Se p, então q\" equivale a \"não p ou q\". Assim: \"O servidor não é estável ou foi aprovado em concurso\".",
+   "aula": {
+    "titulo": "Equivalências da condicional",
+    "texto": "\"Se p, então q\" equivale a \"Se não q, então não p\" (**contrapositiva**) e também a \"**não p ou q**\". Já \"se q, então p\" (recíproca) e \"se não p, então não q\" (inversa) **não** são equivalentes.",
+    "exemplos": [
+     "\"Se chove, levo guarda-chuva\" = \"Se não levo guarda-chuva, não chove\".",
+     "\"Se chove, levo guarda-chuva\" = \"Não chove ou levo guarda-chuva\".",
+     "\"Se levo guarda-chuva, chove\" é a recíproca: não equivale."
+    ],
+    "macete": "Contrapositiva: inverte a ordem e nega as duas.",
+    "atencao": "Inverter sem negar, ou negar sem inverter, não dá equivalência."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "A afirmação \"Não é verdade que João não é pontual\" é logicamente equivalente a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "João é pontual."
+    },
+    {
+     "letra": "B",
+     "texto": "João não é pontual."
+    },
+    {
+     "letra": "C",
+     "texto": "João às vezes é pontual."
+    },
+    {
+     "letra": "D",
+     "texto": "Não se pode saber se João é pontual."
+    },
+    {
+     "letra": "E",
+     "texto": "João nunca é pontual."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Negar duas vezes devolve a proposição original (dupla negação): \"não (não p)\" equivale a \"p\". Logo, João é pontual.",
+   "aula": {
+    "titulo": "Equivalências da condicional",
+    "texto": "\"Se p, então q\" equivale a \"Se não q, então não p\" (**contrapositiva**) e também a \"**não p ou q**\". Já \"se q, então p\" (recíproca) e \"se não p, então não q\" (inversa) **não** são equivalentes.",
+    "exemplos": [
+     "\"Se chove, levo guarda-chuva\" = \"Se não levo guarda-chuva, não chove\".",
+     "\"Se chove, levo guarda-chuva\" = \"Não chove ou levo guarda-chuva\".",
+     "\"Se levo guarda-chuva, chove\" é a recíproca: não equivale."
+    ],
+    "macete": "Contrapositiva: inverte a ordem e nega as duas.",
+    "atencao": "Inverter sem negar, ou negar sem inverter, não dá equivalência."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "Uma proposição composta é formada por 4 proposições simples distintas. O número de linhas da sua tabela-verdade é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "4."
+    },
+    {
+     "letra": "B",
+     "texto": "8."
+    },
+    {
+     "letra": "C",
+     "texto": "12."
+    },
+    {
+     "letra": "D",
+     "texto": "16."
+    },
+    {
+     "letra": "E",
+     "texto": "32."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O número de linhas é 2 elevado ao número de proposições simples: 2⁴ = 16.",
+   "aula": {
+    "titulo": "Tabela-verdade, tautologia e contradição",
+    "texto": "Com **n** proposições simples, a tabela-verdade tem **2ⁿ linhas**. **Tautologia** é a proposição composta sempre verdadeira; **contradição**, sempre falsa; **contingência**, a que às vezes é V e às vezes é F.",
+    "exemplos": [
+     "2 proposições: 4 linhas; 3 proposições: 8 linhas.",
+     "\"Chove ou não chove\" é tautologia.",
+     "\"Chove e não chove\" é contradição.",
+     "\"Chove e venta\" é contingência."
+    ],
+    "macete": "Cada proposição nova dobra o número de linhas.",
+    "atencao": "Conte só as proposições **diferentes**: p aparecer duas vezes conta uma."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "Assinale a alternativa que apresenta uma TAUTOLOGIA, isto é, uma proposição sempre verdadeira.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Hoje é feriado e hoje não é feriado."
+    },
+    {
+     "letra": "B",
+     "texto": "Hoje é feriado ou hoje não é feriado."
+    },
+    {
+     "letra": "C",
+     "texto": "Hoje é feriado."
+    },
+    {
+     "letra": "D",
+     "texto": "Se hoje é feriado, então a escola está aberta."
+    },
+    {
+     "letra": "E",
+     "texto": "Hoje é feriado e a escola está fechada."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "\"p ou não p\" é sempre verdadeira: em qualquer caso, uma das partes é V. \"Hoje é feriado e hoje não é feriado\" é sempre falsa (contradição); as demais dependem dos fatos (contingência).",
+   "aula": {
+    "titulo": "Tabela-verdade, tautologia e contradição",
+    "texto": "Com **n** proposições simples, a tabela-verdade tem **2ⁿ linhas**. **Tautologia** é a proposição composta sempre verdadeira; **contradição**, sempre falsa; **contingência**, a que às vezes é V e às vezes é F.",
+    "exemplos": [
+     "2 proposições: 4 linhas; 3 proposições: 8 linhas.",
+     "\"Chove ou não chove\" é tautologia.",
+     "\"Chove e não chove\" é contradição.",
+     "\"Chove e venta\" é contingência."
+    ],
+    "macete": "Cada proposição nova dobra o número de linhas.",
+    "atencao": "Conte só as proposições **diferentes**: p aparecer duas vezes conta uma."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "Assinale a alternativa que apresenta uma CONTRADIÇÃO, isto é, uma proposição sempre falsa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ana é servidora ou Ana não é servidora."
+    },
+    {
+     "letra": "B",
+     "texto": "Ana não é servidora."
+    },
+    {
+     "letra": "C",
+     "texto": "Se Ana é servidora, então Ana é servidora."
+    },
+    {
+     "letra": "D",
+     "texto": "Ana é servidora ou Ana é professora."
+    },
+    {
+     "letra": "E",
+     "texto": "Ana é servidora e Ana não é servidora."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "\"p e não p\" nunca pode ser verdadeira, pois exigiria p verdadeira e falsa ao mesmo tempo. \"Ana é servidora ou Ana não é servidora\" e \"Se Ana é servidora, então Ana é servidora\" são tautologias; as outras dependem dos fatos.",
+   "aula": {
+    "titulo": "Tabela-verdade, tautologia e contradição",
+    "texto": "Com **n** proposições simples, a tabela-verdade tem **2ⁿ linhas**. **Tautologia** é a proposição composta sempre verdadeira; **contradição**, sempre falsa; **contingência**, a que às vezes é V e às vezes é F.",
+    "exemplos": [
+     "2 proposições: 4 linhas; 3 proposições: 8 linhas.",
+     "\"Chove ou não chove\" é tautologia.",
+     "\"Chove e não chove\" é contradição.",
+     "\"Chove e venta\" é contingência."
+    ],
+    "macete": "Cada proposição nova dobra o número de linhas.",
+    "atencao": "Conte só as proposições **diferentes**: p aparecer duas vezes conta uma."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "A proposição \"Ou Pedro vai de carro, ou Pedro vai de ônibus\", entendida como disjunção exclusiva, é VERDADEIRA quando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Pedro vai de carro e de ônibus."
+    },
+    {
+     "letra": "B",
+     "texto": "Pedro não vai de carro nem de ônibus."
+    },
+    {
+     "letra": "C",
+     "texto": "exatamente uma das duas partes é verdadeira."
+    },
+    {
+     "letra": "D",
+     "texto": "as duas partes são falsas."
+    },
+    {
+     "letra": "E",
+     "texto": "as duas partes têm o mesmo valor lógico."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Na disjunção exclusiva (\"ou... ou...\"), a proposição é verdadeira quando exatamente uma das partes é verdadeira. Se as duas forem V ou as duas forem F, ela é falsa.",
+   "aula": {
+    "titulo": "Valor lógico dos conectivos",
+    "texto": "**E (∧)** só é verdadeiro se as duas partes forem verdadeiras. **OU (∨)** só é falso se as duas forem falsas. **Se... então (→)** só é falso no caso **V → F**. **Se e somente se (↔)** é verdadeiro quando as partes têm o **mesmo** valor.",
+    "exemplos": [
+     "\"2 é par e 3 é ímpar\": V e V = V.",
+     "\"2 é ímpar ou 3 é ímpar\": F ou V = V.",
+     "\"Se 2 é par, então 3 é par\": V → F = F.",
+     "\"2 é ímpar se e somente se 3 é par\": F ↔ F = V."
+    ],
+    "macete": "Condicional: \"Vera Fischer é Falsa\" (V → F = F).",
+    "atencao": "Se a primeira parte da condicional é falsa, a condicional é sempre verdadeira."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "A negação da proposição \"Todos os servidores são pontuais\" é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Algum servidor não é pontual."
+    },
+    {
+     "letra": "B",
+     "texto": "Nenhum servidor é pontual."
+    },
+    {
+     "letra": "C",
+     "texto": "Todos os servidores não são pontuais."
+    },
+    {
+     "letra": "D",
+     "texto": "Algum servidor é pontual."
+    },
+    {
+     "letra": "E",
+     "texto": "Nenhum servidor deixa de ser pontual."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Para negar \"todo\", basta mostrar um caso contrário: \"Algum servidor não é pontual\". \"Nenhum servidor é pontual\" é mais forte do que o necessário e não é a negação.",
+   "aula": {
+    "titulo": "Negação de todo, algum e nenhum",
+    "texto": "A negação de \"**Todo** A é B\" é \"**Algum** A **não** é B\". A negação de \"**Algum** A é B\" é \"**Nenhum** A é B\". A negação de \"**Nenhum** A é B\" é \"**Algum** A é B\".",
+    "exemplos": [
+     "\"Todo gato é preto\" → \"Algum gato não é preto\".",
+     "\"Algum carro é azul\" → \"Nenhum carro é azul\".",
+     "\"Nenhum peixe voa\" → \"Algum peixe voa\"."
+    ],
+    "macete": "Todo ↔ algum não; algum ↔ nenhum.",
+    "atencao": "\"Nenhum A é B\" **não** é a negação de \"Todo A é B\"."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "A negação da proposição \"Nenhum aluno faltou à prova\" é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Todos os alunos faltaram à prova."
+    },
+    {
+     "letra": "B",
+     "texto": "Algum aluno não faltou à prova."
+    },
+    {
+     "letra": "C",
+     "texto": "Nenhum aluno compareceu à prova."
+    },
+    {
+     "letra": "D",
+     "texto": "Algum aluno faltou à prova."
+    },
+    {
+     "letra": "E",
+     "texto": "Todos os alunos compareceram à prova."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A negação de \"Nenhum A é B\" é \"Algum A é B\". Basta um aluno ter faltado para a frase original ser falsa.",
+   "aula": {
+    "titulo": "Negação de todo, algum e nenhum",
+    "texto": "A negação de \"**Todo** A é B\" é \"**Algum** A **não** é B\". A negação de \"**Algum** A é B\" é \"**Nenhum** A é B\". A negação de \"**Nenhum** A é B\" é \"**Algum** A é B\".",
+    "exemplos": [
+     "\"Todo gato é preto\" → \"Algum gato não é preto\".",
+     "\"Algum carro é azul\" → \"Nenhum carro é azul\".",
+     "\"Nenhum peixe voa\" → \"Algum peixe voa\"."
+    ],
+    "macete": "Todo ↔ algum não; algum ↔ nenhum.",
+    "atencao": "\"Nenhum A é B\" **não** é a negação de \"Todo A é B\"."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "A negação da proposição \"Algum fiscal é engenheiro\" é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Algum fiscal não é engenheiro."
+    },
+    {
+     "letra": "B",
+     "texto": "Nenhum fiscal é engenheiro."
+    },
+    {
+     "letra": "C",
+     "texto": "Todo fiscal é engenheiro."
+    },
+    {
+     "letra": "D",
+     "texto": "Todo engenheiro é fiscal."
+    },
+    {
+     "letra": "E",
+     "texto": "Algum engenheiro não é fiscal."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A negação de \"Algum A é B\" é \"Nenhum A é B\".",
+   "aula": {
+    "titulo": "Negação de todo, algum e nenhum",
+    "texto": "A negação de \"**Todo** A é B\" é \"**Algum** A **não** é B\". A negação de \"**Algum** A é B\" é \"**Nenhum** A é B\". A negação de \"**Nenhum** A é B\" é \"**Algum** A é B\".",
+    "exemplos": [
+     "\"Todo gato é preto\" → \"Algum gato não é preto\".",
+     "\"Algum carro é azul\" → \"Nenhum carro é azul\".",
+     "\"Nenhum peixe voa\" → \"Algum peixe voa\"."
+    ],
+    "macete": "Todo ↔ algum não; algum ↔ nenhum.",
+    "atencao": "\"Nenhum A é B\" **não** é a negação de \"Todo A é B\"."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "Considere as premissas: \"Se o processo está completo, então ele é arquivado\" e \"O processo está completo\". A conclusão que torna o argumento válido é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O processo não é arquivado."
+    },
+    {
+     "letra": "B",
+     "texto": "Nada se pode concluir."
+    },
+    {
+     "letra": "C",
+     "texto": "O processo não está completo."
+    },
+    {
+     "letra": "D",
+     "texto": "Se o processo é arquivado, ele está completo."
+    },
+    {
+     "letra": "E",
+     "texto": "O processo é arquivado."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "É o modus ponens: afirmada a primeira parte da condicional, conclui-se a segunda. Logo, o processo é arquivado.",
+   "aula": {
+    "titulo": "Argumentos válidos",
+    "texto": "Um argumento é **válido** quando, se as premissas forem verdadeiras, a conclusão **tem** de ser verdadeira. Formas válidas: **modus ponens** (p → q; p; logo q), **modus tollens** (p → q; não q; logo não p), **silogismo disjuntivo** (p ou q; não q; logo p) e **encadeamento** (p → q; q → r; logo p → r).",
+    "exemplos": [
+     "Se faço a prova, recebo nota. Fiz a prova. Logo, recebo nota (ponens).",
+     "Se faço a prova, recebo nota. Não recebi nota. Logo, não fiz a prova (tollens).",
+     "Vou de ônibus ou a pé. Não fui a pé. Logo, fui de ônibus."
+    ],
+    "macete": "Afirmou a 1ª parte: conclui a 2ª. Negou a 2ª: conclui a negação da 1ª.",
+    "atencao": "Afirmar a 2ª parte ou negar a 1ª **não** permite concluir nada (falácia)."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "Considere as premissas: \"Se Carla é aprovada, então ela é nomeada\" e \"Carla não foi nomeada\". A conclusão válida é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Carla foi aprovada."
+    },
+    {
+     "letra": "B",
+     "texto": "Carla será nomeada depois."
+    },
+    {
+     "letra": "C",
+     "texto": "Carla não foi aprovada."
+    },
+    {
+     "letra": "D",
+     "texto": "Carla foi aprovada, mas não nomeada."
+    },
+    {
+     "letra": "E",
+     "texto": "Nada se pode concluir."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "É o modus tollens: negada a segunda parte da condicional, conclui-se a negação da primeira. Se tivesse sido aprovada, teria sido nomeada; como não foi nomeada, não foi aprovada.",
+   "aula": {
+    "titulo": "Argumentos válidos",
+    "texto": "Um argumento é **válido** quando, se as premissas forem verdadeiras, a conclusão **tem** de ser verdadeira. Formas válidas: **modus ponens** (p → q; p; logo q), **modus tollens** (p → q; não q; logo não p), **silogismo disjuntivo** (p ou q; não q; logo p) e **encadeamento** (p → q; q → r; logo p → r).",
+    "exemplos": [
+     "Se faço a prova, recebo nota. Fiz a prova. Logo, recebo nota (ponens).",
+     "Se faço a prova, recebo nota. Não recebi nota. Logo, não fiz a prova (tollens).",
+     "Vou de ônibus ou a pé. Não fui a pé. Logo, fui de ônibus."
+    ],
+    "macete": "Afirmou a 1ª parte: conclui a 2ª. Negou a 2ª: conclui a negação da 1ª.",
+    "atencao": "Afirmar a 2ª parte ou negar a 1ª **não** permite concluir nada (falácia)."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "Considere o argumento: \"Se chove, a rua fica molhada. A rua está molhada. Logo, choveu.\" Sobre ele, é CORRETO afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é inválido, pois a rua pode estar molhada por outro motivo."
+    },
+    {
+     "letra": "B",
+     "texto": "é válido, pois é um modus tollens."
+    },
+    {
+     "letra": "C",
+     "texto": "é válido, pois é um modus ponens."
+    },
+    {
+     "letra": "D",
+     "texto": "é válido, pois a conclusão é verdadeira."
+    },
+    {
+     "letra": "E",
+     "texto": "é inválido, pois a primeira premissa é falsa."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Afirmar a segunda parte da condicional não permite concluir a primeira (falácia da afirmação do consequente). A rua pode ter sido molhada por outro motivo, como uma mangueira.",
+   "aula": {
+    "titulo": "Argumentos válidos",
+    "texto": "Um argumento é **válido** quando, se as premissas forem verdadeiras, a conclusão **tem** de ser verdadeira. Formas válidas: **modus ponens** (p → q; p; logo q), **modus tollens** (p → q; não q; logo não p), **silogismo disjuntivo** (p ou q; não q; logo p) e **encadeamento** (p → q; q → r; logo p → r).",
+    "exemplos": [
+     "Se faço a prova, recebo nota. Fiz a prova. Logo, recebo nota (ponens).",
+     "Se faço a prova, recebo nota. Não recebi nota. Logo, não fiz a prova (tollens).",
+     "Vou de ônibus ou a pé. Não fui a pé. Logo, fui de ônibus."
+    ],
+    "macete": "Afirmou a 1ª parte: conclui a 2ª. Negou a 2ª: conclui a negação da 1ª.",
+    "atencao": "Afirmar a 2ª parte ou negar a 1ª **não** permite concluir nada (falácia)."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  },
+  {
+   "enunciado": "Considere as premissas: \"Se Davi é motorista, então ele tem CNH\" e \"Se Davi tem CNH, então ele fez exame médico\". Uma conclusão válida é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Davi é motorista."
+    },
+    {
+     "letra": "B",
+     "texto": "Se Davi fez exame médico, então é motorista."
+    },
+    {
+     "letra": "C",
+     "texto": "Davi não fez exame médico."
+    },
+    {
+     "letra": "D",
+     "texto": "Se Davi é motorista, então fez exame médico."
+    },
+    {
+     "letra": "E",
+     "texto": "Se Davi não é motorista, então não tem CNH."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Pelo encadeamento (silogismo hipotético), de \"p → q\" e \"q → r\" conclui-se \"p → r\": se é motorista, então fez exame médico.",
+   "aula": {
+    "titulo": "Argumentos válidos",
+    "texto": "Um argumento é **válido** quando, se as premissas forem verdadeiras, a conclusão **tem** de ser verdadeira. Formas válidas: **modus ponens** (p → q; p; logo q), **modus tollens** (p → q; não q; logo não p), **silogismo disjuntivo** (p ou q; não q; logo p) e **encadeamento** (p → q; q → r; logo p → r).",
+    "exemplos": [
+     "Se faço a prova, recebo nota. Fiz a prova. Logo, recebo nota (ponens).",
+     "Se faço a prova, recebo nota. Não recebi nota. Logo, não fiz a prova (tollens).",
+     "Vou de ônibus ou a pé. Não fui a pé. Logo, fui de ônibus."
+    ],
+    "macete": "Afirmou a 1ª parte: conclui a 2ª. Negou a 2ª: conclui a negação da 1ª.",
+    "atencao": "Afirmar a 2ª parte ou negar a 1ª **não** permite concluir nada (falácia)."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base teórica: ALENCAR FILHO, Edgard de. Iniciação à lógica matemática. São Paulo: Nobel, 2002, caps. 1 a 7. Item do Anexo II do edital de Palmital-PR 2026 (Matemática e Raciocínio Lógico: proposições, conectivos, tabela-verdade, equivalência e argumentos)."
+  }
+ ]
+}

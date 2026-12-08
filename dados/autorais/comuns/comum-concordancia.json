@@ -1,0 +1,693 @@
+{
+ "assunto": "comum-concordancia",
+ "nome": "Concordância verbal e nominal",
+ "cargos": [
+  "todos"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Falta apenas dois dias para o fim das inscrições."
+    },
+    {
+     "letra": "B",
+     "texto": "Falta-se apenas dois dias para o fim das inscrições."
+    },
+    {
+     "letra": "C",
+     "texto": "Faltava apenas dois dias para o fim das inscrições."
+    },
+    {
+     "letra": "D",
+     "texto": "Vai faltar apenas dois dias para o fim das inscrições."
+    },
+    {
+     "letra": "E",
+     "texto": "Faltam apenas dois dias para o fim das inscrições."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O sujeito é \"dois dias\", que vem depois do verbo. Na ordem direta: \"dois dias faltam\". O verbo vai ao plural.",
+   "aula": {
+    "titulo": "O verbo concorda com o sujeito",
+    "texto": "O verbo concorda em número e pessoa com o **sujeito**, mesmo quando ele vem **depois** do verbo. Para achar o sujeito, pergunte \"o que/quem\" antes do verbo. Sujeito composto antes do verbo leva o verbo ao **plural**.",
+    "exemplos": [
+     "**Chegaram** as encomendas. (as encomendas chegaram)",
+     "**Faltam** três dias para a prova.",
+     "O diretor e a secretária **saíram**.",
+     "A turma **saiu** cedo. (coletivo no singular)"
+    ],
+    "macete": "Coloque a frase na ordem direta: sujeito + verbo.",
+    "atencao": "Sujeito depois do verbo engana: \"Falta\" ou \"Faltam\"? Veja quem falta."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: concordância nominal e verbal)."
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Chegou ontem as vacinas da campanha."
+    },
+    {
+     "letra": "B",
+     "texto": "Chegou-se ontem as vacinas da campanha."
+    },
+    {
+     "letra": "C",
+     "texto": "Chegaram ontem as vacinas da campanha."
+    },
+    {
+     "letra": "D",
+     "texto": "Chegava ontem as vacinas da campanha."
+    },
+    {
+     "letra": "E",
+     "texto": "Tinha chegado ontem as vacinas da campanha."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O sujeito \"as vacinas da campanha\" está no plural, mesmo posposto. O verbo concorda: \"chegaram\".",
+   "aula": {
+    "titulo": "O verbo concorda com o sujeito",
+    "texto": "O verbo concorda em número e pessoa com o **sujeito**, mesmo quando ele vem **depois** do verbo. Para achar o sujeito, pergunte \"o que/quem\" antes do verbo. Sujeito composto antes do verbo leva o verbo ao **plural**.",
+    "exemplos": [
+     "**Chegaram** as encomendas. (as encomendas chegaram)",
+     "**Faltam** três dias para a prova.",
+     "O diretor e a secretária **saíram**.",
+     "A turma **saiu** cedo. (coletivo no singular)"
+    ],
+    "macete": "Coloque a frase na ordem direta: sujeito + verbo.",
+    "atencao": "Sujeito depois do verbo engana: \"Falta\" ou \"Faltam\"? Veja quem falta."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: concordância nominal e verbal)."
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O diretor e a secretária chegaram atrasados."
+    },
+    {
+     "letra": "B",
+     "texto": "O diretor e a secretária chegou atrasado."
+    },
+    {
+     "letra": "C",
+     "texto": "O diretor e a secretária chegava atrasados."
+    },
+    {
+     "letra": "D",
+     "texto": "O diretor e a secretária chegou atrasados."
+    },
+    {
+     "letra": "E",
+     "texto": "O diretor e a secretária chegaram atrasado."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Sujeito composto antes do verbo leva o verbo ao plural (\"chegaram\"). O adjetivo que se refere aos dois, de gêneros diferentes, vai ao masculino plural (\"atrasados\").",
+   "aula": {
+    "titulo": "O verbo concorda com o sujeito",
+    "texto": "O verbo concorda em número e pessoa com o **sujeito**, mesmo quando ele vem **depois** do verbo. Para achar o sujeito, pergunte \"o que/quem\" antes do verbo. Sujeito composto antes do verbo leva o verbo ao **plural**.",
+    "exemplos": [
+     "**Chegaram** as encomendas. (as encomendas chegaram)",
+     "**Faltam** três dias para a prova.",
+     "O diretor e a secretária **saíram**.",
+     "A turma **saiu** cedo. (coletivo no singular)"
+    ],
+    "macete": "Coloque a frase na ordem direta: sujeito + verbo.",
+    "atencao": "Sujeito depois do verbo engana: \"Falta\" ou \"Faltam\"? Veja quem falta."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: concordância nominal e verbal)."
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Haviam muitas pessoas na fila do posto."
+    },
+    {
+     "letra": "B",
+     "texto": "Houveram muitas reclamações na ouvidoria."
+    },
+    {
+     "letra": "C",
+     "texto": "Haverão novas vagas no próximo ano."
+    },
+    {
+     "letra": "D",
+     "texto": "Havia muitas pessoas na fila do posto."
+    },
+    {
+     "letra": "E",
+     "texto": "Existia muitas pessoas na fila do posto."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "\"Haver\" no sentido de \"existir\" é impessoal e fica no singular: \"havia muitas pessoas\", \"houve reclamações\", \"haverá vagas\". Já o verbo \"existir\" é pessoal e concorda com o sujeito: \"existiam muitas pessoas\".",
+   "aula": {
+    "titulo": "Verbos impessoais: haver e fazer",
+    "texto": "**Haver** no sentido de **existir** ou de **tempo passado** e **fazer** indicando **tempo** ou clima são impessoais: ficam **sempre no singular**. Se vierem com auxiliar, o auxiliar também fica no singular.",
+    "exemplos": [
+     "**Havia** muitas pessoas na fila.",
+     "**Faz** dez anos que trabalho aqui.",
+     "**Deve haver** soluções melhores.",
+     "**Vai fazer** dois meses."
+    ],
+    "macete": "Troque por \"existir\": se der certo, \"haver\" fica no singular.",
+    "atencao": "\"Existir\" não é impessoal: \"Existiam muitas pessoas\" (plural)."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: concordância nominal e verbal)."
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Fazem dez anos que a escola foi inaugurada."
+    },
+    {
+     "letra": "B",
+     "texto": "Faz dez anos que a escola foi inaugurada."
+    },
+    {
+     "letra": "C",
+     "texto": "Fizeram dez anos que a escola foi inaugurada."
+    },
+    {
+     "letra": "D",
+     "texto": "Vão fazer dez anos que a escola foi inaugurada."
+    },
+    {
+     "letra": "E",
+     "texto": "Devem fazer dez anos que a escola foi inaugurada."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "\"Fazer\" indicando tempo decorrido é impessoal: fica no singular (\"faz dez anos\"). O auxiliar também fica no singular (\"vai fazer\", \"deve fazer\").",
+   "aula": {
+    "titulo": "Verbos impessoais: haver e fazer",
+    "texto": "**Haver** no sentido de **existir** ou de **tempo passado** e **fazer** indicando **tempo** ou clima são impessoais: ficam **sempre no singular**. Se vierem com auxiliar, o auxiliar também fica no singular.",
+    "exemplos": [
+     "**Havia** muitas pessoas na fila.",
+     "**Faz** dez anos que trabalho aqui.",
+     "**Deve haver** soluções melhores.",
+     "**Vai fazer** dois meses."
+    ],
+    "macete": "Troque por \"existir\": se der certo, \"haver\" fica no singular.",
+    "atencao": "\"Existir\" não é impessoal: \"Existiam muitas pessoas\" (plural)."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: concordância nominal e verbal)."
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Devem haver soluções para o problema."
+    },
+    {
+     "letra": "B",
+     "texto": "Costumam haver soluções para o problema."
+    },
+    {
+     "letra": "C",
+     "texto": "Podem haver soluções para o problema."
+    },
+    {
+     "letra": "D",
+     "texto": "Vão haver soluções para o problema."
+    },
+    {
+     "letra": "E",
+     "texto": "Deve haver soluções para o problema."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Com \"haver\" no sentido de existir, o verbo auxiliar também fica no singular: \"deve haver soluções\".",
+   "aula": {
+    "titulo": "Verbos impessoais: haver e fazer",
+    "texto": "**Haver** no sentido de **existir** ou de **tempo passado** e **fazer** indicando **tempo** ou clima são impessoais: ficam **sempre no singular**. Se vierem com auxiliar, o auxiliar também fica no singular.",
+    "exemplos": [
+     "**Havia** muitas pessoas na fila.",
+     "**Faz** dez anos que trabalho aqui.",
+     "**Deve haver** soluções melhores.",
+     "**Vai fazer** dois meses."
+    ],
+    "macete": "Troque por \"existir\": se der certo, \"haver\" fica no singular.",
+    "atencao": "\"Existir\" não é impessoal: \"Existiam muitas pessoas\" (plural)."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: concordância nominal e verbal)."
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Aluga-se salas comerciais no centro."
+    },
+    {
+     "letra": "B",
+     "texto": "Vende-se terrenos financiados."
+    },
+    {
+     "letra": "C",
+     "texto": "Alugam-se salas comerciais no centro."
+    },
+    {
+     "letra": "D",
+     "texto": "Conserta-se máquinas de costura."
+    },
+    {
+     "letra": "E",
+     "texto": "Faz-se chaves na hora."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Com verbo transitivo direto, o \"se\" é apassivador e o verbo concorda com o sujeito: \"salas são alugadas\" → \"alugam-se salas\". As demais deveriam estar no plural: vendem-se, consertam-se, fazem-se.",
+   "aula": {
+    "titulo": "O \"se\" e a concordância",
+    "texto": "Com verbo **transitivo direto**, o \"se\" é **apassivador** e o verbo concorda com o termo que o acompanha: \"Vendem-se casas\" (casas são vendidas). Com verbo que pede **preposição**, o \"se\" indetermina o sujeito e o verbo fica **no singular**: \"Precisa-se de técnicos\".",
+    "exemplos": [
+     "Alugam-**se** salas.",
+     "Consertam-**se** relógios.",
+     "Precisa-**se** de professores.",
+     "Trata-**se** de casos graves."
+    ],
+    "macete": "Tem preposição depois? Singular. Não tem? Concorda com o termo.",
+    "atencao": "\"Aluga-se salas\" foge da norma-padrão."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: concordância nominal e verbal)."
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Precisa-se de técnicos de enfermagem."
+    },
+    {
+     "letra": "B",
+     "texto": "Precisam-se de técnicos de enfermagem."
+    },
+    {
+     "letra": "C",
+     "texto": "Necessitam-se de técnicos de enfermagem."
+    },
+    {
+     "letra": "D",
+     "texto": "Tratam-se de casos urgentes."
+    },
+    {
+     "letra": "E",
+     "texto": "Confiam-se em bons profissionais."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Quando o verbo pede preposição (\"precisar de\", \"tratar de\", \"confiar em\"), o \"se\" indetermina o sujeito e o verbo fica no singular.",
+   "aula": {
+    "titulo": "O \"se\" e a concordância",
+    "texto": "Com verbo **transitivo direto**, o \"se\" é **apassivador** e o verbo concorda com o termo que o acompanha: \"Vendem-se casas\" (casas são vendidas). Com verbo que pede **preposição**, o \"se\" indetermina o sujeito e o verbo fica **no singular**: \"Precisa-se de técnicos\".",
+    "exemplos": [
+     "Alugam-**se** salas.",
+     "Consertam-**se** relógios.",
+     "Precisa-**se** de professores.",
+     "Trata-**se** de casos graves."
+    ],
+    "macete": "Tem preposição depois? Singular. Não tem? Concorda com o termo.",
+    "atencao": "\"Aluga-se salas\" foge da norma-padrão."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: concordância nominal e verbal)."
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Já é dez horas e a reunião não começou."
+    },
+    {
+     "letra": "B",
+     "texto": "Já é dez hora e a reunião não começou."
+    },
+    {
+     "letra": "C",
+     "texto": "Já era dez horas e a reunião não começou."
+    },
+    {
+     "letra": "D",
+     "texto": "Já são dez horas e a reunião não começou."
+    },
+    {
+     "letra": "E",
+     "texto": "Já foi dez horas e a reunião não começou."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Na indicação de horas, o verbo \"ser\" concorda com o número de horas: \"são dez horas\" (mas \"é uma hora\").",
+   "aula": {
+    "titulo": "Verbo ser, horas e \"mais de um\"",
+    "texto": "Nas horas, o verbo **ser** concorda com o número de horas: \"**É** uma hora\", \"**São** dez horas\". Com \"**mais de um**\", o verbo em regra fica **no singular**: \"Mais de um candidato faltou\".",
+    "exemplos": [
+     "**É** meio-dia.",
+     "**São** duas horas.",
+     "Mais de um servidor **pediu** férias."
+    ],
+    "macete": "Uma hora: singular; duas ou mais: plural.",
+    "atencao": "Na expressão \"mais de dois\", o verbo vai ao plural: \"Mais de dois candidatos faltaram\"."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: concordância nominal e verbal)."
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Mais de um candidato chegaram atrasados."
+    },
+    {
+     "letra": "B",
+     "texto": "Mais de um candidato chegou atrasado."
+    },
+    {
+     "letra": "C",
+     "texto": "Mais de um candidato chegaram atrasado."
+    },
+    {
+     "letra": "D",
+     "texto": "Mais de um candidatos chegou atrasado."
+    },
+    {
+     "letra": "E",
+     "texto": "Mais de um candidato chegou atrasados."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Com \"mais de um\", o verbo fica em regra no singular, concordando com \"um candidato\": \"chegou atrasado\".",
+   "aula": {
+    "titulo": "Verbo ser, horas e \"mais de um\"",
+    "texto": "Nas horas, o verbo **ser** concorda com o número de horas: \"**É** uma hora\", \"**São** dez horas\". Com \"**mais de um**\", o verbo em regra fica **no singular**: \"Mais de um candidato faltou\".",
+    "exemplos": [
+     "**É** meio-dia.",
+     "**São** duas horas.",
+     "Mais de um servidor **pediu** férias."
+    ],
+    "macete": "Uma hora: singular; duas ou mais: plural.",
+    "atencao": "Na expressão \"mais de dois\", o verbo vai ao plural: \"Mais de dois candidatos faltaram\"."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: concordância nominal e verbal)."
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a concordância nominal está de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É proibido a entrada de animais."
+    },
+    {
+     "letra": "B",
+     "texto": "É proibidas a entrada de animais."
+    },
+    {
+     "letra": "C",
+     "texto": "É proibida entrada de animais."
+    },
+    {
+     "letra": "D",
+     "texto": "São proibido a entrada de animais."
+    },
+    {
+     "letra": "E",
+     "texto": "É proibida a entrada de animais."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Com artigo (\"a entrada\"), o adjetivo concorda: \"é proibida a entrada\". Sem artigo, ficaria invariável: \"é proibido entrada\".",
+   "aula": {
+    "titulo": "É proibido, é necessário, é bom",
+    "texto": "Expressões como **é proibido**, **é necessário** e **é bom** ficam **invariáveis** quando o substantivo vem **sem artigo** (\"É proibido entrada\"). Com artigo ou outro determinante, **concordam**: \"É proibid**a** **a** entrada\".",
+    "exemplos": [
+     "É proibido entrada. / É proibida a entrada.",
+     "É necessário paciência. / É necessária muita paciência.",
+     "Água é bom. / A água é boa."
+    ],
+    "macete": "Tem artigo? Concorda. Não tem? Fica no masculino singular.",
+    "atencao": "O artigo pode estar \"escondido\" em um pronome: \"esta\", \"muita\"."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: concordância nominal e verbal)."
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a concordância nominal está de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Seguem anexo as planilhas do mês."
+    },
+    {
+     "letra": "B",
+     "texto": "Segue anexas as planilhas do mês."
+    },
+    {
+     "letra": "C",
+     "texto": "Seguem anexas as planilhas do mês."
+    },
+    {
+     "letra": "D",
+     "texto": "Seguem anexos as planilhas do mês."
+    },
+    {
+     "letra": "E",
+     "texto": "Segue anexo as planilhas do mês."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "\"Anexo\" é adjetivo e concorda com o substantivo (\"as planilhas\" → \"anexas\"). O verbo \"seguir\" concorda com o sujeito plural (\"seguem\").",
+   "aula": {
+    "titulo": "Concordância nominal",
+    "texto": "Artigos, adjetivos, numerais e pronomes concordam com o substantivo em **gênero** e **número**. Palavras como **anexo**, **mesmo**, **obrigado** e **quite** são **adjetivos** e variam. Já **menos** e **meio** (quando advérbio, = \"um pouco\") **não variam**.",
+    "exemplos": [
+     "Seguem **anexas** as planilhas.",
+     "Elas **mesmas** organizaram a festa.",
+     "Ela disse: \"**Obrigada**!\"",
+     "Ela ficou **meio** cansada. / Bebeu **meia** garrafa.",
+     "Havia **menos** pessoas."
+    ],
+    "macete": "Se dá para trocar por \"um pouco\", \"meio\" não varia.",
+    "atencao": "\"Menas\" não existe na norma-padrão."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: concordância nominal e verbal)."
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a palavra \"meio\" está empregada de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A servidora ficou meio cansada depois do plantão."
+    },
+    {
+     "letra": "B",
+     "texto": "A servidora ficou meia cansada depois do plantão."
+    },
+    {
+     "letra": "C",
+     "texto": "As servidoras ficaram meias cansadas depois do plantão."
+    },
+    {
+     "letra": "D",
+     "texto": "A servidora bebeu meio garrafa de água."
+    },
+    {
+     "letra": "E",
+     "texto": "Era meio-dia e meio quando ela saiu."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "\"Meio\" no sentido de \"um pouco\" é advérbio e não varia: \"meio cansada\". Como numeral (metade), concorda: \"meia garrafa\", \"meio-dia e meia\".",
+   "aula": {
+    "titulo": "Concordância nominal",
+    "texto": "Artigos, adjetivos, numerais e pronomes concordam com o substantivo em **gênero** e **número**. Palavras como **anexo**, **mesmo**, **obrigado** e **quite** são **adjetivos** e variam. Já **menos** e **meio** (quando advérbio, = \"um pouco\") **não variam**.",
+    "exemplos": [
+     "Seguem **anexas** as planilhas.",
+     "Elas **mesmas** organizaram a festa.",
+     "Ela disse: \"**Obrigada**!\"",
+     "Ela ficou **meio** cansada. / Bebeu **meia** garrafa.",
+     "Havia **menos** pessoas."
+    ],
+    "macete": "Se dá para trocar por \"um pouco\", \"meio\" não varia.",
+    "atencao": "\"Menas\" não existe na norma-padrão."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: concordância nominal e verbal)."
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a concordância nominal está de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Havia menas pessoas na reunião de hoje."
+    },
+    {
+     "letra": "B",
+     "texto": "Havia menas gente na reunião de hoje."
+    },
+    {
+     "letra": "C",
+     "texto": "Haviam menos pessoas na reunião de hoje."
+    },
+    {
+     "letra": "D",
+     "texto": "Havia menos pessoas na reunião de hoje."
+    },
+    {
+     "letra": "E",
+     "texto": "Haviam menas pessoas na reunião de hoje."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "\"Menos\" é invariável (\"menas\" não existe na norma-padrão), e \"haver\" no sentido de existir fica no singular.",
+   "aula": {
+    "titulo": "Concordância nominal",
+    "texto": "Artigos, adjetivos, numerais e pronomes concordam com o substantivo em **gênero** e **número**. Palavras como **anexo**, **mesmo**, **obrigado** e **quite** são **adjetivos** e variam. Já **menos** e **meio** (quando advérbio, = \"um pouco\") **não variam**.",
+    "exemplos": [
+     "Seguem **anexas** as planilhas.",
+     "Elas **mesmas** organizaram a festa.",
+     "Ela disse: \"**Obrigada**!\"",
+     "Ela ficou **meio** cansada. / Bebeu **meia** garrafa.",
+     "Havia **menos** pessoas."
+    ],
+    "macete": "Se dá para trocar por \"um pouco\", \"meio\" não varia.",
+    "atencao": "\"Menas\" não existe na norma-padrão."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: concordância nominal e verbal)."
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a concordância nominal está de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As enfermeiras mesmo organizaram a campanha."
+    },
+    {
+     "letra": "B",
+     "texto": "As enfermeiras mesmas organizaram a campanha."
+    },
+    {
+     "letra": "C",
+     "texto": "As enfermeiras mesmos organizaram a campanha."
+    },
+    {
+     "letra": "D",
+     "texto": "As enfermeiras mesma organizaram a campanha."
+    },
+    {
+     "letra": "E",
+     "texto": "As enfermeiras mesmo organizou a campanha."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "\"Mesmo\", no sentido de \"próprio\", é adjetivo e concorda com o substantivo: \"as enfermeiras mesmas\".",
+   "aula": {
+    "titulo": "Concordância nominal",
+    "texto": "Artigos, adjetivos, numerais e pronomes concordam com o substantivo em **gênero** e **número**. Palavras como **anexo**, **mesmo**, **obrigado** e **quite** são **adjetivos** e variam. Já **menos** e **meio** (quando advérbio, = \"um pouco\") **não variam**.",
+    "exemplos": [
+     "Seguem **anexas** as planilhas.",
+     "Elas **mesmas** organizaram a festa.",
+     "Ela disse: \"**Obrigada**!\"",
+     "Ela ficou **meio** cansada. / Bebeu **meia** garrafa.",
+     "Havia **menos** pessoas."
+    ],
+    "macete": "Se dá para trocar por \"um pouco\", \"meio\" não varia.",
+    "atencao": "\"Menas\" não existe na norma-padrão."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: concordância nominal e verbal)."
+  },
+  {
+   "enunciado": "Ao agradecer, uma servidora deve dizer, de acordo com a norma-padrão:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "\"Muito obrigado\", porque a palavra é invariável."
+    },
+    {
+     "letra": "B",
+     "texto": "\"Muita obrigada\", porque tudo concorda com o feminino."
+    },
+    {
+     "letra": "C",
+     "texto": "\"Muito obrigados\", porque é uma forma de cortesia."
+    },
+    {
+     "letra": "D",
+     "texto": "\"Muito obrigado\", porque concorda com a pessoa a quem se agradece."
+    },
+    {
+     "letra": "E",
+     "texto": "\"Muito obrigada\", porque a palavra concorda com quem fala."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "\"Obrigado\" é adjetivo e concorda com quem agradece: a mulher diz \"obrigada\"; o homem, \"obrigado\". \"Muito\" é advérbio e não varia.",
+   "aula": {
+    "titulo": "Concordância nominal",
+    "texto": "Artigos, adjetivos, numerais e pronomes concordam com o substantivo em **gênero** e **número**. Palavras como **anexo**, **mesmo**, **obrigado** e **quite** são **adjetivos** e variam. Já **menos** e **meio** (quando advérbio, = \"um pouco\") **não variam**.",
+    "exemplos": [
+     "Seguem **anexas** as planilhas.",
+     "Elas **mesmas** organizaram a festa.",
+     "Ela disse: \"**Obrigada**!\"",
+     "Ela ficou **meio** cansada. / Bebeu **meia** garrafa.",
+     "Havia **menos** pessoas."
+    ],
+    "macete": "Se dá para trocar por \"um pouco\", \"meio\" não varia.",
+    "atencao": "\"Menas\" não existe na norma-padrão."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: concordância nominal e verbal)."
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A turma do 5º ano saíram mais cedo hoje."
+    },
+    {
+     "letra": "B",
+     "texto": "A turma do 5º ano saímos mais cedo hoje."
+    },
+    {
+     "letra": "C",
+     "texto": "A turma do 5º ano saiu mais cedo hoje."
+    },
+    {
+     "letra": "D",
+     "texto": "A turma do 5º ano sairão mais cedo hoje."
+    },
+    {
+     "letra": "E",
+     "texto": "A turma do 5º ano saíam mais cedo hoje."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O núcleo do sujeito é \"turma\", substantivo coletivo no singular. O verbo fica no singular: \"saiu\".",
+   "aula": {
+    "titulo": "O verbo concorda com o sujeito",
+    "texto": "O verbo concorda em número e pessoa com o **sujeito**, mesmo quando ele vem **depois** do verbo. Para achar o sujeito, pergunte \"o que/quem\" antes do verbo. Sujeito composto antes do verbo leva o verbo ao **plural**.",
+    "exemplos": [
+     "**Chegaram** as encomendas. (as encomendas chegaram)",
+     "**Faltam** três dias para a prova.",
+     "O diretor e a secretária **saíram**.",
+     "A turma **saiu** cedo. (coletivo no singular)"
+    ],
+    "macete": "Coloque a frase na ordem direta: sujeito + verbo.",
+    "atencao": "Sujeito depois do verbo engana: \"Falta\" ou \"Faltam\"? Veja quem falta."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: concordância nominal e verbal)."
+  }
+ ]
+}
