@@ -1,0 +1,655 @@
+# Roteiros · Gestão pública, Social e Educação (fábrica, VA-2101 em diante)
+
+Itens 301+ da [fila-videos.json](../plano-conteudo/fila-videos.json) das áreas "Gestão pública", "Social" e "Educação" que estavam `sem-roteiro`: temas novos, pacotes "pontos que mais caem" e lacunas do edital, na ordem de `n`. Formato: ver [PLANO.md](PLANO.md#formato-do-roteiro) e [roteiros-11-gestao-publica.md](roteiros-11-gestao-publica.md).
+
+- **Lote 0** no cabeçalho quer dizer "a definir na produção". Troque pelo lote real ao montar `roteiros/cenas/lote-NN.json`.
+- A linha `<!-- fila n=… -->` logo abaixo do slug liga o roteiro ao item da fila.
+- Cada `_tela:_` começa pelo **recurso visual** da lista da [FABRICA-VIDEOS.md](../plano-conteudo/FABRICA-VIDEOS.md#visual-igual-na-qualidade-diferente-no-jeito). Acentos: azul na gestão pública (documentos, carimbos, fluxos), rosa no social (pessoas e rede de proteção), roxo na educação (lousa, caderno, criança).
+- **Pacote** ("Pontos que mais caem"): abertura curta, um bloco de 15 a 30 s por tópico (cena com o nome do tópico) e o resumo no fim; até 150 s.
+- **Lacuna do edital**: conteúdo do Anexo II sem questão no app ([03-lacunas-edital-por-cargo.md](../plano-conteudo/03-lacunas-edital-por-cargo.md)); não há questão-alvo.
+- **Questões-alvo** são ids reais da produção (`questoes.id`), lidos só com SELECT em 08/12/2026, ou ids `autoral:` de `dados/autorais/`. O roteiro ensina o conceito e não entrega o gabarito delas.
+- ⚖️ marca a norma a conferir de novo antes de gravar.
+- Os vídeos servem a qualquer concurso e não citam município, salvo os itens marcados `"concurso": "palmital-2026"`.
+
+---
+
+## VA-2101 · Pontos que mais caem: isenção, anistia e crimes tributários
+`pontos-direito-tributario-5` · Direito tributário · 13 questões · lote 0
+<!-- fila n=423 -->
+
+1. **abertura**
+   - "Seis pontos de direito tributário que voltam sempre na prova. Vamos direto a eles."
+   - _tela:_ **classificação em caixas**: seis caixas azuis fechadas com os títulos dos tópicos; cada uma acende quando o bloco começa.
+2. **vinculacao**
+   - "Regra da Constituição: a receita de impostos não pode ser amarrada a um órgão ou a uma despesa. É o artigo cento e sessenta e sete, inciso quatro."
+   - "As exceções estão na própria Constituição: repartição com outros entes, saúde, ensino, administração tributária, garantia de empréstimos e, para os municípios, garantia e pagamento de débitos com a União."
+   - _tela:_ **cartão de lei** com o art. 167, IV. Fala 2: cadeado sobre a palavra "impostos" e seis chaves saindo dele, uma por exceção; o que não está na lista fica de fora com um X cinza.
+3. **limitacoes**
+   - "Limitações ao poder de tributar são os freios da Constituição. Não confiscar vale para todos os tributos, não só impostos."
+   - "Já a imunidade de templos, partidos, sindicatos, entidades de educação e assistência só alcança impostos, e só o patrimônio, a renda e os serviços ligados às finalidades essenciais."
+   - _tela:_ **tabela comparativa** que se monta: "vale para todo tributo" × "só para impostos". Fala 2: um escudo com "finalidade essencial" cobre só uma parte do prédio da entidade.
+4. **crimes**
+   - "A Lei oito mil cento e trinta e sete, de noventa, separa dois grupos. Crimes do artigo primeiro, como fraudar a fiscalização ou falsificar nota, têm reclusão de dois a cinco anos e multa."
+   - "Os do artigo segundo, como deixar de recolher tributo descontado de alguém, têm detenção de seis meses a dois anos. E o funcionário público que extravia livro fiscal ou pede vantagem responde pelo artigo terceiro."
+   - _tela:_ **classificação em caixas**: três caixas (art. 1º, art. 2º, art. 3º · servidor) e uma régua de pena embaixo de cada uma, que cresce até o máximo. ⚖️
+5. **isencao**
+   - "Isenção é exclusão do crédito: o fato acontece, mas a lei dispensa o pagamento. Ela sempre depende de lei, mesmo quando aparece num contrato."
+   - "Pode ser geral ou só para quem pede, pode valer para uma região e pode ter prazo. Mas, salvo previsão expressa, não alcança taxas, contribuição de melhoria nem tributos criados depois."
+   - _tela:_ **fluxograma**: fato gerador → obrigação → crédito, e uma barreira "exclusão" antes do pagamento. Fala 2: três etiquetas cinza (taxas, melhoria, tributo novo) batem na barreira e voltam.
+6. **anistia**
+   - "Anistia também exclui o crédito, mas perdoa a multa da infração, não o tributo. E só vale para infrações anteriores à lei que a concede."
+   - "Não alcança crime, dolo, fraude, simulação nem, em regra, conluio. E o despacho que concede isenção ou anistia a pedido não gera direito adquirido."
+   - _tela:_ **linha do tempo**: a lei da anistia é um marco; as infrações antes dele ganham borracha, as depois ficam. Fala 2: carimbo vermelho "dolo, fraude, simulação = fora".
+7. **certidoes**
+   - "Certidão negativa é expedida a pedido do interessado. Se há débito não vencido, em execução com penhora ou com exigibilidade suspensa, sai a certidão positiva com efeito de negativa."
+   - "Quem expede certidão errada de propósito, com dolo ou fraude, responde pessoalmente pelo crédito."
+   - _tela:_ três **cartões** lado a lado: negativa (verde), positiva (vermelho) e positiva com efeito de negativa (amarelo). Fala 2: carimbo "responsabilidade pessoal" sobre a mão do servidor.
+
+**Resumo:** "Imposto não se vincula, salvo as exceções da CF" · "Isenção e anistia excluem o crédito" · "Positiva com efeito de negativa: débito suspenso ou não vencido".
+
+> Questões-alvo: 95750917-2d77-59a0-b96f-d78fd649eb1a, 164f80f4-28f2-5e5d-a5ea-775e26f81e7e, e0b83e0e-4453-551d-a1f2-3fc18bf16f97, 8b3d1d28-7677-57a3-852e-54d1d1af5eec, b15a71c5-eaf8-5101-b65b-79b7b58e99ac, ce1d1d75-b0f0-519a-8b51-fffcd78033b4, e92724ae-4dfa-5f44-a27f-886dd6de75de, 6e074675-1859-5a56-bf18-9cfb70f91fa4, 22b42326-db92-59e5-ba95-63d961d4c8b2, 880c4999-80e2-5fee-95a6-f8c93173ac17, 68731dd5-9a75-556b-93c2-a730e5c9e8e1, a7215921-6aeb-5c51-b259-1fb1ef5f0c6f, fae6d8a2-eafc-5753-b696-07abd46fae6c
+> Fonte: CF/1988, arts. 150, IV e VI, §4º, e 167, IV e §4º (planalto.gov.br/ccivil_03/constituicao/constituicao.htm); CTN, arts. 175 a 182 e 205 a 208 (planalto.gov.br/ccivil_03/leis/l5172compilado.htm); Lei 8.137/1990, arts. 1º a 3º e 12 (planalto.gov.br/ccivil_03/leis/l8137.htm). ⚖️ Conferir penas da Lei 8.137 e o art. 167 depois da EC 132/2023.
+
+---
+
+## VA-2102 · ECA Digital: a lei que protege crianças na internet
+`eca-digital-lei-15-211-2025` · ECA Digital (Lei 15.211/2025) · 10 questões · lote 0
+<!-- fila n=426 -->
+
+1. **o-que-e**
+   - "Em setembro de dois mil e vinte e cinco saiu a Lei quinze mil duzentos e onze, o Estatuto Digital da Criança e do Adolescente. O apelido é ECA Digital."
+   - "Ela vale para todo app, rede social, jogo ou loja de aplicativos feito para crianças, ou que elas provavelmente vão usar. Não importa onde a empresa esteja."
+   - _tela:_ **linha do tempo**: ECA de 1990 → LGPD 2018 → ECA Digital 17/09/2025 → vigência em 17/03/2026. Fala 2: um globo com ícones de apps e o selo "vale para qualquer empresa". ⚖️
+2. **junto-com-eca**
+   - "O ECA Digital não substitui o ECA de mil novecentos e noventa. Usa os mesmos conceitos: criança até doze anos incompletos, adolescente de doze a dezoito."
+   - _tela:_ **tabela comparativa**: duas colunas, ECA 1990 e ECA Digital, ligadas por um sinal de "+" no meio, e a régua de idades 0–12–18 embaixo.
+3. **por-padrao**
+   - "Desde a criação do produto, a configuração tem que vir no modo mais protetor de privacidade. Diminuir a proteção só por escolha informada."
+   - "Para conteúdo proibido para menores, a verificação de idade tem que ser confiável e a cada acesso. Só clicar em 'tenho dezoito anos' não vale."
+   - _tela:_ **cartões**: um botão de configuração que já nasce no "máximo" com cadeado. Fala 2: a caixinha "tenho 18 anos" é riscada e no lugar entra um ícone de verificação.
+4. **redes-e-jogos**
+   - "Nas redes sociais, a conta de quem tem até dezesseis anos fica ligada à conta de um responsável."
+   - "Nos jogos, as caixas de recompensa, as famosas loot boxes, são proibidas. E é proibido usar perfilamento ou análise de emoção para mirar propaganda em criança."
+   - _tela:_ **classificação em caixas**: "obrigatório" (conta vinculada até 16) e "proibido" (loot box, perfilamento, análise emocional). Os ícones caem um a um.
+5. **retirada-e-sancoes**
+   - "Conteúdo que viola direitos da criança sai do ar sem ordem judicial, quando a vítima, a família, o Ministério Público ou entidade de defesa avisam. Denúncia anônima não serve para isso."
+   - "Advertência e multa quem aplica é a autoridade administrativa. Suspender ou proibir a atividade, só o Judiciário."
+   - _tela:_ **fluxograma**: aviso → plataforma → retirada. Fala 2: **pirâmide e níveis** das sanções, com as duas de baixo no prédio da autoridade e as duas de cima no martelo do juiz.
+
+**Resumo:** "ECA Digital soma, não substitui o ECA" · "Proteção máxima por padrão" · "Loot box e publicidade por perfil: proibidas".
+
+> Questões-alvo: autoral:educacao/edu-eca-digital#1 a #10 (rascunho).
+> Fonte: Lei 15.211/2025, arts. 1º, 2º, 4º, 7º, 9º, 20 a 24, 29 e 35 (planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm); ECA, art. 2º. ⚖️ Conferir a vigência (17/03/2026) e eventual regulamento novo da ANPD.
+
+---
+
+## VA-2103 · Pontos que mais caem: currículo, gestão democrática e as diferenças
+`pontos-fundamentos-educacao-1` · Fundamentos da educação · 11 questões · lote 0
+<!-- fila n=428 -->
+
+1. **abertura**
+   - "Seis ideias de fundamentos da educação que a banca adora. Quase sempre, a certa é a mais democrática e a que olha o aluno inteiro."
+   - _tela:_ **cartão** de lousa roxa com os seis títulos escritos a giz, um por linha.
+2. **niveis-curriculo**
+   - "Gimeno Sacristán mostra que o currículo tem níveis. O prescrito é o oficial, que vem de fora: diretrizes, programas, planos de estudo."
+   - "Depois vem o apresentado aos professores, como o livro didático, o moldado pelo professor, o currículo em ação na sala e o avaliado."
+   - _tela:_ **pirâmide e níveis** invertida, do prescrito no topo largo até o avaliado embaixo. Fala 2: cada degrau ganha um ícone (documento, livro, professor, sala, prova).
+3. **o-que-e-curriculo**
+   - "Currículo não é só lista de conteúdos. É a organização do conhecimento, construída socialmente pela comunidade escolar."
+   - "E a escola tem cultura própria: saberes e jeitos de agir que nascem lá dentro e deixam marca."
+   - _tela:_ **tabela comparativa**: "visão estreita" (só conteúdo) riscada × "visão ampla" (conhecimento, valores, práticas, cultura escolar).
+4. **gestao-democratica**
+   - "Gestão democrática é decidir junto. Descentraliza o poder e chama professores, funcionários, famílias e alunos para participar."
+   - "Ela aparece no conselho escolar e na construção coletiva do projeto político-pedagógico."
+   - _tela:_ **fluxograma** em roda: diretor no centro perde o destaque e setas ligam professores, pais, alunos e funcionários ao conselho escolar.
+5. **diferencas**
+   - "As diferenças de gênero, etnia, cultura e condição de cada aluno precisam ser vistas e respeitadas pela escola. Fingir que não existem não é neutralidade, é omissão."
+   - _tela:_ **classificação em caixas**: quatro caixas coloridas (gênero, etnia, cultura, condição pessoal) sob o guarda-chuva "respeito".
+6. **cuidar-educar**
+   - "Cuidar e educar não se separam. A escola cuida enquanto educa, e educa enquanto cuida. A educação é formação integral, ligada à família, à cultura e à sociedade."
+   - _tela:_ **cartão**: duas mãos se encaixando, uma com "cuidar" e outra com "educar", formando um coração.
+7. **adorno**
+   - "Para Adorno, a primeira tarefa da educação é impedir que Auschwitz se repita. Educar é emancipar: formar gente que pensa e resiste, não gente que só se adapta."
+   - _tela:_ **tabela comparativa**: "adaptação" em cinza × "emancipação e pensamento crítico" em roxo, com o nome de Adorno no topo.
+
+**Resumo:** "Currículo tem níveis; o prescrito é o oficial" · "Gestão democrática é decidir junto" · "Cuidar e educar andam juntos".
+
+> Questões-alvo: 75ad554a-b10a-5192-8236-27ffc57e0422, ccc12bcc-665f-5ed8-9b55-8bfbfbaa13b4, d7c77cae-4496-5711-a233-c89f10e64eb3, 9facd74f-324e-5cba-956d-a959d6a3f98f, 1ac3a44c-0527-5f60-93e5-62888870534c, 613d9c02-8e8f-5c3b-a571-9b6bbf7e7235, 3cddc405-76a9-5c12-b4da-7b987c8cbf77, bca1c421-f504-5985-b048-0148e3e1c12a, 34ab5d96-ed3a-55c9-b2dc-6093df5d8082, 9b9533f8-0ef7-5471-be15-696cf103053b, 1f2b25dc-c653-5a84-b12f-5c611b82a27f
+> Fonte: Gimeno Sacristán, O currículo: uma reflexão sobre a prática; Adorno, Educação e emancipação; LDB, arts. 3º, VIII, e 14 (planalto.gov.br/ccivil_03/leis/l9394.htm); DCN Gerais da Educação Básica, art. 6º.
+
+---
+
+## VA-2104 · Diretrizes Curriculares Nacionais da Educação Básica
+`diretrizes-curriculares-nacionais-educacao-basica-2013` · DCN da Educação Básica (2013) · 10 questões · lote 0
+<!-- fila n=432 -->
+
+1. **o-que-sao**
+   - "As Diretrizes Curriculares Nacionais Gerais da Educação Básica estão na Resolução quatro, de dois mil e dez, do Conselho Nacional de Educação. Em dois mil e treze, o MEC juntou tudo num livro só."
+   - "Elas dizem como a escola organiza currículo, avaliação e gestão, da creche ao ensino médio."
+   - _tela:_ **linha do tempo**: Res. CNE/CEB 4/2010 → publicação do MEC 2013 → BNCC 2017–2018, que se apoia nelas. ⚖️
+2. **cuidar-curriculo**
+   - "Primeira ideia: educar e cuidar são inseparáveis, e o centro é o aluno."
+   - "Segunda: a base nacional comum e a parte diversificada não são dois blocos. Elas se planejam juntas, e a parte diversificada traz o regional e o local."
+   - _tela:_ **cartões** de quebra-cabeça: a peça "base comum" se encaixa na peça "parte diversificada" e forma um bloco só, com um mapa regional pintado na segunda.
+3. **transversal**
+   - "Transversalidade e interdisciplinaridade não são a mesma coisa, mas se completam. A transversal é o jeito didático de trabalhar temas. A interdisciplinar é o jeito de olhar o conhecimento juntando áreas."
+   - _tela:_ **tabela comparativa**: "transversalidade · didática" × "interdisciplinaridade · conhecimento", com um sinal de encaixe no meio.
+4. **etapas-modalidades**
+   - "O fundamental tem nove anos: cinco iniciais e quatro finais, com matrícula a partir dos seis anos."
+   - "A educação especial é modalidade transversal, presente em todas as etapas, dentro da escola comum. E a educação do campo pode ajustar o calendário ao ciclo agrícola e usar a pedagogia da alternância."
+   - _tela:_ **pirâmide e níveis**: infantil, fundamental (5 + 4) e médio empilhados. Fala 2: uma faixa vertical "educação especial" atravessa todos os degraus, e um trator entra com um calendário ao lado.
+5. **avaliacao**
+   - "A avaliação tem três dimensões: da aprendizagem, institucional interna e externa, e de redes."
+   - "Na educação infantil, é acompanhamento e registro, sem reprovar nem para entrar no fundamental. E progressão continuada não é promoção automática."
+   - _tela:_ **classificação em caixas**: três caixas da avaliação. Fala 2: um caderno de registros com o selo "sem promoção" e um carimbo "progressão ≠ automática".
+
+**Resumo:** "Educar e cuidar são inseparáveis" · "Base comum e parte diversificada, um bloco só" · "Infantil: registrar, não reprovar".
+
+> Questões-alvo: autoral:educacao/edu-dcn-2013#1 a #10 (rascunho).
+> Fonte: Resolução CNE/CEB 4/2010, arts. 6º, 13 a 15, 21, 23, 29, 35, 36, 42, 46, 47 e 51 (portal.mec.gov.br, Diretrizes Curriculares Nacionais da Educação Básica, MEC 2013). ⚖️ Conferir se o CNE atualizou a resolução depois do Novo Ensino Médio (Lei 14.945/2024).
+
+---
+
+## VA-2105 · Pontos que mais caem: tendências, Ausubel, Vygotsky e formação docente
+`pontos-fundamentos-educacao-6` · Fundamentos da educação · 10 questões · lote 0
+<!-- fila n=433 -->
+
+1. **abertura**
+   - "Seis nomes e ideias que a prova de fundamentos cobra sem dó. Um bloco para cada."
+   - _tela:_ **linha do tempo** vertical em lousa roxa com Locke, tradicional, tecnicista, Vygotsky e Ausubel como marcos ainda apagados.
+2. **tecnicista**
+   - "A pedagogia tecnicista chegou ao Brasil com os avanços tecnológicos dos anos sessenta e se firmou no regime militar. A meta era formar mão de obra eficiente."
+   - "Nela o centro não é o aluno nem o professor: é a técnica, o plano, a instrução programada."
+   - _tela:_ **linha do tempo** com o marco "anos 1960 · tecnologia e indústria" acendendo. Fala 2: uma engrenagem toma o centro da sala, com professor e aluno nas bordas.
+3. **concepcoes**
+   - "Reconhecer a tendência pela pista: se o aluno só recebe e o professor é dono do saber, sem ouvir a turma, é a pedagogia tradicional."
+   - "Se o centro é o interesse do aluno e o aprender fazendo, é a Escola Nova."
+   - _tela:_ **tabela comparativa** que se monta: tradicional × Escola Nova × tecnicista, com quem está no centro em cada coluna.
+4. **ausubel**
+   - "Para Ausubel, a aprendizagem é significativa quando o conteúdo novo se ancora, de modo não arbitrário, no que o aluno já sabe. Esse conhecimento prévio que serve de âncora ele chama de subsunçor."
+   - "O oposto é a aprendizagem mecânica: decorar sem ligar a nada."
+   - _tela:_ **fluxograma**: uma peça nova encaixando num gancho "conhecimento prévio". Fala 2: a peça solta cai, com a etiqueta "mecânica".
+5. **vygotsky**
+   - "Vygotsky separa o desenvolvimento real, o que a criança faz sozinha, do potencial, o que faz com ajuda. A distância entre os dois é a zona de desenvolvimento proximal."
+   - "Por isso, a aprendizagem bem organizada puxa o desenvolvimento para frente. Não precisa esperar a maturação."
+   - _tela:_ **pirâmide e níveis**: dois degraus, "real" e "potencial", e a faixa do meio piscando como ZDP. Fala 2: uma mão adulta puxa a criança para o degrau de cima.
+6. **formacao**
+   - "Formação inicial é a da graduação, que prepara para entrar na profissão. A continuada vem depois e não acaba nunca."
+   - "O professor é visto como intelectual reflexivo: pensa a própria prática, junta teoria, pesquisa e ação, e trabalha em coletivo."
+   - _tela:_ **linha do tempo** da carreira: graduação → ingresso → formação continuada em ciclos. Fala 2: um balão de pensamento sobre o professor com teoria, pesquisa e prática.
+7. **locke**
+   - "John Locke é pai do liberalismo clássico. Os princípios: indivíduo em primeiro lugar, direito à propriedade e Estado com poder limitado."
+   - _tela:_ **classificação em caixas**: três caixas (indivíduo, propriedade, Estado menor) sob o retrato estilizado de Locke.
+
+**Resumo:** "Tradicional: aluno só recebe" · "Ausubel: o novo se ancora no que já sei" · "ZDP: entre o real e o potencial".
+
+> Questões-alvo: 838f4902-601c-51d7-8c0e-545976cfe7c9, 8acbaaec-5851-5a60-a846-c07be7f5c43d, 82989208-fc91-5c2c-869f-47f783118d38, b081d852-8192-5f0a-94f7-cde33e700e9d, c13c8fd5-8708-5c4e-b4bc-e28a9980d10d, dd8b2e02-d7fb-5836-af62-294c5d1890e3, b0cb3c63-9a7d-5fd7-8d0c-49216fcb4153, 5f5ea89a-5d7c-54e8-881b-3251722aa94f, 38067aa5-4d5d-5f99-95af-fbc1c5f26e37, 57551a5a-d304-5d0b-8ebf-3ea6bf10ec73
+> Fonte: Fusari e Ferraz, Metodologia do ensino de arte (1992); Libâneo, Democratização da escola pública; Ausubel, Psicologia educacional; Vygotsky, A formação social da mente; Nóvoa e Schön sobre o professor reflexivo; Locke, Segundo tratado sobre o governo. Conteúdo doutrinário, sem norma legal.
+
+---
+
+## VA-2106 · Pontos que mais caem: auditoria, improbidade e excelência no serviço público
+`pontos-auditoria-1` · Auditoria · 10 questões · lote 0
+<!-- fila n=437 -->
+
+1. **abertura**
+   - "Cinco pontos que caem em auditoria e controle. O de opinião do auditor despenca na prova, então guarde a tabela."
+   - _tela:_ **cartão**: uma lupa azul sobre um balanço, com cinco abas numeradas na borda.
+2. **indisponibilidade**
+   - "Na ação de improbidade, o juiz pode tornar os bens do réu indisponíveis para garantir a devolução ao erário. O pedido pode vir antes da ação ou no meio dela."
+   - "Pode ser decidido sem ouvir o réu, quando ouvir antes estragaria a medida. Mas fica protegido até quarenta salários mínimos em poupança ou conta, e o bem de família, em regra."
+   - _tela:_ **cartão de lei** com o art. 16 da Lei 8.429. Fala 2: um cadeado fecha a casa e o cofre, e duas exceções (40 SM, bem de família) saem com um escudo verde. ⚖️
+3. **excelencia**
+   - "Excelência no serviço público é buscar o melhor serviço possível, com melhoria contínua. Não são as leis ou as técnicas que fazem a excelência, são os valores da gestão."
+   - "E os servidores são peça central nisso. Quem diz que o servidor importa pouco está errado."
+   - _tela:_ **pirâmide e níveis**: base "valores", meio "pessoas", topo "resultado ao cidadão". Fala 2: o servidor no meio da pirâmide ganha destaque.
+4. **auditoria-interna**
+   - "A auditoria interna avalia processos, controles e riscos para ajudar a gestão. Dois termos que a banca troca: erro é falha sem intenção. Fraude é ato intencional."
+   - "Entre os procedimentos está a investigação e confirmação: pedir informações a quem conhece as operações, dentro ou fora do órgão. As provas colhidas se chamam evidências."
+   - _tela:_ **tabela comparativa**: "erro · sem querer" (borracha) × "fraude · de propósito" (máscara). Fala 2: **fluxograma** pergunta → resposta → confirmação, com uma pasta "evidências" no fim.
+5. **opiniao**
+   - "Quando o auditor modifica a opinião? Distorção relevante, mas localizada: opinião com ressalva."
+   - "Distorção relevante e espalhada por tudo: opinião adversa. Sem provas suficientes e com efeito que pode ser generalizado: abstenção de opinião."
+   - _tela:_ **tabela comparativa** 2×2 que se monta: linhas "tem evidência" e "não tem evidência"; colunas "relevante" e "relevante e generalizada". As quatro células ganham os nomes ao longo das falas.
+6. **probabilidade**
+   - "E um ponto de matemática que veio na mesma prova: probabilidade é casos favoráveis divididos por casos possíveis."
+   - "Se você tira dez peças de um lote de cinquenta e só uma é defeituosa, a chance de levar a defeituosa é dez em cinquenta: vinte por cento."
+   - _tela:_ **contador e percentuais**: uma fração gigante "favoráveis ÷ possíveis"; na fala 2 os números entram e o contador gira até 20%.
+
+**Resumo:** "Ressalva: relevante, mas não generalizada" · "Adversa: relevante e generalizada" · "Erro é sem querer, fraude é de propósito".
+
+> Questões-alvo: 86319b5e-1770-556c-bd25-b4a0834220b9, cfd2e82c-7ef8-5314-8cca-8f46e3c234aa, a90d6a6f-de39-533d-b7d4-e28a582928f6, 07334489-d07a-5d9b-b4d4-e70678ab351e, f020216f-f153-5a60-a221-087a9c24fa52, c8347cee-2127-503e-94bb-22b9f129c75a, 7d50b65d-b306-557f-912c-5a3c705b7ddc, 835151b9-e1be-5a24-85d7-e1030cd27b08, a9ddbede-d07b-5cb6-974b-ad2cfb4c9467, 0e7af36f-626e-5972-9d5e-5889971c2f2c
+> Fonte: Lei 8.429/1992 com a Lei 14.230/2021, art. 16 (planalto.gov.br/ccivil_03/leis/l8429.htm); NBC TA 705 (CFC), opinião modificada; IN SFC 1/2001 (conceitos de erro, fraude e procedimentos de auditoria interna); Programa GesPública (Decreto 5.378/2005, revogado em 2017; o conceito de excelência segue na doutrina). ⚖️ Conferir o art. 16, §§ 13 e 14.
+
+---
+
+## VA-2107 · Pontos que mais caem: proteção integral, liberdade e escola no ECA
+`pontos-estatuto-crianca-adolescente-eca-1` · Estatuto da Criança e do Adolescente · 9 questões · lote 0
+<!-- fila n=438 -->
+
+1. **abertura**
+   - "Cinco pontos do ECA que a prova de professor cobra, inclusive em inglês e espanhol. O conteúdo é o mesmo."
+   - _tela:_ **cartão** com a capa do ECA e três bandeirinhas (português, inglês, espanhol) piscando.
+2. **protecao-integral**
+   - "O ECA trocou a doutrina da situação irregular pela proteção integral. Antes, a lei só olhava a criança em problema. Agora toda criança é sujeito de direitos."
+   - "E a responsabilidade é de todos: família, sociedade e Estado, juntos. A escola faz parte disso e deve identificar riscos e acionar a rede."
+   - _tela:_ **linha do tempo**: Código de Menores (situação irregular) → CF 1988 art. 227 → ECA 1990 (proteção integral). Fala 2: **fluxograma** em triângulo família–sociedade–Estado com a criança no centro e a escola ligada à rede.
+3. **eca-digital**
+   - "A proteção vale também na internet. O ECA Digital, de dois mil e vinte e cinco, amplia a prevenção da violência on-line."
+   - "Proteger no digital junta prevenção, educação e responsabilização, com família, escola, sociedade e Estado. A escola ensina cidadania digital."
+   - _tela:_ **classificação em caixas**: três caixas (prevenir, educar, responsabilizar) sobre um celular, com os quatro atores em volta.
+4. **liberdade**
+   - "O artigo dezesseis lista o direito à liberdade: ir, vir e estar em lugares públicos, com as restrições da lei; opinião e expressão; crença e culto; brincar, praticar esportes e se divertir."
+   - "Também participar da vida familiar, comunitária e política, e buscar refúgio, auxílio e orientação."
+   - _tela:_ **cartão de lei** do art. 16 com os sete incisos entrando como ícones (pegadas, balão de fala, templo, bola, casa, urna, mão estendida).
+5. **educacao**
+   - "No artigo cinquenta e quatro, o dever do Estado começa pelo ensino fundamental obrigatório e gratuito, inclusive para quem não estudou na idade certa."
+   - _tela:_ **cartão de lei** do art. 54, I, com a expressão "inclusive para os que não tiveram acesso na idade própria" grifada em roxo.
+6. **faltas**
+   - "Faltas sem justificativa que se repetem e evasão escolar: a escola primeiro esgota os próprios recursos. Se não resolver, o diretor comunica ao Conselho Tutelar."
+   - _tela:_ **fluxograma**: faltas → escola tenta (contato com a família, busca ativa) → Conselho Tutelar. Um caderno de chamada com faltas em vermelho abre a cena.
+
+**Resumo:** "Proteção integral: toda criança é sujeito de direitos" · "Família, sociedade e Estado, juntos" · "Faltas repetidas: Conselho Tutelar".
+
+> Questões-alvo: 1eff5dda-fe35-5e0c-b84b-0af389c9d14f, 2fa8a72f-c35f-5d63-a401-caae6f80b358, 3e3addf9-a808-541c-a019-53c771ffaa0f, 7091b2f5-5aa1-5d9c-9784-2b8fe0c9d967, 892e4f2f-a815-5e27-ac9b-228f022c58fa, 31d9e43c-304f-53a9-aefc-9e53e25b57cf, 3d6a6d87-01ba-5066-8436-66dd12afd368, f252a1ba-1a00-5828-967a-f4d08279b292, 7edccf1e-36a4-5d8c-b249-f0814a69e1b4
+> Fonte: CF/1988, art. 227; ECA (Lei 8.069/1990), arts. 1º, 4º, 16, 54 e 56 (planalto.gov.br/ccivil_03/leis/l8069.htm); Lei 15.211/2025 (ECA Digital). ⚖️ Conferir a redação atual do art. 56 (Lei 13.803/2019).
+
+---
+
+## VA-2108 · Pontos que mais caem: contratos na nova lei de licitações
+`pontos-licitacoes-lei-14-133-1` · Licitações (Lei 14.133/2021) · 9 questões · lote 0
+<!-- fila n=443 -->
+
+1. **abertura**
+   - "Seis pontos da Lei catorze mil cento e trinta e três, quase todos sobre o contrato depois da licitação. Números na ponta da língua."
+   - _tela:_ **contador e percentuais**: os números 5%, 10%, 25%, 50%, 2 meses e 10 anos flutuam e vão se encaixando em pastas azuis.
+2. **edital-garantia**
+   - "O processo de licitação ganha vida pública com o edital. É ele que abre a disputa e traz as regras."
+   - "A garantia do contrato pode ser exigida no edital: em regra até cinco por cento do valor inicial, e até dez por cento quando o objeto for complexo. Quem escolhe a forma da garantia é o contratado: caução, seguro-garantia ou fiança bancária."
+   - _tela:_ **cartão de lei**: a capa de um edital com o carimbo "abertura". Fala 2: dois **contadores** sobem até 5% e 10%, e três cartões (dinheiro, seguro, fiança) aparecem nas mãos do contratado. ⚖️
+3. **acrescimos**
+   - "A Administração pode aumentar ou diminuir o contrato sozinha até vinte e cinco por cento do valor inicial atualizado."
+   - "Na reforma de edifício ou de equipamento, o acréscimo vai até cinquenta por cento. A conta é sempre sobre o valor inicial atualizado, não sobre o original."
+   - _tela:_ **contador e percentuais**: uma barra de contrato cresce e encolhe até a marca de 25%. Fala 2: um prédio em reforma estica a barra até 50%, e a etiqueta "valor inicial atualizado" pisca na base.
+4. **duracao**
+   - "Serviço e fornecimento contínuos podem ter contrato de até cinco anos, com prorrogações até chegar a dez."
+   - "Se faltar dinheiro no orçamento, a Administração pode encerrar o contrato contínuo sem pagar multa. E contrato por prazo indeterminado só existe num caso: quando ela é usuária de serviço público em monopólio, como água e luz."
+   - _tela:_ **linha do tempo** de 0 a 10 anos com o bloco "até 5" e as extensões em tracejado. Fala 2: uma tomada e uma torneira com o selo "prazo indeterminado".
+5. **equilibrio**
+   - "O equilíbrio econômico-financeiro protege o preço. Reajuste usa índice, inclusive setorial. Repactuação é para contrato com mão de obra exclusiva e segue a variação real dos custos, com intervalo mínimo de um ano."
+   - "Reajuste e repactuação podem ser registrados por simples apostila, sem termo aditivo."
+   - _tela:_ **tabela comparativa**: reajuste (índice) × repactuação (planilha de custos, mão de obra). Fala 2: um post-it "apostila" cola no contrato no lugar de um aditivo grosso.
+6. **modos-disputa**
+   - "Os modos de disputa são dois. No aberto, os licitantes dão lances públicos e sucessivos. No fechado, as propostas ficam em sigilo até a hora marcada. Os dois podem ser combinados."
+   - _tela:_ **classificação em caixas**: "aberto" com lances subindo num placar; "fechado" com envelopes lacrados.
+7. **atraso**
+   - "E se a Administração atrasar o pagamento? Atraso acima de dois meses, contado da nota fiscal, dá ao contratado o direito de pedir a extinção do contrato."
+   - _tela:_ **linha do tempo** de pagamento: nota fiscal → mês 1 → mês 2 → alerta vermelho "pode extinguir".
+
+**Resumo:** "Garantia até 5%, ou 10% no complexo" · "Acréscimo de 25%, reforma 50%" · "Contínuo: 5 anos, até 10".
+
+> Questões-alvo: 4711af54-a102-5885-a8b5-8aadc65ef6e6, 66efcdc7-3497-5b8f-b26b-4750f82e50e1, f6330879-d679-5717-ab30-ad12c2a965b1, e6cf00bc-9bec-5597-aeaf-3d00d2f4698d, b11ae10f-4a46-5e47-a6a7-79fa890fb278, ba7c7d2d-ec76-5b7f-bb3b-8d71dedb1882, febbc318-2033-56f6-9785-a7b094b239e5, 239f162c-1431-555d-b90c-fe47c7336e87, eadecb10-4cca-500a-b385-48dbb96bdefa
+> Fonte: Lei 14.133/2021, arts. 25, 56, 96 a 98, 105 a 109, 124, 125, 134 a 136 e 137, §2º, IV (planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm). ⚖️ Conferir percentuais da garantia (art. 98) e o art. 137.
+
+---
+
+## VA-2109 · O que mudou na obrigatoriedade escolar
+`mudou-obrigatoriedade-escolar` · LDB (Lei 9.394/1996) · 8 questões · lote 0
+<!-- fila n=444 -->
+
+1. **antes-depois**
+   - "Até dois mil e nove, só o ensino fundamental era obrigatório. A Emenda Constitucional cinquenta e nove mudou isso, e a Lei doze mil setecentos e noventa e seis, de dois mil e treze, levou a mudança para dentro da LDB."
+   - "A LDB é a Lei de Diretrizes e Bases da Educação Nacional, a nove mil trezentos e noventa e quatro, de noventa e seis. A doze mil setecentos e noventa e seis não é lei nova solta: ela altera a LDB."
+   - _tela:_ **linha do tempo**: LDB 1996 → EC 59/2009 → Lei 12.796/2013. Fala 2: a Lei 12.796 vira um adesivo que cola dentro do livro da LDB.
+2. **quatro-a-dezessete**
+   - "Hoje a educação básica é obrigatória e gratuita dos quatro aos dezessete anos. Ela se organiza em pré-escola, ensino fundamental e ensino médio."
+   - "E os pais ou responsáveis têm o dever de matricular a criança na educação básica a partir dos quatro anos."
+   - _tela:_ **pirâmide e níveis** deitada como régua de idades: 4–5 pré-escola, 6–14 fundamental, 15–17 médio, tudo pintado de roxo. Fala 2: uma mochila com o número 4 entra no portão da escola.
+3. **infantil**
+   - "Atenção à pegadinha: creche, de zero a três, é direito da criança e dever do Estado oferecer, mas não é matrícula obrigatória para a família. A educação infantil gratuita vai até os cinco anos."
+   - _tela:_ **tabela comparativa**: "creche 0–3 · direito, não obrigatória" × "pré-escola 4–5 · obrigatória". O número 10 aparece riscado sobre a educação infantil.
+4. **especial**
+   - "A mesma lei garante atendimento educacional especializado gratuito para alunos com deficiência, transtornos globais do desenvolvimento e altas habilidades, em todos os níveis, de preferência na rede regular."
+   - _tela:_ **classificação em caixas**: três caixas de público e uma faixa transversal "todos os níveis · preferencialmente na rede regular".
+5. **relampago**
+   - "Pergunta-relâmpago: um menino de dezesseis anos largou a escola. A matrícula dele ainda é obrigatória? Sim. A obrigatoriedade vai até os dezessete."
+   - _tela:_ **pergunta-relâmpago** com a régua de idades e o contador de três segundos.
+
+**Resumo:** "Obrigatória dos 4 aos 17" · "Pré-escola, fundamental e médio" · "Lei 12.796 altera a LDB".
+
+> Questões-alvo: 68e374f6-dd45-51dc-b1ad-df254bdce8eb, f20dce89-0075-586e-ab45-279d68de6804, dbc5c956-015f-52b3-8b35-6301640864e5, 9873b06f-1798-5fa9-9e1d-e86241156855, a9017f1f-4425-52ad-9d9e-d08204406fda, 390631dc-89e5-5d8d-8f5c-a660a0439814, 70dbdc9c-8c97-58c5-94b3-d2fa5291f1df, 24607658-b4dd-561a-b514-5b7bf51b9e4d
+> Fonte: CF/1988, art. 208, I e IV (EC 59/2009); LDB, arts. 4º, I a III, e 6º, com a Lei 12.796/2013 (planalto.gov.br/ccivil_03/leis/l9394.htm).
+
+---
+
+## VA-2110 · Pontos que mais caem: educação inclusiva
+`pontos-educacao-especial-inclusiva-1` · Educação especial inclusiva · 8 questões · lote 0
+<!-- fila n=445 -->
+
+1. **abertura**
+   - "Seis ideias de educação inclusiva. Dica geral: a alternativa que separa, exige laudo ou empurra a responsabilidade para outro costuma estar errada."
+   - _tela:_ **cartão**: uma porta de escola larga, aberta, com seis crianças diferentes entrando; o título "inclusão" aparece no batente.
+2. **o-que-e**
+   - "Educação inclusiva é garantir que todos tenham acesso, participem e aprendam, com o apoio que precisarem. Não depende de laudo e não é favor: é direito."
+   - "É parte de um movimento social maior, que mexe na escola e fora dela."
+   - _tela:_ **classificação em caixas**: três caixas encadeadas, acesso → participação → aprendizagem. Fala 2: a escola fica pequena dentro de um mapa da comunidade.
+3. **integracao-inclusao**
+   - "Integração e inclusão não são a mesma coisa. Na integração, o aluno é que tem que se adaptar à escola. Na inclusão, a escola muda para receber todos."
+   - _tela:_ **tabela comparativa** que se monta: integração (seta do aluno para a escola) × inclusão (seta da escola para o aluno).
+4. **escola-inclusiva**
+   - "A escola inclusiva reorganiza três coisas: práticas pedagógicas, políticas da instituição e cultura escolar. Turma homogênea e segregação são o contrário disso."
+   - "E a família participa em parceria, acompanhando e decidindo junto."
+   - _tela:_ **pirâmide e níveis** com cultura na base, políticas no meio e práticas no topo. Fala 2: um aperto de mãos escola–família.
+5. **formacao**
+   - "Formação do professor para incluir não termina na graduação. A continuada deve levar à reflexão crítica sobre a prática, e não só a saber diagnósticos clínicos."
+   - _tela:_ **linha do tempo** da formação com ciclos de estudo; um estetoscópio aparece e sai de cena, e no lugar entra um caderno de planejamento.
+6. **bncc**
+   - "A BNCC reafirma a equidade: reconhecer que os alunos aprendem de jeitos diferentes e planejar práticas para a diversidade da turma."
+   - _tela:_ **cartão de lei** com o trecho da BNCC sobre equidade, e a balança com pesos diferentes que se equilibram.
+7. **flexibilizacao**
+   - "Flexibilizar o currículo é reorganizar objetivos, métodos e formas de avaliar para que todos cheguem ao conhecimento. Não é cortar conteúdo nem criar um currículo à parte."
+   - _tela:_ **fluxograma**: currículo comum → ajustes (objetivo, método, avaliação) → todos aprendem. Uma tesoura cortando o livro aparece riscada.
+
+**Resumo:** "Inclusão: a escola se adapta" · "Integração: o aluno se adapta" · "Flexibilizar não é cortar conteúdo".
+
+> Questões-alvo: 83f6be20-09b5-5281-a7ad-b803d1746db8, 15512f41-1764-5d7b-ba43-0b0e1710e251, 7f17550f-6712-5c36-80e9-247e57587244, 8f8eeaed-cd51-591c-8e04-5f2af48139a6, 432a27fc-3a78-5c9f-ad53-613cf7028d46, 1119170d-41b7-5b0e-a9cb-4023b5ae0fce, 05a6fbca-0dfb-520a-bef7-a78405d2829a, afe7c8a3-8812-5d38-959c-0790d0022110
+> Fonte: LDB, arts. 58 e 59 (planalto.gov.br/ccivil_03/leis/l9394.htm); Lei 13.146/2015 (LBI), arts. 27 e 28; Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva (MEC, 2008); BNCC, Introdução (equidade). Mantoan, Inclusão escolar.
+
+---
+
+## VA-2111 · Pontos que mais caem: teóricos da dança e do corpo em cena
+`pontos-ensino-arte-danca-1` · Ensino de arte e dança · 8 questões · lote 0
+<!-- fila n=446 -->
+
+1. **abertura**
+   - "Cinco pontos de dança que caem na prova de arte. São nomes e ideias: associe cada um à sua marca."
+   - _tela:_ **linha do tempo** horizontal roxa do século dezenove aos anos cinquenta, com os nomes ainda apagados.
+2. **precursores**
+   - "Antes da dança moderna, François Delsarte estudou as leis da expressão do corpo. Para ele, cada parte do corpo expressa algo, e o tronco é fonte de emoção."
+   - "Rudolf Laban veio depois e organizou o estudo do movimento: os fatores peso, espaço, tempo e fluxo, a cinesfera com o icosaedro e um sistema de notação para escrever a dança."
+   - _tela:_ **linha do tempo**: Delsarte acende primeiro, com um boneco cujo tronco brilha. Fala 2: Laban acende e um icosaedro gira em volta de um dançarino; os quatro fatores entram como ícones.
+3. **corpo-cena**
+   - "O corpo em cena não é o corpo do dia a dia. Eugenio Barba, da antropologia teatral, fala do corpo extracotidiano: um corpo trabalhado por técnica para ter presença no palco."
+   - _tela:_ **tabela comparativa**: "corpo cotidiano" (pessoa andando na rua) × "corpo cênico" (o mesmo corpo com tensão e energia desenhadas em linhas).
+4. **historia-corpo**
+   - "Ao longo da história, a dança muda junto com o jeito de ver o corpo: do ritual coletivo ao balé de corte, depois à expressão pessoal da dança moderna e à pesquisa do corpo na contemporânea."
+   - _tela:_ **linha do tempo** com quatro silhuetas: ritual, balé de corte, dança moderna, dança contemporânea.
+5. **nova-danca**
+   - "Por volta dos anos cinquenta surge a nova dança, que recusa os meios e os fins da dança moderna. Merce Cunningham usa movimentos do cotidiano e o acaso, e separa dança e música."
+   - "Alwin Nikolais trata a dança como puro movimento, com luz e figurino. Maurice Béjart mistura o balé clássico com a dança moderna."
+   - _tela:_ **classificação em caixas**: três caixas com os nomes e um símbolo cada (dado do acaso, refletor de luz, sapatilha encontrando pé descalço).
+6. **autoria**
+   - "Debate atual: quem é o autor de uma dança? A ideia do coreógrafo gênio individual, e da notação como registro de obra, também separou o que se chamava de arte do que era tratado como cultura popular."
+   - "Por isso, chamar só um tipo de dança de contemporânea é uma escolha com história, não algo neutro."
+   - _tela:_ **cartão**: uma partitura de notação com uma coroa sobre o nome do coreógrafo; na fala 2, a coroa cai e várias danças aparecem lado a lado.
+
+**Resumo:** "Delsarte: leis da expressão" · "Laban: fatores do movimento e notação" · "Anos 50: Cunningham e o acaso".
+
+> Questões-alvo: 055d63c2-0454-57b2-a8b0-377325596ad4, 2b88727d-6855-51c5-8e15-e640047ed0c9, a9f1c469-240e-5ffc-ab35-ed49f17a788e, 95c66ed9-0d7f-541a-9508-a709a830eba4, ec87d26f-09e7-5292-80f1-dd5b4a067e8a, 3c1abceb-e00b-5c76-9843-f0439e482ebd, 4ffe8b6e-082f-5104-b14a-3dfb274fa80c, a28635a9-5a03-50b1-a4b6-5df997891f2c
+> Fonte: Laban, Domínio do movimento; Barba e Savarese, A arte secreta do ator; Garaudy, Dançar a vida (nova dança, Cunningham, Nikolais, Béjart); Järvinen, Revista Brasileira de Estudos em Dança (2025). Conteúdo doutrinário, sem norma legal.
+
+---
+
+## VA-2112 · Pontos que mais caem: teclado, mouse, vírus e boas práticas na rede
+`pontos-nocoes-informatica-2` · Noções de informática · 8 questões · lote 0
+<!-- fila n=453 -->
+
+1. **abertura**
+   - "Cinco pontos básicos de informática que derrubam muita gente pela pressa. Vamos com calma."
+   - _tela:_ **cartão**: um teclado e um mouse azuis em vista de cima, com um escudo de antivírus ao lado.
+2. **teclas**
+   - "Enter quebra a linha e confirma. Backspace apaga à esquerda do cursor. Delete apaga à direita. Esc sai de uma tela ou menu."
+   - "Caps Lock liga e desliga as maiúsculas. Shift ativa a maiúscula só enquanto está pressionada e dá acesso aos símbolos de cima. Tab avança o texto ou pula para o próximo campo."
+   - _tela:_ **classificação em caixas** em cima do teclado: cada tecla acende quando é falada, com uma seta mostrando o efeito no texto ao lado. A banca costuma trocar Caps Lock, Shift e Tab: as três piscam juntas no fim.
+3. **mouse**
+   - "O mouse move o cursor. Um clique seleciona, o duplo clique abre, o botão direito mostra o menu de opções e a rodinha rola a tela."
+   - _tela:_ **fluxograma** com o desenho do mouse e quatro setas para os resultados: selecionar, abrir, menu, rolar.
+4. **virus**
+   - "Para não pegar vírus: antivírus instalado e atualizado, cópia de segurança dos arquivos e nada de programa pirata."
+   - _tela:_ **tabela comparativa**: verde "faça" (atualizar, backup, desconfiar de anexo) × vermelho "não faça" (pirata, anexo desconhecido).
+5. **ferramentas**
+   - "Cada ferramenta tem sua função. Antivírus detecta e remove programas maliciosos. Firewall controla o tráfego da rede. Backup guarda cópias. Gerenciador de senhas guarda senhas."
+   - _tela:_ **classificação em caixas**: quatro caixas com ícone e função; a palavra "antivírus" ganha o destaque "detecta e remove".
+6. **netiqueta**
+   - "Na internet, a boa convivência vale igual. Antes de repassar um link, confira a origem, a fonte e se é verdade."
+   - "Não espalhe boato, não interrompa os outros no chat e revise o que escreveu antes de enviar."
+   - _tela:_ **fluxograma**: recebi link → conferi a fonte? → sim: posso compartilhar; não: pare. Fala 2: três etiquetas de má conduta caem numa lixeira.
+
+**Resumo:** "Caps Lock fixa, Shift é momentâneo" · "Antivírus detecta e remove" · "Confira a fonte antes de repassar".
+
+> Questões-alvo: 19ba7b4d-93aa-5e41-9bf0-e195e62cb400, f7f4ef62-829d-5845-83fc-9dcd2a65232c, b34f156e-bc7a-531a-98e1-6bf6c3cf1787, d18d618d-1b17-56f6-b56f-7d5d1d72cc45, 4f1b90a5-181c-5db4-8a78-c7892ad89eb8, aae57310-41d5-5e67-9b27-ec98c07749d3, 5d2fa2d9-197f-55fb-b0b6-bd587eb4ffc5, 39b18990-dc80-5480-b213-b7e64b897076
+> Fonte: conteúdo conceitual de informática; Cartilha de Segurança para Internet (cartilha.cert.br). Sem norma legal.
+
+---
+
+## VA-2113 · Pontos que mais caem: relações humanas e conduta no trabalho
+`pontos-relacoes-humanas-comunicacao-trabalho-1` · Relações humanas e comunicação no trabalho · 8 questões · lote 0
+<!-- fila n=454 -->
+
+1. **abertura**
+   - "Seis situações de convivência no trabalho que a prova transforma em pergunta. O bom senso resolve, mas a banca gosta de pegadinha."
+   - _tela:_ **cartão**: um corredor de repartição com seis portas numeradas; cada porta abre quando o bloco começa.
+2. **atribuicoes**
+   - "Todo cargo tem atribuições definidas. Pergunte sempre: essa tarefa é do cargo, ou é de outro profissional?"
+   - "Num cemitério, por exemplo, o coveiro abre e fecha sepulturas, cuida das ferramentas e avisa a administração das irregularidades. Conferir a validade do atestado de óbito ou celebrar o culto não é tarefa dele."
+   - _tela:_ **classificação em caixas**: "é do cargo" × "é de outro", com ícones (pá, ferramentas, aviso) caindo à esquerda e (carimbo de cartório, livro religioso) à direita.
+3. **competencia-interpessoal**
+   - "Competência interpessoal é saber se relacionar. As qualidades mais citadas: empatia, autoconhecimento, bom senso e boa comunicação."
+   - "Ser inflexível é o contrário disso."
+   - _tela:_ **pirâmide e níveis** com autoconhecimento na base, empatia e comunicação no meio e bom senso no topo. Fala 2: um bloco rígido "inflexibilidade" é empurrado para fora.
+4. **convivencia**
+   - "Conduta ideal: chamar o colega pelo nome, sem apelido; evitar gíria; cuidar do patrimônio público; e cooperar com a equipe sempre, não só quando você é o líder."
+   - "Equipe funciona com confiança, respeito e retorno sincero, o feedback. Feedback não se evita: ele melhora o grupo."
+   - _tela:_ **tabela comparativa** verde × vermelho. Fala 2: um círculo de pessoas com setas de feedback indo e voltando.
+5. **risco**
+   - "Se você vê um aluno tentando pular o muro da escola, ou outra situação de risco fora da sua função, não use força nem grite. Chame quem tem a autoridade: o diretor ou o professor."
+   - _tela:_ **fluxograma**: situação de risco → não agir com força → acionar o responsável.
+6. **emprego-anterior**
+   - "Ao entrar no serviço público, fale do emprego anterior com discrição. Nada de criticar o antigo chefe ou revelar segredos de lá."
+   - _tela:_ **cartão**: um cadeado sobre um balão de fala com a palavra "ex-emprego".
+7. **conflitos**
+   - "Conflito é normal: surge quando interesses ou expectativas se frustram. Bem administrado, pode até trazer mudança positiva. O caminho é diálogo, negociação e foco no problema, não na pessoa."
+   - _tela:_ **linha do tempo** do conflito: frustração → tensão → diálogo → acordo, com a curva subindo e descendo.
+
+**Resumo:** "Cada cargo, suas atribuições" · "Empatia e comunicação" · "Conflito se resolve com diálogo".
+
+> Questões-alvo: b8211af3-5461-50e7-ae1b-a74dbc92b13b, 38c53e85-5aff-5e6a-bdb8-02eb17c62335, 89e28bdd-5f71-5ef9-80ea-1c540bf3bc5c, 49f40cc4-5d70-5ad8-b351-b5b6d08a00b5, 77f32e4a-140b-5194-acc5-b0764dc0d541, ed7371a2-4b5f-56c2-b5ee-69e4d1aa9051, 972a8310-f72e-528d-af7f-1d1b7900b3d7, 703f03f1-173a-506d-99eb-f1dc9cc1067f
+> Fonte: Decreto 1.171/1994 (Código de Ética do servidor federal, como referência geral de conduta, planalto.gov.br/ccivil_03/decreto/d1171.htm); Chiavenato, Gestão de pessoas (conflito e equipe); Moscovici, Desenvolvimento interpessoal.
+
+---
+
+## VA-2114 · Como é o Referencial Curricular do Paraná
+`estrutura-referencial-curricular-parana` · BNCC e Referencial Curricular do Paraná · 7 questões · lote 0
+<!-- fila n=460 -->
+
+1. **o-que-e**
+   - "O Referencial Curricular do Paraná traz a BNCC para a realidade do estado. Foi instituído em dois mil e dezoito pelo Conselho Estadual de Educação, depois de consulta pública."
+   - "Vale para todo o sistema estadual: rede estadual, redes municipais e escolas particulares. E cada rede revisa o próprio currículo a partir dele."
+   - _tela:_ **mapa animado** do Paraná em roxo. Fala 1: um livro "BNCC" entra no mapa e vira o "Referencial". Fala 2: três ícones (escola estadual, municipal e particular) acendem dentro do mapa. ⚖️
+2. **base-legal**
+   - "Ele se alinha à Constituição, às Diretrizes Curriculares Nacionais, ao Plano Nacional de Educação e à BNCC. Não é cópia da BNCC: junta as aprendizagens essenciais com a história, a cultura e a economia do estado."
+   - _tela:_ **pirâmide e níveis**: CF no topo, DCN e PNE, BNCC e, na base, o Referencial com um recorte do mapa do Paraná.
+3. **estrutura**
+   - "A estrutura tem três partes: um texto introdutório, a etapa da educação infantil e a etapa do ensino fundamental. O ensino médio tem documento próprio, de dois mil e vinte e um."
+   - _tela:_ **classificação em caixas**: três caixas empilhadas (texto introdutório, educação infantil, ensino fundamental) e uma quarta, "ensino médio", ao lado, com a etiqueta "outro documento".
+4. **principios**
+   - "São nove princípios: educação como direito, prática ligada à realidade dos alunos, igualdade e equidade, formação integral, diversidade, educação inclusiva, transição entre etapas, novos tempos e espaços e avaliação formativa."
+   - "Repare no que não está na lista: nada de avaliação classificatória como eixo, nem de currículo sem contexto."
+   - _tela:_ **classificação em caixas**: nove cartões roxos entram em grade 3×3 conforme são falados. Fala 2: dois cartões cinza tentam entrar e são barrados.
+5. **aluno-ativo**
+   - "Na visão do Referencial, o aluno é sujeito ativo, e o currículo integra o saber da comunidade ao saber da escola. O professor planeja e media, não só transmite."
+   - _tela:_ **fluxograma** circular: saber local ↔ saber escolar, com o aluno no centro e o professor como ponte.
+
+**Resumo:** "A BNCC com a cara do Paraná" · "Introdução, infantil e fundamental" · "Nove princípios, avaliação formativa".
+
+> Questões-alvo: 242f109e-cac5-5b7f-ab62-126daf961d4a, c7d33a1a-0f58-570c-b23c-388a771b4a1a, bc96b5ff-a8b9-5c70-bda5-d8e6e4de3a16, be4cd9de-679d-5cec-a859-547e17ed5f47, f431e3b4-e690-5f63-8e67-2c0022427f10, 613790f0-ac89-56a8-9abf-bf63b53f41a0, d09d8fbc-971f-5aad-b1ba-90499ca85063
+> Fonte: Referencial Curricular do Paraná: princípios, direitos e orientações (SEED/CEE/Undime, 2018; Deliberação CEE/PR 03/2018), página oficial professor.escoladigital.pr.gov.br/referencial_curricular_parana; resumo em dados/autorais/educacao/resumos/referencial-curricular-parana.md. Fala do Paraná, sem citar município. ⚖️ Conferir se a SEED publicou versão revisada.
+
+---
+
+## VA-2115 · Pontos que mais caem: plano de ensino e práticas pedagógicas
+`pontos-didatica-avaliacao-2` · Didática e avaliação · 7 questões · lote 0
+<!-- fila n=461 -->
+
+1. **abertura**
+   - "Seis pontos de didática. Quase toda questão aqui pergunta a mesma coisa: o ensino tem intenção, plano e olha para o aluno?"
+   - _tela:_ **cartão**: um plano de aula numa prancheta roxa, com seis linhas que vão ficando marcadas.
+2. **materiais**
+   - "Na matemática, materiais manipuláveis como o material dourado e o ábaco ajudam a criança que ainda pensa no concreto, como diz Piaget. Eles são apoio para chegar à ideia, não o fim da aula."
+   - _tela:_ **fluxograma**: material na mão → ação → ideia abstrata. Cubinhos do material dourado se juntam e viram o número 10.
+3. **aluno-individual**
+   - "Cada criança está numa fase do desenvolvimento. Ensinar exige observar, entender o jeito de cada uma e ligar o conteúdo à vida dela."
+   - _tela:_ **classificação em caixas**: três crianças em degraus diferentes, cada uma com um balão de pensamento próprio.
+4. **caracteristicas**
+   - "Prática de ensino é intencional, planejada, flexível ao contexto e se apoia em teoria. E educar é também um ato político."
+   - "Prática que dispensa estudo e planejamento não é prática de ensino: é improviso."
+   - _tela:_ **tabela comparativa**: quatro selos verdes (intencional, planejada, flexível, teórica) × um carimbo vermelho "improviso".
+5. **plano**
+   - "O plano de ensino tem quatro elementos que não podem faltar: objetivos, conteúdos, métodos com recursos e avaliação."
+   - _tela:_ **pirâmide e níveis** com os quatro andares; cada um acende ao ser falado, e uma seta liga avaliação de volta aos objetivos.
+6. **ensino-critico**
+   - "Na linha de Paulo Freire, ensinar exige diálogo e partir da realidade do educando, estimulando a consciência crítica. Transmitir de mão única é o modelo que ele criticava."
+   - _tela:_ **tabela comparativa**: educação bancária (seta de mão única) × educação dialógica (setas de ida e volta).
+7. **gasparin**
+   - "Gasparin transformou a Pedagogia Histórico-Crítica em didática com cinco passos: prática social inicial, problematização, instrumentalização, catarse e prática social final."
+   - "Parte da prática, vai à teoria e volta à prática transformada."
+   - _tela:_ **linha do tempo** em arco com os cinco passos; a instrumentalização brilha como o momento do conteúdo sistematizado.
+
+**Resumo:** "Plano: objetivo, conteúdo, método, avaliação" · "Ensino crítico parte da realidade" · "Gasparin: cinco passos, da prática à prática".
+
+> Questões-alvo: f7fbf8f2-7d35-5c93-b799-0a935993380b, 6e0d1eca-cbd5-52fc-a20d-d86910e18d55, 8d73d966-1170-5e44-b92e-252301bd3e12, 7a07724e-6b60-5d0d-8878-d83a4a72b59b, a010fe82-97f2-5c59-a56f-abc263ab2dd7, 8fc4d242-0dd9-5b26-8316-1a8396f25034, 89a3e067-328a-5473-8ec5-2d03889e0d0c
+> Fonte: Libâneo, Didática; Gasparin, Uma didática para a Pedagogia Histórico-Crítica (2005); Freire, Pedagogia da autonomia; Piaget (estágio operatório concreto). Conteúdo doutrinário.
+
+---
+
+## VA-2116 · Pontos que mais caem: o brincar e o desenvolvimento na educação infantil
+`pontos-educacao-infantil-1` · Educação infantil · 7 questões · lote 0
+<!-- fila n=462 -->
+
+1. **abertura**
+   - "Seis pontos da educação infantil. Guarde a regra de ouro: na creche e na pré-escola, brincar é coisa séria."
+   - _tela:_ **cartão**: blocos de montar coloridos formando a palavra "brincar", com fundo de lousa roxa.
+2. **brincar-desenvolve**
+   - "Brincando, a criança explora o mundo, resolve problemas, cria, convive e expressa sentimentos. A personalidade se forma a partir dessas vivências."
+   - "Por isso a brincadeira faz parte da rotina todo dia. Ela não é tirada aos poucos, e interações e brincadeira são os eixos da BNCC para essa etapa."
+   - _tela:_ **classificação em caixas**: cinco ícones (lupa, quebra-cabeça, lápis de cor, mãos dadas, coração) saindo de uma caixa de brinquedos. Fala 2: **cartão de lei** "BNCC · eixos: interações e brincadeira".
+3. **papeis-sociais**
+   - "No faz de conta, a criança brinca de mãe, de médico, de motorista. Assumir papéis diferentes ajuda a entender as relações sociais e a conviver."
+   - _tela:_ **cartão**: a mesma criança trocando de chapéu (jaleco, quepe, avental) em três quadros.
+4. **monitor**
+   - "O monitor da educação infantil não é mero vigia. Ele acompanha o atendimento integral das crianças, da chegada à saída, e pode propor jogos e brincadeiras que ajudam a aprender."
+   - _tela:_ **linha do tempo** do dia na instituição: chegada → lanche → brincadeira → descanso → saída, com o monitor presente em todos os pontos.
+5. **integral**
+   - "O ECA e a LDB dizem que a finalidade da educação infantil é o desenvolvimento integral da criança até cinco anos: físico, psicológico, intelectual e social."
+   - "Não é preparar para o fundamental com provas, nem antecipar a alfabetização com teste padronizado."
+   - _tela:_ **cartão de lei** do art. 29 da LDB com "desenvolvimento integral" grifado. Fala 2: uma prova com X vermelho sai de cena.
+6. **piaget**
+   - "Nos estágios de Piaget, o bebê de zero a dois anos está no sensório-motor. Dos dois aos sete, no pré-operatório. Então a criança da educação infantil passa por esses dois."
+   - "Operatório concreto vem depois, por volta dos sete anos, e o formal, perto dos doze."
+   - _tela:_ **pirâmide e níveis** em escada de quatro degraus com as idades; os dois primeiros brilham em roxo.
+
+**Resumo:** "Brincar todo dia" · "Desenvolvimento integral, sem prova" · "Infantil: sensório-motor e pré-operatório".
+
+> Questões-alvo: 68c84f0b-5690-5419-8226-0e2d062b433b, 111ce442-64a9-537a-92ab-835fbd6ea385, 875d282c-6701-5bee-a378-67e75d84f947, 6e82d81a-4b14-588e-bd91-0513d0885e14, d9ab901d-e582-53ab-acf2-ffa98122c830, 6710d60c-73f5-5af1-aeee-f2f76ed6e583, 70681714-a4df-5836-9f76-5b3139c7001d
+> Fonte: LDB, art. 29 (planalto.gov.br/ccivil_03/leis/l9394.htm); BNCC, Educação Infantil (eixos estruturantes); DCNEI (Res. CNE/CEB 5/2009); Piaget, A formação do símbolo na criança; Vygotsky sobre o faz de conta.
+
+---
+
+## VA-2117 · Pontos que mais caem: infância, famílias e a rotina da creche
+`pontos-educacao-infantil-4` · Educação infantil · 7 questões · lote 0
+<!-- fila n=463 -->
+
+1. **abertura**
+   - "Seis pontos da creche e da pré-escola, do jeito que a banca pergunta para professor e monitor."
+   - _tela:_ **cartão**: fachada de uma creche desenhada em giz, com seis janelas que acendem uma a uma.
+2. **concepcao-infancia**
+   - "A ideia de infância mudou no Brasil. No começo do século vinte, o atendimento era assistencialista e higienista, para controlar as crianças pobres."
+   - "Com a Constituição de oitenta e oito, o ECA e a LDB, a criança virou sujeito de direitos, e a creche passou a ser parte da educação."
+   - _tela:_ **linha do tempo**: asilos e higienismo (1900) → assistência (meados do século) → CF 1988 → ECA 1990 → LDB 1996, educação infantil como primeira etapa da educação básica.
+3. **formacao-continuada**
+   - "A formação continuada atualiza práticas e conhecimentos do professor. Ela não substitui a inicial, não dispensa planejamento e não dá aumento automático."
+   - _tela:_ **tabela comparativa**: verde "atualiza, reflete, melhora a prática" × vermelho três mitos riscados.
+4. **siglas**
+   - "Siglas que caem: CMEI é Centro Municipal de Educação Infantil. CNE é o Conselho Nacional de Educação e CEE, o Conselho Estadual."
+   - "E quem certifica a segurança dos brinquedos no país é o Inmetro: procure o selo dele na embalagem."
+   - _tela:_ **classificação em caixas**: siglas em cartões que viram e mostram o nome completo. Fala 2: o selo do Inmetro carimba uma caixa de brinquedo.
+5. **entrada-saida**
+   - "A entrada e a saída são momentos de vínculo. É a hora de conversar com a família, conhecer a criança e trocar informações do dia."
+   - _tela:_ **fluxograma** do portão: família → conversa → criança acolhida, com balões de diálogo nos dois sentidos.
+6. **familias**
+   - "A creche é serviço público que atende direitos da família e da criança. Tem gestão democrática, critérios de vaga transparentes e sem discriminação, e respeita a cultura da comunidade."
+   - "As famílias participam, e quem trabalha na creche é reconhecido como profissional."
+   - _tela:_ **pirâmide e níveis**: base "direito da criança e da família", meio "gestão democrática e vagas transparentes", topo "profissionais valorizados".
+
+**Resumo:** "Criança é sujeito de direitos" · "Entrada e saída criam vínculo" · "Família participa da creche".
+
+> Questões-alvo: 823c21b5-4b22-5430-8ef4-779826d499d0, d97d7c72-f750-5c68-9870-f1644153347c, 58776212-867a-584d-a08b-2627f5dd2660, 6f09d785-3811-53f0-97da-c0ce8b535a5d, 40f0d6c5-4e89-5c40-8198-88f8da8f7bbf, 791e86fd-5191-5d62-80e7-19e0c2da387a, b9a17490-46ab-523a-846c-26637eadf115
+> Fonte: CF/1988, art. 208, IV; LDB, arts. 29 e 30; MEC, Critérios para um atendimento em creches que respeite os direitos fundamentais das crianças (Campos e Rosemberg, 2009); Kuhlmann Jr., Infância e educação infantil; Portaria Inmetro de brinquedos (certificação compulsória). ⚖️ Conferir a portaria vigente do Inmetro.
+
+---
+
+## VA-2118 · Pontos que mais caem: história da educação e sociologia da educação
+`pontos-fundamentos-educacao-4` · Fundamentos da educação · 7 questões · lote 0
+<!-- fila n=464 -->
+
+1. **abertura**
+   - "Seis pontos de história e sociologia da educação. Datas e nomes: vamos colocar cada um no lugar."
+   - _tela:_ **linha do tempo** roxa de 1549 até hoje, com marcos apagados que vão acender durante o vídeo.
+2. **ratio-studiorum**
+   - "A Ratio Studiorum era o manual pedagógico dos jesuítas. Ela guiou a educação no Brasil colônia, desde a chegada dos padres em mil quinhentos e quarenta e nove."
+   - _tela:_ **cartão**: um livro antigo com o título Ratio Studiorum e um selo "1599 · jesuítas", ao lado da caravela de 1549.
+3. **colonia-imperio**
+   - "Em mil quinhentos e quarenta e nove chegam os jesuítas, com Manuel da Nóbrega. Em mil setecentos e cinquenta e nove, o Marquês de Pombal os expulsa e cria as aulas régias."
+   - "No Império, a lei de mil oitocentos e vinte e sete manda criar escolas de primeiras letras, e o Ato Adicional de mil oitocentos e trinta e quatro passa o ensino primário para as províncias."
+   - _tela:_ **linha do tempo** que acende quatro marcos: 1549, 1759, 1827 e 1834, cada um com um ícone (cruz, coroa, cartilha, mapa das províncias). ⚖️
+4. **historia-infancia**
+   - "Estudar a história da infância serve para entender a criança de hoje. Cada infância é marcada pelo tempo, pela cultura e pela condição social em que ela vive."
+   - _tela:_ **tabela comparativa** com três crianças de épocas diferentes (colônia, século vinte, hoje), cada uma com seu cenário.
+5. **desafios**
+   - "Os debates atuais sobre inclusão e tecnologia continuam a história das ideias de cidadania e de direito à educação. O acesso digital não acabou com a desigualdade, e a escola tem função social além do conteúdo."
+   - _tela:_ **fluxograma**: cidadania → direito à educação → inclusão e tecnologia, com um tablet que não apaga a escada da desigualdade.
+6. **sociologia**
+   - "Durkheim sistematizou a sociologia da educação: para ele, educar é socializar as novas gerações nas regras da sociedade."
+   - "Os reprodutivistas, como Althusser, Bourdieu e Baudelot e Establet, mostram que a escola tende a reproduzir as desigualdades sociais."
+   - _tela:_ **classificação em caixas**: "funcionalista · Durkheim" e "reprodutivista · Althusser, Bourdieu, Baudelot e Establet"; uma escada social se repete dentro da escola na segunda caixa.
+7. **familias**
+   - "Na orientação às famílias, o pedagogo dialoga sempre, observa mudanças de comportamento e, quando preciso, aciona a rede de proteção, como manda o ECA. Cada caso é único."
+   - _tela:_ **fluxograma**: escola ↔ família, com uma seta para "rede de proteção" quando surge um sinal de alerta.
+
+**Resumo:** "1549 jesuítas, 1759 Pombal" · "Durkheim: educar é socializar" · "Reprodutivistas: a escola reproduz desigualdade".
+
+> Questões-alvo: 8ce0b4e7-2625-500b-80dd-6ed7e22a87cd, 42029323-0353-5222-a536-7436c2d5df48, e8067dc2-594e-56ae-884c-6f8df7fca8d1, 4cc8be56-db52-5812-a0b3-baf6f7ac5297, 99ff5ddf-5365-53fb-96d1-cd486f9e9a2b, 654fa401-1cce-5e7c-b639-b8c3828eb7b5, 2cc1eae6-c4ee-5f87-b461-5bb344d1f3d4
+> Fonte: Saviani, História das ideias pedagógicas no Brasil; Ribeiro, História da educação brasileira; Lei de 15/10/1827 e Ato Adicional (Lei 16/1834); Durkheim, Educação e sociologia; Bourdieu e Passeron, A reprodução; Althusser, Aparelhos ideológicos de Estado. ⚖️ Conferir as datas citadas.
+
+---
+
+## VA-2119 · Pontos que mais caem: gestão escolar e projeto pedagógico
+`pontos-gestao-escolar-ppp-1` · Gestão escolar e PPP · 7 questões · lote 0
+<!-- fila n=465 -->
+
+1. **abertura**
+   - "Seis pontos de gestão escolar. Em todos, a palavra que resolve é: coletivo."
+   - _tela:_ **cartão**: a palavra "coletivo" escrita a giz no meio da lousa, com seis setas saindo dela.
+2. **qualidade-social**
+   - "A qualidade da educação depende de muitos fatores: escola, Estado, comunidade e família. A família importa, mas não é a única responsável, e a gestão democrática não tira a obrigação do Estado."
+   - _tela:_ **classificação em caixas**: quatro peças (escola, Estado, comunidade, família) formando um quebra-cabeça "qualidade social".
+3. **freire**
+   - "Paulo Freire defendia abrir a escola: chamar merendeiras, vigias, pais, vizinhos e alunos para participar. Isso é gestão democrática na prática."
+   - _tela:_ **fluxograma** em roda: a escola no centro e setas trazendo cada grupo citado, um ícone por pessoa.
+4. **proposta-curricular**
+   - "A proposta pedagógica curricular se constrói em conjunto, com todos os professores. Não chega pronta e não é cópia da BNCC."
+   - _tela:_ **tabela comparativa**: "pronta, só aplicar" (riscado) × "construída em conjunto" (mãos escrevendo no mesmo papel).
+5. **coordenacao**
+   - "O coordenador pedagógico articula estudo, planejamento e reflexão coletiva dos professores. É formação continuada dentro da escola, e não controle burocrático."
+   - _tela:_ **pirâmide e níveis**: estudo na base, planejamento no meio, reflexão sobre a prática no topo, com o coordenador ao lado como ponte.
+6. **avaliacao-institucional**
+   - "A avaliação institucional serve para diagnosticar a escola e ajudar a planejar e decidir. Ela não pune, não classifica escolas e não substitui a avaliação da aprendizagem."
+   - _tela:_ **classificação em caixas**: "diagnosticar" e "planejar" em verde; "punir", "ranquear" e "substituir" em vermelho, que somem.
+7. **carreira**
+   - "O plano de carreira docente precisa ter base legal, ser discutido com os profissionais e valorizar a categoria. Não é assunto só dos órgãos de gestão."
+   - _tela:_ **linha do tempo** de uma carreira com degraus de progressão e o selo "construído com os professores".
+
+**Resumo:** "Qualidade é responsabilidade de muitos" · "Proposta construída em conjunto" · "Avaliação institucional diagnostica, não pune".
+
+> Questões-alvo: de88347f-45ec-5590-b45a-726a381b15f5, b3d50d80-23a0-5c3b-8129-1f37abdf620c, c1771388-de04-57ec-8eae-b562b6e03f9d, b1339e4a-fcb2-5881-aedd-5429a308c5e4, 1f90afa7-8edf-5f9d-bf7f-e708d1ba00f6, b72b6ace-10b8-5ad7-b199-31cc49f7e9fd, 6697a6ab-1f4e-5ee9-8f4c-82f54d274f1e
+> Fonte: LDB, arts. 12 a 14 e 67 (planalto.gov.br/ccivil_03/leis/l9394.htm); CF/1988, art. 206, V e VI; Freire, A educação na cidade; Libâneo, Organização e gestão da escola; Veiga, Projeto político-pedagógico da escola.
