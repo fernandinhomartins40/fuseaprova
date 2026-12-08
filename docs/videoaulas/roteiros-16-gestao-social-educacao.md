@@ -1835,3 +1835,243 @@ Itens 301+ da [fila-videos.json](../plano-conteudo/fila-videos.json) das áreas 
 
 > Questões-alvo: 6c2e3ce4-1bfe-55b7-820d-d6b8d485d0c7, bdeee439-b96f-51bf-8841-58fbd1fa1f74, 6e9e8610-83cd-5a3e-bdf5-04c420bf2ea5, 3c2134a8-a2d0-5568-8174-5da8ad59bdea
 > Fonte: Klauss Vianna, A dança; Laban, Domínio do movimento; Ida Mara Freire, Dança-educação (2001); Costa (1962). Conteúdo doutrinário.
+
+---
+
+## VA-2158 · Pontos que mais caem: LDB, a União e os documentos nacionais
+`pontos-ldb-lei-9-394-1` · LDB (Lei 9.394/1996) · 4 questões · lote 0
+<!-- fila n=587 -->
+
+1. **abertura**
+   - "Quatro pontos de LDB que parecem fáceis, mas têm pegadinha na palavra."
+   - _tela:_ **cartão**: a capa da LDB com o número 9.394 em destaque roxo.
+2. **sigla**
+   - "LDBEN é Lei de Diretrizes e Bases da Educação Nacional. É a Lei nove mil trezentos e noventa e quatro, de vinte de dezembro de mil novecentos e noventa e seis."
+   - _tela:_ **classificação em caixas**: as letras L-D-B-E-N se abrem uma a uma; versões trocadas ("Base Nacional Comum", "Lei da Educação") caem.
+3. **colaboracao**
+   - "O artigo nono diz que cabe à União estabelecer, em colaboração com os Estados, o Distrito Federal e os Municípios, as competências e diretrizes para a educação infantil, o fundamental e o médio, para garantir uma formação básica comum."
+   - "Repare na lista completa de parceiros: estados, Distrito Federal e municípios. A banca costuma tirar um deles."
+   - _tela:_ **cartão de lei** do art. 9º, IV. Fala 2: quatro peças (União, Estados, DF, Municípios) se encaixam; uma peça some e o quebra-cabeça fica incompleto.
+4. **documentos**
+   - "Documentos com validade nacional que estruturam a educação: a LDB, o Plano Nacional de Educação e a Base Nacional Comum Curricular, além das Diretrizes Curriculares Nacionais. O ECA protege direitos, mas não organiza o sistema de ensino."
+   - _tela:_ **pirâmide e níveis**: CF no topo e, abaixo, LDB, PNE, DCN e BNCC; o ECA fica ao lado, em outra cor.
+5. **numeros**
+   - "Números que caem: LDB, nove mil trezentos e noventa e quatro. ECA, oito mil e sessenta e nove. PNE de dois mil e quatorze, treze mil e cinco. Lei doze mil setecentos e noventa e seis, que altera a LDB."
+   - _tela:_ **classificação em caixas** em forma de jogo da memória: o número vira e mostra o nome da lei.
+
+**Resumo:** "LDBEN: Diretrizes e Bases da Educação Nacional" · "União com Estados, DF e Municípios" · "LDB, PNE e BNCC são nacionais".
+
+> Questões-alvo: 59951c04-c512-5a9e-ac7b-41409df6bfed, 06af71ba-ac7c-5960-8fa5-5c6889f64aae, f3372c8d-9cb1-50ad-8c90-dbeebf97f333, d477c4bd-a6d0-569e-a5ef-2d21231d3fe7
+> Fonte: LDB, art. 9º, IV (planalto.gov.br/ccivil_03/leis/l9394.htm); CF/1988, arts. 205 e 211; Lei 8.069/1990; Lei 13.005/2014.
+
+---
+
+## VA-2159 · Pontos que mais caem: carga horária, gestão democrática e alterações da LDB
+`pontos-ldb-lei-9-394-2` · LDB (Lei 9.394/1996) · 4 questões · lote 0
+<!-- fila n=588 -->
+
+1. **abertura**
+   - "Mais quatro pontos de LDB, com dois números que você precisa saber de cor."
+   - _tela:_ **contador e percentuais**: os números 800 e 200 girando num painel roxo.
+2. **papel-da-ldb**
+   - "A LDB vale para todo o país. Ela define as diretrizes e bases que os sistemas de ensino federal, estaduais e municipais seguem. O município organiza sua rede, mas dentro dela."
+   - _tela:_ **pirâmide e níveis**: a LDB como guarda-chuva sobre três casinhas, sistema federal, estadual e municipal.
+3. **carga-horaria**
+   - "Na educação básica, fundamental e médio, a carga mínima anual é de oitocentas horas, em pelo menos duzentos dias de efetivo trabalho escolar."
+   - "No ensino médio, a lei prevê ampliação progressiva dessa carga."
+   - _tela:_ **contador e percentuais**: um calendário que conta até 200 dias e um relógio que soma 800 horas. ⚖️
+4. **gestao-democratica**
+   - "A gestão democrática está no artigo catorze: os profissionais da educação participam da elaboração do projeto pedagógico, e a comunidade escolar participa dos conselhos escolares."
+   - _tela:_ **cartão de lei** do art. 14 com dois ícones: professores escrevendo o PPP e pais numa mesa de conselho.
+5. **lei-que-altera**
+   - "Atenção ao jeito de ler as leis: a Lei doze mil setecentos e noventa e seis não criou uma lei nova sobre educação. Ela altera a LDB. Muitas leis só mudam artigos de outras."
+   - _tela:_ **fluxograma**: um livro da LDB recebendo adesivos com as leis que o alteraram ao longo dos anos.
+
+**Resumo:** "800 horas em 200 dias" · "Art. 14: gestão democrática" · "Lei 12.796 altera a LDB".
+
+> Questões-alvo: 922fcd95-5dc8-50e5-b343-8d9d4e969768, fbe44268-fa59-550b-9646-94168efd0338, 16554e6d-d88d-5bd4-936b-fb898c550b81, 0db3d873-a9d8-5afc-8f9a-5b6853a5c9e2
+> Fonte: LDB, arts. 8º, 14 e 24, I (planalto.gov.br/ccivil_03/leis/l9394.htm); Lei 12.796/2013; Lei 14.644/2023 (conselhos escolares); Lei 14.945/2024 (ensino médio). ⚖️ Conferir a redação atual do art. 24, §1º, e do art. 14.
+
+---
+
+## VA-2160 · Pontos que mais caem: inglês na BNCC e habilidades da língua
+`pontos-lingua-inglesa-1` · Língua inglesa · 4 questões · lote 0
+<!-- fila n=589 -->
+
+1. **abertura**
+   - "Três pontos de inglês para o professor, com perguntas que podem vir em inglês. A ideia é o que importa."
+   - _tela:_ **cartão**: um balão de fala com "Hello" e um livro roxo da BNCC ao lado.
+2. **oralidade**
+   - "Na BNCC de inglês, o eixo oralidade junta compreender e produzir textos orais, em situações reais, com negociação de sentidos. Não é imitar sotaque de nativo nem esperar dominar a gramática primeiro."
+   - "A BNCC trata o inglês como língua franca, falada por gente do mundo todo."
+   - _tela:_ **fluxograma** de conversa: ouvir ↔ falar, com balões de várias bandeiras e a etiqueta "língua franca".
+3. **habilidades**
+   - "As quatro habilidades: ouvir e ler são receptivas; falar e escrever são produtivas, porque o aluno produz a língua."
+   - _tela:_ **tabela comparativa**: receptive (listening, reading) × productive (speaking, writing), com setas entrando e saindo de uma cabeça.
+4. **metodos**
+   - "Métodos usados no ensino de inglês: gramática e tradução, método direto, abordagem natural, sugestopedia, abordagem comunicativa. Voz passiva não é método: é conteúdo de gramática."
+   - _tela:_ **linha do tempo** dos métodos; um cartão "passive voice" tenta entrar e vai para uma caixa "gramática".
+5. **generos**
+   - "E os gêneros textuais: frase no imperativo com vocabulário técnico, como 'aperte bem os parafusos', é típica de manual de instruções."
+   - _tela:_ **cartão**: um manual com a frase "Tighten the screws securely" e o verbo no imperativo destacado.
+
+**Resumo:** "Oralidade: compreender e produzir" · "Produtivas: speaking e writing" · "Imperativo técnico: manual".
+
+> Questões-alvo: 6335449f-e943-5f18-ac73-76485158f1fb, aa9b2c06-20e1-5675-9031-1f86fad9a249, 019a4710-3b84-5993-9bdb-1d72e4fe4cdb, 9e8dd92b-f069-5df1-b58f-386be4d69734
+> Fonte: BNCC, Língua Inglesa (eixos oralidade, leitura, escrita, conhecimentos linguísticos e dimensão intercultural), basenacionalcomum.mec.gov.br; Richards e Rodgers, Approaches and methods in language teaching.
+
+---
+
+## VA-2161 · Pontos que mais caem: empenho, ordenador de despesa e repartição de impostos
+`pontos-contabilidade-publica-4` · Contabilidade pública · 5 questões · lote 0
+<!-- fila n=596 -->
+
+1. **abertura**
+   - "Cinco pontos de despesa pública e de receitas repartidas com os municípios."
+   - _tela:_ **fluxograma** fixo no rodapé: empenho → liquidação → pagamento, que acompanha o vídeo.
+2. **etapas**
+   - "A despesa passa por empenho, liquidação e pagamento. É proibido fazer despesa sem empenho prévio. Em casos previstos em lei, pode-se dispensar só a emissão da nota de empenho, não o empenho."
+   - "Quando não se sabe o valor exato, usa-se o empenho por estimativa. E o empenho global cobre despesas contratuais parceladas."
+   - _tela:_ **cartão de lei** do art. 60 da Lei 4.320 com os três parágrafos acendendo: dispensa da nota, estimativa e global.
+3. **competencia**
+   - "Se o ente não usa empenho global, cada parcela é empenhada no mês em que ela vence. Então, num mês sem parcela, a despesa orçamentária do contrato é zero."
+   - _tela:_ **linha do tempo** de um contrato com fichas de empenho surgindo só nos meses das parcelas.
+4. **ordenador**
+   - "Ordenador de despesa é a autoridade de cujos atos resultam empenho, autorização de pagamento ou dispêndio de recursos. É ele quem responde pela despesa, e opera o sistema integrado de execução, o Siafic, no seu âmbito."
+   - _tela:_ **cartão**: uma caneta assinando a nota de empenho, com o rótulo "ordenador de despesa" sobre a mão.
+5. **correcao**
+   - "Se um pagamento foi lançado duas vezes, o caixa e a dívida ficam baixos demais. Corrigir é estornar o lançamento a mais, voltando ativo e passivo ao valor certo."
+   - _tela:_ **tabela comparativa** "lançado" × "correto", com o estorno apagando a linha duplicada.
+6. **reparticao**
+   - "Dos impostos do estado, os municípios recebem cinquenta por cento do IPVA dos veículos licenciados no seu território e vinte e cinco por cento do ICMS. O imposto sobre heranças e doações, o ITCMD, não é repartido."
+   - _tela:_ **contador e percentuais**: três moedas estaduais; IPVA divide ao meio, ICMS solta um quarto, ITCMD fica inteiro com o estado. ⚖️
+
+**Resumo:** "Sem empenho, não há despesa" · "Ordenador responde pela despesa" · "IPVA 50%, ICMS 25%, ITCMD 0%".
+
+> Questões-alvo: 96f0d12c-00d0-5e10-958e-5dacc3dd594b, 74689509-8358-5083-a21f-a55ce45e373a, 2e616a92-cf22-5037-98d9-d6d231ddbabd, 26111219-0ef3-5b36-ae31-03b048666b6a, 2676fd04-74c3-5725-8a5a-748726db766d
+> Fonte: Lei 4.320/1964, arts. 58 a 65 (planalto.gov.br/ccivil_03/leis/l4320.htm); Decreto-Lei 200/1967, art. 80, §1º; Decreto 10.540/2020 (Siafic); CF/1988, art. 158, III e IV. ⚖️ A EC 132/2023 troca o ICMS pelo IBS até 2033: conferir o texto vigente do art. 158 na data da gravação.
+
+---
+
+## VA-2162 · Pontos que mais caem: mensuração, características da informação e riscos de auditoria
+`pontos-contabilidade-publica-6` · Contabilidade pública · 5 questões · lote 0
+<!-- fila n=597 -->
+
+1. **abertura**
+   - "Cinco pontos de normas contábeis do setor público e de auditoria, quase todos de vocabulário."
+   - _tela:_ **cartão**: um glossário azul com cinco verbetes.
+2. **mensuracao**
+   - "Bases de mensuração de ativos no setor público: custo histórico, valor de mercado, custo de reposição, preço líquido de venda e valor em uso. O custo histórico é o valor pago na aquisição."
+   - _tela:_ **classificação em caixas**: cinco etiquetas de preço sobre o mesmo bem, com a de custo histórico mostrando a nota fiscal da compra.
+3. **caracteristicas**
+   - "As características qualitativas da informação contábil são relevância, representação fidedigna, compreensibilidade, tempestividade, comparabilidade e verificabilidade. Funcionam juntas."
+   - "Materialidade não é característica: é restrição, junto com custo-benefício."
+   - _tela:_ **pirâmide e níveis** com as seis características em blocos; "materialidade" fica numa faixa lateral "restrições".
+4. **erro**
+   - "Erro, em auditoria, é o ato não intencional: omissão, desatenção, desconhecimento ou má interpretação. Se for de propósito, é fraude."
+   - _tela:_ **tabela comparativa**: erro (borracha) × fraude (máscara).
+5. **riscos**
+   - "Risco inerente é a chance de a distorção existir. Risco de controle é a chance de o controle interno da entidade não prevenir nem detectar a distorção a tempo. Risco de detecção é a chance de o auditor não encontrá-la."
+   - _tela:_ **fluxograma** de três peneiras: a distorção nasce (inerente), passa pela peneira da entidade (controle) e pela do auditor (detecção).
+6. **evidencias**
+   - "As informações que o auditor usa para chegar às conclusões da opinião se chamam evidências."
+   - _tela:_ **cartão**: pasta com o carimbo "evidências" e documentos saindo dela.
+
+**Resumo:** "Custo histórico: o valor pago" · "Materialidade é restrição" · "Risco de controle: o controle interno falha".
+
+> Questões-alvo: 3812e9b1-e540-5c5d-920e-a3ae6dadbac0, 7fdd7e60-4790-5b06-9c7d-b54d1828d505, 44919159-114a-52b4-8d98-ea3c90abeda9, 1e9d4854-17db-5289-aef9-97077af43fc8, cd112e12-0d10-5c44-8ba4-d5d7e0e29a97
+> Fonte: NBC TSP Estrutura Conceitual, caps. 3 e 7 (CFC); NBC TA 200 (riscos de auditoria); NBC TA 500 (evidência); NBC TA 240 (fraude e erro).
+
+---
+
+## VA-2163 · Pontos que mais caem: poder de polícia, serviço público, fundações e retrocessão
+`pontos-direito-administrativo-3` · Direito administrativo · 5 questões · lote 0
+<!-- fila n=598 -->
+
+1. **abertura**
+   - "Cinco pontos de direito administrativo que exigem atenção a detalhes do Supremo e da doutrina."
+   - _tela:_ **cartão**: martelo do STF sobre um mapa de órgãos públicos azuis.
+2. **policia-stf**
+   - "O Supremo decidiu que o poder de polícia pode ser delegado, por lei, a empresas estatais de direito privado com capital majoritariamente público, que prestem só serviço público próprio do Estado, sem concorrência."
+   - "Delega-se o consentimento, a fiscalização e a sanção. A ordem de polícia, que é criar a regra, fica com o Estado."
+   - _tela:_ **classificação em caixas**: as quatro fases do ciclo de polícia; três delas passam para uma estatal, "ordem" fica presa ao Estado com um cadeado. ⚖️
+3. **servico-publico**
+   - "Serviço público centralizado é prestado pela própria administração direta, como uma secretaria. Descentralizado é por outra pessoa: por outorga a uma entidade da indireta, ou por delegação a particulares, como concessionárias e permissionárias."
+   - _tela:_ **fluxograma**: Estado → secretaria (centralizado) | autarquia (outorga) | concessionária (delegação).
+4. **fundacoes**
+   - "Fundações públicas são entidades da administração indireta, criadas para atividades de interesse social, como educação, saúde e cultura. Podem ser de direito público, criadas por lei, ou de direito privado, com criação autorizada por lei."
+   - _tela:_ **tabela comparativa**: fundação de direito público (lei cria) × de direito privado (lei autoriza).
+5. **retrocessao**
+   - "Retrocessão é o direito do antigo dono de pedir o bem desapropriado de volta, ou indenização, quando o Estado dá ao bem um destino que não é de interesse público: a tredestinação ilícita."
+   - "Se o Estado usa o bem para outra finalidade pública, a tredestinação é lícita e não há retrocessão."
+   - _tela:_ **tabela comparativa**: terreno desapropriado vira escola em vez de hospital (lícita, sem retrocessão) × vira loteamento privado (ilícita, cabe retrocessão).
+6. **controle**
+   - "O orçamento tem controle interno, de cada poder, e controle externo, feito pelo Legislativo com o auxílio do Tribunal de Contas."
+   - _tela:_ **pirâmide e níveis**: controle interno dentro de cada prédio; acima, o Legislativo e o Tribunal de Contas fiscalizando.
+
+**Resumo:** "Polícia delegável a estatal de serviço público, menos a ordem" · "Outorga e delegação" · "Retrocessão: tredestinação ilícita".
+
+> Questões-alvo: ec00ead0-494b-579e-83d6-8be69cc1e44e, 364fe61a-3056-57d1-8dc1-bd3e9b899168, d376228e-6f34-5227-bbb5-5bfc75ccbf28, 83f551f2-3be7-555e-b89c-e2d2a7af0c3b, f40a0dba-9e34-5701-a641-23e4e80e3c29
+> Fonte: STF, RE 633.782 (Tema 532); CF/1988, arts. 37, XIX, 70, 71, 74 e 175; Código Civil, art. 519 (retrocessão); Decreto-Lei 3.365/1941; Di Pietro, Direito Administrativo. ⚖️ Conferir a tese do Tema 532.
+
+---
+
+## VA-2164 · Pontos que mais caem: RREO, prestação de contas, RCL e empresa dependente
+`pontos-lei-responsabilidade-fiscal-1` · Lei de Responsabilidade Fiscal · 5 questões · lote 0
+<!-- fila n=599 -->
+
+1. **abertura**
+   - "Cinco pontos da Lei de Responsabilidade Fiscal, a Lei Complementar cento e um, de dois mil."
+   - _tela:_ **cartão de lei** da LC 101/2000 com cinco abas laterais numeradas.
+2. **rreo**
+   - "O Relatório Resumido da Execução Orçamentária sai a cada bimestre. Ele traz a execução da receita e da despesa e, entre outros, a receita corrente líquida, os resultados nominal e primário e os restos a pagar."
+   - "Os limites de pessoal e de dívida ficam no outro relatório, o de Gestão Fiscal, que é quadrimestral."
+   - _tela:_ **tabela comparativa** que se monta: RREO (bimestral; RCL, nominal e primário, restos a pagar) × RGF (quadrimestral; pessoal, dívida, garantias).
+3. **prestacao-contas**
+   - "As contas do chefe do Executivo recebem parecer prévio do Tribunal de Contas, e quem julga é o Legislativo. O resultado da apreciação das contas tem ampla divulgação."
+   - _tela:_ **fluxograma**: prefeito presta contas → Tribunal de Contas emite parecer prévio → Câmara julga → divulgação. ⚖️
+4. **controlada-dependente**
+   - "Empresa controlada é aquela em que o ente tem a maioria do capital com direito a voto. Se ela recebe dinheiro do ente para pagar pessoal, custeio ou capital, fora aumento de participação acionária, ela é empresa estatal dependente."
+   - _tela:_ **classificação em caixas**: "controlada" e, dentro dela, "dependente", com um cano de recursos do ente para salários e custeio.
+5. **rcl**
+   - "A receita corrente líquida soma as receitas correntes: tributárias, de contribuições, patrimoniais, industriais, agropecuárias, de serviços, transferências correntes e outras. Depois deduz algumas parcelas, como as transferências constitucionais."
+   - "Receita de capital, como vender um imóvel, não entra na RCL."
+   - _tela:_ **contador e percentuais**: um funil recebe as receitas correntes; um cartão "alienação de bens" bate na borda e fica de fora.
+6. **metas-fiscais**
+   - "O Anexo de Metas Fiscais faz parte da Lei de Diretrizes Orçamentárias. Ele fixa metas anuais de receita, despesa, resultados nominal e primário e dívida, para o ano e os dois seguintes."
+   - _tela:_ **pirâmide e níveis**: PPA, LDO (com o anexo brilhando) e LOA; uma régua de três anos sai do anexo.
+
+**Resumo:** "RREO: bimestral, nominal e primário" · "Dependente recebe para pagar pessoal ou custeio" · "Metas fiscais ficam na LDO".
+
+> Questões-alvo: f099c201-a8e3-54ad-8757-480e507937b9, 482d87a4-57fb-5f54-9382-e2d05f243b89, 838d0bee-62ff-5db4-8762-8e4cc534b261, a7b582c5-ca41-586c-bc8f-d6fffc2fd109, 6e4242a1-d0c9-5386-b82b-90593b76e6da
+> Fonte: LC 101/2000, arts. 2º, II, III e IV, 4º, §1º, 52 a 57 (planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm); CF/1988, art. 31, §2º e art. 71, I. ⚖️ Conferir os arts. 56 e 57 após a ADI 2.238.
+
+---
+
+## VA-2165 · Pontos que mais caem: regimes de execução, habilitação, dispensa e alienação
+`pontos-licitacoes-lei-14-133-3` · Licitações (Lei 14.133/2021) · 5 questões · lote 0
+<!-- fila n=600 -->
+
+1. **abertura**
+   - "Cinco pontos da Lei catorze mil cento e trinta e três, com números que mudam todo ano."
+   - _tela:_ **contador e percentuais**: um calendário virando de ano com valores em reais sendo atualizados.
+2. **competencia**
+   - "Legislar sobre normas gerais de licitação e contratos é competência privativa da União. Estados e municípios podem fazer normas específicas, sem contrariar as gerais."
+   - _tela:_ **pirâmide e níveis**: União no topo com "normas gerais"; estados e municípios abaixo com "normas específicas".
+3. **regimes**
+   - "Na execução indireta de obras e serviços de engenharia, a lei admite sete regimes: empreitada por preço unitário, empreitada por preço global, empreitada integral, contratação por tarefa, contratação integrada, contratação semi-integrada e fornecimento com prestação de serviço associado."
+   - _tela:_ **classificação em caixas**: sete caixas azuis acendendo uma a uma enquanto são faladas.
+4. **habilitacao**
+   - "Habilitação confere se o licitante tem capacidade: jurídica, técnica, fiscal, social e trabalhista, e econômico-financeira. Em regra vem depois do julgamento, e só o vencedor entrega todos os documentos."
+   - _tela:_ **fluxograma**: julgamento → habilitação só do primeiro colocado; quatro pastas de documentos ao lado.
+5. **dispensa**
+   - "A dispensa por valor tem dois tetos, atualizados por decreto todo ano. Em dois mil e vinte e cinco: cento e vinte e cinco mil, quatrocentos e cinquenta e um reais e quinze centavos para obras, serviços de engenharia e manutenção de veículos; e sessenta e dois mil, setecentos e vinte e cinco reais e cinquenta e nove centavos para os demais."
+   - _tela:_ **contador e percentuais**: dois contadores sobem até os valores; um selo "Decreto anual" aparece embaixo. ⚖️
+6. **alienacao**
+   - "Para vender imóvel público, é preciso interesse público justificado, autorização legislativa, avaliação prévia e licitação na modalidade leilão. Para bens móveis, avaliação e leilão, sem precisar de lei autorizando."
+   - _tela:_ **tabela comparativa**: imóvel (lei + avaliação + leilão) × móvel (avaliação + leilão), com martelo de leiloeiro nos dois.
+
+**Resumo:** "Normas gerais: União" · "Sete regimes de execução" · "Imóvel: lei, avaliação e leilão".
+
+> Questões-alvo: 557bc49e-6072-5b1d-b5bb-05cfe05b880c, 892b93a8-1923-585d-b686-58506ed6ff55, b07226c1-f757-56e3-8a75-49017682d37b, 587cd5dd-7bd5-513d-b48b-5f68e98bf2b7, 9776046a-799b-589b-9503-e4a61bfe0fff
+> Fonte: CF/1988, art. 22, XXVII; Lei 14.133/2021, arts. 46, 62 a 70, 75, I e II, e 76 (planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm); Decreto 12.343/2024 (valores de 2025). ⚖️ Conferir o decreto de atualização vigente (valores de 2026) antes de gravar.
