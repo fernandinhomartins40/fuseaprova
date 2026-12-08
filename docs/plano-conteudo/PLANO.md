@@ -16,7 +16,15 @@ Junta os 4 levantamentos de 07/12/2026:
   - 4 com tela parada.
 - O Código de Obras vigente é a LC 09/2023, renumerada como LC 10/2023 e alterada pela LC 18/2026. O texto está salvo. Faltam os anexos I a VI, que precisam ser pedidos à Prefeitura.
 
-## Decisões do dono (antes de executar)
+## Decisões do dono (respondidas em 08/12/2026)
+
+- **Questões autorais sobre Palmital:** pode escrever. Ficam escondidas (rascunho) até o dono revisar e liberar no painel.
+- **Matéria nova "Leis de Palmital":** pode criar, com os assuntos ligados aos cargos que o edital cobra.
+- **Questões de lei municipal de outras cidades:** saem da trilha dos alunos de Palmital, mas continuam no banco.
+- **Execução:** pode lançar as frentes A, B e C. Vídeo só vai para o app depois da aprovação do dono.
+- **Pedido à Prefeitura e Câmara (anexos do Código de Obras):** ainda não respondido.
+
+## Decisões do dono (texto original das perguntas)
 
 1. **Questões autorais na trilha do cargo.**
    - Problema: o foco por cargo (D46) vem da profissão da prova de origem, e uma questão autoral não tem prova.
