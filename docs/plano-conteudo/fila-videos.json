@@ -792,10 +792,10 @@
   "area": "Educação",
   "cargos": "2: Educador Social, Professor",
   "alunos": 9,
-  "roteiro": "VA-613 (12)",
-  "estado": "roteiro-pronto",
-  "slug_roteiro": "que-escola-comunica-ao-conselho",
-  "arquivo_roteiro": "12"
+  "roteiro": "VA-075",
+  "estado": "ligar-a-existente",
+  "slug_roteiro": null,
+  "arquivo_roteiro": null
  },
  {
   "n": 69,
@@ -818,9 +818,9 @@
   "area": "Social",
   "cargos": "3: Assistente Social, Educador Social, Professor",
   "alunos": 10,
-  "roteiro": "VA-614 (12)",
+  "roteiro": "VA-613 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "qual-objeto-estudo-didatica",
+  "slug_roteiro": "que-escola-comunica-ao-conselho",
   "arquivo_roteiro": "12"
  },
  {
@@ -831,9 +831,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-615 (12)",
+  "roteiro": "VA-614 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "niveis-etapas-modalidades-educacao",
+  "slug_roteiro": "qual-objeto-estudo-didatica",
   "arquivo_roteiro": "12"
  },
  {
@@ -844,9 +844,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-616 (12)",
+  "roteiro": "VA-615 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "diretrizes-curriculares-nacionais-educacao-basica",
+  "slug_roteiro": "niveis-etapas-modalidades-educacao",
   "arquivo_roteiro": "12"
  },
  {
@@ -857,9 +857,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-617 (12)",
+  "roteiro": "VA-616 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "areas-conhecimento-ensino-fundamental",
+  "slug_roteiro": "diretrizes-curriculares-nacionais-educacao-basica",
   "arquivo_roteiro": "12"
  },
  {
@@ -940,9 +940,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-618 (12)",
+  "roteiro": "VA-617 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "eixos-estruturantes-educacao-infantil-dcnei",
+  "slug_roteiro": "areas-conhecimento-ensino-fundamental",
   "arquivo_roteiro": "12"
  },
  {
@@ -953,9 +953,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-619 (12)",
+  "roteiro": "VA-618 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "funcao-social-escola-diversidade",
+  "slug_roteiro": "eixos-estruturantes-educacao-infantil-dcnei",
   "arquivo_roteiro": "12"
  },
  {
@@ -1105,9 +1105,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-620 (12)",
+  "roteiro": "VA-619 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "fases-historia-educacao-brasileira",
+  "slug_roteiro": "funcao-social-escola-diversidade",
   "arquivo_roteiro": "12"
  },
  {
@@ -1118,9 +1118,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-621 (12)",
+  "roteiro": "VA-620 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "pedagogia-autonomia-paulo-freire",
+  "slug_roteiro": "fases-historia-educacao-brasileira",
   "arquivo_roteiro": "12"
  },
  {
@@ -1131,9 +1131,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-622 (12)",
+  "roteiro": "VA-621 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "definicao-ppp-atencao-aos-detalhes",
+  "slug_roteiro": "pedagogia-autonomia-paulo-freire",
   "arquivo_roteiro": "12"
  },
  {
@@ -1144,9 +1144,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-623 (12)",
+  "roteiro": "VA-622 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "didatica-pratica-docente",
+  "slug_roteiro": "definicao-ppp-atencao-aos-detalhes",
   "arquivo_roteiro": "12"
  },
  {
@@ -1207,9 +1207,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-624 (12)",
+  "roteiro": "VA-623 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "projeto-politico-pedagogico",
+  "slug_roteiro": "didatica-pratica-docente",
   "arquivo_roteiro": "12"
  },
  {
@@ -1220,9 +1220,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-625 (12)",
+  "roteiro": "VA-624 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "lingua-inglesa-gramatica-ensino",
+  "slug_roteiro": "projeto-politico-pedagogico",
   "arquivo_roteiro": "12"
  },
  {
@@ -1233,9 +1233,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-626 (12)",
+  "roteiro": "VA-625 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "onde-guardar-produtos-limpeza",
+  "slug_roteiro": "lingua-inglesa-gramatica-ensino",
   "arquivo_roteiro": "12"
  },
  {
@@ -1246,9 +1246,9 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": "VA-627 (12)",
+  "roteiro": "VA-626 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "tipos-violencia-contra-criancas",
+  "slug_roteiro": "onde-guardar-produtos-limpeza",
   "arquivo_roteiro": "12"
  },
  {
@@ -1298,9 +1298,9 @@
   "area": "Social",
   "cargos": "2: Educador Social, Professor",
   "alunos": 9,
-  "roteiro": "VA-628 (12)",
+  "roteiro": "VA-627 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "papel-bncc-nas-escolas",
+  "slug_roteiro": "tipos-violencia-contra-criancas",
   "arquivo_roteiro": "12"
  },
  {
@@ -1424,9 +1424,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-629 (12)",
+  "roteiro": "VA-628 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "eca-e-leis-da-infancia",
+  "slug_roteiro": "papel-bncc-nas-escolas",
   "arquivo_roteiro": "12"
  },
  {
@@ -1437,9 +1437,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-630 (12)",
+  "roteiro": "VA-629 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "dever-estado-com-educacao-ldb",
+  "slug_roteiro": "eca-e-leis-da-infancia",
   "arquivo_roteiro": "12"
  },
  {
@@ -1450,9 +1450,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-631 (12)",
+  "roteiro": "VA-630 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "ldb-incumbencias-gestao-formacao",
+  "slug_roteiro": "dever-estado-com-educacao-ldb",
   "arquivo_roteiro": "12"
  },
  {
@@ -1463,9 +1463,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-632 (12)",
+  "roteiro": "VA-631 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "pioneiros-danca-moderna",
+  "slug_roteiro": "ldb-incumbencias-gestao-formacao",
   "arquivo_roteiro": "12"
  },
  {
@@ -1476,9 +1476,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-633 (12)",
+  "roteiro": "VA-632 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "historia-danca-corte-contemporanea",
+  "slug_roteiro": "pioneiros-danca-moderna",
   "arquivo_roteiro": "12"
  },
  {
@@ -1528,9 +1528,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-634 (12)",
+  "roteiro": "VA-633 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "doutrina-protecao-integral",
+  "slug_roteiro": "historia-danca-corte-contemporanea",
   "arquivo_roteiro": "12"
  },
  {
@@ -1541,9 +1541,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-635 (12)",
+  "roteiro": "VA-634 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "padrao-cores-recipientes-lixo",
+  "slug_roteiro": "doutrina-protecao-integral",
   "arquivo_roteiro": "12"
  },
  {
@@ -1567,9 +1567,9 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": "VA-636 (12)",
+  "roteiro": "VA-635 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "competencias-gerais-bncc",
+  "slug_roteiro": "padrao-cores-recipientes-lixo",
   "arquivo_roteiro": "12"
  },
  {
@@ -1719,9 +1719,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-637 (12)",
+  "roteiro": "VA-636 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "que-psicologia-educacao",
+  "slug_roteiro": "competencias-gerais-bncc",
   "arquivo_roteiro": "12"
  },
  {
@@ -1732,9 +1732,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-638 (12)",
+  "roteiro": "VA-637 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "gestao-democratica-participacao-comunidade",
+  "slug_roteiro": "que-psicologia-educacao",
   "arquivo_roteiro": "12"
  },
  {
@@ -1745,9 +1745,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-639 (12)",
+  "roteiro": "VA-638 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "como-se-classificam-tendencias-pedagogicas",
+  "slug_roteiro": "gestao-democratica-participacao-comunidade",
   "arquivo_roteiro": "12"
  },
  {
@@ -1758,9 +1758,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-640 (12)",
+  "roteiro": "VA-639 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "documentos-educacao-quem-quem",
+  "slug_roteiro": "como-se-classificam-tendencias-pedagogicas",
   "arquivo_roteiro": "12"
  },
  {
@@ -1771,9 +1771,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-641 (12)",
+  "roteiro": "VA-640 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "divulgacao-trabalho-pedagogico",
+  "slug_roteiro": "documentos-educacao-quem-quem",
   "arquivo_roteiro": "12"
  },
  {
@@ -1784,9 +1784,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-642 (12)",
+  "roteiro": "VA-641 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "principios-orientadores-referencial-curricular-parana",
+  "slug_roteiro": "divulgacao-trabalho-pedagogico",
   "arquivo_roteiro": "12"
  },
  {
@@ -1797,9 +1797,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-643 (12)",
+  "roteiro": "VA-642 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "escola-cidadania-democracia",
+  "slug_roteiro": "principios-orientadores-referencial-curricular-parana",
   "arquivo_roteiro": "12"
  },
  {
@@ -1810,9 +1810,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-644 (12)",
+  "roteiro": "VA-643 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "referencial-curricular-parana",
+  "slug_roteiro": "escola-cidadania-democracia",
   "arquivo_roteiro": "12"
  },
  {
@@ -1823,9 +1823,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-645 (12)",
+  "roteiro": "VA-644 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "direito-educacao-eca",
+  "slug_roteiro": "referencial-curricular-parana",
   "arquivo_roteiro": "12"
  },
  {
@@ -1836,9 +1836,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-646 (12)",
+  "roteiro": "VA-645 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "gramatica-espanhola-pontos-frequentes",
+  "slug_roteiro": "direito-educacao-eca",
   "arquivo_roteiro": "12"
  },
  {
@@ -1849,9 +1849,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-647 (12)",
+  "roteiro": "VA-646 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "ensino-espanhol-teorias",
+  "slug_roteiro": "gramatica-espanhola-pontos-frequentes",
   "arquivo_roteiro": "12"
  },
  {
@@ -1862,9 +1862,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-648 (12)",
+  "roteiro": "VA-647 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "higiene-pessoal",
+  "slug_roteiro": "ensino-espanhol-teorias",
   "arquivo_roteiro": "12"
  },
  {
@@ -1875,9 +1875,9 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": "VA-649 (12)",
+  "roteiro": "VA-648 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "atalhos-edicao-word",
+  "slug_roteiro": "higiene-pessoal",
   "arquivo_roteiro": "12"
  },
  {
@@ -1914,9 +1914,9 @@
   "area": "Operacional",
   "cargos": "10: Aux. Adm., Motorista, Téc. Controle",
   "alunos": 4,
-  "roteiro": "VA-650 (12)",
+  "roteiro": "VA-649 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "primeiros-socorros-avaliacao-condutas",
+  "slug_roteiro": "atalhos-edicao-word",
   "arquivo_roteiro": "12"
  },
  {
@@ -1951,9 +1951,9 @@
   "area": "Operacional",
   "cargos": "6: ACS, Agente Coletor de Resíduos, Lavador de Veículos, Motorista, Vigia",
   "alunos": 4,
-  "roteiro": "VA-651 (12)",
+  "roteiro": "VA-650 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "logica-programacao",
+  "slug_roteiro": "primeiros-socorros-avaliacao-condutas",
   "arquivo_roteiro": "12"
  },
  {
@@ -2094,9 +2094,9 @@
   "area": "Educação",
   "cargos": "2: Professor, Profissional em TI",
   "alunos": 9,
-  "roteiro": "VA-652 (12)",
+  "roteiro": "VA-651 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "educacao-saude-trabalho-intersetorial",
+  "slug_roteiro": "logica-programacao",
   "arquivo_roteiro": "12"
  },
  {
@@ -2146,9 +2146,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-653 (12)",
+  "roteiro": "VA-652 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "bncc-competencias-organizacao",
+  "slug_roteiro": "educacao-saude-trabalho-intersetorial",
   "arquivo_roteiro": "12"
  },
  {
@@ -2159,9 +2159,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-654 (12)",
+  "roteiro": "VA-653 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "tempos-modos-verbais-espanhol",
+  "slug_roteiro": "bncc-competencias-organizacao",
   "arquivo_roteiro": "12"
  },
  {
@@ -2172,9 +2172,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-655 (12)",
+  "roteiro": "VA-654 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "tipos-choque-suas-causas",
+  "slug_roteiro": "tempos-modos-verbais-espanhol",
   "arquivo_roteiro": "12"
  },
  {
@@ -2313,9 +2313,9 @@
   "area": "Operacional",
   "cargos": "2: ACS, Motorista",
   "alunos": 3,
-  "roteiro": "VA-656 (12)",
+  "roteiro": "VA-655 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "autonomia-docente-com-fundamento",
+  "slug_roteiro": "tipos-choque-suas-causas",
   "arquivo_roteiro": "12"
  },
  {
@@ -2495,9 +2495,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-657 (12)",
+  "roteiro": "VA-656 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "espacos-nao-escolares-atuacao-pedagogo",
+  "slug_roteiro": "autonomia-docente-com-fundamento",
   "arquivo_roteiro": "12"
  },
  {
@@ -2508,9 +2508,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-658 (12)",
+  "roteiro": "VA-657 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "tendencias-pedagogicas-que-cada-uma",
+  "slug_roteiro": "espacos-nao-escolares-atuacao-pedagogo",
   "arquivo_roteiro": "12"
  },
  {
@@ -2521,9 +2521,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-659 (12)",
+  "roteiro": "VA-658 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "altas-habilidades-ou-superdotacao",
+  "slug_roteiro": "tendencias-pedagogicas-que-cada-uma",
   "arquivo_roteiro": "12"
  },
  {
@@ -2534,9 +2534,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-660 (12)",
+  "roteiro": "VA-659 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "conceito-amplo-educacao-ldb",
+  "slug_roteiro": "altas-habilidades-ou-superdotacao",
   "arquivo_roteiro": "12"
  },
  {
@@ -2547,9 +2547,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-661 (12)",
+  "roteiro": "VA-660 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "leis-documentos-educacao-brasileira",
+  "slug_roteiro": "conceito-amplo-educacao-ldb",
   "arquivo_roteiro": "12"
  },
  {
@@ -2560,9 +2560,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-662 (12)",
+  "roteiro": "VA-661 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "banco-dados-sql",
+  "slug_roteiro": "leis-documentos-educacao-brasileira",
   "arquivo_roteiro": "12"
  },
  {
@@ -2573,9 +2573,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-663 (12)",
+  "roteiro": "VA-662 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "bncc-curriculos",
+  "slug_roteiro": "banco-dados-sql",
   "arquivo_roteiro": "12"
  },
  {
@@ -2586,9 +2586,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-664 (12)",
+  "roteiro": "VA-663 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "ingles-modais-classes-palavras-voz",
+  "slug_roteiro": "bncc-curriculos",
   "arquivo_roteiro": "12"
  },
  {
@@ -2599,9 +2599,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-665 (12)",
+  "roteiro": "VA-664 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "ldb-pontos-chave",
+  "slug_roteiro": "ingles-modais-classes-palavras-voz",
   "arquivo_roteiro": "12"
  },
  {
@@ -2612,9 +2612,9 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": "VA-666 (12)",
+  "roteiro": "VA-665 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "como-conferir-vertical-horizontal-angulo",
+  "slug_roteiro": "ldb-pontos-chave",
   "arquivo_roteiro": "12"
  },
  {
@@ -2846,9 +2846,9 @@
   "area": "Obras/ambiente",
   "cargos": "5: Agente Coletor de Resíduos, Lavador de Veículos, Pedreiro, Vigia",
   "alunos": 1,
-  "roteiro": "VA-667 (12)",
+  "roteiro": "VA-666 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "ingredientes-concreto",
+  "slug_roteiro": "como-conferir-vertical-horizontal-angulo",
   "arquivo_roteiro": "12"
  },
  {
@@ -2859,9 +2859,9 @@
   "area": "Obras/ambiente",
   "cargos": "5: Agente Coletor de Resíduos, Lavador de Veículos, Pedreiro, Vigia",
   "alunos": 1,
-  "roteiro": "VA-668 (12)",
+  "roteiro": "VA-667 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "adornos-objetos-manipulacao-alimentos",
+  "slug_roteiro": "ingredientes-concreto",
   "arquivo_roteiro": "12"
  },
  {
@@ -3039,9 +3039,9 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": "VA-669 (12)",
+  "roteiro": "VA-668 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "que-previne-chule",
+  "slug_roteiro": "adornos-objetos-manipulacao-alimentos",
   "arquivo_roteiro": "12"
  },
  {
@@ -3104,9 +3104,9 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": "VA-670 (12)",
+  "roteiro": "VA-669 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "produtos-limpeza-pelo-nome-comercial",
+  "slug_roteiro": "que-previne-chule",
   "arquivo_roteiro": "12"
  },
  {
@@ -3117,9 +3117,9 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": "VA-671 (12)",
+  "roteiro": "VA-670 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "normas-tecnicas-npt-nho-nbr",
+  "slug_roteiro": "produtos-limpeza-pelo-nome-comercial",
   "arquivo_roteiro": "12"
  },
  {
@@ -3130,9 +3130,9 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": "VA-672 (12)",
+  "roteiro": "VA-671 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "separacao-descarte-residuos",
+  "slug_roteiro": "normas-tecnicas-npt-nho-nbr",
   "arquivo_roteiro": "12"
  },
  {
@@ -3462,9 +3462,9 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": "VA-673 (12)",
+  "roteiro": "VA-672 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "zelador-gari-auxiliar-servicos-gerais",
+  "slug_roteiro": "separacao-descarte-residuos",
   "arquivo_roteiro": "12"
  },
  {
@@ -3475,9 +3475,9 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": "VA-674 (12)",
+  "roteiro": "VA-673 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "idade-estatuto-pessoa-idosa",
+  "slug_roteiro": "zelador-gari-auxiliar-servicos-gerais",
   "arquivo_roteiro": "12"
  },
  {
@@ -3488,9 +3488,9 @@
   "area": "Social",
   "cargos": "2: Assistente Social, Educador Social",
   "alunos": 1,
-  "roteiro": "VA-675 (12)",
+  "roteiro": "VA-674 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "prazo-troca-escova-dentes",
+  "slug_roteiro": "idade-estatuto-pessoa-idosa",
   "arquivo_roteiro": "12"
  },
  {
@@ -3549,9 +3549,9 @@
   "area": "Operacional",
   "cargos": "5: Agente Coletor de Resíduos, Lavador de Veículos, Pedreiro, Vigia",
   "alunos": 1,
-  "roteiro": "VA-676 (12)",
+  "roteiro": "VA-675 (12)",
   "estado": "roteiro-pronto",
-  "slug_roteiro": "compartilhar-itens-higiene",
+  "slug_roteiro": "prazo-troca-escova-dentes",
   "arquivo_roteiro": "12"
  },
  {
@@ -3739,8 +3739,10 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-676 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "compartilhar-itens-higiene",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 300,
