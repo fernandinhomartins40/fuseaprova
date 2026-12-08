@@ -943,3 +943,273 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) co
 > 🎯 Questões-alvo: c20d7a9b-a516-56c0-b62a-c3a8b762eacd, bf0f842b-dc0a-5a30-87b0-722afa03ba39, c6acd6f5-3c38-5a23-98f0-95bfbdd3eb00, 836a5323-f09f-5bdb-8616-fa71570603d5, 5ac50791-65c6-5069-b87c-f24caff50617, dbff9e27-d865-5757-844f-8412d6ea8847, 205f128b-7359-5109-aea2-c60163fd1e25
 > ⚖️ Resolução Conama 307/2002 (classes A a D do resíduo da construção; amianto é classe D, perigoso); Lei 9.605/1998, art. 54, § 2º, V (lançar resíduos em desacordo); Lei 12.305/2010. Fonte: planalto.gov.br e conama.mma.gov.br.
 > Atenção: uma questão lista telha de amianto como entulho comum. O vídeo não fala de amianto para não contrariar a Conama 307 (classe D, perigoso).
+
+---
+
+## VA-1732 · Pontos que mais caem: limpeza e conservação (10)
+`pontos-limpeza-conservacao-10` · Limpeza e conservação · 7 questões · fila n.º 725 · Operacional (laranja)
+<!-- fila n=725 -->
+
+1. **abertura**
+   - "Rótulo, produto químico, cemitério, cera e palha de aço: cinco pontos."
+   - _tela:_ frasco de produto girando até mostrar o rótulo.
+2. **rotulo**
+   - "O rótulo do produto de limpeza traz validade, diluição em água, forma de guardar e o que fazer se alguém engolir, com o telefone do centro de informação. Contato pessoal do químico não está lá."
+   - _tela:_ **cartão** de rótulo com quatro campos destacados um a um.
+3. **quimicos**
+   - "Na cozinha, produto químico se usa como manda o fabricante, com EPI, na dose certa e sem misturar. Mais produto não limpa mais: só aumenta o risco."
+   - _tela:_ **tabela comparativa**: ✓ rótulo, luva, dose × ✗ mistura, dose dobrada.
+4. **cemiterio**
+   - "No cemitério, jazigo é o monumento que cobre a sepultura. A manutenção é regular, para preservar a dignidade do lugar, e o sepultamento respeita a religião e a cultura da família. A exumação só acontece depois do prazo legal e com autorização."
+   - _tela:_ **linha do tempo**: sepultamento → prazo legal → autorização → exumação.
+5. **cera**
+   - "A cera pastosa dá brilho e protege a madeira, como tacos e móveis. Em louça, alumínio e box de vidro, não."
+   - _tela:_ **classificação em caixas**: madeira ✓ × louça, alumínio, vidro ✗.
+6. **palha-de-aco**
+   - "E a palha de aço é numerada pela grossura: quanto maior o número, mais grossa e mais agressiva. A numeração comum no comércio vai do zero ao três."
+   - _tela:_ **pergunta-relâmpago**: quatro chumaços em escala, do 0 ao 3, com lupa nos fios.
+
+**Resumo:** "Rótulo: validade, diluição, guarda, socorro" · "Nunca misture" · "Jazigo cobre a sepultura" · "Palha: número maior, mais grossa".
+
+> 🎯 Questões-alvo: 9747ea82-1cef-52d6-b2aa-ed83c0647070, 23cc1835-1d5b-5fa1-a46c-68bfd81e5ecc, 336a9aa6-d7e3-54d3-ab09-53ddafca09b6, 76484773-92a6-548a-bd11-9c0722967230, 1d3e59c9-74ab-5164-82d9-b1eba3be5418, 7d0fb2aa-58ee-5869-af02-aebf776fd057, 0baf9e01-0e25-5a05-adc9-bd34531b3dcd
+> ⚖️ Rotulagem de saneantes: Anvisa, RDC 59/2010 e RDC 740/2022 (gov.br/anvisa). Prazo de exumação é da lei de cada município: o vídeo diz só "prazo legal". ⚖️ Numeração da palha de aço: conferir o catálogo de um fabricante antes de gravar (a questão trata 0 a 3 como as bitolas existentes).
+
+---
+
+## VA-1733 · Pontos que mais caem: limpeza e conservação (3)
+`pontos-limpeza-conservacao-3` · Limpeza e conservação · 7 questões · fila n.º 726 · Operacional (laranja)
+<!-- fila n=726 -->
+
+1. **abertura**
+   - "Banheiro público, refeitório e poeira: seis pontos."
+   - _tela:_ porta de banheiro público abrindo.
+2. **seguranca-banheiro**
+   - "No banheiro público, o usuário só encontra o que é seguro: sabonete, papel e toalha descartável. Álcool líquido, que pega fogo, e ácido muriático, que queima, ficam trancados no depósito."
+   - _tela:_ **classificação em caixas**: "à disposição" × "trancado no depósito".
+3. **reposicao**
+   - "A reposição de papel, sabonete e álcool em gel é feita várias vezes ao dia, antes de acabar. Não se espera reclamação."
+   - _tela:_ **linha do tempo** do expediente com quatro rondas de reposição.
+4. **maos**
+   - "Para secar as mãos em local público, toalha de papel descartável. Toalha de pano compartilhada passa germes de mão em mão."
+   - _tela:_ **tabela comparativa**: papel descartável ✓ × toalha de pano ✗.
+5. **refeitorio**
+   - "Lugar de refeição se limpa antes ou depois do horário de servir, nunca durante."
+   - _tela:_ relógio com o horário do almoço bloqueado.
+6. **poeira**
+   - "Onde a poeira não pode se espalhar, nada de espanador ou vassoura: pano úmido. E para poeira fina e alérgenos em superfícies irregulares, o aspirador industrial com filtro."
+   - _tela:_ **pergunta-relâmpago**: espanador levantando nuvem × pano úmido sem nuvem.
+
+**Resumo:** "Inflamável e ácido: trancados" · "Repor antes de acabar" · "Toalha descartável" · "Poeira: pano úmido".
+
+> 🎯 Questões-alvo: 20be71c1-e7c7-56fe-b3f5-f020bcb919d5, f0a26a93-af87-549d-9887-6a0c45707139, 4cb38e8a-62ea-52d1-bdf6-e0ee506f26ff, 6959cd97-a800-5690-92b5-0511c7c6acc3, 72700ca4-f940-5672-b16e-f4faf7556896, 4a07b2ee-d213-57ef-8334-f9b3f8cae9eb, 87b49a96-e85d-5591-8ac5-0660025e99d9
+> ⚖️ Conteúdo técnico, sem norma. Varredura úmida em vez de seca: manual de limpeza e desinfecção de superfícies da Anvisa (2012).
+
+---
+
+## VA-1734 · Pontos que mais caem: ferramentas e manutenção predial (3)
+`pontos-ferramentas-manutencao-predial-3` · Ferramentas e manutenção predial · 5 questões · fila n.º 740 · Operacional (laranja)
+<!-- fila n=740 -->
+
+1. **abertura**
+   - "Pintura, guarda de ferramenta, lavadora, medição e prumo. Cinco pontos."
+   - _tela:_ painel de ferramentas com cinco ganchos acendendo.
+2. **pintura**
+   - "Ferramenta de pintura se limpa logo depois do uso: tinta à base de água sai com água e sabão; tinta a óleo e esmalte pedem solvente antes. Depois, secar e guardar."
+   - _tela:_ **fluxograma**: "tinta a água?" → água e sabão / "a óleo?" → solvente → água e sabão → secar.
+3. **guardar**
+   - "Pá, enxada, ancinho e roçadeira se guardam limpos e prontos para o próximo uso, no lugar delas. Longe da comida."
+   - _tela:_ **classificação em caixas**: ferramentas no painel ✓; perto da marmita ✗.
+4. **lavadora**
+   - "A lavadora de alta pressão é para sujeira pesada e incrustada: calçada, pátio, máquina. Não dá brilho nem pule piso."
+   - _tela:_ jato tirando crosta de uma calçada em faixa limpa.
+5. **medicao**
+   - "Para medir peça com precisão, o paquímetro mede dimensões internas, externas e de profundidade; o micrômetro mede com ainda mais precisão, em centésimos ou milésimos de milímetro."
+   - _tela:_ **tabela comparativa**: paquímetro × micrômetro, com a peça entre as garras.
+6. **prumo**
+   - "E o prumo, peso pendurado num fio, mostra a vertical. Quem mostra a horizontal é o nível."
+   - _tela:_ **pergunta-relâmpago**: prumo (vertical) e nível de bolha (horizontal) lado a lado.
+
+**Resumo:** "Tinta a óleo: solvente antes" · "Lavadora: sujeira pesada" · "Paquímetro: dentro, fora, fundo" · "Prumo: vertical".
+
+> 🎯 Questões-alvo: 6194ea89-8406-5719-ac01-8a34c430b70b, a2c5128a-8f44-531b-9c11-175a402a498c, e2eebab2-b6f7-561e-ab65-13bb8aed0b91, 3d7d0542-1d80-5693-b88f-7cda272737cf, bcee9709-08c6-5425-a42e-373f88d605ab
+> ⚖️ Conteúdo técnico, sem norma.
+
+---
+
+## VA-1735 · Pontos que mais caem: segurança do trabalho (6)
+`pontos-seguranca-trabalho-nrs-6` · Segurança do trabalho e NRs · 5 questões · fila n.º 741 · Operacional (laranja)
+<!-- fila n=741 -->
+
+1. **abertura**
+   - "Ouvido, pneu, carga, fogo e altura: cinco regras curtas."
+   - _tela:_ cinco placas de segurança em fila.
+2. **auricular**
+   - "O protetor auricular, de plug ou de concha, protege os ouvidos do ruído. Perda de audição por barulho não tem volta."
+   - _tela:_ **contador** de decibéis subindo e o protetor encaixando.
+3. **gaiola**
+   - "Pneu grande se calibra dentro da gaiola de segurança. Se o pneu ou o aro estourar, ela segura os pedaços e a energia da explosão. Ela não substitui o EPI."
+   - _tela:_ pneu dentro da gaiola, explosão contida pelas grades.
+4. **carga**
+   - "Debaixo de carga suspensa ninguém fica, nem por pouco tempo, nem de capacete. É proibido."
+   - _tela:_ **classificação em caixas**: área sob o guindaste pintada de vermelho, boneco saindo.
+5. **extintores**
+   - "Classes de incêndio: A queima sólidos como papel e madeira; B, líquidos inflamáveis; C, equipamento elétrico energizado; D, metais; K, óleo de cozinha. O extintor tem que ser da classe do fogo."
+   - _tela:_ **tabela comparativa** que se monta: letra × o que queima × ícone.
+6. **altura**
+   - "E para alcançar um lugar alto, só escada ou plataforma própria. Subir em mesa, caixa ou cadeira é vedado."
+   - _tela:_ **pergunta-relâmpago**: cadeira em cima de mesa com X × escada com sapatas.
+
+**Resumo:** "Protetor: ouvido" · "Gaiola contém o estouro" · "Sob carga suspensa: nunca" · "C: elétrico energizado".
+
+> 🎯 Questões-alvo: 0fd92841-9bae-5e40-8724-0bec6aab6310, b760822a-9c9b-5b64-a120-687ba34b6e4d, 2cedee69-090d-5e77-b95e-a3b2c6e7b73f, 2b7d142a-4b95-5087-8f1d-fd4cb559db53, 51497d44-fab3-5e0a-b85f-2e80711d3a7f
+> ⚖️ NR-11 (proibição de permanência sob cargas suspensas); NR-23 e instruções técnicas dos Corpos de Bombeiros (classes de fogo A, B, C, D e K); NR-15, Anexo 1 (ruído); NR-35 (trabalho em altura). Fonte: gov.br/trabalho-e-emprego.
+
+---
+
+## VA-1736 · Freios: como funcionam e o que vigiar
+`cuidados-responsavel-pelos-freios` · Mecânica básica · 12 questões · fila n.º 749 · Operacional (laranja)
+<!-- fila n=749 -->
+
+1. **como-funciona**
+   - "Pisar no freio empurra o fluido de freio pelas mangueiras. A pressão chega às rodas e aperta as pastilhas contra o disco, ou as lonas contra o tambor. O atrito para o veículo."
+   - _tela:_ **fluxograma**: pedal → servo-freio → cilindro mestre → fluido → rodas.
+2. **disco-tambor**
+   - "Freio a disco usa pinça e pastilhas. Freio a tambor usa sapatas e lonas. Na prova, sapata no meio do freio a disco é o intruso."
+   - _tela:_ **tabela comparativa**: disco × tambor, peça por peça.
+3. **calor**
+   - "Freiar transforma movimento em calor: o tambor esquenta pelo atrito das lonas. Em descida longa, use o freio-motor para não superaquecer."
+   - _tela:_ **contador** de temperatura subindo no tambor durante uma descida.
+4. **pneumatico**
+   - "Caminhão grande usa freio a ar: o compressor enche reservatórios e as válvulas mandam o ar para as câmaras das rodas. O freio de estacionamento atua quando o ar sai da câmara de mola. Não há fluido hidráulico nas rodas."
+   - _tela:_ **mapa** do caminhão com reservatórios e linhas de ar azuis.
+5. **alerta**
+   - "Pedal baixo e freio fraco na descida: a causa mais perigosa é vazamento no sistema hidráulico. Pare com segurança e não siga viagem."
+   - _tela:_ **pergunta-relâmpago**: pedal afundando e mancha de fluido sob a roda.
+6. **cambio**
+   - "Bônus: a caixa de mudanças é o conjunto de engrenagens que adapta a velocidade e a força do motor ao que a roda precisa."
+   - _tela:_ engrenagens de tamanhos diferentes engatando.
+
+**Resumo:** "Fluido leva a pressão" · "Disco: pastilha; tambor: lona e sapata" · "Ar no caminhão" · "Pedal baixo: vazamento".
+
+> 🎯 Questões-alvo: be0eee99-4d71-5bfb-8e79-4f764dc666a8, 14455169-94ae-5335-a5e2-bcdd54d6f990, 4edd8b26-f320-5ddd-b333-45a6b294ece0, 325788ed-4c9d-5ac1-b947-2b062fb1323c, 3499a40e-26bc-5686-a507-f76ad4f77b95, 3610dd64-0616-5fc8-a938-55cba90e60a0
+> ⚖️ Conteúdo técnico, sem norma. CTB, art. 230, XVIII (conduzir veículo em mau estado de conservação), planalto.gov.br.
+
+---
+
+## VA-1737 · Os quatro tempos do motor
+`tempos-motor-admissao-compressao-combustao-escape` · Mecânica básica · 12 questões · fila n.º 750 · Operacional (laranja)
+<!-- fila n=750 -->
+
+1. **ideia**
+   - "O motor a gasolina, álcool ou flex trabalha em quatro tempos. A cada ciclo, o pistão desce e sobe duas vezes, e o virabrequim dá duas voltas."
+   - _tela:_ **contador**: 4 tempos, 2 voltas do virabrequim, com o eixo girando.
+2. **admissao**
+   - "Primeiro tempo, admissão: a válvula de admissão abre, o pistão desce e puxa a mistura de ar e combustível para o cilindro."
+   - _tela:_ **linha do tempo** em quatro quadros; o primeiro acende com setas azuis entrando.
+3. **compressao**
+   - "Segundo, compressão: a válvula fecha e o pistão sobe, apertando a mistura."
+   - _tela:_ segundo quadro: válvulas fechadas, mistura ficando mais densa.
+4. **explosao**
+   - "Terceiro, combustão ou explosão: a vela solta a faísca, a mistura queima, os gases se expandem e empurram o pistão para baixo. É o único tempo que gera força."
+   - _tela:_ terceiro quadro com faísca e clarão laranja; rótulo "força".
+5. **escape**
+   - "Quarto, escape: a válvula de escape abre e o pistão sobe, expulsando os gases queimados. E tudo recomeça."
+   - _tela:_ quarto quadro com fumaça saindo; seta de volta para o primeiro.
+6. **pegadinha**
+   - "Pela válvula de admissão entra a mistura de ar e combustível, não óleo e nem só combustível. E no diesel não há vela: o ar comprimido esquenta tanto que o diesel queima sozinho."
+   - _tela:_ **pergunta-relâmpago**: "Qual tempo gera força?" com os quatro quadros piscando.
+
+**Resumo:** "Admissão: entra a mistura" · "Compressão: aperta" · "Explosão: dá força" · "Escape: expulsa".
+
+> 🎯 Questões-alvo: a0718625-5393-53f3-9385-6213f1fba378, 5c0992dd-8d33-50b1-83cb-9cb99e8a7dae, 31e58f76-baff-560c-83e5-524851853221, 27ed3a57-afa9-51f5-a290-74b3a1d6ef83, 201516e3-12a3-544c-b52a-005b88c988e2, 000862a4-b57d-595f-b51f-98f1d59397fc
+> ⚖️ Conteúdo técnico, sem norma.
+
+---
+
+## VA-1738 · Brincadeira, respeito e discriminação no trabalho
+`brincadeiras-mau-gosto-trabalho` · Relações humanas e comunicação no trabalho · 6 questões · fila n.º 751 · Operacional (laranja)
+<!-- fila n=751 -->
+
+1. **brincadeira**
+   - "Brincadeira de mau gosto com colega ou chefe não tem horário liberado: nem no almoço, nem no intervalo, nem na entrada. Deve ser evitada sempre."
+   - _tela:_ **linha do tempo** do expediente com todos os horários marcados com "não".
+2. **atitudes**
+   - "No trabalho se mostram colaboração, dedicação, empenho e delicadeza. Atrevimento, indiscrição e fofoca ficam de fora."
+   - _tela:_ **tabela comparativa**: atitudes que somam × atitudes que atrapalham.
+3. **convivencia**
+   - "Regras de convivência: respeito a todos, prazos cumpridos, crítica recebida sem briga e a própria bagunça longe do espaço do colega. Incentivar intriga é o contrário."
+   - _tela:_ **classificação em caixas** com quatro regras entrando e "intriga" sendo descartada.
+4. **discriminacao**
+   - "Preconceito racial ou qualquer discriminação no trabalho é proibido e deve ser denunciado. Não é tolerado por ser discreto nem por ser entre chefe e subordinado. Racismo é crime."
+   - _tela:_ **cartão de lei**: "Racismo é crime · inafiançável e imprescritível".
+5. **pergunta**
+   - "Pergunta-relâmpago: piada que humilha um colega, só no intervalo, pode? Não pode."
+   - _tela:_ **pergunta-relâmpago** com relógio no intervalo e um X.
+
+**Resumo:** "Mau gosto: nunca" · "Colaboração e respeito" · "Discriminação: proibida e denunciada".
+
+> 🎯 Questões-alvo: 7ce40310-1bbb-5a04-9c16-aa79c3c99393, 8017456b-f763-5d72-89d5-466e94f71c31, 20d97ddd-48e4-59b7-b5fd-fec02937c152, 25f98ec2-a1b0-59da-8f16-effef55dfb0c, 5ea23a00-88ec-58ac-80c6-dd9d3ba266d7, 0fbb65f8-c832-59e0-83be-016a7dada2b6
+> ⚖️ CF, art. 5º, XLII (racismo inafiançável e imprescritível); Lei 7.716/1989, com a Lei 14.532/2023 (injúria racial equiparada a racismo). Fonte: planalto.gov.br.
+
+---
+
+## VA-1739 · Pontos que mais caem: resíduos e coleta seletiva (6)
+`pontos-gerenciamento-residuos-coleta-seletiva-6` · Gerenciamento de resíduos e coleta seletiva · 6 questões · fila n.º 752 · Operacional (laranja)
+<!-- fila n=752 -->
+
+1. **abertura**
+   - "Reciclagem, compostagem, postura e bichos peçonhentos. Cinco pontos."
+   - _tela:_ ciclo de três setas da reciclagem e uma folha verde.
+2. **materia-prima**
+   - "A reciclagem usa como matéria-prima vidro, papel, papelão, plástico e metal. Lixo orgânico não se recicla: ele vai para a compostagem."
+   - _tela:_ **classificação em caixas**: quatro cores da coleta seletiva e uma caixa marrom "compostagem".
+3. **compostagem**
+   - "Na compostagem entram sobra de comida, folha, grama, flor e galho fino. Bituca de cigarro, sacola plástica, remédio vencido e pneu ficam de fora."
+   - _tela:_ **tabela comparativa**: entra × não entra, com a composteira no meio.
+4. **postura**
+   - "Encontrou lixo hospitalar misturado ao comum? A atitude profissional é separar com os cuidados certos e avisar quem responde pelo setor. Fingir que não viu ou fazer escândalo não resolve."
+   - _tela:_ **fluxograma**: perceber → separar com luva → avisar a chefia.
+5. **peconhentos**
+   - "Cobra, escorpião e aranha aparecem onde há lixo e matéria orgânica acumulada: é abrigo e comida. Capina, varrição e frestas vedadas afastam esses bichos."
+   - _tela:_ **mapa** de um terreno: monte de entulho com escorpiões × área limpa sem nenhum.
+6. **reaproveitar**
+   - "E reaproveitar é bom, menos com embalagem de agrotóxico: ela nunca vira balde nem pote. É lavada e devolvida ao ponto de recebimento."
+   - _tela:_ **pergunta-relâmpago**: galão de agrotóxico com tríplice lavagem e seta para a revenda.
+
+**Resumo:** "Orgânico: compostagem" · "Bituca não composta" · "Lixo acumulado atrai peçonhento" · "Embalagem de agrotóxico: devolve".
+
+> 🎯 Questões-alvo: f9c9c764-f6c6-5cb3-a906-bfbbf34537a8, fbd9f34c-a7a2-5747-8163-5528e19a27ad, 51c4b8a8-587e-5de7-bdb2-7eeb4d35cc88, f2effa6d-8d23-50bc-a4ba-0b776157e322, 0a10552f-6e8f-58ca-9c83-d8057d855d76, 9a6a1e61-2f82-521e-9624-93505ddcd255
+> ⚖️ Lei 12.305/2010, art. 33, I (logística reversa de embalagens de agrotóxicos); Lei 14.785/2023 (nova lei dos agrotóxicos, devolução das embalagens vazias); Ministério da Saúde, Manual de controle de escorpiões (gov.br/saude). Cores da coleta seletiva: Resolução Conama 275/2001.
+
+---
+
+## VA-1740 · Pontos que mais caem: limpeza e conservação (1)
+`pontos-limpeza-conservacao-1` · Limpeza e conservação · 6 questões · fila n.º 753 · Operacional (laranja)
+<!-- fila n=753 -->
+
+1. **abertura**
+   - "Sanitário, escada, luminária, córrego e organização: seis pontos de limpeza segura."
+   - _tela:_ prédio público em corte com seis pontos acendendo.
+2. **sanitarios**
+   - "Na rotina dos sanitários públicos: lavar ao menos uma vez por dia, repor sabonete, papel e toalha, e deixar o piso seco. Encher caixa d'água não é tarefa de quem limpa."
+   - _tela:_ **classificação em caixas** com a checklist do dia e um item riscado.
+3. **placa**
+   - "A placa de piso molhado vai antes de começar a limpeza, não depois. Ela é obrigação de quem limpa, e aviso falado não substitui."
+   - _tela:_ **linha do tempo**: placa → limpeza → secagem → placa recolhida.
+4. **escada**
+   - "Escada se varre de cima para baixo. E nunca leva cera nos degraus: é queda na certa."
+   - _tela:_ **tabela comparativa**: ✓ varrer de cima para baixo × ✗ cera no degrau.
+5. **eletrica**
+   - "Luminária e lustre só se limpam desligados. Energizados, dão choque."
+   - _tela:_ interruptor desligando antes do pano encostar na luminária.
+6. **corrego**
+   - "Limpeza de córrego e ribeirão se faz em dia de sol, com o nível baixo, com EPI e ferramenta. Na chuva, a água sobe rápido e arrasta."
+   - _tela:_ **mapa** do córrego com nível baixo e sol × nível alto e nuvem.
+7. **organizacao**
+   - "E organizar o local de trabalho melhora o visual, a circulação, a autoestima e o tempo para achar as coisas. Não diminui a produtividade: aumenta."
+   - _tela:_ **pergunta-relâmpago** com seta de produtividade subindo.
+
+**Resumo:** "Placa antes" · "Escada sem cera" · "Luminária desligada" · "Córrego: dia de sol".
+
+> 🎯 Questões-alvo: 14492cbc-10f7-5147-8649-bfd2c7f942bd, eaf51264-842c-5b33-8fe5-c56b76464be2, cff3a712-dc17-5ea6-ae5b-e86d669925a8, 0029721a-146a-5f72-9f3c-6dab699a1a93, 441bafba-f401-5cae-b871-e1063e94004c, 8b1a120b-90be-5afc-afb6-ae09c5ce9de9
+> ⚖️ NR-26 (sinalização de segurança) e NR-10, item 10.5 (só trabalhar em instalação desenergizada). Fonte: gov.br/trabalho-e-emprego.
