@@ -1200,3 +1200,309 @@ Roteiros da fila `docs/plano-conteudo/fila-videos.json` com área "Saúde". Form
 **Questões-alvo:** 185e9972-a95c-56c4-a86d-8b62650b5cfd · 378ec19f-8454-5960-86d9-3e7b0f14afbc · 8d439000-5c5e-5e31-b242-e2728a7038a4 · 93676f4a-41e5-5d00-88c0-49f0bf2dae8b
 
 > ⚖️ Sociedade Brasileira de Cardiologia, *Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose* (versão 2025, publicacoes.cardiol.br); não citar números de meta sem conferir a tabela vigente.
+
+---
+
+## VA-240 · Pancreatite aguda: causas, diagnóstico e complicações
+`pancreatite-aguda` (slug da fila: `pancreatite-aguda-causas-evolucao-complicacoes`) · Clínica médica · 8 questões · fila nº 217
+
+1. **pancreas**
+   - "O pâncreas faz duas coisas: enzimas da digestão, a parte exócrina, e hormônios como a insulina, a parte endócrina. Na pancreatite aguda, as enzimas começam a digerir o próprio órgão."
+   - _tela:_ [classificação em caixas] pâncreas dividido: enzimas × hormônios.
+2. **causas**
+   - "As duas grandes causas são cálculo na vesícula, que tranca a saída, e álcool. Depois vêm triglicérides muito altos, alguns remédios e o exame CPRE."
+   - _tela:_ [pirâmide] base larga com "cálculo" e "álcool", topo com as outras.
+3. **diagnostico**
+   - "O diagnóstico pede dois de três: dor forte no alto da barriga que vai para as costas; amilase ou lipase acima de três vezes o normal; e imagem compatível."
+   - _tela:_ [classificação em caixas] três caixas, duas acendem com ✓.
+4. **enzimas**
+   - "A lipase é mais específica e fica alta por mais tempo. A amilase sobe também em outras doenças, como obstrução do intestino, por isso é menos específica."
+   - _tela:_ [tabela comparativa] lipase: específica, dura mais × amilase: sobe em outras doenças.
+5. **evolucao**
+   - "A maioria é leve e melhora em poucos dias. A grave tem falência de órgão que dura mais de 48 horas."
+   - "Complicações locais: coleção de líquido nas primeiras semanas, pseudocisto quando ela ganha parede depois de 4 semanas, e necrose, que pode infeccionar."
+   - _tela:_ [linha do tempo] dia 0 → 48 h (falência?) → 4 semanas (pseudocisto).
+6. **pergunta**
+   - "Pergunta-relâmpago: qual enzima é mais específica para pancreatite?"
+   - _tela:_ [pergunta-relâmpago] dois tubos de ensaio girando.
+
+**Resumo:** "Cálculo e álcool" · "2 de 3: dor, enzima 3×, imagem" · "Pseudocisto: depois de 4 semanas".
+
+**Questões-alvo:** 330d172b-33e3-51b4-9fb2-706f8de1bff3 · 4104d452-5120-5740-9ee5-43659c731430 · 54dae0ba-412b-5c7e-8f87-2c7f39689dc5 · 6d0bdbb9-553b-5d33-a334-def59214e379
+
+> Fonte: Classificação de Atlanta revisada (2012), usada nos protocolos brasileiros; sem norma do MS a conferir.
+
+---
+
+## VA-241 · Cetoacidose diabética: sintomas e como reconhecer
+`cetoacidose-diabetica` (slug da fila: `sintomas-cetoacidose-diabetica`) · Clínica médica · 8 questões · fila nº 218
+
+1. **o-que**
+   - "Na cetoacidose diabética falta insulina. Sem ela, o açúcar não entra na célula, e o corpo queima gordura, gerando corpos cetônicos que deixam o sangue ácido."
+   - _tela:_ [fluxograma] sem insulina → glicose presa no sangue → gordura queimando → cetonas → sangue ácido.
+2. **quem**
+   - "É típica do diabetes tipo 1, que começa de forma súbita em criança e adolescente, em geral sem excesso de peso. Pode ser a primeira manifestação da doença. Infecção e esquecer a insulina são os gatilhos clássicos."
+   - _tela:_ [classificação em caixas] criança magra · termômetro · caneta de insulina esquecida.
+3. **sintomas**
+   - "Os sintomas: muita urina e muita sede, fraqueza, náusea, vômito e dor na barriga."
+   - _tela:_ [classificação em caixas] seis ícones acendendo em sequência.
+4. **sinais**
+   - "E dois sinais de livro: hálito de fruta, por causa das cetonas, e respiração profunda e rápida, a de Kussmaul, que tenta jogar o ácido fora. Sem tratamento, vem a sonolência e o coma."
+   - _tela:_ [cartão de lei] pulmão inflando fundo e uma maçã saindo da boca.
+5. **contraste**
+   - "Não confunda com a hipoglicemia, a complicação aguda mais comum do tratamento do tipo 1: suor frio, tremor, fome e confusão, por excesso de insulina."
+   - _tela:_ [tabela comparativa] cetoacidose: falta insulina, sede, hálito × hipoglicemia: excesso, suor, tremor.
+6. **pergunta**
+   - "Pergunta-relâmpago: adolescente magro, com sede, vômitos e respiração funda. Qual a suspeita?"
+   - _tela:_ [pergunta-relâmpago] silhueta com os três sinais.
+
+**Resumo:** "Falta insulina → cetonas → ácido" · "Sede, urina, vômito, dor" · "Hálito de fruta e Kussmaul".
+
+**Questões-alvo:** 4e416fee-65f1-5227-a138-64fa546e3419 · 4ba01bee-e701-5a53-8286-970141a7795c · 826f80ea-6510-5c15-aca1-4e5ea28a36d3 · 4a2d7dde-2d70-5765-8856-707ef3ccec71
+
+> Fonte: Ministério da Saúde, *Caderno de Atenção Básica nº 36: Diabetes Mellitus* (bvsms.saude.gov.br) e Diretriz da Sociedade Brasileira de Diabetes (diretriz.diabetes.org.br).
+
+---
+
+## VA-242 · Anti-hipertensivos: como cada classe baixa a pressão
+`mecanismos-anti-hipertensivos` · Farmacologia · 7 questões · fila nº 235
+
+1. **ideia**
+   - "Pressão depende do volume de sangue, da força do coração e do aperto dos vasos. Cada classe de remédio mexe num desses botões."
+   - _tela:_ [classificação em caixas] três botões: volume · coração · vasos.
+2. **diureticos**
+   - "Diuréticos, como a hidroclorotiazida, tiram sal e água pela urina e baixam o volume."
+   - _tela:_ [fluxograma] rim → mais urina → menos volume.
+3. **beta**
+   - "Betabloqueadores, os terminados em -olol, como atenolol, bloqueiam os receptores beta-1 do coração: a frequência e a força caem."
+   - _tela:_ [cartão de lei] coração com o receptor β1 trancado e o batimento desacelerando.
+4. **sistema**
+   - "Os -pril, como captopril e enalapril, inibem a enzima conversora de angiotensina. Os -sartana, como losartana, bloqueiam o receptor da angiotensina 2. O efeito final é parecido: o vaso relaxa."
+   - "A tosse seca é típica dos -pril. E os dois podem subir o potássio."
+   - _tela:_ [tabela comparativa] -pril: enzima, tosse × -sartana: receptor.
+5. **outros**
+   - "Bloqueadores de cálcio, como o anlodipino, relaxam o vaso. Os de ação central, como clonidina e metildopa, estimulam receptores alfa-2 no cérebro e reduzem o comando que aperta os vasos. A metildopa é clássica na gestação."
+   - _tela:_ [classificação em caixas] cálcio: vaso · alfa-2: cérebro.
+6. **pergunta**
+   - "Pergunta-relâmpago: o nome termina em -sartana. Ele bloqueia a enzima ou o receptor?"
+   - _tela:_ [pergunta-relâmpago] o sufixo pisca.
+
+**Resumo:** "-olol: coração" · "-pril: enzima, tosse" · "-sartana: receptor" · "Metildopa: gestante".
+
+**Questões-alvo:** 0e4de9bb-d1b7-51ae-9348-ed5740c182f0 · 8e1631b3-27d7-588b-aaaf-5a3fb1e7e4aa · 0f25475b-e70e-5a9a-a85f-7ab3229ca8a3
+
+> Fonte: Ministério da Saúde, *RENAME* vigente (gov.br/saude) e *Caderno de Atenção Básica nº 37: Hipertensão Arterial* (bvsms.saude.gov.br).
+
+---
+
+## VA-243 · Sinais vitais e suas unidades de medida
+`sinais-vitais-unidades` (slug da fila: `unidades-medida-sinais-vitais`) · Procedimentos de enfermagem · 12 questões · fila nº 236
+
+1. **quais**
+   - "Os sinais vitais clássicos: pressão arterial, frequência cardíaca, frequência respiratória e temperatura. Muitos serviços somam a saturação de oxigênio e a dor."
+   - _tela:_ [classificação em caixas] seis caixas com ícones.
+2. **unidades**
+   - "Pressão em milímetros de mercúrio, mmHg. Pulso em batimentos por minuto. Respiração em incursões por minuto. Temperatura em graus Celsius. Saturação em porcentagem. Dor numa escala de 0 a 10."
+   - _tela:_ [tabela comparativa] sinal × unidade, linha a linha.
+3. **pressao**
+   - "Na pressão, o primeiro número é a sistólica, a máxima, quando o coração contrai. O segundo é a diastólica, a mínima, quando ele relaxa. Em 170 por 105, a sistólica é 170."
+   - _tela:_ [contador] "170 / 105", cada número ganhando o seu nome.
+4. **estagios**
+   - "Hipertensão começa em 14 por 9. Estágio 1: a partir de 140 por 90. Estágio 2: a partir de 160 por 100. Estágio 3: a partir de 180 por 110. Se os dois números caem em estágios diferentes, vale o mais alto."
+   - _tela:_ [pirâmide] três degraus: 140/90 · 160/100 · 180/110.
+5. **gauge**
+   - "Outra unidade que cai: o calibre do cateter na veia é medido em gauge. Quanto maior o número, mais fino o cateter."
+   - _tela:_ [tabela comparativa] 14 G grosso × 24 G fino.
+6. **pergunta**
+   - "Pergunta-relâmpago: em que unidade se mede a frequência respiratória?"
+   - _tela:_ [pergunta-relâmpago] pulmão subindo e descendo.
+
+**Resumo:** "PA em mmHg: sistólica / diastólica" · "Hipertensão: 140/90, 160/100, 180/110" · "Cateter em gauge: número maior, mais fino".
+
+**Questões-alvo:** 0b02faa1-3ab9-52a4-bdd3-3501ca2f1950 · 4cb753be-4d32-5e1b-bfed-2f0f766be4a8 · 6b6a2cb4-8c3a-519b-aad4-a59386dd9a90 · e0c81834-fe25-5e67-b6b6-63a48abdac86
+
+> ⚖️ Sociedade Brasileira de Cardiologia, *Diretriz Brasileira de Hipertensão Arterial* (versão vigente, publicacoes.cardiol.br): conferir os nomes das faixas abaixo de 140/90, que mudaram; os cortes de 140/90, 160/100 e 180/110 se mantêm.
+
+---
+
+## VA-244 · Terminologia em saúde: os sufixos que montam as palavras
+`sufixos-terminologia-saude` (slug da fila: `terminologia-saude`, genérico demais) · Terminologia em saúde · 12 questões · fila nº 237
+
+1. **lego**
+   - "Os termos da saúde são montados como peças: começo, meio e fim. O fim, o sufixo, diz o que está acontecendo."
+   - _tela:_ [classificação em caixas] palavra se partindo em três peças coloridas.
+2. **uria**
+   - "-úria é urina. Disúria: dor ao urinar. Poliúria: muita urina. Oligúria: pouca. Anúria: nenhuma. Hematúria: sangue na urina. Nictúria: urinar muito à noite."
+   - _tela:_ [tabela comparativa] -úria com seis termos se encaixando.
+3. **emia**
+   - "-emia é sangue. Hipercalemia: potássio alto. Hipernatremia: sódio alto. Hipoglicemia: açúcar baixo."
+   - "O meio da palavra diz qual substância: cal, de *kalium*, é potássio; natr, de *natrium*, é sódio."
+   - _tela:_ [cartão de lei] K = kalium · Na = natrium, com setas para as palavras.
+4. **outros**
+   - "-ite é inflamação, como gastrite. -algia é dor, como cefalgia. -ectomia é retirar, como apendicectomia. -stomia é abrir uma boca, como traqueostomia."
+   - _tela:_ [classificação em caixas] quatro sufixos com um ícone cada.
+5. **enurese**
+   - "Atenção ao que parece mas não é: enurese noturna é fazer xixi na cama dormindo, sem conseguir segurar. Nictúria é acordar para urinar."
+   - _tela:_ [tabela comparativa] enurese: dormindo × nictúria: acorda.
+6. **pergunta**
+   - "Pergunta-relâmpago: o que quer dizer oligúria?"
+   - _tela:_ [pergunta-relâmpago] gota pequena caindo.
+
+**Resumo:** "-úria: urina · -emia: sangue" · "-ite: inflamação · -ectomia: retirar" · "Cal = potássio · Natr = sódio".
+
+**Questões-alvo:** 0cd7f7c3-637c-5862-a357-869d1748c7a2 · 1b2e29d5-789a-5ab1-8cd5-53ea3d6881ca · 209825ad-1865-556f-b61b-bf41bb445926
+
+> Fonte: Terminologia médica de uso corrente (radicais greco-latinos); sem norma a conferir. Os prefixos ficam no VA da fila nº 262.
+
+---
+
+## VA-245 · Funções da farmácia hospitalar
+`funcoes-farmacia-hospitalar` · Assistência farmacêutica no SUS · 9 questões · fila nº 239
+
+1. **definicao**
+   - "Farmácia hospitalar é a unidade do hospital, dirigida por farmacêutico, que cuida de todo o caminho do medicamento: da escolha ao uso no paciente."
+   - _tela:_ [fluxograma] seleção → compra → guarda → distribuição → uso.
+2. **gestao**
+   - "Gestão: selecionar e padronizar, com a comissão de farmácia e terapêutica, programar, comprar e armazenar."
+   - _tela:_ [classificação em caixas] quatro caixas da logística.
+3. **estoque**
+   - "Para medir o estoque, o giro de estoque mostra quantas vezes ele se renova num período: consumo dividido pelo estoque médio. Giro alto é estoque que roda; giro baixo é remédio parado e risco de vencer."
+   - _tela:_ [contador] roda de estoque girando rápido × devagar.
+4. **distribuicao**
+   - "Distribuição: coletiva, individualizada ou por dose unitária, que é a mais segura e rastreável."
+   - _tela:_ [pirâmide] coletiva na base, dose unitária no topo com "erro ↓".
+5. **clinica**
+   - "E a parte clínica: manipulação, preparo de nutrição parenteral e de quimioterapia, farmácia clínica junto da equipe, farmacovigilância e apoio ao controle de infecção."
+   - _tela:_ [classificação em caixas] cinco ícones: frasco, bolsa, seringa, prancheta, sino.
+6. **pergunta**
+   - "Pergunta-relâmpago: estoque com giro muito baixo é sinal de quê?"
+   - _tela:_ [pergunta-relâmpago] roda parada com teia de aranha.
+
+**Resumo:** "Do medicamento escolhido ao paciente" · "Giro = consumo ÷ estoque médio" · "Dose unitária: mais segura".
+
+**Questões-alvo:** 4be6bd1b-28f8-5090-a9be-69d9ffe84c29 · 61947751-dfb8-5597-a975-b27c3a4707f3 · 8e29943b-9da5-5351-ad3a-8f5a706db5ed · ba2b8df9-6e21-5198-869d-dd453d403b9c
+
+> Fonte: Portaria GM/MS 4.283/2010 (diretrizes da farmácia hospitalar, bvsms.saude.gov.br). Distribuição em detalhe no VA-053.
+
+---
+
+## VA-246 · Portaria 344: as listas dos controlados e as receitas de cada uma
+`portaria-344-listas-receitas` (slug da fila: `legislacao-farmaceutica`, genérico demais) · Legislação farmacêutica · 9 questões · fila nº 240
+
+1. **o-que**
+   - "A Portaria 344, de 1998, é o regulamento dos medicamentos e substâncias sob controle especial. Ela organiza tudo em listas com letras."
+   - _tela:_ [classificação em caixas] fichário com abas A, B, C, D, E, F.
+2. **a-b**
+   - "Lista A: entorpecentes, como a morfina. Usam a Notificação de Receita A, amarela."
+   - "Lista B: psicotrópicos, como os calmantes benzodiazepínicos. Usam a Notificação de Receita B, azul."
+   - _tela:_ [tabela comparativa] A: amarela · morfina × B: azul · benzodiazepínico.
+3. **c**
+   - "Lista C1, outras controladas, como vários antidepressivos: Receita de Controle Especial, branca, em duas vias. C2, retinoides, e C3, imunossupressores como a talidomida, têm notificações especiais."
+   - _tela:_ [classificação em caixas] aba C abrindo em C1, C2, C3.
+4. **proscrita**
+   - "As listas E e F são de substâncias proscritas, ou seja, de uso proibido no Brasil."
+   - _tela:_ [cartão de lei] carimbo "proscrita = proibida".
+5. **regras**
+   - "Regras de balcão: notificação é personalizada, intransferível e vale para um só produto. A receita tem de estar completa, com quantidade por extenso. Na dúvida, não se dispensa."
+   - "Os controlados ficam guardados em armário trancado, sob a responsabilidade do farmacêutico, longe do público."
+   - _tela:_ [fluxograma] receita completa? → sim: dispensa e registra · não: não dispensa.
+6. **pergunta**
+   - "Pergunta-relâmpago: o que quer dizer 'substância proscrita'?"
+   - _tela:_ [pergunta-relâmpago] carimbo pulsando.
+
+**Resumo:** "A: amarela · B: azul · C1: branca em 2 vias" · "Proscrita = proibida" · "Controlado: armário trancado".
+
+**Questões-alvo:** 45e756b8-029a-5dff-a3a0-b2652f1a6171 · a93d039c-49f3-5570-b7b3-9ecd583a3991 · e0c67baa-db1d-5451-8938-c22120e5c635 · f0018826-a80b-5303-b074-bfdf32ac32fe · 729f2f5a-5993-5460-b11b-9d93a642aff5
+
+> ⚖️ Portaria SVS/MS 344/1998 e RDCs que atualizam as listas (gov.br/anvisa, "Medicamentos controlados"); conferir se a Anvisa já publicou norma substituta e quais substâncias estão em cada lista antes de gravar. Cuidados na dispensação também na fila nº 290.
+
+---
+
+## VA-247 · Armazenamento e conservação de medicamentos
+`armazenamento-medicamentos` (slug da fila: `armazenamento-conservacao-medicamentos`) · Assistência farmacêutica no SUS · 10 questões · fila nº 241
+
+1. **inimigos**
+   - "Remédio estraga com três inimigos: calor, umidade e luz."
+   - _tela:_ [classificação em caixas] sol, gota e lâmpada riscados.
+2. **casa**
+   - "Em casa, guarde em lugar fresco, seco, longe da luz e fora do alcance de crianças. Banheiro e cozinha são os piores lugares, por causa do vapor e do calor."
+   - _tela:_ [tabela comparativa] armário do quarto ✓ × banheiro ✗.
+3. **faixas**
+   - "Temperatura ambiente controlada: de 15 a 30 graus. Refrigerado: de 2 a 8 graus, na geladeira, nunca na porta e nunca no congelador."
+   - _tela:_ [contador] dois termômetros: 15–30 °C e 2–8 °C.
+4. **insulina**
+   - "Insulina fechada fica na geladeira, de 2 a 8 graus, e nunca pode congelar. A que está em uso pode ficar em temperatura ambiente pelo tempo que o fabricante indica."
+   - _tela:_ [cartão de lei] frasco de insulina na prateleira do meio, com ✗ no congelador.
+5. **estoque**
+   - "No almoxarifado: caixas sobre estrados, longe da parede e do chão, e o que vence primeiro sai primeiro."
+   - "Se a geladeira falhou, a regra é: separar o lote, não usar, registrar e consultar o fabricante antes de decidir."
+   - _tela:_ [fluxograma] falha de temperatura → isolar → registrar → consultar → decidir.
+6. **pergunta**
+   - "Pergunta-relâmpago: insulina que congelou pode ser usada depois de descongelar?"
+   - _tela:_ [pergunta-relâmpago] frasco com cristais de gelo.
+
+**Resumo:** "Calor, umidade e luz estragam" · "Ambiente 15–30 °C · geladeira 2–8 °C" · "Vence primeiro, sai primeiro".
+
+**Questões-alvo:** 328a2e66-5199-5260-aa34-416bb045db80 · 4755be52-45c1-503f-84bb-6aa2f0d91896 · 4ee1ba16-37ca-5752-85c8-015a0b863c5a · 657649ef-1684-5e77-a460-294eb418dd0f
+
+> Fonte: Ministério da Saúde, *Diretrizes para Estruturação de Farmácias no Âmbito do SUS* (2009) e RDC Anvisa 430/2020 (boas práticas de armazenagem), em bvsms.saude.gov.br e gov.br/anvisa.
+
+---
+
+## VA-248 · NR-32: segurança e saúde no trabalho em serviços de saúde
+`nr-32-servicos-saude` (slug da fila: `nr-32-seguranca-nos-servicos`) · Segurança do trabalho e NRs · 10 questões · fila nº 242
+
+1. **quem**
+   - "A NR-32 protege quem trabalha em serviço de saúde: hospital, UBS, laboratório, farmácia, e também quem limpa e recolhe o lixo desses lugares."
+   - _tela:_ [cartão de lei] "NR-32" sobre a fachada de uma unidade de saúde.
+2. **riscos**
+   - "Ela trata de quatro riscos: biológico, químico, radiação ionizante e resíduos."
+   - _tela:_ [classificação em caixas] quatro símbolos de risco.
+3. **agulha**
+   - "Na prática: é proibido reencapar agulha e desconectar a agulha da seringa com a mão. O descarte é direto na caixa de perfurocortante."
+   - _tela:_ [tabela comparativa] reencapar ✗ × caixa rígida ✓.
+4. **proibicoes**
+   - "Também é proibido comer e beber no posto de trabalho, guardar comida na geladeira de material, e usar adornos, como anel e pulseira, onde há risco biológico."
+   - _tela:_ [classificação em caixas] três ícones riscados: lanche · geladeira · anel.
+5. **vacina**
+   - "O empregador oferece vacinação de graça, no mínimo contra tétano, difteria e hepatite B, e o programa de vacinas faz parte do PCMSO. Acidente com material biológico gera comunicação de acidente de trabalho, a CAT."
+   - _tela:_ [fluxograma] acidente → lavar → avisar → atendimento → CAT.
+6. **pergunta**
+   - "Pergunta-relâmpago: posso tirar a agulha da seringa com a mão antes de descartar?"
+   - _tela:_ [pergunta-relâmpago] mão se aproximando da agulha.
+
+**Resumo:** "Não reencapar, não desconectar à mão" · "Vacina grátis: tétano, difteria, hepatite B" · "Acidente gera CAT".
+
+**Questões-alvo:** b859863e-f6bf-5880-8e30-bc0e8129a35f · 0a4e77a5-ca21-5d89-8ce9-f10b903f0fd1 · c580e434-89c5-5607-b8a2-c94e297050c8 · 92d137b0-ab40-51db-8768-6260a4136a46
+
+> ⚖️ NR-32 (Portaria MTE 485/2005 e alterações), em gov.br/trabalho-e-emprego; conferir os itens 32.2.4 (proibições e EPI) e 32.2.4.17 (vacinação) na redação vigente.
+
+---
+
+## VA-249 · Cólica renal: onde a pedra trava e para onde a dor vai
+`colica-renal-obstrucao` (slug da fila: `dor-obstrucao-urinaria-onde-quando`) · Clínica médica · 7 questões · fila nº 244
+
+1. **quadro**
+   - "Quando um cálculo desce pelo ureter e tranca a urina, vem a cólica renal: dor súbita e muito forte nas costas, de um lado, com náusea, vômito e sangue na urina."
+   - _tela:_ [cartão de lei] rim, ureter e uma pedra descendo.
+2. **tres-pontos**
+   - "O ureter tem três apertos onde a pedra costuma travar: a saída do rim, o cruzamento com os vasos ilíacos, e a entrada na bexiga, que é o ponto mais estreito."
+   - _tela:_ [linha do tempo] ureter na vertical com três estreitamentos acendendo.
+3. **irradia**
+   - "A dor acompanha a descida: começa na lombar, vai para o flanco e, quando a pedra chega perto da bexiga, irradia para a virilha e para os genitais, com vontade de urinar."
+   - _tela:_ [fluxograma] lombar → flanco → virilha, com setas no corpo.
+4. **exames**
+   - "Na investigação: exame de urina, ureia e creatinina para ver o rim, e imagem, como tomografia ou ultrassom, que mostram a pedra e a dilatação acima dela."
+   - _tela:_ [classificação em caixas] tubo de urina · sangue · imagem.
+5. **alerta**
+   - "Sinal de alerta: pedra que obstrui com febre. Urina parada infecciona, e isso é urgência para desobstruir."
+   - _tela:_ [tabela comparativa] cólica sem febre: analgesia × com febre: urgência.
+6. **pergunta**
+   - "Pergunta-relâmpago: a dor que irradia para a virilha sugere a pedra perto de onde?"
+   - _tela:_ [pergunta-relâmpago] os três pontos do ureter piscam.
+
+**Resumo:** "Dor lombar súbita + sangue na urina" · "3 pontos: saída do rim, ilíacos, entrada da bexiga" · "Pedra + febre = urgência".
+
+**Questões-alvo:** 59d81a6c-6624-5859-96d0-fffa4d6111fb · b1691e8e-0227-5463-be17-9e2cd542ea6f · b34ea8b5-75cd-5e07-acc3-364b2fd159e9 · dadead8c-9595-5460-9495-8eba7280cecf
+
+> Fonte: Sociedade Brasileira de Urologia, diretrizes de litíase urinária (portaldaurologia.org.br); sem norma do MS a conferir.
