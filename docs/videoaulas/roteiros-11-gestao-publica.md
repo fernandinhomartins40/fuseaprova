@@ -816,3 +816,265 @@ Administração, orçamento, contabilidade pública, tributário, LRF, licitaç�
 > Questões-alvo: 21c8be72-27d3-54c4-8238-c1da7a6b72a5, 3fb24763-3897-584b-b0a6-39c5248dd64e, f90ef721-35c4-5e49-9909-7dee21816c29
 > Fonte: MCASP (STN, edição vigente), Parte I (despesa orçamentária efetiva e não efetiva) e Parte II (VPD, regime de competência).
 > ⚖️ Conferir a edição do MCASP vigente antes de gravar.
+
+---
+
+## VA-431 · Amostragem em auditoria
+`tipos-amostragem-auditoria` · Auditoria · 8 questões · lote 0
+
+1. **ideia**
+   - "O auditor não confere tudo. Ele examina uma parte para concluir sobre o todo. Isso é amostragem."
+   - "Pela norma, amostragem é aplicar o procedimento em menos de cem por cento dos itens, de modo que todos tenham chance de ser escolhidos."
+   - _tela:_ **contador e percentuais**: uma grade de 100 notas fiscais; algumas acendem. Fala 2: o contador para abaixo de 100% e o selo "todos com chance".
+2. **populacao**
+   - "O conjunto completo de onde sai a amostra é a população. Cada item que pode ser sorteado é uma unidade de amostragem."
+   - _tela:_ **cartões**: a grade inteira ganha o rótulo "população"; uma nota destacada ganha "unidade de amostragem".
+3. **tipos**
+   - "São dois tipos. Na amostragem estatística, a seleção é aleatória e a teoria das probabilidades avalia o resultado, inclusive medindo o risco de amostragem."
+   - "Na não estatística, o auditor usa o próprio julgamento e não mede esse risco com probabilidade."
+   - _tela:_ **tabela comparativa** que se monta: "estatística" (aleatória, probabilidade, mede o risco) × "não estatística" (julgamento, sem medir pela probabilidade).
+4. **estratificacao**
+   - "Estratificação é dividir a população em grupos parecidos, as subpopulações. Por exemplo: notas acima de mil reais num grupo, e abaixo noutro. Assim a amostra fica mais eficiente."
+   - _tela:_ **classificação em caixas**: as notas da grade correm para duas caixas, "acima de 1.000" e "até 1.000".
+5. **risco**
+   - "Risco de amostragem é a chance de a conclusão tirada da amostra ser diferente da que se tiraria olhando tudo."
+   - _tela:_ **cartões**: lupa sobre a amostra e, ao lado, a população inteira com um ponto de interrogação.
+
+**Resumo:** "Amostragem: menos de 100%, todos com chance" · "Estatística: aleatória e probabilidade" · "Estratificar: dividir em grupos parecidos".
+
+> Questões-alvo: 08bac022-fb45-5794-8c84-1949da80d54e, 25809ac7-942c-5c83-b2b9-eef689e83ad2, 539b455a-e9bc-5868-ba41-1838be4b6ca8, 59c4e92c-2178-5433-bb7a-bcc7b3644cf4
+> Fonte: NBC TA 530, Amostragem em Auditoria (CFC), item 5 (definições): cfc.org.br, normas brasileiras de contabilidade.
+
+---
+
+## VA-432 · Os objetivos da licitação
+`objetivos-processo-licitatorio` · Licitações (Lei 14.133/2021) · 8 questões · lote 0
+
+1. **regra**
+   - "A regra é licitar. A Constituição manda que obras, serviços, compras e alienações sejam contratados por licitação pública, com igualdade entre os concorrentes, salvo os casos da lei."
+   - _tela:_ **cartão de lei**: "CF, art. 37, XXI" com "licitação pública" e "igualdade de condições" destacadas.
+2. **objetivos**
+   - "A Lei catorze mil cento e trinta e três diz que a licitação tem quatro objetivos."
+   - "Um: escolher a proposta da contratação mais vantajosa, olhando o ciclo de vida do objeto, e não só o preço do dia."
+   - "Dois: tratar todos os licitantes de forma igual, com competição justa."
+   - "Três: evitar sobrepreço, preço impossível de cumprir e superfaturamento. Quatro: incentivar a inovação e o desenvolvimento nacional sustentável."
+   - _tela:_ **classificação em caixas**: quatro caixas numeradas que acendem uma por fala, cada uma com um ícone: troféu com relógio (ciclo de vida), balança (isonomia), etiqueta de preço com alerta, broto de planta.
+3. **ciclo**
+   - "Ciclo de vida quer dizer o custo total: comprar, manter, operar e descartar. A mais barata hoje pode ser a mais cara em cinco anos."
+   - _tela:_ **linha do tempo** comparando dois equipamentos: o barato na compra que fica caro com manutenção, e o outro que se mantém barato.
+4. **armadilha**
+   - "Na prova, um objetivo falso costuma aparecer com cara de verdadeiro: favorecer empresas locais, garantir o menor preço a qualquer custo ou dispensar a competição. Nada disso é objetivo da lei."
+   - _tela:_ **tabela comparativa**: "objetivo da lei" × "parece, mas não é", com os falsos ganhando um carimbo vermelho.
+
+**Resumo:** "Proposta mais vantajosa, no ciclo de vida" · "Isonomia e competição justa" · "Sem sobrepreço, com inovação e sustentabilidade".
+
+> Questões-alvo: 51af1cb1-54d0-551a-ba16-9003b5ac24fc, 7f23f378-eb43-5f37-ad31-ed36f8184747, 2710d1f3-c78c-51c8-b355-1c44050c0726
+> Fonte: CF, art. 37, XXI; Lei 14.133/2021, art. 11 (planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm, conferido em 08/12/2026).
+> Slug da fila era `objetivos-processo-licitatorio-v-ou`, cortado no meio; trocado.
+
+---
+
+## VA-433 · Gestão de pessoas: processos, liderança e desempenho
+`gestao-pessoas` · Gestão de pessoas · 8 questões · lote 0
+
+1. **processos**
+   - "A gestão de pessoas moderna se organiza em seis processos integrados: agregar, aplicar, recompensar, desenvolver, manter e monitorar pessoas."
+   - "Agregar é trazer gente, com recrutamento e seleção. Aplicar é desenhar o cargo e avaliar o desempenho. Recompensar é remunerar e reconhecer. Desenvolver é treinar. Manter é cuidar do ambiente e da saúde. Monitorar é acompanhar com dados."
+   - _tela:_ **classificação em caixas**: hexágono com seis faces que acendem uma a uma, cada uma com o verbo e um ícone.
+2. **lideranca**
+   - "Liderança é a capacidade de influenciar as pessoas, de forma legítima, para alcançar os objetivos da organização. Não é cargo: é ação."
+   - "Por isso existe chefe que não lidera e líder sem cargo de chefia."
+   - _tela:_ **tabela comparativa**: "chefe" (posição, ordem) × "líder" (influência, engajamento). Fala 2: um crachá de chefe cai e a seta de influência continua de outra pessoa.
+3. **desempenho**
+   - "Avaliação de desempenho é a apreciação sistemática do trabalho de cada pessoa ou equipe, comparando o que foi feito com as metas e os resultados esperados."
+   - _tela:_ **fluxograma** circular: metas → acompanhamento → avaliação → feedback → novas metas.
+4. **competencias**
+   - "Na gestão por competências, competência é a soma de conhecimentos, habilidades e atitudes. O famoso CHA."
+   - "Ela ajuda a definir perfis claros e a focar o treinamento no que a organização precisa, aumentando a produtividade."
+   - _tela:_ **pirâmide e níveis** com três camadas: conhecimento (saber), habilidade (saber fazer), atitude (querer fazer). Fala 2: seta de produtividade subindo.
+
+**Resumo:** "Agregar, aplicar, recompensar, desenvolver, manter, monitorar" · "Liderança é influência, não cargo" · "Competência = CHA".
+
+> Questões-alvo: 7547eaac-1adf-5780-b75a-56fa0c251f80, 0b20fe30-0349-5039-b0f0-3fdb6b5710c7, 2c573c41-d180-5626-b9e0-32f77c24267a, 0b35cdb7-0520-5714-9607-7d7edd473491
+> Fonte: teoria de gestão de pessoas (Chiavenato, Gestão de Pessoas), sem norma legal.
+
+---
+
+## VA-434 · Equilíbrio do contrato e garantias
+`contratos-equilibrio-garantias` · Licitações (Lei 14.133/2021) · 8 questões · lote 0
+
+1. **ideia**
+   - "Quando o contrato é assinado, fica combinada uma relação entre o que o contratado entrega e o que recebe. Esse é o equilíbrio econômico-financeiro, e ele deve durar o contrato inteiro."
+   - _tela:_ **cartões**: balança com "encargos" de um lado e "pagamento" do outro, nivelada, e o selo "do início ao fim".
+2. **tres-formas**
+   - "Há três formas de manter esse equilíbrio. Reajuste: aplica o índice de correção previsto no contrato, depois de um ano."
+   - "Repactuação: para serviços contínuos com mão de obra dedicada. Recalcula os custos, por exemplo quando muda a convenção coletiva."
+   - "Revisão: quando acontece algo imprevisível, ou previsível mas de consequências incalculáveis, que desequilibra o contrato."
+   - _tela:_ **tabela comparativa** que se monta uma linha por fala: reajuste (índice, prazo de um ano), repactuação (custos de mão de obra), revisão (fato imprevisível). Cada linha tem um ícone: calendário, pessoas, raio.
+3. **garantias**
+   - "Para proteger a Administração, o edital pode exigir garantia. Quem escolhe a modalidade é o contratado: caução em dinheiro ou títulos públicos, seguro-garantia, fiança bancária ou título de capitalização."
+   - "O valor vai até cinco por cento do contrato, ou até dez, se a complexidade e os riscos justificarem."
+   - _tela:_ **classificação em caixas**: quatro caixas com as modalidades e a mão do contratado escolhendo uma. Fala 2: **contador** de 0 a 5% e, com o alerta "complexidade", até 10%.
+4. **principio**
+   - "E o princípio que mantém a disputa limpa desde o começo é a igualdade: proibido exigir marca ou detalhe desnecessário que favoreça um concorrente."
+   - _tela:_ **cartão de lei**: "Lei 14.133, art. 5º" com "igualdade" e "competitividade" destacadas.
+
+**Resumo:** "Reajuste: índice depois de um ano" · "Repactuação: custos de mão de obra" · "Garantia: até 5%, o contratado escolhe".
+
+> Questões-alvo: e0069d63-4e48-557b-b72d-12c8ea7aca0e, e66fab7d-182b-5944-834e-26ff1f0b8434, f5df6b4c-f793-53ae-81d4-19aa2f9a7bbe, db909be9-5b96-5d6d-99f0-35238a82e791
+> Fonte: Lei 14.133/2021, arts. 5º, 6º (LVIII e LIX), 96, 98 e 124, II, d (planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm).
+> Slug da fila era `licitacoes-principios-contratos-garantias`; trocado porque os princípios têm vídeo próprio (fila n 257) e as prerrogativas estão no VA-419.
+
+---
+
+## VA-435 · Contas credoras e devedoras
+`contas-credoras-passivo-pl-receitas` · Contabilidade pública · 9 questões · lote 0
+
+1. **regra**
+   - "Toda conta tem uma natureza, que é o lado onde o saldo costuma ficar. Ativo e despesa são devedores. Passivo, patrimônio líquido e receita são credores."
+   - _tela:_ **classificação em caixas**: duas caixas, "devedoras" (Ativo, despesa ou VPD) e "credoras" (Passivo, PL, receita ou VPA).
+2. **credoras**
+   - "Então são credoras: fornecedores a pagar, previdência a recolher, capital social e receita de serviços."
+   - "E são devedoras: caixa, bancos, estoque, impostos a recuperar e qualquer despesa, inclusive a de depreciação."
+   - _tela:_ **classificação em caixas**: os cartões caem na caixa "credoras" um a um; na fala 2, outra leva cai na caixa "devedoras".
+3. **redutoras**
+   - "A pegadinha são as contas redutoras. Elas ficam num grupo, mas têm a natureza contrária."
+   - "Depreciação acumulada fica no Ativo e é credora. Prejuízos acumulados ficam no patrimônio líquido e são devedores. Juros a apropriar ficam no Passivo e também são devedores."
+   - _tela:_ **tabela comparativa** que se monta: colunas "onde fica" × "natureza", com sinal de menos ao lado de cada redutora.
+4. **erro**
+   - "Se uma conta terminar o mês com saldo contrário à natureza dela, por exemplo uma conta do Ativo com saldo credor, quase sempre houve erro de lançamento."
+   - "Exemplo inventado: pagar um fornecedor e lançar o crédito na conta errada, ou registrar como despesa o que era um direito."
+   - _tela:_ **cartões**: conta do Ativo com saldo negativo piscando em vermelho e um alerta "lançamento errado". Fala 2: seta mostrando o lançamento indo para a conta trocada.
+
+**Resumo:** "Ativo e despesa: devedoras" · "Passivo, PL e receita: credoras" · "Redutora tem natureza contrária".
+
+> Questões-alvo: 0ce8811a-e9e8-5279-a92c-3a895e72b6cb, 10cf9b9a-c691-5259-9658-f273835da1f9, 17a70c51-8f3a-5ad5-a1d8-095fa5832d97, 623d83db-e904-5219-a99c-b9e18a0bea9a
+> Fonte: MCASP (STN, edição vigente), Parte IV, Plano de Contas Aplicado ao Setor Público (natureza das contas). Complementa o VA-057.
+
+---
+
+## VA-436 · Adiantamento a servidor e suprimento de fundos
+`adiantamento-servidor-enfoque-patrimonial` · Contabilidade pública · 9 questões · lote 0
+
+1. **ideia**
+   - "Às vezes a prefeitura entrega dinheiro ao servidor antes do gasto, por exemplo para uma viagem a serviço ou para pequenas compras. É o regime de adiantamento, chamado de suprimento de fundos."
+   - "Ele serve para despesas que não podem esperar o caminho normal, e precisa de empenho antes."
+   - _tela:_ **cartão de lei**: "Lei 4.320/1964, arts. 68 e 69" com "adiantamento" e "empenho prévio" destacados.
+2. **orcamentario**
+   - "No orçamento, tudo acontece na entrega do dinheiro: empenho, liquidação e pagamento."
+   - _tela:_ **fluxograma** da despesa com as três caixas acendendo juntas no dia da entrega, marcado no calendário.
+3. **patrimonial**
+   - "No patrimônio é diferente. Na entrega, o servidor ainda vai comprovar o gasto. Então surge um direito no Ativo: adiantamento a comprovar."
+   - "A despesa patrimonial, a VPD, só aparece na prestação de contas, quando se sabe quanto foi gasto de verdade."
+   - _tela:_ **linha do tempo** com dois marcos: "entrega" (Ativo: adiantamento a comprovar) e "prestação de contas" (VPD). Uma seta liga os dois.
+4. **vedacoes**
+   - "Duas proibições clássicas. Não se dá adiantamento a quem está em atraso na prestação de contas, nem a quem já é responsável por dois adiantamentos."
+   - _tela:_ **classificação em caixas**: caixa vermelha "vedado" com dois cartões: "prestação em atraso" e "já tem dois".
+5. **relampago**
+   - "Pergunta-relâmpago: o servidor gastou menos do que recebeu. O que acontece com a sobra? Ela é devolvida, e só o gasto comprovado vira VPD."
+   - _tela:_ **pergunta-relâmpago** com moedas voltando ao cofre.
+
+**Resumo:** "Orçamento: tudo na entrega do dinheiro" · "Patrimônio: Ativo na entrega, VPD na prestação" · "Vedado a quem tem dois ou está em atraso".
+
+> Questões-alvo: 272231d5-2241-556d-a895-9eb2756a245f, 768cc95b-2ce5-522c-bc23-3c4150c487cc, 95a0632d-f7fb-5bcc-946e-7d6cae8e1b14
+> Fonte: Lei 4.320/1964, arts. 65, 68 e 69 (planalto.gov.br/ccivil_03/leis/l4320.htm); MCASP (STN, edição vigente), suprimento de fundos.
+
+---
+
+## VA-437 · Internet, segurança e backup
+`internet-seguranca-backup` · Noções de informática · 7 questões · lote 0
+
+1. **internet**
+   - "Duas ferramentas que se confundem. O navegador é o programa que abre os sites, como Chrome, Edge e Firefox. O buscador é o site que procura informação, como Google, Bing e DuckDuckGo."
+   - _tela:_ **tabela comparativa** que se monta: "navegador" (programa, abre sites) × "buscador" (site, procura informação).
+2. **mfa**
+   - "Senha sozinha é pouco. A autenticação multifator pede dois ou mais fatores independentes: algo que você sabe, como a senha, algo que você tem, como o celular, e algo que você é, como a digital."
+   - _tela:_ **classificação em caixas**: três caixas, "sei", "tenho", "sou", com senha, celular e digital. Um cadeado só abre quando duas acendem.
+3. **certificado**
+   - "O certificado digital é a identidade eletrônica de pessoas e empresas. Ele garante quem assinou e que o documento não foi alterado, e tem validade jurídica."
+   - _tela:_ **cartão de lei**: documento com selo de assinatura digital e os rótulos "autenticidade" e "integridade"; rodapé "ICP-Brasil, MP 2.200-2/2001".
+4. **backup**
+   - "Backup é a cópia de segurança. Completo copia tudo. Incremental copia só o que mudou desde o último backup de qualquer tipo. Diferencial copia o que mudou desde o último completo."
+   - "Boa prática: três cópias, em dois tipos de mídia, e uma fora do local."
+   - _tela:_ **linha do tempo** de uma semana: domingo completo; nos outros dias, blocos pequenos (incremental) e blocos crescentes (diferencial). Fala 2: **contador** 3 · 2 · 1.
+
+**Resumo:** "Navegador abre, buscador procura" · "Multifator: dois ou mais fatores" · "Incremental: desde o último backup".
+
+> Questões-alvo: f0a0e117-c28c-581f-907f-63b0053735cc, f6a8a825-4d99-5d83-9849-ba79a20c4950, fab0618d-cb8f-5953-8e6c-072d5be7e26d, fe91a23d-e417-5f24-b434-5024332c35bf
+> Fonte: MP 2.200-2/2001, art. 1º e art. 10, § 1º (planalto.gov.br/ccivil_03/mpv/antigas_2001/2200-2.htm); demais itens são conteúdo técnico.
+
+---
+
+## VA-438 · Classificação decimal de Dewey
+`classificacao-decimal-bibliotecas` · Arquivologia · 7 questões · lote 0
+
+1. **quem**
+   - "O método decimal usado em bibliotecas do mundo inteiro foi criado pelo bibliotecário americano Melvil Dewey, em mil oitocentos e setenta e seis."
+   - _tela:_ **linha do tempo** com o marco 1876 e um cartão "Melvil Dewey, bibliotecário"; o nome é soletrado devagar.
+2. **como**
+   - "A ideia é dividir todo o conhecimento em dez grandes classes, numeradas de zero a novecentos. Cada classe se divide em dez, e assim por diante."
+   - "Por exemplo, a classe trezentos é das ciências sociais, e a quinhentos, das ciências naturais e da matemática."
+   - "Quanto mais algarismos depois do ponto, mais específico o assunto. É por isso que se chama decimal."
+   - _tela:_ **pirâmide e níveis**: uma estante com dez prateleiras numeradas 000, 100, 200 até 900; uma delas se abre em dez subdivisões. Fala 2: as prateleiras 300 e 500 acendem. Fala 3: o número 500 vira 510, depois 516, depois 516.3, e a prateleira fica mais estreita.
+3. **arquivo**
+   - "Nos arquivos, o método decimal segue a mesma lógica: os assuntos são divididos em dez classes, e cada uma em subclasses. É um método por assunto e indireto, porque precisa de índice."
+   - _tela:_ **tabela comparativa**: "biblioteca" (livros por assunto) × "arquivo" (documentos por assunto), com a lupa "precisa de índice".
+4. **armadilha**
+   - "A prova costuma pôr nomes famosos de outras áreas para confundir: escritores, economistas e teóricos da administração. Quem criou a classificação decimal foi Dewey."
+   - _tela:_ **classificação em caixas**: retratos genéricos com rótulos de área (literatura, economia, administração) indo para "outra área", e Dewey ficando sozinho na caixa "biblioteca".
+
+**Resumo:** "Criador: Melvil Dewey, 1876" · "Dez classes, de zero a novecentos" · "No arquivo: por assunto, com índice".
+
+> Questões-alvo: 1720d20f-dc48-5a5c-9c53-410bd8665778, 64a96af2-365d-57a7-8cff-b4c806b3e334, 74d7da17-9092-56e7-8610-f62c91a0db53, 9d9bc4a8-6dbc-5945-8ef9-563a7cc771e8
+> Fonte: OCLC, Dewey Decimal Classification, histórico (oclc.org/dewey); método decimal em arquivos conforme a doutrina arquivística. Sem norma legal.
+
+---
+
+## VA-439 · Como o auditor obtém evidência
+`procedimentos-para-obter-evidencia-auditoria` · Auditoria · 7 questões · lote 0
+
+1. **ideia**
+   - "O auditor só dá opinião com base em evidência suficiente e apropriada. Para conseguir essa evidência, ele usa procedimentos definidos na norma."
+   - _tela:_ **cartão de lei**: "NBC TA 500, Evidência de Auditoria" com "suficiente" e "apropriada" destacadas.
+2. **procedimentos**
+   - "Inspeção: examinar documentos ou registros, em papel ou digitais, ou examinar fisicamente um bem."
+   - "Observação: ver um processo sendo feito por outros, como a contagem do estoque."
+   - "Confirmação externa: uma resposta escrita de um terceiro direto ao auditor, como o banco confirmando o saldo."
+   - _tela:_ **classificação em caixas**: três caixas que acendem uma por fala, com lupa sobre papel, olho e envelope chegando de fora.
+3. **mais**
+   - "Recálculo: refazer as contas para ver se estão certas. Reexecução: refazer de forma independente um controle da entidade."
+   - "Procedimentos analíticos: comparar números e relações para achar o que destoa. E indagação: perguntar a pessoas de dentro ou de fora."
+   - _tela:_ **classificação em caixas**: mais quatro caixas, com calculadora, engrenagem refeita, gráfico com ponto fora da curva e balão de pergunta.
+4. **macete**
+   - "Macete: veja o verbo. Examinou o documento: inspeção. Viu acontecer: observação. Terceiro respondeu por escrito: confirmação externa."
+   - "E lembre: evidência que vem de fora, direto ao auditor, costuma valer mais que a fornecida pela própria entidade."
+   - _tela:_ **tabela comparativa** final: "verbo" × "procedimento", que se monta linha a linha. Fala 2: **pirâmide e níveis** de confiabilidade, com "terceiro independente" no topo.
+
+**Resumo:** "Inspeção: examinar documento ou bem" · "Observação: ver o processo" · "Confirmação externa: resposta de terceiro".
+
+> Questões-alvo: 28bee017-9536-5272-9935-126497863fbd, 2a0194f0-f353-58c7-b7e3-b56592fe664a, 3f8cf15f-726d-5b7e-94b4-4ab928746228, 82548454-40d9-5659-af13-1d15a1a2cfbe
+> Fonte: NBC TA 500 (R1), Evidência de Auditoria (CFC), itens A14 a A25; NBC TA 505, Confirmações Externas: cfc.org.br.
+
+---
+
+## VA-440 · Receita de serviço e imposto sobre ela
+`receita-servico-com-imposto-retido` · Contabilidade geral · 7 questões · lote 0
+
+1. **competencia**
+   - "Pelo regime de competência, a receita é registrada quando o serviço é prestado, e não quando o dinheiro entra."
+   - _tela:_ **linha do tempo**: "serviço prestado e nota emitida" em janeiro com o selo "receita"; "recebimento" em fevereiro sem selo.
+2. **prazo**
+   - "Exemplo com números inventados: serviço de quarenta mil reais, para receber em trinta dias. No Ativo entra quarenta mil a receber, e a receita é de quarenta mil."
+   - "Se o imposto sobre o serviço é de três por cento, a pagar no mês seguinte, nasce uma despesa tributária de mil e duzentos e uma dívida, no Passivo, do mesmo valor."
+   - _tela:_ **contador e percentuais**: Ativo sobe 40.000; na fala 2, a conta 40.000 × 3% = 1.200 aparece e o Passivo sobe 1.200.
+3. **retido**
+   - "E se o imposto for retido na fonte? Aí quem contratou desconta o imposto e paga ao governo. O prestador recebe o valor líquido, e o imposto não vira dívida dele."
+   - _tela:_ **fluxograma**: tomador → paga o líquido ao prestador; a parte retida desvia para o cofre do governo.
+4. **dre**
+   - "Na demonstração do resultado, da receita bruta se tiram os impostos sobre ela e chega-se à receita líquida. Menos o custo do serviço prestado, dá o lucro bruto. Só depois entram as despesas operacionais e financeiras."
+   - _tela:_ **pirâmide e níveis** invertida: receita bruta → (−) impostos → receita líquida → (−) custo → lucro bruto → (−) despesas → resultado. Cada degrau entra com a fala.
+
+**Resumo:** "Receita no serviço prestado, não no recebimento" · "Imposto a recolher é Passivo" · "Lucro bruto: receita líquida menos custo".
+
+> Questões-alvo: 506dfd1c-75a8-5c20-a8dd-1a3bffb7ded4, 51c14053-23ee-53de-ad4c-6bde484f3a91
+> Fonte: NBC TG 47 (receita de contrato com cliente) e Lei 6.404/1976, art. 187 (estrutura da DRE): planalto.gov.br/ccivil_03/leis/l6404consol.htm
