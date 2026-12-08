@@ -3408,3 +3408,341 @@ Odontologia clínica · 5 questões · fila nº 1036
 **Questões-alvo:** 2fc6edcb-e88c-598e-abd7-bf3f37dccbf3 · 3ce442c8-7d48-59c1-9bd0-69ac34b490bc · 468d5ea1-0805-5899-aef6-073bacf2cc6d
 
 > Fonte: Anusavice, *Phillips: Materiais Dentários* (hidrocoloides); Malamed, *Manual de anestesia local* (articaína); Anvisa, *Serviços odontológicos: prevenção e controle de riscos* (equipamentos). Tema técnico.
+
+---
+
+## VA-1101 · Viremia, incubação e período de transmissibilidade
+`viremia-periodo-transmissibilidade`
+<!-- fila n=1042 -->
+Doenças transmissíveis · 5 questões · fila nº 1042
+
+1. **periodos**
+   - "Toda infecção tem uma linha do tempo. Três períodos caem muito: incubação, transmissibilidade e, nas doenças com vetor, os ciclos intrínseco e extrínseco."
+   - _tela:_ [linha do tempo] régua com três faixas sobrepostas.
+2. **incubacao**
+   - "Incubação é o tempo entre pegar o agente e aparecer o primeiro sintoma."
+   - _tela:_ [linha do tempo] faixa do contágio até o termômetro acender.
+3. **transmissibilidade**
+   - "Período de transmissibilidade é o intervalo em que a pessoa elimina o agente e pode passar a doença. Ele não coincide com os sintomas: às vezes começa antes e termina depois."
+   - _tela:_ [linha do tempo] faixa vermelha começando um pouco antes da febre.
+4. **viremia**
+   - "Viremia é a presença do vírus no sangue. Na dengue, é ela que permite ao mosquito se infectar: dura mais ou menos de um dia antes da febre até o sexto dia de doença."
+   - _tela:_ [contador] gotas de sangue com vírus, contadas de −1 a 6 dias.
+5. **ciclos**
+   - "O ciclo intrínseco acontece no ser humano. O extrínseco, dentro do mosquito: o tempo até o vírus chegar à saliva, cerca de 8 a 12 dias. Só então o mosquito transmite."
+   - _tela:_ [tabela comparativa] pessoa × mosquito, cada um com seu relógio.
+6. **hiv**
+   - "Nem toda doença tem vetor. O HIV passa por sangue, sêmen, secreção vaginal e leite materno, inclusive da mãe para o bebê, e não por picada de inseto."
+   - _tela:_ [classificação em caixas] gota de sangue, seringa e mamadeira; um mosquito riscado.
+7. **pergunta**
+   - "Pergunta-relâmpago: uma pessoa com dengue no oitavo dia ainda infecta o mosquito?"
+   - _tela:_ [pergunta-relâmpago] a régua para no dia 8, fora da faixa.
+
+**Resumo:** "Incubação: até o sintoma" · "Transmissibilidade: quando passa adiante" · "Dengue: viremia de −1 a 6 dias; 8 a 12 dias no mosquito".
+
+**Questões-alvo:** 11618ac2-317c-52a4-97f0-2d3bc4948958 · 1e8a3874-3fb7-52ac-ad38-a46e5dadd686 · dbacb5b7-c601-5aca-ba70-7f7929930754
+
+> Fonte: MS, *Guia de Vigilância em Saúde*, 6ª ed., capítulo de dengue, chikungunya e Zika (gov.br/saude); glossário do mesmo guia. ⚖️ Conferir no guia vigente os dias de viremia e do período extrínseco.
+
+---
+
+## VA-1102 · Código de Ética do Médico-Veterinário
+`codigo-etica-medico-veterinario-principios-fundamentais`
+<!-- fila n=1047 -->
+Medicina veterinária · 9 questões · fila nº 1047
+
+1. **qual**
+   - "O Código de Ética do Médico-Veterinário em vigor é o da Resolução CFMV 1.138, de dezembro de 2016. Ele substituiu o código de 2002."
+   - _tela:_ [linha do tempo] 722/2002 apagada → 1.138/2016 acesa.
+2. **principios**
+   - "Os princípios fundamentais falam de saúde animal, saúde pública e ambiente: o veterinário serve aos animais, às pessoas e à sociedade, com ciência, dignidade e bem-estar animal."
+   - _tela:_ [classificação em caixas] três círculos se cruzando: animal, pessoa, ambiente.
+3. **exame**
+   - "Ele não emite atestado, laudo ou parecer sobre um animal que não examinou, nem prescreve sem avaliar."
+   - _tela:_ [cartão de lei] laudo em branco com um selo "sem exame, não".
+4. **imagem**
+   - "Para divulgar foto ou vídeo de um paciente, precisa de autorização do tutor. Finalidade educativa não dispensa a autorização."
+   - _tela:_ [fluxograma] celular com foto do animal → assinatura do tutor → publicação.
+5. **publicidade**
+   - "Na publicidade pode: informar horários, serviços e título de especialista reconhecido. Não pode: prometer resultado, comparar-se com colegas ou depreciá-los."
+   - _tela:_ [tabela comparativa] anúncio permitido × anúncio vedado.
+6. **pergunta**
+   - "Pergunta-relâmpago: um anúncio que diz 'cura garantida' é permitido pelo código?"
+   - _tela:_ [pergunta-relâmpago] o anúncio vedado pisca.
+
+**Resumo:** "Código atual: Resolução CFMV 1.138/2016" · "Sem exame, sem laudo" · "Imagem só com autorização" · "Sem promessa nem comparação".
+
+**Questões-alvo:** d71ec79d-a527-5c95-877a-b4c3bfb60463 · 89cd75a7-a181-572c-8f11-1a7a7a6dc42e · dcda8887-2d4b-5855-aec6-827fe731febd
+
+> Fonte: Resolução CFMV 1.138/2016, que revogou a 722/2002 (manual.cfmv.gov.br); vigência a partir de 2017. ⚖️ Conferir na íntegra a redação dos artigos de publicidade e de uso de imagem.
+
+---
+
+## VA-1103 · Anestésicos locais: início, potência, duração e toxicidade
+`duracao-anestesicos-locais`
+<!-- fila n=1050 -->
+Farmacologia · 9 questões · fila nº 1050
+
+1. **tres**
+   - "Três propriedades explicam quase tudo de um anestésico local: o pKa, a lipossolubilidade e a ligação a proteínas."
+   - _tela:_ [classificação em caixas] três botões: pKa, gordura, proteína.
+2. **pka**
+   - "O pKa decide o início. Quanto mais perto do pH do corpo, mais moléculas atravessam a membrana do nervo, e mais rápido começa. pKa alto, início mais lento."
+   - _tela:_ [contador] cronômetro de início ligado a uma régua de pKa.
+3. **gordura**
+   - "A lipossolubilidade decide a potência: quanto mais lipossolúvel, mais potente. A ligação a proteínas decide a duração: quanto mais ligado, mais dura."
+   - _tela:_ [tabela comparativa] lipossolubilidade → potência × ligação proteica → duração.
+4. **vaso**
+   - "Quase todo anestésico dilata os vasos, o que aumenta a absorção para o sangue e encurta o efeito. Por isso se associa um vasoconstritor, que prolonga a anestesia e reduz a toxicidade."
+   - _tela:_ [fluxograma] vaso dilatado drenando o anestésico × vaso contraído segurando no lugar.
+5. **toxico**
+   - "Sinais iniciais de toxicidade: gosto metálico, zumbido, tontura, formigamento em volta da boca. Costumam vir de injeção dentro do vaso ou dose alta. Por isso: aspirar antes de injetar e injetar devagar."
+   - _tela:_ [classificação em caixas] ícones de língua, ouvido e tontura acendendo em sequência.
+6. **gestante**
+   - "Na gestante, a lidocaína a 2% com epinefrina é considerada segura. A felipressina deve ser evitada, por poder estimular contração do útero."
+   - _tela:_ [tabela comparativa] lidocaína com epinefrina ✓ × felipressina ✗ para gestante.
+7. **pergunta**
+   - "Pergunta-relâmpago: zumbido logo após a injeção sugere alergia ou toxicidade?"
+   - _tela:_ [pergunta-relâmpago] o ícone do ouvido pisca.
+
+**Resumo:** "pKa: início · lipossolubilidade: potência · proteína: duração" · "Vasoconstritor prolonga" · "Gosto metálico e zumbido: toxicidade".
+
+**Questões-alvo:** a66fc7d9-986a-5edb-8d09-efecbcdb683b · 035cbeea-12cf-5cbb-a1f7-ad5cf25344fd · 28bf30e4-f00a-5f14-8e69-b7d9d9075f66
+
+> Fonte: Malamed, *Manual de anestesia local*, 7ª ed.; Andrade, *Terapêutica medicamentosa em odontologia*. Tema farmacológico, sem norma oficial.
+
+---
+
+## VA-1104 · Gesso e alginato: proporção, ordem e espatulação
+`gesso-odontologico-manipulacao-proporcao-agua-po`
+<!-- fila n=1051 -->
+Odontologia clínica · 9 questões · fila nº 1051
+
+1. **proporcao**
+   - "No gesso e no alginato, a proporção de água e pó muda o resultado. Água a mais deixa o gesso fraco e poroso; a menos, difícil de vazar."
+   - _tela:_ [tabela comparativa] modelo firme × modelo esfarelando com água demais.
+2. **medir**
+   - "Gesso se mede assim: pó pesado em gramas, água em mililitros, como o fabricante manda. No gral, primeiro a água, depois o pó, para molhar todo o pó sem formar grumos."
+   - _tela:_ [fluxograma] balança → proveta → água no gral → pó caindo devagar.
+3. **espatular**
+   - "Espatula-se no tempo indicado, sem bater ar, e vibra-se o gral para soltar bolhas. O gesso certo ainda tem brilho na superfície; quando o brilho some, ele já está tomando presa."
+   - _tela:_ [contador] cronômetro e uma superfície brilhante perdendo o brilho.
+4. **alginato**
+   - "No alginato, agite o pote antes para soltar o pó. Encha o medidor com sobra e passe a espátula para tirar o excesso, sem compactar."
+   - _tela:_ [fluxograma] pote sendo chacoalhado → medidor raso, nivelado.
+5. **temperatura**
+   - "A temperatura da água muda o tempo de presa do alginato: água mais quente, presa mais rápida; mais fria, mais tempo de trabalho."
+   - _tela:_ [contador] dois termômetros com relógios de tamanhos diferentes.
+6. **bolhas**
+   - "Espatular bem, pressionando a massa contra a parede do gral, evita bolhas que estragam o molde."
+   - _tela:_ [classificação em caixas] massa lisa × massa cheia de bolhas.
+7. **pergunta**
+   - "Pergunta-relâmpago: pôr mais água no gesso para ficar mais fácil de vazar deixa o modelo mais forte ou mais fraco?"
+   - _tela:_ [pergunta-relâmpago] o modelo esfarelando pisca.
+
+**Resumo:** "Proporção manda no resultado" · "Gesso: água primeiro, depois o pó" · "Água quente acelera o alginato".
+
+**Questões-alvo:** be684b90-4052-5b4f-b39e-965d92015473 · 3237b9ab-622c-56f2-a7e9-e3ee7a66e326 · 37c5ec03-6426-5aab-bac3-f0af919ba0d3
+
+> Fonte: Anusavice, *Phillips: Materiais Dentários*, capítulos de gesso e hidrocoloides; instruções dos fabricantes. Tema técnico.
+
+---
+
+## VA-1105 · Incidências radiográficas com nome de autor: onde é cada uma
+`incidencias-nomeadas-autores-regiao-cada`
+<!-- fila n=1052 -->
+Radiologia e proteção radiológica · 9 questões · fila nº 1052
+
+1. **nomes**
+   - "Em radiologia, muitas incidências levam o nome de quem as descreveu. A prova pergunta a região. O jeito é agrupar por parte do corpo."
+   - _tela:_ [mapa animado] silhueta do corpo com etiquetas ainda vazias.
+2. **torax**
+   - "No tórax: Laurell, ou Hjelm-Laurell, é o paciente deitado de lado com raio horizontal. Serve para ver líquido na pleura escorrendo, o derrame pleural."
+   - _tela:_ [mapa animado] paciente de lado e o líquido descendo no pulmão.
+3. **cranio**
+   - "No crânio e na face: Waters, para os seios maxilares; Caldwell, para os frontais; Towne, para o occipital; Hirtz, para a base do crânio."
+   - _tela:_ [mapa animado] crânio com quatro pontos acendendo.
+4. **joelho**
+   - "No joelho: Merchant, axial da patela; Rosenberg, em pé com o joelho dobrado, para ver o espaço da articulação com carga."
+   - _tela:_ [mapa animado] joelho com dois pontos.
+5. **membros**
+   - "No tornozelo: Mortise, a incidência de frente com rotação interna para abrir a pinça do tornozelo. Nas mãos: Norgaard, a posição de 'apanhador de bola', para artrite."
+   - _tela:_ [mapa animado] tornozelo e mãos em concha acendendo.
+6. **pergunta**
+   - "Pergunta-relâmpago: a incidência de Mortise mostra qual articulação?"
+   - _tela:_ [pergunta-relâmpago] o corpo pisca em três regiões.
+
+**Resumo:** "Laurell: derrame pleural" · "Waters, Caldwell, Towne, Hirtz: crânio" · "Merchant e Rosenberg: joelho" · "Mortise: tornozelo · Norgaard: mãos".
+
+**Questões-alvo:** 36e56cae-c109-5902-bc5c-ca36b91661af · c03b48e8-b47b-59c0-aa84-20b9518d7ac3 · d2c8f3f3-4d05-53d1-a7ff-ffacef6a9681
+
+> Fonte: Bontrager e Lampignano, *Tratado de posicionamento radiográfico e anatomia associada*. Tema técnico, sem norma oficial.
+
+---
+
+## VA-1106 · Abate de bovinos: inspeção ante mortem e julgamento da carcaça
+`inspecao-ante-mortem-bovinos-regras-abate`
+<!-- fila n=1053 -->
+Medicina veterinária · 9 questões · fila nº 1053
+
+1. **duas**
+   - "A inspeção no abate tem dois momentos: ante mortem, com o animal vivo no curral, e post mortem, na carcaça e nos órgãos."
+   - _tela:_ [linha do tempo] curral → linha de abate, com uma lupa em cada ponto.
+2. **ante**
+   - "No ante mortem, o veterinário oficial examina os lotes em descanso, confere documentos e separa quem tem sinais suspeitos para o curral de observação."
+   - _tela:_ [mapa animado] currais com um animal sendo desviado para um curral separado.
+3. **suspeitos**
+   - "Doença não contagiosa isolada pode levar a abate em separado, com julgamento depois. Suspeita de doença infectocontagiosa grave leva a medidas de isolamento e comunicação ao serviço oficial."
+   - _tela:_ [fluxograma] animal suspeito → duas setas: "abate separado" e "isolar e comunicar".
+4. **julgamento**
+   - "No post mortem, a carcaça tem três destinos possíveis: liberação, aproveitamento condicional, por frio, calor ou salga, ou condenação."
+   - _tela:_ [classificação em caixas] três caixas: verde, amarela, vermelha.
+5. **generalizado**
+   - "Quadro generalizado, como caquexia e abscessos espalhados por vários órgãos, leva à condenação. Lesão localizada pode permitir retirar a parte e aproveitar o resto."
+   - _tela:_ [tabela comparativa] carcaça com uma lesão × carcaça com várias.
+6. **cisticerco**
+   - "Na cisticercose, o destino depende de quantos cistos e se estão vivos: casos leves podem ir para o aproveitamento condicional pelo frio."
+   - _tela:_ [classificação em caixas] cisto na carne indo para a câmara fria.
+7. **pergunta**
+   - "Pergunta-relâmpago: o tratamento pelo frio é condenação ou aproveitamento condicional?"
+   - _tela:_ [pergunta-relâmpago] a caixa amarela pisca.
+
+**Resumo:** "Ante mortem: animal vivo, curral de observação" · "Post mortem: liberação, condicional, condenação" · "Generalizado condena".
+
+**Questões-alvo:** a7c4d41d-81c1-55c5-b635-47ccf926c855 · 0c5d074d-5eac-5e51-8bba-2f038e825a20 · 2b3c3bd2-9362-5514-969d-bc2de9102814
+
+> Fonte: RIISPOA, Decreto 9.013/2017, com as alterações do Decreto 10.468/2020 (planalto.gov.br), seções de inspeção ante mortem e post mortem. ⚖️ Conferir no texto atualizado os critérios de cisticercose e os prazos de descanso antes de pôr números na tela.
+
+---
+
+## VA-1107 · Farmacocinética × farmacodinâmica, e o caso do recém-nascido
+`interacao-farmacocinetica-x-farmacodinamica`
+<!-- fila n=1054 -->
+Farmacologia · 9 questões · fila nº 1054
+
+1. **diferenca**
+   - "Farmacocinética é o que o corpo faz com o remédio: absorve, distribui, metaboliza e elimina. Farmacodinâmica é o que o remédio faz com o corpo: onde age e qual efeito produz."
+   - _tela:_ [tabela comparativa] corpo → remédio × remédio → corpo.
+2. **interacao**
+   - "Interação farmacocinética muda a quantidade do remédio: um diminui a absorção do outro, ou acelera ou trava o metabolismo. Interação farmacodinâmica muda o efeito: dois somam ou se anulam no mesmo alvo."
+   - _tela:_ [classificação em caixas] caixa "quantidade" com fígado e intestino × caixa "efeito" com um receptor.
+3. **metabolismo**
+   - "No metabolismo, remédio muito lipossolúvel precisa ser transformado para sair pela urina. O efeito de primeira passagem acontece antes de chegar à circulação geral, no intestino e no fígado."
+   - _tela:_ [fluxograma] comprimido → intestino → fígado → circulação, com parte do remédio sumindo no caminho.
+4. **acetilacao**
+   - "A acetilação, uma reação de fase 2, varia com a genética: há acetiladores rápidos e lentos, e isso muda a dose e o risco de efeito tóxico."
+   - _tela:_ [tabela comparativa] coelho × tartaruga, com níveis de remédio diferentes.
+5. **neonato**
+   - "No recém-nascido tudo muda: os rins filtram menos, o estômago é menos ácido, há menos proteína no sangue para segurar o remédio e a barreira do cérebro é mais permeável. Por isso a dose é ajustada com cuidado."
+   - _tela:_ [classificação em caixas] bebê com quatro ícones: rim pequeno, estômago, gota de sangue, cérebro com porta aberta.
+6. **pergunta**
+   - "Pergunta-relâmpago: dois remédios que se anulam no mesmo receptor fazem interação cinética ou dinâmica?"
+   - _tela:_ [pergunta-relâmpago] as duas caixas piscam.
+
+**Resumo:** "Cinética: o corpo age sobre o remédio" · "Dinâmica: o remédio age sobre o corpo" · "Neonato: rim imaturo, menos proteína, barreira permeável".
+
+**Questões-alvo:** 3ec51abb-f74a-52b9-a6a9-0af04b315aef · 5bffc9d5-b6cd-5032-bebe-8b4e98ed7d4a · 18ac847d-dbe6-5395-9165-dc1bb054e5ce
+
+> Fonte: Goodman & Gilman, *As bases farmacológicas da terapêutica*; *Formulário Terapêutico Nacional* (MS), seção de uso em neonatos. Tema farmacológico.
+
+---
+
+## VA-1108 · Notação FDI: numerar dentes permanentes e de leite
+`notacao-fdi-dentes-deciduos`
+<!-- fila n=1056 -->
+Odontologia clínica · 9 questões · fila nº 1056
+
+1. **dois**
+   - "Na notação da FDI, cada dente tem dois números. O primeiro diz o quadrante; o segundo, o dente."
+   - _tela:_ [classificação em caixas] número de dois dígitos se separando: quadrante | dente.
+2. **quadrantes**
+   - "Olhando o paciente de frente: 1 é superior direito, 2 superior esquerdo, 3 inferior esquerdo e 4 inferior direito. É o sentido horário, começando em cima à direita do paciente."
+   - _tela:_ [mapa animado] arcada dividida em quatro, com uma seta girando no sentido horário.
+3. **deciduos**
+   - "Para os dentes de leite, os quadrantes viram 5, 6, 7 e 8, na mesma ordem."
+   - _tela:_ [mapa animado] os números 1–4 se transformam em 5–8.
+4. **dente**
+   - "O segundo número conta do meio para trás. Nos permanentes, de 1, incisivo central, a 8, terceiro molar. Nos de leite, só até 5, o segundo molar decíduo."
+   - _tela:_ [contador] dentes acendendo do centro para trás com os números.
+5. **exemplo**
+   - "Exemplo: 21 é o incisivo central superior esquerdo permanente. 84 é o primeiro molar inferior direito de leite."
+   - _tela:_ [cartão de lei] dois cartões com o número e o dente destacado na arcada.
+6. **diferencas**
+   - "E como reconhecer o de leite? É menor, mais branco, tem esmalte mais fino, colo mais estreito e bossa cervical saliente, e raízes que vão sendo reabsorvidas."
+   - _tela:_ [tabela comparativa] decíduo × permanente com setas nas diferenças.
+7. **pergunta**
+   - "Pergunta-relâmpago: o número 55 é de dente permanente ou de leite?"
+   - _tela:_ [pergunta-relâmpago] o número 55 pisca na arcada.
+
+**Resumo:** "1º dígito: quadrante (1–4 permanentes, 5–8 decíduos)" · "2º dígito: dente (1–8 ou 1–5)" · "Decíduo: colo estreito, bossa saliente".
+
+**Questões-alvo:** bfd6deca-952e-5c66-b39e-15a0ed059302 · 6cdab1fe-fb2f-58e1-ad46-6839a3f86c43 · 0e6e2340-b79e-54f4-89de-6b27b7e7fcf4
+
+> Fonte: FDI World Dental Federation, sistema de dois dígitos (ISO 3950); Madeira, *Anatomia do dente*. Os exemplos do roteiro não repetem os das questões.
+
+---
+
+## VA-1109 · Recordatório de 24 horas: vantagens e limitações
+`recordatorio-24-horas-vantagens-limitacoes`
+<!-- fila n=1073 -->
+Nutrição clínica · 9 questões · fila nº 1073
+
+1. **inqueritos**
+   - "Para saber o que alguém come, há vários inquéritos alimentares. Eles olham a dieta atual, de um dia, ou a habitual, de um período."
+   - _tela:_ [tabela comparativa] dieta atual × dieta habitual: um dia × um calendário.
+2. **quais**
+   - "Dieta atual: recordatório de 24 horas e registro alimentar. Dieta habitual: questionário de frequência alimentar e história alimentar."
+   - _tela:_ [classificação em caixas] quatro fichas caindo nas duas colunas.
+3. **r24**
+   - "No recordatório de 24 horas, o entrevistador pergunta tudo o que a pessoa comeu e bebeu no dia anterior, com quantidades. É retrospectivo: depende da memória."
+   - _tela:_ [fluxograma] balão de pensamento voltando ao dia anterior, com pratos aparecendo.
+4. **vantagens**
+   - "Vantagens: rápido, barato, serve para quem não sabe ler, e não muda o que a pessoa come, porque ela conta depois."
+   - _tela:_ [classificação em caixas] quatro selos verdes.
+5. **limitacoes**
+   - "Limitações: um dia só não representa o hábito; a pessoa esquece ou erra a porção; e o resultado depende muito do entrevistador. Para estimar o hábito, aplicam-se vários, em dias diferentes."
+   - _tela:_ [classificação em caixas] três selos amarelos e um calendário com vários dias marcados.
+6. **erros**
+   - "Erros de medida vêm de vários lados: entrevistador, porção, receita e modo de preparo. Fritar ou cozinhar muda a conta."
+   - _tela:_ [contador] mesma batata cozida e frita com calorias diferentes.
+7. **pergunta**
+   - "Pergunta-relâmpago: um único recordatório de 24 horas mostra a dieta habitual?"
+   - _tela:_ [pergunta-relâmpago] o calendário de um dia pisca.
+
+**Resumo:** "Atual: R24h e registro · habitual: QFA e história" · "R24h: rápido, barato, depende da memória" · "Um dia não é hábito".
+
+**Questões-alvo:** 1c1ee90a-049c-51c4-a12b-40345153f6c4 · 4e08e7fe-db38-5f3e-bb73-35a18a13f5c2 · ef6cab8c-0be5-5252-9147-c34c3dbeef49
+
+> Fonte: Fisberg et al., *Inquéritos alimentares: métodos e bases científicas*; MS, *Guia para avaliação do consumo alimentar* / marcadores do SISVAN. Tema técnico.
+
+---
+
+## VA-1110 · Ácido peracético e álcool: ação e compatibilidade
+`acido-peracetico-acao-compatibilidade`
+<!-- fila n=1076 -->
+Biossegurança e central de material e esterilização · 8 questões · fila nº 1076
+
+1. **peracetico**
+   - "O ácido peracético é um desinfetante de alto nível, e em certas condições esterilizante. Mata bactérias, vírus, fungos, micobactérias e até esporos."
+   - _tela:_ [pirâmide] degrau do alto nível com o frasco e cinco micróbios riscados.
+2. **organica**
+   - "Uma vantagem: continua agindo mesmo com um pouco de matéria orgânica. E se decompõe em ácido acético, água e oxigênio, sem resíduo tóxico. Tem cheiro de vinagre."
+   - _tela:_ [fluxograma] molécula se desmontando em três produtos simples.
+3. **cuidados**
+   - "Os cuidados: é corrosivo para alguns metais, como cobre, latão e aço comum. As formulações para artigos usam inibidor de corrosão. E depois de diluído, perde estabilidade com o tempo."
+   - _tela:_ [tabela comparativa] instrumento de aço inox ✓ × peça de latão manchada.
+4. **alcool**
+   - "O álcool a 70% é diferente: é de nível intermediário. Mata bactérias, inclusive a da tuberculose, fungos e muitos vírus, mas não mata esporos."
+   - _tela:_ [pirâmide] degrau do meio com o frasco de álcool e um esporo intacto.
+5. **alcool-cuidado**
+   - "Ele age rápido e é fácil de usar, mas evapora, é inativado por sujeira e resseca plásticos e borrachas. Primeiro limpa, depois aplica."
+   - _tela:_ [fluxograma] pano limpando → álcool friccionado.
+6. **pergunta**
+   - "Pergunta-relâmpago: qual dos dois mata esporos: álcool 70% ou ácido peracético?"
+   - _tela:_ [pergunta-relâmpago] os dois frascos piscam.
+
+**Resumo:** "Ácido peracético: alto nível, esporicida, corrói alguns metais" · "Álcool 70%: nível intermediário, não esporicida".
+
+**Questões-alvo:** df21a643-895a-5e36-99b0-3ad33751a2a7 · 01ac820b-45a2-5dbc-9cbe-55d97ca89764 · 0bb643c1-c327-56b9-ab18-a39e378da58e
+
+> Fonte: Anvisa, *Serviços odontológicos: prevenção e controle de riscos*, 2006, quadro de germicidas; RDC Anvisa 35/2010 (saneantes para artigos semicríticos). ⚖️ Conferir se a RDC 35/2010 segue vigente.
