@@ -2027,3 +2027,257 @@ Itens da fila `docs/plano-conteudo/fila-videos.json` com área "Saúde" e tipo `
 **Questões-alvo:** 3a9dbf84-af55-5247-aa34-a44465096693 · 2a493fdf-6376-5f5f-a149-fe3302f6d688 · f71edc54-9929-5aec-8c34-3c5adeebd8c2 · c664dacd-89e4-5e6d-a6e2-09290d543592 · 103c0abb-8df7-5232-8097-37ec33b9f507 · e79a6ac1-1a59-5b66-b51a-c710038a8ce3
 
 > Fonte: MS, *Guia de vigilância em saúde*, 6ª ed., 2023 (esquistossomose, toxoplasmose); MS, PCDT IST, 2022, e manual técnico para diagnóstico da infecção pelo HIV (janela imunológica; gov.br/aids).
+
+---
+
+## VA-1363 · Pontos que mais caem: tipos de zoonose, vetor e investigação de surto
+`pontos-vigilancia-saude-2` · Vigilância em saúde · 7 questões · fila nº 595
+<!-- fila n=595 -->
+
+1. **abertura**
+   - "Vigilância em cinco pontos: como se classificam as zoonoses, o que é vetor, a identificação do agente em campo, a investigação epidemiológica e o caso-índice."
+   - _tela:_ [classificação em caixas] carrapato, mosquito, bandeira, lupa e o número 1.
+2. **zoonoses**
+   - "Pelo ciclo do agente, as zoonoses têm quatro tipos. Direta: passa só entre vertebrados, como a raiva. Ciclozoonose: precisa de mais de uma espécie de vertebrado, como a tênia. Metazoonose: precisa de um invertebrado, como mosquito, carrapato ou barbeiro. Saprozoonose: depende do ambiente, do solo ou da matéria orgânica."
+   - _tela:_ [classificação em caixas] quatro caixas: direta · ciclo · *meta* (inseto) · *sapro* (solo).
+3. **vetor**
+   - "Vetor é o ser vivo que leva o agente de um hospedeiro a outro. O Aedes aegypti é vetor de dengue, zika e febre amarela urbana."
+   - "Em campo, o agente de endemias se identifica com bandeiras e flâmulas, com cores que variam conforme a atividade."
+   - _tela:_ [fluxograma] pessoa doente → mosquito → pessoa sadia; uma bandeira colorida na porta. ⚖️
+4. **investigacao**
+   - "Investigação epidemiológica é trabalho de campo que começa com os casos notificados, confirmados ou só suspeitos. Busca a fonte de infecção, o modo de transmissão e quem está exposto, para propor as medidas de controle."
+   - "O primeiro passo é descrever os casos: quando, onde e em quem. Antes de tratar todo mundo ou de falar com a imprensa."
+   - _tela:_ [fluxograma] casos → tempo · lugar · pessoa → hipótese → fonte → controle.
+5. **toxinfeccao**
+   - "Num surto por alimento, a conclusão sai do laboratório: amostras dos alimentos suspeitos, de material dos doentes e, quando cabe, dos manipuladores. Só o relato de sintomas não basta."
+   - _tela:_ [classificação em caixas] três tubos: alimento · paciente · manipulador.
+6. **caso-indice**
+   - "Caso-índice é o primeiro caso detectado num grupo, família ou comunidade. É ele que dispara a investigação e a busca dos contatos, mesmo que não tenha sido o primeiro a adoecer."
+   - _tela:_ [mapa animado] rede de contatos acendendo a partir de um ponto marcado "índice".
+
+**Resumo:** "Metazoonose precisa de invertebrado" · "Primeiro passo: tempo, lugar e pessoa" · "Caso-índice dispara a investigação".
+
+**Questões-alvo:** 967ed0b9-2491-5621-9efc-a03410eedf42 · 276e46cd-2cbe-5cab-95f2-6007110e2f90 · 9c685382-c4b3-5ba9-b0dd-3ec05ad61eef · 2b89d870-b725-5117-88b5-d6a40647d47b · f701d564-408f-5cdb-b7a9-8f95fecbc921 · d3c518a5-501f-525b-9503-cfa3e8689566 · f261a800-26e8-56cb-acd7-10169b699c49
+
+> Fonte: MS, *Guia de vigilância em saúde*, 6ª ed., 2023 (investigação epidemiológica de campo); MS, *Manual de vigilância, prevenção e controle de zoonoses*, 2016; MS, *Manual do ACE* (identificação em campo). ⚖️ Conferir a fonte da regra das bandeiras e flâmulas citada nas provas.
+
+---
+
+## VA-1364 · Pontos que mais caem: espectro autista, atenção plena, álcool e personalidade
+`pontos-saude-mental-4` · Saúde mental · 5 questões · fila nº 604
+<!-- fila n=604 -->
+
+1. **abertura**
+   - "Saúde mental em cinco pontos: o espectro autista, mindfulness, baixo rendimento escolar, sinais de abuso de álcool e os domínios da personalidade."
+   - _tela:_ [classificação em caixas] cabeça com cinco engrenagens.
+2. **tea**
+   - "TEA é o Transtorno do Espectro Autista. Espectro porque varia muito de uma pessoa para outra. Afeta comunicação e interação social, traz comportamentos e interesses repetitivos e mexe com a forma de sentir sons, toque e luz."
+   - "O diagnóstico separa três níveis, conforme o suporte de que a pessoa precisa."
+   - _tela:_ [pirâmide] três degraus: nível 1 · 2 · 3 de suporte, com um arco-íris de espectro ao fundo.
+3. **mindfulness**
+   - "Mindfulness, ou atenção plena, é treinar o foco na experiência do momento presente, sem julgar. Não é hipnose nem revisitar o passado."
+   - _tela:_ [cartão de lei] relógio parado em "agora" com a palavra *presente* em destaque.
+4. **escola**
+   - "Quando a queixa é baixo rendimento na escola, uma hipótese importante é transtorno de aprendizagem, como dislexia ou discalculia. TDAH e problemas de visão e audição também entram na investigação."
+   - _tela:_ [classificação em caixas] caderno no centro com quatro hipóteses em volta.
+5. **alcool**
+   - "Sinais de uso excessivo de álcool vão além do copo: problemas no trabalho, faltas, brigas e dificuldade de relacionamento, culpa e vontade de beber logo cedo."
+   - _tela:_ [classificação em caixas] copo no centro com quatro cartões: trabalho · relações · culpa · manhã.
+6. **personalidade**
+   - "No modelo de traços do DSM-5, são cinco domínios patológicos: afetividade negativa, distanciamento, antagonismo, desinibição e psicoticismo. Psicoticismo é o de comportamentos e ideias estranhos, excêntricos, fora do que a cultura espera."
+   - _tela:_ [tabela comparativa] cinco domínios com uma palavra-chave cada; o último ganha destaque.
+
+**Resumo:** "TEA: três níveis de suporte" · "Mindfulness: foco no presente" · "Psicoticismo: estranho e excêntrico".
+
+**Questões-alvo:** 0abbb3d4-8d11-515e-9836-a4d78c881f13 · cf21b11c-15e7-5e6f-8558-6ed8bc6f561b · 497294cd-ddda-52f6-a330-991dacb8e99f · db95ef00-eb85-5fef-bfb7-586a7a84b690 · b3fe9580-90da-5db7-8b8f-5b5ddc0a4fe1
+
+> Fonte: DSM-5-TR (APA, 2022), TEA e modelo alternativo de transtornos da personalidade; MS, *Linha de cuidado do TEA* (gov.br/saude); Caderno de Atenção Básica nº 34, *Saúde mental*, 2013.
+
+---
+
+## VA-1365 · Pontos que mais caem: vaginose citolítica, batimento fetal, Rede Alyne e pelve
+`pontos-saude-mulher-6` · Saúde da mulher · 5 questões · fila nº 605
+<!-- fila n=605 -->
+
+1. **abertura**
+   - "Saúde da mulher em cinco pontos: vaginose citolítica, batimento do coração do bebê, a Rede Alyne, os estreitos da pelve e as emergências obstétricas."
+   - _tela:_ [classificação em caixas] gota, coração pequeno, rede, pelve e sirene.
+2. **citolitica**
+   - "Vaginose citolítica é o excesso de lactobacilos: o meio fica ácido demais, com pH abaixo de 4,5, e as células se rompem. Dá coceira, ardor e corrimento parecido com leite coalhado, por isso confunde com candidíase."
+   - _tela:_ [tabela comparativa] vaginose bacteriana: pH acima de 4,5 × citolítica: pH ácido, muitos lactobacilos.
+3. **bcf**
+   - "O batimento cardíaco fetal normal fica entre 110 e 160 por minuto. Abaixo é bradicardia; acima, taquicardia."
+   - _tela:_ [contador] faixa verde de 110 a 160 num velocímetro.
+4. **alyne**
+   - "A Rede Alyne, de 2024, reestruturou a antiga Rede Cegonha para dar cuidado integral à gestante e ao bebê e reduzir a mortalidade materna e infantil, com atenção especial às mulheres negras."
+   - _tela:_ [cartão de lei] "Rede Alyne · 2024" substituindo o cartão "Rede Cegonha". ⚖️
+5. **pelve**
+   - "A pelve tem três estreitos. O superior, entre o promontório do sacro e a borda de cima da sínfise. O médio passa pelas espinhas isquiáticas e é o de menor diâmetro. O inferior, entre a borda de baixo da sínfise, os ísquios e o cóccix."
+   - _tela:_ [mapa animado] pelve de perfil com os três planos acendendo; o médio em vermelho, "o mais apertado".
+6. **emergencias**
+   - "Emergências obstétricas: eclâmpsia, descolamento prematuro de placenta, gravidez ectópica rota e ruptura prematura das membranas. Menarca, a primeira menstruação, não é emergência: é marco do desenvolvimento."
+   - _tela:_ [classificação em caixas] quatro cartões vermelhos e um verde "menarca".
+
+**Resumo:** "Citolítica: ácido demais" · "BCF normal: 110 a 160" · "Espinhas isquiáticas: plano mais estreito".
+
+**Questões-alvo:** eb698490-ffc3-5ac9-b7a1-3b89ede9fc77 · e3c00c4b-4c2f-537d-8ce9-2036f80d583e · a25926d9-fd1c-5fb4-8b01-19a0e7c4e660 · b9328e70-7ae6-516e-b340-0190df0008da · e96e2e83-117a-5298-ad03-53279042d3c7
+
+> Fonte: Portaria GM/MS 5.350/2024 (Rede Alyne; gov.br/saude); MS, *Atenção ao pré-natal de baixo risco*, Caderno de Atenção Básica nº 32 (BCF); Febrasgo, vaginites; Rezende, *Obstetrícia fundamental*. ⚖️ Conferir o número da portaria da Rede Alyne.
+
+---
+
+## VA-1366 · Pontos que mais caem: ética na farmácia, fisioterapia, TO e radiologia
+`pontos-etica-profissional-saude-1` · Ética profissional na saúde · 7 questões · fila nº 606
+<!-- fila n=606 -->
+
+1. **abertura**
+   - "Ética profissional em quatro pontos: farmácia, fisioterapia, terapia ocupacional e radiologia."
+   - _tela:_ [classificação em caixas] quatro crachás de profissão.
+2. **farmacia**
+   - "Na farmácia, o paciente que quer um remédio de receita sem receita não leva. O caminho ético é acolher, oferecer orientação farmacêutica para entender a necessidade e encaminhar ao médico."
+   - "Também é dever: sigilo das informações, controlado guardado fora do alcance do público e descarte seguro de resíduos."
+   - _tela:_ [fluxograma] pedido sem receita → escuta → orientação → encaminhamento; ✗ "vender assim mesmo".
+3. **fisioterapia**
+   - "O Código de Ética da Fisioterapia proíbe negar assistência em urgência e indicar tratamento desnecessário, proibido por lei ou que atente contra a moral ou a saúde. Incentivar a equipe a se qualificar não é proibição: é dever."
+   - _tela:_ [tabela comparativa] proibido (✗ negar urgência, ✗ tratamento desnecessário) × dever (✓ incentivar qualificação).
+4. **to**
+   - "Para o terapeuta ocupacional, o foco é garantir autonomia, dignidade e direitos de quem é atendido, trabalhando em equipe. Interesse econômico ou da instituição não vem na frente."
+   - "Quem fiscaliza os dois códigos é o sistema COFFITO, o conselho federal, com os CREFITOs, os conselhos regionais."
+   - _tela:_ [pirâmide] COFFITO no topo, CREFITOs embaixo, profissionais na base.
+5. **radiologia**
+   - "O profissional das técnicas radiológicas deve seguir sempre as normas de proteção contra radiação ionizante, para proteger a si, o paciente e o público."
+   - "As áreas da profissão incluem radiologia, radioterapia, medicina nuclear e radiologia industrial. Ultrassonografia não usa radiação ionizante e não é objeto da profissão."
+   - _tela:_ [classificação em caixas] símbolo de radiação com quatro áreas; o ultrassom sai da caixa.
+
+**Resumo:** "Sem receita: orientar e encaminhar" · "COFFITO e CREFITOs fiscalizam" · "Ultrassom não é área da radiologia técnica".
+
+**Questões-alvo:** 75f05472-e993-5e4b-88b9-c40561e54f34 · f22a7a99-e3c9-501d-8a46-7bb06eaca271 · cc35f6ae-afa9-5593-b288-286ed9deccd6 · dd22e3b8-ef33-5275-99e4-d9a04231e825 · 97445f89-41e6-5f3d-89f4-67b8e3d9b264 · 1ef5fb6a-a420-5413-826e-6bd291307d1a · e65cf463-1972-5b8e-a52b-4400fcfcf433
+
+> Fonte: Resolução COFFITO 424/2013 (Código de Ética da Fisioterapia) e 425/2013 (Terapia Ocupacional) (coffito.gov.br); Resolução CONTER 15/2011 (Código de Ética dos profissionais das técnicas radiológicas); Resolução CFF 711/2021 (Código de Ética Farmacêutica).
+
+---
+
+## VA-1367 · Pontos que mais caem: CAPS, saúde mental na ESF e De Volta para Casa
+`pontos-saude-mental-raps-1` · Saúde mental e RAPS · 7 questões · fila nº 607
+<!-- fila n=607 -->
+
+1. **abertura**
+   - "Rede de atenção psicossocial em quatro pontos: o que é CAPS, as modalidades, a saúde mental na Saúde da Família e o programa De Volta para Casa."
+   - _tela:_ [classificação em caixas] casa aberta, cinco placas de CAPS, UBS e uma mala.
+2. **caps**
+   - "CAPS é o Centro de Atenção Psicossocial: serviço aberto e comunitário para pessoas com sofrimento psíquico grave e persistente. A Portaria 336, de 2002, definiu as modalidades: CAPS I, II e III, conforme o porte e o horário, CAPS AD, para álcool e drogas, e CAPS infantojuvenil."
+   - _tela:_ [tabela comparativa] cinco placas: I · II · III (24 h) · AD · i, com o público de cada uma.
+3. **esf**
+   - "Na Saúde da Família, a saúde mental busca autonomia, autocuidado e laços com a família e a comunidade. As estratégias incluem promoção, prevenção e reabilitação, apoio matricial dos especialistas às equipes e o cuidado compartilhado."
+   - _tela:_ [fluxograma] CAPS e equipe de apoio ↔ equipe da UBS ↔ família, com setas nos dois sentidos.
+4. **siglas**
+   - "E nas siglas, cuidado: TEA é o Transtorno do Espectro Autista. TOC é o Transtorno Obsessivo-Compulsivo."
+   - _tela:_ [cartão de lei] *TEA* = espectro autista · *TOC* = obsessivo-compulsivo.
+5. **de-volta**
+   - "O Programa De Volta para Casa, da Lei 10.708 de 2003, paga o auxílio-reabilitação psicossocial a quem sai de internação psiquiátrica longa, de dois anos ou mais, para ajudar a viver de novo na comunidade."
+   - "O benefício dura um ano e pode ser renovado. A entrada no programa articula as redes de saúde e social do município."
+   - _tela:_ [linha do tempo] hospital → casa, com um cartão de benefício "1 ano, renovável". ⚖️
+
+**Resumo:** "CAPS: aberto e comunitário" · "Modalidades: I, II, III, AD e infantojuvenil" · "De Volta para Casa: 1 ano, renovável".
+
+**Questões-alvo:** 6cf32640-2d05-590a-bc4c-6c8b36c62a2c · 76c9afdb-ec0e-563c-a233-a4ad126551b9 · 164a90df-09b9-5814-bf58-8cc56e36216c · 92c2e267-b13f-5010-b1c7-068bc5fdfe63 · 56e875bd-3476-578e-9535-d2716ee9d0c3 · d40ba0bf-1771-506a-93c1-3db43c3bb555 · 0fb1fcd9-d263-5076-9380-667bc31d0d57
+
+> Fonte: Portaria 336/2002 e Portaria 3.088/2011 (RAPS), hoje na Portaria de Consolidação 3/2017; Lei 10.708/2003 (planalto.gov.br/ccivil_03/leis/2003/l10.708.htm); Caderno de Atenção Básica nº 34, 2013. ⚖️ Conferir na Lei 10.708 as regras de suspensão do auxílio.
+
+---
+
+## VA-1368 · Pontos que mais caem: trauma de tórax, bexiga e rim, febre no pós-operatório
+`pontos-clinica-cirurgica-1` · Clínica cirúrgica · 6 questões · fila nº 611
+<!-- fila n=611 -->
+
+1. **abertura**
+   - "Cirurgia em cinco pontos: hérnia diafragmática no trauma, trauma de bexiga, trauma renal, resposta do corpo à cirurgia e febre depois da operação. E o abscesso da apendicite."
+   - _tela:_ [classificação em caixas] tórax, bexiga, rim, termômetro e alça intestinal.
+2. **diafragma**
+   - "No trauma de tórax, se a sonda que deveria estar no estômago aparece no tórax no raio X, o estômago subiu por um rasgo do diafragma: é hérnia diafragmática traumática, mais comum à esquerda."
+   - _tela:_ [mapa animado] raio X estilizado com a sonda subindo acima do diafragma.
+3. **bexiga-rim**
+   - "Trauma de bexiga fora do peritônio, o extraperitoneal, em geral se trata com sonda na bexiga e antibiótico. O intraperitoneal, que vaza urina para a barriga, vai para a cirurgia."
+   - "No rim, a maioria é tratada sem operar. Indicações de cirurgia: instabilidade que não melhora, lesão vascular importante e hematoma pulsátil ou crescendo. Hematoma contido não é indicação."
+   - _tela:_ [tabela comparativa] bexiga extra: sonda × intra: cirurgia; rim: lista ✓ de cirurgia e ✗ "hematoma contido".
+4. **resposta**
+   - "Depois de uma cirurgia, o corpo reage com hormônios de estresse: a glicose sobe, não desce. Também são esperados intestino parado por alguns dias, pouca urina, falta de apetite e febre baixa."
+   - _tela:_ [contador] setas: glicose ↑ · urina ↓ · intestino parado · temperatura levemente ↑.
+5. **febre-pos-op**
+   - "Febre pós-operatória tem linha do tempo. Nas primeiras 72 horas: atelectasia, reação à transfusão, flebite e vazamento de alça lesada. Infecção urinária costuma vir depois do terceiro dia; infecção da ferida, mais tarde ainda."
+   - _tela:_ [linha do tempo] dias 1 a 7 com as causas pingando em cada faixa.
+6. **abscesso**
+   - "Apendicite que perfurou há dias pode virar um abscesso na pelve. Coleção bem formada se drena pela pele, guiada por imagem, com antibiótico; a retirada do apêndice pode ficar para depois."
+   - _tela:_ [fluxograma] apêndice perfurado → abscesso → agulha guiada por imagem → antibiótico.
+
+**Resumo:** "Sonda no tórax: hérnia diafragmática" · "Bexiga extraperitoneal: sonda e antibiótico" · "Pós-operatório: glicose sobe".
+
+**Questões-alvo:** 77566e4c-6585-5ef6-9404-c80f803caf1b · dac10340-fd5c-5789-8819-6c20c9edf7b0 · 8f121eb3-6501-5d6a-ae77-df72e8bd3444 · 20edb4b0-004e-5989-b874-8a3b4a32cfac · ab289a40-43c5-5455-8d48-0668fbd2f4a1 · 3e4ac735-e5cc-5bbe-b4e1-421a74c8588c
+
+> Fonte: ATLS, 10ª ed.; Sabiston, *Tratado de cirurgia*; diretrizes de trauma urológico da EAU/AUA.
+
+---
+
+## VA-1369 · Pontos que mais caem: invaginação, úlcera perfurada, claudicação e vesícula
+`pontos-clinica-cirurgica-3` · Clínica cirúrgica · 6 questões · fila nº 612
+<!-- fila n=612 -->
+
+1. **abertura**
+   - "Cirurgia em cinco pontos: invaginação na criança, úlcera perfurada, doença arterial da perna, pedra na vesícula e a veia do testículo."
+   - _tela:_ [classificação em caixas] bebê, estômago, perna, vesícula e veia.
+2. **invaginacao**
+   - "Invaginação intestinal é um pedaço do intestino entrando no outro, como um telescópio. Típica de bebês, muitas vezes depois de uma virose: cólica que vem e vai, com a criança tranquila entre as crises, fezes em geleia de morango e massa em forma de salsicha."
+   - "O tratamento inicial é a redução com líquido ou ar, guiada por ultrassom ou raio X. Cirurgia se falhar ou houver perfuração."
+   - _tela:_ [fluxograma] alça entrando na outra → enema guiado por imagem → alça volta ao lugar.
+3. **ulcera**
+   - "Dor súbita e fortíssima, barriga dura como tábua, em quem usa anti-inflamatório ou fuma: úlcera perfurada. Estabiliza, confirma ar livre no raio X e opera."
+   - _tela:_ [cartão de lei] abdome com rigidez e uma bolha de ar sob o diafragma.
+4. **fontaine**
+   - "Na doença arterial periférica, a classificação de Fontaine: I, sem sintoma. II, claudicação, dor na panturrilha ao andar que passa ao parar. III, dor em repouso. IV, úlcera ou gangrena."
+   - "Na classe II, o tratamento é clínico: parar de fumar, caminhar com orientação e remédios. Não confunda com varizes."
+   - _tela:_ [pirâmide] quatro degraus de Fontaine, com uma perna caminhando no degrau II.
+5. **vesicula**
+   - "Cólica biliar é dor do lado direito de cima depois de comida gordurosa, que passa em algumas horas. Se dura mais, com febre e dor à palpação, é colecistite. O melhor exame para ver pedra na vesícula é o ultrassom."
+   - _tela:_ [tabela comparativa] cólica biliar: horas × colecistite: dor contínua + febre; ícone de ultrassom.
+6. **gonadal**
+   - "Anatomia que cai: a veia do testículo esquerdo desemboca na veia renal esquerda; a do direito, direto na veia cava. Por isso a varicocele é mais comum do lado esquerdo."
+   - _tela:_ [mapa animado] duas veias subindo: esquerda para o rim, direita para a cava.
+
+**Resumo:** "Geleia de morango: invaginação" · "Fontaine II: claudicação, tratamento clínico" · "Veia gonadal esquerda: na renal".
+
+**Questões-alvo:** c8ac9151-590e-5824-a204-a0a2c63fb267 · 9e8cc289-2b58-5766-96ee-83e5d8da8e18 · 2771d562-4550-5985-ad21-56cf275ec215 · bc81f61a-da3c-5c9d-af27-fddd3bf3ecda · 12d933ac-608a-54ae-b078-2d8b31c6c05c · 8efeef0b-311a-585c-b2a6-fb9134a94b61
+
+> Fonte: Sabiston, *Tratado de cirurgia*; Diretriz de doença arterial periférica (SBACV, 2023); SBP, invaginação intestinal.
+
+---
+
+## VA-1370 · Pontos que mais caem: HIV indetectável, Eaton-Lambert e tratamento da hipertensão
+`pontos-clinica-medica-13` · Clínica médica · 6 questões · fila nº 613
+<!-- fila n=613 -->
+
+1. **abertura**
+   - "Clínica médica em quatro pontos: orientações para quem tem HIV, fraqueza muscular de Eaton-Lambert, hipertensão e seus órgãos e como tratar a pressão alta."
+   - _tela:_ [classificação em caixas] laço vermelho, músculo, rim e manguito.
+2. **hiv**
+   - "Quem vive com HIV começa o tratamento logo, qualquer que seja o CD4. E, com carga viral indetectável de forma sustentada, não transmite o vírus pelo sexo: indetectável é igual a intransmissível."
+   - _tela:_ [cartão de lei] "I = I" com *indetectável* e *intransmissível*.
+3. **eaton-lambert**
+   - "Síndrome de Eaton-Lambert é doença da junção entre nervo e músculo: fraqueza mais nas coxas e quadris, que melhora um pouco com o esforço repetido, com boca seca e intestino preso. Muitas vezes está ligada a câncer de pulmão."
+   - "Na miastenia gravis é o contrário: piora com o esforço e costuma pegar os olhos, com pálpebra caída."
+   - _tela:_ [tabela comparativa] Eaton-Lambert: melhora com esforço × miastenia: piora com esforço.
+4. **orgaos**
+   - "A hipertensão é a principal causa evitável de morte precoce. Ela lesa coração, cérebro, olhos, artérias e rins; o rim lesado, por sua vez, sobe ainda mais a pressão. A hipertensão sem causa conhecida é a primária."
+   - _tela:_ [classificação em caixas] coração · cérebro · olho · rim, com o rim e a pressão num ciclo.
+5. **mev**
+   - "O tratamento sempre inclui mudar o estilo de vida: perder peso, dieta DASH, rica em frutas, verduras e laticínios magros e pobre em sal, pelo menos 150 minutos de exercício aeróbico por semana, parar de fumar e reduzir o álcool."
+   - _tela:_ [classificação em caixas] balança · prato DASH · tênis · cigarro riscado · copo riscado.
+6. **remedios**
+   - "Para começar o remédio, as classes preferenciais são quatro: diurético tiazídico, IECA, bloqueador do receptor da angiotensina e bloqueador do canal de cálcio. Vasodilatador direto não é de início."
+   - "Na hipertensão resistente, com três remédios em dose boa e boa adesão, o quarto de escolha é a espironolactona."
+   - _tela:_ [fluxograma] quatro classes de início → combinação tripla → espironolactona como quarta.
+
+**Resumo:** "Indetectável = intransmissível" · "Eaton-Lambert melhora com esforço" · "Resistente: espironolactona".
+
+**Questões-alvo:** 9f12513b-7042-55be-82cf-75ec8023770f · 36576be6-2acc-5f07-be91-a6b9331ea1fe · 6ef88cd8-d4f3-5963-8cbc-ce552438e478 · 5d128a2c-f900-5eea-819f-f9973404f29a · 3bdb2a52-55e3-5003-bc66-200d1f69ba77 · a6236c72-296f-5e3a-a5e4-e69684bf21e4
+
+> Fonte: MS, PCDT para manejo da infecção pelo HIV em adultos, 2024 (gov.br/aids); Diretriz Brasileira de Hipertensão Arterial 2025; Manual MSD (síndrome de Lambert-Eaton).
