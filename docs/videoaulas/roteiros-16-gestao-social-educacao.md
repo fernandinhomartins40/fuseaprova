@@ -2075,3 +2075,170 @@ Itens 301+ da [fila-videos.json](../plano-conteudo/fila-videos.json) das áreas 
 
 > Questões-alvo: 557bc49e-6072-5b1d-b5bb-05cfe05b880c, 892b93a8-1923-585d-b686-58506ed6ff55, b07226c1-f757-56e3-8a75-49017682d37b, 587cd5dd-7bd5-513d-b48b-5f68e98bf2b7, 9776046a-799b-589b-9503-e4a61bfe0fff
 > Fonte: CF/1988, art. 22, XXVII; Lei 14.133/2021, arts. 46, 62 a 70, 75, I e II, e 76 (planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm); Decreto 12.343/2024 (valores de 2025). ⚖️ Conferir o decreto de atualização vigente (valores de 2026) antes de gravar.
+
+---
+
+## VA-2166 · Gerenciamento de projetos: escopo, tempo, custos e riscos
+`gerenciamento-projetos` · Administração · lacuna do edital (0 questões) · lote 0
+<!-- fila n=601 -->
+
+1. **o-que-e-projeto**
+   - "Projeto é um esforço temporário para criar um produto, serviço ou resultado único. Tem começo e fim definidos."
+   - "Rotina, como a folha de pagamento de todo mês, não é projeto: é operação. Reformar uma escola ou implantar um sistema novo é projeto."
+   - _tela:_ **tabela comparativa**: projeto (linha com início e fim, troféu no final) × operação (círculo que se repete).
+2. **triplice-restricao**
+   - "Todo projeto equilibra escopo, tempo e custo, a tríplice restrição. Mexeu em um, mexe nos outros: aumentar o escopo pede mais prazo ou mais dinheiro. E tudo isso afeta a qualidade."
+   - _tela:_ **pirâmide e níveis** em triângulo: escopo, tempo e custo nos vértices e "qualidade" no centro; um vértice estica e os outros se ajustam.
+3. **escopo-tempo-custo**
+   - "Escopo é o que entra e o que não entra no projeto, detalhado na estrutura analítica, a EAP, que quebra o trabalho em pacotes menores."
+   - "O tempo vira cronograma, com a sequência das atividades e o caminho crítico, a sequência mais longa, que não pode atrasar. O custo vira orçamento, controlado ao longo do projeto."
+   - _tela:_ **fluxograma**: a EAP como árvore que se abre em pacotes; depois um gráfico de Gantt com a faixa vermelha do caminho crítico.
+4. **riscos**
+   - "Risco é um evento incerto que, se acontecer, afeta o projeto, para o bem ou para o mal. Gerenciar é identificar, analisar a probabilidade e o impacto, e planejar a resposta."
+   - "Para ameaças: evitar, transferir, mitigar ou aceitar."
+   - _tela:_ **contador e percentuais**: matriz de probabilidade × impacto que se pinta de verde a vermelho; quatro cartões de resposta caem sobre a zona vermelha.
+5. **ciclo-portfolio**
+   - "O projeto passa por iniciação, planejamento, execução, monitoramento e controle, e encerramento. E portfólio é o conjunto de projetos e programas de uma organização, escolhidos pelos objetivos estratégicos."
+   - _tela:_ **linha do tempo** com as cinco fases; no fim, vários projetos entram numa pasta "portfólio".
+
+**Resumo:** "Projeto é temporário e único" · "Escopo, tempo e custo andam juntos" · "Risco: probabilidade e impacto".
+
+> Questões-alvo: nenhuma no app (lacuna do edital, Técnico de Controle; ver docs/plano-conteudo/03-lacunas-edital-por-cargo.md).
+> Fonte: PMI, Guia PMBOK (6ª e 7ª ed.); Vargas, Gerenciamento de projetos. Conteúdo conceitual, sem norma legal.
+
+---
+
+## VA-2167 · Planejamento estratégico: missão, visão, cenários e SWOT
+`planejamento-estrategico` · Administração · lacuna do edital (0 questões) · lote 0
+<!-- fila n=602 -->
+
+1. **niveis**
+   - "O planejamento tem três níveis. O estratégico é da cúpula e olha a organização inteira no longo prazo. O tático é das áreas, no médio prazo. O operacional é das tarefas, no curto prazo."
+   - _tela:_ **pirâmide e níveis**: estratégico no topo, tático no meio, operacional na base, com relógios de longo, médio e curto prazo.
+2. **identidade**
+   - "Começa pela identidade. Missão é a razão de existir: o que a organização faz e para quem. Visão é aonde ela quer chegar. Valores são os princípios que guiam as decisões."
+   - _tela:_ **classificação em caixas**: três cartões, missão (bússola), visão (horizonte) e valores (balança).
+3. **swot**
+   - "A análise SWOT cruza o ambiente interno e o externo. Dentro: forças e fraquezas, que a organização controla. Fora: oportunidades e ameaças, que ela não controla."
+   - "Em português, FOFA: forças, oportunidades, fraquezas e ameaças."
+   - _tela:_ **tabela comparativa** 2×2 que se monta: linhas "interno" e "externo", colunas "ajuda" e "atrapalha"; as quatro células ganham as letras S, W, O, T.
+4. **cenarios**
+   - "Cenários são futuros possíveis que a organização imagina para se preparar: um otimista, um provável e um pessimista. Eles ajudam a escolher estratégias que funcionem em mais de um caminho."
+   - _tela:_ **linha do tempo** que se divide em três setas para o futuro, de cores diferentes.
+5. **objetivos-indicadores**
+   - "Da análise saem os objetivos estratégicos, as metas e os indicadores, para medir se a organização está chegando lá. E a administração por objetivos, a APO, combina metas entre chefes e equipes."
+   - _tela:_ **fluxograma**: missão → SWOT → objetivos → metas → indicadores, com um painel de velocímetros no fim.
+
+**Resumo:** "Estratégico, tático e operacional" · "Missão, visão e valores" · "SWOT: interno e externo".
+
+> Questões-alvo: nenhuma no app (lacuna do edital, Técnico de Controle).
+> Fonte: Chiavenato e Sapiro, Planejamento estratégico; Oliveira, Planejamento estratégico; Drucker (administração por objetivos). Conteúdo conceitual, sem norma legal.
+
+---
+
+## VA-2168 · SIAFIC e prestação de contas ao Tribunal de Contas
+`siafic-prestacao-contas` · Contabilidade pública · lacuna do edital (0 questões) · lote 0
+<!-- fila n=603 -->
+
+1. **o-que-e**
+   - "SIAFIC é o Sistema Único e Integrado de Execução Orçamentária, Administração Financeira e Controle. O Decreto dez mil quinhentos e quarenta, de dois mil e vinte, define o padrão mínimo de qualidade desse sistema."
+   - _tela:_ **cartão de lei** do Decreto 10.540/2020, com a sigla SIAFIC se abrindo palavra por palavra.
+2. **unico**
+   - "Cada ente tem um SIAFIC só, mantido e gerenciado pelo Poder Executivo, e usado por todos os poderes e órgãos daquele ente: prefeitura, câmara, autarquias e fundações."
+   - _tela:_ **fluxograma**: um servidor central do Executivo com cabos ligando a câmara, a prefeitura, autarquias e fundações.
+3. **requisitos**
+   - "O sistema registra os atos e fatos da execução em tempo real, segue o plano de contas do setor público, identifica cada usuário que lança, guarda o histórico e libera as informações ao público pela internet."
+   - _tela:_ **classificação em caixas**: quatro selos (tempo real, plano de contas, usuário identificado, transparência) sobre a tela do sistema. ⚖️
+4. **prestacao-contas**
+   - "As contas do chefe do Executivo vão ao Tribunal de Contas, que emite parecer prévio. Quem julga é o Legislativo. No município, o parecer só deixa de valer por decisão de dois terços da Câmara."
+   - "E as contas ficam sessenta dias por ano à disposição de qualquer contribuinte, que pode questioná-las."
+   - _tela:_ **fluxograma**: SIAFIC gera os dados → Tribunal de Contas emite parecer → Câmara julga (contador "2/3") → população consulta (calendário de 60 dias).
+5. **relampago**
+   - "Pergunta-relâmpago: a câmara pode ter um sistema contábil próprio, separado do da prefeitura? Não. O SIAFIC é único por ente."
+   - _tela:_ **pergunta-relâmpago** com dois computadores que se fundem num só.
+
+**Resumo:** "Um SIAFIC por ente, gerido pelo Executivo" · "Tempo real e transparência" · "Tribunal dá parecer, Legislativo julga".
+
+> Questões-alvo: nenhuma no app (lacuna do edital, Técnico de Controle).
+> Fonte: Decreto 10.540/2020 (planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/d10540.htm); LRF, art. 48, §§1º, III, e 6º, e art. 56; CF/1988, arts. 31, §§2º e 3º, 71 e 75. ⚖️ Conferir o texto do decreto (prazos de adequação e requisitos) e as instruções do Tribunal de Contas do estado do concurso.
+
+---
+
+## VA-2169 · Pontos que mais caem: seleção, demissão e qualidade de vida no trabalho
+`pontos-gestao-pessoas-2` · Gestão de pessoas · 4 questões · lote 0
+<!-- fila n=608 -->
+
+1. **abertura**
+   - "Três pontos de gestão de pessoas: escolher bem, desligar bem e cuidar de quem fica."
+   - _tela:_ **linha do tempo** da vida no emprego: seleção → trabalho → desligamento, em azul.
+2. **selecao**
+   - "Seleção escolhe, entre os recrutados, quem melhor se adapta ao cargo. Dois objetivos: adequar a pessoa ao cargo e garantir eficiência e eficácia dela no cargo."
+   - _tela:_ **fluxograma** de funil: candidatos recrutados → testes e entrevistas → o escolhido encaixando numa silhueta de cargo.
+3. **demissao**
+   - "Demitir também exige técnica. A conversa é reservada, objetiva e respeitosa, com os motivos claros, sem humilhar e sem prolongar. A decisão já vem tomada, e a pessoa recebe as orientações sobre direitos e próximos passos."
+   - _tela:_ **classificação em caixas**: verde (local reservado, clareza, respeito, orientação) × vermelho (público, humilhação, enrolação).
+4. **qvt-walton**
+   - "Para Walton, a qualidade de vida no trabalho tem oito critérios: remuneração justa, condições seguras e saudáveis, uso e desenvolvimento das capacidades, chance de crescer e segurança no emprego, integração social, respeito aos direitos, equilíbrio entre trabalho e vida pessoal, e relevância social do trabalho."
+   - "Falta de promoção ou desrespeito a direitos são o oposto."
+   - _tela:_ **pirâmide e níveis** em roda com oito fatias que acendem em sequência; duas etiquetas vermelhas tentam entrar e são barradas.
+
+**Resumo:** "Seleção: pessoa certa e eficiente no cargo" · "Demissão com respeito e clareza" · "Walton: oito critérios de QVT".
+
+> Questões-alvo: 2c96adea-64ff-5625-b576-b63824158431, 826c7834-47ea-558f-9751-42b58c2a6ad9, 6255be96-8672-5615-a33b-40ce61bd18ad, d9c08b60-6a69-5601-a72c-0239cdcef3a7
+> Fonte: Chiavenato, Gestão de pessoas; Walton, Quality of working life (1973). Conteúdo conceitual.
+
+---
+
+## VA-2170 · Pontos que mais caem: portaria, alvará e documentos da secretaria
+`pontos-redacao-oficial-1` · Redação oficial · 4 questões · lote 0
+<!-- fila n=609 -->
+
+1. **abertura**
+   - "Quatro pontos de documentos oficiais que caem para quem vai trabalhar em secretaria."
+   - _tela:_ **cartão**: uma mesa com carimbo, papel timbrado e caneta.
+2. **portaria**
+   - "Portaria é o ato pelo qual uma autoridade dá ordens ou regula o funcionamento do serviço. Tem número e data, o nome da autoridade que expede, o texto do que decide e a assinatura com nome e cargo."
+   - "Fecho como 'nestes termos, pede deferimento' é de requerimento, não de portaria."
+   - _tela:_ **classificação em caixas** sobre o desenho de uma portaria: cada parte acende (número e data, autoridade, texto, assinatura); um balão "pede deferimento" voa para um requerimento ao lado.
+3. **alvara**
+   - "Alvará de licença, localização e funcionamento é emitido pela prefeitura, sempre a pedido do interessado. É ela que diz se aquele negócio pode funcionar naquele endereço."
+   - _tela:_ **cartão**: uma vitrine de loja com um alvará pendurado e o brasão genérico de prefeitura, sem nome de cidade.
+4. **boas-praticas**
+   - "Quem redige documento oficial conhece o padrão de cada documento, usa corretamente os pronomes de tratamento, revisa o texto e consulta os manuais oficiais."
+   - _tela:_ **fluxograma**: padrão → redação → revisão → envio, com o Manual de Redação da Presidência ao lado.
+5. **rotina**
+   - "Na rotina de uma secretaria, o servidor redige atas de reunião, relatórios, ofícios e portarias, entre outros."
+   - _tela:_ **classificação em caixas**: quatro pastas (ata, relatório, ofício, portaria) caindo numa gaveta.
+
+**Resumo:** "Portaria: número, data, autoridade, texto, assinatura" · "Alvará: prefeitura, a pedido" · "Revise sempre".
+
+> Questões-alvo: 902bb00a-874f-57d2-a05d-163c2fb6febb, 52ac7842-32ce-5853-b00d-6497a2c39253, 70639833-dd28-56b3-8ff9-b1f81427e8b7, 713f5afe-e5eb-587d-ac0e-39382be18066
+> Fonte: Manual de Redação da Presidência da República, 3ª ed. (2018), gov.br/planalto; CF/1988, art. 30, I e VIII (competência municipal para uso e ocupação do solo).
+
+---
+
+## VA-2171 · Pontos que mais caem: ofício, vocativo, ata e clareza
+`pontos-redacao-oficial-2` · Redação oficial · 4 questões · lote 0
+<!-- fila n=610 -->
+
+1. **abertura**
+   - "Quatro pontos do Manual de Redação da Presidência, a referência das bancas."
+   - _tela:_ **cartão**: a capa do Manual de Redação, 3ª edição, em azul.
+2. **vocativo**
+   - "No vocativo, a regra é 'Senhor' ou 'Senhora' mais o cargo: Senhor Prefeito, Senhora Diretora. 'Excelentíssimo Senhor' fica só para os chefes de Poder: Presidente da República, do Congresso e do Supremo."
+   - "E 'Ilustríssimo' e 'Digníssimo' foram abolidos."
+   - _tela:_ **tabela comparativa**: "Senhor + cargo" (maioria) × "Excelentíssimo Senhor" (três chefes de Poder); "Ilmo." e "DD." são riscados.
+3. **oficio**
+   - "Desde dois mil e dezoito, o ofício é o padrão único: substituiu o memorando e o aviso. Serve para tratar de assuntos oficiais entre órgãos e também com particulares, e leva número e ano, local e data."
+   - _tela:_ **fluxograma**: memorando e aviso entram num funil e sai "padrão ofício"; um ofício vai para um banco e outro para outro órgão.
+4. **ata**
+   - "Ata é o registro resumido e claro do que se disse e decidiu numa reunião. Traz data, hora, local, presentes, a ordem do dia e as decisões, e é assinada por quem a lavra e pelos participantes, conforme o regimento."
+   - _tela:_ **cartão**: uma ata sendo escrita linha a linha, com os campos se destacando.
+5. **clareza**
+   - "Para ter clareza: ordenar as ideias e as palavras, usar frases curtas e vocabulário adequado. Períodos longos, ambiguidade e excesso de informação atrapalham."
+   - _tela:_ **tabela comparativa**: frase longa e confusa × a mesma frase reescrita curta e direta.
+
+**Resumo:** "Senhor Prefeito" · "Ofício é o padrão único" · "Clareza: ordem e frases curtas".
+
+> Questões-alvo: 825e1522-faad-5642-b731-aa95dcc3375f, ead02c57-48b6-5120-89c9-96619e3f953a, 614fa774-eb74-5e1e-90e6-d50546a0fab8, 57981708-4980-50bd-a176-f07d1bde5b65
+> Fonte: Manual de Redação da Presidência da República, 3ª ed. (2018), caps. 2 a 4; Decreto 9.758/2019 (formas de tratamento, planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9758.htm).
