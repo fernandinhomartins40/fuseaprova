@@ -1613,3 +1613,308 @@ Administração, orçamento, contabilidade pública, tributário, LRF, licitaç�
 
 > Questões-alvo: 0aa8b216-c2ab-5783-99bf-6a7971158b93, 49b386ff-c66e-5105-b467-0b20fcfcdd53, 8b440022-3e6c-51e4-8d7b-ced040af3ee7, e0ee8838-48d8-5d6d-b096-86b0a0e61571
 > Fonte: história da filosofia (Aristóteles, Ética a Nicômaco, livro II), sem norma legal.
+
+---
+
+## VA-461 · Princípios éticos nas organizações públicas
+`principios-codigos-etica-servidores` · Ética no serviço público · 5 questões · lote 0
+
+1. **ideia**
+   - "Ser ético é agir direito, sem prejudicar os outros, de acordo com os valores da sociedade. Na administração pública, isso vai além de cumprir a lei: é agir com justiça, honestidade e transparência, pensando no interesse coletivo."
+   - _tela:_ **pirâmide e níveis**: base "cumprir a lei"; acima "justiça, honestidade, transparência"; topo "interesse coletivo".
+2. **principios**
+   - "Os princípios que se repetem nos códigos de ética dos servidores: honestidade, respeito à dignidade das pessoas, responsabilidade, imparcialidade, transparência e zelo com o dinheiro público."
+   - _tela:_ **classificação em caixas**: seis caixas azuis que acendem uma a uma, cada uma com um ícone.
+3. **codigos**
+   - "Os códigos de ética servem para orientar o comportamento de pessoas, grupos e organizações. Eles não substituem a consciência: apenas escrevem o que se espera."
+   - _tela:_ **cartões**: um livro "código de conduta" aberto ao lado de uma bússola.
+4. **organizacao**
+   - "Uma organização comprometida com a ética mostra isso na prática: integridade nos negócios, relações de trabalho justas, cuidado com o meio ambiente e código de conduta que é cumprido de verdade."
+   - "Política injusta com os trabalhadores ou desonestidade no trabalho nunca são princípio ético, por mais que apareçam disfarçadas na alternativa."
+   - _tela:_ **tabela comparativa** que se monta: "organização ética" × "organização antiética". Fala 2: dois cartões vermelhos tentam entrar na coluna ética e são barrados.
+
+**Resumo:** "Ética vai além da lei" · "Honestidade, respeito, transparência, responsabilidade" · "Código de conduta cumprido na prática".
+
+> Questões-alvo: 6bb58eaf-d9d3-55fc-b448-33af5ecbb75d, 74a41602-c37e-5413-90d9-a60b03048fde, 983048a2-1b32-5e06-b316-e9989c45225d, c69ef913-36c4-5f2b-bc72-f937efb2492a
+> Fonte: Decreto 1.171/1994 (planalto.gov.br/ccivil_03/decreto/d1171.htm) e Código de Conduta da Alta Administração Federal (2000); conteúdo conceitual.
+
+---
+
+## VA-462 · Os erros que estragam o atendimento
+`pecados-atendimento-publico` · Atendimento ao público · 5 questões · lote 0
+
+1. **ideia**
+   - "O atendimento é a face mais visível da administração. Um estudioso do tema, Karl Albrecht, listou os erros que mais irritam quem é atendido. Conhecer esses erros ajuda a evitá-los."
+   - _tela:_ **cartões**: balcão em destaque e o título "os erros do atendimento".
+2. **erros**
+   - "Apatia: deixar claro que não se importa. Dispensa: despachar a pessoa como se ela atrapalhasse. Frieza: tratar com indiferença."
+   - "Condescendência: falar de cima, com palavras que a pessoa não entende. Robotismo: atender no automático. Regras acima de tudo, sem bom senso. E jogar a pessoa de um setor para outro."
+   - _tela:_ **classificação em caixas**: sete caixas vermelhas que acendem uma a uma, cada uma com um ícone (bocejo, mão empurrando, gelo, dedo apontando de cima, robô, livro de regras, setas em círculo).
+3. **certo**
+   - "O contrário é o que se espera: informação correta e atualizada, atenção a todos sem discriminar, cuidado especial com crianças e idosos, e prazos cumpridos."
+   - "Ser diferente, atencioso e prestativo não é falha. É excelência."
+   - "Repare que todos os erros têm a mesma raiz: tratar o cidadão como problema, e não como a razão do serviço."
+   - _tela:_ **tabela comparativa** que se monta: cada erro à esquerda ganha o seu oposto verde à direita. Fala 3: os sete erros se juntam numa raiz única, "cidadão como problema".
+4. **relampago**
+   - "Pergunta-relâmpago: o servidor usa termos técnicos para o cidadão não entender e desistir. Qual erro? Condescendência."
+   - _tela:_ **pergunta-relâmpago** com o contador de três segundos.
+
+**Resumo:** "Apatia, dispensa e frieza afastam" · "Falar difícil é condescendência" · "Informação certa, sem discriminar".
+
+> Questões-alvo: c2f9f58b-10a2-5316-aa75-e4485781fcd3, 3f05bcc3-eb51-5c97-92dc-4db5f2e59eff, b1013230-5879-5665-a829-b98a9f9d7284, f74ad858-8127-5c70-87fc-c3c7ac8919fd
+> Fonte: Karl Albrecht, Revolução nos Serviços (os sete pecados do atendimento); Lei 13.460/2017, art. 5º.
+> Slug da fila era `excelencia-servico-publico`, quase igual ao do VA-456; trocado pelo foco real das questões, as falhas no atendimento.
+
+---
+
+## VA-463 · Gênero dos documentos
+`genero-documentos` · Arquivologia · 5 questões · lote 0
+
+1. **ideia**
+   - "Gênero é a forma como a informação foi registrada no documento. Não importa o assunto, importa o jeito de registrar."
+   - _tela:_ **cartões**: a mesma informação, "obra da praça", aparece como texto, mapa, foto e vídeo.
+2. **generos**
+   - "Textual: escrito, à mão, datilografado ou impresso. Ofício, ata, certidão. Cartográfico: representa áreas, como mapas e plantas."
+   - "Iconográfico: imagem fixa, como fotografia, slide e desenho. Filmográfico: imagem em movimento, como filme e vídeo. Sonoro: som, como gravação de reunião."
+   - "Micrográfico: em microforma, como o microfilme e a microficha. E informático, ou digital: produzido e lido pelo computador."
+   - _tela:_ **classificação em caixas**: sete caixas que entram junto com a fala, cada uma recebendo os seus exemplos.
+3. **armadilha**
+   - "As trocas mais comuns na prova: foto é iconográfica, não textual. Planta de obra é cartográfica, não iconográfica. E microfilme é micrográfico."
+   - "Um mesmo assunto pode estar em vários gêneros. A obra da praça pode ter ofício, planta, foto e vídeo, cada um no seu gênero."
+   - _tela:_ **tabela comparativa**: "parece" × "é", com três linhas que se corrigem. Fala 2: volta a imagem da abertura, e cada versão da "obra da praça" ganha a etiqueta do seu gênero.
+4. **relampago**
+   - "Pergunta-relâmpago: o áudio da reunião do conselho é de que gênero? Sonoro."
+   - _tela:_ **pergunta-relâmpago** com uma onda de som e o contador de três segundos.
+
+**Resumo:** "Gênero: como a informação foi registrada" · "Foto é iconográfica, mapa é cartográfico" · "Microfilme é micrográfico".
+
+> Questões-alvo: 6da7eca6-b34e-53d7-a152-9d107433b6b4, 8f4bab12-c25c-56ba-88dc-6cafa26ddde1
+> Fonte: Dicionário Brasileiro de Terminologia Arquivística (Arquivo Nacional, 2005), verbete "gênero documental"; doutrina arquivística (Marilena Leite Paes).
+
+---
+
+## VA-464 · Planejamento e tomada de decisão
+`planejamento-decisao-nas-organizacoes` · Teoria geral da administração · 5 questões · lote 0
+
+1. **planejar**
+   - "Planejar é definir aonde a organização quer chegar e como vai chegar. É a primeira função da administração, e serve para reduzir a incerteza."
+   - "Atenção: planejar não elimina o risco e nunca aumenta a incerteza. Ele diminui a chance de errar o caminho."
+   - _tela:_ **fluxograma** P → O → D → C com o P aceso; uma névoa de "incerteza" diminui quando o plano aparece. Fala 2: um cartão "aumenta a incerteza" é riscado.
+2. **niveis**
+   - "O planejamento tem três níveis. Estratégico: a cúpula, longo prazo, a organização inteira. Tático: a média gerência, médio prazo, cada departamento. Operacional: a base, curto prazo, cada tarefa."
+   - _tela:_ **pirâmide e níveis**: três andares com quem faz, prazo e alcance de cada um.
+3. **diagnostico**
+   - "O planejamento estratégico começa pelo diagnóstico: onde estamos? Olha para dentro, as forças e fraquezas, e para fora, as oportunidades e ameaças. É a análise SWOT."
+   - _tela:_ **tabela comparativa** em quatro quadrantes: forças e fraquezas (interno) × oportunidades e ameaças (externo).
+4. **decisao**
+   - "Decidir é escolher entre alternativas para resolver um problema ou atingir um objetivo."
+   - "Decisões programadas são rotineiras e seguem regras prontas. Não programadas são novas, sem receita, e pedem análise."
+   - "O processo de decidir passa por etapas: entender o problema, levantar alternativas, escolher, executar e avaliar o resultado."
+   - _tela:_ **classificação em caixas**: "programada" (rotina, regra pronta) e "não programada" (novidade, análise), com exemplos caindo em cada uma. Fala 3: **fluxograma** de cinco passos do processo decisório.
+
+**Resumo:** "Planejar reduz a incerteza" · "Estratégico, tático e operacional" · "SWOT: forças, fraquezas, oportunidades, ameaças".
+
+> Questões-alvo: 165d8ce7-b00b-5106-856d-f91803b2db21, 01700a6d-8485-5d8c-80ba-1d699f1843d3, 083873eb-7de2-5f08-a54b-6128e0337873, 31f24d2e-3eaa-55a3-8e8a-c69158f06a11
+> Fonte: teoria geral da administração (Chiavenato; Djalma de Oliveira, Planejamento Estratégico), sem norma legal.
+
+---
+
+## VA-465 · Como corrigir um lançamento errado
+`correcao-lancamento-errado-depreciacao` · Contabilidade geral · 6 questões · lote 0
+
+1. **certo**
+   - "Primeiro, o lançamento certo da depreciação: debita a despesa de depreciação, que reduz o resultado, e credita a depreciação acumulada, que reduz o valor do bem."
+   - "O bem em si, como a conta de veículos, não é tocado. Ele fica pelo custo, e a depreciação acumulada fica ao lado, como redutora."
+   - _tela:_ **tabela comparativa** em T: débito "despesa de depreciação" e crédito "depreciação acumulada". Fala 2: a conta "veículos" com um cadeado e, abaixo, "(−) depreciação acumulada".
+2. **erro**
+   - "Agora um erro inventado: o contador debitou a depreciação acumulada e creditou o próprio veículo. As duas contas ficaram erradas, e a despesa nem apareceu."
+   - _tela:_ **cartões**: o lançamento errado aparece com as contas piscando em vermelho.
+3. **estorno**
+   - "A correção clássica é o estorno: um lançamento igual ao errado, mas com débito e crédito invertidos. Ele anula o erro. Depois se faz o lançamento certo."
+   - "Também existem a retificação por transferência, quando só a conta está trocada, e a complementação, quando o valor ficou menor."
+   - _tela:_ **fluxograma**: lançamento errado → estorno (setas invertidas) → saldo zerado → lançamento correto. Fala 2: duas caixas menores, "transferência" e "complementação".
+4. **efeito**
+   - "E todo erro tem efeito. Registrar receita como se fosse empréstimo, por exemplo, aumenta o Passivo sem motivo e esconde o resultado. O patrimônio fica distorcido."
+   - _tela:_ **contador e percentuais**: Passivo sobe indevidamente e o resultado desce, com o aviso "distorção".
+
+**Resumo:** "Depreciação: débito na despesa, crédito na acumulada" · "Estorno inverte o lançamento errado" · "Depois, lance o certo".
+
+> Questões-alvo: 055ae4a3-6511-532c-a77d-aa66ef0481cf, 2defe4c3-927c-5973-94d4-03cd79880b9a, 777ec064-4d4a-5d35-ac6d-9fd8d7f542e1
+> Fonte: ITG 2000 (R1), Escrituração Contábil (CFC), itens 31 a 36 (retificação de lançamentos): cfc.org.br; NBC TSP 07 (Ativo Imobilizado).
+
+---
+
+## VA-466 · Princípios do orçamento público
+`principios-orcamento-publico` · Contabilidade pública · 6 questões · lote 0
+
+1. **unidade**
+   - "Os princípios orçamentários são as regras de base da lei do orçamento. Unidade: cada ente tem um só orçamento. Universalidade: todas as receitas e despesas estão nele."
+   - _tela:_ **classificação em caixas**: uma caixa única "orçamento do município" recebendo todas as receitas e despesas.
+2. **anualidade**
+   - "Anualidade: o orçamento vale para um exercício financeiro, que no Brasil coincide com o ano civil."
+   - "Exclusividade: a lei do orçamento não pode tratar de assunto estranho. Só cabe previsão de receita e fixação de despesa, com duas exceções: autorizar créditos suplementares e operações de crédito."
+   - _tela:_ **linha do tempo** de 1º de janeiro a 31 de dezembro. Fala 2: **cartão de lei** "CF, art. 165, § 8º" com as duas exceções destacadas.
+3. **bruto**
+   - "Orçamento bruto: as receitas e despesas aparecem pelo valor total, sem descontar uma da outra. Não afetação: em regra, imposto não pode ser vinculado a despesa específica, com as exceções da Constituição, como saúde e educação."
+   - _tela:_ **tabela comparativa**: "bruto" (100 de receita e 30 de despesa) × "líquido" (70) riscado. Fala de não afetação com um cadeado aberto em saúde e educação.
+4. **extra**
+   - "Nem todo dinheiro que passa pelo cofre é orçamentário. Retenções de terceiros, cauções e ARO entram e saem como extraorçamentários, porque pertencem a outros ou serão devolvidos."
+   - _tela:_ **classificação em caixas**: caixa "orçamentário" e caixa "extraorçamentário", com retenções, cauções e ARO indo para a segunda.
+
+**Resumo:** "Unidade e universalidade: um orçamento com tudo" · "Exclusividade: só receita e despesa" · "Retenção e caução são extraorçamentárias".
+
+> Questões-alvo: 12d87bc7-aa66-53d1-9861-67a22c63647c, 2b5049c3-ca88-5b56-b018-711f2ac7775b, 7a76c91a-0d69-5421-a3fb-4210ff639565, a0423afe-d37f-5ed7-8b69-8c03a5050fc0
+> Fonte: Lei 4.320/1964, arts. 2º, 3º, 6º e 34 (planalto.gov.br/ccivil_03/leis/l4320.htm); CF, arts. 165, § 8º, e 167, IV.
+
+---
+
+## VA-467 · Bens públicos
+`bens-publicos-classificacao-regime-juridico` · Direito administrativo · 6 questões · lote 0
+
+1. **classes**
+   - "O Código Civil divide os bens públicos em três classes. De uso comum do povo: ruas, praças, rios e estradas, que todos usam."
+   - "De uso especial: os que servem ao funcionamento do serviço, como a sede da prefeitura e a escola. E dominicais: os que não têm destinação pública, o patrimônio disponível do Estado."
+   - _tela:_ **classificação em caixas**: três caixas que entram uma a uma, com praça, prédio da prefeitura e terreno vazio com placa "patrimônio".
+2. **regime**
+   - "Os bens públicos têm proteções especiais. São imprescritíveis: não podem ser adquiridos por usucapião."
+   - "São impenhoráveis: não servem para pagar dívidas em execução. E os de uso comum e especial são inalienáveis enquanto mantiverem essa destinação."
+   - _tela:_ **cartão de lei**: "CC, arts. 99 a 102" com três escudos: imprescritível, impenhorável, inalienável.
+3. **dominicais**
+   - "Já os dominicais podem ser vendidos, desde que se cumpram as exigências da lei, como autorização e licitação."
+   - _tela:_ **fluxograma**: bem dominical → autorização e avaliação → leilão ou concorrência → venda.
+4. **afetacao**
+   - "Um bem pode mudar de classe. Afetação é dar destinação pública a um bem. Desafetação é tirar essa destinação, e aí ele pode virar dominical."
+   - _tela:_ **linha do tempo**: terreno dominical → afetação (vira escola) → desafetação (volta a ser dominical).
+
+**Resumo:** "Uso comum, uso especial e dominicais" · "Imprescritíveis e impenhoráveis" · "Dominical pode ser vendido, na forma da lei".
+
+> Questões-alvo: 5a98883e-6b26-53ef-9fe5-4e33db4f5c88, 99e5b032-a899-5c2c-83d5-56f8347dfe0d
+> Fonte: Código Civil, arts. 98 a 103 (planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm); CF, arts. 183, § 3º, e 191, parágrafo único; Lei 14.133/2021, art. 76.
+> Duas questões que caíram no tema (aa23e972…, ba73b470…) são sobre conceito de direito administrativo e serviços públicos; não entram neste vídeo.
+
+---
+
+## VA-468 · Resultado primário e regras da LRF para crédito
+`regras-lrf-sobre-receita-credito` · Lei de Responsabilidade Fiscal · 6 questões · lote 0
+
+1. **receita**
+   - "A Lei de Responsabilidade Fiscal começa a gestão pela receita: cada ente tem de instituir, prever e cobrar de fato todos os tributos da sua competência."
+   - _tela:_ **cartão de lei**: "LC 101, art. 11" com "instituir, prever e efetivamente arrecadar" destacados.
+2. **regra-de-ouro**
+   - "Na previsão do orçamento, a receita de operações de crédito não pode ser maior que as despesas de capital. Empréstimo é para investir, não para pagar o dia a dia."
+   - _tela:_ **tabela comparativa**: duas barras, "operações de crédito" e "despesas de capital", com a primeira sempre menor ou igual. Um selo "regra de ouro".
+3. **primario**
+   - "O resultado primário mostra se o ente vive dentro do que arrecada. Tira da conta tudo o que é financeiro: do lado da receita, empréstimos recebidos e rendimentos de aplicação; do lado da despesa, juros e amortização da dívida."
+   - "O que sobra é receita primária menos despesa primária. Já o resultado nominal inclui os juros."
+   - _tela:_ **fluxograma** em funil: receitas totais menos financeiras = primárias; despesas totais menos juros e amortização = primárias. Fala 2: **contador** primário × nominal, com a barra de juros entrando só no nominal.
+4. **anexo**
+   - "As metas de resultado primário e nominal, para o ano e os dois seguintes, ficam no Anexo de Metas Fiscais, que acompanha a LDO."
+   - _tela:_ **cartões**: pasta da LDO com o anexo grampeado e uma **linha do tempo** de três anos.
+
+**Resumo:** "Cobrar todos os tributos da competência" · "Crédito não passa das despesas de capital" · "Primário: sem receitas e despesas financeiras".
+
+> Questões-alvo: 48c14fb8-b77b-5357-adf2-b8738bcd0e54, 905311f1-98bd-54a4-8487-057483c24dd6, ad1403d5-ab3a-541b-8a5a-837885940849, faa9754b-a9e1-5bc1-a445-372cff6cb4e0
+> Fonte: LC 101/2000, arts. 4º § 1º, 11 e 12 § 2º (planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm, conferido em 08/12/2026); CF, art. 167, III; Manual de Demonstrativos Fiscais (STN), resultado primário.
+
+---
+
+## VA-469 · Cargo público e formas de provimento
+`estatuto-provimento-nacionalidade-cargo-publico` · Servidores públicos · 6 questões · lote 0
+
+1. **cargo**
+   - "Cargo público é o conjunto de atribuições e responsabilidades de um servidor. Ele é criado por lei, com nome próprio e vencimento pago pelos cofres públicos."
+   - "E é aberto a brasileiros e também a estrangeiros, na forma da lei."
+   - _tela:_ **cartão de lei**: "Lei 8.112/1990, art. 3º" com "criado por lei", "denominação própria" e "vencimento pelos cofres públicos" destacados. Fala 2: **cartão de lei** "CF, art. 37, I".
+2. **provimento**
+   - "Provimento é o ato de preencher o cargo. A forma inicial é a nomeação. As outras acontecem com quem já é servidor."
+   - _tela:_ **fluxograma**: cargo vago → provimento → servidor no cargo, com "nomeação" como porta de entrada.
+3. **formas**
+   - "Readaptação: o servidor vai para um cargo compatível com uma limitação de saúde. Reversão: o aposentado volta à ativa."
+   - "Reintegração: o estável volta ao cargo quando a demissão é anulada. Recondução: o estável volta ao cargo anterior, por exemplo ao ser reprovado no estágio de outro cargo. Aproveitamento: quem estava em disponibilidade volta a um cargo."
+   - _tela:_ **classificação em caixas**: cinco caixas que entram uma por vez, cada uma com um ícone: muleta, relógio de aposentadoria, martelo de juiz anulando, seta de volta, cadeira vazia sendo ocupada.
+4. **macete**
+   - "Macete: reintegração é de quem foi demitido injustamente. Reversão é de aposentado. Readaptação é de saúde. A prova adora trocar essas três definições."
+   - _tela:_ **tabela comparativa**: "quem volta" × "forma", com três linhas que se embaralham e se reorganizam no lugar certo.
+
+**Resumo:** "Cargo: criado por lei, nome próprio" · "Reversão: aposentado; reintegração: demissão anulada" · "Readaptação: limitação de saúde".
+
+> Questões-alvo: 12d6ba3e-874e-518c-a9e3-a27c1aa88d22, 7ce656b4-3485-5bb5-99e5-735f3540a7d9, 9785394f-cd14-5895-bcc1-a45c16772216, a7896b39-5a1f-5b1b-9146-a96d7dfdda67
+> Fonte: CF, art. 37, I; Lei 8.112/1990, arts. 3º, 8º, 24, 25, 28, 29 e 30 (planalto.gov.br/ccivil_03/leis/l8112cons.htm).
+> ⚖️ Três questões-alvo são de estatutos de outros municípios, que repetem as definições do estatuto federal. Conferir o estatuto de Palmital antes de gravar; o vídeo não cita município.
+
+---
+
+## VA-470 · Risco de auditoria e seus componentes
+`componentes-risco-auditoria` · Auditoria · 5 questões · lote 0
+
+1. **distorcao**
+   - "Distorção é a diferença entre o que a demonstração contábil mostra e o que ela deveria mostrar, em valor, classificação ou divulgação. Pode vir de erro ou de fraude."
+   - "Erro é sem intenção. Fraude é intencional, para obter vantagem."
+   - _tela:_ **tabela comparativa**: "demonstração apresentada" × "como deveria ser", com a diferença destacada como "distorção". Fala 2: dois cartões, "erro: sem querer" e "fraude: de propósito".
+2. **risco**
+   - "Risco de auditoria é o auditor dar uma opinião inadequada quando há distorção relevante. Ele tem dois componentes: o risco de distorção relevante e o risco de detecção."
+   - _tela:_ **pirâmide e níveis**: "risco de auditoria" no topo, apoiado em dois blocos: "distorção relevante" e "detecção".
+3. **componentes**
+   - "O risco de distorção relevante, por sua vez, se divide em dois. Risco inerente: a chance de uma conta ter distorção por natureza, antes de qualquer controle. Risco de controle: a chance de o controle interno da entidade não pegar a distorção."
+   - "E o risco de detecção é do próprio auditor: os procedimentos dele não encontrarem a distorção."
+   - _tela:_ **fluxograma** em camadas: distorção nasce (inerente) → passa pela peneira do controle interno (controle) → passa pela lupa do auditor (detecção).
+4. **relacao**
+   - "Quanto maiores o risco inerente e o de controle, mais o auditor precisa trabalhar para reduzir o risco de detecção."
+   - _tela:_ **contador e percentuais**: duas barras sobem e a barra de detecção aceitável desce, como uma gangorra.
+
+**Resumo:** "Erro sem querer, fraude de propósito" · "Risco de distorção: inerente e de controle" · "Detecção é risco do auditor".
+
+> Questões-alvo: 2c9e790c-21af-532e-a225-75a589c64a86, 64449090-6c5c-5794-ba79-cdefb5f0ecb2, d1fd2fd2-723f-5f20-ba60-9caec1758ea9, d8d47109-7c78-52e7-9990-23dc3154a9e5
+> Fonte: NBC TA 200 (R1), item 13 (definições), e NBC TA 240 (fraude), CFC: cfc.org.br.
+
+---
+
+## VA-471 · Princípios das licitações
+`principios-que-regem-licitacoes-publicas` · Licitações (Lei 14.133/2021) · 5 questões · lote 0
+
+1. **lista**
+   - "A Lei catorze mil cento e trinta e três traz uma lista longa de princípios. Começa pelos cinco da Constituição: legalidade, impessoalidade, moralidade, publicidade e eficiência."
+   - _tela:_ **cartão de lei**: "Lei 14.133, art. 5º" com as cinco primeiras palavras formando L·I·M·P·E.
+2. **proprios**
+   - "Depois vêm os próprios das licitações: interesse público, probidade, igualdade, planejamento, transparência, eficácia, segregação de funções, motivação, vinculação ao edital, julgamento objetivo, segurança jurídica, razoabilidade, competitividade, proporcionalidade, celeridade, economicidade e desenvolvimento nacional sustentável."
+   - _tela:_ **classificação em caixas**: uma nuvem de palavras que cai em caixas temáticas: "disputa justa", "processo bem feito", "dinheiro bem gasto".
+3. **chave**
+   - "Alguns caem mais. Igualdade: todos disputam nas mesmas condições, sem marca indicada sem motivo. Vinculação ao edital: o edital é a lei da licitação. Julgamento objetivo: vence por critério do edital, e não por gosto."
+   - "Segregação de funções: quem pede, quem compra e quem fiscaliza não podem ser a mesma pessoa."
+   - _tela:_ **tabela comparativa** que se monta: "princípio" × "o que exige na prática". Fala 2: três bonecos separados por divisórias: pede, compra, fiscaliza.
+4. **armadilha**
+   - "A pegadinha é trocar a palavra pelo oposto: pessoalidade, ineficiência, julgamento subjetivo. Se soar como o contrário de um princípio, está errado."
+   - _tela:_ **classificação em caixas**: caixa vermelha "oposto" recebe pessoalidade, ineficiência e subjetivo, cada um com o original em verde ao lado.
+
+**Resumo:** "LIMPE e mais os princípios das licitações" · "Edital é a lei da licitação" · "Oposto do princípio é armadilha".
+
+> Questões-alvo: 55e629bc-8695-54ae-9061-3b4cf344f7ac, f6db1f95-36d4-5992-9d80-88d0ec579cee, 3660ac56-3408-5f35-b45c-895a65c6a579, 04e8ce72-845e-58bb-a2e6-897c3c73ea29, db909be9-5b96-5d6d-99f0-35238a82e791
+> Fonte: Lei 14.133/2021, art. 5º: planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm (conferido em 08/12/2026).
+
+---
+
+## VA-472 · Receita corrente e receita de capital
+`receita-orcamentaria-corrente-capital` · Contabilidade pública · 5 questões · lote 0
+
+1. **ideia**
+   - "A receita orçamentária é dividida em duas grandes categorias econômicas: correntes e de capital."
+   - _tela:_ **classificação em caixas**: duas caixas grandes, "corrente" e "capital", com o cartão de lei "Lei 4.320, art. 11".
+2. **correntes**
+   - "Correntes são as do dia a dia: tributária, de contribuições, patrimonial, agropecuária, industrial, de serviços e as transferências correntes, como a cota de impostos repartidos pela Constituição."
+   - "Dívida ativa recebida também é corrente. E os juros e a multa entram junto, como receita orçamentária."
+   - _tela:_ **classificação em caixas**: os cartões caem em "corrente". Fala 2: um boleto "principal + juros + multa" entra inteiro na mesma caixa.
+3. **capital**
+   - "De capital são as que mudam o patrimônio: operações de crédito de longo prazo, venda de bens, amortização de empréstimos concedidos e transferências de capital, como o dinheiro de outro ente para comprar um imóvel ou fazer uma obra."
+   - _tela:_ **classificação em caixas**: os cartões caem em "capital": banco, martelo de leilão, seta de retorno de empréstimo, casa.
+4. **fora**
+   - "E a ARO, o empréstimo de curto prazo para cobrir falta de caixa? Não é receita orçamentária. É extraorçamentária, porque será devolvida no mesmo ano."
+   - _tela:_ **classificação em caixas**: terceira caixa, cinza, "extraorçamentária", recebe a ARO.
+5. **relampago**
+   - "Pergunta-relâmpago com exemplo inventado: a prefeitura vendeu num leilão carros velhos. Corrente ou capital? Capital, porque é alienação de bens."
+   - _tela:_ **pergunta-relâmpago** com o contador de três segundos.
+
+**Resumo:** "Corrente: tributos, serviços, transferências" · "Capital: crédito, venda de bens, transferências de capital" · "ARO é extraorçamentária".
+
+> Questões-alvo: 31082499-bdda-5696-b30a-d84c334d48fc, 47ab0f95-22c0-5eb4-b5e2-8861da7304fd, 61911208-8e8e-5ad0-b5ff-fcef41b7514f, 6db5fc6a-6dcf-5a33-9125-7639f4371f1c
+> Fonte: Lei 4.320/1964, art. 11 e art. 39 (planalto.gov.br/ccivil_03/leis/l4320.htm); MCASP (STN, edição vigente), Parte I, receita orçamentária.
+> Slug da fila era `receita-orcamentaria`; trocado porque dívida ativa e receita extraorçamentária já estão no VA-059. Aqui o foco é a classificação corrente × capital.
