@@ -1,0 +1,1155 @@
+{
+  "assunto": "palmital-codigo-obras",
+  "nome": "Código de Obras de Palmital (LC 09/2023, atual LC 10/2023)",
+  "cargos": [
+    "305",
+    "103"
+  ],
+  "questoes": [
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), a obra de substituição parcial dos elementos construtivos ou estruturais de uma edificação que altera sua área, forma ou altura, por acréscimo ou decréscimo, é classificada como:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "construção."
+        },
+        {
+          "letra": "B",
+          "texto": "reforma sem modificação de área construída."
+        },
+        {
+          "letra": "C",
+          "texto": "reforma com modificação de área construída."
+        },
+        {
+          "letra": "D",
+          "texto": "obra complementar."
+        },
+        {
+          "letra": "E",
+          "texto": "demolição parcial."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 2º, inciso III, define reforma com modificação de área construída como a substituição parcial de elementos construtivos ou estruturais que altera a área, a forma ou a altura da edificação, por acréscimo ou decréscimo. Construção é edificação nova e autônoma; reforma sem modificação não mexe em área, forma ou altura.",
+      "aula": {
+        "titulo": "Como o Código de Obras classifica as obras",
+        "texto": "O Código de Obras de Palmital separa as obras em **três tipos**, conforme o que acontece com a edificação: se ela é nova, se só troca partes sem mudar o tamanho, ou se troca partes e muda o tamanho. Essa classificação decide se a obra precisa de alvará.",
+        "exemplos": [
+          "Levantar uma casa nova num terreno vazio é um tipo de obra.",
+          "Trocar o telhado mantendo o mesmo formato e a mesma área é outro tipo.",
+          "Pense em qual palavra muda: área, forma ou altura."
+        ],
+        "macete": "Mudou tamanho, forma ou altura? Então a reforma \"modifica a área\".",
+        "atencao": "Diminuir a área também conta como modificação, não só aumentar."
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 2º, III"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), as edificações devem ser projetadas para permitir o acesso, a circulação e a utilização por pessoas com deficiência, seguindo a NBR 9050. Essa exigência NÃO se aplica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "às escolas e creches."
+        },
+        {
+          "letra": "B",
+          "texto": "aos templos religiosos."
+        },
+        {
+          "letra": "C",
+          "texto": "aos edifícios de uso público."
+        },
+        {
+          "letra": "D",
+          "texto": "aos estabelecimentos comerciais."
+        },
+        {
+          "letra": "E",
+          "texto": "à habitação de caráter permanente unifamiliar."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 4º manda que as edificações sejam acessíveis conforme a NBR 9050/2015, exceto as destinadas à habitação de caráter permanente unifamiliar (a casa de uma só família).",
+      "aula": {
+        "titulo": "Acessibilidade no Código de Obras",
+        "texto": "A acessibilidade garante que pessoas com deficiência ou mobilidade reduzida entrem, circulem e usem os prédios. O Código de Obras de Palmital remete à **NBR 9050**, norma da ABNT, e abre uma única exceção, ligada ao uso privado de uma só família.",
+        "exemplos": [
+          "Rampas com inclinação adequada.",
+          "Portas mais largas para cadeira de rodas.",
+          "Vagas reservadas perto da entrada."
+        ],
+        "macete": "Prédio que recebe público: acessibilidade sempre.",
+        "atencao": "A mesma exceção aparece em outros artigos do código (portas e rampas)."
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 4º"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), os dispositivos usados por empreendimentos para controlar o aumento da vazão máxima de águas pluviais devem ser verificados para um tempo de retorno de, no mínimo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5 anos."
+        },
+        {
+          "letra": "B",
+          "texto": "10 anos."
+        },
+        {
+          "letra": "C",
+          "texto": "15 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "20 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "50 anos."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O parágrafo único do art. 6º exige que os dispositivos de manutenção da vazão máxima sejam verificados para tempo de retorno de no mínimo 20 (vinte) anos.",
+      "aula": {
+        "titulo": "Tempo de retorno da chuva",
+        "texto": "Em drenagem, **tempo de retorno** é o intervalo médio, em anos, em que uma chuva forte de certa intensidade volta a acontecer. Quanto maior o tempo de retorno usado no cálculo, maior a chuva que o sistema aguenta.",
+        "exemplos": [
+          "Um bueiro calculado para chuva rara aguenta mais água.",
+          "A Lei de Parcelamento de Palmital também pede tempo de retorno no projeto de águas pluviais do loteamento."
+        ],
+        "macete": "Os dois números de drenagem nas leis de Palmital coincidem.",
+        "atencao": null
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 6º, parágrafo único"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), só poderão ser inscritos no Município, para projetar e executar obras, os profissionais registrados:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "no CREA-PR ou no CAU-PR."
+        },
+        {
+          "letra": "B",
+          "texto": "apenas no CREA-PR."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas no CAU-PR."
+        },
+        {
+          "letra": "D",
+          "texto": "na Associação Brasileira de Normas Técnicas."
+        },
+        {
+          "letra": "E",
+          "texto": "no Conselho Municipal da Cidade."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 17 diz que só poderão ser inscritos no Município os profissionais registrados no Conselho Regional de Engenharia e Agronomia do Paraná (CREA-PR) ou no Conselho de Arquitetura e Urbanismo do Paraná (CAU-PR).",
+      "aula": {
+        "titulo": "Quem pode assinar uma obra",
+        "texto": "Obra precisa de **profissional habilitado**: alguém registrado no conselho da sua profissão. Engenheiros têm um conselho; arquitetos e urbanistas têm outro. A ABNT faz normas técnicas, mas não registra profissionais.",
+        "exemplos": [
+          "A ART é o documento do engenheiro que assume a obra.",
+          "O RRT é o documento equivalente do arquiteto.",
+          "O CONCIDADE é um conselho de política urbana, não de registro profissional."
+        ],
+        "macete": "ART combina com CREA; RRT combina com CAU.",
+        "atencao": null
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 17"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), quando o responsável técnico pede a baixa de sua responsabilidade, o proprietário deve providenciar novo responsável técnico, sob pena de não prosseguir com a obra, no prazo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "48 horas."
+        },
+        {
+          "letra": "B",
+          "texto": "5 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "10 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "15 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "30 dias."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O § 1º do art. 18 fixa o prazo de dez dias para o proprietário providenciar novo responsável técnico, que enviará a ART ou o RRT ao Município.",
+      "aula": {
+        "titulo": "Troca do responsável técnico",
+        "texto": "A obra não pode ficar sem um profissional responsável. Quando ele sai, comunica por escrito ao Município, que faz vistoria antes de dar a baixa. O dono da obra tem um **prazo curto** para pôr outro no lugar, senão a obra para.",
+        "exemplos": [
+          "A troca pode ser feita num só documento, com a assinatura do proprietário.",
+          "A mudança fica anotada no alvará de construção."
+        ],
+        "macete": "O código usa vários prazos em dias; anote cada um com sua situação.",
+        "atencao": "Não confunda com o prazo de defesa contra auto de infração."
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 18, § 1º"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), a execução das obras de construção e de reforma será precedida, na ordem, de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "alvará de licença, consulta prévia e aprovação do projeto definitivo."
+        },
+        {
+          "letra": "B",
+          "texto": "consulta prévia, aprovação do projeto definitivo e liberação do alvará de licença para construção."
+        },
+        {
+          "letra": "C",
+          "texto": "aprovação do projeto definitivo, habite-se e consulta prévia."
+        },
+        {
+          "letra": "D",
+          "texto": "consulta prévia, habite-se e alvará de licença para construção."
+        },
+        {
+          "letra": "E",
+          "texto": "vistoria de conclusão, consulta prévia e aprovação do projeto."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 19 lista as etapas que antecedem a obra: consulta prévia; aprovação de projeto definitivo; liberação do alvará de licença para construção. O habite-se (certificado de vistoria de conclusão) vem depois da obra pronta.",
+      "aula": {
+        "titulo": "O caminho da licença de uma obra",
+        "texto": "Antes de construir, o interessado percorre etapas: primeiro **pergunta** ao Município o que pode fazer no lote, depois **aprova** o projeto e só então **recebe a licença**. Ao terminar, pede a vistoria final.",
+        "exemplos": [
+          "Na consulta prévia vão o nome do dono, a finalidade da obra e o croqui do lote.",
+          "O habite-se atesta que a obra pronta pode ser ocupada."
+        ],
+        "macete": "Perguntar, aprovar, licenciar, construir, vistoriar.",
+        "atencao": "O habite-se nunca vem antes da obra."
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 19"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), o prazo máximo para aprovação do projeto definitivo, contado da entrada do projeto corrigido no órgão municipal competente, é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 dias."
+        },
+        {
+          "letra": "B",
+          "texto": "15 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "60 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "30 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "90 dias."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O parágrafo único do art. 21 fixa em 30 (trinta) dias o prazo máximo para aprovação do projeto, a partir da entrada do projeto definitivo corrigido.",
+      "aula": {
+        "titulo": "Prazos da Prefeitura na aprovação",
+        "texto": "O Código de Obras não obriga só o cidadão: também dá **prazos ao Município** para responder. Isso evita que um projeto fique parado sem resposta.",
+        "exemplos": [
+          "Há prazo para a Prefeitura fazer a vistoria do habite-se.",
+          "A partir da terceira análise do mesmo projeto, cobra-se nova taxa a cada reentrada."
+        ],
+        "macete": null,
+        "atencao": "O prazo conta da entrada do projeto já corrigido."
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 21, parágrafo único"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), dispensa licença a seguinte obra:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "construção de muro divisório lateral ou de fundos com até 2,50 m de altura."
+        },
+        {
+          "letra": "B",
+          "texto": "construção de uma edícula nos fundos do lote."
+        },
+        {
+          "letra": "C",
+          "texto": "reforma que aumente a área construída."
+        },
+        {
+          "letra": "D",
+          "texto": "demolição de edificação construída no alinhamento predial."
+        },
+        {
+          "letra": "E",
+          "texto": "ampliação de garagem coberta."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 24, inciso III, dispensa de licença a construção de muros divisórios laterais e de fundos com até 2,50 m de altura e os muros frontais. Obras que acrescem área e demolições exigem licença.",
+      "aula": {
+        "titulo": "Obras que não precisam de licença",
+        "texto": "Algumas obras pequenas, que não mudam a área nem a estrutura, são **dispensadas de licença**. O código as lista uma a uma. O que aumenta ou diminui área construída, ou mexe na estrutura, precisa de alvará.",
+        "exemplos": [
+          "Pintar a casa por dentro ou por fora.",
+          "Consertar o passeio em frente ao lote.",
+          "Montar um abrigo provisório para operários de obra já licenciada."
+        ],
+        "macete": "Não mexeu em área nem em estrutura: provavelmente dispensa.",
+        "atencao": "Muro tem limite de altura para ser dispensado."
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 24, III"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), o alvará de construção, depois de aprovado o projeto, terá prazo de validade de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "seis meses, improrrogável."
+        },
+        {
+          "letra": "B",
+          "texto": "um ano, prorrogável uma vez."
+        },
+        {
+          "letra": "C",
+          "texto": "três anos, sem revalidação."
+        },
+        {
+          "letra": "D",
+          "texto": "cinco anos."
+        },
+        {
+          "letra": "E",
+          "texto": "dois anos, podendo ser revalidado pelo mesmo prazo a pedido do interessado."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 25 dá ao alvará de construção validade de dois anos, revalidável pelo mesmo prazo mediante solicitação. O § 2º ainda permite prazos maiores conforme as características da obra.",
+      "aula": {
+        "titulo": "Validade do alvará",
+        "texto": "O alvará é a licença para construir. Ele **vence**: se a obra não acabar no prazo, o responsável ou o dono pede prorrogação por escrito. O Município pode dar prazo maior para obras grandes.",
+        "exemplos": [
+          "Uma obra parada que passa da validade precisa pedir prorrogação para continuar.",
+          "Cópia do projeto aprovado e o alvará ficam na obra para a fiscalização."
+        ],
+        "macete": null,
+        "atencao": "A revalidação depende de pedido do interessado; não é automática."
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 25"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), a demolição exige que o proprietário apresente profissional legalmente habilitado, entre outros casos, quando a edificação tiver mais de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "oito metros de altura."
+        },
+        {
+          "letra": "B",
+          "texto": "três metros de altura."
+        },
+        {
+          "letra": "C",
+          "texto": "dois pavimentos."
+        },
+        {
+          "letra": "D",
+          "texto": "cem metros quadrados."
+        },
+        {
+          "letra": "E",
+          "texto": "vinte anos de construção."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O § 1º do art. 27 exige profissional habilitado na demolição de edificação de mais de oito metros de altura, de edificação construída no alinhamento predial ou quando o Município entender conveniente.",
+      "aula": {
+        "titulo": "Demolição com segurança",
+        "texto": "Demolir também é obra e depende de **comunicação prévia** e de alvará de demolição, dado após vistoria. Em prédios mais altos ou colados na calçada, o risco é maior, e a lei pede um profissional.",
+        "exemplos": [
+          "Prédio no alinhamento predial fica encostado no passeio, perto dos pedestres.",
+          "O alvará de demolição pode sair junto com o de construção."
+        ],
+        "macete": null,
+        "atencao": "O critério da lei é altura em metros, não número de pavimentos."
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 27, § 1º"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), a edificação ameaçada de desabamento, a juízo do órgão municipal competente, deverá ser demolida pelo proprietário no prazo máximo de até:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dez dias após a notificação."
+        },
+        {
+          "letra": "B",
+          "texto": "trinta dias após a notificação."
+        },
+        {
+          "letra": "C",
+          "texto": "sessenta dias após regular notificação."
+        },
+        {
+          "letra": "D",
+          "texto": "noventa dias após a vistoria."
+        },
+        {
+          "letra": "E",
+          "texto": "cento e vinte dias após a vistoria."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Pelo § 2º do art. 27, o prazo máximo é de até sessenta dias após regular notificação. Se o prazo vencer ou o dono se recusar, o Município faz a demolição (§ 3º) e cobra as despesas com acréscimo de 20% (§ 4º).",
+      "aula": {
+        "titulo": "Prédio que ameaça cair",
+        "texto": "Quando um prédio ameaça desabar, o dono é **notificado** para demolir. Se não fizer, o Município demole e manda a conta, com um acréscimo de multa sobre o valor gasto.",
+        "exemplos": [
+          "O infrator tem 5 dias para reembolsar o Município depois da demolição feita por ele.",
+          "A multa sobre as despesas é um percentual do valor gasto pela Administração."
+        ],
+        "macete": null,
+        "atencao": "Há três números no mesmo artigo: prazo para demolir, prazo para reembolsar e percentual da multa."
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 27, §§ 2º a 4º"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), a vistoria para expedição do certificado de conclusão de obra (habite-se) deve ser feita no prazo máximo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "48 horas a contar do requerimento."
+        },
+        {
+          "letra": "B",
+          "texto": "5 dias a contar do requerimento."
+        },
+        {
+          "letra": "C",
+          "texto": "15 dias a contar da conclusão."
+        },
+        {
+          "letra": "D",
+          "texto": "30 dias a contar da conclusão."
+        },
+        {
+          "letra": "E",
+          "texto": "10 dias a contar do requerimento."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 31 fixa o prazo máximo de 10 (dez) dias, a contar do requerimento, para a vistoria, e a decisão sobre o certificado deve sair no mesmo prazo.",
+      "aula": {
+        "titulo": "O habite-se",
+        "texto": "O **habite-se** (certificado de vistoria de conclusão) atesta que a obra pronta tem condições de uso: segurança, instalações funcionando, esgoto resolvido e conforto mínimo. Pede-se com taxa paga e comprovante de ISSQN.",
+        "exemplos": [
+          "Prédio com loja embaixo e casa em cima, usados separadamente, pode ter habite-se parcial.",
+          "Ocupar prédio sem o certificado leva à interdição."
+        ],
+        "macete": null,
+        "atencao": "O habite-se parcial não substitui o definitivo."
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 31"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), é atividade que caracteriza o início de uma construção:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a colocação da placa da obra."
+        },
+        {
+          "letra": "B",
+          "texto": "a abertura de cavas para fundações."
+        },
+        {
+          "letra": "C",
+          "texto": "a limpeza do terreno."
+        },
+        {
+          "letra": "D",
+          "texto": "o pedido de consulta prévia."
+        },
+        {
+          "letra": "E",
+          "texto": "a instalação do tapume."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O parágrafo único do art. 33 aponta como atividades que caracterizam o início da construção a abertura de cavas para fundações e o início de execução de fundações superficiais. A obra só pode começar depois do alvará.",
+      "aula": {
+        "titulo": "Quando a obra começa, para a lei",
+        "texto": "A lei precisa de um marco objetivo para dizer que a obra **começou**, porque começar sem alvará é infração. O marco escolhido é ligado à parte mais inicial da estrutura.",
+        "exemplos": [
+          "Uma obra com alvará vencido e sem esse marco ainda não começou.",
+          "Leis de zoneamento respeitam alvarás antigos se a construção já tiver sido iniciada."
+        ],
+        "macete": "Pense no que vem por baixo da casa.",
+        "atencao": null
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 33, parágrafo único"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), tapumes e andaimes não poderão ocupar mais do que a metade da largura do passeio, devendo ser mantida livre para pedestres uma faixa mínima de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,80 m."
+        },
+        {
+          "letra": "B",
+          "texto": "1,00 m."
+        },
+        {
+          "letra": "C",
+          "texto": "1,50 m."
+        },
+        {
+          "letra": "D",
+          "texto": "1,20 m."
+        },
+        {
+          "letra": "E",
+          "texto": "2,00 m."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 37 manda manter, no mínimo, 1,20 m livre para pedestres e exige tapumes com no mínimo 2 m de altura.",
+      "aula": {
+        "titulo": "Tapumes e a calçada",
+        "texto": "Tapume é a vedação provisória da obra que protege quem passa. Ele pode avançar sobre a calçada, mas **sem tomar tudo**: a lei garante uma faixa livre para o pedestre e uma altura mínima para o tapume.",
+        "exemplos": [
+          "Obra no alinhamento predial precisa de tapume, salvo muros, grades e pequenos reparos.",
+          "O espaço aéreo do passeio pode ser usado com pé-direito mínimo de 2,10 m."
+        ],
+        "macete": null,
+        "atencao": "São três medidas diferentes no mesmo artigo: faixa livre, altura do tapume e pé-direito do espaço aéreo."
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 37"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), durante a execução da obra, é obrigatória a colocação de andaime de proteção do tipo bandeja salva-vidas em edifícios com:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dois pavimentos ou mais."
+        },
+        {
+          "letra": "B",
+          "texto": "três pavimentos ou mais."
+        },
+        {
+          "letra": "C",
+          "texto": "cinco pavimentos ou mais."
+        },
+        {
+          "letra": "D",
+          "texto": "mais de dez pavimentos."
+        },
+        {
+          "letra": "E",
+          "texto": "qualquer número de pavimentos, desde que no alinhamento."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 39 obriga a bandeja salva-vidas em edifícios de três pavimentos ou mais, observada também a NR-18 do Ministério do Trabalho.",
+      "aula": {
+        "titulo": "Bandeja salva-vidas",
+        "texto": "A **bandeja salva-vidas** é uma plataforma presa à fachada que segura objetos que caem da obra, protegendo trabalhadores e pedestres. O Código de Obras exige a bandeja a partir de certa altura do prédio e manda seguir também a NR-18.",
+        "exemplos": [
+          "A NR-18 trata de segurança do trabalho na construção civil.",
+          "Andaimes suspensos precisam de guarda-corpo de 1,20 m em todos os lados livres."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 39"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), as paredes de alvenaria que dividem habitações distintas ou que forem construídas na divisa do lote deverão ter espessura de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 cm."
+        },
+        {
+          "letra": "B",
+          "texto": "12 cm."
+        },
+        {
+          "letra": "C",
+          "texto": "15 cm."
+        },
+        {
+          "letra": "D",
+          "texto": "25 cm."
+        },
+        {
+          "letra": "E",
+          "texto": "20 cm."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 48 exige espessura de 20 cm (vinte centímetros) para as paredes entre habitações distintas ou na divisa do lote.",
+      "aula": {
+        "titulo": "Paredes entre vizinhos",
+        "texto": "A parede que separa duas casas, ou que fica na divisa, precisa ser mais grossa para garantir **resistência ao fogo, isolamento acústico e estabilidade**. Essas qualidades estão na lista do art. 47.",
+        "exemplos": [
+          "Casas geminadas compartilham uma parede comum.",
+          "O art. 47 também pede impermeabilidade e acessibilidade dos pisos."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 48"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), a largura mínima das escadas de uso comum ou coletivo é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,20 m."
+        },
+        {
+          "letra": "B",
+          "texto": "0,80 m."
+        },
+        {
+          "letra": "C",
+          "texto": "0,90 m."
+        },
+        {
+          "letra": "D",
+          "texto": "1,50 m."
+        },
+        {
+          "letra": "E",
+          "texto": "2,10 m."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O § 1º do art. 51 fixa 1,20 m para escadas de uso comum ou coletivo e 80 cm para escadas de uso privativo. A altura livre mínima de passagem é de 2,10 m (§ 2º).",
+      "aula": {
+        "titulo": "Escadas no Código de Obras",
+        "texto": "O código separa as escadas **coletivas** (de prédios, usadas por muita gente) das **privativas** (dentro de uma casa). As coletivas precisam ser mais largas e ter corrimão em pelo menos um lado.",
+        "exemplos": [
+          "Escada em caracol só é aceita ligando cômodos da mesma habitação.",
+          "Patamar intermediário é exigido quando o desnível passa de 3,60 m ou de 20 degraus."
+        ],
+        "macete": "Coletiva é mais larga que privativa.",
+        "atencao": "2,10 m é altura de passagem, não largura."
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 51, § 1º"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), as rampas usadas por pedestres poderão ter inclinação máxima de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6%."
+        },
+        {
+          "letra": "B",
+          "texto": "12%."
+        },
+        {
+          "letra": "C",
+          "texto": "8,33%."
+        },
+        {
+          "letra": "D",
+          "texto": "20%."
+        },
+        {
+          "letra": "E",
+          "texto": "25%."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O § 1º do art. 53 admite inclinação máxima de 8,33% para pedestres e de 25% para veículos. Acima de 6%, o piso deve ser antiderrapante (§ 2º).",
+      "aula": {
+        "titulo": "Inclinação de rampas",
+        "texto": "Inclinação em porcentagem diz quantos metros a rampa sobe a cada 100 metros andados. Rampa de **pedestre** precisa ser suave; a de **veículo** pode ser mais íngreme.",
+        "exemplos": [
+          "Subir 1 m em 20 m dá 5%.",
+          "A Lei do Sistema Viário de Palmital traz outros limites, para rampas em vias públicas."
+        ],
+        "macete": null,
+        "atencao": "Cuidado: o Código de Obras e a Lei do Sistema Viário trazem números diferentes para rampas."
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 53, § 1º"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), nas edificações e muros situados nos cruzamentos de logradouros, os dois alinhamentos devem ser concordados por um chanfro de, no mínimo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1 m."
+        },
+        {
+          "letra": "B",
+          "texto": "2 m."
+        },
+        {
+          "letra": "C",
+          "texto": "3 m."
+        },
+        {
+          "letra": "D",
+          "texto": "5 m."
+        },
+        {
+          "letra": "E",
+          "texto": "1,50 m."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 60 exige chanfro de no mínimo 2 m (dois metros) na esquina, concordando os dois alinhamentos.",
+      "aula": {
+        "titulo": "O chanfro de esquina",
+        "texto": "Chanfro é o \"corte\" diagonal na quina do muro ou do prédio na esquina. Ele melhora a **visibilidade** de motoristas e pedestres no cruzamento.",
+        "exemplos": [
+          "Muro de esquina com quina viva atrapalha a visão de quem chega de carro.",
+          "Os demais recuos seguem a Lei de Uso e Ocupação do Solo."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 60"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), se um edifício de uso público possuir de 11 a 100 vagas de estacionamento próximas da entrada, o número de vagas que deverá ser reservado a pessoas com deficiência física é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "nenhuma, sendo a reserva facultativa."
+        },
+        {
+          "letra": "B",
+          "texto": "1% das vagas."
+        },
+        {
+          "letra": "C",
+          "texto": "2% das vagas."
+        },
+        {
+          "letra": "D",
+          "texto": "1 (uma) vaga."
+        },
+        {
+          "letra": "E",
+          "texto": "5 (cinco) vagas."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O § 3º do art. 63 manda reservar 1 (uma) vaga quando houver de 11 a 100 vagas. Até 10 vagas a reserva é facultativa (§ 2º) e acima de 100 vagas reserva-se pelo menos 1% (§ 4º).",
+      "aula": {
+        "titulo": "Vagas reservadas em prédios públicos",
+        "texto": "O Código de Obras gradua a reserva de vagas para pessoas com deficiência **pelo tamanho do estacionamento**: em estacionamentos pequenos a reserva é opcional; nos médios, há um número fixo; nos grandes, um percentual.",
+        "exemplos": [
+          "A vaga reservada tem largura mínima de 2,50 m mais 1,20 m de circulação.",
+          "Cada vaga comum ocupa estimados 25 m² com circulação e manobra."
+        ],
+        "macete": "Pequeno: opcional. Médio: número fixo. Grande: percentual.",
+        "atencao": null
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 63, §§ 2º a 4º"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), cada vaga de estacionamento deverá ter as dimensões mínimas de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2,00 m de largura e 4,00 m de comprimento."
+        },
+        {
+          "letra": "B",
+          "texto": "2,20 m de largura e 4,50 m de comprimento."
+        },
+        {
+          "letra": "C",
+          "texto": "2,50 m de largura e 5,00 m de comprimento."
+        },
+        {
+          "letra": "D",
+          "texto": "3,00 m de largura e 6,00 m de comprimento."
+        },
+        {
+          "letra": "E",
+          "texto": "2,40 m de largura e 4,50 m de comprimento."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 64, inciso I, exige vagas de no mínimo 2,40 m de largura por 4,50 m de comprimento, livres de colunas ou outros obstáculos.",
+      "aula": {
+        "titulo": "Tamanho da vaga",
+        "texto": "A vaga mínima precisa caber um carro comum com folga para abrir portas, **sem colunas no meio**. O corredor de circulação muda conforme o ângulo da vaga: quanto mais perpendicular, mais largo o corredor.",
+        "exemplos": [
+          "Vagas a 90 graus pedem corredor de 5 m.",
+          "Vagas em paralelo pedem corredor de 3 m."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 64, I"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), os estacionamentos em áreas descobertas sobre o solo deverão ser arborizados com, no mínimo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "uma árvore para cada 2 vagas."
+        },
+        {
+          "letra": "B",
+          "texto": "uma árvore para cada 10 vagas."
+        },
+        {
+          "letra": "C",
+          "texto": "duas árvores para cada 5 vagas."
+        },
+        {
+          "letra": "D",
+          "texto": "uma árvore para cada 4 vagas."
+        },
+        {
+          "letra": "E",
+          "texto": "uma árvore a cada 25 m² de área."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 65 exige, no mínimo, uma árvore para cada 4 (quatro) vagas nos estacionamentos descobertos sobre o solo.",
+      "aula": {
+        "titulo": "Árvores no estacionamento",
+        "texto": "Estacionamento descoberto esquenta e impermeabiliza o solo. A lei exige **árvores** para sombrear e amenizar o calor, numa proporção ligada ao número de vagas.",
+        "exemplos": [
+          "Piso impermeável no estacionamento descoberto exige sistema de drenagem (art. 69).",
+          "A taxa de permeabilidade do lote vem da Lei de Uso e Ocupação do Solo."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 65"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), os passeios terão declividade transversal máxima de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2%."
+        },
+        {
+          "letra": "B",
+          "texto": "3%."
+        },
+        {
+          "letra": "C",
+          "texto": "5%."
+        },
+        {
+          "letra": "D",
+          "texto": "6%."
+        },
+        {
+          "letra": "E",
+          "texto": "8,33%."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O § 1º do art. 72 limita a declividade transversal dos passeios a 2% (dois por cento).",
+      "aula": {
+        "titulo": "Calçadas e o dever do dono do lote",
+        "texto": "Quem tem imóvel de frente para rua pavimentada é **obrigado a fazer e conservar** a calçada, conforme o projeto do Município. A inclinação de lado (transversal) precisa ser pequena para ninguém escorregar nem tropeçar.",
+        "exemplos": [
+          "Se o dono não atender à intimação em 30 dias, o Município faz o serviço e cobra, com multa.",
+          "Em loteamentos já existentes, admite-se faixa livre de 1,5 m na calçada."
+        ],
+        "macete": null,
+        "atencao": "Declividade transversal é de lado; não é a inclinação ao longo da rua."
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 72, § 1º"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), é obrigatória a instalação de elevador, sendo exigido no mínimo 1 (um) elevador nas edificações com:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "mais de 2 pavimentos."
+        },
+        {
+          "letra": "B",
+          "texto": "mais de 3 pavimentos."
+        },
+        {
+          "letra": "C",
+          "texto": "mais de 4 pavimentos."
+        },
+        {
+          "letra": "D",
+          "texto": "mais de 6 pavimentos."
+        },
+        {
+          "letra": "E",
+          "texto": "mais de 10 pavimentos."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 101 exige 1 elevador nas edificações com mais de 4 pavimentos e 2 elevadores nas de mais de 10. O térreo e cada pavimento abaixo do meio-fio contam como pavimento (§ 1º).",
+      "aula": {
+        "titulo": "Quando o prédio precisa de elevador",
+        "texto": "O código conta os andares para decidir quantos elevadores o prédio precisa. Atenção às **regras de contagem**: o térreo conta, a sobreloja conta, e subsolo abaixo do meio-fio também conta.",
+        "exemplos": [
+          "Térreo com pé-direito de 6 m conta como um pavimento.",
+          "O elevador não pode ser o único acesso aos andares de cima."
+        ],
+        "macete": null,
+        "atencao": "Há dois números no artigo: um para 1 elevador e outro para 2."
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 101"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), sobre as sanções aplicáveis às infrações do código (multa, embargo, interdição e demolição), é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "devem ser aplicadas sempre na ordem em que estão relacionadas."
+        },
+        {
+          "letra": "B",
+          "texto": "a aplicação de uma sanção impede a aplicação de outra."
+        },
+        {
+          "letra": "C",
+          "texto": "a imposição das sanções não está sujeita à ordem em que estão relacionadas."
+        },
+        {
+          "letra": "D",
+          "texto": "o pagamento da multa libera o infrator de cumprir a obrigação."
+        },
+        {
+          "letra": "E",
+          "texto": "a demolição só pode ser aplicada depois de três multas."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 164, § 1º, diz que a imposição das sanções não está sujeita à ordem em que estão relacionadas; o § 2º permite somar sanções e o § 3º diz que a sanção não livra o infrator de cumprir a obrigação.",
+      "aula": {
+        "titulo": "Sanções do Código de Obras",
+        "texto": "As sanções são **multa, embargo da obra, interdição e demolição**. A lei dá liberdade ao Município para escolher a mais adequada ao caso e permite combinar sanções.",
+        "exemplos": [
+          "Obra sem alvará pode ser embargada.",
+          "Prédio ocupado sem habite-se pode ser interditado.",
+          "Construção clandestina pode ser demolida."
+        ],
+        "macete": "Sanção não é fila: pode pular etapas e somar.",
+        "atencao": "Pagar multa não regulariza a obra."
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 164, §§ 1º a 3º"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), o valor das multas será de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "no mínimo 10 e no máximo 500 UFMs."
+        },
+        {
+          "letra": "B",
+          "texto": "no mínimo 1 e no máximo 2.000 UFMs."
+        },
+        {
+          "letra": "C",
+          "texto": "no mínimo 50 e no máximo 1.000 UFMs."
+        },
+        {
+          "letra": "D",
+          "texto": "no mínimo 100 e no máximo 5.000 UFMs."
+        },
+        {
+          "letra": "E",
+          "texto": "valor fixo de 100 UFMs."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 166 fixa as multas entre 1 (uma) e 2.000 (duas mil) UFMs, com valores regulamentados por decreto. A gravidade, as circunstâncias, os antecedentes e as condições econômicas do infrator graduam a multa (art. 167).",
+      "aula": {
+        "titulo": "Multas em UFM",
+        "texto": "UFM é a **Unidade Fiscal do Município**, um valor de referência atualizado pela Prefeitura. Leis municipais fixam multas em UFM para não precisarem mudar o texto a cada reajuste.",
+        "exemplos": [
+          "Na Lei de Parcelamento de Palmital, a multa por loteamento irregular é de 100 vezes a UFM.",
+          "Reincidência multiplica a multa pelo número de vezes da infração."
+        ],
+        "macete": null,
+        "atencao": "Não misture a faixa do Código de Obras com a multa fixa da Lei de Parcelamento."
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), arts. 166 e 167"
+    },
+    {
+      "enunciado": "A Lei Complementar nº 18/2026 alterou o art. 181 do Código de Obras de Palmital (LC 09/2023, renumerada LC 10/2023). Com a nova redação, o Código de Obras revoga:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a Lei nº 847/2011, que tratava de crédito adicional."
+        },
+        {
+          "letra": "B",
+          "texto": "a Lei nº 852/2011, antigo Plano Diretor."
+        },
+        {
+          "letra": "C",
+          "texto": "a Lei nº 856/2011, antiga lei de parcelamento."
+        },
+        {
+          "letra": "D",
+          "texto": "a Lei nº 857/2011, antigo Código de Obras."
+        },
+        {
+          "letra": "E",
+          "texto": "a Lei nº 858/2011, Código de Posturas."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "A redação original do art. 181 revogava, por erro material, a Lei nº 847/2011 (de crédito adicional). A LC 18/2026 corrigiu o texto para \"Revoga-se a Lei nº 857/2011\", o antigo Código de Obras, e revigorou a Lei 847/2011. O Código de Posturas (Lei 858/2011) não foi revogado por ela.",
+      "aula": {
+        "titulo": "Erro material e correção de lei",
+        "texto": "**Erro material** é um engano de digitação ou de número no texto da lei. Quando ele muda o sentido, só outra lei pode corrigir. Em Palmital, uma lei de 2026 corrigiu o número da lei revogada pelo Código de Obras e devolveu a vigência à lei revogada por engano.",
+        "exemplos": [
+          "A Lei 852/2011 foi revogada pelo novo Plano Diretor (LC 04/2023).",
+          "A Lei 856/2011 foi revogada pela nova Lei de Parcelamento (LC 06/2023)."
+        ],
+        "macete": "Cada lei nova de 2023 revogou a lei antiga do mesmo tema.",
+        "atencao": "Os números 847, 857 e 858 são parecidos; leia com calma."
+      },
+      "fonte": "LC 18/2026, arts. 1º e 2º; LC 09/2023, art. 181"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), os postos de abastecimento de combustíveis deverão ser instalados em terrenos com área igual ou superior a 900 m² e testada mínima de 25 m, e guardar distância mínima de outros postos de abastecimento de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "100 m."
+        },
+        {
+          "letra": "B",
+          "texto": "200 m."
+        },
+        {
+          "letra": "C",
+          "texto": "300 m."
+        },
+        {
+          "letra": "D",
+          "texto": "400 m."
+        },
+        {
+          "letra": "E",
+          "texto": "500 m."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 142, inciso III, exige distâncias mínimas: 300 m de hospitais e postos de saúde; 400 m de escolas, igrejas e creches; 300 m de áreas militares; 100 m de equipamentos comunitários; e 500 m de outros postos.",
+      "aula": {
+        "titulo": "Postos de combustível",
+        "texto": "Posto de combustível tem **risco de incêndio e de contaminação** do solo e da água. Por isso o código exige terreno grande, distâncias mínimas de locais sensíveis, poços de monitoramento do lençol freático e licença ambiental estadual.",
+        "exemplos": [
+          "São exigidos pelo menos 3 poços de monitoramento da água.",
+          "As bombas ficam a no mínimo 8 m do alinhamento predial."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 142, II e III"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), intimado da demolição, o proprietário poderá, às suas expensas, requerer vistoria na construção, a ser feita por dois peritos habilitados, sendo um obrigatoriamente indicado pelo Município, dentro de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "24 horas."
+        },
+        {
+          "letra": "B",
+          "texto": "48 horas."
+        },
+        {
+          "letra": "C",
+          "texto": "5 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "10 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "15 dias."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 175 dá ao proprietário 48 (quarenta e oito) horas após a intimação para pleitear seus direitos e requerer vistoria por dois peritos habilitados, um deles indicado pelo Município.",
+      "aula": {
+        "titulo": "Defesa contra a demolição",
+        "texto": "A demolição imposta pelo Município é a sanção mais grave. Mesmo assim, a lei dá ao dono a chance de pedir uma **vistoria técnica** por peritos, com prazo bem curto. Se as decisões do laudo não forem cumpridas, segue-se a ação demolitória.",
+        "exemplos": [
+          "Construção sem alvará é chamada de clandestina.",
+          "Havendo risco iminente de caráter público, a demolição é imediata."
+        ],
+        "macete": null,
+        "atencao": "O prazo aqui é em horas, não em dias."
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 175"
+    },
+    {
+      "enunciado": "De acordo com a Lei Complementar nº 09/2023, que institui o Código de Obras do Município de Palmital (renumerada como LC nº 10/2023), feito o embargo da obra e lavrado o respectivo auto, o responsável pela obra poderá apresentar defesa no prazo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5 dias."
+        },
+        {
+          "letra": "B",
+          "texto": "10 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "15 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "30 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "48 horas."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O § 2º do art. 168 dá 5 (cinco) dias para a defesa contra o embargo. Já contra o auto de infração em geral, o prazo de defesa é de 15 dias (art. 162).",
+      "aula": {
+        "titulo": "Embargo da obra",
+        "texto": "Embargo é a **ordem de parar a obra**. Ocorre, por exemplo, quando a obra não tem alvará, foge do alvará, não respeita o alinhamento ou ameaça cair. O embargo só é levantado quando cessam as causas.",
+        "exemplos": [
+          "Desobedecer ao embargo gera multa.",
+          "Obra licenciada que oferece risco também pode ser embargada."
+        ],
+        "macete": null,
+        "atencao": "O prazo de defesa do embargo é diferente do prazo de defesa do auto de infração."
+      },
+      "fonte": "LC 09/2023 (renumerada LC 10/2023), art. 168, § 2º"
+    }
+  ]
+}
