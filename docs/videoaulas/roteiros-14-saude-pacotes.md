@@ -1645,3 +1645,385 @@ Itens da fila `docs/plano-conteudo/fila-videos.json` com área "Saúde" e tipo `
 **Questões-alvo:** 1a74d816-77f1-5ed9-ae7a-e1757cfd9cbb · 368008d1-98ff-5d00-88b5-fa5064c07ccd · c854f31e-394c-56ae-aea8-a04963e85d8b · 53ff5691-adcc-54da-b0e6-836cfa94a303 · 47a258f4-b4dd-5bac-a33a-bd4fd87d7546 · 127fbd23-38d7-5d63-90d5-f2ede296896b · b0d26b6d-cafd-595b-90fa-b6c535cf8072 · ea9b7ef5-37e0-55f9-9112-ce250c16ed8e · 783a6425-4d4e-5131-86d0-8e63b77bce14
 
 > Fonte: MS, *Gestação de alto risco*, 2022, e *Diretrizes nacionais de assistência ao parto normal*, 2017 (bvsms); PCDT IST, 2022 (sífilis na gestação). ⚖️ Conferir o corte de dilatação da fase ativa adotado na diretriz vigente e o título de Coombs que dispara a investigação.
+
+---
+
+## VA-1351 · Pontos que mais caem: tipos de infarto, insuficiência cardíaca, volvo e vermes com ciclo no pulmão
+`pontos-clinica-medica-3` · Clínica médica · 7 questões · fila nº 574
+<!-- fila n=574 -->
+
+1. **abertura**
+   - "Clínica médica em quatro pontos: os cinco tipos de infarto, a insuficiência cardíaca descompensada, o volvo de sigmoide e os vermes que passam pelo pulmão."
+   - _tela:_ [classificação em caixas] coração, pulmão com água, intestino torcido e verme.
+2. **infarto**
+   - "A definição universal separa o infarto em cinco tipos. Tipo 1: placa de gordura que rompe e forma coágulo na coronária. Tipo 2: falta de oxigênio por desequilíbrio entre oferta e demanda, como na anemia ou na arritmia. Tipo 3: morte súbita antes de dosar marcador. Tipo 4: ligado ao cateterismo com stent. Tipo 5: ligado à cirurgia de ponte."
+   - _tela:_ [tabela comparativa] tipos 1 a 5 com um ícone cada: placa rompida · balança · relógio parado · stent · ponte.
+3. **ic**
+   - "Na insuficiência cardíaca descompensada, falta de ar deitado, inchaço e estertores no pulmão indicam congestão. Paciente quente e úmido, bem perfundido e congesto, recebe diurético na veia, a furosemida."
+   - "O betabloqueador que ele já usava, em geral, é mantido; só se suspende em choque ou baixo débito. Remédios como sacubitril-valsartana são pilares do tratamento de longo prazo."
+   - _tela:_ [tabela comparativa] quadro 2×2: quente/frio × seco/úmido, com "quente e úmido → diurético" aceso. ⚖️
+4. **volvo**
+   - "Idoso com barriga muito distendida, dias sem evacuar e, no raio X, uma alça enorme em forma de grão de café: é o volvo de sigmoide, o intestino torcido em volta de si mesmo."
+   - _tela:_ [cartão de lei] raio X estilizado com a alça em grão de café.
+5. **loss**
+   - "Alguns vermes passam pelo pulmão antes de chegar ao intestino: é o ciclo de Loss. Fazem isso Ascaris, os ancilostomídeos e o Strongyloides. O Trichuris não faz."
+   - "Na passagem pelo pulmão pode surgir a síndrome de Löffler: tosse seca, chiado, febre baixa, infiltrado que muda de lugar no raio X e eosinófilos altos."
+   - _tela:_ [fluxograma] pele ou boca → sangue → pulmão → garganta → intestino; o Trichuris pega um atalho direto.
+6. **parasitoses**
+   - "Na criança com verme e cansaço, a palidez pode ser anemia por falta de ferro, típica do ancilóstomo. Albendazol em dose única trata lombriga e ancilóstomo. A prevenção é saneamento, água tratada, lavar as mãos e os alimentos e andar calçado."
+   - _tela:_ [classificação em caixas] torneira · sabão · sapato · alimento lavado.
+
+**Resumo:** "Infarto tipo 1: placa rompida" · "Quente e úmido: diurético" · "Ciclo de Loss: Ascaris, ancilóstomo e Strongyloides".
+
+**Questões-alvo:** 16cf7915-09d0-5a0d-9115-52e577446d95 · bfab88e1-0262-5a02-8be8-6c2e8463be31 · b2108384-61db-5310-9d03-03d3b5817804 · eb5aada9-8b98-5f65-9ca5-16b874aea4f8 · 6f9471fd-8445-5825-8596-0869e0261d5c · 07acf972-9787-5a8e-ae87-d1152ac83397 · 601c4014-8d2e-5ce8-8540-f48b0e86ead5
+
+> Fonte: Quarta definição universal de infarto do miocárdio (ESC/ACC/AHA/WHF, 2018); Diretriz brasileira de insuficiência cardíaca crônica e aguda (SBC, 2018, atualização 2021); MS, *Doenças infecciosas e parasitárias: guia de bolso*, 2010. ⚖️ Conferir na diretriz vigente quando suspender o betabloqueador na descompensação.
+
+---
+
+## VA-1352 · Pontos que mais caem: Parkinson, alergia a remédio, picadas e dispepsia
+`pontos-clinica-medica-5` · Clínica médica · 7 questões · fila nº 575
+<!-- fila n=575 -->
+
+1. **abertura**
+   - "Clínica médica em quatro pontos: os sinais do parkinsonismo, a alergia a remédios, as picadas de insetos e a dispepsia."
+   - _tela:_ [classificação em caixas] mão tremendo, comprimido, abelha e estômago.
+2. **parkinsonismo**
+   - "O parkinsonismo tem quatro sinais cardinais: tremor em repouso, lentidão dos movimentos, a bradicinesia, rigidez e instabilidade da postura."
+   - _tela:_ [classificação em caixas] quatro cartões com bonequinho: mão tremendo parada · passos lentos · braço duro · desequilíbrio.
+3. **alergia**
+   - "Alergia a remédio vai do leve ao grave. Comuns: manchas na pele, urticária e febre. A mais grave é a anafilaxia. Há também a erupção fixa, que volta sempre no mesmo lugar."
+   - "O primeiro passo é suspender o remédio. Depois, conforme o caso: anti-histamínico para coceira, anti-inflamatório para dor nas juntas, corticoide para reação grave e adrenalina para anafilaxia."
+   - _tela:_ [pirâmide] degraus do leve ao grave, cada um com o remédio de suporte.
+4. **picadas**
+   - "Picada de abelha ou vespa dá queimação, dor, vermelhidão e inchaço local, que pode durar uma semana. Alergia de verdade dá urticária, inchaço nos lábios, chiado e pressão baixa."
+   - "A formiga-de-fogo dói na hora e, em um dia, forma uma bolinha de pus que não é infecção."
+   - _tela:_ [tabela comparativa] reação local × reação alérgica; uma formiga e uma pústula estéril ao lado.
+5. **dispepsia**
+   - "Dispepsia é dor ou queimação no alto da barriga, ou estufamento depois de comer. Se há sinal de alarme, como perda de peso, dificuldade de engolir, vômitos ou sangramento, faz-se endoscopia."
+   - "Sem alarme, testa e trata o H. pylori. Se a dor continua depois de erradicar a bactéria, é dispepsia funcional. Pelos critérios de Roma IV, ela tem dois tipos: dor epigástrica, tratada primeiro com inibidor de bomba de prótons, e desconforto depois de comer. Nos casos que não melhoram, entra antidepressivo tricíclico em dose baixa."
+   - _tela:_ [fluxograma] dispepsia → alarme? sim: endoscopia · não: testar H. pylori → persiste: funcional → IBP → tricíclico.
+
+**Resumo:** "Parkinsonismo: tremor de repouso, lentidão, rigidez, instabilidade" · "Anafilaxia: adrenalina" · "Dispepsia com alarme: endoscopia".
+
+**Questões-alvo:** 900d3d4f-e095-55ba-beec-a2293467462e · 8bcfa8de-6782-54a7-b4bc-188f6431501e · be53cd41-d591-5975-a4ef-cf0401dec44c · 997dacd5-64bf-53be-ae1b-e7f87735780f · 0593ceac-a2a4-5a3a-b3c5-6207d83332a2 · adfd4054-3d80-5452-bfb8-bfdaa436e935 · 3818337f-6455-50f1-a0e7-f63cd3158424
+
+> Fonte: Critérios de Roma IV (2016); IV Consenso Brasileiro sobre H. pylori (FBG, 2018); Manual MSD (alergia a fármacos, picadas de himenópteros); MS, PCDT da doença de Parkinson, 2017.
+
+---
+
+## VA-1353 · Pontos que mais caem: demência, taquicardia, diarreia e embolia
+`pontos-clinica-medica-8` · Clínica médica · 7 questões · fila nº 576
+<!-- fila n=576 -->
+
+1. **abertura**
+   - "Clínica médica em cinco pontos: estágio da demência, taquicardia supraventricular, diarreia crônica e aguda, alergia a anti-inflamatório e embolia pulmonar."
+   - _tela:_ [classificação em caixas] cérebro, coração acelerado, intestino, comprimido e pulmão.
+2. **demencia**
+   - "O estágio de uma demência se mede pelo que a pessoa ainda consegue fazer no dia a dia: comer, vestir-se, tomar banho, cuidar do dinheiro. É a avaliação funcional, com escalas. Exame de imagem não diz o estágio."
+   - _tela:_ [contador] escada de atividades do dia a dia com degraus se apagando.
+3. **tpsv**
+   - "Taquicardia supraventricular paroxística: coração rápido e regular que começa e para de repente. Primeiro, manobras vagais, como a de Valsalva. Se não resolver, adenosina na veia, 6 miligramas e, se preciso, 12. O tratamento definitivo é a ablação."
+   - _tela:_ [fluxograma] manobra vagal → adenosina 6 → 12 → ablação.
+4. **diarreia**
+   - "Diarreia crônica com gordura nas fezes e perda de peso na criança: pense em doença celíaca. Pede-se o anticorpo antitransglutaminase IgA junto com a IgA total; a biópsia do duodeno mostra as vilosidades achatadas."
+   - "Remédio também causa diarreia: o orlistate, para emagrecer, impede a absorção de gordura."
+   - "Na diarreia aguda com desidratação, o primeiro é hidratar: soro oral nos casos leves e moderados, veia nos graves. Exame de fezes só com sinal de alarme, e remédio que trava o intestino não se usa se houver sangue."
+   - _tela:_ [tabela comparativa] crônica: celíaca e orlistate × aguda: hidratar primeiro.
+5. **aine**
+   - "Urticária e inchaço nos lábios logo depois de um anti-inflamatório é reação de hipersensibilidade. O paciente deve evitar os anti-inflamatórios que inibem a COX-1, e o paracetamol em dose baixa ou um inibidor seletivo da COX-2 costumam ser tolerados."
+   - _tela:_ [cartão de lei] comprimido com ✗ e duas alternativas com ✓. ⚖️
+6. **tep**
+   - "Embolia pulmonar: falta de ar súbita, dor ao respirar, às vezes desmaio. O dímero-D serve para quem tem probabilidade baixa ou intermediária; a angiotomografia confirma."
+   - "O suporte de oxigênio e de pressão é essencial, mas soro em excesso piora o coração direito. A anticoagulação dura pelo menos três meses."
+   - _tela:_ [fluxograma] suspeita → probabilidade → dímero-D ou angio-TC → anticoagular; um alerta "soro com cautela".
+
+**Resumo:** "Estágio da demência: avaliação funcional" · "TPSV: vagal, adenosina, ablação" · "Celíaca: antitransglutaminase IgA".
+
+**Questões-alvo:** 568a8eec-f528-5a11-9d9b-8326eb909b43 · bd8c7db9-fd78-5e7e-9f48-ce892474ef72 · 3d264b2c-96fd-57fc-997e-319a7a9fff9a · 2004f1ab-0315-5f45-84f4-cd8dfd23c362 · ff94a6fb-b3e3-5416-8d90-6af792379487 · 1b3f221b-ed86-5d56-b15e-e67b9c3a6005 · 1b9cd768-1dfc-5570-95de-4c6537a7ff10
+
+> Fonte: MS, PCDT da doença celíaca, 2015; Diretriz brasileira de arritmias (SBC, 2016); MS, manejo da diarreia (cartaz 2023); Diretriz de tromboembolismo venoso (SBPT); ASBAI, hipersensibilidade a AINE. ⚖️ Conferir a recomendação de AINE alternativo na fonte nacional.
+
+---
+
+## VA-1354 · Pontos que mais caem: Parkinson, Alzheimer, sangue e audição no idoso
+`pontos-geriatria-1` · Geriatria · 7 questões · fila nº 577
+<!-- fila n=577 -->
+
+1. **abertura**
+   - "Geriatria em cinco pontos: Parkinson, Alzheimer, mieloma, linfoma de Hodgkin e perda auditiva."
+   - _tela:_ [classificação em caixas] idoso em silhueta com cinco ícones.
+2. **parkinson**
+   - "Parkinson é a segunda doença degenerativa do cérebro mais comum, depois do Alzheimer. Falta dopamina na área que ajuda a coordenar o movimento."
+   - "Além do tremor em repouso: rigidez em roda denteada, movimentos lentos, rosto sem expressão, letra pequena, passos curtos e desequilíbrio."
+   - _tela:_ [classificação em caixas] braço com engrenagem · rosto parado · letra encolhendo · passos curtos.
+3. **alzheimer**
+   - "Alzheimer é a perda progressiva da função mental, com beta-amiloide e emaranhados no cérebro. Começa pela memória recente; depois vêm dificuldade de linguagem, de se orientar e de controlar o comportamento. Os testes neuropsicológicos ajudam no diagnóstico."
+   - _tela:_ [linha do tempo] memória recente → linguagem → orientação → comportamento.
+4. **mieloma**
+   - "Mieloma múltiplo é câncer dos plasmócitos da medula. Os sinais lembram a sigla CRAB: cálcio alto, rim afetado, anemia e lesão nos ossos. Ainda não tem cura, e o tratamento busca aliviar e atrasar a doença."
+   - _tela:_ [cartão de lei] *C-R-A-B* com um ícone em cada letra.
+5. **hodgkin**
+   - "Linfoma de Hodgkin: ínguas indolores no pescoço, axila ou virilha, que podem doer depois de beber álcool. E os sintomas B: febre, suor à noite e perda de peso. Coceira e cansaço também aparecem."
+   - _tela:_ [classificação em caixas] corpo com linfonodos acesos e três cartões "B".
+6. **audicao**
+   - "Perda auditiva condutiva: algo impede o som de chegar ao ouvido interno, no canal, no tímpano ou no ouvido médio. Neurossensorial: o problema está no ouvido interno ou no nervo, como a do envelhecimento."
+   - "Causas menos comuns: remédios que lesam o ouvido, doenças autoimunes e congênitas, traumas e tumores."
+   - _tela:_ [tabela comparativa] orelha em corte: condutiva (externa e média) × neurossensorial (cóclea e nervo).
+
+**Resumo:** "Parkinson: falta de dopamina" · "Mieloma: CRAB" · "Condutiva: o som não chega; neurossensorial: o ouvido interno falha".
+
+**Questões-alvo:** f90a3fbb-bc20-5f42-96b8-95294f4f8d27 · 56b15538-acbf-5aee-b3a0-2ed002187134 · a40d5c34-a714-51ed-9260-09ac4cc75175 · 0aab1501-5969-5db0-a56e-eade72bb4765 · cf8a7a31-f868-5d47-a075-db9024502207 · 686115e5-f128-5c2b-9538-d7bc154ffd95 · bcae6407-174e-5587-a47d-c30c93357ef5
+
+> Fonte: MS, PCDT da doença de Parkinson, 2017, e da doença de Alzheimer, 2017 (gov.br/conitec); INCA, mieloma múltiplo e linfoma de Hodgkin (inca.gov.br); Manual MSD (perda auditiva).
+
+---
+
+## VA-1355 · Pontos que mais caem: infecção urinária na gestante, alto risco e polidrâmnio
+`pontos-ginecologia-obstetricia-3` · Ginecologia e obstetrícia · 7 questões · fila nº 578
+<!-- fila n=578 -->
+
+1. **abertura**
+   - "Cinco pontos: infecção urinária, antibiótico na gestação, coração e gravidez, alto risco, osteoporose e polidrâmnio."
+   - _tela:_ [classificação em caixas] bexiga, comprimido, coração, gestante, osso e bolsa d'água.
+2. **itu**
+   - "Quase toda infecção urinária é a bactéria subindo pela uretra até a bexiga, e a campeã é a E. coli. Cistite é a infecção da bexiga, comum na mulher."
+   - "Bacteriúria assintomática é bactéria na urina sem sintoma. Na gestante, ela deve ser tratada."
+   - _tela:_ [fluxograma] períneo → uretra → bexiga → rim, com setas subindo.
+3. **antibiotico**
+   - "Antibióticos de primeira escolha na gestante: cefalexina, amoxicilina, ampicilina e nitrofurantoína, esta evitada perto do parto. Fora da lista: quinolonas, como o ciprofloxacino, aminoglicosídeos e cloranfenicol."
+   - _tela:_ [tabela comparativa] ✓ cefalexina · amoxicilina · ampicilina · nitrofurantoína × ✗ ciprofloxacino · gentamicina · cloranfenicol. ⚖️
+4. **coracao**
+   - "Algumas doenças do coração tornam a gravidez de risco proibitivo, como a insuficiência cardíaca grave, classe funcional III ou IV, e a hipertensão pulmonar. Outras, como a tetralogia de Fallot corrigida, permitem gestar com acompanhamento."
+   - _tela:_ [pirâmide] degraus de risco com "IC classe III–IV" no topo vermelho.
+5. **alto-risco**
+   - "Gestação de alto risco é aquela com risco para a mãe ou o bebê: doença crônica, mais de um feto, complicação em gravidez anterior, ou problema surgido na própria gestação."
+   - _tela:_ [classificação em caixas] quatro caixas: doença crônica · gêmeos · gestação anterior · complicação atual.
+6. **osteoporose-polidramnio**
+   - "Fatores de risco para osteoporose e fratura: sedentarismo, pouco cálcio e vitamina D, fumo, corticoide, diabetes e tudo que leva a queda, como visão ruim e demência."
+   - "E polidrâmnio é líquido amniótico demais. Acontece quando o bebê não engole bem o líquido, como na anencefalia e na atresia de esôfago, e também no diabetes. Já a malformação urinária faz o contrário: pouco líquido, o oligoidrâmnio."
+   - _tela:_ [tabela comparativa] polidrâmnio: bebê não engole, diabetes × oligoidrâmnio: rim e via urinária.
+
+**Resumo:** "Gestante: cefalexina sim, quinolona não" · "IC classe III–IV contraindica gestação" · "Rim malformado: pouco líquido".
+
+**Questões-alvo:** 24a59cff-02aa-54ac-8f40-3235ec4759cb · 5a988d2d-fba6-5755-bcc3-c04533edc480 · a9496960-29a0-59b0-8955-67fa5bebc8bd · 086d67d0-3d17-5b79-82ed-9d6f113aaaea · 1cbd0416-d34a-59be-ae55-5a0e794f725a · 15c3cd0a-28a4-5feb-bfa4-41af0d9cff47 · 3d0c3fa2-94c9-5d6a-ad2b-c2d0cf911574
+
+> Fonte: MS, *Gestação de alto risco*, 2022 (bvsms); Posicionamento da SBC sobre cardiopatia e gravidez (2020; classificação mWHO); MS, PCDT da osteoporose, 2023. ⚖️ Conferir a lista de antibióticos e o momento de evitar a nitrofurantoína no manual vigente.
+
+---
+
+## VA-1356 · Pontos que mais caem: burnout, riscos ocupacionais, CIF e ergonomia
+`pontos-saude-trabalhador-2` · Saúde do trabalhador · 5 questões · fila nº 580
+<!-- fila n=580 -->
+
+1. **abertura**
+   - "Saúde do trabalhador em cinco pontos: burnout, os tipos de risco, toxicologia, a CIF e as áreas da ergonomia."
+   - _tela:_ [classificação em caixas] pessoa com bateria vazia, placas de risco, frasco, roda da CIF e cadeira.
+2. **burnout**
+   - "Burnout é o esgotamento ligado ao trabalho, por estresse crônico e carga excessiva. Três marcas: exaustão, distanciamento ou cinismo com o trabalho e sensação de não render."
+   - _tela:_ [contador] bateria descarregando com três cartões: exaustão · cinismo · baixa realização.
+3. **riscos**
+   - "Os riscos ocupacionais têm cinco grupos. Físicos: ruído, calor, frio, vibração, radiação e pressão. Químicos: gases, poeiras e líquidos. Biológicos: vírus, bactérias e parasitas. Ergonômicos: postura, repetição, ritmo. E de acidentes: máquina sem proteção, arranjo ruim, desordem."
+   - _tela:_ [classificação em caixas] cinco caixas coloridas como num mapa de risco: verde, vermelho, marrom, amarelo e azul.
+4. **toxicologia-cif**
+   - "Toxicologia é a ciência que estuda os efeitos nocivos das substâncias químicas no corpo, para prevenir, diagnosticar e tratar intoxicações."
+   - "E para classificar o que o trabalhador consegue ou não fazer na reabilitação usa-se a CIF, a Classificação Internacional de Funcionalidade, Incapacidade e Saúde."
+   - _tela:_ [cartão de lei] frasco com caveira · roda da CIF com corpo, atividade e participação.
+5. **ergonomia**
+   - "A Associação Internacional de Ergonomia divide a área em três. Física: corpo, medidas, postura, manuseio de cargas e repetição. Cognitiva: a mente no trabalho, carga mental, decisão e atenção. Organizacional: o sistema, as regras, o trabalho em equipe e a cultura da empresa."
+   - _tela:_ [tabela comparativa] física (músculo) · cognitiva (cérebro) · organizacional (organograma).
+
+**Resumo:** "Burnout: trabalho em excesso" · "Ruído, calor e vibração: riscos físicos" · "Ergonomia: física, cognitiva e organizacional".
+
+**Questões-alvo:** 3e049d53-d250-5fc6-a49c-9f1a72c8b05f · 9a3fbeec-717e-5233-a8f9-775cf62c5061 · c15257f4-6403-5f8a-8fdc-17a5b8617562 · a1d62880-ee41-5b05-9e98-a7c3c37e3948 · f09cbc41-ddcd-5de0-82c2-ad435ac2b279
+
+> Fonte: OMS, CID-11, QD85 (burnout como fenômeno ocupacional); NR 9 e NR 17 (gov.br/trabalho-e-emprego); OMS, CIF, 2001; IEA, definição de ergonomia (iea.cc).
+
+---
+
+## VA-1357 · Pontos que mais caem: NOB, NOAS, municipalização e intersetorialidade
+`pontos-sus-principios-diretrizes-2` · SUS: princípios e diretrizes · 5 questões · fila nº 581
+<!-- fila n=581 -->
+
+1. **abertura**
+   - "SUS em cinco pontos: municipalização, NOB 96, NOAS e o plano de regionalização, intersetorialidade e o programa Brasil Saudável."
+   - _tela:_ [linha do tempo] 1996 → 2001 → 2024 com três documentos.
+2. **municipalizacao**
+   - "Municipalização é passar a gestão dos serviços de saúde da União e do estado para o município. Cumpre a Constituição e a Lei 8.080, e foi conduzida pelas normas operacionais e depois pelo Pacto de Gestão."
+   - _tela:_ [fluxograma] União → estado → município, com uma chave sendo entregue.
+3. **nob96**
+   - "A NOB 96 redefiniu os papéis de cada esfera de governo, os fluxos de financiamento, o acompanhamento e a avaliação, e os vínculos dos serviços com os usuários, valorizando família e comunidade. Ela criou o Piso da Atenção Básica."
+   - _tela:_ [cartão de lei] "NOB-SUS 01/96, Portaria 2.203" com *papéis · financiamento · avaliação · vínculo*.
+4. **noas**
+   - "A NOAS trouxe o Plano Diretor de Regionalização: o cidadão deve ter, perto de casa, um conjunto mínimo de ações da atenção básica, como pré-natal, saúde da criança, controle de hipertensão, diabetes, tuberculose e hanseníase, e saúde bucal."
+   - _tela:_ [mapa animado] região com um raio em volta da casa e os serviços mínimos acendendo.
+5. **intersetorialidade**
+   - "Intersetorialidade é a relação entre os setores responsáveis pelas condições de vida: saúde, educação, saneamento, assistência, habitação. Sozinha, a saúde não resolve os determinantes da doença."
+   - _tela:_ [classificação em caixas] engrenagens se encaixando: saúde · escola · saneamento · assistência.
+6. **brasil-saudavel**
+   - "E o Decreto 11.908, de 2024, criou o Programa Brasil Saudável, que junta vários ministérios para eliminar doenças ligadas à pobreza, como tuberculose, hanseníase e doença de Chagas."
+   - _tela:_ [cartão de lei] "Decreto 11.908/2024 · Brasil Saudável" com os nomes das doenças. ⚖️
+
+**Resumo:** "Municipalização: gestão para o município" · "NOAS: plano diretor de regionalização" · "Intersetorialidade: setores juntos".
+
+**Questões-alvo:** f30014a8-8cec-51c5-9cd1-c73158cacb48 · da4ebce4-9697-5c40-96bf-dd13d42fd9cf · db308969-926b-5097-93a6-8a248b4a845f · b5bf5408-48e2-5910-aadb-2f79648f5fc1 · 1a18b44b-3824-5e15-b49c-2299f73f78c8
+
+> Fonte: NOB-SUS 01/96, Portaria 2.203/1996; NOAS-SUS 01/2002, Portaria 373/2002; Decreto 11.908/2024 (planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d11908.htm). ⚖️ Conferir a lista de doenças-alvo do Brasil Saudável.
+
+---
+
+## VA-1358 · Pontos que mais caem: lavadoras, autoclave e validação da esterilização
+`pontos-biosseguranca-central-material-esterilizacao-5` · Biossegurança e central de material e esterilização · 8 questões · fila nº 590
+<!-- fila n=590 -->
+
+1. **abertura**
+   - "CME e laboratório em quatro pontos: o EPC que protege da inalação, as duas lavadoras, a água e o ar na autoclave e a validação do processo."
+   - _tela:_ [classificação em caixas] capela, lavadora, autoclave e prancheta de validação.
+2. **epc**
+   - "Equipamento de proteção coletiva protege todo mundo no ambiente. Para solvente que evapora, o EPC que evita respirar o vapor é a capela de exaustão, que puxa o ar e renova o ambiente. Chuveiro e lava-olhos são para emergência, depois do acidente."
+   - _tela:_ [tabela comparativa] previne inalação: capela × emergência: chuveiro e lava-olhos.
+3. **lavadoras**
+   - "Duas máquinas de limpeza. A lavadora ultrassônica usa ondas sonoras que formam e estouram microbolhas, a cavitação, e limpa onde a escova não chega. A termodesinfectora lava, desinfeta com calor e seca, de forma automática e rastreável."
+   - _tela:_ [tabela comparativa] ultrassônica: microbolhas estourando × termodesinfectora: lava + calor + seca.
+4. **autoclave**
+   - "Na autoclave, usa-se água destilada: a água da torneira deixa minerais que mancham o instrumental e prejudicam o processo."
+   - "E o ar precisa sair todo da câmara. Se sobra ar, o vapor não chega a todos os pontos e a pressão fica irregular: frascos deformam e perdem líquido."
+   - _tela:_ [fluxograma] câmara com bolsões de ar → vapor não penetra; depois câmara sem ar → vapor em tudo.
+5. **validacao**
+   - "Validar a esterilização é provar que o processo funciona sempre. Se uma amostra falha, não se aprova repetindo o ciclo nem se compensa com conservante: revisam-se os parâmetros críticos, como temperatura, tempo e pressão, e testa-se de novo."
+   - _tela:_ [cartão de lei] termômetro, relógio e manômetro com um carimbo "revisar parâmetros".
+
+**Resumo:** "Capela de exaustão: EPC contra inalação" · "Ultrassônica: cavitação" · "Autoclave: água destilada e sem ar".
+
+**Questões-alvo:** 9a44e1b9-11da-5726-bc75-b9a6c5fc00d8 · 59968db5-5ec2-55ee-add4-315db8d2ce39 · 282b865d-1964-54d8-92ef-f9e516257d01 · 65db4c3b-419f-5ecf-8c04-5d14daa3b169 · 9a9ae911-6127-57f9-a181-4217f2a81ec2 · c7d9e877-bec2-53c3-8cef-e74a34cc7530 · 76f71e1c-9753-506b-afc4-4cb3f7fa8292 · cff5e4a3-70d9-58c6-bec6-8ae05d97936c
+
+> Fonte: Anvisa RDC 15/2012 (CME); NR 32; SOBECC, *Diretrizes de práticas em enfermagem cirúrgica e processamento de produtos para a saúde*.
+
+---
+
+## VA-1359 · Pontos que mais caem: Cartão SUS, sistemas de informação, RIPSA e APAC
+`pontos-sistemas-informacao-sus-1` · Sistemas de informação e e-SUS · 9 questões · fila nº 591
+<!-- fila n=591 -->
+
+1. **abertura**
+   - "Sistemas de informação em cinco pontos: o Cartão Nacional de Saúde, as siglas dos sistemas, a RIPSA, os relatórios do SIAB e a APAC."
+   - _tela:_ [classificação em caixas] cartão SUS, banco de dados, rede, planilha e formulário.
+2. **cartao**
+   - "O Sistema Cartão Nacional de Saúde, regulamentado pela Portaria 940 de 2011, dá a cada usuário um número único, válido no país inteiro."
+   - "Objetivos: identificar e cadastrar o usuário, ligá-lo ao registro eletrônico de saúde, permitir que ele acesse os próprios dados e garantir a segurança da base."
+   - _tela:_ [cartão de lei] "Portaria 940/2011" com um cartão e um número único; quatro ✓ de objetivo.
+3. **siglas**
+   - "Siglas dos sistemas: SIM, mortalidade, alimentado pela declaração de óbito. SINASC, nascidos vivos, pela DNV. SINAN, agravos de notificação. SIAB, atenção básica, hoje substituído pelo SISAB e pelo e-SUS. DPOC não é sistema: é doença."
+   - _tela:_ [tabela comparativa] sigla · o que registra · documento de origem.
+4. **ripsa**
+   - "A RIPSA é a Rede Interagencial de Informações para a Saúde, criada em 1996. Junta instituições para oferecer dados, indicadores e análises que apoiam a gestão do SUS."
+   - _tela:_ [mapa animado] vários nós de instituições ligados numa rede, com o rótulo *Interagencial*.
+5. **siab**
+   - "Nos relatórios A do SIAB, o número diz o nível de agregação, do menor para o maior: A1 é a microárea, A2 a área, A3 o segmento e A4 o município."
+   - _tela:_ [pirâmide] quatro degraus: microárea → área → segmento → município, com A1 a A4.
+6. **apac**
+   - "APAC é a Autorização de Procedimentos Ambulatoriais, usada nos de alta complexidade ou alto custo. Ela identifica o paciente e garante a autorização prévia e o registro do procedimento. Para internação, o documento é a AIH."
+   - _tela:_ [tabela comparativa] APAC: ambulatorial de alto custo × AIH: internação.
+
+**Resumo:** "Cartão SUS: número único nacional" · "SIM óbito, SINASC nascimento, SINAN notificação" · "A1 microárea … A4 município".
+
+**Questões-alvo:** 857686f3-7d7b-599c-a3a7-dde2b1401fc7 · 2fea9762-1caf-5dae-933a-300ee3a79562 · d77ea44f-7adb-573b-9f06-993d80dc3f41 · ec1be52a-4c37-56e6-85bf-7e2dffa35e2c · 698a424b-e8af-5b6f-9cff-e390712de2dd · 61f331a5-205f-5b28-9d11-bf8df86689a8 · 9b47b678-192a-530d-a8a3-e5516936a683 · 049b9230-e8c8-5c01-954f-fff29b2996e6 · 241a15af-ab93-567f-aa6f-9eb8e5dd3fce
+
+> Fonte: Portaria GM/MS 940/2011 (bvsms.saude.gov.br/bvs/saudelegis/gm/2011/prt0940_28_04_2011.html); RIPSA, *Indicadores básicos para a saúde no Brasil*, 2008; MS, *SIAB: manual do sistema*, 2003; Manual técnico do SIA/SUS (APAC).
+
+---
+
+## VA-1360 · Pontos que mais caem: uso racional, farmacovigilância e balcão da farmácia
+`pontos-assistencia-farmaceutica-sus-4` · Assistência farmacêutica no SUS · 8 questões · fila nº 592
+<!-- fila n=592 -->
+
+1. **abertura**
+   - "Assistência farmacêutica em cinco pontos: estudo de utilização, farmacovigilância, descalonamento, o estoque e os limites do atendente."
+   - _tela:_ [classificação em caixas] gráfico de consumo, ficha de notificação, frasco, prateleira e balcão.
+2. **eum**
+   - "Estudo de utilização de medicamentos olha como um remédio está sendo prescrito, dispensado e usado na população: quanto e se do jeito certo. Serve para promover o uso racional, como quando o consumo de antibiótico dispara."
+   - _tela:_ [contador] gráfico de dispensação de antibiótico subindo com uma lupa em cima.
+3. **farmacovigilancia**
+   - "Farmacovigilância detecta, avalia, entende e previne eventos adversos de medicamentos. A notificação se faz já na suspeita, sem esperar provar a causa, e é de todos os profissionais, não só da indústria."
+   - "Eventos raros aparecem depois que o remédio está no mercado, na fase IV. A subnotificação atrapalha. E, nas bases de notificação, a razão de chances de notificação, o ROR, mede desproporção para achar sinais."
+   - _tela:_ [linha do tempo] fases I, II, III e IV; a IV acende com o rótulo "eventos raros".
+4. **descalonamento**
+   - "Se a cultura mostra que a bactéria é sensível a um antibiótico mais simples, troca-se o de amplo espectro por ele: é o descalonamento. Menos resistência, menos custo, mesma eficácia."
+   - _tela:_ [fluxograma] meropeném → cultura → ceftriaxona, com um escudo de resistência menor.
+5. **estoque**
+   - "No estoque vale o PVPS: primeiro que vence, primeiro que sai. O de validade mais curta vai para a frente da prateleira."
+   - _tela:_ [cartão de lei] prateleira com caixas se reorganizando pela data.
+6. **balcao**
+   - "Antibiótico só se vende com receita, que fica retida. E o atendente não indica remédio: orienta procurar o farmacêutico ou o médico. Na farmacologia, lembre: na veia a biodisponibilidade é total, e farmacocinética é o que o corpo faz com o remédio."
+   - _tela:_ [tabela comparativa] atendente ✓ orientar · ✓ exigir receita × ✗ indicar remédio · ✗ vender antibiótico sem receita.
+
+**Resumo:** "Notifica-se na suspeita" · "Descalonar: do amplo para o dirigido" · "PVPS: primeiro que vence, primeiro que sai".
+
+**Questões-alvo:** 5041da84-1b97-5740-ba87-62b9a1ebb61e · 8e3d3e2b-22b7-55ce-aeeb-7fe999184a59 · 69f87ce7-e7d8-52e9-94e6-4a3bb49fbebe · 6d9599db-a73f-5176-8318-c82a20cd44aa · 709f8fc7-4497-5223-b186-f63f0952d66d · 8392b77b-15db-526a-aeeb-bb19a64e85d7 · 0688c047-f46b-5e74-9fa9-8f27c83a2de9 · 87dabc42-530d-54d0-afe3-84b98b6c7d1f
+
+> Fonte: Anvisa RDC 20/2011 (antimicrobianos com receita retida) e RDC 406/2020 (farmacovigilância); Anvisa RDC 44/2009 (boas práticas farmacêuticas); OMS, *The importance of pharmacovigilance*, 2002.
+
+---
+
+## VA-1361 · Pontos que mais caem: classificação dos alimentos, proteína e compostos das hortaliças
+`pontos-alimentacao-nutricao-4` · Alimentação e nutrição · 6 questões · fila nº 593
+<!-- fila n=593 -->
+
+1. **abertura**
+   - "Alimentação em cinco pontos: obesidade infantil, a classificação dos alimentos, onde está a proteína, o que muda a composição e os compostos das hortaliças."
+   - _tela:_ [classificação em caixas] prato com cinco fatias.
+2. **obesidade**
+   - "Obesidade na criança é acúmulo de gordura com várias causas juntas: hábitos alimentares, genética, sedentarismo, família e ambiente. E não é só estética: traz pressão alta, diabetes e sofrimento emocional."
+   - _tela:_ [classificação em caixas] criança no centro com cinco setas de causa e três de consequência.
+3. **nova**
+   - "O Guia Alimentar classifica os alimentos pelo processamento. In natura: folhas, frutas, ovos e leite, como vêm da natureza. Processados: atum em lata, queijo, pão. Ultraprocessados: refrigerante, biscoito recheado, salsicha."
+   - _tela:_ [tabela comparativa] três colunas com os alimentos caindo na certa; a dica "base da alimentação = in natura".
+4. **proteina**
+   - "Proteína está em carne, ovo, leite e feijão. Mel, café, melancia e alface quase não têm."
+   - _tela:_ [contador] barras de proteína: carne alta; mel, café, melancia e alface perto do zero.
+5. **composicao**
+   - "A composição de um alimento muda com o solo, o clima, a variedade e o cultivo: o mineral de uma verdura depende da terra onde cresceu. E o preparo também muda: a vitamina C se perde com o calor."
+   - _tela:_ [fluxograma] solo → planta → prato; um termômetro fazendo a vitamina C cair.
+6. **brassicas**
+   - "Brássicas são a família do repolho: brócolis, couve, couve-flor, repolho, agrião, rabanete, rúcula, nabo e mostarda. Têm compostos que ajudam o corpo a eliminar substâncias que causam câncer."
+   - "E os carotenoides dão cor e protegem as células: o betacaroteno da cenoura vira vitamina A, e o licopeno dá o vermelho do tomate."
+   - _tela:_ [classificação em caixas] família do repolho reunida; ao lado, cenoura e tomate com os nomes dos pigmentos.
+
+**Resumo:** "In natura: como vem da natureza" · "Carne tem proteína; mel quase nada" · "Brássicas: a família do repolho".
+
+**Questões-alvo:** d88f7aec-d2d3-543b-84b8-885fab3164f6 · 71b18d8b-dc7b-5c30-b78c-c785e9594fb6 · 820092d4-4de5-577f-8f9c-7a8952f8c9a5 · bd40638c-1c6c-5789-b9ae-6cf1c3932f74 · bc25e6de-5ff3-5c44-93f4-f200198d8db6 · e3c1f92c-2bad-51d4-a8b8-44602de2bd9a
+
+> Fonte: MS, *Guia alimentar para a população brasileira*, 2ª ed., 2014 (classificação NOVA); Tabela Brasileira de Composição de Alimentos (TACO/Unicamp); Caderno de Atenção Básica nº 38, *Obesidade*, 2014.
+
+---
+
+## VA-1362 · Pontos que mais caem: janela imunológica, prevenção respiratória e de IST, esquistossomose
+`pontos-doencas-transmissiveis-6` · Doenças transmissíveis · 6 questões · fila nº 594
+<!-- fila n=594 -->
+
+1. **abertura**
+   - "Cinco pontos: janela imunológica, toxoplasmose, infecção endógena, prevenção de doenças respiratórias e de IST, e esquistossomose."
+   - _tela:_ [classificação em caixas] relógio, gato, célula, máscara e caramujo.
+2. **janela**
+   - "Janela imunológica é o tempo que o corpo leva para fabricar anticorpos depois da infecção. Nesse período, o exame que procura anticorpo pode dar negativo mesmo com a pessoa infectada."
+   - _tela:_ [linha do tempo] dia da infecção → janela em cinza → anticorpos aparecendo.
+3. **toxo-endogena**
+   - "A toxoplasmose é uma das zoonoses mais comuns do mundo: pega-se por alimento malcozido, água contaminada e fezes de gato. Na maioria não dá sintoma, mas na gestante pode atingir o bebê."
+   - "Infecção endógena é a que vem de dentro, de micróbios do próprio corpo; exógena, de fora."
+   - _tela:_ [tabela comparativa] endógena (seta para dentro do corpo) × exógena (seta de fora).
+4. **respiratorias**
+   - "Para prevenir doenças respiratórias: etiqueta respiratória, cobrindo tosse e espirro com o braço, lavar as mãos, manter a casa ventilada, vacinar e usar EPI quando indicado."
+   - _tela:_ [classificação em caixas] cotovelo cobrindo a tosse · mãos · janela aberta · vacina.
+5. **ist**
+   - "Para as IST: camisinha em todas as relações, vacinas de HPV e hepatite B, de preferência antes do início da vida sexual, testagem e preventivo mesmo sem sintoma, e menos parceiros diminui o risco. HIV não é a única IST: sífilis, gonorreia e hepatites também."
+   - _tela:_ [classificação em caixas] camisinha · seringa de vacina · teste rápido · calendário.
+6. **esquistossomose**
+   - "Esquistossomose mansônica é causada pelo verme Schistosoma mansoni. O caramujo solta larvas, as cercárias, na água doce, e elas entram pela pele."
+   - "Logo depois, pode haver coceira na pele, a dermatite cercariana. Semanas depois, a fase aguda pode dar febre, a febre de Katayama. Anos depois, a forma crônica pode aumentar fígado e baço e encher a barriga d'água."
+   - _tela:_ [linha do tempo] horas: coceira → semanas: febre → anos: barriga d'água; caramujo e lagoa no começo.
+
+**Resumo:** "Janela: anticorpo ainda não apareceu" · "Vacinas de HPV e hepatite B antes da vida sexual" · "Esquistossomose: caramujo e água doce".
+
+**Questões-alvo:** 3a9dbf84-af55-5247-aa34-a44465096693 · 2a493fdf-6376-5f5f-a149-fe3302f6d688 · f71edc54-9929-5aec-8c34-3c5adeebd8c2 · c664dacd-89e4-5e6d-a6e2-09290d543592 · 103c0abb-8df7-5232-8097-37ec33b9f507 · e79a6ac1-1a59-5b66-b51a-c710038a8ce3
+
+> Fonte: MS, *Guia de vigilância em saúde*, 6ª ed., 2023 (esquistossomose, toxoplasmose); MS, PCDT IST, 2022, e manual técnico para diagnóstico da infecção pelo HIV (janela imunológica; gov.br/aids).
