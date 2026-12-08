@@ -306,3 +306,313 @@ Roteiros da fila `docs/plano-conteudo/fila-videos.json` com área "Saúde". Form
 **Questões-alvo:** 0ba2d189-4f41-5730-932c-1ecf94c573d1 · 7be91436-a462-5236-87fe-8a35edb486f6 · 161648b7-ec48-5bdf-9a6d-694e9a3eaeb7 · 73723e53-0b39-53c9-8818-1d47c724892c
 
 > Fonte: Lei 10.216/2001, arts. 2º, 4º, 6º e 8º (planalto.gov.br/ccivil_03/leis/leis_2001/l10216.htm), conferidos em 08/12/2026.
+
+---
+
+## VA-211 · Modelos do processo saúde-doença: do mágico ao social
+`modelos-saude-doenca` (slug da fila: `modelos-processo-saude-doenca-seus`) · Processo saúde-doença · 20 questões · fila nº 107
+
+1. **ideia**
+   - "Ao longo da história, a gente explicou a doença de jeitos diferentes. Cada jeito é um modelo."
+   - _tela:_ [linha do tempo] régua da Antiguidade até hoje com cinco marcos.
+2. **magico**
+   - "No mágico-religioso, a doença é castigo ou espírito. No hipocrático, ou empírico-racional, é desequilíbrio do corpo com o ambiente: água, ar e lugares."
+   - _tela:_ [linha do tempo] marcos 1 e 2, com um amuleto e uma balança.
+3. **biomedico**
+   - "No biomédico, a doença é falha num mecanismo do corpo: um órgão, uma célula, um micróbio. Ele foca na doença e no hospital e deixa de lado o social e o emocional."
+   - _tela:_ [cartão de lei] corpo como máquina, com uma engrenagem quebrada.
+4. **processual**
+   - "O processual, também chamado de história natural da doença, divide a doença em dois períodos: o pré-patogênico, antes de adoecer, e o patogênico, com a doença instalada."
+   - "Prevenção primária age antes. Secundária, no diagnóstico precoce e tratamento. Terciária, na reabilitação. E quaternária evita exame e remédio em excesso."
+   - _tela:_ [fluxograma] seta de dois trechos com quatro escudos de prevenção encaixados.
+5. **social**
+   - "Por fim, a determinação social. O esquema de Dahlgren e Whitehead mostra camadas: no centro, idade, sexo e genética; depois estilo de vida, redes sociais, condições de vida e trabalho, e por fora as condições econômicas, culturais e ambientais."
+   - _tela:_ [pirâmide] círculos concêntricos, como uma cebola, acendendo de dentro para fora.
+6. **pergunta**
+   - "Pergunta-relâmpago: um desenho de arco-íris em camadas, com a pessoa no meio. Que modelo é esse?"
+   - _tela:_ [pergunta-relâmpago] o esquema em camadas pisca.
+
+**Resumo:** "Biomédico: falha no corpo" · "Processual: história natural, prevenção 1ª a 4ª" · "Dahlgren e Whitehead: camadas".
+
+**Questões-alvo:** 0eda6e9d-37f1-5256-8dd8-a7a59cd2d72e · 2e43149b-8aa6-548b-beb7-aa3fd243701b · 4c301c52-19c5-5bd9-abe5-33b50f30a39b · 5e322973-2e58-5d78-9707-41905f937354
+
+> Fonte: Comissão Nacional sobre Determinantes Sociais da Saúde, *As causas sociais das iniquidades em saúde no Brasil* (2008, bvsms.saude.gov.br); Leavell e Clark para a história natural da doença.
+
+---
+
+## VA-212 · Lesão por pressão: o que é, estágios e prevenção
+`lesao-por-pressao` (slug da fila: `procedimentos-enfermagem`, genérico demais) · Procedimentos de enfermagem · 24 questões · fila nº 117
+
+1. **o-que**
+   - "Lesão por pressão é morte de pele e tecido onde o osso aperta o corpo contra uma superfície dura por muito tempo."
+   - _tela:_ [cartão de lei] corte da pele entre o osso e o colchão, com setas de pressão.
+2. **onde**
+   - "Os lugares mais comuns são as proeminências ósseas: sacro, calcanhar, quadril e cotovelo."
+   - _tela:_ [classificação em caixas] silhueta deitada com quatro pontos vermelhos.
+3. **estagios**
+   - "Estágio 1: vermelhidão que não clareia ao apertar, com a pele inteira. Estágio 2: a pele abre em parte, rasa, às vezes como bolha."
+   - "Estágio 3: perda total da pele, aparece a gordura. Estágio 4: aparece músculo, tendão ou osso."
+   - _tela:_ [pirâmide] quatro degraus de profundidade, cada um mais fundo na pele.
+4. **outros**
+   - "Quando a ferida está coberta por necrose e não dá para ver o fundo, é não classificável. Mancha roxa com pele inteira é lesão tissular profunda."
+   - _tela:_ [classificação em caixas] duas caixas extras: "não classificável" · "tissular profunda".
+5. **prevencao**
+   - "Prevenir é mais fácil: mudar de posição de duas em duas horas, colchão adequado, pele limpa e seca, boa nutrição e avaliar o risco com a escala de Braden."
+   - _tela:_ [fluxograma] relógio de 2 h girando o paciente, seguido de colchão, pele e prato.
+6. **pergunta**
+   - "Pergunta-relâmpago: uma ferida em que dá para ver o osso. Que estágio é?"
+   - _tela:_ [pergunta-relâmpago] os degraus piscam.
+
+**Resumo:** "Osso + pressão + tempo" · "Estágios 1 a 4, do vermelho ao osso" · "Mudar de posição a cada 2 h".
+
+**Questões-alvo:** 00a32f46-0672-5e25-9aae-e580bf0f40fc · 123ca82e-dce8-5a75-9e3e-997bfb70f4a9 · 34d6f231-d0f3-557d-80db-9c1b2cdd6f26
+
+> Fonte: Anvisa, *Nota Técnica GVIMS/GGTES nº 05/2023* sobre prevenção de lesão por pressão (gov.br/anvisa), com a classificação do NPIAP. O pacote genérico de 24 questões mistura feridas e sinais vitais; sinais vitais e termos de feridas têm vídeos próprios (fila nº 236 e 245).
+
+---
+
+## VA-213 · Política Nacional de Promoção da Saúde: valores e princípios
+`pnps-principios` (slug da fila: `principios-politica-nacional-promocao-saude`) · Promoção da saúde · 16 questões · fila nº 130
+
+1. **ottawa**
+   - "Promoção da saúde é capacitar a comunidade para cuidar da própria qualidade de vida. A ideia ganhou força na Carta de Ottawa, em 1986."
+   - _tela:_ [linha do tempo] 1986 Ottawa → 2006 primeira PNPS → 2014 PNPS revista.
+2. **diferenca**
+   - "Promover não é só prevenir doença. É mexer nos determinantes: renda, ambiente, educação, alimentação. Por isso precisa de outros setores além da saúde."
+   - _tela:_ [tabela comparativa] prevenção: a doença × promoção: a vida.
+3. **valores**
+   - "A PNPS de 2014 tem oito valores: solidariedade, felicidade, ética, respeito às diversidades, humanização, corresponsabilidade, justiça social e inclusão social."
+   - _tela:_ [classificação em caixas] oito cartões verdes, título "valores".
+4. **principios**
+   - "E nove princípios: equidade, participação social, autonomia, empoderamento, intersetorialidade, intrassetorialidade, sustentabilidade, integralidade e territorialidade."
+   - _tela:_ [classificação em caixas] nove cartões azuis, título "princípios".
+5. **truque**
+   - "Truque: princípio é o modo de agir, quase sempre uma palavra terminada em -dade ou -mento. Valor é o sentimento por trás, como felicidade e solidariedade."
+   - "Desconfie de alternativa que fala em medicalizar, internar cedo ou restringir acesso. Isso é o contrário de promoção."
+   - _tela:_ [tabela comparativa] ✓ autonomia, intersetorialidade × ✗ medicalização, restrição.
+6. **pergunta**
+   - "Pergunta-relâmpago: a escola, a assistência social e a UBS juntas num projeto. Que princípio é esse?"
+   - _tela:_ [pergunta-relâmpago] três prédios se ligando.
+
+**Resumo:** "Ottawa 1986" · "8 valores, 9 princípios" · "Intersetorial: saúde com outros setores".
+
+**Questões-alvo:** 2a7bbabb-15f4-51b2-abdb-7f96f298731a · 57ee5c79-53ed-5ebd-963b-4ce18292ac03 · 56834fb4-cb8e-5a88-a420-cb97f1bf6d21 · d57f4361-6379-5ee9-b416-d2df675e24a9
+
+> Fonte: Portaria GM/MS 2.446/2014, arts. 3º e 4º, consolidada no Anexo I da Portaria de Consolidação nº 2/2017 (bvsms.saude.gov.br), conferida em 08/12/2026. As diretrizes ficam no VA da fila nº 260.
+
+---
+
+## VA-214 · Que agente causa cada doença: vírus, bactéria, protozoário, fungo ou verme
+`agente-de-cada-doenca` (slug da fila: `ligando-agente-ao-nome-doenca`) · Doenças transmissíveis · 10 questões · fila nº 132
+
+1. **cinco**
+   - "Quase toda doença infecciosa cai numa de cinco caixas: vírus, bactéria, protozoário, fungo ou verme."
+   - _tela:_ [classificação em caixas] cinco caixas com os ícones.
+2. **virus**
+   - "Vírus: dengue, febre amarela, raiva, sarampo, gripe, hantavirose, HIV e HPV."
+   - _tela:_ [classificação em caixas] os nomes caem na caixa "vírus".
+3. **bacteria**
+   - "Bactéria: tuberculose, hanseníase, leptospirose, tétano, cólera e sífilis. Nome científico que termina em -coccus, como *Streptococcus*, é bactéria em forma de bolinha."
+   - _tela:_ [classificação em caixas] caixa "bactéria" + bolinhas em cadeia.
+4. **protozoario**
+   - "Protozoário, um ser de uma célula só: malária, doença de Chagas, toxoplasmose, leishmaniose, giardíase e tricomoníase."
+   - _tela:_ [classificação em caixas] caixa "protozoário".
+5. **fungo-verme**
+   - "Fungo: candidíase, sapinho e micose. Verme: lombriga, esquistossomose e solitária."
+   - _tela:_ [classificação em caixas] as duas últimas caixas enchem.
+6. **zoonose**
+   - "Zoonose é doença que passa do animal para o homem, e pode ser de qualquer caixa: raiva é vírus, leptospirose é bactéria, toxoplasmose é protozoário."
+   - _tela:_ [tabela comparativa] cachorro, rato e gato, cada um ligado a uma caixa diferente.
+7. **pergunta**
+   - "Pergunta-relâmpago: doença de Chagas vai em qual caixa?"
+   - _tela:_ [pergunta-relâmpago] o barbeiro voa sobre as cinco caixas.
+
+**Resumo:** "Dengue e raiva: vírus" · "Tuberculose e sífilis: bactéria" · "Malária, Chagas, toxoplasmose: protozoário".
+
+**Questões-alvo:** 787b7ae3-d339-5447-a46b-0ca6974faf69 · bcd278c9-46d8-5455-b47d-bb8cafdfeec1 · d996fe34-0b59-59c0-b038-fae90e671f81 · ddc605ba-79ce-57de-a36d-1575ffe3329c
+
+> Fonte: Ministério da Saúde, *Guia de Vigilância em Saúde*, 6ª ed. (gov.br/saude).
+
+---
+
+## VA-215 · Alimentação do recém-nascido e do bebê
+`alimentacao-recem-nascido-lactente` (slug da fila: `pediatria-quadros-frequentes`, genérico demais) · Pediatria · 12 questões · fila nº 138
+
+1. **demanda**
+   - "Recém-nascido mama em livre demanda, sem horário fixo. No começo, isso dá umas 8 a 12 mamadas por dia."
+   - _tela:_ [contador] relógio com 8 a 12 gotinhas em volta.
+2. **pouco**
+   - "Nos primeiros dias o volume é pequeno: o colostro vem em pouca quantidade, e o estômago do bebê é do tamanho de uma bolinha de gude."
+   - _tela:_ [tabela comparativa] estômago × bolinha de gude, crescendo até um ovo ao fim do mês.
+3. **peso**
+   - "É normal o bebê perder um pouco de peso na primeira semana e recuperar o peso do nascimento por volta de 10 a 14 dias."
+   - _tela:_ [linha do tempo] curva de peso que desce e volta ao ponto de partida.
+4. **exclusivo**
+   - "Até os 6 meses, só leite materno: nem água, nem chá. Depois, comida de verdade junto com o peito, até 2 anos ou mais."
+   - _tela:_ [linha do tempo] 0 a 6 meses só gota de leite; 6 meses entra o prato; 2 anos ou mais.
+5. **sinais**
+   - "Sinais de que o bebê está mamando bem: fralda molhada várias vezes ao dia, ganho de peso e sono tranquilo entre as mamadas."
+   - _tela:_ [classificação em caixas] três caixas com ✓: fralda · peso · sono.
+6. **pergunta**
+   - "Pergunta-relâmpago: um bebê de 4 meses pode tomar chá de erva-doce?"
+   - _tela:_ [pergunta-relâmpago] xícara com um ponto de interrogação.
+
+**Resumo:** "Livre demanda, 8 a 12 vezes" · "Só leite materno até 6 meses" · "Recupera o peso em 10 a 14 dias".
+
+**Questões-alvo:** 6cb889d0-40dd-5704-ab3d-abcaf608f67c · c1cc59bc-37e6-5f41-b6a7-a41f9ff45447 · dd154698-7732-51b4-81ac-8d62a9e053d6
+
+> Fonte: Ministério da Saúde, *Guia Alimentar para Crianças Brasileiras Menores de 2 Anos* (2019) e *Caderno de Atenção Básica nº 23* (bvsms.saude.gov.br). O pacote genérico mistura doenças raras (Prader-Willi, hipertireoidismo neonatal); a doença hemorrágica do recém-nascido tem vídeo próprio (fila nº 294).
+
+---
+
+## VA-216 · Febre amarela: ciclo silvestre e ciclo urbano
+`febre-amarela-ciclos` (slug da fila: `ciclos-febre-amarela-silvestre-urbano`) · Doenças transmissíveis · 10 questões · fila nº 139
+
+1. **virus**
+   - "A febre amarela é causada por um vírus, transmitido pela picada de mosquito. Ela não passa de pessoa para pessoa diretamente."
+   - _tela:_ [cartão de lei] mosquito com o rótulo "vírus · arbovirose".
+2. **silvestre**
+   - "No ciclo silvestre, na mata, os mosquitos são o *Haemagogus* e o *Sabethes*. O macaco é o principal hospedeiro e a pessoa entra por acaso, quando vai à mata sem vacina."
+   - _tela:_ [fluxograma] macaco → mosquito da mata → macaco, e uma seta lateral para a pessoa.
+3. **macaco**
+   - "O macaco não transmite para o homem. Ele é vítima e serve de alerta: macaco morto na região é sinal de vírus circulando, e deve ser notificado."
+   - _tela:_ [cartão de lei] macaco com um sino de alerta, "sentinela, não culpado".
+4. **urbano**
+   - "No ciclo urbano, o mosquito é o *Aedes aegypti*, o mesmo da dengue, e o ciclo é pessoa, mosquito, pessoa. No Brasil, não há caso urbano desde 1942."
+   - _tela:_ [linha do tempo] 1942 "último caso urbano", com cidade e o *Aedes*.
+5. **vacina**
+   - "A proteção é a vacina, aplicada aos 9 meses, com reforço aos 4 anos."
+   - _tela:_ [tabela comparativa] silvestre × urbano: mata · cidade / *Haemagogus* · *Aedes* / macaco · homem.
+6. **pergunta**
+   - "Pergunta-relâmpago: no ciclo da mata, quem é o hospedeiro principal?"
+   - _tela:_ [pergunta-relâmpago] macaco, mosquito e pessoa piscando.
+
+**Resumo:** "Silvestre: *Haemagogus*, macaco" · "Urbano: *Aedes*, homem" · "Macaco é sentinela".
+
+**Questões-alvo:** 6a23b10c-3516-5619-a64f-9de7bbc68aac · 1fe4373b-8a4a-5b00-9f4a-828a5cb9f86b · 4b662045-ad78-55e3-890c-955a6c23d16d
+
+> ⚖️ Ministério da Saúde, *Guia de Vigilância em Saúde* e página Febre Amarela (gov.br/saude); conferir o esquema vacinal vigente no Calendário Nacional de Vacinação antes de gravar.
+
+---
+
+## VA-217 · Fases da vida reprodutiva da mulher
+`fases-vida-reprodutiva-mulher` · Saúde da mulher · 9 questões · fila nº 160
+
+1. **puberdade**
+   - "Na puberdade, a primeira mudança costuma ser o broto das mamas, a telarca. Depois vêm os pelos pubianos, a pubarca, e a primeira menstruação, a menarca."
+   - _tela:_ [linha do tempo] telarca → pubarca → menarca.
+2. **menacme**
+   - "Da menarca até a menopausa é a menacme, a fase reprodutiva."
+   - _tela:_ [linha do tempo] faixa longa "menacme".
+3. **gravidez**
+   - "Na gravidez, o óvulo fecundado se implanta no endométrio: é a nidação. Depois do parto, a apojadura é a descida do leite, a mama se enchendo."
+   - _tela:_ [tabela comparativa] nidação: útero × apojadura: mama.
+4. **climaterio**
+   - "Climatério é a transição da fase reprodutiva para a não reprodutiva, a pós-menopausa. Menopausa é só um ponto: a última menstruação, confirmada depois de 12 meses sem ela."
+   - _tela:_ [linha do tempo] faixa "climatério" atravessando o ponto "menopausa".
+5. **termos**
+   - "Dois termos que aparecem junto: dispareunia é dor na relação sexual. Vaginismo é a contração involuntária que impede a penetração."
+   - _tela:_ [classificação em caixas] dois cartões com as definições.
+6. **pergunta**
+   - "Pergunta-relâmpago: a primeira menstruação da vida tem que nome?"
+   - _tela:_ [pergunta-relâmpago] a linha do tempo pisca.
+
+**Resumo:** "Telarca → pubarca → menarca" · "Menopausa é ponto; climatério é período" · "Apojadura: descida do leite".
+
+**Questões-alvo:** 05899f98-8750-57a1-bee5-e2063e990b16 · 6de33b0c-8fab-5137-a08b-2af8d867b8c5 · 733461ac-0953-58c8-9f4b-cf3351cb83e5 · efabf430-810f-5229-b47e-c91c89b4d379
+
+> Fonte: Ministério da Saúde, *Manual de Atenção à Mulher no Climatério/Menopausa* (2008) e *Caderno de Atenção Básica nº 26* (bvsms.saude.gov.br).
+
+---
+
+## VA-218 · Os atributos da Atenção Primária, segundo Starfield
+`atributos-atencao-primaria` · Atenção Básica (PNAB) · 11 questões · fila nº 161
+
+1. **quem**
+   - "Barbara Starfield descreveu o que faz uma Atenção Primária ser boa. São quatro atributos essenciais e três derivados."
+   - _tela:_ [pirâmide] base com quatro blocos e topo com três.
+2. **primeiro**
+   - "Primeiro contato: a UBS é a porta de entrada, o primeiro lugar que a pessoa procura."
+   - _tela:_ [cartão de lei] porta da UBS abrindo.
+3. **longitudinal**
+   - "Longitudinalidade: a mesma equipe acompanha a pessoa ao longo dos anos. Integralidade: dá conta da maioria dos problemas ou encaminha para quem dá."
+   - _tela:_ [linha do tempo] a mesma família em várias idades ao lado da mesma equipe.
+4. **coordenacao**
+   - "Coordenação: a equipe acompanha o que acontece no especialista e no hospital, e junta tudo."
+   - _tela:_ [fluxograma] UBS no centro ligada a hospital, especialista e exames.
+5. **derivados**
+   - "Os derivados: orientação familiar, orientação comunitária e competência cultural, que é respeitar o jeito de cada grupo."
+   - _tela:_ [pirâmide] topo acende com casa, bairro e mãos.
+6. **financiamento**
+   - "Prova antiga cita o Previne Brasil, de 2019. Ele foi substituído em 2024 por um novo modelo de cofinanciamento da Atenção Primária."
+   - _tela:_ [linha do tempo] 2019 Previne Brasil → 2024 novo cofinanciamento.
+7. **pergunta**
+   - "Pergunta-relâmpago: o médico de família que conhece o paciente há dez anos mostra qual atributo?"
+   - _tela:_ [pergunta-relâmpago] blocos da base piscando.
+
+**Resumo:** "Primeiro contato, longitudinalidade, integralidade, coordenação" · "Derivados: família, comunidade, cultura".
+
+**Questões-alvo:** 01a11cb6-db29-5744-ae24-759e041bf592 · 08575225-5b07-5768-977f-93af107573ba · 208cc1b0-3ddf-5716-81e5-6172280a37da · 7741ab3d-bff3-56ba-99c4-033d8d21c212
+
+> ⚖️ Starfield, *Atenção Primária: equilíbrio entre necessidades de saúde, serviços e tecnologia* (UNESCO/MS, 2002, bvsms.saude.gov.br); Previne Brasil: Portaria 2.979/2019; novo cofinanciamento: Portaria GM/MS 3.493/2024 (conferida em conass.org.br), alterada depois, inclusive pela Portaria GM/MS 10.994/2026.
+
+---
+
+## VA-219 · Constituição, artigos 196 a 198: o SUS na Lei Maior
+`constituicao-196-198` (slug da fila: `constituicao-federal-artigos-196-198`) · SUS: princípios e diretrizes · 9 questões · fila nº 171
+
+1. **origem**
+   - "O SUS nasceu da Reforma Sanitária e da 8ª Conferência Nacional de Saúde, em 1986, e entrou na Constituição de 1988."
+   - _tela:_ [linha do tempo] 1986 8ª Conferência → 1988 Constituição → 1990 Leis 8.080 e 8.142.
+2. **196**
+   - "Artigo 196: a saúde é direito de todos e dever do Estado, garantido por políticas sociais e econômicas que reduzam o risco de doença, com acesso universal e igualitário."
+   - _tela:_ [cartão de lei] "CF, art. 196" com *direito de todos e dever do Estado* em destaque.
+3. **197**
+   - "Artigo 197: as ações de saúde são de relevância pública, e o poder público regulamenta, fiscaliza e controla."
+   - _tela:_ [cartão de lei] "art. 197 · relevância pública".
+4. **198**
+   - "Artigo 198: as ações formam uma rede regionalizada e hierarquizada, um sistema único, com três diretrizes."
+   - "Descentralização, com direção única em cada esfera. Atendimento integral, com prioridade para a prevenção, sem prejuízo da assistência. E participação da comunidade."
+   - _tela:_ [classificação em caixas] três caixas: descentralizar · integral · comunidade.
+5. **199**
+   - "E o 199 completa: a iniciativa privada pode participar do SUS de forma complementar."
+   - _tela:_ [tabela comparativa] público: base × privado: complementa.
+6. **pergunta**
+   - "Pergunta-relâmpago: 'relevância pública' está em qual artigo, 196 ou 197?"
+   - _tela:_ [pergunta-relâmpago] dois cartões virando.
+
+**Resumo:** "196: direito de todos, dever do Estado" · "197: relevância pública" · "198: rede e três diretrizes".
+
+**Questões-alvo:** 8c168d6b-62d2-51a0-94c8-e0b144b3dc87 · f01e7c2b-e36d-5203-8073-5b7dacf1027f · 789e3eb5-a12e-5f20-a8e2-bb7f1df1d0cb · c9d55c95-94ad-58dc-b69e-604adb508d3a
+
+> Fonte: Constituição Federal de 1988, arts. 196 a 199 (planalto.gov.br/ccivil_03/constituicao/constituicao.htm).
+
+---
+
+## VA-220 · Cada vacina contra que tipo de micro-organismo
+`vacinas-virus-ou-bacteria` (slug da fila: `que-tipo-micro-organismo-cada`) · Imunização · 14 questões · fila nº 173
+
+1. **duas**
+   - "Quase toda vacina do calendário protege contra um vírus ou contra uma bactéria. Separar as duas listas resolve muita questão."
+   - _tela:_ [classificação em caixas] duas caixas grandes: vírus · bactéria.
+2. **virais**
+   - "Virais: tríplice viral, contra sarampo, caxumba e rubéola. Tetra viral, que soma a catapora. Febre amarela, rotavírus, poliomielite, hepatites A e B, HPV, gripe, covid e raiva."
+   - _tela:_ [classificação em caixas] os nomes caem na caixa "vírus".
+3. **bacterianas**
+   - "Bacterianas: BCG, contra a tuberculose. Tríplice bacteriana, contra difteria, tétano e coqueluche. Pneumocócica e meningocócica."
+   - _tela:_ [classificação em caixas] caixa "bactéria" enchendo.
+4. **penta**
+   - "A penta é mista: difteria, tétano, coqueluche e *Haemophilus influenzae* tipo b são bactérias, e a hepatite B é vírus."
+   - _tela:_ [tabela comparativa] cinco fatias da penta, quatro azuis (bactéria) e uma verde (vírus).
+5. **nome**
+   - "Dica pelo nome: tríplice *viral* é vírus, tríplice *bacteriana* é bactéria. E nenhuma vacina do calendário é contra fungo ou contra verme."
+   - _tela:_ [cartão de lei] "viral = vírus · bacteriana = bactéria", com ~fungo~ e ~verme~ riscados.
+6. **pergunta**
+   - "Pergunta-relâmpago: a vacina contra a raiva protege contra um vírus ou uma bactéria?"
+   - _tela:_ [pergunta-relâmpago] seringa entre as duas caixas.
+
+**Resumo:** "Tríplice viral: sarampo, caxumba, rubéola" · "BCG e DTP: bactérias" · "Penta: 4 bactérias + hepatite B".
+
+**Questões-alvo:** 2a0d4a3c-888d-5cdb-b304-f75a06a811ca · 7b406e2a-265c-5650-96cb-9241558e10fc · ab4c6c60-d2d0-5b00-a9f6-c88b4b2f50dc · c46e4b0e-43bf-5da0-bef0-4391eea1b8cd
+
+> ⚖️ Calendário Nacional de Vacinação (gov.br/saude, assunto Calendário Nacional de Vacinação); conferir a lista vigente antes de gravar (a pólio oral foi trocada pela injetável).
