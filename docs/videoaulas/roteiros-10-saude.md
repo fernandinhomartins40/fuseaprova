@@ -1814,3 +1814,312 @@ Roteiros da fila `docs/plano-conteudo/fila-videos.json` com área "Saúde". Form
 **Questões-alvo:** 8ee6f2a0-739d-5970-8f98-4b12a1de5ad5 · b6b6b846-dfde-5e69-bfad-d0b821313fb7 · cef4abaf-836a-5877-b137-4f5ec2d1c5aa · dfed0186-c9ca-5353-a46a-c5ec11e46f08
 
 > ⚖️ Ministério da Saúde, *Guia de Vigilância em Saúde* (critérios) e lista nacional no Anexo 1 do Anexo V da Portaria de Consolidação nº 4/2017, atualizada por portarias posteriores (gov.br/saude); não citar doenças da lista sem conferir a versão vigente.
+
+---
+
+## VA-260 · Hipertensão arterial: por que importa e de onde vem
+`hipertensao-importancia-causas` (slug da fila: `hipertensao-arterial-importancia-causas`) · Clínica médica · 6 questões · fila nº 264
+
+1. **silenciosa**
+   - "A hipertensão é silenciosa: cerca de 9 em cada 10 pessoas não sentem nada. Por isso, mesmo sem sintoma, é preciso procurar lesão nos órgãos-alvo: coração, rins, cérebro e olhos."
+   - _tela:_ [contador] 10 bonecos, 9 sem sintoma; depois coração, rim, cérebro e olho acendem.
+2. **diagnostico**
+   - "O diagnóstico é pressão de 14 por 9 ou mais, medida em mais de uma ocasião, ou confirmada fora do consultório, com monitorização ambulatorial ou residencial."
+   - _tela:_ [linha do tempo] três medidas em dias diferentes, todas acima da linha 140/90.
+3. **primaria**
+   - "Mais de 90% é primária, ou essencial: soma de genética, idade, sal, peso e sedentarismo. Com a idade, a artéria endurece e a sistólica sobe."
+   - _tela:_ [pirâmide] base enorme "primária", topo pequeno "secundária".
+4. **secundaria**
+   - "Desconfie de causa secundária quando ela começa cedo, é difícil de controlar ou sobe de repente: apneia do sono, doença renal, problemas hormonais, álcool e remédios, como anti-inflamatório, descongestionante nasal, corticoide e anticoncepcional."
+   - _tela:_ [classificação em caixas] cinco caixas: sono · rim · hormônio · álcool · remédio.
+5. **crise**
+   - "Pressão muito alta com lesão aguda de órgão, como infarto ou AVC, é emergência hipertensiva. Sem lesão aguda, é urgência. E pressão alta por dor ou ansiedade é pseudocrise."
+   - "No outro extremo, a hipotensão ortostática é a queda excessiva da pressão ao ficar de pé."
+   - _tela:_ [tabela comparativa] emergência: lesão aguda × urgência: sem lesão × pseudocrise: dor e ansiedade.
+6. **pergunta**
+   - "Pergunta-relâmpago: pressão 190 por 120 com dor no peito de infarto. Urgência ou emergência?"
+   - _tela:_ [pergunta-relâmpago] as três caixas piscam.
+
+**Resumo:** "Silenciosa: procure lesão de órgão" · "90% primária" · "Emergência = lesão aguda".
+
+**Questões-alvo:** d01cd512-381b-565a-a6da-cee174017aa5 · 3e7dfec4-8d81-558a-af40-72f828d053cb · 6830773b-038b-59a7-b708-62c0b0d7a273 · 9ead0b0f-9302-5601-b9bb-3725b593d221
+
+> ⚖️ Sociedade Brasileira de Cardiologia, *Diretriz Brasileira de Hipertensão Arterial* (versão vigente, publicacoes.cardiol.br) e *Caderno de Atenção Básica nº 37* (bvsms.saude.gov.br).
+
+---
+
+## VA-261 · Rinite alérgica: mecanismo, sinais e exames
+`rinite-alergica-exames` (slug da fila: `exames-complementares-rinite-alergica`) · Clínica médica · 6 questões · fila nº 265
+
+1. **mecanismo**
+   - "Na rinite alérgica, o corpo trata pó ou pólen como inimigo. Fabrica anticorpos do tipo IgE, que se prendem aos mastócitos. No contato seguinte, eles soltam histamina."
+   - _tela:_ [fluxograma] alérgeno → IgE → mastócito → histamina.
+2. **sintomas**
+   - "Os quatro sintomas: espirros em salva, coriza clara, coceira no nariz e nariz entupido."
+   - _tela:_ [classificação em caixas] quatro ícones acendendo.
+3. **sinais**
+   - "Sinais no rosto: olheiras escuras, a prega no nariz de tanto coçar e a 'saudação do alérgico', a mão empurrando a ponta do nariz para cima."
+   - _tela:_ [cartão de lei] rosto com os três sinais marcados.
+4. **tipos**
+   - "Sazonal é a que aparece numa estação, quase sempre por pólen. Perene dura o ano todo, por ácaro, fungo ou pelo de animal, e nem toda perene é alérgica."
+   - _tela:_ [tabela comparativa] sazonal: pólen × perene: ácaro.
+5. **exames**
+   - "O diagnóstico é clínico. Os exames ajudam a achar o culpado: o teste cutâneo de puntura, que pinga o alérgeno na pele, e a dosagem da IgE específica no sangue. A citologia nasal pode mostrar eosinófilos."
+   - _tela:_ [classificação em caixas] braço com gotas e pápulas · tubo de sangue "IgE específica".
+6. **pergunta**
+   - "Pergunta-relâmpago: qual anticorpo comanda a alergia?"
+   - _tela:_ [pergunta-relâmpago] cinco anticorpos em forma de Y, um pisca.
+
+**Resumo:** "IgE e histamina" · "Espirro, coriza, coceira, entupimento" · "Prick test e IgE específica".
+
+**Questões-alvo:** 035b6a7d-9e56-5cff-a8af-ad6215bded64 · 4623cab7-bf70-56ad-956a-6d9c7a48de41 · 60b9fd47-36f9-567e-ba22-50501126be3a · b6151498-ae86-5358-b049-075f9e5ce847
+
+> Fonte: Associação Brasileira de Alergia e Imunologia, *Consenso sobre Rinites* (asbai.org.br) e classificação ARIA; sem norma do MS a conferir.
+
+---
+
+## VA-262 · Síndrome do intestino irritável e os sinais de alarme
+`intestino-irritavel-alarme` (slug da fila: `sindrome-intestino-irritavel-sinais-alarme`) · Clínica médica · 6 questões · fila nº 266
+
+1. **o-que**
+   - "A síndrome do intestino irritável é um distúrbio da conversa entre intestino e cérebro. Os exames vêm normais, mas a dor e a mudança no intestino são reais."
+   - _tela:_ [fluxograma] cérebro ⇄ intestino, com sinais indo e voltando.
+2. **criterio**
+   - "Pelos critérios de Roma, é dor na barriga que volta pelo menos um dia por semana nos últimos três meses, ligada a pelo menos duas destas: alívio ou piora ao evacuar, mudança na frequência e mudança no aspecto das fezes."
+   - _tela:_ [classificação em caixas] uma caixa de dor + três caixas, duas acendem.
+3. **tipos**
+   - "Pode ser com predomínio de prisão de ventre, de diarreia, ou misto."
+   - _tela:_ [tabela comparativa] C · D · M.
+4. **mecanismo**
+   - "Por trás estão a sensibilidade aumentada do intestino, chamada hiperalgesia visceral, mudanças no movimento e na flora, e fatores emocionais, como estresse e ansiedade."
+   - _tela:_ [pirâmide] quatro blocos empilhados.
+5. **alarme**
+   - "O mais importante é saber quando não é só intestino irritável. Sinais de alarme: começar depois dos 50 anos, sangue nas fezes, perda de peso, anemia, febre, sintoma que acorda à noite e câncer de intestino na família."
+   - "Muco nas fezes, sozinho, não é alarme."
+   - _tela:_ [classificação em caixas] sete placas vermelhas de alarme; uma placa cinza "muco".
+6. **pergunta**
+   - "Pergunta-relâmpago: paciente com intestino irritável passa a perder peso e ter sangue nas fezes. O que fazer?"
+   - _tela:_ [pergunta-relâmpago] as placas vermelhas piscam.
+
+**Resumo:** "Dor ligada ao evacuar, há 3 meses" · "C, D ou misto" · "Alarme: 50+, sangue, peso, anemia, noite".
+
+**Questões-alvo:** c11ee178-ff47-5304-8ea5-dd8e64c48bd3 · fff75850-4970-57ab-bc36-9ed26d1c772b · 8e7caf4c-c743-5bde-a6cd-66134f82e76b · 8668dd87-e778-549c-8a5f-81cb13f3458f
+
+> Fonte: Critérios de Roma IV (2016), adotados pela Federação Brasileira de Gastroenterologia; sem norma do MS a conferir.
+
+---
+
+## VA-263 · Quantas pessoas têm transtorno mental
+`prevalencia-transtornos-mentais` (slug da fila: `prevalencia-transtornos-mentais-populacao`) · Saúde mental · 6 questões · fila nº 267
+
+1. **mundo**
+   - "Segundo a Organização Mundial da Saúde, cerca de uma em cada oito pessoas no mundo vive com algum transtorno mental. Os mais comuns são ansiedade e depressão."
+   - _tela:_ [contador] oito bonecos, um acende.
+2. **brasil**
+   - "No Brasil, o Ministério da Saúde estima que cerca de 3% da população tem transtorno mental grave e persistente, mais de 6% têm problemas graves por álcool e outras drogas, e 12% precisam de algum atendimento em saúde mental."
+   - _tela:_ [contador] três barras: 3% · 6% · 12%.
+3. **comum-grave**
+   - "Ou seja: os transtornos comuns, como ansiedade e depressão, são muitos e cabem na atenção básica. Os graves, como esquizofrenia, são poucos, mas pedem o CAPS."
+   - _tela:_ [pirâmide] base larga "comuns · atenção básica", topo "graves · CAPS".
+4. **comorbidade**
+   - "Transtornos andam juntos. No bipolar tipo 1, por exemplo, a maioria tem também algum transtorno de ansiedade."
+   - _tela:_ [classificação em caixas] dois círculos se sobrepondo.
+5. **suicidio**
+   - "O fator de risco mais forte para suicídio é uma tentativa anterior. Por isso, quem já tentou precisa de acompanhamento próximo."
+   - _tela:_ [cartão de lei] "tentativa prévia = maior risco".
+6. **dsm**
+   - "E como se classifica? O DSM-5 usa categorias, os diagnósticos, e dimensões, a intensidade de cada sintoma."
+   - _tela:_ [tabela comparativa] categoria: tem ou não tem × dimensão: quanto.
+7. **pergunta**
+   - "Pergunta-relâmpago: transtorno mental grave e persistente atinge mais ou menos de 5% da população?"
+   - _tela:_ [pergunta-relâmpago] a barra de 3% pisca.
+
+**Resumo:** "1 em 8 no mundo" · "Brasil: 3% graves · 12% precisam de cuidado" · "Tentativa prévia: maior risco de suicídio".
+
+**Questões-alvo:** 14e83869-7e4b-5a54-bbf3-266694a6a834 · 27662449-96be-5719-b20b-a5aa10f15c13 · 4ee71c75-1d55-511b-bad1-e46303ce5b2c · 2ac6ae38-1283-5863-ac9d-358bc6380758
+
+> ⚖️ OMS, *World Mental Health Report* (2022, who.int); Ministério da Saúde, *Saúde Mental no SUS* (bvsms.saude.gov.br) para os 3%, 6% e 12% — conferir a publicação antes de pôr os números na tela.
+
+---
+
+## VA-264 · Sintomas da depressão: o que significa cada termo
+`depressao-sintomas-termos` (slug da fila: `sintomas-depressao-que-significa-cada`) · Saúde mental · 6 questões · fila nº 268
+
+1. **criterio**
+   - "Para o DSM-5, depressão maior é ter cinco ou mais sintomas, por pelo menos duas semanas, com mudança no funcionamento da pessoa."
+   - _tela:_ [contador] calendário de 14 dias e um contador chegando a 5.
+2. **nucleo**
+   - "Um deles tem de ser do núcleo: humor deprimido, ou anedonia, que é perder o prazer no que antes dava prazer."
+   - _tela:_ [cartão de lei] duas portas de entrada: humor deprimido · anedonia.
+3. **outros**
+   - "Os outros: mudança de apetite e de peso, alteração do sono, lentidão ou agitação, cansaço, culpa ou sensação de inutilidade, dificuldade de concentrar e pensamentos de morte."
+   - _tela:_ [classificação em caixas] sete caixas acendendo.
+4. **termos**
+   - "Termos que caem: abulia é falta de vontade. Astenia é fraqueza, cansaço. Retardo psicomotor é a lentidão para falar e se mexer. Ideação suicida é pensar em se matar."
+   - _tela:_ [tabela comparativa] termo × significado, quatro linhas.
+5. **sono**
+   - "No sono, o mais comum é a insônia, principalmente acordar no meio da noite ou de madrugada e não conseguir dormir de novo."
+   - _tela:_ [linha do tempo] noite com o despertar às 3 h.
+6. **remedios**
+   - "No tratamento, os antidepressivos mais usados são os inibidores seletivos da recaptação de serotonina. Não confunda: antipsicótico é o remédio da esquizofrenia."
+   - _tela:_ [tabela comparativa] antidepressivo: depressão × antipsicótico: esquizofrenia.
+7. **pergunta**
+   - "Pergunta-relâmpago: o que é anedonia?"
+   - _tela:_ [pergunta-relâmpago] a palavra pulsa.
+
+**Resumo:** "5 sintomas, 2 semanas" · "Núcleo: humor deprimido ou anedonia" · "Anedonia: perda do prazer".
+
+**Questões-alvo:** 19e9eca7-83e0-523e-a0d5-69df1db8a979 · 10c8646a-76ac-57eb-acb1-78fe2042bca9 · 7802a36c-5505-5ac1-b329-245166441e8c · a0062511-698f-555f-b1ad-5e4b20465196
+
+> Fonte: Associação Americana de Psiquiatria, DSM-5-TR (critérios do transtorno depressivo maior); sem norma do MS a conferir.
+
+---
+
+## VA-265 · Síndromes de abstinência: qual é perigosa e qual derruba o humor
+`sindromes-abstinencia` (slug da fila: `sindromes-abstinencia-seus-riscos`) · Saúde mental · 6 questões · fila nº 269
+
+1. **o-que**
+   - "Abstinência é o conjunto de sintomas quando a pessoa para ou diminui uma substância de que o corpo depende. Em geral, os sintomas são o contrário do efeito da droga."
+   - _tela:_ [tabela comparativa] efeito da droga × abstinência, como espelho.
+2. **alcool**
+   - "A do álcool é a mais perigosa: tremor, suor, ansiedade, e pode vir convulsão e o delirium tremens, com confusão e alucinação, em geral entre dois e três dias depois da última dose."
+   - _tela:_ [linha do tempo] 6 h tremor → 24-48 h convulsão → 48-72 h delirium tremens.
+3. **benzo**
+   - "Calmantes benzodiazepínicos se parecem com o álcool: parar de repente pode dar convulsão. Por isso, a retirada é gradual."
+   - _tela:_ [fluxograma] dose descendo em degraus.
+4. **opioide**
+   - "A de opioides, como morfina e heroína, é muito desconfortável, mas raramente mata: bocejo, nariz escorrendo, lacrimejamento, pupila dilatada, pelo arrepiado, diarreia e dor no corpo."
+   - _tela:_ [classificação em caixas] rosto com os sinais marcados.
+5. **estimulante**
+   - "A de estimulantes, como cocaína e anfetamina, é a queda: humor depressivo, cansaço, muito sono, fome e fissura. O risco é a depressão e o suicídio."
+   - _tela:_ [contador] bateria caindo de cheia para vazia.
+6. **pergunta**
+   - "Pergunta-relâmpago: qual abstinência pode causar delirium tremens?"
+   - _tela:_ [pergunta-relâmpago] quatro garrafas e frascos piscando.
+
+**Resumo:** "Álcool e benzodiazepínico: convulsão, perigo" · "Opioide: desconforto, raro matar" · "Estimulante: humor no chão".
+
+**Questões-alvo:** 8a4887a7-5266-5409-b7c0-b1e3e420126b · af193dd3-3f65-5ae5-9fbe-5529d90a927f · c03547ec-d3eb-5ba8-be40-5963f334af5a · 420555f5-4d7f-5a41-b8d1-dd7e623e4a7a
+
+> Fonte: DSM-5-TR (síndromes de abstinência) e Ministério da Saúde, *Caderno de Atenção Básica nº 34: Saúde Mental* (bvsms.saude.gov.br).
+
+---
+
+## VA-266 · Dor de cabeça e tontura: como diferenciar os tipos mais comuns
+`cefaleias-tonturas` (slug da fila: `neurologia-sindromes-frequentes`, genérico demais) · Neurologia · 6 questões · fila nº 270
+
+1. **tensional**
+   - "A dor de cabeça primária mais comum é a tensional: aperto dos dois lados, como uma faixa, leve a moderado, sem náusea."
+   - _tela:_ [tabela comparativa] cabeça com uma faixa apertando.
+2. **enxaqueca**
+   - "A enxaqueca costuma ser de um lado, latejante, com náusea e incômodo com luz e barulho. Algumas pessoas têm aura antes, como pontos brilhantes na visão."
+   - _tela:_ [tabela comparativa] metade da cabeça pulsando, com sol e alto-falante riscados.
+3. **salvas**
+   - "A cefaleia em salvas é rara: dor fortíssima ao redor de um olho, com lágrima e nariz escorrendo do mesmo lado, em crises curtas, mais em homens."
+   - _tela:_ [tabela comparativa] terceira coluna: olho com lágrima.
+4. **alarme**
+   - "Sinais de alarme: a pior dor da vida, começo súbito, febre com rigidez de nuca, déficit neurológico ou dor nova depois dos 50."
+   - _tela:_ [classificação em caixas] cinco placas vermelhas.
+5. **tontura**
+   - "Na tontura, a vertigem posicional paroxística benigna dura segundos e vem ao mudar a cabeça de posição. A doença de Ménière vem do aumento da pressão do líquido da orelha interna, a endolinfa: vertigem, zumbido, perda de audição e ouvido cheio."
+   - _tela:_ [tabela comparativa] VPPB: segundos, posição × Ménière: endolinfa, zumbido, audição.
+6. **pergunta**
+   - "Pergunta-relâmpago: dor de cabeça em faixa, dos dois lados, sem náusea. Qual a mais provável?"
+   - _tela:_ [pergunta-relâmpago] três cabeças, uma acende.
+
+**Resumo:** "Tensional: faixa, dos dois lados" · "Enxaqueca: um lado, latejante, náusea" · "Ménière: endolinfa, zumbido, audição".
+
+**Questões-alvo:** 3d9be529-2450-543d-9a06-afe6114ebd6b · c1aac39b-89d0-5cea-aa22-69e87c28b73a · c63c509e-5b1c-5a6d-af9e-b39671f40473
+
+> Fonte: Classificação Internacional das Cefaleias (ICHD-3, Sociedade Internacional de Cefaleia) e Sociedade Brasileira de Cefaleia; sem norma do MS. O pacote genérico também traz demência e neuropatias, que ficam para a fila seguinte.
+
+---
+
+## VA-267 · Código de Ética Médica: como ele é organizado
+`codigo-etica-medica` · Ética profissional na saúde · 6 questões · fila nº 271
+
+1. **qual**
+   - "O Código de Ética Médica vigente é a Resolução do Conselho Federal de Medicina 2.217, de 2018."
+   - _tela:_ [cartão de lei] "Resolução CFM 2.217/2018".
+2. **partes**
+   - "Ele tem quatro partes: princípios fundamentais; direitos dos médicos; deveres, escritos como vedações, sempre começando com 'é vedado ao médico'; e disposições gerais."
+   - _tela:_ [pirâmide] quatro blocos empilhados com os nomes.
+3. **pilares**
+   - "Os temas que mais caem: sigilo profissional, autonomia do paciente, que decide sobre o próprio corpo depois de bem informado, e o prontuário, que é do paciente e fica sob a guarda do médico ou da instituição."
+   - _tela:_ [classificação em caixas] cadeado · balança · pasta.
+4. **publicidade**
+   - "Também regula publicidade: o médico não pode prometer resultado nem fazer propaganda sensacionalista."
+   - _tela:_ [tabela comparativa] ✓ informar × ✗ prometer resultado.
+5. **penas**
+   - "As penas, previstas na Lei 3.268, de 1957, vão da advertência confidencial à censura confidencial, à censura pública, à suspensão por até 30 dias e à cassação."
+   - "Cada conselho tem o seu código e suas resoluções. Na enfermagem, por exemplo, o Cofen regula até procedimentos, como a punção arterial pelo enfermeiro."
+   - _tela:_ [pirâmide] escada de cinco penas; ao lado, os logotipos genéricos de dois conselhos.
+6. **pergunta**
+   - "Pergunta-relâmpago: no Código de Ética Médica, os deveres aparecem escritos como o quê?"
+   - _tela:_ [pergunta-relâmpago] a expressão "é vedado ao médico" pisca.
+
+**Resumo:** "CFM 2.217/2018" · "Princípios, direitos, vedações, disposições" · "Sigilo, autonomia, prontuário".
+
+**Questões-alvo:** be65cb00-69b3-5a13-8114-d982146fdd47 · b2142a0f-e50c-5dbf-841a-56b37e27c321 · 17e9820c-c49d-5b9a-85f2-2d40e77f7226
+
+> ⚖️ Resolução CFM 2.217/2018, com alterações das Resoluções 2.222/2018 e 2.226/2019 (portal.cfm.org.br); penalidades na Lei 3.268/1957, art. 22 (planalto.gov.br). As questões reais desse tema no banco falam mais de Cofen e CFN; o VA-254 cobre a lógica geral.
+
+---
+
+## VA-268 · Anticoncepção de emergência: o que é e como age
+`anticoncepcao-emergencia` (slug da fila: `anticoncepcao-emergencia-que-quais-hormonios`) · Saúde da mulher · 6 questões · fila nº 272
+
+1. **o-que**
+   - "A anticoncepção de emergência, a pílula do dia seguinte, é usada depois de uma relação sem proteção ou quando o método falhou, como camisinha rompida."
+   - _tela:_ [cartão de lei] caixa de pílula com um relógio.
+2. **hormonio**
+   - "O hormônio usado é o levonorgestrel, um progestógeno, em dose concentrada por pouco tempo."
+   - _tela:_ [cartão de lei] "levonorgestrel = progestógeno" em destaque.
+3. **prazo**
+   - "Funciona até cinco dias depois da relação, mas quanto antes, melhor: a eficácia cai a cada dia."
+   - _tela:_ [linha do tempo] dia 1 a 5, com a barra de eficácia descendo.
+4. **como-age**
+   - "Ela impede ou atrasa a ovulação. Não é abortiva: se a gravidez já se implantou, não interrompe."
+   - _tela:_ [fluxograma] ovário → ovulação bloqueada; útero com o rótulo "não interrompe gravidez".
+5. **diferenca**
+   - "Não é método de rotina. Para o dia a dia, existem a pílula combinada, com estrogênio e progestógeno, e a minipílula, só de progestógeno, muito usada na amamentação."
+   - _tela:_ [tabela comparativa] combinada: 2 hormônios × minipílula: só progestógeno.
+6. **pergunta**
+   - "Pergunta-relâmpago: a pílula de emergência pode ser usada como método de todo mês?"
+   - _tela:_ [pergunta-relâmpago] calendário com 30 pílulas riscadas.
+
+**Resumo:** "Levonorgestrel" · "Até 5 dias, quanto antes melhor" · "Bloqueia a ovulação, não é abortiva".
+
+**Questões-alvo:** 91108ac7-c316-557f-ba88-e955f306b6b1 · 1f252b45-1f8a-5215-820e-ee364a871fac · bbc4aabf-e272-5fad-a5e2-b0ffceed8c5e · 207ca7be-706d-5d07-a9fe-43ac94cde3c7
+
+> Fonte: Ministério da Saúde, *Anticoncepção de Emergência: perguntas e respostas para profissionais de saúde* (2011) e *Caderno de Atenção Básica nº 26: Saúde Sexual e Saúde Reprodutiva* (bvsms.saude.gov.br).
+
+---
+
+## VA-269 · Escala de Coma de Glasgow: a faixa de pontos e o que ela quer dizer
+`glasgow-faixa-pontuacao` (slug da fila: `escala-coma-glasgow-faixa-pontuacao`) · Urgência e emergência · 9 questões · fila nº 273
+
+1. **faixa**
+   - "A Escala de Coma de Glasgow vai de 3 a 15. Não existe zero: cada uma das três respostas vale no mínimo 1."
+   - _tela:_ [contador] régua de 3 a 15, com o 0 riscado antes dela.
+2. **extremos**
+   - "15 é a pessoa acordada, orientada e obedecendo ordens. 3 é a pior resposta possível, sem abrir os olhos, sem falar e sem se mexer."
+   - _tela:_ [tabela comparativa] 15: rosto acordado × 3: rosto apagado.
+3. **gravidade**
+   - "No trauma de crânio: de 13 a 15, leve. De 9 a 12, moderado. De 8 para baixo, grave."
+   - _tela:_ [classificação em caixas] três faixas verde, amarela e vermelha na régua.
+4. **oito**
+   - "Oito ou menos indica coma, e a regra prática é proteger a via aérea, em geral com intubação."
+   - _tela:_ [cartão de lei] "≤ 8 → proteger a via aérea".
+5. **pupila**
+   - "Desde 2018 existe a versão com pupilas: subtrai até 2 pontos se as pupilas não reagem à luz, e aí o total pode chegar a 1. Mas, na escala clássica, que é a mais cobrada, o mínimo é 3."
+   - _tela:_ [linha do tempo] clássica: 3–15 → 2018: Glasgow-P, 1–15.
+6. **pergunta**
+   - "Pergunta-relâmpago: Glasgow 7 está em qual faixa?"
+   - _tela:_ [pergunta-relâmpago] o ponteiro para na régua.
+
+**Resumo:** "De 3 a 15, sem zero" · "Leve 13–15 · moderado 9–12 · grave ≤ 8" · "≤ 8: proteger via aérea".
+
+**Questões-alvo:** 54224726-fd5d-588c-86c2-1d844761a17a · d3ee3c36-b0c3-5647-bf0b-9bfafa0cc87c · ac4bb30b-822a-5d0f-a3b7-28c88b8540a0
+
+> Fonte: Glasgow Coma Scale, com a versão com reatividade pupilar (Brennan et al., 2018; glasgowcomascale.org); protocolos de suporte avançado do SAMU 192 (gov.br/saude). As três respostas e os pontos de cada uma ficam no VA-202.
