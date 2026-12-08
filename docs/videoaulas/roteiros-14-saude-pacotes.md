@@ -2281,3 +2281,321 @@ Itens da fila `docs/plano-conteudo/fila-videos.json` com área "Saúde" e tipo `
 **Questões-alvo:** 9f12513b-7042-55be-82cf-75ec8023770f · 36576be6-2acc-5f07-be91-a6b9331ea1fe · 6ef88cd8-d4f3-5963-8cbc-ce552438e478 · 5d128a2c-f900-5eea-819f-f9973404f29a · 3bdb2a52-55e3-5003-bc66-200d1f69ba77 · a6236c72-296f-5e3a-a5e4-e69684bf21e4
 
 > Fonte: MS, PCDT para manejo da infecção pelo HIV em adultos, 2024 (gov.br/aids); Diretriz Brasileira de Hipertensão Arterial 2025; Manual MSD (síndrome de Lambert-Eaton).
+
+---
+
+## VA-1371 · Pontos que mais caem: doença renal crônica, veias, sopros e glomérulos
+`pontos-clinica-medica-14` · Clínica médica · 6 questões · fila nº 614
+<!-- fila n=614 -->
+
+1. **abertura**
+   - "Clínica médica em cinco pontos: como classificar a doença renal crônica, insuficiência venosa, sopros com nome próprio, doenças com nome de quem descreveu e doenças do glomérulo."
+   - _tela:_ [classificação em caixas] rim, perna com varizes, coração, cérebro e filtro.
+2. **kdigo**
+   - "A doença renal crônica é classificada pela KDIGO em duas réguas. A letra G é a filtração: G1 acima de 90, G2 de 60 a 89, G3a de 45 a 59, G3b de 30 a 44, G4 de 15 a 29 e G5 abaixo de 15."
+   - "A letra A é a albumina na urina: A1 abaixo de 30, A2 de 30 a 300 e A3 acima de 300 miligramas por grama. O estágio junta as duas, por exemplo G3a-A2."
+   - _tela:_ [tabela comparativa] grade KDIGO com G1 a G5 nas linhas e A1 a A3 nas colunas, em verde, amarelo, laranja e vermelho.
+3. **venosa**
+   - "Na insuficiência venosa crônica, as válvulas das veias da perna falham e o sangue fica parado. O inchaço piora no fim do dia e melhora com as pernas para cima e de manhã. A meia de compressão é a base do tratamento."
+   - _tela:_ [mapa animado] válvula da veia abrindo e fechando × válvula frouxa deixando o sangue voltar.
+4. **sopros**
+   - "Sopros com nome próprio: Austin Flint é o ruflar na ponta do coração causado por um jato de insuficiência aórtica grave. Carey Coombs aparece na febre reumática aguda. Still é o sopro inocente da criança."
+   - _tela:_ [cartão de lei] três cartões: *Austin Flint* · *Carey Coombs* · *Still*, cada um com sua causa.
+5. **nome-proprio**
+   - "Doença de nome próprio que cai: Parkinson, descrita em 1817 como paralisia agitante, com rigidez, lentidão e tremor de repouso."
+   - _tela:_ [linha do tempo] 1817, "paralisia agitante" → doença de Parkinson.
+6. **glomerulos**
+   - "O glomérulo é o filtro do rim. Na síndrome nefrótica ele deixa passar muita proteína: inchaço, albumina baixa e colesterol alto. Na nefrítica, passa sangue: urina escura, pressão alta e inchaço."
+   - _tela:_ [tabela comparativa] nefrótica: proteína, edema × nefrítica: sangue, hipertensão.
+
+**Resumo:** "KDIGO: G pela filtração e A pela albumina" · "Austin Flint: insuficiência aórtica" · "Nefrótica: proteína; nefrítica: sangue".
+
+**Questões-alvo:** 572d6521-90ab-5fab-a85d-02e152f7d3af · c457e329-492a-56cf-9085-00de6138ce54 · 409af9e3-4de6-554e-a628-6843567aeabe · 9e24f9df-697f-57b8-a076-5a5f4f2444b8 · 7310ae44-83a6-5e86-800e-d3343d706386 · bc63ba47-3aaf-5df9-8e7f-57e09a4d2e7b
+
+> Fonte: KDIGO 2024 Clinical Practice Guideline for CKD (kdigo.org); Manual MSD (insuficiência venosa crônica, sopros cardíacos, glomerulopatias). ⚖️ Na questão de insuficiência venosa, conferir se o gabarito oficial bate com o texto do Manual MSD.
+
+---
+
+## VA-1372 · Pontos que mais caem: respiração de Kussmaul, mieloma, leucemias, ombro e envelhecimento
+`pontos-clinica-medica-19` · Clínica médica · 6 questões · fila nº 615
+<!-- fila n=615 -->
+
+1. **abertura**
+   - "Clínica médica em cinco pontos: padrões de respiração, mieloma múltiplo, leucemias, ombro doloroso e o que muda no corpo com a idade."
+   - _tela:_ [classificação em caixas] pulmão, osso, gota de sangue, ombro e relógio.
+2. **respiracao**
+   - "Padrões de respiração: Kussmaul é profunda e rápida, típica da acidose metabólica, como na cetoacidose diabética. Cheyne-Stokes alterna respiração crescente, decrescente e pausa, na insuficiência cardíaca. Biot é irregular, com pausas, em lesão do cérebro."
+   - _tela:_ [mapa animado] três ondas: Kussmaul grande e regular · Cheyne-Stokes em crescendo-decrescendo · Biot irregular.
+3. **mieloma**
+   - "Mieloma múltiplo é câncer de plasmócitos na medula, típico perto dos 70 anos. Sinais: dor nos ossos, anemia, cálcio alto e rim prejudicado. Ainda não tem cura, mas o tratamento controla por anos."
+   - _tela:_ [classificação em caixas] *CRAB*: cálcio alto · rim · anemia · lesão nos ossos.
+4. **leucemias**
+   - "Leucemias mieloides vêm das células que formam granulócitos e outras; linfocíticas, dos linfócitos. Nas modernas imunoterapia e terapia-alvo, a vantagem é justamente atingir mais a célula doente e menos a normal."
+   - _tela:_ [fluxograma] célula-tronco → ramo mieloide e ramo linfoide, com um alvo na célula doente.
+5. **ombro**
+   - "O ombro é a articulação de maior mobilidade do corpo, e por isso a mais instável. O tratamento do ombro doloroso começa conservador: repouso relativo, gelo, analgésico, fisioterapia e, se preciso, infiltração. Cirurgia vem quando isso falha ou em ruptura grande em quem precisa do braço."
+   - _tela:_ [pirâmide] base: repouso, gelo, remédio · meio: fisioterapia, infiltração · topo: cirurgia.
+6. **envelhecimento**
+   - "Com a idade, a pele fica mais fina e cicatriza devagar; o pulmão perde elasticidade; o fígado recebe menos sangue e metaboliza remédios mais devagar; a sensibilidade e a noção de posição do corpo diminuem."
+   - _tela:_ [classificação em caixas] pele · pulmão · fígado · nervos, cada um com uma seta para baixo.
+
+**Resumo:** "Kussmaul: acidose metabólica" · "Mieloma: cálcio, rim, anemia e osso" · "Ombro: primeiro o conservador".
+
+**Questões-alvo:** fc7dbc6c-ae1b-5a60-89e2-fd61d85df4c6 · 589dfc5f-127b-58fb-8178-ecb4e780f9bb · 8e771d73-3c99-55eb-a9ef-38e2be56e583 · 67757233-9b3d-5223-af40-671c1a5ce7d1 · 5a09dca5-53d0-57c7-a5a0-d75926dcbd5e · 5682f072-c36c-5589-99ca-55213b4882c4
+
+> Fonte: Manual MSD (mieloma múltiplo, leucemias, padrões respiratórios); Sociedade Brasileira de Ortopedia e Traumatologia (ombro doloroso); Freitas e Py, *Tratado de geriatria e gerontologia*.
+
+---
+
+## VA-1373 · Pontos que mais caem: insulinas, diabetes gestacional e doença de Graves
+`pontos-endocrinologia-2` · Endocrinologia · 6 questões · fila nº 616
+<!-- fila n=616 -->
+
+1. **abertura**
+   - "Endocrinologia em cinco pontos: tipos de insulina, como funciona o diabetes, diabetes na gestação, hipoglicemia no exercício e doença de Graves. E as metas de controle."
+   - _tela:_ [classificação em caixas] caneta de insulina, pâncreas, gestante, tênis e tireoide.
+2. **insulinas**
+   - "Insulinas pela duração: ultrarrápidas são lispro, asparte e glulisina. Rápida é a regular. Intermediária é a NPH. Longas são glargina, detemir e degludeca."
+   - _tela:_ [linha do tempo] barras de duração: ultrarrápida · regular · NPH · longa.
+3. **fisiologia**
+   - "A glicose no sangue estimula o pâncreas a liberar insulina, que coloca a glicose dentro das células. No tipo 1 falta insulina; no tipo 2 o corpo resiste a ela e a produção vai caindo."
+   - _tela:_ [fluxograma] glicose ↑ → pâncreas → insulina → glicose entra na célula.
+4. **gestacional**
+   - "No diabetes gestacional, os hormônios da placenta aumentam a resistência à insulina, e o pâncreas não consegue compensar. Há defeito na secreção e na ação da insulina, não tolerância maior."
+   - _tela:_ [mapa animado] placenta soltando hormônios que bloqueiam a fechadura da insulina.
+5. **exercicio-metas**
+   - "Quem usa insulina, ou remédios que forçam o pâncreas, como as sulfonilureias, tem mais risco de hipoglicemia no exercício: medir antes e ter carboidrato à mão."
+   - "Metas comuns no adulto: hemoglobina glicada perto de 7, pressão abaixo de 130 por 80 e colesterol bem controlado, com LDL conforme o risco."
+   - _tela:_ [contador] glicada ≈ 7% · PA < 130/80 · LDL conforme o risco. ⚖️
+6. **graves**
+   - "Graves é o hipertireoidismo autoimune: palpitação, perda de peso, calor, tremor, bócio e olhos saltados. O anticorpo TRAb confirma. Trata com metimazol, betabloqueador para os sintomas, iodo radioativo ou cirurgia."
+   - "Na gravidez, no primeiro trimestre, o preferido é o propiltiouracil, porque o metimazol pode causar malformação. Depois, troca-se para metimazol."
+   - _tela:_ [tabela comparativa] 1º trimestre: propiltiouracil × depois: metimazol.
+
+**Resumo:** "Glulisina: ultrarrápida" · "Insulina: mais hipoglicemia no exercício" · "Graves na gestação: PTU no 1º trimestre".
+
+**Questões-alvo:** 5a510781-f04a-5980-9c85-62174025ae57 · 49da26e6-53ec-5b64-96ad-18e383b5ed3f · 9f51f148-8aff-5301-bdec-e02e2e59e678 · 0d67be44-4077-5353-a285-436673c0d290 · fbf53a8b-a7b9-50c3-acb9-d091938946ad · c1080e2f-cbd3-53b8-8b78-ef4695418980
+
+> Fonte: Diretriz da Sociedade Brasileira de Diabetes 2024 (diretriz.diabetes.org.br); ATA 2016 e SBEM (hipertireoidismo na gestação). ⚖️ A questão de metas cita "colesterol total menor que 200", meta antiga; a diretriz atual usa LDL por categoria de risco.
+
+---
+
+## VA-1374 · Pontos que mais caem: Braxton Hicks, infecção puerperal, prolapso e sangramento
+`pontos-ginecologia-obstetricia-7` · Ginecologia e obstetrícia · 6 questões · fila nº 617
+<!-- fila n=617 -->
+
+1. **abertura**
+   - "Ginecologia e obstetrícia em seis pontos: contrações de treino, infecção depois do parto, prolapso, perda de urina, cólica menstrual e sangramento uterino."
+   - _tela:_ [classificação em caixas] barriga, termômetro, bola, gota, raio e calendário.
+2. **braxton**
+   - "Braxton Hicks são contrações de treino: irregulares, pouco dolorosas, melhoram com repouso e hidratação e não mudam o colo do útero. Não pedem internação; pedem orientação sobre os sinais de trabalho de parto."
+   - _tela:_ [tabela comparativa] treino: irregular, some no repouso, colo igual × parto: ritmado, crescente, colo muda.
+3. **puerperal**
+   - "Febre a partir do segundo dia depois do parto, útero amolecido e doloroso e lóquios com mau cheiro: endometrite. Fator de risco forte é a cesariana. Trata com antibiótico na veia, de largo espectro."
+   - _tela:_ [cartão de lei] tríade: febre · útero doloroso · lóquio fétido.
+4. **prolapso**
+   - "Prolapso é a queda de bexiga, útero ou reto pela vagina, com sensação de bola que piora no fim do dia. Riscos: partos vaginais, fórceps e menopausa. A classificação POP-Q usa o hímen como referência."
+   - _tela:_ [mapa animado] perfil da pelve com o hímen como linha zero e os estágios de 0 a IV. ⚖️
+5. **iue**
+   - "Perder urina ao tossir ou espirrar é incontinência de esforço. O primeiro tratamento é fisioterapia do assoalho pélvico. A cirurgia com sling fica para quando o tratamento conservador não resolve."
+   - _tela:_ [fluxograma] tosse → perda de urina → fisioterapia pélvica → falhou? → sling.
+6. **dismenorreia-sua**
+   - "Cólica menstrual primária começa pouco depois da menarca, vem das prostaglandinas e responde a anti-inflamatório e anticoncepcional. Se não melhora em três a seis meses, suspeite de causa secundária, como endometriose."
+   - "No sangramento uterino anormal com ciclos irregulares, pense em falta de ovulação. Para confirmar ovulação, dosa-se a progesterona na segunda metade do ciclo."
+   - _tela:_ [linha do tempo] ciclo de 28 dias com a dosagem de progesterona marcada perto do dia 21.
+
+**Resumo:** "Braxton Hicks: orientar, não internar" · "Incontinência de esforço: fisioterapia primeiro" · "Ovulação: progesterona na fase lútea".
+
+**Questões-alvo:** 2ea7ba1a-1867-5f41-b108-b4591470f872 · a8825068-17fb-5dcd-a4a4-33b74c4d8e48 · f52c1183-8054-5630-a386-ebcc31548285 · 1f81428d-6fd9-59c5-803f-777074c80631 · a2faf12a-fe27-57d7-9d96-984ae6879966 · 9ab53003-a813-5ab4-b6a5-0991737e85da
+
+> Fonte: Febrasgo, protocolos de trabalho de parto prematuro, infecção puerperal, prolapso genital e incontinência urinária; Manual MSD (sangramento uterino anormal). ⚖️ Conferir no POP-Q da ICS o critério de estágio citado na questão de prolapso.
+
+---
+
+## VA-1375 · Pontos que mais caem: diagnóstico de gravidez, diabetes gestacional, aborto legal e pré-natal
+`pontos-ginecologia-obstetricia-9` · Ginecologia e obstetrícia · 6 questões · fila nº 618
+<!-- fila n=618 -->
+
+1. **abertura**
+   - "Obstetrícia em seis pontos: sinais de gravidez, diabetes gestacional, planejamento familiar, aborto legal, HIV na gestação e toxoplasmose."
+   - _tela:_ [classificação em caixas] teste de gravidez, glicosímetro, calendário, balança da justiça, laço vermelho e gato.
+2. **sinais**
+   - "Os sinais de gravidez vêm em três níveis. Presunção: o que a mulher sente, como atraso, enjoo e mamas doloridas. Probabilidade: mudanças no útero e o beta-hCG positivo. Certeza: o que prova o feto, como batimentos do coração fetal, movimentos sentidos pelo examinador e o feto no ultrassom."
+   - _tela:_ [pirâmide] base: presunção · meio: probabilidade · topo: certeza. ⚖️
+3. **dmg**
+   - "Diabetes gestacional: no primeiro pré-natal, glicemia de jejum. De 92 a 125 já é diabetes gestacional, sem precisar repetir. Abaixo de 92, faz a curva glicêmica de 75 gramas entre 24 e 28 semanas. Se o pré-natal começar depois de 20 semanas, a curva é feita logo."
+   - _tela:_ [fluxograma] jejum ≥ 92 → DMG · < 92 → TOTG 75 g com 24 a 28 semanas.
+4. **planejamento**
+   - "Planejamento familiar é direito garantido pela Lei 9.263. A vasectomia e a laqueadura são definitivas. Desde 2023 a idade mínima é 21 anos ou dois filhos vivos, sem precisar do consentimento do parceiro, com prazo de 60 dias entre o pedido e a cirurgia."
+   - _tela:_ [cartão de lei] Lei 9.263/1996 com a mudança da Lei 14.443/2022: 21 anos ou 2 filhos · 60 dias · sem aval do cônjuge.
+5. **aborto**
+   - "No Brasil, o aborto é permitido em três situações: risco de vida para a gestante, gravidez resultante de estupro e feto anencéfalo, este último pela decisão do Supremo na ADPF 54."
+   - _tela:_ [classificação em caixas] três caixas: risco de vida · estupro · anencefalia (ADPF 54).
+6. **hiv-toxo**
+   - "Gestante com HIV começa antirretroviral logo, o que reduz muito a transmissão ao bebê. Os testes de HIV e sífilis se repetem no terceiro trimestre e no parto."
+   - "Gestante sem anticorpos para toxoplasmose deve evitar carne crua, lavar bem frutas e verduras, ferver o leite e usar luva ao mexer na terra. Não precisa se afastar do gato; basta não limpar a caixa de areia."
+   - _tela:_ [classificação em caixas] ✓ carne bem passada · ✓ lavar verduras · ✓ leite fervido · ✗ "abandonar o gato".
+
+**Resumo:** "Certeza: o feto comprovado" · "Jejum ≥ 92: diabetes gestacional" · "Aborto legal: três situações".
+
+**Questões-alvo:** ab32aa6e-f9a6-533b-898f-2533eda3aab0 · 8cd7f5b4-c0a4-5685-bea5-7e42ef10a07e · cd4122d3-624a-5476-abf1-886952d0a053 · cba8aa10-5b23-53ea-9e1e-eec98eaeca33 · 1b3e3e02-9fd1-5f33-b01d-a3d3585b83da · 36c813cf-0b8c-5565-9b82-46c5983b6aef
+
+> Fonte: Rezende, *Obstetrícia fundamental*; OPAS/MS/Febrasgo/SBD, Rastreamento e diagnóstico de DMG no Brasil, 2016; Lei 9.263/1996 alterada pela Lei 14.443/2022 (planalto.gov.br); Código Penal, art. 128; STF, ADPF 54 (2012); MS, PCDT de transmissão vertical de HIV, sífilis e hepatites, 2022. ⚖️ A classificação de Puzos e dos movimentos fetais como sinal de certeza ou de probabilidade varia entre livros.
+
+---
+
+## VA-1376 · Pontos que mais caem: microcefalia, sangue nas fezes, febre sem foco e diarreia na criança
+`pontos-pediatria-3` · Pediatria · 6 questões · fila nº 619
+<!-- fila n=619 -->
+
+1. **abertura**
+   - "Pediatria em cinco pontos: microcefalia, sangramento intestinal, febre sem foco, tipos de diarreia e viroses respiratórias."
+   - _tela:_ [classificação em caixas] fita métrica na cabeça, fralda, termômetro, gota e nariz escorrendo.
+2. **microcefalia**
+   - "Microcefalia é cabeça menor que o esperado para idade e sexo. Causas: genéticas, metabólicas, falta de oxigênio no parto, remédios, álcool e drogas na gestação, desnutrição e infecções como zika, rubéola, citomegalovírus e toxoplasmose."
+   - "Pode ser suspeitada já no ultrassom da gestação. O tratamento é de suporte, com estimulação precoce."
+   - _tela:_ [classificação em caixas] genética · oxigênio · tóxicos · infecções · nutrição, todas apontando para a cabeça.
+3. **hdb**
+   - "Sangue nas fezes da criança: causas comuns são divertículo de Meckel, sangramento sem dor; pólipo juvenil; doença inflamatória intestinal; e invaginação, com fezes em geleia de morango."
+   - _tela:_ [tabela comparativa] Meckel · pólipo · doença inflamatória · invaginação, com a pista de cada um.
+4. **bacteremia**
+   - "Bacteremia oculta é bactéria no sangue de criança com febre, bom estado e sem foco. Antes das vacinas conjugadas contra pneumococo e Haemophilus, era bem mais comum; hoje ficou rara."
+   - _tela:_ [linha do tempo] antes das vacinas conjugadas: alta · depois: rara.
+5. **diarreia**
+   - "Diarreia aguda aquosa dura até 14 dias e desidrata. Diarreia com sangue é disenteria. A que passa de 14 dias é persistente e leva à desnutrição."
+   - _tela:_ [linha do tempo] dia 0 a 14: aguda · após 14: persistente; gota vermelha = disenteria.
+6. **viroses**
+   - "Resfriado e gripe são as infecções virais mais comuns das vias aéreas: nariz entupido, coriza, dor de garganta e tosse. Passam por gotículas e mãos, e antibiótico não trata vírus."
+   - _tela:_ [cartão de lei] vírus → nariz e garganta; antibiótico riscado.
+
+**Resumo:** "Microcefalia: muitas causas" · "Meckel: sangramento sem dor" · "Diarreia > 14 dias: persistente".
+
+**Questões-alvo:** 55c72159-0b1f-5d30-aea9-cd86f6d751ca · ffb3a4bc-84ab-5b0a-9bf5-bbd821fcfd11 · 9f8527a5-5017-59b7-9e24-08831e67cf4e · 0c6cacfd-3c7e-5087-86bd-725987b77643 · 7437b2c1-f478-5445-83cf-26022e857fdf · e6230dd2-a688-5d94-a243-60a3caf66dd9
+
+> Fonte: Manual MSD (microcefalia, sangramento gastrointestinal em crianças, bacteremia oculta, infecções virais respiratórias); OMS e SBP, guia prático de diarreia aguda.
+
+---
+
+## VA-1377 · Pontos que mais caem: diarreia, apendicite, dor no peito e volvo na criança
+`pontos-saude-crianca-3` · Saúde da criança · 6 questões · fila nº 620
+<!-- fila n=620 -->
+
+1. **abertura**
+   - "Saúde da criança em cinco pontos: diarreia e desidratação, exame da criança com diarreia, diarreia com sangue, apendicite e dor torácica. E o volvo."
+   - _tela:_ [classificação em caixas] copo de soro, estetoscópio, gota vermelha, barriga e coração.
+2. **diarreia-desidratacao**
+   - "Na diarreia aguda, o mais importante é avaliar desidratação: olhos fundos, sede, sinal da prega que volta devagar, choro sem lágrima e enchimento capilar lento. Sem desidratação, plano A em casa; com desidratação, plano B, soro oral na unidade; grave, plano C, soro na veia."
+   - _tela:_ [tabela comparativa] Plano A · Plano B · Plano C, com os sinais de cada um.
+3. **exame**
+   - "No exame da criança, deixe a barriga por último, porque pode doer e assustar. Comece pelo que incomoda menos: sinais vitais, estado geral, crescimento."
+   - _tela:_ [fluxograma] sinais vitais → cabeça → extremidades → barriga por último.
+4. **disenteria**
+   - "Diarreia com sangue, febre alta e dor sugere bactéria invasiva, como Shigella. Mantém a hidratação e avalia antibiótico."
+   - _tela:_ [cartão de lei] sangue + febre alta = pensar em bactéria invasiva. ⚖️
+5. **apendicite**
+   - "Apendicite clássica: dor que começa em volta do umbigo, perde o apetite, vomita e depois a dor migra para o lado direito de baixo. O ultrassom é o primeiro exame na criança."
+   - _tela:_ [mapa animado] seta da dor saindo do umbigo e descendo para a fossa ilíaca direita.
+6. **dor-toracica-volvo**
+   - "Dor no peito em criança quase sempre vem da parede do tórax, de músculo e cartilagem, e raramente do coração. Sinal de alerta: dor no esforço, desmaio ou palpitação."
+   - "Já vômito verde em criança é alarme de volvo, a torção do intestino por má rotação: urgência cirúrgica."
+   - _tela:_ [classificação em caixas] dor torácica: parede (comum) × coração (raro); vômito verde → urgência.
+
+**Resumo:** "Desidratação: plano A, B ou C" · "Apendicite: dor que migra" · "Vômito verde: pensar em volvo".
+
+**Questões-alvo:** 6b94a331-33b9-583e-aeee-23177f2642fd · 4aa45ed2-26ed-57bf-8207-0a5d3ebfd7e8 · 2ca8a930-2c40-5632-969a-96a3e9368376 · 54d96c1b-dcbb-5721-aee7-487f8c93e851 · f692c717-cba0-53ad-99ae-1545088170b8 · beaded04-c1cf-5186-916f-94c8eea5a545
+
+> Fonte: MS, cartaz Manejo do paciente com diarreia (bvsms.saude.gov.br); SBP, guia prático de diarreia aguda; Manual MSD (diarreia em crianças, dor torácica, má rotação).
+
+---
+
+## VA-1378 · Pontos que mais caem: esquizofrenia, agitação, mania e tabagismo em grupo
+`pontos-saude-mental-2` · Saúde mental · 6 questões · fila nº 621
+<!-- fila n=621 -->
+
+1. **abertura**
+   - "Saúde mental em cinco pontos: o cérebro na esquizofrenia, as teorias da doença, os sintomas, agitação e mania, e o tratamento do fumo em grupo."
+   - _tela:_ [classificação em caixas] cérebro, rede de fios, balão de pensamento, seringa e cigarro.
+2. **imagem-teoria**
+   - "Na ressonância de quem tem esquizofrenia, o achado mais citado é o aumento dos ventrículos laterais, os espaços com líquido no cérebro."
+   - "Além do neurodesenvolvimento, a teoria da desconectividade diz que o problema está na comunicação entre as regiões do cérebro, ligando moléculas e neurônios aos sintomas."
+   - _tela:_ [mapa animado] cérebro com ventrículos crescendo; depois fios entre regiões piscando e se soltando.
+3. **sintomas**
+   - "Sintomas da esquizofrenia em dimensões: positivos, como delírio e alucinação; negativos, como apatia e isolamento; de desorganização; cognitivos; e de humor e ansiedade, as alterações no conteúdo emocional."
+   - _tela:_ [classificação em caixas] positivos · negativos · desorganização · cognitivos · humor e ansiedade.
+4. **agitacao**
+   - "Na agitação psicótica, primeiro conversa e ambiente calmo. Se precisar de remédio, um clássico de primeira escolha é o haloperidol, antipsicótico, muitas vezes no músculo."
+   - _tela:_ [fluxograma] conversa → ambiente → remédio: antipsicótico.
+5. **mania**
+   - "Na mania do transtorno bipolar, a combinação de primeira linha junta um antipsicótico atípico, como a quetiapina, com lítio ou ácido valproico."
+   - _tela:_ [cartão de lei] *atípico* + *lítio ou valproato*.
+6. **tabagismo**
+   - "No tratamento do tabagismo em grupo, a psicoeducação é o formato que apresenta a informação por temas, com espaço para perguntas e debate."
+   - _tela:_ [mapa animado] roda de cadeiras com um quadro de temas e balões de pergunta.
+
+**Resumo:** "Ressonância: ventrículos aumentados" · "Agitação: antipsicótico" · "Mania: atípico + lítio ou valproato".
+
+**Questões-alvo:** e0923e43-4e91-511c-9203-eac03436899d · 0f7b2a0b-b0e4-5f17-aa1b-1aac5b26147e · f1dc2074-5732-50e1-b723-f246ee0e457d · 9373e3dc-b481-521b-99da-6697b1efbe7b · ef7be812-ece6-519e-89be-69ae56b5ef2e · 454c5207-5a9d-56e9-bf5d-1b61a0541a4a
+
+> Fonte: ABP, Diretrizes de esquizofrenia e transtorno bipolar; CANMAT/ISBD 2018 (mania); Inca, Abordagem e tratamento do fumante — consenso 2001 (inca.gov.br). ⚖️ Conferir o consenso ABP 2023 de agitação psicomotora, que também cita antipsicóticos atípicos e benzodiazepínicos.
+
+---
+
+## VA-1379 · Pontos que mais caem: seio maxilar, vasos do rim, marca-passo do coração, pulso pedioso e pescoço
+`pontos-anatomia-fisiologia-9` · Anatomia e fisiologia · 5 questões · fila nº 622
+<!-- fila n=622 -->
+
+1. **abertura**
+   - "Anatomia em cinco pontos: nomes clássicos, vasos do rim, o marca-passo do coração, onde palpar o pulso do pé e o músculo do pescoço."
+   - _tela:_ [classificação em caixas] crânio, rim, coração, pé e pescoço.
+2. **highmore**
+   - "Antro de Highmore é o nome antigo do seio maxilar, a cavidade de ar dentro do osso da bochecha, logo acima dos dentes de cima."
+   - _tela:_ [mapa animado] crânio de frente com os seios paranasais acendendo, o maxilar em destaque.
+3. **rins**
+   - "As artérias renais saem da aorta logo abaixo da mesentérica superior. A artéria renal direita é mais longa e passa atrás da veia cava. A veia renal esquerda é mais longa, cruza na frente da aorta e recebe a veia adrenal e a gonadal do lado esquerdo."
+   - _tela:_ [mapa animado] aorta e cava no centro, com a veia renal esquerda recebendo dois afluentes.
+4. **sinoatrial**
+   - "O nó sinoatrial, no átrio direito, é o marca-passo natural: dispara sozinho e dita o ritmo do coração. Depois o estímulo passa pelo nó atrioventricular, pelo feixe de His e pelas fibras de Purkinje."
+   - _tela:_ [fluxograma] nó sinoatrial → nó AV → feixe de His → Purkinje, com um pulso de luz correndo.
+5. **pediosa**
+   - "A artéria pediosa se palpa no peito do pé, ao lado do tendão do dedão, sobre a base do primeiro metatarso. A tibial posterior fica atrás do maléolo de dentro do tornozelo."
+   - _tela:_ [mapa animado] pé com dois pontos pulsando: dorso do pé e atrás do maléolo medial.
+6. **ecm**
+   - "O esternocleidomastóideo, contraído de um lado só, inclina a cabeça para o mesmo lado e gira o rosto para o lado oposto. Os dois juntos flexionam o pescoço."
+   - _tela:_ [mapa animado] cabeça girando para a esquerda enquanto o músculo da direita acende.
+
+**Resumo:** "Antro de Highmore: seio maxilar" · "Nó sinoatrial: marca-passo" · "Esternocleidomastóideo: gira o rosto para o lado oposto".
+
+**Questões-alvo:** 5672b9c6-558c-5e20-968f-f471fa48509d · 5db82347-8eb2-5423-8bc5-3f1fd65ace2e · b0b6d4de-6683-5e73-8b9f-2cf1ab659df8 · 6b8b4f5f-b85b-50dc-baf4-5934eb1dbc62 · ce7e9e62-2642-5385-94e5-8f8bd969f396
+
+> Fonte: Moore, *Anatomia orientada para a clínica*; Guyton e Hall, *Tratado de fisiologia médica*; Kendall, *Músculos: provas e funções*.
+
+---
+
+## VA-1380 · Pontos que mais caem: tríade epidemiológica, miasmas, fatores da doença, prevenção e envelhecimento
+`pontos-processo-saude-doenca-1` · Processo saúde-doença · 5 questões · fila nº 623
+<!-- fila n=623 -->
+
+1. **abertura**
+   - "Processo saúde-doença em cinco pontos: a tríade epidemiológica, as teorias antigas, fatores intrínsecos e extrínsecos, os níveis de prevenção e o envelhecimento do Brasil."
+   - _tela:_ [classificação em caixas] triângulo, nuvem de gás, pessoa e ambiente, escada e pirâmide etária.
+2. **triade**
+   - "A tríade epidemiológica junta três pontas: o hospedeiro suscetível, o agente que causa a doença e o ambiente. Vetores, como mosquitos e carrapatos, muitas vezes fazem a ponte."
+   - _tela:_ [mapa animado] triângulo hospedeiro, agente e ambiente, com um mosquito no meio.
+3. **miasmas**
+   - "A teoria dos miasmas dizia que a doença vinha de gases da matéria podre. Perdeu força quando se descobriram os micróbios, a teoria microbiana."
+   - _tela:_ [linha do tempo] miasmas (ar ruim) → microscópio e germes.
+4. **fatores**
+   - "Quase toda doença tem muitas causas. Fatores intrínsecos são do próprio indivíduo, como genética, idade e sexo. Extrínsecos vêm de fora: ambiente, micróbios, condições sociais."
+   - _tela:_ [tabela comparativa] intrínseco: dentro da pessoa × extrínseco: fora dela.
+5. **prevencao**
+   - "Prevenção em quatro níveis. Primária: evitar a doença, como vacina e combate ao mosquito. Secundária: achar cedo e tratar. Terciária: reabilitar e reduzir sequelas. Quaternária: proteger o paciente de excesso de exames e tratamentos."
+   - _tela:_ [linha do tempo] antes da doença: primária · início: secundária · depois: terciária · excesso médico: quaternária.
+6. **envelhecimento**
+   - "O Brasil envelhece rápido. As mulheres vivem mais e são maioria entre os idosos, e a diferença cresce com a idade. Entre as principais causas de morte dos idosos estão as doenças do coração e do cérebro."
+   - _tela:_ [pirâmide] pirâmide etária alargando no topo, lado feminino maior. ⚖️
+
+**Resumo:** "Hospedeiro, agente e ambiente" · "Miasmas: gases da putrefação" · "Terciária: reabilitação".
+
+**Questões-alvo:** 7ac8f8ae-77da-5515-a62f-ccf23f1794b3 · 295d5d1d-68f1-54a3-807c-95b68bd44236 · 80ef64ac-4d49-5cac-aa5f-bd9a608dc69a · 34ca6efd-5b75-51c2-ab21-0ed73583fdd1 · 7c4adaef-32a6-593c-a3ee-d940aeee1bef
+
+> Fonte: Rouquayrol, *Epidemiologia & saúde*; Leavell e Clark, níveis de prevenção; Jamoulle, prevenção quaternária; IBGE, Censo 2022 (população idosa). ⚖️ Conferir no Datasus as causas de internação de idosos citadas na questão de envelhecimento.
