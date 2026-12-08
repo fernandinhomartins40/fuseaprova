@@ -1088,3 +1088,267 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) de
 
 > 🎯 Questões-alvo: d0915a83-17da-5778-b743-6cb951b743e4, 6aafe753-e373-5991-9c14-646d0e732932, 7a25ed0e-9f00-59fa-83d4-162014100175, a10ca2b6-3d98-5aac-bbb9-a447996e6d3b, 90411892-c2a4-54be-b0ce-d4921cd8ee98
 > ⚖️ LDB, arts. 12 e 13 (planalto.gov.br). Nomes PPC e PTD conforme uso da rede paranaense (SEED-PR). Autor citado nas questões: Vitor Paro.
+
+---
+
+## VA-641 · Organização e divulgação do trabalho pedagógico
+`divulgacao-trabalho-pedagogico` · Gestão escolar e PPP · 7 questões · fila n.º 146 · Educação (roxo)
+
+1. **otp**
+   - "Organização do trabalho pedagógico é tudo o que a escola planeja e faz para ensinar: tempos, espaços, conteúdos, projetos e avaliação."
+   - "Ela é coletiva: professores e equipe pedagógica conversam, dividem e organizam juntos."
+   - _tela:_ **fluxograma** em roda: equipe pedagógica ⇄ professores ⇄ direção, com "planejar" no centro.
+2. **divulgar**
+   - "Divulgar o que se faz na escola não é exibição. Mostras, exposições, feiras e reuniões aproximam famílias e comunidade das aprendizagens."
+   - _tela:_ **mapa** do bairro com setas saindo da escola para as casas.
+3. **cidadania**
+   - "Cidadania na escola se aprende no jeito de conviver: diálogo, escuta, respeito, empatia e participação, desde a Educação Infantil."
+   - _tela:_ **classificação em caixas**: cinco palavras entrando numa caixa "cidadania".
+4. **contraste**
+   - "O oposto disso é a escola fechada, em que cada professor trabalha isolado e nada sai dos muros."
+   - _tela:_ **tabela comparativa**: escola isolada ✗ × escola aberta ✓.
+5. **pergunta**
+   - "Pergunta-relâmpago: o planejamento pedagógico é tarefa só do diretor? Não: é coletivo."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Trabalho pedagógico é coletivo" · "Divulgar integra famílias" · "Cidadania: diálogo e participação".
+
+> 🎯 Questões-alvo: 02ad473a-30f0-5f6b-9554-1547b523b2b6, 0b8e9320-cbf0-5851-9d99-52ba1519c303, 48a3ef56-b389-5bcb-b7ce-d51165b8a037, 6b03ac94-643b-5e7a-bed8-e19260719542, 6e3bc512-d94d-5f6c-9519-3838cfcf95dd
+> ⚖️ LDB, arts. 12, VI (articulação com as famílias e a comunidade), 13 e 14. Fonte: planalto.gov.br.
+
+---
+
+## VA-642 · Os princípios do Referencial Curricular do Paraná
+`principios-orientadores-referencial-curricular-parana` · Legislação educacional · 7 questões · fila n.º 147 · Educação (roxo)
+
+1. **o-que-e**
+   - "O Referencial Curricular do Paraná traz a BNCC para a realidade do estado. Os direitos de aprendizagem são comuns, mas cada currículo é diverso, porque respeita o lugar e os alunos."
+   - _tela:_ **mapa** do Paraná recebendo uma folha "BNCC" e devolvendo "currículo local".
+2. **principios-1**
+   - "Ele traz princípios para quem monta o currículo. Primeiro: a educação como direito inalienável de todos, base para os direitos humanos."
+   - "Depois: uma prática que parte da realidade dos sujeitos da escola, e a igualdade e equidade, para garantir acesso, inclusão e permanência com qualidade."
+   - _tela:_ **contador** de princípios subindo, um cartão por número.
+3. **principios-2**
+   - "E também: compromisso com a formação integral, valorização da diversidade, educação inclusiva, atenção à transição entre etapas e avaliação a serviço da aprendizagem."
+   - _tela:_ os cartões completam a fila; **classificação em caixas** "direito", "realidade", "equidade", "formação integral", "diversidade", "inclusão", "transição", "avaliação".
+4. **nao-substitui**
+   - "O referencial não substitui o PPP nem cria currículo único. Ele orienta, e cada rede e escola faz o seu."
+   - _tela:_ **pirâmide**: BNCC → Referencial do Paraná → currículo da rede → PPP da escola.
+5. **pergunta**
+   - "Pergunta-relâmpago: avaliação classificatória é princípio do referencial? Não: a avaliação serve para aprender."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Direitos comuns, currículos diversos" · "Direito, equidade, formação integral, diversidade" · "Não substitui o PPP".
+
+> 🎯 Questões-alvo: 23468f66-4409-5179-904c-aef664de43da, 3afb8dab-5160-5bbb-a4da-64a1bcee0182, f019c51b-a82a-5f39-bc3a-aca7dd8b6889, 9f97b5b2-218c-50de-97f9-5a910d3d27f4, 97358602-fc31-5b7f-9438-39ecb069805b
+> ⚖️ Referencial Curricular do Paraná: princípios, direitos e orientações (SEED-PR, homologado pelo CEE-PR em 2018). O PDF oficial não abriu na conferência de 08/12/2026: os dois primeiros princípios foram confirmados em fonte secundária; conferir a lista completa e a ordem no PDF da SEED-PR (educacao.pr.gov.br) antes de gravar.
+
+---
+
+## VA-643 · Escola, cidadania e democracia
+`escola-cidadania-democracia` · Fundamentos da educação · 7 questões · fila n.º 148 · Educação (roxo)
+
+1. **finalidade**
+   - "Constituição, LDB, diretrizes, BNCC e PPP apontam para a mesma finalidade: formação humana integral, exercício da cidadania e qualificação para o trabalho."
+   - _tela:_ **cartão de lei** com o art. 205 da Constituição e as três finalidades destacadas.
+2. **cidadania**
+   - "Formar para a cidadania é formar para participar: debater temas do presente, conhecer direitos e agir de forma crítica e responsável. Neutralidade absoluta e silêncio não formam cidadãos."
+   - _tela:_ **tabela comparativa**: participação crítica ✓ × neutralidade e silêncio ✗.
+3. **novidade**
+   - "Em 2026, a LDB passou a prever educação política e direitos da cidadania como componente obrigatório, dentro do estudo da realidade social e política."
+   - _tela:_ **linha do tempo**: 1988 Constituição → 1996 LDB → 2026 "educação política e cidadania".
+4. **familia**
+   - "A parceria entre escola e família favorece o desenvolvimento integral. A família não vem só para a festa: acompanha e participa."
+   - _tela:_ **fluxograma**: família ⇄ escola → criança no centro.
+5. **avaliar**
+   - "E avaliar, nessa visão, é olhar o avanço de cada um em relação a ele mesmo, sem nivelar todo mundo."
+   - _tela:_ **contador** individual subindo para cada aluno, em ritmos diferentes.
+
+**Resumo:** "Desenvolvimento, cidadania e trabalho" · "Cidadania é participação" · "Família e escola juntas".
+
+> 🎯 Questões-alvo: bcf08c82-2788-5917-8b95-3097763dfb6d, 434b3bcb-2b46-5cae-8d94-980e731e3ea2, f59694fa-eff0-5c2e-8781-b668cbdd5684, 31345daa-5376-504e-bed5-fcd1d80a9754, 484219b5-271d-55c7-b807-7e8756cc1696
+> ⚖️ CF, art. 205; LDB, arts. 2º e 26, § 9º-B (Lei 15.468/2026). Fonte: planalto.gov.br, conferido em 08/12/2026.
+
+---
+
+## VA-644 · Referencial Curricular do Paraná: base, estrutura e saberes locais
+`referencial-curricular-parana` · BNCC (Base Nacional Comum Curricular) · 7 questões · fila n.º 149 · Educação (roxo)
+
+1. **alinhamento**
+   - "O Referencial Curricular do Paraná se apoia na Constituição, nas Diretrizes Curriculares Nacionais, no Plano Nacional de Educação e na BNCC."
+   - _tela:_ **pirâmide** invertida: quatro documentos nacionais caindo dentro do referencial.
+2. **validade**
+   - "Ele é normativo para o sistema estadual de ensino, que abrange redes estadual, municipais e privadas que a ele se vinculam, e orienta os currículos da Educação Infantil e do Ensino Fundamental."
+   - _tela:_ **mapa** do Paraná com escolas de três tipos acendendo.
+3. **estrutura**
+   - "A estrutura é simples: texto introdutório, etapa da Educação Infantil e etapa do Ensino Fundamental."
+   - _tela:_ **classificação em caixas**: três blocos empilhados.
+4. **saberes-locais**
+   - "A ideia central: juntar as aprendizagens essenciais da BNCC com a história, a cultura e a economia do Paraná, valorizando os saberes locais e a diversidade."
+   - _tela:_ **tabela comparativa**: "só BNCC copiada" ✗ × "BNCC + Paraná" ✓.
+5. **pergunta**
+   - "Pergunta-relâmpago: o referencial é uma cópia da BNCC? Não: ele acrescenta o contexto do estado."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Base: CF, DCN, PNE e BNCC" · "Infantil e Fundamental" · "Aprendizagens essenciais + saberes do Paraná".
+
+> 🎯 Questões-alvo: 242f109e-cac5-5b7f-ab62-126daf961d4a, c7d33a1a-0f58-570c-b23c-388a771b4a1a, d09d8fbc-971f-5aad-b1ba-90499ca85063, f431e3b4-e690-5f63-8e67-2c0022427f10, bc96b5ff-a8b9-5c70-bda5-d8e6e4de3a16
+> ⚖️ Referencial Curricular do Paraná (SEED-PR; homologação CEE-PR, 2018). Conferir no PDF oficial da SEED-PR antes de gravar (não abriu em 08/12/2026). Diferença para o VA-642: aqui, base legal e estrutura; lá, os princípios.
+
+---
+
+## VA-645 · Direito à educação no ECA
+`direito-educacao-eca` · Estatuto da Criança e do Adolescente (ECA) · 7 questões · fila n.º 150 · Educação (roxo)
+
+1. **finalidade**
+   - "O artigo 53 do ECA garante a educação para o pleno desenvolvimento, o preparo para a cidadania e a qualificação para o trabalho."
+   - _tela:_ **cartão de lei** "ECA · art. 53" com as três finalidades.
+2. **direitos-do-aluno**
+   - "Direitos do aluno: igualdade de condições para entrar e permanecer na escola; ser respeitado pelos educadores; contestar critérios de avaliação; participar de entidades estudantis."
+   - "E escola pública gratuita perto de casa, com vaga garantida para irmãos na mesma etapa."
+   - _tela:_ **classificação em caixas**: cinco direitos em cartões.
+3. **dever-do-estado**
+   - "O artigo 54 diz o dever do Estado. Hoje, a primeira garantia é a educação básica obrigatória e gratuita dos 4 aos 17 anos, inclusive para quem não estudou na idade certa."
+   - "Questões antigas falam em 'ensino fundamental obrigatório': a redação mudou em 2026."
+   - _tela:_ **linha do tempo**: 1990 "ensino fundamental" → 2026 "educação básica dos 4 aos 17".
+4. **familia**
+   - "Os pais têm o dever de matricular os filhos e o direito de conhecer e participar do processo pedagógico."
+   - _tela:_ **fluxograma**: pais → matrícula → acompanham a escola.
+5. **pergunta**
+   - "Pergunta-relâmpago: a escola pode negar vaga por nota baixa ou renda? Não."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Acesso e permanência em igualdade" · "Contestar a avaliação é direito" · "Obrigatória dos 4 aos 17".
+
+> 🎯 Questões-alvo: 3d2751b9-f831-52cb-9d08-0a59280104de, 8f5efa32-17d1-5775-8b56-cd62ec4e62d4, 4b729e1e-598a-550d-ad71-7d425dcaabc7, e4f2b8e0-eff0-5226-af77-7889b9c9a44c, f252a1ba-1a00-5828-967a-f4d08279b292
+> ⚖️ ECA, arts. 53 (inciso V pela Lei 13.845/2019), 54 (redação da Lei 15.555/2026) e 55. Fonte: planalto.gov.br, conferido em 08/12/2026.
+> Atenção: a questão f252a1ba cita o texto antigo do art. 54, I. Vale revisão da banca interna.
+
+---
+
+## VA-646 · Gramática espanhola: os pontos que mais caem
+`gramatica-espanhola-pontos-frequentes` · Língua espanhola · 7 questões · fila n.º 151 · Educação (roxo)
+
+1. **pasiva-refleja**
+   - "Voz passiva em espanhol tem duas formas. A perifrástica: ser mais particípio, 'fue construido'. E a passiva reflexa: se mais o verbo na terceira pessoa, como 'se venden casas'."
+   - _tela:_ **tabela comparativa**: pasiva perifrástica × pasiva refleja, com exemplo em cada lado.
+2. **enclisis**
+   - "Os pronomes átonos vão colados depois do verbo só em três casos: infinitivo, gerúndio e imperativo afirmativo. 'Decirlo', 'diciéndolo', 'dilo'."
+   - _tela:_ **classificação em caixas**: três caixas com o pronome grudando no verbo.
+3. **lo**
+   - "O artigo neutro 'lo' acompanha adjetivo ou advérbio, como 'lo bueno' e 'a lo grande'. Nunca vem antes de substantivo masculino: é 'el invierno', e não 'lo invierno'."
+   - _tela:_ **pergunta-relâmpago** visual: "lo bueno" ✓, "lo invierno" ✗.
+4. **gerundio-dativo**
+   - "O gerúndio simples indica ação ao mesmo tempo, simultânea. E em 'me lavo las manos', o 'me' mostra de quem são as mãos: é o dativo de posse."
+   - _tela:_ **linha do tempo** com duas ações sobrepostas; depois mãos com a etiqueta "me = minhas".
+
+**Resumo:** "Se + verbo = pasiva refleja" · "Ênclise: infinitivo, gerúndio, imperativo afirmativo" · "Lo + adjetivo".
+
+> 🎯 Questões-alvo: 545b19be-e1db-570d-9a12-450ee4213bbf, 5a90141e-080c-5cd3-b85c-7f4432320bfd, 94377daf-c63d-5e1c-b719-c90bf21e4fb4, a09cf04f-a476-5473-b7da-e74094aa3d8d, aad1baa9-1ca3-5cd0-9251-7df1bec82911
+> ⚖️ Conteúdo gramatical, sem norma. Apoio: RAE, Nueva gramática de la lengua española (rae.es). Conferir a pronúncia espanhola da voz antes do render.
+
+---
+
+## VA-647 · Ensino de espanhol: teorias que a banca cobra
+`ensino-espanhol-teorias` · Língua espanhola · 7 questões · fila n.º 152 · Educação (roxo)
+
+1. **erros**
+   - "Na aquisição de outra língua, o erro é pista. Corder, em 1967, propôs a análise de erros. Antes dele, o análise contrastivo comparava as duas línguas para prever erros."
+   - "Selinker chamou de interlíngua o sistema de transição do aluno, e de fossilização o erro que fica parado."
+   - _tela:_ **linha do tempo**: análise contrastivo → 1967 análise de erros → 1972 interlíngua.
+2. **leitura**
+   - "Leitura ascendente parte das letras e palavras para o sentido. Descendente parte do conhecimento prévio e do contexto para prever o texto. O modelo interativo junta os dois."
+   - _tela:_ **fluxograma** com duas setas, uma subindo e uma descendo, se encontrando no meio.
+3. **bakhtin**
+   - "Para Bakhtin, toda linguagem é dialógica: cada enunciado responde a outros e se dirige a alguém. É o dialogismo."
+   - _tela:_ **classificação em caixas**: balões de fala ligados uns aos outros.
+4. **literacidad**
+   - "Literacidad é o letramento em espanhol: ler e escrever dentro de práticas sociais, considerando o contexto e o papel da pessoa."
+   - _tela:_ **tabela comparativa**: português "letramento" × espanhol "literacidad".
+5. **pergunta**
+   - "Pergunta-relâmpago: o erro que se repete mesmo depois de muito estudo? Fossilização."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Contrastivo → análise de erros → interlíngua" · "Ascendente: das letras · descendente: do contexto" · "Bakhtin: dialogismo".
+
+> 🎯 Questões-alvo: 6a966c48-18fc-5d5c-a7ec-988b4e683216, 496fc94f-8233-51a1-a09d-7e7485b777d6, 5d2d67ab-0620-5559-8605-cba31c75108b, 82cce1f3-d5f4-5572-863a-3ba89106ee9e, c7beafb9-c9cf-580d-9783-751f471ce086
+> ⚖️ Tema teórico, sem norma. Autores: Corder (1967), Selinker (1972), Lado (análise contrastiva), Bakhtin. BNCC, Língua Portuguesa e Inglesa (perspectiva enunciativo-discursiva).
+
+---
+
+## VA-648 · Higiene pessoal no dia a dia do trabalho
+`higiene-pessoal` · Higiene pessoal · 21 questões · fila n.º 153 · Operacional (laranja)
+
+1. **por-que**
+   - "Higiene pessoal é saúde: tira sujeira, suor e microrganismos e evita doenças. Também é respeito com os colegas e com o público."
+   - _tela:_ **classificação em caixas**: "saúde" e "respeito", com ícones de escudo e aperto de mão.
+2. **rotina**
+   - "A rotina básica: banho todo dia, roupa limpa, cabelo limpo e penteado, unhas curtas e limpas, desodorante dentro da validade e dentes escovados depois das refeições."
+   - _tela:_ **linha do tempo** de um dia de trabalho, com ícones em cada horário.
+3. **maos**
+   - "Lave as mãos antes de comer, depois de ir ao banheiro, ao chegar do trabalho e sempre que mexer com lixo ou produto. Água, sabão e pelo menos 20 segundos."
+   - _tela:_ **contador** de 20 segundos com mãos espumando.
+4. **o-que-nao-resolve**
+   - "Perfume forte não substitui banho. E repetir a mesma roupa suada a semana toda não é economia: é risco de micose e mau cheiro."
+   - _tela:_ **tabela comparativa**: "disfarça" ✗ × "limpa" ✓.
+5. **pergunta**
+   - "Pergunta-relâmpago: dentista só quando o dente dói? Não: a visita é de rotina, para prevenir."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Banho e roupa limpa todo dia" · "Mãos: antes de comer, depois do banheiro" · "Perfume não substitui banho".
+
+> 🎯 Questões-alvo: 3406d31c-ce02-5f77-9bc7-fdded0ef33c2, 39e522be-092c-5434-a16f-f66f2b0a4760, 6bd1e7da-526c-592b-8041-e982c46d3dba, 2b086fd7-adbc-51ab-b2f3-f8b2e778dc40, 5dc01cae-baf7-517c-b50a-3e994fab51d4
+> ⚖️ Orientações do Ministério da Saúde e da Anvisa sobre higiene das mãos (gov.br/saude; gov.br/anvisa). Detalhes de chulé, escova de dentes e cabelo ficam nos vídeos próprios (fila n.º 248, 283 e 299).
+
+---
+
+## VA-649 · Atalhos e recursos de edição no Word
+`atalhos-edicao-word` · Noções de informática · 7 questões · fila n.º 156 · Operacional (laranja)
+
+1. **desfazer**
+   - "O atalho mais útil: Ctrl mais Z desfaz a última ação. Ctrl mais Y refaz. E vale em quase todo programa do Office."
+   - _tela:_ **classificação em caixas**: teclas Ctrl + Z e Ctrl + Y em 3D, com seta voltando e indo.
+2. **copiar-colar**
+   - "Ctrl mais C copia, Ctrl mais X recorta e Ctrl mais V cola. O que você copia fica guardado na área de transferência do Windows, que serve entre programas diferentes."
+   - _tela:_ **fluxograma**: texto → área de transferência → outro programa.
+3. **word-portugues**
+   - "No Word em português, alguns atalhos seguem as palavras do português: Ctrl mais B salva, Ctrl mais N põe negrito, Ctrl mais S sublinha, Ctrl mais P imprime."
+   - _tela:_ **tabela comparativa**: atalho × ação, com a letra destacada.
+4. **localizar**
+   - "Localizar e Substituir encontra uma palavra ou frase e troca por outra em todo o documento de uma vez."
+   - _tela:_ caixa de diálogo estilizada: "prefeitura" → "Prefeitura", com contador de trocas.
+5. **mala-direta**
+   - "E a mala direta junta um modelo de carta com uma lista de nomes para gerar correspondências personalizadas para muita gente."
+   - _tela:_ **contador**: 1 modelo + 100 nomes = 100 cartas.
+
+**Resumo:** "Ctrl+Z desfaz" · "Copiar vai para a área de transferência" · "Mala direta: cartas personalizadas".
+
+> 🎯 Questões-alvo: 1513bfd1-5b48-5d98-a26a-2913487b65dc, 23aa3f63-5e02-53f9-8377-54d603eeb5af, 4861a11f-3f72-5f54-9e83-5fe7788ebd56, 637d1fde-e1fc-5b22-9400-c20c15f6c639, 777f9b59-e4af-50a2-b75e-36c305dc347e
+> ⚖️ Atalhos do Microsoft Word em português (support.microsoft.com, "Atalhos de teclado no Word"). Conferir na versão atual antes de gravar.
+
+---
+
+## VA-650 · Primeiros socorros: avaliação da vítima passo a passo
+`primeiros-socorros-avaliacao-condutas` · Primeiros socorros · 9 questões · fila n.º 159 · Operacional (laranja)
+
+1. **cena**
+   - "O primeiro passo é olhar a cena: o local é seguro? Quantas vítimas? Depois, chame o socorro e ajude dentro do que você sabe fazer."
+   - _tela:_ **fluxograma** de entrada: olhar a cena → seguro? → chamar 192 → aproximar.
+2. **primaria**
+   - "Na avaliação primária, procure primeiro o que mata rápido. Sangramento forte: pano limpo e compressão direta e firme."
+   - "Depois, via aérea aberta sem mexer o pescoço, respiração e pulso."
+   - _tela:_ **classificação em caixas** em sequência: sangramento → via aérea → respiração → circulação.
+3. **secundaria**
+   - "Na avaliação secundária, converse: o que aconteceu, o que sente, se tem doença ou alergia. E observe da cabeça aos pés."
+   - _tela:_ **linha do tempo** do atendimento: primária → secundária → equipe chega.
+4. **condutas**
+   - "Desmaio é a perda rápida dos sentidos por falta temporária de sangue no cérebro. Suspeita de hemorragia interna: deite a vítima, afrouxe a roupa, aqueça com cobertor e, se vomitar, vire a cabeça de lado. Nada de comida, bebida ou cigarro."
+   - _tela:_ **tabela comparativa**: faça ✓ × não faça ✗.
+5. **pergunta**
+   - "Pergunta-relâmpago: no acidente de trabalho, o que vem primeiro, o socorro ou a papelada? O socorro."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Cena segura primeiro" · "Primária: o que mata rápido" · "Secundária: conversar e examinar" · "Vítima sem comida nem bebida".
+
+> 🎯 Questões-alvo: d06e9b32-cfc4-5f18-a6d5-d8158cac986f, de534b18-f99e-5f83-b26f-d423e3c965b6, e5677374-20e5-5382-aaf4-6441bc4a800d, dd7e550e-f9c8-5c86-b829-0bb57fab1f5e, e7829690-635b-5d2d-b348-48b9eef2b98e
+> ⚖️ Manual de Primeiros Socorros do Ministério da Saúde/Fiocruz; protocolos de suporte básico do SAMU (gov.br/saude). Diferença para o VA-604: aqui, a sequência da avaliação.
