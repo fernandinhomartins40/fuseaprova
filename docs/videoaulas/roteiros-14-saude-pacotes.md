@@ -1523,3 +1523,125 @@ Itens da fila `docs/plano-conteudo/fila-videos.json` com área "Saúde" e tipo `
 **Questões-alvo:** 9f90d95f-99a0-5ab2-87cc-f8bc81d72b94 · 3dda3324-b3d9-5b91-877b-92660e33af61 · 4ee38ca6-b28f-5e38-bfc3-0ede0efb0bea · 2c44d375-6bf6-582b-a449-90f6adb61a11 · e89a7c31-5584-52a5-b9b5-9fbed4366be7 · 1fb12cad-cc52-50a9-bb51-8fca5a627d84 · a087cac5-8305-5db8-918d-985851e91bf3 · adf143f9-3217-5327-87ef-a7d3f5af8884
 
 > Fonte: MS, *Manual de recomendações para o controle da tuberculose*, 2019 (piridoxina com isoniazida); Anvisa/FDA, alerta sobre benzocaína em bebês (2018); *Neofax* e SBP para aminoglicosídeos no neonato. ⚖️ Intervalo exato da gentamicina varia com idade gestacional e dias de vida.
+
+---
+
+## VA-1347 · Pontos que mais caem: tecido, ferro, oxigênio e insulina
+`pontos-anatomia-fisiologia-6` · Anatomia e fisiologia · 7 questões · fila nº 503
+<!-- fila n=503 -->
+
+1. **abertura**
+   - "Anatomia e fisiologia básicas em quatro pontos: o tecido que mais se renova, o ferro e o sangue, a hematose e o hormônio que baixa o açúcar."
+   - _tela:_ [classificação em caixas] célula, gota de sangue, pulmão e pâncreas.
+2. **epitelio**
+   - "O tecido epitelial de revestimento, como a pele e o forro do intestino, tem células bem juntinhas e se renova o tempo todo. Já neurônio e músculo esquelético quase não se dividem."
+   - _tela:_ [tabela comparativa] epitélio: renova muito (seta circular) × neurônio e músculo: renovam pouco.
+3. **ferro**
+   - "O ferro é peça da hemoglobina, a proteína das hemácias que carrega o oxigênio. Por isso ele atua na produção das células vermelhas do sangue e na oxigenação dos tecidos. Falta de ferro dá anemia."
+   - _tela:_ [fluxograma] ferro → hemoglobina → hemácia → oxigênio chegando ao tecido.
+4. **hematose**
+   - "Hematose é a troca de gases: o oxigênio entra no sangue e o gás carbônico sai. Ela acontece nos alvéolos do pulmão, as bolsinhas na ponta dos brônquios. O oxigênio, em condições normais, é um gás."
+   - _tela:_ [cartão de lei] alvéolo com setas: O₂ entrando no capilar, CO₂ saindo.
+5. **insulina**
+   - "O hormônio que baixa a glicose no sangue é a insulina, do pâncreas. O glucagon, também do pâncreas, faz o contrário: sobe a glicose."
+   - _tela:_ [tabela comparativa] insulina ↓ glicose × glucagon ↑ glicose, como uma gangorra.
+
+**Resumo:** "Epitélio se renova muito" · "Ferro faz hemoglobina" · "Hematose nos alvéolos".
+
+**Questões-alvo:** 32d62fda-14d0-52ce-9209-9018fc4da2ad · da5e7433-524f-5a56-886d-15f28ddbd37d · c5bd46e3-c6c2-55e1-8dd7-c68c319ebc74 · 4d2f3c21-5242-5a4b-b4c1-6849023d7a44 · 2d51c61a-3e16-5497-b545-8412db08ba11 · eedbbd7d-eb68-5e03-8634-2577b09fd041 · d9849b44-2684-56ed-8a38-0abda7eb71f7
+
+> Fonte: Junqueira e Carneiro, *Histologia básica*; Guyton e Hall, *Tratado de fisiologia médica*.
+
+---
+
+## VA-1348 · Pontos que mais caem: classes de remédio e formas farmacêuticas
+`pontos-farmacologia-3` · Farmacologia · 8 questões · fila nº 504
+<!-- fila n=504 -->
+
+1. **abertura**
+   - "Farmacologia em cinco pontos: o sufixo do anti-hipertensivo, a fluoxetina, o clavulanato, os remédios do dia a dia e as formas farmacêuticas."
+   - _tela:_ [classificação em caixas] cartela, cápsula, frasco de xarope, pomada e supositório.
+2. **pril-sartana**
+   - "Pelo nome dá para saber a classe. Terminou em 'pril', como enalapril e captopril: inibidor da enzima conversora, o IECA. Terminou em 'sartana', como losartana: bloqueia o receptor da angiotensina."
+   - _tela:_ [tabela comparativa] -PRIL = IECA × -SARTANA = bloqueador do receptor.
+3. **fluoxetina-clavulanato**
+   - "Fluoxetina é um ISRS: inibidor seletivo da recaptação de serotonina. Deixa mais serotonina na sinapse."
+   - "E na amoxicilina com clavulanato, o clavulanato quase não mata bactéria: ele bloqueia a betalactamase, a enzima que a bactéria usa para destruir a amoxicilina."
+   - _tela:_ [fluxograma] bactéria lança a enzima tesoura; o clavulanato prende a tesoura e a amoxicilina passa.
+4. **dia-a-dia**
+   - "Remédios comuns: a sinvastatina baixa o colesterol inibindo a enzima HMG-CoA redutase. O omeprazol não neutraliza o ácido: ele bloqueia a bomba que produz o ácido no estômago. A dipirona é analgésico e antitérmico, não antibiótico."
+   - _tela:_ [classificação em caixas] quatro frascos com a função: colesterol · bomba de ácido · dor e febre · pressão.
+5. **formas**
+   - "Formas farmacêuticas: xarope é líquido, tomado pela boca, medido com o copo dosador ou seringa, nunca com colher de casa. Depois de aberto, a validade costuma ficar menor."
+   - "Suspensão se agita antes de usar. Comprimido sublingual se dissolve embaixo da língua, sem engolir. Supositório é para o reto. E o revestimento do comprimido protege o princípio ativo da umidade e da luz."
+   - _tela:_ [tabela comparativa] cinco formas com o ícone de uso: copo dosador · frasco sendo agitado · língua · supositório · comprimido com escudo. ⚖️
+
+**Resumo:** "-pril: IECA; -sartana: bloqueia receptor" · "Clavulanato protege a amoxicilina" · "Suspensão: agitar antes".
+
+**Questões-alvo:** b5bd3731-edf3-5f11-b436-4966f5e78890 · 2986e904-adfa-5564-bfcd-8dda14889ddc · ec3ff439-e625-5e4b-a4b9-59ebdac45943 · 66f50179-06b6-5732-88bb-54041ed3a64e · 1a02d4b7-b4df-51ac-8d53-39e3899a4472 · 8e5ca318-8af8-586c-b9e1-c87074055d6f · 3c06b98e-00e1-5609-a502-943d0c8c82c8 · ddf7dad3-647b-5930-8eb1-fd28507291cb
+
+> Fonte: Anvisa, *Vocabulário controlado de formas farmacêuticas*, 2011; RENAME 2024; Formulário Terapêutico Nacional (bvsms). ⚖️ A validade depois de aberto depende do fabricante: falar "costuma ficar menor", sem prazo fixo.
+
+---
+
+## VA-1349 · Pontos que mais caem: glândula, cálcio, ossos, costelas e Alzheimer
+`pontos-anatomia-fisiologia-8` · Anatomia e fisiologia · 5 questões · fila nº 512
+<!-- fila n=512 -->
+
+1. **abertura**
+   - "Cinco pontos de anatomia: o que é a tireoide, cálcio e vitamina D, os acidentes dos ossos, as costelas e o cérebro no Alzheimer."
+   - _tela:_ [classificação em caixas] pescoço, leite, osso, caixa torácica e cérebro.
+2. **tireoide**
+   - "A tireoide é uma glândula: um órgão que produz e libera hormônios. Não confunda com enzima, proteína ou vitamina."
+   - _tela:_ [cartão de lei] borboleta no pescoço com o rótulo *glândula* e gotas de hormônio saindo.
+3. **calcio**
+   - "Para o osso ficar duro, ele precisa de cálcio na alimentação. E para o intestino absorver o cálcio, o corpo precisa de vitamina D."
+   - _tela:_ [fluxograma] leite → intestino (porta aberta pela vitamina D) → osso.
+4. **acidentes**
+   - "Acidentes ósseos são os relevos do osso. Saliências que articulam: cabeça, tróclea e côndilo. Saliências que não articulam: tubérculo, tuberosidade, trocanter. E há depressões e buracos, os forames, por onde passam vasos e nervos."
+   - _tela:_ [mapa animado] fêmur com cabeça, trocanter e côndilos marcados.
+5. **costelas**
+   - "São 12 pares de costelas. Da 1ª à 7ª, verdadeiras: ligam-se direto ao esterno. Da 8ª à 10ª, falsas: ligam-se à cartilagem da costela de cima, por isso vertebrocondrais. 11ª e 12ª, flutuantes: não chegam à frente."
+   - _tela:_ [classificação em caixas] caixa torácica com três cores: 1–7 · 8–10 · 11–12.
+6. **alzheimer**
+   - "No cérebro com Alzheimer aparecem duas marcas: placas de beta-amiloide fora das células, as placas neuríticas, e emaranhados de proteína tau dentro dos neurônios."
+   - _tela:_ [tabela comparativa] fora da célula: placa beta-amiloide × dentro: emaranhado de tau.
+
+**Resumo:** "Tireoide é glândula" · "8ª a 10ª: costelas vertebrocondrais" · "Alzheimer: beta-amiloide fora, tau dentro".
+
+**Questões-alvo:** 9ed0b7d8-ac72-5d1b-9e71-cbd3e6fcb18e · 3fd953ea-2677-5e1d-b3bb-2ca6254c7dec · a9b8cb68-20f2-535f-b186-a793c181a3ee · 4e4cb472-b1c4-5a19-a933-0de0c95164ad · a900c7b2-5c38-5376-9395-5898f25a1330
+
+> Fonte: Dangelo e Fattini, *Anatomia humana sistêmica e segmentar*; Guyton e Hall; MS, PCDT da doença de Alzheimer, 2017.
+
+---
+
+## VA-1350 · Pontos que mais caem: fator Rh, sífilis, mudanças da gravidez e parto
+`pontos-ginecologia-obstetricia-1` · Ginecologia e obstetrícia · 9 questões · fila nº 514
+<!-- fila n=514 -->
+
+1. **abertura**
+   - "Obstetrícia em cinco pontos: doença hemolítica pelo fator Rh, sífilis na gestação, mudanças normais do corpo, fases do trabalho de parto e mecanismo do parto."
+   - _tela:_ [classificação em caixas] gestante com cinco marcadores.
+2. **rh**
+   - "Mãe Rh negativo com bebê Rh positivo pode fabricar anticorpos que destroem as hemácias do bebê: é a doença hemolítica perinatal. O Coombs indireto procura esses anticorpos no sangue da mãe; a partir de 1 para 16 investiga-se anemia no feto, pelo Doppler da artéria cerebral média."
+   - "Na gestante não sensibilizada, a imunoglobulina anti-D previne. A incompatibilidade ABO costuma ser mais leve que a Rh. E o feto com anemia grave pode receber transfusão ainda no útero."
+   - _tela:_ [fluxograma] mãe Rh− → Coombs indireto → negativo: anti-D · ≥ 1:16: Doppler. ⚖️
+3. **sifilis**
+   - "Sífilis na gestação: testa-se na primeira consulta, no terceiro trimestre e no parto. O tratamento é penicilina benzatina, o único que trata também o bebê. Depois da dose pode vir a reação de Jarisch-Herxheimer: febre e mal-estar passageiros."
+   - _tela:_ [linha do tempo] gestação com três testes marcados; frasco de benzatina protegendo mãe e bebê.
+4. **fisiologia**
+   - "Na gravidez é normal: o volume de sangue e o débito do coração aumentam, o pulso sobe e a resistência dos vasos cai, por isso a pressão baixa no meio da gestação. A respiração fica mais profunda, com mais ar a cada respiração."
+   - "A progesterona relaxa o esôfago, e vem a azia. E deitar de barriga para cima pode dar tontura, porque o útero aperta a veia cava."
+   - _tela:_ [tabela comparativa] sobe: volume, débito, pulso, ventilação × cai: resistência, pressão.
+5. **fases**
+   - "O trabalho de parto tem a fase latente, com contrações irregulares e colo abrindo devagar, e a fase ativa, com contrações regulares e dilatação progressiva. A amniotomia, romper a bolsa, pode melhorar as contrações."
+   - _tela:_ [linha do tempo] colo de 0 a 10 cm com a faixa latente e a faixa ativa. ⚖️
+6. **mecanismo**
+   - "O mecanismo do parto, na apresentação de cabeça: insinuação, descida, rotação interna, desprendimento da cabeça, rotação externa e saída dos ombros. Na primípara, a cabeça costuma se insinuar antes do trabalho de parto; na multípara, durante."
+   - _tela:_ [fluxograma] bebê descendo pela pelve em seis quadros.
+
+**Resumo:** "Rh negativo: Coombs e anti-D" · "Sífilis: benzatina trata mãe e bebê" · "Gravidez: débito sobe, resistência cai".
+
+**Questões-alvo:** 1a74d816-77f1-5ed9-ae7a-e1757cfd9cbb · 368008d1-98ff-5d00-88b5-fa5064c07ccd · c854f31e-394c-56ae-aea8-a04963e85d8b · 53ff5691-adcc-54da-b0e6-836cfa94a303 · 47a258f4-b4dd-5bac-a33a-bd4fd87d7546 · 127fbd23-38d7-5d63-90d5-f2ede296896b · b0d26b6d-cafd-595b-90fa-b6c535cf8072 · ea9b7ef5-37e0-55f9-9112-ce250c16ed8e · 783a6425-4d4e-5131-86d0-8e63b77bce14
+
+> Fonte: MS, *Gestação de alto risco*, 2022, e *Diretrizes nacionais de assistência ao parto normal*, 2017 (bvsms); PCDT IST, 2022 (sífilis na gestação). ⚖️ Conferir o corte de dilatação da fase ativa adotado na diretriz vigente e o título de Coombs que dispara a investigação.
