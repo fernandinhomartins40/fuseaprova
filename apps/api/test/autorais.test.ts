@@ -166,4 +166,48 @@ describe('questões autorais (D52)', () => {
     expect(n!.n).toBe(6);
     expect((await saemDoFiscal()) - antes).toBe(6);
   });
+
+  it('D53: com prova do município do concurso, a lei municipal volta para a trilha', async () => {
+    const [c] = await t.db.select().from(schema.concursos).where(eq(schema.concursos.ativo, true));
+    const [as] = await t.db
+      .select()
+      .from(schema.assuntos)
+      .where(eq(schema.assuntos.slug, 'realidade-municipal'));
+    const [ger] = await t.db
+      .select()
+      .from(schema.disciplinas)
+      .where(eq(schema.disciplinas.slug, 'gerais'));
+    const fiscal = await t.alunoPago({}, 'Fiscal de Obras');
+    expect(await titulos(fiscal)).not.toContain('Realidade municipal');
+    // Mesmo nome de cidade em outro estado não conta.
+    const provaDe = async (uf: string) =>
+      (
+        await t.db
+          .insert(schema.provasOrigem)
+          .values({
+            orgao: `Prefeitura de ${c!.municipio}`,
+            municipio: c!.municipio,
+            uf,
+            ano: 2024,
+          })
+          .returning()
+      )[0]!;
+    const questoesDa = (provaId: string, tag: string) =>
+      Array.from({ length: 5 }, (_, k) => ({
+        origem: 'fau_real' as const,
+        provaOrigemId: provaId,
+        numeroOrigem: k + 1,
+        disciplinaId: ger!.id,
+        assuntoId: as!.id,
+        enunciado: `Sobre ${c!.municipio} ${tag} ${k}`,
+        alternativas: ['A', 'B', 'C', 'D', 'E'].map((letra) => ({ letra, texto: letra })) as never,
+        gabarito: 'A' as const,
+        status: 'publicada' as const,
+        publicadoEm: t.relogio.agora(),
+      }));
+    await t.db.insert(schema.questoes).values(questoesDa((await provaDe('SP')).id, 'SP'));
+    expect(await titulos(fiscal)).not.toContain('Realidade municipal');
+    await t.db.insert(schema.questoes).values(questoesDa((await provaDe(c!.uf)).id, c!.uf));
+    expect(await titulos(fiscal)).toContain('Realidade municipal');
+  });
 });

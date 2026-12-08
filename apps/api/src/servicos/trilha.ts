@@ -62,7 +62,7 @@ export async function estruturaDaTrilha(
   // O foco é uma melhoria: se ele falhar, a trilha sai com a área inteira, como antes da D46.
   const foco = opcoes.semFoco ? null : await focoDoAluno(db, u, concurso).catch(() => null);
   // D52: lei de outra cidade e autoral de outro cargo saem (semFoco = a trilha de antes, inteira).
-  const fora = opcoes.semFoco ? new Set<string>() : await assuntosForaDoAluno(db, u.cargoId);
+  const fora = opcoes.semFoco ? new Set<string>() : await assuntosForaDoAluno(db, concurso.id, u.cargoId);
   const us = await db
     .select({ unidade: unidades, disciplina: disciplinas })
     .from(unidades)

@@ -148,7 +148,7 @@ export async function criarSimulado(
     const fora = [
       ...(edital && concurso ? await assuntosForaDoEdital(db, concurso.id) : []),
       // D52: lei de outra cidade e autoral de outro cargo.
-      ...(await assuntosForaDoCargo(db, cargo.nome)),
+      ...(await assuntosForaDoCargo(db, cargo.concursoId, cargo.nome)),
     ];
     const dist = edital
       ? cargo.distribuicao
@@ -176,7 +176,7 @@ export async function criarSimulado(
     for (const c of cands) (porBloco[c.slug] ??= []).push(c.id);
     // D46: as específicas saem das provas da profissão do cargo; se não bastarem, vale a área inteira.
     // Não depende do foco da trilha: cargo com as questões num tema só (ex.: Fonoaudiólogo) também usa.
-    const provas = new Set(await provasDoCargo(db, cargo.nome));
+    const provas = new Set(await provasDoCargo(db, cargo.concursoId, cargo.nome));
     const daProfissao = cands
       // D52: a autoral (sem prova) já passou pelo filtro do assunto e conta como do cargo.
       .filter((c) => c.slug === 'especificos' && (c.prova === null || provas.has(c.prova)))

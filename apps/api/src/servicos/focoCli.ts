@@ -14,10 +14,15 @@
 import { and, asc, desc, eq, gt, inArray, isNotNull, sql } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import { AREAS_CARGO } from '@fuse/shared';
-import { ASSUNTOS_LEI_DE_OUTRO_MUNICIPIO, profissoesDoCargo } from '@fuse/shared/palmital2026';
+import { ASSUNTOS_LEI_DE_OUTRO_MUNICIPIO } from '@fuse/shared/editais';
 import type { Usuario } from '../contexto.js';
 import { emUuids, type Db } from '../util.js';
-import { focoAtualDoAluno, questaoDasProvas, type Foco } from './foco.js';
+import {
+  focoAtualDoAluno,
+  profissoesDoCargoNoConcurso,
+  questaoDasProvas,
+  type Foco,
+} from './foco.js';
 import { questaoVisivel } from './questoes.js';
 import { calcularTrilha, tituloDaLicao, type TrilhaCalculada } from './trilha.js';
 
@@ -123,7 +128,10 @@ export async function relatorioFoco(db: Db): Promise<LinhaFoco[]> {
   const linhas: LinhaFoco[] = [];
   for (const u of await alunosComAcesso(db)) {
     const [cargo] = u.cargoId
-      ? await db.select({ nome: cargos.nome }).from(cargos).where(eq(cargos.id, u.cargoId))
+      ? await db
+          .select({ nome: cargos.nome, concursoId: cargos.concursoId })
+          .from(cargos)
+          .where(eq(cargos.id, u.cargoId))
       : [];
     const antes = await calcularTrilha(db, u, { semFoco: true });
     const depois = await calcularTrilha(db, u);
@@ -132,7 +140,7 @@ export async function relatorioFoco(db: Db): Promise<LinhaFoco[]> {
       aluno: u.id.slice(0, 8),
       cargo: cargo?.nome ?? null,
       area: u.area,
-      profissoes: cargo ? profissoesDoCargo(cargo.nome) : [],
+      profissoes: cargo ? await profissoesDoCargoNoConcurso(db, cargo.concursoId, cargo.nome) : [],
       foco: foco !== null,
       temasAntes: temasDaArea(antes, u.area),
       temasDepois: temasDaArea(depois, u.area),

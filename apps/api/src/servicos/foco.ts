@@ -12,18 +12,20 @@ import { and, count, eq, inArray, isNotNull, notInArray, sql } from 'drizzle-orm
 import { schema } from '@fuse/db';
 import { profissaoDoNomeDeCargo, type AreaCargo, type Profissao } from '@fuse/shared';
 import {
-  ASSUNTOS_AUTORAIS_PALMITAL,
-  ASSUNTOS_LEI_DE_OUTRO_MUNICIPIO,
-  assuntoForaDoCargoPalmital,
-  codigoDoCargoPalmital,
-  profissoesDoCargo,
-} from '@fuse/shared/palmital2026';
+  EDITAIS,
+  assuntoForaDoCargo,
+  codigoDoCargo,
+  pacoteDoConcurso,
+  profissoesDoCargoNo,
+  slugsComRegra,
+} from '@fuse/shared/editais';
 import type { Usuario } from '../contexto.js';
 import { emUuids, type Db } from '../util.js';
 import { questaoVisivel } from './questoes.js';
 import { concursoDoUsuario, modoEdital, type Concurso } from './usuario.js';
 
-const { assuntos, cargos, disciplinas, provasOrigem, questoes, secoes, unidades } = schema;
+const { assuntos, cargos, concursos, disciplinas, provasOrigem, questoes, secoes, unidades } =
+  schema;
 
 /** Questões do foco que um tema precisa ter para ficar na trilha: uma lição inteira (5). */
 export const MIN_QUESTOES_TEMA = 5;
@@ -66,54 +68,96 @@ export function questaoDasProvas(provas: readonly string[]) {
   return sql`(${questoes.provaOrigemId} is null or ${emUuids(questoes.provaOrigemId, provas)})`;
 }
 
+/** D53: o concurso com o pacote do edital dele (null = concurso sem pacote). */
+async function concursoComPacote(db: Db, concursoId: string) {
+  const [c] = await db
+    .select({ slug: concursos.slug, municipio: concursos.municipio, uf: concursos.uf })
+    .from(concursos)
+    .where(eq(concursos.id, concursoId));
+  return { concurso: c ?? null, pacote: pacoteDoConcurso(c?.slug) };
+}
+
 /**
- * D52: assuntos que saem da trilha e do simulado de Palmital para o cargo: lei municipal de outra
- * cidade, assunto autoral de outros cargos e assunto autoral sem uma lição de questões publicadas.
+ * D52/D53: assuntos que saem da trilha e do simulado do concurso para o cargo: lei municipal sem
+ * questão de prova do município do concurso, assunto autoral de outros cargos ou de outro concurso
+ * e assunto autoral sem uma lição de questões publicadas.
  */
 export async function assuntosForaDoCargo(
   db: Db,
+  concursoId: string,
   nomeDoCargo: string | null,
 ): Promise<Set<string>> {
-  const codigo = nomeDoCargo ? codigoDoCargoPalmital(nomeDoCargo) : null;
-  const slugs = [
-    ...ASSUNTOS_LEI_DE_OUTRO_MUNICIPIO,
-    ...Object.values(ASSUNTOS_AUTORAIS_PALMITAL).map((a) => a.slug),
-  ];
+  const { concurso, pacote } = await concursoComPacote(db, concursoId);
+  const codigo = pacote && nomeDoCargo ? codigoDoCargo(pacote, nomeDoCargo) : null;
+  const doMunicipio = concurso
+    ? sql`lower(${provasOrigem.municipio}) = lower(${concurso.municipio}) and coalesce(${provasOrigem.uf}, ${concurso.uf}) = ${concurso.uf}`
+    : sql`false`;
   const visiveis = db
-    .select({ assuntoId: questoes.assuntoId, n: count().as('n') })
+    .select({
+      assuntoId: questoes.assuntoId,
+      n: count().as('n'),
+      local: sql<number>`count(*) filter (where ${doMunicipio})`.as('local'),
+    })
     .from(questoes)
+    .leftJoin(provasOrigem, eq(provasOrigem.id, questoes.provaOrigemId))
     .where(questaoVisivel())
     .groupBy(questoes.assuntoId)
     .as('visiveis');
   const rows = await db
-    .select({ id: assuntos.id, slug: assuntos.slug, disciplina: disciplinas.slug, n: visiveis.n })
+    .select({
+      id: assuntos.id,
+      slug: assuntos.slug,
+      disciplina: disciplinas.slug,
+      n: visiveis.n,
+      local: visiveis.local,
+    })
     .from(assuntos)
     .innerJoin(disciplinas, eq(disciplinas.id, assuntos.disciplinaId))
     .leftJoin(visiveis, eq(visiveis.assuntoId, assuntos.id))
-    .where(inArray(assuntos.slug, slugs));
+    .where(inArray(assuntos.slug, slugsComRegra(EDITAIS)));
   return new Set(
     rows
       .filter((r) =>
-        assuntoForaDoCargoPalmital({ ...r, visiveis: Number(r.n ?? 0) }, codigo, MIN_QUESTOES_TEMA),
+        assuntoForaDoCargo(
+          pacote,
+          EDITAIS,
+          { ...r, visiveis: Number(r.n ?? 0), doMunicipio: Number(r.local ?? 0) },
+          codigo,
+          MIN_QUESTOES_TEMA,
+        ),
       )
       .map((r) => r.id),
   );
 }
 
-/** Os assuntos fora do cargo do aluno (sem cargo: só os que saem para todos). */
+/** Os assuntos fora do cargo do aluno no concurso (sem cargo: só os que saem para todos). */
 export async function assuntosForaDoAluno(
   db: Db,
+  concursoId: string,
   cargoId: string | null | undefined,
 ): Promise<Set<string>> {
   const [cargo] = cargoId
     ? await db.select({ nome: cargos.nome }).from(cargos).where(eq(cargos.id, cargoId))
     : [];
-  return assuntosForaDoCargo(db, cargo?.nome ?? null);
+  return assuntosForaDoCargo(db, concursoId, cargo?.nome ?? null);
+}
+
+/** Profissões do cargo pelo pacote do edital do concurso (D53). */
+export async function profissoesDoCargoNoConcurso(
+  db: Db,
+  concursoId: string,
+  nomeDoCargo: string,
+): Promise<readonly Profissao[]> {
+  return profissoesDoCargoNo((await concursoComPacote(db, concursoId)).pacote, nomeDoCargo);
 }
 
 /** Provas de origem das profissões de um cargo (vazio = cargo sem profissão conhecida). */
-export async function provasDoCargo(db: Db, nomeDoCargo: string): Promise<string[]> {
-  const profissoes = profissoesDoCargo(nomeDoCargo);
+export async function provasDoCargo(
+  db: Db,
+  concursoId: string,
+  nomeDoCargo: string,
+): Promise<string[]> {
+  const profissoes = await profissoesDoCargoNoConcurso(db, concursoId, nomeDoCargo);
   if (profissoes.length === 0) return [];
   return (
     await db
@@ -134,9 +178,9 @@ export async function focoDoCargo(
   cargo: { nome: string; area: AreaCargo; concursoId: string },
   edital: boolean,
 ): Promise<Foco | null> {
-  const provas = await provasDoCargo(db, cargo.nome);
+  const provas = await provasDoCargo(db, cargo.concursoId, cargo.nome);
   if (provas.length === 0) return null;
-  const fora = await assuntosForaDoCargo(db, cargo.nome);
+  const fora = await assuntosForaDoCargo(db, cargo.concursoId, cargo.nome);
 
   // Temas das seções da área neste concurso (no modo edital, sem as "Fora do edital").
   const temasDaArea = db

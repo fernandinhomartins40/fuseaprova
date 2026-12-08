@@ -35,9 +35,10 @@
  *     O relatório também lista, por cargo, as questões de lei municipal de outra cidade que saem (D52).
  *
  * D52:
- *   pnpm --filter @fuse/api cli autorais:importar <pasta> [--confirmar]
+ *   pnpm --filter @fuse/api cli autorais:importar <pasta> [--concurso <slug>] [--confirmar]
  *     Importa as questões autorais (dados/autorais/**\/*.json) como rascunho, sem duplicar.
- *     Sem --confirmar só mostra o antes e o que entraria.
+ *     Sem --confirmar só mostra o antes e o que entraria. --concurso (D53): o slug do concurso
+ *     do pacote do edital (padrão: palmital-pr-2026).
  */
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -279,10 +280,10 @@ async function autoraisImportar(args: string[]): Promise<void> {
   const { values, positionals } = parseArgs({
     args,
     allowPositionals: true,
-    options: { confirmar: { type: 'boolean' } },
+    options: { confirmar: { type: 'boolean' }, concurso: { type: 'string' } },
   });
   const pasta = positionals[0];
-  if (!pasta) throw new Error('Uso: autorais:importar <pasta com os .json> [--confirmar]');
+  if (!pasta) throw new Error('Uso: autorais:importar <pasta com os .json> [--concurso <slug>] [--confirmar]');
   const arquivos = (readdirSync(pasta, { recursive: true }) as string[])
     .filter((f) => f.endsWith('.json'))
     .sort()
@@ -291,7 +292,10 @@ async function autoraisImportar(args: string[]): Promise<void> {
   const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
   try {
     if (conexao.tipo === 'pglite') await migrar(conexao);
-    const r = await importarAutorais(conexao.db, arquivos, { confirmar: Boolean(values.confirmar) });
+    const r = await importarAutorais(conexao.db, arquivos, {
+      confirmar: Boolean(values.confirmar),
+      concurso: values.concurso,
+    });
     console.info(descreverImportacaoAutorais(r));
     console.info('');
     console.info(
@@ -314,7 +318,7 @@ try {
   else if (comando === 'autorais:importar') await autoraisImportar(resto);
   else {
     console.info(
-      'Comandos:\n  admin:criar --email <e-mail> --nome "<nome completo>" [--senha <senha>]\n  superadmin:criar --email <e-mail> [--nome "<nome completo>"] [--senha <senha>]\n  superadmin:resetar-2fa --email <e-mail>\n  edital:palmital [--simular | --aplicar | --publicar | --desfazer] [--confirmar]\n  foco:cargo [--revisoes | --desfazer] [--confirmar]',
+      'Comandos:\n  admin:criar --email <e-mail> --nome "<nome completo>" [--senha <senha>]\n  superadmin:criar --email <e-mail> [--nome "<nome completo>"] [--senha <senha>]\n  superadmin:resetar-2fa --email <e-mail>\n  edital:palmital [--simular | --aplicar | --publicar | --desfazer] [--confirmar]\n  foco:cargo [--revisoes | --desfazer] [--confirmar]\n  autorais:importar <pasta> [--concurso <slug>] [--confirmar]',
     );
     process.exitCode = comando ? 1 : 0;
   }
