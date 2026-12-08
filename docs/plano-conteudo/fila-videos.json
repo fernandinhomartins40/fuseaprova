@@ -128,8 +128,10 @@
   "area": "Operacional",
   "cargos": "9: Agente Coletor de Resíduos, Eletricista, Fiscal de Obras, Lavador de Veículos, Mecânico de Máquinas Pesadas…",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-601 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "epi-epc-prevencao-acidentes",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 13,
@@ -172,8 +174,10 @@
   "area": "Geral",
   "cargos": "todos",
   "alunos": 26,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-602 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "estatuto-servidores",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 17,
@@ -194,8 +198,10 @@
   "area": "Saúde",
   "cargos": "5: ACE, ACS, Agente Sanitário, Enfermeiro",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-201 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "vigilancia-saude-saneamento",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 19,
@@ -249,8 +255,10 @@
   "area": "Gestão pública",
   "cargos": "15: ACS, Agente Coletor de Resíduos, Atendente de Farmácia, Aux. Adm., Lavador de Veículos…",
   "alunos": 8,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-401 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "comunicacao-interpessoal-nas-organizacoes",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 24,
@@ -282,8 +290,10 @@
   "area": "Educação",
   "cargos": "3: Fiscal de Obras, Professor, Profissional em TI",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-603 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "nocoes-informatica",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 27,
@@ -348,8 +358,10 @@
   "area": "Operacional",
   "cargos": "8: ACS, Agente Coletor de Resíduos, Lavador de Veículos, Motorista, Operador de Máquinas…",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-604 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "conceitos-basicos-primeiros-socorros",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 33,
@@ -370,8 +382,10 @@
   "area": "Gestão pública",
   "cargos": "11: Aux. Adm., Educador Social, Profissional em TI, Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-402 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "hardware-software",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 35,
@@ -403,8 +417,10 @@
   "area": "Gestão pública",
   "cargos": "10: Aux. Adm., Fiscal de Obras, Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-403 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "caracteristicas-ato-administrativo",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 38,
@@ -425,8 +441,10 @@
   "area": "Educação",
   "cargos": "10: Professor, Profissional em TI, Téc. Controle",
   "alunos": 12,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-605 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "seguranca-informacao",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 40,
@@ -480,8 +498,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-606 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "planejamento-avaliacao-relacao-mao-dupla",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 45,
@@ -491,8 +511,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-607 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "tipos-planejamento-educacao",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 46,
@@ -513,8 +535,10 @@
   "area": "Gestão pública",
   "cargos": "12: Agente Coletor de Resíduos, Aux. Adm., Téc. Controle, Vigia",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-404 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "posturas-adequadas-inadequadas-atendimento",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 48,
@@ -524,8 +548,10 @@
   "area": "Gestão pública",
   "cargos": "10: Aux. Adm., Jornalista, Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-405 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "nova-lei-geral-licitacoes-contratos",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 49,
@@ -535,8 +561,10 @@
   "area": "Gestão pública",
   "cargos": "11: ACS, Arquiteto Urbanista, Aux. Adm., Téc. Controle",
   "alunos": 7,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-406 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "que-tcp-ip",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 50,
@@ -546,8 +574,10 @@
   "area": "Operacional",
   "cargos": "13: Agente Coletor de Resíduos, Aux. Adm., Lavador de Veículos, Téc. Controle, Vigia",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-608 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "convivencia-postura-profissional",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 51,
@@ -557,8 +587,10 @@
   "area": "Saúde",
   "cargos": "8: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra…",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-202 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "glasgow-tres-respostas",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 52,
@@ -590,8 +622,10 @@
   "area": "Gestão pública",
   "cargos": "13: Agente Coletor de Resíduos, Aux. Adm., Lavador de Veículos, Téc. Controle, Vigia",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-407 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "posturas-eticas-servidor-publico",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 55,
@@ -612,8 +646,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-609 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "diretrizes-pne-leitura-atenta",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 57,
@@ -656,8 +692,10 @@
   "area": "Gestão pública",
   "cargos": "10: Aux. Adm., Professor, Téc. Controle",
   "alunos": 13,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-408 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "word-excel-atalhos-recursos",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 61,
@@ -667,8 +705,10 @@
   "area": "Operacional",
   "cargos": "7: Agente Coletor de Resíduos, Fiscal de Obras, Lavador de Veículos, Mecânico de Máquinas Pesadas, Pedreiro…",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-610 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "seguranca-trabalho-nrs",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 62,
@@ -689,8 +729,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-611 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "alfabetizacao-letramento-como-processo-amplo",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 64,
@@ -700,8 +742,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-612 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "brincar-educacao-infantil",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 65,
@@ -722,8 +766,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-409 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "como-funciona-recebimento-materiais",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 67,
@@ -733,8 +779,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-410 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "administracao-estrutura-estrategia-cultura",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 68,
@@ -744,8 +792,10 @@
   "area": "Educação",
   "cargos": "2: Educador Social, Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-613 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "que-escola-comunica-ao-conselho",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 69,
@@ -755,8 +805,10 @@
   "area": "Saúde",
   "cargos": "11: ACS, Aux. Adm., Profissional em TI, Téc. Controle",
   "alunos": 7,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-203 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "navegadores-outros-servicos-internet",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 70,
@@ -766,8 +818,10 @@
   "area": "Social",
   "cargos": "3: Assistente Social, Educador Social, Professor",
   "alunos": 10,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-614 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "qual-objeto-estudo-didatica",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 71,
@@ -777,8 +831,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-615 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "niveis-etapas-modalidades-educacao",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 72,
@@ -788,8 +844,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-616 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "diretrizes-curriculares-nacionais-educacao-basica",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 73,
@@ -799,8 +857,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-617 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "areas-conhecimento-ensino-fundamental",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 74,
@@ -832,8 +892,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-411 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "posturas-que-melhoram-relacionamento",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 77,
@@ -843,8 +905,10 @@
   "area": "Saúde",
   "cargos": "2: Professor, Psicólogo",
   "alunos": 10,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-204 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "estagios-piaget",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 78,
@@ -876,8 +940,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-618 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "eixos-estruturantes-educacao-infantil-dcnei",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 81,
@@ -887,8 +953,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-619 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "funcao-social-escola-diversidade",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 82,
@@ -898,8 +966,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-412 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "caracteristicas-redacao-oficial",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 83,
@@ -909,8 +979,10 @@
   "area": "Saúde",
   "cargos": "8: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra…",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-205 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "prodromos-parto-puerperio",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 84,
@@ -931,8 +1003,10 @@
   "area": "Saúde",
   "cargos": "5: ACS, Enfermeiro, Odontólogo, Técnico de Enfermagem",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-206 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "sus-principios-lei-8080",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 86,
@@ -953,8 +1027,10 @@
   "area": "Saúde",
   "cargos": "7: ACS, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra…",
   "alunos": 6,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-207 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "ganho-peso-gestacao-imc",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 88,
@@ -964,8 +1040,10 @@
   "area": "Saúde",
   "cargos": "4: ACS, Enfermeiro, Técnico de Enfermagem",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-208 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "sono-seguro-afogamento-crianca",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 89,
@@ -975,8 +1053,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-413 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "fases-basicas-gestao-documentos",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 90,
@@ -986,8 +1066,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-414 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "programas-microsoft-office",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 91,
@@ -997,8 +1079,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-415 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "redacao-oficial-tratamento-atos",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 92,
@@ -1008,8 +1092,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-416 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "orcamento-publico-creditos-adicionais",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 93,
@@ -1019,8 +1105,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-620 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "fases-historia-educacao-brasileira",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 94,
@@ -1030,8 +1118,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-621 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "pedagogia-autonomia-paulo-freire",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 95,
@@ -1041,8 +1131,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-622 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "definicao-ppp-atencao-aos-detalhes",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 96,
@@ -1052,8 +1144,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-623 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "didatica-pratica-docente",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 97,
@@ -1063,8 +1157,10 @@
   "area": "Gestão pública",
   "cargos": "10: Aux. Adm., Educador Social, Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-417 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "deveres-proibicoes-servidor-publico",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 98,
@@ -1085,8 +1181,10 @@
   "area": "Gestão pública",
   "cargos": "9: Fiscal de Tributos, Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-418 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "simples-nacional-regras",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 100,
@@ -1096,8 +1194,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-419 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "contratos-administrativos-lei-14-133",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 101,
@@ -1107,8 +1207,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-624 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "projeto-politico-pedagogico",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 102,
@@ -1118,8 +1220,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-625 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "lingua-inglesa-gramatica-ensino",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 103,
@@ -1129,8 +1233,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-626 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "onde-guardar-produtos-limpeza",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 104,
@@ -1140,8 +1246,10 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-627 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "tipos-violencia-contra-criancas",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 105,
@@ -1151,8 +1259,10 @@
   "area": "Saúde",
   "cargos": "8: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra…",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-209 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "ist-virus-bacterias",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 106,
@@ -1162,8 +1272,10 @@
   "area": "Saúde",
   "cargos": "4: Enfermeiro, Psicólogo, Técnico de Enfermagem",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-210 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "lei-10216-direitos",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 107,
@@ -1173,8 +1285,10 @@
   "area": "Saúde",
   "cargos": "3: ACE, ACS, Agente Sanitário",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-211 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "modelos-saude-doenca",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 108,
@@ -1184,8 +1298,10 @@
   "area": "Social",
   "cargos": "2: Educador Social, Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-628 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "papel-bncc-nas-escolas",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 109,
@@ -1195,8 +1311,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-420 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "funcoes-arquivo",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 110,
@@ -1206,8 +1324,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-421 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "correspondencia-comercial-caracteristicas",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 111,
@@ -1217,8 +1337,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-422 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "extincao-atos-administrativos",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 112,
@@ -1228,8 +1350,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-423 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "servidores-publicos-estabilidade-estatuto",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 113,
@@ -1261,8 +1385,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-424 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "pagamento-parcela-efeito-ativo-passivo",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 116,
@@ -1272,8 +1398,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-425 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "lei-responsabilidade-fiscal",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 117,
@@ -1283,8 +1411,10 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-212 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "lesao-por-pressao",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 118,
@@ -1294,8 +1424,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-629 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "eca-e-leis-da-infancia",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 119,
@@ -1305,8 +1437,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-630 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "dever-estado-com-educacao-ldb",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 120,
@@ -1316,8 +1450,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-631 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "ldb-incumbencias-gestao-formacao",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 121,
@@ -1327,8 +1463,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-632 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "pioneiros-danca-moderna",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 122,
@@ -1338,8 +1476,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-633 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "historia-danca-corte-contemporanea",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 123,
@@ -1349,8 +1489,10 @@
   "area": "Gestão pública",
   "cargos": "10: Aux. Adm., Fiscal de Obras, Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-426 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "principios-art-37-termos-inventados",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 124,
@@ -1360,8 +1502,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-427 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "ppa-ldo-loa-qual-lei",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 125,
@@ -1371,8 +1515,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-428 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "principios-arquivologia",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 126,
@@ -1382,8 +1528,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-634 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "doutrina-protecao-integral",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 127,
@@ -1393,8 +1541,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-635 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "padrao-cores-recipientes-lixo",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 128,
@@ -1404,8 +1554,10 @@
   "area": "Gestão pública",
   "cargos": "11: Aux. Adm., Téc. Controle, Vigia",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-429 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "postura-profissional-atendimento",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 129,
@@ -1415,8 +1567,10 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-636 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "competencias-gerais-bncc",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 130,
@@ -1426,8 +1580,10 @@
   "area": "Saúde",
   "cargos": "3: ACE, ACS, Agente Sanitário",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-213 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "pnps-principios",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 131,
@@ -1437,8 +1593,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-430 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "quando-despesa-orcamentaria-tambem-patrimonial",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 132,
@@ -1448,8 +1606,10 @@
   "area": "Saúde",
   "cargos": "4: ACS, Enfermeiro, Técnico de Enfermagem",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-214 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "agente-de-cada-doenca",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 133,
@@ -1459,8 +1619,10 @@
   "area": "Gestão pública",
   "cargos": "9: Fiscal de Tributos, Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-431 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "tipos-amostragem-auditoria",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 134,
@@ -1470,8 +1632,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-432 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "objetivos-processo-licitatorio",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 135,
@@ -1481,8 +1645,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-433 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "gestao-pessoas",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 136,
@@ -1492,8 +1658,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-434 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "contratos-equilibrio-garantias",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 137,
@@ -1514,8 +1682,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-215 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "alimentacao-recem-nascido-lactente",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 139,
@@ -1525,8 +1695,10 @@
   "area": "Saúde",
   "cargos": "7: ACE, Agente Sanitário, Médico CG, Médico Ginecologista, Médico Neuropediatra…",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-216 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "febre-amarela-ciclos",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 140,
@@ -1547,8 +1719,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-637 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "que-psicologia-educacao",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 142,
@@ -1558,8 +1732,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-638 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "gestao-democratica-participacao-comunidade",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 143,
@@ -1569,8 +1745,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-639 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "como-se-classificam-tendencias-pedagogicas",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 144,
@@ -1580,8 +1758,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-640 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "documentos-educacao-quem-quem",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 145,
@@ -1591,8 +1771,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-641 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "divulgacao-trabalho-pedagogico",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 146,
@@ -1602,8 +1784,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-642 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "principios-orientadores-referencial-curricular-parana",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 147,
@@ -1613,8 +1797,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-643 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "escola-cidadania-democracia",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 148,
@@ -1624,8 +1810,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-644 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "referencial-curricular-parana",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 149,
@@ -1635,8 +1823,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-645 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "direito-educacao-eca",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 150,
@@ -1646,8 +1836,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-646 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "gramatica-espanhola-pontos-frequentes",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 151,
@@ -1657,8 +1849,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-647 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "ensino-espanhol-teorias",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 152,
@@ -1668,8 +1862,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-648 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "higiene-pessoal",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 153,
@@ -1679,8 +1875,10 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-649 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "atalhos-edicao-word",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 154,
@@ -1690,8 +1888,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-435 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "contas-credoras-passivo-pl-receitas",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 155,
@@ -1701,8 +1901,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-436 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "adiantamento-servidor-enfoque-patrimonial",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 156,
@@ -1712,8 +1914,10 @@
   "area": "Operacional",
   "cargos": "10: Aux. Adm., Motorista, Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-650 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "primeiros-socorros-avaliacao-condutas",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 157,
@@ -1723,8 +1927,10 @@
   "area": "Gestão pública",
   "cargos": "10: Aux. Adm., Educador Social, Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-437 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "internet-seguranca-backup",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 158,
@@ -1745,8 +1951,10 @@
   "area": "Operacional",
   "cargos": "6: ACS, Agente Coletor de Resíduos, Lavador de Veículos, Motorista, Vigia",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-651 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "logica-programacao",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 160,
@@ -1756,8 +1964,10 @@
   "area": "Saúde",
   "cargos": "4: ACS, Enfermeiro, Técnico de Enfermagem",
   "alunos": 5,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-217 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "fases-vida-reprodutiva-mulher",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 161,
@@ -1767,8 +1977,10 @@
   "area": "Saúde",
   "cargos": "3: ACS, Enfermeiro",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-218 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "atributos-atencao-primaria",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 162,
@@ -1778,8 +1990,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-438 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "classificacao-decimal-bibliotecas",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 163,
@@ -1789,8 +2003,10 @@
   "area": "Gestão pública",
   "cargos": "9: Fiscal de Tributos, Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-439 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "procedimentos-para-obter-evidencia-auditoria",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 164,
@@ -1800,8 +2016,10 @@
   "area": "Gestão pública",
   "cargos": "9: Fiscal de Tributos, Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-440 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "receita-servico-com-imposto-retido",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 165,
@@ -1811,8 +2029,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-441 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "formatacao-documentos-padrao-oficio",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 166,
@@ -1822,8 +2042,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-442 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "vantagens-trabalho-equipe",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 167,
@@ -1833,8 +2055,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-443 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "servidores-publicos-regimes-investidura-posse",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 168,
@@ -1844,8 +2068,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-444 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "sindicancia-processo-administrativo-disciplinar",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 169,
@@ -1855,8 +2081,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-445 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "codigo-etica-regras-deontologicas",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 170,
@@ -1866,8 +2094,10 @@
   "area": "Educação",
   "cargos": "2: Professor, Profissional em TI",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-652 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "educacao-saude-trabalho-intersetorial",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 171,
@@ -1877,8 +2107,10 @@
   "area": "Saúde",
   "cargos": "5: ACS, Agente Sanitário, Enfermeiro, Farmacêutico",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-219 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "constituicao-196-198",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 172,
@@ -1888,8 +2120,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-446 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "operacao-credito-por-antecipacao-receita",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 173,
@@ -1899,8 +2133,10 @@
   "area": "Saúde",
   "cargos": "4: ACD, Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-220 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "vacinas-virus-ou-bacteria",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 174,
@@ -1910,8 +2146,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-653 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "bncc-competencias-organizacao",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 175,
@@ -1921,8 +2159,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-654 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "tempos-modos-verbais-espanhol",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 176,
@@ -1932,8 +2172,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-655 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "tipos-choque-suas-causas",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 177,
@@ -1943,8 +2185,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-221 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "diarreia-desidratacao-planos",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 178,
@@ -1954,8 +2198,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-222 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "gota-pseudogota",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 179,
@@ -1965,8 +2211,10 @@
   "area": "Saúde",
   "cargos": "5: ACE, Agente Sanitário, Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-223 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "sistemas-informacao-sus",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 180,
@@ -1976,8 +2224,10 @@
   "area": "Gestão pública",
   "cargos": "10: Aux. Adm., Profissional em TI, Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-447 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "componentes-computador-perifericos",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 181,
@@ -1987,8 +2237,10 @@
   "area": "Saúde",
   "cargos": "6: Farmacêutico, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-224 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "leis-do-sus-8080-8142-7508",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 182,
@@ -2009,8 +2261,10 @@
   "area": "Saúde",
   "cargos": "7: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-225 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "ondas-eletrocardiograma",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 184,
@@ -2020,8 +2274,10 @@
   "area": "Saúde",
   "cargos": "7: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-226 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "rastreamento-cancer-mama",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 185,
@@ -2031,8 +2287,10 @@
   "area": "Saúde",
   "cargos": "7: Farmacêutico, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra…",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-227 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "farmacocinetica-parametros",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 186,
@@ -2042,8 +2300,10 @@
   "area": "Saúde",
   "cargos": "5: ACE, ACS, Agente Sanitário, Enfermeiro",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-228 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "verminoses-nomes-populares",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 187,
@@ -2053,8 +2313,10 @@
   "area": "Operacional",
   "cargos": "2: ACS, Motorista",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-656 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "autonomia-docente-com-fundamento",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 188,
@@ -2064,8 +2326,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-448 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "locais-guarda-materiais",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 189,
@@ -2075,8 +2339,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-449 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "arquivo-conceito-finalidade-funcao",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 190,
@@ -2086,8 +2352,10 @@
   "area": "Saúde",
   "cargos": "4: Enfermeiro, Psicólogo, Técnico de Enfermagem",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-229 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "modalidades-caps",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 191,
@@ -2097,8 +2365,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-230 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "anemia-doenca-cronica-ferro",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 192,
@@ -2108,8 +2378,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-231 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "retocolite-x-crohn",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 193,
@@ -2119,8 +2391,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-450 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "saldo-provisao-ferias",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 194,
@@ -2130,8 +2404,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-451 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "custo-medio-saida-estoque",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 195,
@@ -2141,8 +2417,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-452 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "demonstracao-variacoes-patrimoniais",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 196,
@@ -2152,8 +2430,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-453 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "contratacao-direta-dispensa-inexigibilidade",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 197,
@@ -2163,8 +2443,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-454 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "modalidade-para-bens-servicos-comuns",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 198,
@@ -2174,8 +2456,10 @@
   "area": "Saúde",
   "cargos": "3: ACS, Atendente de Farmácia, Farmacêutico",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-232 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "farmaceutico-responsavel-tecnico",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 199,
@@ -2185,8 +2469,10 @@
   "area": "Saúde",
   "cargos": "3: ACS, Agente Coletor de Resíduos, Atendente de Farmácia",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-233 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "residuos-servicos-saude-grupos",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 200,
@@ -2196,8 +2482,10 @@
   "area": "Saúde",
   "cargos": "3: ACS, Atendente de Farmácia, Técnico de Enfermagem",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-234 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "generico-similar-referencia",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 201,
@@ -2207,8 +2495,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-657 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "espacos-nao-escolares-atuacao-pedagogo",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 202,
@@ -2218,8 +2508,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-658 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "tendencias-pedagogicas-que-cada-uma",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 203,
@@ -2229,8 +2521,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-659 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "altas-habilidades-ou-superdotacao",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 204,
@@ -2240,8 +2534,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-660 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "conceito-amplo-educacao-ldb",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 205,
@@ -2251,8 +2547,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-661 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "leis-documentos-educacao-brasileira",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 206,
@@ -2262,8 +2560,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-662 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "banco-dados-sql",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 207,
@@ -2273,8 +2573,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-663 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "bncc-curriculos",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 208,
@@ -2284,8 +2586,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-664 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "ingles-modais-classes-palavras-voz",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 209,
@@ -2295,8 +2599,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-665 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "ldb-pontos-chave",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 210,
@@ -2306,8 +2612,10 @@
   "area": "Educação",
   "cargos": "1: Professor",
   "alunos": 9,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-666 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "como-conferir-vertical-horizontal-angulo",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 211,
@@ -2317,8 +2625,10 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-235 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "vias-administracao-vacinas",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 212,
@@ -2328,8 +2638,10 @@
   "area": "Gestão pública",
   "cargos": "9: Fiscal de Obras, Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-455 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "concessao-permissao-servico-publico",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 213,
@@ -2339,8 +2651,10 @@
   "area": "Saúde",
   "cargos": "7: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-236 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "siglas-ist-hiv-hpv",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 214,
@@ -2350,8 +2664,10 @@
   "area": "Saúde",
   "cargos": "7: Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-237 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "vacinas-na-gestacao",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 215,
@@ -2361,8 +2677,10 @@
   "area": "Saúde",
   "cargos": "3: ACD, ACS, Atendente de Farmácia",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-238 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "limpeza-desinfeccao-esterilizacao",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 216,
@@ -2372,8 +2690,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-239 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "dislipidemia-sinais-causas",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 217,
@@ -2383,8 +2703,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-240 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "pancreatite-aguda",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 218,
@@ -2394,8 +2716,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-241 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "cetoacidose-diabetica",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 219,
@@ -2405,8 +2729,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-456 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "excelencia-nos-servicos-publicos",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 220,
@@ -2416,8 +2742,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-457 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "licenca-funcionamento-outros-documentos-publicos",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 221,
@@ -2427,8 +2755,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-458 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "caracteristicas-contrato-administrativo",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 222,
@@ -2438,8 +2768,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-459 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "modelos-nuvem-publica-privada-hibrida",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 223,
@@ -2449,8 +2781,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-460 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "filosofos-gregos-que-sistematizaram-etica",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 224,
@@ -2460,8 +2794,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-461 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "principios-codigos-etica-servidores",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 225,
@@ -2471,8 +2807,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-462 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "pecados-atendimento-publico",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 226,
@@ -2482,8 +2820,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-463 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "genero-documentos",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 227,
@@ -2493,8 +2833,10 @@
   "area": "Gestão pública",
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-464 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "planejamento-decisao-nas-organizacoes",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 228,
@@ -2504,8 +2846,10 @@
   "area": "Obras/ambiente",
   "cargos": "5: Agente Coletor de Resíduos, Lavador de Veículos, Pedreiro, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-667 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "ingredientes-concreto",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 229,
@@ -2515,8 +2859,10 @@
   "area": "Obras/ambiente",
   "cargos": "5: Agente Coletor de Resíduos, Lavador de Veículos, Pedreiro, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-668 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "adornos-objetos-manipulacao-alimentos",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 230,
@@ -2526,8 +2872,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-465 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "correcao-lancamento-errado-depreciacao",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 231,
@@ -2537,8 +2885,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-466 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "principios-orcamento-publico",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 232,
@@ -2548,8 +2898,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-467 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "bens-publicos-classificacao-regime-juridico",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 233,
@@ -2559,8 +2911,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-468 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "regras-lrf-sobre-receita-credito",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 234,
@@ -2570,8 +2924,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-469 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "estatuto-provimento-nacionalidade-cargo-publico",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 235,
@@ -2581,8 +2937,10 @@
   "area": "Saúde",
   "cargos": "6: Farmacêutico, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-242 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "mecanismos-anti-hipertensivos",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 236,
@@ -2592,8 +2950,10 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-243 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "sinais-vitais-unidades",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 237,
@@ -2603,8 +2963,10 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-244 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "sufixos-terminologia-saude",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 238,
@@ -2625,8 +2987,10 @@
   "area": "Saúde",
   "cargos": "3: ACS, Atendente de Farmácia, Farmacêutico",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-245 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "funcoes-farmacia-hospitalar",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 240,
@@ -2636,8 +3000,10 @@
   "area": "Saúde",
   "cargos": "3: ACS, Atendente de Farmácia, Farmacêutico",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-246 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "portaria-344-listas-receitas",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 241,
@@ -2647,8 +3013,10 @@
   "area": "Saúde",
   "cargos": "2: ACS, Atendente de Farmácia",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-247 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "armazenamento-medicamentos",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 242,
@@ -2658,8 +3026,10 @@
   "area": "Saúde",
   "cargos": "2: ACS, Atendente de Farmácia",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-248 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "nr-32-servicos-saude",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 243,
@@ -2669,8 +3039,10 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-669 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "que-previne-chule",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 244,
@@ -2680,8 +3052,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-249 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "colica-renal-obstrucao",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 245,
@@ -2691,8 +3065,10 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-250 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "termos-feridas",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 246,
@@ -2702,8 +3078,10 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-251 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "rastreamento-colo-utero-hpv",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 247,
@@ -2713,8 +3091,10 @@
   "area": "Saúde",
   "cargos": "1: ACS",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-252 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "acs-familia-cadastro",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 248,
@@ -2724,8 +3104,10 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-670 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "produtos-limpeza-pelo-nome-comercial",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 249,
@@ -2735,8 +3117,10 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-671 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "normas-tecnicas-npt-nho-nbr",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 250,
@@ -2746,8 +3130,10 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-672 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "separacao-descarte-residuos",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 251,
@@ -2757,8 +3143,10 @@
   "area": "Saúde",
   "cargos": "6: ACD, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-253 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "hepatites-virais-abcde",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 252,
@@ -2779,8 +3167,10 @@
   "area": "Saúde",
   "cargos": "4: Enfermeiro, Nutricionista, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-254 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "codigo-etica-o-que-regula",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 254,
@@ -2801,8 +3191,10 @@
   "area": "Saúde",
   "cargos": "3: Agente Sanitário, Enfermeiro",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-255 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "snvs-tres-esferas",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 256,
@@ -2812,8 +3204,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-470 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "componentes-risco-auditoria",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 257,
@@ -2823,8 +3217,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-471 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "principios-que-regem-licitacoes-publicas",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 258,
@@ -2834,8 +3230,10 @@
   "area": "Gestão pública",
   "cargos": "8: Téc. Controle",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-472 (11)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "receita-orcamentaria-corrente-capital",
+  "arquivo_roteiro": "11"
  },
  {
   "n": 259,
@@ -2856,8 +3254,10 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-256 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "pnps-diretrizes-temas",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 261,
@@ -2867,8 +3267,10 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-257 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "siab-fichas",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 262,
@@ -2878,8 +3280,10 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-258 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "prefixos-saude",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 263,
@@ -2889,8 +3293,10 @@
   "area": "Saúde",
   "cargos": "4: ACE, Agente Sanitário, Enfermeiro",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-259 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "criterios-notificacao-compulsoria",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 264,
@@ -2900,8 +3306,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-260 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "hipertensao-importancia-causas",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 265,
@@ -2911,8 +3319,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-261 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "rinite-alergica-exames",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 266,
@@ -2922,8 +3332,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-262 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "intestino-irritavel-alarme",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 267,
@@ -2933,8 +3345,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-263 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "prevalencia-transtornos-mentais",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 268,
@@ -2944,8 +3358,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-264 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "depressao-sintomas-termos",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 269,
@@ -2955,8 +3371,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-265 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "sindromes-abstinencia",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 270,
@@ -2966,8 +3384,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-266 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "cefaleias-tonturas",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 271,
@@ -2977,8 +3397,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-267 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "codigo-etica-medica",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 272,
@@ -2988,8 +3410,10 @@
   "area": "Saúde",
   "cargos": "3: ACS, Enfermeiro",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-268 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "anticoncepcao-emergencia",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 273,
@@ -2999,8 +3423,10 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-269 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "glasgow-faixa-pontuacao",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 274,
@@ -3010,8 +3436,10 @@
   "area": "Saúde",
   "cargos": "1: ACS",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-270 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "planejamento-familiar-metodos",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 275,
@@ -3021,8 +3449,10 @@
   "area": "Saúde",
   "cargos": "1: ACS",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-271 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "visita-domiciliar-acs",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 276,
@@ -3032,8 +3462,10 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-673 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "zelador-gari-auxiliar-servicos-gerais",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 277,
@@ -3043,8 +3475,10 @@
   "area": "Operacional",
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-674 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "idade-estatuto-pessoa-idosa",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 278,
@@ -3054,8 +3488,10 @@
   "area": "Social",
   "cargos": "2: Assistente Social, Educador Social",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-675 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "prazo-troca-escova-dentes",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 279,
@@ -3065,8 +3501,10 @@
   "area": "Saúde",
   "cargos": "6: ACD, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-272 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "sifilis-caracteristicas",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 280,
@@ -3076,8 +3514,10 @@
   "area": "Saúde",
   "cargos": "6: Farmacêutico, Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-273 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "mecanismos-antidiabeticos",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 281,
@@ -3109,8 +3549,10 @@
   "area": "Operacional",
   "cargos": "5: Agente Coletor de Resíduos, Lavador de Veículos, Pedreiro, Vigia",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-676 (12)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "compartilhar-itens-higiene",
+  "arquivo_roteiro": "12"
  },
  {
   "n": 284,
@@ -3131,8 +3573,10 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-274 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "camadas-utero-pele",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 286,
@@ -3142,8 +3586,10 @@
   "area": "Saúde",
   "cargos": "3: Agente Sanitário, Psicólogo, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-275 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "siglas-saude-trabalhador",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 287,
@@ -3153,8 +3599,10 @@
   "area": "Saúde",
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-276 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "saude-mulher-politica-rede-alyne",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 288,
@@ -3164,8 +3612,10 @@
   "area": "Saúde",
   "cargos": "3: ACE, Agente Sanitário, Técnico de Enfermagem",
   "alunos": 1,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-277 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "vigilancia-sanitaria-conceito-legal",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 289,
@@ -3175,8 +3625,10 @@
   "area": "Saúde",
   "cargos": "2: ACD, ACS",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-278 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "via-fecal-oral-saneamento",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 290,
@@ -3186,8 +3638,10 @@
   "area": "Saúde",
   "cargos": "2: ACS, Atendente de Farmácia",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-279 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "dispensacao-controlados-balcao",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 291,
