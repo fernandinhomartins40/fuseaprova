@@ -544,7 +544,7 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) de
    - "Na Era Vargas, a partir de 1930, vêm as reformas modernas: o Ministério da Educação e Saúde e, em 1932, o Manifesto dos Pioneiros da Educação Nova, a favor da escola pública, laica e gratuita."
    - _tela:_ **cartão de lei** estilizado "Manifesto dos Pioneiros · 1932".
 4. **ldbs**
-   - "Depois, as leis de diretrizes: 1961, a primeira LDB; 1971, na ditadura, a reforma do ensino técnico; e 1996, a LDB atual, já com a Constituição de 1988."
+   - "Depois, as leis de diretrizes: 1961, a primeira LDB; 1971, na ditadura, a lei do ensino de primeiro e segundo graus, com foco profissionalizante; e 1996, a LDB atual, já com a Constituição de 1988."
    - "Em 2014, o PNE com 20 metas; em 2026, o novo PNE."
    - _tela:_ **linha do tempo** final com 1961, 1971, 1988, 1996, 2014 e 2026.
 5. **pergunta**
@@ -555,3 +555,265 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) de
 
 > 🎯 Questões-alvo: 3286ff9e-d2c2-551b-97cb-af459f5ab11d, 3430b269-c3fc-5c0b-920b-e0e2aaa4d274, 8927c5ce-ff1b-5c5d-8fca-c4ebe2b6907a, bb49e09c-d8e5-5415-ba93-25c3f52f63c8, dbfa7e5a-b14f-5416-b901-e32b335e9b31
 > ⚖️ Lei 4.024/1961, Lei 5.692/1971, Lei 9.394/1996, Lei 13.005/2014 e Lei 15.388/2026 (planalto.gov.br). Apoio: Saviani, História das ideias pedagógicas no Brasil.
+
+---
+
+## VA-621 · Pedagogia da Autonomia: ensinar exige...
+`pedagogia-autonomia-paulo-freire` · Fundamentos da educação · 11 questões · fila n.º 95 · Educação (roxo)
+
+1. **livro**
+   - "Pedagogia da Autonomia é o último livro que Paulo Freire publicou em vida, em 1996. Ele lista os saberes necessários à prática educativa, sempre na forma 'ensinar exige'."
+   - _tela:_ **linha do tempo** de Freire: 1968, Pedagogia do Oprimido → 1996, Pedagogia da Autonomia.
+2. **nao-e-transferir**
+   - "A frase central: ensinar não é transferir conhecimento, mas criar as possibilidades para a sua produção ou construção."
+   - "É a crítica à educação bancária, em que o professor deposita conteúdo no aluno."
+   - _tela:_ **tabela comparativa**: educação bancária (depósito, um fala) × educação dialógica (troca, todos falam).
+3. **saberes**
+   - "Alguns saberes que caem muito: ensinar exige rigor, pesquisa, criticidade, ética e estética, risco e rejeição a qualquer discriminação, respeito à autonomia do educando, alegria e esperança, e saber escutar."
+   - _tela:_ **classificação em caixas**: cartões "ensinar exige..." empilhando um a um.
+4. **politico**
+   - "Para Freire, educar não é neutro: é um ato ético e político. E o professor precisa ser coerente entre o que diz e o que faz."
+   - _tela:_ **cartão** com a frase "a educação é uma forma de intervenção no mundo" destacada.
+5. **anisio**
+   - "Não confunda os autores: Anísio Teixeira foi o grande defensor da escola pública e da democratização do ensino; a epistemologia genética é de Piaget."
+   - _tela:_ **pergunta-relâmpago**: três retratos e três ideias para ligar.
+
+**Resumo:** "Ensinar não é transferir conhecimento" · "Diálogo contra a educação bancária" · "Educar é ato ético e político".
+
+> 🎯 Questões-alvo: 356899e8-a6e0-5e4f-8c57-1f31d8d113c3, 6cc56e4e-ce5f-5d60-bbf6-c876092a4b77, b3925585-4f84-52ab-9b3d-d58e53ed34c8, 4ffa04ab-9aac-5bb6-a4f4-90c0fab93fb3, 9295e220-962d-560b-b38b-8218240fc259
+> ⚖️ Obra: Paulo Freire, Pedagogia da Autonomia: saberes necessários à prática educativa (Paz e Terra, 1996). Sem norma. Citar só frases curtas e consagradas.
+
+---
+
+## VA-622 · PPP: o que cada palavra quer dizer
+`definicao-ppp-atencao-aos-detalhes` · Gestão escolar e PPP · 11 questões · fila n.º 96 · Educação (roxo)
+
+1. **tres-palavras**
+   - "Projeto político-pedagógico. Cada palavra tem um sentido."
+   - "Projeto: lançar adiante, planejar o futuro da escola. Político: o compromisso com a formação do cidadão e com a sociedade. Pedagógico: as ações educativas que tornam isso real."
+   - _tela:_ **classificação em caixas**: três caixas, "projeto", "político", "pedagógico", abrindo uma por vez.
+2. **identidade**
+   - "Para Ilma Veiga, o PPP é a identidade da escola. Tem como ponto de partida e de chegada a prática social."
+   - _tela:_ **fluxograma** em círculo: prática social → PPP → ação da escola → prática social.
+3. **conteudo**
+   - "Ele define princípios pedagógicos e administrativos, a proposta curricular, as metas e as formas de avaliação. Não é o plano de cada aula."
+   - _tela:_ **tabela comparativa**: "está no PPP" × "fica no plano de aula".
+4. **detalhes**
+   - "Os detalhes que derrubam: o PPP é coletivo, e não só do diretor; é público, aberto à comunidade; e é dinâmico, revisto com o tempo."
+   - _tela:_ **pergunta-relâmpago** com três afirmações "só do diretor", "secreto", "fixo" sendo riscadas.
+
+**Resumo:** "Projeto, político, pedagógico" · "Identidade da escola" · "Coletivo, público e dinâmico".
+
+> 🎯 Questões-alvo: 74c1be51-b6db-5844-9da7-244e68a50d5f, d2d2a75e-f30d-5863-8a40-d52b72046015, e9237880-7697-5399-8b3d-7b9e164a7cda, 0bca59dd-2613-5b1a-997d-4e6c65419352, bec279a9-5f41-52f8-9962-9f6f3008d2bb
+> ⚖️ LDB, arts. 12, I, 13, I, e 14, I (planalto.gov.br). Autora: Ilma Passos Alencastro Veiga, Projeto político-pedagógico da escola: uma construção possível.
+
+---
+
+## VA-623 · Didática e prática docente: a práxis
+`didatica-pratica-docente` · Didática e avaliação · 10 questões · fila n.º 101 · Educação (roxo)
+
+1. **antes-e-agora**
+   - "Durante muito tempo, a Didática foi vista como um conjunto de técnicas para transmitir conteúdo. Hoje ela é um campo de reflexão sobre ensino, aprendizagem, cultura e sociedade."
+   - _tela:_ **linha do tempo**: "técnica de transmitir" → "reflexão sobre o ensino".
+2. **praxis**
+   - "A prática docente junta teoria e prática numa relação que se chama práxis: agir, refletir sobre o que fez e agir melhor."
+   - _tela:_ **fluxograma** em espiral: teoria → prática → reflexão → nova prática.
+3. **mediacao**
+   - "O professor é mediador: liga o aluno ao conhecimento, considerando o contexto social e cultural da turma. A diversidade da sala não é obstáculo, é ponto de partida."
+   - _tela:_ **pirâmide** invertida: contexto da turma na base, mediação no meio, aprendizagem no topo.
+4. **planejamento-vivo**
+   - "Por isso o planejamento é flexível, coletivo e revisto com frequência, conforme a turma aprende. Não é só papel: é um processo contínuo."
+   - _tela:_ **tabela comparativa**: plano rígido ✗ × plano flexível ✓.
+5. **pergunta**
+   - "Pergunta-relâmpago: a prática de ensino acontece só no estágio? Não: ela é todo o trabalho do professor."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Didática: reflexão, não só técnica" · "Práxis: teoria e prática juntas" · "Professor mediador" · "Plano flexível".
+
+> 🎯 Questões-alvo: b14823ef-b58e-54e2-beed-8a7cae5b7a6d, beac4020-f467-5ad6-ab18-dd39ef0037a0, bfc22ef4-fa7a-5a7b-9108-12692ddc358f, d86cbbf0-f80a-5bdd-9a9b-499a74375188, edc71048-f87d-5d27-8d8d-3ea06bc6adba
+> ⚖️ Tema teórico, sem norma. Autores: Libâneo (Didática), Pimenta (Saberes pedagógicos e atividade docente).
+
+---
+
+## VA-624 · PPP: como se constrói e como se muda
+`projeto-politico-pedagogico` · Gestão escolar e PPP · 10 questões · fila n.º 102 · Educação (roxo)
+
+1. **quem**
+   - "O PPP é construído coletivamente: gestores, professores, funcionários, estudantes, famílias e comunidade."
+   - "A LDB garante a participação dos profissionais na elaboração do projeto pedagógico e da comunidade nos conselhos escolares."
+   - _tela:_ **mapa** da comunidade escolar, com pessoas se ligando a um documento no centro.
+2. **etapas**
+   - "Na prática, ele costuma ter três partes: o diagnóstico, que é a realidade da escola; o marco conceitual, que diz que escola e que sociedade se quer; e o plano de ação, com metas e responsáveis."
+   - _tela:_ **fluxograma**: diagnóstico → marco conceitual → plano de ação.
+3. **gestao-democratica**
+   - "Um PPP só legitima a gestão democrática se for feito em conjunto e se orientar de verdade o dia a dia. Documento de gaveta não é PPP."
+   - _tela:_ **classificação em caixas**: "orienta a prática" ✓ × "só cumpre exigência" ✗.
+4. **mudar**
+   - "E se alguém quer mudar o PPP? Leva a proposta ao coletivo, na revisão. Não é decisão de uma pessoa só, nem um adendo sem discussão."
+   - _tela:_ **linha do tempo** do ano letivo com o marco "revisão coletiva".
+5. **pergunta**
+   - "Pergunta-relâmpago: consultoria externa pode escrever o PPP sozinha? Não: ele nasce da própria comunidade."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Construção coletiva" · "Diagnóstico, conceito, ação" · "Muda no coletivo".
+
+> 🎯 Questões-alvo: 74d33aa3-6232-5195-80f5-29cad12def76, 6748bb1e-ea2b-5a26-b7ce-ad40d9016d5f, 0d8cb8ef-5fb0-5cea-bfdc-2dd6b3cfe3ed, 474769fd-5d11-5182-8c70-0132e54fbd53, 071787ff-7809-5b23-8173-0f552c08f286
+> ⚖️ LDB, art. 14, I e II (redação da Lei 14.644/2023, conselhos escolares). Fonte: planalto.gov.br. Apoio: Veiga; Vasconcellos (marcos do projeto).
+
+---
+
+## VA-625 · Inglês para professor: métodos, cognatos e condicionais
+`lingua-inglesa-gramatica-ensino` · Língua inglesa · 10 questões · fila n.º 103 · Educação (roxo)
+
+1. **metodos**
+   - "Os métodos de ensino de inglês mudaram com o tempo. Gramática e tradução: ler, traduzir e decorar regras."
+   - "Audiolingual, dos anos 40 e 50: base no behaviorismo, com repetição e formação de hábitos. Comunicativo: usar a língua para negociar sentido em situações reais."
+   - _tela:_ **linha do tempo**: gramática-tradução → método direto → audiolingual → abordagem comunicativa.
+2. **cognatos**
+   - "Cognatos verdadeiros se parecem e têm o mesmo sentido, como intention, passion e coordinate."
+   - "Falsos cognatos enganam: actually é 'na verdade', pretend é 'fingir', library é 'biblioteca'."
+   - _tela:_ **tabela comparativa**: verdadeiros ✓ × falsos ✗, com a tradução certa embaixo.
+3. **futuro**
+   - "Três futuros: going to, para plano já decidido; will, para previsão; e will be com ing, o future continuous, para ação em andamento num momento futuro."
+   - _tela:_ **linha do tempo** com "now" e três marcas no futuro.
+4. **condicionais**
+   - "Condicionais. Primeira: if mais presente, will. Segunda, hipótese no presente: if mais passado, would."
+   - "Terceira, hipótese no passado, que não aconteceu: if mais had e particípio, would have e particípio."
+   - _tela:_ **classificação em caixas**: três caixas com a fórmula de cada condicional.
+
+**Resumo:** "Audiolingual = behaviorismo" · "Actually = na verdade" · "If + had + particípio = 3ª condicional".
+
+> 🎯 Questões-alvo: 26d6ed4b-af9c-5f69-9ed3-b7de4a4aa92d, 09942bd4-2d42-5b5c-a871-a09249ba9016, 919c6aa9-74fe-5cc5-8830-0ac0e6893c1d, 14cebde7-6a9d-516b-8c7f-1540e69f051d, 4de03cd0-f314-5ba3-8c42-506afc8e3843
+> ⚖️ Conteúdo técnico, sem norma. Apoio: Richards e Rodgers, Approaches and Methods in Language Teaching. Narração dos exemplos em inglês: conferir a pronúncia da voz antes do render.
+
+---
+
+## VA-626 · Onde e como guardar produtos de limpeza
+`onde-guardar-produtos-limpeza` · Limpeza e conservação · 30 questões · fila n.º 104 · Operacional (laranja)
+
+1. **local**
+   - "O depósito de produtos de limpeza tem regras simples. Lugar ventilado, iluminado, sem sol direto e longe de fontes de calor."
+   - _tela:_ **classificação em caixas**: armário com ✓ ventilação, ✓ luz, ✗ sol, ✗ fogão.
+2. **acesso**
+   - "Acesso restrito: armário com fecho, fora do alcance de crianças e de animais. E nunca junto com alimentos."
+   - _tela:_ **tabela comparativa**: "pode" × "não pode", com cadeado e prato riscado.
+3. **embalagem**
+   - "Cada produto fica na embalagem original, fechada e com rótulo. Nunca passe para garrafa de refrigerante: alguém pode beber."
+   - _tela:_ **pergunta-relâmpago**: garrafa de refrigerante com líquido, sinal de perigo piscando.
+4. **mistura**
+   - "Não misture produtos. Cloro com amoníaco ou com ácido solta gás tóxico. Produtos fortes se usam com o lugar arejado."
+   - _tela:_ **fluxograma**: cloro + outro produto → nuvem tóxica → ✗.
+5. **diluir**
+   - "E leia o rótulo antes de diluir: detergente, sabão líquido e desinfetante costumam ir na água; cera pastosa, não."
+   - _tela:_ **contador**: medida do rótulo na tampa e no balde.
+
+**Resumo:** "Ventilado, iluminado, sem sol e sem calor" · "Fechado e longe de crianças e alimentos" · "Embalagem original" · "Não misturar".
+
+> 🎯 Questões-alvo: 0e1fdd11-5cfd-578f-9319-16d25ac7b860, ee062c76-4c9d-5cc3-817d-17bd524fd47d, f36659aa-a2d0-582a-986b-758f3245be2b, fb58bf2f-a91e-5a1d-8921-be2a68554f8b, fd788954-5695-5334-814b-804f67013c04
+> ⚖️ Orientações da Anvisa sobre saneantes (gov.br/anvisa, "uso seguro de produtos saneantes"). Sem norma paga.
+
+---
+
+## VA-627 · Os tipos de violência contra crianças e adolescentes
+`tipos-violencia-contra-criancas` · Estatuto da Criança e do Adolescente (ECA) · 9 questões · fila n.º 108 · Social (rosa)
+
+1. **lei**
+   - "A Lei 13.431, de 2017, organiza as formas de violência contra crianças e adolescentes e cria a escuta protegida."
+   - _tela:_ **cartão de lei** "Lei 13.431/2017 · art. 4º".
+2. **fisica-psicologica**
+   - "Física: ofende o corpo ou a saúde. Psicológica: humilhar, xingar, ameaçar, rejeitar, isolar; inclui o bullying e a alienação parental."
+   - _tela:_ **classificação em caixas**: duas caixas com exemplos caindo.
+3. **sexual**
+   - "Sexual tem três formas. Abuso: usar a criança para estimulação ou satisfação sexual. Exploração: com dinheiro ou troca. E tráfico."
+   - _tela:_ **tabela comparativa**: abuso × exploração × tráfico.
+4. **institucional-negligencia**
+   - "Institucional: quando o próprio serviço público, que deveria proteger, revitimiza, por exemplo fazendo a criança contar a violência várias vezes."
+   - "E a negligência: deixar de garantir o básico, como alimentação, saúde, escola e cuidado."
+   - _tela:_ **fluxograma**: denúncia → vários atendimentos repetidos → revitimização ✗ × escuta protegida ✓.
+5. **crime**
+   - "O ECA também tem crimes. Submeter criança sob sua guarda a vexame ou constrangimento tem pena de detenção de seis meses a dois anos."
+   - _tela:_ **contador**: "6 meses a 2 anos".
+
+**Resumo:** "Física, psicológica, sexual, institucional" · "Negligência: faltar o básico" · "Abuso ≠ exploração" · "Revitimizar é violência".
+
+> 🎯 Questões-alvo: 272f727b-10c2-583f-b81d-d39d1be36d44, 53820cc3-c432-5469-94d8-a43d96d635bc, 9dced0ef-cd1f-5ad8-add6-7ec95f4362e8, 6264d86a-a64c-5f5b-9307-9055d4ca545a, f1d2c898-1338-5ec9-bbbe-4a63ff1d342f
+> ⚖️ Lei 13.431/2017, art. 4º; ECA, art. 232. Fonte: planalto.gov.br. Negligência como tipo: Ministério da Saúde (notificação de violências). Conferir antes de gravar se houve inciso novo no art. 4º.
+
+---
+
+## VA-628 · O papel da BNCC nas escolas
+`papel-bncc-nas-escolas` · BNCC (Base Nacional Comum Curricular) · 9 questões · fila n.º 118 · Educação (roxo)
+
+1. **o-que-e**
+   - "A BNCC é um documento normativo: define as aprendizagens essenciais que todos os alunos devem desenvolver na Educação Básica."
+   - _tela:_ **cartão de lei** "Resolução CNE/CP 2/2017 · BNCC", com "aprendizagens essenciais" destacado.
+2. **nao-e-curriculo**
+   - "Mas BNCC não é currículo pronto. Ela é a referência; o currículo de cada rede e o projeto de cada escola é que dizem como chegar lá."
+   - _tela:_ **pirâmide**: BNCC no topo → currículo da rede → PPP da escola → plano de aula.
+3. **ppp**
+   - "O PPP faz a ponte entre a BNCC e a realidade da escola. A construção coletiva continua necessária."
+   - _tela:_ **fluxograma**: BNCC → PPP (mediação) → sala de aula.
+4. **estrutura**
+   - "Na Educação Infantil, a BNCC se organiza por eixos, direitos e campos de experiência. No Fundamental, por áreas, componentes e habilidades. E tudo serve a dez competências gerais."
+   - _tela:_ **tabela comparativa**: Educação Infantil × Ensino Fundamental.
+5. **pergunta**
+   - "Pergunta-relâmpago: a BNCC proíbe a escola de adaptar? Não: adaptar à realidade é justamente o papel do currículo local."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "BNCC: aprendizagens essenciais" · "Referência, não currículo pronto" · "PPP faz a ponte".
+
+> 🎯 Questões-alvo: 6694a4a6-da7f-548d-8e5c-cfc1baa2b87c, c07a49bd-d795-5be2-9eca-866855665406, 4c334cbc-40b7-5e25-9c2a-64874cf9d237, 07d450d4-23ac-5e9c-a9bc-fadcf5271db4, 0aac74c4-d3ff-5c04-b892-f3471336a915
+> ⚖️ BNCC, Introdução ("BNCC e currículos"); Resolução CNE/CP 2/2017. Fonte: basenacionalcomum.mec.gov.br.
+
+---
+
+## VA-629 · O ECA e as outras leis de proteção à infância
+`eca-e-leis-da-infancia` · Estatuto da Criança e do Adolescente (ECA) · 9 questões · fila n.º 119 · Educação (roxo)
+
+1. **eca**
+   - "O ECA é a Lei 8.069, de 13 de julho de 1990. Ele define e garante os direitos de crianças e adolescentes no Brasil."
+   - _tela:_ **cartão de lei** com "8.069 · 13/07/1990" em destaque.
+2. **linha**
+   - "Depois dele vieram outras leis importantes. Vamos pela ordem."
+   - "2010, Lei da Alienação Parental: quando um dos pais tenta afastar o filho do outro. 2014, Lei Menino Bernardo: educar sem castigo físico."
+   - "2016, Marco Legal da Primeira Infância. 2017, a lei da escuta protegida. 2022, Lei Henry Borel, contra a violência doméstica. E 2025, o ECA Digital."
+   - _tela:_ **linha do tempo** com seis marcos, cada um com ícone.
+3. **numeros**
+   - "Cuidado com os números trocados: 8.069, e não 9.069; 1990, e não 1996. 1996 é o ano da LDB."
+   - _tela:_ **tabela comparativa**: ECA 8.069/1990 × LDB 9.394/1996.
+4. **pergunta**
+   - "Pergunta-relâmpago: lei sobre campanha de um dos pais contra o outro? Alienação parental."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "ECA: Lei 8.069/1990" · "Alienação parental: 2010" · "Menino Bernardo: 2014" · "ECA Digital: 2025".
+
+> 🎯 Questões-alvo: 3c329760-ba55-56f8-b77e-08ccd5371e25, 5ce88b1c-2b7a-53fb-a7fc-cebf3f09c3d3, 7e06d139-518f-5c5b-aa12-e01010abec3a, 95b058ee-8bb0-50a9-a2a6-2182560c3936, b247f614-7ce9-5fb7-96f0-e370083ea4ba
+> ⚖️ Lei 8.069/1990; Lei 12.318/2010; Lei 13.010/2014; Lei 13.257/2016; Lei 13.431/2017; Lei 14.344/2022; Lei 15.211/2025. Fonte: planalto.gov.br.
+> Slug revisto: a fila sugeria `lei-n-8-069-1990`, pouco descritivo.
+
+---
+
+## VA-630 · O dever do Estado com a educação (LDB, art. 4º)
+`dever-estado-com-educacao-ldb` · LDB (Lei 9.394/1996) · 9 questões · fila n.º 120 · Educação (roxo)
+
+1. **obrigatoria**
+   - "O artigo 4º da LDB diz como o Estado cumpre o seu dever. Primeiro: educação básica obrigatória e gratuita dos 4 aos 17 anos, com pré-escola, fundamental e médio."
+   - _tela:_ **linha do tempo** de idade de 4 a 17 com a faixa "obrigatória" acesa.
+2. **infantil-aee**
+   - "A educação infantil é gratuita até os 5 anos. E há atendimento educacional especializado gratuito para estudantes com deficiência, transtornos globais do desenvolvimento e altas habilidades, preferencialmente na rede regular."
+   - _tela:_ **classificação em caixas**: creche, pré-escola e AEE.
+3. **mais-garantias**
+   - "Também: vaga na escola pública mais próxima de casa a partir dos 4 anos; material, transporte, alimentação e saúde em todas as etapas; alfabetização plena; educação digital."
+   - "E desde 2025, água potável e banheiros adequados na escola."
+   - _tela:_ **contador** de garantias subindo de 1 a 13, cada uma com ícone.
+4. **direito-subjetivo**
+   - "Acesso à educação básica obrigatória é direito público subjetivo: qualquer cidadão, associação ou o Ministério Público pode exigir na Justiça."
+   - _tela:_ **cartão de lei** com o art. 5º e "direito público subjetivo" destacado.
+5. **pegadinha**
+   - "Atenção: obrigatoriedade a partir dos 4 anos, e não da creche. Creche é direito, mas não é obrigatória para a família."
+   - _tela:_ **pergunta-relâmpago**: "creche é obrigatória?" → "não".
+
+**Resumo:** "Obrigatória dos 4 aos 17" · "Infantil gratuita até 5" · "AEE gratuito" · "Direito público subjetivo".
+
+> 🎯 Questões-alvo: 64e02283-5d1d-5754-abfc-9a51ff0aa0e4, cb504b4e-ad04-5a3d-86c8-071685d865ab, f145bad3-cacd-5b85-94a6-2e4b6674c5dc, 06af71ba-ac7c-5960-8fa5-5c6889f64aae, 09c7a23e-8df8-59e6-914b-49d39225d638
+> ⚖️ LDB, art. 4º (I a XIII; inciso XIII pela Lei 15.276/2025) e art. 5º. Fonte: planalto.gov.br/ccivil_03/leis/l9394.htm, conferido em 08/12/2026.
