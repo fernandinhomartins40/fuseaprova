@@ -1321,3 +1321,329 @@ Itens da [fila-videos.json](../plano-conteudo/fila-videos.json) com área "Geral
 > Fonte: BECHARA, *Moderna Gramática Portuguesa*; CUNHA e CINTRA, *Nova Gramática do Português Contemporâneo*; Nomenclatura Gramatical Brasileira (Portaria MEC 36/1959).
 
 ---
+
+## VA-2541 · Pontos que mais caem: Atualidades 14 (Três Poderes, STF e chefes de Estado)
+`pontos-atualidades-14` · Atualidades · 6 questões · lote 0
+<!-- fila n=342 -->
+
+0. **abertura**
+   - "Ataques em Brasília, ministros do Supremo e chefes de Estado: seis pontos de Atualidades."
+   - _tela:_ **cartões** com os seis tópicos.
+1. **oito-de-janeiro**
+   - "Em 8 de janeiro de 2023, uma semana depois da posse do novo governo, pessoas invadiram e depredaram as sedes dos Três Poderes em Brasília: o Palácio do Planalto, o Congresso Nacional e o Supremo Tribunal Federal."
+   - _tela:_ **mapa** da Praça dos Três Poderes com os três prédios acendendo e a data "08/01/2023".
+2. **explosoes-2024**
+   - "Em novembro de 2024, um homem detonou explosivos na Praça dos Três Poderes, perto do STF, e morreu no local. Era Francisco Wanderley Luiz, que tinha sido candidato a vereador em Santa Catarina."
+   - _tela:_ **linha do tempo** "13/11/2024" com o prédio do STF e um ponto de explosão estilizado, sem imagens reais.
+3. **stf-indicacoes**
+   - "No terceiro mandato, Lula indicou ao STF, em 2023, Cristiano Zanin, que tinha sido advogado dele nos processos da Lava Jato, e Flávio Dino, ex-governador do Maranhão e então ministro da Justiça."
+   - _tela:_ **cartões** com dois perfis e o carimbo "aprovado pelo Senado" em cada um.
+4. **monarquias**
+   - "Em maio de 2023, Charles III foi coroado rei do Reino Unido, depois da morte da mãe, Elizabeth II, em 2022. Outras monarquias da Europa: Espanha, Noruega, Suécia, Dinamarca, Países Baixos e Bélgica. Estados Unidos e Rússia são repúblicas."
+   - _tela:_ **mapa animado** da Europa com coroas nas monarquias; **linha do tempo** 2022 → 2023 com a coroa passando.
+5. **chefes-de-estado-europa**
+   - "Ligue o nome ao país. Ucrânia: Volodymyr Zelensky, que adiou a eleição por causa da guerra. França: Emmanuel Macron. Itália: o presidente é Sergio Mattarella. Portugal: Marcelo Rebelo de Sousa até 2026. ⚖️"
+   - _tela:_ **tabela comparativa** país × chefe de Estado, com as bandeiras.
+6. **divisas**
+   - "Em 2023, um assalto do tipo 'domínio de cidades' em Confresa, no nordeste do Mato Grosso, terminou numa perseguição de vários dias. A região fica perto das divisas com o Tocantins e o Pará."
+   - _tela:_ **mapa animado** do Brasil central com Mato Grosso, Tocantins e Pará e o pino perto do encontro das divisas.
+
+**Resumo:** "8/1/2023: Planalto, Congresso e STF" · "Zanin e Dino no STF" · "Charles III, coroado em 2023".
+
+> Questões-alvo: 30c3d627-48b6-5b8f-a0a6-0c447de1a0ae, 38846fab-574d-5282-8e48-eabffb246040, 3f47d26c-9987-5286-8b79-04c05efbf75c, 4e804263-5854-5c2b-b5d5-b994c50a44d0, 867d9eec-68bf-5a2f-b1ee-b3e300e3a2db, 94afbaa4-257d-5335-85b0-11d32fc9518a
+> Fonte: Agência Brasil (atos de 08/01/2023; explosões de 13/11/2024; posse de Zanin, ago. 2023, e de Dino, fev. 2024); STF (portal.stf.jus.br, composição). ⚖️ Chefe de Estado de Portugal depois da eleição de 2026.
+
+---
+
+## VA-2542 · Pontos que mais caem: Atualidades 15 (crime organizado e mandatos)
+`pontos-atualidades-15` · Atualidades · 6 questões · lote 0
+<!-- fila n=343 -->
+
+0. **abertura**
+   - "Segurança pública e política local: seis pontos, só com o que foi noticiado."
+   - _tela:_ **cartões** com os seis tópicos.
+1. **dominio-de-cidades**
+   - "'Domínio de cidades', também chamado de novo cangaço, é o assalto em que um grupo armado toma uma cidade pequena: bloqueia as saídas, cerca o quartel da polícia e ataca bancos. Um caso marcante foi em Confresa, no Mato Grosso, em 2023."
+   - _tela:_ **fluxograma**: bloqueio das saídas → cerco à polícia → ataque ao banco → fuga, sobre um mapa de cidade pequena.
+2. **faccoes-regionais**
+   - "Em março de 2023, o Rio Grande do Norte sofreu centenas de ataques em dezenas de cidades, inclusive Natal e Mossoró. A motivação apontada foi a reação da facção 'Sindicato do Crime' às condições nos presídios."
+   - _tela:_ **mapa animado** do Rio Grande do Norte com pontos de ataque acendendo e o **contador** passando de 250.
+3. **capitais-nordeste**
+   - "Para não errar nas cidades: Natal é a capital do Rio Grande do Norte, e Mossoró é a segunda maior cidade do estado. João Pessoa é da Paraíba, e Fortaleza, do Ceará."
+   - _tela:_ **mapa animado** do Nordeste com as capitais marcadas.
+4. **milicias**
+   - "Milícia é um grupo armado, muitas vezes formado por policiais e ex-policiais, que controla territórios cobrando 'taxas' de moradores e comerciantes. No Rio de Janeiro, a 'Liga da Justiça' foi uma das milícias mais conhecidas; seu fundador, o ex-vereador Jerominho, foi morto em 2022."
+   - _tela:_ **classificação em caixas**: "milícia" (agentes e ex-agentes, cobrança de taxas) × "facção" (tráfico, presídios), com o mapa do Rio ao fundo.
+5. **cassacao-vereador**
+   - "Vereador pode ter o mandato cassado pela própria Câmara Municipal por quebra de decoro. Em 2022, a Câmara do Rio de Janeiro cassou o vereador Gabriel Monteiro, acusado de assédio e de forjar vídeos."
+   - _tela:_ **fluxograma**: denúncia → Conselho de Ética → votação em plenário → cassação.
+6. **monarquia-britanica**
+   - "No Reino Unido, depois de Elizabeth II, veio Charles III, coroado em 2023. O número depois do nome indica quantos reis tiveram aquele nome. Luís XIV e Luís XVI foram reis da França."
+   - _tela:_ **linha do tempo** dos monarcas britânicos recentes e, ao lado, um **cartão** "III = terceiro com esse nome".
+
+**Resumo:** "Novo cangaço: tomar a cidade para roubar banco" · "RN, 2023: Sindicato do Crime" · "Vereador é cassado pela Câmara".
+
+> Questões-alvo: 01380086-e66f-5b21-904d-73243be397e8, b3869611-8da8-5100-a11b-b4409393f3c5, 57f7a91a-aa98-55ef-a075-f3772bb3254d, 9425c82b-031b-529d-8b7b-911f43994d3e, a2c2663d-6ff9-58dd-86ec-586983d319b9, c0f4fdf4-cd0e-5cba-8035-2e78868609c8
+> Fonte: Agência Brasil (ataques no RN, março de 2023; assalto em Confresa, abril de 2023; cassação de Gabriel Monteiro, agosto de 2022); Fórum Brasileiro de Segurança Pública (conceito de domínio de cidades).
+
+---
+
+## VA-2543 · Pontos que mais caem: Atualidades 16 (direitos humanos e cultura)
+`pontos-atualidades-16` · Atualidades · 6 questões · lote 0
+<!-- fila n=344 -->
+
+0. **abertura**
+   - "Direitos humanos, cultura e tecnologia: seis pontos que caem junto com notícias recentes."
+   - _tela:_ **cartões** com os seis tópicos.
+1. **trabalho-escravo**
+   - "Manter alguém em trabalho forçado, jornada exaustiva, condição degradante ou preso por dívida é crime: redução a condição análoga à de escravo, do artigo 149 do Código Penal. Fiscais do trabalho fazem operações e resgatam vítimas, inclusive em casas de família."
+   - _tela:_ **cartão de lei** "Código Penal, art. 149" com as quatro situações acendendo em ícones: corrente, relógio, casa precária, caderno de dívidas.
+2. **maria-da-penha**
+   - "A Lei Maria da Penha, de 2006, protege a mulher contra a violência doméstica e familiar. Ela prevê cinco formas de violência: física, psicológica, sexual, patrimonial e moral. E permite medidas protetivas, como afastar o agressor do lar."
+   - _tela:_ **classificação em caixas** com as cinco formas e um ícone em cada; depois um escudo "medida protetiva".
+3. **maria-bethania**
+   - "Maria Bethânia, baiana de Santo Amaro e irmã de Caetano Veloso, completou 60 anos de carreira em 2025. Ela estreou em 1965, no show 'Opinião', cantando 'Carcará'."
+   - _tela:_ **linha do tempo** 1965 → 2025 com um microfone e o mapa da Bahia.
+4. **israel-palestina**
+   - "Para entender o conflito: o Hamas é um grupo armado que controlava Gaza, mas não representa todos os palestinos. A Autoridade Palestina governa partes da Cisjordânia. O Brasil defende a solução de dois Estados, Israel e Palestina, convivendo em paz."
+   - _tela:_ **mapa animado** com Gaza e Cisjordânia em cores diferentes e etiquetas "Hamas" e "Autoridade Palestina"; ao fim, duas bandeiras lado a lado.
+5. **artistas-politica**
+   - "A cultura também entra no debate político. A Lei Rouanet permite que empresas e pessoas destinem parte do imposto de renda a projetos culturais aprovados pelo governo. O Ministério da Cultura foi extinto em 2019 e recriado em 2023."
+   - _tela:_ **fluxograma**: imposto devido → parte vai para projeto aprovado → projeto cultural. Fala 2: **linha do tempo** do Ministério: 2019 extinto, 2023 recriado.
+6. **ia-artistas**
+   - "A inteligência artificial já consegue recriar voz e rosto de artistas que morreram, como num comercial de 2023 com a cantora Elis Regina. Isso levanta um debate: quem autoriza? A família, os herdeiros dos direitos, e o público precisa saber que é IA."
+   - _tela:_ **cartão** com um rosto desenhado em linhas digitais e três perguntas surgindo: "quem autoriza?", "quem lucra?", "o público sabe?".
+
+**Resumo:** "Art. 149: trabalho análogo à escravidão" · "Maria da Penha: cinco formas de violência" · "IA com artista falecido exige autorização".
+
+> Questões-alvo: c46574f8-4fd8-52f4-b258-370ff1ba3088, 7952e329-6744-5546-a357-1959a55e8ba1, 9d218463-db2a-5ede-9a51-75b5e83050a6, 02651f7d-8084-50b3-8dc2-615f16b753f6, 3f7bbc89-3780-5e77-a47f-e75e817c80e2, 966c7464-e4f8-5325-af8c-3290fbc69c6d
+> Fonte: Código Penal, art. 149; Lei 11.340/2006, art. 7º; Lei 8.313/1991 (Rouanet) (planalto.gov.br); gov.br/mre (posição brasileira sobre Israel e Palestina); gov.br/trabalho (resgates de trabalho escravo). ⚖️ A questão 7952e329 trata de um caso específico de IA com um seriado; conferir o caso antes de gravar e, se for o caso, citar só o conceito.
+
+---
+
+## VA-2544 · Pontos que mais caem: Atualidades 17 (turismo, tragédias e esporte)
+`pontos-atualidades-17` · Atualidades · 6 questões · lote 0
+<!-- fila n=345 -->
+
+0. **abertura**
+   - "Turismo, naufrágios e casos que envolveram atletas e atores: seis pontos."
+   - _tela:_ **cartões** com os seis tópicos.
+1. **turismo-de-natureza**
+   - "Os cânions do sul do Brasil, na divisa do Rio Grande do Sul com Santa Catarina, como Itaimbezinho e Fortaleza, têm paredões de centenas de metros e neblina frequente. Segurança ali é: trilha sinalizada, guia, distância da borda e atenção ao tempo."
+   - _tela:_ **corte de relevo** de um cânion com a neblina subindo e quatro cartões de segurança entrando.
+2. **turismo-de-massa**
+   - "Turismo de massa é quando visitantes demais pressionam uma cidade. Em abril de 2024, Veneza, na Itália, passou a cobrar uma taxa de quem visita só durante o dia e não dorme lá."
+   - _tela:_ **mapa animado** da Itália com Veneza e um **contador** de turistas subindo; uma catraca com "taxa de acesso" aparece.
+3. **naufragios**
+   - "Em junho de 2023, o submarino turístico Titan implodiu no Atlântico Norte, perto do Canadá, durante uma expedição aos destroços do Titanic, que afundou em 1912. Os cinco ocupantes morreram."
+   - _tela:_ **linha do tempo** 1912 (Titanic) → 2023 (Titan), com o corte do oceano e o casco no fundo.
+4. **racismo-no-futebol**
+   - "Em março de 2025, um jogador brasileiro do sub-20 do Palmeiras, Luighi, foi alvo de racismo de torcedores paraguaios numa partida da Libertadores sub-20, no Paraguai. A Conmebol puniu o clube adversário, e o caso gerou protestos. ⚖️ No Brasil, injúria racial é crime equiparado ao racismo desde 2023."
+   - _tela:_ **cartão** "racismo é crime" com o **cartão de lei** "Lei 14.532/2023" e o mapa do Paraguai.
+5. **friends**
+   - "Em outubro de 2023 morreu o ator Matthew Perry, o Chandler de 'Friends', em casa, em Los Angeles."
+   - _tela:_ **linha do tempo** 1994–2004 (série) → 2023, com um sofá estilizado.
+6. **atletas-e-crimes**
+   - "Daniel Alves, ex-lateral da seleção, foi condenado na Espanha, em 2024, por estupro. Em 2025, um tribunal de recurso o absolveu. ⚖️"
+   - _tela:_ **linha do tempo** 2023 (prisão) → 2024 (condenação) → 2025 (absolvição em recurso), sem imagens de pessoas.
+
+**Resumo:** "Veneza cobra taxa do turista de um dia" · "Titan: expedição ao Titanic, 2023" · "Injúria racial é racismo desde 2023".
+
+> Questões-alvo: 5d2dddb7-2459-50d3-a000-5d81cd32ea89, 63fdc6fb-d820-56a4-92ce-945d3d724534, f6ab2ad4-ffe2-5632-a8df-9069aff87ce4, 26bcaab9-2ad5-576c-8163-64c0dc9b4858, 67bfde32-1946-5942-a665-882ce59f43a3, 82b5c982-f9a1-55db-b22a-001f63b299dd
+> Fonte: Agência Brasil (caso Luighi, março de 2025; Titan, junho de 2023; Daniel Alves, 2024 e 2025); Lei 14.532/2023 (planalto.gov.br); ICMBio (Parques Nacionais Aparados da Serra e Serra Geral). ⚖️ Detalhes da punição da Conmebol e da absolvição de Daniel Alves.
+
+---
+
+## VA-2545 · Pontos que mais caem: Atualidades 21 (Amazônia, G20 e segurança)
+`pontos-atualidades-21` · Atualidades · 6 questões · lote 0
+<!-- fila n=346 -->
+
+0. **abertura**
+   - "Meio ambiente, eventos internacionais, empresas e segurança pública: seis pontos."
+   - _tela:_ **cartões** com os seis tópicos.
+1. **fundo-amazonia**
+   - "O Fundo Amazônia recebe doações, principalmente da Noruega e da Alemanha, para combater o desmatamento. Os repasses foram suspensos em 2019 e retomados em 2023."
+   - "Em 2020, numa reunião ministerial, o então ministro do Meio Ambiente, Ricardo Salles, falou em aproveitar a pandemia para 'passar a boiada', mudando regras ambientais. A frase virou símbolo do debate."
+   - _tela:_ **linha do tempo** 2008 (criação) → 2019 (suspensão) → 2023 (retomada), com moedas das bandeiras caindo num cofre. Fala 2: **cartão** com a frase entre aspas e um carimbo "2020".
+2. **g20-rio**
+   - "O G20 surgiu no fim dos anos 1990, depois de crises financeiras, para reunir as maiores economias. O Brasil presidiu o grupo em 2024, e a cúpula de líderes foi no Rio de Janeiro, em novembro."
+   - _tela:_ **mapa animado** do Brasil com o pino no Rio e a **linha do tempo** 1999 → 2024.
+3. **cervejarias**
+   - "No mercado de cerveja, três grupos dominam: a Ambev, dona de Brahma, Skol e Budweiser; a Heineken; e o Grupo Petrópolis, dono da Itaipava, que pediu recuperação judicial em 2023."
+   - _tela:_ **classificação em caixas** com três grupos e as marcas caindo em cada um.
+4. **humor-e-justica**
+   - "Liberdade de expressão é um direito, mas não é absoluto. A Constituição também protege a honra e proíbe a discriminação. Por isso, piadas que ofendem grupos podem levar a processo e condenação, como no caso de um comediante condenado em 2025. ⚖️"
+   - _tela:_ **balança** com "liberdade de expressão" de um lado e "honra e igualdade" do outro, oscilando até equilibrar.
+5. **ameripol**
+   - "A Ameripol é a comunidade das polícias das Américas, para cooperação contra o crime organizado. Em novembro de 2023, o Tratado de Brasília deu a ela personalidade jurídica de organismo internacional."
+   - _tela:_ **mapa animado** das Américas com distintivos ligados por linhas e "Tratado de Brasília · 2023".
+6. **anuario**
+   - "O Anuário Brasileiro de Segurança Pública, do Fórum Brasileiro de Segurança Pública, reúne os números de crimes de todo o país a cada ano. As edições recentes mostraram alta em crimes como estupro, violência doméstica e golpes pela internet."
+   - _tela:_ **contador** em barras com setas para cima nos três tipos de crime, com o selo "Anuário".
+
+**Resumo:** "Fundo Amazônia: Noruega e Alemanha" · "G20 no Rio, 2024" · "Liberdade de expressão tem limites".
+
+> Questões-alvo: 1673b9d8-0f29-5d0e-916c-25c643ef1cb4, 22c8510b-74fb-52bf-a02b-423e4c6d68aa, 64c0e1b9-837a-519e-ba5e-a51239617bb1, 6e4b6be3-3848-5f85-b272-5afaedb4b5fe, 807aa9e5-df9a-58ed-8e5c-a8c2473ef3b0, fa439408-5d99-5a41-8a7f-228bcd963dd0
+> Fonte: fundoamazonia.gov.br; gov.br/mre (presidência brasileira do G20, cúpula do Rio em 18 e 19/11/2024); gov.br/mj (Ameripol); Fórum Brasileiro de Segurança Pública (forumseguranca.org.br, Anuário). ⚖️ Caso do comediante condenado em 2025 e os indicadores exatos do Anuário citados na questão.
+
+---
+
+## VA-2546 · Pontos que mais caem: Atualidades 22 (números, mares e música)
+`pontos-atualidades-22` · Atualidades · 6 questões · lote 0
+<!-- fila n=347 -->
+
+0. **abertura**
+   - "Como ler um número da violência, onde ficam canais e oceanos, e dois casos da música e da política."
+   - _tela:_ **cartões** com os seis tópicos.
+1. **taxa-x-absoluto**
+   - "Há dois jeitos de comparar estados. O número absoluto é o total de casos. A taxa por 100 mil habitantes divide pelo tamanho da população. Um estado grande pode ter mais casos no total e uma taxa menor."
+   - "Exemplo inventado: o estado A tem 3.000 casos e 15 milhões de habitantes, taxa de 20 por 100 mil. O estado B tem 500 casos e 1 milhão de habitantes, taxa de 50. B tem menos casos, mas taxa maior."
+   - _tela:_ **tabela comparativa** A × B com as colunas casos, população e taxa; a coluna "casos" favorece A e a coluna "taxa" favorece B.
+2. **canais-e-estreitos**
+   - "Canal é uma passagem construída pelo homem; estreito é natural. O Canal do Panamá, na América Central, liga o Atlântico ao Pacífico. O Canal de Suez, no Egito, liga o Mediterrâneo ao Mar Vermelho. O Estreito de Magalhães fica no sul do Chile."
+   - _tela:_ **mapa animado** do mundo com os três pontos e setas de navio cortando caminho.
+3. **oceanos**
+   - "São cinco oceanos: Pacífico, o maior; Atlântico, que banha o Brasil; Índico; Glacial Ártico e Glacial Antártico. Em 2023, a Marinha afundou no Atlântico o antigo porta-aviões São Paulo, que estava fora de serviço."
+   - _tela:_ **mapa animado** com os cinco oceanos nomeados e um navio afundando no Atlântico ao largo do Brasil.
+4. **sertanejo-mortes**
+   - "No sertanejo, João Carreiro, da dupla com Capataz, morreu em janeiro de 2024, depois de uma cirurgia no coração. Antes dele, Cristiano Araújo, em 2015, e Gabriel Diniz, em 2019, morreram em acidentes."
+   - _tela:_ **linha do tempo** 2015 → 2019 → 2024 com um violão.
+5. **sertanejo-origens**
+   - "E o paranaense Michel Teló, de Medianeira, ficou famoso no mundo com 'Ai Se Eu Te Pego'. Luan Santana é de Mato Grosso do Sul, e Gusttavo Lima, de Minas Gerais."
+   - _tela:_ **mapa animado** com pinos dos estados de origem de cada cantor.
+6. **cadeirada**
+   - "Na eleição de 2024 para prefeito de São Paulo, durante um debate na TV, o candidato José Luiz Datena atingiu Pablo Marçal com uma cadeira. Ricardo Nunes foi reeleito."
+   - _tela:_ **cartão** com dois púlpitos e uma cadeira estilizada, sem imagem real, e o resultado "Nunes reeleito".
+
+**Resumo:** "Taxa divide pela população" · "Canal é construído, estreito é natural" · "Cinco oceanos; o Brasil é Atlântico".
+
+> Questões-alvo: 511e40e8-5328-5326-a71d-9ec0dccf306e, 3d2c625a-c5a7-56db-8910-a78df845f64a, 5d9e2e44-682c-583c-b4f2-2489124e1e1a, 5ee0ebf9-f2e8-5a17-8960-5c19eb785ff4, 6d229bdb-b9a5-56a3-af93-aa3900ca2622, d9cb0509-1635-5963-a78f-fbfe469edd0d
+> Fonte: Fórum Brasileiro de Segurança Pública (Anuário, metodologia de taxa por 100 mil); Agência Brasil (afundamento do porta-aviões São Paulo, fev. 2023; debate de 15/09/2024; morte de João Carreiro, jan. 2024); TSE (resultado de 2024). Exemplo numérico autoral, conferido (3.000 ÷ 15.000.000 × 100.000 = 20; 500 ÷ 1.000.000 × 100.000 = 50).
+
+---
+
+## VA-2547 · Pontos que mais caem: Atualidades 23 (fronteira, gênero e desastres)
+`pontos-atualidades-23` · Atualidades · 6 questões · lote 0
+<!-- fila n=348 -->
+
+0. **abertura**
+   - "Fronteira do Paraná, direitos das mulheres e desastres no mundo: seis pontos."
+   - _tela:_ **cartões** com os seis tópicos.
+1. **contrabando**
+   - "Na fronteira do Paraná com o Paraguai, o produto mais contrabandeado é o cigarro, que entra sem imposto e é vendido bem mais barato. Também há contrabando de eletrônicos, agrotóxicos e tráfico de drogas e armas."
+   - _tela:_ **mapa animado** da fronteira oeste com setas cruzando o rio e ícones: maço de cigarro grande, celular, galão, pacote.
+2. **rios-de-fronteira**
+   - "O rio Paraná faz a divisa entre o Brasil e o Paraguai, e por isso é rota de tráfico. Em 2025, a Força Nacional atuou ali com as polícias para combater o crime. O rio Iguaçu é a divisa com a Argentina."
+   - _tela:_ **mapa animado** com os dois rios nomeados e as bandeiras de cada lado.
+3. **jornalismo-pr**
+   - "No jornalismo do Paraná, Dulcineia Novaes, nascida em São Paulo e criada no Paraná, é uma das repórteres mais conhecidas da RPC, afiliada da Globo no estado. ⚖️"
+   - _tela:_ **cartão** com microfone e o logo genérico de emissora sobre o mapa do Paraná.
+4. **desigualdade-de-genero**
+   - "A desigualdade de gênero no Brasil aparece em vários números: mulheres ganham em média menos que homens na mesma função, fazem mais trabalho doméstico não pago e são as principais vítimas de violência doméstica e de feminicídio. Desde 2023, a lei exige salário igual para trabalho igual."
+   - _tela:_ **contador** em barras comparando renda e horas de trabalho doméstico; depois **cartão de lei** "Lei 14.611/2023 · igualdade salarial".
+5. **caso-pelicot**
+   - "Na França, em 2024, foi julgado o caso de Gisèle Pelicot, dopada pelo próprio marido e estuprada por dezenas de homens durante anos. Ela pediu que o julgamento fosse público, e o caso virou símbolo da luta contra a violência sexual."
+   - _tela:_ **mapa animado** da França e a frase "a vergonha deve mudar de lado" num cartão, sem imagem da vítima.
+6. **terremoto-tsunami**
+   - "No primeiro dia de 2024, um terremoto forte atingiu a península de Noto, no Japão, e gerou alerta de tsunami. Tsunami é a onda gigante provocada por terremoto no fundo do mar; tufão e furacão são tempestades."
+   - _tela:_ **classificação em caixas**: "vem da terra" (terremoto, tsunami, vulcão) × "vem do ar" (tufão, furacão, tornado), com o mapa do Japão ao fundo.
+
+**Resumo:** "Cigarro: o campeão do contrabando" · "Rio Paraná: divisa com o Paraguai" · "Tsunami nasce de terremoto".
+
+> Questões-alvo: 1f9e46e8-abeb-524b-9e46-1b5bd26d4590, 92881413-1510-57a4-baf3-69d648326758, 943bb233-3f37-5c3e-a941-7a7bd590f4e8, 97a9f976-5694-5cda-a8d6-1ff764002e3d, c0d910bb-2822-5a31-8171-0d78a565ac44, e68ae3ca-ef1e-5636-aef0-98432ad3490b
+> Fonte: Receita Federal (gov.br/receitafederal, apreensões na fronteira); Lei 14.611/2023 (planalto.gov.br); IBGE, Estatísticas de Gênero; Agência Brasil (terremoto no Japão, 01/01/2024; julgamento Pelicot, 2024). ⚖️ Carreira de Dulcineia Novaes.
+
+---
+
+## VA-2548 · Pontos que mais caem: Atualidades 24 (terremotos e Oriente Médio)
+`pontos-atualidades-24` · Atualidades · 6 questões · lote 0
+<!-- fila n=349 -->
+
+0. **abertura**
+   - "Terremotos pelo mundo e no Brasil, e quem é quem no Oriente Médio: seis pontos."
+   - _tela:_ **mapa animado** do globo com pontos tremendo.
+1. **turquia-siria**
+   - "Em 6 de fevereiro de 2023, terremotos fortíssimos atingiram a Turquia e a Síria, na fronteira entre os dois países. Morreram mais de 50 mil pessoas."
+   - _tela:_ **mapa animado** com a fronteira Turquia–Síria e ondas de choque saindo do epicentro; **contador** passando de 50 mil.
+2. **marrocos-continentes**
+   - "Em setembro de 2023, um terremoto atingiu o Marrocos, perto de Marrakech. O Marrocos fica no norte da África, não no Oriente Médio, apesar de ser um país árabe."
+   - _tela:_ **mapa animado** da África com o Marrocos aceso e a palavra "África" grande.
+3. **terremotos-no-brasil**
+   - "O Brasil fica no meio de uma placa tectônica, longe das bordas, por isso quase não tem terremotos fortes. Mas há tremores fracos, às vezes no litoral, como os registrados no litoral paulista em 2023, de magnitude perto de 4."
+   - _tela:_ **mapa animado** das placas tectônicas com o Brasil no centro da placa Sul-Americana e um tremor pequeno no litoral.
+4. **jerusalem**
+   - "Jerusalém é a cidade mais disputada entre israelenses e palestinos: é sagrada para judeus, cristãos e muçulmanos. Israel a considera capital; os palestinos querem a parte oriental como capital do seu Estado."
+   - _tela:_ **mapa animado** de Jerusalém dividida em oeste e leste, com três símbolos religiosos.
+5. **ira-hamas-hezbollah**
+   - "O Irã é o principal apoiador do Hamas, em Gaza, e do Hezbollah, no Líbano, com dinheiro e armas. Os três são inimigos de Israel."
+   - _tela:_ **fluxograma**: Irã no centro, com setas para Hamas e Hezbollah, e os dois apontando para Israel.
+6. **zulus**
+   - "Os zulus são o maior grupo étnico da África do Sul. Eles têm um rei, hoje Misuzulu Zulu, que não governa o país, mas tem papel cultural e tradicional."
+   - _tela:_ **mapa animado** do sul da África com a África do Sul acesa e uma coroa estilizada.
+
+**Resumo:** "Turquia e Síria: fevereiro de 2023" · "Marrocos é África" · "Irã apoia Hamas e Hezbollah".
+
+> Questões-alvo: 0345fce2-2e2a-52c4-af8e-203b630e7c10, 0a555bb7-67c9-5b6b-a25b-224bb8c7fa9c, 0b29c977-71fa-572d-96e6-3d674cb952f6, 1a2616d4-c82d-5638-8247-199e46bfa636, 8f358bc2-7300-5d49-ace6-e263b7fa6f23, a2019df4-1052-558d-be68-2b3ef2efdd31
+> Fonte: Agência Brasil (terremotos na Turquia e Síria, 06/02/2023; Marrocos, 08/09/2023); Centro de Sismologia da USP (moho.iag.usp.br, tremores no litoral paulista em 2023 ⚖️); IBGE (placas tectônicas).
+
+---
+
+## VA-2549 · Pontos que mais caem: Atualidades 28 (apostas, escândalos e mulheres de referência)
+`pontos-atualidades-28` · Atualidades · 6 questões · lote 0
+<!-- fila n=350 -->
+
+0. **abertura**
+   - "Apostas online, escândalos no esporte e duas mulheres de referência: cinco pontos."
+   - _tela:_ **cartões** com os cinco tópicos.
+1. **penalidade-maxima**
+   - "Em 2023, a Operação Penalidade Máxima, do Ministério Público de Goiás, revelou que jogadores de futebol recebiam dinheiro de apostadores para levar cartão amarelo, cometer pênalti ou forçar escanteio. Atletas de clubes da Série A foram denunciados e punidos."
+   - _tela:_ **fluxograma**: apostador paga → jogador força o lance (cartão, pênalti) → aposta premiada, com uma bola e um cartão amarelo.
+2. **bets**
+   - "As casas de apostas online, as 'bets', cresceram muito e passaram a ser reguladas por lei em 2023: precisam de autorização do governo, pagam impostos e devem proteger o apostador e combater a manipulação de resultados."
+   - _tela:_ **cartão de lei** "Lei 14.790/2023" com três ícones: licença, imposto, escudo.
+3. **pistas-para-eliminar**
+   - "Nas questões de escândalo no esporte, use a modalidade como pista. Se o caso é do vôlei, elimine os nomes que você conhece do futebol, como Robinho, Cuca ou Marcelinho Paraíba."
+   - _tela:_ **classificação em caixas** por modalidade, com nomes de futebol saindo da caixa do vôlei.
+4. **marina-silva**
+   - "Marina Silva nasceu num seringal no Acre, foi alfabetizada já adulta, lutou ao lado de Chico Mendes e virou referência mundial em meio ambiente. Foi senadora e é ministra do Meio Ambiente."
+   - _tela:_ **mapa animado** do Acre com uma seringueira e a **linha do tempo** seringal → Senado → ministério.
+5. **feminismo**
+   - "Entre as intelectuais do feminismo no Brasil: Heloisa Teixeira, ex-Heloisa Buarque de Hollanda, que adotou o sobrenome da mãe; Lélia Gonzalez e Sueli Carneiro, do feminismo negro; e Djamila Ribeiro, autora de 'O que é lugar de fala?'."
+   - _tela:_ **tabela comparativa** autora × tema, com um livro em cada linha.
+
+**Resumo:** "Penalidade Máxima: futebol, 2023" · "Bets reguladas em 2023" · "Marina Silva: seringal do Acre".
+
+> Questões-alvo: 1ade18b4-2f4f-52c3-8648-20edea81fb39, 4e53fb45-2949-54d9-ae29-c2f90f57939c, 8d885e61-9b75-5917-a89c-09fae6e9039d, b0a539d0-3bb4-5536-ae24-fba7b953ce42, e3a4a377-4b58-5b2a-8b4f-2b7b8b6253e2, e638da65-ee8c-5a2f-b351-73d47d2b08c9
+> Fonte: MPGO (mpgo.mp.br, Operação Penalidade Máxima, 2023); Lei 14.790/2023 (planalto.gov.br); gov.br/mma (biografia da ministra). ⚖️ Nome do árbitro de vôlei citado na questão e638da65 não entra no vídeo.
+
+---
+
+## VA-2550 · Pontos que mais caem: Atualidades 4 (música e grandes shows)
+`pontos-atualidades-4` · Atualidades · 6 questões · lote 0
+<!-- fila n=351 -->
+
+0. **abertura**
+   - "Música brasileira, estrelas do pop e shows gigantes de graça: seis pontos."
+   - _tela:_ **cartões** com os seis tópicos e uma onda sonora.
+1. **fernanda-montenegro**
+   - "Em 2024, aos 95 anos, Fernanda Montenegro leu trechos de Simone de Beauvoir para mais de 10 mil pessoas no Parque Ibirapuera, em São Paulo, e bateu o recorde de maior público numa leitura filosófica."
+   - _tela:_ **contador** subindo até 10 mil sobre o desenho de um parque, com um livro aberto.
+2. **classicos-mpb**
+   - "'Vida de Viajante' é de Luiz Gonzaga, o Rei do Baião. E 'Águas de Março', de Tom Jobim, ficou eternizada na gravação de 1974 com Elis Regina, apelidada de 'Pimentinha'."
+   - _tela:_ **tabela** música × artista, com uma sanfona e um piano.
+3. **beatles**
+   - "Paul McCartney, dos Beatles, fez 80 anos em 2022 e continuou em turnê, inclusive com shows no Brasil. John Lennon e George Harrison, também dos Beatles, já morreram."
+   - _tela:_ **cartões** dos quatro Beatles em silhueta; dois ficam acesos (Paul e Ringo).
+4. **grammy**
+   - "Beyoncé é a artista com mais indicações na história do Grammy: chegou a 99 em 2025, ano em que ganhou o prêmio de álbum do ano com 'Cowboy Carter'."
+   - _tela:_ **contador** até 99 com um gramofone dourado.
+5. **mega-shows**
+   - "A praia de Copacabana, no Rio, virou palco de mega shows gratuitos: Madonna em 2024 e Lady Gaga em maio de 2025, com mais de 2 milhões de pessoas."
+   - _tela:_ **linha do tempo** 2024 → 2025 sobre a orla de Copacabana e um **contador** de público.
+
+**Resumo:** "Fernanda Montenegro: recorde aos 95" · "Elis, a Pimentinha" · "Copacabana: Madonna e Lady Gaga".
+
+> Questões-alvo: 4181442b-5cd5-5c9b-9e60-c9053eda9868, 2c1c38be-3228-56db-ba6f-95ba553d0fa7, 4571f035-a07c-5a84-ab60-a6fbc6c2a93c, d0018d8c-0dec-5f1f-89f4-72fb7f2773b2, e1de6924-cbf7-5474-9aec-18b0d0982b65, e253f8a5-6903-537c-b056-4d1a49a091e9
+> Fonte: Agência Brasil (show de Lady Gaga em Copacabana, 03/05/2025; Madonna, 04/05/2024; leitura de Fernanda Montenegro, agosto de 2024); Recording Academy (grammy.com, 67ª edição). ⚖️ Público oficial dos shows.
+
+---
