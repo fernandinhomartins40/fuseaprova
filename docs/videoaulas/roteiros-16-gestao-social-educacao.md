@@ -1074,3 +1074,285 @@ Itens 301+ da [fila-videos.json](../plano-conteudo/fila-videos.json) das áreas 
 
 > Questões-alvo: d19c297e-c059-5412-9e39-0e62ede47cc8, 918214b6-0e75-5962-9254-5df4242ec2c5, 7710f3c4-ecbf-5438-bacb-b1fcea29b24a, 99d3630c-c84a-5298-adae-9d084c4611e0, 6f9a04eb-4078-50fb-ade1-bd111484f33a, c467e528-aadc-5a52-83dd-7242528230e1
 > Fonte: Cuesta Fernández, Sociogénesis de una disciplina escolar (código disciplinar); Goodson, Currículo: teoria e história; Manifesto dos Pioneiros da Educação Nova (1932); Soares, Alfabetização e letramento.
+
+---
+
+## VA-2133 · Pontos que mais caem: PEPS e os cuidados na armazenagem
+`pontos-administracao-materiais-2` · Administração de materiais · 6 questões · lote 0
+<!-- fila n=505 -->
+
+1. **abertura**
+   - "Quatro pontos de almoxarifado: como sai o material, como se guarda e que papel acompanha a compra."
+   - _tela:_ **cartão**: porta de almoxarifado azul abrindo, com prateleiras e um carrinho de carga.
+2. **peps**
+   - "PEPS quer dizer primeiro que entra, primeiro que sai. O material mais antigo, mais perto do vencimento, é usado antes."
+   - "O contrário é o UEPS, último que entra, primeiro que sai. E há o custo médio, que mistura os preços."
+   - _tela:_ **fluxograma** de esteira: caixas entram pela esquerda com datas e a mais antiga sai primeiro pela direita. Fala 2: a esteira inverte para mostrar o UEPS.
+3. **cuidados**
+   - "Armazenar bem é usar o espaço nas três dimensões, permitir movimentação rápida e conservar o material. Para isso, é preciso conhecer o comportamento de cada material: o que estraga com calor, umidade ou peso."
+   - "E controlar o custo da armazenagem também importa."
+   - _tela:_ **classificação em caixas**: prateleira em 3D com setas de altura, largura e profundidade. Fala 2: ícones de termômetro, gota e peso sobre caixas diferentes.
+4. **beneficios**
+   - "Uma boa armazenagem deixa cada item fácil de identificar, mantém as informações do estoque em dia, preserva a qualidade e ajuda o sistema PEPS a funcionar."
+   - _tela:_ **tabela comparativa**: almoxarifado bagunçado × organizado, com etiquetas e código em cada caixa.
+5. **compra-publica**
+   - "Numa compra pública, o caminho é: licitação, contrato, entrega e recebimento. Na entrega, o documento que acompanha os bens e transfere a posse é a nota fiscal."
+   - _tela:_ **linha do tempo** da compra: edital → julgamento → homologação → contrato → entrega com nota fiscal, que pisca no último passo.
+
+**Resumo:** "PEPS: o mais antigo sai primeiro" · "Use as três dimensões" · "Na entrega, nota fiscal".
+
+> Questões-alvo: f8c8684e-e482-5fbc-8051-4c48da64dd43, 01554d9b-4bc2-5482-b240-9bed7b0b25f1, 07aa1a49-f9d9-5b60-a1f6-0f6edc98eb20, d2015670-ae58-564f-87ea-80e1b0442c32, b3cca48b-5953-5427-b544-3c9cb43db031, 3f2c9a84-46bb-5b57-a8be-7f628da94e44
+> Fonte: Viana, Administração de materiais; Dias, Administração de materiais; Lei 14.133/2021, art. 140 (recebimento do objeto). Sem norma específica para armazenagem.
+
+---
+
+## VA-2134 · Pontos que mais caem: compras, tombamento e modais de transporte
+`pontos-administracao-materiais-3` · Administração de materiais · 6 questões · lote 0
+<!-- fila n=506 -->
+
+1. **abertura**
+   - "Quatro pontos de materiais e patrimônio: do pedido de compra ao transporte."
+   - _tela:_ **cartão**: uma etiqueta de patrimônio azul com código de barras girando na tela.
+2. **compras**
+   - "A função compras adquire bens e serviços com a qualidade certa, no prazo certo e ao menor custo possível. O objetivo é minimizar o custo, nunca maximizar."
+   - "As etapas: receber a necessidade, pesquisar fornecedores, cotar, negociar, emitir o pedido e acompanhar até a entrega."
+   - _tela:_ **fluxograma** de seis passos com um relógio, um selo de qualidade e um cifrão descendo ao longo da linha.
+3. **nota-fiscal**
+   - "Quando o material comprado chega, o documento que obrigatoriamente o acompanha é a nota fiscal. Edital, contrato e homologação ficam no processo, não na caixa."
+   - _tela:_ **cartão**: um caminhão descarregando caixas com a nota fiscal presa na primeira; edital e contrato ficam numa pasta ao fundo.
+4. **tombamento**
+   - "Tombamento de bens é dar entrada de um bem permanente no controle patrimonial. O bem recebe um número e uma plaqueta, e passa a ser acompanhado até a baixa."
+   - "Não confundir com o tombamento do patrimônio cultural, que protege prédios históricos."
+   - _tela:_ **linha do tempo** da vida do bem: chegada → número de tombo e plaqueta → uso e inventário → baixa. Fala 2: um prédio histórico aparece com o rótulo "outro tombamento".
+5. **modais**
+   - "Os modais de transporte são cinco: rodoviário, ferroviário, aquaviário, aéreo e dutoviário. O rodoviário é o mais usado no país e faz porta a porta, com custo fixo baixo."
+   - "Mas para longas distâncias e grandes volumes, trem e navio são mais competitivos."
+   - _tela:_ **mapa animado** do Brasil com caminhão, trem, navio, avião e duto, cada um traçando sua rota. Fala 2: uma régua de distância mostra o caminhão perdendo para o trem e o navio.
+
+**Resumo:** "Comprar: qualidade, prazo e menor custo" · "Tombar é registrar o bem permanente" · "Rodoviário: porta a porta, não longa distância".
+
+> Questões-alvo: 10f30110-99ec-5a03-ad31-bd5bfb18aaf6, bf101e53-bc2a-5621-98b4-ba9578d9697d, 467620af-7ce3-5e2a-a524-07dd7c980c58, 585d5f2d-9160-5d1f-963a-a383c742417f, 2ce712d5-ee34-5b07-bc92-1b0983ea395d, 8aa59bd0-82df-51e3-ae68-a353dcd60174
+> Fonte: Dias, Administração de materiais; Ballou, Logística empresarial; MCASP (controle patrimonial de bens móveis). Sem norma específica.
+
+---
+
+## VA-2135 · Pontos que mais caem: comunicação e atendimento na secretaria
+`pontos-atendimento-publico-1` · Atendimento ao público · 6 questões · lote 0
+<!-- fila n=507 -->
+
+1. **abertura**
+   - "Seis pontos de atendimento e comunicação, muito cobrados para quem trabalha em secretaria."
+   - _tela:_ **cartão**: um balcão de secretaria azul com um pai e um aluno chegando.
+2. **netiqueta**
+   - "Netiqueta são as boas maneiras na internet. Escrever tudo em maiúsculas parece grito, e repassar boato sem conferir é falta grave."
+   - _tela:_ **tabela comparativa**: mensagem em CAIXA ALTA (com ondas de som) × mensagem normal; um selo "confira a fonte" sobre um link.
+3. **secretaria**
+   - "A secretaria é o primeiro contato da família com a escola. Boas práticas: ouvir, se colocar no lugar do outro, informar com clareza e educação, e agir com ética."
+   - "Ficar irritado com o público é exatamente o que não se faz."
+   - _tela:_ **classificação em caixas**: quatro caixas verdes (ouvir, empatia, clareza, ética) e uma vermelha (irritação) que se apaga.
+4. **o-que-proporciona**
+   - "Quem se sente ouvido e respeitado leva uma boa imagem e espalha isso. O bom atendimento valoriza a pessoa e a instituição."
+   - _tela:_ **fluxograma**: atendimento bom → pessoa satisfeita → imagem positiva da escola, com estrelas surgindo.
+5. **qualidades**
+   - "Qualidades da comunicação eficiente: presteza, clareza, empatia e polidez. Desatenção é o oposto."
+   - _tela:_ **pirâmide e níveis**: as quatro qualidades empilhadas; "desatenção" tenta entrar e cai.
+6. **nao-verbal**
+   - "Comunicação verbal usa palavras, faladas ou escritas. A não verbal fala pelo corpo: expressões do rosto, gestos e postura. E ela muda a impressão de quem é atendido."
+   - _tela:_ **tabela comparativa**: verbal (balão de fala e papel) × não verbal (rosto, mãos, postura).
+7. **tipos**
+   - "Comunicação interpessoal acontece entre pessoas. A organizacional é a da instituição com seus públicos, por canais oficiais."
+   - _tela:_ **classificação em caixas**: duas pessoas conversando × prédio emitindo comunicados.
+
+**Resumo:** "Ouvir, empatia, clareza e ética" · "Não verbal: rosto, gesto e postura" · "Interpessoal é entre pessoas".
+
+> Questões-alvo: 40556d48-32df-5e43-a56b-1f86f495d395, 0be9d43f-65d3-549c-8da6-1fd87f757cf3, 86b36b75-badc-5651-bc2b-9fd8f520cbb6, 4eb26847-8fe1-5045-9f52-561749acc36d, af910200-677b-59e8-83b9-a1e73a0c38d1, 1aa7f215-988b-5f72-8d8e-bd54973c1365
+> Fonte: Lei 13.460/2017, art. 5º (diretrizes do atendimento ao usuário, planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm); Kunsch, Comunicação organizacional. Conteúdo conceitual.
+
+---
+
+## VA-2136 · Pontos que mais caem: folha de pagamento, juros e código Q
+`pontos-departamento-pessoal-folha-pagamento-1` · Departamento pessoal e folha de pagamento · 6 questões · lote 0
+<!-- fila n=508 -->
+
+1. **abertura**
+   - "Cinco pontos que vieram juntos na prova do administrativo: folha de pagamento, um pouco de matemática e o código usado no rádio."
+   - _tela:_ **cartão**: um holerite azul, uma calculadora e um rádio comunicador lado a lado.
+2. **folha-obrigacoes**
+   - "A empresa é obrigada a fazer a folha de pagamento de todos os segurados que trabalham para ela, mês a mês, e guardar os registros. Hoje essas informações vão para o eSocial."
+   - _tela:_ **cartão de lei**: "Lei 8.212/1991, art. 32" com um calendário mensal e o logotipo genérico de envio digital. ⚖️
+3. **folha-como-funciona**
+   - "A folha soma os proventos, como salário, horas extras e adicionais, e tira os descontos, como a contribuição ao INSS, o imposto de renda na fonte, faltas e a parte do vale-transporte."
+   - "O FGTS é depositado pelo empregador e não sai do salário do empregado."
+   - _tela:_ **tabela comparativa** em forma de holerite: coluna verde "proventos" e vermelha "descontos", com o líquido no rodapé. Fala 2: um cofrinho "FGTS" sai do lado da empresa.
+4. **juros**
+   - "Nos juros simples, a taxa incide sempre sobre o capital inicial. Mil reais a dois por cento ao mês rendem vinte reais todo mês."
+   - "Nos compostos, a taxa incide sobre o capital mais os juros já acumulados: é juros sobre juros."
+   - _tela:_ **contador e percentuais**: duas escadas, uma com degraus iguais (simples) e outra com degraus crescendo (compostos).
+5. **probabilidade**
+   - "Probabilidade numa escolha aleatória: um caso favorável sobre o total de opções. Se há quatro caminhos e só um é o certo, a chance de acertar no chute é um em quatro, vinte e cinco por cento."
+   - _tela:_ **classificação em caixas**: quatro portas, uma com estrela; a fração 1/4 vira 25% no contador.
+6. **codigo-q**
+   - "O código Q é usado no rádio por polícias, socorro e segurança. Alguns que caem: QAP é 'na escuta', QSL é 'entendido', QTH é 'local', QRL é 'estou ocupado'."
+   - _tela:_ **classificação em caixas**: cartões com o código de um lado e o significado do outro, virando em sequência. ⚖️
+
+**Resumo:** "Folha: proventos menos descontos" · "Simples sobre o capital; composto sobre juros" · "QSL é entendido".
+
+> Questões-alvo: a417b7f5-f6d4-5b84-b69d-af96266c07cf, 0c0d5510-e182-5f1d-b8d2-2f17e37c8b56, b8c6c453-8d16-582d-8557-74ee495125f0, 7170b9bb-de6c-55fd-8349-ff5ff1e4efa3, 25d1ddfa-1f6c-5f0c-9ea0-e6409fb1d5c9, 40cb2517-9100-5076-9b26-b047c68bc47d
+> Fonte: Lei 8.212/1991, art. 32, I (planalto.gov.br/ccivil_03/leis/l8212cons.htm); Decreto 3.048/1999, art. 225; Lei 8.036/1990, art. 15 (FGTS); código Q da UIT (uso operacional). ⚖️ O código Q não tem norma nacional única: conferir a tabela usada pela banca.
+
+---
+
+## VA-2137 · Pontos que mais caem: responsabilidade do Estado, tombamento e LINDB
+`pontos-direito-administrativo-2` · Direito administrativo · 6 questões · lote 0
+<!-- fila n=509 -->
+
+1. **abertura**
+   - "Cinco pontos de direito administrativo. Comece pelo que mais cai: a responsabilidade civil do Estado."
+   - _tela:_ **cartão**: martelo de juiz sobre um prédio público azul.
+2. **responsabilidade**
+   - "Pela Constituição, o Estado responde de forma objetiva pelos danos que seus agentes causarem nessa qualidade. A vítima não precisa provar culpa: basta o fato, o dano e a ligação entre eles."
+   - "Mas há excludentes, como culpa exclusiva da vítima e força maior. Se o agente agiu como particular, fora da função, o Estado não responde. E contra o agente que agiu com dolo ou culpa cabe ação de regresso."
+   - _tela:_ **fluxograma**: fato do agente → dano → nexo → indenização. Fala 2: três barreiras "culpa da vítima", "força maior", "fora da função" interrompem a seta; uma seta de volta "regresso" vai do Estado ao agente. ⚖️
+3. **tombamento-servidao**
+   - "Tombamento e servidão administrativa são intervenções que restringem a propriedade, sem tirar o dono. O tombamento protege o patrimônio histórico e cultural, como uma fachada antiga."
+   - "A servidão permite usar um imóvel para um serviço público, como passar uma linha de energia."
+   - _tela:_ **tabela comparativa**: casarão com selo "tombado" × terreno cortado por torres de energia com selo "servidão". As chaves da casa continuam com o dono nas duas.
+4. **perfeicao-validade-eficacia**
+   - "Ato perfeito é o que completou o ciclo de formação. Válido é o que está de acordo com a lei. Eficaz é o que já pode produzir efeitos."
+   - _tela:_ **classificação em caixas**: três selos sobre o mesmo documento: "ciclo completo", "conforme a lei", "pronto para efeitos".
+5. **contratos**
+   - "Contrato administrativo é o acordo da Administração para atender ao interesse público, com cláusulas exorbitantes: ela pode alterar e extinguir sozinha, fiscalizar e aplicar sanções."
+   - _tela:_ **pirâmide e níveis**: Administração acima do contratado, com quatro poderes saindo como setas.
+6. **lindb**
+   - "A Lei treze mil seiscentos e cinquenta e cinco, de dois mil e dezoito, mudou a LINDB. Quem decide não pode se apoiar só em valores abstratos: tem que considerar as consequências práticas."
+   - "Deve levar em conta as dificuldades reais do gestor, prever transição quando muda entendimento, e o agente só responde pessoalmente por dolo ou erro grosseiro."
+   - _tela:_ **cartão de lei** com os arts. 20, 22, 23 e 28 da LINDB, cada um acendendo com um ícone (balança, gestor com pilha de papel, ponte, carimbo "erro grosseiro").
+
+**Resumo:** "Estado responde objetivamente" · "Perfeito, válido, eficaz" · "LINDB: consequências práticas".
+
+> Questões-alvo: cd6bf574-613f-5cd3-8f87-eb3a12012a2c, b5fc4362-9e29-59e1-a035-b413a4625d73, 4eb181ae-4b4d-5a9f-8bcd-7e37d5f68d3a, 22c041b8-d0c8-5000-b717-88cb4c77ab9e, df0d13b7-13fa-5fde-93c1-847b4d5fc8fc, 3869c2a3-4fd0-594e-9efb-682d88ab1d25
+> Fonte: CF/1988, art. 37, §6º; Decreto-Lei 25/1937 (tombamento); Lei 14.133/2021, art. 104; Decreto-Lei 4.657/1942 (LINDB) com a Lei 13.655/2018, arts. 20 a 30 (planalto.gov.br/ccivil_03/decreto-lei/del4657.htm); Di Pietro, Direito Administrativo. ⚖️ Conferir o entendimento atual do STF sobre omissão do Estado.
+
+---
+
+## VA-2138 · Pontos que mais caem: clima organizacional, recrutamento e admissão
+`pontos-gestao-pessoas-1` · Gestão de pessoas · 6 questões · lote 0
+<!-- fila n=510 -->
+
+1. **abertura**
+   - "Quatro pontos de gestão de pessoas, do clima da equipe à chegada do novo servidor."
+   - _tela:_ **cartão**: um termômetro azul sobre um escritório com pessoas trabalhando.
+2. **clima**
+   - "Clima organizacional é a atmosfera que as pessoas percebem no trabalho. Ele afeta motivação, desempenho e satisfação."
+   - "É favorável quando atende às necessidades das pessoas, e desfavorável quando as frustra. Salário, chefia, desenvolvimento e relações entre colegas pesam no clima."
+   - _tela:_ **contador e percentuais**: o termômetro sobe quando entram ícones de reconhecimento e desce quando entram ícones de frustração. Fala 2: quatro fatores orbitam o termômetro.
+3. **recrutamento**
+   - "Recrutar é atrair candidatos. Pode ser interno, com quem já está na organização, ou externo. Fontes comuns: a própria empresa, outras empresas, escolas, universidades e agências."
+   - "Índice de absenteísmo não é fonte de recrutamento: é medida de faltas."
+   - _tela:_ **classificação em caixas**: "interno" e "externo", com as fontes caindo nas caixas; um gráfico de faltas é barrado.
+4. **admissao-integracao**
+   - "Depois da seleção vem a admissão: comunicar o resultado, conferir documentos, exame médico e registro. Em seguida, a integração apresenta a organização, as regras e a equipe ao novato."
+   - _tela:_ **linha do tempo** do novato: aprovado → documentos → exame → registro → integração com crachá.
+5. **servico-publico**
+   - "No serviço público, a regra é o concurso, pela Constituição. A admissão no cargo passa por três atos: nomeação, posse e entrada em exercício. Os prazos de cada um estão no estatuto de cada ente."
+   - _tela:_ **fluxograma** de três passos com ícones: diário oficial (nomeação), assinatura (posse), mesa de trabalho (exercício). ⚖️
+
+**Resumo:** "Clima: como as pessoas percebem o trabalho" · "Recrutamento interno e externo" · "Nomeação, posse e exercício".
+
+> Questões-alvo: 86e6849d-5425-5275-9b2d-b3d864def978, cedcba07-aa63-5401-b139-2be50ef3d9e1, 833634a5-1497-5e7a-9cf1-d78f99469fa1, c15a11e9-d3e2-5916-8fcc-7e11e4a92c70, 7b286242-a121-579a-a0e3-c7bcce71249e, af481c0d-b06e-5fcf-91bf-5c9a457dff8f
+> Fonte: Chiavenato, Gestão de pessoas e Recursos humanos; CF/1988, art. 37, II. Ensinado pela regra geral, sem estatuto de ente específico.
+
+---
+
+## VA-2139 · Pontos que mais caem: planejamento da licitação, preço estimado e garantia
+`pontos-licitacoes-lei-14-133-2` · Licitações (Lei 14.133/2021) · 6 questões · lote 0
+<!-- fila n=511 -->
+
+1. **abertura**
+   - "Seis pontos da fase de planejamento da Lei catorze mil cento e trinta e três, a parte que vem antes da disputa."
+   - _tela:_ **fluxograma** horizontal: fase preparatória (acesa) → divulgação do edital → propostas → julgamento → habilitação → recursos → homologação.
+2. **edital**
+   - "O ato que torna pública a disputa e dá início à fase externa é o edital. Circular, portaria e ata não fazem esse papel."
+   - _tela:_ **cartão** do edital sendo carimbado "publicado", com circular, portaria e ata esmaecidas atrás.
+3. **planejamento**
+   - "A fase preparatória é planejamento. Ela se alinha ao plano de contratações anual e às leis do orçamento, e pensa em tudo que pode interferir na contratação."
+   - _tela:_ **pirâmide e níveis**: orçamento na base, plano de contratações anual no meio, processo de compra no topo.
+4. **documentos**
+   - "Os documentos dessa fase: o estudo técnico preliminar, que mostra o problema e a melhor solução; o termo de referência, que descreve o objeto e traz os critérios de medição e de pagamento; e, nas obras, o anteprojeto ou os projetos básico e executivo, além da matriz de riscos."
+   - _tela:_ **classificação em caixas**: quatro pastas azuis (ETP, termo de referência, projetos, matriz de riscos); a régua e o cifrão "medição e pagamento" entram na pasta do termo de referência.
+5. **preco**
+   - "Para estimar o preço, a lei dá parâmetros: painéis oficiais de preços, contratações parecidas do poder público no último ano, mídia especializada e sites de referência, pesquisa direta com pelo menos três fornecedores e a base nacional de notas fiscais."
+   - _tela:_ **classificação em caixas**: cinco fontes de preço com ícones; uma sexta, fora da lista, tenta entrar e é barrada. ⚖️
+6. **mao-de-obra**
+   - "Em serviço contínuo com mão de obra exclusiva, como limpeza, o edital segue as regras gerais do artigo vinte e cinco. E a habilitação pode vir antes das propostas, desde que a decisão seja motivada e mostre o benefício."
+   - _tela:_ **fluxograma**: julgamento e habilitação trocam de lugar com um carimbo "ato motivado".
+7. **garantia**
+   - "A garantia: quem escolhe a modalidade é o contratado. Em regra vai até cinco por cento, até dez nas contratações complexas, e até trinta nas obras de grande vulto."
+   - "Em contrato contínuo com mais de um ano, a conta é sobre o valor anual. E a garantia é devolvida, atualizada, depois da execução fiel do contrato."
+   - _tela:_ **contador e percentuais** com três barras (5%, 10%, 30%). Fala 2: um cofre devolve a garantia com uma setinha de correção.
+
+**Resumo:** "Edital abre a fase externa" · "Termo de referência traz medição e pagamento" · "Garantia: 5%, 10% ou 30%".
+
+> Questões-alvo: 9f9a3053-cf61-50f0-9e37-b4d8aa5fc829, 4c6da796-b7ec-510e-899f-e8bbfe7b8ee0, 5989fec3-e31b-52ec-b132-068385ec4bb7, bd4d0169-f154-5031-b2ed-51e4f621f632, e6e95798-d878-57e2-8926-0cd9149aa6b2, 56c31f70-b498-56d0-be32-15a5208076c2
+> Fonte: Lei 14.133/2021, arts. 6º, XX a XXV, 17, §1º, 18, 23, §1º, 25, 96 a 101 (planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm); IN SEGES/ME 65/2021 (pesquisa de preços). ⚖️ Conferir os parâmetros do art. 23 e eventual atualização da IN.
+
+---
+
+## VA-2140 · Pontos que mais caem: eleição do prefeito e código de posturas
+`pontos-lei-organica-municipal-1` · Lei Orgânica Municipal · 5 questões · lote 0
+<!-- fila n=513 -->
+
+1. **abertura**
+   - "Quatro pontos de lei orgânica e de posturas municipais. Cada município tem a sua, mas as regras de base vêm da Constituição e se repetem."
+   - _tela:_ **cartão**: um livro "Lei Orgânica" genérico com a Constituição atrás, como a base de onde ele sai. Nenhum município citado.
+2. **eleicao**
+   - "Prefeito e vice são eleitos juntos, na mesma chapa, no primeiro domingo de outubro do ano anterior ao fim do mandato."
+   - "Segundo turno só existe em municípios com mais de duzentos mil eleitores, no último domingo de outubro."
+   - _tela:_ **linha do tempo** de outubro com o primeiro domingo destacado e um calendário opcional do último domingo marcado "mais de 200 mil eleitores". Fala 1: uma chapa com dois rostos vira um só bloco.
+3. **prefeito**
+   - "Pelas leis orgânicas, ao prefeito cabe propor projetos de lei, sancionar, promulgar e vetar as leis aprovadas pela Câmara Municipal, e regulamentar as leis por decreto."
+   - _tela:_ **classificação em caixas**: quatro carimbos do prefeito (propor, sancionar, vetar, regulamentar) sobre um projeto que vem da Câmara.
+4. **sancoes**
+   - "Sanção administrativa é a que a própria prefeitura aplica: multa, apreensão de bens, interdição e suspensão do alvará."
+   - "Detenção é pena criminal. Só o juiz aplica, por lei penal. O código de posturas não prende ninguém."
+   - _tela:_ **tabela comparativa**: "administrativa" (carimbo da prefeitura, quatro ícones) × "penal" (grade e martelo do juiz).
+5. **propaganda**
+   - "Publicidade nas vias públicas depende de licença do município, que pode cobrar taxa. E os códigos de posturas costumam proibir propaganda sonora perto de locais que precisam de sossego, como hospitais, escolas e asilos."
+   - _tela:_ **mapa animado** de um bairro genérico com círculos de silêncio em volta de hospital, escola e asilo; um carro de som para na borda do círculo.
+
+**Resumo:** "Eleição: 1º domingo de outubro" · "2º turno: mais de 200 mil eleitores" · "Posturas multam, não prendem".
+
+> Questões-alvo: 1f53c26d-9774-5442-871e-aa1fbd3f76ad, 650f0bf8-9714-5660-8454-28650093400d, d5d6bf2a-174b-5feb-a706-8ec42511d066, 484b1334-3917-54c4-86ff-d205e5b0be0a, b491559d-c1c0-5eee-9025-d05655ab01fb
+> Fonte: CF/1988, arts. 29, I e II, 30 e 77; Lei 9.504/1997, arts. 1º e 3º (planalto.gov.br/ccivil_03/leis/l9504.htm); CF, art. 5º, XXXIX e LIV (só lei penal e juiz impõem pena). As questões citam a lei orgânica e o código de posturas de outra cidade: o vídeo ensina a regra geral e diz que distâncias e prazos variam em cada município.
+
+---
+
+## VA-2141 · Pontos que mais caem: comunicação organizacional e pública
+`pontos-comunicacao-organizacional-1` · Comunicação organizacional · 7 questões · lote 0
+<!-- fila n=518 -->
+
+1. **abertura**
+   - "Cinco pontos de comunicação nas organizações, públicas e privadas."
+   - _tela:_ **cartão**: prédio azul emitindo ondas de comunicação para pessoas dentro e fora dele.
+2. **comunicacao-publica**
+   - "Comunicação pública segue legalidade, impessoalidade e transparência. A Lei de Acesso à Informação manda divulgar dados de interesse público mesmo sem pedido."
+   - "E a Política Nacional de Linguagem Simples, de dois mil e vinte e cinco, manda o poder público escrever de um jeito que o cidadão entenda. Vocabulário simples, objetivo e educado; nada rebuscado."
+   - _tela:_ **cartão de lei** com a LAI (Lei 12.527/2011) e a lei da linguagem simples; uma frase cheia de juridiquês se transforma numa frase curta. ⚖️
+3. **redes-sociais**
+   - "As redes sociais viraram canal oficial das organizações: são rápidas, têm alcance e permitem conversa com o público. Por isso precisam de planejamento e de resposta."
+   - _tela:_ **fluxograma**: postagem → alcance → comentários → resposta da organização, num celular.
+4. **elementos**
+   - "Todo processo de comunicação tem emissor, mensagem, canal, receptor, código e retorno, o feedback. E começa com um propósito."
+   - "Numa campanha, o primeiro passo é o diagnóstico: conhecer o público e a situação. Só depois vêm as peças, a divulgação e a avaliação."
+   - _tela:_ **linha do tempo** da campanha: diagnóstico (aceso) → planejamento → peças → veiculação → avaliação. Os elementos aparecem como peças num diagrama.
+5. **ruido-receptor**
+   - "O ruído também vem de quem recebe: desatenção, preconceito, cansaço, falta de conhecimento do assunto, ouvir só o que quer."
+   - _tela:_ **classificação em caixas**: cinco nuvens cinza em volta da cabeça do receptor, cada uma com um tipo de ruído.
+6. **interna**
+   - "Comunicação interna organizada evita boato, a famosa rádio-peão. A saída é um plano integrado, com canais de escuta e fluxo de informação nos dois sentidos."
+   - _tela:_ **tabela comparativa**: organograma com setas só descendo (riscado) × setas subindo e descendo com balões de escuta.
+
+**Resumo:** "Comunicação pública: transparente e simples" · "Campanha começa pelo diagnóstico" · "Comunicação interna é de mão dupla".
+
+> Questões-alvo: 269998a9-f61d-5d0b-9ba5-82fb9bea51f9, a7cf9956-d227-51dd-9b41-9645c52e0e1d, 13b28401-9921-5c79-8692-a58bcef18e52, bedc7878-1502-5774-a344-acabc578e35f, f4ee5a1e-e0f2-5902-9a95-d0ecc191927b, c5fcd158-d967-5172-ab13-8c78fc6b16b9, 57d52b4c-cad3-5efb-b7ad-daedef909fab
+> Fonte: CF/1988, art. 37, caput e §1º; Lei 12.527/2011, arts. 3º e 8º (planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm); Lei 15.263/2025 (Política Nacional de Linguagem Simples); Kunsch, Planejamento de relações públicas na comunicação integrada. ⚖️ Conferir número e texto da lei da linguagem simples no planalto.gov.br.
