@@ -1,6 +1,7 @@
 /**
  * D52: questões autorais (Leis de Palmital, Professor e comuns fracos), dos arquivos
  * `dados/autorais/**\/<assunto>.json`. Entram como `rascunho`: o dono revisa e publica no painel.
+ * D53: tudo vale para o concurso do pacote do edital (`--concurso`, Palmital se omitido).
  *
  * - `garantirEstruturaAutoral`: os assuntos novos, a unidade "Leis de Palmital" e uma seção (3
  *   lições e o baú) por assunto, com os mesmos ids da migração 0023. A trilha só mostra a seção
@@ -13,13 +14,15 @@ import { createHash } from 'node:crypto';
 import { and, count, eq, inArray, sql } from 'drizzle-orm';
 import { AREAS_CARGO, type AreaCargo, type SlugDisciplina } from '@fuse/shared';
 import {
-  areasDoAssuntoAutoral,
-  ArquivoAutoral,
-  ASSUNTOS_AUTORAIS_PALMITAL,
-  cargosDivergentes,
+  areasDoAssuntoAutoralNo,
+  arquivoAutoralDo,
+  cargosDivergentesNo,
   ordenarAlternativas,
+  pacoteDoConcurso,
+  type ArquivoAutoral,
   type AssuntoAutoral,
-} from '@fuse/shared/palmital2026';
+  type PacoteEdital,
+} from '@fuse/shared/editais';
 import type { BancoDados } from '../cliente.js';
 import {
   assuntos,
@@ -31,7 +34,6 @@ import {
   secoes,
   unidades,
 } from '../schema/tabelas.js';
-import { CONCURSO_PALMITAL } from '../seed/dados-base.js';
 import { idFixo } from '../seed/ids.js';
 import {
   FORMATO_PACOTE,
@@ -49,17 +51,22 @@ interface PlanoUnidade {
   ordem: number;
 }
 
-/** A matéria "Leis de Palmital": antes das específicas administrativas, onde estão os 4 cargos. */
-const LEIS_DE_PALMITAL: PlanoUnidade = {
-  chave: 'trilha:leis-palmital',
-  titulo: 'Leis de Palmital',
-  disciplina: 'especificos',
-  area: 'administrativo',
-  ordem: 19,
-};
+/** Palmital, o concurso dos comandos quando `--concurso` não vem. */
+const SLUG_PADRAO = 'palmital-pr-2026';
+
+/** Pacote do edital do concurso (erro claro quando o concurso ainda não tem pacote). */
+export function pacoteDoImportador(slug: string = SLUG_PADRAO): PacoteEdital {
+  const p = pacoteDoConcurso(slug);
+  if (!p) throw new Error(`O concurso ${slug} não tem pacote em packages/shared/src/editais.`);
+  return p;
+}
 
 /** Unidade da seção do assunto (as chaves e ordens são as do pacote de conteúdo). */
-export function unidadeDoAssuntoAutoral(chave: string, a: AssuntoAutoral): PlanoUnidade {
+export function unidadeDoAssuntoAutoral(
+  chave: string,
+  a: AssuntoAutoral,
+  p: PacoteEdital = pacoteDoImportador(),
+): PlanoUnidade {
   if (a.disciplina !== 'especificos') {
     const i = (['portugues', 'matematica', 'gerais'] as const).indexOf(a.disciplina);
     return {
@@ -70,8 +77,16 @@ export function unidadeDoAssuntoAutoral(chave: string, a: AssuntoAutoral): Plano
       ordem: 10 + i,
     };
   }
-  if (chave.startsWith('palmital-')) return LEIS_DE_PALMITAL;
-  const area = areasDoAssuntoAutoral(a)[0]!;
+  const leis = p.unidadeLeisLocais;
+  if (leis && chave.startsWith(leis.prefixo))
+    return {
+      chave: leis.chave,
+      titulo: leis.titulo,
+      disciplina: 'especificos',
+      area: leis.area,
+      ordem: leis.ordem,
+    };
+  const area = areasDoAssuntoAutoralNo(p, a)[0]!;
   return {
     chave: `trilha:especificos:${area}`,
     titulo: TITULO_AREA[area],
@@ -90,13 +105,16 @@ export interface ResumoEstrutura {
 /** Cria o que faltar (idempotente). Devolve o id do assunto de cada chave da regra. */
 export async function garantirEstruturaAutoral(
   tx: BancoDados,
+  p: PacoteEdital = pacoteDoImportador(),
 ): Promise<{ idAssunto: Map<string, string>; resumo: ResumoEstrutura }> {
-  const concursoId = idFixo(CONCURSO_PALMITAL.chave);
+  // Pelo slug: o concurso clonado no painel (D53) não tem o id fixo do seed.
   const [concurso] = await tx
     .select({ id: concursos.id })
     .from(concursos)
-    .where(eq(concursos.id, concursoId));
-  if (!concurso) throw new Error('Concurso de Palmital não existe: rode o seed antes.');
+    .where(eq(concursos.slug, p.slug));
+  if (!concurso)
+    throw new Error(`Concurso ${p.slug} não existe: rode o seed ou crie no painel antes.`);
+  const concursoId = concurso.id;
   const idDisciplina = new Map(
     (await tx.select({ id: disciplinas.id, slug: disciplinas.slug }).from(disciplinas)).map((d) => [
       d.slug,
@@ -107,7 +125,7 @@ export async function garantirEstruturaAutoral(
   const idAssunto = new Map<string, string>();
   const unidadesMexidas = new Set<string>();
 
-  for (const [chave, a] of Object.entries(ASSUNTOS_AUTORAIS_PALMITAL)) {
+  for (const [chave, a] of Object.entries(p.assuntosAutorais)) {
     const disciplinaId = idDisciplina.get(a.disciplina)!;
     const novos = await tx
       .insert(assuntos)
@@ -126,7 +144,7 @@ export async function garantirEstruturaAutoral(
       .where(and(eq(assuntos.disciplinaId, disciplinaId), eq(assuntos.slug, a.slug)));
     idAssunto.set(chave, assunto!.id);
 
-    const u = unidadeDoAssuntoAutoral(chave, a);
+    const u = unidadeDoAssuntoAutoral(chave, a, p);
     const unidadeId = idFixo(`${u.chave}:${concursoId}`);
     await tx
       .insert(unidades)
@@ -254,12 +272,12 @@ async function autoraisPorStatus(db: BancoDados): Promise<Record<string, number>
 }
 
 /** A questão como entra no banco: alternativas na ordem final e o gabarito que as acompanha. */
-function questaoFinal(assunto: string, q: ArquivoAutoral['questoes'][number]) {
-  const regra = ASSUNTOS_AUTORAIS_PALMITAL[assunto]!;
+function questaoFinal(p: PacoteEdital, assunto: string, q: ArquivoAutoral['questoes'][number]) {
+  const regra = p.assuntosAutorais[assunto]!;
   return {
     ...ordenarAlternativas(q.alternativas, q.gabarito, idQuestaoAutoral(assunto, q.enunciado)),
     regra,
-    areas: areasDoAssuntoAutoral(regra),
+    areas: areasDoAssuntoAutoralNo(p, regra),
     dificuldade: q.dificuldade ?? 2,
     textoApoio: q.textoApoio ?? null,
     enunciado: q.enunciado,
@@ -277,20 +295,24 @@ Fonte: ${q.fonte}`,
  * Valida os arquivos e devolve os problemas (vazio = ok): o Zod do formato e, depois, o mesmo
  * validador do `conteudo:aplicar`, com a questão já na forma final.
  */
-export function validarArquivosAutorais(arquivos: readonly ArquivoLido[]): string[] {
+export function validarArquivosAutorais(
+  arquivos: readonly ArquivoLido[],
+  p: PacoteEdital = pacoteDoImportador(),
+): string[] {
+  const ArquivoAutoral = arquivoAutoralDo(p);
   return arquivos.flatMap((a) => {
     const r = ArquivoAutoral.safeParse(a.conteudo);
     if (!r.success)
       return r.error.issues.map(
         (i) => `${a.caminho}: ${i.path.join('.') || '(arquivo)'}: ${i.message}`,
       );
-    const regra = ASSUNTOS_AUTORAIS_PALMITAL[r.data.assunto]!;
+    const regra = p.assuntosAutorais[r.data.assunto]!;
     const pacote = {
       formato: FORMATO_PACOTE,
       assuntos: [{ disciplina: regra.disciplina, slug: regra.slug, nome: regra.nome }],
       provas: [{ url: a.caminho, cargo: '', ano: null, orgao: '' }],
       questoes: r.data.questoes.map((q, i) => {
-        const f = questaoFinal(r.data.assunto, q);
+        const f = questaoFinal(p, r.data.assunto, q);
         return {
           ...f,
           prova: a.caminho,
@@ -308,9 +330,11 @@ export function validarArquivosAutorais(arquivos: readonly ArquivoLido[]): strin
 export async function importarAutorais(
   db: BancoDados,
   arquivos: readonly ArquivoLido[],
-  opcoes: { confirmar: boolean },
+  opcoes: { confirmar: boolean; concurso?: string },
 ): Promise<RelatorioImportacao> {
-  const erros = validarArquivosAutorais(arquivos);
+  const p = pacoteDoImportador(opcoes.concurso);
+  const ArquivoAutoral = arquivoAutoralDo(p);
+  const erros = validarArquivosAutorais(arquivos, p);
   if (erros.length)
     throw new Error(
       `Arquivos inválidos (${erros.length} problemas):\n- ${erros.slice(0, 50).join('\n- ')}`,
@@ -344,7 +368,7 @@ export async function importarAutorais(
       novas: 0,
       existentes: 0,
       repetidas: 0,
-      cargosDivergentes: cargosDivergentes(arq),
+      cargosDivergentes: cargosDivergentesNo(p, arq),
     };
     for (const q of arq.questoes) {
       const id = idQuestaoAutoral(arq.assunto, q.enunciado);
@@ -362,14 +386,14 @@ export async function importarAutorais(
   if (!opcoes.confirmar) return { linhas, antes, depois: antes, estrutura: null, gravado: false };
 
   return db.transaction(async (tx) => {
-    const { idAssunto, resumo } = await garantirEstruturaAutoral(tx);
+    const { idAssunto, resumo } = await garantirEstruturaAutoral(tx, p);
     const idDisciplina = new Map(
       (await tx.select({ id: disciplinas.id, slug: disciplinas.slug }).from(disciplinas)).map(
         (d) => [d.slug, d.id],
       ),
     );
     for (const { assunto, id, q } of valores) {
-      const { regra, ...f } = questaoFinal(assunto, q);
+      const { regra, ...f } = questaoFinal(p, assunto, q);
       await tx
         .insert(questoes)
         .values({
@@ -387,7 +411,12 @@ export async function importarAutorais(
     await tx.insert(auditoria).values({
       acao: 'autorais.importar',
       alvo: 'questoes',
-      detalhes: { origem: 'cli:autorais:importar', novas: valores.length, estrutura: resumo },
+      detalhes: {
+        origem: 'cli:autorais:importar',
+        concurso: p.slug,
+        novas: valores.length,
+        estrutura: resumo,
+      },
       motivo: 'CLI autorais:importar',
       depois: { ids: valores.map((v) => v.id) },
     });
@@ -407,7 +436,7 @@ export function descreverImportacaoAutorais(r: RelatorioImportacao): string {
     );
     if (l.cargosDivergentes)
       saida.push(
-        '    AVISO: os cargos do arquivo diferem da regra ASSUNTOS_AUTORAIS_PALMITAL (vale a regra).',
+        '    AVISO: os cargos do arquivo diferem da regra do pacote do edital (vale a regra).',
       );
   }
   saida.push(`Antes: ${fmt(r.antes)}`);

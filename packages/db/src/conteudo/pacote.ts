@@ -35,7 +35,6 @@ import {
   unidades,
 } from '../schema/tabelas.js';
 import { linhasProvasOrigem } from '../seed/catalogo.js';
-import { CONCURSO_PALMITAL } from '../seed/dados-base.js';
 import { idFixo } from '../seed/ids.js';
 
 export const FORMATO_PACOTE = 'fuse-aprova/conteudo@1';
@@ -165,14 +164,20 @@ export interface ResumoPacote {
   versaoConteudo: number;
 }
 
-export async function aplicarPacote(db: BancoDados, pacote: PacoteConteudo): Promise<ResumoPacote> {
+/** D53: `slugConcurso` é o slug do concurso da trilha (Palmital se omitido). */
+export async function aplicarPacote(
+  db: BancoDados,
+  pacote: PacoteConteudo,
+  slugConcurso = 'palmital-pr-2026',
+): Promise<ResumoPacote> {
   const erros = validarPacote(pacote);
   if (erros.length) throw new Error(`Pacote inválido:\n- ${erros.slice(0, 30).join('\n- ')}`);
 
   return db.transaction(async (tx) => {
-    const concursoId = idFixo(CONCURSO_PALMITAL.chave);
-    const [concurso] = await tx.select().from(concursos).where(eq(concursos.id, concursoId));
-    if (!concurso) throw new Error('Concurso de Palmital não existe: rode o seed antes.');
+    // Pelo slug: o concurso clonado no painel (D53) não tem o id fixo do seed.
+    const [concurso] = await tx.select().from(concursos).where(eq(concursos.slug, slugConcurso));
+    if (!concurso) throw new Error(`Concurso ${slugConcurso} não existe: rode o seed antes.`);
+    const concursoId = concurso.id;
     const idDisciplina = Object.fromEntries(
       (await tx.select({ id: disciplinas.id, slug: disciplinas.slug }).from(disciplinas)).map(
         (d) => [d.slug, d.id],
