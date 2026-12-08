@@ -46,3 +46,6 @@ e2e/relatorio-visual/img/
 
 # videoaulas: MP4 gerados pelo Remotion, publicados direto na VPS
 /videoaulas/
+
+# PDFs digitalizados das leis (130 MB): ficam só na máquina; os .txt vão para o git
+dados/legislacao/**/*.pdf
