@@ -2123,3 +2123,306 @@ Roteiros da fila `docs/plano-conteudo/fila-videos.json` com área "Saúde". Form
 **Questões-alvo:** 54224726-fd5d-588c-86c2-1d844761a17a · d3ee3c36-b0c3-5647-bf0b-9bfafa0cc87c · ac4bb30b-822a-5d0f-a3b7-28c88b8540a0
 
 > Fonte: Glasgow Coma Scale, com a versão com reatividade pupilar (Brennan et al., 2018; glasgowcomascale.org); protocolos de suporte avançado do SAMU 192 (gov.br/saude). As três respostas e os pontos de cada uma ficam no VA-202.
+
+---
+
+## VA-270 · Planejamento familiar: métodos, atividades e a lei da esterilização
+`planejamento-familiar-metodos` (slug da fila: `conceitos-planejamento-familiar-conceptivos-contraceptivos`) · Saúde da mulher · 9 questões · fila nº 274
+
+1. **direito**
+   - "Planejamento familiar, ou reprodutivo, é um direito: decidir se quer ter filhos, quantos e quando. Ele inclui tanto evitar a gravidez quanto ajudar a engravidar."
+   - _tela:_ [tabela comparativa] contraceptivo: evitar × conceptivo: ajudar a engravidar.
+2. **atividades**
+   - "O serviço tem três tipos de atividade: educativas, em grupo; aconselhamento, a conversa individual para a pessoa escolher; e clínicas, como consulta e exames."
+   - _tela:_ [classificação em caixas] três caixas: grupo · conversa · consulta.
+3. **metodos**
+   - "Os métodos se dividem em grupos. Naturais, ou comportamentais: identificam o período fértil para evitar relação nesses dias, como tabelinha e muco. De barreira: põem um obstáculo ao espermatozoide, como camisinha e diafragma."
+   - _tela:_ [classificação em caixas] caixas "naturais" e "barreira" enchendo.
+4. **mais**
+   - "Hormonais: pílula, injeção e implante. DIU, de cobre ou hormonal. E os definitivos: laqueadura e vasectomia."
+   - _tela:_ [pirâmide] dos naturais na base aos definitivos no topo.
+5. **lei**
+   - "A lei do planejamento familiar mudou em 2022. Para laqueadura ou vasectomia: ter mais de 21 anos ou pelo menos dois filhos vivos, e esperar 60 dias entre o pedido e a cirurgia. Não precisa mais da autorização do cônjuge, e a laqueadura pode ser feita no parto, se o prazo foi cumprido."
+   - _tela:_ [linha do tempo] pedido → 60 dias → cirurgia, com "cônjuge ✗" riscado.
+6. **pergunta**
+   - "Pergunta-relâmpago: método que identifica o período fértil pelo muco é natural ou de barreira?"
+   - _tela:_ [pergunta-relâmpago] as caixas piscam.
+
+**Resumo:** "Naturais · barreira · hormonais · DIU · definitivos" · "Esterilização: 21 anos ou 2 filhos, 60 dias".
+
+**Questões-alvo:** 237f18ff-2e9f-5b8c-85e5-674a8b9d91c0 · 7c7e8757-593e-5fd0-9f4d-479273774d26 · 846d0bc3-9ed6-5c72-aad1-7dabb72c5797 · 95859fbe-a180-5e9a-b040-cabbf65923a6
+
+> ⚖️ Lei 9.263/1996, art. 10, com a redação da Lei 14.443/2022 (planalto.gov.br/ccivil_03/leis/l9263.htm); conferir o texto antes de gravar. *Caderno de Atenção Básica nº 26* (bvsms.saude.gov.br).
+
+---
+
+## VA-271 · Para que serve a visita domiciliar do ACS
+`visita-domiciliar-acs` (slug da fila: `para-que-serve-visita-domiciliar`) · Visita domiciliar · 9 questões · fila nº 275
+
+1. **o-que**
+   - "A visita domiciliar é o principal instrumento do ACS. Ela cria vínculo, mostra a realidade da família e leva a unidade de saúde até a casa."
+   - _tela:_ [cartão de lei] ACS na porta de uma casa, com uma linha até a UBS.
+2. **nao-e**
+   - "Ela não é fiscalização nem vistoria. É um encontro de cuidado, com respeito à casa e às regras da família."
+   - _tela:_ [tabela comparativa] ~vistoria~ × *encontro de cuidado*.
+3. **planejar**
+   - "Visita boa é planejada: tem objetivo, é combinada com a família, prioriza quem tem mais risco e termina com registro."
+   - _tela:_ [fluxograma] planejar → combinar → visitar → registrar → voltar à equipe.
+4. **educacao**
+   - "Na visita, o ACS orienta: vacina, sinais de perigo, uso dos serviços, higiene e alimentação. Ele educa, mas não prescreve remédio."
+   - _tela:_ [classificação em caixas] quatro ícones de orientação e um de receita riscado.
+5. **rn**
+   - "Na visita ao recém-nascido, de preferência na primeira semana, o ACS observa a amamentação, o umbigo, a cor da pele por causa da icterícia, confere as vacinas e o teste do pezinho e lembra a consulta na UBS."
+   - _tela:_ [linha do tempo] nascimento → 1ª semana: visita → consulta na UBS.
+6. **pergunta**
+   - "Pergunta-relâmpago: chegar de surpresa, sem combinar, é a melhor forma de criar vínculo?"
+   - _tela:_ [pergunta-relâmpago] relógio e porta fechada.
+
+**Resumo:** "Vínculo, não vistoria" · "Planejada, combinada, registrada" · "Recém-nascido: primeira semana".
+
+**Questões-alvo:** 844d38a8-5681-55c5-b7e4-8acbed86bdf7 · 9daa3d9f-cfc4-53c2-8afb-d7d9e495142f · f6196eb6-8c2c-594f-bd71-02f2a7bc389e · 81aee909-665e-560d-8d5d-fab60e9a2914
+
+> Fonte: Lei 11.350/2006, art. 3º, § 2º (visita casa a casa); Ministério da Saúde, *Guia Prático do Agente Comunitário de Saúde* (bvsms.saude.gov.br) e *Caderneta da Criança*.
+
+---
+
+## VA-272 · Sífilis: agente, fases e transmissão
+`sifilis-caracteristicas` (slug da fila: `caracteristicas-gerais-sifilis`) · Doenças transmissíveis · 5 questões · fila nº 279
+
+1. **agente**
+   - "A sífilis é causada por uma bactéria em espiral, o *Treponema pallidum*. Ela tem cura com penicilina benzatina."
+   - _tela:_ [cartão de lei] espiral com o nome da bactéria e uma seringa de penicilina.
+2. **transmissao**
+   - "Passa principalmente por relação sexual sem camisinha, mas também da mãe para o bebê, na gestação ou no parto. Por isso não é 'apenas' sexual."
+   - _tela:_ [fluxograma] duas setas: casal · mãe → bebê.
+3. **fases**
+   - "Primária: uma ferida indolor no local do contato, o cancro duro, que some sozinha. Secundária: manchas pelo corpo, inclusive na palma da mão e na sola do pé, e lesões na boca."
+   - _tela:_ [linha do tempo] ferida → manchas nas mãos e pés.
+4. **latente**
+   - "Depois vem a latente, sem sintoma nenhum, que pode durar anos. E a terciária, que atinge coração, nervos, ossos e pele."
+   - "O sumiço dos sinais engana: a pessoa acha que sarou e continua transmitindo."
+   - _tela:_ [linha do tempo] trecho cinza longo "latente" → terciária com coração e cérebro.
+5. **gestante**
+   - "Na gestação, o teste rápido é feito no início do pré-natal, no terceiro trimestre e no parto. Tratar a gestante e a parceria evita a sífilis congênita."
+   - _tela:_ [linha do tempo] gestação com três marcas de teste.
+6. **pergunta**
+   - "Pergunta-relâmpago: a ferida da sífilis primária dói?"
+   - _tela:_ [pergunta-relâmpago] cancro com um ponto de interrogação.
+
+**Resumo:** "Bactéria, cura com penicilina" · "Sexual e da mãe para o bebê" · "Primária, secundária, latente, terciária".
+
+**Questões-alvo:** 676f5d6c-ee5a-54f8-9734-f640a98685ad · 4d9a399b-6357-553a-8a42-87b8d8a70c67 · 276e0fbe-61b5-5cd3-a647-bea2e6d4ab1c
+
+> Fonte: Ministério da Saúde, *PCDT para Atenção Integral às Pessoas com IST* e *PCDT para Prevenção da Transmissão Vertical de HIV, Sífilis e Hepatites Virais* (gov.br/aids); conferir os momentos de testagem na gestante no PCDT vigente.
+
+---
+
+## VA-273 · Remédios do diabetes: como cada um baixa o açúcar
+`mecanismos-antidiabeticos` (slug da fila: `mecanismos-remedios-diabetes`) · Farmacologia · 5 questões · fila nº 280
+
+1. **metformina**
+   - "A metformina é a primeira escolha no tipo 2. Ela reduz a produção de glicose pelo fígado e melhora a ação da insulina. Sozinha, quase não causa hipoglicemia."
+   - _tela:_ [fluxograma] fígado com a torneira de glicose fechando.
+2. **sulfonilureia**
+   - "As sulfonilureias, como glibenclamida e gliclazida, obrigam o pâncreas a liberar insulina. Por isso podem causar hipoglicemia e ganho de peso."
+   - _tela:_ [cartão de lei] pâncreas sendo apertado, gotas de insulina saindo.
+3. **glp1**
+   - "Os agonistas de GLP-1, os terminados em -glutida, como semaglutida, imitam um hormônio do intestino: aumentam a insulina só quando o açúcar está alto, freiam o glucagon, esvaziam o estômago devagar e tiram a fome. Ajudam a perder peso. A tirzepatida age em GLP-1 e GIP."
+   - _tela:_ [classificação em caixas] quatro efeitos: insulina ↑ · glucagon ↓ · estômago lento · fome ↓.
+4. **sglt2**
+   - "Os inibidores de SGLT2, os terminados em -gliflozina, como dapagliflozina, fazem o rim jogar açúcar na urina. Além do diabetes, protegem coração e rim."
+   - _tela:_ [fluxograma] rim → glicose saindo na urina; ícones de coração e rim com escudo.
+5. **sufixos**
+   - "Resumo pelos nomes: -formina, fígado. Gli-, pâncreas. -glutida, hormônio do intestino. -gliflozina, rim."
+   - _tela:_ [tabela comparativa] sufixo × órgão-alvo.
+6. **pergunta**
+   - "Pergunta-relâmpago: qual dessas classes aumenta a perda de glicose pela urina?"
+   - _tela:_ [pergunta-relâmpago] gota de urina com açúcar.
+
+**Resumo:** "Metformina: fígado" · "Sulfonilureia: pâncreas, hipoglicemia" · "-glutida: GLP-1, peso ↓" · "-gliflozina: rim, coração".
+
+**Questões-alvo:** bc3aa178-9242-51fe-9ea1-ad4d84ecf8f5 · 9dff0be6-e50b-551f-b1ca-0a7c09f903ad · a5716c2b-a8e9-5820-ba9a-a7f3ff5ab73e · 2a80317a-e5f0-504d-9724-cd39e6823ebd
+
+> Fonte: Diretriz da Sociedade Brasileira de Diabetes (diretriz.diabetes.org.br) e *RENAME* vigente (gov.br/saude); sem norma a conferir no conteúdo de mecanismo.
+
+---
+
+## VA-274 · As camadas do útero e as camadas da pele
+`camadas-utero-pele` (slug da fila: `camadas-utero`) · Anatomia e fisiologia · 8 questões · fila nº 285
+
+1. **utero**
+   - "O útero tem três camadas, de dentro para fora: endométrio, miométrio e perimétrio."
+   - _tela:_ [pirâmide] corte do útero com três anéis acendendo de dentro para fora.
+2. **endometrio**
+   - "O endométrio é o revestimento de dentro. Ele engrossa todo mês, descama na menstruação, e é nele que o embrião se implanta, na nidação."
+   - _tela:_ [linha do tempo] endométrio engrossando e descamando ao longo do ciclo.
+3. **miometrio**
+   - "O miométrio é a camada de músculo, a mais grossa. É ele que contrai no parto."
+   - "O perimétrio é a capa de fora, uma serosa ligada ao peritônio."
+   - _tela:_ [classificação em caixas] músculo contraindo · capa lisa.
+4. **pele**
+   - "A pele também tem três camadas. A epiderme, por fora, sem vasos. A derme, de tecido conjuntivo, com vasos, nervos, glândulas e folículos dos pelos. E a hipoderme, de gordura."
+   - _tela:_ [pirâmide] corte da pele com três faixas.
+5. **epiderme**
+   - "Dentro da epiderme, o estrato córneo é o mais externo, de células mortas cheias de queratina que descamam. O basal, ou germinativo, é o mais profundo e fabrica células novas."
+   - _tela:_ [linha do tempo] células nascendo embaixo e subindo até descamar.
+6. **pergunta**
+   - "Pergunta-relâmpago: qual camada do útero contrai no parto?"
+   - _tela:_ [pergunta-relâmpago] os três anéis piscam.
+
+**Resumo:** "Útero: endométrio, miométrio, perimétrio" · "Endométrio: menstrua e recebe o embrião" · "Pele: epiderme, derme, hipoderme".
+
+**Questões-alvo:** 31687b5e-d2d1-5f38-95a9-3cdd195c8811 · 54690808-8324-5748-8d73-5eefb13dcbe9 · 21d638b0-5c39-510a-b54d-15170015df88 · 700c2cd1-d692-52ee-9156-c531c303fbd3
+
+> Fonte: anatomia básica; sem norma a conferir. O pacote do tema mistura útero e pele, por isso o vídeo cobre os dois.
+
+---
+
+## VA-275 · Siglas da saúde do trabalhador
+`siglas-saude-trabalhador` (slug da fila: `siglas-programas-saude-trabalhador`) · Saúde do trabalhador · 8 questões · fila nº 286
+
+1. **empresa**
+   - "Dentro da empresa, as siglas vêm das normas regulamentadoras. PCMSO é o Programa de Controle Médico de Saúde Ocupacional, da NR-7: exames admissional, periódico, de retorno, de mudança de função e demissional."
+   - _tela:_ [cartão de lei] "PCMSO · NR-7" com os cinco exames em fila.
+2. **outras**
+   - "PGR é o Programa de Gerenciamento de Riscos, da NR-1, que substituiu o antigo PPRA. SESMT é o serviço de segurança e medicina do trabalho. CIPA é a comissão interna de prevenção de acidentes, que agora também cuida do assédio. EPI é o equipamento de proteção individual."
+   - _tela:_ [classificação em caixas] quatro siglas com ícone: prancheta · cruz · grupo · capacete.
+3. **cat**
+   - "CAT é a Comunicação de Acidente de Trabalho, emitida em todo acidente ou doença ligada ao trabalho."
+   - _tela:_ [cartão de lei] formulário "CAT".
+4. **sus**
+   - "No SUS, as siglas são outras. RENAST é a rede nacional de atenção à saúde do trabalhador. CEREST é o centro de referência dessa rede na região. VISAT é a vigilância em saúde do trabalhador."
+   - _tela:_ [fluxograma] RENAST → CEREST → VISAT nos locais de trabalho.
+5. **saude-mental**
+   - "E uma novidade de 2024: a Lei 14.831 criou o Certificado Empresa Promotora da Saúde Mental, para empresas com ações de cuidado e prevenção."
+   - _tela:_ [linha do tempo] 2024 "Lei 14.831 · certificado".
+6. **pergunta**
+   - "Pergunta-relâmpago: o exame admissional faz parte de qual programa?"
+   - _tela:_ [pergunta-relâmpago] siglas girando.
+
+**Resumo:** "PCMSO: NR-7, exames" · "PGR: NR-1, riscos" · "CEREST e RENAST: rede do SUS".
+
+**Questões-alvo:** f1d5ffed-0240-5cbf-9d44-d6835c5954d9 · c53803ba-aa1a-5cb0-b4d4-3b062bd53b00 · 2262cb52-ded5-525a-820a-04583bcf15c0 · 3fe965a7-6ddf-56d2-a9ae-cd4b0e7c5c6f
+
+> ⚖️ NR-1, NR-5, NR-7 (gov.br/trabalho-e-emprego); Política Nacional de Saúde do Trabalhador e da Trabalhadora, Portaria 1.823/2012 (bvsms.saude.gov.br); Lei 14.831/2024 (planalto.gov.br) — conferir as diretrizes e a validade do certificado antes de citar.
+
+---
+
+## VA-276 · Política de Atenção Integral à Saúde da Mulher e a Rede Alyne
+`saude-mulher-politica-rede-alyne` (slug da fila: `saude-mulher`, genérico demais) · Saúde da mulher · 8 questões · fila nº 287
+
+1. **antes**
+   - "Por muito tempo, a saúde da mulher no SUS foi só gravidez e parto. Em 1984, o PAISM, Programa de Assistência Integral à Saúde da Mulher, ampliou o olhar para a vida toda."
+   - _tela:_ [linha do tempo] antes: só barriga → 1984 PAISM: mulher inteira.
+2. **politica**
+   - "Em 2004 veio a Política Nacional de Atenção Integral à Saúde da Mulher: planejamento reprodutivo, pré-natal, parto, câncer de mama e colo, climatério, violência e saúde mental."
+   - _tela:_ [classificação em caixas] sete caixas em volta de uma silhueta.
+3. **reprodutivo**
+   - "Planejamento reprodutivo é um direito e vai além de escolher um método: inclui informação, acesso e acompanhamento, para homens e mulheres."
+   - _tela:_ [cartão de lei] "direito, não só método".
+4. **rede**
+   - "Para gestação, parto e bebê, o SUS organiza uma rede. A Rede Cegonha, de 2011, foi substituída em 2024 pela Rede Alyne, com foco em reduzir a mortalidade materna, sobretudo entre mulheres negras."
+   - _tela:_ [linha do tempo] 2011 Rede Cegonha → 2024 Rede Alyne.
+5. **cuidado**
+   - "O cuidado segue a linha: pré-natal desde cedo, parto seguro, puerpério com consulta na primeira semana e acompanhamento do bebê."
+   - _tela:_ [fluxograma] pré-natal → parto → puerpério → bebê.
+6. **pergunta**
+   - "Pergunta-relâmpago: qual rede substituiu a Rede Cegonha?"
+   - _tela:_ [pergunta-relâmpago] dois cartões virando.
+
+**Resumo:** "PAISM 1984 → Política 2004" · "Planejamento reprodutivo é direito" · "Rede Cegonha → Rede Alyne (2024)".
+
+**Questões-alvo:** 207ca7be-706d-5d07-a9fe-43ac94cde3c7 · 237f18ff-2e9f-5b8c-85e5-674a8b9d91c0
+
+> Fonte: Ministério da Saúde, *Política Nacional de Atenção Integral à Saúde da Mulher* (2004, bvsms.saude.gov.br); Rede Alyne: Portarias GM/MS 5.349 e 5.350/2024, que alteram as Portarias de Consolidação nº 3 e nº 6/2017 (conferidas em conass.org.br em 08/12/2026). O pacote genérico repete temas que já têm vídeo (parto, colo do útero), por isso este cobre a política.
+
+---
+
+## VA-277 · Conceito legal de vigilância sanitária, palavra por palavra
+`vigilancia-sanitaria-conceito-legal` (slug da fila: `conceito-legal-vigilancia-sanitaria`) · Vigilância em saúde · 11 questões · fila nº 288
+
+1. **origem**
+   - "Vigilância vem do latim *vigilare*, vigiar. A ideia de controlar o que pode adoecer a população é antiga, mas o conceito que cai na prova está na Lei 8.080."
+   - _tela:_ [linha do tempo] *vigilare* → polícia sanitária → 1990 Lei 8.080.
+2. **verbos**
+   - "Primeira parte: um conjunto de ações capaz de eliminar, diminuir ou prevenir riscos à saúde."
+   - _tela:_ [cartão de lei] três verbos acendendo: eliminar · diminuir · prevenir.
+3. **onde**
+   - "Segunda parte: intervir nos problemas sanitários do meio ambiente, da produção e circulação de bens e da prestação de serviços de interesse da saúde."
+   - _tela:_ [classificação em caixas] três caixas: ambiente · bens · serviços.
+4. **abrange**
+   - "E ela abrange dois controles: dos bens de consumo ligados à saúde, em todas as etapas, da produção ao consumo; e dos serviços ligados à saúde."
+   - "Ou seja: não é só produto, e não é só no comércio."
+   - _tela:_ [fluxograma] fábrica → transporte → loja → casa, com um escudo em cada etapa.
+5. **vizinhas**
+   - "Compare com a epidemiológica, que conhece, detecta e previne mudanças nos fatores que causam doença, e com a saúde do trabalhador, que protege quem trabalha."
+   - _tela:_ [tabela comparativa] sanitária: riscos de bens e serviços × epidemiológica: doenças e fatores × trabalhador: trabalho.
+6. **pergunta**
+   - "Pergunta-relâmpago: controlar um serviço de tatuagem é papel da vigilância sanitária?"
+   - _tela:_ [pergunta-relâmpago] máquina de tatuagem com o escudo.
+
+**Resumo:** "Eliminar, diminuir ou prevenir riscos" · "Ambiente, bens e serviços" · "Da produção ao consumo".
+
+**Questões-alvo:** c249f184-892c-5144-a7b6-89c072437354 · 364cc955-8fa8-5c6f-b7ee-393970778284 · 47915022-2468-5193-87fc-b750502b2bc5 · 9b57ea97-6ff7-5f9d-83e8-701060fa245a
+
+> Fonte: Lei 8.080/1990, art. 6º, §§ 1º a 3º (planalto.gov.br/ccivil_03/leis/l8080.htm), conferida em 08/12/2026. Visão geral das vigilâncias no VA-201 e do SNVS no VA-255.
+
+---
+
+## VA-278 · Via fecal-oral, saneamento e as outras vias de transmissão
+`via-fecal-oral-saneamento` · Doenças transmissíveis · 7 questões · fila nº 289
+
+1. **fecal-oral**
+   - "Fecal-oral é quando o micróbio sai nas fezes de alguém e entra pela boca de outro, por água, comida ou mão suja."
+   - _tela:_ [fluxograma] fezes → água ou mão → boca.
+2. **doencas**
+   - "Por essa via passam as doenças diarreicas, a cólera, a hepatite A, a febre tifoide, a giardíase, a amebíase e a lombriga."
+   - _tela:_ [classificação em caixas] caixa "fecal-oral" recebendo os nomes.
+3. **saneamento**
+   - "O que corta essa via é saneamento: água tratada, esgoto coletado e tratado, lixo bem destinado. E, em casa, lavar as mãos e os alimentos."
+   - _tela:_ [fluxograma] o mesmo ciclo cortado por torneira, cano de esgoto e sabão.
+4. **outras**
+   - "Compare com as outras vias. Respiratória: tuberculose, gripe, sarampo. Sexual e pelo sangue: HIV, sífilis, hepatites B e C. Por vetor: dengue, que se previne acabando com a água parada onde o mosquito se cria."
+   - _tela:_ [classificação em caixas] quatro caixas de via, cada uma com seus nomes.
+5. **pegadinha**
+   - "Cuidado: água parada da dengue não é fecal-oral. Ali a água é berçário do mosquito, não o caminho do micróbio até a boca."
+   - _tela:_ [tabela comparativa] água suja que se bebe × água parada que cria mosquito.
+6. **pergunta**
+   - "Pergunta-relâmpago: tuberculose passa por qual via?"
+   - _tela:_ [pergunta-relâmpago] as quatro caixas piscam.
+
+**Resumo:** "Fecal-oral: fezes → água, comida, mão → boca" · "Saneamento e mãos lavadas" · "Dengue: vetor, não fecal-oral".
+
+**Questões-alvo:** 0193deba-6f14-5e69-816b-06536843439f · 2a5e9f96-8f95-5cbb-905c-5f4b78ba18b4 · 3d43f0f4-d3a1-5001-863e-a9fc26738382 · 7532b168-9adf-5a53-81a8-7ed28895f149
+
+> Fonte: Ministério da Saúde, *Guia de Vigilância em Saúde* (gov.br/saude) e Lei 11.445/2007 (saneamento básico, planalto.gov.br).
+
+---
+
+## VA-279 · Dispensação de controlados: o que conferir no balcão
+`dispensacao-controlados-balcao` (slug da fila: `cuidados-dispensacao-medicamentos-controlados`) · Legislação farmacêutica · 7 questões · fila nº 290
+
+1. **regra**
+   - "Remédio controlado só sai com a receita ou a notificação certa, conferida item por item. Na dúvida, não se entrega."
+   - _tela:_ [cartão de lei] balcão com uma lupa sobre a receita.
+2. **conferir**
+   - "Confira: nome e endereço do paciente, nome do remédio, dose, forma, quantidade, posologia, data, assinatura e identificação do prescritor."
+   - _tela:_ [classificação em caixas] checklist com nove itens ganhando ✓.
+3. **quantidade**
+   - "A quantidade tem de estar clara, em geral também por extenso. Receita rasurada, ilegível ou vencida não serve."
+   - _tela:_ [tabela comparativa] "30 (trinta)" ✓ × rasura ✗.
+4. **comprador**
+   - "Quem compra se identifica: nome e documento são anotados. A farmácia retém a notificação ou a via da receita e registra a saída."
+   - _tela:_ [fluxograma] identificar → reter → registrar.
+5. **guarda**
+   - "E os controlados ficam em armário trancado, longe do público, sob a responsabilidade do farmacêutico. Nunca à vista na prateleira."
+   - _tela:_ [cartão de lei] armário com chave e o farmacêutico ao lado.
+6. **pergunta**
+   - "Pergunta-relâmpago: receita de controlado sem a quantidade escrita pode ser atendida?"
+   - _tela:_ [pergunta-relâmpago] receita com um campo vazio piscando.
+
+**Resumo:** "Conferir todos os campos" · "Reter e registrar" · "Armário trancado".
+
+**Questões-alvo:** 45e756b8-029a-5dff-a3a0-b2652f1a6171 · e0c67baa-db1d-5451-8938-c22120e5c635 · f0018826-a80b-5303-b074-bfdf32ac32fe · a93d039c-49f3-5570-b7b3-9ecd583a3991
+
+> ⚖️ Portaria SVS/MS 344/1998 e Portaria SVS/MS 6/1999 (instruções), com as RDCs posteriores (gov.br/anvisa); conferir prazos de validade e limites de quantidade por lista antes de citar números. Listas e cores das receitas no VA-246.
