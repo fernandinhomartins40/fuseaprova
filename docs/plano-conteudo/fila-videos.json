@@ -3651,8 +3651,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-280 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "polipo-vesicula-quando-operar",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 292,
@@ -3662,8 +3664,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-281 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "edema-unilateral-tvp-imitadores",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 293,
@@ -3673,8 +3677,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-282 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "pop-q-prolapso-genital",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 294,
@@ -3684,8 +3690,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-283 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "doenca-hemorragica-recem-nascido",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 295,
@@ -3695,8 +3703,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-284 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "tumores-snc-infancia",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 296,
@@ -3706,8 +3716,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-285 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "gravidez-ectopica-tratamento",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 297,
@@ -3717,8 +3729,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-286 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "pre-eclampsia-gravidade-conduta",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 298,
@@ -3728,8 +3742,10 @@
   "area": "Saúde",
   "cargos": "5: Médico CG, Médico Ginecologista, Médico Neuropediatra, Médico Pediatra",
   "alunos": 3,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-287 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "ansiedade-depressao-tea",
+  "arquivo_roteiro": "10"
  },
  {
   "n": 299,
@@ -3752,7 +3768,9 @@
   "area": "Saúde",
   "cargos": "3: ACS, Enfermeiro",
   "alunos": 4,
-  "roteiro": null,
-  "estado": "sem-roteiro"
+  "roteiro": "VA-288 (10)",
+  "estado": "roteiro-pronto",
+  "slug_roteiro": "zoonoses-classificacao-agentes",
+  "arquivo_roteiro": "10"
  }
 ]
