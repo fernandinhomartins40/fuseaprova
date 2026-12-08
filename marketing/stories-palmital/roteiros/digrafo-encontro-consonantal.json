@@ -61,10 +61,36 @@
           "tamanho": 96
         },
         {
-          "tipo": "frase",
-          "texto": "CH · LH · NH · RR · SS · QU · GU · SC · SÇ · XC · am · en · in · om · un",
-          "fala": 1,
-          "tamanho": 44
+          "tipo": "cartoes",
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "CH · LH · NH",
+              "fala": 1,
+              "em": "CH"
+            },
+            {
+              "titulo": "RR · SS",
+              "fala": 1,
+              "em": "RR"
+            },
+            {
+              "titulo": "QU · GU",
+              "texto": "antes de E e I",
+              "fala": 1,
+              "em": "QU"
+            },
+            {
+              "titulo": "SC · SÇ · XC",
+              "fala": 1,
+              "em": "SC"
+            },
+            {
+              "titulo": "am · en · in · om · un",
+              "fala": 1,
+              "em": "as vogais"
+            }
+          ]
         }
       ]
     },
@@ -76,13 +102,40 @@
         },
         {
           "tipo": "palavras",
-          "texto": "*2* letras, *2* sons"
+          "texto": "*2* letras, *2* sons",
+          "em": "cada uma"
         },
         {
-          "tipo": "frase",
-          "texto": "BR · CL · PR · TR · GL",
-          "fala": 1,
-          "tamanho": 56
+          "tipo": "cartoes",
+          "colunas": 5,
+          "fonteTitulo": 46,
+          "itens": [
+            {
+              "titulo": "BR",
+              "fala": 1,
+              "em": "BR"
+            },
+            {
+              "titulo": "CL",
+              "fala": 1,
+              "em": "CL"
+            },
+            {
+              "titulo": "PR",
+              "fala": 1,
+              "em": "PR"
+            },
+            {
+              "titulo": "TR",
+              "fala": 1,
+              "em": "TR"
+            },
+            {
+              "titulo": "GL",
+              "fala": 1,
+              "em": "GL"
+            }
+          ]
         },
         {
           "tipo": "frase",
@@ -130,7 +183,7 @@
         {
           "tipo": "palavras",
           "texto": "Se o *U* soa, / não é dígrafo",
-          "em": 0.1,
+          "em": "Então",
           "tamanho": 80
         },
         {

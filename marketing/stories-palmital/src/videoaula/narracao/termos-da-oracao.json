@@ -15,7 +15,10 @@
     {
       "arquivo": "audio/termos-da-oracao/voz-objetos-1.wav",
       "segundos": 5.696,
-      "texto": "Objeto completa o verbo. Sem preposição, é objeto direto: 'comprou pão'."
+      "texto": "Objeto completa o verbo. Sem preposição, é objeto direto: 'comprou pão'.",
+      "marcas": {
+        "Sem preposição": 2.24
+      }
     },
     {
       "arquivo": "audio/termos-da-oracao/voz-objetos-2.wav",
@@ -27,7 +30,14 @@
     {
       "arquivo": "audio/termos-da-oracao/voz-predicativo-1.wav",
       "segundos": 9.136,
-      "texto": "Com verbo de ligação (ser, estar, ficar, parecer), o que vem depois é predicativo: uma qualidade do sujeito."
+      "texto": "Com verbo de ligação (ser, estar, ficar, parecer), o que vem depois é predicativo: uma qualidade do sujeito.",
+      "marcas": {
+        "estar": 2.5,
+        "ficar": 3.44,
+        "parecer": 4.18,
+        "ser,": 1.98,
+        "uma qualidade": 7.56
+      }
     },
     {
       "arquivo": "audio/termos-da-oracao/voz-predicativo-2.wav",
@@ -39,14 +49,23 @@
     {
       "arquivo": "audio/termos-da-oracao/voz-pegadinha-1.wav",
       "segundos": 6.39,
-      "texto": "Sujeito pode vir depois do verbo: 'Chegaram as provas.' Quem chegou? As provas."
+      "texto": "Sujeito pode vir depois do verbo: 'Chegaram as provas.' Quem chegou? As provas.",
+      "marcas": {
+        "'Chegaram": 2.6
+      }
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/termos-da-oracao/voz-fecho-1.wav",
       "segundos": 12.816,
-      "texto": "Resumindo: Quem? = sujeito. O quê? = objeto direto. De quê? A quem? = objeto indireto. Ser/estar + qualidade = predicativo."
+      "texto": "Resumindo: Quem? = sujeito. O quê? = objeto direto. De quê? A quem? = objeto indireto. Ser/estar + qualidade = predicativo.",
+      "marcas": {
+        "De quê? A quem? = objeto indireto": 5.64,
+        "O quê? = objeto direto": 3.28,
+        "Quem? = sujeito": 1.28,
+        "Ser/estar + qualidade = predicativo": 9.84
+      }
     },
     {
       "arquivo": "audio/termos-da-oracao/voz-fecho-2.wav",

@@ -3,40 +3,69 @@
     {
       "arquivo": "audio/paroxitonas/voz-ideia-1.wav",
       "segundos": 9.484,
-      "texto": "Paroxítona tem a força na penúltima sílaba. A maioria das palavras é assim e não leva acento: casa, mesa."
+      "texto": "Paroxítona tem a força na penúltima sílaba. A maioria das palavras é assim e não leva acento: casa, mesa.",
+      "marcas": {
+        "A maioria": 4.2,
+        "casa": 8.039,
+        "penúltima": 2.42
+      }
     }
   ],
   "terminacoes": [
     {
       "arquivo": "audio/paroxitonas/voz-terminacoes-1.wav",
       "segundos": 9.779,
-      "texto": "Leva acento quando termina em L, N, R, X ou PS: fácil, hífen, açúcar, tórax, bíceps."
+      "texto": "Leva acento quando termina em L, N, R, X ou PS: fácil, hífen, açúcar, tórax, bíceps.",
+      "marcas": {
+        "L, N": 1.76,
+        "X ou PS": 4.04,
+        "fácil": 5.8
+      }
     },
     {
       "arquivo": "audio/paroxitonas/voz-terminacoes-2.wav",
       "segundos": 8.41,
-      "texto": "Em UM e UNS, I e IS, US, Ã e ÃO: álbum, táxi, vírus, órfã, órgão."
+      "texto": "Em UM e UNS, I e IS, US, Ã e ÃO: álbum, táxi, vírus, órfã, órgão.",
+      "marcas": {
+        "I e IS": 1.62,
+        "US,": 2.72,
+        "Ã e ÃO": 3.62,
+        "álbum": 5.04
+      }
     }
   ],
   "ditongo": [
     {
       "arquivo": "audio/paroxitonas/voz-ditongo-1.wav",
       "segundos": 3.969,
-      "texto": "E em ditongo no fim: história, série, água."
+      "texto": "E em ditongo no fim: história, série, água.",
+      "marcas": {
+        "história": 1.66,
+        "série": 2.7
+      }
     }
   ],
   "pegadinha": [
     {
       "arquivo": "audio/paroxitonas/voz-pegadinha-1.wav",
       "segundos": 7.225,
-      "texto": "Terminou em A, E, O, EM ou ENS? Não leva acento: item, jovem, hifens."
+      "texto": "Terminou em A, E, O, EM ou ENS? Não leva acento: item, jovem, hifens.",
+      "marcas": {
+        "item": 5.16
+      }
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/paroxitonas/voz-fecho-1.wav",
-      "segundos": 14.153,
-      "texto": "Resumindo: Paroxítona comum não tem acento. Decore as terminações: L, N, R, X, PS, I, US, UM, Ã, ÃO, ditongo."
+      "segundos": 13.27,
+      "texto": "Resumindo: Paroxítona comum não tem acento. Decore as terminações. L, N, R, X, PS. I, US, UM, Ã, ÃO e ditongo.",
+      "marcas": {
+        "Decore as terminações": 3.92,
+        "I, US, UM, Ã, ÃO e ditongo": 10.24,
+        "L, N, R, X, PS": 5.78,
+        "Paroxítona comum não tem acento": 1.06
+      }
     },
     {
       "arquivo": "audio/paroxitonas/voz-fecho-2.wav",

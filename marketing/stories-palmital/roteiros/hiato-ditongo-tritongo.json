@@ -14,9 +14,12 @@
   "materia": "portugues",
   "pronuncia": {
     "cau-le, can-ção": "cau, le. Can, ção",
-    "Sa-ú-de, po-e-ta, ra-iz.": "Sa, ú, de. Po, e, ta. Ra, iz.",
+    "Sa-ú-de, po-e-ta, ra-iz.": "Sa-ú-de, po-e-ta, ra-iz.",
     "Pa-ra-guai, U-ru-guai.": "Pa, ra, guai. U, ru, guai.",
-    "O I e o U do hiato": "O i e o u do hiato"
+    "O I e o U do hiato": "O i e o u do hiato",
+    "Sa-ú-de, ": "Sa, ú, de. ",
+    "po-e-ta, ": "Po, e, ta. ",
+    "ra-iz.": "Ra, iz."
   },
   "falas": {
     "ditongo": [
@@ -89,6 +92,17 @@
           "forte": 1,
           "em": "Sa-ú-de",
           "tamanho": 90
+        },
+        {
+          "tipo": "silabas",
+          "silabas": [
+            "po",
+            "e",
+            "ta"
+          ],
+          "forte": 1,
+          "em": "po-e-ta",
+          "tamanho": 90
         }
       ]
     },
@@ -123,7 +137,19 @@
         },
         {
           "tipo": "palavras",
-          "texto": "I e U *sozinhos* / levam acento"
+          "texto": "I e U *sozinhos* / levam acento",
+          "em": "sozinhos"
+        },
+        {
+          "tipo": "silabas",
+          "silabas": [
+            "sa",
+            "ú",
+            "de"
+          ],
+          "forte": 1,
+          "em": "saúde",
+          "tamanho": 90
         },
         {
           "tipo": "silabas",
@@ -133,7 +159,7 @@
           ],
           "forte": 1,
           "em": "país",
-          "tamanho": 100
+          "tamanho": 90
         }
       ]
     },

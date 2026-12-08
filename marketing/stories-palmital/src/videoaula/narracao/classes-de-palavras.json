@@ -3,7 +3,11 @@
     {
       "arquivo": "audio/classes-de-palavras/voz-ideia-1.wav",
       "segundos": 7.012,
-      "texto": "A mesma palavra muda de classe conforme o papel na frase. Então olhe a frase, e não a palavra sozinha."
+      "texto": "A mesma palavra muda de classe conforme o papel na frase. Então olhe a frase, e não a palavra sozinha.",
+      "marcas": {
+        "Então": 3.9,
+        "conforme": 1.68
+      }
     }
   ],
   "testes": [
@@ -32,14 +36,24 @@
     {
       "arquivo": "audio/classes-de-palavras/voz-numeral-1.wav",
       "segundos": 6.451,
-      "texto": "Numeral indica quantidade ou ordem: dois, segundo, dobro, metade."
+      "texto": "Numeral indica quantidade ou ordem: dois, segundo, dobro, metade.",
+      "marcas": {
+        "dobro": 5.1,
+        "dois": 3.2,
+        "metade": 5.82,
+        "segundo": 4.019
+      }
     }
   ],
   "pegadinha": [
     {
       "arquivo": "audio/classes-de-palavras/voz-pegadinha-1.wav",
       "segundos": 4.591,
-      "texto": "'Bonito' em 'cantou bonito' é advérbio, porque diz como cantou."
+      "texto": "'Bonito' em 'cantou bonito' é advérbio, porque diz como cantou.",
+      "marcas": {
+        "'Bonito'": 0.1,
+        "porque": 3.12
+      }
     }
   ],
   "fecho": [

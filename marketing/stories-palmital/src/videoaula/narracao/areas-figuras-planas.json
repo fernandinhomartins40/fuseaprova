@@ -3,7 +3,10 @@
     {
       "arquivo": "audio/areas-figuras-planas/voz-retangulo-1.wav",
       "segundos": 8.439,
-      "texto": "Retângulo e quadrado: base vezes altura. Um terreno de 12 por 30 metros tem 360 metros quadrados."
+      "texto": "Retângulo e quadrado: base vezes altura. Um terreno de 12 por 30 metros tem 360 metros quadrados.",
+      "marcas": {
+        "Um terreno": 3.66
+      }
     }
   ],
   "triangulo": [
@@ -17,14 +20,21 @@
     {
       "arquivo": "audio/areas-figuras-planas/voz-circulo-1.wav",
       "segundos": 7.467,
-      "texto": "Círculo: pi vezes o raio ao quadrado. Dobrou o raio? A área fica 4 vezes maior."
+      "texto": "Círculo: pi vezes o raio ao quadrado. Dobrou o raio? A área fica 4 vezes maior.",
+      "marcas": {
+        "Dobrou": 3.86
+      }
     }
   ],
   "problema": [
     {
       "arquivo": "audio/areas-figuras-planas/voz-problema-1.wav",
       "segundos": 10.217,
-      "texto": "Piso de 60 reais o metro quadrado num quarto de 3 por 4: a área é 12, e 12 vezes 60 dá 720 reais."
+      "texto": "Piso de 60 reais o metro quadrado num quarto de 3 por 4: a área é 12, e 12 vezes 60 dá 720 reais.",
+      "marcas": {
+        "12 vezes": 6.2,
+        "a área": 4.64
+      }
     }
   ],
   "fecho": [

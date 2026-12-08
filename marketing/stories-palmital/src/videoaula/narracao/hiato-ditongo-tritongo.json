@@ -3,35 +3,56 @@
     {
       "arquivo": "audio/hiato-ditongo-tritongo/voz-ditongo-1.wav",
       "segundos": 7.508,
-      "texto": "Ditongo: duas vogais na mesma sílaba. Pai, cau-le, can-ção."
+      "texto": "Ditongo: duas vogais na mesma sílaba. Pai, cau-le, can-ção.",
+      "marcas": {
+        "Pai": 4.22,
+        "cau-le": 4.8
+      }
     }
   ],
   "hiato": [
     {
       "arquivo": "audio/hiato-ditongo-tritongo/voz-hiato-1.wav",
       "segundos": 9.87,
-      "texto": "Hiato: duas vogais em sílabas diferentes. Sa-ú-de, po-e-ta, ra-iz."
+      "texto": "Hiato: duas vogais em sílabas diferentes. Sa-ú-de, po-e-ta, ra-iz.",
+      "marcas": {
+        "Sa-ú-de": 3.92,
+        "po-e-ta": 6.54
+      }
     }
   ],
   "tritongo": [
     {
       "arquivo": "audio/hiato-ditongo-tritongo/voz-tritongo-1.wav",
       "segundos": 7.255,
-      "texto": "Tritongo: três vogais juntas na mesma sílaba. Pa-ra-guai, U-ru-guai."
+      "texto": "Tritongo: três vogais juntas na mesma sílaba. Pa-ra-guai, U-ru-guai.",
+      "marcas": {
+        "Pa-ra-guai": 4.22
+      }
     }
   ],
   "acento": [
     {
       "arquivo": "audio/hiato-ditongo-tritongo/voz-acento-1.wav",
       "segundos": 6.961,
-      "texto": "O I e o U do hiato, sozinhos na sílaba, levam acento: saúde, baú, país."
+      "texto": "O I e o U do hiato, sozinhos na sílaba, levam acento: saúde, baú, país.",
+      "marcas": {
+        "país": 6.36,
+        "saúde": 4.58,
+        "sozinhos": 2.18
+      }
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/hiato-ditongo-tritongo/voz-fecho-1.wav",
       "segundos": 7.132,
-      "texto": "Resumindo: Ditongo junta. Hiato separa. Tritongo: três vogais numa sílaba."
+      "texto": "Resumindo: Ditongo junta. Hiato separa. Tritongo: três vogais numa sílaba.",
+      "marcas": {
+        "Ditongo junta": 1.34,
+        "Hiato separa": 2.86,
+        "Tritongo: três vogais numa sílaba": 4.42
+      }
     },
     {
       "arquivo": "audio/hiato-ditongo-tritongo/voz-fecho-2.wav",

@@ -50,9 +50,15 @@
           "tamanho": 76
         },
         {
+          "tipo": "chip",
+          "texto": "Aluguel R$ 2.000 · R$ 5 por peça",
+          "em": "Aluguel",
+          "tamanho": 36
+        },
+        {
           "tipo": "conta",
           "texto": "C = 2.000 + 5x",
-          "em": "Aluguel",
+          "em": "C igual",
           "destaque": true
         }
       ]

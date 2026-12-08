@@ -54,6 +54,13 @@
         },
         {
           "tipo": "conta",
+          "texto": "3 está para 24 · 5 está para x",
+          "fala": 1,
+          "em": "3 está",
+          "tamanho": 52
+        },
+        {
+          "tipo": "conta",
           "texto": "3x = 5 × 24",
           "fala": 1,
           "em": "Multiplique"
@@ -70,20 +77,31 @@
     "direta-inversa": {
       "blocos": [
         {
+          "tipo": "rotulo",
+          "texto": "Direta ou inversa?"
+        },
+        {
           "tipo": "cartoes",
           "fonteTitulo": 50,
           "itens": [
             {
               "titulo": "Direta: ↑ e ↑",
               "texto": "uma aumenta, a outra aumenta",
-              "em": 0
+              "em": "a outra aumenta"
             },
             {
               "titulo": "Inversa: ↑ e ↓",
-              "texto": "mais pedreiros, menos dias",
+              "texto": "uma aumenta, a outra diminui",
               "fala": 1
             }
           ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Mais pedreiros, menos dias",
+          "fala": 1,
+          "em": "Mais pedreiros",
+          "tamanho": 40
         }
       ]
     },

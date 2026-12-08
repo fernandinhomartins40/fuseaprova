@@ -3,40 +3,66 @@
     {
       "arquivo": "audio/tabela-de-frequencia/voz-media-tabela-1.wav",
       "segundos": 8.455,
-      "texto": "Em tabela de frequência, cada valor aparece várias vezes. Multiplique o valor pela frequência, some e divida pelo total."
+      "texto": "Em tabela de frequência, cada valor aparece várias vezes. Multiplique o valor pela frequência, some e divida pelo total.",
+      "marcas": {
+        "Multiplique": 4.4
+      }
     },
     {
       "arquivo": "audio/tabela-de-frequencia/voz-media-tabela-2.wav",
       "segundos": 10.495,
-      "texto": "Idades 20 com 3 pessoas e 30 com 2: 60 mais 60, 120, dividido por 5, média 24."
+      "texto": "Idades 20 com 3 pessoas e 30 com 2: 60 mais 60, 120, dividido por 5, média 24.",
+      "marcas": {
+        "60 mais": 4.26,
+        "dividido": 7.42
+      }
     }
   ],
   "classes": [
     {
       "arquivo": "audio/tabela-de-frequencia/voz-classes-1.wav",
       "segundos": 5.857,
-      "texto": "Com faixas, use o ponto médio de cada faixa. De 10 a 20, o ponto médio é 15."
+      "texto": "Com faixas, use o ponto médio de cada faixa. De 10 a 20, o ponto médio é 15.",
+      "marcas": {
+        "De 10": 3.34
+      }
     }
   ],
   "quartis": [
     {
       "arquivo": "audio/tabela-de-frequencia/voz-quartis-1.wav",
       "segundos": 12.011,
-      "texto": "Quartis dividem os dados em 4 partes iguais: até o primeiro quartil fica 25%, até a mediana 50% e até o terceiro quartil 75%."
+      "texto": "Quartis dividem os dados em 4 partes iguais: até o primeiro quartil fica 25%, até a mediana 50% e até o terceiro quartil 75%.",
+      "marcas": {
+        "4 partes": 1.66,
+        "até a mediana": 6.88,
+        "até o primeiro": 3.38,
+        "até o terceiro": 9.1
+      }
     }
   ],
   "desvio": [
     {
       "arquivo": "audio/tabela-de-frequencia/voz-desvio-1.wav",
       "segundos": 8.221,
-      "texto": "E o desvio padrão mede o quanto os valores se espalham em volta da média. Quanto maior, mais espalhados."
+      "texto": "E o desvio padrão mede o quanto os valores se espalham em volta da média. Quanto maior, mais espalhados.",
+      "marcas": {
+        "Quanto maior": 5.18
+      }
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/tabela-de-frequencia/voz-fecho-1.wav",
-      "segundos": 13.473,
-      "texto": "Resumindo: Valor × frequência. Faixa: ponto médio. Q1 = 25%, Q2 = 50%, Q3 = 75%."
+      "segundos": 13.104,
+      "texto": "Resumindo: Valor × frequência. Faixa: ponto médio. Q1 = 25%. Q2 = 50%. Q3 = 75%.",
+      "marcas": {
+        "Faixa: ponto médio": 3.14,
+        "Q1 = 25%": 5.28,
+        "Q2 = 50%": 8.14,
+        "Q3 = 75%": 10.5,
+        "Valor × frequência": 1.18
+      }
     },
     {
       "arquivo": "audio/tabela-de-frequencia/voz-fecho-2.wav",

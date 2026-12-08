@@ -3,28 +3,43 @@
     {
       "arquivo": "audio/volume-capacidade/voz-volume-1.wav",
       "segundos": 4.638,
-      "texto": "Volume de uma caixa: comprimento vezes largura vezes altura."
+      "texto": "Volume de uma caixa: comprimento vezes largura vezes altura.",
+      "marcas": {
+        "altura": 3.68,
+        "comprimento": 1.6,
+        "largura": 2.7
+      }
     }
   ],
   "litros": [
     {
       "arquivo": "audio/volume-capacidade/voz-litros-1.wav",
       "segundos": 4.813,
-      "texto": "1 metro cúbico tem 1.000 litros. 1 decímetro cúbico é 1 litro."
+      "texto": "1 metro cúbico tem 1.000 litros. 1 decímetro cúbico é 1 litro.",
+      "marcas": {
+        "1 decímetro": 2.74
+      }
     }
   ],
   "exemplo": [
     {
       "arquivo": "audio/volume-capacidade/voz-exemplo-1.wav",
       "segundos": 7.072,
-      "texto": "Piscina de 5 por 3 por 1,2 metros: 18 metros cúbicos, ou 18.000 litros."
+      "texto": "Piscina de 5 por 3 por 1,2 metros: 18 metros cúbicos, ou 18.000 litros.",
+      "marcas": {
+        "18.000": 5.94,
+        "5 por": 0.62
+      }
     }
   ],
   "ao-contrario": [
     {
       "arquivo": "audio/volume-capacidade/voz-ao-contrario-1.wav",
       "segundos": 10.715,
-      "texto": "Achar a altura: volume dividido pela área da base. 24 metros cúbicos numa base de 8 metros quadrados: altura de 3 metros."
+      "texto": "Achar a altura: volume dividido pela área da base. 24 metros cúbicos numa base de 8 metros quadrados: altura de 3 metros.",
+      "marcas": {
+        "24 metros": 4.86
+      }
     }
   ],
   "fecho": [

@@ -141,12 +141,12 @@
         {
           "tipo": "frase",
           "texto": "*1/3* são 25 pessoas",
-          "em": 0.1
+          "em": "se 1/3"
         },
         {
           "tipo": "conta",
           "texto": "25 × 3 = 75",
-          "em": "o total",
+          "em": "25 vezes",
           "destaque": true
         }
       ]

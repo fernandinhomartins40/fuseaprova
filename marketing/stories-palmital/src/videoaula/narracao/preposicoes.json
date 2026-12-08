@@ -3,35 +3,60 @@
     {
       "arquivo": "audio/preposicoes/voz-lista-1.wav",
       "segundos": 13.663,
-      "texto": "Preposições: a, ante, após, até, com, contra, de, desde, em, entre, para, perante, por, sem, sob, sobre, trás."
+      "texto": "Preposições: a, ante, após, até, com, contra, de, desde, em, entre, para, perante, por, sem, sob, sobre, trás.",
+      "marcas": {
+        "a, ante": 1.26,
+        "de, desde": 5.22,
+        "por, sem": 10.0
+      }
     }
   ],
   "sentidos": [
     {
       "arquivo": "audio/preposicoes/voz-sentidos-1.wav",
       "segundos": 10.521,
-      "texto": "A mesma preposição muda de sentido. 'Copo de vidro': matéria. 'Saiu de casa': origem. 'Morreu de frio': causa."
+      "texto": "A mesma preposição muda de sentido. 'Copo de vidro': matéria. 'Saiu de casa': origem. 'Morreu de frio': causa.",
+      "marcas": {
+        "'Copo": 3.08,
+        "'Morreu": 8.4,
+        "'Saiu": 5.62
+      }
     }
   ],
   "outras": [
     {
       "arquivo": "audio/preposicoes/voz-outras-1.wav",
       "segundos": 12.235,
-      "texto": "Com: companhia ou instrumento. Sem: falta. Para: finalidade ou direção. Sob: embaixo. Sobre: em cima ou assunto."
+      "texto": "Com: companhia ou instrumento. Sem: falta. Para: finalidade ou direção. Sob: embaixo. Sobre: em cima ou assunto.",
+      "marcas": {
+        "Com:": 0.06,
+        "Para:": 4.86,
+        "Sem:": 3.04,
+        "Sob:": 8.0,
+        "Sobre:": 9.9
+      }
     }
   ],
   "pegadinha": [
     {
       "arquivo": "audio/preposicoes/voz-pegadinha-1.wav",
       "segundos": 7.11,
-      "texto": "'Sob' e 'sobre' confundem: sob a mesa é embaixo dela, sobre a mesa é em cima."
+      "texto": "'Sob' e 'sobre' confundem: sob a mesa é embaixo dela, sobre a mesa é em cima.",
+      "marcas": {
+        "sob a mesa": 2.64,
+        "sobre a mesa": 5.26
+      }
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/preposicoes/voz-fecho-1.wav",
       "segundos": 5.173,
-      "texto": "Resumindo: O sentido vem da frase. Sob = embaixo, sobre = em cima."
+      "texto": "Resumindo: O sentido vem da frase. Sob = embaixo, sobre = em cima.",
+      "marcas": {
+        "O sentido vem da frase": 1.04,
+        "Sob = embaixo, sobre = em cima": 2.96
+      }
     },
     {
       "arquivo": "audio/preposicoes/voz-fecho-2.wav",

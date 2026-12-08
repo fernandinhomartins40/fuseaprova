@@ -45,7 +45,14 @@
         },
         {
           "tipo": "palavras",
-          "texto": "*Multiplica*"
+          "texto": "*Multiplica*",
+          "em": "multiplica"
+        },
+        {
+          "tipo": "chip",
+          "texto": "1 pessoa come 3 pães",
+          "fala": 1,
+          "tamanho": 40
         },
         {
           "tipo": "conta",
@@ -63,7 +70,14 @@
         },
         {
           "tipo": "palavras",
-          "texto": "*Divide*"
+          "texto": "*Divide*",
+          "em": "divide"
+        },
+        {
+          "tipo": "chip",
+          "texto": "120 cadeiras em 8 fileiras",
+          "fala": 1,
+          "tamanho": 40
         },
         {
           "tipo": "conta",
@@ -82,11 +96,25 @@
           "tamanho": 80
         },
         {
+          "tipo": "chip",
+          "texto": "50 pessoas · vans de 12 lugares",
+          "fala": 1,
+          "tamanho": 38
+        },
+        {
           "tipo": "conta",
           "texto": "50 ÷ 12 = 4 e sobram 2",
           "fala": 1,
           "em": "50 dividido",
           "tamanho": 62
+        },
+        {
+          "tipo": "chip",
+          "texto": "Os 2 também precisam ir",
+          "fala": 1,
+          "em": "Essas 2",
+          "fundo": "coral",
+          "tamanho": 38
         },
         {
           "tipo": "conta",
@@ -111,7 +139,7 @@
             {
               "titulo": "Quantas caixas cheias?",
               "texto": "fica com a parte inteira",
-              "em": "quantas caixas"
+              "em": "você fica"
             }
           ]
         }

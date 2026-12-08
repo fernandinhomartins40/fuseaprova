@@ -15,19 +15,31 @@
     {
       "arquivo": "audio/crase/voz-teste-1.wav",
       "segundos": 5.63,
-      "texto": "Truque: troque por uma palavra masculina. Se virar 'ao', tem crase."
+      "texto": "Truque: troque por uma palavra masculina. Se virar 'ao', tem crase.",
+      "marcas": {
+        "Se virar": 3.36
+      }
     },
     {
       "arquivo": "audio/crase/voz-teste-2.wav",
       "segundos": 2.562,
-      "texto": "Vou ao mercado, então vou à farmácia."
+      "texto": "Vou ao mercado, então vou à farmácia.",
+      "marcas": {
+        "então": 1.22
+      }
     }
   ],
   "nunca": [
     {
       "arquivo": "audio/crase/voz-nunca-1.wav",
       "segundos": 5.735,
-      "texto": "Não tem crase antes de palavra masculina, de verbo e de pronome como 'ela' e 'esta'."
+      "texto": "Não tem crase antes de palavra masculina, de verbo e de pronome como 'ela' e 'esta'.",
+      "marcas": {
+        "'ela'": 4.48,
+        "de pronome": 3.46,
+        "de verbo": 2.9,
+        "palavra masculina": 1.4
+      }
     },
     {
       "arquivo": "audio/crase/voz-nunca-2.wav",
@@ -39,14 +51,25 @@
     {
       "arquivo": "audio/crase/voz-locucoes-1.wav",
       "segundos": 7.809,
-      "texto": "Nas expressões femininas de tempo e modo, tem crase: às vezes, à noite, às pressas, à vontade."
+      "texto": "Nas expressões femininas de tempo e modo, tem crase: às vezes, à noite, às pressas, à vontade.",
+      "marcas": {
+        "à noite": 4.94,
+        "à vontade": 7.0,
+        "às pressas": 5.94,
+        "às vezes": 4.04
+      }
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/crase/voz-fecho-1.wav",
       "segundos": 8.443,
-      "texto": "Resumindo: a + a = à. Virou 'ao'? Tem crase. Masculino, verbo e pronome: sem crase."
+      "texto": "Resumindo: a + a = à. Virou 'ao'? Tem crase. Masculino, verbo e pronome: sem crase.",
+      "marcas": {
+        "Masculino, verbo e pronome: sem crase": 5.46,
+        "Virou 'ao'? Tem crase": 3.18,
+        "a + a = à": 0.98
+      }
     },
     {
       "arquivo": "audio/crase/voz-fecho-2.wav",

@@ -3,35 +3,54 @@
     {
       "arquivo": "audio/numeros-decimais/voz-vezes-10-1.wav",
       "segundos": 9.472,
-      "texto": "Multiplicar por 10, 100 ou 1.000 anda a vírgula para a direita: 3,25 vezes 100, 325."
+      "texto": "Multiplicar por 10, 100 ou 1.000 anda a vírgula para a direita: 3,25 vezes 100, 325.",
+      "marcas": {
+        "3,25": 5.12
+      }
     }
   ],
   "dividir-10": [
     {
       "arquivo": "audio/numeros-decimais/voz-dividir-10-1.wav",
       "segundos": 7.254,
-      "texto": "Dividir anda a vírgula para a esquerda: 45 dividido por 1.000, 0,045."
+      "texto": "Dividir anda a vírgula para a esquerda: 45 dividido por 1.000, 0,045.",
+      "marcas": {
+        "45": 2.76
+      }
     }
   ],
   "multiplicar": [
     {
       "arquivo": "audio/numeros-decimais/voz-multiplicar-1.wav",
       "segundos": 14.645,
-      "texto": "Multiplique decimais como se fossem inteiros e depois conte as casas: 1,2 vezes 0,3. 12 vezes 3, 36. Duas casas: 0,36."
+      "texto": "Multiplique decimais como se fossem inteiros e depois conte as casas: 1,2 vezes 0,3. 12 vezes 3, 36. Duas casas: 0,36.",
+      "marcas": {
+        "1,2": 4.68,
+        "12 vezes": 7.84,
+        "Duas casas": 11.16
+      }
     }
   ],
   "dinheiro": [
     {
       "arquivo": "audio/numeros-decimais/voz-dinheiro-1.wav",
       "segundos": 6.814,
-      "texto": "No preço, use centavos: 2,35 vezes 4 é 9,40."
+      "texto": "No preço, use centavos: 2,35 vezes 4 é 9,40.",
+      "marcas": {
+        "2,35": 2.26
+      }
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/numeros-decimais/voz-fecho-1.wav",
       "segundos": 8.279,
-      "texto": "Resumindo: × 10: vírgula para a direita. ÷ 10: para a esquerda. Conte as casas no fim."
+      "texto": "Resumindo: × 10: vírgula para a direita. ÷ 10: para a esquerda. Conte as casas no fim.",
+      "marcas": {
+        "Conte as casas no fim": 6.94,
+        "× 10: vírgula para a direita": 1.24,
+        "÷ 10: para a esquerda": 4.1
+      }
     },
     {
       "arquivo": "audio/numeros-decimais/voz-fecho-2.wav",

@@ -98,13 +98,20 @@
         {
           "tipo": "palavras",
           "texto": "Divida pelas / *repetições*",
+          "em": "divida",
           "tamanho": 76
         },
         {
           "tipo": "conta",
-          "texto": "(5 × 4) ÷ 2 = 10 duplas",
-          "em": "5 pessoas",
-          "destaque": true
+          "texto": "(5 × 4) ÷ 2",
+          "em": "5 vezes"
+        },
+        {
+          "tipo": "chip",
+          "texto": "= 10 duplas",
+          "em": "10 duplas",
+          "fundo": "verde",
+          "tamanho": 44
         }
       ]
     },

@@ -3,35 +3,60 @@
     {
       "arquivo": "audio/tipos-e-generos-textuais/voz-diferenca-1.wav",
       "segundos": 6.412,
-      "texto": "Tipo textual é o jeito de organizar o texto. Gênero é o formato que usamos no dia a dia."
+      "texto": "Tipo textual é o jeito de organizar o texto. Gênero é o formato que usamos no dia a dia.",
+      "marcas": {
+        "Gênero": 3.2,
+        "Tipo": 0.06
+      }
     }
   ],
   "tipos": [
     {
       "arquivo": "audio/tipos-e-generos-textuais/voz-tipos-1.wav",
       "segundos": 11.911,
-      "texto": "Narração conta fatos com personagens e tempo. Descrição mostra como algo é. Dissertação defende uma ideia. Injunção dá instruções. Exposição explica."
+      "texto": "Narração conta fatos com personagens e tempo. Descrição mostra como algo é. Dissertação defende uma ideia. Injunção dá instruções. Exposição explica.",
+      "marcas": {
+        "Descrição": 3.42,
+        "Dissertação": 5.92,
+        "Exposição": 10.1,
+        "Injunção": 8.119,
+        "Narração": 0.08
+      }
     }
   ],
   "generos": [
     {
       "arquivo": "audio/tipos-e-generos-textuais/voz-generos-1.wav",
       "segundos": 8.855,
-      "texto": "Gêneros são notícia, receita, crônica, bula, carta e e-mail. Uma receita é um gênero do tipo injuntivo."
+      "texto": "Gêneros são notícia, receita, crônica, bula, carta e e-mail. Uma receita é um gênero do tipo injuntivo.",
+      "marcas": {
+        "Uma receita": 6.0,
+        "bula": 3.36,
+        "notícia": 1.0
+      }
     }
   ],
   "pegadinha": [
     {
       "arquivo": "audio/tipos-e-generos-textuais/voz-pegadinha-1.wav",
       "segundos": 7.375,
-      "texto": "A crônica costuma narrar um fato do dia a dia com tom leve. Ela é gênero; a narração é o tipo."
+      "texto": "A crônica costuma narrar um fato do dia a dia com tom leve. Ela é gênero; a narração é o tipo.",
+      "marcas": {
+        "Ela é": 4.26,
+        "a narração": 5.8
+      }
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/tipos-e-generos-textuais/voz-fecho-1.wav",
       "segundos": 6.478,
-      "texto": "Resumindo: Tipo = modo. Gênero = formato. Um gênero pode misturar tipos."
+      "texto": "Resumindo: Tipo = modo. Gênero = formato. Um gênero pode misturar tipos.",
+      "marcas": {
+        "Gênero = formato": 2.72,
+        "Tipo = modo": 1.08,
+        "Um gênero pode misturar tipos": 4.64
+      }
     },
     {
       "arquivo": "audio/tipos-e-generos-textuais/voz-fecho-2.wav",

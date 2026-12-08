@@ -8,7 +8,10 @@
     {
       "arquivo": "audio/sinonimos-antonimos-contexto/voz-contexto-2.wav",
       "segundos": 3.447,
-      "texto": "'Ele levantou a questão' é diferente de 'ele levantou a caixa'."
+      "texto": "'Ele levantou a questão' é diferente de 'ele levantou a caixa'.",
+      "marcas": {
+        "diferente": 1.52
+      }
     }
   ],
   "troca": [
@@ -20,21 +23,33 @@
     {
       "arquivo": "audio/sinonimos-antonimos-contexto/voz-troca-2.wav",
       "segundos": 3.356,
-      "texto": "Se o sentido continua igual, é o sinônimo certo."
+      "texto": "Se o sentido continua igual, é o sinônimo certo.",
+      "marcas": {
+        "Se o sentido": 0.1,
+        "continua": 0.76
+      }
     }
   ],
   "antonimo": [
     {
       "arquivo": "audio/sinonimos-antonimos-contexto/voz-antonimo-1.wav",
       "segundos": 6.366,
-      "texto": "No antônimo, a frase tem que passar a dizer o contrário: 'chegou cedo' vira 'chegou tarde'."
+      "texto": "No antônimo, a frase tem que passar a dizer o contrário: 'chegou cedo' vira 'chegou tarde'.",
+      "marcas": {
+        "'chegou": 3.7,
+        "vira": 4.9
+      }
     }
   ],
   "sentido-figurado": [
     {
       "arquivo": "audio/sinonimos-antonimos-contexto/voz-sentido-figurado-1.wav",
       "segundos": 6.776,
-      "texto": "Fique atento ao sentido figurado: 'coração de pedra' não fala de pedra, fala de alguém insensível."
+      "texto": "Fique atento ao sentido figurado: 'coração de pedra' não fala de pedra, fala de alguém insensível.",
+      "marcas": {
+        "'coração": 2.48,
+        "fala de alguém": 5.1
+      }
     }
   ],
   "fecho": [

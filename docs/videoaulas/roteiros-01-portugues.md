@@ -102,7 +102,7 @@ Regras de todas as aulas: ensinar o tema sem resolver nenhuma questão real, exe
    - "No hiato, as vogais ficam em sílabas diferentes: sa-ú-de, po-e-ta. No ditongo, ficam juntas: cau-le."
    - _tela:_ sa-ú-de com 3 cartões × cau-le com 2.
 
-**Resumo:** "RR, SS, SC, XC separam" · "CH, LH, NH, QU, GU não separam" · "Hiato separa, ditongo junta".
+**Resumo:** "RR e SS separam" · "SC e XC também" · "CH, LH e NH não separam" · "QU e GU também não" · "Hiato separa, ditongo junta".
 
 ---
 
@@ -372,7 +372,7 @@ Roteiro em `marketing/stories-palmital/roteiros/aula1.json` e `videoaula1.json`.
    - "Terminou em A, E, O, EM ou ENS? Não leva acento: item, jovem, hifens."
    - _tela:_ "jovem ✓ sem acento".
 
-**Resumo:** "Paroxítona comum não tem acento" · "Decore as terminações: L, N, R, X, PS, I, US, UM, Ã, ÃO, ditongo".
+**Resumo:** "Paroxítona comum não tem acento" · "Decore as terminações" · "L, N, R, X, PS" · "I, US, UM, Ã, ÃO e ditongo".
 
 ---
 

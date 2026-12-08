@@ -190,7 +190,7 @@ Roteiro em `marketing/stories-palmital/roteiros/aula2.json` e `videoaula2.json`.
    - "Se as diferenças crescem, olhe as diferenças: 1, 2, 4, 7, 11. Elas são 1, 2, 3, 4. O próximo é 11 mais 5, 16."
    - _tela:_ sequência com as diferenças embaixo.
 
-**Resumo:** "PA soma, PG multiplica" · "Termo n = primeiro + (n − 1) × razão" · "Travou? Olhe as diferenças".
+**Resumo:** "PA soma, PG multiplica" · "Termo n: o primeiro" · "Mais (n − 1) vezes a razão" · "Travou? Olhe as diferenças".
 
 ---
 
@@ -327,7 +327,7 @@ Roteiro em `marketing/stories-palmital/roteiros/aula2.json` e `videoaula2.json`.
    - "E o desvio padrão mede o quanto os valores se espalham em volta da média. Quanto maior, mais espalhados."
    - _tela:_ dois grupos de pontos, um junto e um espalhado.
 
-**Resumo:** "Valor × frequência" · "Faixa: ponto médio" · "Q1 = 25%, Q2 = 50%, Q3 = 75%".
+**Resumo:** "Valor × frequência" · "Faixa: ponto médio" · "Q1 = 25%" · "Q2 = 50%" · "Q3 = 75%".
 
 ---
 

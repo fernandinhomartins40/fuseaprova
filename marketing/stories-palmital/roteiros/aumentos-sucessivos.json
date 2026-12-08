@@ -65,8 +65,13 @@
         },
         {
           "tipo": "conta",
+          "texto": "1,1 × 1,1 = 1,21",
+          "em": "1,1 vezes"
+        },
+        {
+          "tipo": "conta",
           "texto": "100 → 110 → 121",
-          "em": "não dão"
+          "em": "1,21"
         },
         {
           "tipo": "comparacao",
@@ -93,8 +98,13 @@
         },
         {
           "tipo": "conta",
-          "texto": "100 → 90 → 81",
+          "texto": "0,9 × 0,9 = 0,81",
           "em": "0,9 vezes"
+        },
+        {
+          "tipo": "conta",
+          "texto": "100 → 90 → 81",
+          "em": "0,81"
         },
         {
           "tipo": "conta",
@@ -120,6 +130,12 @@
           "texto": "0,95 × 0,95 × 0,95",
           "em": "0,95",
           "destaque": true
+        },
+        {
+          "tipo": "chip",
+          "texto": "Cada ano multiplica de novo",
+          "em": "Cada ano",
+          "tamanho": 38
         }
       ]
     },

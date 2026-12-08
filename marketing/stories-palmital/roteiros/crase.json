@@ -108,22 +108,25 @@
             {
               "titulo": "andar a pé",
               "texto": "palavra masculina",
-              "fala": 1,
-              "em": "Andar"
+              "em": "palavra masculina"
             },
             {
               "titulo": "começou a chover",
               "texto": "verbo",
-              "fala": 1,
-              "em": "começou"
+              "em": "de verbo"
             },
             {
               "titulo": "falei a ela",
               "texto": "pronome",
-              "fala": 1,
-              "em": "falei"
+              "em": "de pronome"
             }
           ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "ela · esta",
+          "em": "'ela'",
+          "tamanho": 40
         }
       ]
     },

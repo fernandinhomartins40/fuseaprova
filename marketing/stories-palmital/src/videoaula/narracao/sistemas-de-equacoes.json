@@ -3,35 +3,60 @@
     {
       "arquivo": "audio/sistemas-de-equacoes/voz-montar-1.wav",
       "segundos": 16.428,
-      "texto": "Ingressos de 20 e 30 reais. Venderam 50 ingressos e arrecadaram 1.200. Chame de x e y: x mais y igual a 50, e 20x mais 30y igual a 1.200."
+      "texto": "Ingressos de 20 e 30 reais. Venderam 50 ingressos e arrecadaram 1.200. Chame de x e y: x mais y igual a 50, e 20x mais 30y igual a 1.200.",
+      "marcas": {
+        "20x mais": 12.48,
+        "Chame": 6.8,
+        "Venderam": 2.6,
+        "x mais y": 9.36
+      }
     }
   ],
   "suposicao": [
     {
       "arquivo": "audio/sistemas-de-equacoes/voz-suposicao-1.wav",
       "segundos": 12.561,
-      "texto": "Truque da suposição: se todos fossem de 20, dariam 1.000. Faltam 200. Cada ingresso de 30 acrescenta 10. Então são 20 de 30 reais e 30 de 20."
+      "texto": "Truque da suposição: se todos fossem de 20, dariam 1.000. Faltam 200. Cada ingresso de 30 acrescenta 10. Então são 20 de 30 reais e 30 de 20.",
+      "marcas": {
+        "Cada ingresso": 6.14,
+        "Então": 9.12,
+        "Faltam": 4.28,
+        "se todos": 1.6
+      }
     }
   ],
   "conferir": [
     {
       "arquivo": "audio/sistemas-de-equacoes/voz-conferir-1.wav",
       "segundos": 9.381,
-      "texto": "Confira: 30 vezes 20, 600, mais 20 vezes 30, 600. Total: 1.200."
+      "texto": "Confira: 30 vezes 20, 600, mais 20 vezes 30, 600. Total: 1.200.",
+      "marcas": {
+        "20 vezes": 4.2,
+        "30 vezes": 1.08,
+        "Total": 7.02
+      }
     }
   ],
   "soma": [
     {
       "arquivo": "audio/sistemas-de-equacoes/voz-soma-1.wav",
       "segundos": 3.505,
-      "texto": "Também dá para somar as equações quando uma letra some ao somar."
+      "texto": "Também dá para somar as equações quando uma letra some ao somar.",
+      "marcas": {
+        "as equações": 1.04,
+        "uma letra some": 1.96
+      }
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/sistemas-de-equacoes/voz-fecho-1.wav",
       "segundos": 6.627,
-      "texto": "Resumindo: Duas incógnitas, duas equações. Suposição: e se todos fossem iguais."
+      "texto": "Resumindo: Duas incógnitas, duas equações. Suposição: e se todos fossem iguais.",
+      "marcas": {
+        "Duas incógnitas, duas equações": 1.3,
+        "Suposição: e se todos fossem iguais": 3.82
+      }
     },
     {
       "arquivo": "audio/sistemas-de-equacoes/voz-fecho-2.wav",

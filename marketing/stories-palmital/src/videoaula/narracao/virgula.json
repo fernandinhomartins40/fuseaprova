@@ -3,7 +3,10 @@
     {
       "arquivo": "audio/virgula/voz-enumeracao-1.wav",
       "segundos": 4.711,
-      "texto": "Vírgula separa itens de uma lista: comprei arroz, feijão e óleo."
+      "texto": "Vírgula separa itens de uma lista: comprei arroz, feijão e óleo.",
+      "marcas": {
+        "comprei": 2.38
+      }
     }
   ],
   "aposto-vocativo": [
@@ -22,7 +25,10 @@
     {
       "arquivo": "audio/virgula/voz-deslocado-1.wav",
       "segundos": 6.071,
-      "texto": "Adjunto adverbial no começo da frase costuma levar vírgula: No fim do dia, saímos."
+      "texto": "Adjunto adverbial no começo da frase costuma levar vírgula: No fim do dia, saímos.",
+      "marcas": {
+        "No fim": 4.28
+      }
     }
   ],
   "proibida": [

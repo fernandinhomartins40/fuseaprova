@@ -3,7 +3,10 @@
     {
       "arquivo": "audio/conectivos-relacoes-de-sentido/voz-ideia-1.wav",
       "segundos": 4.456,
-      "texto": "Conectivo é a palavra que liga as ideias. E cada um tem um sentido."
+      "texto": "Conectivo é a palavra que liga as ideias. E cada um tem um sentido.",
+      "marcas": {
+        "E cada um": 2.78
+      }
     }
   ],
   "familias": [
@@ -37,7 +40,10 @@
     {
       "arquivo": "audio/conectivos-relacoes-de-sentido/voz-concessao-1.wav",
       "segundos": 6.779,
-      "texto": "E a concessão: embora, mesmo que, ainda que. Ela admite um obstáculo que não impede o fato."
+      "texto": "E a concessão: embora, mesmo que, ainda que. Ela admite um obstáculo que não impede o fato.",
+      "marcas": {
+        "Ela admite": 4.44
+      }
     },
     {
       "arquivo": "audio/conectivos-relacoes-de-sentido/voz-concessao-2.wav",
@@ -49,7 +55,11 @@
     {
       "arquivo": "audio/conectivos-relacoes-de-sentido/voz-troca-1.wav",
       "segundos": 6.35,
-      "texto": "Para trocar um conectivo, troque por outro da mesma família. 'Mas' vira 'porém'. Nunca 'portanto'."
+      "texto": "Para trocar um conectivo, troque por outro da mesma família. 'Mas' vira 'porém'. Nunca 'portanto'.",
+      "marcas": {
+        "'Mas' vira": 3.92,
+        "Nunca": 5.38
+      }
     }
   ],
   "fecho": [

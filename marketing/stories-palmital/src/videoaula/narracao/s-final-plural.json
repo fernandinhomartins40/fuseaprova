@@ -15,21 +15,37 @@
     {
       "arquivo": "audio/s-final-plural/voz-parte-1.wav",
       "segundos": 7.657,
-      "texto": "Lápis, ônibus, vírus: sem o S, a palavra não existe. Aqui o S faz parte dela."
+      "texto": "Lápis, ônibus, vírus: sem o S, a palavra não existe. Aqui o S faz parte dela.",
+      "marcas": {
+        "Lápis": 0.1,
+        "sem o S": 2.58,
+        "vírus": 1.64,
+        "ônibus": 0.9
+      }
     }
   ],
   "contexto": [
     {
       "arquivo": "audio/s-final-plural/voz-contexto-1.wav",
       "segundos": 6.287,
-      "texto": "Olhe o artigo: 'o lápis' é singular, 'os lápis' é plural. A palavra é a mesma."
+      "texto": "Olhe o artigo: 'o lápis' é singular, 'os lápis' é plural. A palavra é a mesma.",
+      "marcas": {
+        "'o lápis'": 1.46,
+        "'os lápis'": 3.04,
+        "A palavra é": 4.92
+      }
     }
   ],
   "pegadinha": [
     {
       "arquivo": "audio/s-final-plural/voz-pegadinha-1.wav",
       "segundos": 4.963,
-      "texto": "Cuidado com 'mas' e 'mais': aqui o S não é plural de nada."
+      "texto": "Cuidado com 'mas' e 'mais': aqui o S não é plural de nada.",
+      "marcas": {
+        "'mais'": 1.9,
+        "'mas'": 0.74,
+        "aqui": 2.9
+      }
     }
   ],
   "fecho": [

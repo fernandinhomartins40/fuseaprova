@@ -15,7 +15,9 @@
   "pronuncia": {
     "Termo n = primeiro + (n − 1) × razão": "Termo éne é o primeiro, mais éne menos um, vezes a razão",
     "PA": "pê á",
-    "PG": "pê gê"
+    "PG": "pê gê",
+    "Termo n: o primeiro": "Termo éne: o primeiro",
+    "Mais (n − 1) vezes a razão": "Mais éne menos um, vezes a razão"
   },
   "falas": {
     "pa": [
@@ -31,7 +33,7 @@
       "Se as diferenças crescem, olhe as diferenças: 1, 2, 4, 7, 11. Elas são 1, 2, 3, 4. O próximo é 11 mais 5, 16."
     ],
     "fecho": [
-      "Resumindo: PA soma, PG multiplica. Termo n = primeiro + (n − 1) × razão. Travou? Olhe as diferenças.",
+      "Resumindo: PA soma, PG multiplica. Termo n: o primeiro. Mais (n − 1) vezes a razão. Travou? Olhe as diferenças.",
       "Agora volta pra questão!"
     ]
   },
@@ -69,12 +71,19 @@
         },
         {
           "tipo": "palavras",
-          "texto": "Não escreva / *todos*"
+          "texto": "Não escreva / *todos*",
+          "em": "não escreva"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Some a razão 19 vezes",
+          "em": "some a razão",
+          "tamanho": 40
         },
         {
           "tipo": "conta",
           "texto": "a20 = 3 + 19 × 4",
-          "em": "comece"
+          "em": "3 mais"
         },
         {
           "tipo": "conta",
@@ -139,7 +148,8 @@
       "tipo": "resumo",
       "linhas": [
         "PA soma, PG multiplica",
-        "Termo n = primeiro + (n − 1) × razão",
+        "Termo n: o primeiro",
+        "Mais (n − 1) vezes a razão",
         "Travou? Olhe as diferenças"
       ]
     }

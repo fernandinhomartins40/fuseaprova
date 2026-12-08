@@ -45,9 +45,15 @@
           "tamanho": 76
         },
         {
+          "tipo": "chip",
+          "texto": "Notas 6, 7 e 8",
+          "em": "Notas",
+          "tamanho": 40
+        },
+        {
           "tipo": "conta",
           "texto": "(6 + 7 + 8) ÷ 3 = 7",
-          "em": "Notas",
+          "em": "21 dividido",
           "destaque": true
         }
       ]
@@ -76,10 +82,22 @@
           ]
         },
         {
-          "tipo": "conta",
-          "texto": "(8 × 2 + 5 × 1) ÷ (2 + 1) = 7",
+          "tipo": "chip",
+          "texto": "Prova 8 (peso 2) · trabalho 5 (peso 1)",
           "fala": 1,
-          "em": 0.3,
+          "tamanho": 34
+        },
+        {
+          "tipo": "conta",
+          "texto": "8 × 2 + 5 × 1 = 21",
+          "fala": 1,
+          "em": "16 mais"
+        },
+        {
+          "tipo": "conta",
+          "texto": "21 ÷ 3 = 7",
+          "fala": 1,
+          "em": "dividido por 3",
           "destaque": true
         }
       ]

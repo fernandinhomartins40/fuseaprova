@@ -51,9 +51,18 @@
           "tamanho": 36
         },
         {
+          "tipo": "chip",
+          "texto": "Nasceu em 1990",
+          "fala": 1,
+          "em": "Nasceu",
+          "fundo": "coral",
+          "tamanho": 36
+        },
+        {
           "tipo": "conta",
           "texto": "2026 − 1990 = 36",
           "fala": 1,
+          "em": "em 2026",
           "destaque": true
         }
       ]
@@ -100,7 +109,14 @@
         {
           "tipo": "palavras",
           "texto": "Repete a cada *7* dias",
+          "em": "a semana se repete",
           "tamanho": 70
+        },
+        {
+          "tipo": "chip",
+          "texto": "Hoje: segunda · daqui a 30 dias?",
+          "em": "Hoje",
+          "tamanho": 36
         },
         {
           "tipo": "conta",
@@ -122,9 +138,27 @@
           "texto": "A cada 4 anos"
         },
         {
-          "tipo": "conta",
-          "texto": "2016, 2020, 2024, 2028",
-          "em": "2016, 2020"
+          "tipo": "cartoes",
+          "colunas": 4,
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "2016",
+              "em": "2016, 2020"
+            },
+            {
+              "titulo": "2020",
+              "em": "2020, 2024"
+            },
+            {
+              "titulo": "2024",
+              "em": "2024, 2028"
+            },
+            {
+              "titulo": "2028",
+              "em": "2028."
+            }
+          ]
         },
         {
           "tipo": "chip",

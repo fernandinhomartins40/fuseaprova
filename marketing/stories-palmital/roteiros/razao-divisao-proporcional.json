@@ -88,6 +88,13 @@
               "rotulo": "360"
             }
           ]
+        },
+        {
+          "tipo": "conta",
+          "texto": "3 × 120 = 360",
+          "fala": 1,
+          "em": "A outra",
+          "tamanho": 60
         }
       ]
     },

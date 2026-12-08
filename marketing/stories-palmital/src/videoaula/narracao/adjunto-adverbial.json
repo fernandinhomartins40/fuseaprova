@@ -3,28 +3,47 @@
     {
       "arquivo": "audio/adjunto-adverbial/voz-ideia-1.wav",
       "segundos": 7.541,
-      "texto": "Adjunto adverbial é o pedaço da frase que dá uma circunstância: quando, onde, como, por quê."
+      "texto": "Adjunto adverbial é o pedaço da frase que dá uma circunstância: quando, onde, como, por quê.",
+      "marcas": {
+        "quando": 4.38
+      }
     }
   ],
   "circunstancias": [
     {
       "arquivo": "audio/adjunto-adverbial/voz-circunstancias-1.wav",
       "segundos": 9.92,
-      "texto": "À noite: tempo. No parque: lugar. Com calma: modo. Por causa da chuva: causa. Para passar: finalidade."
+      "texto": "À noite: tempo. No parque: lugar. Com calma: modo. Por causa da chuva: causa. Para passar: finalidade.",
+      "marcas": {
+        "Com calma": 3.8,
+        "No parque": 1.92,
+        "Para passar": 7.96,
+        "Por causa": 5.64,
+        "À noite": 0.08
+      }
     }
   ],
   "oracoes": [
     {
       "arquivo": "audio/adjunto-adverbial/voz-oracoes-1.wav",
       "segundos": 10.995,
-      "texto": "Quando é uma oração inteira, ela segue o conectivo. 'Porque choveu': causa. 'Se chover': condição. 'Embora chova': concessão."
+      "texto": "Quando é uma oração inteira, ela segue o conectivo. 'Porque choveu': causa. 'Se chover': condição. 'Embora chova': concessão.",
+      "marcas": {
+        "'Embora": 8.78,
+        "'Porque": 4.0,
+        "'Se": 6.44
+      }
     }
   ],
   "predicativo": [
     {
       "arquivo": "audio/adjunto-adverbial/voz-predicativo-1.wav",
       "segundos": 8.402,
-      "texto": "Cuidado: 'chegou cansado' dá uma qualidade do sujeito. É predicativo, e não adjunto adverbial."
+      "texto": "Cuidado: 'chegou cansado' dá uma qualidade do sujeito. É predicativo, e não adjunto adverbial.",
+      "marcas": {
+        "'chegou": 1.32,
+        "É predicativo": 5.42
+      }
     }
   ],
   "fecho": [

@@ -3,7 +3,11 @@
     {
       "arquivo": "audio/oracoes-substantivas/voz-truque-1.wav",
       "segundos": 7.31,
-      "texto": "Oração substantiva faz o papel de um substantivo. O truque é trocar a oração inteira por 'isso'."
+      "texto": "Oração substantiva faz o papel de um substantivo. O truque é trocar a oração inteira por 'isso'.",
+      "marcas": {
+        "'isso'": 6.88,
+        "O truque": 4.019
+      }
     }
   ],
   "funcoes": [
@@ -27,14 +31,22 @@
     {
       "arquivo": "audio/oracoes-substantivas/voz-predicativa-1.wav",
       "segundos": 6.826,
-      "texto": "'O problema é que ninguém leu': o problema é isso. Depois do verbo ser, é predicativa."
+      "texto": "'O problema é que ninguém leu': o problema é isso. Depois do verbo ser, é predicativa.",
+      "marcas": {
+        "o problema é isso": 2.2,
+        "é predicativa": 5.34
+      }
     }
   ],
   "pegadinha": [
     {
       "arquivo": "audio/oracoes-substantivas/voz-pegadinha-1.wav",
       "segundos": 7.521,
-      "texto": "Se o 'que' retoma um nome, como em 'o livro que li', ele é pronome relativo, e a oração é adjetiva."
+      "texto": "Se o 'que' retoma um nome, como em 'o livro que li', ele é pronome relativo, e a oração é adjetiva.",
+      "marcas": {
+        "'o livro": 2.66,
+        "ele é pronome": 3.92
+      }
     }
   ],
   "fecho": [

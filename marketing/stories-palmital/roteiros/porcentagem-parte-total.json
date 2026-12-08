@@ -68,17 +68,24 @@
         {
           "tipo": "palavras",
           "texto": "Parte ÷ *total*",
+          "em": "Divida",
           "tamanho": 80
         },
         {
-          "tipo": "conta",
-          "texto": "45 ÷ 180 = 0,25",
-          "em": "45 de 180"
+          "tipo": "frase",
+          "texto": "*45* de 180",
+          "em": "45 de 180",
+          "tamanho": 60
         },
         {
           "tipo": "conta",
-          "texto": "25%",
-          "em": "ou seja",
+          "texto": "45 ÷ 180",
+          "em": "45 dividido"
+        },
+        {
+          "tipo": "conta",
+          "texto": "= 0,25 = 25%",
+          "em": "0,25",
           "destaque": true
         }
       ]
@@ -96,8 +103,15 @@
         },
         {
           "tipo": "conta",
-          "texto": "60 ÷ 0,4 = 150",
+          "texto": "60 ÷ 0,4",
           "em": "Divida"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Total = 150",
+          "em": "o total é",
+          "fundo": "verde",
+          "tamanho": 44
         }
       ]
     },

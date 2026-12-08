@@ -3,33 +3,53 @@
     {
       "arquivo": "audio/formacao-de-palavras/voz-radical-1.wav",
       "segundos": 7.66,
-      "texto": "Toda palavra tem um radical, o pedaço que guarda o sentido. 'Feliz' está em infeliz e felizmente."
+      "texto": "Toda palavra tem um radical, o pedaço que guarda o sentido. 'Feliz' está em infeliz e felizmente.",
+      "marcas": {
+        "felizmente": 6.82,
+        "infeliz": 5.96
+      }
     }
   ],
   "derivacao": [
     {
       "arquivo": "audio/formacao-de-palavras/voz-derivacao-1.wav",
       "segundos": 5.746,
-      "texto": "Prefixo vem antes: infeliz. Sufixo vem depois: felizmente."
+      "texto": "Prefixo vem antes: infeliz. Sufixo vem depois: felizmente.",
+      "marcas": {
+        "Sufixo": 3.04
+      }
     },
     {
       "arquivo": "audio/formacao-de-palavras/voz-derivacao-2.wav",
       "segundos": 6.302,
-      "texto": "Parassíntese põe os dois ao mesmo tempo, e sem um deles a palavra não existe: entardecer."
+      "texto": "Parassíntese põe os dois ao mesmo tempo, e sem um deles a palavra não existe: entardecer.",
+      "marcas": {
+        "não existe": 4.24,
+        "sem um deles": 2.94
+      }
     }
   ],
   "composicao": [
     {
       "arquivo": "audio/formacao-de-palavras/voz-composicao-1.wav",
       "segundos": 10.58,
-      "texto": "Composição junta dois radicais: guarda-chuva, por justaposição. Ou com perda de som: planalto, de plano e alto, por aglutinação."
+      "texto": "Composição junta dois radicais: guarda-chuva, por justaposição. Ou com perda de som: planalto, de plano e alto, por aglutinação.",
+      "marcas": {
+        "guarda-chuva": 2.66,
+        "planalto": 7.18
+      }
     }
   ],
   "pegadinha": [
     {
       "arquivo": "audio/formacao-de-palavras/voz-pegadinha-1.wav",
       "segundos": 9.115,
-      "texto": "'Infelizmente' tem prefixo e sufixo, mas 'infeliz' e 'felizmente' existem sozinhas. Então não é parassíntese."
+      "texto": "'Infelizmente' tem prefixo e sufixo, mas 'infeliz' e 'felizmente' existem sozinhas. Então não é parassíntese.",
+      "marcas": {
+        "'felizmente'": 4.28,
+        "'infeliz'": 3.34,
+        "Então": 6.96
+      }
     }
   ],
   "fecho": [

@@ -3,21 +3,37 @@
     {
       "arquivo": "audio/raciocinio-logico/voz-codigo-1.wav",
       "segundos": 11.564,
-      "texto": "Em código, descubra a regra com um exemplo e aplique igual. Se A é 1, B é 2, então CASA vira 3, 1, 19, 1."
+      "texto": "Em código, descubra a regra com um exemplo e aplique igual. Se A é 1, B é 2, então CASA vira 3, 1, 19, 1.",
+      "marcas": {
+        "CASA": 7.92,
+        "Se A": 4.76
+      }
     }
   ],
   "pior-caso": [
     {
       "arquivo": "audio/raciocinio-logico/voz-pior-caso-1.wav",
       "segundos": 13.766,
-      "texto": "Pior caso: quantas meias tirar, no escuro, para garantir um par da mesma cor, com duas cores? Imagine o azar: uma de cada cor. A próxima forma o par. Resposta: 3."
+      "texto": "Pior caso: quantas meias tirar, no escuro, para garantir um par da mesma cor, com duas cores? Imagine o azar: uma de cada cor. A próxima forma o par. Resposta: 3.",
+      "marcas": {
+        "A próxima": 9.86,
+        "Imagine": 6.76,
+        "Resposta": 12.18,
+        "para garantir": 3.3,
+        "uma de cada": 8.14
+      }
     }
   ],
   "paridade": [
     {
       "arquivo": "audio/raciocinio-logico/voz-paridade-1.wav",
       "segundos": 6.961,
-      "texto": "Par mais par é par. Ímpar mais ímpar é par. Par mais ímpar é ímpar."
+      "texto": "Par mais par é par. Ímpar mais ímpar é par. Par mais ímpar é ímpar.",
+      "marcas": {
+        "Par mais par": 0.04,
+        "Par mais ímpar": 4.5,
+        "Ímpar mais ímpar": 2.16
+      }
     }
   ],
   "dica": [
@@ -31,7 +47,12 @@
     {
       "arquivo": "audio/raciocinio-logico/voz-fecho-1.wav",
       "segundos": 8.771,
-      "texto": "Resumindo: Código: ache a regra e repita. Pior caso: imagine o azar. Ímpar + ímpar = par."
+      "texto": "Resumindo: Código: ache a regra e repita. Pior caso: imagine o azar. Ímpar + ímpar = par.",
+      "marcas": {
+        "Código: ache a regra e repita": 1.18,
+        "Pior caso: imagine o azar": 4.48,
+        "Ímpar + ímpar = par": 6.98
+      }
     },
     {
       "arquivo": "audio/raciocinio-logico/voz-fecho-2.wav",

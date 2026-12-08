@@ -43,7 +43,14 @@
         {
           "tipo": "palavras",
           "texto": "50 ingressos / *R$* *1.200*",
+          "em": "Venderam",
           "tamanho": 72
+        },
+        {
+          "tipo": "chip",
+          "texto": "x = de R$ 20 · y = de R$ 30",
+          "em": "Chame",
+          "tamanho": 38
         },
         {
           "tipo": "conta",

@@ -37,14 +37,22 @@
     {
       "arquivo": "audio/adverbios-circunstancias/voz-teste-1.wav",
       "segundos": 7.232,
-      "texto": "O truque é fazer a pergunta ao verbo. 'Chegou cedo': chegou quando? Cedo. Então é tempo."
+      "texto": "O truque é fazer a pergunta ao verbo. 'Chegou cedo': chegou quando? Cedo. Então é tempo.",
+      "marcas": {
+        "'Chegou cedo'": 2.92,
+        "chegou quando": 4.12
+      }
     }
   ],
   "pegadinha": [
     {
       "arquivo": "audio/adverbios-circunstancias/voz-pegadinha-1.wav",
       "segundos": 9.452,
-      "texto": "'Muito' pode mudar de classe: 'muito cansado' é intensidade, mas 'muitos livros' é pronome, porque acompanha o substantivo."
+      "texto": "'Muito' pode mudar de classe: 'muito cansado' é intensidade, mas 'muitos livros' é pronome, porque acompanha o substantivo.",
+      "marcas": {
+        "'muito cansado'": 2.36,
+        "'muitos livros'": 5.14
+      }
     }
   ],
   "fecho": [

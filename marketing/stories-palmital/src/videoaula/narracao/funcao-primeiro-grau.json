@@ -3,35 +3,57 @@
     {
       "arquivo": "audio/funcao-primeiro-grau/voz-substituir-1.wav",
       "segundos": 9.539,
-      "texto": "f(x) igual a 3x mais 5. Quanto vale f(4)? Troque o x por 4: 12 mais 5, 17."
+      "texto": "f(x) igual a 3x mais 5. Quanto vale f(4)? Troque o x por 4: 12 mais 5, 17.",
+      "marcas": {
+        "Quanto vale": 3.7,
+        "Troque": 5.7
+      }
     }
   ],
   "isolar": [
     {
       "arquivo": "audio/funcao-primeiro-grau/voz-isolar-1.wav",
       "segundos": 15.09,
-      "texto": "Agora o contrário: quando f(x) vale 26? 3x mais 5 igual a 26. Passe o 5 subtraindo: 3x igual a 21. Passe o 3 dividindo: x igual a 7."
+      "texto": "Agora o contrário: quando f(x) vale 26? 3x mais 5 igual a 26. Passe o 5 subtraindo: 3x igual a 21. Passe o 3 dividindo: x igual a 7.",
+      "marcas": {
+        "3x mais": 4.46,
+        "Passe o 3": 11.78,
+        "Passe o 5": 7.28
+      }
     }
   ],
   "sinais": [
     {
       "arquivo": "audio/funcao-primeiro-grau/voz-sinais-1.wav",
       "segundos": 6.974,
-      "texto": "Ao mudar de lado, a operação inverte: soma vira subtração, multiplicação vira divisão."
+      "texto": "Ao mudar de lado, a operação inverte: soma vira subtração, multiplicação vira divisão.",
+      "marcas": {
+        "multiplicação": 5.14,
+        "soma": 3.4
+      }
     }
   ],
   "conferir": [
     {
       "arquivo": "audio/funcao-primeiro-grau/voz-conferir-1.wav",
       "segundos": 6.205,
-      "texto": "Confira sempre: 3 vezes 7 mais 5 dá 26. Bateu."
+      "texto": "Confira sempre: 3 vezes 7 mais 5 dá 26. Bateu.",
+      "marcas": {
+        "3 vezes": 1.42,
+        "Bateu": 5.74
+      }
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/funcao-primeiro-grau/voz-fecho-1.wav",
       "segundos": 9.119,
-      "texto": "Resumindo: Achar f(x): substitui. Achar x: isola. Mudou de lado, inverte."
+      "texto": "Resumindo: Achar f(x): substitui. Achar x: isola. Mudou de lado, inverte.",
+      "marcas": {
+        "Achar f(x): substitui": 1.28,
+        "Achar x: isola": 4.7,
+        "Mudou de lado, inverte": 7.08
+      }
     },
     {
       "arquivo": "audio/funcao-primeiro-grau/voz-fecho-2.wav",

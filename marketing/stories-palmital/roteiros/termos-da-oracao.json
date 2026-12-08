@@ -85,9 +85,33 @@
           "texto": "Predicativo"
         },
         {
-          "tipo": "palavras",
-          "texto": "ser, estar, ficar, / parecer + *qualidade*",
-          "tamanho": 72
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 46,
+          "itens": [
+            {
+              "titulo": "ser",
+              "em": "ser,"
+            },
+            {
+              "titulo": "estar",
+              "em": "estar"
+            },
+            {
+              "titulo": "ficar",
+              "em": "ficar"
+            },
+            {
+              "titulo": "parecer",
+              "em": "parecer"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Qualidade do sujeito",
+          "em": "uma qualidade",
+          "tamanho": 40
         },
         {
           "tipo": "frase",

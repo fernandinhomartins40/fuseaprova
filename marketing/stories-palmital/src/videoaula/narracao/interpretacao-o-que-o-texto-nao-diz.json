@@ -15,14 +15,23 @@
     {
       "arquivo": "audio/interpretacao-o-que-o-texto-nao-diz/voz-troca-1.wav",
       "segundos": 8.947,
-      "texto": "A banca muda um detalhe: um número, um 'sempre' no lugar de 'às vezes', um 'todos' no lugar de 'alguns'."
+      "texto": "A banca muda um detalhe: um número, um 'sempre' no lugar de 'às vezes', um 'todos' no lugar de 'alguns'.",
+      "marcas": {
+        "um 'todos'": 6.5,
+        "um número": 2.48
+      }
     }
   ],
   "metodo": [
     {
       "arquivo": "audio/interpretacao-o-que-o-texto-nao-diz/voz-metodo-1.wav",
       "segundos": 6.385,
-      "texto": "Faça assim: leia a alternativa, volte ao trecho e compare palavra por palavra."
+      "texto": "Faça assim: leia a alternativa, volte ao trecho e compare palavra por palavra.",
+      "marcas": {
+        "compare": 4.019,
+        "leia": 0.94,
+        "volte": 2.88
+      }
     },
     {
       "arquivo": "audio/interpretacao-o-que-o-texto-nao-diz/voz-metodo-2.wav",

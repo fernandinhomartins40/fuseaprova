@@ -3,28 +3,45 @@
     {
       "arquivo": "audio/concordancia/voz-verbal-1.wav",
       "segundos": 4.961,
-      "texto": "O verbo concorda com o sujeito: o aluno estuda, os alunos estudam."
+      "texto": "O verbo concorda com o sujeito: o aluno estuda, os alunos estudam.",
+      "marcas": {
+        "o aluno": 2.34,
+        "os alunos": 3.76
+      }
     }
   ],
   "depois": [
     {
       "arquivo": "audio/concordancia/voz-depois-1.wav",
       "segundos": 7.925,
-      "texto": "Ache o sujeito mesmo quando vem depois do verbo: 'Faltam três dias.' O que falta? Três dias. Plural."
+      "texto": "Ache o sujeito mesmo quando vem depois do verbo: 'Faltam três dias.' O que falta? Três dias. Plural.",
+      "marcas": {
+        "'Faltam": 3.18,
+        "O que falta": 4.9,
+        "Plural": 7.42
+      }
     }
   ],
   "haver": [
     {
       "arquivo": "audio/concordancia/voz-haver-1.wav",
       "segundos": 5.922,
-      "texto": "'Haver' no sentido de existir não vai para o plural: há muitas vagas, havia problemas."
+      "texto": "'Haver' no sentido de existir não vai para o plural: há muitas vagas, havia problemas.",
+      "marcas": {
+        "havia": 4.84,
+        "há muitas": 3.36,
+        "não vai": 1.88
+      }
     }
   ],
   "nominal": [
     {
       "arquivo": "audio/concordancia/voz-nominal-1.wav",
       "segundos": 6.66,
-      "texto": "Na concordância nominal, artigo e adjetivo acompanham o substantivo: as provas difíceis."
+      "texto": "Na concordância nominal, artigo e adjetivo acompanham o substantivo: as provas difíceis.",
+      "marcas": {
+        "as provas": 5.08
+      }
     }
   ],
   "fecho": [

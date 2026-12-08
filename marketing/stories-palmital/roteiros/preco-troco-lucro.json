@@ -47,6 +47,12 @@
           "tamanho": 80
         },
         {
+          "tipo": "chip",
+          "texto": "1 dúzia = R$ 18",
+          "em": "Uma dúzia",
+          "tamanho": 40
+        },
+        {
           "tipo": "conta",
           "texto": "R$ 18 ÷ 12 = R$ 1,50",
           "em": "18 dividido",
@@ -67,8 +73,15 @@
         },
         {
           "tipo": "conta",
-          "texto": "50,00 − 37,40 = 12,60",
+          "texto": "50,00 − 37,40",
           "em": "Pagou 50",
+          "tamanho": 66
+        },
+        {
+          "tipo": "conta",
+          "texto": "Troco: 12,60",
+          "em": "o troco é",
+          "destaque": true,
           "tamanho": 66
         }
       ]
@@ -104,8 +117,19 @@
         },
         {
           "tipo": "conta",
-          "texto": "100 + 6 × 80 = 580",
+          "texto": "100 + 6 × 80",
           "em": "entrada de 100"
+        },
+        {
+          "tipo": "conta",
+          "texto": "100 + 480",
+          "em": "dá 100"
+        },
+        {
+          "tipo": "conta",
+          "texto": "= R$ 580",
+          "em": "580",
+          "destaque": true
         }
       ]
     },

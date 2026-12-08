@@ -13,7 +13,10 @@
   "titulo": "Tabela de frequência e quartis",
   "materia": "matematica",
   "pronuncia": {
-    "Q1 = 25%, Q2 = 50%, Q3 = 75%": "Primeiro quartil, 25%. Segundo, 50%. Terceiro, 75%"
+    "Q1 = 25%, Q2 = 50%, Q3 = 75%": "Primeiro quartil, 25%. Segundo, 50%. Terceiro, 75%",
+    "Q1 = 25%": "Primeiro quartil, 25%",
+    "Q2 = 50%": "Segundo quartil, 50%",
+    "Q3 = 75%": "Terceiro quartil, 75%"
   },
   "falas": {
     "media-tabela": [
@@ -30,7 +33,7 @@
       "E o desvio padrão mede o quanto os valores se espalham em volta da média. Quanto maior, mais espalhados."
     ],
     "fecho": [
-      "Resumindo: Valor × frequência. Faixa: ponto médio. Q1 = 25%, Q2 = 50%, Q3 = 75%.",
+      "Resumindo: Valor × frequência. Faixa: ponto médio. Q1 = 25%. Q2 = 50%. Q3 = 75%.",
       "Agora volta pra questão!"
     ]
   },
@@ -46,6 +49,12 @@
           "texto": "Valor × *frequência*",
           "em": "Multiplique",
           "tamanho": 76
+        },
+        {
+          "tipo": "chip",
+          "texto": "20 anos: 3 pessoas · 30 anos: 2",
+          "fala": 1,
+          "tamanho": 36
         },
         {
           "tipo": "conta",
@@ -92,7 +101,7 @@
         },
         {
           "tipo": "barra",
-          "em": "até o primeiro",
+          "em": "4 partes",
           "partes": [
             {
               "pct": 25,
@@ -115,6 +124,28 @@
               "cor": "#FFC233",
               "tinta": "#2D2F36",
               "rotulo": "100%"
+            }
+          ]
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 3,
+          "fonteTitulo": 40,
+          "itens": [
+            {
+              "titulo": "Q1",
+              "texto": "25%",
+              "em": "até o primeiro"
+            },
+            {
+              "titulo": "Mediana",
+              "texto": "50%",
+              "em": "até a mediana"
+            },
+            {
+              "titulo": "Q3",
+              "texto": "75%",
+              "em": "até o terceiro"
             }
           ]
         }
@@ -144,7 +175,9 @@
       "linhas": [
         "Valor × frequência",
         "Faixa: ponto médio",
-        "Q1 = 25%, Q2 = 50%, Q3 = 75%"
+        "Q1 = 25%",
+        "Q2 = 50%",
+        "Q3 = 75%"
       ]
     }
   }

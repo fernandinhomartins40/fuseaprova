@@ -16,7 +16,8 @@
     "em L, N, R, X ou PS": "em ele, ene, erre, xis ou pê ésse",
     "Em UM e UNS, I e IS, US, Ã e ÃO": "Em um e uns, i e is, us, ã e ão",
     "em A, E, O, EM ou ENS": "em a, é, ó, em ou ens",
-    "L, N, R, X, PS, I, US, UM, Ã, ÃO, ditongo": "ele, ene, erre, xis, pê ésse, i, us, um, ã, ão e ditongo"
+    "L, N, R, X, PS, I, US, UM, Ã, ÃO, ditongo": "ele, ene, erre, xis, pê ésse, i, us, um, ã, ão e ditongo",
+    "L, N, R, X, PS. I, US, UM, Ã, ÃO e ditongo": "ele, ene, erre, xis, pê ésse. I, us, um, ã, ão e ditongo"
   },
   "falas": {
     "ideia": [
@@ -33,7 +34,7 @@
       "Terminou em A, E, O, EM ou ENS? Não leva acento: item, jovem, hifens."
     ],
     "fecho": [
-      "Resumindo: Paroxítona comum não tem acento. Decore as terminações: L, N, R, X, PS, I, US, UM, Ã, ÃO, ditongo.",
+      "Resumindo: Paroxítona comum não tem acento. Decore as terminações. L, N, R, X, PS. I, US, UM, Ã, ÃO e ditongo.",
       "Agora volta pra questão!"
     ]
   },
@@ -59,6 +60,12 @@
           "texto": "A maioria não leva acento",
           "em": "A maioria",
           "tamanho": 38
+        },
+        {
+          "tipo": "frase",
+          "texto": "casa · mesa",
+          "em": "casa",
+          "tamanho": 56
         }
       ]
     },
@@ -70,44 +77,52 @@
         },
         {
           "tipo": "cartoes",
-          "colunas": 2,
-          "fonteTitulo": 34,
+          "colunas": 3,
+          "fonteTitulo": 36,
           "itens": [
             {
               "titulo": "L · N · R",
-              "texto": "fácil, hífen, açúcar",
-              "fala": 0
+              "fala": 0,
+              "em": "L, N"
             },
             {
               "titulo": "X · PS",
-              "texto": "tórax, bíceps",
               "fala": 0,
-              "em": "tórax"
+              "em": "X ou PS"
             },
             {
               "titulo": "UM · UNS",
-              "texto": "álbum",
               "fala": 1
             },
             {
               "titulo": "I · IS",
-              "texto": "táxi",
               "fala": 1,
-              "em": "táxi"
+              "em": "I e IS"
             },
             {
               "titulo": "US",
-              "texto": "vírus",
               "fala": 1,
-              "em": "vírus"
+              "em": "US,"
             },
             {
               "titulo": "Ã · ÃO",
-              "texto": "órfã, órgão",
               "fala": 1,
-              "em": "órfã"
+              "em": "Ã e ÃO"
             }
           ]
+        },
+        {
+          "tipo": "frase",
+          "texto": "fácil · hífen · açúcar · tórax · bíceps",
+          "em": "fácil",
+          "tamanho": 44
+        },
+        {
+          "tipo": "frase",
+          "texto": "álbum · táxi · vírus · órfã · órgão",
+          "fala": 1,
+          "em": "álbum",
+          "tamanho": 44
         }
       ]
     },
@@ -162,7 +177,9 @@
       "tipo": "resumo",
       "linhas": [
         "Paroxítona comum não tem acento",
-        "Decore as terminações: L, N, R, X, PS, I, US, UM, Ã, ÃO, ditongo"
+        "Decore as terminações",
+        "L, N, R, X, PS",
+        "I, US, UM, Ã, ÃO e ditongo"
       ]
     }
   }

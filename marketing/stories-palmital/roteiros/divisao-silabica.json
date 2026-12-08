@@ -23,7 +23,11 @@
     "cau-le": "cau, le",
     "ca-sa": "ca, sa",
     "RR, SS, SC, XC separam": "erre erre, esse esse, esse cê e xis cê separam",
-    "CH, LH, NH, QU, GU não separam": "cê agá, ele agá, ene agá, quê u e gê u não separam"
+    "CH, LH, NH, QU, GU não separam": "cê agá, ele agá, ene agá, quê u e gê u não separam",
+    "RR e SS separam": "erre erre e esse esse separam",
+    "SC e XC também": "esse cê e xis cê também",
+    "CH, LH e NH não separam": "cê agá, ele agá e ene agá não separam",
+    "QU e GU também não": "quê u e gê u também não"
   },
   "falas": {
     "regra-base": [
@@ -40,7 +44,7 @@
       "No hiato, as vogais ficam em sílabas diferentes: sa-ú-de, po-e-ta. No ditongo, ficam juntas: cau-le."
     ],
     "fecho": [
-      "Resumindo: RR, SS, SC, XC separam. CH, LH, NH, QU, GU não separam. Hiato separa, ditongo junta.",
+      "Resumindo: RR e SS separam. SC e XC também. CH, LH e NH não separam. QU e GU também não. Hiato separa, ditongo junta.",
       "Agora volta pra questão!"
     ]
   },
@@ -68,8 +72,35 @@
       "blocos": [
         {
           "tipo": "chip",
-          "texto": "Separam: RR, SS, SC, SÇ, XC",
+          "texto": "Separam",
           "tamanho": 40
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 5,
+          "fonteTitulo": 42,
+          "itens": [
+            {
+              "titulo": "RR",
+              "em": "RR"
+            },
+            {
+              "titulo": "SS",
+              "em": "SS"
+            },
+            {
+              "titulo": "SC",
+              "em": "SC,"
+            },
+            {
+              "titulo": "SÇ",
+              "em": "SÇ"
+            },
+            {
+              "titulo": "XC",
+              "em": "XC"
+            }
+          ]
         },
         {
           "tipo": "silabas",
@@ -136,6 +167,7 @@
           "tipo": "chip",
           "texto": "BR, PL, TR ficam juntos",
           "fala": 1,
+          "em": "BR",
           "tamanho": 38
         },
         {
@@ -190,8 +222,10 @@
     "fecho": {
       "tipo": "resumo",
       "linhas": [
-        "RR, SS, SC, XC separam",
-        "CH, LH, NH, QU, GU não separam",
+        "RR e SS separam",
+        "SC e XC também",
+        "CH, LH e NH não separam",
+        "QU e GU também não",
         "Hiato separa, ditongo junta"
       ]
     }

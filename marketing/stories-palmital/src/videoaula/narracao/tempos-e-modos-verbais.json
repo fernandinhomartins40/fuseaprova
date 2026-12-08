@@ -3,14 +3,24 @@
     {
       "arquivo": "audio/tempos-e-modos-verbais/voz-tempos-1.wav",
       "segundos": 7.578,
-      "texto": "Presente: eu estudo. Pretérito, o passado: eu estudei. Futuro: eu estudarei."
+      "texto": "Presente: eu estudo. Pretérito, o passado: eu estudei. Futuro: eu estudarei.",
+      "marcas": {
+        "Futuro": 5.88,
+        "Presente": 0.04,
+        "Pretérito": 2.46
+      }
     }
   ],
   "preteritos": [
     {
       "arquivo": "audio/tempos-e-modos-verbais/voz-preteritos-1.wav",
       "segundos": 7.931,
-      "texto": "O passado tem três: perfeito, 'estudei'; imperfeito, 'estudava'; e mais-que-perfeito, 'estudara'."
+      "texto": "O passado tem três: perfeito, 'estudei'; imperfeito, 'estudava'; e mais-que-perfeito, 'estudara'.",
+      "marcas": {
+        "imperfeito": 3.66,
+        "mais-que-perfeito": 6.0,
+        "perfeito": 1.66
+      }
     }
   ],
   "modos": [
@@ -34,7 +44,12 @@
     {
       "arquivo": "audio/tempos-e-modos-verbais/voz-formas-nominais-1.wav",
       "segundos": 7.181,
-      "texto": "E as formas nominais: infinitivo 'estudar', gerúndio 'estudando' e particípio 'estudado'."
+      "texto": "E as formas nominais: infinitivo 'estudar', gerúndio 'estudando' e particípio 'estudado'.",
+      "marcas": {
+        "gerúndio": 3.74,
+        "infinitivo": 1.88,
+        "particípio": 5.52
+      }
     }
   ],
   "fecho": [

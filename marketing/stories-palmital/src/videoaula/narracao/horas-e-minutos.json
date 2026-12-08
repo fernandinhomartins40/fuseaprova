@@ -3,19 +3,31 @@
     {
       "arquivo": "audio/horas-e-minutos/voz-base-60-1.wav",
       "segundos": 8.206,
-      "texto": "Hora não é decimal: 1 hora tem 60 minutos. Some minutos com minutos e, passou de 60, vire uma hora."
+      "texto": "Hora não é decimal: 1 hora tem 60 minutos. Some minutos com minutos e, passou de 60, vire uma hora.",
+      "marcas": {
+        "1 hora": 1.46,
+        "passou de 60": 5.78
+      }
     },
     {
       "arquivo": "audio/horas-e-minutos/voz-base-60-2.wav",
       "segundos": 6.966,
-      "texto": "2h50 mais 1h20: 3 horas e 70 minutos, que são 4h10."
+      "texto": "2h50 mais 1h20: 3 horas e 70 minutos, que são 4h10.",
+      "marcas": {
+        "3 horas": 3.22,
+        "que são": 5.14
+      }
     }
   ],
   "decimal": [
     {
       "arquivo": "audio/horas-e-minutos/voz-decimal-1.wav",
       "segundos": 7.384,
-      "texto": "1,5 hora não é uma hora e cinquenta minutos: é uma hora e meia, 90 minutos."
+      "texto": "1,5 hora não é uma hora e cinquenta minutos: é uma hora e meia, 90 minutos.",
+      "marcas": {
+        "não é": 1.94,
+        "é uma hora e meia": 4.42
+      }
     },
     {
       "arquivo": "audio/horas-e-minutos/voz-decimal-2.wav",
@@ -27,21 +39,36 @@
     {
       "arquivo": "audio/horas-e-minutos/voz-duracao-1.wav",
       "segundos": 14.814,
-      "texto": "Duração entre dois horários: das 8h40 às 12h15. Conte até 9h, são 20 minutos. De 9h a 12h15, 3 horas e 15. Total: 3h35."
+      "texto": "Duração entre dois horários: das 8h40 às 12h15. Conte até 9h, são 20 minutos. De 9h a 12h15, 3 horas e 15. Total: 3h35.",
+      "marcas": {
+        "Conte": 5.02,
+        "De 9h": 8.039,
+        "Total": 11.74
+      }
     }
   ],
   "salario": [
     {
       "arquivo": "audio/horas-e-minutos/voz-salario-1.wav",
       "segundos": 11.672,
-      "texto": "Ganho por hora: 18 reais por hora, 7,5 horas por dia. 18 vezes 7,5, 135 reais por dia."
+      "texto": "Ganho por hora: 18 reais por hora, 7,5 horas por dia. 18 vezes 7,5, 135 reais por dia.",
+      "marcas": {
+        "135 reais": 9.68,
+        "18 reais": 1.36,
+        "18 vezes": 5.94
+      }
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/horas-e-minutos/voz-fecho-1.wav",
       "segundos": 7.504,
-      "texto": "Resumindo: 1 h = 60 min. 0,5 h = 30 min. Conte até a hora cheia."
+      "texto": "Resumindo: 1 h = 60 min. 0,5 h = 30 min. Conte até a hora cheia.",
+      "marcas": {
+        "0,5 h = 30 min": 3.68,
+        "1 h = 60 min": 1.26,
+        "Conte até a hora cheia": 5.94
+      }
     },
     {
       "arquivo": "audio/horas-e-minutos/voz-fecho-2.wav",

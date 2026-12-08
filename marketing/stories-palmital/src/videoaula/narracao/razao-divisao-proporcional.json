@@ -3,40 +3,64 @@
     {
       "arquivo": "audio/razao-divisao-proporcional/voz-razao-1.wav",
       "segundos": 7.351,
-      "texto": "Razão é uma divisão que compara. 1 a cada 5 alunos usa óculos: a razão é 1 para 5."
+      "texto": "Razão é uma divisão que compara. 1 a cada 5 alunos usa óculos: a razão é 1 para 5.",
+      "marcas": {
+        "1 a cada": 2.82,
+        "a razão": 5.52
+      }
     }
   ],
   "partes": [
     {
       "arquivo": "audio/razao-divisao-proporcional/voz-partes-1.wav",
       "segundos": 12.501,
-      "texto": "Dividir 600 reais entre duas pessoas na razão 2 para 3: some as partes, 5. Cada parte vale 600 dividido por 5, 120."
+      "texto": "Dividir 600 reais entre duas pessoas na razão 2 para 3: some as partes, 5. Cada parte vale 600 dividido por 5, 120.",
+      "marcas": {
+        "Cada parte": 7.7,
+        "some as partes": 4.86
+      }
     },
     {
       "arquivo": "audio/razao-divisao-proporcional/voz-partes-2.wav",
       "segundos": 7.217,
-      "texto": "Uma leva 2 partes, 240. A outra leva 3 partes, 360."
+      "texto": "Uma leva 2 partes, 240. A outra leva 3 partes, 360.",
+      "marcas": {
+        "A outra": 3.5
+      }
     }
   ],
   "investimento": [
     {
       "arquivo": "audio/razao-divisao-proporcional/voz-investimento-1.wav",
       "segundos": 7.451,
-      "texto": "Lucro dividido pelo que cada um investiu é a mesma ideia: quem pôs mais, recebe mais, na mesma proporção."
+      "texto": "Lucro dividido pelo que cada um investiu é a mesma ideia: quem pôs mais, recebe mais, na mesma proporção.",
+      "marcas": {
+        "na mesma": 6.28,
+        "quem pôs": 4.26
+      }
     }
   ],
   "concorrencia": [
     {
       "arquivo": "audio/razao-divisao-proporcional/voz-concorrencia-1.wav",
       "segundos": 7.572,
-      "texto": "Candidatos por vaga também é razão: 900 inscritos para 30 vagas, 30 candidatos por vaga."
+      "texto": "Candidatos por vaga também é razão: 900 inscritos para 30 vagas, 30 candidatos por vaga.",
+      "marcas": {
+        "30 candidatos": 5.64,
+        "900": 2.54
+      }
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/razao-divisao-proporcional/voz-fecho-1.wav",
       "segundos": 7.683,
-      "texto": "Resumindo: Some as partes. Ache o valor de 1 parte. Multiplique por quantas partes cada um tem."
+      "texto": "Resumindo: Some as partes. Ache o valor de 1 parte. Multiplique por quantas partes cada um tem.",
+      "marcas": {
+        "Ache o valor de 1 parte": 2.86,
+        "Multiplique por quantas partes cada um tem": 4.72,
+        "Some as partes": 1.36
+      }
     },
     {
       "arquivo": "audio/razao-divisao-proporcional/voz-fecho-2.wav",

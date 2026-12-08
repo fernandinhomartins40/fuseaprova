@@ -3,35 +3,56 @@
     {
       "arquivo": "audio/custo-fixo-variavel-lucro/voz-custo-1.wav",
       "segundos": 10.253,
-      "texto": "Custo tem uma parte fixa e uma que cresce com a quantidade. Aluguel de 2.000 e 5 reais por peça: C igual a 2.000 mais 5x."
+      "texto": "Custo tem uma parte fixa e uma que cresce com a quantidade. Aluguel de 2.000 e 5 reais por peça: C igual a 2.000 mais 5x.",
+      "marcas": {
+        "Aluguel": 4.66,
+        "C igual": 7.58
+      }
     }
   ],
   "receita-lucro": [
     {
       "arquivo": "audio/custo-fixo-variavel-lucro/voz-receita-lucro-1.wav",
       "segundos": 10.206,
-      "texto": "Receita é o preço vezes a quantidade: vendendo a 15, R igual a 15x. Lucro é receita menos custo."
+      "texto": "Receita é o preço vezes a quantidade: vendendo a 15, R igual a 15x. Lucro é receita menos custo.",
+      "marcas": {
+        "Lucro": 7.94,
+        "receita menos": 8.62,
+        "vendendo": 4.14
+      }
     }
   ],
   "equilibrio": [
     {
       "arquivo": "audio/custo-fixo-variavel-lucro/voz-equilibrio-1.wav",
       "segundos": 8.106,
-      "texto": "Ponto de equilíbrio: lucro zero. 10x menos 2.000 igual a zero, x igual a 200 peças."
+      "texto": "Ponto de equilíbrio: lucro zero. 10x menos 2.000 igual a zero, x igual a 200 peças.",
+      "marcas": {
+        "10x": 2.58,
+        "x igual": 6.38
+      }
     }
   ],
   "salario": [
     {
       "arquivo": "audio/custo-fixo-variavel-lucro/voz-salario-1.wav",
       "segundos": 6.569,
-      "texto": "Salário fixo mais comissão é a mesma ideia: 1.500 mais 3% das vendas."
+      "texto": "Salário fixo mais comissão é a mesma ideia: 1.500 mais 3% das vendas.",
+      "marcas": {
+        "1.500": 3.44
+      }
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/custo-fixo-variavel-lucro/voz-fecho-1.wav",
       "segundos": 8.633,
-      "texto": "Resumindo: Custo = fixo + variável × x. Lucro = receita − custo. Equilíbrio: lucro zero."
+      "texto": "Resumindo: Custo = fixo + variável × x. Lucro = receita − custo. Equilíbrio: lucro zero.",
+      "marcas": {
+        "Custo = fixo + variável × x": 1.14,
+        "Equilíbrio: lucro zero": 6.94,
+        "Lucro = receita − custo": 4.36
+      }
     },
     {
       "arquivo": "audio/custo-fixo-variavel-lucro/voz-fecho-2.wav",

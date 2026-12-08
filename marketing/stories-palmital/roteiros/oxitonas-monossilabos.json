@@ -45,36 +45,47 @@
           "texto": "Oxítona: força na última"
         },
         {
+          "tipo": "silabas",
+          "silabas": [
+            "ca",
+            "fé"
+          ],
+          "forte": 1,
+          "em": "última",
+          "tamanho": 84
+        },
+        {
           "tipo": "cartoes",
-          "colunas": 2,
+          "colunas": 3,
           "fonteTitulo": 42,
           "itens": [
             {
               "titulo": "A(S)",
-              "texto": "sofá",
-              "em": "sofá"
+              "em": "A, E"
             },
             {
               "titulo": "E(S)",
-              "texto": "café",
-              "em": "café"
+              "em": "E ou O"
             },
             {
               "titulo": "O(S)",
-              "texto": "avô",
-              "em": "avô"
+              "em": "O, seguidos"
             },
             {
               "titulo": "EM",
-              "texto": "também",
-              "em": "também"
+              "em": "EM e ENS"
             },
             {
               "titulo": "ENS",
-              "texto": "parabéns",
-              "em": "parabéns"
+              "em": "ENS:"
             }
           ]
+        },
+        {
+          "tipo": "frase",
+          "texto": "sofá · café · avô · também · parabéns",
+          "em": "sofá",
+          "tamanho": 46
         }
       ]
     },

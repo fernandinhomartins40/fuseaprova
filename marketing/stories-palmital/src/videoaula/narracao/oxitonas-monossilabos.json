@@ -3,21 +3,41 @@
     {
       "arquivo": "audio/oxitonas-monossilabos/voz-oxitonas-1.wav",
       "segundos": 15.272,
-      "texto": "Oxítona tem a força na última sílaba. Leva acento quando termina em A, E ou O, seguidos ou não de S, e em EM e ENS: sofá, café, avô, também, parabéns."
+      "texto": "Oxítona tem a força na última sílaba. Leva acento quando termina em A, E ou O, seguidos ou não de S, e em EM e ENS: sofá, café, avô, também, parabéns.",
+      "marcas": {
+        "A, E": 5.22,
+        "E ou O": 5.82,
+        "EM e ENS": 9.68,
+        "ENS:": 10.36,
+        "O, seguidos": 6.58,
+        "sofá": 11.22,
+        "última": 1.72
+      }
     }
   ],
   "monossilabos": [
     {
       "arquivo": "audio/oxitonas-monossilabos/voz-monossilabos-1.wav",
       "segundos": 8.042,
-      "texto": "O monossílabo tônico segue a mesma ideia: pá, pé, pó, mês, nós."
+      "texto": "O monossílabo tônico segue a mesma ideia: pá, pé, pó, mês, nós.",
+      "marcas": {
+        "mês": 5.6,
+        "nós": 6.6,
+        "pá": 3.26,
+        "pé": 4.019,
+        "pó": 4.82
+      }
     }
   ],
   "diferencial": [
     {
       "arquivo": "audio/oxitonas-monossilabos/voz-diferencial-1.wav",
       "segundos": 10.692,
-      "texto": "Depois do Acordo Ortográfico, poucos acentos diferenciais sobraram: pôde, no passado, e pode, no presente; pôr, o verbo, e por, a preposição."
+      "texto": "Depois do Acordo Ortográfico, poucos acentos diferenciais sobraram: pôde, no passado, e pode, no presente; pôr, o verbo, e por, a preposição.",
+      "marcas": {
+        "pôde": 4.42,
+        "pôr": 7.66
+      }
     },
     {
       "arquivo": "audio/oxitonas-monossilabos/voz-diferencial-2.wav",
@@ -29,14 +49,22 @@
     {
       "arquivo": "audio/oxitonas-monossilabos/voz-pegadinha-1.wav",
       "segundos": 9.653,
-      "texto": "Oxítona terminada em I ou U não leva acento: tatu, caqui. Só leva se for hiato: Piauí, baú."
+      "texto": "Oxítona terminada em I ou U não leva acento: tatu, caqui. Só leva se for hiato: Piauí, baú.",
+      "marcas": {
+        "Só leva": 5.98,
+        "tatu": 4.1
+      }
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/oxitonas-monossilabos/voz-fecho-1.wav",
       "segundos": 8.315,
-      "texto": "Resumindo: Oxítona: A, E, O, EM, ENS. pôde/pode, pôr/por, têm/vêm."
+      "texto": "Resumindo: Oxítona: A, E, O, EM, ENS. pôde/pode, pôr/por, têm/vêm.",
+      "marcas": {
+        "Oxítona: A, E, O, EM, ENS": 1.18,
+        "pôde/pode, pôr/por, têm/vêm": 5.26
+      }
     },
     {
       "arquivo": "audio/oxitonas-monossilabos/voz-fecho-2.wav",

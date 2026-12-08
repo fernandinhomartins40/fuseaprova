@@ -3,33 +3,54 @@
     {
       "arquivo": "audio/conversao-de-unidades/voz-mil-1.wav",
       "segundos": 6.316,
-      "texto": "Um quilo tem 1.000 gramas. Um litro tem 1.000 mililitros. Um quilômetro tem 1.000 metros."
+      "texto": "Um quilo tem 1.000 gramas. Um litro tem 1.000 mililitros. Um quilômetro tem 1.000 metros.",
+      "marcas": {
+        "Um litro": 2.08,
+        "Um quilo": 0.08,
+        "Um quilômetro": 4.24
+      }
     }
   ],
   "direcao": [
     {
       "arquivo": "audio/conversao-de-unidades/voz-direcao-1.wav",
       "segundos": 5.427,
-      "texto": "Da unidade maior para a menor, multiplica. Da menor para a maior, divide."
+      "texto": "Da unidade maior para a menor, multiplica. Da menor para a maior, divide.",
+      "marcas": {
+        "Da menor": 3.0,
+        "Da unidade maior": 0.06
+      }
     },
     {
       "arquivo": "audio/conversao-de-unidades/voz-direcao-2.wav",
       "segundos": 7.728,
-      "texto": "2,5 quilos são 2.500 gramas. 750 mililitros são 0,75 litro."
+      "texto": "2,5 quilos são 2.500 gramas. 750 mililitros são 0,75 litro.",
+      "marcas": {
+        "750": 3.48
+      }
     }
   ],
   "metro": [
     {
       "arquivo": "audio/conversao-de-unidades/voz-metro-1.wav",
       "segundos": 5.215,
-      "texto": "No metro há passos de 10: 1 metro tem 100 centímetros e 1.000 milímetros."
+      "texto": "No metro há passos de 10: 1 metro tem 100 centímetros e 1.000 milímetros.",
+      "marcas": {
+        "1 metro": 2.14,
+        "1.000 milímetros": 4.2
+      }
     }
   ],
   "tonelada": [
     {
       "arquivo": "audio/conversao-de-unidades/voz-tonelada-1.wav",
       "segundos": 10.676,
-      "texto": "E a tonelada: 1 tonelada tem 1.000 quilos. 3 toneladas em sacas de 50 quilos: 3.000 dividido por 50, 60 sacas."
+      "texto": "E a tonelada: 1 tonelada tem 1.000 quilos. 3 toneladas em sacas de 50 quilos: 3.000 dividido por 50, 60 sacas.",
+      "marcas": {
+        "1 tonelada": 1.44,
+        "3 toneladas": 4.04,
+        "3.000 dividido": 7.2
+      }
     }
   ],
   "fecho": [

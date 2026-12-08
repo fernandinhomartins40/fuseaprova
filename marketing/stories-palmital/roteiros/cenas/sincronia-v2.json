@@ -1,0 +1,465 @@
+{
+  "aumentos-sucessivos": {
+    "cenas": {
+      "seguidos": { "blocos": [
+        { "tipo": "rotulo", "texto": "Dois aumentos de 10%" },
+        { "tipo": "conta", "texto": "1,1 × 1,1 = 1,21", "em": "1,1 vezes" },
+        { "tipo": "conta", "texto": "100 → 110 → 121", "em": "1,21" },
+        { "tipo": "comparacao", "itens": [
+          { "texto": "+20%", "certo": false, "em": "não dão" },
+          { "texto": "+21%", "certo": true, "em": "Aumento total" }
+        ] }
+      ] },
+      "reducoes": { "blocos": [
+        { "tipo": "rotulo", "texto": "Duas reduções de 10%" },
+        { "tipo": "conta", "texto": "0,9 × 0,9 = 0,81", "em": "0,9 vezes" },
+        { "tipo": "conta", "texto": "100 → 90 → 81", "em": "0,81" },
+        { "tipo": "conta", "texto": "Redução total: 19%", "em": "Redução total", "destaque": true }
+      ] },
+      "ano-a-ano": { "blocos": [
+        { "tipo": "rotulo", "texto": "Ano a ano" },
+        { "tipo": "palavras", "texto": "Perde *5%* / ao ano, por 3 anos", "tamanho": 72 },
+        { "tipo": "conta", "texto": "0,95 × 0,95 × 0,95", "em": "0,95", "destaque": true },
+        { "tipo": "chip", "texto": "Cada ano multiplica de novo", "em": "Cada ano", "tamanho": 38 }
+      ] }
+    }
+  },
+  "contagem-principio-multiplicativo": {
+    "cenas": {
+      "combinacao": { "blocos": [
+        { "tipo": "rotulo", "texto": "A ordem não importa" },
+        { "tipo": "palavras", "texto": "Divida pelas / *repetições*", "em": "divida", "tamanho": 76 },
+        { "tipo": "conta", "texto": "(5 × 4) ÷ 2", "em": "5 vezes" },
+        { "tipo": "chip", "texto": "= 10 duplas", "em": "10 duplas", "fundo": "verde", "tamanho": 44 }
+      ] }
+    }
+  },
+  "crase": {
+    "cenas": {
+      "nunca": { "blocos": [
+        { "tipo": "rotulo", "texto": "Sem crase" },
+        { "tipo": "cartoes", "fonteTitulo": 46, "itens": [
+          { "titulo": "andar a pé", "texto": "palavra masculina", "em": "palavra masculina" },
+          { "titulo": "começou a chover", "texto": "verbo", "em": "de verbo" },
+          { "titulo": "falei a ela", "texto": "pronome", "em": "de pronome" }
+        ] },
+        { "tipo": "chip", "texto": "ela · esta", "em": "'ela'", "tamanho": 40 }
+      ] }
+    }
+  },
+  "custo-fixo-variavel-lucro": {
+    "cenas": {
+      "custo": { "blocos": [
+        { "tipo": "rotulo", "texto": "Custo" },
+        { "tipo": "palavras", "texto": "Parte *fixa* / + parte *variável*", "tamanho": 76 },
+        { "tipo": "chip", "texto": "Aluguel R$ 2.000 · R$ 5 por peça", "em": "Aluguel", "tamanho": 36 },
+        { "tipo": "conta", "texto": "C = 2.000 + 5x", "em": "C igual", "destaque": true }
+      ] }
+    }
+  },
+  "datas-idades-calendario": {
+    "cenas": {
+      "idade": { "blocos": [
+        { "tipo": "rotulo", "texto": "Idade" },
+        { "tipo": "palavras", "texto": "Ano atual / *menos* o nascimento", "tamanho": 76 },
+        { "tipo": "chip", "texto": "Se já fez aniversário no ano", "em": "se a pessoa", "tamanho": 36 },
+        { "tipo": "chip", "texto": "Nasceu em 1990", "fala": 1, "em": "Nasceu", "fundo": "coral", "tamanho": 36 },
+        { "tipo": "conta", "texto": "2026 − 1990 = 36", "fala": 1, "em": "em 2026", "destaque": true }
+      ] },
+      "dia-da-semana": { "blocos": [
+        { "tipo": "rotulo", "texto": "Dia da semana" },
+        { "tipo": "palavras", "texto": "Repete a cada *7* dias", "em": "a semana se repete", "tamanho": 70 },
+        { "tipo": "chip", "texto": "Hoje: segunda · daqui a 30 dias?", "em": "Hoje", "tamanho": 36 },
+        { "tipo": "conta", "texto": "30 ÷ 7 = 4, resto 2", "em": "30 dividido" },
+        { "tipo": "conta", "texto": "segunda + 2 = quarta", "em": "Segunda mais", "destaque": true }
+      ] },
+      "intervalos": { "blocos": [
+        { "tipo": "rotulo", "texto": "A cada 4 anos" },
+        { "tipo": "cartoes", "colunas": 4, "fonteTitulo": 44, "itens": [
+          { "titulo": "2016", "em": "2016, 2020" },
+          { "titulo": "2020", "em": "2020, 2024" },
+          { "titulo": "2024", "em": "2024, 2028" },
+          { "titulo": "2028", "em": "2028." }
+        ] },
+        { "tipo": "chip", "texto": "Some sempre 4", "em": "Some", "tamanho": 44 }
+      ] }
+    }
+  },
+  "digrafo-encontro-consonantal": {
+    "cenas": {
+      "digrafo": { "blocos": [
+        { "tipo": "rotulo", "texto": "Dígrafo" },
+        { "tipo": "palavras", "texto": "*2* letras, *1* som" },
+        { "tipo": "silabas", "silabas": ["chu", "va"], "forte": 0, "forteEm": 0.6, "em": 0.2, "tamanho": 96 },
+        { "tipo": "cartoes", "fonteTitulo": 44, "itens": [
+          { "titulo": "CH · LH · NH", "fala": 1, "em": "CH" },
+          { "titulo": "RR · SS", "fala": 1, "em": "RR" },
+          { "titulo": "QU · GU", "texto": "antes de E e I", "fala": 1, "em": "QU" },
+          { "titulo": "SC · SÇ · XC", "fala": 1, "em": "SC" },
+          { "titulo": "am · en · in · om · un", "fala": 1, "em": "as vogais" }
+        ] }
+      ] },
+      "encontro": { "blocos": [
+        { "tipo": "rotulo", "texto": "Encontro consonantal" },
+        { "tipo": "palavras", "texto": "*2* letras, *2* sons", "em": "cada uma" },
+        { "tipo": "cartoes", "colunas": 5, "fonteTitulo": 46, "itens": [
+          { "titulo": "BR", "fala": 1, "em": "BR" },
+          { "titulo": "CL", "fala": 1, "em": "CL" },
+          { "titulo": "PR", "fala": 1, "em": "PR" },
+          { "titulo": "TR", "fala": 1, "em": "TR" },
+          { "titulo": "GL", "fala": 1, "em": "GL" }
+        ] },
+        { "tipo": "frase", "texto": "*br*aço · *cl*aro · *pr*ato", "fala": 1, "em": "braço", "tamanho": 56 }
+      ] },
+      "pegadinha": { "blocos": [
+        { "tipo": "chip", "texto": "Pegadinha!", "fundo": "coral", "icone": "icone-alvo", "tamanho": 40 },
+        { "tipo": "palavras", "texto": "Se o *U* soa, / não é dígrafo", "em": "Então", "tamanho": 80 },
+        { "tipo": "comparacao", "itens": [
+          { "texto": "guerra: dígrafo", "certo": true, "em": 0.2 },
+          { "texto": "aguentar: dígrafo", "certo": false, "em": "'aguentar'" }
+        ] }
+      ] }
+    }
+  },
+  "divisao-silabica": {
+    "pronuncia": {
+      "RR e SS separam": "erre erre e esse esse separam",
+      "SC e XC também": "esse cê e xis cê também",
+      "CH, LH e NH não separam": "cê agá, ele agá e ene agá não separam",
+      "QU e GU também não": "quê u e gê u também não"
+    },
+    "cenas": {
+      "separam": { "blocos": [
+        { "tipo": "chip", "texto": "Separam", "tamanho": 40 },
+        { "tipo": "cartoes", "colunas": 5, "fonteTitulo": 42, "itens": [
+          { "titulo": "RR", "em": "RR" },
+          { "titulo": "SS", "em": "SS" },
+          { "titulo": "SC", "em": "SC," },
+          { "titulo": "SÇ", "em": "SÇ" },
+          { "titulo": "XC", "em": "XC" }
+        ] },
+        { "tipo": "silabas", "silabas": ["car", "ro"], "forte": -1, "em": "Car-ro", "tamanho": 80 },
+        { "tipo": "silabas", "silabas": ["pás", "sa", "ro"], "forte": -1, "em": "pás-sa-ro", "tamanho": 80 },
+        { "tipo": "silabas", "silabas": ["ex", "ce", "ção"], "forte": -1, "em": "ex-ce-ção", "tamanho": 80 }
+      ] },
+      "nao-separam": { "blocos": [
+        { "tipo": "chip", "texto": "Não separam: CH, LH, NH, QU, GU", "tamanho": 38 },
+        { "tipo": "silabas", "silabas": ["fi", "lho"], "forte": -1, "em": "Fi-lho", "tamanho": 80 },
+        { "tipo": "silabas", "silabas": ["quei", "jo"], "forte": -1, "em": "quei-jo", "tamanho": 80 },
+        { "tipo": "chip", "texto": "BR, PL, TR ficam juntos", "fala": 1, "em": "BR", "tamanho": 38 },
+        { "tipo": "silabas", "silabas": ["li", "vro"], "forte": -1, "fala": 1, "em": "li-vro", "tamanho": 80 }
+      ] }
+    }
+  },
+  "fracoes-de-uma-quantidade": {
+    "cenas": {
+      "total": { "blocos": [
+        { "tipo": "rotulo", "texto": "Voltar ao total" },
+        { "tipo": "frase", "texto": "*1/3* são 25 pessoas", "em": "se 1/3" },
+        { "tipo": "conta", "texto": "25 × 3 = 75", "em": "25 vezes", "destaque": true }
+      ] }
+    }
+  },
+  "hiato-ditongo-tritongo": {
+    "pronuncia": {
+      "Sa-ú-de, po-e-ta, ra-iz.": "Sa-ú-de, po-e-ta, ra-iz.",
+      "Sa-ú-de, ": "Sa, ú, de. ",
+      "po-e-ta, ": "Po, e, ta. ",
+      "ra-iz.": "Ra, iz."
+    },
+    "cenas": {
+      "hiato": { "blocos": [
+        { "tipo": "rotulo", "texto": "Hiato" },
+        { "tipo": "palavras", "texto": "Duas vogais / em sílabas *diferentes*", "tamanho": 76 },
+        { "tipo": "silabas", "silabas": ["sa", "ú", "de"], "forte": 1, "em": "Sa-ú-de", "tamanho": 90 },
+        { "tipo": "silabas", "silabas": ["po", "e", "ta"], "forte": 1, "em": "po-e-ta", "tamanho": 90 }
+      ] },
+      "acento": { "blocos": [
+        { "tipo": "rotulo", "texto": "Acento no hiato" },
+        { "tipo": "palavras", "texto": "I e U *sozinhos* / levam acento", "em": "sozinhos" },
+        { "tipo": "silabas", "silabas": ["sa", "ú", "de"], "forte": 1, "em": "saúde", "tamanho": 90 },
+        { "tipo": "silabas", "silabas": ["pa", "ís"], "forte": 1, "em": "país", "tamanho": 90 }
+      ] }
+    }
+  },
+  "horas-e-minutos": {
+    "cenas": {
+      "base-60": { "blocos": [
+        { "tipo": "rotulo", "texto": "Hora não é decimal" },
+        { "tipo": "palavras", "texto": "1 hora = *60* *minutos*", "em": "1 hora", "tamanho": 70 },
+        { "tipo": "chip", "texto": "Passou de 60? Vira 1 hora", "em": "passou de 60", "tamanho": 38 },
+        { "tipo": "conta", "texto": "2h50 + 1h20", "fala": 1 },
+        { "tipo": "conta", "texto": "3 h 70 min", "fala": 1, "em": "3 horas" },
+        { "tipo": "conta", "texto": "4h10", "fala": 1, "em": "que são", "destaque": true }
+      ] },
+      "salario": { "blocos": [
+        { "tipo": "rotulo", "texto": "Ganho por hora" },
+        { "tipo": "palavras", "texto": "*R$* *18* por hora, / 7,5 horas por dia", "em": "18 reais", "tamanho": 72 },
+        { "tipo": "conta", "texto": "18 × 7,5 = 135", "em": "18 vezes", "destaque": true },
+        { "tipo": "chip", "texto": "R$ 135 por dia", "em": "135 reais", "tamanho": 44 }
+      ] }
+    }
+  },
+  "media-simples-ponderada": {
+    "cenas": {
+      "simples": { "blocos": [
+        { "tipo": "rotulo", "texto": "Média simples" },
+        { "tipo": "palavras", "texto": "Some e divida / pela *quantidade*", "tamanho": 76 },
+        { "tipo": "chip", "texto": "Notas 6, 7 e 8", "em": "Notas", "tamanho": 40 },
+        { "tipo": "conta", "texto": "(6 + 7 + 8) ÷ 3 = 7", "em": "21 dividido", "destaque": true }
+      ] },
+      "ponderada": { "blocos": [
+        { "tipo": "rotulo", "texto": "Média ponderada" },
+        { "tipo": "passos", "itens": [
+          { "titulo": "Nota × peso", "em": "Multiplique" },
+          { "titulo": "Some tudo", "em": "some" },
+          { "titulo": "Divida pela soma dos pesos", "em": "divida" }
+        ] },
+        { "tipo": "chip", "texto": "Prova 8 (peso 2) · trabalho 5 (peso 1)", "fala": 1, "tamanho": 34 },
+        { "tipo": "conta", "texto": "8 × 2 + 5 × 1 = 21", "fala": 1, "em": "16 mais" },
+        { "tipo": "conta", "texto": "21 ÷ 3 = 7", "fala": 1, "em": "dividido por 3", "destaque": true }
+      ] }
+    }
+  },
+  "multiplicar-dividir-arredondar": {
+    "cenas": {
+      "multiplicar": { "blocos": [
+        { "tipo": "rotulo", "texto": "De um para vários" },
+        { "tipo": "palavras", "texto": "*Multiplica*", "em": "multiplica" },
+        { "tipo": "chip", "texto": "1 pessoa come 3 pães", "fala": 1, "tamanho": 40 },
+        { "tipo": "conta", "texto": "3 pães × 20 pessoas = 60", "fala": 1, "em": "3 vezes" }
+      ] },
+      "dividir": { "blocos": [
+        { "tipo": "rotulo", "texto": "Do total para as partes" },
+        { "tipo": "palavras", "texto": "*Divide*", "em": "divide" },
+        { "tipo": "chip", "texto": "120 cadeiras em 8 fileiras", "fala": 1, "tamanho": 40 },
+        { "tipo": "conta", "texto": "120 cadeiras ÷ 8 = 15", "fala": 1, "em": "120 dividido", "tamanho": 62 }
+      ] },
+      "arredondar": { "blocos": [
+        { "tipo": "palavras", "texto": "E se *não* for / exata?", "tamanho": 80 },
+        { "tipo": "chip", "texto": "50 pessoas · vans de 12 lugares", "fala": 1, "tamanho": 38 },
+        { "tipo": "conta", "texto": "50 ÷ 12 = 4 e sobram 2", "fala": 1, "em": "50 dividido", "tamanho": 62 },
+        { "tipo": "chip", "texto": "Os 2 também precisam ir", "fala": 1, "em": "Essas 2", "fundo": "coral", "tamanho": 38 },
+        { "tipo": "conta", "texto": "São 5 vans", "fala": 1, "em": "então são", "destaque": true }
+      ] },
+      "para-baixo": { "blocos": [
+        { "tipo": "cartoes", "fonteTitulo": 46, "itens": [
+          { "titulo": "Precisa caber todo mundo?", "texto": "arredonda para cima", "em": 0 },
+          { "titulo": "Quantas caixas cheias?", "texto": "fica com a parte inteira", "em": "você fica" }
+        ] }
+      ] }
+    }
+  },
+  "oxitonas-monossilabos": {
+    "cenas": {
+      "oxitonas": { "blocos": [
+        { "tipo": "rotulo", "texto": "Oxítona: força na última" },
+        { "tipo": "silabas", "silabas": ["ca", "fé"], "forte": 1, "em": "última", "tamanho": 84 },
+        { "tipo": "cartoes", "colunas": 3, "fonteTitulo": 42, "itens": [
+          { "titulo": "A(S)", "em": "A, E" },
+          { "titulo": "E(S)", "em": "E ou O" },
+          { "titulo": "O(S)", "em": "O, seguidos" },
+          { "titulo": "EM", "em": "EM e ENS" },
+          { "titulo": "ENS", "em": "ENS:" }
+        ] },
+        { "tipo": "frase", "texto": "sofá · café · avô · também · parabéns", "em": "sofá", "tamanho": 46 }
+      ] }
+    }
+  },
+  "paroxitonas": {
+    "pronuncia": {
+      "L, N, R, X, PS. I, US, UM, Ã, ÃO e ditongo": "ele, ene, erre, xis, pê ésse. I, us, um, ã, ão e ditongo"
+    },
+    "cenas": {
+      "ideia": { "blocos": [
+        { "tipo": "rotulo", "texto": "Paroxítona" },
+        { "tipo": "silabas", "silabas": ["ca", "sa"], "forte": 0, "em": "penúltima", "forteEm": "penúltima" },
+        { "tipo": "chip", "texto": "A maioria não leva acento", "em": "A maioria", "tamanho": 38 },
+        { "tipo": "frase", "texto": "casa · mesa", "em": "casa", "tamanho": 56 }
+      ] },
+      "terminacoes": { "blocos": [
+        { "tipo": "rotulo", "texto": "Leva acento em" },
+        { "tipo": "cartoes", "colunas": 3, "fonteTitulo": 36, "itens": [
+          { "titulo": "L · N · R", "fala": 0, "em": "L, N" },
+          { "titulo": "X · PS", "fala": 0, "em": "X ou PS" },
+          { "titulo": "UM · UNS", "fala": 1 },
+          { "titulo": "I · IS", "fala": 1, "em": "I e IS" },
+          { "titulo": "US", "fala": 1, "em": "US," },
+          { "titulo": "Ã · ÃO", "fala": 1, "em": "Ã e ÃO" }
+        ] },
+        { "tipo": "frase", "texto": "fácil · hífen · açúcar · tórax · bíceps", "em": "fácil", "tamanho": 44 },
+        { "tipo": "frase", "texto": "álbum · táxi · vírus · órfã · órgão", "fala": 1, "em": "álbum", "tamanho": 44 }
+      ] }
+    }
+  },
+  "porcentagem-parte-total": {
+    "cenas": {
+      "quanto-representa": { "blocos": [
+        { "tipo": "rotulo", "texto": "Quanto a parte representa" },
+        { "tipo": "palavras", "texto": "Parte ÷ *total*", "em": "Divida", "tamanho": 80 },
+        { "tipo": "frase", "texto": "*45* de 180", "em": "45 de 180", "tamanho": 60 },
+        { "tipo": "conta", "texto": "45 ÷ 180", "em": "45 dividido" },
+        { "tipo": "conta", "texto": "= 0,25 = 25%", "em": "0,25", "destaque": true }
+      ] },
+      "achar-total": { "blocos": [
+        { "tipo": "rotulo", "texto": "Achar o total" },
+        { "tipo": "frase", "texto": "*40%* são 60 pessoas", "em": "40%" },
+        { "tipo": "conta", "texto": "60 ÷ 0,4", "em": "Divida" },
+        { "tipo": "chip", "texto": "Total = 150", "em": "o total é", "fundo": "verde", "tamanho": 44 }
+      ] }
+    }
+  },
+  "preco-troco-lucro": {
+    "cenas": {
+      "preco-unitario": { "blocos": [
+        { "tipo": "rotulo", "texto": "Preço unitário" },
+        { "tipo": "palavras", "texto": "Total ÷ *quantidade*", "tamanho": 80 },
+        { "tipo": "chip", "texto": "1 dúzia = R$ 18", "em": "Uma dúzia", "tamanho": 40 },
+        { "tipo": "conta", "texto": "R$ 18 ÷ 12 = R$ 1,50", "em": "18 dividido", "tamanho": 66 }
+      ] },
+      "troco": { "blocos": [
+        { "tipo": "rotulo", "texto": "Troco" },
+        { "tipo": "palavras", "texto": "Pagou − *custou*", "tamanho": 80 },
+        { "tipo": "conta", "texto": "50,00 − 37,40", "em": "Pagou 50", "tamanho": 66 },
+        { "tipo": "conta", "texto": "Troco: 12,60", "em": "o troco é", "destaque": true, "tamanho": 66 }
+      ] },
+      "parcelas": { "blocos": [
+        { "tipo": "rotulo", "texto": "Parcelamento" },
+        { "tipo": "palavras", "texto": "Entrada + *parcelas*", "tamanho": 80 },
+        { "tipo": "conta", "texto": "100 + 6 × 80", "em": "entrada de 100" },
+        { "tipo": "conta", "texto": "100 + 480", "em": "dá 100" },
+        { "tipo": "conta", "texto": "= R$ 580", "em": "580", "destaque": true }
+      ] }
+    }
+  },
+  "progressao-aritmetica-geometrica": {
+    "pronuncia": {
+      "Termo n: o primeiro": "Termo éne: o primeiro",
+      "Mais (n − 1) vezes a razão": "Mais éne menos um, vezes a razão"
+    },
+    "cenas": {
+      "termo": { "blocos": [
+        { "tipo": "rotulo", "texto": "Termo 20" },
+        { "tipo": "palavras", "texto": "Não escreva / *todos*", "em": "não escreva" },
+        { "tipo": "chip", "texto": "Some a razão 19 vezes", "em": "some a razão", "tamanho": 40 },
+        { "tipo": "conta", "texto": "a20 = 3 + 19 × 4", "em": "3 mais" },
+        { "tipo": "conta", "texto": "a20 = 79", "em": "79", "destaque": true }
+      ] }
+    }
+  },
+  "raciocinio-logico": {
+    "cenas": {
+      "pior-caso": { "blocos": [
+        { "tipo": "rotulo", "texto": "Pior caso" },
+        { "tipo": "palavras", "texto": "Garantir um *par* / com 2 cores", "em": "para garantir", "tamanho": 72 },
+        { "tipo": "passos", "itens": [
+          { "titulo": "Uma meia azul", "em": "Imagine" },
+          { "titulo": "Uma meia preta", "em": "uma de cada" },
+          { "titulo": "A próxima forma o par", "em": "A próxima" }
+        ] },
+        { "tipo": "conta", "texto": "Resposta: 3 meias", "em": "Resposta", "destaque": true }
+      ] }
+    }
+  },
+  "razao-divisao-proporcional": {
+    "cenas": {
+      "partes": { "blocos": [
+        { "tipo": "rotulo", "texto": "R$ 600 na razão 2 para 3" },
+        { "tipo": "conta", "texto": "2 + 3 = 5 partes", "em": "some as partes" },
+        { "tipo": "conta", "texto": "600 ÷ 5 = 120", "em": "Cada parte" },
+        { "tipo": "barra", "fala": 1, "partes": [
+          { "pct": 40, "cor": "#15803D", "rotulo": "240" },
+          { "pct": 60, "cor": "#FFC233", "tinta": "#2D2F36", "rotulo": "360" }
+        ] },
+        { "tipo": "conta", "texto": "3 × 120 = 360", "fala": 1, "em": "A outra", "tamanho": 60 }
+      ] }
+    }
+  },
+  "regra-de-tres": {
+    "cenas": {
+      "simples": { "blocos": [
+        { "tipo": "rotulo", "texto": "Regra de três" },
+        { "tipo": "frase", "texto": "3 kg → R$ 24", "em": "3 quilos" },
+        { "tipo": "frase", "texto": "5 kg → *x*", "em": "Quanto custam" },
+        { "tipo": "conta", "texto": "3 está para 24 · 5 está para x", "fala": 1, "em": "3 está", "tamanho": 52 },
+        { "tipo": "conta", "texto": "3x = 5 × 24", "fala": 1, "em": "Multiplique" },
+        { "tipo": "conta", "texto": "x = 40", "fala": 1, "em": "x igual a 40", "destaque": true }
+      ] },
+      "direta-inversa": { "blocos": [
+        { "tipo": "rotulo", "texto": "Direta ou inversa?" },
+        { "tipo": "cartoes", "fonteTitulo": 50, "itens": [
+          { "titulo": "Direta: ↑ e ↑", "texto": "uma aumenta, a outra aumenta", "em": "a outra aumenta" },
+          { "titulo": "Inversa: ↑ e ↓", "texto": "uma aumenta, a outra diminui", "fala": 1 }
+        ] },
+        { "tipo": "chip", "texto": "Mais pedreiros, menos dias", "fala": 1, "em": "Mais pedreiros", "tamanho": 40 }
+      ] }
+    }
+  },
+  "sistemas-de-equacoes": {
+    "cenas": {
+      "montar": { "blocos": [
+        { "tipo": "rotulo", "texto": "Monte as equações" },
+        { "tipo": "palavras", "texto": "50 ingressos / *R$* *1.200*", "em": "Venderam", "tamanho": 72 },
+        { "tipo": "chip", "texto": "x = de R$ 20 · y = de R$ 30", "em": "Chame", "tamanho": 38 },
+        { "tipo": "conta", "texto": "x + y = 50", "em": "x mais y" },
+        { "tipo": "conta", "texto": "20x + 30y = 1.200", "em": "20x mais", "destaque": true }
+      ] }
+    }
+  },
+  "tabela-de-frequencia": {
+    "pronuncia": {
+      "Q1 = 25%": "Primeiro quartil, 25%",
+      "Q2 = 50%": "Segundo quartil, 50%",
+      "Q3 = 75%": "Terceiro quartil, 75%"
+    },
+    "cenas": {
+      "media-tabela": { "blocos": [
+        { "tipo": "rotulo", "texto": "Média em tabela" },
+        { "tipo": "palavras", "texto": "Valor × *frequência*", "em": "Multiplique", "tamanho": 76 },
+        { "tipo": "chip", "texto": "20 anos: 3 pessoas · 30 anos: 2", "fala": 1, "tamanho": 36 },
+        { "tipo": "conta", "texto": "20 × 3 + 30 × 2 = 120", "fala": 1, "em": "60 mais" },
+        { "tipo": "conta", "texto": "120 ÷ 5 = 24", "fala": 1, "em": "dividido", "destaque": true }
+      ] },
+      "quartis": { "blocos": [
+        { "tipo": "rotulo", "texto": "Quartis" },
+        { "tipo": "palavras", "texto": "*4* partes iguais" },
+        { "tipo": "barra", "em": "4 partes", "partes": [
+          { "pct": 25, "cor": "#15803D", "rotulo": "25%" },
+          { "pct": 25, "cor": "#FFC233", "tinta": "#2D2F36", "rotulo": "50%" },
+          { "pct": 25, "cor": "#15803D", "rotulo": "75%" },
+          { "pct": 25, "cor": "#FFC233", "tinta": "#2D2F36", "rotulo": "100%" }
+        ] },
+        { "tipo": "cartoes", "colunas": 3, "fonteTitulo": 40, "itens": [
+          { "titulo": "Q1", "texto": "25%", "em": "até o primeiro" },
+          { "titulo": "Mediana", "texto": "50%", "em": "até a mediana" },
+          { "titulo": "Q3", "texto": "75%", "em": "até o terceiro" }
+        ] }
+      ] }
+    }
+  },
+  "termos-da-oracao": {
+    "cenas": {
+      "predicativo": { "blocos": [
+        { "tipo": "rotulo", "texto": "Predicativo" },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 46, "itens": [
+          { "titulo": "ser", "em": "ser," },
+          { "titulo": "estar", "em": "estar" },
+          { "titulo": "ficar", "em": "ficar" },
+          { "titulo": "parecer", "em": "parecer" }
+        ] },
+        { "tipo": "chip", "texto": "Qualidade do sujeito", "em": "uma qualidade", "tamanho": 40 },
+        { "tipo": "frase", "texto": "A sala está *limpa*.", "fala": 1 }
+      ] }
+    }
+  },
+  "tipos-e-generos-textuais": {
+    "cenas": {
+      "generos": { "blocos": [
+        { "tipo": "rotulo", "texto": "Gêneros" },
+        { "tipo": "palavras", "texto": "notícia, receita, crônica", "em": "notícia", "tamanho": 62 },
+        { "tipo": "palavras", "texto": "bula, carta, e-mail", "em": "bula", "tamanho": 62 },
+        { "tipo": "conta", "texto": "receita → injunção", "em": "Uma receita", "destaque": true }
+      ] }
+    }
+  }
+}

@@ -99,7 +99,14 @@
         },
         {
           "tipo": "palavras",
-          "texto": "notícia, receita, crônica, / bula, carta, e-mail",
+          "texto": "notícia, receita, crônica",
+          "em": "notícia",
+          "tamanho": 62
+        },
+        {
+          "tipo": "palavras",
+          "texto": "bula, carta, e-mail",
+          "em": "bula",
           "tamanho": 62
         },
         {

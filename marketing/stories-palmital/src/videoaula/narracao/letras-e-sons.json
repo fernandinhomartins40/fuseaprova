@@ -15,26 +15,41 @@
     {
       "arquivo": "audio/letras-e-sons/voz-c-g-1.wav",
       "segundos": 6.589,
-      "texto": "C e G mudam antes de E e I. 'Cebola' soa S, 'gelo' soa J."
+      "texto": "C e G mudam antes de E e I. 'Cebola' soa S, 'gelo' soa J.",
+      "marcas": {
+        "'Cebola'": 3.58,
+        "'gelo'": 5.42
+      }
     },
     {
       "arquivo": "audio/letras-e-sons/voz-c-g-2.wav",
       "segundos": 4.676,
-      "texto": "Antes de A, O e U, soam forte: casa, gato."
+      "texto": "Antes de A, O e U, soam forte: casa, gato.",
+      "marcas": {
+        "casa": 3.38,
+        "gato": 4.2
+      }
     }
   ],
   "h": [
     {
       "arquivo": "audio/letras-e-sons/voz-h-1.wav",
       "segundos": 4.323,
-      "texto": "O H no começo da palavra não tem som: hora, hoje."
+      "texto": "O H no começo da palavra não tem som: hora, hoje.",
+      "marcas": {
+        "hora": 2.74
+      }
     }
   ],
   "pegadinha": [
     {
       "arquivo": "audio/letras-e-sons/voz-pegadinha-1.wav",
       "segundos": 6.628,
-      "texto": "Letra não é som. 'Exame' tem X com som de Z. Sempre fale a palavra em voz alta."
+      "texto": "Letra não é som. 'Exame' tem X com som de Z. Sempre fale a palavra em voz alta.",
+      "marcas": {
+        "'Exame'": 1.76,
+        "Sempre": 4.42
+      }
     }
   ],
   "fecho": [

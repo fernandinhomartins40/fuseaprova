@@ -3,35 +3,56 @@
     {
       "arquivo": "audio/preco-troco-lucro/voz-preco-unitario-1.wav",
       "segundos": 8.932,
-      "texto": "Preço unitário é o total dividido pela quantidade. Uma dúzia por 18 reais: 18 dividido por 12, um real e cinquenta cada."
+      "texto": "Preço unitário é o total dividido pela quantidade. Uma dúzia por 18 reais: 18 dividido por 12, um real e cinquenta cada.",
+      "marcas": {
+        "18 dividido": 5.3,
+        "Uma dúzia": 3.34
+      }
     }
   ],
   "troco": [
     {
       "arquivo": "audio/preco-troco-lucro/voz-troco-1.wav",
       "segundos": 8.769,
-      "texto": "Troco é o que você pagou menos o que custou. Pagou 50, gastou 37,40: o troco é 12,60."
+      "texto": "Troco é o que você pagou menos o que custou. Pagou 50, gastou 37,40: o troco é 12,60.",
+      "marcas": {
+        "Pagou 50": 2.66,
+        "o troco é": 6.3
+      }
     }
   ],
   "lucro": [
     {
       "arquivo": "audio/preco-troco-lucro/voz-lucro-1.wav",
       "segundos": 7.794,
-      "texto": "Lucro é a receita menos o custo. Vendeu por 90 o que custou 65: o lucro é 25."
+      "texto": "Lucro é a receita menos o custo. Vendeu por 90 o que custou 65: o lucro é 25.",
+      "marcas": {
+        "Vendeu": 3.06
+      }
     }
   ],
   "parcelas": [
     {
       "arquivo": "audio/preco-troco-lucro/voz-parcelas-1.wav",
       "segundos": 12.044,
-      "texto": "No parcelamento, some a entrada com todas as parcelas: entrada de 100 e mais 6 de 80 dá 100 mais 480, 580 reais."
+      "texto": "No parcelamento, some a entrada com todas as parcelas: entrada de 100 e mais 6 de 80 dá 100 mais 480, 580 reais.",
+      "marcas": {
+        "580": 10.02,
+        "dá 100": 7.14,
+        "entrada de 100": 4.059
+      }
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/preco-troco-lucro/voz-fecho-1.wav",
       "segundos": 9.788,
-      "texto": "Resumindo: Unitário = total ÷ quantidade. Lucro = receita − custo. Parcelado = entrada + parcelas."
+      "texto": "Resumindo: Unitário = total ÷ quantidade. Lucro = receita − custo. Parcelado = entrada + parcelas.",
+      "marcas": {
+        "Lucro = receita − custo": 4.52,
+        "Parcelado = entrada + parcelas": 7.08,
+        "Unitário = total ÷ quantidade": 1.24
+      }
     },
     {
       "arquivo": "audio/preco-troco-lucro/voz-fecho-2.wav",

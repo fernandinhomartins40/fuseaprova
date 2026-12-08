@@ -3,35 +3,58 @@
     {
       "arquivo": "audio/porcentagem-parte-total/voz-de-1.wav",
       "segundos": 10.444,
-      "texto": "Porcentagem de um valor: transforme em decimal e multiplique. 30% de 200: 0,3 vezes 200, dá 60."
+      "texto": "Porcentagem de um valor: transforme em decimal e multiplique. 30% de 200: 0,3 vezes 200, dá 60.",
+      "marcas": {
+        "0,3 vezes": 7.0,
+        "30%": 4.78
+      }
     }
   ],
   "quanto-representa": [
     {
       "arquivo": "audio/porcentagem-parte-total/voz-quanto-representa-1.wav",
       "segundos": 15.84,
-      "texto": "Que porcentagem a parte representa? Divida a parte pelo total. 45 de 180: 45 dividido por 180, 0,25, ou seja, 25%."
+      "texto": "Que porcentagem a parte representa? Divida a parte pelo total. 45 de 180: 45 dividido por 180, 0,25, ou seja, 25%.",
+      "marcas": {
+        "0,25": 11.68,
+        "45 de 180": 4.94,
+        "45 dividido": 8.2,
+        "Divida": 2.68
+      }
     }
   ],
   "achar-total": [
     {
       "arquivo": "audio/porcentagem-parte-total/voz-achar-total-1.wav",
       "segundos": 10.049,
-      "texto": "Achar o total: 40% são 60 pessoas. Divida 60 por 0,4: o total é 150."
+      "texto": "Achar o total: 40% são 60 pessoas. Divida 60 por 0,4: o total é 150.",
+      "marcas": {
+        "40%": 1.52,
+        "Divida": 5.18,
+        "o total é": 8.4
+      }
     }
   ],
   "complemento": [
     {
       "arquivo": "audio/porcentagem-parte-total/voz-complemento-1.wav",
       "segundos": 7.549,
-      "texto": "E o que falta: se 35% já votaram, faltam 100 menos 35, 65%."
+      "texto": "E o que falta: se 35% já votaram, faltam 100 menos 35, 65%.",
+      "marcas": {
+        "faltam": 3.9
+      }
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/porcentagem-parte-total/voz-fecho-1.wav",
       "segundos": 9.924,
-      "texto": "Resumindo: De = multiplica. Quanto representa = divide. Falta = 100% − parte."
+      "texto": "Resumindo: De = multiplica. Quanto representa = divide. Falta = 100% − parte.",
+      "marcas": {
+        "De = multiplica": 1.3,
+        "Falta = 100% − parte": 6.92,
+        "Quanto representa = divide": 4.46
+      }
     },
     {
       "arquivo": "audio/porcentagem-parte-total/voz-fecho-2.wav",

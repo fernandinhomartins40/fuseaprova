@@ -10,33 +10,63 @@
     {
       "arquivo": "audio/divisao-silabica/voz-separam-1.wav",
       "segundos": 14.441,
-      "texto": "Separam: RR, SS, SC, SÇ e XC. Car-ro, pás-sa-ro, nas-cer, ex-ce-ção."
+      "texto": "Separam: RR, SS, SC, SÇ e XC. Car-ro, pás-sa-ro, nas-cer, ex-ce-ção.",
+      "marcas": {
+        "Car-ro": 8.14,
+        "RR": 1.32,
+        "SC,": 4.08,
+        "SS": 2.8,
+        "SÇ": 5.1,
+        "XC": 6.82,
+        "ex-ce-ção": 10.1,
+        "pás-sa-ro": 8.8
+      }
     }
   ],
   "nao-separam": [
     {
       "arquivo": "audio/divisao-silabica/voz-nao-separam-1.wav",
       "segundos": 7.575,
-      "texto": "Não separam: CH, LH, NH, QU e GU. Fi-lho, chu-va, quei-jo."
+      "texto": "Não separam: CH, LH, NH, QU e GU. Fi-lho, chu-va, quei-jo.",
+      "marcas": {
+        "Fi-lho": 4.44,
+        "quei-jo": 5.32
+      }
     },
     {
       "arquivo": "audio/divisao-silabica/voz-nao-separam-2.wav",
       "segundos": 7.835,
-      "texto": "Encontros como BR, PL e TR ficam juntos: li-vro, pla-no."
+      "texto": "Encontros como BR, PL e TR ficam juntos: li-vro, pla-no.",
+      "marcas": {
+        "BR": 0.98,
+        "li-vro": 5.22
+      }
     }
   ],
   "hiato": [
     {
       "arquivo": "audio/divisao-silabica/voz-hiato-1.wav",
       "segundos": 10.84,
-      "texto": "No hiato, as vogais ficam em sílabas diferentes: sa-ú-de, po-e-ta. No ditongo, ficam juntas: cau-le."
+      "texto": "No hiato, as vogais ficam em sílabas diferentes: sa-ú-de, po-e-ta. No ditongo, ficam juntas: cau-le.",
+      "marcas": {
+        "No ditongo": 7.5,
+        "cau-le": 9.8,
+        "sa-ú-de": 3.48
+      }
     }
   ],
   "fecho": [
     {
       "arquivo": "audio/divisao-silabica/voz-fecho-1.wav",
-      "segundos": 15.436,
-      "texto": "Resumindo: RR, SS, SC, XC separam. CH, LH, NH, QU, GU não separam. Hiato separa, ditongo junta."
+      "segundos": 14.459,
+      "texto": "Resumindo: RR e SS separam. SC e XC também. CH, LH e NH não separam. QU e GU também não. Hiato separa, ditongo junta.",
+      "marcas": {
+        "CH, LH e NH não separam": 6.84,
+        "Hiato separa, ditongo junta": 12.2,
+        "QU e GU também não": 10.26,
+        "RR e SS separam": 1.08,
+        "SC e XC também": 3.78
+      }
     },
     {
       "arquivo": "audio/divisao-silabica/voz-fecho-2.wav",

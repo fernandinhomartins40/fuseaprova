@@ -54,7 +54,14 @@
         {
           "tipo": "palavras",
           "texto": "1 hora = *60* *minutos*",
+          "em": "1 hora",
           "tamanho": 70
+        },
+        {
+          "tipo": "chip",
+          "texto": "Passou de 60? Vira 1 hora",
+          "em": "passou de 60",
+          "tamanho": 38
         },
         {
           "tipo": "conta",
@@ -139,6 +146,7 @@
         {
           "tipo": "palavras",
           "texto": "*R$* *18* por hora, / 7,5 horas por dia",
+          "em": "18 reais",
           "tamanho": 72
         },
         {
