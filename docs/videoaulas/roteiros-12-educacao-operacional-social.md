@@ -1866,3 +1866,160 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) de
 
 > 🎯 Questões-alvo: 2d336c8c-2119-53ff-8ea2-05dad4ccf08f, 83050504-b0ab-531b-b1ca-86f6893e188b, 4952fce9-5f05-5f7c-8067-6b58e7e8c2ff, 4e26b534-17bc-550f-9b35-75ea5b2b639b, 79d969b1-b388-504d-922b-2ffe920feb46
 > ⚖️ Anvisa, orientações sobre saneantes (gov.br/anvisa). Marcas citadas só como exemplo do nome usado nas provas, com frascos genéricos na tela (sem logotipo).
+
+---
+
+## VA-671 · Normas de incêndio e de higiene ocupacional: NPT, NHO e NBR
+`normas-tecnicas-npt-nho-nbr` · Prevenção e combate a incêndio · 12 questões · fila n.º 250 · Operacional (laranja)
+
+1. **siglas**
+   - "Três siglas. NPT: Norma de Procedimento Técnico do Corpo de Bombeiros do Paraná. NHO: Norma de Higiene Ocupacional, da Fundacentro. NBR: norma da ABNT."
+   - _tela:_ **classificação em caixas**: Bombeiros-PR, Fundacentro, ABNT, cada uma com a sua sigla.
+2. **npt**
+   - "As NPTs mais cobradas: 11, saídas de emergência. 17, brigada de incêndio. 18, iluminação de emergência. 19, detecção e alarme. 22, hidrantes e mangotinhos. 25, líquidos combustíveis e inflamáveis."
+   - _tela:_ **tabela comparativa** número × tema, montando linha a linha com ícones.
+3. **nho**
+   - "Nas NHOs da Fundacentro: a 01 avalia o ruído, a 06 o calor, e a 09 a vibração de corpo inteiro."
+   - _tela:_ **contador** com os três números e ícones de ouvido, sol e trepidação.
+4. **equipamentos**
+   - "Na prática: extintor e hidrante ficam em local de livre acesso, sinalizado e desobstruído, nunca trancados ou escondidos. E saber usar é tão importante quanto ter."
+   - _tela:_ **pergunta-relâmpago**: extintor atrás de um vaso → ✗.
+5. **brigada**
+   - "A brigada de incêndio é formada por quem trabalha no local, com curso de carga horária mínima definida pela NPT 17, parte teórica e parte prática."
+   - _tela:_ **fluxograma**: seleção → curso teórico → prática → brigadista.
+
+**Resumo:** "NPT: Bombeiros-PR · NHO: Fundacentro · NBR: ABNT" · "11 saídas · 17 brigada · 19 alarme" · "Extintor em livre acesso".
+
+> 🎯 Questões-alvo: 8feaeb4b-c0f0-5935-9947-428146ba0781, 19d7a1e2-b799-5fe5-823e-be928039f119, 8bf578c8-6663-5176-b23b-254d23e1623e, 5c1164fa-afe4-55a1-8eec-c3f90b0d90f5, c66130d2-4e8f-5461-93ba-aba14f4ac366
+> ⚖️ Código de Segurança contra Incêndio e Pânico do CBMPR e NPTs 011, 017, 018, 019, 022 e 025 (bombeiros.pr.gov.br); NHO 01, 06 e 09 (gov.br/fundacentro); NBR 14280 citada só pelo título (cadastro de acidente do trabalho). Conferir os números e títulos das NPTs no site do CBMPR antes de gravar: a numeração foi tirada das questões e da memória, sem acesso ao site em 08/12/2026.
+
+---
+
+## VA-672 · Separar e descartar resíduos do jeito certo
+`separacao-descarte-residuos` · Gerenciamento de resíduos e coleta seletiva · 10 questões · fila n.º 276 · Operacional (laranja)
+
+1. **separar**
+   - "O caminho do reciclável é separar, acondicionar e entregar para a coleta seletiva. Misturar tudo e deixar para o coletor separar não é o certo."
+   - _tela:_ **fluxograma**: separar → acondicionar → coleta seletiva → reciclagem.
+2. **nunca**
+   - "Nunca: enterrar lixo em terreno baldio, queimar no quintal, jogar na rua ou despejar produto químico na pia ou no ralo."
+   - _tela:_ **classificação em caixas** com quatro proibições em vermelho.
+3. **organico**
+   - "Resto de comida e cascas podem virar adubo pela compostagem, que transforma a matéria orgânica em composto para horta e jardim."
+   - _tela:_ **linha do tempo** da composteira: semanas passando, resto virando terra.
+4. **logistica-reversa**
+   - "Alguns itens voltam para quem fabricou: é a logística reversa. Pilhas, baterias, lâmpadas, pneus, eletrônicos, óleo lubrificante e embalagem de agrotóxico. Eles têm pontos de entrega próprios."
+   - _tela:_ **mapa**: loja → fabricante, com setas voltando.
+5. **pergunta**
+   - "Pergunta-relâmpago: lâmpada fluorescente vai no lixo comum? Não: vai para a logística reversa."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Separar e entregar" · "Nada de queimar, enterrar ou jogar na pia" · "Orgânico: compostagem" · "Pilha e lâmpada: logística reversa".
+
+> 🎯 Questões-alvo: 23aac508-abff-5729-a83a-f8e88ba77f2e, 14712c6f-6b13-5c79-95fb-421674f3420f, 1234ede5-fbc7-5c65-a75e-df12a18816d7, 2366ba88-0240-5686-b702-ca96d4925b6c, 419a57f8-69f4-5ea6-9cef-811c6874e331
+> ⚖️ Lei 12.305/2010 (Política Nacional de Resíduos Sólidos), arts. 3º e 33 (logística reversa). Fonte: planalto.gov.br. Diferença para o VA-635: lá, as cores; aqui, o destino.
+
+---
+
+## VA-673 · Zelador, gari e auxiliar de serviços gerais: o trabalho bem feito
+`zelador-gari-auxiliar-servicos-gerais` · Limpeza e conservação · 10 questões · fila n.º 277 · Operacional (laranja)
+
+1. **funcoes**
+   - "O gari mantém a cidade limpa e não deixa o lixo se acumular. O zelador cuida da conservação do prédio. O auxiliar de serviços gerais limpa e organiza áreas internas e externas e higieniza os utensílios."
+   - _tela:_ **classificação em caixas**: três personagens com as suas tarefas.
+2. **fora-da-funcao**
+   - "O que não é da função: contratar, gerenciar pessoal ou decidir compras. Isso é de outro cargo."
+   - _tela:_ **tabela comparativa**: "é da função" ✓ × "não é" ✗.
+3. **ferramenta-certa**
+   - "Ferramenta certa para cada lugar: vassoura de cerdas duras e grossas para calçada e área externa; de cerdas macias para piso liso interno."
+   - _tela:_ duas vassouras lado a lado, com piso áspero e piso liso.
+4. **fim-do-dia**
+   - "No fim do dia: limpar as ferramentas, fechar os produtos, guardar tudo na sala de materiais e avisar o que está faltando. Enxada, pá e roçadeira limpas e prontas para o uso."
+   - _tela:_ **linha do tempo** do fim do expediente, com checklist marcando.
+5. **pergunta**
+   - "Pergunta-relâmpago: deixar o produto aberto para o próximo turno ganhar tempo? Não: produto se guarda fechado."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Gari: cidade sem lixo acumulado" · "Cada ferramenta no seu lugar" · "Fim do dia: limpar, fechar e guardar".
+
+> 🎯 Questões-alvo: 0211a1b1-a0f9-5597-a468-c304f0df5e1a, 1f0ac464-2a4f-53dc-aff0-651ae2275e5e, 211606ee-2cef-529f-9863-e6ed9d65c4d3, 67fcea3d-e50e-5cda-a8e3-10745cb6de40, 20519384-2c74-5821-9ecb-fb37242b90a1
+> ⚖️ Classificação Brasileira de Ocupações (CBO, Ministério do Trabalho, cbo.mte.gov.br), famílias de trabalhadores de limpeza e conservação. Sem fatos de outros municípios.
+
+---
+
+## VA-674 · Estatuto da Pessoa Idosa: as idades que caem
+`idade-estatuto-pessoa-idosa` · Estatuto da Pessoa Idosa · 15 questões · fila n.º 278 · Social (rosa)
+
+1. **nome**
+   - "Desde 2022, o Estatuto do Idoso, Lei 10.741, de 2003, se chama Estatuto da Pessoa Idosa."
+   - _tela:_ **cartão de lei** "Lei 10.741/2003", com "do Idoso" virando "da Pessoa Idosa".
+2. **idades**
+   - "As idades. 60 anos: é pessoa idosa para o estatuto. 65: benefício de prestação continuada, para quem não tem como se sustentar, e transporte coletivo urbano gratuito. 80: prioridade especial, à frente das demais pessoas idosas."
+   - _tela:_ **linha do tempo** de idade com marcos em 60, 65 e 80.
+3. **direitos**
+   - "O artigo 3º põe família, comunidade, sociedade e poder público no dever de garantir, com absoluta prioridade, vida, saúde, alimentação, educação, cultura, esporte, lazer, trabalho, cidadania, liberdade, dignidade, respeito e convivência familiar."
+   - _tela:_ **classificação em caixas**: os direitos caindo numa caixa "art. 3º".
+4. **prioridade**
+   - "Prioridade é, por exemplo, atendimento preferencial imediato e individualizado, preferência nas políticas públicas e recursos públicos privilegiados."
+   - _tela:_ **fluxograma**: fila comum → fila preferencial → atendimento.
+5. **numeros**
+   - "Outros números: 10% dos assentos reservados no transporte urbano; duas vagas gratuitas por ônibus interestadual para renda de até dois salários mínimos; 5% das vagas de estacionamento. E a entidade de longa permanência filantrópica pode cobrar até 70% do benefício."
+   - _tela:_ **contador** com 10%, 2 vagas, 5% e 70%.
+
+**Resumo:** "60: pessoa idosa" · "65: BPC e ônibus grátis" · "80: prioridade especial" · "10% · 2 vagas · 5% · 70%".
+
+> 🎯 Questões-alvo: 02a88e44-e2c4-5c1d-97f8-7f450b5f174a, 206408a9-ce10-5fba-aa4d-39b58902454d, 2710f694-1974-5cf5-a9e5-383ddae49be4, 5922fb59-3475-542c-b7b5-fa9f077c684b, 7534b418-0c8c-50dd-9938-56169dbb2ab9
+> ⚖️ Lei 10.741/2003, arts. 1º, 3º (§ 2º pela Lei 13.466/2017), 34, 35, 39, 40 e 41, todos com redação da Lei 14.423/2022. Fonte: planalto.gov.br/ccivil_03/leis/2003/l10.741.htm, conferido em 08/12/2026.
+
+---
+
+## VA-675 · Higiene bucal: escova, fio e consulta
+`prazo-troca-escova-dentes` · Higiene pessoal · 8 questões · fila n.º 283 · Operacional (laranja)
+
+1. **rotina**
+   - "Higiene bucal é escovar os dentes depois das refeições, usar fio dental todo dia e ir ao dentista de forma regular, em geral a cada seis meses."
+   - _tela:_ **linha do tempo** de um dia, com café, almoço e jantar seguidos da escova.
+2. **escova**
+   - "A escova se troca a cada três meses, ou antes, se as cerdas abrirem. Cerda gasta não limpa direito."
+   - _tela:_ **contador**: calendário passando três meses e a escova se desgastando.
+3. **tecnica**
+   - "Escovação com calma, de dois a três minutos, alcançando todas as faces dos dentes e a língua."
+   - _tela:_ **classificação em caixas**: frente, trás, mastigação e língua.
+4. **nao-compartilhe**
+   - "Escova de dente, fio e raspador de língua são pessoais: nunca se compartilham, porque passam microrganismos e sangue."
+   - _tela:_ **tabela comparativa**: pessoal ✗ compartilhar × pode compartilhar.
+5. **fluor**
+   - "O flúor protege na quantidade certa, a do creme dental. Flúor puro, sem orientação do dentista, não se usa."
+   - _tela:_ **pergunta-relâmpago**: tubo de creme dental ✓ × frasco "flúor puro" ✗.
+
+**Resumo:** "Escova, fio e dentista" · "Troca da escova: a cada 3 meses" · "Escova não se empresta".
+
+> 🎯 Questões-alvo: 0d919e15-4939-556c-9cf2-dbde9a56e547, 2b9ca98d-f86c-5a9e-a307-877fa4b18ed6, 43fdca5b-2b7a-5ab5-aee4-d360993a79ef, d240b5c2-00a4-5de1-8d35-349e167dc68f, 10e30915-f728-5392-9951-70799fe3eb59
+> ⚖️ Ministério da Saúde, Guia de recomendações para o uso de fluoretos e orientações de saúde bucal do programa Brasil Sorridente (gov.br/saude). Prazo de três meses: recomendação usual de dentistas (ADA e CFO); as questões falam em "dois ou três meses", e o vídeo usa a mesma faixa na tela.
+
+---
+
+## VA-676 · O que se pode e o que não se pode compartilhar
+`compartilhar-itens-higiene` · Higiene pessoal · 9 questões · fila n.º 299 · Operacional (laranja)
+
+1. **criterio**
+   - "O critério é o contato: item que encosta no corpo, no couro cabeludo ou na boca não se compartilha. Produto que sai do frasco sem encostar em ninguém pode ser dividido."
+   - _tela:_ **fluxograma**: "encosta no corpo?" → sim: pessoal / não: pode dividir.
+2. **cabelo**
+   - "No cabelo: pente, escova, bobes, touca, boné, chapéu, bandana e fronha passam piolho e micose. Já o xampu, o condicionador e o enxaguante, que saem do frasco, podem ser divididos."
+   - _tela:_ **tabela comparativa**: ✗ pente, escova, boné × ✓ xampu, enxaguante.
+3. **corpo**
+   - "No corpo: sabonete em barra fica com resíduos de quem usou; melhor ser pessoal. Desodorante e perfume em spray, talco e colônia não encostam na pele de ninguém."
+   - _tela:_ **classificação em caixas**: barra (pessoal) × spray e talco (podem ser divididos).
+4. **maos**
+   - "E lavar as mãos é obrigatório antes de comer, depois do banheiro, ao chegar em casa e depois de mexer no lixo."
+   - _tela:_ **linha do tempo** do dia com quatro momentos de lavar as mãos.
+5. **pergunta**
+   - "Pergunta-relâmpago: piolho passa pelo boné? Passa. Pelo frasco de xampu? Não."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Encosta no corpo: não se divide" · "Pente, escova e boné: pessoais" · "Do frasco, sem contato: pode".
+
+> 🎯 Questões-alvo: a9a2d9dd-e8ca-5144-a16a-4640c48505e8, c2895b06-2319-5de3-9d7b-46f13e3d0fd8, e500fd29-32e4-5aa8-ab8e-c32c34c51984, 2f942495-3f01-53f5-9193-d3298dc49b9f, 26cfead3-db38-5dbc-b76a-f2bbc9c954ac
+> ⚖️ Orientações do Ministério da Saúde sobre pediculose e higiene pessoal (gov.br/saude). Sem norma.
+> Slug revisto: a fila sugeria `que-pode-ser-dividido-nos`, cortado no meio.
