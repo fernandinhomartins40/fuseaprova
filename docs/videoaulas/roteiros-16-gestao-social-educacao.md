@@ -1534,3 +1534,304 @@ Itens 301+ da [fila-videos.json](../plano-conteudo/fila-videos.json) das áreas 
 
 > Questões-alvo: 00db2b93-45c0-5812-a5e4-20a457a05497, 628ad89e-3046-5968-956e-b347624fa56b, e287ab3c-95fd-5aca-8ced-7a49d3b553a9, 15c83f4d-0824-5254-a5d6-cba6af46e1e8, 1d54c7c2-4665-54f6-81ea-574401bcf0d6, 0cb561aa-9c92-582c-8f3b-79839752cfad
 > Fonte: Súmula 473 do STF; Lei 9.784/1999, arts. 53 a 55 (planalto.gov.br/ccivil_03/leis/l9784.htm); STJ, Tema 531 (valores recebidos de boa-fé por erro de interpretação da Administração) e Tema 1009. ⚖️ Conferir a tese atual do STJ sobre devolução por erro operacional.
+
+---
+
+## VA-2148 · Pontos que mais caem: conceito e atributos do ato administrativo
+`pontos-atos-administrativos-1` · Atos administrativos · 5 questões · lote 0
+<!-- fila n=552 -->
+
+1. **abertura**
+   - "Quatro pontos de atos administrativos, com dois atributos que caem quase com as mesmas palavras."
+   - _tela:_ **cartão**: carimbo azul "ato administrativo" batendo num papel em câmera lenta.
+2. **definicao**
+   - "A definição clássica, de Hely Lopes Meirelles: ato administrativo é a manifestação unilateral de vontade da Administração que adquire, resguarda, transfere, modifica, extingue e declara direitos ou impõe obrigações, para atender ao interesse público."
+   - "Alvará, edital e ofício são documentos que podem conter atos, mas o conceito geral é o de ato administrativo."
+   - _tela:_ **cartão de lei** com a definição; os sete verbos se acendem um a um. Fala 2: alvará, edital e ofício entram como exemplos menores dentro de uma caixa "ato administrativo".
+3. **imperatividade**
+   - "Imperatividade é o poder de impor obrigações ao cidadão, mesmo sem a concordância dele. Exemplo: a notificação para limpar um terreno."
+   - _tela:_ **classificação em caixas**: P·A·T·I, com o I de imperatividade acendendo e uma seta de cima para baixo sobre um cidadão.
+4. **presuncao**
+   - "Presunção de legitimidade: o ato se presume conforme o direito até que se prove o contrário. Quem quer derrubar o ato é que tem de provar o defeito."
+   - "Autoexecutoriedade é outra coisa: executar sem ordem do juiz. E tipicidade é o ato corresponder a uma figura prevista em lei."
+   - _tela:_ **tabela comparativa** dos quatro atributos com uma frase-chave cada; o P recebe um selo "até prova em contrário".
+5. **anular-convalidar**
+   - "Se o ato tem ilegalidade que não tem conserto, o caminho é anular. Defeito sanável, que não prejudica ninguém, pode ser convalidado. Revogar é só para ato legal que deixou de ser conveniente."
+   - _tela:_ **fluxograma** de decisão: ato com defeito? → sanável e sem prejuízo: convalidar; insanável: anular; sem defeito, mas inconveniente: revogar.
+
+**Resumo:** "Manifestação unilateral de vontade" · "Imperatividade impõe; presunção vale até prova" · "Insanável se anula".
+
+> Questões-alvo: 37e9d039-8139-5cb6-8562-e4003c7856b0, ef1f1df9-f6e6-5698-9126-ef99614567cd, 212a0376-7267-5b52-ab9f-b428addf91a2, 9d85c5f7-ae62-5b75-961c-64091077a421, f2b691e3-af42-5eaa-9c0b-0fbed1629f91
+> Fonte: Hely Lopes Meirelles, Direito Administrativo Brasileiro; Di Pietro, Direito Administrativo; Lei 9.784/1999, arts. 53 e 55 (planalto.gov.br/ccivil_03/leis/l9784.htm); Lei 14.133/2021, art. 71 (anulação e revogação da licitação).
+
+---
+
+## VA-2149 · Pontos que mais caem: variações do patrimônio e situação líquida
+`pontos-contabilidade-publica-1` · Contabilidade pública · 6 questões · lote 0
+<!-- fila n=553 -->
+
+1. **abertura**
+   - "Seis pontos sobre como cada fato mexe na equação patrimonial: ativo igual a passivo mais patrimônio líquido."
+   - _tela:_ **contador e percentuais**: a equação A = P + PL gigante no centro, com três ponteiros que se mexem durante o vídeo.
+2. **fatos**
+   - "Fato permutativo só troca elementos e não muda o patrimônio líquido, como comprar um bem à vista. Fato modificativo muda o patrimônio líquido, como uma receita ou uma despesa. Fato misto faz as duas coisas."
+   - _tela:_ **classificação em caixas**: três caixas com exemplos e o ponteiro do PL parado, subindo ou descendo.
+3. **ativo-passivo**
+   - "Pagar uma dívida diminui o ativo e o passivo pelo mesmo valor. Resgatar uma aplicação para a conta-corrente não muda o total do ativo: só troca de lugar."
+   - "Para comparar quanto o ativo caiu a mais que o passivo, some só os fatos que mexem no PL."
+   - _tela:_ **tabela comparativa** com colunas ativo, passivo e PL; cada operação entra como linha com setas para cima, para baixo ou de troca.
+4. **patrimonio-liquido**
+   - "O patrimônio líquido cai com prejuízo e sobe com resultado positivo. Mudanças dentro do próprio PL, como transformar reserva em capital, não alteram o total."
+   - _tela:_ **pirâmide e níveis** do PL com os blocos "capital" e "reservas" trocando de tamanho sem mudar a altura total.
+5. **situacao-liquida**
+   - "O que aumenta a situação líquida? Ganhos. Por exemplo, pagar um fornecedor antes do prazo com desconto: você quita a dívida inteira gastando menos, e o desconto é ganho."
+   - "Comprar a prazo, aplicar o caixa ou pegar empréstimo não aumentam: são só trocas."
+   - _tela:_ **fluxograma**: dívida de 100 → pagamento de 95 → ganho de 5 entra no PL com um "+" verde. Fala 2: três operações de troca passam com o ponteiro parado.
+6. **receitas**
+   - "No setor público, a receita orçamentária pertence ao exercício em que é arrecadada. Já no enfoque patrimonial, a variação aumentativa é registrada quando o fato acontece, pela competência."
+   - _tela:_ **linha do tempo**: fato gerador num mês (VPA) e arrecadação no outro (receita orçamentária), com duas cores.
+
+**Resumo:** "Permutativo troca; modificativo muda o PL" · "Desconto obtido aumenta o PL" · "Receita orçamentária: arrecadada no exercício".
+
+> Questões-alvo: 89e08099-626d-55af-99f0-cfa1286d9af2, b9235ff1-58a7-520f-83e4-d7554a706e98, 1eda7e9d-8971-5ad7-8249-27df6beaddd8, a71c2d46-6a4f-52df-98f1-5d0babf17ad1, 3a24ff00-92d0-516c-90f0-e4aa566d6a0d, d67aa98b-4fbf-58d7-8b11-78192b1332ec
+> Fonte: Lei 4.320/1964, arts. 35 e 104 (planalto.gov.br/ccivil_03/leis/l4320.htm); MCASP, 11ª ed., Parte II (procedimentos patrimoniais); NBC TSP Estrutura Conceitual.
+
+---
+
+## VA-2150 · Pontos que mais caem: reavaliação, suprimento de fundos, custo médio e custos
+`pontos-contabilidade-publica-3` · Contabilidade pública · 6 questões · lote 0
+<!-- fila n=554 -->
+
+1. **abertura**
+   - "Seis pontos de contabilidade pública aplicada, todos com um lançamento por trás."
+   - _tela:_ **cartão**: um razonete em T azul que vai receber os lançamentos de cada bloco.
+2. **reavaliacao**
+   - "Quando o bem vale mais no mercado do que no balanço, um laudo pode reavaliá-lo para cima. A diferença não vai para o resultado: vai para o patrimônio líquido, em ajuste de avaliação patrimonial."
+   - "Isso vale para o imobilizado cujo valor justo pode ser medido com confiança."
+   - _tela:_ **fluxograma**: imóvel no balanço → laudo → ativo sobe; a diferença desce para a caixa "ajuste de avaliação patrimonial · PL", e não para "resultado".
+3. **erro-bancario**
+   - "Erro de lançamento: um pagamento registrado como recebimento deixa a contabilidade com saldo maior que o banco pelo dobro do valor. Some o que não saiu e o que entrou sem existir."
+   - _tela:_ **contador e percentuais**: um pagamento de 50 lançado como entrada; o contador mostra 50 a menos que não saiu mais 50 que não entrou: diferença de 100.
+4. **suprimento**
+   - "Suprimento de fundos é o adiantamento a um servidor para pequenas despesas. A despesa orçamentária acontece na concessão, com empenho, liquidação e pagamento."
+   - "A variação patrimonial diminutiva só vem quando o servidor presta contas e comprova o gasto. O que sobrar é devolvido."
+   - _tela:_ **linha do tempo**: concessão (despesa orçamentária) → uso → prestação de contas (VPD do valor comprovado) → devolução do saldo.
+5. **custo-medio**
+   - "Pelo custo médio ponderado, cada compra recalcula o preço médio do estoque: valor total dividido pela quantidade total. As saídas saem por esse preço médio."
+   - _tela:_ **contador e percentuais**: duas pilhas de caixas com preços diferentes se fundem numa só, com o preço médio aparecendo no topo.
+6. **custo-servicos**
+   - "O custo dos serviços prestados soma o que é usado para fazer o serviço: pessoal da obra, terceirizados, seguro dos veículos, energia do local de produção."
+   - "Gasto com o pessoal administrativo não é custo do serviço: é despesa de administração."
+   - _tela:_ **classificação em caixas**: "custo do serviço" (capacete, caminhão, energia) × "despesa administrativa" (escritório).
+
+**Resumo:** "Reavaliação para cima vai ao PL" · "Suprimento: despesa na concessão, VPD na prestação de contas" · "Administrativo não é custo".
+
+> Questões-alvo: e4c63f05-27f0-5259-bf82-1d08c0bfb084, 8b359d3f-1b04-50bb-ac69-b63801122a3d, af876d5e-dc44-5fae-9339-1084c30a1921, da384472-f21c-5d98-bb24-049280b036e9, bb54a8ac-bcbd-5567-8393-dbdeb250a0d3, cc24a647-705e-526b-ae0b-42f60f9c2fce
+> Fonte: Lei 4.320/1964, arts. 68 e 69 (suprimento de fundos); NBC TSP 07 (ativo imobilizado, reavaliação); MCASP, 11ª ed., Parte II; NBC TSP 34 / NBC T 16.11 (custos no setor público). ⚖️ Conferir a NBC TSP de custos vigente.
+
+---
+
+## VA-2151 · Pontos que mais caem: princípios, organização e serviço público
+`pontos-direito-administrativo-1` · Direito administrativo · 6 questões · lote 0
+<!-- fila n=555 -->
+
+1. **abertura**
+   - "Cinco pontos de base do direito administrativo. Se você errar estes, erra o resto."
+   - _tela:_ **cartão**: a sigla LIMPE em blocos azuis sobre a fachada de um prédio público.
+2. **principios-expressos**
+   - "O artigo trinta e sete da Constituição lista os princípios expressos: legalidade, impessoalidade, moralidade, publicidade e eficiência. Macete: LIMPE."
+   - "A eficiência entrou em mil novecentos e noventa e oito, pela Emenda dezenove. Isonomia é importante, mas não está nessa lista."
+   - _tela:_ **cartão de lei** do art. 37, caput, com as cinco palavras grifadas. Fala 2: um selo "EC 19/1998" cola na palavra eficiência; "isonomia" tenta entrar e fica do lado de fora.
+3. **principios-implicitos**
+   - "Outros princípios não estão escritos no artigo trinta e sete, mas valem: supremacia do interesse público, razoabilidade, proteção da confiança. A segurança jurídica, por exemplo, aparece na Lei nove mil setecentos e oitenta e quatro."
+   - _tela:_ **classificação em caixas**: "expressos na CF" × "implícitos ou em outras leis", com cartões caindo em cada lado.
+4. **conceitos**
+   - "Serviço público é a prestação direta de utilidades à população, pelo Estado ou por quem recebeu a delegação, como água, transporte, coleta de lixo."
+   - "Poder de polícia é outra coisa: limitar a liberdade do particular em nome do interesse público, como fiscalizar uma obra."
+   - _tela:_ **tabela comparativa**: serviço público (torneira, ônibus) × poder de polícia (fiscal com prancheta).
+5. **direta-indireta**
+   - "Administração direta são os entes e seus órgãos, como ministérios e secretarias. Indireta são as entidades criadas por eles: autarquias, fundações públicas, empresas públicas e sociedades de economia mista."
+   - "Na empresa pública, o capital é todo público. Na sociedade de economia mista, o Estado tem a maioria das ações com direito a voto."
+   - _tela:_ **pirâmide e níveis**: o ente no topo, os órgãos dentro dele e, ao lado, quatro entidades ligadas por uma linha "vinculação".
+6. **responsabilidade**
+   - "A responsabilidade objetiva do artigo trinta e sete alcança as pessoas de direito público e as privadas que prestam serviço público."
+   - "Ficam fora as empresas estatais que exploram atividade econômica: elas respondem como qualquer empresa privada."
+   - _tela:_ **classificação em caixas**: "objetiva" (prefeitura, autarquia, concessionária de ônibus) × "regime privado" (estatal que vende produto no mercado).
+
+**Resumo:** "LIMPE" · "Indireta: autarquia, fundação, EP e SEM" · "Estatal econômica fica fora do art. 37, §6º".
+
+> Questões-alvo: 44384c4d-4bec-5c9b-ae59-933a66635913, ed646667-ac08-5e11-9d1f-0094ab291343, a33f6972-1291-5545-b831-7a169debd6ca, 699d22e8-059f-5f2e-b75d-b5ae56383a47, c29aad5d-29d2-570b-ba93-eafa21dd77d4, 47da0532-6b4d-5c8a-b08a-f58439c83eff
+> Fonte: CF/1988, arts. 37, caput e §6º, e 173, §1º (planalto.gov.br/ccivil_03/constituicao/constituicao.htm); Decreto-Lei 200/1967, art. 4º e 5º; Lei 13.303/2016, arts. 3º e 4º; Lei 9.784/1999, art. 2º.
+
+---
+
+## VA-2152 · Pontos que mais caem: deveres, proibições e penalidades do servidor
+`pontos-servidores-publicos-1` · Servidores públicos · 6 questões · lote 0
+<!-- fila n=556 -->
+
+1. **abertura**
+   - "Seis pontos sobre o servidor público. Cada ente tem o seu estatuto, mas a estrutura se repete. Aqui vai a regra geral; os números exatos você confere no estatuto do seu concurso."
+   - _tela:_ **cartão**: vários livros de estatuto genéricos, sem nome de cidade, empilhados sobre a Constituição.
+2. **ingresso**
+   - "Requisitos básicos para entrar: nacionalidade brasileira, direitos políticos em dia, quitação com as obrigações militares e eleitorais, escolaridade exigida, idade mínima e aptidão física e mental."
+   - "Estágio probatório não é requisito para entrar: ele acontece depois, já no cargo."
+   - _tela:_ **classificação em caixas**: seis cartões de requisito numa pasta de posse; o cartão "estágio probatório" vai para uma linha do tempo posterior.
+3. **proibicoes**
+   - "Proibições comuns: manter parente sob chefia direta em cargo de confiança, que é nepotismo, atuar como procurador junto a repartições, salvo para parentes próximos, e resistir sem justificativa ao andamento de processos."
+   - _tela:_ **cartão de lei** da Súmula Vinculante 13 (nepotismo) ao lado de três ícones de proibição.
+4. **penalidades**
+   - "A escala das penalidades: advertência para faltas leves, suspensão na reincidência ou em faltas mais graves, e demissão nos casos mais sérios."
+   - "Muitos estatutos permitem converter a suspensão em multa, quando for conveniente para o serviço, e o servidor continua trabalhando."
+   - _tela:_ **pirâmide e níveis**: advertência na base, suspensão no meio, demissão no topo. Fala 2: o bloco "suspensão" vira "multa" com uma seta de conversão.
+5. **gradacao**
+   - "Na hora de punir, pesam a natureza e a gravidade da falta, o dano, os antecedentes e as circunstâncias. Agravam: premeditação, combinação com outros, reincidência. Atenua, por exemplo, ter sido provocado injustamente pelo chefe."
+   - _tela:_ **contador e percentuais**: uma balança com pesos "agravantes" de um lado e "atenuantes" do outro.
+6. **jornada**
+   - "A Constituição limita a jornada a oito horas diárias e quarenta e quatro semanais, e permite compensação de horários. Serviço extraordinário só em situação excepcional e temporária, com adicional."
+   - _tela:_ **linha do tempo** de um dia de trabalho com as oito horas marcadas e um bloco extra tracejado "só excepcional".
+
+**Resumo:** "Estágio probatório vem depois da posse" · "Advertência, suspensão, demissão" · "Agravantes e atenuantes pesam na pena".
+
+> Questões-alvo: 2b456907-2b7a-5298-ba44-2e0e923521e7, 3fdc3657-ef91-55a0-a1ee-62444cae2c13, 7ca44f55-78a1-5784-8aa1-b6fb292eb030, 5f460ced-b101-5c07-9620-8311e03db787, 8d392659-5471-5685-9de1-463882849807, bfe5107c-1c7d-51af-a219-7214d0a1dd4d
+> Fonte: CF/1988, arts. 7º, XIII e XVI, 37, I e II, 39, §3º, e 41; Súmula Vinculante 13 do STF. As questões citam estatutos de outros municípios: o vídeo ensina a estrutura geral e não cita esses estatutos nem seus prazos. ⚖️ Para um concurso específico, conferir o estatuto do ente.
+
+---
+
+## VA-2153 · Pontos que mais caem: redes, internet e intranet, extensões e binário
+`pontos-nocoes-informatica-4` · Noções de informática · 5 questões · lote 0
+<!-- fila n=579 -->
+
+1. **abertura**
+   - "Cinco pontos curtos de informática que valem ponto fácil."
+   - _tela:_ **cartão**: um cabo de rede azul formando o número 5.
+2. **lan-man-wan**
+   - "LAN é a rede local, de uma casa ou de um prédio. MAN cobre uma cidade. WAN cobre longas distâncias, ligando várias redes locais, e leva dados, voz e vídeo pelo país ou pelo mundo."
+   - _tela:_ **mapa animado**: um prédio (LAN), uma cidade (MAN) e o país inteiro (WAN), em círculos que crescem.
+3. **internet-intranet**
+   - "A internet é a rede mundial e pública. A intranet usa a mesma tecnologia, mas é de uso restrito, só para quem é da organização."
+   - _tela:_ **tabela comparativa**: globo aberto × prédio com cadeado na porta, ambos com o mesmo navegador.
+4. **o-que-e-internet**
+   - "A internet é formada por milhões de redes públicas e privadas, que se comunicam usando protocolos comuns, como o TCP/IP."
+   - _tela:_ **fluxograma** de várias redes pequenas ligadas por linhas, com a etiqueta "TCP/IP" sobre as conexões.
+5. **extensoes**
+   - "A extensão diz o tipo do arquivo. PDF é documento, DOC é texto, XLS é planilha, GIF e JPG são imagem. ZIP e RAR são arquivos compactados, que juntam e diminuem outros arquivos."
+   - _tela:_ **classificação em caixas**: ícones de arquivo caindo nas caixas texto, planilha, imagem e compactado.
+6. **binario**
+   - "O computador guarda e processa tudo com zero e um: é o sistema binário. Cada zero ou um é um bit; oito bits formam um byte."
+   - _tela:_ **contador e percentuais**: uma fileira de oito lâmpadas acendendo e apagando, com "1 byte = 8 bits".
+
+**Resumo:** "LAN, MAN, WAN: do prédio ao mundo" · "Intranet é restrita" · "ZIP e RAR compactam".
+
+> Questões-alvo: 71987946-608e-5670-9f5f-f04ac499f74d, c021ab3d-73b7-53a9-9704-e6b3b1ae1577, 4aeb8298-41ec-5163-ae8a-3e921ec8412c, c5959196-82d5-54cc-9ecb-991eebe5a4a8, 310d0dba-17fa-51e0-b868-033a30779760
+> Fonte: Tanenbaum, Redes de computadores. Conteúdo conceitual, sem norma legal.
+
+---
+
+## VA-2154 · Pontos que mais caem: bullying, indisciplina e espanhol na prova de professor
+`pontos-convivencia-escolar-1` · Convivência escolar e língua espanhola · 4 questões · lote 0
+<!-- fila n=583 -->
+
+1. **abertura**
+   - "Quatro pontos que vieram juntos: dois de convivência na escola e dois de espanhol."
+   - _tela:_ **cartão**: metade da tela um pátio escolar, metade um dicionário de espanhol aberto.
+2. **bullying**
+   - "Bullying é violência física ou psicológica, intencional e repetida, contra alguém, sem motivo evidente, num desequilíbrio de poder. Não é brincadeira nem traço genético."
+   - "A Lei treze mil cento e oitenta e cinco, de dois mil e quinze, criou o programa de combate à intimidação sistemática, e desde dois mil e vinte e quatro ela também é crime no Código Penal."
+   - _tela:_ **classificação em caixas**: quatro marcas do bullying (intencional, repetido, desequilíbrio de poder, sem motivação evidente). Fala 2: **linha do tempo** 2015 → 2024 (art. 146-A do Código Penal). ⚖️
+3. **indisciplina**
+   - "Indisciplina é toda ação que ultrapassa os limites do respeito às pessoas e às regras combinadas. Falar alto ou questionar não é indisciplina; participar muito, muito menos."
+   - _tela:_ **tabela comparativa**: "indisciplina" (desrespeito) × "não é" (aluno animado, aluno que pergunta).
+4. **derivacao-composicao**
+   - "Em espanhol, como em português, derivar é juntar prefixo ou sufixo a um radical: in-útil, camin-ante. Compor é juntar duas palavras: pasatiempo, telaraña."
+   - _tela:_ **fluxograma** com peças de palavra: radical + sufixo (derivação) e palavra + palavra (composição).
+5. **ralentizar**
+   - "Vocabulário: ralentizar quer dizer tornar mais lento, desacelerar. Vem de lento."
+   - _tela:_ **cartão**: a palavra "ralentizar" com uma tartaruga e o sinônimo "desacelerar" entrando embaixo.
+
+**Resumo:** "Bullying: intencional e repetido" · "Indisciplina é desrespeito, não pergunta" · "Ralentizar é desacelerar".
+
+> Questões-alvo: 03b23122-c4be-5bb1-90c5-8d746f3a24be, aa2ed22a-cf40-54f1-9b3a-e5f8b1548965, ed0aaa99-558d-567f-a5ff-534d416247c2, bd1a8c32-2f57-5060-8972-4e204d79d280
+> Fonte: Lei 13.185/2015, art. 1º, §1º (planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13185.htm); Código Penal, art. 146-A, incluído pela Lei 14.811/2024; Hernando Cuadrado, La formación de palabras en español (1996); Diccionario de la RAE (ralentizar). ⚖️ Conferir o art. 146-A.
+
+---
+
+## VA-2155 · Pontos que mais caem: Skinner, Piaget e as correntes da aprendizagem
+`pontos-desenvolvimento-aprendizagem-1` · Desenvolvimento e aprendizagem · 4 questões · lote 0
+<!-- fila n=584 -->
+
+1. **abertura**
+   - "Quatro pontos de psicologia da educação: ligar cada autor à sua corrente."
+   - _tela:_ **tabela comparativa** com três colunas vazias: inatismo, empirismo, interacionismo.
+2. **skinner**
+   - "Skinner é o nome do behaviorismo, a psicologia do comportamento. Para ele, o que fazemos depende das consequências do que fizemos antes: o reforço aumenta um comportamento."
+   - _tela:_ **fluxograma**: comportamento → consequência (reforço) → comportamento se repete, com um pombo apertando um botão.
+3. **correntes**
+   - "Como nasce o conhecimento? Para o racionalismo, da razão. Para o empirismo, da experiência que vem de fora. Para o construtivismo, da interação do sujeito com o meio social e cultural."
+   - _tela:_ **classificação em caixas**: uma cabeça com luz (racionalismo), uma esponja (empirismo) e duas setas de ida e volta entre criança e mundo (construtivismo).
+4. **assimilacao**
+   - "Assimilação e acomodação são conceitos de Piaget. Assimilar é encaixar o novo no que a criança já sabe. Acomodar é mudar o que já sabe para dar conta do novo."
+   - _tela:_ **fluxograma**: uma peça nova entrando num esquema (assimilação) e o esquema mudando de forma para receber outra peça (acomodação), até o equilíbrio.
+5. **epistemologia-genetica**
+   - "Piaget criou a epistemologia genética: o conhecimento resulta da interação entre o sujeito e o ambiente. Vygotsky soma o peso da cultura e da linguagem; Wallon, da afetividade."
+   - _tela:_ **classificação em caixas** com três retratos estilizados e as palavras-chave: interação, cultura, afetividade.
+
+**Resumo:** "Skinner: behaviorismo e reforço" · "Construtivismo: interação com o meio" · "Assimilar e acomodar: Piaget".
+
+> Questões-alvo: 6dc7ccc7-84aa-528e-88d0-39b0b64dc72b, 869e49f2-62f9-5256-b165-3beb31557d7e, 5da4e215-145a-59be-bcf7-41041f783a64, c42ad337-dcb6-5197-8492-fc45a607f7ec
+> Fonte: Mizukami, Ensino: as abordagens do processo; Piaget, A epistemologia genética; Skinner, Ciência e comportamento humano. Conteúdo doutrinário.
+
+---
+
+## VA-2156 · Pontos que mais caem: aprendizagem significativa e mediação
+`pontos-desenvolvimento-aprendizagem-2` · Desenvolvimento e aprendizagem · 4 questões · lote 0
+<!-- fila n=585 -->
+
+1. **abertura**
+   - "Quatro ideias de aprendizagem, para resolver questões de bom senso pedagógico."
+   - _tela:_ **cartão**: uma ponte roxa entre "o que sei" e "o que vou aprender".
+2. **significativa**
+   - "Aprendizagem significativa acontece quando o aluno liga o conhecimento novo ao que já sabe. Ensino e aprendizagem se influenciam, e variar as estratégias e a interação na sala ajuda."
+   - _tela:_ **fluxograma**: conhecimento prévio → ponte → conhecimento novo, com balões de conversa entre alunos ao lado.
+3. **autores**
+   - "Os grandes nomes do desenvolvimento infantil são Piaget e Vygotsky. Vera Candau é da didática, e Otaíza Romanelli, da história da educação."
+   - _tela:_ **classificação em caixas**: "desenvolvimento" (Piaget, Vygotsky) × "outras áreas" (Candau, Romanelli).
+4. **mediacao**
+   - "Mediar é propor o que o aluno ainda não faz sozinho, mas consegue com ajuda. É a zona de desenvolvimento proximal, de Vygotsky, com planejamento intencional."
+   - "Desafio sem apoio, repetição mecânica ou separar só por idade não é mediação."
+   - _tela:_ **pirâmide e níveis**: degrau "sozinho", faixa "com ajuda" brilhando, degrau "ainda não". Fala 2: três cartões cinza caem.
+5. **behaviorismo**
+   - "E o behaviorismo, do inglês behavior, comportamento, é a abordagem comportamentalista, que Mizukami descreve entre as abordagens do ensino."
+   - _tela:_ **cartão**: a palavra "behavior" se traduzindo em "comportamento", com o nome de Mizukami.
+
+**Resumo:** "Significativa: liga ao que já sei" · "Mediar é ajudar no que ainda não faz sozinho" · "Behavior é comportamento".
+
+> Questões-alvo: c20f1ba9-c271-5579-89c0-1aea7bbf58a4, eecb99ea-a8d5-5488-bf2b-f025fc90b9d1, f629ec9a-939a-504b-a630-a63a315b0203, 629735d6-f407-511a-b332-af1c2b826c64
+> Fonte: Ausubel, Psicologia educacional; Vygotsky, A formação social da mente; Mizukami, Ensino: as abordagens do processo. Conteúdo doutrinário.
+
+---
+
+## VA-2157 · Pontos que mais caem: dança na escola e educação somática
+`pontos-ensino-arte-danca-2` · Ensino de arte e dança · 4 questões · lote 0
+<!-- fila n=586 -->
+
+1. **abertura**
+   - "Quatro pontos de dança-educação, com autores brasileiros e estrangeiros."
+   - _tela:_ **cartão**: dois corpos, um andando na rua e outro dançando, lado a lado em roxo.
+2. **cotidiano-dancado**
+   - "O que separa o movimento do dia a dia do movimento dançado? A dança submete o movimento a regras de ritmo e de expressão, com intenção. Não é só ter música."
+   - _tela:_ **tabela comparativa**: pegar um objeto (gesto prático) × o mesmo gesto repetido com ritmo e intenção (gesto dançado).
+3. **costa**
+   - "Costa, em mil novecentos e sessenta e dois, define a dança como arte que ensina regras para o movimento rítmico e expressivo, nascido do desejo de exprimir o estado da alma."
+   - "Essa definição junta regra e espontaneidade, uma tensão que a educação somática ajuda a pensar: aprender pela percepção do próprio corpo."
+   - _tela:_ **cartão de lei** estilizado com a citação de Costa; as palavras "regras" e "desejo espontâneo" puxam para lados opostos.
+4. **contato-laban**
+   - "O contato-improvisação é um processo criativo em que duas ou mais pessoas dançam a partir do contato e do peso compartilhado. Laban, por sua vez, dá ferramentas para observar e analisar qualquer movimento."
+   - _tela:_ **fluxograma**: dois corpos trocando apoio de peso; ao lado, os quatro fatores de Laban (peso, espaço, tempo, fluxo).
+5. **klauss-vianna**
+   - "Klauss Vianna trabalhou com o corpo de qualquer pessoa, não só de bailarinos: conhecer o próprio corpo, deixá-lo disponível e perceber a relação dele com o ambiente."
+   - _tela:_ **classificação em caixas**: estudantes, donas de casa, atores e bailarinos na mesma sala, sob a frase "seres humanos".
+
+**Resumo:** "Dança: ritmo e expressão com intenção" · "Contato-improvisação: peso compartilhado" · "Klauss Vianna: corpo disponível para todos".
+
+> Questões-alvo: 6c2e3ce4-1bfe-55b7-820d-d6b8d485d0c7, bdeee439-b96f-51bf-8841-58fbd1fa1f74, 6e9e8610-83cd-5a3e-bdf5-04c420bf2ea5, 3c2134a8-a2d0-5568-8174-5da8ad59bdea
+> Fonte: Klauss Vianna, A dança; Laban, Domínio do movimento; Ida Mara Freire, Dança-educação (2001); Costa (1962). Conteúdo doutrinário.
