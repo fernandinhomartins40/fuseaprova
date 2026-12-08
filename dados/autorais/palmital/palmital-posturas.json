@@ -1,0 +1,390 @@
+{
+  "assunto": "palmital-posturas",
+  "nome": "Código de Posturas de Palmital (Lei 858/2011)",
+  "cargos": [
+    "305",
+    "108"
+  ],
+  "questoes": [
+    {
+      "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), as multas serão impostas em grau mínimo, médio ou máximo, arbitradas entre:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5 e 100 Unidades Fiscais do Município."
+        },
+        {
+          "letra": "B",
+          "texto": "1 e 10 salários mínimos."
+        },
+        {
+          "letra": "C",
+          "texto": "10 e 1.000 Unidades Fiscais do Município."
+        },
+        {
+          "letra": "D",
+          "texto": "50 e 500 reais."
+        },
+        {
+          "letra": "E",
+          "texto": "2 e 20 Unidades Fiscais do Estado."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 7º fixa as multas entre, no mínimo, 5 (cinco) e, no máximo, 100 (cem) Unidades Fiscais do Município, considerando a gravidade, as atenuantes e agravantes e os antecedentes do infrator.",
+      "aula": {
+        "titulo": "Multas do Código de Posturas",
+        "texto": "O **Código de Posturas** reúne as regras de convivência na cidade: limpeza, barulho, comércio, animais, publicidade e segurança. É a lei que o **fiscal de posturas** aplica no dia a dia, com base no **poder de polícia** do município (art. 1º).",
+        "exemplos": [
+          "Cada seção do Código traz a sua faixa própria de multa.",
+          "A multa não paga é inscrita em dívida ativa (art. 6º, § 1º)."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 7º"
+    },
+    {
+      "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), nas reincidências, as multas serão cominadas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pela metade."
+        },
+        {
+          "letra": "B",
+          "texto": "em valor igual ao da primeira."
+        },
+        {
+          "letra": "C",
+          "texto": "em dobro."
+        },
+        {
+          "letra": "D",
+          "texto": "em triplo."
+        },
+        {
+          "letra": "E",
+          "texto": "em dez vezes o valor original."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 8º manda aplicar as multas em dobro nas reincidências. Reincidente é quem viola preceito do Código pelo qual já foi autuado e punido (parágrafo único).",
+      "aula": {
+        "titulo": "Reincidência",
+        "texto": "O **Código de Posturas** reúne as regras de convivência na cidade: limpeza, barulho, comércio, animais, publicidade e segurança. É a lei que o **fiscal de posturas** aplica no dia a dia, com base no **poder de polícia** do município (art. 1º).",
+        "exemplos": [
+          "Um bar autuado por barulho que volta a infringir a regra é reincidente.",
+          "Na venda de material obsceno, a reincidência leva à cassação da licença (art. 54)."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 8º"
+    },
+    {
+      "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), o infrator terá, para apresentar defesa contra o auto de infração, o prazo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "48 horas."
+        },
+        {
+          "letra": "B",
+          "texto": "5 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "8 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "15 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "30 dias."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 17 dá ao infrator 8 (oito) dias para apresentar defesa, em requerimento dirigido à autoridade que confirmou a infração. Julgada improcedente a defesa, ou não apresentada, ele é intimado a pagar a multa em 5 dias (art. 18).",
+      "aula": {
+        "titulo": "Auto de infração e defesa",
+        "texto": "O **Código de Posturas** reúne as regras de convivência na cidade: limpeza, barulho, comércio, animais, publicidade e segurança. É a lei que o **fiscal de posturas** aplica no dia a dia, com base no **poder de polícia** do município (art. 1º).",
+        "exemplos": [
+          "O auto registra dia, hora, lugar, infrator e dispositivo violado (art. 15).",
+          "A recusa em assinar o auto é anotada nele pela autoridade (art. 16)."
+        ],
+        "macete": null,
+        "atencao": "Não confunda o prazo de defesa com o prazo para pagar a multa."
+      },
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), arts. 17 e 18"
+    },
+    {
+      "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), não sendo reclamado e retirado no prazo legal, o material apreendido será vendido em hasta pública. Esse prazo, em regra, é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "24 horas."
+        },
+        {
+          "letra": "B",
+          "texto": "3 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "5 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "7 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "30 dias."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 10 prevê a venda em hasta pública do material apreendido não reclamado em 7 (sete) dias. Bens de fácil deterioração podem ir a leilão no mesmo dia da apreensão (§ 1º).",
+      "aula": {
+        "titulo": "Apreensão de bens",
+        "texto": "O **Código de Posturas** reúne as regras de convivência na cidade: limpeza, barulho, comércio, animais, publicidade e segurança. É a lei que o **fiscal de posturas** aplica no dia a dia, com base no **poder de polícia** do município (art. 1º).",
+        "exemplos": [
+          "Mercadoria de ambulante sem licença pode ser apreendida.",
+          "Animais recolhidos têm prazo próprio para retirada."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 10"
+    },
+    {
+      "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), para casas de comércio, bares, restaurantes, boates, clubes e templos, o nível máximo de som permitido no período noturno, compreendido entre 22 horas e 7 horas, é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "45 decibéis."
+        },
+        {
+          "letra": "B",
+          "texto": "50 decibéis."
+        },
+        {
+          "letra": "C",
+          "texto": "55 decibéis."
+        },
+        {
+          "letra": "D",
+          "texto": "60 decibéis."
+        },
+        {
+          "letra": "E",
+          "texto": "65 decibéis."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 58, I, fixa 60 dB no período noturno (22h às 7h); o inciso II fixa 65 dB no diurno (7h às 22h).",
+      "aula": {
+        "titulo": "Barulho e sossego público",
+        "texto": "O **Código de Posturas** reúne as regras de convivência na cidade: limpeza, barulho, comércio, animais, publicidade e segurança. É a lei que o **fiscal de posturas** aplica no dia a dia, com base no **poder de polícia** do município (art. 1º).",
+        "exemplos": [
+          "Igrejas e templos também devem respeitar os limites sonoros (art. 69).",
+          "Os estabelecimentos devem instalar isolamento acústico (art. 58, parágrafo único)."
+        ],
+        "macete": "De noite o limite é menor que de dia.",
+        "atencao": null
+      },
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 58"
+    },
+    {
+      "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), é proibido executar qualquer trabalho ou serviço que produza ruído, nas proximidades de hospitais, escolas, asilos e residências:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "antes das 6 horas e depois das 22 horas."
+        },
+        {
+          "letra": "B",
+          "texto": "antes das 7 horas e depois das 20 horas."
+        },
+        {
+          "letra": "C",
+          "texto": "antes das 8 horas e depois das 18 horas."
+        },
+        {
+          "letra": "D",
+          "texto": "aos sábados, domingos e feriados."
+        },
+        {
+          "letra": "E",
+          "texto": "em qualquer horário, sem exceção."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 59 proíbe trabalho ou serviço ruidoso antes das 7 (sete) horas e depois das 20 (vinte) horas perto de hospitais, escolas, asilos e residências.",
+      "aula": {
+        "titulo": "Horários de silêncio",
+        "texto": "O **Código de Posturas** reúne as regras de convivência na cidade: limpeza, barulho, comércio, animais, publicidade e segurança. É a lei que o **fiscal de posturas** aplica no dia a dia, com base no **poder de polícia** do município (art. 1º).",
+        "exemplos": [
+          "A propaganda com alto-falantes segue outro horário (art. 60).",
+          "O horário de fechamento de bares e casas noturnas tem regra própria (art. 66)."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 59"
+    },
+    {
+      "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), a propaganda falada nas vias e logradouros públicos, com amplificadores de voz e alto-falantes, depende de licença e poderá ser feita diariamente no horário das:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7 às 22 horas."
+        },
+        {
+          "letra": "B",
+          "texto": "6 às 20 horas."
+        },
+        {
+          "letra": "C",
+          "texto": "9 às 17 horas."
+        },
+        {
+          "letra": "D",
+          "texto": "10 às 16 horas."
+        },
+        {
+          "letra": "E",
+          "texto": "8 às 18 horas."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 60 exige licença prévia e pagamento de taxa; o parágrafo único permite a exploração diariamente das 8 (oito) às 18 (dezoito) horas.",
+      "aula": {
+        "titulo": "Publicidade sonora",
+        "texto": "O **Código de Posturas** reúne as regras de convivência na cidade: limpeza, barulho, comércio, animais, publicidade e segurança. É a lei que o **fiscal de posturas** aplica no dia a dia, com base no **poder de polícia** do município (art. 1º).",
+        "exemplos": [
+          "Carro de som anunciando promoção precisa de licença.",
+          "A propaganda falada também aparece na seção dos meios de publicidade (art. 114, § 2º)."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 60"
+    },
+    {
+      "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), na localização de bares, bailões e casas noturnas, a administração deve implantar horário de fechamento, em dias de semana, à(s):",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1 hora, estendendo-se até as 3 horas em vésperas de feriado e fins de semana."
+        },
+        {
+          "letra": "B",
+          "texto": "meia-noite."
+        },
+        {
+          "letra": "C",
+          "texto": "22 horas."
+        },
+        {
+          "letra": "D",
+          "texto": "2 horas, estendendo-se até as 5 horas em fins de semana."
+        },
+        {
+          "letra": "E",
+          "texto": "4 horas, todos os dias."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 66 prevê fechamento de bares, bailões e casas noturnas à 01:00 hora em dias de semana, estendendo-se até as 03:00 horas em vésperas de feriado e fins de semana, seguindo sugestão da Secretaria de Segurança Pública.",
+      "aula": {
+        "titulo": "Diversões noturnas",
+        "texto": "O **Código de Posturas** reúne as regras de convivência na cidade: limpeza, barulho, comércio, animais, publicidade e segurança. É a lei que o **fiscal de posturas** aplica no dia a dia, com base no **poder de polícia** do município (art. 1º).",
+        "exemplos": [
+          "Nenhum divertimento público ocorre sem licença da Prefeitura (art. 63).",
+          "Circos e parques de diversões só abrem ao público após vistoria (art. 65, § 4º)."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 66"
+    },
+    {
+      "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), os anúncios luminosos serão colocados a uma altura mínima, em relação ao passeio, de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,80 m."
+        },
+        {
+          "letra": "B",
+          "texto": "2,20 m."
+        },
+        {
+          "letra": "C",
+          "texto": "2,50 m."
+        },
+        {
+          "letra": "D",
+          "texto": "4 m."
+        },
+        {
+          "letra": "E",
+          "texto": "3 m."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O parágrafo único do art. 117 manda colocar os anúncios luminosos a uma altura mínima de 3 m (três metros) do passeio; o pedido de licença deve indicar o sistema de iluminação.",
+      "aula": {
+        "titulo": "Anúncios e letreiros",
+        "texto": "O **Código de Posturas** reúne as regras de convivência na cidade: limpeza, barulho, comércio, animais, publicidade e segurança. É a lei que o **fiscal de posturas** aplica no dia a dia, com base no **poder de polícia** do município (art. 1º).",
+        "exemplos": [
+          "Não se permite anúncio que prejudique a paisagem ou ofenda a moral (art. 115).",
+          "O pedido de licença informa local, material, dimensões, texto e cores (art. 116)."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 117, parágrafo único"
+    },
+    {
+      "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), quanto às infrações da seção que trata das medidas referentes aos animais, é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "somente o fiscal concursado pode autuar o infrator."
+        },
+        {
+          "letra": "B",
+          "texto": "qualquer pessoa do povo poderá autuar os infratores, devendo o auto ser assinado por duas testemunhas e enviado à administração municipal."
+        },
+        {
+          "letra": "C",
+          "texto": "a autuação depende de ordem judicial."
+        },
+        {
+          "letra": "D",
+          "texto": "apenas a polícia militar pode lavrar o auto."
+        },
+        {
+          "letra": "E",
+          "texto": "não há previsão de multa para essas infrações."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O parágrafo único do art. 85 permite que qualquer pessoa do povo autue os infratores, com o auto assinado por duas testemunhas e enviado à administração municipal. O caput fixa multa entre 10 e 60 Unidades Fiscais do Município.",
+      "aula": {
+        "titulo": "Animais nas vias públicas",
+        "texto": "O **Código de Posturas** reúne as regras de convivência na cidade: limpeza, barulho, comércio, animais, publicidade e segurança. É a lei que o **fiscal de posturas** aplica no dia a dia, com base no **poder de polícia** do município (art. 1º).",
+        "exemplos": [
+          "É proibida a permanência de animais nas vias públicas (art. 77).",
+          "O animal recolhido deve ser retirado em 3 dias, com pagamento de multa e taxa (art. 79)."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 85, parágrafo único"
+    }
+  ]
+}
