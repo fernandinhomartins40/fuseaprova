@@ -1,0 +1,1149 @@
+{
+  "assunto": "palmital-lei-organica",
+  "nome": "Lei Orgânica do Município de Palmital",
+  "cargos": [
+    "305"
+  ],
+  "questoes": [
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, são Poderes do Município, independentes e harmônicos entre si:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o Legislativo e o Executivo."
+        },
+        {
+          "letra": "B",
+          "texto": "o Legislativo, o Executivo e o Judiciário."
+        },
+        {
+          "letra": "C",
+          "texto": "o Executivo e o Ministério Público."
+        },
+        {
+          "letra": "D",
+          "texto": "a Câmara, a Prefeitura e o Tribunal de Contas."
+        },
+        {
+          "letra": "E",
+          "texto": "o Executivo e o Conselho da Cidade."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 2º diz que são Poderes do Município, independentes e harmônicos entre si, o Legislativo e o Executivo; o § 2º veda a delegação recíproca de atribuições, salvo nos casos previstos. Município não tem Poder Judiciário próprio.",
+      "aula": {
+        "titulo": "Os Poderes no município",
+        "texto": "A União tem três Poderes. O **município** tem só dois: um que faz as leis e fiscaliza (a Câmara) e outro que administra (a Prefeitura). Os juízes que atuam na cidade pertencem ao Judiciário estadual.",
+        "exemplos": [
+          "O Tribunal de Contas do Estado auxilia a Câmara, mas não é Poder municipal.",
+          "O fórum da comarca é do Poder Judiciário do Paraná."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 2º"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, são símbolos do Município, expressões de sua cultura e de sua história:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o brasão, a bandeira e o hino."
+        },
+        {
+          "letra": "B",
+          "texto": "a bandeira e o selo."
+        },
+        {
+          "letra": "C",
+          "texto": "o hino, a medalha e o estandarte."
+        },
+        {
+          "letra": "D",
+          "texto": "o brasão e o selo oficial."
+        },
+        {
+          "letra": "E",
+          "texto": "a bandeira, o hino e as armas nacionais."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 5º diz que são símbolos do Município o brasão, a bandeira e o hino, expressões de sua cultura e de sua história.",
+      "aula": {
+        "titulo": "Símbolos municipais",
+        "texto": "Assim como o Brasil tem bandeira, hino, armas e selo, os municípios costumam ter seus **símbolos próprios**, previstos na Lei Orgânica e detalhados em lei específica.",
+        "exemplos": [
+          "Os símbolos nacionais estão no art. 13 da Constituição Federal.",
+          "Brasão é o desenho heráldico que representa a cidade."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 5º"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, os distritos poderão ser geridos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "por um administrador distrital, com a cooperação de um conselho distrital, na forma de lei complementar."
+        },
+        {
+          "letra": "B",
+          "texto": "por um vereador designado pela Câmara."
+        },
+        {
+          "letra": "C",
+          "texto": "por um subprefeito eleito diretamente."
+        },
+        {
+          "letra": "D",
+          "texto": "pelo Governo do Estado, mediante convênio."
+        },
+        {
+          "letra": "E",
+          "texto": "pelo juiz de paz da localidade."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O § 2º do art. 7º, na redação da Emenda 12/2023, diz que os distritos poderão ser geridos por um administrador distrital, com a cooperação de um conselho distrital, na forma de lei complementar. O caput passou a dizer que o Município \"poderá ser dividido\" em distritos.",
+      "aula": {
+        "titulo": "Distritos e descentralização",
+        "texto": "**Distrito** é uma divisão administrativa do município, criada para levar serviços para mais perto da população de áreas afastadas. A Lei Orgânica prevê uma forma de gestão local para eles.",
+        "exemplos": [
+          "Palmital já teve os distritos de Altamira e Laranjal, que viraram municípios.",
+          "Hoje o IBGE registra Palmital apenas com o distrito-sede."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 7º, § 2º (Emenda 12/2023)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, é vedado ao Município dar a próprios e logradouros públicos municipais:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "nome de datas históricas."
+        },
+        {
+          "letra": "B",
+          "texto": "nome de pessoas vivas."
+        },
+        {
+          "letra": "C",
+          "texto": "nome de santos."
+        },
+        {
+          "letra": "D",
+          "texto": "nome de rios e acidentes geográficos."
+        },
+        {
+          "letra": "E",
+          "texto": "nome de pioneiros falecidos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 12, inciso IV, veda dar a próprios e logradouros públicos municipais nome de pessoas vivas. A Emenda 12/2023 manteve a proibição e passou a vedar a alteração de denominação \"sem expressa previsão legal\".",
+      "aula": {
+        "titulo": "Vedações ao município",
+        "texto": "A Lei Orgânica lista o que o município **não pode** fazer: subvencionar igrejas, recusar fé a documentos públicos, cobrar tributo sem lei, entre outros. Algumas vedações protegem a impessoalidade da administração.",
+        "exemplos": [
+          "A Rua Maximiliano Vicentin homenageia um pioneiro de 1929.",
+          "A Rua XV de Novembro homenageia uma data histórica."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 12, IV"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, na hipótese de empate na eleição para ocupar a última vaga de vereador, será considerado eleito:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o candidato do partido mais votado."
+        },
+        {
+          "letra": "B",
+          "texto": "o candidato mais jovem."
+        },
+        {
+          "letra": "C",
+          "texto": "o candidato com maior escolaridade."
+        },
+        {
+          "letra": "D",
+          "texto": "o candidato mais idoso."
+        },
+        {
+          "letra": "E",
+          "texto": "o candidato sorteado pela Mesa."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O § 1º do art. 13, na redação da Emenda 12/2023, diz que, havendo empate na eleição para a última vaga, será considerado eleito o candidato mais idoso. O mesmo artigo fixa em 9 o número de vereadores.",
+      "aula": {
+        "titulo": "A Câmara Municipal na Lei Orgânica",
+        "texto": "A **Lei Orgânica** é a \"constituição\" do município. Ela organiza a Câmara (Poder Legislativo) e a Prefeitura (Poder Executivo), sempre respeitando a Constituição Federal e a do Paraná. A de Palmital é de 1990 e já recebeu 15 emendas; a **Emenda 12/2023** reescreveu boa parte do texto.",
+        "exemplos": [
+          "O critério da idade aparece também em outras regras de desempate da Câmara.",
+          "A Mesa tem regra própria de desempate na eleição da chapa."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 13, § 1º (Emenda 12/2023)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, a Câmara Municipal não gastará com folha de pagamento, incluído o gasto com o subsídio dos Vereadores, mais do que o seguinte percentual de sua receita:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "50%."
+        },
+        {
+          "letra": "B",
+          "texto": "54%."
+        },
+        {
+          "letra": "C",
+          "texto": "60%."
+        },
+        {
+          "letra": "D",
+          "texto": "70%."
+        },
+        {
+          "letra": "E",
+          "texto": "80%."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O § 1º do art. 14, na redação da Emenda 12/2023, limita a folha da Câmara a 70% de sua receita. O caput limita a despesa total do Legislativo a 8% da soma da receita tributária e das transferências constitucionais do exercício anterior.",
+      "aula": {
+        "titulo": "A Câmara Municipal na Lei Orgânica",
+        "texto": "A **Lei Orgânica** é a \"constituição\" do município. Ela organiza a Câmara (Poder Legislativo) e a Prefeitura (Poder Executivo), sempre respeitando a Constituição Federal e a do Paraná. A de Palmital é de 1990 e já recebeu 15 emendas; a **Emenda 12/2023** reescreveu boa parte do texto.",
+        "exemplos": [
+          "O limite de 8% vale para municípios com até 100 mil habitantes (CF, art. 29-A).",
+          "Descumprir o limite de folha é crime de responsabilidade do Presidente da Câmara."
+        ],
+        "macete": null,
+        "atencao": "Não confunda o limite da despesa total (8%) com o da folha."
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 14, § 1º (Emenda 12/2023)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, constitui crime de responsabilidade do Prefeito Municipal, em relação ao repasse de recursos à Câmara:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "enviar o repasse até o dia vinte de cada mês."
+        },
+        {
+          "letra": "B",
+          "texto": "publicar o valor do repasse no Portal da Transparência."
+        },
+        {
+          "letra": "C",
+          "texto": "enviar o repasse em parcela única no início do ano."
+        },
+        {
+          "letra": "D",
+          "texto": "consultar o Tribunal de Contas antes do repasse."
+        },
+        {
+          "letra": "E",
+          "texto": "não enviar o repasse até o dia vinte de cada mês."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O § 2º do art. 14 (Emenda 12/2023) diz que é crime de responsabilidade do Prefeito efetuar repasse acima do limite, não enviá-lo até o dia vinte de cada mês ou enviá-lo a menor em relação à proporção da lei orçamentária. O art. 101 também fixa a entrega até o dia vinte.",
+      "aula": {
+        "titulo": "A Câmara Municipal na Lei Orgânica",
+        "texto": "A **Lei Orgânica** é a \"constituição\" do município. Ela organiza a Câmara (Poder Legislativo) e a Prefeitura (Poder Executivo), sempre respeitando a Constituição Federal e a do Paraná. A de Palmital é de 1990 e já recebeu 15 emendas; a **Emenda 12/2023** reescreveu boa parte do texto.",
+        "exemplos": [
+          "O dinheiro da Câmara vem do orçamento do município, repassado pela Prefeitura (duodécimo).",
+          "A regra repete o art. 29-A, § 2º, da Constituição Federal."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 14, § 2º (Emenda 12/2023)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, compete à Câmara Municipal criar comissões especiais de inquérito sobre fato específico de sua competência, sempre que o requerer pelo menos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "um quinto dos Vereadores."
+        },
+        {
+          "letra": "B",
+          "texto": "um terço dos Vereadores."
+        },
+        {
+          "letra": "C",
+          "texto": "a maioria absoluta dos Vereadores."
+        },
+        {
+          "letra": "D",
+          "texto": "dois terços dos Vereadores."
+        },
+        {
+          "letra": "E",
+          "texto": "o Presidente da Câmara, sozinho."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 17, inciso IV, permite criar comissões especiais de inquérito sempre que o requerer pelo menos 1/3 (um terço) dos Vereadores. As conclusões são enviadas ao Ministério Público (art. 47, § 3º).",
+      "aula": {
+        "titulo": "A Câmara Municipal na Lei Orgânica",
+        "texto": "A **Lei Orgânica** é a \"constituição\" do município. Ela organiza a Câmara (Poder Legislativo) e a Prefeitura (Poder Executivo), sempre respeitando a Constituição Federal e a do Paraná. A de Palmital é de 1990 e já recebeu 15 emendas; a **Emenda 12/2023** reescreveu boa parte do texto.",
+        "exemplos": [
+          "A CPI investiga fato determinado, por prazo certo.",
+          "Na Constituição Federal, a CPI também é criada por um terço dos membros da Casa."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 17, IV"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, o Prefeito não poderá, sem licença da Câmara, ausentar-se do Município por período superior a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "cinco dias."
+        },
+        {
+          "letra": "B",
+          "texto": "dez dias."
+        },
+        {
+          "letra": "C",
+          "texto": "quinze dias."
+        },
+        {
+          "letra": "D",
+          "texto": "trinta dias."
+        },
+        {
+          "letra": "E",
+          "texto": "sessenta dias."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 81 (e o art. 17, IX) exige licença ou autorização da Câmara quando a ausência do Prefeito exceder quinze dias. Durante o recesso, a Comissão Representativa pode autorizar (art. 49, III).",
+      "aula": {
+        "titulo": "O Prefeito na Lei Orgânica",
+        "texto": "O **Poder Executivo** é exercido pelo Prefeito, auxiliado por secretários. A Lei Orgânica trata de eleição, posse, substituição, licenças, atribuições e responsabilidade do Prefeito, repetindo muitas regras da Constituição Federal (arts. 28 a 31).",
+        "exemplos": [
+          "O Prefeito também pode se licenciar por doença ou missão oficial.",
+          "Prefeito e Vice não podem fixar residência fora do Município."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), arts. 17, IX, e 81"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica de Palmital, com a redação da Emenda nº 14/2025, a concessão de Título Honorífico de cidadão benemérito e honorário, por iniciativa de qualquer vereador, depende de aprovação:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "por maioria simples dos presentes."
+        },
+        {
+          "letra": "B",
+          "texto": "pela maioria absoluta dos membros da Câmara."
+        },
+        {
+          "letra": "C",
+          "texto": "por 2/3 dos membros da Câmara."
+        },
+        {
+          "letra": "D",
+          "texto": "por unanimidade."
+        },
+        {
+          "letra": "E",
+          "texto": "do Prefeito, por decreto."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O inciso XXVII do art. 17, alterado pela Emenda 14/2025, exige aprovação por 2/3 dos membros da Câmara. A redação original de 1990 exigia maioria absoluta.",
+      "aula": {
+        "titulo": "A Câmara Municipal na Lei Orgânica",
+        "texto": "A **Lei Orgânica** é a \"constituição\" do município. Ela organiza a Câmara (Poder Legislativo) e a Prefeitura (Poder Executivo), sempre respeitando a Constituição Federal e a do Paraná. A de Palmital é de 1990 e já recebeu 15 emendas; a **Emenda 12/2023** reescreveu boa parte do texto.",
+        "exemplos": [
+          "Títulos de cidadania homenageiam quem prestou serviços ao Município.",
+          "Emendas à Lei Orgânica podem endurecer quóruns antigos."
+        ],
+        "macete": null,
+        "atencao": "A redação antiga (maioria absoluta) foi substituída."
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 17, XXVII (Emenda 14/2025)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, em relação ao domicílio dos Vereadores, é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "podem residir em qualquer município do Paraná."
+        },
+        {
+          "letra": "B",
+          "texto": "a Lei Orgânica não trata do assunto."
+        },
+        {
+          "letra": "C",
+          "texto": "devem residir na sede, sendo proibido morar na zona rural."
+        },
+        {
+          "letra": "D",
+          "texto": "só precisam residir no Município durante as sessões."
+        },
+        {
+          "letra": "E",
+          "texto": "deverão residir no Município."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O § 4º do art. 18, incluído pela Emenda 12/2023, diz que os vereadores deverão residir no Município. O texto original já previa a perda do mandato do vereador que não residir no Município (art. 20, VII).",
+      "aula": {
+        "titulo": "A Câmara Municipal na Lei Orgânica",
+        "texto": "A **Lei Orgânica** é a \"constituição\" do município. Ela organiza a Câmara (Poder Legislativo) e a Prefeitura (Poder Executivo), sempre respeitando a Constituição Federal e a do Paraná. A de Palmital é de 1990 e já recebeu 15 emendas; a **Emenda 12/2023** reescreveu boa parte do texto.",
+        "exemplos": [
+          "O Prefeito e o Vice também não podem fixar residência fora do Município (art. 81, § 4º).",
+          "Morar na zona rural do Município é morar no Município."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 18, § 4º (Emenda 12/2023)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, os Vereadores gozam de inviolabilidade por suas opiniões, palavras e votos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "em qualquer lugar do País, mesmo fora do mandato."
+        },
+        {
+          "letra": "B",
+          "texto": "apenas durante as sessões extraordinárias."
+        },
+        {
+          "letra": "C",
+          "texto": "somente dentro do plenário da Câmara."
+        },
+        {
+          "letra": "D",
+          "texto": "no exercício do mandato e na circunscrição do Município."
+        },
+        {
+          "letra": "E",
+          "texto": "apenas após autorização do Presidente da Câmara."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 18 garante a inviolabilidade por opiniões, palavras e votos no exercício do mandato e na circunscrição do Município, como prevê o art. 29, VIII, da Constituição Federal.",
+      "aula": {
+        "titulo": "A Câmara Municipal na Lei Orgânica",
+        "texto": "A **Lei Orgânica** é a \"constituição\" do município. Ela organiza a Câmara (Poder Legislativo) e a Prefeitura (Poder Executivo), sempre respeitando a Constituição Federal e a do Paraná. A de Palmital é de 1990 e já recebeu 15 emendas; a **Emenda 12/2023** reescreveu boa parte do texto.",
+        "exemplos": [
+          "Um vereador que critica a Prefeitura na tribuna está protegido.",
+          "A proteção tem limite territorial."
+        ],
+        "macete": "Opiniões, palavras e votos: protegidos no município.",
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 18"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, as contas municipais ficarão à disposição de qualquer contribuinte, inclusive no Portal da Transparência do Município e da Câmara:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "durante 60 dias, a partir de 15 de abril de cada exercício."
+        },
+        {
+          "letra": "B",
+          "texto": "durante 30 dias, a partir de 1º de março."
+        },
+        {
+          "letra": "C",
+          "texto": "durante 90 dias, a partir de 1º de janeiro."
+        },
+        {
+          "letra": "D",
+          "texto": "durante todo o ano, somente mediante requerimento."
+        },
+        {
+          "letra": "E",
+          "texto": "durante 15 dias, a partir do parecer do Tribunal de Contas."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 34, na redação da Emenda 12/2023, deixa as contas à disposição por 60 dias a partir de 15 de abril de cada exercício, na Câmara, no Portal da Transparência do Município e no da Câmara, podendo ser questionada sua legitimidade.",
+      "aula": {
+        "titulo": "A Câmara Municipal na Lei Orgânica",
+        "texto": "A **Lei Orgânica** é a \"constituição\" do município. Ela organiza a Câmara (Poder Legislativo) e a Prefeitura (Poder Executivo), sempre respeitando a Constituição Federal e a do Paraná. A de Palmital é de 1990 e já recebeu 15 emendas; a **Emenda 12/2023** reescreveu boa parte do texto.",
+        "exemplos": [
+          "Qualquer cidadão pode consultar as contas sem precisar de autorização.",
+          "A Constituição Federal (art. 31, § 3º) também prevê as contas à disposição por 60 dias."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 34 (Emenda 12/2023)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica de Palmital, com a redação da Emenda nº 15/2026, o mandato da Mesa da Câmara será de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1 ano, vedada a reeleição."
+        },
+        {
+          "letra": "B",
+          "texto": "2 anos, vedada a recondução para o mesmo cargo."
+        },
+        {
+          "letra": "C",
+          "texto": "2 anos, permitida apenas uma reeleição ou recondução sucessiva para o mesmo cargo, sem terceiro mandato consecutivo."
+        },
+        {
+          "letra": "D",
+          "texto": "4 anos, coincidente com a legislatura."
+        },
+        {
+          "letra": "E",
+          "texto": "2 anos, com reeleições ilimitadas."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O § 1º do art. 35, alterado pela Emenda 15/2026, fixa mandato de 2 anos e permite apenas uma reeleição ou recondução sucessiva para o mesmo cargo, sem terceiro mandato consecutivo. O texto de 1990 proibia a recondução na eleição seguinte.",
+      "aula": {
+        "titulo": "A Câmara Municipal na Lei Orgânica",
+        "texto": "A **Lei Orgânica** é a \"constituição\" do município. Ela organiza a Câmara (Poder Legislativo) e a Prefeitura (Poder Executivo), sempre respeitando a Constituição Federal e a do Paraná. A de Palmital é de 1990 e já recebeu 15 emendas; a **Emenda 12/2023** reescreveu boa parte do texto.",
+        "exemplos": [
+          "A Mesa é formada por Presidente, Vice-Presidente, 1º Secretário e 2º Secretário.",
+          "A eleição para o segundo biênio ocorre na última sessão ordinária do ano."
+        ],
+        "macete": null,
+        "atencao": "O texto antigo proibia a recondução; a emenda de 2026 passou a permitir uma."
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 35, § 1º (Emenda 15/2026)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica de Palmital, com a redação da Emenda nº 07/2021, a Câmara Municipal reunir-se-á anual e ordinariamente, na sede do Município, nos períodos de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15 de fevereiro a 30 de junho e de 1º de agosto a 15 de dezembro."
+        },
+        {
+          "letra": "B",
+          "texto": "2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro."
+        },
+        {
+          "letra": "C",
+          "texto": "1º de março a 30 de junho e de 1º de agosto a 30 de novembro."
+        },
+        {
+          "letra": "D",
+          "texto": "2 de janeiro a 30 de junho e de 1º de julho a 20 de dezembro."
+        },
+        {
+          "letra": "E",
+          "texto": "1º de fevereiro a 31 de julho e de 1º de setembro a 31 de dezembro."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A Emenda 07/2021, em vigor desde 1º/01/2022, deu ao art. 37 os períodos de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro, iguais aos do Congresso (CF, art. 57). O texto de 1990 previa 15/02 a 30/06 e 01/08 a 15/12.",
+      "aula": {
+        "titulo": "A Câmara Municipal na Lei Orgânica",
+        "texto": "A **Lei Orgânica** é a \"constituição\" do município. Ela organiza a Câmara (Poder Legislativo) e a Prefeitura (Poder Executivo), sempre respeitando a Constituição Federal e a do Paraná. A de Palmital é de 1990 e já recebeu 15 emendas; a **Emenda 12/2023** reescreveu boa parte do texto.",
+        "exemplos": [
+          "O Congresso Nacional se reúne nas mesmas datas.",
+          "A Emenda 12/2023 dividiu a sessão legislativa em dois períodos semestrais."
+        ],
+        "macete": null,
+        "atencao": "A primeira alternativa traz o texto antigo, de 1990."
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 37 (Emenda 07/2021)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, as sessões extraordinárias serão convocadas com antecedência de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "24 horas, sem possibilidade de redução."
+        },
+        {
+          "letra": "B",
+          "texto": "48 horas, apenas no recesso."
+        },
+        {
+          "letra": "C",
+          "texto": "5 dias úteis."
+        },
+        {
+          "letra": "D",
+          "texto": "10 dias, salvo urgência do Prefeito."
+        },
+        {
+          "letra": "E",
+          "texto": "2 dias, podendo o prazo ser reduzido se aprovado pela maioria absoluta dos vereadores."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O § 1º do art. 41, na redação da Emenda 12/2023, prevê antecedência de dois dias, podendo o prazo ser reduzido se aprovado pela maioria absoluta dos vereadores; nelas só se delibera sobre a matéria da convocação.",
+      "aula": {
+        "titulo": "A Câmara Municipal na Lei Orgânica",
+        "texto": "A **Lei Orgânica** é a \"constituição\" do município. Ela organiza a Câmara (Poder Legislativo) e a Prefeitura (Poder Executivo), sempre respeitando a Constituição Federal e a do Paraná. A de Palmital é de 1990 e já recebeu 15 emendas; a **Emenda 12/2023** reescreveu boa parte do texto.",
+        "exemplos": [
+          "A convocação extraordinária pode partir do Prefeito, do Presidente da Câmara ou da maioria absoluta dos vereadores.",
+          "A sessão extraordinária pode ocorrer em qualquer dia, inclusive domingos e feriados."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 41, § 1º (Emenda 12/2023)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, sobre a forma de levar ao conhecimento dos Vereadores a convocação de sessão extraordinária, é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "só vale a comunicação pessoal e escrita, entregue em mãos."
+        },
+        {
+          "letra": "B",
+          "texto": "é proibida a publicação no Diário Oficial Eletrônico."
+        },
+        {
+          "letra": "C",
+          "texto": "a comunicação em plenário não tem nenhum efeito."
+        },
+        {
+          "letra": "D",
+          "texto": "a citação por e-mail e WhatsApp terá a mesma validade da citação pessoal."
+        },
+        {
+          "letra": "E",
+          "texto": "cabe à Prefeitura manter atualizados os telefones dos vereadores."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O § 2º do art. 41 (Emenda 12/2023) prevê edital, Diário Oficial Eletrônico, comunicação em plenário com eficácia de citação, e diz que a citação por e-mail e WhatsApp tem a mesma validade da pessoal. Manter e-mail e telefone atualizados é dever do próprio vereador.",
+      "aula": {
+        "titulo": "A Câmara Municipal na Lei Orgânica",
+        "texto": "A **Lei Orgânica** é a \"constituição\" do município. Ela organiza a Câmara (Poder Legislativo) e a Prefeitura (Poder Executivo), sempre respeitando a Constituição Federal e a do Paraná. A de Palmital é de 1990 e já recebeu 15 emendas; a **Emenda 12/2023** reescreveu boa parte do texto.",
+        "exemplos": [
+          "Leis recentes passaram a aceitar comunicações eletrônicas.",
+          "O vereador deve avisar a Câmara quando mudar de telefone."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 41, § 2º (Emenda 12/2023)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, a Lei Orgânica poderá ser emendada mediante proposta:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas do Prefeito Municipal."
+        },
+        {
+          "letra": "B",
+          "texto": "de qualquer cidadão, individualmente."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas da Mesa da Câmara."
+        },
+        {
+          "letra": "D",
+          "texto": "da maioria absoluta dos Vereadores ou do Governador do Estado."
+        },
+        {
+          "letra": "E",
+          "texto": "de um terço, no mínimo, dos Vereadores; do Prefeito Municipal; ou de iniciativa popular, quando solicitado por cinco por cento do eleitorado do Município."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 51 admite proposta de emenda de um terço, no mínimo, dos Vereadores; do Prefeito; ou de iniciativa popular de 5% do eleitorado. A Lei Orgânica não pode ser emendada na vigência de intervenção estadual, estado de defesa ou estado de sítio (§ 1º).",
+      "aula": {
+        "titulo": "A Câmara Municipal na Lei Orgânica",
+        "texto": "A **Lei Orgânica** é a \"constituição\" do município. Ela organiza a Câmara (Poder Legislativo) e a Prefeitura (Poder Executivo), sempre respeitando a Constituição Federal e a do Paraná. A de Palmital é de 1990 e já recebeu 15 emendas; a **Emenda 12/2023** reescreveu boa parte do texto.",
+        "exemplos": [
+          "A emenda é promulgada pela Mesa da Câmara, com número de ordem.",
+          "Proposta rejeitada não volta na mesma sessão legislativa."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 51"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, a proposta de Emenda à Lei Orgânica será discutida e votada em dois turnos, considerando-se aprovada quando obtiver, em ambos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "maioria simples, com interstício de 24 horas."
+        },
+        {
+          "letra": "B",
+          "texto": "maioria absoluta, com interstício de 5 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "3/5 dos votos, com interstício de 10 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "2/3 dos votos dos membros da Câmara, com interstício mínimo de 10 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "unanimidade, sem interstício."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O § 2º do art. 51, na redação da Emenda 12/2023, exige dois turnos, 2/3 dos votos dos membros da Câmara em ambos e interstício mínimo de 10 dias. A Constituição Federal (art. 29) também exige 2/3 e dois turnos, com interstício de dez dias.",
+      "aula": {
+        "titulo": "A Câmara Municipal na Lei Orgânica",
+        "texto": "A **Lei Orgânica** é a \"constituição\" do município. Ela organiza a Câmara (Poder Legislativo) e a Prefeitura (Poder Executivo), sempre respeitando a Constituição Federal e a do Paraná. A de Palmital é de 1990 e já recebeu 15 emendas; a **Emenda 12/2023** reescreveu boa parte do texto.",
+        "exemplos": [
+          "Projetos de lei comuns têm quórum menor.",
+          "Interstício é o intervalo entre os dois turnos."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 51, § 2º (Emenda 12/2023)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, o Prefeito poderá solicitar urgência para aprovação de projetos de sua iniciativa, desde que justifique a necessidade. NÃO serão admitidos em regime de urgência projetos que tratem de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "matéria orçamentária."
+        },
+        {
+          "letra": "B",
+          "texto": "denominação de ruas."
+        },
+        {
+          "letra": "C",
+          "texto": "criação de cargos."
+        },
+        {
+          "letra": "D",
+          "texto": "convênios com o Estado."
+        },
+        {
+          "letra": "E",
+          "texto": "concessão de serviços públicos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O § 3º do art. 54, incluído pela Emenda 12/2023, proíbe o regime de urgência para projetos que tratem de matéria orçamentária.",
+      "aula": {
+        "titulo": "O Prefeito na Lei Orgânica",
+        "texto": "O **Poder Executivo** é exercido pelo Prefeito, auxiliado por secretários. A Lei Orgânica trata de eleição, posse, substituição, licenças, atribuições e responsabilidade do Prefeito, repetindo muitas regras da Constituição Federal (arts. 28 a 31).",
+        "exemplos": [
+          "O regime de urgência obriga a Câmara a votar em prazo curto.",
+          "O PPA, a LDO e a LOA são leis orçamentárias."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 54, § 3º (Emenda 12/2023)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, recebido o projeto de lei aprovado pela Câmara, se o Prefeito não se manifestar no prazo de quinze dias úteis, o seu silêncio importará em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "veto total."
+        },
+        {
+          "letra": "B",
+          "texto": "veto parcial."
+        },
+        {
+          "letra": "C",
+          "texto": "arquivamento do projeto."
+        },
+        {
+          "letra": "D",
+          "texto": "sanção."
+        },
+        {
+          "letra": "E",
+          "texto": "devolução à Câmara para novo turno."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 55 dá ao Prefeito quinze dias úteis para sancionar ou vetar; decorrido o prazo, o silêncio do Prefeito importa em sanção (sanção tácita). O veto deve ser comunicado ao Presidente da Câmara em 48 horas.",
+      "aula": {
+        "titulo": "O Prefeito na Lei Orgânica",
+        "texto": "O **Poder Executivo** é exercido pelo Prefeito, auxiliado por secretários. A Lei Orgânica trata de eleição, posse, substituição, licenças, atribuições e responsabilidade do Prefeito, repetindo muitas regras da Constituição Federal (arts. 28 a 31).",
+        "exemplos": [
+          "O veto parcial abrange texto inteiro de artigo, parágrafo, inciso ou alínea.",
+          "Lei com sanção tácita não promulgada pelo Prefeito é promulgada pelo Presidente da Câmara."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 55"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, são objeto de lei complementar as seguintes matérias, EXCETO:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Código Tributário Municipal."
+        },
+        {
+          "letra": "B",
+          "texto": "Código de Obras ou de Edificações."
+        },
+        {
+          "letra": "C",
+          "texto": "Plano Diretor."
+        },
+        {
+          "letra": "D",
+          "texto": "Regime Jurídico e Previdenciário dos Servidores."
+        },
+        {
+          "letra": "E",
+          "texto": "denominação de ruas e praças."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 58 lista como objeto de lei complementar: Código Tributário, Código de Obras, Código de Posturas, Código de Zoneamento, Código de Parcelamento do Solo Urbano, Plano Diretor e Regime Jurídico (e Previdenciário, pela Emenda 12/2023) dos Servidores. Leis complementares exigem maioria absoluta.",
+      "aula": {
+        "titulo": "A Câmara Municipal na Lei Orgânica",
+        "texto": "A **Lei Orgânica** é a \"constituição\" do município. Ela organiza a Câmara (Poder Legislativo) e a Prefeitura (Poder Executivo), sempre respeitando a Constituição Federal e a do Paraná. A de Palmital é de 1990 e já recebeu 15 emendas; a **Emenda 12/2023** reescreveu boa parte do texto.",
+        "exemplos": [
+          "Por isso o Código de Obras de 2023 é a Lei Complementar 09/2023.",
+          "O Plano Diretor de 2023 é a Lei Complementar 04/2023."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 58 (Emenda 12/2023)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica de Palmital, com a redação da Emenda nº 011 (05/02/2024), recebido o parecer prévio do Tribunal de Contas sobre as contas do Município, a Câmara julgará as contas no prazo máximo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "30 dias."
+        },
+        {
+          "letra": "B",
+          "texto": "60 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "90 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "120 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "180 dias."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A Emenda nº 011, de 05/02/2024, deu ao § 4º do art. 69 o prazo máximo de 180 (cento e oitenta) dias. O texto original previa noventa dias. O parecer prévio só deixa de prevalecer por decisão de dois terços dos Vereadores (§ 3º).",
+      "aula": {
+        "titulo": "A Câmara Municipal na Lei Orgânica",
+        "texto": "A **Lei Orgânica** é a \"constituição\" do município. Ela organiza a Câmara (Poder Legislativo) e a Prefeitura (Poder Executivo), sempre respeitando a Constituição Federal e a do Paraná. A de Palmital é de 1990 e já recebeu 15 emendas; a **Emenda 12/2023** reescreveu boa parte do texto.",
+        "exemplos": [
+          "O controle externo da Câmara tem auxílio do Tribunal de Contas do Estado.",
+          "O parecer prévio é uma opinião técnica; quem julga as contas do Prefeito é a Câmara."
+        ],
+        "macete": null,
+        "atencao": "O prazo antigo, de 90 dias, foi alterado."
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 69, § 4º (Emenda nº 011, de 05/02/2024)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, o Prefeito e o Vice-Prefeito serão eleitos para mandato de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "quatro anos, podendo ser reeleitos para mandato de igual período."
+        },
+        {
+          "letra": "B",
+          "texto": "quatro anos, vedada a reeleição."
+        },
+        {
+          "letra": "C",
+          "texto": "cinco anos, vedada a reeleição."
+        },
+        {
+          "letra": "D",
+          "texto": "dois anos, permitida uma reeleição."
+        },
+        {
+          "letra": "E",
+          "texto": "seis anos, coincidindo com o mandato dos senadores."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 74, na redação da Emenda 12/2023, fixa mandato de quatro anos, em pleito direto e simultâneo em todo o País, podendo haver reeleição para mandato de igual período (CF, art. 14, § 5º). A posse é em 1º de janeiro do ano seguinte à eleição (art. 75).",
+      "aula": {
+        "titulo": "O Prefeito na Lei Orgânica",
+        "texto": "O **Poder Executivo** é exercido pelo Prefeito, auxiliado por secretários. A Lei Orgânica trata de eleição, posse, substituição, licenças, atribuições e responsabilidade do Prefeito, repetindo muitas regras da Constituição Federal (arts. 28 a 31).",
+        "exemplos": [
+          "A eleição do Prefeito importa a do Vice registrado com ele.",
+          "Se o eleito não assumir em dez dias da data da posse, sem motivo de força maior, o cargo é declarado vago."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), arts. 74 (Emenda 12/2023) e 75"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, vagando os cargos de Prefeito e Vice-Prefeito, far-se-á eleição noventa dias depois de aberta a última vaga. Ocorrendo a vacância no último ano do mandato, a eleição para ambos os cargos será feita:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pelo povo, em 60 dias."
+        },
+        {
+          "letra": "B",
+          "texto": "pela Câmara, trinta dias depois da última vaga."
+        },
+        {
+          "letra": "C",
+          "texto": "pelo Governador do Estado, por nomeação."
+        },
+        {
+          "letra": "D",
+          "texto": "pelo Tribunal Regional Eleitoral, em 15 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "não haverá eleição; assume o Presidente da Câmara até o fim do mandato."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 79 prevê eleição noventa dias depois da última vaga; no último ano de mandato, a eleição é feita pela Câmara, trinta dias depois da última vaga. Os eleitos completam o mandato dos antecessores (§ 2º). Enquanto isso, o Presidente da Câmara assume a chefia do Executivo (art. 78).",
+      "aula": {
+        "titulo": "O Prefeito na Lei Orgânica",
+        "texto": "O **Poder Executivo** é exercido pelo Prefeito, auxiliado por secretários. A Lei Orgânica trata de eleição, posse, substituição, licenças, atribuições e responsabilidade do Prefeito, repetindo muitas regras da Constituição Federal (arts. 28 a 31).",
+        "exemplos": [
+          "Em caso de impedimento do Prefeito, quem o substitui primeiro é o Vice.",
+          "A recusa do Presidente da Câmara em assumir implica a perda do cargo na Mesa."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), arts. 78 e 79"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, o Prefeito será julgado, nos crimes comuns da competência da Justiça Estadual, incluídos os crimes dolosos contra a vida, pelo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Juiz da comarca."
+        },
+        {
+          "letra": "B",
+          "texto": "Tribunal do Júri."
+        },
+        {
+          "letra": "C",
+          "texto": "Tribunal de Justiça do Estado do Paraná."
+        },
+        {
+          "letra": "D",
+          "texto": "Superior Tribunal de Justiça."
+        },
+        {
+          "letra": "E",
+          "texto": "Câmara Municipal."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 85, na redação da Emenda 12/2023, diz que o Prefeito será julgado pelo Tribunal de Justiça do Estado do Paraná nos crimes comuns da competência da Justiça Estadual, incluídos os crimes dolosos contra a vida, em linha com o art. 29, X, da Constituição Federal.",
+      "aula": {
+        "titulo": "O Prefeito na Lei Orgânica",
+        "texto": "O **Poder Executivo** é exercido pelo Prefeito, auxiliado por secretários. A Lei Orgânica trata de eleição, posse, substituição, licenças, atribuições e responsabilidade do Prefeito, repetindo muitas regras da Constituição Federal (arts. 28 a 31).",
+        "exemplos": [
+          "Infrações político-administrativas do Prefeito são julgadas pela Câmara.",
+          "Esse \"foro\" é chamado de prerrogativa de função."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 85 (Emenda 12/2023)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, os Secretários do Município serão escolhidos pelo Prefeito dentre brasileiros, no exercício de seus direitos políticos, maiores de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dezoito anos."
+        },
+        {
+          "letra": "B",
+          "texto": "vinte e um anos."
+        },
+        {
+          "letra": "C",
+          "texto": "vinte e cinco anos."
+        },
+        {
+          "letra": "D",
+          "texto": "trinta anos."
+        },
+        {
+          "letra": "E",
+          "texto": "trinta e cinco anos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O § 5º do art. 86, incluído pela Emenda 12/2023, exige que os Secretários sejam brasileiros maiores de vinte e um anos, no exercício dos direitos políticos. Eles devem declarar bens na posse e na exoneração (§ 4º) e respondem solidariamente pelos atos que assinarem (§ 3º).",
+      "aula": {
+        "titulo": "O Prefeito na Lei Orgânica",
+        "texto": "O **Poder Executivo** é exercido pelo Prefeito, auxiliado por secretários. A Lei Orgânica trata de eleição, posse, substituição, licenças, atribuições e responsabilidade do Prefeito, repetindo muitas regras da Constituição Federal (arts. 28 a 31).",
+        "exemplos": [
+          "Para vereador, a idade mínima citada pela Lei Orgânica é 18 anos.",
+          "A idade mínima para Prefeito, na Constituição Federal, é outra regra (art. 14, § 3º)."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 86, § 5º (Emenda 12/2023)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, o montante das despesas do Município em ações e serviços públicos de saúde não será inferior ao seguinte percentual das receitas de impostos e transferências constitucionais:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10%."
+        },
+        {
+          "letra": "B",
+          "texto": "12%."
+        },
+        {
+          "letra": "C",
+          "texto": "15%."
+        },
+        {
+          "letra": "D",
+          "texto": "18%."
+        },
+        {
+          "letra": "E",
+          "texto": "25%."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O § 2º do art. 132-B, incluído pela Emenda 12/2023, fixa o mínimo de quinze por cento (15%), como a Lei Complementar federal 141/2012 exige dos municípios. Os recursos formam o Fundo Municipal de Saúde (§ 1º).",
+      "aula": {
+        "titulo": "Mínimos constitucionais",
+        "texto": "A Constituição obriga os municípios a aplicar **percentuais mínimos** da receita de impostos em duas áreas: educação e saúde. Os números são diferentes para cada área.",
+        "exemplos": [
+          "O Estado tem mínimo de 12% em saúde.",
+          "Em educação, os municípios aplicam no mínimo 25% (CF, art. 212)."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 132-B, § 2º (Emenda 12/2023)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica de Palmital, com a redação das Emendas nº 09/2023 e nº 12/2023, o Regime Próprio de Previdência Social dos Servidores do Município é gerido pelo(a):",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "INSS."
+        },
+        {
+          "letra": "B",
+          "texto": "PALMITALPREV."
+        },
+        {
+          "letra": "C",
+          "texto": "Paranaprevidência."
+        },
+        {
+          "letra": "D",
+          "texto": "Secretaria Municipal de Administração."
+        },
+        {
+          "letra": "E",
+          "texto": "Câmara Municipal."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 170-A, incluído pelas Emendas 09/2023 e 12/2023, diz que o Regime Próprio de Previdência dos Servidores será gerido pela PALMITALPREV, regulamentada por lei específica. A aposentadoria voluntária exige 62 anos (mulher) ou 65 (homem) e 25 anos de contribuição, com 10 anos de serviço público e 5 no cargo.",
+      "aula": {
+        "titulo": "Regime próprio de previdência",
+        "texto": "Servidores **efetivos** podem ter um regime de previdência do próprio município, diferente do INSS. Ele é gerido por uma entidade local e segue as regras da Constituição (art. 40) e da reforma da previdência.",
+        "exemplos": [
+          "Servidores de cargos em comissão sem vínculo ficam no INSS.",
+          "A reforma municipal de previdência de Palmital é a Lei 1.211/2022."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 170-A (Emendas 09/2023 e 12/2023)"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, é assegurada a obtenção de certidões em repartições públicas municipais, para defesa de direitos e esclarecimento de situações de interesse pessoal, no prazo máximo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5 dias úteis."
+        },
+        {
+          "letra": "B",
+          "texto": "10 dias corridos."
+        },
+        {
+          "letra": "C",
+          "texto": "15 dias úteis."
+        },
+        {
+          "letra": "D",
+          "texto": "30 dias corridos."
+        },
+        {
+          "letra": "E",
+          "texto": "60 dias corridos."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O inciso II do art. 177, na redação da Emenda 12/2023, garante certidões em repartições públicas municipais no prazo máximo de quinze dias úteis.",
+      "aula": {
+        "titulo": "Direito de certidão",
+        "texto": "A Constituição garante a todos obter **certidões** em repartições públicas para defender direitos e esclarecer situações pessoais (art. 5º, XXXIV). A Lei Orgânica fixa um prazo local para a Prefeitura entregar.",
+        "exemplos": [
+          "Uma certidão de tempo de serviço para aposentadoria.",
+          "Uma certidão negativa de débitos do imóvel, exigida no Código de Obras."
+        ],
+        "macete": null,
+        "atencao": "O prazo é contado em dias úteis."
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 177, II (Emenda 12/2023)"
+    }
+  ]
+}
