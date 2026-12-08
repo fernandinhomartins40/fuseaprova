@@ -540,3 +540,279 @@ Administração, orçamento, contabilidade pública, tributário, LRF, licitaç�
 
 > Questões-alvo: 2072a671-bc80-5971-ae4d-26b7030fdcfa, 34617d52-55f5-560f-be3c-c568cbac1aaf, 70294034-abe4-56cc-8846-b2aef3301dcc
 > Fonte: Lei 8.159/1991, arts. 1º e 2º (planalto.gov.br/ccivil_03/leis/l8159.htm); funções conforme a doutrina arquivística.
+
+---
+
+## VA-421 · Correspondência comercial
+`correspondencia-comercial-caracteristicas` · Redação oficial · 10 questões · lote 0
+
+1. **ideia**
+   - "Correspondência é toda comunicação escrita mandada a alguém: carta, bilhete, circular, requerimento."
+   - "A carta comercial é a das empresas. Ela serve para iniciar, manter ou encerrar negócios entre indústria, comércio e clientes."
+   - _tela:_ **cartões**: envelope abrindo e soltando bilhete, carta, circular e requerimento. Fala 2: **linha do tempo** de um negócio com três marcos: iniciar, manter, encerrar.
+2. **linguagem**
+   - "A linguagem é formal, clara, objetiva e impessoal, com a gramática correta. Nada de gíria, de floreio ou de opinião pessoal."
+   - "Ela vai em papel timbrado e é escrita para ser entendida numa leitura só."
+   - _tela:_ **tabela comparativa** que se monta: "cabe" (clara, objetiva, formal, impessoal) × "não cabe" (gíria, floreio, subjetividade, falta de clareza). Fala 2: folha com o timbre da empresa no topo.
+3. **partes**
+   - "As partes, de cima para baixo: timbre, número, local e data, destinatário, assunto, vocativo, texto, fecho, assinatura e, se houver, anexos."
+   - _tela:_ **fluxograma** vertical: uma carta modelo em que cada parte acende no lugar certo da folha enquanto é falada.
+4. **comparacao**
+   - "E a diferença para a redação oficial? A oficial é do poder público e segue o Manual da Presidência. A comercial é das empresas, mas pede as mesmas virtudes: clareza, objetividade e formalidade."
+   - _tela:_ **tabela comparativa**: "oficial" (órgão público, padrão ofício) × "comercial" (empresas, papel timbrado), com uma faixa comum embaixo: "clareza · objetividade · formalidade".
+5. **relampago**
+   - "Pergunta-relâmpago: uma carta comercial pode ser subjetiva e informal? Não. Quando a frase diz isso, é ela que está errada."
+   - _tela:_ **pergunta-relâmpago** com o contador de três segundos.
+
+**Resumo:** "Carta comercial: iniciar, manter, encerrar negócios" · "Formal, clara, objetiva, impessoal" · "Papel timbrado e partes fixas".
+
+> Questões-alvo: 216b58d6-a7d7-5d07-be33-dbb25dfa187a, 2aaece0b-8ab8-593c-a3eb-e0c0146d3177, 5831f152-3e7e-56e2-bdb1-b7912ae7d0d2, ae767a41-afc0-5dd3-a9e2-a03c2852e92f
+> Fonte: conteúdo de técnicas de redação comercial, sem norma legal; comparação com o Manual de Redação da Presidência da República, 3ª ed.
+
+---
+
+## VA-422 · Como o ato administrativo se extingue
+`extincao-atos-administrativos` · Atos administrativos · 10 questões · lote 0
+
+1. **natural**
+   - "O jeito mais simples de um ato acabar é cumprir o que tinha de fazer. Uma licença para um evento acaba quando o evento termina. É a extinção natural."
+   - _tela:_ **linha do tempo** curta: ato nasce → produz efeitos → fim natural, com um relógio de areia esvaziando.
+2. **anulacao-revogacao**
+   - "Agora as duas mais cobradas. Anulação: o ato era ilegal. Pode ser feita pela própria Administração ou pelo Judiciário, e volta no tempo, até o nascimento do ato. Efeito ex tunc."
+   - "Revogação: o ato era legal, mas deixou de ser conveniente e oportuno. É questão de mérito, por isso só a Administração revoga. E vale daqui para a frente. Efeito ex nunc."
+   - _tela:_ **tabela comparativa** que se monta: linhas "motivo", "quem faz", "efeito". Coluna "anulação" na fala 1 (ilegal, Administração ou Judiciário, seta para trás ex tunc); coluna "revogação" na fala 2 (inconveniente, só Administração, seta para a frente ex nunc).
+3. **macete**
+   - "Macete: ex tunc, o tempo volta, com T de trás. Ex nunc, nunca para trás."
+   - _tela:_ **cartões**: duas setas grandes, uma para trás com "tunc · trás", outra para a frente com "nunc · nunca para trás".
+4. **outras**
+   - "Há mais três. Cassação: o beneficiário descumpre as condições, como a licença de quem desrespeita as regras. Caducidade: uma lei nova torna o ato incompatível. E contraposição: um ato novo, de efeito oposto, derruba o anterior."
+   - _tela:_ **classificação em caixas**: três caixas, cada uma com um ícone: cassação (pessoa descumprindo), caducidade (livro de lei novo), contraposição (dois atos se chocando).
+5. **prazo**
+   - "Na esfera federal, a Administração tem cinco anos para anular ato que beneficia alguém de boa-fé."
+   - _tela:_ **cartão de lei**: "Lei 9.784/1999, art. 54" com "cinco anos" e "boa-fé" destacados.
+
+**Resumo:** "Anulação: ilegal, volta no tempo" · "Revogação: inconveniente, daqui para a frente" · "Cassação: o beneficiário descumpriu".
+
+> Questões-alvo: cb34ea8c-f480-5a71-9c30-1c4e0e71f48d, e6be1d17-e7ec-5b44-991f-05ef8d7cf4bc, 08d7baac-bfc2-513c-be42-302b8c083b31, 14cb249a-78dd-5a42-ad60-bab7e1f6deef
+> Fonte: Lei 9.784/1999, arts. 53 e 54 (planalto.gov.br/ccivil_03/leis/l9784.htm); Súmula 473 do STF; doutrina (Celso Antônio Bandeira de Mello, Di Pietro).
+
+---
+
+## VA-423 · Estabilidade do servidor público
+`servidores-publicos-estabilidade-estatuto` · Servidores públicos · 10 questões · lote 0
+
+1. **regimes**
+   - "Primeiro, quem é quem. O servidor estatutário ocupa cargo público e segue um estatuto, que é uma lei. O empregado público também entra por concurso, mas segue a CLT."
+   - "O estatuto pode ser mudado por lei, sem pedir licença ao servidor, desde que respeite o direito adquirido."
+   - _tela:_ **tabela comparativa** que se monta: "estatutário" (cargo, estatuto, lei) × "empregado público" (emprego, CLT, contrato). Fala 2: o livro do estatuto ganha uma página nova, com um escudo "direito adquirido".
+2. **estabilidade**
+   - "A estabilidade vem depois de três anos de efetivo exercício, para quem foi nomeado em cargo efetivo por concurso."
+   - "E tem uma condição: passar na avaliação especial de desempenho, feita por uma comissão."
+   - _tela:_ **linha do tempo** de três anos com o marco "estável"; na fala 2, uma prancheta de avaliação aparece no fim da linha como um portão.
+3. **perda**
+   - "Estável não quer dizer intocável. O servidor estável perde o cargo por sentença judicial transitada em julgado, por processo administrativo com ampla defesa, ou por avaliação periódica de desempenho insuficiente."
+   - "E existe ainda um caso extremo: quando a despesa com pessoal passa do limite e outras medidas não bastam."
+   - _tela:_ **classificação em caixas**: quatro caixas que entram uma a uma: sentença, processo administrativo, avaliação periódica e, na fala 2, excesso de despesa com pessoal.
+4. **disponibilidade**
+   - "Se o cargo for extinto, o estável não é demitido. Ele fica em disponibilidade, com remuneração proporcional ao tempo de serviço, até ser aproveitado em outro cargo."
+   - _tela:_ **fluxograma**: cargo extinto → disponibilidade (salário proporcional) → aproveitamento.
+
+**Resumo:** "Estabilidade: três anos e avaliação" · "Estável perde o cargo nos casos da Constituição" · "Cargo extinto: disponibilidade".
+
+> Questões-alvo: 43f2571d-80b6-5ff1-adc4-18215c6994f8, c6141b01-a3f4-5c63-b900-8df378130041
+> Fonte: Constituição Federal, art. 41 e art. 169, § 4º: planalto.gov.br/ccivil_03/constituicao/constituicao.htm
+> Duas questões do tema (b90d9186…, 97959ef2…) são sobre o estatuto de outro município; o vídeo fica só na regra constitucional, que vale para todos.
+
+---
+
+## VA-424 · O que cada operação faz com o Ativo e o Passivo
+`pagamento-parcela-efeito-ativo-passivo` · Contabilidade pública · 12 questões · lote 0
+
+1. **regra**
+   - "Todo lançamento tem dois lados. Para saber o efeito, pergunte: o que entrou e o que saiu?"
+   - "Lembre: Ativo é o que a entidade tem. Passivo é o que ela deve."
+   - _tela:_ **tabela comparativa** em T: lado do débito e lado do crédito. Fala 2: duas pilhas, Ativo e Passivo, lado a lado.
+2. **pagar**
+   - "Pagar uma dívida que já estava registrada: sai dinheiro do banco, e o Ativo diminui. A dívida some, e o Passivo diminui junto. O patrimônio líquido não muda."
+   - "Exemplo: pagar cem de salário do mês passado. Ativo menos cem, Passivo menos cem."
+   - _tela:_ **contador e percentuais**: as duas pilhas descem juntas 100; um selo "PL igual" aparece entre elas.
+3. **receber**
+   - "Receber um valor que já estava registrado como a receber: entra dinheiro no banco e sai o direito a receber. Os dois são Ativo, então o total do Ativo fica igual."
+   - _tela:_ **fluxograma** dentro da pilha do Ativo: "a receber" → "banco", total parado.
+4. **registrar**
+   - "Registrar um serviço que será pago depois: nasce uma dívida, o Passivo aumenta, e a despesa reduz o resultado."
+   - "Se parte do valor for retida para pagar tributo, essa parte também vira Passivo, porque a entidade deve repassar ao governo."
+   - _tela:_ **contador**: a pilha do Passivo sobe; na fala 2 ela se divide em duas cores, "fornecedor" e "tributo retido a recolher".
+5. **juros**
+   - "E juros de uma dívida que ainda vão correr? No começo, ficam numa conta que reduz o Passivo, os juros a apropriar. Eles viram despesa mês a mês."
+   - _tela:_ **cartões**: Passivo com uma faixa "(−) juros a apropriar" que vai encolhendo a cada mês.
+
+**Resumo:** "Pagar dívida: Ativo e Passivo caem juntos" · "Receber o que já era seu: Ativo igual" · "Tributo retido é Passivo".
+
+> Questões-alvo: 00f39a90-9855-5b55-b8a3-f20f3f946488, 05074aef-b28c-5d24-bd99-8f39cf9b697b, 0cd2bac4-c27e-5049-a8e6-c4fbb1528870, 99c8ddc7-d485-5812-88f7-ba39f058a3c3
+> Fonte: MCASP (Manual de Contabilidade Aplicada ao Setor Público, STN, edição vigente), Parte II, procedimentos contábeis patrimoniais: tesourotransparente.gov.br (publicação MCASP).
+> ⚖️ Conferir a edição do MCASP vigente antes de gravar.
+
+---
+
+## VA-425 · Lei de Responsabilidade Fiscal: o básico
+`lei-responsabilidade-fiscal` · Lei de Responsabilidade Fiscal · 12 questões · lote 0
+
+1. **ideia**
+   - "A Lei de Responsabilidade Fiscal, a Lei Complementar cento e um, de dois mil, cuida do dinheiro público. A base é a ação planejada e transparente, para prevenir riscos e corrigir desvios."
+   - _tela:_ **cartão de lei**: "LC 101/2000, art. 1º, § 1º" com "planejada" e "transparente" destacadas.
+2. **rcl**
+   - "Quase todo limite da lei é medido sobre a receita corrente líquida, a RCL."
+   - "É a soma das receitas correntes, como tributos, receita patrimonial e transferências, menos algumas deduções. Uma delas é a contribuição dos servidores para a própria previdência."
+   - _tela:_ **fluxograma** em funil: as receitas correntes entram em cima; na fala 2, a contribuição previdenciária dos servidores sai pela lateral; embaixo sai "RCL".
+3. **pessoal**
+   - "No município, a despesa com pessoal pode chegar a sessenta por cento da RCL: cinquenta e quatro para o Executivo e seis para o Legislativo."
+   - _tela:_ **contador e percentuais**: barra que enche até 60%, depois se divide em 54% (Prefeitura) e 6% (Câmara).
+4. **alertas**
+   - "Antes do teto há dois sinais. Aos noventa por cento do limite, o Tribunal de Contas emite um alerta. Aos noventa e cinco, é o limite prudencial, e o ente fica proibido de dar aumento, criar cargo e contratar, com poucas exceções."
+   - "Se passar do limite, o excesso tem de ser eliminado nos dois quadrimestres seguintes, pelo menos um terço no primeiro."
+   - _tela:_ **contador e percentuais**: velocímetro com faixa amarela em 90%, laranja em 95% e vermelha em 100%. Fala 2: **linha do tempo** com dois quadrimestres e "1/3" no primeiro.
+5. **conta**
+   - "Exemplo com números inventados: RCL de dez milhões. O limite do Executivo é cinquenta e quatro por cento, cinco milhões e quatrocentos mil. O alerta acende em noventa por cento disso."
+   - _tela:_ **contador**: 10 milhões × 54% = 5,4 milhões; em seguida × 90%, com a conta aparecendo linha a linha.
+
+**Resumo:** "Gestão planejada e transparente" · "Pessoal no município: 60% da RCL" · "Alerta em 90%, prudencial em 95%".
+
+> Questões-alvo: 82214ec5-fa82-5c83-8434-e5ef68ac4d54, 9aa22203-674b-51fe-bf9e-035dd165001d, bcb99835-0f18-5e9f-b05d-18803cfe4971, e1d30dd7-74d8-5205-929b-7704b386223a
+> Fonte: LC 101/2000, arts. 1º, 2º IV, 19 III, 20 III, 22, 23 e 59 § 1º II: planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm (conferido em 08/12/2026).
+
+---
+
+## VA-426 · Os princípios do art. 37 e os termos inventados
+`principios-art-37-termos-inventados` · Princípios da administração pública · 9 questões · lote 0
+
+1. **limpe**
+   - "A Constituição, no artigo trinta e sete, lista cinco princípios da administração pública: legalidade, impessoalidade, moralidade, publicidade e eficiência."
+   - "Macete: LIMPE. E eles valem para todos os Poderes e para União, estados, Distrito Federal e municípios, na administração direta e na indireta."
+   - _tela:_ **cartão de lei**: "CF, art. 37, caput" com as cinco palavras; na fala 2 as iniciais formam L·I·M·P·E e quatro ícones (três Poderes, três esferas, direta e indireta) aparecem ao redor.
+2. **cada-um**
+   - "Legalidade: o administrador só faz o que a lei permite. Impessoalidade: sem favorecer nem perseguir ninguém. Moralidade: agir com honestidade. Publicidade: dar transparência aos atos. Eficiência: fazer bem e com bom uso do dinheiro."
+   - _tela:_ **classificação em caixas**: cinco caixas; cada letra do LIMPE abre a sua caixa com um ícone (livro, balança, coração, megafone, engrenagem).
+3. **inventados**
+   - "A prova gosta de misturar palavras que soam jurídicas mas não estão no artigo. Dubiedade, contingência, precedência, primazia, antecedência. Nenhuma delas é princípio do artigo trinta e sete."
+   - "E discricionariedade também não. Ela é um poder da Administração, não um princípio."
+   - _tela:_ **classificação em caixas**: caixa "LIMPE" e caixa "intrusos". As palavras caem uma a uma; as inventadas vão para "intrusos" com um carimbo vermelho. Fala 2: "discricionariedade" vai para uma terceira caixa, "poder".
+4. **relampago**
+   - "Pergunta-relâmpago: eficiência sempre esteve no artigo trinta e sete? Não. Ela entrou em mil novecentos e noventa e oito, com a Emenda dezenove."
+   - _tela:_ **pergunta-relâmpago** com uma **linha do tempo** mínima: 1988 (quatro princípios) → 1998 (EC 19, entra a eficiência).
+
+**Resumo:** "LIMPE: legalidade, impessoalidade, moralidade, publicidade, eficiência" · "Palavra fora do LIMPE é intrusa" · "Discricionariedade é poder".
+
+> Questões-alvo: 49793a37-00f0-5156-978b-9030e408eba2, 4a95c470-feb1-5c24-9548-21bdc89a461b, a89df455-1476-5f05-b2a6-70c15f4f96d4, be47a57e-7b39-5f02-b256-ec687a4c377c
+> Fonte: Constituição Federal, art. 37, caput, com a redação da EC 19/1998: planalto.gov.br/ccivil_03/constituicao/constituicao.htm
+
+---
+
+## VA-427 · PPA, LDO e LOA: o que vai em cada lei
+`ppa-ldo-loa-qual-lei` · Lei de Responsabilidade Fiscal · 11 questões · lote 0
+
+1. **tres-leis**
+   - "O planejamento do dinheiro público usa três leis. O plano plurianual, o PPA, vale por quatro anos. A lei de diretrizes orçamentárias, a LDO, e a lei orçamentária anual, a LOA, valem por um ano."
+   - _tela:_ **pirâmide e níveis**: PPA na base, larga, "4 anos"; LDO no meio, "ponte"; LOA no topo, "o ano".
+2. **ppa**
+   - "O PPA traz as diretrizes, os objetivos e as metas para as despesas de capital, como obras, e para os programas de duração continuada."
+   - _tela:_ **cartão de lei**: "CF, art. 165, § 1º" com "despesas de capital" e "duração continuada" destacadas.
+3. **ldo**
+   - "A LDO é a ponte entre o PPA e a LOA. A Lei de Responsabilidade Fiscal pôs nela o equilíbrio entre receitas e despesas, os critérios de limitação de empenho, o controle de custos e as regras para transferir recursos a entidades."
+   - "E dois anexos: o Anexo de Metas Fiscais, com as metas de resultado, e o Anexo de Riscos Fiscais, com os passivos contingentes e o que fazer se eles acontecerem."
+   - _tela:_ **classificação em caixas**: a LDO abre como uma pasta e solta quatro cartões. Fala 2: dois anexos grampeados, "Metas Fiscais" e "Riscos Fiscais".
+4. **loa**
+   - "A LOA é o orçamento do ano. Ela tem de ser compatível com o PPA e a LDO, e traz a reserva de contingência."
+   - _tela:_ **fluxograma**: PPA → LDO → LOA, com a "reserva de contingência" como um pequeno cofre dentro da LOA.
+5. **macete**
+   - "Macete: anexo de metas e de riscos fiscais é na LDO. Programa de duração continuada é no PPA."
+   - _tela:_ **tabela comparativa** final com três colunas, PPA, LDO e LOA, e uma marca em cada item no lugar certo.
+
+**Resumo:** "PPA: quatro anos, capital e programas continuados" · "LDO: metas e riscos fiscais" · "LOA: o orçamento do ano".
+
+> Questões-alvo: 34c4a568-ae79-5806-9ff9-12c1aadb6dd5, 3faa6932-2a29-5138-81fc-970a4de99b4e, 97e411e5-8540-527c-b5ca-fed5845319fa
+> Fonte: CF, art. 165; LC 101/2000, arts. 4º e 5º (planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm, conferido em 08/12/2026).
+
+---
+
+## VA-428 · Princípios da arquivologia
+`principios-arquivologia` · Arquivologia · 9 questões · lote 0
+
+1. **proveniencia**
+   - "O princípio mais importante é o da proveniência, também chamado de respeito aos fundos. Documentos de uma origem não se misturam com os de outra."
+   - "Dele vem a ideia de pertinência territorial: o arquivo deve ficar no território onde foi produzido."
+   - _tela:_ **classificação em caixas**: duas caixas com brasões de órgãos diferentes; um documento tenta pular de uma para a outra e volta. Fala 2: mapa genérico com o arquivo preso ao seu território.
+2. **outros**
+   - "Organicidade: o arquivo reflete a estrutura e as funções de quem o produziu. Unicidade: cada documento é único no seu contexto."
+   - "Cumulatividade: o arquivo se forma aos poucos, de modo natural, conforme as atividades acontecem. E indivisibilidade: o fundo deve ser mantido inteiro, sem ser espalhado."
+   - _tela:_ **classificação em caixas**: quatro cartões que entram um por um. Organicidade com um organograma; unicidade com uma impressão digital; cumulatividade com uma pilha que cresce; indivisibilidade com um cadeado no fundo.
+3. **macete**
+   - "Macete para lembrar os três mais cobrados: P, O, U. Proveniência, organicidade e unicidade."
+   - "Para não confundir: proveniência olha para a origem do documento. Organicidade olha para a relação entre os documentos, que espelha a estrutura de quem produziu."
+   - _tela:_ **cartões**: as letras P·O·U grandes, que depois se abrem nos nomes completos. Fala 2: **tabela comparativa** "proveniência = de onde veio" × "organicidade = como se liga".
+4. **armadilha**
+   - "Desconfie de nomes que parecem de outras matérias, como anterioridade, equivalência ou temporalidade. Eles não são princípios da arquivologia."
+   - _tela:_ **tabela comparativa**: "princípio da arquivologia" × "intruso", com as palavras falsas indo para a coluna vermelha.
+
+**Resumo:** "Proveniência: não misturar origens" · "Organicidade, unicidade, cumulatividade" · "Macete: P, O, U".
+
+> Questões-alvo: 58f1d2f8-88be-5f7a-a26d-0a3182a69ef0, 89fd728e-8f5e-5082-a94b-c02c08363b5f, 9c04073c-56d5-552a-a1ad-397f3629a215, a89d6ca4-c1c2-5f26-a309-5aee89e4cae5
+> Fonte: Dicionário Brasileiro de Terminologia Arquivística (Arquivo Nacional, 2005), verbetes "princípio da proveniência" e "princípio da organicidade": gov.br/arquivonacional.
+
+---
+
+## VA-429 · Postura profissional no atendimento e ao telefone
+`postura-profissional-atendimento` · Atendimento ao público · 7 questões · lote 0
+
+1. **imagem**
+   - "Quem atende representa a organização. Para o cidadão, você é o órgão. É desse contato que sai a imagem que ele vai levar."
+   - _tela:_ **cartões**: o servidor no balcão e, atrás dele, o prédio do órgão ganhando a mesma cor do uniforme.
+2. **postura**
+   - "A postura profissional junta cordialidade, educação, empatia e ética. Vale para o atendimento presencial, por escrito e por telefone, e vale também fora do horário."
+   - "O atendimento público não discrimina ninguém, nem por classe social, nem por aparência."
+   - _tela:_ **classificação em caixas**: quatro caixas verdes. Fala 2: uma fila de pessoas diferentes recebendo o mesmo selo "atendido".
+3. **informacao**
+   - "A informação tem de ser correta, precisa e atualizada. Horários bem planejados e prazos cumpridos também fazem parte do bom atendimento."
+   - _tela:_ **fluxograma**: pergunta do cidadão → informação certa → prazo cumprido, com um relógio no último passo.
+4. **telefone**
+   - "Ao telefone: atenda logo, identifique o setor, fale um português claro, sem gíria, anote os recados e não prenda a linha mais que o necessário."
+   - "Telefone fora do gancho é porta fechada para o cidadão."
+   - _tela:_ **tabela comparativa**: "certo ao telefone" × "errado ao telefone", linha a linha. Fala 2: telefone fora do gancho vira uma porta trancada.
+5. **relampago**
+   - "Pergunta-relâmpago: o visitante chegou fora do horário. Ele merece educação? Sempre. A orientação pode ser voltar depois, mas o tratamento é o mesmo."
+   - _tela:_ **pergunta-relâmpago** com um relógio marcando fim de expediente.
+
+**Resumo:** "Você é a imagem do órgão" · "Informação correta e prazos cumpridos" · "Telefone: claro, rápido e com recado anotado".
+
+> Questões-alvo: 043e9b32-e21a-51c5-ac75-8e5b0c8a548c, 06e8414c-46d4-5b7f-8dc7-6699e9cc6f9d, 08375c79-dde7-5405-bb02-b4f4162d8b28, 385ba5aa-9f31-5e23-b855-4a9dc8bbe370
+> Fonte: Lei 13.460/2017, art. 5º (diretrizes do atendimento ao usuário): planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm
+
+---
+
+## VA-430 · Despesa orçamentária e variação patrimonial
+`quando-despesa-orcamentaria-tambem-patrimonial` · Contabilidade pública · 10 questões · lote 0
+
+1. **dois-olhares**
+   - "A contabilidade pública olha cada gasto com dois olhos. O orçamentário pergunta: usou dotação do orçamento? O patrimonial pergunta: o patrimônio líquido diminuiu?"
+   - "Quando diminui, é uma variação patrimonial diminutiva, a VPD. E ela é registrada quando o fato acontece, mesmo sem pagar."
+   - _tela:_ **tabela comparativa** com duas lentes: "orçamentário" (dotação, empenho) × "patrimonial" (PL, competência). Fala 2: sigla VPD com uma seta para baixo no PL.
+2. **efetiva**
+   - "Despesa efetiva: usa o orçamento e também reduz o patrimônio. Exemplo: serviço de limpeza do mês. É despesa orçamentária e é VPD."
+   - _tela:_ **classificação em caixas**: caixa "as duas coisas" recebendo o cartão "serviço do mês".
+3. **nao-efetiva**
+   - "Despesa não efetiva: usa o orçamento, mas só troca uma coisa por outra. Comprar material para o estoque: sai dinheiro, entra estoque. O patrimônio fica igual. Não é VPD ainda."
+   - "A VPD só nasce quando o material é consumido."
+   - _tela:_ **fluxograma**: dinheiro → estoque (seta de troca, "PL igual"); na fala 2, estoque → consumo, e aí acende "VPD".
+4. **so-patrimonial**
+   - "E há VPD sem despesa orçamentária. A depreciação é o exemplo clássico: o bem perde valor, o patrimônio cai, mas não sai dinheiro nem se usa dotação."
+   - "Adiantamento, ao contrário, é só um direito a receber: entra no Ativo e não é VPD na hora."
+   - _tela:_ **classificação em caixas**: terceira caixa "só patrimonial" recebe "depreciação". Fala 2: o cartão "adiantamento" vai para a caixa "só troca no Ativo".
+5. **relampago**
+   - "Pergunta-relâmpago com exemplo inventado: juros de mora pagos por atraso. Reduzem o patrimônio? Sim. São VPD."
+   - _tela:_ **pergunta-relâmpago** com o contador de três segundos.
+
+**Resumo:** "VPD: o patrimônio líquido diminui" · "Compra de estoque só troca, consumo é VPD" · "Depreciação é VPD sem orçamento".
+
+> Questões-alvo: 21c8be72-27d3-54c4-8238-c1da7a6b72a5, 3fb24763-3897-584b-b0a6-39c5248dd64e, f90ef721-35c4-5e49-9909-7dee21816c29
+> Fonte: MCASP (STN, edição vigente), Parte I (despesa orçamentária efetiva e não efetiva) e Parte II (VPD, regime de competência).
+> ⚖️ Conferir a edição do MCASP vigente antes de gravar.
