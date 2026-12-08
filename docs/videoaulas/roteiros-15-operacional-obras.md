@@ -615,3 +615,331 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) co
 
 > 🎯 Questões-alvo: bed2a6b0-0e07-5ed9-a02f-9edf7f37270c, b9e15684-5037-5075-8104-731271246b62, c4e1ebe5-9fff-559c-803e-22f8929bab6b, 325a98a5-f772-54dd-a67e-7123067e4f4b, 86d06dc3-b630-5972-bf83-2adc9bb1487b, b5593fc9-2d4e-5f37-bb81-b41f9c9e8b31
 > ⚖️ NR-6 (Portaria MTP 2.175/2022), item 6.5.1 (cabe à organização: adquirir, exigir o uso, orientar e treinar, substituir) e 6.5.2 (cabe ao trabalhador: usar, responsabilizar-se pela limpeza, guarda e conservação, comunicar). CLT, art. 166. Fonte: gov.br/trabalho-e-emprego.
+
+---
+
+## VA-1721 · Limpeza de pisos sem acidente
+`seguranca-durante-limpeza-pisos` · Limpeza e conservação · 8 questões · fila n.º 698 · Operacional (laranja)
+<!-- fila n=698 -->
+
+1. **sinalizar**
+   - "Piso molhado é a maior causa de queda na limpeza. Antes de jogar a primeira água, coloque a placa ou o cone de piso molhado. Grito e aviso no microfone não substituem a placa."
+   - _tela:_ **fluxograma**: placa → lavar → secar → recolher a placa.
+2. **horario**
+   - "Lavar o piso de um local de atendimento se faz, de preferência, fora do horário de funcionamento. Menos gente passando, menos risco."
+   - _tela:_ **linha do tempo** do dia: lavagem marcada antes da abertura e depois do fechamento.
+3. **produto**
+   - "Em banheiro coletivo, cera não entra: ela deixa o piso liso e provoca queda. Ali o certo é limpar e desinfetar."
+   - _tela:_ **tabela comparativa**: ✓ detergente e desinfetante × ✗ cera, com um pé escorregando.
+4. **material**
+   - "Para o piso da cozinha, o básico basta: vassoura, rodo e detergente neutro. Para massa, cal e crosta em calçada e cerâmica de área externa, a lavadora de alta pressão."
+   - _tela:_ **classificação em caixas**: "dia a dia" × "sujeira pesada externa".
+5. **pergunta**
+   - "Pergunta-relâmpago: o corredor nunca teve queda. Precisa sinalizar mesmo assim? Precisa, sempre."
+   - _tela:_ **pergunta-relâmpago** com cone amarelo surgindo.
+
+**Resumo:** "Placa antes da água" · "Lavar fora do expediente" · "Banheiro coletivo: sem cera".
+
+> 🎯 Questões-alvo: c1b2c5c4-d2a9-5d1c-b7e0-5bad99a76cd8, 1a831a53-2f08-5c6c-bc6c-fda73e55f88d, 7b48e9f0-59cf-5429-a306-063b55bc11e3, ca22abba-7f59-5907-b241-87003a9dedde, 79c5a3f3-a88e-5363-99b7-885ace17530e, 5d330be5-d3c1-5562-8218-c21956fb84aa
+> ⚖️ NR-26 (sinalização de segurança), gov.br/trabalho-e-emprego. Resto: conteúdo técnico, sem norma.
+
+---
+
+## VA-1722 · Vigia: portaria, ronda e emergência
+`vigilancia-patrimonial-portaria` · Vigilância patrimonial e portaria · 12 questões · fila n.º 700 · Operacional (laranja)
+<!-- fila n=700 -->
+
+1. **papel**
+   - "O vigia cuida do patrimônio e das pessoas observando, registrando e avisando. A arma dele é a prevenção, não o confronto."
+   - _tela:_ **cartão** com três verbos: observar, registrar, comunicar.
+2. **portaria**
+   - "Na portaria, toda entrada e saída de pessoas e de bens é registrada e conferida. Não é só para suspeito: vale para todos."
+   - _tela:_ **fluxograma**: chegada → identificação → registro → autorização → saída conferida.
+3. **apresentacao**
+   - "O crachá fica sempre visível, para que todos saibam quem é o vigia. E no posto, nada de bebida alcoólica: água, café ou chá."
+   - _tela:_ **classificação em caixas**: ✓ crachá visível, água × ✗ álcool.
+4. **conhecer**
+   - "O vigia conhece o prédio inteiro: saídas de emergência, rotas de fuga, registros de água, quadros de luz e extintores. Em incêndio ou acidente, ele é o primeiro a agir e a chamar o socorro."
+   - _tela:_ **mapa** em planta baixa com saídas, extintores e quadro de luz acendendo.
+5. **prevenir**
+   - "Prevenção sem confronto: boa iluminação dentro e fora, portas e janelas fechadas e conferidas, ronda em horários variados."
+   - _tela:_ **pergunta-relâmpago**: prédio escuro × prédio iluminado; "qual atrai o ladrão?".
+
+**Resumo:** "Observar, registrar, comunicar" · "Registrar todos, não só suspeitos" · "Crachá visível, sem álcool" · "Luz é prevenção".
+
+> 🎯 Questões-alvo: 539a8665-16dd-5258-8f80-ef6b50bf6019, 1eb5b4fe-4ce5-5877-8edc-65f55887e9f0, 3abc4e7e-cc86-5c9e-819f-98b2b7b7e1cc, 8c49587c-924b-52b8-88d9-75d84ddc116e, d2ce222c-f85e-5d3d-bca8-a45abdc727d3, d471e354-b30e-5f5a-84cd-d713604eeef3
+> ⚖️ CLT, art. 482, "f" (embriaguez em serviço). Conteúdo de rotina de vigia, sem norma. Vigia não é vigilante armado (Lei 7.102/1983 e Lei 14.967/2024 tratam da segurança privada): o vídeo não fala em arma nem em abordagem física.
+
+---
+
+## VA-1723 · Pontos que mais caem: construção civil (6)
+`pontos-construcao-civil-6` · Construção civil · 6 questões · fila n.º 715 · Operacional (laranja)
+<!-- fila n=715 -->
+
+1. **abertura**
+   - "Cinco perguntas de obra que o pedreiro e o ajudante precisam saber de cor."
+   - _tela:_ capacete de obra com cinco etiquetas.
+2. **oficios**
+   - "Cada ofício tem o seu material: o carpinteiro trabalha a madeira, o pedreiro o tijolo e a argamassa, o encanador os canos, o eletricista os fios."
+   - _tela:_ **classificação em caixas**: ofício × material.
+3. **agua**
+   - "Material que aguenta água por muito tempo: o polietileno de alta densidade, o PEAD, usado em caixas d'água e tubos. Gesso comum e madeira sem proteção estragam com a umidade."
+   - _tela:_ **tabela comparativa**: resiste à água × estraga com água, com gota caindo.
+4. **calor**
+   - "Para churrasqueira, lareira, forno e fogão a lenha, o tijolo é o refratário, que aguenta fogo direto sem trincar."
+   - _tela:_ churrasqueira em corte com a camada de refratário iluminada em laranja.
+5. **encanador**
+   - "Na maleta do encanador: veda-rosca, cola de cano, lixa de cano e chave de cano. Fita isolante é do eletricista."
+   - _tela:_ maleta abrindo e a fita isolante pulando para fora.
+6. **pe-direito**
+   - "E pé-direito é a altura do piso até o teto do cômodo. Nada a ver com o lado direito da casa."
+   - _tela:_ **contador**: cômodo em corte com régua vertical do piso ao teto.
+
+**Resumo:** "Cada ofício, seu material" · "PEAD resiste à água" · "Fogo: tijolo refratário" · "Pé-direito: piso ao teto".
+
+> 🎯 Questões-alvo: 8434c84a-34b0-5571-9449-982d038678ba, c7bfb075-2735-5ef4-a28e-ae9dc713133b, fddf6dfb-4f8b-5077-b760-52b46c46cd19, 8c08d67f-a2f6-5a67-a8c8-d642542ae68a, 87ae042c-0678-5993-b8e4-d57ec00f721b, 3549d92c-50b5-569a-bdbf-98f1d75fcceb
+> ⚖️ Conteúdo técnico, sem norma.
+
+---
+
+## VA-1724 · Pontos que mais caem: construção civil (8)
+`pontos-construcao-civil-8` · Construção civil · 6 questões · fila n.º 716 · Operacional (laranja)
+<!-- fila n=716 -->
+
+1. **abertura**
+   - "Telhado, porta, tijolo e polegada: cinco contas e nomes da obra."
+   - _tela:_ casa em corte com cinco números.
+2. **telhado**
+   - "No telhado de madeira, de baixo para cima: a tesoura sustenta tudo, a terça apoia os caibros, os caibros apoiam as ripas e as ripas seguram as telhas."
+   - _tela:_ **pirâmide** de montagem: tesoura → terça → caibro → ripa → telha, peça por peça.
+3. **porta**
+   - "A porta de madeira comum muda de largura, mas a altura padrão é a mesma: 2,10 metros."
+   - _tela:_ **contador**: três portas de larguras diferentes, todas com a régua parando em 2,10 m.
+4. **tijolos**
+   - "Para contar tijolos por metro quadrado, some a junta às medidas da face que aparece na parede e divida 1 metro quadrado por essa área."
+   - "Exemplo: uma face de 9 por 19 com junta de 1 centímetro vira 10 por 20, ou 0,02 metro quadrado. Um dividido por 0,02 dá 50 tijolos por metro quadrado. Multiplique pela área e acrescente a perda."
+   - _tela:_ **fluxograma** de conta: face + junta → área → 1 ÷ área → × m² → + perda %.
+5. **refratario**
+   - "O tijolo refratário é para onde há fogo. Em muro de arrimo, que segura terra, ele não tem função."
+   - _tela:_ **classificação em caixas**: forno, lareira, churrasqueira ✓ × muro de arrimo ✗.
+6. **polegada**
+   - "Uma polegada tem 25,4 milímetros. Para converter, multiplique a fração por 25,4: três oitavos dá cerca de 9,5 milímetros, a bitola que se usa no lugar da barra de 10."
+   - _tela:_ **pergunta-relâmpago**: régua dupla, polegadas em cima e milímetros embaixo.
+
+**Resumo:** "Terça apoia caibro" · "Porta: 2,10 m" · "Tijolos: 1 ÷ (face + junta)" · "1 polegada = 25,4 mm".
+
+> 🎯 Questões-alvo: 7ea24611-6464-56eb-929b-87543bbfd506, 61909915-49f4-5ea9-a9c4-ff5d525c09b3, 0d9e3659-eb09-5d3c-b2eb-71b9ceebd9ac, abf2cf71-3cdc-57ea-9d0c-714ca0a47500, 2862775a-19db-5216-8588-5b5706d74ac6, 93213a98-42b3-54a6-9ec9-60c2525e92c2
+> ⚖️ Conteúdo técnico, sem norma. O exemplo de tijolos usa a face de 9 × 19 (assentado deitado) e não refaz a conta de nenhuma questão.
+
+---
+
+## VA-1725 · Pontos que mais caem: limpeza e conservação (7)
+`pontos-limpeza-conservacao-7` · Limpeza e conservação · 6 questões · fila n.º 718 · Operacional (laranja)
+<!-- fila n=718 -->
+
+1. **abertura**
+   - "Vassoura, rodo, lixo e fim do expediente: seis pontos de quem limpa e de quem coleta."
+   - _tela:_ carrinho de gari com seis etiquetas.
+2. **guardar**
+   - "Rodo e vassoura se guardam limpos, em armário próprio, nunca soltos no piso, dentro de veículo ou atrás de porta de emergência."
+   - _tela:_ **classificação em caixas**: ✓ armário × ✗ piso, carro, porta de emergência.
+3. **vassoura**
+   - "A vassoura fica pendurada ou de cabo para baixo, em lugar seco, para as cerdas não amassarem com o peso do cabo."
+   - _tela:_ vassoura de pé com cerdas tortas × pendurada com cerdas retas.
+4. **recolher**
+   - "Para o lixo que caiu no chão, o gari usa pá, vassoura grossa, enxada e carrinho de mão. Alavanca serve para erguer peso, não para recolher lixo."
+   - _tela:_ **tabela comparativa** com as ferramentas certas acendendo e a alavanca apagando.
+5. **banheiro**
+   - "Lixo de banheiro não é reciclável: é rejeito, e vai para o aterro sanitário. Nunca para o vaso nem para terreno baldio."
+   - _tela:_ **fluxograma**: lixeira do banheiro → saco fechado → coleta → aterro sanitário.
+6. **chorume**
+   - "O lixo orgânico solta chorume, um líquido de cheiro forte que contamina o solo e a água. Por isso a caçamba do caminhão de coleta é lavada todo dia."
+   - _tela:_ **contador** de calendário com sete dias marcados e uma mangueira.
+7. **fim-do-dia**
+   - "E ao fim do expediente: ferramentas e utensílios limpos e guardados no local indicado, prontos para o dia seguinte."
+   - _tela:_ **pergunta-relâmpago**: relógio marcando o fim do turno e as ferramentas voltando ao painel.
+
+**Resumo:** "Armário, nunca no chão" · "Vassoura pendurada" · "Banheiro: aterro" · "Caçamba lavada todo dia".
+
+> 🎯 Questões-alvo: b888d05c-0109-581a-a115-9d111a0a0f63, 6cd661bd-8517-5ea8-8337-80e4a978d648, 811c5f61-b8d5-5117-8920-b37a690fc857, 3569119a-a8de-5c1c-a170-9579fccdb876, d1b7ed80-ed69-5735-aeae-72db4c33cd7d, e93d5a59-81b9-56a1-b46d-0a8132cfe9bb
+> ⚖️ Lei 12.305/2010 (PNRS), art. 3º, XV (rejeito) e VIII (disposição final em aterro). Fonte: planalto.gov.br.
+
+---
+
+## VA-1726 · Pontos que mais caem: segurança do trabalho (2)
+`pontos-seguranca-trabalho-nrs-2` · Segurança do trabalho e NRs · 6 questões · fila n.º 719 · Operacional (laranja)
+<!-- fila n=719 -->
+
+1. **abertura**
+   - "Colete, luva, EPI emprestado, higiene e doença do trabalho. Vamos lá."
+   - _tela:_ armário de EPI abrindo com seis cabides.
+2. **colete**
+   - "O colete refletivo é para ser visto: trabalho em via pública, perto de veículos, principalmente à noite. Dentro de uma sala iluminada, ele não faz diferença."
+   - _tela:_ **tabela comparativa**: rua à noite (faróis refletindo no colete) × sala de dia.
+3. **luva-cano-longo**
+   - "A luva de cano longo protege mão e antebraço de produto químico concentrado e de lavagem de áreas grandes, quando a água respinga."
+   - _tela:_ braço com a luva subindo até o cotovelo, gotas batendo e escorrendo.
+4. **pessoal**
+   - "EPI é de uso pessoal. Bota, luva, óculos e cinto não se emprestam: passam fungo, suor e sujeira, e cada um é ajustado ao seu usuário."
+   - _tela:_ **classificação em caixas**: quatro EPIs com etiqueta de nome cada um.
+5. **higiene**
+   - "A higiene do trabalho estuda o ambiente para prevenir as doenças ocupacionais. Tem caráter preventivo. E começa no básico: EPI limpo, roupa limpa e justa ao corpo."
+   - _tela:_ **cartão** "higiene do trabalho = prevenção" com escudo.
+6. **doenca**
+   - "Doença do trabalho é a que nasce das condições em que o trabalho é feito. A lei exclui a doença degenerativa, a própria da idade, a que não incapacita e a endêmica da região, salvo exposição pelo trabalho."
+   - _tela:_ **classificação em caixas**: "é doença do trabalho" × "a lei exclui", com quatro cartas caindo na segunda.
+
+**Resumo:** "Colete: via pública e noite" · "EPI não se empresta" · "Higiene do trabalho: preventiva" · "4 exclusões da doença do trabalho".
+
+> 🎯 Questões-alvo: 0c1fbfd8-494c-57b4-aa8d-9b3b1c7d401c, ce81c773-a326-50a5-bd60-25e5ce53536e, c4f50e6d-1944-5e72-a724-ebf4d5abbc33, fd9dd203-1d1c-5ce5-978b-32084c019618, ae1e5050-3f4f-5613-b4ce-ba7b08c19c24, 706d8d50-c752-57fa-8978-d9b2443eb9d7
+> ⚖️ Lei 8.213/1991, art. 20, II e § 1º, "a" a "d" (o que não é doença do trabalho). Fonte: planalto.gov.br/ccivil_03/leis/l8213cons.htm. NR-6 (uso pessoal e finalidade do EPI).
+
+---
+
+## VA-1727 · O calçado certo para cada chão
+`calcados-piso-molhado` · Segurança do trabalho e NRs · 7 questões · fila n.º 720 · Operacional (laranja)
+<!-- fila n=720 -->
+
+1. **regra**
+   - "Calçado de segurança é escolhido pelo risco do chão e da tarefa. Chinelo, sandália e sapato social não protegem ninguém."
+   - _tela:_ **classificação em caixas**: chinelo, sandália e sapato social caindo na caixa ✗.
+2. **molhado**
+   - "No piso molhado e escorregadio, a bota tem solado antiderrapante. É ele que segura o pé."
+   - _tela:_ **contador** de aderência: sola lisa deslizando × sola com cravos parando.
+3. **peso**
+   - "Onde pode cair peça pesada, como na troca de componentes de motor, a bota de couro tem biqueira reforçada, de aço ou composite."
+   - _tela:_ peça caindo sobre a biqueira, que segura o impacto.
+4. **peconhentos**
+   - "Em mato, terreno e cemitério, onde há cobra e escorpião, a bota é de cano alto, de borracha: protege a canela."
+   - _tela:_ **tabela comparativa**: risco × calçado, com cobra e escorpião ao lado da bota cano alto.
+5. **conduta**
+   - "Além do calçado: sinalizar a área molhada antes de continuar, manter os produtos identificados, avisar a chefia sobre riscos e nunca misturar produtos químicos."
+   - _tela:_ **pergunta-relâmpago**: dois frascos se aproximando com uma nuvem tóxica e o aviso "não misture".
+
+**Resumo:** "Molhado: antiderrapante" · "Peso: biqueira" · "Mato: cano alto" · "Nunca misture produtos".
+
+> 🎯 Questões-alvo: 3ed504e6-ee4b-502b-a63a-e064e2f3bbd9, 26bbef7e-a9cc-52d5-9f30-54d23cb6bf4d, 146c01d1-a345-5f88-8aa8-ff682d9d772c, 30ed0d65-973b-513b-bb1b-ef7aac9593ec, ef9652e2-e3e0-5162-9d6c-5287ded654ea, bedb6488-5f82-5d93-af5d-b79e12e5c927
+> ⚖️ NR-6 (Portaria MTP 2.175/2022), Anexo I, item G (proteção dos membros inferiores: calçado contra impacto, escorregamento, agentes químicos). Fonte: gov.br/trabalho-e-emprego.
+
+---
+
+## VA-1728 · Luvas e EPIs: o material certo para cada risco
+`luvas-protecao-material-certo-cada-risco` · Segurança do trabalho e NRs · 7 questões · fila n.º 721 · Operacional (laranja)
+<!-- fila n=721 -->
+
+1. **regra**
+   - "Não existe luva para tudo. O material é escolhido pelo risco que ela precisa barrar."
+   - _tela:_ **tabela comparativa** que se monta: material × risco.
+2. **luvas**
+   - "Malha metálica para corte de carne e frango. Raspa de couro para abrasão e lixo pesado, como na coleta. Borracha ou nitrílica para produto químico."
+   - _tela:_ **classificação em caixas**: três luvas, cada uma com faca, saco de lixo e frasco.
+3. **corpo**
+   - "O tórax contra produto químico se protege com avental de tecido emborrachado. Camiseta de malha não segura respingo."
+   - _tela:_ avental impermeável recebendo respingos que escorrem.
+4. **respirar**
+   - "Na aplicação de agrotóxico, a máscara contra gases e vapores é obrigatória, junto com o resto do kit indicado no rótulo."
+   - _tela:_ **cartão** com a máscara de filtro e a frase "leia o rótulo".
+5. **contexto**
+   - "E cada EPI tem o seu lugar: o colete refletivo é dispensável num ambiente fechado e iluminado de dia."
+   - _tela:_ sala iluminada com o colete saindo de cena.
+6. **ferramenta**
+   - "A mesma lógica vale para ferramenta: madeira se corta com serrote, serra de mesa, serra circular ou tico-tico. Serra mármore é para pedra e cerâmica; adaptar disco é convite ao acidente."
+   - _tela:_ **pergunta-relâmpago**: serra mármore encostando numa tábua e o sinal de pare.
+
+**Resumo:** "Corte: malha metálica" · "Lixo: raspa de couro" · "Químico: borracha e avental" · "Agrotóxico: máscara".
+
+> 🎯 Questões-alvo: 73f65960-04ac-5f3e-a18a-136ca42d2b68, 31c00e52-afc0-5db2-9330-607c4ee0ce71, 9814216a-6ad4-571a-b117-f87bd34ae199, a3934a5d-0330-5bd7-823c-d0b09655dbb9, 18d19cbd-9041-59d5-a186-248fbf2ffba5, 81eeb0bc-3c35-5fa9-a2c6-2029ded76cb3
+> ⚖️ NR-6, Anexo I (luvas, aventais, respiradores); NR-31, item 31.7 (EPI na aplicação de agrotóxicos). Fonte: gov.br/trabalho-e-emprego.
+
+---
+
+## VA-1729 · Pontos que mais caem: copa e cozinha (2)
+`pontos-copa-cozinha-2` · Copa e cozinha · 7 questões · fila n.º 722 · Operacional (laranja)
+<!-- fila n=722 -->
+
+1. **abertura**
+   - "Lata, pré-preparo, peixe, leite e eletrodomésticos. Cinco pontos da cozinha."
+   - _tela:_ bancada de cozinha com cinco ingredientes.
+2. **latas**
+   - "Lata estufada, amassada, enferrujada ou sem rótulo vai para o descarte. A lata boa é lavada por fora antes de abrir, porque a sujeira da tampa cai na comida."
+   - _tela:_ **classificação em caixas**: ✗ estufada, amassada, ferrugem, sem rótulo × ✓ lata íntegra sendo lavada.
+3. **pre-preparo**
+   - "Pré-preparo é tudo o que vem antes do fogo: lavar, descascar, cortar, bater e temperar. Por isso o liquidificador é do pré-preparo; fogão, chapa e grelha são do preparo."
+   - _tela:_ **tabela comparativa**: pré-preparo × preparo, com os equipamentos caindo em cada coluna.
+4. **peixe**
+   - "No peixe, as etapas são: tirar as escamas, eviscerar, que é retirar as vísceras, lavar e depois cortar em filé ou posta."
+   - _tela:_ **linha do tempo** do peixe na tábua, passo a passo.
+5. **leite**
+   - "Derivado do leite é o que vem do leite animal: queijo, iogurte, requeijão, creme de leite, coalhada e leite condensado. Leite de soja é bebida vegetal. E o leite condensado, doce, não vai em prato salgado."
+   - _tela:_ **classificação em caixas**: "salgado" (queijo, creme de leite, iogurte) × "doce" (leite condensado); soja fora das duas.
+6. **eletro**
+   - "Bônus: o grill elétrico grelha com pouca gordura; o mixer e o multiprocessador batem e picam; a seladora fecha embalagem."
+   - _tela:_ **pergunta-relâmpago**: quatro aparelhos e a pergunta "qual grelha?".
+
+**Resumo:** "Lata ruim: descarte" · "Pré-preparo: antes do fogo" · "Eviscerar: tirar as vísceras" · "Leite condensado: só no doce".
+
+> 🎯 Questões-alvo: ed0f1947-8b44-5669-98db-86c32eaf91d5, 240118df-941e-5b0b-a3fb-0abd46b88169, 979c1859-a85a-55ce-9441-b44ef6b4b727, a4279332-7ea2-5eac-a6cd-c74a172f79e3, 102ab594-d2d0-5a2c-8d38-5568121fc55b, 73341b05-9666-56f9-b5a2-56bb490bb4dd, b50ad01a-7308-5ff9-98b8-f00d91ff16c6
+> ⚖️ Anvisa, RDC 216/2004 (boas práticas em serviços de alimentação), itens 4.7 e 4.8 (recebimento e preparo). Fonte: gov.br/anvisa.
+
+---
+
+## VA-1730 · Pontos que mais caem: resíduos e coleta seletiva (1)
+`pontos-gerenciamento-residuos-coleta-seletiva-1` · Gerenciamento de resíduos e coleta seletiva · 7 questões · fila n.º 723 · Operacional (laranja)
+<!-- fila n=723 -->
+
+1. **abertura**
+   - "Classes, origem, calendário e riscos do lixo. Seis pontos."
+   - _tela:_ caminhão de coleta com seis portinholas.
+2. **classes**
+   - "A norma técnica de resíduos dividia o lixo em: classe I, perigoso; classe II A, não inerte, que se decompõe ou se dissolve, como resto de comida, e vai para aterro sanitário; e classe II B, inerte, como tijolo e telha."
+   - "A versão nova da norma junta tudo em duas classes: perigoso e não perigoso. As provas ainda usam a divisão antiga."
+   - _tela:_ **pirâmide** com I, II A e II B; depois as duas de baixo se fundem em "2 · não perigoso".
+3. **origem**
+   - "Pela origem: demolição e reforma geram resíduo da construção civil; capina, poda e varrição de praças geram resíduo público; casa gera doméstico; loja, comercial."
+   - _tela:_ **classificação em caixas** com ícones de obra, praça, casa e loja.
+4. **calendario**
+   - "Calendário de coleta: cada dia, um tipo. No dia do reciclável vão garrafa PET, papel e lata limpos; papel sujo e fralda vão no lixo comum; agulha é resíduo de saúde."
+   - _tela:_ **linha do tempo** da semana, com o caminhão certo em cada dia.
+5. **proteger-coletor**
+   - "Caco de vidro se embrulha em jornal ou vai numa garrafa fechada, com aviso, para não cortar quem recolhe."
+   - _tela:_ cacos sendo embrulhados em jornal com etiqueta "vidro".
+6. **riscos-organico**
+   - "O lixo radioativo é o de maior risco à saúde e ao ambiente. E lixo orgânico é o de origem biológica: resto de comida, casca e folha."
+   - _tela:_ **pergunta-relâmpago**: símbolo de radiação × casca de banana.
+
+**Resumo:** "I perigoso · II A não inerte · II B inerte" · "Varrição: resíduo público" · "Vidro embrulhado" · "Orgânico: origem biológica".
+
+> 🎯 Questões-alvo: f045c55d-1654-5dff-b0fe-334cec825b93, cc7bc72e-c58c-5aac-9689-66d011e2bdc4, 6acd7990-51f0-5cb7-92e7-13df84af0a81, 86243b64-b59b-5ee2-87f8-ddcd0fbc9b11, 406ced82-03e6-5782-b0bb-efeeb1577d5f, 86ca1e2b-2c8c-5859-9670-340ff96124f5, acbfdace-e8d5-5e8f-b7b3-fa3690143501
+> ⚖️ Lei 12.305/2010 (PNRS), art. 13 (classificação por origem e periculosidade), planalto.gov.br. ABNT NBR 10004:2004 (classes I, II A, II B) é a das questões.
+> ⚠️ **Norma mudou:** a ABNT NBR 10004-1 e 10004-2:2024 (nov/2024) trocou as classes por "Classe 1 – perigosos" e "Classe 2 – não perigosos", com período de transição (comunicado CETESB DD 078/2025). O vídeo mostra as duas.
+
+---
+
+## VA-1731 · Pontos que mais caem: resíduos e coleta seletiva (3)
+`pontos-gerenciamento-residuos-coleta-seletiva-3` · Gerenciamento de resíduos e coleta seletiva · 7 questões · fila n.º 724 · Operacional (laranja)
+<!-- fila n=724 -->
+
+1. **abertura**
+   - "Para onde vai cada coisa? Cinco destinos que caem na prova."
+   - _tela:_ cinco setas saindo de uma lixeira para destinos diferentes.
+2. **sobras**
+   - "Sobra que ficou no prato não volta para ninguém comer. O destino ecológico é a compostagem, que transforma resto de comida em adubo."
+   - _tela:_ **fluxograma**: prato → composteira → adubo → horta.
+3. **banheiro**
+   - "Papel higiênico usado é lixo comum: vai para o aterro sanitário. Não se recicla, não se composta e não se joga no vaso."
+   - _tela:_ **classificação em caixas**: papel usado cai em "lixo comum"; reciclagem e vaso com X.
+4. **nao-reciclavel**
+   - "Não reciclável: papel higiênico, guardanapo engordurado, lenço de papel e papel carbono. Reciclável: papel limpo, vidro, plástico, inclusive cano de PVC, e metal."
+   - _tela:_ **tabela comparativa** com os itens entrando de um lado e do outro.
+5. **entulho**
+   - "Entulho é o que sobra da obra: reboco, cerâmica, cimento empedrado, telha quebrada. Já sobra de calha metálica é metal, vai para a reciclagem."
+   - _tela:_ calha metálica saltando da caçamba de entulho para a lixeira amarela.
+6. **destino-entulho**
+   - "O entulho vai para área licenciada, pode ser triturado e reaproveitado, até virar tijolo ecológico. Jogar em terreno baldio é crime ambiental."
+   - _tela:_ **pergunta-relâmpago**: caminhão diante de um terreno baldio com placa "proibido".
+
+**Resumo:** "Sobra do prato: compostagem" · "Papel higiênico: lixo comum" · "PVC recicla" · "Entulho: área licenciada".
+
+> 🎯 Questões-alvo: c20d7a9b-a516-56c0-b62a-c3a8b762eacd, bf0f842b-dc0a-5a30-87b0-722afa03ba39, c6acd6f5-3c38-5a23-98f0-95bfbdd3eb00, 836a5323-f09f-5bdb-8616-fa71570603d5, 5ac50791-65c6-5069-b87c-f24caff50617, dbff9e27-d865-5757-844f-8412d6ea8847, 205f128b-7359-5109-aea2-c60163fd1e25
+> ⚖️ Resolução Conama 307/2002 (classes A a D do resíduo da construção; amianto é classe D, perigoso); Lei 9.605/1998, art. 54, § 2º, V (lançar resíduos em desacordo); Lei 12.305/2010. Fonte: planalto.gov.br e conama.mma.gov.br.
+> Atenção: uma questão lista telha de amianto como entulho comum. O vídeo não fala de amianto para não contrariar a Conama 307 (classe D, perigoso).
