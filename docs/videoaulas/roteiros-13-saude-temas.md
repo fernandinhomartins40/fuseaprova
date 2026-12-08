@@ -2050,3 +2050,341 @@ Biossegurança e central de material e esterilização · 10 questões · fila n
 **Questões-alvo:** 5f47e292-7793-5483-9009-5747baf7de0d · 80838b11-82cc-5883-aad7-f93a0d740990 · 2519e845-0392-59c2-88fd-5efae132239d
 
 > Fonte: MS, *PCDT para Profilaxia Pós-Exposição (PEP) de Risco à Infecção pelo HIV, IST e Hepatites Virais* (gov.br/aids, edição vigente); NR-32 (Ministério do Trabalho); Portaria de Consolidação 4/2017 (acidente com material biológico na lista de notificação). ⚖️ Conferir a edição atual do PCDT PEP.
+
+---
+
+## VA-1061 · As leis da saúde pelo nome e pelo número
+`nomes-leis-normas-saude`
+<!-- fila n=891 -->
+SUS: Leis 8.080 e 8.142/1990 · 5 questões · fila nº 891
+
+1. **numeros**
+   - "Em prova, número de lei parece tudo igual: 8.080, 8.069, 8.142, 8.112. Vamos dar um rosto a cada um."
+   - _tela:_ [classificação em caixas] quatro números embaralhados girando.
+2. **8080**
+   - "A Lei 8.080, de 19 de setembro de 1990, é a Lei Orgânica da Saúde. Ela cria as regras de funcionamento do SUS: objetivos, princípios, competências, financiamento."
+   - _tela:_ [cartão de lei] "Lei 8.080/1990 · Lei Orgânica da Saúde" com a data embaixo.
+3. **8142**
+   - "A Lei 8.142, de dezembro de 1990, completa a 8.080: participação da comunidade, com conselhos e conferências, e repasses do Fundo Nacional de Saúde. As duas juntas regem o SUS."
+   - _tela:_ [tabela comparativa] 8.080 × 8.142: "como o SUS funciona" × "participação e dinheiro".
+4. **intrusos**
+   - "Os intrusos: a 8.069 é o ECA, de crianças e adolescentes. A 8.112 é o estatuto dos servidores federais. A 10.741 é o Estatuto da Pessoa Idosa. A 10.216 trata da saúde mental."
+   - _tela:_ [classificação em caixas] cada número cai numa caixa com o ícone do assunto: criança, crachá, idoso, cérebro.
+5. **normas**
+   - "E as normas que regulamentam: o Decreto 7.508, de 2011, organiza o SUS por regiões; a Lei Complementar 141, de 2012, fixa quanto cada governo aplica em saúde; e a PNAB, da Atenção Básica, é a Portaria 2.436, de 2017."
+   - _tela:_ [linha do tempo] 1990, 2011, 2012 e 2017 com as siglas.
+6. **pergunta**
+   - "Pergunta-relâmpago: qual das leis de 1990 trata dos conselhos de saúde?"
+   - _tela:_ [pergunta-relâmpago] 8.080 e 8.142 piscam lado a lado.
+
+**Resumo:** "8.080: Lei Orgânica (19/09/1990)" · "8.142: participação e financiamento" · "8.069 ECA · 8.112 servidores".
+
+**Questões-alvo:** a65edd4b-6641-510d-99cf-a55d3c502331 · e7b8aa37-5559-5874-9ec0-0e8efd2dd670 · 7fc5316e-8196-5683-baf4-ffa6dd63da1d
+
+> Fonte: planalto.gov.br (Leis 8.080/1990, 8.142/1990, 8.069/1990, 8.112/1990, 10.741/2003 com o nome dado pela Lei 14.423/2022, 10.216/2001; Decreto 7.508/2011; LC 141/2012); Portaria GM/MS 2.436/2017, hoje na Portaria de Consolidação 2/2017.
+
+---
+
+## VA-1062 · Termos clínicos que caem em prova
+`termos-clinicos-sinais-sintomas`
+<!-- fila n=897 -->
+Terminologia em saúde · 5 questões · fila nº 897
+
+1. **pecas**
+   - "Muito termo médico se decifra pelas peças. 'Itis' é inflamação. 'Algia' é dor. 'Dis' é dificuldade. 'Hiper', excesso; 'hipo', falta."
+   - _tela:_ [classificação em caixas] blocos de prefixo e sufixo se encaixando em palavras.
+2. **exemplos**
+   - "Blefarite: inflamação da pálpebra. Disúria: dificuldade ou dor para urinar. Dispneia: falta de ar. Cefaleia: dor de cabeça."
+   - _tela:_ [tabela comparativa] quatro termos à esquerda e a tradução surgindo à direita.
+3. **afeccao**
+   - "Afecção é qualquer doença ou alteração no organismo. Abscesso é pus acumulado e encapsulado. Edema é inchaço; quando generalizado pelo corpo, chama-se anasarca."
+   - _tela:_ [classificação em caixas] três cartões com mini-desenhos: bolsa de pus, tornozelo inchado, corpo inteiro inchado.
+4. **hirsutismo**
+   - "Hirsutismo é o excesso de pelos grossos na mulher, em locais típicos do homem, como rosto e peito. Claudicação é mancar."
+   - _tela:_ [cartão de lei] dois cartões com ícones de pelo e de pé.
+5. **paliativo**
+   - "Cuidado paliativo é a abordagem para doença grave e sem cura: o objetivo deixa de ser curar e passa a ser aliviar o sofrimento físico, emocional, social e espiritual, do paciente e da família."
+   - _tela:_ [fluxograma] mão segurando outra mão, com quatro ícones de alívio em volta.
+6. **iatrogenia**
+   - "E iatrogenia é o dano causado pelo próprio cuidado de saúde, como o efeito ruim de um remédio ou de um procedimento."
+   - _tela:_ [cartão de lei] seringa com um sinal de alerta.
+7. **pergunta**
+   - "Pergunta-relâmpago: 'otalgia' é inflamação ou dor no ouvido?"
+   - _tela:_ [pergunta-relâmpago] o sufixo "algia" pisca.
+
+**Resumo:** "-ite inflamação · -algia dor · dis- dificuldade" · "Anasarca: edema geral" · "Paliativo: aliviar, não curar".
+
+**Questões-alvo:** 3d4c236b-864f-5924-b3dc-6d6f327e2862 · 6666fa7d-5642-5cb8-99bf-c784e02b49e6 · 91edf355-493c-58c7-9d99-4a93465cab3e
+
+> Fonte: Descritores em Ciências da Saúde (DeCS, decs.bvsalud.org); definição de cuidados paliativos da OMS (2002) e Política Nacional de Cuidados Paliativos, Portaria GM/MS 3.681/2024 (bvsms.saude.gov.br). ⚖️ Conferir o número da portaria da política de cuidados paliativos.
+
+---
+
+## VA-1063 · Odontologia: MTA, anomalias dentárias e materiais de moldagem
+`odontologia-diagnostico-anomalias-materiais`
+<!-- fila n=899 -->
+Odontologia clínica · 9 questões · fila nº 899
+
+1. **mta**
+   - "O MTA, agregado trióxido mineral, é usado para proteger a polpa exposta. Ele libera íons cálcio, deixa o meio alcalino e estimula as células a formar uma nova barreira de tecido duro."
+   - _tela:_ [fluxograma] polpa exposta → MTA → íons de cálcio → ponte de dentina se formando.
+2. **anomalias**
+   - "Anomalias dentárias podem ser de forma, número, tamanho, estrutura ou posição."
+   - _tela:_ [classificação em caixas] cinco caixas com um dente diferente em cada.
+3. **geminacao**
+   - "Duas que se confundem. Geminação: um único germe tenta se dividir em dois. Sai uma coroa dupla com uma raiz, e o número de dentes fica normal. Fusão: dois germes vizinhos se juntam, e fica um dente a menos na contagem."
+   - _tela:_ [tabela comparativa] geminação × fusão: um germe partindo × dois germes colando; contador de dentes embaixo.
+4. **estrutura**
+   - "Hipoplasia do esmalte é esmalte formado de menos, com manchas ou defeitos. Macrodontia é dente maior que o normal; microdontia, menor."
+   - _tela:_ [classificação em caixas] dente manchado e dois dentes de tamanhos diferentes.
+5. **moldagem**
+   - "Na moldagem de precisão, os elastômeros vencem: deformam pouco e voltam à forma. A silicona de adição é tão estável que dá para vazar o gesso mais de uma vez."
+   - _tela:_ [contador] molde sendo vazado duas vezes com o mesmo resultado.
+6. **gesso**
+   - "E o gesso tem tipos, do I ao V. Quanto maior o número, mais duro e mais preciso: o IV e o V são para troquel e modelos de trabalho de prótese."
+   - _tela:_ [pirâmide] cinco degraus de gesso com dureza crescente.
+7. **pergunta**
+   - "Pergunta-relâmpago: dois dentes que se juntaram e deixaram um a menos na arcada: geminação ou fusão?"
+   - _tela:_ [pergunta-relâmpago] o contador de dentes pisca.
+
+**Resumo:** "MTA: cálcio, pH alcalino, mineralização" · "Geminação: um germe · fusão: dois germes" · "Silicona de adição: estável".
+
+**Questões-alvo:** fe632217-16ed-5418-9345-3ee8b89aa6b4 · eb42ab5f-f35f-54b2-bfa7-04a395bcb232 · e887fd84-8106-50f6-a585-2cf9e582836f
+
+> Fonte: Neville, *Patologia oral e maxilofacial* (anomalias); Anusavice, *Phillips: Materiais Dentários* (moldagem e gesso); Torabinejad, *Endodontia* (MTA). Tema técnico, sem norma oficial.
+
+---
+
+## VA-1064 · Precauções padrão e as palavras do controle de infecção
+`precaucoes-padrao-outras-partes-controle-infeccao`
+<!-- fila n=909 -->
+Biossegurança e central de material e esterilização · 9 questões · fila nº 909
+
+1. **padrao**
+   - "Precaução padrão é tratar todo paciente como se pudesse transmitir algo. Não precisa saber o diagnóstico: vale para todos, sempre."
+   - _tela:_ [classificação em caixas] fila de pacientes, todos com o mesmo escudo.
+2. **itens**
+   - "Ela inclui: higiene das mãos; EPI conforme o risco, como luva, máscara, óculos e avental; cuidado com perfurocortantes; e a imunização do profissional, como hepatite B, tétano e gripe."
+   - _tela:_ [classificação em caixas] quatro ícones: mão, luva, caixa amarela, seringa de vacina.
+3. **luva**
+   - "Luva não dispensa lavar as mãos. Lava antes de calçar e depois de tirar."
+   - _tela:_ [fluxograma] lavar → luva → atender → tirar → lavar.
+4. **niveis**
+   - "Agora três palavras. Esterilização mata todas as formas de vida, inclusive esporos. Desinfecção elimina a maioria dos micróbios, mas não todos os esporos. Limpeza tira a sujeira e vem antes das duas."
+   - _tela:_ [pirâmide] três degraus: limpeza, desinfecção, esterilização, com o esporo só sumindo no topo.
+5. **spaulding**
+   - "O que define o nível é o uso do material. Crítico, que penetra tecido, exige esterilização. Semicrítico, que toca mucosa, pede no mínimo desinfecção de alto nível. Não crítico, que toca pele íntegra, limpeza ou desinfecção."
+   - _tela:_ [tabela comparativa] bisturi · espelho bucal · estetoscópio, cada um com seu nível.
+6. **assepsia**
+   - "E antissepsia é reduzir micróbios em tecido vivo, como a pele. Assepsia é o conjunto de cuidados para não contaminar o que está limpo."
+   - _tela:_ [tabela comparativa] mão com antisséptico × campo estéril protegido.
+7. **pergunta**
+   - "Pergunta-relâmpago: a desinfecção elimina os esporos bacterianos?"
+   - _tela:_ [pergunta-relâmpago] o esporo pisca no degrau do meio.
+
+**Resumo:** "Precaução padrão: para todos" · "Esterilização mata esporos; desinfecção não" · "Crítico, semicrítico, não crítico".
+
+**Questões-alvo:** b4c82d1f-b21a-55ae-9281-69c10ce1612f · f6849e37-e8ec-50f7-8c8a-5593cfac1c4e · 3b440a23-ad6a-56cf-82af-1710b857bb2d
+
+> Fonte: Anvisa, *Serviços odontológicos: prevenção e controle de riscos*, 2006 (bvsms.saude.gov.br/bvs/publicacoes/manual_odonto.pdf); RDC Anvisa 15/2012 (classificação de Spaulding); NR-32.
+
+---
+
+## VA-1065 · Os três planos da condição de saúde
+`tres-planos-condicao-saude`
+<!-- fila n=910 -->
+Processo saúde-doença · 9 questões · fila nº 910
+
+1. **zoom**
+   - "Dá para olhar a saúde com três zooms diferentes. Os autores chamam de planos: subindividual, individual e coletivo."
+   - _tela:_ [pirâmide] lupa se afastando em três níveis: célula, pessoa, cidade.
+2. **sub**
+   - "O plano subindividual é o do corpo por dentro: órgãos, células, genes, micróbios. É onde a biologia explica a doença."
+   - _tela:_ [pirâmide] primeiro nível com células e um vírus.
+3. **individual**
+   - "O plano individual é a pessoa inteira: hábitos, história, emoções, o jeito como vive."
+   - _tela:_ [pirâmide] segundo nível com uma pessoa e ícones de comida, sono e trabalho.
+4. **coletivo**
+   - "O plano coletivo vai além da soma das pessoas: olha como a sociedade se organiza, renda, moradia, trabalho, saneamento, e como isso faz grupos adoecerem mais ou menos."
+   - _tela:_ [pirâmide] terceiro nível com um bairro e setas de renda, casa e água.
+5. **coletiva**
+   - "É nesse plano que trabalha a saúde coletiva, que junta epidemiologia, política e planejamento, e ciências sociais."
+   - _tela:_ [classificação em caixas] três círculos se cruzando: epidemiologia, política, ciências sociais.
+6. **promocao**
+   - "E a promoção da saúde, pela Carta de Ottawa, é capacitar a comunidade para cuidar da própria qualidade de vida e participar das decisões."
+   - _tela:_ [cartão de lei] "Carta de Ottawa, 1986" com mãos levantadas.
+7. **pergunta**
+   - "Pergunta-relâmpago: estudar como a falta de esgoto num bairro aumenta a diarreia é olhar em qual plano?"
+   - _tela:_ [pergunta-relâmpago] os três níveis piscam.
+
+**Resumo:** "Subindividual: corpo por dentro" · "Individual: a pessoa" · "Coletivo: a sociedade" · "Ottawa: capacitar a comunidade".
+
+**Questões-alvo:** 760808b1-214d-574e-b876-945b43ac9b74 · 81ea730e-cc2b-57fd-862c-00f0772c633c · cb221c7e-ba1c-5a74-bf42-8f271bfe06e0
+
+> Fonte: Rouquayrol e Almeida Filho, *Epidemiologia & Saúde*, capítulo de processo saúde-doença; Carta de Ottawa, 1986 (bvsms.saude.gov.br/bvs/publicacoes/carta_ottawa.pdf). Tema teórico.
+
+---
+
+## VA-1066 · Urgências endodônticas: reconhecer pelo tipo de dor
+`urgencias-endodonticas-quadros-sintomas`
+<!-- fila n=911 -->
+Odontologia clínica · 9 questões · fila nº 911
+
+1. **dor**
+   - "Na urgência endodôntica, a dor conta a história. Pergunte: ela é provocada ou espontânea? Passa logo ou fica?"
+   - _tela:_ [fluxograma] árvore de decisão começando por "provocada?".
+2. **reversivel**
+   - "Pulpite reversível: dor provocada, por frio ou doce, curta, que some quando o estímulo sai. A polpa ainda se recupera se a causa for tratada."
+   - _tela:_ [contador] gráfico de dor com um pico curto que volta a zero.
+3. **irreversivel**
+   - "Pulpite irreversível: dor espontânea, forte, que persiste e pode irradiar. A polpa não volta mais: o caminho é tratar o canal."
+   - _tela:_ [contador] gráfico de dor que sobe sozinho e não desce.
+4. **necrose**
+   - "Na necrose, a polpa morreu e não responde ao teste de frio. A infecção pode sair pela ponta da raiz."
+   - _tela:_ [classificação em caixas] dente escurecido e um termômetro de frio sem resposta.
+5. **apical**
+   - "Na periodontite apical aguda, o dente dói ao morder e à percussão. No abscesso periapical agudo, há pus, inchaço e às vezes febre."
+   - _tela:_ [tabela comparativa] periodontite apical × abscesso: martelinho no dente × rosto inchado.
+6. **testes**
+   - "Para achar o dente, usam-se testes: frio, calor, elétrico. Quando a dor é difusa e o paciente não sabe nem se é em cima ou embaixo, o teste de anestesia ajuda a localizar."
+   - _tela:_ [classificação em caixas] bastão de gelo, calor, aparelho elétrico e seringa de anestésico.
+7. **pergunta**
+   - "Pergunta-relâmpago: dor espontânea que acorda o paciente à noite sugere pulpite reversível ou irreversível?"
+   - _tela:_ [pergunta-relâmpago] os dois gráficos piscam.
+
+**Resumo:** "Reversível: provocada e curta" · "Irreversível: espontânea e persistente" · "Dor à percussão: periodontite apical".
+
+**Questões-alvo:** 970972e7-e787-56e1-ae86-b08960c417c7 · 1d075ee5-4623-5f7e-b0ee-ca36167496a7 · d79771cf-3d9f-56f9-aacf-702b09f65dbf
+
+> Fonte: American Association of Endodontists, terminologia diagnóstica (2013); Lopes e Siqueira, *Endodontia: biologia e técnica*. Tema clínico, sem norma oficial.
+
+---
+
+## VA-1067 · Código de Ética do psicólogo: princípios e deveres
+`deveres-principios-codigo-etica`
+<!-- fila n=917 -->
+Ética e resoluções do CFP · 6 questões · fila nº 917
+
+1. **codigo**
+   - "O Código de Ética Profissional do Psicólogo é a Resolução CFP 10, de 2005. Ele começa por princípios fundamentais, os grandes eixos que orientam toda a prática."
+   - _tela:_ [cartão de lei] "Resolução CFP 010/2005" com sete colunas de um templo.
+2. **principios**
+   - "Entre os princípios: respeito à dignidade e aos direitos humanos; promover saúde e qualidade de vida e combater discriminação; responsabilidade social; e contribuir para universalizar o acesso da população à Psicologia."
+   - _tela:_ [classificação em caixas] as colunas acendem com ícones: balança, coração, sociedade, porta aberta.
+3. **poder**
+   - "Outro princípio pede ao psicólogo considerar as relações de poder onde atua e o impacto delas no seu trabalho, com posição crítica."
+   - _tela:_ [pirâmide] pirâmide de poder com uma lupa sobre ela.
+4. **deveres**
+   - "Depois vêm os deveres. Assumir só o que é capaz de fazer; prestar serviço de qualidade; informar a quem de direito o resultado do serviço; orientar e encaminhar quando necessário; e guardar sigilo."
+   - _tela:_ [fluxograma] lista de deveres sendo marcada com checks.
+5. **vedacoes**
+   - "E as vedações: nada de induzir convicções políticas, religiosas ou morais; nada de ser conivente com violência; nada de usar teste fora das regras."
+   - _tela:_ [classificação em caixas] três cartões riscados.
+6. **pergunta**
+   - "Pergunta-relâmpago: contribuir para levar a Psicologia a toda a população é um princípio ou uma vedação?"
+   - _tela:_ [pergunta-relâmpago] uma coluna e um cartão riscado piscam.
+
+**Resumo:** "Resolução CFP 010/2005" · "Princípios: dignidade, saúde, acesso, relações de poder" · "Deveres: competência, qualidade, sigilo".
+
+**Questões-alvo:** 8fa82f94-7160-565e-a6c2-03732ccca633 · d52f048b-ae40-5942-a044-fd8e14bced68 · 3fa63677-244d-513e-94c0-fad904ff53de
+
+> Fonte: Código de Ética Profissional do Psicólogo, Resolução CFP 010/2005, princípios fundamentais e arts. 1º e 2º (site.cfp.org.br). ⚖️ Conferir se o CFP publicou código novo depois de 2005.
+
+---
+
+## VA-1068 · De DST para IST: por que a sigla mudou
+`sigla-dst-foi-substituida`
+<!-- fila n=926 -->
+Doenças transmissíveis · 6 questões · fila nº 926
+
+1. **antes**
+   - "Durante anos se falou em DST, doenças sexualmente transmissíveis. Em 2016, o Ministério da Saúde passou a usar IST: infecções sexualmente transmissíveis."
+   - _tela:_ [linha do tempo] a letra D se transforma em I, com o ano 2016.
+2. **motivo**
+   - "O motivo: a pessoa pode estar infectada e transmitir sem ter nenhum sinal de doença. Infecção é mais amplo que doença."
+   - _tela:_ [tabela comparativa] pessoa com sintomas × pessoa sem sintomas, ambas com o mesmo micróbio.
+3. **latente**
+   - "Isso tem a ver com o período latente: a infecção está ali, mas sem sintomas. Em várias IST, mesmo sem sintoma, a transmissão acontece."
+   - _tela:_ [linha do tempo] trecho silencioso da linha, com um ponto de transmissão aceso.
+4. **exemplos**
+   - "Sífilis, HIV, hepatite B, HPV, clamídia e gonorreia podem passar meses ou anos sem sintomas."
+   - _tela:_ [classificação em caixas] seis micróbios estilizados com um selo "pode ser silenciosa".
+5. **consequencia**
+   - "Por isso o cuidado não espera sintoma: testagem regular, camisinha, vacina contra HPV e hepatite B, e tratar também a parceria sexual."
+   - _tela:_ [classificação em caixas] quatro ícones: tubo de teste, preservativo, seringa, casal.
+6. **pergunta**
+   - "Pergunta-relâmpago: uma pessoa sem nenhum sintoma pode transmitir uma IST?"
+   - _tela:_ [pergunta-relâmpago] a pessoa sem sintomas pisca.
+
+**Resumo:** "DST virou IST em 2016" · "Infecção pode não virar doença visível" · "Sem sintoma também transmite".
+
+**Questões-alvo:** 66317998-dce4-5a2d-b07d-5114220b7f38 · 3c29f090-d7f6-5c0d-98fa-cebf58e5e338 · 4a30f23c-cce3-5871-9e1e-f23bfc8b801e
+
+> Fonte: Decreto 8.901/2016, que renomeou o departamento do MS para IST; *PCDT para Atenção Integral às Pessoas com IST* (MS, 2022, gov.br/aids). ⚖️ Conferir a edição vigente do PCDT.
+
+---
+
+## VA-1069 · Testes para crianças e adolescentes: idade e construto
+`testes-avaliam-desenvolvimento-infantil`
+<!-- fila n=927 -->
+Avaliação psicológica e testes · 6 questões · fila nº 927
+
+1. **par**
+   - "Escolher um teste psicológico é casar duas coisas: o construto que se quer medir e a idade de quem será avaliado. Um teste ótimo na idade errada vira teste inválido."
+   - _tela:_ [tabela comparativa] duas colunas, construto e idade, ligadas por uma linha.
+2. **pequenos**
+   - "Para crianças pequenas, que ainda não leem, existem testes de inteligência não verbal, com figuras, quebra-cabeças e categorias, feitos para a faixa de 2 anos e meio a 7."
+   - _tela:_ [classificação em caixas] criança montando peças com uma régua de idade 2½–7.
+3. **humor**
+   - "Para sintomas depressivos em crianças e adolescentes, há escalas e inventários específicos para essa idade. Os de adulto não servem."
+   - _tela:_ [classificação em caixas] nuvem cinza com a etiqueta "infantojuvenil".
+4. **carreira**
+   - "Para quem está escolhendo profissão, entram os testes de interesses e de habilidades, que ajudam a orientação vocacional."
+   - _tela:_ [classificação em caixas] bússola com setas para profissões.
+5. **satepsi**
+   - "Em todos os casos, o teste precisa ter parecer favorável no SATEPSI e normas para a idade e a população. O próprio sistema informa a faixa etária de cada um."
+   - _tela:_ [cartão de lei] selo do SATEPSI com uma régua de idades embaixo.
+6. **pergunta**
+   - "Pergunta-relâmpago: um inventário de personalidade feito para adultos pode ser aplicado numa criança de 7 anos?"
+   - _tela:_ [pergunta-relâmpago] a régua de idade pisca.
+
+**Resumo:** "Construto + idade" · "Criança pequena: testes não verbais" · "Só com SATEPSI favorável e norma para a idade".
+
+**Questões-alvo:** ef7cfb3c-413d-580d-8537-ae3509d21333 · 2dca60dc-8619-5172-acc1-bad1acfcdd17 · 4293649a-ef6d-5aa8-8048-20de034d7e61
+
+> Fonte: Resolução CFP 31/2022; lista de testes favoráveis em satepsi.cfp.org.br. ⚖️ Os testes citados nas questões precisam ter a situação conferida no SATEPSI; o roteiro não nomeia nenhum para não envelhecer.
+
+---
+
+## VA-1070 · Descongelar e conservar alimentos com segurança
+`descongelamento-seguro`
+<!-- fila n=931 -->
+Higiene e manipulação de alimentos · 16 questões · fila nº 931
+
+1. **perigo**
+   - "Bactéria adora temperatura morna. Entre 5 e 60 graus, ela se multiplica rápido. É a zona de perigo."
+   - _tela:_ [contador] termômetro com a faixa 5–60 °C em vermelho.
+2. **descongelar**
+   - "Por isso, descongelar na pia, em temperatura ambiente, não pode. O certo é na geladeira, abaixo de 5 graus, ou por um método que não deixe a superfície esquentar, como o micro-ondas quando o alimento vai direto para o fogo."
+   - _tela:_ [tabela comparativa] carne na pia riscada × carne na geladeira com 5 °C.
+3. **recongelar**
+   - "Descongelou, não recongela. Se ficou na geladeira, use no prazo do serviço."
+   - _tela:_ [fluxograma] congelado → descongelado → seta de volta riscada.
+4. **coccao**
+   - "No cozimento, o centro do alimento precisa chegar a 70 graus, para matar os micróbios."
+   - _tela:_ [contador] termômetro espetado no centro de um frango chegando a 70.
+5. **manter**
+   - "Depois de pronto: quente, acima de 60 graus; frio, abaixo de 5. Nada de deixar parado no meio do caminho."
+   - _tela:_ [tabela comparativa] buffet quente > 60 × geladeira < 5.
+6. **risco**
+   - "Alimentos muito manipulados e deixados fora da geladeira, como maionese, recheios e molhos, são os campeões de intoxicação. A toxina de algumas bactérias resiste até ao reaquecimento."
+   - _tela:_ [classificação em caixas] pote de maionese e bolo recheado com um relógio passando.
+7. **pergunta**
+   - "Pergunta-relâmpago: deixar a carne descongelando na pia durante a manhã é permitido?"
+   - _tela:_ [pergunta-relâmpago] carne na pia pisca.
+
+**Resumo:** "Zona de perigo: 5 a 60 °C" · "Descongelar na geladeira" · "Cocção 70 °C · quente > 60 · frio < 5".
+
+**Questões-alvo:** 2bd1154d-2ff0-529c-b41c-25a08b777e0d · 01aeda63-87c0-5f5b-a650-06f5e4003f46 · 24c85189-3ada-5ab2-8d03-c22a9d36b192
+
+> Fonte: RDC Anvisa 216/2004, itens 4.8.9 a 4.8.16 (bvsms.saude.gov.br/bvs/saudelegis/anvisa/2004/res0216_15_09_2004.html). ⚖️ Conferir se a 216/2004 foi substituída na consolidação de normas de alimentos da Anvisa.
