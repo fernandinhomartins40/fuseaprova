@@ -281,3 +281,277 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) de
 > 🎯 Questões-alvo: 00d08a36-95b5-5f6f-bff6-859922454af0, 3d39c66b-6bc8-5e0b-8fdf-7b227aa5d74c, 15d85310-66e7-5a60-b6c2-40629e660a49, 06fb3a78-5fc9-57c5-afdb-e3c95b1f9533, 0f04e01d-68db-567e-8856-d003b944bcb4
 > ⚖️ NR-1 (campo de aplicação; gerenciamento de riscos e ordem das medidas de prevenção); NR-35 (trabalho acima de 2 m com risco de queda). Fonte: gov.br/trabalho-e-emprego, normas regulamentadoras vigentes.
 > Slug revisto: a fila sugeria `seguranca-trabalho-nrs-epi-epc`, que repete o VA-113 (`epi-epc`). Este vídeo trata das NRs; as questões só de EPI podem ir para o VA-113.
+
+---
+
+## VA-611 · Alfabetização e letramento: diferentes e juntos
+`alfabetizacao-letramento-como-processo-amplo` · Alfabetização e letramento · 14 questões · fila n.º 63 · Educação (roxo)
+
+1. **alfabetizacao**
+   - "Alfabetização é aprender o sistema de escrita: entender que as letras representam os sons da fala e dominar as suas convenções."
+   - _tela:_ **fluxograma** de lousa: som /b/ → letra B → sílaba BA → palavra BALA.
+2. **letramento**
+   - "Letramento é usar a leitura e a escrita na vida: ler um bilhete, uma receita, uma notícia, escrever uma lista de compras."
+   - "A palavra vem do inglês literacy, e no Brasil foi difundida por Magda Soares."
+   - _tela:_ **classificação em caixas**: bilhete, receita, jornal e lista caindo numa caixa "práticas sociais".
+3. **diferentes-e-juntos**
+   - "São processos diferentes, mas que caminham juntos. A ideia é alfabetizar letrando: ensinar o código dentro de textos de verdade."
+   - _tela:_ **tabela comparativa** que se monta: alfabetização (o código) × letramento (o uso), com uma seta dupla no meio.
+4. **amplo**
+   - "Letramento não acaba na escola nem é só o digital. A pessoa segue se letrando a vida toda, com novos gêneros de texto."
+   - _tela:_ **linha do tempo** da criança ao adulto, com textos novos aparecendo.
+5. **pergunta**
+   - "Pergunta-relâmpago: quem decifra as palavras, mas não entende um aviso de ônibus, está alfabetizado ou letrado? Alfabetizado, ainda pouco letrado."
+   - _tela:_ **pergunta-relâmpago** com um aviso de ônibus.
+
+**Resumo:** "Alfabetização: o código" · "Letramento: o uso social" · "Alfabetizar letrando".
+
+> 🎯 Questões-alvo: 0b46b27a-b946-5330-a76c-ec9b7c6b7927, 3693284d-ac4a-555c-b513-fcf919bef662, 394397e3-2dcf-5e4a-ad36-ce9cce4bf6f5, 5be6e176-e1e7-5862-9e8f-a098cc636225, 6b233ab2-9a3e-5d13-962c-04d52cd666f4
+> ⚖️ Conceitos de Magda Soares (Letramento: um tema em três gêneros, 1998); BNCC, Ensino Fundamental, Língua Portuguesa (alfabetização nos dois primeiros anos), basenacionalcomum.mec.gov.br.
+
+---
+
+## VA-612 · O brincar na Educação Infantil
+`brincar-educacao-infantil` · Educação infantil · 14 questões · fila n.º 64 · Educação (roxo)
+
+1. **eixo**
+   - "Na Educação Infantil, brincar não é passatempo nem prêmio do fim da aula. Junto com as interações, é o eixo de tudo o que se aprende."
+   - _tela:_ **pirâmide** com "interações e brincadeira" na base, sustentando aprendizagens e desenvolvimento.
+2. **faz-de-conta**
+   - "No faz de conta, a criança brinca de médico, de mercado, de família. Ela reproduz e reinventa o que vê no dia a dia."
+   - "Assim desenvolve imaginação, linguagem, regras de convivência e compreensão do mundo."
+   - _tela:_ **classificação em caixas**: médico, mercado e casinha, cada um ligado a uma habilidade.
+3. **intencao**
+   - "O professor planeja o brincar: organiza o espaço, escolhe materiais, observa e registra. Brincadeira livre também tem intenção pedagógica."
+   - _tela:_ **fluxograma**: planejar o espaço → brincar → observar → registrar → replanejar.
+4. **adaptacao**
+   - "Na chegada à creche, a adaptação é responsabilidade da escola: acolher, planejar com calma, respeitar o tempo de cada criança e conversar com a família."
+   - _tela:_ **linha do tempo** da primeira semana, com o tempo de permanência crescendo aos poucos.
+5. **pergunta**
+   - "Pergunta-relâmpago: brincar é um direito de aprendizagem da BNCC? Sim, é um dos seis."
+   - _tela:_ **pergunta-relâmpago** com o verbo "brincar" num balão.
+
+**Resumo:** "Interações e brincadeira: os eixos" · "Faz de conta ensina o mundo" · "Brincar também se planeja" · "Adaptação: a escola acolhe".
+
+> 🎯 Questões-alvo: 949ba9b9-0975-5902-9b7d-dd7d03279073, b37180ea-7caf-5a02-baea-3a6d6165dc66, d93c9f15-5fa8-5204-941f-b65ebc91ad9c, 05830d57-c0d3-53e8-bf3a-14bbefa16420, 1605037f-0f8c-5b87-9de3-43f9f45a465d
+> ⚖️ Resolução CNE/CEB 5/2009 (DCNEI), art. 9º; BNCC, Educação Infantil (direitos de aprendizagem). Fontes: portal.mec.gov.br; basenacionalcomum.mec.gov.br.
+> Diferença para o VA-056 (BNCC na Educação Infantil): aqui o foco é a prática do brincar e da adaptação.
+
+---
+
+## VA-613 · O que a escola comunica ao Conselho Tutelar
+`que-escola-comunica-ao-conselho` · Estatuto da Criança e do Adolescente (ECA) · 11 questões · fila n.º 70 · Social (rosa)
+
+1. **conselho**
+   - "O Conselho Tutelar é um órgão permanente e autônomo, que não julga. Ele zela pelos direitos da criança e do adolescente."
+   - "Cada município tem pelo menos um, com cinco membros escolhidos pela população, para mandato de quatro anos."
+   - _tela:_ **cartão de lei** com o art. 131 e as palavras "permanente", "autônomo" e "não jurisdicional" destacadas; **contador** "5 membros · 4 anos".
+2. **artigo-56**
+   - "O artigo 56 do ECA diz o que os dirigentes das escolas comunicam ao Conselho. Primeiro, maus-tratos envolvendo alunos."
+   - "Segundo, faltas injustificadas repetidas e evasão escolar, depois de esgotados os recursos da escola. Terceiro, elevados níveis de repetência."
+   - "Em 2025 entrou um quarto caso: negligência, abuso ou abandono."
+   - _tela:_ **classificação em caixas**: quatro caixas acendendo na ordem, a quarta com selo "novo".
+3. **atualizacao**
+   - "E atenção: o texto falava em escolas de ensino fundamental. Desde 2026, vale para toda a educação básica."
+   - _tela:_ **linha do tempo**: 1990 "ensino fundamental" → 2026 "educação básica".
+4. **suspeita**
+   - "Pelo artigo 13, até a suspeita de castigo físico ou maus-tratos já deve ser comunicada. Não é preciso ter certeza."
+   - _tela:_ **fluxograma**: suspeita → escola comunica → Conselho Tutelar.
+5. **pegadinha**
+   - "Repare nas palavras: faltas injustificadas, e não justificadas; níveis elevados de repetência, e não baixos. Atraso não está na lista."
+   - _tela:_ **pergunta-relâmpago**: palavras trocadas riscadas em vermelho.
+
+**Resumo:** "Conselho: permanente, autônomo, não julga" · "Maus-tratos, faltas e evasão, repetência" · "Desde 2026: educação básica" · "Suspeita já se comunica".
+
+> 🎯 Questões-alvo: 80654b4d-e18c-587a-b02e-11f49d734730, 0e94dd2d-3485-5ced-b71a-30b30b0cff7d, 53c55341-3e7a-53f7-9e0f-d95a26b0f165, 578f650f-2322-529b-b676-f20b88cc43bd, a02ef06c-c626-5e51-9fa2-a35cbdc399e6
+> ⚖️ ECA (Lei 8.069/1990), arts. 13, 56 (caput pela Lei 15.555/2026; inciso IV pela Lei 15.240/2025), 131 e 132 (Lei 13.824/2019). Fonte: planalto.gov.br/ccivil_03/leis/l8069.htm, conferido em 08/12/2026.
+> Atenção para a banca: questões antigas usam "ensino fundamental"; o vídeo explica as duas redações.
+
+---
+
+## VA-614 · O objeto de estudo da Didática
+`qual-objeto-estudo-didatica` · Didática e avaliação · 13 questões · fila n.º 71 · Educação (roxo)
+
+1. **objeto**
+   - "A Didática estuda o ensino: como o professor organiza o processo para que o aluno aprenda."
+   - "Avaliação, planejamento e métodos fazem parte dela, mas o objeto central é o processo de ensino."
+   - _tela:_ **pirâmide**: "ensino" no topo; planejamento, métodos e avaliação embaixo.
+2. **triade**
+   - "No centro está a relação entre professor, aluno e conhecimento. O vínculo entre professor e aluno interfere, e muito, na aprendizagem."
+   - _tela:_ **fluxograma** em triângulo: professor ⇄ aluno ⇄ conhecimento.
+3. **curriculo**
+   - "Currículo diz o que ensinar. Didática diz como ensinar, transformando o conteúdo em algo que o aluno consegue aprender."
+   - _tela:_ **tabela comparativa**: currículo (o quê) × didática (como).
+4. **candau**
+   - "Vera Candau critica a didática tecnicista dos anos 60 e 70, centrada em técnica, controle e padronização."
+   - "Ela propõe uma didática que olhe as dimensões humana, técnica e político-social, e depois uma didática intercultural, que valoriza as diferenças."
+   - _tela:_ **linha do tempo**: anos 70, tecnicismo → anos 80, didática multidimensional → hoje, intercultural crítica.
+
+**Resumo:** "Objeto da Didática: o ensino" · "Professor, aluno e conhecimento" · "Currículo: o quê · Didática: como" · "Candau: contra o tecnicismo".
+
+> 🎯 Questões-alvo: 2483bea0-ad54-5682-ba4b-db5f1584f078, 31205d71-2e82-5973-8a6b-3f53d0a136d8, 58fbd02c-00db-5de2-b7ac-06376919e3a6, 791d2d53-e878-543a-9615-e080c399fc61, 82e46b0f-9021-5af1-852a-8a1a40f6a988
+> ⚖️ Tema teórico, sem norma. Autores: Libâneo (Didática, 1994) e Vera Maria Candau (A didática em questão, 1983; Didática crítica intercultural, 2012).
+
+---
+
+## VA-615 · Níveis, etapas e modalidades da educação
+`niveis-etapas-modalidades-educacao` · LDB (Lei 9.394/1996) · 13 questões · fila n.º 72 · Educação (roxo)
+
+1. **dois-niveis**
+   - "Pela LDB, a educação escolar tem só dois níveis: a educação básica e a educação superior."
+   - _tela:_ **classificação em caixas**: duas caixas grandes, "básica" e "superior".
+2. **tres-etapas**
+   - "A educação básica tem três etapas: educação infantil, ensino fundamental e ensino médio."
+   - _tela:_ **linha do tempo** de idades: 0 → infantil → 6 anos, fundamental → 15, médio → 17.
+3. **infantil**
+   - "A educação infantil é a primeira etapa. Busca o desenvolvimento integral da criança de até cinco anos: físico, psicológico, intelectual e social."
+   - "Creche, até três anos. Pré-escola, de quatro a cinco."
+   - _tela:_ **tabela comparativa**: creche × pré-escola, com idades.
+4. **modalidades**
+   - "Modalidades são formas de oferta que atravessam as etapas: educação de jovens e adultos, educação especial, educação profissional e tecnológica, educação do campo, indígena, quilombola, a distância e a educação bilíngue de surdos."
+   - _tela:_ **classificação em caixas**: faixas coloridas cortando as três etapas na horizontal.
+5. **pergunta**
+   - "Pergunta-relâmpago: EJA é nível, etapa ou modalidade? Modalidade."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "2 níveis: básica e superior" · "3 etapas: infantil, fundamental, médio" · "Modalidades atravessam as etapas".
+
+> 🎯 Questões-alvo: 36d11b1b-dc7b-56b6-8653-fd035f4d95c6, f145bad3-cacd-5b85-94a6-2e4b6674c5dc, 06af71ba-ac7c-5960-8fa5-5c6889f64aae, 09c7a23e-8df8-59e6-914b-49d39225d638, 64e02283-5d1d-5754-abfc-9a51ff0aa0e4
+> ⚖️ LDB, arts. 21, 29, 30, 32, 35, 37, 39, 58, 60-A (Lei 14.191/2021, bilíngue de surdos) e 78-79. Fonte: planalto.gov.br/ccivil_03/leis/l9394.htm.
+
+---
+
+## VA-616 · Diretrizes Curriculares Nacionais: os três princípios
+`diretrizes-curriculares-nacionais-educacao-basica` · Legislação educacional · 13 questões · fila n.º 73 · Educação (roxo)
+
+1. **o-que-sao**
+   - "As Diretrizes Curriculares Nacionais são normas do Conselho Nacional de Educação. Elas orientam como as escolas organizam, articulam, desenvolvem e avaliam as suas propostas pedagógicas."
+   - _tela:_ **cartão de lei** "Resolução CNE/CEB nº 4/2010 · DCN gerais da Educação Básica".
+2. **formacao-comum**
+   - "A educação básica deve garantir a formação comum para a cidadania e dar meios para progredir no trabalho e nos estudos."
+   - _tela:_ **fluxograma**: educação básica → cidadania + trabalho + estudos posteriores.
+3. **tres-principios**
+   - "As diretrizes trazem três grupos de princípios. Éticos: autonomia, responsabilidade, solidariedade e respeito ao bem comum."
+   - "Políticos: direitos e deveres de cidadania, criticidade e respeito à ordem democrática. Estéticos: sensibilidade, criatividade e diversidade de manifestações culturais."
+   - _tela:_ **tabela comparativa** de três colunas que se monta: ético × político × estético.
+4. **bncc**
+   - "As diretrizes não foram substituídas pela BNCC. A BNCC veio depois, apoiada nelas, e as duas valem juntas."
+   - _tela:_ **linha do tempo**: 1998, diretrizes do fundamental → 2010, DCN gerais → 2017, BNCC.
+5. **pergunta**
+   - "Pergunta-relâmpago: criatividade é princípio ético, político ou estético? Estético."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "DCN: normas do CNE" · "Ético, político e estético" · "BNCC não substitui as DCN".
+
+> 🎯 Questões-alvo: ceca7e35-137e-5d6e-a561-38c8a4eacadc, fe29f1db-d072-5692-8ff3-6399f3a26381, ffe5b372-22ca-5361-898e-869209fd8593, 0ea8655c-9af7-5508-a4d4-c0b7d25fa1f8, 6f516c92-6a00-56e2-bd2d-6c85b8cd2da4
+> ⚖️ Parecer CNE/CEB 4/1998 e Resolução CNE/CEB 2/1998 (DCN do Ensino Fundamental); Resolução CNE/CEB 4/2010 (DCN gerais); LDB, art. 22. Fontes: portal.mec.gov.br (CNE); planalto.gov.br.
+
+---
+
+## VA-617 · As cinco áreas do Ensino Fundamental na BNCC
+`areas-conhecimento-ensino-fundamental` · BNCC (Base Nacional Comum Curricular) · 12 questões · fila n.º 80 · Educação (roxo)
+
+1. **cinco**
+   - "Na BNCC, o Ensino Fundamental tem cinco áreas do conhecimento. As áreas fazem os componentes conversarem, sem apagar o que cada um tem de próprio."
+   - _tela:_ **classificação em caixas**: cinco caixas coloridas se abrindo.
+2. **linguagens**
+   - "Linguagens é a maior: Língua Portuguesa, Arte, Educação Física e, nos anos finais, Língua Inglesa."
+   - "Educação Física está em Linguagens porque as práticas corporais são formas de expressão."
+   - _tela:_ **tabela comparativa**: anos iniciais (3 componentes) × anos finais (4 componentes).
+3. **outras**
+   - "Matemática tem um componente, a Matemática. Ciências da Natureza, só Ciências. Ciências Humanas, Geografia e História. E Ensino Religioso, só Ensino Religioso."
+   - _tela:_ **contador** em cada caixa: 1, 1, 2, 1.
+4. **transicao**
+   - "A BNCC também pede cuidado na passagem da Educação Infantil para o Fundamental: acolher, aproveitar o que a criança já sabe e dar continuidade."
+   - _tela:_ **linha do tempo**: ponte ligando a pré-escola ao 1º ano.
+5. **pergunta**
+   - "Pergunta-relâmpago: Arte fica em qual área? Linguagens."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "5 áreas" · "Linguagens: Português, Arte, Ed. Física, Inglês" · "Humanas: Geografia e História".
+
+> 🎯 Questões-alvo: 2af25cfd-6ed7-5d8a-8191-af7922065756, 7a9ff6ae-d489-543a-8b70-b33d6c5af97a, eca0295f-5721-507f-8e29-2835e06ddf99, f4433d0f-1866-5351-9149-5c265c6ee1d1, d0bc319d-49c2-55fa-82c0-504eb937586d
+> ⚖️ BNCC (Resolução CNE/CP 2/2017), Ensino Fundamental, quadro das áreas e componentes; Parecer CNE/CEB 11/2010. Fonte: basenacionalcomum.mec.gov.br.
+> Atenção: a questão 7a9ff6ae tem gabarito que parece contrariar as "cinco áreas" da BNCC; vale revisão da banca interna antes de ligar o vídeo.
+
+---
+
+## VA-618 · DCNEI: o que as diretrizes da Educação Infantil pedem
+`eixos-estruturantes-educacao-infantil-dcnei` · Educação infantil · 12 questões · fila n.º 81 · Educação (roxo)
+
+1. **crianca**
+   - "As Diretrizes da Educação Infantil, de 2009, veem a criança como sujeito histórico e de direitos, que brinca, imagina, pergunta e produz cultura."
+   - _tela:_ **cartão de lei** "Resolução CNE/CEB nº 5/2009 · art. 4º", com "sujeito histórico e de direitos" destacado.
+2. **eixos**
+   - "As práticas pedagógicas têm dois eixos estruturantes: as interações e a brincadeira."
+   - _tela:_ **pirâmide** com duas colunas, "interações" e "brincadeira", sustentando o currículo.
+3. **principios**
+   - "A proposta segue princípios éticos, como autonomia e respeito às diferenças; políticos, como cidadania e criticidade; e estéticos, como sensibilidade, criatividade e ludicidade."
+   - _tela:_ **classificação em caixas**: ético, político e estético.
+4. **avaliacao**
+   - "Na Educação Infantil, a avaliação acompanha e registra o desenvolvimento, sem objetivo de selecionar, promover ou classificar a criança."
+   - _tela:_ **tabela comparativa**: "observar e registrar" ✓ × "nota, reprovação, ranking" ✗.
+5. **corte**
+   - "E a idade de corte: a matrícula obrigatória na pré-escola é para quem tem quatro anos completos até 31 de março."
+   - _tela:_ **linha do tempo** com o calendário marcando 31 de março.
+
+**Resumo:** "Criança: sujeito de direitos" · "Eixos: interações e brincadeira" · "Avaliação sem classificar".
+
+> 🎯 Questões-alvo: 982b9416-24d3-58f8-bb0e-3adf0337bbe9, 1605037f-0f8c-5b87-9de3-43f9f45a465d, 33665342-b80e-5f63-8258-bf8f23836099, 39d72133-05a8-508d-898d-755488ad5c95, 4a8963ce-8b20-5fd1-a5ad-e7f00ce3e3af
+> ⚖️ Resolução CNE/CEB 5/2009 (DCNEI), arts. 4º, 5º, § 2º, 6º, 9º e 10. Fonte: portal.mec.gov.br (CNE).
+> Slug revisto: a fila sugeria `eixos-estruturantes-educacao-infantil-nas`, cortado no meio.
+
+---
+
+## VA-619 · Função social da escola e diversidade
+`funcao-social-escola-diversidade` · Fundamentos da educação · 11 questões · fila n.º 93 · Educação (roxo)
+
+1. **instituicao**
+   - "A escola é uma instituição social. Ela não vive isolada: recebe a comunidade, a cultura e os problemas de fora, e devolve formação."
+   - _tela:_ **mapa** de bairro com a escola no centro, ligada a casas, posto de saúde e praça.
+2. **funcao**
+   - "A sua função social é garantir a todos o conhecimento sistematizado, ligado à vida real, para a formação integral da pessoa."
+   - _tela:_ **fluxograma**: conhecimento + realidade do aluno → formação integral.
+3. **finalidades**
+   - "A LDB diz as finalidades: o pleno desenvolvimento do educando, o preparo para a cidadania e a qualificação para o trabalho. As três juntas, não só o mercado."
+   - _tela:_ **cartão de lei** com o art. 2º e as três finalidades destacadas.
+4. **diversidade**
+   - "Entre os princípios do ensino está a consideração com a diversidade étnico-racial. Respeitar a diferença é parte da função da escola, não um extra."
+   - _tela:_ **classificação em caixas**: rostos diferentes entrando numa mesma sala.
+5. **pegadinha**
+   - "Desconfie de alternativa que diz que a escola só prepara para o trabalho, só ensina conteúdo ou que é isolada da sociedade."
+   - _tela:_ **pergunta-relâmpago** com três frases riscadas.
+
+**Resumo:** "Escola: instituição social" · "Conhecimento ligado à vida" · "Desenvolvimento, cidadania e trabalho".
+
+> 🎯 Questões-alvo: d5e620fa-09ed-5ccc-b46f-c6765df2d051, 480795e2-0923-59e3-9c2a-60337e37b895, 9bfe5b6f-87a1-5bdd-a881-a24f7ec5c5f4, a54eeb76-cc2c-5b96-9bba-15ad52661e89, f484da7f-39e0-585e-bbe7-b8765d614f49
+> ⚖️ LDB, arts. 2º e 3º, XII (Lei 12.796/2013). Fonte: planalto.gov.br. Apoio: Saviani (Pedagogia histórico-crítica), Libâneo.
+
+---
+
+## VA-620 · As fases da história da educação brasileira
+`fases-historia-educacao-brasileira` · Fundamentos da educação · 11 questões · fila n.º 94 · Educação (roxo)
+
+1. **colonia**
+   - "A história da educação no Brasil começa com os jesuítas, em 1549, que ensinavam e catequizavam."
+   - "Em 1759, o Marquês de Pombal expulsa os jesuítas e cria as aulas régias, pagas pela Coroa."
+   - _tela:_ **linha do tempo** que avança da esquerda para a direita: 1549 jesuítas → 1759 Pombal.
+2. **imperio-republica**
+   - "No Império, a escola elementar ficou a cargo das províncias, e o ensino era para poucos."
+   - "Na Primeira República, de 1889 a 1930, surgem as primeiras tentativas de pensar um sistema, mas o povo seguia com pouco além de ler e escrever."
+   - _tela:_ a linha continua: 1822 Império → 1889 República.
+3. **vargas**
+   - "Na Era Vargas, a partir de 1930, vêm as reformas modernas: o Ministério da Educação e Saúde e, em 1932, o Manifesto dos Pioneiros da Educação Nova, a favor da escola pública, laica e gratuita."
+   - _tela:_ **cartão de lei** estilizado "Manifesto dos Pioneiros · 1932".
+4. **ldbs**
+   - "Depois, as leis de diretrizes: 1961, a primeira LDB; 1971, na ditadura, a reforma do ensino técnico; e 1996, a LDB atual, já com a Constituição de 1988."
+   - "Em 2014, o PNE com 20 metas; em 2026, o novo PNE."
+   - _tela:_ **linha do tempo** final com 1961, 1971, 1988, 1996, 2014 e 2026.
+5. **pergunta**
+   - "Pergunta-relâmpago: as reformas modernas da educação nascem em qual era? Na Era Vargas."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Jesuítas → Pombal → Império → República" · "1930: Era Vargas e Pioneiros" · "LDBs: 1961, 1971, 1996".
+
+> 🎯 Questões-alvo: 3286ff9e-d2c2-551b-97cb-af459f5ab11d, 3430b269-c3fc-5c0b-920b-e0e2aaa4d274, 8927c5ce-ff1b-5c5d-8fca-c4ebe2b6907a, bb49e09c-d8e5-5415-ba93-25c3f52f63c8, dbfa7e5a-b14f-5416-b901-e32b335e9b31
+> ⚖️ Lei 4.024/1961, Lei 5.692/1971, Lei 9.394/1996, Lei 13.005/2014 e Lei 15.388/2026 (planalto.gov.br). Apoio: Saviani, História das ideias pedagógicas no Brasil.
