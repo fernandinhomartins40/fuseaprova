@@ -162,6 +162,13 @@
       "when": 1795819641304,
       "tag": "0022_redacao_aulas",
       "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "7",
+      "when": 1796743337332,
+      "tag": "0023_autorais_palmital",
+      "breakpoints": true
     }
   ]
 }

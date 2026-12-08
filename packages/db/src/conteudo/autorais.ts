@@ -1,0 +1,383 @@
+/**
+ * D52: questões autorais (Leis de Palmital, Professor e comuns fracos), dos arquivos
+ * `dados/autorais/**\/<assunto>.json`. Entram como `rascunho`: o dono revisa e publica no painel.
+ *
+ * - `garantirEstruturaAutoral`: os assuntos novos, a unidade "Leis de Palmital" e uma seção (3
+ *   lições e o baú) por assunto, com os mesmos ids da migração 0023. A trilha só mostra a seção
+ *   depois de uma lição de questões publicadas, e só para os cargos da regra (API, foco.ts).
+ * - `importarAutorais`: valida (Zod do shared), mostra o antes e o depois e, com `confirmar`, grava.
+ *   O id da questão vem do assunto e do enunciado: rodar de novo não duplica, e a questão que já
+ *   existe não é tocada (pode já ter sido revisada no painel).
+ */
+import { createHash } from 'node:crypto';
+import { and, count, eq, inArray, sql } from 'drizzle-orm';
+import { AREAS_CARGO, type AreaCargo, type SlugDisciplina } from '@fuse/shared';
+import {
+  areasDoAssuntoAutoral,
+  ArquivoAutoral,
+  ASSUNTOS_AUTORAIS_PALMITAL,
+  cargosDivergentes,
+  type AssuntoAutoral,
+} from '@fuse/shared/palmital2026';
+import type { BancoDados } from '../cliente.js';
+import {
+  assuntos,
+  auditoria,
+  concursos,
+  disciplinas,
+  licoes,
+  questoes,
+  secoes,
+  unidades,
+} from '../schema/tabelas.js';
+import { CONCURSO_PALMITAL } from '../seed/dados-base.js';
+import { idFixo } from '../seed/ids.js';
+import { LICOES_NORMAIS_POR_SECAO, TITULO_AREA, TITULO_UNIDADE } from './pacote.js';
+
+interface PlanoUnidade {
+  chave: string;
+  titulo: string;
+  disciplina: SlugDisciplina;
+  area: AreaCargo | null;
+  ordem: number;
+}
+
+/** A matéria "Leis de Palmital": antes das específicas administrativas, onde estão os 4 cargos. */
+const LEIS_DE_PALMITAL: PlanoUnidade = {
+  chave: 'trilha:leis-palmital',
+  titulo: 'Leis de Palmital',
+  disciplina: 'especificos',
+  area: 'administrativo',
+  ordem: 19,
+};
+
+/** Unidade da seção do assunto (as chaves e ordens são as do pacote de conteúdo). */
+export function unidadeDoAssuntoAutoral(chave: string, a: AssuntoAutoral): PlanoUnidade {
+  if (a.disciplina !== 'especificos') {
+    const i = (['portugues', 'matematica', 'gerais'] as const).indexOf(a.disciplina);
+    return {
+      chave: `trilha:${a.disciplina}`,
+      titulo: TITULO_UNIDADE[a.disciplina],
+      disciplina: a.disciplina,
+      area: null,
+      ordem: 10 + i,
+    };
+  }
+  if (chave.startsWith('palmital-')) return LEIS_DE_PALMITAL;
+  const area = areasDoAssuntoAutoral(a)[0]!;
+  return {
+    chave: `trilha:especificos:${area}`,
+    titulo: TITULO_AREA[area],
+    disciplina: 'especificos',
+    area,
+    ordem: 20 + AREAS_CARGO.indexOf(area),
+  };
+}
+
+export interface ResumoEstrutura {
+  assuntos: number;
+  secoes: number;
+  licoes: number;
+}
+
+/** Cria o que faltar (idempotente). Devolve o id do assunto de cada chave da regra. */
+export async function garantirEstruturaAutoral(
+  tx: BancoDados,
+): Promise<{ idAssunto: Map<string, string>; resumo: ResumoEstrutura }> {
+  const concursoId = idFixo(CONCURSO_PALMITAL.chave);
+  const [concurso] = await tx
+    .select({ id: concursos.id })
+    .from(concursos)
+    .where(eq(concursos.id, concursoId));
+  if (!concurso) throw new Error('Concurso de Palmital não existe: rode o seed antes.');
+  const idDisciplina = new Map(
+    (await tx.select({ id: disciplinas.id, slug: disciplinas.slug }).from(disciplinas)).map((d) => [
+      d.slug,
+      d.id,
+    ]),
+  );
+  const resumo: ResumoEstrutura = { assuntos: 0, secoes: 0, licoes: 0 };
+  const idAssunto = new Map<string, string>();
+  const unidadesMexidas = new Set<string>();
+
+  for (const [chave, a] of Object.entries(ASSUNTOS_AUTORAIS_PALMITAL)) {
+    const disciplinaId = idDisciplina.get(a.disciplina)!;
+    const novos = await tx
+      .insert(assuntos)
+      .values({
+        id: idFixo(`assunto:${a.disciplina}:${a.slug}`),
+        disciplinaId,
+        slug: a.slug,
+        nome: a.nome,
+      })
+      .onConflictDoNothing()
+      .returning({ id: assuntos.id });
+    resumo.assuntos += novos.length;
+    const [assunto] = await tx
+      .select({ id: assuntos.id })
+      .from(assuntos)
+      .where(and(eq(assuntos.disciplinaId, disciplinaId), eq(assuntos.slug, a.slug)));
+    idAssunto.set(chave, assunto!.id);
+
+    const u = unidadeDoAssuntoAutoral(chave, a);
+    const unidadeId = idFixo(`${u.chave}:${concursoId}`);
+    await tx
+      .insert(unidades)
+      .values({
+        id: unidadeId,
+        concursoId,
+        area: u.area,
+        ordem: u.ordem,
+        titulo: u.titulo,
+        disciplinaId: idDisciplina.get(u.disciplina)!,
+      })
+      .onConflictDoNothing();
+    const existentes = await tx.select().from(secoes).where(eq(secoes.unidadeId, unidadeId));
+    if (existentes.some((s) => s.assuntoId === assunto!.id)) continue;
+    const secaoId = idFixo(`secao:${unidadeId}:${assunto!.id}`);
+    await tx.insert(secoes).values({
+      id: secaoId,
+      unidadeId,
+      ordem: Math.max(0, ...existentes.map((s) => s.ordem)) + 1,
+      titulo: a.nome,
+      assuntoId: assunto!.id,
+    });
+    const plano = [
+      ...Array.from({ length: LICOES_NORMAIS_POR_SECAO }, (_, k) => ({
+        ordem: k + 1,
+        tipo: 'normal' as const,
+        titulo: `${a.nome} · Lição ${k + 1}`,
+      })),
+      { ordem: LICOES_NORMAIS_POR_SECAO + 1, tipo: 'bau' as const, titulo: 'Baú' },
+    ];
+    await tx
+      .insert(licoes)
+      .values(
+        plano.map((l) => ({
+          id: idFixo(`licao:${secaoId}:${l.ordem}`),
+          secaoId,
+          tamanho: 5,
+          ...l,
+        })),
+      );
+    resumo.secoes++;
+    resumo.licoes += plano.length;
+    unidadesMexidas.add(unidadeId);
+  }
+
+  // O desafio fica depois da última seção da unidade (a trilha o puxa para a última visível).
+  for (const unidadeId of unidadesMexidas) {
+    const todas = await tx.select().from(secoes).where(eq(secoes.unidadeId, unidadeId));
+    const ultima = todas.sort((a, b) => b.ordem - a.ordem)[0]!;
+    const movidos = await tx
+      .update(licoes)
+      .set({ secaoId: ultima.id })
+      .where(
+        and(
+          eq(licoes.tipo, 'desafio'),
+          inArray(
+            licoes.secaoId,
+            todas.map((s) => s.id),
+          ),
+        ),
+      )
+      .returning({ id: licoes.id });
+    if (movidos.length === 0) {
+      const [u] = await tx
+        .select({ titulo: unidades.titulo })
+        .from(unidades)
+        .where(eq(unidades.id, unidadeId));
+      await tx.insert(licoes).values({
+        id: idFixo(`desafio:${unidadeId}`),
+        secaoId: ultima.id,
+        ordem: 99,
+        tipo: 'desafio',
+        tamanho: 10,
+        titulo: `Desafio: ${u!.titulo}`,
+      });
+      resumo.licoes++;
+    }
+  }
+  if (unidadesMexidas.size) {
+    // Invalida o pacote offline dos alunos, como o pacote de conteúdo.
+    await tx
+      .update(concursos)
+      .set({ versaoConteudo: sql`${concursos.versaoConteudo} + 1` })
+      .where(eq(concursos.id, concursoId));
+  }
+  return { idAssunto, resumo };
+}
+
+/** Id da questão autoral: o mesmo enunciado no mesmo assunto é a mesma questão. */
+export function idQuestaoAutoral(assunto: string, enunciado: string): string {
+  const texto = enunciado.normalize('NFC').toLowerCase().replace(/\s+/g, ' ').trim();
+  return idFixo(`questao:autoral:${assunto}:${createHash('sha1').update(texto).digest('hex')}`);
+}
+
+export interface ArquivoLido {
+  caminho: string;
+  conteudo: unknown;
+}
+
+export interface LinhaImportacao {
+  caminho: string;
+  assunto: string;
+  questoes: number;
+  novas: number;
+  existentes: number;
+  repetidas: number;
+  /** Os cargos do arquivo diferem da regra do shared (vale a regra). */
+  cargosDivergentes: boolean;
+}
+
+export interface RelatorioImportacao {
+  linhas: LinhaImportacao[];
+  /** Questões autorais por status, antes e depois. */
+  antes: Record<string, number>;
+  depois: Record<string, number>;
+  estrutura: ResumoEstrutura | null;
+  gravado: boolean;
+}
+
+async function autoraisPorStatus(db: BancoDados): Promise<Record<string, number>> {
+  const rows = await db
+    .select({ status: questoes.status, n: count() })
+    .from(questoes)
+    .where(eq(questoes.origem, 'autoral'))
+    .groupBy(questoes.status);
+  return Object.fromEntries(rows.map((r) => [r.status, Number(r.n)]));
+}
+
+/** Valida os arquivos e devolve os problemas (vazio = ok). */
+export function validarArquivosAutorais(arquivos: readonly ArquivoLido[]): string[] {
+  return arquivos.flatMap((a) => {
+    const r = ArquivoAutoral.safeParse(a.conteudo);
+    return r.success
+      ? []
+      : r.error.issues.map((i) => `${a.caminho}: ${i.path.join('.') || '(arquivo)'}: ${i.message}`);
+  });
+}
+
+export async function importarAutorais(
+  db: BancoDados,
+  arquivos: readonly ArquivoLido[],
+  opcoes: { confirmar: boolean },
+): Promise<RelatorioImportacao> {
+  const erros = validarArquivosAutorais(arquivos);
+  if (erros.length)
+    throw new Error(
+      `Arquivos inválidos (${erros.length} problemas):\n- ${erros.slice(0, 50).join('\n- ')}`,
+    );
+  const lidos = arquivos.map((a) => ({
+    caminho: a.caminho,
+    arq: ArquivoAutoral.parse(a.conteudo),
+  }));
+  const ids = lidos.flatMap((l) =>
+    l.arq.questoes.map((q) => idQuestaoAutoral(l.arq.assunto, q.enunciado)),
+  );
+  const jaExistem = new Set(
+    ids.length
+      ? (await db.select({ id: questoes.id }).from(questoes).where(inArray(questoes.id, ids))).map(
+          (r) => r.id,
+        )
+      : [],
+  );
+  const vistas = new Set<string>();
+  const linhas: LinhaImportacao[] = [];
+  const valores: {
+    assunto: string;
+    id: string;
+    q: (typeof lidos)[number]['arq']['questoes'][number];
+  }[] = [];
+  for (const { caminho, arq } of lidos) {
+    const linha: LinhaImportacao = {
+      caminho,
+      assunto: arq.assunto,
+      questoes: arq.questoes.length,
+      novas: 0,
+      existentes: 0,
+      repetidas: 0,
+      cargosDivergentes: cargosDivergentes(arq),
+    };
+    for (const q of arq.questoes) {
+      const id = idQuestaoAutoral(arq.assunto, q.enunciado);
+      if (vistas.has(id)) linha.repetidas++;
+      else if (jaExistem.has(id)) linha.existentes++;
+      else {
+        linha.novas++;
+        valores.push({ assunto: arq.assunto, id, q });
+      }
+      vistas.add(id);
+    }
+    linhas.push(linha);
+  }
+  const antes = await autoraisPorStatus(db);
+  if (!opcoes.confirmar) return { linhas, antes, depois: antes, estrutura: null, gravado: false };
+
+  return db.transaction(async (tx) => {
+    const { idAssunto, resumo } = await garantirEstruturaAutoral(tx);
+    const idDisciplina = new Map(
+      (await tx.select({ id: disciplinas.id, slug: disciplinas.slug }).from(disciplinas)).map(
+        (d) => [d.slug, d.id],
+      ),
+    );
+    for (const { assunto, id, q } of valores) {
+      const regra = ASSUNTOS_AUTORAIS_PALMITAL[assunto]!;
+      await tx
+        .insert(questoes)
+        .values({
+          id,
+          origem: 'autoral',
+          provaOrigemId: null,
+          numeroOrigem: null,
+          disciplinaId: idDisciplina.get(regra.disciplina)!,
+          assuntoId: idAssunto.get(assunto)!,
+          areas: areasDoAssuntoAutoral(regra),
+          dificuldade: q.dificuldade ?? 2,
+          textoApoio: q.textoApoio ?? null,
+          enunciado: q.enunciado,
+          alternativas: q.alternativas,
+          gabarito: q.gabarito,
+          // A fonte é a lei (nunca uma prova real): o aluno a vê no fim da explicação.
+          explicacao: `${q.explicacao}\n\nFonte: ${q.fonte}`,
+          aula: q.aula ?? null,
+          dica: q.dica ?? q.aula?.macete ?? null,
+          dicaBolso: q.dicaBolso ?? q.aula?.atencao ?? q.aula?.macete ?? null,
+          status: 'rascunho',
+        })
+        .onConflictDoNothing();
+    }
+    await tx.insert(auditoria).values({
+      acao: 'autorais.importar',
+      alvo: 'questoes',
+      detalhes: { origem: 'cli:autorais:importar', novas: valores.length, estrutura: resumo },
+      motivo: 'CLI autorais:importar',
+      depois: { ids: valores.map((v) => v.id) },
+    });
+    return { linhas, antes, depois: await autoraisPorStatus(tx), estrutura: resumo, gravado: true };
+  });
+}
+
+export function descreverImportacaoAutorais(r: RelatorioImportacao): string {
+  const fmt = (x: Record<string, number>) =>
+    Object.entries(x)
+      .map(([k, v]) => `${k} ${v}`)
+      .join(', ') || 'nenhuma';
+  const saida = [`Questões autorais (D52): ${r.linhas.length} arquivos`];
+  for (const l of r.linhas) {
+    saida.push(
+      `- ${l.caminho} · ${l.assunto}: ${l.questoes} questões, ${l.novas} novas, ${l.existentes} já no banco${l.repetidas ? `, ${l.repetidas} repetidas no arquivo` : ''}`,
+    );
+    if (l.cargosDivergentes)
+      saida.push(
+        '    AVISO: os cargos do arquivo diferem da regra ASSUNTOS_AUTORAIS_PALMITAL (vale a regra).',
+      );
+  }
+  saida.push(`Antes: ${fmt(r.antes)}`);
+  saida.push(`Depois: ${fmt(r.depois)}`);
+  if (r.estrutura)
+    saida.push(
+      `Estrutura criada agora: ${r.estrutura.assuntos} assuntos, ${r.estrutura.secoes} seções, ${r.estrutura.licoes} lições.`,
+    );
+  return saida.join('\n');
+}

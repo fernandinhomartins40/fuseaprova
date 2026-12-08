@@ -40,7 +40,7 @@ import { idFixo } from '../seed/ids.js';
 
 export const FORMATO_PACOTE = 'fuse-aprova/conteudo@1';
 export const MIN_QUESTOES_SECAO = 5;
-const LICOES_NORMAIS_POR_SECAO = 3;
+export const LICOES_NORMAIS_POR_SECAO = 3;
 
 const STATUS_PACOTE = ['publicada', 'revisao', 'rascunho', 'anulada'] as const;
 type StatusPacote = (typeof STATUS_PACOTE)[number];
@@ -88,13 +88,13 @@ export interface PacoteConteudo {
   questoes: QuestaoPacote[];
 }
 
-const TITULO_UNIDADE: Record<Exclude<SlugDisciplina, 'especificos'>, string> = {
+export const TITULO_UNIDADE: Record<Exclude<SlugDisciplina, 'especificos'>, string> = {
   portugues: 'Língua Portuguesa',
   matematica: 'Matemática e Raciocínio Lógico',
   gerais: 'Conhecimentos Gerais',
 };
 
-const TITULO_AREA: Record<AreaCargo, string> = {
+export const TITULO_AREA: Record<AreaCargo, string> = {
   administrativo: 'Específicos: Administrativo',
   saude_medio: 'Específicos: Saúde (nível médio)',
   saude_superior: 'Específicos: Saúde (nível superior)',

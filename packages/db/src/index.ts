@@ -20,3 +20,12 @@ export {
   type ProvaPacote,
   type ResumoPacote,
 } from './conteudo/pacote.js';
+export {
+  garantirEstruturaAutoral,
+  importarAutorais,
+  descreverImportacaoAutorais,
+  validarArquivosAutorais,
+  idQuestaoAutoral,
+  type ArquivoLido,
+  type RelatorioImportacao,
+} from './conteudo/autorais.js';
