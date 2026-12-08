@@ -1611,3 +1611,258 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) de
 
 > 🎯 Questões-alvo: f145bad3-cacd-5b85-94a6-2e4b6674c5dc, fcff50fb-17ee-59a3-827a-97efb5b8d7c6, 06af71ba-ac7c-5960-8fa5-5c6889f64aae, 09c7a23e-8df8-59e6-914b-49d39225d638, 36d11b1b-dc7b-56b6-8653-fd035f4d95c6
 > ⚖️ LDB, arts. 1º e 2º. Fonte: planalto.gov.br, conferido em 08/12/2026.
+
+---
+
+## VA-661 · Leis e documentos da educação: siglas e números
+`leis-documentos-educacao-brasileira` · Plano Nacional de Educação (PNE) · 5 questões · fila n.º 206 · Educação (roxo)
+
+1. **mapa**
+   - "Na prova, é comum a banca dar o número e pedir o nome, ou o contrário. Vamos montar o mapa."
+   - "Constituição de 1988, artigos 205 a 214. ECA, Lei 8.069 de 1990. LDB, Lei 9.394 de 1996."
+   - "PNE, Lei 13.005 de 2014, e o novo PNE, Lei 15.388 de 2026. E a BNCC, aprovada em 2017 para Infantil e Fundamental, e em 2018 para o Médio."
+   - _tela:_ **linha do tempo** com cada documento e o seu número grande.
+2. **pne**
+   - "O PNE define metas e estratégias para dez anos, é obrigatório e não substitui a LDB: os dois convivem."
+   - _tela:_ **tabela comparativa**: LDB (regras permanentes) × PNE (metas para dez anos).
+3. **desafio**
+   - "Um desafio histórico dos planos é o monitoramento: acompanhar se as metas estão sendo cumpridas. Por isso a lei prevê avaliação contínua e cooperação entre União, estados e municípios."
+   - _tela:_ **contador** de metas com barras de progresso.
+4. **pergunta**
+   - "Pergunta-relâmpago: 9.394 é o número de qual lei? Da LDB."
+   - _tela:_ **pergunta-relâmpago** com os números embaralhados.
+
+**Resumo:** "ECA 8.069/1990 · LDB 9.394/1996" · "PNE 13.005/2014 e 15.388/2026" · "PNE: metas de dez anos".
+
+> 🎯 Questões-alvo: 078cfb93-2b13-550a-b6fd-d0e8caa20656, 701558b8-5d63-557a-a5a4-8700a816e87c, 0145e6f2-698f-56ef-962f-0f7244d26429, 13848fe6-b758-5f8e-baf7-d0a372fbf57a, 6e8e5c14-f286-52b5-85c1-0b0958afee64
+> ⚖️ CF, arts. 205-214; Lei 8.069/1990; Lei 9.394/1996; Lei 13.005/2014; Lei 15.388/2026 (art. 3º, XIII, monitoramento); Resoluções CNE/CP 2/2017 e 4/2018 (BNCC). Fontes: planalto.gov.br; camara.leg.br. Diferença para o VA-609: lá, as diretrizes do PNE; aqui, o mapa dos documentos.
+
+---
+
+## VA-662 · Banco de dados e SQL: o básico
+`banco-dados-sql` · Noções de informática · 5 questões · fila n.º 207 · Educação (roxo)
+
+1. **tabela**
+   - "Num banco de dados relacional, os dados ficam em tabelas: cada linha é um registro, cada coluna é um campo."
+   - _tela:_ **tabela comparativa** viva: tabela "alunos" com linhas e colunas destacadas.
+2. **chaves**
+   - "A chave primária identifica cada linha: não repete e não fica vazia. A chave estrangeira aponta para a chave primária de outra tabela e serve para relacionar as tabelas."
+   - _tela:_ **fluxograma**: tabela "matrículas" com seta da chave estrangeira até "alunos".
+3. **consulta**
+   - "Para consultar: SELECT escolhe as colunas, WHERE filtra, ORDER BY ordena, GROUP BY agrupa. COUNT conta os registros, SUM soma, AVG tira a média."
+   - _tela:_ **classificação em caixas**: cada comando numa caixa com o efeito ao lado.
+4. **apagar**
+   - "Três jeitos de apagar. DELETE tira linhas, e pode usar WHERE. TRUNCATE esvazia a tabela inteira rápido, mas mantém a estrutura. DROP apaga a tabela toda, estrutura e dados."
+   - _tela:_ **pirâmide** do mais leve ao mais drástico: DELETE → TRUNCATE → DROP.
+5. **pergunta**
+   - "Pergunta-relâmpago: qual comando filtra os registros? WHERE."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Primária identifica · estrangeira relaciona" · "WHERE filtra · ORDER BY ordena" · "DELETE, TRUNCATE, DROP".
+
+> 🎯 Questões-alvo: 6a358f56-c58a-5c4a-9e0d-adf2096a1f3a, 58154ada-44f8-5fc1-9244-2ea0d3c531a8, b2e177ca-28fa-5986-a471-b273e44278c2, c74c61d1-e511-5784-8029-73ad60ed9b0b, d5b5d561-27af-55d3-ab05-97c969eecb0d
+> ⚖️ Conteúdo técnico, sem norma. Apoio: documentação do PostgreSQL (postgresql.org/docs).
+
+---
+
+## VA-663 · BNCC e currículos: papéis que se completam
+`bncc-curriculos` · BNCC (Base Nacional Comum Curricular) · 5 questões · fila n.º 208 · Educação (roxo)
+
+1. **complementares**
+   - "BNCC e currículo têm papéis complementares. A BNCC diz o que é essencial aprender. O currículo diz como, com quais métodos e com quais conteúdos locais."
+   - _tela:_ **tabela comparativa**: BNCC (o quê) × currículo (como).
+2. **decisoes**
+   - "Ao montar o currículo, as redes e escolas contextualizam os conteúdos, fazem a ponte entre os componentes, escolhem metodologias e materiais e definem como avaliar."
+   - _tela:_ **classificação em caixas**: quatro decisões que cabem às redes e escolas.
+3. **sem-metodo**
+   - "A BNCC não define método obrigatório nem elimina conteúdos regionais. A parte diversificada do currículo é justamente para a realidade local."
+   - _tela:_ **pirâmide**: base comum + parte diversificada = currículo.
+4. **educacao-integral**
+   - "E a BNCC adota a educação integral: considerar o desenvolvimento humano nas suas várias dimensões, intelectual, física, afetiva, social, ética, moral e simbólica. Não é só o cognitivo, nem só a nota da prova externa."
+   - _tela:_ **mapa** de uma criança com sete dimensões em volta.
+
+**Resumo:** "BNCC: o quê · currículo: como" · "Base comum + parte diversificada" · "Educação integral: todas as dimensões".
+
+> 🎯 Questões-alvo: c07a49bd-d795-5be2-9eca-866855665406, b410ee8e-0834-5443-b4e3-32db8699a7d3, 794f9d53-bc53-5a46-97b4-48192dd65808, e686f740-9a09-580b-b23c-52b37203207e, f2a3592b-36af-578f-abbe-26fec73644e0
+> ⚖️ BNCC, Introdução ("Os marcos legais que embasam a BNCC", "A BNCC e os currículos", "Educação integral"); LDB, art. 26. Fontes: basenacionalcomum.mec.gov.br; planalto.gov.br.
+> Atenção: o gabarito da questão 794f9d53 ("padronizar o currículo pleno") parece contrariar o texto da BNCC; vale revisão da banca interna. Diferença para o VA-628: lá, o papel da BNCC na escola; aqui, a relação com o currículo e a educação integral.
+
+---
+
+## VA-664 · Inglês: modais, classes de palavras e voz passiva
+`ingles-modais-classes-palavras-voz` · Língua inglesa · 5 questões · fila n.º 209 · Educação (roxo)
+
+1. **modais**
+   - "Modais mudam o sentido do verbo. Must: obrigação forte. Should: conselho. Can e may: permissão ou possibilidade. Might: possibilidade mais fraca."
+   - _tela:_ **pirâmide** de força, com must no topo e might na base.
+2. **classes**
+   - "Para reconhecer a classe, olhe o final. Substantivos: ness, tion, ity, como happiness e condition. Adjetivos: ful, able, ous, como enjoyable e serious. Advérbios: muitas vezes ly, como usually."
+   - _tela:_ **classificação em caixas**: três caixas recebendo palavras pelo sufixo.
+3. **passiva**
+   - "Voz passiva: verbo to be no tempo certo, mais o particípio. 'Coffee is grown here.' Na ativa, quem faz a ação é o sujeito: 'Farmers grow coffee.'"
+   - _tela:_ **fluxograma**: frase ativa → objeto vira sujeito → to be + particípio → frase passiva.
+4. **jornal**
+   - "E no gênero notícia: manchete no presente simples para dar imediatismo, terceira pessoa para soar objetivo, e fontes sempre identificadas."
+   - _tela:_ **tabela comparativa**: notícia × texto de opinião.
+5. **pergunta**
+   - "Pergunta-relâmpago: 'You should rest' é ordem ou conselho? Conselho."
+   - _tela:_ **pergunta-relâmpago**.
+
+**Resumo:** "Must: obrigação · should: conselho" · "-ness, -tion: substantivo" · "Passiva: to be + particípio".
+
+> 🎯 Questões-alvo: d3e5794b-fb30-5e35-8482-ffd230b7243d, e09c0598-a463-5bee-a23c-5be9a8cd6372, d85a47a3-f554-5b60-8afe-0b6a1ef8d35b, fdcec602-5993-5754-8acc-d2f92a3bc09c, f1ddd529-297f-58c6-9ab9-d4eb86c9f58c
+> ⚖️ Conteúdo gramatical, sem norma. Apoio: Cambridge Dictionary, "Grammar" (dictionary.cambridge.org). Conferir a pronúncia inglesa da voz.
+
+---
+
+## VA-665 · LDB: cinco pontos-chave para revisar
+`ldb-pontos-chave` · LDB (Lei 9.394/1996) · 5 questões · fila n.º 210 · Educação (roxo)
+
+1. **trabalho-pratica**
+   - "Ponto 1: a educação escolar deve se vincular ao mundo do trabalho e à prática social. Não só ao mercado, nem só ao cognitivo."
+   - _tela:_ **contador** "1 de 5" com o cartão do art. 1º, § 2º.
+2. **obrigatoria**
+   - "Ponto 2: a obrigatoriedade dos 4 aos 17 anos entrou na LDB em 2013, pela Lei 12.796, depois da Emenda Constitucional 59, de 2009."
+   - _tela:_ **linha do tempo**: 2009 emenda → 2013 lei → "4 a 17".
+3. **avaliacao**
+   - "Ponto 3: a avaliação é contínua e cumulativa, com o qualitativo acima do quantitativo e o processo acima da prova final. E há recuperação, de preferência paralela."
+   - _tela:_ **tabela comparativa**: processo ✓ × prova final única ✗.
+4. **modalidades**
+   - "Ponto 4: as modalidades, como EJA, educação especial, do campo, indígena e quilombola, respeitam a cultura, a língua e a realidade de cada grupo."
+   - _tela:_ **classificação em caixas** com as modalidades.
+5. **escola**
+   - "Ponto 5: quem elabora e executa a proposta pedagógica é a própria escola, com participação dos professores."
+   - _tela:_ **pergunta-relâmpago**: "Secretaria, MEC ou escola?" → escola acende.
+
+**Resumo:** "Trabalho e prática social" · "Obrigatória dos 4 aos 17 (2013)" · "Avaliação qualitativa" · "A escola faz a proposta".
+
+> 🎯 Questões-alvo: db0d81ce-4286-5875-8cb0-e9c34b69e132, 6f525871-be27-5c54-a9ba-52c44e5786fa, 86a4d87d-2628-5185-bdbc-16329303b017, aa683985-89dd-559e-9389-195cfbe1ac06, e7bbd816-b199-5751-9b50-8e7517133ac3
+> ⚖️ LDB, arts. 1º, § 2º, 4º, I (Lei 12.796/2013), 12, I, 24, V, 28, 37, 58, 78 e 79; EC 59/2009. Fonte: planalto.gov.br.
+
+---
+
+## VA-666 · Prumo, nível, linha e esquadro: como conferir a obra
+`como-conferir-vertical-horizontal-angulo` · Construção civil · 12 questões · fila n.º 228 · Obras/ambiente (ocre)
+
+1. **vertical**
+   - "Vertical é com o prumo. O peso pendurado no fio aponta para o centro da Terra e mostra se a parede, o pilar, a forma da coluna ou o marco da janela estão em pé de verdade."
+   - _tela:_ **classificação em caixas** em planta de obra: prumo encostado na parede, com a linha vertical tracejada.
+2. **horizontal**
+   - "Horizontal, em trecho curto, é com o nível de bolha: bolha no meio, está nivelado."
+   - "Em distâncias maiores, a mangueira de nível, cheia de água, transfere a mesma altura de um ponto a outro, como para lajes, janelas e caixas de tomada."
+   - _tela:_ **fluxograma**: ponto A → mangueira com água → ponto B na mesma altura.
+3. **linha**
+   - "Para alinhar fiadas e trechos longos de parede, estica-se a linha de náilon entre dois pontos."
+   - _tela:_ régua de obra com a linha esticada sobre os tijolos.
+4. **angulo**
+   - "Ângulo reto, de 90 graus, é com o esquadro. No terreno, o truque é o triângulo 3, 4 e 5: três metros num lado, quatro no outro, e a diagonal tem que dar cinco."
+   - _tela:_ **contador**: 3 m, 4 m, 5 m aparecendo no triângulo.
+5. **tabela**
+   - "Resumindo cada ferramenta com a sua função: o prumo não mede horizontal, e a mangueira não serve para conferir o plano do reboco."
+   - _tela:_ **tabela comparativa** ferramenta × o que confere.
+
+**Resumo:** "Prumo: vertical" · "Nível e mangueira: horizontal" · "Linha: alinhamento" · "Esquadro: 90° (3-4-5)".
+
+> 🎯 Questões-alvo: 12438251-473a-522f-b380-60cd16741197, 19e41843-cab6-5686-b83b-7c45e7e4fce3, 332b5b97-66fb-516e-934b-0ee9ed98293c, 3eff9cbd-ccce-5c26-87a4-e26d1d97b9c7, 6f0cf28a-e036-58e0-b306-b92a8fa53104
+> ⚖️ Prática de obra, sem norma paga (nenhum trecho de norma ABNT). Apoio: guias públicos do construtor; triângulo 3-4-5 (teorema de Pitágoras).
+
+---
+
+## VA-667 · Ingredientes do concreto e da argamassa
+`ingredientes-concreto` · Construção civil · 12 questões · fila n.º 229 · Obras/ambiente (ocre)
+
+1. **receita**
+   - "Concreto tem quatro ingredientes: cimento, areia, brita e água limpa. Sem a brita, vira argamassa, usada para assentar tijolo e rebocar."
+   - _tela:_ **tabela comparativa**: concreto (com brita) × argamassa (sem brita).
+2. **agregados**
+   - "Areia é o agregado miúdo; brita, o graúdo. Precisam estar limpos, sem barro nem matéria orgânica. A água também: suja enfraquece o concreto."
+   - _tela:_ **classificação em caixas**: miúdo × graúdo, com a granulometria em escala.
+3. **agua**
+   - "O maior erro é a água demais. Ela facilita a mistura, mas derruba a resistência. Use só o necessário para o concreto ficar trabalhável."
+   - _tela:_ **contador**: água subindo e a barra de resistência descendo.
+4. **compra**
+   - "Na compra, areia e brita são vendidas em metro cúbico. O cimento vem em sacos, por peso."
+   - _tela:_ caminhão de areia "m³" × pilha de sacos "kg".
+5. **preparo**
+   - "O preparo pode ser à mão ou na betoneira, a caçamba que gira. E depois de pronto, o concreto precisa de cura: ficar úmido por alguns dias para ganhar resistência."
+   - _tela:_ **linha do tempo**: mistura → lançamento na forma → cura molhada.
+
+**Resumo:** "Cimento, areia, brita e água" · "Sem brita = argamassa" · "Água demais enfraquece" · "Areia e brita em m³".
+
+> 🎯 Questões-alvo: 00af5f40-1950-531f-9c93-a9032fd3cf0e, 0aa1eb0c-9878-5c4a-8c6d-7086d7bef9fa, 11a314e7-15d3-58f6-80c6-7f4cef612d1f, 12a4e190-8992-563e-bf4a-392d659786c1, 1a3cf196-7e70-5756-9ce9-7f057d514330
+> ⚖️ Prática de obra, sem norma paga. Apoio: guias públicos da ABCP (Associação Brasileira de Cimento Portland) para o construtor; sem copiar normas ABNT.
+
+---
+
+## VA-668 · Adornos e higiene de quem manipula alimentos
+`adornos-objetos-manipulacao-alimentos` · Higiene e manipulação de alimentos · 13 questões · fila n.º 243 · Operacional (laranja)
+
+1. **quem**
+   - "Manipulador de alimentos é qualquer pessoa do serviço de alimentação que tenha contato direto ou indireto com o alimento. Merendeira é manipuladora."
+   - _tela:_ **mapa** de uma cozinha escolar com as pessoas marcadas.
+2. **adornos**
+   - "Sem adornos: nada de anel, aliança, brinco, colar, piercing, pulseira ou relógio. Eles juntam sujeira e podem cair na comida. Celular também fica fora."
+   - _tela:_ **classificação em caixas**: caixa "fica no armário" recebendo os objetos.
+3. **corpo**
+   - "Cabelo preso e coberto por touca ou rede, trocada todo dia. Unhas curtas, limpas e sem esmalte. Barba feita. Uniforme limpo e só para o trabalho."
+   - _tela:_ **tabela comparativa**: ✓ permitido × ✗ proibido, ilustrado.
+4. **atitudes**
+   - "Durante o preparo, não se fuma, não se come, não se canta nem se assobia, e não se mexe em dinheiro. Tossir e espirrar, só longe do alimento."
+   - _tela:_ **fluxograma**: atitude → risco de contaminação → ✗.
+5. **secar**
+   - "E para secar bancada e mãos, papel toalha descartável. Pano de prato reaproveitado espalha micróbio."
+   - _tela:_ **pergunta-relâmpago**: pano × papel toalha.
+
+**Resumo:** "Sem adornos" · "Cabelo preso e coberto, unhas curtas sem esmalte" · "Nada de comer ou falar sobre o alimento" · "Papel toalha".
+
+> 🎯 Questões-alvo: cb0b086f-de93-5e22-aedf-bc30619d09e3, d83753ee-410c-50d9-a450-4691df45defe, e1958f91-74d6-54c8-bf2e-0765809333c8, 272d2f80-a3ef-5385-8d47-9487f992a61a, 334defde-d255-5d4f-9ccb-fa2f44e40694
+> ⚖️ Anvisa, RDC 216/2004 (Boas Práticas para Serviços de Alimentação), itens 4.6 (manipuladores). Fonte: gov.br/anvisa. Conferir a vigência da RDC antes de gravar.
+
+---
+
+## VA-669 · Chulé e cuidados com os pés
+`que-previne-chule` · Higiene pessoal · 12 questões · fila n.º 248 · Operacional (laranja)
+
+1. **causa**
+   - "Chulé vem de bactérias que se alimentam do suor e da pele morta nos pés úmidos e abafados. Sem umidade, elas não se multiplicam."
+   - _tela:_ **fluxograma**: suor + calçado fechado + calor → bactérias → mau cheiro.
+2. **prevencao**
+   - "Prevenir é manter o pé seco: lavar todo dia, secar bem entre os dedos, usar meias de algodão e trocar todo dia, alternar os calçados e deixá-los arejar."
+   - "Talco ou polvilho antisséptico ajuda."
+   - _tela:_ **classificação em caixas**: seis hábitos acendendo.
+3. **trabalho**
+   - "No trabalho com bota, meias limpas e bota seca fazem diferença. Bota molhada o dia todo é convite para chulé e micose."
+   - _tela:_ **tabela comparativa**: algodão ✓ × sintético ✗; bota seca ✓ × molhada ✗.
+4. **banho**
+   - "O banho diário tira sujeira, poeira, oleosidade, secreções e odores, e ajuda a evitar micose e infecções de pele."
+   - "Mas cada cuidado tem o seu alvo: cárie se previne com escova e fio dental."
+   - _tela:_ **classificação em caixas**: "o banho resolve" × "precisa de outro cuidado".
+
+**Resumo:** "Chulé: bactérias + umidade" · "Secar entre os dedos" · "Meia de algodão, trocada todo dia".
+
+> 🎯 Questões-alvo: 05f8f71f-57d6-5214-99bd-f937d5123844, 060cb683-3464-5c09-b23d-8b94c55f0d6b, 2faab266-2033-56f3-831c-d3b385cb65d2, 58939b98-0b04-5e60-b3e6-acdc23907f32, 73ab6a94-c719-5a2f-aa2c-2a1cf8e98521
+> ⚖️ Orientações de saúde do Ministério da Saúde e da Sociedade Brasileira de Dermatologia (sbd.org.br) sobre bromidrose e micoses. Sem norma.
+
+---
+
+## VA-670 · Produtos de limpeza: para que serve cada um
+`produtos-limpeza-pelo-nome-comercial` · Limpeza e conservação · 12 questões · fila n.º 249 · Operacional (laranja)
+
+1. **funcao**
+   - "A banca às vezes usa o nome de marca. O segredo é saber a função de cada tipo de produto."
+   - _tela:_ **classificação em caixas**: limpar, desinfetar, desentupir, perfumar, polir.
+2. **tabela**
+   - "Detergente neutro: louça e superfícies delicadas. Saponáceo: sujeira difícil e manchas. Desinfetante, como os de pinho e a creolina: pisos e banheiros."
+   - "Água sanitária: desinfecção forte e superfícies brancas. Álcool 70: desinfecção rápida de superfícies e mãos."
+   - _tela:_ **tabela comparativa** produto × uso, montando linha a linha.
+3. **especiais**
+   - "Desentupidor à base de soda cáustica, como o Diabo Verde: tubulações. Aromatizador, como o Bom Ar: só perfuma, não mata germe. Polidor de metais, como o Kaol: dá brilho."
+   - _tela:_ três frascos genéricos com a etiqueta da função.
+4. **cuidado**
+   - "Limpar tira a sujeira; desinfetar mata a maior parte dos germes. Perfume não é desinfecção. E soda e cloro exigem luva e local arejado."
+   - _tela:_ **pergunta-relâmpago**: "cheiro bom = ambiente desinfetado?" → "não".
+
+**Resumo:** "Detergente: louça · saponáceo: manchas" · "Desinfetante e água sanitária: germes" · "Aromatizador só perfuma".
+
+> 🎯 Questões-alvo: 2d336c8c-2119-53ff-8ea2-05dad4ccf08f, 83050504-b0ab-531b-b1ca-86f6893e188b, 4952fce9-5f05-5f7c-8067-6b58e7e8c2ff, 4e26b534-17bc-550f-9b35-75ea5b2b639b, 79d969b1-b388-504d-922b-2ffe920feb46
+> ⚖️ Anvisa, orientações sobre saneantes (gov.br/anvisa). Marcas citadas só como exemplo do nome usado nas provas, com frascos genéricos na tela (sem logotipo).
