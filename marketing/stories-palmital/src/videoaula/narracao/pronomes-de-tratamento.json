@@ -1,0 +1,78 @@
+{
+  "excelencia": [
+    {
+      "arquivo": "audio/pronomes-de-tratamento/voz-excelencia-1.wav",
+      "segundos": 9.129,
+      "texto": "Vossa Excelência é para altas autoridades: presidente, governador, prefeito, ministros, parlamentares e juízes.",
+      "marcas": {
+        "altas": 1.36,
+        "governador": 3.72,
+        "juízes": 7.86,
+        "ministros": 5.86,
+        "parlamentares": 6.9,
+        "prefeito": 4.74,
+        "presidente": 2.82
+      }
+    }
+  ],
+  "senhoria": [
+    {
+      "arquivo": "audio/pronomes-de-tratamento/voz-senhoria-1.wav",
+      "segundos": 3.734,
+      "texto": "Vossa Senhoria é para as demais autoridades e para os particulares.",
+      "marcas": {
+        "as demais": 1.0,
+        "os particulares": 2.8
+      }
+    }
+  ],
+  "vocativo": [
+    {
+      "arquivo": "audio/pronomes-de-tratamento/voz-vocativo-1.wav",
+      "segundos": 11.795,
+      "texto": "Vocativo: 'Excelentíssimo Senhor' só para chefes de Poder, como o presidente da República. Para as demais autoridades: 'Senhor' seguido do cargo, com vírgula.",
+      "marcas": {
+        "'Excelentíssimo": 1.3,
+        "Para as demais": 7.14,
+        "com vírgula": 10.96,
+        "como o presidente": 5.02
+      }
+    }
+  ],
+  "abolidos": [
+    {
+      "arquivo": "audio/pronomes-de-tratamento/voz-abolidos-1.wav",
+      "segundos": 6.523,
+      "texto": "'Digníssimo' foi abolido, e 'doutor' não é tratamento: só se usa para quem tem doutorado.",
+      "marcas": {
+        "'Digníssimo'": 0.06,
+        "'doutor'": 1.94
+      }
+    },
+    {
+      "arquivo": "audio/pronomes-de-tratamento/voz-abolidos-2.wav",
+      "segundos": 4.453,
+      "texto": "E o verbo vai na terceira pessoa: Vossa Excelência sabe.",
+      "marcas": {
+        "Vossa": 2.84
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/pronomes-de-tratamento/voz-fecho-1.wav",
+      "segundos": 7.0,
+      "texto": "Resumindo: Excelência para altas autoridades. Senhoria para os demais. Verbo na 3ª pessoa.",
+      "marcas": {
+        "Excelência para altas autoridades": 1.0,
+        "Senhoria para os demais": 3.54,
+        "Verbo na 3ª pessoa": 5.38
+      }
+    },
+    {
+      "arquivo": "audio/pronomes-de-tratamento/voz-fecho-2.wav",
+      "segundos": 1.532,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

@@ -132,7 +132,7 @@ BNCC, gestão escolar, ECA, assistência social, Código Florestal, trânsito, o
    - "Algumas gravíssimas têm a multa multiplicada, por 3, 5, 10 ou mais. Leia com atenção se aparece 'vezes'."
    - _tela:_ "× 3 · × 5 · × 10".
 
-**Resumo:** "3, 4, 5, 7 pontos" · "Natureza ≠ penalidade ≠ medida administrativa".
+**Resumo:** "3, 4, 5, 7 pontos" · "Natureza não é penalidade" · "Penalidade não é medida administrativa".
 
 > ⚖️ CTB, arts. 256, 258, 259, 261 e 269. Conferido em 08/12/2026 no Planalto (texto compilado): multas do art. 258 com a redação da Lei 13.281/2016 (sem mudança posterior), pontos do art. 259 e suspensão por 20/30/40 pontos do art. 261, I (Lei 14.071/2020).
 

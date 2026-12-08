@@ -1,0 +1,181 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-051",
+  "titulo": "Teoria das três idades dos arquivos",
+  "materia": "especificos",
+  "pronuncia": {},
+  "falas": {
+    "ideia": [
+      "Os documentos passam por três fases. O que define a fase é o uso, e não a idade em anos."
+    ],
+    "fases": [
+      "Corrente, a primeira idade: uso frequente, perto do setor que produziu.",
+      "Intermediário, a segunda: pouco consultado, guardado longe, esperando o prazo de guarda.",
+      "Permanente, a terceira: guarda definitiva pelo valor histórico. Nunca é eliminado."
+    ],
+    "valores": [
+      "Valor primário é o administrativo, das duas primeiras fases. Valor secundário é o histórico, da fase permanente."
+    ],
+    "tabela": [
+      "Quem diz quanto tempo cada documento fica e se vai para o permanente ou é eliminado é a tabela de temporalidade."
+    ],
+    "fecho": [
+      "Resumindo: Corrente = uso frequente. Intermediário = espera o prazo. Permanente = valor histórico.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "ideia": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Três idades"
+        },
+        {
+          "tipo": "conta",
+          "texto": "corrente → intermediário → permanente",
+          "em": "três fases",
+          "tamanho": 38
+        },
+        {
+          "tipo": "chip",
+          "texto": "Quem define a fase é o uso",
+          "em": "O que define",
+          "fundo": "verde",
+          "tamanho": 38
+        },
+        {
+          "tipo": "chip",
+          "texto": "Não a idade em anos",
+          "em": "e não",
+          "fundo": "coral",
+          "tamanho": 38
+        }
+      ]
+    },
+    "fases": {
+      "blocos": [
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "1ª · Corrente",
+              "texto": "uso frequente",
+              "em": 0
+            },
+            {
+              "titulo": "2ª · Intermediário",
+              "texto": "pouco consultado",
+              "fala": 1,
+              "em": 0
+            },
+            {
+              "titulo": "3ª · Permanente",
+              "texto": "guarda definitiva",
+              "fala": 2,
+              "em": 0
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Perto do setor que produziu",
+          "em": "perto do setor",
+          "tamanho": 38
+        },
+        {
+          "tipo": "chip",
+          "texto": "Guardado longe, esperando o prazo",
+          "fala": 1,
+          "em": "guardado longe",
+          "tamanho": 38
+        },
+        {
+          "tipo": "chip",
+          "texto": "Pelo valor histórico",
+          "fala": 2,
+          "em": "pelo valor",
+          "tamanho": 38
+        },
+        {
+          "tipo": "chip",
+          "texto": "Nunca é eliminado",
+          "fala": 2,
+          "em": "Nunca",
+          "fundo": "coral",
+          "tamanho": 38
+        }
+      ]
+    },
+    "valores": {
+      "blocos": [
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "Valor primário",
+              "texto": "administrativo: 1ª e 2ª fases",
+              "em": 0
+            },
+            {
+              "titulo": "Valor secundário",
+              "texto": "histórico: fase permanente",
+              "em": "Valor secundário"
+            }
+          ]
+        }
+      ]
+    },
+    "tabela": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Quem decide?"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 40,
+          "itens": [
+            {
+              "titulo": "Prazo",
+              "texto": "quanto tempo fica",
+              "em": "quanto tempo"
+            },
+            {
+              "titulo": "Destinação",
+              "texto": "permanente ou eliminação",
+              "em": "se vai"
+            }
+          ]
+        },
+        {
+          "tipo": "conta",
+          "texto": "Tabela de temporalidade",
+          "em": "a tabela",
+          "destaque": true,
+          "tamanho": 48
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Corrente = uso frequente",
+        "Intermediário = espera o prazo",
+        "Permanente = valor histórico"
+      ]
+    }
+  }
+}

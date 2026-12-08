@@ -1,0 +1,77 @@
+{
+  "porta": [
+    {
+      "arquivo": "audio/pnab-principios-diretrizes/voz-porta-1.wav",
+      "segundos": 5.574,
+      "texto": "A Atenção Básica é a porta de entrada preferencial do SUS e coordena o cuidado na rede.",
+      "marcas": {
+        "coordena": 4.08,
+        "porta": 1.5
+      }
+    }
+  ],
+  "principios": [
+    {
+      "arquivo": "audio/pnab-principios-diretrizes/voz-principios-1.wav",
+      "segundos": 4.774,
+      "texto": "Princípios: universalidade, equidade e integralidade.",
+      "marcas": {
+        "equidade": 2.66,
+        "integralidade": 3.72,
+        "universalidade": 1.34
+      }
+    },
+    {
+      "arquivo": "audio/pnab-principios-diretrizes/voz-principios-2.wav",
+      "segundos": 5.563,
+      "texto": "Equidade é dar mais a quem precisa mais. Igualdade seria dar o mesmo a todos.",
+      "marcas": {
+        "Igualdade": 2.78
+      }
+    }
+  ],
+  "diretrizes": [
+    {
+      "arquivo": "audio/pnab-principios-diretrizes/voz-diretrizes-1.wav",
+      "segundos": 17.952,
+      "texto": "Diretrizes, o jeito de organizar: regionalização e hierarquização, territorialização, população adscrita, cuidado centrado na pessoa, resolutividade, longitudinalidade, coordenação do cuidado, ordenação da rede e participação da comunidade.",
+      "marcas": {
+        "coordenação": 13.22,
+        "cuidado centrado": 8.28,
+        "longitudinalidade": 11.7,
+        "ordenação": 13.3,
+        "participação": 16.34,
+        "população": 6.86,
+        "regionalização": 2.88,
+        "resolutividade": 10.38,
+        "territorialização": 5.48
+      }
+    }
+  ],
+  "longitudinalidade": [
+    {
+      "arquivo": "audio/pnab-principios-diretrizes/voz-longitudinalidade-1.wav",
+      "segundos": 8.885,
+      "texto": "Longitudinalidade é acompanhar a mesma pessoa ao longo do tempo. População adscrita é a gente vinculada a uma equipe.",
+      "marcas": {
+        "População adscrita": 5.1
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/pnab-principios-diretrizes/voz-fecho-1.wav",
+      "segundos": 8.384,
+      "texto": "Resumindo: Princípios: universalidade, equidade, integralidade. Diretrizes: como organizar.",
+      "marcas": {
+        "Diretrizes: como organizar": 6.24,
+        "Princípios: universalidade, equidade, integralidade": 1.26
+      }
+    },
+    {
+      "arquivo": "audio/pnab-principios-diretrizes/voz-fecho-2.wav",
+      "segundos": 1.381,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

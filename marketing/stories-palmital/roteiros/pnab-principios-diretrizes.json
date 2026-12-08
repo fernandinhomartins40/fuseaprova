@@ -1,0 +1,177 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-054",
+  "titulo": "Política Nacional de Atenção Básica: princípios e diretrizes",
+  "materia": "especificos",
+  "pronuncia": {},
+  "falas": {
+    "porta": [
+      "A Atenção Básica é a porta de entrada preferencial do SUS e coordena o cuidado na rede."
+    ],
+    "principios": [
+      "Princípios: universalidade, equidade e integralidade.",
+      "Equidade é dar mais a quem precisa mais. Igualdade seria dar o mesmo a todos."
+    ],
+    "diretrizes": [
+      "Diretrizes, o jeito de organizar: regionalização e hierarquização, territorialização, população adscrita, cuidado centrado na pessoa, resolutividade, longitudinalidade, coordenação do cuidado, ordenação da rede e participação da comunidade."
+    ],
+    "longitudinalidade": [
+      "Longitudinalidade é acompanhar a mesma pessoa ao longo do tempo. População adscrita é a gente vinculada a uma equipe."
+    ],
+    "fecho": [
+      "Resumindo: Princípios: universalidade, equidade, integralidade. Diretrizes: como organizar.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "porta": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Atenção Básica"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Porta de entrada / *preferencial*",
+          "em": "porta",
+          "tamanho": 76
+        },
+        {
+          "tipo": "chip",
+          "texto": "Coordena o cuidado na rede",
+          "em": "coordena",
+          "tamanho": 38
+        }
+      ]
+    },
+    "principios": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Princípios"
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 46,
+          "itens": [
+            {
+              "titulo": "Universalidade",
+              "em": "universalidade"
+            },
+            {
+              "titulo": "Equidade",
+              "em": "equidade"
+            },
+            {
+              "titulo": "Integralidade",
+              "em": "integralidade"
+            }
+          ]
+        },
+        {
+          "tipo": "frase",
+          "legenda": "Equidade",
+          "texto": "*Mais* para quem precisa mais",
+          "fala": 1,
+          "em": 0,
+          "tamanho": 42
+        },
+        {
+          "tipo": "frase",
+          "legenda": "Igualdade",
+          "texto": "O mesmo para todos",
+          "fala": 1,
+          "em": "Igualdade",
+          "tamanho": 42
+        }
+      ]
+    },
+    "diretrizes": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Diretrizes: como organizar"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 30,
+          "itens": [
+            {
+              "titulo": "Regionalização e hierarquização",
+              "em": "regionalização"
+            },
+            {
+              "titulo": "Territorialização",
+              "em": "territorialização"
+            },
+            {
+              "titulo": "População adscrita",
+              "em": "população"
+            },
+            {
+              "titulo": "Cuidado centrado na pessoa",
+              "em": "cuidado centrado"
+            },
+            {
+              "titulo": "Resolutividade",
+              "em": "resolutividade"
+            },
+            {
+              "titulo": "Longitudinalidade",
+              "em": "longitudinalidade"
+            },
+            {
+              "titulo": "Coordenação do cuidado",
+              "em": "coordenação"
+            },
+            {
+              "titulo": "Ordenação da rede",
+              "em": "ordenação"
+            },
+            {
+              "titulo": "Participação da comunidade",
+              "em": "participação"
+            }
+          ]
+        }
+      ]
+    },
+    "longitudinalidade": {
+      "blocos": [
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 46,
+          "itens": [
+            {
+              "titulo": "Longitudinalidade",
+              "texto": "a mesma pessoa ao longo do tempo",
+              "em": 0
+            },
+            {
+              "titulo": "População adscrita",
+              "texto": "a gente vinculada a uma equipe",
+              "em": "População adscrita"
+            }
+          ]
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Princípios: universalidade, equidade, integralidade",
+        "Diretrizes: como organizar"
+      ]
+    }
+  }
+}

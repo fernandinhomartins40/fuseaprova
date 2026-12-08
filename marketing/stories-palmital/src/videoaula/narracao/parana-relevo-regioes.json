@@ -1,0 +1,72 @@
+{
+  "relevo": [
+    {
+      "arquivo": "audio/parana-relevo-regioes/voz-relevo-1.wav",
+      "segundos": 6.81,
+      "texto": "De leste para oeste, o Paraná tem a planície litorânea, a Serra do Mar e três planaltos, como degraus de uma escada.",
+      "marcas": {
+        "a Serra": 3.28,
+        "como degraus": 5.46,
+        "planície": 2.06,
+        "três planaltos": 4.42
+      }
+    }
+  ],
+  "planaltos": [
+    {
+      "arquivo": "audio/parana-relevo-regioes/voz-planaltos-1.wav",
+      "segundos": 10.514,
+      "texto": "O primeiro é o de Curitiba. O segundo, o dos Campos Gerais, de Ponta Grossa. O terceiro, o de Guarapuava, é o maior e chega até o rio Paraná.",
+      "marcas": {
+        "O segundo": 2.36,
+        "O terceiro": 6.04,
+        "é o maior": 8.36
+      }
+    }
+  ],
+  "regioes": [
+    {
+      "arquivo": "audio/parana-relevo-regioes/voz-regioes-1.wav",
+      "segundos": 15.891,
+      "texto": "O IBGE dividia o estado em dez mesorregiões, como Norte Pioneiro, Oeste, Sudoeste, Centro-Sul e Centro Oriental, que é a dos Campos Gerais. Hoje, usa regiões geográficas intermediárias e imediatas.",
+      "marcas": {
+        "Centro Oriental": 8.76,
+        "Centro-Sul": 7.56,
+        "Hoje": 12.02,
+        "Norte Pioneiro": 4.4,
+        "Oeste,": 5.52,
+        "Sudoeste": 6.48,
+        "dez mesorregiões": 2.64
+      }
+    }
+  ],
+  "polos": [
+    {
+      "arquivo": "audio/parana-relevo-regioes/voz-polos-1.wav",
+      "segundos": 11.505,
+      "texto": "Cada região tem uma cidade-polo: Londrina e Maringá no norte, Cascavel e Foz do Iguaçu no oeste, Ponta Grossa nos Campos Gerais e Guarapuava no centro-sul.",
+      "marcas": {
+        "Cascavel": 4.82,
+        "Guarapuava": 9.74,
+        "Londrina": 2.4,
+        "Ponta Grossa": 7.82
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/parana-relevo-regioes/voz-fecho-1.wav",
+      "segundos": 6.496,
+      "texto": "Resumindo: Litoral, Serra do Mar e 3 planaltos. Para achar o polo, pense na região.",
+      "marcas": {
+        "Litoral, Serra do Mar e 3 planaltos": 1.0,
+        "Para achar o polo, pense na região": 4.3
+      }
+    },
+    {
+      "arquivo": "audio/parana-relevo-regioes/voz-fecho-2.wav",
+      "segundos": 1.14,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

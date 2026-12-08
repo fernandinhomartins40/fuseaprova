@@ -1,0 +1,161 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-070",
+  "titulo": "Lançamento tributário e decadência",
+  "materia": "especificos",
+  "pronuncia": {
+    "IPTU": "í pê tê u"
+  },
+  "falas": {
+    "lancamento": [
+      "Lançamento é o ato do fisco que constitui o crédito tributário. Ele olha para trás: usa a lei do dia do fato gerador."
+    ],
+    "modalidades": [
+      "Três modalidades. De ofício: o fisco faz tudo, como no IPTU. Por declaração: o contribuinte informa e o fisco calcula. Por homologação: o contribuinte calcula e paga, e o fisco confere."
+    ],
+    "decadencia": [
+      "Decadência é o prazo para o fisco lançar: 5 anos. Passou, o direito de lançar acaba."
+    ],
+    "prescricao": [
+      "Prescrição é diferente: é o prazo para cobrar depois de lançado, também de 5 anos."
+    ],
+    "fecho": [
+      "Resumindo: Lançamento usa a lei do dia do fato. Decadência: 5 anos para lançar. Prescrição: 5 anos para cobrar.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "lancamento": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Lançamento"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Constitui o crédito / *tributário*",
+          "em": "constitui",
+          "tamanho": 72
+        },
+        {
+          "tipo": "chip",
+          "texto": "Olha para trás",
+          "em": "Ele olha",
+          "tamanho": 40
+        },
+        {
+          "tipo": "chip",
+          "texto": "Lei do dia do fato gerador",
+          "em": "usa a lei",
+          "fundo": "verde",
+          "tamanho": 40
+        }
+      ]
+    },
+    "modalidades": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Três modalidades"
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "De ofício",
+              "texto": "o fisco faz tudo (IPTU)",
+              "em": "De ofício"
+            },
+            {
+              "titulo": "Por declaração",
+              "texto": "o contribuinte informa, o fisco calcula",
+              "em": "Por declaração"
+            },
+            {
+              "titulo": "Por homologação",
+              "texto": "o contribuinte calcula e paga",
+              "em": "Por homologação"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Homologação: o fisco confere",
+          "em": "e o fisco confere",
+          "tamanho": 36
+        }
+      ]
+    },
+    "decadencia": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Decadência"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Prazo para *lançar*",
+          "tamanho": 80
+        },
+        {
+          "tipo": "conta",
+          "texto": "5 anos",
+          "em": "5 anos",
+          "destaque": true
+        },
+        {
+          "tipo": "chip",
+          "texto": "Passou? Acabou o direito de lançar",
+          "em": "Passou",
+          "fundo": "coral",
+          "tamanho": 36
+        }
+      ]
+    },
+    "prescricao": {
+      "blocos": [
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "Decadência",
+              "texto": "prazo para lançar",
+              "em": 0
+            },
+            {
+              "titulo": "Prescrição",
+              "texto": "prazo para cobrar",
+              "em": "o prazo para cobrar"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "As duas: 5 anos",
+          "em": "também",
+          "tamanho": 44
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Lançamento usa a lei do dia do fato",
+        "Decadência: 5 anos para lançar",
+        "Prescrição: 5 anos para cobrar"
+      ]
+    }
+  }
+}

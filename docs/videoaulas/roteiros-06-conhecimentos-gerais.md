@@ -144,7 +144,7 @@ Regra D27: sem nome da prefeitura do concurso nem da banca nas telas. Cidades ci
    - "Em 1957, a disputa pela posse das terras levou à Revolta dos Posseiros, que garantiu terra aos colonos."
    - _tela:_ posseiros reunidos.
 
-**Resumo:** "Gaúchos e catarinenses, anos 1940 a 1960" · "CANGO 1943 · Revolta dos Posseiros 1957".
+**Resumo:** "Gaúchos e catarinenses" · "Anos 1940 a 1960" · "CANGO em 1943" · "Revolta dos Posseiros em 1957".
 
 ---
 

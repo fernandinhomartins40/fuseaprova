@@ -1,0 +1,80 @@
+{
+  "ideia": [
+    {
+      "arquivo": "audio/arquivo-tres-idades/voz-ideia-1.wav",
+      "segundos": 6.366,
+      "texto": "Os documentos passam por três fases. O que define a fase é o uso, e não a idade em anos.",
+      "marcas": {
+        "O que define": 2.64,
+        "e não": 4.84,
+        "três fases": 1.34
+      }
+    }
+  ],
+  "fases": [
+    {
+      "arquivo": "audio/arquivo-tres-idades/voz-fases-1.wav",
+      "segundos": 5.275,
+      "texto": "Corrente, a primeira idade: uso frequente, perto do setor que produziu.",
+      "marcas": {
+        "perto do setor": 3.76
+      }
+    },
+    {
+      "arquivo": "audio/arquivo-tres-idades/voz-fases-2.wav",
+      "segundos": 7.27,
+      "texto": "Intermediário, a segunda: pouco consultado, guardado longe, esperando o prazo de guarda.",
+      "marcas": {
+        "guardado longe": 4.32
+      }
+    },
+    {
+      "arquivo": "audio/arquivo-tres-idades/voz-fases-3.wav",
+      "segundos": 6.637,
+      "texto": "Permanente, a terceira: guarda definitiva pelo valor histórico. Nunca é eliminado.",
+      "marcas": {
+        "Nunca": 5.32,
+        "pelo valor": 3.6
+      }
+    }
+  ],
+  "valores": [
+    {
+      "arquivo": "audio/arquivo-tres-idades/voz-valores-1.wav",
+      "segundos": 8.324,
+      "texto": "Valor primário é o administrativo, das duas primeiras fases. Valor secundário é o histórico, da fase permanente.",
+      "marcas": {
+        "Valor secundário": 4.58
+      }
+    }
+  ],
+  "tabela": [
+    {
+      "arquivo": "audio/arquivo-tres-idades/voz-tabela-1.wav",
+      "segundos": 7.443,
+      "texto": "Quem diz quanto tempo cada documento fica e se vai para o permanente ou é eliminado é a tabela de temporalidade.",
+      "marcas": {
+        "a tabela": 5.68,
+        "quanto tempo": 0.66,
+        "se vai": 3.02
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/arquivo-tres-idades/voz-fecho-1.wav",
+      "segundos": 7.959,
+      "texto": "Resumindo: Corrente = uso frequente. Intermediário = espera o prazo. Permanente = valor histórico.",
+      "marcas": {
+        "Corrente = uso frequente": 1.24,
+        "Intermediário = espera o prazo": 3.72,
+        "Permanente = valor histórico": 6.16
+      }
+    },
+    {
+      "arquivo": "audio/arquivo-tres-idades/voz-fecho-2.wav",
+      "segundos": 1.284,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

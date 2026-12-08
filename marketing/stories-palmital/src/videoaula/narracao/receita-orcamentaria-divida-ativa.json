@@ -1,0 +1,75 @@
+{
+  "ideia": [
+    {
+      "arquivo": "audio/receita-orcamentaria-divida-ativa/voz-ideia-1.wav",
+      "segundos": 7.839,
+      "texto": "Receita orçamentária é o dinheiro que fica com o ente e financia o orçamento: tributos, transferências, serviços.",
+      "marcas": {
+        "o dinheiro": 1.58,
+        "serviços": 7.06,
+        "transferências": 5.86,
+        "tributos": 5.02
+      }
+    }
+  ],
+  "divida-ativa": [
+    {
+      "arquivo": "audio/receita-orcamentaria-divida-ativa/voz-divida-ativa-1.wav",
+      "segundos": 4.581,
+      "texto": "Dívida ativa é o crédito que não foi pago no prazo e foi inscrito para cobrança.",
+      "marcas": {
+        "não foi pago": 1.78
+      }
+    },
+    {
+      "arquivo": "audio/receita-orcamentaria-divida-ativa/voz-divida-ativa-2.wav",
+      "segundos": 6.509,
+      "texto": "Quando o devedor paga, tudo entra como receita orçamentária: o principal, os juros e a multa.",
+      "marcas": {
+        "o principal": 4.54,
+        "tudo entra": 1.66
+      }
+    }
+  ],
+  "fora": [
+    {
+      "arquivo": "audio/receita-orcamentaria-divida-ativa/voz-fora-1.wav",
+      "segundos": 8.187,
+      "texto": "Fica fora o que vai ser devolvido: cauções, retenções de terceiros e a ARO, o empréstimo de curto prazo.",
+      "marcas": {
+        "a ARO": 5.12,
+        "cauções": 2.28,
+        "retenções": 3.18
+      }
+    }
+  ],
+  "resultado": [
+    {
+      "arquivo": "audio/receita-orcamentaria-divida-ativa/voz-resultado-1.wav",
+      "segundos": 10.281,
+      "texto": "No balanço orçamentário, compare a receita realizada com a despesa empenhada. Sobrou, é superávit. Faltou, é déficit.",
+      "marcas": {
+        "Faltou": 8.44,
+        "Sobrou": 6.14,
+        "compare": 1.64
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/receita-orcamentaria-divida-ativa/voz-fecho-1.wav",
+      "segundos": 9.849,
+      "texto": "Resumindo: É do ente? Orçamentária. Dívida ativa: principal, juros e multa entram. Vai devolver? Extraorçamentária.",
+      "marcas": {
+        "Dívida ativa: principal, juros e multa entram": 3.44,
+        "Vai devolver? Extraorçamentária": 7.44,
+        "É do ente? Orçamentária": 1.2
+      }
+    },
+    {
+      "arquivo": "audio/receita-orcamentaria-divida-ativa/voz-fecho-2.wav",
+      "segundos": 1.334,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

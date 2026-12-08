@@ -1,0 +1,184 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-122",
+  "titulo": "Colonização do Sudoeste e do Oeste do Paraná",
+  "materia": "gerais",
+  "pronuncia": {
+    "a CANGO": "a Cângo",
+    "CANGO em 1943": "Cângo em 1943"
+  },
+  "falas": {
+    "origem": [
+      "Entre as décadas de 1940 e 1960, milhares de famílias do Rio Grande do Sul e de Santa Catarina vieram para o Sudoeste e o Oeste do Paraná, em busca de terra."
+    ],
+    "quem": [
+      "Eram, em grande parte, descendentes de italianos e alemães. Trouxeram a pequena propriedade, a criação de porcos e as festas típicas."
+    ],
+    "cango": [
+      "No Sudoeste, o governo criou em 1943 a CANGO, a Colônia Agrícola Nacional General Osório, para organizar a ocupação."
+    ],
+    "revolta": [
+      "Em 1957, a disputa pela posse das terras levou à Revolta dos Posseiros, que garantiu terra aos colonos."
+    ],
+    "fecho": [
+      "Resumindo: Gaúchos e catarinenses. Anos 1940 a 1960. CANGO em 1943. Revolta dos Posseiros em 1957.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "origem": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Anos 1940 a 1960"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Milhares de famílias",
+          "em": "milhares",
+          "tamanho": 40
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 40,
+          "itens": [
+            {
+              "titulo": "Rio Grande do Sul",
+              "em": "Rio Grande"
+            },
+            {
+              "titulo": "Santa Catarina",
+              "em": "Santa Catarina"
+            }
+          ]
+        },
+        {
+          "tipo": "conta",
+          "texto": "→ Sudoeste e Oeste do PR",
+          "em": "vieram",
+          "tamanho": 50
+        },
+        {
+          "tipo": "chip",
+          "texto": "Em busca de terra",
+          "em": "em busca",
+          "fundo": "verde",
+          "tamanho": 40
+        }
+      ]
+    },
+    "quem": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Quem veio"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 40,
+          "itens": [
+            {
+              "titulo": "Italianos",
+              "em": "italianos"
+            },
+            {
+              "titulo": "Alemães",
+              "em": "alemães"
+            }
+          ]
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Pequena propriedade",
+              "em": "a pequena"
+            },
+            {
+              "titulo": "Criação de porcos",
+              "em": "a criação"
+            },
+            {
+              "titulo": "Festas típicas",
+              "em": "as festas"
+            }
+          ]
+        }
+      ]
+    },
+    "cango": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Sudoeste"
+        },
+        {
+          "tipo": "conta",
+          "texto": "CANGO · 1943",
+          "em": "em 1943",
+          "destaque": true
+        },
+        {
+          "tipo": "frase",
+          "texto": "Colônia Agrícola Nacional General Osório",
+          "em": "a Colônia",
+          "tamanho": 42
+        },
+        {
+          "tipo": "chip",
+          "texto": "Para organizar a ocupação",
+          "em": "para organizar",
+          "tamanho": 38
+        }
+      ]
+    },
+    "revolta": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "1957"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Disputa pela posse das terras",
+          "em": "a disputa",
+          "fundo": "coral",
+          "tamanho": 38
+        },
+        {
+          "tipo": "frase",
+          "texto": "Revolta dos *Posseiros*",
+          "em": "Revolta",
+          "tamanho": 56
+        },
+        {
+          "tipo": "chip",
+          "texto": "Terra garantida aos colonos",
+          "em": "que garantiu",
+          "fundo": "verde",
+          "tamanho": 38
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Gaúchos e catarinenses",
+        "Anos 1940 a 1960",
+        "CANGO em 1943",
+        "Revolta dos Posseiros em 1957"
+      ]
+    }
+  }
+}

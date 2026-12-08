@@ -65,7 +65,7 @@ SUS, Atenção Básica, assistência farmacêutica, cálculo de medicação, far
    - "Esse apoio era feito pelos NASF. Desde 2023, com a Portaria 635, ele é feito pelas equipes multiprofissionais, as eMulti."
    - _tela:_ "NASF → eMulti (2023)".
 
-**Resumo:** "Equipe mínima: médico, enfermeiro, técnico e ACS" · "Matriciar = trabalhar junto e ensinar".
+**Resumo:** "Equipe mínima: médico e enfermeiro" · "Técnico de enfermagem e ACS" · "Matriciar = trabalhar junto e ensinar".
 
 > ⚖️ Portaria GM/MS 635/2023 (eMulti), conferida em 08/12/2026 no Saúde Legis: institui as eMulti (Ampliada, Complementar e Estratégica), que atuam de forma complementar e integrada às equipes da APS, com apoio matricial, discussão de casos e atendimento compartilhado. A portaria não cita o NASF; a fala diz só que o apoio "era feito pelos NASF". Equipe mínima da eSF: PNAB 2017.
 

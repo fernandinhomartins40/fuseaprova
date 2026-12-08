@@ -432,7 +432,7 @@ Arquivologia, contabilidade geral e pública, controle externo, direito tributá
    - "RCL de 10 milhões: o Executivo pode gastar até 5,4 milhões com pessoal, e o prudencial é de 5,13 milhões."
    - _tela:_ 10 mi × 54% = 5,4 mi · × 95% = 5,13 mi.
 
-**Resumo:** "Município: 60% (54 + 6)" · "90% alerta, 95% prudencial".
+**Resumo:** "Município: 60%" · "Executivo 54, Legislativo 6" · "90% alerta, 95% prudencial".
 
 > ⚖️ LC 101/2000, arts. 19, 20, 22 e 59. Conferido em 08/12/2026 no Planalto: 60% para municípios (art. 19, III), 6% Legislativo e 54% Executivo (art. 20, III), prudencial de 95% (art. 22, parágrafo único) e alerta em 90% (art. 59, § 1º, II); sem redação nova nesses dispositivos.
 

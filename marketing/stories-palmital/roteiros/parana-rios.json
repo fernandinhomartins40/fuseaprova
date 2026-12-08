@@ -1,0 +1,159 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-119",
+  "titulo": "Rios do Paraná e como raciocinar sobre a hidrografia",
+  "materia": "gerais",
+  "pronuncia": {},
+  "falas": {
+    "grandes": [
+      "Quase todos os rios do Paraná correm para o oeste, rumo ao rio Paraná. É por isso que nascem perto da serra e atravessam o estado."
+    ],
+    "principais": [
+      "Os principais são o Iguaçu, ao sul; o Ivaí, no centro; o Tibagi e o Piquiri; e o Paranapanema, na divisa com São Paulo."
+    ],
+    "litoral": [
+      "Só os rios do litoral, como os da bacia do Ribeira e os que descem a Serra do Mar, correm para o oceano."
+    ],
+    "estrategia": [
+      "Na questão sobre o rio de um município, elimine primeiro os rios de outros estados e os de outra região do Paraná. Depois, pense no que fica perto da cidade."
+    ],
+    "fecho": [
+      "Resumindo: Os rios correm para o oeste. Elimine os de outro estado e de outra região.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "grandes": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Rios do Paraná"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Correm para o oeste",
+          "em": "correm",
+          "tamanho": 44
+        },
+        {
+          "tipo": "chip",
+          "texto": "Rumo ao rio Paraná",
+          "em": "rumo ao",
+          "fundo": "verde",
+          "tamanho": 40
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Nascem perto da serra / e *atravessam* o estado",
+          "em": "nascem",
+          "tamanho": 64
+        }
+      ]
+    },
+    "principais": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Os principais"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 40,
+          "itens": [
+            {
+              "titulo": "Iguaçu",
+              "texto": "sul",
+              "em": "Iguaçu"
+            },
+            {
+              "titulo": "Ivaí",
+              "texto": "centro",
+              "em": "Ivaí"
+            },
+            {
+              "titulo": "Tibagi",
+              "em": "Tibagi"
+            },
+            {
+              "titulo": "Piquiri",
+              "em": "Piquiri"
+            },
+            {
+              "titulo": "Paranapanema",
+              "texto": "divisa com São Paulo",
+              "em": "Paranapanema"
+            }
+          ]
+        }
+      ]
+    },
+    "litoral": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "A exceção: o litoral"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Bacia do Ribeira",
+          "em": "bacia do Ribeira",
+          "tamanho": 40
+        },
+        {
+          "tipo": "chip",
+          "texto": "Descem a Serra do Mar",
+          "em": "descem",
+          "tamanho": 40
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Correm para / o *oceano*",
+          "em": "correm para o oceano",
+          "tamanho": 76
+        }
+      ]
+    },
+    "estrategia": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Na questão"
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Elimine rios de outros estados",
+              "em": "elimine"
+            },
+            {
+              "titulo": "Elimine os de outra região",
+              "em": "e os de outra"
+            },
+            {
+              "titulo": "Pense no que fica perto da cidade",
+              "em": "Depois"
+            }
+          ]
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Os rios correm para o oeste",
+        "Elimine os de outro estado e de outra região"
+      ]
+    }
+  }
+}

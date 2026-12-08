@@ -1,0 +1,66 @@
+{
+  "lancamento": [
+    {
+      "arquivo": "audio/lancamento-decadencia/voz-lancamento-1.wav",
+      "segundos": 7.999,
+      "texto": "Lançamento é o ato do fisco que constitui o crédito tributário. Ele olha para trás: usa a lei do dia do fato gerador.",
+      "marcas": {
+        "Ele olha": 4.32,
+        "constitui": 1.9,
+        "usa a lei": 5.82
+      }
+    }
+  ],
+  "modalidades": [
+    {
+      "arquivo": "audio/lancamento-decadencia/voz-modalidades-1.wav",
+      "segundos": 15.73,
+      "texto": "Três modalidades. De ofício: o fisco faz tudo, como no IPTU. Por declaração: o contribuinte informa e o fisco calcula. Por homologação: o contribuinte calcula e paga, e o fisco confere.",
+      "marcas": {
+        "De ofício": 1.68,
+        "Por declaração": 6.22,
+        "Por homologação": 10.56,
+        "e o fisco confere": 14.5
+      }
+    }
+  ],
+  "decadencia": [
+    {
+      "arquivo": "audio/lancamento-decadencia/voz-decadencia-1.wav",
+      "segundos": 6.377,
+      "texto": "Decadência é o prazo para o fisco lançar: 5 anos. Passou, o direito de lançar acaba.",
+      "marcas": {
+        "5 anos": 2.98,
+        "Passou": 4.1
+      }
+    }
+  ],
+  "prescricao": [
+    {
+      "arquivo": "audio/lancamento-decadencia/voz-prescricao-1.wav",
+      "segundos": 6.363,
+      "texto": "Prescrição é diferente: é o prazo para cobrar depois de lançado, também de 5 anos.",
+      "marcas": {
+        "o prazo para cobrar": 1.96,
+        "também": 4.56
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/lancamento-decadencia/voz-fecho-1.wav",
+      "segundos": 10.242,
+      "texto": "Resumindo: Lançamento usa a lei do dia do fato. Decadência: 5 anos para lançar. Prescrição: 5 anos para cobrar.",
+      "marcas": {
+        "Decadência: 5 anos para lançar": 4.22,
+        "Lançamento usa a lei do dia do fato": 1.1,
+        "Prescrição: 5 anos para cobrar": 7.5
+      }
+    },
+    {
+      "arquivo": "audio/lancamento-decadencia/voz-fecho-2.wav",
+      "segundos": 1.427,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "cinco": [
+    {
+      "arquivo": "audio/eca-direitos-fundamentais/voz-cinco-1.wav",
+      "segundos": 3.47,
+      "texto": "O ECA organiza os direitos fundamentais em cinco capítulos.",
+      "marcas": {
+        "cinco": 2.44
+      }
+    }
+  ],
+  "lista": [
+    {
+      "arquivo": "audio/eca-direitos-fundamentais/voz-lista-1.wav",
+      "segundos": 10.451,
+      "texto": "Primeiro, vida e saúde. Segundo, liberdade, respeito e dignidade. Terceiro, convivência familiar e comunitária.",
+      "marcas": {
+        "Segundo": 2.74,
+        "Terceiro": 6.98,
+        "vida": 1.08
+      }
+    },
+    {
+      "arquivo": "audio/eca-direitos-fundamentais/voz-lista-2.wav",
+      "segundos": 8.599,
+      "texto": "Quarto, educação, cultura, esporte e lazer. Quinto, profissionalização e proteção no trabalho.",
+      "marcas": {
+        "Quinto": 5.1
+      }
+    }
+  ],
+  "pegadinha": [
+    {
+      "arquivo": "audio/eca-direitos-fundamentais/voz-pegadinha-1.wav",
+      "segundos": 7.499,
+      "texto": "As alternativas costumam ser quase iguais, trocando uma única palavra. Compare palavra por palavra.",
+      "marcas": {
+        "Compare": 4.74,
+        "quase iguais": 1.68,
+        "trocando": 2.68
+      }
+    }
+  ],
+  "macete": [
+    {
+      "arquivo": "audio/eca-direitos-fundamentais/voz-macete-1.wav",
+      "segundos": 4.749,
+      "texto": "Macete: o quarto capítulo começa com educação e termina em lazer.",
+      "marcas": {
+        "o quarto": 1.08
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/eca-direitos-fundamentais/voz-fecho-1.wav",
+      "segundos": 4.511,
+      "texto": "Resumindo: 5 capítulos. Compare palavra por palavra.",
+      "marcas": {
+        "5 capítulos": 1.2,
+        "Compare palavra por palavra": 2.58
+      }
+    },
+    {
+      "arquivo": "audio/eca-direitos-fundamentais/voz-fecho-2.wav",
+      "segundos": 1.382,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

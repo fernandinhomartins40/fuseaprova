@@ -1,0 +1,181 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-055",
+  "titulo": "Saúde da Família, apoio matricial e equipes multiprofissionais",
+  "materia": "especificos",
+  "pronuncia": {
+    "NASF": "Násfi",
+    "eMulti": "ê multi",
+    "ACS": "á cê ésse"
+  },
+  "falas": {
+    "equipe": [
+      "A equipe de Saúde da Família tem, no mínimo, médico, enfermeiro, auxiliar ou técnico de enfermagem e agentes comunitários de saúde."
+    ],
+    "territorio": [
+      "Cada equipe cuida de uma população de um território definido, com cadastro das famílias."
+    ],
+    "matricial": [
+      "No apoio matricial, especialistas trabalham junto com a equipe de referência: atendem junto, discutem casos e ensinam.",
+      "A ideia é trabalhar junto, e não só encaminhar."
+    ],
+    "emulti": [
+      "Esse apoio era feito pelos NASF. Desde 2023, com a Portaria 635, ele é feito pelas equipes multiprofissionais, as eMulti."
+    ],
+    "fecho": [
+      "Resumindo: Equipe mínima: médico e enfermeiro. Técnico de enfermagem e ACS. Matriciar = trabalhar junto e ensinar.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "equipe": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Equipe de Saúde da Família"
+        },
+        {
+          "tipo": "chip",
+          "texto": "No mínimo",
+          "em": "no mínimo",
+          "tamanho": 38
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 36,
+          "itens": [
+            {
+              "titulo": "Médico",
+              "em": "médico"
+            },
+            {
+              "titulo": "Enfermeiro",
+              "em": "enfermeiro"
+            },
+            {
+              "titulo": "Auxiliar ou técnico de enfermagem",
+              "em": "auxiliar"
+            },
+            {
+              "titulo": "Agentes comunitários de saúde",
+              "em": "agentes"
+            }
+          ]
+        }
+      ]
+    },
+    "territorio": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Território"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "População de um / território *definido*",
+          "tamanho": 72
+        },
+        {
+          "tipo": "chip",
+          "texto": "Cadastro das famílias",
+          "em": "com cadastro",
+          "tamanho": 40
+        }
+      ]
+    },
+    "matricial": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Apoio matricial"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Especialistas + / equipe de *referência*",
+          "em": "especialistas",
+          "tamanho": 64
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Atendem junto",
+              "em": "atendem"
+            },
+            {
+              "titulo": "Discutem casos",
+              "em": "discutem"
+            },
+            {
+              "titulo": "Ensinam",
+              "em": "ensinam"
+            }
+          ]
+        },
+        {
+          "tipo": "comparacao",
+          "tamanho": 50,
+          "itens": [
+            {
+              "texto": "trabalhar junto",
+              "certo": true,
+              "fala": 1,
+              "em": "trabalhar junto"
+            },
+            {
+              "texto": "só encaminhar",
+              "certo": false,
+              "fala": 1,
+              "em": "não só"
+            }
+          ]
+        }
+      ]
+    },
+    "emulti": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "De NASF para eMulti"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Antes: NASF",
+          "em": 0,
+          "fundo": "coral",
+          "tamanho": 40
+        },
+        {
+          "tipo": "chip",
+          "texto": "Portaria 635, de 2023",
+          "em": "Portaria 635",
+          "tamanho": 40
+        },
+        {
+          "tipo": "frase",
+          "texto": "*eMulti*: equipes multiprofissionais",
+          "em": "equipes multiprofissionais",
+          "tamanho": 46
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Equipe mínima: médico e enfermeiro",
+        "Técnico de enfermagem e ACS",
+        "Matriciar = trabalhar junto e ensinar"
+      ]
+    }
+  }
+}

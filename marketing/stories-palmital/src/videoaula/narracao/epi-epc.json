@@ -1,0 +1,70 @@
+{
+  "epi": [
+    {
+      "arquivo": "audio/epi-epc/voz-epi-1.wav",
+      "segundos": 9.054,
+      "texto": "EPI é o equipamento de proteção individual: usado pela pessoa, como capacete, luva, óculos e protetor auricular.",
+      "marcas": {
+        "capacete": 4.82,
+        "luva": 5.94,
+        "protetor": 7.4,
+        "proteção individual": 1.9,
+        "óculos": 6.74
+      }
+    }
+  ],
+  "epc": [
+    {
+      "arquivo": "audio/epi-epc/voz-epc-1.wav",
+      "segundos": 9.536,
+      "texto": "EPC é o de proteção coletiva: instalado no ambiente e protege todos, como guarda-corpo, exaustor, sinalização e extintor.",
+      "marcas": {
+        "exaustor": 6.88,
+        "extintor": 8.96,
+        "guarda-corpo": 5.78,
+        "instalado": 2.72,
+        "proteção coletiva": 1.02,
+        "sinalização": 7.78
+      }
+    }
+  ],
+  "ordem": [
+    {
+      "arquivo": "audio/epi-epc/voz-ordem-1.wav",
+      "segundos": 7.998,
+      "texto": "A prioridade é a proteção coletiva. O EPI entra quando a coletiva não basta ou enquanto ela é instalada.",
+      "marcas": {
+        "O EPI": 3.4,
+        "enquanto": 6.52
+      }
+    }
+  ],
+  "regras": [
+    {
+      "arquivo": "audio/epi-epc/voz-regras-1.wav",
+      "segundos": 10.345,
+      "texto": "O empregador fornece o EPI de graça, com Certificado de Aprovação, e treina o uso. O trabalhador usa, guarda e avisa se estragar.",
+      "marcas": {
+        "O trabalhador": 7.1,
+        "com Certificado": 3.4
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/epi-epc/voz-fecho-1.wav",
+      "segundos": 9.834,
+      "texto": "Resumindo: EPI: na pessoa. EPC: no ambiente e primeiro. EPI gratuito, com CA.",
+      "marcas": {
+        "EPC: no ambiente e primeiro": 3.96,
+        "EPI gratuito, com CA": 7.36,
+        "EPI: na pessoa": 1.06
+      }
+    },
+    {
+      "arquivo": "audio/epi-epc/voz-fecho-2.wav",
+      "segundos": 1.259,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

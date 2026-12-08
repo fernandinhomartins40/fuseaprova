@@ -1,0 +1,63 @@
+{
+  "distrito": [
+    {
+      "arquivo": "audio/municipio-distrito-emancipacao/voz-distrito-1.wav",
+      "segundos": 7.605,
+      "texto": "Distrito é uma divisão do território do município, criada por lei municipal. Ele faz parte do município, e não é outro município.",
+      "marcas": {
+        "criada": 2.62,
+        "e não é": 6.26
+      }
+    }
+  ],
+  "sede": [
+    {
+      "arquivo": "audio/municipio-distrito-emancipacao/voz-sede-1.wav",
+      "segundos": 9.323,
+      "texto": "O distrito sede é onde fica a prefeitura. Os outros são distritos administrativos, muitas vezes com nome de santo ou de pioneiro.",
+      "marcas": {
+        "Os outros": 3.1,
+        "muitas vezes": 6.3
+      }
+    }
+  ],
+  "emancipacao": [
+    {
+      "arquivo": "audio/municipio-distrito-emancipacao/voz-emancipacao-1.wav",
+      "segundos": 6.353,
+      "texto": "Emancipação é quando um distrito se separa e vira município. A data vira o aniversário da cidade.",
+      "marcas": {
+        "A data": 4.4,
+        "se separa": 2.1
+      }
+    }
+  ],
+  "conta": [
+    {
+      "arquivo": "audio/municipio-distrito-emancipacao/voz-conta-1.wav",
+      "segundos": 12.67,
+      "texto": "Quantos anos a cidade faz? Ano atual menos ano de emancipação. Emancipada em 1961, completa 65 anos em 2026.",
+      "marcas": {
+        "Ano atual": 2.3,
+        "Emancipada": 5.34,
+        "completa": 8.68
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/municipio-distrito-emancipacao/voz-fecho-1.wav",
+      "segundos": 6.713,
+      "texto": "Resumindo: Distrito é parte do município. Idade = ano atual − emancipação.",
+      "marcas": {
+        "Distrito é parte do município": 1.14,
+        "Idade = ano atual − emancipação": 3.76
+      }
+    },
+    {
+      "arquivo": "audio/municipio-distrito-emancipacao/voz-fecho-2.wav",
+      "segundos": 1.196,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

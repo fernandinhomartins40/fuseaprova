@@ -1,0 +1,94 @@
+{
+  "natureza": [
+    {
+      "arquivo": "audio/ctb-natureza-infracoes/voz-natureza-1.wav",
+      "segundos": 5.347,
+      "texto": "Toda infração tem uma natureza: leve, média, grave ou gravíssima.",
+      "marcas": {
+        "grave": 3.84,
+        "gravíssima": 4.58,
+        "leve": 2.32,
+        "média": 3.04
+      }
+    }
+  ],
+  "pontos": [
+    {
+      "arquivo": "audio/ctb-natureza-infracoes/voz-pontos-1.wav",
+      "segundos": 8.073,
+      "texto": "Pontos: leve, 3. Média, 4. Grave, 5. Gravíssima, 7.",
+      "marcas": {
+        "Grave": 4.56,
+        "Gravíssima": 6.46,
+        "Média": 2.78,
+        "leve": 0.98
+      }
+    },
+    {
+      "arquivo": "audio/ctb-natureza-infracoes/voz-pontos-2.wav",
+      "segundos": 11.135,
+      "texto": "Multas: 88,38, 130,16, 195,23 e 293,47 reais.",
+      "marcas": {
+        "130,16": 3.38,
+        "195,23": 5.44,
+        "293,47": 8.18,
+        "88,38": 0.94
+      }
+    }
+  ],
+  "suspensao": [
+    {
+      "arquivo": "audio/ctb-natureza-infracoes/voz-suspensao-1.wav",
+      "segundos": 10.433,
+      "texto": "A habilitação é suspensa ao somar, em 12 meses, 20 pontos com duas gravíssimas, 30 com uma gravíssima ou 40 sem nenhuma.",
+      "marcas": {
+        "20 pontos": 4.04,
+        "30 com": 6.82,
+        "40 sem": 9.12
+      }
+    }
+  ],
+  "tres-partes": [
+    {
+      "arquivo": "audio/ctb-natureza-infracoes/voz-tres-partes-1.wav",
+      "segundos": 12.815,
+      "texto": "A banca separa três coisas: a natureza, a penalidade, como multa ou suspensão, e a medida administrativa, como retenção do veículo ou recolhimento da habilitação.",
+      "marcas": {
+        "a medida": 7.26,
+        "a natureza": 2.52,
+        "a penalidade": 3.62,
+        "como retenção": 9.4
+      }
+    }
+  ],
+  "multiplicador": [
+    {
+      "arquivo": "audio/ctb-natureza-infracoes/voz-multiplicador-1.wav",
+      "segundos": 9.18,
+      "texto": "Algumas gravíssimas têm a multa multiplicada, por 3, 5, 10 ou mais. Leia com atenção se aparece 'vezes'.",
+      "marcas": {
+        "10 ou": 5.1,
+        "5, 10": 4.12,
+        "Leia": 6.82,
+        "por 3": 3.02
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/ctb-natureza-infracoes/voz-fecho-1.wav",
+      "segundos": 10.836,
+      "texto": "Resumindo: 3, 4, 5, 7 pontos. Natureza não é penalidade. Penalidade não é medida administrativa.",
+      "marcas": {
+        "3, 4, 5, 7 pontos": 1.26,
+        "Natureza não é penalidade": 5.78,
+        "Penalidade não é medida administrativa": 8.14
+      }
+    },
+    {
+      "arquivo": "audio/ctb-natureza-infracoes/voz-fecho-2.wav",
+      "segundos": 1.463,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

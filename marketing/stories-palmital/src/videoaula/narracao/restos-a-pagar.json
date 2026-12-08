@@ -1,0 +1,84 @@
+{
+  "ideia": [
+    {
+      "arquivo": "audio/restos-a-pagar/voz-ideia-1.wav",
+      "segundos": 6.083,
+      "texto": "Restos a pagar são as despesas empenhadas no ano que não foram pagas até 31 de dezembro.",
+      "marcas": {
+        "até 31": 4.24,
+        "despesas empenhadas": 1.3
+      }
+    }
+  ],
+  "tipos": [
+    {
+      "arquivo": "audio/restos-a-pagar/voz-tipos-1.wav",
+      "segundos": 7.042,
+      "texto": "Processados: já foram liquidados, ou seja, a entrega foi conferida. Só falta pagar.",
+      "marcas": {
+        "a entrega": 3.74,
+        "já foram": 1.26
+      }
+    },
+    {
+      "arquivo": "audio/restos-a-pagar/voz-tipos-2.wav",
+      "segundos": 4.228,
+      "texto": "Não processados: empenhados, mas ainda não liquidados."
+    }
+  ],
+  "conta": [
+    {
+      "arquivo": "audio/restos-a-pagar/voz-conta-1.wav",
+      "segundos": 4.049,
+      "texto": "As contas: restos a pagar é o empenhado menos o pago.",
+      "marcas": {
+        "restos a pagar é": 1.12
+      }
+    },
+    {
+      "arquivo": "audio/restos-a-pagar/voz-conta-2.wav",
+      "segundos": 6.605,
+      "texto": "Processados: liquidado menos pago. Não processados: empenhado menos liquidado.",
+      "marcas": {
+        "Não processados": 3.32
+      }
+    },
+    {
+      "arquivo": "audio/restos-a-pagar/voz-conta-3.wav",
+      "segundos": 9.176,
+      "texto": "Empenhou 100, liquidou 80, pagou 50: restos de 50, sendo 30 processados e 20 não processados.",
+      "marcas": {
+        "restos de 50": 3.98,
+        "sendo 30": 5.64
+      }
+    }
+  ],
+  "pagamento": [
+    {
+      "arquivo": "audio/restos-a-pagar/voz-pagamento-1.wav",
+      "segundos": 8.335,
+      "texto": "No ano seguinte, pagar restos a pagar é saída extraorçamentária, porque a despesa já foi contada no orçamento do ano anterior.",
+      "marcas": {
+        "pagar restos": 1.24,
+        "porque": 5.14
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/restos-a-pagar/voz-fecho-1.wav",
+      "segundos": 9.399,
+      "texto": "Resumindo: Restos = empenhado − pago. Processado: já liquidado. Pagar restos é extraorçamentário.",
+      "marcas": {
+        "Pagar restos é extraorçamentário": 6.8,
+        "Processado: já liquidado": 4.14,
+        "Restos = empenhado − pago": 1.24
+      }
+    },
+    {
+      "arquivo": "audio/restos-a-pagar/voz-fecho-2.wav",
+      "segundos": 1.197,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

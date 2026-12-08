@@ -1,0 +1,202 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-108",
+  "titulo": "Lei 8.080 e Lei 8.142: o que cada uma trata",
+  "materia": "especificos",
+  "pronuncia": {},
+  "falas": {
+    "duas": [
+      "As duas leis orgânicas da saúde são de 1990."
+    ],
+    "8080": [
+      "A 8.080 organiza o SUS: objetivos, atribuições, princípios, campo de atuação e a participação privada, que é complementar, por contrato ou convênio."
+    ],
+    "8142": [
+      "A 8.142 trata da participação da comunidade e dos repasses de recursos.",
+      "Conferência de Saúde a cada 4 anos e Conselho de Saúde permanente e deliberativo, com metade das vagas para usuários."
+    ],
+    "repasse": [
+      "Para receber recursos fundo a fundo, o município precisa ter, entre outros requisitos, fundo de saúde, conselho, plano de saúde e relatório de gestão."
+    ],
+    "fecho": [
+      "Resumindo: 8.080 = organização. 8.142 = participação e recursos.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "duas": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Leis orgânicas da saúde"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 52,
+          "itens": [
+            {
+              "titulo": "Lei 8.080",
+              "texto": "1990",
+              "em": 0
+            },
+            {
+              "titulo": "Lei 8.142",
+              "texto": "1990",
+              "em": "são de 1990"
+            }
+          ]
+        }
+      ]
+    },
+    "8080": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Lei 8.080"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "*Organiza* o SUS",
+          "tamanho": 80
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 38,
+          "itens": [
+            {
+              "titulo": "Objetivos",
+              "em": "objetivos"
+            },
+            {
+              "titulo": "Atribuições",
+              "em": "atribuições"
+            },
+            {
+              "titulo": "Princípios",
+              "em": "princípios"
+            },
+            {
+              "titulo": "Campo de atuação",
+              "em": "campo de"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Privado: complementar",
+          "em": "participação privada",
+          "tamanho": 32
+        },
+        {
+          "tipo": "chip",
+          "texto": "Por contrato ou convênio",
+          "em": "por contrato",
+          "tamanho": 32
+        }
+      ]
+    },
+    "8142": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Lei 8.142"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 38,
+          "itens": [
+            {
+              "titulo": "Participação da comunidade",
+              "em": "participação"
+            },
+            {
+              "titulo": "Repasses de recursos",
+              "em": "repasses"
+            }
+          ]
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 40,
+          "itens": [
+            {
+              "titulo": "Conferência",
+              "texto": "a cada 4 anos",
+              "fala": 1,
+              "em": 0
+            },
+            {
+              "titulo": "Conselho",
+              "texto": "permanente e deliberativo",
+              "fala": 1,
+              "em": "Conselho"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Metade das vagas: usuários",
+          "fala": 1,
+          "em": "metade",
+          "fundo": "verde",
+          "tamanho": 38
+        }
+      ]
+    },
+    "repasse": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Repasse fundo a fundo"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Entre outros requisitos",
+          "em": "entre outros",
+          "tamanho": 36
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Fundo de saúde",
+              "em": "fundo de saúde"
+            },
+            {
+              "titulo": "Conselho",
+              "em": "conselho,"
+            },
+            {
+              "titulo": "Plano de saúde",
+              "em": "plano de saúde"
+            },
+            {
+              "titulo": "Relatório de gestão",
+              "em": "relatório"
+            }
+          ]
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "8.080 = organização",
+        "8.142 = participação e recursos"
+      ]
+    }
+  }
+}

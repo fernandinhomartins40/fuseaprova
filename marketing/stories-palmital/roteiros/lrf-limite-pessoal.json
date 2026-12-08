@@ -1,0 +1,164 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-090",
+  "titulo": "Limite de despesa com pessoal na LRF",
+  "materia": "especificos",
+  "pronuncia": {
+    "A LRF": "A éle érre éfe",
+    "a RCL": "a érre cê éle",
+    "RCL de": "érre cê éle de"
+  },
+  "falas": {
+    "ideia": [
+      "A LRF limita a despesa com pessoal a uma parte da receita corrente líquida, a RCL."
+    ],
+    "municipio": [
+      "No município, o limite total é 60%: 54% para o Executivo e 6% para o Legislativo."
+    ],
+    "alertas": [
+      "Ao chegar a 90% do limite, o Tribunal de Contas emite um alerta. Ao chegar a 95%, o limite prudencial, vêm as proibições, como dar aumento e criar cargo."
+    ],
+    "conta": [
+      "RCL de 10 milhões: o Executivo pode gastar até 5,4 milhões com pessoal, e o prudencial é de 5,13 milhões."
+    ],
+    "fecho": [
+      "Resumindo: Município: 60%. Executivo 54, Legislativo 6. 90% alerta, 95% prudencial.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "ideia": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "LRF: despesa com pessoal"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Uma parte da receita / *corrente* *líquida*",
+          "em": "uma parte",
+          "tamanho": 64
+        },
+        {
+          "tipo": "chip",
+          "texto": "RCL",
+          "em": "a RCL",
+          "tamanho": 48
+        }
+      ]
+    },
+    "municipio": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "No município"
+        },
+        {
+          "tipo": "conta",
+          "texto": "60% da RCL",
+          "em": "60%",
+          "destaque": true
+        },
+        {
+          "tipo": "barra",
+          "em": "54%",
+          "partes": [
+            {
+              "pct": 90,
+              "cor": "#15803D",
+              "rotulo": "Executivo 54%"
+            },
+            {
+              "pct": 10,
+              "cor": "#FFC233",
+              "tinta": "#2D2F36",
+              "rotulo": "6%"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Legislativo: 6%",
+          "em": "6% para",
+          "tamanho": 40
+        }
+      ]
+    },
+    "alertas": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Alertas"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 52,
+          "itens": [
+            {
+              "titulo": "90%",
+              "texto": "alerta do Tribunal de Contas",
+              "em": "do limite"
+            },
+            {
+              "titulo": "95%",
+              "texto": "limite prudencial",
+              "em": "95%"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Proibido dar aumento e criar cargo",
+          "em": "vêm as proibições",
+          "fundo": "coral",
+          "tamanho": 36
+        }
+      ]
+    },
+    "conta": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Na conta"
+        },
+        {
+          "tipo": "chip",
+          "texto": "RCL: R$ 10 milhões",
+          "em": 0,
+          "tamanho": 40
+        },
+        {
+          "tipo": "conta",
+          "texto": "10 mi × 54% = 5,4 mi",
+          "em": "o Executivo",
+          "tamanho": 52
+        },
+        {
+          "tipo": "conta",
+          "texto": "5,4 mi × 95% = 5,13 mi",
+          "em": "e o prudencial",
+          "destaque": true,
+          "tamanho": 52
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Município: 60%",
+        "Executivo 54, Legislativo 6",
+        "90% alerta, 95% prudencial"
+      ]
+    }
+  }
+}

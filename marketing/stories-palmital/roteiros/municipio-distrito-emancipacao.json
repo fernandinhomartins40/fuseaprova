@@ -1,0 +1,142 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-120",
+  "titulo": "Município, distrito e emancipação",
+  "materia": "gerais",
+  "pronuncia": {},
+  "falas": {
+    "distrito": [
+      "Distrito é uma divisão do território do município, criada por lei municipal. Ele faz parte do município, e não é outro município."
+    ],
+    "sede": [
+      "O distrito sede é onde fica a prefeitura. Os outros são distritos administrativos, muitas vezes com nome de santo ou de pioneiro."
+    ],
+    "emancipacao": [
+      "Emancipação é quando um distrito se separa e vira município. A data vira o aniversário da cidade."
+    ],
+    "conta": [
+      "Quantos anos a cidade faz? Ano atual menos ano de emancipação. Emancipada em 1961, completa 65 anos em 2026."
+    ],
+    "fecho": [
+      "Resumindo: Distrito é parte do município. Idade = ano atual − emancipação.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "distrito": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Distrito"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Divisão do território / do *município*",
+          "tamanho": 70
+        },
+        {
+          "tipo": "chip",
+          "texto": "Criado por lei municipal",
+          "em": "criada",
+          "tamanho": 40
+        },
+        {
+          "tipo": "chip",
+          "texto": "Não é outro município",
+          "em": "e não é",
+          "fundo": "coral",
+          "tamanho": 40
+        }
+      ]
+    },
+    "sede": {
+      "blocos": [
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "Distrito sede",
+              "texto": "onde fica a prefeitura",
+              "em": 0
+            },
+            {
+              "titulo": "Distritos administrativos",
+              "texto": "os outros",
+              "em": "Os outros"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Nome de santo ou de pioneiro",
+          "em": "muitas vezes",
+          "tamanho": 38
+        }
+      ]
+    },
+    "emancipacao": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Emancipação"
+        },
+        {
+          "tipo": "conta",
+          "texto": "distrito → município",
+          "em": "se separa",
+          "tamanho": 60
+        },
+        {
+          "tipo": "chip",
+          "texto": "A data vira o aniversário da cidade",
+          "em": "A data",
+          "fundo": "verde",
+          "tamanho": 36
+        }
+      ]
+    },
+    "conta": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Quantos anos?"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Ano atual *menos* / emancipação",
+          "em": "Ano atual",
+          "tamanho": 72
+        },
+        {
+          "tipo": "chip",
+          "texto": "Emancipada em 1961",
+          "em": "Emancipada",
+          "tamanho": 40
+        },
+        {
+          "tipo": "conta",
+          "texto": "2026 − 1961 = 65",
+          "em": "completa",
+          "destaque": true
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Distrito é parte do município",
+        "Idade = ano atual − emancipação"
+      ]
+    }
+  }
+}

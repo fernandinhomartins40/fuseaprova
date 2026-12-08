@@ -1,0 +1,76 @@
+{
+  "equipe": [
+    {
+      "arquivo": "audio/saude-da-familia-matricial/voz-equipe-1.wav",
+      "segundos": 8.245,
+      "texto": "A equipe de Saúde da Família tem, no mínimo, médico, enfermeiro, auxiliar ou técnico de enfermagem e agentes comunitários de saúde.",
+      "marcas": {
+        "agentes": 6.56,
+        "auxiliar": 4.22,
+        "enfermeiro": 3.2,
+        "médico": 2.44,
+        "no mínimo": 1.7
+      }
+    }
+  ],
+  "territorio": [
+    {
+      "arquivo": "audio/saude-da-familia-matricial/voz-territorio-1.wav",
+      "segundos": 5.165,
+      "texto": "Cada equipe cuida de uma população de um território definido, com cadastro das famílias.",
+      "marcas": {
+        "com cadastro": 3.54
+      }
+    }
+  ],
+  "matricial": [
+    {
+      "arquivo": "audio/saude-da-familia-matricial/voz-matricial-1.wav",
+      "segundos": 8.52,
+      "texto": "No apoio matricial, especialistas trabalham junto com a equipe de referência: atendem junto, discutem casos e ensinam.",
+      "marcas": {
+        "atendem": 5.16,
+        "discutem": 6.44,
+        "ensinam": 7.86,
+        "especialistas": 1.6
+      }
+    },
+    {
+      "arquivo": "audio/saude-da-familia-matricial/voz-matricial-2.wav",
+      "segundos": 3.476,
+      "texto": "A ideia é trabalhar junto, e não só encaminhar.",
+      "marcas": {
+        "não só": 2.26,
+        "trabalhar junto": 0.78
+      }
+    }
+  ],
+  "emulti": [
+    {
+      "arquivo": "audio/saude-da-familia-matricial/voz-emulti-1.wav",
+      "segundos": 10.516,
+      "texto": "Esse apoio era feito pelos NASF. Desde 2023, com a Portaria 635, ele é feito pelas equipes multiprofissionais, as eMulti.",
+      "marcas": {
+        "Portaria 635": 4.56,
+        "equipes multiprofissionais": 8.039
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/saude-da-familia-matricial/voz-fecho-1.wav",
+      "segundos": 10.406,
+      "texto": "Resumindo: Equipe mínima: médico e enfermeiro. Técnico de enfermagem e ACS. Matriciar = trabalhar junto e ensinar.",
+      "marcas": {
+        "Equipe mínima: médico e enfermeiro": 1.26,
+        "Matriciar = trabalhar junto e ensinar": 7.66,
+        "Técnico de enfermagem e ACS": 4.54
+      }
+    },
+    {
+      "arquivo": "audio/saude-da-familia-matricial/voz-fecho-2.wav",
+      "segundos": 1.295,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

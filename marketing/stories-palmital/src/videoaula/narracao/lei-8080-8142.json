@@ -1,0 +1,77 @@
+{
+  "duas": [
+    {
+      "arquivo": "audio/lei-8080-8142/voz-duas-1.wav",
+      "segundos": 3.96,
+      "texto": "As duas leis orgânicas da saúde são de 1990.",
+      "marcas": {
+        "são de 1990": 2.0
+      }
+    }
+  ],
+  "8080": [
+    {
+      "arquivo": "audio/lei-8080-8142/voz-8080-1.wav",
+      "segundos": 13.951,
+      "texto": "A 8.080 organiza o SUS: objetivos, atribuições, princípios, campo de atuação e a participação privada, que é complementar, por contrato ou convênio.",
+      "marcas": {
+        "atribuições": 4.96,
+        "campo de": 7.46,
+        "objetivos": 3.64,
+        "participação privada": 9.06,
+        "por contrato": 12.06,
+        "princípios": 6.2
+      }
+    }
+  ],
+  "8142": [
+    {
+      "arquivo": "audio/lei-8080-8142/voz-8142-1.wav",
+      "segundos": 6.249,
+      "texto": "A 8.142 trata da participação da comunidade e dos repasses de recursos.",
+      "marcas": {
+        "participação": 2.86,
+        "repasses": 5.0
+      }
+    },
+    {
+      "arquivo": "audio/lei-8080-8142/voz-8142-2.wav",
+      "segundos": 8.508,
+      "texto": "Conferência de Saúde a cada 4 anos e Conselho de Saúde permanente e deliberativo, com metade das vagas para usuários.",
+      "marcas": {
+        "Conselho": 2.88,
+        "metade": 6.32
+      }
+    }
+  ],
+  "repasse": [
+    {
+      "arquivo": "audio/lei-8080-8142/voz-repasse-1.wav",
+      "segundos": 10.437,
+      "texto": "Para receber recursos fundo a fundo, o município precisa ter, entre outros requisitos, fundo de saúde, conselho, plano de saúde e relatório de gestão.",
+      "marcas": {
+        "conselho,": 7.14,
+        "entre outros": 4.019,
+        "fundo de saúde": 5.88,
+        "plano de saúde": 8.119,
+        "relatório": 9.34
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/lei-8080-8142/voz-fecho-1.wav",
+      "segundos": 7.859,
+      "texto": "Resumindo: 8.080 = organização. 8.142 = participação e recursos.",
+      "marcas": {
+        "8.080 = organização": 1.22,
+        "8.142 = participação e recursos": 4.26
+      }
+    },
+    {
+      "arquivo": "audio/lei-8080-8142/voz-fecho-2.wav",
+      "segundos": 1.36,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

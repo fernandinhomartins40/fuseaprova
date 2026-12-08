@@ -1,0 +1,367 @@
+{
+  "parana-rios": {
+    "materia": "gerais",
+    "cenas": {
+      "grandes": { "blocos": [
+        { "tipo": "rotulo", "texto": "Rios do Paraná" },
+        { "tipo": "chip", "texto": "Correm para o oeste", "em": "correm", "tamanho": 44 },
+        { "tipo": "chip", "texto": "Rumo ao rio Paraná", "em": "rumo ao", "fundo": "verde", "tamanho": 40 },
+        { "tipo": "palavras", "texto": "Nascem perto da serra / e *atravessam* o estado", "em": "nascem", "tamanho": 64 }
+      ] },
+      "principais": { "blocos": [
+        { "tipo": "rotulo", "texto": "Os principais" },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 40, "itens": [
+          { "titulo": "Iguaçu", "texto": "sul", "em": "Iguaçu" },
+          { "titulo": "Ivaí", "texto": "centro", "em": "Ivaí" },
+          { "titulo": "Tibagi", "em": "Tibagi" },
+          { "titulo": "Piquiri", "em": "Piquiri" },
+          { "titulo": "Paranapanema", "texto": "divisa com São Paulo", "em": "Paranapanema" }
+        ] }
+      ] },
+      "litoral": { "blocos": [
+        { "tipo": "rotulo", "texto": "A exceção: o litoral" },
+        { "tipo": "chip", "texto": "Bacia do Ribeira", "em": "bacia do Ribeira", "tamanho": 40 },
+        { "tipo": "chip", "texto": "Descem a Serra do Mar", "em": "descem", "tamanho": 40 },
+        { "tipo": "palavras", "texto": "Correm para / o *oceano*", "em": "correm para o oceano", "tamanho": 76 }
+      ] },
+      "estrategia": { "blocos": [
+        { "tipo": "rotulo", "texto": "Na questão" },
+        { "tipo": "passos", "itens": [
+          { "titulo": "Elimine rios de outros estados", "em": "elimine" },
+          { "titulo": "Elimine os de outra região", "em": "e os de outra" },
+          { "titulo": "Pense no que fica perto da cidade", "em": "Depois" }
+        ] }
+      ] }
+    }
+  },
+  "parana-relevo-regioes": {
+    "materia": "gerais",
+    "pronuncia": { "IBGE": "í bê gê é" },
+    "cenas": {
+      "relevo": { "blocos": [
+        { "tipo": "rotulo", "texto": "Relevo: de leste para oeste" },
+        { "tipo": "passos", "itens": [
+          { "titulo": "Planície litorânea", "em": "planície" },
+          { "titulo": "Serra do Mar", "em": "a Serra" },
+          { "titulo": "Três planaltos", "em": "três planaltos" }
+        ] },
+        { "tipo": "chip", "texto": "Como degraus de uma escada", "em": "como degraus", "tamanho": 40 }
+      ] },
+      "planaltos": { "blocos": [
+        { "tipo": "rotulo", "texto": "Os três planaltos" },
+        { "tipo": "cartoes", "fonteTitulo": 44, "itens": [
+          { "titulo": "1º · Curitiba", "em": 0 },
+          { "titulo": "2º · Campos Gerais", "texto": "Ponta Grossa", "em": "O segundo" },
+          { "titulo": "3º · Guarapuava", "texto": "o maior, até o rio Paraná", "em": "O terceiro" }
+        ] },
+        { "tipo": "chip", "texto": "O maior chega ao rio Paraná", "em": "é o maior", "fundo": "verde", "tamanho": 38 }
+      ] },
+      "regioes": { "blocos": [
+        { "tipo": "rotulo", "texto": "Regiões" },
+        { "tipo": "conta", "texto": "10 mesorregiões", "em": "dez mesorregiões", "tamanho": 60 },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 34, "itens": [
+          { "titulo": "Norte Pioneiro", "em": "Norte Pioneiro" },
+          { "titulo": "Oeste", "em": "Oeste," },
+          { "titulo": "Sudoeste", "em": "Sudoeste" },
+          { "titulo": "Centro-Sul", "em": "Centro-Sul" },
+          { "titulo": "Centro Oriental", "texto": "Campos Gerais", "em": "Centro Oriental" }
+        ] },
+        { "tipo": "chip", "texto": "Hoje: regiões intermediárias e imediatas", "em": "Hoje", "tamanho": 32 }
+      ] },
+      "polos": { "blocos": [
+        { "tipo": "rotulo", "texto": "Cidades-polo" },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 40, "itens": [
+          { "titulo": "Norte", "texto": "Londrina e Maringá", "em": "Londrina" },
+          { "titulo": "Oeste", "texto": "Cascavel e Foz do Iguaçu", "em": "Cascavel" },
+          { "titulo": "Campos Gerais", "texto": "Ponta Grossa", "em": "Ponta Grossa" },
+          { "titulo": "Centro-Sul", "texto": "Guarapuava", "em": "Guarapuava" }
+        ] }
+      ] }
+    }
+  },
+  "parana-fronteiras": {
+    "materia": "gerais",
+    "pronuncia": { "SP, SC e MS": "São Paulo, Santa Catarina e Mato Grosso do Sul" },
+    "cenas": {
+      "divisas": { "blocos": [
+        { "tipo": "rotulo", "texto": "Divisas do Paraná" },
+        { "tipo": "cartoes", "fonteTitulo": 44, "itens": [
+          { "titulo": "Norte", "texto": "São Paulo", "em": "São Paulo" },
+          { "titulo": "Sul", "texto": "Santa Catarina", "em": "Santa Catarina" },
+          { "titulo": "Oeste", "texto": "Mato Grosso do Sul", "em": "Mato Grosso" }
+        ] }
+      ] },
+      "triplice": { "blocos": [
+        { "tipo": "rotulo", "texto": "Tríplice Fronteira" },
+        { "tipo": "cartoes", "colunas": 3, "fonteTitulo": 34, "itens": [
+          { "titulo": "Brasil", "em": "Brasil," },
+          { "titulo": "Paraguai", "em": "Paraguai e" },
+          { "titulo": "Argentina", "em": "Argentina" }
+        ] },
+        { "tipo": "frase", "legenda": "Rio Paraná", "texto": "Brasil × *Paraguai*", "fala": 1, "em": 0, "tamanho": 46 },
+        { "tipo": "frase", "legenda": "Rio Iguaçu", "texto": "Brasil × *Argentina*", "fala": 1, "em": "O rio Iguaçu", "tamanho": 46 },
+        { "tipo": "chip", "texto": "Pa com Pa: Paraná e Paraguai", "fala": 2, "icone": "icone-dica", "tamanho": 38 }
+      ] },
+      "pontes": { "blocos": [
+        { "tipo": "rotulo", "texto": "Pontes em Foz do Iguaçu" },
+        { "tipo": "cartoes", "fonteTitulo": 44, "itens": [
+          { "titulo": "Ponte da Amizade", "texto": "Brasil e Paraguai", "em": "a Ponte da Amizade" },
+          { "titulo": "Ponte Tancredo Neves", "texto": "Brasil e Argentina", "em": "a Ponte Tancredo" }
+        ] }
+      ] },
+      "atracoes": { "blocos": [
+        { "tipo": "rotulo", "texto": "Na fronteira" },
+        { "tipo": "cartoes", "fonteTitulo": 44, "itens": [
+          { "titulo": "Cataratas do Iguaçu", "texto": "no Parque Nacional", "em": "as Cataratas" },
+          { "titulo": "Itaipu", "texto": "binacional: Brasil e Paraguai", "em": "a usina" }
+        ] }
+      ] }
+    }
+  },
+  "municipio-distrito-emancipacao": {
+    "materia": "gerais",
+    "cenas": {
+      "distrito": { "blocos": [
+        { "tipo": "rotulo", "texto": "Distrito" },
+        { "tipo": "palavras", "texto": "Divisão do território / do *município*", "tamanho": 70 },
+        { "tipo": "chip", "texto": "Criado por lei municipal", "em": "criada", "tamanho": 40 },
+        { "tipo": "chip", "texto": "Não é outro município", "em": "e não é", "fundo": "coral", "tamanho": 40 }
+      ] },
+      "sede": { "blocos": [
+        { "tipo": "cartoes", "fonteTitulo": 44, "itens": [
+          { "titulo": "Distrito sede", "texto": "onde fica a prefeitura", "em": 0 },
+          { "titulo": "Distritos administrativos", "texto": "os outros", "em": "Os outros" }
+        ] },
+        { "tipo": "chip", "texto": "Nome de santo ou de pioneiro", "em": "muitas vezes", "tamanho": 38 }
+      ] },
+      "emancipacao": { "blocos": [
+        { "tipo": "rotulo", "texto": "Emancipação" },
+        { "tipo": "conta", "texto": "distrito → município", "em": "se separa", "tamanho": 60 },
+        { "tipo": "chip", "texto": "A data vira o aniversário da cidade", "em": "A data", "fundo": "verde", "tamanho": 36 }
+      ] },
+      "conta": { "blocos": [
+        { "tipo": "rotulo", "texto": "Quantos anos?" },
+        { "tipo": "palavras", "texto": "Ano atual *menos* / emancipação", "em": "Ano atual", "tamanho": 72 },
+        { "tipo": "chip", "texto": "Emancipada em 1961", "em": "Emancipada", "tamanho": 40 },
+        { "tipo": "conta", "texto": "2026 − 1961 = 65", "em": "completa", "destaque": true }
+      ] }
+    }
+  },
+  "colonizacao-sudoeste-oeste": {
+    "materia": "gerais",
+    "pronuncia": { "a CANGO": "a Cângo", "CANGO em 1943": "Cângo em 1943" },
+    "cenas": {
+      "origem": { "blocos": [
+        { "tipo": "rotulo", "texto": "Anos 1940 a 1960" },
+        { "tipo": "chip", "texto": "Milhares de famílias", "em": "milhares", "tamanho": 40 },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 40, "itens": [
+          { "titulo": "Rio Grande do Sul", "em": "Rio Grande" },
+          { "titulo": "Santa Catarina", "em": "Santa Catarina" }
+        ] },
+        { "tipo": "conta", "texto": "→ Sudoeste e Oeste do PR", "em": "vieram", "tamanho": 50 },
+        { "tipo": "chip", "texto": "Em busca de terra", "em": "em busca", "fundo": "verde", "tamanho": 40 }
+      ] },
+      "quem": { "blocos": [
+        { "tipo": "rotulo", "texto": "Quem veio" },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 40, "itens": [
+          { "titulo": "Italianos", "em": "italianos" },
+          { "titulo": "Alemães", "em": "alemães" }
+        ] },
+        { "tipo": "passos", "itens": [
+          { "titulo": "Pequena propriedade", "em": "a pequena" },
+          { "titulo": "Criação de porcos", "em": "a criação" },
+          { "titulo": "Festas típicas", "em": "as festas" }
+        ] }
+      ] },
+      "cango": { "blocos": [
+        { "tipo": "rotulo", "texto": "Sudoeste" },
+        { "tipo": "conta", "texto": "CANGO · 1943", "em": "em 1943", "destaque": true },
+        { "tipo": "frase", "texto": "Colônia Agrícola Nacional General Osório", "em": "a Colônia", "tamanho": 42 },
+        { "tipo": "chip", "texto": "Para organizar a ocupação", "em": "para organizar", "tamanho": 38 }
+      ] },
+      "revolta": { "blocos": [
+        { "tipo": "rotulo", "texto": "1957" },
+        { "tipo": "chip", "texto": "Disputa pela posse das terras", "em": "a disputa", "fundo": "coral", "tamanho": 38 },
+        { "tipo": "frase", "texto": "Revolta dos *Posseiros*", "em": "Revolta", "tamanho": 56 },
+        { "tipo": "chip", "texto": "Terra garantida aos colonos", "em": "que garantiu", "fundo": "verde", "tamanho": 38 }
+      ] }
+    }
+  },
+  "eca-direitos-fundamentais": {
+    "materia": "especificos",
+    "cenas": {
+      "cinco": { "blocos": [
+        { "tipo": "rotulo", "texto": "ECA: direitos fundamentais" },
+        { "tipo": "conta", "texto": "5 capítulos", "em": "cinco", "destaque": true }
+      ] },
+      "lista": { "blocos": [
+        { "tipo": "passos", "itens": [
+          { "titulo": "Vida e saúde", "em": "vida" },
+          { "titulo": "Liberdade, respeito e dignidade", "em": "Segundo" },
+          { "titulo": "Convivência familiar e comunitária", "em": "Terceiro" },
+          { "titulo": "Educação, cultura, esporte e lazer", "fala": 1, "em": 0 },
+          { "titulo": "Profissionalização e proteção no trabalho", "fala": 1, "em": "Quinto" }
+        ] }
+      ] },
+      "pegadinha": { "blocos": [
+        { "tipo": "chip", "texto": "Pegadinha!", "fundo": "coral", "icone": "icone-alvo", "tamanho": 40 },
+        { "tipo": "frase", "texto": "Educação, cultura, esporte e *lazer*", "em": "quase iguais", "tamanho": 42 },
+        { "tipo": "frase", "texto": "Educação, cultura, esporte e ~trabalho~", "em": "trocando", "tamanho": 42 },
+        { "tipo": "palavras", "texto": "Compare palavra / por *palavra*", "em": "Compare", "tamanho": 72 }
+      ] },
+      "macete": { "blocos": [
+        { "tipo": "chip", "texto": "Macete", "icone": "icone-dica", "tamanho": 40 },
+        { "tipo": "conta", "texto": "4º = educação … lazer", "em": "o quarto", "destaque": true, "tamanho": 56 }
+      ] }
+    }
+  },
+  "receita-orcamentaria-divida-ativa": {
+    "materia": "especificos",
+    "pronuncia": { "a ARO": "a á érre ó" },
+    "cenas": {
+      "ideia": { "blocos": [
+        { "tipo": "rotulo", "texto": "Receita orçamentária" },
+        { "tipo": "palavras", "texto": "Fica com o ente e / financia o *orçamento*", "em": "o dinheiro", "tamanho": 64 },
+        { "tipo": "cartoes", "fonteTitulo": 42, "itens": [
+          { "titulo": "Tributos", "em": "tributos" },
+          { "titulo": "Transferências", "em": "transferências" },
+          { "titulo": "Serviços", "em": "serviços" }
+        ] }
+      ] },
+      "divida-ativa": { "blocos": [
+        { "tipo": "rotulo", "texto": "Dívida ativa" },
+        { "tipo": "palavras", "texto": "Não pago no prazo, / *inscrito* para cobrança", "em": "não foi pago", "tamanho": 64 },
+        { "tipo": "chip", "texto": "O devedor pagou?", "fala": 1, "tamanho": 40 },
+        { "tipo": "chip", "texto": "Tudo é receita orçamentária", "fala": 1, "em": "tudo entra", "fundo": "verde", "tamanho": 38 },
+        { "tipo": "conta", "texto": "principal + juros + multa", "fala": 1, "em": "o principal", "tamanho": 52 }
+      ] },
+      "fora": { "blocos": [
+        { "tipo": "rotulo", "texto": "Fica fora" },
+        { "tipo": "palavras", "texto": "Vai *devolver*? / Extraorçamentária", "tamanho": 64 },
+        { "tipo": "cartoes", "fonteTitulo": 42, "itens": [
+          { "titulo": "Cauções", "em": "cauções" },
+          { "titulo": "Retenções de terceiros", "em": "retenções" },
+          { "titulo": "ARO", "texto": "empréstimo de curto prazo", "em": "a ARO" }
+        ] }
+      ] },
+      "resultado": { "blocos": [
+        { "tipo": "rotulo", "texto": "Balanço orçamentário" },
+        { "tipo": "conta", "texto": "receita realizada × despesa empenhada", "em": "compare", "tamanho": 40 },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 44, "itens": [
+          { "titulo": "Sobrou", "texto": "superávit", "em": "Sobrou" },
+          { "titulo": "Faltou", "texto": "déficit", "em": "Faltou" }
+        ] }
+      ] }
+    }
+  },
+  "pronomes-de-tratamento": {
+    "materia": "especificos",
+    "pronuncia": { "3ª pessoa": "terceira pessoa" },
+    "cenas": {
+      "excelencia": { "blocos": [
+        { "tipo": "rotulo", "texto": "Vossa Excelência" },
+        { "tipo": "palavras", "texto": "Altas *autoridades*", "em": "altas", "tamanho": 76 },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 38, "itens": [
+          { "titulo": "Presidente", "em": "presidente" },
+          { "titulo": "Governador", "em": "governador" },
+          { "titulo": "Prefeito", "em": "prefeito" },
+          { "titulo": "Ministros", "em": "ministros" },
+          { "titulo": "Parlamentares", "em": "parlamentares" },
+          { "titulo": "Juízes", "em": "juízes" }
+        ] }
+      ] },
+      "senhoria": { "blocos": [
+        { "tipo": "rotulo", "texto": "Vossa Senhoria" },
+        { "tipo": "cartoes", "fonteTitulo": 46, "itens": [
+          { "titulo": "Demais autoridades", "em": "as demais" },
+          { "titulo": "Particulares", "em": "os particulares" }
+        ] }
+      ] },
+      "vocativo": { "blocos": [
+        { "tipo": "rotulo", "texto": "Vocativo" },
+        { "tipo": "frase", "legenda": "Chefes de Poder", "texto": "*Excelentíssimo Senhor*", "em": "'Excelentíssimo", "tamanho": 46 },
+        { "tipo": "chip", "texto": "Ex.: Presidente da República,", "em": "como o presidente", "tamanho": 36 },
+        { "tipo": "frase", "legenda": "Demais autoridades", "texto": "*Senhor* Prefeito,", "em": "Para as demais", "tamanho": 50 },
+        { "tipo": "chip", "texto": "Cargo + vírgula", "em": "com vírgula", "tamanho": 40 }
+      ] },
+      "abolidos": { "blocos": [
+        { "tipo": "comparacao", "tamanho": 60, "itens": [
+          { "texto": "Digníssimo", "certo": false, "em": "'Digníssimo'" }
+        ] },
+        { "tipo": "chip", "texto": "Doutor só para quem tem doutorado", "em": "'doutor'", "fundo": "coral", "tamanho": 36 },
+        { "tipo": "chip", "texto": "Verbo na 3ª pessoa", "fala": 1, "tamanho": 40 },
+        { "tipo": "frase", "texto": "Vossa Excelência *sabe*.", "fala": 1, "em": "Vossa", "tamanho": 50 }
+      ] }
+    }
+  },
+  "arquivo-tres-idades": {
+    "materia": "especificos",
+    "cenas": {
+      "ideia": { "blocos": [
+        { "tipo": "rotulo", "texto": "Três idades" },
+        { "tipo": "conta", "texto": "corrente → intermediário → permanente", "em": "três fases", "tamanho": 38 },
+        { "tipo": "chip", "texto": "Quem define a fase é o uso", "em": "O que define", "fundo": "verde", "tamanho": 38 },
+        { "tipo": "chip", "texto": "Não a idade em anos", "em": "e não", "fundo": "coral", "tamanho": 38 }
+      ] },
+      "fases": { "blocos": [
+        { "tipo": "cartoes", "fonteTitulo": 44, "itens": [
+          { "titulo": "1ª · Corrente", "texto": "uso frequente", "em": 0 },
+          { "titulo": "2ª · Intermediário", "texto": "pouco consultado", "fala": 1, "em": 0 },
+          { "titulo": "3ª · Permanente", "texto": "guarda definitiva", "fala": 2, "em": 0 }
+        ] },
+        { "tipo": "chip", "texto": "Perto do setor que produziu", "em": "perto do setor", "tamanho": 38 },
+        { "tipo": "chip", "texto": "Guardado longe, esperando o prazo", "fala": 1, "em": "guardado longe", "tamanho": 38 },
+        { "tipo": "chip", "texto": "Pelo valor histórico", "fala": 2, "em": "pelo valor", "tamanho": 38 },
+        { "tipo": "chip", "texto": "Nunca é eliminado", "fala": 2, "em": "Nunca", "fundo": "coral", "tamanho": 38 }
+      ] },
+      "valores": { "blocos": [
+        { "tipo": "cartoes", "fonteTitulo": 44, "itens": [
+          { "titulo": "Valor primário", "texto": "administrativo: 1ª e 2ª fases", "em": 0 },
+          { "titulo": "Valor secundário", "texto": "histórico: fase permanente", "em": "Valor secundário" }
+        ] }
+      ] },
+      "tabela": { "blocos": [
+        { "tipo": "rotulo", "texto": "Quem decide?" },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 40, "itens": [
+          { "titulo": "Prazo", "texto": "quanto tempo fica", "em": "quanto tempo" },
+          { "titulo": "Destinação", "texto": "permanente ou eliminação", "em": "se vai" }
+        ] },
+        { "tipo": "conta", "texto": "Tabela de temporalidade", "em": "a tabela", "destaque": true, "tamanho": 48 }
+      ] }
+    }
+  },
+  "lrf-limite-pessoal": {
+    "materia": "especificos",
+    "pronuncia": { "A LRF": "A éle érre éfe", "a RCL": "a érre cê éle", "RCL de": "érre cê éle de" },
+    "cenas": {
+      "ideia": { "blocos": [
+        { "tipo": "rotulo", "texto": "LRF: despesa com pessoal" },
+        { "tipo": "palavras", "texto": "Uma parte da receita / *corrente* *líquida*", "em": "uma parte", "tamanho": 64 },
+        { "tipo": "chip", "texto": "RCL", "em": "a RCL", "tamanho": 48 }
+      ] },
+      "municipio": { "blocos": [
+        { "tipo": "rotulo", "texto": "No município" },
+        { "tipo": "conta", "texto": "60% da RCL", "em": "60%", "destaque": true },
+        { "tipo": "barra", "em": "54%", "partes": [
+          { "pct": 90, "cor": "#15803D", "rotulo": "Executivo 54%" },
+          { "pct": 10, "cor": "#FFC233", "tinta": "#2D2F36", "rotulo": "6%" }
+        ] },
+        { "tipo": "chip", "texto": "Legislativo: 6%", "em": "6% para", "tamanho": 40 }
+      ] },
+      "alertas": { "blocos": [
+        { "tipo": "rotulo", "texto": "Alertas" },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 52, "itens": [
+          { "titulo": "90%", "texto": "alerta do Tribunal de Contas", "em": "do limite" },
+          { "titulo": "95%", "texto": "limite prudencial", "em": "95%" }
+        ] },
+        { "tipo": "chip", "texto": "Proibido dar aumento e criar cargo", "em": "vêm as proibições", "fundo": "coral", "tamanho": 36 }
+      ] },
+      "conta": { "blocos": [
+        { "tipo": "rotulo", "texto": "Na conta" },
+        { "tipo": "chip", "texto": "RCL: R$ 10 milhões", "em": 0, "tamanho": 40 },
+        { "tipo": "conta", "texto": "10 mi × 54% = 5,4 mi", "em": "o Executivo", "tamanho": 52 },
+        { "tipo": "conta", "texto": "5,4 mi × 95% = 5,13 mi", "em": "e o prudencial", "destaque": true, "tamanho": 52 }
+      ] }
+    }
+  }
+}

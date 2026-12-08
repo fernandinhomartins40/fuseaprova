@@ -1,0 +1,184 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-075",
+  "titulo": "ECA: quem é criança e quem garante os direitos",
+  "materia": "especificos",
+  "pronuncia": {
+    "O artigo 3º": "O artigo terceiro",
+    "O artigo 4º": "O artigo quarto",
+    "Até 12: criança · 12 a 18: adolescente": "Até 12, criança; de 12 a 18, adolescente"
+  },
+  "falas": {
+    "idade": [
+      "Para o ECA, criança tem até 12 anos incompletos. Adolescente, de 12 a 18. Em casos excepcionais, a lei vale até os 21."
+    ],
+    "desenvolvimento": [
+      "O artigo 3º garante o desenvolvimento físico, mental, moral, espiritual e social, em condições de liberdade e dignidade."
+    ],
+    "dever": [
+      "O artigo 4º diz quem tem o dever: a família, a comunidade, a sociedade em geral e o poder público, com absoluta prioridade."
+    ],
+    "prioridade": [
+      "Prioridade quer dizer: ser socorrido primeiro, ser atendido primeiro, ter preferência nas políticas públicas e receber recursos com destinação privilegiada."
+    ],
+    "fecho": [
+      "Resumindo: Até 12: criança · 12 a 18: adolescente. Família, comunidade, sociedade e poder público.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "idade": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Idades no ECA"
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 46,
+          "itens": [
+            {
+              "titulo": "Criança",
+              "texto": "até 12 anos incompletos",
+              "em": "criança"
+            },
+            {
+              "titulo": "Adolescente",
+              "texto": "de 12 a 18",
+              "em": "Adolescente"
+            },
+            {
+              "titulo": "Casos excepcionais",
+              "texto": "até os 21",
+              "em": "Em casos"
+            }
+          ]
+        }
+      ]
+    },
+    "desenvolvimento": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Artigo 3º"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 40,
+          "itens": [
+            {
+              "titulo": "Físico",
+              "em": "físico"
+            },
+            {
+              "titulo": "Mental",
+              "em": "mental"
+            },
+            {
+              "titulo": "Moral",
+              "em": "moral"
+            },
+            {
+              "titulo": "Espiritual",
+              "em": "espiritual"
+            },
+            {
+              "titulo": "Social",
+              "em": "social"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Com liberdade e dignidade",
+          "em": "em condições",
+          "tamanho": 38
+        }
+      ]
+    },
+    "dever": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Artigo 4º: quem tem o dever"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 40,
+          "itens": [
+            {
+              "titulo": "Família",
+              "em": "a família"
+            },
+            {
+              "titulo": "Comunidade",
+              "em": "a comunidade"
+            },
+            {
+              "titulo": "Sociedade",
+              "em": "a sociedade"
+            },
+            {
+              "titulo": "Poder público",
+              "em": "o poder"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Absoluta prioridade",
+          "em": "com absoluta",
+          "fundo": "coral",
+          "tamanho": 40
+        }
+      ]
+    },
+    "prioridade": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Absoluta prioridade"
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Socorrido primeiro",
+              "em": "ser socorrido"
+            },
+            {
+              "titulo": "Atendido primeiro",
+              "em": "ser atendido"
+            },
+            {
+              "titulo": "Preferência nas políticas públicas",
+              "em": "ter preferência"
+            },
+            {
+              "titulo": "Recursos com destinação privilegiada",
+              "em": "receber"
+            }
+          ]
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Até 12: criança · 12 a 18: adolescente",
+        "Família, comunidade, sociedade e poder público"
+      ]
+    }
+  }
+}

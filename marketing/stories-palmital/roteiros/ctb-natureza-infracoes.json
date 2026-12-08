@@ -1,0 +1,250 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-080",
+  "titulo": "Infrações de trânsito: natureza, pontos e penalidades",
+  "materia": "especificos",
+  "pronuncia": {
+    "88,38": "oitenta e oito e trinta e oito",
+    "130,16": "cento e trinta e dezesseis",
+    "195,23": "cento e noventa e cinco e vinte e três",
+    "293,47": "duzentos e noventa e três e quarenta e sete"
+  },
+  "falas": {
+    "natureza": [
+      "Toda infração tem uma natureza: leve, média, grave ou gravíssima."
+    ],
+    "pontos": [
+      "Pontos: leve, 3. Média, 4. Grave, 5. Gravíssima, 7.",
+      "Multas: 88,38, 130,16, 195,23 e 293,47 reais."
+    ],
+    "suspensao": [
+      "A habilitação é suspensa ao somar, em 12 meses, 20 pontos com duas gravíssimas, 30 com uma gravíssima ou 40 sem nenhuma."
+    ],
+    "tres-partes": [
+      "A banca separa três coisas: a natureza, a penalidade, como multa ou suspensão, e a medida administrativa, como retenção do veículo ou recolhimento da habilitação."
+    ],
+    "multiplicador": [
+      "Algumas gravíssimas têm a multa multiplicada, por 3, 5, 10 ou mais. Leia com atenção se aparece 'vezes'."
+    ],
+    "fecho": [
+      "Resumindo: 3, 4, 5, 7 pontos. Natureza não é penalidade. Penalidade não é medida administrativa.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "natureza": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Natureza da infração"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "Leve",
+              "em": "leve"
+            },
+            {
+              "titulo": "Média",
+              "em": "média"
+            },
+            {
+              "titulo": "Grave",
+              "em": "grave"
+            },
+            {
+              "titulo": "Gravíssima",
+              "em": "gravíssima"
+            }
+          ]
+        }
+      ]
+    },
+    "pontos": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Pontos e multas"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 40,
+          "itens": [
+            {
+              "titulo": "Leve",
+              "texto": "3 pontos",
+              "em": "leve"
+            },
+            {
+              "titulo": "Média",
+              "texto": "4 pontos",
+              "em": "Média"
+            },
+            {
+              "titulo": "Grave",
+              "texto": "5 pontos",
+              "em": "Grave"
+            },
+            {
+              "titulo": "Gravíssima",
+              "texto": "7 pontos",
+              "em": "Gravíssima"
+            }
+          ]
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 40,
+          "itens": [
+            {
+              "titulo": "R$ 88,38",
+              "texto": "leve",
+              "fala": 1,
+              "em": "88,38"
+            },
+            {
+              "titulo": "R$ 130,16",
+              "texto": "média",
+              "fala": 1,
+              "em": "130,16"
+            },
+            {
+              "titulo": "R$ 195,23",
+              "texto": "grave",
+              "fala": 1,
+              "em": "195,23"
+            },
+            {
+              "titulo": "R$ 293,47",
+              "texto": "gravíssima",
+              "fala": 1,
+              "em": "293,47"
+            }
+          ]
+        }
+      ]
+    },
+    "suspensao": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Suspensão em 12 meses"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 3,
+          "fonteTitulo": 52,
+          "itens": [
+            {
+              "titulo": "20",
+              "texto": "2 gravíssimas",
+              "em": "20 pontos"
+            },
+            {
+              "titulo": "30",
+              "texto": "1 gravíssima",
+              "em": "30 com"
+            },
+            {
+              "titulo": "40",
+              "texto": "nenhuma",
+              "em": "40 sem"
+            }
+          ]
+        }
+      ]
+    },
+    "tres-partes": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Três coisas diferentes"
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "Natureza",
+              "texto": "de leve a gravíssima",
+              "em": "a natureza"
+            },
+            {
+              "titulo": "Penalidade",
+              "texto": "multa, suspensão",
+              "em": "a penalidade"
+            },
+            {
+              "titulo": "Medida administrativa",
+              "texto": "não é penalidade",
+              "em": "a medida"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Retenção do veículo · recolhimento da CNH",
+          "em": "como retenção",
+          "tamanho": 32
+        }
+      ]
+    },
+    "multiplicador": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Multa multiplicada"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 3,
+          "fonteTitulo": 52,
+          "itens": [
+            {
+              "titulo": "× 3",
+              "em": "por 3"
+            },
+            {
+              "titulo": "× 5",
+              "em": "5, 10"
+            },
+            {
+              "titulo": "× 10",
+              "em": "10 ou"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Procure a palavra \"vezes\"",
+          "em": "Leia",
+          "fundo": "coral",
+          "icone": "icone-alvo",
+          "tamanho": 38
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "3, 4, 5, 7 pontos",
+        "Natureza não é penalidade",
+        "Penalidade não é medida administrativa"
+      ]
+    }
+  }
+}

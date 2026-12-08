@@ -1,0 +1,177 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-059",
+  "titulo": "Receita orçamentária e dívida ativa",
+  "materia": "especificos",
+  "pronuncia": {
+    "a ARO": "a á érre ó"
+  },
+  "falas": {
+    "ideia": [
+      "Receita orçamentária é o dinheiro que fica com o ente e financia o orçamento: tributos, transferências, serviços."
+    ],
+    "divida-ativa": [
+      "Dívida ativa é o crédito que não foi pago no prazo e foi inscrito para cobrança.",
+      "Quando o devedor paga, tudo entra como receita orçamentária: o principal, os juros e a multa."
+    ],
+    "fora": [
+      "Fica fora o que vai ser devolvido: cauções, retenções de terceiros e a ARO, o empréstimo de curto prazo."
+    ],
+    "resultado": [
+      "No balanço orçamentário, compare a receita realizada com a despesa empenhada. Sobrou, é superávit. Faltou, é déficit."
+    ],
+    "fecho": [
+      "Resumindo: É do ente? Orçamentária. Dívida ativa: principal, juros e multa entram. Vai devolver? Extraorçamentária.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "ideia": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Receita orçamentária"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Fica com o ente e / financia o *orçamento*",
+          "em": "o dinheiro",
+          "tamanho": 64
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 42,
+          "itens": [
+            {
+              "titulo": "Tributos",
+              "em": "tributos"
+            },
+            {
+              "titulo": "Transferências",
+              "em": "transferências"
+            },
+            {
+              "titulo": "Serviços",
+              "em": "serviços"
+            }
+          ]
+        }
+      ]
+    },
+    "divida-ativa": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Dívida ativa"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Não pago no prazo, / *inscrito* para cobrança",
+          "em": "não foi pago",
+          "tamanho": 64
+        },
+        {
+          "tipo": "chip",
+          "texto": "O devedor pagou?",
+          "fala": 1,
+          "tamanho": 40
+        },
+        {
+          "tipo": "chip",
+          "texto": "Tudo é receita orçamentária",
+          "fala": 1,
+          "em": "tudo entra",
+          "fundo": "verde",
+          "tamanho": 38
+        },
+        {
+          "tipo": "conta",
+          "texto": "principal + juros + multa",
+          "fala": 1,
+          "em": "o principal",
+          "tamanho": 52
+        }
+      ]
+    },
+    "fora": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Fica fora"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Vai *devolver*? / Extraorçamentária",
+          "tamanho": 64
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 42,
+          "itens": [
+            {
+              "titulo": "Cauções",
+              "em": "cauções"
+            },
+            {
+              "titulo": "Retenções de terceiros",
+              "em": "retenções"
+            },
+            {
+              "titulo": "ARO",
+              "texto": "empréstimo de curto prazo",
+              "em": "a ARO"
+            }
+          ]
+        }
+      ]
+    },
+    "resultado": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Balanço orçamentário"
+        },
+        {
+          "tipo": "conta",
+          "texto": "receita realizada × despesa empenhada",
+          "em": "compare",
+          "tamanho": 40
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "Sobrou",
+              "texto": "superávit",
+              "em": "Sobrou"
+            },
+            {
+              "titulo": "Faltou",
+              "texto": "déficit",
+              "em": "Faltou"
+            }
+          ]
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "É do ente? Orçamentária",
+        "Dívida ativa: principal, juros e multa entram",
+        "Vai devolver? Extraorçamentária"
+      ]
+    }
+  }
+}

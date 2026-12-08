@@ -1,0 +1,184 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-113",
+  "titulo": "EPI e EPC",
+  "materia": "especificos",
+  "pronuncia": {
+    "EPI": "é pê í",
+    "EPC": "é pê cê",
+    "com CA": "com cê á"
+  },
+  "falas": {
+    "epi": [
+      "EPI é o equipamento de proteção individual: usado pela pessoa, como capacete, luva, óculos e protetor auricular."
+    ],
+    "epc": [
+      "EPC é o de proteção coletiva: instalado no ambiente e protege todos, como guarda-corpo, exaustor, sinalização e extintor."
+    ],
+    "ordem": [
+      "A prioridade é a proteção coletiva. O EPI entra quando a coletiva não basta ou enquanto ela é instalada."
+    ],
+    "regras": [
+      "O empregador fornece o EPI de graça, com Certificado de Aprovação, e treina o uso. O trabalhador usa, guarda e avisa se estragar."
+    ],
+    "fecho": [
+      "Resumindo: EPI: na pessoa. EPC: no ambiente e primeiro. EPI gratuito, com CA.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "epi": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "EPI"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Proteção / *individual*",
+          "em": "proteção individual",
+          "tamanho": 80
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 40,
+          "itens": [
+            {
+              "titulo": "Capacete",
+              "em": "capacete"
+            },
+            {
+              "titulo": "Luva",
+              "em": "luva"
+            },
+            {
+              "titulo": "Óculos",
+              "em": "óculos"
+            },
+            {
+              "titulo": "Protetor auricular",
+              "em": "protetor"
+            }
+          ]
+        }
+      ]
+    },
+    "epc": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "EPC"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Proteção / *coletiva*",
+          "em": "proteção coletiva",
+          "tamanho": 80
+        },
+        {
+          "tipo": "chip",
+          "texto": "Instalado no ambiente, protege todos",
+          "em": "instalado",
+          "tamanho": 34
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 40,
+          "itens": [
+            {
+              "titulo": "Guarda-corpo",
+              "em": "guarda-corpo"
+            },
+            {
+              "titulo": "Exaustor",
+              "em": "exaustor"
+            },
+            {
+              "titulo": "Sinalização",
+              "em": "sinalização"
+            },
+            {
+              "titulo": "Extintor",
+              "em": "extintor"
+            }
+          ]
+        }
+      ]
+    },
+    "ordem": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "A ordem"
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "EPC primeiro",
+              "em": 0
+            },
+            {
+              "titulo": "EPI quando a coletiva não basta",
+              "em": "O EPI"
+            },
+            {
+              "titulo": "Ou enquanto ela é instalada",
+              "em": "enquanto"
+            }
+          ]
+        }
+      ]
+    },
+    "regras": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Quem faz o quê"
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "Empregador",
+              "texto": "fornece de graça e treina o uso",
+              "em": 0
+            },
+            {
+              "titulo": "Trabalhador",
+              "texto": "usa, guarda e avisa se estragar",
+              "em": "O trabalhador"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "CA: Certificado de Aprovação",
+          "em": "com Certificado",
+          "fundo": "verde",
+          "tamanho": 38
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "EPI: na pessoa",
+        "EPC: no ambiente e primeiro",
+        "EPI gratuito, com CA"
+      ]
+    }
+  }
+}

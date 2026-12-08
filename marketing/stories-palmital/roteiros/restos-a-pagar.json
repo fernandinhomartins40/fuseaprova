@@ -1,0 +1,184 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-058",
+  "titulo": "Restos a pagar processados e não processados",
+  "materia": "especificos",
+  "pronuncia": {
+    "Restos = empenhado − pago": "Restos é empenhado menos pago"
+  },
+  "falas": {
+    "ideia": [
+      "Restos a pagar são as despesas empenhadas no ano que não foram pagas até 31 de dezembro."
+    ],
+    "tipos": [
+      "Processados: já foram liquidados, ou seja, a entrega foi conferida. Só falta pagar.",
+      "Não processados: empenhados, mas ainda não liquidados."
+    ],
+    "conta": [
+      "As contas: restos a pagar é o empenhado menos o pago.",
+      "Processados: liquidado menos pago. Não processados: empenhado menos liquidado.",
+      "Empenhou 100, liquidou 80, pagou 50: restos de 50, sendo 30 processados e 20 não processados."
+    ],
+    "pagamento": [
+      "No ano seguinte, pagar restos a pagar é saída extraorçamentária, porque a despesa já foi contada no orçamento do ano anterior."
+    ],
+    "fecho": [
+      "Resumindo: Restos = empenhado − pago. Processado: já liquidado. Pagar restos é extraorçamentário.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "ideia": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Restos a pagar"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Empenhadas, / *não* *pagas*",
+          "em": "despesas empenhadas",
+          "tamanho": 80
+        },
+        {
+          "tipo": "chip",
+          "texto": "Até 31 de dezembro",
+          "em": "até 31",
+          "icone": "icone-calendario",
+          "tamanho": 40
+        }
+      ]
+    },
+    "tipos": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Dois tipos"
+        },
+        {
+          "tipo": "conta",
+          "texto": "empenho → liquidação → pagamento",
+          "tamanho": 40
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 46,
+          "itens": [
+            {
+              "titulo": "Processados",
+              "texto": "já liquidados: só falta pagar",
+              "em": "já foram"
+            },
+            {
+              "titulo": "Não processados",
+              "texto": "empenhados, mas não liquidados",
+              "fala": 1
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Liquidar = conferir a entrega",
+          "em": "a entrega",
+          "tamanho": 36
+        }
+      ]
+    },
+    "conta": {
+      "blocos": [
+        {
+          "tipo": "conta",
+          "texto": "Restos = empenhado − pago",
+          "em": "restos a pagar é",
+          "tamanho": 50
+        },
+        {
+          "tipo": "conta",
+          "texto": "Processados = liquidado − pago",
+          "fala": 1,
+          "tamanho": 44
+        },
+        {
+          "tipo": "conta",
+          "texto": "Não processados = empenhado − liquidado",
+          "fala": 1,
+          "em": "Não processados",
+          "tamanho": 44
+        },
+        {
+          "tipo": "chip",
+          "texto": "Empenhou 100 · liquidou 80 · pagou 50",
+          "fala": 2,
+          "tamanho": 34
+        },
+        {
+          "tipo": "barra",
+          "fala": 2,
+          "em": "restos de 50",
+          "partes": [
+            {
+              "pct": 50,
+              "cor": "#15803D",
+              "rotulo": "pago 50"
+            },
+            {
+              "pct": 30,
+              "cor": "#FFC233",
+              "tinta": "#2D2F36",
+              "rotulo": "30"
+            },
+            {
+              "pct": 20,
+              "cor": "#C2410C",
+              "rotulo": "20"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "30 processados · 20 não processados",
+          "fala": 2,
+          "em": "sendo 30",
+          "tamanho": 34
+        }
+      ]
+    },
+    "pagamento": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "No ano seguinte"
+        },
+        {
+          "tipo": "frase",
+          "texto": "Pagar restos: *extraorçamentário*",
+          "em": "pagar restos",
+          "tamanho": 46
+        },
+        {
+          "tipo": "chip",
+          "texto": "Já contou no orçamento do ano anterior",
+          "em": "porque",
+          "tamanho": 34
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Restos = empenhado − pago",
+        "Processado: já liquidado",
+        "Pagar restos é extraorçamentário"
+      ]
+    }
+  }
+}

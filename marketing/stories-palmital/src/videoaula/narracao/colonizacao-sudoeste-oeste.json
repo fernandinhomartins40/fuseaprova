@@ -1,0 +1,72 @@
+{
+  "origem": [
+    {
+      "arquivo": "audio/colonizacao-sudoeste-oeste/voz-origem-1.wav",
+      "segundos": 12.864,
+      "texto": "Entre as décadas de 1940 e 1960, milhares de famílias do Rio Grande do Sul e de Santa Catarina vieram para o Sudoeste e o Oeste do Paraná, em busca de terra.",
+      "marcas": {
+        "Rio Grande": 6.12,
+        "Santa Catarina": 7.3,
+        "em busca": 11.76,
+        "milhares": 4.82,
+        "vieram": 8.6
+      }
+    }
+  ],
+  "quem": [
+    {
+      "arquivo": "audio/colonizacao-sudoeste-oeste/voz-quem-1.wav",
+      "segundos": 9.367,
+      "texto": "Eram, em grande parte, descendentes de italianos e alemães. Trouxeram a pequena propriedade, a criação de porcos e as festas típicas.",
+      "marcas": {
+        "a criação": 6.52,
+        "a pequena": 4.9,
+        "alemães": 3.38,
+        "as festas": 7.98,
+        "italianos": 2.44
+      }
+    }
+  ],
+  "cango": [
+    {
+      "arquivo": "audio/colonizacao-sudoeste-oeste/voz-cango-1.wav",
+      "segundos": 10.348,
+      "texto": "No Sudoeste, o governo criou em 1943 a CANGO, a Colônia Agrícola Nacional General Osório, para organizar a ocupação.",
+      "marcas": {
+        "a Colônia": 5.88,
+        "em 1943": 2.14,
+        "para organizar": 8.78
+      }
+    }
+  ],
+  "revolta": [
+    {
+      "arquivo": "audio/colonizacao-sudoeste-oeste/voz-revolta-1.wav",
+      "segundos": 9.262,
+      "texto": "Em 1957, a disputa pela posse das terras levou à Revolta dos Posseiros, que garantiu terra aos colonos.",
+      "marcas": {
+        "Revolta": 5.26,
+        "a disputa": 3.06,
+        "que garantiu": 7.02
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/colonizacao-sudoeste-oeste/voz-fecho-1.wav",
+      "segundos": 14.798,
+      "texto": "Resumindo: Gaúchos e catarinenses. Anos 1940 a 1960. CANGO em 1943. Revolta dos Posseiros em 1957.",
+      "marcas": {
+        "Anos 1940 a 1960": 3.66,
+        "CANGO em 1943": 8.18,
+        "Gaúchos e catarinenses": 1.08,
+        "Revolta dos Posseiros em 1957": 11.08
+      }
+    },
+    {
+      "arquivo": "audio/colonizacao-sudoeste-oeste/voz-fecho-2.wav",
+      "segundos": 1.163,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

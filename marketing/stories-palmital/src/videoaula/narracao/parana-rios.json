@@ -1,0 +1,68 @@
+{
+  "grandes": [
+    {
+      "arquivo": "audio/parana-rios/voz-grandes-1.wav",
+      "segundos": 9.537,
+      "texto": "Quase todos os rios do Paraná correm para o oeste, rumo ao rio Paraná. É por isso que nascem perto da serra e atravessam o estado.",
+      "marcas": {
+        "correm": 2.22,
+        "nascem": 6.74,
+        "rumo ao": 3.78
+      }
+    }
+  ],
+  "principais": [
+    {
+      "arquivo": "audio/parana-rios/voz-principais-1.wav",
+      "segundos": 10.683,
+      "texto": "Os principais são o Iguaçu, ao sul; o Ivaí, no centro; o Tibagi e o Piquiri; e o Paranapanema, na divisa com São Paulo.",
+      "marcas": {
+        "Iguaçu": 1.32,
+        "Ivaí": 3.1,
+        "Paranapanema": 7.46,
+        "Piquiri": 6.2,
+        "Tibagi": 5.06
+      }
+    }
+  ],
+  "litoral": [
+    {
+      "arquivo": "audio/parana-rios/voz-litoral-1.wav",
+      "segundos": 6.632,
+      "texto": "Só os rios do litoral, como os da bacia do Ribeira e os que descem a Serra do Mar, correm para o oceano.",
+      "marcas": {
+        "bacia do Ribeira": 2.46,
+        "correm para o oceano": 5.52,
+        "descem": 4.04
+      }
+    }
+  ],
+  "estrategia": [
+    {
+      "arquivo": "audio/parana-rios/voz-estrategia-1.wav",
+      "segundos": 10.629,
+      "texto": "Na questão sobre o rio de um município, elimine primeiro os rios de outros estados e os de outra região do Paraná. Depois, pense no que fica perto da cidade.",
+      "marcas": {
+        "Depois": 7.64,
+        "e os de outra": 5.3,
+        "elimine": 2.32
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/parana-rios/voz-fecho-1.wav",
+      "segundos": 7.061,
+      "texto": "Resumindo: Os rios correm para o oeste. Elimine os de outro estado e de outra região.",
+      "marcas": {
+        "Elimine os de outro estado e de outra região": 4.019,
+        "Os rios correm para o oeste": 1.28
+      }
+    },
+    {
+      "arquivo": "audio/parana-rios/voz-fecho-2.wav",
+      "segundos": 1.325,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

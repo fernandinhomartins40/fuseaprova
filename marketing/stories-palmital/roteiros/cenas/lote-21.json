@@ -1,0 +1,426 @@
+{
+  "lei-8080-8142": {
+    "materia": "especificos",
+    "cenas": {
+      "duas": { "blocos": [
+        { "tipo": "rotulo", "texto": "Leis orgânicas da saúde" },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 52, "itens": [
+          { "titulo": "Lei 8.080", "texto": "1990", "em": 0 },
+          { "titulo": "Lei 8.142", "texto": "1990", "em": "são de 1990" }
+        ] }
+      ] },
+      "8080": { "blocos": [
+        { "tipo": "rotulo", "texto": "Lei 8.080" },
+        { "tipo": "palavras", "texto": "*Organiza* o SUS", "tamanho": 80 },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 38, "itens": [
+          { "titulo": "Objetivos", "em": "objetivos" },
+          { "titulo": "Atribuições", "em": "atribuições" },
+          { "titulo": "Princípios", "em": "princípios" },
+          { "titulo": "Campo de atuação", "em": "campo de" }
+        ] },
+        { "tipo": "chip", "texto": "Privado: complementar", "em": "participação privada", "tamanho": 32 },
+        { "tipo": "chip", "texto": "Por contrato ou convênio", "em": "por contrato", "tamanho": 32 }
+      ] },
+      "8142": { "blocos": [
+        { "tipo": "rotulo", "texto": "Lei 8.142" },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 38, "itens": [
+          { "titulo": "Participação da comunidade", "em": "participação" },
+          { "titulo": "Repasses de recursos", "em": "repasses" }
+        ] },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 40, "itens": [
+          { "titulo": "Conferência", "texto": "a cada 4 anos", "fala": 1, "em": 0 },
+          { "titulo": "Conselho", "texto": "permanente e deliberativo", "fala": 1, "em": "Conselho" }
+        ] },
+        { "tipo": "chip", "texto": "Metade das vagas: usuários", "fala": 1, "em": "metade", "fundo": "verde", "tamanho": 38 }
+      ] },
+      "repasse": { "blocos": [
+        { "tipo": "rotulo", "texto": "Repasse fundo a fundo" },
+        { "tipo": "chip", "texto": "Entre outros requisitos", "em": "entre outros", "tamanho": 36 },
+        { "tipo": "passos", "itens": [
+          { "titulo": "Fundo de saúde", "em": "fundo de saúde" },
+          { "titulo": "Conselho", "em": "conselho," },
+          { "titulo": "Plano de saúde", "em": "plano de saúde" },
+          { "titulo": "Relatório de gestão", "em": "relatório" }
+        ] }
+      ] }
+    }
+  },
+  "pnab-principios-diretrizes": {
+    "materia": "especificos",
+    "cenas": {
+      "porta": { "blocos": [
+        { "tipo": "rotulo", "texto": "Atenção Básica" },
+        { "tipo": "palavras", "texto": "Porta de entrada / *preferencial*", "em": "porta", "tamanho": 76 },
+        { "tipo": "chip", "texto": "Coordena o cuidado na rede", "em": "coordena", "tamanho": 38 }
+      ] },
+      "principios": { "blocos": [
+        { "tipo": "rotulo", "texto": "Princípios" },
+        { "tipo": "cartoes", "fonteTitulo": 46, "itens": [
+          { "titulo": "Universalidade", "em": "universalidade" },
+          { "titulo": "Equidade", "em": "equidade" },
+          { "titulo": "Integralidade", "em": "integralidade" }
+        ] },
+        { "tipo": "frase", "legenda": "Equidade", "texto": "*Mais* para quem precisa mais", "fala": 1, "em": 0, "tamanho": 42 },
+        { "tipo": "frase", "legenda": "Igualdade", "texto": "O mesmo para todos", "fala": 1, "em": "Igualdade", "tamanho": 42 }
+      ] },
+      "diretrizes": { "blocos": [
+        { "tipo": "rotulo", "texto": "Diretrizes: como organizar" },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 30, "itens": [
+          { "titulo": "Regionalização e hierarquização", "em": "regionalização" },
+          { "titulo": "Territorialização", "em": "territorialização" },
+          { "titulo": "População adscrita", "em": "população" },
+          { "titulo": "Cuidado centrado na pessoa", "em": "cuidado centrado" },
+          { "titulo": "Resolutividade", "em": "resolutividade" },
+          { "titulo": "Longitudinalidade", "em": "longitudinalidade" },
+          { "titulo": "Coordenação do cuidado", "em": "coordenação" },
+          { "titulo": "Ordenação da rede", "em": "ordenação" },
+          { "titulo": "Participação da comunidade", "em": "participação" }
+        ] }
+      ] },
+      "longitudinalidade": { "blocos": [
+        { "tipo": "cartoes", "fonteTitulo": 46, "itens": [
+          { "titulo": "Longitudinalidade", "texto": "a mesma pessoa ao longo do tempo", "em": 0 },
+          { "titulo": "População adscrita", "texto": "a gente vinculada a uma equipe", "em": "População adscrita" }
+        ] }
+      ] }
+    }
+  },
+  "saude-da-familia-matricial": {
+    "materia": "especificos",
+    "pronuncia": { "NASF": "Násfi", "eMulti": "ê multi", "ACS": "á cê ésse" },
+    "cenas": {
+      "equipe": { "blocos": [
+        { "tipo": "rotulo", "texto": "Equipe de Saúde da Família" },
+        { "tipo": "chip", "texto": "No mínimo", "em": "no mínimo", "tamanho": 38 },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 36, "itens": [
+          { "titulo": "Médico", "em": "médico" },
+          { "titulo": "Enfermeiro", "em": "enfermeiro" },
+          { "titulo": "Auxiliar ou técnico de enfermagem", "em": "auxiliar" },
+          { "titulo": "Agentes comunitários de saúde", "em": "agentes" }
+        ] }
+      ] },
+      "territorio": { "blocos": [
+        { "tipo": "rotulo", "texto": "Território" },
+        { "tipo": "palavras", "texto": "População de um / território *definido*", "tamanho": 72 },
+        { "tipo": "chip", "texto": "Cadastro das famílias", "em": "com cadastro", "tamanho": 40 }
+      ] },
+      "matricial": { "blocos": [
+        { "tipo": "rotulo", "texto": "Apoio matricial" },
+        { "tipo": "palavras", "texto": "Especialistas + / equipe de *referência*", "em": "especialistas", "tamanho": 64 },
+        { "tipo": "passos", "itens": [
+          { "titulo": "Atendem junto", "em": "atendem" },
+          { "titulo": "Discutem casos", "em": "discutem" },
+          { "titulo": "Ensinam", "em": "ensinam" }
+        ] },
+        { "tipo": "comparacao", "tamanho": 50, "itens": [
+          { "texto": "trabalhar junto", "certo": true, "fala": 1, "em": "trabalhar junto" },
+          { "texto": "só encaminhar", "certo": false, "fala": 1, "em": "não só" }
+        ] }
+      ] },
+      "emulti": { "blocos": [
+        { "tipo": "rotulo", "texto": "De NASF para eMulti" },
+        { "tipo": "chip", "texto": "Antes: NASF", "em": 0, "fundo": "coral", "tamanho": 40 },
+        { "tipo": "chip", "texto": "Portaria 635, de 2023", "em": "Portaria 635", "tamanho": 40 },
+        { "tipo": "frase", "texto": "*eMulti*: equipes multiprofissionais", "em": "equipes multiprofissionais", "tamanho": 46 }
+      ] }
+    }
+  },
+  "sus-principios": {
+    "materia": "especificos",
+    "cenas": {
+      "doutrinarios": { "blocos": [
+        { "tipo": "rotulo", "texto": "Princípios doutrinários" },
+        { "tipo": "palavras", "texto": "O que o SUS / *promete*", "tamanho": 76 },
+        { "tipo": "cartoes", "fonteTitulo": 46, "itens": [
+          { "titulo": "Universalidade", "em": "universalidade" },
+          { "titulo": "Equidade", "em": "equidade" },
+          { "titulo": "Integralidade", "em": "integralidade" }
+        ] }
+      ] },
+      "cada": { "blocos": [
+        { "tipo": "cartoes", "fonteTitulo": 46, "itens": [
+          { "titulo": "Universalidade", "texto": "saúde para todos", "em": 0 },
+          { "titulo": "Equidade", "texto": "mais para quem precisa mais", "em": "Equidade" },
+          { "titulo": "Integralidade", "texto": "cuidado completo", "em": "Integralidade" }
+        ] },
+        { "tipo": "chip", "texto": "Da prevenção à reabilitação", "em": "da prevenção", "tamanho": 36 }
+      ] },
+      "organizativos": { "blocos": [
+        { "tipo": "rotulo", "texto": "Princípios organizativos" },
+        { "tipo": "palavras", "texto": "*Como* o SUS funciona", "tamanho": 72 },
+        { "tipo": "cartoes", "fonteTitulo": 42, "itens": [
+          { "titulo": "Descentralização", "em": "descentralização" },
+          { "titulo": "Regionalização e hierarquização", "em": "regionalização" },
+          { "titulo": "Participação popular", "em": "participação" }
+        ] }
+      ] },
+      "teste": { "blocos": [
+        { "tipo": "chip", "texto": "O teste", "fundo": "coral", "icone": "icone-alvo", "tamanho": 40 },
+        { "tipo": "palavras", "texto": "Direito ou forma / de *organizar*?", "em": "isso é", "tamanho": 72 },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 44, "itens": [
+          { "titulo": "Direito", "texto": "doutrinário", "em": "Direito é" },
+          { "titulo": "Organização", "texto": "organizativo", "em": "Organização é" }
+        ] }
+      ] }
+    }
+  },
+  "eca-artigos-iniciais": {
+    "materia": "especificos",
+    "pronuncia": {
+      "O artigo 3º": "O artigo terceiro",
+      "O artigo 4º": "O artigo quarto",
+      "Até 12: criança · 12 a 18: adolescente": "Até 12, criança; de 12 a 18, adolescente"
+    },
+    "cenas": {
+      "idade": { "blocos": [
+        { "tipo": "rotulo", "texto": "Idades no ECA" },
+        { "tipo": "cartoes", "fonteTitulo": 46, "itens": [
+          { "titulo": "Criança", "texto": "até 12 anos incompletos", "em": "criança" },
+          { "titulo": "Adolescente", "texto": "de 12 a 18", "em": "Adolescente" },
+          { "titulo": "Casos excepcionais", "texto": "até os 21", "em": "Em casos" }
+        ] }
+      ] },
+      "desenvolvimento": { "blocos": [
+        { "tipo": "rotulo", "texto": "Artigo 3º" },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 40, "itens": [
+          { "titulo": "Físico", "em": "físico" },
+          { "titulo": "Mental", "em": "mental" },
+          { "titulo": "Moral", "em": "moral" },
+          { "titulo": "Espiritual", "em": "espiritual" },
+          { "titulo": "Social", "em": "social" }
+        ] },
+        { "tipo": "chip", "texto": "Com liberdade e dignidade", "em": "em condições", "tamanho": 38 }
+      ] },
+      "dever": { "blocos": [
+        { "tipo": "rotulo", "texto": "Artigo 4º: quem tem o dever" },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 40, "itens": [
+          { "titulo": "Família", "em": "a família" },
+          { "titulo": "Comunidade", "em": "a comunidade" },
+          { "titulo": "Sociedade", "em": "a sociedade" },
+          { "titulo": "Poder público", "em": "o poder" }
+        ] },
+        { "tipo": "chip", "texto": "Absoluta prioridade", "em": "com absoluta", "fundo": "coral", "tamanho": 40 }
+      ] },
+      "prioridade": { "blocos": [
+        { "tipo": "rotulo", "texto": "Absoluta prioridade" },
+        { "tipo": "passos", "itens": [
+          { "titulo": "Socorrido primeiro", "em": "ser socorrido" },
+          { "titulo": "Atendido primeiro", "em": "ser atendido" },
+          { "titulo": "Preferência nas políticas públicas", "em": "ter preferência" },
+          { "titulo": "Recursos com destinação privilegiada", "em": "receber" }
+        ] }
+      ] }
+    }
+  },
+  "gestao-escolar-democratica": {
+    "materia": "especificos",
+    "pronuncia": { "LDB": "éle dê bê", "PPP": "pê pê pê" },
+    "cenas": {
+      "mudanca": { "blocos": [
+        { "tipo": "rotulo", "texto": "Redemocratização" },
+        { "tipo": "conta", "texto": "administração → gestão", "em": "a ideia", "tamanho": 52 },
+        { "tipo": "chip", "texto": "Mais ampla e participativa", "em": "mais ampla", "fundo": "verde", "tamanho": 40 }
+      ] },
+      "lei": { "blocos": [
+        { "tipo": "rotulo", "texto": "Gestão democrática" },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 44, "itens": [
+          { "titulo": "Constituição", "em": "Constituição" },
+          { "titulo": "LDB", "em": "LDB" }
+        ] },
+        { "tipo": "cartoes", "fonteTitulo": 44, "itens": [
+          { "titulo": "Profissionais", "texto": "no projeto pedagógico", "fala": 1, "em": "profissionais" },
+          { "titulo": "Comunidade", "texto": "nos conselhos escolares", "fala": 1, "em": "da comunidade" }
+        ] }
+      ] },
+      "libaneo": { "blocos": [
+        { "tipo": "rotulo", "texto": "Libâneo" },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 40, "itens": [
+          { "titulo": "Administrativo", "em": "administrativo" },
+          { "titulo": "Pedagógico", "em": "pedagógico" }
+        ] },
+        { "tipo": "chip", "texto": "Nenhuma organização é neutra", "em": "nenhuma", "fundo": "coral", "tamanho": 38 }
+      ] },
+      "autonomia": { "blocos": [
+        { "tipo": "rotulo", "texto": "Autonomia" },
+        { "tipo": "palavras", "texto": "Autonomia / *relativa*", "tamanho": 80 },
+        { "tipo": "chip", "texto": "Decide o seu projeto", "em": "ela decide", "fundo": "verde", "tamanho": 40 },
+        { "tipo": "chip", "texto": "Dentro das normas do sistema", "em": "mas dentro", "fundo": "coral", "tamanho": 40 }
+      ] }
+    }
+  },
+  "restos-a-pagar": {
+    "materia": "especificos",
+    "pronuncia": { "Restos = empenhado − pago": "Restos é empenhado menos pago" },
+    "cenas": {
+      "ideia": { "blocos": [
+        { "tipo": "rotulo", "texto": "Restos a pagar" },
+        { "tipo": "palavras", "texto": "Empenhadas, / *não* *pagas*", "em": "despesas empenhadas", "tamanho": 80 },
+        { "tipo": "chip", "texto": "Até 31 de dezembro", "em": "até 31", "icone": "icone-calendario", "tamanho": 40 }
+      ] },
+      "tipos": { "blocos": [
+        { "tipo": "rotulo", "texto": "Dois tipos" },
+        { "tipo": "conta", "texto": "empenho → liquidação → pagamento", "tamanho": 40 },
+        { "tipo": "cartoes", "fonteTitulo": 46, "itens": [
+          { "titulo": "Processados", "texto": "já liquidados: só falta pagar", "em": "já foram" },
+          { "titulo": "Não processados", "texto": "empenhados, mas não liquidados", "fala": 1 }
+        ] },
+        { "tipo": "chip", "texto": "Liquidar = conferir a entrega", "em": "a entrega", "tamanho": 36 }
+      ] },
+      "conta": { "blocos": [
+        { "tipo": "conta", "texto": "Restos = empenhado − pago", "em": "restos a pagar é", "tamanho": 50 },
+        { "tipo": "conta", "texto": "Processados = liquidado − pago", "fala": 1, "tamanho": 44 },
+        { "tipo": "conta", "texto": "Não processados = empenhado − liquidado", "fala": 1, "em": "Não processados", "tamanho": 44 },
+        { "tipo": "chip", "texto": "Empenhou 100 · liquidou 80 · pagou 50", "fala": 2, "tamanho": 34 },
+        { "tipo": "barra", "fala": 2, "em": "restos de 50", "partes": [
+          { "pct": 50, "cor": "#15803D", "rotulo": "pago 50" },
+          { "pct": 30, "cor": "#FFC233", "tinta": "#2D2F36", "rotulo": "30" },
+          { "pct": 20, "cor": "#C2410C", "rotulo": "20" }
+        ] },
+        { "tipo": "chip", "texto": "30 processados · 20 não processados", "fala": 2, "em": "sendo 30", "tamanho": 34 }
+      ] },
+      "pagamento": { "blocos": [
+        { "tipo": "rotulo", "texto": "No ano seguinte" },
+        { "tipo": "frase", "texto": "Pagar restos: *extraorçamentário*", "em": "pagar restos", "tamanho": 46 },
+        { "tipo": "chip", "texto": "Já contou no orçamento do ano anterior", "em": "porque", "tamanho": 34 }
+      ] }
+    }
+  },
+  "lancamento-decadencia": {
+    "materia": "especificos",
+    "pronuncia": { "IPTU": "í pê tê u" },
+    "cenas": {
+      "lancamento": { "blocos": [
+        { "tipo": "rotulo", "texto": "Lançamento" },
+        { "tipo": "palavras", "texto": "Constitui o crédito / *tributário*", "em": "constitui", "tamanho": 72 },
+        { "tipo": "chip", "texto": "Olha para trás", "em": "Ele olha", "tamanho": 40 },
+        { "tipo": "chip", "texto": "Lei do dia do fato gerador", "em": "usa a lei", "fundo": "verde", "tamanho": 40 }
+      ] },
+      "modalidades": { "blocos": [
+        { "tipo": "rotulo", "texto": "Três modalidades" },
+        { "tipo": "cartoes", "fonteTitulo": 44, "itens": [
+          { "titulo": "De ofício", "texto": "o fisco faz tudo (IPTU)", "em": "De ofício" },
+          { "titulo": "Por declaração", "texto": "o contribuinte informa, o fisco calcula", "em": "Por declaração" },
+          { "titulo": "Por homologação", "texto": "o contribuinte calcula e paga", "em": "Por homologação" }
+        ] },
+        { "tipo": "chip", "texto": "Homologação: o fisco confere", "em": "e o fisco confere", "tamanho": 36 }
+      ] },
+      "decadencia": { "blocos": [
+        { "tipo": "rotulo", "texto": "Decadência" },
+        { "tipo": "palavras", "texto": "Prazo para *lançar*", "tamanho": 80 },
+        { "tipo": "conta", "texto": "5 anos", "em": "5 anos", "destaque": true },
+        { "tipo": "chip", "texto": "Passou? Acabou o direito de lançar", "em": "Passou", "fundo": "coral", "tamanho": 36 }
+      ] },
+      "prescricao": { "blocos": [
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 44, "itens": [
+          { "titulo": "Decadência", "texto": "prazo para lançar", "em": 0 },
+          { "titulo": "Prescrição", "texto": "prazo para cobrar", "em": "o prazo para cobrar" }
+        ] },
+        { "tipo": "chip", "texto": "As duas: 5 anos", "em": "também", "tamanho": 44 }
+      ] }
+    }
+  },
+  "epi-epc": {
+    "materia": "especificos",
+    "pronuncia": { "EPI": "é pê í", "EPC": "é pê cê", "com CA": "com cê á" },
+    "cenas": {
+      "epi": { "blocos": [
+        { "tipo": "rotulo", "texto": "EPI" },
+        { "tipo": "palavras", "texto": "Proteção / *individual*", "em": "proteção individual", "tamanho": 80 },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 40, "itens": [
+          { "titulo": "Capacete", "em": "capacete" },
+          { "titulo": "Luva", "em": "luva" },
+          { "titulo": "Óculos", "em": "óculos" },
+          { "titulo": "Protetor auricular", "em": "protetor" }
+        ] }
+      ] },
+      "epc": { "blocos": [
+        { "tipo": "rotulo", "texto": "EPC" },
+        { "tipo": "palavras", "texto": "Proteção / *coletiva*", "em": "proteção coletiva", "tamanho": 80 },
+        { "tipo": "chip", "texto": "Instalado no ambiente, protege todos", "em": "instalado", "tamanho": 34 },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 40, "itens": [
+          { "titulo": "Guarda-corpo", "em": "guarda-corpo" },
+          { "titulo": "Exaustor", "em": "exaustor" },
+          { "titulo": "Sinalização", "em": "sinalização" },
+          { "titulo": "Extintor", "em": "extintor" }
+        ] }
+      ] },
+      "ordem": { "blocos": [
+        { "tipo": "rotulo", "texto": "A ordem" },
+        { "tipo": "passos", "itens": [
+          { "titulo": "EPC primeiro", "em": 0 },
+          { "titulo": "EPI quando a coletiva não basta", "em": "O EPI" },
+          { "titulo": "Ou enquanto ela é instalada", "em": "enquanto" }
+        ] }
+      ] },
+      "regras": { "blocos": [
+        { "tipo": "rotulo", "texto": "Quem faz o quê" },
+        { "tipo": "cartoes", "fonteTitulo": 44, "itens": [
+          { "titulo": "Empregador", "texto": "fornece de graça e treina o uso", "em": 0 },
+          { "titulo": "Trabalhador", "texto": "usa, guarda e avisa se estragar", "em": "O trabalhador" }
+        ] },
+        { "tipo": "chip", "texto": "CA: Certificado de Aprovação", "em": "com Certificado", "fundo": "verde", "tamanho": 38 }
+      ] }
+    }
+  },
+  "ctb-natureza-infracoes": {
+    "materia": "especificos",
+    "pronuncia": {
+      "88,38": "oitenta e oito e trinta e oito",
+      "130,16": "cento e trinta e dezesseis",
+      "195,23": "cento e noventa e cinco e vinte e três",
+      "293,47": "duzentos e noventa e três e quarenta e sete"
+    },
+    "cenas": {
+      "natureza": { "blocos": [
+        { "tipo": "rotulo", "texto": "Natureza da infração" },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 44, "itens": [
+          { "titulo": "Leve", "em": "leve" },
+          { "titulo": "Média", "em": "média" },
+          { "titulo": "Grave", "em": "grave" },
+          { "titulo": "Gravíssima", "em": "gravíssima" }
+        ] }
+      ] },
+      "pontos": { "blocos": [
+        { "tipo": "rotulo", "texto": "Pontos e multas" },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 40, "itens": [
+          { "titulo": "Leve", "texto": "3 pontos", "em": "leve" },
+          { "titulo": "Média", "texto": "4 pontos", "em": "Média" },
+          { "titulo": "Grave", "texto": "5 pontos", "em": "Grave" },
+          { "titulo": "Gravíssima", "texto": "7 pontos", "em": "Gravíssima" }
+        ] },
+        { "tipo": "cartoes", "colunas": 2, "fonteTitulo": 40, "itens": [
+          { "titulo": "R$ 88,38", "texto": "leve", "fala": 1, "em": "88,38" },
+          { "titulo": "R$ 130,16", "texto": "média", "fala": 1, "em": "130,16" },
+          { "titulo": "R$ 195,23", "texto": "grave", "fala": 1, "em": "195,23" },
+          { "titulo": "R$ 293,47", "texto": "gravíssima", "fala": 1, "em": "293,47" }
+        ] }
+      ] },
+      "suspensao": { "blocos": [
+        { "tipo": "rotulo", "texto": "Suspensão em 12 meses" },
+        { "tipo": "cartoes", "colunas": 3, "fonteTitulo": 52, "itens": [
+          { "titulo": "20", "texto": "2 gravíssimas", "em": "20 pontos" },
+          { "titulo": "30", "texto": "1 gravíssima", "em": "30 com" },
+          { "titulo": "40", "texto": "nenhuma", "em": "40 sem" }
+        ] }
+      ] },
+      "tres-partes": { "blocos": [
+        { "tipo": "rotulo", "texto": "Três coisas diferentes" },
+        { "tipo": "cartoes", "fonteTitulo": 44, "itens": [
+          { "titulo": "Natureza", "texto": "de leve a gravíssima", "em": "a natureza" },
+          { "titulo": "Penalidade", "texto": "multa, suspensão", "em": "a penalidade" },
+          { "titulo": "Medida administrativa", "texto": "não é penalidade", "em": "a medida" }
+        ] },
+        { "tipo": "chip", "texto": "Retenção do veículo · recolhimento da CNH", "em": "como retenção", "tamanho": 32 }
+      ] },
+      "multiplicador": { "blocos": [
+        { "tipo": "rotulo", "texto": "Multa multiplicada" },
+        { "tipo": "cartoes", "colunas": 3, "fonteTitulo": 52, "itens": [
+          { "titulo": "× 3", "em": "por 3" },
+          { "titulo": "× 5", "em": "5, 10" },
+          { "titulo": "× 10", "em": "10 ou" }
+        ] },
+        { "tipo": "chip", "texto": "Procure a palavra \"vezes\"", "em": "Leia", "fundo": "coral", "icone": "icone-alvo", "tamanho": 38 }
+      ] }
+    }
+  }
+}

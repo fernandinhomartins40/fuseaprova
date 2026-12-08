@@ -1,0 +1,194 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-116",
+  "titulo": "Relevo, regiões e polos do Paraná",
+  "materia": "gerais",
+  "pronuncia": {
+    "IBGE": "í bê gê é"
+  },
+  "falas": {
+    "relevo": [
+      "De leste para oeste, o Paraná tem a planície litorânea, a Serra do Mar e três planaltos, como degraus de uma escada."
+    ],
+    "planaltos": [
+      "O primeiro é o de Curitiba. O segundo, o dos Campos Gerais, de Ponta Grossa. O terceiro, o de Guarapuava, é o maior e chega até o rio Paraná."
+    ],
+    "regioes": [
+      "O IBGE dividia o estado em dez mesorregiões, como Norte Pioneiro, Oeste, Sudoeste, Centro-Sul e Centro Oriental, que é a dos Campos Gerais. Hoje, usa regiões geográficas intermediárias e imediatas."
+    ],
+    "polos": [
+      "Cada região tem uma cidade-polo: Londrina e Maringá no norte, Cascavel e Foz do Iguaçu no oeste, Ponta Grossa nos Campos Gerais e Guarapuava no centro-sul."
+    ],
+    "fecho": [
+      "Resumindo: Litoral, Serra do Mar e 3 planaltos. Para achar o polo, pense na região.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "relevo": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Relevo: de leste para oeste"
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Planície litorânea",
+              "em": "planície"
+            },
+            {
+              "titulo": "Serra do Mar",
+              "em": "a Serra"
+            },
+            {
+              "titulo": "Três planaltos",
+              "em": "três planaltos"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Como degraus de uma escada",
+          "em": "como degraus",
+          "tamanho": 40
+        }
+      ]
+    },
+    "planaltos": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Os três planaltos"
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "1º · Curitiba",
+              "em": 0
+            },
+            {
+              "titulo": "2º · Campos Gerais",
+              "texto": "Ponta Grossa",
+              "em": "O segundo"
+            },
+            {
+              "titulo": "3º · Guarapuava",
+              "texto": "o maior, até o rio Paraná",
+              "em": "O terceiro"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "O maior chega ao rio Paraná",
+          "em": "é o maior",
+          "fundo": "verde",
+          "tamanho": 38
+        }
+      ]
+    },
+    "regioes": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Regiões"
+        },
+        {
+          "tipo": "conta",
+          "texto": "10 mesorregiões",
+          "em": "dez mesorregiões",
+          "tamanho": 60
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 34,
+          "itens": [
+            {
+              "titulo": "Norte Pioneiro",
+              "em": "Norte Pioneiro"
+            },
+            {
+              "titulo": "Oeste",
+              "em": "Oeste,"
+            },
+            {
+              "titulo": "Sudoeste",
+              "em": "Sudoeste"
+            },
+            {
+              "titulo": "Centro-Sul",
+              "em": "Centro-Sul"
+            },
+            {
+              "titulo": "Centro Oriental",
+              "texto": "Campos Gerais",
+              "em": "Centro Oriental"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Hoje: regiões intermediárias e imediatas",
+          "em": "Hoje",
+          "tamanho": 32
+        }
+      ]
+    },
+    "polos": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Cidades-polo"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 40,
+          "itens": [
+            {
+              "titulo": "Norte",
+              "texto": "Londrina e Maringá",
+              "em": "Londrina"
+            },
+            {
+              "titulo": "Oeste",
+              "texto": "Cascavel e Foz do Iguaçu",
+              "em": "Cascavel"
+            },
+            {
+              "titulo": "Campos Gerais",
+              "texto": "Ponta Grossa",
+              "em": "Ponta Grossa"
+            },
+            {
+              "titulo": "Centro-Sul",
+              "texto": "Guarapuava",
+              "em": "Guarapuava"
+            }
+          ]
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Litoral, Serra do Mar e 3 planaltos",
+        "Para achar o polo, pense na região"
+      ]
+    }
+  }
+}

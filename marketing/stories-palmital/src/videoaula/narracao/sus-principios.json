@@ -1,0 +1,66 @@
+{
+  "doutrinarios": [
+    {
+      "arquivo": "audio/sus-principios/voz-doutrinarios-1.wav",
+      "segundos": 7.381,
+      "texto": "Os princípios doutrinários dizem o que o SUS promete: universalidade, equidade e integralidade.",
+      "marcas": {
+        "equidade": 5.12,
+        "integralidade": 6.28,
+        "universalidade": 3.72
+      }
+    }
+  ],
+  "cada": [
+    {
+      "arquivo": "audio/sus-principios/voz-cada-1.wav",
+      "segundos": 12.083,
+      "texto": "Universalidade: saúde para todos. Equidade: mais para quem precisa mais. Integralidade: cuidado completo, da prevenção à reabilitação.",
+      "marcas": {
+        "Equidade": 3.32,
+        "Integralidade": 7.22,
+        "da prevenção": 9.94
+      }
+    }
+  ],
+  "organizativos": [
+    {
+      "arquivo": "audio/sus-principios/voz-organizativos-1.wav",
+      "segundos": 8.908,
+      "texto": "Os organizativos dizem como o SUS funciona: descentralização, regionalização e hierarquização, e participação popular.",
+      "marcas": {
+        "descentralização": 3.28,
+        "participação": 7.54,
+        "regionalização": 4.64
+      }
+    }
+  ],
+  "teste": [
+    {
+      "arquivo": "audio/sus-principios/voz-teste-1.wav",
+      "segundos": 9.628,
+      "texto": "Pergunte: isso é um direito garantido ou uma forma de organizar? Direito é doutrinário. Organização é organizativo.",
+      "marcas": {
+        "Direito é": 5.7,
+        "Organização é": 7.54,
+        "isso é": 1.6
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/sus-principios/voz-fecho-1.wav",
+      "segundos": 8.183,
+      "texto": "Resumindo: Doutrinários: universalidade, equidade, integralidade. Organizativos: como funciona.",
+      "marcas": {
+        "Doutrinários: universalidade, equidade, integralidade": 1.2,
+        "Organizativos: como funciona": 5.84
+      }
+    },
+    {
+      "arquivo": "audio/sus-principios/voz-fecho-2.wav",
+      "segundos": 1.208,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

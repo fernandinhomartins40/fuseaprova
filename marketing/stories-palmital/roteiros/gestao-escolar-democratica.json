@@ -1,0 +1,167 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-078",
+  "titulo": "Gestão escolar democrática",
+  "materia": "especificos",
+  "pronuncia": {
+    "LDB": "éle dê bê",
+    "PPP": "pê pê pê"
+  },
+  "falas": {
+    "mudanca": [
+      "Com a redemocratização, a ideia de administrar a escola deu lugar à de gestão, mais ampla e participativa."
+    ],
+    "lei": [
+      "A gestão democrática do ensino público é princípio da Constituição e da LDB.",
+      "Ela se faz com a participação dos profissionais no projeto pedagógico e da comunidade nos conselhos escolares."
+    ],
+    "libaneo": [
+      "Para Libâneo, a gestão une o administrativo e o pedagógico, e nenhuma forma de organizar a escola é neutra."
+    ],
+    "autonomia": [
+      "A autonomia da escola é relativa: ela decide o seu projeto, mas dentro das normas do sistema de ensino."
+    ],
+    "fecho": [
+      "Resumindo: Gestão é participativa. PPP com profissionais, conselho com comunidade. Autonomia relativa.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "mudanca": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Redemocratização"
+        },
+        {
+          "tipo": "conta",
+          "texto": "administração → gestão",
+          "em": "a ideia",
+          "tamanho": 52
+        },
+        {
+          "tipo": "chip",
+          "texto": "Mais ampla e participativa",
+          "em": "mais ampla",
+          "fundo": "verde",
+          "tamanho": 40
+        }
+      ]
+    },
+    "lei": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Gestão democrática"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "Constituição",
+              "em": "Constituição"
+            },
+            {
+              "titulo": "LDB",
+              "em": "LDB"
+            }
+          ]
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "Profissionais",
+              "texto": "no projeto pedagógico",
+              "fala": 1,
+              "em": "profissionais"
+            },
+            {
+              "titulo": "Comunidade",
+              "texto": "nos conselhos escolares",
+              "fala": 1,
+              "em": "da comunidade"
+            }
+          ]
+        }
+      ]
+    },
+    "libaneo": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Libâneo"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 40,
+          "itens": [
+            {
+              "titulo": "Administrativo",
+              "em": "administrativo"
+            },
+            {
+              "titulo": "Pedagógico",
+              "em": "pedagógico"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Nenhuma organização é neutra",
+          "em": "nenhuma",
+          "fundo": "coral",
+          "tamanho": 38
+        }
+      ]
+    },
+    "autonomia": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Autonomia"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Autonomia / *relativa*",
+          "tamanho": 80
+        },
+        {
+          "tipo": "chip",
+          "texto": "Decide o seu projeto",
+          "em": "ela decide",
+          "fundo": "verde",
+          "tamanho": 40
+        },
+        {
+          "tipo": "chip",
+          "texto": "Dentro das normas do sistema",
+          "em": "mas dentro",
+          "fundo": "coral",
+          "tamanho": 40
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Gestão é participativa",
+        "PPP com profissionais, conselho com comunidade",
+        "Autonomia relativa"
+      ]
+    }
+  }
+}

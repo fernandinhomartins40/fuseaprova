@@ -1,0 +1,135 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-076",
+  "titulo": "ECA: os cinco capítulos dos direitos fundamentais",
+  "materia": "especificos",
+  "pronuncia": {},
+  "falas": {
+    "cinco": [
+      "O ECA organiza os direitos fundamentais em cinco capítulos."
+    ],
+    "lista": [
+      "Primeiro, vida e saúde. Segundo, liberdade, respeito e dignidade. Terceiro, convivência familiar e comunitária.",
+      "Quarto, educação, cultura, esporte e lazer. Quinto, profissionalização e proteção no trabalho."
+    ],
+    "pegadinha": [
+      "As alternativas costumam ser quase iguais, trocando uma única palavra. Compare palavra por palavra."
+    ],
+    "macete": [
+      "Macete: o quarto capítulo começa com educação e termina em lazer."
+    ],
+    "fecho": [
+      "Resumindo: 5 capítulos. Compare palavra por palavra.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "cinco": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "ECA: direitos fundamentais"
+        },
+        {
+          "tipo": "conta",
+          "texto": "5 capítulos",
+          "em": "cinco",
+          "destaque": true
+        }
+      ]
+    },
+    "lista": {
+      "blocos": [
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Vida e saúde",
+              "em": "vida"
+            },
+            {
+              "titulo": "Liberdade, respeito e dignidade",
+              "em": "Segundo"
+            },
+            {
+              "titulo": "Convivência familiar e comunitária",
+              "em": "Terceiro"
+            },
+            {
+              "titulo": "Educação, cultura, esporte e lazer",
+              "fala": 1,
+              "em": 0
+            },
+            {
+              "titulo": "Profissionalização e proteção no trabalho",
+              "fala": 1,
+              "em": "Quinto"
+            }
+          ]
+        }
+      ]
+    },
+    "pegadinha": {
+      "blocos": [
+        {
+          "tipo": "chip",
+          "texto": "Pegadinha!",
+          "fundo": "coral",
+          "icone": "icone-alvo",
+          "tamanho": 40
+        },
+        {
+          "tipo": "frase",
+          "texto": "Educação, cultura, esporte e *lazer*",
+          "em": "quase iguais",
+          "tamanho": 42
+        },
+        {
+          "tipo": "frase",
+          "texto": "Educação, cultura, esporte e ~trabalho~",
+          "em": "trocando",
+          "tamanho": 42
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Compare palavra / por *palavra*",
+          "em": "Compare",
+          "tamanho": 72
+        }
+      ]
+    },
+    "macete": {
+      "blocos": [
+        {
+          "tipo": "chip",
+          "texto": "Macete",
+          "icone": "icone-dica",
+          "tamanho": 40
+        },
+        {
+          "tipo": "conta",
+          "texto": "4º = educação … lazer",
+          "em": "o quarto",
+          "destaque": true,
+          "tamanho": 56
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "5 capítulos",
+        "Compare palavra por palavra"
+      ]
+    }
+  }
+}

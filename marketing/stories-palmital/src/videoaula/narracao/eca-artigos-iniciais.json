@@ -1,0 +1,72 @@
+{
+  "idade": [
+    {
+      "arquivo": "audio/eca-artigos-iniciais/voz-idade-1.wav",
+      "segundos": 10.051,
+      "texto": "Para o ECA, criança tem até 12 anos incompletos. Adolescente, de 12 a 18. Em casos excepcionais, a lei vale até os 21.",
+      "marcas": {
+        "Adolescente": 3.94,
+        "Em casos": 7.06,
+        "criança": 0.76
+      }
+    }
+  ],
+  "desenvolvimento": [
+    {
+      "arquivo": "audio/eca-artigos-iniciais/voz-desenvolvimento-1.wav",
+      "segundos": 9.834,
+      "texto": "O artigo 3º garante o desenvolvimento físico, mental, moral, espiritual e social, em condições de liberdade e dignidade.",
+      "marcas": {
+        "em condições": 7.4,
+        "espiritual": 5.42,
+        "físico": 2.76,
+        "mental": 3.64,
+        "moral": 4.58,
+        "social": 6.42
+      }
+    }
+  ],
+  "dever": [
+    {
+      "arquivo": "audio/eca-artigos-iniciais/voz-dever-1.wav",
+      "segundos": 9.211,
+      "texto": "O artigo 4º diz quem tem o dever: a família, a comunidade, a sociedade em geral e o poder público, com absoluta prioridade.",
+      "marcas": {
+        "a comunidade": 3.72,
+        "a família": 2.84,
+        "a sociedade": 5.1,
+        "com absoluta": 7.42,
+        "o poder": 6.5
+      }
+    }
+  ],
+  "prioridade": [
+    {
+      "arquivo": "audio/eca-artigos-iniciais/voz-prioridade-1.wav",
+      "segundos": 10.572,
+      "texto": "Prioridade quer dizer: ser socorrido primeiro, ser atendido primeiro, ter preferência nas políticas públicas e receber recursos com destinação privilegiada.",
+      "marcas": {
+        "receber": 7.48,
+        "ser atendido": 3.3,
+        "ser socorrido": 1.58,
+        "ter preferência": 5.02
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/eca-artigos-iniciais/voz-fecho-1.wav",
+      "segundos": 10.187,
+      "texto": "Resumindo: Até 12: criança · 12 a 18: adolescente. Família, comunidade, sociedade e poder público.",
+      "marcas": {
+        "Até 12: criança · 12 a 18: adolescente": 1.16,
+        "Família, comunidade, sociedade e poder público": 5.92
+      }
+    },
+    {
+      "arquivo": "audio/eca-artigos-iniciais/voz-fecho-2.wav",
+      "segundos": 1.366,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

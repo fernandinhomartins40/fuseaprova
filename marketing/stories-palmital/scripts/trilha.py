@@ -237,6 +237,8 @@ for _n in range(52, 82):  # 78–79: campanha da amostra grátis e do concurso c
 ESTILOS['portugues'] = ESTILOS['aula1']
 ESTILOS['respdia'] = ESTILOS['v79']  # vídeos de resposta do diário do grupo
 ESTILOS['matematica'] = ESTILOS['aula2']
+ESTILOS['especificos'] = ESTILOS['v2']  # lo-fi suave
+ESTILOS['gerais'] = ESTILOS['aula1']
 
 
 def usa_estilo(nome: str) -> None:
@@ -387,6 +389,8 @@ if __name__ == '__main__':
     else:
         usa_estilo(alvo)
         # vídeo longo (ex.: v81, 81 s) não pode ficar sem música no fim: a trilha cobre a fala + 20 s de cenas e logo
+        if alvo in ('especificos', 'gerais'):
+            DURACAO = 100.0  # aulas de específicos e gerais passam de 66 s
         _narr = RAIZ / 'src' / alvo / 'narracao.json'
         if _narr.exists():
             DURACAO = max(DURACAO, sum(f['segundos'] for c in json.loads(_narr.read_text(encoding='utf-8')).values() for f in c) + 20)

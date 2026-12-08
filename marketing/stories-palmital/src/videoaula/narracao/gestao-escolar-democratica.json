@@ -1,0 +1,73 @@
+{
+  "mudanca": [
+    {
+      "arquivo": "audio/gestao-escolar-democratica/voz-mudanca-1.wav",
+      "segundos": 7.099,
+      "texto": "Com a redemocratização, a ideia de administrar a escola deu lugar à de gestão, mais ampla e participativa.",
+      "marcas": {
+        "a ideia": 1.82,
+        "mais ampla": 5.28
+      }
+    }
+  ],
+  "lei": [
+    {
+      "arquivo": "audio/gestao-escolar-democratica/voz-lei-1.wav",
+      "segundos": 4.68,
+      "texto": "A gestão democrática do ensino público é princípio da Constituição e da LDB.",
+      "marcas": {
+        "Constituição": 2.98,
+        "LDB": 4.16
+      }
+    },
+    {
+      "arquivo": "audio/gestao-escolar-democratica/voz-lei-2.wav",
+      "segundos": 6.341,
+      "texto": "Ela se faz com a participação dos profissionais no projeto pedagógico e da comunidade nos conselhos escolares.",
+      "marcas": {
+        "da comunidade": 4.24,
+        "profissionais": 2.1
+      }
+    }
+  ],
+  "libaneo": [
+    {
+      "arquivo": "audio/gestao-escolar-democratica/voz-libaneo-1.wav",
+      "segundos": 8.208,
+      "texto": "Para Libâneo, a gestão une o administrativo e o pedagógico, e nenhuma forma de organizar a escola é neutra.",
+      "marcas": {
+        "administrativo": 2.28,
+        "nenhuma": 4.92,
+        "pedagógico": 3.66
+      }
+    }
+  ],
+  "autonomia": [
+    {
+      "arquivo": "audio/gestao-escolar-democratica/voz-autonomia-1.wav",
+      "segundos": 7.237,
+      "texto": "A autonomia da escola é relativa: ela decide o seu projeto, mas dentro das normas do sistema de ensino.",
+      "marcas": {
+        "ela decide": 2.8,
+        "mas dentro": 4.7
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/gestao-escolar-democratica/voz-fecho-1.wav",
+      "segundos": 9.248,
+      "texto": "Resumindo: Gestão é participativa. PPP com profissionais, conselho com comunidade. Autonomia relativa.",
+      "marcas": {
+        "Autonomia relativa": 7.72,
+        "Gestão é participativa": 1.16,
+        "PPP com profissionais, conselho com comunidade": 3.48
+      }
+    },
+    {
+      "arquivo": "audio/gestao-escolar-democratica/voz-fecho-2.wav",
+      "segundos": 1.552,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

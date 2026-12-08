@@ -1,0 +1,78 @@
+{
+  "divisas": [
+    {
+      "arquivo": "audio/parana-fronteiras/voz-divisas-1.wav",
+      "segundos": 6.376,
+      "texto": "O Paraná faz divisa com São Paulo ao norte, Santa Catarina ao sul e Mato Grosso do Sul a oeste.",
+      "marcas": {
+        "Mato Grosso": 4.42,
+        "Santa Catarina": 2.92,
+        "São Paulo": 1.28
+      }
+    }
+  ],
+  "triplice": [
+    {
+      "arquivo": "audio/parana-fronteiras/voz-triplice-1.wav",
+      "segundos": 5.92,
+      "texto": "No extremo oeste fica a Tríplice Fronteira: Brasil, Paraguai e Argentina.",
+      "marcas": {
+        "Argentina": 5.12,
+        "Brasil,": 3.24,
+        "Paraguai e": 4.12
+      }
+    },
+    {
+      "arquivo": "audio/parana-fronteiras/voz-triplice-2.wav",
+      "segundos": 7.171,
+      "texto": "O rio Paraná separa o Brasil do Paraguai. O rio Iguaçu separa o Brasil da Argentina.",
+      "marcas": {
+        "O rio Iguaçu": 3.46
+      }
+    },
+    {
+      "arquivo": "audio/parana-fronteiras/voz-triplice-3.wav",
+      "segundos": 4.504,
+      "texto": "Macete: os dois 'Pa' andam juntos, Paraná com Paraguai."
+    }
+  ],
+  "pontes": [
+    {
+      "arquivo": "audio/parana-fronteiras/voz-pontes-1.wav",
+      "segundos": 7.268,
+      "texto": "Em Foz do Iguaçu, a Ponte da Amizade liga o Brasil ao Paraguai, e a Ponte Tancredo Neves liga à Argentina.",
+      "marcas": {
+        "a Ponte Tancredo": 4.52,
+        "a Ponte da Amizade": 1.4
+      }
+    }
+  ],
+  "atracoes": [
+    {
+      "arquivo": "audio/parana-fronteiras/voz-atracoes-1.wav",
+      "segundos": 7.365,
+      "texto": "Na fronteira estão as Cataratas do Iguaçu, no Parque Nacional, e a usina de Itaipu, binacional, do Brasil com o Paraguai.",
+      "marcas": {
+        "a usina": 3.86,
+        "as Cataratas": 0.96
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/parana-fronteiras/voz-fecho-1.wav",
+      "segundos": 10.693,
+      "texto": "Resumindo: SP, SC e MS. Paraná com Paraguai, Iguaçu com Argentina. Itaipu é binacional.",
+      "marcas": {
+        "Itaipu é binacional": 9.08,
+        "Paraná com Paraguai, Iguaçu com Argentina": 4.96,
+        "SP, SC e MS": 1.04
+      }
+    },
+    {
+      "arquivo": "audio/parana-fronteiras/voz-fecho-2.wav",
+      "segundos": 1.468,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

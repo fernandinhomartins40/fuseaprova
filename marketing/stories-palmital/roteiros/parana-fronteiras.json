@@ -1,0 +1,175 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-117",
+  "titulo": "Fronteiras e divisas do Paraná",
+  "materia": "gerais",
+  "pronuncia": {
+    "SP, SC e MS": "São Paulo, Santa Catarina e Mato Grosso do Sul"
+  },
+  "falas": {
+    "divisas": [
+      "O Paraná faz divisa com São Paulo ao norte, Santa Catarina ao sul e Mato Grosso do Sul a oeste."
+    ],
+    "triplice": [
+      "No extremo oeste fica a Tríplice Fronteira: Brasil, Paraguai e Argentina.",
+      "O rio Paraná separa o Brasil do Paraguai. O rio Iguaçu separa o Brasil da Argentina.",
+      "Macete: os dois 'Pa' andam juntos, Paraná com Paraguai."
+    ],
+    "pontes": [
+      "Em Foz do Iguaçu, a Ponte da Amizade liga o Brasil ao Paraguai, e a Ponte Tancredo Neves liga à Argentina."
+    ],
+    "atracoes": [
+      "Na fronteira estão as Cataratas do Iguaçu, no Parque Nacional, e a usina de Itaipu, binacional, do Brasil com o Paraguai."
+    ],
+    "fecho": [
+      "Resumindo: SP, SC e MS. Paraná com Paraguai, Iguaçu com Argentina. Itaipu é binacional.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "divisas": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Divisas do Paraná"
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "Norte",
+              "texto": "São Paulo",
+              "em": "São Paulo"
+            },
+            {
+              "titulo": "Sul",
+              "texto": "Santa Catarina",
+              "em": "Santa Catarina"
+            },
+            {
+              "titulo": "Oeste",
+              "texto": "Mato Grosso do Sul",
+              "em": "Mato Grosso"
+            }
+          ]
+        }
+      ]
+    },
+    "triplice": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Tríplice Fronteira"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 3,
+          "fonteTitulo": 34,
+          "itens": [
+            {
+              "titulo": "Brasil",
+              "em": "Brasil,"
+            },
+            {
+              "titulo": "Paraguai",
+              "em": "Paraguai e"
+            },
+            {
+              "titulo": "Argentina",
+              "em": "Argentina"
+            }
+          ]
+        },
+        {
+          "tipo": "frase",
+          "legenda": "Rio Paraná",
+          "texto": "Brasil × *Paraguai*",
+          "fala": 1,
+          "em": 0,
+          "tamanho": 46
+        },
+        {
+          "tipo": "frase",
+          "legenda": "Rio Iguaçu",
+          "texto": "Brasil × *Argentina*",
+          "fala": 1,
+          "em": "O rio Iguaçu",
+          "tamanho": 46
+        },
+        {
+          "tipo": "chip",
+          "texto": "Pa com Pa: Paraná e Paraguai",
+          "fala": 2,
+          "icone": "icone-dica",
+          "tamanho": 38
+        }
+      ]
+    },
+    "pontes": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Pontes em Foz do Iguaçu"
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "Ponte da Amizade",
+              "texto": "Brasil e Paraguai",
+              "em": "a Ponte da Amizade"
+            },
+            {
+              "titulo": "Ponte Tancredo Neves",
+              "texto": "Brasil e Argentina",
+              "em": "a Ponte Tancredo"
+            }
+          ]
+        }
+      ]
+    },
+    "atracoes": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Na fronteira"
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "Cataratas do Iguaçu",
+              "texto": "no Parque Nacional",
+              "em": "as Cataratas"
+            },
+            {
+              "titulo": "Itaipu",
+              "texto": "binacional: Brasil e Paraguai",
+              "em": "a usina"
+            }
+          ]
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "SP, SC e MS",
+        "Paraná com Paraguai, Iguaçu com Argentina",
+        "Itaipu é binacional"
+      ]
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-105",
+  "titulo": "Pronomes de tratamento e vocativo",
+  "materia": "especificos",
+  "pronuncia": {
+    "3ª pessoa": "terceira pessoa"
+  },
+  "falas": {
+    "excelencia": [
+      "Vossa Excelência é para altas autoridades: presidente, governador, prefeito, ministros, parlamentares e juízes."
+    ],
+    "senhoria": [
+      "Vossa Senhoria é para as demais autoridades e para os particulares."
+    ],
+    "vocativo": [
+      "Vocativo: 'Excelentíssimo Senhor' só para chefes de Poder, como o presidente da República. Para as demais autoridades: 'Senhor' seguido do cargo, com vírgula."
+    ],
+    "abolidos": [
+      "'Digníssimo' foi abolido, e 'doutor' não é tratamento: só se usa para quem tem doutorado.",
+      "E o verbo vai na terceira pessoa: Vossa Excelência sabe."
+    ],
+    "fecho": [
+      "Resumindo: Excelência para altas autoridades. Senhoria para os demais. Verbo na 3ª pessoa.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "excelencia": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Vossa Excelência"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Altas *autoridades*",
+          "em": "altas",
+          "tamanho": 76
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 38,
+          "itens": [
+            {
+              "titulo": "Presidente",
+              "em": "presidente"
+            },
+            {
+              "titulo": "Governador",
+              "em": "governador"
+            },
+            {
+              "titulo": "Prefeito",
+              "em": "prefeito"
+            },
+            {
+              "titulo": "Ministros",
+              "em": "ministros"
+            },
+            {
+              "titulo": "Parlamentares",
+              "em": "parlamentares"
+            },
+            {
+              "titulo": "Juízes",
+              "em": "juízes"
+            }
+          ]
+        }
+      ]
+    },
+    "senhoria": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Vossa Senhoria"
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 46,
+          "itens": [
+            {
+              "titulo": "Demais autoridades",
+              "em": "as demais"
+            },
+            {
+              "titulo": "Particulares",
+              "em": "os particulares"
+            }
+          ]
+        }
+      ]
+    },
+    "vocativo": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Vocativo"
+        },
+        {
+          "tipo": "frase",
+          "legenda": "Chefes de Poder",
+          "texto": "*Excelentíssimo Senhor*",
+          "em": "'Excelentíssimo",
+          "tamanho": 46
+        },
+        {
+          "tipo": "chip",
+          "texto": "Ex.: Presidente da República,",
+          "em": "como o presidente",
+          "tamanho": 36
+        },
+        {
+          "tipo": "frase",
+          "legenda": "Demais autoridades",
+          "texto": "*Senhor* Prefeito,",
+          "em": "Para as demais",
+          "tamanho": 50
+        },
+        {
+          "tipo": "chip",
+          "texto": "Cargo + vírgula",
+          "em": "com vírgula",
+          "tamanho": 40
+        }
+      ]
+    },
+    "abolidos": {
+      "blocos": [
+        {
+          "tipo": "comparacao",
+          "tamanho": 60,
+          "itens": [
+            {
+              "texto": "Digníssimo",
+              "certo": false,
+              "em": "'Digníssimo'"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Doutor só para quem tem doutorado",
+          "em": "'doutor'",
+          "fundo": "coral",
+          "tamanho": 36
+        },
+        {
+          "tipo": "chip",
+          "texto": "Verbo na 3ª pessoa",
+          "fala": 1,
+          "tamanho": 40
+        },
+        {
+          "tipo": "frase",
+          "texto": "Vossa Excelência *sabe*.",
+          "fala": 1,
+          "em": "Vossa",
+          "tamanho": 50
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Excelência para altas autoridades",
+        "Senhoria para os demais",
+        "Verbo na 3ª pessoa"
+      ]
+    }
+  }
+}

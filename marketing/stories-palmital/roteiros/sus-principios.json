@@ -1,0 +1,170 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-110",
+  "titulo": "Princípios doutrinários e organizativos do SUS",
+  "materia": "especificos",
+  "pronuncia": {},
+  "falas": {
+    "doutrinarios": [
+      "Os princípios doutrinários dizem o que o SUS promete: universalidade, equidade e integralidade."
+    ],
+    "cada": [
+      "Universalidade: saúde para todos. Equidade: mais para quem precisa mais. Integralidade: cuidado completo, da prevenção à reabilitação."
+    ],
+    "organizativos": [
+      "Os organizativos dizem como o SUS funciona: descentralização, regionalização e hierarquização, e participação popular."
+    ],
+    "teste": [
+      "Pergunte: isso é um direito garantido ou uma forma de organizar? Direito é doutrinário. Organização é organizativo."
+    ],
+    "fecho": [
+      "Resumindo: Doutrinários: universalidade, equidade, integralidade. Organizativos: como funciona.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "doutrinarios": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Princípios doutrinários"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "O que o SUS / *promete*",
+          "tamanho": 76
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 46,
+          "itens": [
+            {
+              "titulo": "Universalidade",
+              "em": "universalidade"
+            },
+            {
+              "titulo": "Equidade",
+              "em": "equidade"
+            },
+            {
+              "titulo": "Integralidade",
+              "em": "integralidade"
+            }
+          ]
+        }
+      ]
+    },
+    "cada": {
+      "blocos": [
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 46,
+          "itens": [
+            {
+              "titulo": "Universalidade",
+              "texto": "saúde para todos",
+              "em": 0
+            },
+            {
+              "titulo": "Equidade",
+              "texto": "mais para quem precisa mais",
+              "em": "Equidade"
+            },
+            {
+              "titulo": "Integralidade",
+              "texto": "cuidado completo",
+              "em": "Integralidade"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Da prevenção à reabilitação",
+          "em": "da prevenção",
+          "tamanho": 36
+        }
+      ]
+    },
+    "organizativos": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Princípios organizativos"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "*Como* o SUS funciona",
+          "tamanho": 72
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 42,
+          "itens": [
+            {
+              "titulo": "Descentralização",
+              "em": "descentralização"
+            },
+            {
+              "titulo": "Regionalização e hierarquização",
+              "em": "regionalização"
+            },
+            {
+              "titulo": "Participação popular",
+              "em": "participação"
+            }
+          ]
+        }
+      ]
+    },
+    "teste": {
+      "blocos": [
+        {
+          "tipo": "chip",
+          "texto": "O teste",
+          "fundo": "coral",
+          "icone": "icone-alvo",
+          "tamanho": 40
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Direito ou forma / de *organizar*?",
+          "em": "isso é",
+          "tamanho": 72
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "Direito",
+              "texto": "doutrinário",
+              "em": "Direito é"
+            },
+            {
+              "titulo": "Organização",
+              "texto": "organizativo",
+              "em": "Organização é"
+            }
+          ]
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Doutrinários: universalidade, equidade, integralidade",
+        "Organizativos: como funciona"
+      ]
+    }
+  }
+}
