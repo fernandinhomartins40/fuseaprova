@@ -1350,3 +1350,266 @@ Administração, orçamento, contabilidade pública, tributário, LRF, licitaç�
 
 > Questões-alvo: 3d0c6ef0-a85c-5802-95fc-42fb8a446476, 6bfa3269-3cbd-5078-a6f1-f210665d7dd1, 732cf2d1-01fa-5b2a-9840-91ae37da96e1, 80cb817b-1850-5776-ae7b-4a471ef113ae
 > Fonte: NBC TG 00 (regime de competência) e NBC TG 33 (benefícios a empregados), CFC: cfc.org.br. No setor público, MCASP (STN), Parte II.
+
+---
+
+## VA-451 · Custo médio na saída do estoque
+`custo-medio-saida-estoque` · Contabilidade geral · 7 questões · lote 0
+
+1. **ideia**
+   - "Quando o estoque tem unidades compradas por preços diferentes, qual custo usar na saída? No custo médio ponderado, todas passam a valer a média, pesada pela quantidade."
+   - _tela:_ **cartões**: duas pilhas de caixas com etiquetas de preços diferentes se fundem numa pilha só, com uma etiqueta "média".
+2. **conta**
+   - "A conta: some o valor total do estoque e divida pela quantidade total."
+   - "Exemplo inventado: mil unidades a dez reais dão dez mil. Compro mais mil a vinte reais, mais vinte mil. São trinta mil reais para duas mil unidades. Custo médio: quinze reais."
+   - _tela:_ **contador e percentuais**: a conta aparece linha a linha: 10.000 + 20.000 = 30.000; 30.000 ÷ 2.000 = 15.
+3. **ponderado**
+   - "Cuidado: não é a média simples dos preços. Dez e vinte dariam quinze aqui só porque as quantidades são iguais. Se fossem três mil a dez e mil a vinte, a média ponderada seria doze e cinquenta."
+   - _tela:_ **tabela comparativa**: "média simples" × "média ponderada" com o segundo exemplo, e a balança pendendo para o lado da quantidade maior.
+4. **saida**
+   - "Na saída, cada unidade consumida sai pelo custo médio do momento. A média só muda quando entra uma nova compra."
+   - _tela:_ **fluxograma** de ficha de estoque: entrada → nova média → saída pela média → saldo pela mesma média.
+5. **custo-servico**
+   - "Numa entidade que presta serviços, o material consumido no serviço vira custo do serviço prestado. Junto com ele entram a mão de obra e a depreciação dos bens usados na atividade. E esse custo reduz o resultado."
+   - _tela:_ **classificação em caixas**: caixa "custo do serviço prestado" recebendo material consumido, pessoal da atividade e depreciação dos equipamentos.
+
+**Resumo:** "Custo médio: valor total ÷ quantidade total" · "Média ponderada, não simples" · "A média muda a cada compra".
+
+> Questões-alvo: 2ca4f794-cf11-512d-bb44-bc0743e1bba3, 3653e9cc-d7fd-5963-8a81-d5b16b757a7a, 5400aeaf-1747-520e-9828-93f7e400624c
+> Fonte: NBC TG 16 (R2), Estoques (CFC), itens 25 e 27: cfc.org.br. No setor público, NBC TSP 04 (Estoques).
+
+---
+
+## VA-452 · Demonstração das Variações Patrimoniais e custos
+`demonstracao-variacoes-patrimoniais` · Contabilidade pública · 7 questões · lote 0
+
+1. **dvp**
+   - "A Demonstração das Variações Patrimoniais, a DVP, é a demonstração do resultado do setor público. Ela mostra o que aumentou e o que diminuiu o patrimônio no ano."
+   - "De um lado, as variações aumentativas, as VPA. Do outro, as diminutivas, as VPD. A diferença é o resultado patrimonial."
+   - _tela:_ **tabela comparativa** que se monta: coluna VPA (impostos, transferências recebidas, serviços) × coluna VPD (pessoal, materiais consumidos, depreciação); embaixo, "resultado patrimonial".
+2. **csp**
+   - "O custo dos serviços prestados entra na DVP como variação patrimonial diminutiva, porque consome recursos e reduz o patrimônio."
+   - _tela:_ **classificação em caixas**: o cartão "custo dos serviços prestados" cai na caixa VPD.
+3. **fixo-variavel**
+   - "Os custos também se classificam. Fixo é o que fica igual, num intervalo relevante, mesmo que a atividade aumente, como o aluguel do prédio."
+   - "Variável é o que acompanha a quantidade, como o material usado em cada atendimento."
+   - _tela:_ **contador e percentuais**: gráfico com uma linha reta horizontal (fixo) e uma linha que sobe com a produção (variável).
+4. **direto-indireto**
+   - "Direto é o custo que se liga sem dúvida ao objeto, como a vacina aplicada. Indireto é o que não dá para ligar diretamente e precisa de rateio, como a energia de um prédio com vários serviços."
+   - _tela:_ **fluxograma**: o custo direto vai numa seta só para o serviço; o indireto passa por um funil "rateio" e se divide em três serviços.
+
+**Resumo:** "DVP: VPA menos VPD dá o resultado" · "Custo do serviço é VPD" · "Indireto precisa de rateio".
+
+> Questões-alvo: 0d377cd2-fc4e-53d1-890f-e8bd881b6a20, 133d2740-e4aa-5ef5-8421-02871f36a00d, 1f81addc-49a7-5c76-a30f-eab4f1b3f3b1, 6d148c8d-f8a7-518b-ba54-525a322a6926
+> Fonte: MCASP (STN, edição vigente), Parte V, DVP; NBC TSP 34, Custos no Setor Público (CFC): cfc.org.br.
+
+---
+
+## VA-453 · Contratação direta: dispensa ou inexigibilidade
+`contratacao-direta-dispensa-inexigibilidade` · Licitações (Lei 14.133/2021) · 7 questões · lote 0
+
+1. **ideia**
+   - "A regra é licitar. Mas a lei permite contratar sem licitação em dois grandes casos, a chamada contratação direta: inexigibilidade e dispensa."
+   - _tela:_ **fluxograma** que parte de "contratar" e se divide: licitação (caminho largo, a regra) e contratação direta (caminho estreito), que se abre em dois.
+2. **inexigivel**
+   - "Inexigibilidade é quando a competição é inviável: não tem como disputar."
+   - "Os exemplos da lei: fornecedor exclusivo, artista consagrado, serviço técnico especializado de natureza intelectual com profissional de notória especialização, credenciamento e imóvel com características únicas."
+   - _tela:_ **cartão de lei**: "Lei 14.133, art. 74". Fala 2: cinco ícones entram em sequência: selo "exclusivo", palco, toga de especialista, lista de credenciados, casa única.
+3. **dispensavel**
+   - "Dispensa é diferente: a competição seria possível, mas a lei autoriza não licitar. Por isso a lista é fechada."
+   - "Exemplos: compras de pequeno valor, emergência ou calamidade pública, e licitação anterior que deu deserta."
+   - _tela:_ **tabela comparativa** que se monta: "inexigível" (competição impossível, lista exemplificativa) × "dispensável" (competição possível, lista fechada). Fala 2: três cartões entram na coluna da dispensa.
+4. **valores**
+   - "Na dispensa por valor, a lei fixou cem mil reais para obras, serviços de engenharia e manutenção de veículos, e cinquenta mil para as outras compras e serviços. Esses valores são corrigidos todo ano por decreto."
+   - _tela:_ **contador e percentuais**: dois medidores, 100 mil e 50 mil, com uma seta "atualizado todo 1º de janeiro".
+5. **formalidade**
+   - "Sem licitação não quer dizer sem processo. A contratação direta também precisa de documento de demanda, estimativa de despesa, justificativa de preço e escolha do contratado."
+   - _tela:_ **classificação em caixas**: uma pasta "processo de contratação direta" recebendo quatro documentos.
+
+**Resumo:** "Inexigível: competição impossível" · "Dispensável: possível, mas a lei libera" · "Contratação direta também tem processo".
+
+> Questões-alvo: 3da3fc1e-f9e7-558a-9f04-c1ff372b33e6, a402cd6d-dadd-5c9e-b0d9-1386977eb083, e4a32fb7-c293-50d6-8233-c011037021f5, 133851da-f23e-5ee8-a3a4-4ffd9818a9d3
+> Fonte: Lei 14.133/2021, arts. 72, 74, 75 e 182: planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm (conferido em 08/12/2026).
+> ⚖️ Os valores atualizados do art. 75 mudam todo ano por decreto federal. O vídeo cita só os valores originais da lei e diz que são corrigidos; não pôr na tela o valor de um ano específico.
+
+---
+
+## VA-454 · Qual modalidade usar
+`modalidade-para-bens-servicos-comuns` · Licitações (Lei 14.133/2021) · 7 questões · lote 0
+
+1. **pregao**
+   - "Bem ou serviço comum é aquele cuja qualidade dá para descrever de forma objetiva no edital, com as especificações usuais de mercado. Papel, computador, limpeza."
+   - "Para eles, o pregão é obrigatório. O critério é o menor preço ou o maior desconto."
+   - _tela:_ **classificação em caixas**: caixa "comum" recebendo papel, computador e balde; um carimbo "pregão obrigatório" bate na caixa.
+2. **concorrencia**
+   - "Concorrência é para bens e serviços especiais e para obras e serviços de engenharia. Aceita mais critérios, como técnica e preço, ou melhor técnica."
+   - _tela:_ **tabela comparativa** que se monta: "pregão" (comuns, menor preço ou maior desconto) × "concorrência" (especiais e engenharia, vários critérios).
+3. **outras**
+   - "Concurso escolhe trabalho técnico, científico ou artístico e paga prêmio ou remuneração ao vencedor."
+   - "Leilão serve para vender bens da Administração, e ganha o maior lance."
+   - "E o diálogo competitivo é para contratar inovação: a Administração conversa com licitantes selecionados para encontrar a solução antes de pedir as propostas."
+   - _tela:_ **classificação em caixas**: mais três caixas entram uma por fala, com troféu (concurso), martelo (leilão) e balões de conversa (diálogo competitivo).
+4. **criterio**
+   - "Antes, era o valor que decidia a modalidade. Na lei nova, quem decide é o objeto: o que eu vou contratar?"
+   - "Lembre também que convite e tomada de preços não existem mais."
+   - _tela:_ **linha do tempo**: "lei antiga: valor" → "lei 14.133: objeto", com uma régua de valores sendo trocada por uma lupa. Fala 2: cartões "convite" e "tomada de preços" ficam cinza e caem.
+
+**Resumo:** "Comum: pregão obrigatório" · "Obra e especial: concorrência" · "Leilão vende, concurso premia, diálogo inova".
+
+> Questões-alvo: 4a02f166-1683-5028-8c3f-c2f195db6823, 4f07506b-f466-592c-9d91-458e6b181035, 56ef91ce-ba80-5d76-8d16-738fdac7502b, 659b6a41-84e0-5e01-942b-495f9abd7ec8, 9f9a3053-cf61-50f0-9e37-b4d8aa5fc829
+> Fonte: Lei 14.133/2021, art. 6º (XIII, XXXVIII a XLII) e art. 28: planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm (conferido em 08/12/2026).
+
+---
+
+## VA-455 · Concessão e permissão de serviço público
+`concessao-permissao-servico-publico` · Direito administrativo · 6 questões · lote 0
+
+1. **desconcentrar**
+   - "Antes, duas palavras parecidas. Desconcentração é dividir tarefas dentro da mesma pessoa jurídica, criando órgãos, com hierarquia. Como uma prefeitura criando secretarias."
+   - "Descentralização é passar a tarefa para outra pessoa: uma entidade criada por lei, ou um particular por contrato."
+   - _tela:_ **tabela comparativa** que se monta: "desconcentração" (mesma pessoa, órgãos, hierarquia) × "descentralização" (outra pessoa, sem hierarquia). Um organograma se divide por dentro na coluna 1 e ganha um prédio separado na coluna 2.
+2. **concessao**
+   - "A concessão é uma forma de descentralizar para particular. É a delegação de um serviço público, por licitação na modalidade concorrência ou diálogo competitivo, a uma pessoa jurídica ou consórcio, por sua conta e risco e por prazo determinado."
+   - _tela:_ **cartão de lei**: "Lei 8.987/1995, art. 2º, II" com "pessoa jurídica ou consórcio", "conta e risco" e "prazo determinado" destacados.
+3. **permissao**
+   - "A permissão também é delegação com licitação, mas a título precário, e pode ser dada a pessoa física ou jurídica. Ela é formalizada por contrato de adesão e pode ser revogada pelo poder público."
+   - _tela:_ **tabela comparativa** concessão × permissão: quem pode (só PJ ou consórcio × física ou jurídica), natureza (prazo determinado × precária).
+4. **macete**
+   - "Macete: pessoa física só na permissão. Concessão é sempre empresa ou consórcio."
+   - _tela:_ **classificação em caixas**: ícone de pessoa física entra só na caixa "permissão"; ícone de empresa entra nas duas.
+5. **relampago**
+   - "Pergunta-relâmpago: empresa pública tem personalidade de direito público? Não. Empresa pública e sociedade de economia mista são de direito privado."
+   - _tela:_ **pergunta-relâmpago** com o contador de três segundos.
+
+**Resumo:** "Desconcentrar: dentro da mesma pessoa" · "Concessão: só PJ ou consórcio, prazo certo" · "Permissão: precária, aceita pessoa física".
+
+> Questões-alvo: 3ab36ba5-d525-57e2-bcb9-887a25cb7e17, 74c11ebe-3e01-5282-86ce-0d7a2771a91d, b7be15a5-3dcb-51f4-b52d-7f6cf041e9ba, c1c0b7ef-a18a-56a5-bed6-ff561f6abaa8
+> Fonte: CF, art. 175; Lei 8.987/1995, arts. 2º e 40 (planalto.gov.br/ccivil_03/leis/l8987cons.htm), com a redação dada pela Lei 14.133/2021; Decreto-Lei 200/1967, art. 5º.
+
+---
+
+## VA-456 · Qualidade no serviço público
+`excelencia-nos-servicos-publicos` · Atendimento ao público · 5 questões · lote 0
+
+1. **ideia**
+   - "Excelência no serviço público é buscar o grau máximo de qualidade no que se entrega ao cidadão. Os programas de qualidade usam ferramentas e técnicas para melhorar sempre."
+   - _tela:_ **pirâmide e níveis**: degraus de qualidade subindo até o topo "excelência", com uma seta circular de melhoria contínua.
+2. **dimensoes**
+   - "O cidadão percebe qualidade por alguns sinais: rapidez, disponibilidade, prontidão, confiança no serviço e servidor que conhece o que está fazendo."
+   - _tela:_ **classificação em caixas**: cinco caixas que acendem uma a uma, com relógio, porta aberta, mão levantada, escudo e livro.
+3. **atendente**
+   - "E a postura de quem atende: prestativo, educado, cordial, respeitoso, atento e conhecedor das rotinas."
+   - "O contrário, ser antipático, desinformado ou ineficiente, derruba a qualidade, por mais moderno que seja o sistema."
+   - _tela:_ **tabela comparativa** que se monta: "eleva a qualidade" × "derruba a qualidade", palavra por palavra.
+4. **ciclo**
+   - "Melhorar sempre segue um ciclo: planejar, executar, verificar e agir para corrigir. O famoso PDCA."
+   - "E a opinião do cidadão alimenta o ciclo: reclamação e sugestão são dados para melhorar, não incômodo."
+   - _tela:_ **fluxograma** circular P → D → C → A, girando. Fala 2: balões de opinião do cidadão entram no "C" do ciclo.
+5. **relampago**
+   - "Pergunta-relâmpago: falta de conhecimento do servidor sobre o serviço é sinal de qualidade? Não. Conhecer o serviço é parte da qualidade."
+   - _tela:_ **pergunta-relâmpago** com o contador de três segundos.
+
+**Resumo:** "Excelência: qualidade máxima e melhoria contínua" · "Rapidez, disponibilidade, confiança, conhecimento" · "Ciclo PDCA".
+
+> Questões-alvo: 615de6ab-1e00-5413-a0b5-830b3e05c4a7, 8a815b18-83c0-5b6d-b198-5f4495ca77f1, b2d175f5-2db2-5351-90b9-504a56be62f4, db489123-9afd-5381-9783-a5306d60d273
+> Fonte: Lei 13.460/2017, art. 5º; conteúdo de gestão da qualidade (ciclo PDCA), sem outra norma.
+
+---
+
+## VA-457 · Alvará e licença de funcionamento
+`licenca-funcionamento-outros-documentos-publicos` · Atos administrativos · 5 questões · lote 0
+
+1. **alvara**
+   - "Quem quer abrir um comércio na cidade precisa de autorização da prefeitura para funcionar. O documento que dá essa autorização é o alvará, a licença de funcionamento."
+   - _tela:_ **fluxograma**: ideia do negócio → pedido na prefeitura → vistoria → alvará na parede da loja.
+2. **poder-de-policia**
+   - "O alvará vem do poder de polícia do município: a prefeitura confere se o lugar e a atividade respeitam as regras de zoneamento, segurança e saúde."
+   - "Por isso o pedido é feito na própria prefeitura, e não no estado, na União ou no Judiciário."
+   - _tela:_ **cartões**: lupa sobre a fachada, com três selos: zoneamento, segurança, saúde. Fala 2: quatro prédios (prefeitura, estado, União, fórum) e só a prefeitura acende.
+3. **licenca-autorizacao**
+   - "Na teoria, há diferença. Licença é ato vinculado: cumpriu os requisitos, a Administração tem de conceder."
+   - "Autorização é ato discricionário e precário: a Administração avalia se convém e pode retirar depois."
+   - _tela:_ **tabela comparativa** que se monta: "licença" (vinculada, direito de quem cumpre) × "autorização" (discricionária, precária).
+4. **outros**
+   - "E os outros documentos que aparecem nas alternativas para confundir? Decreto e portaria são atos de autoridade. Edital torna público um aviso ou convocação. Certidão comprova um fato registrado. Nenhum deles autoriza abrir uma loja."
+   - _tela:_ **classificação em caixas**: quatro caixas cinza com decreto, portaria, edital e certidão, e uma caixa azul destacada "alvará: autoriza funcionar".
+
+**Resumo:** "Abrir negócio: alvará na prefeitura" · "Alvará vem do poder de polícia" · "Licença vinculada, autorização discricionária".
+
+> Questões-alvo: 0b814514-a03d-5f05-805b-5885c17524ea, 4f7f406e-bcf8-5f68-8363-b4bcac2e7ef0, 5b7803b7-7157-5fef-8fdb-3d7033c5cc33, ac383613-6fe2-5947-afab-2df8ddf1df50
+> Fonte: CTN, art. 78 (poder de polícia): planalto.gov.br/ccivil_03/leis/l5172compilado.htm; LC 123/2006, arts. 4º a 6º (abertura simplificada). Distinção licença × autorização conforme a doutrina.
+
+---
+
+## VA-458 · Características do contrato administrativo
+`caracteristicas-contrato-administrativo` · Direito administrativo · 5 questões · lote 0
+
+1. **conceito**
+   - "Contrato administrativo é o ajuste que a Administração, agindo como poder público, faz com terceiros para atingir fins públicos, sob o regime de direito público."
+   - _tela:_ **cartão de lei**: um contrato com o brasão no topo e os carimbos "fim público" e "direito público".
+2. **caracteristicas**
+   - "As características clássicas: é consensual, porque depende de acordo. Formal, porque em regra é escrito. Oneroso, porque tem pagamento. Comutativo, porque as obrigações são equivalentes e conhecidas desde o início."
+   - "E é personalíssimo: quem venceu é quem executa. Subcontratar só nos limites autorizados."
+   - _tela:_ **classificação em caixas**: cinco caixas com as palavras consensual, formal, oneroso, comutativo e personalíssimo, cada uma com um ícone simples.
+3. **exorbitantes**
+   - "O que mais o diferencia são as cláusulas exorbitantes, que dão à Administração poderes que um particular não teria, como alterar e extinguir o contrato sozinha. E, em regra, ele vem precedido de licitação."
+   - _tela:_ **tabela comparativa**: "contrato privado" (igualdade) × "contrato administrativo" (cláusulas exorbitantes, licitação antes).
+4. **forma**
+   - "Sobre a forma: contrato verbal é nulo, com uma exceção, as pequenas compras ou serviços de pronto pagamento. E em alguns casos o termo de contrato pode ser trocado por outro documento, como a nota de empenho ou a ordem de serviço."
+   - _tela:_ **cartão de lei**: "Lei 14.133, art. 95" com "verbal: nulo" riscado em vermelho e uma exceção em verde; ao lado, nota de empenho e ordem de serviço.
+
+**Resumo:** "Consensual, formal, oneroso, comutativo" · "Personalíssimo: quem vence executa" · "Contrato verbal é nulo, salvo pronto pagamento".
+
+> Questões-alvo: 4edcb8fe-efdb-56b2-92a6-20da3be32334, 537cf436-0c9b-5590-881b-e5deee1455b2, bcd6d306-c819-539e-9b24-d67775602c94
+> Fonte: Lei 14.133/2021, arts. 89, 95, 104 e 122: planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm. Complementa o VA-419.
+
+---
+
+## VA-459 · Computação em nuvem: modelos e serviços
+`modelos-nuvem-publica-privada-hibrida` · Noções de informática · 5 questões · lote 0
+
+1. **ideia**
+   - "Computação em nuvem é usar armazenamento, programas e servidores pela internet, sem ter a máquina dentro de casa. Você usa sob demanda e paga pelo que usa."
+   - _tela:_ **cartões**: uma nuvem ligada por linhas a um celular, um notebook e um prédio.
+2. **caracteristicas**
+   - "As características essenciais: autoatendimento sob demanda, acesso pela rede, recursos compartilhados, elasticidade rápida e serviço medido."
+   - "Elasticidade, ou escalabilidade, é crescer ou diminuir os recursos conforme a necessidade."
+   - "Nuvem não precisa ser gratuita, nem funcionar só no celular. Essas não são características dela."
+   - _tela:_ **classificação em caixas**: cinco caixas que acendem. Fala 2: **contador** de servidores que sobe e desce com uma barra de uso. Fala 3: cartões "gratuita" e "só no celular" caem numa caixa vermelha.
+3. **implantacao**
+   - "Quanto a quem usa, a nuvem pode ser pública, aberta a qualquer cliente; privada, de uma organização só; comunitária, de um grupo com interesses comuns; e híbrida, que combina dois ou mais desses modelos."
+   - _tela:_ **tabela comparativa** que se monta: pública, privada, comunitária e híbrida; na híbrida, duas nuvens se ligam por uma ponte.
+4. **servicos**
+   - "Quanto ao que se entrega, são três. IaaS, infraestrutura como serviço: máquinas virtuais. PaaS, plataforma como serviço: ambiente para desenvolver. SaaS, software como serviço: o programa pronto pelo navegador, como e-mail e pacotes de escritório on-line."
+   - _tela:_ **pirâmide e níveis**: IaaS na base, PaaS no meio, SaaS no topo, cada uma com um exemplo genérico.
+
+**Resumo:** "Nuvem: sob demanda e pela rede" · "Híbrida combina modelos" · "SaaS é o programa pronto".
+
+> Questões-alvo: 276bc1bb-ff3a-56ef-b69f-0122b65ac01d, 28383f0b-8961-5b7c-957e-27d9750f076a, 6f911de1-464a-5e3e-8060-d29885ca01f6, b8c70060-71f7-5069-a772-e3eea0c9b86a
+> Fonte: NIST SP 800-145, The NIST Definition of Cloud Computing (csrc.nist.gov/pubs/sp/800/145/final).
+
+---
+
+## VA-460 · Os filósofos gregos e a ética
+`filosofos-gregos-que-sistematizaram-etica` · Ética no serviço público · 5 questões · lote 0
+
+1. **ideia**
+   - "Ética vem do grego ethos, que quer dizer costume, modo de ser. Foi na Grécia Antiga que ela virou estudo sistemático."
+   - _tela:_ **cartões**: a palavra ἦθος vira "ethos" e depois "ética", com colunas gregas ao fundo.
+2. **trio**
+   - "Três filósofos se destacaram. Sócrates é o precursor: buscava a virtude pelo diálogo e pelo autoconhecimento. Conhece-te a ti mesmo."
+   - "Platão, aluno de Sócrates, ligou a ética à ideia de bem e de justiça. Aristóteles, aluno de Platão, escreveu a Ética a Nicômaco e ensinou que a virtude é o meio-termo entre dois excessos."
+   - _tela:_ **linha do tempo** com três bustos em sequência: Sócrates → Platão → Aristóteles, com setas de "mestre de". Fala 2: uma balança mostra a coragem entre a covardia e a temeridade.
+3. **virtudes**
+   - "Dessas ideias vêm virtudes que valem até hoje: honestidade, coragem para assumir decisões, integridade, humildade, responsabilidade e tolerância."
+   - "No serviço público, elas viram atitudes concretas: dizer a verdade, assumir o erro e tratar todos com respeito."
+   - _tela:_ **classificação em caixas**: seis caixas verdes com as virtudes. Fala 2: as caixas viram três cenas de balcão de atendimento.
+4. **armadilha**
+   - "Na prova, o trio pode aparecer misturado com outros gregos famosos, de outras áreas, como a matemática ou a física. O trio da ética é sempre Sócrates, Platão e Aristóteles."
+   - "E virtude nunca é ser irresponsável, intolerante ou inflexível."
+   - _tela:_ **tabela comparativa**: "trio da ética" × "outros pensadores", com os nomes do trio presos na primeira coluna. Fala 2: três antivirtudes caem numa caixa vermelha.
+
+**Resumo:** "Ethos: costume, modo de ser" · "Sócrates, Platão e Aristóteles" · "Virtude é o meio-termo".
+
+> Questões-alvo: 0aa8b216-c2ab-5783-99bf-6a7971158b93, 49b386ff-c66e-5105-b467-0b20fcfcdd53, 8b440022-3e6c-51e4-8d7b-ced040af3ee7, e0ee8838-48d8-5d6d-b096-86b0a0e61571
+> Fonte: história da filosofia (Aristóteles, Ética a Nicômaco, livro II), sem norma legal.
