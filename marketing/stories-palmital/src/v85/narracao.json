@@ -1,0 +1,37 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v85/voz-gancho-1.wav",
+      "segundos": 8.92,
+      "texto": "Atenção, Palmital: a inscrição do concurso da Prefeitura vai até vinte e sete de dezembro. E quem começa a estudar antes sai na frente."
+    }
+  ],
+  "meio": [
+    {
+      "arquivo": "audio/v85/voz-meio-1.wav",
+      "segundos": 6.393,
+      "texto": "Estudar sozinho, sem saber o que cai, cansa. Com um caminho pronto, fica leve."
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v85/voz-app-1.wav",
+      "segundos": 6.949,
+      "texto": "No Fuse Aprova, você faz simulados no formato da prova e revisa o que errou, até o dia da prova."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v85/voz-oferta-1.wav",
+      "segundos": 8.982,
+      "texto": "Quer experimentar? Faça vinte questões grátis. E até vinte e um de dezembro, o acesso completo sai por cento e noventa e sete reais."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v85/voz-fecho-1.wav",
+      "segundos": 5.079,
+      "texto": "Não deixe pra depois. Acesse Fuse Aprova ponto com ponto bê érre."
+    }
+  ]
+}

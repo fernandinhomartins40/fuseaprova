@@ -61,7 +61,7 @@ export const Cabeca: React.FC<{ texto: string; em: number; sobre?: string; taman
 );
 
 /** Fecho da campanha: manchete, logo em cartão com brilho, a frase do preparatório e o botão com "link na bio". */
-export const FechoPalmital: React.FC<{ manchete: string; em: number; len: number; tinta?: string; acao?: string }> = ({ manchete, em: t0, len, tinta = cor.branco, acao = 'Garantir por R$ 197' }) => {
+export const FechoPalmital: React.FC<{ manchete: string; em: number; len: number; tinta?: string; acao?: string; semBio?: boolean }> = ({ manchete, em: t0, len, tinta = cor.branco, acao = 'Garantir por R$ 197', semBio }) => {
   const frame = useCurrentFrame();
   const logo = useMola(t0 + Math.round(len * 0.2), { damping: 13, stiffness: 130 });
   const frase = useMola(t0 + Math.round(len * 0.35), { damping: 15, stiffness: 140 });
@@ -88,7 +88,7 @@ export const FechoPalmital: React.FC<{ manchete: string; em: number; len: number
           </div>
         </div>
       </Em>
-      <AcaoBio em={t0 + Math.round(len * 0.5)} y={1130} texto={acao} fundo={cor.laranjaVivo} sombra={cor.laranjaSombra} corBio={cor.tealSombra} />
+      <AcaoBio em={t0 + Math.round(len * 0.5)} y={1130} texto={acao} fundo={cor.laranjaVivo} sombra={cor.laranjaSombra} corBio={cor.tealSombra} semBio={semBio} />
       <Aviso corTexto={claro ? 'rgba(45,47,54,0.85)' : 'rgba(255,255,255,0.9)'} />
       <Efeito nome="ding" em={t0 + Math.round(len * 0.2)} volume={0.4} />
     </>

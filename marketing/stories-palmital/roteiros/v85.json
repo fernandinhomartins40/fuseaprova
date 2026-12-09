@@ -1,0 +1,39 @@
+{
+  "voz": "Pxxu743NJcLUqO1QxfD6",
+  "nomeVoz": "Isabela",
+  "modelo": "eleven_v4",
+  "semente": 1095,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Douglas 3: Comece antes",
+  "dia": "parceria-douglas",
+  "falas": {
+    "gancho": [
+      "Atenção, Palmital: a inscrição do concurso da Prefeitura vai até vinte e sete de dezembro. E quem começa a estudar antes sai na frente."
+    ],
+    "meio": [
+      "Estudar sozinho, sem saber o que cai, cansa. Com um caminho pronto, fica leve."
+    ],
+    "app": [
+      "No Fuse Aprova, você faz simulados no formato da prova e revisa o que errou, até o dia da prova."
+    ],
+    "oferta": [
+      "Quer experimentar? Faça vinte questões grátis. E até vinte e um de dezembro, o acesso completo sai por cento e noventa e sete reais."
+    ],
+    "fecho": [
+      "Não deixe pra depois. Acesse Fuse Aprova ponto com ponto bê érre."
+    ]
+  },
+  "sementes": {
+    "fecho:1": 2027
+  }
+}

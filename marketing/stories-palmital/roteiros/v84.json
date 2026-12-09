@@ -1,0 +1,42 @@
+{
+  "voz": "Pxxu743NJcLUqO1QxfD6",
+  "nomeVoz": "Isabela",
+  "modelo": "eleven_v4",
+  "semente": 1088,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Douglas 2: Como funciona",
+  "dia": "parceria-douglas",
+  "falas": {
+    "gancho": [
+      "Quer estudar pro concurso da Prefeitura de Palmital, mas acha difícil? Olha como é simples no celular."
+    ],
+    "cargo": [
+      "Passo um: você escolhe o seu cargo. O app mostra só o que cai na sua prova."
+    ],
+    "licao": [
+      "Passo dois: você estuda em lições curtas, de poucos minutos. No ônibus, na fila, no intervalo."
+    ],
+    "questao": [
+      "Passo três: você responde questões no estilo da banca FAU. Errou? O app explica na hora."
+    ],
+    "oferta": [
+      "O Fuse Aprova é o curso preparatório do concurso de Palmital. Até vinte e um de dezembro, cento e noventa e sete reais, em até seis vezes."
+    ],
+    "fecho": [
+      "Comece hoje. Acesse Fuse Aprova ponto com ponto bê érre."
+    ]
+  },
+  "sementes": {
+    "fecho:1": 2027
+  }
+}

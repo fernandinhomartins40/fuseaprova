@@ -1,0 +1,44 @@
+{
+  "gancho": [
+    {
+      "arquivo": "audio/v84/voz-gancho-1.wav",
+      "segundos": 6.603,
+      "texto": "Quer estudar pro concurso da Prefeitura de Palmital, mas acha difícil? Olha como é simples no celular."
+    }
+  ],
+  "cargo": [
+    {
+      "arquivo": "audio/v84/voz-cargo-1.wav",
+      "segundos": 5.929,
+      "texto": "Passo um: você escolhe o seu cargo. O app mostra só o que cai na sua prova."
+    }
+  ],
+  "licao": [
+    {
+      "arquivo": "audio/v84/voz-licao-1.wav",
+      "segundos": 7.696,
+      "texto": "Passo dois: você estuda em lições curtas, de poucos minutos. No ônibus, na fila, no intervalo."
+    }
+  ],
+  "questao": [
+    {
+      "arquivo": "audio/v84/voz-questao-1.wav",
+      "segundos": 7.209,
+      "texto": "Passo três: você responde questões no estilo da banca FAU. Errou? O app explica na hora."
+    }
+  ],
+  "oferta": [
+    {
+      "arquivo": "audio/v84/voz-oferta-1.wav",
+      "segundos": 9.681,
+      "texto": "O Fuse Aprova é o curso preparatório do concurso de Palmital. Até vinte e um de dezembro, cento e noventa e sete reais, em até seis vezes."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v84/voz-fecho-1.wav",
+      "segundos": 4.874,
+      "texto": "Comece hoje. Acesse Fuse Aprova ponto com ponto bê érre."
+    }
+  ]
+}
