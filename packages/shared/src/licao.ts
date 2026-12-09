@@ -142,11 +142,13 @@ export interface NoDaTrilha extends LicaoNaTrilha {
 
 /**
  * Estado dos nós em ordem: as concluídas, depois a primeira não concluída como
- * `atual`, e o resto `bloqueada`.
+ * `atual`, e o resto `bloqueada`. `livre` (aluno pagante): as lições e desafios à frente
+ * também abrem, para treinar fora da ordem; o baú continua só na vez dele.
  */
 export function estadoDaTrilha(
   licoes: readonly LicaoNaTrilha[],
   progresso: Readonly<Record<string, ProgressoLicao | undefined>>,
+  livre = false,
 ): NoDaTrilha[] {
   let atualDefinida = false;
   return licoes.map((l) => {
@@ -159,7 +161,7 @@ export function estadoDaTrilha(
       estado = 'atual';
       atualDefinida = true;
     } else estado = concluida ? 'concluida' : 'bloqueada';
-    const podeAbrir = estado === 'atual' || (estado === 'concluida' && l.tipo !== 'bau');
+    const podeAbrir = estado === 'atual' || (l.tipo !== 'bau' && (estado === 'concluida' || livre));
     return {
       ...l,
       estado,

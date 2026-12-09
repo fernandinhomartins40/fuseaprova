@@ -621,3 +621,11 @@ Colunas novas em `simulados`: `modo`, `situacao` (corrigido, nao_concluido ou de
   - A tela numera as seções pelo número original, então a sequência pode pular.
   - Os temas extras continuam antes de Matemática e Gerais, porque a trilha anda unidade por unidade. Para mandá-los ao fim da trilha, é preciso uma unidade "Extras" no app.
   - Um tema do edital que só existe em outra área não entra na trilha. Exemplo: Saneamento, do Agente Sanitário.
+
+## D55. Trilha liberada para quem pagou (09/12/2026, decisão do dono)
+
+- **Regra:** o aluno com acesso pode abrir qualquer lição ou desafio à frente na trilha, para treinar fora da ordem. A ordem continua igual, e a lição "atual" segue sendo a primeira não concluída. O baú só abre na vez dele.
+- **Amostra grátis (D51):** continua na ordem, com cadeado.
+- **Tela:** o nó à frente fica com a cor lavada, mas troca o cadeado pelo play ("Lição, liberada").
+- **Por quê:** o dono acha que a trilha bloqueada desestimula. A ordem das unidades não mudou: Específicos (60% da prova) continuam depois de Português.
+- **Código:** `estadoDaTrilha(..., livre)` em `packages/shared/src/licao.ts`; `calcularTrilha` passa `u.acesso`.

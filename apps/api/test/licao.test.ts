@@ -86,14 +86,16 @@ describe('lição de trilha (PRD 5.8–5.12, 6)', () => {
     expect(new Date(r.proximaVidaEm).getTime() - t.relogio.agora().getTime()).toBe(4 * 3600_000);
   });
 
-  it('lição bloqueada não abre; concluída pode ser refeita', async () => {
+  it('baú à frente não abre; lição à frente abre para quem pagou; concluída pode ser refeita', async () => {
     const a = await t.alunoPago();
     const tr = (await t.chamar('trilha', { cookie: a.cookie })).json();
-    const licoes = tr.unidades.flatMap((u: { secoes: { licoes: { id: string; estado: string }[] }[] }) => u.secoes.flatMap((s) => s.licoes));
-    const bloqueada = licoes.find((l: { estado: string }) => l.estado === 'bloqueada');
-    const r = await t.chamar('licaoIniciar', { cookie: a.cookie, params: { id: bloqueada.id } });
+    const licoes = tr.unidades.flatMap((u: { secoes: { licoes: { id: string; estado: string; tipo: string; podeAbrir: boolean }[] }[] }) => u.secoes.flatMap((s) => s.licoes));
+    const bau = licoes.find((l: { estado: string; tipo: string }) => l.estado === 'bloqueada' && l.tipo === 'bau');
+    const r = await t.chamar('licaoIniciar', { cookie: a.cookie, params: { id: bau.id } });
     expect(r.statusCode).toBe(409);
     expect(r.json().codigo).toBe('licao_bloqueada');
+    const aFrente = licoes.find((l: { estado: string; tipo: string }) => l.estado === 'bloqueada' && l.tipo === 'normal');
+    expect(aFrente.podeAbrir).toBe(true);
     const primeira = tr.atual.licaoId;
     await fazerLicao(t, a.cookie);
     expect((await t.chamar('licaoIniciar', { cookie: a.cookie, params: { id: primeira } })).statusCode).toBe(200);

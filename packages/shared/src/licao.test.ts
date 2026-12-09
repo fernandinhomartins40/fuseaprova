@@ -127,6 +127,12 @@ describe('estado da trilha', () => {
     expect(licoesAteOBau(nos)).toBe(2);
   });
 
+  it('livre (pagante): lições e desafio à frente abrem, o baú só na vez dele', () => {
+    const nos = estadoDaTrilha(licoes, { l1: { vezes: 1, concluidaEm: new Date() } }, true);
+    expect(nos.map((n) => n.podeAbrir)).toEqual([true, true, true, false, true, true]);
+    expect(nos[2]!.estado).toBe('bloqueada');
+  });
+
   it('baú concluído não reabre; sem baú à frente devolve null', () => {
     const nos = estadoDaTrilha(licoes, {
       l1: { vezes: 1, concluidaEm: new Date() },

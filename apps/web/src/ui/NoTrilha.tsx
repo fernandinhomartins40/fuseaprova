@@ -23,7 +23,7 @@ export interface NoTrilhaProps {
   onAbrir?: () => void;
 }
 
-function descricao(tipo: TipoLicao, estado: EstadoNoTrilha): string {
+function descricao(tipo: TipoLicao, estado: EstadoNoTrilha, podeAbrir: boolean): string {
   const nome = tipo === 'bau' ? 'Baú' : tipo === 'desafio' ? 'Desafio da unidade' : 'Lição';
   const est =
     estado === 'concluida'
@@ -32,13 +32,15 @@ function descricao(tipo: TipoLicao, estado: EstadoNoTrilha): string {
         : 'concluída'
       : estado === 'atual'
         ? 'disponível'
-        : 'bloqueada';
+        : podeAbrir
+          ? 'liberada'
+          : 'bloqueada';
   return `${nome}, ${est}`;
 }
 
 /**
  * Nó da trilha, na cor da trilha: concluída (cheio, com selo de check), atual (brilho, anel e
- * balão), bloqueada (cor lavada com cadeado), baú e desafio (troféu).
+ * balão), à frente (cor lavada; cadeado só quando não pode abrir), baú e desafio (troféu).
  */
 export function NoTrilha({
   tipo,
@@ -68,7 +70,7 @@ export function NoTrilha({
   else if (tipo === 'bau') icone = <IconeCheio nome="bau" tamanho={40} />;
   else if (tipo === 'desafio') icone = <IconeCheio nome="trofeu" tamanho={36} />;
   else if (estado === 'concluida') icone = <IconeCheio nome="estrela" tamanho={36} />;
-  else if (estado === 'atual') icone = <IconeCheio nome="play" tamanho={36} />;
+  else if (estado === 'atual' || podeAbrir) icone = <IconeCheio nome="play" tamanho={estado === 'atual' ? 36 : 28} />;
   else icone = <IconeCheio nome="cadeado" tamanho={28} />;
 
   // Selo no canto: check nas concluídas e cadeado nas bloqueadas (o ícone da coleção fica livre).
@@ -77,7 +79,7 @@ export function NoTrilha({
       <span className={[s.selo, s.seloOk].join(' ')} aria-hidden="true">
         <IconeTraco nome="check" tamanho={14} espessura={4} />
       </span>
-    ) : imagem && estado === 'bloqueada' ? (
+    ) : imagem && estado === 'bloqueada' && !podeAbrir ? (
       <span className={[s.selo, s.seloTrava].join(' ')} aria-hidden="true">
         <IconeCheio nome="cadeado" tamanho={14} />
       </span>
@@ -107,7 +109,7 @@ export function NoTrilha({
           type="button"
           className={classes}
           disabled={!podeAbrir}
-          aria-label={`${titulo}. ${descricao(tipo, estado)}`}
+          aria-label={`${titulo}. ${descricao(tipo, estado, podeAbrir)}`}
           onClick={onAbrir}
         >
           <span className={s.icone}>{icone}</span>

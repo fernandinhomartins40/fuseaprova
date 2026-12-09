@@ -41,7 +41,7 @@ export interface EstruturaTrilha {
   unidades: { unidade: Unidade; disciplina: Disciplina; secoes: { secao: Secao; licoes: Licao[] }[] }[];
 }
 
-type AlunoTrilha = Pick<Usuario, 'concursoId' | 'area'> & Partial<Pick<Usuario, 'areasExtras' | 'cargoId'>>;
+type AlunoTrilha = Pick<Usuario, 'concursoId' | 'area'> & Partial<Pick<Usuario, 'areasExtras' | 'cargoId' | 'acesso'>>;
 
 /** `semFoco`: a trilha da área inteira, como antes da D46 e da D52 (aceita pacote offline antigo). */
 export interface OpcoesTrilha {
@@ -188,6 +188,7 @@ export async function calcularTrilha(
   const nos = estadoDaTrilha(
     lista.map((x) => ({ id: x.licao.id, tipo: x.licao.tipo })),
     Object.fromEntries(prog.map((p) => [p.licaoId, { vezes: p.vezes, concluidaEm: p.concluidaEm }])),
+    u.acesso === true, // quem pagou pode treinar fora da ordem; a amostra grátis segue a ordem
   );
   const mapa = new Map(nos.map((n, i) => [n.id, { ...n, ...lista[i]! }]));
   return { estrutura, nos: mapa, ordem: nos.map((n) => n.id), progresso };
