@@ -8,7 +8,7 @@
   "cargos": "todos",
   "alunos": 26,
   "roteiro": "VA-119 (06)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
@@ -20,7 +20,7 @@
   "cargos": "todos",
   "alunos": 26,
   "roteiro": "VA-116 (06)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
@@ -32,7 +32,7 @@
   "cargos": "todos",
   "alunos": 26,
   "roteiro": "VA-117 (06)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
@@ -44,7 +44,7 @@
   "cargos": "todos",
   "alunos": 26,
   "roteiro": "VA-120 (06)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
@@ -68,7 +68,7 @@
   "cargos": "todos",
   "alunos": 26,
   "roteiro": "VA-122 (06)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
@@ -154,7 +154,7 @@
   "cargos": "12: ACS, Atendente de Farmácia, Enfermeiro, Farmacêutico, Médico CG…",
   "alunos": 8,
   "roteiro": "VA-108 (04)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
@@ -204,7 +204,7 @@
   "cargos": "11: ACS, Enfermeiro, Farmacêutico, Médico CG, Médico Ginecologista…",
   "alunos": 9,
   "roteiro": "VA-054 (04)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
@@ -230,7 +230,7 @@
   "cargos": "3: Assistente Social, Educador Social, Professor",
   "alunos": 10,
   "roteiro": "VA-075 (05)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
@@ -266,7 +266,7 @@
   "cargos": "9: ACS, Enfermeiro, Médico CG, Médico Ginecologista, Médico Neuropediatra…",
   "alunos": 8,
   "roteiro": "VA-055 (04)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
@@ -292,7 +292,7 @@
   "cargos": "9: Fiscal de Tributos, Téc. Controle",
   "alunos": 4,
   "roteiro": "VA-070 (03)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
@@ -304,7 +304,7 @@
   "cargos": "4: Assistente Social, Educador Social, Professor, Psicólogo",
   "alunos": 11,
   "roteiro": "VA-076 (05)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
@@ -330,7 +330,7 @@
   "cargos": "1: Professor",
   "alunos": 9,
   "roteiro": "VA-078 (05)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
@@ -342,7 +342,7 @@
   "cargos": "8: Téc. Controle",
   "alunos": 3,
   "roteiro": "VA-058 (03)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
@@ -404,7 +404,7 @@
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
   "roteiro": "VA-105 (03)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
@@ -430,7 +430,7 @@
   "cargos": "8: Téc. Controle",
   "alunos": 3,
   "roteiro": "VA-059 (03)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
@@ -442,7 +442,7 @@
   "cargos": "9: Aux. Adm., Téc. Controle",
   "alunos": 4,
   "roteiro": "VA-051 (03)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
@@ -506,7 +506,7 @@
   "cargos": "8: Téc. Controle",
   "alunos": 3,
   "roteiro": "VA-090 (03)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
@@ -996,7 +996,7 @@
   "cargos": "6: Agente Coletor de Resíduos, Lavador de Veículos, Mecânico de Máquinas Pesadas, Pedreiro, Vigia",
   "alunos": 1,
   "roteiro": "VA-113 (05)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
@@ -1102,7 +1102,7 @@
   "cargos": "5: ACD, Enfermeiro, Odontólogo, Técnico de Enfermagem",
   "alunos": 2,
   "roteiro": "VA-110 (04)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
@@ -1848,7 +1848,7 @@
   "cargos": "2: Motorista, Operador de Máquinas",
   "alunos": 0,
   "roteiro": "VA-080 (05)",
-  "estado": "renderizado",
+  "estado": "no-ar",
   "concurso": null
  },
  {
