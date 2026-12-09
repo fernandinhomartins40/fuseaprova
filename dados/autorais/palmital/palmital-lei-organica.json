@@ -1144,6 +1144,609 @@
         "atencao": "O prazo é contado em dias úteis."
       },
       "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 177, II (Emenda 12/2023)"
+    },
+    {
+      "enunciado": "À luz da Lei Orgânica do Município de Palmital, o Município, pessoa jurídica de direito público interno, entidade componente da República Federativa do Brasil, foi criado pela:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Lei Estadual nº 790, de 14 de novembro de 1951."
+        },
+        {
+          "letra": "B",
+          "texto": "Lei Estadual nº 4.338, de 25 de janeiro de 1961."
+        },
+        {
+          "letra": "C",
+          "texto": "Lei Federal nº 4.338, de 25 de janeiro de 1961."
+        },
+        {
+          "letra": "D",
+          "texto": "Constituição do Estado do Paraná de 1989."
+        },
+        {
+          "letra": "E",
+          "texto": "Lei Municipal nº 1, de 15 de novembro de 1961."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 1º diz que o Município de Palmital foi criado pela Lei Estadual nº 4.338, de 25 de janeiro de 1961, e é dotado de autonomia política, administrativa, financeira e legislativa. A Lei Estadual 790/1951 criou apenas o distrito; 15/11/1961 é a data de instalação.",
+      "aula": {
+        "titulo": "Quem cria município",
+        "texto": "No Brasil, município é criado por **lei estadual**, depois de consulta à população (CF, art. 18, § 4º). A Lei Orgânica costuma repetir no art. 1º a lei que deu origem à cidade.",
+        "exemplos": [
+          "Distrito também nasce de lei, mas não tem autonomia política.",
+          "A data da lei e a data de instalação quase nunca coincidem."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 1º"
+    },
+    {
+      "enunciado": "Nos termos da Lei Orgânica do Município de Palmital, a criação, a organização e a supressão de distritos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dependem apenas de decreto do Prefeito Municipal."
+        },
+        {
+          "letra": "B",
+          "texto": "são efetivadas por lei estadual, dispensada qualquer consulta à população."
+        },
+        {
+          "letra": "C",
+          "texto": "são efetivadas por lei municipal, sem necessidade de consulta à população."
+        },
+        {
+          "letra": "D",
+          "texto": "são efetivadas por lei municipal, observada a legislação estadual, e dependem de consulta prévia, mediante plebiscito, às populações diretamente interessadas."
+        },
+        {
+          "letra": "E",
+          "texto": "são vedadas ao Município, que só pode ter o distrito-sede."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O § 1º do art. 7º diz que a criação, a organização e a supressão de distritos, efetivadas por lei municipal, observada a legislação estadual, dependerão de consulta prévia, mediante plebiscito, às populações diretamente interessadas. A Emenda 12/2023 mudou o caput e o § 2º, mas não o § 1º.",
+      "aula": {
+        "titulo": "Distritos",
+        "texto": "O distrito é uma divisão **administrativa** do município. Quem cria é a lei municipal, seguindo a lei estadual, e a população envolvida é ouvida antes.",
+        "exemplos": [
+          "Palmital já teve os distritos de Altamira e Laranjal, que viraram municípios.",
+          "Plebiscito é consulta feita antes da decisão."
+        ],
+        "macete": null,
+        "atencao": "Plebiscito vem antes do ato; referendo vem depois."
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 7º, § 1º"
+    },
+    {
+      "enunciado": "Considerando a Lei Orgânica do Município de Palmital, o Presidente da Câmara, ou quem o substituir, somente manifestará seu voto nas hipóteses a seguir. Analise:\nI - Na eleição da Mesa Diretora.\nII - Quando a matéria exigir, para sua aprovação, voto favorável de dois terços ou da maioria absoluta dos membros da Câmara.\nIII - Quando ocorrer empate em qualquer votação no Plenário.\nIV - Em toda votação de projeto de lei ordinária aprovado por maioria simples.\nEstá correto o que se afirma em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I e II, apenas."
+        },
+        {
+          "letra": "B",
+          "texto": "II e III, apenas."
+        },
+        {
+          "letra": "C",
+          "texto": "I, III e IV, apenas."
+        },
+        {
+          "letra": "D",
+          "texto": "IV, apenas."
+        },
+        {
+          "letra": "E",
+          "texto": "I, II e III, apenas."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 43 lista só três hipóteses: eleição da Mesa (I), matéria que exija 2/3 ou maioria absoluta (II) e empate em qualquer votação (III). Não há voto do Presidente em toda votação por maioria simples (IV).",
+      "aula": {
+        "titulo": "O voto do Presidente",
+        "texto": "O Presidente conduz a sessão e, em regra, **não vota**. Ele só vota quando o seu voto pode ser decisivo ou quando a lei exige quórum qualificado.",
+        "exemplos": [
+          "Quórum qualificado: maioria absoluta ou 2/3 dos membros.",
+          "Voto de desempate é chamado de \"voto de minerva\"."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 43"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, as sessões da Câmara somente poderão ser abertas pelo Presidente, por outro membro da Mesa ou pelo Vereador mais idoso entre os presentes, com a presença mínima de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "um terço dos seus membros."
+        },
+        {
+          "letra": "B",
+          "texto": "maioria absoluta dos seus membros."
+        },
+        {
+          "letra": "C",
+          "texto": "dois terços dos seus membros."
+        },
+        {
+          "letra": "D",
+          "texto": "metade dos seus membros."
+        },
+        {
+          "letra": "E",
+          "texto": "todos os seus membros."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 40 exige a presença mínima de um terço dos membros para abrir a sessão. Para deliberar, o art. 15 exige a presença da maioria absoluta.",
+      "aula": {
+        "titulo": "Abrir a sessão x deliberar",
+        "texto": "A lei separa dois momentos: o **quórum para abrir** a sessão é menor; o **quórum para votar** é maior. Com 9 vereadores, 1/3 são 3.",
+        "exemplos": [
+          "Abrir a sessão: presença mínima menor.",
+          "Deliberar: maioria dos votos, presente a maioria absoluta (art. 15)."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 40"
+    },
+    {
+      "enunciado": "Nos termos da Lei Orgânica do Município de Palmital, ocorrendo vaga de Vereador e não havendo suplente, o Presidente da Câmara comunicará o fato ao Tribunal Regional Eleitoral no prazo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "24 horas."
+        },
+        {
+          "letra": "B",
+          "texto": "5 dias úteis."
+        },
+        {
+          "letra": "C",
+          "texto": "48 horas."
+        },
+        {
+          "letra": "D",
+          "texto": "15 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "30 dias."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O § 2º do art. 46 fixa o prazo de 48 (quarenta e oito) horas para a comunicação ao TRE. O suplente convocado tem 15 dias para tomar posse (§ 1º), e, enquanto a vaga não for preenchida, o quórum é calculado pelos Vereadores remanescentes (§ 3º).",
+      "aula": {
+        "titulo": "Suplentes",
+        "texto": "Suplente é quem ficou logo atrás dos eleitos na lista do partido. Ele é chamado em caso de **vaga, licença** ou ida do Vereador para cargo de Secretário.",
+        "exemplos": [
+          "Prazo de posse do suplente: 15 dias, salvo motivo justo.",
+          "Sem suplente, a Justiça Eleitoral precisa ser avisada."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 46, §§ 1º a 3º"
+    },
+    {
+      "enunciado": "À luz da Lei Orgânica do Município de Palmital, acerca da iniciativa das leis, assinale a alternativa CORRETA:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "São de iniciativa privativa da Câmara as leis que disponham sobre o regime jurídico dos servidores do Poder Executivo."
+        },
+        {
+          "letra": "B",
+          "texto": "São de iniciativa privativa do Prefeito as leis que disponham sobre criação de cargos, funções ou empregos na Administração do Município, ou aumento de sua remuneração."
+        },
+        {
+          "letra": "C",
+          "texto": "A iniciativa popular exige a manifestação de, pelo menos, dez por cento do eleitorado."
+        },
+        {
+          "letra": "D",
+          "texto": "Qualquer Vereador pode apresentar projeto de lei do plano plurianual e do orçamento anual."
+        },
+        {
+          "letra": "E",
+          "texto": "Os cidadãos não podem apresentar projetos de lei à Câmara Municipal."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O § 1º do art. 52 reserva ao Prefeito as leis sobre guarda municipal, criação de cargos ou aumento de remuneração, servidores e seu regime jurídico, Secretarias e órgãos, e PPA, LDO e orçamento. A iniciativa popular exige 5% do eleitorado (§ 2º).",
+      "aula": {
+        "titulo": "Iniciativa das leis",
+        "texto": "Iniciativa é o poder de **apresentar** o projeto. Alguns temas só o Prefeito pode propor, porque mexem na estrutura e no dinheiro do Executivo.",
+        "exemplos": [
+          "Orçamento: iniciativa do Prefeito.",
+          "Iniciativa popular: projeto assinado por parte do eleitorado."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 52, §§ 1º e 2º"
+    },
+    {
+      "enunciado": "Considerando o processo legislativo previsto na Lei Orgânica do Município de Palmital, julgue as afirmativas:\nI - O veto parcial abrangerá texto integral de artigo, de parágrafo, de inciso ou de alínea.\nII - O veto será apreciado dentro de trinta dias a contar de seu recebimento pela Câmara, só podendo ser rejeitado pelo voto da maioria absoluta dos Vereadores.\nIII - Decorrido o prazo de quinze dias úteis sem manifestação do Prefeito, o silêncio importará em veto total.\nAssinale a alternativa correta:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Somente o item I está correto."
+        },
+        {
+          "letra": "B",
+          "texto": "Somente os itens II e III estão corretos."
+        },
+        {
+          "letra": "C",
+          "texto": "Somente os itens I e III estão corretos."
+        },
+        {
+          "letra": "D",
+          "texto": "Somente os itens I e II estão corretos."
+        },
+        {
+          "letra": "E",
+          "texto": "Todos os itens estão corretos."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 55 prevê o veto parcial sobre texto integral (I) e a apreciação em 30 dias, com rejeição só por maioria absoluta (II). O silêncio do Prefeito importa em sanção, e não em veto (III está errado).",
+      "aula": {
+        "titulo": "Sanção e veto",
+        "texto": "Depois de aprovado, o projeto vai ao Prefeito, que **sanciona** (concorda) ou **veta** (discorda). O veto volta para a Câmara, que pode mantê-lo ou derrubá-lo.",
+        "exemplos": [
+          "Veto parcial não pode cortar só uma palavra.",
+          "Ficar em silêncio no prazo equivale a concordar."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 55, §§ 1º a 4º"
+    },
+    {
+      "enunciado": "Segundo a Lei Orgânica do Município de Palmital, os projetos de lei serão discutidos e votados em dois turnos, considerando-se aprovados se obtiverem, em ambos, o quórum exigido, observado o interstício mínimo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "vinte e quatro horas."
+        },
+        {
+          "letra": "B",
+          "texto": "quarenta e oito horas."
+        },
+        {
+          "letra": "C",
+          "texto": "cinco dias."
+        },
+        {
+          "letra": "D",
+          "texto": "dez dias."
+        },
+        {
+          "letra": "E",
+          "texto": "trinta dias."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 57 exige dois turnos com interstício mínimo de vinte e quatro horas. O interstício de 10 dias vale para a emenda à Lei Orgânica (art. 51, § 2º, Emenda 12/2023).",
+      "aula": {
+        "titulo": "Interstício",
+        "texto": "Interstício é o **intervalo** entre o primeiro e o segundo turno de votação. Quanto mais importante a norma, maior o intervalo.",
+        "exemplos": [
+          "Emenda à Lei Orgânica: 2/3 e 10 dias entre os turnos."
+        ],
+        "macete": null,
+        "atencao": "Não confunda o interstício do projeto de lei com o da emenda à Lei Orgânica."
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 57"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, em caso de calamidade pública, o Prefeito poderá adotar medida provisória, com força de lei, para abertura de crédito extraordinário. Essa medida perderá a eficácia, desde a edição, se não for convertida em lei no prazo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dez dias."
+        },
+        {
+          "letra": "B",
+          "texto": "quinze dias."
+        },
+        {
+          "letra": "C",
+          "texto": "trinta dias, a partir de sua publicação."
+        },
+        {
+          "letra": "D",
+          "texto": "sessenta dias, prorrogáveis por igual período."
+        },
+        {
+          "letra": "E",
+          "texto": "cento e vinte dias."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 60 permite a medida provisória só em calamidade pública e para crédito extraordinário; a Câmara, se em recesso, é convocada para se reunir em 48 horas. Pelo parágrafo único, a medida perde a eficácia se não for convertida em lei em 30 dias da publicação.",
+      "aula": {
+        "titulo": "Medida provisória no município",
+        "texto": "Na União, a medida provisória vale por 60 dias, prorrogáveis. A Lei Orgânica de Palmital prevê um uso **bem mais restrito** e um prazo próprio.",
+        "exemplos": [
+          "Uso: calamidade pública.",
+          "Objeto: crédito extraordinário."
+        ],
+        "macete": null,
+        "atencao": "Não aplique ao município o prazo da Constituição Federal."
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 60"
+    },
+    {
+      "enunciado": "Nos termos da Lei Orgânica do Município de Palmital, considera-se definitiva a decisão tomada em plebiscito ou referendo que obtiver:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a unanimidade dos eleitores do Município."
+        },
+        {
+          "letra": "B",
+          "texto": "dois terços dos votos válidos, qualquer que seja o comparecimento."
+        },
+        {
+          "letra": "C",
+          "texto": "a aprovação da maioria absoluta dos Vereadores."
+        },
+        {
+          "letra": "D",
+          "texto": "a maioria dos votos, desde que tenha comparecido um terço dos eleitores."
+        },
+        {
+          "letra": "E",
+          "texto": "a maioria dos votos, tendo comparecido, pelo menos, a metade mais um dos eleitores do Município."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O § 1º do art. 67 considera definitiva a decisão que obtenha a maioria dos votos, tendo comparecido, pelo menos, a metade mais um dos eleitores do Município. O plebiscito é convocado pela Câmara, por resolução, a pedido de 5% do eleitorado ou de 1/3 dos Vereadores (art. 65, § 1º).",
+      "aula": {
+        "titulo": "Soberania popular",
+        "texto": "Plebiscito e referendo são formas de o **povo decidir diretamente**. Para a decisão valer, a lei exige que muita gente participe.",
+        "exemplos": [
+          "Plebiscito: consulta antes da decisão.",
+          "Referendo: consulta sobre lei já feita."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), arts. 65 e 67, § 1º"
+    },
+    {
+      "enunciado": "Conforme a Lei Orgânica do Município de Palmital, o parecer prévio emitido pelo Tribunal de Contas sobre as contas que o Município deve prestar anualmente só deixará de prevalecer por decisão de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "maioria simples dos Vereadores presentes."
+        },
+        {
+          "letra": "B",
+          "texto": "dois terços dos Vereadores."
+        },
+        {
+          "letra": "C",
+          "texto": "maioria absoluta dos Vereadores."
+        },
+        {
+          "letra": "D",
+          "texto": "três quintos dos Vereadores."
+        },
+        {
+          "letra": "E",
+          "texto": "unanimidade dos Vereadores."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O § 3º do art. 69 diz que o parecer prévio só deixa de prevalecer por decisão de dois terços dos Vereadores, como no art. 31, § 2º, da Constituição Federal. Recebido o parecer, a Câmara julga as contas em até 180 dias (§ 4º, Emenda 11).",
+      "aula": {
+        "titulo": "Contas do Prefeito",
+        "texto": "Quem **julga** as contas do Prefeito é a Câmara. O Tribunal de Contas só dá um **parecer**, que pesa muito: para derrubá-lo, é preciso quórum alto.",
+        "exemplos": [
+          "Tribunal de Contas: auxilia a Câmara no controle externo."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 69, § 3º"
+    },
+    {
+      "enunciado": "Segundo a Lei Orgânica do Município de Palmital, em caso de impedimento do Prefeito e do Vice-Prefeito, ou vacância dos respectivos cargos, será chamado ao exercício da chefia do Poder Executivo o Presidente da Câmara Municipal. A recusa do Presidente em assumir o cargo de Prefeito implica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "crime de responsabilidade, julgado pelo Tribunal de Justiça."
+        },
+        {
+          "letra": "B",
+          "texto": "a convocação automática do Juiz de Direito da comarca."
+        },
+        {
+          "letra": "C",
+          "texto": "a perda do cargo que exerce na Mesa."
+        },
+        {
+          "letra": "D",
+          "texto": "a perda do mandato de Vereador."
+        },
+        {
+          "letra": "E",
+          "texto": "nenhuma consequência, por se tratar de faculdade."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O parágrafo único do art. 78 diz que a recusa do Presidente em assumir o cargo de Prefeito implica a perda do cargo que ele exerce na Mesa. Não há perda do mandato de Vereador.",
+      "aula": {
+        "titulo": "Linha de substituição",
+        "texto": "Na falta do Prefeito, assume o Vice; na falta dos dois, o **Presidente da Câmara**. A lei cria uma consequência para quem se recusa a assumir.",
+        "exemplos": [
+          "Vacância dos dois cargos: nova eleição (art. 79)."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 78, parágrafo único"
+    },
+    {
+      "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, a formalização dos atos administrativos da competência do Prefeito far-se-á mediante PORTARIA quando se tratar de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "regulamentação de lei."
+        },
+        {
+          "letra": "B",
+          "texto": "abertura de créditos adicionais."
+        },
+        {
+          "letra": "C",
+          "texto": "declaração de utilidade pública para fins de desapropriação."
+        },
+        {
+          "letra": "D",
+          "texto": "criação de comissões e designação de seus membros."
+        },
+        {
+          "letra": "E",
+          "texto": "medidas executórias do plano diretor."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 88, II, prevê portaria para provimento e vacância de cargos, lotação, criação de comissões e designação de membros, grupos de trabalho, contratação temporária e sindicância. Regulamentação de lei, créditos adicionais, utilidade pública e medidas do plano diretor são feitos por decreto (art. 88, I).",
+      "aula": {
+        "titulo": "Decreto x portaria",
+        "texto": "O **decreto** é usado para atos gerais e de efeito externo. A **portaria** serve para atos internos e individuais, como os que tratam de servidores e comissões.",
+        "exemplos": [
+          "Nomear um servidor aprovado: portaria.",
+          "Regulamentar uma lei: decreto."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 88, I e II"
+    },
+    {
+      "enunciado": "Sobre os bens municipais, à luz da Lei Orgânica do Município de Palmital, assinale a alternativa CORRETA:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A aquisição de bem imóvel, a título oneroso, independe de autorização legislativa."
+        },
+        {
+          "letra": "B",
+          "texto": "A afetação e a desafetação de bens municipais podem ser feitas por portaria do Prefeito."
+        },
+        {
+          "letra": "C",
+          "texto": "O uso especial de bem patrimonial do Município por terceiros só pode ocorrer mediante concessão."
+        },
+        {
+          "letra": "D",
+          "texto": "Cabe à Câmara Municipal a administração de todos os bens municipais."
+        },
+        {
+          "letra": "E",
+          "texto": "Na alienação de bem imóvel exigir-se-ão avaliação prévia, autorização legislativa e licitação, dispensada esta nos casos de permuta e doação."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O § 3º do art. 179 exige avaliação prévia, autorização legislativa e licitação na alienação de imóvel, dispensada a licitação na permuta e na doação. A aquisição onerosa também depende de avaliação e autorização legislativa (§ 2º); o uso por terceiros pode ser por concessão, permissão ou autorização (§ 4º); a afetação e a desafetação dependem de lei (§ 5º); a administração dos bens cabe ao Executivo (art. 178, parágrafo único).",
+      "aula": {
+        "titulo": "Bens públicos",
+        "texto": "Bens públicos têm regras rígidas para entrar e sair do patrimônio: **avaliação, lei e licitação**. O uso por particulares depende de ato formal do Município.",
+        "exemplos": [
+          "Concessão, permissão e autorização: formas de uso por terceiros."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), arts. 178 e 179"
+    },
+    {
+      "enunciado": "Os concursos públicos para preenchimento de cargos, empregos ou funções na administração municipal de Palmital obedecerão, entre outros critérios previstos na Lei Orgânica, à realização posterior a ____ do encerramento das inscrições, as quais deverão estar abertas por, pelo menos, ____. Assinale a alternativa que preenche corretamente as lacunas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "trinta dias / vinte dias úteis"
+        },
+        {
+          "letra": "B",
+          "texto": "quinze dias / dez dias úteis"
+        },
+        {
+          "letra": "C",
+          "texto": "sessenta dias / trinta dias corridos"
+        },
+        {
+          "letra": "D",
+          "texto": "dez dias / cinco dias úteis"
+        },
+        {
+          "letra": "E",
+          "texto": "noventa dias / sessenta dias corridos"
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 169, I, exige a realização do concurso depois de trinta dias do encerramento das inscrições, que devem ficar abertas por, pelo menos, vinte dias úteis. A Emenda 12/2023 revogou o inciso IV (representante dos inscritos) e manteve o direito à revisão de prova (V).",
+      "aula": {
+        "titulo": "Regras de concurso",
+        "texto": "A Lei Orgânica garante **prazo** para o candidato se inscrever e se preparar, além de ampla divulgação e direito de pedir revisão da prova.",
+        "exemplos": [
+          "Concurso público é a regra para cargo efetivo (CF, art. 37, II)."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 169, I"
+    },
+    {
+      "enunciado": "Entre os direitos dos servidores públicos municipais previstos na Lei Orgânica do Município de Palmital está a licença especial de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "um mês por ano de efetivo exercício."
+        },
+        {
+          "letra": "B",
+          "texto": "dois meses por triênio, sem vencimentos."
+        },
+        {
+          "letra": "C",
+          "texto": "três meses por quinquênio de efetivo exercício, com vencimentos integrais."
+        },
+        {
+          "letra": "D",
+          "texto": "seis meses por decênio, sem vencimentos."
+        },
+        {
+          "letra": "E",
+          "texto": "um ano a cada dez anos, com metade dos vencimentos."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 171, XVIII, garante licença especial de três meses por quinquênio de efetivo exercício, com vencimentos integrais, admitida a conversão em espécie ou a contagem em dobro, caso o servidor não queira gozá-la. A Emenda 12/2023 não alterou esse inciso.",
+      "aula": {
+        "titulo": "Licença especial",
+        "texto": "Alguns municípios mantêm um prêmio por **assiduidade**: depois de um período de trabalho, o servidor ganha meses de licença remunerada.",
+        "exemplos": [
+          "Quinquênio = 5 anos.",
+          "Triênio = 3 anos; decênio = 10 anos."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 171, XVIII"
     }
   ]
 }

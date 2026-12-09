@@ -880,7 +880,7 @@
       "fonte": "Viaje Paraná (Governo do Paraná), página \"Palmital\", viajeparana.com/print/pdf/node/11698"
     },
     {
-      "enunciado": "A festa típica de Palmital, cujo cardápio principal se baseia no principal cultivo agrícola citado pelo portal de turismo estadual, é a:",
+      "enunciado": "Segundo o portal de turismo do Governo do Paraná, a festa típica de Palmital, um dos eventos mais importantes do calendário da cidade, é a:",
       "alternativas": [
         {
           "letra": "A",
@@ -904,7 +904,7 @@
         }
       ],
       "gabarito": "C",
-      "explicacao": "O Viaje Paraná descreve a Festa do Milho como a festa típica do município, com cardápio baseado no milho verde. O diagnóstico municipal de 2026 também cita a Festa do Milho como evento tradicional.",
+      "explicacao": "O Viaje Paraná descreve a Festa do Milho como a festa típica do município, com cardápio baseado no milho verde. O diagnóstico municipal de 2026 também cita a Festa do Milho como evento tradicional. Atenção: em valor da produção, a soja é a principal atividade agrícola do município (diagnóstico municipal, dados do IDR-Paraná).",
       "aula": {
         "titulo": "Festas ligadas à produção",
         "texto": "No interior, muitas festas celebram o **produto da terra**: a colheita vira motivo de encontro, comida típica e geração de renda. O nome da festa costuma ser o do produto.",
@@ -918,7 +918,7 @@
       "fonte": "Viaje Paraná (Governo do Paraná), página \"Palmital\", viajeparana.com/print/pdf/node/11698"
     },
     {
-      "enunciado": "Na gastronomia de Palmital, marcada pelas culinárias italiana e ucraniana, o portal Viaje Paraná cita o peroh, que é:",
+      "enunciado": "Na gastronomia de Palmital, marcada pelas culinárias italiana e ucraniana, o portal Viaje Paraná cita o perohê, que é:",
       "alternativas": [
         {
           "letra": "A",
@@ -942,7 +942,7 @@
         }
       ],
       "gabarito": "E",
-      "explicacao": "O Viaje Paraná descreve o peroh como \"espécie de pastel cozido\", ao lado de vinhos coloniais, bolos e cucas, e do sanduíche X-Pernil.",
+      "explicacao": "O Viaje Paraná descreve o perohê como \"espécie de pastel cozido\", ao lado de vinhos coloniais, bolos e cucas, e do sanduíche X-Pernil.",
       "aula": {
         "titulo": "Pratos de imigrantes",
         "texto": "Imigrantes trouxeram **receitas** que viraram marca das cidades. Da tradição ucraniana vem uma massa recheada cozida em água; da italiana, vinhos coloniais e cucas.",
@@ -1906,31 +1906,31 @@
       "fonte": "IBGE Cidades, Panorama de Palmital (PR), código 4117800 (API servicodados.ibge.gov.br)"
     },
     {
-      "enunciado": "Segundo dados do Censo 2022 compilados no diagnóstico municipal de 2026, a população de 60 anos ou mais de Palmital era de 2.242 pessoas, o que corresponde a cerca de:",
+      "enunciado": "Segundo o Censo Demográfico 2022 do IBGE, Palmital tinha 2.286 pessoas com 60 anos ou mais, numa população de 13.033 habitantes. Essa parcela corresponde a cerca de:",
       "alternativas": [
         {
           "letra": "A",
-          "texto": "5% da população."
+          "texto": "5,5% da população."
         },
         {
           "letra": "B",
-          "texto": "10% da população."
+          "texto": "10,5% da população."
         },
         {
           "letra": "C",
-          "texto": "17% da população."
+          "texto": "17,5% da população."
         },
         {
           "letra": "D",
-          "texto": "30% da população."
+          "texto": "30,5% da população."
         },
         {
           "letra": "E",
-          "texto": "45% da população."
+          "texto": "45,5% da população."
         }
       ],
       "gabarito": "C",
-      "explicacao": "O documento informa 2.242 pessoas com 60 anos ou mais, 17,20% da população de 13.033 habitantes, acima da média nacional citada (15,8%).",
+      "explicacao": "O SIDRA (tabela 9514, Censo 2022) soma 2.286 pessoas de 60 anos ou mais em Palmital: 2.286 ÷ 13.033 ≈ 17,5%. O diagnóstico municipal de 2026 cita 2.242 (17,2%), número que não confere com a tabela do IBGE.",
       "aula": {
         "titulo": "Envelhecimento da população",
         "texto": "Com menos nascimentos e mais gente vivendo mais, a fatia de **idosos** cresce. Em municípios que perdem jovens para cidades maiores, essa fatia cresce ainda mais rápido.",
@@ -1938,10 +1938,10 @@
           "2.000 em 10.000 pessoas são 20%.",
           "Em 2000, Palmital tinha mais crianças do que idosos; a diferença vem diminuindo."
         ],
-        "macete": "Faça a conta aproximada: 2.242 ÷ 13.033.",
+        "macete": "Faça a conta aproximada: 2.286 ÷ 13.033.",
         "atencao": null
       },
-      "fonte": "Prefeitura de Palmital, Diagnóstico do Programa Paraná Amigo da Pessoa Idosa (2026), seção 2.3, com dados do IDR-Paraná"
+      "fonte": "IBGE, SIDRA, tabela 9514 (Censo Demográfico 2022, população por idade), município 4117800"
     },
     {
       "enunciado": "A Lei Complementar nº 10/2023 de Palmital (Macrozoneamento) cita, entre os rios cujas margens formam áreas de preservação permanente no município:",
@@ -2284,6 +2284,381 @@
         "atencao": null
       },
       "fonte": "IBGE Cidades, Panorama de Palmital (PR), código 4117800 (API servicodados.ibge.gov.br)"
+    },
+    {
+      "enunciado": "Muitos municípios paranaenses têm uma data de aniversário que é feriado local, registrada no calendário de feriados das comarcas do Tribunal de Justiça do Paraná. Qual das alternativas abaixo se refere à data comemorada como aniversário do Município de Palmital?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "21 de janeiro."
+        },
+        {
+          "letra": "B",
+          "texto": "19 de março."
+        },
+        {
+          "letra": "C",
+          "texto": "25 de março."
+        },
+        {
+          "letra": "D",
+          "texto": "14 de novembro."
+        },
+        {
+          "letra": "E",
+          "texto": "15 de novembro."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O Decreto Judiciário nº 645/2024 do TJPR (feriados de 2025) lista \"dia 21 de janeiro: Palmital (Aniversário do Município)\". O diagnóstico municipal de 2026 da Prefeitura também cita 21 de janeiro. A lei de criação é de 25/01/1961 e a instalação foi em 15/11/1961; 19 e 25 de março são datas da chegada dos pioneiros (1929).",
+      "aula": {
+        "titulo": "Datas da história municipal",
+        "texto": "Uma cidade pode ter várias datas marcantes: chegada dos pioneiros, criação do distrito, **lei de criação** e **instalação** do município. O aniversário oficial é a data que o próprio município escolhe comemorar.",
+        "exemplos": [
+          "Lei de criação de Palmital: janeiro de 1961.",
+          "Instalação: novembro de 1961."
+        ],
+        "macete": null,
+        "atencao": "Data de aniversário, data da lei e data de instalação podem ser diferentes."
+      },
+      "fonte": "TJPR, Decreto Judiciário nº 645/2024 (calendário de feriados de 2025), art. 4º; Prefeitura de Palmital, Diagnóstico do Programa Paraná Amigo da Pessoa Idosa (2026), seção 2.1"
+    },
+    {
+      "enunciado": "A forte presença de descendentes de imigrantes ucranianos em Palmital aparece também no calendário local. Segundo o calendário de feriados das comarcas do Tribunal de Justiça do Paraná, é feriado local em Palmital, no dia 7 de janeiro, o(a):",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Dia de São José."
+        },
+        {
+          "letra": "B",
+          "texto": "Festa do Milho."
+        },
+        {
+          "letra": "C",
+          "texto": "Aniversário do Município."
+        },
+        {
+          "letra": "D",
+          "texto": "Dia da Padroeira do Município."
+        },
+        {
+          "letra": "E",
+          "texto": "Natal Ucraniano."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O Decreto Judiciário nº 645/2024 do TJPR lista \"dia 7: Palmital (Natal Ucraniano Ortodoxo)\". Comunidades ucranianas de rito bizantino celebram o Natal pelo calendário juliano, em 7 de janeiro.",
+      "aula": {
+        "titulo": "Calendário ucraniano",
+        "texto": "Parte das igrejas de tradição ucraniana segue o **calendário juliano**, 13 dias atrás do calendário civil. Por isso algumas datas religiosas dessas comunidades não coincidem com as do calendário civil.",
+        "exemplos": [
+          "Prudentópolis (PR) concentra a maior comunidade ucraniana do Brasil."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "TJPR, Decreto Judiciário nº 645/2024 (calendário de feriados de 2025), art. 4º"
+    },
+    {
+      "enunciado": "O turismo religioso de Palmital inclui a caminhada à gruta de Bom Jesus. No calendário de feriados locais divulgado pelo Tribunal de Justiça do Paraná, o dia 6 de agosto aparece, para Palmital, como:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Dia do Colono e do Motorista."
+        },
+        {
+          "letra": "B",
+          "texto": "Dia de São Bom Jesus, da comunidade ucraniana."
+        },
+        {
+          "letra": "C",
+          "texto": "Data de instalação do Município."
+        },
+        {
+          "letra": "D",
+          "texto": "Dia de São José."
+        },
+        {
+          "letra": "E",
+          "texto": "Dia da Emancipação Política do Paraná."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O Decreto Judiciário nº 645/2024 do TJPR lista, em 6 de agosto, \"Palmital (Dia de São Bom Jesus - Comunidade Ucraniana)\". O Viaje Paraná destaca a igreja ucraniana e a caminhada à gruta de Bom Jesus.",
+      "aula": {
+        "titulo": "Festas religiosas",
+        "texto": "Em 6 de agosto as igrejas cristãs celebram a **Transfiguração do Senhor**, festa ligada ao Bom Jesus em várias cidades do Sul.",
+        "exemplos": [
+          "A devoção ao Bom Jesus é forte em várias cidades do Sul do Brasil."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "TJPR, Decreto Judiciário nº 645/2024 (calendário de feriados de 2025), art. 4º; Viaje Paraná (Governo do Paraná), página \"Palmital\", viajeparana.com/print/pdf/node/11698"
+    },
+    {
+      "enunciado": "A hidrografia é um componente importante da geografia de Palmital. Segundo o Instituto Água e Terra (IAT), qual dos rios abaixo, principal curso d'água de uma das bacias hidrográficas do estado, banha o território de Palmital?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Rio Tibagi."
+        },
+        {
+          "letra": "B",
+          "texto": "Rio Paranapanema."
+        },
+        {
+          "letra": "C",
+          "texto": "Rio Itararé."
+        },
+        {
+          "letra": "D",
+          "texto": "Rio Piquiri."
+        },
+        {
+          "letra": "E",
+          "texto": "Rio Ribeira."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O plano da bacia do Piquiri, do IAT, informa que o rio Piquiri banha total ou parcialmente municípios como Guarapuava, Campina do Simão, Goioxim, Santa Maria do Oeste, Marquinho, Palmital e Laranjal. A LC 10/2023 de Palmital também cita os rios Piquiri e Cantu (afluente do Piquiri).",
+      "aula": {
+        "titulo": "Bacias do Paraná",
+        "texto": "O Paraná tem 16 bacias hidrográficas. No Centro-Oeste do estado, o **Piquiri** corre para o oeste até o rio Paraná.",
+        "exemplos": [
+          "O Tibagi e o Paranapanema ficam no Norte e no Norte Pioneiro.",
+          "O Ribeira fica no Vale do Ribeira, a leste."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "IAT, Plano das Bacias do Piquiri e Paraná 2, caracterização da bacia; LC 10/2023 (Macrozoneamento) de Palmital, art. 7º"
+    },
+    {
+      "enunciado": "Pela pesquisa Regiões de Influência das Cidades (REGIC 2018), do IBGE, Palmital, classificado como Centro Local, tem como vinculação imediata uma cidade classificada como Centro Sub-Regional A. Qual das alternativas abaixo se refere a essa cidade?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Guarapuava."
+        },
+        {
+          "letra": "B",
+          "texto": "Curitiba."
+        },
+        {
+          "letra": "C",
+          "texto": "Cascavel."
+        },
+        {
+          "letra": "D",
+          "texto": "Maringá."
+        },
+        {
+          "letra": "E",
+          "texto": "Ponta Grossa."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A tabela de municípios do REGIC 2018 registra Palmital como \"Centro Local (5)\" na região de influência de \"Guarapuava (PR) - Centro Sub-Regional A (3A)\". Guarapuava também é a sede da Região Geográfica Intermediária de Palmital.",
+      "aula": {
+        "titulo": "Rede urbana",
+        "texto": "O REGIC mostra **para onde** a população vai buscar comércio, saúde e serviços. Cidades pequenas dependem de um centro maior próximo.",
+        "exemplos": [
+          "Centro Local é o último nível da hierarquia."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "IBGE, REGIC 2018, tabela REGIC2018_Municipios_Hierarquia_e_regiao (geoftp.ibge.gov.br)"
+    },
+    {
+      "enunciado": "Sobre a localização de Palmital nas divisões regionais do IBGE, analise as assertivas:\nI - Na divisão antiga, integrava a Microrregião de Pitanga.\nII - Na divisão de 2017, integra a Região Geográfica Imediata de Pitanga.\nIII - Na divisão de 2017, integra a Região Geográfica Intermediária de Guarapuava.\nIV - Na divisão antiga, integrava a Mesorregião Oeste Paranaense.\nAssinale a alternativa correta:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Apenas I e IV."
+        },
+        {
+          "letra": "B",
+          "texto": "Apenas II e IV."
+        },
+        {
+          "letra": "C",
+          "texto": "Apenas I."
+        },
+        {
+          "letra": "D",
+          "texto": "Apenas III e IV."
+        },
+        {
+          "letra": "E",
+          "texto": "Apenas I, II e III."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "A API de localidades do IBGE registra Palmital na Microrregião de Pitanga, na Mesorregião Centro-Sul Paranaense, na Região Imediata de Pitanga e na Região Intermediária de Guarapuava. A assertiva IV está errada.",
+      "aula": {
+        "titulo": "Regiões do IBGE",
+        "texto": "O IBGE trocou em 2017 as **meso e microrregiões** pelas **regiões intermediárias e imediatas**. As duas divisões ainda aparecem em provas.",
+        "exemplos": [
+          "Antiga: mesorregião e microrregião.",
+          "Nova: região intermediária e imediata."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "IBGE, API de Localidades (servicodados.ibge.gov.br/api/v1/localidades), município 4117800"
+    },
+    {
+      "enunciado": "Sobre a formação administrativa de Palmital registrada pelo IBGE, analise:\nI - O distrito de Palmital foi criado em 1951, subordinado ao município de Pitanga.\nII - O município foi instalado em 15 de novembro de 1961.\nIII - O distrito de Altamira foi desmembrado de Palmital em 1991, com o nome de Altamira do Paraná.\nIV - O distrito de Laranjal foi criado em 1967 e anexado ao município de Palmital.\nEstá correto o que se afirma em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I e II, apenas."
+        },
+        {
+          "letra": "B",
+          "texto": "I, II e IV, apenas."
+        },
+        {
+          "letra": "C",
+          "texto": "II e III, apenas."
+        },
+        {
+          "letra": "D",
+          "texto": "III e IV, apenas."
+        },
+        {
+          "letra": "E",
+          "texto": "I, II, III e IV."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O IBGE registra a criação do distrito em 1951 (Lei 790), a instalação do município em 15/11/1961 e a criação do distrito de Laranjal pela Lei 5.492, de 31/01/1967. Altamira do Paraná foi desmembrado em 1982 (Lei 7.571); 1991 é o ano da emancipação de Laranjal.",
+      "aula": {
+        "titulo": "Linha do tempo",
+        "texto": "Monte a sequência: **1929** pioneiros, **1951** distrito, **1961** município, **1963** distrito de Altamira, **1967** distrito de Laranjal, **1982** e **1991** emancipações.",
+        "exemplos": [
+          "Emancipação: o distrito vira um município novo."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "IBGE, Biblioteca: Histórico e Formação Administrativa de Palmital (PR), biblioteca.ibge.gov.br/visualizacao/dtb/parana/palmital.pdf"
+    },
+    {
+      "enunciado": "Considerando as informações do portal de turismo do Governo do Paraná sobre Palmital, marque V para verdadeiro e F para falso:\n( ) A Festa do Milho é a festa típica do município.\n( ) O Femuspa é uma feira de máquinas agrícolas.\n( ) A caça é proibida em todas as épocas do ano, e a pesca é regulamentada.\n( ) A gastronomia local é marcada pelas culinárias alemã e japonesa.\nAssinale a sequência correta:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "F, V, F, V."
+        },
+        {
+          "letra": "B",
+          "texto": "V, V, F, F."
+        },
+        {
+          "letra": "C",
+          "texto": "F, F, V, V."
+        },
+        {
+          "letra": "D",
+          "texto": "V, F, V, F."
+        },
+        {
+          "letra": "E",
+          "texto": "V, V, V, F."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O Viaje Paraná apresenta a Festa do Milho como festa típica (V); o Femuspa é o Festival de Música Sertaneja de Palmital (F); a caça é proibida em todas as épocas e a pesca é regulamentada (V); a gastronomia é marcada pelas culinárias italiana e ucraniana (F).",
+      "aula": {
+        "titulo": "Cultura local",
+        "texto": "A cultura de Palmital mistura **tradições de imigrantes** (italianos e ucranianos) com festas ligadas à roça e à música sertaneja.",
+        "exemplos": [
+          "Perohê: espécie de pastel cozido.",
+          "Grupo folclórico ucraniano Zirka."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Viaje Paraná (Governo do Paraná), página \"Palmital\", viajeparana.com/print/pdf/node/11698"
+    },
+    {
+      "enunciado": "No calendário de feriados locais das comarcas do Tribunal de Justiça do Paraná, o dia 8 de dezembro aparece, para Palmital, como Dia da Padroeira do Município. Nessa data, a Igreja Católica celebra a solenidade de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Imaculada Conceição de Nossa Senhora."
+        },
+        {
+          "letra": "B",
+          "texto": "Nossa Senhora Aparecida."
+        },
+        {
+          "letra": "C",
+          "texto": "São José."
+        },
+        {
+          "letra": "D",
+          "texto": "Corpus Christi."
+        },
+        {
+          "letra": "E",
+          "texto": "Nossa Senhora dos Navegantes."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O Decreto Judiciário nº 645/2024 do TJPR lista Palmital entre os municípios com \"Dia da Padroeira do Município\" em 8 de dezembro, data da solenidade da Imaculada Conceição. Nossa Senhora Aparecida é em 12 de outubro; São José, em 19 de março; Navegantes, em 2 de fevereiro; Corpus Christi é móvel.",
+      "aula": {
+        "titulo": "Padroeiros e feriados",
+        "texto": "Cada município pode ter feriado religioso local, em geral o dia do **padroeiro**. As datas do calendário católico ajudam a identificar o santo.",
+        "exemplos": [
+          "12 de outubro: Nossa Senhora Aparecida.",
+          "19 de março: São José."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "TJPR, Decreto Judiciário nº 645/2024 (calendário de feriados de 2025), art. 4º"
+    },
+    {
+      "enunciado": "Segundo o portal de turismo do Governo do Paraná, a família de Maximiliano Vicentin foi a primeira a romper as matas virgens da região de Palmital, vinda de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Guarapuava."
+        },
+        {
+          "letra": "B",
+          "texto": "Curitiba."
+        },
+        {
+          "letra": "C",
+          "texto": "Pitanga."
+        },
+        {
+          "letra": "D",
+          "texto": "Ponta Grossa."
+        },
+        {
+          "letra": "E",
+          "texto": "Santa Maria do Oeste."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O Viaje Paraná registra que a família de Maximiliano Vicentin veio de Santa Maria do Oeste e virou nome da primeira rua da cidade. O histórico do IBGE também diz que o grupo pioneiro entrou \"por Santa Maria\".",
+      "aula": {
+        "titulo": "Os pioneiros",
+        "texto": "A ocupação do Centro-Oeste do Paraná seguiu as **picadas** abertas por famílias que vinham de áreas vizinhas, em busca de terra para plantar e criar animais.",
+        "exemplos": [
+          "Santa Maria do Oeste hoje faz divisa com Palmital."
+        ],
+        "macete": null,
+        "atencao": null
+      },
+      "fonte": "Viaje Paraná (Governo do Paraná), página \"Palmital\", viajeparana.com/print/pdf/node/11698; IBGE, Biblioteca: Histórico e Formação Administrativa de Palmital (PR), biblioteca.ibge.gov.br/visualizacao/dtb/parana/palmital.pdf"
     }
   ]
 }
