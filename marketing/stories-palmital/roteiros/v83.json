@@ -1,0 +1,39 @@
+{
+  "voz": "Pxxu743NJcLUqO1QxfD6",
+  "nomeVoz": "Isabela",
+  "modelo": "eleven_v4",
+  "semente": 1081,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Douglas 1: Eu também posso",
+  "dia": "parceria-douglas",
+  "falas": {
+    "gancho": [
+      "Saiu o concurso da Prefeitura de Palmital, e você pensou: isso não é pra mim. Eu nem sei por onde começar."
+    ],
+    "meio": [
+      "Mas ninguém começa sabendo. O segredo é dar um passo de cada vez."
+    ],
+    "app": [
+      "No Fuse Aprova, você escolhe o seu cargo e o app mostra o caminho: lições curtas, questões da banca e explicação quando você erra."
+    ],
+    "oferta": [
+      "É um curso preparatório completo, no celular. Até vinte e um de dezembro, sai por cento e noventa e sete reais, em até seis vezes."
+    ],
+    "fecho": [
+      "Você também pode. Acesse Fuse Aprova ponto com ponto bê érre."
+    ]
+  },
+  "sementes": {
+    "fecho:1": 2027
+  }
+}

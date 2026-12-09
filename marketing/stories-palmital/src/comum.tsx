@@ -206,8 +206,9 @@ export const SeloBatida: React.FC<{
 };
 
 /** Botão de ação + selo "Link na bio", centrados na altura y. */
-export const AcaoBio: React.FC<{ em: number; y: number; texto: string; corBio?: string; fundo?: string; sombra?: string }> = ({
+export const AcaoBio: React.FC<{ em: number; y: number; texto: string; corBio?: string; fundo?: string; sombra?: string; semBio?: boolean }> = ({
   em,
+  semBio,
   y,
   texto,
   corBio = cor.roxoSombra,
@@ -226,7 +227,7 @@ export const AcaoBio: React.FC<{ em: number; y: number; texto: string; corBio?: 
             {texto}
           </Botao3D>
         </Entra>
-        <Entra atraso={em + 10}>
+        {semBio ? null : <Entra atraso={em + 10}>
           <div
             style={{
               display: 'flex',
@@ -250,7 +251,7 @@ export const AcaoBio: React.FC<{ em: number; y: number; texto: string; corBio?: 
             </svg>
             Link na bio
           </div>
-        </Entra>
+        </Entra>}
       </div>
     </Em>
   );

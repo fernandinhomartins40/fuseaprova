@@ -284,11 +284,11 @@ export const OHoje: React.FC<PropsBase & { preco: Preco; palavra?: string; pilul
 };
 
 /* Fecho padrão: logo, frase do preparatório e o botão do link na bio ---------------- */
-export const FPadrao: React.FC<PropsCena & { manchete: string; acao: string; paleta?: keyof typeof cores }> = ({ falas, duracao, manchete, acao, paleta = 'coral' }) => {
+export const FPadrao: React.FC<PropsCena & { manchete: string; acao: string; paleta?: keyof typeof cores; semBio?: boolean }> = ({ falas, duracao, manchete, acao, paleta = 'coral', semBio }) => {
   const [a] = falas;
   return (
     <FundoVivo paleta={cores[paleta]} duracao={duracao}>
-      <FechoPalmital manchete={manchete} em={a.ini} len={a.fim - a.ini} acao={acao} />
+      <FechoPalmital manchete={manchete} em={a.ini} len={a.fim - a.ini} acao={acao} semBio={semBio} />
     </FundoVivo>
   );
 };

@@ -23,7 +23,7 @@ export const CENAS: Record<string, C> = {
   sentir: (p) => <MEscada {...p} pal={P.noite} titulo="Eu também / *posso.*" degraus={['Não sei\npor onde\ncomeçar', 'Escolhi\nmeu cargo', 'Estudo\ntodo dia']} topo={'Prova\nde Palmital'} />,
   preco: (p) => <ORecibo {...p} pal={P.marinho} titulo="Quanto / *custa.*" preco={P197} itens={['Trilha do seu cargo', '+10 mil questões', 'Simulados', 'Videoaulas']} pilula="Depois de 21/12: R$ 297" />,
   gravar: (p) => <MChecklist {...p} pal={P.grafite} titulo="Como / *gravar a tela.*" painel="Gravação" tarefas={['Celular na vertical', 'Não perturbe ligado', 'Escolha um cargo', 'Erre uma questão', 'Abra o simulado']} />,
-  fecho: (p) => <FPadrao {...p} manchete="Bora juntos, / *Douglas!*" acao="fuseaprova.com.br" paleta="coral" />,
+  fecho: (p) => <FPadrao {...p} manchete="Bora juntos, / *Douglas!*" acao="fuseaprova.com.br" semBio paleta="coral" />,
 };
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
