@@ -547,12 +547,40 @@ export const cupons = pgTable('cupons', {
   valor: integer('valor').notNull(),
   validoAte: ts('valido_ate'),
   limiteUsos: integer('limite_usos'),
+  /** Antes disso o cupom ainda não vale. null = desde já. */
+  validoDe: ts('valido_de'),
+  /** Formas de pagamento em que o cupom vale. O cupom no cartão libera o cartão mesmo fora da campanha. */
+  valePix: boolean('vale_pix').notNull().default(true),
+  valeCartao: boolean('vale_cartao').notNull().default(true),
+  /** Desconto próprio no cartão (mesmo tipo do `valor`); null = o mesmo do Pix. */
+  valorCartao: integer('valor_cartao'),
+  /** Cada aluno paga com ele no máximo uma vez. */
+  umPorAluno: boolean('um_por_aluno').notNull().default(false),
+  /** Só estes e-mails (minúsculos) podem usar; null = qualquer aluno. */
+  emails: text('emails').array(),
   /** Só para este concurso; null = qualquer um. */
   concursoId: uuid('concurso_id').references(() => concursos.id, { onDelete: 'cascade' }),
   ativo: boolean('ativo').notNull().default(true),
   criadoPor: uuid('criado_por').references(() => usuarios.id, { onDelete: 'set null' }),
   criadoEm: criadoEm(),
   atualizadoEm: atualizadoEm(),
+});
+
+/** Chaves do MCP (/api/mcp): a IA age como o superadmin que criou a chave, só nos grupos permitidos. */
+export const chavesIa = pgTable('chaves_ia', {
+  id: id(),
+  nome: text('nome').notNull(),
+  /** Início da chave, para reconhecer no painel (a chave inteira só aparece ao criar). */
+  prefixo: text('prefixo').notNull(),
+  /** sha256 da chave. */
+  hash: text('hash').notNull().unique(),
+  permissoes: text('permissoes').array().notNull(),
+  criadoPor: uuid('criado_por')
+    .notNull()
+    .references(() => usuarios.id, { onDelete: 'cascade' }),
+  criadoEm: criadoEm(),
+  ultimoUsoEm: ts('ultimo_uso_em'),
+  revogadaEm: ts('revogada_em'),
 });
 
 export const pedidos = pgTable(

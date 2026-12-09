@@ -629,3 +629,11 @@ Colunas novas em `simulados`: `modo`, `situacao` (corrigido, nao_concluido ou de
 - **Tela:** o nó à frente fica com a cor lavada, mas troca o cadeado pelo play ("Lição, liberada").
 - **Por quê:** o dono acha que a trilha bloqueada desestimula. A ordem das unidades não mudou: Específicos (60% da prova) continuam depois de Português.
 - **Código:** `estadoDaTrilha(..., livre)` em `packages/shared/src/licao.ts`; `calcularTrilha` passa `u.acesso`.
+
+## D56. Cupons com regras e MCP para a IA gerenciar o app (09/12/2026, pedido do dono)
+- **Cupom:** geral ou só para os e-mails listados; uso único por aluno ou reutilizável; período de/até; vale no Pix, no cartão ou nos dois, com desconto próprio no cartão. O cupom que vale no cartão libera o cartão mesmo depois de 21/12. Apostilas não aceitam cupom.
+- **Link:** `/pagamento?cupom=CODIGO` aplica sozinho; o aluno de um cupom nominal recebe o cupom aplicado ao abrir o pagamento.
+- **MCP:** `POST /api/mcp` (HTTP, JSON-RPC sem estado). Cada ferramenta é uma rota do painel, chamada por dentro com as mesmas validações e guardas. Chave `fap_ia_…` criada em /super/ia (guardamos só o hash), com atalhos para VS Code, Cursor e Claude Code.
+- **Permissões:** leitura sempre; grupos cupons, alunos, comunicação, preços, conteúdo e configurações. Nunca pela IA: estorno, exportar/anonimizar aluno, papéis, equipe, 2FA, uploads e as próprias chaves. Rota nova que muda algo fica bloqueada até entrar num grupo.
+- **Segurança:** a chave age como o superadmin que a criou, que precisa continuar superadmin e com 2FA. Toda escrita fica na Auditoria com o nome da chave. Revogar corta na hora.
+- **Código:** `packages/shared/src/api/ia.ts`, `apps/api/src/http/mcp.ts`, `apps/api/src/servicos/chavesIa.ts`, `apps/web/src/super/telas/Ia.tsx`.

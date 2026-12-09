@@ -74,6 +74,7 @@ export const MENU: GrupoMenu[] = [
     grupo: 'Sistema',
     itens: [
       { para: 'sistema', rotulo: 'Sistema', icone: 'sistema' },
+      { para: 'ia', rotulo: 'IA (MCP)', icone: 'sistema' },
       { para: 'auditoria', rotulo: 'Auditoria', icone: 'auditoria' },
     ],
   },
@@ -108,6 +109,7 @@ const NAV_CELULAR: Record<'superadmin' | 'admin', NavCelular> = {
           { para: 'sorteio', rotulo: 'Sorteio', icone: 'comunicacao' },
           { para: 'webhooks', rotulo: 'Webhooks', icone: 'webhooks' },
           { para: 'sistema', rotulo: 'Sistema', icone: 'sistema' },
+          { para: 'ia', rotulo: 'IA (MCP)', icone: 'sistema' },
           { para: 'auditoria', rotulo: 'Auditoria', icone: 'auditoria' },
         ],
       },

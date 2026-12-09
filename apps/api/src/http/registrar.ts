@@ -7,6 +7,7 @@ import { timingSafeEqual } from 'node:crypto';
 import type { FastifyInstance, FastifyReply, FastifyRequest } from 'fastify';
 import type { z } from 'zod';
 import {
+  grupoDaRotaIa,
   NOME_HEADER_WEBHOOK_ASAAS,
   PREFIXO_API,
   ROTAS,
@@ -189,6 +190,13 @@ export function criarRegistrador(
             await limitar(`${limite.balde}:${quem}`, limite.max, limite.janelaMs);
           }
           exigirGuarda(def, req, deps);
+          const chave = req.usuario?.chaveIa;
+          if (chave) {
+            const grupo = grupoDaRotaIa(nome, def);
+            if (!grupo || (grupo !== 'leitura' && !chave.permissoes.includes(grupo))) {
+              throw falha('proibido', grupo ? `Esta chave da IA não tem a permissão "${grupo}".` : 'Esta operação não é feita pela IA. Use o painel.');
+            }
+          }
           await exigirForaDeManutencao(def, deps);
           const ctx = {
             req,

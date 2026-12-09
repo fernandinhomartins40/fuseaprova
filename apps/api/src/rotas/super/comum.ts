@@ -26,7 +26,7 @@ export const colunasPedido = (() => {
 
 export interface CtxAuditoria {
   deps: Deps;
-  usuario: { id: string };
+  usuario: { id: string; chaveIa?: { nome: string } | undefined };
   req: FastifyRequest;
   agora: Date;
 }
@@ -40,7 +40,9 @@ export function auditarSuper(
   db: Db = ctx.deps.db,
 ): Promise<void> {
   const { detalhes, ...resto } = extra;
-  return auditar(db, ctx.usuario.id, acao, alvo, detalhes ?? null, ctx.agora, { ip: ctx.req.ip, ...resto });
+  const ia = ctx.usuario.chaveIa;
+  const marcados = ia ? { ...detalhes, viaIa: ia.nome } : (detalhes ?? null);
+  return auditar(db, ctx.usuario.id, acao, alvo, marcados, ctx.agora, { ip: ctx.req.ip, ...resto });
 }
 
 /** Período [de, ate] em dias de São Paulo. Padrão: os últimos 30 dias. Máximo de 2 anos. */

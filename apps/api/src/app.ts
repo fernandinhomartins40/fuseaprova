@@ -57,6 +57,8 @@ import { rotasSocial } from './rotas/social.js';
 import { rotasSuper } from './rotas/super/index.js';
 import { registrarDownload } from './servicos/apostilas.js';
 import { carregarSessao } from './servicos/sessoes.js';
+import { carregarChaveIa } from './servicos/chavesIa.js';
+import { registrarMcp } from './http/mcp.js';
 
 declare module 'fastify' {
   interface FastifyRequest {
@@ -187,7 +189,19 @@ export async function criarApp(opcoes: OpcoesApp): Promise<FastifyInstance> {
   // S-09: banco fora do ar responde 503 banco_indisponivel, não um 500 genérico.
   app.addHook('onRequest', async (req, reply) => {
     const token = req.cookies[NOME_COOKIE_SESSAO];
-    if (!token) return;
+    if (!token) {
+      // MCP: a IA manda a chave no Authorization, sem cookie (o registrador confere o grupo da rota).
+      const auth = req.headers.authorization;
+      if (auth?.startsWith('Bearer ')) {
+        try {
+          req.usuario = await carregarChaveIa(deps.db, auth.slice(7).trim(), deps.relogio.agora());
+        } catch (e) {
+          if (ehErroDeBanco(e)) throw new ErroHttp('banco_indisponivel');
+          throw e;
+        }
+      }
+      return;
+    }
     const segundoPlano = req.headers[HEADER_SEGUNDO_PLANO] === '1';
     let s;
     try {
@@ -361,6 +375,7 @@ export async function criarApp(opcoes: OpcoesApp): Promise<FastifyInstance> {
   rotasAdminGestao(r);
   rotasSuper(r);
   conferirRegistro(r.registradas);
+  registrarMcp(app, deps);
 
   app.addHook('onClose', async () => {
     await deps.aguardarTarefas();

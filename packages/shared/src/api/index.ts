@@ -19,5 +19,6 @@ export * from './precos.js';
 export * from './lembretes.js';
 export * from './edital.js';
 export * from './redacao.js';
+export * from './ia.js';
 export * from './rotas.js';
 export * from './zod-ptbr.js';

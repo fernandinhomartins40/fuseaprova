@@ -3,7 +3,7 @@
  * O Asaas não guarda preço: cada Pix é criado com o valor calculado no servidor. Ao salvar, os
  * Pix pendentes com o valor antigo são cancelados no Asaas (`sincronizarPixPendentes`).
  */
-import { and, asc, count, eq, ne } from 'drizzle-orm';
+import { and, asc, count, desc, eq, inArray, ne } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import type { CupomItem, CupomSalvarEntrada, PrecosResposta } from '@fuse/shared/api';
 import type { Config } from '../../config.js';
@@ -33,7 +33,7 @@ async function respostaPrecos(db: Db, config: Config): Promise<PrecosResposta> {
   };
 }
 
-async function itensCupons(db: Db, agora: Date, onde?: ReturnType<typeof eq>): Promise<CupomItem[]> {
+async function itensCupons(db: Db, appUrl: string, agora: Date, onde?: ReturnType<typeof eq>): Promise<CupomItem[]> {
   const linhas = await db
     .select({ c: cupons, concursoNome: concursos.nome })
     .from(cupons)
@@ -41,17 +41,44 @@ async function itensCupons(db: Db, agora: Date, onde?: ReturnType<typeof eq>): P
     .where(onde)
     .orderBy(asc(cupons.criadoEm));
   const usos = await usosDosCupons(db, linhas.map((l) => l.c.id), agora);
+  const pagos = linhas.length
+    ? await db
+        .select({
+          cupomId: pedidos.cupomId,
+          usuarioId: usuarios.id,
+          nome: usuarios.nome,
+          email: usuarios.email,
+          pagoEm: pedidos.pagoEm,
+          valorCentavos: pedidos.valorCentavos,
+          parcelas: pedidos.parcelas,
+        })
+        .from(pedidos)
+        .innerJoin(usuarios, eq(usuarios.id, pedidos.usuarioId))
+        .where(and(inArray(pedidos.cupomId, linhas.map((l) => l.c.id)), eq(pedidos.status, 'pago')))
+        .orderBy(desc(pedidos.pagoEm))
+    : [];
   return linhas.map(({ c, concursoNome }) => ({
     id: c.id,
     codigo: c.codigo,
     descricao: c.descricao,
     tipo: c.tipo,
     valor: c.valor,
+    validoDe: isoOuNull(c.validoDe),
     validoAte: isoOuNull(c.validoAte),
     limiteUsos: c.limiteUsos,
+    umPorAluno: c.umPorAluno,
+    valePix: c.valePix,
+    valeCartao: c.valeCartao,
+    valorCartao: c.valorCartao,
+    emails: c.emails,
     concursoId: c.concursoId,
     concursoNome: concursoNome ?? null,
     ativo: c.ativo,
+    usadoPor: pagos
+      .filter((p) => p.cupomId === c.id && p.pagoEm)
+      .slice(0, 100)
+      .map((p) => ({ usuarioId: p.usuarioId, nome: p.nome, email: p.email, pagoEm: iso(p.pagoEm!), valorCentavos: p.valorCentavos, cartao: p.parcelas !== null })),
+    link: `${appUrl}/pagamento?cupom=${encodeURIComponent(c.codigo)}`,
     usos: usos.get(c.id)?.usos ?? 0,
     pendentes: usos.get(c.id)?.pendentes ?? 0,
     reservados: usos.get(c.id)?.reservados ?? 0,
@@ -60,8 +87,8 @@ async function itensCupons(db: Db, agora: Date, onde?: ReturnType<typeof eq>): P
   }));
 }
 
-async function cupomItem(db: Db, id: string, agora: Date): Promise<CupomItem> {
-  const [item] = await itensCupons(db, agora, eq(cupons.id, id));
+async function cupomItem(db: Db, appUrl: string, id: string, agora: Date): Promise<CupomItem> {
+  const [item] = await itensCupons(db, appUrl, agora, eq(cupons.id, id));
   if (!item) throw falha('nao_encontrado', 'Cupom não encontrado.');
   return item;
 }
@@ -73,8 +100,14 @@ function dadosCupom(c: Omit<CupomSalvarEntrada, 'motivo' | 'confirmacao'> & { co
     descricao: c.descricao ?? '',
     tipo: c.tipo,
     valor: c.valor,
+    validoDe: c.validoDe ? new Date(c.validoDe) : null,
     validoAte: c.validoAte ? new Date(c.validoAte) : null,
     limiteUsos: c.limiteUsos,
+    umPorAluno: c.umPorAluno ?? false,
+    valePix: c.valePix ?? true,
+    valeCartao: c.valeCartao ?? true,
+    valorCartao: c.valorCartao ?? null,
+    emails: c.emails?.length ? [...new Set(c.emails)] : null,
     concursoId: c.concursoId,
     ativo: c.ativo,
   };
@@ -95,7 +128,21 @@ async function concursoExiste(db: Db, id: string | null): Promise<void> {
 }
 
 function resumoCupom(c: Cupom) {
-  return { codigo: c.codigo, tipo: c.tipo, valor: c.valor, validoAte: isoOuNull(c.validoAte), limiteUsos: c.limiteUsos, concursoId: c.concursoId, ativo: c.ativo };
+  return {
+    codigo: c.codigo,
+    tipo: c.tipo,
+    valor: c.valor,
+    valorCartao: c.valorCartao,
+    valePix: c.valePix,
+    valeCartao: c.valeCartao,
+    validoDe: isoOuNull(c.validoDe),
+    validoAte: isoOuNull(c.validoAte),
+    limiteUsos: c.limiteUsos,
+    umPorAluno: c.umPorAluno,
+    emails: c.emails?.length ?? null,
+    concursoId: c.concursoId,
+    ativo: c.ativo,
+  };
 }
 
 export function rotasSuperPrecos(r: Registrador): void {
@@ -117,7 +164,7 @@ export function rotasSuperPrecos(r: Registrador): void {
     return { ...(await respostaPrecos(deps.db, deps.config)), cobrancasCanceladas };
   });
 
-  r.rota('superCupons', async ({ deps, agora }) => ({ itens: await itensCupons(deps.db, agora) }));
+  r.rota('superCupons', async ({ deps, agora }) => ({ itens: await itensCupons(deps.db, deps.config.appUrl, agora) }));
 
   r.rota('superCupomCriar', async (ctx) => {
     const { deps, corpo, usuario, agora } = ctx;
@@ -131,7 +178,7 @@ export function rotasSuperPrecos(r: Registrador): void {
       .values({ ...dadosCupom(dados), criadoPor: usuario.id, criadoEm: agora, atualizadoEm: agora })
       .returning();
     await auditarSuper(ctx, 'cupom.criar', `cupom:${novo!.id}`, { motivo, depois: resumoCupom(novo!) });
-    return { cupom: await cupomItem(deps.db, novo!.id, agora), cobrancasCanceladas: 0 };
+    return { cupom: await cupomItem(deps.db, deps.config.appUrl, novo!.id, agora), cobrancasCanceladas: 0 };
   });
 
   r.rota('superCupomAtualizar', async (ctx) => {
@@ -155,6 +202,6 @@ export function rotasSuperPrecos(r: Registrador): void {
       depois: resumoCupom(depois!),
       detalhes: { cobrancasCanceladas },
     });
-    return { cupom: await cupomItem(deps.db, antes.id, agora), cobrancasCanceladas };
+    return { cupom: await cupomItem(deps.db, deps.config.appUrl, antes.id, agora), cobrancasCanceladas };
   });
 }

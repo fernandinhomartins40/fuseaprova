@@ -5,6 +5,7 @@ import type { Registrador } from '../../http/registrar.js';
 import { rotasSuperAsaas } from './asaas.js';
 import { rotasSuperComunicacao } from './comunicacao.js';
 import { rotasSuperFinanceiro } from './financeiro.js';
+import { rotasSuperIa } from './ia.js';
 import { rotasSuperPagamentos } from './pagamentos.js';
 import { rotasSuperPrecos } from './precos.js';
 import { rotasSuperSeguranca } from './seguranca.js';
@@ -20,4 +21,5 @@ export function rotasSuper(r: Registrador): void {
   rotasSuperComunicacao(r);
   rotasSuperSistema(r);
   rotasSuperPrecos(r);
+  rotasSuperIa(r);
 }

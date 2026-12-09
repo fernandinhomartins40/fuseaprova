@@ -110,7 +110,9 @@ export async function registrarFalha2fa(
  * `reconfirmacao_invalida` se não conferir. S-16: cada erro conta no mesmo limite persistente
  * do 2FA (e fica na auditoria); com a conta bloqueada, responde 429 antes de conferir.
  */
-export async function reconfirmar(deps: Deps, u: UsuarioSessao, c: Reconfirmacao, agora: Date): Promise<'senha' | 'totp'> {
+export async function reconfirmar(deps: Deps, u: UsuarioSessao, c: Reconfirmacao, agora: Date): Promise<'senha' | 'totp' | 'chave_ia'> {
+  // A chave do MCP só nasce com reconfirmação do superadmin e só alcança os grupos que ele liberou.
+  if (u.chaveIa) return 'chave_ia';
   await exigirSemBloqueio2fa(deps, u.id, agora);
   if (c.codigo) {
     const codigo = c.codigo.replace(/\s+/g, '');

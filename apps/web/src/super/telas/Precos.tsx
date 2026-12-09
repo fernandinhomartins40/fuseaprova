@@ -123,15 +123,43 @@ interface FormCupom {
   descricao: string;
   tipo: TipoCupom;
   valor: string;
+  /** AAAA-MM-DD (vale a partir do começo do dia, horário de Brasília). */
+  validoDe: string;
   /** AAAA-MM-DD (vale até o fim do dia, horário de Brasília). */
   validoAte: string;
   limiteUsos: string;
+  umPorAluno: boolean;
+  valePix: boolean;
+  valeCartao: boolean;
+  /** Vazio = o mesmo desconto do Pix. */
+  valorCartao: string;
+  /** Um e-mail por linha; vazio = qualquer aluno. */
+  emails: string;
   concursoId: string;
   ativo: boolean;
   motivo: string;
 }
 
-const VAZIO: FormCupom = { codigo: '', descricao: '', tipo: 'percentual', valor: '', validoAte: '', limiteUsos: '', concursoId: '', ativo: true, motivo: '' };
+const VAZIO: FormCupom = {
+  codigo: '',
+  descricao: '',
+  tipo: 'percentual',
+  valor: '',
+  validoDe: '',
+  validoAte: '',
+  limiteUsos: '',
+  umPorAluno: false,
+  valePix: true,
+  valeCartao: true,
+  valorCartao: '',
+  emails: '',
+  concursoId: '',
+  ativo: true,
+  motivo: '',
+};
+
+const diaSP = (iso: string) => new Date(iso).toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
+const descontoDoCampo = (tipo: TipoCupom, v: string) => (tipo === 'percentual' ? Number(v.replace(',', '.')) : (reaisParaCentavos(v) ?? Number.NaN));
 
 function formDe(c: CupomItem): FormCupom {
   return {
@@ -139,8 +167,14 @@ function formDe(c: CupomItem): FormCupom {
     descricao: c.descricao,
     tipo: c.tipo,
     valor: c.tipo === 'percentual' ? String(c.valor) : paraCampo(c.valor),
-    validoAte: c.validoAte ? new Date(c.validoAte).toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' }) : '',
+    validoDe: c.validoDe ? diaSP(c.validoDe) : '',
+    validoAte: c.validoAte ? diaSP(c.validoAte) : '',
     limiteUsos: c.limiteUsos ? String(c.limiteUsos) : '',
+    umPorAluno: c.umPorAluno,
+    valePix: c.valePix,
+    valeCartao: c.valeCartao,
+    valorCartao: c.valorCartao === null ? '' : c.tipo === 'percentual' ? String(c.valorCartao) : paraCampo(c.valorCartao),
+    emails: (c.emails ?? []).join('\n'),
     concursoId: c.concursoId ?? '',
     ativo: c.ativo,
     motivo: '',
@@ -148,19 +182,45 @@ function formDe(c: CupomItem): FormCupom {
 }
 
 function entradaDe(f: FormCupom, confirmacao: CupomSalvarEntrada['confirmacao']): CupomSalvarEntrada {
-  const valor = f.tipo === 'percentual' ? Number(f.valor.replace(',', '.')) : (reaisParaCentavos(f.valor) ?? Number.NaN);
+  const emails = f.emails.split(/[\s,;]+/).filter(Boolean);
   return {
     codigo: f.codigo,
     descricao: f.descricao.trim(),
     tipo: f.tipo,
-    valor,
+    valor: descontoDoCampo(f.tipo, f.valor),
+    validoDe: f.validoDe ? `${f.validoDe}T00:00:00-03:00` : null,
     validoAte: f.validoAte ? `${f.validoAte}T23:59:59-03:00` : null,
     limiteUsos: f.limiteUsos.trim() ? Number(f.limiteUsos) : null,
+    umPorAluno: f.umPorAluno,
+    valePix: f.valePix,
+    valeCartao: f.valeCartao,
+    valorCartao: f.valeCartao && f.valorCartao.trim() ? descontoDoCampo(f.tipo, f.valorCartao) : null,
+    emails: emails.length ? emails : null,
     concursoId: f.concursoId || null,
     ativo: f.ativo,
     motivo: f.motivo.trim(),
     confirmacao,
   };
+}
+
+/** Link que abre o pagamento com o cupom aplicado, com botão de copiar. */
+function LinkCupom({ link }: { link: string }) {
+  const [copiado, setCopiado] = useState(false);
+  return (
+    <p className={a.suave}>
+      Link para mandar ao aluno: <span className={a.mono}>{link}</span>{' '}
+      <Botao
+        onClick={() =>
+          void navigator.clipboard.writeText(link).then(
+            () => setCopiado(true),
+            () => setCopiado(false),
+          )
+        }
+      >
+        {copiado ? 'Copiado' : 'Copiar link'}
+      </Botao>
+    </p>
+  );
 }
 
 export function descontoCupom(c: Pick<CupomItem, 'tipo' | 'valor'>): string {
@@ -169,6 +229,7 @@ export function descontoCupom(c: Pick<CupomItem, 'tipo' | 'valor'>): string {
 
 function situacao(c: CupomItem): { tom: 'sucesso' | 'neutro' | 'aviso'; texto: string } {
   if (!c.ativo) return { tom: 'neutro', texto: 'Desativado' };
+  if (c.validoDe && new Date(c.validoDe).getTime() > Date.now()) return { tom: 'neutro', texto: 'Ainda não começou' };
   if (c.validoAte && new Date(c.validoAte).getTime() <= Date.now()) return { tom: 'aviso', texto: 'Expirado' };
   // S-12: o limite conta os reservados (pagos + Pix pendentes ainda válidos), não só os pagos.
   if (c.limiteUsos !== null && c.reservados >= c.limiteUsos) return { tom: 'aviso', texto: 'Esgotado' };
@@ -214,10 +275,13 @@ function EditorCupom({ cupom, aoFechar }: { cupom: CupomItem | null; aoFechar: (
       }
     >
       {feito ? (
-        <Alerta tom="sucesso">
-          Cupom {salvar.data.cupom.codigo} salvo.
-          {salvar.data.cobrancasCanceladas ? ` ${salvar.data.cobrancasCanceladas} Pix feitos com o valor antigo foram cancelados no Asaas.` : ''}
-        </Alerta>
+        <>
+          <Alerta tom="sucesso">
+            Cupom {salvar.data.cupom.codigo} salvo.
+            {salvar.data.cobrancasCanceladas ? ` ${salvar.data.cobrancasCanceladas} Pix feitos com o valor antigo foram cancelados no Asaas.` : ''}
+          </Alerta>
+          <LinkCupom link={salvar.data.cupom.link} />
+        </>
       ) : (
         <form
           id="form-cupom"
@@ -228,6 +292,16 @@ function EditorCupom({ cupom, aoFechar }: { cupom: CupomItem | null; aoFechar: (
             salvar.mutate();
           }}
         >
+          {cupom ? (
+            <>
+              <LinkCupom link={cupom.link} />
+              <p className={a.suave}>
+                {cupom.usadoPor.length
+                  ? `Pagaram com ele: ${cupom.usadoPor.map((u) => `${u.nome} (${u.email}, ${formatarReais(u.valorCentavos)}${u.cartao ? ' no cartão' : ' no Pix'})`).join('; ')}`
+                  : 'Ninguém pagou com ele ainda.'}
+              </p>
+            </>
+          ) : null}
           <CampoTexto
             rotulo="Código"
             value={f.codigo}
@@ -254,8 +328,34 @@ function EditorCupom({ cupom, aoFechar }: { cupom: CupomItem | null; aoFechar: (
             erro={erros.valor}
             ajuda={f.tipo === 'percentual' ? `De 1% a ${DESCONTO_MAXIMO_PERCENTUAL}%. O Pix nunca fica abaixo de R$ 5,00.` : 'O Pix nunca fica abaixo de R$ 5,00.'}
           />
+          <fieldset className={a.formulario}>
+            <legend>Formas de pagamento</legend>
+            <Marcar rotulo="Vale no Pix" checked={f.valePix} onChange={(e) => setF({ ...f, valePix: e.target.checked })} />
+            <Marcar rotulo="Vale no cartão (libera o cartão para quem tem o cupom, mesmo fora da campanha)" checked={f.valeCartao} onChange={(e) => setF({ ...f, valeCartao: e.target.checked })} />
+            {erros.valePix ? <Alerta tom="erro">{erros.valePix}</Alerta> : null}
+            {f.valeCartao ? (
+              <CampoTexto
+                rotulo={f.tipo === 'percentual' ? 'Desconto no cartão (%, opcional)' : 'Desconto no cartão (R$, opcional)'}
+                inputMode="decimal"
+                value={f.valorCartao}
+                onChange={(e) => setF({ ...f, valorCartao: e.target.value })}
+                erro={erros.valorCartao}
+                ajuda="Vazio = o mesmo desconto do Pix."
+              />
+            ) : null}
+          </fieldset>
+          <CampoTexto rotulo="Válido a partir de (opcional)" type="date" value={f.validoDe} onChange={(e) => setF({ ...f, validoDe: e.target.value })} erro={erros.validoDe} ajuda="Começa às 00:00 deste dia (horário de Brasília)." />
           <CampoTexto rotulo="Válido até (opcional)" type="date" value={f.validoAte} onChange={(e) => setF({ ...f, validoAte: e.target.value })} erro={erros.validoAte} ajuda="Vale até 23:59 deste dia (horário de Brasília)." />
-          <CampoTexto rotulo="Limite de usos (opcional)" inputMode="numeric" value={f.limiteUsos} onChange={(e) => setF({ ...f, limiteUsos: e.target.value.replace(/\D/g, '') })} erro={erros.limiteUsos} ajuda="Pagos mais Pix pendentes (reservados)." />
+          <CampoTexto rotulo="Limite de usos no total (opcional)" inputMode="numeric" value={f.limiteUsos} onChange={(e) => setF({ ...f, limiteUsos: e.target.value.replace(/\D/g, '') })} erro={erros.limiteUsos} ajuda="Pagos mais Pix pendentes (reservados)." />
+          <Marcar rotulo="Cada aluno usa uma vez só" checked={f.umPorAluno} onChange={(e) => setF({ ...f, umPorAluno: e.target.checked })} />
+          <CampoArea
+            rotulo="Só para estes alunos (opcional)"
+            rows={3}
+            value={f.emails}
+            onChange={(e) => setF({ ...f, emails: e.target.value })}
+            erro={erros.emails}
+            ajuda="Um e-mail por linha, o mesmo do cadastro. Vazio = qualquer aluno. Para eles, o cupom já aparece aplicado no pagamento."
+          />
           <CampoSelecao
             rotulo="Concurso"
             value={f.concursoId}
@@ -278,6 +378,14 @@ function Cupons() {
   const celular = useCelular();
   const consulta = useQuery({ queryKey: ['super', 'cupons'], queryFn: () => api('superCupons') });
   const [editando, setEditando] = useState<CupomItem | 'novo' | null>(null);
+  const formas = (c: CupomItem) =>
+    c.valePix && c.valeCartao
+      ? c.valorCartao !== null
+        ? `Pix · cartão com ${descontoCupom({ tipo: c.tipo, valor: c.valorCartao })}`
+        : 'Pix e cartão'
+      : c.valePix
+        ? 'Só Pix'
+        : `Só cartão${c.valorCartao !== null ? ` com ${descontoCupom({ tipo: c.tipo, valor: c.valorCartao })}` : ''}`;
   const usos = (c: CupomItem) => `${c.usos} pago(s) · ${c.reservados}${c.limiteUsos !== null ? ` de ${c.limiteUsos}` : ''} reservado(s)`;
   return (
     <Cartao>
@@ -298,7 +406,7 @@ function Cupons() {
                 <CartaoLinha
                   key={c.id}
                   titulo={c.codigo}
-                  sub={`${descontoCupom(c)} · ${usos(c)} · ${c.validoAte ? `até ${dataHora(c.validoAte)}` : 'sem prazo'}`}
+                  sub={`${descontoCupom(c)} · ${formas(c)} · ${usos(c)} · ${c.validoAte ? `até ${dataHora(c.validoAte)}` : 'sem prazo'}${c.emails ? ` · ${c.emails.length} aluno(s)` : ''}`}
                   extra={
                     <div className={a.acoes}>
                       <Selo tom={situacao(c).tom}>{situacao(c).texto}</Selo>
@@ -314,6 +422,7 @@ function Cupons() {
                 <tr>
                   <th>Código</th>
                   <th>Desconto</th>
+                  <th>Para</th>
                   <th>Concurso</th>
                   <th>Validade</th>
                   <th className={a.direita}>Usos (pagos · reservados)</th>
@@ -326,10 +435,20 @@ function Cupons() {
                 {d.itens.map((c) => (
                   <tr key={c.id}>
                     <td className={a.mono}>{c.codigo}</td>
-                    <td>{descontoCupom(c)}</td>
+                    <td>
+                      {descontoCupom(c)}
+                      <br />
+                      <span className={a.suave}>{formas(c)}</span>
+                    </td>
+                    <td>{c.emails ? `${c.emails.length} aluno(s)` : 'Todos'}{c.umPorAluno ? ' · 1x cada' : ''}</td>
                     <td>{c.concursoNome ?? 'Qualquer'}</td>
-                    <td>{c.validoAte ? dataHora(c.validoAte) : 'Sem prazo'}</td>
-                    <td className={a.direita}>{usos(c)}</td>
+                    <td>
+                      {c.validoDe ? `de ${dataHora(c.validoDe)} ` : ''}
+                      {c.validoAte ? `até ${dataHora(c.validoAte)}` : c.validoDe ? '' : 'Sem prazo'}
+                    </td>
+                    <td className={a.direita} title={c.usadoPor.map((u) => `${u.nome} (${u.email})`).join('\n')}>
+                      {usos(c)}
+                    </td>
                     <td className={a.direita}>{c.pendentes}</td>
                     <td>
                       <Selo tom={situacao(c).tom}>{situacao(c).texto}</Selo>

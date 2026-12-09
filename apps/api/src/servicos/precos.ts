@@ -19,7 +19,7 @@ import { falha } from '../http/erros.js';
 import { ErroAsaas, removerCobrancaAsaas } from '../integracoes/asaas.js';
 import { dataSql, type Db } from '../util.js';
 
-const { configuracoes, cupons, pedidos } = schema;
+const { configuracoes, cupons, pedidos, usuarios } = schema;
 export const CHAVE_PRECOS = 'precos';
 const CACHE_MS = 10_000;
 
@@ -136,13 +136,57 @@ export async function motivoCupomInvalido(
   cupom: Cupom | undefined,
   concursoId: string,
   agora: Date,
-  o: { usuarioId?: string | undefined; pedido?: Pick<Pedido, 'id' | 'criadoEm'> | undefined } = {},
+  o: {
+    usuarioId?: string | undefined;
+    forma?: FormaCupom | undefined;
+    pedido?: Pick<Pedido, 'id' | 'criadoEm'> | undefined;
+  } = {},
 ): Promise<string | null> {
   if (!cupom || !cupom.ativo) return 'Cupom não encontrado ou desativado.';
+  if (cupom.validoDe && cupom.validoDe > agora) return 'Este cupom ainda não começou a valer.';
   if (cupom.validoAte && cupom.validoAte <= agora) return 'Este cupom já expirou.';
   if (cupom.concursoId && cupom.concursoId !== concursoId) return 'Este cupom não vale para este concurso.';
+  if (o.forma === 'pix' && !cupom.valePix) return 'Este cupom vale só no cartão.';
+  if (o.forma === 'cartao' && !cupom.valeCartao) return 'Este cupom vale só no Pix.';
+  if (cupom.emails && o.usuarioId) {
+    const [u] = await db.select({ email: usuarios.email }).from(usuarios).where(eq(usuarios.id, o.usuarioId));
+    if (!u || !cupom.emails.includes(u.email.toLowerCase())) return 'Este cupom não vale para a sua conta.';
+  }
+  if (cupom.umPorAluno && o.usuarioId) {
+    const [ja] = await db
+      .select({ id: pedidos.id })
+      .from(pedidos)
+      .where(and(eq(pedidos.cupomId, cupom.id), eq(pedidos.usuarioId, o.usuarioId), eq(pedidos.status, 'pago')))
+      .limit(1);
+    if (ja) return 'Você já usou este cupom.';
+  }
   if (cupom.limiteUsos !== null && (await reservasAntes(db, cupom.id, agora, o)) >= cupom.limiteUsos) {
     return MENSAGEM_LIMITE_CUPOM;
+  }
+  return null;
+}
+
+export type FormaCupom = 'pix' | 'cartao';
+
+/**
+ * GET /pagamento/meu-cupom: o cupom mais recente feito só para este aluno (pelo e-mail), que vale agora
+ * e que ele ainda não usou. A tela de pagamento já abre com ele aplicado.
+ */
+export async function meuCupom(db: Db, usuarioId: string, email: string, agora: Date): Promise<string | null> {
+  const candidatos = await db
+    .select()
+    .from(cupons)
+    .where(and(eq(cupons.ativo, true), sql`${cupons.emails} @> array[${email.toLowerCase()}]::text[]`))
+    .orderBy(sql`${cupons.criadoEm} desc`);
+  for (const c of candidatos) {
+    const [ja] = await db
+      .select({ id: pedidos.id })
+      .from(pedidos)
+      .where(and(eq(pedidos.cupomId, c.id), eq(pedidos.usuarioId, usuarioId), eq(pedidos.status, 'pago')))
+      .limit(1);
+    if (ja) continue;
+    if ((c.validoDe && c.validoDe > agora) || (c.validoAte && c.validoAte <= agora)) continue;
+    return c.codigo;
   }
   return null;
 }
@@ -151,10 +195,17 @@ export const MENSAGEM_LIMITE_CUPOM =
   'Este cupom já atingiu o limite de usos (contando os Pix gerados com ele que ainda podem ser pagos).';
 
 /** Cupom digitado pelo aluno, já conferido. Inválido = 400 com `campos.cupom`. */
-export async function cupomValido(db: Db, codigoBruto: string, concursoId: string, agora: Date, usuarioId?: string): Promise<Cupom> {
+export async function cupomValido(
+  db: Db,
+  codigoBruto: string,
+  concursoId: string,
+  agora: Date,
+  usuarioId?: string,
+  forma?: FormaCupom,
+): Promise<Cupom> {
   const codigo = normalizarCodigoCupom(codigoBruto);
   const [cupom] = codigo ? await db.select().from(cupons).where(eq(cupons.codigo, codigo)) : [];
-  const motivo = await motivoCupomInvalido(db, cupom, concursoId, agora, { usuarioId });
+  const motivo = await motivoCupomInvalido(db, cupom, concursoId, agora, { usuarioId, forma });
   if (motivo) throw falha('validacao', motivo, { cupom: motivo });
   return cupom!;
 }
@@ -235,9 +286,10 @@ export async function precoBase(
     : { centavos: valores.precoCentavos, comDesconto: false };
 }
 
-export function precoComCupom(base: { centavos: number; comDesconto: boolean }, cupom: Cupom | null): PrecoPedido {
+export function precoComCupom(base: { centavos: number; comDesconto: boolean }, cupom: Cupom | null, forma: FormaCupom = 'pix'): PrecoPedido {
   if (!cupom) return { ...base, originalCentavos: null, cupom: null };
-  const { centavos, descontoCentavos } = aplicarCupom(base.centavos, cupom);
+  const regra = forma === 'cartao' && cupom.valorCartao !== null ? { tipo: cupom.tipo, valor: cupom.valorCartao } : cupom;
+  const { centavos, descontoCentavos } = aplicarCupom(base.centavos, regra);
   return { centavos, originalCentavos: descontoCentavos ? base.centavos : null, comDesconto: base.comDesconto, cupom };
 }
 
@@ -270,15 +322,16 @@ export async function sincronizarPixPendentes(deps: Deps, agora: Date, filtro: {
     );
   let cancelados = 0;
   for (const p of pendentes) {
+    const forma: FormaCupom = p.parcelas !== null ? 'cartao' : 'pix';
     const base = await precoBase(deps, db, p.usuarioId, p.concursoId!);
     let cupom: Cupom | null = null;
     let cupomOk = true;
     if (p.cupomId) {
       const [c] = await db.select().from(cupons).where(eq(cupons.id, p.cupomId));
-      cupomOk = (await motivoCupomInvalido(db, c, p.concursoId!, agora, { pedido: p })) === null;
+      cupomOk = (await motivoCupomInvalido(db, c, p.concursoId!, agora, { pedido: p, usuarioId: p.usuarioId, forma })) === null;
       cupom = c ?? null;
     }
-    const certo = precoComCupom(base, cupom).centavos;
+    const certo = precoComCupom(base, cupom, forma).centavos;
     if (cupomOk && certo === p.valorCentavos) continue;
     try {
       await removerCobrancaAsaas(deps.asaas, p.asaasPaymentId!, p.parcelas);

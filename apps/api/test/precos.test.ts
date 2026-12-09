@@ -92,7 +92,7 @@ describe('cupons (D23)', () => {
     const a = await t.cadastrar();
     const consulta = await t.chamar('pagamentoCupom', { cookie: a.cookie, corpo: { codigo: 'palmital10' } });
     expect(consulta.statusCode, consulta.body).toBe(200);
-    expect(consulta.json()).toEqual({ codigo: 'PALMITAL10', descricao: '10% de desconto', valorCentavos: 17730, valorOriginalCentavos: 19700, descontoCentavos: 1970 });
+    expect(consulta.json()).toEqual({ codigo: 'PALMITAL10', descricao: '10% de desconto', valorCentavos: 17730, valorOriginalCentavos: 19700, descontoCentavos: 1970, valePix: true, valeCartao: true, valorCartaoCentavos: 17730 });
 
     const p = (await pix(a, { cupom: 'palmital10' })).json();
     expect(p).toMatchObject({ valorCentavos: 17730, valorOriginalCentavos: 19700, cupom: 'PALMITAL10' });

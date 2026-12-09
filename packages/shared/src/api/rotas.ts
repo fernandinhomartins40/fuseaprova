@@ -24,6 +24,7 @@ import * as pr from './precos.js';
 import * as lem from './lembretes.js';
 import * as edi from './edital.js';
 import * as red from './redacao.js';
+import * as ia from './ia.js';
 
 export const PREFIXO_API = '/api';
 
@@ -270,6 +271,13 @@ export const ROTAS = {
     corpo: pr.CupomConsultaEntrada,
     resposta: pr.CupomConsultaResposta,
     limite: { max: 20, janelaMs: 15 * MIN, por: 'usuario' },
+  }),
+  pagamentoMeuCupom: rota({
+    metodo: 'GET',
+    caminho: '/pagamento/meu-cupom',
+    guarda: 'aluno',
+    descricao: 'Cupom ativo feito só para este aluno (pelo e-mail), para a tela já abrir com ele aplicado.',
+    resposta: pr.MeuCupomResposta,
   }),
   pagamentoStatus: rota({
     metodo: 'GET',
@@ -1629,6 +1637,32 @@ export const ROTAS = {
     corpo: pr.CupomSalvarEntrada,
     resposta: pr.CupomSalvarResposta,
     limite: LIMITE_SENSIVEL,
+  }),
+  superIaChaves: rota({
+    metodo: 'GET',
+    caminho: '/super/ia/chaves',
+    guarda: 'superadmin',
+    descricao: 'Chaves do MCP da IA, com permissões e último uso.',
+    resposta: ia.ChavesIaResposta,
+    limite: LIMITE_SUPER,
+  }),
+  superIaChaveCriar: rota({
+    metodo: 'POST',
+    caminho: '/super/ia/chaves',
+    guarda: 'superadmin',
+    descricao: 'Cria uma chave do MCP (reconfirmação). A chave inteira aparece só nesta resposta.',
+    corpo: ia.ChaveIaCriarEntrada,
+    resposta: ia.ChaveIaCriarResposta,
+    limite: LIMITE_SENSIVEL,
+  }),
+  superIaChaveRevogar: rota({
+    metodo: 'POST',
+    caminho: '/super/ia/chaves/:id/revogar',
+    guarda: 'superadmin',
+    descricao: 'Revoga uma chave do MCP na hora.',
+    params: IdParams,
+    resposta: ia.ChaveIaItem,
+    limite: LIMITE_SUPER,
   }),
   superConfiguracoes: rota({
     metodo: 'GET',

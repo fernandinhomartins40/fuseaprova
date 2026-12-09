@@ -13,6 +13,7 @@ import {
 import {
   INTERVALO_STATUS_MS,
   PARCELAS_CARTAO_MAX,
+  type CupomConsultaResposta,
   type MeusConcursosResposta,
   type PixResposta,
 } from '@fuse/shared/api';
@@ -71,7 +72,10 @@ export default function Pagamento() {
   const [cupomTexto, setCupomTexto] = useState('');
   const [cupomErro, setCupomErro] = useState<string | null>(null);
   const [aplicando, setAplicando] = useState(false);
+  // O cupom pode valer só no Pix ou só no cartão, com desconto próprio em cada um.
+  const [cupomInfo, setCupomInfo] = useState<CupomConsultaResposta | null>(null);
   const cupom = useRef<string | undefined>(undefined);
+  const cupomCartao = useRef<string | undefined>(undefined);
   // D43: cartão em até 6x (página do Asaas), só até `cartaoAte`.
   const [parcelas, setParcelas] = useState(PARCELAS_CARTAO_MAX);
   const [abrindoCartao, setAbrindoCartao] = useState(false);
@@ -113,6 +117,29 @@ export default function Pagamento() {
   }, [qc, concursoPedido]);
 
   // D51: o Pix só nasce quando a pessoa toca em pagar (antes, D38, nascia ao abrir a tela).
+
+  // Cupom do link (?cupom=) ou feito só para este aluno: já abre aplicado, sem gerar o Pix.
+  const cupomAuto = useRef(false);
+  useEffect(() => {
+    if (cupomAuto.current || !me.data || me.data.acessoPago || precisaEscolher) return;
+    cupomAuto.current = true;
+    void (async () => {
+      let guardado: string | null = null;
+      try {
+        guardado = localStorage.getItem('fuse-cupom');
+      } catch {
+        /* sem armazenamento */
+      }
+      const codigo =
+        params.get('cupom') ?? guardado ?? (await chamar('pagamentoMeuCupom').catch(() => ({ codigo: null }))).codigo;
+      if (!codigo) return;
+      setCupomTexto(codigo.toUpperCase());
+      setCupomAberto(true);
+      await aplicarCupom(codigo, false);
+    })();
+    // aplicarCupom muda a cada render; o efeito roda uma vez só (cupomAuto).
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [me.data, precisaEscolher, params]);
 
   // Polling do status a cada 4 s.
   const status = useQuery({
@@ -174,14 +201,17 @@ export default function Pagamento() {
     return () => window.clearInterval(id);
   }, [pix, estado]);
 
-  async function aplicarCupom(codigo: string | undefined) {
+  async function aplicarCupom(codigo: string | undefined, gerarPix = true) {
     setCupomErro(null);
     setAplicando(true);
     try {
       // Confere antes: cupom inválido não troca o Pix que já está na tela.
-      if (codigo) await chamar('pagamentoCupom', { corpo: { codigo, concursoId: concursoPedido } });
-      cupom.current = codigo;
-      await gerar();
+      const info = codigo ? await chamar('pagamentoCupom', { corpo: { codigo, concursoId: concursoPedido } }) : null;
+      setCupomInfo(info);
+      cupom.current = info?.valePix ? codigo : undefined;
+      cupomCartao.current = info?.valeCartao ? codigo : undefined;
+      // Sem Pix na tela, o Pix só nasce no botão (D51); com Pix, ele é refeito com o valor novo.
+      if (pix || (gerarPix && info?.valePix)) await gerar();
       if (!codigo) setCupomTexto('');
     } catch (e) {
       setCupomErro(
@@ -197,7 +227,7 @@ export default function Pagamento() {
     const aba = window.open('', '_blank');
     setAbrindoCartao(true);
     try {
-      const r = await chamar('pagamentoCartao', { corpo: { concursoId: concursoPedido, cupom: cupom.current, parcelas } });
+      const r = await chamar('pagamentoCartao', { corpo: { concursoId: concursoPedido, cupom: cupomCartao.current, parcelas } });
       if (aba) {
         aba.opener = null;
         aba.location.href = r.url;
@@ -234,11 +264,18 @@ export default function Pagamento() {
   }
 
   // Preço riscado: o valor antes do cupom ou, sem cupom, o preço "de" da campanha (1º concurso).
-  const valorAtual = pix?.valorCentavos ?? (!concursoPedido ? config.data?.precoCentavos : undefined);
+  const valorAtual =
+    pix?.valorCentavos ??
+    (cupomInfo ? (cupomInfo.valePix ? cupomInfo.valorCentavos : cupomInfo.valorCartaoCentavos) : undefined) ??
+    (!concursoPedido ? config.data?.precoCentavos : undefined);
+  const valorCartao = cupomInfo ? cupomInfo.valorCartaoCentavos : valorAtual;
   const cartaoAte = config.data?.cartaoAte ?? null;
+  // O cupom que vale no cartão libera o cartão mesmo fora da campanha (pedido do dono em 09/12).
+  const cartaoLiberado = !!cartaoAte || !!cupomInfo?.valeCartao;
 
   const precoRiscado =
     pix?.valorOriginalCentavos ??
+    (cupomInfo && valorAtual !== undefined && cupomInfo.valorOriginalCentavos > valorAtual ? cupomInfo.valorOriginalCentavos : null) ??
     (!concursoPedido && config.data?.precoDeCentavos && (!pix || pix.valorCentavos === config.data.precoCentavos)
       ? config.data.precoDeCentavos
       : null);
@@ -303,15 +340,13 @@ export default function Pagamento() {
           <div>
             <p className={s.rotulo}>ACESSO COMPLETO</p>
             {precoRiscado ? <p className={s.precoDe}>de {formatarReais(precoRiscado).replace(',00', '')}</p> : null}
-            <p className={s.preco}>
-              {pix
-                ? formatarReais(pix.valorCentavos).replace(',00', '')
-                : !concursoPedido && config.data
-                  ? formatarReais(config.data.precoCentavos).replace(',00', '')
-                  : 'R$ …'}
-            </p>
+            <p className={s.preco}>{valorAtual !== undefined ? formatarReais(valorAtual).replace(',00', '') : 'R$ …'}</p>
             <p className={s.precoSub}>
-              {cartaoAte ? 'no Pix ou em até 6x sem juros no cartão' : 'à vista no Pix · pagamento único'}
+              {cupomInfo && !cupomInfo.valePix
+                ? 'em até 6x sem juros no cartão, com o seu cupom'
+                : cartaoLiberado
+                  ? 'no Pix ou em até 6x sem juros no cartão'
+                  : 'à vista no Pix · pagamento único'}
             </p>
           </div>
         </div>
@@ -328,10 +363,11 @@ export default function Pagamento() {
         <p className={s.garantia}>
           <strong>7 dias de garantia:</strong> estude à vontade. Se não gostar, devolvemos 100% do valor.
         </p>
-        {pix?.cupom ? (
+        {pix?.cupom || cupomInfo ? (
           <p className={s.cupomAplicado}>
             <span>
-              Cupom <strong>{pix.cupom}</strong> aplicado
+              Cupom <strong>{pix?.cupom ?? cupomInfo?.codigo}</strong> aplicado
+              {cupomInfo && !cupomInfo.valePix ? ' (vale no cartão)' : cupomInfo && !cupomInfo.valeCartao && cartaoAte ? ' (vale no Pix)' : ''}
             </span>
             <button type="button" className={s.linkBotao} disabled={aplicando} onClick={() => void aplicarCupom(undefined)}>
               Remover
@@ -450,13 +486,13 @@ export default function Pagamento() {
         </>
       )}
 
-      {cartaoAte && !precisaEscolher ? (
+      {cartaoLiberado && !precisaEscolher ? (
         <section className={s.cartao} aria-label="Pagar no cartão de crédito">
           <h2 className={s.cartaoTitulo}>Prefere o cartão de crédito?</h2>
           <p className={s.cartaoTexto}>
             {/* CARTAO_ATE=9999-12-31 é o cartão sem prazo (pedido do dono em 06/12): não mostra data */}
             Em até {PARCELAS_CARTAO_MAX}x sem juros
-            {cartaoAte < '9999' ? `, só até ${cartaoAte.split('-').reverse().join('/')}` : ''}.
+            {cartaoAte && cartaoAte < '9999' && !cupomInfo?.valeCartao ? `, só até ${cartaoAte.split('-').reverse().join('/')}` : ''}.
           </p>
           <label className={s.cartaoRotulo} htmlFor="parcelas">
             Parcelas
@@ -469,8 +505,8 @@ export default function Pagamento() {
           >
             {Array.from({ length: PARCELAS_CARTAO_MAX }, (_, i) => i + 1).map((n) => (
               <option key={n} value={n}>
-                {valorAtual
-                  ? `${n}x de ${formatarReais(Math.ceil(valorAtual / n))}${n > 1 ? ' sem juros' : ''}`
+                {valorCartao
+                  ? `${n}x de ${formatarReais(Math.ceil(valorCartao / n))}${n > 1 ? ' sem juros' : ''}`
                   : `${n}x${n > 1 ? ' sem juros' : ''}`}
               </option>
             ))}

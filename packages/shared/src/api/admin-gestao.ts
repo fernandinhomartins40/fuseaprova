@@ -170,5 +170,9 @@ export const ACOES_AUDITORIA = [
   '2fa.bloqueio',
   'reconfirmacao.falha',
   'comunicacao.retomar',
+  // MCP: chaves da IA e cada operação que a IA fez
+  'ia.chave_criar',
+  'ia.chave_revogar',
+  'ia.operacao',
 ] as const;
 export type AcaoAuditoria = (typeof ACOES_AUDITORIA)[number];

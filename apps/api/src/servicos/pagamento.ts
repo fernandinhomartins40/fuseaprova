@@ -20,7 +20,7 @@ import { ErroHttp, falha } from '../http/erros.js';
 import { emailApostilasLiberadas, emailBoasVindas, emailReembolso } from '../integracoes/email.js';
 import { lerDataAsaas, removerCobrancaAsaas } from '../integracoes/asaas.js';
 import { concursoAbertoPorId, liberarConcurso, precoDoConcurso, revogarConcurso } from './concursos.js';
-import { cupomValido, descricaoCupom, garantirReservaCupom, precoComCupom } from './precos.js';
+import { cupomValido, descricaoCupom, garantirReservaCupom, precoComCupom, type FormaCupom } from './precos.js';
 import { encerrarSessoesDoUsuario } from './sessoes.js';
 import { concursoDoUsuario } from './usuario.js';
 import { iso, isoOuNull, type Db } from '../util.js';
@@ -75,7 +75,7 @@ export async function gerarPix(
   const { asaas } = deps;
   const { db } = deps;
   const resultado = await umPorAluno(usuario.id, async () => {
-    const { u, concurso, cupom, preco } = await dadosDaCompra(deps, usuario.id, agora, concursoIdPedido, cupomCodigo);
+    const { u, concurso, cupom, preco } = await dadosDaCompra(deps, usuario.id, agora, concursoIdPedido, cupomCodigo, 'pix');
     const [pendente] = await db
       .select()
       .from(pedidos)
@@ -176,7 +176,14 @@ type UsuarioCompleto = typeof schema.usuarios.$inferSelect;
  * O que toda compra de concurso confere antes de ir ao Asaas (Pix e cartão): o aluno, o concurso
  * à venda e ainda não liberado para ele, o cupom e o preço (que sai só do servidor).
  */
-async function dadosDaCompra(deps: Deps, usuarioId: string, agora: Date, concursoIdPedido?: string, cupomCodigo?: string) {
+async function dadosDaCompra(
+  deps: Deps,
+  usuarioId: string,
+  agora: Date,
+  concursoIdPedido: string | undefined,
+  cupomCodigo: string | undefined,
+  forma: FormaCupom,
+) {
   const { db } = deps;
   const [u] = await db.select().from(usuarios).where(eq(usuarios.id, usuarioId));
   if (!u) throw falha('nao_autenticado');
@@ -193,8 +200,8 @@ async function dadosDaCompra(deps: Deps, usuarioId: string, agora: Date, concurs
     throw falha('conflito', 'Seu acesso a este concurso já está liberado.');
   }
   // D23: cupom conferido aqui (inválido = 400 com campos.cupom); o valor sai só do servidor.
-  const cupom = cupomCodigo ? await cupomValido(db, cupomCodigo, concurso.id, agora, u.id) : null;
-  const preco = precoComCupom(await precoDoConcurso(deps, db, u.id, concurso.id), cupom);
+  const cupom = cupomCodigo ? await cupomValido(db, cupomCodigo, concurso.id, agora, u.id, forma) : null;
+  const preco = precoComCupom(await precoDoConcurso(deps, db, u.id, concurso.id), cupom, forma);
   return { u, concurso, cupom, preco };
 }
 
@@ -232,12 +239,13 @@ export async function gerarCartao(
   concursoIdPedido?: string,
   cupomCodigo?: string,
 ): Promise<CartaoResposta> {
-  if (!cartaoDisponivel(deps.config, agora)) {
+  // Cupom que vale no cartão libera o cartão mesmo fora da campanha (pedido do dono em 09/12).
+  if (!cartaoDisponivel(deps.config, agora) && !cupomCodigo) {
     throw falha('conflito', 'O pagamento no cartão não está disponível. Pague com Pix.');
   }
   const { db, asaas } = deps;
   const resultado = await umPorAluno(usuario.id, async () => {
-    const { u, concurso, cupom, preco } = await dadosDaCompra(deps, usuario.id, agora, concursoIdPedido, cupomCodigo);
+    const { u, concurso, cupom, preco } = await dadosDaCompra(deps, usuario.id, agora, concursoIdPedido, cupomCodigo, 'cartao');
     const [pendente] = await db
       .select()
       .from(pedidos)
@@ -332,14 +340,18 @@ export async function consultarCupom(
   const concurso = concursoIdPedido ? await concursoAbertoPorId(db, concursoIdPedido) : await concursoDoUsuario(db, usuario);
   if (!concurso) throw falha('nao_encontrado', 'Concurso não encontrado.');
   const cupom = await cupomValido(db, codigo, concurso.id, agora, usuario.id);
-  const preco = precoComCupom(await precoDoConcurso(deps, db, usuario.id, concurso.id), cupom);
-  const original = preco.originalCentavos ?? preco.centavos;
+  const base = await precoDoConcurso(deps, db, usuario.id, concurso.id);
+  const pix = cupom.valePix ? precoComCupom(base, cupom, 'pix').centavos : base.centavos;
+  const cartao = cupom.valeCartao ? precoComCupom(base, cupom, 'cartao').centavos : base.centavos;
   return {
     codigo: cupom.codigo,
     descricao: descricaoCupom(cupom),
-    valorCentavos: preco.centavos,
-    valorOriginalCentavos: original,
-    descontoCentavos: original - preco.centavos,
+    valorCentavos: pix,
+    valorOriginalCentavos: base.centavos,
+    descontoCentavos: base.centavos - pix,
+    valePix: cupom.valePix,
+    valeCartao: cupom.valeCartao,
+    valorCartaoCentavos: cartao,
   };
 }
 

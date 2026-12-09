@@ -54,4 +54,6 @@ export interface UsuarioSessao extends Usuario {
   sessaoId: string;
   /** D13: quando a sessão foi confirmada com o 2FA (null = ainda não). */
   sessaoDoisFatoresEm: Date | null;
+  /** Requisição feita pela IA com uma chave do MCP (sem sessão de navegador). */
+  chaveIa?: { id: string; nome: string; permissoes: string[] };
 }

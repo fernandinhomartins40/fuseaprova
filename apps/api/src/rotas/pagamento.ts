@@ -4,6 +4,7 @@
 import type { Registrador } from '../http/registrar.js';
 import { falha } from '../http/erros.js';
 import { consultarCupom, eventoEhNosso, gerarCartao, gerarPix, statusPagamento } from '../servicos/pagamento.js';
+import { meuCupom } from '../servicos/precos.js';
 import { receberEvento } from '../servicos/webhook.js';
 
 export function rotasPagamento(r: Registrador): void {
@@ -16,6 +17,10 @@ export function rotasPagamento(r: Registrador): void {
   r.rota('pagamentoCupom', async ({ usuario, corpo, deps, agora }) =>
     consultarCupom(deps, usuario, agora, corpo.codigo, corpo.concursoId),
   );
+
+  r.rota('pagamentoMeuCupom', async ({ usuario, deps, agora }) => ({
+    codigo: await meuCupom(deps.db, usuario.id, usuario.email, agora),
+  }));
 
   r.rota('pagamentoStatus', async ({ usuario, query, deps, agora }) =>
     statusPagamento(deps, usuario, agora, query.concursoId),
