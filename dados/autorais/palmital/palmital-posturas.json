@@ -42,7 +42,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 7º"
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 7º",
+      "dica": "Multa tem piso e teto, e o teto é bem maior que o piso, medido em Unidades Fiscais.",
+      "dicaBolso": "Multa do Código de Posturas: de 5 a 100 UFM."
     },
     {
       "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), nas reincidências, as multas serão cominadas:",
@@ -80,7 +82,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 8º"
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 8º",
+      "dica": "Quem repete a infração já punida paga mais.",
+      "dicaBolso": "Reincidente: multa dobrada."
     },
     {
       "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), o infrator terá, para apresentar defesa contra o auto de infração, o prazo de:",
@@ -118,7 +122,8 @@
         "macete": null,
         "atencao": "Não confunda o prazo de defesa com o prazo para pagar a multa."
       },
-      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), arts. 17 e 18"
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), arts. 17 e 18",
+      "dica": "É um prazo curto, contado em dias, para o infrator reagir ao auto. Não confunda com o prazo de 5 dias para pagar a multa."
     },
     {
       "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), não sendo reclamado e retirado no prazo legal, o material apreendido será vendido em hasta pública. Esse prazo, em regra, é de:",
@@ -156,7 +161,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 10"
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 10",
+      "dica": "Material apreendido não pode ficar parado: a lei dá um prazo curto, e bens perecíveis nem esperam.",
+      "dicaBolso": "Apreendido e não reclamado em uma semana vai a hasta pública."
     },
     {
       "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), para casas de comércio, bares, restaurantes, boates, clubes e templos, o nível máximo de som permitido no período noturno, compreendido entre 22 horas e 7 horas, é de:",
@@ -232,7 +239,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 59"
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 59",
+      "dica": "O silêncio vale para a noite e a madrugada; a lei marca um horário de início e outro de fim.",
+      "dicaBolso": "Barulho perto de hospitais e escolas: só entre 7h e 20h."
     },
     {
       "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), a propaganda falada nas vias e logradouros públicos, com amplificadores de voz e alto-falantes, depende de licença e poderá ser feita diariamente no horário das:",
@@ -270,7 +279,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 60"
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 60",
+      "dica": "É horário comercial, sem manhã cedo e sem noite.",
+      "dicaBolso": "Alto-falante na rua: licença e das 8h às 18h."
     },
     {
       "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), na localização de bares, bailões e casas noturnas, a administração deve implantar horário de fechamento, em dias de semana, à(s):",
@@ -308,7 +319,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 66"
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 66",
+      "dica": "Há um horário para dias comuns e outro, mais tarde, para vésperas de feriado e fins de semana.",
+      "dicaBolso": "Bares fecham à 1h na semana e às 3h nos fins de semana e vésperas de feriado."
     },
     {
       "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), os anúncios luminosos serão colocados a uma altura mínima, em relação ao passeio, de:",
@@ -346,7 +359,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 117, parágrafo único"
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 117, parágrafo único",
+      "dica": "Pense na folga para um pedestre passar sob o anúncio.",
+      "dicaBolso": "Anúncio luminoso: no mínimo três metros acima do passeio."
     },
     {
       "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), quanto às infrações da seção que trata das medidas referentes aos animais, é correto afirmar que:",
@@ -384,7 +399,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 85, parágrafo único"
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 85, parágrafo único",
+      "dica": "Note quem pode autuar e quantas testemunhas assinam o auto.",
+      "dicaBolso": "Infração contra animais: qualquer do povo autua, com duas testemunhas."
     },
     {
       "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), cabe definir os casos omissos do Código:",

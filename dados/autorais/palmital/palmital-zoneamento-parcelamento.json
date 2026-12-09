@@ -82,7 +82,8 @@
         "macete": null,
         "atencao": "O Código de Obras traz 125 m² para terreno privativo de residência em série; é outra regra."
       },
-      "fonte": "LC 08/2023 (Zoneamento; renumerada LC 09/2023), art. 10"
+      "fonte": "LC 08/2023 (Zoneamento; renumerada LC 09/2023), art. 10",
+      "dica": "Lote de interesse social é menor que o comum: a lei facilita moradia popular com terreno reduzido."
     },
     {
       "enunciado": "De acordo com a Lei Complementar nº 08/2023 de Palmital (renumerada LC nº 09/2023), que dispõe sobre o Zoneamento de Uso e Ocupação do Solo Urbano da Sede, a Área Urbana da Sede de Palmital é subdividida em zonas. NÃO consta entre elas a:",
@@ -158,7 +159,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "LC 08/2023 (Zoneamento; renumerada LC 09/2023), art. 12, § 6º"
+      "fonte": "LC 08/2023 (Zoneamento; renumerada LC 09/2023), art. 12, § 6º",
+      "dica": "Pense em ocupar primeiro o que já foi planejado; a lei exige um percentual alto, mas não total.",
+      "dicaBolso": "Expansão urbana só depois de a Zona Residencial chegar a oitenta por cento."
     },
     {
       "enunciado": "De acordo com a Lei Complementar nº 08/2023 de Palmital (renumerada LC nº 09/2023), que dispõe sobre o Zoneamento de Uso e Ocupação do Solo Urbano da Sede, para proteção dos recursos hídricos, as faixas de preservação dos cursos d’água nas áreas urbanas e das nascentes serão, respectivamente, de:",
@@ -349,7 +352,8 @@
         "macete": null,
         "atencao": "Na área verde podem entrar equipamentos públicos, mas não loteamentos."
       },
-      "fonte": "LC 08/2023 (Zoneamento; renumerada LC 09/2023), art. 12, § 8º"
+      "fonte": "LC 08/2023 (Zoneamento; renumerada LC 09/2023), art. 12, § 8º",
+      "dica": "Área verde pública serve para preservar: pense no que o parcelamento faria com ela."
     },
     {
       "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital (renumerada LC nº 07/2023), que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, a subdivisão de gleba em lotes destinados à edificação, com aproveitamento do sistema viário existente, sem abertura de novas vias nem prolongamento das existentes, chama-se:",
@@ -388,7 +392,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), arts. 2º e 4º"
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), arts. 2º e 4º",
+      "dica": "A divisão aproveita as ruas que já existem, sem abrir via nova.",
+      "dicaBolso": "Sem abrir via nova, a gleba só se divide; abrindo via, é loteamento."
     },
     {
       "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital (renumerada LC nº 07/2023), que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, gleba é a:",
@@ -427,7 +433,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 4º"
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 4º",
+      "dica": "Pense no estado do terreno antes de qualquer divisão em lotes.",
+      "dicaBolso": "Gleba: terra ainda não parcelada."
     },
     {
       "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital (renumerada LC nº 07/2023), que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, não será permitido o parcelamento do solo para fins urbanos em terrenos com declividade igual ou superior a:",
@@ -466,7 +474,8 @@
         "macete": null,
         "atencao": "A regra da declividade tem uma ressalva; leia até o fim."
       },
-      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 7º (inciso sobre declividade)"
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 7º (inciso sobre declividade)",
+      "dica": "Terreno muito inclinado é perigoso para construir; a lei fixa um limite e admite exceção com exigências técnicas."
     },
     {
       "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital (renumerada LC nº 07/2023), que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, é vedado o parcelamento em faixa, para cada lado das faixas de domínio ou segurança de redes de alta tensão, ferrovias, rodovias e dutos, de:",
@@ -580,7 +589,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 8º (inciso sobre doação de lotes)"
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 8º (inciso sobre doação de lotes)",
+      "dica": "A doação é proporcional ao tamanho do loteamento: um lote a cada certo número.",
+      "dicaBolso": "Loteamento: um lote doado ao Município a cada trinta lotes."
     },
     {
       "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital (renumerada LC nº 07/2023), que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, o comprimento da quadra, salvo nos loteamentos para fins industriais, chácaras e sítios de recreio, não poderá ser superior a:",
@@ -618,7 +629,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 8º (inciso sobre comprimento da quadra)"
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 8º (inciso sobre comprimento da quadra)",
+      "dica": "Quadra curta facilita a circulação; o limite é de poucas centenas de metros.",
+      "dicaBolso": "Quadra: comprimento máximo de cento e cinquenta metros."
     },
     {
       "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital (renumerada LC nº 07/2023), que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, as diretrizes gerais de loteamento expedidas pelo órgão competente vigorarão pelo prazo máximo de:",
@@ -656,7 +669,8 @@
         "macete": null,
         "atencao": "Não confunda o prazo para fornecer as diretrizes com o prazo de validade delas."
       },
-      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), arts. 10, § 2º, e 11"
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), arts. 10, § 2º, e 11",
+      "dica": "As diretrizes prescrevem se o interessado demorar; o prazo é de alguns meses, bem maior que os 60 dias do Município."
     },
     {
       "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital (renumerada LC nº 07/2023), que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, no Termo de Compromisso, o proprietário se obriga a executar as obras dos projetos complementares no prazo máximo de:",
@@ -694,7 +708,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 16"
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 16",
+      "dica": "O loteador tem um prazo de poucos anos, conforme o cronograma físico-financeiro.",
+      "dicaBolso": "Obras do loteamento: prazo máximo de dois anos, garantido por caução."
     },
     {
       "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital (renumerada LC nº 07/2023), que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, todo loteamento fechado deverá ser circundado por cerca ou muro de alvenaria com altura máxima de:",
@@ -732,7 +748,8 @@
         "macete": null,
         "atencao": "A medida do art. 30 é altura máxima, não mínima."
       },
-      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 30"
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 30",
+      "dica": "O muro do loteamento fechado tem altura limitada; lembre que ele recua do meio-fio quando dá para a via pública."
     },
     {
       "enunciado": "De acordo com a Lei Complementar nº 06/2023 de Palmital (renumerada LC nº 07/2023), que dispõe sobre o parcelamento e o remembramento do solo para fins urbanos, quem efetuar loteamento, desmembramento ou desdobro sem autorização do Executivo Municipal fica sujeito a multa correspondente a 100 vezes a Unidade Fiscal do Município (UFM). Em caso de reincidência específica, o proprietário sofrerá:",
@@ -770,7 +787,8 @@
         "macete": null,
         "atencao": "Pagar a multa não regulariza o loteamento."
       },
-      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 38, §§ 1º a 3º"
+      "fonte": "LC 06/2023 (Parcelamento; renumerada LC 07/2023), art. 38, §§ 1º a 3º",
+      "dica": "Pense na consequência de repetir a infração: o valor sobe e há efeito sobre a licença."
     },
     {
       "enunciado": "De acordo com a Lei Complementar nº 08/2023 de Palmital (renumerada LC nº 09/2023), que dispõe sobre o Zoneamento de Uso e Ocupação do Solo Urbano da Sede, a taxa de ocupação é o percentual expresso pela relação entre a área de projeção ortogonal da edificação e a área total do lote. Em um lote de 15 m × 30 m, uma edificação térrea com projeção de 270 m² tem taxa de ocupação de:",

@@ -41,7 +41,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 2º"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 2º",
+      "dica": "Município não tem juiz próprio; pense nos dois Poderes que ele de fato exerce.",
+      "dicaBolso": "Município: só dois Poderes, e nenhum Judiciário."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, são símbolos do Município, expressões de sua cultura e de sua história:",
@@ -79,7 +81,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 5º"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 5º",
+      "dica": "Pense nos três emblemas que representam uma cidade: um desenho, um pano e uma música.",
+      "dicaBolso": "Símbolos do Município: brasão, bandeira e hino."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, os distritos poderão ser geridos:",
@@ -117,7 +121,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 7º, § 2º (Emenda 12/2023)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 7º, § 2º (Emenda 12/2023)",
+      "dica": "A gestão do distrito é de uma pessoa, com a ajuda de um colegiado, e a forma vem por lei complementar.",
+      "dicaBolso": "Distrito: administrador distrital, com apoio de conselho."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, é vedado ao Município dar a próprios e logradouros públicos municipais:",
@@ -155,7 +161,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 12, IV"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 12, IV",
+      "dica": "A vedação protege a impessoalidade: homenagem só a quem já faleceu.",
+      "dicaBolso": "Rua e prédio público não levam nome de gente viva."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, na hipótese de empate na eleição para ocupar a última vaga de vereador, será considerado eleito:",
@@ -193,7 +201,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 13, § 1º (Emenda 12/2023)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 13, § 1º (Emenda 12/2023)",
+      "dica": "O desempate usa um critério objetivo da pessoa, que não depende de votação nem de sorteio.",
+      "dicaBolso": "Empate na última vaga de vereador: vence quem tem mais idade."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, a Câmara Municipal não gastará com folha de pagamento, incluído o gasto com o subsídio dos Vereadores, mais do que o seguinte percentual de sua receita:",
@@ -231,7 +241,8 @@
         "macete": null,
         "atencao": "Não confunda o limite da despesa total (8%) com o da folha."
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 14, § 1º (Emenda 12/2023)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 14, § 1º (Emenda 12/2023)",
+      "dica": "O percentual da folha é bem maior que o do limite total da despesa do Legislativo, que é de 8%."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, constitui crime de responsabilidade do Prefeito Municipal, em relação ao repasse de recursos à Câmara:",
@@ -269,7 +280,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 14, § 2º (Emenda 12/2023)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 14, § 2º (Emenda 12/2023)",
+      "dica": "O crime está ligado a um dia fixo do mês: o atraso no repasse de recursos à Câmara.",
+      "dicaBolso": "Repasse à Câmara: atrasar depois do dia 20 é crime de responsabilidade."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, compete à Câmara Municipal criar comissões especiais de inquérito sobre fato específico de sua competência, sempre que o requerer pelo menos:",
@@ -307,7 +320,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 17, IV"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 17, IV",
+      "dica": "A CPI precisa de apoio de uma fração dos Vereadores, menor que a metade.",
+      "dicaBolso": "CPI: basta o pedido de 1/3 dos Vereadores."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, o Prefeito não poderá, sem licença da Câmara, ausentar-se do Município por período superior a:",
@@ -345,7 +360,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), arts. 17, IX, e 81"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), arts. 17, IX, e 81",
+      "dica": "Ausências curtas dispensam licença; a lei marca um limite em dias.",
+      "dicaBolso": "Prefeito fora do Município por mais de 15 dias: pede licença à Câmara."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica de Palmital, com a redação da Emenda nº 14/2025, a concessão de Título Honorífico de cidadão benemérito e honorário, por iniciativa de qualquer vereador, depende de aprovação:",
@@ -383,7 +400,8 @@
         "macete": null,
         "atencao": "A redação antiga (maioria absoluta) foi substituída."
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 17, XXVII (Emenda 14/2025)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 17, XXVII (Emenda 14/2025)",
+      "dica": "Título honorífico é distinção especial; a emenda trocou a maioria absoluta por quórum maior."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, em relação ao domicílio dos Vereadores, é correto afirmar que:",
@@ -421,7 +439,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 18, § 4º (Emenda 12/2023)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 18, § 4º (Emenda 12/2023)",
+      "dica": "Quem representa o povo do Município deve viver nele.",
+      "dicaBolso": "Vereador mora no Município; senão, perde o mandato."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, os Vereadores gozam de inviolabilidade por suas opiniões, palavras e votos:",
@@ -497,7 +517,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 34 (Emenda 12/2023)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 34 (Emenda 12/2023)",
+      "dica": "Contas à disposição de qualquer contribuinte por um período de poucos meses, depois de abril.",
+      "dicaBolso": "Contas do Município: ficam abertas ao público por dois meses, desde 15 de abril."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica de Palmital, com a redação da Emenda nº 15/2026, o mandato da Mesa da Câmara será de:",
@@ -535,7 +557,8 @@
         "macete": null,
         "atencao": "O texto antigo proibia a recondução; a emenda de 2026 passou a permitir uma."
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 35, § 1º (Emenda 15/2026)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 35, § 1º (Emenda 15/2026)",
+      "dica": "Mandato curto da Mesa; a reeleição é limitada a uma só vez seguida."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica de Palmital, com a redação da Emenda nº 07/2021, a Câmara Municipal reunir-se-á anual e ordinariamente, na sede do Município, nos períodos de:",
@@ -573,7 +596,8 @@
         "macete": null,
         "atencao": "A primeira alternativa traz o texto antigo, de 1990."
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 37 (Emenda 07/2021)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 37 (Emenda 07/2021)",
+      "dica": "Os períodos acompanham os do Congresso Nacional, com recesso de meio de ano e de fim de ano."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, as sessões extraordinárias serão convocadas com antecedência de:",
@@ -611,7 +635,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 41, § 1º (Emenda 12/2023)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 41, § 1º (Emenda 12/2023)",
+      "dica": "Sessão extraordinária pede aviso curto; a Câmara pode encurtar ainda mais por votação.",
+      "dicaBolso": "Sessão extraordinária: aviso com dois dias, reduzível por maioria absoluta."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, sobre a forma de levar ao conhecimento dos Vereadores a convocação de sessão extraordinária, é correto afirmar que:",
@@ -649,7 +675,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 41, § 2º (Emenda 12/2023)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 41, § 2º (Emenda 12/2023)",
+      "dica": "A lei moderniza a comunicação: meios eletrônicos valem como a citação em mãos.",
+      "dicaBolso": "E-mail e WhatsApp valem como citação pessoal do vereador."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, a Lei Orgânica poderá ser emendada mediante proposta:",
@@ -687,7 +715,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 51"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 51",
+      "dica": "Três portas de entrada: Câmara, Executivo e povo; cada uma com seu mínimo.",
+      "dicaBolso": "Emenda à Lei Orgânica: 1/3 dos Vereadores, Prefeito ou 5% do eleitorado."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, a proposta de Emenda à Lei Orgânica será discutida e votada em dois turnos, considerando-se aprovada quando obtiver, em ambos:",
@@ -725,7 +755,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 51, § 2º (Emenda 12/2023)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 51, § 2º (Emenda 12/2023)",
+      "dica": "Emenda exige votação reforçada, em duas rodadas e com intervalo de dias.",
+      "dicaBolso": "Emenda à Lei Orgânica: dois turnos, 2/3 dos votos e dez dias de intervalo."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, o Prefeito poderá solicitar urgência para aprovação de projetos de sua iniciativa, desde que justifique a necessidade. NÃO serão admitidos em regime de urgência projetos que tratem de:",
@@ -763,7 +795,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 54, § 3º (Emenda 12/2023)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 54, § 3º (Emenda 12/2023)",
+      "dica": "A urgência acelera a votação; matéria que exige mais debate fica de fora.",
+      "dicaBolso": "Urgência do Prefeito não vale para orçamento."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, recebido o projeto de lei aprovado pela Câmara, se o Prefeito não se manifestar no prazo de quinze dias úteis, o seu silêncio importará em:",
@@ -801,7 +835,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 55"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 55",
+      "dica": "Se o Prefeito se cala, a lei dá um efeito automático a esse silêncio.",
+      "dicaBolso": "Prefeito calado em quinze dias úteis: o projeto é sancionado."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, são objeto de lei complementar as seguintes matérias, EXCETO:",
@@ -839,7 +875,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 58 (Emenda 12/2023)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 58 (Emenda 12/2023)",
+      "dica": "Procure o tema que trata de nomes, e não de um código ou do regime dos servidores.",
+      "dicaBolso": "Lei complementar trata de códigos e do Plano Diretor; nome de rua se faz por lei comum."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica de Palmital, com a redação da Emenda nº 011 (05/02/2024), recebido o parecer prévio do Tribunal de Contas sobre as contas do Município, a Câmara julgará as contas no prazo máximo de:",
@@ -877,7 +915,8 @@
         "macete": null,
         "atencao": "O prazo antigo, de 90 dias, foi alterado."
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 69, § 4º (Emenda nº 011, de 05/02/2024)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 69, § 4º (Emenda nº 011, de 05/02/2024)",
+      "dica": "O texto original tinha um prazo menor; a emenda de 2024 o ampliou."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, o Prefeito e o Vice-Prefeito serão eleitos para mandato de:",
@@ -915,7 +954,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), arts. 74 (Emenda 12/2023) e 75"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), arts. 74 (Emenda 12/2023) e 75",
+      "dica": "Mandato de eleição municipal é igual ao de outros chefes do Executivo; vale a regra da Constituição.",
+      "dicaBolso": "Prefeito: mandato de 4 anos e uma reeleição."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, vagando os cargos de Prefeito e Vice-Prefeito, far-se-á eleição noventa dias depois de aberta a última vaga. Ocorrendo a vacância no último ano do mandato, a eleição para ambos os cargos será feita:",
@@ -953,7 +994,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), arts. 78 e 79"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), arts. 78 e 79",
+      "dica": "No último ano, não vale a pena eleição direta: quem escolhe é outro órgão, e rápido.",
+      "dicaBolso": "Vacância no último ano: eleição indireta, pela Câmara, em trinta dias."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, o Prefeito será julgado, nos crimes comuns da competência da Justiça Estadual, incluídos os crimes dolosos contra a vida, pelo:",
@@ -991,7 +1034,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 85 (Emenda 12/2023)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 85 (Emenda 12/2023)",
+      "dica": "Foro de prerrogativa do Prefeito: não é o juiz de primeira instância da comarca.",
+      "dicaBolso": "Prefeito é julgado no TJ do seu Estado, inclusive em crime doloso contra a vida."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, os Secretários do Município serão escolhidos pelo Prefeito dentre brasileiros, no exercício de seus direitos políticos, maiores de:",
@@ -1029,7 +1074,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 86, § 5º (Emenda 12/2023)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 86, § 5º (Emenda 12/2023)",
+      "dica": "Idade mínima de um adulto, menor que a de outros cargos eleitos.",
+      "dicaBolso": "Secretário municipal: brasileiro, maior de 21 anos e com direitos políticos."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, o montante das despesas do Município em ações e serviços públicos de saúde não será inferior ao seguinte percentual das receitas de impostos e transferências constitucionais:",
@@ -1067,7 +1114,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 132-B, § 2º (Emenda 12/2023)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 132-B, § 2º (Emenda 12/2023)",
+      "dica": "A regra segue a lei federal de saúde dos municípios: um percentual de impostos e transferências.",
+      "dicaBolso": "Saúde municipal: mínimo de quinze por cento das receitas de impostos."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica de Palmital, com a redação das Emendas nº 09/2023 e nº 12/2023, o Regime Próprio de Previdência Social dos Servidores do Município é gerido pelo(a):",
@@ -1105,7 +1154,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 170-A (Emendas 09/2023 e 12/2023)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 170-A (Emendas 09/2023 e 12/2023)",
+      "dica": "É um órgão próprio com o nome do Município, regulamentado por lei específica.",
+      "dicaBolso": "Previdência dos servidores: gerida pelo órgão próprio com o nome do Município e a sigla PREV."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, com as alterações da Emenda nº 12/2023, é assegurada a obtenção de certidões em repartições públicas municipais, para defesa de direitos e esclarecimento de situações de interesse pessoal, no prazo máximo de:",
@@ -1143,7 +1194,8 @@
         "macete": null,
         "atencao": "O prazo é contado em dias úteis."
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 177, II (Emenda 12/2023)"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 177, II (Emenda 12/2023)",
+      "dica": "O prazo é contado em dias úteis."
     },
     {
       "enunciado": "À luz da Lei Orgânica do Município de Palmital, o Município, pessoa jurídica de direito público interno, entidade componente da República Federativa do Brasil, foi criado pela:",
@@ -1181,7 +1233,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 1º"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 1º",
+      "dica": "A lei é estadual e de 1961; a data de instalação é outra, e a de 1951 criou só o distrito.",
+      "dicaBolso": "Palmital: criado por lei estadual de 1961."
     },
     {
       "enunciado": "Nos termos da Lei Orgânica do Município de Palmital, a criação, a organização e a supressão de distritos:",
@@ -1219,7 +1273,8 @@
         "macete": null,
         "atencao": "Plebiscito vem antes do ato; referendo vem depois."
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 7º, § 1º"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 7º, § 1º",
+      "dica": "Mudança de distrito exige ouvir a população diretamente interessada, por consulta formal."
     },
     {
       "enunciado": "Considerando a Lei Orgânica do Município de Palmital, o Presidente da Câmara, ou quem o substituir, somente manifestará seu voto nas hipóteses a seguir. Analise:\nI - Na eleição da Mesa Diretora.\nII - Quando a matéria exigir, para sua aprovação, voto favorável de dois terços ou da maioria absoluta dos membros da Câmara.\nIII - Quando ocorrer empate em qualquer votação no Plenário.\nIV - Em toda votação de projeto de lei ordinária aprovado por maioria simples.\nEstá correto o que se afirma em:",
@@ -1257,7 +1312,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 43"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 43",
+      "dica": "O Presidente só vota em situações excepcionais, não em toda votação por maioria simples.",
+      "dicaBolso": "Presidente da Câmara vota na eleição da Mesa, em quórum especial e no empate."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, as sessões da Câmara somente poderão ser abertas pelo Presidente, por outro membro da Mesa ou pelo Vereador mais idoso entre os presentes, com a presença mínima de:",
@@ -1295,7 +1352,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 40"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 40",
+      "dica": "Para abrir, basta um quórum baixo; para deliberar, a lei exige maioria absoluta.",
+      "dicaBolso": "Abrir sessão: um terço dos membros; deliberar: maioria absoluta."
     },
     {
       "enunciado": "Nos termos da Lei Orgânica do Município de Palmital, ocorrendo vaga de Vereador e não havendo suplente, o Presidente da Câmara comunicará o fato ao Tribunal Regional Eleitoral no prazo de:",
@@ -1333,7 +1392,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 46, §§ 1º a 3º"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 46, §§ 1º a 3º",
+      "dica": "O prazo de comunicação ao TRE é curto, contado em horas.",
+      "dicaBolso": "Vaga sem suplente: avisar o TRE em dois dias."
     },
     {
       "enunciado": "À luz da Lei Orgânica do Município de Palmital, acerca da iniciativa das leis, assinale a alternativa CORRETA:",
@@ -1371,7 +1432,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 52, §§ 1º e 2º"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 52, §§ 1º e 2º",
+      "dica": "Pense no que mexe com despesa de pessoal: só o chefe do Executivo deve iniciar.",
+      "dicaBolso": "Cargos e aumento de remuneração: só o Prefeito propõe."
     },
     {
       "enunciado": "Considerando o processo legislativo previsto na Lei Orgânica do Município de Palmital, julgue as afirmativas:\nI - O veto parcial abrangerá texto integral de artigo, de parágrafo, de inciso ou de alínea.\nII - O veto será apreciado dentro de trinta dias a contar de seu recebimento pela Câmara, só podendo ser rejeitado pelo voto da maioria absoluta dos Vereadores.\nIII - Decorrido o prazo de quinze dias úteis sem manifestação do Prefeito, o silêncio importará em veto total.\nAssinale a alternativa correta:",
@@ -1409,7 +1472,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 55, §§ 1º a 4º"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 55, §§ 1º a 4º",
+      "dica": "Analise cada item: o silêncio do Prefeito produz um efeito já conhecido, e não é veto.",
+      "dicaBolso": "Veto parcial só de texto integral; silêncio do Prefeito é sanção."
     },
     {
       "enunciado": "Segundo a Lei Orgânica do Município de Palmital, os projetos de lei serão discutidos e votados em dois turnos, considerando-se aprovados se obtiverem, em ambos, o quórum exigido, observado o interstício mínimo de:",
@@ -1446,7 +1511,8 @@
         "macete": null,
         "atencao": "Não confunda o interstício do projeto de lei com o da emenda à Lei Orgânica."
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 57"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 57",
+      "dica": "O intervalo entre os dois turnos é curto; não confunda com o da emenda à Lei Orgânica, que é de dias."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, em caso de calamidade pública, o Prefeito poderá adotar medida provisória, com força de lei, para abertura de crédito extraordinário. Essa medida perderá a eficácia, desde a edição, se não for convertida em lei no prazo de:",
@@ -1484,7 +1550,8 @@
         "macete": null,
         "atencao": "Não aplique ao município o prazo da Constituição Federal."
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 60"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 60",
+      "dica": "A medida provisória municipal tem vida curta, medida em dias."
     },
     {
       "enunciado": "Nos termos da Lei Orgânica do Município de Palmital, considera-se definitiva a decisão tomada em plebiscito ou referendo que obtiver:",
@@ -1522,7 +1589,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), arts. 65 e 67, § 1º"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), arts. 65 e 67, § 1º",
+      "dica": "Há dois requisitos: maioria dos votos e quórum mínimo de comparecimento.",
+      "dicaBolso": "Plebiscito vale com maioria dos votos e presença de metade mais um dos eleitores."
     },
     {
       "enunciado": "Conforme a Lei Orgânica do Município de Palmital, o parecer prévio emitido pelo Tribunal de Contas sobre as contas que o Município deve prestar anualmente só deixará de prevalecer por decisão de:",
@@ -1559,7 +1628,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 69, § 3º"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 69, § 3º",
+      "dica": "O parecer do Tribunal de Contas é forte: derrubá-lo exige votação qualificada.",
+      "dicaBolso": "Parecer do Tribunal de Contas só cai por decisão de 2/3 da Câmara."
     },
     {
       "enunciado": "Segundo a Lei Orgânica do Município de Palmital, em caso de impedimento do Prefeito e do Vice-Prefeito, ou vacância dos respectivos cargos, será chamado ao exercício da chefia do Poder Executivo o Presidente da Câmara Municipal. A recusa do Presidente em assumir o cargo de Prefeito implica:",
@@ -1596,7 +1667,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 78, parágrafo único"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 78, parágrafo único",
+      "dica": "A recusa tem consequência no cargo que ele ocupa na própria Câmara, não no mandato.",
+      "dicaBolso": "Presidente que recusa assumir a Prefeitura perde só o cargo na Mesa."
     },
     {
       "enunciado": "De acordo com a Lei Orgânica do Município de Palmital, a formalização dos atos administrativos da competência do Prefeito far-se-á mediante PORTARIA quando se tratar de:",
@@ -1634,7 +1707,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 88, I e II"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 88, I e II",
+      "dica": "Portaria trata de pessoal e de organização interna, não de regulamentar lei.",
+      "dicaBolso": "Portaria: pessoal e comissões; decreto: regulamentos e créditos."
     },
     {
       "enunciado": "Sobre os bens municipais, à luz da Lei Orgânica do Município de Palmital, assinale a alternativa CORRETA:",
@@ -1671,7 +1746,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), arts. 178 e 179"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), arts. 178 e 179",
+      "dica": "Compare os requisitos da venda de imóvel com os casos em que a lei dispensa um deles.",
+      "dicaBolso": "Venda de imóvel: avaliação, autorização da Câmara e licitação."
     },
     {
       "enunciado": "Os concursos públicos para preenchimento de cargos, empregos ou funções na administração municipal de Palmital obedecerão, entre outros critérios previstos na Lei Orgânica, à realização posterior a ____ do encerramento das inscrições, as quais deverão estar abertas por, pelo menos, ____. Assinale a alternativa que preenche corretamente as lacunas:",
@@ -1708,7 +1785,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 169, I"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 169, I",
+      "dica": "São dois prazos diferentes: um de espera após as inscrições e outro de abertura delas.",
+      "dicaBolso": "Concurso: 30 dias depois do fim das inscrições, que ficam abertas 20 dias úteis."
     },
     {
       "enunciado": "Entre os direitos dos servidores públicos municipais previstos na Lei Orgânica do Município de Palmital está a licença especial de:",
@@ -1746,7 +1825,9 @@
         "macete": null,
         "atencao": null
       },
-      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 171, XVIII"
+      "fonte": "Lei Orgânica de Palmital (05/04/1990), art. 171, XVIII",
+      "dica": "A licença especial é concedida a cada cinco anos e mantém os vencimentos.",
+      "dicaBolso": "Licença especial: 3 meses a cada 5 anos, com salário integral."
     }
   ]
 }
