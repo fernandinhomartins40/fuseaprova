@@ -239,6 +239,7 @@ ESTILOS['respdia'] = ESTILOS['v79']  # vídeos de resposta do diário do grupo
 ESTILOS['matematica'] = ESTILOS['aula2']
 ESTILOS['especificos'] = ESTILOS['v2']  # lo-fi suave
 ESTILOS['gerais'] = ESTILOS['aula1']
+ESTILOS['v82'] = ESTILOS['v2']  # vídeo explicativo para o Douglas (parceria): lo-fi suave sob a voz
 
 
 def usa_estilo(nome: str) -> None:

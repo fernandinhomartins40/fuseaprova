@@ -1,0 +1,58 @@
+{
+  "voz": "Pxxu743NJcLUqO1QxfD6",
+  "nomeVoz": "Isabela",
+  "modelo": "eleven_v4",
+  "semente": 1074,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "use_speaker_boost": true,
+    "speed": 1.1
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Aprôva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Para o Douglas: o que é o Fuse Aprova",
+  "dia": "parceria",
+  "falas": {
+    "abertura": [
+      "Oi, Douglas! Que bom ter você com a gente. Neste vídeo eu te mostro o que é o nosso app e como mostrar ele funcionando."
+    ],
+    "oque": [
+      "O Fuse Aprova é um curso preparatório para o concurso da Prefeitura de Palmital.",
+      "Tudo funciona no celular, como um aplicativo. A pessoa estuda onde estiver: no ônibus, na fila, antes de dormir."
+    ],
+    "quem": [
+      "Ele foi feito pra quem está perdido: quem quer fazer o concurso, mas não sabe por onde começar, faz anos que não estuda ou acha que cursinho é caro demais."
+    ],
+    "cargo": [
+      "Funciona assim. Primeiro, a pessoa escolhe o cargo. O app mostra só o que cai na prova daquele cargo, conforme o edital."
+    ],
+    "trilha": [
+      "Depois, ela segue a trilha. São lições curtas, de poucos minutos, uma depois da outra. Não precisa planejar nada: o caminho já está pronto."
+    ],
+    "questao": [
+      "Em cada lição, ela responde questões da banca FAU, que é a banca da prova. São mais de dez mil.",
+      "E se errar, não tem problema: o app explica na hora por que a resposta certa é aquela."
+    ],
+    "revisao": [
+      "O que ela erra volta depois, pra revisar. E ainda tem simulado no formato da prova e videoaulas."
+    ],
+    "sentir": [
+      "E é isso que a gente quer que as pessoas sintam: eu também posso. Ninguém precisa saber por onde começar. O app mostra o caminho."
+    ],
+    "preco": [
+      "Até vinte e um de dezembro, o acesso completo sai por cento e noventa e sete reais, em até seis vezes no cartão. Depois, duzentos e noventa e sete.",
+      "E quem quiser experimentar antes pode fazer vinte questões grátis, sem pagar nada."
+    ],
+    "gravar": [
+      "Agora, a gravação. Grave a tela do celular na vertical, com o modo não perturbe ligado, pra não aparecer notificação.",
+      "Abra o app, escolha um cargo e entre na trilha. Responda duas questões: acerte uma e erre a outra, pra mostrar a explicação. Depois, abra o simulado. Vá devagar, parando uns dois segundos em cada tela."
+    ],
+    "fecho": [
+      "A gente te manda um acesso pra você gravar. Valeu, Douglas! Bora juntos nessa!"
+    ]
+  }
+}

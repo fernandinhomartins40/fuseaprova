@@ -1,0 +1,99 @@
+{
+  "abertura": [
+    {
+      "arquivo": "audio/v82/voz-abertura-1.wav",
+      "segundos": 8.473,
+      "texto": "Oi, Douglas! Que bom ter você com a gente. Neste vídeo eu te mostro o que é o nosso app e como mostrar ele funcionando."
+    }
+  ],
+  "oque": [
+    {
+      "arquivo": "audio/v82/voz-oque-1.wav",
+      "segundos": 5.398,
+      "texto": "O Fuse Aprova é um curso preparatório para o concurso da Prefeitura de Palmital."
+    },
+    {
+      "arquivo": "audio/v82/voz-oque-2.wav",
+      "segundos": 8.607,
+      "texto": "Tudo funciona no celular, como um aplicativo. A pessoa estuda onde estiver: no ônibus, na fila, antes de dormir."
+    }
+  ],
+  "quem": [
+    {
+      "arquivo": "audio/v82/voz-quem-1.wav",
+      "segundos": 10.632,
+      "texto": "Ele foi feito pra quem está perdido: quem quer fazer o concurso, mas não sabe por onde começar, faz anos que não estuda ou acha que cursinho é caro demais."
+    }
+  ],
+  "cargo": [
+    {
+      "arquivo": "audio/v82/voz-cargo-1.wav",
+      "segundos": 8.7,
+      "texto": "Funciona assim. Primeiro, a pessoa escolhe o cargo. O app mostra só o que cai na prova daquele cargo, conforme o edital."
+    }
+  ],
+  "trilha": [
+    {
+      "arquivo": "audio/v82/voz-trilha-1.wav",
+      "segundos": 10.56,
+      "texto": "Depois, ela segue a trilha. São lições curtas, de poucos minutos, uma depois da outra. Não precisa planejar nada: o caminho já está pronto."
+    }
+  ],
+  "questao": [
+    {
+      "arquivo": "audio/v82/voz-questao-1.wav",
+      "segundos": 7.097,
+      "texto": "Em cada lição, ela responde questões da banca FAU, que é a banca da prova. São mais de dez mil."
+    },
+    {
+      "arquivo": "audio/v82/voz-questao-2.wav",
+      "segundos": 6.223,
+      "texto": "E se errar, não tem problema: o app explica na hora por que a resposta certa é aquela."
+    }
+  ],
+  "revisao": [
+    {
+      "arquivo": "audio/v82/voz-revisao-1.wav",
+      "segundos": 7.159,
+      "texto": "O que ela erra volta depois, pra revisar. E ainda tem simulado no formato da prova e videoaulas."
+    }
+  ],
+  "sentir": [
+    {
+      "arquivo": "audio/v82/voz-sentir-1.wav",
+      "segundos": 9.624,
+      "texto": "E é isso que a gente quer que as pessoas sintam: eu também posso. Ninguém precisa saber por onde começar. O app mostra o caminho."
+    }
+  ],
+  "preco": [
+    {
+      "arquivo": "audio/v82/voz-preco-1.wav",
+      "segundos": 9.781,
+      "texto": "Até vinte e um de dezembro, o acesso completo sai por cento e noventa e sete reais, em até seis vezes no cartão. Depois, duzentos e noventa e sete."
+    },
+    {
+      "arquivo": "audio/v82/voz-preco-2.wav",
+      "segundos": 5.922,
+      "texto": "E quem quiser experimentar antes pode fazer vinte questões grátis, sem pagar nada."
+    }
+  ],
+  "gravar": [
+    {
+      "arquivo": "audio/v82/voz-gravar-1.wav",
+      "segundos": 8.518,
+      "texto": "Agora, a gravação. Grave a tela do celular na vertical, com o modo não perturbe ligado, pra não aparecer notificação."
+    },
+    {
+      "arquivo": "audio/v82/voz-gravar-2.wav",
+      "segundos": 15.23,
+      "texto": "Abra o app, escolha um cargo e entre na trilha. Responda duas questões: acerte uma e erre a outra, pra mostrar a explicação. Depois, abra o simulado. Vá devagar, parando uns dois segundos em cada tela."
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/v82/voz-fecho-1.wav",
+      "segundos": 5.223,
+      "texto": "A gente te manda um acesso pra você gravar. Valeu, Douglas! Bora juntos nessa!"
+    }
+  ]
+}
