@@ -20,7 +20,7 @@
     },
     {
      "letra": "C",
-     "texto": "Os alunos assistiram no filme no auditório."
+     "texto": "Os alunos assistiram ao filme no auditório."
     },
     {
      "letra": "D",
@@ -28,10 +28,10 @@
     },
     {
      "letra": "E",
-     "texto": "Os alunos assistiram ao filme no auditório."
+     "texto": "Os alunos assistiram no filme no auditório."
     }
    ],
-   "gabarito": "E",
+   "gabarito": "C",
    "explicacao": "No sentido de \"ver\", \"assistir\" é transitivo indireto e pede a preposição \"a\": \"assistiram ao filme\".",
    "aula": {
     "titulo": "Verbos que pedem a preposição \"a\"",
@@ -56,11 +56,11 @@
     },
     {
      "letra": "B",
-     "texto": "na"
+     "texto": "à"
     },
     {
      "letra": "C",
-     "texto": "à"
+     "texto": "na"
     },
     {
      "letra": "D",
@@ -71,7 +71,7 @@
      "texto": "pela"
     }
    ],
-   "gabarito": "C",
+   "gabarito": "B",
    "explicacao": "\"Obedecer\" pede a preposição \"a\". Como \"sinalização\" é feminina e vem com artigo, ocorre crase: \"obedecer à sinalização\".",
    "aula": {
     "titulo": "Verbos que pedem a preposição \"a\"",
@@ -132,7 +132,7 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "Prefiro mais trabalhar de manhã do que à tarde."
+     "texto": "Prefiro trabalhar de manhã a trabalhar à tarde."
     },
     {
      "letra": "B",
@@ -144,14 +144,14 @@
     },
     {
      "letra": "D",
-     "texto": "Prefiro trabalhar de manhã a trabalhar à tarde."
+     "texto": "Prefiro mais trabalhar de manhã do que à tarde."
     },
     {
      "letra": "E",
      "texto": "Prefiro muito mais trabalhar de manhã que à tarde."
     }
    ],
-   "gabarito": "D",
+   "gabarito": "A",
    "explicacao": "Na norma-padrão, \"preferir\" se constrói como \"preferir algo a algo\", sem \"mais\", \"antes\" ou \"do que\".",
    "aula": {
     "titulo": "Preferir uma coisa a outra",
@@ -175,11 +175,11 @@
     },
     {
      "letra": "B",
-     "texto": "Chegamos à unidade de saúde às 7 horas."
+     "texto": "Chegamos pela unidade de saúde às 7 horas."
     },
     {
      "letra": "C",
-     "texto": "Chegamos pela unidade de saúde às 7 horas."
+     "texto": "Chegamos à unidade de saúde às 7 horas."
     },
     {
      "letra": "D",
@@ -190,7 +190,7 @@
      "texto": "Chegamos para a unidade de saúde às 7 horas."
     }
    ],
-   "gabarito": "B",
+   "gabarito": "C",
    "explicacao": "Na norma-padrão, quem chega, chega \"a\" algum lugar. Com o artigo feminino, ocorre crase: \"à unidade\".",
    "aula": {
     "titulo": "Chegar e ir: a preposição do destino",
@@ -245,31 +245,31 @@
    "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (regência); LUFT, Celso Pedro. Dicionário prático de regência verbal. São Paulo: Ática; CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: regência verbal e nominal)."
   },
   {
-   "enunciado": "Assinale a alternativa em que o verbo \"pagar\" está empregado de acordo com a norma-padrão.",
+   "enunciado": "Assinale a alternativa em que o verbo \"pagar\", com seus dois complementos (o que se paga e a quem se paga), está empregado de acordo com a norma-padrão.",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "A prefeitura pagou os fornecedores com atraso."
+     "texto": "A prefeitura pagou os servidores o salário atrasado."
     },
     {
      "letra": "B",
-     "texto": "A prefeitura pagou para os fornecedores com atraso."
+     "texto": "A prefeitura pagou aos servidores do salário atrasado."
     },
     {
      "letra": "C",
-     "texto": "A prefeitura pagou aos fornecedores com atraso."
+     "texto": "A prefeitura pagou com os servidores o salário atrasado."
     },
     {
      "letra": "D",
-     "texto": "A prefeitura pagou-lhes os fornecedores com atraso."
+     "texto": "A prefeitura pagou o salário atrasado aos servidores."
     },
     {
      "letra": "E",
-     "texto": "A prefeitura pagou com os fornecedores com atraso."
+     "texto": "A prefeitura pagou do salário atrasado aos servidores."
     }
    ],
-   "gabarito": "C",
-   "explicacao": "Na norma-padrão, \"pagar\" tem a pessoa como objeto indireto (com \"a\") e a coisa como objeto direto: \"pagou aos fornecedores\", \"pagou a dívida\".",
+   "gabarito": "D",
+   "explicacao": "Na norma-padrão, \"pagar\" tem a coisa paga como objeto direto (o salário) e a pessoa como objeto indireto, com \"a\" (aos servidores). Com os dois complementos, não pode haver dois objetos diretos (\"pagou os servidores o salário\") nem preposição antes da coisa (\"do salário\").",
    "aula": {
     "titulo": "Pagar, perdoar e informar",
     "texto": "**Pagar** e **perdoar**: a **coisa** é objeto direto e a **pessoa** é objeto indireto (com \"a\"). **Informar** admite dois modelos: informar **algo a alguém** ou informar **alguém de/sobre algo**; nunca os dois complementos com preposição nem os dois sem.",
@@ -289,7 +289,7 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "O pai perdoou ao filho a falta."
+     "texto": "O pai perdoou com o filho a falta."
     },
     {
      "letra": "B",
@@ -301,14 +301,14 @@
     },
     {
      "letra": "D",
-     "texto": "O pai perdoou com o filho a falta."
+     "texto": "O pai perdoou ao filho a falta."
     },
     {
      "letra": "E",
      "texto": "O pai perdoou para o filho da falta."
     }
    ],
-   "gabarito": "A",
+   "gabarito": "D",
    "explicacao": "Em \"perdoar algo a alguém\", a coisa (a falta) é objeto direto e a pessoa (o filho) é objeto indireto, com \"a\".",
    "aula": {
     "titulo": "Pagar, perdoar e informar",
@@ -337,18 +337,18 @@
     },
     {
      "letra": "C",
-     "texto": "Informei aos candidatos sobre do novo prazo."
+     "texto": "Informei os candidatos do novo prazo."
     },
     {
      "letra": "D",
-     "texto": "Informei os candidatos do novo prazo."
+     "texto": "Informei aos candidatos sobre do novo prazo."
     },
     {
      "letra": "E",
      "texto": "Informei-lhes sobre do novo prazo."
     }
    ],
-   "gabarito": "D",
+   "gabarito": "C",
    "explicacao": "\"Informar\" aceita \"informar alguém de algo\" (os candidatos do prazo) ou \"informar algo a alguém\" (o prazo aos candidatos). Não se usam os dois complementos com preposição, como em \"informei-lhes do prazo\".",
    "aula": {
     "titulo": "Pagar, perdoar e informar",
@@ -420,14 +420,14 @@
     },
     {
      "letra": "D",
-     "texto": "Me lembrei a reunião só à noite."
+     "texto": "Lembrei-me da reunião só à noite."
     },
     {
      "letra": "E",
-     "texto": "Lembrei-me da reunião só à noite."
+     "texto": "Me lembrei a reunião só à noite."
     }
    ],
-   "gabarito": "E",
+   "gabarito": "D",
    "explicacao": "Com pronome, \"lembrar-se de\": \"lembrei-me da reunião\". Sem pronome, \"lembrei a reunião\". \"Lembrei da reunião\" mistura as duas formas.",
    "aula": {
     "titulo": "Esquecer, lembrar e simpatizar",
@@ -443,7 +443,7 @@
    "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (regência); LUFT, Celso Pedro. Dicionário prático de regência verbal. São Paulo: Ática; CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: regência verbal e nominal)."
   },
   {
-   "enunciado": "Assinale a alternativa que está de acordo com a norma-padrão.",
+   "enunciado": "Assinale a alternativa em que o verbo \"simpatizar\" está empregado de acordo com a norma-padrão.",
    "alternativas": [
     {
      "letra": "A",
@@ -455,18 +455,18 @@
     },
     {
      "letra": "C",
-     "texto": "Simpatizei com o novo projeto."
+     "texto": "Simpatizei o novo projeto."
     },
     {
      "letra": "D",
-     "texto": "Simpatizei o novo projeto."
+     "texto": "Simpatizei com o novo projeto."
     },
     {
      "letra": "E",
      "texto": "Simpatizei-me pelo novo projeto."
     }
    ],
-   "gabarito": "C",
+   "gabarito": "D",
    "explicacao": "\"Simpatizar\" pede a preposição \"com\" e não é verbo pronominal: \"simpatizei com o projeto\".",
    "aula": {
     "titulo": "Esquecer, lembrar e simpatizar",
@@ -508,7 +508,7 @@
    "gabarito": "A",
    "explicacao": "Na norma-padrão, \"namorar\" é transitivo direto: namora-se alguém, sem preposição.",
    "aula": {
-    "titulo": "Namorar, custar e implicar",
+    "titulo": "Namorar e custar",
     "texto": "**Namorar** é transitivo direto: namora-se **alguém** (sem \"com\"). **Custar**, no sentido de ser difícil, tem como sujeito a **coisa difícil**: \"Custou-me aceitar\", e não \"Eu custei a aceitar\".",
     "exemplos": [
      "Joana namora o vizinho.",
@@ -529,7 +529,7 @@
     },
     {
      "letra": "B",
-     "texto": "Os servidores custaram a entender o novo sistema."
+     "texto": "Custou-me entender o novo sistema."
     },
     {
      "letra": "C",
@@ -537,17 +537,17 @@
     },
     {
      "letra": "D",
-     "texto": "Custou-me entender o novo sistema."
+     "texto": "Os servidores custaram a entender o novo sistema."
     },
     {
      "letra": "E",
      "texto": "Nós custamos em entender o novo sistema."
     }
    ],
-   "gabarito": "D",
+   "gabarito": "B",
    "explicacao": "No sentido de \"ser difícil\", o sujeito de \"custar\" é a coisa difícil (\"entender o sistema\") e a pessoa é objeto indireto (\"me\"): \"Custou-me entender\".",
    "aula": {
-    "titulo": "Namorar, custar e implicar",
+    "titulo": "Namorar e custar",
     "texto": "**Namorar** é transitivo direto: namora-se **alguém** (sem \"com\"). **Custar**, no sentido de ser difícil, tem como sujeito a **coisa difícil**: \"Custou-me aceitar\", e não \"Eu custei a aceitar\".",
     "exemplos": [
      "Joana namora o vizinho.",
@@ -564,11 +564,11 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "O servidor, residente à Rua das Flores, foi convocado."
+     "texto": "O servidor, residente na Rua das Flores, foi convocado."
     },
     {
      "letra": "B",
-     "texto": "O servidor, residente na Rua das Flores, foi convocado."
+     "texto": "O servidor, residente à Rua das Flores, foi convocado."
     },
     {
      "letra": "C",
@@ -583,7 +583,7 @@
      "texto": "O servidor, residente com a Rua das Flores, foi convocado."
     }
    ],
-   "gabarito": "B",
+   "gabarito": "A",
    "explicacao": "\"Residente\", \"residir\" e \"situado\" pedem a preposição \"em\": \"residente na Rua das Flores\".",
    "aula": {
     "titulo": "Regência nominal",
@@ -644,7 +644,7 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "Este é o material que precisamos para a aula."
+     "texto": "Este é o material de que precisamos para a aula."
     },
     {
      "letra": "B",
@@ -652,7 +652,7 @@
     },
     {
      "letra": "C",
-     "texto": "Este é o material de que precisamos para a aula."
+     "texto": "Este é o material que precisamos para a aula."
     },
     {
      "letra": "D",
@@ -663,7 +663,7 @@
      "texto": "Este é o material com que precisamos para a aula."
     }
    ],
-   "gabarito": "C",
+   "gabarito": "A",
    "explicacao": "Quem precisa, precisa \"de\" algo. A preposição vai antes do relativo: \"o material de que precisamos\".",
    "aula": {
     "titulo": "Preposição antes do pronome relativo",
@@ -680,11 +680,11 @@
    "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (regência); LUFT, Celso Pedro. Dicionário prático de regência verbal. São Paulo: Ática; CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: regência verbal e nominal)."
   },
   {
-   "enunciado": "Assinale a alternativa que está de acordo com a norma-padrão.",
+   "enunciado": "Assinale a alternativa que está de acordo com a norma-padrão quanto à regência dos verbos nas orações iniciadas por pronome relativo.",
    "alternativas": [
     {
      "letra": "A",
-     "texto": "A palestra a que assisti foi esclarecedora."
+     "texto": "A lei que me refiro mudou em 2026."
     },
     {
      "letra": "B",
@@ -700,10 +700,10 @@
     },
     {
      "letra": "E",
-     "texto": "A lei que me refiro mudou em 2026."
+     "texto": "A palestra a que assisti foi esclarecedora."
     }
    ],
-   "gabarito": "A",
+   "gabarito": "E",
    "explicacao": "\"Assistir\" (ver) pede \"a\": \"a palestra a que assisti\". Nas outras faltou a preposição: \"a que aspiro\", \"a que assisti\", \"em que confio\", \"a que me refiro\".",
    "aula": {
     "titulo": "Preposição antes do pronome relativo",
@@ -716,6 +716,126 @@
     ],
     "macete": "Monte a frase na ordem direta e veja se o verbo pede preposição.",
     "atencao": "\"O filme que assisti\" omite a preposição exigida por \"assistir a\"."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (regência); LUFT, Celso Pedro. Dicionário prático de regência verbal. São Paulo: Ática; CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: regência verbal e nominal)."
+  },
+  {
+   "enunciado": "Na frase \"Os motoristas obedecem ao guarda de trânsito\", o complemento verbal pode ser substituído por pronome oblíquo. Assinale a alternativa em que a substituição está de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os motoristas obedecem-no."
+    },
+    {
+     "letra": "B",
+     "texto": "Os motoristas obedecem-na."
+    },
+    {
+     "letra": "C",
+     "texto": "Os motoristas obedecem-o."
+    },
+    {
+     "letra": "D",
+     "texto": "Os motoristas obedecem-lo."
+    },
+    {
+     "letra": "E",
+     "texto": "Os motoristas obedecem-lhe."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "\"Obedecer\" é transitivo indireto (obedecer a alguém). O pronome que substitui o objeto indireto de pessoa é \"lhe\": \"obedecem-lhe\". \"O\", \"no\", \"lo\" e \"na\" substituem objeto direto.",
+   "aula": {
+    "titulo": "Verbos que pedem a preposição \"a\"",
+    "texto": "Na norma-padrão, alguns verbos pedem complemento com **a**: **assistir** (no sentido de ver), **obedecer/desobedecer**, **aspirar** (no sentido de desejar), **visar** (no sentido de ter como objetivo) e **ir/chegar** (destino). Antes de palavra feminina com artigo, o \"a\" vira crase: **à**.",
+    "exemplos": [
+     "Assistimos **ao** show; assistimos **à** peça.",
+     "Os alunos obedecem **ao** regulamento.",
+     "Ela aspira **à** vaga de coordenadora.",
+     "Cheguei **à** cidade cedo."
+    ],
+    "macete": "Troque por uma palavra masculina: se aparecer \"ao\", no feminino é \"à\".",
+    "atencao": "\"Assistir\" no sentido de **ajudar** é transitivo direto: \"O médico assistiu o paciente\"."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (regência); LUFT, Celso Pedro. Dicionário prático de regência verbal. São Paulo: Ática; CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: regência verbal e nominal)."
+  },
+  {
+   "enunciado": "Assinale a alternativa que preenche CORRETAMENTE as lacunas, segundo a norma-padrão: \"A proposta é compatível ____ orçamento do município, e a equipe é contrária ____ desperdício de material.\"",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "no / do"
+    },
+    {
+     "letra": "B",
+     "texto": "ao / pelo"
+    },
+    {
+     "letra": "C",
+     "texto": "com o / ao"
+    },
+    {
+     "letra": "D",
+     "texto": "com o / pelo"
+    },
+    {
+     "letra": "E",
+     "texto": "do / com o"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "\"Compatível\" pede a preposição \"com\" (compatível com o orçamento). \"Contrário\" pede \"a\"; somada ao artigo \"o\", forma \"ao\" (contrária ao desperdício).",
+   "aula": {
+    "titulo": "Regência nominal",
+    "texto": "Substantivos, adjetivos e advérbios também pedem preposições certas. Alguns: **residente em**, **situado em**, **acessível a**, **favorável a/contrário a**, **apto a/para**, **necessidade de**, **obediência a**, **respeito a/por**, **ansioso por**.",
+    "exemplos": [
+     "Servidor residente **na** Rua das Flores.",
+     "Prédio situado **na** avenida central.",
+     "Parecer favorável **ao** pedido.",
+     "Obediência **às** normas."
+    ],
+    "macete": "Endereço pede \"em\": quem reside, reside **em**.",
+    "atencao": "\"Residente à rua\" é forma criticada pela norma-padrão."
+   },
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (regência); LUFT, Celso Pedro. Dicionário prático de regência verbal. São Paulo: Ática; CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: regência verbal e nominal)."
+  },
+  {
+   "enunciado": "Assinale a alternativa CORRETA quanto à regência verbal, de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os servidores aspiram o cargo de chefia."
+    },
+    {
+     "letra": "B",
+     "texto": "O médico assistiu o paciente durante toda a noite."
+    },
+    {
+     "letra": "C",
+     "texto": "Esqueci da senha do sistema na hora do atendimento."
+    },
+    {
+     "letra": "D",
+     "texto": "Os moradores chegaram na praça antes do prefeito."
+    },
+    {
+     "letra": "E",
+     "texto": "Prefiro mais o turno da manhã do que o da tarde."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "\"Assistir\", no sentido de \"prestar assistência, ajudar\", é transitivo direto: \"assistiu o paciente\". Nas outras: \"aspiram ao cargo\" (desejar), \"esqueci a senha\" ou \"esqueci-me da senha\", \"chegaram à praça\" e \"prefiro o turno da manhã ao da tarde\".",
+   "aula": {
+    "titulo": "Verbos que pedem a preposição \"a\"",
+    "texto": "Na norma-padrão, alguns verbos pedem complemento com **a**: **assistir** (no sentido de ver), **obedecer/desobedecer**, **aspirar** (no sentido de desejar), **visar** (no sentido de ter como objetivo) e **ir/chegar** (destino). Antes de palavra feminina com artigo, o \"a\" vira crase: **à**.",
+    "exemplos": [
+     "Assistimos **ao** show; assistimos **à** peça.",
+     "Os alunos obedecem **ao** regulamento.",
+     "Ela aspira **à** vaga de coordenadora.",
+     "Cheguei **à** cidade cedo."
+    ],
+    "macete": "Troque por uma palavra masculina: se aparecer \"ao\", no feminino é \"à\".",
+    "atencao": "\"Assistir\" no sentido de **ajudar** é transitivo direto: \"O médico assistiu o paciente\"."
    },
    "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (regência); LUFT, Celso Pedro. Dicionário prático de regência verbal. São Paulo: Ática; CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional. Item do Anexo II do edital de Palmital-PR 2026 (Língua Portuguesa: regência verbal e nominal)."
   }

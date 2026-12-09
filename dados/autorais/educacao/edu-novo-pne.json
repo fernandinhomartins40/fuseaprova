@@ -20,7 +20,7 @@
     },
     {
      "letra": "C",
-     "texto": "10 anos, contados de 1º de janeiro de 2025."
+     "texto": "10 anos, contados da publicação da lei."
     },
     {
      "letra": "D",
@@ -28,10 +28,10 @@
     },
     {
      "letra": "E",
-     "texto": "10 anos, contados da publicação da lei."
+     "texto": "10 anos, contados de 1º de janeiro de 2025."
     }
    ],
-   "gabarito": "E",
+   "gabarito": "C",
    "explicacao": "O art. 1º aprova o PNE \"com duração de 10 (dez) anos a contar da publicação desta Lei\", para cumprir o art. 214 da Constituição.",
    "aula": {
     "titulo": "O que é o Novo PNE",
@@ -59,7 +59,7 @@
     },
     {
      "letra": "C",
-     "texto": "metas."
+     "texto": "conferências."
     },
     {
      "letra": "D",
@@ -67,10 +67,10 @@
     },
     {
      "letra": "E",
-     "texto": "conferências."
+     "texto": "metas."
     }
    ],
-   "gabarito": "C",
+   "gabarito": "E",
    "explicacao": "O art. 2º, III, define metas como referências qualitativas e quantitativas com prazo. Diretrizes são orientações gerais; objetivos são as mudanças esperadas; estratégias são as ações propostas aos governos.",
    "aula": {
     "titulo": "O que é o Novo PNE",
@@ -90,11 +90,11 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "estratégias."
+     "texto": "metas."
     },
     {
      "letra": "B",
-     "texto": "metas."
+     "texto": "estratégias."
     },
     {
      "letra": "C",
@@ -109,7 +109,7 @@
      "texto": "projeções do Inep."
     }
    ],
-   "gabarito": "A",
+   "gabarito": "B",
    "explicacao": "É a definição de estratégias do art. 2º, IV.",
    "aula": {
     "titulo": "O que é o Novo PNE",
@@ -168,11 +168,11 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "6 meses da publicação do PNE."
+     "texto": "15 meses da publicação do PNE."
     },
     {
      "letra": "B",
-     "texto": "15 meses da publicação do PNE."
+     "texto": "6 meses da publicação do PNE."
     },
     {
      "letra": "C",
@@ -187,7 +187,7 @@
      "texto": "5 anos da publicação do PNE."
     }
    ],
-   "gabarito": "B",
+   "gabarito": "A",
    "explicacao": "O art. 34 fixa até 12 meses para Estados e DF e até 15 meses para os Municípios. O art. 6º exige que os planos sejam elaborados mediante lei específica, de duração decenal.",
    "aula": {
     "titulo": "Planos estaduais e municipais",
@@ -211,7 +211,7 @@
     },
     {
      "letra": "B",
-     "texto": "são elaborados exclusivamente pelo Ministério da Educação."
+     "texto": "devem ser elaborados mediante lei específica, com participação da comunidade educacional e da sociedade civil."
     },
     {
      "letra": "C",
@@ -223,10 +223,10 @@
     },
     {
      "letra": "E",
-     "texto": "devem ser elaborados mediante lei específica, com participação da comunidade educacional e da sociedade civil."
+     "texto": "são elaborados exclusivamente pelo Ministério da Educação."
     }
    ],
-   "gabarito": "E",
+   "gabarito": "B",
    "explicacao": "O art. 6º exige lei específica, de duração decenal, e o § 1º prevê a participação de representantes da comunidade educacional e da sociedade civil, inclusive de forma virtual, considerando as conferências de educação.",
    "aula": {
     "titulo": "Planos estaduais e municipais",
@@ -285,7 +285,7 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "instância consultiva permanente de participação social, que acompanha as metas e coordena as conferências nacionais."
+     "texto": "comissão do Senado Federal encarregada de fiscalizar o PNE."
     },
     {
      "letra": "B",
@@ -297,14 +297,14 @@
     },
     {
      "letra": "D",
-     "texto": "comissão do Senado Federal encarregada de fiscalizar o PNE."
+     "texto": "instância consultiva permanente de participação social, que acompanha as metas e coordena as conferências nacionais."
     },
     {
      "letra": "E",
      "texto": "conselho que escolhe os diretores das escolas públicas."
     }
    ],
-   "gabarito": "A",
+   "gabarito": "D",
    "explicacao": "O art. 10 define o FNE como instância consultiva permanente de participação social. Compete a ele acompanhar a implementação das metas e coordenar as conferências nacionais de educação. Quem calcula os indicadores é o Inep.",
    "aula": {
     "titulo": "Quem acompanha o PNE",
@@ -324,7 +324,7 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "uma única vez, no último ano do plano."
+     "texto": "no mínimo duas vezes, com intervalo de até 4 anos entre elas, precedidas de conferências estaduais, distritais e municipais."
     },
     {
      "letra": "B",
@@ -336,14 +336,14 @@
     },
     {
      "letra": "D",
-     "texto": "no mínimo duas vezes, com intervalo de até 4 anos entre elas, precedidas de conferências estaduais, distritais e municipais."
+     "texto": "uma única vez, no último ano do plano."
     },
     {
      "letra": "E",
      "texto": "somente quando convocadas pelo Congresso Nacional."
     }
    ],
-   "gabarito": "D",
+   "gabarito": "A",
    "explicacao": "O art. 9º prevê no mínimo 2 conferências nacionais, precedidas das estaduais, distritais e municipais e articuladas pelo FNE. O § 1º fixa o intervalo de até 4 anos, admitindo convocação extraordinária.",
    "aula": {
     "titulo": "Quem acompanha o PNE",
@@ -363,11 +363,11 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "5% do PIB até o 5º ano e 7% até o fim do decênio."
+     "texto": "7,5% do PIB até o 7º ano de vigência e 10% do PIB até o fim do decênio."
     },
     {
      "letra": "B",
-     "texto": "7,5% do PIB até o 7º ano de vigência e 10% do PIB até o fim do decênio."
+     "texto": "5% do PIB até o 5º ano e 7% até o fim do decênio."
     },
     {
      "letra": "C",
@@ -382,7 +382,7 @@
      "texto": "25% da receita de impostos, sem metas em relação ao PIB."
     }
    ],
-   "gabarito": "B",
+   "gabarito": "A",
    "explicacao": "A meta 19.a fixa 7,5% do PIB até o sétimo ano de vigência e 10% do PIB até o final do decênio.",
    "aula": {
     "titulo": "Dinheiro para a educação no PNE",
@@ -406,7 +406,7 @@
     },
     {
      "letra": "B",
-     "texto": "somente aos Municípios com mais de 100 mil habitantes."
+     "texto": "em acréscimo aos recursos vinculados pelo art. 212 da Constituição, priorizada a infraestrutura da educação básica."
     },
     {
      "letra": "C",
@@ -418,10 +418,10 @@
     },
     {
      "letra": "E",
-     "texto": "em acréscimo aos recursos vinculados pelo art. 212 da Constituição, priorizada a infraestrutura da educação básica."
+     "texto": "somente aos Municípios com mais de 100 mil habitantes."
     }
    ],
-   "gabarito": "E",
+   "gabarito": "B",
    "explicacao": "O art. 18 destina esses recursos à educação pública, para cumprir a meta de financiamento, priorizada a infraestrutura da educação básica. O parágrafo único diz que isso ocorre em acréscimo aos recursos vinculados do art. 212 da CF.",
    "aula": {
     "titulo": "Dinheiro para a educação no PNE",
@@ -441,7 +441,7 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "substituir o FUNDEB no financiamento da educação básica."
+     "texto": "garantir, até o final do terceiro ano de vigência do PNE, as condições mínimas de infraestrutura de funcionamento e salubridade de todas as escolas públicas de educação básica."
     },
     {
      "letra": "B",
@@ -449,7 +449,7 @@
     },
     {
      "letra": "C",
-     "texto": "garantir, até o final do terceiro ano de vigência do PNE, as condições mínimas de infraestrutura de funcionamento e salubridade de todas as escolas públicas de educação básica."
+     "texto": "substituir o FUNDEB no financiamento da educação básica."
     },
     {
      "letra": "D",
@@ -460,7 +460,7 @@
      "texto": "destinar no máximo 50% dos seus recursos à educação básica."
     }
    ],
-   "gabarito": "C",
+   "gabarito": "A",
    "explicacao": "O art. 22, I, prevê as condições mínimas até o final do terceiro ano de vigência. O art. 24 manda destinar no mínimo 85% dos recursos do Programa à educação básica.",
    "aula": {
     "titulo": "Dinheiro para a educação no PNE",
@@ -527,18 +527,18 @@
     },
     {
      "letra": "C",
-     "texto": "terceiro ano do ensino fundamental."
+     "texto": "segundo ano do ensino fundamental."
     },
     {
      "letra": "D",
-     "texto": "segundo ano do ensino fundamental."
+     "texto": "terceiro ano do ensino fundamental."
     },
     {
      "letra": "E",
      "texto": "quinto ano do ensino fundamental."
     }
    ],
-   "gabarito": "D",
+   "gabarito": "C",
    "explicacao": "A meta 3.a fixa a alfabetização ao final do segundo ano do ensino fundamental: no mínimo 80% das crianças até o quinto ano de vigência e todas até o final do decênio.",
    "aula": {
     "titulo": "Metas da educação básica",
@@ -562,7 +562,7 @@
     },
     {
      "letra": "B",
-     "texto": "universalizar, até o segundo ano de vigência, o acesso à pré-escola para todas as crianças de 4 a 5 anos."
+     "texto": "extinguir a pré-escola, incorporando-a ao ensino fundamental."
     },
     {
      "letra": "C",
@@ -574,10 +574,10 @@
     },
     {
      "letra": "E",
-     "texto": "extinguir a pré-escola, incorporando-a ao ensino fundamental."
+     "texto": "universalizar, até o segundo ano de vigência, o acesso à pré-escola para todas as crianças de 4 a 5 anos."
     }
    ],
-   "gabarito": "B",
+   "gabarito": "E",
    "explicacao": "A meta 1.c manda universalizar a pré-escola (4 e 5 anos) até o segundo ano de vigência. Para a creche, a meta 1.a prevê atender 100% da demanda manifesta e, no país, ao menos 60% das crianças de até 3 anos até o fim do plano.",
    "aula": {
     "titulo": "Metas da educação básica",
@@ -605,7 +605,7 @@
     },
     {
      "letra": "C",
-     "texto": "9 horas diárias ou 45 semanais."
+     "texto": "7 horas diárias ou 35 semanais."
     },
     {
      "letra": "D",
@@ -613,10 +613,10 @@
     },
     {
      "letra": "E",
-     "texto": "7 horas diárias ou 35 semanais."
+     "texto": "9 horas diárias ou 45 semanais."
     }
    ],
-   "gabarito": "E",
+   "gabarito": "C",
    "explicacao": "A meta 6.a fala em jornada mínima de 7 horas diárias ou 35 horas semanais, preferencialmente em turno único.",
    "aula": {
     "titulo": "Tempo integral e educação digital",
@@ -644,7 +644,7 @@
     },
     {
      "letra": "C",
-     "texto": "pensamento computacional, mundo digital e cultura digital."
+     "texto": "leitura, escrita e oralidade digitais."
     },
     {
      "letra": "D",
@@ -652,10 +652,10 @@
     },
     {
      "letra": "E",
-     "texto": "leitura, escrita e oralidade digitais."
+     "texto": "pensamento computacional, mundo digital e cultura digital."
     }
    ],
-   "gabarito": "C",
+   "gabarito": "E",
    "explicacao": "O Objetivo 7 e a meta 7.b citam as 3 dimensões da BNCC para a educação digital: pensamento computacional, mundo digital e cultura digital.",
    "aula": {
     "titulo": "Tempo integral e educação digital",
@@ -675,7 +675,7 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "2/3 da carga horária para atividades de interação com os educandos."
+     "texto": "1/3 da carga horária para atividades de interação com os educandos."
     },
     {
      "letra": "B",
@@ -687,14 +687,14 @@
     },
     {
      "letra": "D",
-     "texto": "1/3 da carga horária para atividades de interação com os educandos."
+     "texto": "2/3 da carga horária para atividades de interação com os educandos."
     },
     {
      "letra": "E",
      "texto": "toda a carga horária para atividades de interação com os educandos."
     }
    ],
-   "gabarito": "A",
+   "gabarito": "D",
    "explicacao": "A meta 17.c fixa o máximo de 2/3 (dois terços) da carga horária em interação com os educandos. O restante fica para outras atividades, como planejamento.",
    "aula": {
     "titulo": "Profissionais da educação e gestão democrática",
@@ -722,18 +722,18 @@
     },
     {
      "letra": "C",
-     "texto": "A meta 17.d permite que até 70% dos profissionais do magistério estejam sem cargo efetivo."
+     "texto": "A meta 17.a prevê que, até o quinto ano de vigência, todos os docentes da educação básica tenham formação específica em nível superior."
     },
     {
      "letra": "D",
-     "texto": "A meta 17.a prevê que, até o quinto ano de vigência, todos os docentes da educação básica tenham formação específica em nível superior."
+     "texto": "A meta 17.d permite que até 70% dos profissionais do magistério estejam sem cargo efetivo."
     },
     {
      "letra": "E",
      "texto": "O PNE não trata de planos de carreira."
     }
    ],
-   "gabarito": "D",
+   "gabarito": "C",
    "explicacao": "A meta 17.a prevê formação superior específica para todos os docentes até o 5º ano de vigência: pedagogia para a educação infantil e os anos iniciais, licenciatura na área para os demais. A 17.d limita a 30% os profissionais sem cargo efetivo, e a 17.b busca equiparar o rendimento ao de outras ocupações com escolaridade equivalente.",
    "aula": {
     "titulo": "Profissionais da educação e gestão democrática",
@@ -757,7 +757,7 @@
     },
     {
      "letra": "B",
-     "texto": "por processo seletivo fundamentado em critérios técnicos de mérito e desempenho, seguido de escuta da comunidade escolar."
+     "texto": "pelo Conselho Nacional de Educação."
     },
     {
      "letra": "C",
@@ -769,10 +769,10 @@
     },
     {
      "letra": "E",
-     "texto": "pelo Conselho Nacional de Educação."
+     "texto": "por processo seletivo fundamentado em critérios técnicos de mérito e desempenho, seguido de escuta da comunidade escolar."
     }
    ],
-   "gabarito": "B",
+   "gabarito": "E",
    "explicacao": "A meta 18.a prevê processo seletivo com critérios técnicos de mérito e desempenho, seguido de escuta da comunidade escolar. A meta 18.b exige conselhos escolares em todas as escolas públicas.",
    "aula": {
     "titulo": "Profissionais da educação e gestão democrática",
@@ -786,6 +786,162 @@
     "atencao": "A meta 18.a não fala em eleição direta pura nem em indicação política: é seleção técnica + escuta."
    },
    "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), Anexo I, Meta 18.a. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "A Lei nº 15.388/2026 aprovou o Plano Nacional de Educação (PNE) para o decênio 2026-2036 e definiu como ele será acompanhado. Sobre o tema, analise as afirmativas:\nI - Diretrizes são as orientações gerais que fundamentam a formulação dos objetivos, das metas e das estratégias do PNE.\nII - O Anexo I da lei organiza o plano em 19 objetivos, cada um com suas metas e estratégias.\nIII - O Fórum Nacional de Educação (FNE) é instância deliberativa, à qual cabe aprovar a revisão das metas.\nIV - O Inep monitora as metas, com publicação bienal, até 31 de março, dos índices referentes aos 2 exercícios anteriores.\nAssinale a alternativa CORRETA:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas I e II estão corretas."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas II e III estão corretas."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas III e IV estão corretas."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas I, II e IV estão corretas."
+    },
+    {
+     "letra": "E",
+     "texto": "Todas estão corretas."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "I está no art. 2º, I. II: o Anexo I tem 19 objetivos. IV está no art. 11. III está errada: o FNE é instância consultiva permanente de participação social (art. 10), e a revisão das metas, em até 5 anos, se baseia nos indicadores do Inep e nas decisões da instância tripartite (art. 29).",
+   "aula": {
+    "titulo": "Quem acompanha o PNE",
+    "texto": "O **Inep** monitora as metas e publica os índices **a cada 2 anos, até 31 de março**. O **Fórum Nacional de Educação (FNE)** é instância **consultiva** de participação social e coordena as **conferências nacionais** (no mínimo 2, com até 4 anos de intervalo). No MEC funciona uma instância **tripartite** (União, Estados e Municípios).",
+    "exemplos": [
+     "Monitoram: MEC, CNE, comissões de educação da Câmara e do Senado e FNE.",
+     "O IBGE apoia o Inep com dados.",
+     "A primeira publicação do monitoramento sai após 18 meses de vigência."
+    ],
+    "macete": "Inep mede; FNE escuta e coordena conferências.",
+    "atencao": "O FNE é **consultivo**, não deliberativo."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), arts. 2º, 10, 11 e 29 e Anexo I. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Conforme o art. 8º, § 1º, da Lei nº 15.388/2026, as atividades de monitoramento e avaliação do PNE serão realizadas com a participação dos órgãos e instâncias abaixo, EXCETO:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ministério da Educação."
+    },
+    {
+     "letra": "B",
+     "texto": "Tribunal de Contas da União (TCU)."
+    },
+    {
+     "letra": "C",
+     "texto": "Comissão de Educação da Câmara dos Deputados."
+    },
+    {
+     "letra": "D",
+     "texto": "Conselho Nacional de Educação (CNE)."
+    },
+    {
+     "letra": "E",
+     "texto": "Fórum Nacional de Educação (FNE)."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 8º, § 1º, lista: Ministério da Educação, CNE, Comissão de Educação da Câmara dos Deputados, Comissão de Educação e Cultura do Senado Federal e FNE. O TCU não está na lista.",
+   "aula": {
+    "titulo": "Quem acompanha o PNE",
+    "texto": "O **Inep** monitora as metas e publica os índices **a cada 2 anos, até 31 de março**. O **Fórum Nacional de Educação (FNE)** é instância **consultiva** de participação social e coordena as **conferências nacionais** (no mínimo 2, com até 4 anos de intervalo). No MEC funciona uma instância **tripartite** (União, Estados e Municípios).",
+    "exemplos": [
+     "Monitoram: MEC, CNE, comissões de educação da Câmara e do Senado e FNE.",
+     "O IBGE apoia o Inep com dados.",
+     "A primeira publicação do monitoramento sai após 18 meses de vigência."
+    ],
+    "macete": "Inep mede; FNE escuta e coordena conferências.",
+    "atencao": "O FNE é **consultivo**, não deliberativo."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), art. 8º, § 1º. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "A meta 7.a do Novo PNE trata da conectividade das escolas públicas da educação básica à internet de alta velocidade para uso pedagógico, inclusive com redes wi-fi. Os percentuais de escolas previstos nessa meta são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "50% até o quinto ano de vigência e 75% até o final do decênio, sem meta de universalização."
+    },
+    {
+     "letra": "B",
+     "texto": "100% das escolas já no primeiro ano de vigência."
+    },
+    {
+     "letra": "C",
+     "texto": "25% até o segundo ano de vigência, 50% ao final do quinto ano e 75% até o final do decênio."
+    },
+    {
+     "letra": "D",
+     "texto": "50% até o segundo ano de vigência, 75% ao final do quinto ano e todas até o final do decênio."
+    },
+    {
+     "letra": "E",
+     "texto": "75% até o segundo ano de vigência e todas ao final do quinto ano."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A meta 7.a prevê conectividade em 50% das escolas públicas da educação básica até o segundo ano de vigência, 75% ao final do quinto ano e todas até o final do decênio.",
+   "aula": {
+    "titulo": "Tempo integral e educação digital",
+    "texto": "Tempo integral, no PNE, é jornada de **no mínimo 7 horas diárias ou 35 semanais**. A meta 6.a chega a **65% das escolas públicas e 50% dos estudantes** no fim do plano. O objetivo 7 trata da **educação digital**: conectividade de alta velocidade com wi-fi e as 3 dimensões da BNCC: **pensamento computacional, mundo digital e cultura digital**.",
+    "exemplos": [
+     "Até o 5º ano de vigência: tempo integral em 50% das escolas, para 35% dos estudantes.",
+     "Internet: 50% das escolas no 2º ano, 75% no 5º, todas no fim.",
+     "Estratégia 7.18: diretrizes do CNE para plataformas e IA, respeitando a LGPD e o ECA Digital."
+    ],
+    "macete": "7 horas por dia = 35 por semana.",
+    "atencao": "Tempo integral não é \"6 horas\": o mínimo é 7."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), Anexo I, Meta 7.a. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Segundo a Lei nº 15.388/2026, as metas previstas no Anexo I do PNE poderão ser revisadas, no que couber:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a qualquer tempo, por decreto do Presidente da República."
+    },
+    {
+     "letra": "B",
+     "texto": "no prazo de 5 anos, contado da publicação da lei, com base nos indicadores apurados pelo Inep e nas decisões da instância tripartite."
+    },
+    {
+     "letra": "C",
+     "texto": "somente após o fim do decênio, no próximo PNE."
+    },
+    {
+     "letra": "D",
+     "texto": "anualmente, pelo Fórum Nacional de Educação."
+    },
+    {
+     "letra": "E",
+     "texto": "a cada conferência municipal de educação."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 29 permite revisar as metas no prazo de 5 anos da publicação, de acordo com os indicadores e valores de referência apurados pelo Inep e com base nas decisões da instância tripartite do art. 7º, § 3º, na forma de regulamento.",
+   "aula": {
+    "titulo": "Quem acompanha o PNE",
+    "texto": "O **Inep** monitora as metas e publica os índices **a cada 2 anos, até 31 de março**. O **Fórum Nacional de Educação (FNE)** é instância **consultiva** de participação social e coordena as **conferências nacionais** (no mínimo 2, com até 4 anos de intervalo). No MEC funciona uma instância **tripartite** (União, Estados e Municípios).",
+    "exemplos": [
+     "Monitoram: MEC, CNE, comissões de educação da Câmara e do Senado e FNE.",
+     "O IBGE apoia o Inep com dados.",
+     "A primeira publicação do monitoramento sai após 18 meses de vigência."
+    ],
+    "macete": "Inep mede; FNE escuta e coordena conferências.",
+    "atencao": "O FNE é **consultivo**, não deliberativo."
+   },
+   "fonte": "Lei nº 15.388, de 14/04/2026 (Novo PNE), art. 29. Texto oficial: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15388-14-abril-2026-798950-normaatualizada-pl.html (mesmo texto de planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15388.htm). Questão autoral (Fuse Aprova)."
   }
  ]
 }

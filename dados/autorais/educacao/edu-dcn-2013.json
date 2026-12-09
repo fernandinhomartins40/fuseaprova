@@ -12,7 +12,7 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "como tarefas separadas, cabendo o cuidar apenas à creche."
+     "texto": "em sua inseparabilidade, tendo como centralidade o educando."
     },
     {
      "letra": "B",
@@ -28,10 +28,10 @@
     },
     {
      "letra": "E",
-     "texto": "em sua inseparabilidade, tendo como centralidade o educando."
+     "texto": "como tarefas separadas, cabendo o cuidar apenas à creche."
     }
    ],
-   "gabarito": "E",
+   "gabarito": "A",
    "explicacao": "O art. 6º manda considerar as dimensões do educar e do cuidar \"em sua inseparabilidade\", recuperando a centralidade do educando, pessoa em formação.",
    "aula": {
     "titulo": "DCN Gerais: a base de tudo",
@@ -55,11 +55,11 @@
     },
     {
      "letra": "B",
-     "texto": "são opcionais para as escolas municipais."
+     "texto": "não podem se constituir em dois blocos distintos, devendo ser organicamente planejadas e geridas."
     },
     {
      "letra": "C",
-     "texto": "não podem se constituir em dois blocos distintos, devendo ser organicamente planejadas e geridas."
+     "texto": "são opcionais para as escolas municipais."
     },
     {
      "letra": "D",
@@ -70,7 +70,7 @@
      "texto": "aplicam-se somente ao Ensino Médio."
     }
    ],
-   "gabarito": "C",
+   "gabarito": "B",
    "explicacao": "O art. 14, § 3º, diz que elas \"não podem se constituir em dois blocos distintos\", mas devem ser organicamente planejadas e geridas. O art. 15 diz que a parte diversificada enriquece e complementa a base comum com as características regionais e locais.",
    "aula": {
     "titulo": "Currículo: base comum e parte diversificada",
@@ -90,7 +90,7 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "diferem e se complementam: a transversalidade refere-se à dimensão didático-pedagógica, e a interdisciplinaridade, à abordagem epistemológica dos objetos de conhecimento."
+     "texto": "referem-se, ambas, somente à avaliação externa."
     },
     {
      "letra": "B",
@@ -106,10 +106,10 @@
     },
     {
      "letra": "E",
-     "texto": "referem-se, ambas, somente à avaliação externa."
+     "texto": "diferem e se complementam: a transversalidade refere-se à dimensão didático-pedagógica, e a interdisciplinaridade, à abordagem epistemológica dos objetos de conhecimento."
     }
    ],
-   "gabarito": "A",
+   "gabarito": "E",
    "explicacao": "O art. 13, §§ 5º e 6º, diz que a transversalidade difere da interdisciplinaridade e que ambas se complementam. A primeira se refere à dimensão didático-pedagógica; a segunda, à abordagem epistemológica.",
    "aula": {
     "titulo": "Currículo: base comum e parte diversificada",
@@ -137,18 +137,18 @@
     },
     {
      "letra": "C",
-     "texto": "tem 9 anos, com 4 anos iniciais e 5 anos finais."
+     "texto": "tem 9 anos, com 5 anos iniciais e 4 anos finais, e matrícula obrigatória a partir dos 6 anos."
     },
     {
      "letra": "D",
-     "texto": "tem 9 anos, com 5 anos iniciais e 4 anos finais, e matrícula obrigatória a partir dos 6 anos."
+     "texto": "tem 9 anos, com 4 anos iniciais e 5 anos finais."
     },
     {
      "letra": "E",
      "texto": "é facultativo para crianças de 6 a 10 anos."
     }
    ],
-   "gabarito": "D",
+   "gabarito": "C",
    "explicacao": "Os arts. 21 e 23 descrevem o Ensino Fundamental de 9 anos, com matrícula obrigatória a partir dos 6 anos: anos iniciais (5 anos, em regra de 6 a 10 anos de idade) e anos finais (4 anos, de 11 a 14).",
    "aula": {
     "titulo": "Etapas e modalidades",
@@ -215,7 +215,7 @@
     },
     {
      "letra": "C",
-     "texto": "proibição de conteúdos ligados ao trabalho rural."
+     "texto": "adequação do calendário escolar às fases do ciclo agrícola e às condições climáticas, admitida a pedagogia da alternância."
     },
     {
      "letra": "D",
@@ -223,10 +223,10 @@
     },
     {
      "letra": "E",
-     "texto": "adequação do calendário escolar às fases do ciclo agrícola e às condições climáticas, admitida a pedagogia da alternância."
+     "texto": "proibição de conteúdos ligados ao trabalho rural."
     }
    ],
-   "gabarito": "E",
+   "gabarito": "C",
    "explicacao": "O art. 35 prevê a organização escolar própria, com calendário adequado ao ciclo agrícola e às condições climáticas. O art. 36 acolhe a pedagogia da terra e a pedagogia da alternância.",
    "aula": {
     "titulo": "Etapas e modalidades",
@@ -254,18 +254,18 @@
     },
     {
      "letra": "C",
-     "texto": "o projeto político-pedagógico e o regimento escolar; o sistema de avaliação; a gestão democrática e a organização da escola; o professor e o programa de formação docente."
+     "texto": "o vestibular e o ENEM."
     },
     {
      "letra": "D",
-     "texto": "o vestibular e o ENEM."
+     "texto": "o projeto político-pedagógico e o regimento escolar; o sistema de avaliação; a gestão democrática e a organização da escola; o professor e o programa de formação docente."
     },
     {
      "letra": "E",
      "texto": "a avaliação externa, exclusivamente."
     }
    ],
-   "gabarito": "C",
+   "gabarito": "D",
    "explicacao": "É exatamente o que lista o art. 42.",
    "aula": {
     "titulo": "PPP e regimento escolar",
@@ -285,7 +285,7 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "avaliação da aprendizagem; avaliação institucional interna e externa; avaliação de redes de Educação Básica."
+     "texto": "autoavaliação, avaliação dos pais e avaliação dos colegas."
     },
     {
      "letra": "B",
@@ -297,14 +297,14 @@
     },
     {
      "letra": "D",
-     "texto": "autoavaliação, avaliação dos pais e avaliação dos colegas."
+     "texto": "avaliação da aprendizagem; avaliação institucional interna e externa; avaliação de redes de Educação Básica."
     },
     {
      "letra": "E",
      "texto": "avaliação do diretor, do professor e do aluno."
     }
    ],
-   "gabarito": "A",
+   "gabarito": "D",
    "explicacao": "O art. 46 define as 3 dimensões: avaliação da aprendizagem, avaliação institucional interna e externa e avaliação de redes de Educação Básica.",
    "aula": {
     "titulo": "Avaliação nas DCN",
@@ -324,7 +324,7 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "por provas que decidem a promoção para o Ensino Fundamental."
+     "texto": "mediante acompanhamento e registro do desenvolvimento da criança, sem o objetivo de promoção, mesmo para o acesso ao Ensino Fundamental."
     },
     {
      "letra": "B",
@@ -336,14 +336,14 @@
     },
     {
      "letra": "D",
-     "texto": "mediante acompanhamento e registro do desenvolvimento da criança, sem o objetivo de promoção, mesmo para o acesso ao Ensino Fundamental."
+     "texto": "por provas que decidem a promoção para o Ensino Fundamental."
     },
     {
      "letra": "E",
      "texto": "somente ao final da pré-escola, com caráter classificatório."
     }
    ],
-   "gabarito": "D",
+   "gabarito": "A",
    "explicacao": "O art. 47, § 3º, prevê acompanhamento e registro do desenvolvimento da criança, \"sem o objetivo de promoção, mesmo em se tratando de acesso ao Ensino Fundamental\".",
    "aula": {
     "titulo": "Avaliação nas DCN",
@@ -363,11 +363,11 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "equivale à promoção automática de todos os estudantes."
+     "texto": "jamais deve ser entendida como promoção automática, pois supõe tratar o conhecimento como processo em construção."
     },
     {
      "letra": "B",
-     "texto": "jamais deve ser entendida como promoção automática, pois supõe tratar o conhecimento como processo em construção."
+     "texto": "equivale à promoção automática de todos os estudantes."
     },
     {
      "letra": "C",
@@ -382,7 +382,7 @@
      "texto": "impede a recuperação de estudos."
     }
    ],
-   "gabarito": "B",
+   "gabarito": "A",
    "explicacao": "O art. 51 admite a progressão continuada, \"jamais entendida como promoção automática\". O art. 48 exige recuperação contínua e concomitante e avaliação com prevalência dos aspectos qualitativos.",
    "aula": {
     "titulo": "Avaliação nas DCN",
@@ -396,6 +396,84 @@
     "atencao": "Promoção e classificação valem em qualquer ano, **exceto o primeiro** do fundamental."
    },
    "fonte": "Resolução CNE/CEB nº 4, de 13/07/2010 (Diretrizes Curriculares Nacionais Gerais para a Educação Básica; DOU de 14/07/2010), publicada em BRASIL. MEC/SEB/DICEI. Diretrizes Curriculares Nacionais da Educação Básica. Brasília, 2013, arts. 48 e 51. Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "As DCN Gerais para a Educação Básica (Res. CNE/CEB nº 4/2010) organizam a Educação Básica em etapas correspondentes a diferentes momentos do desenvolvimento educacional. Analise as afirmativas:\nI - A Educação Infantil compreende a Creche, que atende crianças até 3 anos e 11 meses, e a Pré-Escola, com duração de 2 anos.\nII - O Ensino Fundamental, obrigatório e gratuito, tem duração de 9 anos, organizados em 5 anos iniciais e 4 anos finais.\nIII - O Ensino Médio tem duração máxima de 3 anos.\nAssinale a alternativa CORRETA:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas I está correta."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas III está correta."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas I e III estão corretas."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas II e III estão corretas."
+    },
+    {
+     "letra": "E",
+     "texto": "Apenas I e II estão corretas."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "I e II reproduzem o art. 21, I e II. III está errada: o art. 21, III, fala em Ensino Médio com duração MÍNIMA de 3 anos.",
+   "aula": {
+    "titulo": "Etapas e modalidades",
+    "texto": "Etapas: **Educação Infantil** (creche até 3 anos e 11 meses; pré-escola de 2 anos), **Ensino Fundamental** de **9 anos** (5 iniciais e 4 finais) e **Ensino Médio** (mínimo de 3 anos). Modalidades: EJA, **Educação Especial** (transversal), Profissional e Tecnológica, do Campo, Indígena, a Distância e Quilombola.",
+    "exemplos": [
+     "Anos iniciais: em regra, 6 a 10 anos; finais: 11 a 14.",
+     "Foco na alfabetização ao longo dos 3 primeiros anos do fundamental.",
+     "Educação do Campo: calendário pelo ciclo agrícola e pedagogia da alternância."
+    ],
+    "macete": "9 anos = 5 + 4.",
+    "atencao": "Educação Especial é **modalidade transversal**, não etapa."
+   },
+   "fonte": "Resolução CNE/CEB nº 4, de 13/07/2010 (Diretrizes Curriculares Nacionais Gerais para a Educação Básica; DOU de 14/07/2010), publicada em BRASIL. MEC/SEB/DICEI. Diretrizes Curriculares Nacionais da Educação Básica. Brasília, 2013, art. 21. Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Segundo o art. 14, § 1º, das DCN Gerais para a Educação Básica, integram a base nacional comum os componentes abaixo, EXCETO:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a Língua Portuguesa."
+    },
+    {
+     "letra": "B",
+     "texto": "a Língua Estrangeira Moderna, obrigatória desde a Educação Infantil."
+    },
+    {
+     "letra": "C",
+     "texto": "a Arte, em suas diferentes formas de expressão, incluindo-se a música."
+    },
+    {
+     "letra": "D",
+     "texto": "a Educação Física."
+    },
+    {
+     "letra": "E",
+     "texto": "a Matemática."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 14, § 1º, lista: Língua Portuguesa; Matemática; o conhecimento do mundo físico, natural, da realidade social e política, com História e Culturas Afro-Brasileira e Indígena; Arte, incluindo a música; Educação Física; e Ensino Religioso. A língua estrangeira não está nessa lista, e não há obrigatoriedade desde a Educação Infantil.",
+   "aula": {
+    "titulo": "Currículo: base comum e parte diversificada",
+    "texto": "A **base nacional comum** e a **parte diversificada** não podem ser **dois blocos separados**: são planejadas juntas. A parte diversificada traz as características **regionais e locais**. **Transversalidade** é a dimensão **didático-pedagógica**; **interdisciplinaridade**, a abordagem **epistemológica**.",
+    "exemplos": [
+     "Base comum: Língua Portuguesa, Matemática, mundo físico e social, Arte (com música), Educação Física, Ensino Religioso.",
+     "História e culturas afro-brasileira e indígena na base comum.",
+     "Pelo menos 20% da carga horária para projetos interdisciplinares eletivos."
+    ],
+    "macete": "Transversal = como ensinar (didática); interdisciplinar = como conhecer (epistemologia).",
+    "atencao": "Parte diversificada não é \"disciplina extra\" isolada."
+   },
+   "fonte": "Resolução CNE/CEB nº 4, de 13/07/2010 (Diretrizes Curriculares Nacionais Gerais para a Educação Básica; DOU de 14/07/2010), publicada em BRASIL. MEC/SEB/DICEI. Diretrizes Curriculares Nacionais da Educação Básica. Brasília, 2013, art. 14, § 1º. Questão autoral (Fuse Aprova)."
   }
  ]
 }

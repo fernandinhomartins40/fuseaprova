@@ -12,7 +12,7 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "apenas a rede estadual de ensino."
+     "texto": "todo o Sistema Estadual de Educação Básica: rede estadual, redes municipais e rede privada."
     },
     {
      "letra": "B",
@@ -28,10 +28,10 @@
     },
     {
      "letra": "E",
-     "texto": "todo o Sistema Estadual de Educação Básica: rede estadual, redes municipais e rede privada."
+     "texto": "apenas a rede estadual de ensino."
     }
    ],
-   "gabarito": "E",
+   "gabarito": "A",
    "explicacao": "O documento afirma que é válido \"para todo o Sistema Estadual de Educação Básica do estado, incluindo a Rede Estadual, as Redes Municipais e a Rede Privada de ensino\".",
    "aula": {
     "titulo": "O que é o Referencial Curricular do Paraná",
@@ -59,18 +59,18 @@
     },
     {
      "letra": "C",
-     "texto": "acrescenta o contexto paranaense às definições da BNCC, estabelecendo princípios, direitos e objetivos de aprendizagem."
+     "texto": "dispensa as redes municipais de revisar seus currículos."
     },
     {
      "letra": "D",
-     "texto": "dispensa as redes municipais de revisar seus currículos."
+     "texto": "acrescenta o contexto paranaense às definições da BNCC, estabelecendo princípios, direitos e objetivos de aprendizagem."
     },
     {
      "letra": "E",
      "texto": "é um documento fixo, que não admite alterações."
     }
    ],
-   "gabarito": "C",
+   "gabarito": "D",
    "explicacao": "O Referencial segue a estrutura da BNCC e traz para a realidade paranaense os princípios e direitos dos currículos. O próprio texto diz que é um documento dinâmico e que cada rede deve orientar a revisão do seu currículo.",
    "aula": {
     "titulo": "O que é o Referencial Curricular do Paraná",
@@ -133,7 +133,7 @@
     },
     {
      "letra": "B",
-     "texto": "priorizar conteúdos de outros estados."
+     "texto": "compreender a sociedade atual e valorizar a experiência extraescolar."
     },
     {
      "letra": "C",
@@ -141,14 +141,14 @@
     },
     {
      "letra": "D",
-     "texto": "compreender a sociedade atual e valorizar a experiência extraescolar."
+     "texto": "priorizar conteúdos de outros estados."
     },
     {
      "letra": "E",
      "texto": "substituir o currículo pelos interesses individuais de cada aluno."
     }
    ],
-   "gabarito": "D",
+   "gabarito": "B",
    "explicacao": "O princípio fala em prática \"fundamentada na realidade dos sujeitos da escola, compreendendo a sociedade atual e seus processos de relação, além da valorização da experiência extraescolar\".",
    "aula": {
     "titulo": "Os princípios orientadores",
@@ -172,11 +172,11 @@
     },
     {
      "letra": "B",
-     "texto": "a Educação Infantil não se ocupa da preparação para o Ensino Fundamental, e a ludicidade deve continuar nos anos iniciais."
+     "texto": "o brincar deve ser abandonado a partir do 1º ano."
     },
     {
      "letra": "C",
-     "texto": "o brincar deve ser abandonado a partir do 1º ano."
+     "texto": "a Educação Infantil não se ocupa da preparação para o Ensino Fundamental, e a ludicidade deve continuar nos anos iniciais."
     },
     {
      "letra": "D",
@@ -187,7 +187,7 @@
      "texto": "a criança de seis anos deve ser tratada como adolescente."
     }
    ],
-   "gabarito": "B",
+   "gabarito": "C",
    "explicacao": "O documento diz que \"a educação infantil não se ocupa da preparação para a entrada no ensino fundamental\" e que a criança de cinco ou seis anos \"ainda será criança até os nove ou dez anos\", com jogo, brinquedo e ludicidade.",
    "aula": {
     "titulo": "Transição entre etapas",
@@ -207,7 +207,7 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "apenas classificatória, ao final de cada bimestre."
+     "texto": "diagnóstica, contínua e formativa."
     },
     {
      "letra": "B",
@@ -223,10 +223,10 @@
     },
     {
      "letra": "E",
-     "texto": "diagnóstica, contínua e formativa."
+     "texto": "apenas classificatória, ao final de cada bimestre."
     }
    ],
-   "gabarito": "E",
+   "gabarito": "A",
    "explicacao": "O texto descreve o ato de avaliar como diagnóstico, contínuo e formativo, e o trata como \"momento de aprendizagem\".",
    "aula": {
     "titulo": "Avaliação como momento de aprendizagem",
@@ -254,7 +254,7 @@
     },
     {
      "letra": "C",
-     "texto": "mediante acompanhamento e registro do desenvolvimento da criança, voltada à formação integral."
+     "texto": "somente por avaliações externas."
     },
     {
      "letra": "D",
@@ -262,10 +262,10 @@
     },
     {
      "letra": "E",
-     "texto": "somente por avaliações externas."
+     "texto": "mediante acompanhamento e registro do desenvolvimento da criança, voltada à formação integral."
     }
    ],
-   "gabarito": "C",
+   "gabarito": "E",
    "explicacao": "Na Educação Infantil, a avaliação se faz por acompanhamento e registro do desenvolvimento da criança, voltada à formação integral, sem objetivo de promoção.",
    "aula": {
     "titulo": "Avaliação como momento de aprendizagem",
@@ -285,7 +285,7 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "a organização dos objetivos por idade e a inclusão de \"saberes e conhecimentos\" associados aos campos de experiências."
+     "texto": "a proibição das brincadeiras na pré-escola."
     },
     {
      "letra": "B",
@@ -301,10 +301,10 @@
     },
     {
      "letra": "E",
-     "texto": "a proibição das brincadeiras na pré-escola."
+     "texto": "a organização dos objetivos por idade e a inclusão de \"saberes e conhecimentos\" associados aos campos de experiências."
     }
    ],
-   "gabarito": "A",
+   "gabarito": "E",
    "explicacao": "O documento estabelece objetivos por idade, e não pelos agrupamentos da BNCC, respeitando a autonomia das redes. Também inclui \"saberes e conhecimentos\" associados aos campos de experiências, para marcar a intencionalidade das práticas docentes.",
    "aula": {
     "titulo": "Educação Infantil no Referencial",
@@ -394,6 +394,84 @@
     ],
     "macete": "A escola ensina também pelo jeito como organiza o tempo e o espaço.",
     "atencao": "Ressignificar não é reduzir a carga horária mínima."
+   },
+   "fonte": "PARANÁ. Referencial Curricular do Paraná: princípios, direitos e orientações. Educação Infantil e componentes curriculares do Ensino Fundamental. Curitiba: SEED/CEE/Undime-PR, 2018 (Texto Introdutório). Instituído pela Deliberação CEE/PR nº 03/2018 (https://professor.escoladigital.pr.gov.br/referencial_curricular_parana/educacao_infantil_ensino_fundamental). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "O Referencial Curricular do Paraná: princípios, direitos e orientações apresenta princípios que devem balizar a elaboração dos currículos escolares. Analise os itens:\nI - Educação como direito inalienável de todos os cidadãos.\nII - Avaliação classificatória, centrada na seleção dos estudantes de melhor desempenho.\nIII - Valorização da diversidade, compreendendo o estudante em sua singularidade e pluralidade.\nIV - Educação inclusiva, com organização de recursos de acessibilidade e atividades pedagógicas específicas.\nSão princípios orientadores do Referencial:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas I e II."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas I, III e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas II e IV."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II, III e IV."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "I, III e IV estão na lista de princípios do Texto Introdutório. II não: o Referencial adota a avaliação \"dentro de uma perspectiva formativa\", e não classificatória.",
+   "aula": {
+    "titulo": "Os princípios orientadores",
+    "texto": "O Referencial tem 9 princípios: **educação como direito inalienável**; **prática fundamentada na realidade dos sujeitos**; **igualdade e equidade**; **formação integral**; **valorização da diversidade**; **educação inclusiva**; **transição entre etapas e fases**; **ressignificação dos tempos e espaços**; **avaliação formativa**.",
+    "exemplos": [
+     "Igualdade: mesmo direito de acesso, permanência e sucesso.",
+     "Equidade: tratar diferente para garantir as mesmas oportunidades.",
+     "Inclusão: recursos de acessibilidade e atividades específicas."
+    ],
+    "macete": "Pense numa escola que acolhe todos, liga as etapas, repensa o relógio e avalia para ensinar.",
+    "atencao": "\"Meritocracia\" e \"seleção por desempenho\" não estão entre os princípios."
+   },
+   "fonte": "PARANÁ. Referencial Curricular do Paraná: princípios, direitos e orientações. Educação Infantil e componentes curriculares do Ensino Fundamental. Curitiba: SEED/CEE/Undime-PR, 2018 (Texto Introdutório). Instituído pela Deliberação CEE/PR nº 03/2018 (https://professor.escoladigital.pr.gov.br/referencial_curricular_parana/educacao_infantil_ensino_fundamental). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Na etapa da Educação Infantil, o organizador curricular do Referencial Curricular do Paraná:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "segue apenas os três agrupamentos da BNCC (bebês, crianças bem pequenas e crianças pequenas), sem outro detalhamento."
+    },
+    {
+     "letra": "B",
+     "texto": "é composto de seis partes correspondentes às idades das crianças, ampliando a divisão em três grupos apresentada na BNCC."
+    },
+    {
+     "letra": "C",
+     "texto": "é organizado por disciplinas, como nos anos finais do Ensino Fundamental."
+    },
+    {
+     "letra": "D",
+     "texto": "é dividido em bimestres, com conteúdos fixos para todas as redes."
+    },
+    {
+     "letra": "E",
+     "texto": "dispensa os campos de experiências previstos na BNCC."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O documento organiza a Educação Infantil em seis partes, uma para cada idade, ampliando a divisão da BNCC em bebês, crianças bem pequenas e crianças pequenas. Para cada idade, mantém os campos de experiências e os objetivos da BNCC, com ampliações.",
+   "aula": {
+    "titulo": "Educação Infantil no Referencial",
+    "texto": "Segue a BNCC: eixos **interações e brincadeira**, **5 campos de experiências** e **6 direitos** (conviver, brincar, participar, explorar, expressar, conhecer-se). Novidades do Paraná: objetivos organizados **por idade** (e não pelos agrupamentos da BNCC) e a inclusão de **\"saberes e conhecimentos\"** junto aos campos de experiências.",
+    "exemplos": [
+     "Campo \"O eu, o outro e o nós\".",
+     "Campo \"Corpo, gestos e movimentos\".",
+     "Campo \"Escuta, fala, pensamento e imaginação\"."
+    ],
+    "macete": "Paraná: idade a idade, com saberes e conhecimentos.",
+    "atencao": "Campos de experiências não são disciplinas."
    },
    "fonte": "PARANÁ. Referencial Curricular do Paraná: princípios, direitos e orientações. Educação Infantil e componentes curriculares do Ensino Fundamental. Curitiba: SEED/CEE/Undime-PR, 2018 (Texto Introdutório). Instituído pela Deliberação CEE/PR nº 03/2018 (https://professor.escoladigital.pr.gov.br/referencial_curricular_parana/educacao_infantil_ensino_fundamental). Questão autoral (Fuse Aprova)."
   }

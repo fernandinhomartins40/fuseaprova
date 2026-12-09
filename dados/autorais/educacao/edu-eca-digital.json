@@ -25,14 +25,14 @@
     },
     {
      "letra": "D",
-     "texto": "apenas a escolas públicas que usam plataformas digitais."
+     "texto": "a todo produto ou serviço de tecnologia da informação direcionado a crianças e adolescentes ou de acesso provável por eles, independentemente de onde seja desenvolvido ou operado."
     },
     {
      "letra": "E",
-     "texto": "a todo produto ou serviço de tecnologia da informação direcionado a crianças e adolescentes ou de acesso provável por eles, independentemente de onde seja desenvolvido ou operado."
+     "texto": "apenas a escolas públicas que usam plataformas digitais."
     }
    ],
-   "gabarito": "E",
+   "gabarito": "D",
    "explicacao": "O art. 1º alcança todo produto ou serviço de tecnologia da informação direcionado a crianças e adolescentes no País ou de acesso provável por eles, \"independentemente de sua localização, desenvolvimento, fabricação, oferta, comercialização e operação\".",
    "aula": {
     "titulo": "O que é o ECA Digital",
@@ -56,11 +56,11 @@
     },
     {
      "letra": "B",
-     "texto": "o ECA Digital considera criança quem tem até 16 anos."
+     "texto": "o ECA Digital adota os conceitos de criança e de adolescente do art. 2º do ECA e deve ser aplicado em conjunto com ele."
     },
     {
      "letra": "C",
-     "texto": "o ECA Digital adota os conceitos de criança e de adolescente do art. 2º do ECA e deve ser aplicado em conjunto com ele."
+     "texto": "o ECA Digital considera criança quem tem até 16 anos."
     },
     {
      "letra": "D",
@@ -71,7 +71,7 @@
      "texto": "as duas leis tratam de assuntos sem nenhuma relação."
     }
    ],
-   "gabarito": "C",
+   "gabarito": "B",
    "explicacao": "O art. 2º, § 1º, aplica os conceitos de criança e adolescente do art. 2º do ECA. Os arts. 3º e 5º mandam observar também o ECA, a LGPD e o Código de Defesa do Consumidor.",
    "aula": {
     "titulo": "O que é o ECA Digital",
@@ -91,7 +91,7 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "a configuração no modelo mais protetivo disponível em relação à privacidade e à proteção de dados pessoais."
+     "texto": "a publicidade personalizada a partir do perfil do usuário."
     },
     {
      "letra": "B",
@@ -107,10 +107,10 @@
     },
     {
      "letra": "E",
-     "texto": "a publicidade personalizada a partir do perfil do usuário."
+     "texto": "a configuração no modelo mais protetivo disponível em relação à privacidade e à proteção de dados pessoais."
     }
    ],
-   "gabarito": "A",
+   "gabarito": "E",
    "explicacao": "O art. 7º exige, por padrão, a configuração mais protetiva disponível de privacidade e dados. Configurações menos protetivas só por escolha informada (§ 1º).",
    "aula": {
     "titulo": "Proteção por padrão",
@@ -130,7 +130,7 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "uma única vez, no cadastro, admitida a autodeclaração."
+     "texto": "a cada acesso do usuário ao conteúdo, vedada a autodeclaração."
     },
     {
      "letra": "B",
@@ -142,14 +142,14 @@
     },
     {
      "letra": "D",
-     "texto": "a cada acesso do usuário ao conteúdo, vedada a autodeclaração."
+     "texto": "uma única vez, no cadastro, admitida a autodeclaração."
     },
     {
      "letra": "E",
      "texto": "a critério exclusivo do fornecedor, sem regras."
     }
    ],
-   "gabarito": "D",
+   "gabarito": "A",
    "explicacao": "O art. 9º, § 1º, exige mecanismos confiáveis de verificação de idade a cada acesso, vedada a autodeclaração.",
    "aula": {
     "titulo": "Verificação de idade e redes sociais",
@@ -173,7 +173,7 @@
     },
     {
      "letra": "B",
-     "texto": "estar vinculados ao usuário ou à conta de um de seus responsáveis legais."
+     "texto": "ser monitorados pela polícia."
     },
     {
      "letra": "C",
@@ -185,10 +185,10 @@
     },
     {
      "letra": "E",
-     "texto": "ser monitorados pela polícia."
+     "texto": "estar vinculados ao usuário ou à conta de um de seus responsáveis legais."
     }
    ],
-   "gabarito": "B",
+   "gabarito": "E",
    "explicacao": "O art. 24 exige que contas de crianças e adolescentes de até 16 anos estejam vinculadas à conta de um de seus responsáveis legais.",
    "aula": {
     "titulo": "Verificação de idade e redes sociais",
@@ -208,7 +208,7 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "Oferecer ferramentas para os pais limitarem o tempo de uso."
+     "texto": "Utilizar técnicas de perfilamento para direcionar publicidade comercial a crianças e adolescentes."
     },
     {
      "letra": "B",
@@ -224,10 +224,10 @@
     },
     {
      "letra": "E",
-     "texto": "Utilizar técnicas de perfilamento para direcionar publicidade comercial a crianças e adolescentes."
+     "texto": "Oferecer ferramentas para os pais limitarem o tempo de uso."
     }
    ],
-   "gabarito": "E",
+   "gabarito": "A",
    "explicacao": "O art. 22 veda o perfilamento (e também a análise emocional e a realidade aumentada, estendida ou virtual) para direcionar publicidade comercial a esse público. As demais práticas são deveres previstos na lei.",
    "aula": {
     "titulo": "Publicidade, jogos e adultização",
@@ -251,11 +251,11 @@
     },
     {
      "letra": "B",
-     "texto": "proíbe qualquer jogo on-line para menores de 18 anos."
+     "texto": "veda as caixas de recompensa (loot boxes)."
     },
     {
      "letra": "C",
-     "texto": "veda as caixas de recompensa (loot boxes)."
+     "texto": "proíbe qualquer jogo on-line para menores de 18 anos."
     },
     {
      "letra": "D",
@@ -266,7 +266,7 @@
      "texto": "não trata de jogos eletrônicos."
     }
    ],
-   "gabarito": "C",
+   "gabarito": "B",
    "explicacao": "O art. 20 veda as caixas de recompensa oferecidas em jogos direcionados a crianças e adolescentes ou de acesso provável por eles. O art. 21 ainda limita, por padrão, a interação com outros usuários.",
    "aula": {
     "titulo": "Publicidade, jogos e adultização",
@@ -286,7 +286,7 @@
    "alternativas": [
     {
      "letra": "A",
-     "texto": "pela vítima, por seus representantes, pelo Ministério Público ou por entidades representativas de defesa dos direitos de crianças e adolescentes."
+     "texto": "somente por decisão do Supremo Tribunal Federal."
     },
     {
      "letra": "B",
@@ -294,7 +294,7 @@
     },
     {
      "letra": "C",
-     "texto": "somente por decisão do Supremo Tribunal Federal."
+     "texto": "pela vítima, por seus representantes, pelo Ministério Público ou por entidades representativas de defesa dos direitos de crianças e adolescentes."
     },
     {
      "letra": "D",
@@ -305,7 +305,7 @@
      "texto": "exclusivamente pela escola onde a criança estuda."
     }
    ],
-   "gabarito": "A",
+   "gabarito": "C",
    "explicacao": "O art. 29 prevê a retirada sem ordem judicial quando a comunicação vier da vítima, de seus representantes, do Ministério Público ou de entidades de defesa. O § 2º veda a denúncia anônima.",
    "aula": {
     "titulo": "Retirada de conteúdo e denúncias",
@@ -333,18 +333,18 @@
     },
     {
      "letra": "C",
-     "texto": "A advertência é aplicada exclusivamente pelo Ministério Público."
+     "texto": "A suspensão temporária e a proibição das atividades são aplicadas pelo Poder Judiciário."
     },
     {
      "letra": "D",
-     "texto": "A suspensão temporária e a proibição das atividades são aplicadas pelo Poder Judiciário."
+     "texto": "A advertência é aplicada exclusivamente pelo Ministério Público."
     },
     {
      "letra": "E",
      "texto": "A multa não tem limite de valor por infração."
     }
    ],
-   "gabarito": "D",
+   "gabarito": "C",
    "explicacao": "Pelo art. 35, § 5º, advertência e multa são aplicadas pela autoridade administrativa autônoma; suspensão temporária e proibição das atividades, pelo Poder Judiciário. A multa vai até 10% do faturamento do grupo no Brasil ou, sem faturamento, de R$ 10 a R$ 1.000 por usuário, limitada a R$ 50 milhões por infração.",
    "aula": {
     "titulo": "Sanções",
@@ -397,6 +397,84 @@
     "atencao": "O ECA Digital **não revoga** o ECA de 1990."
    },
    "fonte": "Lei nº 15.211, de 17/09/2025 (Estatuto Digital da Criança e do Adolescente), art. 4º. Texto oficial atualizado: https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html (também em planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "Sobre a Lei nº 15.211/2025 (ECA Digital), marque V para verdadeiro ou F para falso e assinale a alternativa que apresenta a sequência CORRETA:\n( ) A lei entrou em vigor em 17 de março de 2026, conforme o art. 41-A, incluído pela Lei nº 15.352/2026.\n( ) As caixas de recompensa (loot boxes) são permitidas em jogos direcionados a crianças, desde que os pais autorizem a compra.\n( ) Nos serviços direcionados a crianças e adolescentes ou de acesso provável por eles, as contas de usuários de até 16 anos devem estar vinculadas à conta de um de seus responsáveis legais.\n( ) A multa simples pode chegar a 10% do faturamento do grupo econômico no Brasil no seu último exercício.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V, V, F, V."
+    },
+    {
+     "letra": "B",
+     "texto": "F, F, V, V."
+    },
+    {
+     "letra": "C",
+     "texto": "V, F, F, F."
+    },
+    {
+     "letra": "D",
+     "texto": "V, F, V, V."
+    },
+    {
+     "letra": "E",
+     "texto": "F, V, V, F."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "1ª: verdadeira (art. 41-A). 2ª: falsa, o art. 20 veda as caixas de recompensa nesses jogos, sem exceção por autorização. 3ª: verdadeira (art. 24). 4ª: verdadeira (art. 35, II).",
+   "aula": {
+    "titulo": "O que é o ECA Digital",
+    "texto": "A **Lei 15.211/2025** é o **Estatuto Digital da Criança e do Adolescente**. Protege crianças e adolescentes em **ambientes digitais** e vale para produtos e serviços de tecnologia **direcionados** a eles ou de **acesso provável** por eles, **onde quer que a empresa esteja**. Entrou em vigor em **17/03/2026** e se aplica **junto** com o ECA de 1990 e a LGPD.",
+    "exemplos": [
+     "Redes sociais, apps, jogos on-line, lojas de aplicativos e sistemas operacionais.",
+     "Conceitos de criança e adolescente: os do art. 2º do ECA.",
+     "Fiscalização: autoridade administrativa autônoma (a ANPD, pelo Decreto 12.622/2025)."
+    ],
+    "macete": "ECA \"de sempre\" + mundo digital = ECA Digital.",
+    "atencao": "O ECA Digital **não revoga** o ECA de 1990."
+   },
+   "fonte": "Lei nº 15.211, de 17/09/2025 (Estatuto Digital da Criança e do Adolescente), arts. 20, 24, 35 e 41-A. Texto oficial atualizado: https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html (também em planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm). Questão autoral (Fuse Aprova)."
+  },
+  {
+   "enunciado": "De acordo com o ECA Digital (Lei nº 15.211/2025), assinale a alternativa INCORRETA.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A notificação para retirada de conteúdo que viola direitos de crianças e adolescentes pode ser anônima, bastando indicar o endereço da publicação."
+    },
+    {
+     "letra": "B",
+     "texto": "É vedada a criação de perfis comportamentais de usuários crianças e adolescentes para fins de direcionamento de publicidade comercial."
+    },
+    {
+     "letra": "C",
+     "texto": "São vedados a monetização e o impulsionamento de conteúdos que retratem crianças e adolescentes de forma erotizada ou sexualmente sugestiva."
+    },
+    {
+     "letra": "D",
+     "texto": "Os jogos com interação entre usuários devem, por padrão, limitar essas funcionalidades, de modo a assegurar o consentimento dos pais ou responsáveis."
+    },
+    {
+     "letra": "E",
+     "texto": "Os fornecedores devem disponibilizar configurações e ferramentas acessíveis e fáceis de usar que apoiem a supervisão parental."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 29, § 2º, exige que a notificação permita identificar o conteúdo e o autor da notificação, \"vedada a denúncia anônima\". As demais estão nos arts. 23, 26, 21 (parágrafo único) e 17, I.",
+   "aula": {
+    "titulo": "Retirada de conteúdo e denúncias",
+    "texto": "Conteúdo que viola direitos de crianças e adolescentes deve ser **retirado sem ordem judicial** quando comunicado pela **vítima, seus representantes, o Ministério Público ou entidades de defesa**. A notificação precisa identificar o conteúdo e o autor: **denúncia anônima é vedada**. Quem publicou tem direito a **recurso**. Exploração, abuso, sequestro e aliciamento devem ser **removidos e comunicados às autoridades**.",
+    "exemplos": [
+     "Conteúdo jornalístico e com controle editorial não entra nesse procedimento.",
+     "O usuário é avisado do motivo e se a análise foi humana ou automática.",
+     "Abuso de denúncia pode levar a suspensão da conta."
+    ],
+    "macete": "Notificou com identificação: retira; o autor pode recorrer.",
+    "atencao": "Não precisa de ordem judicial, mas a notificação **não** pode ser anônima."
+   },
+   "fonte": "Lei nº 15.211, de 17/09/2025 (Estatuto Digital da Criança e do Adolescente), arts. 17, 21, 23, 26 e 29. Texto oficial atualizado: https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html (também em planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm). Questão autoral (Fuse Aprova)."
   }
  ]
 }
