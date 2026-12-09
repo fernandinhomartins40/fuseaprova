@@ -4,14 +4,16 @@ Revisão feita em 08/12/2026. Cada questão foi conferida duas vezes contra o te
 
 ## Contagem
 
+Atualizada em 08/12/2026 pela revisão de especialista (ver `REVISAO-ESPECIALISTA-URBANISTICO.md`).
+
 | Arquivo | Questões | Cargos | Gabaritos A/B/C/D/E |
 |---|---|---|---|
-| palmital-codigo-obras.json | 30 | 305, 103 | 6/6/6/6/6 |
-| palmital-posturas.json | 10 | 305, 108 | 2/2/2/2/2 |
-| palmital-zoneamento-parcelamento.json | 20 | 305, 103, 307 | 4/4/3/5/4 |
-| palmital-plano-diretor.json | 10 | 103, 307, 305 | 2/2/2/2/2 |
-| palmital-lei-organica.json | 30 | 305 | 6/6/6/6/6 |
-| palmital-historia-geografia.json | 60 | todos | 11/12/15/12/10 |
+| palmital-codigo-obras.json | 60 | 305, 103 | 12/12/12/12/12 |
+| palmital-posturas.json | 18 | 305, 108 | 4/4/4/3/3 |
+| palmital-zoneamento-parcelamento.json | 27 | 305, 103, 307 | 5/5/5/6/6 |
+| palmital-plano-diretor.json | 15 | 103, 307, 305 | 3/3/3/3/3 |
+| palmital-lei-organica.json | 46 | 305 | 9/9/10/9/9 |
+| palmital-historia-geografia.json | 70 | todos | 14/14/15/14/13 |
 
 ## 1. Decisões que dependem do dono
 1. **D27 nas videoaulas.** A regra proíbe o nome da prefeitura nas telas, mas os três roteiros de `docs/videoaulas/roteiros-07-palmital.md` tratam de um município específico. Os roteiros usam "o município" nas telas e nas falas. Falta decidir se este lote abre exceção à D27 ou se fica sem gravar.
@@ -102,7 +104,7 @@ Revisão feita em 08/12/2026. Cada questão foi conferida duas vezes contra o te
   - os arts. 72, 82 e 135 não foram localizados no OCR para receber a nota.
 
 ## 3. História e geografia: dados para conferir
-- **Aniversário:** o diagnóstico PAPI (Prefeitura, 2026) fala em **21 de janeiro**. A lei de criação é de 25/01/1961 e a instalação foi em 15/11/1961. Nenhuma questão cobra o aniversário. **Conferir com a Prefeitura qual é a data oficial.**
+- **Aniversário:** o diagnóstico PAPI (Prefeitura, 2026) fala em **21 de janeiro**. A lei de criação é de 25/01/1961 e a instalação foi em 15/11/1961. Nenhuma questão cobra o aniversário. **Resolvido na revisão especialista:** o calendário de feriados do TJPR (Decreto Judiciário 645/2024) lista 21 de janeiro como aniversário do município; virou questão (ver `REVISAO-ESPECIALISTA-ORGANICA-GERAIS.md`).
 - **Diagnóstico PAPI:** tem incoerências internas de números, por isso só os dados de agricultura (soja, leite, estabelecimentos), coordenadas e população 60+ foram usados.
 - **Dados que mudam com o tempo:**
   - prefeito (Roberto Carlos Rossi em 2025 e 2026);

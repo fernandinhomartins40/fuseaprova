@@ -385,6 +385,326 @@
         "atencao": null
       },
       "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 85, parágrafo único"
+    },
+    {
+      "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), cabe definir os casos omissos do Código:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ao Conselho do Plano Diretor Municipal."
+        },
+        {
+          "letra": "B",
+          "texto": "à Câmara Municipal, por resolução."
+        },
+        {
+          "letra": "C",
+          "texto": "à Secretaria Municipal de Obras e Urbanismo."
+        },
+        {
+          "letra": "D",
+          "texto": "à Procuradoria Jurídica do Município."
+        },
+        {
+          "letra": "E",
+          "texto": "ao Prefeito, por decreto."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 2º atribui ao Conselho do Plano Diretor Municipal a definição dos casos omissos do Código de Posturas. No Código de Obras (LC 09/2023, renumerada LC 10/2023, art. 177), os casos omissos são avaliados pelo Município com o CONCIDADE.",
+      "aula": {
+        "titulo": "Casos omissos",
+        "texto": "Toda lei deixa situações sem resposta. O Código de Posturas indica **quem decide** esses casos não previstos.",
+        "exemplos": [
+          "Uma atividade nova que o Código não menciona.",
+          "Uma dúvida sobre como aplicar uma regra.",
+          "Quem decide é um órgão colegiado ligado ao planejamento."
+        ],
+        "macete": "Omissão nas posturas: quem decide é o conselho do planejamento da cidade.",
+        "atencao": "Cada lei pode indicar um órgão diferente para os casos omissos."
+      },
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 2º",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), julgada improcedente a defesa, ou não sendo ela apresentada no prazo previsto, será imposta a multa ao infrator, que será intimado a recolhê-la dentro do prazo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "48 horas."
+        },
+        {
+          "letra": "B",
+          "texto": "5 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "8 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "15 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "30 dias."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 18 dá 5 (cinco) dias para recolher a multa. O prazo de defesa contra o auto de infração é de 8 dias (art. 17).",
+      "aula": {
+        "titulo": "Prazos do processo nas posturas",
+        "texto": "O Código de Posturas tem um processo curto: o infrator recebe o auto, tem um prazo para se **defender** e, se perder ou não se defender, um prazo para **pagar**.",
+        "exemplos": [
+          "Auto de infração lavrado.",
+          "Defesa dirigida à autoridade que confirmou a infração.",
+          "Pagamento da multa depois da decisão."
+        ],
+        "macete": "Primeiro defende, depois paga: dois prazos diferentes.",
+        "atencao": "Os prazos do Código de Posturas não são os mesmos do Código de Obras."
+      },
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), arts. 17 e 18",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), os autos de infração obedecerão a modelos especiais e conterão obrigatoriamente os elementos abaixo, EXCETO:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o dia, mês, hora e lugar em que for lavrado."
+        },
+        {
+          "letra": "B",
+          "texto": "o nome do infrator, sua profissão, idade, estado civil e residência."
+        },
+        {
+          "letra": "C",
+          "texto": "o valor venal do imóvel do infrator, conforme o cadastro do IPTU."
+        },
+        {
+          "letra": "D",
+          "texto": "a disposição infringida."
+        },
+        {
+          "letra": "E",
+          "texto": "a assinatura de quem o lavrou, do infrator e de duas testemunhas capazes, se houver."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 15 exige: dia, mês, hora e lugar; nome de quem lavrou e relato do fato; nome, profissão, idade, estado civil e residência do infrator; disposição infringida; e assinaturas de quem lavrou, do infrator e de duas testemunhas, se houver. O valor do imóvel não consta. Se o infrator se recusar a assinar, a recusa é averbada no auto (art. 16).",
+      "aula": {
+        "titulo": "O que o auto de infração precisa conter",
+        "texto": "O auto de infração precisa identificar **quando**, **onde**, **quem** e **qual regra** foi violada, com as assinaturas. Assim o infrator sabe exatamente do que se defender.",
+        "exemplos": [
+          "Data e local da infração.",
+          "Identificação do infrator.",
+          "Artigo do Código que foi desrespeitado."
+        ],
+        "macete": "Quando, onde, quem, qual regra e quem assina.",
+        "atencao": "Dados patrimoniais do infrator não fazem parte do auto."
+      },
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 15",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), não são diretamente passíveis das penas do Código os incapazes e os que forem coagidos a cometer a infração. Sempre que a infração for praticada por eles, a pena recairá:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sobre o Município, que responde objetivamente."
+        },
+        {
+          "letra": "B",
+          "texto": "sobre o próprio incapaz, com redução da multa pela metade."
+        },
+        {
+          "letra": "C",
+          "texto": "sobre o fiscal que lavrar o auto."
+        },
+        {
+          "letra": "D",
+          "texto": "sobre os pais, tutores ou pessoa sob cuja guarda estiver o menor; sobre o curador ou pessoa sob cuja guarda estiver a pessoa mentalmente alterada; ou sobre aquele que der causa à contravenção forçada."
+        },
+        {
+          "letra": "E",
+          "texto": "sobre ninguém, extinguindo-se a infração."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 11 exclui da pena direta os incapazes e os coagidos, e o art. 12 transfere a pena aos pais, tutores ou guardiões do menor, ao curador ou guardião da pessoa mentalmente alterada e a quem der causa à contravenção forçada.",
+      "aula": {
+        "titulo": "Quem responde pela infração de um incapaz",
+        "texto": "Quem não tem condições de responder pelos próprios atos não sofre a pena diretamente. A lei transfere a responsabilidade a quem **cuida** dessa pessoa ou a quem **forçou** a infração.",
+        "exemplos": [
+          "Criança que suja a via pública.",
+          "Pessoa obrigada por outra a cometer a infração.",
+          "O responsável legal arca com a multa."
+        ],
+        "macete": "Incapaz ou coagido não paga; paga quem cuida ou quem coagiu.",
+        "atencao": "A infração não desaparece: muda quem responde."
+      },
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), arts. 11 e 12",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), analise as afirmativas:\nI - Os infratores em débito de multa não poderão receber quantias ou créditos que tiverem com o Município, nem participar de concorrência ou tomada de preços.\nII - Os moradores são responsáveis pela limpeza e conservação do passeio e da sarjeta fronteiriços à sua residência.\nIII - O animal recolhido será retirado dentro do prazo de 3 dias, mediante pagamento da multa e da taxa de manutenção respectivas.\nIV - Verificada a existência de animais sinantrópicos ou peçonhentos, o proprietário do terreno será intimado a proceder ao seu extermínio no prazo de 20 dias.\nEstão corretas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Somente as afirmativas I, II e III."
+        },
+        {
+          "letra": "B",
+          "texto": "Somente as afirmativas I, II e IV."
+        },
+        {
+          "letra": "C",
+          "texto": "Somente as afirmativas I, III e IV."
+        },
+        {
+          "letra": "D",
+          "texto": "Somente as afirmativas II, III e IV."
+        },
+        {
+          "letra": "E",
+          "texto": "Todas as afirmativas."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "Todas estão corretas: I reproduz o art. 6º, § 2º; II, o art. 35; III, o art. 79; IV, o art. 83, § 1º. Se o proprietário não agir no prazo, o Município faz o serviço, cobra por ele e aplica multa (art. 83, § 2º).",
+      "aula": {
+        "titulo": "Deveres do munícipe no Código de Posturas",
+        "texto": "O Código de Posturas regula a convivência na cidade. Muitas regras recaem sobre o **morador** e o **proprietário**: cuidar da calçada, controlar pragas no terreno, retirar animais apreendidos e manter as multas em dia.",
+        "exemplos": [
+          "Varrer a calçada em frente de casa.",
+          "Eliminar ratos e escorpiões do terreno.",
+          "Buscar o animal apreendido na Prefeitura."
+        ],
+        "macete": "Calçada, terreno e animais: o dever é de quem mora ou é dono.",
+        "atencao": "Cada dever tem um prazo próprio; não os misture."
+      },
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), arts. 6º, § 2º, 35, 79 e 83, § 1º",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), fica vedada a instalação de suportes para antenas transmissoras de telefonia celular e de Estações Rádio-Base em hospitais, escolas e creches e a uma distância menor que ______ deles, bem como a uma distância menor que ______ de outro suporte para antena. Assinale a alternativa que preenche correta e respectivamente as lacunas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "300 m - 500 m"
+        },
+        {
+          "letra": "B",
+          "texto": "100 m - 300 m"
+        },
+        {
+          "letra": "C",
+          "texto": "200 m - 400 m"
+        },
+        {
+          "letra": "D",
+          "texto": "500 m - 1.000 m"
+        },
+        {
+          "letra": "E",
+          "texto": "30 m - 300 m"
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 93 veda a instalação a menos de 300 m de hospitais, escolas e creches (inciso I) e a menos de 500 m de outro suporte de antena ou ERB (inciso V). A distância de 30 m vale para áreas de ocupação humana (inciso II).",
+      "aula": {
+        "titulo": "Antenas de telefonia no Código de Posturas",
+        "texto": "Torres de celular e Estações Rádio-Base têm regras de **localização**: distâncias de lugares sensíveis, de áreas ocupadas e de outras antenas, além de recuos dentro do lote.",
+        "exemplos": [
+          "Torre perto de uma escola.",
+          "Duas torres muito próximas.",
+          "Antena em praça pública."
+        ],
+        "macete": "Lugar sensível: distância maior; outra torre: distância maior ainda.",
+        "atencao": "O art. 94 traz ainda recuos de 5 m e de 10 m (do eixo do suporte) em relação às divisas."
+      },
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 93, I, II e V",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), as bancas para venda de jornais e revistas poderão ser permitidas nos logradouros públicos, desde que, entre outras condições, possibilitem a circulação de pedestres em pelo menos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,20 m da calçada."
+        },
+        {
+          "letra": "B",
+          "texto": "2 m da calçada."
+        },
+        {
+          "letra": "C",
+          "texto": "1,50 m da calçada."
+        },
+        {
+          "letra": "D",
+          "texto": "2,50 m da calçada."
+        },
+        {
+          "letra": "E",
+          "texto": "3 m da calçada."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 109, III, exige que as bancas possibilitem a circulação de pedestres em pelo menos 2 m da calçada. Elas também precisam de localização aprovada, bom aspecto, não atrapalhar a circulação e ser de fácil remoção.",
+      "aula": {
+        "titulo": "Bancas e comércio nos logradouros",
+        "texto": "Atividades nas calçadas e praças dependem de **licença** e de **local indicado** pela Prefeitura. Para bancas de jornal, o Código fixa condições, entre elas uma faixa livre para quem anda a pé.",
+        "exemplos": [
+          "Banca de revistas numa praça.",
+          "Vendedor ambulante licenciado.",
+          "Exposição de artesanato em logradouro."
+        ],
+        "macete": "Banca pode, desde que o pedestre passe.",
+        "atencao": "Não confunda com a faixa livre ao lado de tapumes do Código de Obras."
+      },
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), art. 109, III",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Código de Posturas do Município de Palmital (Lei nº 858/2011), não será permitida a colocação de anúncios ou cartazes nas hipóteses abaixo, EXCETO quando:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pela sua natureza provoquem aglomerações prejudiciais ao trânsito público."
+        },
+        {
+          "letra": "B",
+          "texto": "obstruam, interceptem ou reduzam o vão das portas e janelas e respectivas bandeiras."
+        },
+        {
+          "letra": "C",
+          "texto": "sejam luminosos, colocados a 3 m do passeio e com o sistema de iluminação indicado no pedido de licença."
+        },
+        {
+          "letra": "D",
+          "texto": "contenham incorreções de linguagem."
+        },
+        {
+          "letra": "E",
+          "texto": "pelo seu número ou má distribuição prejudiquem o aspecto das fachadas."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 115 lista as proibições: aglomeração prejudicial ao trânsito, prejuízo à paisagem, ofensa à moral, obstrução de portas e janelas, incorreções de linguagem, palavras estrangeiras desnecessárias e prejuízo às fachadas. O anúncio luminoso é permitido, desde que o pedido indique o sistema de iluminação e ele fique a no mínimo 3 m do passeio (art. 117).",
+      "aula": {
+        "titulo": "Publicidade nas vias públicas",
+        "texto": "Anúncios e cartazes dependem de **licença** e pagamento de taxa. O Código também proíbe anúncios que atrapalhem o trânsito, a paisagem, a moral, as fachadas ou a própria língua portuguesa.",
+        "exemplos": [
+          "Placa de loja tampando a janela do vizinho.",
+          "Faixa com erro de português.",
+          "Letreiro luminoso bem alto, acima da calçada."
+        ],
+        "macete": "Anúncio luminoso pode; anúncio que atrapalha, não.",
+        "atencao": "Até anúncio em terreno particular depende de licença se for visível do lugar público (art. 114, § 2º)."
+      },
+      "fonte": "Lei Municipal nº 858/2011 (Código de Posturas de Palmital), arts. 115 e 117",
+      "dificuldade": 2
     }
   ]
 }
