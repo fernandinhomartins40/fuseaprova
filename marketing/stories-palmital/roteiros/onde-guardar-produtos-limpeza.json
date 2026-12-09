@@ -1,0 +1,243 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-626",
+  "titulo": "Onde e como guardar produtos de limpeza",
+  "materia": "especificos",
+  "familia": "operacional",
+  "pronuncia": {},
+  "falas": {
+    "local": [
+      "O depósito de produtos de limpeza tem regras simples. Lugar ventilado, iluminado, sem sol direto e longe de fontes de calor."
+    ],
+    "acesso": [
+      "Acesso restrito: armário com fecho, fora do alcance de crianças e de animais. E nunca junto com alimentos."
+    ],
+    "embalagem": [
+      "Cada produto fica na embalagem original, fechada e com rótulo. Nunca passe para garrafa de refrigerante: alguém pode beber."
+    ],
+    "mistura": [
+      "Não misture produtos. Cloro com amoníaco ou com ácido solta gás tóxico. Produtos fortes se usam com o lugar arejado."
+    ],
+    "diluir": [
+      "E leia o rótulo antes de diluir: detergente, sabão líquido e desinfetante costumam ir na água; cera pastosa, não."
+    ],
+    "fecho": [
+      "Resumindo: Ventilado, iluminado, sem sol e sem calor. Fechado e longe de crianças e alimentos. Embalagem original. Não misturar.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "local": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Depósito de limpeza"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Regras *simples*",
+          "em": "regras simples",
+          "tamanho": 76
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 40,
+          "itens": [
+            {
+              "titulo": "Ventilado",
+              "cor": "#15803D",
+              "em": "ventilado"
+            },
+            {
+              "titulo": "Iluminado",
+              "cor": "#15803D",
+              "em": "iluminado"
+            },
+            {
+              "titulo": "Sem sol direto",
+              "cor": "#DC2626",
+              "em": "sem sol"
+            },
+            {
+              "titulo": "Longe do calor",
+              "cor": "#DC2626",
+              "em": "longe de fontes"
+            }
+          ]
+        }
+      ]
+    },
+    "acesso": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Acesso restrito"
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Pode",
+            "Não pode"
+          ],
+          "cores": [
+            "#15803D",
+            "#DC2626"
+          ],
+          "em": "Acesso restrito",
+          "tamanho": 42,
+          "itens": [
+            {
+              "a": "Armário com fecho",
+              "b": "",
+              "em": "armário"
+            },
+            {
+              "a": "",
+              "b": "Ao alcance de crianças e animais",
+              "em": "crianças"
+            },
+            {
+              "a": "",
+              "b": "Junto com alimentos",
+              "em": "junto com"
+            }
+          ]
+        }
+      ]
+    },
+    "embalagem": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Embalagem"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 3,
+          "fonteTitulo": 36,
+          "itens": [
+            {
+              "titulo": "Original",
+              "em": "embalagem original"
+            },
+            {
+              "titulo": "Fechada",
+              "em": "fechada"
+            },
+            {
+              "titulo": "Com rótulo",
+              "em": "com rótulo"
+            }
+          ]
+        },
+        {
+          "tipo": "frase",
+          "texto": "~Garrafa de refrigerante~",
+          "em": "garrafa"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Alguém pode beber",
+          "fundo": "coral",
+          "em": "alguém pode",
+          "tamanho": 40
+        }
+      ]
+    },
+    "mistura": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Não misture"
+        },
+        {
+          "tipo": "conta",
+          "texto": "cloro + amoníaco = gás tóxico",
+          "em": "Cloro com amoníaco",
+          "tamanho": 54
+        },
+        {
+          "tipo": "conta",
+          "texto": "cloro + ácido = gás tóxico",
+          "em": "com ácido",
+          "tamanho": 54
+        },
+        {
+          "tipo": "chip",
+          "texto": "Produto forte: lugar arejado",
+          "fundo": "verde",
+          "em": "Produtos fortes",
+          "tamanho": 36
+        }
+      ]
+    },
+    "diluir": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Antes de diluir"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Leia o rótulo",
+          "em": "leia o rótulo",
+          "tamanho": 40
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Vai na água",
+            "Não vai"
+          ],
+          "cores": [
+            "#1D6FE0",
+            "#F0484D"
+          ],
+          "em": "detergente",
+          "tamanho": 42,
+          "itens": [
+            {
+              "a": "Detergente",
+              "b": "",
+              "em": "detergente"
+            },
+            {
+              "a": "Sabão líquido",
+              "b": "",
+              "em": "sabão"
+            },
+            {
+              "a": "Desinfetante",
+              "b": "",
+              "em": "desinfetante"
+            },
+            {
+              "a": "",
+              "b": "Cera pastosa",
+              "em": "cera"
+            }
+          ]
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Ventilado, iluminado, sem sol e sem calor",
+        "Fechado e longe de crianças e alimentos",
+        "Embalagem original",
+        "Não misturar"
+      ]
+    }
+  }
+}

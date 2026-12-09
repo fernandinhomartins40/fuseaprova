@@ -140,10 +140,11 @@
   "cargos": "9: Agente Coletor de Resíduos, Eletricista, Fiscal de Obras, Lavador de Veículos, Mecânico de Máquinas Pesadas…",
   "alunos": 1,
   "roteiro": "VA-601 (12)",
-  "estado": "roteiro-pronto",
+  "estado": "renderizado",
   "slug_roteiro": "epi-epc-prevencao-acidentes",
   "arquivo_roteiro": "12",
-  "concurso": null
+  "concurso": null,
+  "lote": 23
  },
  {
   "n": 13,
@@ -216,10 +217,11 @@
   "cargos": "5: ACE, ACS, Agente Sanitário, Enfermeiro",
   "alunos": 4,
   "roteiro": "VA-201 (10)",
-  "estado": "roteiro-pronto",
+  "estado": "renderizado",
   "slug_roteiro": "vigilancia-saude-saneamento",
   "arquivo_roteiro": "10",
-  "concurso": null
+  "concurso": null,
+  "lote": 23
  },
  {
   "n": 19,
@@ -316,10 +318,11 @@
   "cargos": "3: Fiscal de Obras, Professor, Profissional em TI",
   "alunos": 9,
   "roteiro": "VA-603 (12)",
-  "estado": "roteiro-pronto",
+  "estado": "renderizado",
   "slug_roteiro": "nocoes-informatica",
   "arquivo_roteiro": "12",
-  "concurso": null
+  "concurso": null,
+  "lote": 23
  },
  {
   "n": 27,
@@ -390,10 +393,11 @@
   "cargos": "8: ACS, Agente Coletor de Resíduos, Lavador de Veículos, Motorista, Operador de Máquinas…",
   "alunos": 4,
   "roteiro": "VA-604 (12)",
-  "estado": "roteiro-pronto",
+  "estado": "renderizado",
   "slug_roteiro": "conceitos-basicos-primeiros-socorros",
   "arquivo_roteiro": "12",
-  "concurso": null
+  "concurso": null,
+  "lote": 23
  },
  {
   "n": 33,
@@ -416,10 +420,11 @@
   "cargos": "11: Aux. Adm., Educador Social, Profissional em TI, Téc. Controle",
   "alunos": 4,
   "roteiro": "VA-402 (11)",
-  "estado": "roteiro-pronto",
+  "estado": "renderizado",
   "slug_roteiro": "hardware-software",
   "arquivo_roteiro": "11",
-  "concurso": null
+  "concurso": null,
+  "lote": 23
  },
  {
   "n": 35,
@@ -766,10 +771,11 @@
   "cargos": "7: Agente Coletor de Resíduos, Fiscal de Obras, Lavador de Veículos, Mecânico de Máquinas Pesadas, Pedreiro…",
   "alunos": 1,
   "roteiro": "VA-610 (12)",
-  "estado": "roteiro-pronto",
+  "estado": "renderizado",
   "slug_roteiro": "seguranca-trabalho-nrs",
   "arquivo_roteiro": "12",
-  "concurso": null
+  "concurso": null,
+  "lote": 23
  },
  {
   "n": 62,
@@ -1350,10 +1356,11 @@
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
   "roteiro": "VA-626 (12)",
-  "estado": "roteiro-pronto",
+  "estado": "renderizado",
   "slug_roteiro": "onde-guardar-produtos-limpeza",
   "arquivo_roteiro": "12",
-  "concurso": null
+  "concurso": null,
+  "lote": 23
  },
  {
   "n": 105,
@@ -1528,10 +1535,11 @@
   "cargos": "3: Enfermeiro, Técnico de Enfermagem",
   "alunos": 2,
   "roteiro": "VA-212 (10)",
-  "estado": "roteiro-pronto",
+  "estado": "renderizado",
   "slug_roteiro": "lesao-por-pressao",
   "arquivo_roteiro": "10",
-  "concurso": null
+  "concurso": null,
+  "lote": 23
  },
  {
   "n": 118,
@@ -1696,10 +1704,11 @@
   "cargos": "4: Agente Coletor de Resíduos, Lavador de Veículos, Vigia",
   "alunos": 1,
   "roteiro": "VA-635 (12)",
-  "estado": "roteiro-pronto",
+  "estado": "renderizado",
   "slug_roteiro": "padrao-cores-recipientes-lixo",
   "arquivo_roteiro": "12",
-  "concurso": null
+  "concurso": null,
+  "lote": 23
  },
  {
   "n": 130,
@@ -3214,8 +3223,9 @@
   "cargos": "1: Fiscal de Tributos",
   "alunos": 1,
   "roteiro": "VA-071 (03)",
-  "estado": "roteiro-pronto",
-  "concurso": null
+  "estado": "renderizado",
+  "concurso": null,
+  "lote": 23
  },
  {
   "n": 239,
@@ -3434,8 +3444,9 @@
   "cargos": "1: Assistente Social",
   "alunos": 1,
   "roteiro": "VA-115 (05)",
-  "estado": "roteiro-pronto",
-  "concurso": null
+  "estado": "renderizado",
+  "concurso": null,
+  "lote": 23
  },
  {
   "n": 255,
@@ -3502,8 +3513,9 @@
   "cargos": "2: Motorista, Operador de Máquinas",
   "alunos": 0,
   "roteiro": "VA-081 (05)",
-  "estado": "roteiro-pronto",
-  "concurso": null
+  "estado": "renderizado",
+  "concurso": null,
+  "lote": 23
  },
  {
   "n": 260,
@@ -3808,8 +3820,9 @@
   "cargos": "2: Motorista, Operador de Máquinas",
   "alunos": 0,
   "roteiro": "VA-082 (05)",
-  "estado": "roteiro-pronto",
-  "concurso": null
+  "estado": "renderizado",
+  "concurso": null,
+  "lote": 23
  },
  {
   "n": 282,
@@ -3820,8 +3833,9 @@
   "cargos": "2: Motorista, Operador de Máquinas",
   "alunos": 0,
   "roteiro": "VA-083 (05)",
-  "estado": "roteiro-pronto",
-  "concurso": null
+  "estado": "renderizado",
+  "concurso": null,
+  "lote": 23
  },
  {
   "n": 283,
@@ -6447,7 +6461,8 @@
   "tipo": "novo-tema",
   "concurso": null,
   "slug_roteiro": "quem-pode-propor-emenda-lei-organica",
-  "arquivo_roteiro": "15"
+  "arquivo_roteiro": "15",
+  "obs": "Pulado no lote 23 (D52): as questões são de leis orgânicas de outros municípios."
  },
  {
   "n": 412,
@@ -9732,11 +9747,12 @@
   "cargos": "2: Odontólogo, Auxiliar Consultório Dentário",
   "alunos": 0,
   "roteiro": "VA-095 (04)",
-  "estado": "roteiro-pronto",
+  "estado": "renderizado",
   "tipo": "roteiro",
   "concurso": null,
   "slug_roteiro": "carie-fatores",
-  "arquivo_roteiro": "04"
+  "arquivo_roteiro": "04",
+  "lote": 23
  },
  {
   "n": 566,
@@ -10095,11 +10111,12 @@
   "cargos": "3: Mecânico de Máquinas Pesadas, Motorista, Operador de Máquinas",
   "alunos": 0,
   "roteiro": "VA-1703 (15)",
-  "estado": "roteiro-pronto",
+  "estado": "renderizado",
   "tipo": "novo-tema",
   "concurso": null,
   "slug_roteiro": "pecas-comandam-ciclo-motor",
-  "arquivo_roteiro": "15"
+  "arquivo_roteiro": "15",
+  "lote": 23
  },
  {
   "n": 583,
@@ -11421,11 +11438,12 @@
   "cargos": "2: Odontólogo, Auxiliar Consultório Dentário",
   "alunos": 0,
   "roteiro": "VA-097 (04)",
-  "estado": "roteiro-pronto",
+  "estado": "renderizado",
   "tipo": "roteiro",
   "concurso": null,
   "slug_roteiro": "ionomero-art",
-  "arquivo_roteiro": "04"
+  "arquivo_roteiro": "04",
+  "lote": 23
  },
  {
   "n": 648,
@@ -11911,11 +11929,12 @@
   "cargos": "2: Motorista, Operador de Máquinas",
   "alunos": 0,
   "roteiro": "VA-084 (05)",
-  "estado": "roteiro-pronto",
+  "estado": "renderizado",
   "tipo": "roteiro",
   "concurso": null,
   "slug_roteiro": "ctb-partes-da-via",
-  "arquivo_roteiro": "05"
+  "arquivo_roteiro": "05",
+  "lote": 23
  },
  {
   "n": 673,
@@ -14620,11 +14639,12 @@
   "cargos": "1: Operador de Máquinas",
   "alunos": 0,
   "roteiro": "VA-1766 (15)",
-  "estado": "roteiro-pronto",
+  "estado": "renderizado",
   "tipo": "novo-tema",
   "concurso": null,
   "slug_roteiro": "operacao-segura-maquinas",
-  "arquivo_roteiro": "15"
+  "arquivo_roteiro": "15",
+  "lote": 23
  },
  {
   "n": 823,
@@ -23445,11 +23465,12 @@
   "cargos": "0",
   "alunos": 0,
   "roteiro": "VA-068 (03)",
-  "estado": "roteiro-pronto",
+  "estado": "renderizado",
   "tipo": "roteiro",
   "concurso": null,
   "slug_roteiro": "parecer-previo-contas-prefeito",
-  "arquivo_roteiro": "03"
+  "arquivo_roteiro": "03",
+  "lote": 23
  },
  {
   "n": 1340,

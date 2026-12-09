@@ -1,0 +1,152 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-097",
+  "titulo": "Ionômero de vidro e o tratamento restaurador atraumático",
+  "materia": "especificos",
+  "familia": "saude",
+  "pronuncia": {
+    "o ART": "o árti"
+  },
+  "falas": {
+    "civ": [
+      "O cimento de ionômero de vidro é feito de pó de vidro e de um ácido em água."
+    ],
+    "vantagens": [
+      "Ele adere ao dente por troca de íons, libera flúor e pode ser recarregado com flúor de pasta e verniz."
+    ],
+    "art": [
+      "O tratamento restaurador atraumático, o ART, remove a cárie só com instrumentos manuais e restaura com ionômero. Não precisa de broca nem de anestesia, na maioria dos casos."
+    ],
+    "limite": [
+      "Comparado à resina e ao amálgama, o ionômero resiste menos ao desgaste e é sensível à umidade na presa."
+    ],
+    "fecho": [
+      "Resumindo: CIV: adere por íons e libera flúor. ART: instrumento manual e ionômero.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "civ": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Ionômero de vidro"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Cimento de / *ionômero de vidro*",
+          "em": "cimento",
+          "tamanho": 70
+        },
+        {
+          "tipo": "conta",
+          "texto": "pó de vidro + ácido em água",
+          "em": "pó de vidro",
+          "tamanho": 52
+        }
+      ]
+    },
+    "vantagens": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Por que usar"
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Adere por troca de íons",
+              "em": "adere"
+            },
+            {
+              "titulo": "Libera flúor",
+              "em": "libera flúor"
+            },
+            {
+              "titulo": "Recarrega com flúor",
+              "em": "recarregado"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Pasta e verniz",
+          "fundo": "verde",
+          "em": "pasta e verniz",
+          "tamanho": 40
+        }
+      ]
+    },
+    "art": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "ART"
+        },
+        {
+          "tipo": "frase",
+          "legenda": "Tratamento restaurador atraumático",
+          "texto": "Instrumento *manual* + ionômero",
+          "em": "remove a cárie"
+        },
+        {
+          "tipo": "frase",
+          "texto": "Sem ~broca~ e sem ~anestesia~",
+          "em": "Não precisa"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Na maioria dos casos",
+          "em": "na maioria",
+          "tamanho": 38
+        }
+      ]
+    },
+    "limite": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Limites"
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Ionômero",
+            "Resina e amálgama"
+          ],
+          "em": "Comparado",
+          "tamanho": 40,
+          "itens": [
+            {
+              "a": "Resiste menos ao desgaste",
+              "b": "Resistem mais",
+              "em": "resiste menos"
+            },
+            {
+              "a": "Sensível à umidade na presa",
+              "b": "",
+              "em": "sensível"
+            }
+          ]
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "CIV: adere por íons e libera flúor",
+        "ART: instrumento manual e ionômero"
+      ]
+    }
+  }
+}

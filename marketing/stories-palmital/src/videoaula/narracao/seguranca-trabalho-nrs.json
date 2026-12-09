@@ -1,0 +1,95 @@
+{
+  "o-que-sao": [
+    {
+      "arquivo": "audio/seguranca-trabalho-nrs/voz-o-que-sao-1.wav",
+      "segundos": 14.763,
+      "texto": "As Normas Regulamentadoras, as NRs, são as regras de segurança e saúde no trabalho. São obrigatórias para organizações públicas e privadas que tenham empregados pela CLT, e valem para empregador e empregado.",
+      "marcas": {
+        "empregados pela": 10.0,
+        "obrigatórias": 6.7,
+        "regras de segurança": 3.66,
+        "valem para": 12.28
+      }
+    }
+  ],
+  "mapa-das-nrs": [
+    {
+      "arquivo": "audio/seguranca-trabalho-nrs/voz-mapa-das-nrs-1.wav",
+      "segundos": 11.637,
+      "texto": "Decore as mais cobradas. NR-1: disposições gerais e gerenciamento de riscos. NR-5: a CIPA. NR-6: o EPI.",
+      "marcas": {
+        "CIPA": 8.4,
+        "disposições": 3.76,
+        "mais cobradas": 0.72,
+        "o EPI": 10.8
+      }
+    },
+    {
+      "arquivo": "audio/seguranca-trabalho-nrs/voz-mapa-das-nrs-2.wav",
+      "segundos": 13.773,
+      "texto": "NR-10: eletricidade. NR-12: máquinas. NR-17: ergonomia. NR-35: trabalho em altura.",
+      "marcas": {
+        "altura": 13.16,
+        "eletricidade": 1.8,
+        "ergonomia": 8.36,
+        "máquinas": 5.22
+      }
+    }
+  ],
+  "ordem": [
+    {
+      "arquivo": "audio/seguranca-trabalho-nrs/voz-ordem-1.wav",
+      "segundos": 10.28,
+      "texto": "Para controlar o risco, primeiro tenta eliminar ou trocar o que é perigoso. Depois vem a proteção coletiva, as medidas de organização e, por último, o EPI.",
+      "marcas": {
+        "eliminar": 2.2,
+        "medidas de organização": 7.04,
+        "por último": 8.46,
+        "proteção coletiva": 5.44,
+        "trocar": 2.82
+      }
+    }
+  ],
+  "nao-substitui": [
+    {
+      "arquivo": "audio/seguranca-trabalho-nrs/voz-nao-substitui-1.wav",
+      "segundos": 6.924,
+      "texto": "Cumprir as NRs não dispensa outras leis, como códigos de obras e normas estaduais e municipais.",
+      "marcas": {
+        "códigos de obras": 4.0,
+        "estaduais": 5.5,
+        "municipais": 6.2,
+        "não dispensa": 1.8
+      }
+    }
+  ],
+  "pergunta": [
+    {
+      "arquivo": "audio/seguranca-trabalho-nrs/voz-pergunta-1.wav",
+      "segundos": 8.133,
+      "texto": "Pergunta-relâmpago: andaime a dois metros e meio do chão. Qual NR? A de altura, a 35.",
+      "marcas": {
+        "A de altura": 6.22,
+        "andaime": 2.18
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/seguranca-trabalho-nrs/voz-fecho-1.wav",
+      "segundos": 13.842,
+      "texto": "Resumindo: NRs: públicas e privadas com CLT. 1, 5, 6 e 10. 12, 17 e 35. EPI é a última barreira.",
+      "marcas": {
+        "1, 5, 6 e 10": 5.74,
+        "12, 17 e 35": 8.64,
+        "EPI é a última barreira": 11.82,
+        "NRs: públicas e privadas com CLT": 1.54
+      }
+    },
+    {
+      "arquivo": "audio/seguranca-trabalho-nrs/voz-fecho-2.wav",
+      "segundos": 1.247,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

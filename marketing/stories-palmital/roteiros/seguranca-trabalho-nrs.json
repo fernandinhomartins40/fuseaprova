@@ -1,0 +1,242 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-610",
+  "titulo": "As NRs que mais caem",
+  "materia": "especificos",
+  "familia": "operacional",
+  "pronuncia": {
+    "NRs": "ene érres",
+    "NR-1": "ene érre um",
+    "NR-5": "ene érre cinco",
+    "NR-6": "ene érre seis",
+    "NR-10": "ene érre dez",
+    "NR-12": "ene érre doze",
+    "NR-17": "ene érre dezessete",
+    "NR-35": "ene érre trinta e cinco",
+    "CLT": "cê éle tê",
+    "EPI": "é pê í",
+    "Qual NR": "Qual ene érre"
+  },
+  "falas": {
+    "o-que-sao": [
+      "As Normas Regulamentadoras, as NRs, são as regras de segurança e saúde no trabalho. São obrigatórias para organizações públicas e privadas que tenham empregados pela CLT, e valem para empregador e empregado."
+    ],
+    "mapa-das-nrs": [
+      "Decore as mais cobradas. NR-1: disposições gerais e gerenciamento de riscos. NR-5: a CIPA. NR-6: o EPI.",
+      "NR-10: eletricidade. NR-12: máquinas. NR-17: ergonomia. NR-35: trabalho em altura."
+    ],
+    "ordem": [
+      "Para controlar o risco, primeiro tenta eliminar ou trocar o que é perigoso. Depois vem a proteção coletiva, as medidas de organização e, por último, o EPI."
+    ],
+    "nao-substitui": [
+      "Cumprir as NRs não dispensa outras leis, como códigos de obras e normas estaduais e municipais."
+    ],
+    "pergunta": [
+      "Pergunta-relâmpago: andaime a dois metros e meio do chão. Qual NR? A de altura, a 35."
+    ],
+    "fecho": [
+      "Resumindo: NRs: públicas e privadas com CLT. 1, 5, 6 e 10. 12, 17 e 35. EPI é a última barreira.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "o-que-sao": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Normas Regulamentadoras"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Regras de *segurança* / e saúde no trabalho",
+          "em": "regras de segurança",
+          "tamanho": 64
+        },
+        {
+          "tipo": "lei",
+          "fonte": "NR-1 · campo de aplicação",
+          "texto": "Obrigatórias para organizações *públicas e privadas* com empregados CLT",
+          "em": "obrigatórias",
+          "tamanho": 44
+        },
+        {
+          "tipo": "chip",
+          "texto": "Com empregados CLT",
+          "em": "empregados pela",
+          "tamanho": 36
+        },
+        {
+          "tipo": "chip",
+          "texto": "Empregador e empregado",
+          "fundo": "verde",
+          "em": "valem para",
+          "tamanho": 36
+        }
+      ]
+    },
+    "mapa-das-nrs": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "As que mais caem"
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "NR",
+            "Assunto"
+          ],
+          "em": "mais cobradas",
+          "tamanho": 38,
+          "itens": [
+            {
+              "a": "NR-1",
+              "b": "Disposições gerais e riscos",
+              "em": "disposições"
+            },
+            {
+              "a": "NR-5",
+              "b": "CIPA",
+              "em": "CIPA"
+            },
+            {
+              "a": "NR-6",
+              "b": "EPI",
+              "em": "o EPI"
+            },
+            {
+              "a": "NR-10",
+              "b": "Eletricidade",
+              "fala": 1,
+              "em": "eletricidade"
+            },
+            {
+              "a": "NR-12",
+              "b": "Máquinas",
+              "fala": 1,
+              "em": "máquinas"
+            },
+            {
+              "a": "NR-17",
+              "b": "Ergonomia",
+              "fala": 1,
+              "em": "ergonomia"
+            },
+            {
+              "a": "NR-35",
+              "b": "Trabalho em altura",
+              "fala": 1,
+              "em": "altura"
+            }
+          ]
+        }
+      ]
+    },
+    "ordem": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Ordem das medidas"
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Eliminar",
+              "em": "eliminar"
+            },
+            {
+              "titulo": "Substituir",
+              "em": "trocar"
+            },
+            {
+              "titulo": "Proteção coletiva",
+              "em": "proteção coletiva"
+            },
+            {
+              "titulo": "Medidas de organização",
+              "em": "medidas de organização"
+            },
+            {
+              "titulo": "EPI, por último",
+              "em": "por último"
+            }
+          ]
+        }
+      ]
+    },
+    "nao-substitui": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Não substitui"
+        },
+        {
+          "tipo": "frase",
+          "texto": "Cumprir NR *não dispensa* outras leis",
+          "em": "não dispensa"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 3,
+          "fonteTitulo": 34,
+          "itens": [
+            {
+              "titulo": "Código de obras",
+              "em": "códigos de obras"
+            },
+            {
+              "titulo": "Leis estaduais",
+              "em": "estaduais"
+            },
+            {
+              "titulo": "Leis municipais",
+              "em": "municipais"
+            }
+          ]
+        }
+      ]
+    },
+    "pergunta": {
+      "blocos": [
+        {
+          "tipo": "chip",
+          "texto": "Pergunta-relâmpago",
+          "icone": "icone-alvo",
+          "fundo": "coral",
+          "tamanho": 40
+        },
+        {
+          "tipo": "frase",
+          "texto": "Andaime a *2,5 m* do chão: qual NR?",
+          "em": "andaime"
+        },
+        {
+          "tipo": "chip",
+          "texto": "NR-35: trabalho em altura",
+          "fundo": "verde",
+          "em": "A de altura",
+          "tamanho": 40
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "NRs: públicas e privadas com CLT",
+        "1, 5, 6 e 10",
+        "12, 17 e 35",
+        "EPI é a última barreira"
+      ]
+    }
+  }
+}

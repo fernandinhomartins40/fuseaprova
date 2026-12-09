@@ -1,0 +1,158 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-068",
+  "titulo": "Contas do prefeito: parecer prévio e julgamento",
+  "materia": "especificos",
+  "familia": "gestao",
+  "pronuncia": {},
+  "falas": {
+    "externo": [
+      "O controle externo do município é feito pela Câmara Municipal, com o auxílio do Tribunal de Contas."
+    ],
+    "parecer": [
+      "Todo ano, o prefeito presta contas. O Tribunal analisa e emite um parecer prévio, que é uma opinião técnica."
+    ],
+    "julga": [
+      "Quem julga as contas do prefeito é a Câmara. E o parecer só deixa de valer com o voto de dois terços dos vereadores."
+    ],
+    "interno": [
+      "Já o controle interno é cada Poder olhando a si mesmo."
+    ],
+    "fecho": [
+      "Resumindo: Tribunal opina, Câmara julga. Derrubar o parecer: 2/3.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "externo": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Controle externo"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 40,
+          "itens": [
+            {
+              "titulo": "Câmara",
+              "texto": "faz o controle",
+              "em": "Câmara Municipal"
+            },
+            {
+              "titulo": "Tribunal de Contas",
+              "texto": "auxilia",
+              "em": "auxílio"
+            }
+          ]
+        }
+      ]
+    },
+    "parecer": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Parecer prévio"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Todo ano",
+          "icone": "icone-calendario",
+          "em": "Todo ano",
+          "tamanho": 40
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Prefeito presta contas",
+              "em": "presta contas"
+            },
+            {
+              "titulo": "Tribunal analisa",
+              "em": "analisa"
+            },
+            {
+              "titulo": "Emite parecer prévio",
+              "em": "parecer prévio"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Opinião técnica",
+          "fundo": "verde",
+          "em": "opinião técnica",
+          "tamanho": 40
+        }
+      ]
+    },
+    "julga": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Quem julga"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Quem julga / é a *Câmara*",
+          "em": "Quem julga",
+          "tamanho": 80
+        },
+        {
+          "tipo": "lei",
+          "fonte": "CF, art. 31, § 2º",
+          "texto": "O parecer só deixa de valer com *2/3 dos vereadores*",
+          "em": "só deixa"
+        }
+      ]
+    },
+    "interno": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Controle interno"
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Externo",
+            "Interno"
+          ],
+          "em": "controle interno",
+          "tamanho": 44,
+          "itens": [
+            {
+              "a": "Câmara + Tribunal",
+              "b": "O próprio Poder",
+              "em": "controle interno"
+            }
+          ]
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Olhando a / *si mesmo*",
+          "em": "olhando",
+          "tamanho": 76
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Tribunal opina, Câmara julga",
+        "Derrubar o parecer: 2/3"
+      ]
+    }
+  }
+}

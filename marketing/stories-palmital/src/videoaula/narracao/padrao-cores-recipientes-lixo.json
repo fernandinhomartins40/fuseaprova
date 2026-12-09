@@ -1,0 +1,91 @@
+{
+  "regra": [
+    {
+      "arquivo": "audio/padrao-cores-recipientes-lixo/voz-regra-1.wav",
+      "segundos": 8.547,
+      "texto": "As cores das lixeiras seguem um padrão nacional, de uma resolução do Conama. Assim, qualquer pessoa sabe onde jogar cada coisa.",
+      "marcas": {
+        "padrão nacional": 1.82,
+        "qualquer pessoa": 6.18
+      }
+    }
+  ],
+  "quatro-classicas": [
+    {
+      "arquivo": "audio/padrao-cores-recipientes-lixo/voz-quatro-classicas-1.wav",
+      "segundos": 9.894,
+      "texto": "As quatro mais famosas: azul, papel e papelão. Vermelho, plástico. Verde, vidro. Amarelo, metal.",
+      "marcas": {
+        "Amarelo": 8.4,
+        "Verde": 6.56,
+        "Vermelho": 4.4,
+        "azul": 1.94
+      }
+    }
+  ],
+  "outras": [
+    {
+      "arquivo": "audio/padrao-cores-recipientes-lixo/voz-outras-1.wav",
+      "segundos": 10.516,
+      "texto": "E as outras: marrom, orgânico, como resto de comida. Preto, madeira. Laranja, resíduos perigosos, como pilhas e baterias.",
+      "marcas": {
+        "Laranja": 6.54,
+        "Preto": 4.86,
+        "marrom": 1.3
+      }
+    },
+    {
+      "arquivo": "audio/padrao-cores-recipientes-lixo/voz-outras-2.wav",
+      "segundos": 8.619,
+      "texto": "Branco, lixo de serviço de saúde. Roxo, radioativo. Cinza, o que não é reciclável ou está contaminado.",
+      "marcas": {
+        "Branco": 0.1,
+        "Cinza": 5.14,
+        "Roxo": 3.12
+      }
+    }
+  ],
+  "macete": [
+    {
+      "arquivo": "audio/padrao-cores-recipientes-lixo/voz-macete-1.wav",
+      "segundos": 10.44,
+      "texto": "Um macete: vidro e verde começam com V. As outras três, repita em par: azul e papel, vermelho e plástico, amarelo e metal.",
+      "marcas": {
+        "amarelo e metal": 9.22,
+        "azul e papel": 6.22,
+        "vermelho e plástico": 7.68,
+        "vidro e verde": 1.32
+      }
+    }
+  ],
+  "depois": [
+    {
+      "arquivo": "audio/padrao-cores-recipientes-lixo/voz-depois-1.wav",
+      "segundos": 9.297,
+      "texto": "Coleta seletiva não termina na lixeira: o material separado vai para triagem e reciclagem, e não para o mesmo destino do lixo comum.",
+      "marcas": {
+        "e não para": 6.34,
+        "na lixeira": 1.62,
+        "reciclagem": 5.2,
+        "triagem": 4.42
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/padrao-cores-recipientes-lixo/voz-fecho-1.wav",
+      "segundos": 7.27,
+      "texto": "Resumindo: Azul papel · vermelho plástico. Verde vidro · amarelo metal. Marrom orgânico.",
+      "marcas": {
+        "Azul papel · vermelho plástico": 1.1,
+        "Marrom orgânico": 6.2,
+        "Verde vidro · amarelo metal": 3.76
+      }
+    },
+    {
+      "arquivo": "audio/padrao-cores-recipientes-lixo/voz-fecho-2.wav",
+      "segundos": 1.447,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

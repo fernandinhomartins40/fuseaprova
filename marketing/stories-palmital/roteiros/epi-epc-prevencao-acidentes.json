@@ -1,0 +1,293 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-601",
+  "titulo": "Riscos no trabalho e prevenção de acidentes",
+  "materia": "especificos",
+  "familia": "operacional",
+  "pronuncia": {
+    "EPI": "é pê í"
+  },
+  "falas": {
+    "cinco-riscos": [
+      "Todo trabalho tem riscos, e as normas os separam em cinco grupos.",
+      "Físico, como ruído, calor e vibração. Químico, como poeira, gás e produto de limpeza. Biológico, como vírus, bactérias e lixo hospitalar.",
+      "Ergonômico, como peso demais e postura ruim. E de acidente, como máquina sem proteção, piso molhado e fio solto."
+    ],
+    "por-que-acontece": [
+      "Acidente quase nunca é azar. Ou alguém faz algo inseguro, ou o lugar está inseguro, ou as duas coisas.",
+      "Manga solta, anel e corrente perto de peça girando podem ser puxados pela máquina. Por isso, nessas tarefas, eles ficam de fora."
+    ],
+    "quem-faz-o-que": [
+      "A organização fornece o EPI de graça, certo para o risco e com Certificado de Aprovação, e treina o uso.",
+      "O trabalhador usa, guarda, conserva e avisa quando o equipamento estraga ou some."
+    ],
+    "recusa": [
+      "Recusar o EPI sem motivo é falta do empregado. A punição segue uma escada: advertência, suspensão e, nos casos graves, justa causa."
+    ],
+    "pergunta": [
+      "Pergunta-relâmpago: luva furada vira problema de quem? De quem está usando, que precisa avisar e trocar."
+    ],
+    "fecho": [
+      "Resumindo: 5 riscos no trabalho. Físico, químico, biológico. Ergonômico e de acidente. Ato inseguro × condição insegura. EPI de graça, com CA, e o trabalhador avisa.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "cinco-riscos": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Mapa de riscos"
+        },
+        {
+          "tipo": "chip",
+          "texto": "5 grupos",
+          "em": "cinco grupos",
+          "tamanho": 40
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 38,
+          "itens": [
+            {
+              "titulo": "Físico",
+              "texto": "ruído · calor · vibração",
+              "cor": "#15803D",
+              "fala": 1,
+              "em": "Físico"
+            },
+            {
+              "titulo": "Químico",
+              "texto": "poeira · gás · produto de limpeza",
+              "cor": "#DC2626",
+              "fala": 1,
+              "em": "Químico"
+            },
+            {
+              "titulo": "Biológico",
+              "texto": "vírus · bactérias · lixo hospitalar",
+              "cor": "#7C4A1E",
+              "fala": 1,
+              "em": "Biológico"
+            },
+            {
+              "titulo": "Ergonômico",
+              "texto": "peso demais · postura ruim",
+              "cor": "#FFC233",
+              "fala": 2,
+              "em": "Ergonômico"
+            },
+            {
+              "titulo": "Acidente",
+              "texto": "máquina sem proteção · piso molhado",
+              "cor": "#1D6FE0",
+              "fala": 2,
+              "em": "de acidente"
+            }
+          ]
+        }
+      ]
+    },
+    "por-que-acontece": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Por que acontece"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Quase nunca / é *azar*",
+          "em": "Acidente",
+          "tamanho": 76
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Ato inseguro",
+            "Condição insegura"
+          ],
+          "em": "alguém faz",
+          "itens": [
+            {
+              "a": "a pessoa faz algo inseguro",
+              "b": "o lugar está inseguro",
+              "em": "alguém faz"
+            },
+            {
+              "a": "manga solta, anel, corrente",
+              "b": "peça girando",
+              "fala": 1,
+              "em": "Manga solta"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Ou as duas coisas",
+          "em": "as duas coisas",
+          "tamanho": 36
+        },
+        {
+          "tipo": "chip",
+          "texto": "Pode ser puxado",
+          "fundo": "coral",
+          "fala": 1,
+          "em": "puxados pela máquina",
+          "tamanho": 38
+        },
+        {
+          "tipo": "chip",
+          "texto": "Fica de fora",
+          "fundo": "verde",
+          "fala": 1,
+          "em": "ficam de fora",
+          "tamanho": 38
+        }
+      ]
+    },
+    "quem-faz-o-que": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Quem faz o quê"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Organização",
+          "em": "A organização",
+          "tamanho": 38
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Fornece de graça",
+              "em": "de graça"
+            },
+            {
+              "titulo": "Certo para o risco",
+              "em": "certo para o risco"
+            },
+            {
+              "titulo": "Com CA",
+              "em": "Certificado"
+            },
+            {
+              "titulo": "Treina o uso",
+              "em": "treina"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Trabalhador",
+          "fundo": "verde",
+          "fala": 1,
+          "em": "O trabalhador",
+          "tamanho": 38
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 36,
+          "fala": 1,
+          "itens": [
+            {
+              "titulo": "Usa",
+              "fala": 1,
+              "em": "usa"
+            },
+            {
+              "titulo": "Guarda",
+              "fala": 1,
+              "em": "guarda"
+            },
+            {
+              "titulo": "Conserva",
+              "fala": 1,
+              "em": "conserva"
+            },
+            {
+              "titulo": "Avisa",
+              "fala": 1,
+              "em": "avisa"
+            }
+          ]
+        }
+      ]
+    },
+    "recusa": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Recusar o EPI"
+        },
+        {
+          "tipo": "lei",
+          "fonte": "CLT, art. 158",
+          "texto": "Recusa sem motivo do EPI é *ato faltoso*",
+          "em": "falta do empregado"
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Advertência",
+              "em": "advertência"
+            },
+            {
+              "titulo": "Suspensão",
+              "em": "suspensão"
+            },
+            {
+              "titulo": "Justa causa",
+              "em": "justa causa"
+            }
+          ]
+        }
+      ]
+    },
+    "pergunta": {
+      "blocos": [
+        {
+          "tipo": "chip",
+          "texto": "Pergunta-relâmpago",
+          "icone": "icone-alvo",
+          "fundo": "coral",
+          "tamanho": 40
+        },
+        {
+          "tipo": "frase",
+          "texto": "Luva furada: *problema de quem?*",
+          "em": "luva furada"
+        },
+        {
+          "tipo": "chip",
+          "texto": "De quem usa: avisa e troca",
+          "fundo": "verde",
+          "em": "De quem está",
+          "tamanho": 38
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "5 riscos no trabalho",
+        "Físico, químico, biológico",
+        "Ergonômico e de acidente",
+        "Ato inseguro × condição insegura",
+        "EPI de graça, com CA, e o trabalhador avisa"
+      ]
+    }
+  }
+}

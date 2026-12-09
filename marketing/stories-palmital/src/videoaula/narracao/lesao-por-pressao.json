@@ -1,0 +1,105 @@
+{
+  "o-que": [
+    {
+      "arquivo": "audio/lesao-por-pressao/voz-o-que-1.wav",
+      "segundos": 7.05,
+      "texto": "Lesão por pressão é morte de pele e tecido onde o osso aperta o corpo contra uma superfície dura por muito tempo.",
+      "marcas": {
+        "morte de pele": 1.36,
+        "osso aperta": 3.38,
+        "superfície dura": 5.18
+      }
+    }
+  ],
+  "onde": [
+    {
+      "arquivo": "audio/lesao-por-pressao/voz-onde-1.wav",
+      "segundos": 6.644,
+      "texto": "Os lugares mais comuns são as proeminências ósseas: sacro, calcanhar, quadril e cotovelo.",
+      "marcas": {
+        "calcanhar": 4.42,
+        "cotovelo": 6.0,
+        "proeminências": 1.96,
+        "quadril": 5.3,
+        "sacro": 3.86
+      }
+    }
+  ],
+  "estagios": [
+    {
+      "arquivo": "audio/lesao-por-pressao/voz-estagios-1.wav",
+      "segundos": 11.293,
+      "texto": "Estágio 1: vermelhidão que não clareia ao apertar, com a pele inteira. Estágio 2: a pele abre em parte, rasa, às vezes como bolha.",
+      "marcas": {
+        "a pele abre": 7.32,
+        "como bolha": 10.6,
+        "pele inteira": 4.66,
+        "vermelhidão": 1.68
+      }
+    },
+    {
+      "arquivo": "audio/lesao-por-pressao/voz-estagios-2.wav",
+      "segundos": 9.126,
+      "texto": "Estágio 3: perda total da pele, aparece a gordura. Estágio 4: aparece músculo, tendão ou osso.",
+      "marcas": {
+        "aparece a gordura": 3.24,
+        "músculo": 7.1,
+        "perda total": 1.46
+      }
+    }
+  ],
+  "outros": [
+    {
+      "arquivo": "audio/lesao-por-pressao/voz-outros-1.wav",
+      "segundos": 9.852,
+      "texto": "Quando a ferida está coberta por necrose e não dá para ver o fundo, é não classificável. Mancha roxa com pele inteira é lesão tissular profunda.",
+      "marcas": {
+        "Mancha roxa": 5.94,
+        "necrose": 1.56,
+        "não classificável": 4.26
+      }
+    }
+  ],
+  "prevencao": [
+    {
+      "arquivo": "audio/lesao-por-pressao/voz-prevencao-1.wav",
+      "segundos": 10.953,
+      "texto": "Prevenir é mais fácil: mudar de posição de duas em duas horas, colchão adequado, pele limpa e seca, boa nutrição e avaliar o risco com a escala de Braden.",
+      "marcas": {
+        "boa nutrição": 7.42,
+        "colchão": 4.24,
+        "escala de Braden": 9.84,
+        "mudar de posição": 1.64,
+        "pele limpa": 5.56
+      }
+    }
+  ],
+  "pergunta": [
+    {
+      "arquivo": "audio/lesao-por-pressao/voz-pergunta-1.wav",
+      "segundos": 5.223,
+      "texto": "Pergunta-relâmpago: uma ferida em que dá para ver o osso. Que estágio é?",
+      "marcas": {
+        "Que estágio": 4.44,
+        "uma ferida": 1.8
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/lesao-por-pressao/voz-fecho-1.wav",
+      "segundos": 9.613,
+      "texto": "Resumindo: Osso + pressão + tempo. Estágios 1 a 4, do vermelho ao osso. Mudar de posição a cada 2 h.",
+      "marcas": {
+        "Estágios 1 a 4, do vermelho ao osso": 3.56,
+        "Mudar de posição a cada 2 h": 7.36,
+        "Osso + pressão + tempo": 1.16
+      }
+    },
+    {
+      "arquivo": "audio/lesao-por-pressao/voz-fecho-2.wav",
+      "segundos": 1.374,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

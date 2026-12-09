@@ -1,0 +1,156 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-084",
+  "titulo": "Partes da via e termos do CTB",
+  "materia": "especificos",
+  "familia": "operacional",
+  "pronuncia": {},
+  "falas": {
+    "partes": [
+      "Pista é a parte da via para os veículos. Acostamento é a faixa ao lado, para parada de emergência e, quando não há outro lugar, para pedestres e bicicletas."
+    ],
+    "calcada": [
+      "Calçada é a parte da via para pedestres, e o passeio é o pedaço dela livre para circular."
+    ],
+    "canteiro": [
+      "Canteiro central separa as pistas. Ilha é um obstáculo físico que ordena o trânsito."
+    ],
+    "movimentos": [
+      "Os termos de movimento também caem: ultrapassagem é passar um veículo no mesmo sentido; retorno é mudar o sentido; e obra de arte é ponte, viaduto ou túnel."
+    ],
+    "fecho": [
+      "Resumindo: Pista para veículos, calçada para pedestres. Obra de arte = ponte, viaduto, túnel.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "partes": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Partes da via"
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 46,
+          "itens": [
+            {
+              "titulo": "Pista",
+              "texto": "para os veículos",
+              "em": "Pista"
+            },
+            {
+              "titulo": "Acostamento",
+              "texto": "parada de emergência",
+              "em": "Acostamento"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Sem outro lugar: pedestres e bicicletas",
+          "em": "quando não há",
+          "tamanho": 32
+        }
+      ]
+    },
+    "calcada": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Calçada e passeio"
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Calçada",
+            "Passeio"
+          ],
+          "em": "Calçada",
+          "tamanho": 44,
+          "itens": [
+            {
+              "a": "Parte da via para pedestres",
+              "b": "",
+              "em": "para pedestres"
+            },
+            {
+              "a": "",
+              "b": "Pedaço livre para circular",
+              "em": "passeio"
+            }
+          ]
+        }
+      ]
+    },
+    "canteiro": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Vista de cima"
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 46,
+          "itens": [
+            {
+              "titulo": "Canteiro central",
+              "texto": "separa as pistas",
+              "em": "Canteiro"
+            },
+            {
+              "titulo": "Ilha",
+              "texto": "obstáculo que ordena o trânsito",
+              "em": "Ilha"
+            }
+          ]
+        }
+      ]
+    },
+    "movimentos": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Termos que caem"
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 42,
+          "itens": [
+            {
+              "titulo": "Ultrapassagem",
+              "texto": "passar no mesmo sentido",
+              "em": "ultrapassagem"
+            },
+            {
+              "titulo": "Retorno",
+              "texto": "mudar o sentido",
+              "em": "retorno"
+            },
+            {
+              "titulo": "Obra de arte",
+              "texto": "ponte, viaduto, túnel",
+              "em": "obra de arte"
+            }
+          ]
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Pista para veículos, calçada para pedestres",
+        "Obra de arte = ponte, viaduto, túnel"
+      ]
+    }
+  }
+}

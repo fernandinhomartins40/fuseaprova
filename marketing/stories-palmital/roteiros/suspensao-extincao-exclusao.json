@@ -1,0 +1,207 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-071",
+  "titulo": "Suspensão, extinção e exclusão do crédito",
+  "materia": "especificos",
+  "familia": "gestao",
+  "pronuncia": {
+    "CTN": "cê tê ene",
+    "MO-DE-RE-LI-PA": "Mo. De. Re. Li. Pa."
+  },
+  "falas": {
+    "tres-grupos": [
+      "O CTN separa três grupos: o que suspende a cobrança, o que extingue o crédito e o que exclui."
+    ],
+    "suspensao": [
+      "Suspendem: moratória, depósito do valor integral, recurso administrativo, liminar e parcelamento.",
+      "Macete: MO-DE-RE-LI-PA."
+    ],
+    "extincao": [
+      "Extinguem: pagamento, compensação, transação, remissão, prescrição e decadência, entre outros."
+    ],
+    "exclusao": [
+      "Excluem só duas: isenção e anistia."
+    ],
+    "fecho": [
+      "Resumindo: Suspensão é pausa. Extinção é fim. Exclusão: isenção e anistia.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "tres-grupos": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Crédito tributário"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "*Três* grupos",
+          "em": "três grupos",
+          "tamanho": 80
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 3,
+          "fonteTitulo": 38,
+          "itens": [
+            {
+              "titulo": "Suspende",
+              "texto": "pausa",
+              "em": "suspende"
+            },
+            {
+              "titulo": "Extingue",
+              "texto": "fim",
+              "em": "extingue"
+            },
+            {
+              "titulo": "Exclui",
+              "texto": "bloqueio",
+              "em": "exclui"
+            }
+          ]
+        }
+      ]
+    },
+    "suspensao": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Suspensão · art. 151"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 36,
+          "itens": [
+            {
+              "titulo": "Moratória",
+              "em": "moratória"
+            },
+            {
+              "titulo": "Depósito integral",
+              "em": "depósito"
+            },
+            {
+              "titulo": "Recurso administrativo",
+              "em": "recurso"
+            },
+            {
+              "titulo": "Liminar",
+              "em": "liminar"
+            },
+            {
+              "titulo": "Parcelamento",
+              "em": "parcelamento"
+            }
+          ]
+        },
+        {
+          "tipo": "silabas",
+          "silabas": [
+            "MO",
+            "DE",
+            "RE",
+            "LI",
+            "PA"
+          ],
+          "fala": 1,
+          "em": "Macete",
+          "tamanho": 70
+        }
+      ]
+    },
+    "extincao": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Extinção · art. 156"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 38,
+          "itens": [
+            {
+              "titulo": "Pagamento",
+              "em": "pagamento"
+            },
+            {
+              "titulo": "Compensação",
+              "em": "compensação"
+            },
+            {
+              "titulo": "Transação",
+              "em": "transação"
+            },
+            {
+              "titulo": "Remissão",
+              "em": "remissão"
+            },
+            {
+              "titulo": "Prescrição",
+              "em": "prescrição"
+            },
+            {
+              "titulo": "Decadência",
+              "em": "decadência"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "E outros",
+          "em": "entre outros",
+          "tamanho": 36
+        }
+      ]
+    },
+    "exclusao": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Exclusão · art. 175"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Só *duas*",
+          "em": "só duas",
+          "tamanho": 90
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 60,
+          "itens": [
+            {
+              "titulo": "Isenção",
+              "em": "isenção"
+            },
+            {
+              "titulo": "Anistia",
+              "em": "anistia"
+            }
+          ]
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Suspensão é pausa",
+        "Extinção é fim",
+        "Exclusão: isenção e anistia"
+      ]
+    }
+  }
+}

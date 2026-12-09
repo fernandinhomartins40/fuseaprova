@@ -1,0 +1,319 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-201",
+  "titulo": "Vigilância sanitária, epidemiológica, ambiental e do trabalhador",
+  "materia": "especificos",
+  "familia": "saude",
+  "pronuncia": {
+    "Lei 8.080": "Lei oitenta oitenta"
+  },
+  "falas": {
+    "quatro": [
+      "Vigilância em saúde é um guarda-chuva com quatro braços: sanitária, epidemiológica, ambiental e saúde do trabalhador."
+    ],
+    "sanitaria": [
+      "A Lei 8.080 define a vigilância sanitária como ações capazes de eliminar, diminuir ou prevenir riscos à saúde.",
+      "Ela cuida do que a gente consome e usa: alimento, remédio, cosmético e serviço de saúde."
+    ],
+    "epidemiologica": [
+      "A epidemiológica conhece, detecta e previne mudanças nos fatores que causam doença. Ela conta casos, investiga surtos e recomenda medidas."
+    ],
+    "palavras": [
+      "Algumas palavras da sanitária caem muito. Risco é a chance de um produto causar dano. Inspeção é a visita técnica que avalia e julga o estabelecimento.",
+      "Registro é o ato da Anvisa que libera um produto para venda, publicado no Diário Oficial."
+    ],
+    "saneamento": [
+      "E o saneamento? Água tratada, esgoto e lixo bem destinados cortam doenças de transmissão fecal-oral. Por isso a lei manda integrar saúde, meio ambiente e saneamento."
+    ],
+    "pergunta": [
+      "Pergunta-relâmpago: interditar uma padaria suja é trabalho de qual vigilância?"
+    ],
+    "fecho": [
+      "Resumindo: Sanitária: produtos e serviços. Epidemiológica: casos e surtos. Saneamento corta a fecal-oral.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "quatro": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Vigilância em saúde"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Um *guarda-chuva* / com quatro braços",
+          "em": "guarda-chuva",
+          "tamanho": 70
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 38,
+          "itens": [
+            {
+              "titulo": "Sanitária",
+              "em": "sanitária"
+            },
+            {
+              "titulo": "Epidemiológica",
+              "em": "epidemiológica"
+            },
+            {
+              "titulo": "Ambiental",
+              "em": "ambiental"
+            },
+            {
+              "titulo": "Saúde do trabalhador",
+              "em": "saúde do trabalhador"
+            }
+          ]
+        }
+      ]
+    },
+    "sanitaria": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Vigilância sanitária"
+        },
+        {
+          "tipo": "lei",
+          "fonte": "Lei 8.080, art. 6º, § 1º",
+          "texto": "Ações capazes de *eliminar, diminuir ou prevenir* riscos à saúde",
+          "em": "define",
+          "tamanho": 46
+        },
+        {
+          "tipo": "chip",
+          "texto": "Elimina · diminui · previne",
+          "em": "eliminar",
+          "tamanho": 36
+        },
+        {
+          "tipo": "chip",
+          "texto": "Riscos à saúde",
+          "fundo": "coral",
+          "em": "riscos à saúde",
+          "tamanho": 36
+        },
+        {
+          "tipo": "chip",
+          "texto": "O que a gente consome",
+          "fundo": "verde",
+          "fala": 1,
+          "em": "consome",
+          "tamanho": 36
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 38,
+          "fala": 1,
+          "itens": [
+            {
+              "titulo": "Alimento",
+              "fala": 1,
+              "em": "alimento"
+            },
+            {
+              "titulo": "Remédio",
+              "fala": 1,
+              "em": "remédio"
+            },
+            {
+              "titulo": "Cosmético",
+              "fala": 1,
+              "em": "cosmético"
+            },
+            {
+              "titulo": "Serviço de saúde",
+              "fala": 1,
+              "em": "serviço de saúde"
+            }
+          ]
+        }
+      ]
+    },
+    "epidemiologica": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Vigilância epidemiológica"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 3,
+          "fonteTitulo": 36,
+          "itens": [
+            {
+              "titulo": "Conhece",
+              "em": "conhece"
+            },
+            {
+              "titulo": "Detecta",
+              "em": "detecta"
+            },
+            {
+              "titulo": "Previne",
+              "em": "previne"
+            }
+          ]
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Conta casos",
+              "em": "conta casos"
+            },
+            {
+              "titulo": "Investiga surtos",
+              "em": "investiga"
+            },
+            {
+              "titulo": "Recomenda medidas",
+              "em": "recomenda"
+            }
+          ]
+        }
+      ]
+    },
+    "palavras": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Palavras que caem"
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Termo",
+            "O que é"
+          ],
+          "em": "caem muito",
+          "tamanho": 40,
+          "itens": [
+            {
+              "a": "Risco",
+              "b": "chance de um produto causar dano",
+              "em": "Risco é"
+            },
+            {
+              "a": "Inspeção",
+              "b": "visita que avalia e julga",
+              "em": "Inspeção"
+            },
+            {
+              "a": "Registro",
+              "b": "Anvisa libera a venda",
+              "fala": 1,
+              "em": "Registro"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Publicado no Diário Oficial",
+          "fundo": "verde",
+          "fala": 1,
+          "em": "Diário Oficial",
+          "tamanho": 36
+        }
+      ]
+    },
+    "saneamento": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Saneamento"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 3,
+          "fonteTitulo": 36,
+          "itens": [
+            {
+              "titulo": "Água tratada",
+              "em": "Água tratada"
+            },
+            {
+              "titulo": "Esgoto",
+              "em": "esgoto"
+            },
+            {
+              "titulo": "Lixo",
+              "em": "lixo bem"
+            }
+          ]
+        },
+        {
+          "tipo": "frase",
+          "texto": "Corta doenças de transmissão *fecal-oral*",
+          "em": "cortam",
+          "tamanho": 50
+        },
+        {
+          "tipo": "chip",
+          "texto": "Saúde + ambiente + saneamento",
+          "fundo": "verde",
+          "em": "integrar",
+          "tamanho": 34
+        }
+      ]
+    },
+    "pergunta": {
+      "blocos": [
+        {
+          "tipo": "chip",
+          "texto": "Pergunta-relâmpago",
+          "icone": "icone-alvo",
+          "fundo": "coral",
+          "tamanho": 40
+        },
+        {
+          "tipo": "frase",
+          "texto": "Interditar uma padaria suja: *qual vigilância?*",
+          "em": "interditar"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 36,
+          "em": "qual vigilância",
+          "itens": [
+            {
+              "titulo": "Sanitária"
+            },
+            {
+              "titulo": "Epidemiológica"
+            },
+            {
+              "titulo": "Ambiental"
+            },
+            {
+              "titulo": "Trabalhador"
+            }
+          ]
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Sanitária: produtos e serviços",
+        "Epidemiológica: casos e surtos",
+        "Saneamento corta a fecal-oral"
+      ]
+    }
+  }
+}

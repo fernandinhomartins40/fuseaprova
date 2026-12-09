@@ -1,0 +1,78 @@
+{
+  "contran": [
+    {
+      "arquivo": "audio/ctb-sistema-nacional/voz-contran-1.wav",
+      "segundos": 6.572,
+      "texto": "O CONTRAN é o coordenador do sistema e o órgão máximo normativo: cria as regras para o país.",
+      "marcas": {
+        "coordenador": 1.1,
+        "cria as regras": 5.0,
+        "órgão máximo": 2.86
+      }
+    }
+  ],
+  "cetran": [
+    {
+      "arquivo": "audio/ctb-sistema-nacional/voz-cetran-1.wav",
+      "segundos": 9.269,
+      "texto": "Nos estados, o CETRAN; no Distrito Federal, o CONTRANDIFE. Eles normatizam no estado e julgam recursos em segunda instância.",
+      "marcas": {
+        "Distrito Federal": 2.44,
+        "Nos estados": 0.08,
+        "normatizam": 5.36,
+        "segunda instância": 8.2
+      }
+    }
+  ],
+  "executivos": [
+    {
+      "arquivo": "audio/ctb-sistema-nacional/voz-executivos-1.wav",
+      "segundos": 9.043,
+      "texto": "Os órgãos executivos põem em prática: a SENATRAN, na União; o DETRAN, nos estados; e os órgãos municipais de trânsito.",
+      "marcas": {
+        "municipais": 7.64,
+        "na União": 3.86,
+        "nos estados": 5.88,
+        "põem em prática": 1.42
+      }
+    },
+    {
+      "arquivo": "audio/ctb-sistema-nacional/voz-executivos-2.wav",
+      "segundos": 8.081,
+      "texto": "Nas rodovias, os rodoviários, como o DNIT e o DER, e a Polícia Rodoviária Federal.",
+      "marcas": {
+        "Nas rodovias": 0.06,
+        "Polícia Rodoviária": 6.64,
+        "como o": 2.08
+      }
+    }
+  ],
+  "jari": [
+    {
+      "arquivo": "audio/ctb-sistema-nacional/voz-jari-1.wav",
+      "segundos": 3.738,
+      "texto": "A JARI julga os recursos contra multas em primeira instância.",
+      "marcas": {
+        "primeira instância": 2.46,
+        "recursos": 1.02
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/ctb-sistema-nacional/voz-fecho-1.wav",
+      "segundos": 7.809,
+      "texto": "Resumindo: CONTRAN normatiza o país. DETRAN executa no estado. JARI: 1ª instância.",
+      "marcas": {
+        "CONTRAN normatiza o país": 1.12,
+        "DETRAN executa no estado": 3.28,
+        "JARI: 1ª instância": 5.54
+      }
+    },
+    {
+      "arquivo": "audio/ctb-sistema-nacional/voz-fecho-2.wav",
+      "segundos": 1.372,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

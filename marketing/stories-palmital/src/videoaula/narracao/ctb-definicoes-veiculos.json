@@ -1,0 +1,70 @@
+{
+  "duas-rodas": [
+    {
+      "arquivo": "audio/ctb-definicoes-veiculos/voz-duas-rodas-1.wav",
+      "segundos": 13.142,
+      "texto": "Ciclomotor: até 50 cilindradas e até 50 quilômetros por hora. Motoneta: o condutor vai sentado. Motocicleta: o condutor vai montado.",
+      "marcas": {
+        "Ciclomotor": 0.08,
+        "Motocicleta": 9.94,
+        "Motoneta": 6.54,
+        "quilômetros por hora": 4.64
+      }
+    }
+  ],
+  "passageiros": [
+    {
+      "arquivo": "audio/ctb-definicoes-veiculos/voz-passageiros-1.wav",
+      "segundos": 4.33,
+      "texto": "Micro-ônibus leva até 20 passageiros. Ônibus, mais de 20.",
+      "marcas": {
+        "Micro-ônibus": 0.08,
+        "mais de 20": 3.5,
+        "Ônibus": 2.86
+      }
+    }
+  ],
+  "carga": [
+    {
+      "arquivo": "audio/ctb-definicoes-veiculos/voz-carga-1.wav",
+      "segundos": 8.984,
+      "texto": "Caminhonete é de carga, até 3.500 quilos. Camioneta é mista: passageiros e carga no mesmo compartimento.",
+      "marcas": {
+        "Caminhonete": 0.06,
+        "até 3.500": 1.76,
+        "de carga": 0.8,
+        "mesmo compartimento": 7.24,
+        "mista": 4.82
+      }
+    }
+  ],
+  "engates": [
+    {
+      "arquivo": "audio/ctb-definicoes-veiculos/voz-engates-1.wav",
+      "segundos": 11.011,
+      "texto": "Reboque é puxado. Semirreboque apoia parte do peso no veículo que puxa. Conjugado é um veículo a motor puxando reboque ou máquina de obra ou agrícola.",
+      "marcas": {
+        "Conjugado": 5.86,
+        "Reboque": 0.06,
+        "Semirreboque": 1.78,
+        "máquina de obra": 9.12
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/ctb-definicoes-veiculos/voz-fecho-1.wav",
+      "segundos": 6.628,
+      "texto": "Resumindo: Micro-ônibus até 20. Caminhonete = carga · camioneta = misto.",
+      "marcas": {
+        "Caminhonete = carga · camioneta = misto": 3.46,
+        "Micro-ônibus até 20": 1.26
+      }
+    },
+    {
+      "arquivo": "audio/ctb-definicoes-veiculos/voz-fecho-2.wav",
+      "segundos": 1.08,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

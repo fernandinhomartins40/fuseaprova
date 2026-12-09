@@ -1,0 +1,246 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-603",
+  "titulo": "Noções de informática: as peças do básico",
+  "materia": "especificos",
+  "familia": "educacao",
+  "pronuncia": {},
+  "falas": {
+    "arquitetura": [
+      "Todo computador tem três partes básicas: o processador, a memória e os dispositivos de entrada e saída.",
+      "Teclado e mouse entram. Monitor e impressora saem. O processador faz as contas no meio."
+    ],
+    "hardware-software": [
+      "Hardware é a parte física, que dá para tocar. Software são os programas, como o Windows e o editor de texto."
+    ],
+    "lixeira": [
+      "No Windows, apagar com Delete manda o arquivo para a Lixeira, e dá para recuperar.",
+      "Com Shift mais Delete, o arquivo é apagado direto, sem passar pela Lixeira."
+    ],
+    "nuvem": [
+      "Nuvem é guardar e usar arquivos em servidores pela internet. Você abre o mesmo arquivo do celular ou do computador, e pode compartilhar."
+    ],
+    "acesso": [
+      "Para entrar com segurança, a autenticação em vários fatores junta duas coisas diferentes, como a senha e um código no celular."
+    ],
+    "fecho": [
+      "Resumindo: Processador, memória, entrada e saída. Shift + Delete pula a Lixeira. Nuvem: arquivo pela internet. Mais de um fator para entrar.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "arquitetura": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Computador"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 3,
+          "fonteTitulo": 34,
+          "itens": [
+            {
+              "titulo": "Processador",
+              "em": "processador"
+            },
+            {
+              "titulo": "Memória",
+              "em": "memória"
+            },
+            {
+              "titulo": "Entrada e saída",
+              "em": "entrada e saída"
+            }
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Entra",
+            "Sai"
+          ],
+          "fala": 1,
+          "em": "Teclado",
+          "tamanho": 42,
+          "itens": [
+            {
+              "a": "Teclado, mouse",
+              "b": "",
+              "fala": 1,
+              "em": "Teclado"
+            },
+            {
+              "a": "",
+              "b": "Monitor, impressora",
+              "fala": 1,
+              "em": "Monitor"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Processador faz as contas",
+          "fundo": "verde",
+          "fala": 1,
+          "em": "faz as contas",
+          "tamanho": 36
+        }
+      ]
+    },
+    "hardware-software": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Hardware × software"
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Hardware",
+            "Software"
+          ],
+          "em": "Hardware",
+          "tamanho": 44,
+          "itens": [
+            {
+              "a": "Parte física",
+              "b": "",
+              "em": "parte física"
+            },
+            {
+              "a": "Dá para tocar",
+              "b": "",
+              "em": "tocar"
+            },
+            {
+              "a": "",
+              "b": "Programas",
+              "em": "programas"
+            },
+            {
+              "a": "",
+              "b": "Windows, editor de texto",
+              "em": "Windows"
+            }
+          ]
+        }
+      ]
+    },
+    "lixeira": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Apagar no Windows"
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 46,
+          "itens": [
+            {
+              "titulo": "Delete → Lixeira",
+              "texto": "dá para recuperar",
+              "em": "apagar com Delete"
+            },
+            {
+              "titulo": "Shift + Delete",
+              "texto": "apaga direto",
+              "fala": 1,
+              "em": "Shift"
+            }
+          ]
+        },
+        {
+          "tipo": "frase",
+          "texto": "Passa pela ~Lixeira~",
+          "fala": 1,
+          "em": "sem passar"
+        }
+      ]
+    },
+    "nuvem": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Nuvem"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Arquivos em *servidores* / pela internet",
+          "em": "guardar",
+          "tamanho": 64
+        },
+        {
+          "tipo": "chip",
+          "texto": "O mesmo arquivo",
+          "em": "mesmo arquivo",
+          "tamanho": 38
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 3,
+          "fonteTitulo": 34,
+          "itens": [
+            {
+              "titulo": "Celular",
+              "em": "celular"
+            },
+            {
+              "titulo": "Computador",
+              "em": "computador"
+            },
+            {
+              "titulo": "Compartilhar",
+              "em": "compartilhar"
+            }
+          ]
+        }
+      ]
+    },
+    "acesso": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Entrar com segurança"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Autenticação em / *vários fatores*",
+          "em": "autenticação",
+          "tamanho": 64
+        },
+        {
+          "tipo": "chip",
+          "texto": "Duas coisas diferentes",
+          "em": "duas coisas",
+          "tamanho": 38
+        },
+        {
+          "tipo": "conta",
+          "texto": "senha + código = 2 fatores",
+          "em": "a senha",
+          "destaque": true,
+          "tamanho": 54
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Processador, memória, entrada e saída",
+        "Shift + Delete pula a Lixeira",
+        "Nuvem: arquivo pela internet",
+        "Mais de um fator para entrar"
+      ]
+    }
+  }
+}

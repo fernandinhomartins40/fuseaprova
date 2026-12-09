@@ -1,0 +1,93 @@
+{
+  "fixas-moveis": [
+    {
+      "arquivo": "audio/pecas-comandam-ciclo-motor/voz-fixas-moveis-1.wav",
+      "segundos": 10.05,
+      "texto": "O motor tem partes que ficam paradas e partes que se mexem. Paradas: o bloco, os cilindros e o cabeçote, que fecha o cilindro por cima.",
+      "marcas": {
+        "cabeçote": 6.92,
+        "cilindros": 6.02,
+        "o bloco": 4.92,
+        "partes que ficam paradas": 0.8
+      }
+    },
+    {
+      "arquivo": "audio/pecas-comandam-ciclo-motor/voz-fixas-moveis-2.wav",
+      "segundos": 7.628,
+      "texto": "Móveis: o pistão sobe e desce, a biela liga o pistão ao virabrequim, e o virabrequim gira.",
+      "marcas": {
+        "biela": 3.3,
+        "pistão": 1.08,
+        "virabrequim gira": 6.18
+      }
+    }
+  ],
+  "virabrequim": [
+    {
+      "arquivo": "audio/pecas-comandam-ciclo-motor/voz-virabrequim-1.wav",
+      "segundos": 11.593,
+      "texto": "O virabrequim, também chamado de árvore de manivelas, transforma o sobe e desce do pistão em giro. As bronzinas são as capas que diminuem o atrito nos apoios.",
+      "marcas": {
+        "bronzinas": 8.06,
+        "transforma": 3.72,
+        "árvore de manivelas": 2.28
+      }
+    }
+  ],
+  "comando": [
+    {
+      "arquivo": "audio/pecas-comandam-ciclo-motor/voz-comando-1.wav",
+      "segundos": 7.902,
+      "texto": "O comando de válvulas decide quando cada válvula de admissão e de escape abre e fecha, e por quanto tempo.",
+      "marcas": {
+        "abre e fecha": 5.02,
+        "admissão": 3.34,
+        "escape": 4.24,
+        "por quanto tempo": 6.68
+      }
+    }
+  ],
+  "sincronismo": [
+    {
+      "arquivo": "audio/pecas-comandam-ciclo-motor/voz-sincronismo-1.wav",
+      "segundos": 13.057,
+      "texto": "E quem combina o virabrequim com o comando é a correia dentada, ou a corrente de sincronismo. Se ela pula um dente, as válvulas abrem fora de hora; se arrebenta, o pistão pode bater nelas.",
+      "marcas": {
+        "correia dentada": 2.86,
+        "pula um dente": 6.88,
+        "quem combina": 0.18,
+        "se arrebenta": 10.32
+      }
+    }
+  ],
+  "egr": [
+    {
+      "arquivo": "audio/pecas-comandam-ciclo-motor/voz-egr-1.wav",
+      "segundos": 9.788,
+      "texto": "No diesel, a válvula EGR devolve parte do gás do escapamento para a admissão. A queima fica mais fria e sai menos poluente.",
+      "marcas": {
+        "devolve": 2.94,
+        "mais fria": 7.48,
+        "menos poluente": 8.74
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/pecas-comandam-ciclo-motor/voz-fecho-1.wav",
+      "segundos": 11.15,
+      "texto": "Resumindo: Fixas: bloco, cilindro, cabeçote. Biela liga pistão ao virabrequim. Comando abre as válvulas. Correia dentada sincroniza.",
+      "marcas": {
+        "Biela liga pistão ao virabrequim": 5.06,
+        "Comando abre as válvulas": 7.6,
+        "Correia dentada sincroniza": 9.36,
+        "Fixas: bloco, cilindro, cabeçote": 1.08
+      }
+    },
+    {
+      "arquivo": "audio/pecas-comandam-ciclo-motor/voz-fecho-2.wav",
+      "segundos": 1.122,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

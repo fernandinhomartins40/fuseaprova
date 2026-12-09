@@ -1,0 +1,189 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-082",
+  "titulo": "Definições de veículos no CTB",
+  "materia": "especificos",
+  "familia": "operacional",
+  "pronuncia": {},
+  "falas": {
+    "duas-rodas": [
+      "Ciclomotor: até 50 cilindradas e até 50 quilômetros por hora. Motoneta: o condutor vai sentado. Motocicleta: o condutor vai montado."
+    ],
+    "passageiros": [
+      "Micro-ônibus leva até 20 passageiros. Ônibus, mais de 20."
+    ],
+    "carga": [
+      "Caminhonete é de carga, até 3.500 quilos. Camioneta é mista: passageiros e carga no mesmo compartimento."
+    ],
+    "engates": [
+      "Reboque é puxado. Semirreboque apoia parte do peso no veículo que puxa. Conjugado é um veículo a motor puxando reboque ou máquina de obra ou agrícola."
+    ],
+    "fecho": [
+      "Resumindo: Micro-ônibus até 20. Caminhonete = carga · camioneta = misto.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "duas-rodas": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Duas rodas"
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "Ciclomotor",
+              "texto": "até 50 cilindradas",
+              "em": "Ciclomotor"
+            },
+            {
+              "titulo": "Motoneta",
+              "texto": "condutor sentado",
+              "em": "Motoneta"
+            },
+            {
+              "titulo": "Motocicleta",
+              "texto": "condutor montado",
+              "em": "Motocicleta"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Ciclomotor: até 50 km/h",
+          "em": "quilômetros por hora",
+          "tamanho": 38
+        }
+      ]
+    },
+    "passageiros": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Passageiros"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 56,
+          "itens": [
+            {
+              "titulo": "Até 20",
+              "texto": "micro-ônibus",
+              "em": "Micro-ônibus"
+            },
+            {
+              "titulo": "Mais de 20",
+              "texto": "ônibus",
+              "em": "Ônibus"
+            }
+          ]
+        },
+        {
+          "tipo": "palavras",
+          "texto": "*20* é a linha",
+          "em": "mais de 20",
+          "tamanho": 80
+        }
+      ]
+    },
+    "carga": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Carga ou misto"
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Caminhonete",
+            "Camioneta"
+          ],
+          "cores": [
+            "#D9480F",
+            "#1D6FE0"
+          ],
+          "em": "Caminhonete",
+          "tamanho": 44,
+          "itens": [
+            {
+              "a": "Carga",
+              "b": "",
+              "em": "de carga"
+            },
+            {
+              "a": "Até 3.500 kg",
+              "b": "",
+              "em": "até 3.500"
+            },
+            {
+              "a": "",
+              "b": "Mista",
+              "em": "mista"
+            },
+            {
+              "a": "",
+              "b": "Pessoas e carga juntas",
+              "em": "mesmo compartimento"
+            }
+          ]
+        }
+      ]
+    },
+    "engates": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Engates"
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 42,
+          "itens": [
+            {
+              "titulo": "Reboque",
+              "texto": "é puxado",
+              "em": "Reboque"
+            },
+            {
+              "titulo": "Semirreboque",
+              "texto": "apoia parte do peso em quem puxa",
+              "em": "Semirreboque"
+            },
+            {
+              "titulo": "Conjugado",
+              "texto": "veículo a motor puxando",
+              "em": "Conjugado"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Reboque ou máquina de obra ou agrícola",
+          "em": "máquina de obra",
+          "tamanho": 32,
+          "fundo": "verde"
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Micro-ônibus até 20",
+        "Caminhonete = carga · camioneta = misto"
+      ]
+    }
+  }
+}

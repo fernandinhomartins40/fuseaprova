@@ -1,0 +1,99 @@
+{
+  "o-que-e": [
+    {
+      "arquivo": "audio/conceitos-basicos-primeiros-socorros/voz-o-que-e-1.wav",
+      "segundos": 8.757,
+      "texto": "Primeiros socorros são os cuidados imediatos dados à vítima até chegar o socorro especializado. Quem presta não substitui o médico.",
+      "marcas": {
+        "até chegar": 4.1,
+        "cuidados imediatos": 1.44,
+        "não substitui": 7.36
+      }
+    }
+  ],
+  "urgencia-emergencia": [
+    {
+      "arquivo": "audio/conceitos-basicos-primeiros-socorros/voz-urgencia-emergencia-1.wav",
+      "segundos": 7.331,
+      "texto": "Emergência é quando há risco imediato de morte ou sofrimento intenso, e o atendimento não pode esperar.",
+      "marcas": {
+        "Emergência": 0.08,
+        "não pode esperar": 6.26,
+        "risco imediato": 1.86
+      }
+    },
+    {
+      "arquivo": "audio/conceitos-basicos-primeiros-socorros/voz-urgencia-emergencia-2.wav",
+      "segundos": 7.301,
+      "texto": "Urgência é um problema de saúde imprevisto, que pede atendimento, mas sem esse risco imediato.",
+      "marcas": {
+        "imprevisto": 2.0,
+        "sem esse risco": 4.94
+      }
+    }
+  ],
+  "ordem": [
+    {
+      "arquivo": "audio/conceitos-basicos-primeiros-socorros/voz-ordem-1.wav",
+      "segundos": 8.499,
+      "texto": "A ordem é sempre a mesma: primeiro ver se o local é seguro para você. Depois, avaliar a vítima e chamar ajuda.",
+      "marcas": {
+        "avaliar": 6.06,
+        "chamar ajuda": 7.24,
+        "local é seguro": 3.24
+      }
+    },
+    {
+      "arquivo": "audio/conceitos-basicos-primeiros-socorros/voz-ordem-2.wav",
+      "segundos": 8.466,
+      "texto": "SAMU, 192. Bombeiros, 193, por exemplo quando há vítima presa nas ferragens ou fogo.",
+      "marcas": {
+        "Bombeiros": 2.58,
+        "presa nas ferragens": 6.46
+      }
+    }
+  ],
+  "sinais-vitais": [
+    {
+      "arquivo": "audio/conceitos-basicos-primeiros-socorros/voz-sinais-vitais-1.wav",
+      "segundos": 8.834,
+      "texto": "Os dois sinais que mais importam na hora são a respiração e os batimentos do coração. Um para, o outro para logo depois.",
+      "marcas": {
+        "Um para": 5.78,
+        "batimentos": 3.9,
+        "dois sinais": 0.2,
+        "respiração": 2.68
+      }
+    }
+  ],
+  "nao-faca": [
+    {
+      "arquivo": "audio/conceitos-basicos-primeiros-socorros/voz-nao-faca-1.wav",
+      "segundos": 9.263,
+      "texto": "E o que não fazer: não dar água nem comida à vítima de acidente, e não mover quem pode ter lesão na coluna, a menos que haja perigo.",
+      "marcas": {
+        "a menos que": 7.78,
+        "não dar água": 1.84,
+        "não mover": 5.1
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/conceitos-basicos-primeiros-socorros/voz-fecho-1.wav",
+      "segundos": 12.455,
+      "texto": "Resumindo: Primeiros socorros: até o socorro chegar. Emergência: risco imediato. Cena segura primeiro · 192 e 193. Vítima sem água.",
+      "marcas": {
+        "Cena segura primeiro · 192 e 193": 7.38,
+        "Emergência: risco imediato": 4.82,
+        "Primeiros socorros: até o socorro chegar": 1.08,
+        "Vítima sem água": 11.44
+      }
+    },
+    {
+      "arquivo": "audio/conceitos-basicos-primeiros-socorros/voz-fecho-2.wav",
+      "segundos": 1.344,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

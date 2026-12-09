@@ -1,0 +1,261 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-212",
+  "titulo": "Lesão por pressão: o que é, estágios e prevenção",
+  "materia": "especificos",
+  "familia": "saude",
+  "pronuncia": {},
+  "falas": {
+    "o-que": [
+      "Lesão por pressão é morte de pele e tecido onde o osso aperta o corpo contra uma superfície dura por muito tempo."
+    ],
+    "onde": [
+      "Os lugares mais comuns são as proeminências ósseas: sacro, calcanhar, quadril e cotovelo."
+    ],
+    "estagios": [
+      "Estágio 1: vermelhidão que não clareia ao apertar, com a pele inteira. Estágio 2: a pele abre em parte, rasa, às vezes como bolha.",
+      "Estágio 3: perda total da pele, aparece a gordura. Estágio 4: aparece músculo, tendão ou osso."
+    ],
+    "outros": [
+      "Quando a ferida está coberta por necrose e não dá para ver o fundo, é não classificável. Mancha roxa com pele inteira é lesão tissular profunda."
+    ],
+    "prevencao": [
+      "Prevenir é mais fácil: mudar de posição de duas em duas horas, colchão adequado, pele limpa e seca, boa nutrição e avaliar o risco com a escala de Braden."
+    ],
+    "pergunta": [
+      "Pergunta-relâmpago: uma ferida em que dá para ver o osso. Que estágio é?"
+    ],
+    "fecho": [
+      "Resumindo: Osso + pressão + tempo. Estágios 1 a 4, do vermelho ao osso. Mudar de posição a cada 2 h.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "o-que": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Lesão por pressão"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Morte de / *pele e tecido*",
+          "em": "morte de pele",
+          "tamanho": 72
+        },
+        {
+          "tipo": "conta",
+          "texto": "osso + pressão + tempo",
+          "em": "osso aperta",
+          "destaque": true,
+          "tamanho": 60
+        },
+        {
+          "tipo": "chip",
+          "texto": "Superfície dura",
+          "em": "superfície dura",
+          "tamanho": 38
+        }
+      ]
+    },
+    "onde": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Onde aparece"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Proeminências / *ósseas*",
+          "em": "proeminências",
+          "tamanho": 72
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 42,
+          "itens": [
+            {
+              "titulo": "Sacro",
+              "cor": "#F0484D",
+              "em": "sacro"
+            },
+            {
+              "titulo": "Calcanhar",
+              "cor": "#F0484D",
+              "em": "calcanhar"
+            },
+            {
+              "titulo": "Quadril",
+              "cor": "#F0484D",
+              "em": "quadril"
+            },
+            {
+              "titulo": "Cotovelo",
+              "cor": "#F0484D",
+              "em": "cotovelo"
+            }
+          ]
+        }
+      ]
+    },
+    "estagios": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Estágios"
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Vermelho que não clareia",
+              "em": "vermelhidão"
+            },
+            {
+              "titulo": "Pele abre, rasa",
+              "em": "a pele abre"
+            },
+            {
+              "titulo": "Perda total da pele",
+              "fala": 1,
+              "em": "perda total"
+            },
+            {
+              "titulo": "Músculo, tendão ou osso",
+              "fala": 1,
+              "em": "músculo"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "No 1, a pele está inteira",
+          "em": "pele inteira",
+          "tamanho": 34
+        },
+        {
+          "tipo": "chip",
+          "texto": "Às vezes, bolha",
+          "em": "como bolha",
+          "tamanho": 34
+        },
+        {
+          "tipo": "chip",
+          "texto": "No 3, aparece a gordura",
+          "fala": 1,
+          "em": "aparece a gordura",
+          "tamanho": 34
+        }
+      ]
+    },
+    "outros": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Fora da escada"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Necrose cobre o fundo",
+          "fundo": "coral",
+          "em": "necrose",
+          "tamanho": 38
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "Não classificável",
+              "texto": "não dá para ver o fundo",
+              "em": "não classificável"
+            },
+            {
+              "titulo": "Tissular profunda",
+              "texto": "mancha roxa, pele inteira",
+              "em": "Mancha roxa"
+            }
+          ]
+        }
+      ]
+    },
+    "prevencao": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Prevenção"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Mudar de posição a cada 2 h",
+          "icone": "icone-calendario",
+          "em": "mudar de posição",
+          "tamanho": 36
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 36,
+          "itens": [
+            {
+              "titulo": "Colchão adequado",
+              "em": "colchão"
+            },
+            {
+              "titulo": "Pele limpa e seca",
+              "em": "pele limpa"
+            },
+            {
+              "titulo": "Boa nutrição",
+              "em": "boa nutrição"
+            },
+            {
+              "titulo": "Escala de Braden",
+              "em": "escala de Braden"
+            }
+          ]
+        }
+      ]
+    },
+    "pergunta": {
+      "blocos": [
+        {
+          "tipo": "chip",
+          "texto": "Pergunta-relâmpago",
+          "icone": "icone-alvo",
+          "fundo": "coral",
+          "tamanho": 40
+        },
+        {
+          "tipo": "frase",
+          "texto": "Dá para ver o *osso*: que estágio?",
+          "em": "uma ferida"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Pense na escada",
+          "em": "Que estágio",
+          "tamanho": 38
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Osso + pressão + tempo",
+        "Estágios 1 a 4, do vermelho ao osso",
+        "Mudar de posição a cada 2 h"
+      ]
+    }
+  }
+}

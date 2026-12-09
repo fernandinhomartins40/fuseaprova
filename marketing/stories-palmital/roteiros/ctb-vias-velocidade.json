@@ -1,0 +1,201 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-081",
+  "titulo": "Vias e velocidade máxima sem placa",
+  "materia": "especificos",
+  "familia": "operacional",
+  "pronuncia": {},
+  "falas": {
+    "urbanas": [
+      "Vias urbanas, da mais rápida à mais calma: trânsito rápido, arterial, coletora e local."
+    ],
+    "cada": [
+      "Trânsito rápido: sem cruzamento no mesmo nível e sem acesso direto aos lotes. Arterial: com semáforo, liga regiões. Coletora: leva o trânsito das locais para as arteriais. Local: acesso às casas."
+    ],
+    "urbana-velocidade": [
+      "Sem placa: 80, 60, 40 e 30 quilômetros por hora, na mesma ordem."
+    ],
+    "rurais": [
+      "Nas rodovias de pista dupla, 110 para carros e motos e 90 para os demais. Pista simples: 100 e 90. Estrada de terra: 60."
+    ],
+    "fecho": [
+      "Resumindo: 80, 60, 40, 30. Pista dupla 110, simples 100, estrada 60.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "urbanas": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Vias urbanas"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Da mais rápida à mais calma",
+          "em": "da mais rápida",
+          "tamanho": 36
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Trânsito rápido",
+              "em": "trânsito rápido"
+            },
+            {
+              "titulo": "Arterial",
+              "em": "arterial"
+            },
+            {
+              "titulo": "Coletora",
+              "em": "coletora"
+            },
+            {
+              "titulo": "Local",
+              "em": "e local"
+            }
+          ]
+        }
+      ]
+    },
+    "cada": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Como reconhecer"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Sem cruzamento no mesmo nível",
+          "em": "sem cruzamento",
+          "tamanho": 34
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 38,
+          "itens": [
+            {
+              "titulo": "Trânsito rápido",
+              "texto": "sem acesso direto aos lotes",
+              "em": "Trânsito rápido"
+            },
+            {
+              "titulo": "Arterial",
+              "texto": "semáforo, liga regiões",
+              "em": "Arterial"
+            },
+            {
+              "titulo": "Coletora",
+              "texto": "das locais para as arteriais",
+              "em": "Coletora"
+            },
+            {
+              "titulo": "Local",
+              "texto": "acesso às casas",
+              "em": "Local:"
+            }
+          ]
+        }
+      ]
+    },
+    "urbana-velocidade": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Sem placa, na cidade"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 64,
+          "itens": [
+            {
+              "titulo": "80 km/h",
+              "texto": "trânsito rápido",
+              "em": "80"
+            },
+            {
+              "titulo": "60 km/h",
+              "texto": "arterial",
+              "em": "60"
+            },
+            {
+              "titulo": "40 km/h",
+              "texto": "coletora",
+              "em": "40"
+            },
+            {
+              "titulo": "30 km/h",
+              "texto": "local",
+              "em": "30"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Na mesma ordem",
+          "fundo": "verde",
+          "em": "mesma ordem",
+          "tamanho": 40
+        }
+      ]
+    },
+    "rurais": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Rodovias e estradas"
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Carros e motos",
+            "Demais"
+          ],
+          "em": "Nas rodovias",
+          "tamanho": 44,
+          "itens": [
+            {
+              "a": "Pista dupla: 110",
+              "b": "90",
+              "em": "110"
+            },
+            {
+              "a": "Pista simples: 100",
+              "b": "90",
+              "em": "Pista simples"
+            },
+            {
+              "a": "Estrada: 60",
+              "b": "60",
+              "em": "Estrada"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Demais veículos: 90",
+          "em": "90 para os demais",
+          "tamanho": 38
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "80, 60, 40, 30",
+        "Pista dupla 110, simples 100, estrada 60"
+      ]
+    }
+  }
+}

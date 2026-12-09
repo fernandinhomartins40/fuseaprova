@@ -1,0 +1,65 @@
+{
+  "externo": [
+    {
+      "arquivo": "audio/parecer-previo-contas-prefeito/voz-externo-1.wav",
+      "segundos": 5.688,
+      "texto": "O controle externo do município é feito pela Câmara Municipal, com o auxílio do Tribunal de Contas.",
+      "marcas": {
+        "Câmara Municipal": 2.34,
+        "auxílio": 3.92
+      }
+    }
+  ],
+  "parecer": [
+    {
+      "arquivo": "audio/parecer-previo-contas-prefeito/voz-parecer-1.wav",
+      "segundos": 7.797,
+      "texto": "Todo ano, o prefeito presta contas. O Tribunal analisa e emite um parecer prévio, que é uma opinião técnica.",
+      "marcas": {
+        "Todo ano": 0.04,
+        "analisa": 3.78,
+        "opinião técnica": 6.8,
+        "parecer prévio": 5.32,
+        "presta contas": 1.58
+      }
+    }
+  ],
+  "julga": [
+    {
+      "arquivo": "audio/parecer-previo-contas-prefeito/voz-julga-1.wav",
+      "segundos": 8.035,
+      "texto": "Quem julga as contas do prefeito é a Câmara. E o parecer só deixa de valer com o voto de dois terços dos vereadores.",
+      "marcas": {
+        "Quem julga": 0.04,
+        "só deixa": 3.98
+      }
+    }
+  ],
+  "interno": [
+    {
+      "arquivo": "audio/parecer-previo-contas-prefeito/voz-interno-1.wav",
+      "segundos": 3.669,
+      "texto": "Já o controle interno é cada Poder olhando a si mesmo.",
+      "marcas": {
+        "controle interno": 0.36,
+        "olhando": 2.46
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/parecer-previo-contas-prefeito/voz-fecho-1.wav",
+      "segundos": 6.051,
+      "texto": "Resumindo: Tribunal opina, Câmara julga. Derrubar o parecer: 2/3.",
+      "marcas": {
+        "Derrubar o parecer: 2/3": 3.82,
+        "Tribunal opina, Câmara julga": 1.22
+      }
+    },
+    {
+      "arquivo": "audio/parecer-previo-contas-prefeito/voz-fecho-2.wav",
+      "segundos": 1.405,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

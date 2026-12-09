@@ -1,0 +1,163 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-115",
+  "titulo": "Código de Ética do Assistente Social",
+  "materia": "especificos",
+  "familia": "social",
+  "pronuncia": {},
+  "falas": {
+    "principios": [
+      "O Código de Ética de 1993 tem a liberdade como valor ético central, a defesa intransigente dos direitos humanos e a recusa do arbítrio e do autoritarismo."
+    ],
+    "mais": [
+      "Também ampliação da cidadania, defesa da democracia, equidade e justiça social, eliminação do preconceito e pluralismo."
+    ],
+    "sigilo": [
+      "O sigilo profissional é central: o atendimento precisa de local com privacidade, e o material técnico é reservado ao Serviço Social."
+    ],
+    "autodeclaracao": [
+      "Na coleta de raça e cor, vale a autodeclaração: quem diz é a própria pessoa, e a pergunta é feita como qualquer outro dado."
+    ],
+    "fecho": [
+      "Resumindo: Liberdade é o valor central. Sigilo e local privativo. Raça/cor: autodeclaração.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "principios": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Código de Ética · 1993"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "*Liberdade*: / valor ético central",
+          "em": "liberdade",
+          "tamanho": 66
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 42,
+          "itens": [
+            {
+              "titulo": "Direitos humanos",
+              "texto": "defesa intransigente",
+              "em": "defesa intransigente"
+            },
+            {
+              "titulo": "Recusa do arbítrio",
+              "texto": "e do autoritarismo",
+              "em": "recusa"
+            }
+          ]
+        }
+      ]
+    },
+    "mais": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Outros princípios"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 36,
+          "itens": [
+            {
+              "titulo": "Cidadania",
+              "em": "cidadania"
+            },
+            {
+              "titulo": "Democracia",
+              "em": "democracia"
+            },
+            {
+              "titulo": "Equidade e justiça social",
+              "em": "equidade"
+            },
+            {
+              "titulo": "Sem preconceito",
+              "em": "eliminação"
+            },
+            {
+              "titulo": "Pluralismo",
+              "em": "pluralismo"
+            }
+          ]
+        }
+      ]
+    },
+    "sigilo": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Sigilo"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Sigilo é / *central*",
+          "em": "sigilo profissional",
+          "tamanho": 76
+        },
+        {
+          "tipo": "lei",
+          "fonte": "Resolução CFESS 493/2006",
+          "texto": "Atendimento em *local com privacidade*",
+          "em": "precisa de local"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Material técnico: reservado",
+          "em": "material técnico",
+          "tamanho": 36
+        }
+      ]
+    },
+    "autodeclaracao": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Raça e cor"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Vale a / *autodeclaração*",
+          "em": "autodeclaração",
+          "tamanho": 70
+        },
+        {
+          "tipo": "chip",
+          "texto": "Quem diz é a pessoa",
+          "em": "quem diz",
+          "tamanho": 38
+        },
+        {
+          "tipo": "chip",
+          "texto": "Pergunta como qualquer dado",
+          "fundo": "verde",
+          "em": "a pergunta",
+          "tamanho": 36
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Liberdade é o valor central",
+        "Sigilo e local privativo",
+        "Raça/cor: autodeclaração"
+      ]
+    }
+  }
+}

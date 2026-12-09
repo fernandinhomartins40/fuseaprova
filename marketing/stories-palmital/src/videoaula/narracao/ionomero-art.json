@@ -1,0 +1,66 @@
+{
+  "civ": [
+    {
+      "arquivo": "audio/ionomero-art/voz-civ-1.wav",
+      "segundos": 4.45,
+      "texto": "O cimento de ionômero de vidro é feito de pó de vidro e de um ácido em água.",
+      "marcas": {
+        "cimento": 0.16,
+        "pó de vidro": 2.26
+      }
+    }
+  ],
+  "vantagens": [
+    {
+      "arquivo": "audio/ionomero-art/voz-vantagens-1.wav",
+      "segundos": 6.933,
+      "texto": "Ele adere ao dente por troca de íons, libera flúor e pode ser recarregado com flúor de pasta e verniz.",
+      "marcas": {
+        "adere": 0.26,
+        "libera flúor": 2.58,
+        "pasta e verniz": 5.68,
+        "recarregado": 4.24
+      }
+    }
+  ],
+  "art": [
+    {
+      "arquivo": "audio/ionomero-art/voz-art-1.wav",
+      "segundos": 12.312,
+      "texto": "O tratamento restaurador atraumático, o ART, remove a cárie só com instrumentos manuais e restaura com ionômero. Não precisa de broca nem de anestesia, na maioria dos casos.",
+      "marcas": {
+        "Não precisa": 8.4,
+        "na maioria": 11.08,
+        "remove a cárie": 3.58
+      }
+    }
+  ],
+  "limite": [
+    {
+      "arquivo": "audio/ionomero-art/voz-limite-1.wav",
+      "segundos": 7.15,
+      "texto": "Comparado à resina e ao amálgama, o ionômero resiste menos ao desgaste e é sensível à umidade na presa.",
+      "marcas": {
+        "Comparado": 0.06,
+        "resiste menos": 3.34,
+        "sensível": 5.32
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/ionomero-art/voz-fecho-1.wav",
+      "segundos": 8.02,
+      "texto": "Resumindo: CIV: adere por íons e libera flúor. ART: instrumento manual e ionômero.",
+      "marcas": {
+        "ART: instrumento manual e ionômero": 5.08,
+        "CIV: adere por íons e libera flúor": 1.6
+      }
+    },
+    {
+      "arquivo": "audio/ionomero-art/voz-fecho-2.wav",
+      "segundos": 1.447,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "ideia": [
+    {
+      "arquivo": "audio/hardware-software/voz-ideia-1.wav",
+      "segundos": 7.704,
+      "texto": "Hardware é a parte física do computador, aquilo que você pode tocar. Software é a parte lógica: os programas.",
+      "marcas": {
+        "Hardware": 0.08,
+        "Software": 4.86
+      }
+    },
+    {
+      "arquivo": "audio/hardware-software/voz-ideia-2.wav",
+      "segundos": 5.77,
+      "texto": "Macete: se dá para chutar, é hardware. Se só dá para xingar, é software.",
+      "marcas": {
+        "Macete": 0.08,
+        "chutar": 1.68,
+        "xingar": 4.22
+      }
+    }
+  ],
+  "tipos": [
+    {
+      "arquivo": "audio/hardware-software/voz-tipos-1.wav",
+      "segundos": 15.675,
+      "texto": "O software se divide em três grupos. Software básico, que é o sistema operacional. Aplicativos, que fazem o trabalho do usuário, como o editor de texto e a planilha. E utilitários, que cuidam da máquina, como o antivírus e o compactador.",
+      "marcas": {
+        "Aplicativos": 6.2,
+        "Software básico": 2.98,
+        "cuidam da máquina": 12.72,
+        "trabalho do usuário": 7.72,
+        "utilitários": 11.56
+      }
+    }
+  ],
+  "sistema": [
+    {
+      "arquivo": "audio/hardware-software/voz-sistema-1.wav",
+      "segundos": 11.419,
+      "texto": "O sistema operacional é o que liga o usuário ao computador. Ele faz a interface, roda os programas, controla a entrada e a saída de dados e organiza os arquivos.",
+      "marcas": {
+        "controla": 7.28,
+        "interface": 4.78,
+        "liga o usuário": 1.78,
+        "organiza": 10.02,
+        "roda os programas": 5.86
+      }
+    },
+    {
+      "arquivo": "audio/hardware-software/voz-sistema-2.wav",
+      "segundos": 11.168,
+      "texto": "O coração do sistema é o kernel, o núcleo. Ele gerencia a memória e os dispositivos, e é a primeira parte do sistema que vai para a memória quando o computador liga.",
+      "marcas": {
+        "gerencia": 4.16,
+        "kernel": 1.72,
+        "primeira parte": 7.04
+      }
+    }
+  ],
+  "relampago": [
+    {
+      "arquivo": "audio/hardware-software/voz-relampago-1.wav",
+      "segundos": 8.584,
+      "texto": "Pergunta-relâmpago: o pen drive é hardware ou software? Hardware. Os arquivos dentro dele é que são software e dados.",
+      "marcas": {
+        "Os arquivos": 5.28,
+        "pen drive": 1.66
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/hardware-software/voz-fecho-1.wav",
+      "segundos": 10.145,
+      "texto": "Resumindo: Hardware é físico, software é lógico. Básico, aplicativo e utilitário. Kernel é o núcleo do sistema.",
+      "marcas": {
+        "Básico, aplicativo e utilitário": 5.24,
+        "Hardware é físico, software é lógico": 1.38,
+        "Kernel é o núcleo do sistema": 8.38
+      }
+    },
+    {
+      "arquivo": "audio/hardware-software/voz-fecho-2.wav",
+      "segundos": 1.421,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

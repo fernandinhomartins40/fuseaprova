@@ -1,0 +1,118 @@
+{
+  "quatro": [
+    {
+      "arquivo": "audio/vigilancia-saude-saneamento/voz-quatro-1.wav",
+      "segundos": 8.081,
+      "texto": "Vigilância em saúde é um guarda-chuva com quatro braços: sanitária, epidemiológica, ambiental e saúde do trabalhador.",
+      "marcas": {
+        "ambiental": 6.08,
+        "epidemiológica": 4.9,
+        "guarda-chuva": 1.6,
+        "sanitária": 3.94,
+        "saúde do trabalhador": 6.96
+      }
+    }
+  ],
+  "sanitaria": [
+    {
+      "arquivo": "audio/vigilancia-saude-saneamento/voz-sanitaria-1.wav",
+      "segundos": 8.886,
+      "texto": "A Lei 8.080 define a vigilância sanitária como ações capazes de eliminar, diminuir ou prevenir riscos à saúde.",
+      "marcas": {
+        "define": 1.74,
+        "eliminar": 5.18,
+        "riscos à saúde": 7.92
+      }
+    },
+    {
+      "arquivo": "audio/vigilancia-saude-saneamento/voz-sanitaria-2.wav",
+      "segundos": 7.004,
+      "texto": "Ela cuida do que a gente consome e usa: alimento, remédio, cosmético e serviço de saúde.",
+      "marcas": {
+        "alimento": 2.96,
+        "consome": 1.36,
+        "cosmético": 4.96,
+        "remédio": 4.0,
+        "serviço de saúde": 6.0
+      }
+    }
+  ],
+  "epidemiologica": [
+    {
+      "arquivo": "audio/vigilancia-saude-saneamento/voz-epidemiologica-1.wav",
+      "segundos": 10.169,
+      "texto": "A epidemiológica conhece, detecta e previne mudanças nos fatores que causam doença. Ela conta casos, investiga surtos e recomenda medidas.",
+      "marcas": {
+        "conhece": 1.1,
+        "conta casos": 6.56,
+        "detecta": 1.96,
+        "investiga": 7.66,
+        "previne": 3.0,
+        "recomenda": 9.02
+      }
+    }
+  ],
+  "palavras": [
+    {
+      "arquivo": "audio/vigilancia-saude-saneamento/voz-palavras-1.wav",
+      "segundos": 10.09,
+      "texto": "Algumas palavras da sanitária caem muito. Risco é a chance de um produto causar dano. Inspeção é a visita técnica que avalia e julga o estabelecimento.",
+      "marcas": {
+        "Inspeção": 5.98,
+        "Risco é": 2.96,
+        "caem muito": 1.5
+      }
+    },
+    {
+      "arquivo": "audio/vigilancia-saude-saneamento/voz-palavras-2.wav",
+      "segundos": 5.6,
+      "texto": "Registro é o ato da Anvisa que libera um produto para venda, publicado no Diário Oficial.",
+      "marcas": {
+        "Diário Oficial": 4.64,
+        "Registro": 0.08
+      }
+    }
+  ],
+  "saneamento": [
+    {
+      "arquivo": "audio/vigilancia-saude-saneamento/voz-saneamento-1.wav",
+      "segundos": 12.728,
+      "texto": "E o saneamento? Água tratada, esgoto e lixo bem destinados cortam doenças de transmissão fecal-oral. Por isso a lei manda integrar saúde, meio ambiente e saneamento.",
+      "marcas": {
+        "cortam": 5.04,
+        "esgoto": 2.52,
+        "integrar": 9.44,
+        "lixo bem": 3.38,
+        "Água tratada": 1.44
+      }
+    }
+  ],
+  "pergunta": [
+    {
+      "arquivo": "audio/vigilancia-saude-saneamento/voz-pergunta-1.wav",
+      "segundos": 4.871,
+      "texto": "Pergunta-relâmpago: interditar uma padaria suja é trabalho de qual vigilância?",
+      "marcas": {
+        "interditar": 1.44,
+        "qual vigilância": 3.92
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/vigilancia-saude-saneamento/voz-fecho-1.wav",
+      "segundos": 8.888,
+      "texto": "Resumindo: Sanitária: produtos e serviços. Epidemiológica: casos e surtos. Saneamento corta a fecal-oral.",
+      "marcas": {
+        "Epidemiológica: casos e surtos": 3.84,
+        "Saneamento corta a fecal-oral": 6.86,
+        "Sanitária: produtos e serviços": 1.06
+      }
+    },
+    {
+      "arquivo": "audio/vigilancia-saude-saneamento/voz-fecho-2.wav",
+      "segundos": 1.333,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

@@ -1,0 +1,3615 @@
+{
+ "epi-epc-prevencao-acidentes": {
+  "materia": "especificos",
+  "familia": "operacional",
+  "pronuncia": {
+   "EPI": "é pê í"
+  },
+  "cenas": {
+   "cinco-riscos": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Mapa de riscos"
+     },
+     {
+      "tipo": "chip",
+      "texto": "5 grupos",
+      "em": "cinco grupos",
+      "tamanho": 40
+     },
+     {
+      "tipo": "cartoes",
+      "fonteTitulo": 38,
+      "itens": [
+       {
+        "titulo": "Físico",
+        "texto": "ruído · calor · vibração",
+        "cor": "#15803D",
+        "fala": 1,
+        "em": "Físico"
+       },
+       {
+        "titulo": "Químico",
+        "texto": "poeira · gás · produto de limpeza",
+        "cor": "#DC2626",
+        "fala": 1,
+        "em": "Químico"
+       },
+       {
+        "titulo": "Biológico",
+        "texto": "vírus · bactérias · lixo hospitalar",
+        "cor": "#7C4A1E",
+        "fala": 1,
+        "em": "Biológico"
+       },
+       {
+        "titulo": "Ergonômico",
+        "texto": "peso demais · postura ruim",
+        "cor": "#FFC233",
+        "fala": 2,
+        "em": "Ergonômico"
+       },
+       {
+        "titulo": "Acidente",
+        "texto": "máquina sem proteção · piso molhado",
+        "cor": "#1D6FE0",
+        "fala": 2,
+        "em": "de acidente"
+       }
+      ]
+     }
+    ]
+   },
+   "por-que-acontece": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Por que acontece"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "Quase nunca / é *azar*",
+      "em": "Acidente",
+      "tamanho": 76
+     },
+     {
+      "tipo": "tabela",
+      "colunas": [
+       "Ato inseguro",
+       "Condição insegura"
+      ],
+      "em": "alguém faz",
+      "itens": [
+       {
+        "a": "a pessoa faz algo inseguro",
+        "b": "o lugar está inseguro",
+        "em": "alguém faz"
+       },
+       {
+        "a": "manga solta, anel, corrente",
+        "b": "peça girando",
+        "fala": 1,
+        "em": "Manga solta"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "Ou as duas coisas",
+      "em": "as duas coisas",
+      "tamanho": 36
+     },
+     {
+      "tipo": "chip",
+      "texto": "Pode ser puxado",
+      "fundo": "coral",
+      "fala": 1,
+      "em": "puxados pela máquina",
+      "tamanho": 38
+     },
+     {
+      "tipo": "chip",
+      "texto": "Fica de fora",
+      "fundo": "verde",
+      "fala": 1,
+      "em": "ficam de fora",
+      "tamanho": 38
+     }
+    ]
+   },
+   "quem-faz-o-que": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Quem faz o quê"
+     },
+     {
+      "tipo": "chip",
+      "texto": "Organização",
+      "em": "A organização",
+      "tamanho": 38
+     },
+     {
+      "tipo": "passos",
+      "itens": [
+       {
+        "titulo": "Fornece de graça",
+        "em": "de graça"
+       },
+       {
+        "titulo": "Certo para o risco",
+        "em": "certo para o risco"
+       },
+       {
+        "titulo": "Com CA",
+        "em": "Certificado"
+       },
+       {
+        "titulo": "Treina o uso",
+        "em": "treina"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "Trabalhador",
+      "fundo": "verde",
+      "fala": 1,
+      "em": "O trabalhador",
+      "tamanho": 38
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 36,
+      "fala": 1,
+      "itens": [
+       {
+        "titulo": "Usa",
+        "fala": 1,
+        "em": "usa"
+       },
+       {
+        "titulo": "Guarda",
+        "fala": 1,
+        "em": "guarda"
+       },
+       {
+        "titulo": "Conserva",
+        "fala": 1,
+        "em": "conserva"
+       },
+       {
+        "titulo": "Avisa",
+        "fala": 1,
+        "em": "avisa"
+       }
+      ]
+     }
+    ]
+   },
+   "recusa": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Recusar o EPI"
+     },
+     {
+      "tipo": "lei",
+      "fonte": "CLT, art. 158",
+      "texto": "Recusa sem motivo do EPI é *ato faltoso*",
+      "em": "falta do empregado"
+     },
+     {
+      "tipo": "passos",
+      "itens": [
+       {
+        "titulo": "Advertência",
+        "em": "advertência"
+       },
+       {
+        "titulo": "Suspensão",
+        "em": "suspensão"
+       },
+       {
+        "titulo": "Justa causa",
+        "em": "justa causa"
+       }
+      ]
+     }
+    ]
+   },
+   "pergunta": {
+    "blocos": [
+     {
+      "tipo": "chip",
+      "texto": "Pergunta-relâmpago",
+      "icone": "icone-alvo",
+      "fundo": "coral",
+      "tamanho": 40
+     },
+     {
+      "tipo": "frase",
+      "texto": "Luva furada: *problema de quem?*",
+      "em": "luva furada"
+     },
+     {
+      "tipo": "chip",
+      "texto": "De quem usa: avisa e troca",
+      "fundo": "verde",
+      "em": "De quem está",
+      "tamanho": 38
+     }
+    ]
+   }
+  }
+ },
+ "vigilancia-saude-saneamento": {
+  "materia": "especificos",
+  "familia": "saude",
+  "pronuncia": {
+   "Lei 8.080": "Lei oitenta oitenta"
+  },
+  "cenas": {
+   "quatro": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Vigilância em saúde"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "Um *guarda-chuva* / com quatro braços",
+      "em": "guarda-chuva",
+      "tamanho": 70
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 38,
+      "itens": [
+       {
+        "titulo": "Sanitária",
+        "em": "sanitária"
+       },
+       {
+        "titulo": "Epidemiológica",
+        "em": "epidemiológica"
+       },
+       {
+        "titulo": "Ambiental",
+        "em": "ambiental"
+       },
+       {
+        "titulo": "Saúde do trabalhador",
+        "em": "saúde do trabalhador"
+       }
+      ]
+     }
+    ]
+   },
+   "sanitaria": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Vigilância sanitária"
+     },
+     {
+      "tipo": "lei",
+      "fonte": "Lei 8.080, art. 6º, § 1º",
+      "texto": "Ações capazes de *eliminar, diminuir ou prevenir* riscos à saúde",
+      "em": "define",
+      "tamanho": 46
+     },
+     {
+      "tipo": "chip",
+      "texto": "Elimina · diminui · previne",
+      "em": "eliminar",
+      "tamanho": 36
+     },
+     {
+      "tipo": "chip",
+      "texto": "Riscos à saúde",
+      "fundo": "coral",
+      "em": "riscos à saúde",
+      "tamanho": 36
+     },
+     {
+      "tipo": "chip",
+      "texto": "O que a gente consome",
+      "fundo": "verde",
+      "fala": 1,
+      "em": "consome",
+      "tamanho": 36
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 38,
+      "fala": 1,
+      "itens": [
+       {
+        "titulo": "Alimento",
+        "fala": 1,
+        "em": "alimento"
+       },
+       {
+        "titulo": "Remédio",
+        "fala": 1,
+        "em": "remédio"
+       },
+       {
+        "titulo": "Cosmético",
+        "fala": 1,
+        "em": "cosmético"
+       },
+       {
+        "titulo": "Serviço de saúde",
+        "fala": 1,
+        "em": "serviço de saúde"
+       }
+      ]
+     }
+    ]
+   },
+   "epidemiologica": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Vigilância epidemiológica"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "fonteTitulo": 36,
+      "itens": [
+       {
+        "titulo": "Conhece",
+        "em": "conhece"
+       },
+       {
+        "titulo": "Detecta",
+        "em": "detecta"
+       },
+       {
+        "titulo": "Previne",
+        "em": "previne"
+       }
+      ]
+     },
+     {
+      "tipo": "passos",
+      "itens": [
+       {
+        "titulo": "Conta casos",
+        "em": "conta casos"
+       },
+       {
+        "titulo": "Investiga surtos",
+        "em": "investiga"
+       },
+       {
+        "titulo": "Recomenda medidas",
+        "em": "recomenda"
+       }
+      ]
+     }
+    ]
+   },
+   "palavras": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Palavras que caem"
+     },
+     {
+      "tipo": "tabela",
+      "colunas": [
+       "Termo",
+       "O que é"
+      ],
+      "em": "caem muito",
+      "tamanho": 40,
+      "itens": [
+       {
+        "a": "Risco",
+        "b": "chance de um produto causar dano",
+        "em": "Risco é"
+       },
+       {
+        "a": "Inspeção",
+        "b": "visita que avalia e julga",
+        "em": "Inspeção"
+       },
+       {
+        "a": "Registro",
+        "b": "Anvisa libera a venda",
+        "fala": 1,
+        "em": "Registro"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "Publicado no Diário Oficial",
+      "fundo": "verde",
+      "fala": 1,
+      "em": "Diário Oficial",
+      "tamanho": 36
+     }
+    ]
+   },
+   "saneamento": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Saneamento"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "fonteTitulo": 36,
+      "itens": [
+       {
+        "titulo": "Água tratada",
+        "em": "Água tratada"
+       },
+       {
+        "titulo": "Esgoto",
+        "em": "esgoto"
+       },
+       {
+        "titulo": "Lixo",
+        "em": "lixo bem"
+       }
+      ]
+     },
+     {
+      "tipo": "frase",
+      "texto": "Corta doenças de transmissão *fecal-oral*",
+      "em": "cortam",
+      "tamanho": 50
+     },
+     {
+      "tipo": "chip",
+      "texto": "Saúde + ambiente + saneamento",
+      "fundo": "verde",
+      "em": "integrar",
+      "tamanho": 34
+     }
+    ]
+   },
+   "pergunta": {
+    "blocos": [
+     {
+      "tipo": "chip",
+      "texto": "Pergunta-relâmpago",
+      "icone": "icone-alvo",
+      "fundo": "coral",
+      "tamanho": 40
+     },
+     {
+      "tipo": "frase",
+      "texto": "Interditar uma padaria suja: *qual vigilância?*",
+      "em": "interditar"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 36,
+      "em": "qual vigilância",
+      "itens": [
+       {
+        "titulo": "Sanitária"
+       },
+       {
+        "titulo": "Epidemiológica"
+       },
+       {
+        "titulo": "Ambiental"
+       },
+       {
+        "titulo": "Trabalhador"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "carie-fatores": {
+  "materia": "especificos",
+  "familia": "saude",
+  "cenas": {
+   "multifatorial": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Cárie"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "Doença / *multifatorial*",
+      "em": "multifatorial",
+      "tamanho": 80
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 44,
+      "itens": [
+       {
+        "titulo": "Açúcar",
+        "em": "açúcar"
+       },
+       {
+        "titulo": "Biofilme",
+        "em": "biofilme"
+       }
+      ]
+     }
+    ]
+   },
+   "primarios": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Fatores primários"
+     },
+     {
+      "tipo": "cartoes",
+      "fonteTitulo": 42,
+      "itens": [
+       {
+        "titulo": "Hospedeiro",
+        "texto": "o dente suscetível",
+        "em": "hospedeiro"
+       },
+       {
+        "titulo": "Microbiota",
+        "texto": "o biofilme",
+        "em": "microbiota"
+       },
+       {
+        "titulo": "Dieta",
+        "texto": "com açúcar",
+        "em": "dieta"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "+ tempo",
+      "icone": "icone-calendario",
+      "em": "ao longo do tempo",
+      "tamanho": 44
+     }
+    ]
+   },
+   "moduladores": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Moduladores"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 38,
+      "itens": [
+       {
+        "titulo": "Renda",
+        "em": "Renda"
+       },
+       {
+        "titulo": "Escolaridade",
+        "em": "escolaridade"
+       },
+       {
+        "titulo": "Saliva",
+        "em": "saliva"
+       },
+       {
+        "titulo": "Acesso ao flúor",
+        "em": "flúor"
+       }
+      ]
+     },
+     {
+      "tipo": "frase",
+      "texto": "Mudam o *risco*, mas não são ~a causa direta~",
+      "em": "mudam o risco",
+      "tamanho": 48
+     }
+    ]
+   },
+   "ativa-inativa": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Ativa × inativa"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 42,
+      "itens": [
+       {
+        "titulo": "Ativa",
+        "texto": "branca, opaca, rugosa",
+        "cor": "#F0484D",
+        "em": "ativa"
+       },
+       {
+        "titulo": "Inativa",
+        "texto": "brilhante e lisa",
+        "cor": "#15803D",
+        "em": "inativa"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "A cárie pode parar",
+      "fundo": "verde",
+      "em": "pode parar",
+      "tamanho": 40
+     },
+     {
+      "tipo": "palavras",
+      "texto": "Depende do / *equilíbrio*",
+      "em": "equilíbrio",
+      "tamanho": 70
+     }
+    ]
+   }
+  }
+ },
+ "ctb-vias-velocidade": {
+  "materia": "especificos",
+  "familia": "operacional",
+  "cenas": {
+   "urbanas": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Vias urbanas"
+     },
+     {
+      "tipo": "chip",
+      "texto": "Da mais rápida à mais calma",
+      "em": "da mais rápida",
+      "tamanho": 36
+     },
+     {
+      "tipo": "passos",
+      "itens": [
+       {
+        "titulo": "Trânsito rápido",
+        "em": "trânsito rápido"
+       },
+       {
+        "titulo": "Arterial",
+        "em": "arterial"
+       },
+       {
+        "titulo": "Coletora",
+        "em": "coletora"
+       },
+       {
+        "titulo": "Local",
+        "em": "e local"
+       }
+      ]
+     }
+    ]
+   },
+   "cada": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Como reconhecer"
+     },
+     {
+      "tipo": "chip",
+      "texto": "Sem cruzamento no mesmo nível",
+      "em": "sem cruzamento",
+      "tamanho": 34
+     },
+     {
+      "tipo": "cartoes",
+      "fonteTitulo": 38,
+      "itens": [
+       {
+        "titulo": "Trânsito rápido",
+        "texto": "sem acesso direto aos lotes",
+        "em": "Trânsito rápido"
+       },
+       {
+        "titulo": "Arterial",
+        "texto": "semáforo, liga regiões",
+        "em": "Arterial"
+       },
+       {
+        "titulo": "Coletora",
+        "texto": "das locais para as arteriais",
+        "em": "Coletora"
+       },
+       {
+        "titulo": "Local",
+        "texto": "acesso às casas",
+        "em": "Local:"
+       }
+      ]
+     }
+    ]
+   },
+   "urbana-velocidade": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Sem placa, na cidade"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 64,
+      "itens": [
+       {
+        "titulo": "80 km/h",
+        "texto": "trânsito rápido",
+        "em": "80"
+       },
+       {
+        "titulo": "60 km/h",
+        "texto": "arterial",
+        "em": "60"
+       },
+       {
+        "titulo": "40 km/h",
+        "texto": "coletora",
+        "em": "40"
+       },
+       {
+        "titulo": "30 km/h",
+        "texto": "local",
+        "em": "30"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "Na mesma ordem",
+      "fundo": "verde",
+      "em": "mesma ordem",
+      "tamanho": 40
+     }
+    ]
+   },
+   "rurais": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Rodovias e estradas"
+     },
+     {
+      "tipo": "tabela",
+      "colunas": [
+       "Carros e motos",
+       "Demais"
+      ],
+      "em": "Nas rodovias",
+      "tamanho": 44,
+      "itens": [
+       {
+        "a": "Pista dupla: 110",
+        "b": "90",
+        "em": "110"
+       },
+       {
+        "a": "Pista simples: 100",
+        "b": "90",
+        "em": "Pista simples"
+       },
+       {
+        "a": "Estrada: 60",
+        "b": "60",
+        "em": "Estrada"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "Demais veículos: 90",
+      "em": "90 para os demais",
+      "tamanho": 38
+     }
+    ]
+   }
+  }
+ },
+ "conceitos-basicos-primeiros-socorros": {
+  "materia": "especificos",
+  "familia": "operacional",
+  "pronuncia": {
+   "SAMU": "Sâmu",
+   "192": "um nove dois",
+   "193": "um nove três"
+  },
+  "cenas": {
+   "o-que-e": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Primeiros socorros"
+     },
+     {
+      "tipo": "passos",
+      "itens": [
+       {
+        "titulo": "Cuidados imediatos",
+        "em": "cuidados imediatos"
+       },
+       {
+        "titulo": "Até o socorro especializado",
+        "em": "até chegar"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "Não substitui o médico",
+      "fundo": "coral",
+      "em": "não substitui",
+      "tamanho": 38
+     }
+    ]
+   },
+   "urgencia-emergencia": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Emergência × urgência"
+     },
+     {
+      "tipo": "tabela",
+      "colunas": [
+       "Emergência",
+       "Urgência"
+      ],
+      "cores": [
+       "#DC2626",
+       "#D99A00"
+      ],
+      "em": "Emergência",
+      "tamanho": 42,
+      "itens": [
+       {
+        "a": "Risco imediato de morte",
+        "b": "",
+        "em": "risco imediato"
+       },
+       {
+        "a": "Não pode esperar",
+        "b": "",
+        "em": "não pode esperar"
+       },
+       {
+        "a": "",
+        "b": "Imprevisto",
+        "fala": 1,
+        "em": "imprevisto"
+       },
+       {
+        "a": "",
+        "b": "Sem risco imediato",
+        "fala": 1,
+        "em": "sem esse risco"
+       }
+      ]
+     }
+    ]
+   },
+   "ordem": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "A ordem"
+     },
+     {
+      "tipo": "passos",
+      "itens": [
+       {
+        "titulo": "O local é seguro?",
+        "em": "local é seguro"
+       },
+       {
+        "titulo": "Avaliar a vítima",
+        "em": "avaliar"
+       },
+       {
+        "titulo": "Chamar ajuda",
+        "em": "chamar ajuda"
+       }
+      ]
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 64,
+      "itens": [
+       {
+        "titulo": "192",
+        "texto": "SAMU",
+        "fala": 1
+       },
+       {
+        "titulo": "193",
+        "texto": "Bombeiros",
+        "fala": 1,
+        "em": "Bombeiros"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "Presa nas ferragens ou fogo",
+      "em": "presa nas ferragens",
+      "tamanho": 36,
+      "fundo": "coral",
+      "fala": 1
+     }
+    ]
+   },
+   "sinais-vitais": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Sinais vitais"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "Os *dois* que / mais importam",
+      "em": "dois sinais",
+      "tamanho": 72
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 44,
+      "itens": [
+       {
+        "titulo": "Respiração",
+        "em": "respiração"
+       },
+       {
+        "titulo": "Batimentos",
+        "em": "batimentos"
+       }
+      ]
+     },
+     {
+      "tipo": "frase",
+      "texto": "Um para, o outro *para logo depois*",
+      "em": "Um para",
+      "tamanho": 50
+     }
+    ]
+   },
+   "nao-faca": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Não faça"
+     },
+     {
+      "tipo": "frase",
+      "texto": "~Dar água ou comida~",
+      "em": "não dar água"
+     },
+     {
+      "tipo": "frase",
+      "texto": "~Mover~ quem pode ter lesão na coluna",
+      "em": "não mover",
+      "tamanho": 48
+     },
+     {
+      "tipo": "chip",
+      "texto": "Só se houver perigo",
+      "fundo": "coral",
+      "em": "a menos que",
+      "tamanho": 38
+     }
+    ]
+   }
+  }
+ },
+ "seguranca-trabalho-nrs": {
+  "materia": "especificos",
+  "familia": "operacional",
+  "pronuncia": {
+   "NRs": "ene érres",
+   "NR-1": "ene érre um",
+   "NR-5": "ene érre cinco",
+   "NR-6": "ene érre seis",
+   "NR-10": "ene érre dez",
+   "NR-12": "ene érre doze",
+   "NR-17": "ene érre dezessete",
+   "NR-35": "ene érre trinta e cinco",
+   "CLT": "cê éle tê",
+   "EPI": "é pê í",
+   "Qual NR": "Qual ene érre"
+  },
+  "cenas": {
+   "o-que-sao": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Normas Regulamentadoras"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "Regras de *segurança* / e saúde no trabalho",
+      "em": "regras de segurança",
+      "tamanho": 64
+     },
+     {
+      "tipo": "lei",
+      "fonte": "NR-1 · campo de aplicação",
+      "texto": "Obrigatórias para organizações *públicas e privadas* com empregados CLT",
+      "em": "obrigatórias",
+      "tamanho": 44
+     },
+     {
+      "tipo": "chip",
+      "texto": "Com empregados CLT",
+      "em": "empregados pela",
+      "tamanho": 36
+     },
+     {
+      "tipo": "chip",
+      "texto": "Empregador e empregado",
+      "fundo": "verde",
+      "em": "valem para",
+      "tamanho": 36
+     }
+    ]
+   },
+   "mapa-das-nrs": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "As que mais caem"
+     },
+     {
+      "tipo": "tabela",
+      "colunas": [
+       "NR",
+       "Assunto"
+      ],
+      "em": "mais cobradas",
+      "tamanho": 38,
+      "itens": [
+       {
+        "a": "NR-1",
+        "b": "Disposições gerais e riscos",
+        "em": "disposições"
+       },
+       {
+        "a": "NR-5",
+        "b": "CIPA",
+        "em": "CIPA"
+       },
+       {
+        "a": "NR-6",
+        "b": "EPI",
+        "em": "o EPI"
+       },
+       {
+        "a": "NR-10",
+        "b": "Eletricidade",
+        "fala": 1,
+        "em": "eletricidade"
+       },
+       {
+        "a": "NR-12",
+        "b": "Máquinas",
+        "fala": 1,
+        "em": "máquinas"
+       },
+       {
+        "a": "NR-17",
+        "b": "Ergonomia",
+        "fala": 1,
+        "em": "ergonomia"
+       },
+       {
+        "a": "NR-35",
+        "b": "Trabalho em altura",
+        "fala": 1,
+        "em": "altura"
+       }
+      ]
+     }
+    ]
+   },
+   "ordem": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Ordem das medidas"
+     },
+     {
+      "tipo": "passos",
+      "itens": [
+       {
+        "titulo": "Eliminar",
+        "em": "eliminar"
+       },
+       {
+        "titulo": "Substituir",
+        "em": "trocar"
+       },
+       {
+        "titulo": "Proteção coletiva",
+        "em": "proteção coletiva"
+       },
+       {
+        "titulo": "Medidas de organização",
+        "em": "medidas de organização"
+       },
+       {
+        "titulo": "EPI, por último",
+        "em": "por último"
+       }
+      ]
+     }
+    ]
+   },
+   "nao-substitui": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Não substitui"
+     },
+     {
+      "tipo": "frase",
+      "texto": "Cumprir NR *não dispensa* outras leis",
+      "em": "não dispensa"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "fonteTitulo": 34,
+      "itens": [
+       {
+        "titulo": "Código de obras",
+        "em": "códigos de obras"
+       },
+       {
+        "titulo": "Leis estaduais",
+        "em": "estaduais"
+       },
+       {
+        "titulo": "Leis municipais",
+        "em": "municipais"
+       }
+      ]
+     }
+    ]
+   },
+   "pergunta": {
+    "blocos": [
+     {
+      "tipo": "chip",
+      "texto": "Pergunta-relâmpago",
+      "icone": "icone-alvo",
+      "fundo": "coral",
+      "tamanho": 40
+     },
+     {
+      "tipo": "frase",
+      "texto": "Andaime a *2,5 m* do chão: qual NR?",
+      "em": "andaime"
+     },
+     {
+      "tipo": "chip",
+      "texto": "NR-35: trabalho em altura",
+      "fundo": "verde",
+      "em": "A de altura",
+      "tamanho": 40
+     }
+    ]
+   }
+  }
+ },
+ "onde-guardar-produtos-limpeza": {
+  "materia": "especificos",
+  "familia": "operacional",
+  "cenas": {
+   "local": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Depósito de limpeza"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "Regras *simples*",
+      "em": "regras simples",
+      "tamanho": 76
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 40,
+      "itens": [
+       {
+        "titulo": "Ventilado",
+        "cor": "#15803D",
+        "em": "ventilado"
+       },
+       {
+        "titulo": "Iluminado",
+        "cor": "#15803D",
+        "em": "iluminado"
+       },
+       {
+        "titulo": "Sem sol direto",
+        "cor": "#DC2626",
+        "em": "sem sol"
+       },
+       {
+        "titulo": "Longe do calor",
+        "cor": "#DC2626",
+        "em": "longe de fontes"
+       }
+      ]
+     }
+    ]
+   },
+   "acesso": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Acesso restrito"
+     },
+     {
+      "tipo": "tabela",
+      "colunas": [
+       "Pode",
+       "Não pode"
+      ],
+      "cores": [
+       "#15803D",
+       "#DC2626"
+      ],
+      "em": "Acesso restrito",
+      "tamanho": 42,
+      "itens": [
+       {
+        "a": "Armário com fecho",
+        "b": "",
+        "em": "armário"
+       },
+       {
+        "a": "",
+        "b": "Ao alcance de crianças e animais",
+        "em": "crianças"
+       },
+       {
+        "a": "",
+        "b": "Junto com alimentos",
+        "em": "junto com"
+       }
+      ]
+     }
+    ]
+   },
+   "embalagem": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Embalagem"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "fonteTitulo": 36,
+      "itens": [
+       {
+        "titulo": "Original",
+        "em": "embalagem original"
+       },
+       {
+        "titulo": "Fechada",
+        "em": "fechada"
+       },
+       {
+        "titulo": "Com rótulo",
+        "em": "com rótulo"
+       }
+      ]
+     },
+     {
+      "tipo": "frase",
+      "texto": "~Garrafa de refrigerante~",
+      "em": "garrafa"
+     },
+     {
+      "tipo": "chip",
+      "texto": "Alguém pode beber",
+      "fundo": "coral",
+      "em": "alguém pode",
+      "tamanho": 40
+     }
+    ]
+   },
+   "mistura": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Não misture"
+     },
+     {
+      "tipo": "conta",
+      "texto": "cloro + amoníaco = gás tóxico",
+      "em": "Cloro com amoníaco",
+      "tamanho": 54
+     },
+     {
+      "tipo": "conta",
+      "texto": "cloro + ácido = gás tóxico",
+      "em": "com ácido",
+      "tamanho": 54
+     },
+     {
+      "tipo": "chip",
+      "texto": "Produto forte: lugar arejado",
+      "fundo": "verde",
+      "em": "Produtos fortes",
+      "tamanho": 36
+     }
+    ]
+   },
+   "diluir": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Antes de diluir"
+     },
+     {
+      "tipo": "chip",
+      "texto": "Leia o rótulo",
+      "em": "leia o rótulo",
+      "tamanho": 40
+     },
+     {
+      "tipo": "tabela",
+      "colunas": [
+       "Vai na água",
+       "Não vai"
+      ],
+      "cores": [
+       "#1D6FE0",
+       "#F0484D"
+      ],
+      "em": "detergente",
+      "tamanho": 42,
+      "itens": [
+       {
+        "a": "Detergente",
+        "b": "",
+        "em": "detergente"
+       },
+       {
+        "a": "Sabão líquido",
+        "b": "",
+        "em": "sabão"
+       },
+       {
+        "a": "Desinfetante",
+        "b": "",
+        "em": "desinfetante"
+       },
+       {
+        "a": "",
+        "b": "Cera pastosa",
+        "em": "cera"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "ctb-definicoes-veiculos": {
+  "materia": "especificos",
+  "familia": "operacional",
+  "cenas": {
+   "duas-rodas": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Duas rodas"
+     },
+     {
+      "tipo": "cartoes",
+      "fonteTitulo": 44,
+      "itens": [
+       {
+        "titulo": "Ciclomotor",
+        "texto": "até 50 cilindradas",
+        "em": "Ciclomotor"
+       },
+       {
+        "titulo": "Motoneta",
+        "texto": "condutor sentado",
+        "em": "Motoneta"
+       },
+       {
+        "titulo": "Motocicleta",
+        "texto": "condutor montado",
+        "em": "Motocicleta"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "Ciclomotor: até 50 km/h",
+      "em": "quilômetros por hora",
+      "tamanho": 38
+     }
+    ]
+   },
+   "passageiros": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Passageiros"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 56,
+      "itens": [
+       {
+        "titulo": "Até 20",
+        "texto": "micro-ônibus",
+        "em": "Micro-ônibus"
+       },
+       {
+        "titulo": "Mais de 20",
+        "texto": "ônibus",
+        "em": "Ônibus"
+       }
+      ]
+     },
+     {
+      "tipo": "palavras",
+      "texto": "*20* é a linha",
+      "em": "mais de 20",
+      "tamanho": 80
+     }
+    ]
+   },
+   "carga": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Carga ou misto"
+     },
+     {
+      "tipo": "tabela",
+      "colunas": [
+       "Caminhonete",
+       "Camioneta"
+      ],
+      "cores": [
+       "#D9480F",
+       "#1D6FE0"
+      ],
+      "em": "Caminhonete",
+      "tamanho": 44,
+      "itens": [
+       {
+        "a": "Carga",
+        "b": "",
+        "em": "de carga"
+       },
+       {
+        "a": "Até 3.500 kg",
+        "b": "",
+        "em": "até 3.500"
+       },
+       {
+        "a": "",
+        "b": "Mista",
+        "em": "mista"
+       },
+       {
+        "a": "",
+        "b": "Pessoas e carga juntas",
+        "em": "mesmo compartimento"
+       }
+      ]
+     }
+    ]
+   },
+   "engates": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Engates"
+     },
+     {
+      "tipo": "cartoes",
+      "fonteTitulo": 42,
+      "itens": [
+       {
+        "titulo": "Reboque",
+        "texto": "é puxado",
+        "em": "Reboque"
+       },
+       {
+        "titulo": "Semirreboque",
+        "texto": "apoia parte do peso em quem puxa",
+        "em": "Semirreboque"
+       },
+       {
+        "titulo": "Conjugado",
+        "texto": "veículo a motor puxando",
+        "em": "Conjugado"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "Reboque ou máquina de obra ou agrícola",
+      "em": "máquina de obra",
+      "tamanho": 32,
+      "fundo": "verde"
+     }
+    ]
+   }
+  }
+ },
+ "suspensao-extincao-exclusao": {
+  "materia": "especificos",
+  "familia": "gestao",
+  "pronuncia": {
+   "CTN": "cê tê ene",
+   "MO-DE-RE-LI-PA": "Mo. De. Re. Li. Pa."
+  },
+  "cenas": {
+   "tres-grupos": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Crédito tributário"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "*Três* grupos",
+      "em": "três grupos",
+      "tamanho": 80
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "fonteTitulo": 38,
+      "itens": [
+       {
+        "titulo": "Suspende",
+        "texto": "pausa",
+        "em": "suspende"
+       },
+       {
+        "titulo": "Extingue",
+        "texto": "fim",
+        "em": "extingue"
+       },
+       {
+        "titulo": "Exclui",
+        "texto": "bloqueio",
+        "em": "exclui"
+       }
+      ]
+     }
+    ]
+   },
+   "suspensao": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Suspensão · art. 151"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 36,
+      "itens": [
+       {
+        "titulo": "Moratória",
+        "em": "moratória"
+       },
+       {
+        "titulo": "Depósito integral",
+        "em": "depósito"
+       },
+       {
+        "titulo": "Recurso administrativo",
+        "em": "recurso"
+       },
+       {
+        "titulo": "Liminar",
+        "em": "liminar"
+       },
+       {
+        "titulo": "Parcelamento",
+        "em": "parcelamento"
+       }
+      ]
+     },
+     {
+      "tipo": "silabas",
+      "silabas": [
+       "MO",
+       "DE",
+       "RE",
+       "LI",
+       "PA"
+      ],
+      "fala": 1,
+      "em": "Macete",
+      "tamanho": 70
+     }
+    ]
+   },
+   "extincao": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Extinção · art. 156"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 38,
+      "itens": [
+       {
+        "titulo": "Pagamento",
+        "em": "pagamento"
+       },
+       {
+        "titulo": "Compensação",
+        "em": "compensação"
+       },
+       {
+        "titulo": "Transação",
+        "em": "transação"
+       },
+       {
+        "titulo": "Remissão",
+        "em": "remissão"
+       },
+       {
+        "titulo": "Prescrição",
+        "em": "prescrição"
+       },
+       {
+        "titulo": "Decadência",
+        "em": "decadência"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "E outros",
+      "em": "entre outros",
+      "tamanho": 36
+     }
+    ]
+   },
+   "exclusao": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Exclusão · art. 175"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "Só *duas*",
+      "em": "só duas",
+      "tamanho": 90
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 60,
+      "itens": [
+       {
+        "titulo": "Isenção",
+        "em": "isenção"
+       },
+       {
+        "titulo": "Anistia",
+        "em": "anistia"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "ctb-sistema-nacional": {
+  "materia": "especificos",
+  "familia": "operacional",
+  "pronuncia": {
+   "CONTRANDIFE": "Contrandife",
+   "CONTRAN": "Contran",
+   "CETRAN": "Cetran",
+   "SENATRAN": "Senatran",
+   "DETRAN": "Detran",
+   "DNIT": "dê ene í tê",
+   "DER": "dê é érre",
+   "JARI": "Jári"
+  },
+  "cenas": {
+   "contran": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Sistema Nacional de Trânsito"
+     },
+     {
+      "tipo": "cartoes",
+      "fonteTitulo": 56,
+      "itens": [
+       {
+        "titulo": "CONTRAN",
+        "texto": "coordenador do sistema",
+        "em": "coordenador"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "Órgão máximo normativo",
+      "em": "órgão máximo",
+      "tamanho": 38
+     },
+     {
+      "tipo": "palavras",
+      "texto": "Cria as regras / do *país*",
+      "em": "cria as regras",
+      "tamanho": 70
+     }
+    ]
+   },
+   "cetran": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Nos estados"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 38,
+      "itens": [
+       {
+        "titulo": "CETRAN",
+        "texto": "estados",
+        "em": "Nos estados"
+       },
+       {
+        "titulo": "CONTRANDIFE",
+        "texto": "Distrito Federal",
+        "em": "Distrito Federal"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "Normatizam no estado",
+      "em": "normatizam",
+      "tamanho": 38
+     },
+     {
+      "tipo": "chip",
+      "texto": "Recursos: 2ª instância",
+      "fundo": "verde",
+      "em": "segunda instância",
+      "tamanho": 38
+     }
+    ]
+   },
+   "executivos": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Órgãos executivos"
+     },
+     {
+      "tipo": "tabela",
+      "colunas": [
+       "Onde",
+       "Quem executa"
+      ],
+      "em": "põem em prática",
+      "tamanho": 40,
+      "itens": [
+       {
+        "a": "União",
+        "b": "SENATRAN",
+        "em": "na União"
+       },
+       {
+        "a": "Estado",
+        "b": "DETRAN",
+        "em": "nos estados"
+       },
+       {
+        "a": "Município",
+        "b": "Órgão municipal",
+        "em": "municipais"
+       },
+       {
+        "a": "Rodovias",
+        "b": "Órgãos rodoviários",
+        "fala": 1,
+        "em": "Nas rodovias"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "DNIT e DER",
+      "em": "como o",
+      "tamanho": 38,
+      "fala": 1
+     },
+     {
+      "tipo": "chip",
+      "texto": "Polícia Rodoviária Federal",
+      "fundo": "verde",
+      "fala": 1,
+      "em": "Polícia Rodoviária",
+      "tamanho": 36
+     }
+    ]
+   },
+   "jari": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "JARI"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "Recurso contra / *multa*",
+      "em": "recursos",
+      "tamanho": 80
+     },
+     {
+      "tipo": "chip",
+      "texto": "1ª instância",
+      "fundo": "verde",
+      "em": "primeira instância",
+      "tamanho": 44
+     }
+    ]
+   }
+  }
+ },
+ "ionomero-art": {
+  "materia": "especificos",
+  "familia": "saude",
+  "pronuncia": {
+   "o ART": "o árti"
+  },
+  "cenas": {
+   "civ": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Ionômero de vidro"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "Cimento de / *ionômero de vidro*",
+      "em": "cimento",
+      "tamanho": 70
+     },
+     {
+      "tipo": "conta",
+      "texto": "pó de vidro + ácido em água",
+      "em": "pó de vidro",
+      "tamanho": 52
+     }
+    ]
+   },
+   "vantagens": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Por que usar"
+     },
+     {
+      "tipo": "passos",
+      "itens": [
+       {
+        "titulo": "Adere por troca de íons",
+        "em": "adere"
+       },
+       {
+        "titulo": "Libera flúor",
+        "em": "libera flúor"
+       },
+       {
+        "titulo": "Recarrega com flúor",
+        "em": "recarregado"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "Pasta e verniz",
+      "fundo": "verde",
+      "em": "pasta e verniz",
+      "tamanho": 40
+     }
+    ]
+   },
+   "art": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "ART"
+     },
+     {
+      "tipo": "frase",
+      "legenda": "Tratamento restaurador atraumático",
+      "texto": "Instrumento *manual* + ionômero",
+      "em": "remove a cárie"
+     },
+     {
+      "tipo": "frase",
+      "texto": "Sem ~broca~ e sem ~anestesia~",
+      "em": "Não precisa"
+     },
+     {
+      "tipo": "chip",
+      "texto": "Na maioria dos casos",
+      "em": "na maioria",
+      "tamanho": 38
+     }
+    ]
+   },
+   "limite": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Limites"
+     },
+     {
+      "tipo": "tabela",
+      "colunas": [
+       "Ionômero",
+       "Resina e amálgama"
+      ],
+      "em": "Comparado",
+      "tamanho": 40,
+      "itens": [
+       {
+        "a": "Resiste menos ao desgaste",
+        "b": "Resistem mais",
+        "em": "resiste menos"
+       },
+       {
+        "a": "Sensível à umidade na presa",
+        "b": "",
+        "em": "sensível"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "parecer-previo-contas-prefeito": {
+  "materia": "especificos",
+  "familia": "gestao",
+  "cenas": {
+   "externo": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Controle externo"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 40,
+      "itens": [
+       {
+        "titulo": "Câmara",
+        "texto": "faz o controle",
+        "em": "Câmara Municipal"
+       },
+       {
+        "titulo": "Tribunal de Contas",
+        "texto": "auxilia",
+        "em": "auxílio"
+       }
+      ]
+     }
+    ]
+   },
+   "parecer": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Parecer prévio"
+     },
+     {
+      "tipo": "chip",
+      "texto": "Todo ano",
+      "icone": "icone-calendario",
+      "em": "Todo ano",
+      "tamanho": 40
+     },
+     {
+      "tipo": "passos",
+      "itens": [
+       {
+        "titulo": "Prefeito presta contas",
+        "em": "presta contas"
+       },
+       {
+        "titulo": "Tribunal analisa",
+        "em": "analisa"
+       },
+       {
+        "titulo": "Emite parecer prévio",
+        "em": "parecer prévio"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "Opinião técnica",
+      "fundo": "verde",
+      "em": "opinião técnica",
+      "tamanho": 40
+     }
+    ]
+   },
+   "julga": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Quem julga"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "Quem julga / é a *Câmara*",
+      "em": "Quem julga",
+      "tamanho": 80
+     },
+     {
+      "tipo": "lei",
+      "fonte": "CF, art. 31, § 2º",
+      "texto": "O parecer só deixa de valer com *2/3 dos vereadores*",
+      "em": "só deixa"
+     }
+    ]
+   },
+   "interno": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Controle interno"
+     },
+     {
+      "tipo": "tabela",
+      "colunas": [
+       "Externo",
+       "Interno"
+      ],
+      "em": "controle interno",
+      "tamanho": 44,
+      "itens": [
+       {
+        "a": "Câmara + Tribunal",
+        "b": "O próprio Poder",
+        "em": "controle interno"
+       }
+      ]
+     },
+     {
+      "tipo": "palavras",
+      "texto": "Olhando a / *si mesmo*",
+      "em": "olhando",
+      "tamanho": 76
+     }
+    ]
+   }
+  }
+ },
+ "nocoes-informatica": {
+  "materia": "especificos",
+  "familia": "educacao",
+  "cenas": {
+   "arquitetura": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Computador"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "fonteTitulo": 34,
+      "itens": [
+       {
+        "titulo": "Processador",
+        "em": "processador"
+       },
+       {
+        "titulo": "Memória",
+        "em": "memória"
+       },
+       {
+        "titulo": "Entrada e saída",
+        "em": "entrada e saída"
+       }
+      ]
+     },
+     {
+      "tipo": "tabela",
+      "colunas": [
+       "Entra",
+       "Sai"
+      ],
+      "fala": 1,
+      "em": "Teclado",
+      "tamanho": 42,
+      "itens": [
+       {
+        "a": "Teclado, mouse",
+        "b": "",
+        "fala": 1,
+        "em": "Teclado"
+       },
+       {
+        "a": "",
+        "b": "Monitor, impressora",
+        "fala": 1,
+        "em": "Monitor"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "Processador faz as contas",
+      "fundo": "verde",
+      "fala": 1,
+      "em": "faz as contas",
+      "tamanho": 36
+     }
+    ]
+   },
+   "hardware-software": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Hardware × software"
+     },
+     {
+      "tipo": "tabela",
+      "colunas": [
+       "Hardware",
+       "Software"
+      ],
+      "em": "Hardware",
+      "tamanho": 44,
+      "itens": [
+       {
+        "a": "Parte física",
+        "b": "",
+        "em": "parte física"
+       },
+       {
+        "a": "Dá para tocar",
+        "b": "",
+        "em": "tocar"
+       },
+       {
+        "a": "",
+        "b": "Programas",
+        "em": "programas"
+       },
+       {
+        "a": "",
+        "b": "Windows, editor de texto",
+        "em": "Windows"
+       }
+      ]
+     }
+    ]
+   },
+   "lixeira": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Apagar no Windows"
+     },
+     {
+      "tipo": "cartoes",
+      "fonteTitulo": 46,
+      "itens": [
+       {
+        "titulo": "Delete → Lixeira",
+        "texto": "dá para recuperar",
+        "em": "apagar com Delete"
+       },
+       {
+        "titulo": "Shift + Delete",
+        "texto": "apaga direto",
+        "fala": 1,
+        "em": "Shift"
+       }
+      ]
+     },
+     {
+      "tipo": "frase",
+      "texto": "Passa pela ~Lixeira~",
+      "fala": 1,
+      "em": "sem passar"
+     }
+    ]
+   },
+   "nuvem": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Nuvem"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "Arquivos em *servidores* / pela internet",
+      "em": "guardar",
+      "tamanho": 64
+     },
+     {
+      "tipo": "chip",
+      "texto": "O mesmo arquivo",
+      "em": "mesmo arquivo",
+      "tamanho": 38
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "fonteTitulo": 34,
+      "itens": [
+       {
+        "titulo": "Celular",
+        "em": "celular"
+       },
+       {
+        "titulo": "Computador",
+        "em": "computador"
+       },
+       {
+        "titulo": "Compartilhar",
+        "em": "compartilhar"
+       }
+      ]
+     }
+    ]
+   },
+   "acesso": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Entrar com segurança"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "Autenticação em / *vários fatores*",
+      "em": "autenticação",
+      "tamanho": 64
+     },
+     {
+      "tipo": "chip",
+      "texto": "Duas coisas diferentes",
+      "em": "duas coisas",
+      "tamanho": 38
+     },
+     {
+      "tipo": "conta",
+      "texto": "senha + código = 2 fatores",
+      "em": "a senha",
+      "destaque": true,
+      "tamanho": 54
+     }
+    ]
+   }
+  }
+ },
+ "operacao-segura-maquinas": {
+  "materia": "especificos",
+  "familia": "operacional",
+  "cenas": {
+   "antes": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Antes de ligar"
+     },
+     {
+      "tipo": "passos",
+      "itens": [
+       {
+        "titulo": "Volta de inspeção",
+        "em": "volta de inspeção"
+       },
+       {
+        "titulo": "Níveis",
+        "em": "níveis"
+       },
+       {
+        "titulo": "Pneus ou esteiras",
+        "em": "pneus"
+       },
+       {
+        "titulo": "Cinto ajustado",
+        "em": "cinto de segurança"
+       }
+      ]
+     },
+     {
+      "tipo": "frase",
+      "texto": "Tombou? O *cinto* segura na cabine",
+      "em": "Se a máquina tombar",
+      "tamanho": 48
+     },
+     {
+      "tipo": "chip",
+      "texto": "Dentro da cabine protegida",
+      "em": "dentro da cabine",
+      "tamanho": 36,
+      "fundo": "verde"
+     }
+    ]
+   },
+   "pessoas": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Quem vai na máquina"
+     },
+     {
+      "tipo": "tabela",
+      "colunas": [
+       "Pode",
+       "Proibido"
+      ],
+      "cores": [
+       "#15803D",
+       "#DC2626"
+      ],
+      "em": "Na máquina",
+      "tamanho": 44,
+      "itens": [
+       {
+        "a": "Operador, no assento",
+        "b": "",
+        "em": "só vai o operador"
+       },
+       {
+        "a": "",
+        "b": "Caçamba",
+        "em": "caçamba"
+       },
+       {
+        "a": "",
+        "b": "Concha",
+        "em": "concha"
+       },
+       {
+        "a": "",
+        "b": "Estribo",
+        "em": "estribo"
+       }
+      ]
+     }
+    ]
+   },
+   "distancia": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Distância segura"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "fonteTitulo": 36,
+      "itens": [
+       {
+        "titulo": "Reagir",
+        "em": "reagir"
+       },
+       {
+        "titulo": "Frear",
+        "em": "frear"
+       },
+       {
+        "titulo": "Desviar",
+        "em": "desviar"
+       }
+      ]
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 3,
+      "fonteTitulo": 32,
+      "itens": [
+       {
+        "titulo": "Velocidade",
+        "em": "velocidade"
+       },
+       {
+        "titulo": "Terreno",
+        "em": "terreno"
+       },
+       {
+        "titulo": "Visibilidade",
+        "em": "visibilidade"
+       }
+      ]
+     },
+     {
+      "tipo": "frase",
+      "texto": "Não existe ~metro mágico~",
+      "em": "Não existe"
+     }
+    ]
+   },
+   "declive": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Em declive"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "O *centro de gravidade* manda",
+      "em": "centro de gravidade",
+      "tamanho": 60
+     },
+     {
+      "tipo": "passos",
+      "itens": [
+       {
+        "titulo": "Velocidade baixa",
+        "em": "velocidade baixa"
+       },
+       {
+        "titulo": "Implemento perto do chão",
+        "em": "implemento"
+       },
+       {
+        "titulo": "Sem manobra brusca",
+        "em": "sem manobra"
+       },
+       {
+        "titulo": "Em linha reta",
+        "em": "linha reta"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "Nunca em ponto morto",
+      "fundo": "coral",
+      "em": "Nunca",
+      "tamanho": 38
+     }
+    ]
+   },
+   "sair": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Para sair do assento"
+     },
+     {
+      "tipo": "chip",
+      "texto": "Mesmo por 1 minuto",
+      "icone": "icone-calendario",
+      "em": "mesmo por um minuto",
+      "tamanho": 36
+     },
+     {
+      "tipo": "passos",
+      "itens": [
+       {
+        "titulo": "Parar",
+        "em": "parar"
+       },
+       {
+        "titulo": "Implemento no chão",
+        "em": "baixar"
+       },
+       {
+        "titulo": "Freio de estacionamento",
+        "em": "freio"
+       },
+       {
+        "titulo": "Motor desligado",
+        "em": "motor desligado"
+       },
+       {
+        "titulo": "Chave retirada",
+        "em": "chave"
+       }
+      ]
+     }
+    ]
+   },
+   "fim": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Fim do dia"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 40,
+      "itens": [
+       {
+        "titulo": "Máquina limpa",
+        "em": "limpa"
+       },
+       {
+        "titulo": "Resíduos fora",
+        "em": "resíduos"
+       }
+      ]
+     },
+     {
+      "tipo": "frase",
+      "texto": "Lama esconde *vazamentos e trincas*",
+      "em": "Lama"
+     }
+    ]
+   }
+  }
+ },
+ "ctb-partes-da-via": {
+  "materia": "especificos",
+  "familia": "operacional",
+  "cenas": {
+   "partes": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Partes da via"
+     },
+     {
+      "tipo": "cartoes",
+      "fonteTitulo": 46,
+      "itens": [
+       {
+        "titulo": "Pista",
+        "texto": "para os veículos",
+        "em": "Pista"
+       },
+       {
+        "titulo": "Acostamento",
+        "texto": "parada de emergência",
+        "em": "Acostamento"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "Sem outro lugar: pedestres e bicicletas",
+      "em": "quando não há",
+      "tamanho": 32
+     }
+    ]
+   },
+   "calcada": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Calçada e passeio"
+     },
+     {
+      "tipo": "tabela",
+      "colunas": [
+       "Calçada",
+       "Passeio"
+      ],
+      "em": "Calçada",
+      "tamanho": 44,
+      "itens": [
+       {
+        "a": "Parte da via para pedestres",
+        "b": "",
+        "em": "para pedestres"
+       },
+       {
+        "a": "",
+        "b": "Pedaço livre para circular",
+        "em": "passeio"
+       }
+      ]
+     }
+    ]
+   },
+   "canteiro": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Vista de cima"
+     },
+     {
+      "tipo": "cartoes",
+      "fonteTitulo": 46,
+      "itens": [
+       {
+        "titulo": "Canteiro central",
+        "texto": "separa as pistas",
+        "em": "Canteiro"
+       },
+       {
+        "titulo": "Ilha",
+        "texto": "obstáculo que ordena o trânsito",
+        "em": "Ilha"
+       }
+      ]
+     }
+    ]
+   },
+   "movimentos": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Termos que caem"
+     },
+     {
+      "tipo": "cartoes",
+      "fonteTitulo": 42,
+      "itens": [
+       {
+        "titulo": "Ultrapassagem",
+        "texto": "passar no mesmo sentido",
+        "em": "ultrapassagem"
+       },
+       {
+        "titulo": "Retorno",
+        "texto": "mudar o sentido",
+        "em": "retorno"
+       },
+       {
+        "titulo": "Obra de arte",
+        "texto": "ponte, viaduto, túnel",
+        "em": "obra de arte"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "hardware-software": {
+  "materia": "especificos",
+  "familia": "gestao",
+  "cenas": {
+   "ideia": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Hardware × software"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 42,
+      "itens": [
+       {
+        "titulo": "Hardware",
+        "texto": "físico: dá para tocar",
+        "em": "Hardware"
+       },
+       {
+        "titulo": "Software",
+        "texto": "lógico: os programas",
+        "em": "Software"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "Macete",
+      "icone": "icone-dica",
+      "fala": 1,
+      "em": "Macete",
+      "tamanho": 38
+     },
+     {
+      "tipo": "frase",
+      "texto": "Dá para chutar: *hardware*",
+      "fala": 1,
+      "em": "chutar",
+      "tamanho": 48
+     },
+     {
+      "tipo": "frase",
+      "texto": "Só dá para xingar: *software*",
+      "fala": 1,
+      "em": "xingar",
+      "tamanho": 48
+     }
+    ]
+   },
+   "tipos": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Três grupos de software"
+     },
+     {
+      "tipo": "cartoes",
+      "fonteTitulo": 42,
+      "itens": [
+       {
+        "titulo": "Básico",
+        "texto": "o sistema operacional",
+        "em": "Software básico"
+       },
+       {
+        "titulo": "Aplicativos",
+        "texto": "editor de texto, planilha",
+        "em": "Aplicativos"
+       },
+       {
+        "titulo": "Utilitários",
+        "texto": "antivírus, compactador",
+        "em": "utilitários"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "Trabalho do usuário",
+      "em": "trabalho do usuário",
+      "tamanho": 36
+     },
+     {
+      "tipo": "chip",
+      "texto": "Cuidam da máquina",
+      "fundo": "verde",
+      "em": "cuidam da máquina",
+      "tamanho": 36
+     }
+    ]
+   },
+   "sistema": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Sistema operacional"
+     },
+     {
+      "tipo": "chip",
+      "texto": "Liga o usuário à máquina",
+      "em": "liga o usuário",
+      "tamanho": 36
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 34,
+      "itens": [
+       {
+        "titulo": "Interface",
+        "em": "interface"
+       },
+       {
+        "titulo": "Roda programas",
+        "em": "roda os programas"
+       },
+       {
+        "titulo": "Entrada e saída",
+        "em": "controla"
+       },
+       {
+        "titulo": "Arquivos",
+        "em": "organiza"
+       }
+      ]
+     },
+     {
+      "tipo": "frase",
+      "legenda": "Kernel",
+      "texto": "O *núcleo* do sistema",
+      "fala": 1,
+      "em": "kernel",
+      "tamanho": 48
+     },
+     {
+      "tipo": "chip",
+      "texto": "Memória e dispositivos",
+      "fala": 1,
+      "em": "gerencia",
+      "tamanho": 34
+     },
+     {
+      "tipo": "chip",
+      "texto": "1º a carregar",
+      "fundo": "verde",
+      "fala": 1,
+      "em": "primeira parte",
+      "tamanho": 34
+     }
+    ]
+   },
+   "relampago": {
+    "blocos": [
+     {
+      "tipo": "chip",
+      "texto": "Pergunta-relâmpago",
+      "icone": "icone-alvo",
+      "fundo": "coral",
+      "tamanho": 40
+     },
+     {
+      "tipo": "frase",
+      "texto": "Pen drive: *hardware ou software?*",
+      "em": "pen drive"
+     },
+     {
+      "tipo": "chip",
+      "texto": "Hardware",
+      "fundo": "verde",
+      "em": 0.45,
+      "tamanho": 44
+     },
+     {
+      "tipo": "cartoes",
+      "fonteTitulo": 40,
+      "itens": [
+       {
+        "titulo": "Os arquivos dentro",
+        "texto": "software e dados",
+        "em": "Os arquivos"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "lesao-por-pressao": {
+  "materia": "especificos",
+  "familia": "saude",
+  "cenas": {
+   "o-que": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Lesão por pressão"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "Morte de / *pele e tecido*",
+      "em": "morte de pele",
+      "tamanho": 72
+     },
+     {
+      "tipo": "conta",
+      "texto": "osso + pressão + tempo",
+      "em": "osso aperta",
+      "destaque": true,
+      "tamanho": 60
+     },
+     {
+      "tipo": "chip",
+      "texto": "Superfície dura",
+      "em": "superfície dura",
+      "tamanho": 38
+     }
+    ]
+   },
+   "onde": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Onde aparece"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "Proeminências / *ósseas*",
+      "em": "proeminências",
+      "tamanho": 72
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 42,
+      "itens": [
+       {
+        "titulo": "Sacro",
+        "cor": "#F0484D",
+        "em": "sacro"
+       },
+       {
+        "titulo": "Calcanhar",
+        "cor": "#F0484D",
+        "em": "calcanhar"
+       },
+       {
+        "titulo": "Quadril",
+        "cor": "#F0484D",
+        "em": "quadril"
+       },
+       {
+        "titulo": "Cotovelo",
+        "cor": "#F0484D",
+        "em": "cotovelo"
+       }
+      ]
+     }
+    ]
+   },
+   "estagios": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Estágios"
+     },
+     {
+      "tipo": "passos",
+      "itens": [
+       {
+        "titulo": "Vermelho que não clareia",
+        "em": "vermelhidão"
+       },
+       {
+        "titulo": "Pele abre, rasa",
+        "em": "a pele abre"
+       },
+       {
+        "titulo": "Perda total da pele",
+        "fala": 1,
+        "em": "perda total"
+       },
+       {
+        "titulo": "Músculo, tendão ou osso",
+        "fala": 1,
+        "em": "músculo"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "No 1, a pele está inteira",
+      "em": "pele inteira",
+      "tamanho": 34
+     },
+     {
+      "tipo": "chip",
+      "texto": "Às vezes, bolha",
+      "em": "como bolha",
+      "tamanho": 34
+     },
+     {
+      "tipo": "chip",
+      "texto": "No 3, aparece a gordura",
+      "fala": 1,
+      "em": "aparece a gordura",
+      "tamanho": 34
+     }
+    ]
+   },
+   "outros": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Fora da escada"
+     },
+     {
+      "tipo": "chip",
+      "texto": "Necrose cobre o fundo",
+      "fundo": "coral",
+      "em": "necrose",
+      "tamanho": 38
+     },
+     {
+      "tipo": "cartoes",
+      "fonteTitulo": 44,
+      "itens": [
+       {
+        "titulo": "Não classificável",
+        "texto": "não dá para ver o fundo",
+        "em": "não classificável"
+       },
+       {
+        "titulo": "Tissular profunda",
+        "texto": "mancha roxa, pele inteira",
+        "em": "Mancha roxa"
+       }
+      ]
+     }
+    ]
+   },
+   "prevencao": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Prevenção"
+     },
+     {
+      "tipo": "chip",
+      "texto": "Mudar de posição a cada 2 h",
+      "icone": "icone-calendario",
+      "em": "mudar de posição",
+      "tamanho": 36
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 36,
+      "itens": [
+       {
+        "titulo": "Colchão adequado",
+        "em": "colchão"
+       },
+       {
+        "titulo": "Pele limpa e seca",
+        "em": "pele limpa"
+       },
+       {
+        "titulo": "Boa nutrição",
+        "em": "boa nutrição"
+       },
+       {
+        "titulo": "Escala de Braden",
+        "em": "escala de Braden"
+       }
+      ]
+     }
+    ]
+   },
+   "pergunta": {
+    "blocos": [
+     {
+      "tipo": "chip",
+      "texto": "Pergunta-relâmpago",
+      "icone": "icone-alvo",
+      "fundo": "coral",
+      "tamanho": 40
+     },
+     {
+      "tipo": "frase",
+      "texto": "Dá para ver o *osso*: que estágio?",
+      "em": "uma ferida"
+     },
+     {
+      "tipo": "chip",
+      "texto": "Pense na escada",
+      "em": "Que estágio",
+      "tamanho": 38
+     }
+    ]
+   }
+  }
+ },
+ "padrao-cores-recipientes-lixo": {
+  "materia": "especificos",
+  "familia": "operacional",
+  "cenas": {
+   "regra": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Coleta seletiva"
+     },
+     {
+      "tipo": "lei",
+      "fonte": "Resolução Conama 275/2001",
+      "texto": "Um código de *cores* para todo o país",
+      "em": "padrão nacional"
+     },
+     {
+      "tipo": "chip",
+      "texto": "Qualquer pessoa entende",
+      "fundo": "verde",
+      "em": "qualquer pessoa",
+      "tamanho": 38
+     }
+    ]
+   },
+   "quatro-classicas": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "As quatro clássicas"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 44,
+      "itens": [
+       {
+        "titulo": "Papel",
+        "texto": "azul",
+        "cor": "#1D6FE0",
+        "em": "azul"
+       },
+       {
+        "titulo": "Plástico",
+        "texto": "vermelho",
+        "cor": "#DC2626",
+        "em": "Vermelho"
+       },
+       {
+        "titulo": "Vidro",
+        "texto": "verde",
+        "cor": "#15803D",
+        "em": "Verde"
+       },
+       {
+        "titulo": "Metal",
+        "texto": "amarelo",
+        "cor": "#FFC233",
+        "em": "Amarelo"
+       }
+      ]
+     }
+    ]
+   },
+   "outras": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "E as outras seis"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 36,
+      "itens": [
+       {
+        "titulo": "Orgânico",
+        "texto": "marrom",
+        "cor": "#7C4A1E",
+        "em": "marrom"
+       },
+       {
+        "titulo": "Madeira",
+        "texto": "preto",
+        "cor": "#111111",
+        "em": "Preto"
+       },
+       {
+        "titulo": "Perigosos",
+        "texto": "laranja",
+        "cor": "#F97316",
+        "em": "Laranja"
+       },
+       {
+        "titulo": "Saúde",
+        "texto": "branco",
+        "cor": "#CBD5E1",
+        "fala": 1,
+        "em": "Branco"
+       },
+       {
+        "titulo": "Radioativo",
+        "texto": "roxo",
+        "cor": "#7C3AED",
+        "fala": 1,
+        "em": "Roxo"
+       },
+       {
+        "titulo": "Não reciclável",
+        "texto": "cinza",
+        "cor": "#6B7280",
+        "fala": 1,
+        "em": "Cinza"
+       }
+      ]
+     }
+    ]
+   },
+   "macete": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Macete"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "*Vidro* e *verde*: / começam com V",
+      "em": "vidro e verde",
+      "tamanho": 64
+     },
+     {
+      "tipo": "cartoes",
+      "fonteTitulo": 40,
+      "itens": [
+       {
+        "titulo": "Azul · papel",
+        "cor": "#1D6FE0",
+        "em": "azul e papel"
+       },
+       {
+        "titulo": "Vermelho · plástico",
+        "cor": "#DC2626",
+        "em": "vermelho e plástico"
+       },
+       {
+        "titulo": "Amarelo · metal",
+        "cor": "#FFC233",
+        "em": "amarelo e metal"
+       }
+      ]
+     }
+    ]
+   },
+   "depois": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Depois da lixeira"
+     },
+     {
+      "tipo": "passos",
+      "itens": [
+       {
+        "titulo": "Lixeira",
+        "em": "na lixeira"
+       },
+       {
+        "titulo": "Triagem",
+        "em": "triagem"
+       },
+       {
+        "titulo": "Reciclagem",
+        "em": "reciclagem"
+       }
+      ]
+     },
+     {
+      "tipo": "frase",
+      "texto": "~Mesmo destino do lixo comum~",
+      "em": "e não para",
+      "tamanho": 48
+     }
+    ]
+   }
+  }
+ },
+ "codigo-de-etica-servico-social": {
+  "materia": "especificos",
+  "familia": "social",
+  "cenas": {
+   "principios": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Código de Ética · 1993"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "*Liberdade*: / valor ético central",
+      "em": "liberdade",
+      "tamanho": 66
+     },
+     {
+      "tipo": "cartoes",
+      "fonteTitulo": 42,
+      "itens": [
+       {
+        "titulo": "Direitos humanos",
+        "texto": "defesa intransigente",
+        "em": "defesa intransigente"
+       },
+       {
+        "titulo": "Recusa do arbítrio",
+        "texto": "e do autoritarismo",
+        "em": "recusa"
+       }
+      ]
+     }
+    ]
+   },
+   "mais": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Outros princípios"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 36,
+      "itens": [
+       {
+        "titulo": "Cidadania",
+        "em": "cidadania"
+       },
+       {
+        "titulo": "Democracia",
+        "em": "democracia"
+       },
+       {
+        "titulo": "Equidade e justiça social",
+        "em": "equidade"
+       },
+       {
+        "titulo": "Sem preconceito",
+        "em": "eliminação"
+       },
+       {
+        "titulo": "Pluralismo",
+        "em": "pluralismo"
+       }
+      ]
+     }
+    ]
+   },
+   "sigilo": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Sigilo"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "Sigilo é / *central*",
+      "em": "sigilo profissional",
+      "tamanho": 76
+     },
+     {
+      "tipo": "lei",
+      "fonte": "Resolução CFESS 493/2006",
+      "texto": "Atendimento em *local com privacidade*",
+      "em": "precisa de local"
+     },
+     {
+      "tipo": "chip",
+      "texto": "Material técnico: reservado",
+      "em": "material técnico",
+      "tamanho": 36
+     }
+    ]
+   },
+   "autodeclaracao": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Raça e cor"
+     },
+     {
+      "tipo": "palavras",
+      "texto": "Vale a / *autodeclaração*",
+      "em": "autodeclaração",
+      "tamanho": 70
+     },
+     {
+      "tipo": "chip",
+      "texto": "Quem diz é a pessoa",
+      "em": "quem diz",
+      "tamanho": 38
+     },
+     {
+      "tipo": "chip",
+      "texto": "Pergunta como qualquer dado",
+      "fundo": "verde",
+      "em": "a pergunta",
+      "tamanho": 36
+     }
+    ]
+   }
+  }
+ },
+ "pecas-comandam-ciclo-motor": {
+  "materia": "especificos",
+  "familia": "operacional",
+  "pronuncia": {
+   "EGR": "é gê érre"
+  },
+  "cenas": {
+   "fixas-moveis": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Peças do motor"
+     },
+     {
+      "tipo": "tabela",
+      "colunas": [
+       "Fixas",
+       "Móveis"
+      ],
+      "em": "partes que ficam paradas",
+      "tamanho": 40,
+      "itens": [
+       {
+        "a": "Bloco",
+        "b": "",
+        "em": "o bloco"
+       },
+       {
+        "a": "Cilindros",
+        "b": "",
+        "em": "cilindros"
+       },
+       {
+        "a": "Cabeçote",
+        "b": "",
+        "em": "cabeçote"
+       },
+       {
+        "a": "",
+        "b": "Pistão",
+        "fala": 1,
+        "em": "pistão"
+       },
+       {
+        "a": "",
+        "b": "Biela",
+        "fala": 1,
+        "em": "biela"
+       },
+       {
+        "a": "",
+        "b": "Virabrequim",
+        "fala": 1,
+        "em": "virabrequim gira"
+       }
+      ]
+     }
+    ]
+   },
+   "virabrequim": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Virabrequim"
+     },
+     {
+      "tipo": "chip",
+      "texto": "Árvore de manivelas",
+      "em": "árvore de manivelas",
+      "tamanho": 38
+     },
+     {
+      "tipo": "conta",
+      "texto": "sobe e desce → giro",
+      "em": "transforma",
+      "destaque": true,
+      "tamanho": 60
+     },
+     {
+      "tipo": "cartoes",
+      "fonteTitulo": 44,
+      "itens": [
+       {
+        "titulo": "Bronzinas",
+        "texto": "capas que diminuem o atrito",
+        "em": "bronzinas"
+       }
+      ]
+     }
+    ]
+   },
+   "comando": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Comando de válvulas"
+     },
+     {
+      "tipo": "cartoes",
+      "colunas": 2,
+      "fonteTitulo": 42,
+      "itens": [
+       {
+        "titulo": "Admissão",
+        "em": "admissão"
+       },
+       {
+        "titulo": "Escape",
+        "em": "escape"
+       }
+      ]
+     },
+     {
+      "tipo": "chip",
+      "texto": "Quando abre e fecha",
+      "em": "abre e fecha",
+      "tamanho": 38
+     },
+     {
+      "tipo": "chip",
+      "texto": "E por quanto tempo",
+      "fundo": "verde",
+      "em": "por quanto tempo",
+      "tamanho": 38
+     }
+    ]
+   },
+   "sincronismo": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Sincronismo"
+     },
+     {
+      "tipo": "conta",
+      "texto": "virabrequim ⇄ comando",
+      "em": "quem combina",
+      "tamanho": 54
+     },
+     {
+      "tipo": "palavras",
+      "texto": "*Correia dentada* / ou corrente",
+      "em": "correia dentada",
+      "tamanho": 64
+     },
+     {
+      "tipo": "frase",
+      "texto": "Pulou um dente: válvula *fora de hora*",
+      "em": "pula um dente",
+      "tamanho": 46
+     },
+     {
+      "tipo": "frase",
+      "texto": "Arrebentou: o pistão ~bate~ na válvula",
+      "em": "se arrebenta",
+      "tamanho": 46
+     }
+    ]
+   },
+   "egr": {
+    "blocos": [
+     {
+      "tipo": "rotulo",
+      "texto": "Válvula EGR · diesel"
+     },
+     {
+      "tipo": "conta",
+      "texto": "escape → admissão",
+      "em": "devolve",
+      "tamanho": 60
+     },
+     {
+      "tipo": "chip",
+      "texto": "Queima mais fria",
+      "em": "mais fria",
+      "tamanho": 40
+     },
+     {
+      "tipo": "chip",
+      "texto": "Menos poluente",
+      "fundo": "verde",
+      "em": "menos poluente",
+      "tamanho": 40
+     }
+    ]
+   }
+  }
+ }
+}

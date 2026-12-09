@@ -1,0 +1,107 @@
+{
+  "antes": [
+    {
+      "arquivo": "audio/operacao-segura-maquinas/voz-antes-1.wav",
+      "segundos": 14.489,
+      "texto": "Antes de ligar: volta de inspeção na máquina, níveis, pneus ou esteiras, e o cinto de segurança em bom estado e ajustado. Se a máquina tombar, é o cinto que mantém o operador dentro da cabine protegida.",
+      "marcas": {
+        "Se a máquina tombar": 8.96,
+        "cinto de segurança": 5.58,
+        "dentro da cabine": 12.3,
+        "níveis": 3.16,
+        "pneus": 3.74,
+        "volta de inspeção": 1.26
+      }
+    }
+  ],
+  "pessoas": [
+    {
+      "arquivo": "audio/operacao-segura-maquinas/voz-pessoas-1.wav",
+      "segundos": 6.838,
+      "texto": "Na máquina só vai o operador, no assento. Levar gente na caçamba, na concha ou no estribo é proibido.",
+      "marcas": {
+        "Na máquina": 0.08,
+        "caçamba": 3.8,
+        "concha": 4.78,
+        "estribo": 5.54,
+        "só vai o operador": 0.68
+      }
+    }
+  ],
+  "distancia": [
+    {
+      "arquivo": "audio/operacao-segura-maquinas/voz-distancia-1.wav",
+      "segundos": 12.972,
+      "texto": "Distância de outras máquinas e de pessoas é a que permite reagir, frear ou desviar com segurança, considerando velocidade, terreno e visibilidade. Não existe um metro mágico.",
+      "marcas": {
+        "Não existe": 11.32,
+        "desviar": 5.28,
+        "frear": 4.64,
+        "reagir": 3.68,
+        "terreno": 8.88,
+        "velocidade": 7.66,
+        "visibilidade": 9.82
+      }
+    }
+  ],
+  "declive": [
+    {
+      "arquivo": "audio/operacao-segura-maquinas/voz-declive-1.wav",
+      "segundos": 13.506,
+      "texto": "Em declive, o centro de gravidade manda: velocidade baixa, implemento perto do chão, sem manobra brusca, subindo e descendo em linha reta. Nunca em ponto morto.",
+      "marcas": {
+        "Nunca": 11.8,
+        "centro de gravidade": 1.12,
+        "implemento": 4.76,
+        "linha reta": 10.36,
+        "sem manobra": 6.88,
+        "velocidade baixa": 3.02
+      }
+    }
+  ],
+  "sair": [
+    {
+      "arquivo": "audio/operacao-segura-maquinas/voz-sair-1.wav",
+      "segundos": 9.437,
+      "texto": "Para sair do assento, mesmo por um minuto: parar, baixar o implemento no chão, freio de estacionamento, motor desligado e chave retirada.",
+      "marcas": {
+        "baixar": 3.72,
+        "chave": 8.48,
+        "freio": 5.72,
+        "mesmo por um minuto": 1.26,
+        "motor desligado": 7.16,
+        "parar": 2.86
+      }
+    }
+  ],
+  "fim": [
+    {
+      "arquivo": "audio/operacao-segura-maquinas/voz-fim-1.wav",
+      "segundos": 7.314,
+      "texto": "No fim do dia, a máquina é limpa e os resíduos retirados. Lama acumulada esconde vazamentos e trincas.",
+      "marcas": {
+        "Lama": 4.32,
+        "limpa": 1.56,
+        "resíduos": 2.48
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/operacao-segura-maquinas/voz-fecho-1.wav",
+      "segundos": 12.404,
+      "texto": "Resumindo: Cinto sempre. Ninguém na concha. Declive: implemento baixo e devagar. Saiu: implemento no chão, motor desligado.",
+      "marcas": {
+        "Cinto sempre": 1.22,
+        "Declive: implemento baixo e devagar": 5.16,
+        "Ninguém na concha": 2.8,
+        "Saiu: implemento no chão, motor desligado": 9.16
+      }
+    },
+    {
+      "arquivo": "audio/operacao-segura-maquinas/voz-fecho-2.wav",
+      "segundos": 1.498,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

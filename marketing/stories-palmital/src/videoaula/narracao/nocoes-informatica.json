@@ -1,0 +1,101 @@
+{
+  "arquitetura": [
+    {
+      "arquivo": "audio/nocoes-informatica/voz-arquitetura-1.wav",
+      "segundos": 7.363,
+      "texto": "Todo computador tem três partes básicas: o processador, a memória e os dispositivos de entrada e saída.",
+      "marcas": {
+        "entrada e saída": 6.08,
+        "memória": 4.34,
+        "processador": 3.16
+      }
+    },
+    {
+      "arquivo": "audio/nocoes-informatica/voz-arquitetura-2.wav",
+      "segundos": 6.59,
+      "texto": "Teclado e mouse entram. Monitor e impressora saem. O processador faz as contas no meio.",
+      "marcas": {
+        "Monitor": 2.46,
+        "Teclado": 0.04,
+        "faz as contas": 5.4
+      }
+    }
+  ],
+  "hardware-software": [
+    {
+      "arquivo": "audio/nocoes-informatica/voz-hardware-software-1.wav",
+      "segundos": 7.417,
+      "texto": "Hardware é a parte física, que dá para tocar. Software são os programas, como o Windows e o editor de texto.",
+      "marcas": {
+        "Hardware": 0.08,
+        "Windows": 5.58,
+        "parte física": 0.88,
+        "programas": 4.4,
+        "tocar": 2.44
+      }
+    }
+  ],
+  "lixeira": [
+    {
+      "arquivo": "audio/nocoes-informatica/voz-lixeira-1.wav",
+      "segundos": 5.118,
+      "texto": "No Windows, apagar com Delete manda o arquivo para a Lixeira, e dá para recuperar.",
+      "marcas": {
+        "apagar com Delete": 1.12
+      }
+    },
+    {
+      "arquivo": "audio/nocoes-informatica/voz-lixeira-2.wav",
+      "segundos": 5.136,
+      "texto": "Com Shift mais Delete, o arquivo é apagado direto, sem passar pela Lixeira.",
+      "marcas": {
+        "Shift": 0.28,
+        "sem passar": 3.68
+      }
+    }
+  ],
+  "nuvem": [
+    {
+      "arquivo": "audio/nocoes-informatica/voz-nuvem-1.wav",
+      "segundos": 8.979,
+      "texto": "Nuvem é guardar e usar arquivos em servidores pela internet. Você abre o mesmo arquivo do celular ou do computador, e pode compartilhar.",
+      "marcas": {
+        "celular": 5.62,
+        "compartilhar": 8.2,
+        "computador": 6.64,
+        "guardar": 0.56,
+        "mesmo arquivo": 4.72
+      }
+    }
+  ],
+  "acesso": [
+    {
+      "arquivo": "audio/nocoes-informatica/voz-acesso-1.wav",
+      "segundos": 8.543,
+      "texto": "Para entrar com segurança, a autenticação em vários fatores junta duas coisas diferentes, como a senha e um código no celular.",
+      "marcas": {
+        "a senha": 6.68,
+        "autenticação": 2.0,
+        "duas coisas": 4.7
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/nocoes-informatica/voz-fecho-1.wav",
+      "segundos": 13.154,
+      "texto": "Resumindo: Processador, memória, entrada e saída. Shift + Delete pula a Lixeira. Nuvem: arquivo pela internet. Mais de um fator para entrar.",
+      "marcas": {
+        "Mais de um fator para entrar": 11.72,
+        "Nuvem: arquivo pela internet": 9.22,
+        "Processador, memória, entrada e saída": 1.18,
+        "Shift + Delete pula a Lixeira": 5.1
+      }
+    },
+    {
+      "arquivo": "audio/nocoes-informatica/voz-fecho-2.wav",
+      "segundos": 1.661,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

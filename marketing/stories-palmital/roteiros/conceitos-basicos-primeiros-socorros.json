@@ -1,0 +1,240 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-604",
+  "titulo": "Primeiros socorros: urgência, emergência e os primeiros minutos",
+  "materia": "especificos",
+  "familia": "operacional",
+  "pronuncia": {
+    "SAMU": "Sâmu",
+    "192": "um nove dois",
+    "193": "um nove três"
+  },
+  "falas": {
+    "o-que-e": [
+      "Primeiros socorros são os cuidados imediatos dados à vítima até chegar o socorro especializado. Quem presta não substitui o médico."
+    ],
+    "urgencia-emergencia": [
+      "Emergência é quando há risco imediato de morte ou sofrimento intenso, e o atendimento não pode esperar.",
+      "Urgência é um problema de saúde imprevisto, que pede atendimento, mas sem esse risco imediato."
+    ],
+    "ordem": [
+      "A ordem é sempre a mesma: primeiro ver se o local é seguro para você. Depois, avaliar a vítima e chamar ajuda.",
+      "SAMU, 192. Bombeiros, 193, por exemplo quando há vítima presa nas ferragens ou fogo."
+    ],
+    "sinais-vitais": [
+      "Os dois sinais que mais importam na hora são a respiração e os batimentos do coração. Um para, o outro para logo depois."
+    ],
+    "nao-faca": [
+      "E o que não fazer: não dar água nem comida à vítima de acidente, e não mover quem pode ter lesão na coluna, a menos que haja perigo."
+    ],
+    "fecho": [
+      "Resumindo: Primeiros socorros: até o socorro chegar. Emergência: risco imediato. Cena segura primeiro · 192 e 193. Vítima sem água.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "o-que-e": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Primeiros socorros"
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Cuidados imediatos",
+              "em": "cuidados imediatos"
+            },
+            {
+              "titulo": "Até o socorro especializado",
+              "em": "até chegar"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Não substitui o médico",
+          "fundo": "coral",
+          "em": "não substitui",
+          "tamanho": 38
+        }
+      ]
+    },
+    "urgencia-emergencia": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Emergência × urgência"
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Emergência",
+            "Urgência"
+          ],
+          "cores": [
+            "#DC2626",
+            "#D99A00"
+          ],
+          "em": "Emergência",
+          "tamanho": 42,
+          "itens": [
+            {
+              "a": "Risco imediato de morte",
+              "b": "",
+              "em": "risco imediato"
+            },
+            {
+              "a": "Não pode esperar",
+              "b": "",
+              "em": "não pode esperar"
+            },
+            {
+              "a": "",
+              "b": "Imprevisto",
+              "fala": 1,
+              "em": "imprevisto"
+            },
+            {
+              "a": "",
+              "b": "Sem risco imediato",
+              "fala": 1,
+              "em": "sem esse risco"
+            }
+          ]
+        }
+      ]
+    },
+    "ordem": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "A ordem"
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "O local é seguro?",
+              "em": "local é seguro"
+            },
+            {
+              "titulo": "Avaliar a vítima",
+              "em": "avaliar"
+            },
+            {
+              "titulo": "Chamar ajuda",
+              "em": "chamar ajuda"
+            }
+          ]
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 64,
+          "itens": [
+            {
+              "titulo": "192",
+              "texto": "SAMU",
+              "fala": 1
+            },
+            {
+              "titulo": "193",
+              "texto": "Bombeiros",
+              "fala": 1,
+              "em": "Bombeiros"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Presa nas ferragens ou fogo",
+          "em": "presa nas ferragens",
+          "tamanho": 36,
+          "fundo": "coral",
+          "fala": 1
+        }
+      ]
+    },
+    "sinais-vitais": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Sinais vitais"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Os *dois* que / mais importam",
+          "em": "dois sinais",
+          "tamanho": 72
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "Respiração",
+              "em": "respiração"
+            },
+            {
+              "titulo": "Batimentos",
+              "em": "batimentos"
+            }
+          ]
+        },
+        {
+          "tipo": "frase",
+          "texto": "Um para, o outro *para logo depois*",
+          "em": "Um para",
+          "tamanho": 50
+        }
+      ]
+    },
+    "nao-faca": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Não faça"
+        },
+        {
+          "tipo": "frase",
+          "texto": "~Dar água ou comida~",
+          "em": "não dar água"
+        },
+        {
+          "tipo": "frase",
+          "texto": "~Mover~ quem pode ter lesão na coluna",
+          "em": "não mover",
+          "tamanho": 48
+        },
+        {
+          "tipo": "chip",
+          "texto": "Só se houver perigo",
+          "fundo": "coral",
+          "em": "a menos que",
+          "tamanho": 38
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Primeiros socorros: até o socorro chegar",
+        "Emergência: risco imediato",
+        "Cena segura primeiro · 192 e 193",
+        "Vítima sem água"
+      ]
+    }
+  }
+}

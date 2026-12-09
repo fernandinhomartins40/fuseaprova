@@ -12,7 +12,8 @@ import sys
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 DOCS = RAIZ.parent.parent / 'docs' / 'videoaulas'
-CAB = re.compile(r'^## (VA-\d{3}) · (.+)\n`([a-z0-9-]+)` · (.+?) · (\d+) questões · lote (\d+)', re.M)
+# Dois formatos: o antigo "`slug` · tema · N questões · lote N" e o dos arquivos 10+ (VA de 4 dígitos, "fila nº N", slug sozinho na linha).
+CAB = re.compile(r'^## (VA-\d{3,4}) · (.+)\n`([a-z0-9-]+)`([^\n]*)', re.M)
 BASE = {'voz': 'NQmLEqxcRTkWYIYZSYod', 'nomeVoz': 'Matheus', 'semente': 29,
         'ajustes': {'stability': 0.4, 'similarity_boost': 0.78, 'style': 0.6, 'use_speaker_boost': True, 'speed': 1.06}}
 VOLTA = 'Agora volta pra questão!'
@@ -25,7 +26,8 @@ def secoes() -> dict[str, dict]:
         marcas = list(CAB.finditer(s))
         for i, m in enumerate(marcas):
             fim = marcas[i + 1].start() if i + 1 < len(marcas) else len(s)
-            achadas[m[1]] = {'va': m[1], 'titulo': m[2], 'slug': m[3], 'lote': int(m[6]), 'corpo': s[m.end():fim]}
+            lote = re.search(r'· lote (\d+)', m[4])
+            achadas[m[1]] = {'va': m[1], 'titulo': m[2], 'slug': m[3], 'lote': int(lote[1]) if lote else 0, 'corpo': s[m.end():fim]}
     return achadas
 
 
@@ -68,7 +70,7 @@ def gerar(sec: dict, telas: dict) -> None:
     t = telas[sec['slug']]
     conferir(sec['slug'], falas, t['cenas'])
     falas['fecho'] = ['Resumindo: ' + ' '.join(l.rstrip('.?!') + '.' for l in resumo), VOLTA]
-    roteiro = {**BASE, 'va': sec['va'], 'titulo': sec['titulo'], 'materia': t['materia'], 'pronuncia': t.get('pronuncia', {}),
+    roteiro = {**BASE, 'va': sec['va'], 'titulo': sec['titulo'], 'materia': t['materia'], **({'familia': t['familia']} if 'familia' in t else {}), 'pronuncia': t.get('pronuncia', {}),
                'falas': falas, 'cenas': {**t['cenas'], 'fecho': {'tipo': 'resumo', 'linhas': resumo}}}
     destino = RAIZ / 'roteiros' / f"{sec['slug']}.json"
     destino.write_text(json.dumps(roteiro, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

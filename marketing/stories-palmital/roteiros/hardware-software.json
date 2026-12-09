@@ -1,0 +1,230 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-402",
+  "titulo": "Hardware e software",
+  "materia": "especificos",
+  "familia": "gestao",
+  "pronuncia": {},
+  "falas": {
+    "ideia": [
+      "Hardware é a parte física do computador, aquilo que você pode tocar. Software é a parte lógica: os programas.",
+      "Macete: se dá para chutar, é hardware. Se só dá para xingar, é software."
+    ],
+    "tipos": [
+      "O software se divide em três grupos. Software básico, que é o sistema operacional. Aplicativos, que fazem o trabalho do usuário, como o editor de texto e a planilha. E utilitários, que cuidam da máquina, como o antivírus e o compactador."
+    ],
+    "sistema": [
+      "O sistema operacional é o que liga o usuário ao computador. Ele faz a interface, roda os programas, controla a entrada e a saída de dados e organiza os arquivos.",
+      "O coração do sistema é o kernel, o núcleo. Ele gerencia a memória e os dispositivos, e é a primeira parte do sistema que vai para a memória quando o computador liga."
+    ],
+    "relampago": [
+      "Pergunta-relâmpago: o pen drive é hardware ou software? Hardware. Os arquivos dentro dele é que são software e dados."
+    ],
+    "fecho": [
+      "Resumindo: Hardware é físico, software é lógico. Básico, aplicativo e utilitário. Kernel é o núcleo do sistema.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "ideia": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Hardware × software"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 42,
+          "itens": [
+            {
+              "titulo": "Hardware",
+              "texto": "físico: dá para tocar",
+              "em": "Hardware"
+            },
+            {
+              "titulo": "Software",
+              "texto": "lógico: os programas",
+              "em": "Software"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Macete",
+          "icone": "icone-dica",
+          "fala": 1,
+          "em": "Macete",
+          "tamanho": 38
+        },
+        {
+          "tipo": "frase",
+          "texto": "Dá para chutar: *hardware*",
+          "fala": 1,
+          "em": "chutar",
+          "tamanho": 48
+        },
+        {
+          "tipo": "frase",
+          "texto": "Só dá para xingar: *software*",
+          "fala": 1,
+          "em": "xingar",
+          "tamanho": 48
+        }
+      ]
+    },
+    "tipos": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Três grupos de software"
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 42,
+          "itens": [
+            {
+              "titulo": "Básico",
+              "texto": "o sistema operacional",
+              "em": "Software básico"
+            },
+            {
+              "titulo": "Aplicativos",
+              "texto": "editor de texto, planilha",
+              "em": "Aplicativos"
+            },
+            {
+              "titulo": "Utilitários",
+              "texto": "antivírus, compactador",
+              "em": "utilitários"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Trabalho do usuário",
+          "em": "trabalho do usuário",
+          "tamanho": 36
+        },
+        {
+          "tipo": "chip",
+          "texto": "Cuidam da máquina",
+          "fundo": "verde",
+          "em": "cuidam da máquina",
+          "tamanho": 36
+        }
+      ]
+    },
+    "sistema": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Sistema operacional"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Liga o usuário à máquina",
+          "em": "liga o usuário",
+          "tamanho": 36
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 34,
+          "itens": [
+            {
+              "titulo": "Interface",
+              "em": "interface"
+            },
+            {
+              "titulo": "Roda programas",
+              "em": "roda os programas"
+            },
+            {
+              "titulo": "Entrada e saída",
+              "em": "controla"
+            },
+            {
+              "titulo": "Arquivos",
+              "em": "organiza"
+            }
+          ]
+        },
+        {
+          "tipo": "frase",
+          "legenda": "Kernel",
+          "texto": "O *núcleo* do sistema",
+          "fala": 1,
+          "em": "kernel",
+          "tamanho": 48
+        },
+        {
+          "tipo": "chip",
+          "texto": "Memória e dispositivos",
+          "fala": 1,
+          "em": "gerencia",
+          "tamanho": 34
+        },
+        {
+          "tipo": "chip",
+          "texto": "1º a carregar",
+          "fundo": "verde",
+          "fala": 1,
+          "em": "primeira parte",
+          "tamanho": 34
+        }
+      ]
+    },
+    "relampago": {
+      "blocos": [
+        {
+          "tipo": "chip",
+          "texto": "Pergunta-relâmpago",
+          "icone": "icone-alvo",
+          "fundo": "coral",
+          "tamanho": 40
+        },
+        {
+          "tipo": "frase",
+          "texto": "Pen drive: *hardware ou software?*",
+          "em": "pen drive"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Hardware",
+          "fundo": "verde",
+          "em": 0.45,
+          "tamanho": 44
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 40,
+          "itens": [
+            {
+              "titulo": "Os arquivos dentro",
+              "texto": "software e dados",
+              "em": "Os arquivos"
+            }
+          ]
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Hardware é físico, software é lógico",
+        "Básico, aplicativo e utilitário",
+        "Kernel é o núcleo do sistema"
+      ]
+    }
+  }
+}

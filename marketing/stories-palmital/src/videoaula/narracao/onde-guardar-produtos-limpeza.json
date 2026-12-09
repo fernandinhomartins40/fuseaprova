@@ -1,0 +1,87 @@
+{
+  "local": [
+    {
+      "arquivo": "audio/onde-guardar-produtos-limpeza/voz-local-1.wav",
+      "segundos": 8.597,
+      "texto": "O depósito de produtos de limpeza tem regras simples. Lugar ventilado, iluminado, sem sol direto e longe de fontes de calor.",
+      "marcas": {
+        "iluminado": 4.8,
+        "longe de fontes": 7.2,
+        "regras simples": 2.12,
+        "sem sol": 5.82,
+        "ventilado": 3.76
+      }
+    }
+  ],
+  "acesso": [
+    {
+      "arquivo": "audio/onde-guardar-produtos-limpeza/voz-acesso-1.wav",
+      "segundos": 8.196,
+      "texto": "Acesso restrito: armário com fecho, fora do alcance de crianças e de animais. E nunca junto com alimentos.",
+      "marcas": {
+        "Acesso restrito": 0.08,
+        "armário": 1.66,
+        "crianças": 4.3,
+        "junto com": 6.98
+      }
+    }
+  ],
+  "embalagem": [
+    {
+      "arquivo": "audio/onde-guardar-produtos-limpeza/voz-embalagem-1.wav",
+      "segundos": 8.811,
+      "texto": "Cada produto fica na embalagem original, fechada e com rótulo. Nunca passe para garrafa de refrigerante: alguém pode beber.",
+      "marcas": {
+        "alguém pode": 7.28,
+        "com rótulo": 3.54,
+        "embalagem original": 1.06,
+        "fechada": 2.66,
+        "garrafa": 5.74
+      }
+    }
+  ],
+  "mistura": [
+    {
+      "arquivo": "audio/onde-guardar-produtos-limpeza/voz-mistura-1.wav",
+      "segundos": 9.091,
+      "texto": "Não misture produtos. Cloro com amoníaco ou com ácido solta gás tóxico. Produtos fortes se usam com o lugar arejado.",
+      "marcas": {
+        "Cloro com amoníaco": 1.86,
+        "Produtos fortes": 6.06,
+        "com ácido": 3.52
+      }
+    }
+  ],
+  "diluir": [
+    {
+      "arquivo": "audio/onde-guardar-produtos-limpeza/voz-diluir-1.wav",
+      "segundos": 8.624,
+      "texto": "E leia o rótulo antes de diluir: detergente, sabão líquido e desinfetante costumam ir na água; cera pastosa, não.",
+      "marcas": {
+        "cera": 7.14,
+        "desinfetante": 4.68,
+        "detergente": 2.62,
+        "leia o rótulo": 0.2,
+        "sabão": 3.74
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/onde-guardar-produtos-limpeza/voz-fecho-1.wav",
+      "segundos": 11.552,
+      "texto": "Resumindo: Ventilado, iluminado, sem sol e sem calor. Fechado e longe de crianças e alimentos. Embalagem original. Não misturar.",
+      "marcas": {
+        "Embalagem original": 8.66,
+        "Fechado e longe de crianças e alimentos": 5.82,
+        "Não misturar": 10.72,
+        "Ventilado, iluminado, sem sol e sem calor": 1.1
+      }
+    },
+    {
+      "arquivo": "audio/onde-guardar-produtos-limpeza/voz-fecho-2.wav",
+      "segundos": 1.579,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

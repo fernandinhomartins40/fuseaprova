@@ -1,0 +1,200 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-083",
+  "titulo": "Sistema Nacional de Trânsito: quem faz o quê",
+  "materia": "especificos",
+  "familia": "operacional",
+  "pronuncia": {
+    "CONTRANDIFE": "Contrandife",
+    "CONTRAN": "Contran",
+    "CETRAN": "Cetran",
+    "SENATRAN": "Senatran",
+    "DETRAN": "Detran",
+    "DNIT": "dê ene í tê",
+    "DER": "dê é érre",
+    "JARI": "Jári"
+  },
+  "falas": {
+    "contran": [
+      "O CONTRAN é o coordenador do sistema e o órgão máximo normativo: cria as regras para o país."
+    ],
+    "cetran": [
+      "Nos estados, o CETRAN; no Distrito Federal, o CONTRANDIFE. Eles normatizam no estado e julgam recursos em segunda instância."
+    ],
+    "executivos": [
+      "Os órgãos executivos põem em prática: a SENATRAN, na União; o DETRAN, nos estados; e os órgãos municipais de trânsito.",
+      "Nas rodovias, os rodoviários, como o DNIT e o DER, e a Polícia Rodoviária Federal."
+    ],
+    "jari": [
+      "A JARI julga os recursos contra multas em primeira instância."
+    ],
+    "fecho": [
+      "Resumindo: CONTRAN normatiza o país. DETRAN executa no estado. JARI: 1ª instância.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "contran": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Sistema Nacional de Trânsito"
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 56,
+          "itens": [
+            {
+              "titulo": "CONTRAN",
+              "texto": "coordenador do sistema",
+              "em": "coordenador"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Órgão máximo normativo",
+          "em": "órgão máximo",
+          "tamanho": 38
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Cria as regras / do *país*",
+          "em": "cria as regras",
+          "tamanho": 70
+        }
+      ]
+    },
+    "cetran": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Nos estados"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 38,
+          "itens": [
+            {
+              "titulo": "CETRAN",
+              "texto": "estados",
+              "em": "Nos estados"
+            },
+            {
+              "titulo": "CONTRANDIFE",
+              "texto": "Distrito Federal",
+              "em": "Distrito Federal"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Normatizam no estado",
+          "em": "normatizam",
+          "tamanho": 38
+        },
+        {
+          "tipo": "chip",
+          "texto": "Recursos: 2ª instância",
+          "fundo": "verde",
+          "em": "segunda instância",
+          "tamanho": 38
+        }
+      ]
+    },
+    "executivos": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Órgãos executivos"
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Onde",
+            "Quem executa"
+          ],
+          "em": "põem em prática",
+          "tamanho": 40,
+          "itens": [
+            {
+              "a": "União",
+              "b": "SENATRAN",
+              "em": "na União"
+            },
+            {
+              "a": "Estado",
+              "b": "DETRAN",
+              "em": "nos estados"
+            },
+            {
+              "a": "Município",
+              "b": "Órgão municipal",
+              "em": "municipais"
+            },
+            {
+              "a": "Rodovias",
+              "b": "Órgãos rodoviários",
+              "fala": 1,
+              "em": "Nas rodovias"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "DNIT e DER",
+          "em": "como o",
+          "tamanho": 38,
+          "fala": 1
+        },
+        {
+          "tipo": "chip",
+          "texto": "Polícia Rodoviária Federal",
+          "fundo": "verde",
+          "fala": 1,
+          "em": "Polícia Rodoviária",
+          "tamanho": 36
+        }
+      ]
+    },
+    "jari": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "JARI"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Recurso contra / *multa*",
+          "em": "recursos",
+          "tamanho": 80
+        },
+        {
+          "tipo": "chip",
+          "texto": "1ª instância",
+          "fundo": "verde",
+          "em": "primeira instância",
+          "tamanho": 44
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "CONTRAN normatiza o país",
+        "DETRAN executa no estado",
+        "JARI: 1ª instância"
+      ]
+    }
+  }
+}

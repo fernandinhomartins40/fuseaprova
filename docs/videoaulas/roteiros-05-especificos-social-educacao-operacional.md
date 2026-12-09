@@ -173,7 +173,7 @@ BNCC, gestão escolar, ECA, assistência social, Código Florestal, trânsito, o
    - "Caminhonete é de carga, até 3.500 quilos. Camioneta é mista: passageiros e carga no mesmo compartimento."
    - _tela:_ "caminhoNETE = carga · camioNETA = misto".
 4. **engates**
-   - "Reboque é puxado. Semirreboque apoia parte do peso no veículo que puxa. Conjugado é a combinação de trator com implemento."
+   - "Reboque é puxado. Semirreboque apoia parte do peso no veículo que puxa. Conjugado é um veículo a motor puxando reboque ou máquina de obra ou agrícola."
    - _tela:_ três esquemas de engate.
 
 **Resumo:** "Micro-ônibus até 20" · "Caminhonete = carga · camioneta = misto".

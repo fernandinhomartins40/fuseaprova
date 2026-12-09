@@ -1,0 +1,298 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-1766",
+  "titulo": "Operação segura de máquinas pesadas",
+  "materia": "especificos",
+  "familia": "operacional",
+  "pronuncia": {},
+  "falas": {
+    "antes": [
+      "Antes de ligar: volta de inspeção na máquina, níveis, pneus ou esteiras, e o cinto de segurança em bom estado e ajustado. Se a máquina tombar, é o cinto que mantém o operador dentro da cabine protegida."
+    ],
+    "pessoas": [
+      "Na máquina só vai o operador, no assento. Levar gente na caçamba, na concha ou no estribo é proibido."
+    ],
+    "distancia": [
+      "Distância de outras máquinas e de pessoas é a que permite reagir, frear ou desviar com segurança, considerando velocidade, terreno e visibilidade. Não existe um metro mágico."
+    ],
+    "declive": [
+      "Em declive, o centro de gravidade manda: velocidade baixa, implemento perto do chão, sem manobra brusca, subindo e descendo em linha reta. Nunca em ponto morto."
+    ],
+    "sair": [
+      "Para sair do assento, mesmo por um minuto: parar, baixar o implemento no chão, freio de estacionamento, motor desligado e chave retirada."
+    ],
+    "fim": [
+      "No fim do dia, a máquina é limpa e os resíduos retirados. Lama acumulada esconde vazamentos e trincas."
+    ],
+    "fecho": [
+      "Resumindo: Cinto sempre. Ninguém na concha. Declive: implemento baixo e devagar. Saiu: implemento no chão, motor desligado.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "antes": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Antes de ligar"
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Volta de inspeção",
+              "em": "volta de inspeção"
+            },
+            {
+              "titulo": "Níveis",
+              "em": "níveis"
+            },
+            {
+              "titulo": "Pneus ou esteiras",
+              "em": "pneus"
+            },
+            {
+              "titulo": "Cinto ajustado",
+              "em": "cinto de segurança"
+            }
+          ]
+        },
+        {
+          "tipo": "frase",
+          "texto": "Tombou? O *cinto* segura na cabine",
+          "em": "Se a máquina tombar",
+          "tamanho": 48
+        },
+        {
+          "tipo": "chip",
+          "texto": "Dentro da cabine protegida",
+          "em": "dentro da cabine",
+          "tamanho": 36,
+          "fundo": "verde"
+        }
+      ]
+    },
+    "pessoas": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Quem vai na máquina"
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Pode",
+            "Proibido"
+          ],
+          "cores": [
+            "#15803D",
+            "#DC2626"
+          ],
+          "em": "Na máquina",
+          "tamanho": 44,
+          "itens": [
+            {
+              "a": "Operador, no assento",
+              "b": "",
+              "em": "só vai o operador"
+            },
+            {
+              "a": "",
+              "b": "Caçamba",
+              "em": "caçamba"
+            },
+            {
+              "a": "",
+              "b": "Concha",
+              "em": "concha"
+            },
+            {
+              "a": "",
+              "b": "Estribo",
+              "em": "estribo"
+            }
+          ]
+        }
+      ]
+    },
+    "distancia": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Distância segura"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 3,
+          "fonteTitulo": 36,
+          "itens": [
+            {
+              "titulo": "Reagir",
+              "em": "reagir"
+            },
+            {
+              "titulo": "Frear",
+              "em": "frear"
+            },
+            {
+              "titulo": "Desviar",
+              "em": "desviar"
+            }
+          ]
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 3,
+          "fonteTitulo": 32,
+          "itens": [
+            {
+              "titulo": "Velocidade",
+              "em": "velocidade"
+            },
+            {
+              "titulo": "Terreno",
+              "em": "terreno"
+            },
+            {
+              "titulo": "Visibilidade",
+              "em": "visibilidade"
+            }
+          ]
+        },
+        {
+          "tipo": "frase",
+          "texto": "Não existe ~metro mágico~",
+          "em": "Não existe"
+        }
+      ]
+    },
+    "declive": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Em declive"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "O *centro de gravidade* manda",
+          "em": "centro de gravidade",
+          "tamanho": 60
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Velocidade baixa",
+              "em": "velocidade baixa"
+            },
+            {
+              "titulo": "Implemento perto do chão",
+              "em": "implemento"
+            },
+            {
+              "titulo": "Sem manobra brusca",
+              "em": "sem manobra"
+            },
+            {
+              "titulo": "Em linha reta",
+              "em": "linha reta"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Nunca em ponto morto",
+          "fundo": "coral",
+          "em": "Nunca",
+          "tamanho": 38
+        }
+      ]
+    },
+    "sair": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Para sair do assento"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Mesmo por 1 minuto",
+          "icone": "icone-calendario",
+          "em": "mesmo por um minuto",
+          "tamanho": 36
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Parar",
+              "em": "parar"
+            },
+            {
+              "titulo": "Implemento no chão",
+              "em": "baixar"
+            },
+            {
+              "titulo": "Freio de estacionamento",
+              "em": "freio"
+            },
+            {
+              "titulo": "Motor desligado",
+              "em": "motor desligado"
+            },
+            {
+              "titulo": "Chave retirada",
+              "em": "chave"
+            }
+          ]
+        }
+      ]
+    },
+    "fim": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Fim do dia"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 40,
+          "itens": [
+            {
+              "titulo": "Máquina limpa",
+              "em": "limpa"
+            },
+            {
+              "titulo": "Resíduos fora",
+              "em": "resíduos"
+            }
+          ]
+        },
+        {
+          "tipo": "frase",
+          "texto": "Lama esconde *vazamentos e trincas*",
+          "em": "Lama"
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Cinto sempre",
+        "Ninguém na concha",
+        "Declive: implemento baixo e devagar",
+        "Saiu: implemento no chão, motor desligado"
+      ]
+    }
+  }
+}

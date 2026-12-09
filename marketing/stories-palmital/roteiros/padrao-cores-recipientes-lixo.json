@@ -1,0 +1,229 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-635",
+  "titulo": "As cores da coleta seletiva",
+  "materia": "especificos",
+  "familia": "operacional",
+  "pronuncia": {},
+  "falas": {
+    "regra": [
+      "As cores das lixeiras seguem um padrão nacional, de uma resolução do Conama. Assim, qualquer pessoa sabe onde jogar cada coisa."
+    ],
+    "quatro-classicas": [
+      "As quatro mais famosas: azul, papel e papelão. Vermelho, plástico. Verde, vidro. Amarelo, metal."
+    ],
+    "outras": [
+      "E as outras: marrom, orgânico, como resto de comida. Preto, madeira. Laranja, resíduos perigosos, como pilhas e baterias.",
+      "Branco, lixo de serviço de saúde. Roxo, radioativo. Cinza, o que não é reciclável ou está contaminado."
+    ],
+    "macete": [
+      "Um macete: vidro e verde começam com V. As outras três, repita em par: azul e papel, vermelho e plástico, amarelo e metal."
+    ],
+    "depois": [
+      "Coleta seletiva não termina na lixeira: o material separado vai para triagem e reciclagem, e não para o mesmo destino do lixo comum."
+    ],
+    "fecho": [
+      "Resumindo: Azul papel · vermelho plástico. Verde vidro · amarelo metal. Marrom orgânico.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "regra": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Coleta seletiva"
+        },
+        {
+          "tipo": "lei",
+          "fonte": "Resolução Conama 275/2001",
+          "texto": "Um código de *cores* para todo o país",
+          "em": "padrão nacional"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Qualquer pessoa entende",
+          "fundo": "verde",
+          "em": "qualquer pessoa",
+          "tamanho": 38
+        }
+      ]
+    },
+    "quatro-classicas": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "As quatro clássicas"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "Papel",
+              "texto": "azul",
+              "cor": "#1D6FE0",
+              "em": "azul"
+            },
+            {
+              "titulo": "Plástico",
+              "texto": "vermelho",
+              "cor": "#DC2626",
+              "em": "Vermelho"
+            },
+            {
+              "titulo": "Vidro",
+              "texto": "verde",
+              "cor": "#15803D",
+              "em": "Verde"
+            },
+            {
+              "titulo": "Metal",
+              "texto": "amarelo",
+              "cor": "#FFC233",
+              "em": "Amarelo"
+            }
+          ]
+        }
+      ]
+    },
+    "outras": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "E as outras seis"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 36,
+          "itens": [
+            {
+              "titulo": "Orgânico",
+              "texto": "marrom",
+              "cor": "#7C4A1E",
+              "em": "marrom"
+            },
+            {
+              "titulo": "Madeira",
+              "texto": "preto",
+              "cor": "#111111",
+              "em": "Preto"
+            },
+            {
+              "titulo": "Perigosos",
+              "texto": "laranja",
+              "cor": "#F97316",
+              "em": "Laranja"
+            },
+            {
+              "titulo": "Saúde",
+              "texto": "branco",
+              "cor": "#CBD5E1",
+              "fala": 1,
+              "em": "Branco"
+            },
+            {
+              "titulo": "Radioativo",
+              "texto": "roxo",
+              "cor": "#7C3AED",
+              "fala": 1,
+              "em": "Roxo"
+            },
+            {
+              "titulo": "Não reciclável",
+              "texto": "cinza",
+              "cor": "#6B7280",
+              "fala": 1,
+              "em": "Cinza"
+            }
+          ]
+        }
+      ]
+    },
+    "macete": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Macete"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "*Vidro* e *verde*: / começam com V",
+          "em": "vidro e verde",
+          "tamanho": 64
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 40,
+          "itens": [
+            {
+              "titulo": "Azul · papel",
+              "cor": "#1D6FE0",
+              "em": "azul e papel"
+            },
+            {
+              "titulo": "Vermelho · plástico",
+              "cor": "#DC2626",
+              "em": "vermelho e plástico"
+            },
+            {
+              "titulo": "Amarelo · metal",
+              "cor": "#FFC233",
+              "em": "amarelo e metal"
+            }
+          ]
+        }
+      ]
+    },
+    "depois": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Depois da lixeira"
+        },
+        {
+          "tipo": "passos",
+          "itens": [
+            {
+              "titulo": "Lixeira",
+              "em": "na lixeira"
+            },
+            {
+              "titulo": "Triagem",
+              "em": "triagem"
+            },
+            {
+              "titulo": "Reciclagem",
+              "em": "reciclagem"
+            }
+          ]
+        },
+        {
+          "tipo": "frase",
+          "texto": "~Mesmo destino do lixo comum~",
+          "em": "e não para",
+          "tamanho": 48
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Azul papel · vermelho plástico",
+        "Verde vidro · amarelo metal",
+        "Marrom orgânico"
+      ]
+    }
+  }
+}

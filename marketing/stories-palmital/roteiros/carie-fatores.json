@@ -1,0 +1,186 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-095",
+  "titulo": "Cárie: uma doença de vários fatores",
+  "materia": "especificos",
+  "familia": "saude",
+  "pronuncia": {},
+  "falas": {
+    "multifatorial": [
+      "A cárie é uma doença multifatorial, que depende do açúcar e do biofilme."
+    ],
+    "primarios": [
+      "Os fatores primários são três: o hospedeiro, o dente suscetível; a microbiota do biofilme; e a dieta com açúcar. Tudo isso ao longo do tempo."
+    ],
+    "moduladores": [
+      "Renda, escolaridade, saliva e acesso ao flúor são moduladores: mudam o risco, mas não são a causa direta."
+    ],
+    "ativa-inativa": [
+      "A lesão ativa é branca, opaca e rugosa. A inativa é brilhante e lisa. A cárie pode parar: depende do equilíbrio."
+    ],
+    "fecho": [
+      "Resumindo: Primários: dente, biofilme, açúcar e tempo. O resto modula o risco.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "multifatorial": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Cárie"
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Doença / *multifatorial*",
+          "em": "multifatorial",
+          "tamanho": 80
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "Açúcar",
+              "em": "açúcar"
+            },
+            {
+              "titulo": "Biofilme",
+              "em": "biofilme"
+            }
+          ]
+        }
+      ]
+    },
+    "primarios": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Fatores primários"
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 42,
+          "itens": [
+            {
+              "titulo": "Hospedeiro",
+              "texto": "o dente suscetível",
+              "em": "hospedeiro"
+            },
+            {
+              "titulo": "Microbiota",
+              "texto": "o biofilme",
+              "em": "microbiota"
+            },
+            {
+              "titulo": "Dieta",
+              "texto": "com açúcar",
+              "em": "dieta"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "+ tempo",
+          "icone": "icone-calendario",
+          "em": "ao longo do tempo",
+          "tamanho": 44
+        }
+      ]
+    },
+    "moduladores": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Moduladores"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 38,
+          "itens": [
+            {
+              "titulo": "Renda",
+              "em": "Renda"
+            },
+            {
+              "titulo": "Escolaridade",
+              "em": "escolaridade"
+            },
+            {
+              "titulo": "Saliva",
+              "em": "saliva"
+            },
+            {
+              "titulo": "Acesso ao flúor",
+              "em": "flúor"
+            }
+          ]
+        },
+        {
+          "tipo": "frase",
+          "texto": "Mudam o *risco*, mas não são ~a causa direta~",
+          "em": "mudam o risco",
+          "tamanho": 48
+        }
+      ]
+    },
+    "ativa-inativa": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Ativa × inativa"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 42,
+          "itens": [
+            {
+              "titulo": "Ativa",
+              "texto": "branca, opaca, rugosa",
+              "cor": "#F0484D",
+              "em": "ativa"
+            },
+            {
+              "titulo": "Inativa",
+              "texto": "brilhante e lisa",
+              "cor": "#15803D",
+              "em": "inativa"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "A cárie pode parar",
+          "fundo": "verde",
+          "em": "pode parar",
+          "tamanho": 40
+        },
+        {
+          "tipo": "palavras",
+          "texto": "Depende do / *equilíbrio*",
+          "em": "equilíbrio",
+          "tamanho": 70
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Primários: dente, biofilme, açúcar e tempo",
+        "O resto modula o risco"
+      ]
+    }
+  }
+}

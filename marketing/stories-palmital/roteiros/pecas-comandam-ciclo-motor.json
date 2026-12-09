@@ -1,0 +1,231 @@
+{
+  "voz": "NQmLEqxcRTkWYIYZSYod",
+  "nomeVoz": "Matheus",
+  "semente": 29,
+  "ajustes": {
+    "stability": 0.4,
+    "similarity_boost": 0.78,
+    "style": 0.6,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "va": "VA-1703",
+  "titulo": "Peças que comandam o ciclo do motor",
+  "materia": "especificos",
+  "familia": "operacional",
+  "pronuncia": {
+    "EGR": "é gê érre"
+  },
+  "falas": {
+    "fixas-moveis": [
+      "O motor tem partes que ficam paradas e partes que se mexem. Paradas: o bloco, os cilindros e o cabeçote, que fecha o cilindro por cima.",
+      "Móveis: o pistão sobe e desce, a biela liga o pistão ao virabrequim, e o virabrequim gira."
+    ],
+    "virabrequim": [
+      "O virabrequim, também chamado de árvore de manivelas, transforma o sobe e desce do pistão em giro. As bronzinas são as capas que diminuem o atrito nos apoios."
+    ],
+    "comando": [
+      "O comando de válvulas decide quando cada válvula de admissão e de escape abre e fecha, e por quanto tempo."
+    ],
+    "sincronismo": [
+      "E quem combina o virabrequim com o comando é a correia dentada, ou a corrente de sincronismo. Se ela pula um dente, as válvulas abrem fora de hora; se arrebenta, o pistão pode bater nelas."
+    ],
+    "egr": [
+      "No diesel, a válvula EGR devolve parte do gás do escapamento para a admissão. A queima fica mais fria e sai menos poluente."
+    ],
+    "fecho": [
+      "Resumindo: Fixas: bloco, cilindro, cabeçote. Biela liga pistão ao virabrequim. Comando abre as válvulas. Correia dentada sincroniza.",
+      "Agora volta pra questão!"
+    ]
+  },
+  "cenas": {
+    "fixas-moveis": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Peças do motor"
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Fixas",
+            "Móveis"
+          ],
+          "em": "partes que ficam paradas",
+          "tamanho": 40,
+          "itens": [
+            {
+              "a": "Bloco",
+              "b": "",
+              "em": "o bloco"
+            },
+            {
+              "a": "Cilindros",
+              "b": "",
+              "em": "cilindros"
+            },
+            {
+              "a": "Cabeçote",
+              "b": "",
+              "em": "cabeçote"
+            },
+            {
+              "a": "",
+              "b": "Pistão",
+              "fala": 1,
+              "em": "pistão"
+            },
+            {
+              "a": "",
+              "b": "Biela",
+              "fala": 1,
+              "em": "biela"
+            },
+            {
+              "a": "",
+              "b": "Virabrequim",
+              "fala": 1,
+              "em": "virabrequim gira"
+            }
+          ]
+        }
+      ]
+    },
+    "virabrequim": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Virabrequim"
+        },
+        {
+          "tipo": "chip",
+          "texto": "Árvore de manivelas",
+          "em": "árvore de manivelas",
+          "tamanho": 38
+        },
+        {
+          "tipo": "conta",
+          "texto": "sobe e desce → giro",
+          "em": "transforma",
+          "destaque": true,
+          "tamanho": 60
+        },
+        {
+          "tipo": "cartoes",
+          "fonteTitulo": 44,
+          "itens": [
+            {
+              "titulo": "Bronzinas",
+              "texto": "capas que diminuem o atrito",
+              "em": "bronzinas"
+            }
+          ]
+        }
+      ]
+    },
+    "comando": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Comando de válvulas"
+        },
+        {
+          "tipo": "cartoes",
+          "colunas": 2,
+          "fonteTitulo": 42,
+          "itens": [
+            {
+              "titulo": "Admissão",
+              "em": "admissão"
+            },
+            {
+              "titulo": "Escape",
+              "em": "escape"
+            }
+          ]
+        },
+        {
+          "tipo": "chip",
+          "texto": "Quando abre e fecha",
+          "em": "abre e fecha",
+          "tamanho": 38
+        },
+        {
+          "tipo": "chip",
+          "texto": "E por quanto tempo",
+          "fundo": "verde",
+          "em": "por quanto tempo",
+          "tamanho": 38
+        }
+      ]
+    },
+    "sincronismo": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Sincronismo"
+        },
+        {
+          "tipo": "conta",
+          "texto": "virabrequim ⇄ comando",
+          "em": "quem combina",
+          "tamanho": 54
+        },
+        {
+          "tipo": "palavras",
+          "texto": "*Correia dentada* / ou corrente",
+          "em": "correia dentada",
+          "tamanho": 64
+        },
+        {
+          "tipo": "frase",
+          "texto": "Pulou um dente: válvula *fora de hora*",
+          "em": "pula um dente",
+          "tamanho": 46
+        },
+        {
+          "tipo": "frase",
+          "texto": "Arrebentou: o pistão ~bate~ na válvula",
+          "em": "se arrebenta",
+          "tamanho": 46
+        }
+      ]
+    },
+    "egr": {
+      "blocos": [
+        {
+          "tipo": "rotulo",
+          "texto": "Válvula EGR · diesel"
+        },
+        {
+          "tipo": "conta",
+          "texto": "escape → admissão",
+          "em": "devolve",
+          "tamanho": 60
+        },
+        {
+          "tipo": "chip",
+          "texto": "Queima mais fria",
+          "em": "mais fria",
+          "tamanho": 40
+        },
+        {
+          "tipo": "chip",
+          "texto": "Menos poluente",
+          "fundo": "verde",
+          "em": "menos poluente",
+          "tamanho": 40
+        }
+      ]
+    },
+    "fecho": {
+      "tipo": "resumo",
+      "linhas": [
+        "Fixas: bloco, cilindro, cabeçote",
+        "Biela liga pistão ao virabrequim",
+        "Comando abre as válvulas",
+        "Correia dentada sincroniza"
+      ]
+    }
+  }
+}

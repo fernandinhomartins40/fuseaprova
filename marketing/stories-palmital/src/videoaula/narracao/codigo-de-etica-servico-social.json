@@ -1,0 +1,69 @@
+{
+  "principios": [
+    {
+      "arquivo": "audio/codigo-de-etica-servico-social/voz-principios-1.wav",
+      "segundos": 11.62,
+      "texto": "O Código de Ética de 1993 tem a liberdade como valor ético central, a defesa intransigente dos direitos humanos e a recusa do arbítrio e do autoritarismo.",
+      "marcas": {
+        "defesa intransigente": 6.2,
+        "liberdade": 3.5,
+        "recusa": 9.12
+      }
+    }
+  ],
+  "mais": [
+    {
+      "arquivo": "audio/codigo-de-etica-servico-social/voz-mais-1.wav",
+      "segundos": 9.342,
+      "texto": "Também ampliação da cidadania, defesa da democracia, equidade e justiça social, eliminação do preconceito e pluralismo.",
+      "marcas": {
+        "cidadania": 1.24,
+        "democracia": 2.9,
+        "eliminação": 6.66,
+        "equidade": 4.04,
+        "pluralismo": 8.6
+      }
+    }
+  ],
+  "sigilo": [
+    {
+      "arquivo": "audio/codigo-de-etica-servico-social/voz-sigilo-1.wav",
+      "segundos": 8.84,
+      "texto": "O sigilo profissional é central: o atendimento precisa de local com privacidade, e o material técnico é reservado ao Serviço Social.",
+      "marcas": {
+        "material técnico": 5.8,
+        "precisa de local": 3.32,
+        "sigilo profissional": 0.18
+      }
+    }
+  ],
+  "autodeclaracao": [
+    {
+      "arquivo": "audio/codigo-de-etica-servico-social/voz-autodeclaracao-1.wav",
+      "segundos": 8.555,
+      "texto": "Na coleta de raça e cor, vale a autodeclaração: quem diz é a própria pessoa, e a pergunta é feita como qualquer outro dado.",
+      "marcas": {
+        "a pergunta": 5.98,
+        "autodeclaração": 2.14,
+        "quem diz": 3.74
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/codigo-de-etica-servico-social/voz-fecho-1.wav",
+      "segundos": 8.867,
+      "texto": "Resumindo: Liberdade é o valor central. Sigilo e local privativo. Raça/cor: autodeclaração.",
+      "marcas": {
+        "Liberdade é o valor central": 1.22,
+        "Raça/cor: autodeclaração": 6.42,
+        "Sigilo e local privativo": 3.86
+      }
+    },
+    {
+      "arquivo": "audio/codigo-de-etica-servico-social/voz-fecho-2.wav",
+      "segundos": 1.397,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

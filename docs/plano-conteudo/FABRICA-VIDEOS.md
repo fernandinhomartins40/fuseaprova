@@ -184,6 +184,10 @@ O modelo (`src/videoaula`) continua o mesmo para garantir a sincronia, mas a bib
 | Recurso | Entrou no lote | Arquivo |
 |---|---|---|
 | (base atual do modelo) | 1–4 | `src/videoaula/modelo.tsx` |
+| Família por área (`"familia"` no JSON de cenas: saude, operacional, gestao, social, educacao): fundo e acento próprios | 23 | `modelo.tsx` (`FAMILIA`) |
+| Tabela A × B que se monta (`tabela`): cabeçalho com pulo e cada linha revelada por máscara na sua palavra | 23 | `modelo.tsx` |
+| Cartão de lei (`lei`): referência como etiqueta, texto revelado por máscara e brilho no trecho que cai | 23 | `modelo.tsx` |
+| Faixa de cor no cartão (`"cor"` no item de `cartoes`): mapa de riscos, lixeiras | 23 | `modelo.tsx` |
 
 ## Limites reais
 

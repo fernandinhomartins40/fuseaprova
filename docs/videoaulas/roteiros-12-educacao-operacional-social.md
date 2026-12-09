@@ -31,7 +31,7 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) de
    - "Pergunta-relâmpago: luva furada vira problema de quem? De quem está usando, que precisa avisar e trocar."
    - _tela:_ **pergunta-relâmpago** com luva furada e cronômetro.
 
-**Resumo:** "5 riscos: físico, químico, biológico, ergonômico e de acidente" · "Ato inseguro × condição insegura" · "EPI de graça, com CA, e o trabalhador avisa".
+**Resumo:** "5 riscos no trabalho" · "Físico, químico, biológico" · "Ergonômico e de acidente" · "Ato inseguro × condição insegura" · "EPI de graça, com CA, e o trabalhador avisa".
 
 > 🎯 Questões-alvo: 819eef07-f15b-5fe7-be20-1be6f45415f1, 483e4198-6908-518c-a8bd-f4ad82916683, 4c240f8c-64c8-59a8-867c-f55da8b50cbf, 61c18479-28e6-57df-9865-f6fb1b3d569d, 73a99b78-f9b2-5225-807a-04a07f0b40c7
 > ⚖️ NR-6 (Portaria MTP 2.175/2022), itens 6.5 e 6.6; CLT, arts. 158 (recusa injustificada ao EPI é ato faltoso) e 166 (EPI gratuito); NR-5 (mapa de riscos). Fonte: gov.br/trabalho-e-emprego, normas regulamentadoras vigentes; planalto.gov.br (CLT).
@@ -276,7 +276,7 @@ Itens `sem-roteiro` de [fila-videos.json](../plano-conteudo/fila-videos.json) de
    - "Pergunta-relâmpago: andaime a dois metros e meio do chão. Qual NR? A de altura, a 35."
    - _tela:_ **pergunta-relâmpago** com andaime e régua marcando 2 m.
 
-**Resumo:** "NRs: públicas e privadas com CLT" · "1, 5, 6, 10, 12, 17, 35" · "EPI é a última barreira".
+**Resumo:** "NRs: públicas e privadas com CLT" · "1, 5, 6 e 10" · "12, 17 e 35" · "EPI é a última barreira".
 
 > 🎯 Questões-alvo: 00d08a36-95b5-5f6f-bff6-859922454af0, 3d39c66b-6bc8-5e0b-8fdf-7b227aa5d74c, 15d85310-66e7-5a60-b6c2-40629e660a49, 06fb3a78-5fc9-57c5-afdb-e3c95b1f9533, 0f04e01d-68db-567e-8856-d003b944bcb4
 > ⚖️ NR-1 (campo de aplicação; gerenciamento de riscos e ordem das medidas de prevenção); NR-35 (trabalho acima de 2 m com risco de queda). Fonte: gov.br/trabalho-e-emprego, normas regulamentadoras vigentes.

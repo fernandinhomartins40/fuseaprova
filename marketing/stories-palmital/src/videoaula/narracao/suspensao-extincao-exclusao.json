@@ -1,0 +1,82 @@
+{
+  "tres-grupos": [
+    {
+      "arquivo": "audio/suspensao-extincao-exclusao/voz-tres-grupos-1.wav",
+      "segundos": 7.802,
+      "texto": "O CTN separa três grupos: o que suspende a cobrança, o que extingue o crédito e o que exclui.",
+      "marcas": {
+        "exclui": 6.56,
+        "extingue": 4.94,
+        "suspende": 3.34,
+        "três grupos": 1.82
+      }
+    }
+  ],
+  "suspensao": [
+    {
+      "arquivo": "audio/suspensao-extincao-exclusao/voz-suspensao-1.wav",
+      "segundos": 8.003,
+      "texto": "Suspendem: moratória, depósito do valor integral, recurso administrativo, liminar e parcelamento.",
+      "marcas": {
+        "depósito": 2.12,
+        "liminar": 6.1,
+        "moratória": 1.1,
+        "parcelamento": 7.06,
+        "recurso": 4.08
+      }
+    },
+    {
+      "arquivo": "audio/suspensao-extincao-exclusao/voz-suspensao-2.wav",
+      "segundos": 3.277,
+      "texto": "Macete: MO-DE-RE-LI-PA.",
+      "marcas": {
+        "Macete": 0.08
+      }
+    }
+  ],
+  "extincao": [
+    {
+      "arquivo": "audio/suspensao-extincao-exclusao/voz-extincao-1.wav",
+      "segundos": 8.62,
+      "texto": "Extinguem: pagamento, compensação, transação, remissão, prescrição e decadência, entre outros.",
+      "marcas": {
+        "compensação": 2.38,
+        "decadência": 6.78,
+        "entre outros": 7.7,
+        "pagamento": 1.26,
+        "prescrição": 5.88,
+        "remissão": 4.8,
+        "transação": 3.62
+      }
+    }
+  ],
+  "exclusao": [
+    {
+      "arquivo": "audio/suspensao-extincao-exclusao/voz-exclusao-1.wav",
+      "segundos": 3.263,
+      "texto": "Excluem só duas: isenção e anistia.",
+      "marcas": {
+        "anistia": 2.32,
+        "isenção": 1.5,
+        "só duas": 0.62
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/suspensao-extincao-exclusao/voz-fecho-1.wav",
+      "segundos": 7.376,
+      "texto": "Resumindo: Suspensão é pausa. Extinção é fim. Exclusão: isenção e anistia.",
+      "marcas": {
+        "Exclusão: isenção e anistia": 4.92,
+        "Extinção é fim": 3.32,
+        "Suspensão é pausa": 1.1
+      }
+    },
+    {
+      "arquivo": "audio/suspensao-extincao-exclusao/voz-fecho-2.wav",
+      "segundos": 1.335,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}

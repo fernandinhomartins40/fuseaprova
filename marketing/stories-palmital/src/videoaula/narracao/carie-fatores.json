@@ -1,0 +1,70 @@
+{
+  "multifatorial": [
+    {
+      "arquivo": "audio/carie-fatores/voz-multifatorial-1.wav",
+      "segundos": 5.166,
+      "texto": "A cárie é uma doença multifatorial, que depende do açúcar e do biofilme.",
+      "marcas": {
+        "açúcar": 3.48,
+        "biofilme": 4.42,
+        "multifatorial": 1.56
+      }
+    }
+  ],
+  "primarios": [
+    {
+      "arquivo": "audio/carie-fatores/voz-primarios-1.wav",
+      "segundos": 11.5,
+      "texto": "Os fatores primários são três: o hospedeiro, o dente suscetível; a microbiota do biofilme; e a dieta com açúcar. Tudo isso ao longo do tempo.",
+      "marcas": {
+        "ao longo do tempo": 10.44,
+        "dieta": 7.72,
+        "hospedeiro": 2.58,
+        "microbiota": 5.36
+      }
+    }
+  ],
+  "moduladores": [
+    {
+      "arquivo": "audio/carie-fatores/voz-moduladores-1.wav",
+      "segundos": 8.616,
+      "texto": "Renda, escolaridade, saliva e acesso ao flúor são moduladores: mudam o risco, mas não são a causa direta.",
+      "marcas": {
+        "Renda": 0.08,
+        "escolaridade": 1.02,
+        "flúor": 3.88,
+        "mudam o risco": 6.0,
+        "saliva": 2.34
+      }
+    }
+  ],
+  "ativa-inativa": [
+    {
+      "arquivo": "audio/carie-fatores/voz-ativa-inativa-1.wav",
+      "segundos": 9.336,
+      "texto": "A lesão ativa é branca, opaca e rugosa. A inativa é brilhante e lisa. A cárie pode parar: depende do equilíbrio.",
+      "marcas": {
+        "ativa": 0.5,
+        "equilíbrio": 8.7,
+        "inativa": 3.82,
+        "pode parar": 6.94
+      }
+    }
+  ],
+  "fecho": [
+    {
+      "arquivo": "audio/carie-fatores/voz-fecho-1.wav",
+      "segundos": 7.394,
+      "texto": "Resumindo: Primários: dente, biofilme, açúcar e tempo. O resto modula o risco.",
+      "marcas": {
+        "O resto modula o risco": 5.72,
+        "Primários: dente, biofilme, açúcar e tempo": 1.22
+      }
+    },
+    {
+      "arquivo": "audio/carie-fatores/voz-fecho-2.wav",
+      "segundos": 1.264,
+      "texto": "Agora volta pra questão!"
+    }
+  ]
+}
