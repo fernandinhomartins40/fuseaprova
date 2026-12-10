@@ -117,8 +117,8 @@ const Gancho: React.FC<PropsCena> = ({ falas }) => {
   return (
     <FundoMarca a={AMB.petroleo}>
       <Folhinha em={a.ini + 4} pousa={sete} />
-      <Titulo texto="Atenção, / *Palmital!*" em={a.ini} sai={insc - 10} tamanho={124} />
-      <Titulo texto="Inscrições / *até 27/12.*" em={insc} sai={quem - 10} />
+      <Titulo texto="Atenção, / *Palmital!*" em={a.ini - 8} sai={insc - 4} tamanho={124} />
+      <Titulo texto="Inscrições até 27/12 / pro concurso da / *Prefeitura de Palmital.*" tamanho={86} em={insc} sai={quem - 10} />
       <Titulo texto="Quem começa antes / *sai na frente.*" em={quem} tamanho={98} />
       <Obj nome="icone_relogio" x={175} y={1640} tamanho={170} em={quem} de="gira" />
       <Efeito nome="whoosh" em={sete - 22} volume={0.22} />
@@ -168,8 +168,8 @@ const Meio: React.FC<PropsCena> = ({ falas }) => {
   const com = quando(a, 'com');
   return (
     <FundoMarca a={AMB.noite}>
-      <Titulo texto="Sozinho, / *cansa.*" em={a.ini} sai={com - 10} faixa="#5B6B78" tamanho={124} />
-      <Titulo texto="Com caminho, / *fica leve.*" em={com} />
+      <Titulo texto="Estudar sozinho / pro concurso da / *Prefeitura de Palmital?*" em={a.ini} sai={com - 10} faixa="#5B6B78" tamanho={86} />
+      <Titulo texto="O que cai no concurso da / *Prefeitura de Palmital.*" tamanho={86} em={com} />
       <Arruma
         arruma={com + 4}
         itens={[
@@ -191,12 +191,13 @@ const App: React.FC<PropsCena> = ({ falas }) => {
   const revisa = quando(a, 'revisa');
   return (
     <FundoMarca a={AMB.turquesa}>
-      <Titulo texto="Treine / *até a prova.*" em={a.ini} />
+      <Titulo texto="Treine pro concurso da / *Prefeitura de Palmital.*" tamanho={86} em={a.ini} />
       <Celular modelo="cel-direita" x={330} y={1210} largura={430} em={a.ini - 8} de="esquerda" telas={[{ em: 0, src: 'telas/real-simulado.png', toque: [195, 600] }, { em: revisa, src: 'telas/real-revisao.png' }]} />
-      <Obj nome="icone_simulados" x={800} y={870} tamanho={220} em={quando(a, 'simulados')} de="baixo" />
-      <Obj nome="icone_revisao" x={800} y={1300} tamanho={220} em={revisa} de="gira" giro={(useCurrentFrame() - revisa) * 1.5} />
-      <Etiqueta icone="icone_acerto" texto="Formato da prova" em={quando(a, 'formato')} x={600} y={1010} largura={400} />
-      <Etiqueta icone="icone_acerto" texto="Revisão dos erros" em={quando(a, 'errou')} x={600} y={1440} largura={400} />
+      <Obj nome="icone_simulados" x={800} y={860} tamanho={200} em={quando(a, 'simulados')} de="baixo" />
+      <Obj nome="icone_revisao" x={800} y={1380} tamanho={200} em={revisa} de="gira" giro={(useCurrentFrame() - revisa) * 1.5} />
+      <Etiqueta icone="icone_acerto" texto="Formato da prova da banca FAU" letra={34} em={quando(a, 'formato')} x={590} y={990} largura={430} />
+      <Etiqueta icone="icone_localizacao" texto="Do concurso da Prefeitura de Palmital" letra={34} em={quando(a, 'banca')} x={590} y={1125} largura={430} />
+      <Etiqueta icone="icone_acerto" texto="Revisão dos erros" em={quando(a, 'errou')} letra={34} x={590} y={1510} largura={430} />
       <AvisoMarca />
     </FundoMarca>
   );
@@ -245,7 +246,7 @@ const Moeda: React.FC<{ em: number }> = ({ em }) => {
     <div style={{ position: 'absolute', left: 540 - D / 2, top: 820, width: D, height: D, perspective: 1600, transform: `scale(${0.4 + 0.6 * Math.min(1, m * 1.4)})` }}>
       <div style={{ position: 'absolute', left: 60, right: 60, bottom: -50, height: 60, borderRadius: '50%', background: 'rgba(0,0,0,0.4)', filter: 'blur(22px)' }} />
       <div style={{ position: 'absolute', inset: 0, borderRadius: '50%', transform: `rotateY(${ang}deg)`, background: 'radial-gradient(circle at 35% 30%, #FFF1B8 0%, #FFC233 35%, #D99A00 75%, #A86F00 100%)', boxShadow: 'inset 0 0 0 22px rgba(168,111,0,0.35), inset 0 0 0 30px rgba(255,241,184,0.5), 0 30px 60px rgba(0,0,0,0.35)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center' }}>
-        <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 30, letterSpacing: '0.14em', color: '#8A5A00' }}>ACESSO COMPLETO</div>
+        <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 28, letterSpacing: '0.08em', color: '#8A5A00' }}>CURSO PREPARATÓRIO</div>
         <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 150, lineHeight: 1, color: '#7A4A00', textShadow: '0 3px 0 rgba(255,241,184,0.7)' }}>R$ 197</div>
         <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 30, color: '#8A5A00' }}>até 21/12</div>
       </div>
@@ -261,7 +262,7 @@ const Oferta: React.FC<PropsCena> = ({ falas }) => {
   return (
     <FundoMarca a={AMB.brasa}>
       <Titulo texto="Experimente / *grátis.*" em={a.ini} sai={ate - 10} faixa={M.petroleo} />
-      <Titulo texto="Depois, o curso / *completo.*" em={ate} faixa={M.petroleo} tamanho={104} />
+      <Titulo texto="Curso pra você passar / no concurso da / *Prefeitura de Palmital.*" em={ate} faixa={M.petroleo} tamanho={86} />
       <Leque em={faca} ate={ate - 6} recolhe={ate - 4} />
       <Moeda em={ate + 6} />
       <Obj nome="elemento_faisca" x={290} y={870} tamanho={110} em={preco} />
@@ -279,7 +280,7 @@ const Fecho: React.FC<PropsCena> = ({ falas }) => {
   const bate = frame % 30 < 4 ? Math.sin(((frame % 30) / 4) * Math.PI) * 6 : 0; // relógio bate a cada segundo
   return (
     <FundoMarca a={AMB.petroleo}>
-      <Titulo texto="Não deixe / *pra depois.*" em={a.ini} tamanho={118} />
+      <Titulo texto="Estude pra passar / no concurso da / *Prefeitura de Palmital.*" em={a.ini} tamanho={86} />
       <Obj nome="icone_relogio" x={540} y={1060} tamanho={520} em={a.ini + 2} de="baixo" giro={bate} brilho="rgba(255,120,50,0.35)" />
       <BotaoSite em={quando(a, 'acesse')} y={1460} />
       {[0, 30, 60].map((d) => (

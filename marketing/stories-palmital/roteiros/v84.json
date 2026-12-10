@@ -18,26 +18,22 @@
   "dia": "parceria-douglas",
   "falas": {
     "gancho": [
-      "Quer estudar pro concurso da Prefeitura de Palmital, mas acha difícil? Olha como é simples no celular."
+      "Quer passar no concurso da Prefeitura de Palmital, mas acha difícil? Olha como é simples estudar no celular."
     ],
     "cargo": [
-      "Passo um: você escolhe o seu cargo. O app mostra só o que cai na sua prova."
+      "Passo um: você escolhe o seu cargo na Prefeitura de Palmital. O app mostra só o que cai na sua prova."
     ],
     "licao": [
-      "Passo dois: você estuda em lições curtas, de poucos minutos. No ônibus, na fila, no intervalo."
+      "Passo dois: você estuda pro concurso da Prefeitura de Palmital em lições curtas, de poucos minutos. No ônibus, na fila, no intervalo."
     ],
     "questao": [
-      "Passo três: você responde questões no estilo da banca FAU. Errou? O app explica na hora."
+      "Passo três: você responde questões no estilo da FAU, a banca que realiza o concurso da Prefeitura de Palmital. Errou? O app explica na hora."
     ],
     "oferta": [
-      "O Fuse Aprova é o curso preparatório do concurso de Palmital. Até vinte e um de dezembro, cento e noventa e sete reais, em até seis vezes."
+      "O Fuse Aprova é o curso preparatório pra você passar no concurso da Prefeitura de Palmital. Até vinte e um de dezembro, cento e noventa e sete reais, em até seis vezes."
     ],
     "fecho": [
-      "Comece hoje. Acesse: Fuse Aprova, ponto com, ponto bê érre."
+      "Comece hoje a estudar pra passar no concurso da Prefeitura de Palmital. Acesse: Fuse Aprova, ponto com, ponto bê érre."
     ]
-  },
-  "sementes": {
-    "fecho:1": 7171,
-    "oferta:1": 66
   }
 }

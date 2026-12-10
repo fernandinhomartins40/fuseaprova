@@ -169,15 +169,15 @@ export const Obj: React.FC<{ nome: Nome3D; x: number; y: number; tamanho: number
 };
 
 /** Etiqueta de vidro com objeto 3D e texto (substitui as pílulas chapadas). */
-export const Etiqueta: React.FC<{ icone: Nome3D; texto: string; em: number; x: number; y: number; largura?: number; claro?: boolean; de?: 'esquerda' | 'direita'; ativo?: boolean }> = ({ icone, texto, em, x, y, largura = 440, claro, de = 'direita', ativo = true }) => {
+export const Etiqueta: React.FC<{ icone: Nome3D; texto: string; em: number; x: number; y: number; largura?: number; claro?: boolean; de?: 'esquerda' | 'direita'; ativo?: boolean; letra?: number }> = ({ letra = 40, icone, texto, em, x, y, largura = 440, claro, de = 'direita', ativo = true }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const m = mola(frame, fps, em, { damping: 16, stiffness: 140 });
   if (frame < em - 1) return null;
   return (
-    <div style={{ position: 'absolute', left: x, top: y, width: largura, height: 112, display: 'flex', alignItems: 'center', gap: 18, padding: '0 26px 0 14px', boxSizing: 'border-box', borderRadius: 30, background: claro ? 'rgba(255,255,255,0.86)' : 'rgba(255,255,255,0.13)', border: `2px solid ${claro ? 'rgba(0,84,93,0.12)' : 'rgba(255,255,255,0.3)'}`, backdropFilter: 'blur(22px)', boxShadow: '0 24px 50px rgba(0,0,0,0.22), inset 0 1px 0 rgba(255,255,255,0.5)', opacity: Math.min(1, m * 1.6) * (ativo ? 1 : 0.45), transform: `translateX(${(1 - m) * (de === 'direita' ? 160 : -160)}px) scale(${0.85 + 0.15 * m})` }}>
+    <div style={{ position: 'absolute', left: x, top: y, width: largura, minHeight: 112, display: 'flex', alignItems: 'center', gap: 18, padding: '8px 26px 8px 14px', boxSizing: 'border-box', borderRadius: 30, background: claro ? 'rgba(255,255,255,0.86)' : 'rgba(255,255,255,0.13)', border: `2px solid ${claro ? 'rgba(0,84,93,0.12)' : 'rgba(255,255,255,0.3)'}`, backdropFilter: 'blur(22px)', boxShadow: '0 24px 50px rgba(0,0,0,0.22), inset 0 1px 0 rgba(255,255,255,0.5)', opacity: Math.min(1, m * 1.6) * (ativo ? 1 : 0.45), transform: `translateX(${(1 - m) * (de === 'direita' ? 160 : -160)}px) scale(${0.85 + 0.15 * m})` }}>
       <Img src={staticFile(`img/marca3d/${icone}.png`)} style={{ width: 92, height: 92, objectFit: 'contain', transform: `rotate(${(1 - m) * -30}deg) scale(${0.5 + 0.5 * m})`, filter: 'drop-shadow(0 8px 10px rgba(0,0,0,0.25))' }} />
-      <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 40, lineHeight: 1.05, color: claro ? M.petroleo : '#fff' }}>{texto}</div>
+      <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: letra, lineHeight: 1.05, color: claro ? M.petroleo : '#fff' }}>{texto}</div>
     </div>
   );
 };
