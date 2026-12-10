@@ -32,6 +32,9 @@ export const AMB = {
   brasa: { fundo: ['#5A1A06', '#C2410C', '#3A0F02'], luz: 'rgba(255,214,120,0.32)', vinheta: 'rgba(30,6,0,0.5)' },
   turquesa: { fundo: ['#00444B', '#008A92', '#002E33'], luz: 'rgba(255,214,140,0.28)', vinheta: 'rgba(0,16,18,0.5)' },
   marfim: { fundo: ['#FFFDF8', '#FAF8F2', '#EFE8DA'], luz: 'rgba(255,106,31,0.16)', vinheta: 'rgba(120,90,50,0.16)', claro: true },
+  // claros com cor da marca (v84): turquesa e laranja suaves, sem cair no branco
+  agua: { fundo: ['#E3F6F4', '#B9E6E2', '#7FCFC9'], luz: 'rgba(255,255,255,0.55)', vinheta: 'rgba(0,84,93,0.22)', claro: true },
+  pessego: { fundo: ['#FFF1E4', '#FFD9B8', '#FFB98A'], luz: 'rgba(255,255,255,0.55)', vinheta: 'rgba(168,56,11,0.18)', claro: true },
 } satisfies Record<string, Ambiente>;
 
 /** Fundo da marca: gradiente do app, luz que deriva, linhas de trilha bem sutis, vinheta e grão. */
@@ -68,7 +71,7 @@ export const Titulo: React.FC<{ texto: string; em: number; sai?: number; tamanho
 };
 
 /* Celular realista ------------------------------------------------------------------------------- */
-type InfoCel = { w: number; h: number; quad: number[][] };
+type InfoCel = { w: number; h: number; quad: number[][]; raio: number };
 export type Modelo = 'cel-frente' | 'cel-esquerda' | 'cel-direita';
 
 /** Celular recortado com as telas reais por baixo da moldura. `largura` em px do vídeo; (x, y) = centro. */
@@ -88,7 +91,7 @@ export const Celular: React.FC<{ modelo: Modelo; telas: ItemTela[]; x: number; y
     <div style={{ position: 'absolute', left: x - largura / 2, top: y - altura / 2, width: largura, height: altura, transform: `translate(${dx}px, ${dy + boia}px) rotate(${rot}deg) scale(${esc})`, opacity: de === 'zoom' ? Math.min(1, m * 2) : 1 }}>
       <div style={{ position: 'absolute', left: largura * 0.08, right: largura * 0.08, bottom: -altura * 0.04, height: altura * 0.06, borderRadius: '50%', background: sombra, filter: 'blur(26px)', transform: `scale(${1 - boia / 200})` }} />
       <div style={{ position: 'absolute', left: 0, top: 0, width: c.w, height: c.h, transform: `scale(${k})`, transformOrigin: '0 0' }}>
-        <TelaQuad quad={c.quad} telas={telas} acende={acende} />
+        <TelaQuad quad={c.quad} raio={c.raio} telas={telas} acende={acende} />
         <Img src={staticFile(`img/celular/${modelo}.png`)} style={{ position: 'absolute', left: 0, top: 0, width: c.w, height: c.h, filter: `drop-shadow(0 40px 60px ${sombra})` }} />
       </div>
     </div>
@@ -96,15 +99,16 @@ export const Celular: React.FC<{ modelo: Modelo; telas: ItemTela[]; x: number; y
 };
 
 /** Telas projetadas no quad (sem máscara: a moldura por cima recorta). */
-const TelaQuad: React.FC<{ quad: number[][]; telas: ItemTela[]; acende?: number }> = ({ quad, telas, acende }) => {
+const TelaQuad: React.FC<{ quad: number[][]; raio: number; telas: ItemTela[]; acende?: number }> = ({ quad, raio, telas, acende }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const cen = quad.reduce((s, p) => [s[0] + p[0] / 4, s[1] + p[1] / 4], [0, 0]);
-  const q = quad.map(([x, y]) => [cen[0] + (x - cen[0]) * 1.025, cen[1] + (y - cen[1]) * 1.02]); // passa por baixo da borda
+  // 1 px por baixo da moldura em cada lado; os cantos seguem o raio medido do furo da tela (scripts: celulares.json)
+  const q = quad.map(([x, y]) => [cen[0] + (x - cen[0]) * 1.006, cen[1] + (y - cen[1]) * 1.004]);
   const liga = acende === undefined ? 1 : interpolate(frame, [acende, acende + 10], [0, 1], CLAMP);
   const reflexo = ((frame % 240) / 240) * 1.6 - 0.3;
   return (
-    <div style={{ position: 'absolute', left: 0, top: 0, width: SW, height: SH, transformOrigin: '0 0', transform: homografia(SW, SH, q), background: '#05070a', overflow: 'hidden' }}>
+    <div style={{ position: 'absolute', left: 0, top: 0, width: SW, height: SH, transformOrigin: '0 0', transform: homografia(SW, SH, q), background: '#05070a', overflow: 'hidden', borderRadius: raio }}>
       <div style={{ position: 'absolute', inset: 0, opacity: liga }}>
         {telas.map((t, i) => {
           if (frame < t.em - 2 && i > 0) return null;

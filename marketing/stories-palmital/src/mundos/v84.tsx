@@ -43,7 +43,7 @@ const Barra: React.FC<{ passo: number; em: number }> = ({ passo, em }) => {
   const cheio = (passo - 1 + m) / 3;
   return (
     <div style={{ position: 'absolute', left: 140, top: 690, width: 800 }}>
-      <div style={{ position: 'relative', height: 34, borderRadius: 17, background: '#E4E0D6', boxShadow: 'inset 0 4px 0 rgba(0,0,0,0.08)' }}>
+      <div style={{ position: 'relative', height: 34, borderRadius: 17, background: 'rgba(255,255,255,0.7)', boxShadow: 'inset 0 4px 0 rgba(0,0,0,0.08)' }}>
         <div style={{ position: 'absolute', left: 0, top: 0, bottom: 0, width: `${cheio * 100}%`, borderRadius: 17, background: `linear-gradient(180deg, ${M.laranjaVivo}, ${M.laranja})`, boxShadow: '0 5px 0 #A8380B' }}>
           <div style={{ position: 'absolute', left: 16, right: 16, top: 6, height: 8, borderRadius: 4, background: 'rgba(255,255,255,0.4)' }} />
         </div>
@@ -65,18 +65,18 @@ const Gancho: React.FC<PropsCena> = ({ falas }) => {
   const acha = quando(a, 'acha');
   const olha = quando(a, 'olha');
   return (
-    <FundoMarca a={AMB.marfim}>
+    <FundoMarca a={AMB.agua}>
       <Titulo claro texto="Quer estudar pro / *concurso de Palmital?*" em={a.ini} sai={acha - 10} tamanho={98} />
       <Titulo claro texto="Acha / *difícil?*" em={acha} sai={olha - 10} tamanho={124} />
       <Titulo claro texto="É simples / *no celular.*" em={olha} />
-      <Celular modelo="cel-frente" x={540} y={1250} largura={470} em={a.ini - 4} acende={olha} sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, src: 'telas/real-inicio.png' }]} />
+      <Celular modelo="cel-frente" x={540} y={1200} largura={440} em={a.ini - 4} acende={olha} sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, src: 'telas/real-inicio.png' }]} />
       <Chuva
         em={olha + 4}
         itens={[
-          { nome: 'icone_livro_portugues', x: 170, y: 900, t: 220 },
-          { nome: 'icone_matematica', x: 905, y: 960, t: 200 },
-          { nome: 'icone_relogio', x: 150, y: 1420, t: 210 },
-          { nome: 'icone_simulados', x: 925, y: 1460, t: 200 },
+          { nome: 'icone_livro_portugues', x: 170, y: 920, t: 210 },
+          { nome: 'icone_matematica', x: 910, y: 920, t: 210 },
+          { nome: 'icone_relogio', x: 170, y: 1460, t: 210 },
+          { nome: 'icone_simulados', x: 910, y: 1460, t: 210 },
         ]}
       />
       <Efeito nome="ding" em={olha} volume={0.4} />
@@ -92,15 +92,15 @@ const Cargo: React.FC<PropsCena> = ({ falas }) => {
   // o alvo voa até a maleta e "crava"
   const v = interpolate(frame, [mostra - 2, mostra + 12], [0, 1], { ...CLAMP, easing: (x) => x * x });
   return (
-    <FundoMarca a={AMB.marfim}>
+    <FundoMarca a={AMB.pessego}>
       <Titulo claro texto="Escolha / *o seu cargo.*" em={a.ini} />
       <Barra passo={1} em={a.ini} />
-      <Celular modelo="cel-direita" x={370} y={1250} largura={470} em={a.ini - 6} de="esquerda" sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, src: 'telas/real-edital.png', toque: [195, 520] }, { em: mostra, src: 'telas/edital-perfil.png' }]} />
-      <Obj nome="icone_especificos_cargo" x={830} y={1250} tamanho={300} em={a.ini + 6} de="baixo" />
+      <Celular modelo="cel-direita" x={340} y={1210} largura={420} em={a.ini - 6} de="esquerda" sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, src: 'telas/real-edital.png', toque: [195, 520] }, { em: mostra, src: 'telas/edital-perfil.png' }]} />
+      <Obj nome="icone_especificos_cargo" x={790} y={1320} tamanho={300} em={a.ini + 6} de="baixo" />
       <div style={{ position: 'absolute', left: 0, top: 0, transform: `translate(${interpolate(v, [0, 1], [1100, 0])}px, ${interpolate(v, [0, 1], [-500, 0])}px)` }}>
-        <Obj nome="icone_alvo" x={830} y={980} tamanho={190} em={mostra - 4} flutua={0.3} />
+        <Obj nome="icone_alvo" x={790} y={1030} tamanho={190} em={mostra - 4} flutua={0.3} />
       </div>
-      <Etiqueta claro icone="icone_acerto" texto="Só o que cai na sua prova" em={quando(a, 'so')} x={130} y={1680} largura={820} />
+      <Etiqueta claro icone="icone_acerto" texto="Só o que cai na sua prova" em={quando(a, 'so')} x={130} y={1700} largura={820} />
       <Efeito nome="pop" em={mostra + 12} volume={0.45} />
       <AvisoMarca claro />
     </FundoMarca>
@@ -110,14 +110,14 @@ const Cargo: React.FC<PropsCena> = ({ falas }) => {
 const Licao: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   return (
-    <FundoMarca a={AMB.marfim}>
+    <FundoMarca a={AMB.agua}>
       <Titulo claro texto="Lições / *curtas.*" em={a.ini} tamanho={124} />
       <Barra passo={2} em={a.ini} />
-      <Celular modelo="cel-esquerda" x={720} y={1230} largura={460} em={a.ini - 6} de="direita" sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, src: 'telas/real-trilha.png', toque: [195, 380] }, { em: quando(a, 'minutos'), src: 'telas/06-Acerto.png' }]} />
-      <Obj nome="icone_relogio" x={250} y={880} tamanho={270} em={quando(a, 'minutos') - 6} de="gira" />
-      <Etiqueta claro icone="icone_localizacao" texto="No ônibus" em={quando(a, 'onibus')} x={40} y={1130} largura={410} de="esquerda" />
-      <Etiqueta claro icone="icone_perfil" texto="Na fila" em={quando(a, 'fila')} x={40} y={1262} largura={410} de="esquerda" />
-      <Etiqueta claro icone="icone_play" texto="No intervalo" em={quando(a, 'intervalo')} x={40} y={1394} largura={410} de="esquerda" />
+      <Celular modelo="cel-esquerda" x={740} y={1210} largura={420} em={a.ini - 6} de="direita" sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, src: 'telas/real-trilha.png', toque: [195, 380] }, { em: quando(a, 'minutos'), src: 'telas/06-Acerto.png' }]} />
+      <Obj nome="icone_relogio" x={270} y={910} tamanho={260} em={quando(a, 'minutos') - 6} de="gira" />
+      <Etiqueta claro icone="icone_localizacao" texto="No ônibus" em={quando(a, 'onibus')} x={70} y={1130} largura={400} de="esquerda" />
+      <Etiqueta claro icone="icone_perfil" texto="Na fila" em={quando(a, 'fila')} x={70} y={1262} largura={400} de="esquerda" />
+      <Etiqueta claro icone="icone_play" texto="No intervalo" em={quando(a, 'intervalo')} x={70} y={1394} largura={400} de="esquerda" />
       <AvisoMarca claro />
     </FundoMarca>
   );
@@ -128,13 +128,13 @@ const Questao: React.FC<PropsCena> = ({ falas }) => {
   const errou = quando(a, 'errou');
   const explica = quando(a, 'explica');
   return (
-    <FundoMarca a={AMB.marfim}>
+    <FundoMarca a={AMB.pessego}>
       <Titulo claro texto="Questões / *da banca FAU.*" em={a.ini} sai={errou - 10} />
       <Titulo claro texto="Errou? / *O app explica.*" em={errou} />
       <Barra passo={3} em={a.ini} />
-      <Celular modelo="cel-direita" x={370} y={1250} largura={470} em={a.ini - 6} de="esquerda" sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, src: 'telas/05-Pergunta.png', toque: [195, 560] }, { em: errou, src: 'telas/07-Erro.png' }]} />
-      <Obj nome="icone_erro" x={830} y={1150} tamanho={240} em={errou} de="gira" sai={explica - 4} />
-      <Obj nome="icone_dica" x={830} y={1150} tamanho={290} em={explica} brilho="rgba(255,190,60,0.55)" />
+      <Celular modelo="cel-direita" x={340} y={1210} largura={420} em={a.ini - 6} de="esquerda" sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, src: 'telas/05-Pergunta.png', toque: [195, 560] }, { em: errou, src: 'telas/07-Erro.png' }]} />
+      <Obj nome="icone_erro" x={790} y={1210} tamanho={240} em={errou} de="gira" sai={explica - 4} />
+      <Obj nome="icone_dica" x={790} y={1210} tamanho={290} em={explica} brilho="rgba(255,190,60,0.55)" />
       <Efeito nome="pop" em={errou} volume={0.4} />
       <Efeito nome="ding" em={explica} volume={0.4} />
       <AvisoMarca claro />
@@ -172,11 +172,11 @@ const Oferta: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   const preco = quando(a, 'cento');
   return (
-    <FundoMarca a={AMB.marfim}>
+    <FundoMarca a={AMB.agua}>
       <Titulo claro texto="O preparatório / *de Palmital.*" em={a.ini} />
-      <Celular modelo="cel-frente" x={540} y={1240} largura={500} em={a.ini - 6} de="zoom" sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, conteudo: <Compra preco={preco} parc={quando(a, 'seis')} /> }]} />
-      <Obj nome="icone_medalha" x={880} y={820} tamanho={220} em={preco} de="gira" />
-      <Obj nome="elemento_faisca" x={190} y={1500} tamanho={120} em={preco + 4} />
+      <Celular modelo="cel-frente" x={540} y={1230} largura={470} em={a.ini - 6} de="zoom" sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, conteudo: <Compra preco={preco} parc={quando(a, 'seis')} /> }]} />
+      <Obj nome="icone_medalha" x={800} y={800} tamanho={200} em={preco} de="gira" />
+      <Obj nome="elemento_faisca" x={280} y={1660} tamanho={110} em={preco + 4} />
       <Efeito nome="ding" em={preco} volume={0.45} />
       <AvisoMarca claro />
     </FundoMarca>
@@ -186,7 +186,7 @@ const Oferta: React.FC<PropsCena> = ({ falas }) => {
 const Fecho: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   return (
-    <FundoMarca a={AMB.marfim}>
+    <FundoMarca a={AMB.pessego}>
       <Titulo claro texto="Comece / *hoje.*" em={a.ini} tamanho={130} />
       <Obj nome="mascote_boas_vindas" x={540} y={1080} tamanho={580} em={a.ini + 2} de="baixo" brilho="rgba(255,150,70,0.25)" />
       <BotaoSite em={quando(a, 'acesse')} y={1460} />
