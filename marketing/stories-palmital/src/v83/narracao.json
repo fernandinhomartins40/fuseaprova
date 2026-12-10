@@ -156,12 +156,12 @@
   "app": [
     {
       "arquivo": "audio/v83/voz-app-1.wav",
-      "segundos": 8.997,
+      "segundos": 9.045,
       "texto": "No Fuse Aprova, você escolhe o seu cargo e o app mostra o caminho: lições curtas, questões da banca e explicação quando você erra.",
       "palavras": [
         [
           "no",
-          0.06
+          0.08
         ],
         [
           "fuzi",
@@ -169,27 +169,27 @@
         ],
         [
           "aprova",
-          0.54
+          0.58
         ],
         [
           "voce",
-          1.38
+          1.4
         ],
         [
           "escolhe",
-          1.64
+          1.68
         ],
         [
           "o",
-          2.1
+          2.14
         ],
         [
           "seu",
-          2.2
+          2.24
         ],
         [
           "cargo",
-          2.46
+          2.48
         ],
         [
           "e",
@@ -205,7 +205,7 @@
         ],
         [
           "mostra",
-          3.64
+          3.62
         ],
         [
           "o",
@@ -213,19 +213,19 @@
         ],
         [
           "caminho",
-          4.04
+          4.019
         ],
         [
           "licoes",
-          4.92
+          4.86
         ],
         [
           "curtas",
-          5.38
+          5.34
         ],
         [
           "questoes",
-          6.04
+          6.02
         ],
         [
           "da",
@@ -237,23 +237,23 @@
         ],
         [
           "e",
-          7.18
+          7.22
         ],
         [
           "explicacao",
-          7.28
+          7.3
         ],
         [
           "quando",
-          8.1
+          8.14
         ],
         [
           "voce",
-          8.32
+          8.38
         ],
         [
           "erra",
-          8.68
+          8.72
         ]
       ]
     }
@@ -370,12 +370,12 @@
   "fecho": [
     {
       "arquivo": "audio/v83/voz-fecho-1.wav",
-      "segundos": 4.937,
-      "texto": "Você também pode. Acesse Fuse Aprova ponto com ponto bê érre.",
+      "segundos": 5.354,
+      "texto": "Você também pode. Acesse: Fuse Aprova, ponto com, ponto bê érre.",
       "palavras": [
         [
           "voce",
-          0.08
+          0.1
         ],
         [
           "tambem",
@@ -383,39 +383,39 @@
         ],
         [
           "pode",
-          0.86
+          0.78
         ],
         [
           "acesse",
-          1.68
+          1.58
         ],
         [
           "fuzi",
-          2.42
+          2.56
         ],
         [
           "aprova",
-          2.72
+          2.88
         ],
         [
           "ponto",
-          3.38
+          3.64
         ],
         [
           "com",
-          3.78
+          4.059
         ],
         [
           "ponto",
-          4.1
+          4.46
         ],
         [
           "be",
-          4.42
+          4.8
         ],
         [
           "erre",
-          4.62
+          5.0
         ]
       ]
     }

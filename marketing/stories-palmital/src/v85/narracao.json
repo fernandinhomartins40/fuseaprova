@@ -172,7 +172,7 @@
   "app": [
     {
       "arquivo": "audio/v85/voz-app-1.wav",
-      "segundos": 6.949,
+      "segundos": 6.994,
       "texto": "No Fuse Aprova, você faz simulados no formato da prova e revisa o que errou, até o dia da prova.",
       "palavras": [
         [
@@ -185,75 +185,75 @@
         ],
         [
           "aprova",
-          0.52
+          0.56
         ],
         [
           "voce",
-          1.3
+          1.38
         ],
         [
           "faz",
-          1.58
+          1.68
         ],
         [
           "simulados",
-          1.78
+          1.9
         ],
         [
           "no",
-          2.46
+          2.58
         ],
         [
           "formato",
-          2.6
+          2.74
         ],
         [
           "da",
-          3.12
+          3.22
         ],
         [
           "prova",
-          3.3
+          3.42
         ],
         [
           "e",
-          3.86
+          4.04
         ],
         [
           "revisa",
-          3.98
+          4.16
         ],
         [
           "o",
-          4.52
+          4.7
         ],
         [
           "que",
-          4.64
+          4.8
         ],
         [
           "errou",
-          4.78
+          4.94
         ],
         [
           "ate",
-          5.44
+          5.6
         ],
         [
           "o",
-          5.9
+          6.06
         ],
         [
           "dia",
-          6.04
+          6.2
         ],
         [
           "da",
-          6.24
+          6.4
         ],
         [
           "prova",
-          6.4
+          6.56
         ]
       ]
     }
@@ -366,12 +366,12 @@
   "fecho": [
     {
       "arquivo": "audio/v85/voz-fecho-1.wav",
-      "segundos": 5.079,
-      "texto": "Não deixe pra depois. Acesse Fuse Aprova ponto com ponto bê érre.",
+      "segundos": 5.69,
+      "texto": "Não deixe pra depois. Acesse: Fuse Aprova, ponto com, ponto bê érre.",
       "palavras": [
         [
           "nao",
-          0.1
+          0.08
         ],
         [
           "deixe",
@@ -383,39 +383,39 @@
         ],
         [
           "depois",
-          0.8
+          0.82
         ],
         [
           "acesse",
-          1.7
+          1.82
         ],
         [
           "fuzi",
-          2.46
+          2.8
         ],
         [
           "aprova",
-          2.76
+          3.12
         ],
         [
           "ponto",
-          3.44
+          3.92
         ],
         [
           "com",
-          3.86
+          4.34
         ],
         [
           "ponto",
-          4.16
+          4.74
         ],
         [
           "be",
-          4.5
+          5.12
         ],
         [
           "erre",
-          4.72
+          5.34
         ]
       ]
     }

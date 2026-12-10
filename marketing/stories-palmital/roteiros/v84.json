@@ -33,10 +33,11 @@
       "O Fuse Aprova é o curso preparatório do concurso de Palmital. Até vinte e um de dezembro, cento e noventa e sete reais, em até seis vezes."
     ],
     "fecho": [
-      "Comece hoje. Acesse Fuse Aprova ponto com ponto bê érre."
+      "Comece hoje. Acesse: Fuse Aprova, ponto com, ponto bê érre."
     ]
   },
   "sementes": {
-    "fecho:1": 2027
+    "fecho:1": 7171,
+    "oferta:1": 66
   }
 }
