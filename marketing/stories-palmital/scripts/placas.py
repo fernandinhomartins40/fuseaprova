@@ -68,6 +68,36 @@ if __name__ == '__main__':
     t[40:260, 50:150] = (0, 255, 0)
     q = quad(verde(t), 0)
     assert abs(q[0][0] - 50) < 1.5 and abs(q[0][1] - 40) < 1.5 and abs(q[2][0] - 149) < 1.5 and abs(q[2][1] - 259) < 1.5, q
+    if sys.argv[1] == '--celular':
+        # celular recortado: fundo magenta e tela verde viram transparência; a tela real fica POR BAIXO da moldura
+        # (os cantos arredondados vêm da própria moldura). Grava public/img/celular/<nome>.png e src/mundos/celulares.json
+        dest = RAIZ / 'public' / 'img' / 'celular'
+        dest.mkdir(parents=True, exist_ok=True)
+        arq = RAIZ / 'src' / 'mundos' / 'celulares.json'
+        dados = {}
+        for png in sorted(pathlib.Path(sys.argv[2]).glob('*/*.png')):
+            a = np.array(Image.open(png).convert('RGB')).astype(float)
+            r, g, b = a[..., 0], a[..., 1], a[..., 2]
+            fundo = np.clip((np.minimum(r, b) - g - 60) / 110, 0, 1)  # magenta
+            tela = verde(a.astype(np.uint8))
+            q = quad(tela)
+            buraco = np.array(Image.fromarray((tela * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(5))) > 0
+            alfa = 1 - fundo
+            alfa[buraco] = 0
+            borda = (alfa > 0) & (alfa < 1)
+            a[..., 0] = np.where(borda | (fundo > 0), np.minimum(r, g + 30), r)  # tira o magenta da borda
+            a[..., 2] = np.where(borda | (fundo > 0), np.minimum(b, g + 30), b)
+            a[..., 1] = np.minimum(a[..., 1], np.maximum(a[..., 0], a[..., 2]) + 20)  # tira o verde da borda da tela
+            out = np.dstack([a, alfa * 255]).clip(0, 255).astype(np.uint8)
+            im = Image.fromarray(out, 'RGBA')
+            bb = im.getbbox()
+            im = im.crop(bb)
+            q = [[x - bb[0], y - bb[1]] for x, y in q]
+            im.save(dest / f'{png.stem}.png', optimize=True)
+            dados[png.stem] = {'w': im.width, 'h': im.height, 'quad': q}
+            print(png.stem, im.size)
+        arq.write_text(json.dumps(dados, indent=1), encoding='utf-8')
+        sys.exit(0)
     DEST.mkdir(parents=True, exist_ok=True)
     arq = RAIZ / 'src' / 'mundos' / 'placas.json'
     arq.parent.mkdir(exist_ok=True)

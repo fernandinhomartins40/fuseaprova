@@ -112,7 +112,11 @@ export const Carimbo: React.FC<{ em: number; x?: number; y?: number; texto?: str
 };
 
 /* 8. Quadro final com a marca ----------------------------------------- */
-export const CenaMarca: React.FC<PropsCena> = () => {
+export const CenaMarca: React.FC<PropsCena> = () => <MarcaCom chip="Link na bio" />;
+/** Fecho da marca com o site no lugar do "Link na bio" (peças publicadas por parceiros). */
+export const CenaMarcaSite: React.FC<PropsCena> = () => <MarcaCom chip="fuseaprova.com.br" />;
+
+const MarcaCom: React.FC<{ chip: string }> = ({ chip }) => {
   const logo = useMola(4, { damping: 12, stiffness: 150 });
   return (
     <Fundo
@@ -143,7 +147,7 @@ export const CenaMarca: React.FC<PropsCena> = () => {
         <div style={{ height: 34 }} />
         <Entra atraso={18} de="zoom">
           <Chip fundo={cor.laranja} tamanho={34}>
-            Link na bio
+            {chip}
           </Chip>
         </Entra>
       </AbsoluteFill>
