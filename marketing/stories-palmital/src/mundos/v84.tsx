@@ -66,7 +66,7 @@ const Gancho: React.FC<PropsCena> = ({ falas }) => {
   const olha = quando(a, 'olha');
   return (
     <FundoMarca a={AMB.agua}>
-      <Titulo claro texto="Quer estudar pro / *concurso de Palmital?*" em={a.ini} sai={acha - 10} tamanho={98} />
+      <Titulo claro texto="Quer passar / no concurso da / *Prefeitura de Palmital?*" em={a.ini} sai={acha - 10} tamanho={86} />
       <Titulo claro texto="Acha / *difícil?*" em={acha} sai={olha - 10} tamanho={124} />
       <Titulo claro texto="É simples / *no celular.*" em={olha} />
       <Celular modelo="cel-frente" x={540} y={1200} largura={440} em={a.ini - 4} acende={olha} sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, src: 'telas/real-inicio.png' }]} />
@@ -93,7 +93,7 @@ const Cargo: React.FC<PropsCena> = ({ falas }) => {
   const v = interpolate(frame, [mostra - 2, mostra + 12], [0, 1], { ...CLAMP, easing: (x) => x * x });
   return (
     <FundoMarca a={AMB.pessego}>
-      <Titulo claro texto="Escolha / *o seu cargo.*" em={a.ini} />
+      <Titulo claro texto="Escolha o seu cargo na / *Prefeitura de Palmital.*" tamanho={86} em={a.ini} />
       <Barra passo={1} em={a.ini} />
       <Celular modelo="cel-direita" x={340} y={1210} largura={420} em={a.ini - 6} de="esquerda" sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, src: 'telas/real-edital.png', toque: [195, 520] }, { em: mostra, src: 'telas/edital-perfil.png' }]} />
       <Obj nome="icone_especificos_cargo" x={790} y={1320} tamanho={300} em={a.ini + 6} de="baixo" />
@@ -111,7 +111,7 @@ const Licao: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   return (
     <FundoMarca a={AMB.agua}>
-      <Titulo claro texto="Lições / *curtas.*" em={a.ini} tamanho={124} />
+      <Titulo claro texto="Lições pro concurso da / *Prefeitura de Palmital.*" em={a.ini} tamanho={86} />
       <Barra passo={2} em={a.ini} />
       <Celular modelo="cel-esquerda" x={740} y={1210} largura={420} em={a.ini - 6} de="direita" sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, src: 'telas/real-trilha.png', toque: [195, 380] }, { em: quando(a, 'minutos'), src: 'telas/06-Acerto.png' }]} />
       <Obj nome="icone_relogio" x={270} y={910} tamanho={260} em={quando(a, 'minutos') - 6} de="gira" />
@@ -129,7 +129,7 @@ const Questao: React.FC<PropsCena> = ({ falas }) => {
   const explica = quando(a, 'explica');
   return (
     <FundoMarca a={AMB.pessego}>
-      <Titulo claro texto="Questões / *da banca FAU.*" em={a.ini} sai={errou - 10} />
+      <Titulo claro texto="FAU: a banca / do concurso da / *Prefeitura de Palmital.*" tamanho={80} em={a.ini} sai={errou - 10} />
       <Titulo claro texto="Errou? / *O app explica.*" em={errou} />
       <Barra passo={3} em={a.ini} />
       <Celular modelo="cel-direita" x={340} y={1210} largura={420} em={a.ini - 6} de="esquerda" sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, src: 'telas/05-Pergunta.png', toque: [195, 560] }, { em: errou, src: 'telas/07-Erro.png' }]} />
@@ -155,10 +155,14 @@ const Compra: React.FC<{ preco: number; parc: number }> = ({ preco, parc }) => {
       </div>
       <div style={{ margin: '26px 18px 0', borderRadius: 24, background: `linear-gradient(160deg, ${M.turquesa}, ${M.petroleo})`, padding: '22px 22px 26px', color: '#fff' }}>
         <div style={{ fontSize: 13, fontWeight: 900, letterSpacing: '0.14em', opacity: 0.8 }}>CURSO PREPARATÓRIO</div>
-        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 28, lineHeight: 1.05, marginTop: 6 }}>Prefeitura de Palmital</div>
-        <div style={{ fontSize: 14, fontWeight: 700, marginTop: 10, opacity: 0.9 }}>Trilha do cargo · questões da FAU · simulados · videoaulas</div>
+        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 28, lineHeight: 1.05, marginTop: 6 }}>Pra você passar no concurso da Prefeitura de Palmital</div>
       </div>
-      <div style={{ margin: '22px 18px 0', borderRadius: 24, background: '#fff', padding: '20px 22px', boxShadow: '0 6px 0 #E8E2D4' }}>
+      <div style={{ margin: '18px 30px 0', fontSize: 16, fontWeight: 800, lineHeight: 1.7, color: M.petroleo }}>
+        {['Seu cargo na Prefeitura de Palmital', 'Questões da FAU, a banca do concurso', 'Simulados e videoaulas'].map((t) => (
+          <div key={t}><span style={{ color: M.laranja }}>✓</span> {t}</div>
+        ))}
+      </div>
+      <div style={{ margin: '18px 18px 0', opacity: p, borderRadius: 24, background: '#fff', padding: '20px 22px', boxShadow: '0 6px 0 #E8E2D4' }}>
         <div style={{ fontSize: 13, fontWeight: 900, letterSpacing: '0.12em', color: M.laranja }}>ATÉ 21 DE DEZEMBRO</div>
         <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 66, color: M.petroleo, lineHeight: 1.1, transform: `scale(${0.6 + 0.4 * p})`, transformOrigin: 'left center', opacity: p }}>R$ 197</div>
         <div style={{ fontSize: 17, fontWeight: 800, color: '#6B7079', opacity: q }}>ou em até 6x</div>
@@ -173,7 +177,7 @@ const Oferta: React.FC<PropsCena> = ({ falas }) => {
   const preco = quando(a, 'cento');
   return (
     <FundoMarca a={AMB.agua}>
-      <Titulo claro texto="O preparatório / *de Palmital.*" em={a.ini} />
+      <Titulo claro texto="Curso pra você passar / no concurso da / *Prefeitura de Palmital.*" tamanho={86} em={a.ini} />
       <Celular modelo="cel-frente" x={540} y={1230} largura={470} em={a.ini - 6} de="zoom" sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, conteudo: <Compra preco={preco} parc={quando(a, 'seis')} /> }]} />
       <Obj nome="icone_medalha" x={800} y={800} tamanho={200} em={preco} de="gira" />
       <Obj nome="elemento_faisca" x={280} y={1660} tamanho={110} em={preco + 4} />
@@ -187,7 +191,7 @@ const Fecho: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   return (
     <FundoMarca a={AMB.pessego}>
-      <Titulo claro texto="Comece / *hoje.*" em={a.ini} tamanho={130} />
+      <Titulo claro texto="Estude hoje pra passar / no concurso da / *Prefeitura de Palmital.*" em={a.ini} tamanho={86} />
       <Obj nome="mascote_boas_vindas" x={540} y={1080} tamanho={580} em={a.ini + 2} de="baixo" brilho="rgba(255,150,70,0.25)" />
       <BotaoSite em={quando(a, 'acesse')} y={1460} />
       <AvisoMarca claro />

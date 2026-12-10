@@ -18,23 +18,19 @@
   "dia": "parceria-douglas",
   "falas": {
     "gancho": [
-      "Atenção, Palmital: a inscrição do concurso da Prefeitura vai até vinte e sete de dezembro. E quem começa a estudar antes sai na frente."
+      "Atenção: a inscrição do concurso da Prefeitura de Palmital vai até vinte e sete de dezembro. E quem começa a estudar antes sai na frente."
     ],
     "meio": [
-      "Estudar sozinho, sem saber o que cai, cansa. Com um caminho pronto, fica leve."
+      "Estudar sozinho pro concurso da Prefeitura de Palmital, sem saber o que cai, cansa. Com um caminho pronto, fica leve."
     ],
     "app": [
-      "No Fuse Aprova, você faz simulados no formato da prova e revisa o que errou, até o dia da prova."
+      "No Fuse Aprova, você faz simulados no formato da prova da FAU, a banca que realiza o concurso da Prefeitura de Palmital, e revisa o que errou."
     ],
     "oferta": [
-      "Quer experimentar? Faça vinte questões grátis. E até vinte e um de dezembro, o acesso completo sai por cento e noventa e sete reais."
+      "Quer experimentar? Faça vinte questões grátis. E até vinte e um de dezembro, o curso completo pra você passar no concurso da Prefeitura de Palmital sai por cento e noventa e sete reais."
     ],
     "fecho": [
-      "Não deixe pra depois. Acesse: Fuse Aprova, ponto com, ponto bê érre."
+      "Não deixe pra depois: estude pra passar no concurso da Prefeitura de Palmital. Acesse: Fuse Aprova, ponto com, ponto bê érre."
     ]
-  },
-  "sementes": {
-    "fecho:1": 7171,
-    "app:1": 7171
   }
 }

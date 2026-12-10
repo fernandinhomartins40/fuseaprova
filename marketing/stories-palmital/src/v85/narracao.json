@@ -2,104 +2,108 @@
   "gancho": [
     {
       "arquivo": "audio/v85/voz-gancho-1.wav",
-      "segundos": 8.92,
-      "texto": "Atenção, Palmital: a inscrição do concurso da Prefeitura vai até vinte e sete de dezembro. E quem começa a estudar antes sai na frente.",
+      "segundos": 9.394,
+      "texto": "Atenção: a inscrição do concurso da Prefeitura de Palmital vai até vinte e sete de dezembro. E quem começa a estudar antes sai na frente.",
       "palavras": [
         [
           "atencao",
           0.1
         ],
         [
-          "palmital",
-          0.7
-        ],
-        [
           "a",
-          1.64
+          1.08
         ],
         [
           "inscricao",
-          1.7
+          1.16
         ],
         [
           "do",
-          2.24
+          1.78
         ],
         [
           "concurso",
-          2.36
+          1.9
         ],
         [
           "da",
-          2.84
+          2.48
         ],
         [
           "prefeitura",
-          2.96
-        ],
-        [
-          "vai",
-          3.66
-        ],
-        [
-          "ate",
-          3.84
-        ],
-        [
-          "vinte",
-          4.22
-        ],
-        [
-          "e",
-          4.5
-        ],
-        [
-          "sete",
-          4.68
+          2.6
         ],
         [
           "de",
-          4.98
+          3.16
         ],
         [
-          "dezembro",
-          5.1
+          "palmital",
+          3.32
+        ],
+        [
+          "vai",
+          4.0
+        ],
+        [
+          "ate",
+          4.2
+        ],
+        [
+          "vinte",
+          4.62
         ],
         [
           "e",
-          6.04
+          4.9
+        ],
+        [
+          "sete",
+          5.08
+        ],
+        [
+          "de",
+          5.4
+        ],
+        [
+          "dezembro",
+          5.52
+        ],
+        [
+          "e",
+          6.42
         ],
         [
           "quem",
-          6.22
+          6.64
         ],
         [
           "comeca",
-          6.44
-        ],
-        [
-          "a",
-          6.82
-        ],
-        [
-          "estudar",
           6.86
         ],
         [
+          "a",
+          7.24
+        ],
+        [
+          "estudar",
+          7.3
+        ],
+        [
           "antes",
-          7.36
+          7.82
         ],
         [
           "sai",
-          8.02
+          8.5
         ],
         [
           "na",
-          8.22
+          8.7
         ],
         [
           "frente",
-          8.4
+          8.86
         ]
       ]
     }
@@ -107,8 +111,8 @@
   "meio": [
     {
       "arquivo": "audio/v85/voz-meio-1.wav",
-      "segundos": 6.393,
-      "texto": "Estudar sozinho, sem saber o que cai, cansa. Com um caminho pronto, fica leve.",
+      "segundos": 8.548,
+      "texto": "Estudar sozinho pro concurso da Prefeitura de Palmital, sem saber o que cai, cansa. Com um caminho pronto, fica leve.",
       "palavras": [
         [
           "estudar",
@@ -119,52 +123,76 @@
           0.56
         ],
         [
+          "pro",
+          1.22
+        ],
+        [
+          "concurso",
+          1.38
+        ],
+        [
+          "da",
+          1.92
+        ],
+        [
+          "prefeitura",
+          2.04
+        ],
+        [
+          "de",
+          2.62
+        ],
+        [
+          "palmital",
+          2.74
+        ],
+        [
           "sem",
-          1.56
+          3.72
         ],
         [
           "saber",
-          1.76
+          3.98
         ],
         [
           "o",
-          2.06
-        ],
-        [
-          "que",
-          2.14
-        ],
-        [
-          "cai",
-          2.36
-        ],
-        [
-          "cansa",
-          3.02
-        ],
-        [
-          "com",
-          4.059
-        ],
-        [
-          "um",
-          4.22
-        ],
-        [
-          "caminho",
           4.32
         ],
         [
+          "que",
+          4.4
+        ],
+        [
+          "cai",
+          4.6
+        ],
+        [
+          "cansa",
+          5.26
+        ],
+        [
+          "com",
+          6.28
+        ],
+        [
+          "um",
+          6.44
+        ],
+        [
+          "caminho",
+          6.56
+        ],
+        [
           "pronto",
-          4.82
+          7.06
         ],
         [
           "fica",
-          5.62
+          7.82
         ],
         [
           "leve",
-          5.92
+          8.1
         ]
       ]
     }
@@ -172,8 +200,8 @@
   "app": [
     {
       "arquivo": "audio/v85/voz-app-1.wav",
-      "segundos": 6.994,
-      "texto": "No Fuse Aprova, você faz simulados no formato da prova e revisa o que errou, até o dia da prova.",
+      "segundos": 8.964,
+      "texto": "No Fuse Aprova, você faz simulados no formato da prova da FAU, a banca que realiza o concurso da Prefeitura de Palmital, e revisa o que errou.",
       "palavras": [
         [
           "no",
@@ -181,31 +209,31 @@
         ],
         [
           "fuzi",
-          0.26
+          0.28
         ],
         [
           "aprova",
-          0.56
+          0.58
         ],
         [
           "voce",
-          1.38
+          1.44
         ],
         [
           "faz",
-          1.68
+          1.72
         ],
         [
           "simulados",
-          1.9
+          1.94
         ],
         [
           "no",
-          2.58
+          2.62
         ],
         [
           "formato",
-          2.74
+          2.78
         ],
         [
           "da",
@@ -213,47 +241,75 @@
         ],
         [
           "prova",
-          3.42
-        ],
-        [
-          "e",
-          4.04
-        ],
-        [
-          "revisa",
-          4.16
-        ],
-        [
-          "o",
-          4.7
-        ],
-        [
-          "que",
-          4.8
-        ],
-        [
-          "errou",
-          4.94
-        ],
-        [
-          "ate",
-          5.6
-        ],
-        [
-          "o",
-          6.06
-        ],
-        [
-          "dia",
-          6.2
+          3.38
         ],
         [
           "da",
-          6.4
+          3.68
         ],
         [
-          "prova",
-          6.56
+          "fau",
+          3.94
+        ],
+        [
+          "a",
+          4.5
+        ],
+        [
+          "banca",
+          4.64
+        ],
+        [
+          "que",
+          5.02
+        ],
+        [
+          "realiza",
+          5.16
+        ],
+        [
+          "o",
+          5.56
+        ],
+        [
+          "concurso",
+          5.64
+        ],
+        [
+          "da",
+          6.16
+        ],
+        [
+          "prefeitura",
+          6.28
+        ],
+        [
+          "de",
+          6.8
+        ],
+        [
+          "palmital",
+          6.92
+        ],
+        [
+          "e",
+          7.74
+        ],
+        [
+          "revisa",
+          7.86
+        ],
+        [
+          "o",
+          8.38
+        ],
+        [
+          "que",
+          8.46
+        ],
+        [
+          "errou",
+          8.6
         ]
       ]
     }
@@ -261,12 +317,12 @@
   "oferta": [
     {
       "arquivo": "audio/v85/voz-oferta-1.wav",
-      "segundos": 8.982,
-      "texto": "Quer experimentar? Faça vinte questões grátis. E até vinte e um de dezembro, o acesso completo sai por cento e noventa e sete reais.",
+      "segundos": 12.154,
+      "texto": "Quer experimentar? Faça vinte questões grátis. E até vinte e um de dezembro, o curso completo pra você passar no concurso da Prefeitura de Palmital sai por cento e noventa e sete reais.",
       "palavras": [
         [
           "quer",
-          0.04
+          0.02
         ],
         [
           "experimentar",
@@ -274,91 +330,127 @@
         ],
         [
           "faca",
-          1.4
+          1.32
         ],
         [
           "vinte",
-          1.92
+          1.82
         ],
         [
           "questoes",
-          2.24
+          2.16
         ],
         [
           "gratis",
-          2.82
+          2.72
         ],
         [
           "e",
-          3.74
+          3.64
         ],
         [
           "ate",
-          3.86
+          3.74
         ],
         [
           "vinte",
-          4.18
+          4.08
         ],
         [
           "e",
-          4.44
+          4.36
         ],
         [
           "um",
-          4.52
+          4.44
         ],
         [
           "de",
-          4.64
+          4.56
         ],
         [
           "dezembro",
-          4.76
+          4.66
         ],
         [
           "o",
-          5.48
+          5.32
         ],
         [
-          "acesso",
-          5.56
+          "curso",
+          5.46
         ],
         [
           "completo",
-          6.06
+          5.9
+        ],
+        [
+          "pra",
+          6.62
+        ],
+        [
+          "voce",
+          6.76
+        ],
+        [
+          "passar",
+          7.02
+        ],
+        [
+          "no",
+          7.42
+        ],
+        [
+          "concurso",
+          7.54
+        ],
+        [
+          "da",
+          8.08
+        ],
+        [
+          "prefeitura",
+          8.2
+        ],
+        [
+          "de",
+          8.78
+        ],
+        [
+          "palmital",
+          8.9
         ],
         [
           "sai",
-          6.8
+          9.7
         ],
         [
           "por",
-          7.0
+          9.94
         ],
         [
           "cento",
-          7.3
+          10.3
         ],
         [
           "e",
-          7.56
+          10.58
         ],
         [
           "noventa",
-          7.64
+          10.66
         ],
         [
           "e",
-          7.96
+          11.1
         ],
         [
           "sete",
-          8.1
+          11.24
         ],
         [
           "reais",
-          8.42
+          11.6
         ]
       ]
     }
@@ -366,12 +458,12 @@
   "fecho": [
     {
       "arquivo": "audio/v85/voz-fecho-1.wav",
-      "segundos": 5.69,
-      "texto": "Não deixe pra depois. Acesse: Fuse Aprova, ponto com, ponto bê érre.",
+      "segundos": 9.035,
+      "texto": "Não deixe pra depois: estude pra passar no concurso da Prefeitura de Palmital. Acesse: Fuse Aprova, ponto com, ponto bê érre.",
       "palavras": [
         [
           "nao",
-          0.08
+          0.1
         ],
         [
           "deixe",
@@ -386,36 +478,72 @@
           0.82
         ],
         [
-          "acesse",
+          "estude",
           1.82
         ],
         [
-          "fuzi",
-          2.8
+          "pra",
+          2.48
         ],
         [
-          "aprova",
-          3.12
+          "passar",
+          2.64
         ],
         [
-          "ponto",
-          3.92
+          "no",
+          2.98
         ],
         [
-          "com",
+          "concurso",
+          3.1
+        ],
+        [
+          "da",
+          3.58
+        ],
+        [
+          "prefeitura",
+          3.7
+        ],
+        [
+          "de",
+          4.22
+        ],
+        [
+          "palmital",
           4.34
         ],
         [
+          "acesse",
+          5.34
+        ],
+        [
+          "fuzi",
+          6.34
+        ],
+        [
+          "aprova",
+          6.66
+        ],
+        [
           "ponto",
-          4.74
+          7.44
+        ],
+        [
+          "com",
+          7.84
+        ],
+        [
+          "ponto",
+          8.2
         ],
         [
           "be",
-          5.12
+          8.5
         ],
         [
           "erre",
-          5.34
+          8.72
         ]
       ]
     }
