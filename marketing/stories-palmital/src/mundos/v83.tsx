@@ -100,8 +100,8 @@ const Meio: React.FC<PropsCena> = ({ falas, duracao }) => {
   const linha = interpolate(frame, [a.ini + 4, a.ini + 24], [0, 1], CLAMP);
   return (
     <FundoMarca a={AMB.petroleo}>
-      <Titulo texto="Você pode passar / no concurso da / *Prefeitura de Palmital.*" tamanho={86} em={a.ini} sai={segredo - 10} />
-      <Titulo texto="Um passo de cada vez até a / *Prefeitura de Palmital.*" em={segredo} tamanho={80} />
+      <Titulo texto="Ninguém começa / *sabendo.*" em={a.ini} sai={segredo - 10} />
+      <Titulo texto="Um passo / *de cada vez.*" em={segredo} tamanho={118} />
       <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0, opacity: linha }}>
         <path d={`M ${NOS.map((n) => `${n.x} ${n.y}`).join(' L ')}`} fill="none" stroke="rgba(255,255,255,0.3)" strokeWidth={12} strokeDasharray="1 34" strokeLinecap="round" />
       </svg>
@@ -123,14 +123,14 @@ const App: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   const t = { cargo: quando(a, 'cargo'), licoes: quando(a, 'licoes'), questoes: quando(a, 'questoes'), errou: quando(a, 'errou') };
   const itens: { icone: Nome3D; texto: string; em: number }[] = [
-    { icone: 'icone_especificos_cargo', texto: 'Cargo na Prefeitura de Palmital', em: t.cargo },
-    { icone: 'icone_livro_portugues', texto: 'Lições do concurso de Palmital', em: t.licoes },
-    { icone: 'icone_simulados', texto: 'Questões da FAU, a banca do concurso', em: t.questoes },
-    { icone: 'icone_dica', texto: 'Explicação quando você erra', em: t.errou },
+    { icone: 'icone_especificos_cargo', texto: 'Seu cargo', em: t.cargo },
+    { icone: 'icone_livro_portugues', texto: 'Lições curtas', em: t.licoes },
+    { icone: 'icone_simulados', texto: 'Questões da banca FAU', em: t.questoes },
+    { icone: 'icone_dica', texto: 'Explicação no erro', em: t.errou },
   ];
   return (
     <FundoMarca a={AMB.turquesa}>
-      <Titulo texto="Estude pro concurso da / *Prefeitura de Palmital.*" tamanho={86} em={a.ini} />
+      <Titulo texto="Estude pro / *seu cargo.*" em={a.ini} />
       <Celular
         modelo="cel-esquerda"
         x={740}
@@ -146,7 +146,7 @@ const App: React.FC<PropsCena> = ({ falas }) => {
         ]}
       />
       {itens.map((it, i) => (
-        <Etiqueta key={it.texto} {...it} x={60} y={930 + i * 150} largura={440} letra={34} de="esquerda" />
+        <Etiqueta key={it.texto} {...it} x={60} y={930 + i * 150} largura={420} letra={38} de="esquerda" />
       ))}
       {itens.map((it) => (
         <Efeito key={it.em} nome="pop" em={it.em} volume={0.3} />
@@ -194,7 +194,7 @@ const Oferta: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   const vira = quando(a, 'cento');
   const inclui = [
-    { t: 'Seu cargo na Prefeitura de Palmital', em: quando(a, 'curso') },
+    { t: 'Trilha do seu cargo', em: quando(a, 'curso') },
     { t: '+10 mil questões da banca FAU', em: quando(a, 'preparatorio') },
     { t: 'Simulados e videoaulas', em: quando(a, 'completo') },
   ];
@@ -221,7 +221,7 @@ const Fecho: React.FC<PropsCena> = ({ falas }) => {
   const pode = quando(a, 'pode');
   return (
     <FundoMarca a={AMB.petroleo}>
-      <Titulo texto="Passe no concurso da / *Prefeitura de Palmital.*" em={a.ini} tamanho={86} />
+      <Titulo texto="Você também / *pode passar.*" em={a.ini} />
       <Obj nome="elemento_confetes" x={540} y={980} tamanho={820} em={pode} sombra={false} flutua={0.4} style={{ opacity: interpolate(frame, [pode, pode + 8], [0, 1], CLAMP) }} />
       <Obj nome="mascote_celebrando" x={540} y={1060} tamanho={560} em={a.ini + 4} de="baixo" brilho="rgba(255,170,90,0.45)" />
       <BotaoSite em={quando(a, 'acesse')} y={1450} />

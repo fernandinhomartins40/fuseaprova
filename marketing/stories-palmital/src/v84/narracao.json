@@ -83,8 +83,8 @@
   "cargo": [
     {
       "arquivo": "audio/v84/voz-cargo-1.wav",
-      "segundos": 7.463,
-      "texto": "Passo um: você escolhe o seu cargo na Prefeitura de Palmital. O app mostra só o que cai na sua prova.",
+      "segundos": 5.941,
+      "texto": "Passo um: você escolhe o seu cargo. O app mostra só o que cai na sua prova.",
       "palavras": [
         [
           "passo",
@@ -96,79 +96,63 @@
         ],
         [
           "voce",
-          1.38
+          1.32
         ],
         [
           "escolhe",
-          1.64
+          1.66
         ],
         [
           "o",
-          2.1
+          2.16
         ],
         [
           "seu",
-          2.2
+          2.28
         ],
         [
           "cargo",
-          2.48
-        ],
-        [
-          "na",
-          2.86
-        ],
-        [
-          "prefeitura",
-          3.0
-        ],
-        [
-          "de",
-          3.54
-        ],
-        [
-          "palmital",
-          3.68
+          2.52
         ],
         [
           "o",
-          4.74
+          3.3
         ],
         [
           "app",
-          4.88
+          3.44
         ],
         [
           "mostra",
-          5.24
+          3.8
         ],
         [
           "so",
-          5.9
+          4.42
         ],
         [
           "o",
-          6.1
+          4.64
         ],
         [
           "que",
-          6.22
+          4.74
         ],
         [
           "cai",
-          6.44
+          4.94
         ],
         [
           "na",
-          6.66
+          5.12
         ],
         [
           "sua",
-          6.8
+          5.26
         ],
         [
           "prova",
-          7.0
+          5.48
         ]
       ]
     }
@@ -176,8 +160,8 @@
   "licao": [
     {
       "arquivo": "audio/v84/voz-licao-1.wav",
-      "segundos": 10.003,
-      "texto": "Passo dois: você estuda pro concurso da Prefeitura de Palmital em lições curtas, de poucos minutos. No ônibus, na fila, no intervalo.",
+      "segundos": 7.697,
+      "texto": "Passo dois: você estuda em lições curtas, de poucos minutos. No ônibus, na fila, no intervalo.",
       "palavras": [
         [
           "passo",
@@ -189,83 +173,59 @@
         ],
         [
           "voce",
-          1.4
+          1.38
         ],
         [
           "estuda",
-          1.66
-        ],
-        [
-          "pro",
-          2.14
-        ],
-        [
-          "concurso",
-          2.3
-        ],
-        [
-          "da",
-          2.82
-        ],
-        [
-          "prefeitura",
-          2.94
-        ],
-        [
-          "de",
-          3.5
-        ],
-        [
-          "palmital",
-          3.62
+          1.64
         ],
         [
           "em",
-          4.3
+          2.12
         ],
         [
           "licoes",
-          4.42
+          2.24
         ],
         [
           "curtas",
-          4.96
+          2.78
         ],
         [
           "de",
-          5.66
+          3.46
         ],
         [
           "poucos",
-          5.9
+          3.66
         ],
         [
           "minutos",
-          6.28
+          4.019
         ],
         [
           "no",
-          7.26
+          4.92
         ],
         [
           "onibus",
-          7.48
+          5.2
         ],
         [
           "na",
-          8.2
+          5.84
         ],
         [
           "fila",
-          8.44
+          6.08
         ],
         [
           "no",
-          9.12
+          6.76
         ],
         [
           "intervalo",
-          9.22
+          6.86
         ]
       ]
     }
@@ -273,8 +233,8 @@
   "questao": [
     {
       "arquivo": "audio/v84/voz-questao-1.wav",
-      "segundos": 10.052,
-      "texto": "Passo três: você responde questões no estilo da FAU, a banca que realiza o concurso da Prefeitura de Palmital. Errou? O app explica na hora.",
+      "segundos": 8.047,
+      "texto": "Passo três: você responde questões no estilo da FAU, a banca do concurso. Errou? O app explica na hora.",
       "palavras": [
         [
           "passo",
@@ -282,11 +242,11 @@
         ],
         [
           "tres",
-          0.44
+          0.46
         ],
         [
           "voce",
-          1.4
+          1.38
         ],
         [
           "responde",
@@ -294,87 +254,63 @@
         ],
         [
           "questoes",
-          2.14
+          2.1
         ],
         [
           "no",
-          2.76
+          2.68
         ],
         [
           "estilo",
-          2.86
+          2.78
         ],
         [
           "da",
-          3.32
+          3.22
         ],
         [
           "fau",
-          3.6
+          3.5
         ],
         [
           "a",
-          4.2
+          4.08
         ],
         [
           "banca",
-          4.36
+          4.28
         ],
         [
-          "que",
-          4.7
-        ],
-        [
-          "realiza",
-          4.86
-        ],
-        [
-          "o",
-          5.32
+          "do",
+          4.58
         ],
         [
           "concurso",
-          5.42
-        ],
-        [
-          "da",
-          5.96
-        ],
-        [
-          "prefeitura",
-          6.08
-        ],
-        [
-          "de",
-          6.62
-        ],
-        [
-          "palmital",
-          6.74
+          4.68
         ],
         [
           "errou",
-          7.74
+          5.7
         ],
         [
           "o",
-          8.5
+          6.48
         ],
         [
           "app",
-          8.64
+          6.62
         ],
         [
           "explica",
-          8.86
+          6.86
         ],
         [
           "na",
-          9.42
+          7.42
         ],
         [
           "hora",
-          9.66
+          7.66
         ]
       ]
     }
@@ -382,7 +318,7 @@
   "oferta": [
     {
       "arquivo": "audio/v84/voz-oferta-1.wav",
-      "segundos": 11.201,
+      "segundos": 11.203,
       "texto": "O Fuse Aprova é o curso preparatório pra você passar no concurso da Prefeitura de Palmital. Até vinte e um de dezembro, cento e noventa e sete reais, em até seis vezes.",
       "palavras": [
         [
@@ -419,7 +355,7 @@
         ],
         [
           "voce",
-          2.88
+          2.9
         ],
         [
           "passar",
@@ -427,7 +363,7 @@
         ],
         [
           "no",
-          3.54
+          3.56
         ],
         [
           "concurso",
@@ -479,7 +415,7 @@
         ],
         [
           "e",
-          8.42
+          8.44
         ],
         [
           "noventa",
@@ -519,8 +455,8 @@
   "fecho": [
     {
       "arquivo": "audio/v84/voz-fecho-1.wav",
-      "segundos": 8.342,
-      "texto": "Comece hoje a estudar pra passar no concurso da Prefeitura de Palmital. Acesse: Fuse Aprova, ponto com, ponto bê érre.",
+      "segundos": 5.313,
+      "texto": "Comece hoje. Acesse: Fuse Aprova, ponto com, ponto bê érre.",
       "palavras": [
         [
           "comece",
@@ -528,79 +464,39 @@
         ],
         [
           "hoje",
-          0.66
-        ],
-        [
-          "a",
-          1.04
-        ],
-        [
-          "estudar",
-          1.1
-        ],
-        [
-          "pra",
-          1.7
-        ],
-        [
-          "passar",
-          1.86
-        ],
-        [
-          "no",
-          2.18
-        ],
-        [
-          "concurso",
-          2.3
-        ],
-        [
-          "da",
-          2.8
-        ],
-        [
-          "prefeitura",
-          2.92
-        ],
-        [
-          "de",
-          3.5
-        ],
-        [
-          "palmital",
-          3.64
+          0.62
         ],
         [
           "acesse",
-          4.66
+          1.4
         ],
         [
           "fuzi",
-          5.6
+          2.44
         ],
         [
           "aprova",
-          5.92
+          2.76
         ],
         [
           "ponto",
-          6.7
+          3.54
         ],
         [
           "com",
-          7.12
+          3.96
         ],
         [
           "ponto",
-          7.5
+          4.4
         ],
         [
           "be",
-          7.82
+          4.76
         ],
         [
           "erre",
-          8.06
+          5.0
         ]
       ]
     }
