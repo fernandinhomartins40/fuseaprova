@@ -58,13 +58,14 @@ const Gancho: React.FC<PropsCena> = ({ falas }) => {
       <Titulo texto="Inscrições / *até 27/12.*" em={insc} sai={quem - 10} />
       <Titulo texto="Quem começa antes / *sai na frente.*" em={quem} tamanho={98} />
       <Folhinha em={a.ini + 4} circula={sete} />
-      <Obj nome="icone_relogio" x={900} y={1500} tamanho={210} em={quem} de="gira" />
+      <Obj nome="icone_relogio" x={830} y={1450} tamanho={200} em={quem} de="gira" />
       <Efeito nome="pop" em={sete} volume={0.45} />
       <AvisoMarca />
     </FundoMarca>
   );
 };
 
+const SOLTOS = [[270, 880], [810, 960], [540, 1220], [260, 1500], [820, 1560]];
 /** Materiais soltos (cinza, girando) que se alinham numa lista com check quando entra o caminho. */
 const Arruma: React.FC<{ arruma: number; itens: { nome: Nome3D; t: string }[] }> = ({ arruma, itens }) => {
   const frame = useCurrentFrame();
@@ -74,9 +75,10 @@ const Arruma: React.FC<{ arruma: number; itens: { nome: Nome3D; t: string }[] }>
       {itens.map((it, i) => {
         const m = spring({ frame: frame - arruma - i * 4, fps, config: { damping: 14, stiffness: 110 } });
         const r = (k: string) => random(`${it.nome}${k}`);
-        const cx = 150 + r('x') * 780 + Math.sin(frame / (30 + r('a') * 20) + i) * 40;
-        const cy = 760 + r('y') * 900 + Math.cos(frame / (34 + r('b') * 20) + i) * 40;
-        const ox = 120;
+        const solto = SOLTOS[i % SOLTOS.length]; // bagunça equilibrada no quadro (quincôncio), cada um à deriva
+        const cx = solto[0] + Math.sin(frame / (30 + r('a') * 20) + i) * 40;
+        const cy = solto[1] + Math.cos(frame / (34 + r('b') * 20) + i) * 40;
+        const ox = 150;
         const oy = 760 + i * 190;
         const x = cx + (ox - cx) * m;
         const y = cy + (oy - cy) * m;
@@ -86,7 +88,7 @@ const Arruma: React.FC<{ arruma: number; itens: { nome: Nome3D; t: string }[] }>
         return (
           <React.Fragment key={it.nome}>
             <Img src={staticFile(`img/marca3d/${it.nome}.png`)} style={{ position: 'absolute', left: x - 90, top: y - 90, width: 180, height: 180, objectFit: 'contain', transform: `rotate(${rot}deg) scale(${s})`, filter: `grayscale(${1 - m}) brightness(${0.75 + 0.25 * m}) drop-shadow(0 14px 16px rgba(0,0,0,0.3))`, opacity: 0.6 + 0.4 * m }} />
-            <div style={{ position: 'absolute', left: 230, top: oy - 46, height: 92, display: 'flex', alignItems: 'center', gap: 22, opacity: ok, transform: `translateX(${(1 - ok) * 80}px)` }}>
+            <div style={{ position: 'absolute', left: 250, top: oy - 46, height: 92, display: 'flex', alignItems: 'center', gap: 22, opacity: ok, transform: `translateX(${(1 - ok) * 80}px)` }}>
               <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 48, color: '#fff', width: 560, whiteSpace: 'nowrap' }}>{it.t}</div>
               <Img src={staticFile('img/marca3d/icone_acerto.png')} style={{ width: 92, height: 92, objectFit: 'contain', transform: `scale(${ok}) rotate(${(1 - ok) * -40}deg)` }} />
             </div>
@@ -126,11 +128,11 @@ const App: React.FC<PropsCena> = ({ falas }) => {
   return (
     <FundoMarca a={AMB.turquesa}>
       <Titulo texto="Treine / *até a prova.*" em={a.ini} />
-      <Celular modelo="cel-direita" x={380} y={1240} largura={480} em={a.ini - 8} de="esquerda" telas={[{ em: 0, src: 'telas/real-simulado.png', toque: [195, 600] }, { em: revisa, src: 'telas/real-revisao.png' }]} />
-      <Obj nome="icone_simulados" x={850} y={900} tamanho={240} em={quando(a, 'simulados')} de="baixo" />
-      <Obj nome="icone_revisao" x={850} y={1300} tamanho={240} em={revisa} de="gira" giro={(useCurrentFrame() - revisa) * 1.5} />
-      <Etiqueta icone="icone_acerto" texto="Formato da prova" em={quando(a, 'formato')} x={600} y={1050} largura={440} />
-      <Etiqueta icone="icone_acerto" texto="Revisão dos erros" em={quando(a, 'errou')} x={600} y={1450} largura={440} />
+      <Celular modelo="cel-direita" x={330} y={1210} largura={430} em={a.ini - 8} de="esquerda" telas={[{ em: 0, src: 'telas/real-simulado.png', toque: [195, 600] }, { em: revisa, src: 'telas/real-revisao.png' }]} />
+      <Obj nome="icone_simulados" x={800} y={870} tamanho={220} em={quando(a, 'simulados')} de="baixo" />
+      <Obj nome="icone_revisao" x={800} y={1300} tamanho={220} em={revisa} de="gira" giro={(useCurrentFrame() - revisa) * 1.5} />
+      <Etiqueta icone="icone_acerto" texto="Formato da prova" em={quando(a, 'formato')} x={600} y={1010} largura={400} />
+      <Etiqueta icone="icone_acerto" texto="Revisão dos erros" em={quando(a, 'errou')} x={600} y={1440} largura={400} />
       <AvisoMarca />
     </FundoMarca>
   );
@@ -198,8 +200,8 @@ const Oferta: React.FC<PropsCena> = ({ falas }) => {
       <Titulo texto="Depois, o curso / *completo.*" em={ate} faixa={M.petroleo} tamanho={104} />
       <Leque em={faca} ate={ate - 6} recolhe={ate - 4} />
       <Moeda em={ate + 6} />
-      <Obj nome="elemento_faisca" x={220} y={900} tamanho={110} em={preco} />
-      <Obj nome="elemento_faisca" x={880} y={1350} tamanho={90} em={preco + 4} />
+      <Obj nome="elemento_faisca" x={290} y={870} tamanho={110} em={preco} />
+      <Obj nome="elemento_faisca" x={790} y={1340} tamanho={90} em={preco + 4} />
       <Efeito nome="whoosh" em={ate + 6} volume={0.4} />
       <Efeito nome="ding" em={preco} volume={0.45} />
       <AvisoMarca />

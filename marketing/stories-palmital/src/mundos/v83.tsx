@@ -47,7 +47,6 @@ const Gancho: React.FC<PropsCena> = ({ falas }) => {
       <Titulo texto="Isso não é / *pra mim?*" em={quando(a, 'isso')} sai={eu - 10} />
       <Titulo texto="Eu nem sei / *por onde começar.*" em={eu} tamanho={104} />
       <Celular modelo="cel-frente" x={540} y={1260} largura={500} em={0} acende={6} telas={[{ em: 0, conteudo: <Bloqueio em={a.ini + 2} em2={quando(a, 'prefeitura')} /> }]} />
-      <Obj nome="icone_localizacao" x={175} y={1080} tamanho={210} em={quando(a, 'comecar') - 4} de="cima" />
       <Efeito nome="ding" em={a.ini + 2} volume={0.4} />
       <Efeito nome="ding" em={quando(a, 'prefeitura')} volume={0.3} />
       <AvisoMarca />
@@ -57,10 +56,10 @@ const Gancho: React.FC<PropsCena> = ({ falas }) => {
 
 /* Trilha do app com a Capi pulando --------------------------------------------------------------- */
 const NOS: { x: number; y: number; icone: Nome3D }[] = [
-  { x: 300, y: 1640, icone: 'icone_livro_portugues' },
-  { x: 760, y: 1440, icone: 'icone_matematica' },
-  { x: 330, y: 1190, icone: 'icone_conhecimentos_gerais' },
-  { x: 740, y: 930, icone: 'icone_medalha' },
+  { x: 330, y: 1640, icone: 'icone_livro_portugues' },
+  { x: 750, y: 1400, icone: 'icone_matematica' },
+  { x: 330, y: 1160, icone: 'icone_conhecimentos_gerais' },
+  { x: 750, y: 920, icone: 'icone_medalha' },
 ];
 const No: React.FC<{ x: number; y: number; icone: Nome3D; aceso: number; em: number }> = ({ x, y, icone, aceso, em }) => {
   const frame = useCurrentFrame();
@@ -90,7 +89,7 @@ const Meio: React.FC<PropsCena> = ({ falas, duracao }) => {
     if (frame >= p) atual = i;
   });
   const P = 16;
-  const de = atual < 0 ? { x: 150, y: 1830 } : NOS[atual];
+  const de = atual < 0 ? NOS[0] : NOS[atual];
   const prox = NOS[atual + 1];
   const t = prox ? interpolate(frame, [pulos[atual + 1] - P, pulos[atual + 1]], [0, 1], CLAMP) : 0;
   const alvo = prox ?? de;
@@ -135,9 +134,9 @@ const App: React.FC<PropsCena> = ({ falas }) => {
       <Titulo texto="O app mostra / *o caminho.*" em={quando(a, 'app')} />
       <Celular
         modelo="cel-esquerda"
-        x={710}
+        x={740}
         y={1190}
-        largura={500}
+        largura={470}
         em={a.ini - 8}
         de="direita"
         telas={[
@@ -148,7 +147,7 @@ const App: React.FC<PropsCena> = ({ falas }) => {
         ]}
       />
       {itens.map((it, i) => (
-        <Etiqueta key={it.texto} {...it} x={36} y={700 + i * 132} largura={400} de="esquerda" />
+        <Etiqueta key={it.texto} {...it} x={70} y={870 + i * 132} largura={380} de="esquerda" />
       ))}
       {itens.map((it) => (
         <Efeito key={it.em} nome="pop" em={it.em} volume={0.3} />
@@ -206,10 +205,10 @@ const Oferta: React.FC<PropsCena> = ({ falas }) => {
       <CartaoAcesso em={a.ini + 2} vira={vira} parc={quando(a, 'seis')} />
       <Obj nome="icone_coroa_acesso" x={880} y={700} tamanho={220} em={a.ini + 10} de="cima" giro={14} />
       {inclui.map((it, i) => (
-        <Etiqueta key={it.t} icone="icone_acerto" texto={it.t} em={it.em} x={150} y={1290 + i * 128} largura={780} />
+        <Etiqueta key={it.t} icone="icone_acerto" texto={it.t} em={it.em} x={130} y={1290 + i * 128} largura={820} />
       ))}
-      <Obj nome="elemento_faisca" x={150} y={760} tamanho={120} em={vira} />
-      <Obj nome="elemento_faisca" x={960} y={1180} tamanho={90} em={vira + 4} />
+      <Obj nome="elemento_faisca" x={130} y={700} tamanho={110} em={vira} />
+      <Obj nome="elemento_faisca" x={950} y={1200} tamanho={90} em={vira + 4} />
       <Efeito nome="whoosh" em={vira - 2} volume={0.4} />
       <Efeito nome="ding" em={vira + 8} volume={0.45} />
       <AvisoMarca />
