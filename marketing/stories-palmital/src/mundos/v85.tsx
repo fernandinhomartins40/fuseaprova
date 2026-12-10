@@ -168,8 +168,8 @@ const Meio: React.FC<PropsCena> = ({ falas }) => {
   const com = quando(a, 'com');
   return (
     <FundoMarca a={AMB.noite}>
-      <Titulo texto="Estudar sozinho / pro concurso da / *Prefeitura de Palmital?*" em={a.ini} sai={com - 10} faixa="#5B6B78" tamanho={86} />
-      <Titulo texto="O que cai no concurso da / *Prefeitura de Palmital.*" tamanho={86} em={com} />
+      <Titulo texto="Sozinho, / *cansa.*" em={a.ini} sai={com - 10} faixa="#5B6B78" tamanho={124} />
+      <Titulo texto="Com caminho, / *fica leve.*" em={com} />
       <Arruma
         arruma={com + 4}
         itens={[
@@ -191,13 +191,12 @@ const App: React.FC<PropsCena> = ({ falas }) => {
   const revisa = quando(a, 'revisa');
   return (
     <FundoMarca a={AMB.turquesa}>
-      <Titulo texto="Treine pro concurso da / *Prefeitura de Palmital.*" tamanho={86} em={a.ini} />
+      <Titulo texto="Treine / *até a prova.*" em={a.ini} />
       <Celular modelo="cel-direita" x={330} y={1210} largura={430} em={a.ini - 8} de="esquerda" telas={[{ em: 0, src: 'telas/real-simulado.png', toque: [195, 600] }, { em: revisa, src: 'telas/real-revisao.png' }]} />
       <Obj nome="icone_simulados" x={800} y={860} tamanho={200} em={quando(a, 'simulados')} de="baixo" />
-      <Obj nome="icone_revisao" x={800} y={1380} tamanho={200} em={revisa} de="gira" giro={(useCurrentFrame() - revisa) * 1.5} />
+      <Obj nome="icone_revisao" x={800} y={1300} tamanho={200} em={revisa} de="gira" giro={(useCurrentFrame() - revisa) * 1.5} />
       <Etiqueta icone="icone_acerto" texto="Formato da prova da banca FAU" letra={34} em={quando(a, 'formato')} x={590} y={990} largura={430} />
-      <Etiqueta icone="icone_localizacao" texto="Do concurso da Prefeitura de Palmital" letra={34} em={quando(a, 'banca')} x={590} y={1125} largura={430} />
-      <Etiqueta icone="icone_acerto" texto="Revisão dos erros" em={quando(a, 'errou')} letra={34} x={590} y={1510} largura={430} />
+      <Etiqueta icone="icone_acerto" texto="Revisão dos erros" em={quando(a, 'errou')} letra={34} x={590} y={1430} largura={430} />
       <AvisoMarca />
     </FundoMarca>
   );
@@ -280,7 +279,7 @@ const Fecho: React.FC<PropsCena> = ({ falas }) => {
   const bate = frame % 30 < 4 ? Math.sin(((frame % 30) / 4) * Math.PI) * 6 : 0; // relógio bate a cada segundo
   return (
     <FundoMarca a={AMB.petroleo}>
-      <Titulo texto="Estude pra passar / no concurso da / *Prefeitura de Palmital.*" em={a.ini} tamanho={86} />
+      <Titulo texto="Não deixe / *pra depois.*" em={a.ini} tamanho={118} />
       <Obj nome="icone_relogio" x={540} y={1060} tamanho={520} em={a.ini + 2} de="baixo" giro={bate} brilho="rgba(255,120,50,0.35)" />
       <BotaoSite em={quando(a, 'acesse')} y={1460} />
       {[0, 30, 60].map((d) => (

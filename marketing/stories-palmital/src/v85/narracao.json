@@ -111,8 +111,8 @@
   "meio": [
     {
       "arquivo": "audio/v85/voz-meio-1.wav",
-      "segundos": 8.548,
-      "texto": "Estudar sozinho pro concurso da Prefeitura de Palmital, sem saber o que cai, cansa. Com um caminho pronto, fica leve.",
+      "segundos": 6.392,
+      "texto": "Estudar sozinho, sem saber o que cai, cansa. Com um caminho pronto, fica leve.",
       "palavras": [
         [
           "estudar",
@@ -123,76 +123,52 @@
           0.56
         ],
         [
-          "pro",
-          1.22
-        ],
-        [
-          "concurso",
-          1.38
-        ],
-        [
-          "da",
-          1.92
-        ],
-        [
-          "prefeitura",
-          2.04
-        ],
-        [
-          "de",
-          2.62
-        ],
-        [
-          "palmital",
-          2.74
-        ],
-        [
           "sem",
-          3.72
+          1.54
         ],
         [
           "saber",
-          3.98
+          1.76
         ],
         [
           "o",
-          4.32
+          2.06
         ],
         [
           "que",
-          4.4
+          2.14
         ],
         [
           "cai",
-          4.6
+          2.36
         ],
         [
           "cansa",
-          5.26
+          3.02
         ],
         [
           "com",
-          6.28
+          4.059
         ],
         [
           "um",
-          6.44
+          4.2
         ],
         [
           "caminho",
-          6.56
+          4.32
         ],
         [
           "pronto",
-          7.06
+          4.82
         ],
         [
           "fica",
-          7.82
+          5.62
         ],
         [
           "leve",
-          8.1
+          5.92
         ]
       ]
     }
@@ -200,8 +176,8 @@
   "app": [
     {
       "arquivo": "audio/v85/voz-app-1.wav",
-      "segundos": 8.964,
-      "texto": "No Fuse Aprova, você faz simulados no formato da prova da FAU, a banca que realiza o concurso da Prefeitura de Palmital, e revisa o que errou.",
+      "segundos": 7.038,
+      "texto": "No Fuse Aprova, você faz simulados no formato da prova da FAU, a banca do concurso, e revisa o que errou.",
       "palavras": [
         [
           "no",
@@ -209,107 +185,83 @@
         ],
         [
           "fuzi",
-          0.28
+          0.26
         ],
         [
           "aprova",
-          0.58
+          0.56
         ],
         [
           "voce",
-          1.44
+          1.36
         ],
         [
           "faz",
-          1.72
+          1.64
         ],
         [
           "simulados",
-          1.94
+          1.84
         ],
         [
           "no",
-          2.62
+          2.52
         ],
         [
           "formato",
-          2.78
+          2.68
         ],
         [
           "da",
-          3.22
+          3.14
         ],
         [
           "prova",
-          3.38
+          3.32
         ],
         [
           "da",
-          3.68
+          3.6
         ],
         [
           "fau",
-          3.94
+          3.84
         ],
         [
           "a",
-          4.5
+          4.42
         ],
         [
           "banca",
-          4.64
+          4.56
         ],
         [
-          "que",
-          5.02
-        ],
-        [
-          "realiza",
-          5.16
-        ],
-        [
-          "o",
-          5.56
+          "do",
+          4.82
         ],
         [
           "concurso",
-          5.64
-        ],
-        [
-          "da",
-          6.16
-        ],
-        [
-          "prefeitura",
-          6.28
-        ],
-        [
-          "de",
-          6.8
-        ],
-        [
-          "palmital",
-          6.92
+          4.94
         ],
         [
           "e",
-          7.74
+          5.84
         ],
         [
           "revisa",
-          7.86
+          5.96
         ],
         [
           "o",
-          8.38
+          6.46
         ],
         [
           "que",
-          8.46
+          6.54
         ],
         [
           "errou",
-          8.6
+          6.66
         ]
       ]
     }
@@ -458,92 +410,56 @@
   "fecho": [
     {
       "arquivo": "audio/v85/voz-fecho-1.wav",
-      "segundos": 9.035,
-      "texto": "Não deixe pra depois: estude pra passar no concurso da Prefeitura de Palmital. Acesse: Fuse Aprova, ponto com, ponto bê érre.",
+      "segundos": 5.58,
+      "texto": "Não deixe pra depois. Acesse: Fuse Aprova, ponto com, ponto bê érre.",
       "palavras": [
         [
           "nao",
-          0.1
+          0.08
         ],
         [
           "deixe",
-          0.34
+          0.32
         ],
         [
           "pra",
-          0.66
+          0.62
         ],
         [
           "depois",
-          0.82
-        ],
-        [
-          "estude",
-          1.82
-        ],
-        [
-          "pra",
-          2.48
-        ],
-        [
-          "passar",
-          2.64
-        ],
-        [
-          "no",
-          2.98
-        ],
-        [
-          "concurso",
-          3.1
-        ],
-        [
-          "da",
-          3.58
-        ],
-        [
-          "prefeitura",
-          3.7
-        ],
-        [
-          "de",
-          4.22
-        ],
-        [
-          "palmital",
-          4.34
+          0.76
         ],
         [
           "acesse",
-          5.34
+          1.74
         ],
         [
           "fuzi",
-          6.34
+          2.76
         ],
         [
           "aprova",
-          6.66
+          3.08
         ],
         [
           "ponto",
-          7.44
+          3.82
         ],
         [
           "com",
-          7.84
+          4.22
         ],
         [
           "ponto",
-          8.2
+          4.58
         ],
         [
           "be",
-          8.5
+          4.9
         ],
         [
           "erre",
-          8.72
+          5.12
         ]
       ]
     }
