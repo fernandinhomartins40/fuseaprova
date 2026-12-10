@@ -1,194 +1,201 @@
-// v84 "Como funciona" — mundo ESTÚDIO: filme de produto claro (marfim + petróleo), números de cerâmica 3D,
-// texto centralizado entrando do desfoque, transições de travessia (zoom) e chicote lateral.
+// v84 "Como funciona" — identidade da marca no fundo claro do app (marfim + petróleo + laranja), com elementos novos:
+// objetos 3D que caem e se acomodam em volta do celular, barra de progresso 3D dos passos, alvo que acerta a maleta,
+// X que vira lâmpada e o preço numa tela de compra no próprio celular.
 import React from 'react';
-import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
-import type { PropsCena } from '../comum';
+import { Img, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { CenaMarcaSite, type PropsCena } from '../comum';
 import { Efeito } from '../componentes';
 import { fonte } from '../tema';
-import { Aviso, EstiloFrase, Frase, Grao, Placa, Tela, Vidro, atravessa, chicote, quando } from './kit';
+import { atravessa, chicote, quando, SW } from './kit';
+import { AMB, AvisoMarca, BotaoSite, Celular, Etiqueta, FundoMarca, M, Nome3D, Obj, Titulo } from './marca';
 
-const PETROLEO = '#00454C';
-const LARANJA = '#F25C14';
-const EST: EstiloFrase = { tamanho: 118, cor: PETROLEO, corD: LARANJA, alinha: 'center', entrada: 'foco', brilho: false, peso: 800 };
-const VIDRO_CLARO = { tom: 'rgba(255,255,255,0.62)', borda: 'rgba(0,84,93,0.14)' };
-const AVISO = 'rgba(0,69,76,0.55)';
+const CLAMP = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
+const C = true; // fundo claro
 
-/** Rótulo "PASSO N" com traço que cresce dos dois lados. */
-const Passo: React.FC<{ n: number; em: number }> = ({ n, em }) => {
+/** Objetos que caem do alto, quicam e se acomodam em volta do celular. */
+const Chuva: React.FC<{ em: number; itens: { nome: Nome3D; x: number; y: number; t: number }[] }> = ({ em, itens }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const m = spring({ frame: frame - em, fps, config: { damping: 20, stiffness: 120 } });
   return (
-    <div style={{ position: 'absolute', top: 150, width: '100%', display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 22, opacity: Math.min(1, m * 1.5) }}>
-      <div style={{ width: 90 * m, height: 3, background: LARANJA, borderRadius: 2 }} />
-      <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 34, letterSpacing: `${0.1 + (1 - m) * 0.4}em`, color: LARANJA }}>PASSO {n}</div>
-      <div style={{ width: 90 * m, height: 3, background: LARANJA, borderRadius: 2 }} />
+    <>
+      {itens.map((it, i) => {
+        const t0 = em + i * 5;
+        if (frame < t0) return null;
+        const m = spring({ frame: frame - t0, fps, config: { damping: 7, stiffness: 120, mass: 0.8 } });
+        const giro = (1 - m) * (random(`g${i}`) > 0.5 ? 140 : -140) + Math.sin(frame / 28 + i) * 4;
+        const boia = Math.sin(frame / 24 + i) * 8 * Math.min(1, (frame - t0) / 30);
+        return (
+          <div key={it.nome} style={{ position: 'absolute', left: it.x - it.t / 2, top: it.y - it.t / 2, width: it.t, height: it.t }}>
+            <div style={{ position: 'absolute', left: it.t * 0.2, right: it.t * 0.2, bottom: -it.t * 0.05, height: it.t * 0.1, borderRadius: '50%', background: 'rgba(0,60,66,0.25)', filter: 'blur(10px)', opacity: m }} />
+            <Img src={staticFile(`img/marca3d/${it.nome}.png`)} style={{ width: it.t, height: it.t, objectFit: 'contain', transform: `translateY(${-(1 - m) * 1400 + boia}px) rotate(${giro}deg)`, filter: 'drop-shadow(0 16px 18px rgba(0,50,56,0.25))' }} />
+          </div>
+        );
+      })}
+    </>
+  );
+};
+
+/** Barra de progresso 3D dos 3 passos (estilo do app). */
+const Barra: React.FC<{ passo: number; em: number }> = ({ passo, em }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const m = spring({ frame: frame - em, fps, config: { damping: 18, stiffness: 90 } });
+  const cheio = (passo - 1 + m) / 3;
+  return (
+    <div style={{ position: 'absolute', left: 140, top: 690, width: 800 }}>
+      <div style={{ position: 'relative', height: 34, borderRadius: 17, background: '#E4E0D6', boxShadow: 'inset 0 4px 0 rgba(0,0,0,0.08)' }}>
+        <div style={{ position: 'absolute', left: 0, top: 0, bottom: 0, width: `${cheio * 100}%`, borderRadius: 17, background: `linear-gradient(180deg, ${M.laranjaVivo}, ${M.laranja})`, boxShadow: '0 5px 0 #A8380B' }}>
+          <div style={{ position: 'absolute', left: 16, right: 16, top: 6, height: 8, borderRadius: 4, background: 'rgba(255,255,255,0.4)' }} />
+        </div>
+      </div>
+      {[1, 2, 3].map((n) => {
+        const ok = n <= passo;
+        return (
+          <div key={n} style={{ position: 'absolute', top: -23, left: `${(n / 3) * 100}%`, marginLeft: -40, width: 80, height: 80, borderRadius: 40, background: ok ? M.petroleo : '#fff', border: `5px solid ${ok ? M.petroleo : '#E4E0D6'}`, boxShadow: ok ? '0 6px 0 #00363C' : 'none', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 42, color: ok ? '#fff' : '#B9B3A6', transform: `scale(${n === passo ? 1 + Math.sin(Math.min(1, m) * Math.PI) * 0.25 : 1})`, boxSizing: 'border-box' }}>
+            {n}
+          </div>
+        );
+      })}
     </div>
   );
 };
 
-const Chips: React.FC<{ itens: { t: string; em: number }[]; y: number }> = ({ itens, y }) => (
-  <>
-    {itens.map((it, i) => (
-      <Vidro key={it.t} em={it.em} x={50 + i * 335} y={y} largura={310} pad="20px 0" raio={50} {...VIDRO_CLARO}>
-        <div style={{ textAlign: 'center', fontFamily: fonte.corpo, fontWeight: 900, fontSize: 34, color: PETROLEO }}>{it.t}</div>
-      </Vidro>
-    ))}
-  </>
-);
-
-const Gancho: React.FC<PropsCena> = ({ falas, duracao }) => {
+const Gancho: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
+  const acha = quando(a, 'acha');
   const olha = quando(a, 'olha');
   return (
-    <AbsoluteFill>
-      <Placa nome="b1-macro-celular" foco={[470, 990]} cam={[{ f: 0, s: 1.0, r: 3 }, { f: duracao, s: 1.3, r: 0 }]}>
-        <Tela nome="b1-macro-celular" acende={olha} telas={[{ em: 0, src: 'telas/real-inicio.png' }]} />
-      </Placa>
-      <Frase fala={a} x={60} y={190} estilo={{ ...EST, tamanho: 92 }} sai={olha - 6} linhas={[['Quer', 'estudar', 'pro'], ['concurso', 'de', { t: 'Palmital?', d: true }]]} />
-      <Frase fala={a} x={60} y={190} estilo={EST} linhas={[['Olha', 'como', 'é'], [{ t: 'simples.', d: true }]]} />
-      <Grao forca={0.08} />
+    <FundoMarca a={AMB.marfim}>
+      <Titulo claro texto="Quer estudar pro / *concurso de Palmital?*" em={a.ini} sai={acha - 10} tamanho={98} />
+      <Titulo claro texto="Acha / *difícil?*" em={acha} sai={olha - 10} tamanho={124} />
+      <Titulo claro texto="É simples / *no celular.*" em={olha} />
+      <Celular modelo="cel-frente" x={540} y={1250} largura={470} em={a.ini - 4} acende={olha} sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, src: 'telas/real-inicio.png' }]} />
+      <Chuva
+        em={olha + 4}
+        itens={[
+          { nome: 'icone_livro_portugues', x: 170, y: 900, t: 220 },
+          { nome: 'icone_matematica', x: 905, y: 960, t: 200 },
+          { nome: 'icone_relogio', x: 150, y: 1420, t: 210 },
+          { nome: 'icone_simulados', x: 925, y: 1460, t: 200 },
+        ]}
+      />
       <Efeito nome="ding" em={olha} volume={0.4} />
-      <Aviso cor={AVISO} />
-    </AbsoluteFill>
+      <AvisoMarca claro />
+    </FundoMarca>
   );
 };
 
-const PassoCena: React.FC<PropsCena & { n: number; placa: string; foco: [number, number]; lado: 1 | -1; telas: (a: PropsCena['falas'][number]) => { em: number; src: string; toque?: [number, number] }[]; titulo: (a: PropsCena['falas'][number]) => React.ReactNode; extra?: (a: PropsCena['falas'][number]) => React.ReactNode }> = ({ falas, duracao, n, placa, foco, lado, telas, titulo, extra }) => {
+const Cargo: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
+  const frame = useCurrentFrame();
+  const mostra = quando(a, 'mostra');
+  // o alvo voa até a maleta e "crava"
+  const v = interpolate(frame, [mostra - 2, mostra + 12], [0, 1], { ...CLAMP, easing: (x) => x * x });
   return (
-    <AbsoluteFill>
-      <Placa nome={placa} foco={foco} cam={[{ f: 0, s: 1.14, x: 50 * lado, r: 1.5 * lado }, { f: duracao, s: 1.06, x: -30 * lado, r: -0.5 * lado }]}>
-        <Tela nome={placa} telas={telas(a)} />
-      </Placa>
-      <Passo n={n} em={a.ini - 2} />
-      {titulo(a)}
-      {extra?.(a)}
-      <Grao forca={0.08} />
-      <Aviso cor={AVISO} />
-    </AbsoluteFill>
-  );
-};
-
-const Cargo: React.FC<PropsCena> = (p) => (
-  <PassoCena
-    {...p}
-    n={1}
-    placa="b2-numero-1"
-    foco={[600, 950]}
-    lado={1}
-    telas={(a) => [
-      { em: 0, src: 'telas/real-edital.png', toque: [195, 520] },
-      { em: quando(a, 'mostra'), src: 'telas/edital-perfil.png' },
-    ]}
-    titulo={(a) => <Frase fala={a} x={60} y={230} estilo={EST} linhas={[[{ t: 'Escolha', k: 'escolhe' }, 'o'], ['seu', { t: 'cargo.', d: true }]]} />}
-    extra={(a) => (
-      <Vidro em={quando(a, 'so')} x={140} y={1640} largura={800} pad="24px 0" raio={50} {...VIDRO_CLARO}>
-        <div style={{ textAlign: 'center', fontFamily: fonte.corpo, fontWeight: 900, fontSize: 40, color: PETROLEO }}>Só o que cai na sua prova</div>
-      </Vidro>
-    )}
-  />
-);
-
-const Licao: React.FC<PropsCena> = (p) => (
-  <PassoCena
-    {...p}
-    n={2}
-    placa="b3-numero-2"
-    foco={[420, 950]}
-    lado={-1}
-    telas={(a) => [
-      { em: 0, src: 'telas/real-trilha.png', toque: [195, 380] },
-      { em: quando(a, 'minutos'), src: 'telas/06-Acerto.png' },
-    ]}
-    titulo={(a) => <Frase fala={a} x={60} y={230} estilo={EST} linhas={[['Lições'], [{ t: 'curtas.', d: true }]]} />}
-    extra={(a) => <Chips y={1600} itens={[{ t: 'No ônibus', em: quando(a, 'onibus') }, { t: 'Na fila', em: quando(a, 'fila') }, { t: 'No intervalo', em: quando(a, 'intervalo') }]} />}
-  />
-);
-
-const Questao: React.FC<PropsCena> = (p) => (
-  <PassoCena
-    {...p}
-    n={3}
-    placa="b4-numero-3"
-    foco={[620, 950]}
-    lado={1}
-    telas={(a) => [
-      { em: 0, src: 'telas/05-Pergunta.png', toque: [195, 560] },
-      { em: quando(a, 'errou'), src: 'telas/07-Erro.png' },
-    ]}
-    titulo={(a) => (
-      <>
-        <Frase fala={a} x={60} y={230} estilo={{ ...EST, tamanho: 104 }} sai={quando(a, 'errou') - 6} linhas={[['Questões'], ['estilo', { t: 'FAU.', k: 'fau', d: true }]]} />
-        <Frase fala={a} x={60} y={230} estilo={EST} linhas={[[{ t: 'Errou?', d: true }], ['O', 'app', 'explica.']]} />
-      </>
-    )}
-  />
-);
-
-const Preco: React.FC<{ a: PropsCena['falas'][number]; y: number }> = ({ a, y }) => {
-  const preco = quando(a, 'cento');
-  return (
-    <Vidro em={quando(a, 'ate') - 4} x={110} y={y} largura={860} pad="30px 40px 36px" {...VIDRO_CLARO}>
-      <div style={{ position: 'relative', height: 330, textAlign: 'center' }}>
-        <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 32, letterSpacing: '0.14em', color: PETROLEO, opacity: 0.8 }}>ATÉ 21 DE DEZEMBRO</div>
-        <Frase fala={a} x={-40} y={50} largura={860} estilo={{ ...EST, tamanho: 210 }} linhas={[[{ t: 'R$', em: preco - 2 }, { t: '197', d: true, em: preco }]]} />
-        <Frase fala={a} x={-40} y={270} largura={860} estilo={{ ...EST, tamanho: 46 }} linhas={[['em', 'até', { t: '6x', k: 'seis', d: true }]]} />
+    <FundoMarca a={AMB.marfim}>
+      <Titulo claro texto="Escolha / *o seu cargo.*" em={a.ini} />
+      <Barra passo={1} em={a.ini} />
+      <Celular modelo="cel-direita" x={370} y={1250} largura={470} em={a.ini - 6} de="esquerda" sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, src: 'telas/real-edital.png', toque: [195, 520] }, { em: mostra, src: 'telas/edital-perfil.png' }]} />
+      <Obj nome="icone_especificos_cargo" x={830} y={1250} tamanho={300} em={a.ini + 6} de="baixo" />
+      <div style={{ position: 'absolute', left: 0, top: 0, transform: `translate(${interpolate(v, [0, 1], [1100, 0])}px, ${interpolate(v, [0, 1], [-500, 0])}px)` }}>
+        <Obj nome="icone_alvo" x={830} y={980} tamanho={190} em={mostra - 4} flutua={0.3} />
       </div>
-    </Vidro>
+      <Etiqueta claro icone="icone_acerto" texto="Só o que cai na sua prova" em={quando(a, 'so')} x={130} y={1680} largura={820} />
+      <Efeito nome="pop" em={mostra + 12} volume={0.45} />
+      <AvisoMarca claro />
+    </FundoMarca>
   );
 };
 
-const Oferta: React.FC<PropsCena> = ({ falas, duracao }) => {
+const Licao: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   return (
-    <AbsoluteFill>
-      <Placa nome="b5-heroi-celular" foco={[512, 820]} cam={[{ f: 0, s: 1.45 }, { f: Math.round(duracao * 0.45), s: 1.02 }, { f: duracao, s: 1.0 }]}>
-        <Tela nome="b5-heroi-celular" reflexo={0.4} telas={[{ em: 0, src: 'telas/real-ofensiva.png' }]} />
-      </Placa>
-      <Frase fala={a} x={60} y={130} estilo={{ ...EST, tamanho: 74, entrelinha: 1.08 }} linhas={[['O', { t: 'curso preparatório', k: 'curso', d: true }], ['do', 'concurso', 'de', 'Palmital']]} />
-      <Preco a={a} y={1180} />
-      <Grao forca={0.08} />
-      <Efeito nome="ding" em={quando(a, 'cento')} volume={0.45} />
-      <Aviso cor="rgba(255,255,255,0.7)" />
-    </AbsoluteFill>
+    <FundoMarca a={AMB.marfim}>
+      <Titulo claro texto="Lições / *curtas.*" em={a.ini} tamanho={124} />
+      <Barra passo={2} em={a.ini} />
+      <Celular modelo="cel-esquerda" x={720} y={1230} largura={460} em={a.ini - 6} de="direita" sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, src: 'telas/real-trilha.png', toque: [195, 380] }, { em: quando(a, 'minutos'), src: 'telas/06-Acerto.png' }]} />
+      <Obj nome="icone_relogio" x={250} y={880} tamanho={270} em={quando(a, 'minutos') - 6} de="gira" />
+      <Etiqueta claro icone="icone_localizacao" texto="No ônibus" em={quando(a, 'onibus')} x={40} y={1130} largura={410} de="esquerda" />
+      <Etiqueta claro icone="icone_perfil" texto="Na fila" em={quando(a, 'fila')} x={40} y={1262} largura={410} de="esquerda" />
+      <Etiqueta claro icone="icone_play" texto="No intervalo" em={quando(a, 'intervalo')} x={40} y={1394} largura={410} de="esquerda" />
+      <AvisoMarca claro />
+    </FundoMarca>
   );
 };
 
-const Fecho: React.FC<PropsCena> = ({ falas, duracao }) => {
+const Questao: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
+  const errou = quando(a, 'errou');
+  const explica = quando(a, 'explica');
   return (
-    <AbsoluteFill>
-      <Placa nome="b5-heroi-celular" foco={[512, 820]} cam={[{ f: 0, s: 1.0 }, { f: duracao, s: 1.12 }]}>
-        <Tela nome="b5-heroi-celular" reflexo={0.4} telas={[{ em: 0, src: 'telas/real-trilha.png' }]} />
-      </Placa>
-      <Frase fala={a} x={60} y={140} estilo={{ ...EST, tamanho: 170 }} linhas={[['Comece'], [{ t: 'hoje.', d: true }]]} />
-      <Vidro em={quando(a, 'acesse')} x={140} y={1600} largura={800} pad="26px 0" raio={60} tom="rgba(0,45,50,0.55)" borda="rgba(255,255,255,0.3)">
-        <div style={{ textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 64, color: '#fff' }}>fuseaprova.com.br</div>
-      </Vidro>
-      <Grao forca={0.08} />
-      <Aviso cor="rgba(255,255,255,0.7)" />
-    </AbsoluteFill>
+    <FundoMarca a={AMB.marfim}>
+      <Titulo claro texto="Questões / *da banca FAU.*" em={a.ini} sai={errou - 10} />
+      <Titulo claro texto="Errou? / *O app explica.*" em={errou} />
+      <Barra passo={3} em={a.ini} />
+      <Celular modelo="cel-direita" x={370} y={1250} largura={470} em={a.ini - 6} de="esquerda" sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, src: 'telas/05-Pergunta.png', toque: [195, 560] }, { em: errou, src: 'telas/07-Erro.png' }]} />
+      <Obj nome="icone_erro" x={830} y={1150} tamanho={240} em={errou} de="gira" sai={explica - 4} />
+      <Obj nome="icone_dica" x={830} y={1150} tamanho={290} em={explica} brilho="rgba(255,190,60,0.55)" />
+      <Efeito nome="pop" em={errou} volume={0.4} />
+      <Efeito nome="ding" em={explica} volume={0.4} />
+      <AvisoMarca claro />
+    </FundoMarca>
   );
 };
 
-const Marca: React.FC<PropsCena> = () => {
+/** Tela de compra no estilo do app (390×844): o preço aparece quando é dito. */
+const Compra: React.FC<{ preco: number; parc: number }> = ({ preco, parc }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const m = spring({ frame: frame - 4, fps, config: { damping: 18, stiffness: 110 } });
+  const p = spring({ frame: frame - preco, fps, config: { damping: 12, stiffness: 160 } });
+  const q = interpolate(frame, [parc, parc + 8], [0, 1], CLAMP);
   return (
-    <AbsoluteFill style={{ background: '#FAF8F2' }}>
-      <AbsoluteFill style={{ background: 'radial-gradient(ellipse 70% 45% at 50% 48%, #ffffff 0%, #FAF8F2 55%, #EDE7DA 100%)' }} />
-      <div style={{ position: 'absolute', left: 140, top: 660, width: 800, opacity: m, transform: `scale(${0.88 + 0.12 * m})`, filter: `blur(${(1 - m) * 12}px)` }}>
-        <Img src={staticFile('img/mundos/logo.png')} style={{ width: 800 }} />
+    <div style={{ width: SW, height: 844, background: M.marfim, fontFamily: fonte.corpo, position: 'relative' }}>
+      <div style={{ padding: '58px 22px 0', display: 'flex', alignItems: 'center', gap: 10 }}>
+        <Img src={staticFile('img/mundos/logo.png')} style={{ height: 40 }} />
       </div>
-      <div style={{ position: 'absolute', top: 1110, width: '100%', textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 60, color: PETROLEO, opacity: interpolate(frame, [10, 22], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) }}>fuseaprova.com.br</div>
-      <Grao forca={0.06} />
-    </AbsoluteFill>
+      <div style={{ margin: '26px 18px 0', borderRadius: 24, background: `linear-gradient(160deg, ${M.turquesa}, ${M.petroleo})`, padding: '22px 22px 26px', color: '#fff' }}>
+        <div style={{ fontSize: 13, fontWeight: 900, letterSpacing: '0.14em', opacity: 0.8 }}>CURSO PREPARATÓRIO</div>
+        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 28, lineHeight: 1.05, marginTop: 6 }}>Prefeitura de Palmital</div>
+        <div style={{ fontSize: 14, fontWeight: 700, marginTop: 10, opacity: 0.9 }}>Trilha do cargo · questões da FAU · simulados · videoaulas</div>
+      </div>
+      <div style={{ margin: '22px 18px 0', borderRadius: 24, background: '#fff', padding: '20px 22px', boxShadow: '0 6px 0 #E8E2D4' }}>
+        <div style={{ fontSize: 13, fontWeight: 900, letterSpacing: '0.12em', color: M.laranja }}>ATÉ 21 DE DEZEMBRO</div>
+        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 66, color: M.petroleo, lineHeight: 1.1, transform: `scale(${0.6 + 0.4 * p})`, transformOrigin: 'left center', opacity: p }}>R$ 197</div>
+        <div style={{ fontSize: 17, fontWeight: 800, color: '#6B7079', opacity: q }}>ou em até 6x</div>
+      </div>
+      <div style={{ position: 'absolute', left: 18, right: 18, bottom: 60, padding: '18px 0', borderRadius: 20, background: M.laranjaVivo, boxShadow: '0 6px 0 #A8380B', textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 24, color: '#fff' }}>COMEÇAR AGORA</div>
+    </div>
+  );
+};
+
+const Oferta: React.FC<PropsCena> = ({ falas }) => {
+  const [a] = falas;
+  const preco = quando(a, 'cento');
+  return (
+    <FundoMarca a={AMB.marfim}>
+      <Titulo claro texto="O preparatório / *de Palmital.*" em={a.ini} />
+      <Celular modelo="cel-frente" x={540} y={1240} largura={500} em={a.ini - 6} de="zoom" sombra="rgba(0,50,56,0.35)" telas={[{ em: 0, conteudo: <Compra preco={preco} parc={quando(a, 'seis')} /> }]} />
+      <Obj nome="icone_medalha" x={880} y={820} tamanho={220} em={preco} de="gira" />
+      <Obj nome="elemento_faisca" x={190} y={1500} tamanho={120} em={preco + 4} />
+      <Efeito nome="ding" em={preco} volume={0.45} />
+      <AvisoMarca claro />
+    </FundoMarca>
+  );
+};
+
+const Fecho: React.FC<PropsCena> = ({ falas }) => {
+  const [a] = falas;
+  return (
+    <FundoMarca a={AMB.marfim}>
+      <Titulo claro texto="Comece / *hoje.*" em={a.ini} tamanho={130} />
+      <Obj nome="mascote_boas_vindas" x={540} y={1080} tamanho={580} em={a.ini + 2} de="baixo" brilho="rgba(255,150,70,0.25)" />
+      <BotaoSite em={quando(a, 'acesse')} y={1460} />
+      <AvisoMarca claro />
+    </FundoMarca>
   );
 };
 
 export const V84 = {
-  cenas: { gancho: Gancho, cargo: Cargo, licao: Licao, questao: Questao, oferta: Oferta, fecho: Fecho, marca: Marca },
+  cenas: { gancho: Gancho, cargo: Cargo, licao: Licao, questao: Questao, oferta: Oferta, fecho: Fecho, marca: CenaMarcaSite },
   transicoes: [atravessa(), chicote()],
 };
