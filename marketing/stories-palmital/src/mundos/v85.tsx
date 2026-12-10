@@ -2,7 +2,7 @@
 // virar folhas até o 27, materiais soltos que se alinham com check, leque de 20 cartas de questões, moeda do preço
 // e relógio que bate os segundos. Transição: cortina diagonal laranja + petróleo.
 import React from 'react';
-import { Img, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { Easing, Img, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { CenaMarcaSite, type PropsCena } from '../comum';
 import { Efeito } from '../componentes';
 import { fonte } from '../tema';
@@ -11,37 +11,99 @@ import { AMB, AvisoMarca, BotaoSite, Celular, cortina, Etiqueta, FundoMarca, M, 
 
 const CLAMP = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
-/** Calendário de mesa de virar folhas: passa de `de` até 27 e circula. */
-const Folhinha: React.FC<{ em: number; circula: number }> = ({ em, circula }) => {
+const SEMANA: Record<number, string> = { 19: 'sábado', 20: 'domingo', 21: 'segunda', 22: 'terça', 23: 'quarta', 24: 'quinta', 25: 'sexta', 26: 'sábado', 27: 'domingo' };
+const DIAS = [19, 20, 21, 22, 23, 24, 25, 26, 27];
+const CW = 620; // largura da folha
+const CH = 500; // altura da folha
+const ANEIS = Array.from({ length: 12 }, (_, i) => 52 + i * ((CW - 104) / 11));
+
+/** Uma folha do calendário: papel, furos, faixa do mês, número grande e dia da semana. */
+const Pagina: React.FC<{ dia: number }> = ({ dia }) => (
+  <div style={{ position: 'absolute', inset: 0, borderRadius: '6px 6px 22px 22px', overflow: 'hidden', background: 'linear-gradient(180deg, #FFFFFF 0%, #FBF8F1 55%, #EFE8DA 100%)', boxShadow: 'inset 0 -6px 14px rgba(120,90,50,0.12)' }}>
+    <div style={{ position: 'absolute', inset: 0, background: 'repeating-linear-gradient(90deg, rgba(120,90,50,0.025) 0 2px, transparent 2px 5px)' }} />
+    {ANEIS.map((x) => <div key={x} style={{ position: 'absolute', left: x - 9, top: 10, width: 18, height: 18, borderRadius: 9, background: 'radial-gradient(circle at 50% 35%, #1d2a2c, #3d4a4c)' }} />)}
+    <div style={{ position: 'absolute', left: 26, right: 26, top: 42, height: 86, borderRadius: 16, background: `linear-gradient(180deg, ${M.laranjaVivo}, ${M.laranja})`, boxShadow: 'inset 0 2px 0 rgba(255,255,255,0.35), 0 4px 0 #A8380B', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 50, color: '#fff', letterSpacing: '0.12em' }}>DEZEMBRO 2026</div>
+    <div style={{ position: 'absolute', left: 0, right: 0, top: 120, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 300, lineHeight: 1, color: dia === 27 ? M.laranja : M.petroleo, textShadow: '0 4px 0 rgba(0,0,0,0.06)' }}>{dia}</div>
+    <div style={{ position: 'absolute', left: 0, right: 0, bottom: 34, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 46, color: M.turquesa, letterSpacing: '0.2em', textTransform: 'uppercase' }}>{SEMANA[dia]}</div>
+  </div>
+);
+
+/** Quantas folhas já viraram (contínuo): acelera de 19 a 26 e a última vira devagar, pousando no 27 em `pousa`. */
+const virou = (f: number, ini: number, pousa: number) => {
+  const ultima = pousa - 22;
+  if (f <= ini) return 0;
+  if (f < ultima) return (DIAS.length - 2) * Math.pow((f - ini) / (ultima - ini), 1.8);
+  return DIAS.length - 2 + interpolate(f, [ultima, pousa], [0, 1], { ...CLAMP, easing: Easing.inOut(Easing.cubic) });
+};
+
+/** Laço de marcador feito à mão em volta do número (duas voltas imperfeitas). */
+const LACO = (() => {
+  const pts: string[] = [];
+  for (let i = 0; i <= 120; i++) {
+    const t = -0.35 + (i / 120) * (Math.PI * 2 + 0.75);
+    const r = 1 + Math.sin(t * 3 + 0.6) * 0.035 + (t > Math.PI * 2 - 0.35 ? 0.07 : 0);
+    pts.push(`${(CW / 2 + Math.cos(t) * 228 * r).toFixed(1)},${(330 + Math.sin(t) * 168 * r).toFixed(1)}`);
+  }
+  return 'M' + pts.join(' L');
+})();
+
+/** Calendário de mesa realista: capa dura petróleo, espiral cromada, folhas que viram em 3D até o 27, laço e post-it. */
+const Folhinha: React.FC<{ em: number; pousa: number }> = ({ em, pousa }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const m = spring({ frame: frame - em, fps, config: { damping: 14, stiffness: 110 } });
-  const DIAS = [19, 20, 21, 22, 23, 24, 25, 26, 27];
-  const passo = 4; // quadros por folha
-  const ini = em + 10;
-  const idx = Math.max(0, Math.min(DIAS.length - 1, Math.floor((frame - ini) / passo)));
-  const fase = frame < ini ? 0 : Math.min(1, ((frame - ini) % passo) / passo);
-  const virando = idx < DIAS.length - 1 && frame >= ini;
-  const circ = interpolate(frame, [circula, circula + 16], [0, 1], CLAMP);
-  const L = 600;
-  const folha = (dia: number, extra?: React.CSSProperties) => (
-    <div style={{ position: 'absolute', left: 0, top: 0, width: L, height: 470, borderRadius: '0 0 46px 46px', background: 'linear-gradient(180deg, #ffffff, #F3EFE6)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 320, color: dia === 27 ? M.laranja : M.petroleo, lineHeight: 1, backfaceVisibility: 'hidden', ...extra }}>
-      {dia}
-    </div>
-  );
+  const m = spring({ frame: frame - em, fps, config: { damping: 15, stiffness: 95 } });
+  const ini = em + 26;
+  const p = virou(frame, ini, pousa);
+  const vel = virou(frame + 1, ini, pousa) - p;
+  const idx = Math.min(Math.floor(p), DIAS.length - 1);
+  const fase = p - idx;
+  const virando = idx < DIAS.length - 1 && fase > 0;
+  const ang = fase * 180;
+  const pos = Math.max(0, frame - pousa);
+  const assenta = frame >= pousa ? Math.sin(pos * 0.7) * Math.exp(-pos / 7) : 0;
+  const bate = virando ? Math.sin(fase * Math.PI) : 0;
+  const laco = interpolate(frame, [pousa + 4, pousa + 24], [0, 1], { ...CLAMP, easing: Easing.out(Easing.cubic) });
+  const nota = spring({ frame: frame - pousa - 20, fps, config: { damping: 11, stiffness: 120 } });
+  const dolly = interpolate(frame, [em, em + 240], [1.08, 1.16], CLAMP);
   return (
-    <div style={{ position: 'absolute', left: 540 - L / 2, top: 820, width: L, height: 640, transform: `translateY(${(1 - m) * 900}px) rotate(${(1 - m) * 10 - 3 + Math.sin(frame / 40) * 1.5}deg)` }}>
-      <div style={{ position: 'absolute', left: 30, right: 30, bottom: -30, height: 60, borderRadius: '50%', background: 'rgba(0,0,0,0.4)', filter: 'blur(24px)' }} />
-      <div style={{ position: 'absolute', left: 0, top: 0, width: L, height: 170, borderRadius: '46px 46px 0 0', background: `linear-gradient(180deg, ${M.turquesa}, ${M.petroleo})`, boxShadow: 'inset 0 3px 0 rgba(255,255,255,0.25)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 84, color: '#fff', letterSpacing: '0.06em' }}>DEZEMBRO</div>
-      {[150, 450].map((x) => (
-        <div key={x} style={{ position: 'absolute', left: x - 26, top: -40, width: 52, height: 100, borderRadius: 26, background: `linear-gradient(90deg, ${M.laranja}, ${M.laranjaVivo}, ${M.laranja})`, boxShadow: '0 6px 0 #A8380B' }} />
-      ))}
-      <div style={{ position: 'absolute', left: 0, top: 170, width: L, height: 470, perspective: 1600 }}>
-        {folha(DIAS[Math.min(idx + (virando ? 1 : 0), DIAS.length - 1)])}
-        {virando ? folha(DIAS[idx], { transformOrigin: 'top', transform: `rotateX(${fase * 100}deg)`, filter: `brightness(${1 - fase * 0.35})` }) : null}
-        <svg width={L} height={470} style={{ position: 'absolute', inset: 0 }}>
-          <ellipse cx={L / 2} cy={240} rx={230} ry={185} fill="none" stroke={M.laranjaVivo} strokeWidth={16} strokeLinecap="round" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - circ} transform={`rotate(-8 ${L / 2} 240)`} />
-        </svg>
+    <div style={{ position: 'absolute', left: 540 - CW / 2, top: 900, width: CW, height: CH + 120, perspective: 2200 }}>
+      <div style={{ position: 'absolute', inset: 0, transformStyle: 'preserve-3d', transformOrigin: '50% 100%', transform: `translateY(${(1 - m) * 1100}px) rotateX(${8 + (1 - m) * 35 - assenta * 3}deg) rotateY(${Math.sin(frame / 55) * 5}deg) rotateZ(${(1 - m) * -8 + assenta * 1.6}deg) scale(${dolly * (1 + assenta * 0.02)})` }}>
+        <div style={{ position: 'absolute', left: -20, right: -20, bottom: -54, height: 70, borderRadius: '50%', background: 'rgba(0,20,24,0.5)', filter: 'blur(26px)' }} />
+        {/* capa dura de trás (cavalete) */}
+        <div style={{ position: 'absolute', left: -16, right: -16, top: 26, height: CH + 62, borderRadius: 30, background: `linear-gradient(160deg, ${M.turquesa} 0%, ${M.petroleo} 45%, #00363C 100%)`, boxShadow: 'inset 0 2px 0 rgba(255,255,255,0.22), inset 0 -10px 20px rgba(0,0,0,0.35), 0 24px 40px rgba(0,0,0,0.35)' }} />
+        {/* espessura do bloco de folhas */}
+        {[4, 3, 2, 1].map((k) => (
+          <div key={k} style={{ position: 'absolute', left: 4 + k, right: 4 + k, top: 44 + k * 5, height: CH, borderRadius: '6px 6px 22px 22px', background: k % 2 ? '#E6DECD' : '#F4EEE2', boxShadow: '0 1px 0 rgba(0,0,0,0.08)' }} />
+        ))}
+        <div style={{ position: 'absolute', left: 0, top: 44, width: CW, height: CH, perspective: 1400 }}>
+          <Pagina dia={DIAS[Math.min(idx + (virando ? 1 : 0), DIAS.length - 1)]} />
+          {/* sombra da folha que levanta */}
+          <div style={{ position: 'absolute', inset: 0, borderRadius: '6px 6px 22px 22px', background: `linear-gradient(180deg, rgba(0,40,45,${0.42 * bate}) 0%, rgba(0,40,45,${0.12 * bate}) 55%, transparent 90%)` }} />
+          {virando ? (
+            <div style={{ position: 'absolute', inset: 0, transformStyle: 'preserve-3d', transformOrigin: '50% 0%', transform: `rotateX(${ang}deg)` }}>
+              <div style={{ position: 'absolute', inset: 0, backfaceVisibility: 'hidden', filter: `brightness(${1 - Math.sin(Math.min(ang, 90) * Math.PI / 180) * 0.28}) blur(${Math.min(2.5, vel * 9).toFixed(2)}px)` }}>
+                <Pagina dia={DIAS[idx]} />
+              </div>
+              <div style={{ position: 'absolute', inset: 0, backfaceVisibility: 'hidden', transform: 'rotateX(180deg)', opacity: interpolate(ang, [95, 125], [1, 0], CLAMP), borderRadius: '22px 22px 6px 6px', background: 'linear-gradient(0deg, #F2ECDF, #D9D0BD)' }} />
+            </div>
+          ) : null}
+          <svg width={CW} height={CH} style={{ position: 'absolute', inset: 0, overflow: 'visible' }}>
+            <path d={LACO} fill="none" stroke={M.laranjaVivo} strokeWidth={17} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - laco} opacity={0.93} transform={`rotate(-7 ${CW / 2} 330)`} />
+            <path d={LACO} fill="none" stroke="#fff" strokeWidth={4} strokeLinecap="round" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - laco} opacity={0.35} transform={`rotate(-7 ${CW / 2} 326) translate(0 -5)`} />
+          </svg>
+        </div>
+        {/* barra da capa + espiral cromada */}
+        <div style={{ position: 'absolute', left: -16, right: -16, top: 6, height: 44, borderRadius: '22px 22px 8px 8px', background: `linear-gradient(180deg, ${M.turquesa}, ${M.petroleo} 70%, #00363C)`, boxShadow: 'inset 0 2px 0 rgba(255,255,255,0.3), 0 6px 10px rgba(0,0,0,0.25)' }} />
+        {ANEIS.map((x) => (
+          <div key={x} style={{ position: 'absolute', left: x - 9, top: -16, width: 18, height: 76, borderRadius: 9, background: 'linear-gradient(90deg, #5E686C 0%, #C9D1D4 30%, #FFFFFF 45%, #9AA4A8 70%, #4B5458 100%)', boxShadow: '0 3px 4px rgba(0,0,0,0.35)' }} />
+        ))}
+        {/* post-it */}
+        {nota > 0.001 ? (
+          <div style={{ position: 'absolute', left: CW - 210, top: 360, width: 250, height: 220, transform: `translate(${(1 - nota) * 260}px, ${(1 - nota) * -160}px) rotate(${8 + (1 - nota) * 30}deg) scale(${0.5 + 0.5 * nota})`, opacity: Math.min(1, nota * 2) }}>
+            <div style={{ position: 'absolute', inset: 0, background: `linear-gradient(170deg, #FFE07A, ${M.ouro} 70%, #F2B21E)`, borderRadius: '4px 4px 4px 28px', boxShadow: '0 18px 24px rgba(0,0,0,0.3), inset 0 -8px 12px rgba(160,100,0,0.18)', display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 58, lineHeight: 0.95, color: M.petroleo }}>Último<br />dia!</div>
+            <div style={{ position: 'absolute', left: 70, top: -18, width: 110, height: 38, background: 'rgba(255,255,255,0.55)', transform: 'rotate(-4deg)', boxShadow: '0 1px 2px rgba(0,0,0,0.1)' }} />
+          </div>
+        ) : null}
       </div>
     </div>
   );
@@ -54,12 +116,14 @@ const Gancho: React.FC<PropsCena> = ({ falas }) => {
   const sete = quando(a, 'sete');
   return (
     <FundoMarca a={AMB.petroleo}>
+      <Folhinha em={a.ini + 4} pousa={sete} />
       <Titulo texto="Atenção, / *Palmital!*" em={a.ini} sai={insc - 10} tamanho={124} />
       <Titulo texto="Inscrições / *até 27/12.*" em={insc} sai={quem - 10} />
       <Titulo texto="Quem começa antes / *sai na frente.*" em={quem} tamanho={98} />
-      <Folhinha em={a.ini + 4} circula={sete} />
-      <Obj nome="icone_relogio" x={830} y={1450} tamanho={200} em={quem} de="gira" />
+      <Obj nome="icone_relogio" x={175} y={1640} tamanho={170} em={quem} de="gira" />
+      <Efeito nome="whoosh" em={sete - 22} volume={0.22} />
       <Efeito nome="pop" em={sete} volume={0.45} />
+      <Efeito nome="pop" em={sete + 20} volume={0.3} />
       <AvisoMarca />
     </FundoMarca>
   );

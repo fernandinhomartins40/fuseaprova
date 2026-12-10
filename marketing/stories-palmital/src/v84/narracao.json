@@ -302,7 +302,7 @@
   "oferta": [
     {
       "arquivo": "audio/v84/voz-oferta-1.wav",
-      "segundos": 9.681,
+      "segundos": 9.505,
       "texto": "O Fuse Aprova é o curso preparatório do concurso de Palmital. Até vinte e um de dezembro, cento e noventa e sete reais, em até seis vezes.",
       "palavras": [
         [
@@ -327,91 +327,91 @@
         ],
         [
           "curso",
-          1.48
+          1.46
         ],
         [
           "preparatorio",
-          1.92
+          1.94
         ],
         [
           "do",
-          2.78
+          2.76
         ],
         [
           "concurso",
-          2.9
+          2.88
         ],
         [
           "de",
-          3.44
+          3.4
         ],
         [
           "palmital",
-          3.58
+          3.54
         ],
         [
           "ate",
-          4.64
+          4.58
         ],
         [
           "vinte",
-          4.98
+          4.9
         ],
         [
           "e",
-          5.26
+          5.18
         ],
         [
           "um",
-          5.36
+          5.28
         ],
         [
           "de",
-          5.46
+          5.38
         ],
         [
           "dezembro",
-          5.58
+          5.5
         ],
         [
           "cento",
-          6.44
+          6.28
         ],
         [
           "e",
-          6.72
+          6.54
         ],
         [
           "noventa",
-          6.78
+          6.6
         ],
         [
           "e",
-          7.18
+          6.98
         ],
         [
           "sete",
-          7.32
+          7.12
         ],
         [
           "reais",
-          7.64
+          7.46
         ],
         [
           "em",
-          8.2
+          8.0
         ],
         [
           "ate",
-          8.36
+          8.16
         ],
         [
           "seis",
-          8.74
+          8.56
         ],
         [
           "vezes",
-          9.1
+          8.9
         ]
       ]
     }
@@ -419,8 +419,8 @@
   "fecho": [
     {
       "arquivo": "audio/v84/voz-fecho-1.wav",
-      "segundos": 4.874,
-      "texto": "Comece hoje. Acesse Fuse Aprova ponto com ponto bê érre.",
+      "segundos": 5.22,
+      "texto": "Comece hoje. Acesse: Fuse Aprova, ponto com, ponto bê érre.",
       "palavras": [
         [
           "comece",
@@ -428,39 +428,39 @@
         ],
         [
           "hoje",
-          0.7
+          0.66
         ],
         [
           "acesse",
-          1.6
+          1.48
         ],
         [
           "fuzi",
-          2.3
+          2.44
         ],
         [
           "aprova",
-          2.6
+          2.76
         ],
         [
           "ponto",
-          3.22
+          3.54
         ],
         [
           "com",
-          3.64
+          3.94
         ],
         [
           "ponto",
-          3.98
+          4.34
         ],
         [
           "be",
-          4.32
+          4.68
         ],
         [
           "erre",
-          4.54
+          4.88
         ]
       ]
     }

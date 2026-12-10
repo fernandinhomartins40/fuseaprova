@@ -30,10 +30,11 @@
       "É um curso preparatório completo, no celular. Até vinte e um de dezembro, sai por cento e noventa e sete reais, em até seis vezes."
     ],
     "fecho": [
-      "Você também pode. Acesse Fuse Aprova ponto com ponto bê érre."
+      "Você também pode. Acesse: Fuse Aprova, ponto com, ponto bê érre."
     ]
   },
   "sementes": {
-    "fecho:1": 2027
+    "fecho:1": 123,
+    "app:1": 123
   }
 }

@@ -30,10 +30,11 @@
       "Quer experimentar? Faça vinte questões grátis. E até vinte e um de dezembro, o acesso completo sai por cento e noventa e sete reais."
     ],
     "fecho": [
-      "Não deixe pra depois. Acesse Fuse Aprova ponto com ponto bê érre."
+      "Não deixe pra depois. Acesse: Fuse Aprova, ponto com, ponto bê érre."
     ]
   },
   "sementes": {
-    "fecho:1": 2027
+    "fecho:1": 7171,
+    "app:1": 7171
   }
 }
