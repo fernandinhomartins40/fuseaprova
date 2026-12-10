@@ -58,6 +58,7 @@ import { rotasSuper } from './rotas/super/index.js';
 import { registrarDownload } from './servicos/apostilas.js';
 import { carregarSessao } from './servicos/sessoes.js';
 import { carregarChaveIa } from './servicos/chavesIa.js';
+import { registrarFuseAdmin } from './http/fuseAdmin.js';
 import { registrarMcp } from './http/mcp.js';
 
 declare module 'fastify' {
@@ -376,6 +377,7 @@ export async function criarApp(opcoes: OpcoesApp): Promise<FastifyInstance> {
   rotasSuper(r);
   conferirRegistro(r.registradas);
   registrarMcp(app, deps);
+  registrarFuseAdmin(app, deps);
 
   app.addHook('onClose', async () => {
     await deps.aguardarTarefas();
