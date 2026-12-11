@@ -3,14 +3,12 @@
  * bloqueio, papel (sem rebaixar o último superadmin), LGPD (exportar e anonimizar), sessões,
  * CSV e convites da equipe.
  */
-import { createHash } from 'node:crypto';
 import { and, asc, count, desc, eq, gte, inArray, isNotNull, isNull, lt, max, or, sql, type SQL } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import { DURACAO_TESTE_LIBERADO_MS, NOMES_PAPEL, ocultarCpf, somenteDigitos, MS_DIA } from '@fuse/shared';
 import {
   gerarCsv,
   VALIDADE_CONVITE_MS,
-  VALIDADE_LINK_SENHA_MS,
   type ConcursoDoUsuario,
   type FichaUsuarioResposta,
   type Reconfirmacao,
@@ -19,13 +17,14 @@ import {
 import type { Deps, Usuario, UsuarioSessao } from '../../contexto.js';
 import type { Contexto, Registrador } from '../../http/registrar.js';
 import { ehViolacaoUnica, existe, falha } from '../../http/erros.js';
-import { emailAvisoTrocaEmail, emailConvite, emailRecuperacao } from '../../integracoes/email.js';
+import { emailAvisoTrocaEmail, emailConvite } from '../../integracoes/email.js';
 import { liberarConcurso, recalcularAcessoPorPedidos, revogarConcurso } from '../../servicos/concursos.js';
 import { reconfirmar } from '../../servicos/doisfatores.js';
 import { alunoAlvo, concursoEstaLiberado } from '../../servicos/pagamentoManual.js';
 import { dominioPorDisciplina } from '../../servicos/dominio.js';
 import { anonimizarUsuario, exportarDadosUsuario } from '../../servicos/lgpd.js';
-import { encerrarSessoesDoUsuario, gerarToken } from '../../servicos/sessoes.js';
+import { bloquearConta, criarLinkSenha, desbloquearConta, enviarLinkSenha } from '../../servicos/contaUsuario.js';
+import { encerrarSessoesDoUsuario } from '../../servicos/sessoes.js';
 import { cargoDoUsuario, revisoesPendentes } from '../../servicos/usuario.js';
 import { contar, contem, dataSql, iso, isoOuNull, type Db } from '../../util.js';
 import { paginacao } from '../admin/comum.js';
@@ -47,8 +46,6 @@ const {
   cargos,
   cupons,
 } = schema;
-
-const hashSimples = (t: string) => createHash('sha256').update(t).digest('hex');
 
 // Coluna qualificada à mão: no select de uma tabela só o Drizzle omite o nome da tabela.
 const subUltimaAtividade = sql<Date | null>`(select max(t.respondida_em) from tentativas t where t.usuario_id = "usuarios"."id")`;
@@ -260,23 +257,6 @@ async function ficha(db: Db, id: string, agora: Date): Promise<FichaUsuarioRespo
   };
 }
 
-/**
- * Link de senha (a mesma tabela da recuperação). D24: o convite da equipe tem página própria
- * (`/convite/:token`); `/recuperar/:token` continua aceitando o token de convite já enviado.
- */
-async function criarLinkSenha(
-  deps: Deps,
-  usuarioId: string,
-  agora: Date,
-  validadeMs: number,
-  pagina: 'recuperar' | 'convite' = 'recuperar',
-): Promise<{ link: string; expiraEm: Date }> {
-  const token = gerarToken();
-  const expiraEm = new Date(agora.getTime() + validadeMs);
-  await deps.db.insert(redefinicoesSenha).values({ usuarioId, tokenHash: hashSimples(token), expiraEm, criadoEm: agora });
-  return { link: `${deps.config.appUrl}/${pagina}/${token}`, expiraEm };
-}
-
 /** D24: a página de login de cada área. */
 const PAGINA_LOGIN: Record<Usuario['papel'], string> = { aluno: '/entrar', admin: '/admin/entrar', superadmin: '/super/entrar' };
 
@@ -425,9 +405,7 @@ export function rotasSuperUsuarios(r: Registrador): void {
     const u = await usuarioPorId(deps.db, params.id);
     if (u.excluidoEm) throw falha('conflito', 'Esta conta foi excluída.');
     if (u.papel !== 'aluno') await exigirReconfirmacao(ctx, corpo.confirmacao, 'forçar a troca de senha de uma conta da equipe');
-    const { link } = await criarLinkSenha(deps, u.id, agora, VALIDADE_LINK_SENHA_MS);
-    deps.enviarEmail(emailRecuperacao({ nome: u.nome, email: u.email, link, appUrl: deps.config.appUrl }));
-    const revogadas = corpo.revogarSessoes ? await encerrarSessoesDoUsuario(deps.db, u.id) : 0;
+    const revogadas = await enviarLinkSenha(deps, u, agora, !!corpo.revogarSessoes);
     await auditarSuper(ctx, 'usuario.forcar_senha', `usuario:${u.id}`, { motivo: corpo.motivo, detalhes: { para: u.email, revogadas } });
     return { ok: true as const };
   });
@@ -439,11 +417,7 @@ export function rotasSuperUsuarios(r: Registrador): void {
     if (u.bloqueadoEm) throw falha('conflito', 'A conta já está bloqueada.');
     // S-11: bloquear outro superadmin derruba a sessão dele: pede reconfirmação.
     if (u.papel === 'superadmin') await exigirReconfirmacao(ctx, corpo.confirmacao, 'bloquear um superadmin');
-    const revogadas = await deps.db.transaction(async (tx) => {
-      await garantirOutroSuperadmin(tx, u);
-      await tx.update(usuarios).set({ bloqueadoEm: agora, bloqueioMotivo: corpo.motivo }).where(eq(usuarios.id, u.id));
-      return encerrarSessoesDoUsuario(tx, u.id);
-    });
+    const revogadas = await bloquearConta(deps.db, u, corpo.motivo, agora);
     await auditarSuper(ctx, 'usuario.bloquear', `usuario:${u.id}`, { motivo: corpo.motivo, antes: { bloqueado: false }, depois: { bloqueado: true }, detalhes: { revogadas } });
     return { ok: true as const };
   });
@@ -452,7 +426,7 @@ export function rotasSuperUsuarios(r: Registrador): void {
     const { deps, params, corpo } = ctx;
     const u = await usuarioPorId(deps.db, params.id);
     if (!u.bloqueadoEm) throw falha('conflito', 'A conta não está bloqueada.');
-    await deps.db.update(usuarios).set({ bloqueadoEm: null, bloqueioMotivo: null }).where(eq(usuarios.id, u.id));
+    await desbloquearConta(deps.db, u.id);
     await auditarSuper(ctx, 'usuario.desbloquear', `usuario:${u.id}`, { motivo: corpo.motivo, antes: { bloqueado: true, motivo: u.bloqueioMotivo }, depois: { bloqueado: false } });
     return { ok: true as const };
   });

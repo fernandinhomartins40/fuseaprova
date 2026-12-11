@@ -39,6 +39,8 @@ export interface Config {
   imagem: string | null;
   /** D13: pasta dos backups montada só para leitura (ULTIMO_BACKUP). */
   backupDir: string;
+  /** Conector Fuse Admin v1 do super painel (FUSE_ADMIN_KEY). Vazio = rotas desligadas. */
+  fuseAdminKey: string;
 }
 
 function numero(v: string | undefined, padrao: number): number {
@@ -98,6 +100,7 @@ export function lerConfig(env: NodeJS.ProcessEnv = process.env): Config {
     versao: env.APP_VERSION || env.DEPLOY_COMMIT || 'desenvolvimento',
     imagem: env.FUSEAPROVA_API_IMAGE || null,
     backupDir: env.BACKUP_DIR ?? join(tmpdir(), 'fuse-backups'),
+    fuseAdminKey: env.FUSE_ADMIN_KEY ?? '',
   };
 }
 
