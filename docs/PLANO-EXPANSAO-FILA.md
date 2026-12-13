@@ -18,6 +18,16 @@ Os dados vão para o repositório `fuseaprova-acervo`, e o código para este.
 
 ## Frente 2: coletores por banca
 
+> **Regra do GitHub Actions:** o repositório `fuseaprova-acervo` é privado e o GitHub é o plano gratuito.
+> - Todo workflow fica neste repositório, que é público e tem minutos ilimitados.
+> - Ele grava no acervo usando a secret `ACERVO_TOKEN`. Se ela não existir, peça no PARA-O-DONO.md.
+> - Nunca crie workflow dentro do `fuseaprova-acervo`.
+
+- [ ] Ferramentas do Resolvedor:
+  - Adaptar `fuseaprova-acervo/ferramentas/fau-2026/`, que tem o fluxo FAU (LEIA-ME, mostrar, conferir e pacote), para servir a qualquer banca. O resultado fica em `fuseaprova-acervo/ferramentas/`.
+  - Entrada: um item `extraido` da `FILA.json`. Saída: `lotes/<banca>/lote-NNN.json` no formato do `pnpm --filter @fuse/db conteudo:aplicar`.
+  - Escrever `ferramentas/COMO-RESOLVER.md` com o passo a passo do Resolvedor.
+
 - [ ] Infraestrutura: `packages/crawler/src/bancas/` com a interface comum e os comandos `crawler catalogar <banca>` e `crawler baixar <banca>`. O molde é o `fau/`. Os comandos gravam `catalogo/<banca>.json` e a `FILA.json` no acervo.
 - [ ] Workflow `.github/workflows/acervo-coleta.yml`. Ele roda todo dia às 3h, executa catalogar/baixar/extrair das bancas ativas e faz commit no acervo.
 - [ ] Workflow `.github/workflows/acervo-aplicar.yml`. Quando há lotes `conferido`, ele faz backup, roda `conteudo:aplicar --simular`, aplica só inserções e marca os lotes como `publicado`.
