@@ -6,14 +6,14 @@ Os dados vão para o repositório `fuseaprova-acervo`, e o código para este.
 
 ## Frente 1: varredura
 
-- [ ] Listar as bancas brasileiras (nacionais, regionais e municipais) em `fuseaprova-acervo/bancas.json`. Campos de cada uma:
+- [x] (2026-12-13) 29 bancas em `bancas.json`, de memória e com `verificado:false`: o sandbox não alcança os sites (ver PARA-O-DONO). Listar as bancas brasileiras (nacionais, regionais e municipais) em `fuseaprova-acervo/bancas.json`. Campos de cada uma:
   - `slug`, `nome`, `site` e `uf_atuacao`;
   - `url_encerrados`;
   - `publica_caderno` e `publica_gabarito_definitivo`;
   - `captcha_ou_login` e `robots_permite`;
   - `prioridade` (1 = começar), mais `observacoes`.
-- [ ] Testar o PNCP: dá para achar contratos de prefeituras com bancas, para descobrir concurso antes do edital? Documentar o endpoint e um exemplo em `fontes.json`.
-- [ ] Testar o Querido Diário: dá para buscar "edital de concurso" nos diários municipais? Documentar o endpoint e um exemplo em `fontes.json`.
+- [ ] BLOQUEADO (2026-12-13: proxy do sandbox dá 403 para pncp.gov.br; liberar o domínio ou rodar via Actions) Testar o PNCP: dá para achar contratos de prefeituras com bancas, para descobrir concurso antes do edital? Documentar o endpoint e um exemplo em `fontes.json`.
+- [ ] BLOQUEADO (2026-12-13: 403 do proxy para queridodiario.ok.org.br) Testar o Querido Diário: dá para buscar "edital de concurso" nos diários municipais? Documentar o endpoint e um exemplo em `fontes.json`.
 - [ ] Listar as páginas de "inscrições abertas" do PCI Concursos e de cada banca com prioridade 1 em `fontes.json`.
 
 ## Frente 2: coletores por banca
@@ -23,7 +23,7 @@ Os dados vão para o repositório `fuseaprova-acervo`, e o código para este.
 > - Ele grava no acervo usando a secret `ACERVO_TOKEN`. Se ela não existir, peça no PARA-O-DONO.md.
 > - Nunca crie workflow dentro do `fuseaprova-acervo`.
 
-- [ ] Ferramentas do Resolvedor:
+- [x] (2026-12-13) `ferramentas/{cegar,mostrar,conferir,pacote}.py` e `COMO-RESOLVER.md` genéricos por banca, testados com fixture; falta só o `crawler extrair` gerar `trabalho/<banca>/` (vai no item de infraestrutura) e o `assuntos-prod.tsv` (PARA-O-DONO). Ferramentas do Resolvedor:
   - Adaptar `fuseaprova-acervo/ferramentas/fau-2026/`, que tem o fluxo FAU (LEIA-ME, mostrar, conferir e pacote), para servir a qualquer banca. O resultado fica em `fuseaprova-acervo/ferramentas/`.
   - Entrada: um item `extraido` da `FILA.json`. Saída: `lotes/<banca>/lote-NNN.json` no formato do `pnpm --filter @fuse/db conteudo:aplicar`.
   - Escrever `ferramentas/COMO-RESOLVER.md` com o passo a passo do Resolvedor.
