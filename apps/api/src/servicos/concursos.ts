@@ -131,12 +131,15 @@ export async function liberarConcurso(tx: Db, usuarioId: string, concursoId: str
 /**
  * D33: revoga os concursos que passaram da validade (homologação ou 24 meses). Roda a cada
  * requisição, como o prazo do teste: não depende de job. Devolve a conta já atualizada.
+ *
+ * D59 (`conferirAtivo`, na sessão): o acesso vale para o concurso ATIVO. Se o aluno tem algum
+ * concurso liberado e o ativo (`usuarios.concurso_id`) não é um deles, a conta volta com
+ * `acesso: false` só nesta requisição, e as rotas de conteúdo respondem 402. O banco não muda.
+ * Conta sem nenhuma linha liberada (dado antigo) ou sem concurso ativo fica como estava.
  */
-export async function encerrarAcessosVencidos<U extends Pick<Usuario, 'id' | 'papel' | 'acesso'>>(
-  db: BancoDados,
-  u: U,
-  agora: Date,
-): Promise<U> {
+export async function encerrarAcessosVencidos<
+  U extends Pick<Usuario, 'id' | 'papel' | 'acesso'> & { concursoId?: string | null },
+>(db: BancoDados, u: U, agora: Date, opcoes: { conferirAtivo?: boolean } = {}): Promise<U> {
   if (!u.acesso || u.papel !== 'aluno') return u;
   const linhas = await db
     .select({
@@ -148,8 +151,14 @@ export async function encerrarAcessosVencidos<U extends Pick<Usuario, 'id' | 'pa
     .innerJoin(concursos, eq(concursos.id, usuariosConcursos.concursoId))
     .where(and(eq(usuariosConcursos.usuarioId, u.id), eq(usuariosConcursos.acesso, true)));
   const vencidos = linhas.filter((l) => acessoVencido(l.liberadoEm, l.homologadoEm, agora));
-  if (vencidos.length === 0) return u;
-  return db.transaction(async (tx) => {
+  const conferir = (conta: U): U => {
+    if (!opcoes.conferirAtivo || !conta.acesso || !conta.concursoId) return conta;
+    const liberados = linhas.filter((l) => !vencidos.includes(l)).map((l) => l.concursoId);
+    if (liberados.length === 0 || liberados.includes(conta.concursoId)) return conta;
+    return { ...conta, acesso: false };
+  };
+  if (vencidos.length === 0) return conferir(u);
+  const atualizada = await db.transaction(async (tx) => {
     for (const v of vencidos) await revogarConcurso(tx, u.id, v.concursoId);
     const [atual] = await tx
       .select({ acesso: usuarios.acesso, concursoId: usuarios.concursoId, cargoId: usuarios.cargoId, area: usuarios.area })
@@ -157,6 +166,7 @@ export async function encerrarAcessosVencidos<U extends Pick<Usuario, 'id' | 'pa
       .where(eq(usuarios.id, u.id));
     return { ...u, ...atual };
   });
+  return conferir(atualizada);
 }
 
 /** Revoga um concurso (estorno, chargeback). Devolve se o aluno ainda tem outro liberado. */
