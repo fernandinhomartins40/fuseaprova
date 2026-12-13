@@ -1,0 +1,1 @@
+ALTER TYPE "public"."status_prova_origem" ADD VALUE 'quarentena';

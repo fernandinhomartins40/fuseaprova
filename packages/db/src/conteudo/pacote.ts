@@ -2,10 +2,15 @@
  * Pacote de conteúdo (D15): questões OFICIAIS de provas da banca, já com assunto, áreas,
  * dica, explicação e dica de bolso, num JSON que roda igual em dev e em produção.
  *
- *   pnpm --filter @fuse/db conteudo:aplicar <pacote.json> [--simular]
+ *   pnpm --filter @fuse/db conteudo:aplicar <pacote.json> [--simular] [--status-prova <status>]
  *
  * O pacote é a fonte da verdade do texto: aplicar de novo atualiza as mesmas linhas
  * (ids determinísticos), nunca duplica. Uma questão que o admin `retirou` continua retirada.
+ *
+ * Quarentena (D57): a prova de origem nova entra `ativa` quando é da FAU e `quarentena`
+ * quando é de outra banca (ou com o status de `--status-prova`). Prova em quarentena não
+ * aparece para o aluno nem conta para montar a trilha. Aplicar de novo não muda o status de
+ * uma prova que já existe: tirar da quarentena é uma decisão do dono, feita no painel.
  *
  * A trilha é montada a partir das questões publicadas:
  * - Português, Matemática e Gerais: uma unidade comum (área null) por disciplina;
@@ -14,14 +19,16 @@
  *   (das específicas, contando só as da área), na ordem dos assuntos do pacote;
  * - 3 lições normais e um baú por seção, e o desafio (10 questões) no fim da unidade.
  */
-import { and, eq, sql } from 'drizzle-orm';
+import { and, eq, isNull, ne, or, sql } from 'drizzle-orm';
 import {
   AREAS_CARGO,
   LETRAS,
   SLUGS_DISCIPLINA,
+  STATUS_PROVA_ORIGEM,
   type AreaCargo,
   type Letra,
   type SlugDisciplina,
+  type StatusProvaOrigem,
 } from '@fuse/shared';
 import type { BancoDados } from '../cliente.js';
 import {
@@ -38,6 +45,8 @@ import { linhasProvasOrigem } from '../seed/catalogo.js';
 import { idFixo } from '../seed/ids.js';
 
 export const FORMATO_PACOTE = 'fuse-aprova/conteudo@1';
+/** A banca das provas do pacote quando ele não diz qual é (os pacotes da FAU não dizem). */
+export const BANCA_FAU = 'FAU-Unicentro';
 export const MIN_QUESTOES_SECAO = 5;
 export const LICOES_NORMAIS_POR_SECAO = 3;
 
@@ -60,6 +69,8 @@ export interface ProvaPacote {
   ano: number | null;
   /** Como o PCI escreve, com a UF no fim: "Pref. Pinhalão/PR". */
   orgao: string;
+  /** Banca da prova (D57). Sem ela, a prova é da FAU. */
+  banca?: string;
 }
 
 export interface QuestaoPacote {
@@ -119,6 +130,10 @@ export function validarPacote(p: unknown): string[] {
     if (!a.nome?.trim()) erros.push(`assunto ${a.slug}: sem nome`);
     chavesAssunto.add(`${a.disciplina}:${a.slug}`);
   }
+  for (const p of x.provas) {
+    if (p.banca !== undefined && !(typeof p.banca === 'string' && p.banca.trim()))
+      erros.push(`prova ${p.url}: banca vazia`);
+  }
   const urls = new Set(x.provas.map((p) => p.url));
   const vistas = new Set<string>();
   for (const q of x.questoes) {
@@ -164,12 +179,34 @@ export interface ResumoPacote {
   versaoConteudo: number;
 }
 
+/** D57: a banca é da FAU? (O nome no acervo pode vir como "FAU", "FAU-Unicentro"…) */
+export function bancaEhFau(banca: string | undefined): boolean {
+  return banca === undefined || /^fau\b/i.test(banca.trim());
+}
+
+/** D57: status com que uma prova NOVA entra no banco. */
+export function statusProvaNova(
+  banca: string | undefined,
+  statusProva?: StatusProvaOrigem,
+): StatusProvaOrigem {
+  if (statusProva) return statusProva;
+  return bancaEhFau(banca) ? 'ativa' : 'quarentena';
+}
+
+export interface OpcoesPacote {
+  /** D57: status das provas novas; sem ele, `ativa` para a FAU e `quarentena` para as outras. */
+  statusProva?: StatusProvaOrigem;
+}
+
 /** D53: `slugConcurso` é o slug do concurso da trilha (Palmital se omitido). */
 export async function aplicarPacote(
   db: BancoDados,
   pacote: PacoteConteudo,
   slugConcurso = 'palmital-pr-2026',
+  opcoes: OpcoesPacote = {},
 ): Promise<ResumoPacote> {
+  if (opcoes.statusProva && !STATUS_PROVA_ORIGEM.includes(opcoes.statusProva))
+    throw new Error(`Status de prova inválido: ${opcoes.statusProva}`);
   const erros = validarPacote(pacote);
   if (erros.length) throw new Error(`Pacote inválido:\n- ${erros.slice(0, 30).join('\n- ')}`);
 
@@ -190,10 +227,14 @@ export async function aplicarPacote(
       provas_pci_amostra: pacote.provas.map((p) => ({ ...p, ano: p.ano ?? 0 })),
     });
     for (const [i, l] of linhas.entries()) {
-      const ano = pacote.provas[i]!.ano;
+      const prova = pacote.provas[i]!;
+      const ano = prova.ano;
+      const banca = prova.banca?.trim() || BANCA_FAU;
+      // O status só vale para a prova nova: o conflito abaixo não mexe nele.
+      const status = statusProvaNova(prova.banca, opcoes.statusProva);
       await tx
         .insert(provasOrigem)
-        .values({ ...l, ano })
+        .values({ ...l, banca, ano, status })
         .onConflictDoUpdate({
           target: provasOrigem.id,
           set: {
@@ -302,6 +343,8 @@ export async function aplicarPacote(
     }
 
     /* ------------------------------------------------------------ trilha */
+    // Prova em quarentena não conta (D57). A retirada continua contando como antes, para a
+    // trilha que já existe não mudar.
     const visiveis = await tx
       .select({
         assuntoId: questoes.assuntoId,
@@ -309,7 +352,14 @@ export async function aplicarPacote(
         areas: questoes.areas,
       })
       .from(questoes)
-      .where(and(eq(questoes.status, 'publicada'), eq(questoes.origem, 'fau_real')));
+      .leftJoin(provasOrigem, eq(provasOrigem.id, questoes.provaOrigemId))
+      .where(
+        and(
+          eq(questoes.status, 'publicada'),
+          eq(questoes.origem, 'fau_real'),
+          or(isNull(questoes.provaOrigemId), ne(provasOrigem.status, 'quarentena')),
+        ),
+      );
     const ordemAssunto = new Map(
       pacote.assuntos.map((a, i) => [`${idDisciplina[a.disciplina]}:${a.slug}`, i]),
     );

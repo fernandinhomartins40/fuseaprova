@@ -767,7 +767,7 @@ export const ROTAS = {
     metodo: 'PATCH',
     caminho: '/admin/provas/:id',
     guarda: 'conteudo',
-    descricao: 'Edita a prova (links, status ativa/retirada).',
+    descricao: 'Edita a prova (links, status ativa, retirada ou quarentena).',
     params: IdParams,
     corpo: ac.ProvaOrigemAtualizarEntrada,
     resposta: ac.ProvaOrigemAdmin,

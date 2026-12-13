@@ -5,7 +5,9 @@ import { criarBancoTeste, type BancoTeste } from '../teste.js';
 import { idFixo } from '../seed/ids.js';
 import {
   aplicarPacote,
+  bancaEhFau,
   FORMATO_PACOTE,
+  statusProvaNova,
   validarPacote,
   type PacoteConteudo,
   type QuestaoPacote,
@@ -184,5 +186,83 @@ describe('aplicarPacote', () => {
     await expect(aplicarPacote(banco.db, pacote([questao(1, { gabarito: null })]))).rejects.toThrow(
       /inválido/,
     );
+  });
+});
+
+describe('quarentena (D57)', () => {
+  const URL_OUTRA = 'https://acervo.exemplo/provas/outra-banca-2024';
+  const pacoteOutra = (statusQuestao: QuestaoPacote['status'] = 'publicada'): PacoteConteudo => ({
+    formato: FORMATO_PACOTE,
+    assuntos: [{ disciplina: 'portugues', slug: 'regencia', nome: 'Regência' }],
+    provas: [
+      {
+        url: URL_OUTRA,
+        cargo: 'Auxiliar Administrativo',
+        ano: 2024,
+        orgao: 'Pref. Outra/PR',
+        banca: 'Instituto Exemplo',
+      },
+    ],
+    questoes: [1, 2, 3, 4, 5, 6].map((n) =>
+      questao(n, { prova: URL_OUTRA, assunto: 'regencia', status: statusQuestao }),
+    ),
+  });
+
+  it('sabe quem é a FAU e com que status a prova nova entra', () => {
+    expect(bancaEhFau(undefined)).toBe(true);
+    expect(bancaEhFau('FAU-Unicentro')).toBe(true);
+    expect(bancaEhFau('fau')).toBe(true);
+    expect(bancaEhFau('Instituto Mais')).toBe(false);
+    expect(bancaEhFau('Faurgs')).toBe(false);
+    expect(statusProvaNova(undefined)).toBe('ativa');
+    expect(statusProvaNova('Instituto Mais')).toBe('quarentena');
+    expect(statusProvaNova('FAU', 'quarentena')).toBe('quarentena');
+    expect(statusProvaNova('Instituto Mais', 'ativa')).toBe('ativa');
+  });
+
+  it('recusa banca vazia', () => {
+    const p = pacoteOutra();
+    p.provas[0]!.banca = '  ';
+    expect(validarPacote(p).join('\n')).toMatch(/banca vazia/);
+  });
+
+  it('prova de outra banca entra em quarentena e não cria seção na trilha', async () => {
+    const secoesAntes = await banco.db.select().from(s.secoes);
+    const licoesAntes = await banco.db.select().from(s.licoes);
+    const r = await aplicarPacote(banco.db, pacoteOutra());
+    expect(r.questoes.publicada).toBe(6);
+    const [prova] = await banco.db
+      .select()
+      .from(s.provasOrigem)
+      .where(eq(s.provasOrigem.urlPagina, URL_OUTRA));
+    expect(prova).toMatchObject({ banca: 'Instituto Exemplo', status: 'quarentena' });
+    expect((await banco.db.select().from(s.secoes)).map((x) => x.id).sort()).toEqual(
+      secoesAntes.map((x) => x.id).sort(),
+    );
+    expect(await banco.db.select().from(s.licoes)).toHaveLength(licoesAntes.length);
+  });
+
+  it('aplicar de novo não tira a prova da quarentena, nem com --status-prova', async () => {
+    await aplicarPacote(banco.db, pacoteOutra(), undefined, { statusProva: 'ativa' });
+    const [prova] = await banco.db
+      .select()
+      .from(s.provasOrigem)
+      .where(eq(s.provasOrigem.urlPagina, URL_OUTRA));
+    expect(prova!.status).toBe('quarentena');
+  });
+
+  it('--status-prova vale para a prova nova', async () => {
+    const p = pacoteOutra();
+    p.provas[0]!.url = `${URL_OUTRA}-b`;
+    p.questoes = p.questoes.map((q) => ({ ...q, prova: `${URL_OUTRA}-b` }));
+    await aplicarPacote(banco.db, p, undefined, { statusProva: 'retirada' });
+    const [prova] = await banco.db
+      .select()
+      .from(s.provasOrigem)
+      .where(eq(s.provasOrigem.urlPagina, `${URL_OUTRA}-b`));
+    expect(prova!.status).toBe('retirada');
+    await expect(
+      aplicarPacote(banco.db, p, undefined, { statusProva: 'publicada' as never }),
+    ).rejects.toThrow(/Status de prova inválido/);
   });
 });
