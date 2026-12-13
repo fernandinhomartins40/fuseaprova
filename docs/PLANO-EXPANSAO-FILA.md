@@ -16,6 +16,17 @@ Os dados vão para o repositório `fuseaprova-acervo`, e o código para este.
 - [ ] BLOQUEADO (2026-12-13: 403 do proxy para queridodiario.ok.org.br) Testar o Querido Diário: dá para buscar "edital de concurso" nos diários municipais? Documentar o endpoint e um exemplo em `fontes.json`.
 - [ ] Listar as páginas de "inscrições abertas" do PCI Concursos e de cada banca com prioridade 1 em `fontes.json`.
 
+## Coletor Python (fuseaprova-acervo/coletor)
+
+Especificação: `fuseaprova-acervo/coletor/ESPECIFICACAO.md`. Ele substitui o `crawler extrair` e os coletores por banca em TypeScript. A coleta de verdade roda no GitHub Actions do acervo (`coleta.yml`); o sandbox do agente recebe 403 do proxy, então tudo é testado com fixtures em `coletor/testes/`.
+
+- [ ] Etapa 1: `rede.py` (robots.txt, 1 req/2 s por domínio, bloqueio, retry) e `pci.py` (catálogo do PCI, sem baixar PDF), com o comando que cataloga as bancas das ondas 1 e 2 do plano.
+- [ ] Etapa 2: testar o site de cada banca com `prioridade` 1 e fazer o adaptador; atualizar `bancas.json` (`verificado`, `url_encerrados`, `robots_permite`, `publica_gabarito_definitivo`) ou marcar `bloqueada`.
+- [ ] Etapa 3: Instituto Mais de ponta a ponta até `extraido` (catalogar, baixar, gabarito, pareamento, extração, figuras, lotes em `trabalho/`), conferindo 3 questões à mão contra o PDF.
+- [ ] Etapa 4: rodar em lote `python coletor/coletor.py tudo --banca <slug>`, uma banca por vez, seguindo as ondas (no Actions), com `coletor/LEIA-ME.md` e a seção "Como rodar no Actions".
+- [ ] Etapa 5: provas que a banca não publica mais: buscar no site da prefeitura ou câmara e no diário oficial do município.
+- [ ] Etapa 6: ao fim de cada banca, commit `feat(coletor): banca X — N cadernos, M questões extraídas`, push e linha em `CUSTO.md`.
+
 ## Frente 2: coletores por banca
 
 > **Regra do GitHub Actions (decisão do dono, 12/12):** o `fuseaprova-acervo` é PÚBLICO, e é nele que as automações rodam (minutos ilimitados no plano gratuito). O `fuseaprova` vai ficar privado em breve.
@@ -30,10 +41,10 @@ Os dados vão para o repositório `fuseaprova-acervo`, e o código para este.
   - Escrever `ferramentas/COMO-RESOLVER.md` com o passo a passo do Resolvedor.
 
 - [x] (2026-12-13) `src/bancas/` (tipos, acervo, comandos, registro), `crawler catalogar|baixar <banca>` com `--acervo`, 6 testes; registro de adaptadores vazio até o primeiro coletor. Falta o passo `extrair` (gera `trabalho/<banca>/`) — novo item abaixo. Infraestrutura: `packages/crawler/src/bancas/` com a interface comum e os comandos `crawler catalogar <banca>` e `crawler baixar <banca>`. O molde é o `fau/`. Os comandos gravam `catalogo/<banca>.json` e a `FILA.json` no acervo.
-- [ ] Comando `crawler extrair <banca>`: PDFs `baixado` → `trabalho/<banca>/lote-NNN.json` (formato de `ferramentas/COMO-RESOLVER.md`), dedupe por hash, estado `extraido`.
-- [ ] Workflow `fuseaprova-acervo/.github/workflows/coleta.yml`. Ele roda todo dia às 3h, executa catalogar/baixar/extrair das bancas ativas e faz commit no acervo.
-- [ ] Workflow `fuseaprova-acervo/.github/workflows/aplicar.yml`. Quando há lotes `conferido`, ele faz backup, roda `conteudo:aplicar --simular`, aplica só inserções e marca os lotes como `publicado`.
-- [ ] Um coletor para cada banca com prioridade 1, um item por banca. Cada um com teste usando uma página salva como fixture.
+- [-] (substituído pelo coletor Python no acervo, decisão do dono em 13/12/2026) Comando `crawler extrair <banca>`: PDFs `baixado` → `trabalho/<banca>/lote-NNN.json` (formato de `ferramentas/COMO-RESOLVER.md`), dedupe por hash, estado `extraido`.
+- [-] (com outra sessão, decisão do dono em 13/12/2026) Workflow `fuseaprova-acervo/.github/workflows/coleta.yml`. Ele roda todo dia às 3h, executa catalogar/baixar/extrair das bancas ativas e faz commit no acervo.
+- [-] (com outra sessão, decisão do dono em 13/12/2026) Workflow `fuseaprova-acervo/.github/workflows/aplicar.yml`. Quando há lotes `conferido`, ele faz backup, roda `conteudo:aplicar --simular`, aplica só inserções e marca os lotes como `publicado`.
+- [-] (substituído pelo coletor Python no acervo, decisão do dono em 13/12/2026) Um coletor para cada banca com prioridade 1, um item por banca. Cada um com teste usando uma página salva como fixture.
 
 ## Frente 3: radar no super admin
 
