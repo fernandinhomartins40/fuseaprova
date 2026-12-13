@@ -33,12 +33,18 @@ const ALTS = (['A', 'B', 'C', 'D', 'E'] as Letra[]).map((letra) => ({
   texto: `Texto ${letra}`,
 }));
 
-function Licao({ onVerificar }: { onVerificar: (l: Letra | null) => void }) {
+function Licao({
+  onVerificar,
+  alternativas = ALTS,
+}: {
+  onVerificar: (l: Letra | null) => void;
+  alternativas?: typeof ALTS;
+}) {
   const [sel, setSel] = useState<Letra | null>(null);
   return (
     <div>
       <GrupoAlternativas
-        alternativas={ALTS}
+        alternativas={alternativas}
         selecionada={sel}
         onSelecionar={setSel}
         onConfirmar={() => onVerificar(sel)}
@@ -104,6 +110,18 @@ describe('Alternativa / GrupoAlternativas', () => {
     expect(screen.getByRole('button', { name: 'VERIFICAR' })).toBeEnabled();
     fireEvent.keyDown(document.body, { key: 'Enter' });
     expect(verificar).toHaveBeenCalledWith('E');
+  });
+
+  it('D63: certo/errado ignora teclas de letras que não existem e as setas giram em 2', async () => {
+    const verificar = vi.fn();
+    render(<Licao onVerificar={verificar} alternativas={ALTS.slice(0, 2)} />);
+    expect(screen.getAllByRole('radio')).toHaveLength(2);
+    await userEvent.keyboard('e');
+    expect(screen.getByRole('button', { name: 'VERIFICAR' })).toBeDisabled();
+    await userEvent.keyboard('2');
+    expect(screen.getByRole('radio', { name: /^B\)/ })).toHaveAttribute('aria-checked', 'true');
+    fireEvent.keyDown(screen.getByRole('radio', { name: /^B\)/ }), { key: 'ArrowDown' });
+    expect(screen.getByRole('radio', { name: /^A\)/ })).toHaveAttribute('aria-checked', 'true');
   });
 
   it('setas movem a seleção; clique seleciona', async () => {

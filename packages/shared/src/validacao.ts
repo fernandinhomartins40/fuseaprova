@@ -1,6 +1,7 @@
 /**
  * Validações de formulário usadas no cadastro (PRD 5.2), no front e na API.
  */
+import { letrasEmOrdem } from './dominio.js';
 
 export const SENHA_MINIMA = 8;
 
@@ -51,11 +52,39 @@ export const ROTULOS_SENHA = ['Muito fraca', 'Fraca', 'Razoável', 'Boa', 'Forte
 
 /** Senhas que aparecem em todas as listas de vazamento (e variações brasileiras comuns). */
 const SENHAS_COMUNS = new Set([
-  '12345678', '123456789', '1234567890', '87654321', '11111111', '00000000', '12341234',
-  'password', 'password1', 'senha123', 'senha1234', 'senha12345', 'minhasenha', 'mudar123',
-  'qwertyui', 'qwerty123', 'abcd1234', 'abc12345', 'abcdefgh', 'iloveyou', 'admin123',
-  'brasil123', 'brasil2026', 'futebol1', 'flamengo', 'corinthians', 'palmeiras', 'concurso',
-  'concurso123', 'palmital', 'palmital123', 'fuseaprova', 'fuseaprova1',
+  '12345678',
+  '123456789',
+  '1234567890',
+  '87654321',
+  '11111111',
+  '00000000',
+  '12341234',
+  'password',
+  'password1',
+  'senha123',
+  'senha1234',
+  'senha12345',
+  'minhasenha',
+  'mudar123',
+  'qwertyui',
+  'qwerty123',
+  'abcd1234',
+  'abc12345',
+  'abcdefgh',
+  'iloveyou',
+  'admin123',
+  'brasil123',
+  'brasil2026',
+  'futebol1',
+  'flamengo',
+  'corinthians',
+  'palmeiras',
+  'concurso',
+  'concurso123',
+  'palmital',
+  'palmital123',
+  'fuseaprova',
+  'fuseaprova1',
 ]);
 
 /** Só um caractere repetido ("aaaaaaaa") ou uma sequência óbvia ("abcdefgh", "12345678"). */
@@ -78,8 +107,18 @@ export function avaliarSenha(senha: string, pessoal: readonly string[] = []): Av
   const numero = /\d/.test(senha);
   const simbolo = /[^\p{L}\d]/u.test(senha);
   const criterios: CriterioSenha[] = [
-    { id: 'tamanho', texto: `Pelo menos ${SENHA_MINIMA} caracteres`, ok: senha.length >= SENHA_MINIMA, obrigatorio: true },
-    { id: 'maiusculas', texto: 'Letras maiúsculas e minúsculas', ok: maiusculasEMinusculas, obrigatorio: false },
+    {
+      id: 'tamanho',
+      texto: `Pelo menos ${SENHA_MINIMA} caracteres`,
+      ok: senha.length >= SENHA_MINIMA,
+      obrigatorio: true,
+    },
+    {
+      id: 'maiusculas',
+      texto: 'Letras maiúsculas e minúsculas',
+      ok: maiusculasEMinusculas,
+      obrigatorio: false,
+    },
     { id: 'numero', texto: 'Um número', ok: numero, obrigatorio: false },
     { id: 'simbolo', texto: 'Um símbolo (! ? # @)', ok: simbolo, obrigatorio: false },
   ];
@@ -102,7 +141,9 @@ export function avaliarSenha(senha: string, pessoal: readonly string[] = []): Av
     nivel = 0;
     dica = 'Essa senha é muito comum. Misture palavras, números e símbolos.';
   } else {
-    const classes = [/\p{Ll}/u.test(senha), /\p{Lu}/u.test(senha), numero, simbolo].filter(Boolean).length;
+    const classes = [/\p{Ll}/u.test(senha), /\p{Lu}/u.test(senha), numero, simbolo].filter(
+      Boolean,
+    ).length;
     const pontos =
       1 + (senha.length >= 12 ? 1 : 0) + (senha.length >= 16 ? 1 : 0) + Math.min(3, classes - 1);
     nivel = pontos >= 5 ? 4 : pontos === 4 ? 3 : pontos === 3 ? 2 : 1;
@@ -111,7 +152,10 @@ export function avaliarSenha(senha: string, pessoal: readonly string[] = []): Av
       dica = 'Evite usar seu nome ou e-mail na senha.';
     } else if (nivel < 4) {
       const falta = criterios.find((c) => !c.obrigatorio && !c.ok);
-      dica = senha.length < 12 ? 'Senhas com 12 ou mais caracteres são bem mais fortes.' : (falta?.texto ?? null);
+      dica =
+        senha.length < 12
+          ? 'Senhas com 12 ou mais caracteres são bem mais fortes.'
+          : (falta?.texto ?? null);
     }
   }
   return { nivel, rotulo: ROTULOS_SENHA[nivel], aceita, criterios, dica };
@@ -149,11 +193,11 @@ export interface QuestaoParaPublicar {
 export function pendenciasParaPublicar(q: QuestaoParaPublicar): string[] {
   const p: string[] = [];
   if (!q.enunciado.trim()) p.push('Falta o enunciado.');
-  const letras = q.alternativas.map((a) => a.letra).join('');
-  if (letras !== 'ABCDE' || q.alternativas.some((a) => !a.texto.trim())) {
-    p.push('A questão precisa de 5 alternativas (A a E) preenchidas.');
+  const letras = q.alternativas.map((a) => a.letra);
+  if (!letrasEmOrdem(letras) || q.alternativas.some((a) => !a.texto.trim())) {
+    p.push('A questão precisa de 2 a 5 alternativas (de A em diante) preenchidas.');
   }
-  if (!'ABCDE'.includes(q.gabarito) || q.gabarito.length !== 1) p.push('Falta o gabarito.');
+  if (!letras.includes(q.gabarito)) p.push('Falta o gabarito.');
   if (!q.explicacao?.trim()) p.push('Falta a explicação.');
   if (!q.dica?.trim()) p.push('Falta a dica.');
   if (!q.dicaBolso?.trim()) p.push('Falta a dica de bolso.');

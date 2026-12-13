@@ -87,6 +87,26 @@ describe('validarPacote', () => {
     expect(erros.join('\n')).toMatch(/#4: sem gabarito/);
     expect(erros.join('\n')).not.toMatch(/#5/);
   });
+
+  it('D63: aceita certo/errado e 4 alternativas; recusa ordem errada e gabarito fora', () => {
+    const ce = [
+      { letra: 'A' as const, texto: 'Certo' },
+      { letra: 'B' as const, texto: 'Errado' },
+    ];
+    const erros = validarPacote(
+      pacote([
+        questao(1, { alternativas: ce, gabarito: 'B' }),
+        questao(2, { alternativas: questao(2).alternativas.slice(0, 4), gabarito: 'D' }),
+        questao(3, { alternativas: ce, gabarito: 'C' }),
+        questao(4, { alternativas: [...ce].reverse() }),
+        questao(5, { alternativas: ce.slice(0, 1), gabarito: 'A' }),
+      ]),
+    ).join('\n');
+    expect(erros).not.toMatch(/#1|#2/);
+    expect(erros).toMatch(/#3: sem gabarito/);
+    expect(erros).toMatch(/#4: alternativas/);
+    expect(erros).toMatch(/#5: alternativas/);
+  });
 });
 
 describe('aplicarPacote', () => {
@@ -271,7 +291,9 @@ describe('quarentena (D57)', () => {
     const p = pacoteOutra();
     p.provas[0]!.url = `${URL_OUTRA}-c`;
     // Assunto que nenhum teste anterior usou: com a outra banca contando, viraria seção.
-    p.assuntos = [{ disciplina: 'portugues', slug: 'assunto-d58-outra-banca', nome: 'Assunto D58' }];
+    p.assuntos = [
+      { disciplina: 'portugues', slug: 'assunto-d58-outra-banca', nome: 'Assunto D58' },
+    ];
     p.questoes = p.questoes.map((q) => ({
       ...q,
       prova: `${URL_OUTRA}-c`,

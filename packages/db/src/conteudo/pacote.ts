@@ -22,7 +22,7 @@
 import { and, eq, isNull, ne, or, sql } from 'drizzle-orm';
 import {
   AREAS_CARGO,
-  LETRAS,
+  letrasEmOrdem,
   SLUGS_DISCIPLINA,
   STATUS_PROVA_ORIGEM,
   type AreaCargo,
@@ -145,11 +145,12 @@ export function validarPacote(p: unknown): string[] {
     if (!STATUS_PACOTE.includes(q.status)) erros.push(`${ref}: status inválido`);
     if (!chavesAssunto.has(`${q.disciplina}:${q.assunto}`))
       erros.push(`${ref}: assunto ${q.disciplina}:${q.assunto} fora da lista`);
-    if (q.alternativas?.map((a) => a.letra).join('') !== LETRAS.join(''))
-      erros.push(`${ref}: alternativas têm de ser A a E`);
+    const letras = q.alternativas?.map((a) => a.letra) ?? [];
+    if (!letrasEmOrdem(letras))
+      erros.push(`${ref}: alternativas têm de ser de 2 a 5, de A em diante`);
     if (q.alternativas?.some((a) => !a.texto?.trim())) erros.push(`${ref}: alternativa vazia`);
     if (!q.enunciado?.trim()) erros.push(`${ref}: sem enunciado`);
-    if (q.status !== 'anulada' && !(q.gabarito && LETRAS.includes(q.gabarito)))
+    if (q.status !== 'anulada' && !(q.gabarito && letras.includes(q.gabarito)))
       erros.push(`${ref}: sem gabarito`);
     if (q.areas?.some((a) => !AREAS_CARGO.includes(a))) erros.push(`${ref}: área inválida`);
     if (q.disciplina === 'especificos' && !q.areas?.length)
@@ -440,15 +441,13 @@ export async function aplicarPacote(
         const secaoId = idFixo(`secao:${unidadeId}:${assuntoId}`);
         const ja = existentes.find((s) => s.id === secaoId);
         if (!ja) {
-          await tx
-            .insert(secoes)
-            .values({
-              id: secaoId,
-              unidadeId,
-              ordem: proxima++,
-              titulo: nomeAssunto.get(slugDoAssunto.get(assuntoId)!) ?? 'Seção',
-              assuntoId,
-            });
+          await tx.insert(secoes).values({
+            id: secaoId,
+            unidadeId,
+            ordem: proxima++,
+            titulo: nomeAssunto.get(slugDoAssunto.get(assuntoId)!) ?? 'Seção',
+            assuntoId,
+          });
         }
         nSecoes++;
         const titulo = nomeAssunto.get(slugDoAssunto.get(assuntoId)!) ?? 'Seção';

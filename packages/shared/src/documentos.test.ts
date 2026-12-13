@@ -90,11 +90,19 @@ describe('validações do cadastro', () => {
       revisadoPor: 'admin',
     };
     expect(pendenciasParaPublicar(ok)).toEqual([]);
+    const certoErrado = [
+      { letra: 'A', texto: 'Certo' },
+      { letra: 'B', texto: 'Errado' },
+    ];
+    expect(pendenciasParaPublicar({ ...ok, alternativas: certoErrado, gabarito: 'B' })).toEqual([]);
+    expect(pendenciasParaPublicar({ ...ok, alternativas: certoErrado, gabarito: 'C' })).toEqual([
+      'Falta o gabarito.',
+    ]);
     expect(
       pendenciasParaPublicar({
         ...ok,
         enunciado: ' ',
-        alternativas: ok.alternativas.slice(0, 4),
+        alternativas: ok.alternativas.slice(0, 1),
         gabarito: 'F',
         explicacao: null,
         dicaBolso: '',

@@ -145,6 +145,20 @@ describe('outros contratos', () => {
     expect(
       QuestaoEntrada.safeParse({ ...base, alternativas: [...alternativas].reverse() }).success,
     ).toBe(false);
+    // D63: certo/errado (A e B) e 4 alternativas valem; 1 alternativa ou pulo de letra, não.
+    expect(
+      QuestaoEntrada.safeParse({ ...base, alternativas: alternativas.slice(0, 2) }).success,
+    ).toBe(true);
+    expect(
+      QuestaoEntrada.safeParse({ ...base, alternativas: alternativas.slice(0, 4) }).success,
+    ).toBe(true);
+    expect(
+      QuestaoEntrada.safeParse({ ...base, alternativas: alternativas.slice(0, 1) }).success,
+    ).toBe(false);
+    expect(
+      QuestaoEntrada.safeParse({ ...base, alternativas: [alternativas[0], alternativas[2]] })
+        .success,
+    ).toBe(false);
     expect(QuestoesQuery.parse({ comReports: 'true', disciplina: 'portugues' })).toMatchObject({
       comReports: true,
       ordenar: 'recentes',
@@ -329,34 +343,82 @@ describe('registro de rotas (PRD 10)', () => {
 
   it('conteúdo usa a guarda de acesso e o /admin usa a de conteúdo (D24)', () => {
     // D51: a amostra grátis abre só a trilha e as lições; o resto do conteúdo segue pago
-    expect(rotasComGuarda('amostra').sort()).toEqual(['concurso', 'guia', 'licaoAbrirBau', 'licaoIniciar', 'sessaoConcluir', 'sessaoDica', 'sessaoResponder', 'trilha']);
-    for (const n of ['revisaoIniciar', 'simuladosListar', 'liga', 'offlinePacote'] as const) if (n in ROTAS) expect(ROTAS[n].guarda, n).toBe('acesso');
-    expect(rotasComGuarda('conteudo').every((n) => ROTAS[n].caminho.startsWith('/admin'))).toBe(true);
+    expect(rotasComGuarda('amostra').sort()).toEqual([
+      'concurso',
+      'guia',
+      'licaoAbrirBau',
+      'licaoIniciar',
+      'sessaoConcluir',
+      'sessaoDica',
+      'sessaoResponder',
+      'trilha',
+    ]);
+    for (const n of ['revisaoIniciar', 'simuladosListar', 'liga', 'offlinePacote'] as const)
+      if (n in ROTAS) expect(ROTAS[n].guarda, n).toBe('acesso');
+    expect(rotasComGuarda('conteudo').every((n) => ROTAS[n].caminho.startsWith('/admin'))).toBe(
+      true,
+    );
     expect(rotasComGuarda('webhook')).toEqual(['webhookAsaas']);
   });
 
   it('D24: só /me, senha e sair aceitam qualquer papel; pagamento, concursos e LGPD são do aluno', () => {
-    expect(rotasComGuarda('login').sort()).toEqual(['authSair', 'meAtualizar', 'meObter', 'meSenha']);
-    for (const n of ['meExportar', 'meExcluir', 'meusConcursos', 'meuConcursoSeguir', 'meuConcursoAtivar', 'meuConcursoDeixar', 'pagamentoPix', 'pagamentoCupom', 'pagamentoStatus', 'concursoPorId'] as const) {
+    expect(rotasComGuarda('login').sort()).toEqual([
+      'authSair',
+      'meAtualizar',
+      'meObter',
+      'meSenha',
+    ]);
+    for (const n of [
+      'meExportar',
+      'meExcluir',
+      'meusConcursos',
+      'meuConcursoSeguir',
+      'meuConcursoAtivar',
+      'meuConcursoDeixar',
+      'pagamentoPix',
+      'pagamentoCupom',
+      'pagamentoStatus',
+      'concursoPorId',
+    ] as const) {
       expect(ROTAS[n].guarda, n).toBe('aluno');
     }
   });
 
   it('D24: as rotas de negócio não existem no /admin; os três logins dividem o mesmo balde', () => {
     const nomes = Object.keys(ROTAS);
-    for (const n of ['adminPedidosListar', 'adminPedidoReembolso', 'adminUsuariosListar', 'adminUsuarioObter', 'adminUsuarioRevogarSessoes', 'adminUsuarioLiberarAcesso', 'adminUsuarioRevogarAcesso', 'adminAuditoria']) {
+    for (const n of [
+      'adminPedidosListar',
+      'adminPedidoReembolso',
+      'adminUsuariosListar',
+      'adminUsuarioObter',
+      'adminUsuarioRevogarSessoes',
+      'adminUsuarioLiberarAcesso',
+      'adminUsuarioRevogarAcesso',
+      'adminAuditoria',
+    ]) {
       expect(nomes).not.toContain(n);
     }
     const caminhos = Object.values(ROTAS).map((r) => r.caminho);
     for (const c of ['/admin/pedidos', '/admin/usuarios', '/admin/auditoria']) {
-      expect(caminhos.some((x) => x.startsWith(c)), c).toBe(false);
+      expect(
+        caminhos.some((x) => x.startsWith(c)),
+        c,
+      ).toBe(false);
     }
-    const baldes = (['authLogin', 'authLoginConteudo', 'authLoginSuper'] as const).map((n) => ROTAS[n].limite.balde);
+    const baldes = (['authLogin', 'authLoginConteudo', 'authLoginSuper'] as const).map(
+      (n) => ROTAS[n].limite.balde,
+    );
     expect(baldes).toEqual(['login', 'login', 'login']);
   });
 
   it('PATCH de conteúdo sem nenhum campo é 400, não 500 (D24, varredura de guardas)', () => {
-    for (const n of ['adminCargoAtualizar', 'adminProvaAtualizar', 'adminAssuntoAtualizar', 'adminUnidadeAtualizar', 'adminSecaoAtualizar'] as const) {
+    for (const n of [
+      'adminCargoAtualizar',
+      'adminProvaAtualizar',
+      'adminAssuntoAtualizar',
+      'adminUnidadeAtualizar',
+      'adminSecaoAtualizar',
+    ] as const) {
       const corpo = ROTAS[n].corpo;
       expect(corpo.safeParse({}).success, n).toBe(false);
       expect(corpo.safeParse({ ordem: undefined }).success, n).toBe(false);

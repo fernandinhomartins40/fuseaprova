@@ -50,6 +50,18 @@ export type StatusProvaOrigem = (typeof STATUS_PROVA_ORIGEM)[number];
 export const LETRAS = ['A', 'B', 'C', 'D', 'E'] as const;
 export type Letra = (typeof LETRAS)[number];
 
+/**
+ * D63: cada banca cobra de um jeito. Vale de 2 a 5 alternativas, de A em diante e em ordem;
+ * certo/errado (Cebraspe) vira A) Certo e B) Errado.
+ */
+export function letrasEmOrdem(letras: readonly string[]): boolean {
+  return (
+    letras.length >= 2 &&
+    letras.length <= 5 &&
+    letras.join('') === LETRAS.slice(0, letras.length).join('')
+  );
+}
+
 export const TIPOS_LICAO = ['normal', 'bau', 'desafio'] as const;
 export type TipoLicao = (typeof TIPOS_LICAO)[number];
 
@@ -105,7 +117,12 @@ export const PRODUTOS_PEDIDO = ['concurso', 'apostilas'] as const;
 export type ProdutoPedido = (typeof PRODUTOS_PEDIDO)[number];
 
 /** D13: forma do pagamento recebido por fora (aprovação manual). */
-export const FORMAS_PAGAMENTO_MANUAL = ['transferencia', 'dinheiro', 'pix_direto', 'outro'] as const;
+export const FORMAS_PAGAMENTO_MANUAL = [
+  'transferencia',
+  'dinheiro',
+  'pix_direto',
+  'outro',
+] as const;
 export type FormaPagamentoManual = (typeof FORMAS_PAGAMENTO_MANUAL)[number];
 
 /** D23: cupom de desconto. `percentual` = % do preço; `fixo` = centavos a menos. */
@@ -134,7 +151,13 @@ export const NOMES_SEGMENTO_COMUNICACAO: Record<SegmentoComunicacao, string> = {
 };
 
 /** `pausada` (S-17): o disjuntor parou a fila por falha do SMTP; os envios seguem pendentes. */
-export const STATUS_COMUNICACAO = ['na_fila', 'enviando', 'concluida', 'cancelada', 'pausada'] as const;
+export const STATUS_COMUNICACAO = [
+  'na_fila',
+  'enviando',
+  'concluida',
+  'cancelada',
+  'pausada',
+] as const;
 export type StatusComunicacao = (typeof STATUS_COMUNICACAO)[number];
 
 export const STATUS_ENVIO_COMUNICACAO = ['pendente', 'enviado', 'falhou', 'ignorado'] as const;

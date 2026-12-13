@@ -116,7 +116,7 @@ export function letraDaTecla(tecla: string): Letra | null {
   return null;
 }
 
-/** radiogroup das 5 alternativas, com navegação por setas e atalhos 1–5/A–E e Enter. */
+/** radiogroup das alternativas (2 a 5, D63), com navegação por setas e atalhos 1–5/A–E e Enter. */
 export function GrupoAlternativas({
   alternativas,
   selecionada,
@@ -129,10 +129,16 @@ export function GrupoAlternativas({
   const grupo = useRef<HTMLDivElement>(null);
   const travado = !!correcao;
   const focavel = selecionada ?? alternativas[0]?.letra ?? 'A';
+  const letras = alternativas.map((a) => a.letra);
+  // Atalho de letra que a questão não tem (ex.: "E" num certo/errado) é ignorado.
+  const daTecla = (tecla: string) => {
+    const l = letraDaTecla(tecla);
+    return l && letras.includes(l) ? l : null;
+  };
 
   // Atalhos no documento (a lição inteira é navegável por teclado).
-  const ultimo = useRef({ onSelecionar, onConfirmar, travado });
-  ultimo.current = { onSelecionar, onConfirmar, travado };
+  const ultimo = useRef({ onSelecionar, onConfirmar, travado, daTecla });
+  ultimo.current = { onSelecionar, onConfirmar, travado, daTecla };
   useEffect(() => {
     if (!atalhosGlobais) return;
     function aoTeclar(e: globalThis.KeyboardEvent) {
@@ -140,7 +146,7 @@ export function GrupoAlternativas({
       const alvo = e.target as HTMLElement | null;
       if (alvo && /^(INPUT|TEXTAREA|SELECT)$/.test(alvo.tagName)) return;
       if (alvo?.closest('[role="dialog"]')) return;
-      const l = letraDaTecla(e.key);
+      const l = ultimo.current.daTecla(e.key);
       if (l && !ultimo.current.travado) {
         e.preventDefault();
         ultimo.current.onSelecionar(l);
@@ -159,10 +165,11 @@ export function GrupoAlternativas({
 
   function aoTeclarItem(e: KeyboardEvent<HTMLDivElement>) {
     const atual = (e.currentTarget.dataset.letra ?? 'A') as Letra;
-    const i = LETRAS.indexOf(atual);
+    const i = letras.indexOf(atual);
+    const n = letras.length;
     let proxima: Letra | null = null;
-    if (e.key === 'ArrowDown' || e.key === 'ArrowRight') proxima = LETRAS[(i + 1) % 5] ?? null;
-    if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') proxima = LETRAS[(i + 4) % 5] ?? null;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowRight') proxima = letras[(i + 1) % n] ?? null;
+    if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') proxima = letras[(i + n - 1) % n] ?? null;
     if (proxima) {
       e.preventDefault();
       if (!travado) onSelecionar(proxima);
@@ -175,7 +182,7 @@ export function GrupoAlternativas({
       return;
     }
     if (!atalhosGlobais) {
-      const l = letraDaTecla(e.key);
+      const l = daTecla(e.key);
       if (l && !travado) {
         e.preventDefault();
         onSelecionar(l);

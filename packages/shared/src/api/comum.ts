@@ -12,6 +12,7 @@ import {
   DIVISOES,
   ESCOLARIDADES,
   LETRAS,
+  letrasEmOrdem,
   METODOS_PEDIDO,
   ORIGENS_QUESTAO,
   PAPEIS,
@@ -199,13 +200,14 @@ export function paginada<T extends z.ZodTypeAny>(item: T) {
 export const Alternativa = z.object({ letra: ZLetra, texto: z.string().min(1) });
 export type Alternativa = z.infer<typeof Alternativa>;
 
-/** Exatamente 5 alternativas, A a E, nessa ordem. */
+/** De 2 a 5 alternativas, de A em diante, nessa ordem (D63: certo/errado, 4 ou 5 alternativas). */
 export const Alternativas = z
   .array(Alternativa)
-  .length(5, 'A questão precisa de 5 alternativas.')
+  .min(2, 'A questão precisa de pelo menos 2 alternativas.')
+  .max(5, 'A questão pode ter no máximo 5 alternativas.')
   .refine(
-    (l) => l.map((a) => a.letra).join('') === 'ABCDE',
-    'As alternativas devem ser A, B, C, D e E, em ordem.',
+    (l) => letrasEmOrdem(l.map((a) => a.letra)),
+    'As alternativas devem começar em A e seguir em ordem.',
   );
 
 export const DisciplinaResumo = z.object({
