@@ -248,6 +248,9 @@ importers:
 
   apps/worker:
     dependencies:
+      '@fuse/crawler':
+        specifier: workspace:*
+        version: link:../../packages/crawler
       '@fuse/db':
         specifier: workspace:*
         version: link:../../packages/db

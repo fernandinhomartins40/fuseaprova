@@ -9,6 +9,7 @@ import cron from 'node-cron';
 import { conectar, migrar } from '@fuse/db';
 import { definirJobs, FUSO } from './agenda.js';
 import { URL_VELOMAIL_PADRAO } from '@fuse/shared';
+import { ClienteHttp, INTERVALO_MINIMO_MS, userAgentPadrao } from '@fuse/crawler';
 import { criarEnviadorSmtp, criarEnviadorVelomailWorker, criarEnviadorWebPush } from './jobs/index.js';
 import { logConsole } from './util.js';
 
@@ -42,6 +43,29 @@ const email = VELOMAIL_API_KEY
     })
   : null;
 
+// D61: radar de concursos. Busca com o cliente do coletor (UA identificado, robots.txt, 2 s por host).
+const clienteRadar = new ClienteHttp({
+  userAgent: process.env.CRAWLER_USER_AGENT?.trim() || userAgentPadrao(process.env),
+  intervaloMs: Math.max(INTERVALO_MINIMO_MS, Number(process.env.CRAWLER_INTERVALO_MS) || INTERVALO_MINIMO_MS),
+  timeoutMs: 30_000,
+  maxBytes: 5 * 1024 * 1024,
+});
+const radar = {
+  buscar: async (url: string) => {
+    const r = await clienteRadar.obterTexto(url);
+    return { url: r.url, corpo: r.corpo };
+  },
+  // O mesmo padrão da API (config.ts) em desenvolvimento; em produção os dois leem o SESSION_SECRET do .env.
+  segredoSessao: process.env.SESSION_SECRET || 'segredo-de-desenvolvimento-nao-use-em-producao',
+  ambienteIa: {
+    fusaiApiKey: process.env.FUSAI_API_KEY || undefined,
+    fusaiBaseUrl: process.env.FUSAI_BASE_URL || undefined,
+    fusaiModelo: process.env.FUSAI_MODELO || undefined,
+  },
+  arquivoFontes: process.env.RADAR_FONTES_ARQUIVO?.trim() || undefined,
+  maxExtracoes: Number(process.env.RADAR_MAX_EXTRACOES) || undefined,
+};
+
 const jobs = definirJobs({
   db: conexao.db,
   push,
@@ -52,6 +76,7 @@ const jobs = definirJobs({
   backupDir: process.env.BACKUP_DIR,
   arquivosDir: process.env.ARQUIVOS_DIR,
   versao: process.env.APP_VERSION || process.env.DEPLOY_COMMIT || null,
+  radar,
 });
 
 const unico = process.argv[2];

@@ -25,6 +25,14 @@ describe('S-09: agenda dos jobs', () => {
     expect(intervaloDoCron('59 * * * *')).toBe(MS_HORA);
     expect(intervaloDoCron('30 3 * * *')).toBe(24 * MS_HORA);
     expect(intervaloDoCron('')).toBe(24 * MS_HORA);
+    // D61: o radar roda toda segunda; não é "atrasado" no dia seguinte.
+    expect(intervaloDoCron('0 4 * * 1')).toBe(7 * 24 * MS_HORA);
+    expect(
+      situacaoDoJob(new Date('2026-12-14T04:00:00-03:00'), '0 4 * * 1', new Date('2026-12-20T23:00:00-03:00')).atrasado,
+    ).toBe(false);
+    expect(
+      situacaoDoJob(new Date('2026-12-14T04:00:00-03:00'), '0 4 * * 1', new Date('2026-12-21T06:30:00-03:00')).atrasado,
+    ).toBe(true);
   });
 
   it('folga: o próprio intervalo, entre 4 min e 2 h', () => {

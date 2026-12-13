@@ -320,6 +320,7 @@ describe('backup e agendamento', () => {
       'enviar-comunicacoes': '* * * * *',
       'email-volta': '0 10 * * *',
       alertas: '*/15 * * * *',
+      radar: '0 4 * * 1',
     });
     expect(jobs.map((j) => j.nome)).toEqual(JOBS_WORKER.map((j) => j.nome));
   });

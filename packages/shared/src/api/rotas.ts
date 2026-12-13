@@ -25,6 +25,7 @@ import * as lem from './lembretes.js';
 import * as edi from './edital.js';
 import * as red from './redacao.js';
 import * as ia from './ia.js';
+import * as rd from './radar.js';
 
 export const PREFIXO_API = '/api';
 
@@ -1663,6 +1664,77 @@ export const ROTAS = {
     params: IdParams,
     resposta: ia.ChaveIaItem,
     limite: LIMITE_SUPER,
+  }),
+  superRadar: rota({
+    metodo: 'GET',
+    caminho: '/super/radar',
+    guarda: 'superadmin',
+    descricao: 'D62: concursos achados pelo radar numa semana, em ordem de nota de oportunidade.',
+    query: rd.RadarQuery,
+    resposta: rd.RadarResposta,
+    limite: LIMITE_SUPER,
+  }),
+  superRadarStatus: rota({
+    metodo: 'POST',
+    caminho: '/super/radar/:id/status',
+    guarda: 'superadmin',
+    descricao: 'D62: manda um concurso do radar para a fila de coleta, descarta, volta para novo ou marca como aberto no app.',
+    params: IdParams,
+    corpo: rd.RadarStatusEntrada,
+    resposta: rd.RadarItem,
+    limite: LIMITE_SUPER,
+  }),
+  superRadarFila: rota({
+    metodo: 'GET',
+    caminho: '/super/radar/fila',
+    guarda: 'superadmin',
+    descricao: 'D62: pedido de coleta, com as bancas dos concursos na fila (para o bancas.json do acervo).',
+    resposta: rd.RadarFilaResposta,
+    limite: LIMITE_SUPER,
+  }),
+  superRadarFontes: rota({
+    metodo: 'GET',
+    caminho: '/super/radar/fontes',
+    guarda: 'superadmin',
+    descricao: 'D62: fontes do radar, com a última coleta, o resultado e quantos itens trouxe.',
+    resposta: rd.RadarFontesResposta,
+    limite: LIMITE_SUPER,
+  }),
+  superRadarFontesImportar: rota({
+    metodo: 'POST',
+    caminho: '/super/radar/fontes/importar',
+    guarda: 'superadmin',
+    descricao: 'D62: carrega o fontes.json do acervo (fonte que sai do arquivo é desligada).',
+    corpo: rd.RadarFontesImportarEntrada,
+    resposta: rd.RadarFontesImportarResposta,
+    limite: LIMITE_SENSIVEL,
+  }),
+  superRadarFonteAtiva: rota({
+    metodo: 'POST',
+    caminho: '/super/radar/fontes/:id/ativa',
+    guarda: 'superadmin',
+    descricao: 'D62: liga ou desliga uma fonte do radar.',
+    params: IdParams,
+    corpo: rd.RadarFonteAtivaEntrada,
+    resposta: rd.RadarFonte,
+    limite: LIMITE_SUPER,
+  }),
+  superIaRadar: rota({
+    metodo: 'GET',
+    caminho: '/super/ia/radar',
+    guarda: 'superadmin',
+    descricao: 'D62: IA do radar (de onde vem a chave, modelo, teto mensal e gasto estimado do mês).',
+    resposta: rd.RadarIaResposta,
+    limite: LIMITE_SUPER,
+  }),
+  superIaRadarSalvar: rota({
+    metodo: 'PUT',
+    caminho: '/super/ia/radar',
+    guarda: 'superadmin',
+    descricao: 'D62: salva a chave da IA do radar (criptografada), o modelo e o teto de gasto (reconfirmação).',
+    corpo: rd.RadarIaSalvarEntrada,
+    resposta: rd.RadarIaResposta,
+    limite: LIMITE_SENSIVEL,
   }),
   superConfiguracoes: rota({
     metodo: 'GET',

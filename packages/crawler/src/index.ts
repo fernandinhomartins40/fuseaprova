@@ -17,6 +17,7 @@ export * from './fau/certames.js';
 export * from './fau/docs.js';
 export * from './pci/parser.js';
 export * from './pci/comandos.js';
+export * from './radar/parser.js';
 export * from './importacao/pdf.js';
 export * from './importacao/texto-pdf.js';
 export * from './importacao/caderno.js';

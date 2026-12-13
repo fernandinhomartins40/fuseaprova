@@ -4,7 +4,7 @@
  * a mesma lista que o painel /super/sistema mostra. Cada execução fica em `jobs_execucoes`.
  */
 import { lt } from 'drizzle-orm';
-import { schema, type BancoDados } from '@fuse/db';
+import { resolverIaRadar, schema, sincronizarFontesRadar, type BancoDados } from '@fuse/db';
 import { JOBS_WORKER, LIMITES_SISTEMA, type NomeJobWorker } from '@fuse/shared/api';
 import {
   enviarComunicacoes,
@@ -21,7 +21,13 @@ import {
   limpezaLegal,
   resetarVidas,
   verificarOfensivas,
+  criarExtratorFusai,
+  executarRadar,
+  lerArquivoFontesRadar,
+  type BuscarPaginaRadar,
+  type ConfigIaRadar,
   type EnviadorEmail,
+  type ExtratorRadar,
   type EnviadorPush,
 } from './jobs/index.js';
 import { executarRegistrado, type Log } from './util.js';
@@ -44,6 +50,19 @@ export interface DependenciasWorker {
   arquivosDir?: string | undefined;
   /** Versão da imagem do worker (APP_VERSION), mostrada no /super/sistema. */
   versao?: string | null;
+  /** D61/D62: radar de concursos (null/ausente: o job registra que está desligado). */
+  radar?: {
+    buscar: BuscarPaginaRadar;
+    /** SESSION_SECRET: decifra a chave da IA salva no painel (D62). */
+    segredoSessao: string;
+    /** FUSAI_* do .env: a chave usada quando o painel não tem uma. */
+    ambienteIa?: { fusaiApiKey?: string | undefined; fusaiBaseUrl?: string | undefined; fusaiModelo?: string | undefined };
+    /** Nos testes, uma IA falsa. Padrão: a Fusai (formato OpenAI). */
+    criarExtrator?: (cfg: ConfigIaRadar) => ExtratorRadar;
+    /** RADAR_FONTES_ARQUIVO: o fontes.json do acervo, carregado a cada rodada. */
+    arquivoFontes?: string | undefined;
+    maxExtracoes?: number | undefined;
+  } | null;
 }
 
 export interface DefinicaoJob {
@@ -114,5 +133,21 @@ export function definirJobs(d: DependenciasWorker): DefinicaoJob[] {
         agora(),
       ),
     ),
+    job('radar', async () => {
+      const rd = d.radar;
+      if (!rd) return { desligado: 'radar não configurado' };
+      const fontes = rd.arquivoFontes
+        ? await sincronizarFontesRadar(d.db, await lerArquivoFontesRadar(rd.arquivoFontes), agora())
+        : null;
+      const ia = await resolverIaRadar(d.db, { segredoSessao: rd.segredoSessao, ...rd.ambienteIa });
+      const criar = rd.criarExtrator ?? ((c: ConfigIaRadar) => criarExtratorFusai(c, fetch, d.log));
+      const extrair = ia.apiKey ? criar({ apiKey: ia.apiKey, baseUrl: ia.baseUrl, modelo: ia.modelo }) : null;
+      const r = await executarRadar(
+        d.db,
+        { buscar: rd.buscar, extrair, maxExtracoes: rd.maxExtracoes, teto: ia, log: d.log },
+        agora(),
+      );
+      return { ...r, origemIa: ia.origem, arquivoFontes: fontes };
+    }),
   ];
 }

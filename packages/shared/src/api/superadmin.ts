@@ -1294,5 +1294,11 @@ export const JOBS_WORKER = [
     cron: '*/15 * * * *',
     descricao: 'Avisa os superadmins de job falho ou atrasado, backup velho, rajada de erros e disco cheio',
   },
+  {
+    nome: 'radar',
+    titulo: 'Radar de concursos',
+    cron: '0 4 * * 1',
+    descricao: 'Toda segunda: lê as fontes do radar, a IA lê os concursos novos e a nota de oportunidade é recalculada',
+  },
 ] as const;
 export type NomeJobWorker = (typeof JOBS_WORKER)[number]['nome'];
