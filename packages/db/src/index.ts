@@ -33,3 +33,19 @@ export {
   type ArquivoLido,
   type RelatorioImportacao,
 } from './conteudo/autorais.js';
+export { sincronizarFontesRadar, type ResumoFontesRadar } from './radar/fontes.js';
+export {
+  CHAVE_CONFIG_IA_RADAR,
+  CONFIG_IA_RADAR_PADRAO,
+  cifrarChaveIaRadar,
+  decifrarChaveIaRadar,
+  gastoUsoIaRadar,
+  gravarConfigIaRadar,
+  lerConfigIaRadar,
+  lerUsoIaRadar,
+  registrarUsoIaRadar,
+  resolverIaRadar,
+  type ConfigIaRadarGravada,
+  type IaRadarResolvida,
+  type UsoIaRadar,
+} from './radar/ia.js';

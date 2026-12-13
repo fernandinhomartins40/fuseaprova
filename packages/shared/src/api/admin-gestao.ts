@@ -174,5 +174,10 @@ export const ACOES_AUDITORIA = [
   'ia.chave_criar',
   'ia.chave_revogar',
   'ia.operacao',
+  // D62: radar de concursos e a chave da IA dele
+  'radar.status',
+  'radar.fontes_importar',
+  'radar.fonte_ativa',
+  'ia.radar_salvar',
 ] as const;
 export type AcaoAuditoria = (typeof ACOES_AUDITORIA)[number];

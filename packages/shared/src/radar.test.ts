@@ -5,6 +5,8 @@ import {
   EditalRadarIa,
   FonteRadarArquivo,
   fonteRadarLegivel,
+  custoIaCentavos,
+  mesSP,
   notaOportunidade,
   pontosPrazo,
   pontosVagas,
@@ -111,5 +113,17 @@ describe('fontes do radar', () => {
     expect(fonteRadarLegivel({ tipo: 'banca' })).toBe(true);
     expect(fonteRadarLegivel({ tipo: 'banca', formato: 'json' })).toBe(false);
     expect(fonteRadarLegivel({ tipo: 'pncp', formato: 'html' })).toBe(false);
+  });
+});
+
+describe('gasto da IA do radar', () => {
+  it('custo pelos tokens, arredondado para cima, e o mês em São Paulo', () => {
+    const precos = { entradaPorMilhaoCentavos: 200, saidaPorMilhaoCentavos: 800 };
+    expect(custoIaCentavos(0, 0, precos)).toBe(0);
+    expect(custoIaCentavos(1_000_000, 0, precos)).toBe(200);
+    expect(custoIaCentavos(3000, 500, precos)).toBe(1); // 0,6 + 0,4 = 1,0 centavo
+    expect(custoIaCentavos(3001, 500, precos)).toBe(2); // um pouco mais de 1 centavo arredonda para cima
+    expect(custoIaCentavos(-5, -5, precos)).toBe(0);
+    expect(mesSP(new Date('2027-01-01T02:00:00Z'))).toBe('2026-12');
   });
 });

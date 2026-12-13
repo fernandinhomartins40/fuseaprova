@@ -8,6 +8,7 @@ import { rotasSuperFinanceiro } from './financeiro.js';
 import { rotasSuperIa } from './ia.js';
 import { rotasSuperPagamentos } from './pagamentos.js';
 import { rotasSuperPrecos } from './precos.js';
+import { rotasSuperRadar } from './radar.js';
 import { rotasSuperSeguranca } from './seguranca.js';
 import { rotasSuperSistema } from './sistema.js';
 import { rotasSuperUsuarios } from './usuarios.js';
@@ -22,4 +23,5 @@ export function rotasSuper(r: Registrador): void {
   rotasSuperSistema(r);
   rotasSuperPrecos(r);
   rotasSuperIa(r);
+  rotasSuperRadar(r);
 }

@@ -10,7 +10,7 @@ import { conectar, migrar } from '@fuse/db';
 import { definirJobs, FUSO } from './agenda.js';
 import { URL_VELOMAIL_PADRAO } from '@fuse/shared';
 import { ClienteHttp, INTERVALO_MINIMO_MS, userAgentPadrao } from '@fuse/crawler';
-import { criarEnviadorSmtp, criarEnviadorVelomailWorker, criarEnviadorWebPush, criarExtratorFusai } from './jobs/index.js';
+import { criarEnviadorSmtp, criarEnviadorVelomailWorker, criarEnviadorWebPush } from './jobs/index.js';
 import { logConsole } from './util.js';
 
 const env = fileURLToPath(new URL('../../../.env', import.meta.url));
@@ -50,19 +50,18 @@ const clienteRadar = new ClienteHttp({
   timeoutMs: 30_000,
   maxBytes: 5 * 1024 * 1024,
 });
-const { FUSAI_API_KEY, FUSAI_BASE_URL, FUSAI_MODELO } = process.env;
 const radar = {
   buscar: async (url: string) => {
     const r = await clienteRadar.obterTexto(url);
     return { url: r.url, corpo: r.corpo };
   },
-  extrair: FUSAI_API_KEY
-    ? criarExtratorFusai(
-        { apiKey: FUSAI_API_KEY, baseUrl: FUSAI_BASE_URL || 'https://api.fusai.com.br/v1', modelo: FUSAI_MODELO || 'fuse/deepseek-chat' },
-        fetch,
-        logConsole,
-      )
-    : null,
+  // O mesmo padrão da API (config.ts) em desenvolvimento; em produção os dois leem o SESSION_SECRET do .env.
+  segredoSessao: process.env.SESSION_SECRET || 'segredo-de-desenvolvimento-nao-use-em-producao',
+  ambienteIa: {
+    fusaiApiKey: process.env.FUSAI_API_KEY || undefined,
+    fusaiBaseUrl: process.env.FUSAI_BASE_URL || undefined,
+    fusaiModelo: process.env.FUSAI_MODELO || undefined,
+  },
   arquivoFontes: process.env.RADAR_FONTES_ARQUIVO?.trim() || undefined,
   maxExtracoes: Number(process.env.RADAR_MAX_EXTRACOES) || undefined,
 };

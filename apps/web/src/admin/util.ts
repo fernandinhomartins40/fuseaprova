@@ -149,6 +149,10 @@ export const NOMES_ACAO_AUDITORIA: Record<string, string> = {
   'precos.salvar': 'Mudou os preços',
   'cupom.criar': 'Criou cupom',
   'cupom.atualizar': 'Alterou cupom',
+  'radar.status': 'Mudou um concurso do radar',
+  'radar.fontes_importar': 'Carregou as fontes do radar',
+  'radar.fonte_ativa': 'Ligou ou desligou uma fonte do radar',
+  'ia.radar_salvar': 'Mudou a IA do radar',
 };
 
 export type TomSelo = 'neutro' | 'sucesso' | 'aviso' | 'erro' | 'info' | 'destaque';

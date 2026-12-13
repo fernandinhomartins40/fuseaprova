@@ -4,7 +4,7 @@
  * oportunidade. O job do worker (`apps/worker/src/jobs/radar.ts`) usa tudo daqui.
  */
 import { z } from 'zod';
-import { diferencaDias, ehDiaValido, type Dia } from './datas.js';
+import { diaSP, diferencaDias, ehDiaValido, type Dia } from './datas.js';
 
 /* --------------------------------------------------------------------- chave da página */
 
@@ -220,4 +220,32 @@ export type FonteRadarArquivo = z.output<typeof FonteRadarArquivo>;
 /** O radar sabe ler a fonte? Só listas em HTML de agregadores e de bancas. */
 export function fonteRadarLegivel(f: { tipo: string; formato?: string | null }): boolean {
   return (f.tipo === 'agregador' || f.tipo === 'banca') && (f.formato ?? 'html') === 'html';
+}
+
+/* ------------------------------------------------------------------------ IA do radar */
+
+/** Padrões da IA do radar (a Fusai, D44); o super admin muda tudo no painel (D62). */
+export const IA_RADAR_PADRAO = {
+  baseUrl: 'https://api.fusai.com.br/v1',
+  modelo: 'fuse/deepseek-chat',
+  /** Teto de gasto por mês, em centavos de real. */
+  tetoMensalCentavos: 3000,
+  /** Preço estimado por milhão de tokens, em centavos (conservador; ajuste no painel). */
+  entradaPorMilhaoCentavos: 200,
+  saidaPorMilhaoCentavos: 800,
+} as const;
+
+/** Gasto estimado (centavos, arredondado para cima) pelos tokens que a IA informou. */
+export function custoIaCentavos(
+  tokensEntrada: number,
+  tokensSaida: number,
+  precos: { entradaPorMilhaoCentavos: number; saidaPorMilhaoCentavos: number },
+): number {
+  const bruto = Math.max(0, tokensEntrada) * precos.entradaPorMilhaoCentavos + Math.max(0, tokensSaida) * precos.saidaPorMilhaoCentavos;
+  return Math.ceil(bruto / 1_000_000);
+}
+
+/** Mês (AAAA-MM) em São Paulo, para somar o gasto da IA. */
+export function mesSP(instante: Date): string {
+  return diaSP(instante).slice(0, 7);
 }

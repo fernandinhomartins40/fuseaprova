@@ -4,7 +4,7 @@
  */
 import { eq } from 'drizzle-orm';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
-import { schema } from '@fuse/db';
+import { cifrarChaveIaRadar, gravarConfigIaRadar, CONFIG_IA_RADAR_PADRAO, lerUsoIaRadar, schema, sincronizarFontesRadar } from '@fuse/db';
 import { criarBancoTeste, type BancoTeste } from '@fuse/db/teste';
 import { ErroBloqueio, ErroHttp, ErroRobots } from '@fuse/crawler';
 import { JOBS_WORKER } from '@fuse/shared/api';
@@ -13,7 +13,6 @@ import {
   criarExtratorFusai,
   executarRadar,
   hashChaveRadar,
-  sincronizarFontesRadar,
   type BuscarPaginaRadar,
   type ExtratorRadar,
 } from '../src/jobs/index.js';
@@ -101,6 +100,13 @@ describe('sincronizarFontesRadar', () => {
     expect(saiu.ativa).toBe(false);
   });
 
+  it('uma fonte desligada no painel continua desligada na carga seguinte', async () => {
+    await b.db.update(radarFontes).set({ ativa: false }).where(eq(radarFontes.slug, 'banca-robots'));
+    const r = await sincronizarFontesRadar(b.db, FONTES, AGORA);
+    expect(r.ativas).toBe(3);
+    await b.db.update(radarFontes).set({ ativa: true }).where(eq(radarFontes.slug, 'banca-robots'));
+  });
+
   it('recusa id repetido e fonte sem URL', async () => {
     await expect(sincronizarFontesRadar(b.db, [FONTES[0], FONTES[0]], AGORA)).rejects.toThrow(/repetidos/);
     await expect(sincronizarFontesRadar(b.db, [{ ...FONTES[0], url: 'ftp://x' }], AGORA)).rejects.toThrow();
@@ -156,10 +162,10 @@ describe('executarRadar', () => {
     const vistos: string[] = [];
     const extrair: ExtratorRadar = async (e) => {
       vistos.push(e.url);
-      if (e.url.includes('camara-de-ivai')) return null; // a IA não conseguiu ler
+      if (e.url.includes('camara-de-ivai')) return { dados: null, tokensEntrada: 100, tokensSaida: 0 }; // a IA não conseguiu ler
       expect(e.linksEdital).toEqual(['https://www.pciconcursos.com.br/arquivos/edital-palmeira.pdf']);
       expect(e.texto).toContain('Prova em 15/03/2027');
-      return {
+      return { tokensEntrada: 3000, tokensSaida: 500, dados: {
         banca: 'FAU - Fundação de Apoio da Unicentro',
         orgao: 'Prefeitura de Palmeira',
         municipio: 'Palmeira',
@@ -173,7 +179,7 @@ describe('executarRadar', () => {
         dataProva: '2027-03-15',
         disciplinas: ['Língua Portuguesa', nomeAssunto, 'Física Quântica Aplicada', 'Língua Portuguesa'],
         editalUrl: 'https://www.pciconcursos.com.br/arquivos/edital-palmeira.pdf',
-      };
+      } };
     };
     // Limite 1: só o mais antigo (ordem de descoberta) é lido nesta rodada.
     const r1 = await executarRadar(b.db, { buscar: buscarFalso(), extrair, maxExtracoes: 1, log: logMudo }, AGORA);
@@ -181,6 +187,8 @@ describe('executarRadar', () => {
     const r2 = await executarRadar(b.db, { buscar: buscarFalso(), extrair }, AGORA);
     expect(r2).toMatchObject({ extraidos: 0, falhasExtracao: 1 });
     expect(vistos).toHaveLength(2);
+    // Os tokens informados pela IA somam no uso do mês (para o teto, D62).
+    expect(await lerUsoIaRadar(b.db, '2026-12')).toEqual({ chamadas: 2, tokensEntrada: 3100, tokensSaida: 500 });
 
     const palmeira = (await b.db.select().from(radarConcursos).where(eq(radarConcursos.titulo, 'Prefeitura de Palmeira - PR')))[0]!;
     expect(palmeira).toMatchObject({
@@ -235,7 +243,7 @@ describe('criarExtratorFusai', () => {
       );
     }) as unknown as typeof fetch;
     const ia = criarExtratorFusai({ apiKey: 'k', baseUrl: 'https://ia.exemplo/v1/', modelo: 'm' }, fetchFn);
-    const r = await ia(entrada);
+    const r = (await ia(entrada)).dados;
     expect(r).toEqual({
       banca: 'Vunesp',
       orgao: null,
@@ -255,14 +263,18 @@ describe('criarExtratorFusai', () => {
         '{"banca":null,"orgao":null,"municipio":null,"uf":null,"cargos":[],"inscricoesAte":null,"dataProva":null,"disciplinas":[],"editalUrl":"https://p.exemplo/edital.pdf"}',
       ),
     )(entrada);
-    expect(certo?.editalUrl).toBe('https://p.exemplo/edital.pdf');
+    expect(certo.dados?.editalUrl).toBe('https://p.exemplo/edital.pdf');
   });
 
   it('erro da IA, resposta vazia ou JSON fora do formato devolvem null', async () => {
     const cfg = { apiKey: 'k', baseUrl: 'https://ia.exemplo/v1', modelo: 'm' };
-    expect(await criarExtratorFusai(cfg, resposta('{}', 500))(entrada)).toBeNull();
-    expect(await criarExtratorFusai(cfg, resposta(''))(entrada)).toBeNull();
-    expect(await criarExtratorFusai(cfg, resposta('{"banca": 3}'))(entrada)).toBeNull();
+    expect((await criarExtratorFusai(cfg, resposta('{}', 500))(entrada)).dados).toBeNull();
+    expect((await criarExtratorFusai(cfg, resposta(''))(entrada)).dados).toBeNull();
+    expect((await criarExtratorFusai(cfg, resposta('{"banca": 3}'))(entrada)).dados).toBeNull();
+    // Os tokens contam mesmo quando a resposta não serve.
+    const comUso = (async () =>
+      new Response(JSON.stringify({ choices: [{ message: { content: 'não é json' } }], usage: { prompt_tokens: 900, completion_tokens: 40 } }))) as unknown as typeof fetch;
+    expect(await criarExtratorFusai(cfg, comUso)(entrada)).toEqual({ dados: null, tokensEntrada: 900, tokensSaida: 40 });
   });
 });
 
@@ -280,10 +292,64 @@ describe('registro do job', () => {
       push: null,
       log: logMudo,
       agora: () => AGORA,
-      radar: { buscar: buscarFalso(), extrair: null },
+      radar: { buscar: buscarFalso(), segredoSessao: 'segredo-de-teste' },
     });
-    const r = (await jobs.find((j) => j.nome === 'radar')!.executar()) as { fontes: unknown[]; arquivoFontes: null };
+    const r = (await jobs.find((j) => j.nome === 'radar')!.executar()) as { fontes: unknown[]; arquivoFontes: null; ia: string; origemIa: string };
     expect(r.fontes).toHaveLength(4);
     expect(r.arquivoFontes).toBeNull();
+    expect(r).toMatchObject({ ia: 'sem chave', origemIa: 'nenhuma' });
+  });
+
+  it('usa a chave do painel (decifrada) antes da do .env, e para no teto do mês', async () => {
+    const segredo = 'segredo-de-teste';
+    await gravarConfigIaRadar(
+      b.db,
+      { ...CONFIG_IA_RADAR_PADRAO, apiKeyCifrada: cifrarChaveIaRadar(segredo, 'chave-do-painel'), chaveFinal: 'inel', modelo: 'modelo-painel', tetoMensalCentavos: 1 },
+      null,
+      AGORA,
+    );
+    // Um concurso novo ainda não lido.
+    await b.db.insert(radarConcursos).values({ chave: hashChaveRadar('https://outra.exemplo/c/1'), url: 'https://outra.exemplo/c/1', titulo: 'Concurso Teto', semana: '2026-12-14' });
+    const usadas: string[] = [];
+    const jobs = definirJobs({
+      db: b.db,
+      push: null,
+      log: logMudo,
+      agora: () => AGORA,
+      radar: {
+        buscar: buscarFalso(),
+        segredoSessao: segredo,
+        ambienteIa: { fusaiApiKey: 'chave-do-env' },
+        criarExtrator: (cfg) => {
+          usadas.push(`${cfg.apiKey}/${cfg.modelo}`);
+          return async () => ({ dados: null, tokensEntrada: 0, tokensSaida: 0 });
+        },
+      },
+    });
+    const r = (await jobs.find((j) => j.nome === 'radar')!.executar()) as { ia: string; origemIa: string; extraidos: number };
+    expect(usadas).toEqual(['chave-do-painel/modelo-painel']);
+    // O uso do mês (3.100 tokens de entrada e 500 de saída) já passa de R$ 0,01: nada é lido.
+    expect(r).toMatchObject({ origemIa: 'painel', ia: 'teto do mês atingido', extraidos: 0 });
+
+    // Com outro SESSION_SECRET a chave do painel não abre: vale a do .env.
+    usadas.length = 0;
+    const outro = definirJobs({
+      db: b.db,
+      push: null,
+      log: logMudo,
+      agora: () => AGORA,
+      radar: {
+        buscar: buscarFalso(),
+        segredoSessao: 'outro-segredo',
+        ambienteIa: { fusaiApiKey: 'chave-do-env' },
+        criarExtrator: (cfg) => {
+          usadas.push(`${cfg.apiKey}/${cfg.modelo}`);
+          return async () => ({ dados: null, tokensEntrada: 0, tokensSaida: 0 });
+        },
+      },
+    });
+    const r2 = (await outro.find((j) => j.nome === 'radar')!.executar()) as { origemIa: string };
+    expect(r2.origemIa).toBe('ambiente');
+    expect(usadas).toEqual(['chave-do-env/fuse/deepseek-chat']);
   });
 });
