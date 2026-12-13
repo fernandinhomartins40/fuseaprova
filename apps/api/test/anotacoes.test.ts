@@ -78,6 +78,8 @@ describe('anotações (D28)', () => {
     const qid = l.inicio.questoes[0].id as string;
     await t.chamar('anotacaoSalvar', { cookie: a.cookie, params: { id: qid }, corpo: { texto: 'No concurso 1' } });
 
+    // D59: o concurso ativo tem de estar liberado para o aluno (como depois de pagar o 2º).
+    await t.db.insert(schema.usuariosConcursos).values({ usuarioId: a.id, concursoId: clone.json().concurso.id, acesso: true });
     await t.db.update(schema.usuarios).set({ concursoId: clone.json().concurso.id }).where(eq(schema.usuarios.id, a.id));
     expect((await t.chamar('anotacoes', { cookie: a.cookie })).json().anotacoes).toHaveLength(0);
     expect((await t.chamar('anotacaoObter', { cookie: a.cookie, params: { id: qid } })).json().anotacao).toBeNull();

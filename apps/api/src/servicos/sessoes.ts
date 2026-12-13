@@ -96,7 +96,7 @@ export async function carregarSessao(
       .set({ expiraEm, ultimoUsoEm: agora })
       .where(eq(sessoes.id, linha.sessao.id));
   }
-  const usuario = await encerrarAcessosVencidos(db, linha.usuario, agora);
+  const usuario = await encerrarAcessosVencidos(db, linha.usuario, agora, { conferirAtivo: true });
   return {
     usuario: { ...usuario, sessaoId: linha.sessao.id, sessaoDoisFatoresEm: linha.sessao.doisFatoresEm },
     renovada,

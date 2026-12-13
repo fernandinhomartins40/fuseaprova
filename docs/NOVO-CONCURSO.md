@@ -76,6 +76,7 @@ Faça como em `docs/plano-conteudo/04-legislacao-palmital.md`:
      assuntosAutorais: ASSUNTOS_AUTORAIS_<X>,
      unidadeLeisLocais: { prefixo: '<cidade>-', chave: 'trilha:leis-<cidade>', titulo: 'Leis de <Cidade>', area: 'administrativo', ordem: 19 },
      temasDoEdital: TEMAS_DO_EDITAL_<X>, // D54, passo 6b
+     bancasDoConcurso: ['<Banca>'], // D58: as bancas cujas provas alimentam o concurso
    };
    ```
 
@@ -88,7 +89,9 @@ O que o registro faz sozinho:
 
 - o foco, a trilha e o simulado do concurso usam as profissões e os assuntos autorais dele;
 - os assuntos novos de Palmital, como as "Leis de Palmital", somem da trilha do concurso novo;
-- os assuntos novos do concurso novo somem da trilha de Palmital.
+- os assuntos novos do concurso novo somem da trilha de Palmital;
+- o aluno do concurso só vê as questões de prova das bancas de `bancasDoConcurso` e da banca do próprio concurso (D58); as de Palmital (FAU) só aparecem se a FAU estiver na lista;
+- o acesso pago é deste concurso: pagar Palmital não libera o concurso novo, e o contrário também vale (D21, D59).
 
 ## 6b. Alinhar as trilhas ao edital (D54)
 
