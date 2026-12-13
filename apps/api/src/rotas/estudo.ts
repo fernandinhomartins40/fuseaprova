@@ -30,7 +30,7 @@ export function rotasEstudo(r: Registrador): void {
       .from(revisoes)
       .innerJoin(questoes, eq(questoes.id, revisoes.questaoId))
       .where(
-        and(eq(revisoes.usuarioId, usuario.id), eq(revisoes.status, 'ativa'), lte(revisoes.venceEm, agora), questaoVisivel()),
+        and(eq(revisoes.usuarioId, usuario.id), eq(revisoes.status, 'ativa'), lte(revisoes.venceEm, agora), questaoVisivel({ usuarioId: usuario.id })),
       )
       .groupBy(questoes.disciplinaId);
     const ds = await deps.db.select().from(disciplinas).orderBy(asc(disciplinas.ordem));
@@ -48,7 +48,7 @@ export function rotasEstudo(r: Registrador): void {
       .from(revisoes)
       .innerJoin(questoes, eq(questoes.id, revisoes.questaoId))
       .where(
-        and(eq(revisoes.usuarioId, usuario.id), eq(revisoes.status, 'ativa'), gt(revisoes.venceEm, agora), questaoVisivel()),
+        and(eq(revisoes.usuarioId, usuario.id), eq(revisoes.status, 'ativa'), gt(revisoes.venceEm, agora), questaoVisivel({ usuarioId: usuario.id })),
       );
     return {
       pendentes: porDisciplina.reduce((s, d) => s + d.pendentes, 0),

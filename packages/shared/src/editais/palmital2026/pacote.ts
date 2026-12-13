@@ -20,4 +20,6 @@ export const PACOTE_PALMITAL_2026: PacoteEdital = {
     ordem: 19,
   },
   temasDoEdital: TEMAS_DO_EDITAL_PALMITAL,
+  // D58: só a FAU. Nada muda para Palmital.
+  bancasDoConcurso: ['FAU-Unicentro'],
 };

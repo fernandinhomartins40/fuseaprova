@@ -265,4 +265,26 @@ describe('quarentena (D57)', () => {
       aplicarPacote(banco.db, p, undefined, { statusProva: 'publicada' as never }),
     ).rejects.toThrow(/Status de prova inválido/);
   });
+
+  it('D58: prova ativa de outra banca também não cria seção na trilha de Palmital', async () => {
+    const secoesAntes = await banco.db.select().from(s.secoes);
+    const p = pacoteOutra();
+    p.provas[0]!.url = `${URL_OUTRA}-c`;
+    // Assunto que nenhum teste anterior usou: com a outra banca contando, viraria seção.
+    p.assuntos = [{ disciplina: 'portugues', slug: 'assunto-d58-outra-banca', nome: 'Assunto D58' }];
+    p.questoes = p.questoes.map((q) => ({
+      ...q,
+      prova: `${URL_OUTRA}-c`,
+      assunto: 'assunto-d58-outra-banca',
+    }));
+    await aplicarPacote(banco.db, p, undefined, { statusProva: 'ativa' });
+    const [prova] = await banco.db
+      .select()
+      .from(s.provasOrigem)
+      .where(eq(s.provasOrigem.urlPagina, `${URL_OUTRA}-c`));
+    expect(prova!.status).toBe('ativa');
+    expect((await banco.db.select().from(s.secoes)).map((x) => x.id).sort()).toEqual(
+      secoesAntes.map((x) => x.id).sort(),
+    );
+  });
 });

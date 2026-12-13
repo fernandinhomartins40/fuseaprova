@@ -100,7 +100,7 @@ export async function assuntosForaDoCargo(
     })
     .from(questoes)
     .leftJoin(provasOrigem, eq(provasOrigem.id, questoes.provaOrigemId))
-    .where(questaoVisivel())
+    .where(questaoVisivel({ concursoId }))
     .groupBy(questoes.assuntoId)
     .as('visiveis');
   const rows = await db
@@ -199,7 +199,7 @@ export async function focoDoCargo(
     .from(questoes)
     .where(
       and(
-        questaoVisivel(),
+        questaoVisivel({ concursoId: cargo.concursoId }),
         sql`${questoes.areas} @> array[${cargo.area}]::text[]`,
         questaoDasProvas(provas),
         inArray(questoes.assuntoId, temasDaArea),

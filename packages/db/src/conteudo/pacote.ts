@@ -30,6 +30,7 @@ import {
   type SlugDisciplina,
   type StatusProvaOrigem,
 } from '@fuse/shared';
+import { chaveBanca, chavesBancasDoConcurso, pacoteDoConcurso } from '@fuse/shared/editais';
 import type { BancoDados } from '../cliente.js';
 import {
   assuntos,
@@ -344,12 +345,16 @@ export async function aplicarPacote(
 
     /* ------------------------------------------------------------ trilha */
     // Prova em quarentena não conta (D57). A retirada continua contando como antes, para a
-    // trilha que já existe não mudar.
-    const visiveis = await tx
+    // trilha que já existe não mudar. D58: só contam as provas das bancas deste concurso.
+    const bancasDoConcurso = new Set(
+      chavesBancasDoConcurso(pacoteDoConcurso(concurso.slug), concurso.banca),
+    );
+    const linhasVisiveis = await tx
       .select({
         assuntoId: questoes.assuntoId,
         disciplinaId: questoes.disciplinaId,
         areas: questoes.areas,
+        banca: provasOrigem.banca,
       })
       .from(questoes)
       .leftJoin(provasOrigem, eq(provasOrigem.id, questoes.provaOrigemId))
@@ -360,6 +365,9 @@ export async function aplicarPacote(
           or(isNull(questoes.provaOrigemId), ne(provasOrigem.status, 'quarentena')),
         ),
       );
+    const visiveis = linhasVisiveis.filter(
+      (q) => q.banca === null || bancasDoConcurso.has(chaveBanca(q.banca)),
+    );
     const ordemAssunto = new Map(
       pacote.assuntos.map((a, i) => [`${idDisciplina[a.disciplina]}:${a.slug}`, i]),
     );

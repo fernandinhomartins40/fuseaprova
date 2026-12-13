@@ -71,7 +71,7 @@ export async function revisoesPendentes(db: Db, usuarioId: string, agora: Date):
         eq(revisoes.usuarioId, usuarioId),
         eq(revisoes.status, 'ativa'),
         lte(revisoes.venceEm, agora),
-        questaoVisivel(),
+        questaoVisivel({ usuarioId }),
       ),
     );
   return contar(r?.n);

@@ -1,22 +1,67 @@
 /**
  * Questões para o aluno. Regra de ouro: só `publicada`, de prova de origem ativa (ou autoral),
  * e o gabarito nunca vai junto antes da resposta (exceto cifrado no pacote offline).
+ * D58: com escopo, a questão de prova só aparece se a banca dela alimenta o concurso.
  */
 import { and, eq, isNull, or, sql, type SQL } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import { cifrarTexto, textoChipOrigem, type Letra, type SlugDisciplina } from '@fuse/shared';
+import { chavesBancasDoConcurso, EDITAIS } from '@fuse/shared/editais';
 import type { AulaQuestao, QuestaoParaAluno } from '@fuse/shared/api';
 import { emUuids, type Db } from '../util.js';
 
-const { questoes, provasOrigem, disciplinas, assuntos } = schema;
+const { questoes, provasOrigem, disciplinas, assuntos, concursos, usuarios } = schema;
 
-/** Condição SQL de questão visível ao aluno. */
-export function questaoVisivel(): SQL {
+/**
+ * D58: de quem é a visão. `usuarioId`: o concurso do aluno (`usuarios.concurso_id`; sem ele, o
+ * concurso ativo mais antigo, como em `concursoDoUsuario`). `concursoId`: um concurso dado.
+ * `null`: todas as bancas (painel e rotinas que não são de um aluno).
+ */
+export type EscopoQuestoes = { usuarioId: string } | { concursoId: string } | null;
+
+const ACENTOS = 'ÁÀÂÃÄÅÉÈÊËÍÌÎÏÓÒÔÕÖÚÙÛÜÇÑÝáàâãäåéèêëíìîïóòôõöúùûüçñý';
+const SEM_ACENTO = 'AAAAAAEEEEIIIIOOOOOUUUUCNYaaaaaaeeeeiiiiooooouuuucny';
+
+/** D58: a mesma conta de `chaveBanca` (shared), em SQL. */
+export function chaveBancaSql(nome: SQL): SQL {
+  return sql`(case when ${nome} ~* '^\\s*fau([^a-z0-9]|$)' then 'fau' else regexp_replace(lower(translate(${nome}, ${ACENTOS}, ${SEM_ACENTO})), '[^a-z0-9]', '', 'g') end)`;
+}
+
+/** Os pares (slug do concurso, chave da banca) dos pacotes de edital (D53, D58). */
+function bancasDosEditais(): SQL {
+  const pares = EDITAIS.flatMap((p) =>
+    chavesBancasDoConcurso(p, '').map((chave) => sql`(${p.slug}::text, ${chave}::text)`),
+  );
+  return sql`(values ${sql.join(pares, sql`, `)})`;
+}
+
+function concursoDoEscopo(escopo: NonNullable<EscopoQuestoes>): SQL {
+  if ('concursoId' in escopo) return sql`${escopo.concursoId}::uuid`;
+  return sql`coalesce(
+    (select uc.id from ${usuarios} uu join ${concursos} uc on uc.id = uu.concurso_id where uu.id = ${escopo.usuarioId}::uuid),
+    (select ca.id from ${concursos} ca where ca.ativo order by ca.criado_em limit 1)
+  )`;
+}
+
+/** D58: as chaves das bancas do concurso do escopo: as do pacote do edital e sempre a do próprio concurso. */
+export function bancasDoEscopoSql(escopo: NonNullable<EscopoQuestoes>): SQL {
+  const editais = bancasDosEditais();
+  const cid = concursoDoEscopo(escopo);
+  return sql`select eb.chave from ${concursos} cb join ${editais} as eb(slug, chave) on eb.slug = cb.slug where cb.id = ${cid}
+    union all
+    select ${chaveBancaSql(sql`cs.banca`)} from ${concursos} cs where cs.id = ${cid}`;
+}
+
+/** Condição SQL de questão visível ao aluno (D58: com escopo, só das bancas do concurso). */
+export function questaoVisivel(escopo: EscopoQuestoes = null): SQL {
+  const daBanca = escopo
+    ? sql` and ${chaveBancaSql(sql`po.banca`)} in (${bancasDoEscopoSql(escopo)})`
+    : sql``;
   return and(
     eq(questoes.status, 'publicada'),
     or(
       isNull(questoes.provaOrigemId),
-      sql`exists (select 1 from ${provasOrigem} po where po.id = ${questoes.provaOrigemId} and po.status = 'ativa')`,
+      sql`exists (select 1 from ${provasOrigem} po where po.id = ${questoes.provaOrigemId} and po.status = 'ativa'${daBanca})`,
     ),
   )!;
 }
@@ -56,12 +101,13 @@ export function aulaDaQuestao(
 export async function carregarQuestoes(
   db: Db,
   ids: readonly string[],
-  opcoes: { soVisiveis?: boolean; revisao?: ReadonlySet<string> } = {},
+  opcoes: { soVisiveis?: boolean; revisao?: ReadonlySet<string>; escopo?: EscopoQuestoes } = {},
 ): Promise<Map<string, QuestaoCompleta>> {
   const mapa = new Map<string, QuestaoCompleta>();
   if (ids.length === 0) return mapa;
+  const escopo = opcoes.escopo ?? null;
   const filtro = opcoes.soVisiveis
-    ? and(emUuids(questoes.id, ids), questaoVisivel())
+    ? and(emUuids(questoes.id, ids), questaoVisivel(escopo))
     : emUuids(questoes.id, ids);
   const rows = await db
     .select({
@@ -75,7 +121,7 @@ export async function carregarQuestoes(
         dicaExemplo: assuntos.dicaExemplo,
       },
       p: { orgao: provasOrigem.orgao, ano: provasOrigem.ano, cargo: provasOrigem.cargo, status: provasOrigem.status },
-      visivel: sql<boolean>`${questaoVisivel()}`,
+      visivel: sql<boolean>`${questaoVisivel(escopo)}`,
     })
     .from(questoes)
     .innerJoin(disciplinas, eq(disciplinas.id, questoes.disciplinaId))

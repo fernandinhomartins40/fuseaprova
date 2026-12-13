@@ -45,6 +45,38 @@ export interface PacoteEdital {
    * fica como antes.
    */
   temasDoEdital: Readonly<Record<number, Readonly<Record<SlugDisciplina, readonly string[]>>>>;
+  /**
+   * D58: bancas cujas questões de prova real o aluno deste concurso vê, com o nome como está em
+   * `provas_origem.banca` (a comparação usa `chaveBanca`). Questão autoral aparece sempre.
+   */
+  bancasDoConcurso: readonly string[];
+}
+
+/**
+ * D58: chave para comparar nomes de banca. Toda banca que começa com a palavra "FAU" ("FAU",
+ * "FAU-Unicentro", "Fau Unicentro") é a mesma: `fau`. As outras ficam sem acento, em minúsculas
+ * e só com letras e números ("Instituto Mais" → `institutomais`). O SQL de `chaveBancaSql`, na
+ * API, faz a mesma conta.
+ */
+export function chaveBanca(nome: string): string {
+  if (/^\s*fau(?![a-z0-9])/i.test(nome)) return 'fau';
+  return nome
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, '');
+}
+
+/**
+ * D58: chaves das bancas que alimentam o concurso: as do pacote do edital e sempre a banca do
+ * próprio concurso (`concursos.banca`), para que nada que o concurso já via suma.
+ */
+export function chavesBancasDoConcurso(
+  pacote: Pick<PacoteEdital, 'bancasDoConcurso'> | null,
+  bancaDoConcurso: string,
+): string[] {
+  const nomes = pacote ? [...pacote.bancasDoConcurso, bancaDoConcurso] : [bancaDoConcurso];
+  return [...new Set(nomes.map(chaveBanca).filter(Boolean))];
 }
 
 /**
