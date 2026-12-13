@@ -11,6 +11,9 @@ export { semear, type OpcoesSeed, type ResumoSeed } from './seed/index.js';
 export {
   aplicarPacote,
   validarPacote,
+  bancaEhFau,
+  statusProvaNova,
+  BANCA_FAU,
   idQuestaoPacote,
   FORMATO_PACOTE,
   MIN_QUESTOES_SECAO,
@@ -19,6 +22,7 @@ export {
   type AssuntoPacote,
   type ProvaPacote,
   type ResumoPacote,
+  type OpcoesPacote,
 } from './conteudo/pacote.js';
 export {
   garantirEstruturaAutoral,
