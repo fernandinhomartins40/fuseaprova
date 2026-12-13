@@ -29,10 +29,10 @@ Depois de 08/01 não há mais orçamento. Por isso, o que precisa de IA (resolve
 | O quê | Onde |
 |---|---|
 | Código (scripts das fontes, radar, coletores por banca) | este repositório: `packages/crawler`, `apps/worker`, `apps/api`, `apps/web` |
-| Dados do acervo (catálogo, lotes, figuras) | repositório **privado** novo `fuseaprova-acervo` |
+| Dados do acervo (catálogo, lotes, figuras) | repositório **público** `fuseaprova-acervo`. É nele que rodam os workflows de coleta e de publicação |
 | PDFs | não são guardados. Ficam só a URL e o sha256, porque dá para baixar de novo |
 | Fila de trabalho | `fuseaprova-acervo/FILA.json`, com o estado de cada certame |
-| Publicação em produção | workflow `acervo-aplicar.yml`: backup, depois simular, depois aplicar. Usa a secret de deploy que já existe |
+| Publicação em produção | workflow `fuseaprova-acervo/.github/workflows/aplicar.yml`: backup, depois simular, depois aplicar. A secret de deploy ainda vai ser cadastrada no acervo |
 
 Os agentes na nuvem só precisam do GitHub. Quem mexe na VPS é o workflow. Por isso o agente não precisa da Hostinger nem de SSH.
 
@@ -103,7 +103,7 @@ Os estados da fila são `descoberto → baixado → extraido → resolvido → c
   - Pela conta de hoje, um lote custa entre US$ 1 e US$ 2. Isso dá de 10 a 15 mil questões por semana, ou **de 30 a 45 mil até 08/01**.
 - "Todas as provas de todas as bancas" (milhões de questões) não cabem em US$ 2.000. O que não for resolvido fica catalogado e baixado na fila, pronto para quando houver orçamento.
 - **Publicação:**
-  - Pelo `acervo-aplicar.yml`, em lotes, com backup antes.
+  - Pelo `aplicar.yml` do acervo, em lotes, com backup antes.
   - Questões de lei que mudou (licitações, reforma tributária) entram marcadas para revisão.
 
 ### Frente 5: app para vários concursos (semana 4, ~US$ 100)
@@ -174,6 +174,6 @@ Regras de cada execução:
 
 ## 6. O que o dono precisa fazer (uma vez só)
 
-1. Criar o repositório privado `fuseaprova-acervo`, ou autorizar o agente a criar.
+1. ~~Criar o `fuseaprova-acervo`~~: criado e público desde 12/12.
 2. No claude.ai, em Claude Code na web, ligar o acesso do GitHub aos dois repositórios.
 3. Aprovar a regra "a fábrica publica só questões novas, sozinha, com backup" (registrar como decisão em `docs/DECISOES.md`).

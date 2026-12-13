@@ -18,10 +18,11 @@ Os dados vão para o repositório `fuseaprova-acervo`, e o código para este.
 
 ## Frente 2: coletores por banca
 
-> **Regra do GitHub Actions:** o repositório `fuseaprova-acervo` é privado e o GitHub é o plano gratuito.
-> - Todo workflow fica neste repositório, que é público e tem minutos ilimitados.
-> - Ele grava no acervo usando a secret `ACERVO_TOKEN`. Se ela não existir, peça no PARA-O-DONO.md.
-> - Nunca crie workflow dentro do `fuseaprova-acervo`.
+> **Regra do GitHub Actions (decisão do dono, 12/12):** o `fuseaprova-acervo` é PÚBLICO, e é nele que as automações rodam (minutos ilimitados no plano gratuito). O `fuseaprova` vai ficar privado em breve.
+> - Todo workflow de coleta e de publicação fica em `fuseaprova-acervo/.github/workflows/`.
+> - O código dos coletores fica no `fuseaprova` (`packages/crawler`). O workflow faz checkout dele com a secret `FUSEAPROVA_TOKEN`, que é obrigatória quando o repositório ficar privado. Se ela não existir, peça no PARA-O-DONO.md.
+> - A coleta pela internet só funciona no Actions: o sandbox dos agentes na nuvem recebe 403 dos sites.
+> - Nunca coloque segredo, `.env` nem dado de aluno no acervo, porque ele é público.
 
 - [x] (2026-12-13) `ferramentas/{cegar,mostrar,conferir,pacote}.py` e `COMO-RESOLVER.md` genéricos por banca, testados com fixture; falta só o `crawler extrair` gerar `trabalho/<banca>/` (vai no item de infraestrutura) e o `assuntos-prod.tsv` (PARA-O-DONO). Ferramentas do Resolvedor:
   - Adaptar `fuseaprova-acervo/ferramentas/fau-2026/`, que tem o fluxo FAU (LEIA-ME, mostrar, conferir e pacote), para servir a qualquer banca. O resultado fica em `fuseaprova-acervo/ferramentas/`.
@@ -30,8 +31,8 @@ Os dados vão para o repositório `fuseaprova-acervo`, e o código para este.
 
 - [x] (2026-12-13) `src/bancas/` (tipos, acervo, comandos, registro), `crawler catalogar|baixar <banca>` com `--acervo`, 6 testes; registro de adaptadores vazio até o primeiro coletor. Falta o passo `extrair` (gera `trabalho/<banca>/`) — novo item abaixo. Infraestrutura: `packages/crawler/src/bancas/` com a interface comum e os comandos `crawler catalogar <banca>` e `crawler baixar <banca>`. O molde é o `fau/`. Os comandos gravam `catalogo/<banca>.json` e a `FILA.json` no acervo.
 - [ ] Comando `crawler extrair <banca>`: PDFs `baixado` → `trabalho/<banca>/lote-NNN.json` (formato de `ferramentas/COMO-RESOLVER.md`), dedupe por hash, estado `extraido`.
-- [ ] Workflow `.github/workflows/acervo-coleta.yml`. Ele roda todo dia às 3h, executa catalogar/baixar/extrair das bancas ativas e faz commit no acervo.
-- [ ] Workflow `.github/workflows/acervo-aplicar.yml`. Quando há lotes `conferido`, ele faz backup, roda `conteudo:aplicar --simular`, aplica só inserções e marca os lotes como `publicado`.
+- [ ] Workflow `fuseaprova-acervo/.github/workflows/coleta.yml`. Ele roda todo dia às 3h, executa catalogar/baixar/extrair das bancas ativas e faz commit no acervo.
+- [ ] Workflow `fuseaprova-acervo/.github/workflows/aplicar.yml`. Quando há lotes `conferido`, ele faz backup, roda `conteudo:aplicar --simular`, aplica só inserções e marca os lotes como `publicado`.
 - [ ] Um coletor para cada banca com prioridade 1, um item por banca. Cada um com teste usando uma página salva como fixture.
 
 ## Frente 3: radar no super admin
