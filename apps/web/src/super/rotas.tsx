@@ -35,6 +35,7 @@ const Precos = lazy(() => import('./telas/Precos'));
 const Auditoria = lazy(() => import('./telas/Auditoria'));
 const Sorteio = lazy(() => import('./telas/Sorteio'));
 const Ia = lazy(() => import('./telas/Ia'));
+const Radar = lazy(() => import('./telas/Radar'));
 
 function NaoEncontrada() {
   return (
@@ -110,6 +111,7 @@ export function RotasSuper({ appCliente, papel: papelFixo }: { appCliente?: Quer
               <Route path="equipe" element={<Equipe />} />
               <Route path="comunicacao" element={<Comunicacao />} />
               <Route path="sorteio" element={<Sorteio />} />
+              <Route path="radar" element={<Radar />} />
               <Route path="ia" element={<Ia />} />
               <Route path="sistema" element={<Sistema />} />
               <Route path="auditoria" element={<Auditoria />} />
