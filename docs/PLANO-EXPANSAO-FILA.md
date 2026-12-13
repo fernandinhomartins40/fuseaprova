@@ -28,7 +28,8 @@ Os dados vão para o repositório `fuseaprova-acervo`, e o código para este.
   - Entrada: um item `extraido` da `FILA.json`. Saída: `lotes/<banca>/lote-NNN.json` no formato do `pnpm --filter @fuse/db conteudo:aplicar`.
   - Escrever `ferramentas/COMO-RESOLVER.md` com o passo a passo do Resolvedor.
 
-- [ ] Infraestrutura: `packages/crawler/src/bancas/` com a interface comum e os comandos `crawler catalogar <banca>` e `crawler baixar <banca>`. O molde é o `fau/`. Os comandos gravam `catalogo/<banca>.json` e a `FILA.json` no acervo.
+- [x] (2026-12-13) `src/bancas/` (tipos, acervo, comandos, registro), `crawler catalogar|baixar <banca>` com `--acervo`, 6 testes; registro de adaptadores vazio até o primeiro coletor. Falta o passo `extrair` (gera `trabalho/<banca>/`) — novo item abaixo. Infraestrutura: `packages/crawler/src/bancas/` com a interface comum e os comandos `crawler catalogar <banca>` e `crawler baixar <banca>`. O molde é o `fau/`. Os comandos gravam `catalogo/<banca>.json` e a `FILA.json` no acervo.
+- [ ] Comando `crawler extrair <banca>`: PDFs `baixado` → `trabalho/<banca>/lote-NNN.json` (formato de `ferramentas/COMO-RESOLVER.md`), dedupe por hash, estado `extraido`.
 - [ ] Workflow `.github/workflows/acervo-coleta.yml`. Ele roda todo dia às 3h, executa catalogar/baixar/extrair das bancas ativas e faz commit no acervo.
 - [ ] Workflow `.github/workflows/acervo-aplicar.yml`. Quando há lotes `conferido`, ele faz backup, roda `conteudo:aplicar --simular`, aplica só inserções e marca os lotes como `publicado`.
 - [ ] Um coletor para cada banca com prioridade 1, um item por banca. Cada um com teste usando uma página salva como fixture.

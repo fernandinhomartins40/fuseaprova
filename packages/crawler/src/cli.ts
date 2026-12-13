@@ -4,12 +4,15 @@
  * (o coletor parou sem contornar), 3 proibido pelo robots.txt.
  */
 import { parseArgs } from 'node:util';
-import { resolve } from 'node:path';
+import { tmpdir } from 'node:os';
+import { join, resolve } from 'node:path';
 import { conectar, type Conexao } from '@fuse/db';
 import type { TipoArquivoColeta } from '@fuse/shared';
 import { TIPOS_ARQUIVO_COLETA } from '@fuse/shared';
 import { sha256DoArquivo } from './arquivos/armazenamento.js';
 import { lerConfig } from './config.js';
+import { baixarBanca, catalogarBanca } from './bancas/comandos.js';
+import { adaptadoresDisponiveis, obterAdaptador } from './bancas/registro.js';
 import { atualizarCertames } from './fau/certames.js';
 import { baixarDocsCertame } from './fau/docs.js';
 import { importarProva } from './importacao/importar.js';
@@ -47,6 +50,13 @@ Comandos:
   figuras --pdf <caderno.pdf> --numeros 3,5 --saida <pasta> [--dpi 170]
       O mesmo para questões soltas de um caderno (as chaves dos arquivos viram q03, q05...).
 
+  catalogar <banca> [--acervo <pasta>]
+      Lista os certames encerrados da banca (sem banco, sem IA) e grava catalogo/<banca>.json e
+      a FILA.json do acervo (só cadernos com gabarito definitivo). Padrão de --acervo: $ACERVO_DIR.
+  baixar <banca> [--acervo <pasta>] [--pasta <tmp>] [--max <n>]
+      Baixa caderno e gabarito dos itens "descoberto" da fila para --pasta (fora do acervo) e grava
+      só o sha256 na fila, marcando "baixado".
+
 Opções gerais: --json (saída em JSON), --ajuda
 Ambiente: DATABASE_URL, ARQUIVOS_DIR, CRAWLER_USER_AGENT, CRAWLER_INTERVALO_MS (mín. 2000), PDFTOTEXT_BIN.
 `;
@@ -82,6 +92,9 @@ async function principal(argv: string[]): Promise<number> {
       numeros: { type: 'string' },
       'sem-banco': { type: 'boolean', default: false },
       'sem-andamento': { type: 'boolean', default: false },
+      acervo: { type: 'string' },
+      pasta: { type: 'string' },
+      max: { type: 'string' },
       json: { type: 'boolean', default: false },
       ajuda: { type: 'boolean', short: 'h', default: false },
     },
@@ -279,6 +292,50 @@ Manifesto: ${arqs.manifesto}
 Conferência: ${arqs.conferencia}`,
         );
         return manifesto.resumo.falhas ? 1 : 0;
+      }
+      case 'catalogar':
+      case 'baixar': {
+        const banca = args[0];
+        if (!banca)
+          throw new Error(
+            `Informe a banca: crawler ${comando} <banca>. Disponíveis: ${adaptadoresDisponiveis().join(', ') || 'nenhuma ainda'}.`,
+          );
+        const acervo = resolve(values.acervo ?? process.env.ACERVO_DIR ?? '');
+        if (!values.acervo && !process.env.ACERVO_DIR)
+          throw new Error('Informe --acervo <pasta do fuseaprova-acervo> ou defina ACERVO_DIR.');
+        if (comando === 'catalogar') {
+          const r = await catalogarBanca({
+            adaptador: obterAdaptador(banca),
+            cliente,
+            acervo,
+            log,
+          });
+          imprimir(
+            values.json,
+            r,
+            () =>
+              `${r.certames} certames, ${r.documentos} documentos; fila: +${r.itensNovos} novos (${r.itensNaFila} no total da banca).`,
+          );
+          return 0;
+        }
+        const max = values.max ? Number(values.max) : undefined;
+        if (max !== undefined && (!Number.isInteger(max) || max < 1))
+          throw new Error('--max deve ser um inteiro positivo.');
+        const r = await baixarBanca({
+          banca,
+          cliente,
+          acervo,
+          pasta: resolve(values.pasta ?? join(tmpdir(), 'fuse-acervo')),
+          max,
+          log,
+        });
+        imprimir(values.json, r, () =>
+          [
+            `Baixados: ${r.baixados} · falhas: ${r.falhas.length} · restantes: ${r.restantes}`,
+            ...r.falhas.map((f) => `  FALHOU ${f.id}: ${f.erro}`),
+          ].join('\n'),
+        );
+        return r.falhas.length ? 1 : 0;
       }
       default:
         console.error(`Comando desconhecido: ${comando}\n`);
