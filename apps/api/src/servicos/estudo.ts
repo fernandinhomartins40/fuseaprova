@@ -101,7 +101,7 @@ export async function candidatasDoAssunto(
     .where(
       and(
         eq(questoes.assuntoId, assuntoId),
-        questaoVisivel(),
+        questaoVisivel({ usuarioId }),
         area ? sql`${questoes.areas} @> array[${area}]::text[]` : undefined,
         provas ? questaoDasProvas(provas) : undefined,
       ),
@@ -135,7 +135,7 @@ export async function revisoesVencidas(
         eq(revisoes.usuarioId, usuarioId),
         eq(revisoes.status, 'ativa'),
         lte(revisoes.venceEm, agora),
-        questaoVisivel(),
+        questaoVisivel({ usuarioId }),
         disciplina ? eq(disciplinas.slug, disciplina) : undefined,
       ),
     )
@@ -354,7 +354,7 @@ export async function iniciarRevisao(
         and(
           eq(tentativas.sessaoEstudoId, origem.id),
           eq(tentativas.acertou, false),
-          questaoVisivel(),
+          questaoVisivel({ usuarioId: usuario.id }),
         ),
       );
     const set = new Set(erradas.map((e) => e.id));
@@ -371,7 +371,7 @@ export async function iniciarRevisao(
           eq(revisoes.usuarioId, usuario.id),
           eq(revisoes.status, 'ativa'),
           gt(revisoes.venceEm, agora),
-          questaoVisivel(),
+          questaoVisivel({ usuarioId: usuario.id }),
           filtro.disciplina ? eq(disciplinas.slug, filtro.disciplina) : undefined,
         ),
       )

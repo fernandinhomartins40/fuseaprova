@@ -41,7 +41,7 @@ export async function montarPacote(deps: Deps, u: Usuario, agora: Date): Promise
         deps.rng,
         { semRevisao: true },
       );
-      const mapa = await carregarQuestoes(db, ids, { soVisiveis: true });
+      const mapa = await carregarQuestoes(db, ids, { soVisiveis: true, escopo: { usuarioId: u.id } });
       const [a] = await db.select().from(assuntos).where(eq(assuntos.id, n.secao.assuntoId));
       licoesPacote.push({
         licao: { id: n.licao.id, titulo: tituloDaLicao(n.licao, n.secao), tipo: n.licao.tipo, tamanho: n.licao.tamanho },
@@ -51,7 +51,11 @@ export async function montarPacote(deps: Deps, u: Usuario, agora: Date): Promise
     }
   }
   const vencidas = (await revisoesVencidas(db, u.id, agora)).slice(0, LIMITE_REVISAO_PACOTE).map((v) => v.questaoId);
-  const mapaRev = await carregarQuestoes(db, vencidas, { soVisiveis: true, revisao: new Set(vencidas) });
+  const mapaRev = await carregarQuestoes(db, vencidas, {
+    soVisiveis: true,
+    revisao: new Set(vencidas),
+    escopo: { usuarioId: u.id },
+  });
   const concurso = await concursoDoUsuario(db, u);
   const pacoteId = randomUUID();
   // D39: no teste de 24 h, o pacote não dura mais do que o próprio teste.
@@ -263,7 +267,8 @@ export async function sincronizar(deps: Deps, usuario: Usuario, lote: Lote, agor
       if (
         licao &&
         sessao.licaoId &&
-        feitas.length < (await questoesExigidas(tx, licao, provasDoFoco(await focoDoLote(), licao.area)))
+        feitas.length <
+          (await questoesExigidas(tx, usuario.id, licao, provasDoFoco(await focoDoLote(), licao.area)))
       ) {
         continue;
       }
@@ -353,7 +358,12 @@ async function recusaDaTentativa(
  * D46: com o foco, conta só as questões das provas do cargo, como o sorteio; sem nenhuma (pacote
  * de antes do foco), conta o assunto inteiro.
  */
-async function questoesExigidas(tx: Db, licao: LimiteLicao, provas: readonly string[] | null): Promise<number> {
+async function questoesExigidas(
+  tx: Db,
+  usuarioId: string,
+  licao: LimiteLicao,
+  provas: readonly string[] | null,
+): Promise<number> {
   const contarCom = async (filtro: readonly string[] | null) => {
     const [n] = await tx
       .select({ n: count() })
@@ -361,7 +371,7 @@ async function questoesExigidas(tx: Db, licao: LimiteLicao, provas: readonly str
       .where(
         and(
           eq(questoes.assuntoId, licao.assuntoId),
-          questaoVisivel(),
+          questaoVisivel({ usuarioId }),
           licao.area ? sql`${questoes.areas} @> array[${licao.area}]::text[]` : undefined,
           filtro ? questaoDasProvas(filtro) : undefined,
         ),

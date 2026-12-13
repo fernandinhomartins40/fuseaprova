@@ -43,7 +43,7 @@ async function revisoesPorDia(
         eq(revisoes.status, 'ativa'),
         gt(revisoes.venceEm, agora),
         lte(revisoes.venceEm, ate),
-        questaoVisivel(),
+        questaoVisivel({ usuarioId }),
       ),
     );
   const mapa: Record<Dia, number> = {};

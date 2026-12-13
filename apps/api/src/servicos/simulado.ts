@@ -179,7 +179,8 @@ export async function criarSimulado(
       .innerJoin(assuntos, eq(assuntos.id, questoes.assuntoId))
       .where(
         and(
-          questaoVisivel(),
+          // D58: só as bancas do concurso do cargo.
+          questaoVisivel({ concursoId: cargo.concursoId }),
           fora.length
             ? sql`${questoes.assuntoId} <> all(${sql.raw(`'{${fora.join(',')}}'`)}::uuid[])`
             : undefined,
