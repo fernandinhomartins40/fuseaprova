@@ -11,6 +11,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@fuse/crawler": "workspace:*",
     "@fuse/db": "workspace:*",
     "@fuse/shared": "workspace:*",
     "drizzle-orm": "0.44.7",

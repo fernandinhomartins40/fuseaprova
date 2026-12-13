@@ -5,3 +5,4 @@ export * from './backup.js';
 export * from './comunicacoes.js';
 export * from './alertas.js';
 export * from './volta.js';
+export * from './radar.js';

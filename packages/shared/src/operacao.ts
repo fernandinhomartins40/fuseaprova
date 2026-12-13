@@ -8,10 +8,12 @@ import { MS_HORA, MS_MINUTO } from './datas.js';
 /**
  * Maior intervalo esperado entre duas execuções de um cron de 5 campos (minuto hora …). Cobre os
  * formatos da agenda do worker: `*` (todo minuto), `*\/n` (a cada n min), minuto fixo com hora
- * `*` (de hora em hora) e hora fixa (diário). Qualquer outro formato conta como diário.
+ * `*` (de hora em hora), hora fixa (diário) e dia da semana fixo (semanal, D61). Qualquer outro
+ * formato conta como diário.
  */
 export function intervaloDoCron(cron: string): number {
-  const [minuto = '', hora = ''] = cron.trim().split(/\s+/);
+  const [minuto = '', hora = '', , , diaSemana = '*'] = cron.trim().split(/\s+/);
+  if (/^\d$/.test(diaSemana)) return 7 * 24 * MS_HORA;
   if (hora === '*') {
     if (minuto === '*') return MS_MINUTO;
     const passo = /^\*\/(\d+)$/.exec(minuto);

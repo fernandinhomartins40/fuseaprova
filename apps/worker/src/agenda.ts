@@ -21,7 +21,12 @@ import {
   limpezaLegal,
   resetarVidas,
   verificarOfensivas,
+  executarRadar,
+  lerArquivoFontesRadar,
+  sincronizarFontesRadar,
+  type BuscarPaginaRadar,
   type EnviadorEmail,
+  type ExtratorRadar,
   type EnviadorPush,
 } from './jobs/index.js';
 import { executarRegistrado, type Log } from './util.js';
@@ -44,6 +49,15 @@ export interface DependenciasWorker {
   arquivosDir?: string | undefined;
   /** Versão da imagem do worker (APP_VERSION), mostrada no /super/sistema. */
   versao?: string | null;
+  /** D61: radar de concursos (null/ausente: o job registra que está desligado). */
+  radar?: {
+    buscar: BuscarPaginaRadar;
+    /** null sem FUSAI_API_KEY: só coleta e nota. */
+    extrair: ExtratorRadar | null;
+    /** RADAR_FONTES_ARQUIVO: o fontes.json do acervo, carregado a cada rodada. */
+    arquivoFontes?: string | undefined;
+    maxExtracoes?: number;
+  } | null;
 }
 
 export interface DefinicaoJob {
@@ -114,5 +128,17 @@ export function definirJobs(d: DependenciasWorker): DefinicaoJob[] {
         agora(),
       ),
     ),
+    job('radar', async () => {
+      if (!d.radar) return { desligado: 'radar não configurado' };
+      const fontes = d.radar.arquivoFontes
+        ? await sincronizarFontesRadar(d.db, await lerArquivoFontesRadar(d.radar.arquivoFontes), agora())
+        : null;
+      const r = await executarRadar(
+        d.db,
+        { buscar: d.radar.buscar, extrair: d.radar.extrair, maxExtracoes: d.radar.maxExtracoes, log: d.log },
+        agora(),
+      );
+      return { ...r, arquivoFontes: fontes };
+    }),
   ];
 }
