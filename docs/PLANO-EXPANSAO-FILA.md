@@ -1,0 +1,36 @@
+# Fila do Programador (plano de expansão)
+
+Esta fila é do agente Programador. Em cada execução ele pega o primeiro item `[ ]`, faz o trabalho, testa, marca `[x]` com a data e o commit, e dá push.
+Se um item for grande demais para uma execução, ele divide o item em subitens aqui mesmo e faz só o primeiro.
+Os dados vão para o repositório `fuseaprova-acervo`, e o código para este.
+
+## Frente 1: varredura
+
+- [ ] Listar as bancas brasileiras (nacionais, regionais e municipais) em `fuseaprova-acervo/bancas.json`. Campos de cada uma:
+  - `slug`, `nome`, `site` e `uf_atuacao`;
+  - `url_encerrados`;
+  - `publica_caderno` e `publica_gabarito_definitivo`;
+  - `captcha_ou_login` e `robots_permite`;
+  - `prioridade` (1 = começar), mais `observacoes`.
+- [ ] Testar o PNCP: dá para achar contratos de prefeituras com bancas, para descobrir concurso antes do edital? Documentar o endpoint e um exemplo em `fontes.json`.
+- [ ] Testar o Querido Diário: dá para buscar "edital de concurso" nos diários municipais? Documentar o endpoint e um exemplo em `fontes.json`.
+- [ ] Listar as páginas de "inscrições abertas" do PCI Concursos e de cada banca com prioridade 1 em `fontes.json`.
+
+## Frente 2: coletores por banca
+
+- [ ] Infraestrutura: `packages/crawler/src/bancas/` com a interface comum e os comandos `crawler catalogar <banca>` e `crawler baixar <banca>`. O molde é o `fau/`. Os comandos gravam `catalogo/<banca>.json` e a `FILA.json` no acervo.
+- [ ] Workflow `.github/workflows/acervo-coleta.yml`. Ele roda todo dia às 3h, executa catalogar/baixar/extrair das bancas ativas e faz commit no acervo.
+- [ ] Workflow `.github/workflows/acervo-aplicar.yml`. Quando há lotes `conferido`, ele faz backup, roda `conteudo:aplicar --simular`, aplica só inserções e marca os lotes como `publicado`.
+- [ ] Um coletor para cada banca com prioridade 1, um item por banca. Cada um com teste usando uma página salva como fixture.
+
+## Frente 3: radar no super admin
+
+- [ ] Schema: tabelas `radar_concursos` e `radar_fontes`, com migração.
+- [ ] Job `apps/worker/src/jobs/radar.ts`, semanal. Ele coleta das fontes e, com a IA, extrai os dados do edital e calcula a nota de oportunidade.
+- [ ] Rotas do super admin: listar o radar, mandar para a fila e salvar a chave da IA criptografada, com teto de gasto.
+- [ ] Tela "Radar" e aba "Fontes" no super admin.
+
+## Frente 5: app para vários concursos
+
+- [ ] O aluno escolhe o concurso e o cargo, e a trilha e o simulado seguem o edital (`docs/NOVO-CONCURSO.md`).
+- [ ] Filtro por banca no treino.
