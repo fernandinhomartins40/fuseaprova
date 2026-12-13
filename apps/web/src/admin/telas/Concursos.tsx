@@ -1,6 +1,6 @@
 import { keepPreviousData, useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useState, type FormEvent } from 'react';
-import { STATUS_CONCURSO } from '@fuse/shared';
+import { STATUS_CONCURSO, type StatusProvaOrigem } from '@fuse/shared';
 import type {
   ConcursoAdmin,
   ConcursoClonarEntrada,
@@ -29,7 +29,13 @@ import {
   Tabela,
   TituloSecao,
 } from '../componentes/ui';
-import { dia, NOMES_STATUS_CONCURSO_CURTO } from '../util';
+import {
+  dia,
+  NOMES_STATUS_CONCURSO_CURTO,
+  NOMES_STATUS_PROVA,
+  OPCOES_STATUS_PROVA,
+  TOM_STATUS_PROVA,
+} from '../util';
 
 type Aba = 'concursos' | 'provas' | 'retirada';
 
@@ -521,10 +527,7 @@ function AbaProvas() {
           rotulo="Status"
           vazio="Todos"
           value={filtros.status ?? ''}
-          opcoes={[
-            { valor: 'ativa', rotulo: 'Ativa' },
-            { valor: 'retirada', rotulo: 'Retirada' },
-          ]}
+          opcoes={OPCOES_STATUS_PROVA}
           onChange={(e) => mudar('status', e.target.value)}
         />
         <Marcar
@@ -578,9 +581,7 @@ function AbaProvas() {
                     </td>
                     <td>{p.totalQuestoes}</td>
                     <td>
-                      <Selo tom={p.status === 'ativa' ? 'sucesso' : 'erro'}>
-                        {p.status === 'ativa' ? 'Ativa' : 'Retirada'}
-                      </Selo>
+                      <Selo tom={TOM_STATUS_PROVA[p.status]}>{NOMES_STATUS_PROVA[p.status]}</Selo>
                     </td>
                     <td>
                       <div className={s.acoes}>
@@ -654,7 +655,7 @@ type FormProva = Record<
   | 'urlRecursos'
   | 'slugFau',
   string
-> & { relevanciaPalmital: boolean; status: 'ativa' | 'retirada' };
+> & { relevanciaPalmital: boolean; status: StatusProvaOrigem };
 
 function ModalProva({ prova, aoFechar }: { prova: ProvaOrigemAdmin | null; aoFechar: () => void }) {
   const [f, setF] = useState<FormProva>(() => ({
@@ -764,10 +765,7 @@ function ModalProva({ prova, aoFechar }: { prova: ProvaOrigemAdmin | null; aoFec
           <CampoSelecao
             rotulo="Status"
             value={f.status}
-            opcoes={[
-              { valor: 'ativa', rotulo: 'Ativa' },
-              { valor: 'retirada', rotulo: 'Retirada' },
-            ]}
+            opcoes={OPCOES_STATUS_PROVA}
             onChange={(e) => setF((a) => ({ ...a, status: e.target.value as FormProva['status'] }))}
           />
         </div>

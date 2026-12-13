@@ -3,11 +3,13 @@
  */
 import {
   ocultarCpf,
+  STATUS_PROVA_ORIGEM,
   type AreaCargo,
   type OrigemQuestao,
   type StatusConcurso,
   type StatusImportacao,
   type StatusPedido,
+  type StatusProvaOrigem,
   type StatusQuestao,
   type StatusReport,
   type TipoLicao,
@@ -23,6 +25,24 @@ export const NOMES_STATUS_QUESTAO: Record<StatusQuestao, string> = {
   anulada: 'Anulada',
   retirada: 'Retirada',
 };
+
+/** D57: a prova de outra banca entra em quarentena e só aparece para o aluno quando fica ativa. */
+export const NOMES_STATUS_PROVA: Record<StatusProvaOrigem, string> = {
+  ativa: 'Ativa',
+  retirada: 'Retirada',
+  quarentena: 'Quarentena',
+};
+
+export const TOM_STATUS_PROVA: Record<StatusProvaOrigem, 'sucesso' | 'erro' | 'aviso'> = {
+  ativa: 'sucesso',
+  retirada: 'erro',
+  quarentena: 'aviso',
+};
+
+export const OPCOES_STATUS_PROVA = STATUS_PROVA_ORIGEM.map((valor) => ({
+  valor,
+  rotulo: NOMES_STATUS_PROVA[valor],
+}));
 
 export const NOMES_ORIGEM: Record<OrigemQuestao, string> = {
   fau_real: 'FAU real',
@@ -187,7 +207,10 @@ export function cpfMascarado(valor: string | null | undefined): string {
   return valor;
 }
 
-export function nomeArea(area: AreaCargo | null | undefined, nomes: Record<string, string>): string {
+export function nomeArea(
+  area: AreaCargo | null | undefined,
+  nomes: Record<string, string>,
+): string {
   if (!area) return 'Comum';
   return nomes[area] ?? area;
 }
