@@ -53,6 +53,7 @@ import {
   tipoSessaoEstudoEnum,
   tipoXpEventoEnum,
 } from './enums.js';
+import type { ResultadoColetaRadar, StatusRadar, TipoFonteRadar } from '@fuse/shared';
 
 /* ------------------------------------------------------------- tipos jsonb */
 
@@ -1276,4 +1277,103 @@ export const redacaoAulas = pgTable(
     concluidaEm: criadoEm(),
   },
   (t) => [primaryKey({ columns: [t.usuarioId, t.aulaId] })],
+);
+
+/* ------------------------------------------------------------------ radar */
+
+/** Cargo de um concurso achado pelo radar, como a IA leu do edital. */
+export interface CargoRadarJson {
+  nome: string;
+  vagas: number | null;
+  salarioCentavos: number | null;
+  escolaridade: string | null;
+}
+
+/** Partes da nota de oportunidade (0 a 100 cada), para o painel explicar a nota. */
+export interface NotaRadarJson {
+  vagas: number;
+  prazo: number;
+  acervo: number;
+  cobertura: number;
+}
+
+/**
+ * Plano de expansão, frente 3: as fontes do radar (as do `fontes.json` do acervo). O job semanal
+ * grava aqui o resultado da última coleta, para a aba "Fontes" do super admin.
+ */
+export const radarFontes = pgTable(
+  'radar_fontes',
+  {
+    id: id(),
+    /** O `id` da fonte no `fontes.json` (ex.: `pci-abertos`). */
+    slug: text('slug').notNull().unique(),
+    tipo: text('tipo').$type<TipoFonteRadar>().notNull(),
+    nome: text('nome').notNull(),
+    url: text('url').notNull(),
+    /** Banca da fonte, quando a fonte é o site de uma banca. */
+    banca: text('banca'),
+    ativa: boolean('ativa').notNull().default(true),
+    ultimaColetaEm: ts('ultima_coleta_em'),
+    ultimoResultado: text('ultimo_resultado').$type<ResultadoColetaRadar>(),
+    ultimoErro: text('ultimo_erro'),
+    itensUltimaColeta: integer('itens_ultima_coleta').notNull().default(0),
+    criadoEm: criadoEm(),
+    atualizadoEm: atualizadoEm(),
+  },
+  (t) => [
+    check('radar_fontes_tipo_ck', sql`${t.tipo} in ('agregador', 'banca', 'pncp', 'diario_oficial')`),
+    check(
+      'radar_fontes_resultado_ck',
+      sql`${t.ultimoResultado} is null or ${t.ultimoResultado} in ('ok', 'erro', 'bloqueada')`,
+    ),
+  ],
+);
+
+/**
+ * Plano de expansão, frente 3: concursos abertos ou previstos achados pelo radar. Uma linha por
+ * página de concurso (`chave` = hash da URL normalizada). A IA preenche os dados do edital e a
+ * nota de oportunidade (0 a 100). Nada aqui aparece para o aluno.
+ */
+export const radarConcursos = pgTable(
+  'radar_concursos',
+  {
+    id: id(),
+    chave: text('chave').notNull().unique(),
+    fonteId: uuid('fonte_id').references(() => radarFontes.id, { onDelete: 'set null' }),
+    url: text('url').notNull(),
+    titulo: text('titulo').notNull(),
+    orgao: text('orgao'),
+    municipio: text('municipio'),
+    uf: varchar('uf', { length: 2 }),
+    banca: text('banca'),
+    editalUrl: text('edital_url'),
+    cargos: jsonb('cargos').$type<CargoRadarJson[]>().notNull().default([]),
+    /** Soma das vagas dos cargos (null se o edital não diz). */
+    vagas: integer('vagas'),
+    salarioMaxCentavos: integer('salario_max_centavos'),
+    inscricoesAte: dia('inscricoes_ate'),
+    dataProva: dia('data_prova'),
+    /** Disciplinas do edital, como estão escritas nele. */
+    disciplinas: text('disciplinas').array().notNull().default(sql`'{}'::text[]`),
+    /** Fatia das disciplinas do edital que o banco já cobre (0 a 100). */
+    cobertura: smallint('cobertura'),
+    nota: smallint('nota'),
+    notaPartes: jsonb('nota_partes').$type<NotaRadarJson>(),
+    status: text('status').$type<StatusRadar>().notNull().default('novo'),
+    /** Quando o super admin abre no app (D53), o concurso criado. */
+    concursoId: uuid('concurso_id').references(() => concursos.id, { onDelete: 'set null' }),
+    /** Quando a IA leu o edital (null: só os dados da página da fonte). */
+    extraidoEm: ts('extraido_em'),
+    /** Semana (segunda-feira, em São Paulo) em que o radar achou o concurso. */
+    semana: dia('semana').notNull(),
+    descobertoEm: criadoEm(),
+    atualizadoEm: atualizadoEm(),
+  },
+  (t) => [
+    index('radar_concursos_semana_nota_idx').on(t.semana, t.nota),
+    index('radar_concursos_status_idx').on(t.status),
+    check('radar_concursos_status_ck', sql`${t.status} in ('novo', 'na_fila', 'aberto_no_app', 'descartado')`),
+    check('radar_concursos_nota_ck', sql`${t.nota} is null or ${t.nota} between 0 and 100`),
+    check('radar_concursos_cobertura_ck', sql`${t.cobertura} is null or ${t.cobertura} between 0 and 100`),
+  ],
 );

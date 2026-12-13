@@ -203,6 +203,18 @@ export type TipoArquivoColeta = (typeof TIPOS_ARQUIVO_COLETA)[number];
 export const FONTES_COLETA = ['fau', 'pci', 'manual'] as const;
 export type FonteColeta = (typeof FONTES_COLETA)[number];
 
+/** Radar (plano de expansão, frente 3): de onde vêm os concursos novos. Mesmos tipos do `fontes.json`. */
+export const TIPOS_FONTE_RADAR = ['agregador', 'banca', 'pncp', 'diario_oficial'] as const;
+export type TipoFonteRadar = (typeof TIPOS_FONTE_RADAR)[number];
+
+/** Resultado da última coleta de uma fonte do radar. */
+export const RESULTADOS_COLETA_RADAR = ['ok', 'erro', 'bloqueada'] as const;
+export type ResultadoColetaRadar = (typeof RESULTADOS_COLETA_RADAR)[number];
+
+/** Radar: novo → (na fila de coleta | aberto no app | descartado). */
+export const STATUS_RADAR = ['novo', 'na_fila', 'aberto_no_app', 'descartado'] as const;
+export type StatusRadar = (typeof STATUS_RADAR)[number];
+
 export const METAS_DIARIAS = [1, 2, 3] as const;
 export type MetaDiaria = (typeof METAS_DIARIAS)[number];
 

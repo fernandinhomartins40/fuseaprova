@@ -662,3 +662,10 @@ Colunas novas em `simulados`: `modo`, `situacao` (corrigido, nao_concluido ou de
 - **O que mudou:** a sessão confere também o concurso ativo. Se o aluno tem algum concurso liberado e o ativo não é um deles, a conta vem com `acesso: false` só naquela requisição, e o conteúdo responde 402. O banco não muda. Sem nenhuma linha liberada (dado antigo) ou sem concurso ativo gravado, fica como antes, para não tirar o acesso de quem pagou Palmital. A conferência usa a mesma consulta da validade do acesso (D33), sem consulta nova por requisição.
 - **Progresso:** XP, vidas, gemas, ofensiva e revisão são do aluno, não do concurso. Quem está só em Palmital não é afetado por quem estuda outro concurso, e a liga já é separada por concurso (`ligas_grupos.concurso_id`).
 - **Testes:** `apps/api/test/acesso-por-concurso.test.ts` (402 ao ativar o concurso não pago nos dois sentidos, 402 no conteúdo com o concurso ativo não pago e conferido que falha sem a mudança, e liga e XP separados).
+
+## D60. Radar de concursos: tabelas (13/12/2026, plano de expansão, frente 3)
+
+- **`radar_fontes`:** uma linha por fonte do `fontes.json` do acervo (`slug` = `id` da fonte), com o resultado da última coleta (`ok`, `erro` ou `bloqueada`), o erro e quantos itens trouxe. É o que a aba "Fontes" do super admin mostra.
+- **`radar_concursos`:** uma linha por página de concurso achada (`chave` = hash da URL normalizada, para não repetir). Guarda o que a IA leu do edital (banca, cargos com vagas e salário, inscrições, data da prova, disciplinas), a cobertura das disciplinas pelo banco e a nota de oportunidade (0 a 100) com as partes (vagas, prazo, acervo da banca, cobertura). `status`: `novo`, `na_fila` (mandado para a fila de coleta), `aberto_no_app` (com o `concurso_id` criado) ou `descartado`.
+- **Texto com `check` no lugar de enum:** os status e tipos são `text` com `check`, como em `redacoes.status`. Acrescentar um valor depois é trocar o `check`, sem `ALTER TYPE`.
+- **Nada do radar aparece para o aluno.** A migração só cria tabelas novas; não mexe em nenhuma tabela que já existe.

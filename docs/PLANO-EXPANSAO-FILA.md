@@ -48,7 +48,7 @@ Especificação: `fuseaprova-acervo/coletor/ESPECIFICACAO.md`. Ele substitui o `
 
 ## Frente 3: radar no super admin
 
-- [ ] Schema: tabelas `radar_concursos` e `radar_fontes`, com migração.
+- [x] (13/12/2026, migração `0027_radar`, D60) Schema: tabelas `radar_concursos` e `radar_fontes`, com migração.
 - [ ] Job `apps/worker/src/jobs/radar.ts`, semanal. Ele coleta das fontes e, com a IA, extrai os dados do edital e calcula a nota de oportunidade.
 - [ ] Rotas do super admin: listar o radar, mandar para a fila e salvar a chave da IA criptografada, com teto de gasto.
 - [ ] Tela "Radar" e aba "Fontes" no super admin.
