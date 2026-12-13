@@ -37,7 +37,7 @@ export type StatusQuestao = (typeof STATUS_QUESTAO)[number];
 /** Status em que a questão pode aparecer para o aluno. */
 export const STATUS_QUESTAO_VISIVEL: readonly StatusQuestao[] = ['publicada'];
 
-export const STATUS_PROVA_ORIGEM = ['ativa', 'retirada'] as const;
+export const STATUS_PROVA_ORIGEM = ['ativa', 'retirada', 'quarentena'] as const;
 
 /** D9: situação do certame no site da banca (o caderno só fica online enquanto não encerra). */
 export const SITUACOES_CERTAME = ['aberto', 'andamento', 'encerrado'] as const;

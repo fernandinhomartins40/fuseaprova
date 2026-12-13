@@ -183,6 +183,13 @@
       "when": 1796830835353,
       "tag": "0025_cupons_regras_e_chaves_ia",
       "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "7",
+      "when": 1797132221464,
+      "tag": "0026_prova_quarentena",
+      "breakpoints": true
     }
   ]
 }
