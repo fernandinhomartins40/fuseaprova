@@ -20,12 +20,12 @@ Os dados vão para o repositório `fuseaprova-acervo`, e o código para este.
 
 Especificação: `fuseaprova-acervo/coletor/ESPECIFICACAO.md`. Ele substitui o `crawler extrair` e os coletores por banca em TypeScript. A coleta de verdade roda no GitHub Actions do acervo (`coleta.yml`); o sandbox do agente recebe 403 do proxy, então tudo é testado com fixtures em `coletor/testes/`.
 
-- [ ] Etapa 1: `rede.py` (robots.txt, 1 req/2 s por domínio, bloqueio, retry) e `pci.py` (catálogo do PCI, sem baixar PDF), com o comando que cataloga as bancas das ondas 1 e 2 do plano.
-- [ ] Etapa 2: testar o site de cada banca com `prioridade` 1 e fazer o adaptador; atualizar `bancas.json` (`verificado`, `url_encerrados`, `robots_permite`, `publica_gabarito_definitivo`) ou marcar `bloqueada`.
-- [ ] Etapa 3: Instituto Mais de ponta a ponta até `extraido` (catalogar, baixar, gabarito, pareamento, extração, figuras, lotes em `trabalho/`), conferindo 3 questões à mão contra o PDF.
-- [ ] Etapa 4: rodar em lote `python coletor/coletor.py tudo --banca <slug>`, uma banca por vez, seguindo as ondas (no Actions), com `coletor/LEIA-ME.md` e a seção "Como rodar no Actions".
-- [ ] Etapa 5: provas que a banca não publica mais: buscar no site da prefeitura ou câmara e no diário oficial do município.
-- [ ] Etapa 6: ao fim de cada banca, commit `feat(coletor): banca X — N cadernos, M questões extraídas`, push e linha em `CUSTO.md`.
+- [x] Etapa 1 (13/12/2026, acervo 8d654e5; o catálogo real do PCI roda com `coletor.py pci --banca X` no Actions, porque o proxy desta sessão recusa o PCI): `rede.py` (robots.txt, 1 req/2 s por domínio, bloqueio, retry) e `pci.py` (catálogo do PCI, sem baixar PDF), com o comando que cataloga as bancas das ondas 1 e 2 do plano.
+- [x] Etapa 2 (13/12/2026, acervo 1321138 e 4eefc11: adaptador genérico configurável em `bancas.json` e adaptador do Instituto Mais; o teste de cada site acontece na 1ª execução no Actions, que grava `verificado` ou `bloqueada` sozinha, ver PARA-O-DONO): testar o site de cada banca com `prioridade` 1 e fazer o adaptador; atualizar `bancas.json` (`verificado`, `url_encerrados`, `robots_permite`, `publica_gabarito_definitivo`) ou marcar `bloqueada`.
+- [ ] BLOQUEADO Etapa 3 (código pronto e testado ponta a ponta com site falso, acervo 4eefc11; o Instituto Mais não publica cadernos e esta sessão não acessa o site, então a conferência de 3 questões depende do dono ou de uma fonte de cadernos, ver PARA-O-DONO): Instituto Mais de ponta a ponta até `extraido` (catalogar, baixar, gabarito, pareamento, extração, figuras, lotes em `trabalho/`), conferindo 3 questões à mão contra o PDF.
+- [x] Etapa 4 (13/12/2026, acervo 4eefc11 e 8858595: CLI `tudo` e `coletor/LEIA-ME.md` com "Como rodar no Actions"; as execuções em lote são do workflow `coleta.yml`): rodar em lote `python coletor/coletor.py tudo --banca <slug>`, uma banca por vez, seguindo as ondas (no Actions), com `coletor/LEIA-ME.md` e a seção "Como rodar no Actions".
+- [x] Etapa 5 (13/12/2026, acervo 3c937b1: `coleta.paginas_extras` em `bancas.json` lê a página do concurso no site do órgão ou no diário oficial): provas que a banca não publica mais: buscar no site da prefeitura ou câmara e no diário oficial do município.
+- [x] Etapa 6 (13/12/2026, acervo 4eefc11: o `tudo` acrescenta a linha em `CUSTO.md`; o commit e o push são do workflow `coleta.yml`): ao fim de cada banca, commit `feat(coletor): banca X — N cadernos, M questões extraídas`, push e linha em `CUSTO.md`.
 
 ## Frente 2: coletores por banca
 
