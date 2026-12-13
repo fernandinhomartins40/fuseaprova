@@ -135,6 +135,7 @@ describe('pacote do edital: concurso novo (D53)', () => {
     },
     unidadeLeisLocais: null,
     temasDoEdital: {},
+    bancasDoConcurso: ['Instituto Mais'],
   };
   const todos = [...EDITAIS, N];
   const a = (disciplina: string, slug: string, doMunicipio = 0) => ({
