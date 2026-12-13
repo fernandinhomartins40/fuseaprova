@@ -14,7 +14,7 @@ Os dados vão para o repositório `fuseaprova-acervo`, e o código para este.
   - `prioridade` (1 = começar), mais `observacoes`.
 - [ ] BLOQUEADO (2026-12-13: proxy do sandbox dá 403 para pncp.gov.br; liberar o domínio ou rodar via Actions) Testar o PNCP: dá para achar contratos de prefeituras com bancas, para descobrir concurso antes do edital? Documentar o endpoint e um exemplo em `fontes.json`.
 - [ ] BLOQUEADO (2026-12-13: 403 do proxy para queridodiario.ok.org.br) Testar o Querido Diário: dá para buscar "edital de concurso" nos diários municipais? Documentar o endpoint e um exemplo em `fontes.json`.
-- [ ] Listar as páginas de "inscrições abertas" do PCI Concursos e de cada banca com prioridade 1 em `fontes.json`.
+- [x] (2026-12-13, acervo 78390b4) Listar as páginas de "inscrições abertas" do PCI Concursos e de cada banca com prioridade 1 em `fontes.json`. 13 páginas, todas com `verificado: false`: vieram de busca na web, porque o proxy da sessão não abre os sites. Conferir no Actions (ver PARA-O-DONO).
 
 ## Coletor Python (fuseaprova-acervo/coletor)
 
