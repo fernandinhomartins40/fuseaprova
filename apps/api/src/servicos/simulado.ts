@@ -45,7 +45,7 @@ import {
   verificarConquistas,
 } from './progresso.js';
 import { pacoteDoConcurso, primeiraQueBasta, temasDoEditalNo } from '@fuse/shared/editais';
-import { assuntosForaDoCargo, provasDoCargo } from './foco.js';
+import { assuntosForaDoCargo, focoDoCargo, provasDoCargo } from './foco.js';
 import { carregarQuestoes, emOrdem, questaoVisivel } from './questoes.js';
 import { concursoDoUsuario, modoEdital } from './usuario.js';
 
@@ -173,6 +173,7 @@ export async function criarSimulado(
         slug: disciplinas.slug,
         prova: questoes.provaOrigemId,
         assunto: assuntos.slug,
+        assuntoId: questoes.assuntoId,
       })
       .from(questoes)
       .innerJoin(disciplinas, eq(disciplinas.id, questoes.disciplinaId))
@@ -189,11 +190,22 @@ export async function criarSimulado(
       )
       // Ordem estável: o sorteio depende só do rng, não da ordem física das linhas.
       .orderBy(asc(questoes.id));
-    // D46: as específicas saem das provas da profissão do cargo; se não bastarem, vale a área inteira.
+    // D46: as específicas saem das provas da profissão do cargo. D64: se não bastarem, entram as que o
+    // foco empresta (outros médicos, temas comuns) e só então, sem alternativa, a área inteira.
     // Não depende do foco da trilha: cargo com as questões num tema só (ex.: Fonoaudiólogo) também usa.
     // D52: a autoral (sem prova) já passou pelo filtro do assunto e conta como do cargo.
     const provas = new Set(await provasDoCargo(db, cargo.concursoId, cargo.nome));
     const daProfissao = (c: (typeof cands)[number]) => c.prova === null || provas.has(c.prova);
+    const foco = await focoDoCargo(db, cargo, edital);
+    const [familia, daFamilia, comuns] = [
+      new Set(foco?.familia),
+      new Set(foco?.temasDaFamilia),
+      new Set(foco?.temasComuns),
+    ];
+    const doFoco = (c: (typeof cands)[number]) =>
+      daProfissao(c) ||
+      comuns.has(c.assuntoId) ||
+      (daFamilia.has(c.assuntoId) && familia.has(c.prova!));
     // D54: cada bloco sorteia dos temas que o edital pede do cargo quando eles bastam.
     const temas = temasDoEditalNo(pacoteDoConcurso(concurso?.slug), cargo.nome);
     const porBloco: Partial<Record<SlugDisciplina, readonly string[]>> = {};
@@ -206,8 +218,8 @@ export async function criarSimulado(
         b === 'especificos'
           ? [
               ids(doEdital.filter(daProfissao)),
-              ids(doEdital),
-              ids(doBloco.filter(daProfissao)),
+              ids(doEdital.filter(doFoco)),
+              ids(doBloco.filter(doFoco)),
               ids(doBloco),
             ]
           : [ids(doEdital), ids(doBloco)],

@@ -11,16 +11,15 @@
  *
  * O relatório não mostra nome nem e-mail: o aluno aparece pelos 8 primeiros caracteres do id.
  */
-import { and, asc, desc, eq, gt, inArray, isNotNull, sql } from 'drizzle-orm';
+import { and, asc, desc, eq, gt, inArray } from 'drizzle-orm';
 import { schema } from '@fuse/db';
-import { AREAS_CARGO } from '@fuse/shared';
 import { ASSUNTOS_LEI_DE_OUTRO_MUNICIPIO } from '@fuse/shared/editais';
 import type { Usuario } from '../contexto.js';
 import { emUuids, type Db } from '../util.js';
 import {
   focoAtualDoAluno,
   profissoesDoCargoNoConcurso,
-  questaoDasProvas,
+  questaoForaDoFoco,
   type Foco,
 } from './foco.js';
 import { questaoVisivel } from './questoes.js';
@@ -56,7 +55,6 @@ const alunosComAcesso = (db: Db) =>
  * provas de outras profissões. As questões que também são de uma área extra ficam.
  */
 export async function revisoesForaDoFoco(db: Db, u: Usuario, foco: Foco): Promise<string[]> {
-  const extras = u.areasExtras.filter((a) => AREAS_CARGO.includes(a));
   const rows = await db
     .select({ questaoId: revisoes.questaoId })
     .from(revisoes)
@@ -66,13 +64,7 @@ export async function revisoesForaDoFoco(db: Db, u: Usuario, foco: Foco): Promis
       and(
         eq(revisoes.usuarioId, u.id),
         eq(revisoes.status, 'ativa'),
-        eq(disciplinas.slug, 'especificos'),
-        sql`${questoes.areas} @> array[${foco.area}]::text[]`,
-        isNotNull(questoes.provaOrigemId),
-        sql`not (${questaoDasProvas(foco.provas)})`,
-        extras.length
-          ? sql`not (${questoes.areas} && ${sql.raw(`'{${extras.join(',')}}'`)}::text[])`
-          : undefined,
+        questaoForaDoFoco(foco, u.areasExtras),
       ),
     );
   return rows.map((r) => r.questaoId);

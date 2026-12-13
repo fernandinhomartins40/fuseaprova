@@ -7,7 +7,10 @@
 
 export const PROFISSOES = [
   // Saúde, nível superior
-  'medicina',
+  'medicina', // médico generalista: Clínico Geral, PSF, "Médico 40 horas"
+  'ginecologia',
+  'pediatria',
+  'medicina_especialidade', // as outras especialidades médicas
   'veterinaria',
   'enfermagem',
   'psicologia',
@@ -55,6 +58,12 @@ export const PROFISSOES = [
 ] as const;
 export type Profissao = (typeof PROFISSOES)[number];
 
+/**
+ * D64: o tema do edital de um médico sem questões próprias (Dermatologia, Cirurgia) usa também as dos
+ * especialistas. Ginecologia e pediatria ficam fora: são cargos próprios.
+ */
+export const FAMILIA_MEDICA: readonly Profissao[] = ['medicina', 'medicina_especialidade'];
+
 /** Minúsculas, sem acento e com espaços simples ("Médico  Veterinário" → "medico veterinario"). */
 export function normalizarNomeDeCargo(nome: string): string {
   return nome.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
@@ -72,7 +81,12 @@ const REGRAS: readonly (readonly [RegExp, Profissao | null])[] = [
   [/engenheir[oa] ambiental/, 'meio_ambiente'],
   [/engenheir/, null],
   [/professor.*\b(artes?|libras)\b|educacao fisica|desportiv|esporte/, null],
-  [/\bmedic[oa]\b/, 'medicina'],
+  // D64: o generalista não é o especialista. Especialidade sem nome na lista cai na última regra.
+  [/\bmedic[oa]\b.*(ginecolog|obstetr)/, 'ginecologia'],
+  [/\bmedic[oa]\b.*pediatr/, 'pediatria'],
+  [/\bmedic[oa]\b.*\b(clinic[oa]|generalista|familia|psf|esf|plantonista)\b/, 'medicina'],
+  [/^medic[oa]([ /-]+(i{1,3}|iv|v|\d+ ?(h|hs|horas)?))*$/, 'medicina'],
+  [/\bmedic[oa]\b/, 'medicina_especialidade'],
   [/(tecnic[oa]|auxiliar) (de|em) enfermagem/, 'tecnico_enfermagem'],
   [/enfermeir/, 'enfermagem'],
   [/psicolog/, 'psicologia'],

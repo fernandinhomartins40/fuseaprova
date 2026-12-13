@@ -14,6 +14,9 @@ import {
 } from '../src/servicos/focoCli.js';
 import { calcularTrilha } from '../src/servicos/trilha.js';
 import { criarAmbienteTeste, type Aluno, type AmbienteTeste } from '../src/teste/index.js';
+import { candidatasDoAssunto, revisoesVencidas } from '../src/servicos/estudo.js';
+import { focoAtualDoAluno } from '../src/servicos/foco.js';
+import { revisoesPendentes } from '../src/servicos/usuario.js';
 import { licaoAtual, responderTudo, usuario } from './ajuda.js';
 
 let t: AmbienteTeste;
@@ -64,6 +67,7 @@ beforeAll(async () => {
   await t.db.insert(schema.cargos).values([
     { concursoId: c!.id, nome: 'Médico Veterinário', area: 'saude_superior' },
     { concursoId: c!.id, nome: 'Fonoaudiólogo', area: 'saude_superior' },
+    { concursoId: c!.id, nome: 'Médico Clínico Geral 40h', area: 'saude_superior' },
   ]);
   const prova = async (cargo: string) =>
     (
@@ -218,11 +222,9 @@ describe('foco no cargo (D46)', () => {
     soDoMedico(especificas);
   });
 
-  it('questões da profissão num tema só: a trilha fica com a área inteira, mas o simulado usa a profissão', async () => {
+  it('D64: cargo do edital com as questões num tema só tem a trilha só com ele, sem outras profissões', async () => {
     const a = await t.alunoPago({}, 'Fonoaudiólogo');
-    expect(unidadeSaude(await trilha(a))!.secoes.map((s) => s.titulo)).toEqual(
-      TEMAS.map(([nome]) => nome),
-    );
+    expect(unidadeSaude(await trilha(a))!.secoes.map((s) => s.titulo)).toEqual(['Fonoaudiologia']);
     const especificas = await especificasDoSimulado(a, 'Fonoaudiólogo');
     expect(especificas).toHaveLength(25);
     soDa('fono', especificas);
@@ -336,4 +338,108 @@ describe('foco no cargo (D46)', () => {
       'Não há revisões',
     );
   });
+
+  it('D64: a revisão não traz questão de outra profissão nem de especialista', async () => {
+    const a = await t.alunoPago({}, 'Médico Clínico Geral 40h');
+    const vencida = new Date(t.relogio.agora().getTime() - 60_000);
+    const ped = await questaoExtra('Médico Pediatra', assunto['Clínica médica']!);
+    const propria = questoesDa.medico[0]!;
+    await t.db.insert(schema.revisoes).values(
+      [propria, ped, questoesDa.vet[0]!, questoesDa.dentista[0]!].map((questaoId) => ({
+        usuarioId: a.id,
+        questaoId,
+        venceEm: vencida,
+      })),
+    );
+    const agora = t.relogio.agora();
+    expect((await revisoesVencidas(t.db, a.id, agora)).map((r) => r.questaoId)).toEqual([propria]);
+    expect(await revisoesPendentes(t.db, a.id, agora)).toBe(1);
+    const r = await t.chamar('revisaoIniciar', { cookie: a.cookie, corpo: {} });
+    expect(r.statusCode, r.body).toBe(200);
+    expect(r.json().questoes.map((q: { id: string }) => q.id)).toEqual([propria]);
+    const pac = (await t.chamar('offlinePacote', { cookie: a.cookie })).json();
+    expect(pac.revisao.map((q: { id: string }) => q.id)).toEqual([propria]);
+
+    // A área extra que o aluno escolheu (D36) traz as dela de volta; a própria área não conta.
+    await t.db
+      .update(schema.questoes)
+      .set({ areas: ['saude_superior', 'saude_medio'] })
+      .where(eq(schema.questoes.id, questoesDa.dentista[0]!));
+    await t.db
+      .update(schema.usuarios)
+      .set({ areasExtras: ['saude_superior', 'saude_medio'] })
+      .where(eq(schema.usuarios.id, a.id));
+    expect((await revisoesVencidas(t.db, a.id, agora)).map((r) => r.questaoId).sort()).toEqual(
+      [propria, questoesDa.dentista[0]!].sort(),
+    );
+  });
+
+  it('D64: tema do edital com poucas questões do cargo usa as dos médicos; o comum, as de todos; a ética, nunca', async () => {
+    const [esp] = await t.db
+      .select()
+      .from(schema.disciplinas)
+      .where(eq(schema.disciplinas.slug, 'especificos'));
+    const tema = async (slug: string) => {
+      const [a] = await t.db
+        .insert(schema.assuntos)
+        .values({ disciplinaId: esp!.id, nome: slug, slug })
+        .onConflictDoNothing()
+        .returning();
+      const id =
+        a?.id ??
+        (await t.db.select().from(schema.assuntos).where(eq(schema.assuntos.slug, slug)))[0]!.id;
+      await t.db.insert(schema.secoes).values({ unidadeId, ordem: 90, titulo: slug, assuntoId: id });
+      return id;
+    };
+    const [derma, sus, etica] = [
+      await tema('dermatologia'),
+      await tema('sus-principios-e-diretrizes'),
+      await tema('etica-profissional-saude'),
+    ];
+    const doDermato: string[] = [];
+    for (let i = 0; i < 6; i++) {
+      doDermato.push(await questaoExtra('Médico Dermatologista', derma));
+      await questaoExtra('Cirurgião Dentista', derma);
+      await questaoExtra('Médico Ginecologista', derma);
+      await questaoExtra('Enfermeiro', sus);
+      await questaoExtra('Enfermeiro', etica);
+    }
+    const a = await t.alunoPago({}, 'Médico Clínico Geral 40h');
+    const u = await usuario(t, a.id);
+    const foco = (await focoAtualDoAluno(t.db, u))!;
+    expect(foco.assuntos.has(derma)).toBe(true);
+    expect(foco.assuntos.has(sus)).toBe(true);
+    expect(foco.assuntos.has(etica)).toBe(false);
+    const ids = async (assuntoId: string) =>
+      (await candidatasDoAssunto(t.db, a.id, assuntoId, 'saude_superior', foco)).map((q) => q.id);
+    expect((await ids(derma)).sort()).toEqual(doDermato.sort());
+    expect(await ids(sus)).toHaveLength(6);
+    expect(await ids(etica)).toEqual([]);
+  });
 });
+
+/** Uma questão publicada de uma prova nova do cargo. */
+async function questaoExtra(cargo: string, assuntoId: string): Promise<string> {
+  const [p] = await t.db
+    .insert(schema.provasOrigem)
+    .values({ orgao: `Prefeitura ${randomUUID()}`, ano: 2025, cargo })
+    .returning();
+  const [a] = await t.db.select().from(schema.assuntos).where(eq(schema.assuntos.id, assuntoId));
+  const [q] = await t.db
+    .insert(schema.questoes)
+    .values({
+      origem: 'fau_real',
+      provaOrigemId: p!.id,
+      numeroOrigem: 1,
+      disciplinaId: a!.disciplinaId,
+      assuntoId,
+      areas: ['saude_superior'],
+      enunciado: `Questão da prova de ${cargo}`,
+      alternativas: alternativas as never,
+      gabarito: 'A',
+      status: 'publicada',
+      publicadoEm: t.relogio.agora(),
+    })
+    .returning();
+  return q!.id;
+}

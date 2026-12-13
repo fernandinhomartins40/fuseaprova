@@ -51,7 +51,7 @@ import {
   travarUsuario,
   verificarConquistas,
 } from './progresso.js';
-import { MIN_QUESTOES_TEMA, provasDoFoco, questaoDasProvas, type Foco } from './foco.js';
+import { focoNaArea, questaoDoFoco, revisaoNoFoco, type Foco } from './foco.js';
 import { carregarQuestoes, cifrarCorrecao, emOrdem, questaoVisivel } from './questoes.js';
 import { calcularTrilha, tituloDaLicao, type Licao, type Secao, type Unidade } from './trilha.js';
 import { questoesDaAmostra, salvarVidas, vidasAtuais } from './usuario.js';
@@ -74,15 +74,15 @@ export type SessaoEstudo = typeof schema.sessoesEstudo.$inferSelect;
 /* --------------------------------------------------------------- sorteio */
 
 /**
- * Questões visíveis de um assunto, com quantas vezes o aluno já as viu. D46: com `provas` (o foco
- * do cargo), só as dessas provas; se o foco não tiver nenhuma, vale o assunto inteiro, como antes.
+ * Questões visíveis de um assunto, com quantas vezes o aluno já as viu. Com o `foco` do
+ * cargo (D46, D64), só as que ele deixa.
  */
 export async function candidatasDoAssunto(
   db: Db,
   usuarioId: string,
   assuntoId: string,
   area: string | null,
-  provas: readonly string[] | null = null,
+  foco: Foco | null = null,
 ): Promise<{ id: string; vezesRespondida: number; ultimaRespostaEm: Date | null }[]> {
   const vistas = db
     .select({
@@ -103,14 +103,11 @@ export async function candidatasDoAssunto(
         eq(questoes.assuntoId, assuntoId),
         questaoVisivel({ usuarioId }),
         area ? sql`${questoes.areas} @> array[${area}]::text[]` : undefined,
-        provas ? questaoDasProvas(provas) : undefined,
+        foco ? questaoDoFoco(foco) : undefined,
       ),
     )
     // Ordem estável: o sorteio depende só do rng, não da ordem física das linhas.
     .orderBy(asc(questoes.id));
-  // D54: tema sem uma lição de questões das provas do cargo (ex.: pedido pelo edital) usa o tema inteiro.
-  if (provas && rows.length < MIN_QUESTOES_TEMA)
-    return candidatasDoAssunto(db, usuarioId, assuntoId, area);
   return rows.map((r) => ({
     id: r.id,
     vezesRespondida: Number(r.vezes ?? 0),
@@ -118,7 +115,7 @@ export async function candidatasDoAssunto(
   }));
 }
 
-/** Itens de revisão vencidos (e visíveis), dos mais atrasados para os mais novos. */
+/** Itens de revisão vencidos, visíveis e do foco do cargo (D64), dos mais atrasados para os mais novos. */
 export async function revisoesVencidas(
   db: Db,
   usuarioId: string,
@@ -136,6 +133,7 @@ export async function revisoesVencidas(
         eq(revisoes.status, 'ativa'),
         lte(revisoes.venceEm, agora),
         questaoVisivel({ usuarioId }),
+        await revisaoNoFoco(db, usuarioId),
         disciplina ? eq(disciplinas.slug, disciplina) : undefined,
       ),
     )
@@ -162,16 +160,16 @@ export async function sortearQuestoesDaLicao(
   opcoes: { semRevisao?: boolean } = {},
 ): Promise<{ ids: string[]; revisao: Set<string> }> {
   const area = c.unidade.area;
-  const provas = provasDoFoco(c.foco, area);
+  const foco = focoNaArea(c.foco, area);
   if (c.licao.tipo === 'desafio') {
     const porAssunto = await Promise.all(
       [...new Set(c.secoesDaUnidade.map((s) => s.assuntoId))].map(async (a) =>
-        (await candidatasDoAssunto(db, usuarioId, a, area, provas)).map((q) => q.id),
+        (await candidatasDoAssunto(db, usuarioId, a, area, foco)).map((q) => q.id),
       ),
     );
     return { ids: montarDesafio(porAssunto, rng, c.licao.tamanho), revisao: new Set() };
   }
-  const cands = await candidatasDoAssunto(db, usuarioId, c.secao.assuntoId, area, provas);
+  const cands = await candidatasDoAssunto(db, usuarioId, c.secao.assuntoId, area, foco);
   const novas = sortearNovas(cands, c.licao.tamanho, rng);
   const vencidas = opcoes.semRevisao
     ? []
@@ -372,6 +370,7 @@ export async function iniciarRevisao(
           eq(revisoes.status, 'ativa'),
           gt(revisoes.venceEm, agora),
           questaoVisivel({ usuarioId: usuario.id }),
+          await revisaoNoFoco(db, usuario.id),
           filtro.disciplina ? eq(disciplinas.slug, filtro.disciplina) : undefined,
         ),
       )

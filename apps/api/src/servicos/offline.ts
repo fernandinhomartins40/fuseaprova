@@ -11,7 +11,7 @@ import type { z } from 'zod';
 import type { Deps, Usuario } from '../contexto.js';
 import { iso, type Db } from '../util.js';
 import { dicaDaLicao, finalizarSessao, licaoAbrivel, revisoesVencidas, sortearQuestoesDaLicao } from './estudo.js';
-import { focoAtualDoAluno, provasDoFoco, questaoDasProvas, type Foco } from './foco.js';
+import { focoAtualDoAluno, focoNaArea, questaoDoFoco, type Foco } from './foco.js';
 import { aplicarRevisao, creditarXp, ofensivaHoje, travarUsuario } from './progresso.js';
 import { carregarQuestoes, cifrarCorrecao, emOrdem, questaoVisivel, type QuestaoCompleta } from './questoes.js';
 import { calcularTrilha, tituloDaLicao, type TrilhaCalculada } from './trilha.js';
@@ -268,7 +268,7 @@ export async function sincronizar(deps: Deps, usuario: Usuario, lote: Lote, agor
         licao &&
         sessao.licaoId &&
         feitas.length <
-          (await questoesExigidas(tx, usuario.id, licao, provasDoFoco(await focoDoLote(), licao.area)))
+          (await questoesExigidas(tx, usuario.id, licao, focoNaArea(await focoDoLote(), licao.area)))
       ) {
         continue;
       }
@@ -355,16 +355,16 @@ async function recusaDaTentativa(
  * Respostas que uma lição offline precisa para contar como concluída: o tamanho da lição, ou
  * todas as questões visíveis do assunto se houver menos (como o sorteio do pacote). O online
  * exige todas as questões da sessão; o offline não pode concluir com 1 (validação PIE V1-02).
- * D46: com o foco, conta só as questões das provas do cargo, como o sorteio; sem nenhuma (pacote
+ * D46: com o foco, conta só as questões dele, como o sorteio; sem nenhuma (pacote
  * de antes do foco), conta o assunto inteiro.
  */
 async function questoesExigidas(
   tx: Db,
   usuarioId: string,
   licao: LimiteLicao,
-  provas: readonly string[] | null,
+  foco: Foco | null,
 ): Promise<number> {
-  const contarCom = async (filtro: readonly string[] | null) => {
+  const contarCom = async (filtro: Foco | null) => {
     const [n] = await tx
       .select({ n: count() })
       .from(questoes)
@@ -373,11 +373,11 @@ async function questoesExigidas(
           eq(questoes.assuntoId, licao.assuntoId),
           questaoVisivel({ usuarioId }),
           licao.area ? sql`${questoes.areas} @> array[${licao.area}]::text[]` : undefined,
-          filtro ? questaoDasProvas(filtro) : undefined,
+          filtro ? questaoDoFoco(filtro) : undefined,
         ),
       );
     return Number(n?.n ?? 0);
   };
-  const n = (provas ? await contarCom(provas) : 0) || (await contarCom(null));
+  const n = (foco ? await contarCom(foco) : 0) || (await contarCom(null));
   return Math.min(licao.tamanho, n);
 }

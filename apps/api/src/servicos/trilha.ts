@@ -102,12 +102,12 @@ export async function estruturaDaTrilha(
     const doCargo = temas && (x.unidade.area === null || x.unidade.area === u.area);
     const lista = doCargo ? new Set(temas[x.disciplina.slug]) : null;
     const doEdital = (s: Secao) => lista !== null && lista.has(slugDoAssunto.get(s.assuntoId) ?? '');
-    // O tema que o edital pede fica mesmo fora do foco D46 (as lições usam o tema inteiro).
+    // O foco já inclui os temas que o edital pede (D64).
     const secoesDaUnidade = focarSecoes(
       lista ? primeiroOsDoEdital(todas, (t) => doEdital(t.secao)) : todas,
       (s) =>
         !fora.has(s.assuntoId) &&
-        (!assuntosDoFoco || assuntosDoFoco.has(s.assuntoId) || doEdital(s)),
+        (!assuntosDoFoco || assuntosDoFoco.has(s.assuntoId)),
     );
     // Unidade que ficou sem nenhum tema sai da trilha (a que não perdeu nada fica como antes).
     const filtrada = assuntosDoFoco !== null || secoesDaUnidade.length < todas.length;

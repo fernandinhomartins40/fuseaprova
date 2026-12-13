@@ -117,7 +117,8 @@ describe('profissões de cada cargo (D46)', () => {
 
   it('pelo nome do cargo do edital: o médico não leva a veterinária, e vice-versa', () => {
     expect(profissoesDoCargo('Médico Clínico Geral 40h')).toEqual(['medicina']);
-    expect(profissoesDoCargo('Médico Pediatra')).toEqual(['medicina']);
+    expect(profissoesDoCargo('Médico Pediatra')).toEqual(['pediatria', 'medicina']);
+    expect(profissoesDoCargo('Médico Ginecologista')).toEqual(['ginecologia', 'medicina']);
     expect(profissoesDoCargo('Médico Veterinário')).toEqual(['veterinaria']);
     expect(profissoesDoCargo('Psicólogo')).toEqual(['psicologia']);
     expect(profissoesDoCargo('Vigia 12X36')).toEqual(['vigia', 'servicos_gerais']);

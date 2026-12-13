@@ -4,13 +4,23 @@
  * mostra só os temas que a FAU cobrou em provas da profissão do cargo, e as lições, o treino e o
  * simulado usam só as questões dessas provas.
  *
- * Nunca piora o que já existia: cargo sem profissão conhecida, ou profissão com poucas questões no
- * banco, fica sem foco, com a área inteira como antes. As áreas extras ("Estudar também para",
+ * D64: o tema que o edital pede e que tem poucas questões da profissão usa as dos outros médicos (só
+ * médicos) ou, se o tema for comum às profissões (SUS, vigilância), as de todos. Nunca as de outra
+ * profissão num tema clínico. As revisões seguem a mesma regra.
+ *
+ * Cargo sem profissão conhecida, ou profissão com poucas questões no banco, fica sem foco, com a
+ * área inteira. As áreas extras ("Estudar também para",
  * D36) e as unidades comuns (Português, Matemática e Gerais) não mudam.
  */
 import { and, count, eq, inArray, isNotNull, notInArray, sql } from 'drizzle-orm';
 import { schema } from '@fuse/db';
-import { profissaoDoNomeDeCargo, type AreaCargo, type Profissao } from '@fuse/shared';
+import {
+  AREAS_CARGO,
+  FAMILIA_MEDICA,
+  profissaoDoNomeDeCargo,
+  type AreaCargo,
+  type Profissao,
+} from '@fuse/shared';
 import {
   EDITAIS,
   assuntoForaDoCargo,
@@ -18,18 +28,30 @@ import {
   pacoteDoConcurso,
   profissoesDoCargoNo,
   slugsComRegra,
+  temasDoEditalNo,
 } from '@fuse/shared/editais';
 import type { Usuario } from '../contexto.js';
 import { emUuids, type Db } from '../util.js';
 import { questaoVisivel } from './questoes.js';
 import { concursoDoUsuario, modoEdital, type Concurso } from './usuario.js';
 
-const { assuntos, cargos, concursos, disciplinas, provasOrigem, questoes, secoes, unidades } =
-  schema;
+const {
+  assuntos,
+  cargos,
+  concursos,
+  disciplinas,
+  provasOrigem,
+  questoes,
+  secoes,
+  unidades,
+  usuarios,
+} = schema;
 
 /** Questões do foco que um tema precisa ter para ficar na trilha: uma lição inteira (5). */
 export const MIN_QUESTOES_TEMA = 5;
-/** Sem pelo menos isto de temas e de questões no foco, ele não vale e fica a área inteira. */
+/** D64: o tema que o edital pede fica com menos que uma lição, para não sumir da trilha. */
+export const MIN_QUESTOES_TEMA_EDITAL = 3;
+/** Sem isto de questões no foco, ele não vale e fica a área inteira (temas: só cargo sem edital). */
 export const MIN_TEMAS_FOCO = 3;
 export const MIN_QUESTOES_FOCO = 20;
 
@@ -38,7 +60,13 @@ export interface Foco {
   area: AreaCargo;
   /** Provas de origem das profissões do cargo. */
   provas: string[];
-  /** Temas (assuntos) da área com pelo menos MIN_QUESTOES_TEMA questões dessas provas. */
+  /** D64: provas de médico generalista e especialista, para os `temasDaFamilia` (vazio = o cargo não é de médico). */
+  familia: string[];
+  /** Temas do edital com poucas questões do cargo, completados com as da `familia`. */
+  temasDaFamilia: string[];
+  /** Temas do edital comuns às profissões (SUS), completados com as de todas as provas. */
+  temasComuns: string[];
+  /** Temas (assuntos) da área que ficam na trilha. */
   assuntos: ReadonlySet<string>;
   /** Questões do foco nesses temas. */
   questoes: number;
@@ -55,9 +83,34 @@ function profissaoDaProva(nome: string): Profissao | null {
   return p;
 }
 
-/** As provas de origem do foco para as questões de uma unidade da `area` (null = sem filtro). */
-export function provasDoFoco(foco: Foco | null | undefined, area: string | null): string[] | null {
-  return foco && area === foco.area ? foco.provas : null;
+/**
+ * D64: temas de saúde com o mesmo conteúdo para toda profissão. Só neles a prova de outra profissão
+ * serve. Ética, clínica, farmacologia e os demais mudam de profissão para profissão e ficam fora.
+ */
+const TEMAS_COMUNS_DA_SAUDE: ReadonlySet<string> = new Set([
+  'sus-principios-e-diretrizes',
+  'sus-lei-8080-8142',
+  'sistemas-de-informacao-e-sus',
+  'atencao-basica-pnab',
+  'promocao-da-saude',
+  'planejamento-em-saude',
+  'historia-da-saude-publica',
+  'vigilancia-em-saude',
+  'doencas-transmissiveis',
+  'visita-domiciliar',
+  'gerenciamento-de-residuos',
+  'biosseguranca-e-cme',
+  'seguranca-do-trabalho-nrs',
+  'atendimento-ao-publico',
+]);
+
+/** Fora da saúde, o tema do edital é legislação ou técnica, igual em qualquer prova. */
+const temaComum = (area: AreaCargo, slug: string) =>
+  !area.startsWith('saude') || TEMAS_COMUNS_DA_SAUDE.has(slug);
+
+/** O foco para as questões de uma unidade da `area` (null = sem filtro). */
+export function focoNaArea(foco: Foco | null | undefined, area: string | null): Foco | null {
+  return foco && area === foco.area ? foco : null;
 }
 
 /**
@@ -66,6 +119,47 @@ export function provasDoFoco(foco: Foco | null | undefined, area: string | null)
  */
 export function questaoDasProvas(provas: readonly string[]) {
   return sql`(${questoes.provaOrigemId} is null or ${emUuids(questoes.provaOrigemId, provas)})`;
+}
+
+/** Condição SQL: a questão específica pode ir para o aluno com este foco (D46, D64). */
+export function questaoDoFoco(foco: Foco) {
+  return sql`(${questaoDasProvas(foco.provas)}
+    or (${emUuids(questoes.assuntoId, foco.temasDaFamilia)} and ${emUuids(questoes.provaOrigemId, foco.familia)})
+    or ${emUuids(questoes.assuntoId, foco.temasComuns)})`;
+}
+
+/**
+ * Condição SQL: a questão é específica da área do cargo e está fora do foco. Não vale para a questão
+ * que também é de uma área extra do aluno (D36). Precisa do join com `disciplinas`.
+ */
+export function questaoForaDoFoco(foco: Foco, areasExtras: readonly AreaCargo[]) {
+  const extras = areasExtras.filter((a) => a !== foco.area && AREAS_CARGO.includes(a));
+  return and(
+    eq(disciplinas.slug, 'especificos'),
+    sql`${questoes.areas} @> array[${foco.area}]::text[]`,
+    sql`not ${questaoDoFoco(foco)}`,
+    extras.length
+      ? sql`not (${questoes.areas} && ${sql.raw(`'{${extras.join(',')}}'`)}::text[])`
+      : undefined,
+  )!;
+}
+
+/**
+ * D64: filtro das revisões do aluno. A questão errada antes do foco (ou antes de trocar de cargo)
+ * continua guardada, mas não volta na revisão. Sem foco, não filtra nada.
+ */
+export async function revisaoNoFoco(db: Db, usuarioId: string) {
+  const [u] = await db
+    .select({
+      concursoId: usuarios.concursoId,
+      cargoId: usuarios.cargoId,
+      area: usuarios.area,
+      areasExtras: usuarios.areasExtras,
+    })
+    .from(usuarios)
+    .where(eq(usuarios.id, usuarioId));
+  const foco = u ? await focoAtualDoAluno(db, u) : null;
+  return foco ? sql`not (${questaoForaDoFoco(foco, u!.areasExtras)})` : undefined;
 }
 
 /** D53: o concurso com o pacote do edital dele (null = concurso sem pacote). */
@@ -157,7 +251,10 @@ export async function provasDoCargo(
   concursoId: string,
   nomeDoCargo: string,
 ): Promise<string[]> {
-  const profissoes = await profissoesDoCargoNoConcurso(db, concursoId, nomeDoCargo);
+  return provasDasProfissoes(db, await profissoesDoCargoNoConcurso(db, concursoId, nomeDoCargo));
+}
+
+async function provasDasProfissoes(db: Db, profissoes: readonly Profissao[]): Promise<string[]> {
   if (profissoes.length === 0) return [];
   return (
     await db
@@ -178,8 +275,14 @@ export async function focoDoCargo(
   cargo: { nome: string; area: AreaCargo; concursoId: string },
   edital: boolean,
 ): Promise<Foco | null> {
-  const provas = await provasDoCargo(db, cargo.concursoId, cargo.nome);
+  const { pacote } = await concursoComPacote(db, cargo.concursoId);
+  const profissoes = profissoesDoCargoNo(pacote, cargo.nome);
+  const provas = await provasDasProfissoes(db, profissoes);
   if (provas.length === 0) return null;
+  const familia = profissoes.some((p) => FAMILIA_MEDICA.includes(p))
+    ? await provasDasProfissoes(db, FAMILIA_MEDICA)
+    : [];
+  const doEdital = new Set(temasDoEditalNo(pacote, cargo.nome)?.especificos ?? []);
   const fora = await assuntosForaDoCargo(db, cargo.concursoId, cargo.nome);
 
   // Temas das seções da área neste concurso (no modo edital, sem as "Fora do edital").
@@ -194,27 +297,58 @@ export async function focoDoCargo(
         edital ? sql`${secoes.noEdital} is distinct from false` : undefined,
       ),
     );
+  const doCargo = questaoDasProvas(provas);
   const porTema = await db
-    .select({ assuntoId: questoes.assuntoId, n: count() })
+    .select({
+      id: questoes.assuntoId,
+      slug: assuntos.slug,
+      todas: count(),
+      doCargo: sql<number>`count(*) filter (where ${doCargo})`,
+      daFamilia: sql<number>`count(*) filter (where ${doCargo} or ${emUuids(questoes.provaOrigemId, familia)})`,
+    })
     .from(questoes)
+    .innerJoin(assuntos, eq(assuntos.id, questoes.assuntoId))
     .where(
       and(
         questaoVisivel({ concursoId: cargo.concursoId }),
         sql`${questoes.areas} @> array[${cargo.area}]::text[]`,
-        questaoDasProvas(provas),
         inArray(questoes.assuntoId, temasDaArea),
         // D52: sem lei de outra cidade nem autoral de outro cargo.
         fora.size ? notInArray(questoes.assuntoId, [...fora]) : undefined,
       ),
     )
-    .groupBy(questoes.assuntoId);
-  const temas = porTema.filter((t) => Number(t.n) >= MIN_QUESTOES_TEMA);
-  const total = temas.reduce((s, t) => s + Number(t.n), 0);
-  if (temas.length < MIN_TEMAS_FOCO || total < MIN_QUESTOES_FOCO) return null;
+    .groupBy(questoes.assuntoId, assuntos.slug);
+  const temas: string[] = [];
+  const temasDaFamilia: string[] = [];
+  const temasComuns: string[] = [];
+  let total = 0;
+  for (const t of porTema) {
+    const [n, daFamilia, todas] = [Number(t.doCargo), Number(t.daFamilia), Number(t.todas)];
+    let usa = n;
+    // D64: tema do edital com poucas questões do cargo: outros médicos, ou todos se o tema é comum.
+    if (n < MIN_QUESTOES_TEMA && doEdital.has(t.slug)) {
+      const comum = temaComum(cargo.area, t.slug);
+      if (daFamilia > n && (daFamilia >= MIN_QUESTOES_TEMA || !comum)) {
+        temasDaFamilia.push(t.id);
+        usa = daFamilia;
+      } else if (comum) {
+        temasComuns.push(t.id);
+        usa = todas;
+      }
+    }
+    if (usa < (doEdital.has(t.slug) ? MIN_QUESTOES_TEMA_EDITAL : MIN_QUESTOES_TEMA)) continue;
+    temas.push(t.id);
+    total += usa;
+  }
+  // Com o edital, a lista de temas já diz o que é do cargo, mesmo que sejam só um ou dois.
+  if (temas.length < (doEdital.size ? 1 : MIN_TEMAS_FOCO) || total < MIN_QUESTOES_FOCO) return null;
   return {
     area: cargo.area,
     provas,
-    assuntos: new Set(temas.map((t) => t.assuntoId)),
+    familia,
+    temasDaFamilia,
+    temasComuns,
+    assuntos: new Set(temas),
     questoes: total,
   };
 }

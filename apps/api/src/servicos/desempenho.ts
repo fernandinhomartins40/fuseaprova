@@ -25,7 +25,7 @@ import type { Deps, Usuario } from '../contexto.js';
 import { falha } from '../http/erros.js';
 import { agrupar, consultar, contar, iso, type Db } from '../util.js';
 import { candidatasDoAssunto, respostaInicio, revisoesVencidas } from './estudo.js';
-import { provasDoFoco, type Foco } from './foco.js';
+import { focoNaArea, type Foco } from './foco.js';
 import { calcularTrilha } from './trilha.js';
 
 const { assuntos, disciplinas, sessoesEstudo } = schema;
@@ -153,7 +153,7 @@ export async function iniciarReforco(
   const { temas, foco } = await temasDaTrilha(db, u);
   const candidatas = (assuntoId: string) => {
     const area = temas.get(assuntoId) ?? null;
-    return candidatasDoAssunto(db, u.id, assuntoId, area, provasDoFoco(foco, area));
+    return candidatasDoAssunto(db, u.id, assuntoId, area, focoNaArea(foco, area));
   };
   let ids: string[] = [];
   let revisao = new Set<string>();

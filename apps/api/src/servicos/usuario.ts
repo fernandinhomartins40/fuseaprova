@@ -19,9 +19,11 @@ import type { MeResposta } from '@fuse/shared/api';
 import type { Usuario } from '../contexto.js';
 import { contar, iso, isoOuNull, type Db } from '../util.js';
 import { licoesConcluidasHoje, ofensivaHoje } from './progresso.js';
+import { revisaoNoFoco } from './foco.js';
 import { questaoVisivel } from './questoes.js';
 
-const { sessoesEstudo, usuarios, revisoes, questoes, concursos, cargos, ligasMembros } = schema;
+const { sessoesEstudo, usuarios, revisoes, questoes, disciplinas, concursos, cargos, ligasMembros } =
+  schema;
 
 export type Concurso = typeof schema.concursos.$inferSelect;
 export type Cargo = typeof schema.cargos.$inferSelect;
@@ -66,12 +68,14 @@ export async function revisoesPendentes(db: Db, usuarioId: string, agora: Date):
     .select({ n: count() })
     .from(revisoes)
     .innerJoin(questoes, eq(questoes.id, revisoes.questaoId))
+    .innerJoin(disciplinas, eq(disciplinas.id, questoes.disciplinaId))
     .where(
       and(
         eq(revisoes.usuarioId, usuarioId),
         eq(revisoes.status, 'ativa'),
         lte(revisoes.venceEm, agora),
         questaoVisivel({ usuarioId }),
+        await revisaoNoFoco(db, usuarioId),
       ),
     );
   return contar(r?.n);
