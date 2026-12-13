@@ -112,6 +112,41 @@ Os estados da fila são `descoberto → baixado → extraido → resolvido → c
 - Filtro por banca no treino.
 - Pendente de decisão do dono: cobrar por concurso ou ter uma assinatura nacional.
 
+## 3.1 Como a busca funciona e quais bancas entram
+
+A lista abaixo é o ponto de partida. A varredura confirma cada banca e grava em `bancas.json` se ela publica o caderno e o gabarito definitivo.
+
+**Ondas, em ordem:**
+
+| Onda | Bancas | Por quê |
+|---|---|---|
+| 0 | **PCI Concursos, seção de provas** | Junta provas de centenas de bancas num lugar só, e o coletor já existe (`packages/crawler/src/pci`). É a maior alavanca |
+| 1 (Sul, o público de hoje) | Fundatec, Objetiva, Legalle, La Salle, FEPESE, NC-UFPR, FAUEL, Fafipa, IOBV | Muitas prefeituras pequenas e médias, perto do público atual. A FAU já foi feita |
+| 2 (SP e MG) | Vunesp, Ibam, Instituto Mais, Avança SP, Consesp, Fundep, IBGP, Fumarc | Volume grande de prefeituras |
+| 3 (nacionais) | Cebraspe, FGV, FCC, Cesgranrio, IBFC, Quadrix, Instituto AOCP, Consulplan, IDECAN, Ibade, Selecon, IADES | Concursos grandes. Cebraspe usa o formato certo/errado, e FGV e Cebraspe têm risco maior de direito autoral |
+| 4 (Norte e Nordeste) | IDIB, Consulpam, Fadesp, Cetap e as regionais que a varredura achar | Completa a cobertura do país |
+
+**Onde procurar cada coisa:**
+
+| O quê | Fonte | Observação |
+|---|---|---|
+| Quais bancas existem | Lista de organizadoras do PCI e contratos no PNCP | O PNCP mostra qual banca cada prefeitura contratou |
+| Provas antigas (caderno) | 1º a seção de provas do PCI; 2º a área "encerrados" ou "provas e gabaritos" do site da banca; 3º a página do concurso no site da prefeitura | |
+| Gabarito definitivo | Site da banca; diário oficial (Querido Diário) na homologação | Sem o definitivo, a prova não entra |
+| Concursos novos (radar) | PCI (abertos e previstos), PNCP (contrato de banca), Querido Diário ("edital de concurso") | |
+| **Fora** | QConcursos, TEC, Gran, Estratégia e qualquer site com login, captcha ou paywall | Regra do CLAUDE.md |
+
+**Como a busca é feita, passo a passo, para cada banca:**
+1. Abrir o site, ler o robots.txt e achar a lista de concursos encerrados.
+2. Para cada concurso, guardar órgão, UF, ano, cargos, link do caderno e link do gabarito definitivo em `catalogo/<banca>.json`.
+3. Se faltar o caderno ou o gabarito no site da banca, procurar no PCI e no site da prefeitura.
+4. Baixar, extrair e colocar na fila. A partir daí, o Resolvedor assume.
+
+**Critério para escolher a próxima banca:**
+- quantidade de concursos de prefeitura;
+- se publica os PDFs abertos;
+- concursos abertos agora que usam essa banca (pelo radar).
+
 ## 4. Como roda sozinho
 
 São duas tarefas agendadas na nuvem (o limite de 2 agentes), cada uma com acesso aos dois repositórios no GitHub:
