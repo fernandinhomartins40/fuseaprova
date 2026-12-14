@@ -102,6 +102,5 @@ A interface do app vem dentro do pacote nativo (`dist-app`). Por isso tudo vai n
 - Quem já fez cadastro no app e não pagou (a amostra) recebe e-mail e push sobre o intensivão. Esses aceitaram contato.
 
 ## Decisões do dono (pendentes)
-1. O intensivão entra no plano atual sem custo extra (recomendado: é argumento de venda) ou é vendido à parte?
-2. Preço da campanha de janeiro.
-3. Confirma a janela de 30 dias (22/01 a 21/02)?
+- **Decidido em 14/12:** entra no plano normal sem custo extra. Em janeiro o plano custa R$ 297.
+- Pendente: confirmar a janela de 30 dias (22/01 a 21/02)?
