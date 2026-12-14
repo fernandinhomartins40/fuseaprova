@@ -73,3 +73,10 @@ Esteira de cada lote:
 4. Importação como rascunho: `pnpm --filter @fuse/api cli autorais:importar <pasta> --confirmar` na produção.
 5. Publicação.
 6. `foco:cargo` para conferir.
+
+### Atualização de 14/12, madrugada
+- **Importadas como rascunho na produção:** 145 de C1/C2 (comuns e 4 temas de Gerais, revisadas: 61 correções) e 114 da ética de 11 conselhos (revisadas: 22 correções). **Falta publicar as 259**. O comando de publicação foi bloqueado pela permissão automática; o dono publica em /admin/questoes (origem autoral, rascunho, publicar em lote) ou libera o comando.
+- **Nutrição (8):** segurada. A CFN 856/2026 substitui a 599/2018 a partir de 23/01/2027 (antes da prova). Em reescrita só com pontos iguais nos dois códigos.
+- **Atualidades (40):** escrita; em checagem de fatos com as páginas abertas.
+- **Temas de C4 a C11:** registrados (commit c0b9e9a, 57 temas). C4 (SUS, 120) em escrita.
+- **Próximos:** C5, C6, C7, C8, C9, C10, C11, nessa ordem. Cada lote passa por escrita, validador, revisão de especialista, importação e publicação.
