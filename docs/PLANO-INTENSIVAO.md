@@ -93,9 +93,7 @@ A interface do app vem dentro do pacote nativo (`dist-app`). Por isso tudo vai n
 
 ## Venda para quem se inscreveu
 
-**O que não fazer: mensagem individual a partir da lista de inscritos.** A lista é pública, mas foi publicada para conferência das inscrições:
-- Pela LGPD (art. 7º, §§ 3º e 7º), usar o nome de lá para prospecção comercial é outra finalidade e expõe a empresa a denúncia na ANPD.
-- Mandar mensagem em massa no Instagram ou no Facebook para quem não segue o perfil fere as regras da Meta e pode bloquear a conta @fuseaprova.
+**Decisão do dono (14/12):** o contato com os inscritos é manual. O dono chama quem conhece, pelo WhatsApp pessoal, um a um. Não há disparo em massa nem mensagem para quem não segue o @fuseaprova.
 
 **O que fazer com a lista:**
 - Contar os inscritos por cargo, dado agregado e sem nome, e usar na campanha: "312 pessoas disputam 5 vagas de Agente Comunitário. Faltam 27 dias."
