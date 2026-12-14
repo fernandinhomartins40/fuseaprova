@@ -1,0 +1,1665 @@
+{
+ "assunto": "saude-sus-leis",
+ "nome": "SUS: Leis 8.080 e 8.142, Decreto 7.508 e organização",
+ "cargos": [
+  "101",
+  "104",
+  "105",
+  "107",
+  "109",
+  "110",
+  "113",
+  "114",
+  "115",
+  "116",
+  "117",
+  "118",
+  "119",
+  "121",
+  "128"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "De acordo com a Constituição Federal, a saúde é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "direito dos contribuintes da previdência, garantido mediante contribuição individual."
+    },
+    {
+     "letra": "B",
+     "texto": "dever das famílias, com apoio supletivo do Estado nos casos de pobreza comprovada."
+    },
+    {
+     "letra": "C",
+     "texto": "direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas."
+    },
+    {
+     "letra": "D",
+     "texto": "direito dos trabalhadores formais, garantido mediante vínculo empregatício."
+    },
+    {
+     "letra": "E",
+     "texto": "serviço público restrito às pessoas sem condições de pagar por assistência privada."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 196 declara a saúde direito de todos e dever do Estado, com acesso universal e igualitário. Não há exigência de contribuição, vínculo de emprego nem comprovação de pobreza, o que afasta as demais alternativas.",
+   "aula": {
+    "titulo": "Saúde como direito universal",
+    "texto": "O **art. 196** da Constituição define a saúde como **direito de todos** e **dever do Estado**, garantida por **políticas sociais e econômicas** que reduzam o risco de doença e assegurem **acesso universal e igualitário** às ações e serviços.",
+    "exemplos": [
+     "Atender no SUS qualquer pessoa, sem pedir carteira de trabalho.",
+     "Políticas de saneamento que reduzem doenças."
+    ],
+    "macete": "Saúde: direito de todos, dever do Estado.",
+    "atencao": "Antes de 1988 a assistência pública era ligada à contribuição previdenciária; hoje, não."
+   },
+   "dica": "Pense na ideia de acesso universal, sem condição prévia.",
+   "dicaBolso": "Art. 196: direito de todos, dever do Estado.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 196.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a Constituição Federal, as ações e serviços públicos de saúde integram uma rede regionalizada e hierarquizada e constituem um sistema único, organizado de acordo com a diretriz de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "descentralização, com direção única em cada esfera de governo."
+    },
+    {
+     "letra": "B",
+     "texto": "centralização, com direção exclusiva da União em todo o território."
+    },
+    {
+     "letra": "C",
+     "texto": "privatização progressiva, com gestão a cargo de entidades lucrativas."
+    },
+    {
+     "letra": "D",
+     "texto": "seleção da clientela, com prioridade para os contribuintes."
+    },
+    {
+     "letra": "E",
+     "texto": "terceirização total, com a atuação direta do Estado limitada à fiscalização."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 198 organiza o SUS com descentralização e direção única em cada esfera, atendimento integral com prioridade para as atividades preventivas e participação da comunidade. As alternativas erradas contrariam essas diretrizes.",
+   "aula": {
+    "titulo": "Diretrizes do SUS na Constituição",
+    "texto": "O **art. 198** fixa três diretrizes: **descentralização** com direção única em cada esfera, **atendimento integral** com prioridade para as atividades **preventivas**, sem prejuízo dos serviços assistenciais, e **participação da comunidade**.",
+    "exemplos": [
+     "A Secretaria Municipal de Saúde dirige o SUS no município.",
+     "O controle social ocorre por conselhos e conferências."
+    ],
+    "macete": "Descentralizar, integralizar, participar: três diretrizes.",
+    "atencao": "Direção única não é centralização: cada esfera tem a sua direção."
+   },
+   "dica": "Lembre-se do trio de diretrizes do art. 198.",
+   "dicaBolso": "Art. 198: descentralização, integralidade e participação.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 198.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em relação à participação da iniciativa privada no Sistema Único de Saúde, a Constituição Federal estabelece que as instituições privadas poderão participar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "de forma principal, mediante contrato de direito privado, com preferência para entidades lucrativas."
+    },
+    {
+     "letra": "B",
+     "texto": "de forma obrigatória, mediante delegação do Poder Público, com preferência para as empresas estrangeiras."
+    },
+    {
+     "letra": "C",
+     "texto": "de forma independente, mediante autorização verbal da direção, sem preferência entre as entidades privadas."
+    },
+    {
+     "letra": "D",
+     "texto": "de forma exclusiva, mediante concessão por prazo certo, com preferência para as redes hospitalares de maior porte e tradição."
+    },
+    {
+     "letra": "E",
+     "texto": "de forma complementar, por contrato de direito público ou convênio, com preferência para filantrópicas e sem fins lucrativos."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 199, § 1º, admite a participação privada apenas de forma complementar, por contrato de direito público ou convênio, com preferência para as filantrópicas e sem fins lucrativos. As demais alternativas invertem a lógica constitucional.",
+   "aula": {
+    "titulo": "Participação complementar da iniciativa privada",
+    "texto": "A assistência à saúde é **livre à iniciativa privada** (art. 199). No SUS, porém, a participação é **complementar**, por **contrato de direito público ou convênio**, e as entidades **filantrópicas** e **sem fins lucrativos** têm **preferência**.",
+    "exemplos": [
+     "Hospital filantrópico conveniado atende pelo SUS.",
+     "Laboratório contratado para exames que a rede pública não oferece."
+    ],
+    "macete": "Complementar, por contrato público, com preferência às filantrópicas.",
+    "atencao": "A saúde privada é livre, mas só é complementar quando entra no SUS."
+   },
+   "dica": "Destaque o papel auxiliar do setor privado dentro do sistema público.",
+   "dicaBolso": "Setor privado no SUS: complementar, e filantrópico primeiro.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 199, §§ 1º e 2º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Nos termos da Constituição Federal, compete ao Sistema Único de Saúde, além de outras atribuições, nos termos da lei:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fixar o valor das mensalidades dos planos privados de assistência à saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "executar ações de vigilância sanitária e epidemiológica e de saúde do trabalhador."
+    },
+    {
+     "letra": "C",
+     "texto": "registrar e fiscalizar o exercício das profissões regulamentadas da área da saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "arrecadar as contribuições sociais destinadas ao custeio do regime de previdência."
+    },
+    {
+     "letra": "E",
+     "texto": "conceder aposentadorias por invalidez aos servidores públicos da área da saúde."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 200 atribui ao SUS executar as ações de vigilância sanitária, epidemiológica e de saúde do trabalhador. Fixar mensalidades de planos, fiscalizar profissões, arrecadar contribuições previdenciárias e conceder aposentadorias não estão entre as competências listadas.",
+   "aula": {
+    "titulo": "Competências do SUS no art. 200",
+    "texto": "O art. 200 inclui **controle e fiscalização** de procedimentos, produtos e substâncias de interesse para a saúde, **vigilância sanitária e epidemiológica**, **saúde do trabalhador**, **ordenação da formação** de recursos humanos, participação em ações de **saneamento básico** e incremento do desenvolvimento científico e tecnológico.",
+    "exemplos": [
+     "Fiscalizar a qualidade da água de consumo.",
+     "Formar profissionais por meio de residências em saúde."
+    ],
+    "macete": "No art. 200, o SUS vigia, fiscaliza e forma.",
+    "atencao": "Questões sobre profissões e planos privados tratam de outros órgãos."
+   },
+   "dica": "Pense em ações de proteção coletiva da saúde, e não em regulação econômica ou previdência.",
+   "dicaBolso": "SUS: vigilância sanitária, epidemiológica e saúde do trabalhador.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 200.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Constituição Federal declara que as ações e serviços de saúde são de relevância pública, cabendo ao Poder Público dispor, nos termos da lei, sobre:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sua regulamentação, devendo a execução ser feita exclusivamente por servidores efetivos."
+    },
+    {
+     "letra": "B",
+     "texto": "sua fiscalização, devendo a execução ser feita apenas por entidades filantrópicas."
+    },
+    {
+     "letra": "C",
+     "texto": "seu controle, devendo a execução ser feita unicamente pela União e pelos Estados."
+    },
+    {
+     "letra": "D",
+     "texto": "sua regulamentação, fiscalização e controle, devendo sua execução ser feita diretamente ou por terceiros."
+    },
+    {
+     "letra": "E",
+     "texto": "sua gestão, devendo a execução ser feita só por empresas públicas e sociedades de economia mista."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 197 dá ao Poder Público a regulamentação, a fiscalização e o controle e admite que a execução seja direta ou por terceiros, inclusive pessoa física ou jurídica de direito privado. As alternativas restringem indevidamente quem pode executar.",
+   "aula": {
+    "titulo": "Relevância pública",
+    "texto": "As ações e serviços de saúde têm **relevância pública** (art. 197). O Estado **regulamenta, fiscaliza e controla**; a **execução** pode ser **direta** ou por **terceiros**, inclusive entes privados.",
+    "exemplos": [
+     "O município contrata clínica privada para atendimento especializado.",
+     "A vigilância sanitária fiscaliza estabelecimentos particulares."
+    ],
+    "macete": "Relevância pública: Estado regula e fiscaliza; execução é flexível.",
+    "atencao": "Relevância pública não significa que só o Estado executa."
+   },
+   "dica": "Observe quem pode executar além do próprio Poder Público.",
+   "dicaBolso": "Art. 197: regulamentar, fiscalizar e controlar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 197.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Constituição Federal, os agentes comunitários de saúde e os agentes de combate às endemias:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "serão nomeados livremente pelo gestor local, sem necessidade de processo seletivo, de prova de títulos ou de edital."
+    },
+    {
+     "letra": "B",
+     "texto": "serão admitidos por processo seletivo público, conforme a natureza e a complexidade de suas atribuições."
+    },
+    {
+     "letra": "C",
+     "texto": "serão contratados apenas por indicação do conselho municipal de saúde da respectiva localidade."
+    },
+    {
+     "letra": "D",
+     "texto": "serão admitidos exclusivamente por concurso federal organizado pelo Ministério da Saúde."
+    },
+    {
+     "letra": "E",
+     "texto": "serão credenciados por entidades filantrópicas conveniadas ao município onde atuam."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 198, § 4º, prevê a admissão dos agentes comunitários de saúde e dos agentes de combate às endemias por processo seletivo público, conforme a natureza e a complexidade das atribuições. A nomeação livre e a indicação política contrariam a regra.",
+   "aula": {
+    "titulo": "Agentes comunitários e agentes de endemias",
+    "texto": "O § 4º do art. 198 manda admitir ACS e ACE por **processo seletivo público**, respeitadas a **natureza e a complexidade** das atribuições e os requisitos específicos para a atuação.",
+    "exemplos": [
+     "Município abre edital para agentes comunitários de saúde.",
+     "Vedada a nomeação de agente por mera indicação."
+    ],
+    "macete": "ACS e ACE entram por seleção pública.",
+    "atencao": "Não confundir processo seletivo com indicação do conselho ou do gestor."
+   },
+   "dica": "Pense na regra de impessoalidade na admissão.",
+   "dicaBolso": "ACS e ACE: processo seletivo público.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 198, § 4º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Lei nº 8.080/1990, o dever do Estado de garantir a saúde:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "substitui integralmente o dever das pessoas, da família e das empresas."
+    },
+    {
+     "letra": "B",
+     "texto": "é transferido às empresas quando elas empregam mais de cem pessoas."
+    },
+    {
+     "letra": "C",
+     "texto": "só existe para quem não possui plano privado de assistência."
+    },
+    {
+     "letra": "D",
+     "texto": "não exclui o dever das pessoas, da família, das empresas e da sociedade."
+    },
+    {
+     "letra": "E",
+     "texto": "é limitado à União, ficando Estados e Municípios sem responsabilidade."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 2º, § 2º, diz que o dever do Estado não exclui o das pessoas, da família, das empresas e da sociedade. O Estado não se exime nem transfere sua obrigação, e ela alcança também os entes estaduais e municipais.",
+   "aula": {
+    "titulo": "Dever do Estado e responsabilidade social",
+    "texto": "O art. 2º define a saúde como **direito fundamental do ser humano**, e o **Estado** deve prover as condições. O § 2º lembra que o dever **não exclui** o das **pessoas**, da **família**, das **empresas** e da **sociedade**.",
+    "exemplos": [
+     "A empresa que mantém ambiente seguro colabora para a saúde.",
+     "A família que cuida do idoso exerce corresponsabilidade."
+    ],
+    "macete": "Dever do Estado, mas dever de todos.",
+    "atencao": "Corresponsabilidade social não reduz a obrigação estatal."
+   },
+   "dica": "O Estado não é o único com deveres, mas continua com o seu.",
+   "dicaBolso": "O dever do Estado não exclui o da sociedade.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 2º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Nos termos da Lei nº 8.080/1990, entre os fatores determinantes e condicionantes da saúde estão:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a alimentação, a moradia, o saneamento básico, o meio ambiente, o trabalho e a renda."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas a assistência médica e a disponibilidade de medicamentos nas unidades públicas."
+    },
+    {
+     "letra": "C",
+     "texto": "somente a carga genética, o sexo e a idade média da população atendida pelo sistema."
+    },
+    {
+     "letra": "D",
+     "texto": "unicamente a oferta de leitos hospitalares, de equipamentos e de profissionais médicos."
+    },
+    {
+     "letra": "E",
+     "texto": "exclusivamente os hábitos pessoais, a adesão ao tratamento e o uso regular de consultas."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 3º lista, entre os determinantes e condicionantes, alimentação, moradia, saneamento básico, meio ambiente, trabalho, renda, educação, atividade física, transporte, lazer e acesso a bens e serviços essenciais. As demais alternativas restringem o conceito.",
+   "aula": {
+    "titulo": "Determinantes e condicionantes da saúde",
+    "texto": "O art. 3º amplia o conceito: saúde depende de **alimentação, moradia, saneamento básico, meio ambiente, trabalho, renda, educação, atividade física, transporte, lazer** e **acesso a bens e serviços essenciais**. Os níveis de saúde expressam a **organização social e econômica** do País.",
+    "exemplos": [
+     "Falta de saneamento pode causar diarreias em crianças.",
+     "Desemprego e baixa renda afetam o acesso à alimentação."
+    ],
+    "macete": "Saúde é resultado de muitos fatores sociais, não só de remédio.",
+    "atencao": "O conceito é amplo; alternativas com \"apenas\" ou \"somente\" costumam errar."
+   },
+   "dica": "Pense no que influencia a saúde além do consultório.",
+   "dicaBolso": "Saúde depende de moradia, renda, saneamento e mais.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 3º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 8.080/1990, o Sistema Único de Saúde (SUS) é constituído pelo conjunto de ações e serviços de saúde prestados por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "órgãos federais da administração direta e por instituições privadas que tenham fins lucrativos, em conjunto."
+    },
+    {
+     "letra": "B",
+     "texto": "hospitais universitários federais e por consultórios particulares conveniados a planos privados de saúde."
+    },
+    {
+     "letra": "C",
+     "texto": "entidades filantrópicas e por empresas de seguro-saúde de grande porte, sob regulação do Ministério."
+    },
+    {
+     "letra": "D",
+     "texto": "secretarias municipais de saúde, apenas, com a exclusão dos Estados, do Distrito Federal e da União."
+    },
+    {
+     "letra": "E",
+     "texto": "órgãos e instituições públicas federais, estaduais e municipais, da administração direta e indireta e das fundações públicas."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 4º define o SUS como conjunto de ações e serviços de órgãos e instituições públicas das três esferas, da administração direta e indireta e das fundações públicas. A iniciativa privada participa em caráter complementar, não compõe o núcleo da definição.",
+   "aula": {
+    "titulo": "Conceito de SUS",
+    "texto": "O **SUS** reúne ações e serviços de **órgãos e instituições públicas** federais, estaduais e municipais, da **administração direta e indireta** e das **fundações mantidas pelo Poder Público**. A **iniciativa privada** pode participar em **caráter complementar**.",
+    "exemplos": [
+     "A UBS municipal faz parte do SUS.",
+     "Hospital federal e Secretaria Estadual de Saúde também."
+    ],
+    "macete": "SUS: três esferas públicas, e o privado só complementa.",
+    "atencao": "Plano de saúde não é SUS: pertence à saúde suplementar."
+   },
+   "dica": "Pense no caráter de quem presta as ações e serviços que compõem o núcleo do sistema.",
+   "dicaBolso": "SUS: União, Estados e Municípios.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 4º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a Lei nº 8.080/1990, a vigilância sanitária é entendida como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o conjunto de ações que proporciona o conhecimento, a detecção ou a prevenção de mudanças nos fatores determinantes da saúde individual ou coletiva."
+    },
+    {
+     "letra": "B",
+     "texto": "o conjunto de atividades destinado à promoção e à proteção da saúde dos trabalhadores e à reabilitação dos expostos a riscos e agravos do trabalho."
+    },
+    {
+     "letra": "C",
+     "texto": "o conjunto de ações capaz de eliminar, diminuir ou prevenir riscos à saúde decorrentes do meio ambiente, de bens e de serviços de interesse da saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "o conjunto de procedimentos de atendimento ambulatorial e hospitalar prestado a pessoas internadas em unidades públicas de saúde de todo o país, inclusive as de urgência."
+    },
+    {
+     "letra": "E",
+     "texto": "o conjunto de medidas voltadas ao registro das doenças de notificação compulsória e ao cálculo de indicadores de mortalidade e natalidade."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Essa é a definição do art. 6º, § 1º, para a vigilância sanitária. As demais descrevem, nessa ordem, a vigilância epidemiológica, a saúde do trabalhador, a assistência hospitalar e o sistema de informação.",
+   "aula": {
+    "titulo": "Vigilância sanitária",
+    "texto": "A **vigilância sanitária** atua sobre **riscos** ligados ao **meio ambiente**, à **produção e circulação de bens** e à **prestação de serviços** de interesse da saúde: **elimina, diminui ou previne** riscos.",
+    "exemplos": [
+     "Inspeção em restaurante e hospital.",
+     "Fiscalização de medicamentos, cosméticos e alimentos."
+    ],
+    "macete": "Sanitária: vigia bens, serviços e ambiente.",
+    "atencao": "Não confunda com a vigilância epidemiológica, ligada às doenças."
+   },
+   "dica": "Pense em fiscalizar produtos e serviços para reduzir riscos.",
+   "dicaBolso": "Vigilância sanitária: riscos de produtos e serviços.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 6º, § 1º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Nos termos da Lei nº 8.080/1990, a vigilância epidemiológica compreende:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o conjunto de ações destinadas a inspecionar estabelecimentos e a controlar a qualidade de medicamentos, alimentos e demais produtos de consumo."
+    },
+    {
+     "letra": "B",
+     "texto": "o conjunto de atividades que garante a assistência terapêutica integral, inclusive a farmacêutica, aos usuários do sistema em todos os níveis."
+    },
+    {
+     "letra": "C",
+     "texto": "o conjunto de ações que permitem conhecer, detectar ou prevenir mudanças nos fatores que determinam a saúde, para controlar doenças e agravos."
+    },
+    {
+     "letra": "D",
+     "texto": "o conjunto de medidas de regulação dos planos privados de assistência, do ressarcimento ao SUS e da cobertura mínima obrigatória."
+    },
+    {
+     "letra": "E",
+     "texto": "o conjunto de ações de fiscalização das condições de trabalho nas empresas privadas e públicas, com aplicação de multas e interdições."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 6º, § 2º, descreve a vigilância epidemiológica como conhecimento, detecção e prevenção de mudanças nos fatores que determinam a saúde, para adotar medidas de prevenção e controle de doenças e agravos. As demais alternativas tratam de outros campos.",
+   "aula": {
+    "titulo": "Vigilância epidemiológica",
+    "texto": "A **vigilância epidemiológica** acompanha os **fatores determinantes e condicionantes** da saúde para **recomendar e adotar medidas de prevenção e controle** de doenças e agravos.",
+    "exemplos": [
+     "Investigar um surto de sarampo e bloquear vacinalmente.",
+     "Monitorar casos de dengue por bairro."
+    ],
+    "macete": "Epidemiológica: acompanha doenças para controlá-las.",
+    "atencao": "Notificação, investigação e bloqueio são típicos da epidemiológica."
+   },
+   "dica": "Pense em doenças, casos e surtos.",
+   "dicaBolso": "Epidemiológica: detectar e controlar doenças.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 6º, § 2º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 8.080/1990, a saúde do trabalhador é definida como o conjunto de atividades destinado, por meio das ações de vigilância epidemiológica e sanitária, à promoção e proteção da saúde dos trabalhadores e também à:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "recuperação e reabilitação dos trabalhadores submetidos a riscos e agravos das condições de trabalho."
+    },
+    {
+     "letra": "B",
+     "texto": "definição do valor dos benefícios previdenciários pagos nos casos de incapacidade permanente."
+    },
+    {
+     "letra": "C",
+     "texto": "fiscalização das normas trabalhistas relacionadas à jornada, ao salário e ao registro em carteira."
+    },
+    {
+     "letra": "D",
+     "texto": "regulação das relações coletivas de trabalho entre sindicatos, empresas e entidades patronais."
+    },
+    {
+     "letra": "E",
+     "texto": "concessão de seguro-desemprego aos trabalhadores dispensados sem justa causa pelos empregadores."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 6º, § 3º, inclui a recuperação e a reabilitação dos trabalhadores expostos a riscos e agravos decorrentes das condições de trabalho. Benefícios, jornada e seguro-desemprego pertencem a outras áreas.",
+   "aula": {
+    "titulo": "Saúde do trabalhador",
+    "texto": "A **saúde do trabalhador** reúne ações de **vigilância epidemiológica e sanitária** voltadas a **promover e proteger** a saúde dos trabalhadores e a **recuperar e reabilitar** os expostos a riscos e agravos do trabalho. Inclui **assistência** ao acidentado e **informação** ao trabalhador.",
+    "exemplos": [
+     "Investigar doenças ocupacionais em fábrica.",
+     "Notificar acidentes de trabalho no sistema de vigilância."
+    ],
+    "macete": "Trabalhador: promover, proteger, recuperar e reabilitar.",
+    "atencao": "O foco é a saúde, não a relação trabalhista."
+   },
+   "dica": "Pense em doença do trabalho e reabilitação.",
+   "dicaBolso": "Saúde do trabalhador: proteger e reabilitar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 6º, § 3º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Entre os princípios do Sistema Único de Saúde previstos na Lei nº 8.080/1990, a universalidade de acesso significa:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "limitar o atendimento às pessoas inscritas em programas sociais do governo federal."
+    },
+    {
+     "letra": "B",
+     "texto": "conceder acesso apenas ao nível ambulatorial aos usuários que não possuem plano privado."
+    },
+    {
+     "letra": "C",
+     "texto": "restringir o acesso aos que comprovarem residência fixa no município da unidade de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "atender com prioridade os que tiverem contribuído para a previdência social por mais tempo."
+    },
+    {
+     "letra": "E",
+     "texto": "garantir a toda a população o acesso aos serviços de saúde em todos os níveis de assistência."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 7º, I, define a universalidade de acesso aos serviços de saúde em todos os níveis de assistência. Não é possível condicionar o atendimento a inscrição social, comprovação de residência ou contribuição.",
+   "aula": {
+    "titulo": "Princípio da universalidade",
+    "texto": "**Universalidade** é o acesso de **todas as pessoas** aos serviços de saúde, **em todos os níveis de assistência**, sem exigência de contribuição, vínculo ou renda.",
+    "exemplos": [
+     "Turista estrangeiro atendido em urgência.",
+     "Cidadão sem documentos atendido na UBS."
+    ],
+    "macete": "Universal: todos, em todos os níveis.",
+    "atencao": "A universalidade não é restringida por contribuição ou residência."
+   },
+   "dica": "Quem pode usar o SUS? Pense em \"todos\".",
+   "dicaBolso": "Universalidade: todos têm direito.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 7º, I.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a Lei nº 8.080/1990, a integralidade de assistência é entendida como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a garantia de que todas as pessoas receberão exatamente os mesmos serviços, independentemente de suas necessidades, condições sociais ou local de residência."
+    },
+    {
+     "letra": "B",
+     "texto": "o conjunto articulado e contínuo de ações preventivas e curativas, individuais e coletivas, em todos os níveis de complexidade."
+    },
+    {
+     "letra": "C",
+     "texto": "a obrigatoriedade de que toda a assistência seja prestada em hospitais de alta complexidade, com leitos de internação, UTI e equipe especializada de plantão."
+    },
+    {
+     "letra": "D",
+     "texto": "a prioridade de atendimento aos casos curativos e a restrição das ações preventivas à atenção básica municipal."
+    },
+    {
+     "letra": "E",
+     "texto": "o repasse automático de recursos federais aos municípios de acordo com o número de habitantes e a renda."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 7º, II, define a integralidade como conjunto articulado e contínuo de ações preventivas e curativas, individuais e coletivas, em todos os níveis de complexidade. Não significa uniformidade nem concentração em hospital.",
+   "aula": {
+    "titulo": "Princípio da integralidade",
+    "texto": "**Integralidade** é a assistência **articulada e contínua**, que combina **prevenção e cura**, ações **individuais e coletivas**, em **todos os níveis de complexidade**, conforme cada caso.",
+    "exemplos": [
+     "Acompanhar o paciente da UBS ao hospital e à reabilitação.",
+     "Combinar vacinação, consulta e internação, quando necessário."
+    ],
+    "macete": "Integral: prevenção + cura, individual + coletivo, todos os níveis.",
+    "atencao": "Não confundir com igualdade (sem preconceito) nem com equidade."
+   },
+   "dica": "Pense em um cuidado completo e contínuo.",
+   "dicaBolso": "Integralidade: cuidado completo e contínuo.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 7º, II.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 8.080/1990, o princípio da igualdade da assistência à saúde significa:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "assistência oferecida somente às pessoas sem plano de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "assistência escalonada por faixa de renda declarada."
+    },
+    {
+     "letra": "C",
+     "texto": "assistência com prioridade para quem pagou contribuição social."
+    },
+    {
+     "letra": "D",
+     "texto": "assistência sem preconceitos ou privilégios de qualquer espécie."
+    },
+    {
+     "letra": "E",
+     "texto": "assistência com tratamento privilegiado aos de maior escolaridade."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 7º, IV, estabelece a igualdade da assistência à saúde, sem preconceitos ou privilégios de qualquer espécie. Restringir por plano, renda, contribuição ou escolaridade cria justamente os privilégios que a lei proíbe.",
+   "aula": {
+    "titulo": "Igualdade na assistência",
+    "texto": "**Igualdade** na assistência significa atendimento **sem preconceitos nem privilégios**. A doutrina costuma associá-la à **equidade**, que trata desiguais conforme suas necessidades.",
+    "exemplos": [
+     "Criança e idoso atendidos conforme a necessidade de cada um.",
+     "Nenhuma pessoa recusada por origem ou classe social."
+    ],
+    "macete": "Igualdade: sem preconceito nem privilégio.",
+    "atencao": "Igual não é uniforme: a necessidade orienta o atendimento."
+   },
+   "dica": "A palavra-chave é ausência de privilégios.",
+   "dicaBolso": "Igualdade: sem preconceito ou privilégio.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 7º, IV.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Nos termos da Lei nº 8.080/1990, a direção do Sistema Único de Saúde é única em cada esfera de governo, sendo exercida no âmbito dos Municípios:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pelo Ministério da Saúde, por meio de delegação anual."
+    },
+    {
+     "letra": "B",
+     "texto": "pela respectiva Secretaria de Saúde ou órgão equivalente."
+    },
+    {
+     "letra": "C",
+     "texto": "pela Secretaria Estadual de Saúde, em caráter exclusivo."
+    },
+    {
+     "letra": "D",
+     "texto": "pelo Conselho Municipal de Saúde, em caráter deliberativo e executivo."
+    },
+    {
+     "letra": "E",
+     "texto": "pela Câmara de Vereadores, por intermédio de comissão permanente."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 9º, III, atribui a direção municipal do SUS à respectiva Secretaria de Saúde ou órgão equivalente. O Conselho tem papel deliberativo e de controle, e o Ministério e as Secretarias Estaduais dirigem as esferas federal e estadual.",
+   "aula": {
+    "titulo": "Direção única do SUS",
+    "texto": "A direção é **única em cada esfera**: na **União**, o **Ministério da Saúde**; nos **Estados e no Distrito Federal**, a **Secretaria de Saúde** ou órgão equivalente; nos **Municípios**, a **Secretaria Municipal de Saúde** ou equivalente.",
+    "exemplos": [
+     "O Secretário Municipal de Saúde gere o fundo municipal.",
+     "O Ministério da Saúde dirige o SUS no âmbito nacional."
+    ],
+    "macete": "Cada esfera tem o seu comando: União, Estado, Município.",
+    "atencao": "O conselho controla; quem dirige é o gestor."
+   },
+   "dica": "Pense em quem comanda a saúde na prefeitura.",
+   "dicaBolso": "Município: Secretaria Municipal de Saúde.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 9º, III.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Lei nº 8.080/1990 estabelece que as ações e serviços de saúde, executados pelo SUS, seja diretamente ou mediante participação complementar da iniciativa privada, serão organizados de forma:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "concentrada e unificada em um único nível de complexidade."
+    },
+    {
+     "letra": "B",
+     "texto": "privada e competitiva em níveis de complexidade decrescente."
+    },
+    {
+     "letra": "C",
+     "texto": "autônoma e isolada em cada unidade de saúde do município."
+    },
+    {
+     "letra": "D",
+     "texto": "regionalizada e hierarquizada em níveis de complexidade crescente."
+    },
+    {
+     "letra": "E",
+     "texto": "sequencial e gradual, a depender da renda do usuário."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 8º determina a organização regionalizada e hierarquizada em níveis de complexidade crescente. As alternativas contradizem a ideia de rede articulada.",
+   "aula": {
+    "titulo": "Rede regionalizada e hierarquizada",
+    "texto": "**Regionalização** distribui serviços por regiões; **hierarquização** organiza os níveis de **atenção primária, secundária e terciária**, com **complexidade crescente**. A **referência e a contrarreferência** garantem a continuidade do cuidado.",
+    "exemplos": [
+     "A UBS encaminha ao ambulatório de especialidades.",
+     "O hospital regional recebe casos de maior gravidade."
+    ],
+    "macete": "Rede em níveis: do simples ao complexo, por região.",
+    "atencao": "O usuário não precisa de renda para circular na rede."
+   },
+   "dica": "Pense em níveis que sobem de complexidade.",
+   "dicaBolso": "SUS: rede regionalizada e hierarquizada.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 8º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 8.080/1990, compete à direção municipal do SUS:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "planejar, organizar, controlar e avaliar as ações e serviços de saúde, gerindo e executando os serviços públicos."
+    },
+    {
+     "letra": "B",
+     "texto": "formular a política nacional de saúde e coordenar a vigilância sanitária de portos e aeroportos do país."
+    },
+    {
+     "letra": "C",
+     "texto": "prestar apoio técnico e financeiro aos Municípios e executar supletivamente ações e serviços de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "estabelecer as normas gerais do SUS para todo o território e definir regiões de saúde interestaduais."
+    },
+    {
+     "letra": "E",
+     "texto": "coordenar e executar a rede nacional de laboratórios de saúde pública e o controle sanitário de fronteiras."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 18 atribui ao município planejar, organizar, controlar e avaliar as ações e serviços de saúde e gerir e executar os serviços públicos de saúde. As outras alternativas descrevem competências federais ou estaduais.",
+   "aula": {
+    "titulo": "Competências municipais",
+    "texto": "No **município**, a direção **planeja, organiza, controla e avalia** as ações e serviços, **gere e executa** os serviços públicos e participa do planejamento regional. Também executa a **vigilância epidemiológica e sanitária**, a **alimentação e nutrição** e a **saúde do trabalhador**.",
+    "exemplos": [
+     "A prefeitura administra a UBS e as equipes de saúde da família.",
+     "O município executa a vigilância sanitária local."
+    ],
+    "macete": "Município: executa e gere os serviços, perto da população.",
+    "atencao": "Normatizar nacionalmente e apoiar municípios são tarefas de outras esferas."
+   },
+   "dica": "Pense na esfera que executa o serviço na ponta.",
+   "dicaBolso": "Município: gere e executa serviços de saúde.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 18.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Entre as competências da direção estadual do Sistema Único de Saúde, previstas na Lei nº 8.080/1990, está:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "executar diretamente todos os serviços de atenção primária à saúde existentes no território do Estado."
+    },
+    {
+     "letra": "B",
+     "texto": "definir, em caráter exclusivo, a política de saúde de todos os Municípios do território estadual."
+    },
+    {
+     "letra": "C",
+     "texto": "substituir o município na gestão da rede básica em qualquer circunstância e sem anuência prévia."
+    },
+    {
+     "letra": "D",
+     "texto": "controlar o repasse de recursos do Fundo Nacional de Saúde aos Municípios, em nome da União."
+    },
+    {
+     "letra": "E",
+     "texto": "promover a descentralização dos serviços e ações de saúde para os Municípios e prestar-lhes apoio técnico e financeiro."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 17 atribui à direção estadual promover a descentralização, acompanhar, controlar e avaliar as redes e prestar apoio técnico e financeiro aos Municípios, além de executar ações supletivamente. A execução da atenção primária é, em regra, municipal.",
+   "aula": {
+    "titulo": "Competências estaduais",
+    "texto": "A direção **estadual** **promove a descentralização** aos municípios, **coordena** redes e **presta apoio técnico e financeiro**. Só executa ações e serviços de forma **supletiva**, quando necessário.",
+    "exemplos": [
+     "A SES apoia municípios pequenos na implantação de serviços.",
+     "A SES coordena a rede estadual de urgência."
+    ],
+    "macete": "Estado apoia, coordena e executa só em última instância.",
+    "atencao": "Execução direta é, em regra, do município; o Estado atua em caráter supletivo."
+   },
+   "dica": "O Estado é parceiro do município, não seu substituto.",
+   "dicaBolso": "Estado: descentraliza, apoia e coordena.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 17.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Segundo a Lei nº 8.080/1990, entre as competências da direção nacional do Sistema Único de Saúde está:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "gerir e executar diretamente os serviços de atenção primária em todos os municípios do país, sem pactuação."
+    },
+    {
+     "letra": "B",
+     "texto": "executar rotineiramente a vigilância sanitária das farmácias, dos restaurantes, dos mercados e dos açougues de cada município."
+    },
+    {
+     "letra": "C",
+     "texto": "formular, avaliar e apoiar políticas de alimentação e nutrição e definir e coordenar a vigilância epidemiológica."
+    },
+    {
+     "letra": "D",
+     "texto": "prestar atendimento direto à população em unidades básicas localizadas nos bairros de todas as capitais."
+    },
+    {
+     "letra": "E",
+     "texto": "definir as escalas de plantão e as jornadas dos profissionais de saúde contratados pelos Municípios."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 16 atribui à direção nacional formular, avaliar e apoiar políticas como a de alimentação e nutrição (inciso I) e definir e coordenar sistemas como os de vigilância epidemiológica e sanitária (inciso III). A execução direta da atenção básica cabe ao Município.",
+   "aula": {
+    "titulo": "Competências da União",
+    "texto": "A direção **nacional** (Ministério da Saúde) **formula e avalia políticas**, **normatiza**, **coordena** sistemas nacionais (como **vigilância** e **laboratórios de saúde pública**), **participa** do financiamento e **presta cooperação técnica e financeira** a Estados e Municípios.",
+    "exemplos": [
+     "O MS define diretrizes nacionais de vigilância.",
+     "O MS cofinancia a atenção primária dos municípios."
+    ],
+    "macete": "União: formula, coordena e financia; não executa na ponta.",
+    "atencao": "Na União o papel é de coordenação nacional, não de execução local."
+   },
+   "dica": "Pense em política e coordenação para todo o país.",
+   "dicaBolso": "União: política e coordenação nacional.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 16.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Nos termos da Lei nº 8.080/1990, quando as disponibilidades do SUS forem insuficientes para garantir a cobertura assistencial à população de uma área, o SUS poderá:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "suspender temporariamente o atendimento nas áreas descobertas, até que a rede pública seja ampliada pelo gestor, sem recorrer a terceiros."
+    },
+    {
+     "letra": "B",
+     "texto": "transferir definitivamente a gestão dos serviços públicos de saúde para entidades privadas lucrativas."
+    },
+    {
+     "letra": "C",
+     "texto": "recorrer aos serviços ofertados pela iniciativa privada, com preferência para as entidades filantrópicas e sem fins lucrativos."
+    },
+    {
+     "letra": "D",
+     "texto": "cobrar o valor dos serviços prestados dos usuários que tenham condições financeiras de pagar por eles, de forma proporcional à renda."
+    },
+    {
+     "letra": "E",
+     "texto": "limitar a assistência às pessoas com doenças consideradas graves, até a recomposição da rede."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 24 permite ao SUS recorrer à iniciativa privada quando as disponibilidades forem insuficientes, e o art. 25 prevê a preferência das entidades filantrópicas e sem fins lucrativos. Cobrança ao usuário e suspensão do atendimento contrariam a universalidade.",
+   "aula": {
+    "titulo": "Participação complementar na Lei 8.080",
+    "texto": "Se a rede pública não cobre a necessidade, o SUS pode **contratar serviços privados de forma complementar** (art. 24), com **preferência às filantrópicas** (art. 25). A participação segue **contrato ou convênio**, e **a gratuidade ao usuário se mantém**.",
+    "exemplos": [
+     "Município contrata UTI privada na falta de leitos públicos.",
+     "Santa Casa atende pelo SUS por convênio."
+    ],
+    "macete": "Faltou rede pública? O SUS complementa com o privado, sem cobrar do usuário.",
+    "atencao": "Complementar não é substituir: o gestor público continua dirigindo."
+   },
+   "dica": "Pense em uma solução que mantém a gratuidade ao usuário.",
+   "dicaBolso": "Faltou rede: complementar com o privado.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, arts. 24 e 25.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Nos termos da Lei nº 8.080/1990, os serviços de saúde do SUS, da rede própria ou conveniada, ficam obrigados a permitir à parturiente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a presença de um acompanhante de sua indicação no trabalho de parto, no parto e no pós-parto imediato."
+    },
+    {
+     "letra": "B",
+     "texto": "a presença de dois acompanhantes, desde que sejam familiares diretos e maiores de idade."
+    },
+    {
+     "letra": "C",
+     "texto": "a presença de acompanhante apenas no pré-parto, nunca durante o parto nem no pós-parto."
+    },
+    {
+     "letra": "D",
+     "texto": "a presença de acompanhante somente nos partos realizados em hospitais privados conveniados."
+    },
+    {
+     "letra": "E",
+     "texto": "a presença de acompanhante apenas mediante autorização da equipe médica responsável pelo parto."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 19-J (Lei nº 11.108/2005) assegura um acompanhante, indicado pela parturiente, durante todo o período de trabalho de parto, parto e pós-parto imediato. Não é necessária autorização da equipe, e a regra vale para o SUS e a rede conveniada.",
+   "aula": {
+    "titulo": "Acompanhante no parto",
+    "texto": "O art. 19-J garante **um acompanhante** **indicado pela parturiente** durante **trabalho de parto, parto e pós-parto imediato**, na rede **própria ou conveniada** do SUS.",
+    "exemplos": [
+     "A gestante escolhe o companheiro, a mãe ou uma amiga.",
+     "O hospital conveniado também deve cumprir a regra."
+    ],
+    "macete": "Um acompanhante, escolhido por ela, do início ao pós-parto imediato.",
+    "atencao": "A escolha é da parturiente, e não da equipe."
+   },
+   "dica": "Quantos acompanhantes a lei garante? E quem escolhe?",
+   "dicaBolso": "Parto: acompanhante de escolha da mulher.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 19-J.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 8.080/1990, a incorporação, a exclusão ou a alteração, pelo SUS, de novos medicamentos, produtos e procedimentos, bem como a constituição ou a alteração de protocolo clínico ou de diretriz terapêutica, são atribuições:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "das Secretarias Estaduais de Saúde, assessoradas pelo Conselho Nacional de Secretários de Saúde, pela Anvisa e pelo Conselho Federal de Medicina."
+    },
+    {
+     "letra": "B",
+     "texto": "dos Conselhos Municipais de Saúde, assessorados pelas Conferências de Saúde."
+    },
+    {
+     "letra": "C",
+     "texto": "das Secretarias Municipais de Saúde, assessoradas pelos Conselhos Regionais."
+    },
+    {
+     "letra": "D",
+     "texto": "da Agência Nacional de Vigilância Sanitária, assessorada pela Comissão Intergestores Tripartite."
+    },
+    {
+     "letra": "E",
+     "texto": "do Ministério da Saúde, assessorado pela Comissão Nacional de Incorporação de Tecnologias no SUS (Conitec)."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 19-Q, incluído pela Lei nº 12.401/2011, atribui ao Ministério da Saúde, assessorado pela Conitec, a incorporação, exclusão ou alteração de tecnologias e de protocolos clínicos e diretrizes terapêuticas. Registro de medicamento é da Anvisa, mas a incorporação ao SUS é outra decisão.",
+   "aula": {
+    "titulo": "Conitec e incorporação de tecnologias",
+    "texto": "A **Conitec** assessora o **Ministério da Saúde** na **incorporação, exclusão ou alteração** de medicamentos, produtos e procedimentos e na elaboração de **protocolos clínicos e diretrizes terapêuticas (PCDT)**. A análise considera **evidências** de eficácia, segurança e **custo-efetividade**.",
+    "exemplos": [
+     "Um novo medicamento é avaliado pela Conitec antes de entrar no SUS.",
+     "Os PCDT são atualizados com base nas evidências."
+    ],
+    "macete": "Conitec assessora o Ministério sobre o que entra no SUS.",
+    "atencao": "Registro na Anvisa não significa incorporação ao SUS."
+   },
+   "dica": "Pense em quem decide o que o sistema oferece em nível nacional.",
+   "dicaBolso": "Conitec: o que entra e o que sai do SUS.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 19-Q.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Nos termos da Lei nº 8.142/1990, a Conferência de Saúde reunir-se-á:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "anualmente, com os gestores do SUS e dos prestadores, para deliberar sobre os recursos financeiros e o orçamento da saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "a cada quatro anos, com representantes dos vários segmentos sociais, para avaliar a saúde e propor diretrizes da política."
+    },
+    {
+     "letra": "C",
+     "texto": "a cada dois anos, com representantes do governo, para aprovar o orçamento da saúde do ente federado."
+    },
+    {
+     "letra": "D",
+     "texto": "a cada seis anos, com especialistas e pesquisadores, para definir os protocolos clínicos e as diretrizes terapêuticas nacionais do SUS."
+    },
+    {
+     "letra": "E",
+     "texto": "mensalmente, com os usuários e os trabalhadores, para julgar as contas apresentadas pelo gestor."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 1º, § 1º, estabelece que a Conferência reúne-se a cada quatro anos com representação dos vários segmentos sociais, para avaliar a situação de saúde e propor diretrizes. A periodicidade e a finalidade das demais alternativas estão incorretas.",
+   "aula": {
+    "titulo": "Conferências de Saúde",
+    "texto": "A **Conferência de Saúde** acontece a cada **quatro anos**, com **vários segmentos sociais**, para **avaliar a situação de saúde** e **propor diretrizes** da política. É **instância colegiada** do controle social, convocada pelo Poder Executivo ou, extraordinariamente, pela própria Conferência ou pelo Conselho de Saúde.",
+    "exemplos": [
+     "A 8ª Conferência Nacional de Saúde (1986) embasou o SUS.",
+     "Conferência municipal debate prioridades locais."
+    ],
+    "macete": "Conferência: de quatro em quatro anos, propõe diretrizes.",
+    "atencao": "O Conselho é permanente; a Conferência é periódica."
+   },
+   "dica": "Pense na periodicidade com que a sociedade revê o rumo da política de saúde.",
+   "dicaBolso": "Conferência de Saúde: a cada 4 anos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.142/1990, art. 1º, § 1º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 8.142/1990, o Conselho de Saúde é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "órgão temporário e consultivo, que se reúne apenas durante as conferências de saúde e não tem poder de decisão."
+    },
+    {
+     "letra": "B",
+     "texto": "órgão da administração direta que executa os serviços de saúde do município e contrata os profissionais."
+    },
+    {
+     "letra": "C",
+     "texto": "órgão de caráter fiscal, que julga recursos contra decisões da vigilância sanitária e aplica penalidades."
+    },
+    {
+     "letra": "D",
+     "texto": "órgão colegiado, permanente e deliberativo, que atua na formulação de estratégias e no controle da execução da política."
+    },
+    {
+     "letra": "E",
+     "texto": "órgão de natureza privada, que representa os prestadores de serviço de saúde perante o governo federal."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 1º, § 2º, define o Conselho de Saúde como órgão colegiado, permanente e deliberativo, composto por representantes do governo, prestadores, profissionais e usuários, atuando na formulação de estratégias e no controle da execução da política, inclusive nos aspectos econômicos e financeiros.",
+   "aula": {
+    "titulo": "Conselhos de Saúde",
+    "texto": "O **Conselho de Saúde** é **colegiado, permanente e deliberativo**, com representantes do **governo**, **prestadores de serviço**, **profissionais de saúde** e **usuários**. Atua na **formulação de estratégias** e no **controle da execução** da política, inclusive nos **aspectos econômicos e financeiros**. As decisões são **homologadas** pelo chefe do Poder.",
+    "exemplos": [
+     "O conselho municipal aprova o plano municipal de saúde.",
+     "O conselho fiscaliza o uso do fundo de saúde."
+    ],
+    "macete": "Conselho: permanente, deliberativo, controla a política de saúde.",
+    "atencao": "Deliberativo não é executivo: o conselho decide diretrizes e fiscaliza."
+   },
+   "dica": "Observe a duração do órgão e o seu poder de decisão.",
+   "dicaBolso": "Conselho: permanente e deliberativo.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.142/1990, art. 1º, §§ 2º e 4º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Nos termos da Lei nº 8.142/1990, a representação dos usuários nos Conselhos de Saúde e nas Conferências será:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "de um quarto do total de membros, no máximo."
+    },
+    {
+     "letra": "B",
+     "texto": "paritária em relação ao conjunto dos demais segmentos."
+    },
+    {
+     "letra": "C",
+     "texto": "de um terço do total, reservada aos gestores."
+    },
+    {
+     "letra": "D",
+     "texto": "facultativa, a critério do chefe do Poder Executivo."
+    },
+    {
+     "letra": "E",
+     "texto": "fixada pelo Conselho Federal de cada profissão regulamentada."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 1º, § 4º, estabelece a paridade da representação dos usuários em relação ao conjunto dos demais segmentos. Assim, os usuários têm metade das vagas, e as demais categorias dividem a outra metade.",
+   "aula": {
+    "titulo": "Paridade dos usuários",
+    "texto": "Os **usuários** têm **representação paritária**: **50%** das vagas, enquanto governo, prestadores e profissionais dividem os outros 50%. A regra reforça o **controle social** sobre a política de saúde.",
+    "exemplos": [
+     "Num conselho de 20 membros, 10 são usuários.",
+     "Trabalhadores e gestores, juntos, ocupam a outra metade."
+    ],
+    "macete": "Usuários: metade das cadeiras.",
+    "atencao": "Paritária significa em relação a todos os demais, juntos."
+   },
+   "dica": "Pense em equilíbrio entre os segmentos representados.",
+   "dicaBolso": "Usuários: 50% do conselho.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.142/1990, art. 1º, § 4º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 8.142/1990, para receberem os recursos do Fundo Nacional de Saúde, os Municípios, os Estados e o Distrito Federal devem contar com:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Conselho Fiscal, plano de carreira exclusivo, relatórios semestrais de produtividade e auditoria externa anual."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas Fundo de Saúde e Conselho de Saúde com representação exclusiva dos gestores e prestadores."
+    },
+    {
+     "letra": "C",
+     "texto": "hospital próprio, laboratório de saúde pública, serviço de pronto atendimento e ouvidoria permanente."
+    },
+    {
+     "letra": "D",
+     "texto": "Fundo de Saúde, Conselho de Saúde paritário, plano de saúde, relatórios de gestão e contrapartida de recursos no orçamento."
+    },
+    {
+     "letra": "E",
+     "texto": "plano diretor urbano, lei orgânica específica, consórcio intermunicipal e câmara técnica regional."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 4º exige Fundo de Saúde, Conselho de Saúde paritário, plano de saúde, relatórios de gestão, contrapartida de recursos no orçamento e comissão para elaboração do plano de carreira, cargos e salários. As demais alternativas trazem requisitos inexistentes.",
+   "aula": {
+    "titulo": "Requisitos para transferência de recursos",
+    "texto": "Para receber **repasses**, o ente deve ter **Fundo de Saúde**, **Conselho paritário**, **plano de saúde**, **relatórios de gestão**, **contrapartida orçamentária** e **comissão de elaboração do PCCS**. A transferência é **regular e automática**, de **fundo a fundo**.",
+    "exemplos": [
+     "Município sem Conselho de Saúde não recebe o repasse.",
+     "O relatório de gestão demonstra a aplicação dos recursos."
+    ],
+    "macete": "Sem fundo, conselho, plano e relatório, sem repasse.",
+    "atencao": "Cuidado com a composição do conselho: precisa ser paritária."
+   },
+   "dica": "Pense nos instrumentos de gestão e controle exigidos.",
+   "dicaBolso": "Repasse exige fundo, conselho, plano e relatório.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.142/1990, art. 4º.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Segundo o Decreto nº 7.508/2011, a Região de Saúde é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o espaço geográfico contínuo de Municípios limítrofes, delimitado por identidades culturais, econômicas e sociais e por redes compartilhadas."
+    },
+    {
+     "letra": "B",
+     "texto": "o conjunto de unidades de saúde de um único município, agrupado por bairros, distritos sanitários e áreas de cobertura das equipes de saúde da família."
+    },
+    {
+     "letra": "C",
+     "texto": "a área de abrangência exclusiva de um hospital de referência, definida pelo gestor com base no número de leitos disponíveis e na demanda."
+    },
+    {
+     "letra": "D",
+     "texto": "a divisão administrativa do território federal para fins de arrecadação de tributos e de repasse constitucional aos entes."
+    },
+    {
+     "letra": "E",
+     "texto": "a delimitação das áreas de atuação de cada conselho profissional da saúde, definida pelos respectivos conselhos federais."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 2º, I, define a Região de Saúde como espaço geográfico contínuo de Municípios limítrofes, com identidades e infraestrutura compartilhadas, para integrar organização, planejamento e execução de ações e serviços. Não se limita a um município nem a um hospital.",
+   "aula": {
+    "titulo": "Regiões de Saúde",
+    "texto": "A **Região de Saúde** reúne **Municípios limítrofes** num **espaço geográfico contínuo**, com **identidades culturais, econômicas e sociais** e **redes de comunicação e transportes** em comum. Serve para **integrar** a organização, o planejamento e a execução das ações.",
+    "exemplos": [
+     "Municípios vizinhos compartilham um hospital regional.",
+     "A região organiza a oferta de serviços de média complexidade."
+    ],
+    "macete": "Região de Saúde: vizinhos que se organizam juntos.",
+    "atencao": "Não é um conjunto de bairros do mesmo município."
+   },
+   "dica": "Pense em municípios vizinhos integrados.",
+   "dicaBolso": "Região de Saúde: municípios limítrofes integrados.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto nº 7.508/2011, art. 2º, I.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Decreto nº 7.508/2011, para ser instituída, a Região de Saúde deve conter, no mínimo, ações e serviços de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "atenção primária; transplantes; medicina nuclear; cirurgia robótica; telemedicina e pesquisa clínica."
+    },
+    {
+     "letra": "B",
+     "texto": "atenção primária; saúde suplementar; seguro-desemprego; assistência social; previdência e habitação."
+    },
+    {
+     "letra": "C",
+     "texto": "urgência e emergência; ensino superior; pesquisa clínica; farmácia popular; saneamento rural e transporte."
+    },
+    {
+     "letra": "D",
+     "texto": "vigilância sanitária; ouvidoria; auditoria; perícia médica; ressarcimento ao SUS e regulação de planos."
+    },
+    {
+     "letra": "E",
+     "texto": "atenção primária; urgência e emergência; atenção psicossocial; atenção ambulatorial e hospitalar; e vigilância em saúde."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 5º lista cinco conjuntos de ações e serviços mínimos: atenção primária, urgência e emergência, atenção psicossocial, atenção ambulatorial especializada e hospitalar e vigilância em saúde. As demais alternativas misturam itens que não constam do dispositivo.",
+   "aula": {
+    "titulo": "Serviços mínimos da Região de Saúde",
+    "texto": "A Região de Saúde precisa ter pelo menos **atenção primária**, **urgência e emergência**, **atenção psicossocial**, **atenção ambulatorial especializada e hospitalar** e **vigilância em saúde**. É o **conjunto mínimo** que permite a integralidade na região.",
+    "exemplos": [
+     "Região sem serviço de urgência não cumpre o mínimo.",
+     "A atenção psicossocial é item obrigatório."
+    ],
+    "macete": "Cinco pilares: primária, urgência, psicossocial, especializada e vigilância.",
+    "atencao": "Psicossocial e vigilância costumam ser esquecidos."
+   },
+   "dica": "Lembre-se do que o usuário precisa do primeiro atendimento até o hospital.",
+   "dicaBolso": "Região de Saúde: cinco serviços mínimos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto nº 7.508/2011, art. 5º.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "De acordo com o Decreto nº 7.508/2011, são portas de entrada às ações e aos serviços de saúde nas Redes de Atenção à Saúde os serviços de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "atenção hospitalar de alta complexidade; transplantes; diagnóstico por imagem; ouvidoria e auditoria."
+    },
+    {
+     "letra": "B",
+     "texto": "atenção ambulatorial especializada; reabilitação; cirurgia eletiva; hemodiálise e oncologia."
+    },
+    {
+     "letra": "C",
+     "texto": "atenção primária; urgência e emergência; atenção psicossocial; e serviços especiais de acesso aberto."
+    },
+    {
+     "letra": "D",
+     "texto": "vigilância sanitária; auditoria; controle e avaliação; regulação de leitos e de consultas."
+    },
+    {
+     "letra": "E",
+     "texto": "assistência farmacêutica; órteses e próteses; transporte sanitário; vigilância ambiental e ouvidoria."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 9º relaciona as portas de entrada: atenção primária, urgência e emergência, atenção psicossocial e serviços especiais de acesso aberto. Os demais serviços exigem encaminhamento ou regulação.",
+   "aula": {
+    "titulo": "Portas de entrada do SUS",
+    "texto": "**Portas de entrada** são os serviços de **atendimento inicial** do usuário: **atenção primária**, **urgência e emergência**, **atenção psicossocial** e **serviços especiais de acesso aberto**. Dali o usuário é **referenciado** a outros pontos da rede.",
+    "exemplos": [
+     "A UBS e a UPA são portas de entrada.",
+     "O CAPS atende diretamente sem encaminhamento."
+    ],
+    "macete": "Quatro portas: primária, urgência, psicossocial e acesso aberto.",
+    "atencao": "Hospital de alta complexidade não é porta de entrada, salvo urgência."
+   },
+   "dica": "Pense nos serviços que recebem o usuário sem encaminhamento prévio.",
+   "dicaBolso": "Portas de entrada: UBS, UPA, CAPS e acesso aberto.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto nº 7.508/2011, art. 9º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Decreto nº 7.508/2011, o acesso universal e igualitário às ações e aos serviços de saúde será ordenado pela:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "atenção hospitalar, e deve ser fundado na renda do usuário e na cobertura por plano privado de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "atenção especializada, e deve ser fundado exclusivamente no critério cronológico, sem avaliar riscos."
+    },
+    {
+     "letra": "C",
+     "texto": "atenção primária, e deve ser fundado na avaliação da gravidade do risco individual e coletivo e no critério cronológico."
+    },
+    {
+     "letra": "D",
+     "texto": "vigilância sanitária, e deve ser fundado na ordem alfabética dos nomes dos usuários cadastrados."
+    },
+    {
+     "letra": "E",
+     "texto": "assistência farmacêutica, e deve ser fundado na disponibilidade de estoque dos medicamentos."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 11 estabelece que a atenção primária ordena o acesso universal e igualitário, com base na avaliação da gravidade do risco individual e coletivo e no critério cronológico, respeitadas as situações de proteção especial prevista em lei.",
+   "aula": {
+    "titulo": "Atenção primária como ordenadora",
+    "texto": "A **atenção primária** ordena o **acesso** ao sistema. A prioridade segue a **gravidade do risco individual e coletivo** e o **critério cronológico**, observadas as **prioridades legais** (idosos, gestantes, pessoas com deficiência).",
+    "exemplos": [
+     "A pessoa passa pela UBS antes de ir ao especialista.",
+     "Caso grave tem prioridade na fila."
+    ],
+    "macete": "Primária ordena; risco e ordem de chegada decidem.",
+    "atencao": "O critério não é renda nem plano de saúde."
+   },
+   "dica": "Pense em quem organiza o fluxo do usuário na rede.",
+   "dicaBolso": "Atenção primária ordena o acesso.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto nº 7.508/2011, art. 11.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Decreto nº 7.508/2011, o Contrato Organizativo da Ação Pública da Saúde (COAP) é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o acordo de colaboração entre entes federativos para organizar e integrar ações e serviços na rede regionalizada, com metas e recursos."
+    },
+    {
+     "letra": "B",
+     "texto": "o contrato de trabalho celebrado entre o município e os profissionais de saúde concursados, com definição de carga horária, salários e regime celetista."
+    },
+    {
+     "letra": "C",
+     "texto": "o convênio firmado entre o Ministério da Saúde e os planos privados de assistência, com definição de preços, coberturas e carências."
+    },
+    {
+     "letra": "D",
+     "texto": "o ajuste firmado entre o usuário e o serviço de saúde sobre o tratamento recomendado e sobre o consentimento informado."
+    },
+    {
+     "letra": "E",
+     "texto": "o instrumento pelo qual os conselhos de saúde aprovam o orçamento do SUS e fiscalizam a aplicação dos recursos."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 2º, II, define o COAP como acordo de colaboração entre entes federativos, com responsabilidades, indicadores e metas de saúde, critérios de avaliação de desempenho, recursos financeiros e controle e fiscalização. Não trata de trabalho, planos ou conselhos.",
+   "aula": {
+    "titulo": "COAP",
+    "texto": "O **COAP** é o **acordo de colaboração entre entes federativos** (União, Estados e Municípios) que **organiza e integra** as ações e serviços na região, definindo **responsabilidades**, **indicadores e metas**, **recursos financeiros** e **avaliação de desempenho**.",
+    "exemplos": [
+     "Municípios de uma região pactuam metas de cobertura.",
+     "Estado e municípios dividem custos de serviço regional."
+    ],
+    "macete": "COAP: contrato entre entes para organizar a rede.",
+    "atencao": "Não é contrato entre usuário e serviço, nem entre público e privado."
+   },
+   "dica": "Pense em quem assina um acordo de colaboração para organizar a rede.",
+   "dicaBolso": "COAP: pacto entre entes federativos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto nº 7.508/2011, art. 2º, II, e arts. 33 a 41.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "De acordo com o Decreto nº 7.508/2011, a Relação Nacional de Ações e Serviços de Saúde (RENASES) compreende:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "somente os medicamentos fornecidos gratuitamente em farmácias públicas e unidades dispensadoras."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas os procedimentos cirúrgicos de alta complexidade realizados em hospitais conveniados."
+    },
+    {
+     "letra": "C",
+     "texto": "a lista de profissionais habilitados a atuar nos serviços do SUS em cada região de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "o conjunto de planos privados que podem ser contratados pelos Municípios para seus servidores."
+    },
+    {
+     "letra": "E",
+     "texto": "todas as ações e serviços que o SUS oferece ao usuário para atender à integralidade da assistência à saúde."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 21 define a RENASES como o conjunto de todas as ações e serviços que o SUS oferece para atender à integralidade da assistência. Os medicamentos constam da RENAME, outra relação.",
+   "aula": {
+    "titulo": "RENASES e RENAME",
+    "texto": "A **RENASES** reúne **ações e serviços** do SUS e a **RENAME** lista os **medicamentos**. Ambas servem à **integralidade**. O Ministério da Saúde as atualiza, com apoio da **Conitec**.",
+    "exemplos": [
+     "A RENASES inclui consultas, exames e cirurgias.",
+     "A RENAME relaciona os medicamentos disponibilizados."
+    ],
+    "macete": "RENASES: serviços; RENAME: remédios.",
+    "atencao": "Não confunda as duas relações: serviços e medicamentos são listas diferentes."
+   },
+   "dica": "Pense em \"ações e serviços\", e não só em remédios.",
+   "dicaBolso": "RENASES: todos os serviços do SUS.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto nº 7.508/2011, art. 21.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Segundo o Decreto nº 7.508/2011, o acesso universal e igualitário à assistência farmacêutica pressupõe, cumulativamente, entre outros requisitos, que o medicamento tenha sido:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "prescrito por qualquer profissional habilitado, inclusive de clínica privada sem convênio com o SUS."
+    },
+    {
+     "letra": "B",
+     "texto": "prescrito por profissional do SUS, no exercício regular de suas funções, conforme a RENAME e os protocolos clínicos."
+    },
+    {
+     "letra": "C",
+     "texto": "adquirido em farmácia particular e depois reembolsado pelo gestor municipal, mediante apresentação de nota fiscal e de receita médica."
+    },
+    {
+     "letra": "D",
+     "texto": "prescrito por profissional da saúde suplementar, com aprovação prévia da operadora do plano."
+    },
+    {
+     "letra": "E",
+     "texto": "indicado pelo próprio usuário e confirmado pelo farmacêutico de uma drogaria, sem exigência de receita."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 28 exige que o usuário esteja assistido pelo SUS, que o medicamento seja prescrito por profissional do SUS, que a prescrição esteja conforme a RENAME e os PCDT (ou relação complementar local) e que a dispensação ocorra em unidade indicada pelo gestor.",
+   "aula": {
+    "titulo": "Requisitos da assistência farmacêutica",
+    "texto": "Para o fornecimento no SUS é preciso: **usuário assistido pelo SUS**, **prescrição por profissional do SUS**, **conformidade com a RENAME e os PCDT** (ou lista complementar) e **dispensação em unidade indicada** pelo gestor.",
+    "exemplos": [
+     "Receita de médico da UBS, com item da RENAME, atende ao requisito.",
+     "Receita de clínica particular não basta, por si só."
+    ],
+    "macete": "Remédio no SUS: prescrito no SUS, na lista e dispensado onde indicado.",
+    "atencao": "Os requisitos são cumulativos: todos precisam estar presentes."
+   },
+   "dica": "Pense em quem prescreve e em que lista está o medicamento.",
+   "dicaBolso": "Assistência farmacêutica: prescrição SUS + RENAME + PCDT.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto nº 7.508/2011, art. 28.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Nos termos do Decreto nº 7.508/2011, as Comissões Intergestores (CIT, CIB e CIR) são instâncias de pactuação consensual entre os entes federativos. A Comissão Intergestores Tripartite (CIT) atua:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "no âmbito dos Estados, apenas com as Secretarias Municipais de Saúde e os prestadores."
+    },
+    {
+     "letra": "B",
+     "texto": "no âmbito de cada região, vinculada exclusivamente ao Conselho Municipal de Saúde local."
+    },
+    {
+     "letra": "C",
+     "texto": "no âmbito de cada município, com os prestadores de serviço de saúde e os conselhos locais."
+    },
+    {
+     "letra": "D",
+     "texto": "no âmbito da União, em articulação com o Ministério da Saúde, o CONASS e o CONASEMS."
+    },
+    {
+     "letra": "E",
+     "texto": "no âmbito do Poder Legislativo, com as comissões de saúde das casas legislativas."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A Lei 8.080 (art. 14-A) define as Comissões Intergestores como instâncias de pactuação consensual entre os entes, e o Decreto 7.508 (art. 30) as organiza: a CIT atua no âmbito da União, vinculada ao Ministério da Saúde, com representação do CONASS e do CONASEMS (art. 31); a CIB é estadual; a CIR, regional.",
+   "aula": {
+    "titulo": "Comissões Intergestores",
+    "texto": "**CIT**: no âmbito **nacional** (Ministério da Saúde, CONASS e CONASEMS). **CIB**: no **estado**. **CIR**: na **região de saúde**. São foros de **negociação e pactuação** entre gestores, e não instâncias de controle social.",
+    "exemplos": [
+     "A CIB pactua a distribuição de serviços entre municípios.",
+     "A CIT define regras operacionais nacionais."
+    ],
+    "macete": "CIT nacional, CIB estadual, CIR regional.",
+    "atencao": "Comissão Intergestores é entre gestores; conselho é controle social."
+   },
+   "dica": "Associe o T de Tripartite à União, Estados e Municípios.",
+   "dicaBolso": "CIT: o foro tripartite da gestão nacional.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto nº 7.508/2011, arts. 30 e 31; Lei nº 8.080/1990, art. 14-A.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei Complementar nº 141/2012, os Estados e o Distrito Federal aplicarão em ações e serviços públicos de saúde, anualmente, no mínimo, e os Municípios, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "8% e 10% do produto da arrecadação de impostos a que se refere a Constituição Federal."
+    },
+    {
+     "letra": "B",
+     "texto": "12% e 15% do produto da arrecadação de impostos a que se refere a Constituição Federal."
+    },
+    {
+     "letra": "C",
+     "texto": "15% e 12% do produto da arrecadação de impostos a que se refere a Constituição Federal."
+    },
+    {
+     "letra": "D",
+     "texto": "10% e 20% do produto da arrecadação de impostos a que se refere a Constituição Federal."
+    },
+    {
+     "letra": "E",
+     "texto": "18% e 25% do produto da arrecadação de impostos a que se refere a Constituição Federal."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Os arts. 6º e 7º da LC 141/2012 fixam o mínimo de 12% da arrecadação de impostos para os Estados e o Distrito Federal e 15% para os Municípios. A inversão dos percentuais é a armadilha mais comum.",
+   "aula": {
+    "titulo": "Mínimos constitucionais da saúde",
+    "texto": "Estados e DF: **12%** da arrecadação de impostos. Municípios: **15%**. A União segue regra própria (hoje, percentual da receita corrente líquida). Os valores são **mínimos**, e os gastos devem ser em **ações e serviços públicos de saúde** com acesso universal.",
+    "exemplos": [
+     "Município que aplica 13% descumpre o mínimo.",
+     "Estado que aplica 12% cumpre o mínimo."
+    ],
+    "macete": "Estado 12, município 15: \"do menor para o maior\".",
+    "atencao": "Não troque os percentuais entre as esferas."
+   },
+   "dica": "O percentual não é igual entre as esferas.",
+   "dicaBolso": "Mínimos: Estados 12%, Municípios 15%.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei Complementar nº 141/2012, arts. 6º e 7º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Lei Complementar nº 141/2012, NÃO são consideradas despesas com ações e serviços públicos de saúde, para fins de apuração dos percentuais mínimos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as despesas com vigilância em saúde, incluindo a epidemiológica e a sanitária."
+    },
+    {
+     "letra": "B",
+     "texto": "as despesas com capacitação do pessoal de saúde do SUS."
+    },
+    {
+     "letra": "C",
+     "texto": "as despesas com a manutenção das unidades básicas de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "as despesas com merenda escolar e com limpeza urbana."
+    },
+    {
+     "letra": "E",
+     "texto": "as despesas com a aquisição de medicamentos previstos na RENAME."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 4º exclui, por exemplo, merenda escolar, limpeza urbana, pagamento de aposentadorias e pensões e ações de assistência social. As demais alternativas integram o conceito do art. 3º.",
+   "aula": {
+    "titulo": "O que conta como gasto em saúde",
+    "texto": "O art. 3º considera **despesas com saúde** as de **vigilância**, **atenção integral**, **capacitação**, **medicamentos**, **manutenção da rede**, entre outras. O art. 4º **exclui** **merenda escolar**, **limpeza urbana**, **aposentadorias e pensões** e **assistência social**.",
+    "exemplos": [
+     "Comprar vacinas conta para o mínimo.",
+     "Pagar merenda escolar não conta."
+    ],
+    "macete": "Conta o que é saúde pública; merenda e limpeza não contam.",
+    "atencao": "A exclusão evita inflar o percentual com despesas de outras áreas."
+   },
+   "dica": "Procure a despesa que pertence a outra política pública.",
+   "dicaBolso": "Merenda e limpeza urbana não contam como saúde.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei Complementar nº 141/2012, arts. 3º e 4º.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Na evolução histórica do SUS, a Norma Operacional Básica do SUS 01/96 (NOB-SUS 01/96) destacou-se por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "criar o Piso da Atenção Básica (PAB) e definir condições de gestão para Municípios e Estados."
+    },
+    {
+     "letra": "B",
+     "texto": "extinguir o repasse fundo a fundo de recursos do Fundo Nacional de Saúde aos Municípios."
+    },
+    {
+     "letra": "C",
+     "texto": "centralizar o comando do SUS no Ministério da Saúde e extinguir as secretarias municipais."
+    },
+    {
+     "letra": "D",
+     "texto": "instituir a participação obrigatória das operadoras de planos privados nos conselhos de saúde."
+    },
+    {
+     "letra": "E",
+     "texto": "proibir a gestão plena do sistema municipal de saúde e a transferência de recursos aos Municípios."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A NOB-SUS 01/96 consolidou a municipalização, criando o Piso da Atenção Básica (PAB), com transferência per capita fundo a fundo, e as condições de gestão plena da atenção básica e plena do sistema municipal. Registra-se aqui o nível histórico do tema.",
+   "aula": {
+    "titulo": "NOB-SUS 01/96",
+    "texto": "A **NOB 01/96** reforçou a **municipalização**: criou o **PAB** (repasse fundo a fundo por habitante) e as condições de gestão **plena da atenção básica** e **plena do sistema municipal**. Foi a base para a gestão descentralizada.",
+    "exemplos": [
+     "Município habilitado recebia o PAB.",
+     "A gestão plena dava mais autonomia ao município."
+    ],
+    "macete": "NOB 96: PAB e municipalização.",
+    "atencao": "É conteúdo histórico, anterior ao Pacto pela Saúde de 2006."
+   },
+   "dica": "Pense no mecanismo de transferência regular de recursos criado para a atenção básica.",
+   "dicaBolso": "NOB 96: PAB e gestão municipal.",
+   "fonte": "Autoral (Fuse Aprova). Base: NOB-SUS 01/96 (Portaria MS nº 2.203/1996).",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "A Norma Operacional da Assistência à Saúde 01/2002 (NOAS-SUS 01/02) teve como foco principal:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a privatização dos serviços de média complexidade nos hospitais públicos, com contratos de gestão com empresas."
+    },
+    {
+     "letra": "B",
+     "texto": "a suspensão da descentralização dos serviços para os Municípios e o retorno do comando à União, em caráter definitivo e sem pactuação."
+    },
+    {
+     "letra": "C",
+     "texto": "a criação do Conselho Nacional de Secretários de Saúde e do Conselho Nacional de Secretarias Municipais."
+    },
+    {
+     "letra": "D",
+     "texto": "a substituição do SUS por um sistema de seguros individuais de saúde, custeados pelos próprios usuários e pelas empresas."
+    },
+    {
+     "letra": "E",
+     "texto": "a regionalização, com o Plano Diretor de Regionalização e a ampliação das responsabilidades dos Municípios na atenção básica."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A NOAS 01/2002 ampliou as responsabilidades dos Municípios na atenção básica e promoveu a regionalização, por meio do Plano Diretor de Regionalização, da Programação Pactuada e Integrada e dos módulos assistenciais. Também aqui o enfoque é histórico.",
+   "aula": {
+    "titulo": "NOAS-SUS 01/02",
+    "texto": "A **NOAS 01/2002** buscou a **equidade** por meio da **regionalização**: **Plano Diretor de Regionalização (PDR)**, **Programação Pactuada e Integrada (PPI)** e **ampliação da atenção básica**. Depois vieram os **Pactos pela Saúde** (2006).",
+    "exemplos": [
+     "O PDR organiza a rede por regiões e módulos.",
+     "A PPI define referências entre municípios."
+    ],
+    "macete": "NOAS 2002: regionalizar e ampliar a atenção básica.",
+    "atencao": "É conteúdo histórico, superado em grande parte pelos Pactos de 2006."
+   },
+   "dica": "Pense na lógica de organização do território que sucedeu a NOB 96.",
+   "dicaBolso": "NOAS: regionalização e PDR.",
+   "fonte": "Autoral (Fuse Aprova). Base: NOAS-SUS 01/2002 (Portaria MS nº 373/2002).",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O Pacto pela Saúde, instituído em 2006, é composto pelos seguintes pactos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Pacto pela Educação, Pacto pelo Emprego e Pacto Fiscal."
+    },
+    {
+     "letra": "B",
+     "texto": "Pacto pela Infância, Pacto pelo Idoso e Pacto das Empresas."
+    },
+    {
+     "letra": "C",
+     "texto": "Pacto pela Vida, Pacto em Defesa do SUS e Pacto de Gestão do SUS."
+    },
+    {
+     "letra": "D",
+     "texto": "Pacto Federativo, Pacto Tributário e Pacto de Austeridade."
+    },
+    {
+     "letra": "E",
+     "texto": "Pacto de Hospitais, Pacto de Planos e Pacto de Laboratórios."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O Pacto pela Saúde 2006 reúne três componentes: Pacto pela Vida, com prioridades sanitárias; Pacto em Defesa do SUS, de fortalecimento e defesa; e Pacto de Gestão, que definiu responsabilidades dos gestores e substituiu as habilitações das NOB por termos de compromisso de gestão.",
+   "aula": {
+    "titulo": "Pacto pela Saúde",
+    "texto": "O **Pacto pela Saúde (2006)** tem três dimensões: **Pacto pela Vida** (prioridades sanitárias), **Pacto em Defesa do SUS** (defesa do sistema) e **Pacto de Gestão** (responsabilidades e **Termo de Compromisso de Gestão**).",
+    "exemplos": [
+     "A saúde do idoso foi prioridade do Pacto pela Vida.",
+     "O Termo de Compromisso de Gestão substituiu as habilitações das normas operacionais."
+    ],
+    "macete": "Vida, Defesa e Gestão: os três pactos.",
+    "atencao": "Os nomes dos pactos aparecem em questões sobre a história do SUS."
+   },
+   "dica": "Pense nos três compromissos assumidos entre os gestores em 2006.",
+   "dicaBolso": "Pacto pela Saúde: Vida, Defesa e Gestão.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria GM/MS nº 399/2006 (Diretrizes Operacionais do Pacto pela Saúde).",
+   "dificuldade": 2
+  }
+ ]
+}

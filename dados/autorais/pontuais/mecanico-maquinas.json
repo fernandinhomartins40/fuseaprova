@@ -1,0 +1,626 @@
+{
+ "assunto": "mecanico-maquinas",
+ "nome": "Mecânica de máquinas pesadas: motor diesel, hidráulica e manutenção",
+ "cargos": [
+  "306"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "No motor diesel de quatro tempos, a ordem correta dos tempos do ciclo é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "compressão, admissão, escape e combustão."
+    },
+    {
+     "letra": "B",
+     "texto": "combustão, admissão, compressão e escape."
+    },
+    {
+     "letra": "C",
+     "texto": "admissão, compressão, combustão e escape."
+    },
+    {
+     "letra": "D",
+     "texto": "escape, compressão, admissão e combustão."
+    },
+    {
+     "letra": "E",
+     "texto": "admissão, combustão, compressão e escape."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "No ciclo de quatro tempos o pistão faz: admissão (entra ar), compressão (o ar é comprimido e esquenta), combustão ou expansão (o combustível injetado queima e empurra o pistão) e escape (saem os gases). Depois o ciclo se repete.",
+   "aula": {
+    "titulo": "Ciclo do motor diesel",
+    "texto": "Os **quatro tempos** são: **1) admissão** (entra **ar**), **2) compressão** (o ar é **comprimido** e **esquenta**), **3) combustão/expansão** (o **diesel é injetado** e **queima**, empurrando o pistão) e **4) escape** (saem os **gases**). Cada ciclo exige **duas voltas** do virabrequim.",
+    "exemplos": [
+     "Na admissão, a válvula de entrada se abre e o pistão desce.",
+     "No escape, a válvula de saída se abre e o pistão sobe."
+    ],
+    "macete": "Admite, comprime, queima, escapa.",
+    "atencao": "A força útil só acontece no terceiro tempo."
+   },
+   "dica": "Pense: primeiro entra, depois comprime.",
+   "dicaBolso": "Diesel: admissão, compressão, combustão, escape.",
+   "fonte": "Autoral (Fuse Aprova). Base: Mecânica de motores diesel e de equipamentos hidráulicos (conhecimento técnico geral)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "No motor diesel, a mistura de ar e combustível entra em combustão porque:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o ar comprimido esquenta e inflama o diesel injetado."
+    },
+    {
+     "letra": "B",
+     "texto": "uma vela de ignição solta faísca no momento certo do ciclo."
+    },
+    {
+     "letra": "C",
+     "texto": "o combustível é aquecido no tanque até ferver e queimar."
+    },
+    {
+     "letra": "D",
+     "texto": "o motor de partida mantém uma chama sempre acesa na câmara."
+    },
+    {
+     "letra": "E",
+     "texto": "o filtro de ar esquenta o diesel antes de entrar no cilindro."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O motor diesel usa ignição por compressão: o ar, comprimido a uma taxa alta, esquenta o suficiente para inflamar o diesel injetado no fim da compressão. Por isso não tem vela de ignição, como o motor a gasolina.",
+   "aula": {
+    "titulo": "Ignição por compressão",
+    "texto": "No diesel **não há vela de ignição**. A **alta compressão** aquece o ar e, ao ser **injetado**, o **combustível se inflama sozinho**. A **taxa de compressão** do diesel é **bem maior** que a do ciclo Otto. Por isso o bloco e as peças são **mais reforçados**.",
+    "exemplos": [
+     "Motor diesel com taxa de compressão maior que a de um motor a gasolina.",
+     "Velas aquecedoras só ajudam na partida a frio, e não na combustão."
+    ],
+    "macete": "Diesel: o ar quente acende o combustível.",
+    "atencao": "Vela faz faísca; no diesel quem acende é o calor da compressão."
+   },
+   "dica": "Pense no que acontece com a temperatura do ar quando ele é muito comprimido.",
+   "dicaBolso": "Diesel: ignição por compressão.",
+   "fonte": "Autoral (Fuse Aprova). Base: Mecânica de motores diesel e de equipamentos hidráulicos (conhecimento técnico geral)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "No sistema de injeção do motor diesel, os bicos injetores têm a função de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "filtrar a água misturada ao combustível, antes de chegar à bomba."
+    },
+    {
+     "letra": "B",
+     "texto": "pulverizar o combustível na câmara de combustão."
+    },
+    {
+     "letra": "C",
+     "texto": "resfriar o óleo lubrificante, depois de passar pelo motor."
+    },
+    {
+     "letra": "D",
+     "texto": "medir a temperatura do líquido de arrefecimento, no cabeçote."
+    },
+    {
+     "letra": "E",
+     "texto": "comprimir o ar de admissão, depois do turbocompressor."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Os bicos injetores pulverizam o diesel em gotas muito finas na câmara de combustão, quando o ar está comprimido. A bomba injetora ou a bomba de alta pressão do common rail fornece a pressão necessária.",
+   "aula": {
+    "titulo": "Sistema de injeção",
+    "texto": "O **diesel** vai do **tanque**, passa pelo **filtro**, chega à **bomba de alta pressão** e vai para os **bicos injetores**, que **pulverizam** o combustível. No **common rail**, uma **linha comum** mantém o combustível **em alta pressão**, e a **central eletrônica** comanda cada bico. **Bico entupido** causa **fumaça**, **falha** e **perda de potência**.",
+    "exemplos": [
+     "Fumaça preta em excesso pode indicar problema nos bicos.",
+     "Teste do bico em bancada, para conferir o jato."
+    ],
+    "macete": "Bico injetor: pulveriza o diesel.",
+    "atencao": "A pulverização fina melhora a queima."
+   },
+   "dica": "Qual peça joga o combustível dentro do cilindro?",
+   "dicaBolso": "Bico injetor: pulveriza o diesel na câmara.",
+   "fonte": "Autoral (Fuse Aprova). Base: Mecânica de motores diesel e de equipamentos hidráulicos (conhecimento técnico geral)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em máquinas pesadas, o motivo de drenar a água do filtro separador de combustível é que a água no diesel:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aumenta a potência do motor, porque o diesel rende mais."
+    },
+    {
+     "letra": "B",
+     "texto": "limpa o sistema de injeção, retirando as impurezas do tanque."
+    },
+    {
+     "letra": "C",
+     "texto": "esfria o motor, evitando o superaquecimento nos dias quentes."
+    },
+    {
+     "letra": "D",
+     "texto": "não causa problema algum, pois a água queima junto com o diesel."
+    },
+    {
+     "letra": "E",
+     "texto": "danifica bombas e bicos e prejudica a lubrificação."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A água no diesel causa ferrugem, corrói a bomba e os bicos e reduz a lubrificação que o próprio combustível dá às peças da injeção. Por isso se drena o filtro separador no prazo indicado e se evita abastecer com combustível contaminado.",
+   "aula": {
+    "titulo": "Água no diesel",
+    "texto": "A **água** é inimiga do sistema de injeção: causa **corrosão**, **desgaste** e **perda de lubrificação**. **Drene** o **filtro separador** conforme o **manual**. **Troque** os **filtros** nos prazos. **Abasteça** em **local confiável** e mantenha o **tanque cheio** no fim do dia, para evitar **condensação**.",
+    "exemplos": [
+     "Abrir o dreno do filtro separador antes do início do turno.",
+     "Evitar abastecer com galão sujo."
+    ],
+    "macete": "Água no diesel: drenar sempre.",
+    "atencao": "Peças da injeção são muito precisas e se estragam com água."
+   },
+   "dica": "Pense no que a água faz com o metal.",
+   "dicaBolso": "Água no diesel: danifica bomba e bicos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Mecânica de motores diesel e de equipamentos hidráulicos (conhecimento técnico geral)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No sistema de arrefecimento, a válvula termostática tem a função de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aumentar a pressão do óleo no bloco, quando o motor está frio."
+    },
+    {
+     "letra": "B",
+     "texto": "filtrar as impurezas do ar, antes que entrem nos cilindros."
+    },
+    {
+     "letra": "C",
+     "texto": "injetar combustível nos cilindros, na hora da combustão."
+    },
+    {
+     "letra": "D",
+     "texto": "controlar a passagem do líquido pelo radiador."
+    },
+    {
+     "letra": "E",
+     "texto": "armazenar líquido extra, para o caso de vazamento."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O termostato fica fechado com o motor frio, para ele aquecer logo, e abre quando atinge a temperatura de trabalho, deixando o líquido circular pelo radiador. Se ficar preso fechado, o motor superaquece; se ficar preso aberto, demora a aquecer.",
+   "aula": {
+    "titulo": "Arrefecimento",
+    "texto": "O **líquido de arrefecimento** circula pelo **bloco** e **cabeçote**, com ajuda da **bomba d'água**, e esfria no **radiador**, com o **ventilador**. A **válvula termostática** **regula** o fluxo. O **aditivo** protege contra **corrosão** e **fervura**. Verificar o **nível** com o **motor frio**.",
+    "exemplos": [
+     "Termostato travado fechado: o motor ferve.",
+     "Mangueira ressecada causa vazamento no sistema."
+    ],
+    "macete": "Termostato: regula a temperatura do motor.",
+    "atencao": "Termostato preso fechado causa superaquecimento."
+   },
+   "dica": "Pense em uma peça que reage à temperatura do líquido.",
+   "dicaBolso": "Termostato: controla o fluxo para o radiador.",
+   "fonte": "Autoral (Fuse Aprova). Base: Mecânica de motores diesel e de equipamentos hidráulicos (conhecimento técnico geral)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Antes de abrir a tampa do radiador de uma máquina que acabou de trabalhar, o mecânico deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "esperar o motor esfriar, pois o sistema está sob pressão."
+    },
+    {
+     "letra": "B",
+     "texto": "abrir logo, em pé de frente para a tampa, para ver o nível."
+    },
+    {
+     "letra": "C",
+     "texto": "abrir devagar com o motor ligado, para ouvir o ruído."
+    },
+    {
+     "letra": "D",
+     "texto": "jogar água fria no radiador, para esfriar mais rápido."
+    },
+    {
+     "letra": "E",
+     "texto": "retirar a tampa com o motor acelerado, para o líquido circular."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O sistema de arrefecimento trabalha com pressão. Se a tampa for aberta com o motor quente, o líquido pode esguichar e causar queimaduras graves. O correto é esperar esfriar, usar luvas e abrir devagar, de lado.",
+   "aula": {
+    "titulo": "Segurança no arrefecimento",
+    "texto": "O líquido em **motor quente** está **muito acima de 90 °C** e **sob pressão**. **Nunca abra a tampa** com o motor quente. **Espere esfriar**, use **luvas e óculos** e abra **devagar**, em **dois tempos**, **de lado**. **Água fria** em motor quente pode **trincar o bloco** ou **o cabeçote**.",
+    "exemplos": [
+     "Esperar de 20 a 30 minutos após o desligamento antes de abrir.",
+     "Conferir o nível apenas pelo reservatório transparente."
+    ],
+    "macete": "Quente e pressurizado: espere esfriar.",
+    "atencao": "A queimadura por vapor é grave e rápida."
+   },
+   "dica": "Pense na pressão guardada no sistema.",
+   "dicaBolso": "Radiador: só abrir com o motor frio.",
+   "fonte": "Autoral (Fuse Aprova). Base: NR-12 (Segurança no Trabalho em Máquinas e Equipamentos) e NR-6 (EPI)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A principal função do óleo lubrificante no motor é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aumentar o atrito, para que o motor fique mais firme."
+    },
+    {
+     "letra": "B",
+     "texto": "servir de combustível, quando o diesel acabar no tanque."
+    },
+    {
+     "letra": "C",
+     "texto": "limpar o ar de admissão, antes de entrar no turbo."
+    },
+    {
+     "letra": "D",
+     "texto": "reduzir o atrito e o desgaste das peças móveis."
+    },
+    {
+     "letra": "E",
+     "texto": "aumentar o consumo, para garantir mais torque ao motor."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O óleo cria uma película entre as peças que se movem, reduzindo atrito e desgaste. Também ajuda a refrigerar, a vedar e a limpar o motor, levando as partículas até o filtro. Pouca pressão de óleo é um sinal de alerta e exige parar o motor.",
+   "aula": {
+    "titulo": "Lubrificação",
+    "texto": "O **óleo lubrificante**: **reduz o atrito**, **protege contra o desgaste**, **ajuda a refrigerar**, **veda** e **limpa**. Deve ter a **viscosidade** indicada pelo fabricante. **Troque** o **óleo** e o **filtro** nos **prazos**. Luz de **baixa pressão** acesa: **pare o motor** e procure a causa.",
+    "exemplos": [
+     "Conferir o nível com o motor desligado e em piso plano.",
+     "Trocar o filtro de óleo junto com o óleo."
+    ],
+    "macete": "Óleo: menos atrito, menos desgaste.",
+    "atencao": "Pouco óleo ou óleo errado queima o motor por falta de lubrificação."
+   },
+   "dica": "Qual é o inimigo do metal em movimento?",
+   "dicaBolso": "Óleo: reduz atrito e desgaste.",
+   "fonte": "Autoral (Fuse Aprova). Base: Mecânica de motores diesel e de equipamentos hidráulicos (conhecimento técnico geral)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em um circuito hidráulico, a bomba tem a função de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "transformar o fluxo de óleo em movimento linear, no cilindro."
+    },
+    {
+     "letra": "B",
+     "texto": "limitar a pressão máxima do sistema, para proteger as peças."
+    },
+    {
+     "letra": "C",
+     "texto": "converter a energia mecânica do motor em fluxo de óleo no circuito."
+    },
+    {
+     "letra": "D",
+     "texto": "armazenar o óleo e dissipar o calor gerado no circuito."
+    },
+    {
+     "letra": "E",
+     "texto": "filtrar as impurezas do óleo, antes de voltar ao tanque."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A bomba é movida pelo motor e produz vazão de óleo. A pressão aparece quando esse fluxo encontra resistência, por exemplo, ao empurrar uma carga. Quem transforma o fluxo em movimento são os atuadores, como cilindros e motores hidráulicos.",
+   "aula": {
+    "titulo": "Componentes do circuito hidráulico",
+    "texto": "**Reservatório** guarda e esfria o óleo; **bomba** gera o **fluxo**; **válvulas** **controlam** a **pressão**, a **vazão** e a **direção**; **atuadores** (**cilindros** e **motores hidráulicos**) fazem o **trabalho**; **filtros** limpam o óleo; **mangueiras** o conduzem. A **pressão** vem da **resistência** à passagem do óleo.",
+    "exemplos": [
+     "Escavadeira que levanta a caçamba com cilindros hidráulicos.",
+     "Bomba hidráulica acionada pelo motor diesel."
+    ],
+    "macete": "Bomba gera fluxo; resistência gera pressão.",
+    "atencao": "A bomba não cria pressão sozinha: ela cria vazão."
+   },
+   "dica": "Pense em quem coloca o óleo em movimento pelo circuito.",
+   "dicaBolso": "Bomba hidráulica: gera fluxo de óleo.",
+   "fonte": "Autoral (Fuse Aprova). Base: Mecânica de motores diesel e de equipamentos hidráulicos (conhecimento técnico geral)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A válvula de alívio de pressão, em um circuito hidráulico, serve para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aumentar a pressão do sistema, sempre que a carga for pequena."
+    },
+    {
+     "letra": "B",
+     "texto": "limitar a pressão máxima do sistema."
+    },
+    {
+     "letra": "C",
+     "texto": "controlar a velocidade do motor diesel, no ralenti."
+    },
+    {
+     "letra": "D",
+     "texto": "impedir o retorno de óleo ao tanque, quando a máquina para."
+    },
+    {
+     "letra": "E",
+     "texto": "filtrar as impurezas do óleo, antes de chegar à bomba."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A válvula de alívio abre quando a pressão chega ao valor ajustado e desvia o excesso de óleo ao tanque. Assim evita estouro de mangueiras e danos à bomba. Regulagem errada pode causar acidentes e quebra de peças.",
+   "aula": {
+    "titulo": "Válvula de alívio",
+    "texto": "A **válvula de alívio** é a **segurança** do circuito: quando a **pressão passa do limite ajustado**, ela **abre** e **desvia o óleo ao tanque**. Há outras válvulas: **direcionais** (definem o **sentido** do movimento) e **reguladoras de vazão** (controlam a **velocidade**). **Não** se deve **regular** a pressão **acima** do que o **fabricante** indica.",
+    "exemplos": [
+     "Válvula de alívio ajustada para 210 bar, conforme o manual.",
+     "Ruído agudo na válvula quando a carga trava o cilindro."
+    ],
+    "macete": "Alívio: protege contra excesso de pressão.",
+    "atencao": "Regular a pressão acima do manual é perigoso."
+   },
+   "dica": "Pense no que protege o circuito quando a pressão passa do limite.",
+   "dicaBolso": "Válvula de alívio: limita a pressão máxima.",
+   "fonte": "Autoral (Fuse Aprova). Base: Mecânica de motores diesel e de equipamentos hidráulicos (conhecimento técnico geral)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O cilindro hidráulico, em uma escavadeira, transforma:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o movimento linear em energia elétrica, para a bateria."
+    },
+    {
+     "letra": "B",
+     "texto": "o movimento giratório do motor em fluxo de ar."
+    },
+    {
+     "letra": "C",
+     "texto": "a pressão do óleo em calor, para esquentar a cabine."
+    },
+    {
+     "letra": "D",
+     "texto": "o fluxo de combustível em pressão no cabeçote."
+    },
+    {
+     "letra": "E",
+     "texto": "a pressão do óleo em movimento linear."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O cilindro é o atuador linear do circuito: o óleo sob pressão empurra o êmbolo, que movimenta a haste e gera força para levantar, empurrar ou escavar. O motor hidráulico, por sua vez, produz movimento giratório.",
+   "aula": {
+    "titulo": "Atuadores hidráulicos",
+    "texto": "**Cilindro hidráulico**: movimento **linear** (**avança e recua**), como em **braço**, **lança** e **caçamba**. **Motor hidráulico**: movimento **giratório**, como na **rotação da cabine** ou em **esteiras**. O **óleo** empurra o **êmbolo** e a **haste** sai ou entra. **Haste riscada** estraga a **vedação**.",
+    "exemplos": [
+     "Cilindro que levanta a lança da escavadeira.",
+     "Motor hidráulico que gira a esteira."
+    ],
+    "macete": "Cilindro: movimento linear.",
+    "atencao": "O motor hidráulico gira; o cilindro empurra em linha."
+   },
+   "dica": "Pense na haste que entra e sai.",
+   "dicaBolso": "Cilindro: movimento linear por óleo sob pressão.",
+   "fonte": "Autoral (Fuse Aprova). Base: Mecânica de motores diesel e de equipamentos hidráulicos (conhecimento técnico geral)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em sistemas hidráulicos, a principal causa de falhas e desgaste prematuro é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o uso de óleo limpo, na viscosidade recomendada."
+    },
+    {
+     "letra": "B",
+     "texto": "a troca de filtros dentro do prazo indicado."
+    },
+    {
+     "letra": "C",
+     "texto": "a manutenção preventiva feita no prazo do plano."
+    },
+    {
+     "letra": "D",
+     "texto": "a inspeção visual de mangueiras e conexões a cada turno."
+    },
+    {
+     "letra": "E",
+     "texto": "a contaminação do óleo por sujeira e água."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A sujeira e a água no óleo desgastam bombas, válvulas e cilindros, que têm folgas muito pequenas. Por isso é essencial manter o óleo limpo, trocar filtros nos prazos, usar tampas e proteger conexões durante a manutenção.",
+   "aula": {
+    "titulo": "Limpeza no circuito hidráulico",
+    "texto": "A **maior parte** das falhas hidráulicas vem de **óleo contaminado**. Mantenha o óleo **limpo**: **filtros** em dia, **respiros** limpos, **tampas** nas mangueiras e conexões abertas, **limpeza** antes de **abrir** qualquer ponto. **Funis** e **recipientes** devem estar **limpos** e **tampados**.",
+    "exemplos": [
+     "Limpar a área antes de soltar uma mangueira.",
+     "Guardar o óleo novo em recipiente fechado."
+    ],
+    "macete": "Óleo sujo mata o circuito.",
+    "atencao": "Folgas minúsculas se desgastam com qualquer areia."
+   },
+   "dica": "Pense no inimigo de peças muito precisas.",
+   "dicaBolso": "Hidráulica: o maior inimigo é a contaminação.",
+   "fonte": "Autoral (Fuse Aprova). Base: Mecânica de motores diesel e de equipamentos hidráulicos (conhecimento técnico geral)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Sobre a manutenção de máquinas, a manutenção preventiva é aquela feita:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "somente depois que a máquina quebra e para de funcionar."
+    },
+    {
+     "letra": "B",
+     "texto": "em intervalos planejados, antes da falha."
+    },
+    {
+     "letra": "C",
+     "texto": "sem nenhum plano, apenas quando o operador reclama."
+    },
+    {
+     "letra": "D",
+     "texto": "somente com a máquina em movimento, sem parar o trabalho."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas na compra da máquina, na entrega técnica."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A manutenção preventiva segue um plano com horas ou prazos e inclui troca de óleo, de filtros, lubrificação e inspeções, evitando quebras. A corretiva ocorre depois da falha, para recolocar a máquina em condições de uso, e custa mais caro.",
+   "aula": {
+    "titulo": "Tipos de manutenção",
+    "texto": "**Preventiva**: **planejada**, por **horas de uso**, antes da falha. **Corretiva**: **depois da falha**, para consertar. **Preditiva**: acompanha **condições** (**vibração**, **temperatura**, **análise do óleo**) e indica o **melhor momento** de intervir. A **preventiva** reduz **paradas** e **custos**.",
+    "exemplos": [
+     "Trocar o óleo do motor às 250 horas de uso.",
+     "Trocar uma mangueira que estourou."
+    ],
+    "macete": "Preventiva evita; corretiva conserta.",
+    "atencao": "A preventiva segue o plano do fabricante, mesmo sem defeito aparente."
+   },
+   "dica": "Compare com um check-up de saúde: o que o médico faz e quando faz?",
+   "dicaBolso": "Preventiva: antes da falha, conforme o plano.",
+   "fonte": "Autoral (Fuse Aprova). Base: Mecânica de motores diesel e de equipamentos hidráulicos (conhecimento técnico geral)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a NR-12, antes de fazer a manutenção em uma máquina, o mecânico deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "manter a máquina ligada, para ouvir o defeito durante o conserto."
+    },
+    {
+     "letra": "B",
+     "texto": "retirar as proteções fixas, para ganhar tempo de acesso."
+    },
+    {
+     "letra": "C",
+     "texto": "pedir ao colega que fique perto do botão de partida, só para avisar."
+    },
+    {
+     "letra": "D",
+     "texto": "desligar e bloquear a energia, com cadeado e etiqueta."
+    },
+    {
+     "letra": "E",
+     "texto": "trabalhar com a máquina em marcha lenta, para sentir a vibração."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A NR-12 (item 12.11.3) exige que a manutenção seja feita com a máquina parada, com isolamento e descarga das fontes de energia, bloqueio dos dispositivos de corte para impedir a reenergização e sinalização com cartão ou etiqueta de bloqueio. É o procedimento de bloqueio e etiquetagem, também chamado de LOTO.",
+   "aula": {
+    "titulo": "Bloqueio e etiquetagem",
+    "texto": "Antes de **mexer** na máquina: **desligue**, **isole as energias** (**elétrica**, **hidráulica**, **pneumática** e a **energia acumulada**), **bloqueie com cadeado** e **etiquete**, e **teste** para confirmar que **não parte**. Somente quem **colocou o cadeado** o **retira**. As **proteções** devem **voltar** ao lugar antes de religar.",
+    "exemplos": [
+     "Cadeado e etiqueta na chave geral antes de trocar uma correia.",
+     "Aliviar a pressão do circuito hidráulico antes de soltar uma mangueira."
+    ],
+    "macete": "Parou, bloqueou, etiquetou, testou.",
+    "atencao": "A energia acumulada em molas e no óleo também deve ser liberada."
+   },
+   "dica": "Pense em como impedir que alguém ligue a máquina.",
+   "dicaBolso": "NR-12: bloqueio e etiquetagem antes da manutenção.",
+   "fonte": "Autoral (Fuse Aprova). Base: NR-12 (Segurança no Trabalho em Máquinas e Equipamentos) e NR-6 (EPI)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Ao procurar um vazamento em uma mangueira hidráulica sob pressão, o procedimento seguro é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "usar papelão ou tábua, sem passar a mão perto do jato."
+    },
+    {
+     "letra": "B",
+     "texto": "passar a mão perto da mangueira, com luvas finas, até sentir o óleo."
+    },
+    {
+     "letra": "C",
+     "texto": "aproximar o rosto do ponto de suspeita, para ver o vazamento melhor."
+    },
+    {
+     "letra": "D",
+     "texto": "apertar a conexão com a máquina em funcionamento e sob pressão."
+    },
+    {
+     "letra": "E",
+     "texto": "tapar o furo com o dedo, até que alguém desligue a máquina."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O jato de óleo sob alta pressão é quase invisível e pode perfurar a pele, injetando óleo no corpo, o que é uma emergência médica. Por isso se usa um papelão ou uma tábua para localizar o vazamento, sem passar a mão e com óculos de proteção.",
+   "aula": {
+    "titulo": "Vazamento sob pressão",
+    "texto": "O **óleo a alta pressão** pode **atravessar a pele** e **entrar no corpo**, causando **lesão grave**. **Nunca** procure vazamento **com a mão** nem **tape com o dedo**. Use **papelão** ou **madeira**, **óculos** e **luvas**, **alivie a pressão** antes de soltar a mangueira e **procure um médico** se houver **injeção** de óleo.",
+    "exemplos": [
+     "Passar um papelão ao redor da mangueira, para achar o ponto do vazamento.",
+     "Aliviar a pressão antes de trocar a conexão."
+    ],
+    "macete": "Vazamento: papelão, e nunca a mão.",
+    "atencao": "O jato fino perfura a pele sem dor imediata."
+   },
+   "dica": "Que objeto descartável pode ser usado no lugar da mão?",
+   "dicaBolso": "Vazamento hidráulico: use papelão, nunca a mão.",
+   "fonte": "Autoral (Fuse Aprova). Base: NR-12 (Segurança no Trabalho em Máquinas e Equipamentos) e NR-6 (EPI)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O turbocompressor de um motor diesel tem a função de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "resfriar o óleo lubrificante, usando o ar do ventilador."
+    },
+    {
+     "letra": "B",
+     "texto": "filtrar o diesel, retirando a água e as impurezas do tanque."
+    },
+    {
+     "letra": "C",
+     "texto": "aumentar a quantidade de ar admitida, com os gases de escape."
+    },
+    {
+     "letra": "D",
+     "texto": "ligar o motor de partida, com a energia vinda da bateria."
+    },
+    {
+     "letra": "E",
+     "texto": "reduzir a pressão do ar, para economizar combustível no motor."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O turbo tem uma turbina movida pelos gases de escape, ligada a um compressor que empurra mais ar para os cilindros. Com mais ar, é possível queimar mais combustível e ganhar potência e torque, sem aumentar o tamanho do motor.",
+   "aula": {
+    "titulo": "Turbocompressor",
+    "texto": "O **turbo** aproveita a **energia dos gases de escape** para girar uma **turbina**, que aciona um **compressor** e **empurra mais ar** para o motor. **Mais ar** permite **queimar mais diesel** e dá **mais potência**. O turbo gira em **altíssima rotação** e depende de **óleo limpo**: após o trabalho pesado, deixe o motor **em marcha lenta** por um tempo antes de desligar.",
+    "exemplos": [
+     "Motor turbinado rende mais que o aspirado, com o mesmo tamanho.",
+     "Deixar o motor em marcha lenta antes de desligar, para esfriar o turbo."
+    ],
+    "macete": "Turbo: gás de escape traz mais ar.",
+    "atencao": "Falta de óleo queima o turbo em poucos minutos."
+   },
+   "dica": "Pense em qual energia está sendo reaproveitada.",
+   "dicaBolso": "Turbo: mais ar com a energia do escape.",
+   "fonte": "Autoral (Fuse Aprova). Base: Mecânica de motores diesel e de equipamentos hidráulicos (conhecimento técnico geral)",
+   "dificuldade": 2
+  }
+ ]
+}

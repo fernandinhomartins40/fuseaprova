@@ -1,0 +1,2883 @@
+{
+ "assunto": "saude-enf-assistencia",
+ "nome": "Enfermagem: saúde mental, do trabalhador, visita domiciliar e segurança do paciente",
+ "cargos": [
+  "104",
+  "105",
+  "308"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "De acordo com a Lei 10.216/2001, a internação psiquiátrica é indicada quando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os recursos extra-hospitalares se mostrarem insuficientes."
+    },
+    {
+     "letra": "B",
+     "texto": "houver diagnóstico de qualquer transtorno mental."
+    },
+    {
+     "letra": "C",
+     "texto": "a família solicitar, sem necessidade de laudo médico."
+    },
+    {
+     "letra": "D",
+     "texto": "for a primeira opção terapêutica em todos os casos."
+    },
+    {
+     "letra": "E",
+     "texto": "o serviço comunitário estiver temporariamente lotado."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 4º da lei determina que a internação, em qualquer modalidade, só é indicada quando os recursos extra-hospitalares são insuficientes, e exige laudo médico circunstanciado. Ela não é primeira opção nem depende só do pedido da família.",
+   "aula": {
+    "titulo": "Lei 10.216/2001 e internação psiquiátrica",
+    "texto": "A Lei 10.216/2001 protege os direitos das pessoas com transtornos mentais e redireciona o modelo para o **cuidado em liberdade**. A **internação** só é indicada quando os **recursos extra-hospitalares são insuficientes**, com laudo médico circunstanciado. Tipos: **voluntária**, **involuntária** (sem consentimento, a pedido de terceiro) e **compulsória** (determinada pela Justiça). A involuntária é **comunicada ao Ministério Público Estadual em até 72 horas**.",
+    "exemplos": [
+     "Paciente em crise com rede comunitária disponível: tratamento no CAPS, não internação.",
+     "Internação involuntária: o hospital avisa o Ministério Público em 72 horas."
+    ],
+    "macete": "Internação é o último recurso; MP em 72 horas.",
+    "atencao": "Internação em instituição com características asilares é vedada."
+   },
+   "dica": "Pense no modelo comunitário: a internação vem depois de outros recursos.",
+   "dicaBolso": "Internação é o último recurso.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.216/2001 e Portaria GM/MS nº 3.088/2011 (RAPS).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a Lei 10.216/2001, a internação psiquiátrica involuntária deve ser comunicada ao Ministério Público Estadual no prazo de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "24 horas."
+    },
+    {
+     "letra": "B",
+     "texto": "48 horas."
+    },
+    {
+     "letra": "C",
+     "texto": "72 horas."
+    },
+    {
+     "letra": "D",
+     "texto": "7 dias."
+    },
+    {
+     "letra": "E",
+     "texto": "15 dias."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A lei determina que o responsável técnico do estabelecimento comunique a internação involuntária (e a alta) ao Ministério Público Estadual em até 72 horas. Os demais prazos não constam da lei.",
+   "aula": {
+    "titulo": "Lei 10.216/2001 e internação psiquiátrica",
+    "texto": "A Lei 10.216/2001 protege os direitos das pessoas com transtornos mentais e redireciona o modelo para o **cuidado em liberdade**. A **internação** só é indicada quando os **recursos extra-hospitalares são insuficientes**, com laudo médico circunstanciado. Tipos: **voluntária**, **involuntária** (sem consentimento, a pedido de terceiro) e **compulsória** (determinada pela Justiça). A involuntária é **comunicada ao Ministério Público Estadual em até 72 horas**.",
+    "exemplos": [
+     "Paciente em crise com rede comunitária disponível: tratamento no CAPS, não internação.",
+     "Internação involuntária: o hospital avisa o Ministério Público em 72 horas."
+    ],
+    "macete": "Internação é o último recurso; MP em 72 horas.",
+    "atencao": "Internação em instituição com características asilares é vedada."
+   },
+   "dica": "O prazo é de três dias contados em horas.",
+   "dicaBolso": "Involuntária: MP em 72 h.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.216/2001 e Portaria GM/MS nº 3.088/2011 (RAPS).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na Rede de Atenção Psicossocial (Portaria 3.088/2011), os CAPS integram o componente denominado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Atenção Básica em Saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "Atenção de Urgência e Emergência."
+    },
+    {
+     "letra": "C",
+     "texto": "Atenção Hospitalar."
+    },
+    {
+     "letra": "D",
+     "texto": "Estratégias de Desinstitucionalização."
+    },
+    {
+     "letra": "E",
+     "texto": "Atenção Psicossocial Especializada."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Os CAPS são os serviços do componente Atenção Psicossocial Especializada. Atenção Básica é a UBS; urgência é SAMU e UPA; desinstitucionalização inclui as residências terapêuticas.",
+   "aula": {
+    "titulo": "Rede de Atenção Psicossocial (RAPS)",
+    "texto": "A RAPS (Portaria GM/MS 3.088/2011) tem componentes: **Atenção Básica**; **Atenção Psicossocial Especializada (CAPS)**; **Urgência e Emergência** (SAMU, UPA); **Atenção Residencial de Caráter Transitório**; **Atenção Hospitalar**; **Desinstitucionalização** (Serviços Residenciais Terapêuticos e Programa de Volta para Casa); **Reabilitação Psicossocial**.",
+    "exemplos": [
+     "CAPS: serviço aberto e comunitário, com equipe multiprofissional.",
+     "SRT: casas para quem saiu de longas internações."
+    ],
+    "macete": "CAPS é o especializado; SRT e Volta para Casa desinstitucionalizam.",
+    "atencao": "O CAPS não é porta de internação: é serviço territorial e aberto."
+   },
+   "dica": "O nome do componente já diz que o cuidado é especializado e psicossocial.",
+   "dicaBolso": "CAPS = psicossocial especializada.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.216/2001 e Portaria GM/MS nº 3.088/2011 (RAPS).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Os Serviços Residenciais Terapêuticos (SRT) da RAPS destinam-se a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tratamento de crises agudas com internação breve."
+    },
+    {
+     "letra": "B",
+     "texto": "moradia de pessoas egressas de longas internações psiquiátricas, sem suporte familiar."
+    },
+    {
+     "letra": "C",
+     "texto": "atendimento ambulatorial a quem mantém vínculo familiar."
+    },
+    {
+     "letra": "D",
+     "texto": "custódia de pessoas em medida de segurança."
+    },
+    {
+     "letra": "E",
+     "texto": "acolhimento de urgência pelo serviço móvel."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Os SRT são casas que acolhem egressos de internações de longa permanência sem suporte social, no componente de desinstitucionalização. Crise aguda e urgência são tratadas em outros serviços da rede.",
+   "aula": {
+    "titulo": "Rede de Atenção Psicossocial (RAPS)",
+    "texto": "A RAPS (Portaria GM/MS 3.088/2011) tem componentes: **Atenção Básica**; **Atenção Psicossocial Especializada (CAPS)**; **Urgência e Emergência** (SAMU, UPA); **Atenção Residencial de Caráter Transitório**; **Atenção Hospitalar**; **Desinstitucionalização** (Serviços Residenciais Terapêuticos e Programa de Volta para Casa); **Reabilitação Psicossocial**.",
+    "exemplos": [
+     "CAPS: serviço aberto e comunitário, com equipe multiprofissional.",
+     "SRT: casas para quem saiu de longas internações."
+    ],
+    "macete": "CAPS é o especializado; SRT e Volta para Casa desinstitucionalizam.",
+    "atencao": "O CAPS não é porta de internação: é serviço territorial e aberto."
+   },
+   "dica": "É uma casa para morar, não um serviço de internação.",
+   "dicaBolso": "SRT é moradia, não internação.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.216/2001 e Portaria GM/MS nº 3.088/2011 (RAPS).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O Programa de Volta para Casa, previsto na Lei 10.708/2003, consiste em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "criação de leitos em hospitais psiquiátricos."
+    },
+    {
+     "letra": "B",
+     "texto": "atendimento domiciliar de urgência psiquiátrica."
+    },
+    {
+     "letra": "C",
+     "texto": "curso de saúde mental para agentes comunitários."
+    },
+    {
+     "letra": "D",
+     "texto": "auxílio-reabilitação psicossocial a pessoas egressas de longas internações."
+    },
+    {
+     "letra": "E",
+     "texto": "financiamento de internações compulsórias."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O programa paga auxílio-reabilitação psicossocial a pessoas com transtorno mental egressas de internações de longa permanência, para apoiar sua reinserção social. Não se destina a ampliar leitos psiquiátricos.",
+   "aula": {
+    "titulo": "Rede de Atenção Psicossocial (RAPS)",
+    "texto": "A RAPS (Portaria GM/MS 3.088/2011) tem componentes: **Atenção Básica**; **Atenção Psicossocial Especializada (CAPS)**; **Urgência e Emergência** (SAMU, UPA); **Atenção Residencial de Caráter Transitório**; **Atenção Hospitalar**; **Desinstitucionalização** (Serviços Residenciais Terapêuticos e Programa de Volta para Casa); **Reabilitação Psicossocial**.",
+    "exemplos": [
+     "CAPS: serviço aberto e comunitário, com equipe multiprofissional.",
+     "SRT: casas para quem saiu de longas internações."
+    ],
+    "macete": "CAPS é o especializado; SRT e Volta para Casa desinstitucionalizam.",
+    "atencao": "O CAPS não é porta de internação: é serviço territorial e aberto."
+   },
+   "dica": "O nome indica a volta para a vida em comunidade.",
+   "dicaBolso": "Volta para casa: auxílio para a reinserção.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.216/2001 e Portaria GM/MS nº 3.088/2011 (RAPS).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Diante de paciente com delírio persecutório, a conduta de enfermagem mais adequada é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "concordar com o conteúdo para ganhar sua confiança."
+    },
+    {
+     "letra": "B",
+     "texto": "acolher o sofrimento, sem confirmar nem discutir o delírio, com atitude calma."
+    },
+    {
+     "letra": "C",
+     "texto": "argumentar logicamente até convencê-lo do erro."
+    },
+    {
+     "letra": "D",
+     "texto": "ignorar a queixa e afastar-se do paciente."
+    },
+    {
+     "letra": "E",
+     "texto": "conter fisicamente de imediato, sem tentar o diálogo."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Concordar reforça o delírio e discutir gera confronto; ambos prejudicam o vínculo. O adequado é acolher a emoção (medo) e manter postura calma e segura. Contenção não é a primeira escolha.",
+   "aula": {
+    "titulo": "Cuidado de enfermagem em saúde mental",
+    "texto": "O cuidado se baseia em **vínculo**, **escuta qualificada** e **comunicação clara**. No **delírio**, não se confirma nem se discute o conteúdo: acolhe-se o sofrimento. Diante de **risco de suicídio**, pergunta-se **de forma direta** e comunica-se a equipe; perguntar não induz o ato. A **contenção mecânica** é **excepcional**, só quando outras medidas falham, com monitoramento contínuo e registro em prontuário.",
+    "exemplos": [
+     "Delírio de perseguição: \"Percebo que você está com medo; estou aqui para ajudar.\"",
+     "Ideação suicida: perguntar se há plano e retirar meios de risco, conforme protocolo."
+    ],
+    "macete": "Acolher, não confrontar; perguntar sem medo; conter só em último caso.",
+    "atencao": "Contenção nunca é castigo e exige registro e reavaliação."
+   },
+   "dica": "O delírio não se corrige com lógica nem se alimenta com concordância.",
+   "dicaBolso": "Acolher a emoção, não o delírio.",
+   "fonte": "Autoral (Fuse Aprova). Base: Cuidado de enfermagem em saúde mental (Ministério da Saúde) e Lei nº 10.216/2001.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Ao suspeitar que um paciente tem ideias de suicídio, o profissional de enfermagem deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "evitar o assunto para não induzir o ato."
+    },
+    {
+     "letra": "B",
+     "texto": "prometer sigilo absoluto, mesmo diante do risco."
+    },
+    {
+     "letra": "C",
+     "texto": "deixar o paciente sozinho para refletir."
+    },
+    {
+     "letra": "D",
+     "texto": "perguntar de forma direta e acolhedora sobre as ideias e comunicar a equipe."
+    },
+    {
+     "letra": "E",
+     "texto": "minimizar o relato, dizendo que a fase passará."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Perguntar diretamente não induz ao suicídio e abre espaço para o cuidado. O sigilo não é absoluto quando há risco de vida, e deixar o paciente só ou minimizar o sofrimento aumenta o risco.",
+   "aula": {
+    "titulo": "Cuidado de enfermagem em saúde mental",
+    "texto": "O cuidado se baseia em **vínculo**, **escuta qualificada** e **comunicação clara**. No **delírio**, não se confirma nem se discute o conteúdo: acolhe-se o sofrimento. Diante de **risco de suicídio**, pergunta-se **de forma direta** e comunica-se a equipe; perguntar não induz o ato. A **contenção mecânica** é **excepcional**, só quando outras medidas falham, com monitoramento contínuo e registro em prontuário.",
+    "exemplos": [
+     "Delírio de perseguição: \"Percebo que você está com medo; estou aqui para ajudar.\"",
+     "Ideação suicida: perguntar se há plano e retirar meios de risco, conforme protocolo."
+    ],
+    "macete": "Acolher, não confrontar; perguntar sem medo; conter só em último caso.",
+    "atencao": "Contenção nunca é castigo e exige registro e reavaliação."
+   },
+   "dica": "Perguntar sobre o tema não provoca o ato.",
+   "dicaBolso": "Pergunte direto, acolha e avise a equipe.",
+   "fonte": "Autoral (Fuse Aprova). Base: Cuidado de enfermagem em saúde mental (Ministério da Saúde) e Lei nº 10.216/2001.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Sobre a contenção mecânica de pacientes em saúde mental, é correto afirmar que ela:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é excepcional, usada após esgotadas outras medidas, com monitoramento e registro em prontuário."
+    },
+    {
+     "letra": "B",
+     "texto": "pode ser aplicada como punição por desobediência."
+    },
+    {
+     "letra": "C",
+     "texto": "dispensa registro por ser procedimento de rotina."
+    },
+    {
+     "letra": "D",
+     "texto": "dispensa reavaliação periódica pela equipe."
+    },
+    {
+     "letra": "E",
+     "texto": "é recomendada de rotina a todo paciente agitado."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A contenção é medida excepcional, indicada só quando as demais estratégias falham, com observação contínua, reavaliação e registro. Usá-la como castigo ou rotina é inadmissível.",
+   "aula": {
+    "titulo": "Cuidado de enfermagem em saúde mental",
+    "texto": "O cuidado se baseia em **vínculo**, **escuta qualificada** e **comunicação clara**. No **delírio**, não se confirma nem se discute o conteúdo: acolhe-se o sofrimento. Diante de **risco de suicídio**, pergunta-se **de forma direta** e comunica-se a equipe; perguntar não induz o ato. A **contenção mecânica** é **excepcional**, só quando outras medidas falham, com monitoramento contínuo e registro em prontuário.",
+    "exemplos": [
+     "Delírio de perseguição: \"Percebo que você está com medo; estou aqui para ajudar.\"",
+     "Ideação suicida: perguntar se há plano e retirar meios de risco, conforme protocolo."
+    ],
+    "macete": "Acolher, não confrontar; perguntar sem medo; conter só em último caso.",
+    "atencao": "Contenção nunca é castigo e exige registro e reavaliação."
+   },
+   "dica": "Pense em medida extrema e acompanhada.",
+   "dicaBolso": "Contenção: exceção, vigilância e registro.",
+   "fonte": "Autoral (Fuse Aprova). Base: Cuidado de enfermagem em saúde mental (Ministério da Saúde) e Lei nº 10.216/2001.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a NR-32, em relação às agulhas utilizadas na assistência:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o reencape é permitido com as duas mãos."
+    },
+    {
+     "letra": "B",
+     "texto": "podem ser descartadas em saco de lixo comum."
+    },
+    {
+     "letra": "C",
+     "texto": "é vedado o reencape e a desconexão manual."
+    },
+    {
+     "letra": "D",
+     "texto": "podem ser dobradas para facilitar o descarte."
+    },
+    {
+     "letra": "E",
+     "texto": "devem ser guardadas na bolsa até o fim do plantão."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A NR-32 veda o reencape e a desconexão manual de agulhas. O descarte é feito em recipiente rígido no local de uso, nunca em lixo comum.",
+   "aula": {
+    "titulo": "NR-32: serviços de saúde",
+    "texto": "A NR-32 trata da segurança do trabalhador de saúde. **Reencape e desconexão manual de agulhas são vedados**. Perfurocortantes vão para **recipiente rígido**, com **limite máximo de enchimento a 5 cm abaixo do bocal**. São vedados, nos postos de trabalho, **adornos, calçados abertos**, alimentos e fumo. O empregador deve fornecer **EPI** e a **vacinação** (tétano, difteria e hepatite B) gratuitamente.",
+    "exemplos": [
+     "Agulha usada vai direto ao coletor, sem reencapar.",
+     "Sandália aberta no plantão contraria a NR-32."
+    ],
+    "macete": "Sem reencape, sem adorno, sem chinelo; coletor até 5 cm do bocal.",
+    "atencao": "O descarte é feito no local onde o material foi usado."
+   },
+   "dica": "O risco do reencape é a picada na própria mão.",
+   "dicaBolso": "Agulha usada: nada de reencape.",
+   "fonte": "Autoral (Fuse Aprova). Base: NR-32 (Ministério do Trabalho) e Protocolo de Exposição a Materiais Biológicos do Ministério da Saúde.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a NR-32, o limite máximo de enchimento do recipiente rígido de descarte de perfurocortantes deve estar localizado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ao nível do bocal."
+    },
+    {
+     "letra": "B",
+     "texto": "1 cm abaixo do bocal."
+    },
+    {
+     "letra": "C",
+     "texto": "2 cm abaixo do bocal."
+    },
+    {
+     "letra": "D",
+     "texto": "3 cm abaixo do bocal."
+    },
+    {
+     "letra": "E",
+     "texto": "5 cm abaixo do bocal."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A NR-32 fixa o limite máximo de enchimento a 5 cm abaixo do bocal, o que evita acidente ao introduzir novos materiais. Níveis mais altos, como o do bocal ou 1, 2 e 3 cm abaixo, deixam pouca margem e ultrapassam o limite.",
+   "aula": {
+    "titulo": "NR-32: serviços de saúde",
+    "texto": "A NR-32 trata da segurança do trabalhador de saúde. **Reencape e desconexão manual de agulhas são vedados**. Perfurocortantes vão para **recipiente rígido**, com **limite máximo de enchimento a 5 cm abaixo do bocal**. São vedados, nos postos de trabalho, **adornos, calçados abertos**, alimentos e fumo. O empregador deve fornecer **EPI** e a **vacinação** (tétano, difteria e hepatite B) gratuitamente.",
+    "exemplos": [
+     "Agulha usada vai direto ao coletor, sem reencapar.",
+     "Sandália aberta no plantão contraria a NR-32."
+    ],
+    "macete": "Sem reencape, sem adorno, sem chinelo; coletor até 5 cm do bocal.",
+    "atencao": "O descarte é feito no local onde o material foi usado."
+   },
+   "dica": "O limite deixa uma folga visível abaixo da abertura.",
+   "dicaBolso": "Coletor: máximo 5 cm abaixo do bocal.",
+   "fonte": "Autoral (Fuse Aprova). Base: NR-32 (Ministério do Trabalho) e Protocolo de Exposição a Materiais Biológicos do Ministério da Saúde.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A NR-32 veda, nos postos de trabalho dos serviços de saúde, o uso de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "calçados fechados e antiderrapantes."
+    },
+    {
+     "letra": "B",
+     "texto": "luvas de procedimento na assistência."
+    },
+    {
+     "letra": "C",
+     "texto": "adornos e de calçados abertos."
+    },
+    {
+     "letra": "D",
+     "texto": "óculos de proteção em respingos."
+    },
+    {
+     "letra": "E",
+     "texto": "cabelos presos durante a assistência."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A norma proíbe adornos e calçados abertos no posto de trabalho. Os demais itens são medidas de proteção recomendadas.",
+   "aula": {
+    "titulo": "NR-32: serviços de saúde",
+    "texto": "A NR-32 trata da segurança do trabalhador de saúde. **Reencape e desconexão manual de agulhas são vedados**. Perfurocortantes vão para **recipiente rígido**, com **limite máximo de enchimento a 5 cm abaixo do bocal**. São vedados, nos postos de trabalho, **adornos, calçados abertos**, alimentos e fumo. O empregador deve fornecer **EPI** e a **vacinação** (tétano, difteria e hepatite B) gratuitamente.",
+    "exemplos": [
+     "Agulha usada vai direto ao coletor, sem reencapar.",
+     "Sandália aberta no plantão contraria a NR-32."
+    ],
+    "macete": "Sem reencape, sem adorno, sem chinelo; coletor até 5 cm do bocal.",
+    "atencao": "O descarte é feito no local onde o material foi usado."
+   },
+   "dica": "São itens que aumentam o risco de contaminação ou de lesão.",
+   "dicaBolso": "Sem adorno e sem calçado aberto.",
+   "fonte": "Autoral (Fuse Aprova). Base: NR-32 (Ministério do Trabalho) e Protocolo de Exposição a Materiais Biológicos do Ministério da Saúde.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Um técnico de enfermagem se perfura com agulha usada em paciente. A primeira conduta no local da exposição é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "espremer o local para fazê-lo sangrar."
+    },
+    {
+     "letra": "B",
+     "texto": "aplicar éter ou hipoclorito sobre a lesão."
+    },
+    {
+     "letra": "C",
+     "texto": "aguardar o fim do plantão para buscar atendimento."
+    },
+    {
+     "letra": "D",
+     "texto": "cobrir com curativo oclusivo sem limpar."
+    },
+    {
+     "letra": "E",
+     "texto": "lavar exaustivamente com água e sabão."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A lavagem com água e sabão reduz a carga de material contaminante. Espremer, usar éter ou hipoclorito agrava a lesão. Deve-se buscar atendimento logo, pois a profilaxia é sensível ao tempo.",
+   "aula": {
+    "titulo": "Acidente com material biológico",
+    "texto": "Conduta imediata: **lavar exaustivamente com água e sabão** em pele; **água ou soro fisiológico** em mucosas. **Não espremer** nem usar éter ou hipoclorito. Depois, comunicar a chefia, avaliar o paciente-fonte e procurar atendimento. A **PEP para HIV** deve começar o **mais cedo possível**, com limite de **72 horas**, e dura **28 dias**. Há **notificação compulsória** e emissão de **CAT** quando for segurado do Regime Geral.",
+    "exemplos": [
+     "Picada com agulha: água e sabão, depois avaliação.",
+     "Respingo ocular: lavagem com água ou SF 0,9%."
+    ],
+    "macete": "Lava, não espreme; PEP o quanto antes, limite 72 h.",
+    "atencao": "Não esperar o fim do plantão: o tempo conta."
+   },
+   "dica": "A medida é simples e imediata; produtos irritantes não ajudam.",
+   "dicaBolso": "Pele: água e sabão; não espremer.",
+   "fonte": "Autoral (Fuse Aprova). Base: NR-32 (Ministério do Trabalho) e Protocolo de Exposição a Materiais Biológicos do Ministério da Saúde.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Após respingo de sangue na mucosa ocular, a conduta imediata é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aplicar colírio antisséptico à base de iodo."
+    },
+    {
+     "letra": "B",
+     "texto": "lavar abundantemente com água ou soro fisiológico 0,9%."
+    },
+    {
+     "letra": "C",
+     "texto": "friccionar os olhos com gaze seca."
+    },
+    {
+     "letra": "D",
+     "texto": "esperar sintomas para procurar a equipe."
+    },
+    {
+     "letra": "E",
+     "texto": "lavar com sabão e escova macia."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Mucosas são lavadas com água ou soro fisiológico em abundância. Produtos antissépticos, atrito ou espera pioram a lesão e atrasam a profilaxia.",
+   "aula": {
+    "titulo": "Acidente com material biológico",
+    "texto": "Conduta imediata: **lavar exaustivamente com água e sabão** em pele; **água ou soro fisiológico** em mucosas. **Não espremer** nem usar éter ou hipoclorito. Depois, comunicar a chefia, avaliar o paciente-fonte e procurar atendimento. A **PEP para HIV** deve começar o **mais cedo possível**, com limite de **72 horas**, e dura **28 dias**. Há **notificação compulsória** e emissão de **CAT** quando for segurado do Regime Geral.",
+    "exemplos": [
+     "Picada com agulha: água e sabão, depois avaliação.",
+     "Respingo ocular: lavagem com água ou SF 0,9%."
+    ],
+    "macete": "Lava, não espreme; PEP o quanto antes, limite 72 h.",
+    "atencao": "Não esperar o fim do plantão: o tempo conta."
+   },
+   "dica": "Mucosa não recebe sabão nem antisséptico.",
+   "dicaBolso": "Mucosa: água ou SF.",
+   "fonte": "Autoral (Fuse Aprova). Base: NR-32 (Ministério do Trabalho) e Protocolo de Exposição a Materiais Biológicos do Ministério da Saúde.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo o PCDT de Profilaxia Pós-Exposição (PEP) ao HIV do Ministério da Saúde, a PEP deve ser iniciada o mais precocemente possível, tendo como limite:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "24 horas após a exposição."
+    },
+    {
+     "letra": "B",
+     "texto": "48 horas após a exposição."
+    },
+    {
+     "letra": "C",
+     "texto": "7 dias após a exposição."
+    },
+    {
+     "letra": "D",
+     "texto": "72 horas após a exposição."
+    },
+    {
+     "letra": "E",
+     "texto": "15 dias após a exposição."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O protocolo trata a exposição como urgência: a PEP começa o mais cedo possível, com limite de 72 horas após a exposição, e dura 28 dias. Depois de 72 horas a profilaxia não é mais indicada.",
+   "aula": {
+    "titulo": "Acidente com material biológico",
+    "texto": "Conduta imediata: **lavar exaustivamente com água e sabão** em pele; **água ou soro fisiológico** em mucosas. **Não espremer** nem usar éter ou hipoclorito. Depois, comunicar a chefia, avaliar o paciente-fonte e procurar atendimento. A **PEP para HIV** deve começar o **mais cedo possível**, com limite de **72 horas**, e dura **28 dias**. Há **notificação compulsória** e emissão de **CAT** quando for segurado do Regime Geral.",
+    "exemplos": [
+     "Picada com agulha: água e sabão, depois avaliação.",
+     "Respingo ocular: lavagem com água ou SF 0,9%."
+    ],
+    "macete": "Lava, não espreme; PEP o quanto antes, limite 72 h.",
+    "atencao": "Não esperar o fim do plantão: o tempo conta."
+   },
+   "dica": "Quanto antes, melhor; o limite é de três dias.",
+   "dicaBolso": "PEP: o quanto antes, limite 72 h, por 28 dias.",
+   "fonte": "Autoral (Fuse Aprova). Base: NR-32 (Ministério do Trabalho) e Protocolo de Exposição a Materiais Biológicos do Ministério da Saúde.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No Regime Geral, a Comunicação de Acidente de Trabalho (CAT) deve ser emitida pelo empregador até o:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "primeiro dia útil seguinte ao da ocorrência, e imediatamente em caso de morte."
+    },
+    {
+     "letra": "B",
+     "texto": "décimo dia útil após o acidente, em qualquer caso."
+    },
+    {
+     "letra": "C",
+     "texto": "último dia do mês em que ocorreu o acidente."
+    },
+    {
+     "letra": "D",
+     "texto": "trigésimo dia após a alta do trabalhador."
+    },
+    {
+     "letra": "E",
+     "texto": "momento em que o trabalhador solicitar."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A Lei 8.213/1991 (art. 22) fixa o prazo do primeiro dia útil seguinte ao da ocorrência e a comunicação imediata em caso de morte. Servidores com regime próprio seguem a norma de seu ente.",
+   "aula": {
+    "titulo": "CAT e vacinação do trabalhador",
+    "texto": "A **CAT** (Comunicação de Acidente de Trabalho) é emitida pelo empregador **até o primeiro dia útil seguinte** ao da ocorrência e **imediatamente em caso de morte** (Lei 8.213/1991, art. 22). O **esquema da vacina de hepatite B** tem **3 doses (0, 1 e 6 meses)**, com conferência posterior de anti-HBs.",
+    "exemplos": [
+     "Acidente em segunda-feira: CAT até terça-feira.",
+     "Doses da hepatite B: hoje, em 1 mês e em 6 meses."
+    ],
+    "macete": "CAT: primeiro dia útil; hepatite B: 0-1-6.",
+    "atencao": "Servidor estatutário segue o regime próprio de seu ente."
+   },
+   "dica": "O prazo é curto: o dia útil seguinte.",
+   "dicaBolso": "CAT: no dia útil seguinte.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.213/1991, art. 22 (CAT).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O esquema habitual de vacinação contra hepatite B para profissionais de saúde é composto por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dose única."
+    },
+    {
+     "letra": "B",
+     "texto": "2 doses, com intervalo de 1 ano."
+    },
+    {
+     "letra": "C",
+     "texto": "5 doses, uma a cada semana."
+    },
+    {
+     "letra": "D",
+     "texto": "3 doses, nos meses 0, 1 e 6."
+    },
+    {
+     "letra": "E",
+     "texto": "4 doses, nos meses 0, 1, 2 e 12."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O esquema padrão da hepatite B é de três doses (0, 1 e 6 meses). Após o esquema, é recomendável conferir o anti-HBs para saber se houve resposta.",
+   "aula": {
+    "titulo": "CAT e vacinação do trabalhador",
+    "texto": "A **CAT** (Comunicação de Acidente de Trabalho) é emitida pelo empregador **até o primeiro dia útil seguinte** ao da ocorrência e **imediatamente em caso de morte** (Lei 8.213/1991, art. 22). O **esquema da vacina de hepatite B** tem **3 doses (0, 1 e 6 meses)**, com conferência posterior de anti-HBs.",
+    "exemplos": [
+     "Acidente em segunda-feira: CAT até terça-feira.",
+     "Doses da hepatite B: hoje, em 1 mês e em 6 meses."
+    ],
+    "macete": "CAT: primeiro dia útil; hepatite B: 0-1-6.",
+    "atencao": "Servidor estatutário segue o regime próprio de seu ente."
+   },
+   "dica": "São três doses espaçadas ao longo de seis meses.",
+   "dicaBolso": "Hepatite B: 0, 1 e 6 meses.",
+   "fonte": "Autoral (Fuse Aprova). Base: NR-32 (Ministério do Trabalho) e Protocolo de Exposição a Materiais Biológicos do Ministério da Saúde.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Durante a infusão de dieta enteral, a cabeceira do leito deve ficar elevada entre:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "30° e 45°."
+    },
+    {
+     "letra": "B",
+     "texto": "0° e 10°, em decúbito horizontal."
+    },
+    {
+     "letra": "C",
+     "texto": "10° e 20°."
+    },
+    {
+     "letra": "D",
+     "texto": "70° e 80°."
+    },
+    {
+     "letra": "E",
+     "texto": "abaixo de 0°, com a cabeça mais baixa."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A elevação de 30° a 45° reduz o risco de refluxo e de broncoaspiração. Deitado ou com a cabeça baixa, o risco aumenta.",
+   "aula": {
+    "titulo": "Nutrição enteral: cuidados",
+    "texto": "Mantenha a **cabeceira elevada de 30° a 45°** durante e após a dieta. A **radiografia** é o método padrão-ouro para confirmar a posição da sonda; ausculta de ar não é confiável. **Lave a sonda com água filtrada** antes e depois da dieta e de cada medicamento. Medicamentos são **dados um a um, diluídos**, nunca misturados à dieta. Sinais de aspiração (tosse, dispneia, cianose): **pare a infusão** e comunique.",
+    "exemplos": [
+     "Sonda obstruída por medicamento macerado misturado à dieta.",
+     "Tosse e dispneia na infusão: parar, manter cabeceira elevada e chamar o enfermeiro."
+    ],
+    "macete": "30 a 45 graus, água na sonda, um remédio por vez.",
+    "atencao": "Comprimidos de liberação prolongada ou entérica não se maceram."
+   },
+   "dica": "Meio termo entre deitado e sentado.",
+   "dicaBolso": "Cabeceira de 30 a 45 graus.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa nº 503/2021 e boas práticas de terapia nutricional.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Antes e depois da administração de dieta ou de medicamento por sonda enteral, deve-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "injetar ar para desobstruir."
+    },
+    {
+     "letra": "B",
+     "texto": "usar soro glicosado a 50% para evitar entupimento."
+    },
+    {
+     "letra": "C",
+     "texto": "lavar a sonda com água filtrada, no volume definido em protocolo."
+    },
+    {
+     "letra": "D",
+     "texto": "lavar só ao final da dieta, com suco de fruta."
+    },
+    {
+     "letra": "E",
+     "texto": "dispensar a lavagem quando a dieta é industrializada."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A lavagem com água filtrada ou potável previne obstrução e deposição de resíduos. Ar, glicose hipertônica ou suco não são indicados.",
+   "aula": {
+    "titulo": "Nutrição enteral: cuidados",
+    "texto": "Mantenha a **cabeceira elevada de 30° a 45°** durante e após a dieta. A **radiografia** é o método padrão-ouro para confirmar a posição da sonda; ausculta de ar não é confiável. **Lave a sonda com água filtrada** antes e depois da dieta e de cada medicamento. Medicamentos são **dados um a um, diluídos**, nunca misturados à dieta. Sinais de aspiração (tosse, dispneia, cianose): **pare a infusão** e comunique.",
+    "exemplos": [
+     "Sonda obstruída por medicamento macerado misturado à dieta.",
+     "Tosse e dispneia na infusão: parar, manter cabeceira elevada e chamar o enfermeiro."
+    ],
+    "macete": "30 a 45 graus, água na sonda, um remédio por vez.",
+    "atencao": "Comprimidos de liberação prolongada ou entérica não se maceram."
+   },
+   "dica": "O líquido de limpeza é o mais simples e seguro.",
+   "dicaBolso": "Sonda: água antes e depois.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa nº 503/2021 e boas práticas de terapia nutricional.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Ao administrar vários medicamentos por sonda enteral, o técnico de enfermagem deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "triturar todos juntos e misturar à dieta."
+    },
+    {
+     "letra": "B",
+     "texto": "macerar também comprimidos de liberação prolongada."
+    },
+    {
+     "letra": "C",
+     "texto": "misturar os fármacos ao frasco da dieta."
+    },
+    {
+     "letra": "D",
+     "texto": "dispensar a lavagem entre os medicamentos."
+    },
+    {
+     "letra": "E",
+     "texto": "dar cada medicamento separadamente, diluído, lavando a sonda entre eles."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Misturar fármacos pode causar interações e obstrução. Formas de liberação prolongada ou entérica não devem ser maceradas, pois isso altera a absorção e pode ser perigoso.",
+   "aula": {
+    "titulo": "Nutrição enteral: cuidados",
+    "texto": "Mantenha a **cabeceira elevada de 30° a 45°** durante e após a dieta. A **radiografia** é o método padrão-ouro para confirmar a posição da sonda; ausculta de ar não é confiável. **Lave a sonda com água filtrada** antes e depois da dieta e de cada medicamento. Medicamentos são **dados um a um, diluídos**, nunca misturados à dieta. Sinais de aspiração (tosse, dispneia, cianose): **pare a infusão** e comunique.",
+    "exemplos": [
+     "Sonda obstruída por medicamento macerado misturado à dieta.",
+     "Tosse e dispneia na infusão: parar, manter cabeceira elevada e chamar o enfermeiro."
+    ],
+    "macete": "30 a 45 graus, água na sonda, um remédio por vez.",
+    "atencao": "Comprimidos de liberação prolongada ou entérica não se maceram."
+   },
+   "dica": "Pense em interações e entupimento.",
+   "dicaBolso": "Um por vez e lave entre eles.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa nº 503/2021 e boas práticas de terapia nutricional.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O método considerado padrão-ouro para confirmar o posicionamento da sonda enteral após a inserção é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a ausculta de ruído após injetar ar."
+    },
+    {
+     "letra": "B",
+     "texto": "a radiografia."
+    },
+    {
+     "letra": "C",
+     "texto": "a observação de bolhas em copo com água."
+    },
+    {
+     "letra": "D",
+     "texto": "a medida externa da sonda."
+    },
+    {
+     "letra": "E",
+     "texto": "a ausência de tosse durante a introdução."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A radiografia é o método de referência para confirmar a posição, sobretudo em sondas pós-pilóricas. Ausculta e bolhas são pouco confiáveis.",
+   "aula": {
+    "titulo": "Nutrição enteral: cuidados",
+    "texto": "Mantenha a **cabeceira elevada de 30° a 45°** durante e após a dieta. A **radiografia** é o método padrão-ouro para confirmar a posição da sonda; ausculta de ar não é confiável. **Lave a sonda com água filtrada** antes e depois da dieta e de cada medicamento. Medicamentos são **dados um a um, diluídos**, nunca misturados à dieta. Sinais de aspiração (tosse, dispneia, cianose): **pare a infusão** e comunique.",
+    "exemplos": [
+     "Sonda obstruída por medicamento macerado misturado à dieta.",
+     "Tosse e dispneia na infusão: parar, manter cabeceira elevada e chamar o enfermeiro."
+    ],
+    "macete": "30 a 45 graus, água na sonda, um remédio por vez.",
+    "atencao": "Comprimidos de liberação prolongada ou entérica não se maceram."
+   },
+   "dica": "O exame de imagem mostra onde a ponta está.",
+   "dicaBolso": "Posição da sonda: radiografia.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa nº 503/2021 e boas práticas de terapia nutricional.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Se o paciente apresentar tosse intensa e dispneia durante a infusão de dieta enteral, a conduta é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "reduzir o gotejamento e manter a dieta."
+    },
+    {
+     "letra": "B",
+     "texto": "abaixar a cabeceira para facilitar a respiração."
+    },
+    {
+     "letra": "C",
+     "texto": "aumentar o gotejamento para terminar logo."
+    },
+    {
+     "letra": "D",
+     "texto": "retirar a sonda e reintroduzi-la de imediato."
+    },
+    {
+     "letra": "E",
+     "texto": "interromper a infusão, manter a cabeceira elevada e comunicar a equipe."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Os sinais sugerem aspiração. Interromper a dieta, manter a cabeceira elevada e acionar o enfermeiro e o médico é a conduta segura. Abaixar a cabeceira aumenta o risco.",
+   "aula": {
+    "titulo": "Nutrição enteral: cuidados",
+    "texto": "Mantenha a **cabeceira elevada de 30° a 45°** durante e após a dieta. A **radiografia** é o método padrão-ouro para confirmar a posição da sonda; ausculta de ar não é confiável. **Lave a sonda com água filtrada** antes e depois da dieta e de cada medicamento. Medicamentos são **dados um a um, diluídos**, nunca misturados à dieta. Sinais de aspiração (tosse, dispneia, cianose): **pare a infusão** e comunique.",
+    "exemplos": [
+     "Sonda obstruída por medicamento macerado misturado à dieta.",
+     "Tosse e dispneia na infusão: parar, manter cabeceira elevada e chamar o enfermeiro."
+    ],
+    "macete": "30 a 45 graus, água na sonda, um remédio por vez.",
+    "atencao": "Comprimidos de liberação prolongada ou entérica não se maceram."
+   },
+   "dica": "Primeiro pare a entrada de dieta.",
+   "dicaBolso": "Tosse na dieta: pare e avise.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa nº 503/2021 e boas práticas de terapia nutricional.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A nutrição parenteral total, de alta osmolaridade, deve ser infundida por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "veia periférica do dorso da mão."
+    },
+    {
+     "letra": "B",
+     "texto": "acesso venoso central, de preferência exclusivo."
+    },
+    {
+     "letra": "C",
+     "texto": "via subcutânea no abdome."
+    },
+    {
+     "letra": "D",
+     "texto": "sonda nasoenteral em bolus."
+    },
+    {
+     "letra": "E",
+     "texto": "qualquer cateter, junto de outras medicações."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A alta osmolaridade lesa veias periféricas, por isso a NPT total vai por cateter venoso central, de preferência em via exclusiva para evitar incompatibilidades.",
+   "aula": {
+    "titulo": "Nutrição parenteral",
+    "texto": "A nutrição parenteral total (alta osmolaridade) exige **acesso venoso central**, de preferência **via exclusiva**. Não se adicionam medicamentos nem se infunde sangue na mesma via. A **interrupção abrupta** pode causar **hipoglicemia de rebote**. Use **bomba de infusão**, controle glicêmico e técnica asséptica rigorosa; a **troca do equipo** segue protocolo.",
+    "exemplos": [
+     "Bolsa de NPT em via exclusiva do CVC.",
+     "Atraso de bolsa: avisar a equipe para evitar queda de glicemia."
+    ],
+    "macete": "NPT: central, via exclusiva e sem desligar de uma vez.",
+    "atencao": "Cuidado com o risco de infecção de corrente sanguínea."
+   },
+   "dica": "O acesso precisa suportar solução muito concentrada.",
+   "dicaBolso": "NPT: central e exclusiva.",
+   "fonte": "Autoral (Fuse Aprova). Base: boas práticas de terapia de nutrição parenteral (Anvisa e diretrizes de sociedades de nutrição).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em relação à bolsa de nutrição parenteral, a conduta correta é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "adicionar eletrólitos na bolsa à beira do leito."
+    },
+    {
+     "letra": "B",
+     "texto": "infundir sangue na mesma via para poupar acesso."
+    },
+    {
+     "letra": "C",
+     "texto": "aquecer a bolsa em micro-ondas antes de usar."
+    },
+    {
+     "letra": "D",
+     "texto": "usar via exclusiva, sem adicionar medicamentos nem infundir outras soluções na linha."
+    },
+    {
+     "letra": "E",
+     "texto": "usar a mesma linha para coletar exames de rotina."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A manipulação à beira do leito e o uso da linha para outros fins aumentam o risco de contaminação e de incompatibilidade. A bolsa é preparada em central própria e a via deve ser dedicada.",
+   "aula": {
+    "titulo": "Nutrição parenteral",
+    "texto": "A nutrição parenteral total (alta osmolaridade) exige **acesso venoso central**, de preferência **via exclusiva**. Não se adicionam medicamentos nem se infunde sangue na mesma via. A **interrupção abrupta** pode causar **hipoglicemia de rebote**. Use **bomba de infusão**, controle glicêmico e técnica asséptica rigorosa; a **troca do equipo** segue protocolo.",
+    "exemplos": [
+     "Bolsa de NPT em via exclusiva do CVC.",
+     "Atraso de bolsa: avisar a equipe para evitar queda de glicemia."
+    ],
+    "macete": "NPT: central, via exclusiva e sem desligar de uma vez.",
+    "atencao": "Cuidado com o risco de infecção de corrente sanguínea."
+   },
+   "dica": "A via da NPT tem uso único.",
+   "dicaBolso": "NPT: via exclusiva e sem adições.",
+   "fonte": "Autoral (Fuse Aprova). Base: boas práticas de terapia de nutrição parenteral (Anvisa e diretrizes de sociedades de nutrição).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A interrupção abrupta da nutrição parenteral com alta oferta de glicose pode causar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "hipoglicemia de rebote."
+    },
+    {
+     "letra": "B",
+     "texto": "hiperglicemia grave."
+    },
+    {
+     "letra": "C",
+     "texto": "hipercalemia."
+    },
+    {
+     "letra": "D",
+     "texto": "hipertensão arterial."
+    },
+    {
+     "letra": "E",
+     "texto": "hipernatremia."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O organismo adaptado à infusão contínua de glicose mantém insulina elevada. Ao interromper de uma vez, a glicose cai e há risco de hipoglicemia de rebote.",
+   "aula": {
+    "titulo": "Nutrição parenteral",
+    "texto": "A nutrição parenteral total (alta osmolaridade) exige **acesso venoso central**, de preferência **via exclusiva**. Não se adicionam medicamentos nem se infunde sangue na mesma via. A **interrupção abrupta** pode causar **hipoglicemia de rebote**. Use **bomba de infusão**, controle glicêmico e técnica asséptica rigorosa; a **troca do equipo** segue protocolo.",
+    "exemplos": [
+     "Bolsa de NPT em via exclusiva do CVC.",
+     "Atraso de bolsa: avisar a equipe para evitar queda de glicemia."
+    ],
+    "macete": "NPT: central, via exclusiva e sem desligar de uma vez.",
+    "atencao": "Cuidado com o risco de infecção de corrente sanguínea."
+   },
+   "dica": "A insulina continua alta depois que a glicose some.",
+   "dicaBolso": "Parou a NPT de vez: açúcar cai.",
+   "fonte": "Autoral (Fuse Aprova). Base: boas práticas de terapia de nutrição parenteral (Anvisa e diretrizes de sociedades de nutrição).",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "A visita domiciliar na Estratégia Saúde da Família tem como finalidade principal:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "substituir qualquer consulta na unidade de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "fiscalizar o cumprimento das orientações pela família."
+    },
+    {
+     "letra": "C",
+     "texto": "conhecer o contexto do usuário e da família, apoiar o cuidado e fortalecer o vínculo."
+    },
+    {
+     "letra": "D",
+     "texto": "realizar procedimentos hospitalares complexos."
+    },
+    {
+     "letra": "E",
+     "texto": "cadastrar apenas pessoas com doenças crônicas."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A visita aproxima a equipe da realidade do usuário, apoia quem não consegue ir à unidade e fortalece o vínculo. Não substitui o serviço nem tem caráter de fiscalização.",
+   "aula": {
+    "titulo": "Visita domiciliar na ESF",
+    "texto": "A **visita domiciliar** conhece o **contexto familiar e social**, fortalece o **vínculo** e apoia o cuidado de quem tem dificuldade de ir à unidade. Exige planejamento, **higiene das mãos**, bolsa em superfície limpa, **descarte seguro** dos perfurocortantes (levados à unidade) e registro. Instrumentos: **genograma** (estrutura familiar) e **ecomapa** (rede de apoio).",
+    "exemplos": [
+     "Idoso acamado: visita para curativo e orientação ao cuidador.",
+     "Genograma: três gerações da família."
+    ],
+    "macete": "Visitar é vincular: mãos limpas e descarte levado de volta.",
+    "atencao": "Visita não substitui o seguimento na unidade quando há indicação."
+   },
+   "dica": "Visitar é cuidar e conhecer o território.",
+   "dicaBolso": "Visita: contexto, cuidado e vínculo.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção Básica (Portaria GM/MS nº 2.436/2017) e Portaria nº 825/2016.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Pela Política Nacional de Atenção Básica (Portaria 2.436/2017), a equipe de Saúde da Família é composta, no mínimo, por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "médico, enfermeiro, auxiliar ou técnico de enfermagem e agentes comunitários de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "médico, enfermeiro e dentista, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "enfermeiro, psicólogo, assistente social e nutricionista."
+    },
+    {
+     "letra": "D",
+     "texto": "médico, enfermeiro e agente de combate às endemias."
+    },
+    {
+     "letra": "E",
+     "texto": "médico e técnico de enfermagem, sem enfermeiro."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A composição mínima da eSF inclui médico, enfermeiro, auxiliar ou técnico de enfermagem e ACS. Equipes de saúde bucal são acrescidas, mas não formam o mínimo.",
+   "aula": {
+    "titulo": "Equipe de Saúde da Família e atributos da APS",
+    "texto": "Pela PNAB (Portaria 2.436/2017), a eSF tem, no mínimo, **médico, enfermeiro, auxiliar ou técnico de enfermagem e ACS**. O enfermeiro faz **consulta de enfermagem** e **supervisiona ACS e equipe de enfermagem**. Atributos da APS: **primeiro contato, longitudinalidade, integralidade e coordenação do cuidado**. Longitudinalidade é o **acompanhamento ao longo do tempo** com vínculo.",
+    "exemplos": [
+     "Hipertenso acompanhado pela mesma equipe por anos: longitudinalidade.",
+     "Enfermeiro supervisiona agentes comunitários."
+    ],
+    "macete": "Médico, enfermeiro, técnico e ACS; vínculo no tempo.",
+    "atencao": "Atenção domiciliar AD1 é da Atenção Básica."
+   },
+   "dica": "O agente comunitário faz parte da equipe mínima.",
+   "dicaBolso": "Médico, enfermeiro, técnico e ACS.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção Básica (Portaria GM/MS nº 2.436/2017) e Portaria nº 825/2016.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "É atribuição do enfermeiro da Estratégia Saúde da Família:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "executar apenas atividades administrativas."
+    },
+    {
+     "letra": "B",
+     "texto": "emitir atestado de óbito em todos os casos."
+    },
+    {
+     "letra": "C",
+     "texto": "realizar consulta de enfermagem e supervisionar o trabalho dos ACS e da equipe de enfermagem."
+    },
+    {
+     "letra": "D",
+     "texto": "realizar cirurgias ambulatoriais de pequeno porte."
+    },
+    {
+     "letra": "E",
+     "texto": "atender somente urgências, sem acompanhar grupos."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O enfermeiro realiza consulta de enfermagem, solicita exames e prescreve conforme protocolos, além de supervisionar ACS e técnicos. Não se limita ao trabalho administrativo.",
+   "aula": {
+    "titulo": "Equipe de Saúde da Família e atributos da APS",
+    "texto": "Pela PNAB (Portaria 2.436/2017), a eSF tem, no mínimo, **médico, enfermeiro, auxiliar ou técnico de enfermagem e ACS**. O enfermeiro faz **consulta de enfermagem** e **supervisiona ACS e equipe de enfermagem**. Atributos da APS: **primeiro contato, longitudinalidade, integralidade e coordenação do cuidado**. Longitudinalidade é o **acompanhamento ao longo do tempo** com vínculo.",
+    "exemplos": [
+     "Hipertenso acompanhado pela mesma equipe por anos: longitudinalidade.",
+     "Enfermeiro supervisiona agentes comunitários."
+    ],
+    "macete": "Médico, enfermeiro, técnico e ACS; vínculo no tempo.",
+    "atencao": "Atenção domiciliar AD1 é da Atenção Básica."
+   },
+   "dica": "Pense em cuidado direto e coordenação da equipe.",
+   "dicaBolso": "Enfermeiro consulta e supervisiona.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção Básica (Portaria GM/MS nº 2.436/2017) e Portaria nº 825/2016.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Ao chegar ao domicílio e antes de iniciar um procedimento, o profissional deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "colocar a bolsa de visita sobre a cama do paciente."
+    },
+    {
+     "letra": "B",
+     "texto": "dispensar a higiene das mãos se for usar luvas."
+    },
+    {
+     "letra": "C",
+     "texto": "lavar as mãos na pia sem sabão por falta de papel."
+    },
+    {
+     "letra": "D",
+     "texto": "descartar perfurocortantes na lixeira da residência."
+    },
+    {
+     "letra": "E",
+     "texto": "higienizar as mãos e dispor a bolsa de materiais em superfície limpa."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A higiene das mãos e a organização do material em local limpo protegem paciente e profissional. Luvas não substituem a higiene, e a cama é local contaminado.",
+   "aula": {
+    "titulo": "Visita domiciliar na ESF",
+    "texto": "A **visita domiciliar** conhece o **contexto familiar e social**, fortalece o **vínculo** e apoia o cuidado de quem tem dificuldade de ir à unidade. Exige planejamento, **higiene das mãos**, bolsa em superfície limpa, **descarte seguro** dos perfurocortantes (levados à unidade) e registro. Instrumentos: **genograma** (estrutura familiar) e **ecomapa** (rede de apoio).",
+    "exemplos": [
+     "Idoso acamado: visita para curativo e orientação ao cuidador.",
+     "Genograma: três gerações da família."
+    ],
+    "macete": "Visitar é vincular: mãos limpas e descarte levado de volta.",
+    "atencao": "Visita não substitui o seguimento na unidade quando há indicação."
+   },
+   "dica": "A bolsa não deve tocar áreas de repouso do paciente.",
+   "dicaBolso": "Visita: mãos limpas, bolsa limpa.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção Básica (Portaria GM/MS nº 2.436/2017) e Portaria nº 825/2016.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Os perfurocortantes usados durante uma visita domiciliar devem ser:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "descartados no lixo comum da residência."
+    },
+    {
+     "letra": "B",
+     "texto": "acondicionados em coletor rígido levado pelo profissional e descartados na unidade."
+    },
+    {
+     "letra": "C",
+     "texto": "reencapados e guardados na bolsa de materiais."
+    },
+    {
+     "letra": "D",
+     "texto": "entregues à família para descarte em garrafa."
+    },
+    {
+     "letra": "E",
+     "texto": "deixados em local alto da casa para recolhimento."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O profissional leva o coletor e o traz à unidade, que faz o descarte conforme o plano de resíduos. Deixar material na residência expõe a família ao risco.",
+   "aula": {
+    "titulo": "Visita domiciliar na ESF",
+    "texto": "A **visita domiciliar** conhece o **contexto familiar e social**, fortalece o **vínculo** e apoia o cuidado de quem tem dificuldade de ir à unidade. Exige planejamento, **higiene das mãos**, bolsa em superfície limpa, **descarte seguro** dos perfurocortantes (levados à unidade) e registro. Instrumentos: **genograma** (estrutura familiar) e **ecomapa** (rede de apoio).",
+    "exemplos": [
+     "Idoso acamado: visita para curativo e orientação ao cuidador.",
+     "Genograma: três gerações da família."
+    ],
+    "macete": "Visitar é vincular: mãos limpas e descarte levado de volta.",
+    "atencao": "Visita não substitui o seguimento na unidade quando há indicação."
+   },
+   "dica": "O resíduo volta com quem o gerou.",
+   "dicaBolso": "Perfurocortante: coletor levado e trazido.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa nº 222/2018 e NR-32.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na Atenção Primária à Saúde, a longitudinalidade significa:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "capacidade de resolver apenas casos agudos."
+    },
+    {
+     "letra": "B",
+     "texto": "atendimento restrito a faixas etárias específicas."
+    },
+    {
+     "letra": "C",
+     "texto": "encaminhamento automático ao especialista."
+    },
+    {
+     "letra": "D",
+     "texto": "acompanhamento do usuário ao longo do tempo, com vínculo à equipe."
+    },
+    {
+     "letra": "E",
+     "texto": "oferta de ações apenas em campanhas pontuais."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Longitudinalidade é o seguimento contínuo, por uma fonte regular de cuidado, ao longo do tempo. Os demais itens não descrevem esse atributo.",
+   "aula": {
+    "titulo": "Equipe de Saúde da Família e atributos da APS",
+    "texto": "Pela PNAB (Portaria 2.436/2017), a eSF tem, no mínimo, **médico, enfermeiro, auxiliar ou técnico de enfermagem e ACS**. O enfermeiro faz **consulta de enfermagem** e **supervisiona ACS e equipe de enfermagem**. Atributos da APS: **primeiro contato, longitudinalidade, integralidade e coordenação do cuidado**. Longitudinalidade é o **acompanhamento ao longo do tempo** com vínculo.",
+    "exemplos": [
+     "Hipertenso acompanhado pela mesma equipe por anos: longitudinalidade.",
+     "Enfermeiro supervisiona agentes comunitários."
+    ],
+    "macete": "Médico, enfermeiro, técnico e ACS; vínculo no tempo.",
+    "atencao": "Atenção domiciliar AD1 é da Atenção Básica."
+   },
+   "dica": "A palavra remete a longo prazo.",
+   "dicaBolso": "Longitudinal: ao longo do tempo.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção Básica (Portaria GM/MS nº 2.436/2017) e Portaria nº 825/2016.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na Atenção Domiciliar, a modalidade AD1 tem o cuidado sob responsabilidade da:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "equipe multiprofissional de atenção domiciliar (EMAD), exclusivamente."
+    },
+    {
+     "letra": "B",
+     "texto": "Atenção Básica, com apoio de outros serviços conforme necessidade."
+    },
+    {
+     "letra": "C",
+     "texto": "central do serviço móvel de urgência."
+    },
+    {
+     "letra": "D",
+     "texto": "equipe do hospital de referência, exclusivamente."
+    },
+    {
+     "letra": "E",
+     "texto": "equipe do Centro de Atenção Psicossocial."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A AD1 atende usuários estáveis com dificuldade de locomoção e é responsabilidade das equipes de Atenção Básica. As modalidades AD2 e AD3 têm EMAD e EMAP.",
+   "aula": {
+    "titulo": "Equipe de Saúde da Família e atributos da APS",
+    "texto": "Pela PNAB (Portaria 2.436/2017), a eSF tem, no mínimo, **médico, enfermeiro, auxiliar ou técnico de enfermagem e ACS**. O enfermeiro faz **consulta de enfermagem** e **supervisiona ACS e equipe de enfermagem**. Atributos da APS: **primeiro contato, longitudinalidade, integralidade e coordenação do cuidado**. Longitudinalidade é o **acompanhamento ao longo do tempo** com vínculo.",
+    "exemplos": [
+     "Hipertenso acompanhado pela mesma equipe por anos: longitudinalidade.",
+     "Enfermeiro supervisiona agentes comunitários."
+    ],
+    "macete": "Médico, enfermeiro, técnico e ACS; vínculo no tempo.",
+    "atencao": "Atenção domiciliar AD1 é da Atenção Básica."
+   },
+   "dica": "A modalidade mais simples é da atenção mais próxima do território.",
+   "dicaBolso": "AD1 é da Atenção Básica.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria GM/MS nº 825/2016 (Atenção Domiciliar).",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O genograma, usado na abordagem familiar, é um instrumento que representa:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o mapa de riscos do território."
+    },
+    {
+     "letra": "B",
+     "texto": "o fluxo de pacientes na unidade."
+    },
+    {
+     "letra": "C",
+     "texto": "o cronograma de visitas dos agentes."
+    },
+    {
+     "letra": "D",
+     "texto": "a estrutura da família e suas relações, em geral por três gerações."
+    },
+    {
+     "letra": "E",
+     "texto": "a rede de recursos comunitários externos, como igrejas e escolas."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O genograma é o desenho da árvore familiar, com vínculos e doenças. A rede de apoio externa é representada no ecomapa.",
+   "aula": {
+    "titulo": "Visita domiciliar na ESF",
+    "texto": "A **visita domiciliar** conhece o **contexto familiar e social**, fortalece o **vínculo** e apoia o cuidado de quem tem dificuldade de ir à unidade. Exige planejamento, **higiene das mãos**, bolsa em superfície limpa, **descarte seguro** dos perfurocortantes (levados à unidade) e registro. Instrumentos: **genograma** (estrutura familiar) e **ecomapa** (rede de apoio).",
+    "exemplos": [
+     "Idoso acamado: visita para curativo e orientação ao cuidador.",
+     "Genograma: três gerações da família."
+    ],
+    "macete": "Visitar é vincular: mãos limpas e descarte levado de volta.",
+    "atencao": "Visita não substitui o seguimento na unidade quando há indicação."
+   },
+   "dica": "Pense em uma árvore genealógica comentada.",
+   "dicaBolso": "Genograma: família; ecomapa: rede.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção Básica (Portaria GM/MS nº 2.436/2017) e Portaria nº 825/2016.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Entre os seis protocolos básicos de segurança do paciente do Ministério da Saúde (Portarias 1.377 e 2.095/2013) está o de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "prevenção de quedas."
+    },
+    {
+     "letra": "B",
+     "texto": "ampliação da oferta de leitos de terapia intensiva."
+    },
+    {
+     "letra": "C",
+     "texto": "padronização do uniforme dos profissionais."
+    },
+    {
+     "letra": "D",
+     "texto": "definição de horário fixo de visitas."
+    },
+    {
+     "letra": "E",
+     "texto": "redução do tempo de espera na triagem."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Os seis protocolos são: identificação do paciente, higiene das mãos, cirurgia segura, segurança na prescrição, uso e administração de medicamentos, prevenção de quedas e prevenção de lesão por pressão. Os demais itens não são protocolos de segurança do paciente.",
+   "aula": {
+    "titulo": "Metas de segurança: identificação e comunicação",
+    "texto": "Os **seis protocolos básicos de segurança do paciente**: 1) identificação do paciente; 2) higiene das mãos; 3) cirurgia segura; 4) segurança na prescrição, uso e administração de medicamentos; 5) prevenção de quedas; 6) prevenção de lesão por pressão. A comunicação efetiva atravessa todos eles. Na identificação use **ao menos dois identificadores** (nome completo e data de nascimento), nunca leito ou diagnóstico. **Ordem verbal só em emergência**, com **repetição (read-back)**.",
+    "exemplos": [
+     "Conferir pulseira: nome e data de nascimento.",
+     "Ordem verbal: repetir em voz alta e registrar em seguida."
+    ],
+    "macete": "Dois identificadores; repita a ordem verbal.",
+    "atencao": "Número de leito muda; não serve de identificador."
+   },
+   "dica": "Procure o item ligado a dano evitável ao paciente.",
+   "dicaBolso": "Seis protocolos: identificação, mãos, cirurgia, medicamentos, quedas e lesão por pressão.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Protocolos de Segurança do Paciente (Portarias 1.377 e 2.095/2013) e RDC Anvisa nº 36/2013.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na identificação segura do paciente, devem ser usados no mínimo dois identificadores, como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "número do leito e diagnóstico."
+    },
+    {
+     "letra": "B",
+     "texto": "nome e número do quarto."
+    },
+    {
+     "letra": "C",
+     "texto": "nome completo e data de nascimento."
+    },
+    {
+     "letra": "D",
+     "texto": "diagnóstico e nome do médico."
+    },
+    {
+     "letra": "E",
+     "texto": "apelido e nome do acompanhante."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Os identificadores devem ser estáveis e próprios da pessoa, como nome completo, data de nascimento e nome da mãe. Leito, quarto e diagnóstico mudam e não identificam.",
+   "aula": {
+    "titulo": "Metas de segurança: identificação e comunicação",
+    "texto": "Os **seis protocolos básicos de segurança do paciente**: 1) identificação do paciente; 2) higiene das mãos; 3) cirurgia segura; 4) segurança na prescrição, uso e administração de medicamentos; 5) prevenção de quedas; 6) prevenção de lesão por pressão. A comunicação efetiva atravessa todos eles. Na identificação use **ao menos dois identificadores** (nome completo e data de nascimento), nunca leito ou diagnóstico. **Ordem verbal só em emergência**, com **repetição (read-back)**.",
+    "exemplos": [
+     "Conferir pulseira: nome e data de nascimento.",
+     "Ordem verbal: repetir em voz alta e registrar em seguida."
+    ],
+    "macete": "Dois identificadores; repita a ordem verbal.",
+    "atencao": "Número de leito muda; não serve de identificador."
+   },
+   "dica": "Serve o que não muda com a transferência.",
+   "dicaBolso": "Nome completo e data de nascimento.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Protocolos de Segurança do Paciente (Portarias 1.377 e 2.095/2013) e RDC Anvisa nº 36/2013.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com os 5 momentos para higiene das mãos, ela deve ser realizada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas antes de iniciar o plantão."
+    },
+    {
+     "letra": "B",
+     "texto": "somente após contato com pacientes isolados."
+    },
+    {
+     "letra": "C",
+     "texto": "somente depois de calçar as luvas."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas ao final de cada turno."
+    },
+    {
+     "letra": "E",
+     "texto": "antes de procedimento asséptico."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Um dos 5 momentos é antes de procedimento asséptico, para evitar levar microrganismos ao paciente. Os outros: antes e após contato com o paciente, após risco de fluidos e após o entorno.",
+   "aula": {
+    "titulo": "Higiene das mãos",
+    "texto": "Os **5 momentos**: antes do contato com o paciente; antes de procedimento asséptico; após risco de exposição a fluidos; após contato com o paciente; após contato com o entorno. A **fricção com preparação alcoólica** dura **20 a 30 segundos**; a **lavagem com água e sabão** dura **40 a 60 segundos** e é obrigatória com **mãos visivelmente sujas**.",
+    "exemplos": [
+     "Antes de puncionar: higienizar e calçar luvas.",
+     "Mãos com sangue: água e sabão."
+    ],
+    "macete": "Álcool 20-30 s; sabão 40-60 s.",
+    "atencao": "Luvas não substituem a higiene das mãos."
+   },
+   "dica": "O momento protege o paciente de infecção.",
+   "dicaBolso": "Mãos antes do procedimento limpo.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Protocolos de Segurança do Paciente (Portarias 1.377 e 2.095/2013) e RDC Anvisa nº 36/2013.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A fricção das mãos com preparação alcoólica deve durar aproximadamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "5 a 10 segundos."
+    },
+    {
+     "letra": "B",
+     "texto": "10 a 15 segundos."
+    },
+    {
+     "letra": "C",
+     "texto": "20 a 30 segundos."
+    },
+    {
+     "letra": "D",
+     "texto": "40 a 60 segundos."
+    },
+    {
+     "letra": "E",
+     "texto": "2 minutos."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A fricção alcoólica dura de 20 a 30 segundos. A lavagem com água e sabão dura de 40 a 60 segundos e é obrigatória quando as mãos estão visivelmente sujas.",
+   "aula": {
+    "titulo": "Higiene das mãos",
+    "texto": "Os **5 momentos**: antes do contato com o paciente; antes de procedimento asséptico; após risco de exposição a fluidos; após contato com o paciente; após contato com o entorno. A **fricção com preparação alcoólica** dura **20 a 30 segundos**; a **lavagem com água e sabão** dura **40 a 60 segundos** e é obrigatória com **mãos visivelmente sujas**.",
+    "exemplos": [
+     "Antes de puncionar: higienizar e calçar luvas.",
+     "Mãos com sangue: água e sabão."
+    ],
+    "macete": "Álcool 20-30 s; sabão 40-60 s.",
+    "atencao": "Luvas não substituem a higiene das mãos."
+   },
+   "dica": "É menos tempo que a lavagem com sabão.",
+   "dicaBolso": "Álcool: 20 a 30 s.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Protocolos de Segurança do Paciente (Portarias 1.377 e 2.095/2013) e RDC Anvisa nº 36/2013.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Ao receber uma prescrição verbal em situação de emergência, o profissional deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "executar sem repetir para ganhar tempo."
+    },
+    {
+     "letra": "B",
+     "texto": "anotar de memória apenas ao fim do plantão."
+    },
+    {
+     "letra": "C",
+     "texto": "pedir a outro colega que confirme, sem falar com o prescritor."
+    },
+    {
+     "letra": "D",
+     "texto": "recusar sempre, mesmo em emergência."
+    },
+    {
+     "letra": "E",
+     "texto": "repetir a ordem em voz alta, aguardar a confirmação do prescritor e registrar depois."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A ordem verbal fica restrita à emergência e deve ser repetida (read-back) e confirmada, com registro posterior pelo prescritor. Isso reduz erros de comunicação.",
+   "aula": {
+    "titulo": "Metas de segurança: identificação e comunicação",
+    "texto": "Os **seis protocolos básicos de segurança do paciente**: 1) identificação do paciente; 2) higiene das mãos; 3) cirurgia segura; 4) segurança na prescrição, uso e administração de medicamentos; 5) prevenção de quedas; 6) prevenção de lesão por pressão. A comunicação efetiva atravessa todos eles. Na identificação use **ao menos dois identificadores** (nome completo e data de nascimento), nunca leito ou diagnóstico. **Ordem verbal só em emergência**, com **repetição (read-back)**.",
+    "exemplos": [
+     "Conferir pulseira: nome e data de nascimento.",
+     "Ordem verbal: repetir em voz alta e registrar em seguida."
+    ],
+    "macete": "Dois identificadores; repita a ordem verbal.",
+    "atencao": "Número de leito muda; não serve de identificador."
+   },
+   "dica": "Quem ouve, repete.",
+   "dicaBolso": "Ordem verbal: repete e confirma.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Protocolos de Segurança do Paciente (Portarias 1.377 e 2.095/2013) e RDC Anvisa nº 36/2013.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "São considerados medicamentos potencialmente perigosos (de alta vigilância):",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "antiácidos e protetores gástricos."
+    },
+    {
+     "letra": "B",
+     "texto": "insulinas, heparina e cloreto de potássio concentrado."
+    },
+    {
+     "letra": "C",
+     "texto": "vitaminas orais e suplementos."
+    },
+    {
+     "letra": "D",
+     "texto": "laxantes e antitussígenos."
+    },
+    {
+     "letra": "E",
+     "texto": "colírios lubrificantes."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Insulina, heparina, opioides e eletrólitos concentrados têm alto risco de dano grave em caso de erro, e pedem dupla checagem.",
+   "aula": {
+    "titulo": "Medicamentos de alta vigilância e erros",
+    "texto": "**Medicamentos potencialmente perigosos** têm maior chance de causar dano grave se usados errado: **insulinas, heparina, opioides, eletrólitos concentrados (KCl 19,1%), quimioterápicos**. Exigem dupla checagem. Diante de um **erro**, o profissional avalia o paciente, comunica e **notifica**, sem ocultar.",
+    "exemplos": [
+     "Dupla checagem de heparina antes de aplicar.",
+     "Erro de dose: avisar, monitorar e notificar."
+    ],
+    "macete": "Alta vigilância: insulina, heparina, opioide e eletrólito concentrado.",
+    "atencao": "Esconder o erro agrava o dano e a responsabilidade."
+   },
+   "dica": "O erro com eles costuma causar dano sério.",
+   "dicaBolso": "Alta vigilância: insulina, heparina e KCl.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Protocolos de Segurança do Paciente (Portarias 1.377 e 2.095/2013) e RDC Anvisa nº 36/2013.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A avaliação do risco de queda do paciente na admissão pode ser feita com a escala de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Braden."
+    },
+    {
+     "letra": "B",
+     "texto": "Glasgow."
+    },
+    {
+     "letra": "C",
+     "texto": "Apgar."
+    },
+    {
+     "letra": "D",
+     "texto": "Morse."
+    },
+    {
+     "letra": "E",
+     "texto": "Ramsay."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A escala de Morse mede risco de queda. Braden mede risco de lesão por pressão; Glasgow, nível de consciência; Apgar, vitalidade do recém-nascido; Ramsay, sedação.",
+   "aula": {
+    "titulo": "Quedas, lesão por pressão e RDC 36/2013",
+    "texto": "A **escala de Morse** avalia o **risco de queda**; a **de Braden**, o de **lesão por pressão**. A **RDC 36/2013** exige o **Núcleo de Segurança do Paciente (NSP)**, que elabora o **Plano de Segurança do Paciente**. Eventos adversos que evoluem para **óbito** são notificados em **72 horas**; os demais, até o **15º dia útil do mês seguinte**.",
+    "exemplos": [
+     "Idoso com risco alto de queda: cama baixa e acompanhante.",
+     "Óbito por evento adverso: notificar em 72 horas."
+    ],
+    "macete": "Morse cai, Braden pressiona; óbito em 72 h.",
+    "atencao": "Notificação é para aprender, não para punir."
+   },
+   "dica": "Outra escala é de pele; esta é de queda.",
+   "dicaBolso": "Morse: queda.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Protocolos de Segurança do Paciente (Portarias 1.377 e 2.095/2013) e RDC Anvisa nº 36/2013.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com a RDC 36/2013, os eventos adversos que evoluírem para óbito devem ser notificados à vigilância sanitária em até:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "72 horas a partir do ocorrido."
+    },
+    {
+     "letra": "B",
+     "texto": "24 horas."
+    },
+    {
+     "letra": "C",
+     "texto": "5 dias úteis."
+    },
+    {
+     "letra": "D",
+     "texto": "15 dias corridos."
+    },
+    {
+     "letra": "E",
+     "texto": "30 dias."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A RDC 36/2013 fixa 72 horas para eventos adversos com óbito. Os demais são notificados mensalmente, até o 15º dia útil do mês seguinte, pelo NSP.",
+   "aula": {
+    "titulo": "Quedas, lesão por pressão e RDC 36/2013",
+    "texto": "A **escala de Morse** avalia o **risco de queda**; a **de Braden**, o de **lesão por pressão**. A **RDC 36/2013** exige o **Núcleo de Segurança do Paciente (NSP)**, que elabora o **Plano de Segurança do Paciente**. Eventos adversos que evoluem para **óbito** são notificados em **72 horas**; os demais, até o **15º dia útil do mês seguinte**.",
+    "exemplos": [
+     "Idoso com risco alto de queda: cama baixa e acompanhante.",
+     "Óbito por evento adverso: notificar em 72 horas."
+    ],
+    "macete": "Morse cai, Braden pressiona; óbito em 72 h.",
+    "atencao": "Notificação é para aprender, não para punir."
+   },
+   "dica": "Três dias em horas.",
+   "dicaBolso": "Óbito: 72 horas.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Protocolos de Segurança do Paciente (Portarias 1.377 e 2.095/2013) e RDC Anvisa nº 36/2013.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A RDC 36/2013 determina que os serviços de saúde constituam:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "comissão de licitações do serviço."
+    },
+    {
+     "letra": "B",
+     "texto": "conselho local de saúde, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "comissão exclusiva de ética médica."
+    },
+    {
+     "letra": "D",
+     "texto": "Núcleo de Segurança do Paciente, que elabora o Plano de Segurança do Paciente."
+    },
+    {
+     "letra": "E",
+     "texto": "comitê de marketing institucional."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O NSP é a instância que promove ações de segurança, elabora o Plano de Segurança do Paciente e notifica eventos adversos. As demais comissões não cumprem essa função.",
+   "aula": {
+    "titulo": "Quedas, lesão por pressão e RDC 36/2013",
+    "texto": "A **escala de Morse** avalia o **risco de queda**; a **de Braden**, o de **lesão por pressão**. A **RDC 36/2013** exige o **Núcleo de Segurança do Paciente (NSP)**, que elabora o **Plano de Segurança do Paciente**. Eventos adversos que evoluem para **óbito** são notificados em **72 horas**; os demais, até o **15º dia útil do mês seguinte**.",
+    "exemplos": [
+     "Idoso com risco alto de queda: cama baixa e acompanhante.",
+     "Óbito por evento adverso: notificar em 72 horas."
+    ],
+    "macete": "Morse cai, Braden pressiona; óbito em 72 h.",
+    "atencao": "Notificação é para aprender, não para punir."
+   },
+   "dica": "O nome da instância já indica sua função.",
+   "dicaBolso": "NSP faz o plano de segurança.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Protocolos de Segurança do Paciente (Portarias 1.377 e 2.095/2013) e RDC Anvisa nº 36/2013.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em adulto em repouso, a frequência cardíaca considerada normal situa-se, aproximadamente, entre:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "60 e 100 bpm."
+    },
+    {
+     "letra": "B",
+     "texto": "40 e 60 bpm."
+    },
+    {
+     "letra": "C",
+     "texto": "100 e 140 bpm."
+    },
+    {
+     "letra": "D",
+     "texto": "120 e 160 bpm."
+    },
+    {
+     "letra": "E",
+     "texto": "20 e 40 bpm."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A faixa normal do adulto é de 60 a 100 bpm. Abaixo de 60, bradicardia; acima de 100, taquicardia.",
+   "aula": {
+    "titulo": "Sinais vitais",
+    "texto": "Valores de adulto em repouso: **FC 60 a 100 bpm**; **FR 12 a 20 irpm** (acima de 20, taquipneia); **SatO2 de 95% ou mais**. **Pulso irregular**: contar **1 minuto**. Para a **PA**: repouso de 5 minutos, braço no nível do coração e manguito adequado. **PAM = (PAS + 2 × PAD) ÷ 3**.",
+    "exemplos": [
+     "PA 120×80: PAM = (120 + 160) ÷ 3 = 93 mmHg.",
+     "Pulso irregular: 60 segundos."
+    ],
+    "macete": "60-100, 12-20, 95%; PAM = (PAS + 2PAD) ÷ 3.",
+    "atencao": "Não conte a respiração à vista do paciente."
+   },
+   "dica": "A faixa é centrada em torno de 80.",
+   "dicaBolso": "FC normal: 60 a 100.",
+   "fonte": "Autoral (Fuse Aprova). Base: Técnica de verificação de sinais vitais (Ministério da Saúde e COFEN).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "No adulto, a taquipneia caracteriza-se por frequência respiratória:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "abaixo de 12 irpm."
+    },
+    {
+     "letra": "B",
+     "texto": "entre 12 e 20 irpm."
+    },
+    {
+     "letra": "C",
+     "texto": "acima de 20 irpm."
+    },
+    {
+     "letra": "D",
+     "texto": "com ausência de movimentos respiratórios."
+    },
+    {
+     "letra": "E",
+     "texto": "irregular, com pausas prolongadas."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A frequência normal é de 12 a 20 irpm. Acima de 20 é taquipneia; abaixo de 12, bradipneia; ausência de respiração é apneia.",
+   "aula": {
+    "titulo": "Sinais vitais",
+    "texto": "Valores de adulto em repouso: **FC 60 a 100 bpm**; **FR 12 a 20 irpm** (acima de 20, taquipneia); **SatO2 de 95% ou mais**. **Pulso irregular**: contar **1 minuto**. Para a **PA**: repouso de 5 minutos, braço no nível do coração e manguito adequado. **PAM = (PAS + 2 × PAD) ÷ 3**.",
+    "exemplos": [
+     "PA 120×80: PAM = (120 + 160) ÷ 3 = 93 mmHg.",
+     "Pulso irregular: 60 segundos."
+    ],
+    "macete": "60-100, 12-20, 95%; PAM = (PAS + 2PAD) ÷ 3.",
+    "atencao": "Não conte a respiração à vista do paciente."
+   },
+   "dica": "O prefixo \"taqui\" remete a rapidez.",
+   "dicaBolso": "Taquipneia: acima de 20.",
+   "fonte": "Autoral (Fuse Aprova). Base: Técnica de verificação de sinais vitais (Ministério da Saúde e COFEN).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Um paciente tem pressão arterial de 120 × 80 mmHg. Sua pressão arterial média (PAM) é, aproximadamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "40 mmHg."
+    },
+    {
+     "letra": "B",
+     "texto": "80 mmHg."
+    },
+    {
+     "letra": "C",
+     "texto": "100 mmHg."
+    },
+    {
+     "letra": "D",
+     "texto": "120 mmHg."
+    },
+    {
+     "letra": "E",
+     "texto": "93 mmHg."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "PAM = (PAS + 2 × PAD) ÷ 3 = (120 + 160) ÷ 3 = 280 ÷ 3 = 93,3. O valor de 40 é a pressão de pulso (120 - 80).",
+   "aula": {
+    "titulo": "Sinais vitais",
+    "texto": "Valores de adulto em repouso: **FC 60 a 100 bpm**; **FR 12 a 20 irpm** (acima de 20, taquipneia); **SatO2 de 95% ou mais**. **Pulso irregular**: contar **1 minuto**. Para a **PA**: repouso de 5 minutos, braço no nível do coração e manguito adequado. **PAM = (PAS + 2 × PAD) ÷ 3**.",
+    "exemplos": [
+     "PA 120×80: PAM = (120 + 160) ÷ 3 = 93 mmHg.",
+     "Pulso irregular: 60 segundos."
+    ],
+    "macete": "60-100, 12-20, 95%; PAM = (PAS + 2PAD) ÷ 3.",
+    "atencao": "Não conte a respiração à vista do paciente."
+   },
+   "dica": "Dê peso dobrado à diastólica.",
+   "dicaBolso": "PAM = (PAS + 2PAD) ÷ 3.",
+   "fonte": "Autoral (Fuse Aprova). Base: Técnica de verificação de sinais vitais (Ministério da Saúde e COFEN).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Para aferir a pressão arterial de forma adequada, o paciente deve estar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "recém-saído de exercício físico, com braço pendente."
+    },
+    {
+     "letra": "B",
+     "texto": "em repouso por 5 minutos, com o braço apoiado na altura do coração."
+    },
+    {
+     "letra": "C",
+     "texto": "com bexiga cheia e pernas cruzadas."
+    },
+    {
+     "letra": "D",
+     "texto": "falando, para ficar tranquilo."
+    },
+    {
+     "letra": "E",
+     "texto": "com o manguito sobre roupa grossa."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Repouso, braço no nível do coração, bexiga vazia, pernas descruzadas e silêncio evitam valores falsamente elevados.",
+   "aula": {
+    "titulo": "Sinais vitais",
+    "texto": "Valores de adulto em repouso: **FC 60 a 100 bpm**; **FR 12 a 20 irpm** (acima de 20, taquipneia); **SatO2 de 95% ou mais**. **Pulso irregular**: contar **1 minuto**. Para a **PA**: repouso de 5 minutos, braço no nível do coração e manguito adequado. **PAM = (PAS + 2 × PAD) ÷ 3**.",
+    "exemplos": [
+     "PA 120×80: PAM = (120 + 160) ÷ 3 = 93 mmHg.",
+     "Pulso irregular: 60 segundos."
+    ],
+    "macete": "60-100, 12-20, 95%; PAM = (PAS + 2PAD) ÷ 3.",
+    "atencao": "Não conte a respiração à vista do paciente."
+   },
+   "dica": "Condições de calma e posição correta.",
+   "dicaBolso": "Repouso e braço no coração.",
+   "fonte": "Autoral (Fuse Aprova). Base: Técnica de verificação de sinais vitais (Ministério da Saúde e COFEN).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Ao palpar pulso radial irregular, a contagem deve ser feita durante:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "10 segundos, multiplicando por 6."
+    },
+    {
+     "letra": "B",
+     "texto": "15 segundos, multiplicando por 4."
+    },
+    {
+     "letra": "C",
+     "texto": "20 segundos, multiplicando por 3."
+    },
+    {
+     "letra": "D",
+     "texto": "30 segundos, multiplicando por 2."
+    },
+    {
+     "letra": "E",
+     "texto": "1 minuto completo."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Quando o ritmo é irregular, a contagem parcial gera erro. É preciso contar por 1 minuto.",
+   "aula": {
+    "titulo": "Sinais vitais",
+    "texto": "Valores de adulto em repouso: **FC 60 a 100 bpm**; **FR 12 a 20 irpm** (acima de 20, taquipneia); **SatO2 de 95% ou mais**. **Pulso irregular**: contar **1 minuto**. Para a **PA**: repouso de 5 minutos, braço no nível do coração e manguito adequado. **PAM = (PAS + 2 × PAD) ÷ 3**.",
+    "exemplos": [
+     "PA 120×80: PAM = (120 + 160) ÷ 3 = 93 mmHg.",
+     "Pulso irregular: 60 segundos."
+    ],
+    "macete": "60-100, 12-20, 95%; PAM = (PAS + 2PAD) ÷ 3.",
+    "atencao": "Não conte a respiração à vista do paciente."
+   },
+   "dica": "A irregularidade pede tempo maior.",
+   "dicaBolso": "Irregular: 1 minuto.",
+   "fonte": "Autoral (Fuse Aprova). Base: Técnica de verificação de sinais vitais (Ministério da Saúde e COFEN).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em adulto sem doença pulmonar crônica, a saturação periférica de oxigênio considerada normal é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "abaixo de 90%."
+    },
+    {
+     "letra": "B",
+     "texto": "de 95% ou mais."
+    },
+    {
+     "letra": "C",
+     "texto": "entre 80% e 85%."
+    },
+    {
+     "letra": "D",
+     "texto": "exatamente 100%, sempre."
+    },
+    {
+     "letra": "E",
+     "texto": "entre 70% e 75%."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A SpO2 normal em ar ambiente é de 95% ou mais. Valores menores indicam hipoxemia e exigem avaliação.",
+   "aula": {
+    "titulo": "Sinais vitais",
+    "texto": "Valores de adulto em repouso: **FC 60 a 100 bpm**; **FR 12 a 20 irpm** (acima de 20, taquipneia); **SatO2 de 95% ou mais**. **Pulso irregular**: contar **1 minuto**. Para a **PA**: repouso de 5 minutos, braço no nível do coração e manguito adequado. **PAM = (PAS + 2 × PAD) ÷ 3**.",
+    "exemplos": [
+     "PA 120×80: PAM = (120 + 160) ÷ 3 = 93 mmHg.",
+     "Pulso irregular: 60 segundos."
+    ],
+    "macete": "60-100, 12-20, 95%; PAM = (PAS + 2PAD) ÷ 3.",
+    "atencao": "Não conte a respiração à vista do paciente."
+   },
+   "dica": "O ponto de corte é próximo de 95.",
+   "dicaBolso": "SpO2 normal: 95% ou mais.",
+   "fonte": "Autoral (Fuse Aprova). Base: Técnica de verificação de sinais vitais (Ministério da Saúde e COFEN).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Pele íntegra com eritema que não embranquece à digitopressão caracteriza lesão por pressão em estágio:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2."
+    },
+    {
+     "letra": "B",
+     "texto": "3."
+    },
+    {
+     "letra": "C",
+     "texto": "4."
+    },
+    {
+     "letra": "D",
+     "texto": "1."
+    },
+    {
+     "letra": "E",
+     "texto": "não classificável."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O estágio 1 tem pele íntegra com eritema não branqueável. No 2, há perda parcial da pele; no 3, perda total com gordura visível; no 4, exposição de estruturas profundas.",
+   "aula": {
+    "titulo": "Lesão por pressão",
+    "texto": "Estágio **1**: pele íntegra com eritema **que não embranquece**. **2**: perda parcial, derme exposta, bolha. **3**: perda total da pele com **gordura visível**, sem músculo, tendão ou osso. **4**: expõe **músculo, tendão, ligamento, cartilagem ou osso**. A **escala de Braden** avalia o risco. Reposicionar **a cada 2 horas** (ou conforme plano), aliviar calcâneos e hidratar.",
+    "exemplos": [
+     "Eritema fixo no sacro: estágio 1.",
+     "Osso visível: estágio 4."
+    ],
+    "macete": "1 vermelho fixo; 2 derme; 3 gordura; 4 osso.",
+    "atencao": "Não massagear proeminências ósseas avermelhadas."
+   },
+   "dica": "Ainda não houve perda da pele.",
+   "dicaBolso": "Estágio 1: vermelho que não some.",
+   "fonte": "Autoral (Fuse Aprova). Base: Classificação do NPUAP (2016) adotada pelo Ministério da Saúde.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Perda total da espessura da pele, com tecido adiposo visível e sem exposição de músculo, tendão ou osso, corresponde à lesão por pressão em estágio:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "3."
+    },
+    {
+     "letra": "B",
+     "texto": "1."
+    },
+    {
+     "letra": "C",
+     "texto": "2."
+    },
+    {
+     "letra": "D",
+     "texto": "4."
+    },
+    {
+     "letra": "E",
+     "texto": "tissular profunda."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "No estágio 3, a lesão atinge o tecido adiposo, sem expor estruturas mais profundas. Se aparecem músculo, tendão ou osso, é estágio 4.",
+   "aula": {
+    "titulo": "Lesão por pressão",
+    "texto": "Estágio **1**: pele íntegra com eritema **que não embranquece**. **2**: perda parcial, derme exposta, bolha. **3**: perda total da pele com **gordura visível**, sem músculo, tendão ou osso. **4**: expõe **músculo, tendão, ligamento, cartilagem ou osso**. A **escala de Braden** avalia o risco. Reposicionar **a cada 2 horas** (ou conforme plano), aliviar calcâneos e hidratar.",
+    "exemplos": [
+     "Eritema fixo no sacro: estágio 1.",
+     "Osso visível: estágio 4."
+    ],
+    "macete": "1 vermelho fixo; 2 derme; 3 gordura; 4 osso.",
+    "atencao": "Não massagear proeminências ósseas avermelhadas."
+   },
+   "dica": "Há gordura, mas não há osso.",
+   "dicaBolso": "Estágio 3: gordura visível.",
+   "fonte": "Autoral (Fuse Aprova). Base: Classificação do NPUAP (2016) adotada pelo Ministério da Saúde.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em pacientes acamados com risco de lesão por pressão, em superfície de apoio convencional, o reposicionamento no leito deve ocorrer, em geral, a cada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "30 minutos."
+    },
+    {
+     "letra": "B",
+     "texto": "4 horas."
+    },
+    {
+     "letra": "C",
+     "texto": "2 horas."
+    },
+    {
+     "letra": "D",
+     "texto": "6 horas."
+    },
+    {
+     "letra": "E",
+     "texto": "12 horas."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O intervalo habitual é de 2 horas, ajustado ao risco e à superfície de apoio. Intervalos maiores permitem isquemia prolongada.",
+   "aula": {
+    "titulo": "Lesão por pressão",
+    "texto": "Estágio **1**: pele íntegra com eritema **que não embranquece**. **2**: perda parcial, derme exposta, bolha. **3**: perda total da pele com **gordura visível**, sem músculo, tendão ou osso. **4**: expõe **músculo, tendão, ligamento, cartilagem ou osso**. A **escala de Braden** avalia o risco. Reposicionar **a cada 2 horas** (ou conforme plano), aliviar calcâneos e hidratar.",
+    "exemplos": [
+     "Eritema fixo no sacro: estágio 1.",
+     "Osso visível: estágio 4."
+    ],
+    "macete": "1 vermelho fixo; 2 derme; 3 gordura; 4 osso.",
+    "atencao": "Não massagear proeminências ósseas avermelhadas."
+   },
+   "dica": "É o intervalo clássico dos protocolos.",
+   "dicaBolso": "Mudança de decúbito: 2/2 h.",
+   "fonte": "Autoral (Fuse Aprova). Base: Protocolo de Prevenção de Úlcera por Pressão (Ministério da Saúde).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A escala de Braden é utilizada para avaliar o risco de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "lesão por pressão."
+    },
+    {
+     "letra": "B",
+     "texto": "queda."
+    },
+    {
+     "letra": "C",
+     "texto": "dor."
+    },
+    {
+     "letra": "D",
+     "texto": "flebite."
+    },
+    {
+     "letra": "E",
+     "texto": "broncoaspiração."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A escala de Braden avalia percepção sensorial, umidade, atividade, mobilidade, nutrição e fricção/cisalhamento. Quanto menor o escore, maior o risco.",
+   "aula": {
+    "titulo": "Lesão por pressão",
+    "texto": "Estágio **1**: pele íntegra com eritema **que não embranquece**. **2**: perda parcial, derme exposta, bolha. **3**: perda total da pele com **gordura visível**, sem músculo, tendão ou osso. **4**: expõe **músculo, tendão, ligamento, cartilagem ou osso**. A **escala de Braden** avalia o risco. Reposicionar **a cada 2 horas** (ou conforme plano), aliviar calcâneos e hidratar.",
+    "exemplos": [
+     "Eritema fixo no sacro: estágio 1.",
+     "Osso visível: estágio 4."
+    ],
+    "macete": "1 vermelho fixo; 2 derme; 3 gordura; 4 osso.",
+    "atencao": "Não massagear proeminências ósseas avermelhadas."
+   },
+   "dica": "Avalia a pele e o apoio.",
+   "dicaBolso": "Braden: lesão por pressão.",
+   "fonte": "Autoral (Fuse Aprova). Base: Protocolo de Prevenção de Úlcera por Pressão (Ministério da Saúde).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Qual cobertura é indicada para ferida com exsudato moderado a intenso e sangramento, por absorver e ter ação hemostática?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Hidrogel."
+    },
+    {
+     "letra": "B",
+     "texto": "Filme transparente."
+    },
+    {
+     "letra": "C",
+     "texto": "Alginato de cálcio."
+    },
+    {
+     "letra": "D",
+     "texto": "Ácidos graxos essenciais."
+    },
+    {
+     "letra": "E",
+     "texto": "Gaze seca."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O alginato de cálcio absorve exsudato e auxilia a hemostasia. Hidrogel hidrata feridas secas; filme é barreira sem absorção; ácidos graxos hidratam a pele.",
+   "aula": {
+    "titulo": "Coberturas e úlceras",
+    "texto": "**Alginato de cálcio**: feridas com **exsudato moderado a intenso** e sangramento (hemostático). **Hidrogel**: feridas secas com esfacelo ou necrose (desbridamento autolítico). **Carvão ativado**: odor. **Filme transparente**: proteção e fixação. **Úlcera venosa**: **maléolo**, edema, dermatite ocre, exsudato; **arterial**: dedos e calcanhares, pele fria e pálida, dor intensa; **neuropática**: planta do pé.",
+    "exemplos": [
+     "Ferida com sangramento e muito exsudato: alginato.",
+     "Pé diabético com ferida plantar: úlcera neuropática."
+    ],
+    "macete": "Alginato absorve; hidrogel hidrata; venosa no maléolo.",
+    "atencao": "A terapia compressiva é só para úlcera venosa, após avaliar o pulso arterial."
+   },
+   "dica": "A cobertura faz gel ao absorver exsudato.",
+   "dicaBolso": "Alginato: exsudato e sangramento.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução Cofen nº 787/2025 e manuais de tratamento de feridas.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A úlcera venosa típica localiza-se, com mais frequência:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "nos dedos e calcanhares, com pele fria e pálida."
+    },
+    {
+     "letra": "B",
+     "texto": "na região sacra de pacientes acamados."
+    },
+    {
+     "letra": "C",
+     "texto": "na planta do pé de pessoas diabéticas."
+    },
+    {
+     "letra": "D",
+     "texto": "nos cotovelos de pessoas com sensibilidade reduzida."
+    },
+    {
+     "letra": "E",
+     "texto": "na região do maléolo, com edema e dermatite ocre."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A úlcera venosa surge na parte inferior da perna, perto do maléolo, com edema e dermatite ocre. A arterial é distal e isquêmica; a neuropática, plantar.",
+   "aula": {
+    "titulo": "Coberturas e úlceras",
+    "texto": "**Alginato de cálcio**: feridas com **exsudato moderado a intenso** e sangramento (hemostático). **Hidrogel**: feridas secas com esfacelo ou necrose (desbridamento autolítico). **Carvão ativado**: odor. **Filme transparente**: proteção e fixação. **Úlcera venosa**: **maléolo**, edema, dermatite ocre, exsudato; **arterial**: dedos e calcanhares, pele fria e pálida, dor intensa; **neuropática**: planta do pé.",
+    "exemplos": [
+     "Ferida com sangramento e muito exsudato: alginato.",
+     "Pé diabético com ferida plantar: úlcera neuropática."
+    ],
+    "macete": "Alginato absorve; hidrogel hidrata; venosa no maléolo.",
+    "atencao": "A terapia compressiva é só para úlcera venosa, após avaliar o pulso arterial."
+   },
+   "dica": "A veia insuficiente causa acúmulo de líquido perto do tornozelo.",
+   "dicaBolso": "Venosa: maléolo e edema.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução Cofen nº 787/2025 e manuais de tratamento de feridas.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Paciente com tuberculose pulmonar bacilífera requer, além da precaução padrão, a de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "contato, com avental e luvas apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "aerossóis, com máscara N95/PFF2 e quarto privativo com porta fechada."
+    },
+    {
+     "letra": "C",
+     "texto": "gotículas, com máscara cirúrgica apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas a precaução padrão."
+    },
+    {
+     "letra": "E",
+     "texto": "proteção reversa em quarto comum."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A tuberculose pulmonar se transmite por aerossóis; o profissional usa N95/PFF2 e o paciente fica em quarto privativo, com porta fechada e boa ventilação.",
+   "aula": {
+    "titulo": "Precauções e isolamento",
+    "texto": "**Padrão**: para todos (mãos, EPI conforme risco, descarte seguro). **Contato**: avental e luvas (bactérias multirresistentes, C. difficile). **Gotículas**: máscara cirúrgica a menos de 1 m (meningite meningocócica, influenza, caxumba, coqueluche). **Aerossóis**: **N95/PFF2** e quarto com **porta fechada** (tuberculose, sarampo, varicela). Em **C. difficile**, lave as mãos com **água e sabão**: o álcool não elimina esporos.",
+    "exemplos": [
+     "Tuberculose pulmonar: N95 e quarto privativo.",
+     "Meningite meningocócica: máscara cirúrgica."
+    ],
+    "macete": "Aerossol: N95; gotícula: cirúrgica; contato: avental e luva.",
+    "atencao": "Retire primeiro as luvas, que são o EPI mais contaminado."
+   },
+   "dica": "O bacilo permanece suspenso no ar.",
+   "dicaBolso": "Aerossol: N95 e porta fechada.",
+   "fonte": "Autoral (Fuse Aprova). Base: Manual de Segurança do Paciente e Precauções da Anvisa.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em caso de meningite meningocócica, a precaução indicada, além da padrão, é a de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aerossóis, com PFF2 em todo atendimento."
+    },
+    {
+     "letra": "B",
+     "texto": "contato, com avental em qualquer aproximação."
+    },
+    {
+     "letra": "C",
+     "texto": "nenhuma precaução adicional."
+    },
+    {
+     "letra": "D",
+     "texto": "gotículas, com máscara cirúrgica ao se aproximar a menos de 1 metro."
+    },
+    {
+     "letra": "E",
+     "texto": "ambiente de pressão negativa obrigatório."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A transmissão se dá por gotículas de secreções respiratórias; a máscara cirúrgica é usada em aproximação inferior a 1 metro.",
+   "aula": {
+    "titulo": "Precauções e isolamento",
+    "texto": "**Padrão**: para todos (mãos, EPI conforme risco, descarte seguro). **Contato**: avental e luvas (bactérias multirresistentes, C. difficile). **Gotículas**: máscara cirúrgica a menos de 1 m (meningite meningocócica, influenza, caxumba, coqueluche). **Aerossóis**: **N95/PFF2** e quarto com **porta fechada** (tuberculose, sarampo, varicela). Em **C. difficile**, lave as mãos com **água e sabão**: o álcool não elimina esporos.",
+    "exemplos": [
+     "Tuberculose pulmonar: N95 e quarto privativo.",
+     "Meningite meningocócica: máscara cirúrgica."
+    ],
+    "macete": "Aerossol: N95; gotícula: cirúrgica; contato: avental e luva.",
+    "atencao": "Retire primeiro as luvas, que são o EPI mais contaminado."
+   },
+   "dica": "Gotículas caem a curta distância.",
+   "dicaBolso": "Gotículas: máscara cirúrgica.",
+   "fonte": "Autoral (Fuse Aprova). Base: Manual de Segurança do Paciente e Precauções da Anvisa.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na precaução de contato para infecção por Clostridioides difficile, a higiene das mãos deve ser feita com:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "preparação alcoólica, que elimina os esporos."
+    },
+    {
+     "letra": "B",
+     "texto": "água e sabão, pois o álcool não elimina os esporos."
+    },
+    {
+     "letra": "C",
+     "texto": "clorexidina alcoólica, sem água."
+    },
+    {
+     "letra": "D",
+     "texto": "hipoclorito diluído aplicado nas mãos."
+    },
+    {
+     "letra": "E",
+     "texto": "luvas, dispensando a higiene."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Os esporos de C. difficile resistem ao álcool; a remoção mecânica com água e sabão é preferida. Luvas não dispensam a higiene das mãos.",
+   "aula": {
+    "titulo": "Precauções e isolamento",
+    "texto": "**Padrão**: para todos (mãos, EPI conforme risco, descarte seguro). **Contato**: avental e luvas (bactérias multirresistentes, C. difficile). **Gotículas**: máscara cirúrgica a menos de 1 m (meningite meningocócica, influenza, caxumba, coqueluche). **Aerossóis**: **N95/PFF2** e quarto com **porta fechada** (tuberculose, sarampo, varicela). Em **C. difficile**, lave as mãos com **água e sabão**: o álcool não elimina esporos.",
+    "exemplos": [
+     "Tuberculose pulmonar: N95 e quarto privativo.",
+     "Meningite meningocócica: máscara cirúrgica."
+    ],
+    "macete": "Aerossol: N95; gotícula: cirúrgica; contato: avental e luva.",
+    "atencao": "Retire primeiro as luvas, que são o EPI mais contaminado."
+   },
+   "dica": "A forma esporulada resiste ao álcool.",
+   "dicaBolso": "C. difficile: água e sabão.",
+   "fonte": "Autoral (Fuse Aprova). Base: Manual de Segurança do Paciente e Precauções da Anvisa.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Ao se desparamentar, o primeiro equipamento de proteção a ser retirado, por ser o mais contaminado, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a máscara de proteção respiratória."
+    },
+    {
+     "letra": "B",
+     "texto": "o avental."
+    },
+    {
+     "letra": "C",
+     "texto": "os óculos de proteção."
+    },
+    {
+     "letra": "D",
+     "texto": "a luva."
+    },
+    {
+     "letra": "E",
+     "texto": "o gorro."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "As luvas são o item mais exposto e saem primeiro. Os demais EPI saem na sequência definida pelo protocolo do serviço, e a máscara, por último, com higiene das mãos entre as etapas.",
+   "aula": {
+    "titulo": "Precauções e isolamento",
+    "texto": "**Padrão**: para todos (mãos, EPI conforme risco, descarte seguro). **Contato**: avental e luvas (bactérias multirresistentes, C. difficile). **Gotículas**: máscara cirúrgica a menos de 1 m (meningite meningocócica, influenza, caxumba, coqueluche). **Aerossóis**: **N95/PFF2** e quarto com **porta fechada** (tuberculose, sarampo, varicela). Em **C. difficile**, lave as mãos com **água e sabão**: o álcool não elimina esporos.",
+    "exemplos": [
+     "Tuberculose pulmonar: N95 e quarto privativo.",
+     "Meningite meningocócica: máscara cirúrgica."
+    ],
+    "macete": "Aerossol: N95; gotícula: cirúrgica; contato: avental e luva.",
+    "atencao": "Retire primeiro as luvas, que são o EPI mais contaminado."
+   },
+   "dica": "O item mais contaminado sai antes.",
+   "dicaBolso": "Desparamentação: luva primeiro.",
+   "fonte": "Autoral (Fuse Aprova). Base: Manual de Segurança do Paciente e Precauções da Anvisa.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O estetoscópio e o esfigmomanômetro, por entrarem em contato com pele íntegra, são classificados como artigos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não críticos, com limpeza e desinfecção de baixo nível."
+    },
+    {
+     "letra": "B",
+     "texto": "críticos, com esterilização."
+    },
+    {
+     "letra": "C",
+     "texto": "semicríticos, com desinfecção de alto nível."
+    },
+    {
+     "letra": "D",
+     "texto": "críticos, com desinfecção de alto nível."
+    },
+    {
+     "letra": "E",
+     "texto": "semicríticos, com esterilização."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Artigos que tocam pele íntegra são não críticos e pedem limpeza e desinfecção de baixo nível, como álcool 70%.",
+   "aula": {
+    "titulo": "Artigos e resíduos",
+    "texto": "**Spaulding**: **críticos** (penetram tecido estéril) pedem esterilização; **semicríticos** (mucosa íntegra), desinfecção de alto nível; **não críticos** (pele íntegra, como estetoscópio e esfigmomanômetro), limpeza e desinfecção de baixo nível. **Resíduos (RDC 222/2018)**: A biológicos, B químicos, C radioativos, D comuns, **E perfurocortantes**.",
+    "exemplos": [
+     "Estetoscópio: álcool 70%.",
+     "Agulha usada: grupo E."
+    ],
+    "macete": "ABCDE: biológico, químico, radioativo, comum, cortante.",
+    "atencao": "Instrumental cirúrgico é artigo crítico."
+   },
+   "dica": "O contato é só com a pele sem lesão.",
+   "dicaBolso": "Pele íntegra: não crítico.",
+   "fonte": "Autoral (Fuse Aprova). Base: Classificação de Spaulding (Ministério da Saúde e Anvisa).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a RDC 222/2018, os resíduos perfurocortantes pertencem ao grupo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A."
+    },
+    {
+     "letra": "B",
+     "texto": "B."
+    },
+    {
+     "letra": "C",
+     "texto": "E."
+    },
+    {
+     "letra": "D",
+     "texto": "C."
+    },
+    {
+     "letra": "E",
+     "texto": "D."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A é biológico; B, químico; C, rejeito radioativo; D, comum; E, perfurocortante.",
+   "aula": {
+    "titulo": "Artigos e resíduos",
+    "texto": "**Spaulding**: **críticos** (penetram tecido estéril) pedem esterilização; **semicríticos** (mucosa íntegra), desinfecção de alto nível; **não críticos** (pele íntegra, como estetoscópio e esfigmomanômetro), limpeza e desinfecção de baixo nível. **Resíduos (RDC 222/2018)**: A biológicos, B químicos, C radioativos, D comuns, **E perfurocortantes**.",
+    "exemplos": [
+     "Estetoscópio: álcool 70%.",
+     "Agulha usada: grupo E."
+    ],
+    "macete": "ABCDE: biológico, químico, radioativo, comum, cortante.",
+    "atencao": "Instrumental cirúrgico é artigo crítico."
+   },
+   "dica": "As letras seguem uma ordem que termina em cortantes.",
+   "dicaBolso": "Grupo E: perfurocortantes.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa nº 222/2018.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Além de paciente, medicamento, via, hora e dose, integra os certos da medicação o:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "preço certo."
+    },
+    {
+     "letra": "B",
+     "texto": "laboratório certo."
+    },
+    {
+     "letra": "C",
+     "texto": "médico certo."
+    },
+    {
+     "letra": "D",
+     "texto": "plantonista certo."
+    },
+    {
+     "letra": "E",
+     "texto": "registro certo."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Os 9 certos incluem registro, orientação, forma e resposta, além dos cinco clássicos. O registro deve ser feito logo após a administração.",
+   "aula": {
+    "titulo": "Certos da medicação e técnicas de injeção",
+    "texto": "Os **9 certos**: paciente, medicamento, via, hora, dose, **registro**, orientação, forma e resposta. **Intradérmica**: ângulo de cerca de **15°**, forma **pápula**. **Intramuscular em Z**: traciona a pele para **evitar refluxo**. **Heparina subcutânea**: **não aspirar, não massagear** e não eliminar a bolha de ar da seringa pré-preenchida.",
+    "exemplos": [
+     "Registrar logo depois de administrar.",
+     "Heparina SC no abdome, sem massagem."
+    ],
+    "macete": "Nove certos; intradérmica rasa; heparina sem massagem.",
+    "atencao": "Quem prepara o medicamento é quem o administra."
+   },
+   "dica": "O certo está ligado à anotação no prontuário.",
+   "dicaBolso": "Registro é um dos nove certos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Protocolos de Segurança do Paciente (Portarias 1.377 e 2.095/2013) e RDC Anvisa nº 36/2013.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na injeção intradérmica, como a do PPD, a agulha é introduzida com o bisel para cima e ângulo de cerca de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "45°, com prega cutânea."
+    },
+    {
+     "letra": "B",
+     "texto": "90°, de forma profunda."
+    },
+    {
+     "letra": "C",
+     "texto": "15°, formando pápula."
+    },
+    {
+     "letra": "D",
+     "texto": "30°, no músculo."
+    },
+    {
+     "letra": "E",
+     "texto": "60°, no subcutâneo."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A via intradérmica é superficial; o ângulo é próximo de 15° e a boa técnica forma uma pápula.",
+   "aula": {
+    "titulo": "Certos da medicação e técnicas de injeção",
+    "texto": "Os **9 certos**: paciente, medicamento, via, hora, dose, **registro**, orientação, forma e resposta. **Intradérmica**: ângulo de cerca de **15°**, forma **pápula**. **Intramuscular em Z**: traciona a pele para **evitar refluxo**. **Heparina subcutânea**: **não aspirar, não massagear** e não eliminar a bolha de ar da seringa pré-preenchida.",
+    "exemplos": [
+     "Registrar logo depois de administrar.",
+     "Heparina SC no abdome, sem massagem."
+    ],
+    "macete": "Nove certos; intradérmica rasa; heparina sem massagem.",
+    "atencao": "Quem prepara o medicamento é quem o administra."
+   },
+   "dica": "É quase paralelo à pele.",
+   "dicaBolso": "Intradérmica: 15° e pápula.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Protocolos de Segurança do Paciente (Portarias 1.377 e 2.095/2013) e RDC Anvisa nº 36/2013.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na administração subcutânea de heparina, recomenda-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "massagear para acelerar a absorção."
+    },
+    {
+     "letra": "B",
+     "texto": "aspirar antes de injetar."
+    },
+    {
+     "letra": "C",
+     "texto": "injetar no músculo para absorção rápida."
+    },
+    {
+     "letra": "D",
+     "texto": "eliminar a bolha de ar da seringa pré-preenchida."
+    },
+    {
+     "letra": "E",
+     "texto": "não aspirar nem massagear o local."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A massagem e a aspiração aumentam o risco de hematoma. Na seringa pré-preenchida, a bolha de ar não é expelida, para não perder dose.",
+   "aula": {
+    "titulo": "Certos da medicação e técnicas de injeção",
+    "texto": "Os **9 certos**: paciente, medicamento, via, hora, dose, **registro**, orientação, forma e resposta. **Intradérmica**: ângulo de cerca de **15°**, forma **pápula**. **Intramuscular em Z**: traciona a pele para **evitar refluxo**. **Heparina subcutânea**: **não aspirar, não massagear** e não eliminar a bolha de ar da seringa pré-preenchida.",
+    "exemplos": [
+     "Registrar logo depois de administrar.",
+     "Heparina SC no abdome, sem massagem."
+    ],
+    "macete": "Nove certos; intradérmica rasa; heparina sem massagem.",
+    "atencao": "Quem prepara o medicamento é quem o administra."
+   },
+   "dica": "Evite manobras que causam hematoma.",
+   "dicaBolso": "Heparina: sem massagem.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Protocolos de Segurança do Paciente (Portarias 1.377 e 2.095/2013) e RDC Anvisa nº 36/2013.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A técnica em Z na injeção intramuscular tem por objetivo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "acelerar a absorção do fármaco."
+    },
+    {
+     "letra": "B",
+     "texto": "evitar o refluxo do medicamento para o tecido subcutâneo."
+    },
+    {
+     "letra": "C",
+     "texto": "reduzir a dose necessária."
+    },
+    {
+     "letra": "D",
+     "texto": "dispensar a antissepsia da pele."
+    },
+    {
+     "letra": "E",
+     "texto": "permitir maior volume no deltoide."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Ao tracionar a pele antes de injetar e soltá-la depois, o trajeto da agulha se desalinha e fecha, retendo o fármaco no músculo e evitando o extravasamento.",
+   "aula": {
+    "titulo": "Certos da medicação e técnicas de injeção",
+    "texto": "Os **9 certos**: paciente, medicamento, via, hora, dose, **registro**, orientação, forma e resposta. **Intradérmica**: ângulo de cerca de **15°**, forma **pápula**. **Intramuscular em Z**: traciona a pele para **evitar refluxo**. **Heparina subcutânea**: **não aspirar, não massagear** e não eliminar a bolha de ar da seringa pré-preenchida.",
+    "exemplos": [
+     "Registrar logo depois de administrar.",
+     "Heparina SC no abdome, sem massagem."
+    ],
+    "macete": "Nove certos; intradérmica rasa; heparina sem massagem.",
+    "atencao": "Quem prepara o medicamento é quem o administra."
+   },
+   "dica": "A pele é puxada para fechar o trajeto.",
+   "dicaBolso": "Técnica em Z: sem refluxo.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Protocolos de Segurança do Paciente (Portarias 1.377 e 2.095/2013) e RDC Anvisa nº 36/2013.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Ao perceber que administrou dose errada de um medicamento, o profissional deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "corrigir o registro como se nada tivesse ocorrido."
+    },
+    {
+     "letra": "B",
+     "texto": "aguardar sinais de reação antes de avisar."
+    },
+    {
+     "letra": "C",
+     "texto": "omitir para evitar punição."
+    },
+    {
+     "letra": "D",
+     "texto": "avaliar o paciente, comunicar o enfermeiro ou médico e notificar o incidente."
+    },
+    {
+     "letra": "E",
+     "texto": "avisar apenas a família do paciente."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A conduta é avaliar, comunicar e notificar, o que protege o paciente e permite aprender com o erro. Ocultar ou adiar agrava o dano.",
+   "aula": {
+    "titulo": "Medicamentos de alta vigilância e erros",
+    "texto": "**Medicamentos potencialmente perigosos** têm maior chance de causar dano grave se usados errado: **insulinas, heparina, opioides, eletrólitos concentrados (KCl 19,1%), quimioterápicos**. Exigem dupla checagem. Diante de um **erro**, o profissional avalia o paciente, comunica e **notifica**, sem ocultar.",
+    "exemplos": [
+     "Dupla checagem de heparina antes de aplicar.",
+     "Erro de dose: avisar, monitorar e notificar."
+    ],
+    "macete": "Alta vigilância: insulina, heparina, opioide e eletrólito concentrado.",
+    "atencao": "Esconder o erro agrava o dano e a responsabilidade."
+   },
+   "dica": "Transparência vem antes da punição.",
+   "dicaBolso": "Erro: avaliar, avisar e notificar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Protocolos de Segurança do Paciente (Portarias 1.377 e 2.095/2013) e RDC Anvisa nº 36/2013.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "É atividade privativa do enfermeiro, segundo a Lei 7.498/1986:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a consulta de enfermagem e a prescrição da assistência de enfermagem."
+    },
+    {
+     "letra": "B",
+     "texto": "a administração de medicamento por via oral."
+    },
+    {
+     "letra": "C",
+     "texto": "a verificação de sinais vitais."
+    },
+    {
+     "letra": "D",
+     "texto": "os cuidados de higiene e conforto."
+    },
+    {
+     "letra": "E",
+     "texto": "o preparo do paciente para exames."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A consulta e a prescrição da assistência são privativas do enfermeiro (art. 11). As demais ações podem ser executadas pelo técnico e pelo auxiliar sob supervisão.",
+   "aula": {
+    "titulo": "Lei 7.498/1986: atribuições",
+    "texto": "O **enfermeiro** faz **privativamente** a direção do órgão de enfermagem, planejamento, coordenação e avaliação da assistência, **consulta de enfermagem**, **prescrição da assistência**, **cuidados diretos a pacientes graves com risco de vida** e os de **maior complexidade técnica**. Como integrante da equipe, **prescreve medicamentos de programas de saúde pública e de rotina aprovada pela instituição**. O **técnico** executa ações assistenciais, **exceto as privativas do enfermeiro**, e participa da orientação e supervisão do trabalho auxiliar. As atividades de técnico e auxiliar são exercidas **sob supervisão, orientação e direção do enfermeiro**.",
+    "exemplos": [
+     "Técnico administra medicamento prescrito e verifica sinais vitais.",
+     "Enfermeiro prescreve a assistência de enfermagem."
+    ],
+    "macete": "Enfermeiro planeja e prescreve; técnico executa sob supervisão.",
+    "atencao": "Decreto 94.406/1987: o técnico assiste ao enfermeiro no planejamento e na orientação."
+   },
+   "dica": "Pense no que exige planejamento e raciocínio clínico.",
+   "dicaBolso": "Privativo: consultar e prescrever a assistência.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 7.498/1986 e Decreto nº 94.406/1987.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Os cuidados de enfermagem de maior complexidade técnica e os dirigidos a pacientes graves com risco de vida são privativos do:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "técnico de enfermagem."
+    },
+    {
+     "letra": "B",
+     "texto": "auxiliar de enfermagem."
+    },
+    {
+     "letra": "C",
+     "texto": "profissional de nível médio, se autorizado pela chefia."
+    },
+    {
+     "letra": "D",
+     "texto": "enfermeiro."
+    },
+    {
+     "letra": "E",
+     "texto": "técnico de enfermagem com mais de cinco anos de experiência."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 11 da lei atribui esses cuidados privativamente ao enfermeiro. O técnico pode assistir ao enfermeiro, mas não os realiza de forma privativa.",
+   "aula": {
+    "titulo": "Lei 7.498/1986: atribuições",
+    "texto": "O **enfermeiro** faz **privativamente** a direção do órgão de enfermagem, planejamento, coordenação e avaliação da assistência, **consulta de enfermagem**, **prescrição da assistência**, **cuidados diretos a pacientes graves com risco de vida** e os de **maior complexidade técnica**. Como integrante da equipe, **prescreve medicamentos de programas de saúde pública e de rotina aprovada pela instituição**. O **técnico** executa ações assistenciais, **exceto as privativas do enfermeiro**, e participa da orientação e supervisão do trabalho auxiliar. As atividades de técnico e auxiliar são exercidas **sob supervisão, orientação e direção do enfermeiro**.",
+    "exemplos": [
+     "Técnico administra medicamento prescrito e verifica sinais vitais.",
+     "Enfermeiro prescreve a assistência de enfermagem."
+    ],
+    "macete": "Enfermeiro planeja e prescreve; técnico executa sob supervisão.",
+    "atencao": "Decreto 94.406/1987: o técnico assiste ao enfermeiro no planejamento e na orientação."
+   },
+   "dica": "São atividades que exigem capacidade de decisão imediata.",
+   "dicaBolso": "Paciente grave: privativo do enfermeiro.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 7.498/1986 e Decreto nº 94.406/1987.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Pela Lei 7.498/1986, ao técnico de enfermagem cabe:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "executar ações assistenciais, exceto as privativas do enfermeiro, e participar da orientação e supervisão do trabalho auxiliar."
+    },
+    {
+     "letra": "B",
+     "texto": "planejar e prescrever a assistência de enfermagem."
+    },
+    {
+     "letra": "C",
+     "texto": "dirigir o órgão de enfermagem da instituição."
+    },
+    {
+     "letra": "D",
+     "texto": "emitir parecer e realizar auditoria de enfermagem."
+    },
+    {
+     "letra": "E",
+     "texto": "realizar a consulta de enfermagem."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 12 define o técnico como executor de ações assistenciais, exceto as privativas do enfermeiro. As demais alternativas são privativas do enfermeiro.",
+   "aula": {
+    "titulo": "Lei 7.498/1986: atribuições",
+    "texto": "O **enfermeiro** faz **privativamente** a direção do órgão de enfermagem, planejamento, coordenação e avaliação da assistência, **consulta de enfermagem**, **prescrição da assistência**, **cuidados diretos a pacientes graves com risco de vida** e os de **maior complexidade técnica**. Como integrante da equipe, **prescreve medicamentos de programas de saúde pública e de rotina aprovada pela instituição**. O **técnico** executa ações assistenciais, **exceto as privativas do enfermeiro**, e participa da orientação e supervisão do trabalho auxiliar. As atividades de técnico e auxiliar são exercidas **sob supervisão, orientação e direção do enfermeiro**.",
+    "exemplos": [
+     "Técnico administra medicamento prescrito e verifica sinais vitais.",
+     "Enfermeiro prescreve a assistência de enfermagem."
+    ],
+    "macete": "Enfermeiro planeja e prescreve; técnico executa sob supervisão.",
+    "atencao": "Decreto 94.406/1987: o técnico assiste ao enfermeiro no planejamento e na orientação."
+   },
+   "dica": "O técnico executa o que o enfermeiro planeja.",
+   "dicaBolso": "Técnico executa; enfermeiro planeja.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 7.498/1986 e Decreto nº 94.406/1987.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "As atividades do técnico e do auxiliar de enfermagem só podem ser exercidas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "de forma autônoma, após inscrição no Coren."
+    },
+    {
+     "letra": "B",
+     "texto": "sob supervisão exclusiva do médico."
+    },
+    {
+     "letra": "C",
+     "texto": "sob supervisão, orientação e direção do enfermeiro."
+    },
+    {
+     "letra": "D",
+     "texto": "por delegação da chefia administrativa."
+    },
+    {
+     "letra": "E",
+     "texto": "sem supervisão, após um ano de experiência."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 15 da lei e o art. 13 do decreto exigem supervisão, orientação e direção do enfermeiro, sem prejuízo do registro no Coren.",
+   "aula": {
+    "titulo": "Lei 7.498/1986: atribuições",
+    "texto": "O **enfermeiro** faz **privativamente** a direção do órgão de enfermagem, planejamento, coordenação e avaliação da assistência, **consulta de enfermagem**, **prescrição da assistência**, **cuidados diretos a pacientes graves com risco de vida** e os de **maior complexidade técnica**. Como integrante da equipe, **prescreve medicamentos de programas de saúde pública e de rotina aprovada pela instituição**. O **técnico** executa ações assistenciais, **exceto as privativas do enfermeiro**, e participa da orientação e supervisão do trabalho auxiliar. As atividades de técnico e auxiliar são exercidas **sob supervisão, orientação e direção do enfermeiro**.",
+    "exemplos": [
+     "Técnico administra medicamento prescrito e verifica sinais vitais.",
+     "Enfermeiro prescreve a assistência de enfermagem."
+    ],
+    "macete": "Enfermeiro planeja e prescreve; técnico executa sob supervisão.",
+    "atencao": "Decreto 94.406/1987: o técnico assiste ao enfermeiro no planejamento e na orientação."
+   },
+   "dica": "A supervisão é da própria categoria.",
+   "dicaBolso": "Técnico e auxiliar: sob o enfermeiro.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 7.498/1986 e Decreto nº 94.406/1987.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Como integrante da equipe de saúde, o enfermeiro pode prescrever medicamentos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "de qualquer classe, a seu critério."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas antibióticos de uso restrito."
+    },
+    {
+     "letra": "C",
+     "texto": "somente os psicotrópicos de controle especial."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas na ausência de médico, em emergências."
+    },
+    {
+     "letra": "E",
+     "texto": "estabelecidos em programas de saúde pública e em rotina aprovada pela instituição."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 11, II, c, autoriza a prescrição de medicamentos de programas de saúde pública e de rotina aprovada pela instituição de saúde.",
+   "aula": {
+    "titulo": "Lei 7.498/1986: atribuições",
+    "texto": "O **enfermeiro** faz **privativamente** a direção do órgão de enfermagem, planejamento, coordenação e avaliação da assistência, **consulta de enfermagem**, **prescrição da assistência**, **cuidados diretos a pacientes graves com risco de vida** e os de **maior complexidade técnica**. Como integrante da equipe, **prescreve medicamentos de programas de saúde pública e de rotina aprovada pela instituição**. O **técnico** executa ações assistenciais, **exceto as privativas do enfermeiro**, e participa da orientação e supervisão do trabalho auxiliar. As atividades de técnico e auxiliar são exercidas **sob supervisão, orientação e direção do enfermeiro**.",
+    "exemplos": [
+     "Técnico administra medicamento prescrito e verifica sinais vitais.",
+     "Enfermeiro prescreve a assistência de enfermagem."
+    ],
+    "macete": "Enfermeiro planeja e prescreve; técnico executa sob supervisão.",
+    "atencao": "Decreto 94.406/1987: o técnico assiste ao enfermeiro no planejamento e na orientação."
+   },
+   "dica": "A prescrição tem base em protocolos e programas.",
+   "dicaBolso": "Prescreve por programa e rotina aprovada.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 7.498/1986 e Decreto nº 94.406/1987.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Pelo Decreto 94.406/1987, compete ao técnico de enfermagem assistir ao enfermeiro:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "na direção do órgão de enfermagem da instituição."
+    },
+    {
+     "letra": "B",
+     "texto": "no planejamento, programação, orientação e supervisão das atividades de assistência de enfermagem."
+    },
+    {
+     "letra": "C",
+     "texto": "como responsável privativo pela auditoria de enfermagem."
+    },
+    {
+     "letra": "D",
+     "texto": "na emissão de parecer sobre matéria de enfermagem como autor."
+    },
+    {
+     "letra": "E",
+     "texto": "na realização privativa da consulta de enfermagem."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 10 do decreto atribui ao técnico assistir o enfermeiro no planejamento, na programação, na orientação e supervisão, nos cuidados a pacientes graves e no controle de infecção. As outras funções são privativas do enfermeiro.",
+   "aula": {
+    "titulo": "Lei 7.498/1986: atribuições",
+    "texto": "O **enfermeiro** faz **privativamente** a direção do órgão de enfermagem, planejamento, coordenação e avaliação da assistência, **consulta de enfermagem**, **prescrição da assistência**, **cuidados diretos a pacientes graves com risco de vida** e os de **maior complexidade técnica**. Como integrante da equipe, **prescreve medicamentos de programas de saúde pública e de rotina aprovada pela instituição**. O **técnico** executa ações assistenciais, **exceto as privativas do enfermeiro**, e participa da orientação e supervisão do trabalho auxiliar. As atividades de técnico e auxiliar são exercidas **sob supervisão, orientação e direção do enfermeiro**.",
+    "exemplos": [
+     "Técnico administra medicamento prescrito e verifica sinais vitais.",
+     "Enfermeiro prescreve a assistência de enfermagem."
+    ],
+    "macete": "Enfermeiro planeja e prescreve; técnico executa sob supervisão.",
+    "atencao": "Decreto 94.406/1987: o técnico assiste ao enfermeiro no planejamento e na orientação."
+   },
+   "dica": "Assistir é apoiar, não ocupar a função privativa.",
+   "dicaBolso": "Técnico assiste; enfermeiro dirige.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 7.498/1986 e Decreto nº 94.406/1987.",
+   "dificuldade": 3
+  }
+ ]
+}

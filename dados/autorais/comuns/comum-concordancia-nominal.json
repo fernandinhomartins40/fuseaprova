@@ -1,0 +1,647 @@
+{
+ "assunto": "comum-concordancia-nominal",
+ "nome": "Concordância nominal",
+ "cargos": [
+  "todos"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Assinale a alternativa que completa a frase de acordo com a norma-padrão: \"Seguem ______ as fichas de inscrição.\"",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "anexo"
+    },
+    {
+     "letra": "B",
+     "texto": "anexa"
+    },
+    {
+     "letra": "C",
+     "texto": "anexas"
+    },
+    {
+     "letra": "D",
+     "texto": "anexos"
+    },
+    {
+     "letra": "E",
+     "texto": "anexado"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O adjetivo \"anexo\" concorda com \"as fichas\": feminino plural, \"anexas\". As demais não concordam.",
+   "aula": {
+    "titulo": "Anexo, incluso e junto",
+    "texto": "**Anexo**, **incluso**, **junto**, **obrigado**, **mesmo** e **próprio** são adjetivos ou pronomes e **concordam** com o substantivo a que se referem. Já a locução **em anexo** é **invariável**.",
+    "exemplos": [
+     "Seguem **anexas** as fichas.",
+     "Segue **anexo** o relatório.",
+     "Seguem as fichas **em anexo**."
+    ],
+    "macete": "Se há a palavra \"em\" antes, **não varia**. Sem \"em\", **concorda**.",
+    "atencao": "Não misture: \"seguem em anexas\" está errado."
+   },
+   "dica": "Qual é o gênero e o número de \"as fichas\"?",
+   "dicaBolso": "Anexo concorda; **em anexo** não.",
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância nominal); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a norma-padrão, uma mulher que agradece um presente deve dizer:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Obrigada."
+    },
+    {
+     "letra": "B",
+     "texto": "Obrigado."
+    },
+    {
+     "letra": "C",
+     "texto": "Obrigade."
+    },
+    {
+     "letra": "D",
+     "texto": "Obrigados."
+    },
+    {
+     "letra": "E",
+     "texto": "Obrigadas."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "\"Obrigado\" concorda com quem fala. Falando uma mulher, usa-se \"obrigada\".",
+   "aula": {
+    "titulo": "Obrigado e obrigada",
+    "texto": "**Obrigado** é adjetivo (particípio) e concorda com **quem agradece**: homem diz \"obrigado\" e mulher diz \"obrigada\"; vários homens ou grupo misto dizem \"obrigados\"; várias mulheres, \"obrigadas\".",
+    "exemplos": [
+     "Maria disse: \"Muito **obrigada**.\"",
+     "João disse: \"Muito **obrigado**.\"",
+     "As alunas disseram: \"**Obrigadas**, professor.\""
+    ],
+    "macete": "Concorda com **quem fala**, não com a pessoa a quem se agradece.",
+    "atencao": "\"Obrigado\" nunca é invariável na norma-padrão."
+   },
+   "dica": "Quem fala é quem determina a forma.",
+   "dicaBolso": "Ela agradece: **obrigada**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância nominal); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Assinale a alternativa em que o termo \"meio\" está empregado de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Elas ficaram meias confusas com a notícia."
+    },
+    {
+     "letra": "B",
+     "texto": "As alunas estavam meias nervosas."
+    },
+    {
+     "letra": "C",
+     "texto": "A sala está meia desorganizada."
+    },
+    {
+     "letra": "D",
+     "texto": "Vimos as crianças meias assustadas."
+    },
+    {
+     "letra": "E",
+     "texto": "Ela chegou meio cansada do trabalho."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Nesses contextos, \"meio\" significa \"um pouco\" (advérbio) e é invariável. Nas alternativas erradas, foi flexionado indevidamente.",
+   "aula": {
+    "titulo": "Meio, bastante, menos e quite",
+    "texto": "**Meio** como advérbio (= um pouco) é **invariável**: \"ela está meio cansada\". Como numeral (metade), varia: \"meia hora\". **Menos** é sempre invariável. **Bastante** é invariável quando advérbio (= muito: \"elas estudaram bastante\") e varia quando adjetivo (= muitos: \"bastantes alunos\"). **Quite** varia: quites.",
+    "exemplos": [
+     "Ela está **meio** cansada.",
+     "Passou **meia** hora esperando.",
+     "**Bastantes** pessoas vieram.",
+     "Eles estudaram **bastante**.",
+     "Estamos **quites**."
+    ],
+    "macete": "Troque por **um pouco** (meio) ou **muito/muitos** (bastante): o que couber diz o caso.",
+    "atencao": "\"Menas\" não existe na norma-padrão."
+   },
+   "dica": "Troque por \"um pouco\".",
+   "dicaBolso": "Meio = um pouco: **não muda**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância nominal); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Assinale a alternativa em que o termo \"bastante\" está empregado de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Elas estudaram bastantes para a prova."
+    },
+    {
+     "letra": "B",
+     "texto": "Havia bastantes candidatos na sala."
+    },
+    {
+     "letra": "C",
+     "texto": "As alunas ficaram bastantes tristes."
+    },
+    {
+     "letra": "D",
+     "texto": "Não há bastante vagas para todos."
+    },
+    {
+     "letra": "E",
+     "texto": "Eles andaram bastantes pela cidade."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Em \"bastantes candidatos\", a palavra é adjetivo (= muitos) e varia. Nas demais, é advérbio (invariável) ou deveria variar (\"bastantes vagas\").",
+   "aula": {
+    "titulo": "Meio, bastante, menos e quite",
+    "texto": "**Meio** como advérbio (= um pouco) é **invariável**: \"ela está meio cansada\". Como numeral (metade), varia: \"meia hora\". **Menos** é sempre invariável. **Bastante** é invariável quando advérbio (= muito: \"elas estudaram bastante\") e varia quando adjetivo (= muitos: \"bastantes alunos\"). **Quite** varia: quites.",
+    "exemplos": [
+     "Ela está **meio** cansada.",
+     "Passou **meia** hora esperando.",
+     "**Bastantes** pessoas vieram.",
+     "Eles estudaram **bastante**.",
+     "Estamos **quites**."
+    ],
+    "macete": "Troque por **um pouco** (meio) ou **muito/muitos** (bastante): o que couber diz o caso.",
+    "atencao": "\"Menas\" não existe na norma-padrão."
+   },
+   "dica": "Dá para trocar por \"muitos\" ou por \"muito\"?",
+   "dicaBolso": "Adjetivo varia; **advérbio** não.",
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância nominal); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Considere o uso de adjetivos em expressões como \"é necessário\" e \"é proibido\". Assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É necessário a paciência dos estudantes."
+    },
+    {
+     "letra": "B",
+     "texto": "É necessárias a paciência dos estudantes."
+    },
+    {
+     "letra": "C",
+     "texto": "São necessário a paciência dos estudantes."
+    },
+    {
+     "letra": "D",
+     "texto": "É necessária a paciência dos estudantes."
+    },
+    {
+     "letra": "E",
+     "texto": "É necessários a paciência dos estudantes."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Há artigo antes de \"paciência\"; por isso o adjetivo concorda: \"necessária\" (feminino singular).",
+   "aula": {
+    "titulo": "É proibido, é necessário, é bom",
+    "texto": "Expressões como **é necessário, é proibido, é bom, é preciso** ficam **invariáveis** quando o sujeito não vem com determinante (\"é proibido entrada\"). Se o sujeito vem com **artigo ou pronome** (\"a entrada\", \"esta bebida\"), a expressão **concorda** com ele: \"É proibida a entrada\".",
+    "exemplos": [
+     "É **proibida** a entrada de estranhos.",
+     "É **necessária** a paciência.",
+     "É **necessário** paciência."
+    ],
+    "macete": "Tem artigo (a, o, as, os)? Então **concorda**.",
+    "atencao": "Se o sujeito está no plural e vem com artigo, o verbo também concorda: **São** proibidas as saídas."
+   },
+   "dica": "Há artigo antes do substantivo?",
+   "dicaBolso": "Com artigo: **concorda**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância nominal); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Assinale a alternativa que completa a frase de acordo com a norma-padrão: \"Ela comprou duas blusas ______.\"",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "azuis-marinhos"
+    },
+    {
+     "letra": "B",
+     "texto": "azuis-marinho"
+    },
+    {
+     "letra": "C",
+     "texto": "azul-marinhas"
+    },
+    {
+     "letra": "D",
+     "texto": "azul-marinho"
+    },
+    {
+     "letra": "E",
+     "texto": "azuis marinhos"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "\"Marinho\" funciona como substantivo na cor; por isso o adjetivo composto fica invariável.",
+   "aula": {
+    "titulo": "Adjetivos compostos e cores",
+    "texto": "Em adjetivo composto, só o **último elemento** varia (\"camisas verde-claras\", \"olhos castanho-escuros\"). Mas, quando o último elemento é **substantivo** (azul-marinho, verde-garrafa, cor-de-rosa), todo o conjunto fica **invariável**.",
+    "exemplos": [
+     "Paredes **verde-claras**.",
+     "Blusas **azul-marinho**.",
+     "Flores **cor-de-rosa**."
+    ],
+    "macete": "Cor + **substantivo** (mar, garrafa, rosa): não muda nada.",
+    "atencao": "\"Azuis-marinho\" e \"verdes-claras\" estão incorretos."
+   },
+   "dica": "O último elemento é substantivo?",
+   "dicaBolso": "Cor + substantivo: **invariável**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância nominal); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Quanto aos adjetivos compostos de cor, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As paredes verdes-claras destacavam o corredor."
+    },
+    {
+     "letra": "B",
+     "texto": "As paredes verde-claras destacavam o corredor."
+    },
+    {
+     "letra": "C",
+     "texto": "As paredes verde-claros destacavam o corredor."
+    },
+    {
+     "letra": "D",
+     "texto": "As paredes verdes-claros destacavam o corredor."
+    },
+    {
+     "letra": "E",
+     "texto": "As paredes verde claras destacavam o corredor."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Em adjetivo composto, só o último elemento varia: \"verde-claras\".",
+   "aula": {
+    "titulo": "Adjetivos compostos e cores",
+    "texto": "Em adjetivo composto, só o **último elemento** varia (\"camisas verde-claras\", \"olhos castanho-escuros\"). Mas, quando o último elemento é **substantivo** (azul-marinho, verde-garrafa, cor-de-rosa), todo o conjunto fica **invariável**.",
+    "exemplos": [
+     "Paredes **verde-claras**.",
+     "Blusas **azul-marinho**.",
+     "Flores **cor-de-rosa**."
+    ],
+    "macete": "Cor + **substantivo** (mar, garrafa, rosa): não muda nada.",
+    "atencao": "\"Azuis-marinho\" e \"verdes-claras\" estão incorretos."
+   },
+   "dica": "Quem varia no composto?",
+   "dicaBolso": "Só o **último** varia.",
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância nominal); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a concordância está de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os alunos estavam meio confusos."
+    },
+    {
+     "letra": "B",
+     "texto": "Bastante crianças brincavam na praça."
+    },
+    {
+     "letra": "C",
+     "texto": "Seguem anexo as notas dos alunos."
+    },
+    {
+     "letra": "D",
+     "texto": "É proibida entradas de menores."
+    },
+    {
+     "letra": "E",
+     "texto": "Ela mesmo preparou o jantar."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "\"Meio\" é advérbio e invariável; \"confusos\" concorda com \"alunos\". Erros nas outras: \"bastantes crianças\", \"seguem anexas\", \"é proibida a entrada\" (ou \"são proibidas entradas\") e \"ela mesma\".",
+   "aula": {
+    "titulo": "Meio, bastante, menos e quite",
+    "texto": "**Meio** como advérbio (= um pouco) é **invariável**: \"ela está meio cansada\". Como numeral (metade), varia: \"meia hora\". **Menos** é sempre invariável. **Bastante** é invariável quando advérbio (= muito: \"elas estudaram bastante\") e varia quando adjetivo (= muitos: \"bastantes alunos\"). **Quite** varia: quites.",
+    "exemplos": [
+     "Ela está **meio** cansada.",
+     "Passou **meia** hora esperando.",
+     "**Bastantes** pessoas vieram.",
+     "Eles estudaram **bastante**.",
+     "Estamos **quites**."
+    ],
+    "macete": "Troque por **um pouco** (meio) ou **muito/muitos** (bastante): o que couber diz o caso.",
+    "atencao": "\"Menas\" não existe na norma-padrão."
+   },
+   "dica": "Procure o termo que varia só quando deve.",
+   "dicaBolso": "Advérbio: **sem flexão**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância nominal); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Assinale a alternativa em que o termo \"mesmo\" está empregado de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Elas mesmo prepararam a festa."
+    },
+    {
+     "letra": "B",
+     "texto": "As alunas próprio corrigiram."
+    },
+    {
+     "letra": "C",
+     "texto": "Ela mesma resolveu o problema."
+    },
+    {
+     "letra": "D",
+     "texto": "Elas mesmos resolveram o caso."
+    },
+    {
+     "letra": "E",
+     "texto": "Eles mesma fizeram."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "\"Mesmo\" concorda com o pronome: \"ela mesma\". Nas demais, falta concordância.",
+   "aula": {
+    "titulo": "Mesmo, próprio, só e alerta",
+    "texto": "**Mesmo** e **próprio** concordam com a palavra a que se referem: \"Elas mesmas decidiram\", \"os próprios alunos\". Em \"Ela chegou mesmo?\", o termo é advérbio (= de fato) e fica invariável.",
+    "exemplos": [
+     "**Ela mesma** resolveu.",
+     "**Elas mesmas** resolveram.",
+     "**Nós mesmos** fizemos."
+    ],
+    "macete": "Reforça pronome/sujeito? **Concorda** em gênero e número.",
+    "atencao": "Se significar \"de fato\", é invariável."
+   },
+   "dica": "Qual é o gênero e o número do sujeito?",
+   "dicaBolso": "**Ela mesma**, **eles mesmos**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância nominal); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Assinale a alternativa em que o termo \"menos\" está empregado de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Hoje há menas vagas que ontem."
+    },
+    {
+     "letra": "B",
+     "texto": "Sobrou menas comida na mesa."
+    },
+    {
+     "letra": "C",
+     "texto": "Comprei menas frutas."
+    },
+    {
+     "letra": "D",
+     "texto": "As menas questões foram fáceis."
+    },
+    {
+     "letra": "E",
+     "texto": "Havia menos alunas que alunos."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "\"Menos\" é invariável. As outras alternativas usam a forma inexistente \"menas\".",
+   "aula": {
+    "titulo": "Menos, nenhum e invariáveis",
+    "texto": "**Menos** é advérbio ou pronome invariável: não existe \"menas\". Da mesma forma, **mais, bastante (advérbio), meio (advérbio), quase** não se flexionam.",
+    "exemplos": [
+     "Há **menos** vagas.",
+     "Comi **menos** frutas.",
+     "Menos **ruído**, por favor."
+    ],
+    "macete": "Menos nunca ganha **-a**.",
+    "atencao": "\"Menas\" é erro de gramática, ainda que comum na fala."
+   },
+   "dica": "Existe a palavra \"menas\" na norma-padrão?",
+   "dicaBolso": "**Menos** não varia.",
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância nominal); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Assinale a alternativa que completa a frase de acordo com a norma-padrão: \"Ela comprou duas flores ______.\"",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cores-de-rosa"
+    },
+    {
+     "letra": "B",
+     "texto": "cor-de-rosas"
+    },
+    {
+     "letra": "C",
+     "texto": "cores-de-rosas"
+    },
+    {
+     "letra": "D",
+     "texto": "cordas-rosa"
+    },
+    {
+     "letra": "E",
+     "texto": "cor-de-rosa"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "\"Cor-de-rosa\" é adjetivo composto invariável.",
+   "aula": {
+    "titulo": "Adjetivos compostos e cores",
+    "texto": "Em adjetivo composto, só o **último elemento** varia (\"camisas verde-claras\", \"olhos castanho-escuros\"). Mas, quando o último elemento é **substantivo** (azul-marinho, verde-garrafa, cor-de-rosa), todo o conjunto fica **invariável**.",
+    "exemplos": [
+     "Paredes **verde-claras**.",
+     "Blusas **azul-marinho**.",
+     "Flores **cor-de-rosa**."
+    ],
+    "macete": "Cor + **substantivo** (mar, garrafa, rosa): não muda nada.",
+    "atencao": "\"Azuis-marinho\" e \"verdes-claras\" estão incorretos."
+   },
+   "dica": "Esse composto fica igual no plural?",
+   "dicaBolso": "Cor-de-rosa **não muda**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância nominal); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Assinale a alternativa que completa a frase de acordo com a norma-padrão: \"Pagamos as dívidas e agora estamos ______.\"",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "quite"
+    },
+    {
+     "letra": "B",
+     "texto": "quitado"
+    },
+    {
+     "letra": "C",
+     "texto": "quites"
+    },
+    {
+     "letra": "D",
+     "texto": "quitas"
+    },
+    {
+     "letra": "E",
+     "texto": "quitem"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "\"Quite\" é adjetivo e concorda com o sujeito \"nós\": plural \"quites\".",
+   "aula": {
+    "titulo": "Meio, bastante, menos e quite",
+    "texto": "**Meio** como advérbio (= um pouco) é **invariável**: \"ela está meio cansada\". Como numeral (metade), varia: \"meia hora\". **Menos** é sempre invariável. **Bastante** é invariável quando advérbio (= muito: \"elas estudaram bastante\") e varia quando adjetivo (= muitos: \"bastantes alunos\"). **Quite** varia: quites.",
+    "exemplos": [
+     "Ela está **meio** cansada.",
+     "Passou **meia** hora esperando.",
+     "**Bastantes** pessoas vieram.",
+     "Eles estudaram **bastante**.",
+     "Estamos **quites**."
+    ],
+    "macete": "Troque por **um pouco** (meio) ou **muito/muitos** (bastante): o que couber diz o caso.",
+    "atencao": "\"Menas\" não existe na norma-padrão."
+   },
+   "dica": "O sujeito está no plural.",
+   "dicaBolso": "Plural: **quites**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância nominal); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Considerando o particípio \"incluso\", assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Está incluso no preço todas as taxas."
+    },
+    {
+     "letra": "B",
+     "texto": "Estão inclusas no preço todas as taxas."
+    },
+    {
+     "letra": "C",
+     "texto": "Estão incluso no preço todas as taxas."
+    },
+    {
+     "letra": "D",
+     "texto": "Está inclusas no preço todas as taxas."
+    },
+    {
+     "letra": "E",
+     "texto": "Estão incluída no preço todas as taxas."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "\"Taxas\" é feminino plural; por isso o verbo e o particípio concordam: \"estão inclusas\".",
+   "aula": {
+    "titulo": "Incluso e inclusos",
+    "texto": "**Incluso** e **incluído** são particípios do verbo incluir; funcionam como adjetivos e **concordam** com o substantivo: \"taxas inclusas\", \"valores incluídos\".",
+    "exemplos": [
+     "As taxas estão **inclusas**.",
+     "O valor está **incluído**."
+    ],
+    "macete": "Particípio/adjetivo: concorda com o **substantivo**.",
+    "atencao": "Verbo e predicativo concordam com o sujeito: \"estão inclusas as taxas\"."
+   },
+   "dica": "Qual é o sujeito da frase?",
+   "dicaBolso": "Particípio: **concorda**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância nominal); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Assinale a alternativa em que o grau do adjetivo está de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Este caminho é mais bom que aquele."
+    },
+    {
+     "letra": "B",
+     "texto": "Este caminho é mais melhor que aquele."
+    },
+    {
+     "letra": "C",
+     "texto": "Este caminho é mais grande que aquele."
+    },
+    {
+     "letra": "D",
+     "texto": "Este caminho é melhor que aquele."
+    },
+    {
+     "letra": "E",
+     "texto": "Esta rota é mais pior que a outra."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O comparativo de superioridade de \"bom\" é \"melhor\". As outras alternativas usam construções redundantes (\"mais melhor\", \"mais pior\") ou inexistentes (\"mais bom\", \"mais grande\").",
+   "aula": {
+    "titulo": "Graus: melhor, pior, maior, menor",
+    "texto": "Os adjetivos **bom, mau, grande e pequeno** têm comparativos próprios: **melhor, pior, maior, menor**. Não se usa \"mais bom\", \"mais grande\" nem \"mais melhor\" na norma-padrão (exceto ao comparar duas qualidades do mesmo ser: \"mais bom que bonito\").",
+    "exemplos": [
+     "Este é **melhor** que aquele.",
+     "A nota foi **pior** que a esperada.",
+     "Esta sala é **maior**."
+    ],
+    "macete": "**Mais melhor** e **mais pior** são redundantes: nunca.",
+    "atencao": "Para comparar duas qualidades do mesmo ser, aceita-se \"mais bom que mau\"."
+   },
+   "dica": "Qual é o comparativo de superioridade de \"bom\"?",
+   "dicaBolso": "Bom → **melhor**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância nominal); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Quanto à concordância de dois adjetivos com um substantivo, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Estudo as línguas portuguesa e inglesa."
+    },
+    {
+     "letra": "B",
+     "texto": "Estudo a língua portuguesa e inglesa."
+    },
+    {
+     "letra": "C",
+     "texto": "Estudo as línguas portuguesas e inglesa."
+    },
+    {
+     "letra": "D",
+     "texto": "Estudo as língua portuguesa e inglesa."
+    },
+    {
+     "letra": "E",
+     "texto": "Estudo as línguas portuguesa e inglesas."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Com dois adjetivos para um mesmo substantivo, ou o substantivo vai ao plural e os adjetivos ao singular (\"as línguas portuguesa e inglesa\"), ou se repete o artigo.",
+   "aula": {
+    "titulo": "Um substantivo e dois adjetivos",
+    "texto": "Quando dois adjetivos qualificam um mesmo substantivo no plural, o substantivo vai ao plural e os adjetivos ficam no singular: \"as línguas portuguesa e inglesa\". Se o substantivo estiver no singular, repete-se o artigo: \"a língua portuguesa e a inglesa\".",
+    "exemplos": [
+     "As **línguas** portuguesa e inglesa.",
+     "A **língua** portuguesa e a inglesa."
+    ],
+    "macete": "Dois adjetivos no singular? Então o substantivo **vai ao plural**.",
+    "atencao": "Não diga \"a língua portuguesa e inglesa\"."
+   },
+   "dica": "Quantos substantivos há? E quantos adjetivos?",
+   "dicaBolso": "Dois adjetivos: substantivo no **plural**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015 (concordância nominal); CEGALLA, Domingos Paschoal. Novíssima gramática da língua portuguesa. São Paulo: Companhia Editora Nacional.",
+   "dificuldade": 3
+  }
+ ]
+}

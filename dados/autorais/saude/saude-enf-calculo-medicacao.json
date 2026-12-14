@@ -1,0 +1,1653 @@
+{
+ "assunto": "saude-enf-calculo-medicacao",
+ "nome": "Cálculo de medicação e diluição",
+ "cargos": [
+  "104",
+  "105",
+  "308"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Foi prescrito um medicamento oral na dose de 500 mg. Há disponíveis comprimidos de 250 mg. Quantos comprimidos devem ser administrados?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2 comprimidos"
+    },
+    {
+     "letra": "B",
+     "texto": "1 comprimido"
+    },
+    {
+     "letra": "C",
+     "texto": "3 comprimidos"
+    },
+    {
+     "letra": "D",
+     "texto": "4 comprimidos"
+    },
+    {
+     "letra": "E",
+     "texto": "1/2 comprimido"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Conta: 500 mg ÷ 250 mg = 2 comprimidos. Conferindo: 2 × 250 mg = 500 mg. As demais quantidades não fecham a dose prescrita.",
+   "aula": {
+    "titulo": "Regra de três na dose prescrita",
+    "texto": "Use a **regra de três**: **dose prescrita × volume disponível ÷ dose disponível**. Primeiro confira se **prescrição e apresentação estão na mesma unidade** (mg com mg, UI com UI); só depois calcule.",
+    "exemplos": [
+     "Prescrito 100 mg; frasco 50 mg/mL: 100 × 1 ÷ 50 = 2 mL.",
+     "Prescrito 10 mg; comprimido de 5 mg: 10 ÷ 5 = 2 comprimidos."
+    ],
+    "macete": "Quero ÷ Tenho × Volume em que o Tenho está.",
+    "atencao": "Unidades diferentes (g, mg, mcg) pedem conversão antes da conta."
+   },
+   "dica": "Divida a dose pedida pela dose de cada comprimido.",
+   "dicaBolso": "Quero ÷ tenho.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Foi prescrito 1 g de dipirona por via intravenosa. A ampola disponível contém 500 mg/mL. Qual o volume a ser aspirado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 mL"
+    },
+    {
+     "letra": "B",
+     "texto": "0,5 mL"
+    },
+    {
+     "letra": "C",
+     "texto": "2 mL"
+    },
+    {
+     "letra": "D",
+     "texto": "4 mL"
+    },
+    {
+     "letra": "E",
+     "texto": "5 mL"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Primeiro converta: 1 g = 1.000 mg. Conta: 1.000 mg × 1 mL ÷ 500 mg = 2 mL. Conferindo: 2 mL × 500 mg/mL = 1.000 mg.",
+   "aula": {
+    "titulo": "Regra de três na dose prescrita",
+    "texto": "Use a **regra de três**: **dose prescrita × volume disponível ÷ dose disponível**. Primeiro confira se **prescrição e apresentação estão na mesma unidade** (mg com mg, UI com UI); só depois calcule.",
+    "exemplos": [
+     "Prescrito 100 mg; frasco 50 mg/mL: 100 × 1 ÷ 50 = 2 mL.",
+     "Prescrito 10 mg; comprimido de 5 mg: 10 ÷ 5 = 2 comprimidos."
+    ],
+    "macete": "Quero ÷ Tenho × Volume em que o Tenho está.",
+    "atencao": "Unidades diferentes (g, mg, mcg) pedem conversão antes da conta."
+   },
+   "dica": "Converta gramas em miligramas antes da regra de três.",
+   "dicaBolso": "1 g = 1.000 mg; depois regra de três.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O enfermeiro deve administrar 40 mg de furosemida por via venosa. A ampola disponível tem 20 mg em 2 mL. Qual o volume a ser administrado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2 mL"
+    },
+    {
+     "letra": "B",
+     "texto": "3 mL"
+    },
+    {
+     "letra": "C",
+     "texto": "8 mL"
+    },
+    {
+     "letra": "D",
+     "texto": "0,4 mL"
+    },
+    {
+     "letra": "E",
+     "texto": "4 mL"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Conta: 40 mg × 2 mL ÷ 20 mg = 4 mL. Conferindo: 4 mL equivalem a duas ampolas de 2 mL, ou seja, 40 mg.",
+   "aula": {
+    "titulo": "Regra de três na dose prescrita",
+    "texto": "Use a **regra de três**: **dose prescrita × volume disponível ÷ dose disponível**. Primeiro confira se **prescrição e apresentação estão na mesma unidade** (mg com mg, UI com UI); só depois calcule.",
+    "exemplos": [
+     "Prescrito 100 mg; frasco 50 mg/mL: 100 × 1 ÷ 50 = 2 mL.",
+     "Prescrito 10 mg; comprimido de 5 mg: 10 ÷ 5 = 2 comprimidos."
+    ],
+    "macete": "Quero ÷ Tenho × Volume em que o Tenho está.",
+    "atencao": "Unidades diferentes (g, mg, mcg) pedem conversão antes da conta."
+   },
+   "dica": "A dose pedida é o dobro do que há na ampola.",
+   "dicaBolso": "Dobro da dose, dobro do volume.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Foram prescritos 8 mg de dexametasona. O frasco disponível apresenta 4 mg/mL. Que volume deve ser aspirado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 mL"
+    },
+    {
+     "letra": "B",
+     "texto": "2 mL"
+    },
+    {
+     "letra": "C",
+     "texto": "2,5 mL"
+    },
+    {
+     "letra": "D",
+     "texto": "4 mL"
+    },
+    {
+     "letra": "E",
+     "texto": "0,5 mL"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Conta: 8 mg × 1 mL ÷ 4 mg = 2 mL. Conferindo: 2 mL × 4 mg/mL = 8 mg.",
+   "aula": {
+    "titulo": "Regra de três na dose prescrita",
+    "texto": "Use a **regra de três**: **dose prescrita × volume disponível ÷ dose disponível**. Primeiro confira se **prescrição e apresentação estão na mesma unidade** (mg com mg, UI com UI); só depois calcule.",
+    "exemplos": [
+     "Prescrito 100 mg; frasco 50 mg/mL: 100 × 1 ÷ 50 = 2 mL.",
+     "Prescrito 10 mg; comprimido de 5 mg: 10 ÷ 5 = 2 comprimidos."
+    ],
+    "macete": "Quero ÷ Tenho × Volume em que o Tenho está.",
+    "atencao": "Unidades diferentes (g, mg, mcg) pedem conversão antes da conta."
+   },
+   "dica": "Divida a dose pedida pela concentração em mg/mL.",
+   "dicaBolso": "Dose ÷ concentração = volume.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Prescreveu-se um antibiótico em suspensão oral na dose de 150 mg. O frasco indica 250 mg a cada 5 mL. Qual o volume a administrar?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1,5 mL"
+    },
+    {
+     "letra": "B",
+     "texto": "4 mL"
+    },
+    {
+     "letra": "C",
+     "texto": "5 mL"
+    },
+    {
+     "letra": "D",
+     "texto": "3 mL"
+    },
+    {
+     "letra": "E",
+     "texto": "7,5 mL"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Conta: 150 mg × 5 mL ÷ 250 mg = 750 ÷ 250 = 3 mL. Conferindo: 250 mg em 5 mL são 50 mg/mL; 3 mL × 50 = 150 mg.",
+   "aula": {
+    "titulo": "Regra de três na dose prescrita",
+    "texto": "Use a **regra de três**: **dose prescrita × volume disponível ÷ dose disponível**. Primeiro confira se **prescrição e apresentação estão na mesma unidade** (mg com mg, UI com UI); só depois calcule.",
+    "exemplos": [
+     "Prescrito 100 mg; frasco 50 mg/mL: 100 × 1 ÷ 50 = 2 mL.",
+     "Prescrito 10 mg; comprimido de 5 mg: 10 ÷ 5 = 2 comprimidos."
+    ],
+    "macete": "Quero ÷ Tenho × Volume em que o Tenho está.",
+    "atencao": "Unidades diferentes (g, mg, mcg) pedem conversão antes da conta."
+   },
+   "dica": "Descubra quanto há em 1 mL e depois ajuste.",
+   "dicaBolso": "Concentração por mL primeiro.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Deve-se infundir 500 mL de soro em 4 horas, em equipo de macrogotas. Qual o gotejamento aproximado, em gotas por minuto?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "28 gotas/min"
+    },
+    {
+     "letra": "B",
+     "texto": "42 gotas/min"
+    },
+    {
+     "letra": "C",
+     "texto": "63 gotas/min"
+    },
+    {
+     "letra": "D",
+     "texto": "83 gotas/min"
+    },
+    {
+     "letra": "E",
+     "texto": "125 gotas/min"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Conta: 500 ÷ (4 × 3) = 500 ÷ 12 = 41,7, aproximadamente 42 gotas/min. O valor de 125 corresponde ao mL/h (500 ÷ 4), que é diferente.",
+   "aula": {
+    "titulo": "Gotejamento: gotas e microgotas",
+    "texto": "**Macrogotas/min = volume (mL) ÷ (tempo em horas × 3)**. **Microgotas/min = volume (mL) ÷ tempo em horas**, que é igual ao **mL/h**. Em tempos curtos use **volume × 20 ÷ tempo em minutos** (macrogotas). Vale **1 mL = 20 gotas = 60 microgotas** e **1 gota = 3 microgotas**.",
+    "exemplos": [
+     "500 mL em 5 h: 500 ÷ 5 = 100 mL/h = 100 microgotas/min.",
+     "500 mL em 5 h em macrogotas: 500 ÷ 15 = 33 gotas/min."
+    ],
+    "macete": "Macro divide por 3 a mais que a micro; micro = mL/h.",
+    "atencao": "Aproxime gotas para número inteiro; o tempo da fórmula precisa estar em horas."
+   },
+   "dica": "Divida o volume pelo tempo em horas multiplicado por 3.",
+   "dicaBolso": "Macro: volume ÷ (horas × 3).",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Foram prescritos 300 mL de solução em 6 horas, em equipo de microgotas. Quantas microgotas por minuto devem ser infundidas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "17 microgotas/min"
+    },
+    {
+     "letra": "B",
+     "texto": "25 microgotas/min"
+    },
+    {
+     "letra": "C",
+     "texto": "100 microgotas/min"
+    },
+    {
+     "letra": "D",
+     "texto": "50 microgotas/min"
+    },
+    {
+     "letra": "E",
+     "texto": "150 microgotas/min"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Na microgota, o gotejamento é igual ao mL/h. Conta: 300 ÷ 6 = 50 microgotas/min. Conferindo: 50 × 6 h = 300.",
+   "aula": {
+    "titulo": "Gotejamento: gotas e microgotas",
+    "texto": "**Macrogotas/min = volume (mL) ÷ (tempo em horas × 3)**. **Microgotas/min = volume (mL) ÷ tempo em horas**, que é igual ao **mL/h**. Em tempos curtos use **volume × 20 ÷ tempo em minutos** (macrogotas). Vale **1 mL = 20 gotas = 60 microgotas** e **1 gota = 3 microgotas**.",
+    "exemplos": [
+     "500 mL em 5 h: 500 ÷ 5 = 100 mL/h = 100 microgotas/min.",
+     "500 mL em 5 h em macrogotas: 500 ÷ 15 = 33 gotas/min."
+    ],
+    "macete": "Macro divide por 3 a mais que a micro; micro = mL/h.",
+    "atencao": "Aproxime gotas para número inteiro; o tempo da fórmula precisa estar em horas."
+   },
+   "dica": "Na microgota não se multiplica o tempo por 3.",
+   "dicaBolso": "Micro = mL/h.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Prescreveu-se 1.000 mL de soro fisiológico em 8 horas. Qual a vazão em mL/h para programar a bomba de infusão?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "125 mL/h"
+    },
+    {
+     "letra": "B",
+     "texto": "42 mL/h"
+    },
+    {
+     "letra": "C",
+     "texto": "83 mL/h"
+    },
+    {
+     "letra": "D",
+     "texto": "100 mL/h"
+    },
+    {
+     "letra": "E",
+     "texto": "250 mL/h"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Conta: 1.000 mL ÷ 8 h = 125 mL/h. Conferindo: 125 × 8 = 1.000. O valor de 42 é o gotejamento em macrogotas, não a vazão.",
+   "aula": {
+    "titulo": "Vazão em mL/h e tempo de infusão",
+    "texto": "**Vazão (mL/h) = volume ÷ tempo (h)** e **tempo = volume ÷ vazão**. Para converter gotas/min em mL/h: **macrogotas × 3 = mL/h**; microgotas/min = mL/h. Na bomba de infusão a programação é em mL/h.",
+    "exemplos": [
+     "300 mL em 3 h: 100 mL/h.",
+     "Vazão de 60 mL/h para 180 mL: 3 h."
+    ],
+    "macete": "Macro × 3 = mL/h; micro = mL/h.",
+    "atencao": "Frações de hora viram minutos: 0,5 h = 30 min; 0,67 h = 40 min."
+   },
+   "dica": "Vazão é volume dividido pelo tempo em horas.",
+   "dicaBolso": "mL/h = volume ÷ horas.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Devem ser infundidos 250 mL em 30 minutos, em equipo de macrogotas. Qual o gotejamento aproximado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "83 gotas/min"
+    },
+    {
+     "letra": "B",
+     "texto": "125 gotas/min"
+    },
+    {
+     "letra": "C",
+     "texto": "167 gotas/min"
+    },
+    {
+     "letra": "D",
+     "texto": "250 gotas/min"
+    },
+    {
+     "letra": "E",
+     "texto": "55 gotas/min"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Conta: 250 mL × 20 gotas ÷ 30 min = 5.000 ÷ 30 = 166,7, aproximadamente 167 gotas/min. Pela outra fórmula: 250 ÷ (0,5 × 3) = 250 ÷ 1,5 = 166,7.",
+   "aula": {
+    "titulo": "Gotejamento: gotas e microgotas",
+    "texto": "**Macrogotas/min = volume (mL) ÷ (tempo em horas × 3)**. **Microgotas/min = volume (mL) ÷ tempo em horas**, que é igual ao **mL/h**. Em tempos curtos use **volume × 20 ÷ tempo em minutos** (macrogotas). Vale **1 mL = 20 gotas = 60 microgotas** e **1 gota = 3 microgotas**.",
+    "exemplos": [
+     "500 mL em 5 h: 500 ÷ 5 = 100 mL/h = 100 microgotas/min.",
+     "500 mL em 5 h em macrogotas: 500 ÷ 15 = 33 gotas/min."
+    ],
+    "macete": "Macro divide por 3 a mais que a micro; micro = mL/h.",
+    "atencao": "Aproxime gotas para número inteiro; o tempo da fórmula precisa estar em horas."
+   },
+   "dica": "Em tempo curto, use 20 gotas por mL e o tempo em minutos.",
+   "dicaBolso": "Volume × 20 ÷ minutos.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Uma medicação diluída em 100 mL deve correr em 20 minutos, em equipo de macrogotas. Qual o gotejamento, em gotas por minuto?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "33 gotas/min"
+    },
+    {
+     "letra": "B",
+     "texto": "50 gotas/min"
+    },
+    {
+     "letra": "C",
+     "texto": "67 gotas/min"
+    },
+    {
+     "letra": "D",
+     "texto": "200 gotas/min"
+    },
+    {
+     "letra": "E",
+     "texto": "100 gotas/min"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Conta: 100 × 20 ÷ 20 = 100 gotas/min. Pela fórmula em horas: 100 ÷ (0,33 × 3) = 100 ÷ 1 = 100 gotas/min.",
+   "aula": {
+    "titulo": "Gotejamento: gotas e microgotas",
+    "texto": "**Macrogotas/min = volume (mL) ÷ (tempo em horas × 3)**. **Microgotas/min = volume (mL) ÷ tempo em horas**, que é igual ao **mL/h**. Em tempos curtos use **volume × 20 ÷ tempo em minutos** (macrogotas). Vale **1 mL = 20 gotas = 60 microgotas** e **1 gota = 3 microgotas**.",
+    "exemplos": [
+     "500 mL em 5 h: 500 ÷ 5 = 100 mL/h = 100 microgotas/min.",
+     "500 mL em 5 h em macrogotas: 500 ÷ 15 = 33 gotas/min."
+    ],
+    "macete": "Macro divide por 3 a mais que a micro; micro = mL/h.",
+    "atencao": "Aproxime gotas para número inteiro; o tempo da fórmula precisa estar em horas."
+   },
+   "dica": "Use 20 gotas por mL e o tempo em minutos.",
+   "dicaBolso": "Volume × 20 ÷ minutos.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Foi prescrito 1.000 mL de solução em 12 horas, em equipo de microgotas. Qual o gotejamento aproximado, em microgotas por minuto?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "28 microgotas/min"
+    },
+    {
+     "letra": "B",
+     "texto": "42 microgotas/min"
+    },
+    {
+     "letra": "C",
+     "texto": "83 microgotas/min"
+    },
+    {
+     "letra": "D",
+     "texto": "100 microgotas/min"
+    },
+    {
+     "letra": "E",
+     "texto": "167 microgotas/min"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Microgotas/min = mL/h. Conta: 1.000 ÷ 12 = 83,3, aproximadamente 83. O valor 28 seria o gotejamento em macrogotas (1.000 ÷ 36).",
+   "aula": {
+    "titulo": "Gotejamento: gotas e microgotas",
+    "texto": "**Macrogotas/min = volume (mL) ÷ (tempo em horas × 3)**. **Microgotas/min = volume (mL) ÷ tempo em horas**, que é igual ao **mL/h**. Em tempos curtos use **volume × 20 ÷ tempo em minutos** (macrogotas). Vale **1 mL = 20 gotas = 60 microgotas** e **1 gota = 3 microgotas**.",
+    "exemplos": [
+     "500 mL em 5 h: 500 ÷ 5 = 100 mL/h = 100 microgotas/min.",
+     "500 mL em 5 h em macrogotas: 500 ÷ 15 = 33 gotas/min."
+    ],
+    "macete": "Macro divide por 3 a mais que a micro; micro = mL/h.",
+    "atencao": "Aproxime gotas para número inteiro; o tempo da fórmula precisa estar em horas."
+   },
+   "dica": "Na microgota o gotejamento é igual ao mL/h.",
+   "dicaBolso": "Micro = mL/h.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um soro de 600 mL corre em equipo de macrogotas a 30 gotas por minuto. Em quanto tempo ele terminará?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "5 h 30 min"
+    },
+    {
+     "letra": "B",
+     "texto": "6 h"
+    },
+    {
+     "letra": "C",
+     "texto": "7 h 20 min"
+    },
+    {
+     "letra": "D",
+     "texto": "10 h"
+    },
+    {
+     "letra": "E",
+     "texto": "6 h 40 min"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Vazão: 30 gotas/min × 3 = 90 mL/h. Tempo: 600 ÷ 90 = 6,67 h; 0,67 h = 40 min; logo 6 h 40 min. Conferindo: 90 × 6,67 = 600.",
+   "aula": {
+    "titulo": "Vazão em mL/h e tempo de infusão",
+    "texto": "**Vazão (mL/h) = volume ÷ tempo (h)** e **tempo = volume ÷ vazão**. Para converter gotas/min em mL/h: **macrogotas × 3 = mL/h**; microgotas/min = mL/h. Na bomba de infusão a programação é em mL/h.",
+    "exemplos": [
+     "300 mL em 3 h: 100 mL/h.",
+     "Vazão de 60 mL/h para 180 mL: 3 h."
+    ],
+    "macete": "Macro × 3 = mL/h; micro = mL/h.",
+    "atencao": "Frações de hora viram minutos: 0,5 h = 30 min; 0,67 h = 40 min."
+   },
+   "dica": "Transforme gotas/min em mL/h antes de dividir o volume.",
+   "dicaBolso": "Macro × 3 = mL/h.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Uma bomba de infusão está programada a 80 mL/h para infundir 240 mL. Qual o tempo total da infusão?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2 horas"
+    },
+    {
+     "letra": "B",
+     "texto": "3 horas"
+    },
+    {
+     "letra": "C",
+     "texto": "4 horas"
+    },
+    {
+     "letra": "D",
+     "texto": "5 horas"
+    },
+    {
+     "letra": "E",
+     "texto": "6 horas"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Conta: 240 ÷ 80 = 3 h. Conferindo: 80 × 3 = 240.",
+   "aula": {
+    "titulo": "Vazão em mL/h e tempo de infusão",
+    "texto": "**Vazão (mL/h) = volume ÷ tempo (h)** e **tempo = volume ÷ vazão**. Para converter gotas/min em mL/h: **macrogotas × 3 = mL/h**; microgotas/min = mL/h. Na bomba de infusão a programação é em mL/h.",
+    "exemplos": [
+     "300 mL em 3 h: 100 mL/h.",
+     "Vazão de 60 mL/h para 180 mL: 3 h."
+    ],
+    "macete": "Macro × 3 = mL/h; micro = mL/h.",
+    "atencao": "Frações de hora viram minutos: 0,5 h = 30 min; 0,67 h = 40 min."
+   },
+   "dica": "Tempo é volume dividido pela vazão.",
+   "dicaBolso": "Tempo = volume ÷ vazão.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Um frasco de soro glicosado a 5% tem 500 mL. Quantos gramas de glicose ele contém?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2,5 g"
+    },
+    {
+     "letra": "B",
+     "texto": "5 g"
+    },
+    {
+     "letra": "C",
+     "texto": "12,5 g"
+    },
+    {
+     "letra": "D",
+     "texto": "25 g"
+    },
+    {
+     "letra": "E",
+     "texto": "50 g"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "5% = 5 g em 100 mL. Conta: 5 × 500 ÷ 100 = 25 g.",
+   "aula": {
+    "titulo": "Soluções e porcentagem",
+    "texto": "A **concentração em %** indica **gramas em 100 mL**. Assim, **gramas = % × volume (mL) ÷ 100**. Soro glicosado 5% tem 5 g de glicose em 100 mL; soro fisiológico 0,9% tem 0,9 g de NaCl em 100 mL (**9 mg/mL**).",
+    "exemplos": [
+     "SG 5% 200 mL: 5 × 200 ÷ 100 = 10 g.",
+     "SF 0,9% 100 mL: 0,9 g de NaCl."
+    ],
+    "macete": "Porcento é grama por cem mililitros.",
+    "atencao": "Não confundir volume da ampola com a quantidade de soluto nela."
+   },
+   "dica": "Porcentagem é grama por 100 mL.",
+   "dicaBolso": "5% = 5 g a cada 100 mL.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Um frasco de soro fisiológico a 0,9% tem 500 mL. Qual a quantidade de cloreto de sódio nele?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "4,5 g"
+    },
+    {
+     "letra": "B",
+     "texto": "0,45 g"
+    },
+    {
+     "letra": "C",
+     "texto": "0,9 g"
+    },
+    {
+     "letra": "D",
+     "texto": "9 g"
+    },
+    {
+     "letra": "E",
+     "texto": "45 g"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "0,9% = 0,9 g em 100 mL. Conta: 0,9 × 500 ÷ 100 = 4,5 g.",
+   "aula": {
+    "titulo": "Soluções e porcentagem",
+    "texto": "A **concentração em %** indica **gramas em 100 mL**. Assim, **gramas = % × volume (mL) ÷ 100**. Soro glicosado 5% tem 5 g de glicose em 100 mL; soro fisiológico 0,9% tem 0,9 g de NaCl em 100 mL (**9 mg/mL**).",
+    "exemplos": [
+     "SG 5% 200 mL: 5 × 200 ÷ 100 = 10 g.",
+     "SF 0,9% 100 mL: 0,9 g de NaCl."
+    ],
+    "macete": "Porcento é grama por cem mililitros.",
+    "atencao": "Não confundir volume da ampola com a quantidade de soluto nela."
+   },
+   "dica": "Multiplique 0,9 g pelo número de blocos de 100 mL.",
+   "dicaBolso": "0,9 g por 100 mL.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Uma ampola de glicose a 50% contém 20 mL. Quantos gramas de glicose há na ampola?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 g"
+    },
+    {
+     "letra": "B",
+     "texto": "5 g"
+    },
+    {
+     "letra": "C",
+     "texto": "20 g"
+    },
+    {
+     "letra": "D",
+     "texto": "10 g"
+    },
+    {
+     "letra": "E",
+     "texto": "50 g"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "50% = 50 g em 100 mL. Conta: 50 × 20 ÷ 100 = 10 g.",
+   "aula": {
+    "titulo": "Soluções e porcentagem",
+    "texto": "A **concentração em %** indica **gramas em 100 mL**. Assim, **gramas = % × volume (mL) ÷ 100**. Soro glicosado 5% tem 5 g de glicose em 100 mL; soro fisiológico 0,9% tem 0,9 g de NaCl em 100 mL (**9 mg/mL**).",
+    "exemplos": [
+     "SG 5% 200 mL: 5 × 200 ÷ 100 = 10 g.",
+     "SF 0,9% 100 mL: 0,9 g de NaCl."
+    ],
+    "macete": "Porcento é grama por cem mililitros.",
+    "atencao": "Não confundir volume da ampola com a quantidade de soluto nela."
+   },
+   "dica": "Use gramas por 100 mL e ajuste ao volume da ampola.",
+   "dicaBolso": "50% = 50 g em 100 mL.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A um frasco de soro glicosado 5% de 500 mL foram adicionadas 2 ampolas de glicose 50% de 20 mL cada. Qual a quantidade total de glicose no frasco?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "45 g"
+    },
+    {
+     "letra": "B",
+     "texto": "20 g"
+    },
+    {
+     "letra": "C",
+     "texto": "25 g"
+    },
+    {
+     "letra": "D",
+     "texto": "35 g"
+    },
+    {
+     "letra": "E",
+     "texto": "50 g"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Soro: 5 × 500 ÷ 100 = 25 g. Cada ampola: 50 × 20 ÷ 100 = 10 g; duas: 20 g. Total: 25 + 20 = 45 g.",
+   "aula": {
+    "titulo": "Soluções e porcentagem",
+    "texto": "A **concentração em %** indica **gramas em 100 mL**. Assim, **gramas = % × volume (mL) ÷ 100**. Soro glicosado 5% tem 5 g de glicose em 100 mL; soro fisiológico 0,9% tem 0,9 g de NaCl em 100 mL (**9 mg/mL**).",
+    "exemplos": [
+     "SG 5% 200 mL: 5 × 200 ÷ 100 = 10 g.",
+     "SF 0,9% 100 mL: 0,9 g de NaCl."
+    ],
+    "macete": "Porcento é grama por cem mililitros.",
+    "atencao": "Não confundir volume da ampola com a quantidade de soluto nela."
+   },
+   "dica": "Some a glicose do frasco e a das ampolas.",
+   "dicaBolso": "Frasco + ampolas.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um frasco de ceftriaxona de 1 g foi reconstituído, resultando em 10 mL de solução. Prescreveram 750 mg. Qual o volume a ser aspirado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0,75 mL"
+    },
+    {
+     "letra": "B",
+     "texto": "5 mL"
+    },
+    {
+     "letra": "C",
+     "texto": "7,5 mL"
+    },
+    {
+     "letra": "D",
+     "texto": "10 mL"
+    },
+    {
+     "letra": "E",
+     "texto": "15 mL"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Concentração: 1.000 mg ÷ 10 mL = 100 mg/mL. Conta: 750 ÷ 100 = 7,5 mL. Conferindo: 7,5 × 100 = 750 mg.",
+   "aula": {
+    "titulo": "Diluição e reconstituição de antibióticos",
+    "texto": "Frasco em pó recebe **diluente** e passa a ter **concentração** (dose do frasco ÷ volume final). Depois use a regra de três para achar o volume da dose prescrita. Conte o **volume final** informado, pois o pó pode ocupar espaço (deslocamento).",
+    "exemplos": [
+     "1 g em 10 mL: 100 mg/mL; dose 500 mg = 5 mL.",
+     "Frasco com volume final de 10 mL a 500.000 UI/mL."
+    ],
+    "macete": "Concentração = dose do frasco ÷ volume final.",
+    "atencao": "Use o volume final dito no enunciado ou na bula, não só o do diluente."
+   },
+   "dica": "Ache quanto há em 1 mL e depois divida a dose.",
+   "dicaBolso": "Concentração primeiro, depois volume.",
+   "fonte": "Autoral (Fuse Aprova). Base: Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos (Ministério da Saúde/Anvisa) e cálculos de Enfermagem.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um frasco de penicilina cristalina de 5.000.000 UI é diluído com 8 mL de água, ficando com volume final de 10 mL. Foram prescritas 2.000.000 UI. Qual o volume a aspirar?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 mL"
+    },
+    {
+     "letra": "B",
+     "texto": "2 mL"
+    },
+    {
+     "letra": "C",
+     "texto": "8 mL"
+    },
+    {
+     "letra": "D",
+     "texto": "10 mL"
+    },
+    {
+     "letra": "E",
+     "texto": "4 mL"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Concentração: 5.000.000 ÷ 10 = 500.000 UI/mL. Conta: 2.000.000 ÷ 500.000 = 4 mL. Se usasse 8 mL na conta, o resultado ficaria errado, pois o pó ocupa 2 mL.",
+   "aula": {
+    "titulo": "Diluição e reconstituição de antibióticos",
+    "texto": "Frasco em pó recebe **diluente** e passa a ter **concentração** (dose do frasco ÷ volume final). Depois use a regra de três para achar o volume da dose prescrita. Conte o **volume final** informado, pois o pó pode ocupar espaço (deslocamento).",
+    "exemplos": [
+     "1 g em 10 mL: 100 mg/mL; dose 500 mg = 5 mL.",
+     "Frasco com volume final de 10 mL a 500.000 UI/mL."
+    ],
+    "macete": "Concentração = dose do frasco ÷ volume final.",
+    "atencao": "Use o volume final dito no enunciado ou na bula, não só o do diluente."
+   },
+   "dica": "Use o volume final da solução, não só o diluente.",
+   "dicaBolso": "Volume final, não o diluente.",
+   "fonte": "Autoral (Fuse Aprova). Base: Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos (Ministério da Saúde/Anvisa) e cálculos de Enfermagem.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Foram prescritas 2.400.000 UI de penicilina benzatina. Quantos frascos de 1.200.000 UI são necessários?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 frasco"
+    },
+    {
+     "letra": "B",
+     "texto": "2 frascos"
+    },
+    {
+     "letra": "C",
+     "texto": "3 frascos"
+    },
+    {
+     "letra": "D",
+     "texto": "4 frascos"
+    },
+    {
+     "letra": "E",
+     "texto": "6 frascos"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Conta: 2.400.000 ÷ 1.200.000 = 2 frascos. Conferindo: 2 × 1.200.000 = 2.400.000 UI.",
+   "aula": {
+    "titulo": "Penicilina benzatina",
+    "texto": "A penicilina benzatina vem em frasco-ampola de **600.000 UI** ou **1.200.000 UI**, com diluente próprio. Após a reconstituição, calcule a **concentração (UI/mL)** e use a regra de três para doses parciais. É de **uso exclusivamente intramuscular profundo**, nunca por via venosa.",
+    "exemplos": [
+     "1.200.000 UI em 4 mL: 300.000 UI/mL.",
+     "Dose de 2.400.000 UI: 2 frascos de 1.200.000 UI."
+    ],
+    "macete": "IM profunda sempre; nunca IV.",
+    "atencao": "Com volumes altos divide-se em dois locais (glúteos)."
+   },
+   "dica": "Divida a dose total pela dose do frasco.",
+   "dicaBolso": "Dose total ÷ dose do frasco.",
+   "fonte": "Autoral (Fuse Aprova). Base: Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos (Ministério da Saúde/Anvisa) e cálculos de Enfermagem.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Um frasco de penicilina benzatina de 1.200.000 UI foi reconstituído, ficando com 4 mL. Prescreveram 600.000 UI. Que volume deve ser administrado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 mL"
+    },
+    {
+     "letra": "B",
+     "texto": "3 mL"
+    },
+    {
+     "letra": "C",
+     "texto": "4 mL"
+    },
+    {
+     "letra": "D",
+     "texto": "0,5 mL"
+    },
+    {
+     "letra": "E",
+     "texto": "2 mL"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Concentração: 1.200.000 ÷ 4 = 300.000 UI/mL. Conta: 600.000 ÷ 300.000 = 2 mL, metade do frasco.",
+   "aula": {
+    "titulo": "Penicilina benzatina",
+    "texto": "A penicilina benzatina vem em frasco-ampola de **600.000 UI** ou **1.200.000 UI**, com diluente próprio. Após a reconstituição, calcule a **concentração (UI/mL)** e use a regra de três para doses parciais. É de **uso exclusivamente intramuscular profundo**, nunca por via venosa.",
+    "exemplos": [
+     "1.200.000 UI em 4 mL: 300.000 UI/mL.",
+     "Dose de 2.400.000 UI: 2 frascos de 1.200.000 UI."
+    ],
+    "macete": "IM profunda sempre; nunca IV.",
+    "atencao": "Com volumes altos divide-se em dois locais (glúteos)."
+   },
+   "dica": "A dose é a metade do frasco.",
+   "dicaBolso": "Metade da dose, metade do volume.",
+   "fonte": "Autoral (Fuse Aprova). Base: Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos (Ministério da Saúde/Anvisa) e cálculos de Enfermagem.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Prescreveram 30 UI de insulina. A insulina disponível é U-100 (100 UI/mL). Quantos mL correspondem à dose?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0,03 mL"
+    },
+    {
+     "letra": "B",
+     "texto": "0,3 mL"
+    },
+    {
+     "letra": "C",
+     "texto": "1 mL"
+    },
+    {
+     "letra": "D",
+     "texto": "3 mL"
+    },
+    {
+     "letra": "E",
+     "texto": "30 mL"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Conta: 30 UI ÷ 100 UI/mL = 0,3 mL. Conferindo: 0,3 × 100 = 30 UI. Na prática, aspira-se 30 unidades na seringa de insulina.",
+   "aula": {
+    "titulo": "Insulina e unidades internacionais",
+    "texto": "A insulina U-100 tem **100 UI por mL**; **1 mL = 100 UI**. A seringa de insulina é graduada em UI, por isso se aspira a dose direto nas unidades. Para mL: **UI ÷ 100**. Na mistura de NPH com regular, **aspira-se primeiro a regular (clara) e depois a NPH (turva)**; o total é a soma das duas doses.",
+    "exemplos": [
+     "40 UI = 0,4 mL.",
+     "Regular 4 UI + NPH 10 UI: total de 14 UI na seringa."
+    ],
+    "macete": "Cem unidades por mililitro: divida por cem.",
+    "atencao": "Não use seringa comum de 3 mL para insulina; use a graduada em UI."
+   },
+   "dica": "Há 100 unidades em cada mL.",
+   "dicaBolso": "UI ÷ 100 = mL.",
+   "fonte": "Autoral (Fuse Aprova). Base: Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos (Ministério da Saúde/Anvisa) e cálculos de Enfermagem.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Prescreveram insulina regular 6 UI e NPH 20 UI na mesma seringa. Quantas unidades haverá na seringa ao final do preparo?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "14 UI"
+    },
+    {
+     "letra": "B",
+     "texto": "20 UI"
+    },
+    {
+     "letra": "C",
+     "texto": "28 UI"
+    },
+    {
+     "letra": "D",
+     "texto": "26 UI"
+    },
+    {
+     "letra": "E",
+     "texto": "120 UI"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Soma das doses: 6 + 20 = 26 UI (0,26 mL). Aspira-se primeiro a regular e depois a NPH. A diferença (14) não faz sentido, pois as doses se somam.",
+   "aula": {
+    "titulo": "Insulina e unidades internacionais",
+    "texto": "A insulina U-100 tem **100 UI por mL**; **1 mL = 100 UI**. A seringa de insulina é graduada em UI, por isso se aspira a dose direto nas unidades. Para mL: **UI ÷ 100**. Na mistura de NPH com regular, **aspira-se primeiro a regular (clara) e depois a NPH (turva)**; o total é a soma das duas doses.",
+    "exemplos": [
+     "40 UI = 0,4 mL.",
+     "Regular 4 UI + NPH 10 UI: total de 14 UI na seringa."
+    ],
+    "macete": "Cem unidades por mililitro: divida por cem.",
+    "atencao": "Não use seringa comum de 3 mL para insulina; use a graduada em UI."
+   },
+   "dica": "As duas doses vão juntas na seringa.",
+   "dicaBolso": "Regular primeiro; total é a soma.",
+   "fonte": "Autoral (Fuse Aprova). Base: Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos (Ministério da Saúde/Anvisa) e cálculos de Enfermagem.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Uma solução de 50 UI de insulina regular em 250 mL de soro fisiológico é infundida a 10 mL/h. Quantas UI por hora o paciente recebe?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2 UI/h"
+    },
+    {
+     "letra": "B",
+     "texto": "0,2 UI/h"
+    },
+    {
+     "letra": "C",
+     "texto": "5 UI/h"
+    },
+    {
+     "letra": "D",
+     "texto": "20 UI/h"
+    },
+    {
+     "letra": "E",
+     "texto": "50 UI/h"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Concentração: 50 ÷ 250 = 0,2 UI/mL. Conta: 0,2 × 10 mL/h = 2 UI/h. Conferindo: 250 mL a 10 mL/h duram 25 h, e 50 UI ÷ 25 h = 2 UI/h.",
+   "aula": {
+    "titulo": "Insulina e unidades internacionais",
+    "texto": "A insulina U-100 tem **100 UI por mL**; **1 mL = 100 UI**. A seringa de insulina é graduada em UI, por isso se aspira a dose direto nas unidades. Para mL: **UI ÷ 100**. Na mistura de NPH com regular, **aspira-se primeiro a regular (clara) e depois a NPH (turva)**; o total é a soma das duas doses.",
+    "exemplos": [
+     "40 UI = 0,4 mL.",
+     "Regular 4 UI + NPH 10 UI: total de 14 UI na seringa."
+    ],
+    "macete": "Cem unidades por mililitro: divida por cem.",
+    "atencao": "Não use seringa comum de 3 mL para insulina; use a graduada em UI."
+   },
+   "dica": "Ache primeiro as UI em cada mL.",
+   "dicaBolso": "UI/mL × mL/h.",
+   "fonte": "Autoral (Fuse Aprova). Base: Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos (Ministério da Saúde/Anvisa) e cálculos de Enfermagem.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Prescreveram 7.500 UI de heparina subcutânea. O frasco tem 5.000 UI/mL. Qual o volume a administrar?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0,5 mL"
+    },
+    {
+     "letra": "B",
+     "texto": "1 mL"
+    },
+    {
+     "letra": "C",
+     "texto": "1,5 mL"
+    },
+    {
+     "letra": "D",
+     "texto": "2 mL"
+    },
+    {
+     "letra": "E",
+     "texto": "3 mL"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Conta: 7.500 ÷ 5.000 = 1,5 mL. Conferindo: 1,5 × 5.000 = 7.500 UI.",
+   "aula": {
+    "titulo": "Heparina em UI",
+    "texto": "A heparina comum vem em **5.000 UI/mL**. Volume = **dose em UI ÷ 5.000**. Por ser medicamento de alta vigilância, a dupla checagem da dose e do frasco é essencial.",
+    "exemplos": [
+     "10.000 UI = 2 mL.",
+     "1.000 UI = 0,2 mL."
+    ],
+    "macete": "Cinco mil por mililitro.",
+    "atencao": "Existem frascos com outras concentrações: leia o rótulo."
+   },
+   "dica": "Divida a dose em UI pela concentração do frasco.",
+   "dicaBolso": "Dose ÷ 5.000.",
+   "fonte": "Autoral (Fuse Aprova). Base: Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos (Ministério da Saúde/Anvisa) e cálculos de Enfermagem.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Foram prescritas 2.500 UI de heparina. A apresentação é de 5.000 UI/mL. Qual o volume a ser aspirado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0,5 mL"
+    },
+    {
+     "letra": "B",
+     "texto": "0,25 mL"
+    },
+    {
+     "letra": "C",
+     "texto": "1 mL"
+    },
+    {
+     "letra": "D",
+     "texto": "2,5 mL"
+    },
+    {
+     "letra": "E",
+     "texto": "5 mL"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Conta: 2.500 ÷ 5.000 = 0,5 mL. A dose é a metade do que há em 1 mL.",
+   "aula": {
+    "titulo": "Heparina em UI",
+    "texto": "A heparina comum vem em **5.000 UI/mL**. Volume = **dose em UI ÷ 5.000**. Por ser medicamento de alta vigilância, a dupla checagem da dose e do frasco é essencial.",
+    "exemplos": [
+     "10.000 UI = 2 mL.",
+     "1.000 UI = 0,2 mL."
+    ],
+    "macete": "Cinco mil por mililitro.",
+    "atencao": "Existem frascos com outras concentrações: leia o rótulo."
+   },
+   "dica": "A dose é metade da contida em 1 mL.",
+   "dicaBolso": "Metade da dose, metade do mL.",
+   "fonte": "Autoral (Fuse Aprova). Base: Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos (Ministério da Saúde/Anvisa) e cálculos de Enfermagem.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Uma ampola traz 80 mg de gentamicina em 2 mL. Aspirou-se 1 mL e acrescentaram-se 3 mL de água destilada, ficando 4 mL. Para administrar 25 mg, qual o volume desta nova solução?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0,625 mL"
+    },
+    {
+     "letra": "B",
+     "texto": "1,25 mL"
+    },
+    {
+     "letra": "C",
+     "texto": "2,5 mL"
+    },
+    {
+     "letra": "D",
+     "texto": "5 mL"
+    },
+    {
+     "letra": "E",
+     "texto": "10 mL"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "No 1 mL aspirado há 40 mg; em 4 mL, 40 ÷ 4 = 10 mg/mL. Conta: 25 ÷ 10 = 2,5 mL. O valor 0,625 usaria a concentração antiga (40 mg/mL).",
+   "aula": {
+    "titulo": "Rediluição",
+    "texto": "**Rediluir** é diluir de novo uma solução já preparada para obter volume medível em doses pequenas. Calcule a **nova concentração**: **dose aspirada ÷ volume total após a diluição**. Depois use a regra de três com a nova concentração.",
+    "exemplos": [
+     "80 mg em 2 mL; aspirar 1 mL (40 mg) + 3 mL de diluente: 10 mg/mL.",
+     "Dose de 5 mg na solução de 10 mg/mL: 0,5 mL."
+    ],
+    "macete": "Descubra a nova concentração e refaça a regra de três.",
+    "atencao": "Não esqueça de somar o diluente adicionado ao volume aspirado."
+   },
+   "dica": "Calcule a nova concentração depois da diluição.",
+   "dicaBolso": "Nova concentração, nova conta.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Um frasco de ampicilina de 500 mg foi diluído em 5 mL (considere volume final de 5 mL). Prescreveram 200 mg. Qual o volume a aspirar?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0,5 mL"
+    },
+    {
+     "letra": "B",
+     "texto": "1 mL"
+    },
+    {
+     "letra": "C",
+     "texto": "2,5 mL"
+    },
+    {
+     "letra": "D",
+     "texto": "4 mL"
+    },
+    {
+     "letra": "E",
+     "texto": "2 mL"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Concentração: 500 ÷ 5 = 100 mg/mL. Conta: 200 ÷ 100 = 2 mL. Conferindo: 2 × 100 = 200 mg.",
+   "aula": {
+    "titulo": "Diluição e reconstituição de antibióticos",
+    "texto": "Frasco em pó recebe **diluente** e passa a ter **concentração** (dose do frasco ÷ volume final). Depois use a regra de três para achar o volume da dose prescrita. Conte o **volume final** informado, pois o pó pode ocupar espaço (deslocamento).",
+    "exemplos": [
+     "1 g em 10 mL: 100 mg/mL; dose 500 mg = 5 mL.",
+     "Frasco com volume final de 10 mL a 500.000 UI/mL."
+    ],
+    "macete": "Concentração = dose do frasco ÷ volume final.",
+    "atencao": "Use o volume final dito no enunciado ou na bula, não só o do diluente."
+   },
+   "dica": "Ache os mg por mL antes de calcular o volume.",
+   "dicaBolso": "Mg por mL primeiro.",
+   "fonte": "Autoral (Fuse Aprova). Base: Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos (Ministério da Saúde/Anvisa) e cálculos de Enfermagem.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Prescreveu-se dipirona gotas na dose de 10 mg/kg para uma criança de 15 kg. A solução tem 500 mg/mL e cada mL equivale a 20 gotas. Quantas gotas devem ser dadas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "3 gotas"
+    },
+    {
+     "letra": "B",
+     "texto": "6 gotas"
+    },
+    {
+     "letra": "C",
+     "texto": "10 gotas"
+    },
+    {
+     "letra": "D",
+     "texto": "15 gotas"
+    },
+    {
+     "letra": "E",
+     "texto": "30 gotas"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Dose: 10 × 15 = 150 mg. Volume: 150 ÷ 500 = 0,3 mL. Gotas: 0,3 × 20 = 6 gotas. Conferindo: 6 gotas = 0,3 mL = 150 mg.",
+   "aula": {
+    "titulo": "Dose por peso corporal",
+    "texto": "Dose total = **dose (mg/kg) × peso (kg)**. Se a prescrição é **por dia** e dividida em **tomadas**, divida a dose diária pelo número de tomadas antes de achar o volume. Depois aplique a regra de três com a concentração do frasco.",
+    "exemplos": [
+     "10 mg/kg em 20 kg: 200 mg.",
+     "60 mg/kg/dia em 3 doses: 20 mg/kg por dose."
+    ],
+    "macete": "Peso × dose por kg; depois ÷ tomadas.",
+    "atencao": "Leia se a dose é por dose ou por dia."
+   },
+   "dica": "Calcule a dose total, depois o volume e depois as gotas.",
+   "dicaBolso": "Dose, mL e só no fim as gotas.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A prescrição de amoxicilina é de 50 mg/kg/dia, dividida em 3 doses, para criança de 18 kg. A suspensão tem 250 mg a cada 5 mL. Que volume deve ser dado em cada dose?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "3 mL"
+    },
+    {
+     "letra": "B",
+     "texto": "5 mL"
+    },
+    {
+     "letra": "C",
+     "texto": "12 mL"
+    },
+    {
+     "letra": "D",
+     "texto": "6 mL"
+    },
+    {
+     "letra": "E",
+     "texto": "18 mL"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Dose diária: 50 × 18 = 900 mg. Cada dose: 900 ÷ 3 = 300 mg. Concentração: 250 ÷ 5 = 50 mg/mL; 300 ÷ 50 = 6 mL. O valor 18 mL seria o total do dia.",
+   "aula": {
+    "titulo": "Dose por peso corporal",
+    "texto": "Dose total = **dose (mg/kg) × peso (kg)**. Se a prescrição é **por dia** e dividida em **tomadas**, divida a dose diária pelo número de tomadas antes de achar o volume. Depois aplique a regra de três com a concentração do frasco.",
+    "exemplos": [
+     "10 mg/kg em 20 kg: 200 mg.",
+     "60 mg/kg/dia em 3 doses: 20 mg/kg por dose."
+    ],
+    "macete": "Peso × dose por kg; depois ÷ tomadas.",
+    "atencao": "Leia se a dose é por dose ou por dia."
+   },
+   "dica": "Divida a dose diária pelo número de tomadas.",
+   "dicaBolso": "Por dia ÷ tomadas.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O médico prescreveu 1,5 g de um antibiótico por via oral. Os comprimidos disponíveis têm 500 mg. Quantos comprimidos são necessários?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 comprimido"
+    },
+    {
+     "letra": "B",
+     "texto": "3 comprimidos"
+    },
+    {
+     "letra": "C",
+     "texto": "2 comprimidos"
+    },
+    {
+     "letra": "D",
+     "texto": "4 comprimidos"
+    },
+    {
+     "letra": "E",
+     "texto": "15 comprimidos"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "1,5 g = 1.500 mg. Conta: 1.500 ÷ 500 = 3 comprimidos. Conferindo: 3 × 500 = 1.500 mg.",
+   "aula": {
+    "titulo": "Conversão de unidades",
+    "texto": "**1 g = 1.000 mg**; **1 mg = 1.000 mcg**; **1 L = 1.000 mL**; **1 mL = 20 gotas**. Converta sempre a prescrição para a mesma unidade da apresentação antes de calcular.",
+    "exemplos": [
+     "0,5 g = 500 mg.",
+     "250 mcg = 0,25 mg."
+    ],
+    "macete": "Para baixo, multiplique por mil; para cima, divida por mil.",
+    "atencao": "Mcg é microgama (1/1.000 de mg); não confunda com mg."
+   },
+   "dica": "Converta gramas em miligramas.",
+   "dicaBolso": "1 g = 1.000 mg.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Foi prescrito 250 mcg de digoxina e os comprimidos têm 0,125 mg cada. Quantos comprimidos devem ser administrados?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1/2 comprimido"
+    },
+    {
+     "letra": "B",
+     "texto": "1 comprimido"
+    },
+    {
+     "letra": "C",
+     "texto": "4 comprimidos"
+    },
+    {
+     "letra": "D",
+     "texto": "2 comprimidos"
+    },
+    {
+     "letra": "E",
+     "texto": "8 comprimidos"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "250 mcg = 0,25 mg. Conta: 0,25 ÷ 0,125 = 2 comprimidos. Conferindo: 2 × 0,125 = 0,25 mg.",
+   "aula": {
+    "titulo": "Conversão de unidades",
+    "texto": "**1 g = 1.000 mg**; **1 mg = 1.000 mcg**; **1 L = 1.000 mL**; **1 mL = 20 gotas**. Converta sempre a prescrição para a mesma unidade da apresentação antes de calcular.",
+    "exemplos": [
+     "0,5 g = 500 mg.",
+     "250 mcg = 0,25 mg."
+    ],
+    "macete": "Para baixo, multiplique por mil; para cima, divida por mil.",
+    "atencao": "Mcg é microgama (1/1.000 de mg); não confunda com mg."
+   },
+   "dica": "Converta microgramas em miligramas.",
+   "dicaBolso": "1.000 mcg = 1 mg.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Prescreveram 1,5 L de solução de hidratação para 24 horas. Qual a vazão aproximada, em mL/h?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "62,5 mL/h"
+    },
+    {
+     "letra": "B",
+     "texto": "25 mL/h"
+    },
+    {
+     "letra": "C",
+     "texto": "41,7 mL/h"
+    },
+    {
+     "letra": "D",
+     "texto": "75 mL/h"
+    },
+    {
+     "letra": "E",
+     "texto": "125 mL/h"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "1,5 L = 1.500 mL. Conta: 1.500 ÷ 24 = 62,5 mL/h. Conferindo: 62,5 × 24 = 1.500.",
+   "aula": {
+    "titulo": "Vazão em mL/h e tempo de infusão",
+    "texto": "**Vazão (mL/h) = volume ÷ tempo (h)** e **tempo = volume ÷ vazão**. Para converter gotas/min em mL/h: **macrogotas × 3 = mL/h**; microgotas/min = mL/h. Na bomba de infusão a programação é em mL/h.",
+    "exemplos": [
+     "300 mL em 3 h: 100 mL/h.",
+     "Vazão de 60 mL/h para 180 mL: 3 h."
+    ],
+    "macete": "Macro × 3 = mL/h; micro = mL/h.",
+    "atencao": "Frações de hora viram minutos: 0,5 h = 30 min; 0,67 h = 40 min."
+   },
+   "dica": "Converta litros em mL antes de dividir.",
+   "dicaBolso": "1 L = 1.000 mL.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Para preparar 500 mL de solução de hipoclorito a 1% a partir de uma solução a 2,5%, qual o volume da solução a 2,5% a ser usado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "100 mL"
+    },
+    {
+     "letra": "B",
+     "texto": "250 mL"
+    },
+    {
+     "letra": "C",
+     "texto": "200 mL"
+    },
+    {
+     "letra": "D",
+     "texto": "300 mL"
+    },
+    {
+     "letra": "E",
+     "texto": "400 mL"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "C1 × V1 = C2 × V2: 2,5 × V1 = 1 × 500, então V1 = 200 mL. Os 300 mL restantes são de água; esse é o volume de água, não da solução concentrada.",
+   "aula": {
+    "titulo": "Diluição de soluções por concentração",
+    "texto": "Na diluição de uma solução concentrada vale **C1 × V1 = C2 × V2**: concentração inicial × volume a pegar = concentração final × volume final. O restante do volume é água.",
+    "exemplos": [
+     "Fazer 100 mL a 1% a partir de 2%: V1 = 50 mL.",
+     "Fazer 200 mL a 0,5% a partir de 5%: V1 = 20 mL."
+    ],
+    "macete": "C1V1 = C2V2.",
+    "atencao": "O volume encontrado é só da solução concentrada; complete com diluente."
+   },
+   "dica": "Use a relação entre concentrações e volumes.",
+   "dicaBolso": "C1V1 = C2V2.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Quantos miligramas de cloreto de sódio há em 20 mL de soro fisiológico a 0,9%?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "18 mg"
+    },
+    {
+     "letra": "B",
+     "texto": "90 mg"
+    },
+    {
+     "letra": "C",
+     "texto": "900 mg"
+    },
+    {
+     "letra": "D",
+     "texto": "1.800 mg"
+    },
+    {
+     "letra": "E",
+     "texto": "180 mg"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "0,9% = 0,9 g em 100 mL = 900 mg em 100 mL = 9 mg/mL. Conta: 9 × 20 = 180 mg.",
+   "aula": {
+    "titulo": "Soluções e porcentagem",
+    "texto": "A **concentração em %** indica **gramas em 100 mL**. Assim, **gramas = % × volume (mL) ÷ 100**. Soro glicosado 5% tem 5 g de glicose em 100 mL; soro fisiológico 0,9% tem 0,9 g de NaCl em 100 mL (**9 mg/mL**).",
+    "exemplos": [
+     "SG 5% 200 mL: 5 × 200 ÷ 100 = 10 g.",
+     "SF 0,9% 100 mL: 0,9 g de NaCl."
+    ],
+    "macete": "Porcento é grama por cem mililitros.",
+    "atencao": "Não confundir volume da ampola com a quantidade de soluto nela."
+   },
+   "dica": "Transforme 0,9 g em mg por mL.",
+   "dicaBolso": "0,9% = 9 mg/mL.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um paciente recebe 1.800 kcal por dia de dieta enteral de 1 kcal/mL, em infusão contínua por bomba durante 20 horas. Qual a vazão em mL/h?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "60 mL/h"
+    },
+    {
+     "letra": "B",
+     "texto": "75 mL/h"
+    },
+    {
+     "letra": "C",
+     "texto": "90 mL/h"
+    },
+    {
+     "letra": "D",
+     "texto": "100 mL/h"
+    },
+    {
+     "letra": "E",
+     "texto": "120 mL/h"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Com 1 kcal/mL, 1.800 kcal correspondem a 1.800 mL. Conta: 1.800 ÷ 20 = 90 mL/h. O valor 75 seria para 24 horas.",
+   "aula": {
+    "titulo": "Vazão em mL/h e tempo de infusão",
+    "texto": "**Vazão (mL/h) = volume ÷ tempo (h)** e **tempo = volume ÷ vazão**. Para converter gotas/min em mL/h: **macrogotas × 3 = mL/h**; microgotas/min = mL/h. Na bomba de infusão a programação é em mL/h.",
+    "exemplos": [
+     "300 mL em 3 h: 100 mL/h.",
+     "Vazão de 60 mL/h para 180 mL: 3 h."
+    ],
+    "macete": "Macro × 3 = mL/h; micro = mL/h.",
+    "atencao": "Frações de hora viram minutos: 0,5 h = 30 min; 0,67 h = 40 min."
+   },
+   "dica": "Descubra o volume diário a partir da densidade calórica.",
+   "dicaBolso": "Volume ÷ horas de infusão.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de dieta enteral na rotina de Enfermagem (RDC 503/2021 e cálculos de vazão).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Dobutamina 250 mg foi diluída em 250 mL de soro (concentração de 1 mg/mL). A prescrição é 5 mcg/kg/min para paciente de 70 kg. Qual a vazão em mL/h?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0,35 mL/h"
+    },
+    {
+     "letra": "B",
+     "texto": "3,5 mL/h"
+    },
+    {
+     "letra": "C",
+     "texto": "35 mL/h"
+    },
+    {
+     "letra": "D",
+     "texto": "210 mL/h"
+    },
+    {
+     "letra": "E",
+     "texto": "21 mL/h"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Dose: 5 × 70 = 350 mcg/min; × 60 = 21.000 mcg/h. Concentração: 1 mg/mL = 1.000 mcg/mL. Conta: 21.000 ÷ 1.000 = 21 mL/h.",
+   "aula": {
+    "titulo": "Drogas vasoativas e mcg/kg/min",
+    "texto": "Calcule a **concentração em mcg/mL** (mg × 1.000 ÷ volume total). A dose **mcg/kg/min × peso = mcg/min**; **× 60 = mcg/h**; divida pela concentração para obter **mL/h**.",
+    "exemplos": [
+     "5 mcg/kg/min em 60 kg: 300 mcg/min.",
+     "300 mcg/min = 18.000 mcg/h."
+    ],
+    "macete": "Peso, depois ×60, depois ÷ concentração.",
+    "atencao": "Não esqueça de converter mg em mcg (×1.000)."
+   },
+   "dica": "Passe a dose para mcg/h e divida por mcg/mL.",
+   "dicaBolso": "Peso, vezes 60, e divide pela concentração.",
+   "fonte": "Autoral (Fuse Aprova). Base: Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos (Ministério da Saúde/Anvisa) e cálculos de Enfermagem.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Um soro de 500 mL foi iniciado às 8 h em equipo de macrogotas, a 42 gotas por minuto. Em que horário ele terminará aproximadamente?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "10 h"
+    },
+    {
+     "letra": "B",
+     "texto": "12 h"
+    },
+    {
+     "letra": "C",
+     "texto": "14 h"
+    },
+    {
+     "letra": "D",
+     "texto": "16 h"
+    },
+    {
+     "letra": "E",
+     "texto": "20 h"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Vazão: 42 × 3 = 126 mL/h. Tempo: 500 ÷ 126 = 3,97 h, cerca de 4 h. Início às 8 h, término por volta das 12 h.",
+   "aula": {
+    "titulo": "Gotejamento: gotas e microgotas",
+    "texto": "**Macrogotas/min = volume (mL) ÷ (tempo em horas × 3)**. **Microgotas/min = volume (mL) ÷ tempo em horas**, que é igual ao **mL/h**. Em tempos curtos use **volume × 20 ÷ tempo em minutos** (macrogotas). Vale **1 mL = 20 gotas = 60 microgotas** e **1 gota = 3 microgotas**.",
+    "exemplos": [
+     "500 mL em 5 h: 500 ÷ 5 = 100 mL/h = 100 microgotas/min.",
+     "500 mL em 5 h em macrogotas: 500 ÷ 15 = 33 gotas/min."
+    ],
+    "macete": "Macro divide por 3 a mais que a micro; micro = mL/h.",
+    "atencao": "Aproxime gotas para número inteiro; o tempo da fórmula precisa estar em horas."
+   },
+   "dica": "Converta gotas/min em mL/h e divida o volume.",
+   "dicaBolso": "Macro × 3 = mL/h.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Uma infusão corre a 21 gotas por minuto em equipo de macrogotas. Qual o volume infundido por hora?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "7 mL/h"
+    },
+    {
+     "letra": "B",
+     "texto": "21 mL/h"
+    },
+    {
+     "letra": "C",
+     "texto": "126 mL/h"
+    },
+    {
+     "letra": "D",
+     "texto": "63 mL/h"
+    },
+    {
+     "letra": "E",
+     "texto": "420 mL/h"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Macrogotas × 3 = mL/h. Conta: 21 × 3 = 63 mL/h. Pela outra via: 21 × 60 = 1.260 gotas/h; 1.260 ÷ 20 = 63 mL.",
+   "aula": {
+    "titulo": "Gotejamento: gotas e microgotas",
+    "texto": "**Macrogotas/min = volume (mL) ÷ (tempo em horas × 3)**. **Microgotas/min = volume (mL) ÷ tempo em horas**, que é igual ao **mL/h**. Em tempos curtos use **volume × 20 ÷ tempo em minutos** (macrogotas). Vale **1 mL = 20 gotas = 60 microgotas** e **1 gota = 3 microgotas**.",
+    "exemplos": [
+     "500 mL em 5 h: 500 ÷ 5 = 100 mL/h = 100 microgotas/min.",
+     "500 mL em 5 h em macrogotas: 500 ÷ 15 = 33 gotas/min."
+    ],
+    "macete": "Macro divide por 3 a mais que a micro; micro = mL/h.",
+    "atencao": "Aproxime gotas para número inteiro; o tempo da fórmula precisa estar em horas."
+   },
+   "dica": "Cada mL equivale a 20 gotas.",
+   "dicaBolso": "Macro × 3 = mL/h.",
+   "fonte": "Autoral (Fuse Aprova). Base: cálculo de medicação em Enfermagem (regra de três, conversões e fórmulas de gotejamento).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Foram prescritos 3 mg de morfina. A ampola tem 10 mg/mL. Qual o volume a ser administrado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0,3 mL"
+    },
+    {
+     "letra": "B",
+     "texto": "0,03 mL"
+    },
+    {
+     "letra": "C",
+     "texto": "0,5 mL"
+    },
+    {
+     "letra": "D",
+     "texto": "1 mL"
+    },
+    {
+     "letra": "E",
+     "texto": "3 mL"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Conta: 3 mg × 1 mL ÷ 10 mg = 0,3 mL. Conferindo: 0,3 × 10 = 3 mg. Por ser opioide, exige dupla checagem.",
+   "aula": {
+    "titulo": "Regra de três na dose prescrita",
+    "texto": "Use a **regra de três**: **dose prescrita × volume disponível ÷ dose disponível**. Primeiro confira se **prescrição e apresentação estão na mesma unidade** (mg com mg, UI com UI); só depois calcule.",
+    "exemplos": [
+     "Prescrito 100 mg; frasco 50 mg/mL: 100 × 1 ÷ 50 = 2 mL.",
+     "Prescrito 10 mg; comprimido de 5 mg: 10 ÷ 5 = 2 comprimidos."
+    ],
+    "macete": "Quero ÷ Tenho × Volume em que o Tenho está.",
+    "atencao": "Unidades diferentes (g, mg, mcg) pedem conversão antes da conta."
+   },
+   "dica": "Divida a dose pedida pela concentração.",
+   "dicaBolso": "Dose ÷ concentração.",
+   "fonte": "Autoral (Fuse Aprova). Base: Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos (Ministério da Saúde/Anvisa) e cálculos de Enfermagem.",
+   "dificuldade": 2
+  }
+ ]
+}

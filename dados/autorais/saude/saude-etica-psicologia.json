@@ -1,0 +1,331 @@
+{
+ "assunto": "saude-etica-psicologia",
+ "nome": "Código de Ética do Psicólogo",
+ "cargos": [
+  "121"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Segundo o Código de Ética Profissional do Psicólogo, o dever do psicólogo de respeitar o sigilo profissional tem por finalidade:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "preservar a reputação da instituição que o emprega."
+    },
+    {
+     "letra": "B",
+     "texto": "facilitar o acesso dos familiares ao conteúdo dos atendimentos."
+    },
+    {
+     "letra": "C",
+     "texto": "uniformizar os registros entre todos os profissionais da equipe."
+    },
+    {
+     "letra": "D",
+     "texto": "proteger, por meio da confidencialidade, a intimidade das pessoas, grupos ou organizações a que tenha acesso no exercício profissional."
+    },
+    {
+     "letra": "E",
+     "texto": "assegurar vantagem competitiva ao psicólogo."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 9º do Código estabelece o dever de respeitar o sigilo profissional a fim de proteger, por meio da confidencialidade, a intimidade das pessoas, grupos ou organizações a que o psicólogo tenha acesso no exercício profissional.",
+   "aula": {
+    "titulo": "Sigilo profissional do psicólogo",
+    "texto": "O art. 9º trata do **sigilo** como forma de proteger a **intimidade** de pessoas, grupos ou organizações, por meio da **confidencialidade**. Os arts. 12 e 13 reforçam o princípio: nos documentos de **equipes multiprofissionais**, registram-se **apenas informações necessárias**, e, no atendimento a **criança, adolescente ou interdito**, comunica-se aos responsáveis **só o estritamente essencial**.",
+    "exemplos": [
+     "Relatório para a equipe com informações restritas ao necessário."
+    ],
+    "macete": "Sigilo = proteção da intimidade pela confidencialidade.",
+    "atencao": "O sigilo não existe para proteger a instituição nem para dar vantagem ao profissional."
+   },
+   "dica": "A finalidade está ligada à proteção de quem é atendido.",
+   "dicaBolso": "Sigilo protege a intimidade de quem é atendido.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFP nº 010/2005 (Código de Ética Profissional do Psicólogo), art. 9º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética Profissional do Psicólogo, havendo conflito entre o sigilo (art. 9º) e os princípios fundamentais do Código, e excetuados os casos previstos em lei, o psicólogo poderá decidir pela quebra do sigilo, baseando sua decisão:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "na busca do menor prejuízo, restringindo-se a prestar as informações estritamente necessárias."
+    },
+    {
+     "letra": "B",
+     "texto": "na vontade do solicitante da informação."
+    },
+    {
+     "letra": "C",
+     "texto": "na conveniência da instituição em que trabalha."
+    },
+    {
+     "letra": "D",
+     "texto": "na opinião de outro psicólogo da equipe, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "no interesse do convênio que remunera o atendimento."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 10 permite ao psicólogo decidir pela quebra do sigilo em conflito com os princípios fundamentais, baseado na busca do menor prejuízo. O parágrafo único exige restringir-se às informações estritamente necessárias.",
+   "aula": {
+    "titulo": "Quebra de sigilo e menor prejuízo",
+    "texto": "Em **conflito** entre o sigilo e os **princípios fundamentais**, e **excetuados os casos previstos em lei**, o psicólogo pode **decidir pela quebra do sigilo**, sempre com base na **busca do menor prejuízo** (art. 10). O parágrafo único determina que, na quebra, ele **restrinja-se às informações estritamente necessárias**. Quando **requisitado a depor em juízo**, pode prestar informações, observando o Código (art. 11).",
+    "exemplos": [
+     "Risco grave à vida de terceiro: quebra restrita ao necessário."
+    ],
+    "macete": "Quebra só com critério do menor prejuízo e informação mínima.",
+    "atencao": "Pedido de terceiros e conveniência institucional não bastam."
+   },
+   "dica": "O critério é a proporcionalidade do dano.",
+   "dicaBolso": "Quebrou o sigilo? Menor prejuízo e só o estritamente necessário.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFP nº 010/2005 (Código de Ética Profissional do Psicólogo), arts. 10 e 11.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética Profissional do Psicólogo, é vedado ao psicólogo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "prestar serviços profissionais em situações de calamidade pública ou de emergência, sem visar benefício pessoal."
+    },
+    {
+     "letra": "B",
+     "texto": "orientar a quem de direito sobre os encaminhamentos apropriados a partir da prestação de serviços psicológicos."
+    },
+    {
+     "letra": "C",
+     "texto": "receber ou pagar remuneração ou porcentagem por encaminhamento de serviços."
+    },
+    {
+     "letra": "D",
+     "texto": "levar ao conhecimento das instâncias competentes o exercício ilegal ou irregular da profissão."
+    },
+    {
+     "letra": "E",
+     "texto": "assumir responsabilidades profissionais somente por atividades para as quais esteja capacitado."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 2º, p, veda receber ou pagar remuneração ou porcentagem por encaminhamento de serviços. As demais alternativas descrevem deveres fundamentais do art. 1º (alíneas d, h, l e b).",
+   "aula": {
+    "titulo": "Vedações ao psicólogo (art. 2º)",
+    "texto": "O art. 2º lista condutas **vedadas**, como **ser conivente com negligência, discriminação ou violência**, **induzir a convicções políticas, religiosas ou de orientação sexual**, **emitir documentos sem fundamentação técnico-científica**, **prolongar desnecessariamente o serviço**, **pleitear comissões ou vantagens além dos honorários** e **receber ou pagar porcentagem por encaminhamento**. O art. 1º traz os **deveres fundamentais**.",
+    "exemplos": [
+     "Pagar comissão a quem encaminha pacientes: vedado."
+    ],
+    "macete": "Art. 1º = deveres; art. 2º = vedações.",
+    "atencao": "Calamidade pública, encaminhamento e denúncia de exercício ilegal são deveres."
+   },
+   "dica": "Procure o item que aparece na lista de vedações do Código, e não na de deveres fundamentais.",
+   "dicaBolso": "Encaminhamento remunerado por comissão ou percentual é vedado.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFP nº 010/2005 (Código de Ética Profissional do Psicólogo), art. 2º, p (e art. 1º).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Conforme o Código de Ética Profissional do Psicólogo, para realizar atendimento não eventual de criança, adolescente ou interdito, o psicólogo deverá obter autorização:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "de ambos os responsáveis, obrigatoriamente."
+    },
+    {
+     "letra": "B",
+     "texto": "do Conselho Regional de Psicologia."
+    },
+    {
+     "letra": "C",
+     "texto": "da instituição de ensino em que o menor esteja matriculado."
+    },
+    {
+     "letra": "D",
+     "texto": "de promotor de justiça, em todos os casos."
+    },
+    {
+     "letra": "E",
+     "texto": "de ao menos um de seus responsáveis, observadas as determinações da legislação vigente."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 8º exige autorização de ao menos um dos responsáveis para atendimento não eventual de criança, adolescente ou interdito. O § 1º prevê que, não se apresentando responsável legal, o atendimento deve ser efetuado e comunicado às autoridades competentes, e o § 2º atribui ao psicólogo os encaminhamentos para a proteção integral do atendido.",
+   "aula": {
+    "titulo": "Atendimento de criança, adolescente ou interdito",
+    "texto": "Para atendimento **não eventual**, basta a autorização de **ao menos um responsável**, observada a legislação (art. 8º). Se **não houver responsável legal**, o atendimento é feito e **comunicado às autoridades competentes** (§ 1º). O psicólogo responde pelos **encaminhamentos** necessários para a **proteção integral** (§ 2º). Aos responsáveis comunica-se **apenas o estritamente essencial** (art. 13).",
+    "exemplos": [
+     "Adolescente comparece com a mãe: autorização dela é suficiente."
+    ],
+    "macete": "Basta um responsável; sem responsável, atende e comunica às autoridades.",
+    "atencao": "Não se exige autorização do conselho, da escola ou do Ministério Público."
+   },
+   "dica": "A exigência é de pelo menos uma pessoa responsável.",
+   "dicaBolso": "Menor ou interdito: autorização de ao menos um responsável.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFP nº 010/2005 (Código de Ética Profissional do Psicólogo), art. 8º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código de Ética Profissional do Psicólogo, ao promover publicamente seus serviços, o psicólogo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "divulgará o valor da consulta e garantirá resultados em prazo determinado."
+    },
+    {
+     "letra": "B",
+     "texto": "não utilizará o preço do serviço como forma de propaganda nem fará previsão taxativa de resultados."
+    },
+    {
+     "letra": "C",
+     "texto": "poderá fazer autopromoção em detrimento de outros profissionais."
+    },
+    {
+     "letra": "D",
+     "texto": "divulgará técnicas em fase experimental como práticas reconhecidas."
+    },
+    {
+     "letra": "E",
+     "texto": "omitirá seu número de registro no CRP para preservar o sigilo."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 20 determina que, ao promover publicamente seus serviços, o psicólogo informa nome completo, CRP e número de registro, refere apenas títulos que possua, divulga somente práticas reconhecidas, não usa o preço como propaganda, não faz previsão taxativa de resultados, não faz autopromoção em detrimento de outros e não faz divulgação sensacionalista.",
+   "aula": {
+    "titulo": "Divulgação dos serviços psicológicos",
+    "texto": "Ao divulgar seus serviços, o psicólogo (art. 20): **informa nome completo, CRP e número de registro**; refere **apenas títulos e qualificações que possua**; divulga **somente técnicas reconhecidas ou regulamentadas**; **não usa o preço como propaganda**; **não faz previsão taxativa de resultados**; **não faz autopromoção** em detrimento de colegas; **não propõe atividades privativas de outras categorias**; **não faz divulgação sensacionalista**.",
+    "exemplos": [
+     "Anúncio com promessa de cura em dez sessões: infração."
+    ],
+    "macete": "Sem preço como propaganda, sem promessa de resultado, com nome e CRP.",
+    "atencao": "O registro no CRP deve constar da divulgação."
+   },
+   "dica": "O art. 20 funciona como lista do que se deve e do que não se deve fazer no anúncio.",
+   "dicaBolso": "Anúncio do psicólogo: sem preço, sem garantia de resultado e com CRP.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFP nº 010/2005 (Código de Ética Profissional do Psicólogo), art. 20.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética Profissional do Psicólogo, o psicólogo poderá intervir na prestação de serviços psicológicos que estejam sendo efetuados por outro profissional, entre outras hipóteses:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "quando considerar o método do colega inadequado, sem comunicá-lo."
+    },
+    {
+     "letra": "B",
+     "texto": "quando o colega estiver em férias, sem qualquer pedido."
+    },
+    {
+     "letra": "C",
+     "texto": "por determinação do empregador do beneficiário."
+    },
+    {
+     "letra": "D",
+     "texto": "em caso de emergência ou risco ao beneficiário ou usuário do serviço, dando imediata ciência ao profissional."
+    },
+    {
+     "letra": "E",
+     "texto": "a qualquer tempo, por iniciativa própria."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 7º autoriza a intervenção a pedido do profissional responsável, em emergência ou risco ao beneficiário (com imediata ciência ao profissional), quando informado da interrupção voluntária e definitiva do serviço ou em trabalho multiprofissional em que a intervenção faça parte da metodologia.",
+   "aula": {
+    "titulo": "Intervenção em serviço de outro psicólogo",
+    "texto": "O psicólogo só pode intervir em serviço já em curso nas hipóteses do art. 7º: **a pedido do profissional responsável**; em **emergência ou risco ao usuário**, **dando imediata ciência** ao colega; quando **informado da interrupção voluntária e definitiva** do serviço; e em **trabalho multiprofissional** quando a intervenção fizer parte da metodologia.",
+    "exemplos": [
+     "Usuário em crise: outro psicólogo pode intervir e comunicar o colega."
+    ],
+    "macete": "Pedido, emergência, interrupção definitiva ou metodologia multiprofissional.",
+    "atencao": "Opinião pessoal sobre o método do colega não autoriza a intervenção."
+   },
+   "dica": "Procure a hipótese expressamente prevista no art. 7º, e não uma decisão unilateral por opinião ou conveniência.",
+   "dicaBolso": "Intervir em caso de outro psicólogo: só nas hipóteses do art. 7º.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFP nº 010/2005 (Código de Ética Profissional do Psicólogo), art. 7º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código de Ética Profissional do Psicólogo, é vedado ao psicólogo ser perito, avaliador ou parecerista em situações nas quais:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "seus vínculos pessoais ou profissionais, atuais ou anteriores, possam afetar a qualidade do trabalho ou a fidelidade aos resultados da avaliação."
+    },
+    {
+     "letra": "B",
+     "texto": "tenha concluído curso de especialização em avaliação psicológica."
+    },
+    {
+     "letra": "C",
+     "texto": "a avaliação se destine a processo judicial."
+    },
+    {
+     "letra": "D",
+     "texto": "tenha experiência prévia com casos semelhantes."
+    },
+    {
+     "letra": "E",
+     "texto": "o solicitante seja instituição pública."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 2º, k, veda ser perito, avaliador ou parecerista em situações em que vínculos pessoais ou profissionais, atuais ou anteriores, possam afetar a qualidade do trabalho ou a fidelidade aos resultados da avaliação.",
+   "aula": {
+    "titulo": "Perícia e imparcialidade",
+    "texto": "O psicólogo **não pode atuar como perito, avaliador ou parecerista** quando **vínculos pessoais ou profissionais**, **atuais ou anteriores**, possam **comprometer a qualidade** ou a **fidelidade** dos resultados (art. 2º, k). O art. 2º, g e h, também veda **emitir documentos sem fundamentação técnico-científica** e **adulterar resultados** ou fazer declarações falsas.",
+    "exemplos": [
+     "Avaliar um parente em processo: vedado."
+    ],
+    "macete": "Perícia exige independência: vínculo que comprometa o resultado veda a atuação.",
+    "atencao": "Formação, experiência e destino do laudo não tornam o psicólogo impedido."
+   },
+   "dica": "A vedação nasce de uma relação que pode contaminar o resultado.",
+   "dicaBolso": "Perito não pode ter vínculo que comprometa a avaliação.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFP nº 010/2005 (Código de Ética Profissional do Psicólogo), art. 2º, k.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Conforme o Código de Ética Profissional do Psicólogo, em caso de interrupção do trabalho do psicólogo, por quaisquer motivos, ele deverá:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "destruir imediatamente todos os arquivos."
+    },
+    {
+     "letra": "B",
+     "texto": "entregar os arquivos ao empregador para guarda livre."
+    },
+    {
+     "letra": "C",
+     "texto": "zelar pelo destino dos seus arquivos confidenciais."
+    },
+    {
+     "letra": "D",
+     "texto": "repassar os arquivos a qualquer colega interessado."
+    },
+    {
+     "letra": "E",
+     "texto": "mantê-los em local de acesso livre à equipe."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 15 impõe zelar pelo destino dos arquivos confidenciais em caso de interrupção do trabalho. Pelo § 1º, em demissão ou exoneração, repassa-se o material ao psicólogo substituto ou lacra-se para uso posterior; pelo § 2º, em extinção do serviço, informa-se ao Conselho Regional de Psicologia.",
+   "aula": {
+    "titulo": "Destino dos arquivos confidenciais",
+    "texto": "Se o trabalho for **interrompido**, o psicólogo deve **zelar pelo destino dos arquivos confidenciais** (art. 15). Em **demissão ou exoneração**, repassa o material ao **psicólogo substituto** ou o **lacra** para posterior utilização (§ 1º). Em **extinção do serviço de Psicologia**, o psicólogo responsável informa ao **Conselho Regional**, que **providencia a destinação** (§ 2º).",
+    "exemplos": [
+     "Serviço de psicologia fechado: informar o CRP, que destina os arquivos."
+    ],
+    "macete": "Arquivo confidencial: repassar ao substituto, lacrar ou informar o CRP.",
+    "atencao": "Destruir ou entregar a terceiros sem critério viola o dever de zelo."
+   },
+   "dica": "O verbo do artigo é \"zelar\".",
+   "dicaBolso": "Interrompeu o trabalho? Zele pelos arquivos confidenciais.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFP nº 010/2005 (Código de Ética Profissional do Psicólogo), art. 15 e §§ 1º e 2º.",
+   "dificuldade": 2
+  }
+ ]
+}

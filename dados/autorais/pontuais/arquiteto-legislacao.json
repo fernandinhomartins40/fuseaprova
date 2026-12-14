@@ -1,0 +1,626 @@
+{
+ "assunto": "arquiteto-legislacao",
+ "nome": "Arquitetura: Lei 12.378 (CAU), acessibilidade (NBR 9050) e normas técnicas",
+ "cargos": [
+  "103"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "A Lei 12.378/2010 regulamenta o exercício da profissão de arquiteto e urbanista e, entre outras providências, cria:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o Conselho Federal de Engenharia e os conselhos regionais de arquitetura em cada município."
+    },
+    {
+     "letra": "B",
+     "texto": "o Instituto de Arquitetos do Brasil, como único órgão de fiscalização da profissão."
+    },
+    {
+     "letra": "C",
+     "texto": "o CAU/BR e os conselhos estaduais e do Distrito Federal (CAU/UF)."
+    },
+    {
+     "letra": "D",
+     "texto": "a Agência Nacional de Urbanismo, vinculada ao Ministério das Cidades e à União."
+    },
+    {
+     "letra": "E",
+     "texto": "o Sindicato Nacional dos Arquitetos, com poder de registro e de punição disciplinar."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A Lei 12.378/2010 criou o CAU/BR e os CAU/UF, que passaram a fiscalizar a profissão, separando a arquitetura do antigo sistema Confea/Crea. A lei também define as atividades do arquiteto e urbanista.",
+   "aula": {
+    "titulo": "Lei 12.378/2010 e o CAU",
+    "texto": "A **Lei 12.378/2010** regulamenta a **arquitetura e urbanismo** e cria o **CAU/BR** (Conselho federal) e os **CAU/UF** (um por estado e DF). Antes dela, a fiscalização era feita pelo **sistema Confea/Crea**. O registro no CAU é exigido para usar o título e exercer as atividades da profissão.",
+    "exemplos": [
+     "Um arquiteto de Curitiba registra-se no CAU/PR.",
+     "O CAU/BR coordena e normatiza o sistema nacional."
+    ],
+    "macete": "Arquitetura tem conselho próprio: o CAU.",
+    "atencao": "O CAU não é sindicato nem associação: é entidade com poder de fiscalização."
+   },
+   "dica": "Pense no órgão de fiscalização criado só para a profissão.",
+   "dicaBolso": "Lei 12.378: cria o CAU/BR e os CAU/UF.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 12.378/2010",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a Lei 12.378/2010, o CAU/BR e os CAUs dos estados e do Distrito Federal têm natureza jurídica de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "autarquias de direito público, com autonomia administrativa e financeira."
+    },
+    {
+     "letra": "B",
+     "texto": "associações civis de direito privado, mantidas somente por doações dos próprios associados."
+    },
+    {
+     "letra": "C",
+     "texto": "empresas públicas controladas pelo Ministério das Cidades, com fins lucrativos."
+    },
+    {
+     "letra": "D",
+     "texto": "fundações privadas subordinadas ao Conselho Federal de Engenharia, sem autonomia financeira."
+    },
+    {
+     "letra": "E",
+     "texto": "sociedades de economia mista com ações negociadas em bolsa e dividendos aos arquitetos."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A lei estabelece que os conselhos são autarquias dotadas de personalidade jurídica de direito público, com autonomia administrativa e financeira. Isso explica o poder de fiscalizar e de cobrar anuidades.",
+   "aula": {
+    "titulo": "Natureza do CAU",
+    "texto": "Os conselhos de arquitetura são **autarquias** de **direito público**, com **autonomia administrativa e financeira**. Têm competência para **fiscalizar** o exercício da profissão e aplicar **sanções disciplinares**, e se mantêm com as **anuidades** e demais receitas próprias.",
+    "exemplos": [
+     "Anuidade cobrada dos profissionais registrados.",
+     "Fiscalização de obras sem profissional habilitado."
+    ],
+    "macete": "CAU: autarquia, não associação.",
+    "atencao": "Por ser autarquia, o conselho exerce poder de polícia profissional."
+   },
+   "dica": "Entidades de fiscalização profissional têm regime público.",
+   "dicaBolso": "CAU: autarquia federal de direito público.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 12.378/2010",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O Registro de Responsabilidade Técnica (RRT), previsto na Lei 12.378/2010, serve para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "substituir o alvará de construção, que passa a ser dispensado pela prefeitura."
+    },
+    {
+     "letra": "B",
+     "texto": "definir o autor e o responsável técnico de cada projeto, obra ou serviço de arquitetura e urbanismo."
+    },
+    {
+     "letra": "C",
+     "texto": "provar que o profissional pagou a anuidade, sem relação com cada serviço executado."
+    },
+    {
+     "letra": "D",
+     "texto": "registrar os imóveis construídos nas matrículas do cartório de registro de imóveis."
+    },
+    {
+     "letra": "E",
+     "texto": "autorizar o uso do imóvel por seus ocupantes depois da entrega da obra pronta."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O RRT vincula cada serviço a um profissional responsável, deixando claro quem responde tecnicamente por ele. É exigido para as atividades da profissão e deixar de fazê-lo, quando obrigatório, é infração disciplinar.",
+   "aula": {
+    "titulo": "Registro de Responsabilidade Técnica",
+    "texto": "O **RRT** é o documento que **identifica o responsável técnico** por um **projeto, obra ou serviço**. É **emitido no CAU** e gera uma **taxa**. Quando exigido, **não registrar o RRT** é **infração ético-disciplinar**. O RRT **não** substitui o alvará nem o habite-se.",
+    "exemplos": [
+     "Emitir RRT para um projeto de reforma.",
+     "Um projeto sem RRT pode ser recusado pela prefeitura."
+    ],
+    "macete": "RRT: quem responde por qual serviço.",
+    "atencao": "RRT é do serviço; anuidade é do profissional. Não confunda."
+   },
+   "dica": "O foco é a responsabilidade por cada trabalho.",
+   "dicaBolso": "RRT: responsável técnico por cada serviço.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 12.378/2010",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo o Estatuto da Cidade, o plano diretor é obrigatório, entre outras hipóteses, para municípios:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "com mais de cem mil habitantes, somente quando forem capitais."
+    },
+    {
+     "letra": "B",
+     "texto": "de qualquer porte, desde que localizados em região de fronteira."
+    },
+    {
+     "letra": "C",
+     "texto": "com menos de cinco mil habitantes, para proteger as áreas rurais."
+    },
+    {
+     "letra": "D",
+     "texto": "com mais de um milhão de habitantes, e nos demais apenas por escolha."
+    },
+    {
+     "letra": "E",
+     "texto": "com mais de vinte mil habitantes."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 41 do Estatuto da Cidade torna o plano diretor obrigatório para cidades com mais de 20 mil habitantes, integrantes de regiões metropolitanas, áreas de interesse turístico, entre outros casos. Ele é o instrumento básico da política urbana.",
+   "aula": {
+    "titulo": "Plano diretor",
+    "texto": "O **plano diretor** é o **instrumento básico** da política de desenvolvimento e expansão urbana. É **aprovado por lei municipal** e deve ser **revisto, no mínimo, a cada dez anos**. É **obrigatório** em cidades com **mais de 20 mil habitantes**, nas regiões metropolitanas e em outras situações do art. 41.",
+    "exemplos": [
+     "Uma cidade com 35 mil habitantes deve ter plano diretor.",
+     "O plano diretor define a função social da propriedade urbana."
+    ],
+    "macete": "Plano diretor: acima de 20 mil habitantes.",
+    "atencao": "A obrigação também alcança cidades menores em casos específicos, como áreas de risco."
+   },
+   "dica": "Lembre que o número é baixo: não são só as grandes cidades.",
+   "dicaBolso": "Plano diretor: obrigatório acima de 20 mil habitantes.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 10.257/2001 (Estatuto da Cidade)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O instrumento do Estatuto da Cidade que permite construir acima do coeficiente de aproveitamento básico, mediante contrapartida do beneficiário, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o direito de preempção, que dá preferência à prefeitura na compra de imóveis."
+    },
+    {
+     "letra": "B",
+     "texto": "o usucapião especial urbano, aplicado a imóveis de até duzentos e cinquenta metros quadrados."
+    },
+    {
+     "letra": "C",
+     "texto": "o IPTU progressivo no tempo, aplicado a terrenos subutilizados."
+    },
+    {
+     "letra": "D",
+     "texto": "a outorga onerosa do direito de construir."
+    },
+    {
+     "letra": "E",
+     "texto": "o estudo de impacto de vizinhança, que apenas avalia o empreendimento."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A outorga onerosa permite edificar acima do coeficiente básico mediante pagamento ao município, nos limites do plano diretor. Os demais instrumentos tratam de preferência na compra, usucapião, sanção por subutilização ou análise de impacto.",
+   "aula": {
+    "titulo": "Outorga onerosa do direito de construir",
+    "texto": "O plano diretor fixa um **coeficiente de aproveitamento básico**. Para construir **além dele**, o proprietário paga uma **contrapartida** ao município: é a **outorga onerosa**. Os recursos vão para **fins urbanísticos**, como regularização fundiária, habitação e áreas verdes.",
+    "exemplos": [
+     "Pagar ao município para aumentar a área construída em um terreno.",
+     "Usar a arrecadação para equipamentos públicos."
+    ],
+    "macete": "Outorga onerosa: pagar para construir mais.",
+    "atencao": "Não confunda com preempção, que é preferência na compra, e não direito de construir."
+   },
+   "dica": "Pense no instrumento ligado ao direito de construir, e não à preferência de compra nem à sanção.",
+   "dicaBolso": "Outorga onerosa: construir além do básico, com contrapartida.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 10.257/2001 (Estatuto da Cidade)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Para obrigar o proprietário de solo urbano subutilizado a dar função social ao imóvel, o Estatuto da Cidade prevê, em sequência, o parcelamento, a edificação ou a utilização compulsórios, seguidos do:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "IPTU progressivo no tempo e, depois, desapropriação com pagamento em títulos da dívida pública."
+    },
+    {
+     "letra": "B",
+     "texto": "aumento imediato da alíquota do ITBI e, depois, o confisco do imóvel sem indenização."
+    },
+    {
+     "letra": "C",
+     "texto": "usucapião em favor do município e, em seguida, a venda direta pelo proprietário."
+    },
+    {
+     "letra": "D",
+     "texto": "embargo da obra e, depois, a transferência gratuita do terreno a qualquer ocupante."
+    },
+    {
+     "letra": "E",
+     "texto": "tombamento do imóvel e, depois, a cobrança de multa diária pelo Ministério Público."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 182 da Constituição e o Estatuto da Cidade preveem a sequência: notificação, parcelamento ou edificação compulsórios, IPTU progressivo no tempo por cinco anos e, depois, desapropriação com pagamento em títulos da dívida pública.",
+   "aula": {
+    "titulo": "Função social e sanções ao imóvel subutilizado",
+    "texto": "A propriedade urbana cumpre sua **função social** quando atende ao **plano diretor**. Se não cumpre, o município pode aplicar, **em ordem**: **parcelamento, edificação ou utilização compulsórios**; **IPTU progressivo no tempo**; **desapropriação-sanção**, paga **em títulos da dívida pública**.",
+    "exemplos": [
+     "Terreno vazio em área central, sem uso, notificado pela prefeitura.",
+     "IPTU com alíquota crescente a cada ano por até cinco anos."
+    ],
+    "macete": "Notificar, IPTU progressivo, desapropriar com títulos.",
+    "atencao": "A desapropriação-sanção só vem por último e é paga com títulos, e não em dinheiro."
+   },
+   "dica": "Pense na sequência: do mais leve ao mais grave.",
+   "dicaBolso": "Subutilização: compulsório, IPTU progressivo e desapropriação em títulos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 10.257/2001 (Estatuto da Cidade)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O Estudo de Impacto de Vizinhança (EIV), previsto no Estatuto da Cidade, tem como finalidade:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "substituir o licenciamento ambiental em todos os empreendimentos do município."
+    },
+    {
+     "letra": "B",
+     "texto": "calcular o valor do imposto predial de edifícios novos e já ocupados."
+    },
+    {
+     "letra": "C",
+     "texto": "dispensar o alvará de construção para obras de grande porte e comerciais."
+    },
+    {
+     "letra": "D",
+     "texto": "analisar os efeitos do empreendimento sobre a vizinhança."
+    },
+    {
+     "letra": "E",
+     "texto": "definir o número de pavimentos de todas as construções, sem estudo local."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O EIV analisa, entre outros pontos, adensamento, tráfego, ventilação, iluminação, valorização imobiliária e uso do espaço público. É exigido por lei municipal para empreendimentos e atividades que causem impacto no entorno, e não substitui o estudo ambiental quando este for exigido.",
+   "aula": {
+    "titulo": "Estudo de Impacto de Vizinhança",
+    "texto": "O **EIV** analisa os **efeitos** de um empreendimento sobre a **vizinhança**: **adensamento populacional**, **equipamentos urbanos**, **tráfego**, **ventilação e iluminação**, entre outros. Seu **conteúdo é público**. **Não substitui** o **estudo de impacto ambiental** quando este é exigido.",
+    "exemplos": [
+     "Estudo prévio para um shopping em bairro residencial.",
+     "Consulta ao público sobre um grande empreendimento."
+    ],
+    "macete": "EIV: efeitos no entorno.",
+    "atencao": "Os documentos do EIV ficam disponíveis para consulta pública."
+   },
+   "dica": "Pense no entorno do empreendimento, e não apenas no terreno dele.",
+   "dicaBolso": "EIV: avalia o impacto sobre a vizinhança.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 10.257/2001 (Estatuto da Cidade)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a NBR 9050 (versão vigente), a inclinação máxima admitida para uma rampa em rota acessível, em situações normais, é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "15% (relação 1:6,6), desde que haja corrimão nos dois lados da rampa."
+    },
+    {
+     "letra": "B",
+     "texto": "12,5% (relação 1:8), desde que a rampa seja coberta."
+    },
+    {
+     "letra": "C",
+     "texto": "8,33% (relação 1:12), sendo recomendável inclinações menores."
+    },
+    {
+     "letra": "D",
+     "texto": "20% (relação 1:5), desde que o piso seja antiderrapante."
+    },
+    {
+     "letra": "E",
+     "texto": "5% (relação 1:20), valor que nunca pode ser ultrapassado."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Em rotas acessíveis, a inclinação máxima das rampas é de 8,33%, o que corresponde à relação 1:12. Inclinação inferior a 5% é tratada como piso inclinado, e não como rampa, e é a mais confortável.",
+   "aula": {
+    "titulo": "Rampas na NBR 9050",
+    "texto": "A **NBR 9050** limita a rampa a **8,33%** (**1:12**) em situações normais. Valores **abaixo de 5%** são tratados como **piso inclinado** e são os mais **confortáveis**. A rampa de **largura mínima recomendável** é de **1,50 m** e o **piso** deve ser **antiderrapante**.",
+    "exemplos": [
+     "Rampa de 60 cm de altura com comprimento de 7,20 m (8,33%).",
+     "Rampa de 3% em calçada, sem necessidade de corrimão."
+    ],
+    "macete": "Rampa: no máximo 8,33%, ou 1:12.",
+    "atencao": "Quanto menor a inclinação, mais confortável a rampa."
+   },
+   "dica": "Pense na relação entre a altura vencida e o comprimento da rampa que uma pessoa em cadeira de rodas percorre com segurança.",
+   "dicaBolso": "Rampa: 8,33% (1:12) no máximo.",
+   "fonte": "Autoral (Fuse Aprova). Base: ABNT NBR 9050:2020",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Para a rotação de 360° de uma pessoa em cadeira de rodas, a NBR 9050 considera necessário um espaço livre equivalente a uma circunferência com diâmetro de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0,90 m."
+    },
+    {
+     "letra": "B",
+     "texto": "1,50 m."
+    },
+    {
+     "letra": "C",
+     "texto": "1,20 m."
+    },
+    {
+     "letra": "D",
+     "texto": "2,00 m."
+    },
+    {
+     "letra": "E",
+     "texto": "1,00 m."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A rotação de 360° exige uma circunferência com diâmetro de 1,50 m. A rotação de 180° exige 1,50 m por 1,20 m e a de 90°, 1,20 m por 1,20 m.",
+   "aula": {
+    "titulo": "Áreas de manobra para cadeira de rodas",
+    "texto": "A NBR 9050 define módulos para manobra: **90°** pede **1,20 × 1,20 m**; **180°**, **1,50 × 1,20 m**; **360°**, círculo de **1,50 m de diâmetro**. Esses módulos orientam sanitários, corredores e dormitórios acessíveis.",
+    "exemplos": [
+     "Um banheiro acessível precisa de um círculo livre de 1,50 m.",
+     "Uma rotação de 180° em corredor exige 1,50 m × 1,20 m."
+    ],
+    "macete": "Giro completo: círculo de 1,50 m.",
+    "atencao": "A menor medida (90 cm) é a largura de passagem, não a de rotação."
+   },
+   "dica": "Escolha o diâmetro que comporta um giro completo.",
+   "dicaBolso": "360°: círculo de 1,50 m.",
+   "fonte": "Autoral (Fuse Aprova). Base: ABNT NBR 9050:2020",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A Lei 13.146/2015 (Estatuto da Pessoa com Deficiência), em edificações e vias de uso público, reserva às pessoas com deficiência, nas áreas de estacionamento, no mínimo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "10% das vagas, sempre as mais distantes da entrada."
+    },
+    {
+     "letra": "B",
+     "texto": "5% das vagas, sendo esse percentual o mesmo destinado a gestantes."
+    },
+    {
+     "letra": "C",
+     "texto": "1% das vagas, exceto em estabelecimentos privados."
+    },
+    {
+     "letra": "D",
+     "texto": "20% das vagas, mas somente em órgãos públicos federais."
+    },
+    {
+     "letra": "E",
+     "texto": "2% das vagas, devidamente sinalizadas."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 47 da Lei 13.146/2015 reserva 2% das vagas às pessoas com deficiência. O Estatuto da Pessoa Idosa (Lei 10.741/2003) reserva 5% das vagas para idosos, em outra regra.",
+   "aula": {
+    "titulo": "Vagas reservadas",
+    "texto": "No estacionamento, há **reserva de vagas** em lei: **2% para pessoas com deficiência** (Lei 13.146, art. 47) e **5% para idosos** (Lei 10.741, art. 41). As vagas devem ser **sinalizadas** e **próximas** de entradas e acessos.",
+    "exemplos": [
+     "Estacionamento com 100 vagas: no mínimo 2 para pessoas com deficiência.",
+     "Vaga sinalizada e próxima do acesso principal."
+    ],
+    "macete": "Deficiência 2%, idoso 5%.",
+    "atencao": "Não confunda os percentuais: o do idoso é o maior."
+   },
+   "dica": "Pense em um percentual pequeno, bem menor que o reservado aos idosos.",
+   "dicaBolso": "Vagas: 2% pessoa com deficiência; 5% idoso.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 13.146/2015 (Estatuto da Pessoa com Deficiência)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na Lei 13.146/2015, o conceito de \"desenho universal\" corresponde à concepção de produtos, ambientes, programas e serviços:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "destinados somente a pessoas com deficiência, com projeto especial para cada caso."
+    },
+    {
+     "letra": "B",
+     "texto": "feitos para o público médio, com reformas posteriores quando necessário."
+    },
+    {
+     "letra": "C",
+     "texto": "de uso exclusivo de idosos, com ambientes separados dos demais usuários."
+    },
+    {
+     "letra": "D",
+     "texto": "que exigem adaptações caras e que são dispensadas em obras antigas."
+    },
+    {
+     "letra": "E",
+     "texto": "utilizáveis por todos, sem necessidade de adaptação ou projeto específico."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 3º, II, define desenho universal como a concepção de produtos, ambientes, programas e serviços para serem usados por todas as pessoas, sem necessidade de adaptação ou projeto específico, incluindo os recursos de tecnologia assistiva. A ideia é projetar para todos desde o início.",
+   "aula": {
+    "titulo": "Desenho universal",
+    "texto": "O **desenho universal** projeta para **todas as pessoas**, desde o começo, **sem adaptação posterior**. A lei o diferencia de **adaptação razoável** (ajuste pontual para um caso) e de **tecnologia assistiva** (recursos que ampliam a funcionalidade). Um **banheiro acessível** para todos é exemplo de desenho universal.",
+    "exemplos": [
+     "Porta larga e sem degrau, que serve a todos.",
+     "Calçada com rebaixamento e piso uniforme."
+    ],
+    "macete": "Universal: pensado para todos desde o projeto.",
+    "atencao": "Adaptar depois não é desenho universal: é adaptação."
+   },
+   "dica": "Procure a ideia de projeto sem separação de públicos.",
+   "dicaBolso": "Desenho universal: uso por todos, sem adaptação.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 13.146/2015 (Estatuto da Pessoa com Deficiência)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei 13.146/2015, as barreiras existentes nas vias e nos espaços públicos e privados abertos ao público, como calçadas com degraus e postes mal posicionados, são classificadas como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "barreiras atitudinais."
+    },
+    {
+     "letra": "B",
+     "texto": "barreiras urbanísticas."
+    },
+    {
+     "letra": "C",
+     "texto": "barreiras tecnológicas."
+    },
+    {
+     "letra": "D",
+     "texto": "barreiras nas comunicações."
+    },
+    {
+     "letra": "E",
+     "texto": "barreiras nos transportes."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 3º, IV, classifica as barreiras em urbanísticas (vias e espaços públicos e privados abertos ao público), arquitetônicas (edifícios), nos transportes, nas comunicações e na informação, atitudinais e tecnológicas.",
+   "aula": {
+    "titulo": "Tipos de barreira",
+    "texto": "A lei classifica as **barreiras** em: **urbanísticas** (vias e espaços públicos), **arquitetônicas** (edifícios públicos e privados), **nos transportes**, **nas comunicações e na informação**, **atitudinais** (atitudes ou comportamentos) e **tecnológicas**. Uma **escada** sem rampa na entrada de um prédio é **arquitetônica**.",
+    "exemplos": [
+     "Calçada quebrada: urbanística.",
+     "Falta de intérprete de Libras: nas comunicações."
+    ],
+    "macete": "Rua e calçada: urbanística; prédio: arquitetônica.",
+    "atencao": "Atenção ao local: via pública é urbanística; dentro do prédio é arquitetônica."
+   },
+   "dica": "Pense em barreiras na cidade, e não dentro das edificações.",
+   "dicaBolso": "Vias e espaços públicos: barreiras urbanísticas.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 13.146/2015 (Estatuto da Pessoa com Deficiência)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a ABNT NBR 16537, que trata da sinalização tátil no piso, o piso tátil de alerta é utilizado para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "indicar o caminho contínuo a ser seguido, em linhas retas e longas."
+    },
+    {
+     "letra": "B",
+     "texto": "substituir qualquer tipo de corrimão nas escadas e rampas."
+    },
+    {
+     "letra": "C",
+     "texto": "decorar as áreas de circulação, sem função ligada à segurança."
+    },
+    {
+     "letra": "D",
+     "texto": "alertar sobre obstáculos e desníveis, como o início de uma escada."
+    },
+    {
+     "letra": "E",
+     "texto": "facilitar a limpeza do piso, pois evita o acúmulo de sujeira."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O piso de alerta (com relevo em pontos) indica perigo, obstáculo ou desnível. O piso direcional (com relevo em linhas) indica o caminho a seguir. Os dois são complementares.",
+   "aula": {
+    "titulo": "Piso tátil",
+    "texto": "Há dois tipos de **piso tátil**: **alerta** (relevo de **pontos**), usado antes de **escadas, rampas, desníveis e obstáculos**, e **direcional** (relevo em **linhas**), que indica **o percurso**. A sinalização tátil no piso é tratada pela **ABNT NBR 16537**, à qual a NBR 9050 remete. Os dois pisos devem **contrastar** com o piso ao redor.",
+    "exemplos": [
+     "Piso de alerta no início de uma escada.",
+     "Piso direcional levando da calçada à porta da repartição."
+    ],
+    "macete": "Alerta: pontos; direcional: linhas.",
+    "atencao": "Direcional é o caminho; alerta é o cuidado."
+   },
+   "dica": "Fixe a diferença: um guia, o outro avisa.",
+   "dicaBolso": "Piso de alerta: obstáculos e desníveis.",
+   "fonte": "Autoral (Fuse Aprova). Base: ABNT NBR 16537 (sinalização tátil no piso)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo o Estatuto da Cidade, a política urbana tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o bem-estar dos habitantes, com gestão democrática e participação popular."
+    },
+    {
+     "letra": "B",
+     "texto": "o crescimento sem limites das áreas urbanas, com a prioridade da especulação imobiliária."
+    },
+    {
+     "letra": "C",
+     "texto": "a vedação total da participação popular, para agilizar as decisões de urbanismo."
+    },
+    {
+     "letra": "D",
+     "texto": "a gestão centralizada na União, sem autonomia dos municípios na política urbana."
+    },
+    {
+     "letra": "E",
+     "texto": "o uso exclusivo do solo urbano para habitação, proibido o uso comercial."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 2º do Estatuto da Cidade estabelece a gestão democrática, por meio da participação da população e de associações representativas, e a cooperação entre governos, iniciativa privada e demais setores. A política urbana é executada, em geral, pelo município.",
+   "aula": {
+    "titulo": "Diretrizes da política urbana",
+    "texto": "O **Estatuto da Cidade** regulamenta os **arts. 182 e 183** da Constituição. Suas diretrizes incluem a **gestão democrática**, a **cooperação** entre o setor público e o privado, o **planejamento** do desenvolvimento e a **justa distribuição** dos benefícios e ônus da urbanização. A execução cabe, sobretudo, ao **município**.",
+    "exemplos": [
+     "Audiências públicas na revisão do plano diretor.",
+     "Parcerias entre a prefeitura e a iniciativa privada para urbanização."
+    ],
+    "macete": "Cidade: gestão democrática e cooperação.",
+    "atencao": "A competência de executar a política urbana é do município, e não da União."
+   },
+   "dica": "Pense no que a política urbana deve assegurar a quem vive na cidade e em como as decisões são tomadas.",
+   "dicaBolso": "Estatuto da Cidade: gestão democrática e função social.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 10.257/2001 (Estatuto da Cidade)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em um projeto de edificação pública, a escolha de rota acessível com largura mínima, rampas e sinalização, segundo a NBR 9050, tem como objetivo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "reduzir o custo da obra, mesmo que isso restrinja o uso por pessoas com mobilidade reduzida."
+    },
+    {
+     "letra": "B",
+     "texto": "atender apenas aos usuários com cadeira de rodas, excluindo idosos e gestantes."
+    },
+    {
+     "letra": "C",
+     "texto": "permitir o uso com autonomia e segurança pelo maior número possível de pessoas."
+    },
+    {
+     "letra": "D",
+     "texto": "embelezar o projeto, sem relação com as condições de circulação."
+    },
+    {
+     "letra": "E",
+     "texto": "dispensar fiscalização do CAU e da prefeitura quanto à acessibilidade."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A NBR 9050 fixa critérios para que as edificações, o mobiliário e os espaços urbanos sejam utilizáveis com segurança e autonomia pelo maior número de pessoas, com ou sem deficiência. Atende também idosos, gestantes e pessoas com mobilidade reduzida.",
+   "aula": {
+    "titulo": "Objetivo da NBR 9050",
+    "texto": "A **NBR 9050** trata da **acessibilidade a edificações, mobiliário, espaços e equipamentos urbanos**. Seu objetivo é permitir o uso com **autonomia, segurança e conforto** pelo **maior número de pessoas**, incluindo **idosos, gestantes e pessoas com mobilidade reduzida**. Ela é **atualizada** pela ABNT; vale a **versão vigente**.",
+    "exemplos": [
+     "Rota sem degraus ligando o estacionamento à recepção.",
+     "Sanitário acessível em cada pavimento."
+    ],
+    "macete": "NBR 9050: autonomia e segurança para todos.",
+    "atencao": "A norma é técnica da ABNT; a obrigação legal vem de leis e decretos."
+   },
+   "dica": "O foco é a autonomia de quem usa o espaço.",
+   "dicaBolso": "NBR 9050: acessibilidade com autonomia e segurança.",
+   "fonte": "Autoral (Fuse Aprova). Base: ABNT NBR 9050:2020",
+   "dificuldade": 1
+  }
+ ]
+}

@@ -1,0 +1,1036 @@
+{
+ "assunto": "saude-psico-saude-mental",
+ "nome": "Saúde mental e Rede de Atenção Psicossocial (RAPS)",
+ "cargos": [
+  "121"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "A Lei nº 10.216/2001, conhecida como Lei da Reforma Psiquiátrica, dispõe sobre:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a regulamentação do exercício profissional do psicólogo nos serviços públicos de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "a extinção imediata de qualquer forma de internação psiquiátrica em todo o país."
+    },
+    {
+     "letra": "C",
+     "texto": "a proteção e os direitos das pessoas com transtornos mentais e o novo modelo assistencial."
+    },
+    {
+     "letra": "D",
+     "texto": "o financiamento exclusivo de leitos psiquiátricos pelos governos estaduais e federal."
+    },
+    {
+     "letra": "E",
+     "texto": "a política de segurança pública aplicada às pessoas em sofrimento mental grave."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A ementa da lei trata da proteção e dos direitos das pessoas com transtornos mentais e do redirecionamento do modelo assistencial em saúde mental. Ela não extingue a internação, apenas a limita a situações em que os recursos extra-hospitalares são insuficientes.",
+   "aula": {
+    "titulo": "Objeto da Lei 10.216/2001",
+    "texto": "A Lei 10.216/2001 **protege os direitos** das pessoas com transtornos mentais e **redireciona o modelo assistencial**, deslocando o cuidado do hospital psiquiátrico para serviços **comunitários e territoriais**. Ela vale para todas as pessoas, sem discriminação de raça, sexo, religião, idade ou gravidade do transtorno.",
+    "exemplos": [
+     "O cuidado passa a ser organizado em serviços abertos, como os CAPS.",
+     "A internação continua possível, mas como último recurso."
+    ],
+    "macete": "Direitos + novo modelo: é a lei da reforma.",
+    "atencao": "A lei não proíbe a internação: ela a coloca como exceção."
+   },
+   "dica": "Pense no nome popular da lei e no que a reforma mudou.",
+   "dicaBolso": "Lei 10.216: direitos e novo modelo de cuidado.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.216/2001, ementa e art. 1º",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a Lei nº 10.216/2001, a internação psiquiátrica, em qualquer modalidade, somente será indicada quando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os recursos extra-hospitalares se mostrarem insuficientes."
+    },
+    {
+     "letra": "B",
+     "texto": "o paciente recusar o atendimento ambulatorial pela primeira vez."
+    },
+    {
+     "letra": "C",
+     "texto": "a família não tiver condições de acompanhar o tratamento em casa."
+    },
+    {
+     "letra": "D",
+     "texto": "o diagnóstico for confirmado por mais de um profissional da equipe."
+    },
+    {
+     "letra": "E",
+     "texto": "o serviço de saúde mental local estiver com a agenda lotada."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 4º determina que a internação só é indicada quando os recursos extra-hospitalares forem insuficientes. Recusa pontual, dificuldade familiar ou lotação do serviço não bastam para justificá-la.",
+   "aula": {
+    "titulo": "Internação como último recurso",
+    "texto": "O **art. 4º** estabelece que a internação, em qualquer modalidade, só é indicada quando **os recursos extra-hospitalares se mostrarem insuficientes**. O tratamento visa à reinserção social do paciente em seu meio, e a internação deve oferecer assistência integral (médica, psicológica, social, ocupacional, de lazer).",
+    "exemplos": [
+     "Uma crise que pode ser manejada no CAPS e na rede territorial não exige internação.",
+     "A lotação do serviço não é critério legal para internar."
+    ],
+    "macete": "Primeiro rede aberta, depois (se preciso) o leito.",
+    "atencao": "Falta de vaga ou de apoio familiar não transforma a internação em regra."
+   },
+   "dica": "Qual é o caráter da internação nessa lei: regra ou exceção?",
+   "dicaBolso": "Internação só se o cuidado extra-hospitalar não bastar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.216/2001, art. 4º",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 10.216/2001, a internação psiquiátrica involuntária é aquela que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é determinada pela Justiça, após avaliação do juiz competente."
+    },
+    {
+     "letra": "B",
+     "texto": "se dá sem o consentimento do usuário e a pedido de terceiro."
+    },
+    {
+     "letra": "C",
+     "texto": "ocorre com o consentimento do usuário, registrado por escrito."
+    },
+    {
+     "letra": "D",
+     "texto": "é realizada apenas em hospitais de custódia e tratamento psiquiátrico."
+    },
+    {
+     "letra": "E",
+     "texto": "é ordenada pelo diretor do hospital sem pedido de ninguém."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 6º, parágrafo único, II, define a involuntária como a que se dá sem o consentimento do usuário e a pedido de terceiro. A determinada pela Justiça é a compulsória, e a que tem consentimento é a voluntária.",
+   "aula": {
+    "titulo": "As três modalidades de internação",
+    "texto": "O art. 6º, parágrafo único, distingue: **voluntária** (com o consentimento do usuário), **involuntária** (sem consentimento do usuário e **a pedido de terceiro**) e **compulsória** (**determinada pela Justiça**). A internação só pode ocorrer mediante laudo médico circunstanciado que caracterize os motivos.",
+    "exemplos": [
+     "Familiar que pede a internação de pessoa que a recusa: involuntária.",
+     "Juiz que determina a internação: compulsória."
+    ],
+    "macete": "Voluntária = quer; Involuntária = outro pede; Compulsória = juiz manda.",
+    "atencao": "Não confunda involuntária com compulsória: a diferença é quem decide."
+   },
+   "dica": "Quem pede a internação, nesse caso? O próprio usuário, um terceiro ou o juiz?",
+   "dicaBolso": "Involuntária: sem consentimento, a pedido de terceiro.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.216/2001, art. 6º",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A internação psiquiátrica involuntária deve ser comunicada ao Ministério Público Estadual pelo responsável técnico do estabelecimento no prazo de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "vinte e quatro horas."
+    },
+    {
+     "letra": "B",
+     "texto": "quarenta e oito horas."
+    },
+    {
+     "letra": "C",
+     "texto": "sete dias corridos."
+    },
+    {
+     "letra": "D",
+     "texto": "quinze dias úteis."
+    },
+    {
+     "letra": "E",
+     "texto": "setenta e duas horas."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 8º, § 1º, fixa o prazo de 72 horas para a comunicação ao Ministério Público Estadual, tanto da internação quanto da respectiva alta, nos casos involuntários. Os demais prazos não constam da lei.",
+   "aula": {
+    "titulo": "Controle da internação involuntária",
+    "texto": "O **art. 8º** exige que a internação voluntária que se torne involuntária e a internação **involuntária** sejam comunicadas ao **Ministério Público Estadual** em até **72 horas**, pelo responsável técnico do estabelecimento. O término da internação involuntária se dá por solicitação escrita do familiar ou do responsável legal, ou por determinação do médico assistente.",
+    "exemplos": [
+     "Paciente internado a pedido da família: comunicação ao MP em até 72 horas.",
+     "A mesma comunicação vale para a alta nesses casos."
+    ],
+    "macete": "72 horas para avisar o MP.",
+    "atencao": "Atenção: o prazo é contado em horas, não em dias."
+   },
+   "dica": "Lembre de quem fiscaliza as internações sem consentimento.",
+   "dicaBolso": "Involuntária: avisar o MP em 72 horas.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.216/2001, art. 8º, § 1º",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A internação psiquiátrica compulsória, prevista na Lei nº 10.216/2001, é aquela:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "solicitada pela família e aceita pelo médico plantonista."
+    },
+    {
+     "letra": "B",
+     "texto": "autorizada pelo gestor municipal de saúde, em situações de risco para o próprio paciente."
+    },
+    {
+     "letra": "C",
+     "texto": "realizada com consentimento verbal do usuário e de seu responsável."
+    },
+    {
+     "letra": "D",
+     "texto": "determinada pela Justiça, que considera as condições de segurança do estabelecimento."
+    },
+    {
+     "letra": "E",
+     "texto": "indicada pela equipe do CAPS, sem necessidade de laudo médico circunstanciado."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 9º dispõe que a internação compulsória é determinada, de acordo com a legislação vigente, pelo juiz competente, que levará em conta as condições de segurança do estabelecimento. Pedido familiar caracteriza a involuntária, e todas as modalidades exigem laudo médico.",
+   "aula": {
+    "titulo": "Internação compulsória",
+    "texto": "A **compulsória** é a **determinada pela Justiça** (art. 6º, III, e art. 9º). O juiz competente considera as **condições de segurança do estabelecimento**, quanto à salvaguarda do paciente, dos demais internados e dos funcionários. Qualquer internação exige **laudo médico circunstanciado**.",
+    "exemplos": [
+     "Juiz determina internação de pessoa que cometeu delito e tem transtorno mental.",
+     "Gestor de saúde não pode determinar internação compulsória."
+    ],
+    "macete": "Compulsória = ordem judicial.",
+    "atencao": "Nenhuma internação dispensa o laudo médico circunstanciado."
+   },
+   "dica": "A palavra-chave é o agente que decide.",
+   "dicaBolso": "Compulsória: determinada pelo juiz.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.216/2001, arts. 6º e 9º",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Entre os direitos da pessoa com transtorno mental assegurados pelo art. 2º da Lei nº 10.216/2001, está:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ser internada em hospital psiquiátrico sempre que a família assim o solicitar."
+    },
+    {
+     "letra": "B",
+     "texto": "ter restrito o contato com os meios de comunicação durante o tratamento."
+    },
+    {
+     "letra": "C",
+     "texto": "ser informada sobre a doença apenas quando o médico entender oportuno."
+    },
+    {
+     "letra": "D",
+     "texto": "receber tratamento em regime de isolamento, para fins de proteção."
+    },
+    {
+     "letra": "E",
+     "texto": "ser tratada, preferencialmente, em serviços comunitários de saúde mental."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 2º, parágrafo único, VIII, garante o tratamento preferencialmente em serviços comunitários. A lei também assegura livre acesso aos meios de comunicação e o direito de receber informações sobre a doença e o tratamento.",
+   "aula": {
+    "titulo": "Direitos do art. 2º",
+    "texto": "O parágrafo único do **art. 2º** lista direitos como: acesso ao **melhor tratamento** do sistema de saúde; tratamento com **humanidade e respeito**; **proteção contra abuso e exploração**; **sigilo**; **livre acesso aos meios de comunicação**; **receber informações** sobre a doença e o tratamento; e tratamento **preferencialmente em serviços comunitários**.",
+    "exemplos": [
+     "Paciente tem direito de receber visitas e usar meios de comunicação.",
+     "Paciente tem direito à presença médica para esclarecer a necessidade da internação."
+    ],
+    "macete": "Comunidade primeiro, hospital depois.",
+    "atencao": "Isolamento e restrição de comunicação não são direitos: são o oposto do que a lei garante."
+   },
+   "dica": "Qual direito reforça o modelo substitutivo ao hospital?",
+   "dicaBolso": "Direito: tratamento preferencial em serviços comunitários.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.216/2001, art. 2º, parágrafo único",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Lei nº 10.216/2001 veda a internação de pacientes com transtorno mental em instituições:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "com características asilares, ou seja, que não assegurem os direitos listados na lei."
+    },
+    {
+     "letra": "B",
+     "texto": "de pequeno porte, com número reduzido de leitos e equipe multiprofissional completa."
+    },
+    {
+     "letra": "C",
+     "texto": "gerenciadas por entidades filantrópicas ou religiosas, ainda que cumpram a lei."
+    },
+    {
+     "letra": "D",
+     "texto": "localizadas em municípios que não tenham serviço de urgência de referência."
+    },
+    {
+     "letra": "E",
+     "texto": "integrantes de hospitais gerais com serviço de psiquiatria."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 4º, § 3º, proíbe a internação em instituições com características asilares, isto é, desprovidas de recursos como assistência integral e os direitos do art. 2º. A lei não proíbe hospitais gerais nem entidades filantrópicas.",
+   "aula": {
+    "titulo": "Instituição asilar",
+    "texto": "O **art. 4º, § 3º** veda a internação em instituições **com características asilares**, isto é, aquelas **desprovidas dos recursos** mencionados no § 2º (assistência médica, psicológica, social, ocupacional, de lazer) e que não respeitam os direitos do art. 2º. Daí a política de **fechamento progressivo de leitos em hospitais psiquiátricos** e de expansão da rede substitutiva.",
+    "exemplos": [
+     "Manicômio sem assistência multiprofissional: instituição asilar.",
+     "Leito em hospital geral com equipe e PTS: modelo aceito."
+    ],
+    "macete": "Asilar = sem assistência integral e sem direitos.",
+    "atencao": "A vedação é pela característica asilar, não pelo tipo de gestor."
+   },
+   "dica": "Pense no que torna um local \"asilar\".",
+   "dicaBolso": "Proibida a internação em instituição asilar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.216/2001, art. 4º, §§ 2º e 3º",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Os Centros de Atenção Psicossocial (CAPS) são definidos na normatização da RAPS como serviços de saúde:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fechados, destinados à internação prolongada de pessoas com transtornos mentais graves."
+    },
+    {
+     "letra": "B",
+     "texto": "ambulatoriais, restritos ao acompanhamento medicamentoso de casos clinicamente estáveis."
+    },
+    {
+     "letra": "C",
+     "texto": "abertos e comunitários, que substituem o modelo asilar no cuidado ao sofrimento grave."
+    },
+    {
+     "letra": "D",
+     "texto": "privados, credenciados para a internação de usuários de álcool e outras drogas."
+    },
+    {
+     "letra": "E",
+     "texto": "hospitalares, vinculados exclusivamente às unidades de pronto atendimento do município."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Os CAPS são serviços abertos e comunitários, que substituem o modelo asilar e acolhem pessoas com sofrimento ou transtorno mental, inclusive pelo uso de álcool e outras drogas. Não são hospitalares, nem fechados, nem restritos à medicação.",
+   "aula": {
+    "titulo": "O que é o CAPS",
+    "texto": "O **CAPS** é o ponto de **atenção psicossocial especializada** da RAPS: serviço **aberto, comunitário e territorial**, com equipe multiprofissional, que oferece **atendimento diário** e atua de forma **substitutiva** à internação em hospital psiquiátrico. Organiza a rede de saúde mental no território e apoia a atenção básica.",
+    "exemplos": [
+     "Usuário em crise é acolhido no CAPS e volta para casa no mesmo dia.",
+     "O CAPS faz oficinas, grupos, atendimento familiar e visitas domiciliares."
+    ],
+    "macete": "CAPS: porta aberta, território e equipe multi.",
+    "atencao": "CAPS não é hospital nem apenas consultório de medicação."
+   },
+   "dica": "Lembre do modelo que a reforma quis substituir.",
+   "dicaBolso": "CAPS: serviço aberto e comunitário, substitutivo.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria de Consolidação GM/MS nº 3/2017, Anexo V (RAPS)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O CAPS III se diferencia das modalidades I e II por funcionar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "somente no período noturno, para o acolhimento de casos de crise e de urgência."
+    },
+    {
+     "letra": "B",
+     "texto": "exclusivamente com crianças e adolescentes que estejam em sofrimento mental grave."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas em regime de hospital-dia, sem retaguarda de leitos."
+    },
+    {
+     "letra": "D",
+     "texto": "durante 24 horas, inclusive aos feriados e finais de semana, com acolhimento noturno."
+    },
+    {
+     "letra": "E",
+     "texto": "com foco exclusivo em pessoas com uso problemático de álcool e outras drogas."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O CAPS III funciona 24 horas por dia, em todos os dias da semana, com acolhimento noturno e retaguarda para casos graves. A modalidade infantojuvenil é o CAPSi e a voltada para álcool e outras drogas é o CAPS AD.",
+   "aula": {
+    "titulo": "Modalidades de CAPS",
+    "texto": "As modalidades são: **CAPS I e II** (adultos com transtornos mentais, atendimento diurno, por porte populacional); **CAPS III** (**24 horas** com **acolhimento noturno**, inclusive feriados e finais de semana); **CAPS AD** (**álcool e outras drogas**); **CAPS AD III** (24 horas); e **CAPSi** (**crianças e adolescentes**).",
+    "exemplos": [
+     "Município grande com demanda de crise noturna: CAPS III.",
+     "Atendimento de crianças e adolescentes: CAPSi."
+    ],
+    "macete": "III = 24 horas com acolhimento noturno.",
+    "atencao": "Não confunda o número romano (porte e horário) com a letra (público)."
+   },
+   "dica": "O algarismo III indica o horário de funcionamento.",
+   "dicaBolso": "CAPS III: 24h e acolhimento noturno.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria de Consolidação GM/MS nº 3/2017, Anexo V (RAPS)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O CAPS AD é a modalidade de CAPS voltada ao atendimento de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "crianças e adolescentes com qualquer tipo de transtorno mental, de forma exclusiva."
+    },
+    {
+     "letra": "B",
+     "texto": "pessoas com necessidades decorrentes do uso de álcool e outras drogas."
+    },
+    {
+     "letra": "C",
+     "texto": "idosos com quadro de demência em estágio avançado e dependência total de cuidados."
+    },
+    {
+     "letra": "D",
+     "texto": "pessoas em cumprimento de medida de segurança, após decisão do juízo competente."
+    },
+    {
+     "letra": "E",
+     "texto": "gestantes de alto risco encaminhadas pela atenção básica."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O CAPS AD atende pessoas com necessidades decorrentes do uso de álcool e outras drogas, com abordagem multiprofissional e, quando adotada, a lógica da redução de danos. O atendimento de crianças e adolescentes é feito pelo CAPSi.",
+   "aula": {
+    "titulo": "CAPS AD",
+    "texto": "O **CAPS AD** acolhe pessoas com **necessidades decorrentes do uso de álcool e outras drogas**. O cuidado é **territorial**, com PTS e **redução de danos**, e não exige abstinência como condição de entrada.",
+    "exemplos": [
+     "Usuário de crack procura o CAPS AD e é acolhido sem exigência de abstinência.",
+     "Equipe acompanha também a família do usuário."
+    ],
+    "macete": "AD = álcool e drogas.",
+    "atencao": "O CAPS AD não é comunidade terapêutica nem hospital."
+   },
+   "dica": "A sigla já diz o público.",
+   "dicaBolso": "CAPS AD: álcool e outras drogas.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria de Consolidação GM/MS nº 3/2017, Anexo V (RAPS)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O CAPSi é o serviço de atenção psicossocial indicado para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "adultos em primeira crise, antes que qualquer outro serviço da rede os atenda."
+    },
+    {
+     "letra": "B",
+     "texto": "pessoas com deficiência intelectual, mesmo sem qualquer sofrimento psíquico associado."
+    },
+    {
+     "letra": "C",
+     "texto": "crianças e adolescentes com sofrimento ou transtorno mental grave e persistente."
+    },
+    {
+     "letra": "D",
+     "texto": "idosos institucionalizados em abrigos de longa permanência, por tempo indeterminado."
+    },
+    {
+     "letra": "E",
+     "texto": "famílias em situação de vulnerabilidade, sem diagnóstico."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O CAPSi atende crianças e adolescentes com sofrimento ou transtorno mental grave e persistente, incluindo os decorrentes do uso de álcool e outras drogas. Não é porta de entrada para adultos nem substitui a assistência social.",
+   "aula": {
+    "titulo": "CAPSi",
+    "texto": "O **CAPSi** (infantojuvenil) é o serviço de **atenção psicossocial especializada** para **crianças e adolescentes** com sofrimento ou transtorno mental grave e persistente. Trabalha de forma **intersetorial** com escola, assistência social e Conselho Tutelar.",
+    "exemplos": [
+     "Adolescente com sofrimento intenso é acompanhado pelo CAPSi e pela escola.",
+     "O CAPSi articula-se com o Conselho Tutelar em casos de violação de direitos."
+    ],
+    "macete": "i = infantojuvenil.",
+    "atencao": "A intersetorialidade (escola, CRAS, Conselho Tutelar) faz parte do cuidado."
+   },
+   "dica": "A letra final indica o público.",
+   "dicaBolso": "CAPSi: crianças e adolescentes.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria de Consolidação GM/MS nº 3/2017, Anexo V (RAPS)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A Unidade de Acolhimento (UA), componente da RAPS, destina-se a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "internar por longo prazo pessoas egressas de hospitais psiquiátricos, com moradia fixa."
+    },
+    {
+     "letra": "B",
+     "texto": "atender urgências clínicas e psiquiátricas, em plantão de 24 horas, sem referência no CAPS."
+    },
+    {
+     "letra": "C",
+     "texto": "substituir o CAPS nos municípios em que ele não esteja implantado, até a sua criação."
+    },
+    {
+     "letra": "D",
+     "texto": "hospedar familiares de pacientes que estejam internados em outros municípios da região."
+    },
+    {
+     "letra": "E",
+     "texto": "acolhimento transitório de usuários de álcool e outras drogas acompanhados no CAPS."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A UA é serviço de atenção residencial de caráter transitório, para pessoas com necessidades decorrentes do uso de álcool e outras drogas, em acompanhamento no CAPS, em situação de vulnerabilidade social. A moradia de longa duração é papel das residências terapêuticas.",
+   "aula": {
+    "titulo": "Unidade de Acolhimento",
+    "texto": "A **UA** é ponto da **atenção residencial de caráter transitório**. Oferece **cuidado contínuo, 24 horas**, a pessoas com necessidades decorrentes do uso de álcool e outras drogas, que estejam **em acompanhamento no CAPS** e em **vulnerabilidade social e familiar**. A permanência é de até **seis meses**, e a UA tem modalidades adulta e infantojuvenil.",
+    "exemplos": [
+     "Usuário sem moradia estável recebe acolhimento na UA enquanto segue no CAPS AD.",
+     "O encaminhamento à UA parte da avaliação do CAPS."
+    ],
+    "macete": "UA: acolhimento transitório, ligado ao CAPS.",
+    "atencao": "UA não é moradia permanente e não substitui o CAPS."
+   },
+   "dica": "Pense em \"transitório\" e em \"CAPS de referência\".",
+   "dicaBolso": "UA: residencial transitório, com CAPS.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria de Consolidação GM/MS nº 3/2017, Anexo V (RAPS)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Os Serviços Residenciais Terapêuticos (SRT) são moradias inseridas na comunidade, destinadas prioritariamente a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "usuários de drogas em abstinência supervisionada, acolhidos por até seis meses no serviço."
+    },
+    {
+     "letra": "B",
+     "texto": "pessoas egressas de longa internação em hospitais psiquiátricos ou de custódia."
+    },
+    {
+     "letra": "C",
+     "texto": "crianças em situação de acolhimento institucional por decisão judicial, em casa lar."
+    },
+    {
+     "letra": "D",
+     "texto": "pessoas em crise aguda que necessitem de observação contínua por vinte e quatro horas."
+    },
+    {
+     "letra": "E",
+     "texto": "trabalhadores da saúde mental que cumprem plantão noturno em serviços de urgência."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "As SRT são moradias inseridas na comunidade para pessoas egressas de internação de longa permanência, com apoio do CAPS e da rede. O acolhimento transitório de usuários de drogas é função da UA.",
+   "aula": {
+    "titulo": "Residências terapêuticas",
+    "texto": "As **SRT** (residências terapêuticas) fazem parte da estratégia de **desinstitucionalização**. São casas na comunidade, para **egressos de internações de longa permanência** (dois anos ou mais) em hospitais psiquiátricos e de custódia. O morador é acompanhado pelo CAPS e pela atenção básica, e pode receber o **Programa De Volta para Casa** (Lei 10.708/2003).",
+    "exemplos": [
+     "Pessoa que viveu décadas em manicômio passa a morar em uma casa na cidade.",
+     "O CAPS acompanha os moradores da residência."
+    ],
+    "macete": "SRT = casa na comunidade, para quem saiu do hospital.",
+    "atencao": "Residência terapêutica é moradia, não é serviço de crise."
+   },
+   "dica": "Ligue ao conceito de desinstitucionalização.",
+   "dicaBolso": "SRT: moradia para egressos de longa internação.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria de Consolidação GM/MS nº 3/2017, Anexo V (RAPS); Lei nº 10.708/2003",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na RAPS (Portaria nº 3.088/2011, hoje consolidada), integram o componente da atenção de urgência e emergência:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os CAPS, as residências terapêuticas e os leitos de saúde mental em hospital geral."
+    },
+    {
+     "letra": "B",
+     "texto": "as equipes de Consultório na Rua, os Centros de Convivência e os núcleos de apoio à saúde da família."
+    },
+    {
+     "letra": "C",
+     "texto": "as comunidades terapêuticas, as unidades de acolhimento e os serviços residenciais."
+    },
+    {
+     "letra": "D",
+     "texto": "o SAMU 192, as salas de estabilização, as UPA 24 horas e as portas hospitalares de urgência."
+    },
+    {
+     "letra": "E",
+     "texto": "os hospitais psiquiátricos especializados e os hospitais de custódia e tratamento."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O componente de urgência e emergência reúne SAMU 192, sala de estabilização, UPA 24 horas e portas hospitalares de urgência. CAPS e residências terapêuticas pertencem a outros componentes da rede.",
+   "aula": {
+    "titulo": "Componentes da RAPS",
+    "texto": "A RAPS tem sete componentes: **atenção básica** (UBS, Consultório na Rua, Centros de Convivência); **atenção psicossocial especializada** (CAPS); **atenção de urgência e emergência** (SAMU 192, UPA 24h, salas de estabilização); **atenção residencial de caráter transitório** (UA e serviços em regime residencial); **atenção hospitalar** (leitos em hospital geral); **estratégias de desinstitucionalização** (SRT e Programa De Volta para Casa); e **reabilitação psicossocial**.",
+    "exemplos": [
+     "Crise em via pública: o SAMU 192 é acionado.",
+     "UPA 24 horas faz o primeiro acolhimento e articula com o CAPS."
+    ],
+    "macete": "Urgência: SAMU, UPA e sala de estabilização.",
+    "atencao": "Cuidado para não trocar o componente de cada serviço."
+   },
+   "dica": "Pense nos serviços de portas abertas de urgência.",
+   "dicaBolso": "Urgência: SAMU, UPA, sala de estabilização.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria de Consolidação GM/MS nº 3/2017, Anexo V (RAPS)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na RAPS, os leitos de saúde mental em hospital geral:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "compõem a atenção hospitalar e atendem casos graves, por curto período, articulados ao CAPS."
+    },
+    {
+     "letra": "B",
+     "texto": "substituem os CAPS nos municípios de menor porte populacional, por falta de equipe."
+    },
+    {
+     "letra": "C",
+     "texto": "destinam-se à internação de longo prazo de pessoas que não tenham vínculo familiar."
+    },
+    {
+     "letra": "D",
+     "texto": "funcionam isolados da rede, sem comunicação com a atenção básica e com o território."
+    },
+    {
+     "letra": "E",
+     "texto": "existem apenas em hospitais psiquiátricos especializados e conveniados ao SUS."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A atenção hospitalar da RAPS oferece leitos em hospital geral para situações graves, por tempo breve, com articulação ao CAPS e ao PTS do usuário. Não substituem o CAPS nem servem a internações prolongadas.",
+   "aula": {
+    "titulo": "Leitos em hospital geral",
+    "texto": "Os **leitos de saúde mental em hospital geral** integram a **atenção hospitalar**. São indicados para **casos graves**, incluindo os de **abstinência e intoxicação**, por **curto período**, e sempre **articulados** ao CAPS, à atenção básica e ao **PTS**. Cumprem o princípio de que a internação é recurso extra.",
+    "exemplos": [
+     "Pessoa em crise grave é internada em enfermaria de hospital geral por poucos dias.",
+     "Após a alta, o CAPS assume o acompanhamento."
+    ],
+    "macete": "Leito em hospital geral: curto e articulado.",
+    "atencao": "Ele complementa o CAPS, não o substitui."
+   },
+   "dica": "Lembre da internação como exceção e breve.",
+   "dicaBolso": "Leito em hospital geral: breve e articulado à rede.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria de Consolidação GM/MS nº 3/2017, Anexo V (RAPS)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O apoio matricial (matriciamento) em saúde mental consiste em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "encaminhamento de todos os casos de sofrimento psíquico ao CAPS, sem discussão prévia."
+    },
+    {
+     "letra": "B",
+     "texto": "substituição do profissional da atenção básica por um especialista no atendimento direto."
+    },
+    {
+     "letra": "C",
+     "texto": "atendimento individual exclusivo do psicólogo, realizado em consultório particular."
+    },
+    {
+     "letra": "D",
+     "texto": "retaguarda assistencial e suporte técnico-pedagógico à equipe de referência."
+    },
+    {
+     "letra": "E",
+     "texto": "ação de fiscalização das unidades de saúde realizada pelo gestor municipal de saúde."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "No matriciamento, uma equipe especializada oferece retaguarda assistencial e suporte técnico-pedagógico à equipe de referência, por meio de discussão de casos, consultas conjuntas e capacitação. Ele evita encaminhamentos desnecessários e amplia a resolutividade.",
+   "aula": {
+    "titulo": "Apoio matricial",
+    "texto": "O **apoio matricial** é um arranjo em que a **equipe especializada** (por exemplo, CAPS ou eMulti) oferece **retaguarda assistencial** e **suporte técnico-pedagógico** à **equipe de referência** (a da atenção básica). Usa **discussão de casos, consultas e intervenções conjuntas** e educação permanente, ampliando a **resolutividade** e a **corresponsabilização**.",
+    "exemplos": [
+     "Psicólogo do CAPS discute um caso com a equipe da UBS e faz uma consulta conjunta.",
+     "A equipe da UBS continua responsável pelo caso."
+    ],
+    "macete": "Matriciar é apoiar, não tomar o caso.",
+    "atencao": "A responsabilidade pelo caso permanece com a equipe de referência."
+   },
+   "dica": "Pense em \"corresponsabilidade\" entre equipes.",
+   "dicaBolso": "Matriciamento: suporte do especialista à equipe de referência.",
+   "fonte": "Autoral (Fuse Aprova). Base: Campos e Domitti (2007), Apoio matricial e equipe de referência; Portaria de Consolidação GM/MS nº 3/2017, Anexo V (RAPS)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O Projeto Terapêutico Singular (PTS) é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "um protocolo padronizado, aplicado de forma igual a todos os usuários de um mesmo diagnóstico."
+    },
+    {
+     "letra": "B",
+     "texto": "um conjunto de condutas articuladas, definido em equipe, para cada pessoa ou família."
+    },
+    {
+     "letra": "C",
+     "texto": "um documento sigiloso elaborado apenas pelo médico, sem a participação do usuário e da família."
+    },
+    {
+     "letra": "D",
+     "texto": "uma lista de medicamentos prescritos pela equipe hospitalar no momento da alta do paciente."
+    },
+    {
+     "letra": "E",
+     "texto": "um relatório técnico enviado ao Judiciário para justificar a necessidade de internação."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O PTS resulta da discussão coletiva da equipe, com apoio matricial quando necessário, e considera a singularidade do sujeito. Costuma envolver diagnóstico situacional, definição de metas, divisão de responsabilidades e reavaliação.",
+   "aula": {
+    "titulo": "PTS",
+    "texto": "O **PTS** é um **conjunto de propostas de condutas terapêuticas articuladas**, voltadas a um **sujeito individual ou coletivo**, resultado da **discussão coletiva** de uma equipe interdisciplinar. Os momentos clássicos são **diagnóstico**, **definição de metas**, **divisão de responsabilidades** e **reavaliação**. Há um **profissional de referência** que acompanha o caso.",
+    "exemplos": [
+     "Equipe do CAPS, a pessoa e a família definem metas de moradia, renda e tratamento.",
+     "O PTS é revisto periodicamente."
+    ],
+    "macete": "PTS: singular, em equipe e revisável.",
+    "atencao": "PTS não é protocolo igual para todos nem documento só do médico."
+   },
+   "dica": "A palavra \"singular\" é a pista.",
+   "dicaBolso": "PTS: plano em equipe, singular para cada caso.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Clínica Ampliada e Compartilhada (PTS); Portaria de Consolidação GM/MS nº 3/2017, Anexo V (RAPS)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A estratégia de redução de danos no cuidado a usuários de álcool e outras drogas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "considera a abstinência total o único objetivo legítimo de qualquer forma de tratamento."
+    },
+    {
+     "letra": "B",
+     "texto": "consiste em fornecer substâncias psicoativas ilícitas para consumo livre pelo usuário."
+    },
+    {
+     "letra": "C",
+     "texto": "não exige abstinência e busca diminuir prejuízos à saúde e à vida social."
+    },
+    {
+     "letra": "D",
+     "texto": "restringe-se à distribuição de medicamentos pela farmácia básica do município."
+    },
+    {
+     "letra": "E",
+     "texto": "é incompatível com o trabalho dos CAPS AD e das equipes de atenção básica do SUS."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A redução de danos acolhe o usuário onde ele está, sem exigir abstinência prévia, e pactua metas possíveis para reduzir riscos e prejuízos. Ela integra a política do SUS e é central no CAPS AD e no Consultório na Rua.",
+   "aula": {
+    "titulo": "Redução de danos",
+    "texto": "A **redução de danos** é uma **estratégia de saúde pública** que busca **minimizar riscos e prejuízos** associados ao uso de drogas, **sem exigir abstinência** como pré-requisito. Orienta o **vínculo**, o **acolhimento** e metas **pactuadas** com o usuário, e é a lógica de serviços como o **CAPS AD** e o **Consultório na Rua**.",
+    "exemplos": [
+     "Orientar sobre uso de seringas descartáveis para evitar infecções.",
+     "Pactuar a redução do consumo, em vez de exigir parada imediata."
+    ],
+    "macete": "Reduzir danos: cuidar sem exigir abstinência.",
+    "atencao": "Redução de danos não é incentivo ao consumo."
+   },
+   "dica": "Pense em vínculo antes de qualquer exigência.",
+   "dicaBolso": "Redução de danos: cuidar sem impor abstinência.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria de Consolidação GM/MS nº 3/2017, Anexo V (RAPS); Portaria GM/MS nº 1.028/2005",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na atenção básica, uma atuação do psicólogo coerente com a lógica da RAPS é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "psicoterapia individual de longa duração, em agenda fechada e sem articulação com a equipe."
+    },
+    {
+     "letra": "B",
+     "texto": "atendimento apenas de pessoas já encaminhadas pelo CAPS, após diagnóstico previamente fechado."
+    },
+    {
+     "letra": "C",
+     "texto": "afastamento da equipe de saúde, para preservar o sigilo de absolutamente todos os casos."
+    },
+    {
+     "letra": "D",
+     "texto": "dedicação exclusiva à aplicação de testes psicológicos, sem outras ações de cuidado."
+    },
+    {
+     "letra": "E",
+     "texto": "acolhimento, escuta, ações coletivas no território e discussão de casos com a equipe."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Na atenção básica, a atuação psicológica é ampliada: acolhimento, escuta, grupos, visitas, ações intersetoriais e trabalho em equipe, inclusive com matriciamento. O sigilo é mantido, mas o compartilhamento de informações necessárias com a equipe é parte do cuidado.",
+   "aula": {
+    "titulo": "Psicologia na atenção básica",
+    "texto": "O psicólogo na **atenção básica** atua com **acolhimento**, **escuta qualificada**, **grupos e ações coletivas**, **visitas domiciliares**, **ações intersetoriais** (escola, assistência social) e **discussão de casos** com a equipe. A **clínica ampliada** e o **território** substituem o modelo exclusivo de consultório.",
+    "exemplos": [
+     "Grupo de gestantes conduzido com a enfermagem na UBS.",
+     "Discussão de caso com o agente comunitário que conhece a família."
+    ],
+    "macete": "Na UBS, a clínica é ampliada.",
+    "atencao": "Compartilhar o necessário com a equipe não viola o sigilo."
+   },
+   "dica": "Lembre que a UBS é a porta de entrada da rede.",
+   "dicaBolso": "Psicologia na UBS: acolher, grupo, equipe, território.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Cadernos de Atenção Básica nº 34 (Saúde mental); Portaria de Consolidação GM/MS nº 3/2017, Anexo V (RAPS)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Resolução CFP nº 31/2022, a avaliação psicológica é definida como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "um processo estruturado de investigação psicológica com métodos e instrumentos."
+    },
+    {
+     "letra": "B",
+     "texto": "a aplicação isolada de um teste psicológico, cujo resultado numérico define a conclusão."
+    },
+    {
+     "letra": "C",
+     "texto": "um parecer emitido pelo psicólogo sem necessidade de qualquer registro documental."
+    },
+    {
+     "letra": "D",
+     "texto": "a entrevista informal realizada antes de qualquer atendimento de natureza clínica."
+    },
+    {
+     "letra": "E",
+     "texto": "um procedimento exclusivo da área clínica, vedado em outros contextos de atuação."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A resolução trata a avaliação como processo estruturado, e não como um teste isolado. Ela pode ocorrer em diversos contextos (clínico, escolar, trânsito, organizacional) e deve ser registrada de forma documentada.",
+   "aula": {
+    "titulo": "Avaliação psicológica",
+    "texto": "A **Resolução CFP 31/2022** estabelece diretrizes para a **avaliação psicológica** e regulamenta o **SATEPSI**. A avaliação é um **processo estruturado** de investigação de fenômenos psicológicos, que integra **diversas fontes de informação** e subsidia **decisões** em contextos variados. Um **teste isolado** não constitui avaliação.",
+    "exemplos": [
+     "Avaliação para porte de arma: entrevista, testes e análise integrada.",
+     "Avaliação escolar: observação, entrevistas e instrumentos."
+    ],
+    "macete": "Avaliação é processo, não teste solto.",
+    "atencao": "O resultado de um teste, sozinho, não basta."
+   },
+   "dica": "Pense no sentido de processo.",
+   "dicaBolso": "Avaliação psicológica: processo, não teste isolado.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFP nº 31/2022 (art. 1º)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Conforme a Resolução CFP nº 31/2022, o psicólogo que utiliza, em avaliação, teste psicológico com parecer desfavorável no SATEPSI:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "age de forma legítima, desde que informe o avaliado por escrito e com antecedência."
+    },
+    {
+     "letra": "B",
+     "texto": "fica dispensado de justificar a escolha do instrumento no documento produzido."
+    },
+    {
+     "letra": "C",
+     "texto": "pode usar o instrumento em pesquisas e em contextos clínicos, de forma livre."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas fica obrigado a corrigir manualmente os resultados."
+    },
+    {
+     "letra": "E",
+     "texto": "comete falta ética, pois só podem ser usados testes com parecer favorável."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A resolução prevê que testes com parecer desfavorável, ou na lista de testes não avaliados, não podem ser usados na prática profissional, e fazê-lo é falta ética. O SATEPSI é o sistema que avalia e divulga os testes aprovados.",
+   "aula": {
+    "titulo": "SATEPSI",
+    "texto": "O **SATEPSI** (Sistema de Avaliação de Testes Psicológicos), do CFP, avalia a qualidade técnico-científica dos testes. Somente os com **parecer favorável** podem ser usados na prática profissional. Utilizar teste **desfavorável** ou **não avaliado** é **falta ética**. A aplicação, correção e interpretação seguem o **manual técnico**.",
+    "exemplos": [
+     "Antes de aplicar um teste, o psicólogo consulta o SATEPSI.",
+     "Seguir o manual do instrumento é obrigação do profissional."
+    ],
+    "macete": "Sem parecer favorável, sem teste.",
+    "atencao": "Informar o paciente não legitima o uso de teste desfavorável."
+   },
+   "dica": "Consulte mentalmente o sistema de avaliação dos testes.",
+   "dicaBolso": "Teste com parecer desfavorável: falta ética.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFP nº 31/2022 (arts. 11 e 12)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na Resolução CFP nº 31/2022, as fontes fundamentais de informação para a avaliação psicológica incluem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "testes psicológicos aprovados, entrevistas psicológicas e observação de comportamento."
+    },
+    {
+     "letra": "B",
+     "texto": "relatórios elaborados por terceiros sem formação em Psicologia, de forma exclusiva."
+    },
+    {
+     "letra": "C",
+     "texto": "dados de redes sociais do avaliado, coletados sem o seu consentimento prévio."
+    },
+    {
+     "letra": "D",
+     "texto": "exames de imagem e laboratoriais solicitados a outros profissionais da equipe."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas a autodeclaração do avaliado sobre a sua própria história de vida."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "As fontes fundamentais são técnicas e instrumentos psicológicos (testes aprovados, entrevistas, observação, protocolos). As complementares incluem outras técnicas e documentos técnicos, utilizados para apoiar a análise.",
+   "aula": {
+    "titulo": "Fontes de informação",
+    "texto": "A resolução distingue **fontes fundamentais** (testes psicológicos aprovados no SATEPSI, **entrevistas psicológicas/anamnese** e **observação de comportamento** com protocolos) de **fontes complementares** (técnicas e instrumentos **não psicológicos** e **documentos técnicos**, como relatórios de outros serviços, desde que se justifique). A análise é **integrada**.",
+    "exemplos": [
+     "Entrevista e teste aprovado são fontes fundamentais.",
+     "Relatório escolar é fonte complementar."
+    ],
+    "macete": "Fundamentais: teste, entrevista, observação.",
+    "atencao": "Fontes complementares só apoiam; não substituem as fundamentais."
+   },
+   "dica": "Quais fontes são próprias da Psicologia?",
+   "dicaBolso": "Fundamentais: testes, entrevista e observação.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFP nº 31/2022",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "De acordo com a Resolução CFP nº 6/2019, a declaração psicológica é o documento que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "certifica o estado psicológico do paciente, com fundamento em avaliação psicológica prévia."
+    },
+    {
+     "letra": "B",
+     "texto": "relata o processo de avaliação, com análise detalhada e conclusão diagnóstica final."
+    },
+    {
+     "letra": "C",
+     "texto": "informa fatos como comparecimento e acompanhamento, sem registrar sintomas ou estados psicológicos."
+    },
+    {
+     "letra": "D",
+     "texto": "apresenta resposta fundamentada, por escrito, a uma consulta técnica sobre o caso."
+    },
+    {
+     "letra": "E",
+     "texto": "traz o parecer final do profissional para fins de subsidiar uma decisão judicial."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A declaração apenas informa dados objetivos, como comparecimento, horário e acompanhamento, sem descrever sintomas, estados psicológicos ou diagnóstico. O atestado, por outro lado, certifica uma situação ou estado psicológico.",
+   "aula": {
+    "titulo": "Declaração psicológica",
+    "texto": "A **declaração** é um documento escrito que **informa fatos** (comparecimento, horário, duração, acompanhamento psicológico), **sem registrar sintomas, situações ou estados psicológicos**. Os demais documentos da Resolução 6/2019 são: **atestado**, **relatório** (psicológico e multiprofissional), **laudo** e **parecer**.",
+    "exemplos": [
+     "Declaração para o empregador: o paciente compareceu às 14h.",
+     "Declaração não pode citar diagnóstico."
+    ],
+    "macete": "Declaração: só fatos, sem estado psicológico.",
+    "atencao": "Declarar não é atestar."
+   },
+   "dica": "Qual documento é o mais simples e neutro?",
+   "dicaBolso": "Declaração: fatos, sem sintomas ou estados.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFP nº 6/2019",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O atestado psicológico, conforme a Resolução CFP nº 6/2019, é o documento que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas comprova o comparecimento do usuário ao atendimento, sem outras informações."
+    },
+    {
+     "letra": "B",
+     "texto": "certifica, com base em avaliação psicológica, uma situação ou estado psicológico."
+    },
+    {
+     "letra": "C",
+     "texto": "descreve toda a história do caso, com a evolução completa do processo de tratamento."
+    },
+    {
+     "letra": "D",
+     "texto": "responde, por escrito e de forma resumida, a uma consulta técnica sobre questão focal."
+    },
+    {
+     "letra": "E",
+     "texto": "reúne os resultados dos testes aplicados, para devolutiva a outro profissional da rede."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O atestado certifica, com base em avaliação psicológica, uma situação ou estado psicológico, podendo justificar faltas, aptidão ou necessidade de afastamento, por exemplo. Registrar apenas comparecimento é função da declaração.",
+   "aula": {
+    "titulo": "Atestado psicológico",
+    "texto": "O **atestado** é um documento que **certifica uma situação ou estado psicológico**, **fundamentado em avaliação**. Pode justificar faltas ou impedimentos, comprovar aptidão ou necessidade de afastamento, e deve ter **finalidade**, **tempo** (quando couber) e **local e data**. Não se confunde com a declaração.",
+    "exemplos": [
+     "Atestado de que o paciente necessita de afastamento por determinado período.",
+     "Atestado de aptidão psicológica para função específica."
+    ],
+    "macete": "Atestado certifica estado; declaração informa fatos.",
+    "atencao": "Atestado exige avaliação; declaração não."
+   },
+   "dica": "Compare com a declaração, que só registra fatos.",
+   "dicaBolso": "Atestado: certifica situação ou estado psicológico.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFP nº 6/2019",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Resolução CFP nº 6/2019, o prazo mínimo de guarda dos documentos escritos produzidos pelo psicólogo é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "um ano, contado a partir do encerramento do atendimento ao paciente."
+    },
+    {
+     "letra": "B",
+     "texto": "dois anos, prorrogáveis por solicitação expressa do próprio paciente."
+    },
+    {
+     "letra": "C",
+     "texto": "dez anos, sem exceção, para todos os documentos."
+    },
+    {
+     "letra": "D",
+     "texto": "cinco anos, podendo ser ampliado por previsão legal ou determinação judicial."
+    },
+    {
+     "letra": "E",
+     "texto": "trinta dias, contados da entrega do documento ao solicitante."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A resolução estabelece o prazo mínimo de cinco anos de guarda para os documentos e registros, que pode ser ampliado por previsão legal ou determinação judicial. A responsabilidade é do psicólogo e, quando houver, da instituição.",
+   "aula": {
+    "titulo": "Guarda de documentos",
+    "texto": "Os **documentos escritos** e o **registro documental** devem ser **guardados por, no mínimo, cinco anos**. O prazo pode ser **ampliado** nos casos previstos em lei ou por determinação judicial. A guarda deve garantir **sigilo**, e a responsabilidade é do **psicólogo** e, em serviços institucionais, também da **instituição**.",
+    "exemplos": [
+     "Prontuário de atendimento ainda dentro do prazo de cinco anos: deve ser mantido.",
+     "Em serviços públicos, a guarda é institucional."
+    ],
+    "macete": "Guarda: cinco anos no mínimo.",
+    "atencao": "O prazo pode crescer, mas não pode ser menor que cinco anos."
+   },
+   "dica": "Número redondo, meia década.",
+   "dicaBolso": "Guarda mínima: cinco anos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFP nº 6/2019",
+   "dificuldade": 2
+  }
+ ]
+}

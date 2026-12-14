@@ -1,0 +1,835 @@
+{
+ "assunto": "gerais-ciencia-e-tecnologia",
+ "nome": "Ciência e tecnologia",
+ "cargos": [
+  "todos"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "O prefixo \"https\" no endereço de um site indica que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o site é, com certeza, honesto e livre de golpes."
+    },
+    {
+     "letra": "B",
+     "texto": "o site só pode ser acessado por celular."
+    },
+    {
+     "letra": "C",
+     "texto": "a comunicação entre o navegador e o site é protegida por criptografia."
+    },
+    {
+     "letra": "D",
+     "texto": "a página é exclusiva de órgãos públicos."
+    },
+    {
+     "letra": "E",
+     "texto": "os dados nunca são armazenados."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O \"s\" de https significa \"seguro\": a conexão é criptografada. Isso não garante, porém, que o site seja confiável.",
+   "aula": {
+    "titulo": "Internet e segurança digital",
+    "texto": "A **internet** é uma rede mundial de computadores. O **endereço IP** identifica um dispositivo na rede. O protocolo **HTTPS** usa **criptografia** para proteger a comunicação entre o navegador e o site. **Phishing** é o golpe em que o criminoso se passa por empresa ou pessoa para roubar dados. A **LGPD** (Lei nº 13.709/2018) protege os **dados pessoais**.",
+    "exemplos": [
+     "HTTPS: cadeado no navegador.",
+     "Phishing: mensagem falsa de banco."
+    ],
+    "macete": "Senha forte, autenticação em dois fatores e desconfiança de links.",
+    "atencao": "O cadeado não garante que o site seja honesto, só que a conexão é protegida."
+   },
+   "dica": "Pense no que o \"s\" acrescenta ao protocolo http.",
+   "dicaBolso": "https: conexão **criptografada**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na internet, o endereço IP serve para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "identificar um dispositivo ou rede conectados."
+    },
+    {
+     "letra": "B",
+     "texto": "proteger o computador contra vírus."
+    },
+    {
+     "letra": "C",
+     "texto": "armazenar senhas dos usuários."
+    },
+    {
+     "letra": "D",
+     "texto": "aumentar a velocidade da conexão."
+    },
+    {
+     "letra": "E",
+     "texto": "bloquear anúncios nos sites."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O IP funciona como um \"endereço\" que permite aos dispositivos se encontrarem e trocarem dados na rede.",
+   "aula": {
+    "titulo": "Internet e segurança digital",
+    "texto": "A **internet** é uma rede mundial de computadores. O **endereço IP** identifica um dispositivo na rede. O protocolo **HTTPS** usa **criptografia** para proteger a comunicação entre o navegador e o site. **Phishing** é o golpe em que o criminoso se passa por empresa ou pessoa para roubar dados. A **LGPD** (Lei nº 13.709/2018) protege os **dados pessoais**.",
+    "exemplos": [
+     "HTTPS: cadeado no navegador.",
+     "Phishing: mensagem falsa de banco."
+    ],
+    "macete": "Senha forte, autenticação em dois fatores e desconfiança de links.",
+    "atencao": "O cadeado não garante que o site seja honesto, só que a conexão é protegida."
+   },
+   "dica": "Pense no endereço de uma casa.",
+   "dicaBolso": "IP = **endereço** na rede.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O golpe digital em que o criminoso envia mensagens falsas, imitando bancos ou empresas, para obter dados pessoais da vítima é chamado de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "firewall."
+    },
+    {
+     "letra": "B",
+     "texto": "backup."
+    },
+    {
+     "letra": "C",
+     "texto": "streaming."
+    },
+    {
+     "letra": "D",
+     "texto": "download."
+    },
+    {
+     "letra": "E",
+     "texto": "phishing."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Phishing é a fraude por mensagens ou sites falsos. Firewall é proteção; backup é cópia de segurança.",
+   "aula": {
+    "titulo": "Internet e segurança digital",
+    "texto": "A **internet** é uma rede mundial de computadores. O **endereço IP** identifica um dispositivo na rede. O protocolo **HTTPS** usa **criptografia** para proteger a comunicação entre o navegador e o site. **Phishing** é o golpe em que o criminoso se passa por empresa ou pessoa para roubar dados. A **LGPD** (Lei nº 13.709/2018) protege os **dados pessoais**.",
+    "exemplos": [
+     "HTTPS: cadeado no navegador.",
+     "Phishing: mensagem falsa de banco."
+    ],
+    "macete": "Senha forte, autenticação em dois fatores e desconfiança de links.",
+    "atencao": "O cadeado não garante que o site seja honesto, só que a conexão é protegida."
+   },
+   "dica": "Lembra \"pescar\" em inglês.",
+   "dicaBolso": "Phishing = **pescaria** de dados.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A Lei Geral de Proteção de Dados Pessoais (LGPD, Lei nº 13.709/2018) tem como objetivo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "proibir o uso da internet por menores de idade."
+    },
+    {
+     "letra": "B",
+     "texto": "proteger os dados pessoais e regular seu tratamento por empresas e órgãos públicos."
+    },
+    {
+     "letra": "C",
+     "texto": "criar o cadastro nacional de eleitores."
+    },
+    {
+     "letra": "D",
+     "texto": "tornar públicos os dados de todos os cidadãos."
+    },
+    {
+     "letra": "E",
+     "texto": "regular o comércio de moedas digitais."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A LGPD garante direitos aos titulares dos dados (acesso, correção, exclusão) e impõe regras às instituições que os tratam.",
+   "aula": {
+    "titulo": "Internet e segurança digital",
+    "texto": "A **internet** é uma rede mundial de computadores. O **endereço IP** identifica um dispositivo na rede. O protocolo **HTTPS** usa **criptografia** para proteger a comunicação entre o navegador e o site. **Phishing** é o golpe em que o criminoso se passa por empresa ou pessoa para roubar dados. A **LGPD** (Lei nº 13.709/2018) protege os **dados pessoais**.",
+    "exemplos": [
+     "HTTPS: cadeado no navegador.",
+     "Phishing: mensagem falsa de banco."
+    ],
+    "macete": "Senha forte, autenticação em dois fatores e desconfiança de links.",
+    "atencao": "O cadeado não garante que o site seja honesto, só que a conexão é protegida."
+   },
+   "dica": "O nome já fala em proteção.",
+   "dicaBolso": "LGPD: **dados pessoais**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O aprendizado de máquina (machine learning), uma das áreas da inteligência artificial, caracteriza-se por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "máquinas que dispensam qualquer dado para funcionar."
+    },
+    {
+     "letra": "B",
+     "texto": "programas escritos apenas com regras fixas, sem qualquer ajuste."
+    },
+    {
+     "letra": "C",
+     "texto": "equipamentos que só funcionam sem energia elétrica."
+    },
+    {
+     "letra": "D",
+     "texto": "sistemas que aprendem padrões a partir de grandes volumes de dados."
+    },
+    {
+     "letra": "E",
+     "texto": "sistemas que não podem ser aperfeiçoados."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "No aprendizado de máquina, o algoritmo identifica padrões nos dados e melhora o desempenho com a experiência.",
+   "aula": {
+    "titulo": "Inteligência artificial",
+    "texto": "**Inteligência artificial (IA)** é a área que desenvolve sistemas capazes de realizar tarefas que exigem inteligência, como reconhecer fala e imagens. **Aprendizado de máquina** é a técnica em que o sistema **aprende padrões a partir de dados**. A **IA generativa** cria **textos, imagens, áudios** novos a partir do que aprendeu em grandes volumes de dados.",
+    "exemplos": [
+     "Assistentes de voz.",
+     "Geradores de texto e de imagem."
+    ],
+    "macete": "IA aprende com **dados**.",
+    "atencao": "A IA pode errar e reproduzir vieses dos dados em que aprendeu."
+   },
+   "dica": "O que alimenta o aprendizado?",
+   "dicaBolso": "Máquina aprende com **dados**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A inteligência artificial generativa é aquela capaz de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas armazenar arquivos em nuvem."
+    },
+    {
+     "letra": "B",
+     "texto": "somente transmitir sinais de TV."
+    },
+    {
+     "letra": "C",
+     "texto": "consertar máquinas sem energia."
+    },
+    {
+     "letra": "D",
+     "texto": "criar novos conteúdos, como textos, imagens e áudios, a partir de dados de treinamento."
+    },
+    {
+     "letra": "E",
+     "texto": "substituir qualquer necessidade de revisão humana."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A IA generativa produz conteúdo novo, mas pode errar e precisa de verificação humana.",
+   "aula": {
+    "titulo": "Inteligência artificial",
+    "texto": "**Inteligência artificial (IA)** é a área que desenvolve sistemas capazes de realizar tarefas que exigem inteligência, como reconhecer fala e imagens. **Aprendizado de máquina** é a técnica em que o sistema **aprende padrões a partir de dados**. A **IA generativa** cria **textos, imagens, áudios** novos a partir do que aprendeu em grandes volumes de dados.",
+    "exemplos": [
+     "Assistentes de voz.",
+     "Geradores de texto e de imagem."
+    ],
+    "macete": "IA aprende com **dados**.",
+    "atencao": "A IA pode errar e reproduzir vieses dos dados em que aprendeu."
+   },
+   "dica": "O verbo-chave é \"gerar\".",
+   "dicaBolso": "IA generativa: **cria conteúdo**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A computação em nuvem consiste em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "guardar dados somente em pen drives."
+    },
+    {
+     "letra": "B",
+     "texto": "armazenar dados e executar programas em servidores remotos, acessados pela internet."
+    },
+    {
+     "letra": "C",
+     "texto": "usar computadores sem qualquer conexão."
+    },
+    {
+     "letra": "D",
+     "texto": "transmitir sinal de rádio em ondas curtas."
+    },
+    {
+     "letra": "E",
+     "texto": "proteger o computador contra raios."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A nuvem usa servidores remotos para armazenar e processar dados, o que permite o acesso de vários dispositivos.",
+   "aula": {
+    "titulo": "Computação em nuvem",
+    "texto": "**Computação em nuvem** é o uso de servidores remotos, pela internet, para **armazenar dados e executar programas**, sem depender apenas do computador local. Permite acessar arquivos de vários dispositivos.",
+    "exemplos": [
+     "Salvar fotos em um serviço online.",
+     "Editar um documento pela internet."
+    ],
+    "macete": "Nuvem = **servidores remotos**.",
+    "atencao": "Os dados continuam fisicamente em algum data center."
+   },
+   "dica": "Onde ficam os arquivos?",
+   "dicaBolso": "Nuvem = **servidores remotos**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A energia solar fotovoltaica é obtida por meio de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "painéis que convertem a luz do sol em eletricidade."
+    },
+    {
+     "letra": "B",
+     "texto": "turbinas movidas pelo vento."
+    },
+    {
+     "letra": "C",
+     "texto": "usinas que queimam carvão mineral."
+    },
+    {
+     "letra": "D",
+     "texto": "reatores de fissão nuclear."
+    },
+    {
+     "letra": "E",
+     "texto": "barragens em rios."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Células fotovoltaicas transformam a luz solar em corrente elétrica. Vento é energia eólica; barragens, hidrelétrica.",
+   "aula": {
+    "titulo": "Fontes de energia",
+    "texto": "A **energia solar fotovoltaica** converte luz do sol em eletricidade. A **eólica** usa o vento. A **hidrelétrica** usa a água de rios e predomina na matriz elétrica brasileira, que é **majoritariamente renovável**. O **etanol** (de cana-de-açúcar) é um **biocombustível** renovável. Fontes renováveis se regeneram em escala humana; combustíveis fósseis (petróleo, carvão) não.",
+    "exemplos": [
+     "Painel solar no telhado.",
+     "Parque eólico no Nordeste.",
+     "Hidrelétrica de Itaipu."
+    ],
+    "macete": "Sol, vento, água e biomassa: renováveis.",
+    "atencao": "Renovável não significa \"sem impacto ambiental\"."
+   },
+   "dica": "Foto = luz.",
+   "dicaBolso": "Foto-voltaica: **luz → eletricidade**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A matriz elétrica brasileira é caracterizada por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "predominância do carvão mineral."
+    },
+    {
+     "letra": "B",
+     "texto": "uso exclusivo de energia nuclear."
+    },
+    {
+     "letra": "C",
+     "texto": "predominância de fontes renováveis, com destaque para a hidráulica."
+    },
+    {
+     "letra": "D",
+     "texto": "dependência total de fontes fósseis."
+    },
+    {
+     "letra": "E",
+     "texto": "ausência de energia eólica e solar."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A energia hidráulica é a principal fonte de eletricidade no Brasil; eólica e solar vêm crescendo.",
+   "aula": {
+    "titulo": "Fontes de energia",
+    "texto": "A **energia solar fotovoltaica** converte luz do sol em eletricidade. A **eólica** usa o vento. A **hidrelétrica** usa a água de rios e predomina na matriz elétrica brasileira, que é **majoritariamente renovável**. O **etanol** (de cana-de-açúcar) é um **biocombustível** renovável. Fontes renováveis se regeneram em escala humana; combustíveis fósseis (petróleo, carvão) não.",
+    "exemplos": [
+     "Painel solar no telhado.",
+     "Parque eólico no Nordeste.",
+     "Hidrelétrica de Itaipu."
+    ],
+    "macete": "Sol, vento, água e biomassa: renováveis.",
+    "atencao": "Renovável não significa \"sem impacto ambiental\"."
+   },
+   "dica": "Compare a participação das fontes renováveis na geração de eletricidade do país.",
+   "dicaBolso": "Brasil: **hidráulica** lidera.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Qual é a principal fonte aproveitada pelas usinas eólicas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A água de rios."
+    },
+    {
+     "letra": "B",
+     "texto": "O calor do centro da Terra."
+    },
+    {
+     "letra": "C",
+     "texto": "O carvão mineral."
+    },
+    {
+     "letra": "D",
+     "texto": "As marés."
+    },
+    {
+     "letra": "E",
+     "texto": "O vento."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "As turbinas eólicas transformam a energia cinética do vento em eletricidade.",
+   "aula": {
+    "titulo": "Fontes de energia",
+    "texto": "A **energia solar fotovoltaica** converte luz do sol em eletricidade. A **eólica** usa o vento. A **hidrelétrica** usa a água de rios e predomina na matriz elétrica brasileira, que é **majoritariamente renovável**. O **etanol** (de cana-de-açúcar) é um **biocombustível** renovável. Fontes renováveis se regeneram em escala humana; combustíveis fósseis (petróleo, carvão) não.",
+    "exemplos": [
+     "Painel solar no telhado.",
+     "Parque eólico no Nordeste.",
+     "Hidrelétrica de Itaipu."
+    ],
+    "macete": "Sol, vento, água e biomassa: renováveis.",
+    "atencao": "Renovável não significa \"sem impacto ambiental\"."
+   },
+   "dica": "Pense em turbinas com grandes hélices.",
+   "dicaBolso": "Eólica = **vento**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O etanol obtido da cana-de-açúcar é considerado um biocombustível porque:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é extraído de poços de petróleo."
+    },
+    {
+     "letra": "B",
+     "texto": "é produzido apenas com carvão."
+    },
+    {
+     "letra": "C",
+     "texto": "não emite nenhum gás."
+    },
+    {
+     "letra": "D",
+     "texto": "dispensa o plantio."
+    },
+    {
+     "letra": "E",
+     "texto": "é produzido a partir de matéria orgânica renovável."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Biocombustíveis vêm de biomassa; a cana pode ser plantada novamente, o que torna a fonte renovável.",
+   "aula": {
+    "titulo": "Fontes de energia",
+    "texto": "A **energia solar fotovoltaica** converte luz do sol em eletricidade. A **eólica** usa o vento. A **hidrelétrica** usa a água de rios e predomina na matriz elétrica brasileira, que é **majoritariamente renovável**. O **etanol** (de cana-de-açúcar) é um **biocombustível** renovável. Fontes renováveis se regeneram em escala humana; combustíveis fósseis (petróleo, carvão) não.",
+    "exemplos": [
+     "Painel solar no telhado.",
+     "Parque eólico no Nordeste.",
+     "Hidrelétrica de Itaipu."
+    ],
+    "macete": "Sol, vento, água e biomassa: renováveis.",
+    "atencao": "Renovável não significa \"sem impacto ambiental\"."
+   },
+   "dica": "Bio = vida.",
+   "dicaBolso": "Biocombustível: **biomassa**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O aumento da concentração de gases como CO₂ e metano na atmosfera intensifica:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a camada de ozônio, que fica mais espessa."
+    },
+    {
+     "letra": "B",
+     "texto": "a rotação da Terra."
+    },
+    {
+     "letra": "C",
+     "texto": "o efeito estufa e o aquecimento global."
+    },
+    {
+     "letra": "D",
+     "texto": "o resfriamento global imediato."
+    },
+    {
+     "letra": "E",
+     "texto": "a produção de energia solar."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Esses gases retêm calor; em excesso, aumentam a temperatura média do planeta.",
+   "aula": {
+    "titulo": "Meio ambiente e clima",
+    "texto": "O **efeito estufa** é natural e mantém a Terra aquecida, mas o excesso de **gases como CO₂ e metano**, ligados à queima de combustíveis fósseis e ao desmatamento, intensifica o **aquecimento global**. A **camada de ozônio** protege da radiação ultravioleta e foi atingida pelos **CFCs**; o **Protocolo de Montreal** (1987) limitou essas substâncias.",
+    "exemplos": [
+     "CO₂ por queima de gasolina.",
+     "Redução dos CFCs."
+    ],
+    "macete": "Mais CO₂, mais calor retido.",
+    "atencao": "Efeito estufa e buraco na camada de ozônio **não são a mesma coisa**."
+   },
+   "dica": "Pense no que esses gases fazem com o calor irradiado pela Terra.",
+   "dicaBolso": "Mais CO₂, **mais calor**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A camada de ozônio é importante porque:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "produz chuva ácida."
+    },
+    {
+     "letra": "B",
+     "texto": "filtra parte da radiação ultravioleta do sol."
+    },
+    {
+     "letra": "C",
+     "texto": "aumenta a temperatura do planeta."
+    },
+    {
+     "letra": "D",
+     "texto": "impede a formação de nuvens."
+    },
+    {
+     "letra": "E",
+     "texto": "gera energia elétrica."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O ozônio da estratosfera absorve parte dos raios UV nocivos aos seres vivos. O Protocolo de Montreal limitou os CFCs.",
+   "aula": {
+    "titulo": "Meio ambiente e clima",
+    "texto": "O **efeito estufa** é natural e mantém a Terra aquecida, mas o excesso de **gases como CO₂ e metano**, ligados à queima de combustíveis fósseis e ao desmatamento, intensifica o **aquecimento global**. A **camada de ozônio** protege da radiação ultravioleta e foi atingida pelos **CFCs**; o **Protocolo de Montreal** (1987) limitou essas substâncias.",
+    "exemplos": [
+     "CO₂ por queima de gasolina.",
+     "Redução dos CFCs."
+    ],
+    "macete": "Mais CO₂, mais calor retido.",
+    "atencao": "Efeito estufa e buraco na camada de ozônio **não são a mesma coisa**."
+   },
+   "dica": "Pense em qual radiação do Sol é nociva à pele e aos olhos.",
+   "dicaBolso": "Ozônio: **filtro UV**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na convenção de cores da coleta seletiva, a lixeira de cor vermelha é destinada a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "papel."
+    },
+    {
+     "letra": "B",
+     "texto": "vidro."
+    },
+    {
+     "letra": "C",
+     "texto": "metal."
+    },
+    {
+     "letra": "D",
+     "texto": "plástico."
+    },
+    {
+     "letra": "E",
+     "texto": "resíduos orgânicos."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Azul é papel; vermelho, plástico; verde, vidro; amarelo, metal; marrom, orgânico.",
+   "aula": {
+    "titulo": "Coleta seletiva",
+    "texto": "Pela convenção de cores (Resolução CONAMA nº 275/2001): **azul** = papel; **vermelho** = plástico; **verde** = vidro; **amarelo** = metal; **preto** = madeira; **laranja** = resíduos perigosos; **marrom** = orgânicos; **cinza** = não reciclável ou misturado. A separação facilita a **reciclagem**.",
+    "exemplos": [
+     "Garrafa PET: vermelho.",
+     "Jornal: azul."
+    ],
+    "macete": "Azul papel, vermelho plástico, verde vidro, amarelo metal.",
+    "atencao": "Papel engordurado ou sujo normalmente não é reciclado."
+   },
+   "dica": "Associe cada cor da resolução a um material.",
+   "dicaBolso": "Vermelho: **plástico**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "As vacinas funcionam porque:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "estimulam o sistema imunológico a produzir defesas sem causar a doença."
+    },
+    {
+     "letra": "B",
+     "texto": "eliminam todas as bactérias do corpo."
+    },
+    {
+     "letra": "C",
+     "texto": "substituem os antibióticos."
+    },
+    {
+     "letra": "D",
+     "texto": "curam qualquer infecção já instalada."
+    },
+    {
+     "letra": "E",
+     "texto": "impedem a entrada de ar nos pulmões."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A vacina treina o corpo para reconhecer o agente infeccioso e reagir rapidamente, sem adoecer a pessoa.",
+   "aula": {
+    "titulo": "Vacinas, vírus e bactérias",
+    "texto": "**Vacinas** estimulam o sistema imunológico a produzir defesas **sem causar a doença**, e por isso previnem. **Antibióticos** combatem **bactérias**, e não vírus; o uso indevido causa **resistência bacteriana**. A **dengue** é causada por vírus e transmitida pelo mosquito **Aedes aegypti**, que se reproduz em **água parada**.",
+    "exemplos": [
+     "Vacina contra sarampo.",
+     "Eliminar recipientes com água parada."
+    ],
+    "macete": "Vírus: vacina. Bactéria: antibiótico (com receita).",
+    "atencao": "Gripe e resfriado são virais: antibiótico não resolve."
+   },
+   "dica": "Ela prepara a defesa antes do contágio.",
+   "dicaBolso": "Vacina **previne**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Os antibióticos são medicamentos usados para tratar infecções causadas por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "bactérias."
+    },
+    {
+     "letra": "B",
+     "texto": "vírus."
+    },
+    {
+     "letra": "C",
+     "texto": "fungos e vírus ao mesmo tempo."
+    },
+    {
+     "letra": "D",
+     "texto": "alergias."
+    },
+    {
+     "letra": "E",
+     "texto": "estresse."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Antibióticos atuam contra bactérias. O uso indevido favorece bactérias resistentes e não resolve gripes e resfriados (virais).",
+   "aula": {
+    "titulo": "Vacinas, vírus e bactérias",
+    "texto": "**Vacinas** estimulam o sistema imunológico a produzir defesas **sem causar a doença**, e por isso previnem. **Antibióticos** combatem **bactérias**, e não vírus; o uso indevido causa **resistência bacteriana**. A **dengue** é causada por vírus e transmitida pelo mosquito **Aedes aegypti**, que se reproduz em **água parada**.",
+    "exemplos": [
+     "Vacina contra sarampo.",
+     "Eliminar recipientes com água parada."
+    ],
+    "macete": "Vírus: vacina. Bactéria: antibiótico (com receita).",
+    "atencao": "Gripe e resfriado são virais: antibiótico não resolve."
+   },
+   "dica": "Gripe é causada por vírus.",
+   "dicaBolso": "Antibiótico: **bactérias**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A dengue é uma doença transmitida pela picada do mosquito:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Anopheles."
+    },
+    {
+     "letra": "B",
+     "texto": "Culex quinquefasciatus."
+    },
+    {
+     "letra": "C",
+     "texto": "Simulium."
+    },
+    {
+     "letra": "D",
+     "texto": "Aedes aegypti."
+    },
+    {
+     "letra": "E",
+     "texto": "Lutzomyia."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O Aedes aegypti transmite dengue, zika e chikungunya e se reproduz em água parada limpa.",
+   "aula": {
+    "titulo": "Vacinas, vírus e bactérias",
+    "texto": "**Vacinas** estimulam o sistema imunológico a produzir defesas **sem causar a doença**, e por isso previnem. **Antibióticos** combatem **bactérias**, e não vírus; o uso indevido causa **resistência bacteriana**. A **dengue** é causada por vírus e transmitida pelo mosquito **Aedes aegypti**, que se reproduz em **água parada**.",
+    "exemplos": [
+     "Vacina contra sarampo.",
+     "Eliminar recipientes com água parada."
+    ],
+    "macete": "Vírus: vacina. Bactéria: antibiótico (com receita).",
+    "atencao": "Gripe e resfriado são virais: antibiótico não resolve."
+   },
+   "dica": "Evita-se eliminando água parada.",
+   "dicaBolso": "Dengue: **Aedes aegypti**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A molécula que armazena as informações genéticas dos seres vivos é o:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ATP."
+    },
+    {
+     "letra": "B",
+     "texto": "ozônio."
+    },
+    {
+     "letra": "C",
+     "texto": "DNA."
+    },
+    {
+     "letra": "D",
+     "texto": "oxigênio."
+    },
+    {
+     "letra": "E",
+     "texto": "colesterol."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O DNA (ácido desoxirribonucleico) guarda as instruções para a formação e o funcionamento dos seres vivos.",
+   "aula": {
+    "titulo": "Ciência e método",
+    "texto": "O **método científico** envolve **observação, formulação de hipótese, experimentação, análise de dados e conclusão**. O **DNA** é a molécula que guarda as **informações genéticas** dos seres vivos. O **GPS** é um sistema de posicionamento que usa **satélites**.",
+    "exemplos": [
+     "Testar hipótese com experimento.",
+     "DNA: herança genética."
+    ],
+    "macete": "Ciência = hipótese + teste + evidência.",
+    "atencao": "Teoria científica não é \"palpite\": é explicação sustentada por evidências."
+   },
+   "dica": "É a \"receita\" da hereditariedade.",
+   "dicaBolso": "Genes ficam no **DNA**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A sequência que melhor representa as etapas do método científico é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "conclusão, hipótese, observação e experimentação."
+    },
+    {
+     "letra": "B",
+     "texto": "hipótese, conclusão, observação e experimentação."
+    },
+    {
+     "letra": "C",
+     "texto": "conclusão, experimentação, hipótese e observação."
+    },
+    {
+     "letra": "D",
+     "texto": "experimentação, conclusão, hipótese e observação."
+    },
+    {
+     "letra": "E",
+     "texto": "observação, hipótese, experimentação e conclusão."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A ciência parte da observação, formula hipóteses, testa por experimento e tira conclusões.",
+   "aula": {
+    "titulo": "Ciência e método",
+    "texto": "O **método científico** envolve **observação, formulação de hipótese, experimentação, análise de dados e conclusão**. O **DNA** é a molécula que guarda as **informações genéticas** dos seres vivos. O **GPS** é um sistema de posicionamento que usa **satélites**.",
+    "exemplos": [
+     "Testar hipótese com experimento.",
+     "DNA: herança genética."
+    ],
+    "macete": "Ciência = hipótese + teste + evidência.",
+    "atencao": "Teoria científica não é \"palpite\": é explicação sustentada por evidências."
+   },
+   "dica": "Primeiro se observa, depois se testa.",
+   "dicaBolso": "Observa, supõe, testa, conclui.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Ao receber nas redes sociais uma mensagem alarmante, sem indicação de fonte, a atitude mais adequada antes de compartilhá-la é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "compartilhar rapidamente para alertar os amigos."
+    },
+    {
+     "letra": "B",
+     "texto": "verificar a fonte e conferir a informação em veículos confiáveis ou agências de checagem."
+    },
+    {
+     "letra": "C",
+     "texto": "acreditar se muitas pessoas já compartilharam."
+    },
+    {
+     "letra": "D",
+     "texto": "confiar porque a mensagem usa letras maiúsculas."
+    },
+    {
+     "letra": "E",
+     "texto": "apagar a conversa e fingir que não viu."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Checar a origem e buscar a informação em fontes confiáveis é a melhor forma de combater a desinformação. Quantidade de compartilhamentos não comprova veracidade.",
+   "aula": {
+    "titulo": "Desinformação e checagem de fatos",
+    "texto": "**Desinformação** (as chamadas fake news) é o conteúdo falso ou enganoso que circula como se fosse verdadeiro. Antes de compartilhar, **verifique a fonte**, a data e o autor, procure a mesma informação em **veículos confiáveis** ou em **agências de checagem** e desconfie de textos alarmistas ou que pedem para ser repassados com urgência.",
+    "exemplos": [
+     "Mensagem sem autor pedindo para \"repassar para todos\".",
+     "Conferir a notícia em sites de checagem antes de compartilhar."
+    ],
+    "macete": "Na dúvida, **cheque antes de compartilhar**.",
+    "atencao": "Muitos compartilhamentos não provam que a informação é verdadeira."
+   },
+   "dica": "Pense no efeito da desinformação quando é repassada sem checagem.",
+   "dicaBolso": "Antes de compartilhar: **checar**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Lei nº 13.709/2018 (LGPD); CONAMA, Resolução nº 275/2001; MINISTÉRIO DA SAÚDE. Dengue: aspectos epidemiológicos, diagnóstico e tratamento. Brasília, 2013; EMPRESA DE PESQUISA ENERGÉTICA (EPE). Balanço Energético Nacional; IPCC. Climate Change 2021: The Physical Science Basis (resumo para formuladores de políticas); divulgação científica de nível médio.",
+   "dificuldade": 1
+  }
+ ]
+}

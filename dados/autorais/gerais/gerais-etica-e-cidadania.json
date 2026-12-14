@@ -1,0 +1,838 @@
+{
+ "assunto": "gerais-etica-e-cidadania",
+ "nome": "Ética e cidadania",
+ "cargos": [
+  "todos"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "De acordo com o art. 1º da Constituição Federal de 1988, constitui fundamento da República Federativa do Brasil:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "erradicar a pobreza e a marginalização."
+    },
+    {
+     "letra": "B",
+     "texto": "garantir o desenvolvimento nacional."
+    },
+    {
+     "letra": "C",
+     "texto": "a dignidade da pessoa humana."
+    },
+    {
+     "letra": "D",
+     "texto": "construir uma sociedade livre, justa e solidária."
+    },
+    {
+     "letra": "E",
+     "texto": "promover o bem de todos, sem preconceitos."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A dignidade da pessoa humana é fundamento (art. 1º, III). As demais alternativas são objetivos fundamentais, previstos no art. 3º.",
+   "aula": {
+    "titulo": "Fundamentos e objetivos da República",
+    "texto": "O **art. 1º** da CF/88 traz os **fundamentos**: soberania, **cidadania**, **dignidade da pessoa humana**, valores sociais do trabalho e da livre iniciativa e pluralismo político. O **art. 3º** traz os **objetivos**: construir uma sociedade livre, justa e solidária; garantir o desenvolvimento nacional; **erradicar a pobreza** e reduzir desigualdades; promover o bem de todos.",
+    "exemplos": [
+     "Fundamento: dignidade da pessoa humana.",
+     "Objetivo: erradicar a pobreza."
+    ],
+    "macete": "Fundamento = **base** (o que é). Objetivo = **meta** (o que se busca).",
+    "atencao": "Soberania e cidadania são fundamentos, não objetivos."
+   },
+   "dica": "Fundamento é a base; objetivo é a meta.",
+   "dicaBolso": "Fundamento: **dignidade**; objetivo: erradicar a pobreza.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o art. 3º da Constituição Federal, constitui objetivo fundamental da República Federativa do Brasil:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais."
+    },
+    {
+     "letra": "B",
+     "texto": "a soberania."
+    },
+    {
+     "letra": "C",
+     "texto": "a cidadania."
+    },
+    {
+     "letra": "D",
+     "texto": "o pluralismo político."
+    },
+    {
+     "letra": "E",
+     "texto": "os valores sociais do trabalho e da livre iniciativa."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Erradicar a pobreza é objetivo (art. 3º, III). As demais são fundamentos do art. 1º.",
+   "aula": {
+    "titulo": "Fundamentos e objetivos da República",
+    "texto": "O **art. 1º** da CF/88 traz os **fundamentos**: soberania, **cidadania**, **dignidade da pessoa humana**, valores sociais do trabalho e da livre iniciativa e pluralismo político. O **art. 3º** traz os **objetivos**: construir uma sociedade livre, justa e solidária; garantir o desenvolvimento nacional; **erradicar a pobreza** e reduzir desigualdades; promover o bem de todos.",
+    "exemplos": [
+     "Fundamento: dignidade da pessoa humana.",
+     "Objetivo: erradicar a pobreza."
+    ],
+    "macete": "Fundamento = **base** (o que é). Objetivo = **meta** (o que se busca).",
+    "atencao": "Soberania e cidadania são fundamentos, não objetivos."
+   },
+   "dica": "Qual alternativa expressa uma meta a ser alcançada?",
+   "dicaBolso": "Meta = **objetivo** (art. 3º).",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Constituição Federal, a prática do racismo constitui crime:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "afiançável e prescritível."
+    },
+    {
+     "letra": "B",
+     "texto": "afiançável e imprescritível."
+    },
+    {
+     "letra": "C",
+     "texto": "inafiançável e prescritível em 20 anos."
+    },
+    {
+     "letra": "D",
+     "texto": "de menor potencial ofensivo e prescritível."
+    },
+    {
+     "letra": "E",
+     "texto": "inafiançável e imprescritível."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 5º, XLII, define o racismo como crime inafiançável e imprescritível, sujeito à pena de reclusão.",
+   "aula": {
+    "titulo": "Direitos individuais (art. 5º)",
+    "texto": "O art. 5º garante **igualdade**, **vida**, **liberdade**, **segurança** e **propriedade**. Entre outras garantias: **casa é asilo inviolável** (entrada só com consentimento, em flagrante, desastre, socorro ou, **durante o dia**, por ordem judicial); **ninguém é considerado culpado** antes do trânsito em julgado; **racismo** é crime **inafiançável e imprescritível**; **tortura** é vedada.",
+    "exemplos": [
+     "Prisão só em flagrante ou por ordem judicial escrita.",
+     "Presunção de inocência."
+    ],
+    "macete": "Casa: de dia, só com **ordem judicial**; de noite, só se houver emergência ou consentimento.",
+    "atencao": "A pena de morte só é admitida em caso de guerra declarada."
+   },
+   "dica": "Pense em dois efeitos: o que acontece com a fiança e com o prazo para punir.",
+   "dicaBolso": "Racismo: **inafiançável e imprescritível**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O habeas corpus é o instrumento adequado para proteger:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o acesso a informações pessoais constantes de registros públicos."
+    },
+    {
+     "letra": "B",
+     "texto": "a liberdade de locomoção."
+    },
+    {
+     "letra": "C",
+     "texto": "o direito líquido e certo contra ilegalidade de autoridade."
+    },
+    {
+     "letra": "D",
+     "texto": "o patrimônio público contra atos lesivos."
+    },
+    {
+     "letra": "E",
+     "texto": "o direito de petição aos Poderes Públicos."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O habeas corpus protege o direito de ir e vir (art. 5º, LXVIII). As demais alternativas referem-se a habeas data, mandado de segurança, ação popular e direito de petição.",
+   "aula": {
+    "titulo": "Remédios constitucionais",
+    "texto": "**Habeas corpus** protege a **liberdade de locomoção**. **Habeas data** garante **acesso e retificação de informações pessoais**. **Mandado de segurança** protege **direito líquido e certo** não amparado por HC ou HD. **Ação popular** permite a **qualquer cidadão** anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente ou ao patrimônio histórico.",
+    "exemplos": [
+     "HC: impedir prisão ilegal.",
+     "HD: conhecer dados pessoais.",
+     "Ação popular: anular ato lesivo ao patrimônio público."
+    ],
+    "macete": "HC = **ir e vir**; HD = **dados**; MS = **direito líquido e certo**; AP = **patrimônio público**.",
+    "atencao": "Ação popular exige a condição de **cidadão** (eleitor)."
+   },
+   "dica": "Pense na prisão ilegal.",
+   "dicaBolso": "HC = **ir e vir**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A garantia constitucional que permite ao cidadão conhecer e retificar informações a seu respeito constantes de bancos de dados de entidades governamentais é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o habeas corpus."
+    },
+    {
+     "letra": "B",
+     "texto": "o mandado de segurança."
+    },
+    {
+     "letra": "C",
+     "texto": "a ação popular."
+    },
+    {
+     "letra": "D",
+     "texto": "o habeas data."
+    },
+    {
+     "letra": "E",
+     "texto": "o mandado de injunção."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O habeas data assegura o conhecimento e a retificação de dados pessoais (art. 5º, LXXII).",
+   "aula": {
+    "titulo": "Remédios constitucionais",
+    "texto": "**Habeas corpus** protege a **liberdade de locomoção**. **Habeas data** garante **acesso e retificação de informações pessoais**. **Mandado de segurança** protege **direito líquido e certo** não amparado por HC ou HD. **Ação popular** permite a **qualquer cidadão** anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente ou ao patrimônio histórico.",
+    "exemplos": [
+     "HC: impedir prisão ilegal.",
+     "HD: conhecer dados pessoais.",
+     "Ação popular: anular ato lesivo ao patrimônio público."
+    ],
+    "macete": "HC = **ir e vir**; HD = **dados**; MS = **direito líquido e certo**; AP = **patrimônio público**.",
+    "atencao": "Ação popular exige a condição de **cidadão** (eleitor)."
+   },
+   "dica": "Qual instrumento trata de informações e registros, e não de liberdade de ir e vir?",
+   "dicaBolso": "HD = **dados pessoais**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O mandado de segurança é cabível para proteger:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "qualquer pessoa presa ilegalmente, em qualquer caso."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas o acesso a informações de bancos de dados."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas ações contra a União."
+    },
+    {
+     "letra": "D",
+     "texto": "direito líquido e certo não amparado por habeas corpus ou habeas data."
+    },
+    {
+     "letra": "E",
+     "texto": "somente direitos coletivos de sindicatos."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 5º, LXIX, prevê o mandado de segurança para proteger direito líquido e certo contra ilegalidade ou abuso de poder.",
+   "aula": {
+    "titulo": "Remédios constitucionais",
+    "texto": "**Habeas corpus** protege a **liberdade de locomoção**. **Habeas data** garante **acesso e retificação de informações pessoais**. **Mandado de segurança** protege **direito líquido e certo** não amparado por HC ou HD. **Ação popular** permite a **qualquer cidadão** anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente ou ao patrimônio histórico.",
+    "exemplos": [
+     "HC: impedir prisão ilegal.",
+     "HD: conhecer dados pessoais.",
+     "Ação popular: anular ato lesivo ao patrimônio público."
+    ],
+    "macete": "HC = **ir e vir**; HD = **dados**; MS = **direito líquido e certo**; AP = **patrimônio público**.",
+    "atencao": "Ação popular exige a condição de **cidadão** (eleitor)."
+   },
+   "dica": "Pense nos dois adjetivos que qualificam o direito protegido por esse mandado.",
+   "dicaBolso": "MS = **líquido e certo**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Qualquer cidadão pode propor ação popular para anular ato lesivo ao:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "direito de ir e vir de uma pessoa presa."
+    },
+    {
+     "letra": "B",
+     "texto": "patrimônio público ou à moralidade administrativa."
+    },
+    {
+     "letra": "C",
+     "texto": "sigilo da correspondência bancária de terceiros."
+    },
+    {
+     "letra": "D",
+     "texto": "direito de propriedade de uma empresa privada."
+    },
+    {
+     "letra": "E",
+     "texto": "direito de greve dos servidores."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A ação popular (art. 5º, LXXIII) visa anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente ou ao patrimônio histórico e cultural.",
+   "aula": {
+    "titulo": "Remédios constitucionais",
+    "texto": "**Habeas corpus** protege a **liberdade de locomoção**. **Habeas data** garante **acesso e retificação de informações pessoais**. **Mandado de segurança** protege **direito líquido e certo** não amparado por HC ou HD. **Ação popular** permite a **qualquer cidadão** anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente ou ao patrimônio histórico.",
+    "exemplos": [
+     "HC: impedir prisão ilegal.",
+     "HD: conhecer dados pessoais.",
+     "Ação popular: anular ato lesivo ao patrimônio público."
+    ],
+    "macete": "HC = **ir e vir**; HD = **dados**; MS = **direito líquido e certo**; AP = **patrimônio público**.",
+    "atencao": "Ação popular exige a condição de **cidadão** (eleitor)."
+   },
+   "dica": "O autor é um cidadão, o defendido é o bem comum.",
+   "dicaBolso": "Popular = **patrimônio público**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Constituição Federal, a casa é asilo inviolável do indivíduo. Nela, durante o dia, pode-se entrar sem consentimento do morador:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "por determinação judicial."
+    },
+    {
+     "letra": "B",
+     "texto": "por ordem de qualquer servidor público."
+    },
+    {
+     "letra": "C",
+     "texto": "por solicitação de um vizinho."
+    },
+    {
+     "letra": "D",
+     "texto": "por ordem do síndico."
+    },
+    {
+     "letra": "E",
+     "texto": "por requisição de uma empresa de segurança privada."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Durante o dia, a entrada sem consentimento exige determinação judicial (art. 5º, XI); à noite, só nos casos de flagrante, desastre ou socorro.",
+   "aula": {
+    "titulo": "Direitos individuais (art. 5º)",
+    "texto": "O art. 5º garante **igualdade**, **vida**, **liberdade**, **segurança** e **propriedade**. Entre outras garantias: **casa é asilo inviolável** (entrada só com consentimento, em flagrante, desastre, socorro ou, **durante o dia**, por ordem judicial); **ninguém é considerado culpado** antes do trânsito em julgado; **racismo** é crime **inafiançável e imprescritível**; **tortura** é vedada.",
+    "exemplos": [
+     "Prisão só em flagrante ou por ordem judicial escrita.",
+     "Presunção de inocência."
+    ],
+    "macete": "Casa: de dia, só com **ordem judicial**; de noite, só se houver emergência ou consentimento.",
+    "atencao": "A pena de morte só é admitida em caso de guerra declarada."
+   },
+   "dica": "Só uma autoridade específica pode autorizar de dia.",
+   "dicaBolso": "De dia: **ordem judicial**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Constituição Federal, ninguém será considerado culpado até o:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "início da investigação policial."
+    },
+    {
+     "letra": "B",
+     "texto": "oferecimento da denúncia pelo Ministério Público."
+    },
+    {
+     "letra": "C",
+     "texto": "trânsito em julgado de sentença penal condenatória."
+    },
+    {
+     "letra": "D",
+     "texto": "recebimento da denúncia pelo juiz."
+    },
+    {
+     "letra": "E",
+     "texto": "primeiro depoimento do acusado."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "É a presunção de inocência (art. 5º, LVII): só se é culpado após o trânsito em julgado, ou seja, quando não cabem mais recursos.",
+   "aula": {
+    "titulo": "Direitos individuais (art. 5º)",
+    "texto": "O art. 5º garante **igualdade**, **vida**, **liberdade**, **segurança** e **propriedade**. Entre outras garantias: **casa é asilo inviolável** (entrada só com consentimento, em flagrante, desastre, socorro ou, **durante o dia**, por ordem judicial); **ninguém é considerado culpado** antes do trânsito em julgado; **racismo** é crime **inafiançável e imprescritível**; **tortura** é vedada.",
+    "exemplos": [
+     "Prisão só em flagrante ou por ordem judicial escrita.",
+     "Presunção de inocência."
+    ],
+    "macete": "Casa: de dia, só com **ordem judicial**; de noite, só se houver emergência ou consentimento.",
+    "atencao": "A pena de morte só é admitida em caso de guerra declarada."
+   },
+   "dica": "Pense no princípio da presunção de inocência: até quando ele protege o acusado?",
+   "dicaBolso": "Inocente até o **trânsito em julgado**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com o Estatuto da Criança e do Adolescente (Lei nº 8.069/1990), considera-se criança a pessoa de até:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "10 anos completos."
+    },
+    {
+     "letra": "B",
+     "texto": "14 anos incompletos."
+    },
+    {
+     "letra": "C",
+     "texto": "16 anos completos."
+    },
+    {
+     "letra": "D",
+     "texto": "18 anos incompletos."
+    },
+    {
+     "letra": "E",
+     "texto": "12 anos incompletos."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 2º do ECA considera criança a pessoa até 12 anos de idade incompletos; adolescente é aquela entre 12 e 18 anos.",
+   "aula": {
+    "titulo": "Estatutos: criança, idoso, consumidor",
+    "texto": "O **ECA** (Lei 8.069/1990) considera **criança** quem tem até **12 anos incompletos** e **adolescente** de 12 a 18 anos. O **Estatuto da Pessoa Idosa** (Lei 10.741/2003) protege quem tem **60 anos ou mais**. O **CDC** (Lei 8.078/1990) dá ao consumidor **7 dias** para se arrepender de compras feitas fora do estabelecimento (internet, telefone).",
+    "exemplos": [
+     "Criança: 11 anos.",
+     "Idoso: 60 anos.",
+     "Arrependimento: 7 dias."
+    ],
+    "macete": "Criança até **12**, idoso a partir de **60**, arrependimento **7 dias**.",
+    "atencao": "No CDC, o prazo conta da assinatura ou do recebimento do produto."
+   },
+   "dica": "O limite é a idade em que a lei passa a tratar a pessoa como adolescente.",
+   "dicaBolso": "Criança: até **12 incompletos**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Assinale a alternativa que contém apenas direitos sociais previstos no art. 6º da Constituição Federal.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Moradia, transporte e nacionalidade."
+    },
+    {
+     "letra": "B",
+     "texto": "Saúde, educação e filiação partidária."
+    },
+    {
+     "letra": "C",
+     "texto": "Alimentação, trabalho e liberdade de reunião."
+    },
+    {
+     "letra": "D",
+     "texto": "Lazer, segurança e voto."
+    },
+    {
+     "letra": "E",
+     "texto": "Moradia, transporte e lazer."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Moradia, transporte e lazer são direitos sociais. Nacionalidade, filiação partidária, reunião e voto estão em outros dispositivos (direitos individuais e políticos).",
+   "aula": {
+    "titulo": "Direitos sociais (art. 6º)",
+    "texto": "São direitos sociais: **educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados**. Direitos políticos (voto, filiação partidária) e individuais (propriedade, liberdade) estão em outros artigos.",
+    "exemplos": [
+     "Moradia e transporte.",
+     "Lazer e segurança."
+    ],
+    "macete": "Social = serviços e condições mínimas de vida digna.",
+    "atencao": "Voto e filiação partidária são direitos **políticos**."
+   },
+   "dica": "Procure o trio sem nenhuma intrusa.",
+   "dicaBolso": "Social: moradia, transporte, lazer.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Constituição Federal, o voto é facultativo para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os maiores de dezoito e menores de setenta anos alfabetizados."
+    },
+    {
+     "letra": "B",
+     "texto": "os servidores públicos efetivos."
+    },
+    {
+     "letra": "C",
+     "texto": "os maiores de setenta anos."
+    },
+    {
+     "letra": "D",
+     "texto": "os maiores de quarenta anos."
+    },
+    {
+     "letra": "E",
+     "texto": "os que têm renda superior a um salário mínimo."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O voto é obrigatório para alfabetizados de 18 a 70 anos; é facultativo para analfabetos, maiores de 70 e jovens de 16 e 17 anos.",
+   "aula": {
+    "titulo": "Direitos políticos: o voto",
+    "texto": "O voto é **obrigatório** para os maiores de **18 anos** (até 70) e **facultativo** para os analfabetos, os maiores de **70** e os maiores de **16 e menores de 18 anos**. Estrangeiros não podem alistar-se como eleitores e conscritos não podem alistar-se durante o serviço militar obrigatório.",
+    "exemplos": [
+     "16 e 17 anos: voto facultativo.",
+     "70 anos ou mais: facultativo."
+    ],
+    "macete": "Obrigatório de 18 a 70; **fora disso**, facultativo.",
+    "atencao": "Estrangeiro não vota; conscrito não se alista."
+   },
+   "dica": "Fora da faixa obrigatória é facultativo.",
+   "dicaBolso": "Facultativo: **16-17**, **70+** e analfabetos.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com o art. 37 da Constituição Federal, a administração pública obedecerá, entre outros, ao princípio da:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pessoalidade."
+    },
+    {
+     "letra": "B",
+     "texto": "impessoalidade."
+    },
+    {
+     "letra": "C",
+     "texto": "discricionariedade."
+    },
+    {
+     "letra": "D",
+     "texto": "informalidade."
+    },
+    {
+     "letra": "E",
+     "texto": "onerosidade."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Os princípios expressos são legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE).",
+   "aula": {
+    "titulo": "Princípios da Administração (art. 37)",
+    "texto": "A administração pública obedece aos princípios de **legalidade, impessoalidade, moralidade, publicidade e eficiência** (**LIMPE**). **Impessoalidade**: tratar todos igualmente, sem favorecer amigos ou parentes. **Moralidade**: agir com ética e boa-fé. **Publicidade**: dar transparência. **Eficiência**: bons resultados com bom uso dos recursos.",
+    "exemplos": [
+     "Atendimento por ordem de chegada: impessoalidade.",
+     "Portal da transparência: publicidade."
+    ],
+    "macete": "Palavra mágica: **LIMPE**.",
+    "atencao": "Pessoalidade **não** é princípio da administração."
+   },
+   "dica": "Releia os cinco princípios expressos do art. 37 e veja qual aparece na lista.",
+   "dicaBolso": "**LIMPE**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Um servidor público atende primeiro um amigo, ignorando a fila de espera por ordem de chegada. Essa conduta contraria, principalmente, o princípio da:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "publicidade."
+    },
+    {
+     "letra": "B",
+     "texto": "eficiência."
+    },
+    {
+     "letra": "C",
+     "texto": "legalidade em sentido estrito."
+    },
+    {
+     "letra": "D",
+     "texto": "impessoalidade."
+    },
+    {
+     "letra": "E",
+     "texto": "continuidade do serviço público."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Tratar alguém de forma privilegiada por afinidade pessoal fere a impessoalidade (tratamento igual a todos).",
+   "aula": {
+    "titulo": "Princípios da Administração (art. 37)",
+    "texto": "A administração pública obedece aos princípios de **legalidade, impessoalidade, moralidade, publicidade e eficiência** (**LIMPE**). **Impessoalidade**: tratar todos igualmente, sem favorecer amigos ou parentes. **Moralidade**: agir com ética e boa-fé. **Publicidade**: dar transparência. **Eficiência**: bons resultados com bom uso dos recursos.",
+    "exemplos": [
+     "Atendimento por ordem de chegada: impessoalidade.",
+     "Portal da transparência: publicidade."
+    ],
+    "macete": "Palavra mágica: **LIMPE**.",
+    "atencao": "Pessoalidade **não** é princípio da administração."
+   },
+   "dica": "Quem foi favorecido? Por quê?",
+   "dicaBolso": "Favoritismo fere a **impessoalidade**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Súmula Vinculante nº 13 do STF, é vedada a nomeação de parentes da autoridade nomeante, para cargo em comissão, até o:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "terceiro grau."
+    },
+    {
+     "letra": "B",
+     "texto": "primeiro grau."
+    },
+    {
+     "letra": "C",
+     "texto": "segundo grau."
+    },
+    {
+     "letra": "D",
+     "texto": "quarto grau."
+    },
+    {
+     "letra": "E",
+     "texto": "quinto grau."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A súmula veda o nepotismo até o terceiro grau, inclusive (pais, filhos, irmãos, avós, netos, tios, sobrinhos).",
+   "aula": {
+    "titulo": "Nepotismo e Súmula Vinculante 13",
+    "texto": "A **Súmula Vinculante nº 13** do STF proíbe a nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, **até o terceiro grau**, da autoridade nomeante, para **cargo em comissão ou de confiança**. É a vedação ao **nepotismo**, ligada aos princípios da **impessoalidade** e da **moralidade**.",
+    "exemplos": [
+     "Prefeito não pode nomear sobrinho para cargo em comissão.",
+     "Tios e sobrinhos são parentes de 3º grau; primos, de 4º."
+    ],
+    "macete": "Parentes até o **3º grau**.",
+    "atencao": "Cargo efetivo, obtido por concurso, não entra na vedação."
+   },
+   "dica": "Conte os graus: pais e filhos são parentes de 1º grau.",
+   "dicaBolso": "Nepotismo: **até o 3º grau**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei de Acesso à Informação (Lei nº 12.527/2011), é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a publicidade é a regra e o sigilo, a exceção."
+    },
+    {
+     "letra": "B",
+     "texto": "o sigilo é a regra e a publicidade, a exceção."
+    },
+    {
+     "letra": "C",
+     "texto": "o pedido exige justificativa do interesse."
+    },
+    {
+     "letra": "D",
+     "texto": "só servidores podem pedir informações."
+    },
+    {
+     "letra": "E",
+     "texto": "os órgãos não precisam divulgar informações espontaneamente."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A LAI adota a transparência como regra; o sigilo só vale nos casos previstos em lei.",
+   "aula": {
+    "titulo": "Lei de Acesso à Informação",
+    "texto": "A **Lei nº 12.527/2011** (LAI) estabelece que a **publicidade é a regra** e o **sigilo é a exceção**. Qualquer pessoa pode pedir informações a órgãos públicos, sem precisar justificar o interesse, e há dever de **transparência ativa** (divulgação independente de pedido).",
+    "exemplos": [
+     "Portal da transparência.",
+     "Pedido de informação ao órgão."
+    ],
+    "macete": "Regra: **publicidade**. Exceção: sigilo.",
+    "atencao": "O pedido não precisa de justificativa."
+   },
+   "dica": "Qual é a regra em uma democracia?",
+   "dicaBolso": "Regra: **publicidade**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em sentido amplo, o conceito de cidadania está relacionado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "exclusivamente ao direito de votar."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas ao pagamento de tributos."
+    },
+    {
+     "letra": "C",
+     "texto": "somente à nacionalidade brasileira."
+    },
+    {
+     "letra": "D",
+     "texto": "ao exercício de direitos e ao cumprimento de deveres na vida em sociedade."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas à participação em partidos políticos."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Cidadania envolve direitos (civis, políticos, sociais) e deveres, e não se limita ao voto.",
+   "aula": {
+    "titulo": "Cidadania",
+    "texto": "**Cidadania** é o exercício de **direitos e deveres** em uma sociedade: votar, participar, cumprir leis, respeitar os outros e reivindicar direitos. A CF/88 a trata como fundamento da República. Inclui direitos civis, políticos e sociais.",
+    "exemplos": [
+     "Votar e fiscalizar governantes.",
+     "Respeitar a lei e os direitos alheios."
+    ],
+    "macete": "Cidadania = **direitos + deveres**.",
+    "atencao": "Não se limita ao voto."
+   },
+   "dica": "Pense no que a cidadania envolve além do voto.",
+   "dicaBolso": "Cidadania: **direitos e deveres**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Um fornecedor oferece um presente de alto valor a um servidor responsável pela escolha de uma compra pública. A conduta ética do servidor é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aceitar o presente, pois será entregue a um parente."
+    },
+    {
+     "letra": "B",
+     "texto": "aceitar o presente e comprar do fornecedor."
+    },
+    {
+     "letra": "C",
+     "texto": "recusar o presente e comunicar o fato à chefia."
+    },
+    {
+     "letra": "D",
+     "texto": "aceitar o presente e dividi-lo com os colegas."
+    },
+    {
+     "letra": "E",
+     "texto": "ficar com o presente, desde que não favoreça o fornecedor."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O servidor deve recusar vantagem que possa influenciar sua decisão e informar a chefia, para evitar conflito de interesses.",
+   "aula": {
+    "titulo": "Ética no serviço público",
+    "texto": "O servidor deve agir com **honestidade, imparcialidade, legalidade e respeito ao público**. É dever **recusar presentes ou vantagens** que possam influenciar sua atuação e **comunicar** a situação à chefia. O interesse **público** vale mais que o interesse pessoal.",
+    "exemplos": [
+     "Recusar presente de fornecedor.",
+     "Atender todos com igualdade."
+    ],
+    "macete": "Servidor: **interesse público** em primeiro lugar.",
+    "atencao": "Aceitar \"pequenos favores\" pode configurar conflito de interesses."
+   },
+   "dica": "O presente pode comprometer a imparcialidade?",
+   "dicaBolso": "Presente indevido: **recuse e comunique**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com o Código de Defesa do Consumidor, o consumidor que compra pela internet pode desistir do contrato, sem justificativa, no prazo de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "3 dias."
+    },
+    {
+     "letra": "B",
+     "texto": "15 dias."
+    },
+    {
+     "letra": "C",
+     "texto": "30 dias."
+    },
+    {
+     "letra": "D",
+     "texto": "90 dias."
+    },
+    {
+     "letra": "E",
+     "texto": "7 dias."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O direito de arrependimento (art. 49 do CDC) vale para compras fora do estabelecimento comercial e dá 7 dias contados da assinatura ou do recebimento do produto.",
+   "aula": {
+    "titulo": "Estatutos: criança, idoso, consumidor",
+    "texto": "O **ECA** (Lei 8.069/1990) considera **criança** quem tem até **12 anos incompletos** e **adolescente** de 12 a 18 anos. O **Estatuto da Pessoa Idosa** (Lei 10.741/2003) protege quem tem **60 anos ou mais**. O **CDC** (Lei 8.078/1990) dá ao consumidor **7 dias** para se arrepender de compras feitas fora do estabelecimento (internet, telefone).",
+    "exemplos": [
+     "Criança: 11 anos.",
+     "Idoso: 60 anos.",
+     "Arrependimento: 7 dias."
+    ],
+    "macete": "Criança até **12**, idoso a partir de **60**, arrependimento **7 dias**.",
+    "atencao": "No CDC, o prazo conta da assinatura ou do recebimento do produto."
+   },
+   "dica": "O prazo é curto e conta da assinatura do contrato ou do recebimento do produto.",
+   "dicaBolso": "Arrependimento: **7 dias**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Estatuto da Pessoa Idosa (Lei nº 10.741/2003), é considerada pessoa idosa aquela com idade igual ou superior a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "50 anos."
+    },
+    {
+     "letra": "B",
+     "texto": "60 anos."
+    },
+    {
+     "letra": "C",
+     "texto": "55 anos."
+    },
+    {
+     "letra": "D",
+     "texto": "65 anos."
+    },
+    {
+     "letra": "E",
+     "texto": "70 anos."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 1º do Estatuto fixa em 60 anos o início da condição de pessoa idosa, para fins dos direitos nele previstos.",
+   "aula": {
+    "titulo": "Estatutos: criança, idoso, consumidor",
+    "texto": "O **ECA** (Lei 8.069/1990) considera **criança** quem tem até **12 anos incompletos** e **adolescente** de 12 a 18 anos. O **Estatuto da Pessoa Idosa** (Lei 10.741/2003) protege quem tem **60 anos ou mais**. O **CDC** (Lei 8.078/1990) dá ao consumidor **7 dias** para se arrepender de compras feitas fora do estabelecimento (internet, telefone).",
+    "exemplos": [
+     "Criança: 11 anos.",
+     "Idoso: 60 anos.",
+     "Arrependimento: 7 dias."
+    ],
+    "macete": "Criança até **12**, idoso a partir de **60**, arrependimento **7 dias**.",
+    "atencao": "No CDC, o prazo conta da assinatura ou do recebimento do produto."
+   },
+   "dica": "Pense na idade fixada no art. 1º do Estatuto, a partir da qual a pessoa tem os direitos da lei.",
+   "dicaBolso": "Idoso: **60+**.",
+   "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Constituição da República Federativa do Brasil de 1988 (arts. 1º, 3º, 5º, 6º, 14 e 37); Lei nº 8.069/1990 (ECA); Lei nº 8.078/1990 (CDC); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei nº 12.527/2011 (LAI); STF, Súmula Vinculante nº 13.",
+   "dificuldade": 1
+  }
+ ]
+}

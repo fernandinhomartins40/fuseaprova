@@ -1,0 +1,1241 @@
+{
+ "assunto": "fiscal-legislacao-tributaria",
+ "nome": "Legislação tributária: CTN, LC 116, LC 123 e crimes contra a ordem tributária",
+ "cargos": [
+  "108"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Segundo a Constituição Federal, as taxas não poderão ter base de cálculo própria de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "contribuições de melhoria."
+    },
+    {
+     "letra": "B",
+     "texto": "empréstimos compulsórios."
+    },
+    {
+     "letra": "C",
+     "texto": "impostos."
+    },
+    {
+     "letra": "D",
+     "texto": "contribuições sociais."
+    },
+    {
+     "letra": "E",
+     "texto": "tarifas públicas."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 145, §2º, veda que taxas tenham base de cálculo própria de impostos, para evitar que um imposto seja cobrado com o nome de taxa. A jurisprudência admite, porém, usar um ou mais elementos da base de impostos, desde que não haja identidade integral.",
+   "aula": {
+    "titulo": "Taxas e base de cálculo",
+    "texto": "As **taxas** (**art. 145, II**) são cobradas pelo **exercício do poder de polícia** ou pela **utilização de serviço público específico e divisível**. Pelo **§2º**, **não podem ter base de cálculo própria de impostos**. Isso protege o contribuinte da bitributação disfarçada.",
+    "exemplos": [
+     "Taxa de licença calculada pelo valor do imóvel: sinal de alerta.",
+     "Taxa de coleta de lixo calculada pela área do imóvel: admitida."
+    ],
+    "macete": "Taxa não usa a base inteira de imposto.",
+    "atencao": "O STF admite elementos da base de imposto, sem identidade integral."
+   },
+   "dica": "Compare o que pode ser base de taxa e de imposto.",
+   "dicaBolso": "Taxa não tem base própria de imposto.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 145, II e §2º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Compete aos Municípios instituir impostos sobre:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "propriedade predial e territorial urbana, transmissão inter vivos de imóveis e serviços de qualquer natureza."
+    },
+    {
+     "letra": "B",
+     "texto": "propriedade de veículos automotores, transmissão causa mortis e circulação de mercadorias, no âmbito municipal."
+    },
+    {
+     "letra": "C",
+     "texto": "renda, propriedade territorial rural e operações de crédito, câmbio e seguro, de forma concorrente."
+    },
+    {
+     "letra": "D",
+     "texto": "importação, exportação e produtos industrializados, nos limites do território do município."
+    },
+    {
+     "letra": "E",
+     "texto": "grandes fortunas, heranças e doações, quando realizadas por pessoas residentes no município."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 156 atribui aos Municípios o IPTU, o ITBI (inter vivos) e o ISS. IPVA e ITCMD são dos Estados, e renda, ITR, IOF e impostos de comércio exterior são da União.",
+   "aula": {
+    "titulo": "Impostos municipais",
+    "texto": "Os impostos dos Municípios (**art. 156**) são: **IPTU** (propriedade predial e territorial urbana), **ITBI** (transmissão **inter vivos** de bens imóveis e direitos reais, exceto os de garantia) e **ISS** (serviços de qualquer natureza, definidos em lei complementar). Os Municípios também podem instituir **taxas**, **contribuição de melhoria** e a **COSIP**.",
+    "exemplos": [
+     "IPTU incide sobre imóvel urbano.",
+     "ISS incide sobre serviços da lista da LC 116."
+    ],
+    "macete": "IPTU, ITBI e ISS.",
+    "atencao": "ITCMD e IPVA são estaduais; ITR é federal."
+   },
+   "dica": "Elimine os impostos de Estados e da União.",
+   "dicaBolso": "Municípios: IPTU, ITBI e ISS.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 156.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O ITBI incide sobre a transmissão onerosa de direitos reais sobre imóveis, exceto os de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fruição, como o usufruto sobre o imóvel."
+    },
+    {
+     "letra": "B",
+     "texto": "servidão, como o direito de passagem em terreno alheio."
+    },
+    {
+     "letra": "C",
+     "texto": "superfície, como o direito de construir em solo de outrem."
+    },
+    {
+     "letra": "D",
+     "texto": "uso, como o direito de utilizar o imóvel de terceiro."
+    },
+    {
+     "letra": "E",
+     "texto": "garantia, como a hipoteca."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 156, II, da Constituição exclui da incidência do ITBI os direitos reais de garantia, como hipoteca, penhor e anticrese. Os demais direitos reais sobre imóveis entram no fato gerador.",
+   "aula": {
+    "titulo": "Alcance do ITBI",
+    "texto": "O **ITBI** (**art. 156, II**) incide sobre a **transmissão inter vivos, a qualquer título, por ato oneroso**, de **bens imóveis** (por natureza ou acessão física) e **direitos reais sobre imóveis, exceto os de garantia**, e sobre a **cessão de direitos à aquisição**. Compete ao **Município da situação do bem** (**§2º, II**).",
+    "exemplos": [
+     "Compra e venda de lote: incide.",
+     "Constituição de hipoteca: não incide."
+    ],
+    "macete": "ITBI: transmissão onerosa; garantia fica de fora.",
+    "atencao": "Herança e doação são do ITCMD estadual."
+   },
+   "dica": "Pense no direito real que apenas garante uma dívida.",
+   "dicaBolso": "ITBI: exceto direitos reais de garantia.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 156, II.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O ITBI não incide sobre a transmissão de imóvel incorporado ao patrimônio de pessoa jurídica em realização de capital, salvo se a atividade preponderante do adquirente for:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a prestação de serviços de consultoria empresarial em geral."
+    },
+    {
+     "letra": "B",
+     "texto": "a compra e venda, a locação de imóveis ou o arrendamento mercantil."
+    },
+    {
+     "letra": "C",
+     "texto": "a produção agropecuária em regime de economia familiar rural."
+    },
+    {
+     "letra": "D",
+     "texto": "a atividade educacional sem fins lucrativos, de caráter filantrópico."
+    },
+    {
+     "letra": "E",
+     "texto": "a fabricação de produtos industrializados para venda no varejo."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 156, §2º, I, afasta o ITBI na integralização de capital e nas operações societárias, salvo se a atividade preponderante do adquirente for compra e venda, locação ou arrendamento mercantil de imóveis.",
+   "aula": {
+    "titulo": "Não incidência do ITBI",
+    "texto": "O **ITBI não incide** na **integralização de capital** de pessoa jurídica nem na **fusão, incorporação, cisão ou extinção** (**art. 156, §2º, I**). A **exceção**: se a **atividade preponderante** do adquirente for **compra e venda**, **locação de imóveis** ou **arrendamento mercantil**, o imposto **incide**.",
+    "exemplos": [
+     "Sócio integraliza imóvel em indústria: sem ITBI.",
+     "Imobiliária recebe imóvel em integralização: com ITBI."
+    ],
+    "macete": "Imunidade condicionada: imobiliária perde.",
+    "atencao": "A imunidade é condicionada à atividade preponderante."
+   },
+   "dica": "Pense na atividade que faz do imóvel um negócio habitual.",
+   "dicaBolso": "ITBI: exceto imobiliárias (compra, venda, locação).",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 156, §2º, I.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código Tributário Nacional, o fato gerador do IPTU é a propriedade, o domínio útil ou a posse de bem imóvel por natureza ou por acessão física, localizado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "na zona rural, com destinação residencial exclusiva."
+    },
+    {
+     "letra": "B",
+     "texto": "em qualquer zona, independentemente do uso do imóvel."
+    },
+    {
+     "letra": "C",
+     "texto": "somente em área de loteamento já aprovado pela prefeitura."
+    },
+    {
+     "letra": "D",
+     "texto": "na zona urbana do Município."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas em área de preservação ambiental definida em lei."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 32 do CTN define o fato gerador do IPTU como a propriedade, o domínio útil ou a posse de imóvel por natureza ou acessão física na zona urbana do Município. A zona urbana é definida em lei municipal.",
+   "aula": {
+    "titulo": "Fato gerador do IPTU",
+    "texto": "O **IPTU** (**CTN, art. 32**) tem como fato gerador a **propriedade, o domínio útil ou a posse** de **bem imóvel por natureza ou acessão física** localizado na **zona urbana**, definida por **lei municipal**. A **base de cálculo** é o **valor venal** (**art. 33**).",
+    "exemplos": [
+     "Posse com ânimo de dono em lote urbano: incide.",
+     "Imóvel rural fora da zona urbana: ITR, e não IPTU."
+    ],
+    "macete": "IPTU: urbano; ITR: rural.",
+    "atencao": "O contribuinte pode ser proprietário, titular do domínio útil ou possuidor."
+   },
+   "dica": "Pense na localização do imóvel.",
+   "dicaBolso": "IPTU: imóvel urbano; base é o valor venal.",
+   "fonte": "Autoral (Fuse Aprova). Base: Código Tributário Nacional (Lei 5.172/1966), arts. 32 e 33.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Sem prejuízo da progressividade no tempo, o IPTU pode ser progressivo em razão do valor do imóvel e ter alíquotas diferentes de acordo com:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a renda e a profissão do proprietário."
+    },
+    {
+     "letra": "B",
+     "texto": "a idade e o estado civil do contribuinte."
+    },
+    {
+     "letra": "C",
+     "texto": "o município de residência do proprietário."
+    },
+    {
+     "letra": "D",
+     "texto": "o número de dependentes do possuidor."
+    },
+    {
+     "letra": "E",
+     "texto": "a localização e o uso do imóvel."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 156, §1º, prevê a progressividade em razão do valor do imóvel e alíquotas diferentes conforme a localização e o uso. A progressividade no tempo, extrafiscal, vem do art. 182, §4º.",
+   "aula": {
+    "titulo": "Progressividade do IPTU",
+    "texto": "O **art. 156, §1º** admite **IPTU progressivo** em razão do **valor do imóvel** e alíquotas **diferentes conforme localização e uso**. Já a **progressividade no tempo** (**art. 182, §4º, II**) é sanção a quem não aproveita o **solo urbano** conforme o **plano diretor**.",
+    "exemplos": [
+     "Alíquota maior para imóvel de maior valor venal.",
+     "Alíquota diferente para imóvel comercial e residencial."
+    ],
+    "macete": "IPTU: valor, localização e uso.",
+    "atencao": "Condições pessoais do contribuinte não definem alíquota."
+   },
+   "dica": "Os critérios dizem respeito ao imóvel, e não ao dono.",
+   "dicaBolso": "IPTU: valor, localização e uso.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 156, §1º; art. 182, §4º, II.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Constituição Federal permite que os Municípios instituam contribuição para o custeio do serviço de iluminação pública, cuja cobrança pode ser feita:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "na fatura de água e esgoto, e apenas nela."
+    },
+    {
+     "letra": "B",
+     "texto": "no carnê do IPTU, e apenas nele."
+    },
+    {
+     "letra": "C",
+     "texto": "mediante taxa de iluminação específica e divisível."
+    },
+    {
+     "letra": "D",
+     "texto": "na fatura de consumo de energia elétrica."
+    },
+    {
+     "letra": "E",
+     "texto": "pelo Estado, em nome do município, por meio do ICMS."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 149-A autoriza a COSIP e, em seu parágrafo único, a cobrança na fatura de consumo de energia elétrica. O STF, na Súmula Vinculante 41, veda a remuneração do serviço por taxa.",
+   "aula": {
+    "titulo": "COSIP",
+    "texto": "A **Contribuição para o Custeio do Serviço de Iluminação Pública** (**CF, art. 149-A**, EC 39/2002) é **instituída por lei municipal** e pode ser **cobrada na fatura de energia elétrica** (**parágrafo único**). O serviço de iluminação pública **não pode ser remunerado por taxa**, porque **não é específico nem divisível** (**SV 41 do STF**).",
+    "exemplos": [
+     "Valor da COSIP aparece na conta de luz.",
+     "Taxa de iluminação foi declarada inconstitucional."
+    ],
+    "macete": "Iluminação: contribuição, e não taxa.",
+    "atencao": "Municípios e o Distrito Federal são os competentes para a COSIP."
+   },
+   "dica": "Pense no documento de cobrança que chega todo mês na casa do consumidor.",
+   "dicaBolso": "COSIP: na conta de luz.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 149-A; Súmula Vinculante 41 do STF.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a jurisprudência vinculante do STF (Súmula Vinculante 19), a taxa cobrada exclusivamente em razão dos serviços públicos de coleta, remoção e tratamento ou destinação de lixo ou resíduos provenientes de imóveis é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "inconstitucional, pois o serviço de limpeza é geral e indivisível."
+    },
+    {
+     "letra": "B",
+     "texto": "constitucional, pois o serviço é específico e divisível."
+    },
+    {
+     "letra": "C",
+     "texto": "constitucional somente se calculada pelo valor venal do imóvel."
+    },
+    {
+     "letra": "D",
+     "texto": "inconstitucional, pois só pode ser cobrada por contribuição de melhoria."
+    },
+    {
+     "letra": "E",
+     "texto": "constitucional apenas se o serviço também incluir a limpeza das vias públicas."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A SV 19 considera constitucional a taxa de coleta domiciliar de lixo, por tratar de serviço específico e divisível. Pela jurisprudência do STF, a limpeza de logradouros públicos, serviço geral e indivisível, não pode ser custeada por taxa.",
+   "aula": {
+    "titulo": "Taxa de lixo e serviços divisíveis",
+    "texto": "A **taxa** exige serviço **específico e divisível** (**CF, art. 145, II**). **Coleta, remoção e tratamento de lixo domiciliar** cumprem o requisito (**SV 19**). Serviços **gerais**, como **limpeza de ruas e praças**, são **indivisíveis** e **não** podem ser custeados por taxa. A **base de cálculo** não pode ser o valor venal.",
+    "exemplos": [
+     "Taxa de lixo domiciliar: possível.",
+     "Taxa de limpeza de vias públicas: inconstitucional."
+    ],
+    "macete": "Divisível e específico: taxa. Geral: imposto.",
+    "atencao": "Base em valor venal repete a do IPTU."
+   },
+   "dica": "Quem usa o serviço pode ser identificado e medido?",
+   "dicaBolso": "Lixo domiciliar: taxa constitucional.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 145, II e §2º; Súmula Vinculante 19 do STF.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Segundo o CTN, a contribuição de melhoria, cobrada em razão de obra pública que valorize imóveis, tem como limites:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o total da despesa realizada e o acréscimo de valor de cada imóvel beneficiado."
+    },
+    {
+     "letra": "B",
+     "texto": "o valor venal total dos imóveis do município e a receita corrente líquida do ente."
+    },
+    {
+     "letra": "C",
+     "texto": "o custo estimado da obra e a renda mensal de cada contribuinte afetado."
+    },
+    {
+     "letra": "D",
+     "texto": "o orçamento anual do órgão executor e a alíquota máxima do IPTU."
+    },
+    {
+     "letra": "E",
+     "texto": "a despesa orçada na lei do plano plurianual e o valor de mercado da obra."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 81 do CTN prevê que a contribuição tem como limite total a despesa realizada e como limite individual o acréscimo de valor que a obra resultar para cada imóvel beneficiado.",
+   "aula": {
+    "titulo": "Contribuição de melhoria",
+    "texto": "A **contribuição de melhoria** (**CF, art. 145, III**; **CTN, art. 81**) é cobrada de quem tem **imóvel valorizado por obra pública**. Tem **dois limites**: o **total** é a **despesa realizada** na obra, e o **individual** é o **acréscimo de valor** que a obra trouxe a cada imóvel.",
+    "exemplos": [
+     "Asfalto valoriza lotes vizinhos.",
+     "O proprietário paga até o valor da valorização."
+    ],
+    "macete": "Melhoria: limite total e limite individual.",
+    "atencao": "Sem valorização do imóvel, não há contribuição."
+   },
+   "dica": "Dois limites: um da obra e outro do imóvel.",
+   "dicaBolso": "Contribuição de melhoria: despesa e valorização.",
+   "fonte": "Autoral (Fuse Aprova). Base: Código Tributário Nacional (Lei 5.172/1966), art. 81; CF, art. 145, III.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Não constitui característica do tributo, segundo o art. 3º do Código Tributário Nacional:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ser prestação pecuniária compulsória."
+    },
+    {
+     "letra": "B",
+     "texto": "ser instituído em lei, e não por ato infralegal."
+    },
+    {
+     "letra": "C",
+     "texto": "ser sanção de ato ilícito."
+    },
+    {
+     "letra": "D",
+     "texto": "ser cobrado por atividade administrativa plenamente vinculada."
+    },
+    {
+     "letra": "E",
+     "texto": "ser prestação em moeda ou valor nela exprimível."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 3º define tributo como prestação pecuniária compulsória, em moeda ou valor nela exprimível, que não constitua sanção de ato ilícito, instituída em lei e cobrada por atividade administrativa plenamente vinculada. Logo, sanção de ato ilícito não é tributo.",
+   "aula": {
+    "titulo": "Conceito de tributo",
+    "texto": "**Tributo** (**CTN, art. 3º**) é **prestação pecuniária compulsória**, em **moeda** ou valor nela exprimível, que **não constitua sanção de ato ilícito**, **instituída em lei** e **cobrada mediante atividade administrativa plenamente vinculada**. **Multa** é sanção, e não tributo.",
+    "exemplos": [
+     "IPTU é tributo.",
+     "Multa de trânsito não é tributo."
+    ],
+    "macete": "Tributo não é punição.",
+    "atencao": "A natureza do tributo depende do fato gerador (art. 4º), e não do nome."
+   },
+   "dica": "Compare cada opção com o conceito de tributo do art. 3º do CTN.",
+   "dicaBolso": "Tributo: compulsório, em lei, não sanção.",
+   "fonte": "Autoral (Fuse Aprova). Base: Código Tributário Nacional (Lei 5.172/1966), art. 3º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A obrigação tributária acessória decorre da legislação tributária e tem por objeto:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "exclusivamente o pagamento do tributo devido e da penalidade pecuniária cabível."
+    },
+    {
+     "letra": "B",
+     "texto": "prestações positivas ou negativas, no interesse da arrecadação ou fiscalização."
+    },
+    {
+     "letra": "C",
+     "texto": "o recolhimento dos juros e da multa moratória, sem outra obrigação."
+    },
+    {
+     "letra": "D",
+     "texto": "a transmissão do crédito tributário ao sucessor do contribuinte."
+    },
+    {
+     "letra": "E",
+     "texto": "o parcelamento do débito em prestações mensais e consecutivas."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 113, §2º, do CTN define a obrigação acessória como as prestações, positivas ou negativas, previstas na legislação no interesse da arrecadação ou da fiscalização dos tributos. O pagamento é objeto da obrigação principal.",
+   "aula": {
+    "titulo": "Obrigação principal e acessória",
+    "texto": "A **principal** (**art. 113, §1º**) tem por objeto o **pagamento de tributo ou penalidade pecuniária**. A **acessória** (**§2º**) impõe **fazer ou não fazer** em favor da **arrecadação ou fiscalização** (emitir nota, entregar declaração). Descumprida, **converte-se em principal quanto à penalidade pecuniária** (**§3º**).",
+    "exemplos": [
+     "Emitir nota fiscal: acessória.",
+     "Pagar o ISS: principal."
+    ],
+    "macete": "Principal: pagar. Acessória: fazer.",
+    "atencao": "A multa por descumprimento da acessória vira obrigação principal."
+   },
+   "dica": "A obrigação acessória não envolve diretamente o pagamento do tributo.",
+   "dicaBolso": "Acessória: prestação positiva ou negativa.",
+   "fonte": "Autoral (Fuse Aprova). Base: Código Tributário Nacional (Lei 5.172/1966), art. 113, §§1º a 3º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo o CTN, o lançamento, que constitui o crédito tributário, é atividade administrativa:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "discricionária, conforme a conveniência e a oportunidade do fiscal."
+    },
+    {
+     "letra": "B",
+     "texto": "facultativa, sujeita ao juízo de oportunidade do agente da fiscalização."
+    },
+    {
+     "letra": "C",
+     "texto": "exclusiva do contribuinte, que declara e paga sozinho, sem controle."
+    },
+    {
+     "letra": "D",
+     "texto": "delegável a particulares, mediante contrato de prestação de serviços."
+    },
+    {
+     "letra": "E",
+     "texto": "vinculada e obrigatória, sob pena de responsabilidade funcional."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 142 define o lançamento como procedimento administrativo privativo da autoridade, vinculado e obrigatório, sob pena de responsabilidade funcional. Ele verifica o fato gerador, determina a matéria tributável, calcula o tributo, identifica o sujeito passivo e propõe a penalidade.",
+   "aula": {
+    "titulo": "Lançamento tributário",
+    "texto": "O **lançamento** (**CTN, art. 142**) é o procedimento **privativo da autoridade administrativa** que **constitui o crédito tributário**. É **atividade vinculada e obrigatória**, **sob pena de responsabilidade funcional**. Modalidades: **de ofício**, **por declaração** e **por homologação**.",
+    "exemplos": [
+     "Fiscal verifica a omissão e lança o ISS de ofício.",
+     "Carnê de IPTU é exemplo de lançamento de ofício."
+    ],
+    "macete": "Lançar é dever, e não escolha.",
+    "atencao": "No lançamento por homologação, o contribuinte antecipa o pagamento."
+   },
+   "dica": "Pense em ato que não admite escolha do agente.",
+   "dicaBolso": "Lançamento: vinculado e obrigatório.",
+   "fonte": "Autoral (Fuse Aprova). Base: Código Tributário Nacional (Lei 5.172/1966), art. 142.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No lançamento por homologação, se a lei não fixar outro prazo, a homologação tácita ocorre em cinco anos, contados:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "do fato gerador, salvo comprovada fraude, dolo ou simulação."
+    },
+    {
+     "letra": "B",
+     "texto": "da notificação do contribuinte, sem qualquer exceção prevista em lei."
+    },
+    {
+     "letra": "C",
+     "texto": "do início do exercício seguinte ao do fato gerador do tributo."
+    },
+    {
+     "letra": "D",
+     "texto": "da data do vencimento do tributo, em todos os casos possíveis."
+    },
+    {
+     "letra": "E",
+     "texto": "da data da inscrição do crédito na dívida ativa do município."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 150, §4º, fixa cinco anos a contar da ocorrência do fato gerador para a homologação tácita, que extingue o crédito, salvo se comprovada fraude, dolo ou simulação.",
+   "aula": {
+    "titulo": "Lançamento por homologação",
+    "texto": "No **lançamento por homologação** (**art. 150**), o contribuinte **apura e paga antecipadamente**, e o fisco **confere depois**. Se não houver manifestação em **5 anos do fato gerador**, ocorre a **homologação tácita** (**§4º**), salvo **dolo, fraude ou simulação**. O ISS de grande parte dos prestadores segue esse modelo.",
+    "exemplos": [
+     "ISS recolhido pelo prestador sem exame prévio.",
+     "Cinco anos sem manifestação do fisco: homologação tácita."
+    ],
+    "macete": "Homologação: 5 anos do fato gerador.",
+    "atencao": "Dolo, fraude ou simulação afastam a homologação tácita."
+   },
+   "dica": "O prazo conta de um evento que ocorre antes do pagamento.",
+   "dicaBolso": "Homologação tácita: 5 anos do fato gerador.",
+   "fonte": "Autoral (Fuse Aprova). Base: Código Tributário Nacional (Lei 5.172/1966), art. 150, §4º.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Suspende a exigibilidade do crédito tributário, nos termos do CTN:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a remissão total do crédito tributário."
+    },
+    {
+     "letra": "B",
+     "texto": "a compensação efetivada."
+    },
+    {
+     "letra": "C",
+     "texto": "o depósito do montante integral."
+    },
+    {
+     "letra": "D",
+     "texto": "a prescrição intercorrente."
+    },
+    {
+     "letra": "E",
+     "texto": "a decadência consumada."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O depósito do montante integral é causa de suspensão (art. 151, II). Remissão, compensação, prescrição e decadência são modalidades de extinção (art. 156).",
+   "aula": {
+    "titulo": "Suspensão da exigibilidade",
+    "texto": "O **art. 151** lista as causas de **suspensão**: **moratória**, **depósito do montante integral**, **reclamações e recursos administrativos**, **liminar em mandado de segurança**, **liminar ou tutela em outras ações** e **parcelamento**. A suspensão **não extingue** o crédito e **não dispensa** as obrigações acessórias.",
+    "exemplos": [
+     "Depósito judicial do valor integral suspende a cobrança.",
+     "Recurso administrativo também."
+    ],
+    "macete": "MODERPA: Moratória, Depósito, Reclamações, Parcelamento, Liminares.",
+    "atencao": "Suspender não é extinguir: o crédito continua existindo."
+   },
+   "dica": "Separe o que pausa a cobrança do que encerra o crédito.",
+   "dicaBolso": "Suspensão: depósito integral e outras hipóteses do art. 151.",
+   "fonte": "Autoral (Fuse Aprova). Base: Código Tributário Nacional (Lei 5.172/1966), art. 151.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Excluem o crédito tributário, nos termos do CTN:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a remissão e a transação."
+    },
+    {
+     "letra": "B",
+     "texto": "a moratória e o parcelamento."
+    },
+    {
+     "letra": "C",
+     "texto": "a compensação e a dação em pagamento."
+    },
+    {
+     "letra": "D",
+     "texto": "a isenção e a anistia."
+    },
+    {
+     "letra": "E",
+     "texto": "a prescrição e a decadência."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 175 prevê duas causas de exclusão: isenção e anistia. As demais alternativas são hipóteses de extinção ou de suspensão. A exclusão não dispensa o cumprimento das obrigações acessórias.",
+   "aula": {
+    "titulo": "Exclusão do crédito",
+    "texto": "Excluem o crédito (**art. 175**): **isenção** (afasta o tributo, decorre de lei) e **anistia** (afasta a penalidade de infração anterior à lei). **Não dispensam** as **obrigações acessórias** (**parágrafo único**). Elas atuam **antes do lançamento**.",
+    "exemplos": [
+     "Isenção de IPTU a certos imóveis, por lei.",
+     "Anistia de multas anteriores a uma data."
+    ],
+    "macete": "Exclusão: isenção e anistia.",
+    "atencao": "Isento continua obrigado a emitir nota e entregar declarações."
+   },
+   "dica": "São apenas duas hipóteses, que atuam sobre o crédito antes de constituído.",
+   "dicaBolso": "Exclusão: isenção e anistia.",
+   "fonte": "Autoral (Fuse Aprova). Base: Código Tributário Nacional (Lei 5.172/1966), art. 175.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O direito de a Fazenda Pública constituir o crédito tributário extingue-se em cinco anos, contados, como regra, do primeiro dia:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "do exercício em que ocorreu o fato gerador do tributo devido pelo contribuinte."
+    },
+    {
+     "letra": "B",
+     "texto": "do mês seguinte à inscrição do crédito na dívida ativa."
+    },
+    {
+     "letra": "C",
+     "texto": "do ano seguinte à citação do devedor na execução fiscal."
+    },
+    {
+     "letra": "D",
+     "texto": "do exercício seguinte àquele em que o lançamento poderia ser efetuado."
+    },
+    {
+     "letra": "E",
+     "texto": "do dia em que o contribuinte foi notificado do lançamento."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 173, I, do CTN fixa o início da contagem da decadência no primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado. Decadência atinge o direito de lançar, e a prescrição, o de cobrar.",
+   "aula": {
+    "titulo": "Decadência tributária",
+    "texto": "**Decadência** (**art. 173**) é a perda do **direito de lançar** o tributo: **5 anos** contados do **1º dia do exercício seguinte** àquele em que o lançamento poderia ter sido feito (**inciso I**), ou da **decisão definitiva que anule o lançamento por vício formal** (**inciso II**). **Prescrição** é a perda do **direito de cobrar**.",
+    "exemplos": [
+     "Fato gerador em 2020: contagem começa em 1º/1/2021.",
+     "Sem lançamento em cinco anos, o crédito decai."
+    ],
+    "macete": "Decadência: lançar. Prescrição: cobrar.",
+    "atencao": "Lançamento por homologação segue o art. 150, §4º."
+   },
+   "dica": "Compare o marco inicial de cada opção com o texto do art. 173, I.",
+   "dicaBolso": "Decadência: 5 anos do 1º dia do exercício seguinte.",
+   "fonte": "Autoral (Fuse Aprova). Base: Código Tributário Nacional (Lei 5.172/1966), art. 173.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A ação para a cobrança do crédito tributário prescreve em cinco anos, contados da data de sua:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "inscrição em dívida ativa."
+    },
+    {
+     "letra": "B",
+     "texto": "constituição definitiva."
+    },
+    {
+     "letra": "C",
+     "texto": "citação em execução fiscal."
+    },
+    {
+     "letra": "D",
+     "texto": "ocorrência do fato gerador."
+    },
+    {
+     "letra": "E",
+     "texto": "propositura da execução fiscal."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 174 fixa o prazo de cinco anos para a cobrança, a partir da constituição definitiva do crédito. A prescrição extingue o crédito (art. 156, V), e a decadência o direito de lançar.",
+   "aula": {
+    "titulo": "Prescrição tributária",
+    "texto": "A **prescrição** (**art. 174**) atinge a **ação de cobrança**: **5 anos** da **constituição definitiva** do crédito. É **interrompida** pelo **despacho do juiz que ordena a citação em execução fiscal**, pelo **protesto judicial**, por **ato judicial que constitua em mora** ou por **ato inequívoco de reconhecimento do débito** (**parágrafo único**).",
+    "exemplos": [
+     "Crédito constituído em 2020 pode ser cobrado até 2025.",
+     "Despacho de citação interrompe a prescrição."
+    ],
+    "macete": "Prescrição: cobrar, 5 anos da constituição definitiva.",
+    "atencao": "Decadência e prescrição têm marcos diferentes."
+   },
+   "dica": "Distinga o prazo para lançar (decadência) do prazo para cobrar (prescrição).",
+   "dicaBolso": "Prescrição: 5 anos da constituição definitiva.",
+   "fonte": "Autoral (Fuse Aprova). Base: Código Tributário Nacional (Lei 5.172/1966), art. 174.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o CTN, a responsabilidade por infrações é excluída pela denúncia espontânea, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora, desde que feita:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "até dez dias depois do início da fiscalização, no estabelecimento do contribuinte autuado."
+    },
+    {
+     "letra": "B",
+     "texto": "somente depois da lavratura do auto de infração correspondente à irregularidade apurada."
+    },
+    {
+     "letra": "C",
+     "texto": "antes do início de qualquer procedimento ou medida de fiscalização relacionados com a infração."
+    },
+    {
+     "letra": "D",
+     "texto": "após a notificação do lançamento, durante o prazo para apresentação de defesa administrativa escrita."
+    },
+    {
+     "letra": "E",
+     "texto": "em qualquer tempo, desde que antes da inscrição do crédito em dívida ativa municipal."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 138 exclui a responsabilidade por infração quando a denúncia espontânea é feita antes do início de qualquer procedimento ou medida de fiscalização relacionados com a infração, e há pagamento do tributo e dos juros, se for o caso.",
+   "aula": {
+    "titulo": "Denúncia espontânea",
+    "texto": "A **denúncia espontânea** (**art. 138**) **exclui a responsabilidade por infrações** quando o contribuinte confessa a falta e paga **o tributo e os juros de mora** (se for o caso) **antes de qualquer procedimento administrativo ou medida de fiscalização** ligados à infração.",
+    "exemplos": [
+     "Contribuinte percebe erro, confessa e paga antes de qualquer visita do fiscal.",
+     "Depois do auto de infração, já não é espontânea."
+    ],
+    "macete": "Espontânea: antes da fiscalização.",
+    "atencao": "Depois do início da fiscalização, o benefício se perde."
+   },
+   "dica": "O que torna a denúncia espontânea é o momento.",
+   "dicaBolso": "Denúncia espontânea: antes de qualquer fiscalização.",
+   "fonte": "Autoral (Fuse Aprova). Base: Código Tributário Nacional (Lei 5.172/1966), art. 138.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Pela Lei Complementar 116/2003, como regra, o serviço considera-se prestado e o ISS devido:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "no local do domicílio do tomador, em todos os casos."
+    },
+    {
+     "letra": "B",
+     "texto": "no local da sede da empresa que contratou o serviço."
+    },
+    {
+     "letra": "C",
+     "texto": "no município onde o contrato foi assinado pelas partes."
+    },
+    {
+     "letra": "D",
+     "texto": "no local em que o pagamento do serviço foi efetuado."
+    },
+    {
+     "letra": "E",
+     "texto": "no local do estabelecimento prestador."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 3º fixa como regra o local do estabelecimento prestador (ou, na falta, o do domicílio do prestador). As exceções, listadas em incisos, deslocam a incidência para outros locais, como o do tomador ou o da obra.",
+   "aula": {
+    "titulo": "Local da prestação do ISS",
+    "texto": "O **art. 3º da LC 116** estabelece: **regra geral**, ISS devido no **estabelecimento do prestador** (ou no domicílio, se não houver estabelecimento). **Exceções** em incisos: p. ex., **local da obra** (construção civil), **local do tomador** (diversos serviços após a LC 157/2016) e **local do bem**.",
+    "exemplos": [
+     "Prestador sediado em Palmital e serviço comum: ISS de Palmital.",
+     "Obra em outro município: ISS do local da obra."
+    ],
+    "macete": "Regra: estabelecimento do prestador.",
+    "atencao": "O local do contrato ou do pagamento não define o ISS."
+   },
+   "dica": "Lembre da regra geral antes das exceções.",
+   "dicaBolso": "ISS: regra do estabelecimento prestador.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei Complementar 116/2003, art. 3º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na construção civil, o ISS é devido, nos termos da Lei Complementar 116/2003, no local:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "da execução da obra."
+    },
+    {
+     "letra": "B",
+     "texto": "do estabelecimento prestador, sem qualquer exceção."
+    },
+    {
+     "letra": "C",
+     "texto": "do domicílio do tomador, quando for pessoa física."
+    },
+    {
+     "letra": "D",
+     "texto": "da sede da empreiteira, ainda que a obra seja em outra cidade."
+    },
+    {
+     "letra": "E",
+     "texto": "do fornecedor dos materiais de construção utilizados."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 3º, III, da LC 116 define que, na construção civil e serviços correlatos, o imposto é devido no local da execução da obra.",
+   "aula": {
+    "titulo": "ISS e obra",
+    "texto": "Na **construção civil** e serviços correlatos (subitens como 7.02 e 7.05), o ISS é devido no **local da obra** (**art. 3º, III**). O **art. 7º, §2º, I**, permite **deduzir da base de cálculo** os **materiais fornecidos pelo prestador** nos itens **7.02 e 7.05**.",
+    "exemplos": [
+     "Construtora de outra cidade faz obra em Palmital: ISS de Palmital.",
+     "Material fornecido pelo prestador pode ser abatido."
+    ],
+    "macete": "Obra: ISS do local da execução.",
+    "atencao": "O abatimento dos materiais é uma exceção, restrita a subitens."
+   },
+   "dica": "O ISS acompanha a obra.",
+   "dicaBolso": "Construção civil: ISS no local da obra.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei Complementar 116/2003, arts. 3º, III e 7º, §2º, I.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Lei Complementar 116/2003 fixa a alíquota máxima do ISS em 5% e a alíquota mínima em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2%."
+    },
+    {
+     "letra": "B",
+     "texto": "1%."
+    },
+    {
+     "letra": "C",
+     "texto": "3%."
+    },
+    {
+     "letra": "D",
+     "texto": "0,5%."
+    },
+    {
+     "letra": "E",
+     "texto": "4%."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 8º, II, fixa o teto de 5% para os demais serviços e o art. 8º-A fixa o piso de 2%. O piso impede a guerra fiscal entre municípios.",
+   "aula": {
+    "titulo": "Alíquotas do ISS",
+    "texto": "O **ISS** tem **alíquota máxima de 5%** (**art. 8º, II**) e **mínima de 2%** (**art. 8º-A**). A lei municipal **não pode conceder isenção, incentivo ou redução** que resulte em **carga menor que 2%**, salvo exceções (**subitens 7.02, 7.05 e 16.01**). O piso evita a **guerra fiscal**.",
+    "exemplos": [
+     "Município fixa 3%: dentro da faixa.",
+     "Município fixa 1%: abaixo do piso."
+    ],
+    "macete": "ISS: de 2% a 5%.",
+    "atencao": "O limite de 2% não se aplica a alguns subitens (7.02, 7.05 e 16.01)."
+   },
+   "dica": "A faixa vai de um piso baixo a um teto de cinco por cento.",
+   "dicaBolso": "ISS: piso de 2% e teto de 5%.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei Complementar 116/2003, arts. 8º, II e 8º-A.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a LC 116/2003, a lei municipal que desrespeitar a alíquota mínima do ISS, em relação ao tomador localizado em outro município, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "válida, se aprovada pela Câmara por maioria absoluta dos vereadores."
+    },
+    {
+     "letra": "B",
+     "texto": "válida, e o ISS passa a ser devido ao Estado onde está o município."
+    },
+    {
+     "letra": "C",
+     "texto": "nula, e o prestador tem direito à restituição do que pagou."
+    },
+    {
+     "letra": "D",
+     "texto": "anulável apenas pelo Senado, sem efeito algum para o prestador."
+    },
+    {
+     "letra": "E",
+     "texto": "ineficaz, e o ISS deixa de ser devido por completo ao tomador."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 8º-A, §2º, declara nula a lei ou ato municipal que não respeite a alíquota mínima em relação ao tomador de município diverso. O §3º garante ao prestador a restituição do valor pago diante da aplicação da lei nula.",
+   "aula": {
+    "titulo": "Nulidade por alíquota abaixo do piso",
+    "texto": "Pelo **art. 8º-A, §§2º e 3º**, é **nula** a lei ou o ato do Município que **desrespeitar a alíquota mínima** em relação a **tomador ou intermediário localizado em outro município**. A nulidade dá ao **prestador direito à restituição** do valor pago, perante o município que descumpriu a regra.",
+    "exemplos": [
+     "Município A fixa 1% para atrair empresas: lei nula quanto a tomadores de fora.",
+     "Prestador pede restituição do que pagou."
+    ],
+    "macete": "Abaixo de 2%: nula, com restituição.",
+    "atencao": "A regra protege os municípios dos tomadores."
+   },
+   "dica": "A consequência é de invalidade, não de nova competência.",
+   "dicaBolso": "Alíquota abaixo do piso: nula e restituível.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei Complementar 116/2003, art. 8º-A, §§2º e 3º.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Entre os tributos abrangidos pelo recolhimento mensal unificado do Simples Nacional, previsto na LC 123/2006, está o:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "IPTU."
+    },
+    {
+     "letra": "B",
+     "texto": "ITBI."
+    },
+    {
+     "letra": "C",
+     "texto": "IPVA."
+    },
+    {
+     "letra": "D",
+     "texto": "ISS."
+    },
+    {
+     "letra": "E",
+     "texto": "ITCMD."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 13 da LC 123 inclui, entre os tributos recolhidos por documento único de arrecadação, o ISS, além de IRPJ, IPI, CSLL, Cofins, PIS/Pasep, contribuição previdenciária patronal e ICMS. IPTU, ITBI, IPVA e ITCMD ficam fora.",
+   "aula": {
+    "titulo": "Simples Nacional e ISS",
+    "texto": "O **Simples Nacional** (**LC 123/2006, art. 12**) é **regime único de arrecadação**. Pelo **art. 13**, o recolhimento mensal por **documento único** inclui **IRPJ, IPI, CSLL, Cofins, PIS/Pasep, CPP, ICMS e ISS**. Impostos como **IPTU** e **ITBI** **não** entram.",
+    "exemplos": [
+     "Microempresa de serviços paga o ISS dentro do DAS.",
+     "O IPTU do imóvel da empresa é pago à parte."
+    ],
+    "macete": "Simples: ISS dentro; IPTU e ITBI fora.",
+    "atencao": "A alíquota efetiva depende do anexo e da receita bruta."
+   },
+   "dica": "Releia o rol do art. 13 e separe os tributos da União, dos Estados e dos Municípios que ele reúne.",
+   "dicaBolso": "Simples inclui ISS e ICMS.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei Complementar 123/2006, arts. 12 e 13.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Quanto às atividades sujeitas ao ISS de contribuinte do Simples Nacional, a fiscalização é atribuição:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "exclusiva do Município, que afasta a atuação dos demais entes."
+    },
+    {
+     "letra": "B",
+     "texto": "também do Município, além da Receita Federal e do Estado."
+    },
+    {
+     "letra": "C",
+     "texto": "exclusiva da Receita Federal do Brasil, em todo o território."
+    },
+    {
+     "letra": "D",
+     "texto": "do Comitê Gestor, que a exerce diretamente sobre os contribuintes."
+    },
+    {
+     "letra": "E",
+     "texto": "do Ministério Público, por meio de inquérito civil específico."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 33 da LC 123 atribui a fiscalização à Receita Federal e às Secretarias de Fazenda estaduais e, quando se tratar de serviços da competência municipal, também ao respectivo Município.",
+   "aula": {
+    "titulo": "Fiscalização no Simples Nacional",
+    "texto": "O **art. 33 da LC 123** reparte a **fiscalização** do Simples: **RFB** e **Fazendas estaduais** e, em **serviços de competência municipal (ISS)**, **também o Município**. O **Comitê Gestor (CGSN)** edita normas e **integra União, Estados e Municípios**.",
+    "exemplos": [
+     "Fiscal municipal verifica o ISS de uma microempresa optante.",
+     "Cada ente atua conforme sua competência."
+    ],
+    "macete": "Simples: fiscalização compartilhada.",
+    "atencao": "O Município fiscaliza o ISS, e não os tributos federais do Simples."
+   },
+   "dica": "Pense em atuação conjunta entre os entes.",
+   "dicaBolso": "Simples: fiscalização também municipal, quanto ao ISS.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei Complementar 123/2006, art. 33 (memória); art. 2º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Pela Lei 8.137/1990, suprimir ou reduzir tributo, mediante conduta como omitir informação ou prestar declaração falsa às autoridades fazendárias, é crime punido com:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "detenção de seis meses a dois anos e multa."
+    },
+    {
+     "letra": "B",
+     "texto": "reclusão de três a oito anos e multa."
+    },
+    {
+     "letra": "C",
+     "texto": "multa, sem pena privativa de liberdade alguma."
+    },
+    {
+     "letra": "D",
+     "texto": "reclusão de um a quatro anos e multa."
+    },
+    {
+     "letra": "E",
+     "texto": "reclusão de dois a cinco anos e multa."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 1º da Lei 8.137 pune, com reclusão de dois a cinco anos e multa, quem suprime ou reduz tributo mediante as condutas descritas nos incisos, como omitir informação ou prestar declaração falsa ao fisco.",
+   "aula": {
+    "titulo": "Crimes do art. 1º",
+    "texto": "O **art. 1º** pune quem **suprime ou reduz tributo** mediante: **omitir informação ou declarar falsamente**, **fraudar a fiscalização**, **falsificar documento fiscal**, **elaborar ou usar documento falso** e **negar-se a fornecer nota fiscal**. A pena é **reclusão de 2 a 5 anos e multa**.",
+    "exemplos": [
+     "Declaração falsa para pagar menos ISS: art. 1º.",
+     "Falsificar nota fiscal: art. 1º."
+    ],
+    "macete": "Art. 1º: reclusão de 2 a 5 anos.",
+    "atencao": "O art. 2º traz crimes da mesma natureza com pena de detenção."
+   },
+   "dica": "A pena é de reclusão, com piso de dois anos.",
+   "dicaBolso": "Art. 1º: reclusão, 2 a 5 anos, e multa.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.137/1990, art. 1º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Pela Lei 8.137/1990, deixar de recolher, no prazo legal, valor de tributo descontado ou cobrado na qualidade de sujeito passivo de obrigação, é crime punido com:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "reclusão de dois a cinco anos e multa."
+    },
+    {
+     "letra": "B",
+     "texto": "reclusão de três a oito anos e multa."
+    },
+    {
+     "letra": "C",
+     "texto": "detenção de seis meses a dois anos e multa."
+    },
+    {
+     "letra": "D",
+     "texto": "multa, sem pena privativa de liberdade alguma."
+    },
+    {
+     "letra": "E",
+     "texto": "reclusão de um a quatro anos e multa."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 2º, II, trata de crime da mesma natureza dos do art. 1º, punido com detenção de seis meses a dois anos e multa. É a chamada apropriação indébita tributária, que exige que o tributo tenha sido descontado ou cobrado.",
+   "aula": {
+    "titulo": "Crimes do art. 2º",
+    "texto": "O **art. 2º** traz crimes **da mesma natureza** do art. 1º, mas com pena menor: **detenção de 6 meses a 2 anos e multa**. Exemplos: **declaração falsa**, **deixar de recolher tributo descontado ou cobrado** (**inciso II**), **receber percentagem** para obter vantagem e **aplicar incentivo fiscal** em desacordo.",
+    "exemplos": [
+     "Fonte retentora que não repassa o tributo retido.",
+     "Uso de programa que permite ao contribuinte registrar dado falso."
+    ],
+    "macete": "Art. 2º: detenção, 6 meses a 2 anos.",
+    "atencao": "No art. 2º, a pena é de detenção, e no art. 1º, de reclusão."
+   },
+   "dica": "Pense na espécie de pena prevista para os crimes do art. 2º.",
+   "dicaBolso": "Art. 2º: detenção, 6 meses a 2 anos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.137/1990, art. 2º, II.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O funcionário público que patrocina, direta ou indiretamente, interesse privado perante a administração fazendária, valendo-se da qualidade de funcionário, comete crime punido com:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "reclusão de três a oito anos e multa."
+    },
+    {
+     "letra": "B",
+     "texto": "detenção de seis meses a dois anos e multa."
+    },
+    {
+     "letra": "C",
+     "texto": "reclusão de dois a cinco anos e multa."
+    },
+    {
+     "letra": "D",
+     "texto": "multa e perda do cargo, sem pena privativa de liberdade."
+    },
+    {
+     "letra": "E",
+     "texto": "reclusão de um a quatro anos e multa."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 3º, III, da Lei 8.137 pune o patrocínio de interesse privado perante a administração fazendária com reclusão de um a quatro anos e multa. Os incisos I e II, mais graves, preveem reclusão de três a oito anos.",
+   "aula": {
+    "titulo": "Crimes funcionais (art. 3º)",
+    "texto": "O **art. 3º** trata dos **crimes funcionais contra a ordem tributária**: **extraviar ou inutilizar documento** que guarde, causando pagamento indevido (**inciso I**), **exigir, solicitar ou receber vantagem indevida** (**inciso II**), ambos com **reclusão de 3 a 8 anos**; e **patrocinar interesse privado** perante o fisco (**inciso III**), com **reclusão de 1 a 4 anos**.",
+    "exemplos": [
+     "Fiscal que cobra propina para deixar de lançar tributo: inciso II.",
+     "Servidor que defende interesse de empresa no fisco em que trabalha: inciso III."
+    ],
+    "macete": "Funcionais: I e II (3 a 8); III (1 a 4).",
+    "atencao": "Os crimes funcionais não excluem os do Código Penal."
+   },
+   "dica": "O patrocínio é o inciso com a menor pena.",
+   "dicaBolso": "Art. 3º, III: reclusão de 1 a 4 anos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.137/1990, art. 3º.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Os crimes dos arts. 1º, 2º e 4º a 7º da Lei 8.137/1990 têm a pena aumentada de um terço até a metade quando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o valor do tributo suprimido for inferior ao mínimo para a execução fiscal."
+    },
+    {
+     "letra": "B",
+     "texto": "forem praticados por servidor público no exercício de suas funções."
+    },
+    {
+     "letra": "C",
+     "texto": "o agente for primário e de bons antecedentes, sem outros processos."
+    },
+    {
+     "letra": "D",
+     "texto": "o tributo suprimido for de competência exclusiva do município."
+    },
+    {
+     "letra": "E",
+     "texto": "o crime for confessado espontaneamente à autoridade fazendária."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 12 prevê aumento de um terço até a metade quando o crime ocasiona grave dano à coletividade, é praticado por servidor público no exercício de suas funções, relaciona-se a bens ou serviços essenciais à vida ou à saúde ou a bens alcançados por imunidades.",
+   "aula": {
+    "titulo": "Circunstâncias agravantes (art. 12)",
+    "texto": "O **art. 12** aumenta a pena em **um terço até a metade** quando o crime: **causa grave dano à coletividade**, é **praticado por servidor público no exercício das funções**, relaciona-se a **bens ou serviços essenciais à vida ou à saúde**, ou a **bens alcançados por imunidades** do **art. 150, VI** da CF.",
+    "exemplos": [
+     "Servidor que participa da sonegação: pena aumentada.",
+     "Sonegação sobre medicamentos: pena aumentada."
+    ],
+    "macete": "Art. 12: de 1/3 até 1/2.",
+    "atencao": "Confissão espontânea pode reduzir a pena (art. 16), e não aumentar."
+   },
+   "dica": "A agravante diz respeito à qualidade do agente ou à gravidade do dano.",
+   "dicaBolso": "Art. 12: aumento de 1/3 a 1/2.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.137/1990, art. 12.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Súmula Vinculante 24 do STF, os crimes materiais contra a ordem tributária previstos no art. 1º, incisos I a IV, da Lei 8.137/1990 só se tipificam:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "com a simples omissão de declaração ao fisco."
+    },
+    {
+     "letra": "B",
+     "texto": "com a inscrição do crédito em dívida ativa."
+    },
+    {
+     "letra": "C",
+     "texto": "com o ajuizamento da execução fiscal."
+    },
+    {
+     "letra": "D",
+     "texto": "depois do lançamento definitivo do tributo."
+    },
+    {
+     "letra": "E",
+     "texto": "no momento do vencimento da obrigação principal."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A SV 24 exige o lançamento definitivo do tributo, ou seja, o fim do processo administrativo fiscal, para a tipificação dos crimes materiais dos incisos I a IV do art. 1º. Sem lançamento definitivo, não há crime.",
+   "aula": {
+    "titulo": "SV 24 e crimes materiais",
+    "texto": "O art. 1º, I a IV, descreve **crimes materiais**: precisam de **resultado** (supressão ou redução do tributo). Segundo a **SV 24**, só se configuram **após o lançamento definitivo**, isto é, **encerrado o processo administrativo fiscal**. O **inciso V** (negar nota fiscal) **não** exige isso.",
+    "exemplos": [
+     "Enquanto o contribuinte recorre administrativamente, não há crime tipificado.",
+     "Lançamento definitivo: início da persecução penal."
+    ],
+    "macete": "Crime material: só após lançamento definitivo.",
+    "atencao": "A SV 24 não alcança o inciso V."
+   },
+   "dica": "Pense em qual etapa administrativa precisa estar concluída antes da persecução penal.",
+   "dicaBolso": "SV 24: lançamento definitivo primeiro.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.137/1990, art. 1º, I a IV; Súmula Vinculante 24 do STF.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "De acordo com a Emenda Constitucional 132/2023, durante a transição para o IBS, o ISS:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "continua existindo, com extinção prevista para 2033."
+    },
+    {
+     "letra": "B",
+     "texto": "foi extinto desde a publicação da emenda constitucional, em 2023."
+    },
+    {
+     "letra": "C",
+     "texto": "passou a ser cobrado pelos Estados desde 2026, em todo o país."
+    },
+    {
+     "letra": "D",
+     "texto": "tornou-se imposto federal, com repartição integral aos municípios."
+    },
+    {
+     "letra": "E",
+     "texto": "permanece sem prazo de extinção, ao lado do IBS, para sempre."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A EC 132/2023 criou o IBS e a CBS e previu a extinção do ICMS e do ISS a partir de 2033, com transição gradual. Durante a transição, o ISS continua a ser cobrado, e a LC 116 (art. 8º-B) prevê a redução gradual das alíquotas entre 2029 e 2032.",
+   "aula": {
+    "titulo": "ISS na reforma tributária",
+    "texto": "A **EC 132/2023** criou o **IBS** (de Estados e Municípios) e a **CBS** (federal) e prevê a **extinção do ICMS e do ISS a partir de 2033**. Até lá há **transição**: o **ISS segue sendo cobrado** e, de **2029 a 2032**, as **alíquotas vigentes em 31/12/2028 são reduzidas gradualmente** (**LC 116, art. 8º-B**, incluído pela **LC 214/2025**).",
+    "exemplos": [
+     "Em 2027, o prestador continua recolhendo ISS.",
+     "Extinção do ISS: a partir de 2033."
+    ],
+    "macete": "ISS convive com o IBS até 2032.",
+    "atencao": "A questão trata só de fatos já fixados no texto, sem alterações em 2027."
+   },
+   "dica": "A transição é gradual, e a extinção tem data fixada.",
+   "dicaBolso": "ISS: convive com o IBS até 2032 e é extinto em 2033.",
+   "fonte": "Autoral (Fuse Aprova). Base: Emenda Constitucional 132/2023; Lei Complementar 214/2025; Lei Complementar 116/2003, art. 8º-B.",
+   "dificuldade": 2
+  }
+ ]
+}

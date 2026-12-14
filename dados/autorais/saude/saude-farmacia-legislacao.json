@@ -1,0 +1,1037 @@
+{
+ "assunto": "saude-farmacia-legislacao",
+ "nome": "Farmácia: Portaria 344, RDC 222, Lei 13.021 e farmacotécnica",
+ "cargos": [
+  "107",
+  "302"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Segundo a Lei nº 13.021/2014, a farmácia, de qualquer natureza, é conceituada como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "estabelecimento exclusivamente comercial, voltado à venda de medicamentos e de produtos de higiene pessoal."
+    },
+    {
+     "letra": "B",
+     "texto": "local de armazenamento de medicamentos, sem atividades de orientação ao usuário ou de cuidado em saúde."
+    },
+    {
+     "letra": "C",
+     "texto": "unidade de serviços voltada à assistência farmacêutica, à assistência à saúde e à orientação sanitária."
+    },
+    {
+     "letra": "D",
+     "texto": "unidade restrita à manipulação de fórmulas, sendo vedada a dispensação de medicamentos industrializados."
+    },
+    {
+     "letra": "E",
+     "texto": "setor interno dos hospitais, sem acesso da população e sem relação com o Sistema Único de Saúde."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A Lei 13.021 transformou a farmácia em estabelecimento de saúde, com foco na assistência farmacêutica e na orientação ao usuário, e não em simples comércio. Por isso, a ideia de loja de mercadorias contraria o texto legal.",
+   "aula": {
+    "titulo": "Farmácia como estabelecimento de saúde",
+    "texto": "A **Lei 13.021/2014** afirma que a farmácia é uma **unidade de prestação de serviços** voltada à **assistência farmacêutica**, à **assistência à saúde** e à **orientação sanitária individual e coletiva**. O foco deixa de ser a venda e passa a ser o cuidado com o paciente.",
+    "exemplos": [
+     "A farmácia orienta o paciente sobre o horário correto do antibiótico.",
+     "A drogaria esclarece como armazenar a insulina em casa."
+    ],
+    "macete": "Farmácia: serviço de saúde, não só balcão de venda.",
+    "atencao": "Isso vale para farmácias de qualquer natureza, públicas ou privadas."
+   },
+   "dica": "Considere o que a lei espera do estabelecimento além da venda de produtos.",
+   "dicaBolso": "Farmácia é estabelecimento de saúde (Lei 13.021).",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 13.021/2014, art. 3º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 13.021/2014, para o funcionamento das farmácias de qualquer natureza é exigido, entre outros requisitos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a presença de farmacêutico durante todo o horário de funcionamento do estabelecimento."
+    },
+    {
+     "letra": "B",
+     "texto": "a presença do farmacêutico apenas no período da manhã, desde que haja balconista treinado à tarde."
+    },
+    {
+     "letra": "C",
+     "texto": "a assistência de farmacêutico somente na abertura, para conferir o estoque de medicamentos controlados."
+    },
+    {
+     "letra": "D",
+     "texto": "a contratação de médico responsável, que responde pela dispensação e pelo atendimento ao público."
+    },
+    {
+     "letra": "E",
+     "texto": "a autorização do conselho regional de medicina, que passa a licenciar o estabelecimento."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 6º, inciso I, da Lei 13.021 exige a presença de farmacêutico durante todo o horário de funcionamento (o art. 5º exige a responsabilidade e a assistência técnica dele). Presença parcial ou substituição por outro profissional não cumpre a lei.",
+   "aula": {
+    "titulo": "Responsável técnico e presença do farmacêutico",
+    "texto": "A lei exige **autorização e licenciamento** pela autoridade competente e a **presença de farmacêutico durante todo o horário de funcionamento**. O art. 5º, por sua vez, requer a **responsabilidade e a assistência técnica** de farmacêutico habilitado.",
+    "exemplos": [
+     "Drogaria aberta das 8h às 22h precisa de farmacêutico nesse período.",
+     "Quando o farmacêutico sai para o almoço sem substituto, há infração sanitária."
+    ],
+    "macete": "Horário de funcionamento = farmacêutico presente.",
+    "atencao": "Quem licencia é a vigilância sanitária, não o conselho de medicina."
+   },
+   "dica": "Compare a extensão da presença do profissional em cada alternativa.",
+   "dicaBolso": "Farmacêutico presente em todo o horário de funcionamento.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 13.021/2014, arts. 5º e 6º, I.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Conforme a Lei nº 13.021/2014, a farmácia sem manipulação, ou drogaria, é o estabelecimento de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "preparo de fórmulas magistrais e oficinais, com comércio de drogas, medicamentos e insumos."
+    },
+    {
+     "letra": "B",
+     "texto": "fornecimento de medicamentos exclusivamente a pacientes internados em unidade hospitalar."
+    },
+    {
+     "letra": "C",
+     "texto": "distribuição de medicamentos apenas a outras farmácias, sem contato com o consumidor final."
+    },
+    {
+     "letra": "D",
+     "texto": "manipulação de fórmulas sob prescrição, com fracionamento de substâncias de uso controlado."
+    },
+    {
+     "letra": "E",
+     "texto": "venda e dispensação de medicamentos, insumos e correlatos em suas embalagens originais."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A drogaria dispensa e comercia produtos em suas embalagens originais, sem manipular. A manipulação de fórmulas magistrais e oficinais é característica da farmácia de manipulação.",
+   "aula": {
+    "titulo": "Drogaria x farmácia de manipulação",
+    "texto": "A lei distingue a **drogaria** (**dispensação e comércio** de produtos em **embalagens originais**) da **farmácia de manipulação**, que prepara **fórmulas magistrais e oficinais**. A diferença central é a manipulação.",
+    "exemplos": [
+     "Uma drogaria vende caixa lacrada de paracetamol.",
+     "Uma farmácia de manipulação prepara cápsulas conforme a receita do médico."
+    ],
+    "macete": "Drogaria: embalagem original; manipulação: fórmula.",
+    "atencao": "A farmácia hospitalar privativa atende apenas aos usuários da unidade."
+   },
+   "dica": "A palavra-chave é a embalagem em que o produto chega ao balcão.",
+   "dicaBolso": "Drogaria = sem manipulação.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 13.021/2014, art. 3º, parágrafo único, I.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na Lei nº 5.991/1973, dispensação é o ato de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "preparo de fórmulas magistrais por farmacêutico, de acordo com a prescrição individual de cada paciente."
+    },
+    {
+     "letra": "B",
+     "texto": "fornecimento ao consumidor de drogas, medicamentos, insumos e correlatos, de forma remunerada ou não."
+    },
+    {
+     "letra": "C",
+     "texto": "fiscalização do comércio de medicamentos, realizada pela vigilância sanitária nos estabelecimentos."
+    },
+    {
+     "letra": "D",
+     "texto": "produção industrial de medicamentos, com registro prévio do produto no órgão sanitário competente."
+    },
+    {
+     "letra": "E",
+     "texto": "transporte de medicamentos entre estabelecimentos distribuidores, mediante nota fiscal e autorização."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A Lei 5.991 define dispensação como o fornecimento ao consumidor, remunerado ou não. O fato de ser gratuita, como no SUS, não descaracteriza a dispensação.",
+   "aula": {
+    "titulo": "Conceito de dispensação",
+    "texto": "Pela **Lei 5.991/1973**, **dispensação** é o ato de **fornecer ao consumidor** drogas, medicamentos, insumos e correlatos, **a título remunerado ou não**. Vale tanto para a venda quanto para a entrega gratuita.",
+    "exemplos": [
+     "Entregar remédio na farmácia da unidade de saúde é dispensação.",
+     "Vender um xarope no balcão da drogaria também é dispensação."
+    ],
+    "macete": "Dispensar = fornecer ao consumidor, pagando ou não.",
+    "atencao": "Dispensação não se confunde com manipulação nem com fiscalização."
+   },
+   "dica": "Foque no destinatário do produto.",
+   "dicaBolso": "Dispensação: fornecimento ao consumidor, pago ou não.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 5.991/1973, art. 4º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 5.991/1973, o dispensário de medicamentos é o:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "estabelecimento de manipulação de fórmulas magistrais e oficinais, aberto ao público em geral."
+    },
+    {
+     "letra": "B",
+     "texto": "local de venda de produtos de higiene e perfumaria, com balcão aberto a qualquer consumidor."
+    },
+    {
+     "letra": "C",
+     "texto": "estabelecimento de comércio atacadista de drogas, em suas embalagens originais, sem venda ao consumidor."
+    },
+    {
+     "letra": "D",
+     "texto": "setor de fornecimento de medicamentos industrializados, privativo de pequena unidade hospitalar ou equivalente."
+    },
+    {
+     "letra": "E",
+     "texto": "veículo utilizado para o transporte de medicamentos entre os estabelecimentos de uma mesma rede."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 4º, inciso XIV, da Lei 5.991 define o dispensário de medicamentos como setor de fornecimento de medicamentos industrializados, privativo de pequena unidade hospitalar ou equivalente. Não é estabelecimento aberto ao público nem faz manipulação de fórmulas.",
+   "aula": {
+    "titulo": "Dispensário de medicamentos",
+    "texto": "Para a **Lei 5.991/1973**, o **dispensário de medicamentos** é o **setor de fornecimento de medicamentos industrializados**, **privativo de pequena unidade hospitalar** ou equivalente. Não atende o público em geral e não manipula fórmulas.",
+    "exemplos": [
+     "O pequeno hospital municipal que mantém um setor interno para fornecer medicamentos industrializados aos seus pacientes.",
+     "A farmácia de manipulação, que prepara fórmulas, não se confunde com o dispensário."
+    ],
+    "macete": "Dispensário: setor interno de pequena unidade hospitalar.",
+    "atencao": "Não confunda com drogaria, que é estabelecimento de dispensação e comércio aberto ao público."
+   },
+   "dica": "Pense em onde o setor funciona e a quem ele atende.",
+   "dicaBolso": "Dispensário: setor privativo de pequena unidade hospitalar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 5.991/1973, art. 4º, XIV.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Quando a dose prescrita ultrapassa os limites farmacológicos, ou a prescrição apresenta incompatibilidades, o responsável técnico pela farmácia deve, segundo a Lei nº 5.991/1973:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dispensar a dose indicada, pois a prescrição não pode ser questionada por outro profissional."
+    },
+    {
+     "letra": "B",
+     "texto": "solicitar confirmação expressa ao prescritor antes de dispensar o medicamento."
+    },
+    {
+     "letra": "C",
+     "texto": "alterar a dose por conta própria e anotar a mudança no verso, sem contato com o prescritor."
+    },
+    {
+     "letra": "D",
+     "texto": "recusar o atendimento e orientar o paciente a procurar outra farmácia sem registrar o motivo."
+    },
+    {
+     "letra": "E",
+     "texto": "dispensar o medicamento e comunicar ao conselho de medicina em até cinco dias úteis."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A lei manda o responsável técnico pedir confirmação expressa ao prescritor diante de dose fora dos limites ou de incompatibilidades. Dispensar sem esse contato ou alterar a dose por conta própria expõe o paciente a risco.",
+   "aula": {
+    "titulo": "Dúvida na prescrição",
+    "texto": "Se a **dose** ou a **posologia** exceder os **limites farmacológicos**, ou houver **incompatibilidades**, o **responsável técnico** deve pedir **confirmação expressa** ao prescritor. É uma garantia de segurança do paciente.",
+    "exemplos": [
+     "Receita com dose diária muito acima da usual: ligar para o médico.",
+     "Dois medicamentos incompatíveis na mesma receita: confirmar antes de dispensar."
+    ],
+    "macete": "Dose estranha: confirmar com quem prescreveu.",
+    "atencao": "O farmacêutico não altera a prescrição por conta própria."
+   },
+   "dica": "O caminho correto envolve conversar com o prescritor.",
+   "dicaBolso": "Dúvida na dose: confirmação expressa do prescritor.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 5.991/1973, art. 41.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Na Portaria SVS/MS nº 344/1998, a Notificação de Receita A, usada para substâncias entorpecentes das listas A1 e A2 e psicotrópicas da lista A3, tem cor:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "azul, usada para os psicotrópicos da lista B1 e retida pela farmácia."
+    },
+    {
+     "letra": "B",
+     "texto": "branca, usada para a receita de controle especial das substâncias da lista C1."
+    },
+    {
+     "letra": "C",
+     "texto": "rosa, usada apenas em unidades hospitalares e em ambulatórios públicos."
+    },
+    {
+     "letra": "D",
+     "texto": "verde, usada para os medicamentos sujeitos a venda sob prescrição simples."
+    },
+    {
+     "letra": "E",
+     "texto": "amarela, identificando o receituário das listas A1, A2 e A3."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A Notificação de Receita A é amarela (art. 40 da Portaria 344). A azul é a da Notificação B (art. 45), e a branca, a da receita de controle especial. As regras de impressão e de emissão eletrônica mudaram com a RDC 1.000/2025, por isso a questão cobra apenas a cor.",
+   "aula": {
+    "titulo": "Notificação de Receita A",
+    "texto": "A **Notificação de Receita A** é **amarela** e se destina às listas **A1, A2 e A3**. O talonário é **fornecido pela vigilância sanitária**, ao contrário da receita de controle especial, impressa pelo prescritor.",
+    "exemplos": [
+     "Morfina, da lista A1, exige notificação amarela.",
+     "O médico retira os talonários na vigilância sanitária."
+    ],
+    "macete": "A de Amarela; B de Blue (azul).",
+    "atencao": "A Notificação de Receita B, das listas B1 e B2, é azul."
+   },
+   "dica": "Compare a cor da Notificação A com a das demais notificações e receitas.",
+   "dicaBolso": "Notificação A é amarela.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria SVS/MS 344/1998, art. 40, com a RDC 1.000/2025.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Um medicamento de lista B1 da Portaria SVS/MS nº 344/1998, como o diazepam, é dispensado mediante:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Notificação de Receita B, de cor azul, que fica retida na farmácia."
+    },
+    {
+     "letra": "B",
+     "texto": "receita simples, que pode ser reutilizada em novas compras durante todo o tratamento."
+    },
+    {
+     "letra": "C",
+     "texto": "Notificação de Receita A, de cor amarela, fornecida apenas por serviços hospitalares."
+    },
+    {
+     "letra": "D",
+     "texto": "receita verbal, anotada pelo farmacêutico no livro de registro da drogaria."
+    },
+    {
+     "letra": "E",
+     "texto": "receita de controle especial em via única, que permanece com o paciente."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "As substâncias da lista B1 (psicotrópicos) exigem a Notificação de Receita B, azul (art. 45 da Portaria 344), retida pelo estabelecimento para escrituração e fiscalização. Receita simples ou verbal não é aceita.",
+   "aula": {
+    "titulo": "Lista B e notificação azul",
+    "texto": "As **listas B1** (psicotrópicos) e **B2** (anorexígenos) exigem a **Notificação de Receita B**, de cor **azul**. A notificação é **retida** pela farmácia, que faz a escrituração.",
+    "exemplos": [
+     "Benzodiazepínico: notificação azul retida.",
+     "Anorexígeno da lista B2: também notificação azul."
+    ],
+    "macete": "B de Benzodiazepínico e de Blue.",
+    "atencao": "Não confunda: a amarela é a A, de entorpecentes."
+   },
+   "dica": "Lembre qual notificação corresponde às listas B e o destino da primeira via.",
+   "dicaBolso": "Lista B: notificação azul retida.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria SVS/MS 344/1998 (notificação de receita B).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na Portaria SVS/MS nº 344/1998, a lista F reúne substâncias:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "precursoras de entorpecentes, sujeitas a controle de comércio e de transporte."
+    },
+    {
+     "letra": "B",
+     "texto": "anabolizantes, que exigem receita de controle especial em duas vias."
+    },
+    {
+     "letra": "C",
+     "texto": "imunossupressoras, como a talidomida, com notificação de receita especial."
+    },
+    {
+     "letra": "D",
+     "texto": "de uso proscrito no Brasil, ou seja, cuja utilização é proibida."
+    },
+    {
+     "letra": "E",
+     "texto": "retinoides de uso sistêmico, dispensados com notificação de receita especial."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A lista F reúne as substâncias de uso proscrito no País, isto é, proibidas. Os precursores pertencem à lista D1, e anabolizantes, imunossupressoras e retinoides são controlados, mas têm uso permitido sob as regras de cada lista.",
+   "aula": {
+    "titulo": "Listas da Portaria 344",
+    "texto": "A Portaria organiza as substâncias em listas: **A** (entorpecentes e psicotrópicos), **B** (psicotrópicos e anorexígenos), **C** (controle especial), **D** (precursores) e **E/F** (plantas e substâncias **proscritas**). A lista **F** reúne substâncias de uso **proibido**.",
+    "exemplos": [
+     "Lista D1: precursores usados para sintetizar drogas.",
+     "Lista C5: anabolizantes, com controle especial."
+    ],
+    "macete": "F de Fora: proibida no Brasil.",
+    "atencao": "Cuidado: C5 e D1 são controladas, mas não proscritas."
+   },
+   "dica": "Observe o adjetivo que a própria portaria usa no título da lista.",
+   "dicaBolso": "Lista F: proscritas (proibidas).",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria SVS/MS 344/1998 (lista F, substâncias de uso proscrito; D1 são os precursores).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A receita de controle especial, para substâncias da lista C1 da Portaria SVS/MS nº 344/1998, é emitida em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "via única, que permanece com o paciente para ser usada em outras aquisições."
+    },
+    {
+     "letra": "B",
+     "texto": "três vias: uma para o médico, uma para o paciente e outra para a vigilância sanitária do município."
+    },
+    {
+     "letra": "C",
+     "texto": "duas vias: a primeira é retida pela farmácia e a segunda, carimbada, é devolvida ao paciente."
+    },
+    {
+     "letra": "D",
+     "texto": "duas vias, ambas retidas pela farmácia para o controle do estoque."
+    },
+    {
+     "letra": "E",
+     "texto": "duas vias, sendo a primeira devolvida ao paciente e a segunda enviada ao prescritor."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A receita de controle especial tem duas vias. A farmácia retém a primeira e devolve a segunda, com carimbo, ao paciente como comprovante.",
+   "aula": {
+    "titulo": "Receita de controle especial",
+    "texto": "A **receita de controle especial** é feita em **duas vias**. A **1ª via é retida** pela farmácia e a **2ª**, **carimbada**, volta ao **paciente**. Ela é diferente da notificação de receita, que tem talonário próprio.",
+    "exemplos": [
+     "Fármaco da lista C1 dispensado: a farmácia fica com a primeira via.",
+     "O paciente guarda a segunda via carimbada."
+    ],
+    "macete": "Controle especial: 1ª fica, 2ª volta.",
+    "atencao": "A receita C1 é branca; a notificação A é amarela e a B é azul."
+   },
+   "dica": "Quem fica com cada via?",
+   "dicaBolso": "Controle especial: 2 vias, 1ª retida.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria SVS/MS 344/1998, art. 52 (mantido pela RDC 1.000/2025).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Portaria SVS/MS nº 344/1998 e as boas práticas em farmácias, os medicamentos sujeitos a controle especial devem ser armazenados:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "em armário ou sala com chave, sob a guarda e a responsabilidade do farmacêutico."
+    },
+    {
+     "letra": "B",
+     "texto": "na área de exposição, ao alcance dos clientes, para facilitar a dispensação."
+    },
+    {
+     "letra": "C",
+     "texto": "em qualquer prateleira, desde que identificados pelo nome comercial."
+    },
+    {
+     "letra": "D",
+     "texto": "na geladeira de vacinas, junto com os termolábeis, para dificultar o furto."
+    },
+    {
+     "letra": "E",
+     "texto": "em local de livre acesso aos funcionários, com registro de entradas feito no fim do mês."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 67 da Portaria 344 manda guardar as substâncias controladas sob chave ou outro dispositivo que ofereça segurança, sob responsabilidade do farmacêutico. Exposição ao público ou livre acesso fere a norma.",
+   "aula": {
+    "titulo": "Guarda de controlados",
+    "texto": "Os medicamentos **controlados** ficam em **armário ou sala trancada**, de **acesso restrito**, sob **responsabilidade do farmacêutico**, que também responde pela **escrituração**. É uma medida contra desvios.",
+    "exemplos": [
+     "Frascos de morfina em armário com chave, aberto só pelo farmacêutico.",
+     "Livro de registro específico, atualizado pelo responsável técnico."
+    ],
+    "macete": "Controlado: chave e farmacêutico.",
+    "atencao": "Livre acesso a controlados é falta grave."
+   },
+   "dica": "Considere o risco de desvio e o dever de guarda do estabelecimento.",
+   "dicaBolso": "Controlados: sob chave, com o farmacêutico.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria SVS/MS 344/1998, art. 67.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em relação aos antimicrobianos de uso sistêmico, a RDC nº 471/2021 da Anvisa determina que a dispensação em farmácias e drogarias:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pode ser feita sem receita, desde que o paciente informe o nome do medicamento e a dose."
+    },
+    {
+     "letra": "B",
+     "texto": "dispensa a receita quando o antibiótico for adquirido em embalagem fracionada."
+    },
+    {
+     "letra": "C",
+     "texto": "exige apenas a anotação do nome do paciente em caderno do balcão."
+    },
+    {
+     "letra": "D",
+     "texto": "só pode ocorrer mediante prescrição, com retenção da receita pelo estabelecimento."
+    },
+    {
+     "letra": "E",
+     "texto": "é livre, com receita apenas nos casos em que o farmacêutico julgar necessário."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A RDC 471/2021 trata os antimicrobianos de uso sistêmico como medicamentos de venda sob prescrição com retenção da receita. A RDC 973/2025 passou a tratar dos medicamentos sujeitos a prescrição e retenção listados em Instrução Normativa, e os prazos de validade da receita ficaram nessa IN, mas a retenção permanece.",
+   "aula": {
+    "titulo": "Antimicrobianos sob retenção de receita",
+    "texto": "Os **antimicrobianos de uso sistêmico** só são dispensados com **prescrição** e **retenção da receita**. A embalagem traz a frase **\"Só pode ser vendido com retenção da receita\"**. O controle ajuda a conter a **resistência bacteriana**.",
+    "exemplos": [
+     "Amoxicilina em drogaria: a receita fica retida.",
+     "Venda sem receita, mesmo de antibiótico de uso comum, é infração."
+    ],
+    "macete": "Antibiótico: receita retida.",
+    "atencao": "As alterações da RDC 973/2025 mudaram prazos e detalhes, não a obrigatoriedade da retenção."
+   },
+   "dica": "Procure a alternativa que prevê o destino da via da receita.",
+   "dicaBolso": "Antimicrobiano: só com receita retida.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC 471/2021, com alterações da RDC 973/2025.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na RDC nº 222/2018, os resíduos de serviços de saúde são classificados em grupos de A a E. O Grupo B corresponde aos resíduos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "com possível presença de agentes biológicos, como bolsas de sangue e culturas de microrganismos."
+    },
+    {
+     "letra": "B",
+     "texto": "provenientes de materiais radioativos, de acordo com a norma da Comissão Nacional de Energia Nuclear."
+    },
+    {
+     "letra": "C",
+     "texto": "com substâncias químicas de risco à saúde ou ao ambiente, como medicamentos vencidos."
+    },
+    {
+     "letra": "D",
+     "texto": "equiparáveis aos resíduos domiciliares, como papéis de escritório e restos alimentares sem contato."
+    },
+    {
+     "letra": "E",
+     "texto": "materiais perfurocortantes, como agulhas, lâminas e ampolas de vidro quebradas."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O Grupo B é o dos resíduos químicos, que inclui medicamentos vencidos, reagentes e saneantes. O A é biológico, o C radioativo, o D comum e o E perfurocortante.",
+   "aula": {
+    "titulo": "Grupos de resíduos da RDC 222",
+    "texto": "**A** biológico, **B** químico, **C** radioativo (rejeitos), **D** comum e **E** perfurocortantes. Os **medicamentos vencidos** ou fora de uso são do **Grupo B** e exigem destinação ambientalmente adequada.",
+    "exemplos": [
+     "Frasco de antibiótico vencido: Grupo B.",
+     "Agulha usada: Grupo E."
+    ],
+    "macete": "A-B-C-D-E: Biológico, Químico, Radioativo, Domiciliar, Escarificante.",
+    "atencao": "Farmácia gera principalmente resíduos B, D e E."
+   },
+   "dica": "Associe cada grupo ao tipo de risco que a norma lhe atribui.",
+   "dicaBolso": "Grupo B: químicos, como medicamentos vencidos.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC 222/2018, classificação dos resíduos.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com a RDC nº 222/2018, os resíduos perfurocortantes, do Grupo E, devem ser descartados em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sacos plásticos brancos leitosos comuns, que podem ser compactados com o lixo da recepção."
+    },
+    {
+     "letra": "B",
+     "texto": "caixas de papelão sem tampa, mantidas ao alcance dos pacientes para facilitar o descarte."
+    },
+    {
+     "letra": "C",
+     "texto": "caçambas de entulho do estabelecimento, desde que cobertas com lona durante o transporte."
+    },
+    {
+     "letra": "D",
+     "texto": "frascos de vidro reaproveitados, desde que lavados e identificados com fita adesiva."
+    },
+    {
+     "letra": "E",
+     "texto": "recipientes rígidos, resistentes à punctura, ruptura e vazamento, com tampa."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Perfurocortantes ficam em recipientes rígidos, resistentes e com tampa, para proteger quem manuseia. Saco plástico ou caixa de papelão não impedem o acidente.",
+   "aula": {
+    "titulo": "Descarte de perfurocortantes",
+    "texto": "Os **perfurocortantes** (Grupo E) vão para **recipientes rígidos**, resistentes a **punctura, ruptura e vazamento**, com **tampa** e **identificação**. Eles **não** devem ser reencapados nem esvaziados.",
+    "exemplos": [
+     "Agulha e lâmina usadas vão para a caixa coletora rígida.",
+     "Ampola de vidro quebrada também é Grupo E."
+    ],
+    "macete": "Perfurou ou cortou: caixa rígida.",
+    "atencao": "Não se deve reencapar agulhas."
+   },
+   "dica": "A proteção do trabalhador depende das características da embalagem.",
+   "dicaBolso": "Grupo E: recipiente rígido e com tampa.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC 222/2018, acondicionamento dos resíduos do Grupo E.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na RDC nº 222/2018, o Plano de Gerenciamento de Resíduos de Serviços de Saúde (PGRSS) é o documento que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "lista apenas os medicamentos controlados do estoque, para envio mensal à Receita Federal."
+    },
+    {
+     "letra": "B",
+     "texto": "aponta e descreve as ações de manejo dos resíduos, da geração à disposição final."
+    },
+    {
+     "letra": "C",
+     "texto": "define o preço dos medicamentos que serão vendidos pela farmácia ao consumidor final."
+    },
+    {
+     "letra": "D",
+     "texto": "dispensa a farmácia de licenciamento, por ser plano exclusivo de hospitais públicos."
+    },
+    {
+     "letra": "E",
+     "texto": "registra apenas os acidentes de trabalho com perfurocortantes, sem relação com o manejo de resíduos."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O PGRSS descreve todas as etapas do manejo, como segregação, acondicionamento, coleta, armazenamento, transporte, tratamento e disposição final. Todo gerador de resíduos de serviços de saúde deve elaborá-lo.",
+   "aula": {
+    "titulo": "PGRSS",
+    "texto": "O **PGRSS** é elaborado pelo **gerador** do resíduo e **descreve as ações de manejo**: segregação, acondicionamento, identificação, coleta, armazenamento, transporte, tratamento e **disposição final**. Deve nomear um **responsável** e ser **atualizado**.",
+    "exemplos": [
+     "A drogaria elabora seu PGRSS para vencidos e perfurocortantes.",
+     "O plano indica quem treina a equipe."
+    ],
+    "macete": "PGRSS: do descarte à disposição final.",
+    "atencao": "A obrigação vale também para farmácias e drogarias, e não só para hospitais."
+   },
+   "dica": "O plano acompanha todo o caminho do resíduo.",
+   "dicaBolso": "PGRSS: plano de manejo dos resíduos.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC 222/2018, capítulo sobre o PGRSS.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na cadeia de frio, os medicamentos termolábeis, como as insulinas fechadas, devem ser conservados sob refrigeração, em geladeira de uso exclusivo para esse fim, na faixa de temperatura de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "-20 °C a -10 °C, em freezer, para prolongar o prazo de validade."
+    },
+    {
+     "letra": "B",
+     "texto": "15 °C a 30 °C, em prateleira, longe da luz solar."
+    },
+    {
+     "letra": "C",
+     "texto": "8 °C a 15 °C, na porta da geladeira, para evitar o congelamento."
+    },
+    {
+     "letra": "D",
+     "texto": "2 °C a 8 °C, com monitoramento e registro da temperatura."
+    },
+    {
+     "letra": "E",
+     "texto": "30 °C a 40 °C, em local seco, protegido da umidade do ambiente."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A conservação sob refrigeração ocorre entre 2 °C e 8 °C, com termômetro e registro. A faixa de 15 °C a 30 °C corresponde à temperatura ambiente, e congelar insulina compromete sua ação.",
+   "aula": {
+    "titulo": "Cadeia de frio",
+    "texto": "Medicamentos **termolábeis** ficam entre **2 °C e 8 °C**, em geladeira **exclusiva**, com **termômetro** e **registro** da temperatura. Insulina, vacinas e alguns colírios **não podem ser congelados**.",
+    "exemplos": [
+     "Insulina fechada vai para a geladeira, nunca para o freezer.",
+     "Anotar a temperatura da geladeira duas vezes ao dia."
+    ],
+    "macete": "Frio: dois a oito.",
+    "atencao": "Em falta de energia, é preciso avaliar a integridade dos produtos antes da dispensação."
+   },
+   "dica": "Atenção ao risco de congelar o produto e também ao de aquecê-lo.",
+   "dicaBolso": "Refrigeração: 2 °C a 8 °C.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC 44/2009 e Farmacopeia Brasileira.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo as definições da Farmacopeia Brasileira, a conservação em temperatura ambiente de um medicamento corresponde à temperatura de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "15 °C a 30 °C, em local protegido de luz, calor excessivo e umidade."
+    },
+    {
+     "letra": "B",
+     "texto": "2 °C a 8 °C, em geladeira exclusiva para medicamentos."
+    },
+    {
+     "letra": "C",
+     "texto": "entre 30 °C e 40 °C, em local arejado e exposto ao sol."
+    },
+    {
+     "letra": "D",
+     "texto": "-15 °C a 0 °C, em câmara de congelamento."
+    },
+    {
+     "letra": "E",
+     "texto": "qualquer temperatura, desde que a embalagem secundária esteja íntegra."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Temperatura ambiente é a faixa de 15 °C a 30 °C. Abaixo disso a conservação pede refrigeração, e calor ou umidade excessivos degradam o produto.",
+   "aula": {
+    "titulo": "Condições de armazenamento",
+    "texto": "Na **temperatura ambiente**, o produto fica entre **15 °C e 30 °C**, **protegido da luz e da umidade**. Se o rótulo pedir condição diferente, segue-se o **fabricante**. Medicamentos vencidos ou em quarentena ficam **segregados** e identificados.",
+    "exemplos": [
+     "Estoque de comprimidos em sala ventilada, com controle de temperatura.",
+     "Produto vencido separado em área identificada."
+    ],
+    "macete": "Ambiente: quinze a trinta.",
+    "atencao": "O rótulo do fabricante prevalece quando traz condição especial."
+   },
+   "dica": "Compare com a faixa da geladeira.",
+   "dicaBolso": "Temperatura ambiente: 15 °C a 30 °C.",
+   "fonte": "Autoral (Fuse Aprova). Base: Farmacopeia Brasileira e RDC 44/2009.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Entre os serviços farmacêuticos que as farmácias e drogarias podem prestar, conforme a RDC nº 44/2009, estão:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o diagnóstico de doenças e a prescrição de medicamentos tarja preta, em consultório do estabelecimento."
+    },
+    {
+     "letra": "B",
+     "texto": "a realização de cirurgias de pequeno porte, em sala de procedimentos montada na drogaria."
+    },
+    {
+     "letra": "C",
+     "texto": "a aferição de pressão arterial, temperatura e glicemia capilar, por profissional habilitado."
+    },
+    {
+     "letra": "D",
+     "texto": "a manipulação de medicamentos injetáveis, sem registro e sem responsável técnico."
+    },
+    {
+     "letra": "E",
+     "texto": "a dispensação de medicamentos vencidos, desde que com desconto informado ao cliente."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A norma admite serviços como a aferição de pressão arterial, de temperatura e de glicemia capilar, sob a responsabilidade do farmacêutico e com regras de higiene e registro. Diagnóstico médico e cirurgias não fazem parte desse rol.",
+   "aula": {
+    "titulo": "Serviços farmacêuticos em drogarias",
+    "texto": "A **RDC 44/2009** permite **serviços farmacêuticos** como **aferição de pressão arterial**, **temperatura**, **glicemia capilar** e **administração de medicamentos**, desde que haja **responsável técnico**, **local apropriado**, **registro** e **POPs**.",
+    "exemplos": [
+     "Medir a pressão do cliente na drogaria é permitido.",
+     "Aplicar injetável com prescrição, em sala própria, também."
+    ],
+    "macete": "Serviço na farmácia: cuidado, não diagnóstico.",
+    "atencao": "Todo serviço exige condições sanitárias e registro dos procedimentos."
+   },
+   "dica": "Distinga serviços farmacêuticos de atos privativos de outras profissões.",
+   "dicaBolso": "Drogaria: aferir pressão e glicemia pode.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC 44/2009, capítulo de serviços farmacêuticos.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Sobre comprimidos de liberação prolongada, é correto orientar o paciente a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "triturar e misturar a um suco, para facilitar a deglutição em pessoas idosas."
+    },
+    {
+     "letra": "B",
+     "texto": "partir ao meio para ajustar a dose, sem necessidade de consultar o prescritor ou o farmacêutico."
+    },
+    {
+     "letra": "C",
+     "texto": "mastigar, para acelerar o início de ação do medicamento no organismo."
+    },
+    {
+     "letra": "D",
+     "texto": "dissolver em água quente, porque o calor melhora a absorção do fármaco."
+    },
+    {
+     "letra": "E",
+     "texto": "engolir inteiro, sem partir, mastigar ou triturar, para preservar o mecanismo de liberação."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Partir ou triturar forma de liberação prolongada rompe o sistema e pode liberar toda a dose de uma vez, com risco de toxicidade. Em caso de dificuldade para engolir, o prescritor deve avaliar outra forma.",
+   "aula": {
+    "titulo": "Formas de liberação modificada",
+    "texto": "Comprimidos de **liberação prolongada** ou **modificada** têm um sistema que libera o fármaco aos poucos. **Partir, mastigar ou triturar** pode causar **liberação imediata** da dose total e **toxicidade**. Em caso de dificuldade, o prescritor avalia **outra forma**.",
+    "exemplos": [
+     "Comprimido de ação prolongada: engolir inteiro.",
+     "Paciente que não consegue engolir: pedir ao médico outra apresentação."
+    ],
+    "macete": "Prolongado não se parte.",
+    "atencao": "Nem todo comprimido com sulco pode ser partido, mas o de liberação prolongada não."
+   },
+   "dica": "O formato do comprimido protege o ritmo de liberação.",
+   "dicaBolso": "Liberação prolongada: não partir nem triturar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Farmacotécnica básica: formas de liberação modificada.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "No SUS, o Componente Básico da Assistência Farmacêutica (CBAF) destina-se a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "medicamentos de alto custo para doenças raras, adquiridos exclusivamente pela União."
+    },
+    {
+     "letra": "B",
+     "texto": "medicamentos e insumos da atenção primária, com financiamento tripartite."
+    },
+    {
+     "letra": "C",
+     "texto": "medicamentos para programas estratégicos, como tuberculose e hanseníase, comprados apenas pelo município."
+    },
+    {
+     "letra": "D",
+     "texto": "medicamentos fora da RENAME, solicitados individualmente pela via judicial."
+    },
+    {
+     "letra": "E",
+     "texto": "produtos de higiene e perfumaria distribuídos em campanhas de saúde da família."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O CBAF contempla os medicamentos da atenção primária, como os usados em hipertensão e diabetes, financiados por União, Estados e Municípios. Os programas estratégicos e os de alto custo pertencem a outros componentes.",
+   "aula": {
+    "titulo": "Componente Básico da Assistência Farmacêutica",
+    "texto": "O **CBAF** garante os **medicamentos e insumos da atenção primária**, relacionados na **RENAME**. O financiamento é **tripartite** (União, Estados e Municípios), e a **gestão da compra** costuma ficar com o município.",
+    "exemplos": [
+     "Anti-hipertensivo da RENAME na unidade básica: CBAF.",
+     "Metformina e insulina NPH também integram o componente básico."
+    ],
+    "macete": "Básico: atenção primária e financiamento dos três entes.",
+    "atencao": "Os componentes são Básico, Estratégico e Especializado."
+   },
+   "dica": "Considere o nível de atenção e quais entes federados repartem o custeio.",
+   "dicaBolso": "CBAF: atenção primária, financiamento tripartite.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria de Consolidação GM/MS nº 2/2017, Anexo XXVIII, arts. 34 e 45.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No SUS, o Componente Estratégico da Assistência Farmacêutica (CESAF) abrange medicamentos para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "programas estratégicos, como tuberculose, hanseníase e malária, comprados pelo Ministério."
+    },
+    {
+     "letra": "B",
+     "texto": "doenças de baixa prevalência, comprados pelo município, de acordo com a demanda de cada unidade."
+    },
+    {
+     "letra": "C",
+     "texto": "tratamentos ambulatoriais de média e alta complexidade, custeados pelos planos privados."
+    },
+    {
+     "letra": "D",
+     "texto": "agravos da atenção primária, definidos livremente pelo prefeito em cada exercício."
+    },
+    {
+     "letra": "E",
+     "texto": "produtos manipulados pela farmácia municipal, sem passagem pela RENAME."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O CESAF atende a programas estratégicos de saúde pública, de controle de endemias e agravos de relevância. A compra e a distribuição são centralizadas no Ministério da Saúde.",
+   "aula": {
+    "titulo": "Componente Estratégico",
+    "texto": "O **CESAF** cobre **programas estratégicos**, como **tuberculose, hanseníase, malária, IST/aids, endemias focais** e vacinas. O **Ministério da Saúde** compra e distribui, e a **farmácia** dispensa ao usuário.",
+    "exemplos": [
+     "Medicamento para tuberculose: fornecido pelo CESAF.",
+     "Tratamento de hanseníase também faz parte."
+    ],
+    "macete": "Estratégico: programas nacionais, compra central.",
+    "atencao": "Os medicamentos estratégicos são distribuídos sem custo ao paciente."
+   },
+   "dica": "Procure o item que cita ações de abrangência nacional, de controle de agravos.",
+   "dicaBolso": "CESAF: programas estratégicos do Ministério.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria de Consolidação GM/MS nº 2/2017 e normas do Componente Estratégico.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O Componente Especializado da Assistência Farmacêutica (CEAF) caracteriza-se por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fornecer, sem protocolo, qualquer medicamento solicitado, mesmo sem registro na Anvisa."
+    },
+    {
+     "letra": "B",
+     "texto": "limitar-se à compra de medicamentos para os agravos mais comuns da atenção primária."
+    },
+    {
+     "letra": "C",
+     "texto": "restringir-se a vacinas e imunobiológicos do Programa Nacional de Imunizações."
+    },
+    {
+     "letra": "D",
+     "texto": "garantir o tratamento de doenças específicas, segundo os PCDT do Ministério."
+    },
+    {
+     "letra": "E",
+     "texto": "financiar medicamentos de uso exclusivo em internação hospitalar, pelo SIH."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O CEAF busca garantir a integralidade do tratamento em nível ambulatorial para agravos específicos, definidos em PCDT, com critérios de diagnóstico, tratamento e acompanhamento.",
+   "aula": {
+    "titulo": "Componente Especializado",
+    "texto": "O **CEAF** garante **tratamento ambulatorial** de doenças **específicas** (muitas de **alto custo** ou **raras**), com base nos **PCDT** do Ministério da Saúde. Os medicamentos são organizados em **grupos**, que definem **quem financia** e **quem compra**.",
+    "exemplos": [
+     "Medicamento para artrite reumatoide conforme PCDT: CEAF.",
+     "Paciente precisa apresentar laudo e documentos exigidos pelo protocolo."
+    ],
+    "macete": "Especializado: PCDT manda.",
+    "atencao": "O PCDT dá os critérios de acesso e de acompanhamento."
+   },
+   "dica": "Pense no documento do Ministério que define as linhas de cuidado.",
+   "dicaBolso": "CEAF: doenças específicas, seguindo PCDT.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria de Consolidação GM/MS nº 2/2017, Anexo XXVIII, art. 48.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Decreto nº 7.508/2011, o acesso universal e igualitário à assistência farmacêutica pressupõe, cumulativamente, que o usuário:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tenha plano de saúde, apresente receita de qualquer médico e compre o medicamento em farmácia privada credenciada."
+    },
+    {
+     "letra": "B",
+     "texto": "seja assistido pelo SUS, tenha prescrição de profissional do SUS conforme RENAME e PCDT e retire na unidade indicada."
+    },
+    {
+     "letra": "C",
+     "texto": "tenha apenas receita de médico particular, sem exigência de adequação à RENAME ou aos protocolos clínicos."
+    },
+    {
+     "letra": "D",
+     "texto": "seja contribuinte da previdência social, com vínculo empregatício ativo e residência fixa no município."
+    },
+    {
+     "letra": "E",
+     "texto": "apresente decisão judicial, que substitui todas as demais exigências para o acesso ao medicamento."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 28 do Decreto 7.508 exige, cumulativamente: assistência do SUS, prescrição por profissional do SUS no exercício regular de suas funções, conformidade com a RENAME e com os PCDT, e dispensação em unidades indicadas pelo SUS.",
+   "aula": {
+    "titulo": "Requisitos de acesso à assistência farmacêutica",
+    "texto": "O **art. 28 do Decreto 7.508** lista quatro condições **cumulativas**: usuário **assistido pelo SUS**, **prescrição** por profissional do SUS, conformidade com **RENAME e PCDT** e **dispensação em unidade do SUS**.",
+    "exemplos": [
+     "Receita de médico da UBS com item da RENAME: atende.",
+     "Receita particular fora da RENAME: não atende às condições."
+    ],
+    "macete": "Quatro condições, todas juntas: usuário, prescritor, lista e local.",
+    "atencao": "A palavra cumulativamente indica que faltar uma condição já impede o acesso."
+   },
+   "dica": "Compare o que cada alternativa exige em relação ao SUS e à RENAME.",
+   "dicaBolso": "Decreto 7.508, art. 28: quatro condições cumulativas.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto 7.508/2011, art. 28.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Segundo o Decreto nº 7.508/2011, a RENAME (Relação Nacional de Medicamentos Essenciais) compreende:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas medicamentos de marca, com preços fixados pelos fabricantes e sem possibilidade de revisão."
+    },
+    {
+     "letra": "B",
+     "texto": "somente os medicamentos de alto custo, fornecidos por via judicial ao usuário."
+    },
+    {
+     "letra": "C",
+     "texto": "a seleção e a padronização dos medicamentos indicados ao atendimento no âmbito do SUS."
+    },
+    {
+     "letra": "D",
+     "texto": "todos os produtos registrados na Anvisa, de forma automática e sem avaliação técnica."
+    },
+    {
+     "letra": "E",
+     "texto": "a lista de substâncias proscritas no País, nos termos da Portaria SVS/MS 344/1998."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 25 define a RENAME como a seleção e a padronização dos medicamentos do SUS. A lista é revista periodicamente e orienta as listas dos Estados e Municípios.",
+   "aula": {
+    "titulo": "RENAME",
+    "texto": "A **RENAME** compreende **seleção e padronização** de medicamentos para as **doenças e agravos atendidos no SUS** e é acompanhada do **Formulário Terapêutico Nacional**. Quem dispõe sobre ela é o **Ministério da Saúde**, observadas as diretrizes pactuadas na **CIT**.",
+    "exemplos": [
+     "Medicamentos básicos da UBS estão na RENAME.",
+     "A lista é atualizada conforme evidências científicas."
+    ],
+    "macete": "RENAME: lista oficial do SUS.",
+    "atencao": "Nem todo medicamento registrado na Anvisa consta da RENAME."
+   },
+   "dica": "Lembre o que a RENAME orienta nas três esferas de gestão.",
+   "dicaBolso": "RENAME: seleção e padronização do SUS.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto 7.508/2011, arts. 25 e 26.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Conforme o Decreto nº 7.508/2011, Estados, Distrito Federal e Municípios, em relação à RENAME, podem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "substituir integralmente a RENAME por lista própria, sem necessidade de pactuação nas comissões."
+    },
+    {
+     "letra": "B",
+     "texto": "incluir medicamentos sem registro na Anvisa, dispensando o Ministério da Saúde."
+    },
+    {
+     "letra": "C",
+     "texto": "proibir a dispensação dos medicamentos da RENAME em seus territórios."
+    },
+    {
+     "letra": "D",
+     "texto": "alterar os PCDT nacionais por decreto estadual, aplicando-os apenas na rede municipal."
+    },
+    {
+     "letra": "E",
+     "texto": "adotar relação complementar de medicamentos, em consonância com a RENAME e com o pactuado."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 27 permite que Estados, Distrito Federal e Municípios adotem relações específicas e complementares, em consonância com a RENAME, respeitando o que foi pactuado quanto ao financiamento. A lista nacional continua como referência.",
+   "aula": {
+    "titulo": "Relações complementares",
+    "texto": "Os entes podem ter **relação específica e complementar** de medicamentos, **em consonância com a RENAME**. As responsabilidades de **financiamento** são **pactuadas** nas **comissões intergestores** (CIT, CIB e CIR).",
+    "exemplos": [
+     "Município inclui um item de uso local, financiado por ele.",
+     "Estado complementa a lista com medicamentos pactuados na CIB."
+    ],
+    "macete": "Pode complementar, não pode contrariar.",
+    "atencao": "A relação local precisa respeitar o pactuado."
+   },
+   "dica": "Pense no limite da autonomia local diante da lista nacional.",
+   "dicaBolso": "Relação local: complementa a RENAME.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto 7.508/2011, art. 27.",
+   "dificuldade": 3
+  }
+ ]
+}

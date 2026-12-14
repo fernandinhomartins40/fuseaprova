@@ -1,0 +1,626 @@
+{
+ "assunto": "educador-social-eca",
+ "nome": "Educador Social: ECA, SUAS e medidas socioeducativas",
+ "cargos": [
+  "303"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Para os efeitos do Estatuto da Criança e do Adolescente, considera-se criança a pessoa até:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dez anos de idade completos."
+    },
+    {
+     "letra": "B",
+     "texto": "catorze anos de idade completos."
+    },
+    {
+     "letra": "C",
+     "texto": "doze anos de idade incompletos."
+    },
+    {
+     "letra": "D",
+     "texto": "dezesseis anos de idade incompletos."
+    },
+    {
+     "letra": "E",
+     "texto": "dezoito anos de idade incompletos."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 2º do ECA considera criança a pessoa até doze anos de idade incompletos e adolescente aquela entre doze e dezoito anos de idade. Em casos excepcionais, o Estatuto se aplica a pessoas entre dezoito e vinte e um anos.",
+   "aula": {
+    "titulo": "Criança e adolescente no ECA",
+    "texto": "**Criança**: até **12 anos incompletos**. **Adolescente**: de **12 a 18 anos**. O ECA se aplica, **excepcionalmente**, a pessoas **entre 18 e 21 anos**, como na **medida socioeducativa** para ato cometido antes dos 18. A **idade** define a **medida** aplicável: criança recebe **medida de proteção**, adolescente pode receber **medida socioeducativa**.",
+    "exemplos": [
+     "Menino de 11 anos e 11 meses é criança.",
+     "Jovem de 17 anos é adolescente."
+    ],
+    "macete": "Criança: até 12 incompletos.",
+    "atencao": "No dia do aniversário de 12 anos, a pessoa passa a ser adolescente."
+   },
+   "dica": "Pense no limite entre infância e adolescência na lei.",
+   "dicaBolso": "Criança: até 12 anos incompletos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.069/1990 (ECA)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O princípio da prioridade absoluta, previsto no ECA e na Constituição, determina que a garantia dos direitos de crianças e adolescentes seja assegurada por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "família, comunidade, sociedade em geral e poder público."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas o Estado, pois a família e a sociedade não têm dever algum."
+    },
+    {
+     "letra": "C",
+     "texto": "somente a família, com o Estado atuando em casos de pobreza."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas as escolas, que devem cuidar de todos os direitos da criança."
+    },
+    {
+     "letra": "E",
+     "texto": "somente o Conselho Tutelar, que responde por todos os direitos."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 4º do ECA impõe à família, à comunidade, à sociedade em geral e ao poder público o dever de assegurar, com absoluta prioridade, os direitos da criança e do adolescente. A prioridade inclui primazia de receber proteção e socorro e precedência no atendimento.",
+   "aula": {
+    "titulo": "Prioridade absoluta",
+    "texto": "O **art. 4º** do ECA fixa o dever **compartilhado** de **família, comunidade, sociedade e poder público**. A **prioridade absoluta** inclui: **proteção e socorro em primeiro lugar**, **precedência no atendimento**, **preferência na formulação de políticas** e **destinação privilegiada de recursos**. É a **doutrina da proteção integral**.",
+    "exemplos": [
+     "Prioridade no atendimento em um posto de saúde.",
+     "Recursos do orçamento para programas da infância."
+    ],
+    "macete": "Prioridade absoluta: dever de todos.",
+    "atencao": "O dever não é só do Estado: é compartilhado."
+   },
+   "dica": "Pense em quantos agentes a lei convoca para cuidar da infância.",
+   "dicaBolso": "Art. 4º: família, comunidade, sociedade e Estado.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.069/1990 (ECA)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Entre as medidas socioeducativas previstas no ECA para o adolescente autor de ato infracional, inclui-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a suspensão do poder familiar dos pais."
+    },
+    {
+     "letra": "B",
+     "texto": "a liberdade assistida."
+    },
+    {
+     "letra": "C",
+     "texto": "a pena de reclusão em presídio comum."
+    },
+    {
+     "letra": "D",
+     "texto": "a multa a ser paga pela família."
+    },
+    {
+     "letra": "E",
+     "texto": "a perda da guarda da criança acolhida."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 112 do ECA prevê: advertência, obrigação de reparar o dano, prestação de serviços à comunidade, liberdade assistida, inserção em regime de semiliberdade e internação em estabelecimento educacional. A multa e a reclusão não são medidas socioeducativas.",
+   "aula": {
+    "titulo": "Rol das medidas socioeducativas",
+    "texto": "As **medidas do art. 112**: **advertência**, **obrigação de reparar o dano**, **prestação de serviços à comunidade (PSC)**, **liberdade assistida (LA)**, **semiliberdade** e **internação**. As quatro primeiras são em **meio aberto** ; **semiliberdade e internação** restringem a liberdade.",
+    "exemplos": [
+     "Adolescente cumprindo PSC em uma escola.",
+     "Adolescente em liberdade assistida com acompanhamento semanal."
+    ],
+    "macete": "Seis medidas: da advertência à internação.",
+    "atencao": "Presídio comum e multa não aparecem entre as medidas."
+   },
+   "dica": "Separe o que é medida educativa do que é pena do direito penal de adultos.",
+   "dicaBolso": "Medidas: advertência, reparação, PSC, LA, semiliberdade, internação.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.069/1990 (ECA)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo o ECA, a medida de internação do adolescente está sujeita aos princípios de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "gravidade, rotina e semelhança com a pena do adulto."
+    },
+    {
+     "letra": "B",
+     "texto": "indeterminação, prioridade e uso como primeira opção."
+    },
+    {
+     "letra": "C",
+     "texto": "isolamento, sigilo e vedação de contato com a família."
+    },
+    {
+     "letra": "D",
+     "texto": "castigo, exemplo à sociedade e prazo mínimo de cinco anos."
+    },
+    {
+     "letra": "E",
+     "texto": "brevidade, excepcionalidade e respeito à condição peculiar de pessoa em desenvolvimento."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 121 do ECA submete a internação aos princípios de brevidade, excepcionalidade e respeito à condição peculiar da pessoa em desenvolvimento. Seu prazo não pode ultrapassar três anos, e a medida deve ser reavaliada no máximo a cada seis meses.",
+   "aula": {
+    "titulo": "Princípios da internação",
+    "texto": "A **internação** é medida **privativa de liberdade**, regida por **brevidade**, **excepcionalidade** e **respeito à condição peculiar de pessoa em desenvolvimento**. **Prazo máximo: 3 anos**. **Reavaliação** no máximo **a cada 6 meses**. A **liberação** é **compulsória aos 21 anos**.",
+    "exemplos": [
+     "Reavaliação semestral do adolescente internado.",
+     "Escolha de medida em meio aberto antes da internação."
+    ],
+    "macete": "Internação: breve e excepcional.",
+    "atencao": "A internação não é a primeira opção: só em casos graves."
+   },
+   "dica": "Pense no que a lei exige de uma medida que priva a liberdade de um adolescente.",
+   "dicaBolso": "Internação: brevidade e excepcionalidade.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.069/1990 (ECA)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A medida socioeducativa de prestação de serviços à comunidade consiste na realização de tarefas gratuitas de interesse geral, por período não excedente a seis meses, em jornada máxima de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "oito horas diárias, mesmo que prejudiquem a escola do adolescente."
+    },
+    {
+     "letra": "B",
+     "texto": "quarenta horas semanais, em prejuízo do trabalho protegido."
+    },
+    {
+     "letra": "C",
+     "texto": "duas horas mensais, apenas aos sábados e feriados."
+    },
+    {
+     "letra": "D",
+     "texto": "oito horas semanais, sem prejudicar a escola ou o trabalho."
+    },
+    {
+     "letra": "E",
+     "texto": "vinte horas diárias, em escala de plantão contínuo."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 117 do ECA limita a prestação de serviços à comunidade a seis meses e a jornada máxima a oito horas semanais, aos sábados, domingos e feriados ou em dias úteis, de modo que não prejudique a escola nem o trabalho.",
+   "aula": {
+    "titulo": "Prestação de serviços à comunidade",
+    "texto": "**PSC**: tarefas **gratuitas e de interesse geral**, em **hospitais, escolas, entidades assistenciais** e outros. **Prazo máximo: 6 meses**. **Jornada máxima: 8 horas semanais**. As tarefas são **atribuídas conforme as aptidões** do adolescente e **não podem prejudicar** a **escola** e o **trabalho**.",
+    "exemplos": [
+     "Adolescente ajudando em uma horta comunitária aos sábados.",
+     "Tarefa adequada às aptidões do jovem."
+    ],
+    "macete": "PSC: 6 meses e 8 horas por semana.",
+    "atencao": "A jornada é semanal, e não diária."
+   },
+   "dica": "O limite protege a escola e o trabalho do adolescente.",
+   "dicaBolso": "PSC: até 6 meses, 8 horas semanais.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.069/1990 (ECA)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A liberdade assistida tem prazo mínimo de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "seis meses, podendo ser prorrogada ou substituída."
+    },
+    {
+     "letra": "B",
+     "texto": "um ano, sem possibilidade de prorrogação."
+    },
+    {
+     "letra": "C",
+     "texto": "três meses, sem possibilidade de substituição."
+    },
+    {
+     "letra": "D",
+     "texto": "dois anos, com revisão apenas ao final do prazo."
+    },
+    {
+     "letra": "E",
+     "texto": "trinta dias, prorrogável uma única vez por igual período."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 118, § 2º, do ECA fixa o prazo mínimo de seis meses para a liberdade assistida, podendo ser prorrogada, revogada ou substituída por outra medida, ouvidos o orientador, o Ministério Público e o defensor. Um orientador acompanha o adolescente.",
+   "aula": {
+    "titulo": "Liberdade assistida",
+    "texto": "Na **liberdade assistida**, um **orientador** acompanha, auxilia e orienta o adolescente. **Prazo mínimo: 6 meses**, que pode ser **prorrogado, revogado ou substituído**. O orientador promove a **frequência escolar**, a **profissionalização** e a **inserção no mercado de trabalho**, além de apoiar a **família**.",
+    "exemplos": [
+     "Acompanhamento semanal por um orientador do CREAS.",
+     "Apoio à matrícula escolar do adolescente."
+    ],
+    "macete": "LA: mínimo de seis meses, com orientador.",
+    "atencao": "O prazo é mínimo, e não máximo."
+   },
+   "dica": "Lembre que PSC tem máximo e LA tem mínimo.",
+   "dicaBolso": "Liberdade assistida: prazo mínimo de seis meses.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.069/1990 (ECA)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei 12.594/2012 (Sinase), cabe aos municípios, em relação ao atendimento socioeducativo, criar e manter:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "unidades de internação para qualquer adolescente do estado."
+    },
+    {
+     "letra": "B",
+     "texto": "o sistema nacional de informações, com regras iguais em todo o país."
+    },
+    {
+     "letra": "C",
+     "texto": "a política nacional de atendimento, com normas gerais para os estados."
+    },
+    {
+     "letra": "D",
+     "texto": "programas de atendimento para a execução das medidas em meio aberto."
+    },
+    {
+     "letra": "E",
+     "texto": "o poder de aplicar as medidas socioeducativas aos adolescentes."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Pelo art. 5º do Sinase, compete aos municípios criar e manter programas de atendimento para a execução das medidas socioeducativas em meio aberto, isto é, prestação de serviços à comunidade e liberdade assistida. Os estados cuidam da internação e da semiliberdade.",
+   "aula": {
+    "titulo": "Divisão de competências no Sinase",
+    "texto": "A **União** coordena a política nacional. Os **estados** executam **internação e semiliberdade**. Os **municípios** executam o **meio aberto**: **PSC** e **liberdade assistida**. Quem **aplica** a medida é o **juiz**; o município **executa**.",
+    "exemplos": [
+     "CREAS municipal acompanhando adolescente em liberdade assistida.",
+     "Unidade estadual de internação."
+    ],
+    "macete": "Município: meio aberto; estado: meio fechado.",
+    "atencao": "Aplicar a medida é papel do juiz; executar o meio aberto é do município."
+   },
+   "dica": "Lembre que União, estados e municípios têm tarefas diferentes no Sinase.",
+   "dicaBolso": "Sinase: município executa o meio aberto.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 12.594/2012 (Sinase)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No Sinase, o Plano Individual de Atendimento (PIA) é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o documento policial que registra o ato infracional praticado pelo adolescente."
+    },
+    {
+     "letra": "B",
+     "texto": "o boletim de ocorrência que decide a medida socioeducativa aplicável."
+    },
+    {
+     "letra": "C",
+     "texto": "o plano de atendimento feito com o adolescente e a família."
+    },
+    {
+     "letra": "D",
+     "texto": "a sentença do juiz que fixa a medida e o prazo máximo de cumprimento."
+    },
+    {
+     "letra": "E",
+     "texto": "o prontuário médico, de acesso restrito aos profissionais de saúde."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O PIA é o instrumento de previsão, registro e gestão das atividades a serem desenvolvidas com o adolescente (art. 52 do Sinase). É elaborado pela equipe técnica, com participação do adolescente e de sua família, e orienta metas, atividades e a avaliação da medida.",
+   "aula": {
+    "titulo": "Plano Individual de Atendimento",
+    "texto": "O **PIA** é **individual** e **obrigatório** na execução das medidas. Define **metas**, **atividades** (escola, saúde, profissionalização, cultura, esporte) e **compromissos** da **família**. É **elaborado pela equipe técnica** com o **adolescente e a família** e é **revisto** a cada **avaliação** da medida.",
+    "exemplos": [
+     "Plano que inclui matrícula escolar e curso profissionalizante.",
+     "Revisão do PIA com a família a cada avaliação."
+    ],
+    "macete": "PIA: plano feito com o adolescente.",
+    "atencao": "O PIA é construído com o adolescente e a família, e não imposto."
+   },
+   "dica": "Pense em um documento construído junto com quem é atendido.",
+   "dicaBolso": "PIA: plano do atendimento, com o adolescente e a família.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 12.594/2012 (Sinase)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O Conselho Tutelar, segundo o ECA, é um órgão:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "temporário e subordinado ao juiz, com poder de decretar medidas privativas de liberdade."
+    },
+    {
+     "letra": "B",
+     "texto": "permanente e autônomo, não jurisdicional, que zela pelos direitos da criança."
+    },
+    {
+     "letra": "C",
+     "texto": "jurisdicional e vinculado ao Ministério Público, com função de julgar infrações."
+    },
+    {
+     "letra": "D",
+     "texto": "privado e mantido por doações, sem vinculação ao município."
+    },
+    {
+     "letra": "E",
+     "texto": "ligado à polícia, com competência de apreender adolescentes infratores."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 131 define o Conselho Tutelar como órgão permanente e autônomo, não jurisdicional, encarregado pela sociedade de zelar pelo cumprimento dos direitos da criança e do adolescente. Seus membros são escolhidos pela comunidade local.",
+   "aula": {
+    "titulo": "Conselho Tutelar",
+    "texto": "O **Conselho Tutelar** é **permanente** (não some a cada gestão), **autônomo** e **não jurisdicional** (**não julga**). Existe **ao menos um por município**, com **cinco membros** eleitos pela comunidade. Aplica **medidas de proteção** a crianças e **medidas a pais ou responsáveis**, **requisita serviços** e **encaminha ao Ministério Público** os casos de sua alçada.",
+    "exemplos": [
+     "Denúncia de maus-tratos recebida pelo Conselho Tutelar.",
+     "Requisição de vaga em creche pelo Conselho."
+    ],
+    "macete": "Tutelar: permanente, autônomo, sem julgar.",
+    "atencao": "O Conselho Tutelar não é órgão do Judiciário e não aplica medidas socioeducativas."
+   },
+   "dica": "Lembre que quem julga é o juiz.",
+   "dicaBolso": "Conselho Tutelar: permanente, autônomo e não jurisdicional.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.069/1990 (ECA)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No Sistema Único de Assistência Social (SUAS), as ações da LOAS são organizadas em dois níveis de proteção:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "proteção social primária e proteção judicial."
+    },
+    {
+     "letra": "B",
+     "texto": "proteção social preventiva e proteção penal."
+    },
+    {
+     "letra": "C",
+     "texto": "proteção social federal e proteção social municipal."
+    },
+    {
+     "letra": "D",
+     "texto": "proteção social pública e proteção social privada."
+    },
+    {
+     "letra": "E",
+     "texto": "proteção social básica e proteção social especial."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A LOAS organiza o SUAS em proteção social básica, voltada à prevenção de riscos e ao fortalecimento de vínculos, e proteção social especial, para situações de violação de direitos ou risco pessoal e social. A especial se divide em média e alta complexidade.",
+   "aula": {
+    "titulo": "Níveis de proteção do SUAS",
+    "texto": "**Proteção social básica**: **prevenção** de riscos e **fortalecimento de vínculos** (**CRAS**). **Proteção social especial**: situações de **violação de direitos**, de **média complexidade** (**CREAS**) e de **alta complexidade** (**acolhimento**). Ambas atuam em rede e sob o princípio da **matricialidade sociofamiliar**.",
+    "exemplos": [
+     "Grupo de convivência de idosos no CRAS.",
+     "Atendimento a vítima de violência no CREAS."
+    ],
+    "macete": "Básica previne; especial protege.",
+    "atencao": "Alta complexidade envolve acolhimento institucional ou familiar."
+   },
+   "dica": "Os dois níveis seguem a ideia de prevenção e proteção.",
+   "dicaBolso": "SUAS: proteção básica e especial.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.742/1993 (LOAS)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O Serviço de Proteção e Atendimento Integral à Família (PAIF) é ofertado, obrigatoriamente, no:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Centro de Referência Especializado de Assistência Social (CREAS)."
+    },
+    {
+     "letra": "B",
+     "texto": "Conselho Tutelar, com atendimento no balcão do órgão."
+    },
+    {
+     "letra": "C",
+     "texto": "Centro de Atenção Psicossocial (CAPS), na rede de saúde mental."
+    },
+    {
+     "letra": "D",
+     "texto": "Unidade de acolhimento institucional para crianças e adolescentes."
+    },
+    {
+     "letra": "E",
+     "texto": "Centro de Referência de Assistência Social (CRAS)."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A Tipificação Nacional dos Serviços Socioassistenciais estabelece que o PAIF é serviço de proteção social básica, executado de forma obrigatória no CRAS. Já o PAEFI, voltado a famílias com direitos violados, é ofertado no CREAS.",
+   "aula": {
+    "titulo": "CRAS e PAIF",
+    "texto": "O **CRAS** é a **porta de entrada** do SUAS e executa o **PAIF** (**proteção básica**). Também organiza o **Serviço de Convivência e Fortalecimento de Vínculos (SCFV)**. No **CREAS** ficam o **PAEFI** e o serviço de **medidas socioeducativas em meio aberto** (média complexidade).",
+    "exemplos": [
+     "Família beneficiária do Bolsa Família acompanhada no CRAS.",
+     "Oficinas de convivência para crianças no CRAS."
+    ],
+    "macete": "CRAS: PAIF; CREAS: PAEFI.",
+    "atencao": "Não confunda PAIF (CRAS) com PAEFI (CREAS)."
+   },
+   "dica": "Lembre onde o trabalho social com famílias é organizado, perto da moradia.",
+   "dicaBolso": "PAIF: serviço obrigatório do CRAS.",
+   "fonte": "Autoral (Fuse Aprova). Base: Tipificação Nacional dos Serviços Socioassistenciais (Resolução CNAS 109/2009)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O serviço de proteção social a adolescentes em cumprimento de medida socioeducativa de liberdade assistida e de prestação de serviços à comunidade é ofertado, na Tipificação Nacional, no:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Centro de Referência de Assistência Social (CRAS), como serviço básico."
+    },
+    {
+     "letra": "B",
+     "texto": "Centro de Referência Especializado de Assistência Social (CREAS)."
+    },
+    {
+     "letra": "C",
+     "texto": "Centro de Atenção Psicossocial (CAPS), na rede de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "Centro de Convivência de Idosos, na proteção social básica."
+    },
+    {
+     "letra": "E",
+     "texto": "Unidade de internação estadual, na alta complexidade."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A Tipificação coloca o serviço de proteção social a adolescentes em cumprimento de medida socioeducativa em meio aberto (LA e PSC) na proteção social especial de média complexidade, ofertado no CREAS. O CRAS atua na prevenção.",
+   "aula": {
+    "titulo": "CREAS e o meio aberto",
+    "texto": "O **CREAS** atende **famílias e indivíduos com direitos violados**: **PAEFI**, **abordagem social**, serviço para **pessoas com deficiência, idosos e suas famílias** e o serviço de **medidas socioeducativas em meio aberto (LA e PSC)**. É **proteção especial de média complexidade**.",
+    "exemplos": [
+     "Orientador social do CREAS acompanhando um adolescente em LA.",
+     "Encaminhamento de adolescente em PSC para entidade parceira."
+    ],
+    "macete": "Meio aberto: CREAS.",
+    "atencao": "Educadores sociais no CREAS atuam em equipe com psicólogo e assistente social."
+   },
+   "dica": "Medida em meio aberto exige acompanhamento especializado, não apenas prevenção.",
+   "dicaBolso": "Medida em meio aberto: serviço do CREAS.",
+   "fonte": "Autoral (Fuse Aprova). Base: Tipificação Nacional dos Serviços Socioassistenciais (Resolução CNAS 109/2009)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Segundo o ECA, o ato infracional praticado por uma criança, ou seja, por pessoa com menos de doze anos, sujeita-a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "às medidas socioeducativas de internação, em unidade de semiliberdade."
+    },
+    {
+     "letra": "B",
+     "texto": "à pena de reclusão, reduzida pela metade, em estabelecimento próprio."
+    },
+    {
+     "letra": "C",
+     "texto": "à prestação de serviços à comunidade, cumprida em meio aberto."
+    },
+    {
+     "letra": "D",
+     "texto": "às medidas de proteção, e não às medidas socioeducativas."
+    },
+    {
+     "letra": "E",
+     "texto": "a nenhuma medida, pois a criança nunca é atendida pela rede de proteção."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Ato infracional é a conduta descrita como crime ou contravenção penal (art. 103). Quando a prática é de criança, aplicam-se as medidas de proteção do art. 101 (art. 105), e não as socioeducativas, e o atendimento fica a cargo do Conselho Tutelar.",
+   "aula": {
+    "titulo": "Ato infracional",
+    "texto": "**Ato infracional** é a **conduta descrita como crime ou contravenção** (art. 103). **Adolescente** (12 a 18 anos): **medidas socioeducativas** (art. 112). **Criança** (menor de 12): **medidas de proteção** (art. 101), aplicadas pelo **Conselho Tutelar**. **Menores de 18** são **inimputáveis** penalmente.",
+    "exemplos": [
+     "Criança de 10 anos que furta: encaminhamento ao Conselho Tutelar.",
+     "Adolescente de 15 anos que pratica roubo: medida socioeducativa."
+    ],
+    "macete": "Criança: proteção; adolescente: socioeducativa.",
+    "atencao": "Inimputável não significa impunidade: há medidas específicas."
+   },
+   "dica": "Pense na idade da pessoa.",
+   "dicaBolso": "Ato de criança: medidas de proteção.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.069/1990 (ECA)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A internação, segundo o ECA, não pode ser aplicada quando houver outra medida adequada, e só é cabível quando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o ato envolve grave ameaça ou violência, ou há reiteração grave."
+    },
+    {
+     "letra": "B",
+     "texto": "o adolescente não quiser frequentar a escola, mesmo sem ato infracional."
+    },
+    {
+     "letra": "C",
+     "texto": "a família não tiver renda suficiente para manter o adolescente em casa."
+    },
+    {
+     "letra": "D",
+     "texto": "o ato for uma infração de menor gravidade, praticada pela primeira vez."
+    },
+    {
+     "letra": "E",
+     "texto": "o adolescente discordar da advertência aplicada pelo juiz."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 122 limita a internação aos atos cometidos com grave ameaça ou violência a pessoa, à reiteração no cometimento de outras infrações graves e ao descumprimento reiterado e injustificável de medida anteriormente imposta. A medida nunca é aplicada por falta de recursos da família.",
+   "aula": {
+    "titulo": "Hipóteses de internação",
+    "texto": "A **internação** só cabe quando: **ato com grave ameaça ou violência**, **reiteração de infrações graves** ou **descumprimento reiterado e injustificável** de medida anterior (neste caso, **no máximo 3 meses**). **Pobreza** da família **nunca** justifica **internação**. O adolescente tem direito a **escola** e **atividades pedagógicas**.",
+    "exemplos": [
+     "Internação por ato com violência contra a pessoa.",
+     "Medida em meio aberto para infração sem violência."
+    ],
+    "macete": "Internação: só em casos graves.",
+    "atencao": "A internação é exceção, e a falta de renda familiar não é motivo."
+   },
+   "dica": "Lembre que a internação é exceção e tem hipóteses fechadas na lei.",
+   "dicaBolso": "Internação: ato grave, reiteração ou descumprimento.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.069/1990 (ECA)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O Serviço de Convivência e Fortalecimento de Vínculos (SCFV), da proteção social básica, tem caráter:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "punitivo, com a finalidade de aplicar medidas aos adolescentes infratores."
+    },
+    {
+     "letra": "B",
+     "texto": "assistencialista, com a entrega apenas de cestas básicas às famílias."
+    },
+    {
+     "letra": "C",
+     "texto": "preventivo e proativo, com atividades em grupos por faixa etária."
+    },
+    {
+     "letra": "D",
+     "texto": "clínico, com atendimento individual e restrito à saúde mental."
+    },
+    {
+     "letra": "E",
+     "texto": "judicial, com audiências conduzidas por juiz e promotor de justiça."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A Tipificação define o SCFV como serviço realizado em grupos, organizado por ciclos de vida, com caráter preventivo e proativo. Complementa o trabalho social com famílias do PAIF e previne a ruptura de vínculos.",
+   "aula": {
+    "titulo": "Convivência e fortalecimento de vínculos",
+    "texto": "O **SCFV** é serviço de **proteção social básica**, com **atividades em grupo** por **faixa etária** (crianças, adolescentes, jovens, adultos e idosos). Tem **caráter preventivo e proativo** e estimula a **convivência**, a **participação** e o **fortalecimento de vínculos**. Atua **articulado ao PAIF**, no **CRAS** ou em unidades referenciadas a ele.",
+    "exemplos": [
+     "Oficinas de arte e esporte para adolescentes de um bairro.",
+     "Grupo de convivência de idosos com atividades culturais."
+    ],
+    "macete": "SCFV: grupos, prevenção e vínculos.",
+    "atencao": "O foco é prevenir riscos e fortalecer os laços, e não punir."
+   },
+   "dica": "Pense no nome do serviço: o que ele busca fortalecer?",
+   "dicaBolso": "SCFV: serviço preventivo em grupos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Tipificação Nacional dos Serviços Socioassistenciais (Resolução CNAS 109/2009)",
+   "dificuldade": 2
+  }
+ ]
+}

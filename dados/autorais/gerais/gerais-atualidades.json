@@ -1,0 +1,1651 @@
+{
+ "assunto": "gerais-atualidades",
+ "nome": "Atualidades",
+ "cargos": [
+  "todos"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Em novembro de 2025, a conferência do clima da ONU (COP30) foi realizada em qual cidade brasileira?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Rio de Janeiro, no Rio de Janeiro"
+    },
+    {
+     "letra": "B",
+     "texto": "Brasília, no Distrito Federal"
+    },
+    {
+     "letra": "C",
+     "texto": "Belém, no Pará"
+    },
+    {
+     "letra": "D",
+     "texto": "Manaus, no Amazonas"
+    },
+    {
+     "letra": "E",
+     "texto": "São Paulo, em São Paulo"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A COP30 aconteceu em Belém (PA), cidade da Amazônia, e terminou em 22 de novembro de 2025. As outras cidades citadas não foram sede da conferência.",
+   "aula": {
+    "titulo": "COP30 em Belém",
+    "texto": "A **COP** é a Conferência das Partes da Convenção do Clima da ONU. A **COP30** foi sediada em **Belém (PA)**, em novembro de 2025, e o Brasil exerceu a presidência da conferência. A escolha da Amazônia deu destaque às **florestas** no debate climático.",
+    "exemplos": [
+     "Sede: Belém, no Pará.",
+     "Mês: novembro de 2025."
+    ],
+    "macete": "COP30 = Belém, a porta da Amazônia.",
+    "atencao": "Não confunda com a COP28 (Dubai) e a COP29 (Baku)."
+   },
+   "dica": "Pense na cidade amazônica escolhida para dar destaque às florestas.",
+   "dicaBolso": "COP30: **Belém (PA)**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Brasil, COP30: acordo climático deixa de fora combustíveis fósseis, 22/11/2025.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O documento final da COP30, aprovado em Belém em novembro de 2025, foi criticado por não incluir:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma menção ao abandono dos combustíveis fósseis"
+    },
+    {
+     "letra": "B",
+     "texto": "qualquer recurso para a adaptação climática"
+    },
+    {
+     "letra": "C",
+     "texto": "a participação de países em desenvolvimento"
+    },
+    {
+     "letra": "D",
+     "texto": "o apoio financeiro aos países mais pobres"
+    },
+    {
+     "letra": "E",
+     "texto": "o tema da adaptação às mudanças do clima"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A Agência Brasil noticiou que o acordo final ficou sem citar o abandono dos combustíveis fósseis, apesar da pressão de dezenas de países. O texto tratou de adaptação e de financiamento, por isso as demais alternativas estão erradas.",
+   "aula": {
+    "titulo": "Resultado da COP30",
+    "texto": "O acordo da COP30 reforçou a **adaptação climática** e o **financiamento** aos países pobres, mas **não mencionou** o fim dos **combustíveis fósseis**, o que gerou críticas de ONGs e de vários países. O governo brasileiro destacou, por outro lado, as 29 decisões do chamado **Pacote de Belém**.",
+    "exemplos": [
+     "Ponto criticado: ausência dos combustíveis fósseis.",
+     "Ponto positivo: maior financiamento à adaptação."
+    ],
+    "macete": "Fóssil ficou de fora; adaptação entrou.",
+    "atencao": "Leia o enunciado: pergunta o que NÃO foi incluído."
+   },
+   "dica": "Qual fonte de energia ficou sem menção, segundo as críticas?",
+   "dicaBolso": "COP30: **sem** menção aos **fósseis**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Brasil, COP30: acordo climático deixa de fora combustíveis fósseis, 22/11/2025.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Durante a COP30, o Brasil lançou em Belém o fundo TFFF (Florestas Tropicais para Sempre). Qual é o objetivo dele?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Financiar a construção de usinas a carvão"
+    },
+    {
+     "letra": "B",
+     "texto": "Comprar créditos de plástico reciclado"
+    },
+    {
+     "letra": "C",
+     "texto": "Subsidiar a exploração de petróleo na Amazônia"
+    },
+    {
+     "letra": "D",
+     "texto": "Substituir a Organização das Nações Unidas"
+    },
+    {
+     "letra": "E",
+     "texto": "Pagar a países que mantêm suas florestas tropicais em pé"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O TFFF funciona como um fundo que remunera países e guardiões florestais pela floresta preservada. Não financia fósseis nem substitui a ONU.",
+   "aula": {
+    "titulo": "Fundo TFFF",
+    "texto": "O **TFFF** (Tropical Forest Forever Facility) foi lançado em **Belém**, em 6 de novembro de 2025, com a meta de mobilizar cerca de **US$ 125 bilhões**. A ideia é **pagar** por hectare de floresta **preservada**, e não apenas punir o desmatamento.",
+    "exemplos": [
+     "Lançamento: Belém, durante a COP30.",
+     "Lógica: pagamento por floresta em pé."
+    ],
+    "macete": "TFFF = pagar para a floresta ficar de pé.",
+    "atencao": "Observe a palavra Florestas no nome do fundo."
+   },
+   "dica": "O nome já diz: florestas para sempre.",
+   "dicaBolso": "TFFF: **paga** por floresta **em pé**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Brasil, Entenda como funciona o Fundo Florestas Tropicais para Sempre, 06/11/2025.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a estimativa do Inpe (Prodes) para agosto de 2024 a julho de 2025, o desmatamento na Amazônia Legal, em relação ao período anterior:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "subiu cerca de 11%, a maior taxa em 11 anos"
+    },
+    {
+     "letra": "B",
+     "texto": "caiu cerca de 11%, a terceira menor taxa da série"
+    },
+    {
+     "letra": "C",
+     "texto": "ficou exatamente igual ao do período anterior"
+    },
+    {
+     "letra": "D",
+     "texto": "caiu 90%, quase zerando"
+    },
+    {
+     "letra": "E",
+     "texto": "dobrou, com 12 mil km² desmatados"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A estimativa foi de 5.796 km², queda de 11,08%, a terceira menor taxa da série iniciada em 1988. As demais alternativas contrariam esse resultado.",
+   "aula": {
+    "titulo": "Prodes e desmatamento",
+    "texto": "O **Prodes**, do **Inpe**, mede anualmente o desmatamento por corte raso na Amazônia, de **agosto a julho**. Em 2025 a estimativa foi de **5.796 km²**, com queda de **11,08%**, o terceiro menor valor da série iniciada em 1988.",
+    "exemplos": [
+     "Período: ago/2024 a jul/2025.",
+     "Queda: 11,08%."
+    ],
+    "macete": "Prodes = Inpe, medido de agosto a julho.",
+    "atencao": "O Prodes é estimativa; o valor consolidado pode mudar."
+   },
+   "dica": "Houve queda ou alta? Lembre das notícias antes da COP30.",
+   "dicaBolso": "Prodes 2025: **-11%**, 3ª menor taxa da série.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Gov, Em 2025, desmatamento tem redução de 11,08% na Amazônia e 11,49% no Cerrado, 30/10/2025.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Organização Meteorológica Mundial (OMM) confirmou, em janeiro de 2026, que o ano de 2025 foi:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o ano mais quente da história, superando 2024"
+    },
+    {
+     "letra": "B",
+     "texto": "o ano mais frio da última década"
+    },
+    {
+     "letra": "C",
+     "texto": "o quinto ano mais quente já registrado"
+    },
+    {
+     "letra": "D",
+     "texto": "um dos três anos mais quentes já registrados"
+    },
+    {
+     "letra": "E",
+     "texto": "um ano dentro da média do século XX"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A OMM consolidou oito conjuntos de dados: seis colocam 2025 como o terceiro ano mais quente e dois como o segundo, o que o deixa entre os três mais quentes da série. O aquecimento vem do acúmulo de gases de efeito estufa.",
+   "aula": {
+    "titulo": "Clima global em 2025",
+    "texto": "A **OMM** é o órgão da **ONU** que reúne dados do clima. Em 2025, mesmo com **La Niña** (fase mais fria), a temperatura média ficou cerca de **1,44 °C** acima da média de 1850-1900. Os anos de **2023 a 2025** foram os três mais quentes da série, e os **11 anos** mais recentes foram os 11 mais quentes.",
+    "exemplos": [
+     "2025: entre os três mais quentes.",
+     "Anomalia: cerca de 1,44 °C."
+    ],
+    "macete": "2023, 2024 e 2025: o pódio do calor.",
+    "atencao": "O ranking exato varia conforme o conjunto de dados (2º ou 3º lugar)."
+   },
+   "dica": "Pense no pódio dos anos mais quentes, e não em um único recorde.",
+   "dicaBolso": "2025: entre os **3** anos mais quentes.",
+   "fonte": "Autoral (Fuse Aprova). Base: ONU News, OMM confirma 2025 como um dos anos mais quentes já registrados, 14/01/2026.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em junho de 2025, o Copom elevou a taxa Selic para 15% ao ano. Esse tipo de aumento tem como objetivo principal:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "estimular o consumo, barateando o crédito"
+    },
+    {
+     "letra": "B",
+     "texto": "reduzir o salário mínimo do país"
+    },
+    {
+     "letra": "C",
+     "texto": "conter a inflação, encarecendo o crédito"
+    },
+    {
+     "letra": "D",
+     "texto": "financiar a construção de rodovias"
+    },
+    {
+     "letra": "E",
+     "texto": "baixar o preço do dólar a zero"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Juros mais altos encarecem o crédito e desaceleram a demanda, o que ajuda a segurar os preços. Reduzir os juros faria o oposto.",
+   "aula": {
+    "titulo": "Selic e inflação",
+    "texto": "A **Selic** é a taxa básica de juros definida pelo **Copom**, do **Banco Central**. Subir a Selic **encarece o crédito**, reduz o consumo e **combate a inflação**. Em 2025 ela chegou a **15% ao ano**, o maior patamar desde 2006.",
+    "exemplos": [
+     "Selic alta: crédito mais caro.",
+     "Selic baixa: crédito mais barato."
+    ],
+    "macete": "Juro sobe, inflação desce.",
+    "atencao": "Selic é meta de juros, não é o juro cobrado em todo empréstimo."
+   },
+   "dica": "Pense no que o Banco Central faz quando os preços sobem demais.",
+   "dicaBolso": "Selic **alta** = **freio** na inflação.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Brasil, Copom eleva juros básicos da economia para 15% ao ano, 18/06/2025.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em dezembro de 2026, o IBGE revisou o crescimento do PIB brasileiro de 2025, divulgado antes como 2,3%. O novo número ficou em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2,5%"
+    },
+    {
+     "letra": "B",
+     "texto": "0,5%"
+    },
+    {
+     "letra": "C",
+     "texto": "3,4%"
+    },
+    {
+     "letra": "D",
+     "texto": "5,0%"
+    },
+    {
+     "letra": "E",
+     "texto": "7,2%"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Em 2 de dezembro de 2026 o IBGE elevou o crescimento do PIB de 2025 de 2,3% para 2,5%, ao incorporar novas fontes de dados, com destaque para a revisão dos serviços (de 1,8% para 2,2%).",
+   "aula": {
+    "titulo": "PIB brasileiro em 2025",
+    "texto": "O **PIB** soma o valor de tudo que o país produz em um ano. Em **março de 2026** o IBGE divulgou alta de **2,3%** em 2025. Em **dezembro de 2026**, como faz todo ano, o instituto **revisou** o dado com novas fontes e o crescimento passou a **2,5%**.",
+    "exemplos": [
+     "Divulgação inicial: +2,3%.",
+     "Revisão de dezembro: +2,5%."
+    ],
+    "macete": "2,3% na primeira conta; 2,5% na revisão.",
+    "atencao": "O PIB per capita é outro indicador."
+   },
+   "dica": "Foi uma revisão de dezembro, feita com dados novos.",
+   "dicaBolso": "PIB 2025 revisado: **+2,5%**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Brasil, IBGE revisa crescimento da economia em 2025 de 2,3% para 2,5%, 02/12/2026.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O setor agropecuário cresceu 10,4% no PIB de 2025, segundo a revisão do IBGE de dezembro de 2026 (eram 11,7% na primeira divulgação). O que mais contribuiu para esse resultado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A quebra de safra por seca no Sul"
+    },
+    {
+     "letra": "B",
+     "texto": "O fim das exportações de carne bovina"
+    },
+    {
+     "letra": "C",
+     "texto": "A redução da área plantada de grãos"
+    },
+    {
+     "letra": "D",
+     "texto": "A queda na produção de milho e soja"
+    },
+    {
+     "letra": "E",
+     "texto": "As safras recordes de soja e de milho"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Segundo o IBGE, as safras recordes de milho (+23,6%) e soja (+14,6%) puxaram a agropecuária, que liderou o crescimento do PIB em 2025.",
+   "aula": {
+    "titulo": "Agropecuária no PIB",
+    "texto": "O PIB é visto por **setores**: **agropecuária**, **indústria** e **serviços**. Em 2025 a agropecuária cresceu **10,4%** (revisão de dezembro de 2026), contra **2,2%** dos serviços e **1,7%** da indústria, por causa das **safras recordes** de soja e milho.",
+    "exemplos": [
+     "Agropecuária: +10,4% (revisado).",
+     "Serviços: +2,2% (revisado)."
+    ],
+    "macete": "Safra recorde, setor campeão.",
+    "atencao": "Crescimento do PIB e inflação são medidas diferentes."
+   },
+   "dica": "Qual setor depende de safras?",
+   "dicaBolso": "Agro 2025: **+10,4%** (revisado).",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Gov, PIB brasileiro avança pelo quinto ano seguido e cresce 2,3% em 2025, 03/03/2026; Agência Brasil, IBGE revisa crescimento da economia em 2025 de 2,3% para 2,5%, 02/12/2026.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em 2025, o IPCA fechou em 4,26%. Em relação à meta de inflação (centro de 3%, com tolerância de 1,5 ponto percentual), o resultado ficou:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "acima do teto de 4,5%"
+    },
+    {
+     "letra": "B",
+     "texto": "dentro do intervalo, abaixo do teto de 4,5%"
+    },
+    {
+     "letra": "C",
+     "texto": "abaixo do piso de 1,5%"
+    },
+    {
+     "letra": "D",
+     "texto": "exatamente no centro da meta"
+    },
+    {
+     "letra": "E",
+     "texto": "exatamente no teto da meta"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O intervalo vai de 1,5% a 4,5%. Com 4,26%, a inflação ficou dentro dele, abaixo do teto e acima do centro de 3%.",
+   "aula": {
+    "titulo": "IPCA e meta",
+    "texto": "O **IPCA** é a inflação oficial, medida pelo **IBGE**. A meta é **3%** com **margem de 1,5 ponto**, ou seja, de **1,5% a 4,5%**. O IPCA de 2025 foi **4,26%**, o menor desde 2018.",
+    "exemplos": [
+     "Meta: 3% (1,5% a 4,5%).",
+     "IPCA 2025: 4,26%."
+    ],
+    "macete": "Teto 4,5%: 4,26% cabe dentro.",
+    "atencao": "Dentro do intervalo não é o mesmo que no centro."
+   },
+   "dica": "Some e subtraia 1,5 ponto do centro da meta.",
+   "dicaBolso": "IPCA 2025: **4,26%**, **dentro** da meta.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE (Agência de Notícias), IPCA vai a 0,33% em dezembro e fecha o ano em 4,26%, 09/01/2026.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A taxa média anual de desocupação no Brasil em 2025, segundo o IBGE (PNAD Contínua), foi de 5,6%. Isso representou:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a maior taxa da série histórica"
+    },
+    {
+     "letra": "B",
+     "texto": "o mesmo valor de 2024, de 6,6%"
+    },
+    {
+     "letra": "C",
+     "texto": "uma taxa superior a 10%"
+    },
+    {
+     "letra": "D",
+     "texto": "a menor taxa da série histórica, iniciada em 2012"
+    },
+    {
+     "letra": "E",
+     "texto": "o dobro da taxa de 2012"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A taxa caiu 1 ponto percentual frente a 2024 (6,6%) e foi a menor da série da PNAD Contínua. O desemprego não ficou nem igual nem acima de 10%.",
+   "aula": {
+    "titulo": "Desemprego em 2025",
+    "texto": "A **PNAD Contínua**, do **IBGE**, mede a **desocupação** (pessoas que procuram trabalho e não encontram). A média de **2025** foi **5,6%**, a menor da série iniciada em **2012**, e a população ocupada chegou a **103 milhões**.",
+    "exemplos": [
+     "2024: 6,6%.",
+     "2025: 5,6%."
+    ],
+    "macete": "5,6% em 2025: recorde de baixa.",
+    "atencao": "Série começa em 2012, não em anos anteriores."
+   },
+   "dica": "A taxa caiu ou subiu em relação a 2024?",
+   "dicaBolso": "Desemprego 2025: **5,6%**, a menor da série.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE (Agência de Notícias), PNAD Contínua: em 2025, taxa anual de desocupação foi de 5,6% enquanto taxa de subutilização foi 14,5%, 30/01/2026.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A lei sancionada em novembro de 2025, em vigor desde 2026, isenta do Imposto de Renda quem recebe rendimentos mensais de até:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 3 mil"
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 2 mil"
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 5 mil"
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 7,35 mil"
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 10 mil"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A nova lei isenta quem ganha até R$ 5 mil por mês e dá desconto parcial entre R$ 5.001 e R$ 7.350. A perda de receita é compensada por um imposto mínimo sobre rendas muito altas.",
+   "aula": {
+    "titulo": "Isenção do IR",
+    "texto": "A **Lei** sancionada em **26/11/2025** ampliou a faixa de **isenção** do **Imposto de Renda da Pessoa Física** para **R$ 5 mil** mensais, a partir de **1º de janeiro de 2026**. Há **desconto parcial** até **R$ 7.350** e um **imposto mínimo** para rendas anuais acima de R$ 600 mil.",
+    "exemplos": [
+     "Isento: até R$ 5 mil.",
+     "Desconto parcial: até R$ 7.350."
+    ],
+    "macete": "5 mil isento, 7.350 desconto.",
+    "atencao": "O desconto parcial vai até R$ 7.350, mas a isenção total é até R$ 5 mil."
+   },
+   "dica": "Pense no número redondo anunciado pelo governo.",
+   "dicaBolso": "IR zero até **R$ 5 mil**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Planalto (gov.br), Presidente Lula sanciona lei que amplia isenção do Imposto de Renda para quem ganha até R$ 5 mil, 26/11/2025.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na reforma tributária sobre o consumo, o ano de 2026 foi definido como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "um ano de testes, sem aumento efetivo da carga tributária"
+    },
+    {
+     "letra": "B",
+     "texto": "o ano da extinção total do ICMS e do ISS"
+    },
+    {
+     "letra": "C",
+     "texto": "o ano da cobrança integral das alíquotas definitivas"
+    },
+    {
+     "letra": "D",
+     "texto": "o ano do fim do Simples Nacional"
+    },
+    {
+     "letra": "E",
+     "texto": "o ano em que PIS e Cofins dobram de valor"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Em 2026 há alíquotas de teste (0,9% de CBS e 0,1% de IBS) apenas informativas, sem aumento de carga. ICMS e ISS só serão reduzidos a partir de 2029.",
+   "aula": {
+    "titulo": "Reforma tributária do consumo",
+    "texto": "A reforma cria o **IVA dual**: **CBS** (federal) e **IBS** (estados e municípios). **2026** é de **testes**, com alíquotas de **0,9%** (CBS) e **0,1%** (IBS) destacadas na nota. O **PIS/Cofins** acaba em **2027** e **ICMS/ISS** vão sendo reduzidos de **2029 a 2033**.",
+    "exemplos": [
+     "2026: testes.",
+     "2027: fim do PIS/Cofins."
+    ],
+    "macete": "2026 testa, 2027 troca, 2033 conclui.",
+    "atencao": "Teste não significa cobrança extra para o consumidor."
+   },
+   "dica": "Qual palavra define o primeiro ano da reforma?",
+   "dicaBolso": "2026: **ano de testes**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Senado, Ano de 2026 marca implementação da reforma tributária, 02/01/2026.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Em janeiro de 2026, em Assunção, Mercosul e União Europeia assinaram:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma união monetária com moeda única"
+    },
+    {
+     "letra": "B",
+     "texto": "um tratado de defesa militar conjunta"
+    },
+    {
+     "letra": "C",
+     "texto": "um acordo de livre circulação de pessoas sem passaporte"
+    },
+    {
+     "letra": "D",
+     "texto": "um pacto exclusivo de exploração espacial"
+    },
+    {
+     "letra": "E",
+     "texto": "um acordo de associação com livre comércio, após cerca de 26 anos de negociação"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O acordo foi assinado em 17/01/2026 e cria uma área de livre comércio entre os dois blocos, com redução gradual de tarifas. Ainda depende de ratificações.",
+   "aula": {
+    "titulo": "Acordo Mercosul-UE",
+    "texto": "O **Mercosul** reúne países sul-americanos e a **UE** reúne países europeus. As negociações do acordo começaram em **1999** e a assinatura ocorreu em **17/01/2026**, em **Assunção** (Paraguai). Ele prevê a **redução de tarifas** e precisa ser **ratificado** pelos parlamentos.",
+    "exemplos": [
+     "Local: Assunção.",
+     "Início das negociações: 1999."
+    ],
+    "macete": "26 anos de conversa, uma assinatura.",
+    "atencao": "Assinar não é o mesmo que entrar em vigor: falta ratificar."
+   },
+   "dica": "Foi um acordo comercial, não monetário nem militar.",
+   "dicaBolso": "Mercosul-UE: **comércio**, assinado em **2026**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Brasil, Mercosul e União Europeia assinam acordo comercial neste sábado, 17/01/2026.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A 17ª Cúpula do BRICS, realizada em julho de 2025 sob presidência brasileira, teve como sede:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Brasília"
+    },
+    {
+     "letra": "B",
+     "texto": "o Rio de Janeiro"
+    },
+    {
+     "letra": "C",
+     "texto": "Belém"
+    },
+    {
+     "letra": "D",
+     "texto": "São Paulo"
+    },
+    {
+     "letra": "E",
+     "texto": "Salvador"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A cúpula ocorreu em 6 e 7 de julho de 2025, no Museu de Arte Moderna do Rio de Janeiro, e divulgou a Declaração do Rio.",
+   "aula": {
+    "titulo": "BRICS 2025",
+    "texto": "O **BRICS** é um grupo de países emergentes. Em **2025** o Brasil presidiu o bloco, e a cúpula foi no **Rio de Janeiro**, em **6 e 7 de julho**. O encontro defendeu o **multilateralismo** e a **reforma da ONU**.",
+    "exemplos": [
+     "Sede: Rio de Janeiro.",
+     "Documento: Declaração do Rio."
+    ],
+    "macete": "BRICS 2025: Rio; COP30: Belém.",
+    "atencao": "Não confunda com a COP30, que foi em Belém."
+   },
+   "dica": "Cúpula de julho, antes da COP30.",
+   "dicaBolso": "BRICS 2025: **Rio**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Brasil, Declaração do Rio: países do Brics defendem ordem global mais justa, 06/07/2025.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em agosto de 2025, os Estados Unidos passaram a aplicar tarifa de 50% sobre parte dos produtos brasileiros. Esse tipo de medida é um exemplo de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "livre-comércio"
+    },
+    {
+     "letra": "B",
+     "texto": "integração monetária"
+    },
+    {
+     "letra": "C",
+     "texto": "subsídio à exportação"
+    },
+    {
+     "letra": "D",
+     "texto": "protecionismo comercial"
+    },
+    {
+     "letra": "E",
+     "texto": "cooperação aduaneira"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Tarifas altas sobre importações encarecem o produto estrangeiro e protegem a produção local, o que caracteriza protecionismo. Cerca de 700 itens ficaram fora da sobretaxa de 50%.",
+   "aula": {
+    "titulo": "Tarifas e protecionismo",
+    "texto": "A **tarifa de importação** é um imposto sobre produtos que vêm de fora. Quando é elevada, serve para **proteger** a produção nacional: é o **protecionismo**. Em **agosto de 2025** os EUA aplicaram **50%** sobre parte das exportações do Brasil, com **exceções** (aeronaves civis, suco de laranja e minérios, por exemplo).",
+    "exemplos": [
+     "Tarifa alta: protecionismo.",
+     "Tarifa baixa ou zero: livre-comércio."
+    ],
+    "macete": "Tarifa alta = muro comercial.",
+    "atencao": "Houve lista de exceções; nem tudo pagou 50%."
+   },
+   "dica": "Pense no oposto de livre-comércio.",
+   "dicaBolso": "Tarifa alta: **protecionismo**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Brasil, Tarifaço sobre parte de exportações brasileiras entra em vigor hoje, 06/08/2025.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A safra brasileira de grãos 2024/25, estimada pela Conab em cerca de 350 milhões de toneladas, significou:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma queda de 16% sobre o ciclo anterior"
+    },
+    {
+     "letra": "B",
+     "texto": "o menor volume desde 2010"
+    },
+    {
+     "letra": "C",
+     "texto": "um novo recorde da série histórica"
+    },
+    {
+     "letra": "D",
+     "texto": "estabilidade em relação ao ciclo 2023/24"
+    },
+    {
+     "letra": "E",
+     "texto": "a primeira safra acima de 1 bilhão de toneladas"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A Conab estimou 350,2 milhões de toneladas, alta de 16,3% sobre 2023/24 e recorde da série, com soja em cerca de 171,5 milhões de toneladas.",
+   "aula": {
+    "titulo": "Safra de grãos 2024/25",
+    "texto": "A **Conab** (Companhia Nacional de Abastecimento) acompanha as safras. Na **2024/25**, a produção chegou a **350,2 milhões de toneladas**, **recorde**, com **soja** e **milho** em níveis históricos, alta de **16,3%** sobre o ciclo anterior.",
+    "exemplos": [
+     "Total: 350,2 milhões de t.",
+     "Soja: cerca de 171,5 milhões de t."
+    ],
+    "macete": "Conab conta a safra; 2024/25 bateu recorde.",
+    "atencao": "Os números mudam a cada levantamento mensal."
+   },
+   "dica": "O PIB agropecuário de 2025 também foi recorde.",
+   "dicaBolso": "Safra 24/25: **350 milhões** de t, **recorde**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Gov, Brasil atinge novo recorde na produção de grãos: 350,2 milhões de toneladas, 11/09/2025.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em 2025, o relatório SOFI da FAO mostrou que o Brasil saiu do Mapa da Fome. Para sair, o país precisa ter a prevalência de subalimentação abaixo de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2,5% da população"
+    },
+    {
+     "letra": "B",
+     "texto": "10% da população"
+    },
+    {
+     "letra": "C",
+     "texto": "5% da população"
+    },
+    {
+     "letra": "D",
+     "texto": "0,5% da população"
+    },
+    {
+     "letra": "E",
+     "texto": "25% da população"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O Mapa da Fome usa a prevalência de subnutrição em médias de três anos. O Brasil ficou abaixo do limite de 2,5% no triênio 2022-2024.",
+   "aula": {
+    "titulo": "Mapa da Fome",
+    "texto": "O **Mapa da Fome** é divulgado pela **FAO** (agência da ONU para alimentação). Um país entra no mapa quando mais de **2,5%** da população sofre de **subalimentação**. O Brasil saiu em **2014**, voltou no triênio **2018-2020** e saiu de novo no relatório de **julho de 2025**.",
+    "exemplos": [
+     "Limite: 2,5%.",
+     "Saída: relatório SOFI 2025."
+    ],
+    "macete": "2,5% é a linha da fome.",
+    "atencao": "Sair do mapa não zera a insegurança alimentar."
+   },
+   "dica": "O limite é um número pequeno.",
+   "dicaBolso": "Mapa da Fome: **2,5%**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Gov, Brasil sai do Mapa da Fome da ONU, 28/07/2025.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em maio de 2025, o Brasil confirmou o primeiro caso de gripe aviária em granja comercial do país, no município de Montenegro, no estado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "do Paraná"
+    },
+    {
+     "letra": "B",
+     "texto": "de São Paulo"
+    },
+    {
+     "letra": "C",
+     "texto": "de Santa Catarina"
+    },
+    {
+     "letra": "D",
+     "texto": "de Minas Gerais"
+    },
+    {
+     "letra": "E",
+     "texto": "do Rio Grande do Sul"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O Ministério da Agricultura confirmou o foco em Montenegro (RS) e decretou emergência zoossanitária por 60 dias no município.",
+   "aula": {
+    "titulo": "Gripe aviária no Brasil",
+    "texto": "A **gripe aviária** é uma doença de **aves** causada pelo vírus da **influenza**. Em **maio de 2025** foi confirmado o primeiro caso em **granja comercial** do Brasil, em **Montenegro (RS)**. O consumo de carne e ovos **não** oferece risco à saúde humana, segundo as autoridades.",
+    "exemplos": [
+     "Local: Montenegro (RS).",
+     "Medida: emergência de 60 dias."
+    ],
+    "macete": "Primeiro caso comercial: Montenegro, RS.",
+    "atencao": "Doença em aves; carne e ovos seguem seguros."
+   },
+   "dica": "Estado do extremo sul do país.",
+   "dicaBolso": "Gripe aviária 2025: **RS**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Agricultura e Pecuária (gov.br), Ministério da Agricultura e Pecuária confirma primeiro foco de gripe aviária em granja comercial no Brasil, 16/05/2025.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A vacina contra a dengue do Instituto Butantan, aprovada pela Anvisa em novembro de 2025, destaca-se por ser:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a primeira vacina inalatória"
+    },
+    {
+     "letra": "B",
+     "texto": "a primeira de dose única contra a doença"
+    },
+    {
+     "letra": "C",
+     "texto": "uma vacina de três doses"
+    },
+    {
+     "letra": "D",
+     "texto": "exclusiva para maiores de 80 anos"
+    },
+    {
+     "letra": "E",
+     "texto": "produzida apenas no exterior"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A Butantan-DV é tetravalente, de dose única e indicada para pessoas de 12 a 59 anos. É desenvolvida no Brasil, com apoio do Ministério da Saúde.",
+   "aula": {
+    "titulo": "Vacina Butantan-DV",
+    "texto": "A **dengue** é transmitida pelo **Aedes aegypti**. A **Butantan-DV** foi aprovada pela **Anvisa** em **26/11/2025** para pessoas de **12 a 59 anos**. É **tetravalente** (protege contra os quatro sorotipos) e de **dose única**. Sua entrada no SUS depende do **Ministério da Saúde**.",
+    "exemplos": [
+     "Dose única.",
+     "Faixa etária: 12 a 59 anos."
+    ],
+    "macete": "Butantan-DV: 1 dose, 4 sorotipos.",
+    "atencao": "Aprovação não é o mesmo que oferta: a vacina é oferecida pelo SUS, conforme a política do Ministério da Saúde."
+   },
+   "dica": "Compare com vacinas que exigem várias doses.",
+   "dicaBolso": "Dengue: **dose única**, **Butantan**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Instituto Butantan, Vacina da dengue do Instituto Butantan, primeira do mundo em dose única, é aprovada pela Anvisa, 26/11/2025.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O Prêmio Nobel de Medicina de 2025 reconheceu descobertas sobre:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a edição genética com CRISPR"
+    },
+    {
+     "letra": "B",
+     "texto": "as vacinas de RNA mensageiro"
+    },
+    {
+     "letra": "C",
+     "texto": "o sequenciamento do genoma humano"
+    },
+    {
+     "letra": "D",
+     "texto": "a tolerância imunológica periférica"
+    },
+    {
+     "letra": "E",
+     "texto": "a descoberta da insulina"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Mary Brunkow, Fred Ramsdell e Shimon Sakaguchi foram premiados por explicar como o sistema imunológico evita atacar o próprio corpo. CRISPR e mRNA foram premiados em outros anos.",
+   "aula": {
+    "titulo": "Nobel de Medicina 2025",
+    "texto": "A **tolerância imunológica periférica** é o mecanismo que impede o sistema imune de atacar tecidos do próprio corpo, o que evita **doenças autoimunes**. O prêmio de **2025** foi para **Brunkow**, **Ramsdell** e **Sakaguchi**, anunciado em **6 de outubro**.",
+    "exemplos": [
+     "Tema: tolerância imunológica.",
+     "Anúncio: 6 de outubro de 2025."
+    ],
+    "macete": "Imunidade que se segura: tolerância.",
+    "atencao": "Vacinas de mRNA foram Nobel de 2023."
+   },
+   "dica": "Relaciona-se a doenças autoimunes.",
+   "dicaBolso": "Nobel Medicina 2025: **tolerância imunológica**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Brasil, Nobel de Medicina vai para cientistas americanos e japonês, 06/10/2025.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O Prêmio Nobel de Física de 2025 foi concedido por trabalhos sobre:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a detecção do bóson de Higgs"
+    },
+    {
+     "letra": "B",
+     "texto": "a observação de ondas gravitacionais"
+    },
+    {
+     "letra": "C",
+     "texto": "efeitos quânticos em circuitos elétricos supercondutores"
+    },
+    {
+     "letra": "D",
+     "texto": "a descoberta do grafeno"
+    },
+    {
+     "letra": "E",
+     "texto": "a formação de buracos negros"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Clarke, Devoret e Martinis mostraram efeitos quânticos em um circuito elétrico com supercondutores, base para a computação quântica. As demais descobertas foram premiadas em outros anos.",
+   "aula": {
+    "titulo": "Nobel de Física 2025",
+    "texto": "O Nobel de **Física 2025** foi para **John Clarke**, **Michel Devoret** e **John Martinis** por demonstrarem **tunelamento quântico** em um **circuito elétrico** de **supercondutores**. A pesquisa abre caminho para a **computação quântica**.",
+    "exemplos": [
+     "Tema: circuitos quânticos.",
+     "Uso futuro: computadores quânticos."
+    ],
+    "macete": "Quântico no circuito: Nobel 2025.",
+    "atencao": "O bóson de Higgs foi Nobel de 2013."
+   },
+   "dica": "Pense em computação quântica.",
+   "dicaBolso": "Nobel Física 2025: **circuito quântico**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Brasil, Pesquisadores norte-americanos recebem Nobel de Física, 07/10/2025.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O Prêmio Nobel da Paz de 2025 foi concedido a María Corina Machado, líder da oposição de qual país?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Venezuela"
+    },
+    {
+     "letra": "B",
+     "texto": "Cuba"
+    },
+    {
+     "letra": "C",
+     "texto": "Colômbia"
+    },
+    {
+     "letra": "D",
+     "texto": "Nicarágua"
+    },
+    {
+     "letra": "E",
+     "texto": "Peru"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O comitê norueguês premiou Machado pela luta pelos direitos democráticos e por uma transição pacífica na Venezuela. O anúncio foi em 10 de outubro de 2025.",
+   "aula": {
+    "titulo": "Nobel da Paz 2025",
+    "texto": "O **Nobel da Paz** é anunciado em **Oslo** pelo **Comitê Norueguês do Nobel**. Em **2025**, foi para a venezuelana **María Corina Machado**, pelo trabalho em favor dos **direitos democráticos** e de uma **transição pacífica** do autoritarismo para a democracia.",
+    "exemplos": [
+     "Premiada: María Corina Machado.",
+     "País: Venezuela."
+    ],
+    "macete": "Machado, Nobel, Venezuela.",
+    "atencao": "O Nobel da Paz é entregue em Oslo; os demais, em Estocolmo."
+   },
+   "dica": "Pense em um país vizinho ao Brasil, ao norte.",
+   "dicaBolso": "Nobel da Paz 2025: **Venezuela**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Brasil, Prêmio Nobel da Paz é concedido à venezuelana Maria Corina Machado, 10/10/2025.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em maio de 2025, foi eleito o papa Leão XIV, o primeiro pontífice da história nascido em qual país?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Peru"
+    },
+    {
+     "letra": "B",
+     "texto": "Itália"
+    },
+    {
+     "letra": "C",
+     "texto": "Argentina"
+    },
+    {
+     "letra": "D",
+     "texto": "Brasil"
+    },
+    {
+     "letra": "E",
+     "texto": "Estados Unidos"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Robert Francis Prevost, nascido nos Estados Unidos, foi eleito em 8 de maio de 2025 após a morte de Francisco. Ele trabalhou muitos anos no Peru, mas nasceu nos EUA.",
+   "aula": {
+    "titulo": "Papa Leão XIV",
+    "texto": "Depois da morte do papa **Francisco** (**21/04/2025**), o conclave elegeu em **8 de maio de 2025** o cardeal **Robert Francis Prevost**, que escolheu o nome **Leão XIV**. É o **267º papa** e o primeiro **nascido nos Estados Unidos**.",
+    "exemplos": [
+     "Eleição: 8/5/2025.",
+     "Antecessor: Francisco."
+    ],
+    "macete": "Leão XIV: primeiro papa nascido nos EUA.",
+    "atencao": "Francisco era argentino; Leão XIV, norte-americano."
+   },
+   "dica": "Ele viveu no Peru, mas o enunciado fala em nascimento.",
+   "dicaBolso": "Papa Leão XIV: **nascido nos EUA**.",
+   "fonte": "Autoral (Fuse Aprova). Base: InfoMoney, Leão XIV: norte-americano Robert Prevost é o novo papa da Igreja Católica, 08/05/2025.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em 2025, o filme brasileiro Ainda Estou Aqui, de Walter Salles, venceu o Oscar na categoria:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Melhor Filme"
+    },
+    {
+     "letra": "B",
+     "texto": "Melhor Filme Internacional"
+    },
+    {
+     "letra": "C",
+     "texto": "Melhor Atriz"
+    },
+    {
+     "letra": "D",
+     "texto": "Melhor Direção"
+    },
+    {
+     "letra": "E",
+     "texto": "Melhor Roteiro Original"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O longa conquistou o Oscar de Melhor Filme Internacional, a primeira estatueta do Brasil. Fernanda Torres foi indicada a Melhor Atriz, mas o prêmio foi para Mikey Madison.",
+   "aula": {
+    "titulo": "Oscar 2025",
+    "texto": "A **97ª edição do Oscar**, em **março de 2025**, deu ao Brasil o primeiro prêmio: **Melhor Filme Internacional** para **Ainda Estou Aqui**, de **Walter Salles**, com **Fernanda Torres** e **Fernanda Montenegro**. O grande vencedor da noite foi **Anora**.",
+    "exemplos": [
+     "Prêmio: Melhor Filme Internacional.",
+     "Diretor: Walter Salles."
+    ],
+    "macete": "Primeiro Oscar do Brasil: filme internacional.",
+    "atencao": "A indicação a Melhor Atriz não virou prêmio."
+   },
+   "dica": "A categoria é a de filmes de fora dos EUA.",
+   "dicaBolso": "Ainda Estou Aqui: **Filme Internacional**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Brasil, Ainda Estou Aqui vence Oscar de melhor filme estrangeiro, 03/03/2025.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em 29 de novembro de 2025, em Lima, o Flamengo venceu o Palmeiras por 1 a 0 na final da Libertadores. Com isso, tornou-se o primeiro clube brasileiro a chegar a quantos títulos da competição?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Dois"
+    },
+    {
+     "letra": "B",
+     "texto": "Três"
+    },
+    {
+     "letra": "C",
+     "texto": "Cinco"
+    },
+    {
+     "letra": "D",
+     "texto": "Quatro"
+    },
+    {
+     "letra": "E",
+     "texto": "Seis"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O gol de Danilo deu ao Flamengo o tetra da Libertadores (1981, 2019, 2022 e 2025), o primeiro clube brasileiro a atingir quatro conquistas.",
+   "aula": {
+    "titulo": "Libertadores 2025",
+    "texto": "A **Copa Libertadores** é o principal torneio de clubes da América do Sul, organizado pela **Conmebol**. Em **2025** a final foi em **Lima**, no Peru, e o **Flamengo** bateu o **Palmeiras** por **1 a 0**, com gol de **Danilo**, e chegou ao **tetra**.",
+    "exemplos": [
+     "Final: Lima, 29/11/2025.",
+     "Placar: 1 a 0."
+    ],
+    "macete": "Tetra do Mengão: quatro Libertadores.",
+    "atencao": "O Palmeiras tem três títulos."
+   },
+   "dica": "Tetra significa quatro.",
+   "dicaBolso": "Flamengo: **tetra** da Libertadores.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Brasil, Flamengo vence Palmeiras e vira 1º brasileiro tetra da Libertadores, 29/11/2025.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Qual clube foi o campeão do Campeonato Brasileiro de 2025, com título confirmado em 3 de dezembro, após vitória sobre o Ceará?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Palmeiras"
+    },
+    {
+     "letra": "B",
+     "texto": "Cruzeiro"
+    },
+    {
+     "letra": "C",
+     "texto": "Flamengo"
+    },
+    {
+     "letra": "D",
+     "texto": "Botafogo"
+    },
+    {
+     "letra": "E",
+     "texto": "Corinthians"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O Flamengo venceu o Ceará por 1 a 0, no Maracanã, e confirmou o título com uma rodada de antecedência.",
+   "aula": {
+    "titulo": "Brasileirão 2025",
+    "texto": "O **Campeonato Brasileiro** é disputado por **pontos corridos**, com **20 clubes** e **38 rodadas**. Em **2025**, o **Flamengo** foi campeão e, no mesmo ano, também levou a **Libertadores**, fazendo uma **dobradinha**.",
+    "exemplos": [
+     "Campeão: Flamengo.",
+     "Título confirmado em 03/12/2025."
+    ],
+    "macete": "Brasileirão e Libertadores em 2025: Flamengo.",
+    "atencao": "Palmeiras foi o vice e finalista da Libertadores."
+   },
+   "dica": "O mesmo clube ganhou a Libertadores.",
+   "dicaBolso": "Brasileirão 2025: **Flamengo**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Brasil, Flamengo derrota Ceará e coroa ano mágico com título Brasileiro, 03/12/2025.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Qual clube foi campeão do Mundial de Clubes da Fifa de 2025, disputado nos Estados Unidos, ao vencer o Paris Saint-Germain por 3 a 0?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Chelsea"
+    },
+    {
+     "letra": "B",
+     "texto": "Real Madrid"
+    },
+    {
+     "letra": "C",
+     "texto": "Manchester City"
+    },
+    {
+     "letra": "D",
+     "texto": "Fluminense"
+    },
+    {
+     "letra": "E",
+     "texto": "Bayern de Munique"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A final foi em 13 de julho de 2025, no MetLife Stadium (Nova Jersey), com dois gols de Cole Palmer e um de João Pedro.",
+   "aula": {
+    "titulo": "Mundial de Clubes 2025",
+    "texto": "Em **2025** a **Fifa** realizou um **Mundial de Clubes em novo formato**, com mais equipes, nos **Estados Unidos**. A final foi no **MetLife Stadium** e o **Chelsea** venceu o **PSG** por **3 a 0**, ficando com o primeiro título do formato.",
+    "exemplos": [
+     "Final: 13/07/2025.",
+     "Campeão: Chelsea."
+    ],
+    "macete": "Chelsea 3 x 0 PSG.",
+    "atencao": "O PSG era o campeão da Liga dos Campeões."
+   },
+   "dica": "Clube inglês de Londres.",
+   "dicaBolso": "Mundial 2025: **Chelsea**.",
+   "fonte": "Autoral (Fuse Aprova). Base: InfoMoney, Chelsea é campeão da Copa do Mundo de Clubes ao bater o PSG por 3 a 0, 13/07/2025.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Copa do Mundo de 2026, entre 11 de junho e 19 de julho, foi sediada por quais países?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Estados Unidos e Canadá, apenas"
+    },
+    {
+     "letra": "B",
+     "texto": "México e Argentina"
+    },
+    {
+     "letra": "C",
+     "texto": "Brasil e Estados Unidos"
+    },
+    {
+     "letra": "D",
+     "texto": "Estados Unidos e México, apenas"
+    },
+    {
+     "letra": "E",
+     "texto": "Estados Unidos, Canadá e México"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Foi a primeira Copa sediada por três países, com 16 cidades. Os Estados Unidos receberam a maior parte dos jogos (78), e Canadá e México, 13 cada.",
+   "aula": {
+    "titulo": "Copa do Mundo de 2026",
+    "texto": "A **Copa de 2026** teve **três sedes**: **Estados Unidos**, **Canadá** e **México**. A abertura foi no **Estádio Azteca**, na **Cidade do México**, e a final no **MetLife Stadium**, em **Nova Jersey**.",
+    "exemplos": [
+     "Abertura: Cidade do México.",
+     "Final: Nova Jersey."
+    ],
+    "macete": "Copa 2026: EUA, México e Canadá.",
+    "atencao": "Quem sediou mais jogos foram os EUA."
+   },
+   "dica": "São três países da América do Norte.",
+   "dicaBolso": "Copa 2026: **três** países-sede.",
+   "fonte": "Autoral (Fuse Aprova). Base: CNN Brasil, Copa do Mundo de 2026: veja tudo que precisa saber, 11/06/2026.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Qual seleção foi campeã da Copa do Mundo de 2026, ao vencer a Argentina por 1 a 0 na prorrogação, em 19 de julho?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "França"
+    },
+    {
+     "letra": "B",
+     "texto": "Espanha"
+    },
+    {
+     "letra": "C",
+     "texto": "Inglaterra"
+    },
+    {
+     "letra": "D",
+     "texto": "Brasil"
+    },
+    {
+     "letra": "E",
+     "texto": "Alemanha"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A final foi no MetLife Stadium, e o gol de Ferran Torres saiu na prorrogação. A Espanha conquistou o bicampeonato mundial.",
+   "aula": {
+    "titulo": "Final da Copa de 2026",
+    "texto": "A **Espanha** venceu a **Argentina**, atual campeã, por **1 a 0** na **prorrogação**, em **19/07/2026**, e chegou ao **bicampeonato** mundial (o primeiro foi em **2010**). O prêmio de melhor jogador foi para **Rodri**.",
+    "exemplos": [
+     "Placar: 1 a 0.",
+     "Gol: Ferran Torres."
+    ],
+    "macete": "Espanha bi: 2010 e 2026.",
+    "atencao": "A Argentina era campeã de 2022."
+   },
+   "dica": "Quem era a Argentina na final?",
+   "dicaBolso": "Copa 2026: **Espanha**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Jovem Pan, Espanha vence jogo dramático na prorrogação e conquista a Copa na última dança de Messi, 19/07/2026; Correio, Bola de Ouro, Chuteira de Ouro e Luva de Ouro: veja todos os premiados da Copa do Mundo 2026, 20/07/2026.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em 2026, Lucas Pinheiro Braathen conquistou o ouro no slalom gigante dos Jogos Olímpicos de Inverno de Milão-Cortina e tornou-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o primeiro brasileiro a disputar Jogos de Inverno"
+    },
+    {
+     "letra": "B",
+     "texto": "o segundo medalhista brasileiro, depois de Isabel Clark"
+    },
+    {
+     "letra": "C",
+     "texto": "o primeiro campeão olímpico de snowboard do país"
+    },
+    {
+     "letra": "D",
+     "texto": "o primeiro medalhista brasileiro em Jogos de Inverno"
+    },
+    {
+     "letra": "E",
+     "texto": "o primeiro medalhista brasileiro dos Jogos de 2022"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A medalha de ouro de 14/02/2026 foi a primeira do Brasil na história dos Jogos de Inverno e a primeira de um país sul-americano. O Brasil já participava dos Jogos de Inverno, mas nunca havia subido ao pódio.",
+   "aula": {
+    "titulo": "Brasil nos Jogos de Inverno",
+    "texto": "Os **Jogos Olímpicos de Inverno de 2026** foram em **Milão-Cortina**, na **Itália**. **Lucas Pinheiro Braathen**, do **esqui alpino**, venceu o **slalom gigante** e deu ao Brasil a **primeira medalha** da história na competição, e a primeira da **América do Sul**.",
+    "exemplos": [
+     "Prova: slalom gigante.",
+     "Data: 14/02/2026."
+    ],
+    "macete": "Primeira medalha de inverno: Braathen.",
+    "atencao": "O Brasil já participava, mas nunca havia subido ao pódio."
+   },
+   "dica": "Nunca antes houve medalha brasileira nesses Jogos.",
+   "dicaBolso": "Braathen: **1º ouro** de inverno do Brasil.",
+   "fonte": "Autoral (Fuse Aprova). Base: CNN Brasil, Conheça Lucas Pinheiro, medalhista que conquistou o ouro para o Brasil, 14/02/2026.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em abril de 2026, a Nasa lançou a missão Artemis II. O objetivo dela foi levar quatro astronautas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "à superfície da Lua, no polo sul"
+    },
+    {
+     "letra": "B",
+     "texto": "a Marte, para uma estadia de um ano"
+    },
+    {
+     "letra": "C",
+     "texto": "ao redor da Lua, sem pousar nela"
+    },
+    {
+     "letra": "D",
+     "texto": "apenas à Estação Espacial Internacional"
+    },
+    {
+     "letra": "E",
+     "texto": "a um asteroide próximo da Terra"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A Artemis II levou Wiseman, Glover, Koch e Hansen a sobrevoar a Lua, em uma viagem de menos de 10 dias, sem pouso e sem caminhada lunar. O pouso de astronautas ficará para missões futuras.",
+   "aula": {
+    "titulo": "Programa Artemis",
+    "texto": "O **programa Artemis**, da **Nasa**, quer levar humanos de volta à **Lua**. A **Artemis II** decolou em **1º/04/2026**, do Centro Espacial Kennedy, no foguete **SLS** com a cápsula **Orion**. Foi a primeira missão **tripulada** à Lua em mais de **50 anos**, mas **sem pouso**.",
+    "exemplos": [
+     "Foguete: SLS.",
+     "Cápsula: Orion."
+    ],
+    "macete": "Artemis II dá a volta, não desce.",
+    "atencao": "A Artemis II não pousa na Lua."
+   },
+   "dica": "Pense em sobrevoo, não em pouso.",
+   "dicaBolso": "Artemis II: **volta na Lua**, sem pouso.",
+   "fonte": "Autoral (Fuse Aprova). Base: Folha de Pernambuco, Nasa envia quatro astronautas em expedição lunar; veja os detalhes da missão Artemis II, 01/04/2026.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O primeiro turno das eleições gerais de 2026 foi realizado em 4 de outubro. Qual cargo NÃO esteve em disputa nessas eleições?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Prefeito"
+    },
+    {
+     "letra": "B",
+     "texto": "Presidente da República"
+    },
+    {
+     "letra": "C",
+     "texto": "Governador"
+    },
+    {
+     "letra": "D",
+     "texto": "Senador"
+    },
+    {
+     "letra": "E",
+     "texto": "Deputado federal"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "As eleições gerais escolhem presidente, governadores, senadores e deputados federais e estaduais. Prefeitos e vereadores são eleitos nas eleições municipais (2024 e 2028).",
+   "aula": {
+    "titulo": "Eleições gerais e municipais",
+    "texto": "No Brasil, as eleições se alternam a cada **dois anos**. As **gerais** (2026) elegem **presidente, governador, senador, deputado federal** e **deputado estadual/distrital**. As **municipais** (2024, 2028) elegem **prefeito** e **vereador**.",
+    "exemplos": [
+     "Gerais: 2022, 2026.",
+     "Municipais: 2024, 2028."
+    ],
+    "macete": "Geral: de cima; municipal: prefeito e vereador.",
+    "atencao": "Em 2026 o primeiro turno foi em 4/10 e o segundo, em 25/10."
+   },
+   "dica": "Qual cargo é municipal?",
+   "dicaBolso": "Prefeito: só em eleição **municipal**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Brasil, Cerca de 158,7 milhões de eleitores vão às urnas em todo o país, 04/10/2026.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em novembro de 2025, um tornado atingiu cerca de 90% da área urbana de qual município paranaense?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Guarapuava"
+    },
+    {
+     "letra": "B",
+     "texto": "Laranjeiras do Sul"
+    },
+    {
+     "letra": "C",
+     "texto": "Cascavel"
+    },
+    {
+     "letra": "D",
+     "texto": "Pato Branco"
+    },
+    {
+     "letra": "E",
+     "texto": "Rio Bonito do Iguaçu"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O tornado de 7/11/2025 atingiu Rio Bonito do Iguaçu, no centro-sul do estado: segundo a Defesa Civil, cerca de 90% da área urbana teve algum dano, e seis pessoas morreram. Guarapuava teve outro tornado, mas de menor intensidade.",
+   "aula": {
+    "titulo": "Tornado no Paraná",
+    "texto": "Um **tornado** é uma coluna de ar em rotação em contato com o solo. O de **7/11/2025** em **Rio Bonito do Iguaçu (PR)** foi classificado pelo **Simepar** como **F3**, com ventos de até **330 km/h**. O governo decretou **calamidade pública**.",
+    "exemplos": [
+     "Data: 7/11/2025.",
+     "Classificação: F3 (Simepar)."
+    ],
+    "macete": "Rio Bonito do Iguaçu: o tornado de 2025.",
+    "atencao": "Simepar é o instituto de meteorologia do Paraná."
+   },
+   "dica": "Cidade do centro-sul com nome de rio.",
+   "dicaBolso": "Tornado 2025 no PR: **Rio Bonito do Iguaçu**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Agência Brasil, Tornado destrói 90% de Rio Bonito do Iguaçu (PR) e causa seis mortes, 08/11/2025; Agência Brasil, Paraná registrou três tornados com ventos de até 330 km/h, 10/11/2025.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O Valor Bruto da Produção Agropecuária do Paraná em 2025 bateu recorde e foi de cerca de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 21 bilhões"
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 213 bilhões"
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 50 bilhões"
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 100 bilhões"
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 400 bilhões"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A AEN informou VBP de cerca de R$ 213 bilhões em 2025, o maior da série e 13% acima de 2024 (R$ 188,3 bilhões), com a pecuária como principal motor.",
+   "aula": {
+    "titulo": "VBP do Paraná",
+    "texto": "O **VBP** (Valor Bruto da Produção) soma o valor de tudo que a **agricultura** e a **pecuária** produzem. No **Paraná**, em **2025**, ficou em cerca de **R$ 213 bilhões**, **recorde**, com alta de **13%** sobre 2024.",
+    "exemplos": [
+     "2024: R$ 188,3 bilhões.",
+     "2025: cerca de R$ 213 bilhões."
+    ],
+    "macete": "VBP PR: R$ 213 bi, recorde.",
+    "atencao": "O valor pode ser ajustado pelo Deral."
+   },
+   "dica": "Mais de R$ 200 bilhões.",
+   "dicaBolso": "VBP PR 2025: **R$ 213 bi**.",
+   "fonte": "Autoral (Fuse Aprova). Base: AEN-PR, Valor Bruto da Produção Agropecuária do Paraná bate recorde e chega a R$ 213 bilhões em 2025, 24/08/2026.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Em 2025, os Portos do Paraná (Paranaguá e Antonina) movimentaram um volume recorde de cerca de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "7,3 milhões de toneladas"
+    },
+    {
+     "letra": "B",
+     "texto": "35 milhões de toneladas"
+    },
+    {
+     "letra": "C",
+     "texto": "120 milhões de toneladas"
+    },
+    {
+     "letra": "D",
+     "texto": "73,5 milhões de toneladas"
+    },
+    {
+     "letra": "E",
+     "texto": "20 milhões de toneladas"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A AEN informou 73,5 milhões de toneladas em 2025, alta de cerca de 10% sobre 2024. O número de 7,3 milhões refere-se ao recorde de um único mês.",
+   "aula": {
+    "titulo": "Portos do Paraná",
+    "texto": "O **Porto de Paranaguá** é um dos maiores do país na exportação de **grãos**, **carnes** e **óleos vegetais**. Em **2025** os **Portos do Paraná** movimentaram **73,5 milhões de toneladas**, **recorde histórico**, e tiveram o **maior crescimento** do Brasil.",
+    "exemplos": [
+     "Total: 73,5 milhões de t.",
+     "Alta: cerca de 10%."
+    ],
+    "macete": "Paranaguá: 73,5 milhões de t em 2025.",
+    "atencao": "Não confunda o total do ano com o recorde mensal."
+   },
+   "dica": "O volume anual é bem maior que o mensal.",
+   "dicaBolso": "Portos PR 2025: **73,5 mi t**.",
+   "fonte": "Autoral (Fuse Aprova). Base: AEN-PR, Portos do Paraná batem recorde com 73,5 milhões de toneladas e alcançam maior crescimento do País, 14/01/2026.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Em 2025, a produção de grãos do Paraná bateu recorde na série do IBGE, com cerca de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "20 milhões de toneladas"
+    },
+    {
+     "letra": "B",
+     "texto": "30 milhões de toneladas"
+    },
+    {
+     "letra": "C",
+     "texto": "46,8 milhões de toneladas"
+    },
+    {
+     "letra": "D",
+     "texto": "65 milhões de toneladas"
+    },
+    {
+     "letra": "E",
+     "texto": "100 milhões de toneladas"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A AEN divulgou 46,8 milhões de toneladas em 2025, recorde da série do IBGE. O Paraná é o segundo maior produtor do país, com 13,5% da safra nacional.",
+   "aula": {
+    "titulo": "Safra paranaense",
+    "texto": "O **Paraná** é grande produtor de **soja**, **milho**, **trigo** e **feijão**. Em **2025** colheu **46,8 milhões de toneladas** de grãos, **recorde** da série do IBGE, e respondeu por **13,5%** da produção do país, em **2º lugar**, atrás do Mato Grosso.",
+    "exemplos": [
+     "Safra 2025: 46,8 milhões de t.",
+     "Parcela nacional: 13,5%."
+    ],
+    "macete": "Paraná 2025: 46,8 mi t, recorde.",
+    "atencao": "Estimativas do Deral por ciclo agrícola podem diferir da série do IBGE por ano."
+   },
+   "dica": "É menos da metade do total nacional (350 mi t).",
+   "dicaBolso": "Safra PR 2025: **46,8 mi t**.",
+   "fonte": "Autoral (Fuse Aprova). Base: AEN-PR, Paraná fecha 2025 com 13,5% de participação na safra nacional de grãos; produção vai aumentar, 15/01/2026.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Segundo o IBGE, o Paraná é o maior produtor nacional de qual cultura?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Feijão"
+    },
+    {
+     "letra": "B",
+     "texto": "Cana-de-açúcar"
+    },
+    {
+     "letra": "C",
+     "texto": "Café"
+    },
+    {
+     "letra": "D",
+     "texto": "Algodão"
+    },
+    {
+     "letra": "E",
+     "texto": "Laranja"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A AEN, com base na Produção Agrícola Municipal do IBGE, informa o Paraná como maior produtor nacional de feijão. Cana e laranja lideram em São Paulo, café em Minas Gerais e algodão em Mato Grosso.",
+   "aula": {
+    "titulo": "Produção agrícola do Paraná",
+    "texto": "Na **Produção Agrícola Municipal 2025**, do **IBGE**, o **Paraná** ficou em **4º lugar** em **valor da produção agrícola**, com **R$ 87,7 bilhões** (**9,5%** do total), e é o **maior produtor de feijão**. Cana e laranja se concentram em **São Paulo**.",
+    "exemplos": [
+     "Posição: 4º em valor agrícola.",
+     "Líder nacional: feijão."
+    ],
+    "macete": "Paraná: feijão em 1º.",
+    "atencao": "Cada estado lidera culturas diferentes."
+   },
+   "dica": "Prato típico brasileiro, junto do arroz.",
+   "dicaBolso": "Paraná: **feijão** em 1º.",
+   "fonte": "Autoral (Fuse Aprova). Base: AEN-PR, Paraná sobe para o 4º lugar nacional em Valor de Produção Agrícola em 2025, aponta IBGE, 17/09/2026.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Em 2025, qual foi o principal produto da pauta de exportações do Paraná, com cerca de 20% do valor exportado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Café em grão"
+    },
+    {
+     "letra": "B",
+     "texto": "Minério de ferro"
+    },
+    {
+     "letra": "C",
+     "texto": "Petróleo bruto"
+    },
+    {
+     "letra": "D",
+     "texto": "Açúcar"
+    },
+    {
+     "letra": "E",
+     "texto": "Soja em grão"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Segundo a AEN, a soja em grão foi o principal produto exportado pelo Paraná em 2025 (US$ 4,6 bilhões, cerca de um quinto do total). A China foi o principal destino.",
+   "aula": {
+    "titulo": "Exportações do Paraná",
+    "texto": "O **Paraná** exportou cerca de **US$ 23,6 bilhões** em **2025**, o **segundo maior** valor da história, com alta de **1,2%**. A **soja em grão** é o **principal produto** e a **China** o **principal destino** (cerca de **22,5%**).",
+    "exemplos": [
+     "Principal produto: soja em grão.",
+     "Principal destino: China."
+    ],
+    "macete": "Paraná exporta soja para a China.",
+    "atencao": "Soja e China lideram, mas o Paraná exporta também carnes, farelo e milho."
+   },
+   "dica": "Cultura mais plantada no Paraná.",
+   "dicaBolso": "Exportação PR: **soja**, destino **China**.",
+   "fonte": "Autoral (Fuse Aprova). Base: AEN-PR, Mesmo com mercado desafiador, Paraná atinge 2º maior patamar de exportações da história em 2025, 08/01/2026.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De janeiro a outubro de 2025, comparadas ao mesmo período de 2024, as exportações de milho do Paraná:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "caíram pela metade"
+    },
+    {
+     "letra": "B",
+     "texto": "mais que dobraram, com alta de cerca de 179% no volume"
+    },
+    {
+     "letra": "C",
+     "texto": "foram suspensas pelo governo"
+    },
+    {
+     "letra": "D",
+     "texto": "ficaram estáveis em relação a 2024"
+    },
+    {
+     "letra": "E",
+     "texto": "foram zeradas por falta de produto"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A AEN informou, com base no Deral, que o volume subiu 179% (de 1,27 para 3,55 milhões de toneladas) e a receita quase triplicou, em um ano de safra recorde.",
+   "aula": {
+    "titulo": "Milho paranaense",
+    "texto": "O **milho** é uma das principais culturas do Paraná, com duas safras por ano (**verão** e **safrinha**). De **janeiro a outubro de 2025** o estado exportou **3,55 milhões de toneladas**, contra **1,27 milhão** em 2024: alta de **179%**, segundo a AEN.",
+    "exemplos": [
+     "2024 (jan-out): 1,27 milhão de t.",
+     "2025 (jan-out): 3,55 milhões de t."
+    ],
+    "macete": "Safra recorde, exportação nas alturas.",
+    "atencao": "O percentual vale para janeiro a outubro; o ano fechado pode ter outro número."
+   },
+   "dica": "Lembre que 2025 teve safras recordes.",
+   "dicaBolso": "Milho PR 2025 (jan-out): **+179%**.",
+   "fonte": "Autoral (Fuse Aprova). Base: AEN-PR, Exportações paranaenses de milho crescem 179% e receitas triplicam em 2025, 24/11/2025.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A Copa do Mundo de 2026 foi a primeira a ser disputada com quantas seleções?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "32"
+    },
+    {
+     "letra": "B",
+     "texto": "40"
+    },
+    {
+     "letra": "C",
+     "texto": "36"
+    },
+    {
+     "letra": "D",
+     "texto": "48"
+    },
+    {
+     "letra": "E",
+     "texto": "64"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A edição de 2026 ampliou o torneio de 32 para 48 seleções, divididas em 12 grupos de quatro integrantes.",
+   "aula": {
+    "titulo": "Novo formato da Copa",
+    "texto": "Até **2022** a Copa tinha **32 seleções**. Em **2026** passou a ter **48**, em **12 grupos de 4**. Avançam os dois primeiros de cada grupo e os melhores terceiros, em uma fase eliminatória ampliada.",
+    "exemplos": [
+     "Antes: 32 seleções.",
+     "Agora: 48 seleções."
+    ],
+    "macete": "2026: 48 seleções, 12 grupos.",
+    "atencao": "São 12 grupos de 4, e não 8 grupos de 4."
+   },
+   "dica": "Antes eram 32; o torneio aumentou.",
+   "dicaBolso": "Copa 2026: **48** seleções.",
+   "fonte": "Autoral (Fuse Aprova). Base: CNN Brasil, Copa do Mundo de 2026: veja tudo que precisa saber, 11/06/2026.",
+   "dificuldade": 1
+  }
+ ]
+}

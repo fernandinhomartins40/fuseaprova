@@ -1,0 +1,415 @@
+{
+ "assunto": "saude-etica-odontologia",
+ "nome": "Código de Ética Odontológica",
+ "cargos": [
+  "119"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Segundo o Código de Ética Odontológica, constitui infração ética iniciar qualquer procedimento ou tratamento odontológico sem o consentimento prévio do paciente ou do seu responsável legal, exceto em casos de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "procedimentos de baixa complexidade."
+    },
+    {
+     "letra": "B",
+     "texto": "urgência ou emergência."
+    },
+    {
+     "letra": "C",
+     "texto": "pacientes atendidos em convênios."
+    },
+    {
+     "letra": "D",
+     "texto": "retornos para manutenção do tratamento."
+    },
+    {
+     "letra": "E",
+     "texto": "solicitação de outro profissional."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 11, X, considera infração ética iniciar procedimento sem o consentimento prévio do paciente ou do responsável legal, ressalvados os casos de urgência ou emergência. O inciso IV também exige esclarecer propósitos, riscos, custos e alternativas do tratamento.",
+   "aula": {
+    "titulo": "Consentimento e esclarecimento do paciente",
+    "texto": "Antes de iniciar o tratamento, o cirurgião-dentista deve **esclarecer** propósitos, riscos, custos e alternativas (art. 11, IV) e obter o **consentimento prévio** do paciente ou do responsável legal (art. 11, X). A **única ressalva** é **urgência ou emergência**.",
+    "exemplos": [
+     "Dor aguda intensa em paciente inconsciente: urgência.",
+     "Tratamento estético eletivo: consentimento prévio indispensável."
+    ],
+    "macete": "Consentimento prévio sempre; só urgência ou emergência dispensam.",
+    "atencao": "Convênio, baixa complexidade e indicação de colega não substituem o consentimento."
+   },
+   "dica": "A ressalva tem a ver com a gravidade e o tempo.",
+   "dicaBolso": "Sem consentimento prévio, só urgência ou emergência justifica.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFO nº 118/2012 (Código de Ética Odontológica), art. 11, X.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética Odontológica, constitui infração ética abandonar paciente, salvo por motivo justificável. Nessa circunstância, serão conciliados os honorários e deverá ser informado ao paciente ou ao seu responsável legal:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o valor integral do tratamento já cobrado."
+    },
+    {
+     "letra": "B",
+     "texto": "o nome de outros pacientes em tratamento."
+    },
+    {
+     "letra": "C",
+     "texto": "a opinião do conselho regional sobre o caso."
+    },
+    {
+     "letra": "D",
+     "texto": "a necessidade de continuidade do tratamento."
+    },
+    {
+     "letra": "E",
+     "texto": "a responsabilidade exclusiva do novo profissional."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 11, VI, considera infração ética abandonar paciente, salvo por motivo justificável, caso em que serão conciliados os honorários e deverá ser informado ao paciente ou responsável legal da necessidade de continuidade do tratamento. O art. 5º, V, trata do direito de renunciar.",
+   "aula": {
+    "titulo": "Abandono e renúncia ao atendimento",
+    "texto": "**Abandonar paciente** é infração, salvo **motivo justificável** (art. 11, VI). Nesse caso, **concilia-se os honorários** e o paciente é informado da **necessidade de continuidade** do tratamento. Pelo art. 5º, V, o profissional pode **renunciar** ao atendimento quando fatos prejudicarem a relação, comunicando **por escrito** o paciente e passando as informações ao dentista que o suceder.",
+    "exemplos": [
+     "Renúncia por quebra de confiança: comunicar por escrito e repassar informações."
+    ],
+    "macete": "Motivo justificável: concilia honorários e alerta sobre a continuidade.",
+    "atencao": "Alternativas sobre outros pacientes ou sobre a opinião do conselho não aparecem no artigo."
+   },
+   "dica": "O paciente precisa saber que o tratamento não pode parar.",
+   "dicaBolso": "Se sair do caso, avise: o tratamento precisa continuar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFO nº 118/2012 (Código de Ética Odontológica), art. 11, VI, e art. 5º, V.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética Odontológica, compreende-se como justa causa para a revelação de fato sigiloso, principalmente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o pedido do empregador do paciente."
+    },
+    {
+     "letra": "B",
+     "texto": "a solicitação de amigo do paciente."
+    },
+    {
+     "letra": "C",
+     "texto": "a notificação compulsória de doença."
+    },
+    {
+     "letra": "D",
+     "texto": "o interesse de operadora em conhecer o histórico do paciente."
+    },
+    {
+     "letra": "E",
+     "texto": "a curiosidade de outro profissional sem vínculo com o caso."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 14, parágrafo único, lista como justa causa a notificação compulsória de doença, a colaboração com a justiça nos casos previstos em lei, a perícia odontológica nos exatos limites, a estrita defesa de interesse legítimo dos profissionais inscritos e a revelação ao responsável pelo incapaz.",
+   "aula": {
+    "titulo": "Sigilo e justa causa",
+    "texto": "O cirurgião-dentista **não pode revelar, sem justa causa, fato sigiloso** (art. 14, I). O parágrafo único lista a **justa causa**: **notificação compulsória de doença**, **colaboração com a justiça** nos casos previstos em lei, **perícia odontológica nos exatos limites**, **estrita defesa de interesse legítimo** dos profissionais e **revelação ao responsável pelo incapaz**.",
+    "exemplos": [
+     "Notificar doença de notificação compulsória: justa causa.",
+     "Contar o caso ao empregador do paciente: infração."
+    ],
+    "macete": "Justa causa vem da lei, da Justiça, da perícia, da defesa legítima ou do responsável pelo incapaz.",
+    "atencao": "Interesse de terceiros particulares não é justa causa."
+   },
+   "dica": "Procure a hipótese que vem de uma obrigação legal.",
+   "dicaBolso": "Justa causa: lei, Justiça, perícia, defesa legítima, responsável pelo incapaz.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFO nº 118/2012 (Código de Ética Odontológica), art. 14, I e parágrafo único.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Conforme o Código de Ética Odontológica, o prontuário deve ser preenchido, em cada avaliação, em ordem cronológica com:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "data, hora, nome, assinatura e número de registro do cirurgião-dentista no Conselho Regional de Odontologia."
+    },
+    {
+     "letra": "B",
+     "texto": "data, hora, rubrica e número de CPF do cirurgião-dentista."
+    },
+    {
+     "letra": "C",
+     "texto": "data, nome e carimbo da direção clínica do serviço."
+    },
+    {
+     "letra": "D",
+     "texto": "hora, assinatura e matrícula do profissional na instituição."
+    },
+    {
+     "letra": "E",
+     "texto": "data, hora, assinatura do paciente e do responsável pelo pagamento."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 17, parágrafo único, exige os dados clínicos necessários para a boa condução do caso, preenchidos em cada avaliação, em ordem cronológica, com data, hora, nome, assinatura e número de registro do cirurgião-dentista no CRO.",
+   "aula": {
+    "titulo": "Prontuário odontológico",
+    "texto": "É **obrigatória** a elaboração de prontuário **legível e atualizado**, conservado em arquivo próprio, **físico ou digital** (art. 17). Cada avaliação traz **data, hora, nome, assinatura e número do CRO**, em **ordem cronológica**. O art. 9º, X, o inclui entre os deveres fundamentais, abrangendo os prontuários digitais.",
+    "exemplos": [
+     "Registro com data, hora, nome, assinatura e CRO: correto."
+    ],
+    "macete": "Cinco itens: data, hora, nome, assinatura e número do CRO.",
+    "atencao": "O registro exigido é o do Conselho Regional de Odontologia."
+   },
+   "dica": "Cinco elementos identificam quando e quem registrou.",
+   "dicaBolso": "Prontuário: data, hora, nome, assinatura e CRO.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFO nº 118/2012 (Código de Ética Odontológica), art. 17, parágrafo único.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo o Código de Ética Odontológica, constitui infração ética negar ao paciente ou periciado acesso a seu prontuário, deixar de lhe fornecer cópia quando solicitada ou deixar de lhe dar as explicações necessárias à sua compreensão, salvo quando ocasionem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "custos operacionais ao consultório."
+    },
+    {
+     "letra": "B",
+     "texto": "atraso nos demais atendimentos do dia."
+    },
+    {
+     "letra": "C",
+     "texto": "questionamentos sobre o plano de tratamento."
+    },
+    {
+     "letra": "D",
+     "texto": "dúvidas sobre a forma de pagamento."
+    },
+    {
+     "letra": "E",
+     "texto": "riscos ao próprio paciente ou a terceiros."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 18, I, impede negar acesso ao prontuário, cópia e explicações ao paciente ou periciado, ressalvados os casos que ocasionem riscos ao próprio paciente ou a terceiros.",
+   "aula": {
+    "titulo": "Acesso ao prontuário e documentos",
+    "texto": "O paciente ou periciado tem direito de **acessar o prontuário**, receber **cópia** e obter **explicações** necessárias à sua compreensão, **salvo risco ao próprio paciente ou a terceiros** (art. 18, I). O mesmo artigo veda **expedir documentos** (atestados, laudos, relatórios) **sem ato profissional que o justifique** ou **tendenciosos** (inciso III).",
+    "exemplos": [
+     "Paciente pede cópia da radiografia e do prontuário: o dentista fornece."
+    ],
+    "macete": "Acesso, cópia e explicação, salvo risco.",
+    "atencao": "Custo ou atraso não justificam negar o prontuário."
+   },
+   "dica": "A ressalva trata de risco, e não de conveniência do consultório.",
+   "dicaBolso": "Prontuário do paciente: acesso, cópia e explicação, salvo risco.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFO nº 118/2012 (Código de Ética Odontológica), art. 18, I.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética Odontológica, constitui infração ética fazer referência a casos clínicos identificáveis, exibir paciente, sua imagem ou qualquer elemento que o identifique, em qualquer meio de comunicação, salvo se o cirurgião-dentista estiver:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "em campanha publicitária da clínica, com autorização verbal do paciente."
+    },
+    {
+     "letra": "B",
+     "texto": "em perfil de rede social profissional, com autorização escrita para captação de clientes."
+    },
+    {
+     "letra": "C",
+     "texto": "em programa de televisão, independentemente de autorização do paciente."
+    },
+    {
+     "letra": "D",
+     "texto": "no exercício da docência ou em publicações científicas, com autorização do paciente ou responsável legal, para fins didático-acadêmicos."
+    },
+    {
+     "letra": "E",
+     "texto": "em ação de marketing de convênio, com autorização do plano."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 14, III, veda referir casos clínicos identificáveis ou exibir pacientes ou imagens que os identifiquem em qualquer meio de comunicação, salvo no exercício da docência ou em publicações científicas, com autorização do paciente ou do responsável legal, para finalidade didático-acadêmica.",
+   "aula": {
+    "titulo": "Imagem do paciente",
+    "texto": "O art. 14, III, protege a **identidade do paciente**. Referir casos identificáveis ou **exibir imagem** do paciente é **infração**, salvo na **docência** ou em **publicações científicas**, com **autorização do paciente ou do responsável legal** e **finalidade didático-acadêmica**. Publicidade e captação não se enquadram na exceção.",
+    "exemplos": [
+     "Aula com imagem autorizada para fins didáticos: permitido.",
+     "Fotos de \"antes e depois\" para atrair clientes: infração."
+    ],
+    "macete": "Docência e ciência, com autorização: só aí a imagem aparece.",
+    "atencao": "Autorização, por si só, não libera a imagem para publicidade ou captação."
+   },
+   "dica": "A exceção tem finalidade acadêmica.",
+   "dicaBolso": "Imagem do paciente só para ensino e ciência, com autorização.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFO nº 118/2012 (Código de Ética Odontológica), art. 14, III.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código de Ética Odontológica, constitui infração ética relativa aos honorários profissionais:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "arbitrar o valor dos honorários com liberdade, evitando o aviltamento."
+    },
+    {
+     "letra": "B",
+     "texto": "receber ou dar gratificação por encaminhamento de paciente."
+    },
+    {
+     "letra": "C",
+     "texto": "comunicar previamente ao paciente os custos dos honorários."
+    },
+    {
+     "letra": "D",
+     "texto": "considerar, na fixação dos honorários, a complexidade do caso."
+    },
+    {
+     "letra": "E",
+     "texto": "considerar, na fixação dos honorários, o tempo utilizado no atendimento."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 20, III, considera infração ética receber ou dar gratificação por encaminhamento de paciente. As demais alternativas estão ligadas aos critérios e deveres do art. 19, que não constituem infração.",
+   "aula": {
+    "titulo": "Honorários: critérios e infrações",
+    "texto": "Na fixação dos honorários consideram-se, entre outros, **condição socioeconômica**, **conceito do profissional**, **costume do lugar**, **complexidade**, **tempo utilizado** e **custo operacional** (art. 19). O profissional deve **comunicar previamente os custos** ao paciente. O art. 20 lista as **infrações**, como **receber ou dar gratificação por encaminhamento**, **cobrança mercantilista**, **cobrar adicional de paciente atendido em instituição pública, convênio ou contrato**.",
+    "exemplos": [
+     "Pagar comissão a quem indica paciente: infração.",
+     "Explicar o orçamento antes de iniciar: dever."
+    ],
+    "macete": "Critério = art. 19; infração = art. 20.",
+    "atencao": "Considerar complexidade e tempo é correto; gratificação por indicação não é."
+   },
+   "dica": "Quatro alternativas descrevem condutas corretas na hora de cobrar.",
+   "dicaBolso": "Gratificação por encaminhamento: infração.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFO nº 118/2012 (Código de Ética Odontológica), arts. 19 e 20, III.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética Odontológica, é vedado ao cirurgião-dentista intitular-se especialista sem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "inscrição da especialidade no Conselho Regional."
+    },
+    {
+     "letra": "B",
+     "texto": "ter concluído a graduação há mais de cinco anos."
+    },
+    {
+     "letra": "C",
+     "texto": "autorização do sindicato da categoria."
+    },
+    {
+     "letra": "D",
+     "texto": "aprovação em concurso público na área."
+    },
+    {
+     "letra": "E",
+     "texto": "participação em congresso internacional."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 24 veda intitular-se especialista sem inscrição da especialidade no Conselho Regional. O art. 22 determina que o exercício e o anúncio das especialidades obedecem ao capítulo IX e às normas do Conselho Federal.",
+   "aula": {
+    "titulo": "Especialidades em Odontologia",
+    "texto": "O **exercício e o anúncio** das especialidades seguem o capítulo IX e as normas do Conselho Federal (art. 22). O **especialista** atende o paciente encaminhado **somente na área requisitada** e o devolve, com informes, ao dentista que o encaminhou (art. 23). **Intitular-se especialista** sem inscrição no Conselho Regional é vedado (art. 24).",
+    "exemplos": [
+     "Anunciar \"especialista em ortodontia\" sem registro da especialidade: infração."
+    ],
+    "macete": "Especialista exige inscrição da especialidade no Conselho Regional.",
+    "atencao": "Tempo de formado, sindicato e congresso não são requisitos do artigo."
+   },
+   "dica": "O requisito é de registro, e não de tempo ou de evento.",
+   "dicaBolso": "Para se intitular especialista, a especialidade precisa estar inscrita no CRO.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFO nº 118/2012 (Código de Ética Odontológica), art. 24 (e arts. 22 e 23).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Conforme o Código de Ética Odontológica, constitui infração ética nas relações com o paciente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "esclarecer adequadamente os propósitos, os riscos, os custos e as alternativas do tratamento."
+    },
+    {
+     "letra": "B",
+     "texto": "elaborar e manter atualizados os prontuários, inclusive os digitais."
+    },
+    {
+     "letra": "C",
+     "texto": "delegar a profissionais técnicos ou auxiliares atos ou atribuições exclusivas da profissão de cirurgião-dentista."
+    },
+    {
+     "letra": "D",
+     "texto": "resguardar a privacidade do paciente durante o atendimento."
+    },
+    {
+     "letra": "E",
+     "texto": "comunicar previamente, por escrito, a renúncia ao atendimento, passando as informações ao sucessor."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 11, XI, considera infração ética delegar a técnicos ou auxiliares atos ou atribuições exclusivas do cirurgião-dentista. O inciso XIII acrescenta a execução, por TSB, ASB ou outros, de procedimentos além dos permitidos em lei e resoluções.",
+   "aula": {
+    "titulo": "Delegação e limites de TSB e ASB",
+    "texto": "O dentista **não pode delegar atos exclusivos** a técnicos e auxiliares (art. 11, XI), e **técnicos e auxiliares** não podem executar procedimentos **além dos previstos em lei e resoluções** (art. 11, XIII). O art. 7º, I, garante ao TSB e ao ASB executar, **sob supervisão do dentista**, os procedimentos da **Lei nº 11.889/2008**.",
+    "exemplos": [
+     "Dentista pede ao auxiliar que faça procedimento exclusivo seu: infração."
+    ],
+    "macete": "Ato exclusivo do dentista não se delega.",
+    "atencao": "Esclarecer, manter prontuário e preservar a privacidade são deveres, e não infrações."
+   },
+   "dica": "Procure a infração relacionada a quem faz o quê na equipe.",
+   "dicaBolso": "O que é exclusivo do dentista não se delega.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFO nº 118/2012 (Código de Ética Odontológica), art. 11, XI e XIII.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código de Ética Odontológica, constitui direito fundamental das categorias técnicas e auxiliares recusarem-se a executar atividades que não sejam de sua competência técnica, ética e legal, ainda que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "autorizadas verbalmente pelo paciente."
+    },
+    {
+     "letra": "B",
+     "texto": "determinadas por escrito pelo empregador."
+    },
+    {
+     "letra": "C",
+     "texto": "solicitadas em situação de urgência."
+    },
+    {
+     "letra": "D",
+     "texto": "realizadas em ambiente hospitalar."
+    },
+    {
+     "letra": "E",
+     "texto": "sob a supervisão do cirurgião-dentista."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 6º garante às categorias técnicas e auxiliares o direito de recusar atividades que não sejam de sua competência técnica, ética e legal, ainda que sob a supervisão do cirurgião-dentista.",
+   "aula": {
+    "titulo": "Direitos de TSB e ASB",
+    "texto": "O art. 6º assegura às categorias técnicas e auxiliares o direito de **recusar** atividades fora de sua **competência técnica, ética e legal**, **mesmo sob supervisão** do dentista. O art. 7º prevê, entre outros, **executar sob supervisão os procedimentos da Lei nº 11.889/2008**, **resguardar o segredo profissional** e **recusar-se a exercer a profissão em locais sem condições dignas, seguras e salubres**.",
+    "exemplos": [
+     "ASB recusa fazer procedimento que a lei reserva ao dentista, mesmo diante do pedido do supervisor."
+    ],
+    "macete": "Fora da competência: pode recusar, até com o dentista por perto.",
+    "atencao": "Autorização do paciente ou do empregador não amplia a competência legal."
+   },
+   "dica": "O trecho \"ainda que\" lembra que supervisão não amplia competência.",
+   "dicaBolso": "TSB e ASB podem recusar o que a lei não lhes permite, mesmo sob supervisão.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFO nº 118/2012 (Código de Ética Odontológica), art. 6º.",
+   "dificuldade": 2
+  }
+ ]
+}

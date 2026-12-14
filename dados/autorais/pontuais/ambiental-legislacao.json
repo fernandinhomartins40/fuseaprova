@@ -1,0 +1,626 @@
+{
+ "assunto": "ambiental-legislacao",
+ "nome": "Legislação ambiental: Lei 9.605, Lei 12.305 e licenciamento",
+ "cargos": [
+  "307"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Na Política Nacional do Meio Ambiente (Lei 6.938/1981), o órgão consultivo e deliberativo do Sistema Nacional do Meio Ambiente (Sisnama) é o:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Instituto Brasileiro do Meio Ambiente (Ibama), órgão executor e fiscalizador."
+    },
+    {
+     "letra": "B",
+     "texto": "Ministério do Meio Ambiente, órgão central responsável por coordenar o sistema."
+    },
+    {
+     "letra": "C",
+     "texto": "Conselho Nacional do Meio Ambiente (Conama)."
+    },
+    {
+     "letra": "D",
+     "texto": "Instituto Chico Mendes (ICMBio), órgão que cuida somente das unidades de conservação."
+    },
+    {
+     "letra": "E",
+     "texto": "Conselho de Governo, órgão superior que assessora a Presidência da República."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O Sisnama tem o Conama como órgão consultivo e deliberativo. O Ibama e o ICMBio são órgãos executores, e o Ministério do Meio Ambiente é o órgão central. Já o Conselho de Governo é o órgão superior do sistema.",
+   "aula": {
+    "titulo": "Estrutura do Sisnama",
+    "texto": "O **Sisnama** é composto por: **órgão superior** (Conselho de Governo), **consultivo e deliberativo** (**Conama**), **central** (Ministério do Meio Ambiente), **executores** (Ibama e ICMBio), **seccionais** (órgãos estaduais) e **locais** (órgãos municipais). O Conama **edita resoluções** com normas e padrões ambientais.",
+    "exemplos": [
+     "Resolução do Conama sobre padrões de qualidade do ar.",
+     "Órgão estadual de meio ambiente como órgão seccional."
+    ],
+    "macete": "Conama: consulta e delibera; Ibama: executa.",
+    "atencao": "Ibama executa e fiscaliza; o Conama cria normas e padrões."
+   },
+   "dica": "Procure o conselho, e não os órgãos executores.",
+   "dicaBolso": "Conama: órgão consultivo e deliberativo do Sisnama.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 6.938/1981 (Política Nacional do Meio Ambiente)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O princípio do poluidor-pagador, aplicado à responsabilidade civil por dano ambiental, significa que o poluidor é obrigado a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "reparar o dano causado, independentemente de culpa."
+    },
+    {
+     "letra": "B",
+     "texto": "indenizar o dano somente se ficar provada a sua intenção de poluir."
+    },
+    {
+     "letra": "C",
+     "texto": "pagar uma taxa anual que permite poluir dentro de qualquer limite."
+    },
+    {
+     "letra": "D",
+     "texto": "reparar o dano somente se o poder público for omisso na fiscalização."
+    },
+    {
+     "letra": "E",
+     "texto": "arcar com os custos apenas quando a atividade não tiver licença ambiental."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 14, § 1º, da Lei 6.938/1981 adota a responsabilidade objetiva: o poluidor indeniza ou repara o dano ambiental sem que a vítima precise provar culpa. Ter licença não afasta o dever de reparar.",
+   "aula": {
+    "titulo": "Responsabilidade civil ambiental",
+    "texto": "Na esfera **civil**, o dano ambiental gera **responsabilidade objetiva** (art. 14, § 1º, da Lei 6.938): basta o **dano** e o **nexo** com a atividade, **sem prova de culpa**. É o princípio do **poluidor-pagador**: quem causa o dano arca com a **reparação**. A **licença** não exclui esse dever.",
+    "exemplos": [
+     "Empresa licenciada que contamina o rio responde pelo dano.",
+     "Obrigação de recompor o ambiente degradado."
+    ],
+    "macete": "Poluiu, reparou: sem discutir culpa.",
+    "atencao": "Pagar taxa não dá direito de poluir: o princípio é de reparação."
+   },
+   "dica": "Pense em quem precisa provar o quê para que o dano ambiental seja reparado.",
+   "dicaBolso": "Dano ambiental: responsabilidade objetiva.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 6.938/1981 (Política Nacional do Meio Ambiente)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "São instrumentos da Política Nacional do Meio Ambiente, previstos na Lei 6.938/1981:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a censura de obras, a quebra de sigilo e o tombamento de áreas urbanas."
+    },
+    {
+     "letra": "B",
+     "texto": "o zoneamento ambiental, a avaliação de impactos e o licenciamento."
+    },
+    {
+     "letra": "C",
+     "texto": "a cobrança de pedágio, o fundo partidário e o plano plurianual."
+    },
+    {
+     "letra": "D",
+     "texto": "a reforma agrária, a desapropriação por interesse social e a usucapião."
+    },
+    {
+     "letra": "E",
+     "texto": "o imposto de renda, o imposto territorial urbano e a contribuição sindical."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 9º da Lei 6.938 lista, entre outros, o zoneamento ambiental, a avaliação de impactos ambientais, o licenciamento e a revisão de atividades efetiva ou potencialmente poluidoras, os padrões de qualidade ambiental e as penalidades disciplinares ou compensatórias.",
+   "aula": {
+    "titulo": "Instrumentos da PNMA",
+    "texto": "São **instrumentos** da PNMA: **padrões de qualidade ambiental**, **zoneamento ambiental**, **avaliação de impactos ambientais**, **licenciamento ambiental**, **incentivos** à produção de tecnologias, criação de **unidades de conservação** e **penalidades**. O licenciamento é o instrumento de **controle prévio** das atividades poluidoras.",
+    "exemplos": [
+     "Zoneamento que define áreas de uso restrito.",
+     "Avaliação de impacto antes de uma obra de grande porte."
+    ],
+    "macete": "PNMA: zoneamento, avaliação e licenciamento.",
+    "atencao": "Não confunda instrumentos de política ambiental com tributos ou política agrária."
+   },
+   "dica": "São ferramentas de gestão do meio ambiente.",
+   "dicaBolso": "Instrumentos: zoneamento, AIA, licenciamento.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 6.938/1981 (Política Nacional do Meio Ambiente)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a Lei 9.605/1998, a pessoa jurídica pode ser responsabilizada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "somente de forma administrativa, pois a pessoa jurídica não comete crime."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas civilmente, ficando afastada a punição dos seus diretores."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas penalmente, e nunca na esfera administrativa ou na civil."
+    },
+    {
+     "letra": "D",
+     "texto": "somente se estiver sem licença, pois com a licença o ato é sempre lícito."
+    },
+    {
+     "letra": "E",
+     "texto": "administrativa, civil e penalmente, sem excluir as pessoas físicas."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 3º da Lei 9.605 permite responsabilizar a pessoa jurídica nas três esferas quando a infração é cometida por decisão de seu representante legal ou contratual, ou de órgão colegiado, no interesse ou benefício da entidade. A responsabilidade das pessoas físicas continua.",
+   "aula": {
+    "titulo": "Responsabilidade da pessoa jurídica",
+    "texto": "A **pessoa jurídica** responde **administrativa, civil e penalmente** pelas infrações ambientais, quando a decisão parte de **representante legal ou contratual** ou de **órgão colegiado**, **no interesse ou benefício** da empresa. A responsabilidade da pessoa jurídica **não exclui** a das **pessoas físicas** (autoras, coautoras ou partícipes).",
+    "exemplos": [
+     "Empresa que despeja efluentes e os diretores que mandaram fazer isso.",
+     "Multa à empresa e ação penal contra o responsável."
+    ],
+    "macete": "Empresa e pessoa física respondem juntas.",
+    "atencao": "Pena de prisão só vale para a pessoa física; para a empresa, há multa e outras penas."
+   },
+   "dica": "Lembre das três esferas de responsabilidade.",
+   "dicaBolso": "PJ: responde nas esferas administrativa, civil e penal.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 9.605/1998 (Lei de Crimes Ambientais)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Matar, perseguir, caçar ou apanhar espécimes da fauna silvestre sem a devida permissão, licença ou autorização, segundo a Lei 9.605/1998, é crime punido com:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "reclusão de dez a vinte anos, sem direito a multa."
+    },
+    {
+     "letra": "B",
+     "texto": "multa apenas, sem qualquer pena privativa de liberdade."
+    },
+    {
+     "letra": "C",
+     "texto": "detenção de cinco a dez anos e perda do imóvel."
+    },
+    {
+     "letra": "D",
+     "texto": "detenção de seis meses a um ano e multa."
+    },
+    {
+     "letra": "E",
+     "texto": "reclusão de um a quatro anos, com pena de multa em dobro."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 29 da Lei 9.605 prevê detenção de seis meses a um ano e multa. A pena é aumentada em hipóteses como espécie ameaçada de extinção ou prática em período de proibição da caça.",
+   "aula": {
+    "titulo": "Crimes contra a fauna",
+    "texto": "O **art. 29** pune quem **mata, persegue, caça, apanha ou utiliza** fauna silvestre **sem autorização**: **detenção de 6 meses a 1 ano e multa**. A pena é **aumentada** se a espécie for **rara ou ameaçada de extinção**, ou se o crime ocorrer em **período de proibição da caça**. Não há crime se for **estado de necessidade**.",
+    "exemplos": [
+     "Caçar uma espécie nativa em período proibido.",
+     "Capturar um pássaro silvestre para manter em gaiola sem autorização."
+    ],
+    "macete": "Fauna sem licença: 6 meses a 1 ano.",
+    "atencao": "A pena é de detenção, que é mais branda que a reclusão."
+   },
+   "dica": "Pense em uma pena leve, de detenção, com multa.",
+   "dicaBolso": "Art. 29: detenção de 6 meses a 1 ano e multa.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 9.605/1998 (Lei de Crimes Ambientais)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Causar poluição de qualquer natureza em níveis tais que resultem ou possam resultar em danos à saúde humana, ou que provoquem a mortandade de animais, é crime previsto no:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "art. 54 da Lei 9.605/1998."
+    },
+    {
+     "letra": "B",
+     "texto": "art. 29 da Lei 9.605/1998, que trata apenas de fauna silvestre."
+    },
+    {
+     "letra": "C",
+     "texto": "art. 54 do Código de Trânsito Brasileiro."
+    },
+    {
+     "letra": "D",
+     "texto": "art. 12 do Código Florestal, que trata da reserva legal."
+    },
+    {
+     "letra": "E",
+     "texto": "art. 33 da Lei 12.305/2010, que trata da logística reversa."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 54 da Lei 9.605 trata do crime de poluição, punido com reclusão de um a quatro anos e multa, se doloso. A forma culposa tem pena menor, de detenção.",
+   "aula": {
+    "titulo": "Crime de poluição",
+    "texto": "O **art. 54** da Lei 9.605 criminaliza a **poluição** que cause **dano à saúde humana** ou **mortandade de animais** e destruição significativa da flora. Pena: **reclusão de 1 a 4 anos e multa**, no caso **doloso**. Na forma **culposa**, a pena é de **detenção**, menor.",
+    "exemplos": [
+     "Lançar efluente tóxico que mata peixes no rio.",
+     "Liberar substância que afeta a saúde de moradores."
+    ],
+    "macete": "Art. 54: crime de poluição.",
+    "atencao": "O crime pode ser doloso ou culposo, com penas diferentes."
+   },
+   "dica": "Procure o artigo que trata de poluição e de dano à saúde.",
+   "dicaBolso": "Poluição com dano à saúde: art. 54.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 9.605/1998 (Lei de Crimes Ambientais)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Entre as sanções administrativas por infração ambiental previstas na Lei 9.605/1998, inclui-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a prisão preventiva do infrator, decretada pelo órgão ambiental."
+    },
+    {
+     "letra": "B",
+     "texto": "a cassação dos direitos políticos do responsável pela empresa."
+    },
+    {
+     "letra": "C",
+     "texto": "a perda do poder familiar do proprietário da área degradada."
+    },
+    {
+     "letra": "D",
+     "texto": "o embargo de obra ou atividade, além de advertência e multa simples ou diária."
+    },
+    {
+     "letra": "E",
+     "texto": "a expulsão imediata do infrator do território nacional."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 72 prevê, entre outras, advertência, multa simples, multa diária, apreensão de animais e produtos, suspensão de venda, embargo de obra ou atividade, demolição e suspensão de atividades. Prisão e perda de direitos políticos não são sanções administrativas ambientais.",
+   "aula": {
+    "titulo": "Sanções administrativas",
+    "texto": "O **art. 72** lista as **sanções administrativas**: **advertência**, **multa simples**, **multa diária**, **apreensão** de produtos e instrumentos, **suspensão de venda**, **embargo**, **demolição** e **suspensão parcial ou total** de atividades. Aplicam-se por **órgão ambiental** do Sisnama, com direito de **defesa**.",
+    "exemplos": [
+     "Embargo de obra em área protegida.",
+     "Multa diária enquanto durar o descumprimento."
+    ],
+    "macete": "Advertência, multa e embargo.",
+    "atencao": "Prisão é pena penal, aplicada pelo juiz, e não sanção administrativa."
+   },
+   "dica": "Lembre que a sanção administrativa é aplicada pelo órgão, não pelo juiz.",
+   "dicaBolso": "Art. 72: advertência, multa, embargo, demolição.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 9.605/1998 (Lei de Crimes Ambientais)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na gestão e no gerenciamento de resíduos sólidos, a Lei 12.305/2010 estabelece a seguinte ordem de prioridade:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "coleta, aterro, queima, tratamento, reciclagem e redução da geração de lixo."
+    },
+    {
+     "letra": "B",
+     "texto": "reciclagem, aterro, queima, não geração, reutilização e tratamento do que sobrar."
+    },
+    {
+     "letra": "C",
+     "texto": "não geração, redução, reutilização, reciclagem, tratamento e disposição final ambientalmente adequada dos rejeitos."
+    },
+    {
+     "letra": "D",
+     "texto": "disposição final, tratamento, reciclagem, reutilização, redução e não geração."
+    },
+    {
+     "letra": "E",
+     "texto": "reutilização, aterro, queima, redução, reciclagem e geração controlada."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 9º da Lei 12.305 define a ordem: não geração, redução, reutilização, reciclagem, tratamento dos resíduos sólidos e disposição final ambientalmente adequada dos rejeitos. A disposição em aterro vem por último.",
+   "aula": {
+    "titulo": "Ordem de prioridade dos resíduos",
+    "texto": "A prioridade é **evitar** antes de tratar: **1) não geração, 2) redução, 3) reutilização, 4) reciclagem, 5) tratamento** e **6) disposição final ambientalmente adequada dos rejeitos**. O **aterro sanitário** é o **último** passo e só deve receber **rejeitos**.",
+    "exemplos": [
+     "Substituir copos descartáveis por canecas reutilizáveis.",
+     "Enviar ao aterro apenas o que não pode ser reciclado."
+    ],
+    "macete": "Evitar, reduzir, reutilizar, reciclar, tratar, aterrar.",
+    "atencao": "A disposição final fica em último lugar na hierarquia."
+   },
+   "dica": "Os verbos mais \"limpos\" vêm primeiro.",
+   "dicaBolso": "Resíduos: não gerar, reduzir, reutilizar, reciclar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 12.305/2010 (Política Nacional de Resíduos Sólidos)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A logística reversa prevista na Lei 12.305/2010 é obrigatória, entre outros, para fabricantes, importadores e comerciantes de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "frutas, verduras e produtos frescos vendidos em feiras livres."
+    },
+    {
+     "letra": "B",
+     "texto": "pilhas e baterias, pneus, lâmpadas fluorescentes e óleos lubrificantes."
+    },
+    {
+     "letra": "C",
+     "texto": "roupas usadas, calçados e brinquedos de uso doméstico."
+    },
+    {
+     "letra": "D",
+     "texto": "areia, brita e cimento vendidos em depósitos de material de construção."
+    },
+    {
+     "letra": "E",
+     "texto": "combustíveis fósseis, gás de cozinha e energia elétrica."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 33 obriga a estruturar a logística reversa para agrotóxicos e embalagens, pilhas e baterias, pneus, óleos lubrificantes, lâmpadas fluorescentes, vapor de sódio e mercúrio e luz mista, e produtos eletroeletrônicos e seus componentes.",
+   "aula": {
+    "titulo": "Logística reversa",
+    "texto": "A **logística reversa** devolve produtos pós-consumo ao ciclo produtivo e é **obrigatória** para: **agrotóxicos**, **pilhas e baterias**, **pneus**, **óleos lubrificantes**, **lâmpadas** (fluorescentes, vapor de sódio e mercúrio) e **eletroeletrônicos**. O consumidor **devolve** e o fabricante, importador e comerciante **recebem**, na **responsabilidade compartilhada**.",
+    "exemplos": [
+     "Devolver pilhas usadas ao ponto de coleta do comércio.",
+     "Pneu inservível devolvido ao fabricante."
+    ],
+    "macete": "Pilha, pneu, lâmpada e óleo voltam ao fabricante.",
+    "atencao": "A obrigação recai sobre fabricante, importador, distribuidor e comerciante."
+   },
+   "dica": "Procure os produtos perigosos de uso comum.",
+   "dicaBolso": "Logística reversa: pilhas, pneus, lâmpadas e óleos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 12.305/2010 (Política Nacional de Resíduos Sólidos)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Lei 12.305/2010, rejeitos são resíduos sólidos que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "podem ser reutilizados ou reciclados, mas ainda não foram coletados."
+    },
+    {
+     "letra": "B",
+     "texto": "são sempre perigosos e exigem incineração obrigatória em qualquer caso."
+    },
+    {
+     "letra": "C",
+     "texto": "provêm exclusivamente de atividades industriais e agropecuárias."
+    },
+    {
+     "letra": "D",
+     "texto": "são todos os resíduos domiciliares, inclusive aqueles que podem ser reciclados."
+    },
+    {
+     "letra": "E",
+     "texto": "esgotado o tratamento, só admitem disposição final adequada."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 3º, XV, define rejeitos como os resíduos sólidos que, depois de esgotadas todas as possibilidades de tratamento e recuperação por processos tecnológicos disponíveis e economicamente viáveis, não apresentam outra possibilidade que não a disposição final ambientalmente adequada.",
+   "aula": {
+    "titulo": "Resíduo e rejeito",
+    "texto": "**Resíduo sólido** é o material descartado que ainda pode ser **reaproveitado** ou **reciclado**. **Rejeito** é o que **não tem mais** aproveitamento viável e só pode ir para a **disposição final ambientalmente adequada**, como o **aterro sanitário**. Todo rejeito é resíduo, mas **nem todo resíduo é rejeito**.",
+    "exemplos": [
+     "Papel limpo: resíduo reciclável.",
+     "Resíduo contaminado sem tecnologia disponível para tratá-lo: rejeito."
+    ],
+    "macete": "Rejeito: já esgotou todas as chances.",
+    "atencao": "Lixão e aterro controlado não são formas de disposição ambientalmente adequada."
+   },
+   "dica": "Procure o que sobra quando todas as outras opções acabam.",
+   "dicaBolso": "Rejeito: só resta a disposição final adequada.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 12.305/2010 (Política Nacional de Resíduos Sólidos)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei 12.305/2010, o Plano Municipal de Gestão Integrada de Resíduos Sólidos é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "facultativo e sem relação com recursos federais, pois cada município decide como gerir."
+    },
+    {
+     "letra": "B",
+     "texto": "exigido apenas das capitais e das cidades com mais de um milhão de habitantes."
+    },
+    {
+     "letra": "C",
+     "texto": "de responsabilidade exclusiva dos Estados, sem participação dos municípios."
+    },
+    {
+     "letra": "D",
+     "texto": "dispensado nos municípios que tenham aterro sanitário próprio."
+    },
+    {
+     "letra": "E",
+     "texto": "condição para o município receber recursos federais da área."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 18 exige o plano municipal como condição para o acesso a recursos da União, ou por ela controlados, destinados à limpeza urbana e ao manejo de resíduos sólidos. A lei dá tratamento simplificado aos municípios com menos de 20 mil habitantes.",
+   "aula": {
+    "titulo": "Planos de resíduos sólidos",
+    "texto": "Os planos de resíduos existem em vários níveis: **nacional**, **estaduais**, **microrregionais**, **intermunicipais**, **municipais** e dos **geradores**. O **plano municipal** é **condição** para o município ter **acesso a recursos federais** da área. Conteúdo mínimo: diagnóstico, metas, **coleta seletiva**, **programas** e **ações** de educação ambiental.",
+    "exemplos": [
+     "Município sem plano pode ficar sem verbas da União para resíduos.",
+     "Plano municipal que prevê a inclusão de catadores."
+    ],
+    "macete": "Sem plano municipal, sem verba federal.",
+    "atencao": "O plano pode ser simplificado para municípios pequenos."
+   },
+   "dica": "Pense em um requisito para receber dinheiro federal.",
+   "dicaBolso": "Plano municipal: requisito para recursos da União.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 12.305/2010 (Política Nacional de Resíduos Sólidos)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No licenciamento ambiental, a Licença Prévia (LP) é concedida na fase preliminar do planejamento do empreendimento e:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "autoriza o início da obra e a instalação de canteiros, sem outros estudos."
+    },
+    {
+     "letra": "B",
+     "texto": "atesta a viabilidade ambiental e aprova localização e concepção."
+    },
+    {
+     "letra": "C",
+     "texto": "autoriza a operação da atividade, depois de verificado o cumprimento das condicionantes."
+    },
+    {
+     "letra": "D",
+     "texto": "dispensa o estudo de impacto e as demais licenças, quando o projeto é pequeno."
+    },
+    {
+     "letra": "E",
+     "texto": "é concedida depois da construção, para regularizar a obra já realizada."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A LP atesta a viabilidade ambiental quanto à concepção e à localização e fixa requisitos e condicionantes para as próximas fases. A Licença de Instalação autoriza a obra e a Licença de Operação autoriza o funcionamento.",
+   "aula": {
+    "titulo": "Licença Prévia, de Instalação e de Operação",
+    "texto": "No licenciamento trifásico: **LP** (**viabilidade**, localização e concepção), **LI** (**autoriza a instalação**, conforme projetos aprovados) e **LO** (**autoriza a operação**, após conferir as condicionantes). A **Lei 15.190/2025** (Lei Geral do Licenciamento Ambiental, em vigor desde 04/02/2026) mantém LP, LI e LO e cria outras modalidades, como **LAU**, **LAC**, **LOC** e **LAE**.",
+    "exemplos": [
+     "LP para aprovar o local de um novo aterro.",
+     "LI para construir a estação de tratamento aprovada."
+    ],
+    "macete": "LP aprova, LI instala, LO opera.",
+    "atencao": "A LP não autoriza obra: só atesta a viabilidade."
+   },
+   "dica": "Procure a licença que vem antes de qualquer obra.",
+   "dicaBolso": "LP: viabilidade, localização e concepção.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 15.190/2025, arts. 3º e 5º",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei Complementar 140/2011, cabe aos Municípios promover o licenciamento ambiental das atividades:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "de qualquer porte, em todo o território do Estado, sem limite de impacto."
+    },
+    {
+     "letra": "B",
+     "texto": "localizadas em terras indígenas e unidades de conservação federais."
+    },
+    {
+     "letra": "C",
+     "texto": "que ultrapassem os limites do Estado e as de interesse nacional."
+    },
+    {
+     "letra": "D",
+     "texto": "de impacto ambiental local, conforme tipologia do Conselho Estadual."
+    },
+    {
+     "letra": "E",
+     "texto": "de competência privativa da União, mediante delegação genérica."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 9º, XIV, da LC 140 atribui aos municípios o licenciamento de atividades de impacto local, conforme tipologia estabelecida pelos Conselhos Estaduais de Meio Ambiente, e de atividades em unidades de conservação municipais, salvo APAs. O licenciamento é feito por um único ente federativo.",
+   "aula": {
+    "titulo": "Competência para licenciar",
+    "texto": "A **LC 140/2011** distribui a competência de licenciar: **União** (impacto de âmbito nacional, terras indígenas, fronteiras e outras hipóteses), **Estados** (residual e unidades estaduais) e **Municípios** (**impacto local**, conforme **tipologia do Conselho Estadual**). O licenciamento ocorre por **um único ente** federativo.",
+    "exemplos": [
+     "Obra de pequeno porte, de impacto local, licenciada pela prefeitura.",
+     "Atividade em terra indígena, licenciada pela União."
+    ],
+    "macete": "Município: impacto local pela tipologia estadual.",
+    "atencao": "Cada empreendimento é licenciado por um único ente."
+   },
+   "dica": "Pense no que define qual esfera de governo licencia: o alcance do impacto.",
+   "dicaBolso": "Município licencia impacto ambiental local.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei Complementar 140/2011",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Segundo o Código Florestal (Lei 12.651/2012), a Área de Preservação Permanente (APP) em faixa marginal de curso d'água natural com menos de 10 metros de largura, em área rural, tem largura mínima de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "30 metros, a partir da borda da calha do leito regular."
+    },
+    {
+     "letra": "B",
+     "texto": "100 metros, em qualquer largura de rio, em área rural ou urbana."
+    },
+    {
+     "letra": "C",
+     "texto": "5 metros, apenas nas propriedades de grande porte."
+    },
+    {
+     "letra": "D",
+     "texto": "15 metros, somente na Amazônia Legal e nas áreas de várzea."
+    },
+    {
+     "letra": "E",
+     "texto": "50 metros, somente quando há nascente no trecho do curso d'água."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 4º, I, a, fixa a faixa marginal de 30 metros para cursos d'água com menos de 10 metros de largura. A faixa aumenta conforme a largura do rio, e a nascente tem APP de 50 metros de raio. Em áreas urbanas consolidadas, lei municipal pode fixar faixas diferentes (art. 4º, § 10).",
+   "aula": {
+    "titulo": "Área de Preservação Permanente",
+    "texto": "A **APP** é área protegida, **coberta ou não por vegetação**, com função de preservar **recursos hídricos**, **paisagem**, **estabilidade geológica**, **biodiversidade** e **solo**. Nas margens de rios: **30 m** (largura menor que 10 m), **50 m** (10 a 50 m), **100 m**, **200 m** e **500 m**. Nas **nascentes**, **raio de 50 m**.",
+    "exemplos": [
+     "Mata ciliar de 30 m ao longo de um córrego de 5 m de largura.",
+     "Raio de 50 m protegido ao redor de uma nascente."
+    ],
+    "macete": "Rio estreito: 30 m; nascente: raio de 50 m.",
+    "atencao": "A medida parte da borda da calha do leito regular, e não do eixo do rio."
+   },
+   "dica": "Quanto mais largo o rio, mais larga a faixa: este é o caso do rio mais estreito.",
+   "dicaBolso": "APP de rio com menos de 10 m: 30 metros.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 12.651/2012 (Código Florestal)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código Florestal, o percentual mínimo de Reserva Legal em imóvel rural situado fora da Amazônia Legal é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "80% da área do imóvel, em qualquer região do país."
+    },
+    {
+     "letra": "B",
+     "texto": "50% da área do imóvel, em área de campos gerais."
+    },
+    {
+     "letra": "C",
+     "texto": "20% da área do imóvel, em regra."
+    },
+    {
+     "letra": "D",
+     "texto": "5% da área do imóvel, em propriedades acima de 100 hectares."
+    },
+    {
+     "letra": "E",
+     "texto": "35% da área do imóvel, em qualquer bioma fora da Amazônia Legal."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 12 do Código Florestal fixa 20% de Reserva Legal nos imóveis rurais fora da Amazônia Legal. Na Amazônia Legal, são 80% em florestas, 35% em cerrado e 20% em campos gerais. O Paraná está fora da Amazônia Legal.",
+   "aula": {
+    "titulo": "Reserva Legal",
+    "texto": "A **Reserva Legal** é a **área do imóvel rural** com **cobertura de vegetação nativa**, para uso sustentável e **conservação da biodiversidade**. Percentuais: fora da **Amazônia Legal**, **20%**; na **Amazônia Legal**, **80%** (floresta), **35%** (cerrado) e **20%** (campos gerais). Deve ser registrada no **CAR**.",
+    "exemplos": [
+     "Sítio no Paraná com 10 ha deve manter 2 ha de Reserva Legal.",
+     "Imóvel em floresta da Amazônia Legal com 80% de reserva."
+    ],
+    "macete": "Fora da Amazônia: 20% de Reserva Legal.",
+    "atencao": "Reserva Legal não é APP: são áreas diferentes, e podem se somar."
+   },
+   "dica": "Fora da Amazônia Legal vale a regra geral, bem menor que os 80% de floresta amazônica.",
+   "dicaBolso": "Reserva Legal fora da Amazônia: 20%.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 12.651/2012 (Código Florestal)",
+   "dificuldade": 2
+  }
+ ]
+}

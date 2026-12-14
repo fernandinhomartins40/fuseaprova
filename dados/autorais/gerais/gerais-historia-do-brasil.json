@@ -1,0 +1,840 @@
+{
+ "assunto": "gerais-historia-do-brasil",
+ "nome": "História do Brasil",
+ "cargos": [
+  "todos"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "A chegada da esquadra de Pedro Álvares Cabral ao território que hoje é o Brasil ocorreu em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1494."
+    },
+    {
+     "letra": "B",
+     "texto": "1530."
+    },
+    {
+     "letra": "C",
+     "texto": "1500."
+    },
+    {
+     "letra": "D",
+     "texto": "1549."
+    },
+    {
+     "letra": "E",
+     "texto": "1580."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A chegada de Cabral é datada de 22 de abril de 1500. O Tratado de Tordesilhas foi de 1494; o Governo-Geral, de 1549.",
+   "aula": {
+    "titulo": "Brasil Colônia",
+    "texto": "Em **1500**, a esquadra de **Pedro Álvares Cabral** chegou ao Brasil. Em **1534** criaram-se as **capitanias hereditárias** e, em **1549**, o **Governo-Geral**, com **Tomé de Sousa** como primeiro governador. A economia do açúcar usou **mão de obra africana escravizada**, e no século XVIII a mineração (ouro) deslocou o eixo econômico para o Sudeste.",
+    "exemplos": [
+     "1500: chegada de Cabral.",
+     "1549: Tomé de Sousa."
+    ],
+    "macete": "Cabral (1500), capitanias (1534), Governo-Geral (1549).",
+    "atencao": "A escravidão foi a base da economia colonial."
+   },
+   "dica": "Foi no início do século XVI.",
+   "dicaBolso": "Cabral: **1500**.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O primeiro governador-geral do Brasil, nomeado em 1549 para centralizar a administração colonial, foi:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Tomé de Sousa."
+    },
+    {
+     "letra": "B",
+     "texto": "Martim Afonso de Sousa."
+    },
+    {
+     "letra": "C",
+     "texto": "Duarte Coelho."
+    },
+    {
+     "letra": "D",
+     "texto": "Mem de Sá."
+    },
+    {
+     "letra": "E",
+     "texto": "Maurício de Nassau."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Tomé de Sousa fundou Salvador, primeira capital. Martim Afonso chefiou a expedição de 1530; Maurício de Nassau governou o Brasil holandês.",
+   "aula": {
+    "titulo": "Brasil Colônia",
+    "texto": "Em **1500**, a esquadra de **Pedro Álvares Cabral** chegou ao Brasil. Em **1534** criaram-se as **capitanias hereditárias** e, em **1549**, o **Governo-Geral**, com **Tomé de Sousa** como primeiro governador. A economia do açúcar usou **mão de obra africana escravizada**, e no século XVIII a mineração (ouro) deslocou o eixo econômico para o Sudeste.",
+    "exemplos": [
+     "1500: chegada de Cabral.",
+     "1549: Tomé de Sousa."
+    ],
+    "macete": "Cabral (1500), capitanias (1534), Governo-Geral (1549).",
+    "atencao": "A escravidão foi a base da economia colonial."
+   },
+   "dica": "Ele foi seguido no cargo por Duarte da Costa e Mem de Sá.",
+   "dicaBolso": "Governo-Geral: **Tomé de Sousa**.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na economia açucareira do período colonial, a principal mão de obra utilizada nos engenhos foi:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a de imigrantes italianos assalariados."
+    },
+    {
+     "letra": "B",
+     "texto": "a de funcionários da Coroa portuguesa."
+    },
+    {
+     "letra": "C",
+     "texto": "a de pequenos proprietários livres."
+    },
+    {
+     "letra": "D",
+     "texto": "a de operários urbanos sindicalizados."
+    },
+    {
+     "letra": "E",
+     "texto": "a de africanos escravizados."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A produção de açúcar dependeu do trabalho escravo de africanos e seus descendentes, base da economia colonial.",
+   "aula": {
+    "titulo": "Brasil Colônia",
+    "texto": "Em **1500**, a esquadra de **Pedro Álvares Cabral** chegou ao Brasil. Em **1534** criaram-se as **capitanias hereditárias** e, em **1549**, o **Governo-Geral**, com **Tomé de Sousa** como primeiro governador. A economia do açúcar usou **mão de obra africana escravizada**, e no século XVIII a mineração (ouro) deslocou o eixo econômico para o Sudeste.",
+    "exemplos": [
+     "1500: chegada de Cabral.",
+     "1549: Tomé de Sousa."
+    ],
+    "macete": "Cabral (1500), capitanias (1534), Governo-Geral (1549).",
+    "atencao": "A escravidão foi a base da economia colonial."
+   },
+   "dica": "Qual sistema de trabalho predominou?",
+   "dicaBolso": "Açúcar: **escravidão africana**.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O Quilombo dos Palmares, que resistiu à escravidão no período colonial, teve como principal liderança:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Tiradentes."
+    },
+    {
+     "letra": "B",
+     "texto": "Zumbi."
+    },
+    {
+     "letra": "C",
+     "texto": "Frei Caneca."
+    },
+    {
+     "letra": "D",
+     "texto": "Antônio Conselheiro."
+    },
+    {
+     "letra": "E",
+     "texto": "Felipe dos Santos."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Zumbi foi o principal líder de Palmares. Tiradentes liderou a Inconfidência Mineira; Antônio Conselheiro, Canudos.",
+   "aula": {
+    "titulo": "Resistência: Palmares e Zumbi",
+    "texto": "O **Quilombo dos Palmares** foi o maior quilombo da colônia, na Serra da Barriga (atual Alagoas). **Zumbi** foi seu principal líder e morreu em **20 de novembro de 1695**, data lembrada como **Dia Nacional de Zumbi e da Consciência Negra** (Lei nº 12.519/2011).",
+    "exemplos": [
+     "Quilombo = comunidade de resistência.",
+     "20 de novembro: Consciência Negra."
+    ],
+    "macete": "Palmares = resistência à escravidão; Zumbi = símbolo.",
+    "atencao": "Não confunda com Canudos, que foi no sertão baiano."
+   },
+   "dica": "Liderou a resistência no fim do século XVII, na Serra da Barriga.",
+   "dicaBolso": "Palmares: **Zumbi**.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em 1808, ao chegar ao Brasil, a família real portuguesa, chefiada pelo príncipe regente D. João, tomou a medida de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "proclamar a República."
+    },
+    {
+     "letra": "B",
+     "texto": "abolir a escravidão."
+    },
+    {
+     "letra": "C",
+     "texto": "convocar uma Assembleia Constituinte."
+    },
+    {
+     "letra": "D",
+     "texto": "abrir os portos às nações amigas."
+    },
+    {
+     "letra": "E",
+     "texto": "declarar a independência."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A abertura dos portos (1808) acabou com o monopólio português e beneficiou a Inglaterra.",
+   "aula": {
+    "titulo": "Independência e Primeiro Reinado",
+    "texto": "Em **1808**, a família real portuguesa chegou ao Brasil e o príncipe regente **D. João** (futuro D. João VI) abriu os **portos às nações amigas**. A **Independência** foi proclamada por **D. Pedro I** em **7 de setembro de 1822**. A **Constituição de 1824** foi **outorgada** por D. Pedro I e criou o **Poder Moderador**.",
+    "exemplos": [
+     "1808: abertura dos portos.",
+     "1822: Independência.",
+     "1824: Constituição outorgada."
+    ],
+    "macete": "**1808** chega, **1822** separa, **1824** outorga.",
+    "atencao": "Outorgada = imposta, e não elaborada por assembleia."
+   },
+   "dica": "Era uma medida de comércio.",
+   "dicaBolso": "1808: **portos abertos**.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Independência do Brasil foi proclamada, em 7 de setembro de 1822, por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "D. João VI."
+    },
+    {
+     "letra": "B",
+     "texto": "Deodoro da Fonseca."
+    },
+    {
+     "letra": "C",
+     "texto": "D. Pedro II."
+    },
+    {
+     "letra": "D",
+     "texto": "D. Pedro I."
+    },
+    {
+     "letra": "E",
+     "texto": "José Bonifácio, como imperador."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "D. Pedro I proclamou a Independência às margens do rio Ipiranga, em São Paulo.",
+   "aula": {
+    "titulo": "Independência e Primeiro Reinado",
+    "texto": "Em **1808**, a família real portuguesa chegou ao Brasil e o príncipe regente **D. João** (futuro D. João VI) abriu os **portos às nações amigas**. A **Independência** foi proclamada por **D. Pedro I** em **7 de setembro de 1822**. A **Constituição de 1824** foi **outorgada** por D. Pedro I e criou o **Poder Moderador**.",
+    "exemplos": [
+     "1808: abertura dos portos.",
+     "1822: Independência.",
+     "1824: Constituição outorgada."
+    ],
+    "macete": "**1808** chega, **1822** separa, **1824** outorga.",
+    "atencao": "Outorgada = imposta, e não elaborada por assembleia."
+   },
+   "dica": "Ele era filho de D. João VI e ficou no Brasil como regente.",
+   "dicaBolso": "Independência: **Pedro I**.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A Constituição de 1824, a primeira do Brasil, foi:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "promulgada por uma Assembleia Constituinte e aboliu a monarquia."
+    },
+    {
+     "letra": "B",
+     "texto": "outorgada por D. Pedro I e criou o Poder Moderador."
+    },
+    {
+     "letra": "C",
+     "texto": "elaborada por uma Constituinte republicana."
+    },
+    {
+     "letra": "D",
+     "texto": "imposta pelo Parlamento britânico."
+    },
+    {
+     "letra": "E",
+     "texto": "aprovada em plebiscito nacional."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "D. Pedro I dissolveu a Constituinte e outorgou a Carta de 1824, com o Poder Moderador exercido pelo imperador.",
+   "aula": {
+    "titulo": "Independência e Primeiro Reinado",
+    "texto": "Em **1808**, a família real portuguesa chegou ao Brasil e o príncipe regente **D. João** (futuro D. João VI) abriu os **portos às nações amigas**. A **Independência** foi proclamada por **D. Pedro I** em **7 de setembro de 1822**. A **Constituição de 1824** foi **outorgada** por D. Pedro I e criou o **Poder Moderador**.",
+    "exemplos": [
+     "1808: abertura dos portos.",
+     "1822: Independência.",
+     "1824: Constituição outorgada."
+    ],
+    "macete": "**1808** chega, **1822** separa, **1824** outorga.",
+    "atencao": "Outorgada = imposta, e não elaborada por assembleia."
+   },
+   "dica": "Outorgar é impor.",
+   "dicaBolso": "1824: **outorgada**.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Durante a Guerra do Paraguai (1864–1870), o Brasil lutou ao lado de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Argentina e Uruguai (Tríplice Aliança)."
+    },
+    {
+     "letra": "B",
+     "texto": "Chile e Bolívia."
+    },
+    {
+     "letra": "C",
+     "texto": "Peru e Equador."
+    },
+    {
+     "letra": "D",
+     "texto": "Colômbia e Venezuela."
+    },
+    {
+     "letra": "E",
+     "texto": "Portugal e Espanha."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A Tríplice Aliança reuniu Brasil, Argentina e Uruguai contra o Paraguai, governado por Solano López.",
+   "aula": {
+    "titulo": "Segundo Reinado e abolição",
+    "texto": "No reinado de **D. Pedro II** (1840–1889) ocorreram a **Guerra do Paraguai** (1864–1870), contra o governo paraguaio, pela Tríplice Aliança (Brasil, Argentina e Uruguai), e a abolição gradual: **Lei Eusébio de Queirós** (1850, fim do tráfico), **Ventre Livre** (1871), **Sexagenários** (1885) e **Lei Áurea** (**13 de maio de 1888**), assinada pela **Princesa Isabel**.",
+    "exemplos": [
+     "Lei Áurea: 13/05/1888.",
+     "Ventre Livre: 1871."
+    ],
+    "macete": "Ordem: tráfico (1850), Ventre Livre (1871), Sexagenários (1885), Áurea (1888).",
+    "atencao": "A Lei Áurea não previu indenização nem inclusão dos libertos."
+   },
+   "dica": "São vizinhos do Sul.",
+   "dicaBolso": "Tríplice Aliança: **Brasil, Argentina e Uruguai**.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Lei Áurea, que aboliu a escravidão no Brasil, foi assinada em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "28 de setembro de 1871."
+    },
+    {
+     "letra": "B",
+     "texto": "7 de setembro de 1822."
+    },
+    {
+     "letra": "C",
+     "texto": "13 de maio de 1888."
+    },
+    {
+     "letra": "D",
+     "texto": "15 de novembro de 1889."
+    },
+    {
+     "letra": "E",
+     "texto": "13 de maio de 1850."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A Lei Áurea, assinada pela Princesa Isabel, é de 13 de maio de 1888. A Lei do Ventre Livre é de 1871.",
+   "aula": {
+    "titulo": "Segundo Reinado e abolição",
+    "texto": "No reinado de **D. Pedro II** (1840–1889) ocorreram a **Guerra do Paraguai** (1864–1870), contra o governo paraguaio, pela Tríplice Aliança (Brasil, Argentina e Uruguai), e a abolição gradual: **Lei Eusébio de Queirós** (1850, fim do tráfico), **Ventre Livre** (1871), **Sexagenários** (1885) e **Lei Áurea** (**13 de maio de 1888**), assinada pela **Princesa Isabel**.",
+    "exemplos": [
+     "Lei Áurea: 13/05/1888.",
+     "Ventre Livre: 1871."
+    ],
+    "macete": "Ordem: tráfico (1850), Ventre Livre (1871), Sexagenários (1885), Áurea (1888).",
+    "atencao": "A Lei Áurea não previu indenização nem inclusão dos libertos."
+   },
+   "dica": "Foi no final do Império, poucos meses antes da Proclamação da República.",
+   "dicaBolso": "Abolição: **13/05/1888**.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A República foi proclamada no Brasil em 15 de novembro de 1889, sob a liderança do marechal:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Floriano Peixoto."
+    },
+    {
+     "letra": "B",
+     "texto": "Getúlio Vargas."
+    },
+    {
+     "letra": "C",
+     "texto": "Castelo Branco."
+    },
+    {
+     "letra": "D",
+     "texto": "Marechal Rondon."
+    },
+    {
+     "letra": "E",
+     "texto": "Deodoro da Fonseca."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Deodoro da Fonseca liderou o golpe que depôs D. Pedro II e foi o primeiro presidente. Floriano foi seu vice e sucessor.",
+   "aula": {
+    "titulo": "República Velha",
+    "texto": "A **República** foi proclamada em **15 de novembro de 1889**, pelo marechal **Deodoro da Fonseca**. Na **República Velha** (1889–1930), a **política do café com leite** alternava a presidência entre políticos de **São Paulo** (café) e de **Minas Gerais** (leite). Conflitos como a **Guerra do Contestado** (1912–1916), numa área disputada por Paraná e Santa Catarina, mostraram a tensão social do campo.",
+    "exemplos": [
+     "Proclamação: 15/11/1889.",
+     "Contestado: região PR–SC."
+    ],
+    "macete": "Café com leite = **SP e MG**.",
+    "atencao": "O Contestado envolveu camponeses e a disputa territorial entre PR e SC."
+   },
+   "dica": "Pense em quem chefiou o governo provisório após o 15 de novembro.",
+   "dicaBolso": "República: **Deodoro**.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A chamada \"política do café com leite\", típica da República Velha, caracterizava-se pela:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "alternância entre gaúchos e cariocas."
+    },
+    {
+     "letra": "B",
+     "texto": "proibição do voto feminino pela Constituição."
+    },
+    {
+     "letra": "C",
+     "texto": "estatização da produção de café e leite."
+    },
+    {
+     "letra": "D",
+     "texto": "eleição direta de todos os governadores por voto universal."
+    },
+    {
+     "letra": "E",
+     "texto": "alternância na presidência entre políticos paulistas e mineiros."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Paulistas (café) e mineiros (leite) se revezavam na presidência no período da República Velha.",
+   "aula": {
+    "titulo": "República Velha",
+    "texto": "A **República** foi proclamada em **15 de novembro de 1889**, pelo marechal **Deodoro da Fonseca**. Na **República Velha** (1889–1930), a **política do café com leite** alternava a presidência entre políticos de **São Paulo** (café) e de **Minas Gerais** (leite). Conflitos como a **Guerra do Contestado** (1912–1916), numa área disputada por Paraná e Santa Catarina, mostraram a tensão social do campo.",
+    "exemplos": [
+     "Proclamação: 15/11/1889.",
+     "Contestado: região PR–SC."
+    ],
+    "macete": "Café com leite = **SP e MG**.",
+    "atencao": "O Contestado envolveu camponeses e a disputa territorial entre PR e SC."
+   },
+   "dica": "O apelido vem de dois produtos e dois estados.",
+   "dicaBolso": "Café com leite: **SP e MG**.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A Guerra do Contestado (1912–1916) ocorreu em uma região disputada entre os estados do:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Rio Grande do Sul e Santa Catarina."
+    },
+    {
+     "letra": "B",
+     "texto": "São Paulo e Paraná."
+    },
+    {
+     "letra": "C",
+     "texto": "Paraná e Santa Catarina."
+    },
+    {
+     "letra": "D",
+     "texto": "Bahia e Sergipe."
+    },
+    {
+     "letra": "E",
+     "texto": "Minas Gerais e Espírito Santo."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O Contestado envolveu camponeses de região disputada por Paraná e Santa Catarina, no Planalto do Sul do Brasil.",
+   "aula": {
+    "titulo": "República Velha",
+    "texto": "A **República** foi proclamada em **15 de novembro de 1889**, pelo marechal **Deodoro da Fonseca**. Na **República Velha** (1889–1930), a **política do café com leite** alternava a presidência entre políticos de **São Paulo** (café) e de **Minas Gerais** (leite). Conflitos como a **Guerra do Contestado** (1912–1916), numa área disputada por Paraná e Santa Catarina, mostraram a tensão social do campo.",
+    "exemplos": [
+     "Proclamação: 15/11/1889.",
+     "Contestado: região PR–SC."
+    ],
+    "macete": "Café com leite = **SP e MG**.",
+    "atencao": "O Contestado envolveu camponeses e a disputa territorial entre PR e SC."
+   },
+   "dica": "O nome já indica um território contestado entre dois estados vizinhos.",
+   "dicaBolso": "Contestado: **PR × SC**.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Revolução de 1930 teve como consequência imediata:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a Proclamação da República."
+    },
+    {
+     "letra": "B",
+     "texto": "a ascensão de Getúlio Vargas ao poder e o fim da República Velha."
+    },
+    {
+     "letra": "C",
+     "texto": "a abolição da escravidão."
+    },
+    {
+     "letra": "D",
+     "texto": "a instalação da ditadura militar."
+    },
+    {
+     "letra": "E",
+     "texto": "a eleição de Juscelino Kubitschek."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O movimento depôs Washington Luís e levou Vargas ao governo, encerrando a política do café com leite.",
+   "aula": {
+    "titulo": "Era Vargas",
+    "texto": "A **Revolução de 1930** levou **Getúlio Vargas** ao poder e encerrou a República Velha. Em **1932**, o Código Eleitoral garantiu o **voto feminino**. O **Estado Novo** (1937–1945) foi uma ditadura; em **1943** foi criada a **CLT**. Vargas voltou eleito em 1951 e morreu em 24 de agosto de 1954.",
+    "exemplos": [
+     "1930: Vargas no poder.",
+     "1932: voto feminino.",
+     "1943: CLT."
+    ],
+    "macete": "Vargas: **1930, 1937, 1943, 1954**.",
+    "atencao": "O voto feminino foi garantido em 1932, não em 1934."
+   },
+   "dica": "Pense em como terminou a política do café com leite.",
+   "dicaBolso": "1930: **Vargas**.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O direito de voto das mulheres no Brasil foi garantido em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1822, após a Independência."
+    },
+    {
+     "letra": "B",
+     "texto": "1889, com a República."
+    },
+    {
+     "letra": "C",
+     "texto": "1945, com o fim do Estado Novo."
+    },
+    {
+     "letra": "D",
+     "texto": "1932, pelo Código Eleitoral."
+    },
+    {
+     "letra": "E",
+     "texto": "1964, com o golpe militar."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O Código Eleitoral de 1932, no governo Vargas, garantiu o voto feminino, confirmado pela Constituição de 1934.",
+   "aula": {
+    "titulo": "Era Vargas",
+    "texto": "A **Revolução de 1930** levou **Getúlio Vargas** ao poder e encerrou a República Velha. Em **1932**, o Código Eleitoral garantiu o **voto feminino**. O **Estado Novo** (1937–1945) foi uma ditadura; em **1943** foi criada a **CLT**. Vargas voltou eleito em 1951 e morreu em 24 de agosto de 1954.",
+    "exemplos": [
+     "1930: Vargas no poder.",
+     "1932: voto feminino.",
+     "1943: CLT."
+    ],
+    "macete": "Vargas: **1930, 1937, 1943, 1954**.",
+    "atencao": "O voto feminino foi garantido em 1932, não em 1934."
+   },
+   "dica": "Foi no início da Era Vargas.",
+   "dicaBolso": "Voto feminino: **1932**.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Consolidação das Leis do Trabalho (CLT) foi criada em 1943, durante:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a Era Vargas (Estado Novo)."
+    },
+    {
+     "letra": "B",
+     "texto": "o governo de Juscelino Kubitschek."
+    },
+    {
+     "letra": "C",
+     "texto": "a ditadura militar."
+    },
+    {
+     "letra": "D",
+     "texto": "o Segundo Reinado."
+    },
+    {
+     "letra": "E",
+     "texto": "a República Velha."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A CLT é de 1943 e reuniu a legislação trabalhista no governo Vargas.",
+   "aula": {
+    "titulo": "Era Vargas",
+    "texto": "A **Revolução de 1930** levou **Getúlio Vargas** ao poder e encerrou a República Velha. Em **1932**, o Código Eleitoral garantiu o **voto feminino**. O **Estado Novo** (1937–1945) foi uma ditadura; em **1943** foi criada a **CLT**. Vargas voltou eleito em 1951 e morreu em 24 de agosto de 1954.",
+    "exemplos": [
+     "1930: Vargas no poder.",
+     "1932: voto feminino.",
+     "1943: CLT."
+    ],
+    "macete": "Vargas: **1930, 1937, 1943, 1954**.",
+    "atencao": "O voto feminino foi garantido em 1932, não em 1934."
+   },
+   "dica": "Compare o ano de 1943 com os períodos históricos listados.",
+   "dicaBolso": "CLT: **1943, Vargas**.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O governo de Juscelino Kubitschek (1956–1961) ficou marcado pelo Plano de Metas e pela:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "construção e inauguração de Brasília."
+    },
+    {
+     "letra": "B",
+     "texto": "abolição da escravidão."
+    },
+    {
+     "letra": "C",
+     "texto": "criação da CLT."
+    },
+    {
+     "letra": "D",
+     "texto": "promulgação da Constituição Cidadã."
+    },
+    {
+     "letra": "E",
+     "texto": "implantação do Plano Real."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "JK construiu Brasília, inaugurada em 21 de abril de 1960. Os demais fatos são de outros períodos.",
+   "aula": {
+    "titulo": "JK e Brasília",
+    "texto": "**Juscelino Kubitschek** (1956–1961) lançou o **Plano de Metas** (\"50 anos em 5\"), com expansão industrial e rodovias. Em **21 de abril de 1960** foi inaugurada **Brasília**, nova capital federal, no Planalto Central.",
+    "exemplos": [
+     "Plano de Metas.",
+     "Brasília inaugurada em 1960."
+    ],
+    "macete": "JK: **Brasília**.",
+    "atencao": "A mudança da capital já constava da Constituição de 1891."
+   },
+   "dica": "Lembre-se do lema \"50 anos em 5\".",
+   "dicaBolso": "JK: **Brasília**.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O golpe militar de 1964 depôs o presidente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Juscelino Kubitschek."
+    },
+    {
+     "letra": "B",
+     "texto": "Getúlio Vargas."
+    },
+    {
+     "letra": "C",
+     "texto": "Jânio Quadros."
+    },
+    {
+     "letra": "D",
+     "texto": "João Goulart."
+    },
+    {
+     "letra": "E",
+     "texto": "Tancredo Neves."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "João Goulart (Jango) foi deposto em 31 de março/1º de abril de 1964, iniciando-se o regime militar.",
+   "aula": {
+    "titulo": "Ditadura militar (1964–1985)",
+    "texto": "Em **31 de março/1º de abril de 1964**, um golpe militar depôs o presidente **João Goulart**. Em **dezembro de 1968**, o **AI-5** endureceu o regime (permitiu o recesso do Congresso, suspendeu garantias como o habeas corpus em crimes políticos e ampliou a censura). A **Lei da Anistia** é de 1979 e a campanha das **Diretas Já** (1983–1984) pediu eleição direta para presidente.",
+    "exemplos": [
+     "1964: golpe.",
+     "1968: AI-5.",
+     "1984: Diretas Já."
+    ],
+    "macete": "**64** golpe, **68** AI-5, **79** anistia, **84** Diretas.",
+    "atencao": "A emenda das Diretas foi rejeitada na Câmara em 1984; Tancredo foi eleito indiretamente em 1985."
+   },
+   "dica": "Ele havia assumido a Presidência após a renúncia de Jânio Quadros.",
+   "dicaBolso": "1964: **Jango**.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O Ato Institucional nº 5 (AI-5), de dezembro de 1968, caracterizou-se por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "restabelecer as eleições diretas para presidente."
+    },
+    {
+     "letra": "B",
+     "texto": "conceder anistia aos presos políticos."
+    },
+    {
+     "letra": "C",
+     "texto": "endurecer a ditadura, pondo o Congresso em recesso e ampliando a censura e a repressão."
+    },
+    {
+     "letra": "D",
+     "texto": "abolir a censura prévia."
+    },
+    {
+     "letra": "E",
+     "texto": "convocar a Assembleia Nacional Constituinte."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O AI-5 deu poderes extraordinários ao Executivo, suspendeu garantias e inaugurou o período mais duro da repressão.",
+   "aula": {
+    "titulo": "Ditadura militar (1964–1985)",
+    "texto": "Em **31 de março/1º de abril de 1964**, um golpe militar depôs o presidente **João Goulart**. Em **dezembro de 1968**, o **AI-5** endureceu o regime (permitiu o recesso do Congresso, suspendeu garantias como o habeas corpus em crimes políticos e ampliou a censura). A **Lei da Anistia** é de 1979 e a campanha das **Diretas Já** (1983–1984) pediu eleição direta para presidente.",
+    "exemplos": [
+     "1964: golpe.",
+     "1968: AI-5.",
+     "1984: Diretas Já."
+    ],
+    "macete": "**64** golpe, **68** AI-5, **79** anistia, **84** Diretas.",
+    "atencao": "A emenda das Diretas foi rejeitada na Câmara em 1984; Tancredo foi eleito indiretamente em 1985."
+   },
+   "dica": "Foi o auge da repressão.",
+   "dicaBolso": "AI-5: **1968**, repressão.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Constituição de 1988, promulgada em 5 de outubro daquele ano, ficou conhecida como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Constituição Imperial."
+    },
+    {
+     "letra": "B",
+     "texto": "Constituição Polaca."
+    },
+    {
+     "letra": "C",
+     "texto": "Constituição Outorgada."
+    },
+    {
+     "letra": "D",
+     "texto": "Carta Magna Militar."
+    },
+    {
+     "letra": "E",
+     "texto": "Constituição Cidadã."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Ela ampliou direitos e garantias após a ditadura, por isso é chamada de \"Cidadã\".",
+   "aula": {
+    "titulo": "Redemocratização e Constituição de 1988",
+    "texto": "Após a ditadura, **Tancredo Neves** foi eleito indiretamente em 1985 e, com sua morte, assumiu **José Sarney**. A **Constituição de 1988**, promulgada em **5 de outubro de 1988**, ficou conhecida como **Constituição Cidadã**, por ampliar direitos e garantias.",
+    "exemplos": [
+     "5 de outubro de 1988.",
+     "Constituição Cidadã."
+    ],
+    "macete": "CF/88 = **cidadã**, de **5/10/1988**.",
+    "atencao": "Promulgada significa que foi elaborada por uma Assembleia Constituinte."
+   },
+   "dica": "O apelido lembra os direitos do cidadão.",
+   "dicaBolso": "CF/88: **Cidadã**.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A campanha das Diretas Já (1983–1984) reivindicava:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a volta da monarquia."
+    },
+    {
+     "letra": "B",
+     "texto": "eleições diretas para presidente da República."
+    },
+    {
+     "letra": "C",
+     "texto": "a abolição da escravidão."
+    },
+    {
+     "letra": "D",
+     "texto": "o voto feminino."
+    },
+    {
+     "letra": "E",
+     "texto": "a criação da CLT."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O movimento reuniu multidões pedindo eleições diretas; a emenda foi rejeitada em 1984 e Tancredo Neves foi eleito indiretamente em 1985.",
+   "aula": {
+    "titulo": "Ditadura militar (1964–1985)",
+    "texto": "Em **31 de março/1º de abril de 1964**, um golpe militar depôs o presidente **João Goulart**. Em **dezembro de 1968**, o **AI-5** endureceu o regime (permitiu o recesso do Congresso, suspendeu garantias como o habeas corpus em crimes políticos e ampliou a censura). A **Lei da Anistia** é de 1979 e a campanha das **Diretas Já** (1983–1984) pediu eleição direta para presidente.",
+    "exemplos": [
+     "1964: golpe.",
+     "1968: AI-5.",
+     "1984: Diretas Já."
+    ],
+    "macete": "**64** golpe, **68** AI-5, **79** anistia, **84** Diretas.",
+    "atencao": "A emenda das Diretas foi rejeitada na Câmara em 1984; Tancredo foi eleito indiretamente em 1985."
+   },
+   "dica": "O nome já diz: eleições...",
+   "dicaBolso": "Diretas Já: **voto direto**.",
+   "fonte": "Autoral (Fuse Aprova). Base: FAUSTO, Boris. História do Brasil. 14. ed. São Paulo: Edusp, 2012; SCHWARCZ, Lilia M.; STARLING, Heloisa M. Brasil: uma biografia. São Paulo: Companhia das Letras, 2015; Constituição da República Federativa do Brasil de 1988.",
+   "dificuldade": 1
+  }
+ ]
+}

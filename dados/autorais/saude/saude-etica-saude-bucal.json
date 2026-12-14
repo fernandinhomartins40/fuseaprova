@@ -1,0 +1,333 @@
+{
+ "assunto": "saude-etica-saude-bucal",
+ "nome": "Ética e legislação da saúde bucal",
+ "cargos": [
+  "402"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "De acordo com a Lei nº 11.889/2008, o Técnico em Saúde Bucal (TSB) e o Auxiliar em Saúde Bucal (ASB) devem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ser dispensados de inscrição quando atuarem no serviço público."
+    },
+    {
+     "letra": "B",
+     "texto": "ser registrados no Conselho Federal de Odontologia e inscritos no Conselho Regional da área em que atuarem."
+    },
+    {
+     "letra": "C",
+     "texto": "inscrever-se apenas no conselho de saúde do município onde atuarem."
+    },
+    {
+     "letra": "D",
+     "texto": "ser dispensados de inscrição quando trabalharem sob supervisão do dentista."
+    },
+    {
+     "letra": "E",
+     "texto": "inscrever-se apenas no sindicato da categoria no Estado."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 3º da Lei nº 11.889/2008 exige que o TSB e o ASB sejam registrados no Conselho Federal de Odontologia e inscritos no Conselho Regional em cuja área atuarem. O Código de Ética Odontológica também obriga a inscrição nos Conselhos de Odontologia (art. 1º).",
+   "aula": {
+    "titulo": "Inscrição nos Conselhos de Odontologia",
+    "texto": "A Lei nº 11.889/2008 regulamenta as profissões de **TSB** e **ASB**. O art. 3º exige **registro no Conselho Federal de Odontologia** e **inscrição no Conselho Regional** da área de atuação. Sem inscrição, o exercício é irregular, **mesmo no serviço público** ou sob supervisão do dentista.",
+    "exemplos": [
+     "TSB que começa a trabalhar em outro Estado precisa se inscrever no Conselho Regional daquele local."
+    ],
+    "macete": "Registro no CFO e inscrição no CRO onde atua.",
+    "atencao": "Sindicato e conselho municipal de saúde não substituem a inscrição no Conselho de Odontologia."
+   },
+   "dica": "Quem fiscaliza a profissão é o sistema de conselhos de Odontologia.",
+   "dicaBolso": "TSB e ASB: registro no CFO e inscrição no CRO local.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 11.889/2008, art. 3º; Resolução CFO nº 118/2012 (Código de Ética Odontológica), art. 1º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Nos termos da Lei nº 11.889/2008, é vedado ao Técnico em Saúde Bucal:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "participar do treinamento de auxiliares em saúde bucal."
+    },
+    {
+     "letra": "B",
+     "texto": "realizar o isolamento do campo operatório."
+    },
+    {
+     "letra": "C",
+     "texto": "remover suturas, sob supervisão do cirurgião-dentista."
+    },
+    {
+     "letra": "D",
+     "texto": "realizar aplicação tópica de flúor, conforme orientação do cirurgião-dentista."
+    },
+    {
+     "letra": "E",
+     "texto": "exercer a atividade de forma autônoma."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 6º da Lei nº 11.889/2008 veda ao TSB exercer a atividade de forma autônoma, prestar assistência direta ou indireta ao paciente sem a supervisão do cirurgião-dentista, realizar procedimentos intrabucais não discriminados no art. 5º e fazer propaganda de seus serviços (exceto em publicações odontológicas especializadas). As demais alternativas são atribuições do art. 5º.",
+   "aula": {
+    "titulo": "O que o TSB não pode fazer",
+    "texto": "O art. 6º lista as **vedações** ao TSB: **atuar de forma autônoma**; **atender o paciente, direta ou indiretamente, sem supervisão** do cirurgião-dentista; fazer na boca do paciente **procedimentos que o art. 5º não prevê**; **fazer propaganda** de serviços, **salvo em publicações especializadas** da área odontológica.",
+    "exemplos": [
+     "TSB abre consultório próprio: vedado.",
+     "TSB remove sutura sob supervisão: permitido."
+    ],
+    "macete": "TSB não trabalha sozinho, não faz o que a lei não lista e não faz propaganda.",
+    "atencao": "As tarefas do art. 5º são permitidas, desde que sob supervisão do dentista."
+   },
+   "dica": "O TSB sempre atua ao lado do cirurgião-dentista.",
+   "dicaBolso": "TSB: sem autonomia, sem procedimentos fora da lei, sem propaganda.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 11.889/2008, art. 6º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 11.889/2008, compete ao Técnico em Saúde Bucal, sempre sob a supervisão do cirurgião-dentista, além das atribuições do ASB:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "remover suturas."
+    },
+    {
+     "letra": "B",
+     "texto": "realizar o diagnóstico e o plano de tratamento odontológico."
+    },
+    {
+     "letra": "C",
+     "texto": "prescrever medicamentos de uso odontológico."
+    },
+    {
+     "letra": "D",
+     "texto": "realizar cirurgias orais menores em consultório."
+    },
+    {
+     "letra": "E",
+     "texto": "executar restaurações definitivas de forma autônoma."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 5º da Lei nº 11.889/2008 lista as competências do TSB, entre elas remover suturas, remover biofilme, realizar isolamento do campo operatório, inserir e distribuir materiais em restaurações diretas, realizar fotografias e radiografias e aplicar flúor, sempre sob supervisão do cirurgião-dentista.",
+   "aula": {
+    "titulo": "Competências do TSB",
+    "texto": "O TSB, **sob supervisão do dentista**, pode **treinar ASB**, participar de **ações educativas** e de **levantamentos epidemiológicos** (exceto como examinador), **orientar higiene bucal e aplicar flúor tópico**, **remover biofilme**, **supervisionar ASB** por delegação, **tirar fotografias e radiografias** em consultórios, **inserir e distribuir materiais** em restaurações diretas, **limpar e desinfetar o campo cirúrgico**, **remover suturas**, **aplicar biossegurança** e **isolar o campo operatório**.",
+    "exemplos": [
+     "Remoção de sutura após cirurgia: TSB, com supervisão.",
+     "Prescrição de medicamento: ato do cirurgião-dentista."
+    ],
+    "macete": "TSB executa tarefas de apoio e prevenção; diagnóstico, prescrição e cirurgia são do dentista.",
+    "atencao": "Todas as atribuições do TSB pressupõem supervisão do cirurgião-dentista."
+   },
+   "dica": "Procure a tarefa operacional listada em lei, e não um ato privativo do dentista.",
+   "dicaBolso": "Sutura se remove com TSB; diagnóstico e prescrição ficam com o dentista.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 11.889/2008, art. 5º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Lei nº 11.889/2008, quanto aos levantamentos epidemiológicos, o Técnico em Saúde Bucal pode:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "conduzi-los como examinador principal."
+    },
+    {
+     "letra": "B",
+     "texto": "coordená-los de forma autônoma."
+    },
+    {
+     "letra": "C",
+     "texto": "participar, exceto na categoria de examinador."
+    },
+    {
+     "letra": "D",
+     "texto": "participar somente como examinador."
+    },
+    {
+     "letra": "E",
+     "texto": "realizá-los sem a supervisão do cirurgião-dentista."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 5º, III, permite ao TSB participar de levantamentos epidemiológicos, exceto na categoria de examinador, sempre sob supervisão do cirurgião-dentista.",
+   "aula": {
+    "titulo": "TSB e levantamentos epidemiológicos",
+    "texto": "O TSB participa de **ações educativas** e de **levantamentos epidemiológicos**, mas **nunca como examinador**. Quem examina é o cirurgião-dentista. A participação ocorre **sob supervisão**, como as demais atividades do TSB.",
+    "exemplos": [
+     "TSB auxilia na coleta de dados, mas o exame é feito pelo dentista."
+    ],
+    "macete": "Epidemiologia: TSB participa, mas não examina.",
+    "atencao": "O veto à função de examinador é a pegadinha do dispositivo."
+   },
+   "dica": "Há uma única função que o TSB não pode assumir nesses levantamentos.",
+   "dicaBolso": "Levantamento epidemiológico: TSB participa, exceto como examinador.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 11.889/2008, art. 5º, III.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 11.889/2008, compete ao Auxiliar em Saúde Bucal (ASB), sob supervisão do cirurgião-dentista ou do TSB:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "remover suturas."
+    },
+    {
+     "letra": "B",
+     "texto": "remover biofilme dental, conforme indicação do cirurgião-dentista."
+    },
+    {
+     "letra": "C",
+     "texto": "inserir e distribuir material restaurador em restaurações diretas."
+    },
+    {
+     "letra": "D",
+     "texto": "processar filme radiográfico."
+    },
+    {
+     "letra": "E",
+     "texto": "supervisionar, por delegação do dentista, o trabalho de outros ASB."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 9º da Lei nº 11.889/2008 lista as atribuições do ASB, entre elas processar filme radiográfico, preparar o paciente, instrumentar o profissional, manipular materiais, selecionar moldeiras, preparar modelos em gesso e esterilizar instrumentos. Remover suturas, biofilme e supervisionar ASB são atribuições do TSB (art. 5º).",
+   "aula": {
+    "titulo": "Competências do ASB",
+    "texto": "O ASB, sob supervisão do dentista ou do TSB, **desenvolve atividades de higiene bucal**, **processa filme radiográfico**, **prepara o paciente**, **instrumenta** o profissional, **manipula materiais**, **seleciona moldeiras**, **prepara modelos em gesso**, **registra dados**, **limpa, desinfeta e esteriliza instrumentos**, **recebe o paciente**, **aplica biossegurança** e participa de **ações de promoção da saúde**.",
+    "exemplos": [
+     "ASB prepara o instrumental e processa o filme: atribuição do art. 9º."
+    ],
+    "macete": "ASB prepara, manipula, esteriliza, instrumenta e processa filme.",
+    "atencao": "Remover sutura e biofilme é do TSB, com supervisão do dentista."
+   },
+   "dica": "O ASB cuida do preparo e da retaguarda, e não de atos intrabucais.",
+   "dicaBolso": "ASB processa o filme; TSB remove sutura.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 11.889/2008, art. 9º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código de Ética Odontológica, constitui direito fundamental dos técnicos e auxiliares em saúde bucal:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "atender pacientes de forma autônoma em consultório próprio, sem supervisão."
+    },
+    {
+     "letra": "B",
+     "texto": "recusar-se a exercer a profissão em âmbito público ou privado onde as condições de trabalho não sejam dignas, seguras e salubres."
+    },
+    {
+     "letra": "C",
+     "texto": "executar procedimentos exclusivos do cirurgião-dentista quando houver necessidade."
+    },
+    {
+     "letra": "D",
+     "texto": "anunciar seus serviços em qualquer meio de comunicação."
+    },
+    {
+     "letra": "E",
+     "texto": "revelar fatos sigilosos do paciente a pedido do empregador."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 7º do Código de Ética Odontológica garante a TSB e ASB executar, sob supervisão do cirurgião-dentista, os procedimentos da Lei nº 11.889/2008 e das resoluções do CFO, resguardar o segredo profissional e recusar-se a exercer a profissão em locais sem condições dignas, seguras e salubres.",
+   "aula": {
+    "titulo": "Direitos fundamentais de TSB e ASB",
+    "texto": "O art. 7º do Código de Ética Odontológica lista três direitos de TSB e ASB: **executar, sob supervisão do dentista, os procedimentos previstos na Lei nº 11.889/2008 e nas resoluções do CFO**, **resguardar o segredo profissional** e **recusar-se a exercer a profissão em locais de condições indignas, inseguras ou insalubres**. O art. 6º garante ainda **recusar atividades fora de sua competência**, mesmo sob supervisão.",
+    "exemplos": [
+     "TSB recusa-se a trabalhar em clínica sem condições mínimas de biossegurança."
+    ],
+    "macete": "Três direitos: executar sob supervisão, guardar segredo, recusar condições indignas.",
+    "atencao": "Autonomia, anúncio e quebra de sigilo não são direitos de TSB e ASB."
+   },
+   "dica": "Um dos direitos protege a saúde de quem trabalha.",
+   "dicaBolso": "TSB e ASB podem recusar trabalho em condições indignas, inseguras e insalubres.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFO nº 118/2012 (Código de Ética Odontológica), art. 7º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Conforme o Código de Ética Odontológica, constitui infração ética nas relações com o paciente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "executar, sob supervisão, os procedimentos previstos na Lei nº 11.889/2008."
+    },
+    {
+     "letra": "B",
+     "texto": "recusar-se a executar atividades que não sejam de sua competência legal."
+    },
+    {
+     "letra": "C",
+     "texto": "orientar o paciente sobre higiene bucal, conforme a lei e as resoluções."
+    },
+    {
+     "letra": "D",
+     "texto": "resguardar o segredo profissional sobre as informações obtidas no atendimento."
+    },
+    {
+     "letra": "E",
+     "texto": "executar procedimentos como TSB ou ASB, além daqueles discriminados na lei que regulamenta a profissão e nas resoluções do Conselho Federal."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 11, XIII, do Código de Ética Odontológica considera infração executar procedimentos como TSB, ASB ou auxiliar de prótese além dos discriminados na lei que regulamenta a profissão e nas resoluções do CFO. As demais alternativas são condutas permitidas ou deveres.",
+   "aula": {
+    "titulo": "Limites dos procedimentos de TSB e ASB",
+    "texto": "Executar procedimentos **além dos discriminados na lei** e nas **resoluções do CFO** é **infração ética** (art. 11, XIII). O art. 11, XI, veda ao dentista **delegar atos exclusivos** a técnicos e auxiliares. Os dois dispositivos formam o **limite legal** da equipe de saúde bucal.",
+    "exemplos": [
+     "ASB que tenta realizar procedimento restaurador: infração."
+    ],
+    "macete": "Só se faz o que a lei e as resoluções do CFO discriminam.",
+    "atencao": "Executar sob supervisão o que a lei permite não é infração."
+   },
+   "dica": "A infração está em ultrapassar o que a lei autoriza.",
+   "dicaBolso": "Além da lei e das resoluções do CFO: infração.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFO nº 118/2012 (Código de Ética Odontológica), art. 11, XI e XIII.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 11.889/2008, quanto à tomada de fotografias e radiografias, o Técnico em Saúde Bucal pode:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "emitir laudo das radiografias de forma independente."
+    },
+    {
+     "letra": "B",
+     "texto": "realizar as tomadas em qualquer ambiente, sem supervisão do dentista."
+    },
+    {
+     "letra": "C",
+     "texto": "realizar fotografias e tomadas de radiografias intra e extrabucais, em consultórios ou clínicas odontológicas."
+    },
+    {
+     "letra": "D",
+     "texto": "realizar as tomadas apenas em ambiente hospitalar."
+    },
+    {
+     "letra": "E",
+     "texto": "interpretar as radiografias para decidir o plano de tratamento."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 5º da Lei nº 11.889/2008 permite ao TSB, sob supervisão do cirurgião-dentista, realizar fotografias e tomadas de radiografias intra e extrabucais, em consultórios ou clínicas odontológicas.",
+   "aula": {
+    "titulo": "TSB: fotografias e radiografias",
+    "texto": "Entre as atribuições do TSB está **realizar fotografias e radiografias intra e extrabucais**, **em consultórios ou clínicas odontológicas**, sempre **sob supervisão do cirurgião-dentista**. **Diagnosticar, laudar e planejar** continuam atos do dentista.",
+    "exemplos": [
+     "TSB tira radiografia periapical no consultório sob supervisão."
+    ],
+    "macete": "Fotos e radiografias: no consultório ou clínica, com supervisão.",
+    "atencao": "O TSB executa a tomada; o laudo e o diagnóstico são do dentista."
+   },
+   "dica": "Repare no local previsto na lei.",
+   "dicaBolso": "TSB tira radiografia e foto no consultório, com supervisão.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 11.889/2008, art. 5º.",
+   "dificuldade": 2
+  }
+ ]
+}

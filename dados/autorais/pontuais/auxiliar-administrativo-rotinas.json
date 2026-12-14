@@ -1,0 +1,626 @@
+{
+ "assunto": "auxiliar-administrativo-rotinas",
+ "nome": "Rotinas administrativas: redação oficial, arquivo e atendimento",
+ "cargos": [
+  "403"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "A 3ª edição do Manual de Redação da Presidência da República (2018) uniformizou, sob o chamado padrão ofício, os expedientes:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ata, atestado e declaração."
+    },
+    {
+     "letra": "B",
+     "texto": "requerimento, procuração e edital."
+    },
+    {
+     "letra": "C",
+     "texto": "ofício, aviso e memorando."
+    },
+    {
+     "letra": "D",
+     "texto": "exposição de motivos, mensagem e telegrama."
+    },
+    {
+     "letra": "E",
+     "texto": "decreto, portaria e instrução normativa."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Até a 2ª edição, aviso (expedido por Ministros de Estado), ofício (demais autoridades) e memorando (entre unidades de um mesmo órgão) tinham formas diferentes. A 3ª edição aboliu essa distinção e passou a usar o termo ofício nas três hipóteses, com nomenclatura e diagramação únicas.",
+   "aula": {
+    "titulo": "Padrão ofício",
+    "texto": "Até a 2ª edição, o **aviso** era expedido só por **Ministros de Estado**, o **ofício** pelas demais autoridades e o **memorando** circulava entre **unidades do mesmo órgão**. A **3ª edição (2018)** **uniformizou** os três em um só modelo, o **padrão ofício**, com **nomenclatura e diagramação únicas**. Quem quiser tratar de assunto interno ou externo usa o mesmo formato.",
+    "exemplos": [
+     "Pedido de documentos a outro órgão, no padrão ofício.",
+     "Comunicação entre dois setores da prefeitura, no mesmo padrão ofício."
+    ],
+    "macete": "Ofício: fora. Memorando: dentro.",
+    "atencao": "O destinatário do ofício está fora do órgão ou é particular."
+   },
+   "dica": "Pense no que a 3ª edição fez com expedientes que antes tinham formas diferentes.",
+   "dicaBolso": "Padrão ofício: ofício, aviso e memorando unificados.",
+   "fonte": "Autoral (Fuse Aprova). Base: Manual de Redação da Presidência da República (3ª ed., 2018)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Conforme o Manual de Redação, o fecho adequado para comunicações dirigidas a autoridades de hierarquia superior à do remetente é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "\"Respeitosamente,\"."
+    },
+    {
+     "letra": "B",
+     "texto": "\"Atenciosamente,\"."
+    },
+    {
+     "letra": "C",
+     "texto": "\"Cordialmente,\"."
+    },
+    {
+     "letra": "D",
+     "texto": "\"Sem mais para o momento,\"."
+    },
+    {
+     "letra": "E",
+     "texto": "\"Abraços,\"."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O Manual fixa dois fechos: \"Respeitosamente,\" para autoridades de hierarquia superior à do remetente, inclusive o Presidente da República, e \"Atenciosamente,\" para autoridades de mesma hierarquia ou inferior, e para os demais casos.",
+   "aula": {
+    "titulo": "Fechos nas comunicações oficiais",
+    "texto": "Há **dois fechos**: **\"Respeitosamente,\"** para **autoridades superiores** ao remetente (inclusive o **Presidente da República**) e **\"Atenciosamente,\"** para **mesma hierarquia ou inferior** e demais casos. O fecho vem **antes da assinatura** e **não** há fechos como **\"Cordialmente\"** ou **\"Sem mais\"**.",
+    "exemplos": [
+     "Ofício ao Secretário de Estado (superior): \"Respeitosamente,\".",
+     "Ofício a um colega de mesmo nível: \"Atenciosamente,\"."
+    ],
+    "macete": "Superior: Respeitosamente. Igual ou inferior: Atenciosamente.",
+    "atencao": "O fecho depende da hierarquia do destinatário."
+   },
+   "dica": "Procure o fecho mais formal da lista.",
+   "dicaBolso": "Autoridade superior: \"Respeitosamente,\".",
+   "fonte": "Autoral (Fuse Aprova). Base: Manual de Redação da Presidência da República (3ª ed., 2018)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em um expediente dirigido a um Deputado Federal, o Manual de Redação indica, respectivamente, o vocativo e o tratamento no corpo do texto:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Excelentíssimo Senhor Presidente, e Vossa Senhoria."
+    },
+    {
+     "letra": "B",
+     "texto": "Senhor Deputado, e Vossa Excelência."
+    },
+    {
+     "letra": "C",
+     "texto": "Caro Deputado, e Vossa Magnificência."
+    },
+    {
+     "letra": "D",
+     "texto": "Senhor Deputado, e Vossa Senhoria."
+    },
+    {
+     "letra": "E",
+     "texto": "Ilustríssimo Deputado, e Sua Excelência."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Pela tabela de pronomes de tratamento do Manual (3ª ed.), o Deputado Federal recebe o vocativo \"Senhor Deputado,\" e o tratamento \"Vossa Excelência\" no corpo do texto. O vocativo \"Excelentíssimo Senhor\" aparece, no Manual, para o Presidente da República, o do Congresso Nacional e o do Supremo. \"Sua Excelência\" serve para falar da autoridade a terceiros.",
+   "aula": {
+    "titulo": "Pronomes de tratamento",
+    "texto": "**Vossa Excelência**: tratamento no corpo do texto para **Presidente, Ministros, Senadores, Deputados** e outras autoridades da tabela do Manual. No vocativo, **\"Senhor Deputado,\"**; **\"Excelentíssimo Senhor\"** aparece para **Presidente da República, do Congresso e do Supremo**. **Vossa Senhoria**: aparece, por exemplo, para **outros postos militares**. Os pronomes levam o verbo na **terceira pessoa**.",
+    "exemplos": [
+     "Ao Deputado: \"Senhor Deputado,\" e depois \"Vossa Excelência solicitou\".",
+     "Ao falar do Deputado com terceiros: \"Sua Excelência\"."
+    ],
+    "macete": "Excelência: altas autoridades. Senhoria: demais e particulares.",
+    "atencao": "Reitores são \"Vossa Magnificência\"."
+   },
+   "dica": "Consulte mentalmente a tabela do Manual: o cargo define vocativo e tratamento.",
+   "dicaBolso": "Deputado: \"Senhor Deputado,\" e \"Vossa Excelência\".",
+   "fonte": "Autoral (Fuse Aprova). Base: Manual de Redação da Presidência da República (3ª ed., 2018)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Quanto à concordância, em um ofício, o pronome \"Vossa Excelência\" exige o verbo em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "segunda pessoa do singular, como em \"Vossa Excelência solicitaste\"."
+    },
+    {
+     "letra": "B",
+     "texto": "primeira pessoa do plural, como em \"Vossa Excelência solicitamos\"."
+    },
+    {
+     "letra": "C",
+     "texto": "segunda pessoa do plural, como em \"Vossa Excelência solicitastes\"."
+    },
+    {
+     "letra": "D",
+     "texto": "primeira pessoa do singular, como em \"Vossa Excelência solicito\"."
+    },
+    {
+     "letra": "E",
+     "texto": "terceira pessoa, como em \"Vossa Excelência solicitou\"."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Os pronomes de tratamento, embora se refiram à segunda pessoa, usam o verbo na terceira pessoa. Os adjetivos que se referem à pessoa concordam com o gênero dela, e não com o pronome: \"Vossa Excelência está atento\", se for um homem.",
+   "aula": {
+    "titulo": "Concordância com pronomes de tratamento",
+    "texto": "O **verbo** vai para a **terceira pessoa**: **\"Vossa Excelência determinou\"**. Os **adjetivos e pronomes** concordam com o **gênero da pessoa** a quem se refere: **\"Vossa Excelência está convencido\"** (homem) ou **\"convencida\"** (mulher). Ao **falar da pessoa**, usa-se **\"Sua Excelência\"**.",
+    "exemplos": [
+     "Vossa Senhoria deverá comparecer ao setor.",
+     "Sua Excelência, o Prefeito, assinou o decreto."
+    ],
+    "macete": "Vossa Excelência + verbo na 3ª pessoa.",
+    "atencao": "Fale com \"Vossa\" e fale de \"Sua\"."
+   },
+   "dica": "O tratamento é formal, mas a conjugação é a da terceira pessoa.",
+   "dicaBolso": "Pronomes de tratamento: verbo na terceira pessoa.",
+   "fonte": "Autoral (Fuse Aprova). Base: Manual de Redação da Presidência da República (3ª ed., 2018)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No \"padrão ofício\" do Manual de Redação, o texto do expediente é organizado, em regra, em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "saudação, anedota e despedida informal."
+    },
+    {
+     "letra": "B",
+     "texto": "resumo, crítica e votação dos presentes."
+    },
+    {
+     "letra": "C",
+     "texto": "resumo e conclusão, sem desenvolvimento."
+    },
+    {
+     "letra": "D",
+     "texto": "introdução, desenvolvimento e conclusão."
+    },
+    {
+     "letra": "E",
+     "texto": "pedido, protesto e ameaça de recurso."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O texto do ofício segue a estrutura: introdução, em que se apresenta o objetivo da comunicação; desenvolvimento, que detalha o assunto; e conclusão, em que se afirma a posição sobre o assunto. Quando o ofício só encaminha documentos, a estrutura é modificada.",
+   "aula": {
+    "titulo": "Estrutura do ofício",
+    "texto": "O **ofício** traz: **cabeçalho**, **identificação** (tipo, número, ano, sigla do órgão), **local e data**, **destinatário**, **assunto** (resumo do conteúdo), **texto** (**introdução, desenvolvimento e conclusão**), **fecho** e **assinatura**. O **assunto** deve ser **objetivo**, e o **texto** claro, **conciso** e **impessoal**.",
+    "exemplos": [
+     "Introdução: \"Solicito a V. Sa. o envio dos documentos.\"",
+     "Conclusão: pedido de resposta em prazo definido."
+    ],
+    "macete": "Ofício: introdução, desenvolvimento, conclusão.",
+    "atencao": "Em ofícios curtos, o parágrafo único pode reunir as três partes."
+   },
+   "dica": "Pense na estrutura que o Manual pede para o corpo do texto, não para o cabeçalho.",
+   "dicaBolso": "Texto do ofício: introdução, desenvolvimento e conclusão.",
+   "fonte": "Autoral (Fuse Aprova). Base: Manual de Redação da Presidência da República (3ª ed., 2018)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo o Manual de Redação, as comunicações oficiais devem ter linguagem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "clara, concisa, impessoal e formal."
+    },
+    {
+     "letra": "B",
+     "texto": "coloquial, com gírias e abreviações pessoais."
+    },
+    {
+     "letra": "C",
+     "texto": "poética, com figuras de linguagem e rebuscamento."
+    },
+    {
+     "letra": "D",
+     "texto": "pessoal, com opiniões e sentimentos de quem escreve."
+    },
+    {
+     "letra": "E",
+     "texto": "técnica ao extremo, com termos que só especialistas entendem."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O Manual recomenda clareza, concisão, impessoalidade, formalidade, padronização e uso da norma culta. A impessoalidade impede o uso da primeira pessoa para opinião pessoal, e a formalidade afasta gírias e coloquialismos.",
+   "aula": {
+    "titulo": "Qualidades da redação oficial",
+    "texto": "A **redação oficial** deve ser **impessoal**, **clara**, **concisa**, **formal**, **padronizada** e usar a **norma culta**. Evite **gírias**, **abreviações pessoais**, **adjetivos desnecessários** e **opinião pessoal**. **Uma ideia por parágrafo** ajuda a leitura.",
+    "exemplos": [
+     "Trocar \"Nós achamos legal\" por \"Sugere-se a adoção da medida\".",
+     "Escrever frases curtas, em ordem direta."
+    ],
+    "macete": "Oficial: clara, concisa, impessoal e formal.",
+    "atencao": "Impessoal não é frio: é falar em nome do órgão, e não da pessoa."
+   },
+   "dica": "Que linguagem se usa em documentos do governo?",
+   "dicaBolso": "Redação oficial: clareza, concisão, impessoalidade, formalidade.",
+   "fonte": "Autoral (Fuse Aprova). Base: Manual de Redação da Presidência da República (3ª ed., 2018)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na arquivologia, a teoria das três idades classifica os arquivos, conforme a fase do ciclo vital dos documentos, em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ativo, inativo e histórico."
+    },
+    {
+     "letra": "B",
+     "texto": "público, privado e híbrido."
+    },
+    {
+     "letra": "C",
+     "texto": "central, regional e local."
+    },
+    {
+     "letra": "D",
+     "texto": "corrente, intermediário e permanente."
+    },
+    {
+     "letra": "E",
+     "texto": "físico, digital e misto."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A teoria das três idades divide o ciclo vital em arquivo corrente (uso frequente), intermediário (uso eventual, aguardando prazo de guarda) e permanente (guarda definitiva por valor histórico, probatório ou informativo).",
+   "aula": {
+    "titulo": "Três idades dos documentos",
+    "texto": "**Corrente**: documentos em **uso frequente**, perto do setor produtor. **Intermediário**: **uso eventual**, aguardando o **cumprimento do prazo de guarda**. **Permanente**: **guarda definitiva**, por **valor histórico, probatório ou informativo**. A **tabela de temporalidade** define os **prazos** e a **destinação**.",
+    "exemplos": [
+     "Processo em andamento no setor: arquivo corrente.",
+     "Documentos históricos de 1950: arquivo permanente."
+    ],
+    "macete": "Corrente, intermediário, permanente.",
+    "atencao": "A passagem entre as fases depende do prazo da tabela de temporalidade."
+   },
+   "dica": "Pense na vida do documento: do uso diário à guarda definitiva.",
+   "dicaBolso": "Três idades: corrente, intermediário, permanente.",
+   "fonte": "Autoral (Fuse Aprova). Base: Arquivologia básica e Lei 8.159/1991 (Política Nacional de Arquivos Públicos e Privados)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A tabela de temporalidade de documentos serve para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "classificar os documentos por cor, sem relação com prazos."
+    },
+    {
+     "letra": "B",
+     "texto": "registrar a entrada e a saída de visitantes do órgão."
+    },
+    {
+     "letra": "C",
+     "texto": "definir prazos de guarda e a destinação final dos documentos."
+    },
+    {
+     "letra": "D",
+     "texto": "listar os servidores que têm acesso ao sistema de protocolo."
+    },
+    {
+     "letra": "E",
+     "texto": "definir o horário de atendimento ao público em cada setor."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A tabela de temporalidade fixa por quanto tempo cada tipo de documento deve ser guardado nas fases corrente e intermediária e qual será sua destinação final: eliminação ou recolhimento para guarda permanente. Ela evita guardar papel inútil e perder o que tem valor.",
+   "aula": {
+    "titulo": "Tabela de temporalidade",
+    "texto": "A **tabela de temporalidade** indica, para cada **tipo de documento**, o **prazo de guarda** nas **fases corrente e intermediária** e a **destinação final**: **eliminação** ou **guarda permanente**. Ela é aprovada pela **comissão de avaliação de documentos** e evita **eliminar** o que tem **valor** ou **guardar** o que é **inútil**.",
+    "exemplos": [
+     "Folha de ponto guardada por 5 anos e depois eliminada, conforme a tabela.",
+     "Ata de conselho recolhida ao arquivo permanente."
+    ],
+    "macete": "Tabela de temporalidade: quanto guardar e o que fazer depois.",
+    "atencao": "Nenhum documento deve ser eliminado sem seguir a tabela."
+   },
+   "dica": "Pense no que a tabela organiza ao longo da vida de cada documento.",
+   "dicaBolso": "Tabela de temporalidade: prazo e destino.",
+   "fonte": "Autoral (Fuse Aprova). Base: Arquivologia básica e Lei 8.159/1991 (Política Nacional de Arquivos Públicos e Privados)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O método de arquivamento em que os documentos são organizados em ordem de A a Z, pelo nome da pessoa, do órgão ou do assunto, é o:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "numérico."
+    },
+    {
+     "letra": "B",
+     "texto": "alfabético."
+    },
+    {
+     "letra": "C",
+     "texto": "cronológico."
+    },
+    {
+     "letra": "D",
+     "texto": "geográfico."
+    },
+    {
+     "letra": "E",
+     "texto": "temático-numérico."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O método alfabético ordena os documentos por nome, de A a Z. O numérico usa números sequenciais; o cronológico, a data; o geográfico, os locais. Cada método se adequa a um tipo de arquivo.",
+   "aula": {
+    "titulo": "Métodos de arquivamento",
+    "texto": "**Alfabético**: **A a Z**, pelo **nome**. **Numérico**: ordem **sequencial** de **números** (ex.: protocolo). **Cronológico**: pela **data**. **Geográfico**: por **local** (cidade, estado). **Por assunto**: pelo **tema**. Em todos, usa-se **índice** para **facilitar** a busca.",
+    "exemplos": [
+     "Pastas de servidores em ordem alfabética.",
+     "Processos arquivados pelo número do protocolo."
+    ],
+    "macete": "Alfabético: A a Z.",
+    "atencao": "O alfabético exige regras para sobrenomes e nomes compostos."
+   },
+   "dica": "Pense em como estão organizados os nomes em uma agenda.",
+   "dicaBolso": "Alfabético: ordem de A a Z.",
+   "fonte": "Autoral (Fuse Aprova). Base: Arquivologia básica e Lei 8.159/1991 (Política Nacional de Arquivos Públicos e Privados)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Documentos de uma repartição que são arquivados pela data em que foram emitidos, da mais antiga para a mais recente, seguem o método:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "alfabético."
+    },
+    {
+     "letra": "B",
+     "texto": "numérico."
+    },
+    {
+     "letra": "C",
+     "texto": "geográfico."
+    },
+    {
+     "letra": "D",
+     "texto": "por assunto."
+    },
+    {
+     "letra": "E",
+     "texto": "cronológico."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "No método cronológico o documento é organizado pela data de emissão ou de recebimento. É muito usado em arquivos de correspondência e de documentos financeiros, onde a data é a informação mais usada na busca.",
+   "aula": {
+    "titulo": "Método cronológico",
+    "texto": "No **cronológico**, a **data** é a chave. Os documentos ficam em **ordem do tempo**, do mais **antigo** para o mais **recente**, ou o contrário. É **simples** e **útil** em arquivos de **correspondência** e **comprovantes**. Para busca por **nome** ou **assunto**, é preciso **índice** auxiliar.",
+    "exemplos": [
+     "Notas fiscais arquivadas por data de emissão.",
+     "Ofícios arquivados pela data de envio."
+    ],
+    "macete": "Cronológico: pela data.",
+    "atencao": "Usar a data de emissão e não a data de arquivamento evita confusão."
+   },
+   "dica": "Pense em qual informação do documento define a ordem da pilha.",
+   "dicaBolso": "Cronológico: ordem das datas.",
+   "fonte": "Autoral (Fuse Aprova). Base: Arquivologia básica e Lei 8.159/1991 (Política Nacional de Arquivos Públicos e Privados)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "No protocolo de um órgão público, o recebimento de um documento deve incluir, em regra:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas o aceite verbal, sem anotar nada no sistema de protocolo."
+    },
+    {
+     "letra": "B",
+     "texto": "a retirada do documento do sistema, para evitar duplicidade."
+    },
+    {
+     "letra": "C",
+     "texto": "a eliminação da cópia do documento, depois de entregue ao setor."
+    },
+    {
+     "letra": "D",
+     "texto": "a devolução do documento ao requerente, depois da conferência."
+    },
+    {
+     "letra": "E",
+     "texto": "o registro com número e data, e comprovante ao interessado."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O protocolo registra o documento, geralmente com número de controle, data e hora, origem, assunto e destino, e controla sua tramitação. O interessado pode receber um comprovante, que permite acompanhar o andamento.",
+   "aula": {
+    "titulo": "Rotinas de protocolo",
+    "texto": "O **protocolo** cuida de **receber, registrar, classificar, distribuir e acompanhar** documentos. Cada documento recebe um **número** e é **registrado** com **data**, **assunto** e **origem**. A **tramitação** é **registrada** a cada **movimentação**. O **comprovante** garante a **prova** de entrega ao interessado.",
+    "exemplos": [
+     "Registro do pedido com número e data, e entrega de recibo ao cidadão.",
+     "Encaminhamento do processo ao setor responsável, com registro da tramitação."
+    ],
+    "macete": "Protocolo: registrar, numerar e acompanhar.",
+    "atencao": "Documento sem registro não deixa prova nem rastro."
+   },
+   "dica": "Pense no que permite acompanhar o andamento.",
+   "dicaBolso": "Protocolo: registro e comprovante.",
+   "fonte": "Autoral (Fuse Aprova). Base: Rotinas de protocolo e atendimento ao público",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No atendimento ao público, a postura mais adequada de um auxiliar administrativo é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "atender de forma apressada, pois o tempo do servidor é mais importante."
+    },
+    {
+     "letra": "B",
+     "texto": "ouvir com atenção, ser claro e cortês e orientar o cidadão."
+    },
+    {
+     "letra": "C",
+     "texto": "usar termos técnicos, para o cidadão perceber a complexidade do trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "recusar qualquer pedido que não seja de sua competência, sem orientar."
+    },
+    {
+     "letra": "E",
+     "texto": "continuar uma conversa pessoal ao telefone, enquanto atende o cidadão."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O bom atendimento é cortês, claro e respeitoso: cumprimentar, ouvir sem interromper, entender a necessidade e orientar com precisão. Se a demanda não for do setor, deve-se encaminhar o cidadão ao local correto, com a informação certa.",
+   "aula": {
+    "titulo": "Atendimento ao público",
+    "texto": "No **atendimento**: **cumprimente**, **ouça** com atenção, use **linguagem simples**, **não interrompa**, **mantenha a calma** e **informe com precisão**. Se **não** souber, **diga que vai verificar** e **procure**; se for **outro setor**, **encaminhe** e **oriente**. **Trate todos com igualdade**, respeitando **prioridades legais**.",
+    "exemplos": [
+     "Explicar ao cidadão, em palavras simples, quais documentos faltam.",
+     "Dar prioridade a idosos e gestantes, como manda a lei."
+    ],
+    "macete": "Atender é ouvir, orientar e encaminhar.",
+    "atencao": "Não inventar resposta: se não souber, informar que vai verificar."
+   },
+   "dica": "O foco é o cidadão, e não o servidor.",
+   "dicaBolso": "Atendimento: cortesia, clareza e orientação.",
+   "fonte": "Autoral (Fuse Aprova). Base: Rotinas de protocolo e atendimento ao público",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Ao atender um telefonema em um setor público, a conduta mais adequada é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "atender dizendo apenas \"alô\", e esperar quem ligou se identificar."
+    },
+    {
+     "letra": "B",
+     "texto": "passar a ligação adiante sem avisar quem está ao telefone."
+    },
+    {
+     "letra": "C",
+     "texto": "anotar o recado em papel avulso, sem nome e sem telefone de retorno."
+    },
+    {
+     "letra": "D",
+     "texto": "identificar o órgão, cumprimentar e anotar o recado completo."
+    },
+    {
+     "letra": "E",
+     "texto": "encerrar a ligação sem se despedir, para atender a próxima."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "No atendimento telefônico, o servidor atende logo, identifica-se (órgão, setor e nome), cumpre com cortesia e anota o recado completo, com nome, telefone, assunto e horário. Se for transferir a ligação, deve avisar quem liga.",
+   "aula": {
+    "titulo": "Atendimento telefônico",
+    "texto": "**Atenda** logo, **identifique** o **órgão e o setor**, cumprimente e **pergunte** como pode ajudar. **Anote** o recado com **nome, telefone, assunto** e **horário**. Se for **transferir**, **avise** e **diga** para quem. Despeça-se com **cortesia**. **Fale devagar** e com **voz clara**.",
+    "exemplos": [
+     "\"Secretaria de Obras, bom dia, em que posso ajudar?\"",
+     "Registrar o recado em caderno de recados do setor."
+    ],
+    "macete": "Telefone: identificar-se e anotar o recado completo.",
+    "atencao": "Recado incompleto obriga a pessoa a ligar de novo."
+   },
+   "dica": "Pense em como atender com educação e eficiência.",
+   "dicaBolso": "Telefone: identificar-se, ouvir e anotar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Rotinas de protocolo e atendimento ao público",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A Lei 8.159/1991, que dispõe sobre a política nacional de arquivos públicos e privados, considera arquivos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os documentos produzidos e recebidos em razão de atividades."
+    },
+    {
+     "letra": "B",
+     "texto": "somente os documentos antigos, guardados em prédios do governo."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas os documentos de caráter histórico, com mais de cinquenta anos."
+    },
+    {
+     "letra": "D",
+     "texto": "somente os documentos digitais, guardados em servidores do órgão."
+    },
+    {
+     "letra": "E",
+     "texto": "os documentos descartados, enquanto aguardam a coleta do lixo."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 2º da Lei 8.159 define arquivos como os conjuntos de documentos produzidos e recebidos por órgãos públicos, instituições de caráter público e entidades privadas, em decorrência do exercício de atividades específicas, qualquer que seja o suporte da informação ou a natureza dos documentos.",
+   "aula": {
+    "titulo": "Lei de Arquivos",
+    "texto": "A **Lei 8.159/1991** diz que é **dever do poder público** a **gestão documental** e a **proteção especial** aos documentos de **arquivo**. **Arquivos** são os **conjuntos de documentos** produzidos e recebidos por **órgãos, instituições e pessoas** em razão de suas **atividades**, **em qualquer suporte** (papel, digital, imagem, som). A **eliminação** só ocorre com **autorização** da **instituição arquivística pública**.",
+    "exemplos": [
+     "Livro de protocolo de uma prefeitura: documento de arquivo.",
+     "Documento digital produzido no sistema do órgão: também é arquivo."
+    ],
+    "macete": "Arquivo: documentos produzidos e recebidos por atividade.",
+    "atencao": "O suporte do documento (papel ou digital) não muda o conceito."
+   },
+   "dica": "O arquivo nasce das atividades de quem produz.",
+   "dicaBolso": "Arquivo: documentos de atividades, em qualquer suporte.",
+   "fonte": "Autoral (Fuse Aprova). Base: Arquivologia básica e Lei 8.159/1991 (Política Nacional de Arquivos Públicos e Privados)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "No padrão ofício, a identificação \"Ofício nº 12/2026/SMA\" indica, nessa ordem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a data de envio, o número da folha e o nome do destinatário."
+    },
+    {
+     "letra": "B",
+     "texto": "o nome do remetente, o telefone e o endereço do órgão."
+    },
+    {
+     "letra": "C",
+     "texto": "o tipo, o número/ano e a sigla do órgão."
+    },
+    {
+     "letra": "D",
+     "texto": "o número do processo, o código do assunto e o prazo de resposta."
+    },
+    {
+     "letra": "E",
+     "texto": "o tipo de fecho, o grau de urgência e o número de cópias."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A identificação do expediente no padrão ofício traz o tipo do documento (ofício), o número sequencial seguido do ano, e a sigla do órgão que o expede. Isso permite localizar e controlar cada documento enviado.",
+   "aula": {
+    "titulo": "Identificação do expediente",
+    "texto": "No **padrão ofício**, a **identificação** reúne: o **tipo** do documento (**OFÍCIO**), o **número/ano** e as **siglas do setor** que expede, separados por barra. Exemplo: **Ofício nº 12/2026/SMA**. Depois vêm **local e data**, **destinatário** e **assunto**.",
+    "exemplos": [
+     "Ofício nº 5/2026/SAF.",
+     "Ofício nº 40/2026/GAB/SMA."
+    ],
+    "macete": "Tipo, número/ano e sigla do órgão.",
+    "atencao": "A numeração recomeça a cada ano."
+   },
+   "dica": "Procure o que identifica e controla o documento.",
+   "dicaBolso": "Ofício nº 12/2026/SMA: tipo, número/ano e sigla.",
+   "fonte": "Autoral (Fuse Aprova). Base: Manual de Redação da Presidência da República (3ª ed., 2018)",
+   "dificuldade": 2
+  }
+ ]
+}

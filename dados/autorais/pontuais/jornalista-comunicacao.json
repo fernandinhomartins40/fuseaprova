@@ -1,0 +1,626 @@
+{
+ "assunto": "jornalista-comunicacao",
+ "nome": "Comunicação pública, assessoria de imprensa e ética jornalística",
+ "cargos": [
+  "111"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Segundo o Código de Ética dos Jornalistas Brasileiros, o compromisso fundamental do jornalista é com:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o interesse comercial do veículo, com o relato favorável aos anunciantes."
+    },
+    {
+     "letra": "B",
+     "texto": "a opinião do editor, ainda que os fatos apurados sejam diferentes."
+    },
+    {
+     "letra": "C",
+     "texto": "a verdade no relato dos fatos, pautando o trabalho pela apuração precisa."
+    },
+    {
+     "letra": "D",
+     "texto": "a velocidade da publicação, mesmo que a apuração fique incompleta."
+    },
+    {
+     "letra": "E",
+     "texto": "a defesa das autoridades, que fornecem as informações oficiais."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 4º do Código afirma que o compromisso fundamental do jornalista é com a verdade no relato dos fatos, o que exige apuração precisa e divulgação correta. Interesses comerciais ou políticos não podem se sobrepor a esse dever.",
+   "aula": {
+    "titulo": "Verdade e interesse público",
+    "texto": "O Código de Ética afirma que o **compromisso fundamental** do jornalista é com a **verdade no relato dos fatos**, o que pede **apuração precisa** e **divulgação correta**. A informação precisa é **dever dos meios de comunicação**, independentemente da **linha política** dos donos. A produção deve ter **finalidade de interesse público**.",
+    "exemplos": [
+     "Checar a informação com mais de uma fonte antes de publicar.",
+     "Recusar pauta que exija distorcer fatos."
+    ],
+    "macete": "Verdade primeiro: apurar, depois divulgar.",
+    "atencao": "Velocidade nunca pode ficar acima da precisão da informação."
+   },
+   "dica": "O código começa pela verdade dos fatos.",
+   "dicaBolso": "Compromisso fundamental: a verdade no relato dos fatos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Código de Ética dos Jornalistas Brasileiros (FENAJ, texto vigente revisado em 2025)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Sobre o sigilo da fonte, a Constituição Federal e o Código de Ética dos Jornalistas Brasileiros:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "asseguram o sigilo da fonte quando necessário ao exercício profissional."
+    },
+    {
+     "letra": "B",
+     "texto": "obrigam o jornalista a revelar a fonte a qualquer autoridade que a peça."
+    },
+    {
+     "letra": "C",
+     "texto": "permitem ao jornalista divulgar o nome da fonte para valorizar a matéria."
+    },
+    {
+     "letra": "D",
+     "texto": "vedam o sigilo em qualquer hipótese, em nome da transparência plena."
+    },
+    {
+     "letra": "E",
+     "texto": "só reconhecem o sigilo para fontes que sejam autoridades públicas."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 5º, XIV, da Constituição assegura a todos o acesso à informação e resguarda o sigilo da fonte, quando necessário ao exercício profissional. O Código de Ética (art. 5º) trata o sigilo da fonte como direito do jornalista.",
+   "aula": {
+    "titulo": "Sigilo da fonte",
+    "texto": "O **sigilo da fonte** protege quem fornece informação e garante a **liberdade de apuração**. A **Constituição** o assegura quando **necessário ao exercício profissional** (art. 5º, XIV) e o **Código** o trata como **direito** do jornalista. O sigilo **não é obrigação de mentir**: o jornalista responde pelo que publica.",
+    "exemplos": [
+     "Não identificar um servidor que denunciou irregularidade.",
+     "Recusar-se a entregar anotações que revelem a fonte."
+    ],
+    "macete": "Fonte protegida: o sigilo é direito.",
+    "atencao": "O sigilo protege a fonte, mas o jornalista responde por seu texto."
+   },
+   "dica": "Pense no direito que protege quem informa.",
+   "dicaBolso": "Sigilo da fonte: direito constitucional do jornalista.",
+   "fonte": "Autoral (Fuse Aprova). Base: Código de Ética dos Jornalistas Brasileiros (FENAJ, texto vigente revisado em 2025) e Constituição Federal de 1988, art. 5º, XIV",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo o art. 37, § 1º, da Constituição, a publicidade dos atos, programas, obras e serviços públicos deve ter caráter:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "promocional, com a imagem do governante em destaque, para fortalecer a gestão."
+    },
+    {
+     "letra": "B",
+     "texto": "educativo, informativo ou de orientação social, sem promoção pessoal."
+    },
+    {
+     "letra": "C",
+     "texto": "eleitoral, com divulgação de realizações do grupo político no poder."
+    },
+    {
+     "letra": "D",
+     "texto": "publicitário, com liberdade de usar nomes e símbolos pessoais do gestor."
+    },
+    {
+     "letra": "E",
+     "texto": "reservado, com circulação restrita aos servidores do órgão responsável."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O § 1º do art. 37 permite a publicidade institucional, desde que tenha caráter educativo, informativo ou de orientação social. Dela não podem constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.",
+   "aula": {
+    "titulo": "Publicidade institucional",
+    "texto": "A **publicidade oficial** serve ao **cidadão**: deve **informar, educar ou orientar**. **Não pode** conter **nomes, símbolos ou imagens** que caracterizem **promoção pessoal** de autoridades ou servidores. Quem desrespeita pode responder por **improbidade administrativa** e ver o conteúdo **retirado do ar**.",
+    "exemplos": [
+     "Campanha de vacinação informando horários e locais.",
+     "Placa de obra com nome do órgão, sem foto do prefeito."
+    ],
+    "macete": "Publicidade oficial informa; não promove pessoa.",
+    "atencao": "O verbo-chave é informar, e não promover."
+   },
+   "dica": "Lembre a finalidade da publicidade oficial: servir ao público, e não a quem governa.",
+   "dicaBolso": "Art. 37, § 1º: sem promoção pessoal.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 37, § 1º",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na Lei de Acesso à Informação (Lei 12.527/2011), o princípio geral que orienta o tratamento das informações públicas é o de que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o sigilo é a regra e a publicidade é exceção, decidida pelo gestor."
+    },
+    {
+     "letra": "B",
+     "texto": "toda informação pública é sigilosa por 25 anos, sem exceção."
+    },
+    {
+     "letra": "C",
+     "texto": "somente a imprensa pode pedir informações aos órgãos públicos."
+    },
+    {
+     "letra": "D",
+     "texto": "as informações só podem ser dadas mediante justificativa do pedido."
+    },
+    {
+     "letra": "E",
+     "texto": "a publicidade é a regra e o sigilo é a exceção."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 3º, I, da LAI estabelece a observância da publicidade como preceito geral e do sigilo como exceção. O pedido de informação não exige justificativa (art. 10, § 3º) e pode ser feito por qualquer interessado.",
+   "aula": {
+    "titulo": "Princípios da LAI",
+    "texto": "A **LAI** garante a qualquer pessoa o **acesso à informação pública**. Regras principais: **publicidade como regra e sigilo como exceção**, **divulgação espontânea** de informações de interesse coletivo (**transparência ativa**), **pedido sem necessidade de justificar** e **resposta rápida**.",
+    "exemplos": [
+     "Cidadão pede cópia de contrato da prefeitura, sem dizer o motivo.",
+     "Portal da transparência com salários e despesas."
+    ],
+    "macete": "LAI: publicidade é regra; sigilo é exceção.",
+    "atencao": "Qualquer pessoa pode pedir informação, sem precisar justificar."
+   },
+   "dica": "A regra é a transparência.",
+   "dicaBolso": "LAI: publicidade como regra, sigilo como exceção.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 12.527/2011 (Lei de Acesso à Informação)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com a LAI, o órgão público deve autorizar ou conceder o acesso imediato à informação disponível; não sendo possível, o prazo para responder é de até:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "5 dias úteis, sem possibilidade de prorrogação em nenhuma hipótese."
+    },
+    {
+     "letra": "B",
+     "texto": "60 dias corridos, prorrogáveis por igual período, sem justificativa."
+    },
+    {
+     "letra": "C",
+     "texto": "10 dias, prorrogáveis por mais 20 dias, mediante despacho do chefe."
+    },
+    {
+     "letra": "D",
+     "texto": "20 dias, prorrogáveis por mais 10 dias, mediante justificativa."
+    },
+    {
+     "letra": "E",
+     "texto": "30 dias úteis, prorrogáveis por mais 30 dias, mediante recurso."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 11, § 1º, da LAI dá até 20 dias para comunicar a data, o local e o modo de acesso, a negativa ou as razões da impossibilidade. O § 2º permite prorrogar por mais 10 dias, mediante justificativa expressa.",
+   "aula": {
+    "titulo": "Prazos da LAI",
+    "texto": "Se o acesso não for imediato, o órgão tem **até 20 dias** para responder. É possível **prorrogar por mais 10**, com **justificativa expressa** ao requerente. Se o pedido for **negado**, cabe **recurso** à autoridade superior, em **10 dias**. A **negativa** deve ser **motivada**.",
+    "exemplos": [
+     "Pedido feito em 2 de março com resposta até 22 de março.",
+     "Prorrogação informada ao cidadão com o motivo."
+    ],
+    "macete": "LAI: 20 dias + 10 de prorrogação.",
+    "atencao": "A prorrogação não é automática: exige justificativa."
+   },
+   "dica": "Há um prazo inicial e uma prorrogação possível, esta só com justificativa.",
+   "dicaBolso": "LAI: resposta em até 20 dias, mais 10 se justificado.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 12.527/2011 (Lei de Acesso à Informação)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A divulgação, por iniciativa do órgão público e independentemente de requerimento, de informações de interesse coletivo, como despesas e licitações em portal na internet, chama-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "transparência ativa."
+    },
+    {
+     "letra": "B",
+     "texto": "transparência passiva, que depende do pedido do cidadão."
+    },
+    {
+     "letra": "C",
+     "texto": "sigilo orçamentário, que protege dados de gastos."
+    },
+    {
+     "letra": "D",
+     "texto": "publicidade restrita, destinada apenas aos órgãos de controle."
+    },
+    {
+     "letra": "E",
+     "texto": "comunicação reservada, restrita à imprensa credenciada."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 8º da LAI impõe aos órgãos o dever de divulgar, independentemente de requerimento, informações de interesse coletivo, como registros de despesas e de licitações. A transparência passiva ocorre quando a informação é fornecida após o pedido.",
+   "aula": {
+    "titulo": "Transparência ativa e passiva",
+    "texto": "**Transparência ativa**: o órgão **divulga por conta própria** informações de interesse coletivo (**despesas, licitações, contratos, estrutura**), em **sites oficiais**. **Transparência passiva**: o órgão **atende ao pedido** do cidadão. Municípios de até 10 mil habitantes ficam dispensados do site, mas **não** de divulgar a execução orçamentária e financeira.",
+    "exemplos": [
+     "Portal de transparência com repasses e contratos.",
+     "Resposta a um pedido de informação feito por e-mail."
+    ],
+    "macete": "Ativa: o órgão oferece; passiva: o cidadão pede.",
+    "atencao": "Passiva é resposta a pedido; ativa vem sem pedido."
+   },
+   "dica": "O nome diz quem toma a iniciativa.",
+   "dicaBolso": "Transparência ativa: divulgar sem pedido.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 12.527/2011 (Lei de Acesso à Informação)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na assessoria de imprensa, o release é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "um anúncio pago em jornal, no qual o órgão controla o conteúdo e o espaço."
+    },
+    {
+     "letra": "B",
+     "texto": "uma entrevista exclusiva, em que o jornalista dita as perguntas e o conteúdo."
+    },
+    {
+     "letra": "C",
+     "texto": "um relatório interno e confidencial, que não pode ser divulgado à imprensa."
+    },
+    {
+     "letra": "D",
+     "texto": "um texto de divulgação enviado às redações para sugerir pauta."
+    },
+    {
+     "letra": "E",
+     "texto": "uma reportagem escrita pelo veículo, com o aval do cliente antes da publicação."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O release é o material de divulgação que o assessor envia aos veículos para sugerir pautas. Deve ser objetivo, ter linguagem jornalística, informar o essencial e indicar contato para dúvidas. A decisão de publicar é do veículo.",
+   "aula": {
+    "titulo": "O release",
+    "texto": "**Release** é o **texto jornalístico** de divulgação enviado às redações. Deve ter **título claro**, **lead** com o essencial, **dados verificáveis** e **contato** de quem pode dar mais informações. **Não é anúncio**: o veículo decide **se, como e quando** publicar, sem pagamento.",
+    "exemplos": [
+     "Release sobre abertura de matrículas, com datas e telefone.",
+     "Release enviado à imprensa local sobre a inauguração de uma obra."
+    ],
+    "macete": "Release sugere pauta: quem publica é o veículo.",
+    "atencao": "Não confunda release (gratuito) com publicidade (paga)."
+   },
+   "dica": "Pense em material enviado de graça para sugerir uma notícia.",
+   "dicaBolso": "Release: texto objetivo enviado à imprensa.",
+   "fonte": "Autoral (Fuse Aprova). Base: Técnicas de assessoria de imprensa",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O lead, no jornalismo, é o primeiro parágrafo da notícia e tem a função de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apresentar a opinião do jornalista, com juízo de valor sobre os personagens da notícia."
+    },
+    {
+     "letra": "B",
+     "texto": "listar os detalhes de menor importância, deixando o essencial para o fim do texto."
+    },
+    {
+     "letra": "C",
+     "texto": "resumir o fato principal: o quê, quem, quando, onde, como e por quê."
+    },
+    {
+     "letra": "D",
+     "texto": "citar apenas o nome do autor e da fonte, sem relatar os fatos."
+    },
+    {
+     "letra": "E",
+     "texto": "criar suspense, com o fato principal revelado somente no último parágrafo."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O lead abre a notícia com o fato mais importante e responde às perguntas básicas do jornalismo: o quê, quem, quando, onde, como e por quê. Ele permite que o leitor entenda o essencial mesmo sem ler o restante.",
+   "aula": {
+    "titulo": "Lead",
+    "texto": "O **lead** é o **primeiro parágrafo** da notícia. Concentra os **elementos essenciais**: **o quê, quem, quando, onde, como e por quê**. Deve ser **curto e direto**, sem **opinião**. O restante do texto traz **detalhes** em ordem decrescente de importância.",
+    "exemplos": [
+     "Lead: \"A prefeitura abre hoje as matrículas da creche, até o dia 30.\"",
+     "Revisar o lead para ver se responde às seis perguntas."
+    ],
+    "macete": "Lead: o essencial logo no começo.",
+    "atencao": "O lead não é espaço para opinião."
+   },
+   "dica": "Qual parágrafo dá o resumo da notícia?",
+   "dicaBolso": "Lead: fato principal, com o quê, quem, quando, onde.",
+   "fonte": "Autoral (Fuse Aprova). Base: Técnicas de redação jornalística",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na técnica da pirâmide invertida, a ordem de apresentação da informação é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "do menos importante para o mais importante, com a conclusão no final."
+    },
+    {
+     "letra": "B",
+     "texto": "do mais importante para o menos importante, com os detalhes ao final."
+    },
+    {
+     "letra": "C",
+     "texto": "em ordem cronológica rigorosa, sem relação com a relevância."
+    },
+    {
+     "letra": "D",
+     "texto": "com a opinião do repórter no início e os fatos depois."
+    },
+    {
+     "letra": "E",
+     "texto": "com os dados técnicos primeiro e o fato principal só no fim."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Na pirâmide invertida, o fato mais relevante abre o texto, e as informações seguem em ordem decrescente de importância. Isso permite cortar o texto pelo fim sem perder o essencial e atende ao leitor com pouco tempo.",
+   "aula": {
+    "titulo": "Pirâmide invertida",
+    "texto": "Na **pirâmide invertida** a **base larga** (a informação mais importante) fica **no topo**. A ordem é: **fato principal**, **detalhes relevantes**, **contexto** e **informações complementares**. Permite **cortes** no fim do texto sem prejuízo e dá **rapidez** à leitura.",
+    "exemplos": [
+     "Notícia que abre com o resultado e termina com histórico.",
+     "Edição cortando o último parágrafo, de menor importância."
+    ],
+    "macete": "Mais importante primeiro.",
+    "atencao": "Cronologia nem sempre coincide com importância."
+   },
+   "dica": "Imagine o texto cortado no fim: o essencial deve sobreviver.",
+   "dicaBolso": "Pirâmide invertida: do essencial para o detalhe.",
+   "fonte": "Autoral (Fuse Aprova). Base: Técnicas de redação jornalística",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O media training é a atividade que tem como objetivo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "treinar jornalistas para operar câmeras e equipamentos de gravação."
+    },
+    {
+     "letra": "B",
+     "texto": "ensinar a escrever releases com formatação padrão de jornal impresso."
+    },
+    {
+     "letra": "C",
+     "texto": "criar anúncios pagos para veiculação em rádio e televisão."
+    },
+    {
+     "letra": "D",
+     "texto": "tornar o assessor o único autorizado a falar em nome da instituição."
+    },
+    {
+     "letra": "E",
+     "texto": "preparar porta-vozes para entrevistas e para o contato com a imprensa."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O media training prepara as fontes institucionais, como gestores e porta-vozes, para entrevistas. Treina clareza, objetividade, controle emocional e preparo das mensagens-chave, além de orientar sobre perguntas difíceis.",
+   "aula": {
+    "titulo": "Media training",
+    "texto": "O **media training** treina **porta-vozes** para **entrevistas**: definir **mensagens-chave**, falar com **clareza e objetividade**, manter a **calma** diante de **perguntas difíceis**, **não mentir** e **não especular**. Ajuda a instituição a se comunicar com **credibilidade**.",
+    "exemplos": [
+     "Simular uma entrevista com perguntas difíceis antes da coletiva.",
+     "Treinar o secretário para falar de modo simples."
+    ],
+    "macete": "Media training: treina quem fala à imprensa.",
+    "atencao": "O foco é o entrevistado, e não o jornalista."
+   },
+   "dica": "Quem aprende no media training: o repórter ou a fonte?",
+   "dicaBolso": "Media training: preparar a fonte para entrevistas.",
+   "fonte": "Autoral (Fuse Aprova). Base: Técnicas de assessoria de imprensa",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A diferença essencial entre matéria jornalística obtida por assessoria e publicidade institucional paga é que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a matéria é sempre paga pela instituição, e a publicidade é gratuita."
+    },
+    {
+     "letra": "B",
+     "texto": "as duas são idênticas, mudando apenas o tamanho do espaço usado."
+    },
+    {
+     "letra": "C",
+     "texto": "a publicidade é obrigatoriamente assinada por jornalista profissional."
+    },
+    {
+     "letra": "D",
+     "texto": "a matéria é sempre elogiosa e a publicidade é sempre crítica."
+    },
+    {
+     "letra": "E",
+     "texto": "na matéria o veículo decide; na publicidade, o anunciante controla."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Na pauta jornalística o veículo decide o que publica e como publica, sem pagamento. Na publicidade, a instituição paga e controla o texto. O Código de Ética (art. 12, IV) exige informar claramente quando a matéria tem caráter publicitário.",
+   "aula": {
+    "titulo": "Jornalismo x publicidade",
+    "texto": "A **matéria jornalística** é **editorial**: o **veículo** decide o conteúdo e **não é paga**. A **publicidade** é **paga**: o **anunciante** controla a mensagem. O Código de Ética pede que o jornalista **informe claramente** quando a matéria tiver **caráter publicitário** ou resultar de **patrocínio**.",
+    "exemplos": [
+     "Reportagem sobre a nova creche feita por iniciativa da redação.",
+     "Anúncio de campanha de vacinação, pago pela prefeitura."
+    ],
+    "macete": "Jornalismo: o veículo decide; publicidade: quem paga decide.",
+    "atencao": "Matéria patrocinada deve vir identificada como tal."
+   },
+   "dica": "Pergunte quem controla o texto e quem paga por ele.",
+   "dicaBolso": "Publicidade é paga; matéria jornalística é editorial.",
+   "fonte": "Autoral (Fuse Aprova). Base: Código de Ética dos Jornalistas Brasileiros (FENAJ, texto vigente revisado em 2025)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em comunicação pública, o foco principal da comunicação de um órgão do governo deve ser:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a promoção do governante, com ênfase em sua imagem pessoal."
+    },
+    {
+     "letra": "B",
+     "texto": "o interesse do cidadão, com informação transparente."
+    },
+    {
+     "letra": "C",
+     "texto": "a defesa de interesses de partidos, com propaganda eleitoral permanente."
+    },
+    {
+     "letra": "D",
+     "texto": "o sigilo das ações, com divulgação apenas após a conclusão das obras."
+    },
+    {
+     "letra": "E",
+     "texto": "a venda de serviços, com metas de lucro para os setores municipais."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A comunicação pública está a serviço do cidadão e do interesse coletivo. Visa informar sobre serviços, direitos e ações, estimular a participação e prestar contas. Promoção pessoal e propaganda partidária são vedadas.",
+   "aula": {
+    "titulo": "Comunicação pública",
+    "texto": "A **comunicação pública** busca o **interesse coletivo**: **informar** serviços e direitos, **prestar contas**, **ouvir** o cidadão e **estimular a participação**. Difere da **comunicação política** (que busca votos) e da **comunicação privada** (que busca lucro). Deve ser **transparente** e **acessível**.",
+    "exemplos": [
+     "Aviso sobre o calendário de coleta de lixo.",
+     "Canal de ouvidoria para reclamações."
+    ],
+    "macete": "Comunicação pública serve ao cidadão.",
+    "atencao": "Misturar a gestão com campanha política fere o princípio da impessoalidade."
+   },
+   "dica": "Quem deve ser o foco: o governante ou o cidadão?",
+   "dicaBolso": "Comunicação pública: foco no interesse do cidadão.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 37, § 1º",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em uma situação de crise de imagem para o órgão público, a postura de comunicação mais indicada é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "negar os fatos, para evitar o desgaste, e esperar que o assunto seja esquecido."
+    },
+    {
+     "letra": "B",
+     "texto": "falar por vários porta-vozes, com versões diferentes para cada veículo."
+    },
+    {
+     "letra": "C",
+     "texto": "omitir informações e responder só quando a imprensa insistir."
+    },
+    {
+     "letra": "D",
+     "texto": "agir com rapidez e transparência, com um porta-voz definido."
+    },
+    {
+     "letra": "E",
+     "texto": "culpar a imprensa, sem apresentar dados nem explicações ao público."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Na crise, o silêncio ou a negação alimentam boatos e prejudicam a credibilidade. Recomenda-se rapidez, transparência, informações verdadeiras, um porta-voz definido e mensagens coerentes em todos os canais.",
+   "aula": {
+    "titulo": "Comunicação em crise",
+    "texto": "Em **crise**, aja **rápido** e com **transparência**. Defina **um porta-voz**, mantenha **mensagens coerentes**, divulgue **fatos confirmados** e **atualize** a informação. Evite **negar**, **minimizar** ou **especular**. A confiança do público depende da **verdade** e da **agilidade**.",
+    "exemplos": [
+     "Nota oficial publicada logo que o fato se torna público.",
+     "Coletiva com um único porta-voz."
+    ],
+    "macete": "Crise: rápido, verdadeiro e com um só porta-voz.",
+    "atencao": "Versões diferentes por veículo geram contradição e perda de confiança."
+   },
+   "dica": "Qual atitude preserva a credibilidade?",
+   "dicaBolso": "Crise: transparência, rapidez e porta-voz único.",
+   "fonte": "Autoral (Fuse Aprova). Base: Gestão de crises em comunicação pública",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código de Ética dos Jornalistas Brasileiros, o jornalista deve ouvir sempre, antes da divulgação dos fatos, as pessoas e instituições envolvidas, principalmente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as que são objeto de acusações não verificadas."
+    },
+    {
+     "letra": "B",
+     "texto": "aquelas que já foram condenadas definitivamente em processo judicial."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas as fontes oficiais, sem consultar os acusados e os interessados."
+    },
+    {
+     "letra": "D",
+     "texto": "somente os anunciantes do veículo, que financiam a produção jornalística."
+    },
+    {
+     "letra": "E",
+     "texto": "nenhuma pessoa, pois o jornalista não pode ouvir as partes interessadas."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 12, I, do Código exige ouvir o maior número de pessoas e instituições envolvidas, sobretudo as que são objeto de acusações não demonstradas ou verificadas. A regra tem ressalva para as especificidades da assessoria de imprensa.",
+   "aula": {
+    "titulo": "Ouvir os dois lados",
+    "texto": "O jornalista deve **ouvir as partes** envolvidas **antes de divulgar** o fato, principalmente quem é **acusado** sem **prova suficiente**. O Código também manda **buscar provas** das informações de interesse público e **tratar com respeito** as pessoas citadas. A **assessoria de imprensa** tem **especificidades**, pois fala pela instituição.",
+    "exemplos": [
+     "Procurar o acusado para dar sua versão antes de publicar a denúncia.",
+     "Registrar que a pessoa foi procurada e não respondeu."
+    ],
+    "macete": "Acusação exige ouvir o acusado.",
+    "atencao": "Isso é regra para o jornalista de redação; a assessoria fala em nome da instituição."
+   },
+   "dica": "Lembre do direito de defesa na imprensa.",
+   "dicaBolso": "Art. 12, I: ouvir os envolvidos, sobretudo os acusados.",
+   "fonte": "Autoral (Fuse Aprova). Base: Código de Ética dos Jornalistas Brasileiros (FENAJ, texto vigente revisado em 2025)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O Código de Ética dos Jornalistas veda que o jornalista faça cobertura, no veículo em que trabalha, de organização da qual seja:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "leitor, assinante ou consumidor de seus serviços."
+    },
+    {
+     "letra": "B",
+     "texto": "eleitor, contribuinte ou usuário dos serviços públicos."
+    },
+    {
+     "letra": "C",
+     "texto": "assessor, empregado, prestador de serviço ou proprietário."
+    },
+    {
+     "letra": "D",
+     "texto": "amigo de longa data, sem qualquer vínculo profissional ou comercial."
+    },
+    {
+     "letra": "E",
+     "texto": "vizinho de um dos dirigentes, sem relação de trabalho nem de renda."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 7º, VI, proíbe o jornalista de cobrir organizações das quais seja assessor, empregado, prestador de serviço ou proprietário, e de usar o veículo para defender interesses dessas instituições. A regra evita conflito de interesses.",
+   "aula": {
+    "titulo": "Conflito de interesses",
+    "texto": "O jornalista **não pode** fazer **cobertura jornalística** de **organização** em que tenha **vínculo profissional** (**assessor, empregado, prestador de serviço ou proprietário**), nem usar o veículo para **defender** seus interesses. A regra protege a **independência** e a **credibilidade** da informação.",
+    "exemplos": [
+     "Repórter que também presta serviço de assessoria à prefeitura não pode cobrir a prefeitura em seu jornal.",
+     "Assessor de uma empresa não pode escrever sobre ela como repórter."
+    ],
+    "macete": "Vínculo profissional: sem cobertura.",
+    "atencao": "O vínculo é de trabalho ou renda, e não de simples relacionamento pessoal."
+   },
+   "dica": "Pense em quem tem ligação de trabalho ou de renda com a organização coberta.",
+   "dicaBolso": "Art. 7º, VI: sem cobrir quem o contrata.",
+   "fonte": "Autoral (Fuse Aprova). Base: Código de Ética dos Jornalistas Brasileiros (FENAJ, texto vigente revisado em 2025)",
+   "dificuldade": 3
+  }
+ ]
+}

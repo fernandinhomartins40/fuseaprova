@@ -1,0 +1,333 @@
+{
+ "assunto": "saude-etica-radiologia",
+ "nome": "Ética e legislação das técnicas radiológicas",
+ "cargos": [
+  "309"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "De acordo com a Lei nº 7.394/1985, que regula o exercício da profissão de Técnico em Radiologia, as técnicas radiológicas compreendem as áreas de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "radiologia diagnóstica, endoscopia, ultrassonografia, radioterapia e densitometria."
+    },
+    {
+     "letra": "B",
+     "texto": "radiologia diagnóstica, hemodinâmica, laboratório clínico, radioterapia e patologia."
+    },
+    {
+     "letra": "C",
+     "texto": "radiologia diagnóstica, radioterapia, radioisótopos, radiologia industrial e medicina nuclear."
+    },
+    {
+     "letra": "D",
+     "texto": "radiologia industrial, física médica, engenharia nuclear, defesa civil e dosimetria."
+    },
+    {
+     "letra": "E",
+     "texto": "radiologia diagnóstica, odontologia, medicina do trabalho, tomografia e mamografia."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 1º da Lei nº 7.394/1985 define o Técnico em Radiologia como o profissional que opera aparelhos de raios X e executa técnicas nas áreas de radiologia diagnóstica, radioterapia, radioisótopos, radiologia industrial e medicina nuclear. O art. 1º do Código de Ética do CONTER repete as cinco áreas.",
+   "aula": {
+    "titulo": "Áreas das técnicas radiológicas",
+    "texto": "A Lei nº 7.394/1985 (art. 1º) define as técnicas radiológicas em **cinco áreas**: **radiologia** (diagnóstico médico), **radioterapia**, **radioisótopos**, **radiologia industrial** e **medicina nuclear**. O Código de Ética do CONTER (art. 1º) repete essa lista como objeto da profissão do **Tecnólogo, Técnico e Auxiliar em Radiologia**.",
+    "exemplos": [
+     "Radiografia de tórax: radiologia diagnóstica.",
+     "Inspeção de solda por raios X: radiologia industrial."
+    ],
+    "macete": "Cinco áreas: diagnóstico, radioterapia, radioisótopos, industrial e medicina nuclear.",
+    "atencao": "Ultrassonografia, endoscopia e hemodinâmica não fazem parte da lista legal."
+   },
+   "dica": "A lista mistura medicina, indústria e radiação.",
+   "dicaBolso": "Cinco áreas: diagnóstico, terapia, radioisótopos, industrial e nuclear.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 7.394/1985, art. 1º; Resolução CONTER nº 15/2011 (Código de Ética dos Profissionais das Técnicas Radiológicas), art. 1º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a Lei nº 7.394/1985, a jornada de trabalho dos profissionais abrangidos pela lei é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "30 (trinta) horas semanais."
+    },
+    {
+     "letra": "B",
+     "texto": "36 (trinta e seis) horas semanais."
+    },
+    {
+     "letra": "C",
+     "texto": "40 (quarenta) horas semanais."
+    },
+    {
+     "letra": "D",
+     "texto": "44 (quarenta e quatro) horas semanais."
+    },
+    {
+     "letra": "E",
+     "texto": "24 (vinte e quatro) horas semanais."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 14 da Lei nº 7.394/1985 fixa em 24 horas semanais a jornada de trabalho dos profissionais abrangidos pela lei, em razão dos riscos da exposição à radiação.",
+   "aula": {
+    "titulo": "Jornada dos técnicos em radiologia",
+    "texto": "A Lei nº 7.394/1985 estabelece **jornada de 24 horas semanais** para os profissionais por ela abrangidos (art. 14). A regra é pensada para reduzir a **exposição às radiações ionizantes**. O art. 17 do Código de Ética exige ainda que o profissional observe **rigorosamente as normas de proteção radiológica**.",
+    "exemplos": [
+     "Escala de 24 horas semanais para técnico em radiologia."
+    ],
+    "macete": "24 horas semanais: jornada própria da profissão.",
+    "atencao": "Não confunda com a jornada geral de 44 horas semanais."
+   },
+   "dica": "O número é inferior ao de qualquer jornada comum.",
+   "dicaBolso": "Radiologia: 24 horas semanais.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 7.394/1985, art. 14.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética dos Profissionais das Técnicas Radiológicas, é expressamente vedado ao Tecnólogo, Técnico e Auxiliar de Radiologia fornecer ao cliente/paciente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "informações não específicas de sua formação."
+    },
+    {
+     "letra": "B",
+     "texto": "orientações sobre o preparo para o exame."
+    },
+    {
+     "letra": "C",
+     "texto": "instruções sobre o posicionamento durante o procedimento."
+    },
+    {
+     "letra": "D",
+     "texto": "informações sobre as normas de proteção radiológica do serviço."
+    },
+    {
+     "letra": "E",
+     "texto": "esclarecimentos sobre o tempo de realização do exame."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 6º do Código de Ética do CONTER veda expressamente fornecer ao cliente/paciente informações não específicas da formação do profissional, como diagnóstico ou resultado de exame. O art. 5º veda aproveitar-se da função para obter vantagem econômica ou política.",
+   "aula": {
+    "titulo": "Relação com o cliente/paciente",
+    "texto": "O foco da atenção do profissional é o **cliente/paciente** (art. 4º). Ele **não pode aproveitar a função para obter vantagem econômica ou política** (art. 5º) e **não pode fornecer informações não específicas da sua formação** (art. 6º), como **diagnóstico** e **interpretação de resultado**, que cabem ao médico.",
+    "exemplos": [
+     "Dizer ao paciente que a imagem \"está normal\": informação fora da formação.",
+     "Explicar como se posicionar: informação técnica própria da função."
+    ],
+    "macete": "Ao paciente, só o que cabe à formação do técnico.",
+    "atencao": "Orientações operacionais são permitidas; interpretação diagnóstica, não."
+   },
+   "dica": "Pense no que cabe ao técnico informar e no que depende de outra formação.",
+   "dicaBolso": "Técnico orienta o procedimento; o diagnóstico é de outro profissional.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CONTER nº 15/2011 (Código de Ética dos Profissionais das Técnicas Radiológicas), art. 6º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Conforme o Código de Ética dos Profissionais das Técnicas Radiológicas, o Tecnólogo, Técnico e Auxiliar em Radiologia deve, no desempenho de suas funções, somente executar técnicas radiológicas, radioterápicas, nuclear e industrial:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "por iniciativa própria, quando julgar necessário."
+    },
+    {
+     "letra": "B",
+     "texto": "a pedido verbal do paciente."
+    },
+    {
+     "letra": "C",
+     "texto": "por determinação do proprietário do serviço, independentemente de requisição."
+    },
+    {
+     "letra": "D",
+     "texto": "mediante requisição."
+    },
+    {
+     "letra": "E",
+     "texto": "por indicação de outro técnico, sem registro formal."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 18, § 2º, impõe que o profissional somente execute técnicas radiológicas, radioterápicas, nuclear e industrial mediante requisição. O § 3º impõe assumir responsabilidade civil e penal por atos danosos por imperícia, imprudência, negligência ou omissão.",
+   "aula": {
+    "titulo": "Requisição do exame e responsabilidades",
+    "texto": "O profissional deve (art. 18): **preservar a dignidade da profissão**; **executar técnicas somente mediante requisição**; **assumir, civil e penalmente, os danos** causados por **imperícia, imprudência, negligência ou omissão**; **assumir a responsabilidade pelos seus atos**; e **identificar de forma inequívoca** a si mesmo e o paciente nos filmes radiográficos. O art. 12 manda **observar os limites da atividade** e as orientações do **SATR**.",
+    "exemplos": [
+     "Exame realizado sem requisição médica: contraria o art. 18, § 2º."
+    ],
+    "macete": "Sem requisição, sem exame.",
+    "atencao": "Nem o paciente nem o proprietário do serviço substituem a requisição."
+   },
+   "dica": "O exame não nasce da vontade do técnico, do paciente ou do dono do serviço.",
+   "dicaBolso": "Radiologia só com requisição.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CONTER nº 15/2011 (Código de Ética dos Profissionais das Técnicas Radiológicas), art. 18, § 2º e § 3º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "É responsabilidade do Tecnólogo ou Técnico em Radiologia que estiver operando o equipamento emissor de radiação, segundo o Código de Ética dos Profissionais das Técnicas Radiológicas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a aquisição e a manutenção técnica do equipamento emissor."
+    },
+    {
+     "letra": "B",
+     "texto": "a isolação do local, a proteção das pessoas nas áreas irradiadas e a utilização dos equipamentos de segurança, em conformidade com as normas de proteção radiológica."
+    },
+    {
+     "letra": "C",
+     "texto": "a definição do diagnóstico a partir das imagens obtidas."
+    },
+    {
+     "letra": "D",
+     "texto": "a elaboração do laudo médico do exame."
+    },
+    {
+     "letra": "E",
+     "texto": "a escolha da indicação clínica do exame realizado."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 20 atribui ao Tecnólogo ou Técnico que opera o equipamento emissor a responsabilidade pela isolação do local, pela proteção das pessoas nas áreas irradiadas e pela utilização dos equipamentos de segurança, em conformidade com as normas de proteção radiológica vigentes.",
+   "aula": {
+    "titulo": "Proteção radiológica",
+    "texto": "O art. 19 manda **observar rigorosa e permanentemente as normas de proteção radiológica**. O art. 20 atribui a quem opera o equipamento a **isolação do local**, a **proteção das pessoas nas áreas irradiadas** e o uso dos **equipamentos de segurança**. O art. 21 manda **exigir do serviço os equipamentos de proteção** e, **na falta deles, negar-se a executar** exames, procedimentos ou tratamentos.",
+    "exemplos": [
+     "Fechar a sala e avisar quem está próximo antes de disparar."
+    ],
+    "macete": "Quem opera o equipamento isola, protege e usa os equipamentos de segurança.",
+    "atencao": "Compra de equipamento, laudo e indicação clínica não são responsabilidade do operador."
+   },
+   "dica": "O operador cuida da segurança do ambiente irradiado.",
+   "dicaBolso": "Quem opera isola o local e protege as pessoas.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CONTER nº 15/2011 (Código de Ética dos Profissionais das Técnicas Radiológicas), art. 20.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética dos Profissionais das Técnicas Radiológicas, o profissional deve exigir dos serviços em que exerce suas atividades todo o equipamento indispensável à proteção radiológica e, na falta desses equipamentos, deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "executar o exame, comunicando o fato apenas após o procedimento."
+    },
+    {
+     "letra": "B",
+     "texto": "realizar o exame apenas em pacientes adultos."
+    },
+    {
+     "letra": "C",
+     "texto": "negar-se a executar exames, procedimentos ou tratamentos, após adotar os procedimentos de comunicação previstos no Código."
+    },
+    {
+     "letra": "D",
+     "texto": "transferir a execução a auxiliar sem formação."
+    },
+    {
+     "letra": "E",
+     "texto": "executar o exame com tempo de exposição reduzido."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 21 manda exigir os equipamentos de proteção radiológica e adotar os procedimentos do art. 16 e seu parágrafo único (apontar falhas à direção e ao Conselho Regional, por escrito). Na falta dos equipamentos, o profissional deve negar-se a executar exames, procedimentos ou tratamentos.",
+   "aula": {
+    "titulo": "Falta de equipamentos de proteção",
+    "texto": "O profissional deve **exigir o equipamento de proteção** e, para apontar falhas, **encaminhar por escrito** relatório à **direção** e ao **Conselho Regional** (art. 16 e parágrafo único). Se a situação persistir, **nega-se a executar** exames, procedimentos ou tratamentos (art. 21).",
+    "exemplos": [
+     "Serviço sem aventais plumbíferos: o profissional comunica por escrito e, persistindo, se recusa a executar."
+    ],
+    "macete": "Sem proteção radiológica, o profissional pode e deve recusar a execução.",
+    "atencao": "Reduzir tempo de exposição ou delegar a leigos não é solução prevista."
+   },
+   "dica": "A consequência extrema protege o profissional e o paciente.",
+   "dicaBolso": "Sem proteção radiológica: comunique e recuse a execução.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CONTER nº 15/2011 (Código de Ética dos Profissionais das Técnicas Radiológicas), arts. 16 e 21.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Constitui infração ética relativa ao sigilo profissional, de acordo com o Código de Ética dos Profissionais das Técnicas Radiológicas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "colaborar com a justiça nos casos previstos em lei."
+    },
+    {
+     "letra": "B",
+     "texto": "realizar a notificação compulsória de doença."
+    },
+    {
+     "letra": "C",
+     "texto": "realizar perícia radiológica nos seus exatos limites."
+    },
+    {
+     "letra": "D",
+     "texto": "revelar fato sigiloso ao responsável pelo incapaz."
+    },
+    {
+     "letra": "E",
+     "texto": "negligenciar na orientação de seus colaboradores quanto ao sigilo profissional."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 27, II, considera infração ética negligenciar na orientação dos colaboradores sobre o sigilo profissional. As demais alternativas são hipóteses que afastam a infração, previstas no parágrafo único do art. 27.",
+   "aula": {
+    "titulo": "Sigilo profissional em radiologia",
+    "texto": "O art. 27 trata de **infração**: **revelar fato sigiloso**, **negligenciar a orientação dos colaboradores** e **fazer referência a casos identificáveis** ou exibir clientes, exames e fotografias em anúncios ou publicações **sem autorização**. **Não há infração** (parágrafo único) quando houver **colaboração com a justiça**, **notificação compulsória de doença**, **perícia radiológica nos exatos limites**, **defesa de interesse legítimo** ou **revelação ao responsável pelo incapaz**.",
+    "exemplos": [
+     "Informar a notificação compulsória à autoridade sanitária: não é infração."
+    ],
+    "macete": "Cinco exceções: Justiça, notificação, perícia, defesa legítima e responsável pelo incapaz.",
+    "atencao": "As alternativas incorretas são exceções à infração."
+   },
+   "dica": "Quatro alternativas fazem parte de uma lista de situações que afastam a infração.",
+   "dicaBolso": "Negligenciar a orientação sobre sigilo é infração.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CONTER nº 15/2011 (Código de Ética dos Profissionais das Técnicas Radiológicas), art. 27 e parágrafo único.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código de Ética dos Profissionais das Técnicas Radiológicas, os profissionais devem observar os limites de sua atividade, desempenhando suas funções em observância ao exame requisitado e ao que lhes for orientado pelo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Supervisor das Aplicações das Técnicas Radiológicas (SATR)."
+    },
+    {
+     "letra": "B",
+     "texto": "diretor administrativo da instituição."
+    },
+    {
+     "letra": "C",
+     "texto": "responsável pelo setor de recursos humanos."
+    },
+    {
+     "letra": "D",
+     "texto": "enfermeiro-chefe da unidade."
+    },
+    {
+     "letra": "E",
+     "texto": "acompanhante do paciente."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 12 do Código de Ética do CONTER manda os profissionais observarem os limites de sua atividade, desempenhando suas funções em observância ao exame requisitado e ao que lhes for orientado pelo Supervisor das Aplicações das Técnicas Radiológicas (SATR).",
+   "aula": {
+    "titulo": "SATR e limites da atividade",
+    "texto": "O **Supervisor das Aplicações das Técnicas Radiológicas (SATR)** orienta o trabalho dos profissionais, que respeitam os **limites de sua atividade** e o **exame requisitado** (art. 12). As entidades com atividade radiológica devem **indicar o SATR** (art. 31, § 1º). O profissional **recusa** atividades fora de sua **competência e atribuição legal** (art. 17).",
+    "exemplos": [
+     "Técnico segue a orientação do SATR para o protocolo do exame."
+    ],
+    "macete": "Orientação técnica vem do SATR.",
+    "atencao": "Direção administrativa, RH e acompanhante não orientam tecnicamente o exame."
+   },
+   "dica": "Pense em quem tem competência técnica para orientar as aplicações das técnicas, e não em cargos administrativos.",
+   "dicaBolso": "Técnicas radiológicas: orientação do SATR.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CONTER nº 15/2011 (Código de Ética dos Profissionais das Técnicas Radiológicas), art. 12 (e art. 31, § 1º).",
+   "dificuldade": 2
+  }
+ ]
+}

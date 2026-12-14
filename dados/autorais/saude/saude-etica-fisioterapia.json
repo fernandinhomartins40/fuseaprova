@@ -1,0 +1,332 @@
+{
+ "assunto": "saude-etica-fisioterapia",
+ "nome": "Código de Ética da Fisioterapia",
+ "cargos": [
+  "109"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "De acordo com o Código de Ética e Deontologia da Fisioterapia, é proibido ao fisioterapeuta abandonar o cliente/paciente/usuário em meio a tratamento:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sem autorização expressa do Conselho Regional."
+    },
+    {
+     "letra": "B",
+     "texto": "sem o pagamento prévio dos honorários."
+    },
+    {
+     "letra": "C",
+     "texto": "sem a garantia de continuidade de assistência, salvo por motivo relevante."
+    },
+    {
+     "letra": "D",
+     "texto": "sem comunicação ao empregador do paciente."
+    },
+    {
+     "letra": "E",
+     "texto": "sem a presença de familiar no momento da alta."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 15, I, proíbe abandonar o cliente em meio a tratamento sem a garantia de continuidade de assistência, salvo por motivo relevante. O art. 24 manda reencaminhar ao colega o paciente recebido em razão de impedimento eventual, cessado o impedimento.",
+   "aula": {
+    "titulo": "Abandono de tratamento",
+    "texto": "O fisioterapeuta **não pode abandonar o paciente em meio ao tratamento** **sem garantir a continuidade da assistência**, salvo **motivo relevante** (art. 15, I). O art. 12 lhe atribui elaborar o **diagnóstico fisioterapêutico**, instituir o **plano de tratamento** e conceder **alta** ou encaminhar a outro profissional.",
+    "exemplos": [
+     "Mudança de cidade do fisioterapeuta: deve encaminhar o paciente a colega."
+    ],
+    "macete": "Abandonar sem garantir continuidade: proibido.",
+    "atencao": "Autorização do conselho, pagamento e presença de familiar não são condições do dispositivo."
+   },
+   "dica": "O que o artigo protege é a continuidade do cuidado.",
+   "dicaBolso": "Sair do caso exige garantir a continuidade da assistência.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFFITO nº 424/2013 (Código de Ética e Deontologia da Fisioterapia), art. 15, I.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo o art. 15, V, do Código de Ética e Deontologia da Fisioterapia, é proibido inserir em anúncio ou divulgação profissional fotografia, inclusive as que comparam quadros anteriores e posteriores ao tratamento, ou qualquer referência que possibilite identificar o cliente, salvo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mediante autorização verbal do cliente, em qualquer meio de comunicação."
+    },
+    {
+     "letra": "B",
+     "texto": "quando o paciente já tiver recebido alta."
+    },
+    {
+     "letra": "C",
+     "texto": "se o endereço do paciente for omitido."
+    },
+    {
+     "letra": "D",
+     "texto": "quando houver interesse promocional da clínica."
+    },
+    {
+     "letra": "E",
+     "texto": "para divulgação em comunicações e eventos de cunho acadêmico-científico, com autorização formal prévia do cliente ou do responsável legal."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 15, V, proíbe divulgar nome, iniciais, endereço, fotografia (inclusive \"antes e depois\") ou qualquer referência que identifique o paciente, salvo em comunicações e eventos de cunho acadêmico-científico, com autorização formal prévia do paciente ou do responsável legal.",
+   "aula": {
+    "titulo": "Imagem e identificação do paciente",
+    "texto": "Em anúncio ou divulgação, o fisioterapeuta **não pode expor** nome, iniciais, endereço, **fotografia**, inclusive as de **\"antes e depois\"**, nem outra referência que **identifique o paciente**. A **exceção** é a divulgação **acadêmico-científica**, com **autorização formal prévia** do paciente ou responsável. O art. 10, V, também proíbe divulgar **declarações e cartas de agradecimento** para autopromoção.",
+    "exemplos": [
+     "Apresentar caso em congresso com autorização formal: permitido.",
+     "Postar \"antes e depois\" em perfil comercial: proibido."
+    ],
+    "macete": "Identificação só em evento acadêmico-científico e com autorização formal.",
+    "atencao": "Autorização verbal ou alta do paciente não liberam a divulgação."
+   },
+   "dica": "A exceção tem finalidade científica e exige forma.",
+   "dicaBolso": "Paciente identificável só em meio acadêmico e com autorização formal.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFFITO nº 424/2013 (Código de Ética e Deontologia da Fisioterapia), art. 15, V.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Nos termos do Código de Ética e Deontologia da Fisioterapia, é proibido ao fisioterapeuta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "manter segredo sobre fato sigiloso de que tenha conhecimento em razão da atividade profissional."
+    },
+    {
+     "letra": "B",
+     "texto": "dar consulta ou prescrever tratamento fisioterapêutico de forma não presencial, salvo em casos regulamentados pelo Conselho Federal."
+    },
+    {
+     "letra": "C",
+     "texto": "cumprir os parâmetros assistenciais definidos pelo Conselho Federal."
+    },
+    {
+     "letra": "D",
+     "texto": "colocar seus serviços à disposição da comunidade em caso de catástrofe ou epidemia."
+    },
+    {
+     "letra": "E",
+     "texto": "oferecer seus serviços de forma compatível com a dignidade da profissão e a leal concorrência."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 15, II, proíbe dar consulta ou prescrever tratamento de forma não presencial, salvo nos casos regulamentados pelo Conselho Federal. O inciso IV do mesmo artigo proíbe prescrever sem realizar consulta, exceto em caso de indubitável urgência. As demais alternativas são deveres do art. 9º.",
+   "aula": {
+    "titulo": "Consulta e prescrição",
+    "texto": "O fisioterapeuta não pode **dar consulta ou prescrever** de forma **não presencial**, salvo em casos **regulamentados pelo COFFITO** (art. 15, II), nem **prescrever tratamento sem consulta**, exceto em **indubitável urgência** (art. 15, IV). Também não pode **prometer terapia infalível, secreta ou de eficácia não comprovada** (art. 15, III).",
+    "exemplos": [
+     "Prescrever exercícios sem consulta prévia: proibido."
+    ],
+    "macete": "Consulta e prescrição: presenciais, salvo regulamentação do Conselho Federal.",
+    "atencao": "Sigilo, parâmetros assistenciais e serviço à comunidade são deveres (art. 9º)."
+   },
+   "dica": "Quatro alternativas descrevem deveres ou condutas permitidas; uma descreve uma proibição ligada à consulta.",
+   "dicaBolso": "Fisioterapia sem consulta presencial só nos casos regulamentados.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFFITO nº 424/2013 (Código de Ética e Deontologia da Fisioterapia), art. 15, II e IV.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética e Deontologia da Fisioterapia, é proibido ao fisioterapeuta negar a assistência ao ser humano ou à coletividade em caso de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "indubitável urgência."
+    },
+    {
+     "letra": "B",
+     "texto": "tratamento de longa duração."
+    },
+    {
+     "letra": "C",
+     "texto": "pedido de segunda opinião."
+    },
+    {
+     "letra": "D",
+     "texto": "mudança de endereço do paciente."
+    },
+    {
+     "letra": "E",
+     "texto": "solicitação de atendimento domiciliar."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 10, I, proíbe negar assistência ao ser humano ou à coletividade em caso de indubitável urgência. O art. 14, II, também determina que a prioridade no atendimento obedeça a razões de urgência, sem discriminação.",
+   "aula": {
+    "titulo": "Assistência em urgência",
+    "texto": "O fisioterapeuta **não pode negar assistência** em caso de **indubitável urgência** (art. 10, I). O art. 14, II, manda **priorizar o atendimento por razões de urgência**, **sem discriminação** de raça, etnia, credo, gênero, condição socioeconômica ou qualquer outro preconceito.",
+    "exemplos": [
+     "Paciente com quadro agudo que precisa de intervenção imediata: o profissional deve atender."
+    ],
+    "macete": "Urgência indubitável: assistência não se nega.",
+    "atencao": "Duração do tratamento e pedidos comuns não aparecem no art. 10, I."
+   },
+   "dica": "A palavra-chave diz respeito à gravidade que não pode esperar.",
+   "dicaBolso": "Urgência indubitável: o fisioterapeuta atende.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFFITO nº 424/2013 (Código de Ética e Deontologia da Fisioterapia), art. 10, I.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo o Código de Ética e Deontologia da Fisioterapia, constitui dever fundamental do fisioterapeuta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "divulgar, para fins de autopromoção, carta de agradecimento emitida por paciente."
+    },
+    {
+     "letra": "B",
+     "texto": "autorizar o uso de seu nome por sociedade, mesmo que isso implique mercantilização da saúde."
+    },
+    {
+     "letra": "C",
+     "texto": "permitir que seu nome conste do quadro de pessoal de uma instituição na qual não exerça suas atividades."
+    },
+    {
+     "letra": "D",
+     "texto": "manter segredo sobre fato sigiloso de que tenha conhecimento em razão de sua atividade e exigir o mesmo comportamento do pessoal sob sua direção, salvo situações previstas em lei."
+    },
+    {
+     "letra": "E",
+     "texto": "atender paciente que saiba estar em tratamento com colega, sem qualquer ressalva."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 9º, IV, impõe ao fisioterapeuta manter segredo sobre fato sigiloso de que tenha conhecimento por sua atividade e exigir o mesmo do pessoal sob sua direção, salvo situações previstas em lei. As demais alternativas descrevem condutas proibidas (arts. 10, IV e V, 25, VI e XI).",
+   "aula": {
+    "titulo": "Deveres fundamentais do fisioterapeuta",
+    "texto": "O art. 9º lista **deveres**: **assumir responsabilidade técnica em urgência**, agir com **zelo, probidade e decoro**, **aprimorar** seus conhecimentos, **manter segredo** sobre fatos sigilosos e **exigir o mesmo da equipe sob sua direção**, **disponibilizar serviços em catástrofe ou epidemia**, **divulgar seus serviços com dignidade e leal concorrência**, **cumprir os Parâmetros Assistenciais** e **cumprir e fazer cumprir o Código**.",
+    "exemplos": [
+     "Orientar a equipe de apoio sobre sigilo dos prontuários."
+    ],
+    "macete": "Segredo profissional: do fisioterapeuta e de quem trabalha sob sua direção.",
+    "atencao": "As outras alternativas são proibições do Código."
+   },
+   "dica": "Procure o item que descreve uma obrigação positiva do fisioterapeuta, e não uma proibição.",
+   "dicaBolso": "Segredo profissional vale para o fisioterapeuta e para sua equipe.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFFITO nº 424/2013 (Código de Ética e Deontologia da Fisioterapia), art. 9º, IV.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Conforme o Código de Ética e Deontologia da Fisioterapia, é proibido ao fisioterapeuta atender a cliente/paciente/usuário que saiba estar em tratamento com colega, ressalvada a hipótese de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mudança de plano de saúde pelo paciente."
+    },
+    {
+     "letra": "B",
+     "texto": "oferta de preço inferior ao praticado pelo colega."
+    },
+    {
+     "letra": "C",
+     "texto": "pedido do colega, indubitável urgência ou quando procurado espontaneamente pelo cliente."
+    },
+    {
+     "letra": "D",
+     "texto": "indicação de familiar do paciente."
+    },
+    {
+     "letra": "E",
+     "texto": "convite da direção da clínica onde trabalha."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 25, XI, proíbe atender cliente que saiba estar em tratamento com colega, ressalvadas as hipóteses de pedido do colega, indubitável urgência e procura espontânea do cliente. Os incisos IX e X do mesmo artigo vedam desviar cliente de forma antiética.",
+   "aula": {
+    "titulo": "Relação com colegas e clientes",
+    "texto": "O fisioterapeuta **não atende paciente que sabe estar em tratamento com colega**, salvo **a pedido do colega**, em **indubitável urgência** ou quando **procurado espontaneamente** (art. 25, XI). Também é proibido **desviar antieticamente** cliente de colega ou de serviço (IX e X), **angariar clientes por meio incompatível com a dignidade** (VIII) e **pleitear cargo ocupado por colega** (II).",
+    "exemplos": [
+     "Paciente procura espontaneamente outro profissional: pode atender."
+    ],
+    "macete": "Três exceções: pedido do colega, urgência, procura espontânea.",
+    "atencao": "Preço menor, convite da clínica e indicação de familiar não são exceções."
+   },
+   "dica": "Há três exceções, todas ligadas ao respeito ao colega ou à necessidade.",
+   "dicaBolso": "Paciente de colega: só com pedido, urgência ou procura espontânea.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFFITO nº 424/2013 (Código de Ética e Deontologia da Fisioterapia), art. 25, XI.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código de Ética e Deontologia da Fisioterapia, a responsabilidade do fisioterapeuta por erro cometido em sua atuação profissional, quando o erro ocorre na coletividade de uma instituição ou de uma equipe:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é diminuída quando o erro ocorrer em equipe multiprofissional."
+    },
+    {
+     "letra": "B",
+     "texto": "não é diminuída e será apurada na medida de sua culpabilidade."
+    },
+    {
+     "letra": "C",
+     "texto": "é transferida integralmente à instituição."
+    },
+    {
+     "letra": "D",
+     "texto": "é apurada de forma solidária e igual entre todos os membros da equipe."
+    },
+    {
+     "letra": "E",
+     "texto": "é afastada quando o erro decorrer de ordem da chefia imediata."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 18 afirma que a responsabilidade do fisioterapeuta por erro em sua atuação profissional não é diminuída mesmo quando o erro é cometido na coletividade de uma instituição ou de uma equipe, e será apurada na medida de sua culpabilidade.",
+   "aula": {
+    "titulo": "Responsabilidade no trabalho em equipe",
+    "texto": "O trabalho em equipe **não reduz a responsabilidade pessoal** do fisioterapeuta. O erro é apurado **na medida de sua culpabilidade** (art. 18). O art. 6º manda **proteger o paciente e a instituição de danos por imperícia, negligência ou imprudência** de qualquer membro da equipe, **advertindo o profissional faltoso**, e o art. 19 manda **representar ao Conselho** contra quem infringir postulado ético.",
+    "exemplos": [
+     "Erro em atendimento coletivo: cada profissional responde por sua culpa."
+    ],
+    "macete": "Equipe não dilui a responsabilidade: apura-se a culpa de cada um.",
+    "atencao": "Ordem de chefia ou existência de equipe não afastam a responsabilidade do profissional."
+   },
+   "dica": "A apuração depende da culpa individual.",
+   "dicaBolso": "Erro em equipe: cada um responde na medida de sua culpa.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFFITO nº 424/2013 (Código de Ética e Deontologia da Fisioterapia), art. 18.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética e Deontologia da Fisioterapia, o fisioterapeuta deve zelar para que o prontuário do cliente/paciente/usuário permaneça fora do alcance de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "familiares do paciente, em qualquer hipótese."
+    },
+    {
+     "letra": "B",
+     "texto": "outros fisioterapeutas da mesma instituição."
+    },
+    {
+     "letra": "C",
+     "texto": "estagiários sob sua supervisão direta."
+    },
+    {
+     "letra": "D",
+     "texto": "profissionais da equipe de saúde que atendem o mesmo paciente."
+    },
+    {
+     "letra": "E",
+     "texto": "estranhos à equipe de saúde da instituição, salvo recomendação expressa da direção, com amparo legal."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 13 manda zelar para que o prontuário permaneça fora do alcance de estranhos à equipe de saúde da instituição, salvo quando outra conduta seja expressamente recomendada pela direção da instituição e tenha amparo legal.",
+   "aula": {
+    "titulo": "Guarda do prontuário",
+    "texto": "O prontuário fica **fora do alcance de estranhos à equipe de saúde da instituição**, salvo **recomendação expressa da direção** com **amparo legal** (art. 13). O art. 9º, IV, impõe o **segredo** sobre fatos sigilosos, e o art. 32 trata do **sigilo profissional** de modo geral, proibindo **revelar fato sigiloso sem justa causa**.",
+    "exemplos": [
+     "Deixar prontuário sobre a bancada de recepção: viola o art. 13."
+    ],
+    "macete": "Prontuário só circula na equipe de saúde.",
+    "atencao": "A regra não exclui outros fisioterapeutas e profissionais que fazem parte da equipe."
+   },
+   "dica": "A palavra \"estranhos\" define quem não pode ter acesso.",
+   "dicaBolso": "Prontuário: só equipe de saúde da instituição, salvo amparo legal.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFFITO nº 424/2013 (Código de Ética e Deontologia da Fisioterapia), art. 13.",
+   "dificuldade": 2
+  }
+ ]
+}

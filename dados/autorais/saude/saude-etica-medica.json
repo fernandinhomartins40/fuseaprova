@@ -1,0 +1,631 @@
+{
+ "assunto": "saude-etica-medica",
+ "nome": "Código de Ética Médica",
+ "cargos": [
+  "113",
+  "114",
+  "115",
+  "116",
+  "117"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "De acordo com o Código de Ética Médica, é vedado ao médico:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Recusar-se a realizar ato médico que, embora permitido por lei, seja contrário aos ditames de sua consciência."
+    },
+    {
+     "letra": "B",
+     "texto": "Apontar falhas em normas e práticas internas da instituição em que trabalha quando as julgar indignas da profissão."
+    },
+    {
+     "letra": "C",
+     "texto": "Causar dano ao paciente, por ação ou omissão, caracterizável como imperícia, imprudência ou negligência."
+    },
+    {
+     "letra": "D",
+     "texto": "Estabelecer seus honorários de forma justa e digna, observadas as normas éticas da profissão."
+    },
+    {
+     "letra": "E",
+     "texto": "Decidir o tempo dedicado a cada paciente, conforme sua experiência e capacidade profissional."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 1º do capítulo sobre responsabilidade profissional veda causar dano ao paciente, por ação ou omissão, caracterizável como imperícia, imprudência ou negligência. As demais alternativas descrevem direitos do médico previstos no capítulo II do Código.",
+   "aula": {
+    "titulo": "Dano ao paciente: imperícia, imprudência e negligência",
+    "texto": "A primeira vedação do Código é **causar dano ao paciente**, por **ação ou omissão**. O dano precisa ser caracterizável como **imperícia** (falta de técnica), **imprudência** (agir sem cautela) ou **negligência** (deixar de agir). A responsabilidade médica é sempre **pessoal** e **não pode ser presumida**.",
+    "exemplos": [
+     "Operar sem a técnica adequada: imperícia.",
+     "Fazer um procedimento arriscado sem necessidade: imprudência.",
+     "Deixar de pedir exame indispensável: negligência."
+    ],
+    "macete": "Imperícia = falta de técnica; imprudência = excesso; negligência = omissão.",
+    "atencao": "O parágrafo único afirma que a responsabilidade médica é pessoal e nunca presumida."
+   },
+   "dica": "Pense nas três formas de culpa: técnica, excesso e omissão.",
+   "dicaBolso": "Imperícia, imprudência, negligência: o médico responde por ação ou omissão.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFM nº 2.217/2018 (Código de Ética Médica), art. 1º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo o Código de Ética Médica, é vedado ao médico deixar de obter o consentimento do paciente ou de seu representante legal, após esclarecê-lo sobre o procedimento a ser realizado, salvo em caso de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "risco iminente de morte."
+    },
+    {
+     "letra": "B",
+     "texto": "indicação feita por colega de maior experiência."
+    },
+    {
+     "letra": "C",
+     "texto": "pedido verbal de familiar do paciente."
+    },
+    {
+     "letra": "D",
+     "texto": "procedimento de baixa complexidade técnica."
+    },
+    {
+     "letra": "E",
+     "texto": "determinação da chefia da instituição."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 22 do Código veda ao médico realizar o procedimento sem obter o consentimento do paciente ou de seu representante legal, depois de esclarecê-lo. A única exceção expressa é o risco iminente de morte.",
+   "aula": {
+    "titulo": "Consentimento esclarecido",
+    "texto": "Antes de realizar um procedimento, o médico deve **esclarecer** o paciente e **obter seu consentimento** (ou o de seu representante legal). O Código só dispensa essa etapa em **risco iminente de morte**. Esse mesmo raciocínio aparece no art. 31, sobre a livre decisão do paciente quanto a práticas diagnósticas e terapêuticas.",
+    "exemplos": [
+     "Cirurgia eletiva: exige consentimento prévio.",
+     "Parada cardiorrespiratória em paciente inconsciente: risco iminente de morte."
+    ],
+    "macete": "Sem esclarecer e sem consentimento, só a morte iminente justifica agir.",
+    "atencao": "Familiar, chefe ou colega não substituem o consentimento do paciente ou de seu representante legal."
+   },
+   "dica": "A exceção tem a ver com a urgência extrema, não com a rotina do serviço.",
+   "dicaBolso": "Esclareceu, o paciente consentiu; só o risco de morte iminente dispensa.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFM nº 2.217/2018 (Código de Ética Médica), art. 22.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética Médica, é vedado ao médico deixar de informar ao paciente o diagnóstico, o prognóstico, os riscos e os objetivos do tratamento, salvo quando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o paciente ainda não tiver iniciado o tratamento indicado."
+    },
+    {
+     "letra": "B",
+     "texto": "o tratamento for realizado em hospital da rede pública."
+    },
+    {
+     "letra": "C",
+     "texto": "os familiares solicitarem que o diagnóstico seja omitido."
+    },
+    {
+     "letra": "D",
+     "texto": "o prognóstico for considerado desfavorável pela equipe."
+    },
+    {
+     "letra": "E",
+     "texto": "a comunicação direta possa lhe provocar dano, devendo, nesse caso, fazê-la a seu representante legal."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 34 obriga o médico a informar diagnóstico, prognóstico, riscos e objetivos do tratamento. A exceção é a comunicação direta que possa causar dano ao paciente, caso em que a informação é dada ao representante legal.",
+   "aula": {
+    "titulo": "Dever de informar o paciente",
+    "texto": "O paciente tem direito de saber **diagnóstico**, **prognóstico**, **riscos** e **objetivos** do tratamento. A exceção do art. 34 é **a comunicação direta que lhe possa provocar dano**; nessa hipótese, o médico informa o **representante legal**, e não simplesmente omite.",
+    "exemplos": [
+     "Notícia grave a paciente em crise grave: informar o representante legal.",
+     "Explicar riscos de uma cirurgia antes de operar."
+    ],
+    "macete": "Exceção = dano pela comunicação direta, e a informação vai ao representante.",
+    "atencao": "Prognóstico ruim ou pedido da família, por si sós, não autorizam esconder a informação."
+   },
+   "dica": "A exceção protege o paciente de um dano, não o médico de um incômodo.",
+   "dicaBolso": "Informar sempre; só o dano pela notícia desvia a informação ao representante.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFM nº 2.217/2018 (Código de Ética Médica), art. 34.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Sobre o abandono de paciente, assinale a alternativa CORRETA, de acordo com o Código de Ética Médica.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O médico pode abandonar o paciente com doença crônica ou incurável, desde que entregue os cuidados paliativos à família."
+    },
+    {
+     "letra": "B",
+     "texto": "O médico pode renunciar ao atendimento se fatos prejudicarem o bom relacionamento ou o desempenho profissional, comunicando previamente o paciente ou o representante legal e assegurando a continuidade dos cuidados."
+    },
+    {
+     "letra": "C",
+     "texto": "A renúncia ao atendimento dispensa a comunicação prévia ao paciente quando houver conflito com os familiares."
+    },
+    {
+     "letra": "D",
+     "texto": "Ao renunciar, o médico fica dispensado de repassar informações ao médico que o suceder no caso."
+    },
+    {
+     "letra": "E",
+     "texto": "A renúncia ao atendimento só é válida com autorização prévia do Conselho Regional de Medicina."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 36 veda abandonar paciente. O § 1º garante o direito de renunciar ao atendimento, com comunicação prévia, garantia de continuidade dos cuidados e informações ao sucessor. O § 2º impede o abandono por doença crônica ou incurável.",
+   "aula": {
+    "titulo": "Abandono de paciente e direito de renunciar",
+    "texto": "**Abandonar paciente** é vedado. Mas o médico pode **renunciar** ao atendimento quando fatos, a seu critério, prejudiquem a relação ou o desempenho. Para isso deve **comunicar previamente** o paciente ou o representante, **assegurar a continuidade** dos cuidados e **informar o médico sucessor**. Doença **crônica ou incurável** não é motivo para abandonar; os cuidados paliativos continuam.",
+    "exemplos": [
+     "Renunciar ao caso após comunicar a família e indicar outro colega.",
+     "Deixar de atender paciente com câncer terminal por ele não ter cura: vedado."
+    ],
+    "macete": "Renunciar sim, abandonar não: avise, garanta continuidade e informe o sucessor.",
+    "atencao": "Não depende de autorização do CRM; depende de comunicação e continuidade dos cuidados."
+   },
+   "dica": "Três cuidados na renúncia: avisar, garantir continuidade e informar o sucessor.",
+   "dicaBolso": "Renunciar é direito; abandonar é infração.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFM nº 2.217/2018 (Código de Ética Médica), art. 36, §§ 1º e 2º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código de Ética Médica, é vedado ao médico:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Internar e assistir seus pacientes em hospitais públicos e privados, ainda que não faça parte do corpo clínico."
+    },
+    {
+     "letra": "B",
+     "texto": "Requerer desagravo público ao Conselho Regional de Medicina quando atingido no exercício da profissão."
+    },
+    {
+     "letra": "C",
+     "texto": "Indicar o procedimento adequado ao paciente, observadas as práticas cientificamente reconhecidas."
+    },
+    {
+     "letra": "D",
+     "texto": "Consultar, diagnosticar ou prescrever por qualquer meio de comunicação de massa."
+    },
+    {
+     "letra": "E",
+     "texto": "Suspender suas atividades, em condições inadequadas de trabalho, comunicando de imediato ao Conselho Regional."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 37 veda prescrever sem exame direto do paciente e também consultar, diagnosticar ou prescrever por qualquer meio de comunicação de massa. As outras alternativas são direitos do médico previstos no capítulo II.",
+   "aula": {
+    "titulo": "Consulta e prescrição sem exame direto",
+    "texto": "O art. 37 proíbe **prescrever sem exame direto**, salvo urgência ou emergência com impossibilidade comprovada, e proíbe **consultar, diagnosticar ou prescrever por meio de comunicação de massa**. O atendimento a distância segue **regulamentação do CFM**, e o uso de mídias sociais deve respeitar as normas do Conselho.",
+    "exemplos": [
+     "Dar diagnóstico a ouvinte em programa de rádio: vedado.",
+     "Responder dúvidas gerais de saúde em entrevista: permitido, sem diagnosticar caso individual."
+    ],
+    "macete": "Comunicação de massa não é consultório: não se diagnostica nem se prescreve por ela.",
+    "atencao": "Atendimento a distância depende de regulamentação do CFM, conforme o § 1º."
+   },
+   "dica": "Pense em rádio, televisão e redes: o que o médico não pode fazer por esses meios?",
+   "dicaBolso": "Diagnóstico e receita não passam por meio de comunicação de massa.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFM nº 2.217/2018 (Código de Ética Médica), art. 37.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética Médica, é vedado ao médico revelar fato de que tenha conhecimento em virtude do exercício de sua profissão, salvo por motivo justo, dever legal ou consentimento, por escrito, do paciente. Essa proibição permanece:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas enquanto o paciente estiver vivo."
+    },
+    {
+     "letra": "B",
+     "texto": "mesmo que o fato seja de conhecimento público ou o paciente tenha falecido."
+    },
+    {
+     "letra": "C",
+     "texto": "somente se o fato não for de conhecimento público."
+    },
+    {
+     "letra": "D",
+     "texto": "exceto quando o médico for chamado a depor como testemunha."
+    },
+    {
+     "letra": "E",
+     "texto": "exceto na investigação de suspeita de crime, mesmo que exponha o paciente a processo penal."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 73, parágrafo único, mantém a proibição mesmo que o fato seja de conhecimento público ou o paciente tenha falecido, quando o médico depuser como testemunha e na investigação de suspeita de crime que possa expor o paciente.",
+   "aula": {
+    "titulo": "Sigilo médico",
+    "texto": "O **sigilo** abrange tudo o que o médico sabe pelo exercício da profissão. Só cede por **motivo justo**, **dever legal** ou **consentimento escrito** do paciente. O parágrafo único afirma que a vedação permanece mesmo se o fato for **público**, se o paciente **morrer**, quando o médico for **testemunha** (ele comparece e declara seu impedimento) e na **investigação de crime** que exponha o paciente.",
+    "exemplos": [
+     "Paciente falecido: o sigilo continua.",
+     "Médico intimado como testemunha: comparece e declara o impedimento."
+    ],
+    "macete": "O sigilo atravessa a morte e a notoriedade.",
+    "atencao": "O depoimento como testemunha não quebra o sigilo: o médico declara seu impedimento."
+   },
+   "dica": "O parágrafo único lista situações em que o sigilo continua valendo.",
+   "dicaBolso": "Sigilo vale mesmo se o fato é público ou se o paciente morreu.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFM nº 2.217/2018 (Código de Ética Médica), art. 73 e parágrafo único.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código de Ética Médica, é vedado ao médico fazer referência a casos clínicos identificáveis, exibir pacientes ou imagens que os tornem reconhecíveis em anúncios profissionais ou na divulgação de assuntos médicos em meios de comunicação em geral:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "salvo com autorização do próprio paciente."
+    },
+    {
+     "letra": "B",
+     "texto": "salvo com autorização por escrito do representante legal."
+    },
+    {
+     "letra": "C",
+     "texto": "salvo quando houver intuito educativo para o público leigo."
+    },
+    {
+     "letra": "D",
+     "texto": "salvo quando o paciente já tiver recebido alta."
+    },
+    {
+     "letra": "E",
+     "texto": "mesmo com autorização do paciente."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 75 veda a exibição de casos identificáveis e de pacientes ou imagens reconhecíveis em anúncios e na divulgação em meios de comunicação, e acrescenta que a vedação vale mesmo com autorização do paciente.",
+   "aula": {
+    "titulo": "Exposição de pacientes na mídia",
+    "texto": "O art. 75 protege a **identidade** do paciente. O médico não pode **referir casos clínicos identificáveis** nem **exibir pacientes ou imagens reconhecíveis** em anúncios ou na divulgação de assuntos médicos, e a regra vale **mesmo com a autorização** do paciente.",
+    "exemplos": [
+     "Postar o \"antes e depois\" com o rosto do paciente: vedado.",
+     "Mostrar caso sem qualquer elemento que identifique o paciente: não incide a vedação."
+    ],
+    "macete": "Identificável é vedado, até com autorização.",
+    "atencao": "A autorização do paciente não afasta a vedação do art. 75."
+   },
+   "dica": "Repare no trecho final: ele elimina a ideia de que a autorização resolve.",
+   "dicaBolso": "Paciente reconhecível na divulgação: vedado, mesmo autorizado.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFM nº 2.217/2018 (Código de Ética Médica), art. 75.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética Médica, o prontuário deve conter os dados clínicos necessários para a boa condução do caso, sendo preenchido, em cada avaliação, em ordem cronológica com:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "data, assinatura e número de CPF do médico responsável pelo atendimento."
+    },
+    {
+     "letra": "B",
+     "texto": "hora, assinatura e número de matrícula do médico na instituição."
+    },
+    {
+     "letra": "C",
+     "texto": "data, rubrica e carimbo da direção clínica do serviço de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "data, hora, assinatura e número de registro do médico no Conselho Regional de Medicina."
+    },
+    {
+     "letra": "E",
+     "texto": "data, hora e visto do paciente ou de seu representante legal."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 87, § 1º, exige prontuário legível, preenchido em cada avaliação, em ordem cronológica, com data, hora, assinatura e número de registro do médico no CRM.",
+   "aula": {
+    "titulo": "Prontuário médico",
+    "texto": "O médico deve elaborar **prontuário legível** para cada paciente (art. 87). Em cada avaliação, o registro segue **ordem cronológica** e traz **data, hora, assinatura e número do CRM**. O prontuário fica sob guarda do médico ou da instituição, e o **sumário de alta** é entregue ao paciente.",
+    "exemplos": [
+     "Evolução diária anotada com data, hora, assinatura e CRM.",
+     "Prontuário ilegível: infração do art. 87."
+    ],
+    "macete": "Data, hora, assinatura e CRM: os quatro itens do registro.",
+    "atencao": "O registro profissional exigido é o do CRM, e não o CPF nem a matrícula."
+   },
+   "dica": "Quatro itens: dois de tempo e dois de identificação do médico.",
+   "dicaBolso": "Prontuário: data, hora, assinatura e CRM.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFM nº 2.217/2018 (Código de Ética Médica), art. 87, § 1º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Conforme o Código de Ética Médica, é vedado ao médico negar ao paciente, ou a seu representante legal, acesso ao prontuário, deixar de lhe fornecer cópia quando solicitada e deixar de dar as explicações necessárias à sua compreensão, salvo quando ocasionarem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "riscos ao próprio paciente ou a terceiros."
+    },
+    {
+     "letra": "B",
+     "texto": "custos adicionais para a instituição de saúde."
+    },
+    {
+     "letra": "C",
+     "texto": "atraso no atendimento de outros pacientes."
+    },
+    {
+     "letra": "D",
+     "texto": "constrangimento ao médico assistente do caso."
+    },
+    {
+     "letra": "E",
+     "texto": "questionamento sobre o diagnóstico registrado."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 88 garante ao paciente o acesso ao prontuário, a cópia e as explicações para compreendê-lo. A única ressalva é quando isso puder causar riscos ao próprio paciente ou a terceiros.",
+   "aula": {
+    "titulo": "Acesso do paciente ao prontuário",
+    "texto": "O prontuário pertence ao cuidado do paciente, que tem direito de **acessá-lo**, receber **cópia** e obter **explicações** para entender o que está escrito. O médico só pode negar quando houver **risco ao próprio paciente ou a terceiros** (art. 88).",
+    "exemplos": [
+     "Paciente pede cópia do prontuário: o médico fornece e explica.",
+     "Risco de dano a terceiros: ressalva do art. 88."
+    ],
+    "macete": "Acesso, cópia e explicação: tudo devido, salvo risco.",
+    "atencao": "Custo, atraso ou incômodo do médico não são exceções previstas."
+   },
+   "dica": "A ressalva fala de riscos, e não de conveniência.",
+   "dicaBolso": "Prontuário: acesso, cópia e explicação, salvo risco.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFM nº 2.217/2018 (Código de Ética Médica), art. 88.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com as regras do Código de Ética Médica sobre remuneração e encaminhamento, é vedado ao médico:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Estabelecer seus honorários de forma justa e digna, conforme a complexidade do atendimento."
+    },
+    {
+     "letra": "B",
+     "texto": "Recusar-se a exercer a profissão em instituição onde as condições de trabalho não sejam dignas."
+    },
+    {
+     "letra": "C",
+     "texto": "Oferecer ou aceitar remuneração ou vantagens por paciente encaminhado ou recebido, bem como por atendimentos não prestados."
+    },
+    {
+     "letra": "D",
+     "texto": "Exercer a medicina sem ser discriminado por questões de religião, etnia, cor ou condição social."
+    },
+    {
+     "letra": "E",
+     "texto": "Requerer desagravo público ao Conselho Regional quando for atingido no exercício profissional."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 59 veda oferecer ou aceitar remuneração ou vantagens por paciente encaminhado ou recebido e por atendimentos não prestados. As demais alternativas são direitos do médico previstos no capítulo II.",
+   "aula": {
+    "titulo": "Remuneração: o que é vedado",
+    "texto": "O capítulo sobre remuneração veda o **exercício mercantilista** da medicina (art. 58) e **oferecer ou aceitar vantagens por paciente encaminhado ou recebido**, além de remuneração por **atendimentos não prestados** (art. 59). Já fixar honorários de forma **justa e digna** é **direito** do médico.",
+    "exemplos": [
+     "Pagar comissão a quem encaminha pacientes: vedado.",
+     "Cobrar por consulta que não ocorreu: vedado."
+    ],
+    "macete": "Comissão por paciente e cobrança de ato não feito: dois vedados.",
+    "atencao": "Honorário justo é direito; comissão por encaminhamento é infração."
+   },
+   "dica": "Quando alguém lucra só por enviar ou receber o paciente, o Código reprova.",
+   "dicaBolso": "Sem comissão por paciente nem cobrança de ato não prestado.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFM nº 2.217/2018 (Código de Ética Médica), arts. 58 e 59.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Quanto à terminalidade da vida, o Código de Ética Médica estabelece que é vedado ao médico abreviar a vida do paciente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "salvo a pedido do paciente, se maior de idade e capaz."
+    },
+    {
+     "letra": "B",
+     "texto": "salvo se o representante legal autorizar por escrito."
+    },
+    {
+     "letra": "C",
+     "texto": "salvo em doença incurável e terminal, com anuência da família."
+    },
+    {
+     "letra": "D",
+     "texto": "ainda que a pedido deste ou de seu representante legal."
+    },
+    {
+     "letra": "E",
+     "texto": "salvo quando houver parecer favorável da comissão de ética."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 41 veda abreviar a vida do paciente, ainda que a pedido dele ou de seu representante legal. O parágrafo único manda oferecer todos os cuidados paliativos, sem ações diagnósticas ou terapêuticas inúteis ou obstinadas.",
+   "aula": {
+    "titulo": "Fim de vida e cuidados paliativos",
+    "texto": "O médico **não pode abreviar a vida**, nem a pedido do paciente ou de seu representante (art. 41). Em doença **incurável e terminal**, deve oferecer **todos os cuidados paliativos** e evitar ações **inúteis ou obstinadas**, respeitando a vontade expressa do paciente.",
+    "exemplos": [
+     "Suspender exames fúteis e manter o conforto do paciente: conduta correta.",
+     "Aplicar medicação para provocar a morte: vedado."
+    ],
+    "macete": "Abreviar a vida: nunca. Paliar e evitar a obstinação: sempre.",
+    "atencao": "Pedido do paciente ou da família não autoriza abreviar a vida."
+   },
+   "dica": "A palavra \"ainda\" no trecho final já fecha a porta a qualquer pedido.",
+   "dicaBolso": "Paliar sim, abreviar não, mesmo a pedido.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFM nº 2.217/2018 (Código de Ética Médica), art. 41 e parágrafo único.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 12.842/2013 (Lei do Ato Médico), a direção administrativa de serviços de saúde:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é função privativa de médico em qualquer serviço de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "não constitui função privativa de médico."
+    },
+    {
+     "letra": "C",
+     "texto": "é privativa de médico apenas em hospitais públicos."
+    },
+    {
+     "letra": "D",
+     "texto": "depende de autorização do Conselho Federal de Medicina."
+    },
+    {
+     "letra": "E",
+     "texto": "é privativa de médico quando o serviço tiver mais de uma especialidade."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O parágrafo único do art. 5º da Lei nº 12.842/2013 afirma que a direção administrativa de serviços de saúde não constitui função privativa de médico. São privativas, por exemplo, a perícia e auditoria médicas e o ensino de disciplinas especificamente médicas.",
+   "aula": {
+    "titulo": "Direção administrativa de serviços de saúde",
+    "texto": "O art. 5º lista atividades **privativas de médico**, como a **perícia e auditoria médicas**, o **ensino de disciplinas especificamente médicas** e a **coordenação dos cursos de graduação em medicina**, dos programas de residência médica e dos cursos de pós-graduação específicos para médicos. Mas o parágrafo único esclarece: a **direção administrativa** de serviços de saúde **não** é privativa de médico.",
+    "exemplos": [
+     "Gestor de hospital sem formação médica: pode dirigir administrativamente.",
+     "Perícia médica: privativa de médico."
+    ],
+    "macete": "Administrar o serviço de saúde não é privativo; perícia, auditoria médica e ensino médico são.",
+    "atencao": "Não confunda gestão administrativa com atos privativos, como a perícia e a auditoria médicas."
+   },
+   "dica": "Pense na diferença entre gerir um serviço e praticar ato próprio da medicina.",
+   "dicaBolso": "Direção administrativa não é privativa do médico.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 12.842/2013, art. 5º, parágrafo único.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o art. 4º da Lei nº 12.842/2013, é atividade privativa do médico:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a indicação e a execução da intervenção cirúrgica e a prescrição dos cuidados médicos pré e pós-operatórios."
+    },
+    {
+     "letra": "B",
+     "texto": "a direção administrativa de serviços de saúde."
+    },
+    {
+     "letra": "C",
+     "texto": "a aspiração nasofaríngea ou orotraqueal."
+    },
+    {
+     "letra": "D",
+     "texto": "a coleta de material biológico para análises clínicas."
+    },
+    {
+     "letra": "E",
+     "texto": "os curativos que não demandem tratamento cirúrgico."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 4º da Lei do Ato Médico inclui, entre as atividades privativas do médico, a indicação e a execução da intervenção cirúrgica e a prescrição dos cuidados médicos pré e pós-operatórios. Aspiração, coleta de material e curativos sem tratamento cirúrgico constam das exceções do § 5º.",
+   "aula": {
+    "titulo": "Ato médico e atividades privativas",
+    "texto": "A Lei nº 12.842/2013 lista, no art. 4º, atividades **privativas do médico**, como a **intervenção cirúrgica** e a prescrição dos cuidados **pré e pós-operatórios**. O § 5º ressalva atividades que **não** são privativas, como **aspiração nasofaríngea ou orotraqueal**, **curativos** sem tratamento cirúrgico e **coleta de material biológico**.",
+    "exemplos": [
+     "Cirurgia: indicação e execução pelo médico.",
+     "Coleta de sangue para exame: não é privativa do médico."
+    ],
+    "macete": "Cirurgia e cuidados pré e pós-operatórios: do médico. Aspirar, coletar e curativos simples: de outros profissionais também.",
+    "atencao": "A direção administrativa é tratada no art. 5º e não é privativa."
+   },
+   "dica": "Procure o procedimento que só o médico pode indicar e executar.",
+   "dicaBolso": "Cirurgia e seus cuidados pré e pós: privativos do médico.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 12.842/2013, art. 4º, caput e § 5º.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Segundo o Código de Ética Médica, em situação de urgência ou emergência, é vedado ao médico deixar de atender paciente que procure seus cuidados profissionais quando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o paciente não apresentar comprovante de plano de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "o paciente não for cliente habitual do médico."
+    },
+    {
+     "letra": "C",
+     "texto": "o horário do plantão já tiver sido encerrado."
+    },
+    {
+     "letra": "D",
+     "texto": "houver outro médico ou serviço médico em condições de atender o paciente."
+    },
+    {
+     "letra": "E",
+     "texto": "não houver outro médico ou serviço médico em condições de fazê-lo."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 33 veda deixar de atender paciente em urgência ou emergência quando não houver outro médico ou serviço em condições de fazê-lo. O princípio fundamental VII reforça essa exceção à autonomia do médico.",
+   "aula": {
+    "titulo": "Dever de atender urgência e emergência",
+    "texto": "O médico tem **autonomia** para escolher a quem atende, mas não nos casos de **urgência ou emergência** quando **não há outro médico ou serviço em condições** de atender (art. 33; princípio VII). Falta de plano de saúde ou fim de horário não afastam o dever.",
+    "exemplos": [
+     "Único médico da localidade diante de um acidente: deve atender.",
+     "Há serviço de pronto atendimento apto a atender: o dever de atender não recai sobre aquele médico."
+    ],
+    "macete": "Urgência + ausência de alternativa = dever de atender.",
+    "atencao": "A existência de outro serviço realmente apto a atender é o que altera a regra."
+   },
+   "dica": "A obrigação depende da ausência de alternativa para o paciente.",
+   "dicaBolso": "Urgência sem outro serviço apto: o médico atende.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFM nº 2.217/2018 (Código de Ética Médica), art. 33; princípio fundamental VII.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética Médica, é vedado ao médico divulgar, fora do meio científico, processo de tratamento ou descoberta cujo valor:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não tenha sido testado em animais de laboratório."
+    },
+    {
+     "letra": "B",
+     "texto": "seja contestado por qualquer outro médico."
+    },
+    {
+     "letra": "C",
+     "texto": "ainda não esteja expressamente reconhecido cientificamente por órgão competente."
+    },
+    {
+     "letra": "D",
+     "texto": "ainda não tenha sido publicado em língua estrangeira."
+    },
+    {
+     "letra": "E",
+     "texto": "não tenha produzido resultado comercial comprovado."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 113 veda divulgar, fora do meio científico, processo de tratamento ou descoberta cujo valor ainda não esteja expressamente reconhecido cientificamente por órgão competente. O art. 112 veda a divulgação sensacionalista, promocional ou inverídica.",
+   "aula": {
+    "titulo": "Divulgação de assuntos médicos",
+    "texto": "O Código veda **divulgar informação médica de forma sensacionalista, promocional ou inverídica** (art. 112) e **divulgar, fora do meio científico, tratamento ou descoberta ainda não reconhecidos** por órgão competente (art. 113). Também é vedado anunciar **títulos que não possa comprovar** (art. 114).",
+    "exemplos": [
+     "Prometer \"cura\" de método experimental em rede social: vedado.",
+     "Apresentar pesquisa em congresso científico: permitido."
+    ],
+    "macete": "Fora do meio científico, só se divulga o que já foi reconhecido.",
+    "atencao": "A exigência é de reconhecimento científico por órgão competente, e não de sucesso comercial."
+   },
+   "dica": "O critério é o reconhecimento científico, e não a popularidade.",
+   "dicaBolso": "Tratamento não reconhecido não se divulga fora do meio científico.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFM nº 2.217/2018 (Código de Ética Médica), arts. 112 e 113.",
+   "dificuldade": 2
+  }
+ ]
+}

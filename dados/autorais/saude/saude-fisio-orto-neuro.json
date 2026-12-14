@@ -1,0 +1,1036 @@
+{
+ "assunto": "saude-fisio-orto-neuro",
+ "nome": "Fisioterapia em ortopedia e neurologia",
+ "cargos": [
+  "109"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "A Escala de Ashworth modificada é utilizada na prática fisioterapêutica para graduar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a força muscular, pela carga máxima suportada em uma repetição completa do movimento."
+    },
+    {
+     "letra": "B",
+     "texto": "a independência nas atividades de vida diária, pela pontuação total."
+    },
+    {
+     "letra": "C",
+     "texto": "o equilíbrio estático, pelo tempo de apoio unipodal sustentado."
+    },
+    {
+     "letra": "D",
+     "texto": "a amplitude articular, pelo ângulo medido com o goniômetro."
+    },
+    {
+     "letra": "E",
+     "texto": "a espasticidade, pela resistência encontrada durante o movimento passivo."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A Ashworth modificada gradua o tônus muscular aumentado (espasticidade) pela resistência ao movimento passivo do segmento, em escala de 0 a 4, com o grau intermediário 1+. Força, independência, equilíbrio e amplitude têm outros instrumentos.",
+   "aula": {
+    "titulo": "Escala de Ashworth modificada",
+    "texto": "A **Ashworth modificada** avalia a **espasticidade**: o examinador move passivamente o segmento e classifica a **resistência** em **0, 1, 1+, 2, 3 e 4**. Zero é ausência de aumento do tônus, e 4 indica parte **rígida** em flexão ou extensão. É muito usada após AVC, lesão medular e paralisia cerebral.",
+    "exemplos": [
+     "Mover passivamente o cotovelo do paciente e graduar a resistência.",
+     "Reavaliar a espasticidade após a aplicação de toxina botulínica."
+    ],
+    "macete": "Ashworth: resistência ao passivo = espasticidade.",
+    "atencao": "Ashworth não mede força nem equilíbrio."
+   },
+   "dica": "Pense em quem oferece resistência quando você mobiliza o membro.",
+   "dicaBolso": "Ashworth gradua espasticidade (0 a 4).",
+   "fonte": "Autoral (Fuse Aprova). Base: O'Sullivan e Schmitz, Fisioterapia: Avaliação e Tratamento; Bohannon e Smith (1987), Ashworth modificada",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na Escala de Ashworth modificada, o grau 3 corresponde a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tônus normal, sem qualquer aumento na resistência ao movimento."
+    },
+    {
+     "letra": "B",
+     "texto": "aumento considerável do tônus, com movimento passivo difícil de realizar."
+    },
+    {
+     "letra": "C",
+     "texto": "leve aumento do tônus, com resistência apenas ao final da amplitude."
+    },
+    {
+     "letra": "D",
+     "texto": "aumento do tônus na maior parte da amplitude, porém com fácil mobilização do segmento."
+    },
+    {
+     "letra": "E",
+     "texto": "segmento rígido, que não permite flexão nem extensão passiva."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O grau 3 indica aumento considerável do tônus, com o movimento passivo difícil. O grau 2 é um aumento mais marcante, mas com fácil mobilização, e o grau 4 corresponde à parte afetada rígida em flexão ou extensão.",
+   "aula": {
+    "titulo": "Graus da Ashworth modificada",
+    "texto": "**0**: sem aumento do tônus. **1**: leve aumento, com 'pegada' ao final da amplitude. **1+**: leve aumento, com resistência em menos da metade da amplitude. **2**: aumento mais marcante em quase toda a amplitude, mas a parte se move **facilmente**. **3**: aumento **considerável**, movimento passivo **difícil**. **4**: parte **rígida** em flexão ou extensão.",
+    "exemplos": [
+     "Grau 2: espasticidade evidente, mas a mobilização passiva é fácil.",
+     "Grau 4: o segmento não se move passivamente."
+    ],
+    "macete": "2 fácil; 3 difícil; 4 rígido.",
+    "atencao": "Não confunda o 3 (difícil) com o 4 (rígido)."
+   },
+   "dica": "Qual grau fica entre 'fácil' e 'rígido'?",
+   "dicaBolso": "Ashworth 3: aumento considerável e passivo difícil.",
+   "fonte": "Autoral (Fuse Aprova). Base: O'Sullivan e Schmitz, Fisioterapia: Avaliação e Tratamento; Bohannon e Smith (1987)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O Índice de Barthel é um instrumento que avalia:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o risco de quedas pela análise do equilíbrio em tarefas funcionais."
+    },
+    {
+     "letra": "B",
+     "texto": "a espasticidade dos membros pela resistência ao movimento passivo."
+    },
+    {
+     "letra": "C",
+     "texto": "a recuperação motora do membro superior, em estágios sucessivos."
+    },
+    {
+     "letra": "D",
+     "texto": "o grau de independência do paciente nas atividades de vida diária."
+    },
+    {
+     "letra": "E",
+     "texto": "o nível neurológico da lesão medular pela função sensitiva."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O Índice de Barthel pontua a independência em atividades de vida diária, como alimentação, banho, vestuário, higiene, controle esfincteriano, transferências e mobilidade, em escala de 0 a 100. Equilíbrio é avaliado pela Berg e espasticidade pela Ashworth.",
+   "aula": {
+    "titulo": "Índice de Barthel",
+    "texto": "O **Índice de Barthel** mede a **independência funcional** em atividades de vida diária (**alimentação, banho, higiene, vestir-se, controle de esfíncteres, transferências, deambulação e escadas**). A pontuação vai de **0 a 100**, e valores mais altos indicam **maior independência**. É muito usado em reabilitação após AVC.",
+    "exemplos": [
+     "Paciente que se alimenta e se veste sozinho pontua mais.",
+     "Comparar a pontuação na admissão e na alta mostra a evolução funcional."
+    ],
+    "macete": "Barthel = AVDs; Berg = equilíbrio; Ashworth = tônus.",
+    "atencao": "Barthel não avalia força nem espasticidade."
+   },
+   "dica": "Pense em banho, vestir-se e alimentar-se.",
+   "dicaBolso": "Barthel: independência em AVDs (0 a 100).",
+   "fonte": "Autoral (Fuse Aprova). Base: O'Sullivan e Schmitz, Fisioterapia: Avaliação e Tratamento; Mahoney e Barthel (1965)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A Escala de Equilíbrio de Berg é composta por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "14 tarefas funcionais, pontuadas de 0 a 4, com escore máximo de 56 pontos."
+    },
+    {
+     "letra": "B",
+     "texto": "10 tarefas dinâmicas de marcha e equilíbrio, pontuadas de 0 a 10, com escore máximo de 100."
+    },
+    {
+     "letra": "C",
+     "texto": "7 testes de marcha, pontuados de 0 a 3, com escore máximo de 21."
+    },
+    {
+     "letra": "D",
+     "texto": "5 itens de força, pontuados de 0 a 5, com escore máximo de 25."
+    },
+    {
+     "letra": "E",
+     "texto": "20 itens de coordenação, pontuados de 0 a 2, com escore máximo de 40."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A escala de Berg tem 14 itens, cada um pontuado de 0 a 4, totalizando 56 pontos. Escores baixos (em geral abaixo de 45) apontam maior risco de quedas. As demais alternativas não descrevem essa escala.",
+   "aula": {
+    "titulo": "Escala de Berg",
+    "texto": "A **Berg** avalia **equilíbrio funcional** com **14 tarefas** (sentar, levantar, ficar em pé com olhos fechados, alcançar à frente, girar, apoio unipodal etc.). Cada tarefa vale **0 a 4**, e o total é **56**. Pontuação **abaixo de 45** costuma indicar **maior risco de quedas**.",
+    "exemplos": [
+     "Idoso com 38 pontos na Berg tem risco elevado de quedas.",
+     "A Berg é reaplicada para acompanhar ganho de equilíbrio."
+    ],
+    "macete": "Berg: 14 itens, 56 pontos.",
+    "atencao": "O risco de quedas aumenta quando o escore cai."
+   },
+   "dica": "Lembre do escore máximo e de quantos itens são.",
+   "dicaBolso": "Berg: 14 tarefas e total de 56 pontos.",
+   "fonte": "Autoral (Fuse Aprova). Base: O'Sullivan e Schmitz, Fisioterapia: Avaliação e Tratamento; Berg et al. (1992)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O Conceito Neuroevolutivo Bobath, aplicado a pacientes com AVC, busca principalmente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fortalecer apenas o lado não afetado, para compensar o déficit motor do lado comprometido."
+    },
+    {
+     "letra": "B",
+     "texto": "imobilizar o membro afetado, para evitar contraturas e dor articular persistentes."
+    },
+    {
+     "letra": "C",
+     "texto": "inibir padrões anormais de postura e facilitar respostas motoras mais próximas do normal."
+    },
+    {
+     "letra": "D",
+     "texto": "reduzir a atividade muscular global, por meio de repouso prolongado no leito."
+    },
+    {
+     "letra": "E",
+     "texto": "ensinar o paciente a executar todas as tarefas somente com o lado preservado."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O conceito Bobath trabalha a inibição de padrões anormais e a facilitação de movimentos normais, com ênfase em controle postural, alinhamento e sensação do lado afetado. Imobilizar ou usar apenas o lado sadio vai contra seus princípios.",
+   "aula": {
+    "titulo": "Abordagem Bobath no AVC",
+    "texto": "O **Conceito Bobath** (neuroevolutivo) trabalha o **controle postural**, o **alinhamento** e a **inibição de padrões anormais** (como a espasticidade em padrão flexor no braço e extensor na perna), usando **manuseio terapêutico** para **facilitar movimentos mais normais**. Valoriza o uso do **lado afetado**, evitando a negligência.",
+    "exemplos": [
+     "Posicionar o paciente em leito com o lado afetado alinhado e apoiado.",
+     "Estimular transferências com descarga de peso sobre o lado parético."
+    ],
+    "macete": "Bobath: inibe o anormal e facilita o normal.",
+    "atencao": "Bobath não incentiva compensar só com o lado sadio."
+   },
+   "dica": "Pense em 'padrão normal' como meta.",
+   "dicaBolso": "Bobath: inibir padrões anormais, facilitar o movimento.",
+   "fonte": "Autoral (Fuse Aprova). Base: O'Sullivan e Schmitz, Fisioterapia: Avaliação e Tratamento; Bobath, Hemiplegia do adulto",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A terapia por contensão induzida (TCI) em pacientes com hemiparesia pós-AVC consiste em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "restringir o membro superior menos afetado e estimular o uso intensivo do membro parético."
+    },
+    {
+     "letra": "B",
+     "texto": "imobilizar o membro parético, a fim de evitar o surgimento posterior de espasticidade."
+    },
+    {
+     "letra": "C",
+     "texto": "indicar o uso exclusivo de órteses para realizar todas as atividades diárias do paciente."
+    },
+    {
+     "letra": "D",
+     "texto": "estimular apenas a movimentação passiva do membro mais comprometido, por poucos minutos."
+    },
+    {
+     "letra": "E",
+     "texto": "limitar as sessões a poucos minutos por dia, para evitar a fadiga muscular excessiva."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Na TCI, o membro menos afetado é contido por luva ou tipoia por grande parte do dia, enquanto o membro parético é treinado de forma intensiva e repetitiva, o que reverte o 'não uso aprendido'. Exige função mínima de punho e dedos.",
+   "aula": {
+    "titulo": "Terapia por contensão induzida",
+    "texto": "A **TCI** usa a **restrição do membro menos afetado** (luva, tipoia) por muitas horas do dia, associada a **treino intensivo e orientado a tarefas** do membro parético, com a finalidade de reverter o **'não uso aprendido'** e promover **neuroplasticidade**. Exige **mínimo de extensão ativa de punho e dedos**.",
+    "exemplos": [
+     "Paciente com luva no braço sadio, treinando pegar objetos com o braço parético.",
+     "Treino repetitivo por várias horas diárias, em dias consecutivos."
+    ],
+    "macete": "TCI: contém o bom, treina o fraco.",
+    "atencao": "TCI exige alguma função ativa de punho e dedos."
+   },
+   "dica": "Quem fica 'preso' é o membro menos afetado.",
+   "dicaBolso": "TCI: restringe o lado bom e treina o parético.",
+   "fonte": "Autoral (Fuse Aprova). Base: O'Sullivan e Schmitz, Fisioterapia: Avaliação e Tratamento; Taub et al. (1993)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No manejo do ombro hemiplégico após o AVC, uma conduta adequada para prevenir a subluxação é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "realizar mobilizações vigorosas acima da cabeça, para manter toda a amplitude articular."
+    },
+    {
+     "letra": "B",
+     "texto": "evitar trações do membro superior parético e manter o ombro apoiado e bem posicionado."
+    },
+    {
+     "letra": "C",
+     "texto": "puxar o paciente pelo braço afetado durante as transferências, para facilitar o movimento."
+    },
+    {
+     "letra": "D",
+     "texto": "manter o braço pendente ao lado do corpo em todas as posturas, inclusive sentado."
+    },
+    {
+     "letra": "E",
+     "texto": "utilizar polias suspensas para exercícios de elevação do ombro, em todas as fases."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A flacidez inicial e a perda do controle da cintura escapular favorecem a subluxação inferior. Trações, polias e mobilizações bruscas agravam o quadro, enquanto o apoio e o posicionamento adequados protegem a articulação.",
+   "aula": {
+    "titulo": "Subluxação do ombro hemiplégico",
+    "texto": "Na fase flácida, os músculos que estabilizam o ombro (manguito rotador e deltoide) perdem tônus, e a articulação glenoumeral tende à **subluxação inferior**. Para prevenir: **apoiar o braço** (mesa, travesseiro, tipoia adequada), **evitar tração do membro** nas transferências, **evitar polias** e mobilizar com a **escápula** acompanhando o movimento.",
+    "exemplos": [
+     "Apoiar o antebraço do paciente em uma mesa, durante a posição sentada.",
+     "Levantar o paciente com apoio sob o tronco, e não pelo braço."
+    ],
+    "macete": "Ombro hemiplégico: apoie e nunca puxe.",
+    "atencao": "Polias de ombro são desaconselhadas nessa situação."
+   },
+   "dica": "O que sustenta o ombro quando os músculos estão flácidos?",
+   "dicaBolso": "Ombro hemiplégico: apoiar, não tracionar.",
+   "fonte": "Autoral (Fuse Aprova). Base: O'Sullivan e Schmitz, Fisioterapia: Avaliação e Tratamento",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na classificação ASIA (American Spinal Injury Association) para lesão medular, a categoria A significa lesão:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "incompleta, com força muscular de grau 3 ou mais nos músculos abaixo do nível neurológico."
+    },
+    {
+     "letra": "B",
+     "texto": "incompleta, com preservação apenas da função motora, sem função sensitiva abaixo do nível."
+    },
+    {
+     "letra": "C",
+     "texto": "completa, sem função motora ou sensitiva preservada nos segmentos sacrais S4-S5."
+    },
+    {
+     "letra": "D",
+     "texto": "incompleta, com função sensitiva e motora preservadas e funcionalmente normais abaixo do nível."
+    },
+    {
+     "letra": "E",
+     "texto": "normal, sem alteração de força ou de sensibilidade em nenhum dos segmentos avaliados."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A categoria A da escala ASIA é a lesão completa: não há função motora nem sensitiva nos segmentos sacrais S4-S5. A B tem preservação sensitiva sem motora, a C e a D, preservação motora (com força abaixo de 3 ou igual/maior que 3), e a E é a normalidade.",
+   "aula": {
+    "titulo": "Classificação ASIA",
+    "texto": "A escala de deficiência da ASIA tem cinco categorias: **A** (completa, sem função motora ou sensitiva em **S4-S5**), **B** (incompleta, **só sensitiva** abaixo do nível), **C** (incompleta, motora preservada com **menos da metade** dos músculos-chave com grau ≥ 3), **D** (incompleta, **pelo menos metade** com grau ≥ 3) e **E** (**normal**).",
+    "exemplos": [
+     "Lesionado sem sensibilidade perianal nem contração anal voluntária: ASIA A.",
+     "Preservação sensitiva sem motora abaixo do nível: ASIA B."
+    ],
+    "macete": "A completa, B sensitiva, C e D motora, E normal.",
+    "atencao": "A decisão depende da função em S4-S5, e não só do nível da lesão."
+   },
+   "dica": "A primeira letra é a mais grave.",
+   "dicaBolso": "ASIA A: completa, sem função em S4-S5.",
+   "fonte": "Autoral (Fuse Aprova). Base: O'Sullivan e Schmitz, Fisioterapia: Avaliação e Tratamento; ISNCSCI (ASIA)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na tetraplegia em nível C6, preserva-se a extensão ativa do punho, o que permite ao paciente desenvolver:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a preensão ativa fina, com a flexão ativa e independente de todos os dedos da mão."
+    },
+    {
+     "letra": "B",
+     "texto": "a extensão do cotovelo contra a gravidade, sem qualquer apoio externo ao segmento."
+    },
+    {
+     "letra": "C",
+     "texto": "o controle voluntário do tronco, com marcha funcional sem uso de órteses ou apoios."
+    },
+    {
+     "letra": "D",
+     "texto": "a abdução do polegar, com oposição completa e força muscular considerada normal."
+    },
+    {
+     "letra": "E",
+     "texto": "a tenodese: a extensão ativa do punho promove a flexão passiva dos dedos e a preensão."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Em C6 há extensão ativa de punho (extensor radial longo e curto do carpo), mas não há flexão ativa dos dedos. Com a tenodese, a extensão do punho tensiona os flexores dos dedos, gerando preensão passiva. Por isso não se deve alongar demais esses flexores.",
+   "aula": {
+    "titulo": "Tenodese na tetraplegia",
+    "texto": "Na lesão **C6**, o paciente tem **extensão ativa do punho**, mas **não tem flexão ativa dos dedos**. Pelo mecanismo da **tenodese**, a **extensão do punho** tensiona os **flexores dos dedos** e produz **flexão passiva**, útil para pegar objetos leves. Por isso **não se alongam excessivamente** os flexores dos dedos nesses pacientes.",
+    "exemplos": [
+     "Paciente C6 segura um copo estendendo o punho e fechando os dedos pela tenodese.",
+     "Evitar alongar os flexores longos dos dedos com o punho em extensão."
+    ],
+    "macete": "Tenodese: punho estende, dedos fecham.",
+    "atencao": "Não alongue os flexores dos dedos em C6: perde-se a tenodese."
+   },
+   "dica": "Pense na relação entre punho e dedos.",
+   "dicaBolso": "Tenodese: extensão do punho fecha os dedos.",
+   "fonte": "Autoral (Fuse Aprova). Base: O'Sullivan e Schmitz, Fisioterapia: Avaliação e Tratamento; Kisner e Colby",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "A disreflexia autonômica é uma emergência que ocorre em lesões medulares:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "em nível lombar baixo, com hipotensão súbita e sudorese abundante abaixo do nível."
+    },
+    {
+     "letra": "B",
+     "texto": "em qualquer nível da coluna, sempre associada a febre alta e rigidez de nuca."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas na fase crônica, sem qualquer relação com o funcionamento da bexiga ou do intestino."
+    },
+    {
+     "letra": "D",
+     "texto": "em nível T6 ou acima, com hipertensão súbita e cefaleia, por estímulo nocivo abaixo da lesão."
+    },
+    {
+     "letra": "E",
+     "texto": "em lesões cervicais incompletas, com bradicardia importante e perda de consciência."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Na disreflexia autonômica, um estímulo nocivo abaixo da lesão (bexiga cheia, sonda dobrada, constipação) provoca resposta simpática exagerada, com hipertensão súbita, cefaleia e bradicardia reflexa. A conduta é sentar o paciente, afrouxar roupas e remover o estímulo, com avaliação médica.",
+   "aula": {
+    "titulo": "Disreflexia autonômica",
+    "texto": "Ocorre em lesões **a partir de T6** (T6 ou acima). Um **estímulo nocivo** abaixo da lesão (**bexiga distendida**, sonda obstruída, fecaloma, úlcera por pressão) desencadeia **hipertensão súbita**, **cefaleia intensa**, **sudorese e rubor acima da lesão** e **bradicardia**. Conduta: **sentar o paciente**, **afrouxar roupas e cintas**, **identificar e remover a causa** e chamar a equipe médica.",
+    "exemplos": [
+     "Paciente com sonda dobrada e pressão alta: corrigir a sonda.",
+     "Sentar o paciente ajuda a reduzir a pressão arterial."
+    ],
+    "macete": "T6 ou acima + estímulo nocivo = pressão alta.",
+    "atencao": "É uma emergência: a pressão arterial pode subir perigosamente."
+   },
+   "dica": "Pense em quais lesões desconectam o simpático.",
+   "dicaBolso": "Disreflexia: T6 ou acima, hipertensão súbita.",
+   "fonte": "Autoral (Fuse Aprova). Base: O'Sullivan e Schmitz, Fisioterapia: Avaliação e Tratamento",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "São sinais cardinais da doença de Parkinson:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tremor de repouso, rigidez, bradicinesia e instabilidade postural."
+    },
+    {
+     "letra": "B",
+     "texto": "tremor de intenção, hipotonia, ataxia, dismetria e disdiadococinesia, de origem cerebelar."
+    },
+    {
+     "letra": "C",
+     "texto": "espasticidade, clônus, hiper-reflexia e sinal de Babinski."
+    },
+    {
+     "letra": "D",
+     "texto": "fraqueza proximal, fasciculações, atrofia e hiporreflexia."
+    },
+    {
+     "letra": "E",
+     "texto": "coreia, atetose, distonia e movimentos balísticos."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A doença de Parkinson cursa com tremor de repouso, rigidez (em roda dentada ou plástica), bradicinesia (lentidão e redução da amplitude do movimento) e instabilidade postural. Os conjuntos das demais alternativas descrevem síndromes cerebelares, piramidais, neuromusculares e coreicas.",
+   "aula": {
+    "titulo": "Sinais do Parkinson",
+    "texto": "Os sinais cardinais são: **tremor de repouso** (típico, 'contar moedas'), **rigidez** (**roda dentada**), **bradicinesia/acinesia** e **instabilidade postural** (mais tardia). Há ainda **postura fletida**, **marcha festinante**, **micrografia** e **hipomimia**. A causa é a **perda de neurônios dopaminérgicos da substância negra**.",
+    "exemplos": [
+     "Paciente com marcha de passos curtos e arrastados, tronco fletido.",
+     "Rigidez em roda dentada ao mobilizar passivamente o antebraço."
+    ],
+    "macete": "Parkinson: tremor de repouso, rigidez, bradicinesia, instabilidade.",
+    "atencao": "Tremor de intenção é cerebelar, não parkinsoniano."
+   },
+   "dica": "O tremor aparece em que situação do membro?",
+   "dicaBolso": "Parkinson: tremor de repouso, rigidez, bradicinesia.",
+   "fonte": "Autoral (Fuse Aprova). Base: O'Sullivan e Schmitz, Fisioterapia: Avaliação e Tratamento; Kisner e Colby",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Para melhorar a marcha de um paciente com Parkinson que apresenta bloqueios (freezing), uma estratégia da fisioterapia é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pedir ao paciente que acelere o passo, para vencer a hesitação do bloqueio da marcha."
+    },
+    {
+     "letra": "B",
+     "texto": "proibir o uso de qualquer dispositivo auxiliar de marcha, mesmo quando houver risco."
+    },
+    {
+     "letra": "C",
+     "texto": "usar pistas externas visuais ou auditivas, como linhas no chão ou um ritmo marcado."
+    },
+    {
+     "letra": "D",
+     "texto": "orientar caminhadas apenas em locais com muitos estímulos ao mesmo tempo no ambiente."
+    },
+    {
+     "letra": "E",
+     "texto": "indicar repouso no leito, enquanto os bloqueios da marcha persistirem no paciente."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "As pistas externas (visuais, como linhas ou marcas no chão, e auditivas, como metrônomo) ajudam a iniciar e manter a marcha, contornando o déficit dos gânglios da base. Estímulos excessivos, acelerar o passo e repouso prolongado pioram o quadro.",
+   "aula": {
+    "titulo": "Pistas (cues) no Parkinson",
+    "texto": "No **Parkinson**, o início e a manutenção do movimento automático ficam comprometidos. As **pistas externas** ('cues') **visuais** (marcas no chão, lasers), **auditivas** (metrônomo, música) e **proprioceptivas** facilitam a **marcha**, reduzindo o **freezing**. Também se orienta **atenção consciente** ao passo e **passos largos**, treino de **virar** e **transferências**.",
+    "exemplos": [
+     "Linhas coloridas no chão para o paciente pisar por cima.",
+     "Caminhar ao som de um metrônomo."
+    ],
+    "macete": "Parkinson trava? Dê pista, não pressa.",
+    "atencao": "Ambientes confusos e pressa pioram os bloqueios."
+   },
+   "dica": "O estímulo vem de fora, não do próprio movimento.",
+   "dicaBolso": "Parkinson: pistas visuais e auditivas ajudam.",
+   "fonte": "Autoral (Fuse Aprova). Base: O'Sullivan e Schmitz, Fisioterapia: Avaliação e Tratamento; Kisner e Colby",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na escala de Hoehn e Yahr, o estágio 3 da doença de Parkinson caracteriza-se por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sinais exclusivamente unilaterais, sem comprometimento funcional importante nas atividades."
+    },
+    {
+     "letra": "B",
+     "texto": "paciente restrito ao leito ou à cadeira de rodas, sem conseguir andar sem auxílio."
+    },
+    {
+     "letra": "C",
+     "texto": "sinais bilaterais, mas sem qualquer prejuízo do equilíbrio postural ou dos reflexos."
+    },
+    {
+     "letra": "D",
+     "texto": "comprometimento bilateral, com instabilidade postural leve a moderada e independência física."
+    },
+    {
+     "letra": "E",
+     "texto": "incapacidade grave, ainda que o paciente consiga andar com a ajuda de outra pessoa."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "No estágio 3 há envolvimento bilateral com instabilidade postural (alterações nos reflexos de endireitamento), mas o paciente ainda é fisicamente independente. O estágio 5 corresponde a quem fica restrito ao leito ou à cadeira de rodas, a menos que seja ajudado.",
+   "aula": {
+    "titulo": "Hoehn e Yahr",
+    "texto": "Estágios: **1** (sinais **unilaterais**), **2** (**bilaterais**, sem prejuízo do equilíbrio), **3** (bilaterais com **instabilidade postural**, ainda **independente**), **4** (**incapacidade grave**, mas anda sem ajuda) e **5** (**restrito a cadeira de rodas ou leito**, a menos que ajudado). O **estágio 3** é o marco da **instabilidade postural** (risco de quedas).",
+    "exemplos": [
+     "Paciente que recua ao ser puxado levemente pelo ombro, no estágio 3.",
+     "Estágio 5 exige cuidados de enfermagem integrais."
+    ],
+    "macete": "3 = instabilidade postural, ainda independente.",
+    "atencao": "Cuidado: estágio 2 tem sinais bilaterais, mas com equilíbrio preservado."
+   },
+   "dica": "Em qual estágio o equilíbrio começa a falhar?",
+   "dicaBolso": "H&Y 3: bilateral com instabilidade postural.",
+   "fonte": "Autoral (Fuse Aprova). Base: O'Sullivan e Schmitz, Fisioterapia: Avaliação e Tratamento",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "A paralisia cerebral é definida como um grupo de desordens do movimento e da postura causadas por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "doença degenerativa progressiva de neurônios, que se manifesta apenas na vida adulta."
+    },
+    {
+     "letra": "B",
+     "texto": "lesão medular traumática, ocorrida durante o parto vaginal por tração do pescoço."
+    },
+    {
+     "letra": "C",
+     "texto": "infecção neuromuscular periférica, de curso progressivo, que evolui para o óbito precoce."
+    },
+    {
+     "letra": "D",
+     "texto": "distúrbio metabólico muscular, de herança autossômica recessiva e início na adolescência."
+    },
+    {
+     "letra": "E",
+     "texto": "lesão não progressiva ocorrida no cérebro em desenvolvimento, na vida fetal ou infantil."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A paralisia cerebral resulta de lesão não progressiva em cérebro imaturo (pré, peri ou pós-natal), com alterações motoras permanentes. Embora a lesão seja estática, as manifestações clínicas podem se modificar ao longo do crescimento.",
+   "aula": {
+    "titulo": "Paralisia cerebral",
+    "texto": "A **paralisia cerebral** é uma **encefalopatia crônica não progressiva da infância**: a **lesão** no cérebro em desenvolvimento é **estática**, mas o quadro motor muda com o **crescimento**. Tipos: **espástica** (a mais comum; diparesia, hemiparesia, quadriparesia), **discinética** e **atáxica**. Causas: **prematuridade**, **anóxia**, **infecções** e **icterícia grave**.",
+    "exemplos": [
+     "Criança prematura com diparesia espástica: forma mais comum.",
+     "O tratamento fisioterapêutico visa função e prevenção de deformidades."
+    ],
+    "macete": "PC: lesão estática em cérebro imaturo.",
+    "atencao": "Não progressiva não significa quadro motor imutável."
+   },
+   "dica": "Pense em um cérebro ainda em formação.",
+   "dicaBolso": "PC: lesão não progressiva em cérebro imaturo.",
+   "fonte": "Autoral (Fuse Aprova). Base: O'Sullivan e Schmitz, Fisioterapia: Avaliação e Tratamento; Rosenbaum et al. (2007)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O GMFCS (Sistema de Classificação da Função Motora Grossa) classifica crianças com paralisia cerebral em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "três níveis, sendo o primeiro o de pior prognóstico motor."
+    },
+    {
+     "letra": "B",
+     "texto": "cinco níveis, sendo o nível I o de maior mobilidade, e o V o de maior limitação."
+    },
+    {
+     "letra": "C",
+     "texto": "dez níveis, definidos pela medida da força muscular isolada."
+    },
+    {
+     "letra": "D",
+     "texto": "cinco níveis, determinados pela presença ou não de deficiência intelectual associada."
+    },
+    {
+     "letra": "E",
+     "texto": "quatro níveis, definidos pelo grau de espasticidade (Ashworth)."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O GMFCS agrupa as crianças em cinco níveis conforme a função motora grossa (sentar, transferir-se, andar). No nível I, a criança anda sem limitações, e no V, a mobilidade é muito limitada, mesmo com tecnologia assistiva.",
+   "aula": {
+    "titulo": "GMFCS",
+    "texto": "O **GMFCS** classifica a **função motora grossa** em **cinco níveis (I a V)**, com versões por **faixa etária**. **I**: anda sem limitações. **II**: anda com limitações em ambientes externos. **III**: anda com **dispositivo auxiliar**. **IV**: automobilidade limitada (usa **cadeira motorizada**). **V**: **muito limitada**, transportada em cadeira manual.",
+    "exemplos": [
+     "Criança de 6 anos que anda com andador: nível III.",
+     "Adolescente que só se locomove em cadeira de rodas conduzida por outra pessoa: nível V."
+    ],
+    "macete": "GMFCS: I anda livre, V depende de tudo.",
+    "atencao": "O GMFCS não mede espasticidade."
+   },
+   "dica": "Quanto maior o número romano, maior a limitação.",
+   "dicaBolso": "GMFCS: cinco níveis, I (livre) a V (limitado).",
+   "fonte": "Autoral (Fuse Aprova). Base: O'Sullivan e Schmitz, Fisioterapia: Avaliação e Tratamento; Palisano et al. (1997)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Quanto ao processo de consolidação óssea, a sequência correta das fases é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "remodelação, calo duro, calo mole e, por último, a fase inflamatória do hematoma."
+    },
+    {
+     "letra": "B",
+     "texto": "reparativa, inflamatória, remodelação e, ao final, a formação do calo mole."
+    },
+    {
+     "letra": "C",
+     "texto": "calo duro, hematoma, remodelação e, por fim, a fase inflamatória inicial."
+    },
+    {
+     "letra": "D",
+     "texto": "inflamatória, remodelação, formação do calo mole e depois a formação do calo duro."
+    },
+    {
+     "letra": "E",
+     "texto": "inflamatória (hematoma), reparativa (calo mole e calo duro) e de remodelação."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A consolidação segue: formação do hematoma e inflamação, depois a reparação, com calo mole (cartilaginoso) e calo duro (ósseo), e por fim a remodelação do osso conforme as cargas aplicadas. Conhecer a fase orienta a progressão da carga e do exercício.",
+   "aula": {
+    "titulo": "Fases da consolidação óssea",
+    "texto": "A consolidação ocorre em **três fases**: **inflamatória** (**hematoma** e células inflamatórias, primeiros dias), **reparativa** (formação do **calo mole**, fibrocartilaginoso, e depois do **calo duro**, ósseo) e de **remodelação** (meses a anos), em que o osso se adapta às **forças mecânicas** (lei de Wolff).",
+    "exemplos": [
+     "Na fase inflamatória, evita-se carga e se controla edema e dor.",
+     "Na remodelação, a carga progressiva estimula o osso."
+    ],
+    "macete": "Hematoma, calo mole, calo duro, remodelação.",
+    "atencao": "A remodelação é sempre a última fase."
+   },
+   "dica": "Comece pelo que ocorre logo após a fratura.",
+   "dicaBolso": "Consolidação: inflamação, reparação e remodelação.",
+   "fonte": "Autoral (Fuse Aprova). Base: Kisner e Colby, Exercícios Terapêuticos; O'Sullivan e Schmitz, Fisioterapia: Avaliação e Tratamento",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A fratura de Colles caracteriza-se por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fratura do colo do fêmur, com encurtamento e rotação externa do membro inferior."
+    },
+    {
+     "letra": "B",
+     "texto": "fratura do escafoide, com dor intensa na tabaqueira anatômica e edema local."
+    },
+    {
+     "letra": "C",
+     "texto": "fratura da clavícula, com abaulamento no terço médio e dor ao elevar o braço."
+    },
+    {
+     "letra": "D",
+     "texto": "fratura da extremidade distal do rádio, com desvio dorsal e deformidade em dorso de garfo."
+    },
+    {
+     "letra": "E",
+     "texto": "fratura do úmero proximal, com equimose extensa no braço e limitação importante da elevação."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A fratura de Colles acomete a porção distal do rádio, com desvio dorsal e posterior do fragmento, conferindo a imagem de 'dorso de garfo'. Entre as complicações da imobilização estão rigidez, síndrome do túnel do carpo e síndrome dolorosa regional complexa.",
+   "aula": {
+    "titulo": "Fratura de Colles",
+    "texto": "A **fratura de Colles** é uma fratura **extra-articular da extremidade distal do rádio**, em geral por **queda sobre a mão espalmada**, com **desvio dorsal** ('dorso de garfo'). Na reabilitação, após a imobilização, trabalham-se **edema**, **amplitude do punho e dos dedos**, **força de preensão** e **prevenção da síndrome dolorosa regional complexa**.",
+    "exemplos": [
+     "Idosa com osteoporose que cai apoiando a mão no chão.",
+     "Após a retirada do gesso, trabalha-se ADM e força de preensão."
+    ],
+    "macete": "Colles: rádio distal, dorso de garfo.",
+    "atencao": "Dor na tabaqueira anatômica sugere escafoide, não Colles."
+   },
+   "dica": "Pense na deformidade em forma de talher.",
+   "dicaBolso": "Colles: rádio distal com desvio dorsal.",
+   "fonte": "Autoral (Fuse Aprova). Base: O'Sullivan e Schmitz, Fisioterapia: Avaliação e Tratamento; Hoppenfeld",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No pós-operatório de reconstrução do ligamento cruzado anterior (LCA), nas fases iniciais prioriza-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a imobilização do joelho em flexão por várias semanas, sem carga."
+    },
+    {
+     "letra": "B",
+     "texto": "exercícios resistidos de extensão em cadeia aberta, com carga máxima no tornozelo."
+    },
+    {
+     "letra": "C",
+     "texto": "extensão completa precoce do joelho e exercícios em cadeia fechada."
+    },
+    {
+     "letra": "D",
+     "texto": "a restrição absoluta de qualquer movimentação ativa do quadríceps."
+    },
+    {
+     "letra": "E",
+     "texto": "a corrida em solo irregular, para estimular a propriocepção."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Nas fases iniciais, busca-se extensão completa, controle do edema e ativação do quadríceps, com preferência por exercícios em cadeia fechada, que geram menor translação anterior da tíbia. A extensão resistida em cadeia aberta e as atividades de impacto exigem cautela.",
+   "aula": {
+    "titulo": "Reabilitação pós-LCA",
+    "texto": "Prioridades iniciais: **controle do edema e da dor**, **extensão completa do joelho**, **ativação do quadríceps** e **marcha com carga conforme protocolo**. Preferem-se **exercícios em cadeia cinética fechada** (agachamento parcial, leg press), pois geram **menor cisalhamento anterior da tíbia** sobre o enxerto do que a **extensão resistida em cadeia aberta**. A **corrida** e os **saltos** vêm em fases tardias.",
+    "exemplos": [
+     "Agachamento parcial com apoio, em amplitude protegida.",
+     "Ganho de extensão passiva do joelho nos primeiros dias."
+    ],
+    "macete": "Pós-LCA: extensão primeiro, cadeia fechada.",
+    "atencao": "Cadeia aberta resistida estressa o enxerto nas fases iniciais."
+   },
+   "dica": "Pense no que protege o enxerto na fase inicial.",
+   "dicaBolso": "Pós-LCA: extensão completa e cadeia fechada.",
+   "fonte": "Autoral (Fuse Aprova). Base: Kisner e Colby, Exercícios Terapêuticos",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O teste de Lachman é utilizado para avaliar a integridade do:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ligamento cruzado posterior, pela translação posterior da tíbia com o joelho a 90 graus de flexão."
+    },
+    {
+     "letra": "B",
+     "texto": "ligamento cruzado anterior, pela translação anterior da tíbia com o joelho em leve flexão."
+    },
+    {
+     "letra": "C",
+     "texto": "menisco medial, pela rotação da tíbia com estalido palpável na interlinha."
+    },
+    {
+     "letra": "D",
+     "texto": "ligamento colateral medial, pelo estresse em varo com o joelho em extensão."
+    },
+    {
+     "letra": "E",
+     "texto": "tendão patelar, pela contração resistida do quadríceps."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O Lachman, com o joelho em cerca de 20 a 30 graus de flexão, tenta transladar a tíbia anteriormente, e é considerado o teste mais sensível para a lesão do LCA. A gaveta posterior avalia o LCP, e o McMurray, os meniscos.",
+   "aula": {
+    "titulo": "Testes do joelho",
+    "texto": "**Lachman** e **gaveta anterior** avaliam o **LCA**; **gaveta posterior** e sinal do afundamento avaliam o **LCP**; **estresse em valgo** testa o **colateral medial**, e **em varo**, o **colateral lateral**; **McMurray** e **Apley** avaliam os **meniscos**. O Lachman é feito com o joelho em **flexão de 20 a 30 graus**.",
+    "exemplos": [
+     "Translação anterior excessiva da tíbia no Lachman: suspeita de lesão do LCA.",
+     "McMurray positivo: estalido ou dor ao rodar a tíbia em flexão."
+    ],
+    "macete": "Lachman = LCA.",
+    "atencao": "Cuidado para não trocar LCA e LCP."
+   },
+   "dica": "O nome 'cruzado anterior' é a pista.",
+   "dicaBolso": "Lachman: teste do LCA.",
+   "fonte": "Autoral (Fuse Aprova). Base: Hoppenfeld, Propedêutica Ortopédica",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O sinal de Lasègue (elevação da perna estendida) é considerado positivo quando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a elevação passiva da perna estendida reproduz dor irradiada ao membro, entre 30 e 70 graus."
+    },
+    {
+     "letra": "B",
+     "texto": "a flexão do quadril ocorre sem dor, até 90 graus de amplitude, com o joelho estendido."
+    },
+    {
+     "letra": "C",
+     "texto": "há dor localizada na face anterior da coxa durante a extensão passiva do quadril."
+    },
+    {
+     "letra": "D",
+     "texto": "há dor na região sacroilíaca à compressão das espinhas ilíacas ântero-superiores."
+    },
+    {
+     "letra": "E",
+     "texto": "há dor no joelho ao rodar o quadril, com a perna fletida e o pé apoiado na maca."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O Lasègue tensiona o nervo isquiático e suas raízes (L5 e S1). A dor irradiada ao elevar a perna estendida, tipicamente entre 30 e 70 graus, sugere irritação radicular, como na hérnia de disco lombar.",
+   "aula": {
+    "titulo": "Sinal de Lasègue",
+    "texto": "Com o paciente em **decúbito dorsal**, eleva-se passivamente a **perna estendida**. O teste é **positivo** quando surge **dor irradiada** pelo membro inferior, em geral entre **30 e 70 graus**, indicando **irritação radicular** (**L5-S1**), como na **hérnia discal**. A dor **só nas costas** ou na **coxa posterior** por tensão isquiotibial não confirma radiculopatia.",
+    "exemplos": [
+     "Dor que desce pela perna aos 45 graus de elevação: Lasègue positivo.",
+     "Dor apenas por tensão nos isquiotibiais não caracteriza o sinal."
+    ],
+    "macete": "Lasègue: perna estendida, dor desce pela perna.",
+    "atencao": "A dor precisa irradiar, e não apenas puxar atrás da coxa."
+   },
+   "dica": "Pense no nervo mais longo do membro inferior.",
+   "dicaBolso": "Lasègue: dor irradiada à elevação da perna estendida.",
+   "fonte": "Autoral (Fuse Aprova). Base: Hoppenfeld, Propedêutica Ortopédica",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na lombalgia crônica inespecífica, a estabilização segmentar lombar enfatiza o treino de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "músculos superficiais, com cargas máximas e movimentos explosivos de alta velocidade."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas o alongamento passivo dos isquiotibiais e do piriforme, de forma prolongada."
+    },
+    {
+     "letra": "C",
+     "texto": "músculos profundos, como o transverso do abdome e os multífidos, em baixa carga."
+    },
+    {
+     "letra": "D",
+     "texto": "somente o reto do abdome, por meio da realização de abdominais completos e repetidos."
+    },
+    {
+     "letra": "E",
+     "texto": "flexão lombar repetida com carga, para estimular de forma progressiva a coluna."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O treino de estabilização segmentar ativa os músculos profundos (transverso do abdome e multífidos) em baixa intensidade, com foco em controle motor e coordenação. Cargas máximas e flexão repetida com carga não são o foco dessa abordagem.",
+   "aula": {
+    "titulo": "Estabilização lombar",
+    "texto": "Na **lombalgia crônica**, a **estabilização segmentar** treina o **transverso do abdome** e os **multífidos**, que **estabilizam a coluna** antes do movimento dos membros. O trabalho começa com **baixa carga**, **controle motor** e **posição neutra** da coluna, progredindo para **tarefas funcionais** e **posturas dinâmicas**. Associa-se à **educação em dor** e ao exercício físico regular.",
+    "exemplos": [
+     "Ativar o transverso do abdome em decúbito dorsal, com joelhos fletidos.",
+     "Treino de 'ponte' e 'quatro apoios' com controle da região lombar."
+    ],
+    "macete": "Estabilização: profundo, leve e controlado.",
+    "atencao": "Mais carga nem sempre é mais estabilidade."
+   },
+   "dica": "Lembre dos músculos profundos do tronco.",
+   "dicaBolso": "Lombalgia: estabilizar com transverso e multífidos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Kisner e Colby, Exercícios Terapêuticos",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A TENS convencional, de alta frequência e baixa intensidade, produz analgesia principalmente por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "bloquear a condução dos impulsos nos nervos motores periféricos da região tratada."
+    },
+    {
+     "letra": "B",
+     "texto": "ativar fibras aferentes de grosso calibre, que inibem a transmissão da dor (comportas)."
+    },
+    {
+     "letra": "C",
+     "texto": "aquecer profundamente os tecidos, com aumento importante do fluxo sanguíneo local."
+    },
+    {
+     "letra": "D",
+     "texto": "estimular a contração muscular tetânica de alta intensidade, até a fadiga do músculo."
+    },
+    {
+     "letra": "E",
+     "texto": "destruir as terminações nervosas livres presentes no local onde a dor se origina."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A TENS convencional (cerca de 50 a 100 Hz, intensidade sensorial) estimula fibras Aβ, que fecham a 'comporta' da medula espinhal para a dor transmitida por fibras finas. Não aquece tecidos profundos nem destrói terminações nervosas.",
+   "aula": {
+    "titulo": "TENS e teoria das comportas",
+    "texto": "A **TENS convencional** usa **alta frequência (50 a 100 Hz)**, **baixa intensidade** (sensação de formigamento, sem contração) e **pulsos curtos**. Ativa **fibras Aβ**, que, segundo a **teoria das comportas** (Melzack e Wall), **inibem** a transmissão da dor por fibras **Aδ e C** na medula. Já a TENS de **baixa frequência** (acupuntura-like) libera **endorfinas**.",
+    "exemplos": [
+     "Paciente com lombalgia aguda sente formigamento sob os eletrodos e alívio da dor.",
+     "A TENS de baixa frequência pode causar contrações visíveis."
+    ],
+    "macete": "TENS convencional: alta frequência, comportas.",
+    "atencao": "TENS não aquece tecidos profundos."
+   },
+   "dica": "Lembre dos autores da teoria das comportas.",
+   "dicaBolso": "TENS: fibras Aβ fecham a comporta da dor.",
+   "fonte": "Autoral (Fuse Aprova). Base: Kisner e Colby, Exercícios Terapêuticos; Melzack e Wall (1965)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "É contraindicação do ultrassom terapêutico sobre:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "músculos com tensão, em quadros de lombalgia sem outros sinais clínicos associados."
+    },
+    {
+     "letra": "B",
+     "texto": "tendões, em tendinopatias na fase subaguda ou crônica, sem sinais de infecção local."
+    },
+    {
+     "letra": "C",
+     "texto": "cicatrizes e aderências, em fase de remodelação do tecido conjuntivo da região."
+    },
+    {
+     "letra": "D",
+     "texto": "áreas com neoplasia maligna, pelo risco de estímulo ao crescimento e à disseminação."
+    },
+    {
+     "letra": "E",
+     "texto": "articulações com restrição de movimento por rigidez capsular, sem sinais inflamatórios."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O ultrassom é contraindicado sobre neoplasias malignas, além de áreas com perda de sensibilidade, placas epifisárias em crescimento, útero gravídico, olhos e dispositivos como marcapasso. Músculos tensos, tendões e cicatrizes são indicações comuns.",
+   "aula": {
+    "titulo": "Contraindicações do ultrassom",
+    "texto": "Contraindicações clássicas: **neoplasia maligna**, **regiões com perda de sensibilidade**, **placas epifisárias em crescimento**, **útero gravídico**, **olhos**, **gônadas**, **tromboflebite**, **marcapasso** e **áreas com implantes em risco** conforme o caso. Usa-se o **modo contínuo** para efeito **térmico** e o **pulsado** para efeitos **não térmicos**.",
+    "exemplos": [
+     "Evitar ultrassom sobre massa tumoral suspeita.",
+     "Usar em tendinopatia subaguda é indicação comum."
+    ],
+    "macete": "Ultrassom: nunca sobre câncer.",
+    "atencao": "Sensibilidade ausente também contraindica."
+   },
+   "dica": "O que se evita estimular em um tumor?",
+   "dicaBolso": "Ultrassom: contraindicado em neoplasia maligna.",
+   "fonte": "Autoral (Fuse Aprova). Base: Kisner e Colby, Exercícios Terapêuticos; Starkey, Recursos Terapêuticos em Fisioterapia",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na contração muscular excêntrica, o músculo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "gera tensão sem alterar o seu comprimento, como ao empurrar uma parede."
+    },
+    {
+     "letra": "B",
+     "texto": "encurta-se enquanto vence uma resistência, como ao subir uma escada."
+    },
+    {
+     "letra": "C",
+     "texto": "permanece relaxado enquanto o segmento é movido por força externa."
+    },
+    {
+     "letra": "D",
+     "texto": "gera tensão em velocidade constante, controlada pelo equipamento."
+    },
+    {
+     "letra": "E",
+     "texto": "gera tensão enquanto se alonga, como ao descer devagar um degrau."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Na excêntrica, a força externa supera a produzida pelo músculo, que se alonga sob tensão (descer degraus, baixar um peso). A concêntrica encurta o músculo, a isométrica mantém o comprimento e a isocinética ocorre em velocidade constante.",
+   "aula": {
+    "titulo": "Tipos de contração",
+    "texto": "**Isométrica**: tensão **sem mudança** de comprimento. **Concêntrica**: o músculo **se encurta** e vence a resistência. **Excêntrica**: o músculo **se alonga sob tensão**, freando o movimento (**descer degraus**). **Isocinética**: movimento a **velocidade constante**. A excêntrica gera **mais força** e está associada a **maior dor muscular tardia**.",
+    "exemplos": [
+     "Controlar a descida do cotovelo ao baixar um halter: excêntrica do bíceps.",
+     "Segurar um peso sem movimentar o cotovelo: isométrica."
+    ],
+    "macete": "Excêntrica: alonga e freia.",
+    "atencao": "Excêntrica é frear o movimento, não relaxar."
+   },
+   "dica": "Pense em quem freia a descida.",
+   "dicaBolso": "Excêntrica: o músculo se alonga sob tensão.",
+   "fonte": "Autoral (Fuse Aprova). Base: Kisner e Colby, Exercícios Terapêuticos",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O teste de Phalen é utilizado para auxiliar o diagnóstico de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "síndrome do túnel do carpo, pela flexão sustentada dos punhos e parestesia no mediano."
+    },
+    {
+     "letra": "B",
+     "texto": "epicondilite lateral, pela extensão resistida do punho com o cotovelo mantido estendido."
+    },
+    {
+     "letra": "C",
+     "texto": "tenossinovite de De Quervain, pelo desvio ulnar do punho com o polegar fletido na palma."
+    },
+    {
+     "letra": "D",
+     "texto": "síndrome do canal de Guyon, pela percussão sobre o osso pisiforme, no lado ulnar."
+    },
+    {
+     "letra": "E",
+     "texto": "lesão do manguito rotador, pela elevação resistida do braço com rotação interna do ombro."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "No Phalen, o paciente mantém os dorsos das mãos unidos, com os punhos fletidos, por cerca de um minuto, e o aparecimento de formigamento no território do nervo mediano sugere síndrome do túnel do carpo. Tinel e Phalen são os testes clássicos dessa condição.",
+   "aula": {
+    "titulo": "Síndrome do túnel do carpo",
+    "texto": "A **síndrome do túnel do carpo** é a **compressão do nervo mediano** no punho. O **Phalen** (flexão sustentada dos punhos por cerca de **1 minuto**) e o **Tinel** (**percussão** sobre o túnel do carpo) reproduzem **parestesias** nos **três dedos e meio laterais**. O tratamento conservador inclui **órtese em posição neutra**, **mobilização neural** e **ajustes ergonômicos**.",
+    "exemplos": [
+     "Formigamento no polegar, indicador e médio ao manter a flexão dos punhos.",
+     "Órtese noturna com punho em posição neutra."
+    ],
+    "macete": "Phalen: punho fletido, mediano formiga.",
+    "atencao": "O território sensitivo é do mediano, não do ulnar."
+   },
+   "dica": "O nome do teste lembra o punho em flexão.",
+   "dicaBolso": "Phalen: túnel do carpo (nervo mediano).",
+   "fonte": "Autoral (Fuse Aprova). Base: Hoppenfeld, Propedêutica Ortopédica; Kisner e Colby, Exercícios Terapêuticos",
+   "dificuldade": 2
+  }
+ ]
+}

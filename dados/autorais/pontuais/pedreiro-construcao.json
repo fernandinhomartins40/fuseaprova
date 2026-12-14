@@ -1,0 +1,626 @@
+{
+ "assunto": "pedreiro-construcao",
+ "nome": "Construção civil: materiais, traços, alvenaria e segurança na obra",
+ "cargos": [
+  "408"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "A argamassa usada para assentar tijolos e rebocar paredes é feita, em geral, com cimento, areia e:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "brita."
+    },
+    {
+     "letra": "B",
+     "texto": "gesso."
+    },
+    {
+     "letra": "C",
+     "texto": "água."
+    },
+    {
+     "letra": "D",
+     "texto": "tinta."
+    },
+    {
+     "letra": "E",
+     "texto": "vidro."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A argamassa é a mistura de cimento (às vezes cal), areia e água. A brita não entra na argamassa: ela é usada no concreto, que leva cimento, areia, brita e água.",
+   "aula": {
+    "titulo": "Argamassa e concreto",
+    "texto": "**Argamassa**: **cimento + areia + água** (pode levar **cal**). Serve para **assentar tijolos** e para **rebocar**. **Concreto**: **cimento + areia + brita + água**. Serve para **pilares, vigas e lajes**. A diferença é a **brita**.",
+    "exemplos": [
+     "Argamassa para levantar uma parede de tijolos.",
+     "Concreto para fazer uma laje."
+    ],
+    "macete": "Argamassa sem brita; concreto com brita.",
+    "atencao": "Brita é pedra: ela só vai no concreto."
+   },
+   "dica": "Pense no ingrediente que faz o cimento reagir e endurecer.",
+   "dicaBolso": "Argamassa: cimento, areia e água.",
+   "fonte": "Autoral (Fuse Aprova). Base: Práticas de construção civil (materiais, traços e alvenaria)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na mistura do concreto, a brita é chamada de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "agregado graúdo."
+    },
+    {
+     "letra": "B",
+     "texto": "aglomerante."
+    },
+    {
+     "letra": "C",
+     "texto": "agregado miúdo."
+    },
+    {
+     "letra": "D",
+     "texto": "aditivo."
+    },
+    {
+     "letra": "E",
+     "texto": "fôrma."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A brita é o agregado graúdo, formado por pedras. A areia é o agregado miúdo. O cimento é o aglomerante, que liga os agregados quando reage com a água.",
+   "aula": {
+    "titulo": "Materiais do concreto",
+    "texto": "**Cimento**: **aglomerante**, que **cola** os outros materiais. **Areia**: **agregado miúdo** (grãos pequenos). **Brita**: **agregado graúdo** (pedras). **Água**: faz o cimento **reagir** e **endurecer**. A **mistura certa** dá um concreto **resistente**.",
+    "exemplos": [
+     "Brita 1 para concreto de laje.",
+     "Areia média para argamassa de reboco."
+    ],
+    "macete": "Brita é graúda; areia é miúda.",
+    "atencao": "O cimento é o que une todos os outros materiais."
+   },
+   "dica": "Pense no tamanho das pedras.",
+   "dicaBolso": "Brita: agregado graúdo.",
+   "fonte": "Autoral (Fuse Aprova). Base: Práticas de construção civil (materiais, traços e alvenaria)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em um traço de argamassa 1:3, a conta correta é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 parte de areia para 3 partes de cimento."
+    },
+    {
+     "letra": "B",
+     "texto": "1 parte de cimento para 3 partes de areia."
+    },
+    {
+     "letra": "C",
+     "texto": "1 parte de cimento para 3 partes de água."
+    },
+    {
+     "letra": "D",
+     "texto": "1 saco de cimento para 3 latas de cal."
+    },
+    {
+     "letra": "E",
+     "texto": "1 parte de brita para 3 partes de areia."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "No traço 1:3 de argamassa, o primeiro número é o cimento e o segundo é a areia. Os dois são medidos em volume, com a mesma medida, como lata ou caixote.",
+   "aula": {
+    "titulo": "Como ler o traço",
+    "texto": "O **traço** mostra as **proporções em volume**. No **1:3** da argamassa: **1 de cimento** e **3 de areia**. No concreto, o traço **1:2:3** é **1 de cimento, 2 de areia e 3 de brita**. A **água** é acrescentada **aos poucos**, sem exagero.",
+    "exemplos": [
+     "Uma lata de cimento e três latas de areia.",
+     "Traço 1:2:3 para concreto de pilar."
+    ],
+    "macete": "1:3 = 1 cimento, 3 areia.",
+    "atencao": "A medida é sempre feita com o mesmo recipiente."
+   },
+   "dica": "O cimento sempre vem na frente do traço.",
+   "dicaBolso": "Traço 1:3: 1 cimento, 3 areia.",
+   "fonte": "Autoral (Fuse Aprova). Base: Práticas de construção civil (materiais, traços e alvenaria)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "No traço de concreto 1:2:3, os números representam, nessa ordem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "areia, cimento e brita."
+    },
+    {
+     "letra": "B",
+     "texto": "cimento, brita e areia."
+    },
+    {
+     "letra": "C",
+     "texto": "água, cimento e areia."
+    },
+    {
+     "letra": "D",
+     "texto": "brita, areia e cimento."
+    },
+    {
+     "letra": "E",
+     "texto": "cimento, areia e brita."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "No traço de concreto, a ordem usual é cimento, areia e brita, todos medidos em volume. Portanto, 1:2:3 é uma parte de cimento, duas de areia e três de brita.",
+   "aula": {
+    "titulo": "Traço do concreto",
+    "texto": "**1:2:3** = **1 cimento, 2 areia, 3 brita**. Mais cimento deixa o concreto **mais forte**, mas **mais caro**. O concreto **deve ser misturado até ficar uniforme**. **Medir** os materiais com **latas iguais** evita erro.",
+    "exemplos": [
+     "Para 1 lata de cimento, usar 2 de areia e 3 de brita.",
+     "Medir sempre com a mesma lata."
+    ],
+    "macete": "1:2:3 = cimento, areia e brita.",
+    "atencao": "Lembre a ordem: cimento primeiro, depois areia e brita."
+   },
+   "dica": "A ordem começa pelo material que une.",
+   "dicaBolso": "Concreto 1:2:3: cimento, areia, brita.",
+   "fonte": "Autoral (Fuse Aprova). Base: Práticas de construção civil (materiais, traços e alvenaria)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A areia usada em argamassa e concreto deve ser:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "bem suja, para ajudar a ligar o cimento."
+    },
+    {
+     "letra": "B",
+     "texto": "misturada com terra preta, para dar cor."
+    },
+    {
+     "letra": "C",
+     "texto": "molhada com água salgada, para endurecer."
+    },
+    {
+     "letra": "D",
+     "texto": "limpa, sem barro, folhas ou outras sujeiras."
+    },
+    {
+     "letra": "E",
+     "texto": "cheia de raízes e galhos, para dar resistência."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Terra, barro e matéria orgânica atrapalham a ligação do cimento com a areia e enfraquecem a argamassa e o concreto. Por isso a areia deve ser limpa. A água também deve ser limpa, sem óleo nem sujeira.",
+   "aula": {
+    "titulo": "Qualidade dos materiais",
+    "texto": "A **areia** deve ser **limpa**, sem **barro**, **terra**, **folhas** ou **óleo**. A **água** também deve ser **limpa**. O **cimento** deve ficar em **local seco**, em **pilhas** sobre **estrado** e **longe da parede**. Cimento **empedrado** não serve mais.",
+    "exemplos": [
+     "Peneirar a areia para tirar as pedras e a sujeira.",
+     "Guardar os sacos de cimento sobre estrado, em lugar seco."
+    ],
+    "macete": "Material limpo faz massa forte.",
+    "atencao": "A sujeira reduz a ligação do cimento com a areia."
+   },
+   "dica": "Pense no que atrapalha o cimento de grudar.",
+   "dicaBolso": "Areia limpa: argamassa e concreto fortes.",
+   "fonte": "Autoral (Fuse Aprova). Base: Práticas de construção civil (materiais, traços e alvenaria)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O prumo é uma ferramenta usada para conferir se uma parede está:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "na vertical, sem inclinação."
+    },
+    {
+     "letra": "B",
+     "texto": "na horizontal, bem nivelada."
+    },
+    {
+     "letra": "C",
+     "texto": "em ângulo reto, no canto entre duas paredes."
+    },
+    {
+     "letra": "D",
+     "texto": "com a altura certa do pé-direito."
+    },
+    {
+     "letra": "E",
+     "texto": "com o reboco liso e sem trincas."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O prumo é um peso preso a um fio e usa a força da gravidade para indicar a vertical. O nível é que confere a horizontal e o esquadro confere o ângulo reto, de 90 graus.",
+   "aula": {
+    "titulo": "Prumo, nível e esquadro",
+    "texto": "**Prumo**: confere a **vertical** (parede de pé). **Nível** (bolha ou mangueira): confere a **horizontal**. **Esquadro**: confere o **ângulo reto** (90°). Os três **garantem** que a obra fique **reta, plana e no esquadro**.",
+    "exemplos": [
+     "Usar o prumo para levantar um canto de parede.",
+     "Usar o nível para conferir a fiada do tijolo."
+    ],
+    "macete": "Prumo: vertical; nível: horizontal.",
+    "atencao": "O fio do prumo aponta sempre para o chão, indicando a vertical."
+   },
+   "dica": "O peso pendurado no fio puxa para baixo.",
+   "dicaBolso": "Prumo: confere a vertical.",
+   "fonte": "Autoral (Fuse Aprova). Base: Práticas de construção civil (materiais, traços e alvenaria)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O nível de mangueira funciona porque a água, nas duas pontas da mangueira:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fica sempre com alturas diferentes, mostrando o ponto mais alto."
+    },
+    {
+     "letra": "B",
+     "texto": "congela e marca a altura exata do pé-direito da obra."
+    },
+    {
+     "letra": "C",
+     "texto": "evapora e deixa uma linha marcada na parede."
+    },
+    {
+     "letra": "D",
+     "texto": "sobe até a mesma altura, indicando pontos no mesmo nível."
+    },
+    {
+     "letra": "E",
+     "texto": "muda de cor conforme a altura em que a mangueira está."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Em uma mangueira transparente com água, as duas pontas ficam na mesma altura. Por isso se marcam pontos de mesma altura em paredes distantes, sem aparelhos caros. É o princípio dos vasos comunicantes.",
+   "aula": {
+    "titulo": "Nível de mangueira",
+    "texto": "Com **água** dentro de uma **mangueira transparente**, as **duas pontas** ficam na **mesma altura**. Serve para **marcar o nível** em **pontos distantes**, como em **cômodos diferentes**. A mangueira **não pode ter bolhas de ar**.",
+    "exemplos": [
+     "Marcar a altura da porta nas quatro paredes do cômodo.",
+     "Conferir se os pilares estão na mesma altura."
+    ],
+    "macete": "Água procura o mesmo nível.",
+    "atencao": "Bolhas de ar na mangueira estragam a medida."
+   },
+   "dica": "Pense na água em um tubo em U.",
+   "dicaBolso": "Nível de mangueira: mesma altura nas duas pontas.",
+   "fonte": "Autoral (Fuse Aprova). Base: Práticas de construção civil (materiais, traços e alvenaria)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O triângulo de lados 3, 4 e 5 (por exemplo, 3 m, 4 m e 5 m) é usado na obra para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "marcar a vertical do pilar, no lugar do prumo."
+    },
+    {
+     "letra": "B",
+     "texto": "calcular a quantidade de cimento de cada traço."
+    },
+    {
+     "letra": "C",
+     "texto": "marcar um ângulo reto, de 90 graus."
+    },
+    {
+     "letra": "D",
+     "texto": "medir a altura exata da laje, no pé-direito."
+    },
+    {
+     "letra": "E",
+     "texto": "conferir se o concreto já está seco e curado."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Se um triângulo tem lados de 3, 4 e 5 unidades, o ângulo entre os lados de 3 e 4 é reto, de 90 graus. Esse \"3-4-5\" é muito usado para esquadrejar fundações e paredes.",
+   "aula": {
+    "titulo": "Esquadro com 3-4-5",
+    "texto": "Marque **3 m** em um lado, **4 m** no outro e confira se a **diagonal** mede **5 m**. Se medir 5 m, o **canto é reto** (**90°**). Serve para **marcar o gabarito** da obra e **conferir cantos** de paredes e fundações.",
+    "exemplos": [
+     "Marcar o canto da casa antes de cavar as valas.",
+     "Conferir se dois muros se encontram em ângulo reto."
+    ],
+    "macete": "3-4-5: canto de 90 graus.",
+    "atencao": "A diagonal precisa medir 5 unidades."
+   },
+   "dica": "Pense em como conferir o canto de uma obra só com uma trena.",
+   "dicaBolso": "Triângulo 3-4-5: ângulo reto.",
+   "fonte": "Autoral (Fuse Aprova). Base: Práticas de construção civil (materiais, traços e alvenaria)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na alvenaria de tijolos, as juntas verticais de uma fiada devem ficar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "alinhadas umas sobre as outras, formando linhas retas até o topo."
+    },
+    {
+     "letra": "B",
+     "texto": "desencontradas em relação às da fiada de baixo."
+    },
+    {
+     "letra": "C",
+     "texto": "sem argamassa, para a parede ficar mais leve."
+    },
+    {
+     "letra": "D",
+     "texto": "mais grossas que as juntas horizontais, para secar mais rápido."
+    },
+    {
+     "letra": "E",
+     "texto": "abertas, para que a água da chuva passe pela parede."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Juntas desencontradas, também chamadas de amarração, distribuem os esforços e dão mais resistência à parede. Se as juntas verticais ficam alinhadas, podem surgir trincas.",
+   "aula": {
+    "titulo": "Amarração da alvenaria",
+    "texto": "Assente os tijolos de modo que as **juntas verticais** de uma fiada fiquem **no meio** do tijolo da fiada de baixo. Isso é a **amarração**. As **juntas** devem ficar **bem cheias de argamassa**, com cerca de **1 cm**. Confira o **prumo** e o **nível** a cada fiada.",
+    "exemplos": [
+     "Começar uma fiada com meio tijolo para desencontrar as juntas.",
+     "Conferir o prumo a cada três fiadas."
+    ],
+    "macete": "Junta desencontrada: parede amarrada.",
+    "atencao": "Juntas alinhadas formam uma linha frágil, que pode trincar."
+   },
+   "dica": "Pense em como se coloca um tijolo sobre dois.",
+   "dicaBolso": "Alvenaria: juntas desencontradas.",
+   "fonte": "Autoral (Fuse Aprova). Base: Práticas de construção civil (materiais, traços e alvenaria)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Depois de lançado, o concreto precisa passar pela cura, que consiste em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "secá-lo ao máximo, com sol e vento, para endurecer logo."
+    },
+    {
+     "letra": "B",
+     "texto": "pintar o concreto fresco com tinta, para proteger da chuva."
+    },
+    {
+     "letra": "C",
+     "texto": "retirar a fôrma no mesmo dia, para a laje secar mais rápido."
+    },
+    {
+     "letra": "D",
+     "texto": "molhar uma única vez, no último dia, antes de usar a laje."
+    },
+    {
+     "letra": "E",
+     "texto": "mantê-lo úmido nos primeiros dias, para evitar fissuras."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O concreto ganha resistência por reação do cimento com a água. Se ele seca rápido demais, perde água, racha e fica fraco. A cura úmida, nos primeiros dias, evita isso e é feita molhando a superfície ou cobrindo com lona ou sacos úmidos.",
+   "aula": {
+    "titulo": "Cura do concreto",
+    "texto": "A **cura** é o cuidado de **manter o concreto úmido** nos **primeiros dias** (em geral, **pelo menos 7 dias**). Pode-se **molhar várias vezes ao dia**, usar **lona** ou **manta úmida**. Isso **evita rachaduras** e dá **mais resistência**. **Sol e vento forte** secam o concreto cedo demais.",
+    "exemplos": [
+     "Molhar a laje de manhã e à tarde durante a primeira semana.",
+     "Cobrir o piso novo com lona úmida."
+    ],
+    "macete": "Concreto novo: molhar e proteger.",
+    "atencao": "Concreto não \"seca\": ele endurece com a água."
+   },
+   "dica": "Pense no que o cimento precisa para endurecer.",
+   "dicaBolso": "Cura: manter o concreto úmido nos primeiros dias.",
+   "fonte": "Autoral (Fuse Aprova). Base: Práticas de construção civil (materiais, traços e alvenaria)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Colocar água demais na mistura do concreto causa:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aumento da resistência, pois o cimento se espalha melhor."
+    },
+    {
+     "letra": "B",
+     "texto": "melhora da cura, pois a água ajuda o concreto a endurecer."
+    },
+    {
+     "letra": "C",
+     "texto": "fim das fissuras, pois o concreto fica mais mole."
+    },
+    {
+     "letra": "D",
+     "texto": "aumento da dureza, pois sobra mais cimento na mistura."
+    },
+    {
+     "letra": "E",
+     "texto": "redução da resistência e mais chance de fissuras."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Água em excesso deixa o concreto mais fácil de trabalhar, mas o torna mais poroso e fraco depois que endurece. A quantidade de água deve ser a necessária para a mistura trabalhar bem, nem mais nem menos.",
+   "aula": {
+    "titulo": "Água na mistura",
+    "texto": "A **água em excesso** **enfraquece** o concreto e a argamassa: deixa **poros** e **fissuras**. Coloque **água aos poucos**, até a massa ficar **trabalhável**. **Não** é correto **\"melhorar a massa\"** com água. A **água de cura** é outra coisa: **vem depois** que o concreto endureceu.",
+    "exemplos": [
+     "Misturar a água aos poucos até o ponto da massa.",
+     "Não jogar água no concreto já lançado para facilitar o acabamento."
+    ],
+    "macete": "Água demais, concreto fraco.",
+    "atencao": "A massa mole é fácil de trabalhar, mas resulta em peça fraca."
+   },
+   "dica": "Pense: mais água ajuda ou atrapalha a resistência?",
+   "dicaBolso": "Água demais: concreto mais fraco.",
+   "fonte": "Autoral (Fuse Aprova). Base: Práticas de construção civil (materiais, traços e alvenaria)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A NR-35 (Trabalho em Altura) se aplica a toda atividade com risco de queda e com diferença de nível, em relação ao nível inferior, acima de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0,50 metro do nível inferior, em qualquer atividade."
+    },
+    {
+     "letra": "B",
+     "texto": "2,00 metros do nível inferior."
+    },
+    {
+     "letra": "C",
+     "texto": "5,00 metros do nível inferior, apenas em prédios altos."
+    },
+    {
+     "letra": "D",
+     "texto": "10,00 metros do nível inferior, e só em andaimes."
+    },
+    {
+     "letra": "E",
+     "texto": "1,00 metro do nível inferior, e apenas em telhados."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A NR-35 se aplica a toda atividade com diferença de nível acima de 2,0 m do nível inferior, onde haja risco de queda. Exige treinamento, planejamento e equipamentos de proteção, como cinto de segurança tipo paraquedista e trava-quedas.",
+   "aula": {
+    "titulo": "Trabalho em altura (NR-35)",
+    "texto": "A NR-35 vale para atividade com **diferença de nível acima de 2 metros** do nível inferior e **risco de queda**. O trabalhador precisa de **treinamento**, **avaliação de saúde**, **autorização** e **EPI**: **cinto tipo paraquedista**, **talabarte** e **trava-quedas**, ligados a um **ponto de ancoragem seguro**.",
+    "exemplos": [
+     "Pintar o beiral do telhado a 3 m do chão.",
+     "Usar cinto de segurança preso a um ponto firme."
+    ],
+    "macete": "NR-35: acima de 2 metros.",
+    "atencao": "Cinto comum de cintura não é EPI contra queda em altura."
+   },
+   "dica": "Lembre da medida que a norma usa como limite de diferença de nível.",
+   "dicaBolso": "NR-35: trabalho em altura acima de 2 m.",
+   "fonte": "Autoral (Fuse Aprova). Base: NR-18 e NR-35 (Ministério do Trabalho e Emprego)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Nas bordas de laje e na periferia da obra, a proteção coletiva mais adequada contra queda de pessoas e de materiais é o:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cordão de fita zebrada, sem apoio nem resistência."
+    },
+    {
+     "letra": "B",
+     "texto": "cabo de vassoura amarrado nas pontas do andaime."
+    },
+    {
+     "letra": "C",
+     "texto": "aviso verbal ao trabalhador antes de subir ao andaime."
+    },
+    {
+     "letra": "D",
+     "texto": "guarda-corpo com rodapé nas bordas."
+    },
+    {
+     "letra": "E",
+     "texto": "pano pendurado na borda, apenas para marcar o limite."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A NR-18 exige proteção contra queda de trabalhadores e projeção de materiais na periferia da edificação. Quando feita com guarda-corpo e rodapé, o travessão superior fica a 1,20 m de altura, o intermediário a 0,70 m e o rodapé tem no mínimo 0,15 m, o que impede também a queda de materiais.",
+   "aula": {
+    "titulo": "Proteção coletiva (NR-18)",
+    "texto": "Na obra, a **proteção coletiva** vem antes do EPI. Na **periferia** e nas **bordas de laje**, usa-se **guarda-corpo** (travessão superior a **1,20 m**, **travessão intermediário** a **0,70 m**) com **rodapé** de no mínimo **0,15 m**; também há **redes** de proteção e **tampas** nos buracos. **Andaime** só é montado e usado por **pessoas treinadas**, com **piso completo** e proteção contra queda em todo o perímetro.",
+    "exemplos": [
+     "Guarda-corpo nas bordas da laje do segundo piso.",
+     "Tampa fixa sobre o buraco do elevador."
+    ],
+    "macete": "Borda sem guarda-corpo: risco de queda.",
+    "atencao": "Fita zebrada só avisa: não segura ninguém."
+   },
+   "dica": "Pense na proteção que realmente segura quem encosta.",
+   "dicaBolso": "Borda de laje: guarda-corpo e rodapé.",
+   "fonte": "Autoral (Fuse Aprova). Base: NR-18 e NR-35 (Ministério do Trabalho e Emprego)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O Equipamento de Proteção Individual (EPI) deve ser fornecido ao trabalhador:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "gratuitamente pelo empregador, com CA válido."
+    },
+    {
+     "letra": "B",
+     "texto": "mediante desconto no salário, pois o EPI é de uso pessoal."
+    },
+    {
+     "letra": "C",
+     "texto": "sem CA, bastando o preço baixo e o uso por vários colegas."
+    },
+    {
+     "letra": "D",
+     "texto": "somente depois de um acidente, para evitar o gasto prévio."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas se o trabalhador pedir por escrito ao fiscal da obra."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A NR-6 obriga o empregador a fornecer EPI adequado ao risco, gratuitamente, em perfeito estado e com Certificado de Aprovação (CA) do Ministério do Trabalho. O trabalhador deve usar, guardar e conservar, e comunicar qualquer defeito.",
+   "aula": {
+    "titulo": "EPI na obra",
+    "texto": "O empregador **fornece o EPI** **de graça**, **adequado ao risco** e com **CA válido**. O trabalhador **deve usar**, **conservar** e **avisar** se estiver **danificado**. EPI básico: **capacete**, **bota**, **luvas**, **óculos** e **protetor auricular**; em altura, **cinto paraquedista**. O EPI **não substitui** a **proteção coletiva**.",
+    "exemplos": [
+     "Capacete e bota entregues no primeiro dia de trabalho.",
+     "Troca da luva rasgada, sem custo."
+    ],
+    "macete": "EPI: de graça e com CA.",
+    "atencao": "Sem CA, o equipamento não é aprovado para uso."
+   },
+   "dica": "Quem paga e o que garante a qualidade do equipamento?",
+   "dicaBolso": "EPI: fornecido pelo empregador, com CA.",
+   "fonte": "Autoral (Fuse Aprova). Base: NR-18 e NR-35 (Ministério do Trabalho e Emprego)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Um trabalhador vai carregar sacos de cimento e areia por muitas horas. Para evitar problemas de coluna, a melhor conduta é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "curvar as costas e manter os joelhos retos para pegar o peso mais rápido."
+    },
+    {
+     "letra": "B",
+     "texto": "carregar o peso longe do corpo, com os braços esticados."
+    },
+    {
+     "letra": "C",
+     "texto": "dobrar os joelhos, manter a coluna reta e carregar o peso junto ao corpo."
+    },
+    {
+     "letra": "D",
+     "texto": "torcer o tronco enquanto levanta o saco, para ganhar tempo."
+    },
+    {
+     "letra": "E",
+     "texto": "carregar o maior peso possível de uma vez, para poupar viagens."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Para levantar peso com segurança: dobrar os joelhos, manter a coluna reta, segurar a carga perto do corpo e evitar torcer o tronco. Quando o peso for grande, deve-se pedir ajuda ou usar carrinho.",
+   "aula": {
+    "titulo": "Levantar peso com segurança",
+    "texto": "Ao levantar peso: **agache dobrando os joelhos**, mantenha a **coluna reta**, **segure a carga junto ao corpo** e **use as pernas**. **Evite torcer** o tronco. Se for muito pesado, **peça ajuda** ou use **carrinho de mão**. A **ergonomia** previne **dores e lesões**.",
+    "exemplos": [
+     "Usar carrinho de mão para levar areia.",
+     "Pedir ajuda para erguer uma viga pesada."
+    ],
+    "macete": "Joelhos dobrados, coluna reta.",
+    "atencao": "O peso perto do corpo cansa menos a coluna."
+   },
+   "dica": "Quem faz a força: as costas ou as pernas?",
+   "dicaBolso": "Carga: joelhos dobrados e coluna reta.",
+   "fonte": "Autoral (Fuse Aprova). Base: NR-18 e NR-35 (Ministério do Trabalho e Emprego)",
+   "dificuldade": 1
+  }
+ ]
+}

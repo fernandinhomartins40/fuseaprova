@@ -1,0 +1,1651 @@
+{
+ "assunto": "saude-sanitario-saneamento",
+ "nome": "Saneamento, meio ambiente e Código de Saúde do Paraná",
+ "cargos": [
+  "101"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "De acordo com a Lei nº 11.445/2007, o saneamento básico é o conjunto de serviços públicos, infraestruturas e instalações operacionais de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "abastecimento de água potável, distribuição de energia elétrica, telefonia e transporte coletivo urbano."
+    },
+    {
+     "letra": "B",
+     "texto": "esgotamento sanitário e tratamento de águas, restritos às áreas urbanas dos municípios de grande porte."
+    },
+    {
+     "letra": "C",
+     "texto": "água potável, esgotamento sanitário, limpeza urbana com manejo de resíduos sólidos e drenagem pluvial."
+    },
+    {
+     "letra": "D",
+     "texto": "coleta de resíduos domiciliares, apenas, executada diretamente pelo poder público municipal."
+    },
+    {
+     "letra": "E",
+     "texto": "drenagem de rodovias, pavimentação de vias urbanas e iluminação pública nos centros urbanos."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 3º, I, define saneamento básico como o conjunto dos quatro serviços: água potável, esgotamento sanitário, limpeza urbana com manejo de resíduos sólidos e drenagem e manejo de águas pluviais urbanas. Energia, telefonia, iluminação e pavimentação não fazem parte.",
+   "aula": {
+    "titulo": "Os quatro serviços do saneamento",
+    "texto": "O **saneamento básico** reúne quatro serviços: **abastecimento de água potável**, **esgotamento sanitário**, **limpeza urbana e manejo de resíduos sólidos** e **drenagem e manejo de águas pluviais urbanas** (art. 3º, I, com os arts. 3º-A a 3º-D detalhando cada um). Valem para áreas urbanas e rurais.",
+    "exemplos": [
+     "Captação, tratamento e distribuição de água: abastecimento.",
+     "Coleta e tratamento do esgoto: esgotamento sanitário."
+    ],
+    "macete": "Saneamento: água, esgoto, lixo e chuva.",
+    "atencao": "Energia e iluminação não são saneamento básico."
+   },
+   "dica": "Pense nos quatro serviços ligados à água e ao lixo.",
+   "dicaBolso": "Saneamento básico: água, esgoto, resíduos e drenagem.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 11.445/2007 (redação da Lei nº 14.026/2020), art. 3º, I",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Quanto à titularidade dos serviços públicos de saneamento básico de interesse local, a Lei nº 11.445/2007 estabelece que ela é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "exclusiva da União, que a delega por contrato aos Estados e Municípios."
+    },
+    {
+     "letra": "B",
+     "texto": "do Município, diretamente ou em gestão associada, como em consórcios."
+    },
+    {
+     "letra": "C",
+     "texto": "dos Estados, sempre que o serviço envolver mais de um bairro."
+    },
+    {
+     "letra": "D",
+     "texto": "da empresa estadual de saneamento, quando já existir contrato vigente."
+    },
+    {
+     "letra": "E",
+     "texto": "do Distrito Federal, apenas, e não se estende aos demais entes federativos."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 8º atribui aos Municípios (e ao Distrito Federal) a titularidade nos serviços de interesse local. Nas regiões metropolitanas, aglomerações urbanas e microrregiões, o interesse comum é compartilhado com o Estado, por lei complementar estadual.",
+   "aula": {
+    "titulo": "Titularidade do saneamento",
+    "texto": "O **art. 8º** estabelece que os **Municípios e o DF** são titulares dos serviços de **interesse local**. Em **regiões metropolitanas, aglomerações urbanas e microrregiões** (instituídas por lei complementar estadual), a titularidade é **compartilhada** com o **Estado**, no **interesse comum**. O titular pode atuar em **gestão associada** (consórcio público ou convênio de cooperação).",
+    "exemplos": [
+     "Município pequeno que presta o serviço de água por autarquia própria.",
+     "Consórcio público intermunicipal para o manejo de resíduos."
+    ],
+    "macete": "Interesse local: município é o titular.",
+    "atencao": "Ter contrato com empresa estadual não transfere a titularidade."
+   },
+   "dica": "Pense em qual ente está mais perto do serviço local.",
+   "dicaBolso": "Titular do saneamento local: o Município.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 11.445/2007 (redação da Lei nº 14.026/2020), art. 8º",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O art. 11-B da Lei nº 11.445/2007, incluído pela Lei nº 14.026/2020, exige que os contratos de prestação prevejam, até 31 de dezembro de 2033, a meta de atendimento de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "90% da população com água potável e 99% com coleta e tratamento de esgotos."
+    },
+    {
+     "letra": "B",
+     "texto": "100% da população com água potável e 100% com coleta de esgotos."
+    },
+    {
+     "letra": "C",
+     "texto": "80% da população com água potável e 60% com tratamento de esgotos."
+    },
+    {
+     "letra": "D",
+     "texto": "95% da população com água potável e 85% com coleta de esgotos."
+    },
+    {
+     "letra": "E",
+     "texto": "99% da população com água potável e 90% com coleta e tratamento de esgotos."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A meta de universalização é de 99% para água potável e 90% para coleta e tratamento de esgotos até 31/12/2033. Em prestação regionalizada, o prazo pode ser prorrogado até 2040, se houver inviabilidade econômico-financeira comprovada.",
+   "aula": {
+    "titulo": "Metas de universalização",
+    "texto": "Os contratos devem **assegurar** até **31/12/2033** o atendimento de **99%** da população com **água potável** e de **90%** com **coleta e tratamento de esgotos**. Também devem prever metas de **não intermitência** do abastecimento, **redução de perdas** e **melhoria do tratamento**. O prazo pode ir até **1º/1/2040** em casos de inviabilidade econômico-financeira, com anuência da agência reguladora.",
+    "exemplos": [
+     "Contrato de concessão com cláusula de 99% de água até 2033.",
+     "Cláusula de redução de perdas na distribuição."
+    ],
+    "macete": "99 para a água, 90 para o esgoto, até 2033.",
+    "atencao": "A água tem a meta mais alta do que o esgoto."
+   },
+   "dica": "Qual serviço tem a meta maior?",
+   "dicaBolso": "Metas até 2033: 99% água, 90% esgoto.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 11.445/2007 (redação da Lei nº 14.026/2020), art. 11-B",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Lei nº 14.026/2020 atribuiu à Agência Nacional de Águas e Saneamento Básico (ANA) a competência de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "prestar diretamente os serviços de água e esgoto nos municípios pequenos."
+    },
+    {
+     "letra": "B",
+     "texto": "fixar as tarifas aplicáveis em cada município, no lugar do titular."
+    },
+    {
+     "letra": "C",
+     "texto": "fiscalizar a limpeza das ruas e a coleta de lixo nos bairros."
+    },
+    {
+     "letra": "D",
+     "texto": "instituir normas de referência para a regulação do saneamento básico."
+    },
+    {
+     "letra": "E",
+     "texto": "conceder a licença sanitária de todos os estabelecimentos do país."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A ANA passou a editar normas de referência nacionais para a regulação do saneamento, que as agências reguladoras locais devem observar. A regulação concreta, como a fixação de tarifas, continua a cargo da entidade reguladora definida pelo titular.",
+   "aula": {
+    "titulo": "ANA e normas de referência",
+    "texto": "Pela **Lei 14.026/2020**, a **ANA** passou a instituir **normas de referência** para a regulação do saneamento (art. 4º-A da Lei 11.445). Elas tratam de qualidade, **padronização dos contratos**, **metas**, **tarifas** e **regulação econômica**. A regulação direta continua com a **entidade reguladora** definida pelo **titular** do serviço.",
+    "exemplos": [
+     "Uma agência reguladora municipal aplica a norma de referência da ANA.",
+     "Modelo nacional de contrato de concessão."
+    ],
+    "macete": "ANA: norma de referência, não regulação local.",
+    "atencao": "A ANA não presta o serviço nem fixa a tarifa de cada município."
+   },
+   "dica": "Pense em padronização nacional.",
+   "dicaBolso": "ANA: normas de referência para o saneamento.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 11.445/2007 (redação da Lei nº 14.026/2020), art. 4º-A",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Com a redação da Lei nº 14.026/2020, a prestação dos serviços de saneamento por entidade que não integre a administração do titular depende de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "contrato de concessão, precedido de licitação, vedado o contrato de programa."
+    },
+    {
+     "letra": "B",
+     "texto": "contrato de programa, firmado sem licitação, com a empresa estadual de saneamento do Estado."
+    },
+    {
+     "letra": "C",
+     "texto": "convênio de cooperação, sem prazo determinado e sem metas."
+    },
+    {
+     "letra": "D",
+     "texto": "termo de parceria, com dispensa de licitação por interesse público."
+    },
+    {
+     "letra": "E",
+     "texto": "autorização verbal do prefeito, desde que o serviço seja essencial."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 10 exige contrato de concessão, mediante prévia licitação, e veda o contrato de programa, convênio, termo de parceria ou outros instrumentos de natureza precária. Antes da reforma, os contratos de programa eram muito usados com empresas estaduais.",
+   "aula": {
+    "titulo": "Contratos de prestação",
+    "texto": "O **art. 10** exige **contrato de concessão** com **prévia licitação** quando o prestador não integra a administração do titular. **Fica vedada** a disciplina por **contrato de programa, convênio, termo de parceria** ou instrumentos **precários**. Os contratos devem trazer **metas de universalização** e **sustentabilidade econômico-financeira**.",
+    "exemplos": [
+     "Município abre licitação de concessão do esgotamento sanitário.",
+     "Prestação por autarquia do próprio município não exige concessão."
+    ],
+    "macete": "Fora da administração: concessão com licitação.",
+    "atencao": "Contrato de programa foi vedado pela reforma de 2020."
+   },
+   "dica": "Qual instrumento a lei passou a proibir?",
+   "dicaBolso": "Concessão com licitação; contrato de programa vedado.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 11.445/2007 (redação da Lei nº 14.026/2020), art. 10",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "A drenagem e o manejo de águas pluviais urbanas podem ter sua sustentabilidade econômico-financeira assegurada, nos termos da Lei nº 11.445/2007, por meio de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tarifas obrigatórias, cobradas apenas dos moradores de áreas alagáveis ou de risco de enchente."
+    },
+    {
+     "letra": "B",
+     "texto": "doações voluntárias de empresas privadas, sem previsão em lei."
+    },
+    {
+     "letra": "C",
+     "texto": "multas aplicadas às concessionárias de água e de esgoto."
+    },
+    {
+     "letra": "D",
+     "texto": "receitas exclusivas da venda de água de reúso à população."
+    },
+    {
+     "letra": "E",
+     "texto": "tributos, inclusive taxas, em conformidade com o regime de prestação do serviço."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 29 prevê remuneração por tarifas e preços públicos, preferencialmente, no abastecimento de água e esgotamento, taxas ou tarifas na limpeza urbana e manejo de resíduos e tributos, inclusive taxas, na drenagem de águas pluviais. As demais fontes citadas não são o modelo legal.",
+   "aula": {
+    "titulo": "Cobrança pelos serviços",
+    "texto": "Pelo **art. 29**, a **sustentabilidade econômico-financeira** é assegurada, sempre que possível, por remuneração: **água e esgoto** (preferencialmente **tarifas** e preços públicos), **limpeza urbana e resíduos** (**taxas ou tarifas** e outros preços públicos) e **drenagem** (**tributos**, inclusive **taxas**). Há **subsídios** possíveis para a população de baixa renda.",
+    "exemplos": [
+     "Taxa de resíduos sólidos cobrada junto ao IPTU.",
+     "Tarifa de água medida por hidrômetro."
+    ],
+    "macete": "Água/esgoto: tarifa; lixo: taxa ou tarifa; chuva: tributo.",
+    "atencao": "Drenagem não é cobrada por tarifa individual de consumo."
+   },
+   "dica": "Quem usa 'a chuva' individualmente?",
+   "dicaBolso": "Drenagem: custeada por tributos, inclusive taxas.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 11.445/2007 (redação da Lei nº 14.026/2020), art. 29",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "A ordem de prioridade na gestão e gerenciamento de resíduos sólidos, segundo a Lei nº 12.305/2010, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "reciclagem, reutilização, redução, não geração, tratamento e disposição final ambientalmente adequada."
+    },
+    {
+     "letra": "B",
+     "texto": "tratamento, disposição final, reciclagem, reutilização, redução e não geração."
+    },
+    {
+     "letra": "C",
+     "texto": "não geração, redução, reutilização, reciclagem, tratamento e disposição final dos rejeitos."
+    },
+    {
+     "letra": "D",
+     "texto": "disposição final, tratamento, redução, reutilização, reciclagem e não geração."
+    },
+    {
+     "letra": "E",
+     "texto": "redução, reciclagem, não geração, tratamento, reutilização e disposição final."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 9º fixa a ordem: não geração, redução, reutilização, reciclagem, tratamento dos resíduos sólidos e disposição final ambientalmente adequada dos rejeitos. A prioridade é evitar gerar resíduos, e não apenas reciclá-los.",
+   "aula": {
+    "titulo": "Hierarquia dos resíduos",
+    "texto": "A **ordem de prioridade** do **art. 9º** é: **1) não geração**, **2) redução**, **3) reutilização**, **4) reciclagem**, **5) tratamento** dos resíduos sólidos e **6) disposição final ambientalmente adequada dos rejeitos**. O melhor resíduo é o que **não é gerado**.",
+    "exemplos": [
+     "Recusar sacolas descartáveis: não geração.",
+     "Reaproveitar uma embalagem em casa: reutilização."
+    ],
+    "macete": "Não gera, reduz, reutiliza, recicla, trata, aterra.",
+    "atencao": "Reciclar vem depois de não gerar, reduzir e reutilizar."
+   },
+   "dica": "O primeiro passo é evitar o resíduo.",
+   "dicaBolso": "Prioridade: não geração vem antes da reciclagem.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 12.305/2010 (Política Nacional de Resíduos Sólidos), art. 9º",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a Lei nº 12.305/2010, rejeitos são os resíduos sólidos que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "podem ser reciclados e comercializados por catadores organizados em cooperativas ou associações."
+    },
+    {
+     "letra": "B",
+     "texto": "são gerados exclusivamente em hospitais e laboratórios, com risco biológico."
+    },
+    {
+     "letra": "C",
+     "texto": "resultam apenas da construção civil e devem ir para a coleta convencional."
+    },
+    {
+     "letra": "D",
+     "texto": "que, esgotadas as opções de tratamento e recuperação, só admitem disposição final adequada."
+    },
+    {
+     "letra": "E",
+     "texto": "são os resíduos orgânicos que podem ser transformados em adubo."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 3º, XV, define rejeitos como resíduos que, após esgotadas as possibilidades de tratamento e recuperação por processos tecnológicos disponíveis e economicamente viáveis, não têm outra possibilidade além da disposição final adequada. Resíduos recicláveis ou compostáveis não são rejeitos.",
+   "aula": {
+    "titulo": "Resíduos x rejeitos",
+    "texto": "**Resíduo sólido** é todo material descartado cujo destino pode ser reaproveitamento ou tratamento. **Rejeito** é o resíduo que, **esgotadas as opções viáveis de tratamento e recuperação**, só pode ter **disposição final ambientalmente adequada**, como o **aterro sanitário**. Só rejeitos devem ir ao aterro.",
+    "exemplos": [
+     "Papel limpo é resíduo reciclável, e não rejeito.",
+     "Resíduo contaminado sem possibilidade de recuperação viável: rejeito."
+    ],
+    "macete": "Rejeito: o que sobrou, sem reaproveitamento.",
+    "atencao": "Reciclável e compostável não são rejeitos."
+   },
+   "dica": "Pense no que só tem destino no aterro.",
+   "dicaBolso": "Rejeito: só admite disposição final adequada.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 12.305/2010 (Política Nacional de Resíduos Sólidos), art. 3º, XV",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A responsabilidade compartilhada pelo ciclo de vida dos produtos, prevista na Lei nº 12.305/2010, abrange:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "toda a cadeia: fabricantes, comerciantes, consumidores e titulares da limpeza urbana."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas o gerador do resíduo, que responde sozinho pelo seu destino final e pelos custos."
+    },
+    {
+     "letra": "C",
+     "texto": "somente os Municípios, responsáveis pela coleta e pela destinação final."
+    },
+    {
+     "letra": "D",
+     "texto": "exclusivamente os fabricantes, desobrigando consumidores e comerciantes."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas o Estado, por meio do órgão ambiental competente."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A responsabilidade compartilhada é um conjunto de atribuições individualizadas e encadeadas de fabricantes, importadores, distribuidores, comerciantes, consumidores e titulares dos serviços de limpeza urbana, para reduzir o volume de resíduos e os impactos ambientais ao longo do ciclo de vida do produto.",
+   "aula": {
+    "titulo": "Responsabilidade compartilhada",
+    "texto": "A **responsabilidade compartilhada** envolve **toda a cadeia**: **fabricantes, importadores, distribuidores, comerciantes, consumidores** e **titulares dos serviços públicos de limpeza urbana**. Cada um tem **deveres próprios** (por exemplo, o consumidor deve **acondicionar** e **separar** os resíduos, e devolver os produtos sujeitos à **logística reversa**).",
+    "exemplos": [
+     "Consumidor devolve pilhas usadas ao comerciante.",
+     "Fabricante recolhe embalagens após o uso."
+    ],
+    "macete": "Resíduo é problema de toda a cadeia.",
+    "atencao": "Não é só do município nem só do gerador."
+   },
+   "dica": "Quem participa do ciclo de vida do produto?",
+   "dicaBolso": "Responsabilidade compartilhada: toda a cadeia.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 12.305/2010 (Política Nacional de Resíduos Sólidos), art. 3º, XVII",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Estão sujeitos à logística reversa obrigatória, nos termos do art. 33 da Lei nº 12.305/2010:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "restos de alimentos, folhas de poda, embalagens de papel higiênico e papel toalha usado."
+    },
+    {
+     "letra": "B",
+     "texto": "agrotóxicos, pilhas, pneus, óleos lubrificantes, lâmpadas e eletroeletrônicos."
+    },
+    {
+     "letra": "C",
+     "texto": "entulho de obras, madeira de demolição e resíduos de varrição."
+    },
+    {
+     "letra": "D",
+     "texto": "fraldas descartáveis, absorventes e papéis sanitários usados."
+    },
+    {
+     "letra": "E",
+     "texto": "jornais, revistas e caixas de papelão limpas e secas."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 33 obriga fabricantes, importadores, distribuidores e comerciantes a estruturarem a logística reversa de agrotóxicos e embalagens, pilhas e baterias, pneus, óleos lubrificantes, lâmpadas e eletroeletrônicos. Orgânicos, entulho e papéis não estão nesse rol.",
+   "aula": {
+    "titulo": "Logística reversa",
+    "texto": "A **logística reversa** é o conjunto de ações para **recolher os resíduos e devolvê-los ao setor empresarial**. É **obrigatória** para: **agrotóxicos** (e embalagens), **pilhas e baterias**, **pneus**, **óleos lubrificantes**, **lâmpadas fluorescentes, de vapor de sódio e mercúrio e de luz mista**, e **produtos eletroeletrônicos** (art. 33). Pode ser estendida a embalagens por acordo setorial.",
+    "exemplos": [
+     "Pneu usado devolvido à revendedora.",
+     "Lâmpada fluorescente entregue em ponto de coleta."
+    ],
+    "macete": "Reversa: pilha, pneu, lâmpada, óleo, eletrônico, agrotóxico.",
+    "atencao": "A obrigação recai sobre o setor produtivo e comercial."
+   },
+   "dica": "Pense em produtos perigosos ou de difícil descarte.",
+   "dicaBolso": "Logística reversa: pilhas, pneus, lâmpadas, óleos, eletrônicos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 12.305/2010 (Política Nacional de Resíduos Sólidos), art. 33",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Quanto à origem, os resíduos gerados em hospitais, clínicas e unidades de saúde são classificados pela Lei nº 12.305/2010 como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "resíduos domiciliares especiais, de coleta pública comum."
+    },
+    {
+     "letra": "B",
+     "texto": "resíduos industriais, de responsabilidade do Estado."
+    },
+    {
+     "letra": "C",
+     "texto": "resíduos de limpeza urbana, recolhidos pelo serviço de varrição."
+    },
+    {
+     "letra": "D",
+     "texto": "resíduos de serviços de saúde."
+    },
+    {
+     "letra": "E",
+     "texto": "resíduos agrossilvopastoris, regidos por norma própria."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 13, I, 'g', classifica como resíduos de serviços de saúde os gerados nesses serviços, conforme regulamento e normas do Sisnama e do SNVS. A periculosidade é outro critério, e pode haver resíduos perigosos e não perigosos nesse grupo.",
+   "aula": {
+    "titulo": "Classificação dos resíduos",
+    "texto": "O **art. 13** classifica os resíduos **quanto à origem** (**domiciliares, de limpeza urbana, sólidos urbanos, de estabelecimentos comerciais, de serviços de saneamento, industriais, de serviços de saúde, da construção civil, agrossilvopastoris, de transportes e de mineração**) e **quanto à periculosidade** (**perigosos** e **não perigosos**). Os **resíduos de serviços de saúde** seguem as normas do **Sisnama** e do **SNVS**.",
+    "exemplos": [
+     "Seringas descartadas em um hospital: resíduo de serviço de saúde.",
+     "Entulho de reforma: resíduo da construção civil."
+    ],
+    "macete": "Origem: hospital = serviço de saúde.",
+    "atencao": "Origem e periculosidade são critérios diferentes."
+   },
+   "dica": "O nome já diz de onde vem o resíduo.",
+   "dicaBolso": "Hospital gera resíduo de serviço de saúde.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 12.305/2010 (Política Nacional de Resíduos Sólidos), art. 13",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com a Política Nacional de Resíduos Sólidos, a disposição final ambientalmente adequada de rejeitos consiste em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "distribuí-los em aterros, com normas operacionais que evitem danos à saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "queimá-los a céu aberto, em local afastado das residências."
+    },
+    {
+     "letra": "C",
+     "texto": "lançá-los in natura em áreas de várzea ou de mata, longe de áreas urbanas e de mananciais."
+    },
+    {
+     "letra": "D",
+     "texto": "depositá-los em lixões, desde que cercados e com vigilância."
+    },
+    {
+     "letra": "E",
+     "texto": "descartá-los em corpos d'água, em locais de grande vazão."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 3º, VIII, define disposição final ambientalmente adequada como a distribuição ordenada de rejeitos em aterros, com normas operacionais que evitem danos à saúde pública e à segurança e minimizem impactos ambientais. O art. 47 proíbe o lançamento a céu aberto e a queima a céu aberto.",
+   "aula": {
+    "titulo": "Aterro sanitário x lixão",
+    "texto": "A **disposição final adequada** é o **aterro sanitário**, com **impermeabilização do solo**, **drenagem e tratamento do chorume** e **controle de gases**. São **proibidos** o **lançamento in natura a céu aberto** (**lixão**) e a **queima a céu aberto** (art. 47). Com a **Lei 14.026/2020**, o prazo para municípios com **menos de 50 mil habitantes** (Censo 2010) foi **2 de agosto de 2024**, se cumpridos certos requisitos.",
+    "exemplos": [
+     "Aterro com manta impermeável e coleta do chorume: adequado.",
+     "Lixão com queima de resíduos: proibido."
+    ],
+    "macete": "Aterro sim; lixão e queima, nunca.",
+    "atencao": "Cercar o lixão não o torna legal."
+   },
+   "dica": "O que evita contaminação do solo e da água?",
+   "dicaBolso": "Rejeito vai para aterro, não para lixão.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 12.305/2010 (Política Nacional de Resíduos Sólidos), arts. 3º, VIII, 47 e 54",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Lei nº 12.305/2010, a elaboração do Plano Municipal de Gestão Integrada de Resíduos Sólidos é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "facultativa, e sua ausência não interfere no acesso a recursos federais destinados ao setor."
+    },
+    {
+     "letra": "B",
+     "texto": "exigida apenas dos Municípios com mais de 500 mil habitantes."
+    },
+    {
+     "letra": "C",
+     "texto": "condição para acessar recursos da União destinados à limpeza urbana e ao manejo de resíduos."
+    },
+    {
+     "letra": "D",
+     "texto": "de responsabilidade exclusiva do governo federal, sem a participação do Município."
+    },
+    {
+     "letra": "E",
+     "texto": "dispensada, caso o serviço seja prestado por empresa privada."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 18 condiciona o acesso a recursos da União, para limpeza urbana e manejo de resíduos, à elaboração do plano municipal de gestão integrada. Municípios com menos de 20 mil habitantes, em certos casos, podem ter plano simplificado, conforme o conteúdo mínimo previsto em lei.",
+   "aula": {
+    "titulo": "Plano municipal de resíduos",
+    "texto": "O **PMGIRS** é **exigido** (art. 18) como **condição para acesso a recursos da União** para **limpeza urbana e manejo de resíduos**. Deve conter **diagnóstico**, **metas**, **programas de coleta seletiva** e **logística reversa**, **inclusão de catadores** e **regras de transporte e gerenciamento**. Municípios pequenos podem ter **conteúdo simplificado**.",
+    "exemplos": [
+     "Município elabora o PMGIRS para pleitear recurso federal.",
+     "O plano prevê a inclusão social dos catadores."
+    ],
+    "macete": "Sem plano municipal, sem recurso federal.",
+    "atencao": "Contratar empresa privada não dispensa o plano."
+   },
+   "dica": "Qual benefício depende do plano?",
+   "dicaBolso": "PMGIRS: condição para recursos da União.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 12.305/2010 (Política Nacional de Resíduos Sólidos), art. 18",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Lei nº 12.305/2010, a reutilização de resíduos sólidos é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a transformação dos resíduos em insumos ou novos produtos, com alteração de suas propriedades."
+    },
+    {
+     "letra": "B",
+     "texto": "o aproveitamento sem transformação biológica, física ou físico-química, observadas as normas."
+    },
+    {
+     "letra": "C",
+     "texto": "a queima do resíduo em usinas, com geração de energia."
+    },
+    {
+     "letra": "D",
+     "texto": "a separação prévia dos resíduos conforme sua composição, para coleta."
+    },
+    {
+     "letra": "E",
+     "texto": "a devolução de produtos ao fabricante, após o uso pelo consumidor."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 3º, XVIII, define reutilização como o aproveitamento sem transformação. A transformação com alteração de propriedades é a reciclagem, a separação prévia é a coleta seletiva e a devolução ao fabricante é a logística reversa.",
+   "aula": {
+    "titulo": "Reutilização x reciclagem",
+    "texto": "**Reutilização**: aproveitar o resíduo **sem transformação** (usar de novo um pote de vidro). **Reciclagem**: **transformação** do resíduo, com **alteração de propriedades físicas, físico-químicas ou biológicas**, em **insumos ou novos produtos**. **Coleta seletiva**: coleta de resíduos **previamente separados**. **Logística reversa**: **retorno** ao setor empresarial.",
+    "exemplos": [
+     "Reutilizar um pote de vidro como porta-objetos.",
+     "Reciclar garrafas PET em fibra para tecido."
+    ],
+    "macete": "Reutilizar não transforma; reciclar transforma.",
+    "atencao": "Reciclagem altera as propriedades do material."
+   },
+   "dica": "O que muda ou não muda no material?",
+   "dicaBolso": "Reutilização: uso de novo, sem transformar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 12.305/2010 (Política Nacional de Resíduos Sólidos), art. 3º, XIV e XVIII",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Portaria GM/MS nº 888/2021 define água potável como aquela que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tem aparência límpida, sem cor e sem cheiro, independentemente de análises."
+    },
+    {
+     "letra": "B",
+     "texto": "é fervida antes do consumo, em qualquer sistema de abastecimento ou solução alternativa."
+    },
+    {
+     "letra": "C",
+     "texto": "vem de poço profundo, por ser considerada de melhor qualidade."
+    },
+    {
+     "letra": "D",
+     "texto": "passou por filtro doméstico de barro ou de carvão ativado."
+    },
+    {
+     "letra": "E",
+     "texto": "atende ao padrão de potabilidade estabelecido na norma e não oferece riscos à saúde."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A água potável é a que atende ao padrão de potabilidade e não oferece riscos à saúde (art. 5º, II). Aparência, ferver ou filtrar em casa não garantem, por si só, o atendimento ao padrão, que exige monitoramento laboratorial.",
+   "aula": {
+    "titulo": "Água potável",
+    "texto": "**Água para consumo humano** é a água potável destinada à **ingestão**, **preparação de alimentos** e **higiene pessoal**, independentemente da origem. **Água potável** é a que atende ao **padrão de potabilidade** da Portaria 888/2021 e **não oferece riscos à saúde**. O padrão trata de **parâmetros microbiológicos, físico-químicos, radioativos e organolépticos**.",
+    "exemplos": [
+     "Água de aparência límpida pode ter contaminação microbiológica.",
+     "O padrão é verificado por análises laboratoriais."
+    ],
+    "macete": "Potável: padrão atendido e sem risco.",
+    "atencao": "Água clara não é, necessariamente, potável."
+   },
+   "dica": "Pense em padrão e em risco, não em aparência.",
+   "dicaBolso": "Água potável: atende ao padrão e não oferece risco.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria GM/MS nº 888/2021 (Anexo XX da Portaria de Consolidação GM/MS nº 5/2017), art. 5º, II",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na Portaria GM/MS nº 888/2021, a solução alternativa coletiva (SAC) de abastecimento de água para consumo humano é a modalidade que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "atende a um único domicílio residencial, incluindo seus agregados familiares."
+    },
+    {
+     "letra": "B",
+     "texto": "consiste em instalação com rede de distribuição e ligações prediais."
+    },
+    {
+     "letra": "C",
+     "texto": "fornece água exclusivamente em carros-pipa, a pedido da vigilância."
+    },
+    {
+     "letra": "D",
+     "texto": "é feita apenas por poços artesianos de uso exclusivo da indústria."
+    },
+    {
+     "letra": "E",
+     "texto": "abastece mais de uma família com captação própria, sem rede de distribuição."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O SAA é instalação coletiva com captação, tratamento e distribuição por rede até as ligações prediais. A SAC abastece coletivamente, mas sem rede de distribuição, e a SAI atende a um domicílio com uma única família.",
+   "aula": {
+    "titulo": "SAA, SAC e SAI",
+    "texto": "**SAA** (sistema de abastecimento de água): instalação coletiva composta de **captação, tratamento, reservação e rede de distribuição**, até as **ligações prediais**. **SAC** (solução alternativa coletiva): abastecimento **coletivo, sem rede de distribuição** (por exemplo, poço comunitário com distribuição simples). **SAI** (solução alternativa individual): atende **um domicílio** com **uma única família**.",
+    "exemplos": [
+     "Rede pública da cidade: SAA.",
+     "Poço de uma única residência rural: SAI."
+    ],
+    "macete": "SAA tem rede; SAC não tem rede; SAI é um domicílio.",
+    "atencao": "SAI é individual; SAC é coletiva."
+   },
+   "dica": "A diferença está na rede e no número de famílias.",
+   "dicaBolso": "SAC: coletiva, sem rede de distribuição.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria GM/MS nº 888/2021 (Anexo XX da Portaria de Consolidação GM/MS nº 5/2017), art. 5º",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Portaria GM/MS nº 888/2021, o teor mínimo de cloro residual livre exigido em toda a extensão do sistema de distribuição é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0,05 mg/L."
+    },
+    {
+     "letra": "B",
+     "texto": "1,0 mg/L."
+    },
+    {
+     "letra": "C",
+     "texto": "5,0 mg/L."
+    },
+    {
+     "letra": "D",
+     "texto": "0,2 mg/L."
+    },
+    {
+     "letra": "E",
+     "texto": "0,01 mg/L."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A Portaria exige manter, no mínimo, 0,2 mg/L de cloro residual livre em toda a extensão do sistema de distribuição e nos pontos de consumo, como barreira contra a contaminação na rede. O valor de 5 mg/L é um valor máximo permitido do parâmetro, e não o mínimo exigido.",
+   "aula": {
+    "titulo": "Cloro residual livre",
+    "texto": "A água distribuída deve manter **cloro residual livre mínimo de 0,2 mg/L** em **toda a rede** e nos **pontos de consumo** (art. 32, com valores alternativos para cloro combinado e dióxido de cloro). O **residual** protege a água contra **recontaminação** na rede. A concentração **máxima** é limitada pelos **VMP** (valor máximo permitido) da norma.",
+    "exemplos": [
+     "Medição em torneira de escola com 0,3 mg/L: atende.",
+     "Medição com 0,05 mg/L: abaixo do mínimo."
+    ],
+    "macete": "Cloro residual mínimo: dois décimos (0,2).",
+    "atencao": "Mínimo e máximo são valores diferentes na norma."
+   },
+   "dica": "É um número pequeno, em décimos.",
+   "dicaBolso": "Cloro residual livre mínimo: 0,2 mg/L.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria GM/MS nº 888/2021 (Anexo XX da Portaria de Consolidação GM/MS nº 5/2017), art. 32",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O padrão microbiológico da Portaria GM/MS nº 888/2021 para Escherichia coli na água tratada, na saída do tratamento e no sistema de distribuição, é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "até 10 UFC em 100 mL de amostra."
+    },
+    {
+     "letra": "B",
+     "texto": "até 100 UFC em 100 mL de amostra."
+    },
+    {
+     "letra": "C",
+     "texto": "ausência em 100 mL de amostra."
+    },
+    {
+     "letra": "D",
+     "texto": "até 1 UFC em 1 mL de amostra."
+    },
+    {
+     "letra": "E",
+     "texto": "presença tolerada em duas amostras mensais."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A E. coli é o indicador de contaminação fecal e deve estar ausente em 100 mL de amostra de água tratada. Qualquer resultado positivo exige ações corretivas e novas coletas.",
+   "aula": {
+    "titulo": "E. coli na água",
+    "texto": "A **Escherichia coli** é o **indicador de contaminação fecal** (**bactéria do grupo dos coliformes termotolerantes**). O padrão é **ausência em 100 mL** de amostra, na **saída do tratamento**, no **sistema de distribuição** e nas **soluções alternativas**. A positividade exige **investigação**, **medidas corretivas** e **recoleta**.",
+    "exemplos": [
+     "Amostra positiva na rede: recoletar e corrigir a causa.",
+     "Ausência em 100 mL: conforme."
+    ],
+    "macete": "E. coli: ausente em 100 mL.",
+    "atencao": "Para E. coli não existe limite tolerável."
+   },
+   "dica": "Pense em contaminação fecal e em tolerância zero.",
+   "dicaBolso": "E. coli: ausência em 100 mL.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria GM/MS nº 888/2021 (Anexo XX da Portaria de Consolidação GM/MS nº 5/2017), Anexo 1",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na Portaria GM/MS nº 888/2021, as atribuições de controle e de vigilância da qualidade da água cabem, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ao operador do sistema ou da solução alternativa, e ao setor saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "à autoridade de saúde pública, e ao responsável pelo sistema de abastecimento."
+    },
+    {
+     "letra": "C",
+     "texto": "ao consumidor, e ao Ministério do Meio Ambiente."
+    },
+    {
+     "letra": "D",
+     "texto": "à Anvisa, e à Agência Nacional de Águas, de forma exclusiva."
+    },
+    {
+     "letra": "E",
+     "texto": "ao órgão ambiental, e ao Corpo de Bombeiros do município."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O controle é feito pelo responsável pelo SAA ou SAC (operador), que monitora a qualidade da água. A vigilância é exercida pelo setor saúde (secretaria municipal e estadual de saúde), que verifica se o controle é adequado e se a água é segura.",
+   "aula": {
+    "titulo": "Controle x vigilância",
+    "texto": "**Controle da qualidade**: exercido pelo **responsável pelo SAA ou SAC** (o prestador do serviço), com **monitoramento, plano de amostragem e ações corretivas**. **Vigilância da qualidade**: exercida pelo **setor saúde**, por meio de **inspeções**, **análises próprias**, **análise dos dados do controle** e **orientação à população**. A **vigilância municipal** tem papel central, e os dados vão ao **Sisagua**.",
+    "exemplos": [
+     "Companhia de água analisa a água na saída da estação: controle.",
+     "Vigilância sanitária colhe amostra na escola: vigilância."
+    ],
+    "macete": "Controle: quem fornece. Vigilância: a saúde.",
+    "atencao": "Quem presta o serviço não fiscaliza a si mesmo como vigilância."
+   },
+   "dica": "Operador e setor saúde têm papéis diferentes.",
+   "dicaBolso": "Controle: operador. Vigilância: setor saúde.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria GM/MS nº 888/2021 (Anexo XX da Portaria de Consolidação GM/MS nº 5/2017), arts. 13 e 14",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "A respeito do flúor na água de abastecimento, a Portaria GM/MS nº 888/2021 estabelece que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o fluoreto é proibido em qualquer concentração na água de consumo."
+    },
+    {
+     "letra": "B",
+     "texto": "o valor máximo de fluoreto é 1,5 mg/L, e a fluoretação segue norma específica."
+    },
+    {
+     "letra": "C",
+     "texto": "a concentração é livre, bastando que o prestador informe à população por escrito."
+    },
+    {
+     "letra": "D",
+     "texto": "o valor máximo é de 10 mg/L, para proteger a saúde bucal."
+    },
+    {
+     "letra": "E",
+     "texto": "só pode haver fluoretação na água em áreas rurais, nunca em cidades."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A norma fixa em 1,5 mg/L o valor máximo permitido de fluoreto na água para consumo humano e remete a dosagem da fluoretação à norma específica da saúde. Fluoreto em excesso pode causar fluorose dentária.",
+   "aula": {
+    "titulo": "Fluoretação",
+    "texto": "A **fluoretação** da água é medida de **saúde pública** (prevenção de cárie), mas deve respeitar o **VMP de 1,5 mg/L** de **fluoreto**, e a dosagem segue o **Anexo XXI da PRC 5/2017**. O **excesso** causa **fluorose dentária**. Os sistemas que fluoretam têm **monitoramento específico** do parâmetro.",
+    "exemplos": [
+     "ETA que adiciona flúor e monitora o teor na saída.",
+     "Resultado acima do VMP exige correção do processo."
+    ],
+    "macete": "Flúor na água: no máximo 1,5 mg/L.",
+    "atencao": "Pouco flúor não previne; muito flúor mancha os dentes."
+   },
+   "dica": "Pense em um limite máximo de um e meio.",
+   "dicaBolso": "Fluoreto: valor máximo de 1,5 mg/L.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria GM/MS nº 888/2021 (Anexo XX da Portaria de Consolidação GM/MS nº 5/2017)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O Código de Saúde do Paraná (Lei Estadual nº 13.331/2001) tem por objetivo estabelecer:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "normas de promoção, proteção e recuperação da saúde no Estado."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas as regras de funcionamento de farmácias e drogarias no Estado."
+    },
+    {
+     "letra": "C",
+     "texto": "somente as normas de contratação de servidores da Secretaria da Saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "exclusivamente as regras para os planos privados de saúde suplementar."
+    },
+    {
+     "letra": "E",
+     "texto": "unicamente as normas para a vigilância de fronteiras e portos."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 1º define o Código como o conjunto de normas de promoção, proteção e recuperação da saúde, com organização, regulamentação, fiscalização e controle das ações e serviços de saúde nas esferas estadual e municipal. É regulamentado pelo Decreto Estadual nº 5.711/2002.",
+   "aula": {
+    "titulo": "Código de Saúde do PR",
+    "texto": "A **Lei 13.331/2001** é o **Código de Saúde do Paraná**, regulamentado pelo **Decreto Estadual 5.711/2002**. Ele trata de **promoção, proteção e recuperação** da saúde, **organização do SUS no Estado**, **vigilância sanitária e epidemiológica**, **infrações e penalidades** e o **processo administrativo sanitário**. Aplica-se às esferas **estadual e municipal**.",
+    "exemplos": [
+     "Estabelecimento de saúde que desrespeita a norma pode receber penalidade.",
+     "A lei também trata do processo administrativo sanitário."
+    ],
+    "macete": "Código de Saúde do PR: lei 13.331, decreto 5.711.",
+    "atencao": "O Código não se limita a farmácias nem a servidores."
+   },
+   "dica": "Pense num código amplo de saúde estadual.",
+   "dicaBolso": "Lei 13.331/2001: Código de Saúde do Paraná.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei Estadual (PR) nº 13.331/2001 (Código de Saúde do Paraná), art. 1º; Decreto Estadual nº 5.711/2002",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com o Código de Saúde do Paraná, constitui infração sanitária:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "qualquer divergência de opinião entre o fiscal e o proprietário do estabelecimento fiscalizado."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas a falta de pagamento de taxas pelos estabelecimentos."
+    },
+    {
+     "letra": "C",
+     "texto": "somente o crime contra a saúde pública apurado em processo penal."
+    },
+    {
+     "letra": "D",
+     "texto": "a inobservância de normas destinadas a promover, prevenir ou proteger a saúde."
+    },
+    {
+     "letra": "E",
+     "texto": "exclusivamente o descumprimento de ordens judiciais."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 45 define infração sanitária como a desobediência ou inobservância das normas destinadas a promover, prevenir ou proteger a saúde. Ela é apurada em processo administrativo próprio e independe de responsabilização penal ou civil.",
+   "aula": {
+    "titulo": "Infração sanitária",
+    "texto": "A **infração sanitária** é a **desobediência ou inobservância** das **normas legais e regulamentares** voltadas a preservar a **saúde** (art. 45). É apurada em **processo administrativo** iniciado por **auto de infração** e pode gerar **penalidades**, sem prejuízo de **responsabilidade civil e penal**.",
+    "exemplos": [
+     "Funcionar sem licença sanitária.",
+     "Deixar de notificar doença de notificação compulsória."
+    ],
+    "macete": "Infração sanitária: descumprir norma de saúde.",
+    "atencao": "Apurada por processo administrativo, e não por processo penal."
+   },
+   "dica": "Pense em 'inobservar a norma'.",
+   "dicaBolso": "Infração sanitária: inobservância de norma de saúde.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei Estadual (PR) nº 13.331/2001 (Código de Saúde do Paraná), art. 45",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "No Código de Saúde do Paraná, as infrações sanitárias são classificadas, quanto à gravidade, em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "simples, médias e fatais."
+    },
+    {
+     "letra": "B",
+     "texto": "primárias, secundárias e terciárias."
+    },
+    {
+     "letra": "C",
+     "texto": "leves, graves e gravíssimas."
+    },
+    {
+     "letra": "D",
+     "texto": "formais, materiais e mistas."
+    },
+    {
+     "letra": "E",
+     "texto": "civis, penais e administrativas."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 48 classifica as infrações em leves (com circunstância atenuante), graves (com circunstância agravante) e gravíssimas (com duas ou mais agravantes). A gradação define a faixa da multa e a pena aplicável.",
+   "aula": {
+    "titulo": "Classes de infração",
+    "texto": "As infrações são **leves** (existe **atenuante**), **graves** (existe **agravante**) ou **gravíssimas** (**duas ou mais agravantes**) (art. 48). As **agravantes** incluem **reincidência** e **dano à saúde pública**. A **multa** é graduada por classe e a **reincidência em gravíssima** pode levar ao cancelamento da autorização.",
+    "exemplos": [
+     "Reincidência com dano à coletividade tende a agravar a infração.",
+     "Atenuante reduz a classe da infração."
+    ],
+    "macete": "Leve, grave, gravíssima.",
+    "atencao": "A classe depende de atenuantes e agravantes."
+   },
+   "dica": "Pense em três graus de gravidade.",
+   "dicaBolso": "Infrações: leves, graves e gravíssimas.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei Estadual (PR) nº 13.331/2001 (Código de Saúde do Paraná), art. 48",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Entre as penalidades previstas no Código de Saúde do Paraná para infrações sanitárias, constam:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "prisão administrativa, perda dos direitos políticos e confisco de bens do infrator."
+    },
+    {
+     "letra": "B",
+     "texto": "suspensão do registro profissional pelo conselho de classe, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "demissão do responsável técnico, por determinação do fiscal."
+    },
+    {
+     "letra": "D",
+     "texto": "pena de morte civil e proibição vitalícia de abrir novos negócios."
+    },
+    {
+     "letra": "E",
+     "texto": "advertência, multa, apreensão, interdição e cassação da licença sanitária."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 55 lista as penalidades: advertência, pena educativa, apreensão, inutilização, suspensão de venda ou fabricação, interdição, cassação da licença sanitária, multa, entre outras. Prisão e demais sanções citadas não são penalidades sanitárias administrativas.",
+   "aula": {
+    "titulo": "Penalidades sanitárias",
+    "texto": "As penalidades do **art. 55** incluem **advertência**, **pena educativa**, **apreensão**, **inutilização**, **suspensão de venda ou fabricação**, **cancelamento de registro**, **interdição**, **cassação da licença sanitária**, **contrapropaganda**, **multa** e outras. A **multa** é graduada por **classes de infração** (art. 62).",
+    "exemplos": [
+     "Interdição de estabelecimento com risco iminente.",
+     "Inutilização de alimento impróprio para consumo."
+    ],
+    "macete": "Penalidade sanitária: da advertência à cassação.",
+    "atencao": "Fiscal sanitário não aplica prisão."
+   },
+   "dica": "São sanções administrativas, e não penais.",
+   "dicaBolso": "Penalidades: advertência, multa, interdição, cassação.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei Estadual (PR) nº 13.331/2001 (Código de Saúde do Paraná), arts. 55 e 62",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Saúde do Paraná, compete ao Município:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "emitir licença apenas para hospitais, bancos de sangue e serviços de radiologia do Estado."
+    },
+    {
+     "letra": "B",
+     "texto": "controlar estabelecimentos locais e expedir licença sanitária, salvo competência do Estado."
+    },
+    {
+     "letra": "C",
+     "texto": "fiscalizar somente os estabelecimentos públicos, sem alcançar os privados."
+    },
+    {
+     "letra": "D",
+     "texto": "delegar toda a vigilância sanitária ao Governo Federal."
+    },
+    {
+     "letra": "E",
+     "texto": "limitar-se a repassar as notificações recebidas para a Anvisa."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 13 atribui ao Município executar ações de saúde no âmbito municipal, controlar e fiscalizar estabelecimentos locais e expedir licença sanitária, exceto nas hipóteses de competência exclusiva do Estado. A licença para hospitais, bancos de sangue e radiologia é estadual, com possibilidade de delegação.",
+   "aula": {
+    "titulo": "Competência municipal",
+    "texto": "O **Município** planeja e executa **ações de saúde**, elabora o **Plano Municipal de Saúde**, **controla e fiscaliza os estabelecimentos** locais (públicos e privados) e **expede a licença sanitária** (art. 13), salvo as **competências exclusivas do Estado**, como a licença de **hospitais, bancos de sangue e serviços de radiologia**, que **pode ser delegada**.",
+    "exemplos": [
+     "Município licencia padaria e restaurante locais.",
+     "Licença de banco de sangue: competência estadual, com possível delegação."
+    ],
+    "macete": "Município: fiscaliza e licencia o que é local.",
+    "atencao": "A licença de alta complexidade é, em regra, estadual."
+   },
+   "dica": "Pense no que está dentro do território do município.",
+   "dicaBolso": "Município expede licença sanitária de estabelecimentos locais.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei Estadual (PR) nº 13.331/2001 (Código de Saúde do Paraná), art. 13",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No processo administrativo sanitário do Código de Saúde do Paraná, o autuado dispõe de prazo para oferecer defesa, após a notificação do auto de infração, de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dois dias."
+    },
+    {
+     "letra": "B",
+     "texto": "quinze dias."
+    },
+    {
+     "letra": "C",
+     "texto": "cinco dias."
+    },
+    {
+     "letra": "D",
+     "texto": "trinta dias."
+    },
+    {
+     "letra": "E",
+     "texto": "sessenta dias."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 69 concede ao autuado quinze dias, contados da notificação do auto de infração, para apresentar defesa. Os recursos, em duas instâncias, têm prazo menor, e não têm efeito suspensivo.",
+   "aula": {
+    "titulo": "Defesa e recurso",
+    "texto": "O processo começa com o **auto de infração** (art. 66). O autuado tem **15 dias** para **defesa** (art. 69), a contar da **notificação**. Há **recurso em duas instâncias**, no prazo de **10 dias**, e os recursos **não têm efeito suspensivo** (art. 74). A **prescrição** da infração é de **cinco anos** (art. 64).",
+    "exemplos": [
+     "Empresa autuada apresenta defesa dentro de 15 dias.",
+     "Recurso contra a decisão, em 10 dias."
+    ],
+    "macete": "Defesa em 15 dias.",
+    "atencao": "Defesa e recurso têm prazos diferentes."
+   },
+   "dica": "Pense em quinzena.",
+   "dicaBolso": "Defesa do autuado: 15 dias.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei Estadual (PR) nº 13.331/2001 (Código de Saúde do Paraná), arts. 66 a 74",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 8.080/1990, a vigilância sanitária é entendida como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "um conjunto de ações que dá conhecimento e detecção de mudanças nos fatores determinantes da saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "um conjunto de ações voltadas à saúde do trabalhador e à recuperação de doenças ocupacionais."
+    },
+    {
+     "letra": "C",
+     "texto": "um conjunto de ações que elimina, diminui ou previne riscos à saúde de bens e serviços."
+    },
+    {
+     "letra": "D",
+     "texto": "um conjunto de ações de assistência terapêutica integral, inclusive a farmacêutica."
+    },
+    {
+     "letra": "E",
+     "texto": "um conjunto de ações de formulação da política de medicamentos e de insumos estratégicos."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 6º, § 1º, define a vigilância sanitária como conjunto de ações para eliminar, diminuir ou prevenir riscos à saúde e intervir em problemas sanitários do meio ambiente, de bens e de serviços de interesse da saúde. A alternativa sobre determinantes descreve a vigilância epidemiológica.",
+   "aula": {
+    "titulo": "Vigilância sanitária (Lei 8.080)",
+    "texto": "A **vigilância sanitária** é o **conjunto de ações** capaz de **eliminar, diminuir ou prevenir riscos à saúde** e de **intervir nos problemas sanitários** decorrentes do **meio ambiente**, da **produção e circulação de bens** e da **prestação de serviços** de interesse da saúde (art. 6º, § 1º). Abrange o **controle de bens de consumo** e de **serviços**, da **produção ao consumo**.",
+    "exemplos": [
+     "Inspeção de uma cozinha industrial.",
+     "Controle de qualidade da água do município."
+    ],
+    "macete": "Visa: riscos de bens, serviços e ambiente.",
+    "atencao": "Epidemiológica trata de fatores determinantes e doenças."
+   },
+   "dica": "Pense em 'prevenir riscos' em bens e serviços.",
+   "dicaBolso": "Visa: prevenir riscos de bens, serviços e ambiente.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 6º, § 1º",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Agência Nacional de Vigilância Sanitária (Anvisa), criada pela Lei nº 9.782/1999, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "autarquia sob regime especial, vinculada ao Ministério da Saúde, com sede no Distrito Federal."
+    },
+    {
+     "letra": "B",
+     "texto": "uma empresa pública, vinculada ao Ministério da Agricultura, com sede na cidade de São Paulo e capital misto."
+    },
+    {
+     "letra": "C",
+     "texto": "um órgão da administração direta, subordinado à Secretaria Municipal de Saúde de cada cidade."
+    },
+    {
+     "letra": "D",
+     "texto": "uma fundação privada, mantida por contribuições das empresas reguladas pela agência."
+    },
+    {
+     "letra": "E",
+     "texto": "uma sociedade de economia mista, com capital aberto negociado na bolsa de valores."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 3º da Lei 9.782/1999 cria a Anvisa como autarquia sob regime especial, vinculada ao Ministério da Saúde, com sede e foro no Distrito Federal e prazo de duração indeterminado. Sua independência administrativa, estabilidade dos dirigentes e autonomia financeira caracterizam o regime especial.",
+   "aula": {
+    "titulo": "Natureza da Anvisa",
+    "texto": "A **Anvisa** é **autarquia sob regime especial**, **vinculada ao Ministério da Saúde**, com **sede no DF** e **atuação em todo o território nacional**. O regime especial se caracteriza por **independência administrativa**, **estabilidade dos dirigentes** e **autonomia financeira**. Sua finalidade é **proteger a saúde da população** pelo **controle sanitário** de **produtos e serviços**, **portos, aeroportos e fronteiras**.",
+    "exemplos": [
+     "A Anvisa registra medicamentos e regula alimentos.",
+     "Atua em portos, aeroportos e fronteiras."
+    ],
+    "macete": "Anvisa: autarquia especial ligada à Saúde.",
+    "atencao": "Anvisa não é empresa nem órgão municipal."
+   },
+   "dica": "Pense em autarquia de regime especial.",
+   "dicaBolso": "Anvisa: autarquia especial, vinculada à Saúde.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.782/1999, arts. 3º e 6º",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O Sistema Nacional de Vigilância Sanitária (SNVS), segundo a Lei nº 9.782/1999, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a rede formada exclusivamente por farmácias e drogarias licenciadas pela Anvisa em todo o país."
+    },
+    {
+     "letra": "B",
+     "texto": "o conjunto de hospitais federais que realizam a notificação de doenças de interesse nacional."
+    },
+    {
+     "letra": "C",
+     "texto": "a rede de laboratórios privados que realizam análises de produtos para a indústria de alimentos."
+    },
+    {
+     "letra": "D",
+     "texto": "o conjunto de ações das três esferas de governo em regulação, controle e fiscalização sanitária."
+    },
+    {
+     "letra": "E",
+     "texto": "o sistema de informações sobre nascidos vivos e óbitos mantido pelo Ministério da Saúde."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 1º define o SNVS como o conjunto de ações executadas por instituições da administração pública das três esferas que atuam em regulação, normatização, controle e fiscalização em vigilância sanitária. Não se limita a farmácias, hospitais ou laboratórios privados.",
+   "aula": {
+    "titulo": "SNVS",
+    "texto": "O **SNVS** é formado pelas **instituições públicas das esferas federal, estadual, distrital e municipal** que atuam em **regulação, normatização, controle e fiscalização** de **vigilância sanitária**. A **Anvisa** coordena o SNVS, e **Estados e Municípios** executam grande parte das **inspeções** e **licenças**.",
+    "exemplos": [
+     "Vigilância sanitária municipal inspeciona um restaurante.",
+     "Anvisa coordena e normatiza nacionalmente."
+    ],
+    "macete": "SNVS: três esferas, regulação e fiscalização.",
+    "atencao": "A Anvisa coordena, mas não faz tudo sozinha."
+   },
+   "dica": "Pense em União, Estados e Municípios.",
+   "dicaBolso": "SNVS: ações das três esferas de governo.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.782/1999, art. 1º",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 8.080/1990, a vigilância epidemiológica é o conjunto de ações que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "eliminam riscos decorrentes do consumo de produtos, por meio de inspeções em estabelecimentos."
+    },
+    {
+     "letra": "B",
+     "texto": "executam o controle de bens e de serviços de interesse da saúde, da produção ao consumo."
+    },
+    {
+     "letra": "C",
+     "texto": "garantem a assistência farmacêutica e terapêutica integral aos usuários do sistema de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "regulam a pesquisa clínica e o registro de novos medicamentos no mercado nacional."
+    },
+    {
+     "letra": "E",
+     "texto": "detectam e previnem mudanças nos fatores determinantes da saúde, para controlar doenças."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 6º, § 2º, define a vigilância epidemiológica como o conjunto de ações que proporcionam conhecimento, detecção ou prevenção de qualquer mudança nos fatores determinantes e condicionantes da saúde individual ou coletiva, com a finalidade de recomendar e adotar medidas de prevenção e controle de doenças ou agravos.",
+   "aula": {
+    "titulo": "Vigilância epidemiológica",
+    "texto": "A **vigilância epidemiológica** **conhece, detecta e previne** **mudanças nos fatores determinantes e condicionantes** da saúde individual ou coletiva, com o objetivo de **recomendar e adotar medidas de prevenção e controle** de **doenças ou agravos** (art. 6º, § 2º). Trabalha com **notificação**, **investigação de casos e surtos** e **análise de dados**.",
+    "exemplos": [
+     "Investigar um surto de diarreia em uma escola.",
+     "Analisar o aumento de casos de dengue por bairro."
+    ],
+    "macete": "Epidemiológica: doenças e fatores; sanitária: riscos.",
+    "atencao": "Não confunda com o controle de produtos e serviços."
+   },
+   "dica": "Pense em casos, surtos e doenças.",
+   "dicaBolso": "Epidemiológica: detectar e controlar doenças.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 6º, § 2º",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A direção municipal do SUS, conforme o art. 18 da Lei nº 8.080/1990, deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "delegar integralmente a vigilância sanitária à União, sem qualquer execução na esfera local."
+    },
+    {
+     "letra": "B",
+     "texto": "limitar-se à compra de medicamentos, sem a realização de ações de vigilância em saúde."
+    },
+    {
+     "letra": "C",
+     "texto": "transferir ao setor privado todas as ações de saneamento básico existentes no município."
+    },
+    {
+     "letra": "D",
+     "texto": "executar vigilância epidemiológica e sanitária, saneamento e saúde do trabalhador."
+    },
+    {
+     "letra": "E",
+     "texto": "executar apenas serviços de alta complexidade e de transplante de órgãos e tecidos."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 18, IV, atribui à direção municipal executar serviços de vigilância epidemiológica, vigilância sanitária, alimentação e nutrição, saneamento básico e saúde do trabalhador. A execução local é a regra, e a União e o Estado atuam de forma complementar.",
+   "aula": {
+    "titulo": "Competências municipais no SUS",
+    "texto": "À direção **municipal** do SUS compete **planejar, organizar, controlar e avaliar** as ações e serviços de saúde, **gerir e executar** os serviços públicos de saúde e, em especial, **executar** os de **vigilância epidemiológica**, **vigilância sanitária**, **alimentação e nutrição**, **saneamento básico** e **saúde do trabalhador** (art. 18, IV). A **descentralização** aproxima o serviço do cidadão.",
+    "exemplos": [
+     "Equipe municipal de vigilância inspeciona a água de escolas.",
+     "Município notifica e investiga casos de doenças."
+    ],
+    "macete": "Município executa vigilâncias e saneamento.",
+    "atencao": "A execução é local; a União apoia."
+   },
+   "dica": "Pense em descentralização.",
+   "dicaBolso": "Município executa vigilância e saneamento.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 18, IV",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a RDC Anvisa nº 216/2004, as boas práticas em serviços de alimentação são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "regras de decoração e de atendimento ao cliente em restaurantes e lanchonetes."
+    },
+    {
+     "letra": "B",
+     "texto": "normas trabalhistas sobre jornada e uniformes dos funcionários."
+    },
+    {
+     "letra": "C",
+     "texto": "procedimentos que garantem a qualidade higiênico-sanitária dos alimentos."
+    },
+    {
+     "letra": "D",
+     "texto": "critérios de classificação de restaurantes por estrelas, para fins de turismo."
+    },
+    {
+     "letra": "E",
+     "texto": "técnicas culinárias para aumentar o rendimento dos alimentos."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A RDC 216/2004 define boas práticas como procedimentos que devem ser adotados pelos serviços de alimentação para garantir a qualidade higiênico-sanitária e a conformidade dos alimentos com a legislação sanitária. Aplica-se a cantinas, restaurantes, cozinhas industriais e de escolas e hospitais, entre outros.",
+   "aula": {
+    "titulo": "Boas práticas em alimentos",
+    "texto": "A **RDC 216/2004** é o **regulamento técnico de boas práticas para serviços de alimentação**. Define **requisitos de edificação, higienização, controle de vetores e pragas, manipuladores, matéria-prima, preparo, armazenamento, transporte e exposição**, com **Manual de Boas Práticas (MBP)** e **POP**. Aplica-se a **cozinhas de escolas, hospitais e restaurantes**.",
+    "exemplos": [
+     "Cozinha escolar com MBP e POP implantados.",
+     "Lavagem de mãos antes do preparo."
+    ],
+    "macete": "Boas práticas: higiene e conformidade do alimento.",
+    "atencao": "Não trata de decoração nem de rendimento culinário."
+   },
+   "dica": "Pense em higiene e segurança alimentar.",
+   "dicaBolso": "Boas práticas: garantir higiene dos alimentos.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa nº 216/2004",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Para evitar a contaminação cruzada em um serviço de alimentação, segundo a RDC Anvisa nº 216/2004, é correto:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "usar a mesma tábua e a mesma faca para carne crua e para verduras, enxaguando só com água."
+    },
+    {
+     "letra": "B",
+     "texto": "separar áreas, utensílios e fluxos de alimentos crus e prontos, e higienizar equipamentos."
+    },
+    {
+     "letra": "C",
+     "texto": "guardar alimentos crus acima dos prontos, na mesma prateleira da geladeira."
+    },
+    {
+     "letra": "D",
+     "texto": "dispensar a lavagem das mãos quando o manipulador usar luvas descartáveis."
+    },
+    {
+     "letra": "E",
+     "texto": "reaproveitar panos de prato úmidos para secar utensílios e bancadas."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A contaminação cruzada é a transferência de microrganismos de um alimento ou superfície para outro. Evita-se separando crus e prontos, higienizando utensílios e superfícies e lavando as mãos. Luvas não dispensam a higiene das mãos.",
+   "aula": {
+    "titulo": "Contaminação cruzada",
+    "texto": "**Contaminação cruzada** é a **transferência de contaminantes** de um alimento (geralmente cru) ou superfície para outro. Prevenção: **áreas e utensílios separados** para crus e prontos, **armazenar crus abaixo dos prontos**, **higienizar mãos, equipamentos e superfícies**, **usar utensílios limpos** e **evitar panos úmidos**. O **fluxo** deve ser **ordenado e sem cruzamento**.",
+    "exemplos": [
+     "Tábua exclusiva para carnes e outra para hortaliças.",
+     "Lavar e sanitizar a bancada ao trocar de preparação."
+    ],
+    "macete": "Cru separado do pronto, sempre.",
+    "atencao": "Luvas não substituem a lavagem das mãos."
+   },
+   "dica": "Pense em separar crus e prontos.",
+   "dicaBolso": "Contaminação cruzada: separar crus e prontos.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa nº 216/2004",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a RDC Anvisa nº 216/2004, os alimentos preparados mantidos quentes para distribuição devem ser conservados a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mais de 30 °C, por até doze horas."
+    },
+    {
+     "letra": "B",
+     "texto": "entre 20 e 30 °C, por até vinte e quatro horas."
+    },
+    {
+     "letra": "C",
+     "texto": "menos de 10 °C, por até três horas."
+    },
+    {
+     "letra": "D",
+     "texto": "qualquer temperatura, desde que cobertos com filme plástico."
+    },
+    {
+     "letra": "E",
+     "texto": "mais de 60 °C, por no máximo seis horas."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Para a manutenção quente, a RDC 216 exige temperatura superior a 60 °C por, no máximo, 6 horas. Faixas de 10 a 60 °C favorecem a multiplicação de microrganismos e devem ter o tempo de exposição controlado.",
+   "aula": {
+    "titulo": "Temperatura de alimentos",
+    "texto": "Alimentos preparados e **mantidos quentes** devem ficar **acima de 60 °C**, por **no máximo 6 horas**. Alimentos refrigerados são mantidos a **4 °C ou menos**, por até **5 dias**, e os congelados a **-18 °C ou menos**. A faixa de risco, em que bactérias se multiplicam, vai de **cerca de 10 °C a 60 °C**.",
+    "exemplos": [
+     "Banho-maria mantido acima de 60 °C: seguro por até 6 horas.",
+     "Prato quente deixado a 30 °C por horas: risco."
+    ],
+    "macete": "Quente é acima de 60; refrigerado, até 4 °C.",
+    "atencao": "Entre 10 e 60 °C é a zona de perigo."
+   },
+   "dica": "Pense num número redondo acima de cinquenta.",
+   "dicaBolso": "Alimento quente: acima de 60 °C, até 6 horas.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa nº 216/2004",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Quanto à saúde dos manipuladores de alimentos, a RDC Anvisa nº 216/2004 determina que aqueles que apresentarem lesões ou sintomas de enfermidades que possam comprometer a qualidade higiênico-sanitária dos alimentos devem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ser afastados das atividades de manipulação enquanto persistir a condição."
+    },
+    {
+     "letra": "B",
+     "texto": "continuar trabalhando, desde que usem luvas, máscara e touca durante a manipulação."
+    },
+    {
+     "letra": "C",
+     "texto": "ser mantidos na função, desde que passem a lavar as mãos a cada hora."
+    },
+    {
+     "letra": "D",
+     "texto": "trabalhar apenas na área de cocção, onde o calor elimina microrganismos."
+    },
+    {
+     "letra": "E",
+     "texto": "ser demitidos imediatamente, sem avaliação médica."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Manipuladores com lesões, sintomas de infecção gastrointestinal ou de outra enfermidade que possa comprometer a qualidade do alimento devem ser afastados da manipulação. Luvas e máscara não bastam, e a demissão não é exigida pela norma.",
+   "aula": {
+    "titulo": "Saúde e higiene do manipulador",
+    "texto": "Os **manipuladores** devem ter **asseio pessoal**, **uniformes limpos**, **mãos higienizadas** e **unhas curtas**, sem **adornos**. Quem tem **lesões nas mãos**, **diarreia**, **vômitos**, **infecções de pele** ou outra enfermidade que **comprometa o alimento** deve ser **afastado**. Devem receber **exames de saúde** e **capacitação** periódica.",
+    "exemplos": [
+     "Cozinheiro com gastroenterite é afastado da manipulação.",
+     "Mãos lavadas antes de iniciar o preparo."
+    ],
+    "macete": "Doente ou com lesão? Afasta da manipulação.",
+    "atencao": "Luvas não resolvem o risco de um quadro infeccioso."
+   },
+   "dica": "Qual a medida mais segura para o alimento?",
+   "dicaBolso": "Manipulador doente: afastar da manipulação.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa nº 216/2004",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Sobre os documentos exigidos pela RDC Anvisa nº 216/2004 aos serviços de alimentação, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dispor de Manual de Boas Práticas e POPs, acessíveis aos funcionários e à autoridade sanitária."
+    },
+    {
+     "letra": "B",
+     "texto": "bastam documentos elaborados pelo proprietário, guardados em local de acesso restrito à chefia."
+    },
+    {
+     "letra": "C",
+     "texto": "a norma dispensa POPs quando o estabelecimento é de pequeno porte."
+    },
+    {
+     "letra": "D",
+     "texto": "os documentos devem ser mantidos apenas pelo nutricionista, em seu consultório."
+    },
+    {
+     "letra": "E",
+     "texto": "a autoridade sanitária não tem acesso aos documentos, pelo sigilo comercial."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A norma exige que os serviços tenham Manual de Boas Práticas e POPs, disponíveis aos funcionários envolvidos e à autoridade sanitária. Os POPs tratam de higienização de instalações e equipamentos, controle integrado de vetores e pragas, higienização do reservatório de água e higiene e saúde dos manipuladores.",
+   "aula": {
+    "titulo": "MBP e POP",
+    "texto": "O **Manual de Boas Práticas (MBP)** descreve as **operações** do estabelecimento; os **POP** são **procedimentos escritos** e sequenciais. A RDC 216 exige POPs de: **higienização de instalações, equipamentos, móveis e utensílios**; **controle integrado de vetores e pragas urbanas**; **higienização do reservatório**; e **higiene e saúde dos manipuladores**. Os documentos ficam **acessíveis** aos funcionários e à **autoridade sanitária**.",
+    "exemplos": [
+     "Cozinha escolar mantém o MBP em local de acesso.",
+     "POP de higienização da caixa d'água, com periodicidade."
+    ],
+    "macete": "MBP + POP, à vista da fiscalização.",
+    "atencao": "Todo serviço de alimentação precisa deles, inclusive os pequenos."
+   },
+   "dica": "Pense em manual e procedimentos escritos.",
+   "dicaBolso": "Serviço de alimentação: MBP e POP acessíveis.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa nº 216/2004",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O mosquito Aedes aegypti, vetor da dengue, apresenta como característica importante para o controle:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "reproduz-se em esgoto a céu aberto e em água muito poluída, apenas, nunca em recipientes."
+    },
+    {
+     "letra": "B",
+     "texto": "tem hábitos exclusivamente noturnos e vive somente em áreas rurais."
+    },
+    {
+     "letra": "C",
+     "texto": "reproduz-se em água limpa e parada, como em pneus, vasos e caixas d'água sem tampa."
+    },
+    {
+     "letra": "D",
+     "texto": "deposita ovos em solo seco, sem necessidade de água para o desenvolvimento."
+    },
+    {
+     "letra": "E",
+     "texto": "transmite a doença quando macho, ao picar o ser humano."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O Aedes aegypti tem hábitos diurnos, vive perto de moradias e deposita os ovos em recipientes com água limpa e parada. Só a fêmea pica, pois precisa do sangue para a maturação dos ovos. Por isso, a medida mais eficaz é eliminar os criadouros.",
+   "aula": {
+    "titulo": "Dengue e controle do vetor",
+    "texto": "O **Aedes aegypti** se reproduz em **água limpa e parada** (pneus, vasos, calhas, caixas d'água sem tampa). Só a **fêmea** pica, em geral de **dia**. Transmite **dengue, zika e chikungunya**. O **controle** é **mecânico** (eliminar e tampar criadouros), **químico** (larvicida e adulticida, em surtos) e **educativo**, com **vigilância entomológica** e **agentes de endemias**.",
+    "exemplos": [
+     "Tampar caixas d'água e esvaziar pratos de plantas.",
+     "Mutirão de limpeza para recolher pneus e recipientes."
+    ],
+    "macete": "Dengue: água limpa e parada, cuide da fêmea.",
+    "atencao": "Macho não pica nem transmite doença."
+   },
+   "dica": "Pense em onde a água fica parada.",
+   "dicaBolso": "Aedes: criadouro em água limpa e parada.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Diretrizes Nacionais para Prevenção e Controle de Dengue; Lei nº 8.080/1990",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A principal medida de controle da raiva urbana nos municípios é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o extermínio de todos os animais abandonados da cidade."
+    },
+    {
+     "letra": "B",
+     "texto": "a vacinação dos cães apenas quando houver caso confirmado em humanos."
+    },
+    {
+     "letra": "C",
+     "texto": "a retirada de lixo das ruas e a drenagem de águas paradas."
+    },
+    {
+     "letra": "D",
+     "texto": "a vacinação antirrábica periódica de cães e gatos, com campanhas anuais."
+    },
+    {
+     "letra": "E",
+     "texto": "o uso de repelentes e inseticidas, como os recomendados contra mosquitos, nos animais."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A raiva é uma zoonose viral, transmitida pela saliva de animais infectados, como cães, gatos e morcegos. O controle urbano baseia-se na vacinação de cães e gatos em campanhas, com cobertura mínima, e na vigilância. Eliminar animais indiscriminadamente não é recomendado.",
+   "aula": {
+    "titulo": "Raiva",
+    "texto": "A **raiva** é uma **zoonose viral** transmitida pela **saliva** de animais infectados, por **mordedura, arranhadura ou lambedura** de mucosa ou pele lesada. Medidas: **vacinação antirrábica de cães e gatos** em **campanhas anuais**, **observação do animal agressor por 10 dias**, **limpeza da ferida com água e sabão** e **profilaxia pós-exposição** (vacina e soro). É de **notificação compulsória**, e o **caso humano é quase sempre fatal**.",
+    "exemplos": [
+     "Pessoa mordida lava a ferida com água e sabão e procura a unidade de saúde.",
+     "Campanha anual de vacinação de cães e gatos."
+    ],
+    "macete": "Raiva urbana: vacinar cães e gatos.",
+    "atencao": "Mordedura exige atendimento, e não apenas observação do animal."
+   },
+   "dica": "Pense em prevenir no reservatório urbano.",
+   "dicaBolso": "Raiva: vacinar cães e gatos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Guia de Vigilância em Saúde; Lei nº 8.080/1990",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A leptospirose é uma doença que se relaciona com:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a picada de fêmeas de mosquitos do gênero Aedes, em áreas urbanas."
+    },
+    {
+     "letra": "B",
+     "texto": "a ingestão de carne bovina malcozida, contaminada por parasitas intestinais."
+    },
+    {
+     "letra": "C",
+     "texto": "a mordedura de cães infectados, pela saliva do animal."
+    },
+    {
+     "letra": "D",
+     "texto": "o contato direto com pessoas doentes, por gotículas respiratórias."
+    },
+    {
+     "letra": "E",
+     "texto": "a urina de roedores, com contaminação da água e da lama das enchentes."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A leptospirose é causada por bactérias do gênero Leptospira, eliminadas na urina de animais, sobretudo ratos. A infecção ocorre pelo contato da pele lesada ou das mucosas com água, lama ou solo contaminados, e é mais frequente após enchentes. Saneamento e controle de roedores são medidas centrais.",
+   "aula": {
+    "titulo": "Leptospirose",
+    "texto": "A **leptospirose** é causada por **bactérias do gênero Leptospira**, eliminadas na **urina de roedores** (sobretudo o **rato de esgoto**, *Rattus norvegicus*). A infecção ocorre pelo **contato com água, lama ou solo contaminados**, em **enchentes e alagamentos**, por pele lesada ou mucosas. Prevenção: **saneamento, coleta de lixo, controle de roedores** e **evitar contato** com água de enchente.",
+    "exemplos": [
+     "Pessoa que anda em água de enchente e apresenta febre e dor nas panturrilhas.",
+     "Limpeza de caixa d'água e controle de roedores."
+    ],
+    "macete": "Leptospirose: urina de rato e enchente.",
+    "atencao": "Não é transmitida por mosquito nem por contato pessoa a pessoa."
+   },
+   "dica": "Pense na origem ambiental da bactéria e na época das chuvas.",
+   "dicaBolso": "Leptospirose: urina de rato, enchente.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Guia de Vigilância em Saúde; Lei nº 8.080/1990",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A leishmaniose visceral é transmitida ao ser humano por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mosquitos do gênero Aedes, que se criam em água limpa e parada, em recipientes."
+    },
+    {
+     "letra": "B",
+     "texto": "flebotomíneos (mosquito-palha), com o cão como principal reservatório urbano."
+    },
+    {
+     "letra": "C",
+     "texto": "carrapatos de cães e gatos, pela picada durante a noite."
+    },
+    {
+     "letra": "D",
+     "texto": "roedores sinantrópicos, pela contaminação de alimentos com urina."
+    },
+    {
+     "letra": "E",
+     "texto": "caramujos aquáticos, em coleções de água doce paradas."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A leishmaniose visceral é transmitida pela picada de flebotomíneos (como Lutzomyia longipalpis, o mosquito-palha), infectados pelo protozoário Leishmania infantum. Em áreas urbanas, o cão é o principal reservatório doméstico. O manejo ambiental e a vigilância canina fazem parte do controle.",
+   "aula": {
+    "titulo": "Leishmaniose visceral",
+    "texto": "A **leishmaniose visceral** é uma **zoonose** causada por **protozoário (Leishmania infantum)**, transmitida por **flebotomíneos** (*Lutzomyia longipalpis*, o **mosquito-palha**). O **cão** é o principal **reservatório doméstico** urbano. O controle envolve **manejo ambiental** (limpeza de quintais, retirada de matéria orgânica), **vigilância** de cães, **controle químico** quando indicado e **diagnóstico e tratamento** precoces de pessoas.",
+    "exemplos": [
+     "Acúmulo de matéria orgânica em quintais favorece o vetor.",
+     "Vigilância canina em áreas de transmissão."
+    ],
+    "macete": "Leishmaniose visceral: mosquito-palha e cão.",
+    "atencao": "Não é o Aedes nem o caramujo."
+   },
+   "dica": "Pense em um inseto de hábito crepuscular e em um animal doméstico como reservatório.",
+   "dicaBolso": "Leishmaniose visceral: flebotomíneo e cão.",
+   "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Manual de Vigilância e Controle da Leishmaniose Visceral",
+   "dificuldade": 2
+  }
+ ]
+}

@@ -1,0 +1,339 @@
+{
+ "assunto": "saude-etica-nutricao",
+ "nome": "Código de Ética do Nutricionista",
+ "cargos": [
+  "118"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "De acordo com o Código de Ética e de Conduta do Nutricionista, é vedado ao nutricionista:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "recusar-se a trabalhar em instituição com condições indignas, comunicando o Conselho."
+    },
+    {
+     "letra": "B",
+     "texto": "pleitear remuneração com base no valor mínimo definido em lei ou pelo sindicato."
+    },
+    {
+     "letra": "C",
+     "texto": "praticar condutas que se caracterizem como imperícia, imprudência ou negligência."
+    },
+    {
+     "letra": "D",
+     "texto": "encaminhar pessoa a outro profissional quando a demanda exceder sua competência."
+    },
+    {
+     "letra": "E",
+     "texto": "informar a pessoa atendida sobre os riscos e benefícios dos procedimentos."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O Código veda ao nutricionista a prática de imperícia, imprudência ou negligência, tanto na norma de 2018 quanto na de 2026. As demais alternativas descrevem direitos ou deveres do profissional, e não condutas proibidas.",
+   "aula": {
+    "titulo": "Imperícia, imprudência e negligência",
+    "texto": "A **imperícia** é a falta de habilidade técnica, a **imprudência** é agir sem cautela e a **negligência** é a omissão do cuidado devido. As duas resoluções, a atual e a que a substituirá, **vedam** essas condutas no exercício da profissão.",
+    "exemplos": [
+     "Prescrever sem avaliar a pessoa: imprudência.",
+     "Deixar de acompanhar um paciente que requer retorno: negligência."
+    ],
+    "macete": "Perícia, prudência e cuidado: faltou uma, houve infração.",
+    "atencao": "Recusar trabalho indigno e pleitear piso são direitos, não vedações."
+   },
+   "dica": "Procure a conduta que fere o dever de zelo com quem é atendido.",
+   "dicaBolso": "Vedado: imperícia, imprudência e negligência.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFN nº 599/2018 (Código de Ética e de Conduta do Nutricionista) e Resolução CFN nº 856/2026 (que a revoga, com vigência adiada pela Resolução CFN nº 858/2026), seção das vedações.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo o Código de Ética e de Conduta do Nutricionista, é dever do nutricionista assumir responsabilidade por suas ações:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ainda que tenham sido solicitadas por terceiros."
+    },
+    {
+     "letra": "B",
+     "texto": "somente quando tiver agido por iniciativa própria."
+    },
+    {
+     "letra": "C",
+     "texto": "exceto quando houver ordem de superior hierárquico."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas diante de dano comprovado em processo judicial."
+    },
+    {
+     "letra": "E",
+     "texto": "salvo quando a instituição tiver aprovado a conduta."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O profissional responde por seus atos mesmo quando praticados a pedido de terceiros. Ordem de chefia ou aprovação da instituição não afasta o dever, e o texto não condiciona a responsabilidade a processo judicial.",
+   "aula": {
+    "titulo": "Responsabilidade do nutricionista",
+    "texto": "O nutricionista deve **assumir responsabilidade** por suas ações, **mesmo quando solicitadas por terceiros**. Se houver determinação legal ou judicial a cumprir, ela deve ser comunicada e registrada oficialmente.",
+    "exemplos": [
+     "Cumprir ordem de chefe que fere a norma técnica não isenta o profissional.",
+     "Registrar oficialmente uma determinação judicial recebida."
+    ],
+    "macete": "Quem faz responde, mesmo sob pedido.",
+    "atencao": "A hierarquia da instituição não transfere a responsabilidade ética."
+   },
+   "dica": "Pense em quem responde quando outra pessoa pede o ato.",
+   "dicaBolso": "Respondo pelo que faço, mesmo a pedido de outros.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFN nº 599/2018 (Código de Ética e de Conduta do Nutricionista, art. 16) e Resolução CFN nº 856/2026 (que a revoga, com vigência adiada pela Resolução CFN nº 858/2026, art. 20), seção dos deveres (responsabilidade por ações).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Assinale a alternativa que apresenta conduta vedada ao nutricionista, de acordo com o Código de Ética e de Conduta do Nutricionista.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "assumir responsabilidade por suas ações, ainda que elas tenham sido solicitadas por terceiros."
+    },
+    {
+     "letra": "B",
+     "texto": "identificar-se com nome, profissão e número de inscrição no Conselho Regional de sua jurisdição."
+    },
+    {
+     "letra": "C",
+     "texto": "manter sigilo sobre as informações das pessoas sob seus cuidados, salvo exigência legal."
+    },
+    {
+     "letra": "D",
+     "texto": "manter-se atualizado quanto às normas da profissão e à literatura científica de sua área."
+    },
+    {
+     "letra": "E",
+     "texto": "emitir declarações ou documentos falsos e alterar informações de pessoas, serviços ou pesquisas."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Emitir declarações falsas ou alterar informações sobre pessoas, serviços ou pesquisas é vedado nas duas resoluções. As outras alternativas são deveres do profissional.",
+   "aula": {
+    "titulo": "Falsidade e alteração de informações",
+    "texto": "É **vedado** emitir **declarações ou documentos falsos** ou alterar informações a respeito de pessoas, serviços, produtos ou pesquisas. Transparência, sigilo, identificação e atualização, ao contrário, são **deveres**.",
+    "exemplos": [
+     "Fornecer laudo com dado inventado.",
+     "Modificar resultado de pesquisa para favorecer um produto."
+    ],
+    "macete": "Documento falso é sempre vedado.",
+    "atencao": "Cuidado: nem toda alternativa que fala de documento descreve infração; leia o verbo."
+   },
+   "dica": "Observe qual conduta compromete a veracidade dos registros.",
+   "dicaBolso": "Falsear documento ou dado é vedado.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFN nº 599/2018 (Código de Ética e de Conduta do Nutricionista) e Resolução CFN nº 856/2026 (que a revoga, com vigência adiada pela Resolução CFN nº 858/2026), seção das vedações (declarações e documentos falsos).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Conforme o Código de Ética e de Conduta do Nutricionista, é dever do nutricionista informar a pessoa ou a coletividade atendida sobre:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas o valor dos honorários e a forma de pagamento acordada com a pessoa."
+    },
+    {
+     "letra": "B",
+     "texto": "os objetivos, os procedimentos, os benefícios e os riscos da conduta proposta."
+    },
+    {
+     "letra": "C",
+     "texto": "somente os resultados que forem favoráveis ao serviço prestado e ao profissional."
+    },
+    {
+     "letra": "D",
+     "texto": "exclusivamente a data do retorno e a duração prevista de cada atendimento realizado."
+    },
+    {
+     "letra": "E",
+     "texto": "unicamente as normas internas da instituição onde atua e as rotinas do setor."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O nutricionista deve esclarecer objetivos, procedimentos, benefícios e riscos para que a pessoa decida de forma informada. As demais alternativas trazem informações parciais, que não esgotam o dever.",
+   "aula": {
+    "titulo": "Informação e consentimento",
+    "texto": "O dever de **informar** envolve **objetivos, procedimentos, benefícios e riscos** das condutas. Ele sustenta o **consentimento informado**, em que a pessoa decide com base em dados completos.",
+    "exemplos": [
+     "Explicar por que se propõe uma dieta e quais riscos ela tem.",
+     "Informar os objetivos de um programa coletivo antes de iniciá-lo."
+    ],
+    "macete": "Objetivos, procedimentos, benefícios e riscos: quatro pontos.",
+    "atencao": "Falar só do que é favorável não cumpre o dever de informar."
+   },
+   "dica": "Pense no que a pessoa precisa saber para decidir.",
+   "dicaBolso": "Informar é objetivos, procedimentos, benefícios e riscos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFN nº 599/2018 (Código de Ética e de Conduta do Nutricionista) e Resolução CFN nº 856/2026 (que a revoga, com vigência adiada pela Resolução CFN nº 858/2026), seção dos deveres (informação a quem recebe o cuidado).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código de Ética e de Conduta do Nutricionista, ao atender criança ou adolescente que apresente situação de risco à saúde ou à vida, o nutricionista deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "manter silêncio absoluto e não informar o responsável legal."
+    },
+    {
+     "letra": "B",
+     "texto": "divulgar o caso aos colegas para obter outras opiniões livremente."
+    },
+    {
+     "letra": "C",
+     "texto": "registrar o fato apenas em suas anotações pessoais."
+    },
+    {
+     "letra": "D",
+     "texto": "respeitar a intimidade do paciente e comunicar o risco ao responsável."
+    },
+    {
+     "letra": "E",
+     "texto": "aguardar que o próprio adolescente decida se comunica alguém."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O Código manda preservar o sigilo e a privacidade, com a exceção de comunicar ao responsável a situação de risco à saúde ou à vida de criança ou adolescente. Silêncio absoluto, divulgação ampla ou omissão contrariam o texto.",
+   "aula": {
+    "titulo": "Sigilo e proteção de crianças e adolescentes",
+    "texto": "O **sigilo** é regra, mas há tratamento especial: deve-se respeitar a **intimidade** de crianças e adolescentes e **comunicar ao responsável** os riscos à **saúde ou à vida**.",
+    "exemplos": [
+     "Perceber sinais de desnutrição grave em criança e avisar os pais.",
+     "Não comentar o caso em redes sociais."
+    ],
+    "macete": "Sigilo, sim; mas risco de vida o responsável precisa saber.",
+    "atencao": "O sigilo não impede a comunicação ao responsável nos casos de risco grave."
+   },
+   "dica": "Há uma exceção protetiva ao sigilo para esse público.",
+   "dicaBolso": "Risco à vida de menor: avisar o responsável.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFN nº 599/2018 (Código de Ética e de Conduta do Nutricionista) e Resolução CFN nº 856/2026 (que a revoga, com vigência adiada pela Resolução CFN nº 858/2026), seção dos deveres (sigilo e proteção de crianças e adolescentes).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código de Ética e de Conduta do Nutricionista, é direito do nutricionista recusar-se a exercer a profissão em instituição cujas condições de trabalho sejam inadequadas ou indignas, devendo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "obter autorização prévia do empregador e do Conselho para formalizar a recusa."
+    },
+    {
+     "letra": "B",
+     "texto": "comunicar oficialmente a decisão à instituição, ao Conselho Regional e ao sindicato."
+    },
+    {
+     "letra": "C",
+     "texto": "aguardar sentença judicial que reconheça as condições indignas do local de trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "manter-se no serviço até que a instituição encontre outro profissional substituto."
+    },
+    {
+     "letra": "E",
+     "texto": "comunicar a decisão apenas aos colegas de equipe, sem informar o Conselho nem o sindicato."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O direito de recusa vem acompanhado da comunicação oficial à instituição, ao CRN e ao sindicato, e não depende de autorização do empregador nem de decisão judicial. A manutenção forçada no serviço contraria o direito.",
+   "aula": {
+    "titulo": "Direito de recusar condições indignas",
+    "texto": "O nutricionista pode **recusar** trabalho em instituição com condições **inadequadas, indignas ou injustas**, comunicando a decisão ao **CRN** e ao **sindicato** (além do responsável pela instituição).",
+    "exemplos": [
+     "Recusar trabalhar sem local para atender com privacidade.",
+     "Notificar o CRN depois de deixar o posto por condições insalubres."
+    ],
+    "macete": "Recusa digna: comunicar CRN e sindicato.",
+    "atencao": "A recusa é direito; o dever acessório é a comunicação."
+   },
+   "dica": "O Conselho e a entidade sindical precisam ficar sabendo.",
+   "dicaBolso": "Condições indignas: recuse e comunique oficialmente.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFN nº 599/2018 (Código de Ética e de Conduta do Nutricionista) e Resolução CFN nº 856/2026 (que a revoga, com vigência adiada pela Resolução CFN nº 858/2026), seção dos direitos (recusa de condições de trabalho indignas).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética e de Conduta do Nutricionista, ao atuar, o nutricionista deve identificar-se com:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "somente o primeiro nome e o cargo ocupado na instituição em que trabalha."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas o título acadêmico mais alto que possuir e o nome da universidade."
+    },
+    {
+     "letra": "C",
+     "texto": "o nome da instituição, o telefone de contato e o endereço do local de trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "sua profissão, seu nome e seu número de inscrição no Conselho Regional."
+    },
+    {
+     "letra": "E",
+     "texto": "somente o número do CPF e o do documento de identidade, sem a profissão."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O nutricionista identifica-se com profissão, nome e número de inscrição no CRN, o que dá transparência e permite fiscalização. As outras opções omitem elementos exigidos.",
+   "aula": {
+    "titulo": "Identificação profissional",
+    "texto": "O dever de **identificação** exige **profissão, nome e número de inscrição no CRN**. Quem tem outra profissão distinta pode apresentá-la, mas continua sujeito ao Código.",
+    "exemplos": [
+     "Constar nome, \"Nutricionista\" e CRN em receituário e peças de divulgação.",
+     "Apresentar-se como nutricionista e não como especialista não reconhecido."
+    ],
+    "macete": "Profissão, nome e CRN: a trinca da identificação.",
+    "atencao": "Título que o CFN não reconhece não pode ser usado."
+   },
+   "dica": "Pense no que permite ao Conselho localizar o profissional.",
+   "dicaBolso": "Identifique-se: profissão, nome e CRN.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFN nº 599/2018 (Código de Ética e de Conduta do Nutricionista) e Resolução CFN nº 856/2026 (que a revoga, com vigência adiada pela Resolução CFN nº 858/2026), seção dos deveres (identificação do profissional).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética e de Conduta do Nutricionista, quanto ao ensino de técnicas privativas do nutricionista a pessoas não habilitadas, é vedado ao nutricionista ensiná-las:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a quem não seja habilitado, salvo estudantes de graduação em Nutrição."
+    },
+    {
+     "letra": "B",
+     "texto": "a estudantes de graduação em Nutrição durante sua formação, em aulas práticas."
+    },
+    {
+     "letra": "C",
+     "texto": "a colegas de profissão regularmente inscritos no Conselho Regional de Nutricionistas."
+    },
+    {
+     "letra": "D",
+     "texto": "a nutricionistas de outro estado com inscrição regular no Conselho Regional."
+    },
+    {
+     "letra": "E",
+     "texto": "a pesquisadores nutricionistas em projeto institucional devidamente autorizado."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Há vedação de ensinar técnicas privativas a pessoas não habilitadas, com exceção dos estudantes da graduação em Nutrição. Por isso, as alternativas que tratam de estudantes e de profissionais habilitados descrevem situações permitidas.",
+   "aula": {
+    "titulo": "Técnicas privativas e pessoas não habilitadas",
+    "texto": "As técnicas **privativas** do nutricionista não podem ser ensinadas a **pessoas não habilitadas**, salvo a **estudantes da graduação em Nutrição**. A regra protege a população contra práticas exercidas por quem não tem formação.",
+    "exemplos": [
+     "Treinar estagiário de Nutrição em avaliação nutricional.",
+     "Ensinar a leigo a prescrever dieta terapêutica: vedado."
+    ],
+    "macete": "Privativo se ensina a quem é da área ou está se formando.",
+    "atencao": "A exceção alcança o estudante da graduação em Nutrição, não qualquer pessoa."
+   },
+   "dica": "Procure quem não está habilitado nem em formação na área.",
+   "dicaBolso": "Técnica privativa só para habilitado ou estudante de Nutrição.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFN nº 599/2018 (Código de Ética e de Conduta do Nutricionista) e Resolução CFN nº 856/2026 (que a revoga, com vigência adiada pela Resolução CFN nº 858/2026), seção das vedações (ensino de técnicas privativas).",
+   "dificuldade": 3
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "assunto": "saude-etica-farmacia",
+ "nome": "Código de Ética Farmacêutica",
+ "cargos": [
+  "107"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "De acordo com a Lei nº 13.021/2014, a farmácia sem manipulação, ou drogaria, é o estabelecimento de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "manipulação de fórmulas magistrais e oficinais, além da dispensação."
+    },
+    {
+     "letra": "B",
+     "texto": "armazenamento exclusivo de insumos para indústrias farmacêuticas."
+    },
+    {
+     "letra": "C",
+     "texto": "atendimento restrito aos pacientes internados em hospitais."
+    },
+    {
+     "letra": "D",
+     "texto": "fabricação de medicamentos em escala industrial."
+    },
+    {
+     "letra": "E",
+     "texto": "dispensação e comércio de drogas, medicamentos, insumos farmacêuticos e correlatos em suas embalagens originais."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 3º da Lei nº 13.021/2014 classifica as farmácias sem manipulação (drogarias) como estabelecimentos de dispensação e comércio de drogas, medicamentos, insumos farmacêuticos e correlatos em suas embalagens originais. As farmácias com manipulação preparam fórmulas magistrais e oficinais.",
+   "aula": {
+    "titulo": "Classificação das farmácias",
+    "texto": "A Lei nº 13.021/2014 define **farmácia** como unidade de prestação de serviços de **assistência farmacêutica**, **assistência à saúde** e **orientação sanitária** individual e coletiva. O art. 3º classifica em: **farmácia sem manipulação (drogaria)**, que **dispensa e comercia** produtos em **embalagens originais**; e **farmácia com manipulação**, que prepara **fórmulas magistrais e oficinais** e inclui as unidades **hospitalares** ou similares.",
+    "exemplos": [
+     "Drogaria vende medicamento industrializado na embalagem original.",
+     "Farmácia de manipulação prepara cápsulas sob prescrição."
+    ],
+    "macete": "Sem manipulação = embalagem original; com manipulação = fórmulas magistrais e oficinais.",
+    "atencao": "Fabricação industrial não é atividade de farmácia."
+   },
+   "dica": "A diferença entre os dois tipos está no preparo de fórmulas.",
+   "dicaBolso": "Drogaria: embalagem original. Manipulação: fórmula magistral e oficinal.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.021/2014, art. 3º, I.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a Lei nº 13.021/2014, as farmácias de qualquer natureza, para funcionar, requerem obrigatoriamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas a supervisão eventual de profissional de saúde de qualquer área."
+    },
+    {
+     "letra": "B",
+     "texto": "a responsabilidade e a assistência técnica de farmacêutico habilitado na forma da lei."
+    },
+    {
+     "letra": "C",
+     "texto": "a presença de médico responsável durante todo o expediente."
+    },
+    {
+     "letra": "D",
+     "texto": "um responsável técnico de nível médio com curso técnico em farmácia."
+    },
+    {
+     "letra": "E",
+     "texto": "um farmacêutico apenas nas farmácias com manipulação."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 5º da Lei nº 13.021/2014 exige, para o funcionamento de farmácias de qualquer natureza, a responsabilidade e a assistência técnica de farmacêutico habilitado na forma da lei.",
+   "aula": {
+    "titulo": "Responsabilidade técnica obrigatória",
+    "texto": "Toda farmácia, **de qualquer natureza**, precisa de **farmacêutico habilitado** como **responsável técnico**, com **assistência técnica** (art. 5º). O art. 6º, I, completa a regra: o farmacêutico deve estar **presente durante todo o horário de funcionamento**. O art. 8º estende a exigência às **farmácias hospitalares**.",
+    "exemplos": [
+     "Drogaria sem farmacêutico responsável: funcionamento irregular."
+    ],
+    "macete": "Qualquer farmácia: farmacêutico responsável técnico.",
+    "atencao": "Nenhum outro profissional substitui o farmacêutico."
+   },
+   "dica": "A palavra \"qualquer\" já indica abrangência total.",
+   "dicaBolso": "Toda farmácia exige farmacêutico responsável técnico.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.021/2014, art. 5º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 13.021/2014, entre as condições para que as farmácias sejam autorizadas e licenciadas está a presença de farmacêutico durante:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "todo o horário de funcionamento do estabelecimento."
+    },
+    {
+     "letra": "B",
+     "texto": "o turno de maior movimento do estabelecimento."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas o horário de dispensação de medicamentos controlados."
+    },
+    {
+     "letra": "D",
+     "texto": "somente o horário comercial padrão, mesmo se aberto além dele."
+    },
+    {
+     "letra": "E",
+     "texto": "os dias em que houver fiscalização sanitária."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 6º, I, da Lei nº 13.021/2014 exige a presença de farmacêutico durante todo o horário de funcionamento do estabelecimento, além de local sanitariamente adequado, equipamentos para guarda de imunobiológicos e atendimento aos requisitos técnicos definidos pela vigilância sanitária.",
+   "aula": {
+    "titulo": "Condições para autorização e licença",
+    "texto": "Para **autorização e licenciamento**, a farmácia deve ter (art. 6º): **farmacêutico presente durante todo o horário de funcionamento**; **local sanitariamente adequado**; **equipamentos para a guarda e conservação de imunobiológicos**; e **equipamentos e acessórios** que atendam às exigências técnicas da vigilância sanitária.",
+    "exemplos": [
+     "Farmácia aberta 24 horas: farmacêutico em todo o período, por escala."
+    ],
+    "macete": "Quatro condições: farmacêutico em todo o horário, local adequado, imunobiológicos e equipamentos.",
+    "atencao": "Não basta a presença em horários específicos ou na fiscalização."
+   },
+   "dica": "A exigência acompanha a abertura do estabelecimento.",
+   "dicaBolso": "Farmácia aberta, farmacêutico presente.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.021/2014, art. 6º, I.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Lei nº 13.021/2014, na dispensação de medicamentos, cabe ao farmacêutico:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aviar qualquer receita apresentada, sem avaliação do seu conteúdo."
+    },
+    {
+     "letra": "B",
+     "texto": "alterar livremente a prescrição, sem contato com o prescritor."
+    },
+    {
+     "letra": "C",
+     "texto": "verificar os aspectos técnicos e legais da prescrição, de modo a assegurar a efetividade e a segurança da terapia prescrita."
+    },
+    {
+     "letra": "D",
+     "texto": "delegar integralmente a análise da prescrição ao balconista."
+    },
+    {
+     "letra": "E",
+     "texto": "limitar-se a conferir o preço e o estoque do medicamento."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 14 da Lei nº 13.021/2014 impõe ao farmacêutico, na dispensação, observar os aspectos técnicos e legais da prescrição, para assegurar a eficácia e a segurança da terapia. O Código de Ética Farmacêutica também prevê avaliar a prescrição e decidir, justificadamente, pela não dispensação (art. 14, IV).",
+   "aula": {
+    "titulo": "Análise da prescrição na dispensação",
+    "texto": "Ao dispensar, o farmacêutico **analisa os aspectos técnicos e legais da prescrição** para garantir **efetividade e segurança** (Lei nº 13.021/2014, art. 14). O Código de Ética prevê **avaliar a prescrição** e **decidir, justificadamente, pela não dispensação ou aviamento** (art. 14, IV), além de **orientar o usuário** (art. 14, III).",
+    "exemplos": [
+     "Receita com dose incompatível: o farmacêutico contata o prescritor e justifica a decisão."
+    ],
+    "macete": "Dispensar é analisar: aspectos técnicos e legais da prescrição.",
+    "atencao": "A análise é do farmacêutico, e não pode ser delegada ao balcão."
+   },
+   "dica": "A dispensação não é só entrega: envolve avaliação.",
+   "dicaBolso": "Dispensar exige análise técnica e legal da prescrição.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.021/2014, art. 14; Resolução CFF nº 724/2022 (Código de Ética Farmacêutica), art. 14, III e IV.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética Farmacêutica, é proibido ao farmacêutico:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "interagir com os demais profissionais para garantir a segurança e a eficácia da terapêutica, observado o uso racional de medicamentos."
+    },
+    {
+     "letra": "B",
+     "texto": "exigir dos profissionais de saúde o cumprimento da legislação sanitária, especialmente quanto à legibilidade da prescrição."
+    },
+    {
+     "letra": "C",
+     "texto": "recusar o fornecimento de medicamentos a estabelecimentos que não cumpram os requisitos legais para aquisição."
+    },
+    {
+     "letra": "D",
+     "texto": "delegar ou permitir que outros profissionais pratiquem atos ou atribuições privativas da profissão farmacêutica."
+    },
+    {
+     "letra": "E",
+     "texto": "decidir, justificadamente, sobre a dispensação ou não de qualquer prescrição."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 17, VIII, proíbe delegar ou permitir que outros profissionais pratiquem atos ou atribuições privativas da profissão farmacêutica. As demais alternativas reproduzem direitos do art. 12 (incisos I, II, X e XIV).",
+   "aula": {
+    "titulo": "Direitos e proibições do farmacêutico",
+    "texto": "O art. 12 lista **direitos**, como **interagir com outros profissionais**, **exigir prescrições legíveis**, **recusar-se a dispensar** em situações inadequadas e **decidir justificadamente sobre a dispensação**. O art. 17 lista **proibições**, entre elas **delegar atos privativos** (VIII) e **intitular-se responsável técnico sem autorização do CRF** (XI).",
+    "exemplos": [
+     "Deixar o atendente avaliar interação medicamentosa: delegação indevida."
+    ],
+    "macete": "Direito (art. 12) x proibição (art. 17): cuidado com a troca de blocos.",
+    "atencao": "Atos privativos do farmacêutico não se delegam."
+   },
+   "dica": "Quatro alternativas descrevem o que o farmacêutico pode ou tem direito de fazer.",
+   "dicaBolso": "Ato privativo do farmacêutico não se delega.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFF nº 724/2022 (Código de Ética Farmacêutica), art. 17, VIII (e art. 12).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Conforme o Código de Ética Farmacêutica, é proibido ao farmacêutico intitular-se responsável técnico por qualquer estabelecimento sem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o consentimento escrito do proprietário do estabelecimento, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "a aprovação da vigilância sanitária municipal, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "autorização prévia do Conselho Regional de Farmácia, comprovada mediante a Certidão de Regularidade correspondente."
+    },
+    {
+     "letra": "D",
+     "texto": "pós-graduação em gestão farmacêutica."
+    },
+    {
+     "letra": "E",
+     "texto": "a filiação a sindicato da categoria."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 17, XI, proíbe intitular-se responsável técnico por qualquer estabelecimento sem autorização prévia do Conselho Regional de Farmácia, comprovada mediante a Certidão de Regularidade correspondente.",
+   "aula": {
+    "titulo": "Responsabilidade técnica e Certidão de Regularidade",
+    "texto": "Para assumir a **responsabilidade técnica**, o farmacêutico precisa de **autorização prévia do CRF**, comprovada pela **Certidão de Regularidade** (art. 17, XI). Também é vedado **exercer em estabelecimento não registrado ou não licenciado** (art. 18, XVI) e **permitir o uso do seu nome** em estabelecimento onde não exerça efetivamente a função (art. 18, V).",
+    "exemplos": [
+     "Aparecer como RT de farmácia sem certidão do CRF: infração."
+    ],
+    "macete": "RT exige autorização prévia do CRF e Certidão de Regularidade.",
+    "atencao": "Sindicato e pós-graduação não são requisitos do dispositivo."
+   },
+   "dica": "O órgão que autoriza é o conselho da profissão.",
+   "dicaBolso": "RT sem Certidão de Regularidade do CRF: proibido.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFF nº 724/2022 (Código de Ética Farmacêutica), art. 17, XI.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética Farmacêutica, todos os inscritos no Conselho Regional de Farmácia devem recusar o recebimento de medicamentos ou outros produtos para a saúde:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sem registro ou notificação na Anvisa, quando aplicável, sem rastreabilidade de origem, sem documento fiscal ou equivalente, ou em desacordo com a legislação."
+    },
+    {
+     "letra": "B",
+     "texto": "com embalagem de cor diferente da habitual."
+    },
+    {
+     "letra": "C",
+     "texto": "provenientes de fornecedores sediados em outro Estado."
+    },
+    {
+     "letra": "D",
+     "texto": "com preço inferior ao da tabela do fabricante."
+    },
+    {
+     "letra": "E",
+     "texto": "de fabricantes que não mantenham site na internet."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 15, II, impõe recusar o recebimento de medicamentos ou outros produtos para a saúde sem registro ou notificação na Anvisa (quando aplicável), sem rastreabilidade de origem, sem documento fiscal ou equivalente, ou em desacordo com a legislação vigente.",
+   "aula": {
+    "titulo": "Origem e rastreabilidade dos produtos",
+    "texto": "O art. 15, II, manda **recusar** produtos **sem registro ou notificação na Anvisa**, **sem rastreabilidade** de origem, **sem documento fiscal** ou **em desacordo com a lei**. O art. 17, II, proíbe fornecer ou dispensar produtos **sem identificação clara das substâncias ativas, quantidades, rotulagem e rastreabilidade**.",
+    "exemplos": [
+     "Lote de medicamento sem nota fiscal: recusar o recebimento."
+    ],
+    "macete": "Registro, rastreabilidade e documento fiscal: o tripé da origem.",
+    "atencao": "Cor da embalagem, Estado do fornecedor e site do fabricante não importam para o dispositivo."
+   },
+   "dica": "Pense em registro sanitário, origem e nota fiscal.",
+   "dicaBolso": "Sem registro, rastreabilidade ou nota: recuse o produto.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFF nº 724/2022 (Código de Ética Farmacêutica), art. 15, II.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código de Ética Farmacêutica, é dever dos inscritos guardar sigilo de fatos e informações de que tenham conhecimento no exercício da profissão, excetuando-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o pedido de qualquer familiar do paciente."
+    },
+    {
+     "letra": "B",
+     "texto": "o interesse comercial da empresa empregadora."
+    },
+    {
+     "letra": "C",
+     "texto": "a solicitação de outro farmacêutico sem relação com o caso."
+    },
+    {
+     "letra": "D",
+     "texto": "os casos amparados pela legislação vigente, cujo dever legal exija comunicação, denúncia ou relato a quem de direito."
+    },
+    {
+     "letra": "E",
+     "texto": "a vontade do proprietário do estabelecimento."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 15, VI, impõe guardar sigilo de fatos e informações conhecidos no exercício da profissão, exceto nos casos amparados pela legislação vigente, cujo dever legal exija comunicação, denúncia ou relato a quem de direito. O art. 18, II, veda divulgar informações sigilosas obtidas em comissões, reuniões ou auditorias.",
+   "aula": {
+    "titulo": "Sigilo farmacêutico",
+    "texto": "O farmacêutico **guarda sigilo** sobre fatos e informações do exercício da profissão, com **exceção legal**: casos em que a **lei exige comunicação, denúncia ou relato** (art. 15, VI). O art. 18, II, estende a proteção às informações obtidas em **comissões, reuniões e auditorias** internas ou externas.",
+    "exemplos": [
+     "Notificação de agravo à autoridade sanitária: cumprimento de dever legal."
+    ],
+    "macete": "Sigilo cede somente por dever legal.",
+    "atencao": "Pedido de familiar, empregador ou colega não afasta o sigilo."
+   },
+   "dica": "A exceção nasce da lei, e não da vontade de quem pergunta.",
+   "dicaBolso": "Sigilo farmacêutico: só a lei o afasta.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFF nº 724/2022 (Código de Ética Farmacêutica), art. 15, VI.",
+   "dificuldade": 2
+  }
+ ]
+}

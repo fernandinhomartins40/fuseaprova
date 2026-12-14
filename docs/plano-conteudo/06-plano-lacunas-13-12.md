@@ -89,9 +89,10 @@ Esteira de cada lote:
   - C5, enfermagem: 110.
 
   Todas passaram por revisão de especialista. Os relatórios estão em `dados/autorais/*/REVISAO*.md` e `C*-RELATORIO.md`. O `foco:cargo` depois da publicação não mostrou tema fora do cargo.
-- **Parados no limite de uso** (o trabalho feito está salvo nos arquivos):
-  - escrita do C6 e C7, em `dados/autorais/saude/saude-psico-*`, `saude-fisio-*` e `saude-sanitario-*`;
-  - escrita do C8 e C9, em `dados/autorais/gestao/`.
+- **Plano 06 concluído em 14/12: 1.280 autorais publicadas** (365 a mais além das 529 acima):
+  - C6 e C7 (psicologia, fisioterapia, sanitarista): 90;
+  - C8 e C9 (contabilidade pública, planejamento, tributário): 90;
+  - C10 (farmácia e ACS): 50;
+  - C11 (9 temas pontuais, 15 cada): 135. A revisão está em `dados/autorais/pontuais/C11-REVISAO-PARTE1.md` e `PARTE2.md`, que listam os pontos conferidos só de memória ou em fonte secundária (NBR 9050, técnica radiológica, BPC). O dono confere por amostragem.
 
-  Retomar: completar, validar, revisar, importar e publicar.
-- **Falta:** C10 (farmácia e ACS) e C11 (temas pontuais). Os temas já estão registrados.
+  O `foco:cargo` final deu 29 cargos com foco, 0 sem foco e 0 revisões fora do foco.

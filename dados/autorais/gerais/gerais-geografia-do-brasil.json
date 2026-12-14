@@ -1,0 +1,837 @@
+{
+ "assunto": "gerais-geografia-do-brasil",
+ "nome": "Geografia do Brasil",
+ "cargos": [
+  "todos"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "De acordo com o Censo 2022 do IBGE, qual é a região mais populosa do Brasil?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Sul"
+    },
+    {
+     "letra": "B",
+     "texto": "Nordeste"
+    },
+    {
+     "letra": "C",
+     "texto": "Sudeste"
+    },
+    {
+     "letra": "D",
+     "texto": "Centro-Oeste"
+    },
+    {
+     "letra": "E",
+     "texto": "Norte"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O Sudeste concentra a maior parte dos habitantes (cerca de 84,8 milhões), por causa de estados como São Paulo, Minas Gerais e Rio de Janeiro.",
+   "aula": {
+    "titulo": "População brasileira (Censo 2022)",
+    "texto": "O Censo 2022 do IBGE contou **203,1 milhões** de habitantes no Brasil. A **Região Sudeste** é a mais populosa e o estado de **São Paulo** é o mais populoso do país. A população brasileira é predominantemente **urbana**.",
+    "exemplos": [
+     "Brasil: 203,1 milhões de pessoas.",
+     "Estado mais populoso: **São Paulo**."
+    ],
+    "macete": "Sudeste e São Paulo: maior concentração de gente.",
+    "atencao": "O Censo é feito a cada 10 anos; o anterior foi em 2010."
+   },
+   "dica": "Compare a região onde ficam os estados mais populosos do país.",
+   "dicaBolso": "Mais gente: **Sudeste**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo o Censo 2022 do IBGE, a população do Brasil era de aproximadamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "203,1 milhões de habitantes"
+    },
+    {
+     "letra": "B",
+     "texto": "190,7 milhões de habitantes"
+    },
+    {
+     "letra": "C",
+     "texto": "180,0 milhões de habitantes"
+    },
+    {
+     "letra": "D",
+     "texto": "215,5 milhões de habitantes"
+    },
+    {
+     "letra": "E",
+     "texto": "230,0 milhões de habitantes"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O Censo 2022 contou 203.080.756 pessoas, ou cerca de 203,1 milhões. O número de 190,7 milhões é de 2010.",
+   "aula": {
+    "titulo": "População brasileira (Censo 2022)",
+    "texto": "O Censo 2022 do IBGE contou **203,1 milhões** de habitantes no Brasil. A **Região Sudeste** é a mais populosa e o estado de **São Paulo** é o mais populoso do país. A população brasileira é predominantemente **urbana**.",
+    "exemplos": [
+     "Brasil: 203,1 milhões de pessoas.",
+     "Estado mais populoso: **São Paulo**."
+    ],
+    "macete": "Sudeste e São Paulo: maior concentração de gente.",
+    "atencao": "O Censo é feito a cada 10 anos; o anterior foi em 2010."
+   },
+   "dica": "O Censo anterior, de 2010, contou cerca de 190 milhões de pessoas.",
+   "dicaBolso": "Censo 2022: **203 milhões**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Qual é a região brasileira com maior extensão territorial?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Nordeste"
+    },
+    {
+     "letra": "B",
+     "texto": "Sudeste"
+    },
+    {
+     "letra": "C",
+     "texto": "Sul"
+    },
+    {
+     "letra": "D",
+     "texto": "Centro-Oeste"
+    },
+    {
+     "letra": "E",
+     "texto": "Norte"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A Região Norte ocupa cerca de 45% do território nacional e abriga a maior parte da Floresta Amazônica.",
+   "aula": {
+    "titulo": "Regiões do Brasil",
+    "texto": "O Brasil tem **cinco regiões**: Norte, Nordeste, Centro-Oeste, Sudeste e Sul. A **Norte** é a maior em área, e a **Sul** é a menor. A Região Norte tem a **Floresta Amazônica** e baixa densidade demográfica.",
+    "exemplos": [
+     "Maior em área: **Norte**.",
+     "Menor em área: **Sul**."
+    ],
+    "macete": "Norte é gigante; Sul é a menor das cinco.",
+    "atencao": "O Sudeste é o mais populoso, mas **não** é o menor em área."
+   },
+   "dica": "Pense na Floresta Amazônica.",
+   "dicaBolso": "Maior em área: **Norte**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Qual é a menor região brasileira em extensão territorial?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Norte"
+    },
+    {
+     "letra": "B",
+     "texto": "Sul"
+    },
+    {
+     "letra": "C",
+     "texto": "Sudeste"
+    },
+    {
+     "letra": "D",
+     "texto": "Nordeste"
+    },
+    {
+     "letra": "E",
+     "texto": "Centro-Oeste"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O Sul tem cerca de 6,8% do território. O Sudeste é maior que o Sul, embora seja o mais populoso.",
+   "aula": {
+    "titulo": "Regiões do Brasil",
+    "texto": "O Brasil tem **cinco regiões**: Norte, Nordeste, Centro-Oeste, Sudeste e Sul. A **Norte** é a maior em área, e a **Sul** é a menor. A Região Norte tem a **Floresta Amazônica** e baixa densidade demográfica.",
+    "exemplos": [
+     "Maior em área: **Norte**.",
+     "Menor em área: **Sul**."
+    ],
+    "macete": "Norte é gigante; Sul é a menor das cinco.",
+    "atencao": "O Sudeste é o mais populoso, mas **não** é o menor em área."
+   },
+   "dica": "Uma das regiões tem só três estados.",
+   "dicaBolso": "Menor em área: **Sul**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Censo 2022, qual é o estado mais populoso do Brasil?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Minas Gerais"
+    },
+    {
+     "letra": "B",
+     "texto": "Rio de Janeiro"
+    },
+    {
+     "letra": "C",
+     "texto": "Bahia"
+    },
+    {
+     "letra": "D",
+     "texto": "São Paulo"
+    },
+    {
+     "letra": "E",
+     "texto": "Paraná"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "São Paulo tem mais de 44 milhões de habitantes, bem acima dos demais estados.",
+   "aula": {
+    "titulo": "População brasileira (Censo 2022)",
+    "texto": "O Censo 2022 do IBGE contou **203,1 milhões** de habitantes no Brasil. A **Região Sudeste** é a mais populosa e o estado de **São Paulo** é o mais populoso do país. A população brasileira é predominantemente **urbana**.",
+    "exemplos": [
+     "Brasil: 203,1 milhões de pessoas.",
+     "Estado mais populoso: **São Paulo**."
+    ],
+    "macete": "Sudeste e São Paulo: maior concentração de gente.",
+    "atencao": "O Censo é feito a cada 10 anos; o anterior foi em 2010."
+   },
+   "dica": "Os dois estados mais populosos do país ficam na Região Sudeste.",
+   "dicaBolso": "Mais populoso: **SP**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Qual bioma brasileiro é exclusivamente nacional e predomina no semiárido do Nordeste?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Cerrado"
+    },
+    {
+     "letra": "B",
+     "texto": "Pampa"
+    },
+    {
+     "letra": "C",
+     "texto": "Pantanal"
+    },
+    {
+     "letra": "D",
+     "texto": "Caatinga"
+    },
+    {
+     "letra": "E",
+     "texto": "Mata Atlântica"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A Caatinga existe apenas no Brasil e apresenta clima semiárido e vegetação adaptada à seca.",
+   "aula": {
+    "titulo": "Biomas brasileiros",
+    "texto": "O Brasil tem **seis biomas**: **Amazônia**, **Cerrado**, **Mata Atlântica**, **Caatinga**, **Pampa** e **Pantanal**. Cada um tem clima, vegetação e fauna próprios. A Amazônia é o maior em área; a **Caatinga** é exclusivamente brasileira e semiárida.",
+    "exemplos": [
+     "Caatinga: semiárido do Nordeste.",
+     "Pantanal: planície alagável (MT e MS).",
+     "Pampa: campos do Sul."
+    ],
+    "macete": "Seis biomas: A-C-M-C-P-P (Amazônia, Cerrado, Mata, Caatinga, Pampa, Pantanal).",
+    "atencao": "A **Mata Atlântica** é o bioma mais devastado."
+   },
+   "dica": "Vegetação adaptada à seca e ao calor.",
+   "dicaBolso": "Semiárido: **Caatinga**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Qual bioma brasileiro é uma grande planície alagável, situada principalmente em Mato Grosso e Mato Grosso do Sul?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Pampa"
+    },
+    {
+     "letra": "B",
+     "texto": "Pantanal"
+    },
+    {
+     "letra": "C",
+     "texto": "Caatinga"
+    },
+    {
+     "letra": "D",
+     "texto": "Cerrado"
+    },
+    {
+     "letra": "E",
+     "texto": "Amazônia"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O Pantanal é uma planície sazonalmente alagada pelos rios da bacia do Paraguai, com enorme biodiversidade.",
+   "aula": {
+    "titulo": "Biomas brasileiros",
+    "texto": "O Brasil tem **seis biomas**: **Amazônia**, **Cerrado**, **Mata Atlântica**, **Caatinga**, **Pampa** e **Pantanal**. Cada um tem clima, vegetação e fauna próprios. A Amazônia é o maior em área; a **Caatinga** é exclusivamente brasileira e semiárida.",
+    "exemplos": [
+     "Caatinga: semiárido do Nordeste.",
+     "Pantanal: planície alagável (MT e MS).",
+     "Pampa: campos do Sul."
+    ],
+    "macete": "Seis biomas: A-C-M-C-P-P (Amazônia, Cerrado, Mata, Caatinga, Pampa, Pantanal).",
+    "atencao": "A **Mata Atlântica** é o bioma mais devastado."
+   },
+   "dica": "Pense em áreas alagadas e jacarés.",
+   "dicaBolso": "Planície alagável: **Pantanal**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Qual é o maior bioma brasileiro em extensão territorial?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Amazônia"
+    },
+    {
+     "letra": "B",
+     "texto": "Cerrado"
+    },
+    {
+     "letra": "C",
+     "texto": "Mata Atlântica"
+    },
+    {
+     "letra": "D",
+     "texto": "Caatinga"
+    },
+    {
+     "letra": "E",
+     "texto": "Pampa"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A Amazônia ocupa quase metade do território brasileiro, o que a torna o maior bioma do país.",
+   "aula": {
+    "titulo": "Biomas brasileiros",
+    "texto": "O Brasil tem **seis biomas**: **Amazônia**, **Cerrado**, **Mata Atlântica**, **Caatinga**, **Pampa** e **Pantanal**. Cada um tem clima, vegetação e fauna próprios. A Amazônia é o maior em área; a **Caatinga** é exclusivamente brasileira e semiárida.",
+    "exemplos": [
+     "Caatinga: semiárido do Nordeste.",
+     "Pantanal: planície alagável (MT e MS).",
+     "Pampa: campos do Sul."
+    ],
+    "macete": "Seis biomas: A-C-M-C-P-P (Amazônia, Cerrado, Mata, Caatinga, Pampa, Pantanal).",
+    "atencao": "A **Mata Atlântica** é o bioma mais devastado."
+   },
+   "dica": "Compare a área aproximada de cada bioma em um mapa do Brasil.",
+   "dicaBolso": "Maior bioma: **Amazônia**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O Cerrado é conhecido como \"berço das águas\" porque:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é o bioma com maior volume de chuvas do país."
+    },
+    {
+     "letra": "B",
+     "texto": "é totalmente coberto por rios navegáveis."
+    },
+    {
+     "letra": "C",
+     "texto": "abriga nascentes de importantes bacias hidrográficas brasileiras."
+    },
+    {
+     "letra": "D",
+     "texto": "tem as maiores geleiras do continente."
+    },
+    {
+     "letra": "E",
+     "texto": "é totalmente alagado durante todo o ano."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "No Cerrado nascem rios que alimentam bacias como a do São Francisco, a do Tocantins-Araguaia e a do Paraná.",
+   "aula": {
+    "titulo": "Biomas brasileiros",
+    "texto": "O Brasil tem **seis biomas**: **Amazônia**, **Cerrado**, **Mata Atlântica**, **Caatinga**, **Pampa** e **Pantanal**. Cada um tem clima, vegetação e fauna próprios. A Amazônia é o maior em área; a **Caatinga** é exclusivamente brasileira e semiárida.",
+    "exemplos": [
+     "Caatinga: semiárido do Nordeste.",
+     "Pantanal: planície alagável (MT e MS).",
+     "Pampa: campos do Sul."
+    ],
+    "macete": "Seis biomas: A-C-M-C-P-P (Amazônia, Cerrado, Mata, Caatinga, Pampa, Pantanal).",
+    "atencao": "A **Mata Atlântica** é o bioma mais devastado."
+   },
+   "dica": "O apelido se refere às nascentes.",
+   "dicaBolso": "Cerrado: **berço das águas**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Qual bioma brasileiro, que originalmente cobria a faixa litorânea, é o mais devastado do país?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Pampa"
+    },
+    {
+     "letra": "B",
+     "texto": "Amazônia"
+    },
+    {
+     "letra": "C",
+     "texto": "Caatinga"
+    },
+    {
+     "letra": "D",
+     "texto": "Pantanal"
+    },
+    {
+     "letra": "E",
+     "texto": "Mata Atlântica"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A Mata Atlântica perdeu a maior parte de sua cobertura original por causa da urbanização e da agricultura, pois fica onde há mais gente.",
+   "aula": {
+    "titulo": "Biomas brasileiros",
+    "texto": "O Brasil tem **seis biomas**: **Amazônia**, **Cerrado**, **Mata Atlântica**, **Caatinga**, **Pampa** e **Pantanal**. Cada um tem clima, vegetação e fauna próprios. A Amazônia é o maior em área; a **Caatinga** é exclusivamente brasileira e semiárida.",
+    "exemplos": [
+     "Caatinga: semiárido do Nordeste.",
+     "Pantanal: planície alagável (MT e MS).",
+     "Pampa: campos do Sul."
+    ],
+    "macete": "Seis biomas: A-C-M-C-P-P (Amazônia, Cerrado, Mata, Caatinga, Pampa, Pantanal).",
+    "atencao": "A **Mata Atlântica** é o bioma mais devastado."
+   },
+   "dica": "Onde estão as grandes cidades litorâneas?",
+   "dicaBolso": "Mais devastada: **Mata Atlântica**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Qual bioma brasileiro é formado principalmente por campos, predominante no Rio Grande do Sul?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Caatinga"
+    },
+    {
+     "letra": "B",
+     "texto": "Cerrado"
+    },
+    {
+     "letra": "C",
+     "texto": "Pantanal"
+    },
+    {
+     "letra": "D",
+     "texto": "Mata Atlântica"
+    },
+    {
+     "letra": "E",
+     "texto": "Pampa"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O Pampa é caracterizado por campos naturais (gramíneas) e clima subtropical, e se concentra no sul do Rio Grande do Sul.",
+   "aula": {
+    "titulo": "Biomas brasileiros",
+    "texto": "O Brasil tem **seis biomas**: **Amazônia**, **Cerrado**, **Mata Atlântica**, **Caatinga**, **Pampa** e **Pantanal**. Cada um tem clima, vegetação e fauna próprios. A Amazônia é o maior em área; a **Caatinga** é exclusivamente brasileira e semiárida.",
+    "exemplos": [
+     "Caatinga: semiárido do Nordeste.",
+     "Pantanal: planície alagável (MT e MS).",
+     "Pampa: campos do Sul."
+    ],
+    "macete": "Seis biomas: A-C-M-C-P-P (Amazônia, Cerrado, Mata, Caatinga, Pampa, Pantanal).",
+    "atencao": "A **Mata Atlântica** é o bioma mais devastado."
+   },
+   "dica": "Pense em gaúchos e pecuária.",
+   "dicaBolso": "Campos do Sul: **Pampa**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Qual é o ponto culminante (mais alto) do território brasileiro?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Pico da Bandeira (MG/ES)"
+    },
+    {
+     "letra": "B",
+     "texto": "Monte Roraima (RR)"
+    },
+    {
+     "letra": "C",
+     "texto": "Pico da Neblina (AM)"
+    },
+    {
+     "letra": "D",
+     "texto": "Pico do Paraná (PR)"
+    },
+    {
+     "letra": "E",
+     "texto": "Serra do Mar (SP)"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O Pico da Neblina, na Serra do Imeri, no Amazonas, tem cerca de 2.995 m e é o ponto mais alto do Brasil.",
+   "aula": {
+    "titulo": "Relevo brasileiro",
+    "texto": "No relevo do Brasil predominam **planaltos** e **depressões**; as planícies ocupam áreas menores (como a Amazônica e a do Pantanal). O ponto mais alto do país é o **Pico da Neblina** (cerca de 2.995 m), no Amazonas, na fronteira com a Venezuela.",
+    "exemplos": [
+     "Ponto mais alto: Pico da Neblina (AM).",
+     "Planície do Pantanal."
+    ],
+    "macete": "Planaltos predominam; o Brasil **não tem** cordilheiras gigantes.",
+    "atencao": "O Pico da Bandeira é o 3º e fica entre MG e ES; não confunda."
+   },
+   "dica": "Fica na Serra do Imeri, no extremo norte, longe do litoral.",
+   "dicaBolso": "Mais alto: **Neblina**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Qual é a maior bacia hidrográfica do Brasil, em área e em volume de água?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Bacia do Paraná"
+    },
+    {
+     "letra": "B",
+     "texto": "Bacia Amazônica"
+    },
+    {
+     "letra": "C",
+     "texto": "Bacia do São Francisco"
+    },
+    {
+     "letra": "D",
+     "texto": "Bacia do Tocantins-Araguaia"
+    },
+    {
+     "letra": "E",
+     "texto": "Bacia do Uruguai"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A Bacia Amazônica é a maior do país e uma das maiores do mundo em volume de água.",
+   "aula": {
+    "titulo": "Hidrografia",
+    "texto": "A **Bacia Amazônica** é a maior do país. O **Rio São Francisco**, que nasce em **Minas Gerais**, atravessa o semiárido e desemboca entre **Alagoas e Sergipe**; é chamado \"Rio da Integração Nacional\". O **Aquífero Guarani** é um grande reservatório subterrâneo compartilhado por Brasil, Argentina, Paraguai e Uruguai.",
+    "exemplos": [
+     "Rio São Francisco: nasce em MG.",
+     "Aquífero Guarani: 4 países."
+    ],
+    "macete": "Amazonas: maior bacia; São Francisco: integra Nordeste e Sudeste.",
+    "atencao": "Não confunda rio e bacia."
+   },
+   "dica": "Compare a área de drenagem das bacias em um mapa.",
+   "dicaBolso": "Maior bacia: **Amazônica**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O Rio São Francisco, chamado de \"Rio da Integração Nacional\", tem sua nascente no estado de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Bahia"
+    },
+    {
+     "letra": "B",
+     "texto": "Pernambuco"
+    },
+    {
+     "letra": "C",
+     "texto": "Sergipe"
+    },
+    {
+     "letra": "D",
+     "texto": "Minas Gerais"
+    },
+    {
+     "letra": "E",
+     "texto": "Alagoas"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O São Francisco nasce na Serra da Canastra, em Minas Gerais, e deságua entre Alagoas e Sergipe.",
+   "aula": {
+    "titulo": "Hidrografia",
+    "texto": "A **Bacia Amazônica** é a maior do país. O **Rio São Francisco**, que nasce em **Minas Gerais**, atravessa o semiárido e desemboca entre **Alagoas e Sergipe**; é chamado \"Rio da Integração Nacional\". O **Aquífero Guarani** é um grande reservatório subterrâneo compartilhado por Brasil, Argentina, Paraguai e Uruguai.",
+    "exemplos": [
+     "Rio São Francisco: nasce em MG.",
+     "Aquífero Guarani: 4 países."
+    ],
+    "macete": "Amazonas: maior bacia; São Francisco: integra Nordeste e Sudeste.",
+    "atencao": "Não confunda rio e bacia."
+   },
+   "dica": "Pense em onde o rio começa, não em onde ele termina.",
+   "dicaBolso": "Nasce em **MG**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O Aquífero Guarani é um dos maiores reservatórios subterrâneos de água doce do mundo e é compartilhado por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Brasil, Argentina, Paraguai e Uruguai"
+    },
+    {
+     "letra": "B",
+     "texto": "Brasil, Chile, Peru e Bolívia"
+    },
+    {
+     "letra": "C",
+     "texto": "Brasil, Colômbia, Venezuela e Guiana"
+    },
+    {
+     "letra": "D",
+     "texto": "Brasil, Equador, Peru e Suriname"
+    },
+    {
+     "letra": "E",
+     "texto": "Brasil, Argentina, Chile e Bolívia"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O aquífero se estende por parte do território desses quatro países, em especial no Brasil.",
+   "aula": {
+    "titulo": "Hidrografia",
+    "texto": "A **Bacia Amazônica** é a maior do país. O **Rio São Francisco**, que nasce em **Minas Gerais**, atravessa o semiárido e desemboca entre **Alagoas e Sergipe**; é chamado \"Rio da Integração Nacional\". O **Aquífero Guarani** é um grande reservatório subterrâneo compartilhado por Brasil, Argentina, Paraguai e Uruguai.",
+    "exemplos": [
+     "Rio São Francisco: nasce em MG.",
+     "Aquífero Guarani: 4 países."
+    ],
+    "macete": "Amazonas: maior bacia; São Francisco: integra Nordeste e Sudeste.",
+    "atencao": "Não confunda rio e bacia."
+   },
+   "dica": "Pense nos vizinhos do Sul do Brasil.",
+   "dicaBolso": "Guarani: **4 países** do Cone Sul.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Qual clima predomina no interior do Nordeste brasileiro, marcado por chuvas escassas e irregulares?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Semiárido"
+    },
+    {
+     "letra": "B",
+     "texto": "Equatorial"
+    },
+    {
+     "letra": "C",
+     "texto": "Subtropical"
+    },
+    {
+     "letra": "D",
+     "texto": "Tropical de altitude"
+    },
+    {
+     "letra": "E",
+     "texto": "Temperado"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "No Sertão nordestino o clima é semiárido, com longos períodos de estiagem e temperaturas elevadas.",
+   "aula": {
+    "titulo": "Climas do Brasil",
+    "texto": "O Brasil tem climas **equatorial** (Amazônia, quente e úmido), **tropical** (maior parte do país, com estação seca), **semiárido** (interior do Nordeste, chuvas irregulares), **tropical de altitude** e **subtropical** (Sul, com estações bem definidas e geadas).",
+    "exemplos": [
+     "Semiárido: Sertão nordestino.",
+     "Subtropical: Sul, como Paraná e Santa Catarina."
+    ],
+    "macete": "Quente e úmido todo ano: **equatorial**; frio no inverno do Sul: **subtropical**.",
+    "atencao": "Parte do Paraná está sobre o Trópico de Capricórnio."
+   },
+   "dica": "Pense no Sertão e nas secas.",
+   "dicaBolso": "Seca no Nordeste: **semiárido**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Qual clima predomina na Região Sul do Brasil, com estações do ano bem definidas e ocorrência de geadas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Equatorial"
+    },
+    {
+     "letra": "B",
+     "texto": "Semiárido"
+    },
+    {
+     "letra": "C",
+     "texto": "Tropical"
+    },
+    {
+     "letra": "D",
+     "texto": "Subtropical"
+    },
+    {
+     "letra": "E",
+     "texto": "Desértico"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O clima subtropical caracteriza o Sul, com inverno frio e verão quente, sendo mais fresco que o restante do país.",
+   "aula": {
+    "titulo": "Climas do Brasil",
+    "texto": "O Brasil tem climas **equatorial** (Amazônia, quente e úmido), **tropical** (maior parte do país, com estação seca), **semiárido** (interior do Nordeste, chuvas irregulares), **tropical de altitude** e **subtropical** (Sul, com estações bem definidas e geadas).",
+    "exemplos": [
+     "Semiárido: Sertão nordestino.",
+     "Subtropical: Sul, como Paraná e Santa Catarina."
+    ],
+    "macete": "Quente e úmido todo ano: **equatorial**; frio no inverno do Sul: **subtropical**.",
+    "atencao": "Parte do Paraná está sobre o Trópico de Capricórnio."
+   },
+   "dica": "Pense nas geadas do Paraná e de Santa Catarina.",
+   "dicaBolso": "Sul: **subtropical**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Qual dos estados abaixo é atravessado pela Linha do Equador?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Maranhão"
+    },
+    {
+     "letra": "B",
+     "texto": "Acre"
+    },
+    {
+     "letra": "C",
+     "texto": "Amapá"
+    },
+    {
+     "letra": "D",
+     "texto": "Piauí"
+    },
+    {
+     "letra": "E",
+     "texto": "Bahia"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A Linha do Equador passa pelo Amapá (além de Pará, Amazonas e Roraima). Os demais estados listados ficam fora dela.",
+   "aula": {
+    "titulo": "Posição geográfica",
+    "texto": "A **Linha do Equador** corta o Brasil no norte (Amapá, Pará, Amazonas e Roraima) e o **Trópico de Capricórnio** corta o sul (MS, PR e SP). O Brasil faz fronteira com **todos os países da América do Sul, exceto Chile e Equador**: são 9 países, mais a Guiana Francesa (território francês). Adota **quatro fusos horários**, com Brasília no UTC−3.",
+    "exemplos": [
+     "Equador: Amapá.",
+     "Sem fronteira com o Brasil: Chile e Equador."
+    ],
+    "macete": "Todos os vizinhos sul-americanos fazem fronteira, **menos Chile e Equador**.",
+    "atencao": "O horário oficial é o de **Brasília**."
+   },
+   "dica": "A latitude 0° cruza o norte do país: procure essa faixa no mapa.",
+   "dicaBolso": "Equador: **Amapá**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Quais são os únicos países da América do Sul que não fazem fronteira com o Brasil?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Argentina e Uruguai"
+    },
+    {
+     "letra": "B",
+     "texto": "Bolívia e Peru"
+    },
+    {
+     "letra": "C",
+     "texto": "Colômbia e Venezuela"
+    },
+    {
+     "letra": "D",
+     "texto": "Paraguai e Guiana"
+    },
+    {
+     "letra": "E",
+     "texto": "Chile e Equador"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O Brasil faz fronteira com todos os países da América do Sul, exceto Chile e Equador (9 países, mais a Guiana Francesa, território francês).",
+   "aula": {
+    "titulo": "Posição geográfica",
+    "texto": "A **Linha do Equador** corta o Brasil no norte (Amapá, Pará, Amazonas e Roraima) e o **Trópico de Capricórnio** corta o sul (MS, PR e SP). O Brasil faz fronteira com **todos os países da América do Sul, exceto Chile e Equador**: são 9 países, mais a Guiana Francesa (território francês). Adota **quatro fusos horários**, com Brasília no UTC−3.",
+    "exemplos": [
+     "Equador: Amapá.",
+     "Sem fronteira com o Brasil: Chile e Equador."
+    ],
+    "macete": "Todos os vizinhos sul-americanos fazem fronteira, **menos Chile e Equador**.",
+    "atencao": "O horário oficial é o de **Brasília**."
+   },
+   "dica": "Observe o mapa: quais países sul-americanos não encostam no Brasil?",
+   "dicaBolso": "Sem fronteira: **Chile e Equador**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Quantos fusos horários o território brasileiro possui, incluindo as ilhas oceânicas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2"
+    },
+    {
+     "letra": "B",
+     "texto": "4"
+    },
+    {
+     "letra": "C",
+     "texto": "3"
+    },
+    {
+     "letra": "D",
+     "texto": "5"
+    },
+    {
+     "letra": "E",
+     "texto": "6"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O Brasil tem quatro fusos: UTC−2 (ilhas oceânicas), UTC−3 (horário de Brasília), UTC−4 e UTC−5 (Acre e oeste do Amazonas).",
+   "aula": {
+    "titulo": "Posição geográfica",
+    "texto": "A **Linha do Equador** corta o Brasil no norte (Amapá, Pará, Amazonas e Roraima) e o **Trópico de Capricórnio** corta o sul (MS, PR e SP). O Brasil faz fronteira com **todos os países da América do Sul, exceto Chile e Equador**: são 9 países, mais a Guiana Francesa (território francês). Adota **quatro fusos horários**, com Brasília no UTC−3.",
+    "exemplos": [
+     "Equador: Amapá.",
+     "Sem fronteira com o Brasil: Chile e Equador."
+    ],
+    "macete": "Todos os vizinhos sul-americanos fazem fronteira, **menos Chile e Equador**.",
+    "atencao": "O horário oficial é o de **Brasília**."
+   },
+   "dica": "Brasília está no UTC−3, mas há horários diferentes a oeste e nas ilhas.",
+   "dicaBolso": "Brasil: **4 fusos**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IBGE. Censo Demográfico 2022: população e domicílios, primeiros resultados. Rio de Janeiro: IBGE, 2023; IBGE. Atlas geográfico escolar. 9. ed. Rio de Janeiro: IBGE, 2023; IBGE. Biomas e sistema costeiro-marinho do Brasil. Rio de Janeiro: IBGE, 2019.",
+   "dificuldade": 2
+  }
+ ]
+}

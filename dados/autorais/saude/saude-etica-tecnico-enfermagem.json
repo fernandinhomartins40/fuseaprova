@@ -1,0 +1,416 @@
+{
+ "assunto": "saude-etica-tecnico-enfermagem",
+ "nome": "Ética e legislação da Enfermagem (técnico)",
+ "cargos": [
+  "308"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "De acordo com a Lei nº 7.498/1986, cabe ao Técnico de Enfermagem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "prescrever a assistência de enfermagem em qualquer unidade de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "dirigir o órgão de enfermagem da instituição de saúde."
+    },
+    {
+     "letra": "C",
+     "texto": "executar ações assistenciais de enfermagem, exceto as privativas do Enfermeiro."
+    },
+    {
+     "letra": "D",
+     "texto": "realizar, de forma privativa, a consulta de enfermagem."
+    },
+    {
+     "letra": "E",
+     "texto": "emitir parecer de auditoria em serviços de enfermagem."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 12 da Lei nº 7.498/1986 define o Técnico de Enfermagem como profissional de nível médio, a quem cabe participar da programação da assistência, executar ações assistenciais exceto as privativas do Enfermeiro, participar da orientação e supervisão do trabalho auxiliar e integrar a equipe de saúde.",
+   "aula": {
+    "titulo": "O Técnico de Enfermagem na Lei do Exercício",
+    "texto": "O Técnico exerce **atividade de nível médio**, com **orientação e acompanhamento** do trabalho auxiliar e **participação no planejamento** da assistência (art. 12). Cabe-lhe **participar da programação**, **executar ações assistenciais** (exceto as privativas do Enfermeiro), **orientar e supervisionar o trabalho auxiliar** e **integrar a equipe de saúde**.",
+    "exemplos": [
+     "Executar curativo prescrito e planejado pela equipe: técnico.",
+     "Consulta de enfermagem: Enfermeiro."
+    ],
+    "macete": "Técnico executa tudo o que não for privativo do Enfermeiro.",
+    "atencao": "Direção, consulta, prescrição de enfermagem e auditoria são privativas do Enfermeiro (art. 11, I)."
+   },
+   "dica": "O que o técnico faz é definido por exclusão das tarefas privativas.",
+   "dicaBolso": "Técnico executa; consulta, prescrição de enfermagem e chefia são do Enfermeiro.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 7.498/1986, art. 12.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a Lei nº 7.498/1986, entre as atribuições do Auxiliar de Enfermagem, sempre sob supervisão, está:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "observar, reconhecer e descrever sinais e sintomas, no nível de sua qualificação."
+    },
+    {
+     "letra": "B",
+     "texto": "planejar e avaliar a assistência de enfermagem de forma autônoma."
+    },
+    {
+     "letra": "C",
+     "texto": "supervisionar o trabalho do Técnico de Enfermagem."
+    },
+    {
+     "letra": "D",
+     "texto": "prescrever a assistência de enfermagem em programas de saúde."
+    },
+    {
+     "letra": "E",
+     "texto": "dirigir o serviço de enfermagem na ausência do Enfermeiro."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 13 da Lei nº 7.498/1986 define o Auxiliar de Enfermagem como profissional de nível médio, de atividade de natureza repetitiva, que participa de tratamentos de execução simples. Cabe-lhe, entre outras, observar, reconhecer e descrever sinais e sintomas.",
+   "aula": {
+    "titulo": "O Auxiliar de Enfermagem",
+    "texto": "O Auxiliar exerce **atividade de nível médio, de natureza repetitiva**, sob **supervisão**, com participação em **tratamentos de execução simples** (art. 13). Cabe-lhe **observar, reconhecer e descrever sinais e sintomas**, **executar ações de tratamento simples**, **prestar cuidados de higiene e conforto** e **integrar a equipe de saúde**.",
+    "exemplos": [
+     "Descrever sinais observados no paciente: auxiliar.",
+     "Planejar a assistência: Enfermeiro."
+    ],
+    "macete": "Auxiliar: observar, tratar de forma simples e cuidar de higiene e conforto.",
+    "atencao": "Planejar, avaliar, supervisionar e dirigir não são atribuições do auxiliar."
+   },
+   "dica": "A palavra-chave do artigo é \"repetitiva\".",
+   "dicaBolso": "Auxiliar observa, trata de forma simples e dá conforto, sob supervisão.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 7.498/1986, art. 13.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Nos termos da Lei nº 7.498/1986, o Técnico de Enfermagem que atua em instituições de saúde, públicas ou privadas, exerce suas atividades:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sob orientação e supervisão do médico responsável pelo setor."
+    },
+    {
+     "letra": "B",
+     "texto": "de modo autônomo, com responsabilidade exclusiva perante o paciente."
+    },
+    {
+     "letra": "C",
+     "texto": "sob supervisão da direção administrativa da instituição."
+    },
+    {
+     "letra": "D",
+     "texto": "sob supervisão de qualquer profissional de nível superior."
+    },
+    {
+     "letra": "E",
+     "texto": "sob orientação e supervisão do Enfermeiro."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 15 da Lei nº 7.498/1986 dispõe que as atividades dos arts. 12 e 13, em instituições de saúde e em programas de saúde, somente podem ser desempenhadas sob orientação e supervisão de Enfermeiro.",
+   "aula": {
+    "titulo": "Quem supervisiona o técnico",
+    "texto": "Pela Lei do Exercício, as atividades do **técnico** e do **auxiliar** dentro de instituições e programas de saúde **só podem ser desempenhadas sob orientação e supervisão do Enfermeiro** (art. 15). O Decreto nº 94.406/1987 repete a regra no art. 13.",
+    "exemplos": [
+     "Técnico na unidade de internação: responde à supervisão do Enfermeiro."
+    ],
+    "macete": "Equipe de nível médio = supervisão do Enfermeiro.",
+    "atencao": "Médico prescreve, mas a supervisão do trabalho de enfermagem é do Enfermeiro."
+   },
+   "dica": "Pense em quem, dentro da própria enfermagem, tem competência legal para orientar e supervisionar o nível médio.",
+   "dicaBolso": "Técnico e auxiliar trabalham sob supervisão do Enfermeiro.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 7.498/1986, art. 15.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética dos Profissionais de Enfermagem, é direito do profissional:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Aceitar vantagens além do que lhe é devido para garantir assistência diferenciada a uma pessoa."
+    },
+    {
+     "letra": "B",
+     "texto": "Recusar-se a executar atividades que não sejam de sua competência técnica, científica, ética e legal ou que não ofereçam segurança."
+    },
+    {
+     "letra": "C",
+     "texto": "Permitir o acesso ao prontuário a terceiros não envolvidos na assistência, mesmo sem autorização."
+    },
+    {
+     "letra": "D",
+     "texto": "Negar assistência em urgência e emergência, mesmo quando não houver risco à sua integridade."
+    },
+    {
+     "letra": "E",
+     "texto": "Delegar rotineiramente atividades privativas do Enfermeiro aos técnicos do setor."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 22 garante o direito de recusar-se a executar atividades que não sejam de sua competência técnica, científica, ética e legal ou que não ofereçam segurança à pessoa, à família, à coletividade ou ao profissional. As outras alternativas descrevem condutas vedadas.",
+   "aula": {
+    "titulo": "Recusa de atividades fora da competência",
+    "texto": "O art. 22 dá ao profissional o direito de **recusar-se a executar atividades** que **não sejam de sua competência** técnica, científica, ética e legal, ou que **não ofereçam segurança**. O art. 62 do Código faz o espelho: é **vedado executar** essas atividades.",
+    "exemplos": [
+     "Técnico pede para fazer procedimento privativo do Enfermeiro: pode recusar."
+    ],
+    "macete": "Fora da competência ou sem segurança: pode recusar.",
+    "atencao": "As demais alternativas trazem condutas que o Código proíbe (arts. 67, 76, 89 e 91)."
+   },
+   "dica": "Procure o item que protege o profissional e o paciente.",
+   "dicaBolso": "Atividade fora da competência: o profissional pode recusar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFEN nº 564/2017 (Código de Ética dos Profissionais de Enfermagem), art. 22 (e art. 62).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código de Ética dos Profissionais de Enfermagem, é vedado administrar medicamentos sem conhecer:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o custo do tratamento, a marca comercial e o laboratório fabricante."
+    },
+    {
+     "letra": "B",
+     "texto": "a idade, a profissão e o endereço do paciente."
+    },
+    {
+     "letra": "C",
+     "texto": "a data de fabricação e o prazo de validade, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "a indicação, a ação da droga, a via de administração e os potenciais riscos, respeitados os graus de formação do profissional."
+    },
+    {
+     "letra": "E",
+     "texto": "a patente, o registro na Anvisa e a rede de distribuição."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 78 veda administrar medicamentos sem conhecer a indicação, a ação da droga, a via de administração e os potenciais riscos, respeitados os graus de formação do profissional.",
+   "aula": {
+    "titulo": "Administração de medicamentos",
+    "texto": "O profissional deve conhecer a **indicação**, a **ação da droga**, a **via de administração** e os **potenciais riscos** antes de administrar qualquer medicamento (art. 78), **respeitados os graus de formação**. O art. 80 veda executar prescrições que **comprometam a segurança** da pessoa.",
+    "exemplos": [
+     "Conferir via e indicação antes de aplicar o medicamento.",
+     "Administrar sem saber os riscos: infração."
+    ],
+    "macete": "Indicação, ação, via e riscos: os quatro pilares.",
+    "atencao": "Custo, marca e patente não aparecem no artigo."
+   },
+   "dica": "O foco é a segurança do paciente na administração.",
+   "dicaBolso": "Medicar só com indicação, ação, via e riscos conhecidos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFEN nº 564/2017 (Código de Ética dos Profissionais de Enfermagem), art. 78.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Conforme o Código de Ética dos Profissionais de Enfermagem, é vedado delegar atribuições dos profissionais de enfermagem, previstas na legislação, para acompanhantes ou responsáveis pelo paciente. Essa vedação não se aplica:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aos casos de internação em enfermaria coletiva."
+    },
+    {
+     "letra": "B",
+     "texto": "aos casos de atenção domiciliar para o autocuidado apoiado."
+    },
+    {
+     "letra": "C",
+     "texto": "quando a unidade estiver com déficit de pessoal."
+    },
+    {
+     "letra": "D",
+     "texto": "aos atendimentos de urgência no pronto-socorro."
+    },
+    {
+     "letra": "E",
+     "texto": "quando o acompanhante for profissional de saúde de outra área."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 92 veda delegar atribuições dos profissionais de enfermagem a acompanhantes ou responsáveis pelo paciente. O parágrafo único exclui desse impedimento os casos de atenção domiciliar para o autocuidado apoiado.",
+   "aula": {
+    "titulo": "Delegação a acompanhantes",
+    "texto": "Atribuições previstas em lei para os profissionais de enfermagem **não podem ser delegadas a acompanhantes ou responsáveis** pelo paciente (art. 92). A **única exceção** é a **atenção domiciliar para o autocuidado apoiado** (parágrafo único), em que a pessoa ou a família é orientada a cuidar de si.",
+    "exemplos": [
+     "Orientar a família a realizar curativo simples no domicílio com apoio: autocuidado apoiado.",
+     "Pedir a acompanhante que administre medicação no hospital: vedado."
+    ],
+    "macete": "Acompanhante só assume tarefa no autocuidado apoiado domiciliar.",
+    "atencao": "Falta de pessoal não justifica a delegação a acompanhantes."
+   },
+   "dica": "A exceção envolve o ambiente domiciliar.",
+   "dicaBolso": "Acompanhante não assume atribuição de enfermagem, salvo autocuidado apoiado em casa.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFEN nº 564/2017 (Código de Ética dos Profissionais de Enfermagem), art. 92, parágrafo único.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética dos Profissionais de Enfermagem, é vedado ao profissional:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Registrar e assinar ações de Enfermagem que não executou, bem como permitir que suas ações sejam assinadas por outro profissional."
+    },
+    {
+     "letra": "B",
+     "texto": "Requerer ao Coren, de forma fundamentada, desagravo público por ofensa sofrida no exercício profissional."
+    },
+    {
+     "letra": "C",
+     "texto": "Formar e participar da Comissão de Ética de Enfermagem da instituição em que trabalha."
+    },
+    {
+     "letra": "D",
+     "texto": "Ter acesso às informações relacionadas à pessoa, à família e à coletividade necessárias ao exercício profissional."
+    },
+    {
+     "letra": "E",
+     "texto": "Participar da prática multiprofissional, interdisciplinar e transdisciplinar com autonomia e responsabilidade."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 88 veda registrar e assinar ações de Enfermagem que o profissional não executou e permitir que suas ações sejam assinadas por outro profissional. As demais alternativas descrevem direitos previstos no capítulo I.",
+   "aula": {
+    "titulo": "Assinatura e responsabilidade",
+    "texto": "O profissional deve **assinar apenas o que fez**. O art. 88 proíbe **registrar e assinar ações que não executou** e **permitir que outro assine** as suas. Documentos devem trazer **nome completo, número e categoria no Coren e assinatura ou rubrica** (art. 35).",
+    "exemplos": [
+     "Assinar a checagem de medicação administrada por colega: vedado."
+    ],
+    "macete": "Assina quem executou; mais ninguém.",
+    "atencao": "Participar de comissão e requerer desagravo são direitos, e não infrações."
+   },
+   "dica": "A vedação trata de honestidade nos registros.",
+   "dicaBolso": "Só assina a ação quem realmente a executou.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFEN nº 564/2017 (Código de Ética dos Profissionais de Enfermagem), art. 88.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Conforme o Código de Ética dos Profissionais de Enfermagem, é vedado negar assistência de enfermagem em situações de urgência, emergência, epidemia, desastre e catástrofe, desde que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o profissional esteja fora do seu horário de trabalho."
+    },
+    {
+     "letra": "B",
+     "texto": "a pessoa não possua plano de saúde ou documento."
+    },
+    {
+     "letra": "C",
+     "texto": "não ofereça risco à integridade física do profissional."
+    },
+    {
+     "letra": "D",
+     "texto": "o serviço não seja aquele ao qual está vinculado."
+    },
+    {
+     "letra": "E",
+     "texto": "o atendimento seja prestado sem remuneração adicional."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 76 veda negar assistência de enfermagem em urgência, emergência, epidemia, desastre e catástrofe, desde que a assistência não ofereça risco à integridade física do profissional. O art. 49 impõe disponibilizar assistência à coletividade em emergência, sem pleitear vantagens pessoais.",
+   "aula": {
+    "titulo": "Assistência em urgência e catástrofe",
+    "texto": "Em **urgência, emergência, epidemia, desastre e catástrofe**, o profissional **não pode negar assistência**, **desde que isso não ofereça risco à sua integridade física** (art. 76). O art. 49 acrescenta o dever de **disponibilizar assistência à coletividade** quando convocado, **sem pleitear vantagens pessoais**.",
+    "exemplos": [
+     "Atender vítima em acidente na rua: dever, se não houver risco ao profissional.",
+     "Exigir pagamento extra para atender em epidemia: contraria o art. 49."
+    ],
+    "macete": "Urgência: atende, salvo risco à própria integridade.",
+    "atencao": "Falta de plano, de vínculo ou de pagamento extra não justifica negar."
+   },
+   "dica": "A única condição que limita a obrigação protege o próprio profissional.",
+   "dicaBolso": "Em urgência não se nega assistência, salvo risco à integridade física do profissional.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFEN nº 564/2017 (Código de Ética dos Profissionais de Enfermagem), art. 76.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Decreto nº 94.406/1987, que regulamenta a Lei nº 7.498/1986, o Técnico de Enfermagem tem, entre suas atribuições:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dirigir as atividades de assistência de Enfermagem do setor."
+    },
+    {
+     "letra": "B",
+     "texto": "realizar a consulta de enfermagem de forma independente."
+    },
+    {
+     "letra": "C",
+     "texto": "prescrever a assistência de Enfermagem às gestantes."
+    },
+    {
+     "letra": "D",
+     "texto": "assistir ao Enfermeiro na prestação de cuidados diretos de Enfermagem a pacientes em estado grave."
+    },
+    {
+     "letra": "E",
+     "texto": "chefiar a unidade de Enfermagem em qualquer turno."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 10 do Decreto nº 94.406/1987 atribui ao Técnico de Enfermagem assistir o Enfermeiro no planejamento, na orientação e na supervisão das atividades e na prestação de cuidados diretos a pacientes graves, além de executar atividades de assistência não privativas do Enfermeiro.",
+   "aula": {
+    "titulo": "Atribuições do técnico no Decreto",
+    "texto": "O art. 10 do Decreto nº 94.406/1987 diz que o Técnico **assiste o Enfermeiro** no **planejamento, programação, orientação e supervisão** das atividades, na **prestação de cuidados diretos a pacientes graves**, na **prevenção e controle de doenças transmissíveis e da infecção hospitalar**, e **executa atividades de assistência** exceto as privativas do Enfermeiro.",
+    "exemplos": [
+     "Auxiliar o Enfermeiro no cuidado direto de paciente grave."
+    ],
+    "macete": "Técnico assiste e executa; quem dirige e prescreve é o Enfermeiro.",
+    "atencao": "O verbo-chave é \"assistir\": a direção e a chefia seguem com o Enfermeiro."
+   },
+   "dica": "Veja o verbo que marca a relação entre técnico e Enfermeiro.",
+   "dicaBolso": "Técnico assiste o Enfermeiro, inclusive em paciente grave.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto nº 94.406/1987, art. 10.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código de Ética dos Profissionais de Enfermagem, é vedado disponibilizar o acesso a informações e documentos a terceiros que não estejam diretamente envolvidos na prestação da assistência ao paciente, exceto quando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "solicitado por vizinho ou colega de trabalho do paciente."
+    },
+    {
+     "letra": "B",
+     "texto": "requisitado por jornalista que acompanha o caso."
+    },
+    {
+     "letra": "C",
+     "texto": "pedido verbalmente por familiar sem vínculo com a assistência."
+    },
+    {
+     "letra": "D",
+     "texto": "solicitado por representante comercial de empresa da área da saúde."
+    },
+    {
+     "letra": "E",
+     "texto": "autorizado pelo paciente, por seu representante ou responsável legal, ou por determinação judicial."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 89 veda dar acesso a informações e documentos a terceiros não envolvidos na assistência, exceto quando autorizado pelo paciente, pelo representante ou responsável legal, ou por determinação judicial. O sigilo está disciplinado também no art. 52.",
+   "aula": {
+    "titulo": "Acesso a informações do paciente",
+    "texto": "O profissional **não pode dar acesso** a informações e documentos a quem **não participa da assistência**, salvo **autorização do paciente, do representante ou responsável legal** ou **determinação judicial** (art. 89). O art. 52 impõe o **sigilo**, que permanece mesmo se o fato for público ou se a pessoa falecer.",
+    "exemplos": [
+     "Jornalista pede dados de paciente famoso: negar, em respeito ao sigilo."
+    ],
+    "macete": "Só paciente, responsável legal ou juiz abrem a porta.",
+    "atencao": "Curiosidade, imprensa ou interesse comercial não autorizam acesso."
+   },
+   "dica": "Procure quem tem poder de autorizar.",
+   "dicaBolso": "Informação do paciente: só com autorização dele, do responsável ou da Justiça.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFEN nº 564/2017 (Código de Ética dos Profissionais de Enfermagem), art. 89 (e art. 52).",
+   "dificuldade": 2
+  }
+ ]
+}

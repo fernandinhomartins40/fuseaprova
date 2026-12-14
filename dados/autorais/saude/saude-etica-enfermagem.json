@@ -1,0 +1,624 @@
+{
+ "assunto": "saude-etica-enfermagem",
+ "nome": "Ética e legislação da Enfermagem",
+ "cargos": [
+  "104",
+  "105"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "De acordo com o Código de Ética dos Profissionais de Enfermagem, é dever do profissional prestar assistência de Enfermagem livre de danos decorrentes de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "limitações de recursos materiais da instituição."
+    },
+    {
+     "letra": "B",
+     "texto": "imperícia, negligência ou imprudência."
+    },
+    {
+     "letra": "C",
+     "texto": "decisões tomadas pela equipe médica."
+    },
+    {
+     "letra": "D",
+     "texto": "determinações da chefia imediata."
+    },
+    {
+     "letra": "E",
+     "texto": "falhas de manutenção dos equipamentos."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 45 impõe ao profissional prestar assistência livre de danos decorrentes de imperícia, negligência ou imprudência. O art. 51 trata da responsabilidade por faltas cometidas por essas causas e, em equipe, ela é atribuída na medida dos atos praticados individualmente.",
+   "aula": {
+    "titulo": "Assistência livre de danos",
+    "texto": "O profissional de Enfermagem deve prestar **assistência livre de danos** causados por **imperícia** (falta de habilidade técnica), **negligência** (omissão) ou **imprudência** (ato sem cautela). Se a falta ocorre em equipe, a responsabilidade é atribuída **na medida dos atos praticados individualmente** (art. 51).",
+    "exemplos": [
+     "Administrar medicamento sem conferir a prescrição: negligência.",
+     "Executar técnica sem treinamento: imperícia."
+    ],
+    "macete": "Imperícia, negligência e imprudência: as três causas de dano.",
+    "atencao": "Falta de recurso, ordem de chefia ou decisão médica não aparecem como causas no art. 45."
+   },
+   "dica": "Pense nas três formas clássicas de culpa profissional.",
+   "dicaBolso": "Assistência sem danos por imperícia, negligência ou imprudência.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFEN nº 564/2017 (Código de Ética dos Profissionais de Enfermagem), art. 45.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo o Código de Ética dos Profissionais de Enfermagem, o dever de manter sigilo sobre fato de que o profissional tenha conhecimento em razão da atividade profissional:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cessa quando o fato se torna de conhecimento público."
+    },
+    {
+     "letra": "B",
+     "texto": "extingue-se com o falecimento da pessoa envolvida."
+    },
+    {
+     "letra": "C",
+     "texto": "é dispensado quando solicitado por qualquer familiar do paciente."
+    },
+    {
+     "letra": "D",
+     "texto": "permanece mesmo quando o fato seja de conhecimento público e em caso de falecimento da pessoa envolvida."
+    },
+    {
+     "letra": "E",
+     "texto": "é dispensado quando exigido por superior hierárquico da instituição."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 52 impõe o sigilo, com exceções previstas em lei, em determinação judicial ou com consentimento escrito. O § 1º afirma que o dever permanece mesmo se o fato for público e depois da morte da pessoa.",
+   "aula": {
+    "titulo": "Sigilo profissional na Enfermagem",
+    "texto": "O art. 52 manda **manter sigilo** sobre fatos conhecidos em razão da atividade. As exceções são **previsão legal**, **determinação judicial** ou **consentimento escrito** da pessoa ou do responsável. O § 1º reforça: o dever **permanece** mesmo se o fato for **público** ou se a pessoa **falecer**.",
+    "exemplos": [
+     "Paciente já falecido: o sigilo continua.",
+     "Colega pergunta por curiosidade sobre diagnóstico: não pode revelar."
+    ],
+    "macete": "Sigilo: nem a notoriedade nem a morte o encerram.",
+    "atencao": "Ordem de chefia ou pedido de familiar não substituem as exceções do art. 52."
+   },
+   "dica": "O § 1º do artigo responde exatamente a esta pergunta.",
+   "dicaBolso": "O sigilo sobrevive à notoriedade do fato e à morte do paciente.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFEN nº 564/2017 (Código de Ética dos Profissionais de Enfermagem), art. 52, § 1º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Nos termos do Código de Ética dos Profissionais de Enfermagem, é vedado delegar atividades privativas do Enfermeiro a outro membro da equipe de Enfermagem, exceto nos casos de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "emergência."
+    },
+    {
+     "letra": "B",
+     "texto": "ausência do Enfermeiro no turno."
+    },
+    {
+     "letra": "C",
+     "texto": "escassez de pessoal na instituição."
+    },
+    {
+     "letra": "D",
+     "texto": "autorização escrita do gestor da unidade."
+    },
+    {
+     "letra": "E",
+     "texto": "solicitação do técnico responsável pelo setor."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 91 veda delegar atividades privativas do Enfermeiro a outro membro da equipe de Enfermagem, exceto em emergência. O parágrafo único proíbe delegar atividades privativas a outros membros da equipe de saúde.",
+   "aula": {
+    "titulo": "Delegação de atividades privativas",
+    "texto": "O art. 91 impede que atividades **privativas do Enfermeiro** sejam delegadas a técnicos ou auxiliares, salvo em **emergência**. O parágrafo único proíbe ainda a delegação a **outros membros da equipe de saúde**. Já o art. 92 veda delegar atribuições de profissionais de enfermagem a **acompanhantes ou responsáveis** pelo paciente.",
+    "exemplos": [
+     "Consulta de enfermagem delegada ao técnico: vedado.",
+     "Procedimento privativo feito por técnico em parada cardiorrespiratória sem enfermeiro: emergência."
+    ],
+    "macete": "Privativa do enfermeiro: só em emergência alguém assume.",
+    "atencao": "Falta de pessoal ou autorização do gestor não é exceção prevista."
+   },
+   "dica": "A exceção é uma só, e tem a ver com a gravidade da situação.",
+   "dicaBolso": "Privativo do Enfermeiro só se delega em emergência.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFEN nº 564/2017 (Código de Ética dos Profissionais de Enfermagem), art. 91.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Conforme o Código de Ética dos Profissionais de Enfermagem, é vedado executar procedimentos ou participar da assistência à saúde sem o consentimento formal da pessoa ou de seu representante ou responsável legal, exceto em caso de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "procedimentos de rotina da unidade."
+    },
+    {
+     "letra": "B",
+     "texto": "internação em serviço da rede pública."
+    },
+    {
+     "letra": "C",
+     "texto": "solicitação verbal do médico assistente."
+    },
+    {
+     "letra": "D",
+     "texto": "superlotação do serviço de saúde."
+    },
+    {
+     "letra": "E",
+     "texto": "iminente risco de morte."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 77 veda executar procedimentos ou participar da assistência sem o consentimento formal da pessoa ou de seu representante, exceto em iminente risco de morte. O art. 50 reforça a necessidade de consentimento prévio.",
+   "aula": {
+    "titulo": "Consentimento formal",
+    "texto": "O profissional deve **assegurar a prática mediante consentimento prévio** (art. 50). O art. 77 veda agir **sem consentimento formal**, salvo **iminente risco de morte**. O art. 40 lembra de **orientar sobre preparo, benefícios, riscos e consequências**, respeitando o **direito de recusa**.",
+    "exemplos": [
+     "Paciente consciente recusa um exame: a recusa deve ser respeitada.",
+     "Paciente inconsciente em parada cardíaca: risco iminente de morte."
+    ],
+    "macete": "Sem consentimento formal, só risco iminente de morte autoriza.",
+    "atencao": "Rotina, ordem médica ou superlotação não substituem o consentimento."
+   },
+   "dica": "A exceção repete a lógica da medicina: gravidade extrema.",
+   "dicaBolso": "Consentimento formal, salvo iminente risco de morte.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFEN nº 564/2017 (Código de Ética dos Profissionais de Enfermagem), art. 77.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo o Código de Ética dos Profissionais de Enfermagem, o profissional deve recusar-se a executar prescrição de Enfermagem e médica na qual não constem assinatura e número de registro do profissional prescritor, exceto:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "se o prescritor for conhecido da equipe."
+    },
+    {
+     "letra": "B",
+     "texto": "se houver pedido verbal do paciente."
+    },
+    {
+     "letra": "C",
+     "texto": "em situação de urgência e emergência."
+    },
+    {
+     "letra": "D",
+     "texto": "quando a instituição for de pequeno porte."
+    },
+    {
+     "letra": "E",
+     "texto": "quando a prescrição for feita no período noturno."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 46 manda recusar prescrição sem assinatura e número de registro do prescritor, exceto em urgência e emergência. O § 1º manda recusar prescrição com erro ou ilegível, esclarecendo e registrando no prontuário.",
+   "aula": {
+    "titulo": "Prescrição sem assinatura e registro",
+    "texto": "A prescrição precisa trazer **assinatura** e **número de registro** do prescritor. Sem isso, o profissional **recusa a execução**, salvo **urgência e emergência**. Se houver **erro ou ilegibilidade**, também deve recusar, **esclarecer** com o prescritor e **registrar no prontuário** (§ 1º). O cumprimento de prescrição **a distância** é vedado, exceto urgência, emergência e regulação (§ 2º).",
+    "exemplos": [
+     "Receita ilegível: esclarecer com o prescritor e registrar.",
+     "Prescrição sem registro em plena parada cardíaca: pode executar."
+    ],
+    "macete": "Sem assinatura e sem registro: recuse, a não ser em urgência e emergência.",
+    "atencao": "Conhecer o prescritor não dispensa assinatura e número de registro."
+   },
+   "dica": "A exceção protege o paciente quando não há tempo a perder.",
+   "dicaBolso": "Prescrição sem assinatura e registro: recusar, salvo urgência.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFEN nº 564/2017 (Código de Ética dos Profissionais de Enfermagem), art. 46.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética dos Profissionais de Enfermagem, é dever do profissional registrar no prontuário e em outros documentos as informações inerentes e indispensáveis ao processo de cuidar de forma:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sintética, subjetiva, cronológica, legível, resumida e com rasuras ressalvadas."
+    },
+    {
+     "letra": "B",
+     "texto": "clara, objetiva, por ordem de gravidade, legível e sem assinatura obrigatória."
+    },
+    {
+     "letra": "C",
+     "texto": "livre, interpretativa, por categoria profissional, completa e com siglas próprias."
+    },
+    {
+     "letra": "D",
+     "texto": "padronizada, impessoal, por turno, resumida e com revisão posterior do gestor."
+    },
+    {
+     "letra": "E",
+     "texto": "clara, objetiva, cronológica, legível, completa e sem rasuras."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 36 exige registro claro, objetivo, cronológico, legível, completo e sem rasuras. O art. 87 veda registrar informações incompletas, imprecisas ou inverídicas, e o art. 88 veda assinar ações que não executou.",
+   "aula": {
+    "titulo": "Registro de Enfermagem",
+    "texto": "O prontuário deve ser preenchido de forma **clara, objetiva, cronológica, legível, completa e sem rasuras** (art. 36). É vedado registrar informações **incompletas, imprecisas ou inverídicas** (art. 87) e **assinar ações que não executou** (art. 88). O documento traz **nome completo, número e categoria de inscrição no Coren** e assinatura ou rubrica (art. 35).",
+    "exemplos": [
+     "Anotar a medicação administrada com horário e assinatura.",
+     "Assinar procedimento feito por outro colega: vedado."
+    ],
+    "macete": "Seis adjetivos do registro: clara, objetiva, cronológica, legível, completa, sem rasuras.",
+    "atencao": "Registro resumido ou com rasuras descumpre o art. 36."
+   },
+   "dica": "Procure a alternativa que reúne todos os atributos do bom registro.",
+   "dicaBolso": "Registro de Enfermagem: claro, cronológico, legível, completo e sem rasuras.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFEN nº 564/2017 (Código de Ética dos Profissionais de Enfermagem), art. 36.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética dos Profissionais de Enfermagem, é vedado provocar aborto, ou cooperar em prática destinada a interromper a gestação, exceto:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "nos casos permitidos pela legislação vigente."
+    },
+    {
+     "letra": "B",
+     "texto": "quando houver pedido expresso da gestante."
+    },
+    {
+     "letra": "C",
+     "texto": "quando o cônjuge ou companheiro autorizar."
+    },
+    {
+     "letra": "D",
+     "texto": "quando houver protocolo interno da instituição."
+    },
+    {
+     "letra": "E",
+     "texto": "quando a equipe de saúde estiver de acordo."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 73 veda provocar aborto ou cooperar em prática destinada a interromper a gestação, exceto nos casos permitidos pela legislação vigente. O parágrafo único deixa ao profissional decidir, de acordo com sua consciência, sobre sua participação, garantida a continuidade da assistência.",
+   "aula": {
+    "titulo": "Aborto e objeção de consciência",
+    "texto": "A vedação do art. 73 admite uma exceção: **os casos permitidos pela legislação vigente**. Mesmo neles, o profissional pode **decidir de acordo com sua consciência** se participa, desde que seja **garantida a continuidade da assistência** (parágrafo único). Autorização de cônjuge, protocolo interno ou consenso da equipe não substituem a lei.",
+    "exemplos": [
+     "Caso permitido em lei: o profissional pode, por consciência, não participar, mas a assistência não pode ser interrompida."
+    ],
+    "macete": "A exceção é a lei, nada mais.",
+    "atencao": "Pedido da gestante, por si só, não autoriza a participação fora das hipóteses legais."
+   },
+   "dica": "A exceção depende de um tipo de norma, e não de opinião de pessoas.",
+   "dicaBolso": "Aborto: só nos casos que a lei permite.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFEN nº 564/2017 (Código de Ética dos Profissionais de Enfermagem), art. 73 e parágrafo único.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética dos Profissionais de Enfermagem, é vedado ao profissional:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Negar-se a ser filmado, fotografado e exposto em mídias sociais durante o desempenho de suas atividades."
+    },
+    {
+     "letra": "B",
+     "texto": "Recusar-se a executar atividades que não sejam de sua competência técnica, científica, ética e legal."
+    },
+    {
+     "letra": "C",
+     "texto": "Promover ou participar de prática destinada a antecipar a morte da pessoa."
+    },
+    {
+     "letra": "D",
+     "texto": "Apoiar e participar de movimentos de defesa da dignidade profissional, observados os limites legais."
+    },
+    {
+     "letra": "E",
+     "texto": "Associar-se e exercer cargos em organizações da categoria e órgãos de fiscalização profissional."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 74 veda promover ou participar de prática destinada a antecipar a morte da pessoa. As demais alternativas são direitos do profissional previstos no capítulo I, e o art. 48, parágrafo único, impõe cuidados paliativos em doenças graves e terminais.",
+   "aula": {
+    "titulo": "Fim de vida e cuidados paliativos",
+    "texto": "O profissional **não pode antecipar a morte** da pessoa (art. 74). Em doenças **graves, incuráveis e terminais**, deve, em consonância com a equipe multiprofissional, oferecer **todos os cuidados paliativos** para assegurar **conforto físico, psíquico, social e espiritual**, respeitada a vontade da pessoa ou do responsável (art. 48, parágrafo único).",
+    "exemplos": [
+     "Dar conforto e controle de dor a paciente terminal: dever.",
+     "Participar de prática que antecipe a morte: vedado."
+    ],
+    "macete": "Antecipar a morte: vedado. Garantir conforto: dever.",
+    "atencao": "Recusar atividade fora da competência e negar filmagem são direitos, e não vedações."
+   },
+   "dica": "Quatro alternativas descrevem direitos do profissional; uma descreve uma proibição ligada à vida.",
+   "dicaBolso": "Enfermagem não antecipa a morte: dá conforto até o fim.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFEN nº 564/2017 (Código de Ética dos Profissionais de Enfermagem), art. 74.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo o Código de Ética dos Profissionais de Enfermagem, diante de risco de danos ao paciente decorrentes de imperícia, negligência ou imprudência de membro da equipe de saúde, o profissional deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "silenciar sobre o fato para preservar o clima de trabalho da equipe."
+    },
+    {
+     "letra": "B",
+     "texto": "aguardar o término do plantão antes de qualquer providência."
+    },
+    {
+     "letra": "C",
+     "texto": "comunicar apenas ao próprio colega, de forma reservada."
+    },
+    {
+     "letra": "D",
+     "texto": "posicionar-se contra e denunciar aos órgãos competentes as ações e os procedimentos, protegendo a pessoa, a família e a coletividade."
+    },
+    {
+     "letra": "E",
+     "texto": "registrar em caderno pessoal, sem comunicar a nenhum órgão."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 47 impõe posicionar-se contra e denunciar aos órgãos competentes ações e procedimentos de membros da equipe de saúde quando houver risco de danos por imperícia, negligência ou imprudência. O art. 28 manda comunicar formalmente ao Coren fatos que infrinjam dispositivos ético-legais.",
+   "aula": {
+    "titulo": "Dever de denunciar riscos",
+    "texto": "O profissional deve **posicionar-se contra** e **denunciar aos órgãos competentes** ações da equipe que ofereçam **risco de dano** ao paciente (art. 47). O art. 28 acrescenta a **comunicação formal ao Coren** de fatos que infrinjam normas ético-legais. Ser **conivente ou omisso** com a prática de crime ou infração ética é vedado (art. 72).",
+    "exemplos": [
+     "Ver colega administrar dose errada e comunicar à chefia e ao Coren.",
+     "Silenciar por amizade: infração."
+    ],
+    "macete": "Risco ao paciente: posicionar-se e denunciar.",
+    "atencao": "O dever não se esgota em avisar o colega: envolve os órgãos competentes."
+   },
+   "dica": "A proteção do paciente vem antes do conforto da equipe.",
+   "dicaBolso": "Risco de dano na equipe: posicione-se e denuncie.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFEN nº 564/2017 (Código de Ética dos Profissionais de Enfermagem), art. 47.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética dos Profissionais de Enfermagem, quanto às diretivas antecipadas da pessoa, o profissional deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "desconsiderá-las quando divergirem da opinião da equipe médica."
+    },
+    {
+     "letra": "B",
+     "texto": "respeitá-las no que concerne às decisões sobre cuidados e tratamentos que deseja ou não receber quando estiver incapacitada de expressar suas vontades."
+    },
+    {
+     "letra": "C",
+     "texto": "aplicá-las somente com autorização judicial prévia."
+    },
+    {
+     "letra": "D",
+     "texto": "cumpri-las apenas se tiverem sido registradas em cartório."
+    },
+    {
+     "letra": "E",
+     "texto": "aplicá-las somente a pacientes em fase terminal."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O parágrafo único do art. 42 manda respeitar as diretivas antecipadas da pessoa sobre cuidados e tratamentos que deseja ou não receber quando estiver incapacitada de expressar, livre e autonomamente, suas vontades. O caput trata da autonomia na decisão livre e esclarecida.",
+   "aula": {
+    "titulo": "Autonomia e diretivas antecipadas",
+    "texto": "O art. 42 manda respeitar a **autonomia** da pessoa ou de seu representante na decisão **livre e esclarecida** sobre saúde, tratamento e bem-estar. Pelo parágrafo único, o profissional respeita as **diretivas antecipadas**: vontades manifestadas previamente sobre os cuidados e tratamentos que a pessoa **deseja ou não receber** quando não puder se expressar.",
+    "exemplos": [
+     "Paciente inconsciente com diretiva registrada: a vontade registrada deve ser respeitada."
+    ],
+    "macete": "Diretiva antecipada = a vontade valendo mesmo sem voz.",
+    "atencao": "O Código não exige registro em cartório nem autorização judicial para respeitar a diretiva."
+   },
+   "dica": "O parágrafo único fala do momento em que a pessoa não consegue se expressar.",
+   "dicaBolso": "Diretiva antecipada: a vontade do paciente vale mesmo incapacitado.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFEN nº 564/2017 (Código de Ética dos Profissionais de Enfermagem), art. 42 e parágrafo único.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 7.498/1986, incumbe ao Enfermeiro, privativamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a execução de ações de tratamento simples, sob supervisão."
+    },
+    {
+     "letra": "B",
+     "texto": "a participação na programação da assistência de enfermagem."
+    },
+    {
+     "letra": "C",
+     "texto": "a prestação de cuidados de higiene e conforto ao paciente."
+    },
+    {
+     "letra": "D",
+     "texto": "a consulta de enfermagem e a prescrição da assistência de enfermagem."
+    },
+    {
+     "letra": "E",
+     "texto": "a observação, o reconhecimento e a descrição de sinais e sintomas."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 11, I, da Lei nº 7.498/1986 atribui privativamente ao Enfermeiro, entre outras funções, a consulta e a prescrição da assistência de enfermagem. As demais alternativas são atribuições do técnico (art. 12) ou do auxiliar (art. 13).",
+   "aula": {
+    "titulo": "Atribuições privativas do Enfermeiro",
+    "texto": "Segundo o art. 11, I, são privativas do Enfermeiro a **direção de órgão de enfermagem**, a **chefia de serviço ou unidade**, o **planejamento, execução e avaliação** da assistência, a **consultoria, auditoria e emissão de parecer**, a **consulta de enfermagem**, a **prescrição da assistência** e os **cuidados diretos a pacientes graves com risco de vida** e de **maior complexidade técnica**.",
+    "exemplos": [
+     "Consulta de enfermagem na unidade básica: Enfermeiro.",
+     "Higiene e conforto: auxiliar, sob supervisão."
+    ],
+    "macete": "Consulta, prescrição, chefia e cuidado complexo: do Enfermeiro.",
+    "atencao": "Observar sinais e sintomas e dar higiene e conforto são tarefas do auxiliar (art. 13)."
+   },
+   "dica": "Procure a atividade que exige planejamento e decisão sobre a assistência.",
+   "dicaBolso": "Consulta e prescrição de enfermagem: privativas do Enfermeiro.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 7.498/1986, art. 11, I.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Como integrante da equipe de saúde, cabe ao Enfermeiro, de acordo com a Lei nº 7.498/1986:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a prescrição de medicamentos previstos em programas de saúde pública e em rotina aprovada pela instituição de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "a prescrição livre de qualquer medicamento controlado, sem protocolo."
+    },
+    {
+     "letra": "C",
+     "texto": "a emissão de atestado de óbito em qualquer hipótese."
+    },
+    {
+     "letra": "D",
+     "texto": "a prescrição de medicamentos de uso restrito hospitalar, independentemente de rotina."
+    },
+    {
+     "letra": "E",
+     "texto": "a realização de cirurgias de pequeno porte em unidades básicas."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 11, II, da Lei nº 7.498/1986 prevê, como atribuição do Enfermeiro integrante da equipe de saúde, a prescrição de medicamentos estabelecidos em programa de saúde pública e em rotina aprovada pela instituição de saúde. O Código de Ética reforça o limite no art. 79.",
+   "aula": {
+    "titulo": "Prescrição de medicamentos pelo Enfermeiro",
+    "texto": "No art. 11, II, o Enfermeiro participa da equipe de saúde e pode **prescrever medicamentos** apenas quando **estabelecidos em programas de saúde pública** e em **rotina aprovada pela instituição**. Também participa de **programas de saúde**, **controle de infecção hospitalar** e **educação em saúde**, entre outras atividades. O art. 79 do Código de Ética repete o limite, ressalvada a emergência.",
+    "exemplos": [
+     "Protocolo da unidade permite prescrever certo medicamento: Enfermeiro pode.",
+     "Medicamento fora de programa ou rotina: não."
+    ],
+    "macete": "Prescrever só dentro de programa de saúde pública ou rotina aprovada.",
+    "atencao": "Não há prescrição livre: ela depende de programa ou rotina institucional."
+   },
+   "dica": "Duas fontes limitam a prescrição: programa público e rotina institucional.",
+   "dicaBolso": "Enfermeiro prescreve dentro de programa e de rotina aprovada.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 7.498/1986, art. 11, II; Resolução COFEN nº 564/2017, art. 79.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Segundo a Lei nº 7.498/1986, as atividades de técnico e de auxiliar de enfermagem, quando exercidas em instituições de saúde, públicas ou privadas, e em programas de saúde, somente podem ser desempenhadas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sob orientação e supervisão do médico responsável pelo setor."
+    },
+    {
+     "letra": "B",
+     "texto": "de forma autônoma, após registro no Conselho Regional."
+    },
+    {
+     "letra": "C",
+     "texto": "sob supervisão da direção administrativa da instituição."
+    },
+    {
+     "letra": "D",
+     "texto": "sob orientação de qualquer profissional de nível superior da saúde."
+    },
+    {
+     "letra": "E",
+     "texto": "sob orientação e supervisão de Enfermeiro."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 15 da Lei nº 7.498/1986 estabelece que as atividades dos arts. 12 e 13, em instituições de saúde e em programas de saúde, somente podem ser desempenhadas sob orientação e supervisão de Enfermeiro. O Decreto nº 94.406/1987 repete a regra no art. 13.",
+   "aula": {
+    "titulo": "Supervisão do Enfermeiro",
+    "texto": "Técnicos e auxiliares exercem atividade de **nível médio**, com **orientação e supervisão do Enfermeiro** (Lei nº 7.498/1986, art. 15; Decreto nº 94.406/1987, art. 13). O **técnico** participa da programação da assistência, executa ações assistenciais (exceto as privativas do Enfermeiro) e orienta o auxiliar; o **auxiliar** executa ações de natureza repetitiva, sob supervisão.",
+    "exemplos": [
+     "Técnico aplica medicação prescrita sob supervisão do Enfermeiro da unidade."
+    ],
+    "macete": "Técnico e auxiliar: sempre sob orientação e supervisão do Enfermeiro.",
+    "atencao": "A supervisão é do Enfermeiro, e não do médico, da administração ou de outro profissional."
+   },
+   "dica": "A pergunta quer saber quem supervisiona a equipe de nível médio.",
+   "dicaBolso": "Equipe de nível médio de Enfermagem: supervisão de Enfermeiro.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 7.498/1986, art. 15; Decreto nº 94.406/1987, art. 13.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com o Decreto nº 94.406/1987, que regulamenta a Lei nº 7.498/1986, à obstetriz ou à enfermeira obstétrica incumbe, além das atribuições do Enfermeiro:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a realização de cesariana na ausência de médico."
+    },
+    {
+     "letra": "B",
+     "texto": "a assistência ao parto normal, a identificação de distocias obstétricas e a adoção de providências até a chegada do médico."
+    },
+    {
+     "letra": "C",
+     "texto": "a prescrição de anestesia geral em partos domiciliares."
+    },
+    {
+     "letra": "D",
+     "texto": "a condução do parto com distocia, sem acompanhamento médico."
+    },
+    {
+     "letra": "E",
+     "texto": "a decisão de alta obstétrica sem avaliação clínica."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 9º do Decreto nº 94.406/1987 atribui à obstetriz ou à enfermeira obstétrica a assistência ao parto normal, a identificação de distocias obstétricas e a tomada de providências até a chegada do médico, além da episiotomia e da episiorrafia.",
+   "aula": {
+    "titulo": "Enfermeira obstétrica e parto normal",
+    "texto": "O art. 9º do Decreto nº 94.406/1987 trata da **obstetriz** e da **enfermeira obstétrica**. Além das funções do Enfermeiro, elas assistem o **parto normal**, **identificam distocias** e **tomam providências até a chegada do médico**, e podem realizar **episiotomia e episiorrafia** com aplicação de anestesia local, quando necessária.",
+    "exemplos": [
+     "Parto normal assistido pela enfermeira obstétrica: permitido.",
+     "Distocia identificada: providências até o médico chegar."
+    ],
+    "macete": "Parto normal e distocia: identifica e age até o médico chegar.",
+    "atencao": "Cesariana e anestesia geral são atos médicos."
+   },
+   "dica": "A palavra-chave é \"normal\", e a resposta traz o limite até a chegada do médico.",
+   "dicaBolso": "Parto normal: enfermeira obstétrica; distocia: age e aguarda o médico.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto nº 94.406/1987, art. 9º.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética dos Profissionais de Enfermagem, é direito do profissional suspender as atividades, individuais ou coletivas, quando o local de trabalho não oferecer condições seguras para o exercício profissional, ressalvadas as situações de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "paralisação coletiva da categoria."
+    },
+    {
+     "letra": "B",
+     "texto": "falta de insumos de uso rotineiro."
+    },
+    {
+     "letra": "C",
+     "texto": "urgência e emergência."
+    },
+    {
+     "letra": "D",
+     "texto": "ausência de Enfermeiro no turno."
+    },
+    {
+     "letra": "E",
+     "texto": "ordem expressa da chefia imediata."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 13 garante ao profissional suspender as atividades quando o local de trabalho não oferecer condições seguras ou desrespeitar a legislação, ressalvadas urgência e emergência, devendo formalizar imediatamente a decisão por escrito à instituição e ao Coren.",
+   "aula": {
+    "titulo": "Direito de suspender atividades",
+    "texto": "Quando o local **não oferece condições seguras**, o profissional pode **suspender as atividades**, individual ou coletivamente (art. 13), **ressalvadas urgência e emergência**. Deve **formalizar imediatamente por escrito** a decisão à instituição e ao **Coren**. O art. 44 exige, em greves, os **cuidados mínimos** para uma assistência segura.",
+    "exemplos": [
+     "Equipamento de proteção indisponível: suspender e comunicar por escrito.",
+     "Urgência e emergência: o atendimento continua."
+    ],
+    "macete": "Local inseguro: pode suspender, mas formalize por escrito e ressalve a emergência.",
+    "atencao": "A ressalva é urgência e emergência, e não a ordem da chefia ou a ausência de colegas."
+   },
+   "dica": "A ressalva protege quem precisa de atendimento imediato.",
+   "dicaBolso": "Suspender por insegurança: formalize e ressalve a emergência.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução COFEN nº 564/2017 (Código de Ética dos Profissionais de Enfermagem), art. 13.",
+   "dificuldade": 2
+  }
+ ]
+}

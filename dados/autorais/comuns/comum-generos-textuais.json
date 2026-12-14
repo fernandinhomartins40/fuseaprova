@@ -1,0 +1,638 @@
+{
+ "assunto": "comum-generos-textuais",
+ "nome": "Tipologia e gêneros textuais",
+ "cargos": [
+  "todos"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Observando as instruções do texto, assinale o tipo textual que predomina.",
+   "textoApoio": "Lave bem as mãos. Misture o sabão com a água. Esfregue por trinta segundos e enxágue. Seque com papel descartável.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Narrativo, pois conta uma sequência de fatos passados."
+    },
+    {
+     "letra": "B",
+     "texto": "Descritivo, pois apresenta características de um lugar."
+    },
+    {
+     "letra": "C",
+     "texto": "Injuntivo, pois orienta o leitor sobre como proceder."
+    },
+    {
+     "letra": "D",
+     "texto": "Expositivo, pois informa sem dar ordens."
+    },
+    {
+     "letra": "E",
+     "texto": "Argumentativo, pois defende uma tese com provas."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O texto traz verbos no imperativo (\"Lave\", \"Misture\", \"Esfregue\", \"Seque\") e instruções em sequência, o que caracteriza o tipo injuntivo.",
+   "aula": {
+    "titulo": "Tipo injuntivo",
+    "texto": "O texto **injuntivo** orienta o leitor: usa **verbos no imperativo** ou no infinitivo e frases curtas, em sequência. Aparece em receitas, manuais, bulas e regulamentos.",
+    "exemplos": [
+     "\"Ligue o aparelho.\"",
+     "\"Adicione o sal e mexa.\"",
+     "\"Não fume neste local.\""
+    ],
+    "macete": "Se o texto **manda fazer**, é injuntivo.",
+    "atencao": "Receita é **gênero**; injuntivo é o **tipo** que predomina nela."
+   },
+   "dica": "Observe os verbos usados.",
+   "dicaBolso": "Manda fazer: **injuntivo**.",
+   "fonte": "Autoral (Fuse Aprova). Base: KOCH, Ingedore Villaça; ELIAS, Vanda Maria. Ler e compreender: os sentidos do texto. São Paulo: Contexto; MARCUSCHI, Luiz Antônio. Gêneros textuais: definição e funcionalidade. In: DIONÍSIO, Ângela et al. (org.). Gêneros textuais e ensino. Rio de Janeiro: Lucerna, 2002; Manual de Redação da Presidência da República, 3. ed. rev., atual. e ampl. Brasília, 2018.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Observando as ações da personagem no tempo, assinale o tipo textual que predomina.",
+   "textoApoio": "Ontem, Lúcia saiu de casa cedo e caminhou até a estação. Depois, comprou o bilhete, esperou o trem e, ao chegar à cidade, foi direto para a escola.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Narrativo, pois apresenta ações em sequência com personagem e tempo."
+    },
+    {
+     "letra": "B",
+     "texto": "Descritivo, pois só apresenta características do cenário."
+    },
+    {
+     "letra": "C",
+     "texto": "Injuntivo, pois dá ordens à personagem."
+    },
+    {
+     "letra": "D",
+     "texto": "Dissertativo-argumentativo, pois defende uma tese."
+    },
+    {
+     "letra": "E",
+     "texto": "Expositivo, pois explica um conceito."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Há personagem (Lúcia), sequência de ações no passado e marcas de tempo (\"Ontem\", \"depois\"). É o tipo narrativo.",
+   "aula": {
+    "titulo": "Tipo narrativo",
+    "texto": "No texto **narrativo** há **personagens, ações, tempo, espaço e narrador**. Os verbos costumam estar no passado, e os fatos seguem uma sequência.",
+    "exemplos": [
+     "\"Ontem, Ana abriu a janela e viu a chuva.\"",
+     "Conto, fábula, romance."
+    ],
+    "macete": "Quem fez o quê, **quando e onde**?",
+    "atencao": "Notícia também conta fatos, mas é um gênero informativo."
+   },
+   "dica": "Procure personagem, ações e tempo.",
+   "dicaBolso": "Personagem + ações: **narrativo**.",
+   "fonte": "Autoral (Fuse Aprova). Base: KOCH, Ingedore Villaça; ELIAS, Vanda Maria. Ler e compreender: os sentidos do texto. São Paulo: Contexto; MARCUSCHI, Luiz Antônio. Gêneros textuais: definição e funcionalidade. In: DIONÍSIO, Ângela et al. (org.). Gêneros textuais e ensino. Rio de Janeiro: Lucerna, 2002; Manual de Redação da Presidência da República, 3. ed. rev., atual. e ampl. Brasília, 2018.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Observando as características do lugar, assinale o tipo textual que predomina.",
+   "textoApoio": "A praça é ampla e arborizada. Os bancos de madeira ficam sob árvores frondosas, e, ao centro, um chafariz antigo espalha gotas frescas no ar.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Narrativo, pois conta uma sequência de acontecimentos."
+    },
+    {
+     "letra": "B",
+     "texto": "Injuntivo, pois orienta o visitante."
+    },
+    {
+     "letra": "C",
+     "texto": "Dissertativo-argumentativo, pois convence o leitor."
+    },
+    {
+     "letra": "D",
+     "texto": "Expositivo, pois explica um fenômeno científico."
+    },
+    {
+     "letra": "E",
+     "texto": "Descritivo, pois apresenta características de um lugar."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O texto lista características da praça (árvores, bancos, chafariz) com adjetivos, sem sequência de ações ou ordens. É descritivo.",
+   "aula": {
+    "titulo": "Tipo descritivo",
+    "texto": "No texto **descritivo**, o autor apresenta **características** de um ser, objeto ou lugar. Predominam **adjetivos** e verbos de ligação no presente ou no pretérito imperfeito.",
+    "exemplos": [
+     "\"O jardim era florido e silencioso.\"",
+     "Retrato, anúncio de imóvel."
+    ],
+    "macete": "Se dá para **desenhar** o que o texto diz, é descritivo.",
+    "atencao": "Sem sequência de ações, não é narrativo."
+   },
+   "dica": "Há ações em sequência ou apenas características?",
+   "dicaBolso": "Características: **descritivo**.",
+   "fonte": "Autoral (Fuse Aprova). Base: KOCH, Ingedore Villaça; ELIAS, Vanda Maria. Ler e compreender: os sentidos do texto. São Paulo: Contexto; MARCUSCHI, Luiz Antônio. Gêneros textuais: definição e funcionalidade. In: DIONÍSIO, Ângela et al. (org.). Gêneros textuais e ensino. Rio de Janeiro: Lucerna, 2002; Manual de Redação da Presidência da República, 3. ed. rev., atual. e ampl. Brasília, 2018.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "No texto, o trecho \"pois amplia o vocabulário e melhora a escrita\" exerce a função de:",
+   "textoApoio": "A leitura deve ser incentivada nas escolas, pois amplia o vocabulário e melhora a escrita. Além disso, estimula a imaginação. Portanto, cabe aos educadores valorizá-la.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "introdução do cenário narrado."
+    },
+    {
+     "letra": "B",
+     "texto": "argumento que sustenta a tese."
+    },
+    {
+     "letra": "C",
+     "texto": "ordem dirigida ao leitor."
+    },
+    {
+     "letra": "D",
+     "texto": "definição neutra de um conceito."
+    },
+    {
+     "letra": "E",
+     "texto": "conclusão final do texto."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A tese é \"A leitura deve ser incentivada nas escolas\". A expressão \"pois\" introduz a justificativa, ou seja, um argumento.",
+   "aula": {
+    "titulo": "Dissertativo-argumentativo",
+    "texto": "No texto **dissertativo-argumentativo**, o autor apresenta uma **tese** (ponto de vista), sustenta com **argumentos** e conclui. Há palavras como \"portanto\", \"porque\", \"além disso\". Típicos: editorial, artigo de opinião, redação.",
+    "exemplos": [
+     "\"A leitura deve ser incentivada, pois amplia o vocabulário.\""
+    ],
+    "macete": "Tese + argumento + conclusão.",
+    "atencao": "Não confunda com o expositivo: ele **explica**, não defende."
+   },
+   "dica": "Qual é a tese? O que justifica a tese?",
+   "dicaBolso": "Tese + **pois** = argumento.",
+   "fonte": "Autoral (Fuse Aprova). Base: KOCH, Ingedore Villaça; ELIAS, Vanda Maria. Ler e compreender: os sentidos do texto. São Paulo: Contexto; MARCUSCHI, Luiz Antônio. Gêneros textuais: definição e funcionalidade. In: DIONÍSIO, Ângela et al. (org.). Gêneros textuais e ensino. Rio de Janeiro: Lucerna, 2002; Manual de Redação da Presidência da República, 3. ed. rev., atual. e ampl. Brasília, 2018.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Observando a finalidade de explicar um fenômeno, assinale o tipo textual que predomina.",
+   "textoApoio": "A chuva se forma quando o vapor de água presente na atmosfera esfria e se transforma em gotículas. Ao se juntarem, elas ficam pesadas e caem em forma de chuva.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Narrativo, pois apresenta personagens e ações."
+    },
+    {
+     "letra": "B",
+     "texto": "Injuntivo, pois dá instruções."
+    },
+    {
+     "letra": "C",
+     "texto": "Descritivo, pois descreve uma paisagem."
+    },
+    {
+     "letra": "D",
+     "texto": "Expositivo, pois explica um assunto de forma objetiva."
+    },
+    {
+     "letra": "E",
+     "texto": "Dissertativo-argumentativo, pois defende um ponto de vista."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O texto define e explica o fenômeno, em linguagem objetiva e sem opinião ou convencimento: tipo expositivo.",
+   "aula": {
+    "titulo": "Tipo expositivo",
+    "texto": "O texto **expositivo** explica um assunto de modo claro e imparcial. Predominam a linguagem objetiva e o presente do indicativo. Aparece em verbetes, textos didáticos e reportagens explicativas.",
+    "exemplos": [
+     "\"A fotossíntese é o processo pelo qual as plantas produzem alimento.\""
+    ],
+    "macete": "Explica, **sem tomar partido**.",
+    "atencao": "Se há opinião e convencimento, é argumentativo."
+   },
+   "dica": "Há opinião ou apenas explicação?",
+   "dicaBolso": "Explica sem opinar: **expositivo**.",
+   "fonte": "Autoral (Fuse Aprova). Base: KOCH, Ingedore Villaça; ELIAS, Vanda Maria. Ler e compreender: os sentidos do texto. São Paulo: Contexto; MARCUSCHI, Luiz Antônio. Gêneros textuais: definição e funcionalidade. In: DIONÍSIO, Ângela et al. (org.). Gêneros textuais e ensino. Rio de Janeiro: Lucerna, 2002; Manual de Redação da Presidência da República, 3. ed. rev., atual. e ampl. Brasília, 2018.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Considerando o fato relatado e a linguagem objetiva, o texto pertence ao gênero:",
+   "textoApoio": "Uma biblioteca comunitária foi inaugurada nesta segunda-feira, no bairro Centro, em Palmital. O espaço terá 2 mil livros e funcionará de segunda a sábado, das 8 h às 17 h, segundo a prefeitura.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "crônica."
+    },
+    {
+     "letra": "B",
+     "texto": "ofício."
+    },
+    {
+     "letra": "C",
+     "texto": "receita."
+    },
+    {
+     "letra": "D",
+     "texto": "notícia."
+    },
+    {
+     "letra": "E",
+     "texto": "artigo de opinião."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O texto relata um fato recente, de forma objetiva, e responde ao lide (o quê, quem, onde e quando). Trata-se de notícia.",
+   "aula": {
+    "titulo": "Gênero notícia",
+    "texto": "A **notícia** relata um fato **recente** de interesse público, de forma objetiva. Tem **título**, **lide** (o que aconteceu, quem, quando, onde, como e por quê) e corpo do texto, em terceira pessoa.",
+    "exemplos": [
+     "Notícia de jornal.",
+     "Boletim de rádio."
+    ],
+    "macete": "O **lide** responde: o quê, quem, quando, onde, como, por quê.",
+    "atencao": "Notícia informa; não defende opinião."
+   },
+   "dica": "Há fato recente, narrado de forma objetiva?",
+   "dicaBolso": "**Lide** = notícia.",
+   "fonte": "Autoral (Fuse Aprova). Base: KOCH, Ingedore Villaça; ELIAS, Vanda Maria. Ler e compreender: os sentidos do texto. São Paulo: Contexto; MARCUSCHI, Luiz Antônio. Gêneros textuais: definição e funcionalidade. In: DIONÍSIO, Ângela et al. (org.). Gêneros textuais e ensino. Rio de Janeiro: Lucerna, 2002; Manual de Redação da Presidência da República, 3. ed. rev., atual. e ampl. Brasília, 2018.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Considerando o assunto do cotidiano e a voz pessoal do autor, o texto pertence ao gênero:",
+   "textoApoio": "Cheguei à padaria e já havia uma fila que parecia procissão. Ninguém tinha pressa, mas todos queriam pão quente. Na minha frente, um senhor contava ao caixa a história inteira do seu bairro, e eu, que só queria dois pãezinhos, acabei aprendendo o nome de todas as ruas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "notícia."
+    },
+    {
+     "letra": "B",
+     "texto": "crônica."
+    },
+    {
+     "letra": "C",
+     "texto": "edital."
+    },
+    {
+     "letra": "D",
+     "texto": "ofício."
+    },
+    {
+     "letra": "E",
+     "texto": "bula."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O texto parte de um fato do cotidiano (a fila da padaria), com tom leve e voz pessoal do autor, características da crônica.",
+   "aula": {
+    "titulo": "Gênero crônica",
+    "texto": "A **crônica** parte de um fato do **cotidiano** e o trata com **linguagem simples**, muitas vezes com humor ou lirismo. Pode misturar narração e comentário, e costuma ser curta.",
+    "exemplos": [
+     "Crônica sobre uma fila de padaria.",
+     "Crônica sobre a chuva na cidade."
+    ],
+    "macete": "**Cotidiano**, tom leve, texto curto.",
+    "atencao": "Diferente da notícia, a crônica tem **autor com voz pessoal**."
+   },
+   "dica": "Cotidiano e voz pessoal.",
+   "dicaBolso": "Cotidiano com leveza: **crônica**.",
+   "fonte": "Autoral (Fuse Aprova). Base: KOCH, Ingedore Villaça; ELIAS, Vanda Maria. Ler e compreender: os sentidos do texto. São Paulo: Contexto; MARCUSCHI, Luiz Antônio. Gêneros textuais: definição e funcionalidade. In: DIONÍSIO, Ângela et al. (org.). Gêneros textuais e ensino. Rio de Janeiro: Lucerna, 2002; Manual de Redação da Presidência da República, 3. ed. rev., atual. e ampl. Brasília, 2018.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Considerando a numeração, o vocativo e o fecho, o texto pertence ao gênero:",
+   "textoApoio": "Ofício nº 15/2026\nPalmital, 10 de março de 2026.\nAo Senhor Diretor da Escola Municipal Centro,\nSolicito informações sobre o calendário de matrículas do ano letivo.\nAtenciosamente,\nMaria Souza, Secretária de Educação",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ofício."
+    },
+    {
+     "letra": "B",
+     "texto": "crônica."
+    },
+    {
+     "letra": "C",
+     "texto": "receita."
+    },
+    {
+     "letra": "D",
+     "texto": "notícia."
+    },
+    {
+     "letra": "E",
+     "texto": "artigo de opinião."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Há numeração, vocativo, linguagem formal e fecho (\"Atenciosamente\"), marcas do gênero ofício, usado na comunicação oficial.",
+   "aula": {
+    "titulo": "Gênero ofício",
+    "texto": "O **ofício** é uma comunicação **oficial e formal** entre autoridades ou órgãos públicos. Tem **numeração**, local e data, **vocativo**, texto, **fecho** (\"Atenciosamente\") e assinatura, em linguagem impessoal e objetiva.",
+    "exemplos": [
+     "Ofício nº 15/2026.",
+     "Pedido de informação entre secretarias."
+    ],
+    "macete": "Ofício = **formal**, numerado e com cargo do remetente.",
+    "atencao": "Linguagem sem gírias e sem emoções."
+   },
+   "dica": "Procure numeração e fecho formal.",
+   "dicaBolso": "Numerado e formal: **ofício**.",
+   "fonte": "Autoral (Fuse Aprova). Base: KOCH, Ingedore Villaça; ELIAS, Vanda Maria. Ler e compreender: os sentidos do texto. São Paulo: Contexto; MARCUSCHI, Luiz Antônio. Gêneros textuais: definição e funcionalidade. In: DIONÍSIO, Ângela et al. (org.). Gêneros textuais e ensino. Rio de Janeiro: Lucerna, 2002; Manual de Redação da Presidência da República, 3. ed. rev., atual. e ampl. Brasília, 2018.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Considerando que o texto torna públicas regras e prazos, ele pertence ao gênero:",
+   "textoApoio": "EDITAL Nº 01/2026 – A Prefeitura Municipal torna pública a abertura de inscrições para o processo seletivo, de 1º a 15 de abril de 2026, das 8 h às 17 h. Poderão se inscrever candidatos maiores de 18 anos com ensino médio completo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ofício."
+    },
+    {
+     "letra": "B",
+     "texto": "receita."
+    },
+    {
+     "letra": "C",
+     "texto": "edital."
+    },
+    {
+     "letra": "D",
+     "texto": "crônica."
+    },
+    {
+     "letra": "E",
+     "texto": "notícia."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O texto torna pública a abertura de inscrições e define prazos e requisitos, como faz o edital.",
+   "aula": {
+    "titulo": "Gênero edital",
+    "texto": "O **edital** é um texto oficial que **torna pública** uma regra, uma convocação ou um processo (concurso, licitação). Apresenta **condições, prazos, requisitos** e é numerado.",
+    "exemplos": [
+     "Edital de concurso público.",
+     "Edital de licitação."
+    ],
+    "macete": "Edital **informa regras ao público**.",
+    "atencao": "Não é uma carta: tem destinatário coletivo."
+   },
+   "dica": "Quem recebe a mensagem: uma pessoa ou o público?",
+   "dicaBolso": "Regras públicas: **edital**.",
+   "fonte": "Autoral (Fuse Aprova). Base: KOCH, Ingedore Villaça; ELIAS, Vanda Maria. Ler e compreender: os sentidos do texto. São Paulo: Contexto; MARCUSCHI, Luiz Antônio. Gêneros textuais: definição e funcionalidade. In: DIONÍSIO, Ângela et al. (org.). Gêneros textuais e ensino. Rio de Janeiro: Lucerna, 2002; Manual de Redação da Presidência da República, 3. ed. rev., atual. e ampl. Brasília, 2018.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O gênero textual cujas partes principais são \"ingredientes\" e \"modo de preparo\" é a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "crônica."
+    },
+    {
+     "letra": "B",
+     "texto": "notícia."
+    },
+    {
+     "letra": "C",
+     "texto": "carta de leitor."
+    },
+    {
+     "letra": "D",
+     "texto": "ata."
+    },
+    {
+     "letra": "E",
+     "texto": "receita."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A receita culinária tem a lista de ingredientes e o modo de preparo, com verbos no imperativo ou no infinitivo, o que faz predominar nela o tipo injuntivo.",
+   "aula": {
+    "titulo": "Tipo injuntivo",
+    "texto": "O texto **injuntivo** orienta o leitor: usa **verbos no imperativo** ou no infinitivo e frases curtas, em sequência. Aparece em receitas, manuais, bulas e regulamentos.",
+    "exemplos": [
+     "\"Ligue o aparelho.\"",
+     "\"Adicione o sal e mexa.\"",
+     "\"Não fume neste local.\""
+    ],
+    "macete": "Se o texto **manda fazer**, é injuntivo.",
+    "atencao": "Receita é **gênero**; injuntivo é o **tipo** que predomina nela."
+   },
+   "dica": "Que gênero lista os materiais e depois ensina o passo a passo?",
+   "dicaBolso": "Ingredientes + preparo: **receita**.",
+   "fonte": "Autoral (Fuse Aprova). Base: KOCH, Ingedore Villaça; ELIAS, Vanda Maria. Ler e compreender: os sentidos do texto. São Paulo: Contexto; MARCUSCHI, Luiz Antônio. Gêneros textuais: definição e funcionalidade. In: DIONÍSIO, Ângela et al. (org.). Gêneros textuais e ensino. Rio de Janeiro: Lucerna, 2002; Manual de Redação da Presidência da República, 3. ed. rev., atual. e ampl. Brasília, 2018.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Pela intenção de defender uma ideia, o texto apresentado é um exemplo de qual gênero?",
+   "textoApoio": "O uso do celular em sala de aula deve ser limitado. Embora o aparelho seja útil para pesquisa, ele também distrai os alunos e reduz a concentração. Por isso, a escola deve estabelecer regras claras. (Autor: Carlos Lima)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Notícia."
+    },
+    {
+     "letra": "B",
+     "texto": "Receita."
+    },
+    {
+     "letra": "C",
+     "texto": "Edital."
+    },
+    {
+     "letra": "D",
+     "texto": "Ofício."
+    },
+    {
+     "letra": "E",
+     "texto": "Artigo de opinião."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O texto defende um ponto de vista com argumentos e é assinado: é um artigo de opinião.",
+   "aula": {
+    "titulo": "Artigo de opinião",
+    "texto": "O **artigo de opinião** é um gênero **argumentativo**, assinado, que defende um ponto de vista sobre tema atual. Usa **argumentos**, dados e exemplos e termina com uma **conclusão**.",
+    "exemplos": [
+     "Artigo sobre o uso de celulares nas escolas."
+    ],
+    "macete": "Quem assina **opina e justifica**.",
+    "atencao": "Editorial é opinião do jornal; artigo é de um autor."
+   },
+   "dica": "Quem assina e opina?",
+   "dicaBolso": "Assinado e argumentativo: **artigo de opinião**.",
+   "fonte": "Autoral (Fuse Aprova). Base: KOCH, Ingedore Villaça; ELIAS, Vanda Maria. Ler e compreender: os sentidos do texto. São Paulo: Contexto; MARCUSCHI, Luiz Antônio. Gêneros textuais: definição e funcionalidade. In: DIONÍSIO, Ângela et al. (org.). Gêneros textuais e ensino. Rio de Janeiro: Lucerna, 2002; Manual de Redação da Presidência da República, 3. ed. rev., atual. e ampl. Brasília, 2018.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Pela forma breve e direta de informar, o texto apresentado pertence a qual gênero?",
+   "textoApoio": "AVISO: a biblioteca fechará às 17 h nesta sexta-feira. Não será permitida a retirada de livros após esse horário.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Crônica."
+    },
+    {
+     "letra": "B",
+     "texto": "Ofício."
+    },
+    {
+     "letra": "C",
+     "texto": "Aviso."
+    },
+    {
+     "letra": "D",
+     "texto": "Receita."
+    },
+    {
+     "letra": "E",
+     "texto": "Conto."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O texto é curto, direto e informa sobre horário e proibição, típicos de um aviso.",
+   "aula": {
+    "titulo": "Aviso e comunicado",
+    "texto": "O **aviso** (ou comunicado) é um gênero curto, de linguagem direta, que informa ou orienta um público sobre algo (horário, mudança, proibição). Pode ter verbos no imperativo e é **objetivo**.",
+    "exemplos": [
+     "\"Aviso: a biblioteca fechará às 17 h.\"",
+     "\"Comunicado: não haverá aula.\""
+    ],
+    "macete": "Curto, direto e com **data ou prazo**.",
+    "atencao": "Não precisa de numeração formal como o ofício."
+   },
+   "dica": "Texto curto, direto e para o público.",
+   "dicaBolso": "Curto e direto: **aviso**.",
+   "fonte": "Autoral (Fuse Aprova). Base: KOCH, Ingedore Villaça; ELIAS, Vanda Maria. Ler e compreender: os sentidos do texto. São Paulo: Contexto; MARCUSCHI, Luiz Antônio. Gêneros textuais: definição e funcionalidade. In: DIONÍSIO, Ângela et al. (org.). Gêneros textuais e ensino. Rio de Janeiro: Lucerna, 2002; Manual de Redação da Presidência da República, 3. ed. rev., atual. e ampl. Brasília, 2018.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em um texto de uma receita culinária, o uso frequente de verbos como \"misture\", \"asse\" e \"sirva\" caracteriza a presença do tipo textual:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "narrativo."
+    },
+    {
+     "letra": "B",
+     "texto": "injuntivo."
+    },
+    {
+     "letra": "C",
+     "texto": "descritivo."
+    },
+    {
+     "letra": "D",
+     "texto": "expositivo."
+    },
+    {
+     "letra": "E",
+     "texto": "dissertativo-argumentativo."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Verbos no imperativo, que dão instruções, caracterizam o tipo injuntivo.",
+   "aula": {
+    "titulo": "Tipo injuntivo",
+    "texto": "O texto **injuntivo** orienta o leitor: usa **verbos no imperativo** ou no infinitivo e frases curtas, em sequência. Aparece em receitas, manuais, bulas e regulamentos.",
+    "exemplos": [
+     "\"Ligue o aparelho.\"",
+     "\"Adicione o sal e mexa.\"",
+     "\"Não fume neste local.\""
+    ],
+    "macete": "Se o texto **manda fazer**, é injuntivo.",
+    "atencao": "Receita é **gênero**; injuntivo é o **tipo** que predomina nela."
+   },
+   "dica": "O que esses verbos fazem com o leitor?",
+   "dicaBolso": "Imperativo: **injuntivo**.",
+   "fonte": "Autoral (Fuse Aprova). Base: KOCH, Ingedore Villaça; ELIAS, Vanda Maria. Ler e compreender: os sentidos do texto. São Paulo: Contexto; MARCUSCHI, Luiz Antônio. Gêneros textuais: definição e funcionalidade. In: DIONÍSIO, Ângela et al. (org.). Gêneros textuais e ensino. Rio de Janeiro: Lucerna, 2002; Manual de Redação da Presidência da República, 3. ed. rev., atual. e ampl. Brasília, 2018.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Sobre a diferença entre tipo e gênero textual, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Notícia e narrativo são ambos gêneros textuais."
+    },
+    {
+     "letra": "B",
+     "texto": "Crônica é tipo textual; descritivo é gênero."
+    },
+    {
+     "letra": "C",
+     "texto": "Gênero e tipo textual são sinônimos."
+    },
+    {
+     "letra": "D",
+     "texto": "Receita é gênero textual; injuntivo é tipo textual."
+    },
+    {
+     "letra": "E",
+     "texto": "Dissertativo é gênero; artigo de opinião é tipo."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Receita é um formato social (gênero); injuntivo é a estrutura (tipo). As demais alternativas trocam os conceitos.",
+   "aula": {
+    "titulo": "Tipo textual x gênero textual",
+    "texto": "**Tipo textual** é a estrutura (narrar, descrever, expor, argumentar, instruir). **Gênero textual** é o formato social do texto: notícia, crônica, ofício, receita, edital, artigo de opinião. Um gênero pode misturar tipos.",
+    "exemplos": [
+     "Gênero **receita** → tipo injuntivo.",
+     "Gênero **conto** → tipo narrativo."
+    ],
+    "macete": "Tipo = **como** se escreve. Gênero = **o que** é o texto.",
+    "atencao": "\"Dissertativo\" é tipo; \"artigo de opinião\" é gênero."
+   },
+   "dica": "Qual é o formato e qual é a estrutura?",
+   "dicaBolso": "Tipo = estrutura; **gênero = formato**.",
+   "fonte": "Autoral (Fuse Aprova). Base: KOCH, Ingedore Villaça; ELIAS, Vanda Maria. Ler e compreender: os sentidos do texto. São Paulo: Contexto; MARCUSCHI, Luiz Antônio. Gêneros textuais: definição e funcionalidade. In: DIONÍSIO, Ângela et al. (org.). Gêneros textuais e ensino. Rio de Janeiro: Lucerna, 2002; Manual de Redação da Presidência da República, 3. ed. rev., atual. e ampl. Brasília, 2018.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Pela intenção de solicitar algo a uma autoridade, o texto apresentado pertence a qual gênero?",
+   "textoApoio": "Ilmo. Sr. Secretário de Administração,\nJoão Pereira, servidor municipal, requer a concessão de férias referentes ao período de 2025, a partir de 1º de julho.\nNestes termos, pede deferimento.\nPalmital, 5 de junho de 2026.\nJoão Pereira",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Requerimento."
+    },
+    {
+     "letra": "B",
+     "texto": "Edital."
+    },
+    {
+     "letra": "C",
+     "texto": "Notícia."
+    },
+    {
+     "letra": "D",
+     "texto": "Crônica."
+    },
+    {
+     "letra": "E",
+     "texto": "Receita."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O texto solicita algo a uma autoridade e termina com \"pede deferimento\", marca do requerimento.",
+   "aula": {
+    "titulo": "Requerimento",
+    "texto": "O **requerimento** é um documento formal em que alguém **solicita** algo a uma autoridade, amparado em direito ou norma. Tem **vocativo**, exposição do pedido, expressões como \"Nestes termos, pede deferimento\", local, data e assinatura.",
+    "exemplos": [
+     "Requerimento de férias.",
+     "Requerimento de certidão."
+    ],
+    "macete": "**Pede** + \"pede deferimento\".",
+    "atencao": "Não é o mesmo que ofício, que comunica entre órgãos."
+   },
+   "dica": "Quem pede e a quem?",
+   "dicaBolso": "**Pede deferimento** = requerimento.",
+   "fonte": "Autoral (Fuse Aprova). Base: KOCH, Ingedore Villaça; ELIAS, Vanda Maria. Ler e compreender: os sentidos do texto. São Paulo: Contexto; MARCUSCHI, Luiz Antônio. Gêneros textuais: definição e funcionalidade. In: DIONÍSIO, Ângela et al. (org.). Gêneros textuais e ensino. Rio de Janeiro: Lucerna, 2002; Manual de Redação da Presidência da República, 3. ed. rev., atual. e ampl. Brasília, 2018.",
+   "dificuldade": 2
+  }
+ ]
+}

@@ -1,0 +1,1043 @@
+{
+ "assunto": "controle-planejamento",
+ "nome": "Planejamento estratégico e gestão de projetos no setor público",
+ "cargos": [
+  "122",
+  "123",
+  "124",
+  "125",
+  "126",
+  "127",
+  "128",
+  "129"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "A Constituição Federal estabelece que leis de iniciativa do Poder Executivo estabelecerão:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o plano diretor, o código tributário e a lei geral de licitações e contratos."
+    },
+    {
+     "letra": "B",
+     "texto": "a lei de responsabilidade, a lei de metas e a lei de créditos adicionais."
+    },
+    {
+     "letra": "C",
+     "texto": "o plano plurianual, as diretrizes orçamentárias e os orçamentos anuais."
+    },
+    {
+     "letra": "D",
+     "texto": "o plano de governo, o orçamento bienal e o balanço geral do exercício."
+    },
+    {
+     "letra": "E",
+     "texto": "o orçamento fiscal, o orçamento social e o orçamento militar de cada ente."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 165 da Constituição fixa os três instrumentos de planejamento e orçamento: PPA, LDO e LOA, todos de iniciativa do Poder Executivo.",
+   "aula": {
+    "titulo": "PPA, LDO e LOA",
+    "texto": "O **art. 165** cria três leis de iniciativa do **Executivo**: o **plano plurianual (PPA)**, a **lei de diretrizes orçamentárias (LDO)** e a **lei orçamentária anual (LOA)**. Elas formam um ciclo: o PPA planeja o médio prazo, a LDO orienta e a LOA executa.",
+    "exemplos": [
+     "O prefeito envia o PPA, a LDO e a LOA à Câmara.",
+     "A Câmara aprova cada uma por lei."
+    ],
+    "macete": "PPA planeja, LDO orienta, LOA executa.",
+    "atencao": "A iniciativa é do chefe do Executivo, e não do Legislativo."
+   },
+   "dica": "Pense nas três siglas que formam o ciclo orçamentário.",
+   "dicaBolso": "Art. 165: PPA, LDO e LOA.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 165.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O plano plurianual estabelece, de forma regionalizada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "diretrizes, objetivos e metas para despesas de capital e programas contínuos."
+    },
+    {
+     "letra": "B",
+     "texto": "a previsão detalhada da receita e a fixação da despesa de cada exercício financeiro."
+    },
+    {
+     "letra": "C",
+     "texto": "as metas e prioridades da administração para o exercício financeiro seguinte."
+    },
+    {
+     "letra": "D",
+     "texto": "as normas sobre alteração da legislação tributária e a política de fomento."
+    },
+    {
+     "letra": "E",
+     "texto": "a política de contratação de pessoal e de concessão de aumentos remuneratórios."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Pelo art. 165, §1º, o PPA traz diretrizes, objetivos e metas para despesas de capital, outras delas decorrentes e programas de duração continuada. Metas e prioridades anuais são da LDO.",
+   "aula": {
+    "titulo": "Conteúdo do PPA",
+    "texto": "O **PPA** (**art. 165, §1º**) define, de forma **regionalizada**, **diretrizes, objetivos e metas** para as **despesas de capital**, as delas decorrentes e os **programas de duração continuada**. Tem visão de **quatro anos**.",
+    "exemplos": [
+     "Construção de escola com custeio contínuo entra no PPA.",
+     "Programa permanente de saúde da família também."
+    ],
+    "macete": "PPA: capital e programas contínuos.",
+    "atencao": "Metas e prioridades do exercício seguinte são da LDO."
+   },
+   "dica": "O PPA olha para médio prazo, e não para um ano.",
+   "dicaBolso": "PPA: despesas de capital e programas contínuos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 165, §1º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A lei que compreende as metas e prioridades da administração para o exercício seguinte e orienta a elaboração da lei orçamentária anual é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o plano plurianual de investimentos."
+    },
+    {
+     "letra": "B",
+     "texto": "a lei orgânica do município."
+    },
+    {
+     "letra": "C",
+     "texto": "a lei de responsabilidade fiscal."
+    },
+    {
+     "letra": "D",
+     "texto": "o plano diretor participativo."
+    },
+    {
+     "letra": "E",
+     "texto": "a lei de diretrizes orçamentárias."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 165, §2º, atribui à LDO as metas e prioridades do exercício seguinte, a orientação da LOA, as alterações na legislação tributária e a política das agências de fomento.",
+   "aula": {
+    "titulo": "Papel da LDO",
+    "texto": "A **LDO** (**art. 165, §2º**) compreende as **metas e prioridades** do exercício seguinte, **orienta a LOA**, dispõe sobre **alterações na legislação tributária** e define a política das **agências financeiras de fomento**. A **LRF** (art. 4º) acrescenta o **anexo de metas fiscais** e o de **riscos fiscais**.",
+    "exemplos": [
+     "LDO define o resultado primário desejado.",
+     "Sem LDO aprovada, a LOA fica sem orientação."
+    ],
+    "macete": "LDO: a ponte entre PPA e LOA.",
+    "atencao": "Quem prevê receita e fixa despesa é a LOA."
+   },
+   "dica": "Procure a lei que liga o plano de quatro anos ao orçamento do ano.",
+   "dicaBolso": "LDO orienta a LOA e traz metas fiscais.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 165, §2º; LRF, art. 4º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A lei orçamentária anual compreenderá o orçamento fiscal, o orçamento de investimento das empresas estatais e:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o orçamento de capital das fundações privadas."
+    },
+    {
+     "letra": "B",
+     "texto": "o orçamento da seguridade social."
+    },
+    {
+     "letra": "C",
+     "texto": "o orçamento participativo, obrigatório em todos os entes."
+    },
+    {
+     "letra": "D",
+     "texto": "o orçamento base zero, para os programas novos."
+    },
+    {
+     "letra": "E",
+     "texto": "o orçamento de contingência, de uso do chefe do Executivo."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 165, §5º, estrutura a LOA em três orçamentos: fiscal, de investimento das estatais e da seguridade social.",
+   "aula": {
+    "titulo": "Estrutura da LOA",
+    "texto": "A **LOA** (**art. 165, §5º**) abrange: **orçamento fiscal** (Poderes, fundos e órgãos), **orçamento de investimento** das empresas em que o ente detenha a maioria do capital votante e **orçamento da seguridade social**.",
+    "exemplos": [
+     "Saúde e assistência entram no orçamento da seguridade.",
+     "Investimento de estatal tem orçamento próprio."
+    ],
+    "macete": "Fiscal, investimento e seguridade.",
+    "atencao": "Orçamento participativo é prática, não componente obrigatório da LOA."
+   },
+   "dica": "Releia o §5º do art. 165 e lembre os três orçamentos que a LOA reúne.",
+   "dicaBolso": "LOA: fiscal, investimento, seguridade.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 165, §5º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Pela regra do art. 35, §2º, I, do ADCT, aplicada por simetria aos municípios, o plano plurianual tem vigência de quatro anos, iniciando-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "no primeiro ano do mandato do prefeito, terminando no último ano do mesmo mandato."
+    },
+    {
+     "letra": "B",
+     "texto": "no terceiro ano do mandato, terminando no segundo ano do mandato seguinte."
+    },
+    {
+     "letra": "C",
+     "texto": "em 1º de janeiro de cada ano, com duração de apenas doze meses."
+    },
+    {
+     "letra": "D",
+     "texto": "no segundo ano do mandato e terminando no primeiro ano do mandato seguinte."
+    },
+    {
+     "letra": "E",
+     "texto": "no último ano do mandato, terminando no terceiro ano do mandato seguinte."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Pela regra do ADCT, aplicada por simetria aos entes, o PPA começa no segundo ano do mandato e vai até o primeiro ano do mandato seguinte, o que dá continuidade ao planejamento entre gestões.",
+   "aula": {
+    "titulo": "Vigência do PPA",
+    "texto": "O **PPA** vigora por **quatro anos**: começa no **segundo ano do mandato** e termina no **primeiro ano do mandato seguinte** (regra do **ADCT, art. 35, §2º, I**, seguida por simetria; a **lei orgânica** local confirma). Assim o novo prefeito executa no primeiro ano o plano deixado pelo antecessor.",
+    "exemplos": [
+     "Mandato 2025 a 2028: PPA de 2026 a 2029.",
+     "Primeiro ano do novo mandato executa o PPA anterior."
+    ],
+    "macete": "PPA: do 2º ano ao 1º ano seguinte.",
+    "atencao": "Para o Município, a regra vem da lei orgânica local, em simetria com a União."
+   },
+   "dica": "Pense em como o plano evita ruptura entre uma gestão e a seguinte.",
+   "dicaBolso": "PPA: 2º ano do mandato ao 1º do seguinte.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, ADCT, art. 35, §2º, I (aplicado por simetria).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o princípio da exclusividade, a lei orçamentária anual:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "só poderá ser votada depois de aprovado o código tributário do ente."
+    },
+    {
+     "letra": "B",
+     "texto": "deve conter regras sobre pessoal e licitação, para facilitar a execução do orçamento."
+    },
+    {
+     "letra": "C",
+     "texto": "só pode ser alterada por lei complementar, em qualquer circunstância."
+    },
+    {
+     "letra": "D",
+     "texto": "veda a abertura de créditos suplementares durante o exercício."
+    },
+    {
+     "letra": "E",
+     "texto": "não conterá dispositivo estranho à previsão da receita e à fixação da despesa."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 165, §8º, proíbe dispositivo estranho à previsão da receita e à fixação da despesa, mas ressalva a autorização para créditos suplementares e a contratação de operações de crédito, inclusive por antecipação de receita.",
+   "aula": {
+    "titulo": "Exclusividade orçamentária",
+    "texto": "**Princípio da exclusividade** (**art. 165, §8º**): a LOA **não pode conter matéria estranha** à **previsão da receita** e à **fixação da despesa**. A Constituição **ressalva** a autorização para **créditos suplementares** e **operações de crédito**, ainda que por antecipação de receita (ARO).",
+    "exemplos": [
+     "Incluir reajuste de tributo na LOA fere o princípio.",
+     "Autorizar crédito suplementar na LOA é permitido."
+    ],
+    "macete": "LOA: só receita e despesa (e as ressalvas).",
+    "atencao": "As ressalvas são exceções expressas, não abrem outras matérias."
+   },
+   "dica": "Lembre que a LOA só trata do que é financeiro.",
+   "dicaBolso": "LOA não carrega assunto estranho.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 165, §8º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A chamada \"regra de ouro\" orçamentária veda, em regra, que as operações de crédito excedam o montante das:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "despesas correntes."
+    },
+    {
+     "letra": "B",
+     "texto": "receitas tributárias."
+    },
+    {
+     "letra": "C",
+     "texto": "despesas com pessoal."
+    },
+    {
+     "letra": "D",
+     "texto": "despesas de capital."
+    },
+    {
+     "letra": "E",
+     "texto": "receitas patrimoniais."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 167, III, proíbe a realização de operações de crédito que excedam as despesas de capital, ressalvadas as autorizadas pelo Legislativo por maioria absoluta, com finalidade precisa.",
+   "aula": {
+    "titulo": "Regra de ouro",
+    "texto": "A **regra de ouro** (**art. 167, III**) impede que o ente **se endivide para pagar despesas correntes**: as **operações de crédito** não podem **exceder as despesas de capital**. A exceção exige **autorização legislativa por maioria absoluta**, com finalidade precisa.",
+    "exemplos": [
+     "Empréstimo para obra de capital: permitido.",
+     "Empréstimo para pagar folha: vedado."
+    ],
+    "macete": "Dívida só para investir.",
+    "atencao": "A ressalva requer crédito suplementar ou especial aprovado por maioria absoluta."
+   },
+   "dica": "Dívida financia o que fica no patrimônio, e não a rotina.",
+   "dicaBolso": "Regra de ouro: crédito até o valor do capital.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 167, III.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Em planejamento estratégico, a declaração que expressa a razão de ser da organização, ou seja, o seu propósito, é a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "visão."
+    },
+    {
+     "letra": "B",
+     "texto": "missão."
+    },
+    {
+     "letra": "C",
+     "texto": "meta."
+    },
+    {
+     "letra": "D",
+     "texto": "estratégia."
+    },
+    {
+     "letra": "E",
+     "texto": "iniciativa."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A missão responde por que a organização existe e o que faz. A visão descreve o futuro desejado, a meta quantifica um resultado, e a estratégia é o caminho escolhido.",
+   "aula": {
+    "titulo": "Missão, visão e valores",
+    "texto": "A **missão** é a **razão de existir** da organização (o que faz, para quem). A **visão** é o **futuro desejado**. Os **valores** são os **princípios** que orientam a conduta. Juntos formam a **identidade estratégica**.",
+    "exemplos": [
+     "Missão da prefeitura: cuidar do bem-estar da população.",
+     "Visão: ser referência regional em serviços."
+    ],
+    "macete": "Missão: por quê? Visão: aonde?",
+    "atencao": "Visão aponta o futuro; missão, o presente."
+   },
+   "dica": "A pergunta é: para que a organização existe?",
+   "dicaBolso": "Missão é a razão de ser.",
+   "fonte": "Autoral (Fuse Aprova). Base: Conceitos de planejamento estratégico (Kaplan e Norton; Administração Pública).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na análise SWOT, as forças e as fraquezas referem-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ao ambiente interno da organização."
+    },
+    {
+     "letra": "B",
+     "texto": "ao ambiente externo, fora do controle da organização."
+    },
+    {
+     "letra": "C",
+     "texto": "somente ao orçamento aprovado para o exercício atual."
+    },
+    {
+     "letra": "D",
+     "texto": "exclusivamente à concorrência existente no mercado."
+    },
+    {
+     "letra": "E",
+     "texto": "às ameaças legais e regulatórias de cada setor."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Forças e fraquezas são fatores internos. Oportunidades e ameaças são fatores externos, que a organização não controla.",
+   "aula": {
+    "titulo": "Análise SWOT (FOFA)",
+    "texto": "A **SWOT** (em português, **FOFA**) cruza **Forças** e **Fraquezas** (ambiente **interno**) com **Oportunidades** e **Ameaças** (ambiente **externo**). Serve de base para escolher estratégias.",
+    "exemplos": [
+     "Equipe qualificada: força.",
+     "Sistema de cadastro defasado: fraqueza."
+    ],
+    "macete": "Interno: forças e fraquezas.",
+    "atencao": "Oportunidade e ameaça vêm de fora."
+   },
+   "dica": "Pergunte se o fator está dentro ou fora da organização.",
+   "dicaBolso": "SWOT: dentro (F/F), fora (O/A).",
+   "fonte": "Autoral (Fuse Aprova). Base: Conceitos de planejamento estratégico (análise SWOT).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Uma mudança na legislação federal que reduz os repasses ao município é, na análise SWOT, exemplo de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "força."
+    },
+    {
+     "letra": "B",
+     "texto": "fraqueza."
+    },
+    {
+     "letra": "C",
+     "texto": "ameaça."
+    },
+    {
+     "letra": "D",
+     "texto": "oportunidade."
+    },
+    {
+     "letra": "E",
+     "texto": "meta."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Mudanças legais e repasses são fatores externos. Como prejudicam a organização, são ameaças.",
+   "aula": {
+    "titulo": "Fatores externos na SWOT",
+    "texto": "**Ameaças** e **oportunidades** são fatores do **ambiente externo**. A que **prejudica** (queda de repasses, nova obrigação sem recurso) é **ameaça**; a que **favorece** (programa federal com recursos) é **oportunidade**.",
+    "exemplos": [
+     "Corte de repasses: ameaça.",
+     "Abertura de convênio federal: oportunidade."
+    ],
+    "macete": "Externo e ruim: ameaça.",
+    "atencao": "Não confunda com fraqueza, que é interna."
+   },
+   "dica": "O fator vem de fora e piora a situação.",
+   "dicaBolso": "Externo prejudicial = ameaça.",
+   "fonte": "Autoral (Fuse Aprova). Base: Conceitos de planejamento estratégico (análise SWOT).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "As quatro perspectivas clássicas do Balanced Scorecard são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "orçamentária, jurídica, política e social, nesta ordem fixa de prioridade."
+    },
+    {
+     "letra": "B",
+     "texto": "financeira, clientes, processos internos e aprendizado e crescimento."
+    },
+    {
+     "letra": "C",
+     "texto": "estratégica, tática, operacional e de controle da execução."
+    },
+    {
+     "letra": "D",
+     "texto": "receita, despesa, patrimônio e resultado do exercício."
+    },
+    {
+     "letra": "E",
+     "texto": "planejamento, execução, avaliação e correção dos desvios."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O BSC, de Kaplan e Norton, organiza objetivos em quatro perspectivas: financeira, clientes, processos internos e aprendizado e crescimento.",
+   "aula": {
+    "titulo": "Balanced Scorecard",
+    "texto": "O **BSC** traduz a estratégia em **objetivos, indicadores e metas** em **quatro perspectivas**: **financeira**, **clientes**, **processos internos** e **aprendizado e crescimento**. Há relação de **causa e efeito** entre elas. No **setor público**, costuma-se destacar a perspectiva do **cidadão e da sociedade**.",
+    "exemplos": [
+     "Capacitar servidores melhora o processo e o atendimento.",
+     "Atendimento melhor eleva a satisfação do cidadão."
+    ],
+    "macete": "Financeira, clientes, processos, aprendizado.",
+    "atencao": "No setor público, a perspectiva financeira costuma ser meio, e não fim."
+   },
+   "dica": "São quatro perspectivas com causa e efeito entre si.",
+   "dicaBolso": "BSC: finanças, clientes, processos, aprendizado.",
+   "fonte": "Autoral (Fuse Aprova). Base: Conceitos de planejamento estratégico (Balanced Scorecard, Kaplan e Norton).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "No Balanced Scorecard, o mapa estratégico serve para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "listar os imóveis da organização e o valor de cada um."
+    },
+    {
+     "letra": "B",
+     "texto": "detalhar o cronograma diário de trabalho de cada servidor do órgão público."
+    },
+    {
+     "letra": "C",
+     "texto": "registrar a execução da despesa por elemento de despesa."
+    },
+    {
+     "letra": "D",
+     "texto": "substituir a definição da missão e da visão institucionais."
+    },
+    {
+     "letra": "E",
+     "texto": "mostrar as relações de causa e efeito entre os objetivos estratégicos."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O mapa estratégico representa graficamente como os objetivos das quatro perspectivas se relacionam por causa e efeito, mostrando a lógica da estratégia.",
+   "aula": {
+    "titulo": "Mapa estratégico",
+    "texto": "O **mapa estratégico** é uma **representação visual** da estratégia: mostra como objetivos de **aprendizado e crescimento** apoiam **processos internos**, que geram **resultados para clientes** e, por fim, **resultados financeiros** (ou de **sociedade**).",
+    "exemplos": [
+     "Treinar equipe, melhorar o processo, reduzir o prazo de atendimento.",
+     "Cada seta indica uma relação de causa e efeito."
+    ],
+    "macete": "Mapa: setas de causa e efeito.",
+    "atencao": "O mapa complementa, e não substitui, missão e visão."
+   },
+   "dica": "Imagine objetivos ligados por setas.",
+   "dicaBolso": "Mapa estratégico: causa e efeito.",
+   "fonte": "Autoral (Fuse Aprova). Base: Conceitos de planejamento estratégico (Balanced Scorecard).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um projeto é caracterizado como um esforço:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "temporário, empreendido para criar um produto, serviço ou resultado único."
+    },
+    {
+     "letra": "B",
+     "texto": "contínuo e repetitivo, voltado à manutenção da rotina administrativa do órgão."
+    },
+    {
+     "letra": "C",
+     "texto": "permanente, sem data de término, de natureza operacional."
+    },
+    {
+     "letra": "D",
+     "texto": "informal, sem objetivos nem entregas previamente definidas."
+    },
+    {
+     "letra": "E",
+     "texto": "exclusivamente financeiro, ligado à execução do orçamento anual."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Pelo guia PMBOK, projeto é um esforço temporário, com início e fim, para criar produto, serviço ou resultado único. Atividades contínuas e repetitivas são operações.",
+   "aula": {
+    "titulo": "Projeto x operação",
+    "texto": "**Projeto**: **temporário**, com **início e fim** e **resultado único** (construir uma UBS). **Operação**: **contínua e repetitiva** (atender pacientes na UBS). O projeto é **elaborado progressivamente**.",
+    "exemplos": [
+     "Construir uma praça: projeto.",
+     "Manter a praça limpa todos os dias: operação."
+    ],
+    "macete": "Projeto tem fim; operação é rotina.",
+    "atencao": "Prazo definido não significa pequeno."
+   },
+   "dica": "Procure a ideia de início, fim e resultado único.",
+   "dicaBolso": "Projeto: temporário e único.",
+   "fonte": "Autoral (Fuse Aprova). Base: PMBOK Guide (PMI), conceito de projeto, em nível conceitual.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Os cinco grupos de processos do gerenciamento de projetos, em ordem, são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "planejamento, iniciação, execução, monitoramento e controle, e encerramento."
+    },
+    {
+     "letra": "B",
+     "texto": "iniciação, execução, planejamento, avaliação, e encerramento do contrato."
+    },
+    {
+     "letra": "C",
+     "texto": "iniciação, planejamento, execução, monitoramento e controle, e encerramento."
+    },
+    {
+     "letra": "D",
+     "texto": "concepção, licitação, execução, fiscalização e prestação de contas."
+    },
+    {
+     "letra": "E",
+     "texto": "iniciação, planejamento, execução, encerramento, e monitoramento e controle."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Os grupos de processos são iniciação, planejamento, execução, monitoramento e controle, e encerramento. O monitoramento e controle ocorre ao longo do projeto, e o encerramento fecha o ciclo.",
+   "aula": {
+    "titulo": "Ciclo e grupos de processos",
+    "texto": "Os **cinco grupos** são: **iniciação** (autoriza), **planejamento** (define escopo, prazo e custo), **execução** (entrega), **monitoramento e controle** (acompanha e corrige, em paralelo) e **encerramento** (formaliza a conclusão e as lições aprendidas).",
+    "exemplos": [
+     "Termo de abertura na iniciação.",
+     "Relatório de lições aprendidas no encerramento."
+    ],
+    "macete": "IPEMC: Iniciação, Planejamento, Execução, Monitoramento/Controle, Encerramento.",
+    "atencao": "Monitoramento e controle atravessa todo o projeto."
+   },
+   "dica": "O projeto começa autorizado e termina formalizado.",
+   "dicaBolso": "Iniciação, planejamento, execução, controle, encerramento.",
+   "fonte": "Autoral (Fuse Aprova). Base: PMBOK Guide (PMI), grupos de processos, em nível conceitual.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O termo de abertura do projeto tem por função:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "detalhar o cronograma de todas as atividades do projeto, uma a uma, com seus responsáveis."
+    },
+    {
+     "letra": "B",
+     "texto": "registrar as lições aprendidas depois da conclusão do trabalho."
+    },
+    {
+     "letra": "C",
+     "texto": "aprovar o orçamento anual do órgão público em que o projeto será realizado."
+    },
+    {
+     "letra": "D",
+     "texto": "autorizar formalmente o projeto e dar ao gerente autoridade sobre recursos."
+    },
+    {
+     "letra": "E",
+     "texto": "medir a satisfação dos usuários ao final da entrega do produto."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O termo de abertura (project charter) é o documento da iniciação que autoriza o projeto e confere ao gerente autoridade para aplicar recursos organizacionais.",
+   "aula": {
+    "titulo": "Termo de abertura",
+    "texto": "O **termo de abertura** é produzido na **iniciação**. Ele **autoriza formalmente** o projeto, registra **objetivos de alto nível**, **justificativa** e **premissas**, e dá ao **gerente do projeto** a **autoridade** para usar recursos.",
+    "exemplos": [
+     "Decreto ou portaria que cria o projeto e nomeia o gerente.",
+     "Alto nível: sem detalhar o cronograma."
+    ],
+    "macete": "Charter: autoriza e dá autoridade.",
+    "atencao": "Detalhes de cronograma e custo ficam no planejamento."
+   },
+   "dica": "Ele marca o início formal do projeto.",
+   "dicaBolso": "Termo de abertura: autoriza o projeto.",
+   "fonte": "Autoral (Fuse Aprova). Base: PMBOK Guide (PMI), termo de abertura do projeto, em nível conceitual.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Estrutura Analítica do Projeto (EAP) é a decomposição hierárquica:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dos cargos e salários da equipe do projeto em níveis."
+    },
+    {
+     "letra": "B",
+     "texto": "do orçamento da organização em fontes de recursos."
+    },
+    {
+     "letra": "C",
+     "texto": "dos riscos do projeto em ordem alfabética e de gravidade."
+    },
+    {
+     "letra": "D",
+     "texto": "do escopo do projeto em entregas e pacotes de trabalho."
+    },
+    {
+     "letra": "E",
+     "texto": "do cronograma em feriados, férias e prazos de entrega."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A EAP divide o escopo em entregas e pacotes de trabalho cada vez menores, o que facilita estimar custos, prazos e responsáveis.",
+   "aula": {
+    "titulo": "Escopo e EAP",
+    "texto": "O **escopo** é o **trabalho necessário** para entregar o produto. A **EAP** (WBS) **decompõe** o escopo em **entregas** e **pacotes de trabalho**. É base para **cronograma, custos e responsabilidades**. O que não está na EAP **não faz parte** do projeto.",
+    "exemplos": [
+     "Obra de ponte: fundação, estrutura, acabamento.",
+     "Cada pacote recebe estimativa e responsável."
+    ],
+    "macete": "EAP: escopo em pedaços.",
+    "atencao": "Escopo do produto e escopo do projeto não são a mesma coisa."
+   },
+   "dica": "A decomposição trata do trabalho, não do dinheiro.",
+   "dicaBolso": "EAP decompõe o escopo.",
+   "fonte": "Autoral (Fuse Aprova). Base: PMBOK Guide (PMI), escopo e EAP, em nível conceitual.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No gerenciamento de projetos, a chamada restrição tripla relaciona:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "missão, visão e valores."
+    },
+    {
+     "letra": "B",
+     "texto": "escopo, prazo e custo."
+    },
+    {
+     "letra": "C",
+     "texto": "receita, despesa e resultado."
+    },
+    {
+     "letra": "D",
+     "texto": "eficiência, eficácia e efetividade."
+    },
+    {
+     "letra": "E",
+     "texto": "planejar, executar e controlar."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "As três restrições clássicas são escopo, prazo e custo. Alterar uma delas costuma afetar as outras e a qualidade.",
+   "aula": {
+    "titulo": "Restrição tripla",
+    "texto": "O **triângulo** do projeto é formado por **escopo**, **prazo** (cronograma) e **custo**. Mudar um vértice **pressiona os demais** e a **qualidade**. O gerente equilibra as três.",
+    "exemplos": [
+     "Ampliar escopo sem prazo extra aumenta o custo.",
+     "Reduzir prazo exige mais recursos."
+    ],
+    "macete": "Escopo, prazo e custo.",
+    "atencao": "Qualidade e risco costumam ser tratados em conjunto."
+   },
+   "dica": "São três itens que se influenciam mutuamente.",
+   "dicaBolso": "Restrição tripla: escopo, prazo, custo.",
+   "fonte": "Autoral (Fuse Aprova). Base: PMBOK Guide (PMI), restrições do projeto, em nível conceitual.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em um cronograma de projeto, o caminho crítico é a sequência de atividades que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "reúne as atividades de maior custo e de menor risco para a organização."
+    },
+    {
+     "letra": "B",
+     "texto": "inclui apenas as atividades já concluídas na data-base."
+    },
+    {
+     "letra": "C",
+     "texto": "determina a menor duração total possível do projeto e não tem folga."
+    },
+    {
+     "letra": "D",
+     "texto": "tem a maior folga entre todas as sequências do projeto."
+    },
+    {
+     "letra": "E",
+     "texto": "compreende somente as tarefas terceirizadas pelo órgão."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O caminho crítico é a sequência mais longa de atividades dependentes, com folga zero. Qualquer atraso nele atrasa o projeto inteiro.",
+   "aula": {
+    "titulo": "Caminho crítico",
+    "texto": "O **caminho crítico** é a **sequência mais longa** de atividades dependentes entre si. Ele fixa a **duração mínima** do projeto e tem **folga zero**: **atrasou, atrasa tudo**. Atividades fora dele têm **folga**.",
+    "exemplos": [
+     "Fundação atrasada atrasa a obra toda.",
+     "Pintura com folga pode atrasar um pouco sem afetar o prazo."
+    ],
+    "macete": "Caminho crítico: folga zero.",
+    "atencao": "O maior caminho define a menor duração do projeto."
+   },
+   "dica": "Atraso nessa sequência atrasa o projeto como um todo.",
+   "dicaBolso": "Crítico: folga zero e prazo mínimo.",
+   "fonte": "Autoral (Fuse Aprova). Base: PMBOK Guide (PMI), cronograma e caminho crítico, em nível conceitual.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Partes interessadas (stakeholders) de um projeto são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "somente os servidores públicos que compõem a equipe de execução do projeto."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas os fornecedores contratados por meio de licitação pública."
+    },
+    {
+     "letra": "C",
+     "texto": "exclusivamente os cidadãos beneficiados pelo resultado final."
+    },
+    {
+     "letra": "D",
+     "texto": "os órgãos de controle que auditam o projeto, e mais ninguém."
+    },
+    {
+     "letra": "E",
+     "texto": "pessoas ou organizações afetadas pelo projeto ou capazes de afetá-lo."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Partes interessadas incluem quem é afetado pelo projeto ou pode afetá-lo: equipe, gestores, fornecedores, cidadãos e órgãos de controle.",
+   "aula": {
+    "titulo": "Partes interessadas",
+    "texto": "**Partes interessadas** são **indivíduos, grupos ou organizações** que **afetam**, **são afetados** ou **se sentem afetados** pelo projeto. Mapeá-las e **engajá-las** reduz resistências e riscos.",
+    "exemplos": [
+     "Moradores, secretaria, empreiteira e Câmara em uma obra.",
+     "Cada um precisa de comunicação adequada."
+    ],
+    "macete": "Stakeholder: quem afeta ou é afetado.",
+    "atencao": "Inclui interessados externos, não só a equipe."
+   },
+   "dica": "O conceito é amplo, e não restrito à equipe.",
+   "dicaBolso": "Stakeholders: todos os afetados ou que afetam.",
+   "fonte": "Autoral (Fuse Aprova). Base: PMBOK Guide (PMI), partes interessadas, em nível conceitual.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O indicador que mede a relação entre os recursos empregados e os produtos entregues, ou seja, o \"fazer certo\" com menor custo, é o de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "eficiência."
+    },
+    {
+     "letra": "B",
+     "texto": "eficácia."
+    },
+    {
+     "letra": "C",
+     "texto": "efetividade."
+    },
+    {
+     "letra": "D",
+     "texto": "legalidade."
+    },
+    {
+     "letra": "E",
+     "texto": "publicidade."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Eficiência relaciona recursos e resultados: entregar mais com menos. Eficácia mede o alcance das metas, e efetividade, o impacto na realidade.",
+   "aula": {
+    "titulo": "Eficiência, eficácia e efetividade",
+    "texto": "**Eficiência**: **fazer certo**, com bom uso dos recursos (custo por produto). **Eficácia**: **atingir a meta** prevista. **Efetividade**: **mudar a realidade**, o impacto de longo prazo. A **eficiência** é princípio do **art. 37** da CF.",
+    "exemplos": [
+     "Atender mais pacientes com a mesma equipe: eficiência.",
+     "Cumprir a meta de consultas: eficácia."
+    ],
+    "macete": "Eficiência: meios. Eficácia: metas. Efetividade: impacto.",
+    "atencao": "Os termos não são sinônimos em avaliação de políticas."
+   },
+   "dica": "A palavra-chave é recursos empregados.",
+   "dicaBolso": "Eficiência: fazer certo com poucos recursos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Conceitos de avaliação de desempenho (CF, art. 37, caput); Decreto 9.203/2017.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Quando se mede o grau de alcance das metas previstas, o indicador utilizado é o de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "eficácia."
+    },
+    {
+     "letra": "B",
+     "texto": "eficiência."
+    },
+    {
+     "letra": "C",
+     "texto": "efetividade."
+    },
+    {
+     "letra": "D",
+     "texto": "equidade."
+    },
+    {
+     "letra": "E",
+     "texto": "probidade."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Eficácia é o grau em que as metas planejadas foram alcançadas, sem considerar o custo (eficiência) nem o impacto de longo prazo (efetividade).",
+   "aula": {
+    "titulo": "Eficácia",
+    "texto": "**Eficácia** é a **capacidade de alcançar as metas**. Meta de 100 vacinações e 100 realizadas: eficácia de 100%. Isso **não diz** quanto foi gasto (eficiência) nem se a **saúde melhorou** (efetividade).",
+    "exemplos": [
+     "Meta de 500 atendimentos, 450 realizados: 90% de eficácia.",
+     "Objetivo cumprido, ainda que a um custo alto."
+    ],
+    "macete": "Eficácia: meta atingida.",
+    "atencao": "Pode haver eficácia sem eficiência."
+   },
+   "dica": "Compare o previsto com o realizado.",
+   "dicaBolso": "Eficácia: meta alcançada.",
+   "fonte": "Autoral (Fuse Aprova). Base: Conceitos de avaliação de desempenho (Decreto 9.203/2017).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Reduzir de fato a incidência de dengue no município, depois das ações de combate, é exemplo de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "eficiência, que mede só o custo por visita realizada."
+    },
+    {
+     "letra": "B",
+     "texto": "eficácia, que mede apenas o número de visitas previstas."
+    },
+    {
+     "letra": "C",
+     "texto": "efetividade, que mede o impacto sobre a realidade social."
+    },
+    {
+     "letra": "D",
+     "texto": "economicidade, que mede apenas o menor preço pago na contratação."
+    },
+    {
+     "letra": "E",
+     "texto": "legalidade, que mede a conformidade da ação com a norma."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Efetividade avalia o impacto real da ação, isto é, a transformação da situação-problema. Visitas realizadas e o custo por visita são medidas de produto, eficácia e eficiência.",
+   "aula": {
+    "titulo": "Efetividade e cadeia de valor",
+    "texto": "A **cadeia de valor** segue: **insumos**, **processos**, **produtos** (visitas feitas), **resultados** e **impactos**. A **efetividade** mede **resultado e impacto** (a doença caiu?). O **número de famílias atendidas** é indicador de **produto**.",
+    "exemplos": [
+     "Casos de dengue caíram: efetividade.",
+     "Foram 3 mil visitas: produto, e não impacto."
+    ],
+    "macete": "Efetividade: a realidade mudou.",
+    "atencao": "Mais atividade não significa mais impacto."
+   },
+   "dica": "Observe se a situação-problema mudou.",
+   "dicaBolso": "Efetividade: impacto real.",
+   "fonte": "Autoral (Fuse Aprova). Base: Conceitos de avaliação de desempenho (cadeia de valor e indicadores).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Decreto 9.203/2017, governança pública é o conjunto de mecanismos de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "arrecadação, repasse e fiscalização dos tributos de competência federal e estadual."
+    },
+    {
+     "letra": "B",
+     "texto": "licitação, contratação e pagamento dos fornecedores da administração."
+    },
+    {
+     "letra": "C",
+     "texto": "recrutamento, seleção e promoção dos servidores públicos federais."
+    },
+    {
+     "letra": "D",
+     "texto": "liderança, estratégia e controle para avaliar, direcionar e monitorar a gestão."
+    },
+    {
+     "letra": "E",
+     "texto": "contabilidade, auditoria e prestação anual de contas ao Congresso."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 2º, I, define governança pública como o conjunto de mecanismos de liderança, estratégia e controle postos em prática para avaliar, direcionar e monitorar a gestão, com vistas à condução de políticas públicas e à prestação de serviços de interesse da sociedade.",
+   "aula": {
+    "titulo": "Governança pública",
+    "texto": "**Governança pública** (**art. 2º, I**): conjunto de **mecanismos de liderança, estratégia e controle** para **avaliar**, **direcionar** e **monitorar** a gestão, com foco em **políticas públicas** e **serviços de interesse da sociedade**. Gestão é executar; governança é dirigir e controlar.",
+    "exemplos": [
+     "Conselho que define metas e acompanha resultados.",
+     "Estratégia, liderança e controle trabalhando juntos."
+    ],
+    "macete": "Governança: avaliar, direcionar, monitorar.",
+    "atencao": "Governança e gestão não são a mesma coisa."
+   },
+   "dica": "Descarte as opções que descrevem um único procedimento administrativo.",
+   "dicaBolso": "Governança: liderança, estratégia e controle.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto 9.203/2017, art. 2º, I.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Entre os princípios da governança pública do Decreto 9.203/2017 está:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o sigilo administrativo."
+    },
+    {
+     "letra": "B",
+     "texto": "a capacidade de resposta."
+    },
+    {
+     "letra": "C",
+     "texto": "a discricionariedade plena."
+    },
+    {
+     "letra": "D",
+     "texto": "a centralização decisória."
+    },
+    {
+     "letra": "E",
+     "texto": "a autossuficiência orçamentária."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 3º lista capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade, e transparência.",
+   "aula": {
+    "titulo": "Princípios da governança",
+    "texto": "Os princípios do **art. 3º** são: **capacidade de resposta**, **integridade**, **confiabilidade**, **melhoria regulatória**, **prestação de contas e responsabilidade** e **transparência**. As **diretrizes** do art. 4º tratam de resultados, simplificação, monitoramento e **gestão de riscos**.",
+    "exemplos": [
+     "Atender com agilidade às demandas da população.",
+     "Divulgar dados de forma transparente."
+    ],
+    "macete": "Resposta, integridade, confiança, regulação, contas, transparência.",
+    "atencao": "Sigilo e centralização não constam como princípios."
+   },
+   "dica": "Pense nos valores que dão legitimidade à gestão.",
+   "dicaBolso": "Governança: resposta, integridade, transparência.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto 9.203/2017, art. 3º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O Decreto 9.203/2017 dispõe sobre a política de governança da administração pública:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "municipal, de todos os municípios."
+    },
+    {
+     "letra": "B",
+     "texto": "estadual e distrital, de todos os Estados."
+    },
+    {
+     "letra": "C",
+     "texto": "de todos os Poderes da União, inclusive o Judiciário."
+    },
+    {
+     "letra": "D",
+     "texto": "restrita às empresas estatais e sociedades de economia mista."
+    },
+    {
+     "letra": "E",
+     "texto": "federal direta, autárquica e fundacional."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 1º aplica o decreto à administração pública federal direta, autárquica e fundacional. Os municípios podem adotá-lo como referência, mas ele não os obriga diretamente.",
+   "aula": {
+    "titulo": "Abrangência do Decreto 9.203/2017",
+    "texto": "O decreto se destina à **administração federal direta, autárquica e fundacional** (**art. 1º**). Ele é **referência** de boas práticas para Estados e Municípios, que o seguem por **lei própria** ou adesão, e **não por obrigação direta**.",
+    "exemplos": [
+     "Prefeitura adota política de governança inspirada no decreto.",
+     "O Poder Judiciário não é alcançado."
+    ],
+    "macete": "9.203: governança federal; modelo para os demais.",
+    "atencao": "Decreto federal não obriga o município por si só."
+   },
+   "dica": "Observe que é um decreto federal.",
+   "dicaBolso": "9.203: federal; município usa como referência.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto 9.203/2017, art. 1º.",
+   "dificuldade": 3
+  }
+ ]
+}

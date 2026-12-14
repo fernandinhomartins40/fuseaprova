@@ -1,0 +1,1665 @@
+{
+ "assunto": "saude-politicas-publicas",
+ "nome": "Políticas de saúde: atenção básica, promoção, imunização e doenças crônicas",
+ "cargos": [
+  "101",
+  "104",
+  "105",
+  "107",
+  "109",
+  "110",
+  "113",
+  "114",
+  "115",
+  "116",
+  "117",
+  "118",
+  "119",
+  "121",
+  "128"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "De acordo com a Política Nacional de Atenção Básica (PNAB), a Atenção Básica é caracterizada por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "um conjunto de ações restritas ao tratamento de doenças agudas, realizadas apenas em hospitais de pequeno porte."
+    },
+    {
+     "letra": "B",
+     "texto": "um conjunto de ações destinado exclusivamente às pessoas em situação de vulnerabilidade social e de pobreza extrema, cadastradas nos programas sociais."
+    },
+    {
+     "letra": "C",
+     "texto": "um conjunto de ações de saúde individuais, familiares e coletivas, da promoção ao cuidado paliativo e à vigilância em saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "um conjunto de procedimentos de alta complexidade voltados à recuperação de pacientes graves internados."
+    },
+    {
+     "letra": "E",
+     "texto": "um conjunto de ações realizadas somente por médicos especialistas, com encaminhamento obrigatório do hospital."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A PNAB define a Atenção Básica como conjunto amplo de ações individuais, familiares e coletivas, desenvolvidas por equipe multiprofissional e dirigidas a população de território definido. Não se restringe ao tratamento, aos vulneráveis, à alta complexidade nem a especialistas.",
+   "aula": {
+    "titulo": "Conceito de Atenção Básica",
+    "texto": "A **Atenção Básica** abrange **promoção, prevenção, proteção, diagnóstico, tratamento, reabilitação, redução de danos, cuidados paliativos** e **vigilância em saúde**. É realizada por **equipe multiprofissional**, dirigida à **população de um território definido**, e é a **porta de entrada preferencial** da rede.",
+    "exemplos": [
+     "A UBS acompanha o pré-natal, a puericultura e o hipertenso.",
+     "Visita domiciliar do ACS faz parte da AB."
+    ],
+    "macete": "AB: cuidado amplo, em equipe, no território.",
+    "atencao": "No Brasil, a PNAB considera os termos Atenção Básica e Atenção Primária à Saúde equivalentes."
+   },
+   "dica": "Pense na amplitude de ações e na proximidade com a população.",
+   "dicaBolso": "AB: cuidado amplo no território.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção Básica (Portaria de Consolidação GM/MS nº 2/2017, Anexo XXII, Portaria GM/MS nº 2.436/2017), art. 2º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Política Nacional de Atenção Básica, são princípios do Sistema Único de Saúde e da Atenção Básica:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "universalidade, equidade e integralidade."
+    },
+    {
+     "letra": "B",
+     "texto": "gratuidade, centralização e hospitalocentrismo."
+    },
+    {
+     "letra": "C",
+     "texto": "exclusividade, seletividade e especialização."
+    },
+    {
+     "letra": "D",
+     "texto": "privatização, competitividade e lucratividade."
+    },
+    {
+     "letra": "E",
+     "texto": "hierarquia militar, sigilo administrativo e verticalização."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A PNAB reafirma os princípios do SUS de universalidade, equidade e integralidade. As alternativas apresentam termos contrários à lógica do sistema.",
+   "aula": {
+    "titulo": "Princípios da Atenção Básica",
+    "texto": "Os princípios são **universalidade** (acesso de todos), **equidade** (mais a quem mais precisa) e **integralidade** (cuidado completo). As **diretrizes** incluem **regionalização e hierarquização, territorialização, população adscrita, cuidado centrado na pessoa, resolutividade, longitudinalidade, coordenação do cuidado, ordenação da rede** e **participação da comunidade**.",
+    "exemplos": [
+     "Atender mais tempo quem tem maior vulnerabilidade: equidade.",
+     "Acompanhar a família em todas as fases da vida: integralidade."
+    ],
+    "macete": "U-E-I: universalidade, equidade, integralidade.",
+    "atencao": "Princípios são os mesmos do SUS; diretrizes são específicas da AB."
+   },
+   "dica": "Os três princípios aparecem também na Lei 8.080.",
+   "dicaBolso": "Princípios: universal, equânime, integral.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção Básica (Portaria de Consolidação GM/MS nº 2/2017, Anexo XXII, Portaria GM/MS nº 2.436/2017), art. 3º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na Política Nacional de Atenção Básica, a longitudinalidade do cuidado pressupõe:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a realização de procedimentos de maior complexidade sempre no mesmo hospital de referência regional."
+    },
+    {
+     "letra": "B",
+     "texto": "a limitação do atendimento aos casos agudos, sem acompanhamento posterior do usuário pela equipe."
+    },
+    {
+     "letra": "C",
+     "texto": "a divisão do território em áreas de cobertura de tamanhos diferentes, conforme a densidade populacional e a distribuição das equipes."
+    },
+    {
+     "letra": "D",
+     "texto": "a integração dos sistemas de informação entre as três esferas de governo e os serviços privados."
+    },
+    {
+     "letra": "E",
+     "texto": "a continuidade da relação clínica, com vínculo e responsabilização entre profissionais e usuários ao longo do tempo."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A longitudinalidade é a continuidade da relação clínica, com vínculo e responsabilização ao longo do tempo e de forma permanente. Não se confunde com a complexidade do procedimento, com casos agudos nem com a territorialização.",
+   "aula": {
+    "titulo": "Longitudinalidade do cuidado",
+    "texto": "**Longitudinalidade** é o **vínculo contínuo** entre equipe e usuário **ao longo do tempo**, com **responsabilização**. Por isso a equipe acompanha a mesma pessoa e sua família por anos, e não apenas em episódios de doença.",
+    "exemplos": [
+     "A mesma equipe acompanha o diabético por vários anos.",
+     "A criança acompanhada desde o nascimento pela mesma UBS."
+    ],
+    "macete": "Longitudinal: acompanha ao longo do tempo.",
+    "atencao": "Não confundir com coordenação do cuidado (organiza o fluxo na rede)."
+   },
+   "dica": "Pense em \"longo\" no tempo, com a mesma equipe.",
+   "dicaBolso": "Longitudinalidade: vínculo ao longo do tempo.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção Básica (Portaria de Consolidação GM/MS nº 2/2017, Anexo XXII, Portaria GM/MS nº 2.436/2017), diretrizes (longitudinalidade do cuidado).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Política Nacional de Atenção Básica, a coordenação do cuidado consiste em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "restringir o atendimento da população ao interior da unidade básica, sem referência a outros pontos da rede de atenção à saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "acompanhar o usuário, elaborando projetos terapêuticos singulares e organizando seu fluxo entre os pontos da rede."
+    },
+    {
+     "letra": "C",
+     "texto": "transferir ao médico especialista a responsabilidade integral pelo acompanhamento do usuário na rede de atenção."
+    },
+    {
+     "letra": "D",
+     "texto": "manter o usuário em fila de espera, sob responsabilidade da regulação, até que haja vaga hospitalar."
+    },
+    {
+     "letra": "E",
+     "texto": "dividir o território em microáreas de tamanho igual, com um agente comunitário de saúde para cada uma."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A coordenação do cuidado é o papel da AB de acompanhar o usuário e organizar seu fluxo entre os pontos da rede, com projetos terapêuticos singulares. A responsabilidade continua com a equipe de referência, e o usuário não fica restrito à unidade.",
+   "aula": {
+    "titulo": "Coordenação do cuidado",
+    "texto": "A **coordenação do cuidado** elabora e acompanha **projetos terapêuticos singulares** e **organiza o fluxo** do usuário entre os **pontos da rede**. A AB é a **ordenadora da rede** e **coordenadora do cuidado**, com **responsabilização** pelo usuário mesmo quando ele é atendido por outro serviço.",
+    "exemplos": [
+     "A UBS acompanha o paciente internado e prepara o retorno.",
+     "O PTS reúne objetivos e ações para um caso complexo."
+    ],
+    "macete": "AB coordena: acompanha e organiza o caminho do usuário na rede.",
+    "atencao": "O especialista presta cuidado, mas a AB continua responsável."
+   },
+   "dica": "Pense em quem organiza o caminho do usuário.",
+   "dicaBolso": "Coordenar é organizar o fluxo e acompanhar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção Básica (Portaria de Consolidação GM/MS nº 2/2017, Anexo XXII, Portaria GM/MS nº 2.436/2017), diretrizes (coordenação do cuidado).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na Política Nacional de Atenção Básica, o conceito de população adscrita refere-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "à população que utiliza apenas os serviços hospitalares da região e de municípios vizinhos."
+    },
+    {
+     "letra": "B",
+     "texto": "à população exclusivamente atendida por planos privados de saúde, sem uso de serviços públicos."
+    },
+    {
+     "letra": "C",
+     "texto": "à população que se desloca entre municípios para tratamento especializado de alta complexidade."
+    },
+    {
+     "letra": "D",
+     "texto": "à população que está sob responsabilidade das equipes de Atenção Básica, em um território definido."
+    },
+    {
+     "letra": "E",
+     "texto": "à população que não está cadastrada em nenhum serviço de saúde, público ou privado, do território."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A população adscrita é aquela vinculada às equipes de Atenção Básica no território de sua responsabilidade. É base do planejamento, da programação e da territorialização.",
+   "aula": {
+    "titulo": "Território e população adscrita",
+    "texto": "A **territorialização** delimita o território da UBS e a **população adscrita** é aquela **vinculada à equipe**, cadastrada e acompanhada. Esse arranjo permite **planejar ações**, **monitorar indicadores** e **buscar ativamente** quem precisa.",
+    "exemplos": [
+     "A equipe conhece as famílias da microárea e agenda visitas.",
+     "O cadastro permite identificar gestantes sem pré-natal."
+    ],
+    "macete": "Adscrita: gente do território, sob a responsabilidade da equipe.",
+    "atencao": "Território é espaço vivo, e não apenas um mapa."
+   },
+   "dica": "Pense em quem a equipe é responsável por acompanhar.",
+   "dicaBolso": "Adscrita: população do território da equipe.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção Básica (Portaria de Consolidação GM/MS nº 2/2017, Anexo XXII, Portaria GM/MS nº 2.436/2017), diretrizes (territorialização e população adscrita).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com a Política Nacional de Atenção Básica, o horário mínimo de funcionamento das Unidades Básicas de Saúde é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "20 horas semanais, em 3 dias na semana e nos 6 meses de maior demanda sazonal."
+    },
+    {
+     "letra": "B",
+     "texto": "40 horas semanais, em 5 dias na semana e nos 12 meses do ano, com acesso facilitado."
+    },
+    {
+     "letra": "C",
+     "texto": "30 horas semanais, em 4 dias na semana, com fechamento nos períodos de férias coletivas."
+    },
+    {
+     "letra": "D",
+     "texto": "24 horas por dia, em 7 dias na semana e nos 12 meses do ano, em todas as unidades."
+    },
+    {
+     "letra": "E",
+     "texto": "12 horas semanais, em 2 dias na semana, conforme a demanda local e a disponibilidade."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A PNAB estabelece funcionamento mínimo de 40 horas semanais, 5 dias por semana e 12 meses por ano, para que a população tenha acesso facilitado. O funcionamento por 24 horas é característica das unidades de pronto atendimento, não da UBS comum.",
+   "aula": {
+    "titulo": "Funcionamento da UBS",
+    "texto": "A UBS funciona, no mínimo, **40 horas por semana**, **5 dias** por semana e **12 meses** por ano, em horários que **atendam a população**. Os municípios podem adotar horários **estendidos**.",
+    "exemplos": [
+     "UBS com horário noturno atende quem trabalha de dia.",
+     "A unidade não fecha durante todo o mês de férias."
+    ],
+    "macete": "UBS: 40 h, 5 dias, 12 meses.",
+    "atencao": "O funcionamento 24 h é característica de UPA, não da UBS."
+   },
+   "dica": "Pense em uma jornada semanal de trabalho padrão.",
+   "dicaBolso": "UBS: 40 horas, 5 dias, 12 meses.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção Básica (Portaria de Consolidação GM/MS nº 2/2017, Anexo XXII, Portaria GM/MS nº 2.436/2017), art. 3º, infraestrutura e funcionamento.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Conforme a Política Nacional de Atenção Básica, a população adscrita por equipe de Atenção Básica e de Saúde da Família, localizada dentro do seu território, é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "500 a 1.000 pessoas, sem variação conforme o grau de vulnerabilidade das famílias."
+    },
+    {
+     "letra": "B",
+     "texto": "5.000 a 8.000 pessoas, qualquer que seja o território ou a vulnerabilidade da população."
+    },
+    {
+     "letra": "C",
+     "texto": "10.000 a 15.000 pessoas, em áreas urbanas, sem considerar a vulnerabilidade das famílias."
+    },
+    {
+     "letra": "D",
+     "texto": "2.000 a 3.500 pessoas, observando-se o grau de vulnerabilidade das famílias do território."
+    },
+    {
+     "letra": "E",
+     "texto": "1.000 a 1.500 pessoas, apenas em áreas rurais, independentemente do grau de vulnerabilidade."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A PNAB recomenda de 2.000 a 3.500 pessoas por equipe, com número menor quando a vulnerabilidade é maior, para garantir o acesso e a qualidade do cuidado.",
+   "aula": {
+    "titulo": "População por equipe",
+    "texto": "Cada equipe de AB ou de Saúde da Família deve ter **2.000 a 3.500 pessoas** sob sua responsabilidade, considerando o **grau de vulnerabilidade**. Territórios mais vulneráveis pedem **menor número** de pessoas por equipe.",
+    "exemplos": [
+     "Bairro com alta vulnerabilidade pode ter equipe com cerca de 2.000 pessoas.",
+     "Território de baixa vulnerabilidade pode chegar perto de 3.500."
+    ],
+    "macete": "Equipe: de 2.000 a 3.500 pessoas.",
+    "atencao": "Quanto maior a vulnerabilidade, menor a população por equipe."
+   },
+   "dica": "Considere os limites mínimo e máximo recomendados.",
+   "dicaBolso": "Equipe de AB: 2.000 a 3.500 pessoas.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção Básica (Portaria de Consolidação GM/MS nº 2/2017, Anexo XXII, Portaria GM/MS nº 2.436/2017), art. 3º, parâmetros populacionais.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Política Nacional de Atenção Básica, a Estratégia Saúde da Família é considerada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a estratégia prioritária de expansão e consolidação da Atenção Básica."
+    },
+    {
+     "letra": "B",
+     "texto": "uma estratégia opcional, restrita às áreas rurais do país."
+    },
+    {
+     "letra": "C",
+     "texto": "um programa temporário, de duração limitada a dois anos."
+    },
+    {
+     "letra": "D",
+     "texto": "uma estratégia exclusiva para o atendimento de urgências."
+    },
+    {
+     "letra": "E",
+     "texto": "um modelo de saúde suplementar, voltado aos trabalhadores formais."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A PNAB reconhece a Estratégia Saúde da Família como prioritária para expandir e consolidar a Atenção Básica, por favorecer a reorientação do processo de trabalho com maior potencial de aprofundar os princípios e as diretrizes do SUS.",
+   "aula": {
+    "titulo": "Estratégia Saúde da Família",
+    "texto": "A **ESF** é a **estratégia prioritária** de expansão e consolidação da AB. Trabalha com **equipe multiprofissional**, **território definido**, **população adscrita**, **vínculo** e **cuidado centrado na família e na comunidade**.",
+    "exemplos": [
+     "Equipe visita famílias da microárea.",
+     "Equipe organiza grupos de hipertensos e gestantes."
+    ],
+    "macete": "ESF é a estratégia prioritária da AB.",
+    "atencao": "Existem outras modalidades de equipe de AB, mas a ESF é a prioritária."
+   },
+   "dica": "A palavra-chave é \"prioritária\".",
+   "dicaBolso": "ESF: estratégia prioritária da AB.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção Básica (Portaria de Consolidação GM/MS nº 2/2017, Anexo XXII, Portaria GM/MS nº 2.436/2017), art. 3º, Estratégia Saúde da Família.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com a Política Nacional de Atenção Básica, em áreas de grande dispersão territorial, de risco e de vulnerabilidade social, recomenda-se a cobertura de 100% da população por agentes comunitários de saúde, com o máximo de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "400 pessoas por agente comunitário de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "1.000 pessoas por agente comunitário de saúde."
+    },
+    {
+     "letra": "C",
+     "texto": "1.500 pessoas por agente comunitário de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "2.000 pessoas por agente comunitário de saúde."
+    },
+    {
+     "letra": "E",
+     "texto": "750 pessoas por agente comunitário de saúde."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Na PNAB (2017), para áreas de grande dispersão territorial, risco e vulnerabilidade social, recomenda-se a cobertura de 100% da população, com o máximo de 750 pessoas por agente. O número de ACS por equipe é definido por critérios demográficos, epidemiológicos e socioeconômicos. Os demais números não correspondem à regra.",
+   "aula": {
+    "titulo": "Agentes comunitários de saúde",
+    "texto": "O **ACS** faz a ligação entre a comunidade e a equipe: **cadastra** famílias, realiza **visitas domiciliares**, **orienta** sobre saúde e **identifica riscos**. Em áreas de grande dispersão, risco e vulnerabilidade, a PNAB recomenda **cobertura de 100%** da população, com **até 750 pessoas por ACS**. O número de ACS por equipe depende de critérios demográficos, epidemiológicos e socioeconômicos.",
+    "exemplos": [
+     "O ACS lembra a família da vacina atrasada da criança.",
+     "O ACS identifica gestante sem pré-natal e avisa a equipe."
+    ],
+    "macete": "ACS: no máximo 750 pessoas por agente.",
+    "atencao": "O limite de 750 vale como recomendação para as áreas de maior risco e vulnerabilidade."
+   },
+   "dica": "Pense em uma carga de acompanhamento que permita visitar todos.",
+   "dicaBolso": "ACS: até 750 pessoas.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção Básica (Portaria de Consolidação GM/MS nº 2/2017, Anexo XXII, Portaria GM/MS nº 2.436/2017), art. 3º, agentes comunitários de saúde.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "As equipes multiprofissionais na Atenção Primária à Saúde (eMulti), instituídas pela Portaria GM/MS nº 635/2023, caracterizam-se por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "substituírem as equipes de Saúde da Família nos territórios com menor população, menor demanda e menor risco."
+    },
+    {
+     "letra": "B",
+     "texto": "funcionarem como porta de entrada exclusiva do usuário no sistema, sem vínculo com o território."
+    },
+    {
+     "letra": "C",
+     "texto": "atuarem de forma complementar e integrada às equipes de Atenção Primária, com cuidado compartilhado."
+    },
+    {
+     "letra": "D",
+     "texto": "realizarem apenas atividades administrativas e de gestão, sem contato direto com os usuários."
+    },
+    {
+     "letra": "E",
+     "texto": "prestarem atendimento exclusivamente hospitalar, de alta complexidade, nos serviços de referência."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "As eMulti reúnem profissionais de áreas variadas para atuar de modo complementar e integrado às equipes de APS, compartilhando casos e práticas. Elas não substituem a equipe de saúde da família, não são porta de entrada exclusiva e atuam no território.",
+   "aula": {
+    "titulo": "Equipes multiprofissionais na APS (eMulti)",
+    "texto": "As **eMulti** (antes, NASF-AB) trazem **profissionais de várias áreas** (psicólogo, nutricionista, fisioterapeuta, assistente social, entre outros) para **apoiar** as equipes de APS por meio de **cuidado compartilhado**, **educação permanente** e **ações no território**.",
+    "exemplos": [
+     "Nutricionista da eMulti discute caso com a equipe de saúde da família.",
+     "Psicólogo e equipe fazem grupo de saúde mental na UBS."
+    ],
+    "macete": "eMulti: complemento que apoia, não substitui.",
+    "atencao": "O nome mudou de NASF-AB para eMulti, mas a lógica é de apoio e corresponsabilização."
+   },
+   "dica": "Pense em apoio matricial à equipe de referência.",
+   "dicaBolso": "eMulti: apoia e compartilha o cuidado.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria GM/MS nº 635/2023 (equipes multiprofissionais na Atenção Primária à Saúde).",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O Programa Saúde na Escola (PSE), instituído pelo Decreto nº 6.286/2007, tem por finalidade:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "substituir as atividades pedagógicas das escolas públicas por atividades de saúde, em horário integral."
+    },
+    {
+     "letra": "B",
+     "texto": "oferecer assistência hospitalar aos estudantes e aos servidores das escolas, nas unidades escolares."
+    },
+    {
+     "letra": "C",
+     "texto": "contribuir para a formação integral dos estudantes da rede pública por ações de prevenção, promoção e atenção à saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "transferir aos professores e diretores a responsabilidade pelo diagnóstico e pelo tratamento das doenças dos alunos em sala de aula."
+    },
+    {
+     "letra": "E",
+     "texto": "restringir as ações de saúde às escolas particulares de grandes cidades e às regiões metropolitanas."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 1º do decreto define o PSE como programa que articula escola e rede básica de saúde para promover prevenção, promoção e atenção à saúde dos estudantes da educação básica pública. A atuação é intersetorial, sem retirar a função da escola.",
+   "aula": {
+    "titulo": "Programa Saúde na Escola",
+    "texto": "O **PSE** é uma ação **intersetorial** entre **Saúde e Educação**. Reúne **avaliação das condições de saúde**, **promoção da saúde e prevenção de doenças**, **educação permanente** e **monitoramento**. As equipes de saúde da família atuam nas escolas do território.",
+    "exemplos": [
+     "Avaliação da acuidade visual dos alunos.",
+     "Ações de saúde bucal e de vacinação na escola."
+    ],
+    "macete": "PSE: saúde e educação juntas na escola.",
+    "atencao": "É intersetorial: a saúde não substitui a escola."
+   },
+   "dica": "Pense em dois setores trabalhando juntos.",
+   "dicaBolso": "PSE: Saúde e Educação na escola.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto nº 6.286/2007 (Programa Saúde na Escola), art. 1º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na Política Nacional de Humanização (HumanizaSUS), o acolhimento é entendido como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma postura de escuta qualificada, que reconhece o usuário como sujeito e responsabiliza a equipe pela resposta."
+    },
+    {
+     "letra": "B",
+     "texto": "um setor de triagem, com profissional fixo, destinado a selecionar quem será ou não atendido."
+    },
+    {
+     "letra": "C",
+     "texto": "um horário fixo para recepção, com restrição ao número de usuários atendidos em cada turno de trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "uma etapa administrativa de cadastro na recepção, sem relação com o cuidado e com a escuta."
+    },
+    {
+     "letra": "E",
+     "texto": "uma consulta médica com duração padronizada para todos os casos, em horário previamente agendado."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A PNH trata o acolhimento como diretriz e postura, que envolve escuta qualificada, responsabilização e resposta às necessidades do usuário. Não se reduz a triagem, horário, local ou formulário.",
+   "aula": {
+    "titulo": "Acolhimento na PNH",
+    "texto": "**Acolhimento** é **escuta qualificada**, **reconhecimento do usuário como sujeito** e **responsabilização** pela resolução do problema, em **todas as etapas** do cuidado. Não é um setor nem uma triagem que exclui.",
+    "exemplos": [
+     "O profissional escuta o relato sem pressa e orienta o caminho.",
+     "A recepção não nega atendimento por falta de documento."
+    ],
+    "macete": "Acolher é escutar, responsabilizar e resolver.",
+    "atencao": "Acolhimento não é triagem que seleciona quem entra."
+   },
+   "dica": "Pense no modo como a equipe recebe e responde às necessidades de quem chega.",
+   "dicaBolso": "Acolhimento: escuta e responsabilização.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Humanização (HumanizaSUS), Ministério da Saúde, 2003.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Carta de Ottawa (1986), a promoção da saúde é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o conjunto de ações de diagnóstico e tratamento de doenças já instaladas, realizadas nos serviços de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "a atividade exclusiva dos profissionais da saúde, realizada no ambiente hospitalar e nos ambulatórios."
+    },
+    {
+     "letra": "C",
+     "texto": "a distribuição de medicamentos e de imunobiológicos à população de risco, pelos serviços públicos, filantrópicos e conveniados."
+    },
+    {
+     "letra": "D",
+     "texto": "a regulação do exercício das profissões da área da saúde, com fiscalização pelos conselhos."
+    },
+    {
+     "letra": "E",
+     "texto": "o processo de capacitar a comunidade para melhorar sua qualidade de vida e saúde, com mais participação nesse controle."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A Carta de Ottawa define a promoção da saúde como processo que capacita a comunidade a melhorar a qualidade de vida e a saúde, com maior participação no controle desse processo. Foca em determinantes e autonomia, e não só em tratar doença.",
+   "aula": {
+    "titulo": "Conceito de promoção da saúde",
+    "texto": "Promoção da saúde **capacita pessoas e comunidades** a **melhorar a qualidade de vida e a saúde**, ampliando a **participação e a autonomia**. Atua nos **determinantes sociais**, por meio de **políticas públicas saudáveis**, **ambientes favoráveis** e **educação em saúde**.",
+    "exemplos": [
+     "Praça com espaço para atividade física.",
+     "Grupo de educação alimentar na UBS."
+    ],
+    "macete": "Promover é empoderar para viver melhor.",
+    "atencao": "Promoção (antes do adoecimento) difere de recuperação (tratar a doença)."
+   },
+   "dica": "Procure a definição que coloca a população como protagonista.",
+   "dicaBolso": "Promoção da saúde: comunidade com autonomia.",
+   "fonte": "Autoral (Fuse Aprova). Base: Carta de Ottawa (1ª Conferência Internacional sobre Promoção da Saúde, 1986) e Política Nacional de Promoção da Saúde (Portaria de Consolidação GM/MS nº 2/2017, Anexo I; Portaria GM/MS nº 2.446/2014), conceitos.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Política Nacional de Promoção da Saúde (PNPS), seu objetivo geral é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "organizar a rede hospitalar de alta complexidade em todo o território nacional, por regiões de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "promover a equidade e a melhoria das condições e modos de viver, reduzindo vulnerabilidades e riscos à saúde."
+    },
+    {
+     "letra": "C",
+     "texto": "regular os preços dos medicamentos comercializados nas farmácias privadas e nas redes de drogarias de todo o país."
+    },
+    {
+     "letra": "D",
+     "texto": "definir o calendário de vacinação das crianças menores de um ano e das gestantes em todo o país."
+    },
+    {
+     "letra": "E",
+     "texto": "substituir as ações de vigilância sanitária nos municípios de pequeno porte e de baixa renda."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O objetivo geral da PNPS é promover a equidade e melhorar as condições e os modos de viver, ampliando a potencialidade da saúde individual e coletiva e reduzindo vulnerabilidades e riscos. As demais alternativas tratam de outras políticas.",
+   "aula": {
+    "titulo": "Objetivo da PNPS",
+    "texto": "A **PNPS** busca **equidade** e melhores **condições e modos de viver**, atuando sobre **determinantes sociais, econômicos, políticos, culturais e ambientais**. Reconhece a **intersetorialidade** e a **participação social** como estratégias centrais.",
+    "exemplos": [
+     "Políticas de mobilidade segura reduzem acidentes.",
+     "Alimentação saudável nas escolas melhora a saúde das crianças."
+    ],
+    "macete": "PNPS: equidade e melhores condições de vida.",
+    "atencao": "O foco são os determinantes, não apenas a doença."
+   },
+   "dica": "Pense no foco da política: as condições de vida e os determinantes da saúde.",
+   "dicaBolso": "PNPS: equidade e modos de viver.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Promoção da Saúde (Portaria de Consolidação GM/MS nº 2/2017, Anexo I; Portaria GM/MS nº 2.446/2014), objetivo geral.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Entre os temas prioritários da Política Nacional de Promoção da Saúde (PNPS) estão:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "transplantes de órgãos; cirurgias eletivas de alta complexidade; hemodiálise; reabilitação hospitalar e oncologia."
+    },
+    {
+     "letra": "B",
+     "texto": "regulação de planos privados; ressarcimento ao SUS; auditoria de contas hospitalares e de convênios."
+    },
+    {
+     "letra": "C",
+     "texto": "formação de especialistas médicos; residência hospitalar; telemedicina de alto custo; centros cirúrgicos."
+    },
+    {
+     "letra": "D",
+     "texto": "alimentação adequada e saudável; práticas corporais e atividades físicas; enfrentamento do tabaco e do álcool."
+    },
+    {
+     "letra": "E",
+     "texto": "produção de insumos farmacêuticos; patentes; comércio exterior de medicamentos; vigilância de fronteiras."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A PNPS elege como temas prioritários, entre outros, a alimentação adequada e saudável, as práticas corporais e atividades físicas, o enfrentamento do tabaco e do uso abusivo de álcool e outras drogas, a mobilidade segura, a cultura de paz e o desenvolvimento sustentável. As outras alternativas pertencem à assistência de alta complexidade ou à regulação.",
+   "aula": {
+    "titulo": "Temas prioritários da PNPS",
+    "texto": "Os **temas prioritários** incluem: **formação e educação permanente**, **alimentação adequada e saudável**, **práticas corporais e atividades físicas**, **enfrentamento do tabaco**, **enfrentamento do uso abusivo de álcool e outras drogas**, **mobilidade segura**, **cultura da paz e direitos humanos** e **desenvolvimento sustentável**.",
+    "exemplos": [
+     "Academia da saúde: práticas corporais.",
+     "Programa de cessação do tabagismo na UBS."
+    ],
+    "macete": "Promoção: comer bem, mover-se, evitar tabaco e álcool.",
+    "atencao": "Os temas ligam-se a fatores de risco das doenças crônicas."
+   },
+   "dica": "Pense em hábitos e ambientes saudáveis.",
+   "dicaBolso": "PNPS: alimentação, atividade física, tabaco e álcool.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Promoção da Saúde (Portaria de Consolidação GM/MS nº 2/2017, Anexo I; Portaria GM/MS nº 2.446/2014), temas prioritários.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Na Política Nacional de Promoção da Saúde, a intersetorialidade corresponde:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "à atuação isolada do setor saúde sobre os problemas da população, sem articulação com outros setores do governo e da sociedade."
+    },
+    {
+     "letra": "B",
+     "texto": "ao processo de construção compartilhada de ações entre setores como saúde, educação, transporte e meio ambiente."
+    },
+    {
+     "letra": "C",
+     "texto": "à divisão das ações de saúde em níveis de complexidade crescente, da atenção básica à alta complexidade."
+    },
+    {
+     "letra": "D",
+     "texto": "à substituição da participação social por decisões técnicas tomadas pelos gestores e pelas equipes."
+    },
+    {
+     "letra": "E",
+     "texto": "à ampliação da oferta de leitos hospitalares em áreas de maior população e de maior demanda."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A intersetorialidade articula saberes e ações de setores distintos para tratar os determinantes da saúde. Não se confunde com a atuação isolada do setor saúde nem com a hierarquização dos serviços.",
+   "aula": {
+    "titulo": "Intersetorialidade",
+    "texto": "**Intersetorialidade** é a atuação **conjunta de vários setores** (educação, transporte, saneamento, assistência social, meio ambiente) sobre problemas que **a saúde sozinha não resolve**. A **intrassetorialidade** é a articulação **dentro do setor saúde**.",
+    "exemplos": [
+     "Saúde e escola atuam em programa de vacinação e alimentação.",
+     "Prefeitura planeja calçadas seguras para reduzir quedas."
+    ],
+    "macete": "Inter: entre setores diferentes; intra: dentro da saúde.",
+    "atencao": "Não confundir intersetorial com intrassetorial."
+   },
+   "dica": "Pense em parcerias com outras áreas do governo.",
+   "dicaBolso": "Intersetorial: saúde + outros setores.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Promoção da Saúde (Portaria de Consolidação GM/MS nº 2/2017, Anexo I; Portaria GM/MS nº 2.446/2014), princípios e valores.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Vacinar uma criança para evitar o sarampo, ou orientar a população a lavar as mãos para prevenir diarreias, são exemplos de prevenção:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "secundária, que busca o diagnóstico precoce da doença já instalada."
+    },
+    {
+     "letra": "B",
+     "texto": "terciária, que procura reabilitar quem já tem sequelas da doença."
+    },
+    {
+     "letra": "C",
+     "texto": "quaternária, que protege contra intervenções médicas excessivas."
+    },
+    {
+     "letra": "D",
+     "texto": "primária, que atua antes da ocorrência da doença, evitando seu aparecimento."
+    },
+    {
+     "letra": "E",
+     "texto": "paliativa, que alivia os sintomas na fase final da doença."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A prevenção primária atua antes de a doença surgir, por meio de vacinas, saneamento e hábitos saudáveis. A secundária busca o diagnóstico precoce, e a terciária limita danos e reabilita.",
+   "aula": {
+    "titulo": "Níveis de prevenção",
+    "texto": "**Primária**: evita a doença (vacina, saneamento, hábitos). **Secundária**: **detecta cedo** (rastreamento). **Terciária**: **reabilita** e evita complicações. **Quaternária**: evita **excesso de intervenções**.",
+    "exemplos": [
+     "Vacina contra HPV: primária.",
+     "Mamografia ou Papanicolau: secundária."
+    ],
+    "macete": "Primária evita; secundária descobre cedo; terciária reabilita.",
+    "atencao": "O momento da doença define o nível da prevenção."
+   },
+   "dica": "A doença já apareceu?",
+   "dicaBolso": "Vacina e higiene: prevenção primária.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Promoção da Saúde (Portaria de Consolidação GM/MS nº 2/2017, Anexo I; Portaria GM/MS nº 2.446/2014), conceitos; Leavell e Clark (níveis de prevenção).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 6.259/1975, o Programa Nacional de Imunizações (PNI) é elaborado por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "órgão do Ministério da Saúde, que define as vacinações, inclusive as de caráter obrigatório."
+    },
+    {
+     "letra": "B",
+     "texto": "cada município de forma independente, que define as vacinas de acordo com a demanda local."
+    },
+    {
+     "letra": "C",
+     "texto": "entidades privadas de saúde, que definem as vacinas de acordo com o custo e a demanda."
+    },
+    {
+     "letra": "D",
+     "texto": "conselhos regionais de medicina, que definem as vacinas indicadas a cada especialidade."
+    },
+    {
+     "letra": "E",
+     "texto": "agências internacionais, que definem o calendário de todos os países de forma obrigatória."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 3º da Lei 6.259/1975 atribui ao Ministério da Saúde a elaboração do PNI, que define as vacinações, inclusive as obrigatórias, aplicadas de forma sistemática e gratuita. Estados e municípios executam, e não criam o calendário nacional.",
+   "aula": {
+    "titulo": "Base legal do PNI",
+    "texto": "O **PNI** foi criado em **1973** e normatizado pela **Lei nº 6.259/1975**. O **Ministério da Saúde** elabora o programa, e as **vacinas obrigatórias** são aplicadas **de forma sistemática e gratuita**, em todo o território nacional.",
+    "exemplos": [
+     "A vacina está disponível em qualquer UBS.",
+     "O calendário de vacinação é nacional."
+    ],
+    "macete": "PNI: Ministério da Saúde define; SUS aplica de graça.",
+    "atencao": "Estados e municípios podem complementar, mas o calendário base é nacional."
+   },
+   "dica": "Pense em quem define o calendário para todo o país.",
+   "dicaBolso": "PNI: nacional, gratuito e sistemático.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 6.259/1975, art. 3º; Programa Nacional de Imunizações e Calendário Nacional de Vacinação do Ministério da Saúde.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "As vacinas do Programa Nacional de Imunizações devem ser conservadas, em geral, na rede de frio, em temperatura de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "-20 °C a -10 °C, em freezer comum."
+    },
+    {
+     "letra": "B",
+     "texto": "+15 °C a +25 °C, em armário fechado."
+    },
+    {
+     "letra": "C",
+     "texto": "+10 °C a +18 °C, em local ventilado."
+    },
+    {
+     "letra": "D",
+     "texto": "0 °C a +1 °C, junto às paredes da câmara."
+    },
+    {
+     "letra": "E",
+     "texto": "+2 °C a +8 °C, sem congelamento."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Em geral, os imunobiológicos do PNI são mantidos entre +2 °C e +8 °C, com o ideal próximo de +5 °C. O congelamento inativa a maioria das vacinas, e a temperatura ambiente acelera a perda de potência.",
+   "aula": {
+    "titulo": "Rede de frio",
+    "texto": "A **rede de frio** é o conjunto de estruturas que **conserva os imunobiológicos** de **+2 °C a +8 °C**. Os **termômetros** devem ser lidos e registrados **diariamente**. Em caso de **alteração** de temperatura, o produto deve ser separado e **comunicado** à instância superior.",
+    "exemplos": [
+     "Geladeira exclusiva para vacinas, sem alimentos.",
+     "Caixa térmica com gelo reciclável para o transporte."
+    ],
+    "macete": "Vacina: entre 2 e 8 graus, sem congelar.",
+    "atencao": "A maioria das vacinas perde efeito quando congelada."
+   },
+   "dica": "Pense em uma faixa de geladeira, mas sem congelamento.",
+   "dicaBolso": "Vacinas: +2 °C a +8 °C.",
+   "fonte": "Autoral (Fuse Aprova). Base: Manual de Rede de Frio do Programa Nacional de Imunizações, Ministério da Saúde.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A vacina BCG, disponível no Calendário Nacional de Vacinação, deve ser aplicada em recém-nascidos, preferencialmente ainda na maternidade, e previne:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as formas graves de coqueluche e de difteria em lactentes."
+    },
+    {
+     "letra": "B",
+     "texto": "a poliomielite e a hepatite A em lactentes e crianças pequenas."
+    },
+    {
+     "letra": "C",
+     "texto": "as formas graves de tuberculose, como a meníngea e a miliar."
+    },
+    {
+     "letra": "D",
+     "texto": "o sarampo, a caxumba e a rubéola em crianças pequenas."
+    },
+    {
+     "letra": "E",
+     "texto": "a gripe e as infecções por rotavírus em recém-nascidos."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A BCG protege contra as formas graves de tuberculose, em especial a meníngea e a miliar, nas crianças. As demais doenças são prevenidas por outras vacinas do calendário.",
+   "aula": {
+    "titulo": "Vacina BCG",
+    "texto": "A **BCG** é aplicada **ao nascer**, por via **intradérmica**, e protege contra as **formas graves de tuberculose**. A **cicatriz** que se forma após algumas semanas indica a **evolução esperada**.",
+    "exemplos": [
+     "O recém-nascido recebe a BCG antes da alta da maternidade.",
+     "A BCG não previne todas as formas de tuberculose pulmonar do adulto."
+    ],
+    "macete": "BCG: nasceu, tomou; protege contra TB grave.",
+    "atencao": "A BCG é uma das vacinas aplicadas ainda na maternidade."
+   },
+   "dica": "Pense na doença que afeta os pulmões e as meninges.",
+   "dicaBolso": "BCG: tuberculose grave.",
+   "fonte": "Autoral (Fuse Aprova). Base: Programa Nacional de Imunizações e Calendário Nacional de Vacinação do Ministério da Saúde, vacina BCG.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A primeira dose da vacina contra a hepatite B, no Calendário Nacional de Vacinação da criança, deve ser administrada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "somente aos seis meses de idade, junto com a vacina contra a febre amarela."
+    },
+    {
+     "letra": "B",
+     "texto": "aos doze meses, junto com a primeira dose da vacina tríplice viral."
+    },
+    {
+     "letra": "C",
+     "texto": "ao nascer, ainda na maternidade, para reduzir a transmissão da mãe para o bebê."
+    },
+    {
+     "letra": "D",
+     "texto": "aos quatro anos, antes do ingresso na escola, na campanha anual."
+    },
+    {
+     "letra": "E",
+     "texto": "aos dez anos, durante a campanha de vacinação realizada nas escolas."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A vacina contra a hepatite B é administrada ao nascer, ainda na maternidade e preferencialmente nas primeiras 24 horas de vida, para reduzir a transmissão da mãe para o bebê. O esquema segue depois com a pentavalente.",
+   "aula": {
+    "titulo": "Hepatite B ao nascer",
+    "texto": "A **primeira dose** da vacina **hepatite B** é dada **ao nascer**, de preferência nas **primeiras 24 horas**, o que **reduz a transmissão vertical** (da mãe para o bebê). O esquema continua com a **pentavalente**.",
+    "exemplos": [
+     "Recém-nascido vacinado na maternidade.",
+     "Filho de mãe com hepatite B recebe também imunoglobulina."
+    ],
+    "macete": "Hep B: logo ao nascer.",
+    "atencao": "A janela das primeiras 24 horas é preferencial, e não exclusiva."
+   },
+   "dica": "Pense no momento em que a transmissão da mãe para o bebê pode ser evitada.",
+   "dicaBolso": "Hepatite B: ao nascer, na maternidade.",
+   "fonte": "Autoral (Fuse Aprova). Base: Programa Nacional de Imunizações e Calendário Nacional de Vacinação do Ministério da Saúde, vacina hepatite B.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A vacina tríplice viral protege contra:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sarampo, caxumba e rubéola."
+    },
+    {
+     "letra": "B",
+     "texto": "sarampo, varíola e poliomielite."
+    },
+    {
+     "letra": "C",
+     "texto": "difteria, tétano e coqueluche."
+    },
+    {
+     "letra": "D",
+     "texto": "hepatite A, hepatite B e febre amarela."
+    },
+    {
+     "letra": "E",
+     "texto": "tuberculose, meningite e pneumonia."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A tríplice viral combina as vacinas contra sarampo, caxumba e rubéola. As demais combinações não correspondem a ela: difteria, tétano e coqueluche, por exemplo, fazem parte de outras vacinas.",
+   "aula": {
+    "titulo": "Tríplice viral",
+    "texto": "**Tríplice viral** = **sarampo + caxumba + rubéola**. É uma vacina de **vírus vivos atenuados** e, no calendário infantil, é aplicada a partir dos **12 meses**, com reforço conforme o calendário vigente.",
+    "exemplos": [
+     "Surto de sarampo: bloqueio vacinal com tríplice viral.",
+     "Mulher em idade fértil precisa estar vacinada contra a rubéola antes da gestação."
+    ],
+    "macete": "Tríplice: três vírus, S-C-R.",
+    "atencao": "Por ser de vírus vivo, em regra não é aplicada em gestantes."
+   },
+   "dica": "Pense nas três doenças exantemáticas do nome.",
+   "dicaBolso": "Tríplice viral: sarampo, caxumba, rubéola.",
+   "fonte": "Autoral (Fuse Aprova). Base: Programa Nacional de Imunizações e Calendário Nacional de Vacinação do Ministério da Saúde, vacina tríplice viral.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A vacina pentavalente, oferecida às crianças no Calendário Nacional de Vacinação, protege contra:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sarampo, caxumba, rubéola, varicela e poliomielite, em esquema de quatro doses."
+    },
+    {
+     "letra": "B",
+     "texto": "tuberculose, rotavírus, hepatite A, influenza e febre amarela, em dose única ao nascer."
+    },
+    {
+     "letra": "C",
+     "texto": "difteria, tétano, coqueluche, poliomielite e sarampo, em esquema de reforço aos quatro anos."
+    },
+    {
+     "letra": "D",
+     "texto": "hepatite A, hepatite B, tuberculose, meningite C e HPV, aplicadas na adolescência."
+    },
+    {
+     "letra": "E",
+     "texto": "difteria, tétano, coqueluche, hepatite B e doenças por Haemophilus influenzae tipo b."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A pentavalente protege contra cinco doenças: difteria, tétano, coqueluche, hepatite B e meningite e outras infecções por Haemophilus influenzae tipo b. As combinações das demais alternativas misturam vacinas distintas.",
+   "aula": {
+    "titulo": "Vacina pentavalente",
+    "texto": "**Penta** = **DTP** (difteria, tétano e coqueluche) + **hepatite B** + **Hib**. É aplicada em **doses** ao longo do **primeiro ano**, conforme o calendário.",
+    "exemplos": [
+     "O bebê recebe a penta aos 2, 4 e 6 meses.",
+     "A penta ajuda a evitar meningite por Hib."
+    ],
+    "macete": "Penta: DTP + HB + Hib = cinco.",
+    "atencao": "A poliomielite tem vacina própria, a VIP/VOP."
+   },
+   "dica": "Conte os cinco componentes do nome.",
+   "dicaBolso": "Pentavalente: DTP, hepatite B e Hib.",
+   "fonte": "Autoral (Fuse Aprova). Base: Programa Nacional de Imunizações e Calendário Nacional de Vacinação do Ministério da Saúde, vacina pentavalente.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A imunidade coletiva, também chamada de imunidade de rebanho, é o fenômeno em que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "todas as pessoas, vacinadas ou não, tornam-se imunes pelo simples contato com pessoas doentes."
+    },
+    {
+     "letra": "B",
+     "texto": "uma alta proporção de pessoas imunes reduz a circulação do agente e protege indiretamente os não vacinados."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas as pessoas vacinadas ficam protegidas, sem qualquer influência sobre as demais da comunidade."
+    },
+    {
+     "letra": "D",
+     "texto": "as pessoas vacinadas ficam protegidas por toda a vida, sem necessidade de doses de reforço."
+    },
+    {
+     "letra": "E",
+     "texto": "as vacinas passam a ser desnecessárias depois que uma epidemia atinge a maior parte da comunidade."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Com alta cobertura vacinal, o agente encontra menos suscetíveis e a transmissão diminui, o que também protege indiretamente os não vacinados. Por isso, as metas de cobertura são importantes para o controle das doenças.",
+   "aula": {
+    "titulo": "Imunidade coletiva",
+    "texto": "Quando a **cobertura vacinal é alta**, a **transmissão cai** e os **suscetíveis** (bebês, imunodeprimidos) ficam **protegidos indiretamente**. A queda da cobertura reabre espaço para **surtos**.",
+    "exemplos": [
+     "Criança alérgica à vacina fica protegida quando a comunidade está imunizada.",
+     "Queda de cobertura favorece a volta do sarampo."
+    ],
+    "macete": "Muitos imunes protegem também quem não pode se vacinar.",
+    "atencao": "A imunidade coletiva não substitui a vacinação individual."
+   },
+   "dica": "Pense no efeito da vacinação sobre toda a comunidade, e não só sobre quem toma a dose.",
+   "dicaBolso": "Rebanho imune protege até os suscetíveis.",
+   "fonte": "Autoral (Fuse Aprova). Base: Programa Nacional de Imunizações e Calendário Nacional de Vacinação do Ministério da Saúde, conceitos de imunização.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Sobre as falsas contraindicações à vacinação, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "qualquer doença, ainda que leve, impede a vacinação até a cura completa e a alta médica."
+    },
+    {
+     "letra": "B",
+     "texto": "o uso de antibiótico exige o adiamento da vacina por pelo menos trinta dias após a última dose do medicamento."
+    },
+    {
+     "letra": "C",
+     "texto": "o aleitamento materno contraindica a maioria das vacinas do calendário nos lactentes."
+    },
+    {
+     "letra": "D",
+     "texto": "quadros leves, como resfriado sem febre alta ou uso de antibiótico, em geral não impedem a vacinação."
+    },
+    {
+     "letra": "E",
+     "texto": "a prematuridade impede a vacinação até que o bebê complete um ano de idade corrigida."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Doenças leves, uso de antibióticos, aleitamento e prematuridade não costumam impedir a vacinação. A contraindicação verdadeira exige avaliação específica, como reação alérgica grave a dose anterior.",
+   "aula": {
+    "titulo": "Falsas contraindicações",
+    "texto": "**Não** são contraindicações: **resfriado leve**, **diarreia leve**, **uso de antibiótico**, **aleitamento**, **prematuridade** e **história familiar de eventos adversos**. A **reação anafilática** à dose anterior ou ao componente é **contraindicação verdadeira**. Doença grave com febre alta pode adiar a vacina.",
+    "exemplos": [
+     "Criança com coriza e sem febre vacinada normalmente.",
+     "Criança com anafilaxia anterior não repete a dose."
+    ],
+    "macete": "Doença leve não adia vacina; anafilaxia anterior, sim.",
+    "atencao": "Oportunidades perdidas de vacinação reduzem a cobertura."
+   },
+   "dica": "Considere a gravidade do quadro, e não apenas a presença de sintomas.",
+   "dicaBolso": "Resfriado leve não impede vacina.",
+   "fonte": "Autoral (Fuse Aprova). Base: Programa Nacional de Imunizações e Calendário Nacional de Vacinação do Ministério da Saúde, precauções e contraindicações gerais.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em regra, as vacinas de vírus vivos atenuados, como a tríplice viral e a febre amarela, são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "recomendadas rotineiramente a todas as gestantes, a partir do primeiro trimestre de gestação, em qualquer situação."
+    },
+    {
+     "letra": "B",
+     "texto": "contraindicadas em gestantes e imunodeprimidos graves, salvo avaliação específica de risco e benefício."
+    },
+    {
+     "letra": "C",
+     "texto": "proibidas apenas para crianças menores de cinco anos e para idosos acima de sessenta anos."
+    },
+    {
+     "letra": "D",
+     "texto": "indicadas de forma exclusiva para pessoas com imunodepressão grave e para as gestantes."
+    },
+    {
+     "letra": "E",
+     "texto": "contraindicadas apenas para pessoas com alergia a frutas ou a corantes alimentares."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "As vacinas de vírus vivos atenuados exigem cautela em gestantes e em imunodeprimidos graves, porque o vírus vacinal pode se replicar. A decisão depende da avaliação de risco e benefício, como na febre amarela em área de surto.",
+   "aula": {
+    "titulo": "Vacinas vivas atenuadas",
+    "texto": "**Vírus vivos atenuados** (tríplice viral, febre amarela, varicela) **se replicam** no organismo. Em **gestantes** e **imunodeprimidos graves**, em regra, **não são aplicadas**, salvo **avaliação de risco e benefício** (como em áreas de surto de febre amarela).",
+    "exemplos": [
+     "Mulher deve evitar gravidez por 30 dias após tríplice viral.",
+     "Pessoa em quimioterapia precisa de avaliação antes de vacina viva."
+    ],
+    "macete": "Vírus vivo: cuidado com gestante e imunodeprimido.",
+    "atencao": "Vacinas inativadas, em geral, são mais seguras nessas situações."
+   },
+   "dica": "Pense no risco de replicação do vírus vacinal.",
+   "dicaBolso": "Vacina viva: cautela em gestante e imunodeprimido.",
+   "fonte": "Autoral (Fuse Aprova). Base: Programa Nacional de Imunizações e Calendário Nacional de Vacinação do Ministério da Saúde, contraindicações; Manual de Normas e Procedimentos para Vacinação.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "No Calendário Nacional de Vacinação, a vacina dTpa (difteria, tétano e coqueluche acelular) é recomendada à gestante:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "somente na primeira gestação, no primeiro trimestre, para proteger a mãe contra o tétano."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas depois do parto, durante o período de amamentação, para proteger a mãe."
+    },
+    {
+     "letra": "C",
+     "texto": "somente em gestantes com idade superior a quarenta anos ou com doenças crônicas."
+    },
+    {
+     "letra": "D",
+     "texto": "a cada gestação, a partir da 20ª semana, para proteger o recém-nascido contra a coqueluche."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas nas gestações em que houver histórico de coqueluche na família ou surto no município."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A dTpa é indicada em cada gestação, a partir da 20ª semana, porque os anticorpos passam para o feto e protegem o bebê nos primeiros meses, antes de ele receber a vacina. As demais condições não correspondem à recomendação.",
+   "aula": {
+    "titulo": "dTpa na gestante",
+    "texto": "A **dTpa** deve ser aplicada **a cada gestação**, **a partir da 20ª semana** (ou até puerpério, se não foi feita antes), para que o **bebê** receba **anticorpos** contra a **coqueluche** até iniciar a própria vacinação.",
+    "exemplos": [
+     "Gestante de 28 semanas toma a dTpa na UBS.",
+     "Profissional da maternidade verifica a caderneta na admissão."
+    ],
+    "macete": "dTpa: cada gestação, a partir da 20ª semana.",
+    "atencao": "A proteção do bebê vem da vacina dada à mãe."
+   },
+   "dica": "Pense em proteger quem ainda não tem idade para vacinar.",
+   "dicaBolso": "dTpa: a cada gestação, desde a 20ª semana.",
+   "fonte": "Autoral (Fuse Aprova). Base: Programa Nacional de Imunizações e Calendário Nacional de Vacinação do Ministério da Saúde, vacinação da gestante.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No âmbito da vigilância dos eventos adversos pós-vacinação (EAPV), é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "eventos graves ou inusitados devem ser notificados e investigados, e a notificação cabe aos profissionais de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "a notificação é facultativa e só deve ser feita se o usuário a solicitar formalmente."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas os casos confirmados por exame laboratorial devem ser notificados e investigados."
+    },
+    {
+     "letra": "D",
+     "texto": "a notificação é desnecessária, pois todos os eventos são esperados e sem importância para o programa de imunização."
+    },
+    {
+     "letra": "E",
+     "texto": "o profissional de saúde deve evitar o registro do evento, para não prejudicar a imagem do programa."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A vigilância dos EAPV exige a notificação e investigação dos eventos graves e inusitados, em geral de forma imediata, para avaliar a segurança e a qualidade dos produtos. A subnotificação compromete a segurança do programa.",
+   "aula": {
+    "titulo": "Eventos adversos pós-vacinação",
+    "texto": "**EAPV** é qualquer ocorrência médica indesejada após a vacinação. Os **graves** (internação, risco de vida, óbito, sequela) e **inusitados** exigem **notificação imediata** e **investigação**. A notificação ajuda a avaliar **segurança** e **qualidade** do imunobiológico.",
+    "exemplos": [
+     "Reação anafilática após vacina: notificar e investigar.",
+     "Febre leve esperada: orientar e registrar, se solicitado."
+    ],
+    "macete": "EAPV grave: notificar, investigar, aprender.",
+    "atencao": "Notificar não é culpar: é proteger."
+   },
+   "dica": "Pense na segurança do programa de imunização.",
+   "dicaBolso": "EAPV grave: notificar e investigar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Manual de Vigilância Epidemiológica de Eventos Adversos Pós-Vacinação, Ministério da Saúde; Lei nº 6.259/1975, art. 8º.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "São consideradas doenças crônicas não transmissíveis de maior impacto no Brasil, de acordo com o Plano de Ações Estratégicas para o seu enfrentamento:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a dengue, a malária, a tuberculose, a hanseníase e as demais doenças tropicais negligenciadas."
+    },
+    {
+     "letra": "B",
+     "texto": "a rubéola, o sarampo, a caxumba, a poliomielite e as demais doenças imunopreveníveis."
+    },
+    {
+     "letra": "C",
+     "texto": "as intoxicações, os acidentes de trânsito, as queimaduras, os afogamentos e as quedas."
+    },
+    {
+     "letra": "D",
+     "texto": "as hepatites virais, a aids, a sífilis, a leishmaniose e as demais infecções crônicas."
+    },
+    {
+     "letra": "E",
+     "texto": "as doenças cardiovasculares, o câncer, o diabetes e as doenças respiratórias crônicas."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O plano prioriza quatro grupos de DCNT: cardiovasculares, câncer, diabetes e respiratórias crônicas. As demais alternativas trazem doenças infecciosas ou causas externas.",
+   "aula": {
+    "titulo": "Quais são as DCNT prioritárias",
+    "texto": "As **DCNT** priorizadas são **doenças cardiovasculares** (infarto, AVC), **câncer**, **diabetes** e **doenças respiratórias crônicas** (asma, DPOC). São **a maior causa de mortes** no país.",
+    "exemplos": [
+     "Infarto e AVC são cardiovasculares.",
+     "DPOC e asma são respiratórias crônicas."
+    ],
+    "macete": "DCNT: coração, câncer, diabetes e pulmão.",
+    "atencao": "Dengue e tuberculose são transmissíveis, não DCNT."
+   },
+   "dica": "Pense em doenças que não passam de pessoa para pessoa.",
+   "dicaBolso": "DCNT: cardio, câncer, diabetes, respiratórias.",
+   "fonte": "Autoral (Fuse Aprova). Base: Plano de Ações Estratégicas para o Enfrentamento das Doenças Crônicas e Agravos Não Transmissíveis no Brasil (2011-2022) e Plano de Enfrentamento das DANT 2021-2030.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "São fatores de risco modificáveis comuns às principais doenças crônicas não transmissíveis:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a idade, o sexo, a herança genética, a etnia e os antecedentes familiares de doença."
+    },
+    {
+     "letra": "B",
+     "texto": "a altitude, o clima, o relevo e a vegetação do local de moradia da população."
+    },
+    {
+     "letra": "C",
+     "texto": "o tabagismo, o consumo nocivo de álcool, a inatividade física e a alimentação inadequada."
+    },
+    {
+     "letra": "D",
+     "texto": "o número de filhos, o estado civil, o tipo de moradia, a religião e a naturalidade."
+    },
+    {
+     "letra": "E",
+     "texto": "a profissão, o horário de trabalho, o meio de transporte e o valor do salário."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Tabagismo, álcool, sedentarismo e alimentação inadequada são os quatro fatores de risco comportamentais modificáveis compartilhados pelas principais DCNT. Idade, sexo e genética são fatores não modificáveis.",
+   "aula": {
+    "titulo": "Fatores de risco das DCNT",
+    "texto": "Os **fatores de risco modificáveis** são **tabagismo**, **uso nocivo de álcool**, **inatividade física** e **alimentação inadequada**. A **promoção da saúde** age sobre eles. Os **não modificáveis** são **idade, sexo e genética**.",
+    "exemplos": [
+     "Cessação do tabagismo reduz o risco de câncer de pulmão.",
+     "Atividade física regular reduz o risco de diabetes tipo 2."
+    ],
+    "macete": "Quatro fatores: tabaco, álcool, sedentarismo e comida ruim.",
+    "atencao": "Fator modificável é o que a pessoa e as políticas podem mudar."
+   },
+   "dica": "Pense em hábitos de vida.",
+   "dicaBolso": "DCNT: tabaco, álcool, sedentarismo e má alimentação.",
+   "fonte": "Autoral (Fuse Aprova). Base: Plano de Ações Estratégicas para o Enfrentamento das DCNT no Brasil (2011-2022) e Plano de Enfrentamento das DANT 2021-2030.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O Plano de Ações Estratégicas para o Enfrentamento das Doenças Crônicas Não Transmissíveis no Brasil (2011-2022) está organizado em eixos de atuação que incluem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a regulação de planos privados; o ressarcimento ao SUS; e a auditoria de contas hospitalares."
+    },
+    {
+     "letra": "B",
+     "texto": "a formação de especialistas; a pesquisa de mercado; e a publicidade de medicamentos."
+    },
+    {
+     "letra": "C",
+     "texto": "a vigilância, informação, avaliação e monitoramento; a promoção da saúde; e o cuidado integral."
+    },
+    {
+     "letra": "D",
+     "texto": "a internação de longa permanência; o atendimento exclusivamente hospitalar; e o isolamento domiciliar."
+    },
+    {
+     "letra": "E",
+     "texto": "o combate às endemias; o controle da qualidade da água; e a vigilância de fronteiras."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O plano de 2011-2022 organiza as ações em três eixos: vigilância (informação, avaliação e monitoramento), promoção da saúde e cuidado integral. As demais alternativas trazem temas de outras políticas.",
+   "aula": {
+    "titulo": "Eixos do Plano de DCNT",
+    "texto": "Os eixos são **vigilância, informação, avaliação e monitoramento**, **promoção da saúde** e **cuidado integral**. Os eixos orientam metas de **redução da mortalidade prematura** (de 30 a 69 anos) e de **fatores de risco**.",
+    "exemplos": [
+     "Monitorar a prevalência de hipertensão em inquéritos.",
+     "Ampliar o cuidado do diabético na atenção básica."
+    ],
+    "macete": "Vigiar, promover e cuidar: três eixos.",
+    "atencao": "Esses são os eixos do plano de 2011-2022; o plano 2021-2030 tem estrutura própria."
+   },
+   "dica": "Pense nas três etapas: conhecer, prevenir e cuidar.",
+   "dicaBolso": "DCNT: vigilância, promoção e cuidado integral.",
+   "fonte": "Autoral (Fuse Aprova). Base: Plano de Ações Estratégicas para o Enfrentamento das Doenças Crônicas Não Transmissíveis no Brasil, 2011-2022 (Ministério da Saúde).",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Segundo as diretrizes brasileiras de hipertensão arterial, o diagnóstico é estabelecido, em geral, quando a pressão arterial em consultório é igual ou superior a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "140 mmHg de pressão sistólica e/ou 90 mmHg de diastólica, confirmada em ocasiões diferentes."
+    },
+    {
+     "letra": "B",
+     "texto": "120 mmHg de pressão sistólica e/ou 80 mmHg de pressão diastólica, em uma única medida."
+    },
+    {
+     "letra": "C",
+     "texto": "110 mmHg de pressão sistólica e/ou 70 mmHg de pressão diastólica, em medidas repetidas."
+    },
+    {
+     "letra": "D",
+     "texto": "160 mmHg de pressão sistólica e/ou 100 mmHg de pressão diastólica, em uma única medida."
+    },
+    {
+     "letra": "E",
+     "texto": "180 mmHg de pressão sistólica e/ou 110 mmHg de pressão diastólica, em medidas repetidas."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A hipertensão é definida por pressão arterial em consultório igual ou superior a 140/90 mmHg, com confirmação em ocasiões diferentes. Valores abaixo disso são classificados como normais ou, na diretriz mais recente, como pré-hipertensão (120-139/80-89 mmHg).",
+   "aula": {
+    "titulo": "Diagnóstico de hipertensão arterial",
+    "texto": "A **hipertensão** é diagnosticada por **PAS ≥ 140 mmHg** e/ou **PAD ≥ 90 mmHg**, em **medidas repetidas** e **técnica correta** (paciente sentado, repouso, manguito adequado). O acompanhamento é feito na **atenção básica**.",
+    "exemplos": [
+     "Duas aferições em dias diferentes com 150/95 confirmam o diagnóstico.",
+     "Uma única medida alta isolada não fecha o diagnóstico."
+    ],
+    "macete": "Hipertensão: 140 por 90, confirmada.",
+    "atencao": "Uma única medida não basta, em regra."
+   },
+   "dica": "Considere os valores que servem de limite e a necessidade de repetição.",
+   "dicaBolso": "Hipertensão: PA ≥ 140/90 mmHg.",
+   "fonte": "Autoral (Fuse Aprova). Base: Diretrizes Brasileiras de Hipertensão Arterial (SBC, SBN e SBH; o corte diagnóstico de 140/90 mmHg no consultório se mantém na edição de 2025) e Caderno de Atenção Básica nº 37 (Ministério da Saúde).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No diagnóstico do diabetes mellitus, constitui critério laboratorial a glicemia de jejum:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "igual ou superior a 70 mg/dL, em qualquer situação, com ou sem jejum de oito horas."
+    },
+    {
+     "letra": "B",
+     "texto": "igual ou superior a 90 mg/dL, em amostra aleatória colhida a qualquer hora do dia."
+    },
+    {
+     "letra": "C",
+     "texto": "igual ou superior a 100 mg/dL, sem necessidade de confirmação em nova coleta."
+    },
+    {
+     "letra": "D",
+     "texto": "igual ou superior a 110 mg/dL, em amostra de urina colhida em qualquer horário."
+    },
+    {
+     "letra": "E",
+     "texto": "igual ou superior a 126 mg/dL, confirmada em nova coleta se não houver sintomas evidentes."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O critério diagnóstico para diabetes é glicemia de jejum igual ou superior a 126 mg/dL, com confirmação em nova coleta, salvo sintomas inequívocos de hiperglicemia. Valores entre 100 e 125 mg/dL indicam pré-diabetes (alteração da glicemia de jejum).",
+   "aula": {
+    "titulo": "Critério de glicemia de jejum",
+    "texto": "**Diabetes**: glicemia de jejum **≥ 126 mg/dL** (confirmada), glicemia de 2 horas no TOTG **≥ 200 mg/dL** ou **HbA1c ≥ 6,5%**. **Pré-diabetes**: jejum entre **100 e 125 mg/dL**. O jejum considerado é de **pelo menos 8 horas**.",
+    "exemplos": [
+     "Jejum de 130 mg/dL em duas coletas: diabetes.",
+     "Jejum de 105 mg/dL: pré-diabetes."
+    ],
+    "macete": "Diabetes: jejum 126 ou mais.",
+    "atencao": "Glicemia casual muito alta com sintomas também pode fechar o diagnóstico."
+   },
+   "dica": "Lembre-se do valor de corte do jejum.",
+   "dicaBolso": "Diabetes: glicemia de jejum ≥ 126 mg/dL.",
+   "fonte": "Autoral (Fuse Aprova). Base: Diretrizes da Sociedade Brasileira de Diabetes e Caderno de Atenção Básica nº 36 (Ministério da Saúde).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No contexto da Vigilância em Saúde, a vigilância epidemiológica, a vigilância em saúde ambiental, a vigilância da saúde do trabalhador, a vigilância sanitária e a vigilância laboratorial são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "subdivisões da assistência hospitalar, restritas aos hospitais públicos de grande porte."
+    },
+    {
+     "letra": "B",
+     "texto": "componentes da Vigilância em Saúde, voltados à detecção e ao controle de riscos e agravos."
+    },
+    {
+     "letra": "C",
+     "texto": "ramos do sistema de saúde suplementar, regulados pela agência de planos de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "áreas de atuação exclusivas dos laboratórios públicos de referência de grande porte."
+    },
+    {
+     "letra": "E",
+     "texto": "programas de transferência de renda para famílias em situação de vulnerabilidade."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A Vigilância em Saúde reúne vigilâncias epidemiológica, em saúde ambiental, da saúde do trabalhador, sanitária e laboratorial, articuladas para identificar e controlar riscos e agravos. Não se limita ao hospital nem à saúde suplementar.",
+   "aula": {
+    "titulo": "Componentes da Vigilância em Saúde",
+    "texto": "A **Vigilância em Saúde** integra as vigilâncias **epidemiológica**, **sanitária**, **em saúde ambiental**, **da saúde do trabalhador** e **laboratorial**. Atua na **análise** da situação de saúde, **detecção** de riscos e **intervenção** para prevenir e controlar agravos.",
+    "exemplos": [
+     "Investigar surto de diarreia e inspecionar a água.",
+     "Notificar acidentes de trabalho e analisar riscos."
+    ],
+    "macete": "Vigilância em saúde: cinco vigilâncias integradas.",
+    "atencao": "Os componentes trabalham juntos, e não de forma isolada."
+   },
+   "dica": "Pense em riscos e agravos que afetam coletividades.",
+   "dicaBolso": "Vigilância em saúde: várias vigilâncias, uma lógica.",
+   "fonte": "Autoral (Fuse Aprova). Base: Portaria de Consolidação GM/MS nº 4/2017 e Lei nº 8.080/1990, art. 6º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 6.259/1975, a notificação de casos suspeitos ou confirmados das doenças de notificação compulsória é obrigatória:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "somente para os médicos que trabalham em hospitais públicos, e não para os demais profissionais."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas para os laboratórios de análises clínicas da rede privada, e não para os profissionais."
+    },
+    {
+     "letra": "C",
+     "texto": "somente para os órgãos de vigilância epidemiológica dos Estados, e não para os serviços locais."
+    },
+    {
+     "letra": "D",
+     "texto": "para médicos e demais profissionais de saúde e para os responsáveis por estabelecimentos de saúde e de ensino."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas para a pessoa doente ou seus familiares, que devem comunicar diretamente ao Ministério da Saúde e à Anvisa."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 8º da Lei 6.259/1975 torna obrigatória a notificação para médicos e demais profissionais de saúde no exercício da profissão e para responsáveis por estabelecimentos públicos e particulares de saúde e ensino. Além disso, todo cidadão deve comunicar a ocorrência de doença transmissível.",
+   "aula": {
+    "titulo": "Quem deve notificar",
+    "texto": "A **notificação compulsória** é **obrigatória** para **profissionais de saúde** e **responsáveis por serviços** públicos e privados de saúde e de ensino. É **sigilosa** (art. 10) e deve ser feita **mesmo na suspeita** do caso.",
+    "exemplos": [
+     "Enfermeiro da UBS notifica caso suspeito de dengue.",
+     "Diretor de escola comunica surto à vigilância."
+    ],
+    "macete": "Notifica quem cuida: profissional e serviço, público ou privado.",
+    "atencao": "Notificar na suspeita, sem esperar confirmação."
+   },
+   "dica": "Pense em quem toma contato com o caso.",
+   "dicaBolso": "Notificação: dever dos profissionais e dos serviços.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 6.259/1975, arts. 7º, 8º e 10.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a lista nacional de notificação compulsória, os casos suspeitos de sarampo e de raiva humana são de notificação compulsória imediata, ou seja, devem ser comunicados à Secretaria Municipal de Saúde:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "em até sete dias, por meio do relatório mensal consolidado da unidade de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "em até 24 horas do conhecimento do caso, pelo meio de comunicação mais rápido disponível."
+    },
+    {
+     "letra": "C",
+     "texto": "em até trinta dias, após a confirmação laboratorial do caso pelo laboratório de referência."
+    },
+    {
+     "letra": "D",
+     "texto": "em até 72 horas, apenas se houver óbito ou internação em terapia intensiva no caso."
+    },
+    {
+     "letra": "E",
+     "texto": "somente ao final do ano, no consolidado epidemiológico enviado pela unidade ao Estado."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A notificação compulsória imediata deve ser feita em até 24 horas do conhecimento do caso, pelo meio mais rápido, para que a vigilância adote as medidas de controle com agilidade. Os demais prazos servem para agravos de notificação semanal.",
+   "aula": {
+    "titulo": "Notificação imediata e semanal",
+    "texto": "A **notificação imediata** é feita **em até 24 horas** por **meio rápido** (telefone, e-mail, sistema). Exemplos: **sarampo**, **raiva humana**, **poliomielite**. Os demais agravos são notificados em **periodicidade semanal**. A lista é **atualizada** periodicamente pelo Ministério da Saúde.",
+    "exemplos": [
+     "Caso suspeito de sarampo: ligar para a vigilância no mesmo dia.",
+     "Caso de hanseníase: notificação semanal."
+    ],
+    "macete": "Imediata: 24 horas, pelo caminho mais rápido.",
+    "atencao": "A lista nacional muda; confira sempre a versão vigente."
+   },
+   "dica": "Pense no que significa a palavra \"imediata\" na rotina da vigilância.",
+   "dicaBolso": "Notificação imediata: 24 horas.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lista Nacional de Notificação Compulsória (Portaria de Consolidação GM/MS nº 4/2017, Anexo V, com as atualizações de 2026) e Lei nº 6.259/1975, art. 7º.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Na vigilância em saúde, o Sistema de Informação de Agravos de Notificação (Sinan), o Sistema de Informações sobre Mortalidade (SIM) e o Sistema de Informações sobre Nascidos Vivos (Sinasc) têm como finalidade, respectivamente, registrar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os óbitos, os nascimentos e os agravos de notificação."
+    },
+    {
+     "letra": "B",
+     "texto": "os nascimentos, as vacinas aplicadas e as internações hospitalares."
+    },
+    {
+     "letra": "C",
+     "texto": "as internações, as consultas e os atendimentos ambulatoriais."
+    },
+    {
+     "letra": "D",
+     "texto": "os agravos de notificação, os óbitos e os nascimentos."
+    },
+    {
+     "letra": "E",
+     "texto": "os medicamentos dispensados, as vacinas e os procedimentos cirúrgicos."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O Sinan registra os agravos de notificação, o SIM os óbitos (declaração de óbito) e o Sinasc os nascimentos (declaração de nascido vivo). Essas bases alimentam os indicadores de saúde.",
+   "aula": {
+    "titulo": "Sistemas de informação em vigilância",
+    "texto": "**Sinan**: **agravos** de notificação. **SIM**: **mortalidade** (declaração de óbito). **Sinasc**: **nascidos vivos** (declaração de nascido vivo). Já o **SI-PNI** registra a **vacinação**.",
+    "exemplos": [
+     "A declaração de óbito alimenta o SIM.",
+     "A ficha de notificação de dengue é digitada no Sinan."
+    ],
+    "macete": "Sinan notifica, SIM registra mortes, Sinasc registra nascimentos.",
+    "atencao": "Cuidado com a ordem solicitada no enunciado."
+   },
+   "dica": "Associe a sigla ao documento que o alimenta.",
+   "dicaBolso": "Sinan, SIM e Sinasc: agravos, óbitos e nascimentos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Sistemas de Informação em Saúde do Ministério da Saúde (Sinan, SIM e Sinasc).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na epidemiologia, chama-se endemia a ocorrência de uma doença:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "em frequência habitual e esperada em determinada região, ao longo do tempo."
+    },
+    {
+     "letra": "B",
+     "texto": "em número muito acima do esperado e em vários países ao mesmo tempo."
+    },
+    {
+     "letra": "C",
+     "texto": "em uma única pessoa, sem relação com outros casos."
+    },
+    {
+     "letra": "D",
+     "texto": "em número acima do esperado em local restrito, em curto período de tempo."
+    },
+    {
+     "letra": "E",
+     "texto": "em frequência sempre nula, por eliminação total do agente."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Endemia é a ocorrência habitual e esperada de uma doença em determinada área. Surto é aumento restrito no tempo e no espaço, epidemia é aumento acima do esperado em uma região, e pandemia é epidemia que atinge vários países ou continentes.",
+   "aula": {
+    "titulo": "Endemia, surto, epidemia e pandemia",
+    "texto": "**Endemia**: frequência **habitual** em uma região. **Surto**: aumento **localizado** e **breve**. **Epidemia**: aumento **acima do esperado** em uma região. **Pandemia**: **disseminação mundial**.",
+    "exemplos": [
+     "Malária na Amazônia: endemia.",
+     "Covid-19 em 2020: pandemia."
+    ],
+    "macete": "Endemia é o habitual; epidemia é o excesso.",
+    "atencao": "Surto e epidemia diferem pelo alcance do aumento de casos."
+   },
+   "dica": "Pense na frequência esperada ao longo do tempo.",
+   "dicaBolso": "Endemia: frequência habitual na região.",
+   "fonte": "Autoral (Fuse Aprova). Base: Conceitos de epidemiologia e vigilância em saúde (Ministério da Saúde, Guia de Vigilância em Saúde).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em epidemiologia, a incidência de uma doença mede:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o número total de casos existentes, novos e antigos, em um dado momento do tempo."
+    },
+    {
+     "letra": "B",
+     "texto": "o número de pessoas vacinadas em relação ao total da população do território."
+    },
+    {
+     "letra": "C",
+     "texto": "o número de óbitos em relação ao total de casos da doença confirmados no período."
+    },
+    {
+     "letra": "D",
+     "texto": "o número de nascidos vivos em relação à população feminina em idade fértil."
+    },
+    {
+     "letra": "E",
+     "texto": "o número de casos novos que surgem em uma população, em determinado período de tempo."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A incidência mede casos novos em um período, expressando o risco de adoecer. A prevalência mede o total de casos existentes (novos e antigos) em um momento. A letalidade relaciona óbitos e casos.",
+   "aula": {
+    "titulo": "Incidência e prevalência",
+    "texto": "**Incidência** = **casos novos** no período (risco de adoecer). **Prevalência** = **casos existentes** em um momento (peso da doença na população). **Letalidade** = óbitos ÷ casos. **Mortalidade** = óbitos ÷ população.",
+    "exemplos": [
+     "Casos novos de dengue em abril: incidência.",
+     "Número de hipertensos em tratamento hoje: prevalência."
+    ],
+    "macete": "Incidência: novos; prevalência: existentes.",
+    "atencao": "Doença crônica tem prevalência alta porque o paciente permanece doente por muito tempo."
+   },
+   "dica": "Pense em \"incidente\": o que acontece de novo.",
+   "dicaBolso": "Incidência: casos novos no período.",
+   "fonte": "Autoral (Fuse Aprova). Base: Conceitos de epidemiologia (Guia de Vigilância em Saúde, Ministério da Saúde).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O coeficiente de mortalidade infantil é calculado pela relação entre o número de óbitos de crianças:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "menores de cinco anos e o número total de crianças residentes, multiplicado por 100."
+    },
+    {
+     "letra": "B",
+     "texto": "de um a quatro anos e o número de internações pediátricas, multiplicado por 1.000."
+    },
+    {
+     "letra": "C",
+     "texto": "menores de um ano e o número de nascidos vivos, no mesmo local e período, multiplicado por 1.000."
+    },
+    {
+     "letra": "D",
+     "texto": "menores de 28 dias e o número de gestações ocorridas no período, multiplicado por 100."
+    },
+    {
+     "letra": "E",
+     "texto": "nascidas mortas e o número de partos hospitalares no período, multiplicado por 10.000."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A mortalidade infantil é o número de óbitos de menores de um ano por mil nascidos vivos, no mesmo local e período. É um indicador sensível das condições de vida e de acesso à saúde.",
+   "aula": {
+    "titulo": "Mortalidade infantil",
+    "texto": "**Mortalidade infantil** = óbitos de **menores de 1 ano** ÷ **nascidos vivos** × **1.000**. Seus componentes são **neonatal precoce** (0 a 6 dias), **neonatal tardio** (7 a 27 dias) e **pós-neonatal** (28 dias a 11 meses).",
+    "exemplos": [
+     "Município com 10 óbitos infantis e 1.000 nascidos vivos: coeficiente 10 por mil.",
+     "Queda do coeficiente indica melhoria das condições de vida e de assistência."
+    ],
+    "macete": "Mortalidade infantil: menores de um ano por mil nascidos vivos.",
+    "atencao": "O denominador é nascido vivo, e não população total."
+   },
+   "dica": "Pense em menores de um ano e em nascidos vivos.",
+   "dicaBolso": "TMI: óbitos < 1 ano por 1.000 nascidos vivos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Indicadores de saúde da Rede Interagencial de Informações para a Saúde (RIPSA) e do Ministério da Saúde.",
+   "dificuldade": 2
+  }
+ ]
+}

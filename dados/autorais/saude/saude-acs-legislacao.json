@@ -1,0 +1,1036 @@
+{
+ "assunto": "saude-acs-legislacao",
+ "nome": "Agente Comunitário de Saúde: Lei 11.350 e atribuições",
+ "cargos": [
+  "301"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "De acordo com a Lei nº 11.350/2006, o Agente Comunitário de Saúde exerce atividades de prevenção de doenças e de promoção da saúde:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "somente em unidades hospitalares, sob a chefia do diretor clínico do estabelecimento."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas em serviços da rede privada, mediante convênio com as operadoras de saúde."
+    },
+    {
+     "letra": "C",
+     "texto": "no âmbito do SUS, por meio de ações domiciliares ou comunitárias, individuais ou coletivas."
+    },
+    {
+     "letra": "D",
+     "texto": "exclusivamente em escolas, com foco na vacinação das crianças em idade escolar."
+    },
+    {
+     "letra": "E",
+     "texto": "de modo autônomo, sem vínculo com o gestor local e sem supervisão do SUS."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A lei situa o trabalho do ACS no SUS, com ações domiciliares ou comunitárias, individuais ou coletivas, sob supervisão do gestor local. Não se trata de atividade autônoma nem restrita a hospital ou escola.",
+   "aula": {
+    "titulo": "Onde atua o ACS",
+    "texto": "O **ACS** atua **exclusivamente no SUS**, em **ações domiciliares ou comunitárias**, **individuais ou coletivas**, sempre sob **supervisão** do gestor local. O foco é **prevenir doenças** e **promover a saúde**.",
+    "exemplos": [
+     "Visita à casa de uma família em sua microárea.",
+     "Reunião com moradores do bairro sobre cuidados com a água."
+    ],
+    "macete": "ACS: SUS, casa e comunidade.",
+    "atencao": "A supervisão fica a cargo do gestor local do SUS."
+   },
+   "dica": "Pense no território onde o agente circula.",
+   "dicaBolso": "ACS: ações no SUS, em casa e na comunidade.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 11.350/2006, art. 3º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Entre os requisitos para o exercício da atividade de Agente Comunitário de Saúde, a Lei nº 11.350/2006 exige:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "residir na área da comunidade em que atuar, desde a data de publicação do edital do processo seletivo."
+    },
+    {
+     "letra": "B",
+     "texto": "residir em município vizinho, para evitar conflito de interesses com os moradores atendidos."
+    },
+    {
+     "letra": "C",
+     "texto": "ter formação de nível superior em enfermagem ou medicina, com registro no conselho."
+    },
+    {
+     "letra": "D",
+     "texto": "ter experiência comprovada de dois anos em hospital, em qualquer função assistencial."
+    },
+    {
+     "letra": "E",
+     "texto": "ser filiado a associação de moradores, com comprovante de participação em reuniões."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O ACS precisa morar na área da comunidade onde atuará, desde a data do edital. Essa regra reforça o vínculo com o território e a confiança das famílias.",
+   "aula": {
+    "titulo": "Residência na comunidade",
+    "texto": "Um dos requisitos centrais é **residir na área da comunidade** em que vai atuar, **desde a publicação do edital** do processo seletivo. Além disso, a lei exige **ensino médio** e **curso de formação inicial**, com carga mínima de 40 horas.",
+    "exemplos": [
+     "Candidato mora no bairro desde antes do edital: atende.",
+     "Candidato que mudou para o bairro depois do edital: não atende."
+    ],
+    "macete": "ACS: mora onde trabalha.",
+    "atencao": "A residência vale a partir da data do edital, e não da posse."
+   },
+   "dica": "O requisito liga o agente ao território.",
+   "dicaBolso": "ACS deve residir na comunidade em que atua.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 11.350/2006, art. 6º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Após as alterações da Lei nº 13.595/2018, a escolaridade exigida para o ingresso na atividade de Agente Comunitário de Saúde é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ensino fundamental incompleto, bastando saber ler e escrever."
+    },
+    {
+     "letra": "B",
+     "texto": "ensino superior completo em qualquer área de formação."
+    },
+    {
+     "letra": "C",
+     "texto": "curso técnico em enfermagem, com registro no conselho."
+    },
+    {
+     "letra": "D",
+     "texto": "ensino fundamental completo, dispensado qualquer curso de formação."
+    },
+    {
+     "letra": "E",
+     "texto": "ensino médio completo."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A Lei 13.595/2018 passou a exigir o ensino médio completo, além do curso de formação inicial. O art. 6º, § 1º, só admite candidato com ensino fundamental quando não houver candidato com ensino médio, e ele deve concluí-lo em até três anos.",
+   "aula": {
+    "titulo": "Escolaridade do ACS",
+    "texto": "Para ingressar, o ACS precisa ter **ensino médio completo**, ter concluído o **curso de formação inicial** (mínimo de 40 horas) e **residir na comunidade**. Há regras de **transição** para quem já atuava.",
+    "exemplos": [
+     "Candidato com ensino médio e curso de formação inicial.",
+     "Candidato sem ensino médio não atende ao requisito atual."
+    ],
+    "macete": "ACS: médio completo, curso e moradia.",
+    "atencao": "Nível técnico em enfermagem não é exigido para o ACS."
+   },
+   "dica": "Observe o nível de escolaridade exigido como regra geral para o ingresso.",
+   "dicaBolso": "ACS: ensino médio completo.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 11.350/2006, art. 6º, com redação da Lei 13.595/2018.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A contratação de Agentes Comunitários de Saúde e de Agentes de Combate às Endemias, segundo a Lei nº 11.350/2006, deve ser precedida de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "indicação direta do secretário de saúde, a critério do gestor municipal."
+    },
+    {
+     "letra": "B",
+     "texto": "processo seletivo público de provas ou de provas e títulos."
+    },
+    {
+     "letra": "C",
+     "texto": "sorteio entre os moradores da comunidade, sem avaliação de conhecimentos."
+    },
+    {
+     "letra": "D",
+     "texto": "análise de currículo feita por associação de moradores local."
+    },
+    {
+     "letra": "E",
+     "texto": "entrevista com a equipe de saúde da família, sem divulgação de edital."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A contratação exige processo seletivo público de provas ou de provas e títulos, de acordo com a natureza e a complexidade das atribuições, respeitando legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+   "aula": {
+    "titulo": "Seleção pública",
+    "texto": "O ingresso de **ACS** e **ACE** se faz por **processo seletivo público** de **provas** ou de **provas e títulos**. Valem os princípios da **legalidade, impessoalidade, moralidade, publicidade e eficiência**. A **indicação política** é vedada.",
+    "exemplos": [
+     "Edital publicado e prova aplicada a todos os candidatos.",
+     "Contratar parente do gestor sem seleção fere a lei."
+    ],
+    "macete": "ACS: entra por seleção pública.",
+    "atencao": "A seleção não pode ser substituída por indicação ou sorteio."
+   },
+   "dica": "A resposta envolve concorrência aberta e transparente.",
+   "dicaBolso": "ACS e ACE: processo seletivo público.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 11.350/2006, art. 9º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Constitui atribuição do Agente Comunitário de Saúde, conforme a Lei nº 11.350/2006:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a prescrição de medicamentos controlados para os moradores da microárea."
+    },
+    {
+     "letra": "B",
+     "texto": "a realização de cirurgias ambulatoriais de pequeno porte na residência do paciente."
+    },
+    {
+     "letra": "C",
+     "texto": "a fiscalização sanitária de estabelecimentos comerciais, com poder de interdição."
+    },
+    {
+     "letra": "D",
+     "texto": "a utilização de instrumentos para diagnóstico demográfico e sociocultural da comunidade."
+    },
+    {
+     "letra": "E",
+     "texto": "a emissão de atestados médicos para afastamento do trabalho dos usuários."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O ACS usa instrumentos de diagnóstico demográfico e sociocultural para conhecer o território. Prescrever, operar, interditar e atestar são atos privativos de outras categorias ou autoridades.",
+   "aula": {
+    "titulo": "Diagnóstico do território",
+    "texto": "Entre as atribuições do ACS está o uso de **instrumentos para diagnóstico demográfico e sociocultural** da comunidade, o que inclui o **cadastramento** das famílias e a **identificação de riscos**. Atos **privativos** de outras profissões não fazem parte do cargo.",
+    "exemplos": [
+     "Mapear famílias com gestantes e idosos na microárea.",
+     "Identificar áreas sem saneamento e informar a equipe."
+    ],
+    "macete": "ACS conhece o território: mapeia e cadastra.",
+    "atencao": "Prescrever, operar e atestar não são atribuições do ACS."
+   },
+   "dica": "Considere o que o agente precisa conhecer antes de agir no território.",
+   "dicaBolso": "ACS faz diagnóstico demográfico e sociocultural.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 11.350/2006, art. 3º, § 3º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O registro das informações obtidas nas visitas domiciliares pelo ACS, segundo a Lei nº 11.350/2006, tem a finalidade de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fiscalização de empregadores e aplicação de multas trabalhistas."
+    },
+    {
+     "letra": "B",
+     "texto": "controle e planejamento das ações de saúde, exclusivamente."
+    },
+    {
+     "letra": "C",
+     "texto": "emissão de certidões civis, em substituição aos cartórios."
+    },
+    {
+     "letra": "D",
+     "texto": "identificação de moradores em situação irregular, para repasse à polícia."
+    },
+    {
+     "letra": "E",
+     "texto": "cobrança de taxas de saúde das famílias cadastradas na microárea."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A lei prevê o registro detalhado das visitas apenas para controle e planejamento das ações de saúde. Não serve a fins policiais, fiscais ou cartoriais.",
+   "aula": {
+    "titulo": "Registro das visitas",
+    "texto": "O ACS faz o **registro detalhado das visitas** domiciliares **apenas para controle e planejamento das ações de saúde**. Os dados são **sigilosos** e usados pela equipe para **organizar o cuidado**.",
+    "exemplos": [
+     "Registrar a visita à gestante para agendar o pré-natal.",
+     "Anotar a situação vacinal das crianças da microárea."
+    ],
+    "macete": "Registro serve ao planejamento da saúde.",
+    "atencao": "Os dados do cidadão têm sigilo, e o ACS não os repassa a terceiros."
+   },
+   "dica": "Procure a finalidade ligada ao planejamento.",
+   "dicaBolso": "Registro: exclusivo para controle e planejamento em saúde.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 11.350/2006, art. 3º, § 3º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No modelo de Saúde da Família, a atividade prioritária do ACS, de acordo com a Lei nº 11.350/2006, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o atendimento clínico individual na unidade, com prescrição de medicamentos básicos."
+    },
+    {
+     "letra": "B",
+     "texto": "a fiscalização de estabelecimentos comerciais, com aplicação de multas sanitárias."
+    },
+    {
+     "letra": "C",
+     "texto": "a gestão administrativa da unidade, substituindo o gerente e o enfermeiro."
+    },
+    {
+     "letra": "D",
+     "texto": "a aplicação de vacinas nas residências, de forma autônoma e sem supervisão."
+    },
+    {
+     "letra": "E",
+     "texto": "a visita domiciliar rotineira, casa a casa, para localizar pessoas com sinais de doenças ou agravos e encaminhá-las."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A lei define a visita domiciliar rotineira, casa a casa, como atividade prioritária do ACS no modelo de Saúde da Família, para localizar pessoas com sinais de doenças ou agravos e encaminhá-las à unidade de referência.",
+   "aula": {
+    "titulo": "Visita domiciliar prioritária",
+    "texto": "No modelo de **Saúde da Família**, a atividade **prioritária** do ACS é a **visita domiciliar rotineira, casa a casa**. O agente **localiza pessoas com sinais de doenças ou agravos** e as **encaminha** à unidade de referência. Visita também **gestantes, crianças, idosos** e outros grupos.",
+    "exemplos": [
+     "Visita a uma família e encaminhamento do idoso com tosse prolongada à unidade.",
+     "Visita regular à gestante da microárea."
+    ],
+    "macete": "ACS: casa a casa, localizar e encaminhar.",
+    "atencao": "O ACS orienta e encaminha, mas não prescreve."
+   },
+   "dica": "Pense no que o agente faz que o diferencia dos profissionais da unidade.",
+   "dicaBolso": "Visita casa a casa: localizar e encaminhar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 11.350/2006, art. 3º, § 2º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Entre as atividades típicas do ACS na sua área de atuação, a Lei nº 11.350/2006 inclui:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a mobilização da comunidade e o estímulo à sua participação nas políticas públicas de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "a decisão sobre a contratação de profissionais da unidade, em conjunto com o conselho."
+    },
+    {
+     "letra": "C",
+     "texto": "a emissão de receitas para medicamentos de uso contínuo, dos moradores cadastrados."
+    },
+    {
+     "letra": "D",
+     "texto": "a cobrança de taxas dos usuários para custear materiais da unidade de saúde."
+    },
+    {
+     "letra": "E",
+     "texto": "a realização de perícias médicas para fins de concessão de benefícios."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A mobilização da comunidade e o estímulo à participação nas políticas públicas constam entre as atividades típicas do ACS. Contratar, prescrever, cobrar taxas e periciar não fazem parte das atribuições.",
+   "aula": {
+    "titulo": "Mobilização da comunidade",
+    "texto": "Entre as atividades do ACS estão o **uso de instrumentos de diagnóstico demográfico e sociocultural**, o **registro das visitas**, a **mobilização da comunidade** e o **estímulo à participação nas políticas públicas**. O trabalho se baseia na **Educação Popular em Saúde**.",
+    "exemplos": [
+     "Reunir moradores para discutir o controle da dengue no bairro.",
+     "Convidar a comunidade a participar do conselho de saúde."
+    ],
+    "macete": "ACS mobiliza e educa o território.",
+    "atencao": "O ACS não cobra, não prescreve e não faz perícia."
+   },
+   "dica": "O agente é elo entre a comunidade e as políticas públicas.",
+   "dicaBolso": "ACS: mobilizar e estimular a participação.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 11.350/2006, art. 3º, § 3º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Conforme a Lei nº 11.350/2006, o ACS pode aferir, em caráter excepcional, pressão arterial, glicemia capilar e temperatura axilar, desde que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "atue sozinho, sem curso técnico e sem equipamento padronizado, a pedido do usuário."
+    },
+    {
+     "letra": "B",
+     "texto": "tenha apenas o curso de formação inicial, sem qualquer supervisão profissional."
+    },
+    {
+     "letra": "C",
+     "texto": "esteja em jornada de 20 horas, o que dispensa a supervisão da equipe."
+    },
+    {
+     "letra": "D",
+     "texto": "tenha curso técnico concluído, equipamentos adequados e assistência de profissional de nível superior da equipe."
+    },
+    {
+     "letra": "E",
+     "texto": "receba autorização do conselho municipal de saúde, que substitui a supervisão."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A norma admite essas aferições em caráter excepcional, para quem concluiu curso técnico, com equipamentos adequados e assistência de profissional de nível superior da equipe, com encaminhamento quando necessário.",
+   "aula": {
+    "titulo": "Aferições em caráter excepcional",
+    "texto": "O ACS pode **aferir pressão arterial, glicemia capilar e temperatura axilar**, em **caráter excepcional**, com **curso técnico concluído**, **equipamentos adequados** e **assistência de profissional de nível superior** da equipe. Faz também **verificação antropométrica** e apoio ao uso da medicação.",
+    "exemplos": [
+     "Medir a pressão de um idoso na visita, com aparelho adequado e apoio do enfermeiro.",
+     "Encaminhar à unidade quando o valor medido estiver alterado."
+    ],
+    "macete": "Aferição do ACS: curso técnico, equipamento e assistência.",
+    "atencao": "As três condições valem ao mesmo tempo."
+   },
+   "dica": "As condições envolvem formação, material e apoio da equipe.",
+   "dicaBolso": "ACS aferições: curso técnico, equipamento e profissional de nível superior.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 11.350/2006, art. 3º, § 4º.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Segundo a Lei nº 11.350/2006, as atividades do Agente de Combate às Endemias (ACE) abrangem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "acompanhamento do pré-natal e da puericultura nas residências, como função principal do cargo."
+    },
+    {
+     "letra": "B",
+     "texto": "cadastro de famílias para programas sociais de transferência de renda do governo."
+    },
+    {
+     "letra": "C",
+     "texto": "vigilância, prevenção e controle de doenças e promoção da saúde, em ações domiciliares."
+    },
+    {
+     "letra": "D",
+     "texto": "atendimento ambulatorial em consultório, com prescrição de medicamentos básicos."
+    },
+    {
+     "letra": "E",
+     "texto": "fiscalização de farmácias e drogarias, com poder de apreensão de medicamentos."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O ACE atua na vigilância, prevenção e controle de doenças e na promoção da saúde, em ações domiciliares ou comunitárias, como as de combate a vetores. O acompanhamento de pré-natal é do ACS e da equipe.",
+   "aula": {
+    "titulo": "Agente de Combate às Endemias",
+    "texto": "O **ACE** atua em **vigilância, prevenção e controle de doenças** e **promoção da saúde**, sobretudo no **controle de vetores** (como o mosquito da dengue), na **inspeção de imóveis** e na **orientação** aos moradores.",
+    "exemplos": [
+     "Visita a imóveis para eliminar criadouros do Aedes aegypti.",
+     "Notificação de caso suspeito à vigilância."
+    ],
+    "macete": "ACE: vigilância e controle de vetores.",
+    "atencao": "O ACS foca na atenção às famílias; o ACE, na vigilância e no controle."
+   },
+   "dica": "Observe o foco de trabalho indicado no nome do cargo.",
+   "dicaBolso": "ACE: vigilância, prevenção e controle de doenças.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 11.350/2006, art. 4º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A diferença principal entre o ACS e o ACE, na Lei nº 11.350/2006, é que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o ACS foca nas famílias e na comunidade; o ACE, na vigilância e no controle de endemias."
+    },
+    {
+     "letra": "B",
+     "texto": "ambos exercem funções idênticas e a lei apenas distingue seus nomes e suas carreiras."
+    },
+    {
+     "letra": "C",
+     "texto": "o ACS exerce funções de vigilância de vetores, e o ACE, a atenção às gestantes."
+    },
+    {
+     "letra": "D",
+     "texto": "o ACS é servidor do Estado, e o ACE, do governo federal, com jornadas distintas e carreiras separadas."
+    },
+    {
+     "letra": "E",
+     "texto": "o ACE precisa residir na comunidade, e o ACS pode residir em qualquer município."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O ACS cuida da promoção e prevenção junto às famílias; o ACE age em vigilância e controle de endemias. Ambos atuam no SUS e se integram, mas têm focos distintos.",
+   "aula": {
+    "titulo": "ACS e ACE: focos diferentes",
+    "texto": "O **ACS** atua na **atenção às famílias** e ao **território**, com **cadastro, visitas e educação**. O **ACE** atua na **vigilância e no controle de endemias**, com foco em **vetores**. Ambos fazem **promoção da saúde** e podem atuar de forma **integrada**.",
+    "exemplos": [
+     "ACS acompanha a família da gestante.",
+     "ACE vistoria quintais em busca de criadouros."
+    ],
+    "macete": "ACS: família; ACE: vetor e endemia.",
+    "atencao": "A integração entre os dois fortalece o território."
+   },
+   "dica": "Compare o foco de cada categoria.",
+   "dicaBolso": "ACS: cuidado às famílias; ACE: endemias.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 11.350/2006, arts. 3º e 4º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O piso salarial profissional nacional do ACS e do ACE, previsto na Lei nº 11.350/2006, é o valor:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "máximo que os Municípios podem pagar, para jornada de 20 horas semanais de trabalho."
+    },
+    {
+     "letra": "B",
+     "texto": "fixado livremente por cada Município, sem qualquer parâmetro nacional."
+    },
+    {
+     "letra": "C",
+     "texto": "pago exclusivamente pela União, sem participação de Estados ou Municípios."
+    },
+    {
+     "letra": "D",
+     "texto": "mínimo para o vencimento inicial da carreira, em jornada de 40 horas semanais."
+    },
+    {
+     "letra": "E",
+     "texto": "que corresponde à média salarial regional dos trabalhadores da saúde."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O piso é o valor abaixo do qual os entes federados não podem fixar o vencimento inicial da carreira, para a jornada de 40 horas semanais (art. 9º-A).",
+   "aula": {
+    "titulo": "Piso nacional",
+    "texto": "O **piso** é o valor **abaixo do qual** os entes federados **não podem fixar** o **vencimento inicial** do ACS e do ACE, para **40 horas semanais**. A **União** presta **assistência financeira complementar** aos entes para o cumprimento do piso.",
+    "exemplos": [
+     "Município que paga abaixo do piso descumpre a lei.",
+     "Reajuste anual segue a regra legal."
+    ],
+    "macete": "Piso: mínimo nacional, 40 horas.",
+    "atencao": "O piso é mínimo, e não máximo."
+   },
+   "dica": "Considere o sentido de limite que a palavra piso carrega.",
+   "dicaBolso": "Piso: mínimo para vencimento inicial, 40 horas.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 11.350/2006, art. 9º-A.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "A jornada de trabalho dos Agentes Comunitários de Saúde e dos Agentes de Combate às Endemias, segundo a Lei nº 11.350/2006, é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "20 horas semanais, com possibilidade de dupla jornada no mesmo órgão."
+    },
+    {
+     "letra": "B",
+     "texto": "30 horas semanais, com 10 horas reservadas a cursos presenciais obrigatórios."
+    },
+    {
+     "letra": "C",
+     "texto": "40 horas semanais, integralmente dedicadas às ações e serviços de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "44 horas semanais, com 8 horas destinadas a atividades administrativas."
+    },
+    {
+     "letra": "E",
+     "texto": "36 horas semanais, divididas entre a unidade de saúde e outro vínculo de trabalho."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A jornada é de 40 horas semanais, integralmente dedicadas às ações de promoção da saúde, vigilância epidemiológica e ambiental e combate a endemias, o que inclui planejamento, registro de dados e reuniões de equipe. A divisão antiga em 30 horas externas e 10 internas foi revogada.",
+   "aula": {
+    "titulo": "Jornada do ACS e do ACE",
+    "texto": "A **jornada é de 40 horas semanais**, **integralmente** voltada para **ações e serviços de saúde**, como visitas, educação em saúde e vigilância. A carga horária se relaciona ao **piso nacional**, que é definido para essas 40 horas.",
+    "exemplos": [
+     "Agente trabalha em campo e em atividades de equipe durante a semana.",
+     "Reuniões da equipe fazem parte da jornada."
+    ],
+    "macete": "ACS e ACE: 40 horas semanais.",
+    "atencao": "O piso nacional refere-se à jornada de 40 horas."
+   },
+   "dica": "Pense na carga horária de um servidor em tempo integral.",
+   "dicaBolso": "Jornada: 40 horas semanais.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 11.350/2006, art. 9º-A, § 2º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Política Nacional de Atenção Básica de 2017 (Portaria nº 2.436/2017), uma atribuição específica do ACS é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "atender os casos de urgência na unidade, prescrevendo medicamentos de uso contínuo."
+    },
+    {
+     "letra": "B",
+     "texto": "coordenar a equipe de saúde da família, como gerente da unidade básica."
+    },
+    {
+     "letra": "C",
+     "texto": "realizar procedimentos cirúrgicos ambulatoriais na unidade de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "autorizar a internação de pacientes, mediante solicitação das famílias."
+    },
+    {
+     "letra": "E",
+     "texto": "cadastrar as pessoas de sua microárea e atualizar os dados no sistema."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A PNAB 2017 inclui, entre as atribuições do ACS, cadastrar as pessoas de sua microárea e manter os dados atualizados no sistema de informação. Prescrição, coordenação e cirurgia não competem ao agente.",
+   "aula": {
+    "titulo": "Cadastro na microárea",
+    "texto": "O ACS **cadastra todas as pessoas** de sua **microárea** e **atualiza** os dados no **sistema de informação da atenção básica** (e-SUS APS). O cadastro orienta o **planejamento** da equipe.",
+    "exemplos": [
+     "Atualizar o cadastro após a mudança de endereço de uma família.",
+     "Incluir o recém-nascido no cadastro."
+    ],
+    "macete": "ACS cadastra e mantém atualizado.",
+    "atencao": "O cadastro é a base para acompanhar a população do território."
+   },
+   "dica": "Pense em uma tarefa de base do trabalho no território.",
+   "dicaBolso": "ACS: cadastro e atualização da microárea.",
+   "fonte": "Autoral (Fuse Aprova). Base: PNAB 2017 (Portaria GM/MS 2.436/2017), atribuições do ACS.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com a PNAB 2017, a recomendação para a cobertura de 100% da população por ACS, em áreas de grande dispersão, risco e vulnerabilidade, é de, no máximo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "200 pessoas por agente comunitário de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "750 pessoas por agente comunitário de saúde."
+    },
+    {
+     "letra": "C",
+     "texto": "1.500 pessoas por agente comunitário de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "3.000 pessoas por agente comunitário de saúde."
+    },
+    {
+     "letra": "E",
+     "texto": "5.000 pessoas por agente comunitário de saúde."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A PNAB 2017 prevê cobertura de 100% com no máximo 750 pessoas por ACS nas áreas de maior vulnerabilidade, com número de agentes definido conforme critérios demográficos, epidemiológicos e socioeconômicos.",
+   "aula": {
+    "titulo": "Número de pessoas por ACS",
+    "texto": "A PNAB 2017 recomenda **cobertura de 100%** da população, com **máximo de 750 pessoas por ACS**. O **número de agentes por equipe** é definido **localmente**, a partir de **critérios demográficos, epidemiológicos e socioeconômicos**.",
+    "exemplos": [
+     "Microárea com 700 moradores atendida por um ACS.",
+     "Município define quantos ACS cada equipe terá."
+    ],
+    "macete": "750 por agente.",
+    "atencao": "Não confundir com a população da equipe, de 2.000 a 3.500."
+   },
+   "dica": "O número é bem menor que a população da equipe.",
+   "dicaBolso": "ACS: no máximo 750 pessoas.",
+   "fonte": "Autoral (Fuse Aprova). Base: PNAB 2017 (Portaria GM/MS 2.436/2017).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na PNAB 2017, a equipe de Saúde da Família tem composição mínima formada por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "médico, dentista, fisioterapeuta e assistente social, sem agentes comunitários."
+    },
+    {
+     "letra": "B",
+     "texto": "enfermeiro, psicólogo, nutricionista e fonoaudiólogo, com participação opcional do médico."
+    },
+    {
+     "letra": "C",
+     "texto": "médico e farmacêutico, com apoio de ACS quando houver disponibilidade orçamentária."
+    },
+    {
+     "letra": "D",
+     "texto": "médico, enfermeiro, auxiliar ou técnico de enfermagem e agentes comunitários de saúde."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas ACS, supervisionados à distância pela secretaria de saúde do município."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A composição mínima da eSF é médico, enfermeiro, auxiliar ou técnico de enfermagem e ACS. Os demais profissionais podem integrar a equipe ampliada ou o apoio matricial.",
+   "aula": {
+    "titulo": "Composição da equipe de Saúde da Família",
+    "texto": "A **eSF** é composta, no mínimo, por **médico**, **enfermeiro**, **auxiliar ou técnico de enfermagem** e **ACS**. Podem ser acrescentados **ACE** e **profissionais de saúde bucal**. Outros profissionais atuam no **NASF/eMulti** ou no apoio.",
+    "exemplos": [
+     "Equipe com médico, enfermeira, técnico e ACS.",
+     "Dentista e ACE podem ser incluídos."
+    ],
+    "macete": "eSF: médico, enfermeiro, técnico e ACS.",
+    "atencao": "Saúde bucal e ACE podem ser incluídos, mas não fazem parte do mínimo."
+   },
+   "dica": "Considere as categorias profissionais mínimas da equipe de base.",
+   "dicaBolso": "eSF mínima: médico, enfermeiro, técnico e ACS.",
+   "fonte": "Autoral (Fuse Aprova). Base: PNAB 2017 (Portaria GM/MS 2.436/2017).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A PNAB 2017 recomenda que a população adscrita por equipe de Saúde da Família esteja entre:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2.000 e 3.500 pessoas, em território definido."
+    },
+    {
+     "letra": "B",
+     "texto": "500 e 1.000 pessoas, em qualquer território disponível."
+    },
+    {
+     "letra": "C",
+     "texto": "4.000 e 6.000 pessoas, sem relação com o território."
+    },
+    {
+     "letra": "D",
+     "texto": "10.000 e 15.000 pessoas, para otimizar o custo da equipe."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas 750 pessoas, igual ao limite por agente comunitário."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A PNAB 2017 recomenda de 2.000 a 3.500 pessoas por equipe, respeitando critérios de equidade e a vulnerabilidade do território. O limite de 750 é o de cada ACS.",
+   "aula": {
+    "titulo": "População por equipe",
+    "texto": "A recomendação é de **2.000 a 3.500 pessoas** por equipe de Saúde da Família, em **território definido**. O **grau de vulnerabilidade** ajuda a decidir o número, e a **cobertura por ACS** segue o limite de **750 pessoas por agente**.",
+    "exemplos": [
+     "Território mais vulnerável pode ter equipe com menos pessoas.",
+     "Município pequeno pode ter uma equipe para toda a população."
+    ],
+    "macete": "Equipe: 2.000 a 3.500; ACS: 750.",
+    "atencao": "Não confunda a população da equipe com a do agente."
+   },
+   "dica": "Compare com o limite de pessoas por agente, que é outro parâmetro.",
+   "dicaBolso": "eSF: 2.000 a 3.500 pessoas.",
+   "fonte": "Autoral (Fuse Aprova). Base: PNAB 2017 (Portaria GM/MS 2.436/2017).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No trabalho do ACS, a microárea corresponde:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a um município inteiro, acompanhado por um único agente comunitário."
+    },
+    {
+     "letra": "B",
+     "texto": "à área restrita da unidade de saúde, onde ficam os consultórios."
+    },
+    {
+     "letra": "C",
+     "texto": "à área de atuação de um agente, com as famílias que ele cadastra e acompanha."
+    },
+    {
+     "letra": "D",
+     "texto": "a um conjunto de hospitais, que formam a rede de referência regional."
+    },
+    {
+     "letra": "E",
+     "texto": "à região de atuação exclusiva do Agente de Combate às Endemias."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A microárea é a divisão do território da equipe em que cada ACS atua. Nela, o agente conhece e acompanha as famílias, e a soma das microáreas forma a área da equipe.",
+   "aula": {
+    "titulo": "Território e microárea",
+    "texto": "O **território adstrito** da equipe é dividido em **microáreas**, cada uma sob a responsabilidade de **um ACS**, que **cadastra** e **acompanha** as famílias. A **territorialização** permite **planejar** a atenção conforme as **necessidades locais**.",
+    "exemplos": [
+     "O bairro é dividido em sete microáreas, uma para cada agente.",
+     "O agente conhece as ruas e os problemas de sua microárea."
+    ],
+    "macete": "Microárea: o pedaço do território de cada ACS.",
+    "atencao": "A soma das microáreas compõe a área da equipe."
+   },
+   "dica": "O termo lembra o prefixo micro.",
+   "dicaBolso": "Microárea: território de um ACS.",
+   "fonte": "Autoral (Fuse Aprova). Base: PNAB 2017 (Portaria GM/MS 2.436/2017), territorialização.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A territorialização na Atenção Básica, orientada pela PNAB 2017, consiste em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sortear a população entre as equipes, sem considerar o local de moradia."
+    },
+    {
+     "letra": "B",
+     "texto": "limitar o atendimento apenas a quem comprovar renda mínima na unidade."
+    },
+    {
+     "letra": "C",
+     "texto": "transferir a gestão do território para as empresas de planos de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "unificar todas as equipes em uma só, atendendo qualquer usuário do estado."
+    },
+    {
+     "letra": "E",
+     "texto": "delimitar a área das equipes e conhecer suas condições de vida e riscos."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A territorialização delimita a área adscrita e permite conhecer condições de vida e necessidades, base para o planejamento. Ela não depende de renda, de sorteio nem de gestão por empresas.",
+   "aula": {
+    "titulo": "Territorialização",
+    "texto": "**Territorializar** é **delimitar a área** de cada equipe, **conhecer** as **condições de vida, riscos e vulnerabilidades** e **planejar** ações com base nisso. É o ponto de partida do **vínculo** e da **responsabilização** da equipe.",
+    "exemplos": [
+     "Mapear áreas de risco de enchente.",
+     "Reconhecer onde há mais idosos acamados."
+    ],
+    "macete": "Território: conhecer para cuidar.",
+    "atencao": "O território é vivo e muda com o tempo, então o cadastro precisa de atualização."
+   },
+   "dica": "Pense em para que serve o recorte do território.",
+   "dicaBolso": "Territorialização: delimitar e conhecer a área da equipe.",
+   "fonte": "Autoral (Fuse Aprova). Base: PNAB 2017 (Portaria GM/MS 2.436/2017).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O e-SUS Atenção Primária (e-SUS APS) é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "um plano de saúde privado, destinado a servidores públicos municipais e seus dependentes."
+    },
+    {
+     "letra": "B",
+     "texto": "a estratégia do Ministério da Saúde para qualificar a informação na atenção primária."
+    },
+    {
+     "letra": "C",
+     "texto": "um programa de aposentadoria específico para agentes comunitários de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "um sistema de vigilância voltado apenas ao controle de vetores."
+    },
+    {
+     "letra": "E",
+     "texto": "uma rede social para troca de mensagens entre usuários do SUS."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O e-SUS APS reúne ferramentas para registro e gestão da informação na atenção primária, como o prontuário eletrônico (PEC) e a coleta de dados simplificada (CDS). O ACS registra cadastros e visitas nesse sistema.",
+   "aula": {
+    "titulo": "e-SUS APS",
+    "texto": "O **e-SUS APS** organiza a **informação da atenção primária**. Tem o **PEC** (prontuário eletrônico) e o **CDS** (coleta de dados simplificada). O ACS registra **cadastros** e **visitas domiciliares**, que alimentam o planejamento e o **financiamento**.",
+    "exemplos": [
+     "Registrar a visita domiciliar em aplicativo no celular.",
+     "Equipe sem computador usa fichas do CDS."
+    ],
+    "macete": "e-SUS APS: informação da atenção primária.",
+    "atencao": "Dados do cidadão são sigilosos e protegidos."
+   },
+   "dica": "Considere de que ministério e de que nível de atenção se trata.",
+   "dicaBolso": "e-SUS APS: registro e gestão da informação na atenção primária.",
+   "fonte": "Autoral (Fuse Aprova). Base: PNAB 2017 e estratégia e-SUS APS do Ministério da Saúde.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Na PNAB 2017, a Estratégia Saúde da Família (ESF) é considerada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a estratégia prioritária para expansão e consolidação da Atenção Básica."
+    },
+    {
+     "letra": "B",
+     "texto": "um programa temporário, extinto sempre que termina cada mandato municipal."
+    },
+    {
+     "letra": "C",
+     "texto": "uma modalidade exclusiva para áreas rurais, sem aplicação em cidades."
+    },
+    {
+     "letra": "D",
+     "texto": "um serviço de urgência e emergência com funcionamento 24 horas."
+    },
+    {
+     "letra": "E",
+     "texto": "uma estratégia complementar, sem prioridade sobre os demais modelos."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A PNAB 2017 reconhece a ESF como estratégia prioritária para expansão e consolidação da atenção básica, mas admite outras configurações de equipe de AB. A ESF não é urgência nem se limita à zona rural.",
+   "aula": {
+    "titulo": "Estratégia Saúde da Família",
+    "texto": "A **ESF** é a **estratégia prioritária** de expansão e consolidação da **Atenção Básica**, com **equipes multiprofissionais**, **território definido** e **vínculo** com as famílias. A PNAB 2017 admite também outras modalidades de equipe de AB.",
+    "exemplos": [
+     "UBS com equipe de saúde da família e agentes comunitários.",
+     "Equipes que acompanham famílias em área definida."
+    ],
+    "macete": "ESF: prioridade da Atenção Básica.",
+    "atencao": "A PNAB 2017 aceita outras configurações de equipe."
+   },
+   "dica": "Atenção ao adjetivo que a política usa para a Saúde da Família.",
+   "dicaBolso": "ESF: estratégia prioritária da AB.",
+   "fonte": "Autoral (Fuse Aprova). Base: PNAB 2017 (Portaria GM/MS 2.436/2017).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a PNAB 2017, a Atenção Básica deve ser a porta de entrada preferencial do SUS e exercer a função de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "atender apenas casos leves, sem acompanhamento longitudinal dos usuários."
+    },
+    {
+     "letra": "B",
+     "texto": "substituir os hospitais, assumindo a atenção às urgências de maior complexidade."
+    },
+    {
+     "letra": "C",
+     "texto": "atuar de forma isolada, sem comunicação com outros pontos da rede."
+    },
+    {
+     "letra": "D",
+     "texto": "coordenar o cuidado, ordenando as redes de atenção à saúde."
+    },
+    {
+     "letra": "E",
+     "texto": "limitar-se a campanhas de vacinação, sem atendimento individual."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A Atenção Básica é o contato preferencial do usuário, coordena o cuidado e ordena as redes, com acompanhamento longitudinal. Ela se articula com os outros pontos, e não age isolada.",
+   "aula": {
+    "titulo": "Atenção Básica: coordenação e ordenação",
+    "texto": "A **Atenção Básica** é a **porta de entrada preferencial** e **coordena o cuidado**, **ordenando as redes**. Seus atributos incluem **longitudinalidade**, **integralidade** e **resolutividade**. O ACS é elo entre a **comunidade** e a **equipe**.",
+    "exemplos": [
+     "Equipe encaminha o paciente ao especialista e acompanha o retorno.",
+     "Acompanhamento contínuo de pessoas com diabetes."
+    ],
+    "macete": "AB: porta de entrada e coordenadora do cuidado.",
+    "atencao": "Porta de entrada preferencial não significa única."
+   },
+   "dica": "Procure a função de organizar o fluxo do usuário.",
+   "dicaBolso": "AB: porta de entrada, coordena o cuidado.",
+   "fonte": "Autoral (Fuse Aprova). Base: PNAB 2017 (Portaria GM/MS 2.436/2017).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com a PNAB 2017, a periodicidade das visitas domiciliares do ACS deve ser definida:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "de forma uniforme, com uma visita por ano para todas as famílias, sem distinção."
+    },
+    {
+     "letra": "B",
+     "texto": "pelo planejamento da equipe, conforme o risco e as necessidades de cada família."
+    },
+    {
+     "letra": "C",
+     "texto": "pelo próprio morador, que pode recusar qualquer visita independentemente do risco."
+    },
+    {
+     "letra": "D",
+     "texto": "pelo secretário de saúde, com base em calendário fixo igual para todos os bairros."
+    },
+    {
+     "letra": "E",
+     "texto": "pela empresa fornecedora de equipamentos, de acordo com o contrato firmado."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "As visitas são programadas pela equipe e intensificadas para quem precisa de acompanhamento mais próximo, como gestantes, recém-nascidos e pessoas acamadas. O critério é o risco, e não um calendário igual para todos.",
+   "aula": {
+    "titulo": "Frequência das visitas",
+    "texto": "A **frequência** das visitas é definida no **planejamento da equipe**, conforme **risco e necessidade**. **Gestantes, recém-nascidos, acamados e pessoas com condições crônicas** recebem visitas **mais frequentes**. Isso reflete a **equidade**.",
+    "exemplos": [
+     "Visita mensal à gestante de risco.",
+     "Famílias estáveis podem receber visitas mais espaçadas."
+    ],
+    "macete": "Visita: quem precisa mais, recebe mais.",
+    "atencao": "O planejamento da equipe é revisto conforme a situação da família."
+   },
+   "dica": "Considere quem planeja o trabalho e com base em quê.",
+   "dicaBolso": "Visitas: periodicidade pelo risco, planejada pela equipe.",
+   "fonte": "Autoral (Fuse Aprova). Base: PNAB 2017 (Portaria GM/MS 2.436/2017).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Lei nº 11.350/2006, a contratação de ACS e de ACE por vínculo temporário ou terceirizado é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "livre, a critério do gestor, sempre que faltarem candidatos aprovados no concurso."
+    },
+    {
+     "letra": "B",
+     "texto": "permitida sem restrições, desde que o contrato seja renovado a cada seis meses."
+    },
+    {
+     "letra": "C",
+     "texto": "vedada, salvo na hipótese de combate a surtos epidêmicos, na forma da lei aplicável."
+    },
+    {
+     "letra": "D",
+     "texto": "obrigatória, para que a prefeitura não precise manter quadro permanente de agentes."
+    },
+    {
+     "letra": "E",
+     "texto": "admitida apenas para agentes com ensino superior, em qualquer circunstância."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 16 veda a contratação temporária ou terceirizada de ACS e de ACE, com a única exceção do combate a surtos epidêmicos, nos termos da lei aplicável.",
+   "aula": {
+    "titulo": "Vedação de contratação precária",
+    "texto": "A lei **veda** a contratação **temporária ou terceirizada** de **ACS** e **ACE**, exceto em **combate a surtos epidêmicos**. A regra protege a **continuidade do vínculo** com a comunidade.",
+    "exemplos": [
+     "Prefeitura contratando agentes por empresa terceirizada: irregular.",
+     "Reforço temporário durante surto epidêmico: previsto em lei."
+    ],
+    "macete": "Agente: vínculo permanente; exceção, só surto.",
+    "atencao": "A exceção é restrita ao combate a surtos epidêmicos."
+   },
+   "dica": "Há uma única exceção prevista na lei.",
+   "dicaBolso": "ACS e ACE: sem vínculo temporário, salvo surto epidêmico.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 11.350/2006, art. 16.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 11.350/2006, os ACS e ACE admitidos pelos gestores locais do SUS submetem-se, em regra, ao regime jurídico:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "estatutário federal, em todas as hipóteses, sem exceção para Estados e Municípios."
+    },
+    {
+     "letra": "B",
+     "texto": "de contrato civil de prestação de serviços, sem vínculo empregatício algum."
+    },
+    {
+     "letra": "C",
+     "texto": "de cargo em comissão, de livre nomeação e exoneração pelo secretário."
+    },
+    {
+     "letra": "D",
+     "texto": "de estágio remunerado, com duração máxima de dois anos."
+    },
+    {
+     "letra": "E",
+     "texto": "da CLT, salvo se lei local do ente federado dispuser de outro regime."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A regra do art. 8º é a CLT, mas Estados, Distrito Federal e Municípios podem, por lei local, adotar regime jurídico diferente, como o estatutário.",
+   "aula": {
+    "titulo": "Regime jurídico",
+    "texto": "Os ACS e ACE admitidos pelos gestores locais do SUS seguem, em regra, a **CLT**. **Estados, DF e Municípios** podem, por **lei local**, instituir **outro regime**, como o **estatutário**.",
+    "exemplos": [
+     "Município com lei própria que cria cargo estatutário de ACS.",
+     "Município sem lei local: agentes celetistas."
+    ],
+    "macete": "Regra: CLT; lei local pode mudar.",
+    "atencao": "A seleção pública é exigida em qualquer regime."
+   },
+   "dica": "Considere qual regime é o padrão e quem pode alterá-lo.",
+   "dicaBolso": "Regime do ACS: CLT, salvo lei local.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 11.350/2006, art. 8º.",
+   "dificuldade": 2
+  }
+ ]
+}

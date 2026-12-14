@@ -1,0 +1,626 @@
+{
+ "assunto": "assistente-social-legislacao",
+ "nome": "Serviço Social: Lei 8.662, Código de Ética, LOAS e Estatuto da Igualdade Racial",
+ "cargos": [
+  "102"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Segundo a Lei 8.662/1993, constitui atribuição privativa do assistente social:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "prescrever medicamentos para usuários em acompanhamento nos serviços."
+    },
+    {
+     "letra": "B",
+     "texto": "realizar diagnóstico clínico de transtornos mentais nos usuários atendidos."
+    },
+    {
+     "letra": "C",
+     "texto": "realizar perícias técnicas, laudos e pareceres de Serviço Social."
+    },
+    {
+     "letra": "D",
+     "texto": "aplicar medidas socioeducativas aos adolescentes em conflito com a lei."
+    },
+    {
+     "letra": "E",
+     "texto": "representar judicialmente os usuários, como advogado de defesa nos processos."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 5º da Lei 8.662 lista as atribuições privativas do assistente social, como coordenar e avaliar planos e projetos, realizar vistorias, perícias técnicas, laudos e pareceres sobre matéria de Serviço Social e dirigir serviços técnicos de Serviço Social.",
+   "aula": {
+    "titulo": "Competências e atribuições privativas",
+    "texto": "O **art. 4º** lista as **competências** (que outras profissões também podem exercer em parte), como **elaborar e avaliar políticas sociais**, **orientar indivíduos e grupos** e **realizar estudos socioeconômicos**. O **art. 5º** lista as **atribuições privativas**, só do assistente social, como **perícias, laudos e pareceres sobre matéria de Serviço Social**, **supervisão de estágio** e **direção de serviços de Serviço Social**.",
+    "exemplos": [
+     "Parecer social sobre a concessão de benefício eventual.",
+     "Supervisão direta de estagiário de Serviço Social."
+    ],
+    "macete": "Art. 4º: competências; art. 5º: privativas.",
+    "atencao": "Privativa é aquela que só quem tem o título pode exercer."
+   },
+   "dica": "Procure a atividade ligada a laudos e pareceres de Serviço Social.",
+   "dicaBolso": "Art. 5º: perícias e laudos de Serviço Social são privativos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.662/1993 (regulamentação da profissão de Assistente Social)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a Lei 8.662/1993, compete ao Conselho Federal de Serviço Social (CFESS), como órgão normativo de grau superior:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "orientar, disciplinar, normatizar, fiscalizar e defender a profissão."
+    },
+    {
+     "letra": "B",
+     "texto": "organizar e manter o registro de cada assistente social no município."
+    },
+    {
+     "letra": "C",
+     "texto": "aplicar, em primeira instância, as sanções do Código de Ética."
+    },
+    {
+     "letra": "D",
+     "texto": "fixar as anuidades em assembleia da categoria de cada estado."
+    },
+    {
+     "letra": "E",
+     "texto": "executar os serviços sociais nas unidades dos municípios."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 8º coloca o CFESS como órgão normativo de grau superior e Tribunal Superior de Ética, que julga, em última instância, os recursos contra sanções dos CRESS. Os CRESS são órgãos executivos e de primeira instância.",
+   "aula": {
+    "titulo": "CFESS e CRESS",
+    "texto": "O **CFESS** é **órgão normativo de grau superior** e funciona como **Tribunal Superior de Ética Profissional**, julgando **em última instância** recursos contra sanções dos CRESS. Os **CRESS** são **órgãos executivos e de primeira instância**: mantêm o **registro**, **fiscalizam**, **aplicam as sanções** do Código de Ética e **fixam anuidades**.",
+    "exemplos": [
+     "Recurso contra sanção do CRESS julgado pelo CFESS.",
+     "Registro profissional emitido pelo CRESS do estado."
+    ],
+    "macete": "CFESS normatiza; CRESS executa.",
+    "atencao": "A primeira instância é o CRESS, e o CFESS fica com a última."
+   },
+   "dica": "Qual conselho define as normas gerais?",
+   "dicaBolso": "CFESS: normativo; CRESS: executivo e primeira instância.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.662/1993 (regulamentação da profissão de Assistente Social)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Entre os princípios fundamentais do Código de Ética do Assistente Social (1993), encontra-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a neutralidade política absoluta, que impede qualquer posicionamento diante de injustiças."
+    },
+    {
+     "letra": "B",
+     "texto": "a liberdade como valor ético central e a defesa dos direitos humanos."
+    },
+    {
+     "letra": "C",
+     "texto": "a atuação exclusiva em benefício da instituição empregadora, acima do interesse do usuário."
+    },
+    {
+     "letra": "D",
+     "texto": "a aceitação de práticas discriminatórias, desde que previstas em norma da instituição."
+    },
+    {
+     "letra": "E",
+     "texto": "a defesa da ordem vigente, com apoio de seus mecanismos de desigualdade."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O Código de 1993 tem como primeiros princípios o reconhecimento da liberdade como valor ético central (I) e a defesa intransigente dos direitos humanos, com recusa do arbítrio e do autoritarismo (II). Outros princípios são a ampliação da cidadania, o aprofundamento da democracia, a equidade e a justiça social e o combate a todas as formas de preconceito.",
+   "aula": {
+    "titulo": "Princípios do Código de Ética",
+    "texto": "O Código de 1993 parte de princípios como **liberdade** como **valor ético central**, **defesa intransigente dos direitos humanos**, **ampliação e consolidação da cidadania**, **democracia**, **equidade e justiça social**, **eliminação de preconceitos** e **compromisso com a qualidade dos serviços**. Também afirma a **opção por um projeto profissional** ligado a uma **nova ordem societária**, sem dominação de classe, etnia e gênero.",
+    "exemplos": [
+     "Recusar tratamento discriminatório a um usuário.",
+     "Defender o acesso universal a políticas sociais."
+    ],
+    "macete": "Código: liberdade e direitos humanos.",
+    "atencao": "O Código rejeita preconceitos e a neutralidade diante das injustiças."
+   },
+   "dica": "Procure o valor central do código.",
+   "dicaBolso": "Código: liberdade e defesa dos direitos humanos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Código de Ética do Assistente Social (Resolução CFESS 273/1993)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética, a quebra do sigilo profissional é admitida somente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "quando solicitada por qualquer autoridade, sem necessidade de fundamento."
+    },
+    {
+     "letra": "B",
+     "texto": "quando o assistente social julgar que isso ajudará na carreira."
+    },
+    {
+     "letra": "C",
+     "texto": "sempre que o usuário se recusar a cumprir as orientações do serviço."
+    },
+    {
+     "letra": "D",
+     "texto": "quando o empregador pedir informações para a avaliação do usuário."
+    },
+    {
+     "letra": "E",
+     "texto": "em caso grave que prejudique o usuário, terceiros ou a coletividade."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O sigilo protege o usuário em tudo o que o assistente social souber por causa do exercício profissional. Sua quebra só é admitida em situações cuja gravidade possa trazer prejuízo aos interesses do usuário, de terceiros e da coletividade, e a revelação deve ser restrita ao estritamente necessário.",
+   "aula": {
+    "titulo": "Sigilo profissional",
+    "texto": "O **sigilo** protege o **usuário**. Sua **quebra** só ocorre quando a **gravidade** da situação puder trazer **prejuízo** ao **próprio usuário**, a **terceiros** ou à **coletividade**, e a **revelação** deve ser **restrita** ao **estritamente necessário**. O assistente social **responde** pela quebra indevida, **ainda que** a solicitação venha de autoridade.",
+    "exemplos": [
+     "Informar o conselho tutelar de caso de violência grave contra criança.",
+     "Recusar-se a entregar prontuário social sem fundamento legal."
+    ],
+    "macete": "Sigilo: regra; quebra: gravidade.",
+    "atencao": "O pedido de uma autoridade, sozinho, não basta para quebrar o sigilo."
+   },
+   "dica": "Qual é o motivo que justifica quebrar o sigilo?",
+   "dicaBolso": "Sigilo: só se quebra em caso grave e necessário.",
+   "fonte": "Autoral (Fuse Aprova). Base: Código de Ética do Assistente Social (Resolução CFESS 273/1993)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a LOAS (Lei 8.742/1993), o Benefício de Prestação Continuada (BPC) é a garantia de um salário mínimo mensal à pessoa com deficiência e ao idoso com:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "60 anos ou mais, independentemente da renda e da situação familiar."
+    },
+    {
+     "letra": "B",
+     "texto": "70 anos ou mais, desde que tenham contribuído com a Previdência."
+    },
+    {
+     "letra": "C",
+     "texto": "65 anos ou mais, desde que sejam filiados a regime de previdência."
+    },
+    {
+     "letra": "D",
+     "texto": "65 anos ou mais e sem meios de manutenção própria ou familiar."
+    },
+    {
+     "letra": "E",
+     "texto": "55 anos ou mais, com renda familiar de até dois salários mínimos."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 20 da LOAS garante o BPC no valor de um salário mínimo à pessoa com deficiência e ao idoso com 65 anos ou mais que comprove não possuir meios de prover a própria manutenção nem de tê-la provida por sua família. A renda familiar per capita deve ser igual ou inferior a 1/4 do salário mínimo (o regulamento pode ampliar esse limite, nos termos do art. 20, § 11-A).",
+   "aula": {
+    "titulo": "BPC",
+    "texto": "O **BPC** é **benefício assistencial** (**não previdenciário**) de **um salário mínimo**. Destina-se a **idosos de 65 anos ou mais** e **pessoas com deficiência** em situação de **baixa renda** (renda familiar per capita de até **1/4 do salário mínimo**). **Não exige contribuição** ao INSS e **não dá direito** a 13º nem a pensão.",
+    "exemplos": [
+     "Idoso de 66 anos sem renda e sem contribuição ao INSS pode requerer o BPC.",
+     "Pessoa com deficiência de família de baixa renda."
+    ],
+    "macete": "BPC: 1 salário mínimo, sem contribuição.",
+    "atencao": "O BPC não é aposentadoria e não depende de contribuição."
+   },
+   "dica": "Lembre do critério de renda e da idade mínima do benefício.",
+   "dicaBolso": "BPC: idoso de 65+ ou pessoa com deficiência, baixa renda.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.742/1993 (LOAS)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na LOAS, a assistência social é definida como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "direito do cidadão e dever do Estado, de caráter não contributivo."
+    },
+    {
+     "letra": "B",
+     "texto": "favor do Estado, concedido a quem contribuir com a Previdência Social."
+    },
+    {
+     "letra": "C",
+     "texto": "obrigação exclusiva das entidades privadas, sem dever do poder público."
+    },
+    {
+     "letra": "D",
+     "texto": "política contributiva, mantida com as mensalidades dos usuários."
+    },
+    {
+     "letra": "E",
+     "texto": "benefício restrito a trabalhadores com carteira assinada em empresas."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 1º da LOAS define a assistência social como direito do cidadão e dever do Estado, política de seguridade social não contributiva, que provê os mínimos sociais por meio de ações integradas de iniciativa pública e da sociedade.",
+   "aula": {
+    "titulo": "Assistência social como direito",
+    "texto": "A **assistência social** integra a **seguridade social**, ao lado da **saúde** e da **previdência**. É **direito do cidadão** e **dever do Estado**, **não contributiva** e voltada a **quem dela necessitar**. Provê os **mínimos sociais** por **ações integradas** do poder público e da sociedade. Rege-se, entre outros, pela **universalização dos direitos sociais** e pela **primazia da responsabilidade do Estado**.",
+    "exemplos": [
+     "Atendimento no CRAS sem exigir contribuição.",
+     "Benefício eventual por nascimento ou morte."
+    ],
+    "macete": "Assistência: direito, não favor; sem contribuição.",
+    "atencao": "Quem precisa tem direito, e não precisa ter contribuído."
+   },
+   "dica": "Lembre da seguridade social: saúde, previdência e assistência.",
+   "dicaBolso": "LOAS: assistência é direito e dever do Estado.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.742/1993 (LOAS)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na organização do SUAS, a proteção social especial de alta complexidade compreende serviços como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "atividades de convivência para idosos e crianças, em grupos no CRAS."
+    },
+    {
+     "letra": "B",
+     "texto": "visitas de acompanhamento às famílias com a inclusão em programas de renda."
+    },
+    {
+     "letra": "C",
+     "texto": "orientação preventiva, com palestras em escolas e unidades de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "acolhimento institucional e familiar para quem foi afastado do convívio."
+    },
+    {
+     "letra": "E",
+     "texto": "atendimento individual de adolescente em liberdade assistida, sem afastamento."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A alta complexidade garante proteção integral a quem precisa ser afastado do convívio familiar ou comunitário, como em abrigos, casas-lares, república e famílias acolhedoras. A média complexidade atende famílias com direitos violados, mas sem rompimento dos vínculos.",
+   "aula": {
+    "titulo": "Complexidade da proteção especial",
+    "texto": "**Média complexidade** (**CREAS**): **famílias com direitos violados** e **vínculos mantidos** (PAEFI, abordagem social, medidas socioeducativas em meio aberto). **Alta complexidade**: **acolhimento** (**abrigo institucional, casa-lar, república, família acolhedora**) para quem foi **afastado do convívio**. A **proteção básica** (**CRAS**) é **preventiva**.",
+    "exemplos": [
+     "Abrigo institucional para criança afastada da família.",
+     "Família acolhedora que recebe adolescente por período determinado."
+    ],
+    "macete": "Alta complexidade: acolhimento.",
+    "atencao": "Medida em meio aberto é média complexidade."
+   },
+   "dica": "Alta complexidade é aquela com afastamento do convívio.",
+   "dicaBolso": "Alta complexidade: acolhimento institucional ou familiar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.742/1993 (LOAS)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Estatuto da Igualdade Racial (Lei 12.288/2010), considera-se população negra:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas as pessoas que se autodeclaram pretas, excluídas as pardas."
+    },
+    {
+     "letra": "B",
+     "texto": "as pessoas cuja ascendência africana seja comprovada por exame genético."
+    },
+    {
+     "letra": "C",
+     "texto": "pretos e pardos que se autodeclaram, conforme o quesito do IBGE."
+    },
+    {
+     "letra": "D",
+     "texto": "somente os descendentes de pessoas escravizadas, com certidão específica."
+    },
+    {
+     "letra": "E",
+     "texto": "todos os moradores de comunidades quilombolas, qualquer que seja sua origem."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 1º, parágrafo único, IV, define população negra como o conjunto de pessoas que se autodeclaram pretas e pardas, conforme o quesito cor ou raça usado pela Fundação IBGE, ou que adotam autodefinição análoga. A autodeclaração é o critério.",
+   "aula": {
+    "titulo": "População negra no Estatuto",
+    "texto": "O Estatuto da Igualdade Racial usa a **autodeclaração** e o **quesito cor ou raça do IBGE**: **população negra** é o conjunto de **pessoas pretas e pardas**. A lei busca garantir a **igualdade de oportunidades**, a **defesa dos direitos étnicos individuais, coletivos e difusos** e o **combate à discriminação** e a outras formas de **intolerância étnica**.",
+    "exemplos": [
+     "Pessoa que se autodeclara parda no censo integra a população negra.",
+     "Coleta do quesito cor ou raça nos cadastros públicos."
+    ],
+    "macete": "Negra = preta + parda (autodeclaração).",
+    "atencao": "Não se exige exame ou documento: vale a autodeclaração."
+   },
+   "dica": "Qual é o critério: autodeclaração ou comprovação?",
+   "dicaBolso": "População negra: pretos e pardos, por autodeclaração.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 12.288/2010 (Estatuto da Igualdade Racial)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O Estatuto da Igualdade Racial define discriminação racial ou étnico-racial como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas a agressão física motivada pela cor da pele da vítima."
+    },
+    {
+     "letra": "B",
+     "texto": "toda distinção, exclusão, restrição ou preferência baseada em raça, cor, descendência ou origem nacional ou étnica, que anule ou restrinja direitos."
+    },
+    {
+     "letra": "C",
+     "texto": "qualquer tratamento desigual, ainda que previsto em lei, de forma neutra."
+    },
+    {
+     "letra": "D",
+     "texto": "somente o ato de injúria cometido contra pessoa negra em local público."
+    },
+    {
+     "letra": "E",
+     "texto": "toda ação afirmativa que beneficie um grupo historicamente desfavorecido."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 1º, parágrafo único, I, define discriminação racial ou étnico-racial como toda distinção, exclusão, restrição ou preferência baseada em raça, cor, descendência ou origem nacional ou étnica que tenha por objeto anular ou restringir o reconhecimento, gozo ou exercício, em igualdade de condições, de direitos humanos e liberdades fundamentais. As ações afirmativas não são discriminação.",
+   "aula": {
+    "titulo": "Discriminação e ações afirmativas",
+    "texto": "**Discriminação racial** é a **distinção, exclusão, restrição ou preferência** por **raça, cor, descendência ou origem nacional ou étnica** que **anule ou restrinja direitos**. As **ações afirmativas** são **programas especiais** adotados pelo Estado e pela iniciativa privada para **corrigir desigualdades** e **promover a igualdade**, e **não** são discriminação.",
+    "exemplos": [
+     "Recusar aluguel de imóvel por causa da cor do inquilino.",
+     "Cotas em concursos e universidades como ação afirmativa."
+    ],
+    "macete": "Discriminação anula direitos; ação afirmativa corrige.",
+    "atencao": "A discriminação pode ser direta ou indireta, e não só agressão."
+   },
+   "dica": "Procure a definição ampla.",
+   "dicaBolso": "Discriminação racial: distinção que restringe direitos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 12.288/2010 (Estatuto da Igualdade Racial)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "No Estatuto da Pessoa Idosa (Lei 10.741/2003), é considerada idosa a pessoa com idade igual ou superior a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "65 anos."
+    },
+    {
+     "letra": "B",
+     "texto": "55 anos."
+    },
+    {
+     "letra": "C",
+     "texto": "70 anos."
+    },
+    {
+     "letra": "D",
+     "texto": "75 anos."
+    },
+    {
+     "letra": "E",
+     "texto": "60 anos."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 1º do Estatuto da Pessoa Idosa regula os direitos assegurados às pessoas com idade igual ou superior a 60 anos. Para o BPC, porém, exige-se 65 anos, e a prioridade especial vale para quem tem 80 anos ou mais.",
+   "aula": {
+    "titulo": "Idade e prioridades no Estatuto",
+    "texto": "A pessoa **idosa** tem **60 anos ou mais**. Há **prioridade** no atendimento e, dentro dela, **prioridade especial** para pessoas com **80 anos ou mais**. O Estatuto assegura **preferência** em serviços de saúde, **vagas de estacionamento (5%)** e **gratuidade** no transporte coletivo para quem tem **65 anos ou mais**.",
+    "exemplos": [
+     "Fila prioritária para pessoa de 62 anos.",
+     "Passe livre no transporte coletivo para quem tem 65 anos."
+    ],
+    "macete": "Idoso: 60; BPC e transporte: 65; prioridade especial: 80.",
+    "atencao": "Não confunda a idade do Estatuto (60) com a do BPC (65)."
+   },
+   "dica": "Atenção: o Estatuto e o BPC não usam a mesma idade.",
+   "dicaBolso": "Pessoa idosa: 60 anos ou mais.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 10.741/2003 (Estatuto da Pessoa Idosa)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com o Estatuto da Pessoa Idosa, a obrigação de assegurar à pessoa idosa, com absoluta prioridade, a efetivação de seus direitos é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas do Estado, pois a família não tem obrigação legal nenhuma."
+    },
+    {
+     "letra": "B",
+     "texto": "exclusiva das entidades de longa permanência, que assumem a responsabilidade."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas dos filhos, sem participação da sociedade e do poder público."
+    },
+    {
+     "letra": "D",
+     "texto": "do próprio idoso, que deve garantir seus direitos com o patrimônio."
+    },
+    {
+     "letra": "E",
+     "texto": "da família, da comunidade, da sociedade e do poder público."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 3º do Estatuto estabelece que é obrigação da família, da comunidade, da sociedade e do Poder Público assegurar à pessoa idosa, com absoluta prioridade, a efetivação do direito à vida, saúde, alimentação, educação, cultura, esporte, lazer, trabalho, cidadania, liberdade, dignidade, respeito e convivência familiar e comunitária.",
+   "aula": {
+    "titulo": "Prioridade absoluta da pessoa idosa",
+    "texto": "O **art. 3º** do Estatuto repete a lógica da **corresponsabilidade**: **família, comunidade, sociedade e poder público** devem garantir, com **absoluta prioridade**, os direitos da pessoa idosa. A prioridade inclui **atendimento preferencial**, **destinação de recursos** a políticas para idosos e **capacitação** de profissionais.",
+    "exemplos": [
+     "Atendimento preferencial em órgão público.",
+     "Política municipal de saúde voltada à pessoa idosa."
+    ],
+    "macete": "Idoso: prioridade absoluta e responsabilidade de todos.",
+    "atencao": "A obrigação é de todos, e a família não é a única responsável."
+   },
+   "dica": "Lembre que a prioridade absoluta é uma responsabilidade compartilhada, não de um só agente.",
+   "dicaBolso": "Estatuto: família, comunidade, sociedade e Estado.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 10.741/2003 (Estatuto da Pessoa Idosa)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A Lei 8.662/1993 prevê que o estágio supervisionado em Serviço Social:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pode ser supervisionado por profissional de qualquer área, sem registro no conselho."
+    },
+    {
+     "letra": "B",
+     "texto": "é feito por estudantes sob supervisão direta de assistente social."
+    },
+    {
+     "letra": "C",
+     "texto": "dispensa supervisão, por tratar-se de atividade de aprendizagem prática."
+    },
+    {
+     "letra": "D",
+     "texto": "é permitido somente a profissionais já formados, que atuam sem supervisão."
+    },
+    {
+     "letra": "E",
+     "texto": "é realizado em qualquer campo, sem credenciamento da unidade de ensino."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 14 da lei prevê que cabe às unidades de ensino credenciar e comunicar aos conselhos regionais os campos de estágio, e que somente estudantes de Serviço Social, sob supervisão direta de assistente social em pleno gozo de seus direitos profissionais, poderão realizar estágio.",
+   "aula": {
+    "titulo": "Estágio em Serviço Social",
+    "texto": "O **estágio** só é permitido a **estudantes de Serviço Social**, com **supervisão direta** de **assistente social** em **pleno gozo de seus direitos profissionais** (registrado no CRESS e sem impedimentos). A **unidade de ensino** credencia os **campos de estágio** e comunica ao **CRESS**. A **supervisão de estágio** é **atribuição privativa**.",
+    "exemplos": [
+     "Estagiária de Serviço Social acompanhada por assistente social do CRAS.",
+     "Instituição de ensino que comunica o campo de estágio ao CRESS."
+    ],
+    "macete": "Estágio: supervisão direta de assistente social.",
+    "atencao": "O supervisor deve ser assistente social registrado, e não qualquer profissional."
+   },
+   "dica": "Pense em quem supervisiona o estudante.",
+   "dicaBolso": "Estágio: supervisão direta de assistente social.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.662/1993 (regulamentação da profissão de Assistente Social)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Constituição Federal e a LOAS preveem que as ações governamentais na área da assistência social são organizadas com base em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "centralização na União, sem a participação dos estados nem dos municípios."
+    },
+    {
+     "letra": "B",
+     "texto": "execução privada exclusiva, sem controle social nem participação popular."
+    },
+    {
+     "letra": "C",
+     "texto": "execução apenas por entidades filantrópicas, sem financiamento público."
+    },
+    {
+     "letra": "D",
+     "texto": "descentralização e participação da população na formulação e no controle."
+    },
+    {
+     "letra": "E",
+     "texto": "gestão fechada, sem conselhos nem conferências de assistência social."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 204 da Constituição prevê a descentralização político-administrativa e a participação da população, por meio de organizações representativas, na formulação das políticas e no controle das ações em todos os níveis. A LOAS reforça isso com conselhos, conferências e fundos.",
+   "aula": {
+    "titulo": "Descentralização e controle social",
+    "texto": "A assistência social é **descentralizada**: a **coordenação e as normas gerais** ficam com a **União**; a **coordenação e a execução** dos programas, com os **estados e municípios**. A **participação popular** ocorre por **conselhos** (**CNAS** e conselhos estaduais e municipais) e **conferências**. O **financiamento** vem dos **fundos** de assistência social.",
+    "exemplos": [
+     "Conselho Municipal de Assistência Social com representantes da sociedade civil.",
+     "Conferência municipal para definir diretrizes da política."
+    ],
+    "macete": "Assistência: descentralizada e com controle social.",
+    "atencao": "Conselhos e conferências são instâncias de participação social."
+   },
+   "dica": "Pense em participação popular e na divisão entre os entes.",
+   "dicaBolso": "Assistência social: descentralização e participação popular.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.742/1993 (LOAS)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo os princípios do Código de Ética do Assistente Social, é contrária ao Código a conduta de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "discriminar o usuário por classe, etnia, religião ou orientação sexual."
+    },
+    {
+     "letra": "B",
+     "texto": "orientar o usuário sobre seus direitos e sobre os recursos disponíveis."
+    },
+    {
+     "letra": "C",
+     "texto": "garantir a participação do usuário nas decisões sobre o serviço."
+    },
+    {
+     "letra": "D",
+     "texto": "respeitar a autonomia do usuário e a liberdade de crença e de opinião."
+    },
+    {
+     "letra": "E",
+     "texto": "informar o usuário sobre direitos e sobre o andamento do atendimento."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O princípio XI do Código prevê o exercício do Serviço Social sem discriminar, nem ser discriminado, por classe social, gênero, etnia, religião, nacionalidade, orientação sexual, identidade de gênero, idade e condição física, e o princípio VI manda combater todas as formas de preconceito. Orientar e informar o usuário, garantir sua participação e respeitar sua autonomia são deveres do assistente social (art. 5º).",
+   "aula": {
+    "titulo": "Relações com usuários",
+    "texto": "O Código determina **respeito à diversidade**, **recusa a qualquer discriminação** e **valorização da autonomia** do usuário. O assistente social deve **informar** os **direitos**, **garantir a participação**, **respeitar o sigilo** e **não** impor **valores pessoais**, **crenças** ou **preferências** ao usuário. A **qualidade** do serviço também é **dever ético**.",
+    "exemplos": [
+     "Atender um usuário de forma respeitosa, sem juízo de valor.",
+     "Explicar com clareza os critérios de acesso ao benefício."
+    ],
+    "macete": "Vedado discriminar: respeito à diversidade.",
+    "atencao": "Impor crença ou valor pessoal ao usuário fere a autonomia."
+   },
+   "dica": "Procure a conduta que contraria os princípios do Código.",
+   "dicaBolso": "Código de Ética: sem discriminação (princípio XI).",
+   "fonte": "Autoral (Fuse Aprova). Base: Código de Ética do Assistente Social (Resolução CFESS 273/1993)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Carteira de Identificação Profissional do assistente social, expedida pelos Conselhos Regionais de Serviço Social (CRESS), segundo a Lei 8.662/1993:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "vale somente no estado do CRESS que a emitiu, sem validade em outros estados."
+    },
+    {
+     "letra": "B",
+     "texto": "é dispensável, pois o diploma de graduação já autoriza o exercício da profissão."
+    },
+    {
+     "letra": "C",
+     "texto": "serve de prova do exercício profissional e tem fé pública em todo o país."
+    },
+    {
+     "letra": "D",
+     "texto": "é emitida pelo Ministério do Trabalho, e não por um conselho profissional."
+    },
+    {
+     "letra": "E",
+     "texto": "tem validade de um ano e deve ser renovada a cada exercício por meio de taxa."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 17 prevê que a carteira expedida pelos CRESS serve de prova para o exercício profissional e tem fé pública em todo o território nacional. O registro no CRESS é exigido para o exercício da profissão, e o profissional pode atuar em todo o país.",
+   "aula": {
+    "titulo": "Registro e carteira profissional",
+    "texto": "O exercício da profissão exige **registro no CRESS** da região. A **Carteira de Identificação Profissional** **serve de prova** para o exercício profissional, funciona como **documento de identidade** e tem **fé pública em todo o território nacional**. Quem muda de estado deve fazer a **inscrição secundária** ou a **transferência** no novo CRESS.",
+    "exemplos": [
+     "Assistente social apresenta a carteira do CRESS ao ser contratado.",
+     "CRESS do estado emite a carteira após o registro do profissional."
+    ],
+    "macete": "Carteira do CRESS: prova e fé pública.",
+    "atencao": "A carteira é emitida pelo conselho e vale em todo o território."
+   },
+   "dica": "Pense em um documento com validade nacional e emitido pelo conselho.",
+   "dicaBolso": "Carteira do CRESS: fé pública em todo o país.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 8.662/1993 (regulamentação da profissão de Assistente Social)",
+   "dificuldade": 1
+  }
+ ]
+}

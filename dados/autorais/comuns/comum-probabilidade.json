@@ -1,0 +1,626 @@
+{
+ "assunto": "comum-probabilidade",
+ "nome": "Probabilidade e contagem",
+ "cargos": [
+  "todos"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Uma loja vende 4 modelos de camisa e 3 modelos de calça. De quantas maneiras diferentes uma pessoa pode escolher uma camisa e uma calça?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "7"
+    },
+    {
+     "letra": "B",
+     "texto": "9"
+    },
+    {
+     "letra": "C",
+     "texto": "12"
+    },
+    {
+     "letra": "D",
+     "texto": "14"
+    },
+    {
+     "letra": "E",
+     "texto": "24"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Pelo princípio fundamental da contagem: 4 × 3 = 12.",
+   "aula": {
+    "titulo": "Princípio fundamental da contagem",
+    "texto": "Se uma decisão pode ser tomada de **m** maneiras e outra, independente, de **n** maneiras, o total de possibilidades é **m × n**. Multiplicam-se as opções de cada etapa.",
+    "exemplos": [
+     "3 camisas e 2 calças: 3 × 2 = **6** combinações.",
+     "Senha de 2 dígitos (0 a 9) com repetição: 10 × 10 = **100**."
+    ],
+    "macete": "Etapas \"e\": **multiplica**. Alternativas \"ou\": soma.",
+    "atencao": "Se não pode repetir, diminua uma opção a cada etapa."
+   },
+   "dica": "Cada camisa combina com cada calça.",
+   "dicaBolso": "Etapas: **multiplique**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IEZZI, Gelson et al. Fundamentos de matemática elementar, v. 5: combinatória e probabilidade. São Paulo: Atual; DANTE, Luiz Roberto. Matemática: contexto e aplicações. São Paulo: Ática.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Uma senha de 3 dígitos é formada com algarismos de 0 a 9, sem repetição. Quantas senhas distintas podem ser formadas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "720"
+    },
+    {
+     "letra": "B",
+     "texto": "504"
+    },
+    {
+     "letra": "C",
+     "texto": "648"
+    },
+    {
+     "letra": "D",
+     "texto": "729"
+    },
+    {
+     "letra": "E",
+     "texto": "1000"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Há 10 opções para o 1º dígito, 9 para o 2º e 8 para o 3º: 10 × 9 × 8 = 720.",
+   "aula": {
+    "titulo": "Princípio fundamental da contagem",
+    "texto": "Se uma decisão pode ser tomada de **m** maneiras e outra, independente, de **n** maneiras, o total de possibilidades é **m × n**. Multiplicam-se as opções de cada etapa.",
+    "exemplos": [
+     "3 camisas e 2 calças: 3 × 2 = **6** combinações.",
+     "Senha de 2 dígitos (0 a 9) com repetição: 10 × 10 = **100**."
+    ],
+    "macete": "Etapas \"e\": **multiplica**. Alternativas \"ou\": soma.",
+    "atencao": "Se não pode repetir, diminua uma opção a cada etapa."
+   },
+   "dica": "A cada dígito, diminui uma opção.",
+   "dicaBolso": "Sem repetir: **10 × 9 × 8**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IEZZI, Gelson et al. Fundamentos de matemática elementar, v. 5: combinatória e probabilidade. São Paulo: Atual; DANTE, Luiz Roberto. Matemática: contexto e aplicações. São Paulo: Ática.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Quantos anagramas (permutações das letras) pode ter a palavra AMOR?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "12"
+    },
+    {
+     "letra": "B",
+     "texto": "16"
+    },
+    {
+     "letra": "C",
+     "texto": "48"
+    },
+    {
+     "letra": "D",
+     "texto": "256"
+    },
+    {
+     "letra": "E",
+     "texto": "24"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "As quatro letras são distintas: 4! = 4 × 3 × 2 × 1 = 24.",
+   "aula": {
+    "titulo": "Permutação simples",
+    "texto": "Permutar é **trocar a ordem** de elementos distintos. Com **n** elementos, há **n! = n × (n−1) × … × 1** ordens. Se há letras repetidas, divide-se por **fatorial de cada repetição**.",
+    "exemplos": [
+     "4 pessoas em fila: 4! = 24.",
+     "Anagramas de CASA: 4!/2! = **12**."
+    ],
+    "macete": "Todos entram e a ordem importa: **n!**.",
+    "atencao": "Repetição? Divida pelo fatorial da repetição."
+   },
+   "dica": "Todas as letras são diferentes.",
+   "dicaBolso": "Letras todas diferentes: **n!**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IEZZI, Gelson et al. Fundamentos de matemática elementar, v. 5: combinatória e probabilidade. São Paulo: Atual; DANTE, Luiz Roberto. Matemática: contexto e aplicações. São Paulo: Ática.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Quantos anagramas distintos podem ser formados com as letras da palavra CASA?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "6"
+    },
+    {
+     "letra": "B",
+     "texto": "12"
+    },
+    {
+     "letra": "C",
+     "texto": "8"
+    },
+    {
+     "letra": "D",
+     "texto": "16"
+    },
+    {
+     "letra": "E",
+     "texto": "24"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Há 4 letras, com A repetido duas vezes: 4!/2! = 24/2 = 12.",
+   "aula": {
+    "titulo": "Permutação simples",
+    "texto": "Permutar é **trocar a ordem** de elementos distintos. Com **n** elementos, há **n! = n × (n−1) × … × 1** ordens. Se há letras repetidas, divide-se por **fatorial de cada repetição**.",
+    "exemplos": [
+     "4 pessoas em fila: 4! = 24.",
+     "Anagramas de CASA: 4!/2! = **12**."
+    ],
+    "macete": "Todos entram e a ordem importa: **n!**.",
+    "atencao": "Repetição? Divida pelo fatorial da repetição."
+   },
+   "dica": "Há uma letra repetida.",
+   "dicaBolso": "Repetição: **divide pelo fatorial**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IEZZI, Gelson et al. Fundamentos de matemática elementar, v. 5: combinatória e probabilidade. São Paulo: Atual; DANTE, Luiz Roberto. Matemática: contexto e aplicações. São Paulo: Ática.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em um grupo de 6 pessoas, deseja-se formar uma comissão de 2 membros. Quantas comissões distintas é possível formar?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "8"
+    },
+    {
+     "letra": "B",
+     "texto": "12"
+    },
+    {
+     "letra": "C",
+     "texto": "30"
+    },
+    {
+     "letra": "D",
+     "texto": "15"
+    },
+    {
+     "letra": "E",
+     "texto": "36"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A ordem não importa: C(6,2) = (6 × 5)/(2 × 1) = 15.",
+   "aula": {
+    "titulo": "Combinação",
+    "texto": "Na **combinação**, escolhem-se **p** de **n** elementos e a **ordem não importa**: **C(n,p) = n!/[p!(n−p)!]**. É o arranjo dividido por **p!**.",
+    "exemplos": [
+     "C(6,2) = 6×5/2 = **15**.",
+     "C(5,3) = 5×4×3/(3×2×1) = **10**."
+    ],
+    "macete": "Grupo, comissão, time: **combinação**.",
+    "atencao": "C(n,p) = C(n, n−p)."
+   },
+   "dica": "Maria e João equivalem a João e Maria?",
+   "dicaBolso": "Ordem não importa: **combinação**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IEZZI, Gelson et al. Fundamentos de matemática elementar, v. 5: combinatória e probabilidade. São Paulo: Atual; DANTE, Luiz Roberto. Matemática: contexto e aplicações. São Paulo: Ática.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em uma corrida com 5 atletas, de quantas maneiras podem ser ocupadas as três primeiras posições (1º, 2º e 3º lugares) do pódio?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "10"
+    },
+    {
+     "letra": "B",
+     "texto": "15"
+    },
+    {
+     "letra": "C",
+     "texto": "120"
+    },
+    {
+     "letra": "D",
+     "texto": "60"
+    },
+    {
+     "letra": "E",
+     "texto": "125"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "A ordem importa (1º, 2º e 3º): 5 opções, depois 4, depois 3, ou seja, 5 × 4 × 3 = 60.",
+   "aula": {
+    "titulo": "Arranjo",
+    "texto": "No **arranjo** escolhem-se **p** de **n** elementos e a **ordem importa**: **A(n,p) = n!/(n−p)!**, ou seja, multiplicam-se p fatores decrescentes a partir de n.",
+    "exemplos": [
+     "Pódio com 5 corredores: 5 × 4 × 3 = **60**.",
+     "Presidente e secretário entre 8: 8 × 7 = **56**."
+    ],
+    "macete": "Ordem importa (1º, 2º, cargos): **arranjo**.",
+    "atencao": "Se a ordem não importa, é combinação."
+   },
+   "dica": "Primeiro, segundo e terceiro lugares são diferentes.",
+   "dicaBolso": "Pódio: **arranjo**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IEZZI, Gelson et al. Fundamentos de matemática elementar, v. 5: combinatória e probabilidade. São Paulo: Atual; DANTE, Luiz Roberto. Matemática: contexto e aplicações. São Paulo: Ática.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Ao lançar um dado comum, honesto, de seis faces numeradas de 1 a 6, qual é a probabilidade de sair um número múltiplo de 3?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1/6"
+    },
+    {
+     "letra": "B",
+     "texto": "1/3"
+    },
+    {
+     "letra": "C",
+     "texto": "1/4"
+    },
+    {
+     "letra": "D",
+     "texto": "1/2"
+    },
+    {
+     "letra": "E",
+     "texto": "2/3"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Os múltiplos de 3 são 3 e 6: 2 favoráveis em 6 possíveis = 2/6 = 1/3.",
+   "aula": {
+    "titulo": "Probabilidade simples",
+    "texto": "**Probabilidade = casos favoráveis ÷ casos possíveis**, com resultados igualmente prováveis. O resultado fica entre 0 e 1 (ou 0% e 100%). Simplifique sempre a fração.",
+    "exemplos": [
+     "Dado: sair par = 3/6 = **1/2**.",
+     "Moeda: sair cara = **1/2**."
+    ],
+    "macete": "Favoráveis em cima, possíveis embaixo.",
+    "atencao": "Conte bem o espaço amostral."
+   },
+   "dica": "Liste os múltiplos de 3 no dado.",
+   "dicaBolso": "Favoráveis ÷ possíveis.",
+   "fonte": "Autoral (Fuse Aprova). Base: IEZZI, Gelson et al. Fundamentos de matemática elementar, v. 5: combinatória e probabilidade. São Paulo: Atual; DANTE, Luiz Roberto. Matemática: contexto e aplicações. São Paulo: Ática.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Uma urna tem 5 bolas vermelhas, 3 azuis e 2 verdes. Retirando-se uma bola ao acaso, qual é a probabilidade de ela ser azul?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "3/10"
+    },
+    {
+     "letra": "B",
+     "texto": "3/7"
+    },
+    {
+     "letra": "C",
+     "texto": "1/3"
+    },
+    {
+     "letra": "D",
+     "texto": "2/5"
+    },
+    {
+     "letra": "E",
+     "texto": "3/5"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "São 3 bolas azuis em um total de 10: 3/10.",
+   "aula": {
+    "titulo": "Probabilidade simples",
+    "texto": "**Probabilidade = casos favoráveis ÷ casos possíveis**, com resultados igualmente prováveis. O resultado fica entre 0 e 1 (ou 0% e 100%). Simplifique sempre a fração.",
+    "exemplos": [
+     "Dado: sair par = 3/6 = **1/2**.",
+     "Moeda: sair cara = **1/2**."
+    ],
+    "macete": "Favoráveis em cima, possíveis embaixo.",
+    "atencao": "Conte bem o espaço amostral."
+   },
+   "dica": "Some todas as bolas.",
+   "dicaBolso": "Azuis ÷ total.",
+   "fonte": "Autoral (Fuse Aprova). Base: IEZZI, Gelson et al. Fundamentos de matemática elementar, v. 5: combinatória e probabilidade. São Paulo: Atual; DANTE, Luiz Roberto. Matemática: contexto e aplicações. São Paulo: Ática.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Duas moedas honestas são lançadas. Qual é a probabilidade de ambas darem cara?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1/8"
+    },
+    {
+     "letra": "B",
+     "texto": "1/3"
+    },
+    {
+     "letra": "C",
+     "texto": "1/4"
+    },
+    {
+     "letra": "D",
+     "texto": "1/2"
+    },
+    {
+     "letra": "E",
+     "texto": "3/4"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O espaço amostral tem 4 resultados (CC, CR, RC, RR, com C = cara e R = coroa); só um é duas caras: 1/4.",
+   "aula": {
+    "titulo": "Probabilidade simples",
+    "texto": "**Probabilidade = casos favoráveis ÷ casos possíveis**, com resultados igualmente prováveis. O resultado fica entre 0 e 1 (ou 0% e 100%). Simplifique sempre a fração.",
+    "exemplos": [
+     "Dado: sair par = 3/6 = **1/2**.",
+     "Moeda: sair cara = **1/2**."
+    ],
+    "macete": "Favoráveis em cima, possíveis embaixo.",
+    "atencao": "Conte bem o espaço amostral."
+   },
+   "dica": "Quantos resultados possíveis há com duas moedas?",
+   "dicaBolso": "Duas moedas: **4** resultados.",
+   "fonte": "Autoral (Fuse Aprova). Base: IEZZI, Gelson et al. Fundamentos de matemática elementar, v. 5: combinatória e probabilidade. São Paulo: Atual; DANTE, Luiz Roberto. Matemática: contexto e aplicações. São Paulo: Ática.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Um número é escolhido ao acaso entre os inteiros de 1 a 30. Qual é a probabilidade de ele ser múltiplo de 5?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1/10"
+    },
+    {
+     "letra": "B",
+     "texto": "1/6"
+    },
+    {
+     "letra": "C",
+     "texto": "1/3"
+    },
+    {
+     "letra": "D",
+     "texto": "1/30"
+    },
+    {
+     "letra": "E",
+     "texto": "1/5"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Os múltiplos de 5 são 5, 10, 15, 20, 25 e 30: seis números. 6/30 = 1/5.",
+   "aula": {
+    "titulo": "Probabilidade simples",
+    "texto": "**Probabilidade = casos favoráveis ÷ casos possíveis**, com resultados igualmente prováveis. O resultado fica entre 0 e 1 (ou 0% e 100%). Simplifique sempre a fração.",
+    "exemplos": [
+     "Dado: sair par = 3/6 = **1/2**.",
+     "Moeda: sair cara = **1/2**."
+    ],
+    "macete": "Favoráveis em cima, possíveis embaixo.",
+    "atencao": "Conte bem o espaço amostral."
+   },
+   "dica": "Conte os múltiplos de 5 até 30.",
+   "dicaBolso": "Conte os favoráveis e **simplifique** a fração.",
+   "fonte": "Autoral (Fuse Aprova). Base: IEZZI, Gelson et al. Fundamentos de matemática elementar, v. 5: combinatória e probabilidade. São Paulo: Atual; DANTE, Luiz Roberto. Matemática: contexto e aplicações. São Paulo: Ática.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A previsão indica 35% de chance de chuva amanhã. Qual é a probabilidade de não chover?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "35%"
+    },
+    {
+     "letra": "B",
+     "texto": "45%"
+    },
+    {
+     "letra": "C",
+     "texto": "55%"
+    },
+    {
+     "letra": "D",
+     "texto": "75%"
+    },
+    {
+     "letra": "E",
+     "texto": "65%"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O evento complementar tem probabilidade 100% − 35% = 65%.",
+   "aula": {
+    "titulo": "Evento complementar",
+    "texto": "A probabilidade de um evento **não** ocorrer é **1 − P(evento)**. A soma das probabilidades de ocorrer e de não ocorrer é **100%**.",
+    "exemplos": [
+     "Chuva 30% → sem chuva **70%**.",
+     "P = 1/5 → complementar = **4/5**."
+    ],
+    "macete": "Quanto falta para **100%**.",
+    "atencao": "Não confunda 35% com 0,35%."
+   },
+   "dica": "Quanto falta para 100%?",
+   "dicaBolso": "Não ocorrer: **100% − P**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IEZZI, Gelson et al. Fundamentos de matemática elementar, v. 5: combinatória e probabilidade. São Paulo: Atual; DANTE, Luiz Roberto. Matemática: contexto e aplicações. São Paulo: Ática.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De quantas maneiras 5 pessoas podem formar uma fila?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "24"
+    },
+    {
+     "letra": "B",
+     "texto": "25"
+    },
+    {
+     "letra": "C",
+     "texto": "120"
+    },
+    {
+     "letra": "D",
+     "texto": "60"
+    },
+    {
+     "letra": "E",
+     "texto": "625"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Permutação simples: 5! = 5 × 4 × 3 × 2 × 1 = 120.",
+   "aula": {
+    "titulo": "Permutação simples",
+    "texto": "Permutar é **trocar a ordem** de elementos distintos. Com **n** elementos, há **n! = n × (n−1) × … × 1** ordens. Se há letras repetidas, divide-se por **fatorial de cada repetição**.",
+    "exemplos": [
+     "4 pessoas em fila: 4! = 24.",
+     "Anagramas de CASA: 4!/2! = **12**."
+    ],
+    "macete": "Todos entram e a ordem importa: **n!**.",
+    "atencao": "Repetição? Divida pelo fatorial da repetição."
+   },
+   "dica": "Todas entram na fila e a ordem importa.",
+   "dicaBolso": "Todos na fila, ordem importa: **n!**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IEZZI, Gelson et al. Fundamentos de matemática elementar, v. 5: combinatória e probabilidade. São Paulo: Atual; DANTE, Luiz Roberto. Matemática: contexto e aplicações. São Paulo: Ática.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De uma prateleira com 5 livros distintos, deseja-se escolher 3 para levar. Quantas escolhas diferentes existem?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "15"
+    },
+    {
+     "letra": "B",
+     "texto": "10"
+    },
+    {
+     "letra": "C",
+     "texto": "20"
+    },
+    {
+     "letra": "D",
+     "texto": "60"
+    },
+    {
+     "letra": "E",
+     "texto": "125"
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A ordem não importa: C(5,3) = (5 × 4 × 3)/(3 × 2 × 1) = 10.",
+   "aula": {
+    "titulo": "Combinação",
+    "texto": "Na **combinação**, escolhem-se **p** de **n** elementos e a **ordem não importa**: **C(n,p) = n!/[p!(n−p)!]**. É o arranjo dividido por **p!**.",
+    "exemplos": [
+     "C(6,2) = 6×5/2 = **15**.",
+     "C(5,3) = 5×4×3/(3×2×1) = **10**."
+    ],
+    "macete": "Grupo, comissão, time: **combinação**.",
+    "atencao": "C(n,p) = C(n, n−p)."
+   },
+   "dica": "A ordem de escolha importa?",
+   "dicaBolso": "Ordem não importa: **combinação**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IEZZI, Gelson et al. Fundamentos de matemática elementar, v. 5: combinatória e probabilidade. São Paulo: Atual; DANTE, Luiz Roberto. Matemática: contexto e aplicações. São Paulo: Ática.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Lançam-se dois dados comuns e honestos. Qual é a probabilidade de a soma dos resultados ser 7?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1/12"
+    },
+    {
+     "letra": "B",
+     "texto": "1/9"
+    },
+    {
+     "letra": "C",
+     "texto": "7/36"
+    },
+    {
+     "letra": "D",
+     "texto": "1/6"
+    },
+    {
+     "letra": "E",
+     "texto": "1/3"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "São 36 resultados possíveis. Somam 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1), ou seja, 6 casos. 6/36 = 1/6.",
+   "aula": {
+    "titulo": "Probabilidade simples",
+    "texto": "**Probabilidade = casos favoráveis ÷ casos possíveis**, com resultados igualmente prováveis. O resultado fica entre 0 e 1 (ou 0% e 100%). Simplifique sempre a fração.",
+    "exemplos": [
+     "Dado: sair par = 3/6 = **1/2**.",
+     "Moeda: sair cara = **1/2**."
+    ],
+    "macete": "Favoráveis em cima, possíveis embaixo.",
+    "atencao": "Conte bem o espaço amostral."
+   },
+   "dica": "Conte os pares que somam 7.",
+   "dicaBolso": "Dois dados: **6 × 6** resultados possíveis.",
+   "fonte": "Autoral (Fuse Aprova). Base: IEZZI, Gelson et al. Fundamentos de matemática elementar, v. 5: combinatória e probabilidade. São Paulo: Atual; DANTE, Luiz Roberto. Matemática: contexto e aplicações. São Paulo: Ática.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Entre 8 candidatos, serão escolhidos um presidente e um secretário (cargos diferentes). De quantas maneiras isso pode ser feito?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "56"
+    },
+    {
+     "letra": "B",
+     "texto": "16"
+    },
+    {
+     "letra": "C",
+     "texto": "28"
+    },
+    {
+     "letra": "D",
+     "texto": "40"
+    },
+    {
+     "letra": "E",
+     "texto": "64"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A ordem importa: 8 opções para presidente e 7 para secretário: 8 × 7 = 56.",
+   "aula": {
+    "titulo": "Arranjo",
+    "texto": "No **arranjo** escolhem-se **p** de **n** elementos e a **ordem importa**: **A(n,p) = n!/(n−p)!**, ou seja, multiplicam-se p fatores decrescentes a partir de n.",
+    "exemplos": [
+     "Pódio com 5 corredores: 5 × 4 × 3 = **60**.",
+     "Presidente e secretário entre 8: 8 × 7 = **56**."
+    ],
+    "macete": "Ordem importa (1º, 2º, cargos): **arranjo**.",
+    "atencao": "Se a ordem não importa, é combinação."
+   },
+   "dica": "Presidente e secretário são cargos diferentes.",
+   "dicaBolso": "Cargos distintos: **arranjo**.",
+   "fonte": "Autoral (Fuse Aprova). Base: IEZZI, Gelson et al. Fundamentos de matemática elementar, v. 5: combinatória e probabilidade. São Paulo: Atual; DANTE, Luiz Roberto. Matemática: contexto e aplicações. São Paulo: Ática.",
+   "dificuldade": 2
+  }
+ ]
+}

@@ -1,0 +1,1656 @@
+{
+ "assunto": "saude-sus-basico",
+ "nome": "SUS e saúde pública (nível médio e fundamental)",
+ "cargos": [
+  "301",
+  "302",
+  "308",
+  "309",
+  "401",
+  "402"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "O Sistema Único de Saúde (SUS) é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "um plano privado de saúde pago apenas pelos trabalhadores com carteira assinada."
+    },
+    {
+     "letra": "B",
+     "texto": "um serviço de saúde dirigido somente às pessoas que não têm dinheiro para pagar."
+    },
+    {
+     "letra": "C",
+     "texto": "o sistema público de saúde do Brasil, gratuito e universal, que pertence a todos os cidadãos."
+    },
+    {
+     "letra": "D",
+     "texto": "um sistema que atende apenas casos de urgência nos hospitais das capitais."
+    },
+    {
+     "letra": "E",
+     "texto": "um convênio de saúde que cobra pelas consultas e pelos exames realizados."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O SUS é o sistema público de saúde brasileiro, garantido pela Constituição, com atendimento gratuito e universal. Não é plano privado, não é restrito aos pobres e não cobra pelos serviços.",
+   "aula": {
+    "titulo": "O que é o SUS",
+    "texto": "O **SUS** é o **sistema público de saúde** do Brasil. Atende **todas as pessoas**, **sem cobrar** pelo atendimento, e vai da **vacina** ao **transplante**. É mantido com **recursos públicos** da União, dos Estados e dos Municípios.",
+    "exemplos": [
+     "A vacina na UBS é gratuita.",
+     "O transplante de órgãos também é feito pelo SUS."
+    ],
+    "macete": "SUS: público, gratuito e para todos.",
+    "atencao": "O SUS não serve só para quem não tem plano de saúde: serve a todos."
+   },
+   "dica": "Pense em uma saúde que não depende de pagar.",
+   "dicaBolso": "SUS: saúde pública, de todos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, arts. 196 a 198; Lei nº 8.080/1990, art. 4º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O princípio da universalidade do SUS significa que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "todas as pessoas têm direito de ser atendidas, sem distinção."
+    },
+    {
+     "letra": "B",
+     "texto": "só as pessoas com carteira assinada podem ser atendidas."
+    },
+    {
+     "letra": "C",
+     "texto": "só quem mora no município pode usar os serviços de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "só as pessoas que pagam uma taxa mensal podem ser atendidas."
+    },
+    {
+     "letra": "E",
+     "texto": "só as crianças e os idosos podem usar os serviços."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Universalidade quer dizer que a saúde é direito de todos, sem exigir contribuição, renda ou carteira de trabalho. As alternativas erradas criam restrições que a lei não permite.",
+   "aula": {
+    "titulo": "Universalidade",
+    "texto": "**Universalidade** é o **direito de todos** ao atendimento. Ninguém pode ser **recusado** por não ter plano, **renda** ou **documento**. O SUS atende **brasileiros** e **estrangeiros**.",
+    "exemplos": [
+     "Pessoa sem documento recebe atendimento de urgência.",
+     "Morador de outra cidade é atendido em emergência."
+    ],
+    "macete": "Universal: todos entram.",
+    "atencao": "Não confunda universalidade (acesso de todos) com integralidade (cuidado completo)."
+   },
+   "dica": "Pense na palavra \"todos\".",
+   "dicaBolso": "Universalidade: saúde para todos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 7º, I.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O princípio da integralidade do SUS significa que a pessoa deve receber:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "atendimento apenas quando estiver gravemente doente e com risco de morte."
+    },
+    {
+     "letra": "B",
+     "texto": "somente vacinas e orientações de saúde, sem direito a tratamento ou a exames."
+    },
+    {
+     "letra": "C",
+     "texto": "somente consultas médicas, sem direito a exames, a medicamentos, a internação ou a acompanhamento posterior."
+    },
+    {
+     "letra": "D",
+     "texto": "atendimento somente em hospitais, nunca na unidade básica de saúde do bairro."
+    },
+    {
+     "letra": "E",
+     "texto": "cuidado completo, da prevenção ao tratamento e à reabilitação, conforme sua necessidade."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Integralidade é cuidar da pessoa por inteiro: prevenção, consulta, exame, tratamento, internação e reabilitação, quando necessários. Restringir a vacinas, consultas ou hospitais contradiz esse princípio.",
+   "aula": {
+    "titulo": "Integralidade",
+    "texto": "**Integralidade** é o **cuidado completo**: **promoção** da saúde, **prevenção**, **tratamento** e **reabilitação**. A pessoa é vista **por inteiro**, e não apenas pela doença.",
+    "exemplos": [
+     "A UBS acompanha o diabético e o encaminha a um especialista.",
+     "A criança recebe vacina, consulta e exames."
+    ],
+    "macete": "Integral: do preventivo ao tratamento.",
+    "atencao": "Não é apenas \"tudo para todos\": é o cuidado adequado a cada caso."
+   },
+   "dica": "Pense em \"completo\", do início ao fim.",
+   "dicaBolso": "Integralidade: cuidado completo.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 7º, II.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O princípio da equidade, no SUS, significa:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dar exatamente o mesmo atendimento a todos, mesmo que as necessidades sejam diferentes."
+    },
+    {
+     "letra": "B",
+     "texto": "dar mais a quem mais precisa, tratando de forma diferente as necessidades diferentes."
+    },
+    {
+     "letra": "C",
+     "texto": "atender primeiro quem tem mais dinheiro, mais contatos ou maior influência política."
+    },
+    {
+     "letra": "D",
+     "texto": "atender apenas quem chegou primeiro, sem exceção nem mesmo para os casos mais graves."
+    },
+    {
+     "letra": "E",
+     "texto": "atender somente quem mora perto da unidade de saúde, sem considerar a necessidade."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A equidade reconhece que as necessidades são diferentes e busca reduzir desigualdades, oferecendo mais a quem mais precisa. Tratar todos exatamente igual pode manter as desigualdades.",
+   "aula": {
+    "titulo": "Equidade",
+    "texto": "**Equidade** é **justiça** no cuidado: cada pessoa recebe **o que precisa**. Por isso, grupos de **maior risco** ou **vulnerabilidade** têm **prioridade** em algumas situações.",
+    "exemplos": [
+     "Gestante e idoso com prioridade na fila.",
+     "Mais visitas a uma família com bebê prematuro."
+    ],
+    "macete": "Equidade: mais para quem mais precisa.",
+    "atencao": "Equidade não é igualdade absoluta: considera as diferenças."
+   },
+   "dica": "Pense em quem tem mais risco ou necessidade.",
+   "dicaBolso": "Equidade: mais a quem mais precisa.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 7º, IV; Constituição Federal, art. 196.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O SUS é financiado com recursos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas das mensalidades pagas mensalmente pelos usuários que utilizam o sistema."
+    },
+    {
+     "letra": "B",
+     "texto": "somente de doações de empresas privadas e de entidades filantrópicas nacionais."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas do pagamento por consulta feito pelo paciente no ato do atendimento."
+    },
+    {
+     "letra": "D",
+     "texto": "da União, dos Estados e dos Municípios, provenientes de impostos e contribuições sociais."
+    },
+    {
+     "letra": "E",
+     "texto": "somente de recursos repassados pelos planos privados de saúde e pelas seguradoras."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O SUS é financiado pelos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, com recursos de impostos e contribuições sociais. Os usuários não pagam pelo atendimento.",
+   "aula": {
+    "titulo": "Financiamento do SUS",
+    "texto": "O dinheiro do SUS vem da **União**, dos **Estados** e dos **Municípios**, de **impostos e contribuições**. Os **Municípios** aplicam no mínimo **15%** da arrecadação de impostos em saúde e os **Estados**, **12%**.",
+    "exemplos": [
+     "O dinheiro de impostos paga vacinas e salários.",
+     "A prefeitura destina parte do orçamento à saúde."
+    ],
+    "macete": "SUS é pago por todos por meio de impostos.",
+    "atencao": "O atendimento é gratuito porque já foi financiado pelos impostos."
+   },
+   "dica": "Pense em quem arrecada impostos.",
+   "dicaBolso": "SUS: financiado por União, Estados e Municípios.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 198, § 1º; Lei Complementar nº 141/2012.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "No SUS, a descentralização significa que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "todas as decisões ficam concentradas no governo federal, que comanda cada unidade de saúde e cada equipe profissional."
+    },
+    {
+     "letra": "B",
+     "texto": "as responsabilidades são divididas entre as três esferas de governo, com papel central do município."
+    },
+    {
+     "letra": "C",
+     "texto": "os serviços de saúde são entregues a empresas privadas, que passam a administrá-los."
+    },
+    {
+     "letra": "D",
+     "texto": "as unidades de saúde passam a funcionar sem coordenação entre os níveis de governo."
+    },
+    {
+     "letra": "E",
+     "texto": "a população deixa de ter participação nas decisões da saúde e nos conselhos de saúde."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Descentralizar é distribuir o poder e as responsabilidades entre União, Estados e Municípios, aproximando a decisão da população. Isso não significa privatizar nem desorganizar.",
+   "aula": {
+    "titulo": "Descentralização",
+    "texto": "**Descentralizar** é **dividir responsabilidades** entre **União, Estados e Municípios**. O **município** cuida da **atenção básica** e dos serviços **mais próximos** da população; o **estado** apoia e coordena; a **União** formula políticas e financia.",
+    "exemplos": [
+     "A UBS é gerida pela prefeitura.",
+     "O estado apoia o município com serviços de maior complexidade."
+    ],
+    "macete": "Descentralizar: cada esfera faz a sua parte.",
+    "atencao": "Descentralização não é o mesmo que privatização."
+   },
+   "dica": "Pense em levar a gestão para perto das pessoas.",
+   "dicaBolso": "Descentralização: município no centro do cuidado.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 198, I; Lei nº 8.080/1990, arts. 7º, IX, e 9º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Os Conselhos de Saúde existem para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "executar diretamente os serviços de saúde e contratar os profissionais das unidades básicas."
+    },
+    {
+     "letra": "B",
+     "texto": "cobrar taxas de manutenção dos usuários do SUS e repassar os valores à prefeitura."
+    },
+    {
+     "letra": "C",
+     "texto": "substituir o trabalho dos profissionais de saúde nas unidades e nos hospitais públicos."
+    },
+    {
+     "letra": "D",
+     "texto": "permitir que a comunidade participe das decisões e fiscalize o uso dos recursos da saúde."
+    },
+    {
+     "letra": "E",
+     "texto": "definir os preços dos medicamentos vendidos nas farmácias privadas e nas drogarias."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O Conselho de Saúde é instância de participação da comunidade e de controle social, que ajuda a formular a política e a fiscalizar a execução, inclusive o uso do dinheiro. Ele não executa serviços nem cobra taxas.",
+   "aula": {
+    "titulo": "Participação da comunidade",
+    "texto": "O **Conselho de Saúde** reúne **usuários**, **trabalhadores**, **gestores** e **prestadores**. Os **usuários** ocupam **metade das vagas**. A **Conferência de Saúde**, a cada **quatro anos**, propõe diretrizes para a política.",
+    "exemplos": [
+     "Reunião aberta do conselho para discutir o orçamento da saúde.",
+     "Conferência municipal para definir prioridades."
+    ],
+    "macete": "Conselho: povo participa e fiscaliza.",
+    "atencao": "Controle social é o direito da comunidade de acompanhar o uso do dinheiro público."
+   },
+   "dica": "Pense em participação popular.",
+   "dicaBolso": "Conselho: comunidade decide e fiscaliza.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.142/1990, art. 1º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Nos Conselhos de Saúde, os representantes dos usuários devem ocupar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "metade das vagas."
+    },
+    {
+     "letra": "B",
+     "texto": "um quarto das vagas."
+    },
+    {
+     "letra": "C",
+     "texto": "um décimo das vagas."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas uma vaga de suplente."
+    },
+    {
+     "letra": "E",
+     "texto": "três quartos das vagas."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A representação dos usuários é paritária em relação aos demais segmentos somados, ou seja, 50% das vagas. A outra metade é dividida entre governo, prestadores e trabalhadores da saúde.",
+   "aula": {
+    "titulo": "Composição dos conselhos",
+    "texto": "**Usuários**: **50%** das vagas. **Trabalhadores**: **25%**. **Gestores e prestadores**: **25%**. Assim a **comunidade** tem peso nas decisões.",
+    "exemplos": [
+     "Num conselho de 12 membros, 6 são usuários.",
+     "Os demais 6 dividem-se entre trabalhadores, governo e prestadores."
+    ],
+    "macete": "Usuários: metade do conselho.",
+    "atencao": "Metade é a regra mínima do conjunto dos demais segmentos."
+   },
+   "dica": "Pense em equilíbrio entre usuários e todos os demais.",
+   "dicaBolso": "Conselho: 50% usuários.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.142/1990, art. 1º, § 4º; Resolução CNS nº 453/2012.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A Unidade Básica de Saúde (UBS) é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "um hospital especializado em cirurgias de alta complexidade e em transplantes."
+    },
+    {
+     "letra": "B",
+     "texto": "um laboratório destinado apenas à análise de exames de sangue e de urina da região."
+    },
+    {
+     "letra": "C",
+     "texto": "uma farmácia de uso exclusivo dos servidores municipais e de seus dependentes."
+    },
+    {
+     "letra": "D",
+     "texto": "um serviço que funciona somente em caso de epidemias e de campanhas de vacinação."
+    },
+    {
+     "letra": "E",
+     "texto": "a principal porta de entrada do usuário no SUS, mais próxima de onde as pessoas vivem."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A UBS é a principal porta de entrada e oferece consultas, vacinas, pré-natal, curativos, acompanhamento de doenças crônicas e outras ações, próximo da residência do usuário.",
+   "aula": {
+    "titulo": "UBS",
+    "texto": "A **UBS** faz **consultas**, **vacinas**, **pré-natal**, **curativos**, **acompanhamento de hipertensos e diabéticos**, **saúde bucal** e **educação em saúde**. Resolve **a maioria** dos problemas e **encaminha** os casos mais complexos.",
+    "exemplos": [
+     "Gestante faz o pré-natal na UBS do bairro.",
+     "Idoso recebe a vacina da gripe na UBS."
+    ],
+    "macete": "UBS: o primeiro lugar a procurar.",
+    "atencao": "A UBS resolve a maioria dos casos, mas encaminha o que for mais complexo."
+   },
+   "dica": "Pense no posto do seu bairro.",
+   "dicaBolso": "UBS: porta de entrada do SUS.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção Básica (Portaria de Consolidação GM/MS nº 2/2017, Anexo XXII), art. 3º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A equipe de Saúde da Família é formada, no mínimo, por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas por um médico e um recepcionista, sem profissionais de enfermagem ou agentes."
+    },
+    {
+     "letra": "B",
+     "texto": "somente por cirurgiões e anestesistas, com apoio de instrumentadores cirúrgicos."
+    },
+    {
+     "letra": "C",
+     "texto": "médico, enfermeiro, auxiliar ou técnico de enfermagem e agente comunitário de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas por assistentes administrativos e porteiros, sem profissionais de saúde."
+    },
+    {
+     "letra": "E",
+     "texto": "somente por farmacêuticos e laboratoristas, sem médicos, enfermeiros ou agentes."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A equipe mínima da ESF inclui médico, enfermeiro, auxiliar ou técnico de enfermagem e agente comunitário de saúde. Outros profissionais, como os de saúde bucal e de combate às endemias, podem integrar a equipe.",
+   "aula": {
+    "titulo": "Equipe de Saúde da Família",
+    "texto": "A **ESF** atua com **equipe multiprofissional**: **médico**, **enfermeiro**, **técnico ou auxiliar de enfermagem** e **agente comunitário de saúde**. Pode ter **equipe de saúde bucal** e **agentes de combate às endemias**.",
+    "exemplos": [
+     "O enfermeiro faz o pré-natal e a puericultura.",
+     "O ACS visita as famílias."
+    ],
+    "macete": "ESF: médico, enfermeiro, técnico e ACS.",
+    "atencao": "A equipe atende a população do território, com vínculo."
+   },
+   "dica": "Pense em quem cuida da família na UBS.",
+   "dicaBolso": "ESF: equipe multiprofissional.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção Básica (Portaria de Consolidação GM/MS nº 2/2017, Anexo XXII), art. 3º, composição das equipes.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O agente comunitário de saúde (ACS) tem como uma de suas principais funções:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "realizar cirurgias de pequeno porte nas residências, com material próprio da unidade."
+    },
+    {
+     "letra": "B",
+     "texto": "prescrever medicamentos controlados para os moradores da microárea de sua responsabilidade, sem avaliação médica."
+    },
+    {
+     "letra": "C",
+     "texto": "fazer a ligação entre a comunidade e a equipe de saúde, com visitas domiciliares e orientações."
+    },
+    {
+     "letra": "D",
+     "texto": "fiscalizar o preço dos produtos vendidos nas farmácias e nos mercados do bairro."
+    },
+    {
+     "letra": "E",
+     "texto": "substituir o médico e o enfermeiro nas consultas realizadas na unidade básica de saúde."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O ACS mora na comunidade, visita as famílias, cadastra moradores, orienta sobre saúde e leva as necessidades da população à equipe. Ele não prescreve nem realiza cirurgias.",
+   "aula": {
+    "titulo": "Agente comunitário de saúde",
+    "texto": "O **ACS** **cadastra** as famílias, faz **visitas domiciliares**, **orienta** sobre vacinas, pré-natal e doenças, **identifica riscos** e **avisa a equipe**. Ele é o **elo** entre a **comunidade** e a **unidade de saúde**.",
+    "exemplos": [
+     "O ACS avisa que a vacina da criança está atrasada.",
+     "O ACS informa à equipe sobre uma gestante sem pré-natal."
+    ],
+    "macete": "ACS: ponte entre a casa e a UBS.",
+    "atencao": "O ACS orienta e acompanha, mas não faz procedimentos privativos de outras profissões."
+   },
+   "dica": "Pense em quem visita as casas do bairro.",
+   "dicaBolso": "ACS: elo entre a comunidade e a equipe.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção Básica (Portaria de Consolidação GM/MS nº 2/2017, Anexo XXII), atribuições do agente comunitário de saúde; Lei nº 13.595/2018.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O agente de combate às endemias (ACE) atua principalmente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "no controle de doenças transmitidas por vetores, como a dengue, eliminando criadouros."
+    },
+    {
+     "letra": "B",
+     "texto": "na realização de partos domiciliares nas comunidades rurais e ribeirinhas do município e das cidades vizinhas."
+    },
+    {
+     "letra": "C",
+     "texto": "na aplicação de injeções de rotina em todos os moradores do bairro onde trabalha."
+    },
+    {
+     "letra": "D",
+     "texto": "no atendimento de urgências em unidades de pronto atendimento e em ambulâncias."
+    },
+    {
+     "letra": "E",
+     "texto": "no controle financeiro e contábil das unidades básicas de saúde do município."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O ACE trabalha na prevenção e no controle de endemias e doenças transmitidas por vetores, como a dengue: visita imóveis, orienta moradores, identifica e elimina criadouros e faz tratamento focal quando necessário.",
+   "aula": {
+    "titulo": "Agente de combate às endemias",
+    "texto": "O **ACE** **visita imóveis**, **orienta** sobre **água parada**, **elimina criadouros** do mosquito e **aplica larvicida** quando indicado. Atua com a **vigilância** e as **equipes de saúde da família**.",
+    "exemplos": [
+     "O ACE encontra pneus com água e orienta o morador.",
+     "O ACE visita pontos estratégicos, como ferros-velhos."
+    ],
+    "macete": "ACE: caça o criadouro do mosquito.",
+    "atencao": "O ACE e o ACS têm funções diferentes, mas trabalham em parceria."
+   },
+   "dica": "Pense em quem combate dengue nas casas.",
+   "dicaBolso": "ACE: controle de vetores e endemias.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.595/2018; Política Nacional de Atenção Básica (Portaria de Consolidação GM/MS nº 2/2017, Anexo XXII), atribuições do ACE.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O número de telefone do Serviço de Atendimento Móvel de Urgência (SAMU), que presta socorro em situações de urgência e emergência, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "190."
+    },
+    {
+     "letra": "B",
+     "texto": "193."
+    },
+    {
+     "letra": "C",
+     "texto": "180."
+    },
+    {
+     "letra": "D",
+     "texto": "199."
+    },
+    {
+     "letra": "E",
+     "texto": "192."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O SAMU é acionado pelo número 192. O 190 é da Polícia Militar, o 193 é do Corpo de Bombeiros e o 180 é a Central de Atendimento à Mulher. O 199 é o número da Defesa Civil.",
+   "aula": {
+    "titulo": "SAMU 192",
+    "texto": "O **SAMU** presta **socorro** em **urgências** com **ambulâncias** e equipes. **192** = SAMU, **193** = Bombeiros, **190** = Polícia Militar, **199** = Defesa Civil, **180** = Central de Atendimento à Mulher.",
+    "exemplos": [
+     "Parada cardiorrespiratória em casa: ligar 192.",
+     "Acidente de trânsito com vítima: ligar 192 ou 193."
+    ],
+    "macete": "192 para saúde, 193 para bombeiros, 190 para polícia.",
+    "atencao": "Ligar logo ao perceber sinais de gravidade, sem esperar."
+   },
+   "dica": "Lembre-se do número que a saúde usa.",
+   "dicaBolso": "SAMU: 192.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção às Urgências e Rede de Atenção às Urgências e Emergências (Ministério da Saúde).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "As Unidades de Pronto Atendimento (UPA 24 horas) têm como objetivo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "realizar apenas a vacinação de rotina e as campanhas de imunização das crianças e dos adultos."
+    },
+    {
+     "letra": "B",
+     "texto": "atender urgências e emergências de média complexidade, a qualquer hora do dia ou da noite."
+    },
+    {
+     "letra": "C",
+     "texto": "acompanhar as gestantes de risco habitual durante todo o pré-natal, em consultas agendadas."
+    },
+    {
+     "letra": "D",
+     "texto": "realizar apenas consultas agendadas para doenças crônicas, como hipertensão e diabetes."
+    },
+    {
+     "letra": "E",
+     "texto": "distribuir medicamentos de uso contínuo para toda a população cadastrada no município."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A UPA funciona 24 horas e atende urgências e emergências de média complexidade, como febre alta, fraturas e crises hipertensivas. A vacinação e o acompanhamento de rotina são feitos na UBS.",
+   "aula": {
+    "titulo": "UPA 24 horas",
+    "texto": "A **UPA** atende **urgências** de **média complexidade**, **24 horas** por dia. Ela fica **entre** a **UBS** e o **hospital** na rede. Casos mais graves são **estabilizados** e **encaminhados**.",
+    "exemplos": [
+     "Pessoa com fratura é atendida na UPA.",
+     "Paciente com dor torácica é estabilizado e transferido."
+    ],
+    "macete": "UPA: urgência, a qualquer hora.",
+    "atencao": "A UBS cuida da rotina; a UPA, da urgência."
+   },
+   "dica": "Pense em \"pronto\" e em \"24 horas\".",
+   "dicaBolso": "UPA: urgência 24 horas.",
+   "fonte": "Autoral (Fuse Aprova). Base: Política Nacional de Atenção às Urgências (Portaria de Consolidação GM/MS nº 3/2017, Anexo III).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A vacina protege a pessoa porque:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cura imediatamente a doença que a pessoa já tem, em poucas horas após a aplicação da dose."
+    },
+    {
+     "letra": "B",
+     "texto": "substitui o uso de qualquer medicamento no tratamento de doenças infecciosas e de doenças crônicas."
+    },
+    {
+     "letra": "C",
+     "texto": "elimina todos os germes presentes no corpo, inclusive os que causam outras doenças."
+    },
+    {
+     "letra": "D",
+     "texto": "estimula o organismo a produzir defesas contra uma doença, sem que a pessoa precise adoecer."
+    },
+    {
+     "letra": "E",
+     "texto": "impede que a pessoa tenha qualquer contato com os agentes causadores de doenças."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "As vacinas estimulam o sistema imunológico a produzir anticorpos e memória, de modo que, ao entrar em contato com o agente, o corpo reage rapidamente. Elas previnem, e não curam doenças já instaladas.",
+   "aula": {
+    "titulo": "Como a vacina funciona",
+    "texto": "A vacina **apresenta** ao corpo o **agente** (inteiro, em parte ou **enfraquecido**) para que ele **aprenda a se defender**. Ela **previne** doenças e, com **alta cobertura**, **protege a comunidade**.",
+    "exemplos": [
+     "Vacina da gripe reduz formas graves da doença.",
+     "Vacina contra a poliomielite evita sequelas."
+    ],
+    "macete": "Vacina prepara a defesa antes da doença.",
+    "atencao": "Vacina não trata quem já está doente: ela previne."
+   },
+   "dica": "Pense em treinar as defesas do corpo.",
+   "dicaBolso": "Vacina: defesa antes da doença.",
+   "fonte": "Autoral (Fuse Aprova). Base: Programa Nacional de Imunizações e Calendário Nacional de Vacinação do Ministério da Saúde, conceitos de imunização.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A caderneta (ou cartão) de vacinação serve para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "guardar apenas o resultado dos exames laboratoriais feitos na rede pública."
+    },
+    {
+     "letra": "B",
+     "texto": "registrar as vacinas aplicadas, com data e lote, e controlar as doses que faltam."
+    },
+    {
+     "letra": "C",
+     "texto": "comprovar a quitação de impostos municipais e de taxas de serviços de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "substituir o documento de identidade da criança em todas as situações civis."
+    },
+    {
+     "letra": "E",
+     "texto": "registrar somente as consultas médicas particulares realizadas pela família."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A caderneta registra as vacinas aplicadas e as datas, ajudando a controlar o esquema. É importante guardá-la e levá-la a todas as consultas, e ela também está disponível em formato digital.",
+   "aula": {
+    "titulo": "Caderneta de vacinação",
+    "texto": "A **caderneta** registra **vacinas**, **datas** e **lotes** e indica a **próxima dose**. É um **documento de saúde** que deve ser **guardado a vida inteira**. Também pode ser consultada no **aplicativo** do Ministério da Saúde.",
+    "exemplos": [
+     "Levar a caderneta na consulta de rotina.",
+     "Conferir doses atrasadas e vacinar na UBS."
+    ],
+    "macete": "Caderneta: o histórico das vacinas.",
+    "atencao": "A vacinação também se registra no sistema de informação do PNI."
+   },
+   "dica": "Pense em um registro pessoal da vacinação.",
+   "dicaBolso": "Caderneta: registro das vacinas.",
+   "fonte": "Autoral (Fuse Aprova). Base: Programa Nacional de Imunizações e Calendário Nacional de Vacinação do Ministério da Saúde, caderneta de vacinação.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Para manter a qualidade, as vacinas devem ser guardadas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "em freezer, na temperatura de -18 °C, junto com os alimentos."
+    },
+    {
+     "letra": "B",
+     "texto": "na bancada da sala de vacinação, em temperatura ambiente."
+    },
+    {
+     "letra": "C",
+     "texto": "em armário fechado, longe da luz, sem controle de temperatura."
+    },
+    {
+     "letra": "D",
+     "texto": "em geladeira própria, na temperatura de 2 °C a 8 °C, sem congelar."
+    },
+    {
+     "letra": "E",
+     "texto": "em caixa de isopor sem gelo, durante todo o expediente."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "As vacinas precisam de refrigeração controlada, entre 2 °C e 8 °C. O congelamento ou o calor excessivo reduzem sua eficácia. Por isso a geladeira da vacina é exclusiva e tem controle diário da temperatura.",
+   "aula": {
+    "titulo": "Conservação das vacinas",
+    "texto": "A **rede de frio** mantém as vacinas de **2 °C a 8 °C**. A geladeira é **exclusiva** para vacinas e a **temperatura** é **registrada diariamente**. **Vacina congelada ou aquecida** pode **perder o efeito**.",
+    "exemplos": [
+     "Registrar a temperatura da geladeira no início e no fim do dia.",
+     "Transportar vacinas em caixa térmica com gelo reciclável."
+    ],
+    "macete": "Vacina: geladeira própria, entre 2 e 8.",
+    "atencao": "Alimentos, remédios e vacinas não devem dividir a mesma geladeira."
+   },
+   "dica": "Pense em uma geladeira comum, mas sem congelar.",
+   "dicaBolso": "Vacina: 2 °C a 8 °C.",
+   "fonte": "Autoral (Fuse Aprova). Base: Manual de Rede de Frio do Programa Nacional de Imunizações, Ministério da Saúde.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A vacina BCG, aplicada em recém-nascidos, ajuda a proteger contra:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as formas graves de tuberculose."
+    },
+    {
+     "letra": "B",
+     "texto": "a dengue e a febre amarela urbana."
+    },
+    {
+     "letra": "C",
+     "texto": "a gripe e a covid-19 nos adultos."
+    },
+    {
+     "letra": "D",
+     "texto": "o sarampo e a caxumba nas crianças."
+    },
+    {
+     "letra": "E",
+     "texto": "a hepatite A e a hepatite C."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A BCG protege contra as formas mais graves de tuberculose nas crianças, como a meníngea e a miliar. As outras doenças têm vacinas próprias, ou não possuem vacina no calendário infantil.",
+   "aula": {
+    "titulo": "Vacina BCG",
+    "texto": "A **BCG** é aplicada **ao nascer** e protege contra as **formas graves de tuberculose**. No local da aplicação, aparece uma **cicatriz** que indica que a vacina \"pegou\".",
+    "exemplos": [
+     "Bebê recebe BCG na maternidade.",
+     "A cicatriz no braço direito é sinal de vacinação."
+    ],
+    "macete": "BCG: bebê, tuberculose grave.",
+    "atencao": "A BCG não evita todos os casos de tuberculose no adulto."
+   },
+   "dica": "Pense na doença que ataca os pulmões.",
+   "dicaBolso": "BCG: tuberculose grave.",
+   "fonte": "Autoral (Fuse Aprova). Base: Programa Nacional de Imunizações e Calendário Nacional de Vacinação do Ministério da Saúde, vacina BCG.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A vacina tríplice viral protege a criança contra:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tétano, difteria e coqueluche."
+    },
+    {
+     "letra": "B",
+     "texto": "dengue, zika e chikungunya."
+    },
+    {
+     "letra": "C",
+     "texto": "hepatite A, hepatite B e hepatite C."
+    },
+    {
+     "letra": "D",
+     "texto": "pólio, febre amarela e raiva."
+    },
+    {
+     "letra": "E",
+     "texto": "sarampo, caxumba e rubéola."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A tríplice viral protege contra três doenças virais: sarampo, caxumba e rubéola. O sarampo é muito contagioso e a vacinação é a principal forma de evitar surtos.",
+   "aula": {
+    "titulo": "Tríplice viral",
+    "texto": "A **tríplice viral** protege contra **sarampo**, **caxumba** e **rubéola**. O **sarampo** é uma das doenças **mais contagiosas** que existem, e ele pode causar **complicações graves**, como **pneumonia**.",
+    "exemplos": [
+     "Surto de sarampo: vacinar quem não tem a vacina.",
+     "Mulheres em idade fértil devem evitar a rubéola na gestação."
+    ],
+    "macete": "Tríplice viral: sarampo, caxumba e rubéola.",
+    "atencao": "Tríplice é o número de doenças, e viral indica que são vírus."
+   },
+   "dica": "Pense nas três doenças de que o nome fala.",
+   "dicaBolso": "Tríplice viral: três doenças.",
+   "fonte": "Autoral (Fuse Aprova). Base: Programa Nacional de Imunizações e Calendário Nacional de Vacinação do Ministério da Saúde, vacina tríplice viral.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A vacina contra o HPV é importante porque ajuda a prevenir:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a dengue e a febre amarela, doenças transmitidas por mosquitos."
+    },
+    {
+     "letra": "B",
+     "texto": "a gripe e a pneumonia, doenças respiratórias comuns no inverno."
+    },
+    {
+     "letra": "C",
+     "texto": "o câncer do colo do útero e outras doenças causadas por esse vírus."
+    },
+    {
+     "letra": "D",
+     "texto": "a tuberculose e a hanseníase, doenças causadas por bactérias."
+    },
+    {
+     "letra": "E",
+     "texto": "a diarreia e a verminose, doenças ligadas à falta de saneamento."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O HPV é um vírus transmitido por contato sexual, associado ao câncer do colo do útero e a outros cânceres e verrugas genitais. A vacina é oferecida gratuitamente no SUS conforme o calendário.",
+   "aula": {
+    "titulo": "Vacina HPV",
+    "texto": "O **HPV** é **transmitido por via sexual**. A vacina **previne** o **câncer do colo do útero** e outras doenças relacionadas. O ideal é vacinar **antes do início da vida sexual**, e o **calendário** define as idades e as doses.",
+    "exemplos": [
+     "Adolescente vacinada na UBS ou na escola.",
+     "Mulheres adultas continuam fazendo o exame preventivo."
+    ],
+    "macete": "HPV: vacina que previne câncer.",
+    "atencao": "A vacina não substitui o exame preventivo na idade indicada."
+   },
+   "dica": "Pense em um câncer que a vacina ajuda a evitar.",
+   "dicaBolso": "HPV: vacina contra câncer do colo do útero.",
+   "fonte": "Autoral (Fuse Aprova). Base: Programa Nacional de Imunizações e Calendário Nacional de Vacinação do Ministério da Saúde, vacina HPV.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A dengue é transmitida:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pelo contato direto com a pessoa doente, por abraços e apertos de mão."
+    },
+    {
+     "letra": "B",
+     "texto": "pela água contaminada com fezes e pelo uso de esgoto não tratado."
+    },
+    {
+     "letra": "C",
+     "texto": "pela picada da fêmea do mosquito Aedes aegypti infectada com o vírus."
+    },
+    {
+     "letra": "D",
+     "texto": "pelo consumo de carne mal passada e de alimentos crus contaminados."
+    },
+    {
+     "letra": "E",
+     "texto": "pelo ar, por meio de gotículas da tosse e do espirro de pessoas doentes."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A dengue é transmitida pela picada da fêmea do Aedes aegypti infectada. Não se transmite pelo contato direto com o doente, pela água ou pelos alimentos.",
+   "aula": {
+    "titulo": "Transmissão da dengue",
+    "texto": "A **fêmea** do **Aedes aegypti** transmite os vírus da **dengue**, da **chikungunya** e da **zika**. O mosquito é **escuro com listras brancas**, **pica de dia** e **põe ovos em água limpa e parada**.",
+    "exemplos": [
+     "Pessoa picada por mosquito infectado pode adoecer em poucos dias.",
+     "O doente não passa a dengue diretamente para outra pessoa."
+    ],
+    "macete": "Dengue: o mosquito transmite, a pessoa não.",
+    "atencao": "O mosquito macho não pica."
+   },
+   "dica": "Pense no inseto responsável pela doença.",
+   "dicaBolso": "Dengue: Aedes aegypti.",
+   "fonte": "Autoral (Fuse Aprova). Base: Diretrizes Nacionais para a Prevenção e Controle de Epidemias de Dengue (Ministério da Saúde), transmissão e vetor.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Para eliminar criadouros do Aedes aegypti, o morador deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "evitar água parada em pneus, vasos e garrafas e manter as caixas-d'água tampadas."
+    },
+    {
+     "letra": "B",
+     "texto": "deixar baldes e garrafas destampados no quintal para a água da chuva escoar."
+    },
+    {
+     "letra": "C",
+     "texto": "acumular pneus no quintal para venda futura, sem cobertura contra a chuva."
+    },
+    {
+     "letra": "D",
+     "texto": "manter os pratos de vasos de plantas sempre cheios de água, trocando-a só uma vez por mês."
+    },
+    {
+     "letra": "E",
+     "texto": "deixar a piscina sem tratamento e sem cobertura durante o inverno e a primavera."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O mosquito se reproduz em água parada. Por isso a prevenção consiste em eliminar os recipientes que acumulam água, virar garrafas e baldes, colocar areia nos pratos de plantas e tampar caixas-d'água.",
+   "aula": {
+    "titulo": "Eliminar criadouros",
+    "texto": "**Tampar** caixas-d'água e tonéis, **guardar** pneus e garrafas **virados** ou cobertos, **trocar a água** dos vasos **ou usar areia** nos pratos, **limpar** calhas e **tratar** piscinas. Os **mutirões** de limpeza ajudam.",
+    "exemplos": [
+     "Colocar areia nos pratos dos vasos.",
+     "Cobrir pneus guardados."
+    ],
+    "macete": "Sem água parada, sem mosquito.",
+    "atencao": "O ovo do mosquito resiste meses sem água: bucha e calha merecem atenção."
+   },
+   "dica": "Pense em tudo que pode juntar água da chuva.",
+   "dicaBolso": "Dengue: acabe com a água parada.",
+   "fonte": "Autoral (Fuse Aprova). Base: Diretrizes Nacionais para a Prevenção e Controle de Epidemias de Dengue (Ministério da Saúde), controle do vetor.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "São sinais de alerta da dengue, que exigem atendimento médico imediato:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "coceira nos olhos, espirros frequentes e coriza clara por vários dias seguidos."
+    },
+    {
+     "letra": "B",
+     "texto": "tosse seca, dor de garganta e rouquidão que duram poucos dias, sem febre alta."
+    },
+    {
+     "letra": "C",
+     "texto": "dor no joelho após atividade física, cansaço leve e dor muscular nas pernas."
+    },
+    {
+     "letra": "D",
+     "texto": "manchas brancas na pele, queda de cabelo e unhas quebradiças há várias semanas."
+    },
+    {
+     "letra": "E",
+     "texto": "dor abdominal intensa e contínua, vômitos persistentes, sangramentos e sonolência."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Dor abdominal intensa, vômitos persistentes, sangramentos, sonolência ou irritabilidade, queda de pressão e acúmulo de líquidos são sinais de alerta que indicam risco de dengue grave, e a pessoa precisa de atendimento imediato.",
+   "aula": {
+    "titulo": "Sinais de alerta da dengue",
+    "texto": "**Sinais de alerta**: **dor abdominal intensa e contínua**, **vômitos persistentes**, **sangramentos** (gengiva, nariz), **sonolência ou irritabilidade**, **queda da pressão** e **diminuição da urina**. Eles aparecem em geral **quando a febre cai**.",
+    "exemplos": [
+     "Criança com febre que cai e fica muito sonolenta: levar à unidade.",
+     "Idoso com sangramento na gengiva: procurar atendimento."
+    ],
+    "macete": "Febre baixou e piorou? É sinal de alerta.",
+    "atencao": "O período mais perigoso costuma ser quando a febre cede."
+   },
+   "dica": "Pense nos sinais de gravidade, e não nos sintomas comuns de gripe.",
+   "dicaBolso": "Dengue: dor forte, vômitos e sangramento = alerta.",
+   "fonte": "Autoral (Fuse Aprova). Base: Diretrizes Nacionais para a Prevenção e Controle de Epidemias de Dengue (Ministério da Saúde), sinais de alarme.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em caso de suspeita de dengue, o que a pessoa deve fazer em relação aos medicamentos e à hidratação?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tomar aspirina e anti-inflamatórios para baixar a febre rapidamente e aliviar as dores."
+    },
+    {
+     "letra": "B",
+     "texto": "beber bastante líquido, procurar a unidade de saúde e evitar aspirina e anti-inflamatórios."
+    },
+    {
+     "letra": "C",
+     "texto": "evitar líquidos, para não piorar o inchaço e os vômitos, e aguardar em casa."
+    },
+    {
+     "letra": "D",
+     "texto": "tomar antibióticos por conta própria, para evitar complicações bacterianas."
+    },
+    {
+     "letra": "E",
+     "texto": "ficar sem beber água até a febre ceder completamente e o apetite voltar."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Na dengue, a hidratação é fundamental. Aspirina e anti-inflamatórios aumentam o risco de sangramento e devem ser evitados. Antibióticos não tratam a dengue, que é causada por vírus.",
+   "aula": {
+    "titulo": "Cuidados na suspeita de dengue",
+    "texto": "**Hidratar**: água, soro, sucos e sopas. **Repouso**. **Não usar AAS (aspirina)** nem **anti-inflamatórios**, por **risco de sangramento**. A febre e a dor podem ser tratadas com **paracetamol ou dipirona**, **sob orientação**. **Procurar a unidade** para avaliação.",
+    "exemplos": [
+     "Pessoa com febre, dor atrás dos olhos e manchas: tomar líquido e ir à UBS.",
+     "Evitar medicamentos \"para dor\" sem orientação."
+    ],
+    "macete": "Dengue: muito líquido, nada de aspirina.",
+    "atencao": "Antibiótico não trata dengue, porque a causa é um vírus."
+   },
+   "dica": "Pense no cuidado com os líquidos e no risco de alguns remédios comuns.",
+   "dicaBolso": "Dengue: hidrate e evite aspirina.",
+   "fonte": "Autoral (Fuse Aprova). Base: Diretrizes Nacionais para a Prevenção e Controle de Epidemias de Dengue (Ministério da Saúde), manejo clínico e orientações ao paciente.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Além da dengue, o mosquito Aedes aegypti também pode transmitir:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a malária e a doença de Chagas."
+    },
+    {
+     "letra": "B",
+     "texto": "a leptospirose e a esquistossomose."
+    },
+    {
+     "letra": "C",
+     "texto": "a hanseníase e a tuberculose."
+    },
+    {
+     "letra": "D",
+     "texto": "a febre chikungunya e a zika."
+    },
+    {
+     "letra": "E",
+     "texto": "a raiva e a leishmaniose."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O Aedes aegypti transmite dengue, febre chikungunya, zika e a febre amarela urbana. A malária é transmitida por mosquito do gênero Anopheles, a doença de Chagas pelo barbeiro, e as demais doenças têm outros meios de transmissão.",
+   "aula": {
+    "titulo": "Doenças do Aedes aegypti",
+    "texto": "O **Aedes aegypti** transmite **dengue**, **chikungunya**, **zika** e a **febre amarela urbana**. **Malária**: **Anopheles**. **Chagas**: **barbeiro**. **Leishmaniose visceral**: **flebotomíneo** (\"mosquito-palha\"). **Leptospirose**: **urina de rato**.",
+    "exemplos": [
+     "O combate ao mosquito reduz várias doenças ao mesmo tempo.",
+     "A zika na gestação pode causar microcefalia."
+    ],
+    "macete": "Aedes: dengue, chikungunya e zika.",
+    "atencao": "Cada doença tem seu vetor: associe o nome ao transmissor."
+   },
+   "dica": "Pense nas \"doenças da mesma família\" do mosquito.",
+   "dicaBolso": "Aedes: dengue, zika e chikungunya.",
+   "fonte": "Autoral (Fuse Aprova). Base: Diretrizes Nacionais para a Prevenção e Controle de Epidemias de Dengue (Ministério da Saúde), arboviroses.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A forma correta de higienizar as mãos com água e sabão deve durar, em média:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "de 5 a 10 segundos, apenas com água corrente, sem sabão."
+    },
+    {
+     "letra": "B",
+     "texto": "de 40 a 60 segundos, esfregando todas as superfícies das mãos."
+    },
+    {
+     "letra": "C",
+     "texto": "de 1 a 2 segundos, apenas enxaguando as mãos sob a torneira."
+    },
+    {
+     "letra": "D",
+     "texto": "de 15 minutos, esfregando as mãos com escova nas unhas e nos dedos."
+    },
+    {
+     "letra": "E",
+     "texto": "de 5 minutos, usando álcool a 100% em gel e esfregando só a palma."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A higienização das mãos com água e sabão deve durar de 40 a 60 segundos, com fricção de palmas, dorso, espaços entre os dedos, polegares, unhas e punhos. Com álcool em gel, a fricção dura de 20 a 30 segundos.",
+   "aula": {
+    "titulo": "Higiene das mãos",
+    "texto": "**Água e sabão**: **40 a 60 s**. **Álcool em gel (70%)**: **20 a 30 s**, se as mãos **não** estiverem **visivelmente sujas**. Lavar **palmas, dorso, entre os dedos, polegares, unhas e punhos**.",
+    "exemplos": [
+     "Lavar as mãos antes de preparar alimentos.",
+     "Usar álcool em gel entre pacientes quando as mãos estão limpas."
+    ],
+    "macete": "Mãos: 40 a 60 segundos com água e sabão.",
+    "atencao": "Mãos sujas de sangue ou terra pedem água e sabão, e não só álcool."
+   },
+   "dica": "Pense em quase um minuto de fricção.",
+   "dicaBolso": "Mãos limpas: 40 a 60 segundos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Protocolo de higiene das mãos (Ministério da Saúde e Anvisa).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Entre as situações em que se deve lavar as mãos estão:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "somente quando as mãos estiverem visivelmente cheias de sujeira."
+    },
+    {
+     "letra": "B",
+     "texto": "somente no início do dia, ao acordar, antes do café da manhã."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas ao entrar em unidades hospitalares ou em consultórios."
+    },
+    {
+     "letra": "D",
+     "texto": "antes de preparar ou comer alimentos e depois de usar o banheiro."
+    },
+    {
+     "letra": "E",
+     "texto": "somente depois de tocar em animais de estimação e em plantas."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Lavar as mãos antes de preparar e consumir alimentos e depois de usar o banheiro é recomendação básica para evitar diarreias, verminoses e outras infecções, entre outros momentos como após tossir, espirrar ou tocar em lixo.",
+   "aula": {
+    "titulo": "Quando lavar as mãos",
+    "texto": "**Lavar**: **antes** de cozinhar, comer e dar de comer a crianças; **depois** de usar o banheiro, trocar fraldas, tocar em lixo, animais e dinheiro; ao **chegar da rua**; após **tossir ou espirrar**.",
+    "exemplos": [
+     "Lavar as mãos depois de trocar a fralda.",
+     "Lavar as mãos ao chegar da rua."
+    ],
+    "macete": "Antes de comer e depois do banheiro: mãos limpas.",
+    "atencao": "Mãos que parecem limpas também podem transmitir germes."
+   },
+   "dica": "Pense nos momentos de contato com alimentos e dejetos.",
+   "dicaBolso": "Lavou as mãos? Evitou muita doença.",
+   "fonte": "Autoral (Fuse Aprova). Base: Guia de prevenção de doenças transmitidas por alimentos e água (Ministério da Saúde); Lei nº 8.080/1990, art. 6º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Para tornar a água de consumo mais segura em casa, quando não há água tratada, uma das medidas recomendadas é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ferver a água ou usar hipoclorito de sódio, respeitando o tempo de ação do produto."
+    },
+    {
+     "letra": "B",
+     "texto": "coar a água em pano limpo e beber logo em seguida, sem outro tratamento."
+    },
+    {
+     "letra": "C",
+     "texto": "deixar a água descansando por cinco minutos no copo para que os germes decantem."
+    },
+    {
+     "letra": "D",
+     "texto": "adicionar sal de cozinha e açúcar à água do poço, na proporção de uma colher."
+    },
+    {
+     "letra": "E",
+     "texto": "colocar a água em garrafa transparente no sol por apenas alguns minutos."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A água pode ser tornada segura pela fervura, pela filtração adequada ou pela desinfecção com hipoclorito de sódio a 2,5% (duas gotas por litro, aguardando 30 minutos). Coar em pano não elimina microrganismos.",
+   "aula": {
+    "titulo": "Água segura em casa",
+    "texto": "**Fervura**: ferver a água, mantendo a fervura pelo tempo recomendado pela vigilância. **Hipoclorito de sódio 2,5%**: **2 gotas por litro** e aguardar **30 minutos**. **Filtros** adequados reduzem impurezas. **Caixa-d'água**: **limpeza a cada seis meses**.",
+    "exemplos": [
+     "Em enchente, usar hipoclorito na água de beber.",
+     "Limpar a caixa-d'água e manter a tampa fechada."
+    ],
+    "macete": "Água suspeita: ferver ou clorar.",
+    "atencao": "Água com aspecto limpo ainda pode estar contaminada."
+   },
+   "dica": "Pense em medidas que eliminam germes.",
+   "dicaBolso": "Água segura: ferva ou use cloro.",
+   "fonte": "Autoral (Fuse Aprova). Base: Manual de Boas Práticas de Saneamento e orientações de desinfecção da água para consumo (Ministério da Saúde/Funasa).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A leptospirose é uma doença que pode ser adquirida:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pela picada do mosquito Aedes aegypti infectado, em áreas urbanas."
+    },
+    {
+     "letra": "B",
+     "texto": "pelo contato com saliva de pessoas doentes em ambiente fechado."
+    },
+    {
+     "letra": "C",
+     "texto": "pelo consumo de leite pasteurizado e de frutas lavadas com água tratada."
+    },
+    {
+     "letra": "D",
+     "texto": "pela mordida de morcegos hematófagos em áreas urbanas e rurais."
+    },
+    {
+     "letra": "E",
+     "texto": "por contato com água ou lama de enchentes contaminadas pela urina de ratos."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A leptospirose é causada por bactéria eliminada na urina de animais, em especial ratos. A infecção ocorre pelo contato da pele ferida ou mucosas com água, lama ou alimentos contaminados, principalmente após enchentes.",
+   "aula": {
+    "titulo": "Leptospirose",
+    "texto": "A **leptospirose** é causada por **bactéria** presente na **urina de ratos**. Aumenta no **período de chuvas e enchentes**. **Sintomas**: **febre, dor muscular (panturrilhas), dor de cabeça**, às vezes **icterícia**. **Prevenção**: **evitar contato com água de enchente** e controlar roedores.",
+    "exemplos": [
+     "Quem caminhou em água de enchente e tem febre e dor nas pernas deve buscar atendimento.",
+     "Guardar alimentos fechados reduz atrativos para ratos."
+    ],
+    "macete": "Enchente + rato = leptospirose.",
+    "atencao": "Procure atendimento mesmo que a exposição tenha sido há poucos dias."
+   },
+   "dica": "Pense em chuva forte e em roedores.",
+   "dicaBolso": "Leptospirose: água de enchente com urina de rato.",
+   "fonte": "Autoral (Fuse Aprova). Base: Guia de Vigilância em Saúde (Ministério da Saúde), leptospirose.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Uma pessoa que tem tosse por três semanas ou mais deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tomar xarope por conta própria, até a tosse passar por completo."
+    },
+    {
+     "letra": "B",
+     "texto": "esperar que a tosse desapareça sozinha, sem fazer exames."
+    },
+    {
+     "letra": "C",
+     "texto": "procurar a unidade de saúde para investigar a possibilidade de tuberculose."
+    },
+    {
+     "letra": "D",
+     "texto": "permanecer em casa por três meses, sem nenhuma avaliação de saúde."
+    },
+    {
+     "letra": "E",
+     "texto": "usar antibiótico que sobrou de tratamento anterior, sem consulta médica."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Tosse por três semanas ou mais caracteriza o sintomático respiratório, que deve ser avaliado na unidade de saúde com exames para investigar tuberculose. O tratamento e o diagnóstico são gratuitos no SUS.",
+   "aula": {
+    "titulo": "Tosse prolongada e tuberculose",
+    "texto": "**Sintomático respiratório**: tosse por **3 semanas ou mais**. A **tuberculose** é transmitida por **gotículas** e tem **tratamento** gratuito no SUS, com duração de **6 meses**, em geral. O tratamento **não deve ser interrompido**, mesmo que os sintomas melhorem.",
+    "exemplos": [
+     "Pessoa com tosse há um mês faz o exame de escarro.",
+     "O tratamento supervisionado ajuda a concluir o esquema."
+    ],
+    "macete": "Tosse por 3 semanas: investigar tuberculose.",
+    "atencao": "O tratamento incompleto favorece resistência da bactéria."
+   },
+   "dica": "Pense em quanto tempo uma tosse pode durar antes de ser investigada.",
+   "dicaBolso": "Tosse por 3 semanas ou mais: procure a UBS.",
+   "fonte": "Autoral (Fuse Aprova). Base: Manual de Recomendações para o Controle da Tuberculose no Brasil (Ministério da Saúde).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A hanseníase pode ser suspeitada quando a pessoa apresenta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "coceira intensa na pele com a presença de bolhas após contato com plantas."
+    },
+    {
+     "letra": "B",
+     "texto": "dor de cabeça e febre acima de 39 °C por dois dias, com dor no corpo."
+    },
+    {
+     "letra": "C",
+     "texto": "manchas na pele com perda de sensibilidade ao calor, ao toque ou à dor."
+    },
+    {
+     "letra": "D",
+     "texto": "tosse com expectoração, suor noturno e perda de peso por semanas."
+    },
+    {
+     "letra": "E",
+     "texto": "vômitos e diarreia por um ou dois dias após a ingestão de alimentos."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A hanseníase se manifesta com manchas ou áreas da pele com alteração da sensibilidade, às vezes com formigamento e dormência. Tem tratamento e cura, gratuitos no SUS, e o diagnóstico precoce evita sequelas.",
+   "aula": {
+    "titulo": "Hanseníase",
+    "texto": "**Sinais**: **manchas** esbranquiçadas ou avermelhadas **com perda de sensibilidade**, **formigamento**, **dormência** e **nódulos**. Tem **cura** e o **tratamento é gratuito**. **O diagnóstico precoce** evita **deformidades**. A **vigilância dos contatos** é importante.",
+    "exemplos": [
+     "Mancha que não dói quando é tocada merece avaliação.",
+     "Familiares e contatos são examinados pela equipe."
+    ],
+    "macete": "Mancha sem sensibilidade: pense em hanseníase.",
+    "atencao": "A hanseníase tem cura e não é transmitida pelo simples toque."
+   },
+   "dica": "Pense no sentido do tato.",
+   "dicaBolso": "Hanseníase: mancha sem sensibilidade.",
+   "fonte": "Autoral (Fuse Aprova). Base: Guia de Vigilância em Saúde (Ministério da Saúde), hanseníase.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Quando uma pessoa é mordida por cão ou gato, a conduta correta é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "lavar o ferimento com água e sabão em abundância e procurar uma unidade de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "colocar café, pó ou terra sobre o ferimento para estancar o sangue e evitar infecção."
+    },
+    {
+     "letra": "C",
+     "texto": "esperar alguns dias para ver se o animal adoece, sem lavar a ferida."
+    },
+    {
+     "letra": "D",
+     "texto": "aplicar álcool e cobrir com curativo apertado, sem procurar atendimento."
+    },
+    {
+     "letra": "E",
+     "texto": "fazer um torniquete acima do ferimento e aguardar em casa a evolução do quadro."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A limpeza imediata com água e sabão reduz o risco de infecção pelo vírus da raiva, e a avaliação em unidade de saúde define a necessidade de vacina e soro. Não se deve colocar substâncias no ferimento nem esperar.",
+   "aula": {
+    "titulo": "Acidente com animal e raiva",
+    "texto": "Após **mordida**, **arranhão** ou **lambedura** de animal: **lave bem com água e sabão**, **procure a unidade de saúde** e, se possível, **observe o animal** por 10 dias. A **vacinação** de **cães e gatos** nas campanhas **previne a raiva**.",
+    "exemplos": [
+     "Pessoa mordida por morcego procura a UBS imediatamente.",
+     "Cães e gatos vacinados contra a raiva a cada campanha."
+    ],
+    "macete": "Mordida: água e sabão e unidade de saúde.",
+    "atencao": "A raiva humana é quase sempre fatal, e por isso a avaliação não pode esperar."
+   },
+   "dica": "Pense na limpeza imediata e na avaliação profissional.",
+   "dicaBolso": "Mordida de animal: lave e procure a UBS.",
+   "fonte": "Autoral (Fuse Aprova). Base: Normas Técnicas de Profilaxia da Raiva Humana (Ministério da Saúde).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Para reduzir o risco de hipertensão arterial e de doenças do coração, é recomendado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aumentar o consumo de sal e de alimentos industrializados e ultraprocessados."
+    },
+    {
+     "letra": "B",
+     "texto": "evitar qualquer atividade física, para poupar o coração e a respiração."
+    },
+    {
+     "letra": "C",
+     "texto": "fumar apenas depois das refeições, em pequena quantidade e só aos fins de semana."
+    },
+    {
+     "letra": "D",
+     "texto": "dormir poucas horas por noite, para ter mais tempo de trabalho e de estudo."
+    },
+    {
+     "letra": "E",
+     "texto": "reduzir o sal, praticar atividade física regularmente e evitar o fumo."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A redução do sal, a atividade física regular, a alimentação equilibrada e a ausência de fumo diminuem o risco de hipertensão e de doenças cardiovasculares. As demais atitudes aumentam esse risco.",
+   "aula": {
+    "titulo": "Prevenção da hipertensão",
+    "texto": "**Menos sal**, **mais frutas, verduras e legumes**, **atividade física** (ao menos **150 minutos por semana**), **não fumar**, **moderar o álcool** e **controlar o peso**. A **pressão** deve ser **medida regularmente**.",
+    "exemplos": [
+     "Caminhada de 30 minutos, cinco vezes por semana.",
+     "Trocar o sal por temperos naturais."
+    ],
+    "macete": "Menos sal, mais movimento, nada de cigarro.",
+    "atencao": "Hipertensão muitas vezes não dá sintomas: meça a pressão."
+   },
+   "dica": "Pense em hábitos que protegem o coração.",
+   "dicaBolso": "Coração saudável: pouco sal, movimento e sem fumo.",
+   "fonte": "Autoral (Fuse Aprova). Base: Guia Alimentar para a População Brasileira e Estratégias para o cuidado da pessoa com doença crônica (Ministério da Saúde).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A vigilância sanitária atua principalmente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "realizando consultas médicas e exames para a população, em horário integral, nas unidades básicas de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "fiscalizando estabelecimentos e produtos que ofereçam risco à saúde, como restaurantes e farmácias."
+    },
+    {
+     "letra": "C",
+     "texto": "aplicando as vacinas de rotina nas crianças e nos idosos, nas salas de vacinação."
+    },
+    {
+     "letra": "D",
+     "texto": "distribuindo medicamentos para o tratamento de doenças crônicas nas farmácias do SUS."
+    },
+    {
+     "letra": "E",
+     "texto": "cuidando do transporte de pacientes entre os hospitais e do agendamento de consultas."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A vigilância sanitária fiscaliza e orienta estabelecimentos, produtos e serviços de interesse da saúde para reduzir riscos, como em restaurantes, farmácias, clínicas e indústrias de alimentos e medicamentos.",
+   "aula": {
+    "titulo": "Vigilância sanitária",
+    "texto": "A **vigilância sanitária** **inspeciona**, **orienta** e **autoriza** o funcionamento de **estabelecimentos de interesse da saúde**. Pode **interditar**, **apreender produtos** e **aplicar multas**. A população pode **denunciar** irregularidades.",
+    "exemplos": [
+     "Inspeção em cozinha de restaurante.",
+     "Fiscalização de farmácia que vende medicamento vencido."
+    ],
+    "macete": "Vigilância sanitária: fiscaliza produtos e serviços.",
+    "atencao": "A Anvisa atua em nível nacional; Estados e Municípios têm suas vigilâncias."
+   },
+   "dica": "Pense em uma fiscalização para proteger quem consome.",
+   "dicaBolso": "Visa: fiscaliza para proteger.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.080/1990, art. 6º, § 1º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Uma criança com resfriado leve, sem febre alta, no dia marcado da vacinação:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "nunca pode receber qualquer vacina durante o resfriado."
+    },
+    {
+     "letra": "B",
+     "texto": "deve esperar pelo menos três meses para tomar a vacina."
+    },
+    {
+     "letra": "C",
+     "texto": "só pode ser vacinada se tomar antibiótico antes."
+    },
+    {
+     "letra": "D",
+     "texto": "em geral, pode ser vacinada normalmente."
+    },
+    {
+     "letra": "E",
+     "texto": "precisa de autorização do juiz da comarca."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Resfriado leve, sem febre alta, não é contraindicação para a vacinação. Adiar sem necessidade gera oportunidades perdidas e atrasos no esquema, e o profissional da sala de vacina avalia cada caso.",
+   "aula": {
+    "titulo": "Vacina e doença leve",
+    "texto": "**Doença leve** (resfriado, tosse, diarreia leve) **não impede** a vacinação. Já **febre alta**, **doença grave** ou **reação alérgica grave a dose anterior** exigem **avaliação**. **Aproveite** a visita para **atualizar a caderneta**.",
+    "exemplos": [
+     "Criança com coriza e sem febre vacinada na UBS.",
+     "Reação alérgica grave anterior: consultar o profissional antes."
+    ],
+    "macete": "Resfriado leve não é motivo para adiar vacina.",
+    "atencao": "A decisão final cabe ao profissional da sala de vacina."
+   },
+   "dica": "Pense na gravidade do quadro, e não em um simples resfriado.",
+   "dicaBolso": "Doença leve: pode vacinar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Programa Nacional de Imunizações e Calendário Nacional de Vacinação do Ministério da Saúde, precauções e contraindicações.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O Ministério da Saúde recomenda que o acompanhamento pré-natal da gestante de risco habitual comece:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas no terceiro trimestre, quando já é possível sentir os movimentos do bebê."
+    },
+    {
+     "letra": "B",
+     "texto": "o mais cedo possível, de preferência no primeiro trimestre da gravidez."
+    },
+    {
+     "letra": "C",
+     "texto": "somente após o parto, junto com a primeira consulta de puericultura."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas se a gestante apresentar sintomas ou queixas durante a gravidez."
+    },
+    {
+     "letra": "E",
+     "texto": "somente depois da 20ª semana, quando a gestante já sente o bebê mexer."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O pré-natal deve começar o mais cedo possível, de preferência no primeiro trimestre, para identificar riscos, realizar exames, atualizar vacinas e orientar a gestante, com alternância entre médico e enfermeiro. Esperar sintomas, o terceiro trimestre ou o parto atrasa o cuidado.",
+   "aula": {
+    "titulo": "Pré-natal",
+    "texto": "**Pré-natal**: **começar cedo**, de preferência no **primeiro trimestre**, com **consultas regulares** ao longo da gestação, **exames** (sífilis, HIV, hepatites, urina), **vacinas** (dTpa, hepatite B, influenza) e **orientações** sobre alimentação, sinais de alerta e **parto**. Fazem parte da **atenção básica**.",
+    "exemplos": [
+     "Gestante faz a primeira consulta de pré-natal no primeiro trimestre.",
+     "A UBS faz o teste rápido de sífilis na gestação."
+    ],
+    "macete": "Pré-natal: começar cedo e manter as consultas até o parto.",
+    "atencao": "O número de consultas pode ser maior, conforme o risco."
+   },
+   "dica": "Pense no que ganha quem é acompanhado desde o início da gestação.",
+   "dicaBolso": "Pré-natal: começar cedo, no primeiro trimestre.",
+   "fonte": "Autoral (Fuse Aprova). Base: Caderno de Atenção Básica nº 32 (Atenção ao Pré-Natal de Baixo Risco) e Política Nacional de Atenção Básica (Portaria de Consolidação GM/MS nº 2/2017, Anexo XXII), atribuições.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Ministério da Saúde, o aleitamento materno deve ser exclusivo, ou seja, o bebê não deve receber água, chás ou outros alimentos, até:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os dois meses de idade."
+    },
+    {
+     "letra": "B",
+     "texto": "os três meses de idade."
+    },
+    {
+     "letra": "C",
+     "texto": "os doze meses de idade."
+    },
+    {
+     "letra": "D",
+     "texto": "os seis meses de idade."
+    },
+    {
+     "letra": "E",
+     "texto": "os vinte e quatro meses de idade."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O aleitamento materno exclusivo é recomendado até os seis meses. Depois, deve-se introduzir a alimentação complementar adequada, mantendo o leite materno até os dois anos de idade ou mais.",
+   "aula": {
+    "titulo": "Aleitamento materno",
+    "texto": "**Seis meses** de **leite materno exclusivo**; depois, **alimentos complementares** **mantendo o leite** até **2 anos ou mais**. O leite materno **protege contra infecções**, **fortalece o vínculo** e **reduz** o risco de **alergias**.",
+    "exemplos": [
+     "Bebê de quatro meses mama no peito, sem água nem chá.",
+     "Aos seis meses, a papinha começa, e o peito continua."
+    ],
+    "macete": "Leite materno: exclusivo até os seis meses.",
+    "atencao": "Complementar não significa substituir o leite materno."
+   },
+   "dica": "Pense em meio ano de leite do peito.",
+   "dicaBolso": "Leite materno exclusivo: 6 meses.",
+   "fonte": "Autoral (Fuse Aprova). Base: Guia Alimentar para Crianças Brasileiras Menores de 2 Anos (Ministério da Saúde).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Para manter a boa saúde bucal, a recomendação é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "escovar os dentes após as refeições, usar fio dental e creme dental com flúor."
+    },
+    {
+     "letra": "B",
+     "texto": "escovar os dentes somente quando houver dor ou sangramento na gengiva."
+    },
+    {
+     "letra": "C",
+     "texto": "evitar o fio dental, pois machuca a gengiva e abre espaço entre os dentes."
+    },
+    {
+     "letra": "D",
+     "texto": "usar creme dental sem flúor para todas as crianças menores de dez anos de idade."
+    },
+    {
+     "letra": "E",
+     "texto": "visitar o dentista apenas quando surgir uma cárie dolorosa ou um dente quebrado."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A escovação após as refeições, o uso do fio dental e do creme dental com flúor previnem a cárie e a doença da gengiva. As consultas de rotina na UBS também fazem parte do cuidado.",
+   "aula": {
+    "titulo": "Saúde bucal",
+    "texto": "**Escovar** após as refeições e **antes de dormir**, **usar fio dental**, **creme com flúor** e **consultas regulares** ao **dentista**. A **equipe de saúde bucal** da UBS faz **prevenção**, **tratamento** e **orientação**.",
+    "exemplos": [
+     "Escovar os dentes antes de dormir.",
+     "Gestantes fazem acompanhamento odontológico no pré-natal."
+    ],
+    "macete": "Escova, fio dental e flúor: três hábitos.",
+    "atencao": "A prevenção é mais simples e barata que o tratamento."
+   },
+   "dica": "Pense na rotina diária de higiene bucal.",
+   "dicaBolso": "Escova, fio e flúor.",
+   "fonte": "Autoral (Fuse Aprova). Base: Diretrizes da Política Nacional de Saúde Bucal (Brasil Sorridente), Ministério da Saúde.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O teste do pezinho, oferecido gratuitamente pelo SUS, serve para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "medir o crescimento do pé do bebê para escolher o tamanho adequado do calçado ortopédico."
+    },
+    {
+     "letra": "B",
+     "texto": "avaliar somente a audição do recém-nascido, por meio de um som emitido no ouvido do bebê."
+    },
+    {
+     "letra": "C",
+     "texto": "substituir as vacinas do primeiro mês de vida, protegendo o bebê contra várias doenças."
+    },
+    {
+     "letra": "D",
+     "texto": "identificar apenas o tipo sanguíneo do bebê, para registro em cartório e na certidão."
+    },
+    {
+     "letra": "E",
+     "texto": "identificar precocemente doenças raras e tratáveis do recém-nascido, com gotas de sangue do calcanhar."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O teste do pezinho (triagem neonatal) detecta doenças como fenilcetonúria, hipotireoidismo congênito e anemia falciforme, permitindo iniciar o tratamento cedo e evitar sequelas. A coleta é feita no calcanhar do bebê.",
+   "aula": {
+    "titulo": "Teste do pezinho",
+    "texto": "O **teste do pezinho** é a **triagem neonatal**: coleta **gotas de sangue do calcanhar** e **detecta doenças** como **fenilcetonúria**, **hipotireoidismo congênito** e **anemia falciforme**. O ideal é fazer do **3º ao 5º dia de vida**.",
+    "exemplos": [
+     "O bebê faz o teste na UBS ou na maternidade.",
+     "O diagnóstico precoce evita deficiência intelectual no hipotireoidismo."
+    ],
+    "macete": "Pezinho: poucas gotas, muitas doenças detectadas.",
+    "atencao": "O teste do pezinho não substitui o teste da orelhinha, do olhinho e do coraçãozinho."
+   },
+   "dica": "Pense em uma triagem logo nos primeiros dias de vida.",
+   "dicaBolso": "Pezinho: detecta doenças raras cedo.",
+   "fonte": "Autoral (Fuse Aprova). Base: Programa Nacional de Triagem Neonatal (Portaria GM/MS nº 822/2001; Lei nº 14.154/2021).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Agulhas, seringas e lâminas usadas em serviços de saúde devem ser descartadas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "em sacos plásticos comuns brancos, junto com o lixo doméstico da unidade de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "em recipientes de vidro fechados, recolocando a tampa nas agulhas antes do descarte, para evitar acidentes."
+    },
+    {
+     "letra": "C",
+     "texto": "em caixa rígida, resistente a perfurações e própria para perfurocortantes, sem reencapar as agulhas."
+    },
+    {
+     "letra": "D",
+     "texto": "em caixas de papelão comuns, depois de reencapar as agulhas com as duas mãos."
+    },
+    {
+     "letra": "E",
+     "texto": "em pias e vasos sanitários, para facilitar o descarte e evitar o acúmulo de lixo."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Perfurocortantes são descartados em recipiente rígido, próprio, com a identificação do risco, e as agulhas não devem ser reencapadas, para evitar acidentes com sangue e outros materiais biológicos.",
+   "aula": {
+    "titulo": "Descarte de perfurocortantes",
+    "texto": "**Perfurocortantes** (agulhas, lâminas, lancetas) vão para **caixa rígida** própria, fechada **quando atinge 2/3 da capacidade**. **Nunca reencapar** nem **entortar** agulhas. Usar **EPI** e **vacinar contra hepatite B** protege o profissional.",
+    "exemplos": [
+     "A caixa fica ao alcance do local da aplicação.",
+     "Quando preenchida até o limite, é fechada e recolhida."
+    ],
+    "macete": "Agulha usada: caixa rígida, sem reencapar.",
+    "atencao": "Acidente com perfurocortante exige notificação e acompanhamento do profissional."
+   },
+   "dica": "Pense em um recipiente que a agulha não consiga atravessar.",
+   "dicaBolso": "Agulha: direto na caixa rígida.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução RDC Anvisa nº 222/2018 (gerenciamento de resíduos de serviços de saúde) e NR-32.",
+   "dificuldade": 1
+  }
+ ]
+}

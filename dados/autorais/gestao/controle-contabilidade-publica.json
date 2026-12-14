@@ -1,0 +1,1453 @@
+{
+ "assunto": "controle-contabilidade-publica",
+ "nome": "Controle interno: SIAFIC, TCE-PR e SIM-AM",
+ "cargos": [
+  "122",
+  "123",
+  "124",
+  "125",
+  "126",
+  "127",
+  "128",
+  "129"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Segundo a Constituição Federal, a fiscalização contábil, financeira, orçamentária, operacional e patrimonial é exercida quanto à legalidade, à legitimidade e à:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "rentabilidade."
+    },
+    {
+     "letra": "B",
+     "texto": "lucratividade."
+    },
+    {
+     "letra": "C",
+     "texto": "economicidade."
+    },
+    {
+     "letra": "D",
+     "texto": "conveniência política."
+    },
+    {
+     "letra": "E",
+     "texto": "oportunidade."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 70 da Constituição fixa os três parâmetros da fiscalização: legalidade, legitimidade e economicidade. Rentabilidade e lucratividade são conceitos empresariais, e conveniência política não é critério de controle.",
+   "aula": {
+    "titulo": "Parâmetros da fiscalização (art. 70)",
+    "texto": "O **art. 70** manda fiscalizar a gestão pública quanto à **legalidade**, à **legitimidade** e à **economicidade**, incluindo a aplicação de subvenções e a renúncia de receitas. A fiscalização é exercida pelo Legislativo (controle externo) e pelo sistema de controle interno de cada Poder.",
+    "exemplos": [
+     "Conferir se uma compra seguiu a lei (legalidade).",
+     "Verificar se o gasto obteve bom resultado pelo menor custo (economicidade)."
+    ],
+    "macete": "LLE: Legalidade, Legitimidade, Economicidade.",
+    "atencao": "Eficiência é princípio do art. 37; o art. 70 usa economicidade."
+   },
+   "dica": "Pense nos três parâmetros do art. 70, e não em termos de mercado.",
+   "dicaBolso": "Art. 70: legalidade, legitimidade e economicidade.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 70.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "No Município de Palmital, o controle externo exercido pela Câmara Municipal conta com o auxílio de qual órgão?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Tribunal de Contas do Estado do Paraná."
+    },
+    {
+     "letra": "B",
+     "texto": "Tribunal de Contas da União, em Brasília."
+    },
+    {
+     "letra": "C",
+     "texto": "Controladoria-Geral da União, em Brasília."
+    },
+    {
+     "letra": "D",
+     "texto": "Tribunal de Justiça do Estado do Paraná."
+    },
+    {
+     "letra": "E",
+     "texto": "Ministério Público do Trabalho do Paraná."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 31, §1º, prevê o auxílio dos Tribunais de Contas dos Estados. O Paraná não tem tribunal de contas municipal, então as contas de Palmital são examinadas pelo TCE-PR.",
+   "aula": {
+    "titulo": "Controle externo municipal",
+    "texto": "O **art. 31** diz que a fiscalização do Município é feita pela **Câmara Municipal** (controle externo) e pelo **controle interno do Executivo**. A Câmara é auxiliada pelo **Tribunal de Contas do Estado** ou, onde existir, pelo tribunal municipal.",
+    "exemplos": [
+     "Contas de prefeituras paranaenses seguem para o TCE-PR.",
+     "A Câmara decide, com base no parecer técnico do tribunal."
+    ],
+    "macete": "Município: Câmara julga, Tribunal de Contas auxilia.",
+    "atencao": "O TCU fiscaliza recursos federais, mas não é o auxiliar da Câmara Municipal."
+   },
+   "dica": "Pergunte: qual tribunal de contas atua sobre os municípios do Paraná?",
+   "dicaBolso": "Câmara decide; TCE-PR auxilia.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 31, caput e §1º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Quanto à criação de órgãos de contas municipais, a Constituição Federal:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "permite a qualquer município criar o seu tribunal de contas por lei orgânica."
+    },
+    {
+     "letra": "B",
+     "texto": "exige autorização do Senado para cada novo tribunal municipal."
+    },
+    {
+     "letra": "C",
+     "texto": "obriga os municípios grandes a manter tribunal próprio de contas."
+    },
+    {
+     "letra": "D",
+     "texto": "transfere a criação ao prefeito, com aprovação da Câmara de Vereadores."
+    },
+    {
+     "letra": "E",
+     "texto": "veda a criação de novos tribunais, conselhos ou órgãos de contas municipais."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 31, §4º, proíbe a criação de tribunais, conselhos ou órgãos de contas municipais. Os poucos que já existiam foram mantidos, mas nenhum novo pode surgir.",
+   "aula": {
+    "titulo": "Vedação de novos tribunais municipais",
+    "texto": "O **art. 31, §4º** **veda** a criação de tribunais, conselhos ou órgãos de contas municipais. Os que já existiam em 1988 continuam, mas os demais municípios são fiscalizados pelo **tribunal de contas do Estado**.",
+    "exemplos": [
+     "Um município paranaense não pode instituir tribunal de contas próprio.",
+     "Os tribunais municipais antigos seguem em funcionamento."
+    ],
+    "macete": "Novo tribunal municipal: proibido.",
+    "atencao": "Não confunda proibição de criar com extinção dos já existentes."
+   },
+   "dica": "A regra é de vedação, não de autorização.",
+   "dicaBolso": "Art. 31, §4º: proibido criar novos.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 31, §4º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O parecer prévio do Tribunal de Contas sobre as contas anuais do prefeito só deixa de prevalecer por decisão de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "maioria simples dos vereadores presentes na sessão."
+    },
+    {
+     "letra": "B",
+     "texto": "dois terços dos membros da Câmara Municipal."
+    },
+    {
+     "letra": "C",
+     "texto": "maioria absoluta dos membros da Câmara Municipal."
+    },
+    {
+     "letra": "D",
+     "texto": "três quintos dos membros da Câmara Municipal."
+    },
+    {
+     "letra": "E",
+     "texto": "decisão isolada do presidente da Câmara Municipal."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 31, §2º, exige o voto de dois terços dos membros da Câmara para afastar o parecer prévio. Maiorias menores não bastam.",
+   "aula": {
+    "titulo": "Parecer prévio e quórum de 2/3",
+    "texto": "O **parecer prévio** é emitido pelo tribunal de contas, mas quem **julga** as contas do prefeito é a **Câmara**. Para **rejeitar o parecer**, é preciso o voto de **dois terços dos membros**.",
+    "exemplos": [
+     "Parecer pela rejeição só deixa de valer com 2/3 da Câmara.",
+     "Com menos de 2/3, o parecer prevalece."
+    ],
+    "macete": "Parecer cai com 2/3.",
+    "atencao": "Dois terços dos membros, e não dos presentes."
+   },
+   "dica": "Recorde o quórum qualificado que o §2º do art. 31 exige para afastar o parecer.",
+   "dicaBolso": "Parecer prévio: só cai por 2/3 da Câmara.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 31, §2º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Constituição Federal, as contas do Município ficam à disposição de qualquer contribuinte, para exame e apreciação, durante:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "trinta dias a cada ano."
+    },
+    {
+     "letra": "B",
+     "texto": "noventa dias a cada ano."
+    },
+    {
+     "letra": "C",
+     "texto": "quinze dias, uma vez por mandato."
+    },
+    {
+     "letra": "D",
+     "texto": "sessenta dias a cada ano."
+    },
+    {
+     "letra": "E",
+     "texto": "dez dias após cada bimestre."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 31, §3º, prevê que as contas fiquem sessenta dias por ano à disposição de qualquer contribuinte, que pode questionar-lhes a legitimidade.",
+   "aula": {
+    "titulo": "Controle social das contas municipais",
+    "texto": "As contas do Município ficam **60 dias por ano** à disposição de **qualquer contribuinte** (**art. 31, §3º**). Ele pode **questionar a legitimidade** das contas nos termos da lei. É uma forma de controle social.",
+    "exemplos": [
+     "Cidadão consulta o balanço na Câmara durante o prazo.",
+     "Contribuinte apresenta questionamento sobre despesa duvidosa."
+    ],
+    "macete": "31, §3º: 60 dias.",
+    "atencao": "O prazo é anual e o direito é de qualquer contribuinte."
+   },
+   "dica": "Releia o §3º do art. 31 e o prazo anual que ele fixa.",
+   "dicaBolso": "Contas à vista: 60 dias por ano.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 31, §3º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Entre as finalidades do sistema de controle interno previstas na Constituição Federal está:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "julgar as contas anuais do chefe do Executivo, com decisão final própria."
+    },
+    {
+     "letra": "B",
+     "texto": "sustar a execução de contratos administrativos em qualquer circunstância."
+    },
+    {
+     "letra": "C",
+     "texto": "aplicar aos responsáveis as sanções por ilegalidade de despesa sem recurso."
+    },
+    {
+     "letra": "D",
+     "texto": "apreciar a legalidade dos atos de admissão de pessoal, para fins de registro."
+    },
+    {
+     "letra": "E",
+     "texto": "comprovar a legalidade e avaliar a eficácia e a eficiência da gestão."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 74, II, atribui ao controle interno comprovar a legalidade e avaliar resultados quanto à eficácia e à eficiência. Apreciar contas, aplicar sanções e registrar admissões são funções do controle externo (art. 71).",
+   "aula": {
+    "titulo": "Finalidades do controle interno (art. 74)",
+    "texto": "O **art. 74** lista as finalidades do controle interno: avaliar o **cumprimento das metas do PPA** e a execução dos programas e orçamentos; **comprovar a legalidade** e avaliar os **resultados**; controlar **operações de crédito, avais e garantias**; e **apoiar o controle externo**.",
+    "exemplos": [
+     "Auditoria interna avalia a eficiência de um programa.",
+     "Controle interno confere a legalidade de um pagamento antes do envio ao tribunal."
+    ],
+    "macete": "Interno avalia e apoia; externo julga e sanciona.",
+    "atencao": "Registro de admissões e aplicação de multas são do tribunal de contas (art. 71)."
+   },
+   "dica": "Separe o que é de dentro do Poder e o que é do tribunal de contas.",
+   "dicaBolso": "Art. 74: controle interno avalia e apoia o externo.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 74.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Os responsáveis pelo controle interno que, ao tomarem conhecimento de irregularidade, dela não derem ciência ao Tribunal de Contas ficam sujeitos a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "advertência, sem efeito patrimonial algum."
+    },
+    {
+     "letra": "B",
+     "texto": "responsabilidade apenas do chefe do Poder."
+    },
+    {
+     "letra": "C",
+     "texto": "sanção disciplinar, e nenhuma outra."
+    },
+    {
+     "letra": "D",
+     "texto": "responsabilidade solidária."
+    },
+    {
+     "letra": "E",
+     "texto": "isenção, por serem órgãos de assessoramento."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 74, §1º, impõe responsabilidade solidária ao responsável que, tendo conhecimento de irregularidade, não comunica ao tribunal de contas.",
+   "aula": {
+    "titulo": "Dever de comunicar irregularidades",
+    "texto": "Pelo **art. 74, §1º**, quem integra o controle interno e **toma conhecimento** de irregularidade ou ilegalidade deve **dar ciência ao Tribunal de Contas**, sob pena de **responsabilidade solidária**.",
+    "exemplos": [
+     "Auditor interno descobre desvio e esconde: responde solidariamente.",
+     "O dever existe mesmo que o chefe do Poder prefira silenciar."
+    ],
+    "macete": "Soube e calou: solidário.",
+    "atencao": "A responsabilidade não é só do gestor; atinge quem se omitiu."
+   },
+   "dica": "Pense na consequência prevista no §1º do art. 74 para quem se omite.",
+   "dicaBolso": "Art. 74, §1º: omissão gera responsabilidade solidária.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 74, §1º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Quem é parte legítima, nos termos da Constituição Federal, para denunciar irregularidades ou ilegalidades perante o Tribunal de Contas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Somente o Ministério Público e a Defensoria Pública estaduais."
+    },
+    {
+     "letra": "B",
+     "texto": "Qualquer cidadão, partido político, associação ou sindicato."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas os vereadores, com aprovação do plenário da Câmara."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os servidores que integram o sistema de controle interno."
+    },
+    {
+     "letra": "E",
+     "texto": "Somente as pessoas jurídicas de direito público interno."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 74, §2º, abre a denúncia a qualquer cidadão, partido, associação ou sindicato, o que reforça o controle social.",
+   "aula": {
+    "titulo": "Denúncia ao Tribunal de Contas",
+    "texto": "O **art. 74, §2º** confere a **qualquer cidadão, partido político, associação ou sindicato** legitimidade para **denunciar irregularidades** ao Tribunal de Contas, na forma da lei.",
+    "exemplos": [
+     "Um morador denuncia sobrepreço em obra municipal.",
+     "Um sindicato denuncia desvio de verba."
+    ],
+    "macete": "Denunciar ao tribunal: qualquer cidadão.",
+    "atencao": "A legitimidade não se limita a agentes públicos."
+   },
+   "dica": "Pense em controle social, aberto a todos.",
+   "dicaBolso": "Art. 74, §2º: cidadão, partido, associação e sindicato.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 74, §2º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Quem exerce o controle interno da gestão do Município?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os sistemas de controle interno do Poder Executivo municipal."
+    },
+    {
+     "letra": "B",
+     "texto": "O Tribunal de Contas do Estado, de forma exclusiva e permanente."
+    },
+    {
+     "letra": "C",
+     "texto": "A Câmara Municipal, por meio de comissão permanente de fiscalização."
+    },
+    {
+     "letra": "D",
+     "texto": "O Ministério Público estadual, por delegação do Poder Executivo."
+    },
+    {
+     "letra": "E",
+     "texto": "O Poder Judiciário, quando provocado pelo prefeito municipal."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 31 diz que a fiscalização do Município é feita pela Câmara (controle externo) e pelos sistemas de controle interno do Executivo municipal.",
+   "aula": {
+    "titulo": "Controle interno do Município",
+    "texto": "**Controle interno** é o exercido pela **própria administração** sobre seus atos (**art. 31 e art. 74**). **Controle externo** é o do Legislativo, com auxílio do tribunal de contas.",
+    "exemplos": [
+     "Controladoria da prefeitura analisa os empenhos.",
+     "A Câmara e o TCE-PR atuam como controle externo."
+    ],
+    "macete": "Dentro do Executivo: interno. Fora: externo.",
+    "atencao": "O tribunal de contas não é controle interno."
+   },
+   "dica": "Veja quem está dentro da estrutura do Executivo.",
+   "dicaBolso": "Controle interno: do próprio Executivo.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 31, caput e art. 74.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O parecer prévio do Tribunal de Contas sobre as contas anuais do prefeito é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "decisão definitiva, que dispensa o julgamento da Câmara."
+    },
+    {
+     "letra": "B",
+     "texto": "ato vinculante, que a Câmara jamais pode afastar, em nenhuma hipótese."
+    },
+    {
+     "letra": "C",
+     "texto": "ato opinativo, que subsidia o julgamento feito pela Câmara Municipal."
+    },
+    {
+     "letra": "D",
+     "texto": "dispensável, se as contas forem aprovadas pelo controle interno."
+    },
+    {
+     "letra": "E",
+     "texto": "ato privativo do prefeito, enviado à Câmara só para conhecimento."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O tribunal emite parecer prévio (art. 31 e art. 71, I), mas o julgamento cabe à Câmara. O parecer só deixa de prevalecer por dois terços dos membros, o que não o torna absolutamente vinculante.",
+   "aula": {
+    "titulo": "Natureza do parecer prévio",
+    "texto": "O **parecer prévio** é **opinativo**: orienta o julgamento, que é **político**, da **Câmara**. Ele **prevalece**, salvo decisão de **2/3** dos vereadores em sentido contrário.",
+    "exemplos": [
+     "Tribunal recomenda a rejeição; a Câmara decide.",
+     "Sem julgamento da Câmara, as contas do prefeito não são julgadas."
+    ],
+    "macete": "Tribunal opina, Câmara julga.",
+    "atencao": "Há outras contas (de ordenadores) que o tribunal julga diretamente."
+   },
+   "dica": "Veja quem dá a palavra final sobre as contas do prefeito.",
+   "dicaBolso": "Parecer prévio opina; Câmara julga.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 31, §§1º e 2º; art. 71, I.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Lei 4.320/1964, o controle da execução orçamentária compreenderá a legalidade dos atos de que resulte arrecadação de receita ou realização de despesa, a fidelidade funcional dos agentes e:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a correção monetária anual de todos os créditos orçamentários abertos."
+    },
+    {
+     "letra": "B",
+     "texto": "o cumprimento do programa de trabalho em termos de obras e serviços."
+    },
+    {
+     "letra": "C",
+     "texto": "a aprovação prévia de cada empenho pelo Poder Legislativo local."
+    },
+    {
+     "letra": "D",
+     "texto": "a emissão de parecer sobre a conveniência política dos programas."
+    },
+    {
+     "letra": "E",
+     "texto": "a redução automática das dotações não executadas em cada bimestre."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 75 lista três objetos do controle: legalidade dos atos, fidelidade funcional dos agentes e cumprimento do programa de trabalho em termos monetários e de obras e serviços.",
+   "aula": {
+    "titulo": "Objetos do controle (art. 75)",
+    "texto": "O **art. 75 da Lei 4.320/1964** diz que o controle da execução orçamentária compreende: **I** legalidade dos atos de receita e despesa; **II** **fidelidade funcional** dos agentes responsáveis por bens e valores; **III** **cumprimento do programa de trabalho**, em termos monetários e de obras e serviços.",
+    "exemplos": [
+     "Verificar se a obra prevista no orçamento foi executada.",
+     "Conferir o desempenho do agente que guarda valores."
+    ],
+    "macete": "Atos, agentes e programa de trabalho.",
+    "atencao": "O Legislativo não aprova cada empenho; ele fiscaliza."
+   },
+   "dica": "Pense em três objetos: ato, agente e programa.",
+   "dicaBolso": "Art. 75: legalidade, fidelidade e programa.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 4.320/1964, art. 75.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Pela Lei 4.320/1964, a verificação da legalidade dos atos de execução orçamentária será:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas subsequente, após o encerramento do exercício."
+    },
+    {
+     "letra": "B",
+     "texto": "somente prévia, antes de cada licitação."
+    },
+    {
+     "letra": "C",
+     "texto": "exclusivamente concomitante, a cargo do Legislativo."
+    },
+    {
+     "letra": "D",
+     "texto": "facultativa, a critério de cada ordenador de despesa."
+    },
+    {
+     "letra": "E",
+     "texto": "prévia, concomitante e subsequente."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 77 prevê a verificação prévia, concomitante e subsequente. Ela não se limita a um único momento, nem é facultativa.",
+   "aula": {
+    "titulo": "Momentos do controle (art. 77)",
+    "texto": "A **verificação da legalidade** dos atos que geram arrecadação ou despesa é **prévia**, **concomitante** e **subsequente** (**art. 77**). O controle **prévio** previne, o **concomitante** acompanha e o **subsequente** corrige.",
+    "exemplos": [
+     "Análise do processo antes do empenho (prévio).",
+     "Auditoria do balanço após o exercício (subsequente)."
+    ],
+    "macete": "Antes, durante e depois.",
+    "atencao": "Não é só a posteriori."
+   },
+   "dica": "O controle acompanha todo o ciclo do ato.",
+   "dicaBolso": "Art. 77: prévio, concomitante, subsequente.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 4.320/1964, art. 77.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "O empenho da despesa, segundo a Lei 4.320/1964, é o ato emanado de autoridade competente que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cria ao Estado obrigação de pagamento, pendente ou não de condição."
+    },
+    {
+     "letra": "B",
+     "texto": "transfere o dinheiro ao credor somente depois da entrega do bem contratado."
+    },
+    {
+     "letra": "C",
+     "texto": "verifica o direito adquirido pelo credor com base nos documentos do crédito."
+    },
+    {
+     "letra": "D",
+     "texto": "autoriza a abertura de crédito adicional durante o exercício financeiro."
+    },
+    {
+     "letra": "E",
+     "texto": "registra a arrecadação da receita pelo agente arrecadador, no caixa."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 58 define o empenho como ato que cria obrigação de pagamento. Verificar o direito do credor é a liquidação (art. 63), e entregar o dinheiro é o pagamento.",
+   "aula": {
+    "titulo": "Empenho: primeiro estágio da despesa",
+    "texto": "O **empenho** (**art. 58**) é o ato que **reserva a dotação** e **cria a obrigação de pagamento** para o Estado. Vem antes da **liquidação** e do **pagamento**. A regra é **não realizar despesa sem prévio empenho** (art. 60).",
+    "exemplos": [
+     "Emite-se a nota de empenho antes da compra.",
+     "Liquidação confere a entrega; pagamento quita."
+    ],
+    "macete": "Empenho, liquidação e pagamento.",
+    "atencao": "Empenhar não é pagar."
+   },
+   "dica": "Pense na fase que cria a obrigação, antes de conferir ou pagar.",
+   "dicaBolso": "Empenho cria obrigação de pagar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 4.320/1964, arts. 58 e 60.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na Lei 4.320/1964, a liquidação da despesa consiste na verificação do direito adquirido pelo credor, tendo por base:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a dotação inscrita na lei orçamentária e nos créditos adicionais."
+    },
+    {
+     "letra": "B",
+     "texto": "o parecer prévio do Tribunal de Contas sobre o contrato firmado."
+    },
+    {
+     "letra": "C",
+     "texto": "os títulos e documentos comprobatórios do respectivo crédito."
+    },
+    {
+     "letra": "D",
+     "texto": "a ordem de pagamento expedida pela autoridade competente."
+    },
+    {
+     "letra": "E",
+     "texto": "o orçamento aprovado pelo Legislativo para o exercício seguinte."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 63 diz que a liquidação apura a origem e o objeto do que se deve pagar, a importância exata e a quem se deve pagar, com base em títulos e documentos comprobatórios do crédito.",
+   "aula": {
+    "titulo": "Liquidação da despesa",
+    "texto": "A **liquidação** (**art. 63**) verifica o **direito adquirido pelo credor** usando **títulos e documentos** que comprovam o crédito: origem, objeto, valor exato e credor. Ocorre **depois do empenho** e **antes do pagamento**.",
+    "exemplos": [
+     "Conferir nota fiscal e recebimento do material.",
+     "Atestar que o serviço foi prestado antes de pagar."
+    ],
+    "macete": "Liquidar é comprovar o crédito.",
+    "atencao": "A ordem de pagamento vem depois da liquidação."
+   },
+   "dica": "Qual documento prova que o credor tem direito de receber?",
+   "dicaBolso": "Liquidação: documentos que provam o crédito.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 4.320/1964, art. 63.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Lei 4.320/1964, consideram-se restos a pagar as despesas empenhadas, mas não pagas até:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o último dia útil de março."
+    },
+    {
+     "letra": "B",
+     "texto": "o encerramento de cada bimestre."
+    },
+    {
+     "letra": "C",
+     "texto": "o dia 30 de junho."
+    },
+    {
+     "letra": "D",
+     "texto": "o dia 31 de dezembro."
+    },
+    {
+     "letra": "E",
+     "texto": "a sanção da lei orçamentária seguinte."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 36 define restos a pagar como despesas empenhadas e não pagas até 31 de dezembro, distinguindo as processadas das não processadas.",
+   "aula": {
+    "titulo": "Restos a pagar",
+    "texto": "**Restos a pagar** (**art. 36**) são despesas **empenhadas** e **não pagas até 31 de dezembro**. As **processadas** já foram **liquidadas**; as **não processadas** ainda não.",
+    "exemplos": [
+     "Despesa liquidada em dezembro e paga em janeiro.",
+     "Empenho de obra ainda não entregue no fim do ano."
+    ],
+    "macete": "Empenhada e não paga em 31/12.",
+    "atencao": "Distinga processados (liquidados) de não processados."
+   },
+   "dica": "Observe a data de encerramento do exercício financeiro.",
+   "dicaBolso": "Restos a pagar: empenhado e não pago em 31/12.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 4.320/1964, art. 36.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a Lei 4.320/1964, pertencem ao exercício financeiro:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as receitas nele lançadas e as despesas nele efetivamente pagas."
+    },
+    {
+     "letra": "B",
+     "texto": "as receitas nele previstas e as despesas nele fixadas, ainda que não realizadas."
+    },
+    {
+     "letra": "C",
+     "texto": "as receitas nele arrecadadas e as despesas nele liquidadas e pagas."
+    },
+    {
+     "letra": "D",
+     "texto": "as receitas nele arrecadadas e as despesas nele legalmente empenhadas."
+    },
+    {
+     "letra": "E",
+     "texto": "as receitas nele lançadas e as despesas nele apenas liquidadas."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 35 adota o critério misto: a receita pelo regime de caixa (arrecadação) e a despesa pelo empenho. Por isso o empenho é decisivo para saber a qual exercício a despesa pertence.",
+   "aula": {
+    "titulo": "Regime orçamentário (art. 35)",
+    "texto": "Pelo **art. 35**, pertencem ao exercício as **receitas arrecadadas** (caixa) e as **despesas legalmente empenhadas**. Por isso as despesas empenhadas e não pagas viram **restos a pagar**.",
+    "exemplos": [
+     "Receita arrecadada em dezembro pertence ao exercício.",
+     "Despesa empenhada em dezembro e paga em fevereiro pertence ao ano do empenho."
+    ],
+    "macete": "Receita: arrecadada. Despesa: empenhada.",
+    "atencao": "Lançamento da receita não basta; conta a arrecadação."
+   },
+   "dica": "Receita e despesa usam momentos diferentes.",
+   "dicaBolso": "Art. 35: receita arrecadada, despesa empenhada.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 4.320/1964, art. 35.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Os créditos adicionais destinados a despesas para as quais não haja dotação orçamentária específica denominam-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "créditos suplementares."
+    },
+    {
+     "letra": "B",
+     "texto": "créditos especiais."
+    },
+    {
+     "letra": "C",
+     "texto": "créditos extraordinários."
+    },
+    {
+     "letra": "D",
+     "texto": "créditos ordinários."
+    },
+    {
+     "letra": "E",
+     "texto": "créditos de remanejamento."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 41, II, define os créditos especiais como os destinados a despesas sem dotação específica. Suplementares reforçam dotação existente, e extraordinários atendem a urgência e imprevisibilidade.",
+   "aula": {
+    "titulo": "Créditos adicionais",
+    "texto": "**Créditos adicionais** (**art. 40**) são autorizações de despesa não computadas ou insuficientes no orçamento. **Suplementares** reforçam dotação existente; **especiais** atendem despesa **sem dotação específica**; **extraordinários** respondem a **urgência e imprevisibilidade**.",
+    "exemplos": [
+     "Novo programa sem dotação: crédito especial.",
+     "Dotação de combustível que acabou antes do ano: suplementar."
+    ],
+    "macete": "Suplementar reforça; especial cria; extraordinário urge.",
+    "atencao": "Especial exige autorização legislativa."
+   },
+   "dica": "Veja o que não existe no orçamento.",
+   "dicaBolso": "Sem dotação específica: crédito especial.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 4.320/1964, arts. 40 e 41.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Os créditos extraordinários destinam-se a despesas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "previstas no orçamento, mas que se tornaram insuficientes no exercício."
+    },
+    {
+     "letra": "B",
+     "texto": "sem dotação específica, que possam aguardar a aprovação do Legislativo."
+    },
+    {
+     "letra": "C",
+     "texto": "urgentes e imprevisíveis, como guerra, comoção interna ou calamidade."
+    },
+    {
+     "letra": "D",
+     "texto": "correntes e rotineiras, como a folha de pagamento ordinária do mês."
+    },
+    {
+     "letra": "E",
+     "texto": "de capital, para obras que o prefeito considere politicamente prioritárias."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 41, III, reserva o crédito extraordinário a despesas urgentes e imprevisíveis, como guerra, comoção intestina ou calamidade pública.",
+   "aula": {
+    "titulo": "Crédito extraordinário",
+    "texto": "O **crédito extraordinário** (**art. 41, III**) atende a **despesas urgentes e imprevisíveis**: **guerra**, **comoção interna** ou **calamidade pública**. É a exceção entre os créditos adicionais.",
+    "exemplos": [
+     "Enchente que exige socorro imediato.",
+     "Calamidade pública decretada no município."
+    ],
+    "macete": "Extra = urgente e imprevisível.",
+    "atencao": "Não serve para despesa que apenas faltou planejamento."
+   },
+   "dica": "Pense no tipo de fato que justifica abrir o crédito sem esperar o Legislativo.",
+   "dicaBolso": "Extraordinário: guerra, comoção, calamidade.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 4.320/1964, art. 41, III; CF, art. 167, §3º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a Lei 4.320/1964, é fonte de recursos para abertura de créditos suplementares e especiais:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o déficit financeiro apurado em balanço patrimonial do exercício anterior."
+    },
+    {
+     "letra": "B",
+     "texto": "a reserva técnica dos fundos de previdência dos servidores municipais."
+    },
+    {
+     "letra": "C",
+     "texto": "o saldo devedor da dívida flutuante registrada no balanço do ente."
+    },
+    {
+     "letra": "D",
+     "texto": "a depreciação acumulada dos bens permanentes do patrimônio público."
+    },
+    {
+     "letra": "E",
+     "texto": "o superávit financeiro apurado no balanço do exercício anterior."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 43 admite como recursos o superávit financeiro do exercício anterior, o excesso de arrecadação, a anulação de dotações e as operações de crédito autorizadas. Déficit, dívida e depreciação não geram recursos.",
+   "aula": {
+    "titulo": "Recursos dos créditos adicionais",
+    "texto": "Os recursos do **art. 43** são: **superávit financeiro** do exercício anterior, **excesso de arrecadação**, **anulação parcial ou total de dotações** e **operações de crédito** autorizadas.",
+    "exemplos": [
+     "Sobra de caixa do ano anterior financia crédito especial.",
+     "Excesso de arrecadação de ISS reforça dotação."
+    ],
+    "macete": "Superávit, excesso, anulação e crédito.",
+    "atencao": "Déficit nunca é fonte de recurso."
+   },
+   "dica": "Procure a opção que representa sobra, não falta.",
+   "dicaBolso": "Art. 43: superávit, excesso, anulação, crédito.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 4.320/1964, art. 43.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na classificação da Lei 4.320/1964, as receitas de capital compreendem, entre outras:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as de operações de crédito e as de alienação de bens."
+    },
+    {
+     "letra": "B",
+     "texto": "as tributárias e as de contribuições sociais e econômicas."
+    },
+    {
+     "letra": "C",
+     "texto": "as patrimoniais e as agropecuárias, como aluguéis e juros."
+    },
+    {
+     "letra": "D",
+     "texto": "as de serviços e as industriais, de natureza corrente."
+    },
+    {
+     "letra": "E",
+     "texto": "as de transferências correntes recebidas de outros entes."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 11, §2º, define como receitas de capital as provenientes de constituição de dívidas (operações de crédito), da conversão em espécie de bens e direitos (alienação de bens) e as transferências recebidas para despesas de capital; o esquema do §4º inclui ainda a amortização de empréstimos. As demais opções são receitas correntes.",
+   "aula": {
+    "titulo": "Receitas correntes e de capital",
+    "texto": "**Receitas correntes** (art. 11, §1º): tributária, de contribuições, patrimonial, agropecuária, industrial, de serviços e **transferências correntes**. **Receitas de capital** (§2º): **operações de crédito**, **alienação de bens**, amortização de empréstimos e **transferências de capital**.",
+    "exemplos": [
+     "Venda de um imóvel da prefeitura: receita de capital.",
+     "Arrecadação de IPTU: receita corrente."
+    ],
+    "macete": "Capital: crédito, venda, amortização.",
+    "atencao": "Transferência corrente é receita corrente."
+   },
+   "dica": "Capital altera o patrimônio permanente.",
+   "dicaBolso": "Capital: crédito e venda de bens.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 4.320/1964, art. 11.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O Balanço Financeiro, conforme a Lei 4.320/1964, demonstra:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "receitas e despesas orçamentárias, ingressos e dispêndios extraorçamentários e saldos em espécie."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas as variações quantitativas e qualitativas do patrimônio, com o resultado do exercício."
+    },
+    {
+     "letra": "C",
+     "texto": "o ativo financeiro e permanente, o passivo financeiro e permanente e o saldo patrimonial."
+    },
+    {
+     "letra": "D",
+     "texto": "as dotações iniciais, as alterações orçamentárias e a execução das despesas por categoria econômica."
+    },
+    {
+     "letra": "E",
+     "texto": "somente as receitas arrecadadas, sem as despesas pagas, em confronto com as previstas."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 103 define o balanço financeiro como a demonstração da receita e da despesa orçamentárias, dos recebimentos e pagamentos de natureza extraorçamentária e dos saldos em espécie do exercício anterior e do seguinte.",
+   "aula": {
+    "titulo": "Balanço Financeiro",
+    "texto": "O **Balanço Financeiro** (**art. 103**) mostra **receitas e despesas orçamentárias**, **recebimentos e pagamentos extraorçamentários** e os **saldos em espécie** (do exercício anterior e para o seguinte). O foco é o **caixa**.",
+    "exemplos": [
+     "Entrada de cauções é movimento extraorçamentário.",
+     "Saldo em caixa do ano anterior é demonstrado."
+    ],
+    "macete": "Financeiro olha o caixa.",
+    "atencao": "Variações patrimoniais são de outra demonstração."
+   },
+   "dica": "Pense no movimento do dinheiro e nos saldos.",
+   "dicaBolso": "Balanço Financeiro: movimento de caixa.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 4.320/1964, art. 103.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Nos termos da Lei 4.320/1964, o Balanço Patrimonial demonstrará o ativo financeiro, o ativo permanente, o passivo financeiro, o passivo permanente, o saldo patrimonial e:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os restos a pagar processados apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "o resultado nominal e o resultado primário."
+    },
+    {
+     "letra": "C",
+     "texto": "as contas de compensação."
+    },
+    {
+     "letra": "D",
+     "texto": "os créditos adicionais abertos no ano."
+    },
+    {
+     "letra": "E",
+     "texto": "a receita corrente líquida do exercício."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 105 inclui no balanço patrimonial as contas de compensação, além dos ativos, passivos e do saldo patrimonial.",
+   "aula": {
+    "titulo": "Balanço Patrimonial",
+    "texto": "O **Balanço Patrimonial** (**art. 105**) evidencia **ativo financeiro**, **ativo permanente**, **passivo financeiro**, **passivo permanente**, **saldo patrimonial** e **contas de compensação**.",
+    "exemplos": [
+     "Bens imóveis aparecem no ativo permanente.",
+     "Saldo patrimonial é a diferença entre ativo real e passivo real."
+    ],
+    "macete": "Ativo, passivo, saldo e compensação.",
+    "atencao": "Resultado primário é indicador da LRF, não do balanço."
+   },
+   "dica": "Procure o item que acompanha o saldo patrimonial no art. 105.",
+   "dicaBolso": "Balanço Patrimonial inclui contas de compensação.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei 4.320/1964, art. 105.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a Lei de Responsabilidade Fiscal, os entes devem disponibilizar, em meio eletrônico de amplo acesso público, informações pormenorizadas sobre a execução orçamentária e financeira em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "base semestral."
+    },
+    {
+     "letra": "B",
+     "texto": "base anual, no fim do exercício."
+    },
+    {
+     "letra": "C",
+     "texto": "base bimestral, junto ao relatório resumido."
+    },
+    {
+     "letra": "D",
+     "texto": "tempo real."
+    },
+    {
+     "letra": "E",
+     "texto": "solicitação individual, mediante protocolo."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Os arts. 48 e 48-A da LRF exigem divulgação em tempo real das informações sobre despesa e receita, em meio eletrônico de amplo acesso público.",
+   "aula": {
+    "titulo": "Transparência em tempo real",
+    "texto": "A **LRF** (**arts. 48 e 48-A**) manda divulgar, em **tempo real**, a **execução orçamentária e financeira**, em **meio eletrônico de amplo acesso público**. O **Decreto 10.540/2020** define que isso ocorre até o **primeiro dia útil seguinte** ao registro.",
+    "exemplos": [
+     "Portal da Transparência mostra o empenho recente.",
+     "Cidadão vê quem recebeu o pagamento sem pedir nada."
+    ],
+    "macete": "Tempo real, sem protocolo.",
+    "atencao": "Relatórios bimestrais e quadrimestrais não substituem a divulgação em tempo real."
+   },
+   "dica": "A palavra-chave é a rapidez da divulgação.",
+   "dicaBolso": "Transparência: tempo real e amplo acesso.",
+   "fonte": "Autoral (Fuse Aprova). Base: LRF (LC 101/2000), arts. 48 e 48-A; Decreto 10.540/2020, art. 2º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A LRF permite que município com menos de cinquenta mil habitantes opte por divulgar o Relatório de Gestão Fiscal:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "bimestralmente."
+    },
+    {
+     "letra": "B",
+     "texto": "semestralmente."
+    },
+    {
+     "letra": "C",
+     "texto": "mensalmente."
+    },
+    {
+     "letra": "D",
+     "texto": "anualmente."
+    },
+    {
+     "letra": "E",
+     "texto": "trimestralmente."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Em regra o RGF é quadrimestral, mas o art. 63, II, b, faculta ao município com menos de 50 mil habitantes a divulgação semestral.",
+   "aula": {
+    "titulo": "RGF e RREO",
+    "texto": "O **Relatório de Gestão Fiscal** (**art. 54**) é **quadrimestral**; municípios com **menos de 50 mil habitantes** podem optar pelo **semestral** (**art. 63**). O **RREO** (**art. 52**) é **bimestral**, publicado até **30 dias** após o bimestre.",
+    "exemplos": [
+     "Município pequeno que publica o RGF a cada seis meses.",
+     "RREO sai até trinta dias após cada bimestre."
+    ],
+    "macete": "Pequeno município: RGF semestral.",
+    "atencao": "O RREO continua bimestral para todos."
+   },
+   "dica": "O benefício é para municípios de menor porte.",
+   "dicaBolso": "Menos de 50 mil habitantes: RGF semestral.",
+   "fonte": "Autoral (Fuse Aprova). Base: LRF (LC 101/2000), arts. 54, 55 e 63, II, b.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O limite da LRF para a despesa total com pessoal do Poder Executivo municipal é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "60% da receita corrente líquida."
+    },
+    {
+     "letra": "B",
+     "texto": "6% da receita corrente líquida."
+    },
+    {
+     "letra": "C",
+     "texto": "49% da receita corrente líquida."
+    },
+    {
+     "letra": "D",
+     "texto": "65% da receita corrente líquida."
+    },
+    {
+     "letra": "E",
+     "texto": "54% da receita corrente líquida."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 20, III, fixa para o Município 60% da RCL no total, divididos em 6% para o Legislativo e 54% para o Executivo.",
+   "aula": {
+    "titulo": "Limites de pessoal",
+    "texto": "Para os **Municípios**, a despesa total com pessoal é de **60% da RCL** (**art. 19**), repartida em **6% ao Legislativo** (incluído o tribunal de contas municipal, se houver) e **54% ao Executivo** (**art. 20, III**).",
+    "exemplos": [
+     "Executivo municipal com 53% da RCL: abaixo do limite.",
+     "Legislativo com 6%: no teto."
+    ],
+    "macete": "60 = 54 + 6.",
+    "atencao": "O limite de 60% é do ente; o do Executivo é 54%."
+   },
+   "dica": "Lembre que o limite global do Município é repartido entre os Poderes.",
+   "dicaBolso": "Município: 54% Executivo, 6% Legislativo.",
+   "fonte": "Autoral (Fuse Aprova). Base: LRF (LC 101/2000), arts. 19 e 20, III.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a LRF, o Tribunal de Contas alertará os Poderes quando constatar que o montante da despesa total com pessoal ultrapassou:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "oitenta por cento do limite."
+    },
+    {
+     "letra": "B",
+     "texto": "noventa e cinco por cento do limite."
+    },
+    {
+     "letra": "C",
+     "texto": "noventa por cento do limite."
+    },
+    {
+     "letra": "D",
+     "texto": "cem por cento do limite."
+    },
+    {
+     "letra": "E",
+     "texto": "setenta por cento do limite."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 59, §1º, II, manda alertar quando a despesa com pessoal ultrapassar 90% do limite. O limite prudencial de 95% é do art. 22, parágrafo único, e atinge o próprio Poder.",
+   "aula": {
+    "titulo": "Alerta e limite prudencial",
+    "texto": "O **alerta do Tribunal de Contas** ocorre ao passar de **90% do limite** (**art. 59, §1º**). O **limite prudencial** é de **95%** (**art. 22, parágrafo único**), que traz **vedações**, como concessão de aumento.",
+    "exemplos": [
+     "Executivo com 50,5% da RCL: alerta (acima de 90% de 54%).",
+     "Acima de 95%: vedada a criação de cargos, entre outras."
+    ],
+    "macete": "90 alerta, 95 prudencial, 100 excesso.",
+    "atencao": "Não confunda os percentuais."
+   },
+   "dica": "O alerta vem antes do limite prudencial.",
+   "dicaBolso": "Alerta: 90% do limite.",
+   "fonte": "Autoral (Fuse Aprova). Base: LRF (LC 101/2000), art. 59, §1º, II; art. 22.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Segundo o Decreto 10.540/2020, cada ente da Federação pode ter:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "um Siafic para cada Poder, sem integração entre eles."
+    },
+    {
+     "letra": "B",
+     "texto": "um Siafic para cada secretaria, a critério do titular."
+    },
+    {
+     "letra": "C",
+     "texto": "tantos sistemas quantos precisar, cada um com base própria."
+    },
+    {
+     "letra": "D",
+     "texto": "dois sistemas, um orçamentário e outro patrimonial, obrigatoriamente."
+    },
+    {
+     "letra": "E",
+     "texto": "um único Siafic, mesmo com sistemas distintos trocando dados."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 1º determina que cada ente tenha apenas um Siafic (sistema único), ainda que sistemas diferentes troquem dados.",
+   "aula": {
+    "titulo": "Siafic único e integrado",
+    "texto": "O **Siafic** (Sistema Único e Integrado de Execução Orçamentária, Administração Financeira e Controle) é **mantido pelo Executivo** e usado por **todos os Poderes**. Cada ente tem **apenas um**, mesmo que **sistemas diferentes troquem dados**.",
+    "exemplos": [
+     "Câmara e prefeitura registram no mesmo sistema.",
+     "Folha integrada ao Siafic comunica dados automaticamente."
+    ],
+    "macete": "Siafic: um por ente.",
+    "atencao": "O Decreto fixa o padrão mínimo, não o fornecedor."
+   },
+   "dica": "A sigla indica \"único e integrado\".",
+   "dicaBolso": "Um Siafic por ente federativo.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto 10.540/2020, arts. 1º e 2º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No Decreto 10.540/2020, o \"meio eletrônico de amplo acesso público\" é aquele que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "exige cadastro prévio do cidadão com CPF e e-mail."
+    },
+    {
+     "letra": "B",
+     "texto": "dispensa cadastro e senha para o acesso às informações."
+    },
+    {
+     "letra": "C",
+     "texto": "exige senha fornecida pelo Tribunal de Contas a cada consulta."
+    },
+    {
+     "letra": "D",
+     "texto": "só pode ser acessado nas dependências físicas da prefeitura."
+    },
+    {
+     "letra": "E",
+     "texto": "limita-se a relatórios impressos afixados no mural da prefeitura."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 2º define amplo acesso público como aquele que dispensa cadastro e senha, o que garante acesso irrestrito ao cidadão.",
+   "aula": {
+    "titulo": "Amplo acesso público",
+    "texto": "Pelo **art. 2º**, é de **amplo acesso público** o meio eletrônico que **não exige cadastro nem senha**. A informação deve estar disponível em **tempo real**, isto é, até o **primeiro dia útil seguinte** ao registro contábil.",
+    "exemplos": [
+     "Portal acessível a qualquer pessoa sem login.",
+     "Consulta de despesas sem criar conta."
+    ],
+    "macete": "Sem cadastro, sem senha.",
+    "atencao": "Acesso protegido por login não cumpre a regra."
+   },
+   "dica": "Imagine um portal que qualquer pessoa abre sem se identificar.",
+   "dicaBolso": "Amplo acesso: sem cadastro e sem senha.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto 10.540/2020, art. 2º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Pelo padrão mínimo de qualidade do Siafic (Decreto 10.540/2020), um erro em lançamento contábil deve ser corrigido:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "alterando diretamente o lançamento original, com a nova data do ajuste."
+    },
+    {
+     "letra": "B",
+     "texto": "excluindo o registro errado e refazendo-o, sem deixar rastro no sistema."
+    },
+    {
+     "letra": "C",
+     "texto": "mediante ajuste manual no código-fonte do sistema de contabilidade."
+    },
+    {
+     "letra": "D",
+     "texto": "por novo registro de correção ou anulação, preservando o histórico."
+    },
+    {
+     "letra": "E",
+     "texto": "por planilha externa, sem registro no próprio sistema contábil."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 5º manda corrigir ou anular por novos registros, sem alterar os lançamentos originais, para preservar a trilha de auditoria. O art. 4º ainda veda alterar o código-fonte de modo que mude a essência dos registros.",
+   "aula": {
+    "titulo": "Registro contábil no Siafic",
+    "texto": "O Siafic usa o **método das partidas dobradas**. **Erros** são corrigidos por **novos registros** (**art. 5º**), **sem alterar o lançamento original**. É **vedado** registrar com data diferente do fato e **alterar o código-fonte** que mude a essência dos registros (**art. 4º**).",
+    "exemplos": [
+     "Lançamento errado é estornado por outro lançamento.",
+     "Histórico permanece visível para a auditoria."
+    ],
+    "macete": "Errou? Novo lançamento, o antigo fica.",
+    "atencao": "Não apague nem reescreva o registro original."
+   },
+   "dica": "A trilha de auditoria precisa permanecer.",
+   "dicaBolso": "Correção só por novo registro.",
+   "fonte": "Autoral (Fuse Aprova). Base: Decreto 10.540/2020, arts. 4º e 5º.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "No Paraná, o SIM-AM é o sistema do Tribunal de Contas utilizado pelos jurisdicionados municipais para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "enviar dados contábeis e de gestão para acompanhamento mensal."
+    },
+    {
+     "letra": "B",
+     "texto": "enviar a prestação de contas dos convênios federais à Controladoria."
+    },
+    {
+     "letra": "C",
+     "texto": "calcular o índice de participação de cada município no FPM estadual."
+    },
+    {
+     "letra": "D",
+     "texto": "registrar as sentenças judiciais proferidas contra o município."
+    },
+    {
+     "letra": "E",
+     "texto": "publicar editais em substituição ao diário oficial."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "SIM-AM significa Sistema de Informações Municipais, Acompanhamento Mensal. Por ele os poderes municipais e suas entidades enviam periodicamente dados ao TCE-PR, que os usa na fiscalização.",
+   "aula": {
+    "titulo": "SIM-AM do TCE-PR",
+    "texto": "O **SIM-AM** (**Sistema de Informações Municipais, Acompanhamento Mensal**) é o canal pelo qual **Executivo, Legislativo e entidades da administração indireta** enviam ao **TCE-PR** os dados da gestão. As **regras e prazos** são fixados em **instruções normativas do Tribunal**.",
+    "exemplos": [
+     "A prefeitura envia dados contábeis do mês ao TCE-PR.",
+     "O Tribunal usa os dados para acompanhar a gestão."
+    ],
+    "macete": "SIM-AM: dados mensais ao TCE-PR.",
+    "atencao": "Prazos e layouts mudam por instrução normativa; confira o ato vigente."
+   },
+   "dica": "A sigla AM indica a periodicidade do envio.",
+   "dicaBolso": "SIM-AM: acompanhamento mensal pelo TCE-PR.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei Orgânica do TCE-PR (LC estadual 113/2005) e instruções normativas do TCE-PR sobre o SIM-AM.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com a Lei Orgânica do TCE-PR (Lei Complementar estadual 113/2005), o Tribunal julga as contas anuais dos prefeitos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "em julgamento definitivo, sem qualquer participação da Câmara Municipal."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas quando houver denúncia popular formal ao tribunal."
+    },
+    {
+     "letra": "C",
+     "texto": "somente após aprovação da Assembleia Legislativa do Estado."
+    },
+    {
+     "letra": "D",
+     "texto": "mediante parecer prévio, encaminhado à Câmara Municipal."
+    },
+    {
+     "letra": "E",
+     "texto": "por meio de decreto do Governador do Estado do Paraná."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Em linha com a Constituição, a lei orgânica do TCE-PR prevê que as contas anuais dos prefeitos são apreciadas mediante parecer prévio, e o julgamento cabe à Câmara.",
+   "aula": {
+    "titulo": "TCE-PR e as contas dos prefeitos",
+    "texto": "O **TCE-PR** é **órgão constitucional de controle externo** (LC 113/2005). Quanto às **contas anuais do prefeito**, emite **parecer prévio**; quem **julga** é a **Câmara**. As contas dos **demais administradores** que gerem dinheiro público são **julgadas pelo tribunal**.",
+    "exemplos": [
+     "Parecer prévio sobre as contas de Palmital segue para a Câmara.",
+     "Gestor de fundo responde diretamente ao tribunal."
+    ],
+    "macete": "Prefeito: parecer. Demais gestores: julgamento.",
+    "atencao": "A Assembleia Legislativa não participa das contas municipais."
+   },
+   "dica": "Lembre quem profere a decisão final sobre as contas do prefeito.",
+   "dicaBolso": "Contas do prefeito: parecer prévio do TCE-PR.",
+   "fonte": "Autoral (Fuse Aprova). Base: Lei Complementar estadual (PR) 113/2005; CF, art. 31 e art. 71, I.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "A tomada de contas especial é o processo administrativo instaurado, em regra, para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apurar responsabilidade por dano ao erário e obter o ressarcimento."
+    },
+    {
+     "letra": "B",
+     "texto": "aprovar o orçamento anual antes do envio à Câmara Municipal para votação."
+    },
+    {
+     "letra": "C",
+     "texto": "avaliar o desempenho dos servidores em estágio probatório do município."
+    },
+    {
+     "letra": "D",
+     "texto": "registrar as aposentadorias e pensões concedidas pelo ente municipal."
+    },
+    {
+     "letra": "E",
+     "texto": "divulgar o relatório de gestão fiscal ao público, em meio eletrônico."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A tomada de contas especial apura os fatos, identifica responsáveis e quantifica o dano ao erário, visando ao ressarcimento, e é submetida ao tribunal de contas.",
+   "aula": {
+    "titulo": "Tomada de contas especial",
+    "texto": "A **tomada de contas especial** é o **processo administrativo** instaurado quando há **omissão no dever de prestar contas**, **desvio de recursos** ou **dano ao erário**. Busca **identificar responsáveis**, **quantificar o prejuízo** e **obter o ressarcimento**, sob o controle do tribunal de contas (**CF, art. 71, II**).",
+    "exemplos": [
+     "Convênio sem prestação de contas gera tomada de contas especial.",
+     "Desvio de verba leva à apuração do dano."
+    ],
+    "macete": "TCE: dano ao erário e ressarcimento.",
+    "atencao": "Não é processo de aprovação de orçamento."
+   },
+   "dica": "Procure a palavra dano ou ressarcimento.",
+   "dicaBolso": "Tomada de contas especial: dano e ressarcimento.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 71, II (conceito geral de tomada de contas especial).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O Manual de Contabilidade Aplicada ao Setor Público (MCASP), editado pela Secretaria do Tesouro Nacional, tem por finalidade:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fixar as alíquotas máximas dos tributos de competência municipal."
+    },
+    {
+     "letra": "B",
+     "texto": "definir os requisitos para a contratação de obras e serviços públicos."
+    },
+    {
+     "letra": "C",
+     "texto": "padronizar os procedimentos contábeis dos entes da Federação."
+    },
+    {
+     "letra": "D",
+     "texto": "regular o regime jurídico estatutário dos servidores municipais."
+    },
+    {
+     "letra": "E",
+     "texto": "estabelecer os limites de endividamento dos Estados e Municípios."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O MCASP uniformiza a contabilidade pública, em convergência com as normas internacionais, e reúne procedimentos orçamentários, patrimoniais, específicos, o plano de contas e as demonstrações contábeis.",
+   "aula": {
+    "titulo": "MCASP e PCASP",
+    "texto": "O **MCASP** é editado pela **STN** para **padronizar** a contabilidade dos entes. Abrange **procedimentos orçamentários e patrimoniais**, o **PCASP** (Plano de Contas Aplicado ao Setor Público) e as **DCASP** (demonstrações contábeis). Segue a **LRF** (art. 50, §2º), que pede **normas gerais de consolidação**.",
+    "exemplos": [
+     "Dois municípios usam o mesmo plano de contas.",
+     "Demonstrações seguem o mesmo padrão em todo o país."
+    ],
+    "macete": "MCASP: padrão contábil nacional.",
+    "atencao": "Não trata de tributos nem de licitações."
+   },
+   "dica": "Pense em padronização contábil.",
+   "dicaBolso": "MCASP padroniza a contabilidade pública.",
+   "fonte": "Autoral (Fuse Aprova). Base: Manual de Contabilidade Aplicada ao Setor Público (MCASP, STN), edição vigente; LRF, art. 50, §2º.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo a Constituição Federal, quando o Tribunal de Contas aponta ilegalidade em contrato administrativo, o ato de sustação do contrato é adotado diretamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pelo Tribunal de Contas, sem participação do Legislativo, em qualquer caso."
+    },
+    {
+     "letra": "B",
+     "texto": "pelo Poder Judiciário, mediante ação proposta pelo controle interno."
+    },
+    {
+     "letra": "C",
+     "texto": "pelo chefe do Poder Executivo, que comunica ao tribunal depois da decisão."
+    },
+    {
+     "letra": "D",
+     "texto": "pelo Ministério Público, que expede ordem vinculante ao gestor público."
+    },
+    {
+     "letra": "E",
+     "texto": "pelo Poder Legislativo, que solicita ao Executivo as medidas cabíveis."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 71, §1º, diz que, no caso de contrato, a sustação é adotada diretamente pelo Legislativo, que solicita ao Executivo as medidas cabíveis (regra da União, aplicada por simetria aos municípios). Se o Legislativo ou o Executivo não efetivarem as medidas em noventa dias, o Tribunal decide a respeito (§2º).",
+   "aula": {
+    "titulo": "Sustação de contratos",
+    "texto": "Pelo **art. 71, §§1º e 2º**, o tribunal de contas pode **sustar atos** impugnados, mas, no caso de **contratos**, a sustação é adotada **diretamente pelo Legislativo**, que solicita ao Executivo as medidas. Se **em 90 dias** nenhum dos dois decidir, o **tribunal decide**.",
+    "exemplos": [
+     "Câmara susta contrato com irregularidade apontada pelo tribunal.",
+     "Sem decisão em 90 dias, o tribunal resolve a respeito."
+    ],
+    "macete": "Contrato: quem susta é o Legislativo.",
+    "atencao": "A regra vale para a União e, por simetria, para Estados e Municípios."
+   },
+   "dica": "Contratos têm regra própria de sustação.",
+   "dicaBolso": "Contratos: Legislativo susta; sem efeito em 90 dias, decide o tribunal.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 71, X, §1º e §2º.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O controle exercido pelo cidadão, por meio de denúncias, da consulta a portais de transparência e da participação em conselhos, é denominado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "controle hierárquico."
+    },
+    {
+     "letra": "B",
+     "texto": "controle social."
+    },
+    {
+     "letra": "C",
+     "texto": "controle jurisdicional."
+    },
+    {
+     "letra": "D",
+     "texto": "controle político-parlamentar."
+    },
+    {
+     "letra": "E",
+     "texto": "controle administrativo interno."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O controle social é o exercido pela sociedade sobre a administração, apoiado em instrumentos como a denúncia ao tribunal de contas (CF, art. 74, §2º) e a transparência prevista na LRF.",
+   "aula": {
+    "titulo": "Controle social",
+    "texto": "O **controle social** é o exercido pelos **cidadãos e entidades** sobre a gestão pública. Seus instrumentos incluem a **denúncia ao Tribunal de Contas** (**CF, art. 74, §2º**), o exame das contas (**art. 31, §3º**), os **portais de transparência** (**LRF, art. 48**) e os **conselhos**.",
+    "exemplos": [
+     "Cidadão consulta o portal e denuncia irregularidade.",
+     "Conselho de saúde acompanha a aplicação dos recursos."
+    ],
+    "macete": "Social: quem controla é a sociedade.",
+    "atencao": "Controle externo é o do Legislativo com o tribunal de contas, não o do cidadão."
+   },
+   "dica": "Veja quem exerce o controle: o cidadão, e não um órgão estatal.",
+   "dicaBolso": "Controle social: exercido pelo cidadão.",
+   "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, arts. 31, §3º e 74, §2º; LRF, art. 48.",
+   "dificuldade": 1
+  }
+ ]
+}

@@ -1,0 +1,861 @@
+{
+ "assunto": "comum-ortografia",
+ "nome": "Ortografia oficial",
+ "cargos": [
+  "todos"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "Assinale a alternativa em que todas as palavras estão grafadas de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ascenção, concessão, extensão"
+    },
+    {
+     "letra": "B",
+     "texto": "ascensão, consessão, extensão"
+    },
+    {
+     "letra": "C",
+     "texto": "ascensão, concessão, extensão"
+    },
+    {
+     "letra": "D",
+     "texto": "ascensão, concessão, estenção"
+    },
+    {
+     "letra": "E",
+     "texto": "acensão, concessão, extensão"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "As três palavras certas são \"ascensão\", \"concessão\" e \"extensão\". Nas demais, há erro em ao menos uma: ascenção, consessão, estenção, acensão.",
+   "aula": {
+    "titulo": "Palavras com ss, ç, c, s e sc",
+    "texto": "Substantivos derivados de verbos em **-der, -ender, -dir** costumam ter **-ssão** ou **-são** (conceder, concessão; ascender, ascensão; estender, extensão). Já **-ção** vem, em geral, de verbos em -ar ou de radicais terminados em t (adotar, adoção). Na dúvida, procure uma palavra da mesma família.",
+    "exemplos": [
+     "Conceder → conce**ssão**.",
+     "Estender → exte**nsão**.",
+     "Pretender → prete**nsão**."
+    ],
+    "macete": "Se a família da palavra tem **d, t ou -nd**, pense em **ssão/são**.",
+    "atencao": "\"Exceção\" escreve-se com **ç** e não com ss; \"pretensão\" tem **-nsão**."
+   },
+   "dica": "Pense nos verbos: ascender, conceder, estender.",
+   "dicaBolso": "Verbo em -der/-nder: **ssão/são**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Assinale a alternativa em que a palavra está escrita de acordo com o Acordo Ortográfico de 1990.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "autoescola"
+    },
+    {
+     "letra": "B",
+     "texto": "anti-social"
+    },
+    {
+     "letra": "C",
+     "texto": "extra-oficial"
+    },
+    {
+     "letra": "D",
+     "texto": "semi-aberto"
+    },
+    {
+     "letra": "E",
+     "texto": "infra-estrutura"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "\"Autoescola\" une prefixo terminado em o e palavra iniciada por e, sem hífen. As outras deveriam ser antissocial, extraoficial, semiaberto e infraestrutura.",
+   "aula": {
+    "titulo": "Hífen com prefixos (Acordo de 1990)",
+    "texto": "Usa-se hífen quando o prefixo termina na **mesma vogal** que inicia a palavra (micro-ondas, anti-inflamatório) ou quando a palavra começa com **h** (anti-higiênico, super-homem). Prefixos **ex-, vice-, pós-, pré-, pró-** levam hífen. Com vogais diferentes, escreve-se junto (autoescola, extraoficial, semiaberto). Com **r** ou **s** na palavra seguinte, dobra-se a letra (antissocial, antirrábico).",
+    "exemplos": [
+     "**anti-inflamatório** (i + i).",
+     "**autoescola** (o + e, sem hífen).",
+     "**antissocial** (dobra o s).",
+     "**ex-diretor**, **vice-prefeito**."
+    ],
+    "macete": "Mesma vogal ou **h**: **hífen**. Vogais diferentes: **junto**.",
+    "atencao": "Com **r** e **s**, o prefixo termina em vogal: **dobra** a letra, sem hífen."
+   },
+   "dica": "Prefixo termina em vogal e a palavra começa com vogal diferente: o que acontece?",
+   "dicaBolso": "Vogais diferentes: **tudo junto**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Assinale a alternativa em que o hífen foi empregado de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "superhomem"
+    },
+    {
+     "letra": "B",
+     "texto": "antiinflamatório"
+    },
+    {
+     "letra": "C",
+     "texto": "microondas"
+    },
+    {
+     "letra": "D",
+     "texto": "arquiinimigo"
+    },
+    {
+     "letra": "E",
+     "texto": "anti-higiênico"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Antes de **h** usa-se hífen (anti-higiênico). As outras exigem hífen (super-homem, anti-inflamatório, micro-ondas, arqui-inimigo) por haver vogais iguais ou h.",
+   "aula": {
+    "titulo": "Hífen com prefixos (Acordo de 1990)",
+    "texto": "Usa-se hífen quando o prefixo termina na **mesma vogal** que inicia a palavra (micro-ondas, anti-inflamatório) ou quando a palavra começa com **h** (anti-higiênico, super-homem). Prefixos **ex-, vice-, pós-, pré-, pró-** levam hífen. Com vogais diferentes, escreve-se junto (autoescola, extraoficial, semiaberto). Com **r** ou **s** na palavra seguinte, dobra-se a letra (antissocial, antirrábico).",
+    "exemplos": [
+     "**anti-inflamatório** (i + i).",
+     "**autoescola** (o + e, sem hífen).",
+     "**antissocial** (dobra o s).",
+     "**ex-diretor**, **vice-prefeito**."
+    ],
+    "macete": "Mesma vogal ou **h**: **hífen**. Vogais diferentes: **junto**.",
+    "atencao": "Com **r** e **s**, o prefixo termina em vogal: **dobra** a letra, sem hífen."
+   },
+   "dica": "Procure a palavra que começa com h ou repete a vogal.",
+   "dicaBolso": "Prefixo + **h** ou vogal igual: **hífen**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Assinale a alternativa em que \"porque\", \"por que\", \"porquê\" ou \"por quê\" estão empregados de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ninguém sabe o porque da demora."
+    },
+    {
+     "letra": "B",
+     "texto": "Por que você chorou? Não sei por quê."
+    },
+    {
+     "letra": "C",
+     "texto": "Não fui à festa porquê estava doente."
+    },
+    {
+     "letra": "D",
+     "texto": "Você saiu cedo, porque?"
+    },
+    {
+     "letra": "E",
+     "texto": "Explique o por que de sua decisão."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Na pergunta usa-se \"por que\" e no fim da frase \"por quê\". As outras trocam as formas: \"o porquê\" (substantivo), \"porque\" (explicação) e \"por quê\" no fim.",
+   "aula": {
+    "titulo": "Porque, por que, porquê e por quê",
+    "texto": "**Porque** (junto, sem acento) é conjunção e explica (\"Faltei porque adoeci\"). **Por que** (separado, sem acento) é usado em perguntas no meio da frase ou como \"por qual motivo\". **Por quê** (separado, com acento) fica no **fim** da frase. **Porquê** (junto, com acento) é **substantivo**, vem com artigo (\"o porquê\").",
+    "exemplos": [
+     "**Por que** você saiu cedo?",
+     "Você saiu cedo **porque** estava cansado.",
+     "Você saiu cedo, **por quê**?",
+     "Não entendi **o porquê** da pressa."
+    ],
+    "macete": "Se cabe **artigo** antes (o, um), é **porquê**.",
+    "atencao": "No fim da frase usa-se **por quê**, com acento e separado."
+   },
+   "dica": "Observe a posição na frase e se há artigo.",
+   "dicaBolso": "No fim da frase: **por quê**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Complete a frase de acordo com a norma-padrão: \"Ainda não entendi o ______ de tanta pressa.\"",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "porque"
+    },
+    {
+     "letra": "B",
+     "texto": "por que"
+    },
+    {
+     "letra": "C",
+     "texto": "por quê"
+    },
+    {
+     "letra": "D",
+     "texto": "porquê"
+    },
+    {
+     "letra": "E",
+     "texto": "porqué"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Antecedido de artigo (\"o\"), o termo é substantivo e se escreve \"porquê\", junto e com acento.",
+   "aula": {
+    "titulo": "Porque, por que, porquê e por quê",
+    "texto": "**Porque** (junto, sem acento) é conjunção e explica (\"Faltei porque adoeci\"). **Por que** (separado, sem acento) é usado em perguntas no meio da frase ou como \"por qual motivo\". **Por quê** (separado, com acento) fica no **fim** da frase. **Porquê** (junto, com acento) é **substantivo**, vem com artigo (\"o porquê\").",
+    "exemplos": [
+     "**Por que** você saiu cedo?",
+     "Você saiu cedo **porque** estava cansado.",
+     "Você saiu cedo, **por quê**?",
+     "Não entendi **o porquê** da pressa."
+    ],
+    "macete": "Se cabe **artigo** antes (o, um), é **porquê**.",
+    "atencao": "No fim da frase usa-se **por quê**, com acento e separado."
+   },
+   "dica": "Há um artigo antes da lacuna?",
+   "dicaBolso": "Com artigo: **o porquê**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Assinale a alternativa em que \"mal\" ou \"mau\" está empregado de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ele cantou muito mau na festa."
+    },
+    {
+     "letra": "B",
+     "texto": "O mal humor da equipe atrapalhou a reunião."
+    },
+    {
+     "letra": "C",
+     "texto": "O motorista foi mau educado com os passageiros."
+    },
+    {
+     "letra": "D",
+     "texto": "Ela passou mal ontem, mas hoje já está melhor."
+    },
+    {
+     "letra": "E",
+     "texto": "Fui mal na prova, porque dormi mau na véspera."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "\"Passou mal\" é correto (contrário de \"passou bem\"). Nas outras, deveria haver \"mal\" (cantou mal), \"mau humor\", \"mal-educado\" e \"dormi mal\".",
+   "aula": {
+    "titulo": "Mal e mau",
+    "texto": "**Mau** é adjetivo e é o contrário de **bom** (mau humor, mau aluno). **Mal** é o contrário de **bem** (advérbio) ou significa \"doença, aquilo que é ruim\" (substantivo): \"passou mal\", \"o mal de Alzheimer\".",
+    "exemplos": [
+     "Ele é um **mau** motorista (≠ bom).",
+     "Ela dormiu **mal** (≠ bem).",
+     "Quem canta seus **males** espanta."
+    ],
+    "macete": "Troque por **bom**: se der certo, é **mau**; se trocar por **bem**, é **mal**.",
+    "atencao": "**Mal-educado** e **mal-humorado** têm hífen e **mal**, não \"mau\"."
+   },
+   "dica": "Troque por \"bem\" ou \"bom\" para testar.",
+   "dicaBolso": "**Bom → mau**; **bem → mal**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Em qual alternativa a lacuna deve ser preenchida com \"mau\"?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ela dormiu ______ e acordou cansada."
+    },
+    {
+     "letra": "B",
+     "texto": "Ele é um ______ motorista, pois dirige sem atenção."
+    },
+    {
+     "letra": "C",
+     "texto": "Quem canta seu ______ espanta."
+    },
+    {
+     "letra": "D",
+     "texto": "Não se comporte ______ na sala de aula."
+    },
+    {
+     "letra": "E",
+     "texto": "O ______ de Alzheimer afeta a memória."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Só na alternativa B a palavra qualifica o substantivo \"motorista\" e é o contrário de \"bom\" (mau motorista). Nas demais, usa-se \"mal\": dormiu mal, canta seu mal, comporte-se mal, o mal de Alzheimer.",
+   "aula": {
+    "titulo": "Mal e mau",
+    "texto": "**Mau** é adjetivo e é o contrário de **bom** (mau humor, mau aluno). **Mal** é o contrário de **bem** (advérbio) ou significa \"doença, aquilo que é ruim\" (substantivo): \"passou mal\", \"o mal de Alzheimer\".",
+    "exemplos": [
+     "Ele é um **mau** motorista (≠ bom).",
+     "Ela dormiu **mal** (≠ bem).",
+     "Quem canta seus **males** espanta."
+    ],
+    "macete": "Troque por **bom**: se der certo, é **mau**; se trocar por **bem**, é **mal**.",
+    "atencao": "**Mal-educado** e **mal-humorado** têm hífen e **mal**, não \"mau\"."
+   },
+   "dica": "Qual lacuna acompanha um substantivo e pode virar \"bom\"?",
+   "dicaBolso": "Se cabe **bom** no lugar, é **mau**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Assinale a alternativa em que \"onde\" ou \"aonde\" está empregado de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Aonde você vai depois do trabalho?"
+    },
+    {
+     "letra": "B",
+     "texto": "Não sei aonde ele nasceu."
+    },
+    {
+     "letra": "C",
+     "texto": "Aonde fica a secretaria da escola?"
+    },
+    {
+     "letra": "D",
+     "texto": "Esta é a cidade aonde moramos."
+    },
+    {
+     "letra": "E",
+     "texto": "Ele perguntou aonde estávamos naquela hora."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "\"Vai\" indica movimento e pede \"aonde\". Nas outras, o certo é \"onde\" (nasceu, fica, moramos, estávamos), pois não há ideia de ida a um destino.",
+   "aula": {
+    "titulo": "Onde e aonde",
+    "texto": "**Onde** indica **lugar em que** se está ou se fica (sem movimento). **Aonde** é \"a + onde\" e indica **movimento, destino**, com verbos como ir, chegar e voltar. Além disso, **onde** deve ser usado só para lugar; para tempo ou ideias, use \"em que\".",
+    "exemplos": [
+     "**Onde** você mora?",
+     "**Aonde** você vai?",
+     "A cidade **onde** nasci é pequena.",
+     "Foi um filme **em que** ele brilhou."
+    ],
+    "macete": "Verbo que pede a preposição **a** (ir **a**, chegar **a**) pede **aonde**.",
+    "atencao": "Não use \"onde\" para tempo nem para pessoas: use **em que**, **quando**, **cujo**."
+   },
+   "dica": "O verbo indica ida ou permanência?",
+   "dicaBolso": "Ir **a**: **aonde**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Assinale a alternativa em que \"onde\" está empregado de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Lembro do dia onde nos conhecemos."
+    },
+    {
+     "letra": "B",
+     "texto": "Foi uma época onde tudo era mais simples."
+    },
+    {
+     "letra": "C",
+     "texto": "A casa onde nasci foi demolida."
+    },
+    {
+     "letra": "D",
+     "texto": "Ela é a pessoa onde mais confio."
+    },
+    {
+     "letra": "E",
+     "texto": "Conheci o professor onde estudei."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "\"Onde\" só se emprega para lugar físico. Nas demais, aparece com tempo (dia, época) ou com pessoas (professor, colega), e a norma pede \"em que\", \"em quem\" ou \"com quem\".",
+   "aula": {
+    "titulo": "Onde e aonde",
+    "texto": "**Onde** indica **lugar em que** se está ou se fica (sem movimento). **Aonde** é \"a + onde\" e indica **movimento, destino**, com verbos como ir, chegar e voltar. Além disso, **onde** deve ser usado só para lugar; para tempo ou ideias, use \"em que\".",
+    "exemplos": [
+     "**Onde** você mora?",
+     "**Aonde** você vai?",
+     "A cidade **onde** nasci é pequena.",
+     "Foi um filme **em que** ele brilhou."
+    ],
+    "macete": "Verbo que pede a preposição **a** (ir **a**, chegar **a**) pede **aonde**.",
+    "atencao": "Não use \"onde\" para tempo nem para pessoas: use **em que**, **quando**, **cujo**."
+   },
+   "dica": "Existe um lugar real na oração?",
+   "dicaBolso": "**Onde** = só lugar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Quanto ao emprego de x e ch, assinale a alternativa em que todas as palavras estão corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "enchoval, enxame, encher"
+    },
+    {
+     "letra": "B",
+     "texto": "enxada, enxente, encher"
+    },
+    {
+     "letra": "C",
+     "texto": "enchergar, enchente, enxada"
+    },
+    {
+     "letra": "D",
+     "texto": "enxada, enxame, enchurrada"
+    },
+    {
+     "letra": "E",
+     "texto": "enxoval, encher, enxergar"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "Apenas \"enxoval, encher e enxergar\" estão certas. Os erros são enchoval, enxente (enchente), enchergar (enxergar) e enchurrada (enxurrada).",
+   "aula": {
+    "titulo": "Uso de x e ch",
+    "texto": "Escreve-se **x** depois de **ditongo** (caixa, peixe), depois de **en-** (enxada, enxame, enxergar, enxoval) e em palavras de origem indígena ou africana (abacaxi, xavante). Exceções: **encher, enchente, encharcar, enchova** levam **ch**, pois vêm de \"cheio\" e \"charco\".",
+    "exemplos": [
+     "**en**xergar, **en**xoval.",
+     "**en**cher, **en**chente (exceções).",
+     "Cai**x**a, pei**x**e."
+    ],
+    "macete": "Depois de **en-**, **x**; mas \"encher\" e família têm **ch**.",
+    "atencao": "Exceções com **ch**: encher e enchente (de cheio), encharcar (de charco), enchova."
+   },
+   "dica": "Depois de \"en-\", normalmente é x. Qual a exceção?",
+   "dicaBolso": "Depois de **en-**: **x** (menos encher).",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Assinale a alternativa em que \"viagem\" ou \"viajem\" está empregado de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A viajem até Curitiba foi tranquila."
+    },
+    {
+     "letra": "B",
+     "texto": "Espero que vocês viagem em segurança."
+    },
+    {
+     "letra": "C",
+     "texto": "Eles não querem que nós viagemos hoje."
+    },
+    {
+     "letra": "D",
+     "texto": "Se eles viagem amanhã, levam o carro."
+    },
+    {
+     "letra": "E",
+     "texto": "A agência vende pacotes de viagem para o litoral."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "\"Viagem\" (g) é substantivo. Como forma verbal, escreve-se \"viajem\", \"viajemos\". As frases erradas trocam as duas formas.",
+   "aula": {
+    "titulo": "Uso de g e j",
+    "texto": "Usa-se **j** em palavras que vêm de outras com **j** (laranja → laranjeira; loja → lojista), em palavras de origem indígena ou africana (jiboia, canjica) e em verbos terminados em **-jar** no subjuntivo (viaje, viajem). **Viagem** (com g) é **substantivo**; **viajem** (com j) é forma do **verbo viajar**.",
+    "exemplos": [
+     "A **viagem** foi longa (substantivo).",
+     "Espero que eles **viajem** (verbo).",
+     "Laranja → **laranj**eira.",
+     "**Ojeriza**, **gorjeta**."
+    ],
+    "macete": "Se dá para trocar por \"fazer a viagem\", é **viagem**; se é ação do verbo, é **viajem**.",
+    "atencao": "**Ojeriza** e **gorjeta** levam **j**, embora soem como \"g\"."
+   },
+   "dica": "É substantivo ou verbo?",
+   "dicaBolso": "Substantivo: **viagem**. Verbo: **viajem**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Assinale a alternativa em que todos os verbos estão grafados de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "analizar, paralisar, pesquisar"
+    },
+    {
+     "letra": "B",
+     "texto": "analisar, paralizar, pesquisar"
+    },
+    {
+     "letra": "C",
+     "texto": "analisar, paralisar, pesquisar"
+    },
+    {
+     "letra": "D",
+     "texto": "analisar, paralisar, pesquizar"
+    },
+    {
+     "letra": "E",
+     "texto": "analizar, paralizar, pesquizar"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Os três verbos derivam de análise, paralisia e pesquisa, que têm s. Logo, mantêm o s.",
+   "aula": {
+    "titulo": "Uso de s e z",
+    "texto": "Verbos formados de substantivos com **s** mantêm o **s** (análise → analisar; pesquisa → pesquisar; paralisia → paralisar). Quando a palavra primitiva não tem **s**, usa-se **-izar** (real → realizar; útil → utilizar). Já os substantivos abstratos em **-ez** derivados de adjetivos levam **z** (rápido → rapidez).",
+    "exemplos": [
+     "Análi**s**e → anali**s**ar.",
+     "Paralisia → parali**s**ar.",
+     "Pesqui**s**a → pesqui**s**ar.",
+     "Organi**z**ar, reali**z**ar."
+    ],
+    "macete": "Olhe a palavra de origem: tem **s**? Então o verbo tem **s**.",
+    "atencao": "**Analisar**, **paralisar** e **pesquisar** nunca levam z."
+   },
+   "dica": "Olhe os substantivos: análise, paralisia, pesquisa.",
+   "dicaBolso": "Primitiva com **s**: verbo com **s**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Assinale a alternativa em que \"a fim\", \"afim\" ou \"afins\" está empregado de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Saímos cedo afim de evitar o trânsito."
+    },
+    {
+     "letra": "B",
+     "texto": "Reuni os documentos a fim de abrir a conta."
+    },
+    {
+     "letra": "C",
+     "texto": "Os dois têm interesses a fins."
+    },
+    {
+     "letra": "D",
+     "texto": "Estudamos de noite à fim de render mais."
+    },
+    {
+     "letra": "E",
+     "texto": "Foi à reunião afim de participar."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "\"A fim de\" indica finalidade (= para). \"Afim/afins\" é adjetivo de semelhança: \"interesses afins\".",
+   "aula": {
+    "titulo": "A fim de, afim e afins",
+    "texto": "**A fim de** indica **finalidade** (= para): \"Estudou a fim de passar\". **Afim** (junto) é adjetivo que significa \"semelhante, parecido\": \"gostos afins\", \"ideias afins\". Para o plural, usa-se **afins**.",
+    "exemplos": [
+     "Reuni os papéis **a fim de** abrir a conta.",
+     "Eles têm gostos **afins**.",
+     "Áreas **afins** da saúde."
+    ],
+    "macete": "Troque por **para**: se der certo, é **a fim de**.",
+    "atencao": "Nunca escreva \"afim de\" para finalidade nem \"a fins\" para semelhança."
+   },
+   "dica": "Troque por \"para\": funcionou?",
+   "dicaBolso": "Finalidade: **a fim de**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Assinale a alternativa em que \"traz\", \"trás\" ou \"atrás\" está empregado de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ela trás o caderno para a aula."
+    },
+    {
+     "letra": "B",
+     "texto": "O aluno sentou-se traz da fila."
+    },
+    {
+     "letra": "C",
+     "texto": "Ele volta para traz da casa."
+    },
+    {
+     "letra": "D",
+     "texto": "Ele traz o lanche e se senta atrás de mim."
+    },
+    {
+     "letra": "E",
+     "texto": "O carro vinha atraz de nós."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O verbo \"trazer\" na 3ª pessoa é \"traz\"; o advérbio de lugar é \"atrás\". As outras erram z/s.",
+   "aula": {
+    "titulo": "Traz, trás e atrás",
+    "texto": "**Traz** (com z) é o verbo **trazer** (ele traz). **Trás** (com s) é \"detrás, depois\" e aparece em \"para trás\", \"de trás\". **Atrás** é advérbio de lugar (\"sentou-se atrás\").",
+    "exemplos": [
+     "Ele **traz** o lanche.",
+     "Olhe para **trás**.",
+     "Ela se sentou **atrás** de mim."
+    ],
+    "macete": "Se dá para trocar por **leva** (o oposto de trazer), é **traz**.",
+    "atencao": "\"Traz\" tem **z**; \"trás\" e \"atrás\" têm **s**."
+   },
+   "dica": "Verbo trazer tem z; advérbio de lugar tem s.",
+   "dicaBolso": "**Traz** = verbo; **atrás** = lugar.",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com o Acordo Ortográfico de 1990, assinale a alternativa em que todas as palavras estão corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "frequente, cinquenta, tranquilo"
+    },
+    {
+     "letra": "B",
+     "texto": "freqüente, cinqüenta, tranqüilo"
+    },
+    {
+     "letra": "C",
+     "texto": "frequente, cinqüenta, tranquilo"
+    },
+    {
+     "letra": "D",
+     "texto": "frequente, cinquenta, tranqüilo"
+    },
+    {
+     "letra": "E",
+     "texto": "freqüente, cinquenta, tranquilo"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O trema foi eliminado: frequente, cinquenta, tranquilo.",
+   "aula": {
+    "titulo": "Acordo Ortográfico: trema e acentos",
+    "texto": "Desde o Acordo Ortográfico de 1990, **não existe mais trema** em palavras do português (frequente, cinquenta, tranquilo, linguiça). Também **perderam o acento** os ditongos abertos **éi** e **ói** em palavras paroxítonas (ideia, assembleia, heroico, paranoico).",
+    "exemplos": [
+     "**frequente**, **cinquenta**, **tranquilo**.",
+     "**ideia**, **assembleia**.",
+     "**heroico**, **jiboia**."
+    ],
+    "macete": "Trema só sobrevive em **nomes próprios** estrangeiros (Müller).",
+    "atencao": "Oxítonas continuam com acento: **herói**, **papéis**, **chapéu**."
+   },
+   "dica": "Procure as palavras sem tremas.",
+   "dicaBolso": "Sem trema em português.",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "De acordo com o Acordo Ortográfico de 1990, assinale a alternativa em que todas as palavras estão grafadas corretamente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ideia, heroico, assembleia"
+    },
+    {
+     "letra": "B",
+     "texto": "idéia, heroico, assembleia"
+    },
+    {
+     "letra": "C",
+     "texto": "ideia, heróico, assembleia"
+    },
+    {
+     "letra": "D",
+     "texto": "ideia, heroico, assembléia"
+    },
+    {
+     "letra": "E",
+     "texto": "idéia, heróico, assembléia"
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "Paroxítonas com ditongo aberto éi/ói perderam o acento: ideia, heroico, assembleia.",
+   "aula": {
+    "titulo": "Acordo Ortográfico: trema e acentos",
+    "texto": "Desde o Acordo Ortográfico de 1990, **não existe mais trema** em palavras do português (frequente, cinquenta, tranquilo, linguiça). Também **perderam o acento** os ditongos abertos **éi** e **ói** em palavras paroxítonas (ideia, assembleia, heroico, paranoico).",
+    "exemplos": [
+     "**frequente**, **cinquenta**, **tranquilo**.",
+     "**ideia**, **assembleia**.",
+     "**heroico**, **jiboia**."
+    ],
+    "macete": "Trema só sobrevive em **nomes próprios** estrangeiros (Müller).",
+    "atencao": "Oxítonas continuam com acento: **herói**, **papéis**, **chapéu**."
+   },
+   "dica": "Paroxítonas com éi/ói: ainda levam acento?",
+   "dicaBolso": "Paroxítona com **ei/oi**: **sem acento**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Assinale a alternativa em que todos os compostos estão grafados de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "guarda chuva, arco-íris, fim de semana"
+    },
+    {
+     "letra": "B",
+     "texto": "guarda-chuva, arco íris, fim de semana"
+    },
+    {
+     "letra": "C",
+     "texto": "guarda-chuva, arco-íris, fim-de-semana"
+    },
+    {
+     "letra": "D",
+     "texto": "guarda-chuva, arco-íris, fim de semana"
+    },
+    {
+     "letra": "E",
+     "texto": "guardachuva, arco-íris, fim de semana"
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "\"Guarda-chuva\" e \"arco-íris\" levam hífen; \"fim de semana\" não leva, por ser locução com preposição.",
+   "aula": {
+    "titulo": "Hífen em palavras compostas",
+    "texto": "Usa-se hífen em muitos compostos cujos elementos perdem o sentido isolado (**guarda-chuva**, **arco-íris**, **couve-flor**). Expressões formadas com preposição costumam ficar **sem** hífen: **fim de semana**, **café da manhã**, **mão de obra**, **sala de aula** (exceto casos fixos como \"cor-de-rosa\" e \"mais-que-perfeito\").",
+    "exemplos": [
+     "**guarda-chuva** (hífen).",
+     "**fim de semana** (sem hífen).",
+     "**arco-íris**."
+    ],
+    "macete": "Composto com **verbo + substantivo** quase sempre tem hífen (guarda-chuva, quebra-cabeça).",
+    "atencao": "Na dúvida, consulte o VOLP: não dá para adivinhar caso a caso."
+   },
+   "dica": "Locução com \"de\" costuma ter hífen?",
+   "dicaBolso": "Com preposição, normalmente **sem hífen**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Assinale a alternativa em que todas as palavras estão grafadas de acordo com o Acordo Ortográfico de 1990.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "exdiretor, vice-prefeito, pós-graduação"
+    },
+    {
+     "letra": "B",
+     "texto": "ex-diretor, vice prefeito, pós-graduação"
+    },
+    {
+     "letra": "C",
+     "texto": "ex-diretor, vice-prefeito, pós-graduação"
+    },
+    {
+     "letra": "D",
+     "texto": "ex-diretor, vice-prefeito, posgraduação"
+    },
+    {
+     "letra": "E",
+     "texto": "ex diretor, vice-prefeito, pós-graduação"
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Os prefixos ex-, vice- e pós- levam hífen: ex-diretor, vice-prefeito, pós-graduação.",
+   "aula": {
+    "titulo": "Hífen com prefixos (Acordo de 1990)",
+    "texto": "Usa-se hífen quando o prefixo termina na **mesma vogal** que inicia a palavra (micro-ondas, anti-inflamatório) ou quando a palavra começa com **h** (anti-higiênico, super-homem). Prefixos **ex-, vice-, pós-, pré-, pró-** levam hífen. Com vogais diferentes, escreve-se junto (autoescola, extraoficial, semiaberto). Com **r** ou **s** na palavra seguinte, dobra-se a letra (antissocial, antirrábico).",
+    "exemplos": [
+     "**anti-inflamatório** (i + i).",
+     "**autoescola** (o + e, sem hífen).",
+     "**antissocial** (dobra o s).",
+     "**ex-diretor**, **vice-prefeito**."
+    ],
+    "macete": "Mesma vogal ou **h**: **hífen**. Vogais diferentes: **junto**.",
+    "atencao": "Com **r** e **s**, o prefixo termina em vogal: **dobra** a letra, sem hífen."
+   },
+   "dica": "Pense nos prefixos que sempre têm hífen.",
+   "dicaBolso": "**Ex-, vice-, pós-, pré-**: hífen.",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Quanto ao emprego de g e j, assinale a alternativa em que todas as palavras estão corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "laranjeira, ogeriza, gorjeta"
+    },
+    {
+     "letra": "B",
+     "texto": "laranjeira, ojeriza, gorgeta"
+    },
+    {
+     "letra": "C",
+     "texto": "larangeira, ojeriza, gorjeta"
+    },
+    {
+     "letra": "D",
+     "texto": "larangeira, ogeriza, gorgeta"
+    },
+    {
+     "letra": "E",
+     "texto": "laranjeira, ojeriza, gorjeta"
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "\"Laranjeira\" vem de laranja; \"ojeriza\" e \"gorjeta\" também são escritas com j.",
+   "aula": {
+    "titulo": "Uso de g e j",
+    "texto": "Usa-se **j** em palavras que vêm de outras com **j** (laranja → laranjeira; loja → lojista), em palavras de origem indígena ou africana (jiboia, canjica) e em verbos terminados em **-jar** no subjuntivo (viaje, viajem). **Viagem** (com g) é **substantivo**; **viajem** (com j) é forma do **verbo viajar**.",
+    "exemplos": [
+     "A **viagem** foi longa (substantivo).",
+     "Espero que eles **viajem** (verbo).",
+     "Laranja → **laranj**eira.",
+     "**Ojeriza**, **gorjeta**."
+    ],
+    "macete": "Se dá para trocar por \"fazer a viagem\", é **viagem**; se é ação do verbo, é **viajem**.",
+    "atencao": "**Ojeriza** e **gorjeta** levam **j**, mesmo antes de **e** e **i**."
+   },
+   "dica": "Procure a que mantém o j de laranja.",
+   "dicaBolso": "Laran**j**a → laran**j**eira.",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Assinale a alternativa em que \"traz\" ou \"trás\" está empregado de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A empresa trás novidades e deixa o passado para trás."
+    },
+    {
+     "letra": "B",
+     "texto": "A empresa traz novidades e deixa o passado para trás."
+    },
+    {
+     "letra": "C",
+     "texto": "A empresa traz novidades e deixa o passado para traz."
+    },
+    {
+     "letra": "D",
+     "texto": "O que trás você aqui hoje?"
+    },
+    {
+     "letra": "E",
+     "texto": "Ele trás o jornal e olha para traz."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Como verbo (trazer), escreve-se \"traz\"; na locução \"para trás\", usa-se s. Só a primeira alternativa acerta as duas formas.",
+   "aula": {
+    "titulo": "Traz, trás e atrás",
+    "texto": "**Traz** (com z) é o verbo **trazer** (ele traz). **Trás** (com s) é \"detrás, depois\" e aparece em \"para trás\", \"de trás\". **Atrás** é advérbio de lugar (\"sentou-se atrás\").",
+    "exemplos": [
+     "Ele **traz** o lanche.",
+     "Olhe para **trás**.",
+     "Ela se sentou **atrás** de mim."
+    ],
+    "macete": "Se dá para trocar por **leva/ trouxe**, é **traz**.",
+    "atencao": "\"Traz\" tem **z**; \"trás\" e \"atrás\" têm **s**."
+   },
+   "dica": "Em cada caso, veja se é verbo ou locução de lugar.",
+   "dicaBolso": "Verbo: **traz**. Lugar: **trás**.",
+   "fonte": "Autoral (Fuse Aprova). Base: Acordo Ortográfico da Língua Portuguesa de 1990 (Decreto nº 6.583/2008); Vocabulário Ortográfico da Língua Portuguesa (VOLP), Academia Brasileira de Letras, 5. ed., 2009; BECHARA, Evanildo. Moderna gramática portuguesa. 38. ed. Rio de Janeiro: Nova Fronteira, 2015.",
+   "dificuldade": 1
+  }
+ ]
+}

@@ -1,0 +1,331 @@
+{
+ "assunto": "saude-etica-veterinaria",
+ "nome": "Código de Ética do Médico Veterinário",
+ "cargos": [
+  "112"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "De acordo com o Código de Ética do Médico Veterinário, é vedado ao médico veterinário:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "prescrever o tratamento que considere mais indicado, utilizando os recursos humanos e materiais necessários."
+    },
+    {
+     "letra": "B",
+     "texto": "receitar sem prévio exame clínico do paciente."
+    },
+    {
+     "letra": "C",
+     "texto": "apontar falhas em regulamentos e normas das instituições em que trabalhe, comunicando aos órgãos competentes e ao CRMV."
+    },
+    {
+     "letra": "D",
+     "texto": "receber desagravo público, quando solicitado ao CRMV, se ofendido no exercício da profissão."
+    },
+    {
+     "letra": "E",
+     "texto": "exercer a profissão sem ser discriminado por religião, raça, sexo ou condição social."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 8º, XV, veda receitar sem prévio exame clínico do paciente. As demais alternativas descrevem direitos do médico veterinário no art. 7º.",
+   "aula": {
+    "titulo": "Comportamento vedado: receitas e documentos",
+    "texto": "O art. 8º lista condutas **vedadas**, como **prescrever medicamento sem registro** (I), **receitar ou atestar de forma ilegível** ou **assinar documento em branco** (III), **deixar de elaborar prontuário** (IX), **receitar sem prévio exame clínico** (XV) e **alterar prescrição de outro MV**, salvo conveniência indispensável ao paciente, comunicando de imediato (XVI).",
+    "exemplos": [
+     "Receitar por telefone um antibiótico sem avaliar o animal: vedado."
+    ],
+    "macete": "Receita exige exame clínico prévio.",
+    "atencao": "O art. 7º traz direitos; o art. 8º, vedações."
+   },
+   "dica": "Quatro alternativas descrevem direitos do profissional.",
+   "dicaBolso": "Receitar sem examinar o paciente é vedado.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFMV nº 1.138/2016 (Código de Ética do Médico Veterinário), art. 8º, XV (e art. 7º).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo o Código de Ética do Médico Veterinário, constitui conduta vedada ao médico veterinário:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "informar a abrangência, os limites e os riscos de suas prescrições e ações profissionais."
+    },
+    {
+     "letra": "B",
+     "texto": "comunicar ao CRMV, com discrição e de forma fundamentada, fato que possa caracterizar infração ao Código."
+    },
+    {
+     "letra": "C",
+     "texto": "fornecer às autoridades informações de interesse da saúde pública nos casos de enfermidades de notificação obrigatória."
+    },
+    {
+     "letra": "D",
+     "texto": "receber ou pagar remuneração, comissão ou corretagem visando angariar clientes."
+    },
+    {
+     "letra": "E",
+     "texto": "realizar a eutanásia nos casos devidamente justificados, observados princípios de saúde pública e normas do CFMV."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 8º, XIII, veda receber ou pagar remuneração, comissão ou corretagem visando angariar clientes. As outras alternativas são deveres do art. 6º (incisos X, XV, VII e XIII).",
+   "aula": {
+    "titulo": "Angariar clientes e concorrência",
+    "texto": "O MV não pode **receber ou pagar comissão** para **angariar clientes** (art. 8º, XIII), nem **desviar para clínica particular** cliente atendido em função assistencial ou gratuita (XXIV). O art. 10, V, veda **atrair cliente de colega** ou praticar **concorrência desleal**, e o art. 6º, II, manda **evitar mercantilismo**.",
+    "exemplos": [
+     "Pagar percentual a quem indica clientes: vedado."
+    ],
+    "macete": "Comissão para captar clientes: vedada.",
+    "atencao": "O art. 6º lista deveres, o art. 8º, vedações."
+   },
+   "dica": "A vedação trata de dinheiro pago ou recebido para trazer clientes.",
+   "dicaBolso": "Comissão para angariar clientes é vedada.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFMV nº 1.138/2016 (Código de Ética do Médico Veterinário), art. 8º, XIII.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética do Médico Veterinário, é vedado ao médico veterinário prescrever ou administrar aos animais drogas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "que tenham o objetivo de aumentar ou de diminuir a capacidade física dos animais."
+    },
+    {
+     "letra": "B",
+     "texto": "registradas no órgão competente e indicadas para a espécie tratada."
+    },
+    {
+     "letra": "C",
+     "texto": "usadas em tratamento de dor, com indicação clínica."
+    },
+    {
+     "letra": "D",
+     "texto": "aprovadas em protocolo de pesquisa por Comitê de Ética."
+    },
+    {
+     "letra": "E",
+     "texto": "em doses terapêuticas, após exame clínico do paciente."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 8º, XXIII, veda prescrever ou administrar aos animais drogas proibidas por lei, drogas que possam causar danos à saúde animal ou humana e drogas que tenham o objetivo de aumentar ou diminuir a capacidade física dos animais.",
+   "aula": {
+    "titulo": "Drogas vedadas aos animais",
+    "texto": "É vedado prescrever ou administrar (art. 8º, XXIII): **drogas proibidas por lei**; **drogas que possam causar danos à saúde animal ou humana**; e **drogas para aumentar ou diminuir a capacidade física** dos animais (doping). O art. 8º, XXII, proíbe testar **novos tratamentos** sem projeto aprovado por **Comitê de Ética**.",
+    "exemplos": [
+     "Usar substância para melhorar desempenho de cavalo de competição: vedado."
+    ],
+    "macete": "Três tipos de droga vedada: proibida, danosa e de doping.",
+    "atencao": "Uso clínico indicado e pesquisa aprovada não são vedados."
+   },
+   "dica": "O critério é a finalidade, e não a existência do medicamento.",
+   "dicaBolso": "Drogas para alterar capacidade física dos animais: vedadas.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFMV nº 1.138/2016 (Código de Ética do Médico Veterinário), art. 8º, XXIII.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Conforme o Código de Ética do Médico Veterinário, é direito do médico veterinário escolher livremente seus clientes ou pacientes, com exceção:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dos animais de espécies silvestres."
+    },
+    {
+     "letra": "B",
+     "texto": "dos clientes com pendências financeiras anteriores."
+    },
+    {
+     "letra": "C",
+     "texto": "dos casos de emergência ou de perigo imediato para a vida do animal ou do homem."
+    },
+    {
+     "letra": "D",
+     "texto": "dos animais de grande porte."
+    },
+    {
+     "letra": "E",
+     "texto": "dos atendimentos solicitados fora do horário comercial."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 7º, V, garante ao MV escolher livremente clientes ou pacientes, exceto quando não houver outro MV na localidade, quando outro colega requisitar espontaneamente sua colaboração e nos casos de emergência ou perigo imediato para a vida do animal ou do homem.",
+   "aula": {
+    "titulo": "Liberdade de escolha de clientes",
+    "texto": "O MV pode **escolher livremente clientes ou pacientes**, **exceto**: **(a)** quando **não houver outro MV na localidade**; **(b)** quando **outro colega requisitar espontaneamente** sua colaboração; **(c)** em **emergência ou perigo imediato** para a vida do animal ou do homem (art. 7º, V). O parágrafo único autoriza **retirar a assistência** se o cliente não corresponder, respeitadas essas exceções.",
+    "exemplos": [
+     "Único MV da cidade diante de animal em risco de vida: deve atender."
+    ],
+    "macete": "Três exceções: único MV, pedido de colega, emergência ou perigo imediato.",
+    "atencao": "Espécie, porte, inadimplência e horário não constam entre as exceções."
+   },
+   "dica": "As exceções envolvem necessidade e ausência de alternativa.",
+   "dicaBolso": "Escolhe clientes, menos quando houver emergência.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFMV nº 1.138/2016 (Código de Ética do Médico Veterinário), art. 7º, V.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética do Médico Veterinário, o médico veterinário não poderá fazer referências a casos clínicos identificáveis, nem exibir pacientes ou suas fotografias em anúncios profissionais ou na divulgação de assuntos profissionais em meios de comunicação, sem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "comunicação prévia ao Conselho Regional."
+    },
+    {
+     "letra": "B",
+     "texto": "autorização do órgão sanitário municipal."
+    },
+    {
+     "letra": "C",
+     "texto": "aprovação da direção do estabelecimento."
+    },
+    {
+     "letra": "D",
+     "texto": "parecer de comissão de ética."
+    },
+    {
+     "letra": "E",
+     "texto": "autorização expressa do cliente."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 11, I, veda ao MV fazer referências a casos clínicos identificáveis ou exibir pacientes ou suas fotografias em anúncios e na divulgação profissional, sem autorização expressa do cliente.",
+   "aula": {
+    "titulo": "Sigilo profissional do MV",
+    "texto": "Para preservar o **sigilo**, o MV não pode (art. 11): **referir casos identificáveis ou exibir pacientes e fotografias** sem **autorização expressa do cliente**; **prestar informação técnica a empresas ou seguradoras** sem autorização do responsável legal; **permitir o uso do cadastro de clientes**; **facilitar acesso a prontuários**; **revelar fatos que prejudiquem pessoas**, ressalvados atos de crueldade, bem comum e saúde pública.",
+    "exemplos": [
+     "Postar foto de animal com dados do tutor sem autorização expressa: vedado."
+    ],
+    "macete": "Imagem e caso identificável: autorização expressa do cliente.",
+    "atencao": "A autorização que importa é a do cliente, e não a do conselho ou da direção."
+   },
+   "dica": "Pense em quem é a parte diretamente interessada na exposição dos dados do atendimento.",
+   "dicaBolso": "Caso identificável na divulgação: autorização expressa do cliente.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFMV nº 1.138/2016 (Código de Ética do Médico Veterinário), art. 11, I.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código de Ética do Médico Veterinário, é vedado ao médico veterinário veicular em meios de comunicação de massa e em redes sociais:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os preços e as formas de pagamento de seus serviços."
+    },
+    {
+     "letra": "B",
+     "texto": "o horário de funcionamento do estabelecimento."
+    },
+    {
+     "letra": "C",
+     "texto": "orientações sobre vacinação baseadas em evidência científica."
+    },
+    {
+     "letra": "D",
+     "texto": "o endereço e o telefone do estabelecimento."
+    },
+    {
+     "letra": "E",
+     "texto": "a especialidade registrada no Sistema CFMV/CRMVs."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 14 veda veicular em meios de comunicação de massa e em redes sociais os preços e as formas de pagamento dos serviços. O art. 15 veda divulgar serviços como gratuitos ou com valores promocionais.",
+   "aula": {
+    "titulo": "Publicidade do MV",
+    "texto": "O MV **não pode veicular preços e formas de pagamento** em meios de massa e redes sociais (art. 14), nem divulgar **serviços gratuitos ou com valores promocionais** (art. 15). O art. 13 impede **oferecer serviços como prêmio**, e o art. 8º, VIII, veda **divulgação sensacionalista, promocional ou inverídica**, e XIV, **anunciar-se especialista** sem título registrado.",
+    "exemplos": [
+     "Postar tabela de preços com promoção: vedado."
+    ],
+    "macete": "Preço, forma de pagamento, gratuidade e promoção: fora da divulgação.",
+    "atencao": "Informar horário, endereço e orientações científicas não é vedado."
+   },
+   "dica": "O foco é o aspecto comercial da divulgação.",
+   "dicaBolso": "Sem preços, formas de pagamento ou promoções na divulgação.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFMV nº 1.138/2016 (Código de Ética do Médico Veterinário), arts. 14 e 15.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Na relação com o consumidor de seus serviços, é vedado ao médico veterinário, segundo o Código de Ética do Médico Veterinário:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cumprir os contratos firmados com o cliente."
+    },
+    {
+     "letra": "B",
+     "texto": "reter o paciente como garantia de pagamento."
+    },
+    {
+     "letra": "C",
+     "texto": "conhecer as normas que regulamentam a sua atividade."
+    },
+    {
+     "letra": "D",
+     "texto": "prestar seus serviços sem condicioná-los ao fornecimento de produtos, salvo se estritamente necessário para que a ação se complete."
+    },
+    {
+     "letra": "E",
+     "texto": "agir sem se beneficiar da fraqueza, ignorância, saúde, idade ou condição social do consumidor."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O parágrafo único do art. 17 veda ao MV reter o paciente como garantia de pagamento. Os incisos do caput descrevem deveres: conhecer as normas, cumprir contratos, não condicionar serviços ao fornecimento de produtos (salvo necessidade) e não se beneficiar da fraqueza do consumidor.",
+   "aula": {
+    "titulo": "Relação com o consumidor",
+    "texto": "O art. 17 impõe ao MV **conhecer as normas** de sua atividade, **cumprir contratos**, **não condicionar serviços ao fornecimento de produtos** (salvo estrita necessidade) e **não se aproveitar da fraqueza, ignorância, saúde, idade ou condição social** do consumidor. O parágrafo único **veda reter o paciente** como garantia de pagamento.",
+    "exemplos": [
+     "Manter o animal internado até o pagamento: vedado."
+    ],
+    "macete": "Animal não é garantia de dívida.",
+    "atencao": "As demais alternativas descrevem deveres do caput."
+   },
+   "dica": "Procure a conduta que o artigo apresenta como proibição, e não como dever.",
+   "dicaBolso": "Não se retém o paciente para garantir pagamento.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFMV nº 1.138/2016 (Código de Ética do Médico Veterinário), art. 17 e parágrafo único.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Conforme o Código de Ética do Médico Veterinário, o médico veterinário será responsabilizado por praticar qualquer ato profissional sem o consentimento formal do cliente, salvo em caso de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "procedimento de rotina da clínica."
+    },
+    {
+     "letra": "B",
+     "texto": "animal de propriedade pública."
+    },
+    {
+     "letra": "C",
+     "texto": "pedido verbal de terceiro presente."
+    },
+    {
+     "letra": "D",
+     "texto": "iminente risco de morte ou de incapacidade permanente do paciente."
+    },
+    {
+     "letra": "E",
+     "texto": "baixa complexidade do ato."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 9º, VII, responsabiliza o MV por praticar ato profissional sem consentimento formal do cliente, salvo em caso de iminente risco de morte ou de incapacidade permanente do paciente. O art. 9º também trata de imperícia, imprudência e negligência (inciso I).",
+   "aula": {
+    "titulo": "Consentimento formal do cliente",
+    "texto": "O MV responde se pratica **ato profissional sem consentimento formal do cliente**, **salvo** em caso de **iminente risco de morte** ou de **incapacidade permanente** do paciente (art. 9º, VII). Responde ainda por **imperícia, imprudência e negligência**, por **delegar atos privativos**, **atribuir seus erros a terceiros** e **deixar de cumprir normas dos órgãos públicos e dos Conselhos**.",
+    "exemplos": [
+     "Paciente chega em parada respiratória sem tutor: o MV age e depois informa."
+    ],
+    "macete": "Consentimento formal, salvo morte iminente ou incapacidade permanente.",
+    "atencao": "Rotina, baixa complexidade e pedido verbal de terceiro não dispensam o consentimento."
+   },
+   "dica": "A exceção envolve risco extremo e grave.",
+   "dicaBolso": "Sem consentimento formal, só risco de morte ou incapacidade permanente.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFMV nº 1.138/2016 (Código de Ética do Médico Veterinário), art. 9º, VII.",
+   "dificuldade": 2
+  }
+ ]
+}

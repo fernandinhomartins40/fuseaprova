@@ -1,0 +1,331 @@
+{
+ "assunto": "saude-etica-fonoaudiologia",
+ "nome": "Código de Ética da Fonoaudiologia",
+ "cargos": [
+  "110"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "De acordo com o Código de Ética da Fonoaudiologia, constitui infração ética geral do fonoaudiólogo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "assumir responsabilidade pelos atos praticados."
+    },
+    {
+     "letra": "B",
+     "texto": "resguardar a privacidade do cliente."
+    },
+    {
+     "letra": "C",
+     "texto": "portar o documento de identificação profissional emitido pelo Conselho Regional sempre que em exercício."
+    },
+    {
+     "letra": "D",
+     "texto": "notificar doenças e agravos conforme a legislação vigente."
+    },
+    {
+     "letra": "E",
+     "texto": "assinar qualquer procedimento fonoaudiológico realizado por terceiros."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 7º, VI, considera infração ética geral assinar qualquer procedimento fonoaudiológico realizado por terceiros. O inciso VII também veda solicitar ou permitir que outros profissionais assinem seus procedimentos. As demais alternativas são deveres do art. 6º.",
+   "aula": {
+    "titulo": "Deveres e infrações gerais do fonoaudiólogo",
+    "texto": "O art. 6º lista **deveres gerais**, como **assumir responsabilidades pelos atos**, **resguardar a privacidade do cliente**, **portar o documento de identificação**, **notificar doenças e agravos** e **atualizar cadastro**. O art. 7º lista **infrações gerais**: **usar títulos que não possua**, **permitir que não habilitados pratiquem fonoaudiologia**, **adulterar resultados**, **agenciar clientes**, **assinar procedimento de terceiro** e **solicitar que outros assinem os seus**.",
+    "exemplos": [
+     "Assinar relatório de atendimento feito por estagiário sem sua participação: infração."
+    ],
+    "macete": "Assina quem executou: nem de terceiros, nem por terceiros.",
+    "atencao": "Atenção: art. 6º traz deveres; art. 7º, infrações."
+   },
+   "dica": "Quatro alternativas são deveres do art. 6; procure a que consta da lista de infrações do art. 7.",
+   "dicaBolso": "Fonoaudiólogo só assina o que realizou.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFFa nº 640/2021 (Código de Ética da Fonoaudiologia, 5ª edição), art. 7º, VI e VII (e art. 6º).",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Segundo o Código de Ética da Fonoaudiologia, constitui infração ética relacionada à remuneração profissional:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "arbitrar seus honorários com liberdade, sendo vedado o aviltamento profissional."
+    },
+    {
+     "letra": "B",
+     "texto": "apresentar seus honorários separadamente quando participarem do atendimento outros profissionais."
+    },
+    {
+     "letra": "C",
+     "texto": "receber ou oferecer gratificação por encaminhamento de cliente."
+    },
+    {
+     "letra": "D",
+     "texto": "receber salários ou honorários compatíveis com a formação, a jornada e a complexidade das ações."
+    },
+    {
+     "letra": "E",
+     "texto": "informar previamente ao cliente o custo dos procedimentos."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 28, III, considera infração ética receber ou oferecer gratificação por encaminhamento de cliente. As demais alternativas descrevem direitos (art. 25) ou deveres (art. 27) relacionados à remuneração.",
+   "aula": {
+    "titulo": "Remuneração profissional",
+    "texto": "Direitos do fonoaudiólogo (art. 25): **arbitrar honorários com liberdade**, vedado o **aviltamento**; **apresentar honorários separadamente** quando houver outros profissionais; receber **remuneração compatível**. Dever (art. 27): **informar previamente o custo** dos procedimentos. Infrações (art. 28): **gratuidade fora das hipóteses legais**, **gratificação por encaminhamento**, **comissão por serviços não prestados**, entre outras.",
+    "exemplos": [
+     "Receber comissão por indicar paciente a clínica parceira: infração."
+    ],
+    "macete": "Gratificação por encaminhamento: infração.",
+    "atencao": "Informar custos e arbitrar honorários com liberdade são direitos e deveres."
+   },
+   "dica": "Procure o item que envolve vantagem financeira para encaminhar clientes.",
+   "dicaBolso": "Encaminhamento não rende gratificação.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFFa nº 640/2021 (Código de Ética da Fonoaudiologia, 5ª edição), art. 28, III (e arts. 25 e 27).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Conforme o Código de Ética da Fonoaudiologia, o dever do fonoaudiólogo de manter sigilo sobre informações, documentos e fatos de que tenha conhecimento em decorrência de sua atuação com o cliente permanece:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "somente enquanto o cliente estiver vivo."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas se o fato não for de conhecimento público."
+    },
+    {
+     "letra": "C",
+     "texto": "até o término do vínculo de atendimento com o cliente."
+    },
+    {
+     "letra": "D",
+     "texto": "mesmo quando o fato seja de conhecimento público e em caso de falecimento da pessoa envolvida."
+    },
+    {
+     "letra": "E",
+     "texto": "exceto quando solicitado por qualquer familiar do cliente."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 23, V, impõe manter sigilo mesmo quando o fato seja de conhecimento público e em caso de falecimento da pessoa envolvida. O art. 24 relaciona infrações ligadas ao sigilo, como negligenciar a orientação de colaboradores e expor imagem ou áudio do cliente sem autorização por escrito.",
+   "aula": {
+    "titulo": "Sigilo profissional na Fonoaudiologia",
+    "texto": "O fonoaudiólogo deve **guardar sigilo sobre informações de outros profissionais** envolvidos no caso, **conservar prontuários em arquivo apropriado**, **orientar colaboradores, alunos, estagiários e residentes** sobre o sigilo e **manter sigilo mesmo se o fato for público ou se o cliente falecer** (art. 23). O art. 24 aponta infrações como **expor imagem e áudio do cliente sem autorização por escrito**.",
+    "exemplos": [
+     "Cliente falecido: o sigilo continua valendo."
+    ],
+    "macete": "Sigilo não prescreve: nem com fato público nem com a morte do cliente.",
+    "atencao": "Familiares não podem, sozinhos, liberar o sigilo."
+   },
+   "dica": "O texto prevê situações que não encerram o dever de sigilo.",
+   "dicaBolso": "Sigilo fonoaudiológico sobrevive à notoriedade do fato e à morte.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFFa nº 640/2021 (Código de Ética da Fonoaudiologia, 5ª edição), art. 23, V.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética da Fonoaudiologia, excetua-se do dever de sigilo, entre outras hipóteses:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o consentimento, por escrito, do cliente ou de seu representante legal."
+    },
+    {
+     "letra": "B",
+     "texto": "o consentimento verbal do cliente, sem registro."
+    },
+    {
+     "letra": "C",
+     "texto": "a solicitação do empregador, sem autorização do cliente."
+    },
+    {
+     "letra": "D",
+     "texto": "o pedido de familiar, sem anuência do cliente."
+    },
+    {
+     "letra": "E",
+     "texto": "o interesse didático de instituição de ensino, sem autorização."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O parágrafo único do art. 23 excetua do dever de sigilo: situações em que o silêncio ponha em risco a integridade do profissional, do cliente ou da comunidade (com comunicação às autoridades competentes), o cumprimento de determinação judicial ou dever legal e o consentimento por escrito do cliente ou do representante legal.",
+   "aula": {
+    "titulo": "Exceções ao sigilo",
+    "texto": "O parágrafo único do art. 23 lista as **exceções ao sigilo**: **(I)** situação em que o **silêncio ponha em risco** a integridade do profissional, do cliente ou da comunidade, **desde que comunicado às autoridades competentes**; **(II)** **determinação judicial** ou **dever legal**; **(III)** **consentimento, por escrito**, do cliente ou do representante legal.",
+    "exemplos": [
+     "Cliente autoriza por escrito o envio de relatório à escola: exceção válida."
+    ],
+    "macete": "Três exceções: risco comunicado, ordem legal ou judicial, consentimento escrito.",
+    "atencao": "Consentimento verbal, pedido de familiar ou do empregador não bastam."
+   },
+   "dica": "A exceção que depende do cliente exige forma específica.",
+   "dicaBolso": "Para quebrar sigilo por vontade do cliente, só com consentimento escrito.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFFa nº 640/2021 (Código de Ética da Fonoaudiologia, 5ª edição), art. 23, parágrafo único.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código de Ética da Fonoaudiologia, constitui infração ética relacionada à propaganda e à publicidade anunciar preços, descontos e sorteios, exceto na divulgação de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "consultas e avaliações clínicas."
+    },
+    {
+     "letra": "B",
+     "texto": "cursos, palestras, seminários e afins."
+    },
+    {
+     "letra": "C",
+     "texto": "terapias para crianças."
+    },
+    {
+     "letra": "D",
+     "texto": "exames audiológicos."
+    },
+    {
+     "letra": "E",
+     "texto": "pacotes de atendimento em clínica própria."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O art. 37, I, considera infração ética anunciar preços, descontos e sorteios, exceto na divulgação de cursos, palestras, seminários e afins. O inciso II veda consultar, diagnosticar ou prescrever tratamento por meios de comunicação de massa.",
+   "aula": {
+    "titulo": "Propaganda e publicidade",
+    "texto": "O fonoaudiólogo **deve** informar **nome civil ou social, profissão e inscrição no CRFa** nos anúncios (art. 36). É **infração** (art. 37): **anunciar preços, descontos e sorteios**, salvo para **cursos, palestras, seminários e afins**; **consultar, diagnosticar ou prescrever por meio de comunicação de massa**; **anunciar títulos ou especialidades que não possua**; **anunciar procedimentos sem evidência científica**.",
+    "exemplos": [
+     "Promoção de avaliação clínica com desconto em rede social: infração."
+    ],
+    "macete": "Preço e desconto só na divulgação de cursos, palestras e seminários.",
+    "atencao": "Serviços clínicos não entram na exceção."
+   },
+   "dica": "A exceção diz respeito a eventos educativos.",
+   "dicaBolso": "Preço, desconto e sorteio: só para cursos, palestras e seminários.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFFa nº 640/2021 (Código de Ética da Fonoaudiologia, 5ª edição), art. 37, I e II.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "De acordo com o Código de Ética da Fonoaudiologia, constitui dever do fonoaudiólogo em relação às redes sociais:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "emitir comentários depreciativos sobre colegas quando houver divergência técnica."
+    },
+    {
+     "letra": "B",
+     "texto": "discutir casos clínicos em que o cliente seja facilmente identificável."
+    },
+    {
+     "letra": "C",
+     "texto": "consultar, diagnosticar ou prescrever tratamento por meio de publicações abertas."
+    },
+    {
+     "letra": "D",
+     "texto": "divulgar imagens do cliente quando houver finalidade educativa, sem autorização."
+    },
+    {
+     "letra": "E",
+     "texto": "ter consentimento e autorização formal do cliente, ou de seus representantes legais, para publicação de imagens, vídeos e áudios."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O art. 39, IV, impõe ao fonoaudiólogo ter consentimento e autorização formal do cliente ou de seus representantes para publicar imagens, vídeos e áudios. O art. 40 lista infrações, como conteúdo ofensivo e discussão de casos em que o cliente seja facilmente identificável.",
+   "aula": {
+    "titulo": "Redes sociais e fonoaudiologia",
+    "texto": "Nas redes sociais, o fonoaudiólogo **tem direito de divulgar serviços**, criar canais e dar entrevistas (art. 38). Deve (art. 39): **respeitar a ética**, **expressar opiniões com respeito e fundamento**, **tratar colegas com dignidade**, **ter autorização formal para imagens, vídeos e áudios**, **verificar a veracidade** do conteúdo e **citar as fontes**. É **infração** (art. 40) publicar **conteúdo ofensivo**, **expor casos identificáveis** e divulgar material sem autorização.",
+    "exemplos": [
+     "Publicar vídeo de terapia com o rosto da criança sem autorização formal: infração."
+    ],
+    "macete": "Imagem, vídeo e áudio do cliente: só com autorização formal.",
+    "atencao": "Finalidade educativa não dispensa a autorização do cliente ou do representante."
+   },
+   "dica": "O dever envolve forma de autorização.",
+   "dicaBolso": "Mídia do cliente só com autorização formal.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFFa nº 640/2021 (Código de Ética da Fonoaudiologia, 5ª edição), art. 39, IV (e art. 40).",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Conforme o Código de Ética da Fonoaudiologia, constitui dever do fonoaudiólogo permitir o acesso do cliente ou de seus representantes legais ao prontuário, relatório, exame, laudo ou parecer elaborados por ele, fornecendo a explicação necessária à sua compreensão:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mesmo quando o serviço for contratado por terceiros."
+    },
+    {
+     "letra": "B",
+     "texto": "somente quando o serviço for contratado diretamente pelo cliente."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas mediante pagamento de taxa específica."
+    },
+    {
+     "letra": "D",
+     "texto": "exclusivamente por determinação judicial."
+    },
+    {
+     "letra": "E",
+     "texto": "somente após autorização do empregador do fonoaudiólogo."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O art. 10, XI, impõe permitir ao cliente ou ao representante legal acesso ao prontuário, relatório, exame, laudo ou parecer elaborados pelo fonoaudiólogo, com a explicação necessária à compreensão, mesmo quando o serviço for contratado por terceiros.",
+   "aula": {
+    "titulo": "Acesso do cliente aos documentos",
+    "texto": "O fonoaudiólogo deve **registrar em prontuário** os atendimentos (art. 10, I), **esclarecer em linguagem clara** o diagnóstico, o prognóstico, os objetivos e os custos (V), **fornecer resultados de exames, pareceres e laudos** (IX) e **permitir acesso ao prontuário e aos documentos**, **com a explicação necessária**, **mesmo quando o serviço for contratado por terceiros** (XI).",
+    "exemplos": [
+     "Plano de saúde contratou o atendimento: o cliente ainda tem direito ao laudo e à explicação."
+    ],
+    "macete": "Acesso ao prontuário vale mesmo se o serviço foi contratado por terceiros.",
+    "atencao": "Taxa, ordem judicial ou autorização de empregador não são condições."
+   },
+   "dica": "O contratante do serviço não é obstáculo.",
+   "dicaBolso": "O cliente acessa os documentos mesmo quando o contratante é terceiro.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFFa nº 640/2021 (Código de Ética da Fonoaudiologia, 5ª edição), art. 10, XI.",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo o Código de Ética da Fonoaudiologia, constitui infração ética do fonoaudiólogo na relação com o cliente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "esclarecer, em linguagem clara e simples, sobre a avaliação, o diagnóstico, os prognósticos, os objetivos e o custo dos procedimentos."
+    },
+    {
+     "letra": "B",
+     "texto": "registrar em prontuário todos os atendimentos e procedimentos, inclusive faltas justificadas ou não."
+    },
+    {
+     "letra": "C",
+     "texto": "encaminhar o cliente a outros profissionais sempre que necessário."
+    },
+    {
+     "letra": "D",
+     "texto": "utilizar, em tratamento, procedimentos, materiais ou recursos que não tenham evidência científica ou eficácia comprovada."
+    },
+    {
+     "letra": "E",
+     "texto": "preservar a privacidade do atendimento, salvo supervisão, estágio ou observação com anuência."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O art. 11, VII, considera infração utilizar, em tratamento, procedimentos, materiais ou recursos sem evidência científica ou eficácia comprovada. As demais alternativas são deveres do art. 10.",
+   "aula": {
+    "titulo": "Infrações na relação com o cliente",
+    "texto": "O art. 11 lista as **infrações**: **interromper o atendimento sem motivo justificável**, **propor ou realizar atendimento desnecessário**, **executar procedimento para o qual não esteja capacitado**, **exagerar ou minimizar o quadro**, **exceder em número de consultas**, **tratar incapazes sem autorização do responsável** e **utilizar procedimentos sem evidência científica**.",
+    "exemplos": [
+     "Aplicar técnica sem estudos que comprovem eficácia: infração."
+    ],
+    "macete": "Sem evidência científica, sem uso.",
+    "atencao": "Os deveres do art. 10 aparecem como alternativas incorretas."
+   },
+   "dica": "Quatro alternativas descrevem deveres do art. 10; procure a que consta da lista de infrações do art. 11.",
+   "dicaBolso": "Fonoaudiologia exige procedimentos com evidência científica.",
+   "fonte": "Autoral (Fuse Aprova). Base: Resolução CFFa nº 640/2021 (Código de Ética da Fonoaudiologia, 5ª edição), art. 11, VII (e art. 10).",
+   "dificuldade": 2
+  }
+ ]
+}

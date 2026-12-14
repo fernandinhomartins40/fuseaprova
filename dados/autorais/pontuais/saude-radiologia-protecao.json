@@ -1,0 +1,626 @@
+{
+ "assunto": "saude-radiologia-protecao",
+ "nome": "Proteção radiológica e técnicas radiológicas",
+ "cargos": [
+  "309"
+ ],
+ "status": "rascunho",
+ "origem": "autoral",
+ "questoes": [
+  {
+   "enunciado": "O princípio da proteção radiológica segundo o qual nenhuma exposição deve ser autorizada se o benefício para o paciente não superar o possível dano é o da:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "otimização da dose, aplicada somente depois do exame."
+    },
+    {
+     "letra": "B",
+     "texto": "limitação de dose, que vale apenas para o paciente."
+    },
+    {
+     "letra": "C",
+     "texto": "justificação da prática, avaliada antes de cada exposição."
+    },
+    {
+     "letra": "D",
+     "texto": "blindagem estrutural, exigida só nas salas novas."
+    },
+    {
+     "letra": "E",
+     "texto": "rotina institucional do serviço, que dispensa a avaliação de cada caso individual."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "A justificação exige que cada exame tenha benefício maior que o risco da radiação. Se o benefício não existir, a exposição não deve ser feita. Otimização e limitação atuam depois, sobre como e quanto se irradia.",
+   "aula": {
+    "titulo": "Os três princípios da proteção radiológica",
+    "texto": "Os princípios são **justificação**, **otimização** e **limitação de dose**. A **justificação** vem primeiro: o exame só é feito se o **benefício** superar o **risco**. Depois, a **otimização** busca a menor dose possível para obter a imagem necessária.",
+    "exemplos": [
+     "Recusar repetir um exame sem indicação clínica.",
+     "Trocar um raio X por outro método sem radiação quando ele responde à dúvida clínica."
+    ],
+    "macete": "Justificar vem antes de irradiar.",
+    "atencao": "Justificação é decidida antes do exame; otimização, durante a execução."
+   },
+   "dica": "Pense em qual princípio responde à pergunta: vale a pena fazer o exame?",
+   "dicaBolso": "Justificação: benefício maior que o risco.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa 611/2022 e princípios da proteção radiológica (CNEN)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "A sigla ALARA, usada na proteção radiológica, orienta que as doses sejam mantidas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tão baixas quanto razoavelmente exequível, sem prejudicar o diagnóstico."
+    },
+    {
+     "letra": "B",
+     "texto": "no limite máximo permitido, para garantir imagem de boa qualidade."
+    },
+    {
+     "letra": "C",
+     "texto": "sempre iguais para todos os pacientes, qualquer que seja o exame solicitado ou a idade."
+    },
+    {
+     "letra": "D",
+     "texto": "abaixo do detectável, mesmo que a imagem fique sem valor diagnóstico."
+    },
+    {
+     "letra": "E",
+     "texto": "dentro do limite anual, desde que não passem do limite semanal."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "ALARA vem de \"as low as reasonably achievable\". É a otimização: reduzir a dose ao menor valor possível que ainda permita um diagnóstico adequado. Não se trata de zerar a dose nem de usar o limite como meta.",
+   "aula": {
+    "titulo": "ALARA e otimização",
+    "texto": "**ALARA** significa manter a dose **tão baixa quanto razoavelmente exequível**. É a aplicação prática do princípio da **otimização**. A imagem precisa continuar **útil para o diagnóstico**; dose baixa demais, que obriga a repetir o exame, não é boa proteção.",
+    "exemplos": [
+     "Ajustar a técnica ao tamanho do paciente.",
+     "Colimar o feixe só na região de interesse."
+    ],
+    "macete": "ALARA: baixa, mas útil.",
+    "atencao": "Limite de dose não é meta: é teto que não pode ser ultrapassado."
+   },
+   "dica": "Lembre que a dose deve ser baixa sem tornar a imagem inútil.",
+   "dicaBolso": "ALARA: dose tão baixa quanto razoavelmente exequível.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa 611/2022 e princípios da proteção radiológica (CNEN)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Dobrar a distância entre o tubo de raios X e uma pessoa, mantendo os demais fatores, faz a taxa de dose recebida por ela ficar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "duas vezes menor, pois a redução é proporcional à distância."
+    },
+    {
+     "letra": "B",
+     "texto": "quatro vezes menor, conforme a lei do inverso do quadrado da distância."
+    },
+    {
+     "letra": "C",
+     "texto": "a mesma, pois a radiação atravessa o ar sem perder intensidade."
+    },
+    {
+     "letra": "D",
+     "texto": "duas vezes maior, pois o feixe se espalha mais longe."
+    },
+    {
+     "letra": "E",
+     "texto": "oito vezes menor, pois a redução depende do cubo da distância percorrida pelo feixe."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "A intensidade da radiação diminui com o inverso do quadrado da distância. Dobrando a distância, a taxa cai a um quarto do valor inicial. Por isso afastar-se do tubo é uma das formas mais eficazes de proteção.",
+   "aula": {
+    "titulo": "Tempo, distância e blindagem",
+    "texto": "Para reduzir a dose do trabalhador atuam três fatores: **tempo** (menos exposição), **distância** e **blindagem**. A **distância** age pela **lei do inverso do quadrado**: ao dobrar a distância, a taxa de dose vira **1/4**.",
+    "exemplos": [
+     "Ficar a 2 m do paciente, e não a 1 m, durante um exame móvel.",
+     "Usar o biombo plumbado enquanto dispara."
+    ],
+    "macete": "Distância dobrou, dose caiu a 1/4.",
+    "atencao": "A relação é com o quadrado da distância, não com a distância simples."
+   },
+   "dica": "Lembre que a relação envolve o quadrado da distância.",
+   "dicaBolso": "Dobrou a distância, dose a 1/4.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa 611/2022 e princípios da proteção radiológica (CNEN)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Para o público em geral, o limite anual de dose efetiva estabelecido pela norma da CNEN é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "20 mSv por ano."
+    },
+    {
+     "letra": "B",
+     "texto": "50 mSv por ano."
+    },
+    {
+     "letra": "C",
+     "texto": "5 mSv por ano."
+    },
+    {
+     "letra": "D",
+     "texto": "10 mSv por ano."
+    },
+    {
+     "letra": "E",
+     "texto": "1 mSv por ano."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "A norma da CNEN fixa 1 mSv por ano de dose efetiva para indivíduos do público. Para o trabalhador ocupacionalmente exposto, o limite é 20 mSv por ano, podendo ser a média de 5 anos consecutivos, sem exceder 50 mSv em qualquer ano.",
+   "aula": {
+    "titulo": "Limites de dose",
+    "texto": "O limite para o **público** é **1 mSv/ano** de dose efetiva. Para o **indivíduo ocupacionalmente exposto (IOE)** é **20 mSv/ano**, que pode ser calculado como média em **cinco anos consecutivos**, sem passar de **50 mSv** em nenhum ano. Os limites **não se aplicam** à exposição médica do paciente, que é regida pela justificação e pela otimização.",
+    "exemplos": [
+     "Um acompanhante eventual não deve ultrapassar o limite do público.",
+     "O IOE tem limite maior que o do público."
+    ],
+    "macete": "Público 1, trabalhador 20.",
+    "atencao": "O paciente não tem limite de dose por exame: vale a justificação."
+   },
+   "dica": "Compare com o limite do trabalhador, que é bem maior.",
+   "dicaBolso": "Público: 1 mSv/ano. IOE: 20 mSv/ano.",
+   "fonte": "Autoral (Fuse Aprova). Base: Norma CNEN NN 3.01 (Resolução CNEN 323/2024, art. 52) e RDC Anvisa 611/2022",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Segundo a RDC Anvisa 611/2022, o uso do dosímetro individual pelo profissional ocupacionalmente exposto deve observar que ele seja:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "compartilhado entre colegas do mesmo turno, para reduzir os custos do serviço de radiologia."
+    },
+    {
+     "letra": "B",
+     "texto": "usado em qualquer serviço de saúde onde o profissional trabalhe, ainda que seja outro serviço."
+    },
+    {
+     "letra": "C",
+     "texto": "trocado a cada seis meses, junto com o exame de saúde ocupacional."
+    },
+    {
+     "letra": "D",
+     "texto": "trocado todo mês e usado por uma só pessoa, no serviço para o qual foi adquirido."
+    },
+    {
+     "letra": "E",
+     "texto": "dispensado em todo serviço que tenha avental plumbífero e biombo de proteção."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Os arts. 65 e 66 da RDC 611/2022 exigem o dosímetro durante a jornada de trabalho e em área controlada, com troca mensal e uso por uma única pessoa, apenas no serviço para o qual foi adquirido. Emprestar o dosímetro faz a dose ser atribuída à pessoa errada.",
+   "aula": {
+    "titulo": "Uso do dosímetro individual",
+    "texto": "O **dosímetro individual** registra a dose do trabalhador. Pela RDC 611/2022, todo **IOE** o usa **durante a jornada** e enquanto estiver em **área controlada**. Ele é **trocado mensalmente**, é de **uso de uma só pessoa** e fica no **serviço** para o qual foi adquirido. A posição no corpo segue as instruções do laboratório de monitoração e o programa de proteção radiológica.",
+    "exemplos": [
+     "Trocar o dosímetro no mês indicado.",
+     "Não emprestar o dosímetro a um colega."
+    ],
+    "macete": "Um dosímetro, um usuário, troca mensal.",
+    "atencao": "Levar o dosímetro para casa ou deixá-lo na sala de exame distorce a leitura."
+   },
+   "dica": "Pense em quem o dosímetro representa e com que frequência a leitura é feita.",
+   "dicaBolso": "Dosímetro: troca mensal e um único usuário.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa 611/2022, arts. 65 e 66",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "O dosímetro de referência (controle), enviado junto com os dosímetros do mês, deve ser mantido:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "em local de baixa radiação, longe das fontes e dos trabalhadores."
+    },
+    {
+     "letra": "B",
+     "texto": "na mesa de comando, ao lado do operador do equipamento."
+    },
+    {
+     "letra": "C",
+     "texto": "dentro da sala de exame, fixado na parede."
+    },
+    {
+     "letra": "D",
+     "texto": "no avental plumbífero, junto ao dosímetro de uso."
+    },
+    {
+     "letra": "E",
+     "texto": "no carro do profissional, para ser levado consigo todos os dias de trabalho."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "O dosímetro de referência mede a radiação de fundo e a exposição durante transporte e guarda. Por isso fica em local protegido, sem exposição ocupacional, e seu valor é descontado das leituras.",
+   "aula": {
+    "titulo": "Dosímetro de controle",
+    "texto": "O dosímetro de **referência** (padrão) não é usado por ninguém. Serve para medir a **radiação de fundo** e eventuais exposições no **transporte e guarda**. Fica em local seguro da **área livre** e de baixa radiação, e a leitura é usada para **descontar** o valor de fundo dos dosímetros de uso. Os dosímetros de uso, quando não estão sendo usados, ficam junto dele.",
+    "exemplos": [
+     "Guardar o dosímetro de controle em uma gaveta na recepção.",
+     "Enviá-lo ao laboratório com os demais."
+    ],
+    "macete": "Controle: guardado, longe e sem uso.",
+    "atencao": "Se ele fica em sala de exame, passa a registrar dose indevida."
+   },
+   "dica": "Ele não é de uso pessoal: onde guardar para só medir o fundo?",
+   "dicaBolso": "Controle: fica em área de baixa radiação.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa 611/2022, art. 66 IV",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em relação ao avental plumbífero, a conduta correta de conservação é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dobrá-lo sobre uma cadeira para ocupar menos espaço entre os exames."
+    },
+    {
+     "letra": "B",
+     "texto": "lavá-lo com água sanitária para manter o chumbo limpo e liso."
+    },
+    {
+     "letra": "C",
+     "texto": "deixá-lo no chão da sala, para estar sempre ao alcance do operador."
+    },
+    {
+     "letra": "D",
+     "texto": "guardá-lo estendido ou em suporte apropriado e verificar periodicamente sua integridade."
+    },
+    {
+     "letra": "E",
+     "texto": "prensá-lo na gaveta, para reduzir marcas e rugas de uso."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "Dobrar ou amassar o avental provoca trincas na camada de chumbo e reduz a proteção. O correto é guardá-lo em cabide ou suporte próprio e testar a integridade, por exemplo com radioscopia ou inspeção.",
+   "aula": {
+    "titulo": "Cuidado com o EPI plumbífero",
+    "texto": "O avental deve ter **equivalência em chumbo** adequada ao uso (em geral **0,25 mm Pb** ou mais). **Dobrar** provoca **rachaduras** na lâmina plumbífera, que deixam a pessoa **desprotegida**. Guarde em **suporte próprio** e faça **inspeção periódica**.",
+    "exemplos": [
+     "Cabide largo para aventais na sala de exames.",
+     "Teste de integridade periódico do EPI."
+    ],
+    "macete": "Avental não se dobra: pendura.",
+    "atencao": "Avental trincado parece inteiro por fora, mas deixa passar radiação."
+   },
+   "dica": "Pense no que acontece com a camada de chumbo ao dobrar.",
+   "dicaBolso": "Avental plumbífero: não dobrar, guardar em suporte.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa 611/2022 e princípios da proteção radiológica (CNEN)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Após a comunicação da gravidez de uma trabalhadora ocupacionalmente exposta, a RDC 611/2022 e a norma da CNEN determinam que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ela seja afastada de qualquer atividade e perca a função de forma definitiva, até o parto."
+    },
+    {
+     "letra": "B",
+     "texto": "nada mude, pois o avental plumbífero já elimina totalmente a dose no feto."
+    },
+    {
+     "letra": "C",
+     "texto": "as condições de trabalho sejam revistas, para dar ao feto o mesmo nível de proteção do público."
+    },
+    {
+     "letra": "D",
+     "texto": "ela continue sem avisar o chefe, pois a gravidez é assunto particular."
+    },
+    {
+     "letra": "E",
+     "texto": "seja dispensada do uso do dosímetro, já que ele pode ser prejudicial ao feto."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "O art. 46 da RDC 611/2022 manda notificar a gravidez ao serviço e rever as condições de trabalho. A CNEN NN 3.01 (art. 53) pede que o embrião ou feto tenha o mesmo nível de proteção exigido do público. Não há demissão automática.",
+   "aula": {
+    "titulo": "Trabalhadora gestante",
+    "texto": "A **trabalhadora deve comunicar** a gravidez ao serviço, tão logo a constate. As **condições de trabalho** são **revistas** para que o **embrião ou feto** tenha o **mesmo nível de proteção** do público. A proteção da gestante **não** significa demissão nem punição. Gestantes também **não** podem atuar como **acompanhantes** durante o exame.",
+    "exemplos": [
+     "Trocar a função para um setor sem exposição.",
+     "Reforçar o uso do dosímetro durante a gestação."
+    ],
+    "macete": "Comunicou, revisou, protegeu.",
+    "atencao": "O dosímetro continua sendo usado durante a gestação."
+   },
+   "dica": "Lembre que o objetivo é proteger o feto sem punir a trabalhadora.",
+   "dicaBolso": "Gestante: comunicar e rever as condições de trabalho.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa 611/2022, arts. 46 e 56; Norma CNEN NN 3.01, art. 53",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "Diante de uma paciente em idade fértil que será submetida a um exame de abdome, a conduta de proteção radiológica adequada é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "realizar o exame sem perguntar, para não constranger a paciente."
+    },
+    {
+     "letra": "B",
+     "texto": "perguntar sobre a possibilidade de gravidez e comunicar a dúvida ao médico antes do exame."
+    },
+    {
+     "letra": "C",
+     "texto": "dispensar a pergunta se a paciente estiver usando avental plumbífero."
+    },
+    {
+     "letra": "D",
+     "texto": "repetir a exposição duas vezes para garantir uma imagem de boa qualidade ao laudo."
+    },
+    {
+     "letra": "E",
+     "texto": "deixar a pergunta para depois do exame, quando o resultado já estiver pronto."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "O embrião e o feto são muito sensíveis à radiação. Por isso, antes de exames que irradiam a pelve ou o abdome, deve-se perguntar sobre a possibilidade de gravidez e, havendo dúvida, consultar o médico solicitante.",
+   "aula": {
+    "titulo": "Gravidez e exames com radiação",
+    "texto": "Mulheres em **idade fértil** devem ser **questionadas** sobre a possibilidade de gravidez **antes** de exames em **abdome e pelve**. Havendo dúvida, o caso vai ao **médico**, que decide pela **justificação** do exame. O **embrião** é **mais sensível** que o adulto.",
+    "exemplos": [
+     "Cartaz na sala pedindo que a paciente avise sobre gravidez.",
+     "Conversar de forma reservada com a paciente."
+    ],
+    "macete": "Pergunte antes de irradiar.",
+    "atencao": "Perguntar com respeito e discrição: a pergunta protege a paciente."
+   },
+   "dica": "Quando perguntar: antes, durante ou depois do exame?",
+   "dicaBolso": "Idade fértil: perguntar sobre gravidez antes.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa 611/2022 e princípios da proteção radiológica (CNEN)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na radiografia de tórax em incidência póstero-anterior (PA), a posição e a distância foco-filme habituais são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "paciente deitado, em expiração, com distância foco-filme de cerca de 0,50 m."
+    },
+    {
+     "letra": "B",
+     "texto": "paciente sentado, de costas para o detector, com distância de 0,90 m."
+    },
+    {
+     "letra": "C",
+     "texto": "paciente em pé, sem prender a respiração, com distância de 0,60 m."
+    },
+    {
+     "letra": "D",
+     "texto": "paciente deitado, em apneia curta, com distância foco-filme de 1,00 m."
+    },
+    {
+     "letra": "E",
+     "texto": "paciente em pé, em inspiração profunda, com distância foco-filme de cerca de 1,80 m."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "No tórax PA em ortostase usa-se grande distância (cerca de 1,80 m) para diminuir a ampliação do coração e das estruturas, e inspiração profunda para expandir os pulmões. Assim a imagem tem menos distorção.",
+   "aula": {
+    "titulo": "Tórax PA",
+    "texto": "O **tórax PA** é feito com o paciente **em pé (ortostase)**, com o tórax encostado no detector e **inspiração profunda**. Usa-se **distância foco-filme de 1,80 m** para reduzir a **magnificação** da silhueta cardíaca. A técnica é de **alto kV**.",
+    "exemplos": [
+     "Pedir ao paciente que inspire e prenda a respiração.",
+     "Afastar os ombros para a frente para liberar os campos pulmonares."
+    ],
+    "macete": "Tórax PA: em pé, inspira e 1,80 m.",
+    "atencao": "Em leito, com aparelho móvel, a distância costuma ser menor e a imagem muda."
+   },
+   "dica": "Lembre que a grande distância diminui a ampliação da imagem do coração.",
+   "dicaBolso": "Tórax PA: em pé, inspiração, 1,80 m.",
+   "fonte": "Autoral (Fuse Aprova). Base: Técnicas radiológicas básicas (posicionamento radiológico)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Para demonstrar nível hidroaéreo em uma suspeita de abdome agudo, a incidência mais adequada é a radiografia de abdome:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "em decúbito ventral, com o feixe de raios X vertical."
+    },
+    {
+     "letra": "B",
+     "texto": "somente em decúbito dorsal, com o feixe vertical."
+    },
+    {
+     "letra": "C",
+     "texto": "em perfil absoluto de coluna, com o paciente sentado."
+    },
+    {
+     "letra": "D",
+     "texto": "em oblíqua, com o paciente em apneia profunda."
+    },
+    {
+     "letra": "E",
+     "texto": "em ortostatismo, com o feixe de raios X horizontal."
+    }
+   ],
+   "gabarito": "E",
+   "explicacao": "O nível hidroaéreo e o ar livre aparecem quando o feixe é horizontal, pois o ar sobe e o líquido desce. Por isso se usa o abdome em pé ou, se o paciente não consegue ficar em pé, o decúbito lateral com raios horizontais.",
+   "aula": {
+    "titulo": "Abdome agudo",
+    "texto": "Para ver **níveis hidroaéreos** e **pneumoperitônio**, o **feixe deve ser horizontal**, com o paciente **em pé** ou, se não conseguir, em **decúbito lateral** (Laurell). Com feixe vertical em decúbito dorsal, a **interface** entre ar e líquido não aparece.",
+    "exemplos": [
+     "Abdome AP em ortostatismo para procurar ar livre.",
+     "Decúbito lateral esquerdo com raios horizontais para paciente que não fica em pé."
+    ],
+    "macete": "Nível líquido pede feixe horizontal.",
+    "atencao": "A imagem do nível só aparece se o feixe for paralelo ao chão."
+   },
+   "dica": "A interface ar-líquido só é vista com um feixe específico.",
+   "dicaBolso": "Nível hidroaéreo: feixe horizontal.",
+   "fonte": "Autoral (Fuse Aprova). Base: Técnicas radiológicas básicas (abdome)",
+   "dificuldade": 3
+  },
+  {
+   "enunciado": "O ajuste do colimador (diafragma) ao tamanho da região de interesse, na radiografia, tem como principal efeito:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aumentar a radiação espalhada, o que melhora a nitidez da imagem."
+    },
+    {
+     "letra": "B",
+     "texto": "reduzir a dose no paciente e a radiação espalhada, melhorando o contraste."
+    },
+    {
+     "letra": "C",
+     "texto": "dispensar o uso de avental plumbífero para o paciente."
+    },
+    {
+     "letra": "D",
+     "texto": "aumentar a dose de entrada, para compensar a menor área irradiada."
+    },
+    {
+     "letra": "E",
+     "texto": "eliminar a necessidade de escolher o kV e o mAs de acordo com a região examinada."
+    }
+   ],
+   "gabarito": "B",
+   "explicacao": "Quanto menor o campo irradiado, menos tecido gera radiação espalhada, o que melhora o contraste e reduz a dose total no paciente. A colimação é, portanto, uma técnica de otimização.",
+   "aula": {
+    "titulo": "Colimação",
+    "texto": "**Colimar** é limitar o campo ao que interessa. Reduz a **área irradiada**, a **dose** e a **radiação espalhada**, o que **melhora o contraste**. O campo nunca deve ser **maior que o detector** e deve **incluir** apenas a anatomia necessária.",
+    "exemplos": [
+     "Fechar o campo ao redor do joelho, sem incluir a coxa toda.",
+     "Conferir o campo luminoso antes de disparar."
+    ],
+    "macete": "Colima: menos dose, mais contraste.",
+    "atencao": "Colimar demais pode cortar a região de interesse e obrigar a repetir o exame."
+   },
+   "dica": "Pense no que o tecido irradiado produz além da imagem.",
+   "dicaBolso": "Colimar: menos dose e menos radiação espalhada.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa 611/2022 e princípios da proteção radiológica (CNEN)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Na técnica radiográfica, o parâmetro que controla principalmente a quantidade de fótons produzidos é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o kV, que controla apenas a cor da imagem."
+    },
+    {
+     "letra": "B",
+     "texto": "a distância foco-filme, que não altera a quantidade de fótons."
+    },
+    {
+     "letra": "C",
+     "texto": "o tamanho do paciente, que independe do equipamento."
+    },
+    {
+     "letra": "D",
+     "texto": "o mAs (corrente do tubo multiplicada pelo tempo)."
+    },
+    {
+     "letra": "E",
+     "texto": "a espessura do colimador, que define a energia do feixe."
+    }
+   ],
+   "gabarito": "D",
+   "explicacao": "O mAs determina quantos fótons são produzidos e, portanto, a densidade da imagem e a dose. O kV determina a energia do feixe, isto é, a penetração e o contraste. Os dois devem ser ajustados juntos.",
+   "aula": {
+    "titulo": "kV e mAs",
+    "texto": "O **mAs** controla a **quantidade** de radiação (fótons) e, com isso, a **densidade** da imagem. O **kV** controla a **qualidade** do feixe: **penetração** e **contraste**. **Aumentar o mAs** aumenta a **dose** quase na mesma proporção.",
+    "exemplos": [
+     "Dobrar o mAs dobra aproximadamente a quantidade de raios X.",
+     "Subir o kV aumenta a penetração do feixe."
+    ],
+    "macete": "mAs é quantidade; kV é qualidade.",
+    "atencao": "O kV também altera a dose, mas seu efeito principal é a penetração."
+   },
+   "dica": "Um parâmetro é quantidade e o outro é energia: qual é qual?",
+   "dicaBolso": "mAs: quantidade de radiação. kV: penetração.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa 611/2022 e princípios da proteção radiológica (CNEN)",
+   "dificuldade": 2
+  },
+  {
+   "enunciado": "Em uma sala de radiodiagnóstico, a sinalização de segurança na porta de acesso deve conter:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o símbolo internacional da radiação e a advertência de acesso restrito, com sinal luminoso quando o equipamento é acionado."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas o nome do serviço, sem restrição de acesso para os pacientes."
+    },
+    {
+     "letra": "C",
+     "texto": "somente a placa de silêncio, pois a radiação não oferece risco fora da sala."
+    },
+    {
+     "letra": "D",
+     "texto": "um aviso verbal da recepção, dispensando placas e luzes de aviso na porta."
+    },
+    {
+     "letra": "E",
+     "texto": "a lista de pacientes agendados, para facilitar a identificação na entrada."
+    }
+   ],
+   "gabarito": "A",
+   "explicacao": "A sala deve ter o símbolo internacional da radiação ionizante e restrição de acesso, para evitar exposição de pessoas não autorizadas. O aviso luminoso sinaliza que há emissão de radiação naquele momento.",
+   "aula": {
+    "titulo": "Sinalização e acesso",
+    "texto": "Salas de raios X são **áreas controladas** e têm **símbolo de radiação** (trifólio), aviso de **acesso restrito** e **sinal luminoso** de equipamento ligado. Durante o exame, **só** devem ficar na sala o **paciente** e quem for **indispensável**, **com avental plumbífero**.",
+    "exemplos": [
+     "Luz vermelha acesa na porta durante a exposição.",
+     "Impedir a entrada de pessoas sem proteção durante o exame."
+    ],
+    "macete": "Trifólio e luz: raios X em curso.",
+    "atencao": "Acompanhante que precisa ficar na sala usa avental e não pode ser gestante."
+   },
+   "dica": "Pense em um aviso que alerte quem está do lado de fora.",
+   "dicaBolso": "Sala de raios X: símbolo, restrição e luz de aviso.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa 611/2022 e princípios da proteção radiológica (CNEN)",
+   "dificuldade": 1
+  },
+  {
+   "enunciado": "Os efeitos estocásticos da radiação ionizante, como o câncer induzido, caracterizam-se por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ocorrer apenas acima de um limiar, com gravidade que depende da dose."
+    },
+    {
+     "letra": "B",
+     "texto": "surgir de imediato, em horas ou poucos dias após a exposição."
+    },
+    {
+     "letra": "C",
+     "texto": "ter probabilidade que cresce com a dose, sem limiar de dose conhecido."
+    },
+    {
+     "letra": "D",
+     "texto": "afetar somente o tecido que recebeu a dose, nunca os descendentes."
+    },
+    {
+     "letra": "E",
+     "texto": "ser evitados totalmente por doses abaixo do limite de dose anual do trabalhador."
+    }
+   ],
+   "gabarito": "C",
+   "explicacao": "Nos efeitos estocásticos a probabilidade aumenta com a dose, mas a gravidade não depende dela, e se admite que não há dose totalmente segura. Por isso se aplica o ALARA até para doses baixas.",
+   "aula": {
+    "titulo": "Efeitos estocásticos e determinísticos",
+    "texto": "**Estocásticos** (câncer, efeitos hereditários): **probabilidade** cresce com a dose, **sem limiar**. **Determinísticos** (queimadura, catarata, náusea): existe **limiar** e a **gravidade** aumenta com a dose. Por isso a regra é manter **toda dose o mais baixa possível**.",
+    "exemplos": [
+     "Câncer radioinduzido anos depois da exposição: estocástico.",
+     "Eritema de pele após dose alta: determinístico."
+    ],
+    "macete": "Estocástico: sem limiar, probabilidade.",
+    "atencao": "Limite de dose é uma margem de proteção, não uma garantia de risco zero."
+   },
+   "dica": "Pense em qual efeito não tem dose mínima segura.",
+   "dicaBolso": "Estocástico: sem limiar; determinístico: com limiar.",
+   "fonte": "Autoral (Fuse Aprova). Base: RDC Anvisa 611/2022 e princípios da proteção radiológica (CNEN)",
+   "dificuldade": 3
+  }
+ ]
+}
