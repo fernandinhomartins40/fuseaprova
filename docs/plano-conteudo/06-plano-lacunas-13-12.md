@@ -80,3 +80,18 @@ Esteira de cada lote:
 - **Atualidades (40):** escrita; em checagem de fatos com as páginas abertas.
 - **Temas de C4 a C11:** registrados (commit c0b9e9a, 57 temas). C4 (SUS, 120) em escrita.
 - **Próximos:** C5, C6, C7, C8, C9, C10, C11, nessa ordem. Cada lote passa por escrita, validador, revisão de especialista, importação e publicação.
+
+### Atualização de 14/12, manhã
+- **Publicadas na produção: 529 autorais novas** (autorais publicadas passaram de 386 para 915):
+  - C1 e C2: 185, incluindo Atualidades com checagem de fatos;
+  - C3, ética de 12 conselhos: 114, sendo 106 mais as 8 da nutrição reescritas para valer nas CFN 599/2018 e 856/2026;
+  - C4, SUS: 120;
+  - C5, enfermagem: 110.
+
+  Todas passaram por revisão de especialista. Os relatórios estão em `dados/autorais/*/REVISAO*.md` e `C*-RELATORIO.md`. O `foco:cargo` depois da publicação não mostrou tema fora do cargo.
+- **Parados no limite de uso** (o trabalho feito está salvo nos arquivos):
+  - escrita do C6 e C7, em `dados/autorais/saude/saude-psico-*`, `saude-fisio-*` e `saude-sanitario-*`;
+  - escrita do C8 e C9, em `dados/autorais/gestao/`.
+
+  Retomar: completar, validar, revisar, importar e publicar.
+- **Falta:** C10 (farmácia e ACS) e C11 (temas pontuais). Os temas já estão registrados.
