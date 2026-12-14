@@ -36,7 +36,7 @@ const fora = (chave: string, codigo: number | null, visiveis = 10) =>
 describe('assuntos autorais de Palmital (D52)', () => {
   it('as regras citam só cargos do edital, e todo slug novo é igual à chave', () => {
     const codigos = new Set(CARGOS_PALMITAL.map((c) => c.codigo));
-    expect(Object.keys(R)).toHaveLength(35);
+    expect(Object.keys(R)).toHaveLength(57);
     for (const [chave, a] of Object.entries(R)) {
       if (a.cargos !== 'todos') for (const c of a.cargos) expect(codigos, chave).toContain(c);
       if (
