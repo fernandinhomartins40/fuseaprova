@@ -102,7 +102,7 @@ export default function Sorteio() {
 
       <div className={s.rodape}>
         <p className={a.suave}>O sorteio usa o aleatório criptográfico do navegador. Cada chance é um bilhete na urna, e a mesma pessoa não ganha duas vezes.</p>
-        <Botao variante="primario" disabled={aptos.length === 0} onClick={sortearAgora}>
+        <Botao variante="primario" disabled={aptos.length === 0 || roleta} onClick={sortearAgora}>
           Sortear os {PREMIOS} ganhadores
         </Botao>
         {d.ganhadores.length ? <Botao onClick={() => setRoleta(true)}>Ver a roleta de novo</Botao> : null}
@@ -147,11 +147,18 @@ function Roleta({ nomes, ganhadores, aoFechar }: { nomes: string[]; ganhadores: 
     };
     passo();
   }
-  useEffect(() => () => void (timer.current && window.clearTimeout(timer.current)), []);
+  useEffect(() => {
+    // O foco ficava no botão "Sortear" atrás da roleta: Enter ou espaço sorteava de novo no meio da live.
+    (document.activeElement as HTMLElement | null)?.blur();
+    return () => void (timer.current && window.clearTimeout(timer.current));
+  }, []);
   useEffect(() => {
     const tecla = (e: KeyboardEvent) => {
       if (e.key === 'Escape') aoFechar();
-      if (e.key === ' ' || e.key === 'Enter') girar();
+      if (e.key === ' ' || e.key === 'Enter') {
+        e.preventDefault();
+        girar();
+      }
     };
     window.addEventListener('keydown', tecla);
     return () => window.removeEventListener('keydown', tecla);
