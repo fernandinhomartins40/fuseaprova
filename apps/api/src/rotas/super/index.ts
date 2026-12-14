@@ -11,6 +11,7 @@ import { rotasSuperPrecos } from './precos.js';
 import { rotasSuperRadar } from './radar.js';
 import { rotasSuperSeguranca } from './seguranca.js';
 import { rotasSuperSistema } from './sistema.js';
+import { rotasSuperSorteio } from './sorteio.js';
 import { rotasSuperUsuarios } from './usuarios.js';
 
 export function rotasSuper(r: Registrador): void {
@@ -24,4 +25,5 @@ export function rotasSuper(r: Registrador): void {
   rotasSuperPrecos(r);
   rotasSuperIa(r);
   rotasSuperRadar(r);
+  rotasSuperSorteio(r);
 }

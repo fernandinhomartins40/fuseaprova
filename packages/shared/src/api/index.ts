@@ -23,3 +23,4 @@ export * from './ia.js';
 export * from './radar.js';
 export * from './rotas.js';
 export * from './zod-ptbr.js';
+export * from './sorteio.js';

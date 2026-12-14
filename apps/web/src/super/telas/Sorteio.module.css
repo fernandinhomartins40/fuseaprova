@@ -179,3 +179,115 @@
   box-shadow: 0 0 0 4px #ffc233, 0 24px 60px rgba(255, 194, 51, 0.45);
 }
 
+
+/* Tela do sorteio na largura de celular, mesmo dentro do painel. */
+.celular {
+  display: grid;
+  gap: 16px;
+  width: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+}
+.bloco {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--fa-branco, #fff);
+  box-shadow: 0 2px 0 rgba(16, 22, 47, 0.08), 0 8px 24px rgba(16, 22, 47, 0.06);
+}
+.titulo {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+}
+.posts {
+  display: grid;
+  gap: 8px;
+  max-height: 320px;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.post {
+  display: grid;
+  gap: 4px;
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid #e3e7f0;
+  border-radius: 14px;
+  background: #fff;
+  color: inherit;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+.postAtivo {
+  border-color: #ff7a1a;
+  background: #fff4ec;
+}
+.postData {
+  font-size: 12px;
+  font-weight: 700;
+  color: #5b6480;
+}
+.postLegenda {
+  display: -webkit-box;
+  overflow: hidden;
+  font-size: 14px;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #d9480f;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.manual summary {
+  font-size: 13px;
+  color: #5b6480;
+  cursor: pointer;
+}
+.erro {
+  margin: 0;
+  color: #c0392b;
+  font-weight: 700;
+}
+.botoes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.reels {
+  height: min(calc(100dvh - 110px), 1920px);
+  aspect-ratio: 9 / 16;
+  max-width: 100%;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+.controles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #fff;
+}
+.gravando {
+  font-weight: 800;
+  color: #ff6b6b;
+}
+.baixar {
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: #ffc233;
+  color: #10162f;
+  font-weight: 800;
+  text-decoration: none;
+}

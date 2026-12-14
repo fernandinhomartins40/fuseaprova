@@ -26,6 +26,7 @@ import * as edi from './edital.js';
 import * as red from './redacao.js';
 import * as ia from './ia.js';
 import * as rd from './radar.js';
+import * as so from './sorteio.js';
 
 export const PREFIXO_API = '/api';
 
@@ -1726,6 +1727,23 @@ export const ROTAS = {
     params: IdParams,
     corpo: rd.RadarFonteAtivaEntrada,
     resposta: rd.RadarFonte,
+    limite: LIMITE_SUPER,
+  }),
+  superSorteioPosts: rota({
+    metodo: 'GET',
+    caminho: '/super/sorteio/posts',
+    guarda: 'superadmin',
+    descricao: 'D51: posts recentes do Instagram @fuseaprova, para escolher o do sorteio.',
+    resposta: so.SorteioPostsResposta,
+    limite: LIMITE_SUPER,
+  }),
+  superSorteioComentarios: rota({
+    metodo: 'GET',
+    caminho: '/super/sorteio/posts/:post/comentarios',
+    guarda: 'superadmin',
+    descricao: 'D51: todos os comentários do post do sorteio, prontos para a apuração.',
+    params: so.SorteioPostParams,
+    resposta: so.SorteioComentariosResposta,
     limite: LIMITE_SUPER,
   }),
   superIaRadar: rota({

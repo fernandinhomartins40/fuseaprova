@@ -27,6 +27,8 @@ export interface Config {
   velomail: { apiKey: string; url: string };
   /** D44: IA da ferramenta pública do edital (Fusai, formato OpenAI). Sem chave, a IA fica desligada. */
   fusai: { apiKey: string; baseUrl: string; modelo: string };
+  /** D51: MCP do painel de campanhas (Fuse Agência), que lê os comentários do Instagram pela API da Meta. */
+  campanhas: { url: string; chave: string };
   vapid: { publica: string; privada: string; assunto: string };
   arquivosDir: string;
   /** D41: o nginx entrega as videoaulas (X-Accel-Redirect); sem isso, o Node envia o arquivo. */
@@ -82,6 +84,10 @@ export function lerConfig(env: NodeJS.ProcessEnv = process.env): Config {
     velomail: {
       apiKey: env.VELOMAIL_API_KEY ?? '',
       url: env.VELOMAIL_URL ?? URL_VELOMAIL_PADRAO,
+    },
+    campanhas: {
+      url: env.CAMPANHAS_MCP_URL ?? 'https://painel.fuseagencia.com.br/campanhas/mcp',
+      chave: env.CAMPANHAS_MCP_CHAVE ?? '',
     },
     fusai: {
       apiKey: env.FUSAI_API_KEY ?? '',
