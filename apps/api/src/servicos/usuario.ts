@@ -1,6 +1,7 @@
 /**
  * Perfil e contadores do aluno (GET /me e cabeçalhos).
  */
+import { createHmac } from 'node:crypto';
 import { and, count, eq, isNotNull, isNull, lte, sql } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import {
@@ -113,11 +114,17 @@ export async function cargoDoUsuario(db: Db, u: Pick<Usuario, 'cargoId'>): Promi
  */
 export async function questoesDaAmostra(db: Db, usuarioId: string): Promise<number> {
   const [r] = await db
-    .select({ n: sql<string>`coalesce(sum(cardinality(${sessoesEstudo.questoes})), 0)` })
+    .select({
+      n: sql<string>`coalesce(sum(cardinality(${sessoesEstudo.questoes})), 0)
+        + (select ${usuarios.amostraHerdada} from ${usuarios} where ${usuarios.id} = ${usuarioId})`,
+    })
     .from(sessoesEstudo)
     .where(eq(sessoesEstudo.usuarioId, usuarioId));
   return Number(r?.n ?? 0);
 }
+
+/** D66: HMAC do CPF (só dígitos), para lembrar a amostra usada sem guardar o CPF. */
+export const hmacCpf = (segredo: string, cpf: string) => createHmac('sha256', segredo).update(`amostra:${cpf}`).digest('hex');
 
 export async function montarMe(
   db: Db,

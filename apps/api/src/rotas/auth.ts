@@ -22,7 +22,7 @@ import { emailRecuperacao } from '../integracoes/email.js';
 import { encerrarAcessosVencidos } from '../servicos/concursos.js';
 import { conferirSenha, gerarHashSenha } from '../servicos/senhas.js';
 import { abrirSessao, encerrarSessao, encerrarSessoesDoUsuario, gerarToken } from '../servicos/sessoes.js';
-import { concursoAtivo } from '../servicos/usuario.js';
+import { concursoAtivo, hmacCpf } from '../servicos/usuario.js';
 
 const { usuarios, redefinicoesSenha, usuariosConcursos, registrosAcesso } = schema;
 
@@ -108,6 +108,11 @@ export function rotasAuth(r: Registrador): void {
     };
     if (existente.length) throw contaExistente();
     const concurso = await concursoAtivo(db);
+    // D66: CPF de conta excluída volta com a amostra grátis que já tinha usado.
+    const [herdada] = await db
+      .select({ questoes: schema.amostrasCpf.questoes })
+      .from(schema.amostrasCpf)
+      .where(eq(schema.amostrasCpf.cpfHmac, hmacCpf(deps.config.segredoSessao, corpo.cpf)));
     let novo: Usuario;
     try {
       [novo] = (await db
@@ -122,6 +127,7 @@ export function rotasAuth(r: Registrador): void {
           aceiteTermosEm: agora,
           versaoTermos: corpo.versaoTermos,
           vidasAtualizadoEm: agora,
+          amostraHerdada: herdada?.questoes ?? 0,
           criadoEm: agora,
         })
         .returning()) as [Usuario];

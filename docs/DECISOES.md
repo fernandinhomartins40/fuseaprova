@@ -719,3 +719,9 @@ Cada banca cobra de um jeito: FAU e FGV usam 5 alternativas, várias bancas muni
 - **Desempenho:** os temas da trilha ainda não estudados aparecem em lista, cada um com TREINAR (treino por tema, só para quem pagou).
 - **Conteúdo novo** (temas de cada profissão e matérias do edital): entra como rascunho e só é publicado depois de revisado.
 
+## D66. Amostra grátis: exatamente 20 questões, e excluir a conta não renova (14/12/2026, pedido do dono)
+- **Pedido:** quem não pagou faz 20 questões no total, só na trilha, sem brecha.
+- **Já estava fechado:** simulado (inclusive refazer), revisão, treino, liga, redação, offline e videoaulas pedem pagamento (402). A conta é por aluno, soma todos os concursos e conta as questões entregues (abrir e abandonar lição não renova). Só a trilha, na ordem, abre na amostra.
+- **Folga removida:** antes, com 19 usadas, uma lição de 10 ainda abria (até 29). Agora a última lição leva só o que falta das 20, e responder trava quem passou de 20.
+- **Excluir a conta e voltar:** a exclusão (LGPD) apaga o CPF, então o mesmo CPF ganhava outras 20. Agora fica só o HMAC do CPF (com `SESSION_SECRET`, não dá para voltar ao número) e quantas questões já usou, em `amostras_cpf`; o cadastro com esse CPF começa com elas usadas (`usuarios.amostra_herdada`). Base legal: legítimo interesse (prevenção de fraude), sem dado pessoal legível.
+- **Limite que fica:** o CPF só é validado pelos dígitos. Quem cadastrar com CPF inventado (válido no cálculo) ou de outra pessoa ganha outras 20. Fechar isso exigiria confirmar o CPF num serviço externo.

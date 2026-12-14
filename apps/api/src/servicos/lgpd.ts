@@ -8,6 +8,7 @@ import type { ExportarResposta } from '@fuse/shared/api';
 import type { Usuario } from '../contexto.js';
 import { iso, type Db } from '../util.js';
 import { encerrarSessoesDoUsuario } from './sessoes.js';
+import { hmacCpf, questoesDaAmostra } from './usuario.js';
 
 const {
   usuarios,
@@ -27,6 +28,7 @@ const {
   redacoes,
   redacaoAulas,
   apostilasDownloads,
+  amostrasCpf,
 } = schema;
 
 /** JSON com perfil, pedidos e progresso. Sem hash de senha, segredo do 2FA nem a imagem do QR. */
@@ -82,7 +84,19 @@ export async function exportarDadosUsuario(db: Db, usuario: Usuario, agora: Date
 }
 
 /** Anonimiza o perfil e mantém os pedidos (obrigação fiscal). Rode dentro de uma transação. */
-export async function anonimizarUsuario(tx: Db, _segredo: string, usuarioId: string, agora: Date): Promise<void> {
+export async function anonimizarUsuario(tx: Db, segredo: string, usuarioId: string, agora: Date): Promise<void> {
+  // D66: o CPF sai, mas o HMAC dele guarda a amostra grátis já usada (cadastrar de novo não renova as 20).
+  const [antes] = await tx.select({ cpf: usuarios.cpf }).from(usuarios).where(eq(usuarios.id, usuarioId));
+  if (antes?.cpf) {
+    const questoes = await questoesDaAmostra(tx, usuarioId);
+    await tx
+      .insert(amostrasCpf)
+      .values({ cpfHmac: hmacCpf(segredo, antes.cpf), questoes, atualizadoEm: agora })
+      .onConflictDoUpdate({
+        target: amostrasCpf.cpfHmac,
+        set: { questoes: sql`greatest(${amostrasCpf.questoes}, excluded.questoes)`, atualizadoEm: agora },
+      });
+  }
   await tx
     .update(usuarios)
     .set({

@@ -353,6 +353,8 @@ export const usuarios = pgTable(
     /** extra D32: e-mails do teste já enviados (véspera e fim). */
     testeAvisoVesperaEm: ts('teste_aviso_vespera_em'),
     testeAvisoFimEm: ts('teste_aviso_fim_em'),
+    /** D66: questões grátis já usadas numa conta excluída com o mesmo CPF (contam na amostra). */
+    amostraHerdada: integer('amostra_herdada').notNull().default(0),
     aceiteTermosEm: ts('aceite_termos_em'),
     versaoTermos: text('versao_termos'),
     /** extra D13: opt-in de e-mail e push de novidades (marketing). */
@@ -1096,6 +1098,16 @@ export const configuracoes = pgTable('configuracoes', {
   valor: jsonb('valor').$type<unknown>().notNull(),
   atualizadoEm: ts('atualizado_em').notNull().defaultNow(),
   atualizadoPor: uuid('atualizado_por').references(() => usuarios.id, { onDelete: 'set null' }),
+});
+
+/**
+ * D66: amostra grátis usada por CPF de conta excluída. Guarda só o HMAC do CPF (não dá para voltar
+ * ao CPF) para a pessoa não ganhar outras 20 questões ao se cadastrar de novo.
+ */
+export const amostrasCpf = pgTable('amostras_cpf', {
+  cpfHmac: text('cpf_hmac').primaryKey(),
+  questoes: integer('questoes').notNull(),
+  atualizadoEm: ts('atualizado_em').notNull().defaultNow(),
 });
 
 /** Comunicação em massa (e-mail ou push), enviada pelo worker em fila. */

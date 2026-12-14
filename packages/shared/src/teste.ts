@@ -15,5 +15,3 @@ export function temAcessoAoEstudo(u: { acesso: boolean; testeAte?: Date | null }
  * questões (contadas em `tentativas`). Depois, o início de lição responde 402 `amostra_esgotada`.
  */
 export const QUESTOES_AMOSTRA = 20;
-/** Folga para terminar a lição começada antes do limite (cada lição tem até 10 questões). */
-export const FOLGA_AMOSTRA = 10;

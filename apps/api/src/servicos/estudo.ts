@@ -5,7 +5,6 @@ import { and, asc, count, eq, gt, lte, max, sql } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import {
   calcularCombo,
-  FOLGA_AMOSTRA,
   QUESTOES_AMOSTRA,
   temAcessoAoEstudo,
   comboVisivel,
@@ -261,13 +260,16 @@ export async function iniciarLicao(
   return db.transaction(async (tx) => {
     const u = await travarUsuario(tx, usuario.id);
     // D51: dentro da trava do usuário, para pedidos em paralelo não abrirem várias lições com a mesma contagem.
-    if (!temAcessoAoEstudo(u, agora) && (await questoesDaAmostra(tx, u.id)) >= QUESTOES_AMOSTRA)
-      throw falha('amostra_esgotada');
+    // D66: sem acesso, a lição só leva o que falta das 20 (nunca passa do limite).
+    const restam = temAcessoAoEstudo(u, agora) ? Infinity : QUESTOES_AMOSTRA - (await questoesDaAmostra(tx, u.id));
+    if (restam <= 0) throw falha('amostra_esgotada');
     if (tipo === 'licao') {
       // Vidas não travam o treino: quem pagou estuda sem esperar recarga.
       await salvarVidas(tx, u, vidasAtuais(u, agora));
     }
-    const { ids, revisao } = await sortearQuestoesDaLicao(tx, u.id, c, agora, deps.rng);
+    const sorteio = await sortearQuestoesDaLicao(tx, u.id, c, agora, deps.rng);
+    const ids = sorteio.ids.slice(0, restam);
+    const revisao = new Set([...sorteio.revisao].filter((q) => ids.includes(q)));
     if (ids.length === 0) throw falha('questoes_insuficientes');
     const [sessao] = await tx
       .insert(sessoesEstudo)
@@ -448,8 +450,8 @@ export async function responder(
       // Repetição (mesmo id_cliente ou questão já respondida): devolve o mesmo resultado, sem efeitos.
       acertou = anterior.acertou;
     } else {
-      // D51: a lição começada antes do limite pode terminar; depois disso, só pagando.
-      if (!temAcessoAoEstudo(u, agora) && (await questoesDaAmostra(tx, u.id)) >= QUESTOES_AMOSTRA + FOLGA_AMOSTRA)
+      // D66: as entregues já incluem esta sessão; passou de 20 (sessão antiga ou fora da trilha), só pagando.
+      if (!temAcessoAoEstudo(u, agora) && (await questoesDaAmostra(tx, u.id)) > QUESTOES_AMOSTRA)
         throw falha('amostra_esgotada');
       if (q.gabaritoReal === null)
         throw falha('conflito', 'Essa questão foi anulada. Siga para a próxima.');
