@@ -4,6 +4,7 @@ import {
   descartar,
   entregar,
   historico,
+  refazerSimulado,
   obterSimulado,
   resultado,
   salvarResposta,
@@ -27,6 +28,9 @@ export function rotasSimulados(r: Registrador): void {
   });
   r.rota('simuladoSinal', async ({ usuario, params, deps, agora }) =>
     sinalSimulado(deps, usuario, params.id, agora),
+  );
+  r.rota('simuladoRefazer', async ({ usuario, params, corpo, deps, agora }) =>
+    refazerSimulado(deps, usuario, params.id, agora, corpo.modo),
   );
   r.rota('simuladoDescartar', async ({ usuario, params, deps, agora }) =>
     resultado(deps.db, await descartar(deps, usuario.id, params.id, agora)),

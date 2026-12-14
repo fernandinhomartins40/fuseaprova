@@ -34,15 +34,16 @@ const fora = (chave: string, codigo: number | null, visiveis = 10) =>
   );
 
 describe('assuntos autorais de Palmital (D52)', () => {
-  it('as 14 regras citam só cargos do edital, e todo slug novo é igual à chave', () => {
+  it('as regras citam só cargos do edital, e todo slug novo é igual à chave', () => {
     const codigos = new Set(CARGOS_PALMITAL.map((c) => c.codigo));
-    expect(Object.keys(R)).toHaveLength(14);
+    expect(Object.keys(R)).toHaveLength(35);
     for (const [chave, a] of Object.entries(R)) {
       if (a.cargos !== 'todos') for (const c of a.cargos) expect(codigos, chave).toContain(c);
       if (
         a.slug.startsWith('palmital-') ||
         a.slug.startsWith('edu-') ||
-        a.slug.startsWith('comum-')
+        a.slug.startsWith('comum-') ||
+        a.slug.startsWith('saude-etica-')
       )
         expect(a.slug).toBe(chave);
     }
@@ -60,6 +61,10 @@ describe('assuntos autorais de Palmital (D52)', () => {
     expect(fora('palmital-codigo-obras', 305, 4)).toBe(true);
     expect(fora('palmital-historia-geografia', null)).toBe(false);
     expect(fora('edu-eca-digital', 201)).toBe(false);
+    // D64: a ética de uma profissão não vai para outra.
+    expect(fora('saude-etica-medica', 113)).toBe(false);
+    expect(fora('saude-etica-medica', 119)).toBe(true);
+    expect(fora('saude-etica-odontologia', 113)).toBe(true);
   });
 
   it('assunto que já existia fica para todos; só some com menos de 5 visíveis', () => {
@@ -80,7 +85,7 @@ describe('assuntos autorais de Palmital (D52)', () => {
       ).toBe(true);
     expect(
       assuntoForaDoCargoPalmital(
-        { disciplina: 'gerais', slug: 'atualidades', visiveis: 0 },
+        { disciplina: 'gerais', slug: 'cultura-brasileira', visiveis: 0 },
         305,
         5,
       ),

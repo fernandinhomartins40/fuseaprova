@@ -606,6 +606,15 @@ export const ROTAS = {
     params: IdParams,
     resposta: sim.SinalSimuladoResposta,
   }),
+  simuladoRefazer: rota({
+    metodo: 'POST',
+    caminho: '/simulados/:id/refazer',
+    guarda: 'acesso',
+    descricao: 'Refaz um simulado entregue com as mesmas questões; dá nota, mas não XP nem gemas (D65).',
+    params: IdParams,
+    corpo: sim.RefazerSimuladoEntrada,
+    resposta: sim.SimuladoAndamento,
+  }),
   simuladoDescartar: rota({
     metodo: 'POST',
     caminho: '/simulados/:id/descartar',

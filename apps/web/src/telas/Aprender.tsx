@@ -30,7 +30,8 @@ const ZIGUE = [0, -56, -112, -56, 0, 56, 112, 56];
 
 function localizarAtual(t: TrilhaResposta) {
   if (!t.atual) return null;
-  const u = t.unidades.find((x) => x.id === t.atual!.unidadeId);
+  // A mesma unidade pode aparecer em vários trechos (D65): vale o trecho que tem a seção atual.
+  const u = t.unidades.find((x) => x.id === t.atual!.unidadeId && x.secoes.some((y) => y.id === t.atual!.secaoId));
   const sec = u?.secoes.find((x) => x.id === t.atual!.secaoId);
   const l = sec?.licoes.find((x) => x.id === t.atual!.licaoId);
   return u && sec && l ? { unidade: u, secao: sec, licao: l } : null;
@@ -272,7 +273,7 @@ function Trilha({
   return (
     <div className={s.trilha}>
       {unidades.map((u, i) => (
-        <Fragment key={u.id}>
+        <Fragment key={`${u.id}-${u.secoes[0]?.id ?? i}`}>
           {i > 0 ? (
             <div className={s.divisor} role="separator">
               <span>

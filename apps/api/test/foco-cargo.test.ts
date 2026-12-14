@@ -133,7 +133,11 @@ type TrilhaJson = {
 };
 const trilha = async (a: Aluno) =>
   (await t.chamar('trilha', { cookie: a.cookie })).json() as TrilhaJson;
-const unidadeSaude = (tr: TrilhaJson) => tr.unidades.find((u) => u.id === unidadeId);
+// A unidade volta em vários trechos da trilha (D65): junta as seções de todos.
+const unidadeSaude = (tr: TrilhaJson) => {
+  const us = tr.unidades.filter((u) => u.id === unidadeId);
+  return us.length ? { ...us[0]!, secoes: us.flatMap((u) => u.secoes) } : undefined;
+};
 
 /** Conclui (direto no banco) todas as lições da trilha antes de `licaoId`. */
 async function concluirAte(a: Aluno, licaoId: string, semFoco = false) {

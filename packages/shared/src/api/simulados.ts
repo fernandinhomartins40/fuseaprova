@@ -24,6 +24,10 @@ export const CriarSimuladoEntrada = z.object({
 });
 export type CriarSimuladoEntrada = z.infer<typeof CriarSimuladoEntrada>;
 
+/** POST /simulados/:id/refazer (D65): as mesmas questões, com o tempo zerado. Sem modo, vale o do original. */
+export const RefazerSimuladoEntrada = z.object({ modo: ZModoSimulado.optional() });
+export type RefazerSimuladoEntrada = z.infer<typeof RefazerSimuladoEntrada>;
+
 export const RespostaSimulado = z.object({
   letra: ZLetra.nullable(),
   /** Marcada "para revisar depois" na grade 1–40. */
@@ -88,6 +92,8 @@ export const SimuladoResultado = z.object({
   respondidas: z.number().int(),
   /** Valeu XP, ofensiva e conquistas (50% ou mais respondidas). */
   recompensa: z.boolean(),
+  /** D65: refeito a partir de outro simulado (sem XP nem gemas). */
+  refeito: z.boolean(),
   iniciadoEm: DataHora,
   entregueEm: DataHora,
   /** Entregue sozinho quando o tempo acabou. */
@@ -140,6 +146,8 @@ export const SimuladosHistoricoResposta = z.object({
       acertos: z.number().int(),
       totalQuestoes: z.number().int(),
       tempoGastoMs: z.number().int(),
+      /** D65 */
+      refeito: z.boolean(),
     }),
   ),
 });

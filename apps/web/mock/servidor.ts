@@ -1870,6 +1870,7 @@ function simResultado(sim: SimuladoMock) {
     iniciadoEm: sim.iniciadoEm.toISOString(),
     entregueEm: em.toISOString(),
     entregaAutomatica: sim.entregue!.automatica,
+    refeito: false,
     tempoGastoMs: em.getTime() - sim.iniciadoEm.getTime(),
     pontos,
     pontosMaximos: 100,

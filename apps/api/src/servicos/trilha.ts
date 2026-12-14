@@ -38,8 +38,15 @@ export interface EstruturaTrilha {
   /** D46: foco no cargo (null = a área inteira). As lições da área do cargo usam as provas dele. */
   foco: Foco | null;
   /** Unidades na ordem do aluno, com todas as seções (inclusive fora do edital). */
-  unidades: { unidade: Unidade; disciplina: Disciplina; secoes: { secao: Secao; licoes: Licao[] }[] }[];
+  unidades: UnidadeDaTrilha[];
+  /**
+   * A ordem de estudo: trechos seguidos de seções da mesma unidade. As comuns alternam seção a
+   * seção (Português, Matemática, Gerais…), então uma unidade aparece em vários trechos.
+   */
+  trechos: UnidadeDaTrilha[];
 }
+
+type UnidadeDaTrilha = { unidade: Unidade; disciplina: Disciplina; secoes: { secao: Secao; licoes: Licao[] }[] };
 
 type AlunoTrilha = Pick<Usuario, 'concursoId' | 'area'> & Partial<Pick<Usuario, 'areasExtras' | 'cargoId' | 'acesso'>>;
 
@@ -115,26 +122,29 @@ export async function estruturaDaTrilha(
   }
   const visiveis = us.filter((x) => secoesCom.has(x.unidade.id));
 
-  // Intercala por seção (3 comuns : 5 específicas) e ordena as unidades pela primeira aparição.
-  // Com áreas extras (D36), as específicas alternam uma seção de cada área.
-  const comuns = visiveis.filter((x) => x.unidade.area === null);
-  const secoesDe = (lista: typeof us) =>
-    lista.flatMap((x) => secoesCom.get(x.unidade.id)!.map(() => x.unidade.id));
+  // Intercala por seção (3 comuns : 5 específicas). D65: as comuns alternam uma seção de cada
+  // unidade (Português, Matemática, Gerais…); com áreas extras (D36), as específicas também.
+  const secoesDe = (x: (typeof us)[number]) => secoesCom.get(x.unidade.id)!.map(() => x.unidade.id);
+  const alternadas = (lista: typeof us) => alternarListas(lista.map(secoesDe));
   const especificas = alternarListas(
-    areas.map((a) => secoesDe(visiveis.filter((x) => x.unidade.area === a))),
+    areas.map((a) => visiveis.filter((x) => x.unidade.area === a).flatMap(secoesDe)),
   );
-  const ordemUnidades: string[] = [];
-  for (const uid of intercalarSecoes(secoesDe(comuns), especificas)) {
-    if (!ordemUnidades.includes(uid)) ordemUnidades.push(uid);
+  const porId = new Map(visiveis.map((x) => [x.unidade.id, { ...x, secoes: secoesCom.get(x.unidade.id)! }]));
+  const ordem = intercalarSecoes(alternadas(visiveis.filter((x) => x.unidade.area === null)), especificas);
+  const trechos: UnidadeDaTrilha[] = [];
+  const usadas = new Map<string, number>();
+  for (const uid of ordem) {
+    const x = porId.get(uid)!;
+    const i = usadas.get(uid) ?? 0;
+    usadas.set(uid, i + 1);
+    const ultimo = trechos.at(-1);
+    if (ultimo?.unidade.id === uid) ultimo.secoes.push(x.secoes[i]!);
+    else trechos.push({ unidade: x.unidade, disciplina: x.disciplina, secoes: [x.secoes[i]!] });
   }
-  for (const x of visiveis) if (!ordemUnidades.includes(x.unidade.id)) ordemUnidades.push(x.unidade.id);
-  const porId = new Map(visiveis.map((x) => [x.unidade.id, x]));
-  return {
-    concurso,
-    edital,
-    foco,
-    unidades: ordemUnidades.map((id) => ({ ...porId.get(id)!, secoes: secoesCom.get(id)! })),
-  };
+  // Unidade sem seção nenhuma (só acontece sem foco) entra no fim, como antes.
+  for (const x of visiveis) if (!usadas.has(x.unidade.id)) trechos.push(porId.get(x.unidade.id)!);
+  const ordemUnidades = [...new Set(trechos.map((t) => t.unidade.id))];
+  return { concurso, edital, foco, unidades: ordemUnidades.map((id) => porId.get(id)!), trechos };
 }
 
 /** D54: os temas do edital do cargo do aluno (null = sem pacote, cargo genérico ou sem cargo). */
@@ -174,7 +184,7 @@ export async function calcularTrilha(
   const estrutura = await estruturaDaTrilha(db, u, opcoes);
   if (!estrutura) return null;
   const lista: { licao: Licao; secao: Secao; unidade: Unidade }[] = [];
-  for (const x of estrutura.unidades) {
+  for (const x of estrutura.trechos) {
     for (const s of x.secoes) {
       if (!secaoNaTrilha(estrutura, s.secao)) continue;
       for (const l of s.licoes) lista.push({ licao: l, secao: s.secao, unidade: x.unidade });
@@ -240,12 +250,17 @@ export async function montarTrilhaResposta(db: Db, u: Usuario, agora: Date): Pro
   const nos = t.ordem.map((id) => t.nos.get(id)!);
   let atual: TrilhaResposta['atual'] = null;
   const resp: UnidadeTrilha[] = [];
-  t.estrutura.unidades.forEach((x, iU) => {
+  const numeroDa = new Map(t.estrutura.unidades.map((x, i) => [x.unidade.id, i + 1]));
+  const desafioDa = new Map(
+    t.estrutura.unidades.map((x) => [x.unidade.id, x.secoes.flatMap((s) => s.licoes).find((l) => l.tipo === 'desafio')]),
+  );
+  // Um item por trecho: a mesma unidade pode voltar mais adiante (D65), com o mesmo id e número.
+  t.estrutura.trechos.forEach((x) => {
     const secoesVisiveis = x.secoes.filter((s) => secaoNaTrilha(t.estrutura, s.secao));
-    const desafio = x.secoes.flatMap((s) => s.licoes).find((l) => l.tipo === 'desafio');
+    const desafio = desafioDa.get(x.unidade.id);
     resp.push({
       id: x.unidade.id,
-      numero: iU + 1,
+      numero: numeroDa.get(x.unidade.id)!,
       ordem: x.unidade.ordem,
       titulo: x.unidade.titulo,
       area: x.unidade.area,

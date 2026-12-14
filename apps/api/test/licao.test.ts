@@ -11,6 +11,18 @@ beforeAll(async () => {
 afterAll(() => t.fechar());
 
 describe('lição de trilha (PRD 5.8–5.12, 6)', () => {
+  it('D65: as matérias comuns alternam seção a seção; cada seção aparece uma vez só', async () => {
+    const a = await t.alunoPago();
+    const tr = (await t.chamar('trilha', { cookie: a.cookie })).json();
+    type U = { id: string; area: string | null; secoes: { id: string }[] };
+    const comuns = (tr.unidades as U[]).filter((u) => u.area === null);
+    expect(new Set(comuns.map((u) => u.id)).size).toBeGreaterThan(1);
+    // Dois trechos comuns seguidos nunca são da mesma unidade enquanto houver outra para alternar.
+    expect(comuns[0]!.id).not.toBe(comuns[1]!.id);
+    const secoes = (tr.unidades as U[]).flatMap((u) => u.secoes.map((s) => s.id));
+    expect(new Set(secoes).size).toBe(secoes.length);
+  });
+
   it('lição tem 5 questões, nunca envia gabarito antes e traz a dica da lição', async () => {
     const a = await t.alunoPago();
     const ini = await t.chamar('licaoIniciar', { cookie: a.cookie, params: { id: await licaoAtual(t, a.cookie) } });
@@ -171,7 +183,9 @@ describe('lição de trilha (PRD 5.8–5.12, 6)', () => {
     const tr = (await t.chamar('trilha', { cookie: a.cookie })).json();
     const ids: string[] = [];
     for (const u of tr.unidades) for (const s of u.secoes) for (const l of s.licoes) ids.push(l.id);
-    const alvo = ids.indexOf(tr.unidades[0].secoes.at(-1).licoes.at(-1).id);
+    // A unidade volta em vários trechos (D65): o desafio está no último trecho dela.
+    const ultimo = tr.unidades.filter((u: { id: string }) => u.id === tr.unidades[0].id).at(-1);
+    const alvo = ids.indexOf(ultimo.secoes.at(-1).licoes.at(-1).id);
     for (const id of ids.slice(0, alvo)) {
       await t.db.insert(schema.progressoLicoes).values({ usuarioId: a.id, licaoId: id, vezes: 1, concluidaEm: new Date() });
     }

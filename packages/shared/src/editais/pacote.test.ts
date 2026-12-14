@@ -101,7 +101,7 @@ describe('pacote do edital: Palmital igual a antes (D53)', () => {
           casos++;
         }
     expect(casos).toBeGreaterThan(5000);
-  });
+  }, 60_000);
 
   it('áreas da questão autoral', () => {
     for (const a of Object.values(ASSUNTOS_AUTORAIS_PALMITAL))

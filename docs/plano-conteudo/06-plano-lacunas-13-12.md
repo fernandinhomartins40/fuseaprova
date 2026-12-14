@@ -1,0 +1,56 @@
+# 06 · Plano de 13/12/2026: refazer simulado, achar o conteúdo e fechar as lacunas do edital
+
+Pedido do dono depois do relato de uma aluna (Médico Clínico Geral): refazer simulados, e a história de Palmital "não tem para estudar".
+
+## Diagnóstico
+
+- O app já tem 70 questões publicadas de história e geografia de Palmital e 166 das leis de Palmital.
+- A trilha passa por uma matéria comum inteira antes da próxima: Português, depois Matemática, depois Conhecimentos Gerais. Palmital só aparece perto do fim, cerca de 200 lições depois de onde a aluna está.
+- O Desempenho não mostra botão de treino nos temas ainda não vistos.
+- O simulado só sorteia questões novas. Não existe refazer o mesmo simulado.
+
+## Decisões do dono (13/12/2026)
+
+1. O simulado refeito usa as mesmas questões, com o cronômetro zerado. Mostra a nota, mas **não dá XP nem gemas**.
+2. A trilha **alterna** Português, Matemática e Conhecimentos Gerais, como na prova.
+3. As questões novas passam pela revisão de especialista, e **o Claude importa e publica**. O dono confere por amostragem.
+4. **Todos os cargos** entram, porque pode chegar aluno pagante de qualquer vaga.
+
+## Frentes
+
+### A. Refazer simulado (código)
+- Botão REFAZER ESTE SIMULADO no resultado e em "Seus simulados".
+- A refeita é um simulado novo, ligado ao original (`refazDe`). Não dá XP, gemas, ofensiva nem conquista.
+
+### B. Encontrar o conteúdo (código)
+- **B1:** a tela "Matérias do meu edital" mostra todos os temas que o edital pede do cargo, inclusive os ainda não vistos, com TREINAR.
+- **B2:** a trilha intercala as matérias comuns uma seção de cada.
+
+### C. Conteúdo novo (questões autorais)
+
+Regra de isolamento (D64):
+- Conteúdo de uma profissão só vai num **tema próprio** (chave nova em `ASSUNTOS_AUTORAIS_PALMITAL`, com os códigos dos cargos). Nunca vai num tema geral da saúde.
+- Questão autoral sem prova passa pelo foco só pelo tema.
+
+| Lote | Conteúdo | Cargos | Questões |
+|---|---|---|---|
+| C1 | Português: ortografia, concordância nominal, gêneros textuais. Matemática: probabilidade e contagem | todos | ~60 |
+| C2 | Gerais: geografia do Brasil, ética e cidadania, história do Brasil, ciência e tecnologia, atualidades 2026 (mensal) | todos | ~120 |
+| C3 | Ética de cada profissão (CFM, COFEN, CFO, CFN, COFFITO, CFF, CFP, CFMV, CONTER), um tema por conselho | 15 cargos de saúde | ~90 |
+| C4 | SUS e saúde coletiva por nível: Leis 8.080 e 8.142, NOB e NOAS, PNAB, PNPS, imunização, doenças crônicas | saúde | ~120 |
+| C5 | Enfermagem: cálculo de medicação, saúde mental, saúde do trabalhador, nutrição, visita domiciliar, segurança do paciente, Lei 7.498 | 104, 105, 308 | ~110 |
+| C6 | Psicólogo: saúde mental e RAPS. Fisioterapeuta: ortopedia e neurologia | 121, 109 | ~50 |
+| C7 | Agente Sanitário: saneamento, meio ambiente, Código de Saúde do PR | 101 | ~40 |
+| C8 | Técnico de Controle: SIAFIC, TCE-PR e SIM-AM, planejamento estratégico, projetos | 122 a 129 | ~60 |
+| C9 | Fiscal de Tributos: Código Tributário de Palmital, LC 116, LC 123, Lei 8.137 | 108 | ~30 |
+| C10 | Farmácia e ACS: farmacotécnica, Portaria 344, RDC 222, Lei 13.021 | 301, 302, 107 | ~30 |
+| C11 | Pontuais: Radiologia, Arquiteto (CAU, NBRs), Ambiental, Jornalista, Educador Social, Fono (Lei 8.112), Assistente Social (Lei 12.288), Pedreiro, Mecânico, Auxiliar Administrativo | 1 vaga cada | ~150 |
+
+**Total:** ~850 questões, cada uma com explicação, mini-aula, dica e dica de bolso.
+
+**Esteira:**
+- No máximo 2 agentes por vez, em Sonnet.
+- Cada lote segue: escrita → revisão de especialista → importação como rascunho → publicação.
+- `foco:cargo` roda antes e depois, para conferir que nenhum cargo recebe o tema de outro.
+
+Medida de partida: `06-medicao` (temas do edital com menos de 10 questões por cargo), feita com os dados de produção de 13/12/2026.

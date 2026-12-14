@@ -1,0 +1,2 @@
+ALTER TABLE "simulados" ADD COLUMN "refaz_de" uuid;--> statement-breakpoint
+ALTER TABLE "simulados" ADD CONSTRAINT "simulados_refaz_de_simulados_id_fk" FOREIGN KEY ("refaz_de") REFERENCES "public"."simulados"("id") ON DELETE set null ON UPDATE no action;

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
-import { useQueryClient } from '@tanstack/react-query';
+import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { formatarCronometro, minimoRespondidas, type Letra } from '@fuse/shared';
 import type { RespostaSimulado, SimuladoAndamento, SimuladoResultado } from '@fuse/shared/api';
 import { chamar, ErroApi, mensagemDeErro } from '../../api/cliente';
@@ -339,6 +339,33 @@ function formatarPontos(p: number): string {
   return p.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 }
 
+/** D65: refaz com as mesmas questões e o tempo zerado; a nota conta, mas não dá XP nem gemas. */
+function BotaoRefazer({ r }: { r: SimuladoResultado }) {
+  const navegar = useNavigate();
+  const qc = useQueryClient();
+  const refazer = useMutation({
+    mutationFn: () => chamar('simuladoRefazer', { params: { id: r.id }, corpo: { modo: r.modo } }),
+    onSuccess: (sim) => {
+      qc.setQueryData(CHAVES.simulado(sim.id), sim);
+      void qc.invalidateQueries({ queryKey: CHAVES.simulados });
+      navegar(`/simulado/${sim.id}`);
+    },
+  });
+  return (
+    <>
+      {refazer.isError ? (
+        <p className={s.resInfo} role="alert">
+          {mensagemDeErro(refazer.error)}
+        </p>
+      ) : null}
+      <Botao3D variante="roxo" carregando={refazer.isPending} onClick={() => refazer.mutate()}>
+        REFAZER ESTE SIMULADO
+      </Botao3D>
+      <p className={s.resInfo}>Mesmas questões, tempo zerado. A nota conta, mas não dá XP nem gemas.</p>
+    </>
+  );
+}
+
 function Encerrado({ r }: { r: SimuladoResultado }) {
   const navegar = useNavigate();
   const texto =
@@ -357,7 +384,8 @@ function Encerrado({ r }: { r: SimuladoResultado }) {
           próximo simulado.
         </p>
       </section>
-      <Botao3D variante="roxo" onClick={() => navegar('/simulado')}>
+      <BotaoRefazer r={r} />
+      <Botao3D variante="secundario" onClick={() => navegar('/simulado')}>
         FAZER OUTRO SIMULADO
       </Botao3D>
     </Pagina>
@@ -397,7 +425,9 @@ function Corrigido({ r }: { r: SimuladoResultado }) {
         {r.entregaAutomatica ? (
           <p className={s.resInfo}>Entregue automaticamente quando o tempo acabou.</p>
         ) : null}
-        {!r.recompensa ? (
+        {r.refeito ? (
+          <p className={s.resInfo}>Simulado refeito: a nota conta, mas não vale XP nem gemas.</p>
+        ) : !r.recompensa ? (
           <p className={s.resInfo}>
             Menos da metade respondida: este simulado não valeu XP nem ofensiva.
           </p>
@@ -484,7 +514,8 @@ function Corrigido({ r }: { r: SimuladoResultado }) {
           </li>
         ))}
       </ol>
-      <Botao3D variante="roxo" onClick={() => navegar('/simulado')}>
+      <BotaoRefazer r={r} />
+      <Botao3D variante="secundario" onClick={() => navegar('/simulado')}>
         VOLTAR AOS SIMULADOS
       </Botao3D>
     </Pagina>

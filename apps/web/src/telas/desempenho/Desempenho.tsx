@@ -57,9 +57,10 @@ export function separarTemas(temas: readonly Tema[]) {
     forte: [],
     pouco_praticado: [],
   };
-  let naoVistos = 0;
+  // Na ordem da trilha: os temas que o edital do cargo pede vêm primeiro (D54).
+  const naoVistos: Tema[] = [];
   for (const t of temas) {
-    if (t.classe === 'nao_visto') naoVistos++;
+    if (t.classe === 'nao_visto') naoVistos.push(t);
     else grupos[t.classe].push(t);
   }
   for (const c of SECOES) {
@@ -218,16 +219,45 @@ export default function Desempenho() {
             </>
           )}
 
-          {separados && separados.naoVistos > 0 ? (
-            <p className={s.naoVistos}>
-              <IconeTraco nome="livro" tamanho={22} />
-              <span>
-                {plural(separados.naoVistos, 'tema ainda não visto', 'temas ainda não vistos')}
-                {separados.naoVistos === 1
-                  ? ': o treino inteligente e a trilha vão apresentá-lo.'
-                  : ': o treino inteligente e a trilha vão apresentá-los.'}
-              </span>
-            </p>
+          {separados && separados.naoVistos.length > 0 ? (
+            <section aria-labelledby="secao-nao-vistos">
+              <TituloSecao>
+                <span id="secao-nao-vistos">Ainda não estudados</span>
+              </TituloSecao>
+              <p className={s.naoVistos}>
+                <IconeTraco nome="livro" tamanho={22} />
+                <span>
+                  {plural(separados.naoVistos.length, 'tema da sua trilha', 'temas da sua trilha')}{' '}
+                  ainda sem treino. Toque em TREINAR para começar agora, sem esperar a trilha.
+                </span>
+              </p>
+              <ul className={s.temas}>
+                {separados.naoVistos.map((t) => (
+                  <li key={t.assuntoId}>
+                    <article className={s.tema}>
+                      <div className={s.temaTopo}>
+                        <h3 className={s.temaNome}>{t.nome}</h3>
+                        <Chip variante={CHIP_DISCIPLINA[t.disciplina]}>
+                          {NOME_CURTO_DISCIPLINA[t.disciplina]}
+                        </Chip>
+                      </div>
+                      <div className={s.temaRodape}>
+                        <span className={s.temaQuestoes}>Ainda não estudado</span>
+                        <Botao3D
+                          variante="secundario"
+                          compacto
+                          bloco={false}
+                          onClick={() => navegar(`/reforco/praticar?assunto=${t.assuntoId}`)}
+                          aria-label={`Treinar ${t.nome}`}
+                        >
+                          TREINAR
+                        </Botao3D>
+                      </div>
+                    </article>
+                  </li>
+                ))}
+              </ul>
+            </section>
           ) : null}
         </>
       )}

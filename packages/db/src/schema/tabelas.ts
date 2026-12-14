@@ -5,6 +5,7 @@
 import { sql } from 'drizzle-orm';
 import {
   boolean,
+  type AnyPgColumn,
   check,
   date,
   index,
@@ -836,6 +837,8 @@ export const simulados = pgTable(
     /** D48: tempo de tela do treino. */
     msUsados: integer('ms_usados').notNull().default(0),
     ultimoSinalEm: ts('ultimo_sinal_em'),
+    /** D65: simulado refeito (mesmas questões) a partir deste: dá nota, mas não XP, gemas, ofensiva nem conquista. */
+    refazDe: uuid('refaz_de').references((): AnyPgColumn => simulados.id, { onDelete: 'set null' }),
   },
   (t) => [
     index('simulados_usuario_iniciado_idx').on(t.usuarioId, t.iniciadoEm),

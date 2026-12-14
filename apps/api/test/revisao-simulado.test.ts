@@ -348,6 +348,70 @@ describe('simulado (PRD 5.14)', () => {
     expect(conq.map((c) => c.codigo)).not.toContain('primeiro_simulado');
   });
 
+  it('refazer: mesmas questões, tempo zerado, nota e revisão, mas sem XP nem gemas (D65)', async () => {
+    const a = await t.alunoPago();
+    t.relogio.definir('2026-12-20T08:00:00-03:00');
+    const s = (
+      await t.chamar('simuladoCriar', {
+        cookie: a.cookie,
+        corpo: { cargoId: (await cargoAdm()).id },
+      })
+    ).json();
+    // Ainda aberto: refazer devolve o próprio simulado aberto, sem criar outro.
+    const aberto = await t.chamar('simuladoRefazer', {
+      cookie: a.cookie,
+      params: { id: s.id },
+      corpo: {},
+    });
+    expect(aberto.json().id).toBe(s.id);
+    await responder(a.cookie, s, 25);
+    const primeiro = (
+      await t.chamar('simuladoEntregar', { cookie: a.cookie, params: { id: s.id } })
+    ).json();
+    expect(primeiro).toMatchObject({ recompensa: true, refeito: false });
+    const antes = await usuario(t, a.id);
+
+    t.relogio.avancar(3600_000);
+    const r = await t.chamar('simuladoRefazer', {
+      cookie: a.cookie,
+      params: { id: s.id },
+      corpo: {},
+    });
+    expect(r.statusCode, r.body).toBe(200);
+    const novo = r.json();
+    expect(novo.id).not.toBe(s.id);
+    expect(novo.questoes.map((q: { questao: { id: string } }) => q.questao.id)).toEqual(
+      s.questoes.map((q: { questao: { id: string } }) => q.questao.id),
+    );
+    expect(novo.respostas).toEqual({});
+    expect(novo.msRestantes).toBe(4 * 3600_000);
+    await responder(a.cookie, novo, 30);
+    const fim = (
+      await t.chamar('simuladoEntregar', { cookie: a.cookie, params: { id: novo.id } })
+    ).json();
+    expect(fim).toMatchObject({
+      situacao: 'corrigido',
+      refeito: true,
+      recompensa: false,
+      acertos: 30,
+      xpGanho: 0,
+    });
+    const depois = await usuario(t, a.id);
+    expect(depois.xpTotal).toBe(antes.xpTotal);
+    expect(depois.gemas).toBe(antes.gemas);
+    const h = (await t.chamar('simuladosListar', { cookie: a.cookie })).json();
+    expect(h.itens.map((i: { refeito: boolean }) => i.refeito)).toEqual([true, false]);
+
+    // Simulado de outro aluno: não encontrado.
+    const b = await t.alunoPago();
+    const alheio = await t.chamar('simuladoRefazer', {
+      cookie: b.cookie,
+      params: { id: s.id },
+      corpo: {},
+    });
+    expect(alheio.statusCode).toBe(404);
+  });
+
   it('descartar fecha sem nota e sem gabarito e libera um novo simulado (D48)', async () => {
     const a = await t.alunoPago();
     t.relogio.definir('2026-12-17T08:00:00-03:00');

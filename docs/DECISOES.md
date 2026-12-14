@@ -711,3 +711,11 @@ Cada banca cobra de um jeito: FAU e FGV usam 5 alternativas, várias bancas muni
 - **Simulado:** edital e profissão, depois edital e foco, depois o foco. A área inteira só entra se nada disso bastar, o que não acontece em nenhum dos 49 cargos.
 - **Limites:** o worker de lembretes conta as revisões sem o foco, então o número do aviso pode ficar maior que o da tela enquanto houver revisão antiga na fila. `foco:cargo --revisoes --confirmar` limpa.
 - **Outra banca:** em 13/12/2026 a produção só tem provas da FAU, e o filtro do concurso (D58) deixa Palmital só com ela.
+
+## D65. Refazer simulado, trilha alternada e temas não estudados no Desempenho (13/12/2026, pedido do dono)
+- **Pedido:** relato de aluna (Médico Clínico Geral): queria refazer simulados e não achava a história de Palmital, que o edital cobra.
+- **Refazer simulado:** `POST /simulados/:id/refazer` (guarda `acesso`) cria outro simulado com as mesmas questões e o tempo zerado (`simulados.refaz_de`). Dá nota e manda os erros para a revisão, mas **não dá XP, gemas, ofensiva nem conquista** (decisão do dono: senão dava para refazer só para subir na liga). O botão fica no resultado de qualquer simulado entregue; a lista marca "refeito".
+- **Trilha alternada:** as matérias comuns (Português, Matemática, Conhecimentos Gerais) alternam seção por seção, em vez de uma matéria inteira depois da outra (decisão do dono). Assim a história e as leis de Palmital (já publicadas) aparecem cedo. A mesma unidade pode voltar em vários trechos da trilha.
+- **Desempenho:** os temas da trilha ainda não estudados aparecem em lista, cada um com TREINAR (treino por tema, só para quem pagou).
+- **Conteúdo novo** (temas de cada profissão e matérias do edital): entra como rascunho e só é publicado depois de revisado.
+

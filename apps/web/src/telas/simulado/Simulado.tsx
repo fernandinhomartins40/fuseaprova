@@ -228,6 +228,7 @@ export default function Simulado() {
                         : `${it.acertos} de ${it.totalQuestoes}`}{' '}
                       · {duracaoCurta(it.tempoGastoMs)}
                       {it.modo === 'treino' ? ' · treino' : ''}
+                      {it.refeito ? ' · refeito' : ''}
                     </span>
                   </span>
                   <span

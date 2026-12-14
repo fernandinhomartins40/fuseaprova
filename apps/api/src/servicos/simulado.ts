@@ -254,6 +254,52 @@ export async function criarSimulado(
   });
 }
 
+/**
+ * D65: refaz um simulado entregue com as mesmas questões, a mesma distribuição e o tempo zerado. A
+ * nota conta e os erros vão para a revisão, mas não há XP, gemas, ofensiva nem conquista (refazer
+ * não vira atalho na liga). Se houver um simulado aberto, devolve esse, como ao criar.
+ */
+export async function refazerSimulado(
+  deps: Deps,
+  u: Usuario,
+  simuladoId: string,
+  agora: Date,
+  modo?: ModoSimulado,
+): Promise<SimuladoAndamento> {
+  await entregarExpirados(deps, u.id, agora);
+  return deps.db.transaction(async (db) => {
+    await travarUsuario(db, u.id);
+    const [aberto] = await db
+      .select()
+      .from(simulados)
+      .where(and(eq(simulados.usuarioId, u.id), isNull(simulados.entregueEm)))
+      .limit(1);
+    if (aberto) return andamento(db, aberto, agora);
+    const [original] = await db
+      .select()
+      .from(simulados)
+      .where(and(eq(simulados.id, simuladoId), eq(simulados.usuarioId, u.id)));
+    if (!original) throw falha('nao_encontrado', 'Simulado não encontrado.');
+    const m = modo ?? original.modo;
+    const [s] = await db
+      .insert(simulados)
+      .values({
+        usuarioId: u.id,
+        cargoId: original.cargoId,
+        questoes: original.questoes,
+        distribuicao: original.distribuicao,
+        respostas: {},
+        iniciadoEm: agora,
+        terminaEm: prazoDoSimulado(m, agora),
+        modo: m,
+        ultimoSinalEm: m === 'treino' ? agora : null,
+        refazDe: original.id,
+      })
+      .returning();
+    return andamento(db, s!, agora);
+  });
+}
+
 export async function andamento(db: Db, s: Simulado, agora: Date): Promise<SimuladoAndamento> {
   const mapa = await carregarQuestoes(db, s.questoes);
   const { dist } = distribuicaoDe(s);
@@ -287,6 +333,7 @@ export async function resultado(db: Db, s: Simulado): Promise<SimuladoResultado>
     situacao,
     respondidas: respondidasDe(s),
     recompensa: s.recompensa,
+    refeito: s.refazDe !== null,
     iniciadoEm: iso(s.iniciadoEm),
     entregueEm: iso(s.entregueEm ?? s.terminaEm),
     entregaAutomatica: s.entregaAutomatica,
@@ -377,8 +424,10 @@ export async function entregar(
         ? s.terminaEm
         : agora;
     const fechamento = { entregueEm, entregaAutomatica: auto, msUsados };
-    const recompensa = respondidasDe(s) >= minimoRespondidas(s.questoes.length);
-    if (auto && !recompensa) {
+    const metade = respondidasDe(s) >= minimoRespondidas(s.questoes.length);
+    // D65: o refeito dá nota e manda os erros para a revisão, mas não XP, gemas, ofensiva nem conquista.
+    const recompensa = metade && s.refazDe === null;
+    if (auto && !metade) {
       const [fechado] = await tx
         .update(simulados)
         .set({ ...fechamento, situacao: 'nao_concluido', recompensa: false })
@@ -632,6 +681,7 @@ export async function historico(deps: Deps, u: Usuario, agora: Date) {
           acertos: nota.acertos,
           totalQuestoes: nota.totalQuestoes,
           tempoGastoMs: tempoGastoDe(s),
+          refeito: s.refazDe !== null,
         };
       }),
   };
