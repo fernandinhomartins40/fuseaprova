@@ -47,3 +47,26 @@ export async function comentariosDoSorteio(cfg: Cfg, post: string, fetchFn?: typ
     .map((c) => `${c.autor}: ${c.texto!.replace(/\s*\n\s*/g, ' ')}`);
   return { texto: linhas.join('\n'), total: linhas.length };
 }
+
+type PerfilMcp = { usuario: string; nome: string | null; foto: string | null };
+const HOST_FOTO = /(^|\.)(cdninstagram\.com|fbcdn\.net)$/;
+
+/** Baixa a foto do CDN da Meta e devolve embutida; qualquer falha vira null (o vídeo usa as iniciais). */
+async function fotoEmbutida(url: string | null, fetchFn: typeof fetch): Promise<string | null> {
+  try {
+    if (!url || !HOST_FOTO.test(new URL(url).hostname)) return null;
+    const res = await fetchFn(url, { signal: AbortSignal.timeout(15_000) });
+    const tipo = res.headers.get('content-type') ?? '';
+    if (!res.ok || !tipo.startsWith('image/')) return null;
+    const bytes = Buffer.from(await res.arrayBuffer());
+    if (bytes.length > 2_000_000) return null;
+    return `data:${tipo.split(';')[0]};base64,${bytes.toString('base64')}`;
+  } catch {
+    return null;
+  }
+}
+
+export async function perfisDoSorteio(cfg: Cfg, usuarios: string[], fetchFn: typeof fetch = fetch) {
+  const lista = (await chamar(cfg, 'perfis_instagram', { conta: CONTA_SORTEIO, usuarios }, fetchFn)) as PerfilMcp[];
+  return Promise.all(lista.map(async (p) => ({ usuario: p.usuario, nome: p.nome, foto: await fotoEmbutida(p.foto, fetchFn) })));
+}

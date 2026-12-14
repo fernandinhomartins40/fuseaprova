@@ -23,3 +23,15 @@ export const SorteioComentariosResposta = z.object({
   texto: z.string(),
   total: z.number().int(),
 });
+
+export const SorteioPerfisQuery = z.object({
+  /** Perfis separados por vírgula (até 10). */
+  usuarios: z.string().regex(/^[a-z0-9._]{1,30}(,[a-z0-9._]{1,30}){0,9}$/i, 'Perfis inválidos.'),
+});
+export const SorteioPerfil = z.object({
+  usuario: z.string(),
+  nome: z.string().nullable(),
+  /** Foto já embutida (data:image/...), para o vídeo poder desenhar sem bloqueio de outro site. */
+  foto: z.string().nullable(),
+});
+export const SorteioPerfisResposta = z.object({ itens: z.array(SorteioPerfil) });

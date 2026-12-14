@@ -33,3 +33,26 @@ describe('sorteio pelo Instagram (D51)', () => {
     await expect(postsDoSorteio({ ...CFG, chave: '' })).rejects.toThrow(/painel de campanhas/);
   });
 });
+
+describe('fotos dos sorteados', () => {
+  it('embute a foto do CDN da Meta e recusa outro site', async () => {
+    const { perfisDoSorteio } = await import('../src/servicos/sorteioInstagram.js');
+    const fetchFn = (async (url: string) => {
+      if (String(url).startsWith('http://painel'))
+        return new Response(
+          JSON.stringify({ result: { content: [{ text: JSON.stringify([
+            { usuario: 'ana', nome: 'Ana', foto: 'https://scontent.cdninstagram.com/a.jpg' },
+            { usuario: 'bia', nome: null, foto: 'https://malicioso.com/x.jpg' },
+            { usuario: 'caio', nome: null, foto: null },
+          ]) }] } }),
+        );
+      return new Response(new Uint8Array([1, 2, 3]), { headers: { 'content-type': 'image/jpeg' } });
+    }) as unknown as typeof fetch;
+    const r = await perfisDoSorteio(CFG, ['ana', 'bia', 'caio'], fetchFn);
+    expect(r).toEqual([
+      { usuario: 'ana', nome: 'Ana', foto: 'data:image/jpeg;base64,AQID' },
+      { usuario: 'bia', nome: null, foto: null },
+      { usuario: 'caio', nome: null, foto: null },
+    ]);
+  });
+});

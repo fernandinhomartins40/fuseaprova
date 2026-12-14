@@ -1737,6 +1737,15 @@ export const ROTAS = {
     resposta: so.SorteioPostsResposta,
     limite: LIMITE_SUPER,
   }),
+  superSorteioPerfis: rota({
+    metodo: 'GET',
+    caminho: '/super/sorteio/perfis',
+    guarda: 'superadmin',
+    descricao: 'D51: nome e foto dos sorteados (contas profissionais), para o vídeo do sorteio.',
+    query: so.SorteioPerfisQuery,
+    resposta: so.SorteioPerfisResposta,
+    limite: LIMITE_SUPER,
+  }),
   superSorteioComentarios: rota({
     metodo: 'GET',
     caminho: '/super/sorteio/posts/:post/comentarios',

@@ -12,7 +12,7 @@ import { Botao, CampoArea, Marcar, Selo, estilos as a } from '../../admin/compon
 import { textoDoErro } from '../acoes';
 import { Pagina } from '../componentes';
 import { aleatorioSeguro, apurar, sortear } from '../apuracao';
-import { ALTURA, LARGURA, desenhar, duracaoSorteio, nomesDoGiro, quadroEm } from '../reelsSorteio';
+import { ALTURA, LARGURA, desenhar, duracaoSorteio, quadroEm, type Imagens, type Perfil } from '../reelsSorteio';
 import s from './Sorteio.module.css';
 
 const CHAVE = 'fuse-sorteio';
@@ -31,7 +31,7 @@ function ler(): Salvo {
 
 export default function Sorteio() {
   const [d, setD] = useState<Salvo>(ler);
-  const [show, setShow] = useState<{ nomes: string[]; ganhadores: string[]; teste: boolean } | null>(null);
+  const [show, setShow] = useState<{ ganhadores: string[]; teste: boolean } | null>(null);
   useEffect(() => {
     try {
       localStorage.setItem(CHAVE, JSON.stringify(d));
@@ -67,8 +67,7 @@ export default function Sorteio() {
   function rodar(teste: boolean) {
     const ganhadores = sortear(aptos, PREMIOS, aleatorioSeguro);
     if (!teste) setD((x) => ({ ...x, ganhadores }));
-    // Congela os nomes: uma atualização da lista durante a animação não pode recomeçar o sorteio.
-    setShow({ nomes: aptos.map((p) => p.usuario), ganhadores, teste });
+    setShow({ ganhadores, teste });
   }
 
   return (
@@ -131,7 +130,7 @@ export default function Sorteio() {
 
         <section className={s.bloco} aria-label="Sortear">
           <h2 className={s.titulo}>3. Sortear</h2>
-          <p className={a.suave}>Um toque faz tudo: conta, gira e mostra o 1º, o 2º e o 3º ganhador. O vídeo (1080×1920) baixa sozinho no fim. Ninguém ganha duas vezes.</p>
+          <p className={a.suave}>Um toque faz tudo: conta 3-2-1 e mostra o 1º, o 2º e o 3º ganhador, com a foto, e fecha no pódio. O vídeo (1080×1920) baixa sozinho no fim. Ninguém ganha duas vezes.</p>
           <div className={s.botoes}>
             <Botao disabled={aptos.length === 0} onClick={() => rodar(true)}>
               Testar (não vale)
@@ -147,29 +146,63 @@ export default function Sorteio() {
         </section>
       </div>
 
-      {show ? <Show nomes={show.nomes} ganhadores={show.ganhadores} teste={show.teste} aoFechar={() => setShow(null)} /> : null}
+      {show ? <Show ganhadores={show.ganhadores} teste={show.teste} aoFechar={() => setShow(null)} /> : null}
     </Pagina>
   );
 }
 
+function carregarImagem(src: string): Promise<HTMLImageElement | null> {
+  return new Promise((ok) => {
+    const i = new Image();
+    i.onload = () => ok(i);
+    i.onerror = () => ok(null);
+    i.src = src;
+  });
+}
+
+const carregarMarca = async (): Promise<Imagens> => {
+  const [logo, capiFesta, capiTorcida, coroa] = await Promise.all(
+    ['logo', 'capi-celebrando', 'capi-incentivando', 'icone-coroa'].map((n) => carregarImagem(`/lp/assets/img/${n}.webp`)),
+  );
+  return { logo: logo!, capiFesta: capiFesta!, capiTorcida: capiTorcida!, coroa: coroa! };
+};
+
+/** Nome e foto (contas profissionais) dos sorteados; sem foto, o vídeo desenha as iniciais. */
+async function carregarPerfis(ganhadores: string[]): Promise<Map<string, Perfil>> {
+  const mapa = new Map<string, Perfil>();
+  try {
+    const r = await api('superSorteioPerfis', { query: { usuarios: ganhadores.join(',') } });
+    await Promise.all(r.itens.map(async (p) => mapa.set(p.usuario, { nome: p.nome, foto: p.foto ? await carregarImagem(p.foto) : null })));
+  } catch {
+    /* sem a API: segue com as iniciais */
+  }
+  return mapa;
+}
+
 /** Tela cheia com o canvas 1080×1920: anima sozinho e grava o próprio canvas (não a tela). */
-function Show({ nomes, ganhadores, teste, aoFechar }: { nomes: string[]; ganhadores: string[]; teste: boolean; aoFechar: () => void }) {
+function Show({ ganhadores, teste, aoFechar }: { ganhadores: string[]; teste: boolean; aoFechar: () => void }) {
   const tela = useRef<HTMLCanvasElement>(null);
   const [video, setVideo] = useState<{ url: string; nome: string } | null>(null);
   const [erro, setErro] = useState('');
+  const [pronto, setPronto] = useState(false);
 
   useEffect(() => {
     const canvas = tela.current!;
     const c = canvas.getContext('2d')!;
-    const giros = nomesDoGiro(nomes, ganhadores, aleatorioSeguro);
     const total = duracaoSorteio(ganhadores.length);
     let quadro = 0;
     let parado = false;
     let rec: MediaRecorder | null = null;
 
     void (async () => {
-      await Promise.all(["800 60px 'Baloo 2'", "900 60px 'Baloo 2'", "700 60px 'Baloo 2'"].map((f) => document.fonts.load(f).catch(() => null)));
+      // Antes de gravar: fontes, marca (logo, Capi, coroa) e as fotos dos sorteados pela API.
+      const [, img, perfis] = await Promise.all([
+        Promise.all(["800 60px 'Baloo 2'", "900 60px 'Baloo 2'", "700 60px 'Baloo 2'"].map((f) => document.fonts.load(f).catch(() => null))),
+        carregarMarca(),
+        carregarPerfis(ganhadores),
+      ]);
       if (parado) return;
+      setPronto(true);
       try {
         const tipo = ['video/mp4;codecs=avc1.42E01E', 'video/mp4', 'video/webm;codecs=vp9', 'video/webm'].find((t) => MediaRecorder.isTypeSupported(t));
         rec = new MediaRecorder(canvas.captureStream(30), { mimeType: tipo, videoBitsPerSecond: 10_000_000 });
@@ -194,7 +227,7 @@ function Show({ nomes, ganhadores, teste, aoFechar }: { nomes: string[]; ganhado
       const passo = (agora: number) => {
         if (parado) return;
         const t = (agora - inicio) / 1000;
-        desenhar(c, quadroEm(Math.min(t, total), ganhadores, giros), ganhadores, t, teste);
+        desenhar(c, quadroEm(Math.min(t, total), ganhadores), ganhadores, t, teste, perfis, img);
         if (t < total + 0.3) quadro = requestAnimationFrame(passo);
         else if (rec?.state === 'recording') rec.stop();
       };
@@ -206,7 +239,7 @@ function Show({ nomes, ganhadores, teste, aoFechar }: { nomes: string[]; ganhado
       cancelAnimationFrame(quadro);
       if (rec?.state === 'recording') rec.stop();
     };
-  }, [nomes, ganhadores, teste]);
+  }, [ganhadores, teste]);
 
   useEffect(() => () => void (video && URL.revokeObjectURL(video.url)), [video]);
 
@@ -220,7 +253,7 @@ function Show({ nomes, ganhadores, teste, aoFechar }: { nomes: string[]; ganhado
             Baixar o vídeo de novo
           </a>
         ) : (
-          <span className={s.gravando}>● Gravando o vídeo…</span>
+          <span className={s.gravando}>{pronto ? '● Gravando o vídeo…' : 'Buscando as fotos dos sorteados…'}</span>
         )}
         <button type="button" className={s.fechar} onClick={aoFechar}>
           Fechar
