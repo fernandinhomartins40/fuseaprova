@@ -25,9 +25,48 @@ function ler(): Salvo {
   }
 }
 
+/** Grava a aba (ou a tela escolhida) e baixa um .webm ao parar, para montar o motion depois. */
+function useGravacao() {
+  const [gravando, setGravando] = useState(false);
+  const rec = useRef<MediaRecorder | null>(null);
+  async function iniciar() {
+    try {
+      const fluxo = await navigator.mediaDevices.getDisplayMedia({
+        video: { frameRate: 60, width: { ideal: 1920 }, height: { ideal: 1080 } },
+        audio: false,
+        preferCurrentTab: true,
+      } as DisplayMediaStreamOptions);
+      const tipo = ['video/webm;codecs=vp9', 'video/webm;codecs=vp8', 'video/webm'].find((t) => MediaRecorder.isTypeSupported(t));
+      const r = new MediaRecorder(fluxo, { mimeType: tipo, videoBitsPerSecond: 12_000_000 });
+      const partes: Blob[] = [];
+      r.ondataavailable = (e) => e.data.size && partes.push(e.data);
+      r.onstop = () => {
+        fluxo.getTracks().forEach((t) => t.stop());
+        const url = URL.createObjectURL(new Blob(partes, { type: 'video/webm' }));
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = `sorteio-${new Date().toISOString().slice(0, 16).replace(':', 'h')}.webm`;
+        link.click();
+        setTimeout(() => URL.revokeObjectURL(url), 60_000);
+        setGravando(false);
+      };
+      // "Parar compartilhamento" do navegador também encerra e baixa.
+      fluxo.getVideoTracks()[0]?.addEventListener('ended', () => r.state !== 'inactive' && r.stop());
+      r.start(1000);
+      rec.current = r;
+      setGravando(true);
+    } catch {
+      setGravando(false); // cancelou a escolha da tela
+    }
+  }
+  const parar = () => rec.current?.state === 'recording' && rec.current.stop();
+  return { gravando, iniciar, parar };
+}
+
 export default function Sorteio() {
   const [d, setD] = useState<Salvo>(ler);
   const [roleta, setRoleta] = useState(false);
+  const gravacao = useGravacao();
   useEffect(() => {
     try {
       localStorage.setItem(CHAVE, JSON.stringify(d));
@@ -106,6 +145,11 @@ export default function Sorteio() {
           Sortear os {PREMIOS} ganhadores
         </Botao>
         {d.ganhadores.length ? <Botao onClick={() => setRoleta(true)}>Ver a roleta de novo</Botao> : null}
+        {gravacao.gravando ? (
+          <Botao onClick={gravacao.parar}>⏹ Parar e baixar a gravação</Botao>
+        ) : (
+          <Botao onClick={() => void gravacao.iniciar()}>⏺ Gravar tela</Botao>
+        )}
         <Botao onClick={() => window.confirm('Apagar a apuração deste navegador?') && setD(VAZIO)}>Limpar</Botao>
       </div>
       {d.ganhadores.length ? (
@@ -141,7 +185,9 @@ function Roleta({ nomes, ganhadores, aoFechar }: { nomes: string[]; ganhadores: 
         setRodada((r) => r + 1);
         return;
       }
-      setNome(nomes[Math.floor(Math.random() * nomes.length)] ?? alvo);
+      // Quem já ganhou não aparece mais girando: cada rodada só mostra quem ainda concorre.
+      const naUrna = nomes.filter((n) => !ganhadores.slice(0, rodada).includes(n));
+      setNome(naUrna[Math.floor(Math.random() * naUrna.length)] ?? alvo);
       // freia como objeto real: o intervalo cresce no fim
       timer.current = window.setTimeout(passo, 40 + 520 * (k / passos) ** 3);
     };

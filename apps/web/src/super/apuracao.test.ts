@@ -41,3 +41,15 @@ describe('apuração do sorteio (D51)', () => {
     expect(sortear(lista, 1, () => 0.99)).toEqual(['b']);
   });
 });
+
+describe('urna só com quem comentou', () => {
+  it('os amigos marcados nunca são sorteados, e ninguém ganha duas vezes', () => {
+    const lista = apurar('ana: @b1 @b2 @b3\nana: @b4 @b5 @b6\nbia: @c1 @c2 @c3\ncaio: @ana @bia @d1', '@fuseaprova');
+    expect(lista.map((p) => p.usuario).sort()).toEqual(['ana', 'bia', 'caio']);
+    for (let i = 0; i < 50; i++) {
+      const g = sortear(lista, 3, Math.random);
+      expect(new Set(g).size).toBe(3);
+      expect(g.every((u) => ['ana', 'bia', 'caio'].includes(u))).toBe(true);
+    }
+  });
+});
