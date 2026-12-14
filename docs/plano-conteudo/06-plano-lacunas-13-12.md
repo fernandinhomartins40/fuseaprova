@@ -54,3 +54,22 @@ Regra de isolamento (D64):
 - `foco:cargo` roda antes e depois, para conferir que nenhum cargo recebe o tema de outro.
 
 Medida de partida: `06-medicao` (temas do edital com menos de 10 questões por cargo), feita com os dados de produção de 13/12/2026.
+
+## Andamento (14/12/2026)
+
+A sessão de 13/12 parou no limite de uso. A de 14/12 retomou:
+
+- **A e B (código):** prontos, commit c269575 (D65), no ar com o deploy de 14/12. A amostra grátis exata de 20 (D66) foi junto.
+- **Apps 1.4.0:** iOS pelo workflow `app-ios.yml` e envio à revisão pela API; Android em AAB para o dono enviar (o Fuse Aprova não está na chave do Google Play).
+- **C1:** 4 temas comuns escritos (ortografia 20, concordância nominal 15, gêneros textuais 15, probabilidade 15). Em revisão de especialista.
+- **C2:** 4 de 5 escritos (geografia, ética e cidadania, história do Brasil, ciência e tecnologia; 20 cada). Em revisão. **Falta Atualidades (40)**, só com fato confirmado na web.
+- **C3:** ética de 12 profissões escrita (118 questões). Em revisão.
+- **C4 a C11:** não começados.
+
+Esteira de cada lote:
+1. Escrita (os prompts dos lotes C1-C2 e C3 de 13/12 são o modelo).
+2. Validador: `cd packages/shared && npx tsx <validar-autorais.ts> <arquivo>`.
+3. Revisão de especialista, que gera `REVISAO-ESPECIALISTA.md` na pasta.
+4. Importação como rascunho: `pnpm --filter @fuse/api cli autorais:importar <pasta> --confirmar` na produção.
+5. Publicação.
+6. `foco:cargo` para conferir.
