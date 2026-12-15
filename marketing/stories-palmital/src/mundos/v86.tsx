@@ -18,7 +18,7 @@ const AZUL_IOS = '#0A84FF';
 const VERDE_PLAY = '#01875F';
 
 /* Logos oficiais em 3D: cópias escurecidas atrás dão a espessura; brilho recortado pela forma do logo ---- */
-const Logo3D: React.FC<{ src: string; x: number; y: number; tamanho: number; em: number; fase?: number; prof?: number }> = ({ src, x, y, tamanho, em, fase = 0, prof = 2.4 }) => {
+const Logo3D: React.FC<{ src: string; x: number; y: number; tamanho: number; em: number; fase?: number; prof?: number; raio?: number }> = ({ src, x, y, tamanho, em, fase = 0, prof = 2.4, raio = 0 }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   if (f < em - 1) return null;
@@ -32,10 +32,10 @@ const Logo3D: React.FC<{ src: string; x: number; y: number; tamanho: number; em:
       <div style={{ position: 'absolute', left: tamanho * 0.12, right: tamanho * 0.12, bottom: -tamanho * 0.2, height: tamanho * 0.12, borderRadius: '50%', background: 'rgba(0,0,0,0.42)', filter: 'blur(24px)', transform: `scale(${m})` }} />
       <div style={{ position: 'absolute', inset: 0, transformStyle: 'preserve-3d', transform: `scale(${0.3 + 0.7 * m}) rotateX(${rx}deg) rotateY(${ry}deg) translateY(${Math.sin(f / 25 + fase) * 10}px)` }}>
         {Array.from({ length: 14 }, (_, i) => (
-          <Img key={i} src={url} style={{ position: 'absolute', inset: 0, width: tamanho, height: tamanho, objectFit: 'contain', filter: `brightness(${0.32 + i * 0.012})`, transform: `translateZ(${-(i + 1) * prof}px)` }} />
+          <Img key={i} src={url} style={{ position: 'absolute', inset: 0, width: tamanho, height: tamanho, objectFit: 'contain', borderRadius: raio * tamanho, filter: `brightness(${0.32 + i * 0.012})`, transform: `translateZ(${-(i + 1) * prof}px)` }} />
         ))}
-        <Img src={url} style={{ position: 'absolute', inset: 0, width: tamanho, height: tamanho, objectFit: 'contain' }} />
-        <div style={{ position: 'absolute', inset: 0, WebkitMaskImage: `url(${url})`, WebkitMaskSize: 'contain', WebkitMaskRepeat: 'no-repeat', WebkitMaskPosition: 'center', background: `linear-gradient(115deg, transparent ${brilho - 18}%, rgba(255,255,255,0.55) ${brilho}%, transparent ${brilho + 18}%), linear-gradient(160deg, rgba(255,255,255,0.25), transparent 45%)` }} />
+        <Img src={url} style={{ position: 'absolute', inset: 0, width: tamanho, height: tamanho, objectFit: 'contain', borderRadius: raio * tamanho }} />
+        <div style={{ position: 'absolute', inset: 0, WebkitMaskImage: `url(${url})`, WebkitMaskSize: 'contain', WebkitMaskRepeat: 'no-repeat', WebkitMaskPosition: 'center', borderRadius: raio * tamanho, background: `linear-gradient(115deg, transparent ${brilho - 18}%, rgba(255,255,255,0.55) ${brilho}%, transparent ${brilho + 18}%), linear-gradient(160deg, rgba(255,255,255,0.25), transparent 45%)` }} />
       </div>
     </div>
   );
@@ -414,7 +414,7 @@ const Gancho: React.FC<PropsCena> = ({ falas }) => {
   return (
     <FundoMarca a={AMB.petroleo}>
       <Titulo texto="Como baixar / o *aplicativo*" em={a.ini - 8} tamanho={112} />
-      <Logo3D src="img/app/icone.png" x={540} y={1080} tamanho={360} em={a.ini + 4} prof={2.6} />
+      <Logo3D src="img/app/icone.png" raio={0.225} x={540} y={1080} tamanho={360} em={a.ini + 4} prof={2.6} />
       <Logo3D src="img/app/logo-appstore.svg" x={230} y={1420} tamanho={250} em={celular - 12} fase={1.2} />
       <Logo3D src="img/app/logo-googleplay.svg" x={860} y={1420} tamanho={230} em={celular - 4} fase={2.6} prof={3} />
       <Selo em={gratuito} texto="GRÁTIS" x={540} y={1660} />
@@ -633,7 +633,7 @@ const Fecho: React.FC<PropsCena> = ({ falas }) => {
       <Titulo texto="*Pronto!* / Bons estudos." em={a.ini} tamanho={112} />
       <Aparelho tipo="iphone" x={320} y={1230} largura={380} em={a.ini} de="esquerda" giro={14} telas={[{ em: 0, src: 'telas/real-trilha.png' }]} />
       <Aparelho tipo="android" x={760} y={1260} largura={380} em={a.ini + 6} de="direita" giro={-14} telas={[{ em: 0, src: 'telas/real-inicio.png' }]} />
-      <Logo3D src="img/app/icone.png" x={540} y={1700} tamanho={180} em={quando(a, 'estudar')} />
+      <Logo3D src="img/app/icone.png" raio={0.225} x={540} y={1700} tamanho={180} em={quando(a, 'estudar')} />
       <Efeito nome="whoosh" em={a.ini} volume={0.4} />
       <Efeito nome="ding" em={quando(a, 'estudar')} volume={0.35} />
     </FundoMarca>

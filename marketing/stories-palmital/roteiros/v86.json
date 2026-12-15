@@ -11,8 +11,6 @@
     "speed": 1.05
   },
   "pronuncia": {
-    "Fuse": "Fúzi",
-    "Aprova": "Aprôva",
     "App Store": "Ép Istór",
     "Google Play": "Gúgou Plêi",
     "iPhone": "Aifôni"
@@ -41,5 +39,9 @@
     "fecho": [
       "Pronto! Agora é só estudar pelo aplicativo, onde você estiver."
     ]
+  },
+  "sementes": {
+    "android:1": 777,
+    "gratis:1": 2027
   }
 }
