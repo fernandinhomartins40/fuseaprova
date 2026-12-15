@@ -93,3 +93,9 @@ blockquote { margin: .5rem 0; padding-left: 1rem; border-left: 4px solid var(--b
   .lp-hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2rem; align-items: center; }
   .lp-hero-img { order: 2; margin: 0; }
 }
+
+/* O dono não quer a apostila em PDF (compartilhamento): imprimir ou "salvar como PDF" sai só com este aviso. */
+@media print {
+  body * { display: none !important; }
+  body::after { content: "A Apostila Certa é para ler no site: apostilacerta.com"; display: block; padding: 2rem; font: 16px sans-serif; }
+}
