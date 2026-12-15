@@ -37,6 +37,7 @@ export async function enviarEmailsVolta(
     .leftJoin(concursos, eq(concursos.id, usuarios.concursoId))
     .where(
       and(
+        eq(usuarios.marca, 'fuse'), // D68: a apostila (segunda marca) não recebe nada do Fuse Aprova
         eq(usuarios.acesso, true),
         eq(usuarios.notificacoes, true),
         isNotNull(usuarios.lembreteHora),

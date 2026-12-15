@@ -1,8 +1,8 @@
 apply plugin: 'com.android.application'
 
-// Versão vinda do CI (APP_VERSION_CODE = nº da execução; APP_VERSION_NAME = package.json).
+// Versão vinda do CI (APP_VERSION_CODE = nº da execução; APP_VERSION_NAME = entrada "versao" do workflow, padrão = package.json).
 def versaoCodigo = (System.getenv('APP_VERSION_CODE') ?: '1') as Integer
-def versaoNome = System.getenv('APP_VERSION_NAME') ?: '1.0.0'
+def versaoNome = System.getenv('APP_VERSION_NAME') ?: '1.5.0'
 
 // Assinatura de release (Play Store): keystore e senhas só em variáveis de ambiente / secrets
 // do GitHub, nunca no repositório (docs/APP-MOBILE.md).

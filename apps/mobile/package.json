@@ -1,6 +1,6 @@
 {
   "name": "@fuse/mobile",
-  "version": "1.0.0",
+  "version": "1.5.0",
   "private": true,
   "type": "module",
   "description": "App nativo (Android e iOS) do painel do aluno: Capacitor sobre o build 'app' do @fuse/web.",

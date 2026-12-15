@@ -120,6 +120,7 @@ export async function enviarLembretes(db: Db, enviador: EnviadorPush, agora: Dat
     .where(
       and(
         inArray(usuarios.lembreteHora, horariosDaRodada(agora)),
+        eq(usuarios.marca, 'fuse'), // D68: a apostila (segunda marca) não recebe nada do Fuse Aprova
         eq(usuarios.notificacoes, true),
         eq(usuarios.acesso, true),
         isNull(usuarios.excluidoEm),

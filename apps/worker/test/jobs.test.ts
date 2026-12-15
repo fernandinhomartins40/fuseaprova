@@ -193,7 +193,8 @@ describe('lembretes (a cada 5 min)', () => {
     const outroHorario = await aluno({ lembreteHora: '20:00' });
     const cumpriu = await aluno({ lembreteHora: '19:05' });
     const desligado = await aluno({ lembreteHora: '19:05', notificacoes: false });
-    for (const x of [alvo, outroHorario, cumpriu, desligado]) {
+    const apostila = await aluno({ lembreteHora: '19:03', marca: 'apostila' }); // D68
+    for (const x of [alvo, outroHorario, cumpriu, desligado, apostila]) {
       await b.db.insert(pushInscricoes).values({ usuarioId: x.id, endpoint: `https://push.exemplo.com/${x.id}`, p256dh: 'k', auth: 'a' });
     }
     await b.db.insert(sessoesEstudo).values({ usuarioId: cumpriu.id, tipo: 'licao', concluidaEm: new Date('2026-11-10T08:00:00-03:00') });
@@ -326,6 +327,7 @@ describe('e-mail de volta (3, 7 e 14 dias sem estudar)', () => {
     await aluno({ lembreteHora: null, ultimoDiaEstudo: '2026-11-22' }); // sem lembrete
     await aluno({ lembreteHora: '19:00', notificacoes: false, ultimoDiaEstudo: '2026-11-22' });
     await aluno({ lembreteHora: '19:00', acesso: false, ultimoDiaEstudo: '2026-11-22' });
+    await aluno({ lembreteHora: '19:00', marca: 'apostila', ultimoDiaEstudo: '2026-11-22' }); // D68
     const enviados: { para: string; assunto: string; texto: string }[] = [];
     const email = {
       async enviar(m: { para: string; assunto: string; html: string; texto: string }) {

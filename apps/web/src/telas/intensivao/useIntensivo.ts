@@ -6,7 +6,7 @@ import { useConcurso, useMe } from '../../api/consultas';
 export const CHAVE_INTENSIVO = ['intensivo', 'hoje'] as const;
 
 /**
- * Intensivão do aluno. Quem tem acesso lê GET /intensivo/hoje (404 = sem intensivão).
+ * Intensivão do aluno. Quem tem acesso e está na janela do concurso lê GET /intensivo/hoje (404 = sem intensivão).
  * A amostra não chama a rota (402): só sabe se existe pelo campo `intensivo` do concurso.
  */
 export function useIntensivo() {
@@ -23,7 +23,8 @@ export function useIntensivo() {
         throw e;
       }
     },
-    enabled: acesso,
+    // Fora da janela (o concurso diz) nem chama a rota: quem paga não vê nada mudar até o intensivão abrir.
+    enabled: acesso && concurso.data?.intensivo?.ativo === true,
     retry: false,
     staleTime: 0,
   });
@@ -36,6 +37,6 @@ export function useIntensivo() {
     fase,
     diasParaProva,
     hoje,
-    carregando: me.isPending || (acesso && hoje.isPending),
+    carregando: me.isPending || concurso.isPending || hoje.isLoading,
   };
 }

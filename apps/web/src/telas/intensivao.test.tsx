@@ -100,6 +100,10 @@ describe('Intensivão (I4)', () => {
     const a = abrir('/aprender');
     expect(await screen.findByText('Vamos avançar hoje?')).toBeInTheDocument();
     expect(screen.queryByRole('button', { name: 'Abrir o Intensivão' })).not.toBeInTheDocument();
+    // Fora da janela, quem paga nem chama a rota do intensivão.
+    const urls = api.fn.mock.calls.map(([u]) => String(u));
+    expect(urls.some((u) => u.includes('/concurso'))).toBe(true);
+    expect(urls.some((u) => u.includes('/intensivo/hoje'))).toBe(false);
     a.unmount();
     await api.cenario('intensivoNormal');
     abrir('/aprender');
