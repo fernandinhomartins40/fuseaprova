@@ -11,6 +11,8 @@ import { ativarDoisFatores, iniciarDoisFatores, statusDoisFatores, verificarDois
 import { aceitarConvitePainel, alunosPainel, fichaPainel, pagamentosPainel, resumoPainel } from '../servicos/apostilaPainel.js';
 import { auditar } from './admin/comum.js';
 import { conferirSenha } from '../servicos/senhas.js';
+import { encerrarSessao } from '../servicos/sessoes.js';
+import { limparCookieSessao } from '../http/cookies.js';
 import { iniciarSessao } from './auth.js';
 
 const { usuarios } = schema;
@@ -33,6 +35,12 @@ export function rotasApostilaPainel(r: Registrador): void {
 
   r.rota('apostilaPainelConvite', async ({ corpo, deps, agora }) => {
     await aceitarConvitePainel(deps.db, corpo, agora);
+    return { ok: true as const };
+  });
+
+  r.rota('apostilaPainelSair', async ({ usuario, deps, reply }) => {
+    await encerrarSessao(deps.db, usuario.sessaoId);
+    limparCookieSessao(reply, deps.config, NOME_COOKIE_APOSTILA);
     return { ok: true as const };
   });
 

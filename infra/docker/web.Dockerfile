@@ -33,7 +33,7 @@ ARG APP_DIR=apps/web
 RUN --mount=type=cache,id=npm,target=/root/.npm npm install -g turbo@2
 COPY . .
 RUN APP_NAME="$(node -p "require('./${APP_DIR}/package.json').name")" \
- && turbo prune "${APP_NAME}" @fuse/apostila --docker \
+ && turbo prune "${APP_NAME}" @fuse/apostila @fuse/apostila-painel --docker \
  && for f in .npmrc tsconfig.json tsconfig.base.json vitest.shared.ts; do \
       if [ -f "$f" ]; then cp "$f" out/json/ && cp "$f" out/full/; fi; \
     done
@@ -54,12 +54,14 @@ COPY --from=prune /app/out/full/ ./
 # (/api) e a chave pública VAPID vem da API em runtime.
 RUN APP_NAME="$(node -p "require('./${APP_DIR}/package.json').name")" \
  && VITE_SUPORTE_WHATSAPP="${VITE_SUPORTE_WHATSAPP}" VITE_SUPORTE_EMAIL="${VITE_SUPORTE_EMAIL}" \
-    pnpm turbo run build --filter="${APP_NAME}..." --filter="@fuse/apostila..." \
+    pnpm turbo run build --filter="${APP_NAME}..." --filter="@fuse/apostila..." --filter="@fuse/apostila-painel..." \
  && test -f "${APP_DIR}/dist/index.html" \
  && test -f "${APP_DIR}/dist/sw.js" \
  && mkdir -p /out && cp -a "${APP_DIR}/dist/." /out/ \
  && test -f apps/apostila/dist/index.html \
- && mkdir -p /out-apostila && cp -a apps/apostila/dist/. /out-apostila/
+ && mkdir -p /out-apostila && cp -a apps/apostila/dist/. /out-apostila/ \
+ && test -f apps/apostila-painel/dist/index.html \
+ && mkdir -p /out-apostila/painel && cp -a apps/apostila-painel/dist/. /out-apostila/painel/
 
 # -----------------------------------------------------------------------------
 FROM ${NGINX_IMAGE} AS runtime

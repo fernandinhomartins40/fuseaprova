@@ -398,6 +398,13 @@ export const ROTAS = {
     resposta: OkResposta,
     limite: { max: 10, janelaMs: 15 * MIN, por: 'ip' },
   }),
+  apostilaPainelSair: rota({
+    metodo: 'POST',
+    caminho: '/apostila/painel/sair',
+    guarda: 'apostila_super_2fa',
+    descricao: 'Painel da Apostila Certa: encerra a sessão.',
+    resposta: OkResposta,
+  }),
   apostilaPainelEu: rota({
     metodo: 'GET',
     caminho: '/apostila/painel/eu',

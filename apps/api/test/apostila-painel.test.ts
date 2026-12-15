@@ -60,11 +60,18 @@ describe('painel da apostila: convite, login e 2FA', () => {
     const v = await t.chamar('apostilaPainel2faVerificar', { cookie: c2, corpo: { codigo: gerarCodigoTotp(segredo, t.relogio.agora()) } });
     expect(v.statusCode, v.body).toBe(200);
     expect((await t.chamar('apostilaPainelAlunos', { cookie: c2 })).statusCode).toBe(200);
+    expect((await t.chamar('apostilaPainelSair', { cookie: c2 })).statusCode).toBe(200);
+    expect((await t.chamar('apostilaPainelAlunos', { cookie: c2 })).statusCode).toBe(401);
+    const login2 = await t.chamar('apostilaPainelEntrar', { corpo: { email: d.email, senha: 'senha-do-dono-123' } });
+    const c3 = cookieApostila(login2)!;
+    t.relogio.avancar(30_000);
+    const v3 = await t.chamar('apostilaPainel2faVerificar', { cookie: c3, corpo: { codigo: gerarCodigoTotp(segredo, t.relogio.agora()) } });
+    expect(v3.statusCode, v3.body).toBe(200);
 
     // O dono da apostila não entra no Fuse Aprova, nem como aluno da apostila.
-    const token = c2.split('=').slice(1).join('=');
+    const token = c3.split('=').slice(1).join('=');
     expect((await t.chamar('super2faStatus', { cookie: `${NOME_COOKIE_SESSAO}=${token}` })).statusCode).toBe(403);
-    expect((await t.chamar('apostilaMaterias', { cookie: c2 })).statusCode).toBe(403);
+    expect((await t.chamar('apostilaMaterias', { cookie: c3 })).statusCode).toBe(403);
     expect((await t.chamar('apostilaLogin', { corpo: { email: d.email, senha: 'senha-do-dono-123' } })).statusCode).toBe(401);
   });
 
