@@ -1,6 +1,19 @@
 import { useEffect } from 'react';
-import { BrowserRouter, Link, NavLink, Route, Routes, useNavigate } from 'react-router-dom';
-import { QueryClient, QueryClientProvider, useMutation, useQueryClient } from '@tanstack/react-query';
+import {
+  BrowserRouter,
+  Link,
+  NavLink,
+  Route,
+  Routes,
+  useLocation,
+  useNavigate,
+} from 'react-router-dom';
+import {
+  QueryClient,
+  QueryClientProvider,
+  useMutation,
+  useQueryClient,
+} from '@tanstack/react-query';
 import { aoRedirecionar, chamar } from '../api/cliente';
 import { MARCA } from '../marca/marca';
 import { useMe } from './sessao';
@@ -14,7 +27,9 @@ import { Privacidade, Termos } from '../telas/Legal';
 import { Logo } from '../marca/Logo';
 
 export function criarQueryClient() {
-  return new QueryClient({ defaultOptions: { queries: { retry: false, refetchOnWindowFocus: false } } });
+  return new QueryClient({
+    defaultOptions: { queries: { retry: false, refetchOnWindowFocus: false } },
+  });
 }
 
 /** 401 e 402 de qualquer chamada levam à tela certa. */
@@ -26,6 +41,7 @@ function Redirecionador() {
 
 function Cabecalho() {
   const me = useMe();
+  const naInicial = useLocation().pathname === '/';
   const qc = useQueryClient();
   const ir = useNavigate();
   const sair = useMutation({
@@ -50,8 +66,17 @@ function Cabecalho() {
           </>
         ) : (
           <>
+            {naInicial && (
+              <span className="cabecalho-ancoras">
+                <a href="#por-dentro">Por dentro</a>
+                <a href="#como-funciona">Como funciona</a>
+                <a href="#duvidas">Dúvidas</a>
+              </span>
+            )}
             <NavLink to="/amostra">Amostra grátis</NavLink>
-            <NavLink to="/entrar">Entrar</NavLink>
+            <NavLink to="/entrar" className="botao pequeno">
+              Entrar
+            </NavLink>
           </>
         )}
       </nav>
@@ -60,6 +85,7 @@ function Cabecalho() {
 }
 
 export function Rotas() {
+  const naInicial = useLocation().pathname === '/';
   return (
     <>
       <a href="#conteudo" className="pular">
@@ -67,7 +93,7 @@ export function Rotas() {
       </a>
       <Redirecionador />
       <Cabecalho />
-      <main id="conteudo" tabIndex={-1}>
+      <main id="conteudo" tabIndex={-1} className={naInicial ? 'largo' : undefined}>
         <Routes>
           <Route path="/" element={<Inicio />} />
           <Route path="/amostra" element={<Amostra />} />
@@ -90,8 +116,17 @@ export function Rotas() {
         </Routes>
       </main>
       <footer className="rodape">
+        <img
+          className="logo-rodape"
+          src="/logo-branca.webp"
+          alt={MARCA.nome}
+          width={176}
+          height={40}
+          loading="lazy"
+        />
         <p>
-          <Link to="/termos">Termos de uso</Link> · <Link to="/privacidade">Política de privacidade</Link>
+          <Link to="/termos">Termos de uso</Link> ·{' '}
+          <Link to="/privacidade">Política de privacidade</Link>
         </p>
         <p>
           {MARCA.nome} · {MARCA.empresa} · CNPJ {MARCA.cnpj} · {MARCA.cidade}

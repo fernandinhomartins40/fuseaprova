@@ -9,9 +9,11 @@ type Questao = ApostilaMateriaResposta['questoes'][number];
 function Texto({ t }: { t: string }) {
   return (
     <>
-      {t.split('**').map((parte, i) =>
-        i % 2 ? <strong key={i}>{parte}</strong> : <Fragment key={i}>{parte}</Fragment>,
-      )}
+      {t
+        .split('**')
+        .map((parte, i) =>
+          i % 2 ? <strong key={i}>{parte}</strong> : <Fragment key={i}>{parte}</Fragment>,
+        )}
     </>
   );
 }
@@ -74,7 +76,9 @@ function ItemQuiz({
         {q.textoApoio && <blockquote>{q.textoApoio}</blockquote>}
         <p>{q.enunciado}</p>
         {!r && q.marcacao && (
-          <p className="nota">Na última vez você {q.marcacao === 'acertou' ? 'acertou' : 'errou'} esta questão.</p>
+          <p className="nota">
+            Na última vez você {q.marcacao === 'acertou' ? 'acertou' : 'errou'} esta questão.
+          </p>
         )}
         <div className="alternativas">
           {q.alternativas.map((a) => {

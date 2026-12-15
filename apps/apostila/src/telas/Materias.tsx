@@ -12,7 +12,11 @@ function EscolherCargo({ atual }: { atual: string | null }) {
   return (
     <div className="campo">
       <label htmlFor="cargo">Seu cargo</label>
-      <select id="cargo" value={atual ?? ''} onChange={(e) => e.target.value && trocar.mutate(e.target.value)}>
+      <select
+        id="cargo"
+        value={atual ?? ''}
+        onChange={(e) => e.target.value && trocar.mutate(e.target.value)}
+      >
         <option value="">Escolha o cargo…</option>
         {cargos.data?.cargos.map((c) => (
           <option key={c.id} value={c.id}>
@@ -20,7 +24,11 @@ function EscolherCargo({ atual }: { atual: string | null }) {
           </option>
         ))}
       </select>
-      {trocar.isError && <p className="erro" role="alert">{mensagemDeErro(trocar.error)}</p>}
+      {trocar.isError && (
+        <p className="erro" role="alert">
+          {mensagemDeErro(trocar.error)}
+        </p>
+      )}
     </div>
   );
 }
@@ -33,7 +41,9 @@ export function Materias() {
     <section>
       <h1>Suas matérias</h1>
       <EscolherCargo atual={q.data.cargo?.id ?? null} />
-      {!q.data.cargo && <p className="nota">Sem cargo escolhido, mostramos só as matérias comuns.</p>}
+      {!q.data.cargo && (
+        <p className="nota">Sem cargo escolhido, mostramos só as matérias comuns.</p>
+      )}
       <ul className="lista-limpa">
         {q.data.materias.map((m) => (
           <li key={m.id} className="cartao">

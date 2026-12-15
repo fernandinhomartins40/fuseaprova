@@ -10,7 +10,8 @@ import {
   type RespostaDe,
 } from '@fuse/shared/api';
 
-export const MENSAGEM_SEM_CONEXAO = 'Sem conexão com a internet. Verifique sua rede e tente de novo.';
+export const MENSAGEM_SEM_CONEXAO =
+  'Sem conexão com a internet. Verifique sua rede e tente de novo.';
 
 export class ErroApi extends Error {
   constructor(
@@ -48,7 +49,8 @@ async function lerErro(res: Response): Promise<ErroApi> {
   } catch {
     /* sem corpo JSON */
   }
-  if (res.status === 401) return new ErroApi(MENSAGENS_ERRO.nao_autenticado, 401, 'nao_autenticado');
+  if (res.status === 401)
+    return new ErroApi(MENSAGENS_ERRO.nao_autenticado, 401, 'nao_autenticado');
   if (res.status === 402) return new ErroApi(MENSAGENS_ERRO.sem_acesso, 402, 'sem_acesso');
   if (res.status === 429)
     return new ErroApi(MENSAGENS_ERRO.limite_requisicoes, 429, 'limite_requisicoes');
@@ -91,8 +93,7 @@ export async function chamar<N extends NomeRota>(
     const erro = await lerErro(res);
     if (!opcoes.semRedirecionar) {
       // 401 de um login com senha errada não redireciona: o formulário mostra o erro.
-      if (res.status === 401 && def.guarda !== 'nenhuma')
-        for (const fn of ouvintes) fn('/entrar');
+      if (res.status === 401 && def.guarda !== 'nenhuma') for (const fn of ouvintes) fn('/entrar');
       if (res.status === 402) for (const fn of ouvintes) fn('/pagamento');
     }
     throw erro;

@@ -73,11 +73,24 @@ export function Cadastro() {
         <Campo nome="nome" rotulo="Nome completo" autoComplete="name" erro={c.nome} />
         <Campo nome="email" rotulo="E-mail" tipo="email" autoComplete="email" erro={c.email} />
         <Campo nome="cpf" rotulo="CPF" autoComplete="off" erro={c.cpf} />
-        <Campo nome="celular" rotulo="Celular com DDD" tipo="tel" autoComplete="tel" erro={c.celular} />
-        <Campo nome="senha" rotulo="Senha" tipo="password" autoComplete="new-password" erro={c.senha} />
+        <Campo
+          nome="celular"
+          rotulo="Celular com DDD"
+          tipo="tel"
+          autoComplete="tel"
+          erro={c.celular}
+        />
+        <Campo
+          nome="senha"
+          rotulo="Senha"
+          tipo="password"
+          autoComplete="new-password"
+          erro={c.senha}
+        />
         <div className="campo">
           <label className="linha">
-            <input type="checkbox" name="aceiteTermos" /> <span>
+            <input type="checkbox" name="aceiteTermos" />{' '}
+            <span>
               Li e aceito os <Link to="/termos">Termos de uso</Link> e a{' '}
               <Link to="/privacidade">Política de privacidade</Link>.
             </span>
@@ -108,7 +121,13 @@ export function Entrar() {
       <h1>Entrar</h1>
       <form noValidate onSubmit={(e) => m.mutate(valores(e))}>
         <Campo nome="email" rotulo="E-mail" tipo="email" autoComplete="email" erro={c.email} />
-        <Campo nome="senha" rotulo="Senha" tipo="password" autoComplete="current-password" erro={c.senha} />
+        <Campo
+          nome="senha"
+          rotulo="Senha"
+          tipo="password"
+          autoComplete="current-password"
+          erro={c.senha}
+        />
         {m.isError && !Object.keys(c).length && (
           <p className="erro" role="alert">
             {mensagemDeErro(m.error)}

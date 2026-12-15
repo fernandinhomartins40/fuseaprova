@@ -26,7 +26,11 @@ export function Pagamento() {
   return (
     <section>
       <h1>Pagamento por Pix</h1>
-      {pix.isError && <p role="alert" className="erro">{mensagemDeErro(pix.error)}</p>}
+      {pix.isError && (
+        <p role="alert" className="erro">
+          {mensagemDeErro(pix.error)}
+        </p>
+      )}
       {pix.isPending && <p role="status">Gerando o Pix…</p>}
       {pix.data && (
         <>
@@ -57,13 +61,16 @@ export function Pagamento() {
                 className="botao"
                 type="button"
                 onClick={() => {
-                  void navigator.clipboard?.writeText(pix.data.payload).then(() => setCopiado(true));
+                  void navigator.clipboard
+                    ?.writeText(pix.data.payload)
+                    .then(() => setCopiado(true));
                 }}
               >
                 Copiar código
               </button>
               <p role="status">
-                {copiado ? 'Código copiado. ' : ''}Estamos esperando o pagamento; a página atualiza sozinha.
+                {copiado ? 'Código copiado. ' : ''}Estamos esperando o pagamento; a página atualiza
+                sozinha.
               </p>
             </>
           )}

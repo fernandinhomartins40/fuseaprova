@@ -11,8 +11,8 @@ export function Amostra() {
     <>
       <h1>Matéria de amostra: {q.data.materia.nome}</h1>
       <p className="nota">
-        Esta matéria é grátis, sem cadastro. <Link to="/cadastro">Crie sua conta</Link> para ver as matérias
-        do seu cargo.
+        Esta matéria é grátis, sem cadastro. <Link to="/cadastro">Crie sua conta</Link> para ver as
+        matérias do seu cargo.
       </p>
       <Resumo aulas={q.data.resumo} />
       <Quiz questoes={q.data.questoes} rota="apostilaAmostraResponder" />

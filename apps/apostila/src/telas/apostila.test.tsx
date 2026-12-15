@@ -10,7 +10,11 @@ import { reiniciar, simular } from '../../mock/servidor';
 /** O fetch do teste fala com a API simulada (a mesma do dev:mock), sem rede. */
 function montar(rota: string) {
   vi.stubGlobal('fetch', async (url: string, init?: RequestInit) => {
-    const r = simular(init?.method ?? 'GET', url, init?.body ? JSON.parse(String(init.body)) : undefined);
+    const r = simular(
+      init?.method ?? 'GET',
+      url,
+      init?.body ? JSON.parse(String(init.body)) : undefined,
+    );
     return new Response(JSON.stringify(r.corpo), { status: r.status });
   });
   return render(
@@ -66,9 +70,12 @@ describe('acesso e pagamento', () => {
     montar('/pagamento');
     await screen.findByAltText(/QR code do Pix/);
     pagar();
-    await waitFor(() => expect(screen.getByRole('heading', { name: 'Suas matérias' })).toBeInTheDocument(), {
-      timeout: 9000,
-    });
+    await waitFor(
+      () => expect(screen.getByRole('heading', { name: 'Suas matérias' })).toBeInTheDocument(),
+      {
+        timeout: 9000,
+      },
+    );
   });
 
   it('o cadastro mostra o erro de cada campo', async () => {
