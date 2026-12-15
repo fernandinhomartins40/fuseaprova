@@ -7,7 +7,7 @@ import { and, desc, eq, gt, gte, ilike, inArray, isNull, or, sql } from 'drizzle
 import { schema } from '@fuse/db';
 import type { PainelAluno, PainelAlunoFicha, PainelResumoResposta } from '@fuse/shared/api';
 import { falha } from '../http/erros.js';
-import type { Db } from '../util.js';
+import { dataSql, type Db } from '../util.js';
 import { gerarHashSenha } from './senhas.js';
 
 const { usuarios, pedidos, apostilaRespostas, cargos, questoes, disciplinas, redefinicoesSenha } = schema;
@@ -34,7 +34,7 @@ export async function resumoPainel(db: Db, agora: Date): Promise<PainelResumoRes
   const desde14 = new Date(agora.getTime() - 14 * DIA_MS);
   const [[alunos], [pg], [resp], [ativos], cad14, pag14] = await Promise.all([
     db
-      .select({ total: n, novos: sql<number>`count(*) filter (where ${usuarios.criadoEm} >= ${desde7})::int` })
+      .select({ total: n, novos: sql<number>`count(*) filter (where ${usuarios.criadoEm} >= ${dataSql(desde7)})::int` })
       .from(usuarios)
       .where(doAluno),
     db
@@ -42,8 +42,8 @@ export async function resumoPainel(db: Db, agora: Date): Promise<PainelResumoRes
         pagos: sql<number>`count(distinct ${pedidos.usuarioId}) filter (where ${pedidos.status} = 'pago' and ${pedidos.valorCentavos} > 0)::int`,
         teste: sql<number>`count(distinct ${pedidos.usuarioId}) filter (where ${pedidos.status} = 'pago' and ${pedidos.valorCentavos} = 0)::int`,
         receita: sql<number>`coalesce(sum(${pedidos.valorCentavos}) filter (where ${pedidos.status} = 'pago'), 0)::int`,
-        pendentes: sql<number>`count(*) filter (where ${pedidos.status} = 'pendente' and ${pedidos.pixExpiraEm} > ${agora})::int`,
-        pagos7d: sql<number>`count(*) filter (where ${pedidos.status} = 'pago' and ${pedidos.valorCentavos} > 0 and ${pedidos.pagoEm} >= ${desde7})::int`,
+        pendentes: sql<number>`count(*) filter (where ${pedidos.status} = 'pendente' and ${pedidos.pixExpiraEm} > ${dataSql(agora)})::int`,
+        pagos7d: sql<number>`count(*) filter (where ${pedidos.status} = 'pago' and ${pedidos.valorCentavos} > 0 and ${pedidos.pagoEm} >= ${dataSql(desde7)})::int`,
       })
       .from(pedidos)
       .where(eq(pedidos.produto, PRODUTO)),
@@ -99,7 +99,7 @@ async function montarAlunos(db: Db, lista: (typeof usuarios.$inferSelect)[]): Pr
         usuarioId: apostilaRespostas.usuarioId,
         total: n,
         acertos: sql<number>`count(*) filter (where ${apostilaRespostas.acertou})::int`,
-        ultima: sql<string | null>`max(${apostilaRespostas.respondidaEm})`,
+        ultima: sql<string | Date | null>`max(${apostilaRespostas.respondidaEm})`,
       })
       .from(apostilaRespostas)
       .where(inArray(apostilaRespostas.usuarioId, ids))
