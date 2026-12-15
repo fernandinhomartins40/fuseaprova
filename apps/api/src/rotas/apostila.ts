@@ -11,12 +11,10 @@ import { ehViolacaoUnica, falha } from '../http/erros.js';
 import type { Registrador } from '../http/registrar.js';
 import { comprouApostilas, gerarPixApostilas, statusApostilas } from '../servicos/apostilas.js';
 import {
-  amostraDaApostila,
   apostilaMe,
   cargosDaApostila,
   materiaDaApostila,
   materiasDaApostila,
-  responderAmostra,
   responderApostila,
   trocarCargoApostila,
 } from '../servicos/apostilaOnline.js';
@@ -110,10 +108,6 @@ export function rotasApostilaOnline(r: Registrador): void {
   r.rota('apostilaPix', async ({ usuario, deps, agora }) => gerarPixApostilas(deps, usuario, agora, 'apostila_online'));
 
   r.rota('apostilaStatus', async ({ usuario, deps, agora }) => statusApostilas(deps, usuario, agora, 'apostila_online'));
-
-  r.rota('apostilaAmostra', async ({ deps }) => semMarcaFuse(await amostraDaApostila(deps.db)));
-
-  r.rota('apostilaAmostraResponder', async ({ corpo, deps }) => semMarcaFuse(await responderAmostra(deps.db, corpo.questaoId, corpo.letra)));
 
   r.rota('apostilaMaterias', async ({ usuario, deps }) => semMarcaFuse(await materiasDaApostila(deps.db, usuario)));
 

@@ -72,10 +72,10 @@ describe('apostila online: pagamento (402 e webhook)', () => {
     const a = await cadastrarApostila();
     const me = (await t.chamar('apostilaMe', { cookie: a.cookie })).json();
     expect(me).toMatchObject({ comprado: false, cargo: null, precoCentavos: PRECO_APOSTILA_ONLINE_CENTAVOS });
-    const amostra = (await t.chamar('apostilaAmostra')).json();
+    const [q] = await t.db.select({ id: schema.questoes.id, assuntoId: schema.questoes.assuntoId }).from(schema.questoes).where(eq(schema.questoes.status, 'publicada')).limit(1);
     expect((await t.chamar('apostilaMaterias', { cookie: a.cookie })).statusCode).toBe(402);
-    expect((await t.chamar('apostilaMateria', { cookie: a.cookie, params: { id: amostra.materia.id } })).statusCode).toBe(402);
-    const r = await t.chamar('apostilaResponder', { cookie: a.cookie, corpo: { questaoId: amostra.questoes[0].id, letra: 'A' } });
+    expect((await t.chamar('apostilaMateria', { cookie: a.cookie, params: { id: q!.assuntoId } })).statusCode).toBe(402);
+    const r = await t.chamar('apostilaResponder', { cookie: a.cookie, corpo: { questaoId: q!.id, letra: 'A' } });
     expect(r.statusCode).toBe(402);
     expect(r.json().codigo).toBe('sem_acesso');
   });
@@ -126,7 +126,10 @@ describe('apostila online: conteúdo sem vazar gabarito', () => {
     expect(mat.statusCode, mat.body).toBe(200);
     expect(mat.body).not.toMatch(/gabarito|explicacao|dicaBolso/);
     const j = mat.json();
-    expect(Array.isArray(j.resumo)).toBe(true);
+    expect(j).toHaveProperty('introducao');
+    // Ensina e pergunta: as questões trazem a mini-aula, sem repetir o mesmo texto.
+    const aulas = j.questoes.map((q: { aula: { texto: string } | null }) => q.aula?.texto).filter(Boolean);
+    expect(new Set(aulas).size).toBe(aulas.length);
     expect(j.questoes.length).toBeGreaterThan(0);
     expect(j.questoes.every((q: { marcacao: unknown }) => q.marcacao === null)).toBe(true);
 
@@ -153,22 +156,10 @@ describe('apostila online: conteúdo sem vazar gabarito', () => {
     expect(outra.statusCode).toBe(404);
   });
 
-  it('a amostra é pública, sem gabarito, e só corrige as questões dela', async () => {
-    const r = await t.chamar('apostilaAmostra');
-    expect(r.statusCode, r.body).toBe(200);
-    expect(r.body).not.toMatch(/gabarito|explicacao/);
-    const q = r.json().questoes[0] as { id: string };
-    const gab = await gabaritos(t, [q.id]);
-    const res = await t.chamar('apostilaAmostraResponder', { corpo: { questaoId: q.id, letra: gab.get(q.id) } });
-    expect(res.statusCode, res.body).toBe(200);
-    expect(res.json()).toMatchObject({ acertou: true, gabarito: gab.get(q.id) });
-    // Questão de outra matéria não é corrigida na amostra.
-    const [fora] = await t.db
-      .select({ id: schema.questoes.id })
-      .from(schema.questoes)
-      .where(eq(schema.questoes.status, 'publicada'))
-      .then((l) => l.filter((x) => !r.json().questoes.some((y: { id: string }) => y.id === x.id)));
-    expect((await t.chamar('apostilaAmostraResponder', { corpo: { questaoId: fora!.id, letra: 'A' } })).statusCode).toBe(404);
+  it('não há amostra grátis: sem pagamento nada abre', async () => {
+    expect((await t.chamar('apostilaMaterias')).statusCode).toBe(401);
+    const r = await t.app.inject({ method: 'GET', url: '/api/apostila/amostra' });
+    expect(r.statusCode).toBe(404);
   });
 });
 

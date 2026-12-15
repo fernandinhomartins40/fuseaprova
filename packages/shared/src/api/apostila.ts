@@ -72,21 +72,23 @@ export const ApostilaQuestao = z.object({
   textoApoio: z.string().nullable(),
   enunciado: z.string(),
   alternativas: Alternativas,
-  /** A última marcação do aluno nesta questão (null = ainda não respondeu; sempre null na amostra). */
+  /** A última marcação do aluno nesta questão (null = ainda não respondeu). */
   marcacao: z.enum(['acertou', 'errou']).nullable(),
+  /** A mini-aula que ensina o tema antes desta questão (não entrega a resposta); null sem aula ou se repete a anterior. */
+  aula: AulaQuestao.nullable(),
 });
 export type ApostilaQuestao = z.infer<typeof ApostilaQuestao>;
 
-/** GET /apostila/materias/:id e GET /apostila/amostra: o resumo e as questões da matéria. */
+/** GET /apostila/materias/:id: ensina e pergunta, uma aula e uma questão por vez (sem amostra grátis, D68). */
 export const ApostilaMateriaResposta = z.object({
   materia: ApostilaMateriaResumo,
-  /** As mini-aulas do tema, sem repetição (a dica do tema primeiro). */
-  resumo: z.array(AulaQuestao),
+  /** A dica do tema, que abre a matéria (null se o tema não tem). */
+  introducao: AulaQuestao.nullable(),
   questoes: z.array(ApostilaQuestao),
 });
 export type ApostilaMateriaResposta = z.infer<typeof ApostilaMateriaResposta>;
 
-/** POST /apostila/responder e /apostila/amostra/responder */
+/** POST /apostila/responder */
 export const ApostilaResponderEntrada = z.object({ questaoId: Uuid, letra: ZLetra });
 export type ApostilaResponderEntrada = z.input<typeof ApostilaResponderEntrada>;
 

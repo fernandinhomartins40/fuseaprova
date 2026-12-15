@@ -30,24 +30,12 @@ const pagar = () => simular('GET', '/api/__mock/pagar', undefined);
 
 beforeEach(() => reiniciar());
 
-describe('amostra', () => {
-  it('abre sem login, esconde o gabarito e mostra a explicação depois de responder', async () => {
+describe('sem amostra grátis', () => {
+  it('a rota /amostra não existe mais', async () => {
     montar('/amostra');
-    expect(await screen.findByRole('heading', { name: /Matéria de amostra/ })).toBeInTheDocument();
-    expect(screen.getAllByRole('button', { name: /Alternativa/ })).toHaveLength(4);
-    expect(screen.queryByText(/Gabarito/)).not.toBeInTheDocument();
-    expect(screen.queryByText(/plural/)).not.toBeInTheDocument();
-
-    await userEvent.click(screen.getAllByRole('button', { name: /Alternativa B/ })[0]!);
-    expect(await screen.findByText(/Você acertou!/)).toBeInTheDocument();
-    expect(screen.getByText(/O sujeito "os alunos" é plural/)).toBeInTheDocument();
-  });
-
-  it('mostra o erro e o gabarito quando a alternativa está errada', async () => {
-    montar('/amostra');
-    await userEvent.click((await screen.findAllByRole('button', { name: /Alternativa A/ }))[0]!);
-    expect(await screen.findByText(/Você errou\./)).toBeInTheDocument();
-    expect(screen.getByText(/alternativa B\./)).toBeInTheDocument();
+    expect(
+      await screen.findByRole('heading', { name: 'Página não encontrada' }),
+    ).toBeInTheDocument();
   });
 });
 
@@ -86,42 +74,72 @@ describe('acesso e pagamento', () => {
   });
 });
 
-describe('matéria do aluno', () => {
-  it('abre a matéria com resumo e quiz e guarda a marcação', async () => {
+describe('matéria do aluno: ensina e pergunta', () => {
+  const abrir = async () => {
     entrar();
     pagar();
     montar('/materias');
     await userEvent.click(await screen.findByRole('link', { name: 'Concordância verbal' }));
-    expect(await screen.findByRole('heading', { name: 'Resumo' })).toBeInTheDocument();
+  };
+
+  it('abre com a dica do tema, depois a aula e só então a questão', async () => {
+    await abrir();
+    expect(
+      await screen.findByRole('heading', { name: 'Concordância verbal', level: 2 }),
+    ).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /Alternativa/ })).not.toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: 'Começar →' }));
+    expect(screen.getByRole('heading', { name: 'Aula da questão 30' })).toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: 'Entendi, ver a questão →' }));
+    expect(screen.getAllByRole('button', { name: /Alternativa/ })).toHaveLength(2);
     expect(screen.queryByText(/Gabarito/)).not.toBeInTheDocument();
-    await userEvent.click(screen.getAllByRole('button', { name: /Alternativa A/ })[0]!);
+    await userEvent.click(screen.getByRole('button', { name: /Alternativa A/ }));
     expect(await screen.findByText(/Você errou\./)).toBeInTheDocument();
+    expect(screen.getByText(/alternativa B\./)).toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: 'Continuar →' }));
+    expect(screen.getByRole('heading', { name: 'Aula da questão 31' })).toBeInTheDocument();
   });
 
-  it('na volta, a questão mostra a marcação salva', async () => {
-    entrar();
-    pagar();
-    montar('/materias');
-    await userEvent.click(await screen.findByRole('link', { name: 'Concordância verbal' }));
-    await userEvent.click((await screen.findAllByRole('button', { name: /Alternativa B/ }))[0]!);
-    await screen.findByText(/Você acertou!/);
+  it('ao terminar mostra o placar e, na volta, continua da questão pendente', async () => {
+    await abrir();
+    await userEvent.click(await screen.findByRole('button', { name: 'Começar →' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Entendi, ver a questão →' }));
+    await userEvent.click(screen.getByRole('button', { name: /Alternativa B/ }));
+    expect(await screen.findByText(/Você acertou!/)).toBeInTheDocument();
+
     document.body.innerHTML = '';
     montar('/materias');
     await userEvent.click(await screen.findByRole('link', { name: 'Concordância verbal' }));
-    expect(await screen.findByText(/Na última vez você acertou/)).toBeInTheDocument();
+    // Volta direto na aula da 2ª questão; a 1ª aparece como acertada.
+    expect(await screen.findByRole('heading', { name: 'Aula da questão 31' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Questão 1, acertou' })).toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: 'Entendi, ver a questão →' }));
+    await userEvent.click(screen.getByRole('button', { name: /Alternativa A/ }));
+    expect(await screen.findByText('2 de 2')).toBeInTheDocument();
+    expect(screen.getByText(/Gabaritou!/)).toBeInTheDocument();
+
+    await userEvent.click(screen.getByRole('button', { name: 'Questão 1, acertou' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Entendi, ver a questão →' }));
+    expect(screen.getByText(/Na última vez você acertou/)).toBeInTheDocument();
   });
 });
 
 describe('acessibilidade (axe)', () => {
-  const rodar = async (rota: string, espera: RegExp | string) => {
+  const rodar = async (rota: string, espera: RegExp | string, level?: number) => {
     const { container } = montar(rota);
-    await screen.findByRole('heading', { name: espera });
+    await screen.findByRole('heading', { name: espera, level });
     // Contraste não é calculável no jsdom; as cores da marca foram escolhidas com contraste AA.
     const r = await axe.run(container, { rules: { 'color-contrast': { enabled: false } } });
     expect(r.violations.map((v) => `${v.id}: ${v.nodes[0]?.html}`)).toEqual([]);
   };
   it('início', () => rodar('/', /Estude só o que cai/));
-  it('amostra', () => rodar('/amostra', /amostra/));
   it('cadastro', () => rodar('/cadastro', 'Criar conta'));
   it('entrar', () => rodar('/entrar', 'Entrar'));
+  it('matérias e lição', async () => {
+    entrar();
+    pagar();
+    await rodar('/materias', 'Suas matérias');
+    document.body.innerHTML = '';
+    await rodar('/materias/00000000-0000-4000-8000-000000000020', 'Concordância verbal', 1);
+  });
 });

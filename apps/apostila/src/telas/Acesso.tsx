@@ -61,7 +61,7 @@ export function Cadastro() {
   const m = useAcesso('apostilaCadastro');
   const c = camposDe(m.error);
   return (
-    <section>
+    <section className="painel">
       <h1>Criar conta</h1>
       <form
         noValidate
@@ -117,7 +117,7 @@ export function Entrar() {
   const m = useAcesso('apostilaLogin');
   const c = camposDe(m.error);
   return (
-    <section>
+    <section className="painel">
       <h1>Entrar</h1>
       <form noValidate onSubmit={(e) => m.mutate(valores(e))}>
         <Campo nome="email" rotulo="E-mail" tipo="email" autoComplete="email" erro={c.email} />

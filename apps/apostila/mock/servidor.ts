@@ -17,15 +17,13 @@ const MATERIAS = [
   { id: id(20), nome: 'Concordância verbal', disciplina: DISC },
   { id: id(21), nome: 'Crase', disciplina: DISC },
 ];
-const resumo = (nome: string) => [
-  {
-    titulo: nome,
-    texto: 'O verbo concorda em **número e pessoa** com o sujeito da oração.',
-    exemplos: ['Os alunos chegaram cedo.'],
-    macete: 'Ache o sujeito antes de olhar o verbo.',
-    atencao: null,
-  },
-];
+const introducao = (nome: string) => ({
+  titulo: nome,
+  texto: 'O verbo concorda em **número e pessoa** com o sujeito da oração.',
+  exemplos: ['Os alunos chegaram cedo.'],
+  macete: 'Ache o sujeito antes de olhar o verbo.',
+  atencao: null,
+});
 type QuestaoMock = { id: string; enunciado: string; gabarito: 'A' | 'B'; explicacao: string };
 const QUESTOES: QuestaoMock[] = [
   {
@@ -64,12 +62,12 @@ const erro = (status: number, mensagem: string, codigo: string) => ({
   corpo: { erro: mensagem, codigo },
 });
 
-function materia(mid: string, comMarcas: boolean) {
+function materia(mid: string) {
   const m = MATERIAS.find((x) => x.id === mid);
   if (!m) return null;
   return {
     materia: m,
-    resumo: resumo(m.nome),
+    introducao: introducao(m.nome),
     questoes: QUESTOES.map((q) => ({
       id: q.id,
       origem: 'autoral' as const,
@@ -77,16 +75,21 @@ function materia(mid: string, comMarcas: boolean) {
       textoApoio: null,
       enunciado: q.enunciado,
       alternativas: ALTERNATIVAS,
-      marcacao: comMarcas ? (estado.marcas.get(q.id) ?? null) : null,
+      marcacao: estado.marcas.get(q.id) ?? null,
+      aula: {
+        titulo: `Aula da questão ${q.id.slice(-2)}`,
+        texto: `Explicação do tema antes da pergunta: ${q.enunciado}`,
+        exemplos: [],
+      },
     })),
   };
 }
 
-function corrigir(corpo: { questaoId: string; letra: string }, salvar: boolean) {
+function corrigir(corpo: { questaoId: string; letra: string }) {
   const q = QUESTOES.find((x) => x.id === corpo.questaoId);
   if (!q) return erro(404, 'Questão não encontrada.', 'nao_encontrado');
   const acertou = q.gabarito === corpo.letra;
-  if (salvar) estado.marcas.set(q.id, acertou ? 'acertou' : 'errou');
+  estado.marcas.set(q.id, acertou ? 'acertou' : 'errou');
   return ok('apostilaResponder', { acertou, gabarito: q.gabarito, explicacao: q.explicacao });
 }
 
@@ -104,7 +107,8 @@ function pixPendente() {
 export function simular(metodo: string, caminhoCompleto: string, corpo: unknown) {
   const caminho = caminhoCompleto.replace(PREFIXO_API, '').split('?')[0] ?? '';
   const k = `${metodo} ${caminho}`;
-  const login = () => (estado.logado ? null : erro(401, 'Entre na sua conta para continuar.', 'nao_autenticado'));
+  const login = () =>
+    estado.logado ? null : erro(401, 'Entre na sua conta para continuar.', 'nao_autenticado');
   const acesso = () =>
     login() ??
     (estado.comprado ? null : erro(402, 'Libere a apostila para continuar.', 'sem_acesso'));
@@ -137,11 +141,6 @@ export function simular(metodo: string, caminhoCompleto: string, corpo: unknown)
     return ok('apostilaSair', { ok: true });
   }
   if (k === 'GET /apostila/cargos') return ok('apostilaCargos', { cargos: CARGOS });
-  if (k === 'GET /apostila/amostra') return ok('apostilaAmostra', materia(MATERIAS[0]!.id, false));
-  if (k === 'POST /apostila/amostra/responder') {
-    const c = corpo as { questaoId: string; letra: string };
-    return corrigir(c, false);
-  }
   const bloqueio = login();
   if (bloqueio) return bloqueio;
   if (k === 'GET /apostila/me') return ok('apostilaMe', me());
@@ -155,7 +154,8 @@ export function simular(metodo: string, caminhoCompleto: string, corpo: unknown)
       pedidoId: id(50),
       valorCentavos: 9700,
       imagem: imagemPng,
-      payload: '00020126580014br.gov.bcb.pix0136mock-apostila-online-97520400005303986540597.005802BR',
+      payload:
+        '00020126580014br.gov.bcb.pix0136mock-apostila-online-97520400005303986540597.005802BR',
       expiraEm: new Date(Date.now() + 3600_000).toISOString(),
       status: 'pendente',
     });
@@ -177,18 +177,16 @@ export function simular(metodo: string, caminhoCompleto: string, corpo: unknown)
     return ok('apostilaMaterias', { cargo: estado.cargo, materias: MATERIAS });
   const m = /^GET \/apostila\/materias\/(.+)$/.exec(k);
   if (m) {
-    const r = materia(m[1]!, true);
+    const r = materia(m[1]!);
     return r ? ok('apostilaMateria', r) : erro(404, 'Matéria não encontrada.', 'nao_encontrado');
   }
-  if (k === 'POST /apostila/responder') return corrigir(corpo as { questaoId: string; letra: string }, true);
+  if (k === 'POST /apostila/responder')
+    return corrigir(corpo as { questaoId: string; letra: string });
   return erro(404, 'Rota não encontrada.', 'nao_encontrado');
 }
 
 /** Adaptador Node (middleware do Vite). */
-export async function tratar(
-  req: IncomingMessage,
-  res: ServerResponse,
-): Promise<void> {
+export async function tratar(req: IncomingMessage, res: ServerResponse): Promise<void> {
   const partes: Buffer[] = [];
   for await (const p of req) partes.push(p as Buffer);
   const texto = Buffer.concat(partes).toString();

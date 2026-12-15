@@ -375,23 +375,6 @@ export const ROTAS = {
     descricao: 'Apostila online: compra (paga ou não) e o Pix mais recente; após 60 s pendente consulta o Asaas.',
     resposta: apo.ApostilasStatusResposta,
   }),
-  apostilaAmostra: rota({
-    metodo: 'GET',
-    caminho: '/apostila/amostra',
-    guarda: 'nenhuma',
-    descricao: 'Apostila online: a matéria aberta de amostra, sem cadastro (sem gabarito).',
-    resposta: apon.ApostilaMateriaResposta,
-    limite: { max: 120, janelaMs: HORA, por: 'ip' },
-  }),
-  apostilaAmostraResponder: rota({
-    metodo: 'POST',
-    caminho: '/apostila/amostra/responder',
-    guarda: 'nenhuma',
-    descricao: 'Apostila online: corrige uma questão da matéria de amostra (só as dela).',
-    corpo: apon.ApostilaResponderEntrada,
-    resposta: apon.ApostilaResponderResposta,
-    limite: { max: 120, janelaMs: HORA, por: 'ip' },
-  }),
   apostilaMaterias: rota({
     metodo: 'GET',
     caminho: '/apostila/materias',

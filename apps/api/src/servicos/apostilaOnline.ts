@@ -12,7 +12,6 @@ import type {
   ApostilaMeResposta,
   ApostilaQuestao,
   ApostilaResponderResposta,
-  AulaQuestao as TAulaQuestao,
 } from '@fuse/shared/api';
 import { AulaQuestao } from '@fuse/shared/api';
 import type { Letra } from '@fuse/shared';
@@ -155,23 +154,18 @@ async function montarMateria(db: Db, m: Materia, escopo: NonNullable<EscopoQuest
         ).map((r) => [r.questaoId, r.acertou]),
       )
     : new Map<string, boolean>();
-  // O resumo: a dica do tema e as mini-aulas das questões, sem repetir (uma aula fora do contrato fica de fora).
-  const candidatas: unknown[] = [];
-  if (assunto?.dicaTexto?.trim()) {
-    const exemplo = assunto.dicaExemplo?.trim();
-    candidatas.push({ titulo: assunto.dicaTitulo?.trim() || assunto.nome, texto: assunto.dicaTexto, exemplos: exemplo ? [exemplo] : [] });
-  }
-  for (const r of rows) if (r.aula) candidatas.push(r.aula);
-  const resumo: TAulaQuestao[] = [];
-  const textos = new Set<string>();
-  for (const c of candidatas) {
-    const a = AulaQuestao.safeParse(c);
-    if (!a.success || textos.has(a.data.texto)) continue;
-    textos.add(a.data.texto);
-    resumo.push(a.data);
-  }
+  // A dica do tema abre a matéria; cada questão traz a sua mini-aula (aula fora do contrato ou repetida fica de fora).
+  const exemplo = assunto?.dicaExemplo?.trim();
+  const dica = assunto?.dicaTexto?.trim()
+    ? AulaQuestao.safeParse({ titulo: assunto.dicaTitulo?.trim() || assunto.nome, texto: assunto.dicaTexto, exemplos: exemplo ? [exemplo] : [] })
+    : undefined;
+  const introducao = dica?.success ? dica.data : null;
+  const textos = new Set<string>(introducao ? [introducao.texto] : []);
   const questoesDaMateria: ApostilaQuestao[] = rows.map((r) => {
     const marca = marcas.get(r.id);
+    const a = AulaQuestao.safeParse(r.aula);
+    const aula = a.success && !textos.has(a.data.texto) ? a.data : null;
+    if (aula) textos.add(aula.texto);
     return {
       id: r.id,
       origem: r.origem,
@@ -180,9 +174,10 @@ async function montarMateria(db: Db, m: Materia, escopo: NonNullable<EscopoQuest
       enunciado: r.enunciado,
       alternativas: r.alternativas,
       marcacao: marca === undefined ? null : marca ? 'acertou' : 'errou',
+      aula,
     };
   });
-  return { materia: resumoDaMateria(m), resumo, questoes: questoesDaMateria };
+  return { materia: resumoDaMateria(m), introducao, questoes: questoesDaMateria };
 }
 
 export async function materiaDaApostila(db: Db, u: Usuario, materiaId: string): Promise<ApostilaMateriaResposta> {
@@ -191,30 +186,12 @@ export async function materiaDaApostila(db: Db, u: Usuario, materiaId: string): 
   return montarMateria(db, m, { usuarioId: u.id }, u.id);
 }
 
-/** A matéria de amostra (sem cadastro): a 1ª matéria comum da trilha do concurso. */
-async function materiaAmostra(db: Db): Promise<{ m: Materia; concursoId: string }> {
-  const concurso = await concursoAtivo(db);
-  const m = concurso ? (await materiasDe(db, { concursoId: concurso.id, area: null, cargoId: null, areasExtras: [] }))[0] : undefined;
-  if (!concurso || !m) throw falha('nao_encontrado', 'A amostra ainda não está disponível.');
-  return { m, concursoId: concurso.id };
-}
-
-export async function amostraDaApostila(db: Db): Promise<ApostilaMateriaResposta> {
-  const { m, concursoId } = await materiaAmostra(db);
-  return montarMateria(db, m, { concursoId }, null);
-}
-
 /** Corrige a questão (que precisa ser da matéria `m`) e devolve o gabarito e a explicação. */
 async function corrigir(db: Db, m: Materia, escopo: NonNullable<EscopoQuestoes>, questaoId: string, letra: Letra) {
   const [dela] = await db.select({ id: questoes.id }).from(questoes).where(and(eq(questoes.id, questaoId), questoesDaMateriaSql(m, escopo)));
   const q = dela ? (await carregarQuestoes(db, [questaoId], { soVisiveis: true, escopo })).get(questaoId) : undefined;
   if (!q) throw falha('nao_encontrado', 'Questão não encontrada.');
   return { acertou: letra === q.gabarito, gabarito: q.gabarito, explicacao: q.explicacao };
-}
-
-export async function responderAmostra(db: Db, questaoId: string, letra: Letra): Promise<ApostilaResponderResposta> {
-  const { m, concursoId } = await materiaAmostra(db);
-  return corrigir(db, m, { concursoId }, questaoId, letra);
 }
 
 /** POST /apostila/responder: corrige e guarda a última marcação "acertei / errei". */

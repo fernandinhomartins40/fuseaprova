@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom';
 import { PRECO_APOSTILA_ONLINE_CENTAVOS } from '@fuse/shared/api';
 import { formatarPreco, useMe } from '../app/sessao';
-import { MARCA } from '../marca/marca';
 
 const PASSOS = [
   {
@@ -9,12 +8,12 @@ const PASSOS = [
     texto: 'As matérias aparecem já filtradas pelo edital do seu cargo.',
   },
   {
-    titulo: 'Leia o resumo da matéria',
-    texto: 'Direto ao ponto: o que mais cai, com exemplos e as pegadinhas.',
+    titulo: 'Aprenda o tema',
+    texto: 'Uma explicação curta e direta, com exemplos, macetes e as pegadinhas.',
   },
   {
-    titulo: 'Pratique com questões',
-    texto: 'Responda na tela e veja na hora o gabarito e a explicação.',
+    titulo: 'Responda a questão',
+    texto: 'Logo depois vem uma questão. Veja na hora o gabarito e a explicação.',
   },
 ];
 
@@ -43,7 +42,7 @@ const RECURSOS = [
 
 const TEM = [
   'Todas as matérias do edital do seu cargo',
-  'Resumo curto de cada tema, direto ao ponto',
+  'Explicação curta de cada tema antes de cada questão',
   'Questões com gabarito e explicação na hora',
   'Marcação de acertei ou errei em cada questão',
   '7 dias para desistir e receber o dinheiro de volta',
@@ -64,8 +63,8 @@ const DUVIDAS = [
     r: 'Não. Tudo abre no navegador do celular ou do computador, com o seu e-mail e senha. Você lê e responde na própria tela.',
   },
   {
-    p: 'Posso ver antes de comprar?',
-    r: 'Sim. Uma matéria inteira fica aberta de amostra, sem cadastro.',
+    p: 'Como é o estudo?',
+    r: 'Cada matéria ensina o tema e logo depois traz uma questão para você responder. Errou? A explicação aparece na hora.',
   },
   {
     p: 'Como funciona a garantia de 7 dias?',
@@ -102,16 +101,16 @@ export function Inicio() {
             <p className="selo">Concurso Prefeitura de Palmital (PR)</p>
             <h1 id="lp-titulo">Estude só o que cai na sua prova.</h1>
             <p className="destaque">
-              Plataforma 100% online e sem PDF. Leia o resumo de cada matéria, responda as questões
-              na hora e veja seus acertos, direto no navegador.
+              Plataforma 100% online e sem PDF. A gente ensina o tema e logo depois você responde
+              uma questão, com a explicação na hora, direto no navegador.
             </p>
             <p className="acoes">
               <Link className="botao grande" to={destino}>
                 {textoChamada} <Seta />
               </Link>
-              <Link className="botao secundario grande" to="/amostra">
-                Ver amostra grátis
-              </Link>
+              <a className="botao secundario grande" href="#por-dentro">
+                Ver como funciona
+              </a>
             </p>
             <ul className="lp-selos">
               <li>Acesso imediato</li>
@@ -123,7 +122,7 @@ export function Inicio() {
             <img
               className="lp-notebook"
               src="/tela-notebook.webp"
-              alt="A Apostila Certa aberta no computador: resumo da matéria e questões"
+              alt="A Apostila Certa aberta no computador: a explicação do tema antes da questão"
               width={1200}
               height={764}
             />
@@ -154,27 +153,27 @@ export function Inicio() {
           <div className="lp-cards">
             <article className="lp-card">
               <div>
-                <h3>Resumo de cada matéria</h3>
-                <p>Foco no que a banca realmente cobra, com macetes e pontos de atenção.</p>
+                <h3>Primeiro ensina o tema</h3>
+                <p>Antes de cada questão, uma explicação curta com macetes e pontos de atenção.</p>
               </div>
               <img
                 src="/tela-resumo.webp"
-                alt="Resumo de uma matéria na Apostila Certa"
+                alt="Explicação do tema na Apostila Certa"
                 width={600}
-                height={224}
+                height={454}
                 loading="lazy"
               />
             </article>
             <article className="lp-card">
               <div>
-                <h3>Questões com gabarito na hora</h3>
+                <h3>Depois, a questão</h3>
                 <p>Toque na alternativa e veja na hora se acertou, com a explicação.</p>
               </div>
               <img
                 src="/tela-questao.webp"
                 alt="Questão respondida com o gabarito e a explicação"
                 width={600}
-                height={529}
+                height={536}
                 loading="lazy"
               />
             </article>
@@ -264,9 +263,6 @@ export function Inicio() {
               <p>{d.r}</p>
             </details>
           ))}
-          <p className="lp-sub">
-            Ainda em dúvida? <Link to="/amostra">Veja a amostra grátis</Link> da {MARCA.nome}.
-          </p>
         </div>
       </section>
     </div>

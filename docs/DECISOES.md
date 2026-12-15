@@ -747,3 +747,8 @@ Cada banca cobra de um jeito: FAU e FGV usam 5 alternativas, várias bancas muni
 - **Comunicações só da marca `fuse`:** os segmentos do super admin, o push de lembretes, o e-mail de volta e o push do intensivão filtram `marca = 'fuse'`. O pagamento e o reembolso da apostila online não mandam e-mail, até a marca nova ter nome e layout (M3).
 - **LGPD:** a exclusão apaga também as respostas da apostila (`apostila_respostas`). A conta da apostila ainda não tem a tela de excluir nem a de exportar: até lá, o pedido do titular é atendido pelo super admin.
 - **Sem domínio:** o site da apostila online (`apps/apostila`) não entra no deploy. Fica sem domínio e sem divulgação até o dono decidir o nome e o CNPJ da segunda marca. As rotas `/api/apostila/*` já respondem na API do Fuse Aprova, mas ninguém chega a elas sem o site.
+
+## D69. Apostila Certa: sem amostra grátis, "ensina e pergunta" e a paleta oficial (15/12/2026, pedido do dono)
+- **Sem amostra:** "pagou, usou". As rotas `/apostila/amostra` e `/apostila/amostra/responder` e a tela `/amostra` saíram. Sem pagamento, nada do conteúdo abre (402).
+- **Ensina e pergunta:** a matéria abre com a dica do tema (`introducao`) e depois segue aula e questão, uma de cada vez. Cada questão traz a sua mini-aula (`aula`, sem repetir o mesmo texto). O resumo solto acabou. Ao voltar, a matéria continua da 1ª questão sem marcação.
+- **Paleta oficial (faixa da logo):** marinho #10192D, laranja #FC7319, azul #0AB2D0 e amarelo #FBCC1A. Laranja, azul e amarelo são fundo com texto marinho (contraste AA). Para texto e link no branco fica o azul escurecido #07788C.

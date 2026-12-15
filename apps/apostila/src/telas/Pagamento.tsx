@@ -24,7 +24,7 @@ export function Pagamento() {
 
   const expirado = status.data?.expirado;
   return (
-    <section>
+    <section className="painel">
       <h1>Pagamento por Pix</h1>
       {pix.isError && (
         <p role="alert" className="erro">

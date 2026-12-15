@@ -18,7 +18,6 @@ import { aoRedirecionar, chamar } from '../api/cliente';
 import { MARCA } from '../marca/marca';
 import { useMe } from './sessao';
 import { Inicio } from '../telas/Inicio';
-import { Amostra } from '../telas/Amostra';
 import { Cadastro, Entrar } from '../telas/Acesso';
 import { Pagamento } from '../telas/Pagamento';
 import { Materias } from '../telas/Materias';
@@ -73,7 +72,6 @@ function Cabecalho() {
                 <a href="#duvidas">Dúvidas</a>
               </span>
             )}
-            <NavLink to="/amostra">Amostra grátis</NavLink>
             <NavLink to="/entrar" className="botao pequeno">
               Entrar
             </NavLink>
@@ -96,7 +94,6 @@ export function Rotas() {
       <main id="conteudo" tabIndex={-1} className={naInicial ? 'largo' : undefined}>
         <Routes>
           <Route path="/" element={<Inicio />} />
-          <Route path="/amostra" element={<Amostra />} />
           <Route path="/cadastro" element={<Cadastro />} />
           <Route path="/entrar" element={<Entrar />} />
           <Route path="/pagamento" element={<Pagamento />} />

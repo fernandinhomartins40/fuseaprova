@@ -1,7 +1,7 @@
 import { Link, useParams } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { chamar, mensagemDeErro } from '../api/cliente';
-import { Quiz, Resumo } from './Quiz';
+import { Faixa, Licao } from './Quiz';
 
 export function Materia() {
   const { id = '' } = useParams();
@@ -13,13 +13,15 @@ export function Materia() {
   if (q.isError) return <p role="alert">{mensagemDeErro(q.error)}</p>;
   return (
     <>
-      <p>
+      <p className="voltar">
         <Link to="/materias">← Todas as matérias</Link>
       </p>
-      <h1>{q.data.materia.nome}</h1>
-      <p className="nota">{q.data.materia.disciplina.nome}</p>
-      <Resumo aulas={q.data.resumo} />
-      <Quiz questoes={q.data.questoes} rota="apostilaResponder" />
+      <Faixa
+        titulo={q.data.materia.nome}
+        disciplina={q.data.materia.disciplina.nome}
+        questoes={q.data.questoes.length}
+      />
+      <Licao key={id} dados={q.data} />
     </>
   );
 }
