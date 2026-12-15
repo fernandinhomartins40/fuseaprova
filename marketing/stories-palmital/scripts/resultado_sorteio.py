@@ -15,19 +15,20 @@ sys.path.insert(0, str(RAIZ / 'scripts'))
 import eleven  # noqa: E402
 
 PASTA = RAIZ / 'public' / 'audio' / 'resultado-sorteio'
-VOZ = 'Pxxu743NJcLUqO1QxfD6'  # Isabela, a voz do vídeo oficial do sorteio (v78)
-AJUSTES = {'stability': 0.45, 'similarity_boost': 0.8, 'use_speaker_boost': True, 'speed': 1.1}
+VOZ = 'uSLIsyEZR0zap18vVyEt'  # João: masculina e animada (o dono não quer voz feminina nem leitura desanimada)
+# estabilidade baixa e estilo alto = mais emoção; cada 'Parabéns' sai como comemoração
+AJUSTES = {'stability': 0.3, 'similarity_boost': 0.8, 'style': 0.85, 'use_speaker_boost': True, 'speed': 1.08}
 
 # chave -> texto. Os nomes vão escritos como se falam (o @ não é lido).
 FALAS = {
-    'abre': 'Chegou a hora! Resultado oficial do sorteio do Fuse Aprova.',
+    'abre': 'Chegou a hora, Palmital! Resultado oficial do sorteio do Fuse Aprova!',
     'premio': 'Três acessos completos ao preparatório do concurso de Palmital.',
-    'g1': 'Silvana Vitor Caetano! Parabéns!',
-    'vez2': 'Agora, o segundo acesso...',
-    'g2': 'Lucas Burgo! Parabéns!',
+    'g1': 'Silvana Vitor Caetano! Parabéééns!!!',
+    'vez2': 'Agora, o segundo acesso!',
+    'g2': 'Êêê, Lucas Burgo! Parabéééns!!!',
     'vez3': 'E o terceiro acesso vai para...',
-    'g3': 'Gi Visentin! Parabéns!',
-    'direct': 'Parabéns aos três ganhadores! Mandem uma mensagem no Direct do Fuse Aprova pra gente liberar o acesso de vocês.',
+    'g3': 'Uhuu, Gi Visentin! Parabéééns!!!',
+    'direct': 'Parabéns aos três ganhadores! Chamem a gente no Direct do Fuse Aprova pra liberar o acesso de vocês!',
     'fecha': 'E quem não ganhou, não fica pra trás: estude grátis no Fuse Aprova. O link está na bio!',
 }
 
@@ -75,7 +76,7 @@ def main() -> None:
     for i, k in enumerate(chaves):
         arq = PASTA / f'voz-{k}.mp3'
         if not arq.exists():
-            eleven.sintetizar(FALAS[k], arq, VOZ, anterior=FALAS[chaves[i - 1]] if i else '', ajustes=AJUSTES, semente=777)
+            eleven.sintetizar(FALAS[k], arq, VOZ, ajustes=AJUSTES, semente=1414)
         falas[k] = {'arquivo': f'audio/resultado-sorteio/voz-{k}.mp3', 'segundos': duracao(arq), 'texto': FALAS[k]}
         print(k, falas[k]['segundos'])
     efeitos()

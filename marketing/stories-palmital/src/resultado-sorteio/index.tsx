@@ -21,7 +21,7 @@ export const DURACAO = OUTRO + 335;
 const NA_GRAVACAO = (s: number) => R + fr(s);
 const QUANDO: Record<string, number> = {
   abre: 8,
-  premio: NA_GRAVACAO(0.2),
+  premio: NA_GRAVACAO(1.0),
   g1: NA_GRAVACAO(6.15),
   vez2: NA_GRAVACAO(10.0),
   g2: NA_GRAVACAO(13.25),

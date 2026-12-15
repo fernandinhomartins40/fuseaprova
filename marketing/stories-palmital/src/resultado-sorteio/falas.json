@@ -1,47 +1,47 @@
 {
  "abre": {
   "arquivo": "audio/resultado-sorteio/voz-abre.mp3",
-  "segundos": 4.272,
-  "texto": "Chegou a hora! Resultado oficial do sorteio do Fuse Aprova."
+  "segundos": 4.876,
+  "texto": "Chegou a hora, Palmital! Resultado oficial do sorteio do Fuse Aprova!"
  },
  "premio": {
   "arquivo": "audio/resultado-sorteio/voz-premio.mp3",
-  "segundos": 4.876,
+  "segundos": 3.622,
   "texto": "Três acessos completos ao preparatório do concurso de Palmital."
  },
  "g1": {
   "arquivo": "audio/resultado-sorteio/voz-g1.mp3",
-  "segundos": 2.879,
-  "texto": "Silvana Vitor Caetano! Parabéns!"
+  "segundos": 2.322,
+  "texto": "Silvana Vitor Caetano! Parabéééns!!!"
  },
  "vez2": {
   "arquivo": "audio/resultado-sorteio/voz-vez2.mp3",
-  "segundos": 3.204,
-  "texto": "Agora, o segundo acesso..."
+  "segundos": 1.625,
+  "texto": "Agora, o segundo acesso!"
  },
  "g2": {
   "arquivo": "audio/resultado-sorteio/voz-g2.mp3",
-  "segundos": 2.043,
-  "texto": "Lucas Burgo! Parabéns!"
+  "segundos": 2.09,
+  "texto": "Êêê, Lucas Burgo! Parabéééns!!!"
  },
  "vez3": {
   "arquivo": "audio/resultado-sorteio/voz-vez3.mp3",
-  "segundos": 2.647,
+  "segundos": 1.672,
   "texto": "E o terceiro acesso vai para..."
  },
  "g3": {
   "arquivo": "audio/resultado-sorteio/voz-g3.mp3",
   "segundos": 2.183,
-  "texto": "Gi Visentin! Parabéns!"
+  "texto": "Uhuu, Gi Visentin! Parabéééns!!!"
  },
  "direct": {
   "arquivo": "audio/resultado-sorteio/voz-direct.mp3",
-  "segundos": 9.102,
-  "texto": "Parabéns aos três ganhadores! Mandem uma mensagem no Direct do Fuse Aprova pra gente liberar o acesso de vocês."
+  "segundos": 5.991,
+  "texto": "Parabéns aos três ganhadores! Chamem a gente no Direct do Fuse Aprova pra liberar o acesso de vocês!"
  },
  "fecha": {
   "arquivo": "audio/resultado-sorteio/voz-fecha.mp3",
-  "segundos": 7.895,
+  "segundos": 6.362,
   "texto": "E quem não ganhou, não fica pra trás: estude grátis no Fuse Aprova. O link está na bio!"
  }
 }
