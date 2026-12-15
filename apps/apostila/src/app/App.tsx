@@ -69,8 +69,8 @@ function Cabecalho() {
           <>
             {naInicial && (
               <span className="cabecalho-ancoras">
-                <a href="#por-dentro">Por dentro</a>
-                <a href="#como-funciona">Como funciona</a>
+                <a href="#por-dentro">Como é</a>
+                <a href="#preco">Preço</a>
                 <a href="#duvidas">Dúvidas</a>
               </span>
             )}

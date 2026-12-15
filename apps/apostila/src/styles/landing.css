@@ -1,0 +1,706 @@
+/* Página de venda da Apostila Certa (redesenho de 15/12/2026). Mobile primeiro. */
+main.largo {
+  max-width: none;
+  padding: 0;
+}
+.lp {
+  --lp-marinho: #10192d;
+  --lp-marinho-2: #18233c;
+  --lp-laranja: #fc7319;
+  --lp-laranja-escuro: #c9540a;
+  --lp-azul: #0ab2d0;
+  --lp-azul-gelo: #e3f6fa;
+  --lp-amarelo: #fbcc1a;
+  --lp-titulo: 'Bricolage Grotesque Variable', 'Figtree Variable', system-ui, sans-serif;
+  color: var(--lp-marinho);
+  font-size: 1.125rem;
+  overflow-x: clip;
+}
+.lp h1,
+.lp h2,
+.lp h3 {
+  font-family: var(--lp-titulo);
+  color: inherit;
+  margin: 0;
+}
+.lp-largura {
+  width: min(100% - 2.5rem, 74rem);
+  margin-inline: auto;
+}
+.lp-bloco {
+  padding-block: clamp(4rem, 9vw, 7.5rem);
+}
+.lp-h2 {
+  font-size: clamp(2rem, 4.6vw, 3.6rem);
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  font-weight: 800;
+  max-width: 20ch;
+  text-wrap: balance;
+}
+.lp-p {
+  font-size: clamp(1.1rem, 1.6vw, 1.3rem);
+  line-height: 1.55;
+  max-width: 34rem;
+  color: #3c4a63;
+}
+
+/* Botão de compra: laranja com o "degrau" 3D da marca. */
+.lp .cta {
+  text-decoration: none;
+}
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.6rem;
+  padding: 0.9rem 2rem;
+  border-radius: 1rem;
+  background: var(--lp-laranja);
+  color: var(--lp-marinho);
+  font-family: var(--lp-titulo);
+  font-size: 1.2rem;
+  font-weight: 800;
+  text-decoration: none;
+  border-bottom: 6px solid var(--lp-laranja-escuro);
+  box-shadow: 0 14px 30px -12px rgba(252, 115, 25, 0.7);
+  transition:
+    transform 0.12s ease,
+    border-bottom-width 0.12s ease,
+    filter 0.12s ease;
+}
+.cta:hover {
+  filter: brightness(1.05);
+}
+.cta:active {
+  transform: translateY(4px);
+  border-bottom-width: 2px;
+}
+.cta.bloco {
+  display: flex;
+  width: 100%;
+}
+.cta.secundario {
+  background: var(--lp-marinho);
+  color: #fff;
+  border-bottom-color: #000;
+  box-shadow: none;
+  margin-top: 1.5rem;
+}
+.cta.escuro {
+  background: var(--lp-marinho);
+  color: #fff;
+  border-bottom-color: #000;
+  box-shadow: 0 14px 30px -14px rgba(16, 25, 45, 0.8);
+}
+
+/* ---- Topo ---- */
+.h {
+  position: relative;
+  background:
+    radial-gradient(60rem 30rem at 85% 10%, rgba(10, 178, 208, 0.32), transparent 60%),
+    radial-gradient(40rem 26rem at 10% 100%, rgba(252, 115, 25, 0.22), transparent 60%),
+    var(--lp-marinho);
+  color: #fff;
+  padding: clamp(2.5rem, 6vw, 5rem) 0 0;
+}
+.h-grade {
+  width: min(100% - 2.5rem, 74rem);
+  margin-inline: auto;
+  display: grid;
+  gap: 2rem;
+}
+.h-concurso {
+  display: inline-block;
+  max-width: 100%;
+  margin: 0 0 1.25rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 0.75rem;
+  background: rgba(251, 204, 26, 0.14);
+  color: var(--lp-amarelo);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+.h h1 {
+  font-size: clamp(2.9rem, 8.4vw, 6.4rem);
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+  font-weight: 800;
+  max-width: 11ch;
+  text-wrap: balance;
+}
+.h-sub {
+  margin: 1.5rem 0 2rem;
+  max-width: 33rem;
+  font-size: clamp(1.15rem, 1.8vw, 1.35rem);
+  line-height: 1.5;
+  color: #c9d3e6;
+}
+.h-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+}
+.h-preco {
+  margin: 0;
+  color: #c9d3e6;
+}
+.h-preco strong {
+  font-family: var(--lp-titulo);
+  font-size: 1.6rem;
+  color: #fff;
+  margin-right: 0.25rem;
+}
+.h-cena {
+  position: relative;
+  min-height: 26rem;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.h-raposa {
+  position: relative;
+  z-index: 1;
+  width: min(58vw, 15rem);
+  height: auto;
+  margin-right: auto;
+  filter: drop-shadow(0 30px 40px rgba(0, 0, 0, 0.45));
+}
+
+/* Celular com o ciclo do estudo (a única animação automática da página). */
+.demo {
+  position: absolute;
+  z-index: 2;
+  right: 0;
+  bottom: 2rem;
+  width: min(48vw, 12.5rem);
+  padding: 0.55rem;
+  border-radius: 2rem;
+  background: #0b1222;
+  border: 2px solid #2b3856;
+  box-shadow:
+    0 30px 60px -20px rgba(0, 0, 0, 0.7),
+    0 0 0 6px rgba(255, 255, 255, 0.04);
+  transform: rotate(4deg);
+}
+.demo-tela {
+  position: relative;
+  height: 19rem;
+  border-radius: 1.5rem;
+  background: #f4f7fb;
+  overflow: hidden;
+  color: var(--lp-marinho);
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+.demo-quadro {
+  position: absolute;
+  inset: 0;
+  padding: 1.1rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.demo-quadro b {
+  font-family: var(--lp-titulo);
+  font-size: 1rem;
+  line-height: 1.15;
+}
+.demo-quadro p {
+  margin: 0;
+}
+.demo-tag {
+  align-self: flex-start;
+  padding: 0.15rem 0.6rem;
+  border-radius: 99px;
+  font-weight: 800;
+  font-size: 0.7rem;
+}
+.demo-tag.azul {
+  background: var(--lp-azul-gelo);
+  color: #07788c;
+}
+.demo-tag.laranja {
+  background: #fff1e6;
+  color: #b24a06;
+}
+.demo-macete {
+  margin-top: auto;
+  padding: 0.55rem 0.6rem;
+  border-radius: 0.7rem;
+  background: #fff8db;
+  border-left: 3px solid var(--lp-amarelo);
+}
+.demo-alt {
+  padding: 0.5rem 0.6rem;
+  border-radius: 0.7rem;
+  background: #fff;
+  border: 2px solid #dfe5ee;
+  font-weight: 600;
+}
+.demo-ok {
+  margin-top: auto;
+  padding: 0.55rem 0.6rem;
+  border-radius: 0.7rem;
+  background: #dcfce7;
+  color: #166534;
+  font-weight: 700;
+}
+/* Sem animação: mostra a questão já respondida. */
+.demo-aula {
+  opacity: 0;
+}
+.demo-alt.certa {
+  border-color: #16a34a;
+  background: #f0fdf4;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .demo-aula {
+    animation: demo-aula 9s infinite;
+  }
+  .demo-questao {
+    animation: demo-questao 9s infinite;
+  }
+  .demo-alt.certa {
+    animation: demo-certa 9s infinite;
+  }
+  .demo-ok {
+    animation: demo-ok 9s infinite;
+  }
+  .h-raposa {
+    animation: entra 0.9s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+  }
+  .demo {
+    animation: entra-demo 0.9s 0.25s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+  }
+}
+@keyframes demo-aula {
+  0%,
+  38% {
+    opacity: 1;
+    transform: none;
+  }
+  44%,
+  100% {
+    opacity: 0;
+    transform: translateX(-30%);
+  }
+}
+@keyframes demo-questao {
+  0%,
+  38% {
+    opacity: 0;
+    transform: translateX(30%);
+  }
+  44%,
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes demo-certa {
+  0%,
+  60% {
+    border-color: #dfe5ee;
+    background: #fff;
+  }
+  64%,
+  100% {
+    border-color: #16a34a;
+    background: #f0fdf4;
+  }
+}
+@keyframes demo-ok {
+  0%,
+  64% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  68%,
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes entra {
+  from {
+    opacity: 0;
+    transform: translateY(40px) scale(0.94);
+  }
+}
+@keyframes entra-demo {
+  from {
+    opacity: 0;
+    transform: translateY(60px) rotate(12deg);
+  }
+}
+
+/* ---- Faixa com os fatos da compra ---- */
+.faixa-fatos {
+  background: var(--lp-amarelo);
+}
+.faixa-fatos ul {
+  width: min(100% - 2.5rem, 74rem);
+  margin: 0 auto;
+  padding: 1.4rem 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem 1.5rem;
+  font-size: 0.98rem;
+  line-height: 1.35;
+}
+.faixa-fatos b {
+  display: block;
+  font-family: var(--lp-titulo);
+  font-size: 1.2rem;
+}
+
+/* ---- Ciclo: aula, questão e revisão ---- */
+.ciclo-passos {
+  list-style: none;
+  margin: clamp(2.5rem, 5vw, 4rem) 0 0;
+  padding: 0;
+  display: grid;
+  gap: 1.5rem;
+}
+.passo {
+  position: relative;
+  display: grid;
+  gap: 1.5rem;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border-radius: 2rem;
+  overflow: hidden;
+}
+.passo-aula {
+  background: var(--lp-azul-gelo);
+}
+.passo-questao {
+  background: #fff1e6;
+}
+.passo-revisa {
+  background: var(--lp-marinho);
+  color: #fff;
+}
+.passo-revisa p {
+  color: #c9d3e6;
+}
+.passo-n {
+  display: inline-grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  margin-bottom: 1rem;
+  border-radius: 1rem;
+  font-family: var(--lp-titulo);
+  font-weight: 800;
+  font-size: 1.5rem;
+  background: var(--lp-marinho);
+  color: #fff;
+}
+.passo-revisa .passo-n {
+  background: var(--lp-amarelo);
+  color: var(--lp-marinho);
+}
+.passo h3 {
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  font-weight: 800;
+}
+.passo p {
+  margin: 0.75rem 0 0;
+  max-width: 30rem;
+  line-height: 1.55;
+}
+.passo img {
+  width: 100%;
+  height: auto;
+  border-radius: 1.25rem;
+  box-shadow: 0 30px 50px -30px rgba(16, 25, 45, 0.55);
+}
+.passo-aula img {
+  transform: rotate(-1.5deg);
+}
+.passo-questao img {
+  transform: rotate(1.5deg);
+}
+.passo img.passo-raposa {
+  width: min(55%, 15rem);
+  justify-self: center;
+  box-shadow: none;
+  border-radius: 0;
+  margin-bottom: calc(-1 * clamp(1.5rem, 4vw, 3rem));
+}
+
+/* ---- Cargos ---- */
+.cargos {
+  background: var(--lp-azul);
+}
+.cargos .lp-p {
+  color: var(--lp-marinho);
+  margin-top: 1.25rem;
+}
+.cargos-grade {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+}
+.cargos-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+.cargos-lista li {
+  padding: 0.55rem 1rem;
+  border-radius: 99px;
+  background: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+  box-shadow: 0 4px 0 rgba(16, 25, 45, 0.18);
+}
+.cargos-lista li:nth-child(4n + 2) {
+  background: var(--lp-amarelo);
+}
+.cargos-lista li.cargos-mais {
+  background: transparent;
+  box-shadow: none;
+  border: 2px dashed var(--lp-marinho);
+}
+.cargos-lista li:nth-child(4n + 3) {
+  background: var(--lp-marinho);
+  color: #fff;
+}
+
+.cargos-alvo {
+  width: 7.5rem;
+  height: auto;
+  margin-bottom: 1rem;
+  filter: drop-shadow(0 16px 18px rgba(16, 25, 45, 0.35));
+}
+
+/* ---- Oferta ---- */
+.oferta {
+  background:
+    radial-gradient(40rem 24rem at 90% 90%, rgba(251, 204, 26, 0.18), transparent 60%),
+    var(--lp-marinho);
+  color: #fff;
+}
+.oferta-grade {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+.oferta-cartao {
+  background: #fff;
+  color: var(--lp-marinho);
+  border-radius: 2rem;
+  padding: clamp(1.75rem, 4vw, 3rem);
+  border-bottom: 10px solid var(--lp-laranja);
+  box-shadow: 0 40px 80px -40px rgba(0, 0, 0, 0.8);
+}
+.oferta-cartao h2 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  font-weight: 800;
+}
+.oferta-valor {
+  margin: 1.25rem 0 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
+}
+.oferta-valor strong {
+  font-family: var(--lp-titulo);
+  font-size: clamp(3.5rem, 9vw, 5.5rem);
+  line-height: 1;
+  letter-spacing: -0.05em;
+  font-weight: 800;
+}
+.oferta-valor span {
+  color: #4a5568;
+  font-weight: 600;
+}
+.oferta-lista {
+  list-style: none;
+  margin: 0 0 2rem;
+  padding: 0;
+  display: grid;
+  gap: 0.8rem;
+}
+.oferta-lista li {
+  position: relative;
+  padding-left: 2.1rem;
+  line-height: 1.4;
+}
+.oferta-lista li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.05rem;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 50%;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2310192d' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E")
+      center / 70% no-repeat,
+    var(--lp-amarelo);
+}
+.garantia {
+  text-align: center;
+  padding: 1rem;
+}
+.garantia img {
+  width: min(60vw, 14rem);
+  height: auto;
+  filter: drop-shadow(0 24px 30px rgba(0, 0, 0, 0.45));
+}
+.garantia h3 {
+  font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+  letter-spacing: -0.03em;
+  font-weight: 800;
+  color: var(--lp-amarelo);
+  margin-top: 0.5rem;
+}
+.garantia p {
+  margin: 0.75rem auto 0;
+  max-width: 26rem;
+  color: #c9d3e6;
+  line-height: 1.55;
+}
+
+/* ---- Dúvidas ---- */
+.duvidas-grade {
+  display: grid;
+  gap: 2rem;
+}
+.duvidas .duvida {
+  background: #fff;
+  border: 2px solid #dfe5ee;
+  border-radius: 1.1rem;
+  margin-bottom: 0.75rem;
+}
+.duvidas .duvida summary {
+  font-family: var(--lp-titulo);
+  font-size: 1.2rem;
+}
+
+/* ---- Chamada final ---- */
+.final {
+  background: var(--lp-laranja);
+  padding-block: clamp(3.5rem, 8vw, 6rem);
+}
+.final-grade {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+.final h2 {
+  font-size: clamp(2rem, 5vw, 3.8rem);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  font-weight: 800;
+  max-width: 18ch;
+  text-wrap: balance;
+}
+
+.final-celular {
+  width: 7rem;
+  height: auto;
+  transform: rotate(-8deg);
+  filter: drop-shadow(0 16px 18px rgba(16, 25, 45, 0.35));
+}
+
+/* ---- Telas maiores ---- */
+@media (max-width: 29.99rem) {
+  .demo-tela {
+    height: 17rem;
+    font-size: 0.68rem;
+  }
+  .demo-quadro {
+    padding: 0.9rem 0.7rem;
+    gap: 0.4rem;
+  }
+  .demo-quadro b {
+    font-size: 0.88rem;
+  }
+  .demo-alt,
+  .demo-ok,
+  .demo-macete {
+    padding: 0.4rem 0.5rem;
+  }
+}
+@media (min-width: 30rem) and (max-width: 63.99rem) {
+  .h-cena {
+    width: min(100%, 34rem);
+    margin-inline: auto;
+  }
+}
+@media (min-width: 48rem) {
+  .faixa-fatos ul {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .passo {
+    grid-template-columns: 1fr 1.1fr;
+    align-items: center;
+    gap: 3rem;
+  }
+  .passo-questao .passo-texto {
+    order: 2;
+  }
+  .passo img.passo-raposa {
+    width: 14rem;
+    align-self: end;
+  }
+  .final-grade {
+    grid-template-columns: auto 1fr auto;
+  }
+  .final-celular {
+    width: 9rem;
+  }
+}
+@media (min-width: 64rem) {
+  .h-grade {
+    grid-template-columns: 1.15fr 1fr;
+    align-items: end;
+  }
+  .h-texto {
+    padding-bottom: 5rem;
+  }
+  .h-cena {
+    min-height: 36rem;
+  }
+  .h-raposa {
+    width: 25rem;
+    margin-right: 0;
+    margin-left: -9rem;
+  }
+  .demo {
+    right: 0;
+    bottom: 3.5rem;
+    width: 15rem;
+  }
+  .demo-tela {
+    height: 23rem;
+    font-size: 0.9rem;
+  }
+  .cargos-grade,
+  .oferta-grade {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+  }
+  .duvidas-grade {
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: start;
+  }
+  .duvidas-grade .lp-h2 {
+    position: sticky;
+    top: 6rem;
+  }
+}

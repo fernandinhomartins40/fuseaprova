@@ -1,51 +1,16 @@
 import { Link } from 'react-router-dom';
+import { useQuery } from '@tanstack/react-query';
 import { PRECO_APOSTILA_ONLINE_CENTAVOS } from '@fuse/shared/api';
+import { chamar } from '../api/cliente';
 import { formatarPreco, useMe } from '../app/sessao';
-
-const PASSOS = [
-  {
-    titulo: 'Escolha seu cargo',
-    texto: 'As matérias aparecem já filtradas pelo edital do seu cargo.',
-  },
-  {
-    titulo: 'Aprenda o tema',
-    texto: 'Uma explicação curta e direta, com exemplos, macetes e as pegadinhas.',
-  },
-  {
-    titulo: 'Responda a questão',
-    texto: 'Logo depois vem uma questão. Veja na hora o gabarito e a explicação.',
-  },
-];
-
-const RECURSOS = [
-  {
-    cor: 'azul',
-    titulo: 'Matérias filtradas pelo cargo',
-    texto: 'Você vê só o que o edital pede para a sua vaga.',
-  },
-  {
-    cor: 'laranja',
-    titulo: 'Sem baixar nada',
-    texto: 'Sem PDF e sem aplicativo: abre direto no navegador.',
-  },
-  {
-    cor: 'amarelo',
-    titulo: 'Questões de provas anteriores',
-    texto: 'Com a fonte de cada uma, mais questões inéditas.',
-  },
-  {
-    cor: 'marinho',
-    titulo: 'Celular, tablet e computador',
-    texto: 'Entre com e-mail e senha em qualquer aparelho.',
-  },
-];
+import '../styles/landing.css';
 
 const TEM = [
   'Todas as matérias do edital do seu cargo',
-  'Explicação curta de cada tema antes de cada questão',
-  'Questões com gabarito e explicação na hora',
-  'Marcação de acertei ou errei em cada questão',
-  '7 dias para desistir e receber o dinheiro de volta',
+  'Uma aula curta antes de cada questão',
+  'Gabarito e explicação assim que você responde',
+  'Acertos e erros guardados para revisar',
+  'Celular, tablet e computador, com o mesmo login',
 ];
 
 const DUVIDAS = [
@@ -55,214 +20,230 @@ const DUVIDAS = [
   },
   {
     p: 'Como eu pago?',
-    r: 'No Pix, com pagamento único. O acesso é liberado sozinho assim que o banco confirma, em geral em poucos segundos.',
+    r: 'No Pix, uma vez só. O acesso é liberado sozinho assim que o banco confirma, em geral em poucos segundos.',
   },
-  { p: 'Tem mensalidade?', r: 'Não. Você paga uma vez só.' },
+  { p: 'Tem mensalidade?', r: 'Não. Você paga uma vez e estuda até a prova.' },
   {
-    p: 'Preciso baixar algum aplicativo ou PDF?',
-    r: 'Não. Tudo abre no navegador do celular ou do computador, com o seu e-mail e senha. Você lê e responde na própria tela.',
+    p: 'Preciso baixar aplicativo ou PDF?',
+    r: 'Não. Tudo abre no navegador do celular ou do computador, com o seu e-mail e a sua senha.',
   },
   {
     p: 'Como é o estudo?',
-    r: 'Cada matéria ensina o tema e logo depois traz uma questão para você responder. Errou? A explicação aparece na hora.',
+    r: 'Cada matéria ensina o tema em poucos minutos e logo depois traz uma questão. Errou? A explicação aparece na hora.',
   },
   {
-    p: 'Como funciona a garantia de 7 dias?',
-    r: 'Pelo Código de Defesa do Consumidor, você pode desistir em até 7 dias depois da compra. É só pedir e devolvemos o valor no Pix.',
+    p: 'E se eu não gostar?',
+    r: 'Você tem 7 dias depois da compra para desistir (Código de Defesa do Consumidor). É só pedir pelo contato no rodapé e devolvemos o valor no Pix.',
   },
 ];
 
-function Seta() {
+/** O celular do topo mostra sozinho o ciclo do estudo: aula, questão e acerto. */
+function CelularDemo() {
   return (
-    <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-      <path
-        d="M5 12h14M13 6l6 6-6 6"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2.5"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
+    <div className="demo" aria-hidden="true">
+      <div className="demo-tela">
+        <div className="demo-quadro demo-aula">
+          <span className="demo-tag azul">Aula rápida</span>
+          <b>Concordância verbal</b>
+          <p>Verbo com sujeito no plural vai para o plural, mesmo quando o sujeito vem depois dele.</p>
+          <span className="demo-macete">Macete: troque a ordem. “Dois alunos faltaram.”</span>
+        </div>
+        <div className="demo-quadro demo-questao">
+          <span className="demo-tag laranja">Questão</span>
+          <b>Qual frase está correta?</b>
+          <span className="demo-alt">A) Faltou dois alunos.</span>
+          <span className="demo-alt certa">B) Faltaram dois alunos.</span>
+          <span className="demo-alt">C) Falta dois alunos.</span>
+          <span className="demo-ok">Acertou! O sujeito “dois alunos” pede o plural.</span>
+        </div>
+      </div>
+    </div>
   );
 }
 
 export function Inicio() {
   const me = useMe();
+  const cargos = useQuery({
+    queryKey: ['cargos'],
+    queryFn: () => chamar('apostilaCargos', { semRedirecionar: true }),
+  });
   const preco = formatarPreco(me.data?.precoCentavos ?? PRECO_APOSTILA_ONLINE_CENTAVOS);
   const destino = me.data ? '/materias' : '/cadastro';
-  const textoChamada = me.data ? 'Ir para as minhas matérias' : 'Começar a estudar agora';
+  const chamada = me.data ? 'Ir para as minhas matérias' : 'Começar a estudar';
+  const lista = cargos.data?.cargos ?? [];
 
   return (
     <div className="lp">
-      <section className="lp-hero" aria-labelledby="lp-titulo">
-        <div className="lp-faixa lp-hero-grade">
-          <div>
-            <p className="selo">Concurso Prefeitura de Palmital (PR)</p>
+      <section className="h" aria-labelledby="lp-titulo">
+        <div className="h-grade">
+          <div className="h-texto">
+            <p className="h-concurso">Prefeitura de Palmital (PR) · prova em fevereiro de 2027</p>
             <h1 id="lp-titulo">Estude só o que cai na sua prova.</h1>
-            <p className="destaque">
-              Plataforma 100% online e sem PDF. A gente ensina o tema e logo depois você responde
-              uma questão, com a explicação na hora, direto no navegador.
+            <p className="h-sub">
+              A apostila online que ensina cada tema em poucos minutos e logo pergunta, com a
+              resposta explicada na hora. Do jeito que a banca cobra, separado pelo seu cargo.
             </p>
-            <p className="acoes">
-              <Link className="botao grande" to={destino}>
-                {textoChamada} <Seta />
+            <div className="h-acoes">
+              <Link className="cta" to={destino}>
+                {chamada}
               </Link>
-              <a className="botao secundario grande" href="#por-dentro">
-                Ver como funciona
-              </a>
-            </p>
-            <ul className="lp-selos">
-              <li>Acesso imediato</li>
-              <li>Sem mensalidade</li>
-              <li>Celular, tablet e PC</li>
-            </ul>
+              <p className="h-preco">
+                <strong>{preco}</strong> no Pix, uma vez só
+              </p>
+            </div>
           </div>
-          <div className="lp-aparelhos">
+          <div className="h-cena">
             <img
-              className="lp-notebook"
-              src="/tela-notebook.webp"
-              alt="A Apostila Certa aberta no computador: a explicação do tema antes da questão"
-              width={1200}
-              height={764}
+              className="h-raposa"
+              src="/lp/hero-raposa.webp"
+              alt="A raposa da Apostila Certa sentada numa pilha de livros, com um check na mão"
+              width={760}
+              height={1140}
+              fetchPriority="high"
             />
-            <img
-              className="lp-celular"
-              src="/tela-celular.webp"
-              alt="A Apostila Certa no celular, com uma questão respondida"
-              width={420}
-              height={859}
-            />
-            <img
-              className="lp-mascote"
-              src="/mascote-tablet.webp"
-              alt=""
-              width={480}
-              height={700}
-            />
+            <CelularDemo />
           </div>
         </div>
       </section>
 
-      <section id="por-dentro" className="lp-secao" aria-labelledby="lp-dentro">
-        <div className="lp-faixa">
-          <h2 id="lp-dentro" className="lp-titulo">
-            Conheça a apostila por dentro
+      <section className="faixa-fatos" aria-label="Como funciona a compra">
+        <ul>
+          <li>
+            <b>Acesso na hora</b> liberado sozinho quando o Pix cai
+          </li>
+          <li>
+            <b>Sem mensalidade</b> você paga uma vez
+          </li>
+          <li>
+            <b>Sem PDF</b> abre no navegador
+          </li>
+          <li>
+            <b>7 dias</b> para desistir com o dinheiro de volta
+          </li>
+        </ul>
+      </section>
+
+      <section id="por-dentro" className="lp-bloco ciclo" aria-labelledby="lp-ciclo">
+        <div className="lp-largura">
+          <h2 id="lp-ciclo" className="lp-h2">
+            Cada matéria é uma conversa curta: aprende, responde, revisa.
           </h2>
-          <p className="lp-sub">Estudo ativo de verdade: 100% online, prático e sem enrolação.</p>
-          <div className="lp-cards">
-            <article className="lp-card">
-              <div>
-                <h3>Primeiro ensina o tema</h3>
-                <p>Antes de cada questão, uma explicação curta com macetes e pontos de atenção.</p>
-              </div>
-              <img
-                src="/tela-resumo.webp"
-                alt="Explicação do tema na Apostila Certa"
-                width={600}
-                height={454}
-                loading="lazy"
-              />
-            </article>
-            <article className="lp-card">
-              <div>
-                <h3>Depois, a questão</h3>
-                <p>Toque na alternativa e veja na hora se acertou, com a explicação.</p>
-              </div>
-              <img
-                src="/tela-questao.webp"
-                alt="Questão respondida com o gabarito e a explicação"
-                width={600}
-                height={536}
-                loading="lazy"
-              />
-            </article>
-            <article className="lp-card lp-card-largo">
-              <div>
-                <h3>Saiba o que revisar</h3>
+          <ol className="ciclo-passos">
+            <li className="passo passo-aula">
+              <div className="passo-texto">
+                <span className="passo-n">1</span>
+                <h3>Primeiro, a aula</h3>
                 <p>
-                  A apostila guarda o que você acertou e o que errou. Quando voltar à matéria, cada
-                  questão mostra como foi da última vez.
+                  Uma explicação direta do tema, com exemplos, macetes e as pegadinhas que mais
+                  derrubam candidatos. Dá para ler no ônibus.
                 </p>
               </div>
-              <img
-                className="lp-mascote-oi"
-                src="/mascote-oi.webp"
-                alt=""
-                width={420}
-                height={551}
-                loading="lazy"
-              />
-            </article>
-          </div>
-          <ul className="lp-recursos">
-            {RECURSOS.map((r) => (
-              <li key={r.titulo} className={`lp-recurso ${r.cor}`}>
-                <h3>{r.titulo}</h3>
-                <p>{r.texto}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section id="como-funciona" className="lp-secao lp-cinza" aria-labelledby="lp-como">
-        <div className="lp-faixa">
-          <h2 id="lp-como" className="lp-titulo">
-            Simples, rápido e fácil em 3 passos
-          </h2>
-          <ol className="lp-passos">
-            {PASSOS.map((p, i) => (
-              <li key={p.titulo}>
-                <span className="lp-passo-num" aria-hidden="true">
-                  {String(i + 1).padStart(2, '0')}
-                </span>
-                <div>
-                  <h3>{p.titulo}</h3>
-                  <p>{p.texto}</p>
-                </div>
-              </li>
-            ))}
+              <img src="/tela-resumo.webp" alt="Aula de um tema na Apostila Certa" width={600} height={454} loading="lazy" />
+            </li>
+            <li className="passo passo-questao">
+              <div className="passo-texto">
+                <span className="passo-n">2</span>
+                <h3>Logo depois, a questão</h3>
+                <p>
+                  Questões de provas anteriores, com a fonte, e questões inéditas no mesmo estilo.
+                  Você toca na alternativa e vê na hora se acertou e por quê.
+                </p>
+              </div>
+              <img src="/tela-questao.webp" alt="Questão respondida com o gabarito e a explicação" width={600} height={536} loading="lazy" />
+            </li>
+            <li className="passo passo-revisa">
+              <div className="passo-texto">
+                <span className="passo-n">3</span>
+                <h3>Depois, você revisa o que errou</h3>
+                <p>
+                  A apostila guarda cada acerto e cada erro. Quando voltar à matéria, ela abre na
+                  questão que faltou e mostra como foi da última vez.
+                </p>
+              </div>
+              <img className="passo-raposa" src="/mascote-oi.webp" alt="" width={420} height={551} loading="lazy" />
+            </li>
           </ol>
         </div>
       </section>
 
-      <section id="preco" className="lp-secao" aria-labelledby="lp-valor">
-        <div className="lp-faixa">
-          <h2 id="lp-valor" className="lp-titulo">
-            Quanto custa
-          </h2>
-          <div className="lp-preco">
-            <p className="lp-preco-selo">Pagamento único · Acesso imediato</p>
-            <h3>Apostila completa · Prefeitura de Palmital (PR)</h3>
-            <p className="lp-preco-valor">
-              <strong>{preco}</strong> <span>no Pix · liberação na hora</span>
+      <section className="lp-bloco cargos" aria-labelledby="lp-cargos">
+        <div className="lp-largura cargos-grade">
+          <div>
+            <img className="cargos-alvo" src="/lp/objeto-alvo.webp" alt="" width={240} height={240} loading="lazy" />
+            <h2 id="lp-cargos" className="lp-h2">
+              Feita para o seu cargo, não para todo mundo.
+            </h2>
+            <p className="lp-p">
+              {lista.length > 0 ? `São ${lista.length} cargos no edital. ` : ''}Você escolhe o seu
+              e a apostila mostra só as matérias que o edital pede para ele. Nada de estudar conteúdo
+              que não vai cair.
             </p>
-            <ul className="lp-checks">
+            <Link className="cta secundario" to={destino}>
+              {me.data ? 'Ver minhas matérias' : 'Escolher meu cargo'}
+            </Link>
+          </div>
+          {lista.length > 0 && (
+            <ul className="cargos-lista" aria-label="Cargos do edital">
+              {lista.slice(0, 24).map((c) => (
+                <li key={c.id}>{c.nome}</li>
+              ))}
+              {lista.length > 24 && <li className="cargos-mais">+ {lista.length - 24} cargos</li>}
+            </ul>
+          )}
+        </div>
+      </section>
+
+      <section id="preco" className="lp-bloco oferta" aria-labelledby="lp-valor">
+        <div className="lp-largura oferta-grade">
+          <div className="oferta-cartao">
+            <h2 id="lp-valor">Apostila completa do seu cargo</h2>
+            <p className="oferta-valor">
+              <strong>{preco}</strong>
+              <span>pagamento único no Pix</span>
+            </p>
+            <ul className="oferta-lista">
               {TEM.map((t) => (
                 <li key={t}>{t}</li>
               ))}
             </ul>
-            <Link className="botao grande bloco" to={destino}>
-              {me.data ? textoChamada : 'Garantir minha apostila agora'} <Seta />
+            <Link className="cta bloco" to={destino}>
+              {me.data ? chamada : 'Garantir minha apostila'}
             </Link>
-            <p className="lp-preco-rodape">Pix · Garantia de 7 dias · Acesso imediato</p>
+          </div>
+          <div className="garantia">
+            <img src="/lp/objeto-escudo.webp" alt="" width={320} height={320} loading="lazy" />
+            <h3>7 dias para desistir</h3>
+            <p>
+              Entrou e não era o que esperava? Peça o reembolso em até 7 dias depois da compra e o
+              valor volta inteiro no Pix.
+            </p>
           </div>
         </div>
       </section>
 
-      <section id="duvidas" className="lp-secao lp-cinza" aria-labelledby="lp-duvidas">
-        <div className="lp-faixa lp-estreita">
-          <h2 id="lp-duvidas" className="lp-titulo">
-            Dúvidas frequentes
+      <section id="duvidas" className="lp-bloco duvidas" aria-labelledby="lp-duvidas">
+        <div className="lp-largura duvidas-grade">
+          <h2 id="lp-duvidas" className="lp-h2">
+            Perguntas de quem está decidindo
           </h2>
-          <p className="lp-sub">Tem alguma dúvida? Nós respondemos.</p>
-          {DUVIDAS.map((d) => (
-            <details key={d.p} className="duvida">
-              <summary>{d.p}</summary>
-              <p>{d.r}</p>
-            </details>
-          ))}
+          <div>
+            {DUVIDAS.map((d) => (
+              <details key={d.p} className="duvida">
+                <summary>{d.p}</summary>
+                <p>{d.r}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="final" aria-labelledby="lp-final">
+        <div className="lp-largura final-grade">
+          <img className="final-celular" src="/lp/objeto-celular.webp" alt="" width={240} height={240} loading="lazy" />
+          <h2 id="lp-final">A prova não espera. Comece pela primeira matéria hoje.</h2>
+          <Link className="cta escuro" to={destino}>
+            {chamada}
+          </Link>
         </div>
       </section>
     </div>
