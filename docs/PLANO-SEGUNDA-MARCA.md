@@ -1,6 +1,6 @@
 # Plano: segunda marca (apostila online por R$ 97)
 
-Escrito em 14/12/2026 a pedido do dono. Começa depois de 18/12/2026.
+Escrito em 14/12/2026 a pedido do dono e revisado em 15/12/2026, com a divisão por agentes. Começa depois de 18/12/2026.
 
 ## A ideia
 - Uma marca nova, com nome, logo e site próprios, para quem acha o Fuse Aprova caro (R$ 297 em janeiro).
@@ -39,7 +39,9 @@ O conteúdo já está pronto no banco: as questões publicadas, as explicações
    - `POST /apostila/responder`: devolve certo ou errado e a explicação, e guarda a marcação.
 4. **Conta separada por marca.**
    - Cadastro e login no domínio novo, com cookie próprio.
-   - A mesma tabela de usuários, com a marca de origem, para o aluno de uma marca não ver nada da outra.
+   - A mesma tabela de usuários, com a coluna `marca` (`fuse` ou `apostila`), para o aluno de uma marca não ver nada da outra.
+   - O e-mail e o CPF passam a ser únicos **por marca**. Assim, a mesma pessoa pode ter as duas contas.
+   - A amostra grátis do Fuse Aprova (D66) não vale na apostila. A apostila mostra **uma matéria aberta** de amostra, sem cadastro.
    - Superadmin, financeiro e LGPD continuam num lugar só.
 5. **Testes:**
    - 402 sem pagamento;
@@ -63,11 +65,43 @@ Fica fora de propósito: app nativo (nada de análise da Apple e do Google), off
   Isso cai em propaganda enganosa (CDC art. 37) e, se vazar, mancha as duas marcas numa cidade onde todo mundo se conhece.
 - **Conteúdo:** usar só o que já é publicado no Fuse Aprova: questões de provas com a origem citada, como hoje, e autorais. Nunca atribuir questão autoral a prova real.
 
+## Sugestões de nome (para o dono escolher)
+Nomes curtos, sem "Fuse" e sem lembrar a Capi. Ver se o domínio .com.br está livre antes de decidir:
+
+| Nome | Ideia |
+|---|---|
+| **Apostila Certa** | diz o que é; bom para busca no Google |
+| **Passo Concursos** | simples e local; "um passo para a vaga" |
+| **Resumo Aprova** | resumo mais questão; deixa claro que é leitura |
+| **Gabarita Já** | foco no quiz com gabarito na hora |
+
+## Divisão entre agentes
+Regra da casa: **no máximo 2 agentes ao mesmo tempo**, cada um só nos seus arquivos. A onda 1 pode começar antes das decisões do dono. A onda 2 precisa do nome e do domínio.
+
+| Onda | Agente | Parte | Arquivos que são dele | Depende de | Modelo | Pronto quando |
+|---|---|---|---|---|---|---|
+| 1 | **M1 Servidor** | `marca` no usuário, produto `apostila_online` no pagamento, guarda `exigirApostila`, rotas `/apostila/*`, cookie por marca | `packages/db` (migração), `packages/shared/src/api/apostila.ts`, `apps/api/src/rotas/apostila.ts`, `apps/api/src/servicos/apostilaOnline.ts`, ajuste em auth e pagamentos | nada | **Opus** | os 4 testes da seção 5 verdes; aluno do Fuse Aprova sem mudança nenhuma (testes de não regressão) |
+| 1 | **M2 Site da apostila** | Novo `apps/apostila` (Vite + React): cadastro, Pix, lista de matérias, página da matéria com o resumo e o quiz, e uma matéria de amostra | `apps/apostila/**`, `pnpm-workspace` e `turbo.json` (só a entrada nova) | contrato do M1 (`apostila.ts` do shared) | Sonnet | roda com mock; axe sem violação; funciona bem no celular |
+| 2 | **M3 Marca e página de venda** | Logo e ícones pelo Codex (skill imagegen), cores e fontes próprias, página de venda, termos e privacidade com a razão social e o CNPJ | `apps/apostila/src/marca/**`, `apps/apostila/public/**` | M2 e o nome escolhido | Sonnet | identidade sem nada do Fuse Aprova; rodapé com CNPJ (Decreto 7.962) |
+| 2 | **M4 Infra e lançamento** | Domínio no Caddy da VPS, build no workflow, preço no superadmin, filtro por marca no financeiro, D68 no `DECISOES.md` | `infra/`, `.github/workflows/`, `apps/web/src/admin` e `apps/api/src/rotas/super` (só o filtro e o preço) | M1, M2, M3 e o domínio comprado | **Opus** | deploy verde; Pix de teste no sandbox libera só a apostila |
+
+### Prompt base de cada agente
+> Você é o agente `<AGENTE>` da segunda marca (apostila online por R$ 97) do Fuse Aprova (repositório `c:\FuseDev\fuseaprova`). Leia `CLAUDE.md`, `docs/PLANO-SEGUNDA-MARCA.md` (este plano) e `docs/DECISOES.md`. Faça só a sua parte da tabela "Divisão entre agentes", só nos arquivos que são seus. Regras:
+> - quem paga o Fuse Aprova não ganha a apostila, e vice-versa;
+> - nunca mande o gabarito antes da resposta;
+> - a apostila não tem trilha, XP, revisão nem simulado, para não canibalizar;
+> - interface em português do Brasil;
+> - nada da identidade do Fuse Aprova (Capi e tokens);
+> - nenhum serviço externo além do Asaas.
+>
+> Rode lint, typecheck e os testes, incluindo os de não regressão do Fuse Aprova. Faça commits pequenos (`feat(apostila): ...`) e push na main. Responda com o que fez, os testes e o que ficou pendente.
+
 ## Decisões do dono (pendentes)
-1. Nome e domínio da marca nova.
+1. Nome e domínio da marca nova (ver as sugestões acima).
 2. Mesma empresa (nome fantasia) ou CNPJ novo?
 3. A apostila cobre todos os 49 cargos ou só os de maior procura?
 4. Quem comprou a apostila pode passar para o Fuse Aprova pagando a diferença (R$ 200)? Isso revela a ligação, mas recupera quem quer mais.
+5. A apostila vale até o dia da prova, como o Fuse Aprova, ou por 12 meses?
 
 ## Decisões já tomadas (14/12)
 - O intensivão entra no plano normal do Fuse Aprova, sem custo extra, que em janeiro será R$ 297.
