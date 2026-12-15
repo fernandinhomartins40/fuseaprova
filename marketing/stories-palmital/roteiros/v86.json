@@ -17,26 +17,29 @@
     "Google Play": "Gúgou Plêi",
     "iPhone": "Aifôni"
   },
-  "titulo": "Baixe o aplicativo (iPhone e Android)",
+  "titulo": "Como baixar o aplicativo (iPhone e Android) — didático",
   "dia": "app-nativo",
   "falas": {
     "gancho": [
-      "Aluno do Fuse Aprova: agora você estuda pelo aplicativo, direto no celular. E é muito mais fácil."
-    ],
-    "app": [
-      "Ele abre num toque, em tela cheia, sem navegador. E a sua trilha, as revisões e os simulados continuam de onde você parou."
+      "Veja, passo a passo, como baixar o aplicativo do Fuse Aprova no seu celular. Baixar o aplicativo é gratuito."
     ],
     "iphone": [
-      "No iPhone, abra a App Store, toque em buscar e digite Fuse Aprova. Depois, toque em obter. Pronto, já está instalado."
+      "No iPhone, abra a App Store. Toque em buscar, lá embaixo, e digite Fuse Aprova. Toque em obter e confirme. Quando terminar, toque em abrir."
     ],
     "android": [
-      "No Android, abra a Google Play, pesquise Fuse Aprova e toque em instalar."
+      "No Android, abra a Google Play. Toque na lupa e digite Fuse Aprova. Toque no aplicativo e depois em instalar. Quando terminar, toque em abrir."
     ],
     "entrar": [
-      "Depois, é só entrar com o mesmo e-mail e a mesma senha que você já usa."
+      "Ao abrir o aplicativo, entre com o mesmo e-mail e a mesma senha que você usa no site."
+    ],
+    "gratis": [
+      "Ainda não tem conta? Crie a sua grátis no site, Fuse Aprova, ponto com, ponto bê érre, e teste vinte questões sem pagar nada. O que é pago é só a assinatura, que libera o preparatório completo no site e no aplicativo."
+    ],
+    "app": [
+      "E com o aplicativo fica muito mais fácil: ele abre num toque, em tela cheia, e continua de onde você parou."
     ],
     "fecho": [
-      "Baixe agora o aplicativo do Fuse Aprova e estude onde você estiver."
+      "Pronto! Agora é só estudar pelo aplicativo, onde você estiver."
     ]
   }
 }

@@ -2,177 +2,84 @@
   "gancho": [
     {
       "arquivo": "audio/v86/voz-gancho-1.wav",
-      "segundos": 6.647,
-      "texto": "Aluno do Fuse Aprova: agora você estuda pelo aplicativo, direto no celular. E é muito mais fácil.",
+      "segundos": 6.907,
+      "texto": "Veja, passo a passo, como baixar o aplicativo do Fuse Aprova no seu celular. Baixar o aplicativo é gratuito.",
       "palavras": [
         [
-          "aluno",
-          0.08
+          "veja",
+          0.12
         ],
         [
-          "do",
-          0.42
-        ],
-        [
-          "fuzi",
-          0.6
-        ],
-        [
-          "aprova",
-          0.84
-        ],
-        [
-          "agora",
-          1.76
-        ],
-        [
-          "voce",
-          2.18
-        ],
-        [
-          "estuda",
-          2.4
-        ],
-        [
-          "pelo",
-          2.78
-        ],
-        [
-          "aplicativo",
-          2.94
-        ],
-        [
-          "direto",
-          3.92
-        ],
-        [
-          "no",
-          4.38
-        ],
-        [
-          "celular",
-          4.52
-        ],
-        [
-          "e",
-          5.26
-        ],
-        [
-          "e",
-          5.36
-        ],
-        [
-          "muito",
-          5.6
-        ],
-        [
-          "mais",
-          5.92
-        ],
-        [
-          "facil",
-          6.18
-        ]
-      ]
-    }
-  ],
-  "app": [
-    {
-      "arquivo": "audio/v86/voz-app-1.wav",
-      "segundos": 7.912,
-      "texto": "Ele abre num toque, em tela cheia, sem navegador. E a sua trilha, as revisões e os simulados continuam de onde você parou.",
-      "palavras": [
-        [
-          "ele",
-          0.08
-        ],
-        [
-          "abre",
-          0.32
-        ],
-        [
-          "num",
-          0.6
-        ],
-        [
-          "toque",
-          0.86
-        ],
-        [
-          "em",
-          1.42
-        ],
-        [
-          "tela",
-          1.6
-        ],
-        [
-          "cheia",
-          1.94
-        ],
-        [
-          "sem",
-          2.54
-        ],
-        [
-          "navegador",
-          2.7
-        ],
-        [
-          "e",
-          3.58
+          "passo",
+          0.68
         ],
         [
           "a",
-          3.66
+          0.96
         ],
         [
-          "sua",
-          3.78
+          "passo",
+          1.1
         ],
         [
-          "trilha",
-          4.019
+          "como",
+          1.6
         ],
         [
-          "as",
-          4.56
+          "baixar",
+          1.82
         ],
         [
-          "revisoes",
-          4.7
+          "o",
+          2.22
+        ],
+        [
+          "aplicativo",
+          2.3
+        ],
+        [
+          "do",
+          2.94
+        ],
+        [
+          "fuzi",
+          3.16
+        ],
+        [
+          "aprova",
+          3.42
+        ],
+        [
+          "no",
+          3.86
+        ],
+        [
+          "seu",
+          4.059
+        ],
+        [
+          "celular",
+          4.26
+        ],
+        [
+          "baixar",
+          5.04
+        ],
+        [
+          "o",
+          5.38
+        ],
+        [
+          "aplicativo",
+          5.44
         ],
         [
           "e",
-          5.34
+          6.14
         ],
         [
-          "os",
-          5.4
-        ],
-        [
-          "simulados",
-          5.52
-        ],
-        [
-          "continuam",
-          6.22
-        ],
-        [
-          "de",
-          6.88
-        ],
-        [
-          "onde",
-          7.02
-        ],
-        [
-          "voce",
-          7.28
-        ],
-        [
-          "parou",
-          7.54
+          "gratuito",
+          6.24
         ]
       ]
     }
@@ -180,16 +87,16 @@
   "iphone": [
     {
       "arquivo": "audio/v86/voz-iphone-1.wav",
-      "segundos": 9.349,
-      "texto": "No iPhone, abra a App Store, toque em buscar e digite Fuse Aprova. Depois, toque em obter. Pronto, já está instalado.",
+      "segundos": 10.833,
+      "texto": "No iPhone, abra a App Store. Toque em buscar, lá embaixo, e digite Fuse Aprova. Toque em obter e confirme. Quando terminar, toque em abrir.",
       "palavras": [
         [
           "no",
-          0.08
+          0.1
         ],
         [
           "aifoni",
-          0.2
+          0.22
         ],
         [
           "abra",
@@ -197,75 +104,91 @@
         ],
         [
           "a",
-          1.4
+          1.46
         ],
         [
           "ep",
-          1.58
+          1.68
         ],
         [
           "istor",
-          1.76
+          1.88
         ],
         [
           "toque",
-          2.56
+          2.68
         ],
         [
           "em",
-          2.86
+          3.02
         ],
         [
           "buscar",
-          2.98
+          3.22
+        ],
+        [
+          "la",
+          3.92
+        ],
+        [
+          "embaixo",
+          4.019
         ],
         [
           "e",
-          3.66
+          4.68
         ],
         [
           "digite",
-          3.76
+          4.8
         ],
         [
           "fuzi",
-          4.46
+          5.5
         ],
         [
           "aprova",
-          4.78
-        ],
-        [
-          "depois",
-          5.72
+          5.82
         ],
         [
           "toque",
-          6.4
+          6.68
         ],
         [
           "em",
-          6.7
+          7.0
         ],
         [
           "obter",
-          6.94
+          7.18
         ],
         [
-          "pronto",
-          7.8
+          "e",
+          7.82
         ],
         [
-          "ja",
-          8.44
+          "confirme",
+          7.92
         ],
         [
-          "esta",
-          8.56
-        ],
-        [
-          "instalado",
+          "quando",
           8.78
+        ],
+        [
+          "terminar",
+          9.04
+        ],
+        [
+          "toque",
+          9.72
+        ],
+        [
+          "em",
+          10.08
+        ],
+        [
+          "abrir",
+          10.36
         ]
       ]
     }
@@ -273,8 +196,8 @@
   "android": [
     {
       "arquivo": "audio/v86/voz-android-1.wav",
-      "segundos": 5.724,
-      "texto": "No Android, abra a Google Play, pesquise Fuse Aprova e toque em instalar.",
+      "segundos": 10.638,
+      "texto": "No Android, abra a Google Play. Toque na lupa e digite Fuse Aprova. Toque no aplicativo e depois em instalar. Quando terminar, toque em abrir.",
       "palavras": [
         [
           "no",
@@ -286,47 +209,95 @@
         ],
         [
           "abra",
-          1.06
+          0.98
         ],
         [
           "a",
-          1.38
+          1.36
         ],
         [
           "gugou",
-          1.56
+          1.54
         ],
         [
           "plei",
-          1.92
-        ],
-        [
-          "pesquise",
-          2.48
-        ],
-        [
-          "fuzi",
-          3.18
-        ],
-        [
-          "aprova",
-          3.46
-        ],
-        [
-          "e",
-          4.22
+          1.9
         ],
         [
           "toque",
-          4.38
+          2.56
+        ],
+        [
+          "na",
+          2.82
+        ],
+        [
+          "lupa",
+          3.0
+        ],
+        [
+          "e",
+          3.42
+        ],
+        [
+          "digite",
+          3.54
+        ],
+        [
+          "fuzi",
+          4.24
+        ],
+        [
+          "aprova",
+          4.56
+        ],
+        [
+          "toque",
+          5.52
+        ],
+        [
+          "no",
+          5.76
+        ],
+        [
+          "aplicativo",
+          5.86
+        ],
+        [
+          "e",
+          6.64
+        ],
+        [
+          "depois",
+          6.74
         ],
         [
           "em",
-          4.78
+          7.32
         ],
         [
           "instalar",
-          5.06
+          7.58
+        ],
+        [
+          "quando",
+          8.54
+        ],
+        [
+          "terminar",
+          8.8
+        ],
+        [
+          "toque",
+          9.52
+        ],
+        [
+          "em",
+          9.9
+        ],
+        [
+          "abrir",
+          10.2
         ]
       ]
     }
@@ -334,72 +305,350 @@
   "entrar": [
     {
       "arquivo": "audio/v86/voz-entrar-1.wav",
-      "segundos": 4.322,
-      "texto": "Depois, é só entrar com o mesmo e-mail e a mesma senha que você já usa.",
+      "segundos": 5.141,
+      "texto": "Ao abrir o aplicativo, entre com o mesmo e-mail e a mesma senha que você usa no site.",
       "palavras": [
         [
-          "depois",
-          0.1
+          "ao",
+          0.08
         ],
         [
-          "e",
-          0.78
-        ],
-        [
-          "so",
-          0.94
-        ],
-        [
-          "entrar",
-          1.1
-        ],
-        [
-          "com",
-          1.5
+          "abrir",
+          0.22
         ],
         [
           "o",
-          1.62
+          0.5
+        ],
+        [
+          "aplicativo",
+          0.58
+        ],
+        [
+          "entre",
+          1.56
+        ],
+        [
+          "com",
+          1.88
+        ],
+        [
+          "o",
+          2.02
         ],
         [
           "mesmo",
-          1.76
+          2.16
         ],
         [
           "email",
-          2.06
+          2.48
         ],
         [
           "e",
-          2.52
+          2.92
         ],
         [
           "a",
-          2.62
+          3.02
         ],
         [
           "mesma",
-          2.76
+          3.2
         ],
         [
           "senha",
-          3.18
+          3.66
         ],
         [
           "que",
-          3.44
+          3.92
         ],
         [
           "voce",
-          3.56
-        ],
-        [
-          "ja",
-          3.82
+          4.04
         ],
         [
           "usa",
-          4.04
+          4.38
+        ],
+        [
+          "no",
+          4.56
+        ],
+        [
+          "site",
+          4.72
+        ]
+      ]
+    }
+  ],
+  "gratis": [
+    {
+      "arquivo": "audio/v86/voz-gratis-1.wav",
+      "segundos": 12.796,
+      "texto": "Ainda não tem conta? Crie a sua grátis no site, Fuse Aprova, ponto com, ponto bê érre, e teste vinte questões sem pagar nada. O que é pago é só a assinatura, que libera o preparatório completo no site e no aplicativo.",
+      "palavras": [
+        [
+          "ainda",
+          0.08
+        ],
+        [
+          "nao",
+          0.34
+        ],
+        [
+          "tem",
+          0.48
+        ],
+        [
+          "conta",
+          0.68
+        ],
+        [
+          "crie",
+          1.36
+        ],
+        [
+          "a",
+          1.56
+        ],
+        [
+          "sua",
+          1.7
+        ],
+        [
+          "gratis",
+          1.94
+        ],
+        [
+          "no",
+          2.4
+        ],
+        [
+          "site",
+          2.58
+        ],
+        [
+          "fuzi",
+          3.08
+        ],
+        [
+          "aprova",
+          3.34
+        ],
+        [
+          "ponto",
+          3.86
+        ],
+        [
+          "com",
+          4.2
+        ],
+        [
+          "ponto",
+          4.42
+        ],
+        [
+          "be",
+          4.68
+        ],
+        [
+          "erre",
+          4.88
+        ],
+        [
+          "e",
+          5.24
+        ],
+        [
+          "teste",
+          5.4
+        ],
+        [
+          "vinte",
+          5.88
+        ],
+        [
+          "questoes",
+          6.18
+        ],
+        [
+          "sem",
+          6.72
+        ],
+        [
+          "pagar",
+          6.92
+        ],
+        [
+          "nada",
+          7.32
+        ],
+        [
+          "o",
+          8.0
+        ],
+        [
+          "que",
+          8.08
+        ],
+        [
+          "e",
+          8.18
+        ],
+        [
+          "pago",
+          8.32
+        ],
+        [
+          "e",
+          8.62
+        ],
+        [
+          "so",
+          8.8
+        ],
+        [
+          "a",
+          8.92
+        ],
+        [
+          "assinatura",
+          8.96
+        ],
+        [
+          "que",
+          9.68
+        ],
+        [
+          "libera",
+          9.78
+        ],
+        [
+          "o",
+          10.06
+        ],
+        [
+          "preparatorio",
+          10.12
+        ],
+        [
+          "completo",
+          10.76
+        ],
+        [
+          "no",
+          11.34
+        ],
+        [
+          "site",
+          11.54
+        ],
+        [
+          "e",
+          11.94
+        ],
+        [
+          "no",
+          12.02
+        ],
+        [
+          "aplicativo",
+          12.1
+        ]
+      ]
+    }
+  ],
+  "app": [
+    {
+      "arquivo": "audio/v86/voz-app-1.wav",
+      "segundos": 6.754,
+      "texto": "E com o aplicativo fica muito mais fácil: ele abre num toque, em tela cheia, e continua de onde você parou.",
+      "palavras": [
+        [
+          "e",
+          0.06
+        ],
+        [
+          "com",
+          0.16
+        ],
+        [
+          "o",
+          0.28
+        ],
+        [
+          "aplicativo",
+          0.36
+        ],
+        [
+          "fica",
+          1.14
+        ],
+        [
+          "muito",
+          1.54
+        ],
+        [
+          "mais",
+          1.86
+        ],
+        [
+          "facil",
+          2.1
+        ],
+        [
+          "ele",
+          2.74
+        ],
+        [
+          "abre",
+          2.96
+        ],
+        [
+          "num",
+          3.2
+        ],
+        [
+          "toque",
+          3.46
+        ],
+        [
+          "em",
+          3.98
+        ],
+        [
+          "tela",
+          4.18
+        ],
+        [
+          "cheia",
+          4.56
+        ],
+        [
+          "e",
+          5.1
+        ],
+        [
+          "continua",
+          5.22
+        ],
+        [
+          "de",
+          5.78
+        ],
+        [
+          "onde",
+          5.9
+        ],
+        [
+          "voce",
+          6.12
+        ],
+        [
+          "parou",
+          6.38
         ]
       ]
     }
@@ -407,56 +656,48 @@
   "fecho": [
     {
       "arquivo": "audio/v86/voz-fecho-1.wav",
-      "segundos": 4.367,
-      "texto": "Baixe agora o aplicativo do Fuse Aprova e estude onde você estiver.",
+      "segundos": 3.882,
+      "texto": "Pronto! Agora é só estudar pelo aplicativo, onde você estiver.",
       "palavras": [
         [
-          "baixe",
-          0.1
+          "pronto",
+          0.04
         ],
         [
           "agora",
-          0.42
-        ],
-        [
-          "o",
-          0.78
-        ],
-        [
-          "aplicativo",
-          0.86
-        ],
-        [
-          "do",
-          1.48
-        ],
-        [
-          "fuzi",
-          1.68
-        ],
-        [
-          "aprova",
-          1.96
+          0.74
         ],
         [
           "e",
-          2.54
+          1.04
         ],
         [
-          "estude",
-          2.66
+          "so",
+          1.28
+        ],
+        [
+          "estudar",
+          1.44
+        ],
+        [
+          "pelo",
+          1.86
+        ],
+        [
+          "aplicativo",
+          2.02
         ],
         [
           "onde",
-          3.28
+          2.9
         ],
         [
           "voce",
-          3.56
+          3.16
         ],
         [
           "estiver",
-          3.84
+          3.42
         ]
       ]
     }
