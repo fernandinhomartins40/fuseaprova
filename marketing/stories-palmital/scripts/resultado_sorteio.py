@@ -15,21 +15,21 @@ sys.path.insert(0, str(RAIZ / 'scripts'))
 import eleven  # noqa: E402
 
 PASTA = RAIZ / 'public' / 'audio' / 'resultado-sorteio'
-VOZ = 'uSLIsyEZR0zap18vVyEt'  # João: masculina e animada (o dono não quer voz feminina nem leitura desanimada)
-# estabilidade baixa e estilo alto = mais emoção; cada 'Parabéns' sai como comemoração
-AJUSTES = {'stability': 0.3, 'similarity_boost': 0.8, 'style': 0.85, 'use_speaker_boost': True, 'speed': 1.08}
+VOZ = 'rpNe0HOx7heUulPiOEaG'  # Diego, locutor de comercial: masculina, séria e com credibilidade (pedido do dono)
+# tom de locutor: estável e firme, com energia só na medida
+AJUSTES = {'stability': 0.5, 'similarity_boost': 0.8, 'style': 0.35, 'use_speaker_boost': True, 'speed': 1.05}
 
 # chave -> texto. Os nomes vão escritos como se falam (o @ não é lido).
 FALAS = {
-    'abre': 'Chegou a hora, Palmital! Resultado oficial do sorteio do Fuse Aprova!',
+    'abre': 'Chegou a hora, Palmital. Este é o resultado oficial do sorteio do Fuse Aprova.',
     'premio': 'Três acessos completos ao preparatório do concurso de Palmital.',
-    'g1': 'Silvana Vitor Caetano! Parabéééns!!!',
-    'vez2': 'Agora, o segundo acesso!',
-    'g2': 'Êêê, Lucas Burgo! Parabéééns!!!',
+    'g1': 'Silvana Vitor Caetano. Parabéns!',
+    'vez2': 'Agora, o segundo acesso.',
+    'g2': 'Lucas Burgo. Parabéns!',
     'vez3': 'E o terceiro acesso vai para...',
-    'g3': 'Uhuu, Gi Visentin! Parabéééns!!!',
-    'direct': 'Parabéns aos três ganhadores! Chamem a gente no Direct do Fuse Aprova pra liberar o acesso de vocês!',
-    'fecha': 'E quem não ganhou, não fica pra trás: estude grátis no Fuse Aprova. O link está na bio!',
+    'g3': 'Giseli Visentin. Parabéns!',  # "Gi" saía com sotaque francês
+    'direct': 'Parabéns aos três ganhadores! Chamem a gente no Direct do Fuse Aprova para liberar o acesso de vocês.',
+    'fecha': 'E se você não ganhou, não fique para trás: comece a estudar grátis no Fuse Aprova. O link está na bio.',
 }
 
 TAXA = 48000
@@ -71,6 +71,7 @@ def efeitos() -> None:
 
 def main() -> None:
     PASTA.mkdir(parents=True, exist_ok=True)
+    eleven.garantir_na_biblioteca(VOZ)
     falas = {}
     chaves = list(FALAS)
     for i, k in enumerate(chaves):
