@@ -2,6 +2,7 @@ import './fontes';
 import React from 'react';
 import { Composition, Still } from 'remotion';
 import { Arte } from './arte/Arte';
+import { DURACAO as DURACAO_RESULTADO, ResultadoSorteio } from './resultado-sorteio';
 import { metaResposta, RespostaDia } from './respdia/RespostaDia';
 import { ALTURA, FPS, LARGURA } from './tema';
 import * as v1 from './v1';
@@ -194,6 +195,7 @@ export const Raiz: React.FC = () => (
       <Composition key={v.id} id={v.id} component={v.Video} durationInFrames={v.linha.duracao} fps={FPS} width={LARGURA} height={ALTURA} />
     ))}
     <Composition id="respdia" component={RespostaDia} calculateMetadata={metaResposta} defaultProps={{ n: 0 }} durationInFrames={900} fps={FPS} width={LARGURA} height={ALTURA} />
+    <Composition id="resultado-sorteio" component={ResultadoSorteio} durationInFrames={DURACAO_RESULTADO} fps={FPS} width={LARGURA} height={ALTURA} />
     <Still id="arte-feed" component={Arte} width={1080} height={1350} />
     <Still id="arte-story" component={Arte} width={1080} height={1920} defaultProps={{ story: true }} />
   </>
