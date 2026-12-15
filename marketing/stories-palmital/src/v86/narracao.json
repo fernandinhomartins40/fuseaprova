@@ -2,16 +2,16 @@
   "gancho": [
     {
       "arquivo": "audio/v86/voz-gancho-1.wav",
-      "segundos": 7.05,
+      "segundos": 7.27,
       "texto": "Veja, passo a passo, como baixar o aplicativo do Fuse Aprova no seu celular. Baixar o aplicativo é gratuito.",
       "palavras": [
         [
           "veja",
-          0.1
+          0.12
         ],
         [
           "passo",
-          0.7
+          0.68
         ],
         [
           "a",
@@ -23,26 +23,26 @@
         ],
         [
           "como",
-          1.62
+          1.6
         ],
         [
           "baixar",
-          1.86
+          1.82
         ],
         [
           "o",
-          2.28
+          2.22
         ],
         [
           "aplicativo",
-          2.34
+          2.3
         ],
         [
           "do",
-          2.98
+          2.94
         ],
         [
-          "fuse",
+          "fuzi",
           3.16
         ],
         [
@@ -51,35 +51,35 @@
         ],
         [
           "no",
-          3.9
+          4.04
         ],
         [
           "seu",
-          4.1
+          4.24
         ],
         [
           "celular",
-          4.3
+          4.46
         ],
         [
           "baixar",
-          5.1
+          5.34
         ],
         [
           "o",
-          5.44
+          5.66
         ],
         [
           "aplicativo",
-          5.52
+          5.74
         ],
         [
           "e",
-          6.28
+          6.5
         ],
         [
           "gratuito",
-          6.38
+          6.6
         ]
       ]
     }
@@ -87,7 +87,7 @@
   "iphone": [
     {
       "arquivo": "audio/v86/voz-iphone-1.wav",
-      "segundos": 10.593,
+      "segundos": 10.787,
       "texto": "No iPhone, abra a App Store. Toque em buscar, lá embaixo, e digite Fuse Aprova. Toque em obter e confirme. Quando terminar, toque em abrir.",
       "palavras": [
         [
@@ -96,99 +96,99 @@
         ],
         [
           "aifoni",
-          0.18
+          0.2
         ],
         [
           "abra",
-          1.02
+          1.06
         ],
         [
           "a",
-          1.38
+          1.46
         ],
         [
           "ep",
-          1.6
+          1.68
         ],
         [
           "istor",
-          1.8
+          1.88
         ],
         [
           "toque",
-          2.64
+          2.68
         ],
         [
           "em",
-          2.94
+          3.02
         ],
         [
           "buscar",
-          3.12
+          3.22
         ],
         [
           "la",
-          3.88
+          3.92
         ],
         [
           "embaixo",
-          3.98
+          4.019
         ],
         [
           "e",
-          4.62
+          4.7
         ],
         [
           "digite",
-          4.72
+          4.8
         ],
         [
-          "fuse",
-          5.42
+          "fuzi",
+          5.5
         ],
         [
           "aprova",
-          5.76
+          5.8
         ],
         [
           "toque",
-          6.64
+          6.7
         ],
         [
           "em",
-          6.92
+          7.0
         ],
         [
           "obter",
-          7.1
+          7.18
         ],
         [
           "e",
-          7.72
+          7.78
         ],
         [
           "confirme",
-          7.82
+          7.9
         ],
         [
           "quando",
-          8.72
+          8.76
         ],
         [
           "terminar",
-          8.98
+          9.02
         ],
         [
           "toque",
-          9.68
+          9.72
         ],
         [
           "em",
-          10.0
+          10.06
         ],
         [
           "abrir",
-          10.14
+          10.34
         ]
       ]
     }
@@ -196,7 +196,7 @@
   "android": [
     {
       "arquivo": "audio/v86/voz-android-1.wav",
-      "segundos": 10.426,
+      "segundos": 10.364,
       "texto": "No Android, abra a Google Play. Toque na lupa e digite Fuse Aprova. Toque no aplicativo e depois em instalar. Quando terminar, toque em abrir.",
       "palavras": [
         [
@@ -205,59 +205,59 @@
         ],
         [
           "android",
-          0.22
+          0.2
         ],
         [
           "abra",
-          1.02
+          0.98
         ],
         [
           "a",
-          1.38
+          1.32
         ],
         [
           "gugou",
-          1.58
+          1.52
         ],
         [
           "plei",
-          1.94
+          1.9
         ],
         [
           "toque",
-          2.62
+          2.56
         ],
         [
           "na",
-          2.9
+          2.82
         ],
         [
           "lupa",
-          3.04
+          2.98
         ],
         [
           "e",
-          3.5
+          3.44
         ],
         [
           "digite",
-          3.6
+          3.54
         ],
         [
-          "fuse",
-          4.22
+          "fuzi",
+          4.24
         ],
         [
           "aprova",
-          4.56
+          4.54
         ],
         [
           "toque",
-          5.42
+          5.44
         ],
         [
           "no",
-          5.68
+          5.7
         ],
         [
           "aplicativo",
@@ -269,35 +269,35 @@
         ],
         [
           "depois",
-          6.68
+          6.66
         ],
         [
           "em",
-          7.18
+          7.14
         ],
         [
           "instalar",
-          7.42
+          7.38
         ],
         [
           "quando",
-          8.38
+          8.36
         ],
         [
           "terminar",
-          8.64
+          8.6
         ],
         [
           "toque",
-          9.38
+          9.32
         ],
         [
           "em",
-          9.72
+          9.64
         ],
         [
           "abrir",
-          10.0
+          9.92
         ]
       ]
     }
@@ -386,176 +386,194 @@
   "gratis": [
     {
       "arquivo": "audio/v86/voz-gratis-1.wav",
-      "segundos": 12.547,
-      "texto": "Ainda não tem conta? Crie a sua grátis no site, Fuse Aprova, ponto com, ponto bê érre, e teste vinte questões sem pagar nada. O que é pago é só a assinatura, que libera o preparatório completo no site e no aplicativo.",
+      "segundos": 3.066,
+      "texto": "Ainda não tem conta? Crie a sua grátis no site:",
       "palavras": [
         [
           "ainda",
-          0.1
+          0.08
         ],
         [
           "nao",
-          0.38
+          0.34
         ],
         [
           "tem",
-          0.52
+          0.5
         ],
         [
           "conta",
-          0.7
+          0.68
         ],
         [
           "crie",
-          1.32
+          1.4
         ],
         [
           "a",
-          1.52
+          1.6
         ],
         [
           "sua",
-          1.66
+          1.76
         ],
         [
           "gratis",
-          1.9
+          2.02
         ],
         [
           "no",
-          2.36
+          2.46
         ],
         [
           "site",
-          2.54
-        ],
+          2.64
+        ]
+      ]
+    },
+    {
+      "arquivo": "audio/v86/voz-gratis-2.wav",
+      "segundos": 2.743,
+      "texto": "Fuse Aprova, ponto com, ponto bê érre.",
+      "palavras": [
         [
-          "fuse",
-          2.98
+          "fuzi",
+          0.12
         ],
         [
           "aprova",
-          3.26
+          0.42
         ],
         [
           "ponto",
-          3.8
+          1.18
         ],
         [
           "com",
-          4.12
+          1.54
         ],
         [
           "ponto",
-          4.32
+          1.96
         ],
         [
           "be",
-          4.58
+          2.26
         ],
         [
           "erre",
-          4.78
+          2.46
+        ]
+      ]
+    },
+    {
+      "arquivo": "audio/v86/voz-gratis-3.wav",
+      "segundos": 8.359,
+      "texto": "Lá, você testa vinte questões sem pagar nada. O que é pago é só a assinatura, que libera o preparatório completo no site e no aplicativo.",
+      "palavras": [
+        [
+          "la",
+          0.12
         ],
         [
-          "e",
-          5.12
+          "voce",
+          0.5
         ],
         [
-          "teste",
-          5.26
+          "testa",
+          0.78
         ],
         [
           "vinte",
-          5.7
+          1.24
         ],
         [
           "questoes",
-          5.98
+          1.54
         ],
         [
           "sem",
-          6.48
+          2.06
         ],
         [
           "pagar",
-          6.68
+          2.26
         ],
         [
           "nada",
-          7.12
+          2.72
         ],
         [
           "o",
-          7.74
+          3.38
         ],
         [
           "que",
-          7.82
+          3.48
         ],
         [
           "e",
-          7.9
+          3.56
         ],
         [
           "pago",
-          8.06
+          3.72
         ],
         [
           "e",
-          8.34
+          4.04
         ],
         [
           "so",
-          8.52
+          4.22
         ],
         [
           "a",
-          8.64
+          4.36
         ],
         [
           "assinatura",
-          8.7
+          4.44
         ],
         [
           "que",
-          9.4
+          5.18
         ],
         [
           "libera",
-          9.5
+          5.3
         ],
         [
           "o",
-          9.78
+          5.58
         ],
         [
           "preparatorio",
-          9.86
+          5.64
         ],
         [
           "completo",
-          10.52
+          6.26
         ],
         [
           "no",
-          11.1
+          6.86
         ],
         [
           "site",
-          11.28
+          7.06
         ],
         [
           "e",
-          11.7
+          7.5
         ],
         [
           "no",
-          11.78
+          7.58
         ],
         [
           "aplicativo",
-          11.86
+          7.66
         ]
       ]
     }

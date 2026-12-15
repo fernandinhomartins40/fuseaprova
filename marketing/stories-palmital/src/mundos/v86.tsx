@@ -581,21 +581,49 @@ const Quadro: React.FC<{ em: number[] }> = ({ em }) => {
   );
 };
 
+/** Endereço do site em destaque: tarja de vidro com cadeado, digitada no tempo da fala, e brilho quando completa. */
+const SiteNaTela: React.FC<{ em: number; ate: number; y: number }> = ({ em, ate, y }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  if (f < em - 6) return null;
+  const m = mola(f, fps, em - 6, { damping: 13, stiffness: 150 });
+  const SITE = 'fuseaprova.com.br';
+  const n = Math.round(interpolate(f, [em, ate], [0, SITE.length], CLAMP));
+  const brilho = interpolate(f, [ate, ate + 30], [-30, 130], CLAMP);
+  return (
+    <div style={{ position: 'absolute', left: 0, right: 0, top: y, display: 'flex', justifyContent: 'center', zIndex: 40, opacity: Math.min(1, m * 2), transform: `translateY(${(1 - m) * 120}px) scale(${0.8 + 0.2 * m})` }}>
+      <div style={{ position: 'relative', overflow: 'hidden', display: 'flex', alignItems: 'center', gap: 22, padding: '26px 48px', borderRadius: 40, background: '#fff', boxShadow: `0 10px 0 ${M.laranja}, 0 0 0 5px ${M.laranjaVivo}, 0 40px 80px rgba(0,0,0,0.4)` }}>
+        <svg width="46" height="54" viewBox="0 0 12 14"><rect x="1" y="6" width="10" height="7.5" rx="1.6" fill={M.petroleo} /><path d="M3.2 6 V4.2 a2.8 2.8 0 0 1 5.6 0 V6" stroke={M.petroleo} strokeWidth="1.6" fill="none" /></svg>
+        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 82, color: M.petroleo, letterSpacing: '0.01em', whiteSpace: 'nowrap', minWidth: 760 }}>
+          {SITE.slice(0, n)}
+          <span style={{ color: M.laranjaVivo, opacity: n < SITE.length && f % 14 < 8 ? 1 : 0 }}>|</span>
+        </div>
+        <div style={{ position: 'absolute', top: -20, bottom: -20, left: `${brilho}%`, width: 90, background: 'linear-gradient(90deg, transparent, rgba(255,194,51,0.55), transparent)', transform: 'skewX(-20deg)' }} />
+      </div>
+    </div>
+  );
+};
+
 const Gratis: React.FC<PropsCena> = ({ falas }) => {
-  const [a] = falas;
-  const pago = quando(a, 'pago');
-  const vinte = quando(a, 'vinte');
+  const [a, u, c] = falas;
+  const f = useCurrentFrame();
+  const pago = quando(c, 'pago');
+  const vinte = quando(c, 'vinte');
+  const fimSite = u.fim;
   return (
     <FundoMarca a={AMB.turquesa}>
       <Titulo texto="Ainda não / *tem conta?*" em={a.ini} sai={pago - 12} tamanho={112} />
       <Titulo texto="O que é grátis / e o que é *pago*" em={pago} tamanho={100} />
-      <Aparelho tipo="iphone" x={400} y={1240} largura={470} em={a.ini - 4} de="baixo" sai={pago - 14} telas={[{ em: 0, conteudo: <Safari /> }]} />
-      {/* some junto com o celular */}
-      {useCurrentFrame() < pago - 10 ? <Etiqueta icone="icone_acerto" texto="20 questões grátis" em={vinte} x={600} y={1440} largura={450} /> : null}
-      <Quadro em={[pago + 4, pago + 12, quando(a, 'assinatura')]} />
+      <Aparelho tipo="iphone" x={400} y={1200} largura={440} em={a.ini - 4} de="baixo" sai={pago - 14} telas={[{ em: 0, conteudo: <Safari /> }]} />
+      {/* somem junto com o celular */}
+      {f < pago - 10 ? <SiteNaTela em={u.ini + 2} ate={fimSite - 6} y={1640} /> : null}
+      {f < pago - 10 ? <Etiqueta icone="icone_acerto" texto="20 questões grátis" em={vinte} x={600} y={1380} largura={450} /> : null}
+      <Quadro em={[pago + 4, pago + 12, quando(c, 'assinatura')]} />
+      <Efeito nome="whoosh" em={u.ini} volume={0.3} />
+      <Efeito nome="ding" em={fimSite} volume={0.35} />
       <Efeito nome="pop" em={vinte} volume={0.3} />
       <Efeito nome="whoosh" em={pago - 10} volume={0.35} />
-      <Efeito nome="ding" em={quando(a, 'assinatura')} volume={0.4} />
+      <Efeito nome="ding" em={quando(c, 'assinatura')} volume={0.4} />
     </FundoMarca>
   );
 };

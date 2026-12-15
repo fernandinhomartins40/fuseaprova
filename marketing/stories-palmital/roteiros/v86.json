@@ -13,7 +13,9 @@
   "pronuncia": {
     "App Store": "Ép Istór",
     "Google Play": "Gúgou Plêi",
-    "iPhone": "Aifôni"
+    "iPhone": "Aifôni",
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
   },
   "titulo": "Como baixar o aplicativo (iPhone e Android) — didático",
   "dia": "app-nativo",
@@ -31,7 +33,9 @@
       "Ao abrir o aplicativo, entre com o mesmo e-mail e a mesma senha que você usa no site."
     ],
     "gratis": [
-      "Ainda não tem conta? Crie a sua grátis no site, Fuse Aprova, ponto com, ponto bê érre, e teste vinte questões sem pagar nada. O que é pago é só a assinatura, que libera o preparatório completo no site e no aplicativo."
+      "Ainda não tem conta? Crie a sua grátis no site:",
+      "Fuse Aprova, ponto com, ponto bê érre.",
+      "Lá, você testa vinte questões sem pagar nada. O que é pago é só a assinatura, que libera o preparatório completo no site e no aplicativo."
     ],
     "app": [
       "E com o aplicativo fica muito mais fácil: ele abre num toque, em tela cheia, e continua de onde você parou."
@@ -40,8 +44,8 @@
       "Pronto! Agora é só estudar pelo aplicativo, onde você estiver."
     ]
   },
-  "sementes": {
-    "android:1": 777,
-    "gratis:1": 2027
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
   }
 }
