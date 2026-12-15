@@ -21,6 +21,7 @@ export * from './edital.js';
 export * from './redacao.js';
 export * from './ia.js';
 export * from './radar.js';
+export * from './intensivo.js';
 export * from './rotas.js';
 export * from './zod-ptbr.js';
 export * from './sorteio.js';

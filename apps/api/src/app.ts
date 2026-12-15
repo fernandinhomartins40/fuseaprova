@@ -53,6 +53,7 @@ import { rotasMe } from './rotas/me.js';
 import { rotasOffline } from './rotas/offline.js';
 import { rotasPagamento } from './rotas/pagamento.js';
 import { rotasSimulados } from './rotas/simulados.js';
+import { rotasIntensivo } from './rotas/intensivo.js';
 import { rotasSocial } from './rotas/social.js';
 import { rotasSuper } from './rotas/super/index.js';
 import { registrarDownload } from './servicos/apostilas.js';
@@ -371,6 +372,7 @@ export async function criarApp(opcoes: OpcoesApp): Promise<FastifyInstance> {
   rotasLembretes(r);
   rotasOffline(r);
   rotasSimulados(r);
+  rotasIntensivo(r);
   rotasSocial(r);
   rotasAdminConteudo(r);
   rotasAdminGestao(r);

@@ -35,3 +35,4 @@ export * from './profissoes.js';
 export * from './velomail.js';
 export * from './redacao.js';
 export * from './radar.js';
+export * from './intensivo.js';

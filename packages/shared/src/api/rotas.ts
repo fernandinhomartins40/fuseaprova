@@ -27,6 +27,7 @@ import * as red from './redacao.js';
 import * as ia from './ia.js';
 import * as rd from './radar.js';
 import * as so from './sorteio.js';
+import * as ints from './intensivo.js';
 
 export const PREFIXO_API = '/api';
 
@@ -1797,6 +1798,29 @@ export const ROTAS = {
     query: sa.SuperAuditoriaQuery,
     resposta: sa.SuperAuditoriaListaResposta,
     limite: LIMITE_SUPER,
+  }),
+  // Intensivão (plano I1)
+  intensivoHoje: rota({
+    metodo: 'GET',
+    caminho: '/intensivo/hoje',
+    guarda: 'acesso',
+    descricao: 'Plano do dia do Intensivão: fase, meta, blocos, mapa do edital e calendário.',
+    resposta: ints.IntensivoHojeResposta,
+  }),
+  intensivoIniciar: rota({
+    metodo: 'POST',
+    caminho: '/intensivo/iniciar',
+    guarda: 'acesso',
+    descricao: 'Inicia um bloco do Intensivão (mesma resposta da sessão de reforço).',
+    corpo: ints.IntensivoIniciarEntrada,
+    resposta: est.IniciarSessaoResposta,
+  }),
+  appVersao: rota({
+    metodo: 'GET',
+    caminho: '/app/versao',
+    guarda: 'nenhuma',
+    descricao: 'Versão mínima e atual do app (pública).',
+    resposta: ints.AppVersaoResposta,
   }),
 } as const satisfies Record<string, DefinicaoRota>;
 
