@@ -15,7 +15,7 @@ sys.path.insert(0, str(RAIZ / 'scripts'))
 import eleven  # noqa: E402
 
 PASTA = RAIZ / 'public' / 'audio' / 'resultado-sorteio'
-VOZ = 'rpNe0HOx7heUulPiOEaG'  # Diego, locutor de comercial: masculina, séria e com credibilidade (pedido do dono)
+VOZ = 'Qrdut83w0Cr152Yb4Xn3'  # Paulo, grave e formal: a voz escolhida pelo dono entre as amostras (14/12)
 # tom de locutor: estável e firme, com energia só na medida
 AJUSTES = {'stability': 0.5, 'similarity_boost': 0.8, 'style': 0.35, 'use_speaker_boost': True, 'speed': 1.05}
 

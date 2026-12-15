@@ -1,22 +1,22 @@
 {
  "abre": {
   "arquivo": "audio/resultado-sorteio/voz-abre.mp3",
-  "segundos": 5.619,
+  "segundos": 4.876,
   "texto": "Chegou a hora, Palmital. Este é o resultado oficial do sorteio do Fuse Aprova."
  },
  "premio": {
   "arquivo": "audio/resultado-sorteio/voz-premio.mp3",
-  "segundos": 3.529,
+  "segundos": 3.808,
   "texto": "Três acessos completos ao preparatório do concurso de Palmital."
  },
  "g1": {
   "arquivo": "audio/resultado-sorteio/voz-g1.mp3",
-  "segundos": 2.229,
+  "segundos": 2.276,
   "texto": "Silvana Vitor Caetano. Parabéns!"
  },
  "vez2": {
   "arquivo": "audio/resultado-sorteio/voz-vez2.mp3",
-  "segundos": 1.533,
+  "segundos": 1.579,
   "texto": "Agora, o segundo acesso."
  },
  "g2": {
@@ -26,22 +26,22 @@
  },
  "vez3": {
   "arquivo": "audio/resultado-sorteio/voz-vez3.mp3",
-  "segundos": 1.95,
+  "segundos": 1.718,
   "texto": "E o terceiro acesso vai para..."
  },
  "g3": {
   "arquivo": "audio/resultado-sorteio/voz-g3.mp3",
-  "segundos": 1.997,
+  "segundos": 1.811,
   "texto": "Giseli Visentin. Parabéns!"
  },
  "direct": {
   "arquivo": "audio/resultado-sorteio/voz-direct.mp3",
-  "segundos": 6.92,
+  "segundos": 5.898,
   "texto": "Parabéns aos três ganhadores! Chamem a gente no Direct do Fuse Aprova para liberar o acesso de vocês."
  },
  "fecha": {
   "arquivo": "audio/resultado-sorteio/voz-fecha.mp3",
-  "segundos": 6.362,
+  "segundos": 6.687,
   "texto": "E se você não ganhou, não fique para trás: comece a estudar grátis no Fuse Aprova. O link está na bio."
  }
 }
