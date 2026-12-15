@@ -164,6 +164,13 @@ export function rotasAdminConteudo(r: Registrador): void {
     if (corpo.homologadoEm !== undefined && corpo.homologadoEm !== antes!.homologadoEm && usuario.papel !== 'superadmin') {
       throw falha('proibido', 'Só o superadmin registra a homologação do concurso.');
     }
+    // Intensivão liga e desliga para quem paga: também é decisão do superadmin.
+    const mudaIntensivo =
+      (corpo.intensivoInicio !== undefined && corpo.intensivoInicio !== antes!.intensivoInicio) ||
+      (corpo.intensivoLigado !== undefined && corpo.intensivoLigado !== antes!.intensivoLigado);
+    if (mudaIntensivo && usuario.papel !== 'superadmin') {
+      throw falha('proibido', 'Só o superadmin muda o início e o interruptor do Intensivão.');
+    }
     const homologadoEm = corpo.homologadoEm === undefined ? antes!.homologadoEm : corpo.homologadoEm;
     if (corpo.status === 'homologado' && !homologadoEm) {
       const msg = 'Informe a data da homologação.';

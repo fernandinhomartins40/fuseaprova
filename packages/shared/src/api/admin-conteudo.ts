@@ -50,6 +50,8 @@ export const ConcursoAdmin = z.object({
   status: ZStatusConcurso,
   dataProva: Dia.nullable(),
   homologadoEm: Dia.nullable(),
+  intensivoInicio: Dia.nullable(),
+  intensivoLigado: z.boolean(),
   links: z.array(LinkOficial),
   ativo: z.boolean(),
   versaoConteudo: z.number().int(),
@@ -71,6 +73,9 @@ export const ConcursoEntrada = z.object({
   dataProva: Dia.nullable().default(null),
   /** D33: encerra o acesso pago a este concurso no fim deste dia. Só o superadmin altera. */
   homologadoEm: Dia.nullable().default(null),
+  /** Intensivão (só o superadmin altera): início da reta final; null = 30 dias antes da prova. */
+  intensivoInicio: Dia.nullable().default(null),
+  intensivoLigado: z.boolean().default(true),
   links: z.array(LinkOficial).default([]),
   ativo: z.boolean().default(true),
 });

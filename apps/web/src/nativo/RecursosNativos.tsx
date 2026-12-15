@@ -12,6 +12,7 @@ import {
   sincronizarLembretes,
   temAtualizacao,
 } from './nativo';
+import AtualizeApp from './AtualizeApp';
 import { EVENTO_REAGENDAR_LEMBRETES } from './notificacoes';
 
 function sincronizar(): void {
@@ -136,7 +137,9 @@ export default function RecursosNativos() {
   }, []);
 
   return (
-    <Modal
+    <>
+      <AtualizeApp />
+      <Modal
       aberto={atualizacao}
       titulo="Tem versão nova do app"
       descricao="Atualize para receber as novidades e as melhorias do Fuse Aprova."
@@ -153,5 +156,6 @@ export default function RecursosNativos() {
         </>
       }
     />
+    </>
   );
 }

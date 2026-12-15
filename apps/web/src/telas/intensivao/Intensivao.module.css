@@ -1,0 +1,158 @@
+.titulo {
+  font-size: var(--fa-t-titulo);
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: var(--fa-r-2xl);
+  background: radial-gradient(circle at 90% 0%, #0b6d74 0%, var(--fa-petroleo) 70%);
+  color: #fff;
+}
+.bannerTitulo {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 800;
+}
+.contagem {
+  display: grid;
+  justify-items: center;
+  padding: 18px;
+  border-radius: var(--fa-r-2xl);
+  background: radial-gradient(circle at 85% 30%, #0b6d74 0%, var(--fa-petroleo) 62%);
+  color: #fff;
+}
+.numero {
+  font-size: 88px;
+  font-weight: 800;
+  line-height: 1;
+}
+.numeroLegenda {
+  font-size: 17px;
+  font-weight: 700;
+  color: #d7efed;
+}
+.mapa {
+  display: grid;
+  gap: 10px;
+  width: 100%;
+  margin-top: 14px;
+  padding: 14px 16px;
+  text-align: left;
+  border-radius: var(--fa-r-xl);
+  background: var(--fa-turquesa-soft);
+  color: var(--fa-petroleo);
+  border: 1.5px solid var(--fa-line);
+  cursor: pointer;
+}
+.mapa:disabled {
+  cursor: default;
+}
+.mapaTexto {
+  font-size: 15px;
+  font-weight: 800;
+}
+.lista {
+  display: grid;
+  gap: 10px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.item,
+.bloco {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: var(--fa-r-xl);
+  background: var(--fa-surface);
+  border: 1.5px solid var(--fa-line);
+  box-shadow: var(--fa-sombra-cartao);
+}
+.bloco {
+  flex-direction: column;
+  align-items: stretch;
+}
+.itemTopo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.itemTexto {
+  flex: 1;
+  min-width: 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+.conta {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--fa-muted);
+}
+.marca {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--fa-r-pill);
+  border: 2px solid var(--fa-line);
+  color: #fff;
+}
+.marcaFeita {
+  background: var(--fa-green);
+  border-color: var(--fa-green);
+}
+.calendario {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 6px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.dia {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border-radius: var(--fa-r-sm);
+  background: var(--fa-surface-soft);
+  border: 1.5px solid var(--fa-line);
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--fa-muted);
+}
+.diaFechado {
+  background: var(--fa-green);
+  border-color: var(--fa-green);
+  color: #fff;
+}
+.amostra {
+  position: relative;
+  margin-top: 14px;
+}
+.desfocado {
+  filter: blur(7px);
+  pointer-events: none;
+  user-select: none;
+}
+.convite {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 12px;
+  padding: 18px;
+  text-align: center;
+}
+.conviteTitulo {
+  font-size: 20px;
+  font-weight: 800;
+}

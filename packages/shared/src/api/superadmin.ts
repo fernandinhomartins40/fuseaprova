@@ -1177,6 +1177,9 @@ export const ConfiguracoesProduto = z.object({
     .trim()
     .default('')
     .refine((v) => v === '' || /^https:\/\/chat\.whatsapp\.com\/[A-Za-z0-9]+$/.test(v), 'Cole o link de convite do grupo, como https://chat.whatsapp.com/AbC123.'),
+  /** Versões do app nativo (x.y.z): abaixo da mínima o app pede para atualizar; 0.0.0 = ninguém é obrigado. */
+  appVersaoMinima: z.string().trim().regex(/^\d+\.\d+\.\d+$/, 'Use o formato 1.4.0.').default('0.0.0'),
+  appVersaoAtual: z.string().trim().regex(/^\d+\.\d+\.\d+$/, 'Use o formato 1.4.0.').default('0.0.0'),
 });
 export type ConfiguracoesProduto = z.output<typeof ConfiguracoesProduto>;
 

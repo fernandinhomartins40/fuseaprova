@@ -25,6 +25,8 @@ export function valoresPadrao(config: Config): ValoresProduto {
     aviso: { ativo: false, texto: '', tom: 'info' },
     avisoEdital: AVISO_EDITAL,
     grupoEstudos: '',
+    appVersaoMinima: '0.0.0',
+    appVersaoAtual: '0.0.0',
   };
 }
 

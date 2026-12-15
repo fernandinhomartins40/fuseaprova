@@ -53,6 +53,8 @@ export function mapConcurso(c: typeof schema.concursos.$inferSelect) {
     status: c.status,
     dataProva: c.dataProva,
     homologadoEm: c.homologadoEm,
+    intensivoInicio: c.intensivoInicio,
+    intensivoLigado: c.intensivoLigado,
     links: c.links,
     ativo: c.ativo,
     versaoConteudo: c.versaoConteudo,

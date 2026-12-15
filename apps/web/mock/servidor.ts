@@ -5,6 +5,8 @@
  * contrato vira erro 500 no console). Não é usada em produção.
  *
  * Cenários: GET /api/__mock/cenario?nome=novo|semAcesso|equipe|apostilasCompradas|onboarding|aluno|revisaoVazia|ligaInicial|ligaResultado|edital|semVidas
+ * Intensivão (fase no plano do dia): intensivoNormal|intensivoLeve|intensivoVespera|intensivoProva|intensivoAmostra
+ *   (sem esses cenários o aluno está fora da janela e GET /intensivo/hoje responde 404).
  * Pagamento: POST /api/__mock/pagar confirma o Pix pendente (simula o webhook do Asaas).
  * Apostilas (D34): cenário apostilasCompradas; POST /api/__mock/pagar-apostilas confirma o Pix delas.
  * Vídeos do diário do grupo (marketing): com VITRINE_QUESTAO=<arquivo.json>, a lição atual abre com essa questão.
@@ -52,6 +54,7 @@ import {
   ROTAS,
   seloSimulado,
   type CodigoErro,
+  type IntensivoHojeResposta,
   type NomeRota,
   type QuestaoParaAluno,
   type Redacao,
@@ -193,6 +196,8 @@ function novoEstado() {
     /** D29: tentativas anteriores por assunto (fora das sessões do mock), para /desempenho. */
     tentativasAntigas: new Map<string, { acertos: boolean[]; ultimaEm: Date }>(),
     acertosTotal: 0,
+    /** Intensivão: fase escolhida pelo cenário (null = fora da janela). */
+    intensivoFase: null as null | 'normal' | 'leve' | 'vespera' | 'prova',
     xpSemana: 0,
     conquistas: new Set<string>(),
     participandoLiga: false,
@@ -273,7 +278,9 @@ function cupomMock(codigo: string | undefined): string | null {
   if (!codigo) return null;
   const c = codigo.replace(/\s+/g, '').toUpperCase();
   if (!(c in CUPONS_MOCK)) {
-    throw new Falha(400, 'validacao', 'Cupom não encontrado ou desativado.', { cupom: 'Cupom não encontrado ou desativado.' });
+    throw new Falha(400, 'validacao', 'Cupom não encontrado ou desativado.', {
+      cupom: 'Cupom não encontrado ou desativado.',
+    });
   }
   return c;
 }
@@ -318,10 +325,20 @@ const AULAS_RED = [
     titulo: '1. Como a FAU corrige a sua redação',
     resumo: 'Os três aspectos da nota.',
     minutos: 6,
-    secoes: [{ titulo: 'Os três aspectos', texto: '- **Conteúdo**, até 50\n- **Estrutura**, até 40\n- **Expressão**, até 10' }],
+    secoes: [
+      {
+        titulo: 'Os três aspectos',
+        texto: '- **Conteúdo**, até 50\n- **Estrutura**, até 40\n- **Expressão**, até 10',
+      },
+    ],
     fontes: [{ titulo: 'Edital de Palmital', url: 'https://www.concursosfau.com.br' }],
     passos: [
-      { tipo: 'explica' as const, titulo: 'Os três aspectos da nota', texto: 'Conteúdo até 50, Estrutura até 40 e Expressão até 10.', exemplo: null },
+      {
+        tipo: 'explica' as const,
+        titulo: 'Os três aspectos da nota',
+        texto: 'Conteúdo até 50, Estrutura até 40 e Expressão até 10.',
+        exemplo: null,
+      },
       {
         tipo: 'escolha' as const,
         pergunta: 'Qual aspecto vale mais pontos?',
@@ -343,7 +360,8 @@ const AULAS_RED = [
         tarefa: 'Escreva a sua tese em uma frase.',
         apoio: 'Tema de treino: a participação da família na vida escolar.',
         criterios: ['Toma posição clara', 'Anuncia dois motivos'],
-        modelo: 'A participação da família é decisiva para a aprendizagem, mas depende de a escola abrir canais de diálogo.',
+        modelo:
+          'A participação da família é decisiva para a aprendizagem, mas depende de a escola abrir canais de diálogo.',
         minimo: 20,
         maximo: 400,
       },
@@ -359,8 +377,16 @@ const AULAS_RED = [
 const aulasRedFeitas = new Set<string>();
 const redacoesMock = new Map<string, Redacao>();
 function cotaRedMock() {
-  const c = cotaRedacao([...redacoesMock.values()].filter((r) => r.status === 'corrigida').length, agora());
-  return { usadas: c.usadas, limite: c.limite, restantes: c.restantes, renovaEm: c.renovaEm.toISOString() };
+  const c = cotaRedacao(
+    [...redacoesMock.values()].filter((r) => r.status === 'corrigida').length,
+    agora(),
+  );
+  return {
+    usadas: c.usadas,
+    limite: c.limite,
+    restantes: c.restantes,
+    renovaEm: c.renovaEm.toISOString(),
+  };
 }
 function redacaoMock(id: string): Redacao {
   const r = redacoesMock.get(id);
@@ -560,6 +586,14 @@ function aplicarCenario(nome: string) {
   u.acesso = true;
   estado.seguidos[0]!.acesso = true;
   if (nome === 'onboarding') return;
+  const fase = /^intensivo(Normal|Leve|Vespera|Prova|Amostra)$/.exec(nome)?.[1];
+  if (fase) {
+    estado.intensivoFase = (fase === 'Amostra' ? 'normal' : fase.toLowerCase()) as never;
+    if (fase === 'Amostra') {
+      u.acesso = false;
+      estado.seguidos[0]!.acesso = false;
+    }
+  }
   u.onboardingConcluido = true;
   u.cargoId = CARGOS[0]!.id;
   u.xpTotal = 1240;
@@ -693,7 +727,12 @@ async function iniciarSessaoEstudo(
     cifrados[q.id] = await cifrarTexto(
       chave,
       q.id,
-      JSON.stringify({ gabarito: q.gabarito, explicacao: q.explicacao, dicaBolso: q.dicaBolso, dica: q.dica }),
+      JSON.stringify({
+        gabarito: q.gabarito,
+        explicacao: q.explicacao,
+        dicaBolso: q.dicaBolso,
+        dica: q.dica,
+      }),
     );
   }
   return {
@@ -743,7 +782,72 @@ function questaoVitrine(): QuestaoVitrine | null {
   return arq && existsSync(arq) ? (JSON.parse(readFileSync(arq, 'utf8')) as QuestaoVitrine) : null;
 }
 
+const DIAS_INTENSIVO = { normal: 27, leve: 2, vespera: 1, prova: 0 } as const;
+
 const H: Partial<Record<NomeRota, Handler>> = {
+  appVersao: () => ({ minima: '1.0.0', atual: '1.5.0' }),
+  intensivoHoje: () => {
+    const fase = estado.intensivoFase;
+    if (!fase) throw new Falha(404, 'nao_encontrado', 'O intensivão ainda não começou.');
+    const assuntos = UNIDADES.flatMap((u) => u.secoes.map((x) => x.assunto));
+    const blocos = (
+      fase === 'leve'
+        ? [
+            ['erros', 10],
+            ['relampago', 5],
+          ]
+        : fase === 'normal'
+          ? [
+              ['especificos', 15],
+              ['base', 20],
+              ['erros', 10],
+              ['relampago', 5],
+            ]
+          : []
+    ) as [IntensivoHojeResposta['blocos'][number]['tipo'], number][];
+    const dia = 30 - DIAS_INTENSIVO[fase];
+    return {
+      fase,
+      meta: 45,
+      blocos: blocos.map(([tipo, total], i) => ({
+        tipo,
+        total,
+        feito: i === 0 ? Math.min(3, total) : 0,
+      })),
+      mapa: {
+        treinados: Math.max(0, assuntos.length - 3),
+        total: assuntos.length,
+        faltam: assuntos
+          .slice(-3)
+          .map((a) => ({ assuntoId: a.id, nome: a.nome, disciplina: a.disciplina })),
+      },
+      calendario: Array.from({ length: 30 }, (_, i) => ({
+        dia: `2027-01-${String(i + 1).padStart(2, '0')}`,
+        fechado: i < dia - 1,
+      })),
+      falaCapi:
+        fase === 'prova'
+          ? 'É hoje! Respire fundo, confie no que você treinou. Boa sorte!'
+          : fase === 'vespera'
+            ? 'Amanhã é a prova. Deixe tudo separado e durma bem.'
+            : fase === 'leve'
+              ? 'Reta final: só revisão, sem conteúdo novo.'
+              : 'Um passo de cada vez. Vamos fechar o dia?',
+      checklist:
+        fase === 'vespera'
+          ? [
+              { texto: 'Documento oficial com foto', feito: true },
+              { texto: 'Caneta azul ou preta', feito: false },
+              { texto: 'Conferir o local da prova no edital de ensalamento', feito: false },
+              { texto: 'Chegar com antecedência', feito: false },
+            ]
+          : [],
+    };
+  },
+  intensivoIniciar: async () => {
+    const qs = QUESTOES.slice(0, 10);
+    return iniciarSessaoEstudo('reforco', null, qs, null, null, qs.length);
+  },
   authCadastro: ({ corpo }) => {
     const c = corpo as { nome: string; email: string; cpf: string; celular: string };
     if (c.email === 'existe@email.com') throw new Falha(409, 'conta_existente');
@@ -892,7 +996,13 @@ const H: Partial<Record<NomeRota, Handler>> = {
     const alvo = c?.concursoId ?? estado.ativoId;
     const cupom = cupomMock(c?.cupom);
     const p = estado.pedido;
-    if (p && p.status === 'pendente' && p.expiraEm.getTime() > Date.now() && p.concursoId === alvo && (p.cupom ?? null) === cupom)
+    if (
+      p &&
+      p.status === 'pendente' &&
+      p.expiraEm.getTime() > Date.now() &&
+      p.concursoId === alvo &&
+      (p.cupom ?? null) === cupom
+    )
       return pix();
     estado.pedido = {
       id: uuid(),
@@ -906,7 +1016,8 @@ const H: Partial<Record<NomeRota, Handler>> = {
   },
   apostilasPix: () => {
     const p = estado.pedidoApostilas;
-    if (p?.status === 'pago') throw new Falha(409, 'conflito', 'Suas apostilas já estão liberadas.');
+    if (p?.status === 'pago')
+      throw new Falha(409, 'conflito', 'Suas apostilas já estão liberadas.');
     if (!p || p.status !== 'pendente' || p.expiraEm.getTime() <= Date.now()) {
       estado.pedidoApostilas = {
         id: uuid(),
@@ -942,7 +1053,13 @@ const H: Partial<Record<NomeRota, Handler>> = {
     const codigo = cupomMock(c.codigo)!;
     const original = PRECO_CHEIO;
     const valor = Math.round((original * (100 - CUPONS_MOCK[codigo]!)) / 100);
-    return { codigo, descricao: `${CUPONS_MOCK[codigo]}% de desconto`, valorCentavos: valor, valorOriginalCentavos: original, descontoCentavos: original - valor };
+    return {
+      codigo,
+      descricao: `${CUPONS_MOCK[codigo]}% de desconto`,
+      valorCentavos: valor,
+      valorOriginalCentavos: original,
+      descontoCentavos: original - valor,
+    };
   },
   configPublica: () => ({
     suporte: { whatsapp: '5542999999999', email: 'suporte@fuseaprova.com.br' },
@@ -980,10 +1097,20 @@ const H: Partial<Record<NomeRota, Handler>> = {
       status: estado.modoEdital ? 'edital_publicado' : 'aguardando_edital',
       statusTexto: estado.modoEdital ? 'Edital publicado' : 'Edital em elaboração',
       dataProva: estado.modoEdital ? DATA_PROVA : null,
-      diasParaProva: estado.modoEdital ? 142 : null,
-      links: [
-        { titulo: 'Portal oficial do órgão (exemplo)', url: 'https://www.gov.br/pt-br' },
-      ],
+      diasParaProva: estado.intensivoFase
+        ? DIAS_INTENSIVO[estado.intensivoFase]
+        : estado.modoEdital
+          ? 142
+          : null,
+      intensivo: estado.intensivoFase
+        ? {
+            ativo: true,
+            fase: estado.intensivoFase,
+            diaDoPlano: 30 - DIAS_INTENSIVO[estado.intensivoFase],
+            diasParaProva: DIAS_INTENSIVO[estado.intensivoFase],
+          }
+        : { ativo: false, fase: 'fora', diaDoPlano: null, diasParaProva: null },
+      links: [{ titulo: 'Portal oficial do órgão (exemplo)', url: 'https://www.gov.br/pt-br' }],
       modoEdital: estado.modoEdital,
       cargos: c,
       areas: AREAS_CARGO.map((area) => ({
@@ -1194,7 +1321,9 @@ const H: Partial<Record<NomeRota, Handler>> = {
     const vistos = new Set<string>();
     const qs: QuestaoMock[] = [];
     for (const q of [
-      ...pendentesRevisao().map((id) => questaoPorId(id)!).filter(Boolean),
+      ...pendentesRevisao()
+        .map((id) => questaoPorId(id)!)
+        .filter(Boolean),
       ...QUESTOES,
     ]) {
       if (qs.length >= 10) break;
@@ -1272,7 +1401,8 @@ const H: Partial<Record<NomeRota, Handler>> = {
       { criterio: 'Toma posição clara', ok: true },
       { criterio: 'Anuncia dois motivos', ok: false },
     ],
-    sugestao: 'A participação da família é decisiva para a aprendizagem, porque reforça o estudo em casa e aproxima a escola da realidade do aluno.',
+    sugestao:
+      'A participação da família é decisiva para a aprendizagem, porque reforça o estudo em casa e aproxima a escola da realidade do aluno.',
   }),
   redacaoCriar: ({ corpo }) => {
     const { temaId, texto = '' } = corpo as { temaId: string; texto?: string };
@@ -1315,7 +1445,11 @@ const H: Partial<Record<NomeRota, Handler>> = {
         zerada: false,
         motivoZero: null,
         resumo: 'Tese clara, mas os argumentos precisam de mais desenvolvimento.',
-        comentarios: { conteudo: 'Aprofunde o segundo argumento.', estrutura: 'Boa divisão de parágrafos.', expressao: 'Poucos desvios.' },
+        comentarios: {
+          conteudo: 'Aprofunde o segundo argumento.',
+          estrutura: 'Boa divisão de parágrafos.',
+          expressao: 'Poucos desvios.',
+        },
         pontosFortes: ['Tese clara'],
         melhorar: ['Use repertório pedagógico'],
         trechos: [],
@@ -1332,7 +1466,11 @@ const H: Partial<Record<NomeRota, Handler>> = {
     const texto = (corpo as { texto: string }).texto;
     const antes = anotacoesMock.get(params.id!);
     const quando = agora().toISOString();
-    anotacoesMock.set(params.id!, { texto, criadoEm: antes?.criadoEm ?? quando, atualizadoEm: quando });
+    anotacoesMock.set(params.id!, {
+      texto,
+      criadoEm: antes?.criadoEm ?? quando,
+      atualizadoEm: quando,
+    });
     return { anotacao: anotacaoMock(params.id!) };
   },
   anotacaoExcluir: ({ params }) => {
@@ -1808,7 +1946,11 @@ function pix() {
       const base = jaPagou ? PRECO_ADICIONAL : PRECO_CHEIO;
       const desconto = p.cupom ? CUPONS_MOCK[p.cupom]! : 0;
       const valor = Math.round((base * (100 - desconto)) / 100);
-      return { valorCentavos: valor, valorOriginalCentavos: desconto ? base : null, cupom: p.cupom ?? null };
+      return {
+        valorCentavos: valor,
+        valorOriginalCentavos: desconto ? base : null,
+        cupom: p.cupom ?? null,
+      };
     })(),
     imagem: pngQrFalso(),
     payload: `00020126580014br.gov.bcb.pix0136mock-${p.id}5204000053039865406397.005802BR5911FUSE APROVA6008EXEMPLO 62070503***6304ABCD`,
@@ -2040,7 +2182,12 @@ export async function tratar(req: Req, res: Res): Promise<void> {
 
   try {
     const logado = estado.logado && cookies(req)[COOKIE] === TOKEN;
-    if (def.guarda === 'login' || def.guarda === 'aluno' || def.guarda === 'acesso' || def.guarda === 'conteudo') {
+    if (
+      def.guarda === 'login' ||
+      def.guarda === 'aluno' ||
+      def.guarda === 'acesso' ||
+      def.guarda === 'conteudo'
+    ) {
       if (!logado) throw new Falha(401, 'nao_autenticado');
       // D24: estudo e pagamento só para o aluno; conteúdo para a equipe.
       if ((def.guarda === 'aluno' || def.guarda === 'acesso') && estado.usuario.papel !== 'aluno')

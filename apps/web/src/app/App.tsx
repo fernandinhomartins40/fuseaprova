@@ -35,7 +35,9 @@ const Revisar = lazy(() => import('../telas/Revisar'));
 import { SoAssinantes } from '../telas/Amostra';
 const Links = lazy(() => import('../telas/campanha/Campanha').then((m) => ({ default: m.Links })));
 const Grupo = lazy(() => import('../telas/campanha/Campanha').then((m) => ({ default: m.Grupo })));
-const Sorteio = lazy(() => import('../telas/campanha/Campanha').then((m) => ({ default: m.Sorteio })));
+const Sorteio = lazy(() =>
+  import('../telas/campanha/Campanha').then((m) => ({ default: m.Sorteio })),
+);
 const Simulado = lazy(() => import('../telas/simulado/Simulado'));
 const SimuladoProva = lazy(() => import('../telas/simulado/SimuladoProva'));
 const Redacao = lazy(() => import('../telas/redacao/Redacao'));
@@ -47,6 +49,7 @@ const Liga = lazy(() => import('../telas/Liga'));
 const Perfil = lazy(() => import('../telas/Perfil'));
 const Configuracoes = lazy(() => import('../telas/Configuracoes'));
 const Desempenho = lazy(() => import('../telas/desempenho/Desempenho'));
+const Intensivao = lazy(() => import('../telas/intensivao/Intensivao'));
 const Anotacoes = lazy(() => import('../telas/anotacoes/Anotacoes'));
 const AnotacaoDetalhe = lazy(() => import('../telas/anotacoes/AnotacaoDetalhe'));
 const NaoEncontrada = lazy(() => import('../telas/NaoEncontrada'));
@@ -230,12 +233,49 @@ export function Rotas() {
           }
         >
           <Route path="/aprender" element={<Aprender />} />
-          <Route path="/revisar" element={<SoAssinantes titulo="Revisar" rotulo="Revisar"><Revisar /></SoAssinantes>} />
-          <Route path="/simulado" element={<SoAssinantes titulo="Simulado" rotulo="Simulado"><Simulado /></SoAssinantes>} />
-          <Route path="/liga" element={<SoAssinantes titulo="Liga" rotulo="Liga"><Liga /></SoAssinantes>} />
-          <Route path="/perfil" element={<SoAssinantes titulo="Perfil" rotulo="Perfil"><Perfil /></SoAssinantes>} />
+          <Route
+            path="/revisar"
+            element={
+              <SoAssinantes titulo="Revisar" rotulo="Revisar">
+                <Revisar />
+              </SoAssinantes>
+            }
+          />
+          <Route
+            path="/simulado"
+            element={
+              <SoAssinantes titulo="Simulado" rotulo="Simulado">
+                <Simulado />
+              </SoAssinantes>
+            }
+          />
+          <Route
+            path="/liga"
+            element={
+              <SoAssinantes titulo="Liga" rotulo="Liga">
+                <Liga />
+              </SoAssinantes>
+            }
+          />
+          <Route
+            path="/perfil"
+            element={
+              <SoAssinantes titulo="Perfil" rotulo="Perfil">
+                <Perfil />
+              </SoAssinantes>
+            }
+          />
           {/* D29: central de desempenho, com a navegação inferior das abas. */}
-          <Route path="/desempenho" element={<SoAssinantes titulo="Desempenho" rotulo="Desempenho"><Desempenho /></SoAssinantes>} />
+          <Route
+            path="/desempenho"
+            element={
+              <SoAssinantes titulo="Desempenho" rotulo="Desempenho">
+                <Desempenho />
+              </SoAssinantes>
+            }
+          />
+          {/* Intensivão: a amostra vê o plano desfocado (a própria tela trata). */}
+          <Route path="/intensivao" element={<Intensivao />} />
         </Route>
 
         <Route
@@ -278,6 +318,15 @@ export function Rotas() {
             <Guarda nivel="acesso">
               <Sincronizador />
               <Licao modo="reforco" />
+            </Guarda>
+          }
+        />
+        <Route
+          path="/intensivao/praticar"
+          element={
+            <Guarda nivel="acesso">
+              <Sincronizador />
+              <Licao modo="intensivo" />
             </Guarda>
           }
         />

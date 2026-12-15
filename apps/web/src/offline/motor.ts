@@ -23,6 +23,7 @@ import {
   type ConcluirSessaoResposta,
   type DicaLicao,
   type IniciarSessaoResposta,
+  type IntensivoIniciarEntrada,
   type QuestaoOffline,
   type QuestaoParaAluno,
   type ResponderResposta,
@@ -81,7 +82,9 @@ export type PedidoSessao =
   | { tipo: 'licao'; licaoId: string }
   | { tipo: 'revisao'; disciplina?: string; sessaoOrigemId?: string; antecipar?: boolean }
   /** D29: treino inteligente (sem assunto) ou reforço de um tema. Só online. */
-  | { tipo: 'reforco'; assuntoId?: string };
+  | { tipo: 'reforco'; assuntoId?: string }
+  /** Intensivão: um bloco do plano do dia. Só online. */
+  | { tipo: 'intensivo'; bloco: IntensivoIniciarEntrada['bloco'] };
 
 /** Tentativas de reenviar a resposta quando a conexão cai (1 s, 2 s, 4 s). */
 const REENVIOS = 3;
@@ -319,21 +322,23 @@ export async function iniciarSessao(
     const r =
       pedido.tipo === 'licao'
         ? await chamar('licaoIniciar', { params: { id: pedido.licaoId } })
-        : pedido.tipo === 'reforco'
-          ? await chamar('reforcoIniciar', {
-              corpo: pedido.assuntoId ? { assuntoId: pedido.assuntoId } : {},
-            })
-          : await chamar('revisaoIniciar', {
-              corpo: {
-                ...(pedido.disciplina ? { disciplina: pedido.disciplina as 'portugues' } : {}),
-                ...(pedido.sessaoOrigemId ? { sessaoOrigemId: pedido.sessaoOrigemId } : {}),
-                ...(pedido.antecipar ? { antecipar: true } : {}),
-              },
-            });
+        : pedido.tipo === 'intensivo'
+          ? await chamar('intensivoIniciar', { corpo: { bloco: pedido.bloco } })
+          : pedido.tipo === 'reforco'
+            ? await chamar('reforcoIniciar', {
+                corpo: pedido.assuntoId ? { assuntoId: pedido.assuntoId } : {},
+              })
+            : await chamar('revisaoIniciar', {
+                corpo: {
+                  ...(pedido.disciplina ? { disciplina: pedido.disciplina as 'portugues' } : {}),
+                  ...(pedido.sessaoOrigemId ? { sessaoOrigemId: pedido.sessaoOrigemId } : {}),
+                  ...(pedido.antecipar ? { antecipar: true } : {}),
+                },
+              });
     return sessaoOnline(r, contexto.nome);
   } catch (e) {
     if (!(e instanceof ErroApi) || !e.semConexao) throw e;
-    if (pedido.tipo === 'reforco')
+    if (pedido.tipo === 'reforco' || pedido.tipo === 'intensivo')
       throw new ErroApi(
         'O treino precisa de conexão. Conecte-se e tente de novo.',
         0,

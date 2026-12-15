@@ -65,6 +65,11 @@ export async function temAtualizacao(): Promise<boolean> {
   }
 }
 
+/** Versão instalada do app (versionName, como 1.3.1). */
+export async function versaoDoApp(): Promise<string> {
+  return (await App.getInfo()).version;
+}
+
 /** Abre a página do app na loja. */
 export function abrirLoja(): void {
   void AppUpdate.openAppStore().catch(() => undefined);

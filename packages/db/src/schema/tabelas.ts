@@ -153,6 +153,10 @@ export const concursos = pgTable('concursos', {
   dataProva: dia('data_prova'),
   /** extra D33: dia da homologação; o acesso pago a este concurso termina no fim desse dia. */
   homologadoEm: dia('homologado_em'),
+  /** Intensivão: dia em que a reta final começa (null = data_prova − 30 dias). */
+  intensivoInicio: dia('intensivo_inicio'),
+  /** Intensivão: interruptor do superadmin por concurso. */
+  intensivoLigado: boolean('intensivo_ligado').notNull().default(true),
   links: jsonb('links').$type<LinkJson[]>().notNull().default([]),
   ativo: boolean('ativo').notNull().default(true),
   /** extra: sobe a cada mudança de conteúdo; invalida cache e pacote offline. */
@@ -1412,4 +1416,18 @@ export const radarConcursos = pgTable(
     check('radar_concursos_nota_ck', sql`${t.nota} is null or ${t.nota} between 0 and 100`),
     check('radar_concursos_cobertura_ck', sql`${t.cobertura} is null or ${t.cobertura} between 0 and 100`),
   ],
+);
+
+/** Intensivão: o que o aluno fez em cada dia da reta final. */
+export const intensivoDias = pgTable(
+  'intensivo_dias',
+  {
+    usuarioId: uuid('usuario_id')
+      .notNull()
+      .references(() => usuarios.id, { onDelete: 'cascade' }),
+    dia: dia('dia').notNull(),
+    blocosFeitos: jsonb('blocos_feitos').$type<string[]>().notNull().default([]),
+    fechadoEm: ts('fechado_em'),
+  },
+  (t) => [primaryKey({ columns: [t.usuarioId, t.dia] })],
 );

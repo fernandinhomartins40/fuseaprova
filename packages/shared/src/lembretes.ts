@@ -35,6 +35,7 @@ export const ROTAS_NOTIFICACAO = [
   '/desempenho',
   '/anotacoes',
   '/simulado',
+  '/intensivao',
 ] as const;
 export type RotaNotificacao = (typeof ROTAS_NOTIFICACAO)[number];
 export const ROTA_NOTIFICACAO_PADRAO: RotaNotificacao = '/aprender';

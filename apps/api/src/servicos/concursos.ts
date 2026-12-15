@@ -15,6 +15,9 @@ import {
   avisoEditalDoStatus,
   diaSP,
   diferencaDias,
+  faseIntensivo,
+  JANELA_INTENSIVO,
+  somarDias,
   NOMES_AREA,
   NOMES_STATUS_CONCURSO,
   type Dia,
@@ -24,6 +27,7 @@ import type {
   ConcursoClonarResposta,
   ConcursoResposta,
   ConcursoResumo,
+  IntensivoConcurso,
   MeusConcursosResposta,
 } from '@fuse/shared/api';
 import type { Deps, Usuario } from '../contexto.js';
@@ -389,6 +393,20 @@ export async function deixarConcurso(deps: Deps, u: Usuario, concursoId: string,
 /* ------------------------------------------------------- concurso por id */
 
 /** Dados do concurso, status do edital e cargos (o mesmo corpo de GET /concurso). */
+/** Janela do Intensivão: do início (padrão prova − 30 dias) até a prova. Fora dela ou desligado: ativo false. */
+export function intensivoDoConcurso(
+  c: Pick<Concurso, 'dataProva' | 'intensivoInicio' | 'intensivoLigado'>,
+  agora: Date,
+): IntensivoConcurso {
+  if (!c.dataProva) return { ativo: false, fase: 'fora', diaDoPlano: null, diasParaProva: null };
+  const dias = diferencaDias(c.dataProva, diaSP(agora));
+  const inicio = c.intensivoInicio ?? somarDias(c.dataProva, -JANELA_INTENSIVO);
+  const janela = diferencaDias(c.dataProva, inicio);
+  const fase = c.intensivoLigado ? faseIntensivo(dias, janela) : 'fora';
+  if (fase === 'fora') return { ativo: false, fase, diaDoPlano: null, diasParaProva: dias >= 0 ? dias : null };
+  return { ativo: true, fase, diaDoPlano: janela - dias + 1, diasParaProva: dias };
+}
+
 export async function montarConcursoResposta(db: Db, c: Concurso, agora: Date): Promise<ConcursoResposta> {
   const edital = modoEdital(c);
   const lista = await db
@@ -409,6 +427,7 @@ export async function montarConcursoResposta(db: Db, c: Concurso, agora: Date): 
     statusTexto: NOMES_STATUS_CONCURSO[c.status],
     dataProva: c.dataProva,
     diasParaProva: diasParaProva(c.dataProva, agora),
+    intensivo: intensivoDoConcurso(c, agora),
     links: c.links,
     modoEdital: edital,
     cargos: lista.map(cargoResumo),

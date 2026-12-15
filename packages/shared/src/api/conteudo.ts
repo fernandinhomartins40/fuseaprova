@@ -2,6 +2,7 @@
  * Conteúdo: /concurso, /trilha, /guia/:unidadeId (PRD 5.6, 5.7, 7). Guarda: exigirAcesso.
  */
 import { z } from 'zod';
+import { IntensivoConcurso } from './intensivo.js';
 import {
   CargoResumo,
   Dia,
@@ -37,6 +38,8 @@ export const ConcursoResposta = z.object({
   dataProva: Dia.nullable(),
   /** Dias até a prova (contagem regressiva), null sem data. */
   diasParaProva: z.number().int().nullable(),
+  /** Intensivão: dado do concurso, vale também para quem ainda não pagou. */
+  intensivo: IntensivoConcurso,
   links: z.array(LinkOficial),
   /** Modo edital ligado (edital publicado). */
   modoEdital: z.boolean(),

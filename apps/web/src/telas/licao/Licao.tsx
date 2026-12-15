@@ -5,6 +5,7 @@ import { LINHA_REVISAO_AMANHA, TEXTO_SAIR_LICAO, type Letra } from '@fuse/shared
 import { ErroApi, mensagemDeErro } from '../../api/cliente';
 import { CHAVES, useMe } from '../../api/consultas';
 import { baixarPacote } from '../../offline/pacote';
+import type { IntensivoIniciarEntrada } from '@fuse/shared/api';
 import {
   iniciarSessao,
   type FimSessao,
@@ -61,12 +62,13 @@ export default function Licao({
   return <TelaLicao key={pathname + search} modo={modo ?? (revisao ? 'revisao' : 'licao')} />;
 }
 
-type ModoLicao = 'licao' | 'revisao' | 'reforco';
+type ModoLicao = 'licao' | 'revisao' | 'reforco' | 'intensivo';
 
 const VOLTAR: Record<ModoLicao, string> = {
   licao: '/aprender',
   revisao: '/revisar',
   reforco: '/desempenho',
+  intensivo: '/intensivao',
 };
 
 function TelaLicao({ modo }: { modo: ModoLicao }) {
@@ -100,6 +102,7 @@ function TelaLicao({ modo }: { modo: ModoLicao }) {
   const origem = busca.get('origem') ?? undefined;
   const antecipar = busca.get('antecipar') === '1';
   const assunto = busca.get('assunto') ?? undefined;
+  const bloco = busca.get('bloco') ?? '';
 
   const comecar = useCallback(async () => {
     if (!me.data) return;
@@ -111,7 +114,9 @@ function TelaLicao({ modo }: { modo: ModoLicao }) {
           ? { tipo: 'revisao', disciplina, sessaoOrigemId: origem, antecipar }
           : modo === 'reforco'
             ? { tipo: 'reforco', assuntoId: assunto }
-            : { tipo: 'licao', licaoId: id },
+            : modo === 'intensivo'
+              ? { tipo: 'intensivo', bloco: bloco as IntensivoIniciarEntrada['bloco'] }
+              : { tipo: 'licao', licaoId: id },
         { usuarioId: me.data.id, nome: me.data.nome, vidas: me.data.vidas, gemas: me.data.gemas },
       );
       setSessao(sx);
@@ -129,7 +134,7 @@ function TelaLicao({ modo }: { modo: ModoLicao }) {
       setErro(mensagemDeErro(e));
       setFase('erro');
     }
-  }, [navegar, me.data, modo, disciplina, origem, antecipar, assunto, id]);
+  }, [navegar, me.data, modo, disciplina, origem, antecipar, assunto, bloco, id]);
 
   useEffect(() => {
     if (iniciado.current || !me.data) return;
@@ -291,7 +296,11 @@ function TelaLicao({ modo }: { modo: ModoLicao }) {
       <TelaOfensiva
         ofensiva={fim.ofensiva}
         nome={me.data?.nome ?? ''}
-        onContinuar={() => navegar(modo === 'reforco' ? voltar : '/aprender', { replace: true })}
+        onContinuar={() =>
+          navegar(modo === 'reforco' || modo === 'intensivo' ? voltar : '/aprender', {
+            replace: true,
+          })
+        }
       />
     );
   }

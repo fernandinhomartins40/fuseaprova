@@ -23,6 +23,7 @@ import {
 import { formatarNumero, NOME_CURTO_DISCIPLINA, plural, saudacao } from './comum';
 import { iconeDaLicao, iconeEspecial, temaDaUnidade, variaveisDoTema } from './temaTrilha';
 import { BannerAmostra } from './Amostra';
+import { BannerIntensivo } from './intensivao/BannerIntensivo';
 import s from './Aprender.module.css';
 
 /** Zigue-zague a partir do centro: 0, −56, −112, −56, 0, +56, +112, +56… */
@@ -31,7 +32,9 @@ const ZIGUE = [0, -56, -112, -56, 0, 56, 112, 56];
 function localizarAtual(t: TrilhaResposta) {
   if (!t.atual) return null;
   // A mesma unidade pode aparecer em vários trechos (D65): vale o trecho que tem a seção atual.
-  const u = t.unidades.find((x) => x.id === t.atual!.unidadeId && x.secoes.some((y) => y.id === t.atual!.secaoId));
+  const u = t.unidades.find(
+    (x) => x.id === t.atual!.unidadeId && x.secoes.some((y) => y.id === t.atual!.secaoId),
+  );
   const sec = u?.secoes.find((x) => x.id === t.atual!.secaoId);
   const l = sec?.licoes.find((x) => x.id === t.atual!.licaoId);
   return u && sec && l ? { unidade: u, secao: sec, licao: l } : null;
@@ -80,6 +83,7 @@ export default function Aprender() {
         diasParaProva={concurso.data?.diasParaProva ?? null}
       />
 
+      <BannerIntensivo />
       <BannerAmostra />
       <p className={s.ola}>{saudacao(u.nome)}</p>
       <h1 className={s.titulo}>Vamos avançar hoje?</h1>
