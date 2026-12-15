@@ -278,7 +278,7 @@ export function rotasSuperPagamentos(r: Registrador): void {
           p.manual?.aprovadoPor?.nome ?? '',
           p.estornadoEm,
           p.canceladoEm,
-          p.produto === 'apostilas' ? 'Apostilas (PDF)' : (p.concurso?.nome ?? ''),
+          p.produto === 'apostilas' ? 'Apostilas (PDF)' : p.produto === 'apostila_online' ? 'Apostila online' : (p.concurso?.nome ?? ''),
           p.cupomCodigo ?? '',
           reais(p.valorOriginalCentavos),
           reais(p.descontoCentavos),

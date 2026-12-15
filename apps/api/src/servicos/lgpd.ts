@@ -28,6 +28,7 @@ const {
   redacoes,
   redacaoAulas,
   apostilasDownloads,
+  apostilaRespostas,
   amostrasCpf,
 } = schema;
 
@@ -125,6 +126,7 @@ export async function anonimizarUsuario(tx: Db, segredo: string, usuarioId: stri
   await tx.delete(anotacoes).where(eq(anotacoes.usuarioId, usuarioId));
   await tx.delete(redacoes).where(eq(redacoes.usuarioId, usuarioId));
   await tx.delete(apostilasDownloads).where(eq(apostilasDownloads.usuarioId, usuarioId));
+  await tx.delete(apostilaRespostas).where(eq(apostilaRespostas.usuarioId, usuarioId));
   await encerrarSessoesDoUsuario(tx, usuarioId);
   // S-21: a auditoria sobre a conta e os pedidos dela perde nome, e-mail, celular e CPF (o que
   // foi feito, quando e por quem continua). O Pix (copia-e-cola e QR) também sai dos pedidos;

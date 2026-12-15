@@ -7,7 +7,7 @@
  * D24: a CLI não mexe em `acesso` (a equipe não estuda; conta promovida mantém o valor, inerte).
  */
 import { randomInt } from 'node:crypto';
-import { eq } from 'drizzle-orm';
+import { and, eq } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import { normalizarEmail, SENHA_MINIMA, validarEmail, validarNomeCompleto } from '@fuse/shared';
 import type { Db } from '../util.js';
@@ -45,7 +45,7 @@ export async function criarOuPromoverSuperadmin(
   const email = normalizarEmail(entrada.email);
   if (!validarEmail(email)) throw new Error('Informe um e-mail válido com --email.');
   const { usuarios, auditoria, sessoes } = schema;
-  const [existente] = await db.select().from(usuarios).where(eq(usuarios.email, email));
+  const [existente] = await db.select().from(usuarios).where(and(eq(usuarios.marca, 'fuse'), eq(usuarios.email, email)));
 
   if (existente) {
     await db

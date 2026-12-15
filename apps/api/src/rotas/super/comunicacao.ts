@@ -23,7 +23,7 @@ type Segmento = 'todos' | 'pagos' | 'inativos' | 'sem_pagamento';
 
 /** Condição SQL dos destinatários (alias `u`). `comOptIn = false` conta quem ficou de fora. */
 export function condicaoSegmento(canal: Canal, segmento: Segmento, diasInativo: number | null | undefined, agora: Date, comOptIn = true): SQL {
-  const partes: SQL[] = [sql`u.papel = 'aluno'`, sql`u.excluido_em is null`, sql`u.bloqueado_em is null`];
+  const partes: SQL[] = [sql`u.papel = 'aluno'`, sql`u.marca = 'fuse'` /* a apostila (segunda marca) nunca recebe comunicação do Fuse Aprova */, sql`u.excluido_em is null`, sql`u.bloqueado_em is null`];
   if (comOptIn) partes.push(sql`u.marketing = true`);
   if (segmento === 'pagos') partes.push(sql`u.acesso = true`);
   if (segmento === 'sem_pagamento') partes.push(sql`u.acesso = false`);

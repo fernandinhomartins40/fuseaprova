@@ -112,9 +112,13 @@ export type StatusPedido = (typeof STATUS_PEDIDO)[number];
 export const METODOS_PEDIDO = ['asaas', 'manual'] as const;
 export type MetodoPedido = (typeof METODOS_PEDIDO)[number];
 
-/** D34: o que o pedido compra: o preparatório de um concurso ou as 4 apostilas em PDF. */
-export const PRODUTOS_PEDIDO = ['concurso', 'apostilas'] as const;
+/** D34: o que o pedido compra: o preparatório de um concurso, as 4 apostilas em PDF ou a apostila online (2ª marca). */
+export const PRODUTOS_PEDIDO = ['concurso', 'apostilas', 'apostila_online'] as const;
 export type ProdutoPedido = (typeof PRODUTOS_PEDIDO)[number];
+
+/** Plano da 2ª marca: de qual marca é a conta. A conta de uma marca não entra na outra. */
+export const MARCAS = ['fuse', 'apostila'] as const;
+export type Marca = (typeof MARCAS)[number];
 
 /** D13: forma do pagamento recebido por fora (aprovação manual). */
 export const FORMAS_PAGAMENTO_MANUAL = [

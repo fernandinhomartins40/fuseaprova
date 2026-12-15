@@ -20,9 +20,10 @@ export const NOMES_METODO: Record<'asaas' | 'manual', string> = { asaas: 'Pix (A
 
 /** D34: o que o pedido comprou (as apostilas não têm concurso). */
 export function produtoDoPedido(
-  p: { produto?: 'concurso' | 'apostilas' | undefined; concurso: { nome: string } | null },
+  p: { produto?: 'concurso' | 'apostilas' | 'apostila_online' | undefined; concurso: { nome: string } | null },
   semConcurso = 'Sem concurso',
 ): string {
+  if (p.produto === 'apostila_online') return 'Apostila online';
   return p.produto === 'apostilas' ? 'Apostilas (PDF)' : (p.concurso?.nome ?? semConcurso);
 }
 

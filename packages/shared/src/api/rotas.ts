@@ -12,6 +12,7 @@ import * as me from './me.js';
 import * as mc from './meus-concursos.js';
 import * as pag from './pagamento.js';
 import * as apo from './apostilas.js';
+import * as apon from './apostila.js';
 import * as cont from './conteudo.js';
 import * as est from './estudo.js';
 import * as off from './offline.js';
@@ -41,6 +42,9 @@ export type Metodo = 'GET' | 'POST' | 'PUT' | 'PATCH' | 'DELETE';
  * - conteudo (401/403): admin, ou superadmin com 2FA verificado na sessão;
  * - superadmin (403; exige 2FA ativo e verificado na sessão);
  * - superadmin_2fa (403; só o papel, para configurar ou verificar o 2FA).
+ * - apostila_login (401/403): conta da apostila online (2ª marca), sem exigir pagamento;
+ * - apostila (401/403/402): conta da apostila com o pedido `apostila_online` pago (exigirApostila).
+ * As guardas do Fuse Aprova (login, aluno, acesso, amostra) recusam a conta da apostila (403).
  */
 export type Guarda =
   | 'nenhuma'
@@ -51,7 +55,9 @@ export type Guarda =
   | 'conteudo'
   | 'webhook'
   | 'superadmin'
-  | 'superadmin_2fa';
+  | 'superadmin_2fa'
+  | 'apostila_login'
+  | 'apostila';
 
 export interface DefinicaoRota {
   metodo: Metodo;
@@ -305,6 +311,110 @@ export const ROTAS = {
     guarda: 'aluno',
     descricao: 'D34: compra das apostilas (paga ou não) e o Pix mais recente; após 60 s pendente consulta o Asaas.',
     resposta: apo.ApostilasStatusResposta,
+  }),
+  // Apostila online (plano M1)
+  apostilaCadastro: rota({
+    metodo: 'POST',
+    caminho: '/apostila/auth/cadastro',
+    guarda: 'nenhuma',
+    descricao: 'Apostila online: cria a conta da marca apostila (e-mail e CPF únicos por marca) e abre a sessão no cookie próprio.',
+    corpo: auth.CadastroEntrada,
+    resposta: apon.ApostilaSessaoResposta,
+    limite: { max: 10, janelaMs: HORA, por: 'ip' },
+  }),
+  apostilaLogin: rota({
+    metodo: 'POST',
+    caminho: '/apostila/auth/login',
+    guarda: 'nenhuma',
+    descricao: 'Apostila online: login da conta da marca apostila (conta do Fuse Aprova recebe "credenciais inválidas").',
+    corpo: auth.LoginEntrada,
+    resposta: apon.ApostilaSessaoResposta,
+    limite: LIMITE_LOGIN,
+  }),
+  apostilaSair: rota({
+    metodo: 'POST',
+    caminho: '/apostila/auth/sair',
+    guarda: 'apostila_login',
+    descricao: 'Apostila online: encerra a sessão.',
+    resposta: OkResposta,
+  }),
+  apostilaMe: rota({
+    metodo: 'GET',
+    caminho: '/apostila/me',
+    guarda: 'apostila_login',
+    descricao: 'Apostila online: conta, cargo, compra e preço.',
+    resposta: apon.ApostilaMeResposta,
+  }),
+  apostilaMeAtualizar: rota({
+    metodo: 'PATCH',
+    caminho: '/apostila/me',
+    guarda: 'apostila_login',
+    descricao: 'Apostila online: troca o cargo (as matérias seguem o cargo).',
+    corpo: apon.ApostilaMeAtualizarEntrada,
+    resposta: apon.ApostilaMeResposta,
+  }),
+  apostilaCargos: rota({
+    metodo: 'GET',
+    caminho: '/apostila/cargos',
+    guarda: 'nenhuma',
+    descricao: 'Apostila online: cargos do concurso (pública).',
+    resposta: apon.ApostilaCargosResposta,
+  }),
+  apostilaPix: rota({
+    metodo: 'POST',
+    caminho: '/apostila/pix',
+    guarda: 'apostila_login',
+    descricao: 'Apostila online: gera ou reaproveita o Pix pendente (pagamento único, preço da configuração).',
+    resposta: apo.ApostilasPixResposta,
+    limite: { max: 10, janelaMs: HORA, por: 'usuario' },
+  }),
+  apostilaStatus: rota({
+    metodo: 'GET',
+    caminho: '/apostila/status',
+    guarda: 'apostila_login',
+    descricao: 'Apostila online: compra (paga ou não) e o Pix mais recente; após 60 s pendente consulta o Asaas.',
+    resposta: apo.ApostilasStatusResposta,
+  }),
+  apostilaAmostra: rota({
+    metodo: 'GET',
+    caminho: '/apostila/amostra',
+    guarda: 'nenhuma',
+    descricao: 'Apostila online: a matéria aberta de amostra, sem cadastro (sem gabarito).',
+    resposta: apon.ApostilaMateriaResposta,
+    limite: { max: 120, janelaMs: HORA, por: 'ip' },
+  }),
+  apostilaAmostraResponder: rota({
+    metodo: 'POST',
+    caminho: '/apostila/amostra/responder',
+    guarda: 'nenhuma',
+    descricao: 'Apostila online: corrige uma questão da matéria de amostra (só as dela).',
+    corpo: apon.ApostilaResponderEntrada,
+    resposta: apon.ApostilaResponderResposta,
+    limite: { max: 120, janelaMs: HORA, por: 'ip' },
+  }),
+  apostilaMaterias: rota({
+    metodo: 'GET',
+    caminho: '/apostila/materias',
+    guarda: 'apostila',
+    descricao: 'Apostila online: matérias do cargo do aluno (402 sem o pagamento da apostila).',
+    resposta: apon.ApostilaMateriasResposta,
+  }),
+  apostilaMateria: rota({
+    metodo: 'GET',
+    caminho: '/apostila/materias/:id',
+    guarda: 'apostila',
+    descricao: 'Apostila online: resumo e questões da matéria, sem o gabarito.',
+    params: IdParams,
+    resposta: apon.ApostilaMateriaResposta,
+  }),
+  apostilaResponder: rota({
+    metodo: 'POST',
+    caminho: '/apostila/responder',
+    guarda: 'apostila',
+    descricao: 'Apostila online: devolve se acertou, o gabarito e a explicação, e guarda a marcação.',
+    corpo: apon.ApostilaResponderEntrada,
+    resposta: apon.ApostilaResponderResposta,
+    limite: { max: 600, janelaMs: HORA, por: 'usuario' },
   }),
   webhookAsaas: rota({
     metodo: 'POST',

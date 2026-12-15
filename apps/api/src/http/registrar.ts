@@ -18,6 +18,7 @@ import {
 import { podeEstudar, podeGerirConteudo, temAcessoAoEstudo } from '@fuse/shared';
 import type { Deps, UsuarioSessao } from '../contexto.js';
 import { lerConfiguracoes } from '../servicos/configuracoes.js';
+import { exigirApostila } from '../servicos/apostilaOnline.js';
 import { exigirLimite } from '../servicos/limitador.js';
 import { falha } from './erros.js';
 
@@ -83,6 +84,11 @@ export function exigirDoisFatores(u: UsuarioSessao): void {
   if (!u.sessaoDoisFatoresEm) throw falha('dois_fatores_pendente');
 }
 
+/** 2ª marca: a conta da apostila online não usa nenhuma rota do Fuse Aprova (403). */
+function exigirMarcaFuse(u: UsuarioSessao): void {
+  if (u.marca !== 'fuse') throw falha('proibido');
+}
+
 /** exigirSuperadmin: papel superadmin + 2FA (403). */
 export function exigirSuperadmin(u: UsuarioSessao | null): asserts u is UsuarioSessao {
   if (!u) throw falha('nao_autenticado');
@@ -112,19 +118,28 @@ export function exigirGuarda(def: DefinicaoRota, req: FastifyRequest, deps: Deps
     }
     case 'login':
       if (!u) throw falha('nao_autenticado');
+      exigirMarcaFuse(u);
       return;
     case 'aluno': // D24: só o papel aluno (pagamento, concursos, LGPD), sem exigir pagamento
       if (!u) throw falha('nao_autenticado');
+      exigirMarcaFuse(u);
       if (!podeEstudar(u.papel)) throw falha('proibido');
       return;
     case 'acesso': // exigirAcesso: só o aluno (a equipe recebe 403) e 402 sem pagamento nem teste (D32)
       if (!u) throw falha('nao_autenticado');
+      exigirMarcaFuse(u);
       if (!podeEstudar(u.papel)) throw falha('proibido');
       if (!temAcessoAoEstudo(u, deps.relogio.agora())) throw falha('sem_acesso');
       return;
     case 'amostra': // D51: trilha e lições abertas ao aluno sem acesso; o limite fica em iniciarLicao/responder
       if (!u) throw falha('nao_autenticado');
+      exigirMarcaFuse(u);
       if (!podeEstudar(u.papel)) throw falha('proibido');
+      return;
+    case 'apostila_login': // 2ª marca: conta da apostila, sem exigir pagamento (Pix, status, cargo)
+    case 'apostila': // exigirApostila: o pedido apostila_online pago é conferido no registrador (402)
+      if (!u) throw falha('nao_autenticado');
+      if (u.marca !== 'apostila' || !podeEstudar(u.papel)) throw falha('proibido');
       return;
     case 'conteudo': // D24: admin, ou superadmin com 2FA
       exigirConteudo(u);
@@ -190,6 +205,7 @@ export function criarRegistrador(
             await limitar(`${limite.balde}:${quem}`, limite.max, limite.janelaMs);
           }
           exigirGuarda(def, req, deps);
+          if (def.guarda === 'apostila') await exigirApostila(deps.db, req.usuario!);
           const chave = req.usuario?.chaveIa;
           if (chave) {
             const grupo = grupoDaRotaIa(nome, def);

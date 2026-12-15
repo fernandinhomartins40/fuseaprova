@@ -210,7 +210,7 @@ export async function aprovarPedidoManual(
           pagoNoAsaas: true,
           asaas: { acao: 'nenhuma', ok: true, mensagem: 'A cobrança já estava paga no Asaas.' },
           mensagem:
-            pedido0.produto === 'apostilas'
+            pedido0.produto !== 'concurso'
               ? 'Este Pix já estava pago no Asaas: o pedido foi confirmado pelo Asaas (não como manual) e o download das apostilas liberado.'
               : 'Este Pix já estava pago no Asaas: o pedido foi confirmado pelo Asaas (não como manual) e o concurso liberado.',
         },
@@ -226,9 +226,9 @@ export async function aprovarPedidoManual(
     const [p] = await tx.select().from(pedidos).where(eq(pedidos.id, pedidoId)).for('update');
     const pedido = p!;
     if (pedido.status === 'estornado') throw falha('conflito', 'Este pagamento foi estornado. Para cobrar de novo, gere um novo pedido.');
-    if (pedido.produto === 'apostilas') {
-      // D34: as apostilas não liberam concurso; aprovar só marca o pedido pago (o download abre).
-      const jaPagas = pedido.status === 'pago' ? pedido : await pagoDoConcurso(tx, aluno.id, null, pedido.id, 'apostilas');
+    if (pedido.produto !== 'concurso') {
+      // D34: as apostilas (PDF ou online) não liberam concurso; aprovar só marca o pedido pago.
+      const jaPagas = pedido.status === 'pago' ? pedido : await pagoDoConcurso(tx, aluno.id, null, pedido.id, pedido.produto);
       if (jaPagas) {
         await auditar(tx, { alvo: `pedido:${pedido.id}`, antes: resumoPedido(pedido), depois: resumoPedido(pedido), detalhes: { jaAprovado: true, pedidoPagoId: jaPagas.id } });
         return { jaAprovado: true as const, aluno, antes: pedido, depois: pedido, pedidoPago: jaPagas };
@@ -242,7 +242,7 @@ export async function aprovarPedidoManual(
         alvo: `pedido:${pedido.id}`,
         antes: resumoPedido(pedido),
         depois: resumoPedido(depois),
-        detalhes: { usuarioId: aluno.id, produto: 'apostilas', forma: d.forma, recebidoEm: d.recebidoEm, referencia: d.referencia ?? null, comprovante: d.comprovante ?? null, acaoAsaas: d.acaoAsaas },
+        detalhes: { usuarioId: aluno.id, produto: pedido.produto, forma: d.forma, recebidoEm: d.recebidoEm, referencia: d.referencia ?? null, comprovante: d.comprovante ?? null, acaoAsaas: d.acaoAsaas },
       });
       return { jaAprovado: false as const, aluno, antes: pedido, depois, pedidoPago: depois };
     }
@@ -278,7 +278,7 @@ export async function aprovarPedidoManual(
     return { jaAprovado: false as const, aluno: atualizado!, antes: pedido, depois, pedidoPago: depois };
   });
 
-  const apostilas = r.depois.produto === 'apostilas';
+  const apostilas = r.depois.produto !== 'concurso';
   if (r.jaAprovado) {
     const mesmo = r.pedidoPago.id === r.depois.id;
     return {
@@ -484,7 +484,7 @@ export async function liberarPedido(
       throw falha('conflito', 'Este pedido não está pago. Use "Conciliar" (pago no Asaas) ou "Aprovar pagamento manual" (pago por fora).');
     }
     if (pedido.reembolsoSolicitadoEm) throw falha('conflito', 'Há um reembolso pedido para este pagamento: o acesso não pode ser liberado.');
-    if (pedido.produto === 'apostilas') {
+    if (pedido.produto !== 'concurso') {
       throw falha('conflito', 'Este pedido é das apostilas: não libera concurso. O download já está liberado enquanto o pedido estiver pago.');
     }
     const concursoId = await concursoDoPedido(tx, pedido, aluno);

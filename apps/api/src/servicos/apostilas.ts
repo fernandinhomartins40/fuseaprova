@@ -1,13 +1,18 @@
 /**
  * D34: as 4 apostilas em PDF por R$ 47, no Pix via Asaas. O pedido é de `produto = 'apostilas'`, sem
  * concurso: pago, abre o download; estornado, fecha. Não libera o app nem mexe no teste grátis.
+ *
+ * 2ª marca: a apostila online (`produto = 'apostila_online'`) usa o mesmo Pix, com o preço da
+ * configuração `preco_apostila_online` (editável no superadmin; padrão R$ 97).
  */
 import { and, count, desc, eq, gte } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import { centavosParaReais, diaSP, MS_DIA, MS_HORA, ocultarCpf, somarDias } from '@fuse/shared';
 import {
   CONSULTA_ASAAS_APOS_MS,
+  descricaoCobrancaApostilaOnline,
   descricaoCobrancaApostilas,
+  PRECO_APOSTILA_ONLINE_CENTAVOS,
   PRECO_APOSTILAS_CENTAVOS,
   referenciaExterna,
   STATUS_ASAAS_PAGO,
@@ -20,7 +25,21 @@ import { lerDataAsaas } from '../integracoes/asaas.js';
 import { confirmarPagamento, umPorAluno, type Pedido } from './pagamento.js';
 import { iso, isoOuNull, type Db } from '../util.js';
 
-const { pedidos, usuarios, apostilasDownloads } = schema;
+const { pedidos, usuarios, apostilasDownloads, configuracoes } = schema;
+
+/** Os produtos vendidos por este Pix (sem concurso). */
+export type ProdutoApostila = 'apostilas' | 'apostila_online';
+
+/** Chave da tabela `configuracoes` com o preço da apostila online (centavos). */
+export const CHAVE_PRECO_APOSTILA_ONLINE = 'preco_apostila_online';
+
+/** Preço do produto: o das apostilas em PDF é fixo; o da apostila online vem da configuração. */
+export async function precoDoProduto(db: Db, produto: ProdutoApostila): Promise<number> {
+  if (produto === 'apostilas') return PRECO_APOSTILAS_CENTAVOS;
+  const [c] = await db.select({ valor: configuracoes.valor }).from(configuracoes).where(eq(configuracoes.chave, CHAVE_PRECO_APOSTILA_ONLINE));
+  const v = c?.valor;
+  return typeof v === 'number' && Number.isInteger(v) && v > 0 ? v : PRECO_APOSTILA_ONLINE_CENTAVOS;
+}
 
 /** Downloads por aluno em 24 h (4 volumes, com folga para baixar de novo em outro aparelho). */
 export const LIMITE_DOWNLOADS_DIA = 30;
@@ -36,12 +55,12 @@ function respostaPix(p: Pedido): ApostilasPixResposta {
   };
 }
 
-/** O aluno tem pedido de apostilas pago (e não estornado)? */
-export async function comprouApostilas(db: Db, usuarioId: string): Promise<boolean> {
+/** O aluno tem pedido do produto pago (e não estornado)? */
+export async function comprouApostilas(db: Db, usuarioId: string, produto: ProdutoApostila = 'apostilas'): Promise<boolean> {
   const [p] = await db
     .select({ id: pedidos.id })
     .from(pedidos)
-    .where(and(eq(pedidos.usuarioId, usuarioId), eq(pedidos.produto, 'apostilas'), eq(pedidos.status, 'pago')))
+    .where(and(eq(pedidos.usuarioId, usuarioId), eq(pedidos.produto, produto), eq(pedidos.status, 'pago')))
     .limit(1);
   return p !== undefined;
 }
@@ -50,21 +69,27 @@ export async function comprouApostilas(db: Db, usuarioId: string): Promise<boole
  * POST /apostilas/pix: reaproveita o Pix pendente não expirado das apostilas; senão cria no Asaas.
  * Mesma fila por aluno do Pix do concurso (dois cliques não geram duas cobranças).
  */
-export async function gerarPixApostilas(deps: Deps, usuario: Usuario, agora: Date): Promise<ApostilasPixResposta> {
+export async function gerarPixApostilas(
+  deps: Deps,
+  usuario: Usuario,
+  agora: Date,
+  produto: ProdutoApostila = 'apostilas',
+): Promise<ApostilasPixResposta> {
   const { db, asaas } = deps;
+  const preco = await precoDoProduto(db, produto);
   const resultado = await umPorAluno(usuario.id, async () => {
     const [u] = await db.select().from(usuarios).where(eq(usuarios.id, usuario.id));
     if (!u) throw falha('nao_autenticado');
-    if (await comprouApostilas(db, u.id)) throw falha('conflito', 'Suas apostilas já estão liberadas.');
+    if (await comprouApostilas(db, u.id, produto)) throw falha('conflito', 'Suas apostilas já estão liberadas.');
     const [pendente] = await db
       .select()
       .from(pedidos)
-      .where(and(eq(pedidos.usuarioId, u.id), eq(pedidos.produto, 'apostilas'), eq(pedidos.status, 'pendente')))
+      .where(and(eq(pedidos.usuarioId, u.id), eq(pedidos.produto, produto), eq(pedidos.status, 'pendente')))
       .orderBy(desc(pedidos.criadoEm))
       .limit(1);
     if (
       pendente &&
-      pendente.valorCentavos === PRECO_APOSTILAS_CENTAVOS &&
+      pendente.valorCentavos === preco &&
       pendente.pixExpiraEm &&
       pendente.pixExpiraEm > agora &&
       pendente.pixPayload
@@ -106,9 +131,9 @@ export async function gerarPixApostilas(deps: Deps, usuario: Usuario, agora: Dat
       const cobranca = await asaas.criarCobranca({
         customer: customerId,
         billingType: 'PIX',
-        value: centavosParaReais(PRECO_APOSTILAS_CENTAVOS),
+        value: centavosParaReais(preco),
         dueDate: somarDias(diaSP(agora), 1),
-        description: descricaoCobrancaApostilas(),
+        description: produto === 'apostilas' ? descricaoCobrancaApostilas() : descricaoCobrancaApostilaOnline(),
         externalReference: ref,
       });
       const qr = await asaas.qrCodePix(cobranca.id);
@@ -118,10 +143,10 @@ export async function gerarPixApostilas(deps: Deps, usuario: Usuario, agora: Dat
         .values({
           usuarioId: u.id,
           concursoId: null,
-          produto: 'apostilas',
+          produto,
           asaasCustomerId: customerId,
           asaasPaymentId: cobranca.id,
-          valorCentavos: PRECO_APOSTILAS_CENTAVOS,
+          valorCentavos: preco,
           status: 'pendente',
           pixPayload: qr.payload,
           pixImagem: qr.encodedImage,
@@ -129,7 +154,7 @@ export async function gerarPixApostilas(deps: Deps, usuario: Usuario, agora: Dat
           criadoEm: agora,
         })
         .returning();
-      deps.log.info({ pedidoId: p!.id, usuarioId: u.id, cpf: ocultarCpf(u.cpf) }, 'pix das apostilas gerado');
+      deps.log.info({ pedidoId: p!.id, usuarioId: u.id, produto, cpf: ocultarCpf(u.cpf) }, 'pix das apostilas gerado');
       return respostaPix(p!);
     } catch (e) {
       if (e instanceof ErroHttp) throw e;
@@ -145,9 +170,14 @@ const ultimaConsulta = new Map<string, number>();
 const INTERVALO_CONSULTA_MS = 15_000;
 
 /** GET /apostilas/status, com consulta direta ao Asaas depois de 60 s pendente (atraso de webhook). */
-export async function statusApostilas(deps: Deps, u: Usuario, agora: Date): Promise<ApostilasStatusResposta> {
+export async function statusApostilas(
+  deps: Deps,
+  u: Usuario,
+  agora: Date,
+  produto: ProdutoApostila = 'apostilas',
+): Promise<ApostilasStatusResposta> {
   const { db } = deps;
-  const doAluno = and(eq(pedidos.usuarioId, u.id), eq(pedidos.produto, 'apostilas'));
+  const doAluno = and(eq(pedidos.usuarioId, u.id), eq(pedidos.produto, produto));
   let [p] = await db.select().from(pedidos).where(doAluno).orderBy(desc(pedidos.criadoEm)).limit(1);
   if (p && p.status === 'pendente' && p.asaasPaymentId && agora.getTime() - p.criadoEm.getTime() > CONSULTA_ASAAS_APOS_MS) {
     const ultima = ultimaConsulta.get(p.id) ?? 0;
@@ -167,9 +197,10 @@ export async function statusApostilas(deps: Deps, u: Usuario, agora: Date): Prom
       }
     }
   }
-  const comprado = await comprouApostilas(db, u.id);
+  const comprado = await comprouApostilas(db, u.id, produto);
+  const preco = await precoDoProduto(db, produto);
   if (!p) {
-    return { comprado, status: 'nenhum', pedidoId: null, expiraEm: null, pagoEm: null, expirado: false, valorCentavos: PRECO_APOSTILAS_CENTAVOS };
+    return { comprado, status: 'nenhum', pedidoId: null, expiraEm: null, pagoEm: null, expirado: false, valorCentavos: preco };
   }
   const expirado = p.status === 'vencido' || (p.status === 'pendente' && p.pixExpiraEm !== null && p.pixExpiraEm <= agora);
   return {
@@ -179,7 +210,7 @@ export async function statusApostilas(deps: Deps, u: Usuario, agora: Date): Prom
     expiraEm: isoOuNull(p.pixExpiraEm),
     pagoEm: isoOuNull(p.pagoEm),
     expirado,
-    valorCentavos: p.status === 'pago' ? p.valorCentavos : PRECO_APOSTILAS_CENTAVOS,
+    valorCentavos: p.status === 'pago' ? p.valorCentavos : preco,
   };
 }
 

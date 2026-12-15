@@ -7,6 +7,7 @@ import {
   FONTES_COLETA,
   FORMAS_PAGAMENTO_MANUAL,
   LETRAS,
+  MARCAS,
   METODOS_PEDIDO,
   ORIGENS_QUESTAO,
   PAPEIS,
@@ -59,6 +60,8 @@ export const situacaoCertameEnum = pgEnum('situacao_certame', SITUACOES_CERTAME)
 // D13: superadmin (pagamento manual, comunicação em massa).
 export const metodoPedidoEnum = pgEnum('metodo_pedido', METODOS_PEDIDO);
 export const formaPagamentoManualEnum = pgEnum('forma_pagamento_manual', FORMAS_PAGAMENTO_MANUAL);
+/** Plano da 2ª marca */
+export const marcaEnum = pgEnum('marca', MARCAS);
 /** D34 */
 export const produtoPedidoEnum = pgEnum('produto_pedido', PRODUTOS_PEDIDO);
 /** D23 */

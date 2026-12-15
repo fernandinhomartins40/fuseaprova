@@ -44,7 +44,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
-import { eq } from 'drizzle-orm';
+import { and, eq } from 'drizzle-orm';
 import { conectar, descreverImportacaoAutorais, importarAutorais, migrar, schema } from '@fuse/db';
 import { normalizarEmail, validarEmail, validarNomeCompleto, SENHA_MINIMA } from '@fuse/shared';
 import {
@@ -124,7 +124,7 @@ async function adminCriar(args: string[]): Promise<void> {
     if (conexao.tipo === 'pglite') await migrar(conexao);
     const { usuarios, auditoria } = schema;
     const senhaHash = await gerarHashSenha(senha);
-    const [existente] = await conexao.db.select().from(usuarios).where(eq(usuarios.email, email));
+    const [existente] = await conexao.db.select().from(usuarios).where(and(eq(usuarios.marca, 'fuse'), eq(usuarios.email, email)));
     let id: string;
     if (existente) {
       await conexao.db.update(usuarios).set({ papel: 'admin', senhaHash, nome }).where(eq(usuarios.id, existente.id));
@@ -188,7 +188,7 @@ async function superadminResetar2fa(args: string[]): Promise<void> {
   const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
   try {
     const { usuarios, auditoria, sessoes, codigosRecuperacao } = schema;
-    const [u] = await conexao.db.select().from(usuarios).where(eq(usuarios.email, email));
+    const [u] = await conexao.db.select().from(usuarios).where(and(eq(usuarios.marca, 'fuse'), eq(usuarios.email, email)));
     if (!u) throw new Error(`Não existe conta com o e-mail ${email}.`);
     await conexao.db.update(usuarios).set({ totpSegredo: null, totpAtivadoEm: null, totpUltimoPasso: null }).where(eq(usuarios.id, u.id));
     await conexao.db.delete(codigosRecuperacao).where(eq(codigosRecuperacao.usuarioId, u.id));

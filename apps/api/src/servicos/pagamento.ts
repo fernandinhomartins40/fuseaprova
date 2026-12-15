@@ -426,6 +426,8 @@ export function idRecibo(p: Pick<Pedido, 'id' | 'asaasPaymentId' | 'metodo'>): s
 
 /** E-mail de confirmação com o recibo (boas-vindas). Usado no webhook, no manual e no reenvio. */
 export function enviarEmailConfirmacao(deps: Deps, pedido: Pedido, usuario: Usuario): void {
+  // shortcut: a apostila online (2ª marca) fica sem e-mail até a marca nova ter nome e layout (M3).
+  if (pedido.produto === 'apostila_online') return;
   if (pedido.produto === 'apostilas') {
     deps.enviarEmail(
       emailApostilasLiberadas({
@@ -481,7 +483,7 @@ export async function confirmarPagamento(
       .where(eq(pedidos.id, p.id))
       .returning();
     // D34: as apostilas só abrem o download; não liberam concurso nem gastam o teste grátis.
-    if (p.produto === 'apostilas') return { pedido: pago!, usuario: await usuarioDe(tx, p.usuarioId) };
+    if (p.produto !== 'concurso') return { pedido: pago!, usuario: await usuarioDe(tx, p.usuarioId) };
     // D21: o pagamento libera o CONCURSO do pedido (pedidos antigos sem concurso: o do aluno).
     const concursoId = p.concursoId ?? (await concursoDoUsuario(tx, await usuarioDe(tx, p.usuarioId)))?.id;
     if (concursoId) await liberarConcurso(tx, p.usuarioId, concursoId, agora);
@@ -550,7 +552,7 @@ export async function estornarPagamento(deps: Deps, paymentId: string, agora: Da
     if (!p || p.status === 'estornado') return null;
     await tx.update(pedidos).set({ status: 'estornado', estornadoEm: agora }).where(eq(pedidos.id, p.id));
     // D34: estornar as apostilas só fecha o download; o concurso e as sessões não mudam.
-    if (p.produto === 'apostilas') return { pedido: p, usuario: await usuarioDe(tx, p.usuarioId) };
+    if (p.produto !== 'concurso') return { pedido: p, usuario: await usuarioDe(tx, p.usuarioId) };
     const concursoId = p.concursoId ?? (await concursoDoUsuario(tx, await usuarioDe(tx, p.usuarioId)))?.id ?? null;
     const [outroPago] = await tx
       .select({ id: pedidos.id })
@@ -575,7 +577,7 @@ export async function estornarPagamento(deps: Deps, paymentId: string, agora: Da
     return { pedido: p, usuario: await usuarioDe(tx, p.usuarioId) };
   });
   if (!resultado) return false;
-  if (!resultado.usuario.excluidoEm) {
+  if (!resultado.usuario.excluidoEm && resultado.pedido.produto !== 'apostila_online') {
     deps.enviarEmail(
       emailReembolso({
         nome: resultado.usuario.nome,

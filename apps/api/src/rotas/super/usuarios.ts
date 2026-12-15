@@ -601,7 +601,7 @@ export function rotasSuperUsuarios(r: Registrador): void {
   r.rota('superEquipeConvidar', async (ctx) => {
     const { deps, corpo, usuario, agora } = ctx;
     await reconfirmar(deps, usuario, corpo.confirmacao, agora);
-    const [existente] = await deps.db.select({ id: usuarios.id }).from(usuarios).where(eq(usuarios.email, corpo.email));
+    const [existente] = await deps.db.select({ id: usuarios.id }).from(usuarios).where(and(eq(usuarios.marca, 'fuse'), eq(usuarios.email, corpo.email)));
     if (existente) {
       throw falha('conta_existente', 'Já existe uma conta com este e-mail. Mude o papel dela na ficha do usuário.', { email: 'Já existe uma conta com este e-mail.' });
     }

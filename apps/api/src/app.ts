@@ -19,6 +19,8 @@ import { podeEstudar, podeGerirConteudo, rngPadrao, temAcessoAoEstudo, type Rng 
 import {
   arquivoApostila,
   HEADER_SEGUNDO_PLANO,
+  NOME_COOKIE_APOSTILA,
+  PREFIXO_API,
   NOME_COOKIE_SESSAO,
   nomeDownloadApostila,
   SlugVideoaula,
@@ -45,6 +47,7 @@ import { rotasAuth } from './rotas/auth.js';
 import { rotasConteudo } from './rotas/conteudo.js';
 import { rotasAnotacoes } from './rotas/anotacoes.js';
 import { rotasApostilas } from './rotas/apostilas.js';
+import { rotasApostilaOnline } from './rotas/apostila.js';
 import { rotasEdital } from './rotas/edital.js';
 import { rotasRedacao } from './rotas/redacao.js';
 import { rotasLembretes } from './rotas/lembretes.js';
@@ -190,7 +193,9 @@ export async function criarApp(opcoes: OpcoesApp): Promise<FastifyInstance> {
   // S-15: requisição automática (x-fuse-segundo-plano: 1) não renova a sessão.
   // S-09: banco fora do ar responde 503 banco_indisponivel, não um 500 genérico.
   app.addHook('onRequest', async (req, reply) => {
-    const token = req.cookies[NOME_COOKIE_SESSAO];
+    // 2ª marca: as rotas /apostila/* leem só o cookie da apostila, e as demais só o do Fuse Aprova.
+    const nomeCookie = req.url.startsWith(`${PREFIXO_API}/apostila/`) ? NOME_COOKIE_APOSTILA : NOME_COOKIE_SESSAO;
+    const token = req.cookies[nomeCookie];
     if (!token) {
       // MCP: a IA manda a chave no Authorization, sem cookie (o registrador confere o grupo da rota).
       const auth = req.headers.authorization;
@@ -216,7 +221,7 @@ export async function criarApp(opcoes: OpcoesApp): Promise<FastifyInstance> {
     }
     if (!s) return;
     req.usuario = s.usuario;
-    if (s.renovada) definirCookieSessao(reply, config, token, s.expiraEm);
+    if (s.renovada) definirCookieSessao(reply, config, token, s.expiraEm, nomeCookie);
   });
 
   app.setErrorHandler((erro, req, reply) => {
@@ -364,6 +369,7 @@ export async function criarApp(opcoes: OpcoesApp): Promise<FastifyInstance> {
   rotasMe(r);
   rotasPagamento(r);
   rotasApostilas(r);
+  rotasApostilaOnline(r);
   rotasEdital(r);
   rotasConteudo(r);
   rotasEstudo(r);

@@ -20,7 +20,7 @@ const { pedidos, usuarios, usuariosConcursos } = schema;
  */
 async function pagoSemLiberacao(deps: Deps, p: Pedido): Promise<{ concursoId: string } | null> {
   // D34: as apostilas não liberam concurso.
-  if (p.reembolsoSolicitadoEm || p.produto === 'apostilas') return null;
+  if (p.reembolsoSolicitadoEm || p.produto !== 'concurso') return null;
   const [u] = await deps.db.select().from(usuarios).where(eq(usuarios.id, p.usuarioId));
   if (!u || u.papel !== 'aluno' || u.excluidoEm) return null;
   const concursoId = p.concursoId ?? (await concursoDoUsuario(deps.db, u))?.id ?? null;

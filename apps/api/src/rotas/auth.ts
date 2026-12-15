@@ -61,7 +61,7 @@ export async function iniciarSessao(
   reply: Parameters<typeof definirCookieSessao>[0],
   usuarioId: string,
   agora: Date,
-  opcoes: { superadmin?: boolean; evento?: EventoAcesso } = {},
+  opcoes: { superadmin?: boolean; evento?: EventoAcesso; cookie?: string } = {},
 ): Promise<void> {
   const { token, expiraEm } = await abrirSessao(
     deps.db,
@@ -71,7 +71,7 @@ export async function iniciarSessao(
     agora,
   );
   await registrarAcesso(deps, req, usuarioId, opcoes.evento ?? 'login', agora);
-  definirCookieSessao(reply, deps.config, token, expiraEm);
+  definirCookieSessao(reply, deps.config, token, expiraEm, opcoes.cookie);
 }
 
 type EventoAcesso = 'login' | 'cadastro' | 'redefinicao';
@@ -100,7 +100,7 @@ export function rotasAuth(r: Registrador): void {
     const existente = await db
       .select({ email: usuarios.email, cpf: usuarios.cpf })
       .from(usuarios)
-      .where(or(eq(usuarios.email, corpo.email), eq(usuarios.cpf, corpo.cpf)))
+      .where(and(eq(usuarios.marca, 'fuse'), or(eq(usuarios.email, corpo.email), eq(usuarios.cpf, corpo.cpf))))
       .limit(1);
     const contaExistente = () => {
       const msg = MENSAGENS_CADASTRO.contaExistente;
@@ -158,7 +158,7 @@ export function rotasAuth(r: Registrador): void {
     const [u] = await deps.db
       .select()
       .from(usuarios)
-      .where(and(eq(usuarios.email, corpo.email), isNull(usuarios.excluidoEm)))
+      .where(and(eq(usuarios.marca, 'fuse'), eq(usuarios.email, corpo.email), isNull(usuarios.excluidoEm)))
       .limit(1);
     const ok = await conferirSenha(u?.senhaHash, corpo.senha);
     if (!u || !ok || u.papel !== PAPEL_DO_PORTAL[area]) throw falha('credenciais_invalidas');
@@ -183,7 +183,7 @@ export function rotasAuth(r: Registrador): void {
     const [u] = await deps.db
       .select()
       .from(usuarios)
-      .where(and(eq(usuarios.email, corpo.email), isNull(usuarios.excluidoEm)))
+      .where(and(eq(usuarios.marca, 'fuse'), eq(usuarios.email, corpo.email), isNull(usuarios.excluidoEm)))
       .limit(1);
     if (u) {
       const token = gerarToken();

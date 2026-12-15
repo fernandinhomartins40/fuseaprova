@@ -31,6 +31,7 @@ import {
   formaPagamentoManualEnum,
   tipoCupomEnum,
   letraEnum,
+  marcaEnum,
   metodoPedidoEnum,
   origemQuestaoEnum,
   papelEnum,
@@ -309,9 +310,11 @@ export const usuarios = pgTable(
   {
     id: id(),
     nome: text('nome').notNull(),
-    email: text('email').notNull().unique(),
+    /** Plano da 2ª marca: o e-mail e o CPF são únicos por marca (a mesma pessoa pode ter as duas contas). */
+    marca: marcaEnum('marca').notNull().default('fuse'),
+    email: text('email').notNull(),
     /** Só dígitos. Nulo depois da exclusão de conta (anonimização). */
-    cpf: varchar('cpf', { length: 11 }).unique(),
+    cpf: varchar('cpf', { length: 11 }),
     celular: varchar('celular', { length: 11 }),
     senhaHash: text('senha_hash'),
     papel: papelEnum('papel').notNull().default('aluno'),
@@ -374,6 +377,8 @@ export const usuarios = pgTable(
     excluidoEm: ts('excluido_em'),
   },
   (t) => [
+    uniqueIndex('usuarios_marca_email_uq').on(t.marca, t.email),
+    uniqueIndex('usuarios_marca_cpf_uq').on(t.marca, t.cpf),
     index('usuarios_lembrete_idx')
       .on(t.lembreteHora)
       .where(sql`${t.notificacoes} = true`),
@@ -649,6 +654,22 @@ export const pedidos = pgTable(
 );
 
 /** extra D34: cada download de apostila, para o controle de compartilhamento. */
+/** Plano da 2ª marca: a marcação "acertei / errei" de cada questão da apostila online (a última resposta). */
+export const apostilaRespostas = pgTable(
+  'apostila_respostas',
+  {
+    usuarioId: uuid('usuario_id')
+      .notNull()
+      .references(() => usuarios.id, { onDelete: 'cascade' }),
+    questaoId: uuid('questao_id')
+      .notNull()
+      .references(() => questoes.id, { onDelete: 'cascade' }),
+    acertou: boolean('acertou').notNull(),
+    respondidaEm: ts('respondida_em').notNull().defaultNow(),
+  },
+  (t) => [primaryKey({ columns: [t.usuarioId, t.questaoId] })],
+);
+
 export const apostilasDownloads = pgTable(
   'apostilas_downloads',
   {

@@ -125,7 +125,7 @@ export function mapPagamento(
     // Pedido sem concurso (antigo): vale o acesso geral do aluno. D34: nas apostilas, o download
     // abre enquanto o pedido estiver pago (não há concurso a liberar).
     concursoLiberado:
-      p.produto === 'apostilas' ? p.status === 'pago' : p.concursoId ? extras.acessoConcurso === true : u.acesso,
+      p.produto !== 'concurso' ? p.status === 'pago' : p.concursoId ? extras.acessoConcurso === true : u.acesso,
     cupomCodigo: extras.cupomCodigo,
     valorOriginalCentavos: p.valorOriginalCentavos,
     descontoCentavos: p.valorOriginalCentavos !== null ? Math.max(0, p.valorOriginalCentavos - p.valorCentavos) : 0,
