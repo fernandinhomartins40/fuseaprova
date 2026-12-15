@@ -25,6 +25,8 @@ export interface Config {
   smtp: { host: string; porta: number; usuario: string; senha: string; remetente: string };
   /** D37: com a chave, o e-mail sai pela API do Velomail (o remetente é o SMTP_FROM). */
   velomail: { apiKey: string; url: string };
+  /** D68: site e remetente da segunda marca (APOSTILA_URL, APOSTILA_EMAIL_FROM, domínio verificado no Velomail). */
+  apostila: { url: string; remetente: string };
   /** D44: IA da ferramenta pública do edital (Fusai, formato OpenAI). Sem chave, a IA fica desligada. */
   fusai: { apiKey: string; baseUrl: string; modelo: string };
   /** D51: MCP do painel de campanhas (Fuse Agência), que lê os comentários do Instagram pela API da Meta. */
@@ -84,6 +86,10 @@ export function lerConfig(env: NodeJS.ProcessEnv = process.env): Config {
     velomail: {
       apiKey: env.VELOMAIL_API_KEY ?? '',
       url: env.VELOMAIL_URL ?? URL_VELOMAIL_PADRAO,
+    },
+    apostila: {
+      url: (env.APOSTILA_URL || 'https://apostilacerta.com').replace(/\/+$/, ''),
+      remetente: env.APOSTILA_EMAIL_FROM || 'Apostila Certa <nao-responda@apostilacerta.com>',
     },
     campanhas: {
       url: env.CAMPANHAS_MCP_URL ?? 'https://painel.fuseagencia.com.br/campanhas/mcp',

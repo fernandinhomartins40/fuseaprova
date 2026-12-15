@@ -25,7 +25,7 @@ function semMarcaFuse(): Plugin {
     name: 'apostila-sem-marca-fuse',
     apply: 'build',
     renderChunk(codigo) {
-      return { code: codigo.replace(/Fuse Aprova/g, 'Apostila Certa').replace(/@fuseaprova/g, '@apostilacerta'), map: null };
+      return { code: codigo.replace(/Fuse Aprova/g, 'Apostila Certa').replace(/fuseaprova/g, 'apostilacerta'), map: null };
     },
   };
 }
@@ -33,7 +33,7 @@ function semMarcaFuse(): Plugin {
 export default defineConfig(({ mode }) => {
   const mock = mode === 'mock';
   return {
-    resolve: { conditions: condicoesCliente },
+    resolve: { conditions: condicoesCliente, dedupe: ['react', 'react-dom'] },
     ssr: { resolve: { conditions: condicoesServidor, externalConditions: ['@fuse/source'] } },
     plugins: [react(), mock ? apiSimulada() : null, semMarcaFuse()],
     server: {

@@ -2,13 +2,21 @@
  * /apostila/* (plano da 2ª marca, M1): conta, Pix e conteúdo da apostila online. A sessão fica no
  * cookie `apostila_sessao`; a conta é da marca 'apostila' e não entra em nenhuma rota do Fuse Aprova.
  */
-import { and, eq, isNull, or } from 'drizzle-orm';
+import { createHash } from 'node:crypto';
+import { and, eq, gt, isNull, or } from 'drizzle-orm';
 import { schema } from '@fuse/db';
-import { MENSAGENS_CADASTRO, NOME_COOKIE_APOSTILA, type ApostilaSessaoResposta } from '@fuse/shared/api';
+import {
+  MENSAGEM_RECUPERAR,
+  MENSAGENS_CADASTRO,
+  NOME_COOKIE_APOSTILA,
+  VALIDADE_LINK_SENHA_MS,
+  type ApostilaSessaoResposta,
+} from '@fuse/shared/api';
 import type { Usuario } from '../contexto.js';
 import { limparCookieSessao } from '../http/cookies.js';
 import { ehViolacaoUnica, falha } from '../http/erros.js';
 import type { Registrador } from '../http/registrar.js';
+import { emailApostilaBoasVindas, emailApostilaRecuperacao } from '../integracoes/emailApostila.js';
 import { comprouApostilas, gerarPixApostilas, statusApostilas } from '../servicos/apostilas.js';
 import {
   apostilaMe,
@@ -18,12 +26,15 @@ import {
   responderApostila,
   trocarCargoApostila,
 } from '../servicos/apostilaOnline.js';
+import { anonimizarUsuario, exportarDadosUsuario } from '../servicos/lgpd.js';
 import { conferirSenha, gerarHashSenha } from '../servicos/senhas.js';
-import { encerrarSessao } from '../servicos/sessoes.js';
+import { encerrarSessao, encerrarSessoesDoUsuario, gerarToken } from '../servicos/sessoes.js';
 import { concursoAtivo } from '../servicos/usuario.js';
 import { iniciarSessao } from './auth.js';
 
-const { usuarios } = schema;
+const { usuarios, redefinicoesSenha } = schema;
+
+const hashToken = (t: string) => createHash('sha256').update(t).digest('hex');
 
 /** Os mesmos limites do login do Fuse Aprova (V-04), em baldes próprios. */
 const LIMITE_EMAIL_IP = { max: 10, janelaMs: 15 * 60_000 };
@@ -70,6 +81,7 @@ export function rotasApostilaOnline(r: Registrador): void {
       throw e;
     }
     await iniciarSessao(deps, req, reply, novo.id, agora, { evento: 'cadastro', cookie: NOME_COOKIE_APOSTILA });
+    deps.enviarEmail(emailApostilaBoasVindas(deps.config, novo));
     reply.status(201);
     return sessaoResposta(db, novo);
   });
@@ -89,6 +101,80 @@ export function rotasApostilaOnline(r: Registrador): void {
     if (u.bloqueadoEm) throw falha('conta_bloqueada');
     await iniciarSessao(deps, req, reply, u.id, agora, { cookie: NOME_COOKIE_APOSTILA });
     return sessaoResposta(deps.db, u);
+  });
+
+  /** Como no Fuse Aprova (PRD 5.5): resposta sempre igual, link de 1 hora, só para conta de aluno da apostila. */
+  r.rota('apostilaRecuperar', async (ctx) => {
+    const { corpo, deps, agora } = ctx;
+    await ctx.limitar(`recuperar-apostila:email:${corpo.email}`, 3, 60 * 60_000);
+    const [u] = await deps.db
+      .select()
+      .from(usuarios)
+      .where(and(eq(usuarios.marca, 'apostila'), eq(usuarios.email, corpo.email), isNull(usuarios.excluidoEm)))
+      .limit(1);
+    if (u && u.papel === 'aluno' && !u.bloqueadoEm) {
+      const token = gerarToken();
+      await deps.db.insert(redefinicoesSenha).values({
+        usuarioId: u.id,
+        tokenHash: hashToken(token),
+        expiraEm: new Date(agora.getTime() + VALIDADE_LINK_SENHA_MS),
+        criadoEm: agora,
+      });
+      deps.enviarEmail(emailApostilaRecuperacao(deps.config, { nome: u.nome, email: u.email, token }));
+    }
+    return { ok: true as const, mensagem: MENSAGEM_RECUPERAR };
+  });
+
+  r.rota('apostilaRedefinir', async ({ corpo, deps, req, reply, agora }) => {
+    const u = await deps.db.transaction(async (tx) => {
+      const [red] = await tx
+        .select()
+        .from(redefinicoesSenha)
+        .where(and(eq(redefinicoesSenha.tokenHash, hashToken(corpo.token)), isNull(redefinicoesSenha.usadoEm), gt(redefinicoesSenha.expiraEm, agora)))
+        .for('update');
+      if (!red) throw falha('token_invalido');
+      // Só aluno da apostila: o convite do painel (mesma tabela) não vira senha por aqui.
+      const [conta] = (await tx
+        .update(usuarios)
+        .set({ senhaHash: await gerarHashSenha(corpo.senha) })
+        .where(
+          and(
+            eq(usuarios.id, red.usuarioId),
+            eq(usuarios.marca, 'apostila'),
+            eq(usuarios.papel, 'aluno'),
+            isNull(usuarios.excluidoEm),
+            isNull(usuarios.bloqueadoEm),
+          ),
+        )
+        .returning()) as [Usuario | undefined];
+      if (!conta) throw falha('token_invalido');
+      await tx.update(redefinicoesSenha).set({ usadoEm: agora }).where(eq(redefinicoesSenha.usuarioId, conta.id));
+      await encerrarSessoesDoUsuario(tx, conta.id);
+      return conta;
+    });
+    await iniciarSessao(deps, req, reply, u.id, agora, { evento: 'redefinicao', cookie: NOME_COOKIE_APOSTILA });
+    return sessaoResposta(deps.db, u);
+  });
+
+  r.rota('apostilaSenha', async ({ usuario, corpo, deps }) => {
+    if (!(await conferirSenha(usuario.senhaHash, corpo.senhaAtual))) {
+      throw falha('validacao', 'A senha atual não confere.', { senhaAtual: 'A senha atual não confere.' });
+    }
+    await deps.db.update(usuarios).set({ senhaHash: await gerarHashSenha(corpo.novaSenha) }).where(eq(usuarios.id, usuario.id));
+    await encerrarSessoesDoUsuario(deps.db, usuario.id, usuario.sessaoId);
+    return { ok: true as const };
+  });
+
+  r.rota('apostilaExportar', async ({ usuario, deps, agora }) => semMarcaFuse(await exportarDadosUsuario(deps.db, usuario, agora)));
+
+  r.rota('apostilaExcluir', async ({ usuario, corpo, deps, reply, agora }) => {
+    if (!(await conferirSenha(usuario.senhaHash, corpo.senha))) {
+      throw falha('validacao', 'A senha não confere.', { senha: 'A senha não confere.' });
+    }
+    // LGPD: anonimiza o perfil e mantém os pedidos (obrigação fiscal), como no Fuse Aprova.
+    await deps.db.transaction((tx) => anonimizarUsuario(tx, deps.config.segredoSessao, usuario.id, agora));
+    limparCookieSessao(reply, deps.config, NOME_COOKIE_APOSTILA);
+    return { ok: true as const };
   });
 
   r.rota('apostilaSair', async ({ usuario, deps, reply }) => {

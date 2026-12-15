@@ -19,6 +19,8 @@ export interface MensagemVelomail {
   assunto: string;
   html: string;
   texto: string;
+  /** Sobrepõe o remetente padrão nesta mensagem. */
+  remetente?: string;
 }
 
 /**
@@ -47,9 +49,9 @@ export function separarRemetente(remetente: string): { email: string; nome: stri
 export function criarEnviadorVelomail(c: ConfigVelomail): { enviar(m: MensagemVelomail): Promise<string | null> } {
   const url = `${(c.url || URL_VELOMAIL_PADRAO).replace(/\/+$/, '')}/emails/send`;
   const f = c.fetch ?? fetch;
-  const de = separarRemetente(c.remetente);
   return {
     async enviar(m) {
+      const de = separarRemetente(m.remetente ?? c.remetente);
       let r: Response;
       try {
         r = await f(url, {

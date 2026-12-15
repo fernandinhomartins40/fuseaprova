@@ -31,6 +31,14 @@ describe('envio pelo Velomail (D37)', () => {
     expect(separarRemetente(' n@f.br ')).toEqual({ email: 'n@f.br', nome: null });
   });
 
+  it('a mensagem pode trocar o remetente (segunda marca)', async () => {
+    const f = vi.fn(async () => resposta(201, {}));
+    const v = criarEnviadorVelomail({ apiKey: 're_x', remetente: 'Fuse <n@f.br>', fetch: f });
+    await v.enviar({ ...msg, remetente: 'Apostila Certa <n@a.com>' });
+    const corpo = JSON.parse((f.mock.calls[0] as unknown as [string, RequestInit])[1].body as string);
+    expect(corpo).toMatchObject({ from: 'n@a.com', from_name: 'Apostila Certa' });
+  });
+
   it('sem id na resposta devolve null', async () => {
     const v = criarEnviadorVelomail({ apiKey: 're_x', remetente: 'n@f.br', fetch: async () => resposta(200, {}) });
     expect(await v.enviar(msg)).toBeNull();

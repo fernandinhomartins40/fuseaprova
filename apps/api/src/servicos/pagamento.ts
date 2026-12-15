@@ -18,6 +18,7 @@ import {
 import type { Deps, Usuario } from '../contexto.js';
 import { ErroHttp, falha } from '../http/erros.js';
 import { emailApostilasLiberadas, emailBoasVindas, emailReembolso } from '../integracoes/email.js';
+import { emailApostilaLiberada, emailApostilaReembolso } from '../integracoes/emailApostila.js';
 import { lerDataAsaas, removerCobrancaAsaas } from '../integracoes/asaas.js';
 import { concursoAbertoPorId, liberarConcurso, precoDoConcurso, revogarConcurso } from './concursos.js';
 import { cupomValido, descricaoCupom, garantirReservaCupom, precoComCupom, type FormaCupom } from './precos.js';
@@ -426,8 +427,18 @@ export function idRecibo(p: Pick<Pedido, 'id' | 'asaasPaymentId' | 'metodo'>): s
 
 /** E-mail de confirmação com o recibo (boas-vindas). Usado no webhook, no manual e no reenvio. */
 export function enviarEmailConfirmacao(deps: Deps, pedido: Pedido, usuario: Usuario): void {
-  // shortcut: a apostila online (2ª marca) fica sem e-mail até a marca nova ter nome e layout (M3).
-  if (pedido.produto === 'apostila_online') return;
+  if (pedido.produto === 'apostila_online') {
+    deps.enviarEmail(
+      emailApostilaLiberada(deps.config, {
+        nome: usuario.nome,
+        email: usuario.email,
+        valorCentavos: pedido.valorCentavos,
+        pagoEm: pedido.pagoEm ?? pedido.criadoEm,
+        cobrancaId: idRecibo(pedido),
+      }),
+    );
+    return;
+  }
   if (pedido.produto === 'apostilas') {
     deps.enviarEmail(
       emailApostilasLiberadas({
@@ -577,14 +588,25 @@ export async function estornarPagamento(deps: Deps, paymentId: string, agora: Da
     return { pedido: p, usuario: await usuarioDe(tx, p.usuarioId) };
   });
   if (!resultado) return false;
-  if (!resultado.usuario.excluidoEm && resultado.pedido.produto !== 'apostila_online') {
+  const { pedido: pe, usuario: us } = resultado;
+  if (us.excluidoEm) return true;
+  if (pe.produto === 'apostila_online') {
+    deps.enviarEmail(
+      emailApostilaReembolso(deps.config, {
+        nome: us.nome,
+        email: us.email,
+        valorCentavos: pe.valorCentavos,
+        cobrancaId: paymentId,
+      }),
+    );
+  } else {
     deps.enviarEmail(
       emailReembolso({
-        nome: resultado.usuario.nome,
-        email: resultado.usuario.email,
-        valorCentavos: resultado.pedido.valorCentavos,
+        nome: us.nome,
+        email: us.email,
+        valorCentavos: pe.valorCentavos,
         cobrancaId: paymentId,
-        produto: resultado.pedido.produto,
+        produto: pe.produto,
         appUrl: deps.config.appUrl,
       }),
     );

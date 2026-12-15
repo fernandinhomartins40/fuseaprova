@@ -18,7 +18,8 @@ import { aoRedirecionar, chamar } from '../api/cliente';
 import { MARCA } from '../marca/marca';
 import { useMe } from './sessao';
 import { Inicio } from '../telas/Inicio';
-import { Cadastro, Entrar } from '../telas/Acesso';
+import { Cadastro, Entrar, Recuperar, Redefinir } from '../telas/Acesso';
+import { Conta } from '../telas/Conta';
 import { Pagamento } from '../telas/Pagamento';
 import { Materias } from '../telas/Materias';
 import { Materia } from '../telas/Materia';
@@ -59,6 +60,7 @@ function Cabecalho() {
         {me.data ? (
           <>
             <NavLink to="/materias">Matérias</NavLink>
+            <NavLink to="/conta">Minha conta</NavLink>
             <button type="button" className="link" onClick={() => sair.mutate()}>
               Sair
             </button>
@@ -96,6 +98,9 @@ export function Rotas() {
           <Route path="/" element={<Inicio />} />
           <Route path="/cadastro" element={<Cadastro />} />
           <Route path="/entrar" element={<Entrar />} />
+          <Route path="/recuperar" element={<Recuperar />} />
+          <Route path="/redefinir/:token" element={<Redefinir />} />
+          <Route path="/conta" element={<Conta />} />
           <Route path="/pagamento" element={<Pagamento />} />
           <Route path="/materias" element={<Materias />} />
           <Route path="/materias/:id" element={<Materia />} />

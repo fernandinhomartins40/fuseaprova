@@ -101,3 +101,17 @@ describe('painel da Apostila Certa', () => {
     expect(screen.getByText(/7 de 10/)).toBeInTheDocument();
   });
 });
+
+describe('senha no convite e no login', () => {
+  it('o convite mostra a senha e confere a confirmação antes de enviar', async () => {
+    montar('/convite/token-qualquer', { logado: false });
+    const senha = await screen.findByLabelText('Senha (mínimo de 8 caracteres)');
+    await userEvent.type(senha, 'senha-forte-1');
+    expect(senha).toHaveAttribute('type', 'password');
+    await userEvent.click(screen.getAllByRole('button', { name: 'Mostrar senha' })[0]!);
+    expect(senha).toHaveAttribute('type', 'text');
+    await userEvent.type(screen.getByLabelText('Confirmar senha'), 'outra-coisa-2');
+    await userEvent.click(screen.getByRole('button', { name: 'Criar conta' }));
+    expect(await screen.findByText('As senhas não coincidem.')).toBeInTheDocument();
+  });
+});

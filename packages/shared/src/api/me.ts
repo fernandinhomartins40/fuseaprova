@@ -149,6 +149,8 @@ export const ExportarResposta = z.object({
   /** D49: redações do preparatório, com a correção. */
   redacoes: z.array(z.record(z.unknown())).default([]),
   aulasRedacao: z.array(z.record(z.unknown())).default([]),
+  /** D68: respostas da apostila online (segunda marca). */
+  respostasApostila: z.array(z.record(z.unknown())).default([]),
 });
 export type ExportarResposta = z.infer<typeof ExportarResposta>;
 

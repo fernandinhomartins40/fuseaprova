@@ -219,7 +219,7 @@ export function rotasAuth(r: Registrador): void {
       const [u] = await tx
         .update(usuarios)
         .set({ senhaHash: await gerarHashSenha(corpo.senha) })
-        .where(and(eq(usuarios.id, red.usuarioId), isNull(usuarios.excluidoEm), isNull(usuarios.bloqueadoEm)))
+        .where(and(eq(usuarios.id, red.usuarioId), eq(usuarios.marca, 'fuse'), isNull(usuarios.excluidoEm), isNull(usuarios.bloqueadoEm)))
         .returning();
       if (!u) throw falha('token_invalido');
       await tx.update(redefinicoesSenha).set({ usadoEm: agora }).where(eq(redefinicoesSenha.usuarioId, u.id));

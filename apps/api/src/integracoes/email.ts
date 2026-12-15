@@ -15,6 +15,8 @@ export interface MensagemEmail {
   assunto: string;
   html: string;
   texto: string;
+  /** Outro remetente ("Nome <e@dominio>"), p. ex. a segunda marca; padrão SMTP_FROM. */
+  remetente?: string;
 }
 
 export interface Mailer {
@@ -50,7 +52,7 @@ export function criarMailerSmtp(smtp: Config['smtp']): Mailer {
   return {
     async enviar(m) {
       await transporte.sendMail({
-        from: smtp.remetente,
+        from: m.remetente ?? smtp.remetente,
         to: m.para,
         subject: m.assunto,
         html: m.html,

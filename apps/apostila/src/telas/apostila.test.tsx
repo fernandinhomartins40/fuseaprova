@@ -124,6 +124,66 @@ describe('matéria do aluno: ensina e pergunta', () => {
   });
 });
 
+describe('senha e conta', () => {
+  it('cadastro: mostra a senha, mede a força e confere a confirmação', async () => {
+    montar('/cadastro');
+    const senha = await screen.findByLabelText('Senha');
+    expect(senha).toHaveAttribute('type', 'password');
+    await userEvent.type(senha, 'abc');
+    expect(screen.getByText(/Força da senha: Muito fraca/)).toBeInTheDocument();
+    await userEvent.click(screen.getAllByRole('button', { name: 'Mostrar senha' })[0]!);
+    expect(senha).toHaveAttribute('type', 'text');
+    const confirma = screen.getByLabelText('Confirmar senha');
+    await userEvent.type(confirma, 'abx');
+    expect(screen.getByText('As senhas ainda não coincidem.')).toBeInTheDocument();
+    await userEvent.clear(confirma);
+    await userEvent.type(confirma, 'abc');
+    expect(screen.getByText(/As senhas coincidem/)).toBeInTheDocument();
+  });
+
+  it('cadastro: CPF e celular ganham máscara; confirmação errada não envia', async () => {
+    montar('/cadastro');
+    const cpf = await screen.findByLabelText('CPF');
+    await userEvent.type(cpf, '12345678909');
+    expect(cpf).toHaveValue('123.456.789-09');
+    await userEvent.type(screen.getByLabelText('Celular com DDD'), '42998765432');
+    expect(screen.getByLabelText('Celular com DDD')).toHaveValue('(42) 99876-5432');
+    await userEvent.type(screen.getByLabelText('Senha'), 'senha-forte-123');
+    await userEvent.click(screen.getByRole('button', { name: 'Criar conta' }));
+    expect(await screen.findByText('Repita a senha para confirmar.')).toBeInTheDocument();
+  });
+
+  it('esqueci a senha: o link leva ao pedido e a resposta não diz se o e-mail existe', async () => {
+    montar('/entrar');
+    await userEvent.click(await screen.findByRole('link', { name: 'Esqueci minha senha' }));
+    await userEvent.type(await screen.findByLabelText('E-mail'), 'aluno@exemplo.com.br');
+    await userEvent.click(screen.getByRole('button', { name: 'Enviar o link' }));
+    expect(await screen.findByText(/Se o e-mail estiver cadastrado/)).toBeInTheDocument();
+  });
+
+  it('o link do e-mail cria a senha nova e entra', async () => {
+    montar('/redefinir/token-de-teste-com-mais-de-20-caracteres');
+    await userEvent.type(await screen.findByLabelText('Nova senha'), 'nova-senha-456');
+    await userEvent.type(screen.getByLabelText('Confirmar senha'), 'nova-senha-456');
+    await userEvent.click(screen.getByRole('button', { name: 'Salvar e entrar' }));
+    expect(await screen.findByRole('heading', { name: 'Pagamento por Pix' })).toBeInTheDocument();
+  });
+
+  it('minha conta: troca a senha e confere a atual', async () => {
+    entrar();
+    montar('/conta');
+    await userEvent.type(await screen.findByLabelText('Senha atual'), 'errada-123');
+    await userEvent.type(screen.getByLabelText('Nova senha'), 'nova-senha-456');
+    await userEvent.type(screen.getByLabelText('Confirmar senha'), 'nova-senha-456');
+    await userEvent.click(screen.getByRole('button', { name: 'Salvar a nova senha' }));
+    expect(await screen.findByText('A senha atual não confere.')).toBeInTheDocument();
+    await userEvent.clear(screen.getByLabelText('Senha atual'));
+    await userEvent.type(screen.getByLabelText('Senha atual'), 'senha-atual-1');
+    await userEvent.click(screen.getByRole('button', { name: 'Salvar a nova senha' }));
+    expect(await screen.findByText(/Senha trocada/)).toBeInTheDocument();
+  });
+});
+
 describe('acessibilidade (axe)', () => {
   const rodar = async (rota: string, espera: RegExp | string, level?: number) => {
     const { container } = montar(rota);
@@ -135,6 +195,12 @@ describe('acessibilidade (axe)', () => {
   it('início', () => rodar('/', /Estude só o que cai/));
   it('cadastro', () => rodar('/cadastro', 'Criar conta'));
   it('entrar', () => rodar('/entrar', 'Entrar'));
+  it('esqueci a senha', () => rodar('/recuperar', 'Esqueci minha senha'));
+  it('nova senha', () => rodar('/redefinir/token-de-teste-com-mais-de-20-caracteres', 'Criar uma nova senha'));
+  it('minha conta', () => {
+    entrar();
+    return rodar('/conta', 'Minha conta');
+  });
   it('matérias e lição', async () => {
     entrar();
     pagar();

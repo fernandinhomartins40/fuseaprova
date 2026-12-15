@@ -4,7 +4,7 @@ import { condicoesCliente } from '../../vitest.shared';
 
 export default defineConfig({
   plugins: [react()],
-  resolve: { conditions: condicoesCliente },
+  resolve: { conditions: condicoesCliente, dedupe: ['react', 'react-dom'] },
   test: {
     environment: 'jsdom',
     include: ['src/**/*.test.{ts,tsx}'],

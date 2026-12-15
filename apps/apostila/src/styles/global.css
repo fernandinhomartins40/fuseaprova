@@ -1154,3 +1154,102 @@ progress::-moz-progress-bar {
     font: 16px sans-serif;
   }
 }
+
+/* Campos de senha e conta (padrão do app principal) */
+.caixa-campo {
+  position: relative;
+}
+.caixa-campo.com-olho input {
+  padding-right: 3.25rem;
+}
+.olho {
+  position: absolute;
+  top: 50%;
+  right: 0.25rem;
+  transform: translateY(-50%);
+  width: 2.75rem;
+  height: 2.75rem;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 0.5rem;
+  background: transparent;
+  color: var(--suave);
+  cursor: pointer;
+}
+.olho:hover,
+.olho[aria-pressed='true'] {
+  color: var(--primaria);
+}
+input.campo-ok {
+  border-color: var(--acerto);
+}
+.feedback-ok {
+  color: var(--acerto);
+  font-weight: 700;
+  margin: 0;
+}
+.forca {
+  margin: -0.5rem 0 1rem;
+}
+.forca-barra {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.25rem;
+  margin-bottom: 0.35rem;
+}
+.forca-barra span {
+  height: 0.4rem;
+  border-radius: 1rem;
+  background: var(--borda);
+}
+.forca.nivel-0 .cheio,
+.forca.nivel-1 .cheio {
+  background: var(--erro);
+}
+.forca.nivel-2 .cheio {
+  background: var(--amarelo-escuro);
+}
+.forca.nivel-3 .cheio {
+  background: var(--azul-escuro);
+}
+.forca.nivel-4 .cheio {
+  background: var(--acerto);
+}
+.forca-texto {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--suave);
+}
+.link-esqueci {
+  margin: -0.5rem 0 1rem;
+  text-align: right;
+}
+.aviso-conta,
+.aviso-ok {
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  background: var(--destaque-suave);
+  border-left: 4px solid var(--destaque);
+}
+.aviso-ok {
+  background: var(--azul-suave);
+  border-left-color: var(--azul-claro);
+}
+.aviso-conta p,
+.aviso-ok p {
+  margin: 0.25rem 0;
+}
+.pilha {
+  display: grid;
+  gap: 1.25rem;
+}
+.painel.perigo {
+  border-color: var(--erro-fundo);
+}
+.botao.perigo {
+  background: var(--erro);
+  color: #fff;
+  border-bottom-color: var(--erro-escuro);
+}

@@ -23,21 +23,37 @@ function Campo(p: {
   erro?: string | undefined;
   auto?: string;
   modo?: 'numeric' | undefined;
+  /** Senha com botão de mostrar/ocultar. */
+  senha?: boolean;
 }) {
+  const [visivel, setVisivel] = useState(false);
   return (
     <div className="campo">
       <label htmlFor={p.id}>{p.rotulo}</label>
-      <input
-        id={p.id}
-        name={p.id}
-        type={p.tipo ?? 'text'}
-        autoComplete={p.auto}
-        inputMode={p.modo}
-        aria-invalid={p.erro ? true : undefined}
-        aria-describedby={p.erro ? `${p.id}-erro` : undefined}
-      />
+      <div className="caixa-campo">
+        <input
+          id={p.id}
+          name={p.id}
+          type={p.senha ? (visivel ? 'text' : 'password') : (p.tipo ?? 'text')}
+          autoComplete={p.auto}
+          inputMode={p.modo}
+          aria-invalid={p.erro ? true : undefined}
+          aria-describedby={p.erro ? `${p.id}-erro` : undefined}
+        />
+        {p.senha && (
+          <button
+            type="button"
+            className="olho"
+            onClick={() => setVisivel((v) => !v)}
+            aria-label={visivel ? 'Ocultar senha' : 'Mostrar senha'}
+            aria-pressed={visivel}
+          >
+            {visivel ? 'Ocultar' : 'Mostrar'}
+          </button>
+        )}
+      </div>
       {p.erro && (
-        <p id={`${p.id}-erro`} className="erro">
+        <p id={`${p.id}-erro`} className="erro" role="alert">
           {p.erro}
         </p>
       )}
@@ -75,7 +91,7 @@ export function Entrar() {
         <Campo
           id="senha"
           rotulo="Senha"
-          tipo="password"
+          senha
           auto="current-password"
           erro={campos(m.error).senha}
         />
@@ -94,6 +110,7 @@ export function Entrar() {
 
 export function Convite() {
   const { token = '' } = useParams();
+  const [erroConfirma, setErroConfirma] = useState<string>();
   const m = useMutation({
     mutationFn: (v: Record<string, string>) =>
       api('apostilaPainelConvite', {
@@ -116,16 +133,29 @@ export function Convite() {
   return (
     <CaixaAcesso titulo="Criar a sua conta do painel">
       <p className="nota">Este link vale uma vez só. Use um e-mail seu e uma senha forte.</p>
-      <form noValidate onSubmit={(e) => m.mutate(ler(e))}>
+      <form
+        noValidate
+        onSubmit={(e) => {
+          const v = ler(e);
+          const erro = !v.confirma
+            ? 'Repita a senha para confirmar.'
+            : v.confirma !== v.senha
+              ? 'As senhas não coincidem.'
+              : undefined;
+          setErroConfirma(erro);
+          if (!erro) m.mutate(v);
+        }}
+      >
         <Campo id="nome" rotulo="Nome completo" auto="name" erro={c.nome} />
         <Campo id="email" rotulo="E-mail" tipo="email" auto="username" erro={c.email} />
         <Campo
           id="senha"
           rotulo="Senha (mínimo de 8 caracteres)"
-          tipo="password"
+          senha
           auto="new-password"
           erro={c.senha}
         />
+        <Campo id="confirma" rotulo="Confirmar senha" senha auto="new-password" erro={erroConfirma} />
         {m.isError && (
           <p className="erro" role="alert">
             {mensagemDeErro(m.error)}

@@ -136,6 +136,19 @@ export function simular(metodo: string, caminhoCompleto: string, corpo: unknown)
       comprado: estado.comprado,
     });
   }
+  if (k === 'POST /apostila/auth/recuperar') {
+    return ok('apostilaRecuperar', {
+      ok: true,
+      mensagem: 'Se o e-mail estiver cadastrado, você vai receber um link para criar uma nova senha.',
+    });
+  }
+  if (k === 'POST /apostila/auth/redefinir') {
+    estado.logado = true;
+    return ok('apostilaRedefinir', {
+      usuario: { id: id(99), nome: 'Aluno Teste', email: 'aluno@exemplo.com.br' },
+      comprado: estado.comprado,
+    });
+  }
   if (k === 'POST /apostila/auth/sair') {
     estado.logado = false;
     return ok('apostilaSair', { ok: true });
@@ -144,6 +157,15 @@ export function simular(metodo: string, caminhoCompleto: string, corpo: unknown)
   const bloqueio = login();
   if (bloqueio) return bloqueio;
   if (k === 'GET /apostila/me') return ok('apostilaMe', me());
+  if (k === 'POST /apostila/me/senha') {
+    if ((corpo as { senhaAtual: string }).senhaAtual !== 'senha-atual-1')
+      return { status: 400, corpo: { erro: 'A senha atual não confere.', codigo: 'validacao', campos: { senhaAtual: 'A senha atual não confere.' } } };
+    return ok('apostilaSenha', { ok: true });
+  }
+  if (k === 'DELETE /apostila/me') {
+    estado.logado = false;
+    return ok('apostilaExcluir', { ok: true });
+  }
   if (k === 'PATCH /apostila/me') {
     estado.cargo = CARGOS.find((c) => c.id === (corpo as { cargoId: string }).cargoId) ?? null;
     return ok('apostilaMeAtualizar', me());

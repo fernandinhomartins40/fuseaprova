@@ -232,3 +232,86 @@ describe('apostila online: uma marca não entra na outra', () => {
     expect((await t.chamar('meObter', { cookie: f.cookie })).statusCode).toBe(200);
   });
 });
+
+describe('apostila online: conta, senha e e-mails da marca', () => {
+  const daMarca = (m: { remetente?: string; html: string; texto: string; assunto: string }) => {
+    expect(m.remetente).toMatch(/Apostila Certa/);
+    expect(`${m.html}${m.texto}${m.assunto}`).not.toMatch(/fuse ?aprova|fuseaprova/i);
+  };
+
+  it('cadastro e pagamento mandam e-mails da Apostila Certa, sem o nome do Fuse', async () => {
+    const a = await cadastrarApostila();
+    await t.app.deps.aguardarTarefas();
+    const boasVindas = t.mailer.enviados.at(-1)!;
+    expect(boasVindas.para).toBe(a.email);
+    daMarca(boasVindas);
+    const p = await comprar(a.cookie);
+    const liberada = t.mailer.enviados.at(-1)!;
+    expect(liberada.assunto).toMatch(/liberada/);
+    expect(liberada.html).toContain('apostilacerta.com/email/logo.png');
+    daMarca(liberada);
+    expect((await t.webhook('PAYMENT_REFUNDED', p.asaasPaymentId!)).statusCode).toBe(200);
+    await t.app.deps.aguardarTarefas();
+    const reembolso = t.mailer.enviados.at(-1)!;
+    expect(reembolso.assunto).toMatch(/reembolso/i);
+    daMarca(reembolso);
+  });
+
+  it('recuperar: mesma resposta sempre; o link redefine, encerra as sessões e entra', async () => {
+    const a = await cadastrarApostila();
+    await t.app.deps.aguardarTarefas();
+    const antes = t.mailer.enviados.length;
+    const inexistente = await t.chamar('apostilaRecuperar', { corpo: { email: `ninguem.${Date.now()}@teste.com` } });
+    const r = await t.chamar('apostilaRecuperar', { corpo: { email: a.email } });
+    expect(r.statusCode).toBe(200);
+    expect(inexistente.json()).toEqual(r.json());
+    await t.app.deps.aguardarTarefas();
+    expect(t.mailer.enviados.length).toBe(antes + 1);
+    const email = t.mailer.enviados.at(-1)!;
+    daMarca(email);
+    const token = /\/redefinir\/([\w-]+)/.exec(email.texto)![1]!;
+    // O token da apostila não serve na redefinição do Fuse Aprova.
+    expect((await t.chamar('authRedefinir', { corpo: { token, senha: 'outra-senha-456' } })).statusCode).toBe(400);
+    const red = await t.chamar('apostilaRedefinir', { corpo: { token, senha: 'outra-senha-456' } });
+    expect(red.statusCode, red.body).toBe(200);
+    expect(cookieApostila(red)).toBeDefined();
+    expect((await t.chamar('apostilaMe', { cookie: a.cookie })).statusCode).toBe(401);
+    expect((await t.chamar('apostilaRedefinir', { corpo: { token, senha: 'mais-uma-789' } })).statusCode).toBe(400);
+    expect((await t.chamar('apostilaLogin', { corpo: { email: a.email, senha: 'outra-senha-456' } })).statusCode).toBe(200);
+  });
+
+  it('a conta do Fuse Aprova não recebe link pela apostila', async () => {
+    const f = await t.alunoPago();
+    const u = await usuario(t, f.id);
+    await t.app.deps.aguardarTarefas();
+    const antes = t.mailer.enviados.length;
+    expect((await t.chamar('apostilaRecuperar', { corpo: { email: u.email } })).statusCode).toBe(200);
+    await t.app.deps.aguardarTarefas();
+    expect(t.mailer.enviados.length).toBe(antes);
+  });
+
+  it('trocar senha confere a atual e derruba as outras sessões', async () => {
+    const a = await cadastrarApostila();
+    const outra = cookieApostila(await t.chamar('apostilaLogin', { corpo: { email: a.email, senha: a.senha } }))!;
+    const errada = await t.chamar('apostilaSenha', { cookie: a.cookie, corpo: { senhaAtual: 'nao-e-essa-1', novaSenha: 'nova-senha-321' } });
+    expect(errada.statusCode).toBe(400);
+    const ok = await t.chamar('apostilaSenha', { cookie: a.cookie, corpo: { senhaAtual: a.senha, novaSenha: 'nova-senha-321' } });
+    expect(ok.statusCode, ok.body).toBe(200);
+    expect((await t.chamar('apostilaMe', { cookie: a.cookie })).statusCode).toBe(200);
+    expect((await t.chamar('apostilaMe', { cookie: outra })).statusCode).toBe(401);
+  });
+
+  it('LGPD: exporta os dados e exclui a conta com a senha', async () => {
+    const a = await cadastrarApostila();
+    const ex = await t.chamar('apostilaExportar', { cookie: a.cookie });
+    expect(ex.statusCode).toBe(200);
+    expect(ex.json().perfil.email).toBe(a.email);
+    expect(ex.json().perfil.senhaHash).toBeUndefined();
+    expect(Array.isArray(ex.json().respostasApostila)).toBe(true);
+    expect((await t.chamar('apostilaExcluir', { cookie: a.cookie, corpo: { senha: 'errada-000', confirmacao: 'EXCLUIR' } })).statusCode).toBe(400);
+    const del = await t.chamar('apostilaExcluir', { cookie: a.cookie, corpo: { senha: a.senha, confirmacao: 'EXCLUIR' } });
+    expect(del.statusCode, del.body).toBe(200);
+    expect((await t.chamar('apostilaMe', { cookie: a.cookie })).statusCode).toBe(401);
+    expect((await t.chamar('apostilaLogin', { corpo: { email: a.email, senha: a.senha } })).statusCode).toBe(401);
+  });
+});
