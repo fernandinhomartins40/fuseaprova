@@ -59,7 +59,7 @@ interface EstatisticaTema {
 }
 
 /** Domínio (últimas 30 tentativas) e a última resposta de cada assunto respondido. */
-async function estatisticasPorTema(db: Db, usuarioId: string): Promise<Map<string, EstatisticaTema>> {
+export async function estatisticasPorTema(db: Db, usuarioId: string): Promise<Map<string, EstatisticaTema>> {
   const linhas = await consultar<{ assunto_id: string; acertou: boolean; respondida_em: string | Date }>(
     db,
     sql`select assunto_id, acertou, respondida_em from (

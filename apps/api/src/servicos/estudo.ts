@@ -51,6 +51,7 @@ import {
   verificarConquistas,
 } from './progresso.js';
 import { focoNaArea, questaoDoFoco, revisaoNoFoco, type Foco } from './foco.js';
+import { marcarBloco } from './intensivo.js';
 import { carregarQuestoes, cifrarCorrecao, emOrdem, questaoVisivel } from './questoes.js';
 import { calcularTrilha, tituloDaLicao, type Licao, type Secao, type Unidade } from './trilha.js';
 import { questoesDaAmostra, salvarVidas, vidasAtuais } from './usuario.js';
@@ -562,15 +563,16 @@ export async function finalizarSessao(
   const feitas = await tentativasDaSessao(tx, s.id);
   const acertos = feitas.filter((t) => t.acertou).length;
   const total = feitas.length;
-  const tipo = s.tipo as 'licao' | 'desafio' | 'revisao' | 'reforco';
-  const resumo = xpDaSessao(tipo, acertos, total);
+  const tipo = s.tipo as 'licao' | 'desafio' | 'revisao' | 'reforco' | 'intensivo';
+  // Intensivão: as regras do reforço (XP só por acerto, sem gemas e sem mexer na trilha).
+  const resumo = xpDaSessao(tipo === 'intensivo' ? 'reforco' : tipo, acertos, total);
   const bonus = resumo.itens.filter((i) => i.tipo !== 'acerto');
   await creditarXp(tx, u, bonus, agora, { sessaoEstudoId: s.id });
   let gemasGanhas = 0;
   let coroa = false;
   let tituloLicao: string | null = null;
-  // Revisão e reforço (D29) não dão gemas nem mexem no progresso da trilha.
-  if (tipo !== 'revisao' && tipo !== 'reforco') {
+  // Revisão, reforço (D29) e intensivo não dão gemas nem mexem no progresso da trilha.
+  if (tipo !== 'revisao' && tipo !== 'reforco' && tipo !== 'intensivo') {
     gemasGanhas += GEMAS.CONCLUIR_LICAO;
     if (s.licaoId) {
       const precisao = precisaoPercentual(acertos, total);
@@ -613,6 +615,7 @@ export async function finalizarSessao(
     .update(sessoesEstudo)
     .set({ concluidaEm: agora, acertos, total, xpGanho: resumo.total })
     .where(eq(sessoesEstudo.id, s.id));
+  await marcarBloco(tx, u, s, agora);
   const contouOfensiva = await registrarOfensivaSeContou(tx, u, opcoes.diaOfensiva ?? diaSP(agora));
   gemasGanhas += contouOfensiva.gemasGanhas;
   const conquistasNovas = await verificarConquistas(tx, u, agora);

@@ -213,7 +213,7 @@ export async function atividadeDoDia(tx: Db, usuarioId: string, dia: Dia): Promi
     .where(
       and(
         eq(tentativas.usuarioId, usuarioId),
-        inArray(sessoesEstudo.tipo, ['revisao', 'reforco']),
+        inArray(sessoesEstudo.tipo, ['revisao', 'reforco', 'intensivo']),
         gte(tentativas.respondidaEm, ini),
         lt(tentativas.respondidaEm, fim),
       ),
@@ -304,7 +304,7 @@ export async function semanaDaOfensiva(tx: Db, usuarioId: string, agora: Date) {
       .where(
         and(
           eq(tentativas.usuarioId, usuarioId),
-          inArray(sessoesEstudo.tipo, ['revisao', 'reforco']),
+          inArray(sessoesEstudo.tipo, ['revisao', 'reforco', 'intensivo']),
           gte(tentativas.respondidaEm, ini),
           lt(tentativas.respondidaEm, fim),
         ),

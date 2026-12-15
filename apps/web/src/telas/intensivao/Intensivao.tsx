@@ -90,7 +90,9 @@ export default function Intensivao() {
 function Plano({ d, leitura = false }: { d: IntensivoHojeResposta; leitura?: boolean }) {
   const navegar = useNavigate();
   const [aberto, setAberto] = useState(false);
-  const iniciar = (bloco: Bloco['tipo']) => navegar(`/intensivao/praticar?bloco=${bloco}`);
+  // O simulado de domingo é o simulado normal (a API recusa iniciá-lo como bloco).
+  const iniciar = (bloco: Bloco['tipo']) =>
+    navegar(bloco === 'simulado' ? '/simulado' : `/intensivao/praticar?bloco=${bloco}`);
 
   if (d.fase === 'prova') {
     return (

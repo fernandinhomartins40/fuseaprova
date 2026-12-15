@@ -1,0 +1,1 @@
+ALTER TABLE "sessoes_estudo" ADD COLUMN "bloco_intensivo" text;

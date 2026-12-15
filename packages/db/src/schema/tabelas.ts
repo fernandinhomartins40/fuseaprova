@@ -753,6 +753,8 @@ export const sessoesEstudo = pgTable(
       .array()
       .notNull()
       .default(sql`'{}'::uuid[]`),
+    /** extra (Intensivão): bloco do plano do dia desta sessão `intensivo`. */
+    blocoIntensivo: text('bloco_intensivo'),
     iniciadaEm: ts('iniciada_em').notNull().defaultNow(),
     concluidaEm: ts('concluida_em'),
     xpGanho: integer('xp_ganho').notNull().default(0),
