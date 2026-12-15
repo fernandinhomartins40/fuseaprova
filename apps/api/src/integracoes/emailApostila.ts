@@ -23,6 +23,9 @@ const COR = {
 } as const;
 const FONTE = `'Segoe UI',Roboto,Arial,Helvetica,sans-serif`;
 
+/** Atendimento da Fuse Agência, a empresa por trás da marca (pedido do dono, 15/12/2026). */
+const CONTATO = { email: 'contato@fuseagencia.com.br', whatsapp: '5542999292274', whatsappTexto: '(42) 99929-2274' };
+
 type Mascote = 'mascote' | 'mascote-estudando';
 
 function layout(site: string, titulo: string, corpo: string, previa: string, mascote: Mascote = 'mascote'): string {
@@ -50,7 +53,8 @@ ${corpo}
 </td></tr>
 <tr><td align="center" style="padding:24px 20px 0;font-family:${FONTE};font-size:12px;line-height:1.6;color:${COR.apagado}">
 <p style="margin:0 0 10px"><a href="${esc(site)}" style="color:${COR.azulTexto};font-weight:800;text-decoration:none">apostilacerta.com</a></p>
-Apostila Certa é um produto privado e independente. Não representa nenhuma entidade governamental, órgão público ou banca organizadora.<br>${esc(`${EMPRESA.razaoSocial} · CNPJ ${EMPRESA.cnpj}`)}</td></tr>
+<p style="margin:0 0 10px">Dúvidas? <a href="mailto:${CONTATO.email}" style="color:${COR.azulTexto}">${CONTATO.email}</a> · WhatsApp <a href="https://wa.me/${CONTATO.whatsapp}" style="color:${COR.azulTexto}">${CONTATO.whatsappTexto}</a></p>
+Apostila Certa é um produto da Fuse Agência, privado e independente. Não representa nenhuma entidade governamental, órgão público ou banca organizadora.<br>${esc(`${EMPRESA.razaoSocial} · CNPJ ${EMPRESA.cnpj}`)}</td></tr>
 </table></td></tr></table></body></html>`;
 }
 

@@ -1,6 +1,22 @@
 import { MARCA } from '../marca/marca';
 
-const empresa = `${MARCA.empresa}, CNPJ ${MARCA.cnpj}, ${MARCA.cidade}`;
+const empresa = `${MARCA.empresa}, CNPJ ${MARCA.cnpj}, ${MARCA.endereco}`;
+
+function Contato() {
+  return (
+    <>
+      <h2>Contato</h2>
+      <p>
+        Dúvidas, pedidos de reembolso e pedidos sobre os seus dados: <a href={`mailto:${MARCA.email}`}>{MARCA.email}</a> ou
+        WhatsApp{' '}
+        <a href={`https://wa.me/${MARCA.whatsapp}`} target="_blank" rel="noopener noreferrer">
+          {MARCA.whatsappTexto}
+        </a>
+        .
+      </p>
+    </>
+  );
+}
 
 export function Termos() {
   return (
@@ -29,10 +45,11 @@ export function Termos() {
       <h2>Arrependimento</h2>
       <p>
         Você pode desistir em até 7 dias da compra (art. 49 do Código de Defesa do Consumidor) e
-        receber o valor de volta pelo mesmo meio de pagamento.
+        receber o valor de volta pelo mesmo meio de pagamento. Basta pedir pelo contato abaixo.
       </p>
       <h2>Mudanças</h2>
       <p>Se estes termos mudarem, avisamos no site antes de valer.</p>
+      <Contato />
     </article>
   );
 }
@@ -61,8 +78,10 @@ export function Privacidade() {
       <h2>Seus direitos</h2>
       <p>
         Você pode pedir a cópia, a correção ou a exclusão dos seus dados. A exclusão apaga a conta e
-        as suas marcações; os registros de pagamento ficam pelo prazo que a lei fiscal exige.
+        as suas marcações; os registros de pagamento ficam pelo prazo que a lei fiscal exige. Em
+        Minha conta, você baixa os seus dados e exclui a conta sozinho.
       </p>
+      <Contato />
     </article>
   );
 }

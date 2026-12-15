@@ -10,6 +10,11 @@ export const MARCA = {
   empresa: 'FUSE AGENCIA LTDA',
   cnpj: '42.761.086/0001-15',
   cidade: 'Guarapuava/PR',
+  endereco: 'Rua Antonio Gregorio Ferreira, 298, Conradinho, Guarapuava/PR, CEP 85055-270',
+  /** Atendimento da Fuse Agência (o mesmo do site da empresa). */
+  email: 'contato@fuseagencia.com.br',
+  whatsapp: '5542999292274',
+  whatsappTexto: '(42) 99929-2274',
   // Paleta oficial da logo (faixa do dono, 15/12): marinho #10192D, laranja #FC7319, azul #0AB2D0, amarelo #FBCC1A.
   // Laranja, azul e amarelo são fundo com texto marinho (contraste AA); "primaria" é o azul escurecido só para texto e link.
   cores: {

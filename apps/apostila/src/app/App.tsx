@@ -131,6 +131,12 @@ export function Rotas() {
           <Link to="/privacidade">Política de privacidade</Link>
         </p>
         <p>
+          Atendimento: <a href={`mailto:${MARCA.email}`}>{MARCA.email}</a> · WhatsApp{' '}
+          <a href={`https://wa.me/${MARCA.whatsapp}`} target="_blank" rel="noopener noreferrer">
+            {MARCA.whatsappTexto}
+          </a>
+        </p>
+        <p>
           {MARCA.nome} · {MARCA.empresa} · CNPJ {MARCA.cnpj} · {MARCA.cidade}
         </p>
       </footer>
