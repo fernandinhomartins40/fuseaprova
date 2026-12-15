@@ -64,6 +64,7 @@ import {
 } from './servicos/focoCli.js';
 import { gerarHashSenha } from './servicos/senhas.js';
 import { criarOuPromoverSuperadmin } from './servicos/superadminCli.js';
+import { criarAlunoTeste, criarConvitePainel } from './servicos/apostilaPainelCli.js';
 
 const env = fileURLToPath(new URL('../../../.env', import.meta.url));
 if (existsSync(env)) process.loadEnvFile(env);
@@ -182,13 +183,14 @@ async function superadminCriar(args: string[]): Promise<void> {
 }
 
 async function superadminResetar2fa(args: string[]): Promise<void> {
-  const { values } = parseArgs({ args, options: { email: { type: 'string' } } });
+  const { values } = parseArgs({ args, options: { email: { type: 'string' }, marca: { type: 'string' } } });
   const email = normalizarEmail(values.email ?? '');
   if (!validarEmail(email)) throw new Error('Informe um e-mail válido com --email.');
+  const marca = values.marca === 'apostila' ? 'apostila' : 'fuse';
   const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
   try {
     const { usuarios, auditoria, sessoes, codigosRecuperacao } = schema;
-    const [u] = await conexao.db.select().from(usuarios).where(and(eq(usuarios.marca, 'fuse'), eq(usuarios.email, email)));
+    const [u] = await conexao.db.select().from(usuarios).where(and(eq(usuarios.marca, marca), eq(usuarios.email, email)));
     if (!u) throw new Error(`Não existe conta com o e-mail ${email}.`);
     await conexao.db.update(usuarios).set({ totpSegredo: null, totpAtivadoEm: null, totpUltimoPasso: null }).where(eq(usuarios.id, u.id));
     await conexao.db.delete(codigosRecuperacao).where(eq(codigosRecuperacao.usuarioId, u.id));
@@ -308,6 +310,30 @@ async function autoraisImportar(args: string[]): Promise<void> {
   }
 }
 
+/** D70: link de uso único (72 h) para o dono criar a conta do painel da Apostila Certa. */
+async function apostilaConvitePainel(args: string[]): Promise<void> {
+  const { values } = parseArgs({ args, options: { site: { type: 'string' } } });
+  const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
+  try {
+    const r = await criarConvitePainel(conexao.db, values.site ?? 'https://apostilacerta.com');
+    console.info(`Link do convite (uso único, vale até ${r.expiraEm.toISOString()}):\n\n  ${r.link}\n`);
+  } finally {
+    await conexao.fechar();
+  }
+}
+
+/** D70: aluno da apostila já liberado (pedido de teste, valor 0, fora da receita). */
+async function apostilaAlunoTeste(args: string[]): Promise<void> {
+  const { values } = parseArgs({ args, options: { email: { type: 'string' } } });
+  const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
+  try {
+    const r = await criarAlunoTeste(conexao.db, values.email ?? '');
+    console.info(`Aluno de teste criado: ${r.email}\n  Senha (aparece só agora): ${r.senha}`);
+  } finally {
+    await conexao.fechar();
+  }
+}
+
 const [comando, ...resto] = process.argv.slice(2);
 try {
   if (comando === 'admin:criar') await adminCriar(resto);
@@ -316,9 +342,11 @@ try {
   else if (comando === 'edital:palmital') await editalPalmital(resto);
   else if (comando === 'foco:cargo') await focoCargo(resto);
   else if (comando === 'autorais:importar') await autoraisImportar(resto);
+  else if (comando === 'apostila:convite-painel') await apostilaConvitePainel(resto);
+  else if (comando === 'apostila:aluno-teste') await apostilaAlunoTeste(resto);
   else {
     console.info(
-      'Comandos:\n  admin:criar --email <e-mail> --nome "<nome completo>" [--senha <senha>]\n  superadmin:criar --email <e-mail> [--nome "<nome completo>"] [--senha <senha>]\n  superadmin:resetar-2fa --email <e-mail>\n  edital:palmital [--simular | --aplicar | --publicar | --desfazer] [--confirmar]\n  foco:cargo [--revisoes | --desfazer] [--confirmar]\n  autorais:importar <pasta> [--concurso <slug>] [--confirmar]',
+      'Comandos:\n  admin:criar --email <e-mail> --nome "<nome completo>" [--senha <senha>]\n  superadmin:criar --email <e-mail> [--nome "<nome completo>"] [--senha <senha>]\n  superadmin:resetar-2fa --email <e-mail> [--marca apostila]\n  edital:palmital [--simular | --aplicar | --publicar | --desfazer] [--confirmar]\n  foco:cargo [--revisoes | --desfazer] [--confirmar]\n  autorais:importar <pasta> [--concurso <slug>] [--confirmar]\n  apostila:convite-painel [--site https://apostilacerta.com]\n  apostila:aluno-teste --email <e-mail>',
     );
     process.exitCode = comando ? 1 : 0;
   }

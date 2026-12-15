@@ -92,6 +92,7 @@ function exigirMarcaFuse(u: UsuarioSessao): void {
 /** exigirSuperadmin: papel superadmin + 2FA (403). */
 export function exigirSuperadmin(u: UsuarioSessao | null): asserts u is UsuarioSessao {
   if (!u) throw falha('nao_autenticado');
+  exigirMarcaFuse(u);
   if (u.papel !== 'superadmin') throw falha('proibido');
   exigirDoisFatores(u);
 }
@@ -99,6 +100,7 @@ export function exigirSuperadmin(u: UsuarioSessao | null): asserts u is UsuarioS
 /** D24: gestão de conteúdo — admin, ou superadmin com o 2FA verificado nesta sessão (403). */
 export function exigirConteudo(u: UsuarioSessao | null): asserts u is UsuarioSessao {
   if (!u) throw falha('nao_autenticado');
+  exigirMarcaFuse(u);
   if (!podeGerirConteudo(u.papel)) throw falha('proibido');
   if (u.papel === 'superadmin') exigirDoisFatores(u);
 }
@@ -149,7 +151,14 @@ export function exigirGuarda(def: DefinicaoRota, req: FastifyRequest, deps: Deps
       return;
     case 'superadmin_2fa': // só o papel: configurar ou confirmar o 2FA
       if (!u) throw falha('nao_autenticado');
+      exigirMarcaFuse(u);
       if (u.papel !== 'superadmin') throw falha('proibido');
+      return;
+    case 'apostila_super_2fa': // D70: o dono da apostila, para configurar ou confirmar o 2FA
+    case 'apostila_super': // D70: o painel da apostila, com o 2FA confirmado nesta sessão
+      if (!u) throw falha('nao_autenticado');
+      if (u.marca !== 'apostila' || u.papel !== 'superadmin') throw falha('proibido');
+      if (def.guarda === 'apostila_super') exigirDoisFatores(u);
       return;
   }
 }

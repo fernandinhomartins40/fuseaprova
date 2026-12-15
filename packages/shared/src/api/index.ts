@@ -8,6 +8,7 @@ export * from './meus-concursos.js';
 export * from './pagamento.js';
 export * from './apostilas.js';
 export * from './apostila.js';
+export * from './apostila-painel.js';
 export * from './conteudo.js';
 export * from './estudo.js';
 export * from './offline.js';

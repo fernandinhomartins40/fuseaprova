@@ -13,6 +13,7 @@ import * as mc from './meus-concursos.js';
 import * as pag from './pagamento.js';
 import * as apo from './apostilas.js';
 import * as apon from './apostila.js';
+import * as apa from './apostila-painel.js';
 import * as cont from './conteudo.js';
 import * as est from './estudo.js';
 import * as off from './offline.js';
@@ -44,6 +45,8 @@ export type Metodo = 'GET' | 'POST' | 'PUT' | 'PATCH' | 'DELETE';
  * - superadmin_2fa (403; só o papel, para configurar ou verificar o 2FA).
  * - apostila_login (401/403): conta da apostila online (2ª marca), sem exigir pagamento;
  * - apostila (401/403/402): conta da apostila com o pedido `apostila_online` pago (exigirApostila).
+ * - apostila_super_2fa (401/403): superadmin da marca apostila, para configurar ou confirmar o 2FA;
+ * - apostila_super (401/403): superadmin da marca apostila com o 2FA confirmado na sessão (D70).
  * As guardas do Fuse Aprova (login, aluno, acesso, amostra) recusam a conta da apostila (403).
  */
 export type Guarda =
@@ -57,7 +60,9 @@ export type Guarda =
   | 'superadmin'
   | 'superadmin_2fa'
   | 'apostila_login'
-  | 'apostila';
+  | 'apostila'
+  | 'apostila_super_2fa'
+  | 'apostila_super';
 
 export interface DefinicaoRota {
   metodo: Metodo;
@@ -374,6 +379,87 @@ export const ROTAS = {
     guarda: 'apostila_login',
     descricao: 'Apostila online: compra (paga ou não) e o Pix mais recente; após 60 s pendente consulta o Asaas.',
     resposta: apo.ApostilasStatusResposta,
+  }),
+  apostilaPainelEntrar: rota({
+    metodo: 'POST',
+    caminho: '/apostila/painel/entrar',
+    guarda: 'nenhuma',
+    descricao: 'Painel da Apostila Certa: login do superadmin da marca apostila; segue sempre para o 2FA.',
+    corpo: auth.LoginEntrada,
+    resposta: apa.PainelEntrarResposta,
+    limite: LIMITE_LOGIN,
+  }),
+  apostilaPainelConvite: rota({
+    metodo: 'POST',
+    caminho: '/apostila/painel/convite',
+    guarda: 'nenhuma',
+    descricao: 'Painel da Apostila Certa: o link de convite (CLI) cria a conta do dono com nome, e-mail e senha.',
+    corpo: apa.PainelConviteEntrada,
+    resposta: OkResposta,
+    limite: { max: 10, janelaMs: 15 * MIN, por: 'ip' },
+  }),
+  apostilaPainelEu: rota({
+    metodo: 'GET',
+    caminho: '/apostila/painel/eu',
+    guarda: 'apostila_super_2fa',
+    descricao: 'Painel da Apostila Certa: quem está logado e o estado do 2FA.',
+    resposta: apa.PainelEuResposta,
+  }),
+  apostilaPainel2faIniciar: rota({
+    metodo: 'POST',
+    caminho: '/apostila/painel/2fa/iniciar',
+    guarda: 'apostila_super_2fa',
+    descricao: 'Painel da Apostila Certa: gera o segredo TOTP e o QR.',
+    resposta: sa.DoisFatoresIniciarResposta,
+    limite: { max: 10, janelaMs: 15 * MIN, por: 'usuario' },
+  }),
+  apostilaPainel2faAtivar: rota({
+    metodo: 'POST',
+    caminho: '/apostila/painel/2fa/ativar',
+    guarda: 'apostila_super_2fa',
+    descricao: 'Painel da Apostila Certa: ativa o 2FA e devolve os códigos de recuperação.',
+    corpo: sa.DoisFatoresAtivarEntrada,
+    resposta: sa.CodigosRecuperacaoResposta,
+    limite: { max: 10, janelaMs: 15 * MIN, por: 'usuario' },
+  }),
+  apostilaPainel2faVerificar: rota({
+    metodo: 'POST',
+    caminho: '/apostila/painel/2fa/verificar',
+    guarda: 'apostila_super_2fa',
+    descricao: 'Painel da Apostila Certa: confirma a sessão com o código do app ou de recuperação.',
+    corpo: sa.DoisFatoresVerificarEntrada,
+    resposta: sa.DoisFatoresStatusResposta,
+    limite: { max: 10, janelaMs: 15 * MIN, por: 'usuario' },
+  }),
+  apostilaPainelResumo: rota({
+    metodo: 'GET',
+    caminho: '/apostila/painel/resumo',
+    guarda: 'apostila_super',
+    descricao: 'Painel da Apostila Certa: números gerais e os últimos 14 dias.',
+    resposta: apa.PainelResumoResposta,
+  }),
+  apostilaPainelAlunos: rota({
+    metodo: 'GET',
+    caminho: '/apostila/painel/alunos',
+    guarda: 'apostila_super',
+    descricao: 'Painel da Apostila Certa: alunos, com busca e filtro por situação.',
+    query: apa.PainelAlunosQuery,
+    resposta: apa.PainelAlunosResposta,
+  }),
+  apostilaPainelAluno: rota({
+    metodo: 'GET',
+    caminho: '/apostila/painel/alunos/:id',
+    guarda: 'apostila_super',
+    descricao: 'Painel da Apostila Certa: ficha do aluno.',
+    params: IdParams,
+    resposta: apa.PainelAlunoFicha,
+  }),
+  apostilaPainelPagamentos: rota({
+    metodo: 'GET',
+    caminho: '/apostila/painel/pagamentos',
+    guarda: 'apostila_super',
+    descricao: 'Painel da Apostila Certa: pedidos da apostila online.',
+    resposta: apa.PainelPagamentosResposta,
   }),
   apostilaMaterias: rota({
     metodo: 'GET',

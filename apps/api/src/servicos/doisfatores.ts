@@ -83,7 +83,7 @@ export async function exigirSemBloqueio2fa(deps: Deps, usuarioId: string, agora:
  */
 export async function registrarFalha2fa(
   deps: Deps,
-  u: Pick<Usuario, 'id' | 'nome' | 'email'>,
+  u: Pick<Usuario, 'id' | 'nome' | 'email'> & { marca?: Usuario['marca'] },
   origem: 'verificar' | 'reconfirmar_codigo' | 'reconfirmar_senha',
   agora: Date,
   ip?: string,
@@ -93,6 +93,8 @@ export async function registrarFalha2fa(
   await auditar(deps.db, u.id, '2fa.falha', alvo, { origem, falhasNaJanela: r.n }, agora, { ip: ip ?? null });
   if (r.n === LIMITE_FALHAS_2FA.max) {
     await auditar(deps.db, u.id, '2fa.bloqueio', alvo, { ate: r.janelaFim.toISOString() }, agora, { ip: ip ?? null });
+    // D68: a marca apostila ainda não tem e-mail próprio; o bloqueio fica só na auditoria.
+    if (u.marca === 'apostila') return;
     deps.enviarEmail(
       emailAlertaSeguranca({
         nome: u.nome,
@@ -143,7 +145,7 @@ export async function statusDoisFatores(db: Db, u: UsuarioSessao) {
 }
 
 /** Novo segredo pendente (só enquanto o 2FA não está ativo). */
-export async function iniciarDoisFatores(deps: Deps, u: UsuarioSessao) {
+export async function iniciarDoisFatores(deps: Deps, u: UsuarioSessao, emissor: string = EMISSOR_TOTP) {
   if (u.totpAtivadoEm) {
     throw falha('conflito', 'A verificação em duas etapas já está ativa nesta conta.');
   }
@@ -152,11 +154,11 @@ export async function iniciarDoisFatores(deps: Deps, u: UsuarioSessao) {
     .update(usuarios)
     .set({ totpSegredo: cifrarSegredo(deps.config.segredoSessao, segredo), totpUltimoPasso: null })
     .where(eq(usuarios.id, u.id));
-  const svg = await qrSvg(uriTotp(segredo, u.email));
+  const svg = await qrSvg(uriTotp(segredo, u.email, emissor));
   return {
     qrSvg: svg,
     chaveManual: segredo.replace(/(.{4})/g, '$1 ').trim(),
-    emissor: EMISSOR_TOTP,
+    emissor,
     conta: u.email,
   };
 }

@@ -48,6 +48,7 @@ import { rotasConteudo } from './rotas/conteudo.js';
 import { rotasAnotacoes } from './rotas/anotacoes.js';
 import { rotasApostilas } from './rotas/apostilas.js';
 import { rotasApostilaOnline } from './rotas/apostila.js';
+import { rotasApostilaPainel } from './rotas/apostilaPainel.js';
 import { rotasEdital } from './rotas/edital.js';
 import { rotasRedacao } from './rotas/redacao.js';
 import { rotasLembretes } from './rotas/lembretes.js';
@@ -370,6 +371,7 @@ export async function criarApp(opcoes: OpcoesApp): Promise<FastifyInstance> {
   rotasPagamento(r);
   rotasApostilas(r);
   rotasApostilaOnline(r);
+  rotasApostilaPainel(r);
   rotasEdital(r);
   rotasConteudo(r);
   rotasEstudo(r);
