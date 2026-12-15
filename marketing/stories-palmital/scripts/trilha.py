@@ -243,6 +243,7 @@ ESTILOS['v82'] = ESTILOS['v2']  # vídeo explicativo para o Douglas (parceria): 
 ESTILOS['v83'] = ESTILOS['v22']
 ESTILOS['v84'] = ESTILOS['v5']
 ESTILOS['v85'] = ESTILOS['v19']  # anúncios Douglas: cada mundo com a sua trilha (v83 quente, v84 clara, v85 tensa)
+ESTILOS['v86'] = ESTILOS['v5']  # app nativo: alegre e clara sob a voz do Paulo
 
 
 def usa_estilo(nome: str) -> None:
