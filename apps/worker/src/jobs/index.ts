@@ -6,3 +6,4 @@ export * from './comunicacoes.js';
 export * from './alertas.js';
 export * from './volta.js';
 export * from './radar.js';
+export * from './intensivo.js';

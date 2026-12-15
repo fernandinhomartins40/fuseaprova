@@ -13,6 +13,7 @@ import {
   verificarAlertas,
   enviarEmailsVolta,
   enviarLembretes,
+  enviarPushIntensivo,
   executarBackup,
   expirarPix,
   fecharLiga,
@@ -123,6 +124,12 @@ export function definirJobs(d: DependenciasWorker): DefinicaoJob[] {
         );
       },
     },
+    job('intensivo-manha', async () =>
+      d.push ? enviarPushIntensivo(d.db, d.push, 'manha', agora(), d.log) : { desligado: 'VAPID não configurado' },
+    ),
+    job('intensivo-noite', async () =>
+      d.push ? enviarPushIntensivo(d.db, d.push, 'noite', agora(), d.log) : { desligado: 'VAPID não configurado' },
+    ),
     job('email-volta', () =>
       enviarEmailsVolta(d.db, { email: d.email ?? null, appUrl: d.appUrl ?? 'http://localhost:5173', log: d.log }, agora()),
     ),

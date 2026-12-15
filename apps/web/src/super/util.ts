@@ -131,6 +131,8 @@ export const NOMES_JOBS: Record<string, string> = {
   'limpar-sessoes': 'Limpeza de sessões',
   backup: 'Backup do banco',
   'enviar-comunicacoes': 'Envio de comunicações',
+  'intensivo-manha': 'Push do Intensivão (7h)',
+  'intensivo-noite': 'Push do Intensivão (20h)',
   'email-volta': 'E-mails de volta',
 };
 

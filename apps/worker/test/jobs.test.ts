@@ -11,6 +11,7 @@ import { definirJobs } from '../src/agenda.js';
 import {
   enviarComunicacoes,
   enviarLembretes,
+  enviarPushIntensivo,
   enviarEmailsVolta,
   executarBackup,
   expirarPix,
@@ -255,6 +256,66 @@ describe('lembretes (a cada 5 min)', () => {
   });
 });
 
+describe('push do Intensivão (7h e 20h)', () => {
+  const enviados: { endpoint: string; payload: string }[] = [];
+  const e: EnviadorPush = {
+    async enviar(i, payload) {
+      enviados.push({ endpoint: i.endpoint, payload });
+      return { ok: true };
+    },
+  };
+  const manha = new Date('2027-02-02T07:00:00-03:00'); // 19 dias para a prova de 21/02
+  const noite = new Date('2027-02-02T20:00:00-03:00');
+
+  async function comPush(extra: Partial<typeof usuarios.$inferInsert> = {}) {
+    const a = await aluno({ lembreteHora: '19:00', ...extra });
+    await b.db.insert(pushInscricoes).values({ usuarioId: a.id, endpoint: `https://push.exemplo.com/i${a.id}`, p256dh: 'k', auth: 'a' });
+    return a;
+  }
+
+  it('dentro da janela: 7h manda a meta; 20h só para quem não fechou o dia', async () => {
+    await b.db.update(schema.concursos).set({ dataProva: '2027-02-21' }).where(eq(schema.concursos.id, concursoId));
+    await b.db.update(usuarios).set({ lembreteHora: null });
+    const aberto = await comPush();
+    const fechado = await comPush();
+    const semOptIn = await comPush({ notificacoes: false });
+    const semAcesso = await comPush({ acesso: false });
+    const excluido = await comPush({ excluidoEm: new Date('2027-01-01') });
+    const bloqueado = await comPush({ bloqueadoEm: new Date('2027-01-01') });
+    const outraMarca = await comPush({ marca: 'apostila' });
+    await b.db.insert(schema.intensivoDias).values({ usuarioId: fechado.id, dia: '2027-02-02', blocosFeitos: [], fechadoEm: noite });
+    void [semOptIn, semAcesso, excluido, bloqueado, outraMarca];
+
+    enviados.length = 0;
+    const m = await enviarPushIntensivo(b.db, e, 'manha', manha);
+    expect(m.enviados).toBe(2);
+    expect(enviados.map((x) => x.endpoint).sort()).toEqual(
+      [`https://push.exemplo.com/i${aberto.id}`, `https://push.exemplo.com/i${fechado.id}`].sort(),
+    );
+    const p = JSON.parse(enviados[0]!.payload) as { corpo: string; url: string };
+    expect(p.url).toBe('/intensivao');
+    expect(p.corpo).toMatch(/^Seu plano de hoje: \d+ questões$/);
+
+    enviados.length = 0;
+    expect((await enviarPushIntensivo(b.db, e, 'noite', noite)).enviados).toBe(1);
+    expect(enviados[0]!.endpoint).toContain(aberto.id);
+    expect(JSON.parse(enviados[0]!.payload)).toMatchObject({ corpo: 'Falta pouco para fechar o dia do Intensivão', url: '/intensivao' });
+  });
+
+  it('fora da janela, na véspera, no dia da prova ou desligado: nada', async () => {
+    const dia = (d: string) => new Date(`${d}T07:00:00-03:00`);
+    enviados.length = 0;
+    for (const d of ['2027-01-21', '2027-02-20', '2027-02-21', '2027-02-22']) {
+      expect((await enviarPushIntensivo(b.db, e, 'manha', dia(d))).enviados, d).toBe(0);
+    }
+    await b.db.update(schema.concursos).set({ intensivoLigado: false }).where(eq(schema.concursos.id, concursoId));
+    expect((await enviarPushIntensivo(b.db, e, 'manha', manha)).enviados).toBe(0);
+    await b.db.update(schema.concursos).set({ intensivoLigado: true }).where(eq(schema.concursos.id, concursoId));
+    expect((await enviarPushIntensivo(b.db, e, 'manha', dia('2027-01-22'))).enviados).toBeGreaterThan(0);
+    expect(enviados.length).toBeGreaterThan(0);
+  });
+});
+
 describe('e-mail de volta (3, 7 e 14 dias sem estudar)', () => {
   it('só quem ligou os lembretes e está num dos marcos; falha de um não para os outros', async () => {
     await b.db.update(usuarios).set({ lembreteHora: null });
@@ -311,6 +372,8 @@ describe('backup e agendamento', () => {
     const jobs = definirJobs({ db: b.db, push: null, log: logMudo });
     expect(Object.fromEntries(jobs.map((j) => [j.nome, j.cron]))).toEqual({
       'fechar-liga': '59 * * * *',
+      'intensivo-manha': '0 7 * * *',
+      'intensivo-noite': '0 20 * * *',
       'resetar-vidas': '0 0 * * *',
       'verificar-ofensivas': '5 0 * * *',
       'enviar-lembretes': '*/5 * * * *',

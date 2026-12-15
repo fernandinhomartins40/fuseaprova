@@ -1285,6 +1285,8 @@ export const JOBS_WORKER = [
     cron: '* * * * *',
     descricao: 'Fila de e-mail e push do superadmin (só registra quando há fila)',
   },
+  { nome: 'intensivo-manha', titulo: 'Push do Intensivão (7h)', cron: '0 7 * * *', descricao: 'Plano do dia do Intensivão, na janela de 30 dias antes da prova' },
+  { nome: 'intensivo-noite', titulo: 'Push do Intensivão (20h)', cron: '0 20 * * *', descricao: 'Avisa quem ainda não fechou o dia do Intensivão' },
   {
     nome: 'email-volta',
     titulo: 'E-mails de volta',

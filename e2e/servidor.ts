@@ -15,6 +15,7 @@
  *   GET  /__e2e/emails                        → assuntos e destinatários enviados
  *   POST /__e2e/vidas { email, vidas }         → ajusta as vidas (cenário "sem vidas")
  *   POST /__e2e/superadmin { email, senha, nome } → cria um superadmin sem 2FA (D13)
+ *   POST /__e2e/prova { dataProva, intensivoLigado? } → data da prova do concurso ativo (Intensivão)
  *   POST /__e2e/totp { segredo }              → código TOTP do instante do relógio da API
  * O pagamento é confirmado pelo webhook REAL (POST /api/webhooks/asaas) com o token de teste.
  */
@@ -146,6 +147,14 @@ app.post<{ Body: { email: string; vidas: number } }>('/__e2e/vidas', async (req)
     .update(schema.usuarios)
     .set({ vidas: req.body.vidas, vidasAtualizadoEm: relogio.agora() })
     .where(eq(schema.usuarios.email, req.body.email));
+  return { ok: true };
+});
+
+app.post<{ Body: { dataProva: string | null; intensivoLigado?: boolean } }>('/__e2e/prova', async (req) => {
+  await db
+    .update(schema.concursos)
+    .set({ dataProva: req.body.dataProva, intensivoLigado: req.body.intensivoLigado ?? true })
+    .where(eq(schema.concursos.ativo, true));
   return { ok: true };
 });
 
