@@ -111,15 +111,27 @@ export function rotasApostilaOnline(r: Registrador): void {
 
   r.rota('apostilaStatus', async ({ usuario, deps, agora }) => statusApostilas(deps, usuario, agora, 'apostila_online'));
 
-  r.rota('apostilaAmostra', async ({ deps }) => amostraDaApostila(deps.db));
+  r.rota('apostilaAmostra', async ({ deps }) => semMarcaFuse(await amostraDaApostila(deps.db)));
 
-  r.rota('apostilaAmostraResponder', async ({ corpo, deps }) => responderAmostra(deps.db, corpo.questaoId, corpo.letra));
+  r.rota('apostilaAmostraResponder', async ({ corpo, deps }) => semMarcaFuse(await responderAmostra(deps.db, corpo.questaoId, corpo.letra)));
 
-  r.rota('apostilaMaterias', async ({ usuario, deps }) => materiasDaApostila(deps.db, usuario));
+  r.rota('apostilaMaterias', async ({ usuario, deps }) => semMarcaFuse(await materiasDaApostila(deps.db, usuario)));
 
-  r.rota('apostilaMateria', async ({ usuario, params, deps }) => materiaDaApostila(deps.db, usuario, params.id));
+  r.rota('apostilaMateria', async ({ usuario, params, deps }) => semMarcaFuse(await materiaDaApostila(deps.db, usuario, params.id)));
 
   r.rota('apostilaResponder', async ({ usuario, corpo, deps, agora }) =>
-    responderApostila(deps.db, usuario, corpo.questaoId, corpo.letra, agora),
+    semMarcaFuse(await responderApostila(deps.db, usuario, corpo.questaoId, corpo.letra, agora)),
   );
+}
+
+/**
+ * Segunda marca (D68): o conteúdo vem do banco do Fuse Aprova, e algumas explicações citam a origem
+ * ("Questão autoral (Fuse Aprova)"). Nada com o nome Fuse sai pela apostila.
+ */
+export function semMarcaFuse<T>(dados: T): T {
+  const json = JSON.stringify(dados)
+    .replace(/\s*\(Fuse Aprova\)/g, '')
+    .replace(/Fuse Aprova/gi, 'Apostila Certa')
+    .replace(/\bFuse\b/g, 'Apostila Certa');
+  return JSON.parse(json) as T;
 }

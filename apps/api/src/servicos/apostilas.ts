@@ -124,6 +124,7 @@ export async function gerarPixApostilas(
           email: u.email,
           mobilePhone: u.celular,
           externalReference: ref,
+          ...(produto === 'apostila_online' ? { notificationDisabled: true } : {}),
         });
         customerId = c.id;
         await db.update(usuarios).set({ asaasCustomerId: customerId }).where(eq(usuarios.id, u.id));

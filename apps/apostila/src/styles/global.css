@@ -61,3 +61,35 @@ blockquote { margin: .5rem 0; padding-left: 1rem; border-left: 4px solid var(--b
 .feedback.ruim { background: var(--erro-fundo); color: var(--erro); }
 .qr { display: block; margin: 1rem auto; border: 1px solid var(--borda); background: #fff; }
 @media (prefers-reduced-motion: no-preference) { .alt { transition: background-color .15s; } }
+
+/* ---- Marca e página de venda (Apostila Certa) ---- */
+.logo { display: block; height: 36px; width: auto; background: #fff; padding: 4px 10px; border-radius: 10px; box-sizing: content-box; }
+.botao.grande { font-size: 1.1rem; padding: .85rem 1.5rem; }
+.lp-hero { padding: 1.5rem 0 .5rem; }
+.lp-hero h1 { font-size: 2.1rem; margin: .25rem 0 .75rem; color: var(--primaria-escura); }
+.selo { display: inline-block; margin: 0; padding: .25rem .75rem; border-radius: 999px; background: var(--destaque-suave); color: #78350f; font-weight: 700; font-size: .9rem; }
+.passos { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+.passos .cartao { position: relative; padding-left: 3.5rem; }
+.passo-num { position: absolute; left: 1rem; top: 1rem; width: 1.9rem; height: 1.9rem; border-radius: 50%; display: grid; place-items: center; background: var(--primaria); color: #fff; font-weight: 800; }
+.passos p { margin: 0; color: var(--suave); }
+.checks { list-style: none; padding: 0; display: grid; gap: .6rem; }
+.checks li { padding-left: 2rem; position: relative; }
+.checks li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 1.4rem; height: 1.4rem; border-radius: 50%; background: var(--acerto-fundo); color: var(--acerto); font-weight: 800; display: grid; place-items: center; font-size: .85rem; }
+.lp-preco { margin-top: 2rem; text-align: center; border: 2px solid var(--primaria); }
+.lp-preco h2 { margin-top: 0; }
+.preco { font-size: 2.6rem; font-weight: 800; margin: .25rem 0; color: var(--primaria-escura); }
+.acoes.centro { justify-content: center; }
+.duvida { border-bottom: 1px solid var(--borda); padding: .75rem 0; }
+.duvida summary { cursor: pointer; font-weight: 700; min-height: 2rem; }
+.duvida p { margin: .5rem 0 0; color: var(--suave); }
+.rodape { max-width: 42rem; margin: 2rem auto 0; padding: 1.5rem 1rem 2rem; border-top: 1px solid var(--borda); color: var(--suave); font-size: .85rem; text-align: center; }
+.rodape p { margin: .25rem 0; }
+@media (min-width: 40rem) { .passos { grid-template-columns: repeat(3, 1fr); } .passos .cartao { padding-left: 1rem; padding-top: 3.5rem; } }
+
+.lp-hero-img, .lp-passos-img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.lp-hero-img { margin-bottom: 1rem; }
+.lp-passos-img { margin: 0 0 1rem; }
+@media (min-width: 52rem) {
+  .lp-hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2rem; align-items: center; }
+  .lp-hero-img { order: 2; margin: 0; }
+}

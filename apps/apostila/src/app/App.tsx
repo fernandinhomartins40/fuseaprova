@@ -10,6 +10,8 @@ import { Cadastro, Entrar } from '../telas/Acesso';
 import { Pagamento } from '../telas/Pagamento';
 import { Materias } from '../telas/Materias';
 import { Materia } from '../telas/Materia';
+import { Privacidade, Termos } from '../telas/Legal';
+import { Logo } from '../marca/Logo';
 
 export function criarQueryClient() {
   return new QueryClient({ defaultOptions: { queries: { retry: false, refetchOnWindowFocus: false } } });
@@ -35,8 +37,8 @@ function Cabecalho() {
   });
   return (
     <header className="cabecalho">
-      <Link to="/" className="marca">
-        {MARCA.nome}
+      <Link to="/" className="marca" aria-label={`${MARCA.nome}, início`}>
+        <Logo />
       </Link>
       <nav aria-label="Principal">
         {me.data ? (
@@ -74,6 +76,8 @@ export function Rotas() {
           <Route path="/pagamento" element={<Pagamento />} />
           <Route path="/materias" element={<Materias />} />
           <Route path="/materias/:id" element={<Materia />} />
+          <Route path="/termos" element={<Termos />} />
+          <Route path="/privacidade" element={<Privacidade />} />
           <Route
             path="*"
             element={
@@ -85,6 +89,14 @@ export function Rotas() {
           />
         </Routes>
       </main>
+      <footer className="rodape">
+        <p>
+          <Link to="/termos">Termos de uso</Link> · <Link to="/privacidade">Política de privacidade</Link>
+        </p>
+        <p>
+          {MARCA.nome} · {MARCA.empresa} · CNPJ {MARCA.cnpj} · {MARCA.cidade}
+        </p>
+      </footer>
     </>
   );
 }

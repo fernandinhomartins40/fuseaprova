@@ -1,14 +1,21 @@
 /**
- * Identidade provisória e neutra. O nome e as cores moram só aqui: o agente M3 troca este arquivo
- * (e o <title> do index.html) quando o nome da marca for escolhido. Nada do Fuse Aprova.
+ * Identidade da segunda marca (D68): Apostila Certa. O nome, as cores e os dados legais moram só aqui.
+ * Nada do Fuse Aprova (nome, Capi, tokens, fontes do kit).
  */
 export const MARCA = {
-  nome: 'Apostila Online',
-  slogan: 'Resumo e questões comentadas, matéria por matéria.',
+  nome: 'Apostila Certa',
+  dominio: 'apostilacerta.com',
+  slogan: 'O resumo certo e as questões certas para a sua vaga.',
+  // Decreto 7.962/2013: quem vende pela internet mostra razão social, CNPJ e endereço.
+  empresa: 'FUSE AGENCIA LTDA',
+  cnpj: '42.761.086/0001-15',
+  cidade: 'Guarapuava/PR',
   cores: {
-    primaria: '#1d4ed8',
-    primariaEscura: '#1e3a8a',
-    fundo: '#f8fafc',
+    primaria: '#0f766e',
+    primariaEscura: '#134e4a',
+    destaque: '#f59e0b',
+    destaqueSuave: '#fef3c7',
+    fundo: '#f8faf9',
     superficie: '#ffffff',
     texto: '#0f172a',
     suave: '#475569',

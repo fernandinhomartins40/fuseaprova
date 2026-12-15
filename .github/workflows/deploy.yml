@@ -384,13 +384,17 @@ jobs:
       - name: Enviar setup-host.sh e o site do nginx
         run: |
           set -euo pipefail
-          sed -i 's/\r$//' deploy/setup-host.sh deploy/nginx-host/*
-          tar -C deploy -cf - setup-host.sh nginx-host \
-            | ssh vps "mkdir -p '$DIR_REMOTO' && tar -C '$DIR_REMOTO' --no-same-owner -xf - && chmod 755 '$DIR_REMOTO/setup-host.sh'"
+          sed -i 's/\r$//' deploy/setup-host.sh deploy/setup-apostila.sh deploy/nginx-host/*
+          tar -C deploy -cf - setup-host.sh setup-apostila.sh nginx-host \
+            | ssh vps "mkdir -p '$DIR_REMOTO' && tar -C '$DIR_REMOTO' --no-same-owner -xf - && chmod 755 '$DIR_REMOTO/setup-host.sh' '$DIR_REMOTO/setup-apostila.sh'"
 
       # O e-mail já foi validado acima (só caracteres seguros).
       - name: Rodar setup-host.sh
         run: ssh vps "bash '$DIR_REMOTO/setup-host.sh' --email '$CERTBOT_EMAIL'"
+
+      # Segunda marca (D68): site e HTTPS de apostilacerta.com (não toca no do Fuse Aprova).
+      - name: Rodar setup-apostila.sh
+        run: ssh vps "bash '$DIR_REMOTO/setup-apostila.sh' --email '$CERTBOT_EMAIL'"
 
   # ---------------------------------------------------------------------------
   deploy:

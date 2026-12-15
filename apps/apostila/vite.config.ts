@@ -19,12 +19,23 @@ function apiSimulada(): Plugin {
   };
 }
 
+/** D68: o código compartilhado traz textos com o nome Fuse Aprova; nada disso sai no site da apostila. */
+function semMarcaFuse(): Plugin {
+  return {
+    name: 'apostila-sem-marca-fuse',
+    apply: 'build',
+    renderChunk(codigo) {
+      return { code: codigo.replace(/Fuse Aprova/g, 'Apostila Certa').replace(/@fuseaprova/g, '@apostilacerta'), map: null };
+    },
+  };
+}
+
 export default defineConfig(({ mode }) => {
   const mock = mode === 'mock';
   return {
     resolve: { conditions: condicoesCliente },
     ssr: { resolve: { conditions: condicoesServidor, externalConditions: ['@fuse/source'] } },
-    plugins: [react(), mock ? apiSimulada() : null],
+    plugins: [react(), mock ? apiSimulada() : null, semMarcaFuse()],
     server: {
       port: 5174,
       proxy: mock

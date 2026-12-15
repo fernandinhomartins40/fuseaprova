@@ -19,6 +19,8 @@ export interface AsaasCriarCliente {
   email: string;
   mobilePhone: string;
   externalReference: string;
+  /** Sem e-mail/SMS do Asaas para o cliente (a apostila, D68, não mostra a conta compartilhada). */
+  notificationDisabled?: boolean;
 }
 
 export interface AsaasCriarCobranca {

@@ -10,7 +10,8 @@ export function definirCookieSessao(reply: FastifyReply, config: Config, token: 
     secure: config.cookieSeguro,
     sameSite: 'lax',
     path: '/',
-    domain: config.cookieDominio,
+    // COOKIE_DOMAIN é do Fuse Aprova; o cookie da apostila fica sempre no domínio dela (D68).
+    domain: nome === NOME_COOKIE_SESSAO ? config.cookieDominio : undefined,
     expires: expiraEm,
   });
 }
@@ -21,6 +22,7 @@ export function limparCookieSessao(reply: FastifyReply, config: Config, nome = N
     secure: config.cookieSeguro,
     sameSite: 'lax',
     path: '/',
-    domain: config.cookieDominio,
+    // COOKIE_DOMAIN é do Fuse Aprova; o cookie da apostila fica sempre no domínio dela (D68).
+    domain: nome === NOME_COOKIE_SESSAO ? config.cookieDominio : undefined,
   });
 }

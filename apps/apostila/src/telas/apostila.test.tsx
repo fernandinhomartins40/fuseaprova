@@ -113,7 +113,7 @@ describe('acessibilidade (axe)', () => {
     const r = await axe.run(container, { rules: { 'color-contrast': { enabled: false } } });
     expect(r.violations.map((v) => `${v.id}: ${v.nodes[0]?.html}`)).toEqual([]);
   };
-  it('início', () => rodar('/', /Apostila Online/));
+  it('início', () => rodar('/', /Estude só o que cai/));
   it('amostra', () => rodar('/amostra', /amostra/));
   it('cadastro', () => rodar('/cadastro', 'Criar conta'));
   it('entrar', () => rodar('/entrar', 'Entrar'));

@@ -77,8 +77,10 @@ export function Cadastro() {
         <Campo nome="senha" rotulo="Senha" tipo="password" autoComplete="new-password" erro={c.senha} />
         <div className="campo">
           <label className="linha">
-            <input type="checkbox" name="aceiteTermos" /> Li e aceito os Termos de uso e a Política de
-            privacidade.
+            <input type="checkbox" name="aceiteTermos" /> <span>
+              Li e aceito os <Link to="/termos">Termos de uso</Link> e a{' '}
+              <Link to="/privacidade">Política de privacidade</Link>.
+            </span>
           </label>
           {c.aceiteTermos && <p className="erro">{c.aceiteTermos}</p>}
         </div>
