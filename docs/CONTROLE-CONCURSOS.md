@@ -22,11 +22,11 @@ Situação: ✅ pesquisado · ⚠️ pesquisado, mas sem concurso novo confirmad
 | 10 | ✅ Paraíso-SP, Prefeitura | GL Consultoria | 15 a 29/12 | 17/01/2027 | 54 cargos |
 | 11 | ✅ Pinhão-PR, Câmara | Instituto OMNI | 27/11 a 28/12 | 17/01/2027 | datas de site de notícias, conferir no edital |
 
-## 2. Prefeituras e câmaras da segunda leva (50) — FOCO ATUAL
+## 2. Prefeituras e câmaras da segunda leva (51) — FOCO ATUAL
 
 As datas e bancas vêm das notícias do PCI Concursos e de buscas, lidas em 16/12/2026. Conferir no edital antes de divulgar.
 
-### Paraná (16)
+### Paraná (17)
 | # | Concurso | Banca | Inscrições | Prova | Observação |
 |---|---|---|---|---|---|
 | 12 | ✅ Piraquara, Prefeitura | Instituto Univida | 27/11 a 28/12 | 31/01/2027 | 50 vagas, só professores |
@@ -43,6 +43,7 @@ As datas e bancas vêm das notícias do PCI Concursos e de buscas, lidas em 16/1
 | 23 | ⚠️ Califórnia | em licitação (sessão marcada para 22/07) | sem edital | sem data | mais de 100 vagas; resultado da licitação não encontrado |
 | 24 | ✅ Campo Mourão | sem banca | 01 a 21/12 | não tem prova | seleção por títulos e experiência; até R$ 10.374,76 |
 | 25 | ⚠️ Santa Tereza do Oeste | Instituto OMNI | encerradas em maio | maio/2026 | 3 vagas, já aplicado; nenhum concurso novo encontrado |
+| 78 | ⚠️ Bocaiúva do Sul, Prefeitura | — | — | — | nenhum concurso novo encontrado; a prefeitura ainda convoca aprovados do concurso 01/2024 (última em 25/11/2026, banca HC Assessoria). Pedir a fonte ao dono |
 | 26 | ✅ Maringá, Câmara | FADEP | sem edital | sem data | 10 vagas + CR; um site cita FGV, conferir no contrato |
 | 76 | ⚠️ Quatro Barras, Prefeitura | — | — | — | só achei o concurso da Câmara (nº 16), que reabriu até 21/12; o da Prefeitura é de 2025. Confirmar com o dono |
 
