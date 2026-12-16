@@ -4,6 +4,8 @@
 
 Ordem definida pelo dono em 16/12/2026: **primeiro prefeituras e câmaras; os concursos maiores vêm na sequência.**
 
+**Concursos com inscrições abertas e data da prova, por banca:** `docs/CONCURSOS-ABERTOS.md` (112 em 16/12/2026).
+
 Situação: ✅ pesquisado · ⚠️ pesquisado, mas sem concurso novo confirmado · 🔎 a pesquisar
 
 ## 1. Prefeituras e câmaras já pesquisadas (11)
@@ -30,7 +32,7 @@ As datas e bancas vêm das notícias do PCI Concursos e de buscas, lidas em 16/1
 | # | Concurso | Banca | Inscrições | Prova | Observação |
 |---|---|---|---|---|---|
 | 12 | ✅ Piraquara, Prefeitura | Instituto Univida | 27/11 a 28/12 | 31/01/2027 | 50 vagas, só professores |
-| 13 | ✅ Paranaguá, Câmara | FAFIPA | 06/12 a 06/01 | 31/01/2027 | 20 vagas |
+| 13 | ✅ Paranaguá, Câmara | FAFIPA | 06/12 a 06/01 | 14/02/2027 (edital) | 20 vagas |
 | 14 | ✅ São Jorge do Ivaí, Prefeitura | FAFIPA | 09/12 a 10/01 | 14/02/2027 | até R$ 10.314,75 |
 | 15 | ✅ Sengés | Instituto UniFil | 23/11 a 21/12 | 17/01/2027 | Guarda Civil Municipal, R$ 5.097,76 |
 | 16 | ✅ Quatro Barras, Câmara | Consulpam | reabertas até 21/12 | 31/01/2027 | 17 vagas |
@@ -135,10 +137,12 @@ Pesquisa de 16/12/2026. "Site" = fonte oficial. JC = jcconcursos.com.br; EG = es
 | Consulplan | só gabarito | EG 34, JC 13 (TRE 2017) |
 | Consesp | captcha | JC 28, EG 16 |
 | IBAM | ibam-concursos.org.br: só gabarito (o site de SP proíbe robôs de IA) | EG 10, JC 2 |
-| EDUCA-PB | educapb.selecao.net.br: gabaritos e 1 prova (ACS Cajazeiras 2026) | JC "educa" 35, a confirmar se é a mesma |
+| EDUCA-PB | educapb.com.br: provas e gabarito oficial de 3 concursos de 2022 e 2023. **Lida em 16/12: 20 provas, 349 questões** | JC "educa" 35, a confirmar se é a mesma |
 | Legalle Concursos | só gabarito | QC 2026 |
 | Instituto UniFil | site não respondeu | QC 2025 |
-| Univida | só gabarito | QC 2024 |
+| Univida | institutounivida.org.br: um PDF por cargo e gabarito definitivo. **Lida em 16/12: 59 provas, 844 questões de 5 concursos (a anotação "só gabarito" estava errada)** | QC 2024 |
+| Instituto Access | concursos.access.org.br: **lida em 16/12, 96 provas e 2.891 questões de 2026**; 45 esperam o gabarito definitivo | |
+| GAMA | gama.selecao.net.br: **lida em 16/12, 21 provas e 358 questões de 2026** | |
 | Fucap | captcha | QC 2025 (visto só gabarito) |
 | OMNI, Unicampo, Instituto Legalle, Actio, SC Treinamentos, INQC, GL, Patativa | só gabarito nas páginas lidas | nenhuma encontrada |
 | IGECS, FADEP | sem acesso ao conteúdo | nenhuma encontrada |
