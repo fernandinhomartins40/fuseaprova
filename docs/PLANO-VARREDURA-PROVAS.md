@@ -35,7 +35,7 @@ No máximo 2 agentes ao mesmo tempo.
 |---|---|---|---|
 | 1 | FURB e FEPESE | 42 | em andamento |
 | 1 | AMEOSC | 82 | feito: 81 achados no site oficial; lista para baixar no navegador em docs/AMEOSC-BAIXAR.md |
-| 2 | Objetiva | 122 | a fazer |
-| 2 | Selecon | 37 | a fazer |
+| 2 | Objetiva | 122 | em andamento |
+| 2 | Selecon | 37 | em andamento |
 | 3 | Access, Univida, Gama, Univali e FAFIPA | 67 | a fazer |
 | 4 | Demais bancas (Fundatec, Avança SP, Consulplan, Cotec etc.) | cerca de 1.700 | a fazer |
