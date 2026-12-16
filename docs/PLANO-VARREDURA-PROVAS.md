@@ -33,7 +33,7 @@ No máximo 2 agentes ao mesmo tempo.
 
 | Rodada | Bancas | Concursos | Situação |
 |---|---|---|---|
-| 1 | FURB e FEPESE | 42 | em andamento |
+| 1 | FURB e FEPESE | 42 | feito: FEPESE abre as provas (coletor ampliado para 200 por rodada); FURB só deixa gabarito, cadernos pelo PCI |
 | 1 | AMEOSC | 82 | feito: 81 achados no site oficial; lista para baixar no navegador em docs/AMEOSC-BAIXAR.md |
 | 2 | Objetiva | 122 | em andamento |
 | 2 | Selecon | 37 | em andamento |

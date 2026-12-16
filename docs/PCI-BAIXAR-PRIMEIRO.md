@@ -7,6 +7,33 @@ Como usar: abra a página da banca no PCI, procure a cidade e o ano e baixe a pr
 Total: 124 concursos, 2866 provas. Comece pelo topo de cada banca, porque o topo é Santa Catarina e o ano mais recente.
 
 
+## Antes do PCI: 20 provas que já estão abertas
+
+Estas não precisam do PCI. Basta clicar e salvar em `Downloads/furb-antigas/`. As 17 da FURB estão no site oficial da banca, num servidor que não aceita robô. As 3 de Criciúma vêm da cópia do site antigo da FEPESE guardada no arquivo da internet (web.archive.org).
+
+| ✔ | Cidade | Ano | Cargo | Arquivo |
+|---|---|---|---|---|
+| ☐ | Itapema | 2022 | — | [baixar](https://anexos.cdn.selecao.net.br/uploads/342/concursos/213/anexos/yGLDWW2jsY7Z57WwpYpQdAKuR9VCCoY5UYSvvw3C.pdf) |
+| ☐ | Blumenau | 2022 | — | [baixar](https://anexos.cdn.selecao.net.br/uploads/342/concursos/225/anexos/4RoCtEEjXz8JoMCOUWWhZrNm7XbRQttSQpnlDDow.pdf) |
+| ☐ | Blumenau | 2022 | — | [baixar](https://anexos.cdn.selecao.net.br/uploads/342/concursos/226/anexos/N1cK8jxEN24VDEzbJ2J0CU68PGvjihjH1TRHnFhb.pdf) |
+| ☐ | Tijucas | 2022 | — | [baixar](https://anexos.cdn.selecao.net.br/uploads/342/concursos/227/anexos/hooi17trdLOuIGWLm783xXaQAEZNu2doH4mOrom2.pdf) |
+| ☐ | Câmara De Bombinhas | 2022 | — | [baixar](https://anexos.cdn.selecao.net.br/uploads/342/concursos/231/anexos/K6E4knDpHz8FPC1K8rvPE0PdLoQUuMDTNDGRQFDf.pdf) |
+| ☐ | Blumenau | 2022 | — | [baixar](https://anexos.cdn.selecao.net.br/uploads/342/concursos/234/anexos/Lfa1bW27O5yAqeq6LdI9phjOjGL412V3IXdQUZTs.pdf) |
+| ☐ | Timbo | 2023 | PROVA - ASSISTENTE TÉCNICO ARQUIVO HISTÓRICO/MUSEUS | [baixar](https://anexos.cdn.selecao.net.br/uploads/342/concursos/254/anexos/GpZpTuxumDmGhcKOH8gEDkiaOaFGvsdo2TF7mt8j.pdf) |
+| ☐ | Timbo | 2023 | PROVA - AUXILIAR OPERACIONAL I | [baixar](https://anexos.cdn.selecao.net.br/uploads/342/concursos/254/anexos/dFMIKDFOEJ1TYrAinDIqGXrAkUuiL2W5cBDzr8Is.pdf) |
+| ☐ | Timbo | 2023 | — | [baixar](https://anexos.cdn.selecao.net.br/uploads/342/concursos/255/anexos/fKzV2ow0I284mwa89NdSyoyMtMix4csnPv2nJffa.pdf) |
+| ☐ | Timbo | 2023 | Prova - Agente Comunitário de Saúde | [baixar](https://anexos.cdn.selecao.net.br/uploads/342/concursos/256/anexos/P8mZX8KkdBZeURfUJ1HO4TpGT18KY9VNW2FxkiC5.pdf) |
+| ☐ | Timbo | 2023 | Prova - Agente de Combate as Endemias | [baixar](https://anexos.cdn.selecao.net.br/uploads/342/concursos/256/anexos/8EfEfJ7bDMavnMOjfVFUAwfNqVJx0sl4C2VBVG0R.pdf) |
+| ☐ | Jaragua Do Sul | 2023 | — | [baixar](https://anexos.cdn.selecao.net.br/uploads/342/concursos/261/anexos/bqf7U7wqxvqt6Mp9KlxQOd6cYFcwc8coSkHMFXhB.pdf) |
+| ☐ | Timbo | 2023 | — | [baixar](https://anexos.cdn.selecao.net.br/uploads/342/concursos/275/anexos/phaE6YX7R1SoFT0Ykym3MD0H8iJER7S1w5kM46BY.pdf) |
+| ☐ | Timbo | 2023 | — | [baixar](https://anexos.cdn.selecao.net.br/uploads/342/concursos/278/anexos/smG7rUSZaRPJ7v0q4GsSI5JpEBA8ILrNJ9W8oMWb.pdf) |
+| ☐ | Blumenau | 2023 | — | [baixar](https://anexos.cdn.selecao.net.br/uploads/342/concursos/280/anexos/UgA76iRHIWjIfjbuCaBY85mhzjtAascBkROK0pXk.pdf) |
+| ☐ | Bombinhas | 2024 | — | [baixar](https://anexos.cdn.selecao.net.br/uploads/342/concursos/332/anexos/MLcySzDNN4NgJfOgtTLKGg6IbVKluLBF05eyXy0M.pdf) |
+| ☐ | Câmara De Bombinhas | 2024 | — | [baixar](https://anexos.cdn.selecao.net.br/uploads/342/concursos/378/anexos/b605e4a9-656c-4232-a2f0-ab89b983bad2.pdf) |
+| ☐ | Criciuma | 2022 | Auditor Fiscal da Receita Municipal | [baixar](http://web.archive.org/web/2022id_/https://criciuma2022.fepese.org.br/?go=download&path=2&inline=1&arquivo=AF.pdf) |
+| ☐ | Criciuma | 2022 | Engenheiro Eletricista | [baixar](http://web.archive.org/web/2022id_/https://criciuma2022.fepese.org.br/?go=download&path=2&inline=1&arquivo=EE.pdf) |
+| ☐ | Criciuma | 2022 | — | [baixar](http://web.archive.org/web/2022id_/https://criciuma2022.fepese.org.br/?go=download&path=2&inline=1&arquivo=gabarito_provisorio.pdf) |
+
 ## FURB (Itapema, Balneário Camboriú GM, Major Gercino, IMA-SC): 28 concursos, 916 provas
 
 Página da banca no PCI: https://www.pciconcursos.com.br/provas/furb
