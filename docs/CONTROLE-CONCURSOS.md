@@ -4,7 +4,7 @@
 
 Ordem definida pelo dono em 16/12/2026: **primeiro prefeituras e câmaras; os concursos maiores vêm na sequência.**
 
-Situação: ✅ pesquisado · 🔎 a pesquisar
+Situação: ✅ pesquisado · ⚠️ pesquisado, mas sem concurso novo confirmado · 🔎 a pesquisar
 
 ## 1. Prefeituras e câmaras já pesquisadas (11)
 
@@ -35,22 +35,22 @@ As datas e bancas vêm das notícias do PCI Concursos e de buscas, lidas em 16/1
 | 15 | ✅ Sengés | Instituto UniFil | 23/11 a 21/12 | 17/01/2027 | Guarda Civil Municipal, R$ 5.097,76 |
 | 16 | ✅ Quatro Barras, Câmara | Consulpam | reabertas até 21/12 | 31/01/2027 | 17 vagas |
 | 17 | ✅ Paiçandu, Prefeitura | Instituto Unicampo | 23/12 a 08/01 | 24/01/2027 | até R$ 7.643,58 |
-| 18 | 🔎 Loanda, Prefeitura | | | | dono: banca definida |
-| 19 | 🔎 Umuarama (ditado "Moarama") | | | | dono: previsto |
-| 20 | 🔎 Jandaia do Sul (ditado "Andaia do Sul") | | | | dono: anunciado |
-| 21 | 🔎 São José da Boa Vista, Prefeitura | | | | dono: anunciado |
-| 22 | 🔎 Cafelândia | | | |  |
-| 23 | 🔎 Califórnia | | | |  |
-| 24 | ✅ Campo Mourão | a confirmar | 01 a 21/12 | a confirmar | é uma seleção, não concurso; até R$ 10.374,76 |
-| 25 | 🔎 Santa Tereza do Oeste | | | |  |
-| 26 | 🔎 Maringá, Câmara | | | |  |
-| 76 | 🔎 Quatro Barras, Prefeitura | | | | dono: inscrições prorrogadas; conferir se é outro concurso além do da Câmara (nº 16) |
+| 18 | ✅ Loanda, Prefeitura | Instituto OMNI | sem edital | sem data | banca contratada em dezembro; 33 vagas em 35 cargos |
+| 19 | ✅ Umuarama (ditado "Moarama") | Instituto Unicampo | abertas em novembro; fim não conferido | 20/12/2026 (provável) | médicos generalistas, sem tempo hábil; nenhum outro concurso da prefeitura encontrado |
+| 20 | ✅ Jandaia do Sul (ditado "Andaia do Sul") | em contratação | sem edital | sem data | 135 vagas em 63 cargos; Prefeitura, Câmara e teste seletivo |
+| 21 | ⚠️ São José da Boa Vista, Prefeitura | própria prefeitura | até 15/12 | não encontrada | só achei processo seletivo para operário (13 vagas); pedir a fonte ao dono |
+| 22 | ✅ Cafelândia | Unioeste (COGEPS) | sem edital | sem data | 159 vagas em 46 cargos |
+| 23 | ⚠️ Califórnia | em licitação (sessão marcada para 22/07) | sem edital | sem data | mais de 100 vagas; resultado da licitação não encontrado |
+| 24 | ✅ Campo Mourão | sem banca | 01 a 21/12 | não tem prova | seleção por títulos e experiência; até R$ 10.374,76 |
+| 25 | ⚠️ Santa Tereza do Oeste | Instituto OMNI | encerradas em maio | maio/2026 | 3 vagas, já aplicado; nenhum concurso novo encontrado |
+| 26 | ✅ Maringá, Câmara | FADEP | sem edital | sem data | 10 vagas + CR; um site cita FGV, conferir no contrato |
+| 76 | ⚠️ Quatro Barras, Prefeitura | — | — | — | só achei o concurso da Câmara (nº 16), que reabriu até 21/12; o da Prefeitura é de 2025. Confirmar com o dono |
 
 ### Santa Catarina (18)
 | # | Concurso | Banca | Inscrições | Prova | Observação |
 |---|---|---|---|---|---|
-| 27 | 🔎 Penha | | | | dono: banca definida |
-| 28 | 🔎 Joinville, Prefeitura | | | |  |
+| 27 | ✅ Penha | IBAM | sem edital | sem data | concurso e processo seletivo; proposta prevê 40 questões (médio e superior) e 30 (fundamental) |
+| 28 | ✅ Joinville, Prefeitura | Instituto AOCP | sem edital | sem data | Guarda Municipal e Agente de Trânsito, 50 vagas + CR |
 | 29 | ✅ Curitibanos, Prefeitura | FAFIPA | 16/11 a 16/12 (último dia) | 31/01/2027 | até R$ 13.096,78 |
 | 30 | ✅ Águas Frias, Câmara | FAFIPA | 19/11 a 20/12 | 31/01/2027 | 3 vagas: Tesoureiro, Contador e Controle Interno |
 | 31 | ✅ Correia Pinto, Prefeitura | Legalle Concursos | reabertas de 08 a 27/12 | 30/01/2027 | professores e assistentes |
@@ -61,11 +61,11 @@ As datas e bancas vêm das notícias do PCI Concursos e de buscas, lidas em 16/1
 | 36 | ✅ Tijucas, Prefeitura | Univali | 24/11 a 05/01 | 31/01/2027 | dois concursos, até R$ 9.941,61 |
 | 37 | ✅ Santa Terezinha, Prefeitura | SC Treinamentos | 07/12 a 06/01 | a confirmar | concurso e processo seletivo, 57 vagas; prova prática do seletivo em 17/01 e do concurso em 31/01 |
 | 38 | ✅ Chapecó, Prefeitura | Instituto Objetiva | 07/12 a 07/01 | 14/02/2027 | 91 vagas, saúde e outras, até R$ 25.599,11 |
-| 39 | ✅ Major Gercino, Prefeitura | FURB | 08/12 a 07/01 | a confirmar | até R$ 5.000,00 |
+| 39 | ✅ Major Gercino, Prefeitura | FURB | 08/12 a 07/01 | 31/01/2027 | 5 vagas, até R$ 5.000,00 |
 | 40 | ✅ União do Oeste, Prefeitura | Instituto Fucap | 08/12 a 07/01 | 17/01/2027 | 10 vagas + CR |
 | 41 | ✅ Saudades, Prefeitura | Unioeste | 15/12 a 12/01 | 31/01/2027 | até R$ 7.414,38 |
-| 42 | ✅ Riqueza, Prefeitura | FAFIPA | 14/12 a 14/01 | a confirmar | concurso até R$ 7.602,60 e dois processos seletivos |
-| 43 | 🔎 Canelinha | | | |  |
+| 42 | ✅ Riqueza, Prefeitura | FAFIPA | 14/12 a 14/01 | 14/02/2027 | concurso até R$ 7.602,60 e dois processos seletivos |
+| 43 | ✅ Canelinha | FURB | encerradas em 15/12 | 10/01/2027 | 27 vagas |
 | 77 | ✅ Lages | IBAM | 07/12 a 14/01 | 14/02/2027 | processo seletivo 005/2026 (temporário), não é concurso |
 
 ### Rio Grande do Sul (9)
@@ -85,7 +85,7 @@ As datas e bancas vêm das notícias do PCI Concursos e de buscas, lidas em 16/1
 | # | Concurso | Banca | Inscrições | Prova | Observação |
 |---|---|---|---|---|---|
 | 53 | ✅ Santa Luzia-PB, Prefeitura | EDUCA-PB | 08/12 a 10/01 | 21/02/2027 | 168 vagas; a banca não é a FAFIPA |
-| 54 | 🔎 Mojuí dos Campos, Prefeitura | | | | o estado é o Pará |
+| 54 | ⚠️ Mojuí dos Campos, Prefeitura | — | — | — | nenhum concurso novo encontrado (o último é de 2015); pedir a fonte ao dono |
 | 55 | ✅ Simões Filho-BA, Câmara | Instituto Consulplan | 09/12 a 14/01 | 28/02/2027 | 3 vagas + CR |
 | 56 | ✅ Extrema-MG, Prefeitura | Instituto Consulplan | 10/02 a 11/03/2027 | 18 e 25/04/2027 | 474 vagas, até R$ 32 mil |
 | 57 | ✅ Barra do Garças-MT, Prefeitura | Selecon | 18/11 a 07/01 | 31/01/2027 | Educação (387 vagas) e médicos (6) |
@@ -124,6 +124,12 @@ As datas e bancas vêm das notícias do PCI Concursos e de buscas, lidas em 16/1
 | FAFIPA | caderno só com login na Área do Candidato; sem fonte pública até agora |
 | GL Consultoria | publica só gabarito |
 | Instituto OMNI | a sondar |
+| Consulplan | publica só gabarito (sonda de 13/12) |
+| Fundatec, IBAM, FEPESE, Consesp | site com captcha ou desafio contra robô; só por outra fonte (o JC tem alguns certames de FEPESE, Consesp, IBAM e Fundatec) |
+| Legalle | robots.txt proíbe coleta |
+| Unioeste | a página testada pede login; o JC tem 43 certames |
+| Objetiva | site em objetivas.selecao.net.br, ainda não testado |
+| AMEOSC, Univali, Consulpam, Unicampo, SC Treinamentos, EDUCA-PB, Univida, UniFil, Actio, Fucap, INQC, IGECS, FADEP, Instituto Legalle | a sondar, uma a uma |
 
 ## 5. O que falta depois da pesquisa
 1. O dono escolher quais concursos abrir primeiro, pela data da prova e pela banca.
