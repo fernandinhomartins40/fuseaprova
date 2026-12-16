@@ -42,7 +42,8 @@
  *
  * D74:
  *   pnpm --filter @fuse/api cli concurso:montar --concurso <slug> [--confirmar]
- *     Cria o concurso INATIVO, com a trilha de Palmital e os cargos do edital (@fuse/shared/montagens).
+ *     Cria o concurso INATIVO, com os cargos do edital (@fuse/shared/montagens) e sem trilha: quem a
+ *     monta é o `conteudo:aplicar --concurso <slug>`, só com as questões da banca.
  *     Sem --confirmar só mostra o que faria. Rodar de novo atualiza; concurso ativo é recusado.
  */
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
@@ -350,7 +351,7 @@ async function concursoMontar(args: string[]): Promise<void> {
   const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
   try {
     const r = await montarConcurso(conexao.db, values.concurso, new Date(), { gravar });
-    console.info(`${r.nome} (${r.criado ? `novo: ${r.unidades} unidades e ${r.secoes} seções` : 'já existia: dados atualizados'})`);
+    console.info(`${r.nome} (${r.criado ? 'novo' : 'já existia: dados atualizados'})`);
     console.info(`${r.cargosDoEdital.length} cargos do edital:\n  ${r.cargosDoEdital.join('\n  ')}`);
     console.info(gravar ? 'Gravado. O concurso está INATIVO.' : 'SIMULAÇÃO: nada foi gravado. Para gravar: --confirmar');
   } finally {

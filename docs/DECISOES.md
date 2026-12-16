@@ -812,6 +812,6 @@ O dono pediu o painel da apostila "idêntico à quantidade de funções" do supe
 
 ## D74. Abrir concurso por comando e uma banca por concurso (16/12/2026)
 - **Uma banca por concurso (decisão do dono):** o aluno só vê questões de prova da banca contratada para o concurso dele (Itapema = só FURB). Faltou material, busca-se mais prova da mesma banca; nunca se completa com outra. As autorais (lei e história locais) continuam valendo.
-- **`concurso:montar --concurso <slug> [--confirmar]`:** cria o concurso com a trilha clonada de Palmital, grava os cargos do edital e liga o modo edital, tudo numa transação. O concurso nasce **inativo**; quem abre é o dono, no painel. Sem `--confirmar` só simula. Rodar de novo atualiza, e concurso ativo é recusado.
+- **`concurso:montar --concurso <slug> [--confirmar]`:** cria o concurso, grava os cargos do edital e liga o modo edital, tudo numa transação. A trilha nasce vazia e o `conteudo:aplicar --concurso <slug>` a monta só com as questões da banca (clonar a de Palmital deixaria unidades em dobro). O concurso nasce **inativo**; quem abre é o dono, no painel. Sem `--confirmar` só simula. Rodar de novo atualiza, e concurso ativo é recusado.
 - **Dados:** `packages/shared/src/editais/<concurso>/montagem.ts`, registrados em `editais/montagens.ts`. O conteúdo programático sai do PDF pelo `gerar.py` do edital.
 - **Itapema (primeiro uso):** Informática entra no bloco de Conhecimentos Gerais, porque o app tem 4 blocos. Os 5 postos do Agente Comunitário de Saúde são um cargo só (o código do edital é o mesmo).
