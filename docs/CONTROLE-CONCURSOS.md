@@ -114,23 +114,34 @@ As datas e bancas vêm das notícias do PCI Concursos e de buscas, lidas em 16/1
 | 74 | Secretaria de Educação de MS | 🔎 dono: anunciado |
 | 75 | Petrobras | 🔎 dono: banca anunciada |
 
-## 4. Coleta de provas por banca
+## 4. Fontes de provas por banca
 
-| Banca | Situação |
-|---|---|
-| FURB | adaptador pronto em 16/12 no `fuseaprova-acervo`; em teste real, 19 certames com 400 cadernos no servidor liberado. Os antigos ficam num servidor cujo robots.txt proíbe coleta |
-| Selecon | já coletada |
-| FGV | já coletada |
-| Instituto AOCP | pelo JC Concursos (453 certames no catálogo) |
-| FAFIPA | caderno só com login na Área do Candidato; sem fonte pública até agora |
-| GL Consultoria | publica só gabarito |
-| Instituto OMNI | a sondar |
-| Consulplan | publica só gabarito (sonda de 13/12) |
-| Fundatec, IBAM, FEPESE, Consesp | site com captcha ou desafio contra robô; só por outra fonte (o JC tem alguns certames de FEPESE, Consesp, IBAM e Fundatec) |
-| Legalle | robots.txt proíbe coleta |
-| Unioeste | a página testada pede login; o JC tem 43 certames |
-| Objetiva | site em objetivas.selecao.net.br, ainda não testado |
-| AMEOSC, Univali, Consulpam, Unicampo, SC Treinamentos, EDUCA-PB, Univida, UniFil, Actio, Fucap, INQC, IGECS, FADEP, Instituto Legalle | a sondar, uma a uma |
+Pesquisa de 16/12/2026. "Site" = fonte oficial. JC = jcconcursos.com.br; EG = estudegratis.com.br (até 2019; total exibido na busca por banca); QC = PDFs do QConcursos achados por busca (a lista do site tem desafio contra robô). Nada foi baixado para o acervo nesta pesquisa, só amostras.
+
+| Banca | Site oficial | Outras fontes |
+|---|---|---|
+| AMEOSC | ameosc.selecao.net.br: 452 arquivos de caderno liberados (451 de 2026, 57 certames), zip com tipos 1 a 4, e gabarito definitivo. Outros 292 (2021 a 2026) no servidor proibido | EG 131 |
+| FURB | concursos.furb.br: 400 cadernos, 19 certames, adaptador pronto | EG 47, JC 5, QC |
+| Univali | univali.selecao.net.br: cerca de 107 cadernos liberados (2026) e gabaritos; 150 no servidor proibido | JC 24 (2013) |
+| Objetiva | objetivas.selecao.net.br: 43 cadernos ("Vistas de Provas") em 4 dos 60 certames mais novos, de 270. Parecem ficar pouco tempo no ar. O caderno proíbe reprodução sem autorização | EG 81 |
+| Selecon | selecon.selecao.net.br: 345 cadernos, já no catálogo | EG 47 |
+| FGV | conhecimento.fgv.br, já no catálogo | EG 1.312 |
+| Instituto AOCP | caderno não abriu para o coletor | JC 453 (2013 a 2016, no catálogo), EG 1.148 + 358 |
+| FEPESE | captcha | EG 965, JC 20, QC 2025 |
+| Fundatec | desafio contra robô | EG 321, JC 5, QC 2025 |
+| Consulpam | consulpam.selecao.net.br: 283 arquivos, todos no servidor proibido | EG 173 |
+| FAFIPA | só gabarito; caderno com login | EG 69, JC 13 (2015), QC 2025 e 2026 |
+| Unioeste | lista pede login, mas PDFs diretos em unioeste.br/cogeps/arquivos abrem (Foz 2018 conferido) | JC 43, EG 17 |
+| Consulplan | só gabarito | EG 34, JC 13 (TRE 2017) |
+| Consesp | captcha | JC 28, EG 16 |
+| IBAM | ibam-concursos.org.br: só gabarito (o site de SP proíbe robôs de IA) | EG 10, JC 2 |
+| EDUCA-PB | educapb.selecao.net.br: gabaritos e 1 prova (ACS Cajazeiras 2026) | JC "educa" 35, a confirmar se é a mesma |
+| Legalle Concursos | só gabarito | QC 2026 |
+| Instituto UniFil | site não respondeu | QC 2025 |
+| Univida | só gabarito | QC 2024 |
+| Fucap | captcha | QC 2025 (visto só gabarito) |
+| OMNI, Unicampo, Instituto Legalle, Actio, SC Treinamentos, INQC, GL, Patativa | só gabarito nas páginas lidas | nenhuma encontrada |
+| IGECS, FADEP | sem acesso ao conteúdo | nenhuma encontrada |
 
 ## 5. O que falta depois da pesquisa
 1. O dono escolher quais concursos abrir primeiro, pela data da prova e pela banca.
