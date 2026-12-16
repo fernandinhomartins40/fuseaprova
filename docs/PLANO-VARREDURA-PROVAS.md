@@ -34,7 +34,7 @@ No máximo 2 agentes ao mesmo tempo.
 | Rodada | Bancas | Concursos | Situação |
 |---|---|---|---|
 | 1 | FURB e FEPESE | 42 | em andamento |
-| 1 | AMEOSC | 82 | em andamento |
+| 1 | AMEOSC | 82 | feito: 81 achados no site oficial; lista para baixar no navegador em docs/AMEOSC-BAIXAR.md |
 | 2 | Objetiva | 122 | a fazer |
 | 2 | Selecon | 37 | a fazer |
 | 3 | Access, Univida, Gama, Univali e FAFIPA | 67 | a fazer |
