@@ -49,7 +49,7 @@ Por que dá para vender sem esvaziar a base: as questões que passam das 8 por a
 
 ## Ordem sugerida
 1. Até 18/12, antes de vender: a base enxuta (até 8 por assunto).
-2. Logo depois: os pacotes de simulados, a vitrine e a venda no Pix.
+2. Logo depois: os pacotes de simulados, a vitrine e a venda no Pix. **Feito (D72, etapa 2).**
 3. Até 22/01/2027: o Intensivão e o combo.
 
 ## Decisões do dono (15/12/2026)

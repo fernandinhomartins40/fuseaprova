@@ -1,7 +1,8 @@
 /**
  * API simulada em memória (um aluno só) para `pnpm --filter @fuse/apostila dev:mock` e para os
  * testes. Segue os contratos de ROTAS: cada resposta é conferida com o schema da rota.
- * Atalhos: GET /api/__mock/pagar confirma o Pix; GET /api/__mock/reset volta ao começo.
+ * Atalhos: GET /api/__mock/pagar confirma o Pix; /api/__mock/pagar-loja, o Pix do pacote de 10
+ * simulados; GET /api/__mock/reset volta ao começo.
  * Não é usada em produção.
  */
 import type { IncomingMessage, ServerResponse } from 'node:http';
@@ -50,6 +51,11 @@ const novoEstado = () => ({
   cargo: null as (typeof CARGOS)[number] | null,
   pixEm: null as number | null,
   marcas: new Map<string, 'acertou' | 'errou'>(),
+  // D72: loja e simulados
+  creditos: 0,
+  pixLojaEm: null as number | null,
+  lojaPago: false,
+  simulado: null as null | { modo: 'prova' | 'treino'; respostas: Record<string, 'A' | 'B' | null>; entregue: boolean },
 });
 let estado = novoEstado();
 export const reiniciar = () => (estado = novoEstado());
@@ -123,6 +129,11 @@ export function simular(metodo: string, caminhoCompleto: string, corpo: unknown)
 
   if (k === 'GET /__mock/pagar') {
     estado.comprado = true;
+    return { status: 200, corpo: { ok: true } };
+  }
+  if (k === 'GET /__mock/pagar-loja') {
+    estado.lojaPago = true;
+    estado.creditos += 10;
     return { status: 200, corpo: { ok: true } };
   }
   if (k === 'GET /__mock/reset') {
@@ -204,7 +215,170 @@ export function simular(metodo: string, caminhoCompleto: string, corpo: unknown)
   }
   if (k === 'POST /apostila/responder')
     return corrigir(corpo as { questaoId: string; letra: string });
+  const loja = lojaESimulados(k, corpo);
+  if (loja) return loja;
   return erro(404, 'Rota não encontrada.', 'nao_encontrado');
+}
+
+const SIM_ID = id(60);
+const questaoSimulado = (q: QuestaoMock) => ({
+  id: q.id,
+  origem: 'autoral' as const,
+  chipOrigem: 'Questão autoral',
+  provaOrigem: null,
+  disciplina: DISC,
+  assunto: { id: MATERIAS[0]!.id, nome: MATERIAS[0]!.nome },
+  dificuldade: 1,
+  textoApoio: null,
+  enunciado: q.enunciado,
+  alternativas: ALTERNATIVAS,
+  temDica: false,
+  aula: null,
+  videoaula: null,
+  revisao: false,
+});
+const DIST = { portugues: 2, matematica: 0, gerais: 0, especificos: 0 };
+
+function simuladoAtual() {
+  const s = estado.simulado!;
+  const base = { id: SIM_ID, cargo: { id: CARGOS[0]!.id, nome: CARGOS[0]!.nome }, modo: s.modo, iniciadoEm: agora() };
+  if (!s.entregue) {
+    return {
+      ...base,
+      estado: 'andamento' as const,
+      terminaEm: new Date(Date.now() + 4 * 3600_000).toISOString(),
+      agora: agora(),
+      msRestantes: 4 * 3600_000,
+      distribuicao: DIST,
+      questoes: QUESTOES.map((q, i) => ({ numero: i + 1, bloco: 'portugues' as const, questao: questaoSimulado(q) })),
+      respostas: Object.fromEntries(Object.entries(s.respostas).map(([k, v]) => [k, { letra: v, revisarDepois: false }])),
+    };
+  }
+  const corrigidas = QUESTOES.map((q, i) => {
+    const resposta = s.respostas[q.id] ?? null;
+    return {
+      numero: i + 1,
+      bloco: 'portugues' as const,
+      questao: questaoSimulado(q),
+      resposta,
+      acertou: resposta === q.gabarito,
+      anulada: false,
+      gabarito: q.gabarito,
+      explicacao: q.explicacao,
+      dicaBolso: null,
+    };
+  });
+  const acertos = corrigidas.filter((c) => c.acertou).length;
+  return {
+    ...base,
+    estado: 'entregue' as const,
+    situacao: 'corrigido' as const,
+    respondidas: Object.values(s.respostas).filter(Boolean).length,
+    recompensa: false,
+    refeito: false,
+    entregueEm: agora(),
+    entregaAutomatica: false,
+    tempoGastoMs: 600_000,
+    pontos: acertos * 2,
+    pontosMaximos: 4,
+    percentual: acertos * 50,
+    aprovado: acertos >= 1,
+    selo: acertos >= 1 ? 'APROVADO' : 'ABAIXO DO MÍNIMO',
+    acertos,
+    totalQuestoes: 2,
+    porBloco: [{ bloco: 'portugues' as const, nome: 'Português', questoes: 2, acertos, pontos: acertos * 2, pontosMaximos: 4 }],
+    xpGanho: 0,
+    questoes: corrigidas,
+  };
+}
+
+/** D72: /apostila/loja/* e /apostila/simulados/* (o aluno já pagou a apostila). */
+function lojaESimulados(k: string, corpo: unknown) {
+  if (k === 'GET /apostila/loja') {
+    return ok('apostilaLoja', {
+      creditos: estado.creditos,
+      intensivo: false,
+      produtos: [
+        { produto: 'apostila_simulados_10', nome: '10 simulados', descricao: 'Provas no formato da banca.', precoCentavos: 2900, comprado: estado.lojaPago },
+        { produto: 'apostila_simulados_20', nome: '20 simulados', descricao: 'O dobro de provas.', precoCentavos: 4900, comprado: false },
+        { produto: 'apostila_simulados_30', nome: '30 simulados', descricao: 'O melhor preço por simulado.', precoCentavos: 6700, comprado: false },
+      ],
+    });
+  }
+  if (/^POST \/apostila\/loja\/[a-z_0-9]+\/pix$/.test(k)) {
+    estado.pixLojaEm ??= Date.now();
+    return ok('apostilaLojaPix', {
+      pedidoId: id(51),
+      valorCentavos: 2900,
+      imagem: imagemPng,
+      payload: '00020126580014br.gov.bcb.pix0136mock-apostila-simulados-10520400005303986540529.005802BR',
+      expiraEm: new Date(Date.now() + 3600_000).toISOString(),
+      status: 'pendente',
+    });
+  }
+  if (/^GET \/apostila\/loja\/[a-z_0-9]+\/status$/.test(k)) {
+    return ok('apostilaLojaStatus', {
+      comprado: estado.lojaPago,
+      status: estado.lojaPago ? 'pago' : estado.pixLojaEm ? 'pendente' : 'nenhum',
+      pedidoId: estado.pixLojaEm ? id(51) : null,
+      expiraEm: null,
+      pagoEm: estado.lojaPago ? agora() : null,
+      expirado: false,
+      valorCentavos: 2900,
+    });
+  }
+  if (k === 'GET /apostila/simulados') {
+    const s = estado.simulado;
+    const atual = s ? simuladoAtual() : null;
+    return ok('apostilaSimulados', {
+      emAndamento:
+        atual?.estado === 'andamento'
+          ? { id: SIM_ID, terminaEm: atual.terminaEm, cargo: atual.cargo, modo: atual.modo, msRestantes: atual.msRestantes }
+          : null,
+      itens:
+        atual?.estado === 'entregue'
+          ? [
+              {
+                id: SIM_ID,
+                cargo: atual.cargo,
+                modo: atual.modo,
+                situacao: 'corrigido',
+                respondidas: atual.respondidas,
+                iniciadoEm: atual.iniciadoEm,
+                entregueEm: atual.entregueEm,
+                pontos: atual.pontos,
+                percentual: atual.percentual,
+                aprovado: atual.aprovado,
+                acertos: atual.acertos,
+                totalQuestoes: 2,
+                tempoGastoMs: atual.tempoGastoMs,
+                refeito: false,
+              },
+            ]
+          : [],
+    });
+  }
+  if (k === 'POST /apostila/simulados') {
+    if (estado.simulado && !estado.simulado.entregue) return ok('apostilaSimuladoCriar', simuladoAtual());
+    if (estado.creditos < 1) return erro(409, 'Seus simulados acabaram. Compre um pacote para continuar treinando.', 'sem_creditos');
+    estado.creditos -= 1;
+    estado.simulado = { modo: (corpo as { modo?: 'prova' | 'treino' })?.modo ?? 'prova', respostas: {}, entregue: false };
+    return ok('apostilaSimuladoCriar', simuladoAtual());
+  }
+  if (!estado.simulado || !k.includes(`/apostila/simulados/${SIM_ID}`)) return null;
+  if (k === `GET /apostila/simulados/${SIM_ID}`) return ok('apostilaSimulado', simuladoAtual());
+  if (k === `PUT /apostila/simulados/${SIM_ID}/resposta`) {
+    const c = corpo as { questaoId: string; letra: 'A' | 'B' | null };
+    estado.simulado.respostas[c.questaoId] = c.letra;
+    const emBranco = QUESTOES.filter((q) => !estado.simulado!.respostas[q.id]).length;
+    return ok('apostilaSimuladoResposta', { ok: true, msRestantes: 4 * 3600_000, emBranco });
+  }
+  if (k === `POST /apostila/simulados/${SIM_ID}/sinal`) return ok('apostilaSimuladoSinal', { msRestantes: 4 * 3600_000 });
+  if (k === `POST /apostila/simulados/${SIM_ID}/entregar`) {
+    estado.simulado.entregue = true;
+    return ok('apostilaSimuladoEntregar', simuladoAtual());
+  }
+  return null;
 }
 
 /** Adaptador Node (middleware do Vite). */

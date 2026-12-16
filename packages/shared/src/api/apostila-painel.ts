@@ -31,6 +31,8 @@ export const PainelResumoResposta = z.object({
   ativos7d: z.number().int(),
   respostas: z.number().int(),
   acertos: z.number().int(),
+  /** D72: vendas pagas de cada extra (pacotes de simulados, intensivão, combo); a receita já as soma. */
+  extras: z.array(z.object({ nome: z.string(), vendas: z.number().int(), receitaCentavos: z.number().int() })),
   /** Os últimos 14 dias (São Paulo), do mais antigo para o mais novo. */
   dias: z.array(z.object({ dia: z.string(), cadastros: z.number().int(), pagos: z.number().int() })),
 });
@@ -67,6 +69,7 @@ export const PainelAlunoFicha = z.object({
   pedidos: z.array(
     z.object({
       id: Uuid,
+      produto: z.string(),
       valorCentavos: z.number().int(),
       status: z.string(),
       metodo: z.string(),
@@ -84,6 +87,8 @@ export const PainelPagamento = z.object({
   alunoId: Uuid,
   aluno: z.string(),
   email: z.string(),
+  /** Nome do produto: "Apostila" ou o extra (D72). */
+  produto: z.string(),
   valorCentavos: z.number().int(),
   status: z.string(),
   metodo: z.string(),

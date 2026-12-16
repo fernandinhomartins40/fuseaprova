@@ -98,3 +98,89 @@ export const ApostilaResponderResposta = z.object({
   explicacao: z.string(),
 });
 export type ApostilaResponderResposta = z.infer<typeof ApostilaResponderResposta>;
+
+/* ------------------------------------------------------- D72: produtos extras (loja da apostila) */
+
+export const PRODUTOS_EXTRAS_APOSTILA = [
+  'apostila_simulados_10',
+  'apostila_simulados_20',
+  'apostila_simulados_30',
+  'apostila_intensivo',
+  'apostila_combo',
+] as const;
+export type ProdutoExtraApostila = (typeof PRODUTOS_EXTRAS_APOSTILA)[number];
+export const ZProdutoExtraApostila = z.enum(PRODUTOS_EXTRAS_APOSTILA);
+export const ehExtraApostila = (p: string): p is ProdutoExtraApostila =>
+  (PRODUTOS_EXTRAS_APOSTILA as readonly string[]).includes(p);
+
+/**
+ * Catálogo dos extras. `creditos` = simulados que o pedido pago dá; `intensivo` = libera o
+ * Intensivão. Pacotes de simulados podem ser comprados de novo (os créditos somam); intensivão e
+ * combo, uma vez. Preço padrão em centavos; o servidor lê o valor editável `preco_<produto>`.
+ */
+export const CATALOGO_EXTRAS_APOSTILA: Record<
+  ProdutoExtraApostila,
+  { nome: string; descricao: string; creditos: number; intensivo: boolean; precoPadrao: number }
+> = {
+  apostila_simulados_10: {
+    nome: '10 simulados',
+    descricao: 'Provas no formato da banca, do seu cargo, com tempo, nota e gabarito comentado.',
+    creditos: 10,
+    intensivo: false,
+    precoPadrao: 2900,
+  },
+  apostila_simulados_20: {
+    nome: '20 simulados',
+    descricao: 'O dobro de provas para treinar o ritmo até o dia da prova.',
+    creditos: 20,
+    intensivo: false,
+    precoPadrao: 4900,
+  },
+  apostila_simulados_30: {
+    nome: '30 simulados',
+    descricao: 'Uma prova a cada dois dias até fevereiro. O melhor preço por simulado.',
+    creditos: 30,
+    intensivo: false,
+    precoPadrao: 6700,
+  },
+  apostila_intensivo: {
+    nome: 'Intensivão Palmital',
+    descricao: 'Reta final de 30 dias: plano do dia, foco no que mais cai e caderno de erros.',
+    creditos: 0,
+    intensivo: true,
+    precoPadrao: 6700,
+  },
+  apostila_combo: {
+    nome: 'Combo reta final',
+    descricao: 'Intensivão Palmital + 20 simulados.',
+    creditos: 20,
+    intensivo: true,
+    precoPadrao: 9700,
+  },
+};
+
+/** Pacote de simulados pode ser comprado de novo; intensivão e combo, uma vez só. */
+export const produtoRepetivel = (p: ProdutoExtraApostila): boolean => !CATALOGO_EXTRAS_APOSTILA[p].intensivo;
+
+export function descricaoCobrancaExtraApostila(p: ProdutoExtraApostila): string {
+  return `Apostila Certa: ${CATALOGO_EXTRAS_APOSTILA[p].nome}`;
+}
+
+export const ProdutoParams = z.object({ produto: ZProdutoExtraApostila });
+
+export const ApostilaLojaResposta = z.object({
+  /** Simulados que ainda dá para começar (pagos menos os já começados). */
+  creditos: z.number().int(),
+  intensivo: z.boolean(),
+  produtos: z.array(
+    z.object({
+      produto: ZProdutoExtraApostila,
+      nome: z.string(),
+      descricao: z.string(),
+      precoCentavos: z.number().int(),
+      /** Intensivão ou combo já pago (não aparece para comprar de novo). */
+      comprado: z.boolean(),
+    }),
+  ),
+});
+export type ApostilaLojaResposta = z.infer<typeof ApostilaLojaResposta>;

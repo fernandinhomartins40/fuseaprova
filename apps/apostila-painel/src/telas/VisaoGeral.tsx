@@ -37,7 +37,7 @@ export function VisaoGeral() {
           cor="laranja"
           rotulo="Receita"
           valor={reais(r.receitaCentavos)}
-          detalhe={`${r.pagos} ${r.pagos === 1 ? 'venda' : 'vendas'}`}
+          detalhe={`${r.pagos} ${r.pagos === 1 ? 'apostila' : 'apostilas'} e ${r.extras.reduce((s, e) => s + e.vendas, 0)} extras`}
         />
         <Kpi
           cor="azul"
@@ -70,6 +70,27 @@ export function VisaoGeral() {
           detalhe={`${pct(r.acertos, r.respostas)} de acerto`}
         />
       </div>
+      <section className="cartao" aria-labelledby="extras-titulo">
+        <h2 id="extras-titulo">Vendas dentro da apostila</h2>
+        <table className="tabela">
+          <thead>
+            <tr>
+              <th scope="col">Produto</th>
+              <th scope="col">Vendas</th>
+              <th scope="col">Receita</th>
+            </tr>
+          </thead>
+          <tbody>
+            {r.extras.map((e) => (
+              <tr key={e.nome}>
+                <td data-rotulo="Produto">{e.nome}</td>
+                <td data-rotulo="Vendas">{e.vendas}</td>
+                <td data-rotulo="Receita">{reais(e.receitaCentavos)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
       <section className="cartao" aria-labelledby="dias-titulo">
         <h2 id="dias-titulo">Últimos 14 dias</h2>
         <p className="legenda">

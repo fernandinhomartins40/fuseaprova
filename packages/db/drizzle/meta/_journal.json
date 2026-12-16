@@ -232,6 +232,13 @@
       "when": 1797326707744,
       "tag": "0032_intensivo_bloco",
       "breakpoints": true
+    },
+    {
+      "idx": 33,
+      "version": "7",
+      "when": 1797380347204,
+      "tag": "0033_apostila_produtos",
+      "breakpoints": true
     }
   ]
 }

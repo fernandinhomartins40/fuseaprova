@@ -14,11 +14,13 @@ import {
   type CupomConsultaResposta,
   type PixResposta,
   type StatusPagamentoResposta,
+  CATALOGO_EXTRAS_APOSTILA,
+  ehExtraApostila,
 } from '@fuse/shared/api';
 import type { Deps, Usuario } from '../contexto.js';
 import { ErroHttp, falha } from '../http/erros.js';
 import { emailApostilasLiberadas, emailBoasVindas, emailReembolso } from '../integracoes/email.js';
-import { emailApostilaLiberada, emailApostilaReembolso } from '../integracoes/emailApostila.js';
+import { emailApostilaExtraLiberado, emailApostilaLiberada, emailApostilaReembolso } from '../integracoes/emailApostila.js';
 import { lerDataAsaas, removerCobrancaAsaas } from '../integracoes/asaas.js';
 import { concursoAbertoPorId, liberarConcurso, precoDoConcurso, revogarConcurso } from './concursos.js';
 import { cupomValido, descricaoCupom, garantirReservaCupom, precoComCupom, type FormaCupom } from './precos.js';
@@ -427,6 +429,19 @@ export function idRecibo(p: Pick<Pedido, 'id' | 'asaasPaymentId' | 'metodo'>): s
 
 /** E-mail de confirmação com o recibo (boas-vindas). Usado no webhook, no manual e no reenvio. */
 export function enviarEmailConfirmacao(deps: Deps, pedido: Pedido, usuario: Usuario): void {
+  if (ehExtraApostila(pedido.produto)) {
+    deps.enviarEmail(
+      emailApostilaExtraLiberado(deps.config, {
+        nome: usuario.nome,
+        email: usuario.email,
+        produtoNome: CATALOGO_EXTRAS_APOSTILA[pedido.produto].nome,
+        valorCentavos: pedido.valorCentavos,
+        pagoEm: pedido.pagoEm ?? pedido.criadoEm,
+        cobrancaId: idRecibo(pedido),
+      }),
+    );
+    return;
+  }
   if (pedido.produto === 'apostila_online') {
     deps.enviarEmail(
       emailApostilaLiberada(deps.config, {
@@ -590,13 +605,14 @@ export async function estornarPagamento(deps: Deps, paymentId: string, agora: Da
   if (!resultado) return false;
   const { pedido: pe, usuario: us } = resultado;
   if (us.excluidoEm) return true;
-  if (pe.produto === 'apostila_online') {
+  if (pe.produto === 'apostila_online' || ehExtraApostila(pe.produto)) {
     deps.enviarEmail(
       emailApostilaReembolso(deps.config, {
         nome: us.nome,
         email: us.email,
         valorCentavos: pe.valorCentavos,
         cobrancaId: paymentId,
+        ...(ehExtraApostila(pe.produto) ? { produtoNome: CATALOGO_EXTRAS_APOSTILA[pe.produto].nome } : {}),
       }),
     );
   } else {

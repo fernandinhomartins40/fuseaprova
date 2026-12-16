@@ -113,7 +113,17 @@ export const METODOS_PEDIDO = ['asaas', 'manual'] as const;
 export type MetodoPedido = (typeof METODOS_PEDIDO)[number];
 
 /** D34: o que o pedido compra: o preparatório de um concurso, as 4 apostilas em PDF ou a apostila online (2ª marca). */
-export const PRODUTOS_PEDIDO = ['concurso', 'apostilas', 'apostila_online'] as const;
+/** D72: os extras da Apostila Certa (pacotes de simulados, intensivão e combo) são pedidos próprios. */
+export const PRODUTOS_PEDIDO = [
+  'concurso',
+  'apostilas',
+  'apostila_online',
+  'apostila_simulados_10',
+  'apostila_simulados_20',
+  'apostila_simulados_30',
+  'apostila_intensivo',
+  'apostila_combo',
+] as const;
 export type ProdutoPedido = (typeof PRODUTOS_PEDIDO)[number];
 
 /** Plano da 2ª marca: de qual marca é a conta. A conta de uma marca não entra na outra. */

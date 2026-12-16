@@ -5,7 +5,7 @@
 import { createHash } from 'node:crypto';
 import { and, desc, eq, gt, gte, ilike, inArray, isNull, or, sql } from 'drizzle-orm';
 import { schema } from '@fuse/db';
-import type { PainelAluno, PainelAlunoFicha, PainelResumoResposta } from '@fuse/shared/api';
+import { CATALOGO_EXTRAS_APOSTILA, ehExtraApostila, PRODUTOS_EXTRAS_APOSTILA, type PainelAluno, type PainelAlunoFicha, type PainelResumoResposta } from '@fuse/shared/api';
 import { falha } from '../http/erros.js';
 import { dataSql, type Db } from '../util.js';
 import { gerarHashSenha } from './senhas.js';
@@ -13,6 +13,9 @@ import { gerarHashSenha } from './senhas.js';
 const { usuarios, pedidos, apostilaRespostas, cargos, questoes, disciplinas, redefinicoesSenha } = schema;
 const DIA_MS = 86_400_000;
 const PRODUTO = 'apostila_online' as const;
+/** A apostila e os extras vendidos dentro dela (D72): o que entra na receita, nos pagamentos e na ficha. */
+const DA_MARCA = inArray(pedidos.produto, [PRODUTO, ...PRODUTOS_EXTRAS_APOSTILA]);
+const nomeProduto = (p: string) => (ehExtraApostila(p) ? CATALOGO_EXTRAS_APOSTILA[p].nome : 'Apostila');
 const doAluno = and(eq(usuarios.marca, 'apostila'), eq(usuarios.papel, 'aluno'), isNull(usuarios.excluidoEm));
 const n = sql<number>`count(*)::int`;
 const iso = (d: Date | null) => (d ? d.toISOString() : null);
@@ -32,7 +35,7 @@ export function situacaoDe(ps: PedidoAluno[]): Pick<PainelAluno, 'situacao' | 'p
 export async function resumoPainel(db: Db, agora: Date): Promise<PainelResumoResposta> {
   const desde7 = new Date(agora.getTime() - 7 * DIA_MS);
   const desde14 = new Date(agora.getTime() - 14 * DIA_MS);
-  const [[alunos], [pg], [resp], [ativos], cad14, pag14] = await Promise.all([
+  const [[alunos], [pg], [resp], [ativos], cad14, pag14, extras, [receita]] = await Promise.all([
     db
       .select({ total: n, novos: sql<number>`count(*) filter (where ${usuarios.criadoEm} >= ${dataSql(desde7)})::int` })
       .from(usuarios)
@@ -59,6 +62,15 @@ export async function resumoPainel(db: Db, agora: Date): Promise<PainelResumoRes
       .select({ em: pedidos.pagoEm })
       .from(pedidos)
       .where(and(eq(pedidos.produto, PRODUTO), eq(pedidos.status, 'pago'), gt(pedidos.valorCentavos, 0), gte(pedidos.pagoEm, desde14))),
+    db
+      .select({ produto: pedidos.produto, vendas: n, receita: sql<number>`coalesce(sum(${pedidos.valorCentavos}), 0)::int` })
+      .from(pedidos)
+      .where(and(inArray(pedidos.produto, [...PRODUTOS_EXTRAS_APOSTILA]), eq(pedidos.status, 'pago')))
+      .groupBy(pedidos.produto),
+    db
+      .select({ total: sql<number>`coalesce(sum(${pedidos.valorCentavos}), 0)::int` })
+      .from(pedidos)
+      .where(and(DA_MARCA, eq(pedidos.status, 'pago'))),
   ]);
   const dias = Array.from({ length: 14 }, (_, i) => ({ dia: diaSP(new Date(agora.getTime() - (13 - i) * DIA_MS)), cadastros: 0, pagos: 0 }));
   const porDia = new Map(dias.map((d) => [d.dia, d]));
@@ -74,13 +86,17 @@ export async function resumoPainel(db: Db, agora: Date): Promise<PainelResumoRes
     alunos: alunos!.total,
     pagos: pg!.pagos,
     contasTeste: pg!.teste,
-    receitaCentavos: pg!.receita,
+    receitaCentavos: receita!.total,
     pixPendentes: pg!.pendentes,
     cadastros7d: alunos!.novos,
     pagos7d: pg!.pagos7d,
     ativos7d: ativos!.n,
     respostas: resp!.total,
     acertos: resp!.acertos,
+    extras: PRODUTOS_EXTRAS_APOSTILA.map((p) => {
+      const e = extras.find((x) => x.produto === p);
+      return { nome: nomeProduto(p), vendas: e?.vendas ?? 0, receitaCentavos: e?.receita ?? 0 };
+    }),
     dias,
   };
 }
@@ -144,7 +160,7 @@ export async function fichaPainel(db: Db, id: string): Promise<PainelAlunoFicha>
   if (!u) throw falha('nao_encontrado', 'Aluno não encontrado.');
   const [[aluno], ps, ds] = await Promise.all([
     montarAlunos(db, [u]),
-    db.select().from(pedidos).where(and(eq(pedidos.produto, PRODUTO), eq(pedidos.usuarioId, id))).orderBy(desc(pedidos.criadoEm)),
+    db.select().from(pedidos).where(and(DA_MARCA, eq(pedidos.usuarioId, id))).orderBy(desc(pedidos.criadoEm)),
     db
       .select({ nome: disciplinas.nome, respostas: n, acertos: sql<number>`count(*) filter (where ${apostilaRespostas.acertou})::int` })
       .from(apostilaRespostas)
@@ -158,6 +174,7 @@ export async function fichaPainel(db: Db, id: string): Promise<PainelAlunoFicha>
     aluno: aluno!,
     pedidos: ps.map((p) => ({
       id: p.id,
+      produto: nomeProduto(p.produto),
       valorCentavos: p.valorCentavos,
       status: p.status,
       metodo: p.metodo,
@@ -175,6 +192,7 @@ export async function pagamentosPainel(db: Db) {
       alunoId: pedidos.usuarioId,
       aluno: usuarios.nome,
       email: usuarios.email,
+      produto: pedidos.produto,
       valorCentavos: pedidos.valorCentavos,
       status: pedidos.status,
       metodo: pedidos.metodo,
@@ -183,10 +201,10 @@ export async function pagamentosPainel(db: Db) {
     })
     .from(pedidos)
     .innerJoin(usuarios, eq(usuarios.id, pedidos.usuarioId))
-    .where(eq(pedidos.produto, PRODUTO))
+    .where(DA_MARCA)
     .orderBy(desc(pedidos.criadoEm))
     .limit(500);
-  return { pagamentos: ps.map((p) => ({ ...p, criadoEm: p.criadoEm.toISOString(), pagoEm: iso(p.pagoEm) })) };
+  return { pagamentos: ps.map((p) => ({ ...p, produto: nomeProduto(p.produto), criadoEm: p.criadoEm.toISOString(), pagoEm: iso(p.pagoEm) })) };
 }
 
 const hashToken = (t: string) => createHash('sha256').update(t).digest('hex');

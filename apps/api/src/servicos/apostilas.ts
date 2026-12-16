@@ -16,6 +16,11 @@ import {
   PRECO_APOSTILAS_CENTAVOS,
   referenciaExterna,
   STATUS_ASAAS_PAGO,
+  CATALOGO_EXTRAS_APOSTILA,
+  descricaoCobrancaExtraApostila,
+  ehExtraApostila,
+  produtoRepetivel,
+  type ProdutoExtraApostila,
   type ApostilasPixResposta,
   type ApostilasStatusResposta,
 } from '@fuse/shared/api';
@@ -28,17 +33,22 @@ import { iso, isoOuNull, type Db } from '../util.js';
 const { pedidos, usuarios, apostilasDownloads, configuracoes } = schema;
 
 /** Os produtos vendidos por este Pix (sem concurso). */
-export type ProdutoApostila = 'apostilas' | 'apostila_online';
+export type ProdutoApostila = 'apostilas' | 'apostila_online' | ProdutoExtraApostila;
 
 /** Chave da tabela `configuracoes` com o preço da apostila online (centavos). */
 export const CHAVE_PRECO_APOSTILA_ONLINE = 'preco_apostila_online';
 
-/** Preço do produto: o das apostilas em PDF é fixo; o da apostila online vem da configuração. */
+/** Chave do preço editável de cada produto da apostila online (D72: `preco_<produto>`). */
+export const chavePrecoApostila = (p: Exclude<ProdutoApostila, 'apostilas'>): string =>
+  p === 'apostila_online' ? CHAVE_PRECO_APOSTILA_ONLINE : `preco_${p}`;
+
+/** Preço do produto: o das apostilas em PDF é fixo; os da apostila online vêm da configuração. */
 export async function precoDoProduto(db: Db, produto: ProdutoApostila): Promise<number> {
   if (produto === 'apostilas') return PRECO_APOSTILAS_CENTAVOS;
-  const [c] = await db.select({ valor: configuracoes.valor }).from(configuracoes).where(eq(configuracoes.chave, CHAVE_PRECO_APOSTILA_ONLINE));
+  const [c] = await db.select({ valor: configuracoes.valor }).from(configuracoes).where(eq(configuracoes.chave, chavePrecoApostila(produto)));
   const v = c?.valor;
-  return typeof v === 'number' && Number.isInteger(v) && v > 0 ? v : PRECO_APOSTILA_ONLINE_CENTAVOS;
+  if (typeof v === 'number' && Number.isInteger(v) && v > 0) return v;
+  return produto === 'apostila_online' ? PRECO_APOSTILA_ONLINE_CENTAVOS : CATALOGO_EXTRAS_APOSTILA[produto].precoPadrao;
 }
 
 /** Downloads por aluno em 24 h (4 volumes, com folga para baixar de novo em outro aparelho). */
@@ -80,7 +90,11 @@ export async function gerarPixApostilas(
   const resultado = await umPorAluno(usuario.id, async () => {
     const [u] = await db.select().from(usuarios).where(eq(usuarios.id, usuario.id));
     if (!u) throw falha('nao_autenticado');
-    if (await comprouApostilas(db, u.id, produto)) throw falha('conflito', 'Suas apostilas já estão liberadas.');
+    // D72: pacote de simulados pode ser comprado de novo (os créditos somam).
+    const repete = ehExtraApostila(produto) && produtoRepetivel(produto);
+    if (!repete && (await comprouApostilas(db, u.id, produto))) {
+      throw falha('conflito', ehExtraApostila(produto) ? 'Você já comprou este produto.' : 'Suas apostilas já estão liberadas.');
+    }
     const [pendente] = await db
       .select()
       .from(pedidos)
@@ -109,7 +123,7 @@ export async function gerarPixApostilas(
           deps.log.warn({ pedidoId: pendente.id, erro: e.message }, 'pix das apostilas substituído não foi removido no asaas');
         });
         const [agoraPedido] = await db.select({ status: pedidos.status }).from(pedidos).where(eq(pedidos.id, pendente.id));
-        if (agoraPedido?.status === 'pago') throw falha('conflito', 'Suas apostilas já estão liberadas.');
+        if (agoraPedido?.status === 'pago') throw falha('conflito', 'Este Pix acabou de ser pago. Atualize a página.');
       }
     }
     if (!u.cpf || !u.celular) throw falha('pix_indisponivel');
@@ -124,7 +138,7 @@ export async function gerarPixApostilas(
           email: u.email,
           mobilePhone: u.celular,
           externalReference: ref,
-          ...(produto === 'apostila_online' ? { notificationDisabled: true } : {}),
+          ...(produto !== 'apostilas' ? { notificationDisabled: true } : {}),
         });
         customerId = c.id;
         await db.update(usuarios).set({ asaasCustomerId: customerId }).where(eq(usuarios.id, u.id));
@@ -134,7 +148,12 @@ export async function gerarPixApostilas(
         billingType: 'PIX',
         value: centavosParaReais(preco),
         dueDate: somarDias(diaSP(agora), 1),
-        description: produto === 'apostilas' ? descricaoCobrancaApostilas() : descricaoCobrancaApostilaOnline(),
+        description:
+          produto === 'apostilas'
+            ? descricaoCobrancaApostilas()
+            : produto === 'apostila_online'
+              ? descricaoCobrancaApostilaOnline()
+              : descricaoCobrancaExtraApostila(produto),
         externalReference: ref,
       });
       const qr = await asaas.qrCodePix(cobranca.id);

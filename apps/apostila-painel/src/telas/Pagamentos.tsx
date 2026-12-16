@@ -16,6 +16,7 @@ export function Pagamentos() {
           <thead>
             <tr>
               <th scope="col">Aluno</th>
+              <th scope="col">Produto</th>
               <th scope="col">Valor</th>
               <th scope="col">Status</th>
               <th scope="col">Criado</th>
@@ -30,6 +31,7 @@ export function Pagamentos() {
                   <br />
                   <span className="nota">{p.email}</span>
                 </td>
+                <td data-rotulo="Produto">{p.produto}</td>
                 <td data-rotulo="Valor">
                   {reais(p.valorCentavos)}{' '}
                   {p.valorCentavos === 0 && <span className="nota">(teste)</span>}

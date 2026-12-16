@@ -142,6 +142,12 @@ async function idsDaMateria(db: Db, m: Materia, escopo: NonNullable<EscopoQuesto
   return rows.map((r) => r.id);
 }
 
+/** D72: as questões que a apostila mostra ao aluno (as 8 de cada matéria), fora dos simulados. */
+export async function idsDaApostila(db: Db, u: Usuario): Promise<string[]> {
+  const materias = await materiasDe(db, u);
+  return (await Promise.all(materias.map((m) => idsDaMateria(db, m, { usuarioId: u.id })))).flat();
+}
+
 async function montarMateria(db: Db, m: Materia, escopo: NonNullable<EscopoQuestoes>, usuarioId: string | null): Promise<ApostilaMateriaResposta> {
   const [assunto] = await db
     .select({ nome: assuntos.nome, dicaTitulo: assuntos.dicaTitulo, dicaTexto: assuntos.dicaTexto, dicaExemplo: assuntos.dicaExemplo })

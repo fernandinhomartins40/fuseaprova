@@ -106,6 +106,11 @@ function tempoGastoDe(s: Simulado): number {
 }
 
 /** Assuntos que saem do simulado no modo edital (só aparecem em seções "Fora do edital"). */
+/** D72: cada lista de candidatas vem antes sem as questões a evitar; a original fica de reserva. */
+export function preferirSem(evitar: ReadonlySet<string> | undefined, listas: string[][]): string[][] {
+  return evitar?.size ? listas.flatMap((l) => [l.filter((id) => !evitar.has(id)), l]) : listas;
+}
+
 async function assuntosForaDoEdital(db: Db, concursoId: string): Promise<string[]> {
   const rows = await db
     .select({
@@ -125,6 +130,11 @@ export async function criarSimulado(
   cargoId: string,
   agora: Date,
   modo: ModoSimulado = 'prova',
+  /**
+   * D72 (apostila online): `antes` roda com o aluno travado e sem simulado aberto (gasta o crédito);
+   * `evitar`: as questões que a apostila já mostra só entram quando as outras não bastam.
+   */
+  opcoes: { antes?: (tx: Db) => Promise<void>; evitar?: ReadonlySet<string> } = {},
 ): Promise<SimuladoAndamento> {
   await entregarExpirados(deps, u.id, agora);
   // Linha do aluno travada: dois toques em COMEÇAR não abrem 2 simulados (auditoria PIE R3-06).
@@ -137,6 +147,7 @@ export async function criarSimulado(
       .orderBy(desc(simulados.iniciadoEm))
       .limit(1);
     if (aberto) return andamento(db, aberto, agora);
+    await opcoes.antes?.(db);
 
     const concurso = await concursoDoUsuario(db, u);
     const [cargo] = await db
@@ -215,14 +226,14 @@ export async function criarSimulado(
       const doEdital = doBloco.filter((c) => lista.has(c.assunto));
       const ids = (l: typeof cands) => l.map((c) => c.id);
       porBloco[b] = primeiraQueBasta(
-        b === 'especificos'
+        preferirSem(opcoes.evitar, b === 'especificos'
           ? [
               ids(doEdital.filter(daProfissao)),
               ids(doEdital.filter(doFoco)),
               ids(doBloco.filter(doFoco)),
               ids(doBloco),
             ]
-          : [ids(doEdital), ids(doBloco)],
+          : [ids(doEdital), ids(doBloco)]),
         dist[b],
       );
     }
@@ -426,7 +437,8 @@ export async function entregar(
     const fechamento = { entregueEm, entregaAutomatica: auto, msUsados };
     const metade = respondidasDe(s) >= minimoRespondidas(s.questoes.length);
     // D65: o refeito dá nota e manda os erros para a revisão, mas não XP, gemas, ofensiva nem conquista.
-    const recompensa = metade && s.refazDe === null;
+    // D72: a apostila online não tem XP, liga nem ofensiva (não pode aparecer na liga do app).
+    const recompensa = metade && s.refazDe === null && u.marca !== 'apostila';
     if (auto && !metade) {
       const [fechado] = await tx
         .update(simulados)

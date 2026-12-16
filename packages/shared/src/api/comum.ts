@@ -45,6 +45,7 @@ export const CODIGOS_ERRO = {
   sessao_encerrada: 409,
   simulado_encerrado: 409,
   questoes_insuficientes: 409,
+  sem_creditos: 409,
   fora_do_prazo: 409,
   assunto_a_classificar: 422,
   token_invalido: 400,
@@ -84,6 +85,7 @@ export const MENSAGENS_ERRO: Record<CodigoErro, string> = {
   sessao_encerrada: 'Esta sessão de estudo já foi encerrada.',
   simulado_encerrado: 'Este simulado já foi encerrado.',
   questoes_insuficientes: 'Ainda não há questões suficientes para montar isso.',
+  sem_creditos: 'Seus simulados acabaram. Compre um pacote para continuar treinando.',
   fora_do_prazo: 'O prazo para essa ação já passou.',
   assunto_a_classificar:
     'Classifique o assunto da questão antes de publicar (ela ainda está em "A classificar").',

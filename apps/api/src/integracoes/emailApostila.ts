@@ -166,10 +166,11 @@ ${ARREPENDIMENTO}`;
 
 export function emailApostilaReembolso(
   c: Config,
-  d: { nome: string; email: string; valorCentavos: number; cobrancaId: string },
+  d: { nome: string; email: string; valorCentavos: number; cobrancaId: string; produtoNome?: string },
 ): MensagemEmail {
   const nome = primeiroNome(d.nome);
   const valor = formatarReais(d.valorCentavos);
+  const encerrado = d.produtoNome ? `Com o estorno, ${d.produtoNome} saiu da sua conta.` : 'Com o estorno, o acesso à apostila foi encerrado.';
   const html = layout(
     c.apostila.url,
     'Reembolso confirmado',
@@ -178,9 +179,40 @@ ${recibo([
   ['Valor devolvido', valor],
   ['Cobrança', d.cobrancaId],
 ])}
-${nota('Com o estorno, o acesso à apostila foi encerrado. Obrigado por ter experimentado!')}`,
+${nota(`${esc(encerrado)} Obrigado por ter experimentado!`)}`,
     `O reembolso de ${valor} foi confirmado.`,
   );
-  const texto = `Olá, ${nome}. O reembolso de ${valor} (cobrança ${d.cobrancaId}) foi confirmado. Com o estorno, o acesso à Apostila Certa foi encerrado.`;
+  const texto = `Olá, ${nome}. O reembolso de ${valor} (cobrança ${d.cobrancaId}) foi confirmado. ${encerrado}`;
   return msg(c, d.email, 'Apostila Certa: reembolso confirmado', html, texto);
+}
+
+/** D72: compra de um extra (pacote de simulados, intensivão ou combo) dentro da apostila. */
+export function emailApostilaExtraLiberado(
+  c: Config,
+  d: { nome: string; email: string; produtoNome: string; valorCentavos: number; pagoEm: Date; cobrancaId: string },
+): MensagemEmail {
+  const nome = primeiroNome(d.nome);
+  const valor = formatarReais(d.valorCentavos);
+  const data = `${formatarDataBR(diaSP(d.pagoEm))} às ${horaMinutoSP(d.pagoEm)}`;
+  const link = `${c.apostila.url}/simulados`;
+  const html = layout(
+    c.apostila.url,
+    `Pronto, ${nome}! Sua compra está liberada.`,
+    `${p(`Seu Pix foi confirmado e <b>${esc(d.produtoNome)}</b> já está na sua conta.`)}
+${botao(link, 'FAZER UM SIMULADO')}
+${recibo([
+  ['Produto', d.produtoNome],
+  ['Valor', `${valor} · Pix, pagamento único`],
+  ['Data', data],
+  ['Cobrança', d.cobrancaId],
+])}
+${nota(esc(ARREPENDIMENTO))}`,
+    `Pagamento confirmado: ${d.produtoNome}.`,
+    'mascote-estudando',
+  );
+  const texto = `Olá, ${nome}! Seu Pix foi confirmado e ${d.produtoNome} já está na sua conta.
+Recibo: ${d.produtoNome} · ${valor} · ${data} · cobrança ${d.cobrancaId}.
+Acesse: ${link}
+${ARREPENDIMENTO}`;
+  return msg(c, d.email, `Pagamento confirmado: ${d.produtoNome}`, html, texto);
 }

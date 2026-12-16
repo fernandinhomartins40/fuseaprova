@@ -184,6 +184,57 @@ describe('senha e conta', () => {
   });
 });
 
+describe('loja e simulados (D72)', () => {
+  const pagarLoja = () => simular('GET', '/api/__mock/pagar-loja', undefined);
+
+  it('sem créditos, os simulados levam aos pacotes', async () => {
+    entrar();
+    pagar();
+    montar('/simulados');
+    expect(await screen.findByText(/Você não tem simulados disponíveis/)).toBeInTheDocument();
+    await userEvent.click(screen.getByRole('link', { name: 'Ver os pacotes de simulados' }));
+    expect(await screen.findByRole('heading', { name: 'Pacotes de simulados' })).toBeInTheDocument();
+    expect(screen.getByText('R$ 29,00')).toBeInTheDocument();
+    expect(screen.getByText(/R\$ 2,90 por simulado/)).toBeInTheDocument();
+  });
+
+  it('o Pix do pacote pago volta aos simulados com os créditos', async () => {
+    entrar();
+    pagar();
+    montar('/loja/apostila_simulados_10');
+    expect(await screen.findByRole('heading', { name: 'Comprar 10 simulados' })).toBeInTheDocument();
+    await screen.findByAltText(/QR code do Pix para pagar 10 simulados/);
+    pagarLoja();
+    expect(await screen.findByText(/Pagamento confirmado/, {}, { timeout: 9000 })).toBeInTheDocument();
+    expect(await screen.findByText('Você tem 10 simulados disponíveis.')).toBeInTheDocument();
+  });
+
+  it('faz a prova, entrega e vê o gabarito', async () => {
+    entrar();
+    pagar();
+    pagarLoja();
+    montar('/simulados');
+    await userEvent.click(await screen.findByRole('button', { name: 'Começar o simulado' }));
+    expect(await screen.findByText('Questão 1 de 2')).toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: /Alternativa B/ }));
+    await userEvent.click(screen.getByRole('button', { name: 'Próxima' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Entregar o simulado' }));
+    expect(screen.getByText(/falta 1 questão/)).toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: 'Entregar e ver a nota' }));
+    expect(await screen.findByText('Aprovado')).toBeInTheDocument();
+    expect(screen.getByText('1 de 2', { selector: '.placar-numero' })).toBeInTheDocument();
+    expect(screen.getByText('Questão 2: em branco')).toBeInTheDocument();
+  });
+
+  it('pedir simulado sem crédito mostra o aviso e o caminho da loja', () => {
+    entrar();
+    pagar();
+    const r = simular('POST', '/api/apostila/simulados', { modo: 'prova' });
+    expect(r.status).toBe(409);
+    expect((r.corpo as { codigo: string }).codigo).toBe('sem_creditos');
+  });
+});
+
 describe('acessibilidade (axe)', () => {
   const rodar = async (rota: string, espera: RegExp | string, level?: number) => {
     const { container } = montar(rota);
@@ -207,5 +258,19 @@ describe('acessibilidade (axe)', () => {
     await rodar('/materias', 'Suas matérias');
     document.body.innerHTML = '';
     await rodar('/materias/00000000-0000-4000-8000-000000000020', 'Concordância verbal', 1);
+  });
+  it('loja, simulados e prova', async () => {
+    entrar();
+    pagar();
+    await rodar('/loja', 'Pacotes de simulados');
+    document.body.innerHTML = '';
+    simular('GET', '/api/__mock/pagar-loja', undefined);
+    simular('POST', '/api/apostila/simulados', { modo: 'prova' });
+    await rodar('/simulados', 'Simulados', 1);
+    document.body.innerHTML = '';
+    const { container } = montar('/simulados/00000000-0000-4000-8000-000000000060');
+    await screen.findByText('Questão 1 de 2');
+    const r = await axe.run(container, { rules: { 'color-contrast': { enabled: false } } });
+    expect(r.violations.map((v) => `${v.id}: ${v.nodes[0]?.html}`)).toEqual([]);
   });
 });

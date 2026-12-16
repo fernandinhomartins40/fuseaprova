@@ -775,4 +775,14 @@ Cada banca cobra de um jeito: FAU e FGV usam 5 alternativas, várias bancas muni
   - Intensivão Palmital: R$ 67;
   - combo Intensivão + 20 simulados: R$ 97.
   Os simulados e o intensivão usam as questões que passam das 8. O plano está em `docs/PLANO-APOSTILA-PRODUTOS.md`.
+- **Pacotes de simulados no ar (etapa 2):**
+  - Loja em `/loja`, Pix por produto e simulados em `/simulados`, só para quem já pagou a apostila.
+  - Pacote pode ser comprado de novo: os créditos somam. Cada simulado começado gasta 1 crédito, na mesma transação que trava o aluno (dois toques não gastam 2). O simulado aberto volta sem gastar.
+  - O estorno tira os créditos do pacote.
+  - O motor é o do app (prova de 4 h ou treino), mas sem XP, liga, ofensiva nem conquista para a marca apostila.
+  - O sorteio prefere as questões que a apostila não mostra; cargo com poucas questões completa com elas.
+  - Preço editável em `configuracoes` (`preco_apostila_simulados_10` etc.); sem a chave, vale o padrão.
+  - O painel do dono mostra o produto em cada pagamento e as vendas de cada extra.
+  - Erro novo `sem_creditos` (409): o 402 continua só para "apostila não paga".
+  - Intensivão e combo ficam fora da vitrine até o intensivão da apostila estar pronto.
 

@@ -276,6 +276,10 @@ export function Licao({ dados }: { dados: ApostilaMateriaResposta }) {
             <Link to="/materias" className="botao">
               Escolher outra matéria
             </Link>
+            <p className="nota">
+              Quer treinar como no dia da prova?{' '}
+              <Link to="/simulados">Faça um simulado completo do seu cargo</Link>.
+            </p>
           </div>
         </div>
       )}

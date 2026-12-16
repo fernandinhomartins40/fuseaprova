@@ -128,6 +128,14 @@ a {
     gap: 0.75rem;
     font-size: 0.95rem;
   }
+  /* Logado são 4 itens: o menu desce para uma linha própria. */
+  .cabecalho.logado {
+    flex-wrap: wrap;
+  }
+  .cabecalho.logado nav {
+    flex-basis: 100%;
+    justify-content: space-between;
+  }
   .cabecalho .logo {
     height: 30px;
   }
@@ -946,4 +954,167 @@ input.campo-ok {
   background: var(--erro);
   color: #fff;
   border-bottom-color: var(--erro-escuro);
+}
+
+/* D72: loja e simulados */
+.loja {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+.produto h2 {
+  margin-top: 0;
+}
+.produto-preco {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: var(--primaria-escura);
+}
+.chamada-simulados {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1.25rem;
+  border-color: var(--azul-claro);
+  background: var(--azul-suave);
+}
+.chamada-simulados {
+  margin-bottom: 1.5rem;
+}
+.chamada-simulados h2 {
+  margin-top: 0;
+}
+.caixa.ok {
+  background: var(--acerto-fundo);
+  border-color: var(--acerto);
+}
+.modos {
+  border: 0;
+  margin: 1rem 0;
+  padding: 0;
+}
+.modos label {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  margin-top: 0.6rem;
+  cursor: pointer;
+}
+.modos input {
+  margin-top: 0.35rem;
+  width: 1.1rem;
+  height: 1.1rem;
+}
+.historico {
+  padding-left: 1.2rem;
+}
+.prova-topo {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  background: var(--fundo);
+}
+.prova-topo p {
+  margin: 0;
+  font-weight: 800;
+}
+.prova-tempo {
+  font-variant-numeric: tabular-nums;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  background: var(--primaria-escura);
+  color: #fff;
+}
+.bolinha.feita {
+  background: var(--azul-suave);
+  border-color: var(--azul-claro);
+  color: var(--texto);
+}
+.alt.marcada {
+  border-color: var(--azul-claro);
+  background: var(--azul-suave);
+}
+.alt.marcada .letra {
+  background: var(--azul-claro);
+}
+.prova-navegar {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+.prova > .botao.bloco,
+.prova > .cartao {
+  margin-top: 1rem;
+}
+.selo {
+  display: inline-block;
+  padding: 0.15rem 0.7rem;
+  border-radius: 999px;
+  font-weight: 800;
+}
+.selo.ok {
+  background: var(--acerto-fundo);
+  color: var(--acerto-escuro);
+}
+.selo.ruim {
+  background: var(--erro-fundo);
+  color: var(--erro-escuro);
+}
+.tabela-blocos {
+  width: 100%;
+  margin-top: 1.25rem;
+  border-collapse: collapse;
+}
+.tabela-blocos caption {
+  text-align: left;
+  font-weight: 800;
+  padding-bottom: 0.4rem;
+}
+.tabela-blocos th,
+.tabela-blocos td {
+  padding: 0.5rem 0.25rem;
+  border-bottom: 1px solid var(--borda);
+  text-align: left;
+}
+.gabarito {
+  padding-left: 0;
+  list-style: none;
+}
+.gabarito > li {
+  margin-top: 0.5rem;
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.8rem;
+  border-left: 5px solid var(--erro);
+  background: var(--superficie);
+}
+.gabarito > li.ok {
+  border-left-color: var(--acerto);
+}
+.gabarito summary {
+  cursor: pointer;
+  font-weight: 800;
+}
+.alternativas-lidas {
+  padding-left: 0;
+  list-style: none;
+}
+.alternativas-lidas li {
+  padding: 0.3rem 0.5rem;
+  border-radius: 0.5rem;
+}
+.alternativas-lidas .certa {
+  background: var(--acerto-fundo);
+}
+.alternativas-lidas .errada {
+  background: var(--erro-fundo);
 }

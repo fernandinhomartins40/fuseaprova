@@ -65,6 +65,18 @@ export function Materias() {
           className="boas-vindas-mascote"
         />
       </div>
+      <aside className="cartao chamada-simulados" aria-labelledby="chamada-simulados">
+        <div>
+          <h2 id="chamada-simulados">Simulados do seu cargo</h2>
+          <p>
+            Provas completas no formato da banca, com tempo, nota e gabarito comentado, e com
+            questões além das que estão nas matérias.
+          </p>
+        </div>
+        <Link to="/simulados" className="botao">
+          Ver simulados
+        </Link>
+      </aside>
       {[...grupos].map(([disciplina, materias], g) => (
         <section key={disciplina} className={`disciplina cor-${g % 4}`} aria-label={disciplina}>
           <h2>

@@ -23,6 +23,8 @@ import { Conta } from '../telas/Conta';
 import { Pagamento } from '../telas/Pagamento';
 import { Materias } from '../telas/Materias';
 import { Materia } from '../telas/Materia';
+import { Loja, PixLoja } from '../telas/Loja';
+import { Simulado, Simulados } from '../telas/Simulados';
 import { Privacidade, Termos } from '../telas/Legal';
 import { Logo } from '../marca/Logo';
 
@@ -52,7 +54,7 @@ function Cabecalho() {
     },
   });
   return (
-    <header className="cabecalho">
+    <header className={`cabecalho${me.data ? ' logado' : ''}`}>
       <Link to="/" className="marca" aria-label={`${MARCA.nome}, início`}>
         <Logo />
       </Link>
@@ -60,6 +62,7 @@ function Cabecalho() {
         {me.data ? (
           <>
             <NavLink to="/materias">Matérias</NavLink>
+            <NavLink to="/simulados">Simulados</NavLink>
             <NavLink to="/conta">Minha conta</NavLink>
             <button type="button" className="link" onClick={() => sair.mutate()}>
               Sair
@@ -104,6 +107,10 @@ export function Rotas() {
           <Route path="/pagamento" element={<Pagamento />} />
           <Route path="/materias" element={<Materias />} />
           <Route path="/materias/:id" element={<Materia />} />
+          <Route path="/simulados" element={<Simulados />} />
+          <Route path="/simulados/:id" element={<Simulado />} />
+          <Route path="/loja" element={<Loja />} />
+          <Route path="/loja/:produto" element={<PixLoja />} />
           <Route path="/termos" element={<Termos />} />
           <Route path="/privacidade" element={<Privacidade />} />
           <Route

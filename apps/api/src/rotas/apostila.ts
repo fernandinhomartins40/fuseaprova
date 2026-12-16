@@ -26,7 +26,9 @@ import {
   responderApostila,
   trocarCargoApostila,
 } from '../servicos/apostilaOnline.js';
+import { criarSimuladoApostila, exigirAVenda, lojaApostila } from '../servicos/apostilaLoja.js';
 import { anonimizarUsuario, exportarDadosUsuario } from '../servicos/lgpd.js';
+import { entregar, historico, obterSimulado, resultado, salvarResposta, sinalSimulado } from '../servicos/simulado.js';
 import { conferirSenha, gerarHashSenha } from '../servicos/senhas.js';
 import { encerrarSessao, encerrarSessoesDoUsuario, gerarToken } from '../servicos/sessoes.js';
 import { concursoAtivo } from '../servicos/usuario.js';
@@ -202,6 +204,34 @@ export function rotasApostilaOnline(r: Registrador): void {
   r.rota('apostilaResponder', async ({ usuario, corpo, deps, agora }) =>
     semMarcaFuse(await responderApostila(deps.db, usuario, corpo.questaoId, corpo.letra, agora)),
   );
+
+  // D72: loja de extras e simulados da apostila (o motor é o do app; sem XP, liga nem ofensiva).
+  r.rota('apostilaLoja', async ({ usuario, deps }) => lojaApostila(deps.db, usuario));
+
+  r.rota('apostilaLojaPix', async ({ usuario, params, deps, agora }) => {
+    exigirAVenda(params.produto);
+    return gerarPixApostilas(deps, usuario, agora, params.produto);
+  });
+
+  r.rota('apostilaLojaStatus', async ({ usuario, params, deps, agora }) => statusApostilas(deps, usuario, agora, params.produto));
+
+  r.rota('apostilaSimuladoCriar', async ({ usuario, corpo, deps, agora }) =>
+    semMarcaFuse(await criarSimuladoApostila(deps, usuario, agora, corpo.modo)),
+  );
+
+  r.rota('apostilaSimulados', async ({ usuario, deps, agora }) => historico(deps, usuario, agora));
+
+  r.rota('apostilaSimulado', async ({ usuario, params, deps, agora }) => semMarcaFuse(await obterSimulado(deps, usuario, params.id, agora)));
+
+  r.rota('apostilaSimuladoResposta', async ({ usuario, params, corpo, deps, agora }) =>
+    salvarResposta(deps, usuario, params.id, corpo, agora),
+  );
+
+  r.rota('apostilaSimuladoEntregar', async ({ usuario, params, deps, agora }) =>
+    semMarcaFuse(await resultado(deps.db, await entregar(deps, usuario.id, params.id, agora, false))),
+  );
+
+  r.rota('apostilaSimuladoSinal', async ({ usuario, params, deps, agora }) => sinalSimulado(deps, usuario, params.id, agora));
 }
 
 /**

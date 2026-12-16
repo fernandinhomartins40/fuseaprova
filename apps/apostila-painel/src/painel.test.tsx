@@ -52,6 +52,7 @@ function montar(rota: string, o: { logado?: boolean; verificado?: boolean } = {}
         ativos7d: 2,
         respostas: 10,
         acertos: 7,
+        extras: [{ nome: '10 simulados', vendas: 2, receitaCentavos: 5800 }],
         dias: Array.from({ length: 14 }, (_, i) => ({
           dia: `2026-12-${String(i + 2).padStart(2, '0')}`,
           cadastros: i % 3,

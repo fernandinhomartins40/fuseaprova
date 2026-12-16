@@ -75,6 +75,7 @@ export function Ficha() {
             <thead>
               <tr>
                 <th scope="col">Criado</th>
+                <th scope="col">Produto</th>
                 <th scope="col">Valor</th>
                 <th scope="col">Status</th>
                 <th scope="col">Forma</th>
@@ -85,6 +86,7 @@ export function Ficha() {
               {pedidos.map((p) => (
                 <tr key={p.id}>
                   <td data-rotulo="Criado">{data(p.criadoEm)}</td>
+                  <td data-rotulo="Produto">{p.produto}</td>
                   <td data-rotulo="Valor">{reais(p.valorCentavos)}</td>
                   <td data-rotulo="Status">{STATUS_PEDIDO[p.status] ?? p.status}</td>
                   <td data-rotulo="Forma">{p.metodo === 'manual' ? 'Manual' : 'Pix'}</td>
