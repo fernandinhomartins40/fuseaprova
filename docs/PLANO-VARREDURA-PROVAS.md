@@ -1,0 +1,41 @@
+# Plano: varredura da internet guiada pelo Provas Brasil (16/12/2026)
+
+## Quanto temos hoje
+| | Provas |
+|---|---|
+| Provas lidas e prontas, de 2022 em diante | 4.608 |
+| Provas lidas e prontas, de todos os anos | 6.457 |
+| Provas de prefeituras e câmaras que o Provas Brasil lista, de 2022 em diante | 39.712 |
+| Dessas, as que faltam no acervo | 36.536, em 2.069 concursos |
+
+As provas prontas de 2022 em diante, por banca: Cebraspe 1.886, FEPESE 1.476, AMEOSC 399, IGEDUC 245, FURB 203, NC-UFPR 116, Access 96, Univida 59, Univali 23, Selecon 22, Gama 21 e EDUCA-PB 20.
+
+A lista dos 2.069 concursos que faltam está em `catalogo/lacunas-provasbrasil.csv`, no repositório do acervo.
+
+## Como funciona
+1. O Provas Brasil serve de **mapa**: mostra quais provas existem (cidade, ano, banca e cargos). Ele não entrega os arquivos.
+2. Para cada concurso que falta, um agente procura o caderno e o gabarito em qualquer fonte aberta:
+   - site da prefeitura ou da câmara, diário oficial e portal da transparência;
+   - site da banca, inclusive as versões antigas guardadas no web.archive.org;
+   - blogs, sites de concurso regionais e jornais;
+   - Drive, Scribd e GitHub públicos.
+3. O agente anota cada link conferido em uma planilha de achados. Quando um site tem muitas provas, ele marca esse site como "fonte boa".
+4. Eu confiro os achados e baixo as provas para o acervo. Cada "fonte boa" vira um coletor automático no GitHub.
+5. O PCI fica como rota manual: o dono baixa pela lista `docs/PCI-BAIXAR-PRIMEIRO.md`.
+
+## Ficam de fora
+- QConcursos, TEC, Gran e Estratégia (regra do coletor).
+- Qualquer site com captcha, login ou cadastro.
+- Fontes estrangeiras.
+
+## Ordem das rodadas
+No máximo 2 agentes ao mesmo tempo.
+
+| Rodada | Bancas | Concursos | Situação |
+|---|---|---|---|
+| 1 | FURB e FEPESE | 42 | em andamento |
+| 1 | AMEOSC | 82 | em andamento |
+| 2 | Objetiva | 122 | a fazer |
+| 2 | Selecon | 37 | a fazer |
+| 3 | Access, Univida, Gama, Univali e FAFIPA | 67 | a fazer |
+| 4 | Demais bancas (Fundatec, Avança SP, Consulplan, Cotec etc.) | cerca de 1.700 | a fazer |
