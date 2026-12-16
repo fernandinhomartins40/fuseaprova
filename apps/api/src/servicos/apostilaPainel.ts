@@ -65,7 +65,8 @@ export async function resumoPainel(db: Db, agora: Date): Promise<PainelResumoRes
     db
       .select({ produto: pedidos.produto, vendas: n, receita: sql<number>`coalesce(sum(${pedidos.valorCentavos}), 0)::int` })
       .from(pedidos)
-      .where(and(inArray(pedidos.produto, [...PRODUTOS_EXTRAS_APOSTILA]), eq(pedidos.status, 'pago')))
+      // Pedido de R$ 0 é de conta de teste: fora das vendas, como na apostila.
+      .where(and(inArray(pedidos.produto, [...PRODUTOS_EXTRAS_APOSTILA]), eq(pedidos.status, 'pago'), gt(pedidos.valorCentavos, 0)))
       .groupBy(pedidos.produto),
     db
       .select({ total: sql<number>`coalesce(sum(${pedidos.valorCentavos}), 0)::int` })
