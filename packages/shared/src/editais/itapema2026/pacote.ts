@@ -18,7 +18,6 @@ export const PACOTE_ITAPEMA_2026: PacoteEdital = {
   },
   // D54: os temas por cargo entram depois do levantamento dos slugs na produção.
   temasDoEdital: {},
-  // D58: a FURB é a banca. A FAU entra até as provas da FURB serem publicadas (Português,
-  // Raciocínio Lógico, Informática e os específicos que hoje só existem nas provas da FAU).
-  bancasDoConcurso: ['FURB', 'FAU-Unicentro'],
+  // D58: só a FURB (decisão do dono em 16/12/2026). As questões entram conforme os lotes do acervo.
+  bancasDoConcurso: ['FURB'],
 };

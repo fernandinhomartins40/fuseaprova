@@ -55,5 +55,5 @@ O "Provas Brasil" mostra quantas provas de prefeituras e câmaras de 2022 em dia
 |---|---|
 | FEPESE, AMEOSC e FURB (Vargem, Belmonte, Itapema, BC Guarda, Major Gercino, IMA-SC) | **Já dá para montar.** As provas estão no acervo; falta só montar cada concurso (roteiro docs/NOVO-CONCURSO.md) |
 | Selecon, Univali, Univida e FGV | **1 a 2 dias**: a tarefa do PC baixa e lê sozinha |
-| Objetiva, Fundatec, FAFIPA, Consulplan e outras do grupo 3 | Dependem de o dono baixar no PCI ou de uma fonte nova achada pelos agentes. Baixar à mão leva cerca de 1 minuto por prova (50 provas ≈ 1 hora por banca). Enquanto isso, dá para vender com questões de outras bancas parecidas e avisar o aluno |
+| Objetiva, Fundatec, FAFIPA, Consulplan e outras do grupo 3 | Dependem de o dono baixar no PCI ou de uma fonte nova achada pelos agentes. Baixar à mão leva cerca de 1 minuto por prova (50 provas ≈ 1 hora por banca). Cada concurso usa só questões da própria banca (regra do dono, 16/12/2026) |
 | Concursos com prova até 17/01 e banca sem prova (Pinhão, Sengés, Braço do Trombudo, Imbuia, União do Oeste, Paraíso) | Pouco tempo; não vale priorizar |

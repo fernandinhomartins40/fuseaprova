@@ -36,6 +36,6 @@ O PCI Concursos não serve: o robots.txt proíbe `/*.pdf` e o download tem captc
 ## Plano de conteúdo
 1. **Base comum (já existe):** Português, Raciocínio Lógico, Informática e Atualidades do acervo atual servem a todos os concursos. Cada trilha é alinhada ao quadro de provas do edital (D54), como em Palmital.
 2. **Banca igual:** coletar FURB (zip no servidor liberado) e publicar Selecon, FGV e AOCP (JC) que já estão na fila. Isso cobre Itapema, IMA, Balneário, Lucas, SJP e PM-PR.
-3. **Banca sem fonte (FAFIPA, GL, OMNI):** os específicos de cada cargo vêm das provas de outras bancas, pelo assunto, mais as autorais.
+3. **Banca sem fonte (FAFIPA, GL, OMNI):** cada concurso usa só questões da própria banca (regra do dono, 16/12/2026). Sem provas da banca, a saída é buscar mais provas dela (PCI, prefeituras), nunca usar outra banca. As autorais (lei local) continuam valendo.
 4. **Conteúdo local (autoral):** Lei Orgânica e história de cada município (Itapema: Lei 517/1990; Pinhais; Paraíso; Lucas; SJP; Balneário). Também a legislação da Guarda Municipal (Lei 13.022/2014), que é o específico de Balneário.
 5. Cada concurso segue o roteiro de `docs/NOVO-CONCURSO.md`.
