@@ -38,4 +38,4 @@ No máximo 2 agentes ao mesmo tempo.
 | 2 | Objetiva | 122 | feito: o site só publica gabaritos (cadernos ficam na área do candidato, com login). Cadernos só pelo PCI |
 | 2 | Selecon | 37 | feito: o site selecon.org.br tem cerca de 900 cadernos de 2021 a 2025, com gabarito oficial. Coletor novo no ar; a tarefa do PC baixa sozinha |
 | 3 | Access, Univida, Gama, Univali e FAFIPA | 67 | em andamento |
-| 4 | Demais bancas (Fundatec, Avança SP, Consulplan, Cotec etc.) | cerca de 1.700 | a fazer |
+| 4 | Demais bancas (Fundatec, Avança SP, Consulplan, Cotec etc.) | cerca de 1.700 | parcial: IBADE tem cadernos abertos (vira coletor); Avança SP só em 2026; FGV e IDCAP só gabarito; Fundatec e Vunesp bloqueiam robô; 14 bancas sem conclusão |
