@@ -76,11 +76,11 @@ const CASOS: readonly (readonly [string, Profissao | null])[] = [
   ['Professor (Educação Infantil/Fundamental)', 'professor'],
   ['Pedagogo', 'professor'],
   ['Educador Infantil', 'professor'],
-  ['Professor de Educação Física', null],
+  ['Professor de Educação Física', 'educacao_fisica'],
   ['Professor de Artes', null],
   ['Professor de Arte 20h', null],
-  ['Professor de Libras', null],
-  ['Bacharel em Educação Física', null],
+  ['Professor de Libras', 'libras'],
+  ['Bacharel em Educação Física', 'educacao_fisica'],
   ['Técnico Desportivo I', null],
   ['Instrutor de Esportes', null],
   // Administrativo
@@ -106,7 +106,7 @@ const CASOS: readonly (readonly [string, Profissao | null])[] = [
   ['Engenheiro Agrônomo', 'agronomia'],
   ['Engenheiro Agrícola', 'agronomia'],
   ['Engenheiro Ambiental', 'meio_ambiente'],
-  ['Engenheiro Civil', null],
+  ['Engenheiro Civil', 'engenharia_civil'],
   ['Engenheiro Eletricista', null],
   ['Técnico Agrícola', 'tecnico_agricola'],
   ['Técnico em Agropecuária', 'tecnico_agricola'],
@@ -127,11 +127,16 @@ const CASOS: readonly (readonly [string, Profissao | null])[] = [
   ['Zeladora', 'servicos_gerais'],
   ['Auxiliar de Limpeza e Copa', 'servicos_gerais'],
   // Sem cargo no edital de Palmital
-  ['Advogado', null],
+  ['Advogado', 'direito'],
   ['Agente de Inspeção Municipal I', null],
   ['Guarda Civil Municipal', null],
   ['Técnico em Segurança do Trabalho', null],
-  ['Terapeuta Ocupacional', null],
+  ['Merendeira', 'merenda'],
+    ['Auxiliar de Sala', 'apoio_escolar'],
+    ['Fiscal Sanitário', 'vigilancia_saude'],
+    ['Engenheiro Sanitarista', null],
+    ['Orientador Educacional', 'gestao_escolar'],
+    ['Terapeuta Ocupacional', 'terapia_ocupacional'],
 ];
 
 describe('profissaoDoNomeDeCargo (D46)', () => {

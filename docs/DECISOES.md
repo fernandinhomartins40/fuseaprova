@@ -815,3 +815,10 @@ O dono pediu o painel da apostila "idêntico à quantidade de funções" do supe
 - **`concurso:montar --concurso <slug> [--confirmar]`:** cria o concurso, grava os cargos do edital e liga o modo edital, tudo numa transação. A trilha nasce vazia e o `conteudo:aplicar --concurso <slug>` a monta só com as questões da banca (clonar a de Palmital deixaria unidades em dobro). O concurso nasce **inativo**; quem abre é o dono, no painel. Sem `--confirmar` só simula. Rodar de novo atualiza, e concurso ativo é recusado.
 - **Dados:** `packages/shared/src/editais/<concurso>/montagem.ts`, registrados em `editais/montagens.ts`. O conteúdo programático sai do PDF pelo `gerar.py` do edital.
 - **Itapema (primeiro uso):** Informática entra no bloco de Conhecimentos Gerais, porque o app tem 4 blocos. Os 5 postos do Agente Comunitário de Saúde são um cargo só (o código do edital é o mesmo).
+
+## D75. Belmonte e Vargem, profissões novas e matéria fora da prova (16/12/2026)
+- **Belmonte-SC (AMEOSC, prova 17/01/2027):** o Concurso 009/2026 e o Processo Seletivo 010/2026 são um concurso só no app (mesma banca, mesmo dia). Os cargos do seletivo têm "(Processo Seletivo)" no nome, porque a prova é outra (20 questões).
+- **Vargem-SC (FEPESE, prova 31/01/2027):** 42 cargos, com as Retificações 01 e 02. Legislação Municipal entra no bloco de Conhecimentos Gerais; Higiene e Segurança no Trabalho entra no de Específicos, onde estão esses temas.
+- **Matéria fora da prova:** se o cargo do edital tem 0 questão de Português, Matemática ou Gerais, a unidade dela não aparece na trilha. Palmital não muda (todo cargo tem as três).
+- **Profissões novas (D46):** educação física, Libras, apoio escolar, gestão escolar, direito, engenharia civil, terapia ocupacional, merenda, encanador e almoxarife. Só pegam nomes de cargo que antes ficavam sem profissão, e nenhum cargo de Palmital usa essas profissões.
+- **Seleção por concurso (acervo):** `ferramentas/selecionar.py` separa, dos lotes da banca, só as questões dos cargos do concurso, para resolver primeiro o que ele usa.

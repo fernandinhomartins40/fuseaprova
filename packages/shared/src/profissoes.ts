@@ -19,6 +19,7 @@ export const PROFISSOES = [
   'fisioterapia',
   'fonoaudiologia',
   'nutricao',
+  'terapia_ocupacional',
   // Saúde, nível médio e técnico
   'tecnico_enfermagem',
   'acs',
@@ -32,6 +33,11 @@ export const PROFISSOES = [
   'servico_social',
   'educador_social',
   'professor',
+  'educacao_fisica', // professor, profissional e educador físico
+  'libras',
+  'apoio_escolar', // auxiliar de sala e de ensino, segundo professor, monitor
+  'gestao_escolar', // orientador, supervisor e coordenador pedagógico
+  'direito',
   // Administrativo
   'administrativo',
   'administracao',
@@ -43,6 +49,7 @@ export const PROFISSOES = [
   'ti',
   'jornalismo',
   'arquitetura',
+  'engenharia_civil',
   'agronomia',
   'tecnico_agricola',
   'meio_ambiente',
@@ -55,6 +62,9 @@ export const PROFISSOES = [
   'vigia',
   'coletor',
   'servicos_gerais',
+  'merenda',
+  'encanador',
+  'almoxarife',
 ] as const;
 export type Profissao = (typeof PROFISSOES)[number];
 
@@ -79,8 +89,14 @@ const REGRAS: readonly (readonly [RegExp, Profissao | null])[] = [
   [/psicopedagog/, null],
   [/engenheir[oa] (agronom|agricola)/, 'agronomia'],
   [/engenheir[oa] ambiental/, 'meio_ambiente'],
+  [/engenheir[oa] civil/, 'engenharia_civil'],
   [/engenheir/, null],
+  // D75: cargos que antes ficavam sem profissão; nenhum é do edital de Palmital.
+  [/educacao fisica|educador(a)? fisic/, 'educacao_fisica'],
+  [/\blibras\b|brasileiras? de sinais/, 'libras'],
+  [/segundo professor/, 'apoio_escolar'],
   [/professor.*\b(artes?|libras)\b|educacao fisica|desportiv|esporte/, null],
+  [/terapeuta ocupacional/, 'terapia_ocupacional'],
   // D64: o generalista não é o especialista. Especialidade sem nome na lista cai na última regra.
   [/\bmedic[oa]\b.*(ginecolog|obstetr)/, 'ginecologia'],
   [/\bmedic[oa]\b.*pediatr/, 'pediatria'],
@@ -134,6 +150,14 @@ const REGRAS: readonly (readonly [RegExp, Profissao | null])[] = [
     /servicos gerais|ajudante geral|auxiliar operacional|agente operacional|agente de operacao|zelador|servente escolar|limpeza/,
     'servicos_gerais',
   ],
+  // D75: por último, para só pegar o nome que nenhuma regra acima conhece.
+  [/auxiliar de (sala|ensino|creche)|apoio escolar|profissional de apoio|monitor/, 'apoio_escolar'],
+  [/(orientador|supervisor|administrador)(a)? (educacional|escolar|pedagogic)|coordenador(a)? pedagogic/, 'gestao_escolar'],
+  [/^advogad|procurador|juridic/, 'direito'],
+  [/sanitari/, 'vigilancia_saude'],
+  [/merendeir|cozinheir|preparacao de alimentos/, 'merenda'],
+  [/encanador|leiturista/, 'encanador'],
+  [/almoxarife/, 'almoxarife'],
 ];
 
 /** Profissão de um cargo pelo nome (o da prova de origem ou o de um cargo genérico do app). */

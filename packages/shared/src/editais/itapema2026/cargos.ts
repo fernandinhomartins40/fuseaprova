@@ -110,19 +110,19 @@ export const AREA_DO_CARGO_ITAPEMA: Readonly<Record<number, AreaCargo>> = {
 
 /** D46: profissões cujas provas alimentam o foco de cada cargo. */
 export const PROFISSOES_DO_CARGO_ITAPEMA: Readonly<Record<number, readonly Profissao[]>> = {
-  1222: ['servicos_gerais'],
+  1222: ['merenda'],
   1141: ['motorista'],
   1162: ['administrativo'],
   9010: ['acs'],
   9011: ['endemias'],
   1195: ['saude_bucal'],
-  1202: PROFESSOR, // creche e educação especial
+  1202: ['apoio_escolar'],
   1219: ['meio_ambiente', 'administrativo'],
   1206: ['saude_bucal'],
-  9037: ['servico_social'], // SUAS e CREAS; o direito vem da área social e jurídica
+  9037: ['direito', 'servico_social'], // direito, SUAS e CREAS
   1153: ['arquitetura'],
   1026: ['contabilidade', 'controle_interno'],
-  1156: ['fiscal_obras', 'arquitetura'],
+  1156: ['engenharia_civil', 'fiscal_obras'],
   1184: ['vigilancia_saude', 'saneamento'],
   1157: ['fisioterapia'],
   1231: ESPECIALISTA,
@@ -131,10 +131,10 @@ export const PROFISSOES_DO_CARGO_ITAPEMA: Readonly<Record<number, readonly Profi
   1239: ESPECIALISTA,
   1240: ESPECIALISTA,
   1196: PROFESSOR,
-  1146: PROFESSOR,
+  1146: ['educacao_fisica'],
   1198: PROFESSOR,
-  9021: PROFESSOR,
+  9021: ['libras'],
   1160: ['administracao'],
-  1194: ['fisioterapia'],
+  1194: ['terapia_ocupacional'],
   1161: ['veterinaria'],
 };

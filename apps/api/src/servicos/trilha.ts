@@ -72,7 +72,8 @@ export async function estruturaDaTrilha(
   const foco = opcoes.semFoco ? null : await focoDoAluno(db, u, concurso).catch(() => null);
   // D52: lei de outra cidade e autoral de outro cargo saem (semFoco = a trilha de antes, inteira).
   const fora = opcoes.semFoco ? new Set<string>() : await assuntosForaDoAluno(db, concurso.id, u.cargoId);
-  const us = await db
+  const semProva = opcoes.semFoco ? new Set<string>() : await materiasForaDaProva(db, concurso, u.cargoId);
+  const todasUnidades = await db
     .select({ unidade: unidades, disciplina: disciplinas })
     .from(unidades)
     .innerJoin(disciplinas, eq(disciplinas.id, unidades.disciplinaId))
@@ -83,6 +84,7 @@ export async function estruturaDaTrilha(
       ),
     )
     .orderBy(asc(unidades.ordem), asc(unidades.criadoEm));
+  const us = todasUnidades.filter((x) => x.unidade.area !== null || !semProva.has(x.disciplina.slug));
   const idsU = us.map((x) => x.unidade.id);
   const ss = idsU.length
     ? await db.select().from(secoes).where(inArray(secoes.unidadeId, idsU)).orderBy(asc(secoes.ordem))
@@ -145,6 +147,19 @@ export async function estruturaDaTrilha(
   for (const x of visiveis) if (!usadas.has(x.unidade.id)) trechos.push(porId.get(x.unidade.id)!);
   const ordemUnidades = [...new Set(trechos.map((t) => t.unidade.id))];
   return { concurso, edital, foco, unidades: ordemUnidades.map((id) => porId.get(id)!), trechos };
+}
+
+/** D75: matérias comuns com zero questão na prova do cargo do edital (Belmonte não cobra Matemática). */
+async function materiasForaDaProva(db: Db, concurso: Concurso, cargoId: string | null | undefined) {
+  if (!cargoId || !modoEdital(concurso)) return new Set<string>();
+  const [c] = await db
+    .select({ distribuicao: cargos.distribuicao, generico: cargos.generico })
+    .from(cargos)
+    .where(eq(cargos.id, cargoId));
+  if (!c || c.generico) return new Set<string>();
+  return new Set<string>(
+    (['portugues', 'matematica', 'gerais'] as const).filter((d) => c.distribuicao[d] === 0),
+  );
 }
 
 /** D54: os temas do edital do cargo do aluno (null = sem pacote, cargo genérico ou sem cargo). */

@@ -3,12 +3,19 @@
  * e uma linha aqui (passo a passo em docs/NOVO-CONCURSO.md).
  */
 import type { PacoteEdital } from './pacote.js';
+import { PACOTE_BELMONTE_2026 } from './belmonte2026/pacote.js';
 import { PACOTE_ITAPEMA_2026 } from './itapema2026/pacote.js';
 import { PACOTE_PALMITAL_2026 } from './palmital2026/pacote.js';
+import { PACOTE_VARGEM_2026 } from './vargem2026/pacote.js';
 
 export * from './pacote.js';
 
-export const EDITAIS: readonly PacoteEdital[] = [PACOTE_PALMITAL_2026, PACOTE_ITAPEMA_2026];
+export const EDITAIS: readonly PacoteEdital[] = [
+  PACOTE_PALMITAL_2026,
+  PACOTE_ITAPEMA_2026,
+  PACOTE_BELMONTE_2026,
+  PACOTE_VARGEM_2026,
+];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */
 export function pacoteDoConcurso(slug: string | null | undefined): PacoteEdital | null {
