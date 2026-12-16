@@ -5,6 +5,8 @@
 import { z } from 'zod';
 import { DataHora, Uuid } from './comum.js';
 import { CampoEmail, CampoNome, CampoSenha } from './auth.js';
+import { PRODUTOS_EXTRAS_APOSTILA } from './apostila.js';
+import { Reconfirmacao } from './superadmin.js';
 
 /** POST /apostila/painel/entrar: depois da senha, sempre o 2FA (configurar ou confirmar). */
 export const PainelEntrarResposta = z.object({ proximo: z.enum(['configurar_2fa', 'confirmar_2fa']) });
@@ -78,6 +80,7 @@ export const PainelAlunoFicha = z.object({
     }),
   ),
   disciplinas: z.array(z.object({ nome: z.string(), respostas: z.number().int(), acertos: z.number().int() })),
+  extras: z.lazy(() => PainelAlunoExtras),
 });
 export type PainelAlunoFicha = z.infer<typeof PainelAlunoFicha>;
 
@@ -94,6 +97,10 @@ export const PainelPagamento = z.object({
   metodo: z.string(),
   criadoEm: DataHora,
   pagoEm: DataHora.nullable(),
+  /** Onda 1 (16/12): o que o painel precisa para as ações de cada pagamento. */
+  produtoCodigo: z.string(),
+  estornadoEm: DataHora.nullable(),
+  reembolsoSolicitadoEm: DataHora.nullable(),
 });
 export type PainelPagamento = z.infer<typeof PainelPagamento>;
 export const PainelPagamentosResposta = z.object({ pagamentos: z.array(PainelPagamento) });
@@ -107,3 +114,82 @@ export const PainelEuResposta = z.object({
   doisFatoresVerificado: z.boolean(),
 });
 export type PainelEuResposta = z.infer<typeof PainelEuResposta>;
+
+/* ------------------------------------------- onda 1: gestão (16/12/2026) */
+
+/** Produtos da marca que o painel vende ou dá de cortesia. */
+export const PRODUTOS_PAINEL = ['apostila_online', ...PRODUTOS_EXTRAS_APOSTILA] as const;
+export const ZProdutoPainel = z.enum(PRODUTOS_PAINEL);
+export type ProdutoPainel = z.infer<typeof ZProdutoPainel>;
+
+/** GET /apostila/painel/pagamentos?status=&busca= */
+export const PainelPagamentosQuery = z.object({
+  status: z.enum(['pendente', 'pago', 'vencido', 'estornado']).optional(),
+  busca: z.string().trim().max(120).optional(),
+});
+export type PainelPagamentosQuery = z.input<typeof PainelPagamentosQuery>;
+
+export const PainelReembolsoEntrada = z.object({
+  /** Mais de 7 dias depois do pagamento: só com esta marcação. */
+  foraDoPrazo: z.boolean().default(false),
+  reconfirmacao: Reconfirmacao,
+});
+export type PainelReembolsoEntrada = z.input<typeof PainelReembolsoEntrada>;
+
+export const PainelCortesiaEntrada = z.object({
+  produto: ZProdutoPainel,
+  motivo: z.string().trim().min(3, 'Escreva o motivo.').max(300),
+});
+export type PainelCortesiaEntrada = z.input<typeof PainelCortesiaEntrada>;
+
+export const PainelBloqueioEntrada = z.object({ motivo: z.string().trim().min(3, 'Escreva o motivo.').max(300) });
+export type PainelBloqueioEntrada = z.input<typeof PainelBloqueioEntrada>;
+
+export const PainelLinkSenhaEntrada = z.object({ enviarEmail: z.boolean().default(true) });
+export type PainelLinkSenhaEntrada = z.input<typeof PainelLinkSenhaEntrada>;
+export const PainelLinkSenhaResposta = z.object({ link: z.string(), expiraEm: DataHora, emailEnviado: z.boolean() });
+export type PainelLinkSenhaResposta = z.infer<typeof PainelLinkSenhaResposta>;
+
+export const PainelReconfirmarEntrada = z.object({ reconfirmacao: Reconfirmacao });
+export type PainelReconfirmarEntrada = z.input<typeof PainelReconfirmarEntrada>;
+
+/** Resposta das ações do painel: a frase que a tela mostra. */
+export const PainelAcaoResposta = z.object({ mensagem: z.string() });
+export type PainelAcaoResposta = z.infer<typeof PainelAcaoResposta>;
+
+/** Ficha: o que mais o painel mostra do aluno. */
+export const PainelAlunoExtras = z.object({
+  creditos: z.number().int(),
+  simulados: z.number().int(),
+  sessoesAtivas: z.number().int(),
+  bloqueioMotivo: z.string().nullable(),
+  trocasDeCargo: z.number().int(),
+});
+export type PainelAlunoExtras = z.infer<typeof PainelAlunoExtras>;
+
+/** GET/PUT /apostila/painel/precos */
+export const PainelPrecosResposta = z.object({
+  itens: z.array(z.object({ produto: ZProdutoPainel, nome: z.string(), precoCentavos: z.number().int(), padraoCentavos: z.number().int() })),
+});
+export type PainelPrecosResposta = z.infer<typeof PainelPrecosResposta>;
+export const PainelPrecosEntrada = z.object({
+  precos: z.array(z.object({ produto: ZProdutoPainel, precoCentavos: z.number().int().min(100, 'O preço mínimo é R$ 1,00.').max(100_000) })).min(1),
+  reconfirmacao: Reconfirmacao,
+});
+export type PainelPrecosEntrada = z.input<typeof PainelPrecosEntrada>;
+
+/** GET /apostila/painel/auditoria: o que a equipe do painel fez. */
+export const PainelAuditoriaResposta = z.object({
+  itens: z.array(
+    z.object({
+      id: Uuid,
+      acao: z.string(),
+      alvo: z.string().nullable(),
+      quem: z.string().nullable(),
+      ip: z.string().nullable(),
+      motivo: z.string().nullable(),
+      em: DataHora,
+    }),
+  ),
+});
+export type PainelAuditoriaResposta = z.infer<typeof PainelAuditoriaResposta>;

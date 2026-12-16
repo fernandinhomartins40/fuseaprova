@@ -22,10 +22,11 @@ const aluno = {
   bloqueado: false,
 };
 
+const corpos: unknown[] = [];
 /** API simulada: `verificado` decide se a sessão já passou pelo 2FA. */
 function montar(rota: string, o: { logado?: boolean; verificado?: boolean } = {}) {
   const { logado = true, verificado = true } = o;
-  vi.stubGlobal('fetch', async (url: string) => {
+  vi.stubGlobal('fetch', async (url: string, init?: RequestInit) => {
     const u = new URL(url, 'http://x');
     const p = u.pathname.replace('/api/apostila/painel', '');
     const ok = (c: unknown) => new Response(JSON.stringify(c), { status: 200 });
@@ -65,6 +66,15 @@ function montar(rota: string, o: { logado?: boolean; verificado?: boolean } = {}
         aluno,
         pedidos: [],
         disciplinas: [{ nome: 'Língua Portuguesa', respostas: 10, acertos: 7 }],
+        extras: { creditos: 10, simulados: 2, sessoesAtivas: 1, bloqueioMotivo: null, trocasDeCargo: 1 },
+      });
+    if (p === `/alunos/${ID}/cortesia` && init?.method === 'POST') {
+      corpos.push(JSON.parse(String(init.body)));
+      return ok({ mensagem: '10 simulados liberado de cortesia.' });
+    }
+    if (p === '/precos')
+      return ok({
+        itens: [{ produto: 'apostila_online', nome: 'Apostila', precoCentavos: 9700, padraoCentavos: 9700 }],
       });
     return new Response('{}', { status: 404 });
   });
@@ -100,6 +110,30 @@ describe('painel da Apostila Certa', () => {
     expect(await screen.findByRole('heading', { name: 'Aluno Teste' })).toBeInTheDocument();
     expect(screen.getByText('Conta de teste')).toBeInTheDocument();
     expect(screen.getByText(/7 de 10/)).toBeInTheDocument();
+  });
+});
+
+describe('ações do painel', () => {
+  it('dá cortesia pela ficha, com motivo', async () => {
+    montar(`/alunos/${ID}`);
+    expect(await screen.findByText('2 feitos, 10 créditos')).toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: 'Dar cortesia' }));
+    await userEvent.selectOptions(screen.getByLabelText('O que liberar'), 'apostila_simulados_10');
+    await userEvent.type(screen.getByLabelText('Motivo (fica no histórico)'), 'brinde do sorteio');
+    await userEvent.click(screen.getByRole('button', { name: 'Liberar' }));
+    expect(await screen.findByText('10 simulados liberado de cortesia.')).toBeInTheDocument();
+    expect(corpos.at(-1)).toEqual({ produto: 'apostila_simulados_10', motivo: 'brinde do sorteio' });
+  });
+
+  it('preços: salvar só com mudança', async () => {
+    montar('/precos');
+    const salvar = await screen.findByRole('button', { name: 'Salvar preços' });
+    expect(salvar).toBeDisabled();
+    await userEvent.type(screen.getByLabelText('Novo preço de Apostila'), '87,00');
+    expect(salvar).toBeEnabled();
+    await userEvent.click(salvar);
+    expect(screen.getByText('Apostila: R$ 87,00')).toBeInTheDocument();
+    expect(screen.getByLabelText('Sua senha do painel, para confirmar')).toBeInTheDocument();
   });
 });
 

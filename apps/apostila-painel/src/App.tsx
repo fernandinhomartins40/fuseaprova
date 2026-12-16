@@ -8,6 +8,8 @@ import { VisaoGeral } from './telas/VisaoGeral';
 import { Alunos } from './telas/Alunos';
 import { Ficha } from './telas/Ficha';
 import { Pagamentos } from './telas/Pagamentos';
+import { Precos } from './telas/Precos';
+import { Historico } from './telas/Historico';
 
 export function criarQueryClient() {
   return new QueryClient({
@@ -34,6 +36,8 @@ export function Rotas() {
           <Route path="alunos" element={<Alunos />} />
           <Route path="alunos/:id" element={<Ficha />} />
           <Route path="pagamentos" element={<Pagamentos />} />
+          <Route path="precos" element={<Precos />} />
+          <Route path="historico" element={<Historico />} />
         </Route>
       </Routes>
     </>

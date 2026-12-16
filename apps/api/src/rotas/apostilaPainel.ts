@@ -8,7 +8,11 @@ import { NOME_COOKIE_APOSTILA } from '@fuse/shared/api';
 import { falha } from '../http/erros.js';
 import type { Registrador } from '../http/registrar.js';
 import { ativarDoisFatores, iniciarDoisFatores, statusDoisFatores, verificarDoisFatores } from '../servicos/doisfatores.js';
-import { aceitarConvitePainel, alunosPainel, fichaPainel, pagamentosPainel, resumoPainel } from '../servicos/apostilaPainel.js';
+import { aceitarConvitePainel, alunosPainel, fichaPainel, listaPagamentos, pagamentosPainel, resumoPainel } from '../servicos/apostilaPainel.js';
+import * as acoes from '../servicos/apostilaPainelAcoes.js';
+import { reconfirmar } from '../servicos/doisfatores.js';
+import { gerarCsv } from '@fuse/shared/api';
+import type { Contexto } from '../http/registrar.js';
 import { auditar } from './admin/comum.js';
 import { conferirSenha } from '../servicos/senhas.js';
 import { encerrarSessao } from '../servicos/sessoes.js';
@@ -64,6 +68,59 @@ export function rotasApostilaPainel(r: Registrador): void {
 
   r.rota('apostilaPainelResumo', async ({ deps, agora }) => resumoPainel(deps.db, agora));
   r.rota('apostilaPainelAlunos', async ({ deps, query }) => alunosPainel(deps.db, query));
-  r.rota('apostilaPainelAluno', async ({ deps, params }) => fichaPainel(deps.db, params.id));
-  r.rota('apostilaPainelPagamentos', async ({ deps }) => pagamentosPainel(deps.db));
+  r.rota('apostilaPainelAluno', async ({ deps, params, agora }) => fichaPainel(deps.db, params.id, agora));
+  r.rota('apostilaPainelPagamentos', async ({ deps, query }) => pagamentosPainel(deps.db, query));
+
+  /* ------------------------------------------- onda 1: gestão (16/12/2026) */
+  const autor = (ctx: Pick<Contexto<'apostilaPainelResumo'>, 'deps' | 'usuario' | 'agora' | 'req'>): acoes.AutorPainel => ({
+    deps: ctx.deps,
+    usuario: ctx.usuario,
+    agora: ctx.agora,
+    ip: ctx.req.ip,
+  });
+  const dia = (agora: Date) => agora.toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
+
+  r.rota('apostilaPainelPagamentosCsv', async (ctx) => {
+    const ps = await listaPagamentos(ctx.deps.db, ctx.query);
+    await auditar(ctx.deps.db, ctx.usuario.id, 'exportar.csv', 'apostila:pagamentos', { linhas: ps.length, ...ctx.query }, ctx.agora, { ip: ctx.req.ip });
+    return { nomeArquivo: `apostila-pagamentos-${dia(ctx.agora)}.csv`, conteudo: acoes.csvPagamentos(ps), linhas: ps.length, aviso: ps.length >= 500 ? 'Saíram os 500 mais recentes: filtre para ver o resto.' : null };
+  });
+  r.rota('apostilaPainelEstornar', async (ctx) => {
+    await reconfirmar(ctx.deps, ctx.usuario, ctx.corpo.reconfirmacao, ctx.agora);
+    return { mensagem: await acoes.estornarApostila(autor(ctx), ctx.params.id, ctx.corpo.foraDoPrazo) };
+  });
+  r.rota('apostilaPainelConciliar', async (ctx) => ({ mensagem: await acoes.conciliarApostila(autor(ctx), ctx.params.id) }));
+  r.rota('apostilaPainelCancelarPix', async (ctx) => ({ mensagem: await acoes.cancelarPixApostila(autor(ctx), ctx.params.id) }));
+  r.rota('apostilaPainelReenviarEmail', async (ctx) => ({ mensagem: await acoes.reenviarEmailApostila(autor(ctx), ctx.params.id) }));
+
+  r.rota('apostilaPainelAlunosCsv', async (ctx) => {
+    const { alunos } = await alunosPainel(ctx.deps.db, ctx.query);
+    await auditar(ctx.deps.db, ctx.usuario.id, 'exportar.csv', 'apostila:alunos', { linhas: alunos.length, ...ctx.query }, ctx.agora, { ip: ctx.req.ip });
+    const conteudo = gerarCsv(
+      ['Nome', 'E-mail', 'Celular', 'Cargo', 'Situação', 'Cadastro', 'Respostas', 'Acertos', 'Bloqueado'],
+      alunos.map((a) => [a.nome, a.email, a.celular ?? '', a.cargo ?? '', a.situacao, a.criadoEm.slice(0, 10), a.respostas, a.acertos, a.bloqueado ? 'sim' : 'não']),
+    );
+    return { nomeArquivo: `apostila-alunos-${dia(ctx.agora)}.csv`, conteudo, linhas: alunos.length, aviso: alunos.length >= 500 ? 'Saíram os 500 mais novos: filtre para ver o resto.' : null };
+  });
+  r.rota('apostilaPainelCortesia', async (ctx) => ({ mensagem: await acoes.cortesiaApostila(autor(ctx), ctx.params.id, ctx.corpo.produto, ctx.corpo.motivo) }));
+  r.rota('apostilaPainelBloquear', async (ctx) => ({ mensagem: await acoes.bloquearApostila(autor(ctx), ctx.params.id, ctx.corpo.motivo) }));
+  r.rota('apostilaPainelDesbloquear', async (ctx) => ({ mensagem: await acoes.desbloquearApostila(autor(ctx), ctx.params.id) }));
+  r.rota('apostilaPainelLinkSenha', async (ctx) => acoes.linkSenhaApostila(autor(ctx), ctx.params.id, ctx.corpo.enviarEmail));
+  r.rota('apostilaPainelEncerrarSessoes', async (ctx) => ({ mensagem: await acoes.encerrarSessoesApostila(autor(ctx), ctx.params.id) }));
+  r.rota('apostilaPainelLiberarCargo', async (ctx) => ({ mensagem: await acoes.liberarCargoApostila(autor(ctx), ctx.params.id) }));
+  r.rota('apostilaPainelExportar', async (ctx) => {
+    await reconfirmar(ctx.deps, ctx.usuario, ctx.corpo.reconfirmacao, ctx.agora);
+    return acoes.exportarApostila(autor(ctx), ctx.params.id);
+  });
+  r.rota('apostilaPainelAnonimizar', async (ctx) => {
+    await reconfirmar(ctx.deps, ctx.usuario, ctx.corpo.reconfirmacao, ctx.agora);
+    return { mensagem: await acoes.anonimizarApostila(autor(ctx), ctx.params.id) };
+  });
+
+  r.rota('apostilaPainelPrecos', async ({ deps }) => acoes.precosApostila(deps.db));
+  r.rota('apostilaPainelPrecosSalvar', async (ctx) => {
+    await reconfirmar(ctx.deps, ctx.usuario, ctx.corpo.reconfirmacao, ctx.agora);
+    return acoes.salvarPrecosApostila(autor(ctx), ctx.corpo.precos);
+  });
+  r.rota('apostilaPainelAuditoria', async ({ deps }) => acoes.auditoriaApostila(deps.db));
 }

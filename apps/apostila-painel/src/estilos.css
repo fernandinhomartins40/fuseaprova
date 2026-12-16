@@ -108,7 +108,8 @@ h2 {
   font-weight: 600;
 }
 input,
-select {
+select,
+textarea {
   width: 100%;
   min-height: 2.75rem;
   padding: 0.5rem 0.75rem;
@@ -390,7 +391,11 @@ select {
 }
 @media (min-width: 40rem) {
   .filtros {
-    grid-template-columns: 2fr 1fr;
+    grid-template-columns: 2fr 1fr auto;
+    align-items: end;
+  }
+  .filtros > .botao {
+    margin-bottom: 0.9rem;
   }
 }
 .etiqueta {
@@ -547,4 +552,87 @@ select {
 }
 .olho:hover {
   background: #e2f7fb;
+}
+
+/* ---------------------------------------------- ações (onda 1, 16/12/2026) */
+.botao.claro {
+  background: #fff;
+  color: var(--marinho);
+  border: 2px solid var(--borda);
+}
+.botao.perigo {
+  background: var(--erro);
+  border-bottom-color: #7f1d1d;
+  color: #fff;
+}
+.botao.claro.perigo {
+  background: #fff;
+  color: var(--erro);
+  border-color: var(--erro-fundo);
+}
+.acoes-linha {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.9rem;
+}
+.acoes-linha .link {
+  padding: 0.2rem 0;
+}
+.acoes-grade {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+.fundo-dialogo {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: rgba(16, 25, 45, 0.55);
+}
+.dialogo {
+  width: min(30rem, 100%);
+  max-height: calc(100vh - 2rem);
+  overflow: auto;
+  padding: 1.25rem 1.25rem 1rem;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 18px 40px rgba(16, 25, 45, 0.3);
+}
+.dialogo h2 {
+  margin-top: 0;
+}
+.dialogo-botoes {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+.marcar {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+}
+.marcar input {
+  width: auto;
+  min-height: 0;
+  margin-top: 0.25rem;
+}
+.sucesso {
+  margin-bottom: 0.75rem;
+  padding: 0.75rem;
+  border-radius: 0.7rem;
+  background: var(--acerto-fundo);
+  color: var(--acerto);
+}
+.link-copiar {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+}
+.campo-preco {
+  max-width: 9rem;
 }

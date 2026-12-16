@@ -11,6 +11,8 @@ const MENU = [
   { para: '/', rotulo: 'Visão geral', icone: '📊', fim: true },
   { para: '/alunos', rotulo: 'Alunos', icone: '👥' },
   { para: '/pagamentos', rotulo: 'Pagamentos', icone: '💰' },
+  { para: '/precos', rotulo: 'Preços', icone: '🏷️' },
+  { para: '/historico', rotulo: 'Histórico', icone: '📜' },
 ];
 
 export function Layout() {

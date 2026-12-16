@@ -5,12 +5,24 @@
 import { createHash } from 'node:crypto';
 import { and, desc, eq, gt, gte, ilike, inArray, isNull, or, sql } from 'drizzle-orm';
 import { schema } from '@fuse/db';
-import { CATALOGO_EXTRAS_APOSTILA, ehExtraApostila, PRODUTOS_EXTRAS_APOSTILA, type PainelAluno, type PainelAlunoFicha, type PainelResumoResposta } from '@fuse/shared/api';
+import {
+  CATALOGO_EXTRAS_APOSTILA,
+  ehExtraApostila,
+  PRODUTOS_EXTRAS_APOSTILA,
+  type PainelAluno,
+  type PainelAlunoFicha,
+  type PainelPagamentosQuery,
+  type PainelResumoResposta,
+} from '@fuse/shared/api';
+import { creditosDeSimulado } from './apostilaLoja.js';
+import { filtroPagamentos } from './apostilaPainelAcoes.js';
+import { lerLimite } from './limitador.js';
+import { TROCAS_DE_CARGO } from './apostilaOnline.js';
 import { falha } from '../http/erros.js';
 import { dataSql, type Db } from '../util.js';
 import { gerarHashSenha } from './senhas.js';
 
-const { usuarios, pedidos, apostilaRespostas, cargos, questoes, disciplinas, redefinicoesSenha } = schema;
+const { usuarios, pedidos, apostilaRespostas, cargos, questoes, disciplinas, redefinicoesSenha, sessoes, simulados } = schema;
 const DIA_MS = 86_400_000;
 const PRODUTO = 'apostila_online' as const;
 /** A apostila e os extras vendidos dentro dela (D72): o que entra na receita, nos pagamentos e na ficha. */
@@ -156,10 +168,10 @@ export async function alunosPainel(db: Db, q: { busca?: string | undefined; situ
   return { alunos, total: alunos.length };
 }
 
-export async function fichaPainel(db: Db, id: string): Promise<PainelAlunoFicha> {
+export async function fichaPainel(db: Db, id: string, agora: Date): Promise<PainelAlunoFicha> {
   const [u] = await db.select().from(usuarios).where(and(doAluno, eq(usuarios.id, id)));
   if (!u) throw falha('nao_encontrado', 'Aluno não encontrado.');
-  const [[aluno], ps, ds] = await Promise.all([
+  const [[aluno], ps, ds, cred, [sims], [sess], trocas] = await Promise.all([
     montarAlunos(db, [u]),
     db.select().from(pedidos).where(and(DA_MARCA, eq(pedidos.usuarioId, id))).orderBy(desc(pedidos.criadoEm)),
     db
@@ -170,6 +182,10 @@ export async function fichaPainel(db: Db, id: string): Promise<PainelAlunoFicha>
       .where(eq(apostilaRespostas.usuarioId, id))
       .groupBy(disciplinas.nome)
       .orderBy(disciplinas.nome),
+    creditosDeSimulado(db, id),
+    db.select({ n }).from(simulados).where(eq(simulados.usuarioId, id)),
+    db.select({ n }).from(sessoes).where(and(eq(sessoes.usuarioId, id), gt(sessoes.expiraEm, agora))),
+    lerLimite(db, `apostila-cargo:u:${id}`, agora),
   ]);
   return {
     aluno: aluno!,
@@ -183,11 +199,18 @@ export async function fichaPainel(db: Db, id: string): Promise<PainelAlunoFicha>
       pagoEm: iso(p.pagoEm),
     })),
     disciplinas: ds,
+    extras: {
+      creditos: cred.creditos,
+      simulados: sims?.n ?? 0,
+      sessoesAtivas: sess?.n ?? 0,
+      bloqueioMotivo: u.bloqueioMotivo ?? null,
+      trocasDeCargo: Math.min(trocas?.n ?? 0, TROCAS_DE_CARGO.max),
+    },
   };
 }
 
-export async function pagamentosPainel(db: Db) {
-  const ps = await db
+export async function listaPagamentos(db: Db, q: PainelPagamentosQuery) {
+  return db
     .select({
       id: pedidos.id,
       alunoId: pedidos.usuarioId,
@@ -199,13 +222,29 @@ export async function pagamentosPainel(db: Db) {
       metodo: pedidos.metodo,
       criadoEm: pedidos.criadoEm,
       pagoEm: pedidos.pagoEm,
+      estornadoEm: pedidos.estornadoEm,
+      reembolsoSolicitadoEm: pedidos.reembolsoSolicitadoEm,
     })
     .from(pedidos)
     .innerJoin(usuarios, eq(usuarios.id, pedidos.usuarioId))
-    .where(DA_MARCA)
+    .where(filtroPagamentos(q))
     .orderBy(desc(pedidos.criadoEm))
     .limit(500);
-  return { pagamentos: ps.map((p) => ({ ...p, produto: nomeProduto(p.produto), criadoEm: p.criadoEm.toISOString(), pagoEm: iso(p.pagoEm) })) };
+}
+
+export async function pagamentosPainel(db: Db, q: PainelPagamentosQuery = {}) {
+  const ps = await listaPagamentos(db, q);
+  return {
+    pagamentos: ps.map((p) => ({
+      ...p,
+      produto: nomeProduto(p.produto),
+      produtoCodigo: p.produto,
+      criadoEm: p.criadoEm.toISOString(),
+      pagoEm: iso(p.pagoEm),
+      estornadoEm: iso(p.estornadoEm),
+      reembolsoSolicitadoEm: iso(p.reembolsoSolicitadoEm),
+    })),
+  };
 }
 
 const hashToken = (t: string) => createHash('sha256').update(t).digest('hex');

@@ -179,5 +179,8 @@ export const ACOES_AUDITORIA = [
   'radar.fontes_importar',
   'radar.fonte_ativa',
   'ia.radar_salvar',
+  // Painel da Apostila Certa (onda 1, 16/12/2026)
+  'apostila.cortesia',
+  'apostila.liberar_cargo',
 ] as const;
 export type AcaoAuditoria = (typeof ACOES_AUDITORIA)[number];

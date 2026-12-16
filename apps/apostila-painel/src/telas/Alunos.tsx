@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { keepPreviousData, useQuery } from '@tanstack/react-query';
+import { keepPreviousData, useMutation, useQuery } from '@tanstack/react-query';
 import type { PainelAluno } from '@fuse/shared/api';
-import { api, data, dataHora, pct } from '../api';
+import { api, data, dataHora, mensagemDeErro, pct } from '../api';
+import { baixar } from './Acoes';
 import { Estado, Pagina, Situacao, SITUACOES } from './comum';
 
 export function Alunos() {
@@ -13,6 +14,10 @@ export function Alunos() {
     queryKey: ['alunos', query],
     queryFn: () => api('apostilaPainelAlunos', { query }),
     placeholderData: keepPreviousData,
+  });
+  const csv = useMutation({
+    mutationFn: () => api('apostilaPainelAlunosCsv', { query }),
+    onSuccess: (r) => baixar(r.nomeArquivo, r.conteudo),
   });
   return (
     <Pagina titulo="Alunos">
@@ -41,7 +46,15 @@ export function Alunos() {
             ))}
           </select>
         </div>
+        <button type="button" className="botao claro" onClick={() => csv.mutate()} disabled={csv.isPending}>
+          {csv.isPending ? 'Gerando…' : 'Baixar CSV'}
+        </button>
       </div>
+      {csv.isError && (
+        <p role="alert" className="erro">
+          {mensagemDeErro(csv.error)}
+        </p>
+      )}
       {!q.data ? (
         <Estado q={q} />
       ) : (

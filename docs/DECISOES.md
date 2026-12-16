@@ -799,3 +799,13 @@ Cada banca cobra de um jeito: FAU e FGV usam 5 alternativas, várias bancas muni
     - cabeçalhos HSTS, CSP, X-Frame-Options e `nosniff`;
     - nada de `.env`, `.git` ou source maps expostos.
 
+
+## D73. Painel da Apostila Certa com as funções do /super (16/12/2026, decisão do dono)
+O dono pediu o painel da apostila "idêntico à quantidade de funções" do superadmin do Fuse Aprova. Vai em duas ondas, sempre preso à marca apostila (aluno da marca, pedido de produto da apostila; o resto responde 404).
+- **Onda 1 (no ar):**
+  - pagamentos com filtro e busca, CSV, reembolso pelo Asaas (uma vez só, com reconfirmação), desfazer cortesia, conferir no Asaas, cancelar Pix e reenviar e-mail;
+  - no aluno: cortesia (pedido pago de R$ 0, fora da receita; só do que está à venda), bloquear e desbloquear, link de senha nova (a página `/redefinir` da apostila), encerrar sessões, liberar troca de cargo, exportar e excluir (LGPD, com reconfirmação), CSV;
+  - preços editáveis com reconfirmação (chaves `preco_apostila_online` e `preco_<extra>`);
+  - histórico das ações das contas da marca apostila (a equipe do Fuse Aprova não aparece).
+- **Onda 2:** equipe (convidar outro admin), comunicação por e-mail, webhooks, saldo e extrato do Asaas e financeiro.
+- **Fica no Fuse Aprova:** radar de concursos, sorteio do Instagram, chaves da IA, concursos e edição do banco de questões. São do produto Fuse; o dono decide se quer alguma delas na apostila.
