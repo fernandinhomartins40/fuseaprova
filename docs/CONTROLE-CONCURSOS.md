@@ -120,14 +120,14 @@ Pesquisa de 16/12/2026. "Site" = fonte oficial. JC = jcconcursos.com.br; EG = es
 
 | Banca | Site oficial | Outras fontes |
 |---|---|---|
-| AMEOSC | ameosc.selecao.net.br: 452 arquivos de caderno liberados (451 de 2026, 57 certames), zip com tipos 1 a 4, e gabarito definitivo. Outros 292 (2021 a 2026) no servidor proibido | EG 131 |
-| FURB | concursos.furb.br: 400 cadernos, 19 certames, adaptador pronto | EG 47, JC 5, QC |
-| Univali | univali.selecao.net.br: cerca de 107 cadernos liberados (2026) e gabaritos; 150 no servidor proibido | JC 24 (2013) |
+| AMEOSC | ameosc.selecao.net.br: cerca de 450 arquivos liberados de 2026 (tipos 1 a 4; só o tipo 1 vale, perto de 120 provas) com gabarito definitivo. **Na rotina do GitHub desde 16/12** | EG 131, JC 32 (2015) |
+| FURB | concursos.furb.br: 195 provas liberadas de 2026, perto de 7 mil questões, com a resposta oficial escrita na própria prova. **Na rotina do GitHub** | EG 47, JC 5, QC |
+| Univali | univali.selecao.net.br: 107 provas liberadas (2026), perto de 4 mil questões; parte espera o gabarito definitivo. **Na rotina do GitHub desde 16/12** | JC 24 (2013) |
 | Objetiva | objetivas.selecao.net.br: 43 cadernos ("Vistas de Provas") em 4 dos 60 certames mais novos, de 270. Parecem ficar pouco tempo no ar. O caderno proíbe reprodução sem autorização | EG 81 |
-| Selecon | selecon.selecao.net.br: 345 cadernos, já no catálogo | EG 47 |
+| Selecon | selecon.selecao.net.br: só cerca de 35 provas liberadas; as outras 300 estão no servidor proibido | EG 47 |
 | FGV | conhecimento.fgv.br, já no catálogo | EG 1.312 |
 | Instituto AOCP | caderno não abriu para o coletor | JC 453 (2013 a 2016, no catálogo), EG 1.148 + 358 |
-| FEPESE | captcha | EG 965, JC 20, QC 2025 |
+| FEPESE | Lista oficial com 531 concursos (210 desde 2021), cada um com site próprio, provas e gabarito definitivo abertos. **Na rotina do GitHub desde 16/12** | EG 965, JC 49 (2015 e 2016) |
 | Fundatec | desafio contra robô | EG 321, JC 5, QC 2025 |
 | Consulpam | consulpam.selecao.net.br: 283 arquivos, todos no servidor proibido | EG 173 |
 | FAFIPA | só gabarito; caderno com login | EG 69, JC 13 (2015), QC 2025 e 2026 |
