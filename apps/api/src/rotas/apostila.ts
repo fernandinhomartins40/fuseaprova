@@ -187,8 +187,8 @@ export function rotasApostilaOnline(r: Registrador): void {
 
   r.rota('apostilaMe', async ({ usuario, deps }) => apostilaMe(deps.db, usuario));
 
-  r.rota('apostilaMeAtualizar', async ({ usuario, corpo, deps }) =>
-    apostilaMe(deps.db, await trocarCargoApostila(deps.db, usuario, corpo.cargoId)),
+  r.rota('apostilaMeAtualizar', async ({ usuario, corpo, deps, agora }) =>
+    apostilaMe(deps.db, await trocarCargoApostila(deps.db, usuario, corpo.cargoId, agora)),
   );
 
   r.rota('apostilaCargos', async ({ deps }) => ({ cargos: await cargosDaApostila(deps.db) }));

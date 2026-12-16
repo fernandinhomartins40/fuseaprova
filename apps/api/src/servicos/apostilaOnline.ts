@@ -19,6 +19,7 @@ import type { Usuario } from '../contexto.js';
 import { falha } from '../http/erros.js';
 import type { Db } from '../util.js';
 import { comprouApostilas, precoDoProduto } from './apostilas.js';
+import { consumirLimite } from './limitador.js';
 import { focoNaArea, questaoDoFoco, type Foco } from './foco.js';
 import { carregarQuestoes, questaoVisivel, type EscopoQuestoes } from './questoes.js';
 import { estruturaDaTrilha, secaoNaTrilha } from './trilha.js';
@@ -61,10 +62,26 @@ export async function apostilaMe(db: Db, u: Usuario): Promise<ApostilaMeResposta
   return { id: u.id, nome: u.nome, email: u.email, comprado, cargo, precoCentavos };
 }
 
+/**
+ * Segurança (16/12/2026): cada cargo mostra as suas 8 questões por matéria; trocar de cargo à vontade
+ * abriria quase o banco inteiro. A 1ª escolha é livre; depois, até 3 trocas a cada 30 dias.
+ */
+export const TROCAS_DE_CARGO = { max: 3, janelaMs: 30 * 86_400_000 } as const;
+
 /** PATCH /apostila/me: o cargo precisa ser da lista de `cargosDaApostila`. */
-export async function trocarCargoApostila(db: Db, u: Usuario, cargoId: string): Promise<Usuario> {
+export async function trocarCargoApostila(db: Db, u: Usuario, cargoId: string, agora: Date): Promise<Usuario> {
   const cargo = (await cargosDaApostila(db)).find((c) => c.id === cargoId);
   if (!cargo) throw falha('validacao', 'Escolha um cargo da lista.', { cargoId: 'Escolha um cargo da lista.' });
+  if (u.cargoId === cargo.id) return u;
+  if (u.cargoId) {
+    const r = await consumirLimite(db, `apostila-cargo:u:${u.id}`, TROCAS_DE_CARGO.max, TROCAS_DE_CARGO.janelaMs, agora);
+    if (!r.permitido) {
+      const data = r.janelaFim.toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' });
+      throw falha('conflito', `Você já trocou de cargo ${TROCAS_DE_CARGO.max} vezes neste período. Poderá trocar de novo a partir de ${data}.`, {
+        cargoId: 'Limite de trocas de cargo atingido.',
+      });
+    }
+  }
   const concurso = await concursoAtivo(db);
   const [novo] = await db
     .update(usuarios)

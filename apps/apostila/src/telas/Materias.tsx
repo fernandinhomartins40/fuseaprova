@@ -24,6 +24,7 @@ function EscolherCargo({ atual }: { atual: string | null }) {
           </option>
         ))}
       </select>
+      {atual && <p className="nota">Você pode trocar de cargo até 3 vezes por mês.</p>}
       {trocar.isError && (
         <p className="erro" role="alert">
           {mensagemDeErro(trocar.error)}

@@ -785,4 +785,17 @@ Cada banca cobra de um jeito: FAU e FGV usam 5 alternativas, várias bancas muni
   - O painel do dono mostra o produto em cada pagamento e as vendas de cada extra.
   - Erro novo `sem_creditos` (409): o 402 continua só para "apostila não paga".
   - Intensivão e combo ficam fora da vitrine até o intensivão da apostila estar pronto.
+- **Revisão de segurança (16/12/2026):**
+  - Achado: trocando de cargo, o aluno via as 8 questões de cada cargo. Com 4 cargos viu 655 questões em vez de 328.
+  - Correção: a 1ª escolha de cargo é livre; depois, até 3 trocas a cada 30 dias, contadas no limitador persistente (`apostila-cargo:u:<id>`).
+  - O que resistiu no site no ar:
+    - rotas sem login (401) e rotas de teste (404);
+    - Pix de produto fora da vitrine ou inventado;
+    - resposta depois de entregar o simulado;
+    - painel do dono com conta de aluno (403);
+    - campos extras no PATCH (ignorados);
+    - questão fora das 8 (404);
+    - `text/plain` no lugar de JSON;
+    - cabeçalhos HSTS, CSP, X-Frame-Options e `nosniff`;
+    - nada de `.env`, `.git` ou source maps expostos.
 

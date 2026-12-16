@@ -126,6 +126,25 @@ describe('loja da apostila', () => {
   });
 });
 
+describe('troca de cargo (segurança)', () => {
+  it('a 1ª escolha é livre; depois, 3 trocas e a 4ª é recusada; repetir o mesmo cargo não conta', async () => {
+    const a = await cadastrar(); // já escolheu Agente Administrativo
+    const cargos = (await t.chamar('apostilaCargos')).json().cargos as { id: string; nome: string }[];
+    const outros = cargos.filter((c) => c.nome !== 'Agente Administrativo').slice(0, 4);
+    expect(outros).toHaveLength(4);
+    for (const c of outros.slice(0, 3)) {
+      const r = await t.chamar('apostilaMeAtualizar', { cookie: a.cookie, corpo: { cargoId: c.id } });
+      expect(r.statusCode, r.body).toBe(200);
+    }
+    const mesmo = await t.chamar('apostilaMeAtualizar', { cookie: a.cookie, corpo: { cargoId: outros[2]!.id } });
+    expect(mesmo.statusCode).toBe(200);
+    const quarta = await t.chamar('apostilaMeAtualizar', { cookie: a.cookie, corpo: { cargoId: outros[3]!.id } });
+    expect(quarta.statusCode).toBe(409);
+    expect(quarta.json().erro).toMatch(/trocou de cargo 3 vezes/);
+    expect((await t.chamar('apostilaMe', { cookie: a.cookie })).json().cargo.id).toBe(outros[2]!.id);
+  });
+});
+
 describe('simulados da apostila', () => {
   it('preferirSem: a lista sem as evitadas vem antes da original', () => {
     expect(preferirSem(new Set(['b']), [['a', 'b'], ['c']])).toEqual([['a'], ['a', 'b'], ['c'], ['c']]);
