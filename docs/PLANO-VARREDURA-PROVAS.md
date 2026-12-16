@@ -35,7 +35,7 @@ No máximo 2 agentes ao mesmo tempo.
 |---|---|---|---|
 | 1 | FURB e FEPESE | 42 | feito: FEPESE abre as provas (coletor ampliado para 200 por rodada); FURB só deixa gabarito, cadernos pelo PCI |
 | 1 | AMEOSC | 82 | feito: 81 achados no site oficial; lista para baixar no navegador em docs/AMEOSC-BAIXAR.md |
-| 2 | Objetiva | 122 | em andamento |
-| 2 | Selecon | 37 | em andamento |
-| 3 | Access, Univida, Gama, Univali e FAFIPA | 67 | a fazer |
+| 2 | Objetiva | 122 | feito: o site só publica gabaritos (cadernos ficam na área do candidato, com login). Cadernos só pelo PCI |
+| 2 | Selecon | 37 | feito: o site selecon.org.br tem cerca de 900 cadernos de 2021 a 2025, com gabarito oficial. Coletor novo no ar; a tarefa do PC baixa sozinha |
+| 3 | Access, Univida, Gama, Univali e FAFIPA | 67 | em andamento |
 | 4 | Demais bancas (Fundatec, Avança SP, Consulplan, Cotec etc.) | cerca de 1.700 | a fazer |
