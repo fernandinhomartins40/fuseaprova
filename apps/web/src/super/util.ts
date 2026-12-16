@@ -10,6 +10,7 @@ import {
   type Papel,
 } from '@fuse/shared';
 import type { ArquivoCsvResposta } from '@fuse/shared/api';
+import { CATALOGO_EXTRAS_APOSTILA, ehExtraApostila } from '@fuse/shared/api';
 
 export const BASE_SUPER = '/super';
 export const caminho = (p = '') => (p ? `${BASE_SUPER}/${p}` : BASE_SUPER);
@@ -20,10 +21,12 @@ export const NOMES_METODO: Record<'asaas' | 'manual', string> = { asaas: 'Pix (A
 
 /** D34: o que o pedido comprou (as apostilas não têm concurso). */
 export function produtoDoPedido(
-  p: { produto?: 'concurso' | 'apostilas' | 'apostila_online' | undefined; concurso: { nome: string } | null },
+  p: { produto?: string | undefined; concurso: { nome: string } | null },
   semConcurso = 'Sem concurso',
 ): string {
   if (p.produto === 'apostila_online') return 'Apostila online';
+  // D72: extras vendidos dentro da apostila online.
+  if (p.produto && ehExtraApostila(p.produto)) return `Apostila online: ${CATALOGO_EXTRAS_APOSTILA[p.produto].nome}`;
   return p.produto === 'apostilas' ? 'Apostilas (PDF)' : (p.concurso?.nome ?? semConcurso);
 }
 
