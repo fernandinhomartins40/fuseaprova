@@ -3,7 +3,7 @@
  * temas da trilha do cargo (com o foco D46/D64 e as regras D52), o resumo são as mini-aulas do tema e
  * as questões são só as publicadas. O gabarito nunca vai junto da questão: sai só na resposta.
  */
-import { and, asc, eq, inArray, sql } from 'drizzle-orm';
+import { and, asc, desc, eq, inArray, sql } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import type {
   ApostilaCargo,
@@ -125,11 +125,29 @@ function questoesDaMateriaSql(m: Materia, escopo: NonNullable<EscopoQuestoes>) {
   );
 }
 
+/**
+ * D72: a apostila de R$ 97 mostra até 8 questões por matéria; as demais ficam para os simulados e o
+ * intensivão vendidos à parte. A escolha é estável: primeiro as da FAU (com fonte), depois as que têm
+ * mini-aula, e o id desempata.
+ */
+export const QUESTOES_POR_MATERIA = 8;
+
+async function idsDaMateria(db: Db, m: Materia, escopo: NonNullable<EscopoQuestoes>): Promise<string[]> {
+  const rows = await db
+    .select({ id: questoes.id })
+    .from(questoes)
+    .where(questoesDaMateriaSql(m, escopo))
+    .orderBy(desc(sql`${questoes.origem} = 'fau_real'`), desc(sql`${questoes.aula} is not null`), asc(questoes.id))
+    .limit(QUESTOES_POR_MATERIA);
+  return rows.map((r) => r.id);
+}
+
 async function montarMateria(db: Db, m: Materia, escopo: NonNullable<EscopoQuestoes>, usuarioId: string | null): Promise<ApostilaMateriaResposta> {
   const [assunto] = await db
     .select({ nome: assuntos.nome, dicaTitulo: assuntos.dicaTitulo, dicaTexto: assuntos.dicaTexto, dicaExemplo: assuntos.dicaExemplo })
     .from(assuntos)
     .where(eq(assuntos.id, m.id));
+  const ids = await idsDaMateria(db, m, escopo);
   const rows = await db
     .select({
       id: questoes.id,
@@ -142,8 +160,8 @@ async function montarMateria(db: Db, m: Materia, escopo: NonNullable<EscopoQuest
     })
     .from(questoes)
     .leftJoin(provasOrigem, eq(provasOrigem.id, questoes.provaOrigemId))
-    .where(questoesDaMateriaSql(m, escopo))
-    .orderBy(asc(questoes.id));
+    .where(and(questoesDaMateriaSql(m, escopo), inArray(questoes.id, ids.length ? ids : ['00000000-0000-0000-0000-000000000000'])))
+    .orderBy(desc(sql`${questoes.origem} = 'fau_real'`), desc(sql`${questoes.aula} is not null`), asc(questoes.id));
   const marcas = usuarioId && rows.length
     ? new Map(
         (
@@ -188,7 +206,7 @@ export async function materiaDaApostila(db: Db, u: Usuario, materiaId: string): 
 
 /** Corrige a questão (que precisa ser da matéria `m`) e devolve o gabarito e a explicação. */
 async function corrigir(db: Db, m: Materia, escopo: NonNullable<EscopoQuestoes>, questaoId: string, letra: Letra) {
-  const [dela] = await db.select({ id: questoes.id }).from(questoes).where(and(eq(questoes.id, questaoId), questoesDaMateriaSql(m, escopo)));
+  const dela = (await idsDaMateria(db, m, escopo)).includes(questaoId);
   const q = dela ? (await carregarQuestoes(db, [questaoId], { soVisiveis: true, escopo })).get(questaoId) : undefined;
   if (!q) throw falha('nao_encontrado', 'Questão não encontrada.');
   return { acertou: letra === q.gabarito, gabarito: q.gabarito, explicacao: q.explicacao };

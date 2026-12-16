@@ -767,3 +767,12 @@ Cada banca cobra de um jeito: FAU e FGV usam 5 alternativas, várias bancas muni
 - **Contato (dono, 15/12):** os dados da Fuse Agência podem aparecer; o nome Fuse Aprova, não. O site (rodapé, termos e privacidade) e os e-mails mostram `contato@fuseagencia.com.br` e o WhatsApp (42) 99929-2274.
 - **Domínio de envio (15/12):** `apostilacerta.com` cadastrado no Velomail pelo MCP (domínio 17, mesma conta do fuseaprova.com.br) e verificado. DNS na Hostinger: MX e SPF em `uz-mail`, DKIM em `default._domainkey` e DMARC `p=none` com relatório para o Velomail (antes era `p=reject` sem envio). O SPF e o MX nulo da raiz ficaram como estavam. Envio de teste aceito.
 - **Painel (D70):** "mostrar senha" no login e no convite, e "Confirmar senha" no convite.
+
+## D72. Apostila Certa enxuta e produtos dentro do app (15/12/2026, decisão do dono)
+- **Base de R$ 97:** todos os assuntos do edital do cargo (a mesma trilha do Fuse Aprova), mas **até 8 questões por assunto**. A escolha é estável: primeiro as da FAU com fonte, depois as inéditas com mini-aula, com o id desempatando. Antes, a apostila mostrava quase o banco inteiro (2.763 questões para Auxiliar Administrativo). Uma questão fora das 8 não é corrigida (404).
+- **Produtos à parte**, preços aprovados (sugestão aceita pelo dono):
+  - simulados: 10 por R$ 29, 20 por R$ 49 e 30 por R$ 67;
+  - Intensivão Palmital: R$ 67;
+  - combo Intensivão + 20 simulados: R$ 97.
+  Os simulados e o intensivão usam as questões que passam das 8. O plano está em `docs/PLANO-APOSTILA-PRODUTOS.md`.
+

@@ -1,4 +1,4 @@
-import { eq } from 'drizzle-orm';
+import { and, eq } from 'drizzle-orm';
 import type { LightMyRequestResponse } from 'fastify';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { schema } from '@fuse/db';
@@ -11,6 +11,7 @@ import {
 } from '@fuse/shared/api';
 import { criarAmbienteTeste, type AmbienteTeste } from '../src/teste/index.js';
 import { CHAVE_PRECO_APOSTILA_ONLINE } from '../src/servicos/apostilas.js';
+import { QUESTOES_POR_MATERIA } from '../src/servicos/apostilaOnline.js';
 import { gabaritos, errada, usuario } from './ajuda.js';
 import { condicaoSegmento } from '../src/rotas/super/comunicacao.js';
 import { sql } from 'drizzle-orm';
@@ -313,5 +314,31 @@ describe('apostila online: conta, senha e e-mails da marca', () => {
     expect(del.statusCode, del.body).toBe(200);
     expect((await t.chamar('apostilaMe', { cookie: a.cookie })).statusCode).toBe(401);
     expect((await t.chamar('apostilaLogin', { corpo: { email: a.email, senha: a.senha } })).statusCode).toBe(401);
+  });
+});
+
+describe('apostila online: até 8 questões por matéria (D72)', () => {
+  it('cada matéria mostra no máximo 8; uma questão de fora não é corrigida', async () => {
+    const a = await cadastrarApostila();
+    await escolherCargo(a.cookie);
+    await comprar(a.cookie);
+    const lista = (await t.chamar('apostilaMaterias', { cookie: a.cookie })).json();
+    let fora: string | null = null;
+    for (const m of lista.materias as { id: string }[]) {
+      const j = (await t.chamar('apostilaMateria', { cookie: a.cookie, params: { id: m.id } })).json();
+      expect(j.questoes.length).toBeLessThanOrEqual(QUESTOES_POR_MATERIA);
+      if (!fora && j.questoes.length === QUESTOES_POR_MATERIA) {
+        const vistas = new Set((j.questoes as { id: string }[]).map((q) => q.id));
+        const resto = await t.db
+          .select({ id: schema.questoes.id })
+          .from(schema.questoes)
+          .where(and(eq(schema.questoes.assuntoId, m.id), eq(schema.questoes.status, 'publicada')));
+        fora = resto.map((r) => r.id).find((id) => !vistas.has(id)) ?? null;
+      }
+    }
+    if (fora) {
+      const r = await t.chamar('apostilaResponder', { cookie: a.cookie, corpo: { questaoId: fora, letra: 'A' } });
+      expect(r.statusCode).toBe(404);
+    }
   });
 });
