@@ -126,6 +126,8 @@ Tema do edital que não existe na área do cargo é pauta de conteúdo (passos 3
 
 ## 7. O concurso no banco
 
+**Caminho atual (D74):** crie `editais/<concurso>/montagem.ts`, como o de Itapema, registre em `editais/montagens.ts` e rode `pnpm --filter @fuse/api cli concurso:montar --concurso <slug>` (simula) e depois com `--confirmar`. Ele substitui os passos 1 e 2 abaixo.
+
 1. No painel, em `/admin/concursos`, use **Clonar** a partir de Palmital (`adminConcursoClonar`).
    - Informe o slug, o nome, a banca, o órgão, o município e a UF. O `<slug>` tem de ser igual ao do pacote.
    - O clone copia a trilha: unidades, seções e lições apontando para os mesmos assuntos.

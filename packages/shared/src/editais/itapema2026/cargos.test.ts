@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { AREAS_CARGO } from '../../dominio.js';
 import { PROFISSOES } from '../../profissoes.js';
 import { pacoteDoConcurso } from '../index.js';
+import { MONTAGENS } from '../montagens.js';
 import {
   AREA_DO_CARGO_ITAPEMA,
   CARGOS_ITAPEMA,
@@ -39,5 +40,16 @@ describe('edital de Itapema 2026', () => {
     const p = pacoteDoConcurso('itapema-sc-2026')!;
     expect(p.bancasDoConcurso).toContain('FURB');
     expect(p.cargos).toBe(CARGOS_ITAPEMA);
+  });
+
+  it('a montagem tem os mesmos cargos do pacote, cada um com a prova e o conteúdo do edital', () => {
+    const m = MONTAGENS.find((x) => x.slug === 'itapema-sc-2026')!;
+    expect(m.cargos.map((c) => c.nome)).toEqual(CARGOS_ITAPEMA.map((c) => c.nome));
+    for (const c of m.cargos) {
+      expect(c.conteudoProgramatico, c.nome).not.toContain('undefined');
+      expect(c.conteudoProgramatico, c.nome).toContain('Língua portuguesa: ');
+    }
+    const acs = m.cargos.find((c) => c.nome === 'Agente Comunitário de Saúde')!;
+    expect(acs.distribuicao).toMatchObject({ portugues: 5, matematica: 5, gerais: 10, especificos: 10 });
   });
 });

@@ -39,6 +39,11 @@
  *     Importa as questões autorais (dados/autorais/**\/*.json) como rascunho, sem duplicar.
  *     Sem --confirmar só mostra o antes e o que entraria. --concurso (D53): o slug do concurso
  *     do pacote do edital (padrão: palmital-pr-2026).
+ *
+ * D74:
+ *   pnpm --filter @fuse/api cli concurso:montar --concurso <slug> [--confirmar]
+ *     Cria o concurso INATIVO, com a trilha de Palmital e os cargos do edital (@fuse/shared/montagens).
+ *     Sem --confirmar só mostra o que faria. Rodar de novo atualiza; concurso ativo é recusado.
  */
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -54,6 +59,7 @@ import {
   planejarEditalPalmital,
   publicarEditalPalmital,
 } from './servicos/editalPalmital.js';
+import { montarConcurso } from './servicos/montarConcurso.js';
 import {
   descreverLeiDeOutroMunicipio,
   descreverRelatorioFoco,
@@ -334,6 +340,24 @@ async function apostilaAlunoTeste(args: string[]): Promise<void> {
   }
 }
 
+async function concursoMontar(args: string[]): Promise<void> {
+  const { values } = parseArgs({
+    args,
+    options: { concurso: { type: 'string' }, confirmar: { type: 'boolean' } },
+  });
+  if (!values.concurso) throw new Error('Informe --concurso <slug>.');
+  const gravar = values.confirmar === true;
+  const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
+  try {
+    const r = await montarConcurso(conexao.db, values.concurso, new Date(), { gravar });
+    console.info(`${r.nome} (${r.criado ? `novo: ${r.unidades} unidades e ${r.secoes} seções` : 'já existia: dados atualizados'})`);
+    console.info(`${r.cargosDoEdital.length} cargos do edital:\n  ${r.cargosDoEdital.join('\n  ')}`);
+    console.info(gravar ? 'Gravado. O concurso está INATIVO.' : 'SIMULAÇÃO: nada foi gravado. Para gravar: --confirmar');
+  } finally {
+    await conexao.fechar();
+  }
+}
+
 const [comando, ...resto] = process.argv.slice(2);
 try {
   if (comando === 'admin:criar') await adminCriar(resto);
@@ -342,11 +366,12 @@ try {
   else if (comando === 'edital:palmital') await editalPalmital(resto);
   else if (comando === 'foco:cargo') await focoCargo(resto);
   else if (comando === 'autorais:importar') await autoraisImportar(resto);
+  else if (comando === 'concurso:montar') await concursoMontar(resto);
   else if (comando === 'apostila:convite-painel') await apostilaConvitePainel(resto);
   else if (comando === 'apostila:aluno-teste') await apostilaAlunoTeste(resto);
   else {
     console.info(
-      'Comandos:\n  admin:criar --email <e-mail> --nome "<nome completo>" [--senha <senha>]\n  superadmin:criar --email <e-mail> [--nome "<nome completo>"] [--senha <senha>]\n  superadmin:resetar-2fa --email <e-mail> [--marca apostila]\n  edital:palmital [--simular | --aplicar | --publicar | --desfazer] [--confirmar]\n  foco:cargo [--revisoes | --desfazer] [--confirmar]\n  autorais:importar <pasta> [--concurso <slug>] [--confirmar]\n  apostila:convite-painel [--site https://apostilacerta.com]\n  apostila:aluno-teste --email <e-mail>',
+      'Comandos:\n  admin:criar --email <e-mail> --nome "<nome completo>" [--senha <senha>]\n  superadmin:criar --email <e-mail> [--nome "<nome completo>"] [--senha <senha>]\n  superadmin:resetar-2fa --email <e-mail> [--marca apostila]\n  edital:palmital [--simular | --aplicar | --publicar | --desfazer] [--confirmar]\n  foco:cargo [--revisoes | --desfazer] [--confirmar]\n  autorais:importar <pasta> [--concurso <slug>] [--confirmar]\n  concurso:montar --concurso <slug> [--confirmar]\n  apostila:convite-painel [--site https://apostilacerta.com]\n  apostila:aluno-teste --email <e-mail>',
     );
     process.exitCode = comando ? 1 : 0;
   }

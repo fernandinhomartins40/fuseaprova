@@ -24,6 +24,11 @@
       "@fuse/source": "./src/editais/index.ts",
       "types": "./dist/editais/index.d.ts",
       "default": "./dist/editais/index.js"
+    },
+    "./montagens": {
+      "@fuse/source": "./src/editais/montagens.ts",
+      "types": "./dist/editais/montagens.d.ts",
+      "default": "./dist/editais/montagens.js"
     }
   },
   "scripts": {
