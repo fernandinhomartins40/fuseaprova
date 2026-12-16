@@ -147,6 +147,17 @@ Pesquisa de 16/12/2026. "Site" = fonte oficial. JC = jcconcursos.com.br; EG = es
 | OMNI, Unicampo, Instituto Legalle, Actio, SC Treinamentos, INQC, GL, Patativa | só gabarito nas páginas lidas | nenhuma encontrada |
 | IGECS, FADEP | sem acesso ao conteúdo | nenhuma encontrada |
 
+**Varredura de sites regionais e agregadores (16/12/2026):**
+
+| Fonte | O que tem | Situação |
+|---|---|---|
+| JR Concursos (jrconcursos.com.br) | 227 provas com gabarito, a maioria de 2025 e 2026 (FURB 73, FEPESE 47, Legalle 23, IBAM 9, FGV 15) | **Na coleta diária do GitHub desde 16/12** (`jrconcursos`). As provas que já temos são reconhecidas e não duplicam |
+| Provas Brasil (provasbrasil.com.br) | Catálogo de cerca de 260 mil provas (54 mil de 2022 em diante), com banca, órgão, cargo e ano | **Não entrega os arquivos**: o download devolve só folhas de "informações" ou erro (13 testadas). Serve só como mapa do que existe |
+| Gabarite (gabarite.com.br) | Provas da FAFIPA e de outras bancas, inclusive de 2025 | Download pede cadastro: fica de fora |
+| FAFIPA (fundacaofafipa.org.br) | Caderno e gabarito de cada concurso | O robots.txt proíbe robôs na pasta dos PDFs (`/uploads/`). Algumas prefeituras publicam o caderno no próprio site (ex.: Contenda 2024): caminho a seguir, prefeitura por prefeitura |
+| Instituto Verbena (UFG, Goiás) | Cadernos abertos por cargo em `sistemas.institutoverbena.ufg.br/<ano>/<concurso>/sistema/provas_gabaritos/` | A lista de concursos é montada por script; falta um adaptador |
+| PCI Concursos | Maior acervo aberto | O download tem verificação "não sou robô": só lista, ou baixar à mão |
+
 ## 5. O que falta depois da pesquisa
 1. O dono escolher quais concursos abrir primeiro, pela data da prova e pela banca.
 2. Montar cada um pelo roteiro de `docs/NOVO-CONCURSO.md`.
