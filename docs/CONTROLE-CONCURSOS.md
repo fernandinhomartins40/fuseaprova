@@ -127,7 +127,7 @@ Pesquisa de 16/12/2026. "Site" = fonte oficial. JC = jcconcursos.com.br; EG = es
 | Selecon | selecon.selecao.net.br: só cerca de 35 provas liberadas; as outras 300 estão no servidor proibido | EG 47 |
 | FGV | conhecimento.fgv.br, já no catálogo | EG 1.312 |
 | Instituto AOCP | caderno não abriu para o coletor | JC 453 (2013 a 2016, no catálogo), EG 1.148 + 358 |
-| FEPESE | Lista oficial com 531 concursos (210 desde 2021), cada um com site próprio, provas e gabarito definitivo abertos. **Na rotina do GitHub desde 16/12** | EG 965, JC 49 (2015 e 2016) |
+| FEPESE | Lista oficial com 531 concursos (210 desde 2021), cada um com site próprio, provas e gabarito definitivo abertos. **Na tarefa automática do PC desde 16/12 (os sites de 2021 a 2024 não abrem do GitHub)** | EG 965, JC 49 (2015 e 2016) |
 | Fundatec | desafio contra robô | EG 321, JC 5, QC 2025 |
 | Consulpam | consulpam.selecao.net.br: 283 arquivos, todos no servidor proibido | EG 173 |
 | FAFIPA | só gabarito; caderno com login | EG 69, JC 13 (2015), QC 2025 e 2026 |
