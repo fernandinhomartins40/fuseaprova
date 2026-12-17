@@ -4,7 +4,7 @@
 
 Ordem definida pelo dono em 16/12/2026: **primeiro prefeituras e câmaras; os concursos maiores vêm na sequência.**
 
-**Concursos com inscrições abertas e data da prova, por banca:** `docs/CONCURSOS-ABERTOS.md` (112 em 16/12/2026).
+**Concursos com inscrições abertas e data da prova, por banca:** `docs/CONCURSOS-ABERTOS.md` (112 em 16/12/2026, mais os novos de 17/12 nos nº 79 a 95 abaixo). As questões baixadas da Quest ficam só no banco privado (nunca neste repositório).
 
 Situação: ✅ pesquisado · ⚠️ pesquisado, mas sem concurso novo confirmado · 🔎 a pesquisar
 
@@ -94,6 +94,29 @@ As datas e bancas vêm das notícias do PCI Concursos e de buscas, lidas em 16/1
 | 57 | ✅ Barra do Garças-MT, Prefeitura | Selecon | 18/11 a 07/01 | 31/01/2027 | Educação (387 vagas) e médicos (6) |
 | 58 | ✅ Itu-SP, Prefeitura | IGECS | 27/11 a 15/02 | 21/03/2027 | 94 vagas |
 | 59 | ✅ Guiratinga-MT, Prefeitura | Selecon | 10/12 a 20/01 | 14/02/2027 | 2 editais, 45 vagas |
+
+### Novos achados em 17/12/2026 (fontes: notícias; conferir no edital antes de anunciar)
+| # | Concurso | Banca | Inscrições | Prova | Observação |
+|---|---|---|---|---|---|
+| 79 | ✅ Penápolis-SP, Prefeitura | GL Consultoria | 17/12 a 13/01 | 24/01/2027 | 36 vagas + CR, 27 cargos; Quest só tem 35 questões da banca |
+| 80 | ✅ Itaguajé-PR, Prefeitura | Instituto Unicampo | 18/12 a 14/01 | 31/01/2027 | 10 vagas + CR; Quest só tem 34 questões da banca |
+| 81 | ✅ Borborema-SP, Prefeitura | ABCP | 15/12 a 18/01 | 31/01/2027 | 29 vagas + CR |
+| 82 | ✅ Costa Rica-MS, Guarda Municipal | Inep Brasil | 14/12 a 10/01 | 31/01/2027 | 20 vagas + 60 CR |
+| 83 | ✅ Ponte Branca-MT, Prefeitura | W2 Auditores | 22/12 a 20/01 | 31/01/2027 | 41 vagas + CR; banca fora da Quest |
+| 84 | ✅ Brochier-RS, Prefeitura | Legalle | 15/12 a 13/01 | 13/02/2027 | 14 vagas + CR; Legalle já no banco privado |
+| 85 | ✅ Jesuítas-PR, Prefeitura | Unioeste | 21/12 a 03/02 | 28/02/2027 | 34 vagas + CR; Unioeste já no banco privado |
+| 86 | ✅ Santa Luzia-MG, Prefeitura | COTEC/FADENOR | 17/12 a 15/01 | 14/03/2027 | 454 vagas |
+| 87 | ✅ Lagoa Santa-MG, Prefeitura | IBGP | 16/12 a 18/01 | a definir | 79 vagas + CR |
+| 88 | ✅ Cláudio-MG, Prefeitura | IBGP | 14/12 a 02/03 | 04/04/2027 (provável) | Educação (35), Guarda e geral |
+| 89 | ✅ Itaperuna-RJ, Câmara | Instituto Ação | 04/01 a 05/02 | 21/03/2027 | 8 vagas; banca fora da Quest |
+| 90 | ⚠️ Serra Alta-SC, Prefeitura | Instituto Frank Duarte | 14/12 a 03/01 | não achada | 14 vagas; banca fora da Quest |
+| 91 | ⚠️ Sousa-PB, Professores | não achada | 18/12 a 14/01 | não achada | 45 vagas |
+| 92 | ⚠️ Nova Mamoré-RO, Prefeitura e Câmara | não achada | 14/12 a 15/01 | não achada | 87 vagas |
+| 93 | ✅ SES-DF | Cebraspe | 17/02 a 09/03 | 02/05/2027 | 322 vagas + 2.057 CR |
+| 94 | ✅ TRT-MT (23ª Região) | FCC | 11/01 a 12/02 | 16/05/2027 | CR em 9 cargos |
+| 95 | ✅ Fernando Prestes-SP | Fênix | 15/12 a 21/12 | 10/01/2027 | sem tempo hábil |
+
+Fora da lista: Sorriso-MT e Paraí-RS (seletivos da própria prefeitura), Luziânia-GO (inscrições até 18/12).
 
 ## 3. Concursos maiores (16) — DEPOIS das prefeituras e câmaras
 
