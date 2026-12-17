@@ -37,7 +37,7 @@ describe('montagem de lição (PRD 5.8)', () => {
     expect(empate).toEqual(['uma', 'tres']);
   });
 
-  it('D76: entre as nunca respondidas, a prova mais nova vem antes; autoral conta como nova', () => {
+  it('D76: entre as nunca respondidas, a prova mais nova vem antes e a autoral por último', () => {
     for (let s = 0; s < 20; s++) {
       const r = sortearNovas(
         [
@@ -51,9 +51,8 @@ describe('montagem de lição (PRD 5.8)', () => {
         6,
         criarRng(s),
       );
-      expect(r[0]).toBe('autoral');
-      expect(r.slice(1, 3).sort()).toEqual(['a2026', 'b2026']);
-      expect(r.slice(3)).toEqual(['a2022', 'a2015', 'vista2026']);
+      expect(r.slice(0, 2).sort()).toEqual(['a2026', 'b2026']);
+      expect(r.slice(2)).toEqual(['a2022', 'a2015', 'autoral', 'vista2026']);
     }
   });
 

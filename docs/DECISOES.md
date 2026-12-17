@@ -825,5 +825,5 @@ O dono pediu o painel da apostila "idêntico à quantidade de funções" do supe
 
 ## D76. Provas antigas também, com as mais novas primeiro (16/12/2026, decisão do dono)
 - **Regra:** o acervo passa a aceitar provas desde 2010 em todas as bancas (antes, de 2021 ou 2022 em diante). A banca cobra do mesmo jeito, e o concurso ganha muito mais questões.
-- **Ordem no app:** entre as questões que o aluno ainda não respondeu, as da prova mais nova vêm primeiro; quando elas acabam, vêm as mais antigas. Dentro do mesmo ano o sorteio continua aleatório, e a autoral conta como a mais nova. Vale para todos os concursos, Palmital incluído, porque o ano já fica em `provas_origem.ano`.
+- **Ordem no app:** entre as questões que o aluno ainda não respondeu, as da prova mais nova vêm primeiro; quando elas acabam, vêm as mais antigas. Dentro do mesmo ano o sorteio continua aleatório; a autoral vem depois das questões de prova real, que mostram o estilo da banca. Vale para todos os concursos, Palmital incluído, porque o ano já fica em `provas_origem.ano`.
 - **Prova antiga:** a questão que depende de regra ortográfica anterior a 2016, de lei que mudou ou de "atualidade" da época vai para revisão (`des:true`), nunca para o aluno.
