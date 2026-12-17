@@ -36,3 +36,4 @@ export * from './velomail.js';
 export * from './redacao.js';
 export * from './radar.js';
 export * from './intensivo.js';
+export * from './hashTexto.js';
