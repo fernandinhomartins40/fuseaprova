@@ -8,6 +8,7 @@ import type { MontagemConcurso } from './montagem.js';
 import { MONTAGEM_VARGEM_2026 } from './vargem2026/montagem.js';
 import { MONTAGEM_MAJOR_GERCINO_2026 } from './majorGercino2026/montagem.js';
 import { MONTAGEM_CANELINHA_2026 } from './canelinha2026/montagem.js';
+import { MONTAGEM_CAMARA_PINHAO_2026 } from './camaraPinhao2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -17,4 +18,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_VARGEM_2026,
   MONTAGEM_MAJOR_GERCINO_2026,
   MONTAGEM_CANELINHA_2026,
+  MONTAGEM_CAMARA_PINHAO_2026,
 ];

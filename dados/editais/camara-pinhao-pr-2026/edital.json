@@ -1,0 +1,442 @@
+{
+  "slug": "camara-pinhao-pr-2026",
+  "pasta": "camaraPinhao2026",
+  "constante": "CAMARA_PINHAO",
+  "municipio": "Pinhão",
+  "uf": "PR",
+  "ano": 2026,
+  "camara": true,
+  "banca": "OMNI",
+  "dataProva": "2027-01-17",
+  "cadastroReserva": true,
+  "orgao": "Câmara Municipal de Pinhão",
+  "numero": "Concurso Público, Edital nº 01/2026",
+  "publicacao": "2026-11-26",
+  "regime": "Estatutário, nos termos da legislação municipal vigente (item 13.7).",
+  "validade": "2 anos a contar da homologação, podendo ser prorrogado por igual período (itens 13.1 e 14.2).",
+  "links": [
+    {
+      "titulo": "Página do concurso no Instituto OMNI",
+      "url": "https://omniinstituto.org.br/informacoes/59/"
+    },
+    {
+      "titulo": "Edital nº 01/2026 de abertura",
+      "url": "https://anexos-r2.selecao.net.br/uploads/745/concursos/59/anexos/08d08b15-91f2-417a-b7e8-d6cf38f7b64b.pdf"
+    },
+    {
+      "titulo": "Retificação 01",
+      "url": "https://anexos-r2.selecao.net.br/uploads/745/concursos/59/anexos/83e24742-967b-4324-915e-3c7590201542.pdf"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-11-26",
+      "texto": "Publicação do edital de abertura"
+    },
+    {
+      "inicio": "2026-11-27",
+      "fim": "2026-12-28",
+      "texto": "Prazo de impugnação do edital de abertura"
+    },
+    {
+      "inicio": "2026-11-27",
+      "fim": "2026-12-28",
+      "texto": "Inscrições pela internet, até as 23h59 do último dia"
+    },
+    {
+      "inicio": "2026-11-27",
+      "fim": "2026-12-28",
+      "texto": "Inscrições na condição de pessoa com deficiência, lactante, candidatos negros e indígenas, conforme cronograma"
+    },
+    {
+      "inicio": "2026-11-27",
+      "fim": "2026-12-28",
+      "texto": "Envio dos documentos da prova de títulos"
+    },
+    {
+      "inicio": "2026-11-27",
+      "fim": "2026-12-01",
+      "texto": "Solicitação de isenção da taxa de inscrição, conforme Retificação 01"
+    },
+    {
+      "inicio": "2026-12-08",
+      "texto": "Resultado dos pedidos de isenção da taxa de inscrição"
+    },
+    {
+      "inicio": "2026-12-09",
+      "fim": "2026-12-10",
+      "texto": "Recursos contra o resultado dos pedidos de isenção"
+    },
+    {
+      "inicio": "2026-12-29",
+      "texto": "Data limite para pagamento da taxa de inscrição"
+    },
+    {
+      "inicio": "2027-01-05",
+      "texto": "Publicação das inscrições homologadas, inclusive condições de pessoa com deficiência e lactante"
+    },
+    {
+      "inicio": "2027-01-06",
+      "fim": "2027-01-07",
+      "texto": "Recursos contra a homologação das inscrições"
+    },
+    {
+      "inicio": "2027-01-12",
+      "texto": "Publicação da convocação para a prova objetiva e divulgação dos locais"
+    },
+    {
+      "inicio": "2027-01-17",
+      "texto": "Realização da prova escrita objetiva"
+    },
+    {
+      "inicio": "2027-01-18",
+      "texto": "Divulgação do gabarito preliminar da prova objetiva"
+    },
+    {
+      "inicio": "2027-01-19",
+      "fim": "2027-01-20",
+      "texto": "Recursos contra o gabarito preliminar"
+    },
+    {
+      "inicio": "2027-01-25",
+      "texto": "Publicação da classificação preliminar da prova objetiva, prova de títulos e gabarito oficial"
+    },
+    {
+      "inicio": "2027-01-26",
+      "fim": "2027-01-27",
+      "texto": "Recursos contra a classificação preliminar"
+    },
+    {
+      "inicio": "2027-01-28",
+      "texto": "Publicação da convocação para a prova prática"
+    },
+    {
+      "inicio": "2027-01-30",
+      "fim": "2027-01-31",
+      "texto": "Realização da prova prática"
+    },
+    {
+      "inicio": "2027-02-02",
+      "texto": "Divulgação do resultado da prova prática"
+    },
+    {
+      "inicio": "2027-02-03",
+      "fim": "2027-02-04",
+      "texto": "Recursos contra o resultado da prova prática"
+    },
+    {
+      "inicio": "2027-02-05",
+      "texto": "Divulgação da classificação final, respostas dos recursos e homologação do concurso"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-11-27",
+    "fim": "2026-12-28"
+  },
+  "provas": [
+    {
+      "nivel": "fundamental",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 15,
+          "valor": 2.5,
+          "total": 37.5
+        },
+        {
+          "nome": "Matemática e Raciocínio Lógico",
+          "questoes": 10,
+          "valor": 2.5,
+          "total": 25
+        },
+        {
+          "nome": "Conhecimentos Gerais e Atualidades",
+          "questoes": 15,
+          "valor": 2.5,
+          "total": 37.5
+        }
+      ]
+    },
+    {
+      "nivel": "medio",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 15,
+          "valor": 2.5,
+          "total": 37.5
+        },
+        {
+          "nome": "Matemática e Raciocínio Lógico",
+          "questoes": 10,
+          "valor": 2.5,
+          "total": 25
+        },
+        {
+          "nome": "Informática",
+          "questoes": 15,
+          "valor": 2.5,
+          "total": 37.5
+        }
+      ]
+    },
+    {
+      "nivel": "superior",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 2.5,
+          "total": 25
+        },
+        {
+          "nome": "Matemática e Raciocínio Lógico",
+          "questoes": 10,
+          "valor": 2.5,
+          "total": 25
+        },
+        {
+          "nome": "Conhecimentos Gerais e Atualidades",
+          "questoes": 5,
+          "valor": 2.5,
+          "total": 12.5
+        },
+        {
+          "nome": "Conhecimento Específico",
+          "questoes": 15,
+          "valor": 2.5,
+          "total": 37.5
+        }
+      ]
+    }
+  ],
+  "notaMinima": "Nota igual ou superior a 50 pontos, em escala de 0 a 100 pontos (itens 6.2 e 6.3).",
+  "retificacoes": [
+    {
+      "data": "2026-12-08",
+      "titulo": "Retificação 01",
+      "resumo": "Muda o prazo da isenção para 27/11 a 01/12/2026, troca a CNH da prova prática de Motorista de D para B e corrige a lei de licitações do conteúdo de Advogado para a Lei 14.133/2021.",
+      "url": "https://anexos-r2.selecao.net.br/uploads/745/concursos/59/anexos/83e24742-967b-4324-915e-3c7590201542.pdf"
+    }
+  ],
+  "cargos": [
+    {
+      "codigo": 101,
+      "nome": "Advogado",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 7.785,77",
+      "carga": "20 horas",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo-bacharelado em direito, com registo na Ordem dos Advogados do Brasil (OAB)"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Classificatório",
+          "detalhe": "Para candidatos habilitados na prova objetiva; até 10 pontos somados à nota objetiva: doutorado, 4 pontos; mestrado, 3 pontos; pós-graduação lato sensu com carga horária mínima de 360 horas, 1 ponto por título, até 3 títulos. Envio de 27/11/2026 a 28/12/2026 (itens 9.1 e 9.3)."
+        }
+      ],
+      "area": "social_juridico",
+      "profissoes": [
+        "direito"
+      ],
+      "especificos": "Direito Constitucional. Hermenêutica e Interpretação Constitucional. Teoria da Constituição. Constitucionalismo e Neoconstitucionalismo. Poder Constituinte, Originário e Derivado. Reforma e Revisão Constitucional. Controle da Constitucionalidade. Normas Constitucionais/Inconstitucionais. Ação Direta de Inconstitucionalidade. Ação Declaratória de Constitucionalidade. Arguição de Descumprimento de Preceito Fundamental. Controle de Constitucionalidade. Direitos e Garantias Fundamentais: Individuais e Coletivos. Princípio da Legalidade. Princípio da Isonomia. Regime Constitucional da Propriedade: Desapropriação. Habeas Corpus. Mandado de Segurança. Mandado de Injunção. Habeas Data. Ação Popular. Ação Civil Pública. Direitos Sociais e sua efetivação. Reserva do Possível. Princípios Constitucionais. Direito Administrativo. Administração Pública: noção e objeto. Regime jurídico - administrativo. Fontes do Direito Administrativo. Administração Pública Direta e Indireta: órgãos e pessoas jurídicas. Autarquias. Autarquias Especiais: Agências Reguladoras e Agências Executivas. Fundações Públicas e Estatais (governamentais). Sociedades de Economia Mista. Empresas Públicas. Entidades Paraestatais e Terceiro Setor. Consórcios Públicos e Convênios de Cooperação entre os entes federados. Classificação dos Atos Administrativos. Elementos e Requisitos do Ato Administrativo. Vinculação e Discricionariedade do Ato Administrativo. Perfeição, Validade e Eficácia dos Atos Administrativos. Atributos do Ato Administrativo. Teoria dos Motivos Determinantes. Contratos Administrativos. Lei 14.133/2021. Conceito e Caracteres Jurídicos. Convênios Administrativos, Contratos de Gestão. Licitação: Conceito, Fundamentos, Modalidades e Procedimentos. Pregão. Licitação e Contratos nas concessões e permissões de serviços públicos, nas parcerias público-privadas. O Regime Diferenciado de Contratações Públicas (RDC). Execução dos Contratos Administrativos. Teorias da Força Maior, da Imprevisão e do Fato do Príncipe. Bens Públicos. Classificação. Caracteres Jurídicos. Direito Tributário. Sistema Tributário Nacional. Sistema Jurídico. Princípios jurídicos e princípios constitucionais. Sistema constitucional tributário brasileiro. Imunidades: conceito, espécies, natureza jurídica, alcance, interpretação. Distinção entre imunidade, isenção e não incidência. Competência Tributária da União, dos Estados, do Distrito Federal e dos Municípios. Tributo: conceitos, natureza jurídica. Classificações dos Tributos. Espécies Tributárias. Funções dos Tributos. Administração tributária. Imposto sobre a propriedade predial e territorial urbana. Regra-matriz de incidência Tributária. Hipótese de incidência tributária e consequência tributária e seus critérios. Hipóteses de Isenção e imunidade. Direito Processual Civil. Norma Processual e Norma Material. Lei Processual no Tempo e no Espaço. Jurisdição. Características da Função Jurisdicional. Seus Limites. Jurisdição Voluntária. Competência Absoluta e Relativa. Modificações da Competência. Natureza Jurídica. Classificação das Ações. Natureza Jurídica. Tipos de Processo. Pressupostos Processuais. Sujeitos do Processo. Capacidade Processual do Juiz e das Partes. Abstenção e Recusa do Juiz. Substituição Processual e Sucessão das Partes. Assistência Judiciária. Litisconsórcio. Intervenção de Terceiros. Atos Processuais. Atos das Partes e Atos do Juiz. A Forma dos Atos Processuais. Nulidade. Instrução Probatória. Meios de impugnação das decisões judiciais. Direito Previdenciário. Princípios do direito previdenciário. Vigência e eficácia das normas previdenciárias no tempo e no espaço. Competência legislativa. Prescrição em matéria previdenciária. Regimes de previdência social: regime geral, regimes próprios dos servidores públicos e regime complementar. Previdência social dos agentes públicos: servidores efetivos, servidores estabilizados, detentores de EMPREGO em comissão, detentores de mandato eletivo. Regimes próprios de previdência dos servidores efetivos: regras constitucionais permanentes. Aplicabilidade subsidiária das normas do regime geral de previdência social. Contagem de tempo fictícia e contagem recíproca. Correspondência entre benefício e fonte de custeio. Promoções pós-aposentadoria. Unidade de Regime e de Gestão. Fundos de Previdência. Aposentadorias: modalidades, critérios e requisitos de concessão e forma de cálculo dos benefícios (remuneração base de contribuição, atualização e parcelas incorporáveis). Aposentadorias especiais: hipóteses constitucionais e dependência de regulamentação. Cumulação de aposentadorias e pensões. Teto dos benefícios."
+    },
+    {
+      "codigo": 102,
+      "nome": "Agente Legislativo de Comunicação",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 5.045,28",
+      "carga": "25 horas",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior Completo em Comunicação Social ou Jornalismo, com habilitação em Comunicação Social e Registro no Orgão de Classe"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Classificatório",
+          "detalhe": "Para candidatos habilitados na prova objetiva; até 10 pontos somados à nota objetiva: doutorado, 4 pontos; mestrado, 3 pontos; pós-graduação lato sensu com carga horária mínima de 360 horas, 1 ponto por título, até 3 títulos. Envio de 27/11/2026 a 28/12/2026 (itens 9.1 e 9.3)."
+        }
+      ],
+      "area": "administrativo",
+      "profissoes": [
+        "jornalismo"
+      ],
+      "especificos": "Comunicação institucional e pública. Fundamentos da comunicação social e organizacional. Técnicas de redação jornalística e produção de textos institucionais. Elaboração de releases, notícias, artigos, notas oficiais, reportagens e sugestões de pauta. Assessoria de imprensa e relacionamento com os veículos de comunicação. Comunicação pública e divulgação das atividades do Poder Legislativo. Relações públicas, cerimonial e protocolo. Planejamento, organização e cobertura de eventos institucionais. Técnicas de fotografia, filmagem e produção audiovisual. Seleção, edição e tratamento de textos, imagens, áudios e vídeos. Gestão de mídias digitais e redes sociais. Produção de conteúdo para plataformas digitais e acompanhamento de publicações. Comunicação interna e externa. Gestão de arquivos jornalísticos, fotográficos e audiovisuais. Pesquisa, apuração e verificação de informações. Ética jornalística, imparcialidade, impessoalidade e interesse público na comunicação institucional. Comunicação institucional no Poder Legislativo. Transparência pública, acesso à informação e divulgação de atos oficiais. Noções da Lei de Acesso à Informação (Lei Federal n.º 12.527/2011) e da Lei Geral de Proteção de Dados Pessoais (Lei Federal n.º 13.709/2018). Planejamento estratégico de comunicação, elaboração de relatórios e avaliação de resultados. Noções de informática aplicadas à comunicação e à produção de conteúdo digital."
+    },
+    {
+      "codigo": 103,
+      "nome": "Contador",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 5.399,54",
+      "carga": "40 horas",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo bacharelado em Ciências Contábeis com registro no Conselho Regional de Contabilidade (CRC)"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Classificatório",
+          "detalhe": "Para candidatos habilitados na prova objetiva; até 10 pontos somados à nota objetiva: doutorado, 4 pontos; mestrado, 3 pontos; pós-graduação lato sensu com carga horária mínima de 360 horas, 1 ponto por título, até 3 títulos. Envio de 27/11/2026 a 28/12/2026 (itens 9.1 e 9.3)."
+        }
+      ],
+      "area": "administrativo",
+      "profissoes": [
+        "contabilidade"
+      ],
+      "especificos": "Fundamentos da Contabilidade. Estruturação do processo contábil. Estruturação e classificação de grupos patrimoniais do ativo e do passivo. Atos e fatos administrativos permutativos modificativos mistos. Exercício econômico. Operações contábeis. Balancete e razonete. Demonstrações contábeis. Orçamento Público. Despesa Pública. Procedimentos Contábeis Contas, Livros de Escrituração, Relatórios. Procedimentos contábeis básicos de acordo com o método das partidas dobradas. Balanço Patrimonial. Variações do patrimônio líquido. Demonstração de resultado. Estática patrimonial. Orçamento Público: características do orçamento tradicional, do orçamento-programa e do orçamento de desempenho. Princípios orçamentários. Leis Orçamentárias: PPA, LDO e LOA. Orçamento fiscal e de seguridade social. Orçamento na Constituição Federal de 1988. Conceituação e classificação da receita e da despesa orçamentária brasileira. Execução da receita e da despesa orçamentária. Créditos Adicionais. Cota, provisão, repasse e destaque. Procedimentos de retenção de impostos e contribuições federais. Contabilidade Geral: Patrimônio: Componentes Patrimoniais – Ativo, Passivo e Patrimônio Líquido. Fatos contábeis e respectivas variações patrimoniais. Contas patrimoniais e de resultado. Teorias, funções e estrutura das contas. Apuração de resultados. Sistemas de contas e plano de contas. Demonstrações contábeis. Análise das demonstrações contábeis"
+    },
+    {
+      "codigo": 201,
+      "nome": "Agente de Contratação",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 3.703,00",
+      "carga": "40 horas",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Completo Médio"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "Classificatório e eliminatório",
+          "detalhe": "Em 30/01/2027 e 31/01/2027, para os 20 primeiros classificados e empatados na mesma posição, com pelo menos 50% na objetiva (itens 10.2 e 10.4). Digitação, utilização de editor de texto, organização, formatação e correção: 5 pontos; verificação da formatação e correção: 3 pontos; tempo: 2 pontos. Total de 10 pontos, duração máxima de 20 minutos. Eliminação se não atingir 50% da pontuação (item 10.6.5)."
+        }
+      ],
+      "area": "administrativo",
+      "profissoes": [
+        "licitacao",
+        "administrativo"
+      ],
+      "especificos": ""
+    },
+    {
+      "codigo": 301,
+      "nome": "Auxiliar Administrativo",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 3.177,45",
+      "carga": "40 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "Classificatório e eliminatório",
+          "detalhe": "Em 30/01/2027 e 31/01/2027, para os 20 primeiros classificados e empatados na mesma posição, com pelo menos 50% na objetiva (itens 10.2 e 10.4). Digitação, utilização de editor de texto, organização, formatação e correção: 5 pontos; verificação da formatação e correção: 3 pontos; tempo: 2 pontos. Total de 10 pontos, duração máxima de 20 minutos. Eliminação se não atingir 50% da pontuação (item 10.6.5)."
+        }
+      ],
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": ""
+    },
+    {
+      "codigo": 302,
+      "nome": "Guardião",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 2.224,00",
+      "carga": "40 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "Classificatório e eliminatório",
+          "detalhe": "Em 30/01/2027 e 31/01/2027, para os 20 primeiros classificados e empatados na mesma posição, com pelo menos 50% na objetiva (itens 10.2 e 10.4). Vigilância patrimonial, rondas, identificação de riscos, verificação de segurança, providências em emergências e comunicação de ocorrências: 5 pontos; habilidade, conhecimento e desenvolvimento da tarefa: 3 pontos; tempo: 2 pontos. Total de 10 pontos, duração máxima de 20 minutos. Eliminação se não atingir 50% da pontuação (item 10.6.5)."
+        }
+      ],
+      "area": "servicos_gerais",
+      "profissoes": [
+        "vigia"
+      ],
+      "especificos": ""
+    },
+    {
+      "codigo": 303,
+      "nome": "Motorista",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 2.469,62",
+      "carga": "40 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Fundamental Completo e Carteira Nacional de Habilitação - CNH - Categoria B"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "Classificatório e eliminatório",
+          "detalhe": "Em 30/01/2027 e 31/01/2027, para os 20 primeiros classificados e empatados na mesma posição, com pelo menos 50% na objetiva (itens 10.2 e 10.4). Exige CNH categoria B válida e original, conforme Retificação 01. Condução no trânsito: 5 pontos; execução de manobras: 3 pontos; vistoria do veículo: 2 pontos. Total de 10 pontos, duração máxima de 20 minutos. Descontos por faltas graves: 6 pontos; médias: 4 pontos; leves: 3 pontos. Falta do inciso I do art. 19 da Resolução n.º 168/2004 do Contran elimina o candidato. Eliminação se não atingir 50% da pontuação (item 10.6.5)."
+        }
+      ],
+      "area": "operacional",
+      "profissoes": [
+        "motorista"
+      ],
+      "especificos": ""
+    },
+    {
+      "codigo": 304,
+      "nome": "Servente",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 2.224,00",
+      "carga": "40 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "Classificatório e eliminatório",
+          "detalhe": "Em 30/01/2027 e 31/01/2027, para os 20 primeiros classificados e empatados na mesma posição, com pelo menos 50% na objetiva (itens 10.2 e 10.4). Limpeza de dependências, móveis, utensílios e instalações: 5 pontos; organização, habilidade e desenvolvimento da tarefa: 3 pontos; tempo: 2 pontos. Total de 10 pontos, duração máxima de 20 minutos. Eliminação se não atingir 50% da pontuação (item 10.6.5)."
+        }
+      ],
+      "area": "servicos_gerais",
+      "profissoes": [
+        "servicos_gerais"
+      ],
+      "especificos": ""
+    }
+  ],
+  "comuns": {
+    "fundamental": {
+      "Língua Portuguesa": "Compreensão e interpretação de textos verbais e não verbais. Sinônimos e Antônimos. Divisão silábica. Tipos de Frases. Aumentativo e Diminutivo. Ortografia oficial. Acentuação gráfica. Verbo. Tipologia textual. Significação literal e contextual de palavras. Estabelecimento da sequência lógica de frases, acontecimentos, situações. Coesão e coerência. Emprego de S, SS, Z, Ç, CH, X, J e G. Acentuação gráfica. Emprego das classes gramaticais. Pontuação. Pronome: emprego, formas de tratamento e colocação. Emprego de tempos e modos verbais.",
+      "Matemática e Raciocínio Lógico": "Números Naturais. Números inteiros. Números Fracionários. Números Decimais. Números racionais, representação fracionária e decimal: operações e propriedades. Operações Fundamentais. Multiplicação e divisão com 2 e 3 números no divisor com resolução de situações problemas. Razão e proporção. Mínimo múltiplo comum e máximo divisor comum. Potenciação e porcentagem. Regra de três simples. Equação do 1º grau. Unidades de medida, sistema métrico decimal. Geometria plana: ângulos, triângulos, quadriláteros, cálculo de áreas. Resolução de situações problema. Sucessor e Antecessor.",
+      "Conhecimentos Gerais e Atualidades": "Aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Brasil, do estado e do município. Símbolos nacionais, estaduais e municipais. Atualidades nos assuntos relacionados com economia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, religião, esportes, inovações tecnológicas e científicas do Brasil, do estado e do município ocorridos desde 2022 até os dias atuais, divulgados na mídia local e/ou nacional. Cultura Brasileira. Ecologia e Meio Ambiente. Tecnologia. Cidadania e consciência ecológica. Saúde. Educação."
+    },
+    "medio": {
+      "Língua Portuguesa": "Compreensão e Interpretação de Texto. Interpretação de charges e Quadrinhos. Significação literal e contextual de palavras. Estabelecimento da sequência lógica de frases, acontecimentos, situações. Coesão e coerência. Figuras de Linguagem. Alfabeto. Ortografia. Sílaba. Separação de Sílabas. Sílabas Tônicas, Oxítonas, Paroxítonas e Proparoxítonas. Grafia correta das palavras. Sinônimos e Antônimos. Encontro Vocálico e Encontro Consonantal. Dígrafo. Sinais de pontuação. Frase, Tipos de Frase. Frase e oração. Sujeito, Predicado. Classes de Palavras: Advérbio. Interjeição. Conjunção. Adjetivo. Substantivo. Pronome. Verbo. Preposição. Uso do porquê. Acentuação gráfica. Emprego das classes gramaticais. Fonemas e letras.",
+      "Matemática e Raciocínio Lógico": "Números naturais: operações (adição, subtração, multiplicação e divisão), expressões numéricas, múltiplos e divisores: critérios de divisibilidade, números primos, decomposição em fatores primos, mínimo múltiplo comum e máximo divisor comum. Sucessor e Antecessor. Números inteiros. Números Fracionários: Números Decimais. Sistema romano de numeração. Sistema monetário brasileiro. Números racionais, representação fracionária e decimal: operações e propriedades. Razão e proporção. Potenciação e porcentagem. Regra de três simples. Equação do 1º grau. Sistema de medidas: comprimento, superfície, massa e tempo. Geometria plana: ângulos, triângulos, quadriláteros, cálculo de áreas. Resolução de situações problema. Problemas envolvendo raciocínio lógico.",
+      "Informática": "Sistemas Operacionais. Editores de Texto. Internet e Navegador. Hardware e Dispositivos. Segurança da Informação. Correio Eletrônico. Editor de Apresentações. Redes de Computadores. Noções de hardware e software. Pacote de Aplicativos: Microsoft Office, BrOffice, OpenOffice e LibreOffice. Editor de Texto Edição Básica de Documentos Manipulação, Edição e Formatação de Arquivos e Textos Trabalhando com Tabelas, Figuras e Objetos Gráficos .Introdução ao uso de Planilha Eletrônica Edição Básica de Planilhas Manipulação, Edição e Formatação de Planilhas Utilização de Fórmulas Criando Gráficos. Computação na nuvem (Cloud Computing). Conceitos de organização e de gerenciamento de informações, arquivos, pastas e programas. Segurança da informação. Procedimentos de segurança. Noções de vírus, worms e pragas virtuais. Aplicativos para segurança (antivírus, firewall, anti-spyware, etc.). Procedimentos de backup. Armazenamento de dados na nuvem (cloud storage)."
+    },
+    "superior": {
+      "Língua Portuguesa": "Interpretação do texto. Gêneros e tipologias textuais. Fonética e Fonologia. Ortografia oficial. Acentuação gráfica. Morfologia: as classes de palavras. Sintaxe: frase, oração, período. Termos essenciais da oração. Termos integrantes da oração (objeto direto, indireto, complemento nominal). Termos acessórios da oração. Conjunções coordenativas (relação de sentido entre as conjunções e as orações do texto). Conjunções subordinativas adverbiais (relação de sentido entre as conjunções e as orações do texto). Concordância verbal e nominal. Crase. Pontuação. Funções do QUE e do SE. Uso dos porquês. Figuras de linguagem. Vícios de linguagem. Sinônimos e Antônimos. Divisão silábica. Tipos de Frases. Aumentativo e Diminutivo. Funções da linguagem: referencial conativa, emotiva, metalinguística, poética e fática. Prosa, poesia, soneto e poema. Abordagem tripartida dos gêneros literários: lírico, épico e dramático. As categorias básicas da narrativa. Teorias e elementos da Comunicação. Linguagem, Língua e Fala. Dificuldades mais frequentes da Língua Portuguesa. Emprego dos verbos.",
+      "Matemática e Raciocínio Lógico": "Números Naturais. Números fracionários. Números racionais. Operações com números naturais. Adição, subtração, multiplicação e divisão. Espaço e forma, grandezas e medidas. Expressões numéricas Resolução de problemas, Sistema de numeração decimal. Raízes. Proporcionalidade entre seguimentos. Figuras e formas geométricas. Ângulos e retas. Números primos. Frações. Porcentagem. Medidas de comprimento. Medidas de superfície. Medidas de capacidade. Medidas de tempo. Medidas de massa. Gráficos e tabelas. Álgebra. Trigonometria, geometria, geometria analítica. Equações de primeiro e segundo grau. Noções de estatística. Matrizes, determinantes e sistemas lineares. Polinômios e equações polinomiais.",
+      "Conhecimentos Gerais e Atualidades": "Aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Brasil, do estado e do município. Símbolos nacionais, estaduais e municipais. Atualidades nos assuntos relacionados com economia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, religião, esportes, inovações tecnológicas e científicas do Brasil, do estado e do município ocorridos desde 2023 até os dias atuais, divulgados na mídia local e/ou nacional. Cultura Brasileira. Ecologia e Meio Ambiente. Tecnologia. Cidadania e consciência ecológica. Saúde. Educação."
+    }
+  }
+}
