@@ -1,0 +1,348 @@
+{
+  "slug": "major-gercino-sc-2026",
+  "pasta": "majorGercino2026",
+  "constante": "MAJOR_GERCINO",
+  "municipio": "Major Gercino",
+  "uf": "SC",
+  "ano": 2026,
+  "banca": "FURB",
+  "dataProva": "2027-01-31",
+  "cadastroReserva": true,
+  "orgao": "Prefeitura Municipal de Major Gercino",
+  "numero": "Concurso Público, Edital n.º 001/2026",
+  "publicacao": "2026-11-30",
+  "regime": "Estatutário, conforme a Lei Complementar Municipal n.º 485/1992 (item 1.1).",
+  "validade": "2 anos, contados da homologação, prorrogável uma vez por igual período (item 1.2).",
+  "links": [
+    {
+      "titulo": "Página do concurso na FURB",
+      "url": "https://concursos.furb.br/concurso/589-prefeitura-municipal-de-major-gercino-concurso-publico"
+    },
+    {
+      "titulo": "Edital nº 001/2026 (com a Errata nº 01)",
+      "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/589/anexos/698a11f4-864c-4b58-b36f-d526ed4d3891.pdf"
+    },
+    {
+      "titulo": "Respostas às impugnações",
+      "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/589/anexos/759e0991-25bf-4d56-bcba-99516b3def95.pdf"
+    },
+    {
+      "titulo": "Errata nº 01",
+      "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/589/anexos/1df8a636-94f0-4be3-8e42-b2c1f37c80a7.pdf"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-11-30",
+      "texto": "Publicação do edital"
+    },
+    {
+      "inicio": "2026-12-01",
+      "fim": "2026-12-02",
+      "texto": "Impugnação do edital"
+    },
+    {
+      "inicio": "2026-12-07",
+      "texto": "Publicação das respostas às impugnações do edital"
+    },
+    {
+      "inicio": "2026-12-08",
+      "fim": "2027-01-07",
+      "texto": "Inscrições, das 8h do primeiro dia às 23h59min do último dia"
+    },
+    {
+      "inicio": "2026-12-08",
+      "fim": "2027-01-07",
+      "texto": "Solicitação de vagas reservadas para PcD"
+    },
+    {
+      "inicio": "2026-12-08",
+      "fim": "2027-01-07",
+      "texto": "Solicitação de condições especiais"
+    },
+    {
+      "inicio": "2026-12-17",
+      "texto": "Publicação da Errata n.º 01"
+    },
+    {
+      "inicio": "2027-01-08",
+      "texto": "Último dia para pagamento da taxa de inscrição"
+    },
+    {
+      "inicio": "2027-01-12",
+      "texto": "Publicação das inscrições deferidas"
+    },
+    {
+      "inicio": "2027-01-12",
+      "texto": "Publicação do resultado das solicitações de vagas reservadas para PcD"
+    },
+    {
+      "inicio": "2027-01-12",
+      "texto": "Publicação do resultado das solicitações de condições especiais"
+    },
+    {
+      "inicio": "2027-01-13",
+      "fim": "2027-01-14",
+      "texto": "Recursos contra o resultado das inscrições indeferidas"
+    },
+    {
+      "inicio": "2027-01-13",
+      "fim": "2027-01-14",
+      "texto": "Recursos contra o resultado das solicitações de vagas reservadas para PcD"
+    },
+    {
+      "inicio": "2027-01-13",
+      "fim": "2027-01-14",
+      "texto": "Recursos relativos às solicitações de condições especiais"
+    },
+    {
+      "inicio": "2027-01-18",
+      "texto": "Publicação das respostas aos recursos contra as inscrições indeferidas"
+    },
+    {
+      "inicio": "2027-01-18",
+      "texto": "Publicação das respostas aos recursos contra o resultado das solicitações de vagas reservadas para PcD"
+    },
+    {
+      "inicio": "2027-01-19",
+      "texto": "Homologação das inscrições, conforme item 3.14"
+    },
+    {
+      "inicio": "2027-01-21",
+      "texto": "Publicação dos locais e das salas da prova objetiva, conforme item 6.3.1"
+    },
+    {
+      "inicio": "2027-01-31",
+      "texto": "Prova objetiva, das 9h15min00s às 12h15min00s, conforme item 6.4"
+    },
+    {
+      "inicio": "2027-02-01",
+      "texto": "Publicação do gabarito preliminar e dos cadernos de questões até as 20h, conforme item 12.1"
+    },
+    {
+      "inicio": "2027-02-17",
+      "texto": "Publicação do resultado da prova objetiva e do gabarito oficial"
+    },
+    {
+      "inicio": "2027-02-17",
+      "texto": "Disponibilização da imagem digitalizada do Cartão-Resposta para consulta individual"
+    },
+    {
+      "inicio": "2027-02-17",
+      "texto": "Publicação do resultado preliminar do concurso, conforme item 14.2"
+    },
+    {
+      "inicio": "2027-02-24",
+      "texto": "Publicação do resultado final do concurso, conforme item 14.3"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-12-08",
+    "fim": "2027-01-07"
+  },
+  "provas": [
+    {
+      "nivel": "medio",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 0.25,
+          "total": 2.5
+        },
+        {
+          "nome": "Conhecimentos em Informática",
+          "questoes": 5,
+          "valor": 0.25,
+          "total": 1.25
+        },
+        {
+          "nome": "Conhecimentos Gerais e Legislação",
+          "questoes": 5,
+          "valor": 0.25,
+          "total": 1.25
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 10,
+          "valor": 0.5,
+          "total": 5
+        }
+      ]
+    },
+    {
+      "nivel": "superior",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 0.2,
+          "total": 2
+        },
+        {
+          "nome": "Conhecimentos em Informática",
+          "questoes": 5,
+          "valor": 0.2,
+          "total": 1
+        },
+        {
+          "nome": "Conhecimentos Gerais e Legislação",
+          "questoes": 5,
+          "valor": 0.2,
+          "total": 1
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 20,
+          "valor": 0.3,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "notaMinima": "Obter no mínimo 5,00 (cinco), na escala de 0,00 (zero) a 10,00 (dez), para aprovação na Prova Objetiva (item 6.3).",
+  "retificacoes": [
+    {
+      "data": "2026-12-07",
+      "titulo": "Respostas às impugnações",
+      "resumo": "Os pedidos contra os requisitos de Advogado e contra as regras de isenção da taxa foram negados; o edital não mudou.",
+      "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/589/anexos/759e0991-25bf-4d56-bcba-99516b3def95.pdf"
+    },
+    {
+      "data": "2026-12-17",
+      "titulo": "Errata nº 01: requisitos de Advogado e Contador",
+      "resumo": "Tira a exigência de 3 anos de experiência em Administração Pública dos cargos de Advogado e Contador.",
+      "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/589/anexos/1df8a636-94f0-4be3-8e42-b2c1f37c80a7.pdf"
+    }
+  ],
+  "cargos": [
+    {
+      "codigo": 201,
+      "nome": "Agente Administrativo",
+      "nivel": "medio",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 2.895,22",
+      "carga": "40 horas",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Médio Completo."
+      ],
+      "fases": [],
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "Noções de Administração Pública: organização administrativa, princípios, poderes e atos administrativos. Rotinas e procedimentos administrativos: planejamento, organização, execução, controle e apoio às atividades dos setores públicos. Redação oficial e correspondência administrativa: elaboração, formatação, conferência, tramitação e expedição de documentos físicos e digitais. Gestão documental: protocolo, registro, classificação, arquivamento, conservação e controle de documentos. Noções de processos administrativos. Noções de licitações, contratos administrativos, compras públicas, almoxarifado, controle de estoques e patrimônio público. Noções de orçamento público e despesas públicas: empenho, liquidação e pagamento. Noções de gestão de pessoas, cadastro funcional e registros administrativos. Organização do trabalho administrativo: organogramas, fluxogramas, formulários, planilhas e sistemas de informações. Atendimento ao público, comunicação institucional, recepção, encaminhamento de demandas e prestação de informações. Utilização de sistemas informatizados, editores de texto, planilhas eletrônicas, correio eletrônico e ferramentas digitais aplicadas às rotinas administrativas. Noções de segurança da informação, sigilo funcional e proteção de dados. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 101,
+      "nome": "Advogado",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1+CR",
+      "salario": "R$ 5.000,00",
+      "carga": "30 horas",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Curso Superior em Direito;",
+        "Inscrição na Ordem dos Advogados do Brasil (OAB);"
+      ],
+      "fases": [],
+      "area": "social_juridico",
+      "profissoes": [
+        "direito"
+      ],
+      "especificos": "Direito constitucional: princípios fundamentais, direitos e garantias fundamentais, organização do Estado, repartição de competências, administração pública, servidores públicos, organização dos Poderes, processo legislativo, fiscalização e controle, controle de constitucionalidade e remédios constitucionais. Direito administrativo: princípios, organização administrativa, poderes e atos administrativos, agentes públicos, regime jurídico dos servidores, responsabilidade civil do Estado e controle da administração pública. Processo administrativo, sindicância, processo administrativo disciplinar e responsabilização de agentes públicos. Improbidade administrativa. Licitações e contratos administrativos: planejamento, procedimentos, contratação direta, execução, fiscalização, sanções e recursos. Convênios e instrumentos congêneres. Lei de Acesso à Informação e Lei Geral de Proteção de Dados. Direito municipal: autonomia e competências municipais, organização do Poder Executivo, serviços públicos, processo legislativo municipal, controle de legalidade e constitucionalidade dos atos municipais. Noções de técnica legislativa. Direito processual civil: jurisdição, competência, sujeitos do processo, atos e prazos processuais, tutelas provisórias, procedimento comum, provas, sentença, recursos, cumprimento de sentença, execução e procedimentos da Fazenda Pública. Mandado de segurança. Direito financeiro: orçamento público, PPA, LDO, LOA, receitas e despesas públicas, execução orçamentária, prestação de contas, fiscalização e controle, tomada de contas especial e Tribunais de Contas. Lei n.º 4.320/1964 e Lei de Responsabilidade Fiscal. Direito tributário: Sistema Tributário Nacional, competência e tributos municipais, obrigação e crédito tributário, lançamento, dívida ativa e execução fiscal. Código Tributário Nacional e Lei de Execução Fiscal. Direito civil: pessoas, bens, negócios jurídicos, prescrição, decadência, obrigações, contratos, responsabilidade civil, posse e propriedade. Advocacia e assessoria jurídica pública: Estatuto da Advocacia e da OAB e Código de Ética e Disciplina da OAB. Atuação da Procuradoria-Geral do Município, representação judicial e extrajudicial, elaboração de pareceres, manifestações jurídicas, minutas de contratos e atos administrativos, análise de procedimentos e recursos administrativos, assessoria a órgãos e comissões e atuação perante os Tribunais de Contas. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 102,
+      "nome": "Contador",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1+CR",
+      "salario": "R$ 5.000,00",
+      "carga": "30 horas",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Nível Superior em Ciências Contábeis com registro no órgão fiscalizador da classe."
+      ],
+      "fases": [],
+      "area": "administrativo",
+      "profissoes": [
+        "contabilidade"
+      ],
+      "especificos": "Contabilidade geral: princípios, conceitos e técnicas contábeis. Patrimônio, contas, plano de contas, escrituração, lançamentos contábeis, regimes de competência e de caixa, apuração de resultados e demonstrações contábeis. Contabilidade aplicada ao setor público: Normas Brasileiras de Contabilidade Aplicadas ao Setor Público (NBC TSP), Manual de Contabilidade Aplicada ao Setor Público (MCASP) e Plano de Contas Aplicado ao Setor Público (PCASP). Registros contábeis, receitas e despesas sob os enfoques orçamentário e patrimonial, variações patrimoniais, ativos, passivos, provisões, depreciação, amortização e redução ao valor recuperável. Demonstrações Contábeis Aplicadas ao Setor Público (DCASP) e notas explicativas. Direito financeiro e orçamento público: princípios orçamentários, planejamento e elaboração orçamentária, PPA, LDO, LOA, créditos adicionais e execução orçamentária. Classificação e estágios das receitas e despesas públicas, empenho, liquidação, pagamento, restos a pagar e despesas de exercícios anteriores. Lei n.º 4.320/1964 e Lei de Responsabilidade Fiscal: planejamento, transparência, equilíbrio fiscal, limites de despesas com pessoal, controle e fiscalização da gestão fiscal. Relatório de Gestão Fiscal (RGF), Relatório Resumido da Execução Orçamentária (RREO) e Manual de Demonstrativos Fiscais (MDF). Contabilidade e gestão financeira municipal: execução orçamentária e financeira, controle de receitas e despesas, disponibilidades de caixa, conciliação bancária, folha de pagamento, contratos, convênios e obrigações financeiras. Gestão patrimonial: inventário, registro, avaliação e movimentação de bens públicos. Controle interno e externo: fiscalização contábil, financeira, orçamentária e patrimonial, auditoria governamental, prestação e tomada de contas, elaboração de pareceres e relatórios técnicos. Competências e orientações normativas do Tribunal de Contas do Estado de Santa Catarina (TCE/SC). Sistemas eletrônicos de prestação de contas, incluindo o e-Sfinge. Transparência e publicidade das informações contábeis e fiscais. Sistemas informatizados de contabilidade pública, planilhas eletrônicas e ferramentas digitais aplicadas à gestão contábil e financeira. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 103,
+      "nome": "Controlador Interno",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1+CR",
+      "salario": "R$ 4.200,00",
+      "carga": "40 horas",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Curso Superior em Ciências Contábeis, Administração, Ciências Econômicas ou Direito."
+      ],
+      "fases": [],
+      "area": "administrativo",
+      "profissoes": [
+        "controle_interno",
+        "contabilidade"
+      ],
+      "especificos": "Administração pública: princípios, organização administrativa, poderes e atos administrativos, processo administrativo, responsabilidade dos agentes públicos e controle da administração pública. Controle interno e externo: fundamentos constitucionais, objetivos, competências e organização dos sistemas de controle. Fiscalização contábil, financeira, orçamentária, operacional e patrimonial. Governança pública, gestão de riscos, integridade, conformidade, segregação de funções e prevenção de irregularidades. Auditoria governamental: conceitos, princípios, tipos e técnicas de auditoria, planejamento, execução, procedimentos de fiscalização, testes, amostragem, evidências, papéis de trabalho, achados e relatórios de auditoria. Auditoria de conformidade, financeira e operacional. Monitoramento de recomendações e medidas corretivas. Prestação de contas, tomada de contas e tomada de contas especial. Contabilidade aplicada ao setor público: Fundamentos, escrituração, registros contábeis, receitas e despesas públicas, variações patrimoniais e demonstrações contábeis. Manual de Contabilidade Aplicada ao Setor Público (MCASP), Plano de Contas Aplicado ao Setor Público (PCASP) e Demonstrações Contábeis Aplicadas ao Setor Público (DCASP). Direito financeiro e orçamento público: princípios orçamentários, PPA, LDO, LOA, créditos adicionais, execução orçamentária e financeira, empenho, liquidação, pagamento, restos a pagar e despesas de exercícios anteriores. Lei n.º 4.320/1964 e Lei de Responsabilidade Fiscal: planejamento, transparência, gestão fiscal, limites de despesas com pessoal, fiscalização e controle das contas públicas. Relatório de Gestão Fiscal (RGF) e Relatório Resumido da Execução Orçamentária (RREO). Gestão financeira e patrimonial: controle de disponibilidades, conciliação bancária, bens, direitos, obrigações, inventários e registros patrimoniais. Licitações e contratos administrativos: planejamento, procedimentos licitatórios, contratação direta, execução, fiscalização, alterações, pagamentos, sanções e controle das contratações públicas. Convênios e instrumentos congêneres. Fiscalização e responsabilização na gestão pública: controle de legalidade, legitimidade, economicidade, eficiência, eficácia e efetividade. Improbidade administrativa. Transparência, acesso à informação e proteção de dados pessoais. Tribunal de Contas do Estado de Santa Catarina (TCE/SC): competências, fiscalização, prestação de contas, diligências, auditorias e sistemas de remessa de informações, incluindo o e-Sfinge. Instruções Normativas N. TC-13/2012, N. TC-20/2015 e N. TC-28/2021, consideradas suas alterações posteriores. Elaboração de pareceres, relatórios técnicos, recomendações e instrumentos de acompanhamento do controle interno. Sistemas informatizados de gestão pública, análise de dados, planilhas eletrônicas e ferramentas digitais aplicadas à auditoria e ao controle. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 104,
+      "nome": "Engenheiro Civil",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1+CR",
+      "salario": "R$ 5.000,00",
+      "carga": "30 horas",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Curso Superior em Engenharia Civil com registro no conselho profissional respectivo."
+      ],
+      "fases": [],
+      "area": "administrativo",
+      "profissoes": [
+        "engenharia_civil"
+      ],
+      "especificos": "Projetos e obras de engenharia civil: planejamento, elaboração, análise, dimensionamento, execução, acompanhamento e fiscalização de projetos e obras públicas. Estudos de viabilidade técnica, econômica e ambiental. Materiais de construção, tecnologia das construções, sistemas e processos construtivos. Estruturas de concreto armado, aço e madeira: fundamentos, dimensionamento e execução. Fundações, obras de contenção, mecânica dos solos, geotecnia e terraplenagem. Análise de esforços, cargas, deformações e estabilidade das estruturas. Topografia e geoprocessamento: planimetria, altimetria, levantamentos topográficos, locação de obras, cartografia digital, geoprocessamento e Sistemas de Informações Geográficas (SIG) aplicados à engenharia. Instalações e infraestrutura urbana: instalações prediais hidráulicas, sanitárias e elétricas. Drenagem urbana: sistemas de micro e macrodrenagem, galerias, bueiros e dispositivos de escoamento pluvial. Sistemas de abastecimento de água, esgotamento sanitário, saneamento ambiental e gestão de resíduos sólidos. Pavimentação e infraestrutura viária: projetos, materiais, execução, conservação, drenagem e sinalização. Planejamento e legislação urbanística: planejamento urbano, sistema viário, mobilidade, uso e ocupação do solo, parcelamento do solo urbano e licenciamento de obras. Análise e aprovação de projetos de edificações, reformas, ampliações e loteamentos. Estatuto da Cidade, legislação de parcelamento do solo urbano, Plano Diretor, Código de Obras e demais normas urbanísticas municipais. Orçamento, gestão e fiscalização de obras: planejamento, orçamento, composições de custos, cronogramas físico-financeiros, medições, especificações técnicas, memoriais descritivos e termos de referência. Gerenciamento, execução, fiscalização, controle de qualidade, manutenção e recebimento de obras e serviços de engenharia. Vistorias, avaliações, perícias, laudos, pareceres e relatórios técnicos. Noções de licitações e contratos administrativos aplicadas a obras e serviços de engenharia. Segurança e ferramentas técnicas: segurança e saúde no trabalho na construção civil. Normas técnicas e regulamentadoras aplicáveis à engenharia civil. Sistemas CAD e ferramentas computacionais aplicadas a projetos, orçamentos e acompanhamento de obras. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 105,
+      "nome": "Fiscal de Tributos",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1+CR",
+      "salario": "R$ 5.000,00",
+      "carga": "40 horas",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Curso Superior em Administração, Direito, Ciências Contábeis ou Ciências Econômicas."
+      ],
+      "fases": [],
+      "area": "administrativo",
+      "profissoes": [
+        "fiscal_tributos"
+      ],
+      "especificos": "Direito tributário: Sistema Tributário Nacional, princípios tributários, espécies de tributos e repartição de competências tributárias. Legislação tributária: vigência, aplicação, interpretação e integração. Obrigação tributária principal e acessória, sujeitos da obrigação tributária, responsabilidade tributária e crédito tributário. Lançamento, constituição, suspensão, extinção e exclusão do crédito tributário. Imunidades, isenções e restituição de tributos. Código Tributário Nacional. Tributação municipal: Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU), Imposto sobre a Transmissão de Bens Imóveis (ITBI), Imposto sobre Serviços de Qualquer Natureza (ISSQN), taxas e contribuição de melhoria. Legislação tributária municipal, arrecadação e cobrança de tributos, cadastro de contribuintes, atualização cadastral e dívida ativa. Fiscalização tributária: competências e atribuições da fiscalização municipal, procedimentos fiscais, diligências, inspeções, vistorias, levantamentos e avaliações. Análise de livros, documentos fiscais, contábeis e gerenciais. Apuração de obrigações tributárias, notificações, intimações, termos fiscais, autos de infração e de apreensão. Infrações, penalidades, sonegação e evasão fiscal. Processo administrativo tributário: procedimentos de lançamento e fiscalização, impugnações, recursos administrativos, defesa do contribuinte, revisão de lançamentos e restituição de tributos. Administração e educação tributária: receitas públicas, arrecadação municipal, noções de contabilidade aplicadas à fiscalização tributária, atendimento e orientação aos contribuintes, educação fiscal e transparência na administração tributária. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    }
+  ],
+  "comuns": {
+    "medio": {
+      "Língua Portuguesa": "Compreensão, análise e interpretação de textos. Identificação de gêneros textuais e de suas funções e usos sociais. Tipos e gêneros textuais. Funções da linguagem. Figuras de linguagem. Coesão textual e os sentidos construídos no texto. Ortografia. Pontuação. Acentuação gráfica. Estrutura e formação de palavras: derivação e composição. Classes gramaticais: substantivo, artigo, adjetivo, pronome, numeral, verbo, advérbio, preposição, conjunção e interjeição. Colocação pronominal. Regência nominal e verbal. Emprego dos tempos verbais. Emprego do acento grave (crase). Concordância nominal e verbal. Análise sintática do período simples e composto. Processos de coordenação e subordinação e seus valores semânticos. Sentido conotativo e denotativo. Sentido dos vocábulos no texto. Significação das palavras no texto: sinônimos, antônimos, hipônimos e hiperônimos. Uso dos porquês.",
+      "Conhecimentos em Informática": "Conceitos básicos de informática. Sistemas operacionais: arquivos, pastas e diretórios. Editores de texto: criação, edição, formatação, revisão e impressão de documentos. Planilhas eletrônicas: criação, edição e formatação; fórmulas e funções básicas; classificação, filtros e gráficos. Correio eletrônico, internet e navegadores. Armazenamento e compartilhamento de arquivos em nuvem. Sistemas informatizados de protocolo e gestão documental. Digitalização, organização, conversão e armazenamento de documentos eletrônicos (inclusive em PDF). Segurança da informação: senhas, autenticação, cópias de segurança, vírus, malwares, fraudes eletrônicas e golpes digitais.",
+      "Conhecimentos Gerais e Legislação": "Aspectos históricos, geográficos, sociais, culturais, políticos e econômicos do Brasil, de Santa Catarina e do Município de Major Gercino. Formação territorial, população, identidade regional, patrimônio histórico-cultural, desenvolvimento urbano, atividades produtivas, meio ambiente, sustentabilidade e qualidade de vida. Organização político-administrativa, cidadania, direitos sociais, participação social, políticas públicas e serviços públicos. Atualidades locais, regionais, nacionais e internacionais relacionadas à sociedade, à economia, à educação, à saúde, à segurança, à ciência, à tecnologia, à inovação, à cultura, à comunicação, às mídias digitais e ao mundo do trabalho. Lei Orgânica do Município de Major Gercino, de 5 de abril de 1990, e suas alterações posteriores. Lei Municipal n.º 1.034/2009, que dispõe sobre o Plano de Cargos e Vencimentos dos Servidores Municipais, e suas alterações posteriores."
+    },
+    "superior": {
+      "Língua Portuguesa": "Compreensão, análise e interpretação de textos. Identificação de gêneros textuais e de suas funções e usos sociais. Tipos e gêneros textuais. Funções da linguagem. Figuras de linguagem. Coesão textual e os sentidos construídos no texto. Coerência textual. Relações de referenciação, substituição, repetição, conectividade e progressão textual. Ortografia. Pontuação. Acentuação gráfica. Estrutura e formação de palavras: derivação e composição. Classes gramaticais: substantivo, artigo, adjetivo, pronome, numeral, verbo, advérbio, preposição, conjunção e interjeição. Valores morfológicos, sintáticos e semânticos das classes de palavras. Colocação pronominal. Regência nominal e verbal. Emprego dos tempos verbais. Emprego do acento grave (crase). Concordância nominal e verbal. Análise sintática do período simples e composto. Termos da oração. Orações coordenadas e subordinadas. Processos de coordenação e subordinação e seus valores semânticos. Relações sintático-semânticas no período. Sentido conotativo e denotativo. Sentido dos vocábulos no texto. Significação das palavras no texto: sinônimos, antônimos, hipônimos e hiperônimos. Polissemia, ambiguidade e efeitos de sentido. Pressupostos e subentendidos. Relações de sentido estabelecidas por conectivos e operadores argumentativos. Elementos de referenciação e sequenciação textual. Variação linguística e adequação da linguagem às situações de comunicação. Uso dos porquês.",
+      "Conhecimentos em Informática": "Sistemas operacionais: arquivos, pastas, diretórios e gerenciamento de recursos básicos. Editores de texto: criação, edição, formatação, revisão e impressão de documentos; tabelas, cabeçalhos, rodapés e recursos de revisão. Planilhas eletrônicas: criação, edição e formatação; fórmulas e funções; referências de células; classificação, filtros e gráficos. Correio eletrônico, internet e navegadores. Ferramentas de colaboração, armazenamento e compartilhamento de arquivos em nuvem. Sistemas informatizados de protocolo e gestão documental. Digitalização, organização, conversão, armazenamento e compartilhamento de documentos eletrônicos (inclusive em PDF). Segurança da informação: senhas, autenticação, cópias de segurança, controle de acesso, vírus, malwares, fraudes eletrônicas e golpes digitais.",
+      "Conhecimentos Gerais e Legislação": "Aspectos históricos, geográficos, sociais, culturais, políticos e econômicos do Brasil, de Santa Catarina e do Município de Major Gercino. Formação territorial, população, identidade regional, patrimônio histórico-cultural, desenvolvimento urbano, atividades produtivas, meio ambiente, sustentabilidade e qualidade de vida. Organização político-administrativa, cidadania, direitos sociais e serviços públicos. Atualidades locais, regionais, nacionais e internacionais relacionadas à sociedade, à economia, à educação, à saúde, à segurança, à ciência, à tecnologia, à inovação, à cultura, à comunicação, às mídias digitais e ao mundo do trabalho. Planejamento, políticas públicas, transparência, controle social e participação cidadã. Lei Orgânica do Município de Major Gercino, de 5 de abril de 1990, e suas alterações posteriores. Lei Municipal n.º 1.034/2009, que dispõe sobre o Plano de Cargos e Vencimentos dos Servidores Municipais, e suas alterações posteriores."
+    }
+  }
+}
