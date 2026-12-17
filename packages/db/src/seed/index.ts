@@ -161,6 +161,7 @@ export async function semear(db: BancoDados, opcoes: OpcoesSeed = {}): Promise<R
         ano: CONCURSO_PALMITAL.ano,
         status: CONCURSO_PALMITAL.status,
         links: CONCURSO_PALMITAL.links,
+        venda: 'vendendo',
       })
       .onConflictDoNothing();
     const [concurso] = await tx

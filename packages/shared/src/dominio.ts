@@ -11,6 +11,10 @@ export const STATUS_CONCURSO = [
 ] as const;
 export type StatusConcurso = (typeof STATUS_CONCURSO)[number];
 
+/** D77: situação de venda do concurso no site. A venda fecha também no fim do dia da prova. */
+export const VENDAS_CONCURSO = ['em_preparacao', 'vendendo', 'vendas_encerradas'] as const;
+export type VendaConcurso = (typeof VENDAS_CONCURSO)[number];
+
 export const AREAS_CARGO = [
   'administrativo',
   'saude_medio',
@@ -177,7 +181,14 @@ export type StatusComunicacao = (typeof STATUS_COMUNICACAO)[number];
 export const STATUS_ENVIO_COMUNICACAO = ['pendente', 'enviado', 'falhou', 'ignorado'] as const;
 export type StatusEnvioComunicacao = (typeof STATUS_ENVIO_COMUNICACAO)[number];
 
-export const TIPOS_SESSAO_ESTUDO = ['licao', 'revisao', 'desafio', 'simulado', 'reforco', 'intensivo'] as const;
+export const TIPOS_SESSAO_ESTUDO = [
+  'licao',
+  'revisao',
+  'desafio',
+  'simulado',
+  'reforco',
+  'intensivo',
+] as const;
 export type TipoSessaoEstudo = (typeof TIPOS_SESSAO_ESTUDO)[number];
 
 export const STATUS_REVISAO = ['ativa', 'dominada'] as const;
@@ -237,7 +248,8 @@ export type StatusImportacao = (typeof STATUS_IMPORTACAO)[number];
 export const TIPOS_ARQUIVO_COLETA = ['edital', 'caderno', 'gabarito', 'recursos', 'outro'] as const;
 export type TipoArquivoColeta = (typeof TIPOS_ARQUIVO_COLETA)[number];
 
-export const FONTES_COLETA = ['fau', 'pci', 'manual'] as const;
+/** `quest`: questões da assinatura Quest (D77), retiráveis de uma vez pela fonte. */
+export const FONTES_COLETA = ['fau', 'pci', 'manual', 'quest'] as const;
 export type FonteColeta = (typeof FONTES_COLETA)[number];
 
 /** Radar (plano de expansão, frente 3): de onde vêm os concursos novos. Mesmos tipos do `fontes.json`. */

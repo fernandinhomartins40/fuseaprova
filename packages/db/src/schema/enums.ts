@@ -31,10 +31,13 @@ import {
   TIPOS_REPORT,
   TIPOS_SESSAO_ESTUDO,
   TIPOS_XP_EVENTO,
+  VENDAS_CONCURSO,
 } from '@fuse/shared';
 
 // Os valores vêm de @fuse/shared (fonte única); o banco só os materializa.
 export const statusConcursoEnum = pgEnum('status_concurso', STATUS_CONCURSO);
+/** D77 */
+export const vendaConcursoEnum = pgEnum('venda_concurso', VENDAS_CONCURSO);
 export const areaCargoEnum = pgEnum('area_cargo', AREAS_CARGO);
 export const slugDisciplinaEnum = pgEnum('slug_disciplina', SLUGS_DISCIPLINA);
 export const escolaridadeEnum = pgEnum('escolaridade', ESCOLARIDADES);
@@ -69,4 +72,7 @@ export const tipoCupomEnum = pgEnum('tipo_cupom', TIPOS_CUPOM);
 export const canalComunicacaoEnum = pgEnum('canal_comunicacao', CANAIS_COMUNICACAO);
 export const segmentoComunicacaoEnum = pgEnum('segmento_comunicacao', SEGMENTOS_COMUNICACAO);
 export const statusComunicacaoEnum = pgEnum('status_comunicacao', STATUS_COMUNICACAO);
-export const statusEnvioComunicacaoEnum = pgEnum('status_envio_comunicacao', STATUS_ENVIO_COMUNICACAO);
+export const statusEnvioComunicacaoEnum = pgEnum(
+  'status_envio_comunicacao',
+  STATUS_ENVIO_COMUNICACAO,
+);
