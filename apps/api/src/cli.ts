@@ -34,6 +34,11 @@
  *     Devolve essas revisões à fila.
  *     O relatório também lista, por cargo, as questões de lei municipal de outra cidade que saem (D52).
  *
+ * D77:
+ *   pnpm --filter @fuse/api cli concurso:auditar --concurso <slug>
+ *     Por cargo: questões da profissão (200+), de outra profissão (zero), temas do edital com 5+
+ *     questões (70%+), simulado montando e banca do concurso. Não grava; sai com erro se um cargo falhar.
+ *
  * D52:
  *   pnpm --filter @fuse/api cli autorais:importar <pasta> [--concurso <slug>] [--confirmar]
  *     Importa as questões autorais (dados/autorais/**\/*.json) como rascunho, sem duplicar.
@@ -61,6 +66,7 @@ import {
   publicarEditalPalmital,
 } from './servicos/editalPalmital.js';
 import { montarConcurso } from './servicos/montarConcurso.js';
+import { auditarConcurso, descreverAuditoria } from './servicos/auditoriaConcurso.js';
 import {
   descreverLeiDeOutroMunicipio,
   descreverRelatorioFoco,
@@ -359,6 +365,20 @@ async function concursoMontar(args: string[]): Promise<void> {
   }
 }
 
+async function concursoAuditar(args: string[]): Promise<void> {
+  const { values } = parseArgs({ args, options: { concurso: { type: 'string' } } });
+  if (!values.concurso) throw new Error('Informe --concurso <slug>.');
+  const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
+  try {
+    if (conexao.tipo === 'pglite') await migrar(conexao);
+    const r = await auditarConcurso(conexao.db, values.concurso);
+    console.info(descreverAuditoria(r));
+    if (r.linhas.length === 0 || r.linhas.some((l) => !l.passou)) process.exitCode = 1;
+  } finally {
+    await conexao.fechar();
+  }
+}
+
 const [comando, ...resto] = process.argv.slice(2);
 try {
   if (comando === 'admin:criar') await adminCriar(resto);
@@ -368,11 +388,12 @@ try {
   else if (comando === 'foco:cargo') await focoCargo(resto);
   else if (comando === 'autorais:importar') await autoraisImportar(resto);
   else if (comando === 'concurso:montar') await concursoMontar(resto);
+  else if (comando === 'concurso:auditar') await concursoAuditar(resto);
   else if (comando === 'apostila:convite-painel') await apostilaConvitePainel(resto);
   else if (comando === 'apostila:aluno-teste') await apostilaAlunoTeste(resto);
   else {
     console.info(
-      'Comandos:\n  admin:criar --email <e-mail> --nome "<nome completo>" [--senha <senha>]\n  superadmin:criar --email <e-mail> [--nome "<nome completo>"] [--senha <senha>]\n  superadmin:resetar-2fa --email <e-mail> [--marca apostila]\n  edital:palmital [--simular | --aplicar | --publicar | --desfazer] [--confirmar]\n  foco:cargo [--revisoes | --desfazer] [--confirmar]\n  autorais:importar <pasta> [--concurso <slug>] [--confirmar]\n  concurso:montar --concurso <slug> [--confirmar]\n  apostila:convite-painel [--site https://apostilacerta.com]\n  apostila:aluno-teste --email <e-mail>',
+      'Comandos:\n  admin:criar --email <e-mail> --nome "<nome completo>" [--senha <senha>]\n  superadmin:criar --email <e-mail> [--nome "<nome completo>"] [--senha <senha>]\n  superadmin:resetar-2fa --email <e-mail> [--marca apostila]\n  edital:palmital [--simular | --aplicar | --publicar | --desfazer] [--confirmar]\n  foco:cargo [--revisoes | --desfazer] [--confirmar]\n  autorais:importar <pasta> [--concurso <slug>] [--confirmar]\n  concurso:montar --concurso <slug> [--confirmar]\n  concurso:auditar --concurso <slug>\n  apostila:convite-painel [--site https://apostilacerta.com]\n  apostila:aluno-teste --email <e-mail>',
     );
     process.exitCode = comando ? 1 : 0;
   }
