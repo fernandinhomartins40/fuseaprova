@@ -4,6 +4,7 @@
  * `editais/<concurso>/`, registrado em `editais/index.ts` pelo slug do concurso (`concursos.slug`).
  * As regras daqui são as mesmas para todo concurso; o que muda de um para outro é só o pacote.
  */
+import type { EditalPublico } from './editalPublico.js';
 import { z } from 'zod';
 import { Alternativa, AulaQuestao, ZLetra } from '../api/comum.js';
 import { criarRng, embaralhar } from '../aleatorio.js';
@@ -50,6 +51,8 @@ export interface PacoteEdital {
    * `provas_origem.banca` (a comparação usa `chaveBanca`). Questão autoral aparece sempre.
    */
   bancasDoConcurso: readonly string[];
+  /** D77: o edital público da página do concurso, quando `concursos.edital` está vazio. */
+  edital?: EditalPublico;
 }
 
 /**
