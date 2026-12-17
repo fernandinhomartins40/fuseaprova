@@ -131,6 +131,10 @@ export function rotasAdminConteudo(r: Registrador): void {
     return mapConcurso(existe(c, 'Concurso não encontrado.'));
   });
   r.rota('adminConcursoCriar', async ({ corpo, deps, usuario, agora }) => {
+    // D77: o concurso novo nasce em preparação; abrir a venda é do superadmin.
+    if ((corpo.venda !== 'em_preparacao' || corpo.brasao || corpo.edital) && usuario.papel !== 'superadmin') {
+      throw falha('proibido', 'Só o superadmin muda a venda, o brasão e o edital público do concurso.');
+    }
     try {
       const [c] = await deps.db.insert(concursos).values({ ...corpo, criadoEm: agora }).returning();
       await auditar(deps.db, usuario.id, 'concurso.editar', `concurso:${c!.id}`, { criado: true }, agora);
@@ -170,6 +174,14 @@ export function rotasAdminConteudo(r: Registrador): void {
       (corpo.intensivoLigado !== undefined && corpo.intensivoLigado !== antes!.intensivoLigado);
     if (mudaIntensivo && usuario.papel !== 'superadmin') {
       throw falha('proibido', 'Só o superadmin muda o início e o interruptor do Intensivão.');
+    }
+    // D77: abrir a venda, o brasão e o edital da página pública também são do superadmin.
+    const mudaVitrine =
+      (corpo.venda !== undefined && corpo.venda !== antes!.venda) ||
+      (corpo.brasao !== undefined && corpo.brasao !== antes!.brasao) ||
+      (corpo.edital !== undefined && JSON.stringify(corpo.edital) !== JSON.stringify(antes!.edital));
+    if (mudaVitrine && usuario.papel !== 'superadmin') {
+      throw falha('proibido', 'Só o superadmin muda a venda, o brasão e o edital público do concurso.');
     }
     const homologadoEm = corpo.homologadoEm === undefined ? antes!.homologadoEm : corpo.homologadoEm;
     if (corpo.status === 'homologado' && !homologadoEm) {

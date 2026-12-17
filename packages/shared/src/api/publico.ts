@@ -1,0 +1,44 @@
+/**
+ * D77: vitrine e página pública dos concursos (sem login). Só aparecem os concursos `vendendo` ou
+ * `em_preparacao` que já têm o edital público; `vendendo` com a prova já feita vira encerrado.
+ */
+import { z } from 'zod';
+import { VENDAS_CONCURSO } from '../dominio.js';
+import { EditalPublicoSchema } from '../editais/editalPublico.js';
+import { Dia, Uuid } from './comum.js';
+
+/** O aviso que acompanha o brasão em todo lugar (decisão do dono, 17/12/2026). */
+export const AVISO_INDEPENDENTE =
+  'Curso preparatório independente, sem vínculo com a prefeitura ou com a banca.';
+
+export const ZVendaConcurso = z.enum(VENDAS_CONCURSO);
+
+export const ConcursoVitrine = z.object({
+  id: Uuid,
+  slug: z.string(),
+  /** "Concurso da Prefeitura de Itapema – SC" */
+  titulo: z.string(),
+  nome: z.string(),
+  orgao: z.string(),
+  banca: z.string(),
+  municipio: z.string(),
+  uf: z.string(),
+  dataProva: Dia.nullable(),
+  diasParaProva: z.number().int().nullable(),
+  /** Situação de venda que vale agora (a prova já feita conta como encerrada). */
+  venda: ZVendaConcurso,
+  brasaoUrl: z.string().nullable(),
+  inscricoes: z.object({ inicio: Dia, fim: Dia }).nullable(),
+  cargos: z.number().int(),
+  vagas: z.number().int(),
+  maiorSalario: z.string().nullable(),
+});
+export type ConcursoVitrine = z.infer<typeof ConcursoVitrine>;
+
+export const VitrineResposta = z.object({ concursos: z.array(ConcursoVitrine) });
+export type VitrineResposta = z.infer<typeof VitrineResposta>;
+
+export const ConcursoPublicoResposta = ConcursoVitrine.extend({ edital: EditalPublicoSchema });
+export type ConcursoPublicoResposta = z.infer<typeof ConcursoPublicoResposta>;
+
+export const SlugParams = z.object({ slug: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/) });

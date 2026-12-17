@@ -129,6 +129,8 @@ beforeAll(async () => {
   });
   expect(clone.statusCode, clone.body).toBe(200);
   outroId = clone.json().concurso.id;
+  // D77: só vende o concurso `vendendo` (decisão do superadmin).
+  await t.db.update(schema.concursos).set({ venda: 'vendendo' }).where(eq(schema.concursos.id, outroId));
   const ativo = await t.chamar('adminConcursoAtualizar', {
     cookie: adm.cookie,
     params: { id: outroId },

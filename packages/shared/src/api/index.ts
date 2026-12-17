@@ -27,3 +27,4 @@ export * from './intensivo.js';
 export * from './rotas.js';
 export * from './zod-ptbr.js';
 export * from './sorteio.js';
+export * from './publico.js';

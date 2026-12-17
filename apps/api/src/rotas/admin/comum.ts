@@ -1,3 +1,4 @@
+import { editalDoConcurso } from '../../servicos/vitrine.js';
 import { schema } from '@fuse/db';
 import type { AcaoAuditoria } from '@fuse/shared/api';
 import { iso, isoOuNull, type Db } from '../../util.js';
@@ -60,6 +61,9 @@ export function mapConcurso(c: typeof schema.concursos.$inferSelect) {
     versaoConteudo: c.versaoConteudo,
     editalPublicadoEm: isoOuNull(c.editalPublicadoEm),
     criadoEm: iso(c.criadoEm),
+    venda: c.venda,
+    brasao: c.brasao,
+    edital: editalDoConcurso(c),
   };
 }
 

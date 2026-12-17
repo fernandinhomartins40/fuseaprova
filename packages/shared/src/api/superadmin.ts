@@ -475,6 +475,23 @@ export const LiberarPedidoResposta = z.object({
 export type LiberarPedidoResposta = z.infer<typeof LiberarPedidoResposta>;
 
 /**
+ * POST /super/pagamentos/:id/transferir — D77: o aluno comprou o concurso errado. Até 7 dias depois
+ * do pagamento, o pedido passa para outro concurso à venda, sem estorno: o concurso antigo é
+ * revogado e o novo liberado, com auditoria.
+ */
+export const TransferirPedidoEntrada = z.object({
+  concursoId: Uuid,
+  motivo: MotivoObrigatorio,
+  confirmacao: Reconfirmacao,
+});
+export type TransferirPedidoEntrada = z.input<typeof TransferirPedidoEntrada>;
+export const TransferirPedidoResposta = z.object({
+  mensagem: z.string(),
+  pagamento: PagamentoSuper,
+});
+export type TransferirPedidoResposta = z.infer<typeof TransferirPedidoResposta>;
+
+/**
  * POST /super/pagamentos/:id/estornar — RQ4: um botão só. Pedido do Asaas = reembolso no Asaas
  * (uma vez só; o acesso cai quando o webhook PAYMENT_REFUNDED chegar). Pedido manual = desfaz a
  * aprovação e revoga já. Nos dois casos, só o concurso do pedido (D21).

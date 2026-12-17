@@ -19,6 +19,7 @@
 import { and, desc, eq, inArray, ne } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import { centavosParaReais, diaSP, diferencaDias } from '@fuse/shared';
+import { vendaAberta } from '@fuse/shared/editais';
 import type { FormaPagamentoManual } from '@fuse/shared';
 import { STATUS_ASAAS_PAGO, type AprovarManualResposta } from '@fuse/shared/api';
 import type { Deps, Usuario } from '../contexto.js';
@@ -497,6 +498,76 @@ export async function liberarPedido(
       detalhes: { usuarioId: aluno.id, alterado: !antes },
     });
     return { alterado: !antes, pedido };
+  });
+}
+
+/* -------------------------------------------------------- transferir (D77) */
+
+/** Prazo para passar a compra feita no concurso errado para o certo. */
+export const DIAS_TRANSFERENCIA = 7;
+
+/**
+ * D77: o aluno pagou o concurso errado. Até 7 dias do pagamento, o pedido passa para outro concurso
+ * à venda, sem estorno: revoga o antigo e libera o novo, na mesma transação e com auditoria.
+ */
+export async function transferirPedido(
+  deps: Deps,
+  quemFazId: string,
+  pedidoId: string,
+  destinoId: string,
+  agora: Date,
+  auditar: AuditarNaTransacao,
+): Promise<{ origemId: string; destinoNome: string }> {
+  const [p0] = await deps.db
+    .select({ usuarioId: pedidos.usuarioId })
+    .from(pedidos)
+    .where(eq(pedidos.id, pedidoId));
+  const { usuarioId } = existe(p0, 'Pagamento não encontrado.');
+  return deps.db.transaction(async (tx) => {
+    const aluno = await alunoAlvo(tx, usuarioId, quemFazId, { travar: true });
+    const [p] = await tx.select().from(pedidos).where(eq(pedidos.id, pedidoId)).for('update');
+    const pedido = p!;
+    if (pedido.status !== 'pago' || !pedido.pagoEm)
+      throw falha('conflito', 'Só um pedido pago pode ser transferido.');
+    if (pedido.produto !== 'concurso')
+      throw falha('conflito', 'Este pedido é das apostilas: não libera concurso.');
+    if (pedido.reembolsoSolicitadoEm)
+      throw falha('conflito', 'Há um reembolso pedido para este pagamento.');
+    if (agora.getTime() - pedido.pagoEm.getTime() > DIAS_TRANSFERENCIA * 24 * 3_600_000) {
+      throw falha(
+        'conflito',
+        `A transferência vale até ${DIAS_TRANSFERENCIA} dias depois do pagamento.`,
+      );
+    }
+    const origemId = existe(
+      await concursoDoPedido(tx, pedido, aluno),
+      'O pedido não tem concurso.',
+    );
+    if (origemId === destinoId)
+      throw falha('validacao', 'Escolha outro concurso.', {
+        concursoId: 'Escolha outro concurso.',
+      });
+    const [destino] = await tx.select().from(concursos).where(eq(concursos.id, destinoId));
+    if (!destino || !destino.ativo || !vendaAberta(destino, agora)) {
+      throw falha('validacao', 'O concurso de destino não está à venda.', {
+        concursoId: 'Escolha um concurso à venda.',
+      });
+    }
+    if (await concursoEstaLiberado(tx, aluno, destinoId)) {
+      throw falha('conflito', 'O aluno já tem acesso ao concurso de destino.');
+    }
+    // Outro pedido pago do mesmo concurso de origem mantém o acesso a ele.
+    const outroPago = await pagoDoConcurso(tx, aluno.id, origemId, pedido.id);
+    await tx.update(pedidos).set({ concursoId: destinoId }).where(eq(pedidos.id, pedido.id));
+    if (!outroPago) await revogarConcurso(tx, aluno.id, origemId);
+    await liberarConcurso(tx, aluno.id, destinoId, agora);
+    await auditar(tx, {
+      alvo: `pedido:${pedido.id}`,
+      antes: { concursoId: origemId },
+      depois: { concursoId: destinoId },
+      detalhes: { usuarioId: aluno.id, origemRevogada: !outroPago },
+    });
+    return { origemId, destinoNome: destino.nome };
   });
 }
 

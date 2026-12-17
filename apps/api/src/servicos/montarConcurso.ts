@@ -53,6 +53,8 @@ export async function montarConcurso(
         { origem: 'cli:concurso:montar' },
       );
       await publicarEdital(tx, c.id, null, agora);
+      // D77: o edital público da página do concurso; a venda continua `em_preparacao`.
+      if (m.edital) await tx.update(concursos).set({ edital: m.edital }).where(eq(concursos.id, c.id));
       const gravados = await tx
         .select({ nome: cargos.nome })
         .from(cargos)

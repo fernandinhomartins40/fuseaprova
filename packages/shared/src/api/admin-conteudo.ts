@@ -3,7 +3,8 @@
  * assuntos, trilhas e edital. Prefixo /admin, guarda: exigirAdmin (403).
  */
 import { z } from 'zod';
-import { AREAS_CARGO, SITUACOES_CERTAME, STATUS_IMPORTACAO, STATUS_PROVA_ORIGEM } from '../dominio.js';
+import { AREAS_CARGO, SITUACOES_CERTAME, STATUS_IMPORTACAO, STATUS_PROVA_ORIGEM, VENDAS_CONCURSO } from '../dominio.js';
+import { EditalPublicoSchema } from '../editais/editalPublico.js';
 import {
   Alternativas,
   AulaQuestao,
@@ -57,6 +58,10 @@ export const ConcursoAdmin = z.object({
   versaoConteudo: z.number().int(),
   editalPublicadoEm: DataHora.nullable(),
   criadoEm: DataHora,
+  /** D77 */
+  venda: z.enum(VENDAS_CONCURSO),
+  brasao: z.string().nullable(),
+  edital: EditalPublicoSchema.nullable(),
 });
 export type ConcursoAdmin = z.infer<typeof ConcursoAdmin>;
 
@@ -78,6 +83,10 @@ export const ConcursoEntrada = z.object({
   intensivoLigado: z.boolean().default(true),
   links: z.array(LinkOficial).default([]),
   ativo: z.boolean().default(true),
+  /** D77 (só o superadmin altera): situação de venda, brasão e edital público. */
+  venda: z.enum(VENDAS_CONCURSO).default('em_preparacao'),
+  brasao: z.string().regex(/^[a-z0-9][a-z0-9-]{0,80}\.(png|webp|jpg|svg)$/, 'Nome do arquivo em brasoes/, como palmital-pr.png.').nullable().default(null),
+  edital: EditalPublicoSchema.nullable().default(null),
 });
 export type ConcursoEntrada = z.input<typeof ConcursoEntrada>;
 /** PATCH sem nenhum campo é 400 (antes caía num 500 do banco: "nada para atualizar"). */

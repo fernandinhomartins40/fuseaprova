@@ -138,6 +138,7 @@ export const ACOES_AUDITORIA = [
   'pedido.aprovar_manual',
   'pedido.desfazer_manual',
   'pedido.liberar',
+  'pedido.transferir',
   'pedido.estornar',
   'comprovante.enviar',
   'webhook.reprocessar',
