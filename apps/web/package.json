@@ -14,7 +14,8 @@
     "assets": "node scripts/gerar-assets.mjs",
     "capturas": "node scripts/capturar-telas.mjs",
     "tamanho": "node scripts/medir-bundle.mjs",
-    "build:app": "tsc --noEmit && vite build --mode app",
+    "build:app": "tsc --noEmit && vite build --mode app && node scripts/conferir-app-nativo.mjs",
+    "conferir:site": "node scripts/conferir-app-nativo.mjs --site",
     "capturas:loja": "node scripts/capturar-loja.mjs",
     "assets:trilha": "node scripts/gerar-icones-trilha.mjs"
   },
