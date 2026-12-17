@@ -33,6 +33,7 @@ export {
   type ArquivoLido,
   type RelatorioImportacao,
 } from './conteudo/autorais.js';
+export { recalcularIncidencia, type ResumoIncidencia } from './conteudo/incidencia.js';
 export { sincronizarFontesRadar, type ResumoFontesRadar } from './radar/fontes.js';
 export {
   CHAVE_CONFIG_IA_RADAR,
