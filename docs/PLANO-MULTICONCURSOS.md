@@ -157,12 +157,13 @@ O arquivo é cifrado (AES-256), então quem abrir o GitHub sem a chave não lê 
 | 4 | Concursos com prova a partir de 31/01, dos maiores para os menores. |
 | 5 | Fevereiro, depois março e abril. |
 
-## 12. Decisões do dono
+## 12. Decisões do dono (17/12/2026)
 
-| Pergunta | Recomendação |
+| Pergunta | Decisão |
 |---|---|
-| Brasão com o aviso de independente | Sim, depois do jurídico |
-| Até quando cada concurso vende | Até a véspera da prova |
+| Começar a implementar | Autorizado, com as frentes A e B em paralelo e OK do dono antes de mexer na produção |
+| Brasão | Usar só o brasão, sempre com o aviso de curso independente; o dono confirma com o jurídico antes de abrir a venda |
+| Até quando cada concurso vende | **Até o dia da prova** (a venda fecha no fim do dia da prova, em São Paulo) |
 | Preço | Modelo da D21, com os valores da campanha vigente |
 | Cargo "em preparação" | Mostrar com "avise-me", sem vender |
 | Compra no concurso errado | Transferir em até 7 dias pelo /super |
