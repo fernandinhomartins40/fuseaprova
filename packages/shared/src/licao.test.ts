@@ -37,6 +37,26 @@ describe('montagem de lição (PRD 5.8)', () => {
     expect(empate).toEqual(['uma', 'tres']);
   });
 
+  it('D76: entre as nunca respondidas, a prova mais nova vem antes; autoral conta como nova', () => {
+    for (let s = 0; s < 20; s++) {
+      const r = sortearNovas(
+        [
+          { id: 'a2015', vezesRespondida: 0, ano: 2015 },
+          { id: 'a2026', vezesRespondida: 0, ano: 2026 },
+          { id: 'vista2026', vezesRespondida: 1, ano: 2026 },
+          { id: 'autoral', vezesRespondida: 0, ano: null },
+          { id: 'b2026', vezesRespondida: 0, ano: 2026 },
+          { id: 'a2022', vezesRespondida: 0, ano: 2022 },
+        ],
+        6,
+        criarRng(s),
+      );
+      expect(r[0]).toBe('autoral');
+      expect(r.slice(1, 3).sort()).toEqual(['a2026', 'b2026']);
+      expect(r.slice(3)).toEqual(['a2022', 'a2015', 'vista2026']);
+    }
+  });
+
   it('5 questões: 4 novas + 1 revisão vencida, que nunca é a primeira', () => {
     for (let s = 0; s < 30; s++) {
       const r = montarLicao({

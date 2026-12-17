@@ -67,6 +67,7 @@ const {
   disciplinas,
   usuarios,
   progressoLicoes,
+  provasOrigem,
 } = schema;
 
 export type SessaoEstudo = typeof schema.sessoesEstudo.$inferSelect;
@@ -83,7 +84,7 @@ export async function candidatasDoAssunto(
   assuntoId: string,
   area: string | null,
   foco: Foco | null = null,
-): Promise<{ id: string; vezesRespondida: number; ultimaRespostaEm: Date | null }[]> {
+): Promise<{ id: string; vezesRespondida: number; ultimaRespostaEm: Date | null; ano: number | null }[]> {
   const vistas = db
     .select({
       questaoId: tentativas.questaoId,
@@ -95,9 +96,11 @@ export async function candidatasDoAssunto(
     .groupBy(tentativas.questaoId)
     .as('vistas');
   const rows = await db
-    .select({ id: questoes.id, vezes: vistas.vezes, ultima: vistas.ultima })
+    .select({ id: questoes.id, vezes: vistas.vezes, ultima: vistas.ultima, ano: provasOrigem.ano })
     .from(questoes)
     .leftJoin(vistas, eq(vistas.questaoId, questoes.id))
+    // D76: o ano da prova põe as questões mais novas primeiro no sorteio.
+    .leftJoin(provasOrigem, eq(provasOrigem.id, questoes.provaOrigemId))
     .where(
       and(
         eq(questoes.assuntoId, assuntoId),
@@ -112,6 +115,7 @@ export async function candidatasDoAssunto(
     id: r.id,
     vezesRespondida: Number(r.vezes ?? 0),
     ultimaRespostaEm: r.ultima ? new Date(r.ultima as unknown as string) : null,
+    ano: r.ano ?? null,
   }));
 }
 

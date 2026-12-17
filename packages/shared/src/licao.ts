@@ -15,11 +15,13 @@ export interface CandidataQuestao {
   vezesRespondida: number;
   /** Última resposta do aluno (para preferir as vistas há mais tempo). */
   ultimaRespostaEm?: Date | null;
+  /** D76: ano da prova de origem (null = autoral ou sem ano, conta como a mais nova). */
+  ano?: number | null;
 }
 
 /**
- * Sorteia `n` questões novas do assunto: primeiro as nunca respondidas (embaralhadas),
- * depois as respondidas há mais tempo.
+ * Sorteia `n` questões novas do assunto: primeiro as nunca respondidas, das provas mais novas para
+ * as mais antigas (D76; embaralhadas dentro do mesmo ano), depois as respondidas há mais tempo.
  */
 export function sortearNovas(
   candidatas: readonly CandidataQuestao[],
@@ -29,7 +31,7 @@ export function sortearNovas(
   const nunca = embaralhar(
     candidatas.filter((c) => c.vezesRespondida === 0),
     rng,
-  );
+  ).sort((a, b) => (b.ano ?? Infinity) - (a.ano ?? Infinity) || 0);
   const vistas = embaralhar(
     candidatas.filter((c) => c.vezesRespondida > 0),
     rng,

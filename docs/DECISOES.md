@@ -822,3 +822,8 @@ O dono pediu o painel da apostila "idêntico à quantidade de funções" do supe
 - **Matéria fora da prova:** se o cargo do edital tem 0 questão de Português, Matemática ou Gerais, a unidade dela não aparece na trilha. Palmital não muda (todo cargo tem as três).
 - **Profissões novas (D46):** educação física, Libras, apoio escolar, gestão escolar, direito, engenharia civil, terapia ocupacional, merenda, encanador e almoxarife. Só pegam nomes de cargo que antes ficavam sem profissão, e nenhum cargo de Palmital usa essas profissões.
 - **Seleção por concurso (acervo):** `ferramentas/selecionar.py` separa, dos lotes da banca, só as questões dos cargos do concurso, para resolver primeiro o que ele usa.
+
+## D76. Provas antigas também, com as mais novas primeiro (16/12/2026, decisão do dono)
+- **Regra:** o acervo passa a aceitar provas desde 2010 em todas as bancas (antes, de 2021 ou 2022 em diante). A banca cobra do mesmo jeito, e o concurso ganha muito mais questões.
+- **Ordem no app:** entre as questões que o aluno ainda não respondeu, as da prova mais nova vêm primeiro; quando elas acabam, vêm as mais antigas. Dentro do mesmo ano o sorteio continua aleatório, e a autoral conta como a mais nova. Vale para todos os concursos, Palmital incluído, porque o ano já fica em `provas_origem.ano`.
+- **Prova antiga:** a questão que depende de regra ortográfica anterior a 2016, de lei que mudou ou de "atualidade" da época vai para revisão (`des:true`), nunca para o aluno.
