@@ -45,7 +45,12 @@ import {
   verificarConquistas,
 } from './progresso.js';
 import { pacoteDoConcurso, primeiraQueBasta, temasDoEditalNo } from '@fuse/shared/editais';
-import { assuntosForaDoCargo, focoDoCargo, provasDoCargo } from './foco.js';
+import {
+  assuntosForaDoCargo,
+  focoDoCargo,
+  provasDoCargo,
+  questoesNasOutrasProvas,
+} from './foco.js';
 import { carregarQuestoes, emOrdem, questaoVisivel } from './questoes.js';
 import { concursoDoUsuario, modoEdital } from './usuario.js';
 
@@ -107,7 +112,10 @@ function tempoGastoDe(s: Simulado): number {
 
 /** Assuntos que saem do simulado no modo edital (só aparecem em seções "Fora do edital"). */
 /** D72: cada lista de candidatas vem antes sem as questões a evitar; a original fica de reserva. */
-export function preferirSem(evitar: ReadonlySet<string> | undefined, listas: string[][]): string[][] {
+export function preferirSem(
+  evitar: ReadonlySet<string> | undefined,
+  listas: string[][],
+): string[][] {
   return evitar?.size ? listas.flatMap((l) => [l.filter((id) => !evitar.has(id)), l]) : listas;
 }
 
@@ -205,18 +213,23 @@ export async function criarSimulado(
     // foco empresta (outros médicos, temas comuns) e só então, sem alternativa, a área inteira.
     // Não depende do foco da trilha: cargo com as questões num tema só (ex.: Fonoaudiólogo) também usa.
     // D52: a autoral (sem prova) já passou pelo filtro do assunto e conta como do cargo.
-    const provas = new Set(await provasDoCargo(db, cargo.concursoId, cargo.nome));
-    const daProfissao = (c: (typeof cands)[number]) => c.prova === null || provas.has(c.prova);
+    // D77: a questão vale pela prova principal e pelas outras provas em que caiu.
+    const listaProvas = await provasDoCargo(db, cargo.concursoId, cargo.nome);
+    const provas = new Set(listaProvas);
+    const daProfissaoPorLista = await questoesNasOutrasProvas(db, listaProvas);
+    const daProfissao = (c: (typeof cands)[number]) =>
+      c.prova === null || provas.has(c.prova) || daProfissaoPorLista.has(c.id);
     const foco = await focoDoCargo(db, cargo, edital);
     const [familia, daFamilia, comuns] = [
       new Set(foco?.familia),
       new Set(foco?.temasDaFamilia),
       new Set(foco?.temasComuns),
     ];
+    const familiaPorLista = await questoesNasOutrasProvas(db, foco?.familia ?? []);
     const doFoco = (c: (typeof cands)[number]) =>
       daProfissao(c) ||
       comuns.has(c.assuntoId) ||
-      (daFamilia.has(c.assuntoId) && familia.has(c.prova!));
+      (daFamilia.has(c.assuntoId) && (familia.has(c.prova!) || familiaPorLista.has(c.id)));
     // D54: cada bloco sorteia dos temas que o edital pede do cargo quando eles bastam.
     const temas = temasDoEditalNo(pacoteDoConcurso(concurso?.slug), cargo.nome);
     const porBloco: Partial<Record<SlugDisciplina, readonly string[]>> = {};
@@ -226,14 +239,17 @@ export async function criarSimulado(
       const doEdital = doBloco.filter((c) => lista.has(c.assunto));
       const ids = (l: typeof cands) => l.map((c) => c.id);
       porBloco[b] = primeiraQueBasta(
-        preferirSem(opcoes.evitar, b === 'especificos'
-          ? [
-              ids(doEdital.filter(daProfissao)),
-              ids(doEdital.filter(doFoco)),
-              ids(doBloco.filter(doFoco)),
-              ids(doBloco),
-            ]
-          : [ids(doEdital), ids(doBloco)]),
+        preferirSem(
+          opcoes.evitar,
+          b === 'especificos'
+            ? [
+                ids(doEdital.filter(daProfissao)),
+                ids(doEdital.filter(doFoco)),
+                ids(doBloco.filter(doFoco)),
+                ids(doBloco),
+              ]
+            : [ids(doEdital), ids(doBloco)],
+        ),
         dist[b],
       );
     }

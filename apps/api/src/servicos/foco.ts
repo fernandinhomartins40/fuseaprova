@@ -11,6 +11,9 @@
  * Cargo sem profissão conhecida, ou profissão com poucas questões no banco, fica sem foco, com a
  * área inteira. As áreas extras ("Estudar também para",
  * D36) e as unidades comuns (Português, Matemática e Gerais) não mudam.
+ *
+ * D77: a questão é de todas as provas em que caiu: a principal (`prova_origem_id`) e as de
+ * `questoes_provas` (a mesma questão em provas de vários cargos).
  */
 import { and, count, eq, inArray, isNotNull, notInArray, sql } from 'drizzle-orm';
 import { schema } from '@fuse/db';
@@ -42,6 +45,7 @@ const {
   disciplinas,
   provasOrigem,
   questoes,
+  questoesProvas,
   secoes,
   unidades,
   usuarios,
@@ -118,13 +122,33 @@ export function focoNaArea(foco: Foco | null | undefined, area: string | null): 
  * no foco pelo assunto; a de outro cargo some antes, com a seção (`assuntosForaDoCargo`).
  */
 export function questaoDasProvas(provas: readonly string[]) {
-  return sql`(${questoes.provaOrigemId} is null or ${emUuids(questoes.provaOrigemId, provas)})`;
+  return sql`(${questoes.provaOrigemId} is null or ${questaoEmProvas(provas)})`;
+}
+
+/** D77: condição SQL: a questão caiu em uma das `provas` (a principal ou outra de `questoes_provas`). */
+export function questaoEmProvas(provas: readonly string[]) {
+  if (provas.length === 0) return sql`false`;
+  return sql`(${emUuids(questoes.provaOrigemId, provas)} or exists (select 1 from ${questoesProvas}
+    where ${questoesProvas.questaoId} = ${questoes.id} and ${emUuids(questoesProvas.provaOrigemId, provas)}))`;
+}
+
+/** D77: ids das questões que caíram em uma das `provas` além da principal (`questoes_provas`). */
+export async function questoesNasOutrasProvas(
+  db: Db,
+  provas: readonly string[],
+): Promise<Set<string>> {
+  if (provas.length === 0) return new Set();
+  const r = await db
+    .select({ id: questoesProvas.questaoId })
+    .from(questoesProvas)
+    .where(emUuids(questoesProvas.provaOrigemId, provas));
+  return new Set(r.map((x) => x.id));
 }
 
 /** Condição SQL: a questão específica pode ir para o aluno com este foco (D46, D64). */
 export function questaoDoFoco(foco: Foco) {
   return sql`(${questaoDasProvas(foco.provas)}
-    or (${emUuids(questoes.assuntoId, foco.temasDaFamilia)} and ${emUuids(questoes.provaOrigemId, foco.familia)})
+    or (${emUuids(questoes.assuntoId, foco.temasDaFamilia)} and ${questaoEmProvas(foco.familia)})
     or ${emUuids(questoes.assuntoId, foco.temasComuns)})`;
 }
 
@@ -304,7 +328,7 @@ export async function focoDoCargo(
       slug: assuntos.slug,
       todas: count(),
       doCargo: sql<number>`count(*) filter (where ${doCargo})`,
-      daFamilia: sql<number>`count(*) filter (where ${doCargo} or ${emUuids(questoes.provaOrigemId, familia)})`,
+      daFamilia: sql<number>`count(*) filter (where ${doCargo} or ${questaoEmProvas(familia)})`,
     })
     .from(questoes)
     .innerJoin(assuntos, eq(assuntos.id, questoes.assuntoId))
