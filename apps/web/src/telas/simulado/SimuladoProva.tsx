@@ -1,7 +1,14 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
-import { formatarCronometro, minimoRespondidas, type Letra } from '@fuse/shared';
+import {
+  formatarCronometro,
+  fraseChance,
+  minimoRespondidas,
+  NOMES_NIVEL_CHANCE,
+  NOTA_CHANCE,
+  type Letra,
+} from '@fuse/shared';
 import type { RespostaSimulado, SimuladoAndamento, SimuladoResultado } from '@fuse/shared/api';
 import { chamar, ErroApi, mensagemDeErro } from '../../api/cliente';
 import { CHAVES, useSimulado } from '../../api/consultas';
@@ -509,6 +516,12 @@ function Corrigido({ r }: { r: SimuladoResultado }) {
                 </ul>
                 <p className={s.qExplicacao}>{q.explicacao}</p>
                 {q.dicaBolso ? <p className={s.qDica}>Dica de bolso: {q.dicaBolso}</p> : null}
+                {q.chance ? (
+                  <p className={s.qChance}>
+                    <strong>Chance de cair: {NOMES_NIVEL_CHANCE[q.chance.nivel]}.</strong>{' '}
+                    {fraseChance(q.chance)} {NOTA_CHANCE}
+                  </p>
+                ) : null}
               </div>
             </details>
           </li>

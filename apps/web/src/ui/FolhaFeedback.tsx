@@ -1,8 +1,9 @@
 import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
-import type { AulaQuestao } from '@fuse/shared/api';
+import { fraseChance, NOMES_NIVEL_CHANCE, NOTA_CHANCE, type NivelChance } from '@fuse/shared';
+import type { AulaQuestao, ChanceDeCair } from '@fuse/shared/api';
 import { AulaTema } from './AulaTema';
 import { Botao3D } from './Botao3D';
-import { Chip } from './Chip';
+import { Chip, type VarianteChip } from './Chip';
 import { Imagem } from './Imagem';
 import { IconeTraco } from './IconeTraco';
 import s from './FolhaFeedback.module.css';
@@ -17,6 +18,8 @@ export interface FolhaFeedbackProps {
   explicacao: ReactNode;
   /** Cartão "Dica de bolso" (erro). */
   dicaBolso?: string | null;
+  /** D78: selo "Chance de cair" (só depois de responder; null = sem histórico de prova). */
+  chance?: ChanceDeCair | null;
   /** Linha "Essa questão volta na sua revisão amanhã". */
   linhaRevisao?: string | null;
   /** D28: aba "Entenda o tema" (a mesma mini-aula de antes de responder). */
@@ -32,6 +35,12 @@ export interface FolhaFeedbackProps {
 }
 
 type Estado = 'recolhida' | 'aberta' | 'cheia';
+
+const CHIP_CHANCE: Record<NivelChance, VarianteChip> = {
+  alta: 'laranja',
+  media: 'ouro',
+  baixa: 'neutro',
+};
 type Aba = 'resposta' | 'tema' | 'anotar';
 
 const CHAVE_DETALHE = 'fa:folha-detalhe-aberto';
@@ -73,6 +82,7 @@ export function FolhaFeedback({
   combo,
   explicacao,
   dicaBolso,
+  chance,
   linhaRevisao,
   aula,
   anotacao,
@@ -230,6 +240,15 @@ export function FolhaFeedback({
                       <strong>Dica de bolso</strong>
                       <p>{dicaBolso}</p>
                     </div>
+                  </div>
+                ) : null}
+                {chance ? (
+                  <div className={s.chance}>
+                    <Chip variante={CHIP_CHANCE[chance.nivel]}>
+                      Chance de cair: {NOMES_NIVEL_CHANCE[chance.nivel]}
+                    </Chip>
+                    <p>{fraseChance(chance)}</p>
+                    <p className={s.chanceNota}>{NOTA_CHANCE}</p>
                   </div>
                 ) : null}
                 {linhaRevisao ? (

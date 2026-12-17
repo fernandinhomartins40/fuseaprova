@@ -102,6 +102,7 @@ function TelaLicao({ modo }: { modo: ModoLicao }) {
   const origem = busca.get('origem') ?? undefined;
   const antecipar = busca.get('antecipar') === '1';
   const assunto = busca.get('assunto') ?? undefined;
+  const maisCobradas = busca.get('mais-cobradas') === '1';
   const bloco = busca.get('bloco') ?? '';
 
   const comecar = useCallback(async () => {
@@ -113,7 +114,9 @@ function TelaLicao({ modo }: { modo: ModoLicao }) {
         modo === 'revisao'
           ? { tipo: 'revisao', disciplina, sessaoOrigemId: origem, antecipar }
           : modo === 'reforco'
-            ? { tipo: 'reforco', assuntoId: assunto }
+            ? maisCobradas
+              ? { tipo: 'reforco', maisCobradas: true }
+              : { tipo: 'reforco', assuntoId: assunto }
             : modo === 'intensivo'
               ? { tipo: 'intensivo', bloco: bloco as IntensivoIniciarEntrada['bloco'] }
               : { tipo: 'licao', licaoId: id },
@@ -134,7 +137,7 @@ function TelaLicao({ modo }: { modo: ModoLicao }) {
       setErro(mensagemDeErro(e));
       setFase('erro');
     }
-  }, [navegar, me.data, modo, disciplina, origem, antecipar, assunto, bloco, id]);
+  }, [navegar, me.data, modo, disciplina, origem, antecipar, assunto, maisCobradas, bloco, id]);
 
   useEffect(() => {
     if (iniciado.current || !me.data) return;
@@ -183,7 +186,7 @@ function TelaLicao({ modo }: { modo: ModoLicao }) {
               ? atual
               : srv.acertou !== r.acertou || srv.gabarito !== r.gabarito
                 ? srv
-                : { ...r, xpGanho: srv.xpGanho },
+                : { ...r, xpGanho: srv.xpGanho, chance: srv.chance },
           );
         })
         .catch((e) => toast(mensagemDeErro(e), 'erro'));
@@ -484,6 +487,7 @@ function TelaLicao({ modo }: { modo: ModoLicao }) {
           combo={resposta.acertou && resposta.comboVisivel ? resposta.combo : null}
           explicacao={resposta.explicacao}
           dicaBolso={resposta.acertou ? null : resposta.dicaBolso}
+          chance={resposta.chance}
           aula={aula}
           anotacao={
             <EditorAnotacao

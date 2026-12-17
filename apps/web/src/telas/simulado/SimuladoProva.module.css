@@ -347,6 +347,13 @@
   font-weight: 800;
   color: var(--fa-petroleo);
 }
+.qChance {
+  font-size: 14px;
+  color: var(--fa-ink-2);
+}
+.qChance strong {
+  color: var(--fa-petroleo);
+}
 .descartar {
   align-self: center;
   min-height: 44px;
