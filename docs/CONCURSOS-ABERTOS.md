@@ -423,3 +423,27 @@ Material já lido de 2022 a 2026: 59 provas, cerca de 844 questões.
 ## 3. Como atualizar
 
 No repositório `fuseaprova-acervo`: `python -X utf8 ferramentas/radar_concursos.py saida.json`. Lê AMEOSC, EDUCA-PB, FAFIPA, FEPESE, FURB, GAMA, INDEPAC, Access, Objetiva, Selecon, Univali e Univida. As outras bancas vêm do `CONTROLE-CONCURSOS.md` e precisam ser conferidas à mão.
+
+## Novos achados em 17/12/2026 (a conferir no edital)
+
+| Prova | Concurso | Banca | Inscrições | Na Quest? |
+|---|---|---|---|---|
+| 24/01 | Penápolis-SP, Prefeitura (36 vagas + CR, 27 cargos) | GL Consultoria | 17/12 a 13/01 | sim, só 35 questões |
+| 31/01 | Itaguajé-PR, Prefeitura (10 + CR) | Unicampo | 18/12 a 14/01 | sim, só 34 questões |
+| 31/01 | Borborema-SP, Prefeitura (29 + CR) | ABCP | 15/12 a 18/01 | sim |
+| 31/01 | Costa Rica-MS, Guarda Municipal (20 + 60 CR) | Inep Brasil | 14/12 a 10/01 | sim |
+| 31/01 | Ponte Branca-MT, Prefeitura (41 + CR) | W2 Auditores | 22/12 a 20/01 | não |
+| 13/02 | Brochier-RS, Prefeitura (14 + CR) | Legalle | 15/12 a 13/01 | sim (já baixada) |
+| 28/02 | Jesuítas-PR, Prefeitura (34 + CR) | Unioeste | 21/12 a 03/02 | sim (já baixada) |
+| 14/03 | Santa Luzia-MG, Prefeitura (454 vagas) | COTEC/FADENOR | 17/12 a 15/01 | sim |
+| a definir | Lagoa Santa-MG, Prefeitura (79 + CR) | IBGP | 16/12 a 18/01 | sim |
+| 04/04 (provável) | Cláudio-MG, Prefeitura (Educação, Guarda e geral) | IBGP | 14/12 a 02/03 | sim |
+| 21/03 | Itaperuna-RJ, Câmara (8) | Instituto Ação | 04/01 a 05/02 | não |
+| 10/01 | Fernando Prestes-SP (CR) | Fênix | 15/12 a 21/12 | sim (sem tempo) |
+| a definir | Serra Alta-SC, Prefeitura (14) | Instituto Frank Duarte | 14/12 a 03/01 | não |
+| a definir | Sousa-PB, Professores (45) | a definir | 18/12 a 14/01 | — |
+| a definir | Nova Mamoré-RO, Prefeitura e Câmara (87) | a definir | 14/12 a 15/01 | — |
+| 16/05 | TRT-MT (CR) | FCC | 11/01 a 12/02 | sim |
+| 02/05 | SES-DF (322 + 2.057 CR) | Cebraspe | 17/02 a 09/03 | sim |
+
+Fontes: blog Gran (editais de 16/12) e Ache Concursos (semana de 14 a 18/12), e notícias de cada concurso. Sorriso-MT e Paraí-RS são seletivos da própria prefeitura; Luziânia-GO fecha em 18/12.
