@@ -50,6 +50,11 @@ describe('edital de Itapema 2026', () => {
       expect(c.conteudoProgramatico, c.nome).toContain('Língua portuguesa: ');
     }
     const acs = m.cargos.find((c) => c.nome === 'Agente Comunitário de Saúde')!;
-    expect(acs.distribuicao).toMatchObject({ portugues: 5, matematica: 5, gerais: 10, especificos: 10 });
+    expect(acs.distribuicao).toMatchObject({
+      portugues: 5,
+      matematica: 5,
+      gerais: 10,
+      especificos: 10,
+    });
   });
 });

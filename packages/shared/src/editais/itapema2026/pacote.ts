@@ -1,6 +1,7 @@
 /** D53: o pacote de dados do concurso de Itapema-SC 2026 (FURB). Roteiro: docs/NOVO-CONCURSO.md. */
 import type { PacoteEdital } from '../pacote.js';
 import { AREA_DO_CARGO_ITAPEMA, CARGOS_ITAPEMA, PROFISSOES_DO_CARGO_ITAPEMA } from './cargos.js';
+import { EDITAL_PUBLICO_ITAPEMA } from './editalPublico.js';
 
 export const PACOTE_ITAPEMA_2026: PacoteEdital = {
   slug: 'itapema-sc-2026',
@@ -20,4 +21,5 @@ export const PACOTE_ITAPEMA_2026: PacoteEdital = {
   temasDoEdital: {},
   // D58: só a FURB (decisão do dono em 16/12/2026). As questões entram conforme os lotes do acervo.
   bancasDoConcurso: ['FURB'],
+  edital: EDITAL_PUBLICO_ITAPEMA,
 };

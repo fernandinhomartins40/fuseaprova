@@ -7,6 +7,7 @@ import {
   type CargoItapema,
 } from './cargos.js';
 import { COMUNS_ITAPEMA, ESPECIFICOS_ITAPEMA } from './textos.gerado.js';
+import { EDITAL_PUBLICO_ITAPEMA } from './editalPublico.js';
 
 /** Cargos de nível médio que são de técnico. */
 const TECNICOS = new Set([1219, 1206]);
@@ -40,4 +41,5 @@ export const MONTAGEM_ITAPEMA_2026: MontagemConcurso = {
     },
   ],
   cargos: CARGOS_ITAPEMA.map(cargo),
+  edital: EDITAL_PUBLICO_ITAPEMA,
 };
