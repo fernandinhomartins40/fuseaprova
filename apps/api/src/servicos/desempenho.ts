@@ -6,13 +6,14 @@
  * uma sessão `reforco`: vale XP por acerto como a revisão, não mexe em vidas, os erros entram na
  * fila de revisão e as questões contam para a ofensiva como as da revisão.
  */
-import { asc, inArray, sql } from 'drizzle-orm';
+import { and, asc, inArray, or, sql, type SQL } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import {
   classificarTema,
   dominioDaDisciplina,
   dominioDoAssunto,
   embaralhar,
+  LIMIARES_CHANCE,
   planejarTreino,
   proximoPasso,
   sortearNovas,
@@ -23,12 +24,14 @@ import {
 import type { DesempenhoResposta, DicaLicao, IniciarSessaoResposta } from '@fuse/shared/api';
 import type { Deps, Usuario } from '../contexto.js';
 import { falha } from '../http/erros.js';
-import { agrupar, consultar, contar, iso, type Db } from '../util.js';
+import { agrupar, consultar, contar, emUuids, iso, type Db } from '../util.js';
+import { chanceAltaSql, contextoChance } from './chance.js';
 import { candidatasDoAssunto, respostaInicio, revisoesVencidas } from './estudo.js';
-import { focoNaArea, type Foco } from './foco.js';
+import { focoNaArea, questaoDoFoco, type Foco } from './foco.js';
+import { questaoVisivel } from './questoes.js';
 import { calcularTrilha } from './trilha.js';
 
-const { assuntos, disciplinas, sessoesEstudo } = schema;
+const { assuntos, disciplinas, questoes, sessoesEstudo } = schema;
 
 interface TemasDaTrilha {
   /** assuntoId → área da unidade (filtro das questões do cargo). */
@@ -79,9 +82,47 @@ export async function estatisticasPorTema(db: Db, usuarioId: string): Promise<Ma
   return mapa;
 }
 
+/**
+ * D78: condição SQL das "Mais cobradas": questão visível dos temas da trilha (com a área e o foco do
+ * cargo, como no treino), de chance alta de cair, que o aluno ainda não acertou.
+ */
+async function condicaoMaisCobradas(db: Db, u: Usuario, t: TemasDaTrilha): Promise<SQL | null> {
+  if (t.temas.size === 0) return null;
+  const porArea = agrupar([...t.temas], ([, area]) => area ?? '');
+  const dosTemas = [...porArea].map(([area, lista]) => {
+    const foco = focoNaArea(t.foco, area || null);
+    return and(
+      emUuids(questoes.assuntoId, lista.map(([id]) => id)),
+      area ? sql`${questoes.areas} @> array[${area}]::text[]` : undefined,
+      foco ? questaoDoFoco(foco) : undefined,
+    )!;
+  });
+  return and(
+    questaoVisivel({ usuarioId: u.id }),
+    or(...dosTemas),
+    chanceAltaSql(await contextoChance(db, u.id)),
+    sql`not exists (select 1 from tentativas t where t.usuario_id = ${u.id} and t.questao_id = ${questoes.id} and t.acertou)`,
+  )!;
+}
+
+/** D78: assuntos entre os 20% que mais caem na banca do concurso (no específico, na área do cargo). */
+async function assuntosQueMaisCaem(db: Db, u: Usuario, ids: readonly string[]): Promise<Set<string>> {
+  if (ids.length === 0) return new Set();
+  const c = await contextoChance(db, u.id);
+  const linhas = await consultar<{ id: string }>(
+    db,
+    sql`select distinct ia.assunto_id as id from incidencia_assunto ia
+          join assuntos a on a.id = ia.assunto_id join disciplinas d on d.id = a.disciplina_id
+         where ${emUuids(sql`ia.assunto_id`, ids)} and ia.banca in (${c.bancas})
+           and ia.area = (case when d.slug = 'especificos' then ${c.area} else '' end)
+           and ia.percentil <= ${LIMIARES_CHANCE.altaPercentilAssunto}`,
+  );
+  return new Set(linhas.map((l) => l.id));
+}
+
 export async function montarDesempenho(deps: Deps, u: Usuario, agora: Date): Promise<DesempenhoResposta> {
   const { db } = deps;
-  const [{ temas, trilhaConcluida }, stats, vencidas, [totais]] = await Promise.all([
+  const [trilha, stats, vencidas, [totais]] = await Promise.all([
     temasDaTrilha(db, u),
     estatisticasPorTema(db, u.id),
     revisoesVencidas(db, u.id, agora),
@@ -90,7 +131,13 @@ export async function montarDesempenho(deps: Deps, u: Usuario, agora: Date): Pro
       sql`select count(*) as n, count(*) filter (where acertou) as acertos from tentativas where usuario_id = ${u.id}`,
     ),
   ]);
+  const { temas, trilhaConcluida } = trilha;
   const ids = [...temas.keys()];
+  const condicao = await condicaoMaisCobradas(db, u, trilha);
+  const [maisCaem, [cobradas]] = await Promise.all([
+    assuntosQueMaisCaem(db, u, ids),
+    condicao ? consultar<{ n: unknown }>(db, sql`select count(*) as n from ${questoes} where ${condicao}`) : [],
+  ]);
   const nomes = ids.length
     ? await db
         .select({ id: assuntos.id, nome: assuntos.nome, slug: disciplinas.slug })
@@ -111,6 +158,7 @@ export async function montarDesempenho(deps: Deps, u: Usuario, agora: Date): Pro
       dominio: dominio.valor,
       tentativas: dominio.tentativas,
       ultimaEm: st?.ultimaEm ? iso(st.ultimaEm) : null,
+      maisCai: maisCaem.has(a.id),
       _d: dominio,
     };
   });
@@ -125,6 +173,7 @@ export async function montarDesempenho(deps: Deps, u: Usuario, agora: Date): Pro
       temasNaTrilha: listaTemas.length,
       revisoesPendentes: vencidas.length,
       trilhaConcluida,
+      maisCobradas: contar(cobradas?.n),
     },
     proximoPasso: proximoPasso({ revisoesPendentes: vencidas.length, trilhaConcluida }),
     disciplinas: ds
@@ -146,11 +195,12 @@ export async function montarDesempenho(deps: Deps, u: Usuario, agora: Date): Pro
 export async function iniciarReforco(
   deps: Deps,
   u: Usuario,
-  corpo: { assuntoId?: string | undefined },
+  corpo: { assuntoId?: string | undefined; maisCobradas?: boolean | undefined },
   agora: Date,
 ): Promise<IniciarSessaoResposta> {
   const { db, rng } = deps;
-  const { temas, foco } = await temasDaTrilha(db, u);
+  const trilha = await temasDaTrilha(db, u);
+  const { temas, foco } = trilha;
   const candidatas = (assuntoId: string) => {
     const area = temas.get(assuntoId) ?? null;
     return candidatasDoAssunto(db, u.id, assuntoId, area, focoNaArea(foco, area));
@@ -159,7 +209,14 @@ export async function iniciarReforco(
   let revisao = new Set<string>();
   let dica: DicaLicao | null = null;
 
-  if (corpo.assuntoId) {
+  if (corpo.maisCobradas) {
+    // D78: as de chance alta do cargo ainda não acertadas; sessão `reforco` (sem vidas, XP da revisão).
+    const condicao = await condicaoMaisCobradas(db, u, trilha);
+    const linhas = condicao
+      ? await db.select({ id: questoes.id }).from(questoes).where(condicao).orderBy(asc(questoes.id))
+      : [];
+    ids = embaralhar(linhas.map((l) => l.id), rng).slice(0, TAMANHO_TREINO);
+  } else if (corpo.assuntoId) {
     if (!temas.has(corpo.assuntoId)) throw falha('nao_encontrado', 'Esse tema não está na sua trilha.');
     ids = sortearNovas(await candidatas(corpo.assuntoId), TAMANHO_TREINO, rng);
     const [a] = await db.select().from(assuntos).where(sql`${assuntos.id} = ${corpo.assuntoId}`);
