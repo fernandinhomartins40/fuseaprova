@@ -1,0 +1,9 @@
+# Brasões dos municípios (D77)
+
+Só o brasão oficial do município, nunca a logo da gestão. Sempre aparece com o aviso "Curso preparatório independente, sem vínculo com a prefeitura ou com a banca".
+
+No servidor, cada arquivo vai para `ARQUIVOS_DIR/brasoes/` com o mesmo nome. O nome do arquivo vai na coluna `concursos.brasao`, gravada pelo /super.
+
+| Arquivo | Município | Fonte | Licença |
+|---|---|---|---|
+| itapema-sc.png | Itapema-SC | Wikimedia Commons, "Brasão do município de Itapema (SC).svg" (origem: itapema.sc.gov.br), PNG de 960 px | Domínio público |
