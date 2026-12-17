@@ -90,6 +90,31 @@
   passos.forEach((p) => ioP.observe(p));
   passos[0].classList.add('ativo');
 
+  // D77: concursos abertos (vitrine pública). Sem resposta, fica o link para /concursos.
+  const lista = document.getElementById('lista-abertos');
+  const dataBR = (d) => (d ? d.split('-').reverse().join('/') : null);
+  const el = (tag, classe, texto) => { const e = document.createElement(tag); if (classe) e.className = classe; if (texto) e.textContent = texto; return e; };
+  if (lista) fetch('/api/publico/concursos', { headers: { accept: 'application/json' } })
+    .then((r) => (r.ok ? r.json() : null))
+    .then((r) => {
+      if (!r || !Array.isArray(r.concursos) || !r.concursos.length) return;
+      lista.replaceChildren(...r.concursos.map((c) => {
+        const a = el('a', 'cartao-aberto');
+        a.href = '/concursos/' + encodeURIComponent(c.slug);
+        if (c.brasaoUrl) { const img = el('img', 'brasao'); img.src = c.brasaoUrl; img.alt = 'Brasão de ' + c.municipio; img.loading = 'lazy'; a.append(img); }
+        else a.append(el('span', 'brasao sem', c.municipio.charAt(0)));
+        a.append(el('h3', '', c.titulo), el('span', 'banca', 'Banca: ' + c.banca));
+        a.append(el('span', c.venda === 'vendendo' ? 'selo' : 'selo prep', c.venda === 'vendendo' ? 'Preparatório aberto' : 'Em preparação'));
+        const fatos = el('ul');
+        if (c.dataProva) fatos.append(el('li', '', 'Prova: ' + dataBR(c.dataProva)));
+        if (c.inscricoes) fatos.append(el('li', '', 'Inscrições até ' + dataBR(c.inscricoes.fim)));
+        if (c.cargos) fatos.append(el('li', '', c.cargos + (c.cargos === 1 ? ' cargo' : ' cargos')));
+        a.append(fatos);
+        return a;
+      }));
+    })
+    .catch(() => {});
+
   // preços vigentes (D23: o superadmin muda pelo painel); sem resposta, fica o texto do HTML
   const reais = (c) => (c % 100 ? (c / 100).toFixed(2).replace('.', ',') : String(c / 100)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
   fetch('/api/config/publica', { headers: { accept: 'application/json' } })

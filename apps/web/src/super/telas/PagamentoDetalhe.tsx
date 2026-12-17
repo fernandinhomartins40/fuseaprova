@@ -12,15 +12,19 @@ import { useMutation, useQuery } from '@tanstack/react-query';
 import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { formatarReais } from '@fuse/shared';
-import type { EstornarResposta, LiberarPedidoResposta, PagamentoSuper } from '@fuse/shared/api';
+import type { EstornarResposta, LiberarPedidoResposta, PagamentoSuper, TransferirPedidoResposta } from '@fuse/shared/api';
 import { api, mensagemDeErro } from '../../admin/api';
-import { Alerta, Cartao, Consulta, Marcar, Selo, estilos as a } from '../../admin/componentes/ui';
+import { Alerta, CampoSelecao, Cartao, Consulta, Marcar, Selo, estilos as a } from '../../admin/componentes/ui';
+import { useConcursos } from '../../admin/consultas';
 import { cpfMascarado, dataHora, dia, NOMES_STATUS_PEDIDO, TOM_STATUS_PEDIDO } from '../../admin/util';
 import { AcaoConfirmada, AprovarManual } from '../acoes';
 import { AcoesFicha, Pagina, estilosSuper as s } from '../componentes';
 import { caminho, NOMES_FORMA_PAGAMENTO_MANUAL, NOMES_METODO, produtoDoPedido } from '../util';
 
-type Aberta = null | 'estornar' | 'cancelar' | 'manual' | 'liberar';
+type Aberta = null | 'estornar' | 'cancelar' | 'manual' | 'liberar' | 'transferir';
+
+/** D77: prazo para passar a compra feita no concurso errado para o certo. */
+const DIAS_TRANSFERENCIA = 7;
 
 /** Valor do pedido, com o cupom e o preço antes dele (D23). */
 export function textoValor(p: Pick<PagamentoSuper, 'valorCentavos' | 'cupomCodigo' | 'valorOriginalCentavos'>): string {
@@ -126,6 +130,8 @@ export default function PagamentoDetalhe() {
   const { id = '' } = useParams();
   const [aberta, setAberta] = useState<Aberta>(null);
   const [foraDoPrazo, setForaDoPrazo] = useState(false);
+  const [destino, setDestino] = useState('');
+  const concursos = useConcursos();
   const consulta = useQuery({ queryKey: ['super', 'pagamento', id], queryFn: () => api('superPagamentoObter', { params: { id } }) });
   // As ações do RQ4 só aparecem quando o dono do pedido é aluno (o papel vem no próprio pedido)
   // e não é a própria conta. A API recusa de qualquer jeito.
@@ -171,6 +177,8 @@ export default function PagamentoDetalhe() {
                   asaas && !!p.asaasPaymentId && { rotulo: 'Conciliar com o Asaas', principal: true, carregando: conciliar.isPending, aoClicar: () => conciliar.mutate() },
                   p.status === 'pago' && { rotulo: 'Reenviar e-mail', carregando: reenviar.isPending, aoClicar: () => reenviar.mutate() },
                   p.status === 'pendente' && asaas && { rotulo: 'Cancelar Pix', aoClicar: () => abrir('cancelar') },
+                  ehAluno && p.status === 'pago' && p.produto === 'concurso' && !!p.pagoEm &&
+                    Date.now() - new Date(p.pagoEm).getTime() <= DIAS_TRANSFERENCIA * 86_400_000 && { rotulo: 'Transferir para outro concurso', aoClicar: () => abrir('transferir') },
                   ehAluno && p.status === 'pago' && !p.reembolsoSolicitadoEm && { rotulo: 'Estornar', variante: 'perigo', aoClicar: () => abrir('estornar') },
                 ]}
               />
@@ -242,6 +250,32 @@ export default function PagamentoDetalhe() {
                   O pedido está pago, mas {p.concurso ? <strong>{p.concurso.nome}</strong> : 'o concurso dele'} não está liberado para {p.usuario.nome}. Liberar não
                   cria pedido nem receita: só libera o concurso deste pedido.
                 </p>
+              </AcaoConfirmada>
+              <AcaoConfirmada
+                titulo="Transferir a compra para outro concurso?"
+                aberta={aberta === 'transferir'}
+                aoFechar={fechar}
+                rotuloConfirmar="Transferir"
+                reconfirmar
+                podeConfirmar={!!destino}
+                executar={(motivo, confirmacao) =>
+                  api('superPagamentoTransferir', { params: { id }, corpo: { concursoId: destino, motivo, confirmacao: confirmacao ?? {} } })
+                }
+                sucesso={(r) => (r as TransferirPedidoResposta).mensagem}
+              >
+                <p>
+                  Para quem comprou o concurso errado, até {DIAS_TRANSFERENCIA} dias depois do pagamento. Não há estorno:{' '}
+                  {p.concurso ? <strong>{p.concurso.nome}</strong> : 'o concurso deste pedido'} é revogado e o escolhido é liberado. Fica na auditoria.
+                </p>
+                <CampoSelecao
+                  rotulo="Concurso de destino"
+                  value={destino}
+                  vazio="Escolha o concurso"
+                  opcoes={(concursos.data?.itens ?? [])
+                    .filter((c) => c.ativo && c.venda === 'vendendo' && c.id !== p.concurso?.id)
+                    .map((c) => ({ valor: c.id, rotulo: c.nome }))}
+                  onChange={(e) => setDestino(e.target.value)}
+                />
               </AcaoConfirmada>
               <AcaoConfirmada
                 titulo="Estornar o pagamento?"

@@ -1914,6 +1914,9 @@ function meusConcursos() {
     diasParaProva: c.dataProva ? 33 : null,
     precoCentavos: preco,
     comDesconto,
+    titulo: `Concurso da Prefeitura de ${c.municipio} – ${c.uf}`,
+    brasaoUrl: null,
+    venda: 'vendendo' as const,
   });
   return {
     ativoId: estado.ativoId,
@@ -1924,6 +1927,7 @@ function meusConcursos() {
         cargo: null,
         acesso: x.acesso,
         ativo: x.id === estado.ativoId,
+        acessoAte: x.acesso ? '2027-11-30T02:59:59.999Z' : null,
       };
     }),
     disponiveis: CONCURSOS_MOCK.filter((c) => !estado.seguidos.some((x) => x.id === c.id)).map(
