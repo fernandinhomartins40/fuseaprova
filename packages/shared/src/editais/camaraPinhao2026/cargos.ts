@@ -6,47 +6,47 @@ export const PROVAS_CAMARA_PINHAO = {
   "superior": {
     "portugues": {
       "questoes": 10,
-      "peso": 2.5
+      "peso": 0.25
     },
     "matematica": {
       "questoes": 10,
-      "peso": 2.5
+      "peso": 0.25
     },
     "gerais": {
       "questoes": 5,
-      "peso": 2.5
+      "peso": 0.25
     },
     "especificos": {
       "questoes": 15,
-      "peso": 2.5
+      "peso": 0.25
     }
   },
   "medio": {
     "portugues": {
       "questoes": 15,
-      "peso": 2.5
+      "peso": 0.25
     },
     "matematica": {
       "questoes": 10,
-      "peso": 2.5
+      "peso": 0.25
     },
     "gerais": {
       "questoes": 15,
-      "peso": 2.5
+      "peso": 0.25
     }
   },
   "fundamental": {
     "portugues": {
       "questoes": 15,
-      "peso": 2.5
+      "peso": 0.25
     },
     "matematica": {
       "questoes": 10,
-      "peso": 2.5
+      "peso": 0.25
     },
     "gerais": {
       "questoes": 15,
-      "peso": 2.5
+      "peso": 0.25
     }
   }
 } as const;

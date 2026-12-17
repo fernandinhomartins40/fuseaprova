@@ -16,7 +16,8 @@ Formato do edital.json: as chaves de `EditalPublico` (packages/shared/src/editai
             materias?, prova? (chave em `provas` do app), area, profissoes, especificos}],
   comuns: {<nível>: {<matéria>: <conteúdo>}}.
 As matérias viram os 4 blocos do app pelo nome: Português, Matemática/Raciocínio, Específicos; o resto
-(Informática, Gerais, Legislação, Atualidades...) vai para `gerais`. O peso do bloco é o total ÷ questões.
+(Informática, Gerais, Legislação, Atualidades...) vai para `gerais`. O peso do bloco é o total ÷ questões,
+escalado para a prova somar 10 pontos.
 """
 import json
 import re
@@ -54,10 +55,12 @@ def blocos(materias: list) -> dict:
             b['sem_valor'] = True
         else:
             b['total'] += m['total']
-    return {
-        k: {'questoes': v['questoes'], 'peso': 1 if v['sem_valor'] else round(v['total'] / v['questoes'], 4)}
-        for k, v in soma.items()
-    }
+    # O app conta a prova em 10 pontos (montagens.test.ts): os pesos são escalados, sem mudar a proporção.
+    if any(v['sem_valor'] for v in soma.values()):
+        for v in soma.values():
+            v['total'] = float(v['questoes'])
+    escala = 10 / sum(v['total'] for v in soma.values())
+    return {k: {'questoes': v['questoes'], 'peso': round(v['total'] * escala / v['questoes'], 6)} for k, v in soma.items()}
 
 
 def ts(obj) -> str:
