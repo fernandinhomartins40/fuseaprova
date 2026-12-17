@@ -111,11 +111,16 @@ export function montarDesafio(
 
 /** Sessão de revisão: até 10 itens vencidos, os mais atrasados primeiro. */
 export function montarRevisao(
-  vencidas: readonly { questaoId: string; venceEm: Date }[],
+  vencidas: readonly { questaoId: string; venceEm: Date; chanceAlta?: boolean }[],
   limite = LIMITE_LICAO_REVISAO,
 ): string[] {
+  // D78: entre as vencidas, primeiro as de chance alta de cair; depois, as mais atrasadas.
   return [...vencidas]
-    .sort((a, b) => a.venceEm.getTime() - b.venceEm.getTime())
+    .sort(
+      (a, b) =>
+        Number(b.chanceAlta ?? false) - Number(a.chanceAlta ?? false) ||
+        a.venceEm.getTime() - b.venceEm.getTime(),
+    )
     .slice(0, limite)
     .map((v) => v.questaoId);
 }

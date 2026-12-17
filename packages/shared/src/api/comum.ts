@@ -25,6 +25,7 @@ import {
   TIPOS_SESSAO_ESTUDO,
 } from '../dominio.js';
 import { ehDiaValido } from '../datas.js';
+import { NIVEIS_CHANCE } from '../chanceDeCair.js';
 
 /* ------------------------------------------------------------------ erros */
 
@@ -315,10 +316,27 @@ export const DicaLicao = z.object({
 export type DicaLicao = z.infer<typeof DicaLicao>;
 
 /** Gabarito e comentários, depois da resposta. */
+/**
+ * D78: chance de cair, pelas provas anteriores da banca do concurso do aluno. Só vem na correção,
+ * depois de responder. null = sem histórico de prova (autoral ou de outra banca).
+ */
+export const ChanceDeCair = z.object({
+  nivel: z.enum(NIVEIS_CHANCE),
+  provas: z.number().int().min(0),
+  provasDoCargo: z.number().int().min(0),
+  ultimoAno: z.number().int().nullable(),
+  /** Nome da banca do concurso, para a frase ("FURB"). */
+  banca: z.string().nullable(),
+  /** O assunto está entre os 20% que mais caem na banca. */
+  assuntoMaisCai: z.boolean(),
+});
+export type ChanceDeCair = z.infer<typeof ChanceDeCair>;
+
 export const CorrecaoQuestao = z.object({
   gabarito: ZLetra,
   explicacao: z.string(),
   dicaBolso: z.string().nullable(),
+  chance: ChanceDeCair.nullable().optional(),
 });
 export type CorrecaoQuestao = z.infer<typeof CorrecaoQuestao>;
 
