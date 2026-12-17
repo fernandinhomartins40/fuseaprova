@@ -1,0 +1,695 @@
+{
+  "slug": "canelinha-sc-2026",
+  "pasta": "canelinha2026",
+  "constante": "CANELINHA",
+  "municipio": "Canelinha",
+  "uf": "SC",
+  "ano": 2026,
+  "banca": "FURB",
+  "dataProva": "2027-01-10",
+  "cadastroReserva": true,
+  "orgao": "Prefeitura Municipal de Canelinha",
+  "numero": "Concurso Público, Edital n.º 001/2026",
+  "publicacao": "2026-11-13",
+  "regime": "Estatutário, conforme a Lei Ordinária Municipal n.º 1.339/1994 (item 1.1; numeração desalinhada no texto).",
+  "validade": "2 anos, contados da homologação, prorrogável uma vez por igual período (item 1.2; numeração desalinhada no texto).",
+  "links": [
+    {
+      "titulo": "Página do concurso na FURB",
+      "url": "https://concursos.furb.br/concurso/586-prefeitura-municipal-de-canelinha-concurso-publico-edital"
+    },
+    {
+      "titulo": "Edital nº 001/2026 (com anexos)",
+      "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/586/anexos/04d00de1-a2d7-4a83-94c9-79b6bf9d7a65.pdf"
+    },
+    {
+      "titulo": "Respostas às impugnações",
+      "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/586/anexos/521be7d3-abd0-4896-8b0f-108495812641.pdf"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-11-13",
+      "texto": "Publicação do edital"
+    },
+    {
+      "inicio": "2026-11-14",
+      "fim": "2026-11-15",
+      "texto": "Solicitação de impugnação do edital"
+    },
+    {
+      "inicio": "2026-11-16",
+      "texto": "Publicação das respostas às solicitações de impugnação do edital"
+    },
+    {
+      "inicio": "2026-11-16",
+      "fim": "2026-12-15",
+      "texto": "Inscrições"
+    },
+    {
+      "inicio": "2026-11-16",
+      "fim": "2026-12-15",
+      "texto": "Entrega da prova de títulos"
+    },
+    {
+      "inicio": "2026-11-16",
+      "fim": "2026-12-15",
+      "texto": "Solicitação de vagas reservadas para PcD"
+    },
+    {
+      "inicio": "2026-11-16",
+      "fim": "2026-12-15",
+      "texto": "Solicitação de condições especiais"
+    },
+    {
+      "inicio": "2026-11-16",
+      "fim": "2026-11-22",
+      "texto": "Solicitação de isenção da taxa de inscrição"
+    },
+    {
+      "inicio": "2026-12-02",
+      "texto": "Publicação das respostas aos pedidos de isenção da taxa de inscrição"
+    },
+    {
+      "inicio": "2026-12-03",
+      "fim": "2026-12-04",
+      "texto": "Recursos contra o indeferimento de isenção da taxa de inscrição"
+    },
+    {
+      "inicio": "2026-12-09",
+      "texto": "Publicação das respostas aos recursos contra o indeferimento de isenção da taxa de inscrição"
+    },
+    {
+      "inicio": "2026-12-16",
+      "texto": "Último dia para pagamento da taxa de inscrição"
+    },
+    {
+      "inicio": "2026-12-17",
+      "texto": "Publicação das inscrições deferidas"
+    },
+    {
+      "inicio": "2026-12-17",
+      "texto": "Publicação das solicitações de vagas reservadas para PcD"
+    },
+    {
+      "inicio": "2026-12-17",
+      "texto": "Publicação das solicitações de condições especiais"
+    },
+    {
+      "inicio": "2026-12-18",
+      "fim": "2026-12-19",
+      "texto": "Recursos contra as inscrições indeferidas"
+    },
+    {
+      "inicio": "2026-12-18",
+      "fim": "2026-12-19",
+      "texto": "Recursos contra as solicitações de vagas reservadas para PcD"
+    },
+    {
+      "inicio": "2026-12-18",
+      "fim": "2026-12-19",
+      "texto": "Recursos relativos às condições especiais"
+    },
+    {
+      "inicio": "2026-12-21",
+      "texto": "Publicação das respostas aos recursos contra as inscrições indeferidas"
+    },
+    {
+      "inicio": "2026-12-21",
+      "texto": "Publicação das respostas aos recursos contra as solicitações de vagas reservadas para PcD"
+    },
+    {
+      "inicio": "2026-12-21",
+      "texto": "Publicação das respostas aos recursos relativos às condições especiais"
+    },
+    {
+      "inicio": "2026-12-21",
+      "texto": "Publicação da homologação das inscrições"
+    },
+    {
+      "inicio": "2026-12-21",
+      "texto": "Publicação do local e das salas da prova objetiva"
+    },
+    {
+      "inicio": "2027-01-10",
+      "texto": "Prova objetiva"
+    },
+    {
+      "inicio": "2027-01-11",
+      "texto": "Publicação do gabarito preliminar e dos cadernos de prova"
+    },
+    {
+      "inicio": "2027-01-11",
+      "texto": "Publicação do resultado preliminar da prova de títulos"
+    },
+    {
+      "inicio": "2027-01-12",
+      "fim": "2027-01-13",
+      "texto": "Recursos relativos à prova objetiva"
+    },
+    {
+      "inicio": "2027-01-12",
+      "fim": "2027-01-13",
+      "texto": "Recursos contra o resultado da prova de títulos"
+    },
+    {
+      "inicio": "2027-01-25",
+      "texto": "Publicação das respostas aos recursos relativos à prova objetiva"
+    },
+    {
+      "inicio": "2027-01-25",
+      "texto": "Publicação das respostas aos recursos contra o resultado da prova de títulos"
+    },
+    {
+      "inicio": "2027-01-25",
+      "texto": "Publicação do resultado da prova objetiva e do gabarito oficial"
+    },
+    {
+      "inicio": "2027-01-25",
+      "texto": "Publicação do resultado da prova de títulos"
+    },
+    {
+      "inicio": "2027-01-25",
+      "texto": "Publicação do resultado preliminar do concurso público"
+    },
+    {
+      "inicio": "2027-01-26",
+      "fim": "2027-01-27",
+      "texto": "Recursos contra o resultado preliminar do concurso público"
+    },
+    {
+      "inicio": "2027-01-29",
+      "texto": "Publicação das respostas aos recursos contra o resultado preliminar do concurso público"
+    },
+    {
+      "inicio": "2027-01-29",
+      "texto": "Publicação do resultado final do concurso público"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-11-16",
+    "fim": "2026-12-15"
+  },
+  "provas": [
+    {
+      "nivel": "fundamental",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 0.25,
+          "total": 2.5
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 10,
+          "valor": 0.25,
+          "total": 2.5
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 20,
+          "valor": 0.25,
+          "total": 5.0
+        }
+      ]
+    },
+    {
+      "nivel": "superior",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 0.25,
+          "total": 2.5
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 10,
+          "valor": 0.25,
+          "total": 2.5
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 20,
+          "valor": 0.25,
+          "total": 5.0
+        }
+      ]
+    }
+  ],
+  "notaMinima": "Nível superior: nota igual ou superior a 4,00 pontos. Nível fundamental: nota igual ou superior a 3,00 pontos e classificação entre os 50 candidatos com as maiores notas para o respectivo cargo, incluindo todos os empatados na 50ª posição (itens 8.3, 8.3.1 e 8.3.2).",
+  "retificacoes": [
+    {
+      "data": "2026-11-16",
+      "titulo": "Respostas às impugnações",
+      "resumo": "Os três pedidos (requisitos de Professor de Robótica e de Psicopedagogo) foram negados; o edital não mudou.",
+      "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/586/anexos/521be7d3-abd0-4896-8b0f-108495812641.pdf"
+    }
+  ],
+  "cargos": [
+    {
+      "codigo": 1,
+      "nome": "Auxiliar de Serviços Gerais",
+      "nivel": "fundamental",
+      "vagas": 3,
+      "vagasTexto": "3+CR",
+      "salario": "R$ 1.950,00 + insalubridade",
+      "carga": "44 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino fundamental completo ou 06 (seis) meses de experiência em atividade similar."
+      ],
+      "fases": [],
+      "area": "servicos_gerais",
+      "profissoes": [
+        "servicos_gerais"
+      ],
+      "especificos": "Limpeza, conservação e higienização de instalações públicas: pisos, superfícies, mobiliário, vidros, sanitários e áreas de circulação. Produtos, materiais, utensílios e equipamentos de limpeza: utilização, diluição, armazenamento e conservação. Coleta, separação e destinação de resíduos. Serviços de copa e cozinha: preparo de café, bebidas não alcoólicas e lanches; organização do ambiente e higienização de louças, utensílios e equipamentos. Apoio ao preparo e à distribuição da alimentação escolar: recebimento e armazenamento de gêneros alimentícios, verificação de validade e boas práticas de manipulação. Serviços gerais de apoio administrativo: organização, movimentação e distribuição interna de materiais e documentos; preparação de espaços e apoio à organização de atividades educacionais, culturais e esportivas promovidas pela Secretaria. Segurança no trabalho: equipamentos de proteção individual, manuseio seguro de produtos de limpeza, prevenção de acidentes e comunicação de ocorrências. Uso racional de água e materiais. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 2,
+      "nome": "Merendeira",
+      "nivel": "fundamental",
+      "vagas": 5,
+      "vagasTexto": "5+CR",
+      "salario": "R$ 1.950,00",
+      "carga": "42 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino fundamental completo ou um ano de experiência em atividade similar"
+      ],
+      "fases": [],
+      "area": "servicos_gerais",
+      "profissoes": [
+        "merenda"
+      ],
+      "especificos": "Boas práticas de manipulação e preparo de alimentos. Higiene pessoal, do ambiente de trabalho, de equipamentos e utensílios. Contaminação e doenças transmitidas por alimentos. Recebimento, conservação e armazenamento de gêneros alimentícios. Controle de estoque, prazos de validade e prevenção do desperdício. Técnicas de pré-preparo, preparo e distribuição da merenda escolar conforme cardápios e orientações recebidas. Controle de temperatura, congelamento, descongelamento e conservação dos alimentos. Noções de medidas, quantidades e organização do tempo no preparo de refeições. Cuidados no atendimento a estudantes com alergias, intolerâncias e necessidades alimentares específicas, conforme orientação profissional. Qualidade da água utilizada no preparo dos alimentos. Vestuário e equipamentos de proteção adequados. Prevenção de pragas e manejo de resíduos. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 3,
+      "nome": "Motorista de Ônibus",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "1+CR",
+      "salario": "R$ 3.177,00",
+      "carga": "44 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino fundamental completo ou ensino fundamental incompleto com 01 (um) ano de experiência na atividade específica, possuir carteira nacional de habilitação regularizada na classe \"D\"."
+      ],
+      "fases": [],
+      "area": "operacional",
+      "profissoes": [
+        "motorista"
+      ],
+      "especificos": "Código de Trânsito Brasileiro (Lei Federal n.º 9.503/1997 e suas alterações): normas de circulação e conduta, sinalização, infrações, penalidades e medidas administrativas. Transporte coletivo e escolar: requisitos do condutor e do veículo, documentação, equipamentos obrigatórios, lotação e normas de segurança. Transporte de alunos, professores e estagiários da rede pública de ensino. Cumprimento de itinerários, horários e instruções do setor responsável. Procedimentos seguros de embarque e desembarque, incluindo o atendimento a passageiros com deficiência ou mobilidade reduzida. Direção defensiva e prevenção de acidentes. Noções de funcionamento e manutenção preventiva de ônibus: motor, transmissão, suspensão, freios, direção, pneus e sistema elétrico. Verificações antes da viagem, identificação de falhas e comunicação da necessidade de reparos. Noções de primeiros socorros. Condução econômica e responsabilidade ambiental. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 4,
+      "nome": "Assistente Social",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1+CR*",
+      "salario": "R$ 2.225,83",
+      "carga": "20 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Ensino superior completo com graduação em Serviço Social com inscrição ativa no Conselho Regional de Serviço Social."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Facultativo e classificatório",
+          "detalhe": "Item 7: pontuação somada apenas para aprovados na prova objetiva; doutorado: 0,60; mestrado: 0,30; especialização com carga horária mínima de 360 horas: 0,10. Limite de 1 título por nível e máximo de 1,00 ponto; observar as áreas admitidas no item 7.4 e subitens."
+        }
+      ],
+      "area": "social_juridico",
+      "profissoes": [
+        "servico_social"
+      ],
+      "especificos": "Fundamentos históricos, teóricos e ético-políticos do Serviço Social. Questão social e suas expressões no contexto educacional. Lei Federal n.º 8.662/1993 e Código de Ética Profissional do Assistente Social. Serviço Social na Educação Básica: Lei Federal n.º 13.935/2019; atuação em equipes multiprofissionais e articulação com a gestão e o projeto político-pedagógico. Direito à educação: acesso, regresso, permanência, participação, aprendizagem e sucesso escolar. Enfrentamento da infrequência, evasão e abandono escolar. Diagnóstico sociofamiliar e territorial; entrevista, visita domiciliar, estudo social, relatório e parecer social. Acompanhamento de estudantes e famílias em situações de vulnerabilidade, risco social e violação de direitos. Estratégias de intervenção em situações de violência, bullying, discriminação, uso abusivo de drogas e gravidez na adolescência. Direitos educacionais de estudantes com deficiência, transtorno do espectro autista e altas habilidades ou superdotação; Educação de Jovens e Adultos e continuidade escolar em situação de tratamento de saúde prolongado. Estatuto da Criança e do Adolescente, Estatuto da Juventude e Estatuto da Igualdade Racial. Noções de proteção de mulheres, crianças, adolescentes e pessoas idosas. Lei Orgânica da Assistência Social e Sistema Único de Assistência Social: CRAS, CREAS e articulação com a rede de proteção. Sistema de Garantia dos Direitos da Criança e do Adolescente e acompanhamento educacional de adolescentes em cumprimento de medidas socioeducativas. Programas de transferência de renda e acompanhamento das condicionalidades educacionais. Participação familiar e comunitária, grêmios estudantis, conselhos e outras instâncias de participação social. Acesso de estudantes e famílias a projetos educacionais, culturais, esportivos e de participação juvenil. Trabalho interdisciplinar, orientação às famílias e contribuição à formação continuada dos profissionais da educação. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 5,
+      "nome": "Fonoaudiólogo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1+CR*",
+      "salario": "R$ 2.751,01",
+      "carga": "20 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Formação em curso superior na área de atuação e registro no respectivo conselho de fiscalização do exercício profissional."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Facultativo e classificatório",
+          "detalhe": "Item 7: pontuação somada apenas para aprovados na prova objetiva; doutorado: 0,60; mestrado: 0,30; especialização com carga horária mínima de 360 horas: 0,10. Limite de 1 título por nível e máximo de 1,00 ponto; observar as áreas admitidas no item 7.4 e subitens."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "fonoaudiologia"
+      ],
+      "especificos": "Fonoaudiologia no âmbito da Educação: Resolução CFFa n.º 605/2021 e suas alterações. Desenvolvimento da comunicação humana e suas relações com o ensino e a aprendizagem. Aquisição e desenvolvimento da linguagem oral e escrita; habilidades de comunicação, consciência fonológica, leitura e escrita. Aspectos da audição, processamento auditivo, voz, fala, fluência e motricidade orofacial relacionados ao contexto educacional. Identificação de fatores ambientais e comunicacionais que dificultam a participação e a aprendizagem. Promoção e prevenção de alterações da comunicação na comunidade escolar. Ações conjuntas com educadores: assessoria, capacitação, palestras, orientações, estudos de caso e participação no planejamento pedagógico. Planejamento, desenvolvimento, execução e avaliação de programas fonoaudiológicos institucionais. Observações e triagens fonoaudiológicas com finalidade de caracterização de necessidades educacionais e acompanhamento das ações, sem finalidade de captação de pacientes. Devolutivas e orientações a familiares, professores e equipes técnicas; fluxos de encaminhamento à rede de serviços, quando necessário. Saúde vocal de professores e condições acústicas e comunicacionais do ambiente escolar. Acessibilidade comunicacional, comunicação aumentativa e alternativa e estratégias inclusivas. Trabalho interdisciplinar, relações entre escola e família, registros e avaliação das ações. Legislação profissional e Código de Ética da Fonoaudiologia. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 6,
+      "nome": "Nutricionista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR*",
+      "salario": "R$ 2.244,08",
+      "carga": "24 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Nível Superior e portador de registro no respectivo conselho de classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Facultativo e classificatório",
+          "detalhe": "Item 7: pontuação somada apenas para aprovados na prova objetiva; doutorado: 0,60; mestrado: 0,30; especialização com carga horária mínima de 360 horas: 0,10. Limite de 1 título por nível e máximo de 1,00 ponto; observar as áreas admitidas no item 7.4 e subitens."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "nutricao"
+      ],
+      "especificos": "Alimentação e Nutrição na Educação Básica. Programa Nacional de Alimentação Escolar (PNAE): Lei Federal n.º 11.947/2009, Resolução CD/FNDE n.º 4/2026 e suas alterações; objetivos, diretrizes, gestão e controle social. Atribuições do nutricionista responsável pela alimentação escolar. Necessidades nutricionais de crianças e adolescentes nas diferentes etapas da Educação Básica. Planejamento, elaboração, acompanhamento e avaliação de cardápios conforme faixas etárias, períodos de permanência e necessidades alimentares específicas. Alimentação escolar inclusiva: alergias, intolerâncias e restrições alimentares, conforme prescrição e orientações pertinentes. Avaliação e acompanhamento do estado nutricional dos estudantes. Educação Alimentar e Nutricional: ações pedagógicas com estudantes, professores, famílias e merendeiras. Guia Alimentar para a População Brasileira, alimentação adequada e saudável e cultura alimentar. Segurança Alimentar e Nutricional e Direito Humano à Alimentação Adequada. Recebimento, seleção, armazenamento, conservação, preparo e distribuição de alimentos. Boas práticas de manipulação, segurança higiênico-sanitária, controle de qualidade e prevenção de desperdício. Orientação e capacitação das equipes de alimentação escolar. Testes de aceitabilidade e acompanhamento da execução dos cardápios. Compras públicas da agricultura familiar, alimentos regionais, sazonalidade e sustentabilidade no PNAE. Hortas escolares e promoção de hábitos alimentares saudáveis. Planejamento, registros, monitoramento e avaliação de ações de alimentação escolar. Legislação e Código de Ética e de Conduta do Nutricionista. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 7,
+      "nome": "Professor de Artes",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1+CR*",
+      "salario": "R$ 2.565,31",
+      "carga": "20 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Nível superior completo - Licenciatura em Artes Visuais, em instituição de ensino superior reconhecida pelo Ministério da Educação."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Facultativo e classificatório",
+          "detalhe": "Item 7: pontuação somada apenas para aprovados na prova objetiva; doutorado: 0,60; mestrado: 0,30; especialização com carga horária mínima de 360 horas: 0,10. Limite de 1 título por nível e máximo de 1,00 ponto; admitidos também títulos na área da Educação."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "Base Nacional Comum Curricular (BNCC): competências e direitos de aprendizagem. Currículo Base da Educação Infantil e do Ensino Fundamental do Território Catarinense. Desenvolvimento e aprendizagem. Didática e metodologias de ensino. Planejamento e intencionalidade pedagógica. Avaliação da aprendizagem. Educação inclusiva, acessibilidade e respeito às diferenças. Relações entre escola, família e comunidade; trabalho pedagógico colaborativo. Arte no Ensino Fundamental: competências, habilidades, unidades temáticas e dimensões do conhecimento. Fundamentos históricos, estéticos, culturais e pedagógicos do ensino de Arte. Perspectivas teóricas e metodológicas do ensino e da aprendizagem artística. História da Arte em diferentes períodos e contextos; arte brasileira e catarinense. Patrimônio artístico e cultural material e imaterial. Relações étnico-raciais, diversidade cultural e interculturalidade. Artes Visuais: elementos da linguagem visual, técnicas, suportes, criação e apreciação de obras. Dança: movimento, expressão corporal, improvisação e composição. Música: elementos sonoros, percepção, criação e apreciação. Teatro: expressão dramática, composição cênica, interpretação e improvisação. Artes integradas, matrizes estéticas e manifestações culturais. Processos de criação, fruição, reflexão e mediação cultural. Sequências didáticas e avaliação em Arte. Projetos, exposições e apresentações artísticas no contexto escolar. Tecnologias na criação e produção artística; acessibilidade e adaptações pedagógicas. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 8,
+      "nome": "Professor de Educação Física",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR*",
+      "salario": "R$ 2.565,31",
+      "carga": "20 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Nível superior completo - licenciatura em educação física, em instituição de ensino reconhecida pelo Ministério da Educação, e inscrição no conselho de classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Facultativo e classificatório",
+          "detalhe": "Item 7: pontuação somada apenas para aprovados na prova objetiva; doutorado: 0,60; mestrado: 0,30; especialização com carga horária mínima de 360 horas: 0,10. Limite de 1 título por nível e máximo de 1,00 ponto; admitidos também títulos na área da Educação."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "educacao_fisica"
+      ],
+      "especificos": "Base Nacional Comum Curricular (BNCC): competências e direitos de aprendizagem. Currículo Base da Educação Infantil e do Ensino Fundamental do Território Catarinense. Desenvolvimento e aprendizagem. Didática e metodologias de ensino. Planejamento e intencionalidade pedagógica. Avaliação da aprendizagem. Educação inclusiva, acessibilidade e respeito às diferenças. Relações entre escola, família e comunidade; trabalho pedagógico colaborativo. Educação Física no Ensino Fundamental: competências, habilidades, unidades temáticas e dimensões do conhecimento. Fundamentos históricos, filosóficos, socioculturais e pedagógicos da Educação Física escolar. Cultura corporal de movimento. Brincadeiras e jogos: manifestações culturais e possibilidades pedagógicas. Esportes: modalidades, regras, fundamentos e princípios técnico-táticos; pedagogia do esporte. Ginásticas, danças, lutas e práticas corporais de aventura: características, segurança e estratégias de ensino. Crescimento e desenvolvimento humano; aprendizagem e desenvolvimento motor; capacidades e habilidades motoras. Corpo, movimento, saúde e qualidade de vida. Atividade física, exercício físico e aptidão física no contexto educacional. Noções de anatomia, fisiologia e biomecânica aplicadas ao movimento. Planejamento e avaliação das práticas corporais na escola. Práticas corporais inclusivas e adaptadas. Esporte educacional, recreação e lazer. Organização de atividades pedagógicas, esportivas e culturais no ambiente escolar. Tecnologias e recursos didáticos aplicados ao ensino de Educação Física. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 9,
+      "nome": "Professor de Musicalização",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1+CR*",
+      "salario": "R$ 2.565,31",
+      "carga": "20 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior de Licenciatura em Música."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Facultativo e classificatório",
+          "detalhe": "Item 7: pontuação somada apenas para aprovados na prova objetiva; doutorado: 0,60; mestrado: 0,30; especialização com carga horária mínima de 360 horas: 0,10. Limite de 1 título por nível e máximo de 1,00 ponto; admitidos também títulos na área da Educação."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "Base Nacional Comum Curricular (BNCC): competências e direitos de aprendizagem. Currículo Base da Educação Infantil e do Ensino Fundamental do Território Catarinense. Desenvolvimento e aprendizagem. Didática e metodologias de ensino. Planejamento e intencionalidade pedagógica. Avaliação da aprendizagem. Educação inclusiva, acessibilidade e respeito às diferenças. Relações entre escola, família e comunidade; trabalho pedagógico colaborativo. Musicalização e ensino de Música na Educação Básica. Fundamentos históricos, teóricos e pedagógicos da Educação Musical. Concepções e metodologias de ensino e aprendizagem musical. Percepção, sensibilidade, criatividade e expressão musical em diferentes faixas etárias. Elementos constitutivos da música: ritmo, melodia, harmonia, timbre, altura, intensidade e duração. Percepção auditiva, escuta e apreciação musical. Leitura musical, notação convencional e não convencional, escalas e fundamentos de teoria musical. Técnicas básicas de execução instrumental e de leitura à primeira vista. Expressão vocal, canto e práticas coletivas. Expressão corporal, movimento e exploração rítmica. Jogos, brincadeiras, cantigas e atividades lúdico-musicais. Instrumentos musicais: características, conservação e possibilidades pedagógicas; construção com materiais alternativos. Criação, improvisação, composição e organização de apresentações. Repertório infantil, popular, folclórico e manifestações musicais brasileiras e catarinenses. Diversidade cultural e relações étnico-raciais na Educação Musical. Organização de aulas, materiais de apoio, acompanhamento e avaliação musical. Adaptações pedagógicas e tecnologias aplicadas à musicalização. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 10,
+      "nome": "Professor de Robótica",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1+CR*",
+      "salario": "R$ 2.565,31",
+      "carga": "20 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior de Licenciatura em Matemática, Informática, Engenharia Elétrica, Física ou Ciência da Computação reconhecidos pelo Ministério da Educação."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Facultativo e classificatório",
+          "detalhe": "Item 7: pontuação somada apenas para aprovados na prova objetiva; doutorado: 0,60; mestrado: 0,30; especialização com carga horária mínima de 360 horas: 0,10. Limite de 1 título por nível e máximo de 1,00 ponto; admitidos também títulos na área da Educação."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "Base Nacional Comum Curricular (BNCC): competências e direitos de aprendizagem. Currículo Base da Educação Infantil e do Ensino Fundamental do Território Catarinense. Desenvolvimento e aprendizagem. Didática e metodologias de ensino. Planejamento e intencionalidade pedagógica. Avaliação da aprendizagem. Educação inclusiva, acessibilidade e respeito às diferenças. Relações entre escola, família e comunidade; trabalho pedagógico colaborativo. Computação na Educação Básica: pensamento computacional e integração curricular. Fundamentos e aplicações da robótica educacional. Resolução de problemas, criatividade, colaboração e aprendizagem pela experimentação. Lógica, algoritmos e linguagens de programação em blocos e textual. Noções de eletrônica, eletricidade, circuitos, mecânica e sistemas de movimento. Sensores, motores, atuadores, dispositivos de controle, microcontroladores e plataformas de prototipagem. Planejamento, construção, programação e avaliação de protótipos robóticos. Kits de robótica educacional: utilização, montagem e conservação. Projetos e maquetes com materiais reutilizáveis e de baixo custo. Noções de automação e controle de dispositivos. Cultura maker e integração entre Ciências, Tecnologia, Engenharia, Artes e Matemática (STEAM). Aprendizagem baseada em projetos e oficinas práticas. Sequências didáticas, desafios e mediação da aprendizagem em robótica. Organização do espaço, acompanhamento e registro das atividades. Segurança no manuseio de ferramentas e componentes eletrônicos. Participação dos estudantes, acessibilidade, ética e uso responsável das tecnologias. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 11,
+      "nome": "Professor do Atendimento Educacional Especializado",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "2+CR*",
+      "salario": "R$ 4.182,55",
+      "carga": "40 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior completo em Pedagogia, com formação específica em Educação Especial."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Facultativo e classificatório",
+          "detalhe": "Item 7: pontuação somada apenas para aprovados na prova objetiva; doutorado: 0,60; mestrado: 0,30; especialização com carga horária mínima de 360 horas: 0,10. Limite de 1 título por nível e máximo de 1,00 ponto; admitidos também títulos na área da Educação."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "Base Nacional Comum Curricular (BNCC): competências e direitos de aprendizagem. Currículo Base da Educação Infantil e do Ensino Fundamental do Território Catarinense. Desenvolvimento e aprendizagem. Didática e metodologias de ensino. Planejamento e intencionalidade pedagógica. Avaliação da aprendizagem. Educação inclusiva, acessibilidade e respeito às diferenças. Relações entre escola, família e comunidade; trabalho pedagógico colaborativo. Fundamentos da Educação Especial na perspectiva inclusiva. Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei Federal n.º 13.146/2015). Política Nacional de Educação Especial Inclusiva (Decreto Federal n.º 12.686/2025 e suas alterações). Atendimento Educacional Especializado (AEE): objetivos, princípios, organização e articulação com a escolarização em classes comuns. Público da Educação Especial: estudantes com deficiência, transtorno do espectro autista e altas habilidades ou superdotação. Identificação de barreiras à aprendizagem e à participação; estudo de caso e avaliação pedagógica das necessidades de apoio. Plano de Atendimento Educacional Especializado (PAEE) e Plano Educacional Individualizado (PEI): elaboração, acompanhamento e avaliação. Organização de salas de recursos multifuncionais. Produção e adaptação de materiais pedagógicos acessíveis. Tecnologia assistiva, comunicação aumentativa e alternativa e recursos de acessibilidade. Noções de recursos relacionados à Libras, ao Braille, ao soroban e à orientação e mobilidade. Estratégias para estudantes com deficiências sensoriais, físicas ou intelectuais, autismo e altas habilidades ou superdotação. Desenho Universal para a Aprendizagem, acessibilidade curricular e adaptações razoáveis. Trabalho colaborativo com docentes, equipe pedagógica e famílias; articulação com redes de apoio. Registros e acompanhamento dos atendimentos; avaliação da funcionalidade dos recursos e promoção da autonomia e da participação escolar. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 12,
+      "nome": "Professor Habilitado – Ensino Fundamental",
+      "nivel": "superior",
+      "vagas": 5,
+      "vagasTexto": "5+CR*",
+      "salario": "R$ 2.565,32",
+      "carga": "20 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Habilitação profissional de nível superior, em curso de licenciatura plena na modalidade normal, comprovada mediante certificado."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Facultativo e classificatório",
+          "detalhe": "Item 7: pontuação somada apenas para aprovados na prova objetiva; doutorado: 0,60; mestrado: 0,30; especialização com carga horária mínima de 360 horas: 0,10. Limite de 1 título por nível e máximo de 1,00 ponto; admitidos também títulos na área da Educação."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "Base Nacional Comum Curricular (BNCC): competências e direitos de aprendizagem. Currículo Base da Educação Infantil e do Ensino Fundamental do Território Catarinense. Desenvolvimento e aprendizagem. Didática e metodologias de ensino. Planejamento e intencionalidade pedagógica. Avaliação da aprendizagem. Educação inclusiva, acessibilidade e respeito às diferenças. Relações entre escola, família e comunidade; trabalho pedagógico colaborativo. Organização curricular dos anos iniciais do Ensino Fundamental. Fundamentos e metodologias de ensino e aprendizagem da criança. Alfabetização e letramento: consciência fonológica, sistema de escrita alfabética, leitura e produção textual. Língua Portuguesa: oralidade, leitura, escrita e análise linguística. Matemática: sistema de numeração decimal, operações, resolução de problemas, álgebra, geometria, grandezas e medidas, probabilidade e estatística. Ciências da Natureza: matéria e energia, vida e evolução, Terra e Universo, corpo humano e saúde. História: tempo, memória, identidade, sujeitos históricos e diversidade cultural. Geografia: paisagem, lugar, território, orientação e representação espacial. Brincadeiras, jogos e ludicidade na aprendizagem. Expressões artísticas, corporais e culturais; interdisciplinaridade. Sequências didáticas, mediação e intervenções pedagógicas. Avaliação diagnóstica, formativa e somativa; acompanhamento e recomposição das aprendizagens. Acessibilidade, participação dos estudantes e respeito às diferenças. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 13,
+      "nome": "Professor Habilitado – Educação Infantil (20h)",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1+CR*",
+      "salario": "R$ 2.565,32",
+      "carga": "20 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Habilitação profissional de nível superior, em curso de licenciatura plena na modalidade normal, comprovada mediante certificado."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Facultativo e classificatório",
+          "detalhe": "Item 7: pontuação somada apenas para aprovados na prova objetiva; doutorado: 0,60; mestrado: 0,30; especialização com carga horária mínima de 360 horas: 0,10. Limite de 1 título por nível e máximo de 1,00 ponto; admitidos também títulos na área da Educação."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "Base Nacional Comum Curricular (BNCC): competências e direitos de aprendizagem. Currículo Base da Educação Infantil e do Ensino Fundamental do Território Catarinense. Desenvolvimento e aprendizagem. Didática e metodologias de ensino. Planejamento e intencionalidade pedagógica. Avaliação da aprendizagem. Educação inclusiva, acessibilidade e respeito às diferenças. Relações entre escola, família e comunidade; trabalho pedagógico colaborativo. Diretrizes Curriculares Nacionais para a Educação Infantil (Resolução CNE/CEB n.º 5/2009). Concepções de infância, criança e Educação Infantil; princípios éticos, políticos e estéticos. Desenvolvimento físico, cognitivo, afetivo, social, motor e da linguagem na primeira infância. Indissociabilidade entre cuidar e educar. Interações e brincadeiras como eixos estruturantes. Direitos de aprendizagem e desenvolvimento e campos de experiências na Educação Infantil. Intencionalidade educativa com bebês, crianças bem pequenas e crianças pequenas. Organização de tempos, espaços, materiais, rotinas e ambientes de aprendizagem. Brincadeiras, jogos, dramatizações e experiências corporais, artísticas, musicais e culturais. Oralidade, contato com a linguagem escrita, exploração, investigação e expressão infantil. Acolhimento, adaptação, vínculos, autonomia, identidade e socialização. Observação, registros, documentação pedagógica e avaliação do desenvolvimento sem finalidade classificatória. Mediação docente e interação com as famílias. Acessibilidade e práticas inclusivas. Articulação e transição da Educação Infantil para o Ensino Fundamental. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 14,
+      "nome": "Professor Habilitado – Educação Infantil (30h)",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1+CR*",
+      "salario": "R$ 3.847,97",
+      "carga": "30 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Habilitação profissional de nível superior, em curso de licenciatura plena na modalidade normal, comprovada mediante certificado."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Facultativo e classificatório",
+          "detalhe": "Item 7: pontuação somada apenas para aprovados na prova objetiva; doutorado: 0,60; mestrado: 0,30; especialização com carga horária mínima de 360 horas: 0,10. Limite de 1 título por nível e máximo de 1,00 ponto; admitidos também títulos na área da Educação."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "Base Nacional Comum Curricular (BNCC): competências e direitos de aprendizagem. Currículo Base da Educação Infantil e do Ensino Fundamental do Território Catarinense. Desenvolvimento e aprendizagem. Didática e metodologias de ensino. Planejamento e intencionalidade pedagógica. Avaliação da aprendizagem. Educação inclusiva, acessibilidade e respeito às diferenças. Relações entre escola, família e comunidade; trabalho pedagógico colaborativo. Diretrizes Curriculares Nacionais para a Educação Infantil (Resolução CNE/CEB n.º 5/2009). Concepções de infância, criança e Educação Infantil; princípios éticos, políticos e estéticos. Desenvolvimento físico, cognitivo, afetivo, social, motor e da linguagem na primeira infância. Indissociabilidade entre cuidar e educar. Interações e brincadeiras como eixos estruturantes. Direitos de aprendizagem e desenvolvimento e campos de experiências na Educação Infantil. Intencionalidade educativa com bebês, crianças bem pequenas e crianças pequenas. Organização de tempos, espaços, materiais, rotinas e ambientes de aprendizagem. Brincadeiras, jogos, dramatizações e experiências corporais, artísticas, musicais e culturais. Oralidade, contato com a linguagem escrita, exploração, investigação e expressão infantil. Acolhimento, adaptação, vínculos, autonomia, identidade e socialização. Observação, registros, documentação pedagógica e avaliação do desenvolvimento sem finalidade classificatória. Mediação docente e interação com as famílias. Acessibilidade e práticas inclusivas. Articulação e transição da Educação Infantil para o Ensino Fundamental. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 15,
+      "nome": "Professor Habilitado – Língua Inglesa",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "2+CR*",
+      "salario": "R$ 2.565,32",
+      "carga": "20 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior completo em Letras – Habilitação Inglês."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Facultativo e classificatório",
+          "detalhe": "Item 7: pontuação somada apenas para aprovados na prova objetiva; doutorado: 0,60; mestrado: 0,30; especialização com carga horária mínima de 360 horas: 0,10. Limite de 1 título por nível e máximo de 1,00 ponto; admitidos também títulos na área da Educação."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "Base Nacional Comum Curricular (BNCC): competências e direitos de aprendizagem. Currículo Base da Educação Infantil e do Ensino Fundamental do Território Catarinense. Desenvolvimento e aprendizagem. Didática e metodologias de ensino. Planejamento e intencionalidade pedagógica. Avaliação da aprendizagem. Educação inclusiva, acessibilidade e respeito às diferenças. Relações entre escola, família e comunidade; trabalho pedagógico colaborativo. Língua Inglesa no Ensino Fundamental: competências, habilidades e eixos de aprendizagem. Inglês como língua franca e prática social; diversidade linguística e interculturalidade. Fundamentos e metodologias de ensino de línguas. Compreensão e produção oral e escrita; leitura, interpretação e produção de textos de diferentes gêneros. Pronúncia e aspectos fonéticos e fonológicos. Léxico, expressões idiomáticas e uso contextualizado da língua. Aspectos morfológicos, sintáticos, semânticos e pragmáticos. Classes de palavras; tempos e modos verbais; verbos auxiliares e modais; estruturas afirmativas, negativas e interrogativas. Voz passiva, discurso direto e indireto e orações condicionais. Coesão e coerência textual. Estratégias comunicativas, sequências didáticas e avaliação da aprendizagem em Língua Inglesa. Literatura, manifestações culturais e variedades do inglês. Multiletramentos, recursos digitais e adaptações pedagógicas. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 16,
+      "nome": "Psicólogo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1+CR*",
+      "salario": "R$ 2.225,83",
+      "carga": "24 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior em Psicologia e registro no conselho profissional."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Facultativo e classificatório",
+          "detalhe": "Item 7: pontuação somada apenas para aprovados na prova objetiva; doutorado: 0,60; mestrado: 0,30; especialização com carga horária mínima de 360 horas: 0,10. Limite de 1 título por nível e máximo de 1,00 ponto; observar as áreas admitidas no item 7.4 e subitens."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "psicologia"
+      ],
+      "especificos": "Fundamentos e principais abordagens teóricas da Psicologia. Psicologia Escolar e Educacional: objeto, métodos, práticas institucionais e atuação nas redes públicas de Educação Básica (Lei Federal n.º 13.935/2019). Desenvolvimento humano, aprendizagem e processos de escolarização. Relações entre estudantes, educadores, famílias e comunidade escolar. Identificação e enfrentamento de barreiras à aprendizagem e à participação; inclusão e acessibilidade. Escuta e acolhimento institucional, orientação e intervenções coletivas no contexto educacional. Promoção de relações saudáveis, convivência, pertencimento e prevenção de situações de sofrimento psicossocial. Prevenção e enfrentamento da violência escolar, bullying, discriminação e violações de direitos. Política Nacional de Atenção Psicossocial nas Comunidades Escolares (Lei Federal n.º 14.819/2024). Apoio às equipes pedagógicas no planejamento de ações de prevenção, convivência e promoção do bem-estar. Articulação com o projeto político-pedagógico e contribuição à formação de profissionais da educação. Estratégias de orientação às famílias e fortalecimento do vínculo escola-comunidade. Observação e análise institucional dos processos de ensino e aprendizagem, com respeito ao sigilo e aos limites da atuação profissional. Encaminhamentos e articulação com serviços de saúde e proteção social, quando necessários. Planejamento, registro e avaliação de programas e projetos escolares. Legislação e Código de Ética Profissional do Psicólogo. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 17,
+      "nome": "Psicopedagogo",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR*",
+      "salario": "R$ 4.067,93",
+      "carga": "20 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Graduação em Pedagogia com Pós-Graduação em Psicopedagogia."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Facultativo e classificatório",
+          "detalhe": "Item 7: pontuação somada apenas para aprovados na prova objetiva; doutorado: 0,60; mestrado: 0,30; especialização com carga horária mínima de 360 horas: 0,10. Limite de 1 título por nível e máximo de 1,00 ponto; admitidos também títulos na área da Educação."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor",
+        "gestao_escolar"
+      ],
+      "especificos": "Fundamentos históricos, teóricos e epistemológicos da Psicopedagogia. Psicopedagogia institucional e processos de ensino e aprendizagem na Educação Básica. Desenvolvimento cognitivo, afetivo, social e cultural e suas relações com a aprendizagem. Dificuldades e transtornos de aprendizagem: identificação de sinais, fatores associados e repercussões escolares. Avaliação psicopedagógica institucional: observação, entrevistas, anamnese educacional, análise de atividades e levantamento de hipóteses. Identificação de barreiras e potencialidades nos processos de aprendizagem. Planejamento, desenvolvimento e acompanhamento de intervenções psicopedagógicas individuais e coletivas no contexto educacional. Jogos, brincadeiras, atividades lúdicas e estratégias mediadoras da aprendizagem. Prevenção de dificuldades escolares, promoção de habilidades de estudo e recomposição das aprendizagens. Assessoria a professores e equipes pedagógicas no planejamento e nas estratégias de ensino. Orientação a estudantes e famílias, fortalecimento das relações entre família e escola. Trabalho interdisciplinar, articulação com profissionais especializados e encaminhamentos quando necessários. Acompanhamento de estudantes com dificuldades persistentes de aprendizagem. Educação inclusiva, acessibilidade e atenção às necessidades educacionais específicas. Elaboração de relatórios e pareceres psicopedagógicos e avaliação dos resultados das intervenções. Ética e sigilo no acompanhamento educacional. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    },
+    {
+      "codigo": 18,
+      "nome": "Terapeuta Ocupacional",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1+CR*",
+      "salario": "R$ 4.161,68",
+      "carga": "20 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Graduação em Terapia Ocupacional."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Facultativo e classificatório",
+          "detalhe": "Item 7: pontuação somada apenas para aprovados na prova objetiva; doutorado: 0,60; mestrado: 0,30; especialização com carga horária mínima de 360 horas: 0,10. Limite de 1 título por nível e máximo de 1,00 ponto; observar as áreas admitidas no item 7.4 e subitens."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "terapia_ocupacional"
+      ],
+      "especificos": "Fundamentos, modelos e abordagens da Terapia Ocupacional aplicados ao contexto educacional. Terapia Ocupacional no Contexto Escolar: princípios e competências estabelecidos na Resolução COFFITO n.º 500/2018. Desenvolvimento humano, participação e desempenho ocupacional nas atividades escolares. Classificação Internacional de Funcionalidade, Incapacidade e Saúde (CIF) e sua aplicação à identificação de barreiras e facilitadores. Avaliação das capacidades, necessidades de apoio, atividades cotidianas e condições de participação dos estudantes. Planejamento, execução, acompanhamento e reavaliação de intervenções e adaptações no ambiente escolar. Atividades de vida diária, autonomia, comunicação funcional, mobilidade e organização das rotinas escolares. Tecnologias assistivas, recursos pedagógicos acessíveis e adaptações de mobiliário, materiais, tarefas e ambientes. Brincar, recreação, lazer, atividades corporais e participação social como dimensões do cotidiano educacional. Estratégias para promover a inclusão de estudantes com deficiência e outras necessidades de apoio. Orientação a professores, equipes pedagógicas, estudantes, familiares e cuidadores. Trabalho colaborativo com o Atendimento Educacional Especializado e com professores da classe comum. Planejamento e avaliação de programas de acessibilidade e participação em atividades educacionais, culturais e esportivas. Articulação com a rede de apoio, quando necessária. Legislação profissional e Código de Ética e Deontologia da Terapia Ocupacional. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público."
+    }
+  ],
+  "comuns": {
+    "fundamental": {
+      "Língua Portuguesa": "Compreensão, análise e interpretação de textos. Identificação de gêneros textuais e sua função e uso social. Ortografia. Pontuação. Acentuação gráfica. Coesão textual e os sentidos construídos no texto. Concordância nominal. Concordância verbal. Significação das palavras. Sinônimos e antônimos.",
+      "Conhecimentos Gerais": "Aspectos históricos, geográficos, sociais, culturais, políticos e econômicos do Brasil, de Santa Catarina e do Município de Canelinha. Formação territorial, população, identidade regional, patrimônio histórico-cultural, desenvolvimento urbano, atividades produtivas, meio ambiente, sustentabilidade e qualidade de vida. Organização político-administrativa, cidadania, direitos sociais, participação social, políticas públicas e serviços públicos. Atualidades locais, regionais, nacionais e internacionais relacionadas à sociedade, economia, educação, saúde, segurança, ciência, tecnologia, inovação, cultura, comunicação, mídias digitais e mundo do trabalho."
+    },
+    "superior": {
+      "Língua Portuguesa": "Compreensão, análise e interpretação de textos. Gêneros textuais: características, funções e usos sociais. Tipos textuais. Funções da linguagem. Figuras de linguagem. Coesão e coerência textual: referenciação, substituição, repetição, conexão e progressão textual. Ortografia. Acentuação gráfica. Pontuação. Estrutura e formação de palavras: derivação e composição. Classes gramaticais e seus valores morfológicos, sintáticos e semânticos. Emprego dos tempos e modos verbais. Colocação pronominal. Regência nominal e verbal. Concordância nominal e verbal. Emprego do acento grave indicativo de crase. Sintaxe do período simples e composto: termos da oração, coordenação, subordinação e relações sintático-semânticas. Semântica: denotação, conotação, sinonímia, antonímia, hiponímia, hiperonímia e polissemia. Ambiguidade e efeitos de sentido. Pressupostos e subentendidos. Relações de sentido estabelecidas por conectivos e operadores argumentativos. Variação linguística e adequação da linguagem às situações de comunicação. Uso dos porquês.",
+      "Conhecimentos Gerais": "Aspectos históricos, geográficos, sociais, culturais, políticos e econômicos do Brasil, de Santa Catarina e do Município de Canelinha. Formação territorial, população, identidade regional, patrimônio histórico-cultural, desenvolvimento urbano, atividades produtivas, meio ambiente, sustentabilidade e qualidade de vida. Organização político-administrativa, cidadania, direitos sociais, participação social, políticas públicas e serviços públicos. Atualidades locais, regionais, nacionais e internacionais relacionadas à sociedade, economia, educação, saúde, segurança, ciência, tecnologia, inovação, cultura, comunicação, mídias digitais e mundo do trabalho. Lei Orgânica do Município de Canelinha. Administração pública municipal: princípios, organização e funcionamento. Planejamento, políticas públicas, transparência, controle social e participação cidadã."
+    }
+  }
+}

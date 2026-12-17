@@ -161,7 +161,7 @@ export const EDITAL_PUBLICO_MAJOR_GERCINO: EditalPublico = {
         "Curso Superior em Direito;",
         "Inscrição na Ordem dos Advogados do Brasil (OAB);"
       ],
-      "vagas": "1+CR",
+      "vagas": "1 + CR",
       "fases": []
     },
     {
@@ -174,7 +174,7 @@ export const EDITAL_PUBLICO_MAJOR_GERCINO: EditalPublico = {
       "requisitos": [
         "Nível Superior em Ciências Contábeis com registro no órgão fiscalizador da classe."
       ],
-      "vagas": "1+CR",
+      "vagas": "1 + CR",
       "fases": []
     },
     {
@@ -187,7 +187,7 @@ export const EDITAL_PUBLICO_MAJOR_GERCINO: EditalPublico = {
       "requisitos": [
         "Curso Superior em Ciências Contábeis, Administração, Ciências Econômicas ou Direito."
       ],
-      "vagas": "1+CR",
+      "vagas": "1 + CR",
       "fases": []
     },
     {
@@ -200,7 +200,7 @@ export const EDITAL_PUBLICO_MAJOR_GERCINO: EditalPublico = {
       "requisitos": [
         "Curso Superior em Engenharia Civil com registro no conselho profissional respectivo."
       ],
-      "vagas": "1+CR",
+      "vagas": "1 + CR",
       "fases": []
     },
     {
@@ -213,7 +213,7 @@ export const EDITAL_PUBLICO_MAJOR_GERCINO: EditalPublico = {
       "requisitos": [
         "Curso Superior em Administração, Direito, Ciências Contábeis ou Ciências Econômicas."
       ],
-      "vagas": "1+CR",
+      "vagas": "1 + CR",
       "fases": []
     }
   ],

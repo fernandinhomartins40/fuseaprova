@@ -96,7 +96,7 @@ def gerar(slug: str) -> None:
             'escolaridade': c['nivel'], 'vagas': c['vagas'], 'prova': prova,
             'comuns': c.get('comuns', prova if prova in d['comuns'] else c['nivel']),
         })
-        vagas = c.get('vagasTexto') or (
+        vagas = re.sub(r'\s*\+\s*', ' + ', (c.get('vagasTexto') or '').replace('*', '')).strip() or (
             'CR' if c['vagas'] is None else f"{c['vagas']:02d}{' + CR' if cr else ''}")
         e = {k: c[k] for k in ('nome', 'nivel', 'salario', 'carga', 'taxa', 'requisitos') if c.get(k)}
         e = {'codigo': str(c['codigo']), **e, 'vagas': vagas, 'fases': c.get('fases', [])}
