@@ -12,6 +12,12 @@
  * aparece para o aluno nem conta para montar a trilha. Aplicar de novo não muda o status de
  * uma prova que já existe: tirar da quarentena é uma decisão do dono, feita no painel.
  *
+ * Vários concursos (D77): a prova com `fonte: 'quest'` entra sempre em quarentena (salvo
+ * `--status-prova`). Toda questão ganha `hash_texto` e a lista das provas em que caiu
+ * (`questoes_provas`: a principal e as `outrasProvas`). Se já existe questão publicada com o
+ * mesmo texto em prova da mesma banca, a nova não é criada: a prova só entra na lista da que
+ * existe e conta como `repetidas`.
+ *
  * A trilha é montada a partir das questões publicadas:
  * - Português, Matemática e Gerais: uma unidade comum (área null) por disciplina;
  * - Específicos: uma unidade por área de cargo;
@@ -22,10 +28,13 @@
 import { and, eq, isNull, ne, or, sql } from 'drizzle-orm';
 import {
   AREAS_CARGO,
+  FONTES_COLETA,
+  hashTexto,
   letrasEmOrdem,
   SLUGS_DISCIPLINA,
   STATUS_PROVA_ORIGEM,
   type AreaCargo,
+  type FonteColeta,
   type Letra,
   type SlugDisciplina,
   type StatusProvaOrigem,
@@ -39,6 +48,7 @@ import {
   licoes,
   provasOrigem,
   questoes,
+  questoesProvas,
   secoes,
   unidades,
 } from '../schema/tabelas.js';
@@ -72,6 +82,11 @@ export interface ProvaPacote {
   orgao: string;
   /** Banca da prova (D57). Sem ela, a prova é da FAU. */
   banca?: string;
+  /** D77: de onde veio a prova (padrão `pci`). `quest` entra sempre em quarentena. */
+  fonte?: FonteColeta;
+  /** D77: município e UF da prova, quando o `orgao` não os traz no formato do PCI. */
+  municipio?: string;
+  uf?: string;
 }
 
 export interface QuestaoPacote {
@@ -90,6 +105,8 @@ export interface QuestaoPacote {
   dica: string | null;
   explicacao: string | null;
   dicaBolso: string | null;
+  /** D77: a mesma questão em outras provas do pacote (url da prova e número nela). */
+  outrasProvas?: { prova: string; numero: number }[];
 }
 
 export interface PacoteConteudo {
@@ -134,12 +151,19 @@ export function validarPacote(p: unknown): string[] {
   for (const p of x.provas) {
     if (p.banca !== undefined && !(typeof p.banca === 'string' && p.banca.trim()))
       erros.push(`prova ${p.url}: banca vazia`);
+    if (p.fonte !== undefined && !FONTES_COLETA.includes(p.fonte))
+      erros.push(`prova ${p.url}: fonte inválida`);
+    if (p.uf !== undefined && !/^[A-Z]{2}$/.test(p.uf)) erros.push(`prova ${p.url}: UF inválida`);
   }
   const urls = new Set(x.provas.map((p) => p.url));
   const vistas = new Set<string>();
   for (const q of x.questoes) {
     const ref = `${q.prova} #${q.numero}`;
     if (!urls.has(q.prova)) erros.push(`${ref}: prova fora da lista de provas`);
+    for (const o of q.outrasProvas ?? []) {
+      if (!urls.has(o.prova)) erros.push(`${ref}: outra prova ${o.prova} fora da lista de provas`);
+      if (!Number.isInteger(o.numero)) erros.push(`${ref}: número inválido em outra prova`);
+    }
     if (vistas.has(ref)) erros.push(`${ref}: repetida`);
     vistas.add(ref);
     if (!STATUS_PACOTE.includes(q.status)) erros.push(`${ref}: status inválido`);
@@ -175,6 +199,8 @@ export interface ResumoPacote {
   assuntos: number;
   questoes: Record<StatusPacote, number>;
   retiradasMantidas: number;
+  /** D77: questões com o mesmo texto de uma publicada da mesma banca (não criadas de novo). */
+  repetidas: number;
   unidades: number;
   secoes: number;
   licoes: number;
@@ -186,13 +212,14 @@ export function bancaEhFau(banca: string | undefined): boolean {
   return banca === undefined || /^fau\b/i.test(banca.trim());
 }
 
-/** D57: status com que uma prova NOVA entra no banco. */
+/** D57: status com que uma prova NOVA entra no banco. D77: a da Quest sempre em quarentena. */
 export function statusProvaNova(
   banca: string | undefined,
   statusProva?: StatusProvaOrigem,
+  fonte?: FonteColeta,
 ): StatusProvaOrigem {
   if (statusProva) return statusProva;
-  return bancaEhFau(banca) ? 'ativa' : 'quarentena';
+  return bancaEhFau(banca) && fonte !== 'quest' ? 'ativa' : 'quarentena';
 }
 
 export interface OpcoesPacote {
@@ -233,22 +260,30 @@ export async function aplicarPacote(
       const ano = prova.ano;
       const banca = prova.banca?.trim() || BANCA_FAU;
       // O status só vale para a prova nova: o conflito abaixo não mexe nele.
-      const status = statusProvaNova(prova.banca, opcoes.statusProva);
+      const status = statusProvaNova(prova.banca, opcoes.statusProva, prova.fonte);
+      const local = {
+        ...(prova.municipio ? { municipio: prova.municipio } : {}),
+        ...(prova.uf ? { uf: prova.uf } : {}),
+      };
       await tx
         .insert(provasOrigem)
-        .values({ ...l, banca, ano, status })
+        .values({ ...l, ...local, fonte: prova.fonte ?? l.fonte, banca, ano, status })
         .onConflictDoUpdate({
           target: provasOrigem.id,
           set: {
             cargo: l.cargo,
             ano,
             orgao: l.orgao,
-            uf: sql`coalesce(${l.uf}, ${provasOrigem.uf})`,
+            uf: sql`coalesce(${prova.uf ?? l.uf}, ${provasOrigem.uf})`,
+            ...(prova.municipio ? { municipio: prova.municipio } : {}),
             urlPagina: l.urlPagina,
           },
         });
     }
     const idProva = new Map(pacote.provas.map((p, i) => [p.url, linhas[i]!.id]));
+    const bancaDaProva = new Map(
+      pacote.provas.map((p) => [p.url, chaveBanca(p.banca?.trim() || BANCA_FAU)]),
+    );
 
     /* ---------------------------------------------------------- assuntos */
     for (const a of pacote.assuntos) {
@@ -291,11 +326,41 @@ export async function aplicarPacote(
       anulada: 0,
     };
     let retiradasMantidas = 0;
+    let repetidas = 0;
     const agora = new Date();
     for (const q of pacote.questoes) {
       const provaOrigemId = idProva.get(q.prova)!;
       const disciplinaId = idDisciplina[q.disciplina];
       const id = idQuestaoPacote(provaOrigemId, q.numero);
+      const hash = await hashTexto(q.enunciado, q.alternativas);
+      const provasDaQuestao = [
+        { provaOrigemId, numero: q.numero },
+        ...(q.outrasProvas ?? []).map((o) => ({
+          provaOrigemId: idProva.get(o.prova)!,
+          numero: o.numero,
+        })),
+      ];
+      const [atual] = await tx
+        .select({ status: questoes.status, publicadoEm: questoes.publicadoEm })
+        .from(questoes)
+        .where(eq(questoes.id, id));
+      if (!atual) {
+        // D77: mesma questão já publicada em prova da mesma banca? Só acrescenta a prova.
+        const iguais = await tx
+          .select({ id: questoes.id, banca: provasOrigem.banca })
+          .from(questoes)
+          .innerJoin(provasOrigem, eq(provasOrigem.id, questoes.provaOrigemId))
+          .where(and(eq(questoes.hashTexto, hash), eq(questoes.status, 'publicada')));
+        const igual = iguais.find((x) => chaveBanca(x.banca) === bancaDaProva.get(q.prova));
+        if (igual) {
+          await tx
+            .insert(questoesProvas)
+            .values(provasDaQuestao.map((p) => ({ questaoId: igual.id, ...p })))
+            .onConflictDoNothing();
+          repetidas++;
+          continue;
+        }
+      }
       const conteudo = {
         disciplinaId,
         assuntoId: idAssunto.get(`${disciplinaId}:${q.assunto}`)!,
@@ -308,15 +373,12 @@ export async function aplicarPacote(
         dica: q.dica,
         explicacao: q.explicacao,
         dicaBolso: q.dicaBolso,
+        hashTexto: hash,
         anuladaMotivo:
           q.status === 'anulada'
             ? (q.anuladaMotivo ?? 'Anulada pela banca no gabarito definitivo.')
             : null,
       };
-      const [atual] = await tx
-        .select({ status: questoes.status, publicadoEm: questoes.publicadoEm })
-        .from(questoes)
-        .where(eq(questoes.id, id));
       const status = atual?.status === 'retirada' ? 'retirada' : q.status;
       if (status === 'retirada') retiradasMantidas++;
       else contagem[q.status]++;
@@ -342,6 +404,10 @@ export async function aplicarPacote(
             atualizadoEm: agora,
           },
         });
+      await tx
+        .insert(questoesProvas)
+        .values(provasDaQuestao.map((p) => ({ questaoId: id, ...p })))
+        .onConflictDoNothing();
     }
 
     /* ------------------------------------------------------------ trilha */
@@ -503,6 +569,7 @@ export async function aplicarPacote(
       assuntos: pacote.assuntos.length,
       questoes: contagem,
       retiradasMantidas,
+      repetidas,
       unidades: nUnidades,
       secoes: nSecoes,
       licoes: nLicoes,

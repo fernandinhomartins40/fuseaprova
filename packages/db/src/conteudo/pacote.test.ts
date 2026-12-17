@@ -238,6 +238,8 @@ describe('quarentena (D57)', () => {
     expect(statusProvaNova('Instituto Mais')).toBe('quarentena');
     expect(statusProvaNova('FAU', 'quarentena')).toBe('quarentena');
     expect(statusProvaNova('Instituto Mais', 'ativa')).toBe('ativa');
+    expect(statusProvaNova('FAU', undefined, 'quest')).toBe('quarentena');
+    expect(statusProvaNova('FAU', 'ativa', 'quest')).toBe('ativa');
   });
 
   it('recusa banca vazia', () => {
@@ -298,6 +300,8 @@ describe('quarentena (D57)', () => {
       ...q,
       prova: `${URL_OUTRA}-c`,
       assunto: 'assunto-d58-outra-banca',
+      // texto próprio: o mesmo texto da prova da mesma banca seria repetida (D77)
+      enunciado: `${q.enunciado} (D58)`,
     }));
     await aplicarPacote(banco.db, p, undefined, { statusProva: 'ativa' });
     const [prova] = await banco.db
@@ -308,5 +312,102 @@ describe('quarentena (D57)', () => {
     expect((await banco.db.select().from(s.secoes)).map((x) => x.id).sort()).toEqual(
       secoesAntes.map((x) => x.id).sort(),
     );
+  });
+});
+
+describe('Quest, várias provas e repetidas (D77)', () => {
+  const URL_Q1 = 'quest://prova/1001';
+  const URL_Q2 = 'quest://prova/1002';
+  const URL_Q3 = 'quest://prova/1003';
+  const provaQuest = (url: string, cargo: string) => ({
+    url,
+    cargo,
+    ano: 2023,
+    orgao: 'Prefeitura de Exemplo',
+    banca: 'Banca Quest Teste',
+    fonte: 'quest' as const,
+    municipio: 'Exemplo',
+    uf: 'SC',
+  });
+  const qq = (url: string, n: number, extra: Partial<QuestaoPacote> = {}) =>
+    questao(n, { prova: url, assunto: 'quest-d77', enunciado: `Quest D77 ${n}`, ...extra });
+  const base = (): PacoteConteudo => ({
+    formato: FORMATO_PACOTE,
+    assuntos: [{ disciplina: 'portugues', slug: 'quest-d77', nome: 'Quest D77' }],
+    provas: [provaQuest(URL_Q1, 'Enfermeiro'), provaQuest(URL_Q2, 'Médico')],
+    questoes: [qq(URL_Q1, 1, { outrasProvas: [{ prova: URL_Q2, numero: 7 }] }), qq(URL_Q1, 2)],
+  });
+  const prova = async (url: string) =>
+    (await banco.db.select().from(s.provasOrigem).where(eq(s.provasOrigem.urlPagina, url)))[0]!;
+
+  it('valida fonte, UF e as outras provas', () => {
+    const p = base();
+    p.provas[0]!.fonte = 'xyz' as never;
+    p.provas[1]!.uf = 'sc';
+    p.questoes[1]!.outrasProvas = [{ prova: 'quest://nao-existe', numero: 1 }];
+    const erros = validarPacote(p).join('\n');
+    expect(erros).toMatch(/fonte inválida/);
+    expect(erros).toMatch(/UF inválida/);
+    expect(erros).toMatch(/outra prova quest:\/\/nao-existe/);
+  });
+
+  it('prova da Quest entra em quarentena, com fonte, município e UF', async () => {
+    const r = await aplicarPacote(banco.db, base());
+    expect(r.repetidas).toBe(0);
+    expect(await prova(URL_Q1)).toMatchObject({
+      fonte: 'quest',
+      status: 'quarentena',
+      municipio: 'Exemplo',
+      uf: 'SC',
+      banca: 'Banca Quest Teste',
+    });
+  });
+
+  it('grava o hash e todas as provas da questão em questoes_provas', async () => {
+    const p1 = await prova(URL_Q1);
+    const p2 = await prova(URL_Q2);
+    const id = idFixo(`questao:prova:${p1.id}:1`);
+    const [q] = await banco.db.select().from(s.questoes).where(eq(s.questoes.id, id));
+    expect(q!.hashTexto).toMatch(/^[0-9a-f]{64}$/);
+    const ligadas = await banco.db
+      .select()
+      .from(s.questoesProvas)
+      .where(eq(s.questoesProvas.questaoId, id));
+    expect(ligadas.map((l) => [l.provaOrigemId, l.numero]).sort()).toEqual(
+      [
+        [p1.id, 1],
+        [p2.id, 7],
+      ].sort(),
+    );
+  });
+
+  it('mesmo texto já publicado na mesma banca: não cria outra, só liga a prova', async () => {
+    const p = base();
+    p.provas.push(provaQuest(URL_Q3, 'Técnico de Enfermagem'));
+    // Mesmo texto da #1, com outro HTML e outro acento: a impressão digital é igual.
+    p.questoes.push(qq(URL_Q3, 5, { enunciado: '<p>QUEST d77 1</p>' }));
+    const antes = (await banco.db.select().from(s.questoes)).length;
+    const r = await aplicarPacote(banco.db, p);
+    expect(r.repetidas).toBe(1);
+    expect(await banco.db.select().from(s.questoes)).toHaveLength(antes);
+    const p1 = await prova(URL_Q1);
+    const p3 = await prova(URL_Q3);
+    const ligadas = await banco.db
+      .select()
+      .from(s.questoesProvas)
+      .where(eq(s.questoesProvas.questaoId, idFixo(`questao:prova:${p1.id}:1`)));
+    expect(ligadas.find((l) => l.provaOrigemId === p3.id)?.numero).toBe(5);
+    // aplicar de novo continua sem duplicar
+    expect((await aplicarPacote(banco.db, p)).repetidas).toBe(1);
+    expect(await banco.db.select().from(s.questoes)).toHaveLength(antes);
+  });
+
+  it('mesmo texto em outra banca entra como questão nova', async () => {
+    const p = base();
+    p.provas = [{ ...provaQuest('quest://prova/2001', 'Enfermeiro'), banca: 'Outra Banca' }];
+    p.questoes = [qq('quest://prova/2001', 1)];
+    const r = await aplicarPacote(banco.db, p);
+    expect(r.repetidas).toBe(0);
+    expect(r.questoes.publicada).toBe(1);
   });
 });
