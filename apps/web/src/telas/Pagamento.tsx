@@ -11,6 +11,7 @@ import {
   TEXTO_PIX_STATUS,
 } from '@fuse/shared';
 import {
+  AVISO_INDEPENDENTE,
   INTERVALO_STATUS_MS,
   PARCELAS_CARTAO_MAX,
   type CupomConsultaResposta,
@@ -57,7 +58,8 @@ export default function Pagamento() {
   const [params] = useSearchParams();
   const concursoPedido = params.get('concurso') ?? undefined;
   // Quem ainda não pagou e há mais de um concurso aberto escolhe para qual vai pagar.
-  const lista = useMeusConcursos(!concursoPedido && !!me.data && !me.data.acessoPago);
+  // D77: a lista também mostra o "Você está comprando" (concurso, cargo, banca e data da prova).
+  const lista = useMeusConcursos(!!me.data);
   const [escolhido, setEscolhido] = useState(false);
   const total = lista.data ? lista.data.seguidos.length + lista.data.disponiveis.length : 0;
   // Quem já estudou (acesso vencido ou estornado) paga o concurso que usava; os outros ficam em Meus concursos.
@@ -80,6 +82,13 @@ export default function Pagamento() {
   const [parcelas, setParcelas] = useState(PARCELAS_CARTAO_MAX);
   const [abrindoCartao, setAbrindoCartao] = useState(false);
   const [cartaoAberto, setCartaoAberto] = useState(false);
+  // D77: o Pix e o cartão só aparecem depois de o aluno conferir o concurso que está comprando.
+  const [conferido, setConferido] = useState(false);
+  const alvoId = concursoPedido ?? lista.data?.ativoId;
+  const alvo = lista.data
+    ? ([...lista.data.seguidos, ...lista.data.disponiveis].find((c) => c.id === alvoId) ?? null)
+    : null;
+  const pronto = conferido || !alvo;
 
   // Quem já pagou não fica aqui.
   useEffect(() => {
@@ -267,7 +276,7 @@ export default function Pagamento() {
   const valorAtual =
     pix?.valorCentavos ??
     (cupomInfo ? (cupomInfo.valePix ? cupomInfo.valorCentavos : cupomInfo.valorCartaoCentavos) : undefined) ??
-    (!concursoPedido ? config.data?.precoCentavos : undefined);
+    (!concursoPedido ? config.data?.precoCentavos : alvo?.precoCentavos);
   const valorCartao = cupomInfo ? cupomInfo.valorCartaoCentavos : valorAtual;
   const cartaoAte = config.data?.cartaoAte ?? null;
   // O cupom que vale no cartão libera o cartão mesmo fora da campanha (pedido do dono em 09/12).
@@ -331,6 +340,10 @@ export default function Pagamento() {
           ? `Acesso ao ${pix.concursoNome}. Finalize o pagamento e tenha acesso imediato.`
           : 'Finalize o pagamento e tenha acesso imediato a todo o conteúdo.'}
       </p>
+
+      {alvo && !precisaEscolher ? (
+        <VoceEstaComprando concurso={alvo} conferido={conferido} onConferido={setConferido} />
+      ) : null}
 
       <section className={s.oferta} aria-label="Acesso completo">
         <div className={s.ofertaTopo}>
@@ -419,7 +432,7 @@ export default function Pagamento() {
           <section className={s.gerarPix}>
             <h2 className={s.cartaoTitulo}>Pague com Pix</h2>
             <p>O acesso libera na hora, assim que o pagamento é confirmado.</p>
-            <Botao3D disabled={!me.data || lista.isFetching} onClick={() => void gerar()}>
+            <Botao3D disabled={!me.data || lista.isFetching || !pronto} onClick={() => void gerar()}>
               PAGAR COM PIX
             </Botao3D>
           </section>
@@ -511,7 +524,7 @@ export default function Pagamento() {
               </option>
             ))}
           </select>
-          <Botao3D variante="azul" carregando={abrindoCartao} onClick={() => void pagarNoCartao()}>
+          <Botao3D variante="azul" carregando={abrindoCartao} disabled={!pronto} onClick={() => void pagarNoCartao()}>
             PAGAR NO CARTÃO
           </Botao3D>
           <p className={s.cartaoNota}>
@@ -538,6 +551,38 @@ export default function Pagamento() {
         </button>
       </p>
     </Pagina>
+  );
+}
+
+/** D77: o aluno confere o concurso antes do Pix (quem compra o errado só troca pelo /super, em 7 dias). */
+function VoceEstaComprando({
+  concurso: c,
+  conferido,
+  onConferido,
+}: {
+  concurso: MeusConcursosResposta['disponiveis'][number] & { cargo?: { nome: string } | null };
+  conferido: boolean;
+  onConferido: (v: boolean) => void;
+}) {
+  return (
+    <section className={s.comprando} aria-label="Você está comprando">
+      <p className={s.rotulo}>VOCÊ ESTÁ COMPRANDO</p>
+      <div className={s.comprandoTopo}>
+        {c.brasaoUrl ? <img src={c.brasaoUrl} alt="" width={48} height={48} className={s.brasao} /> : null}
+        <div>
+          <p className={s.comprandoTitulo}>{c.titulo}</p>
+          <p className={s.comprandoMeta}>
+            {c.cargo ? `${c.cargo.nome} · ` : ''}Banca {c.banca}
+            {c.dataProva ? ` · prova em ${c.dataProva.split('-').reverse().join('/')}` : ''}
+          </p>
+        </div>
+      </div>
+      <label className={s.conferi}>
+        <input type="checkbox" checked={conferido} onChange={(e) => onConferido(e.target.checked)} />
+        Conferi: é este o concurso que eu quero.
+      </label>
+      <p className={s.avisoIndependente}>{AVISO_INDEPENDENTE}</p>
+    </section>
   );
 }
 

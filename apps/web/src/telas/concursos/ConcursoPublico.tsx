@@ -1,0 +1,244 @@
+import { useQuery } from '@tanstack/react-query';
+import { useMemo, useState } from 'react';
+import { useNavigate, useParams } from 'react-router-dom';
+import type { MateriaEdital } from '@fuse/shared/editais';
+import { chamar, ErroApi, mensagemDeErro } from '../../api/cliente';
+import { useMe } from '../../api/consultas';
+import { Botao3D, CabecalhoVoltar, Campo, Carregando, Cartao, ErroTela, Pagina } from '../../ui';
+import NaoEncontrada from '../NaoEncontrada';
+import { CabecalhoConcurso, dataBR, linkDaCompra, NOMES_NIVEL } from './comum';
+import s from './Concursos.module.css';
+
+export function useConcursoPublico(slug: string) {
+  return useQuery({
+    queryKey: ['publico', 'concurso', slug],
+    queryFn: ({ signal }) => chamar('publicoConcurso', { params: { slug }, signal }),
+    retry: false,
+  });
+}
+
+/** D77: `/concursos/:slug`, o edital "mastigado" do concurso, sem login. */
+export default function ConcursoPublico() {
+  const { slug = '' } = useParams();
+  const q = useConcursoPublico(slug);
+  const me = useMe({ semRedirecionar: true });
+  const navegar = useNavigate();
+  const [busca, setBusca] = useState('');
+  const cargos = useMemo(() => {
+    const t = busca.trim().toLocaleLowerCase('pt-BR');
+    return (q.data?.edital.cargos ?? []).filter(
+      (c) => !t || c.nome.toLocaleLowerCase('pt-BR').includes(t),
+    );
+  }, [q.data, busca]);
+
+  if (q.isPending) return <Carregando />;
+  if (q.isError) {
+    if (q.error instanceof ErroApi && q.error.status === 404) return <NaoEncontrada />;
+    return <ErroTela mensagem={mensagemDeErro(q.error)} onTentar={() => void q.refetch()} />;
+  }
+  const c = q.data;
+  const e = c.edital;
+  const vendendo = c.venda === 'vendendo';
+  return (
+    <Pagina>
+      <CabecalhoVoltar para="/concursos" />
+      <div className={s.pilha}>
+        <CabecalhoConcurso c={c} />
+
+        <Cartao como="section">
+          <h2 className={s.subtitulo}>Resumo</h2>
+          <dl className={s.resumo}>
+            <div>
+              <dt>Órgão</dt>
+              <dd>{e.orgao}</dd>
+            </div>
+            <div>
+              <dt>Edital</dt>
+              <dd>{e.numero}</dd>
+            </div>
+            <div>
+              <dt>Banca</dt>
+              <dd>{e.banca}</dd>
+            </div>
+            <div>
+              <dt>Vagas</dt>
+              <dd>
+                {c.vagas} em {c.cargos} cargos
+              </dd>
+            </div>
+            {c.maiorSalario ? (
+              <div>
+                <dt>Maior salário</dt>
+                <dd>{c.maiorSalario}</dd>
+              </div>
+            ) : null}
+            {c.dataProva ? (
+              <div>
+                <dt>Prova</dt>
+                <dd>
+                  {dataBR(c.dataProva)}
+                  {c.diasParaProva !== null && c.diasParaProva >= 0
+                    ? ` (faltam ${c.diasParaProva} dias)`
+                    : ''}
+                </dd>
+              </div>
+            ) : null}
+            {e.inscricoes ? (
+              <div>
+                <dt>Inscrições</dt>
+                <dd>
+                  {dataBR(e.inscricoes.inicio)} a {dataBR(e.inscricoes.fim)}
+                </dd>
+              </div>
+            ) : null}
+            {e.regime ? (
+              <div>
+                <dt>Regime</dt>
+                <dd>{e.regime}</dd>
+              </div>
+            ) : null}
+            {e.validade ? (
+              <div>
+                <dt>Validade</dt>
+                <dd>{e.validade}</dd>
+              </div>
+            ) : null}
+          </dl>
+        </Cartao>
+
+        <div className={s.pilha}>
+          <Botao3D
+            variante="secundario"
+            onClick={() => navegar(`/concursos/${c.slug}/descubra-seu-cargo`)}
+          >
+            DESCUBRA SEU CARGO
+          </Botao3D>
+          {vendendo ? (
+            <Botao3D onClick={() => navegar(linkDaCompra(c.id, !!me.data))}>
+              ESTUDAR PARA ESTE CONCURSO
+            </Botao3D>
+          ) : (
+            <p className={s.ajuda}>O preparatório deste concurso abre em breve.</p>
+          )}
+        </div>
+
+        {e.cronograma.length ? (
+          <Cartao como="section">
+            <h2 className={s.subtitulo}>Linha do tempo</h2>
+            <ol className={s.linhaTempo}>
+              {e.cronograma.map((x) => (
+                <li key={`${x.inicio}-${x.texto}`}>
+                  <span className={s.data}>
+                    {dataBR(x.inicio)}
+                    {x.fim ? ` a ${dataBR(x.fim)}` : ''}
+                  </span>{' '}
+                  {x.texto}
+                  {x.provavel ? ' (data provável)' : ''}
+                </li>
+              ))}
+            </ol>
+          </Cartao>
+        ) : null}
+
+        <Cartao como="section">
+          <h2 className={s.subtitulo}>Cargos</h2>
+          <Campo
+            rotulo="Buscar cargo"
+            valor={busca}
+            onValor={setBusca}
+            placeholder="Ex.: enfermeiro"
+          />
+          {cargos.length === 0 ? <p className={s.ajuda}>Nenhum cargo com esse nome.</p> : null}
+          {cargos.map((g) => (
+            <details key={`${g.codigo ?? ''}${g.nome}`} className={s.cargo}>
+              <summary>{g.nome}</summary>
+              <p className={s.meta}>
+                {NOMES_NIVEL[g.nivel]} · {g.vagas} vaga(s) · {g.salario}
+                {g.carga ? ` · ${g.carga}` : ''}
+                {g.taxa ? ` · taxa ${g.taxa}` : ''}
+              </p>
+              {g.requisitos.length ? (
+                <ul className={s.texto}>
+                  {g.requisitos.map((r) => (
+                    <li key={r}>{r}</li>
+                  ))}
+                </ul>
+              ) : null}
+              {g.fases.length ? (
+                <p className={s.ajuda}>
+                  Fases:{' '}
+                  {g.fases.map((f) => (f.carater ? `${f.nome} (${f.carater})` : f.nome)).join(', ')}
+                </p>
+              ) : null}
+            </details>
+          ))}
+        </Cartao>
+
+        {e.provas.length ? (
+          <Cartao como="section">
+            <h2 className={s.subtitulo}>A prova</h2>
+            {e.provas.map((p) => (
+              <TabelaMaterias
+                key={p.nivel}
+                titulo={`Nível ${NOMES_NIVEL[p.nivel].toLowerCase()}`}
+                materias={p.materias}
+              />
+            ))}
+            {e.notaMinima ? <p className={s.ajuda}>{e.notaMinima}</p> : null}
+          </Cartao>
+        ) : null}
+
+        {e.retificacoes.length ? (
+          <Cartao como="section">
+            <h2 className={s.subtitulo}>Atualizações</h2>
+            <ul className={s.linhaTempo}>
+              {e.retificacoes.map((r) => (
+                <li key={`${r.data}-${r.titulo}`}>
+                  <span className={s.data}>{dataBR(r.data)}</span> {r.titulo}
+                  <p className={s.ajuda}>{r.resumo}</p>
+                </li>
+              ))}
+            </ul>
+          </Cartao>
+        ) : null}
+
+        <Cartao como="section">
+          <h2 className={s.subtitulo}>Documentos oficiais</h2>
+          <ul className={s.lista}>
+            {e.links.map((l) => (
+              <li key={l.url}>
+                <a href={l.url} target="_blank" rel="noopener noreferrer">
+                  {l.titulo}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </Cartao>
+      </div>
+    </Pagina>
+  );
+}
+
+function TabelaMaterias({ titulo, materias }: { titulo: string; materias: MateriaEdital[] }) {
+  return (
+    <table className={s.tabela}>
+      <caption className={s.meta}>{titulo}</caption>
+      <thead>
+        <tr>
+          <th scope="col">Matéria</th>
+          <th scope="col">Questões</th>
+          <th scope="col">Pontos</th>
+        </tr>
+      </thead>
+      <tbody>
+        {materias.map((m) => (
+          <tr key={m.nome}>
+            <td>{m.nome}</td>
+            <td>{m.questoes}</td>
+            <td>{m.total ?? m.nota ?? '—'}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  );
+}

@@ -38,6 +38,8 @@ test.describe('Acesso e pagamento Pix', () => {
     expect((await page.request.get('/api/revisao')).status()).toBe(402);
     await page.goto('/pagamento');
     await expect(page.getByText('R$ 397', { exact: false }).first()).toBeVisible();
+    // D77: confere o concurso antes do Pix.
+    await page.getByRole('checkbox', { name: /Conferi/ }).check();
     await page.getByRole('button', { name: 'PAGAR COM PIX' }).click();
     const qr = page.getByAltText('QR Code do Pix de R$ 397,00');
     await expect(qr).toBeVisible();

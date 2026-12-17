@@ -90,6 +90,8 @@ test('Visual: as 13 telas em 390×844', async ({ page }) => {
   // 03 Pagamento Pix (contagem e copia e cola mascarados: dependem do tempo e do id da cobrança). D51: o Pix nasce no botão.
   await expect(page).toHaveURL(/\/onboarding$/);
   await page.goto('/pagamento');
+  // D77: confere o concurso antes do Pix.
+  await page.getByRole('checkbox', { name: /Conferi/ }).check();
   await page.getByRole('button', { name: 'PAGAR COM PIX' }).click();
   await expect(page.getByAltText(/QR Code do Pix/)).toBeVisible();
   await foto(page, '03_Pagamento_Pix', [
