@@ -41,7 +41,11 @@ export function assuntoMaisCai(percentil: number | null): boolean {
 
 export function nivelChance(c: ContagemChance): NivelChance {
   const L = LIMIARES_CHANCE;
-  if (c.provas >= L.altaProvas || c.provasDoCargo >= L.altaProvasDoCargo || assuntoMaisCai(c.percentilAssunto))
+  if (
+    c.provas >= L.altaProvas ||
+    c.provasDoCargo >= L.altaProvasDoCargo ||
+    assuntoMaisCai(c.percentilAssunto)
+  )
     return 'alta';
   if (
     c.provas >= L.mediaProvas ||
@@ -64,8 +68,7 @@ export interface DadosFraseChance {
  */
 export function fraseChance(d: DadosFraseChance): string {
   const da = 'da banca do seu concurso';
-  let f =
-    d.provas === 1 ? `Caiu em 1 prova ${da}` : `Já caiu em ${d.provas} provas ${da}`;
+  let f = d.provas === 1 ? `Caiu em 1 prova ${da}` : `Já caiu em ${d.provas} provas ${da}`;
   if (d.provasDoCargo > 0)
     f += d.provas === 1 ? ', para o seu cargo' : `, ${d.provasDoCargo} delas para o seu cargo`;
   if (d.ultimoAno) f += d.provas === 1 ? `, em ${d.ultimoAno}` : `; a última em ${d.ultimoAno}`;

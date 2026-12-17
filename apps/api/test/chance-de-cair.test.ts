@@ -1,4 +1,4 @@
-import { eq, inArray } from 'drizzle-orm';
+import { eq } from 'drizzle-orm';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { recalcularIncidencia, schema } from '@fuse/db';
 import { ResponderResposta } from '@fuse/shared/api';
@@ -18,17 +18,31 @@ let provasFau: string[];
 beforeAll(async () => {
   t = await criarAmbienteTeste();
   a = await t.alunoPago();
-  const ini = await t.chamar('licaoIniciar', { cookie: a.cookie, params: { id: await licaoAtual(t, a.cookie) } });
+  const ini = await t.chamar('licaoIniciar', {
+    cookie: a.cookie,
+    params: { id: await licaoAtual(t, a.cookie) },
+  });
   expect(ini.statusCode, ini.body).toBe(200);
   // Antes de responder, nada de chance (não pode virar dica).
   expect(ini.body).not.toContain('chance');
   sessaoId = ini.json().sessaoId;
   ids = ini.json().questoes.map((q: { id: string }) => q.id);
 
-  const prova = async (banca: string, ano: number, status: 'ativa' | 'quarentena' | 'retirada' = 'ativa') => {
+  const prova = async (
+    banca: string,
+    ano: number,
+    status: 'ativa' | 'quarentena' | 'retirada' = 'ativa',
+  ) => {
     const [p] = await t.db
       .insert(schema.provasOrigem)
-      .values({ banca, orgao: 'Prefeitura Teste', cargo: 'Agente Administrativo', ano, status, fonte: 'pci' })
+      .values({
+        banca,
+        orgao: 'Prefeitura Teste',
+        cargo: 'Agente Administrativo',
+        ano,
+        status,
+        fonte: 'pci',
+      })
       .returning();
     return p!.id;
   };
@@ -42,9 +56,9 @@ beforeAll(async () => {
     .update(schema.questoes)
     .set({ origem: 'fau_real', provaOrigemId: p1, numeroOrigem: 1 })
     .where(eq(schema.questoes.id, ids[0]!));
-  await t.db.insert(schema.questoesProvas).values(
-    [p2, p3, retirada, outra].map((p) => ({ questaoId: ids[0]!, provaOrigemId: p })),
-  );
+  await t.db
+    .insert(schema.questoesProvas)
+    .values([p2, p3, retirada, outra].map((p) => ({ questaoId: ids[0]!, provaOrigemId: p })));
   await recalcularIncidencia(t.db);
 }, 120_000);
 afterAll(() => t.fechar());
@@ -102,20 +116,34 @@ describe('chance de cair na correção (D78)', () => {
 
   it('o simulado entregue traz a chance de cada questão (e o andamento, não)', async () => {
     const b = await t.alunoPago();
-    const [cargo] = await t.db.select().from(schema.cargos).where(eq(schema.cargos.nome, 'Agente Administrativo'));
-    const s = (await t.chamar('simuladoCriar', { cookie: b.cookie, corpo: { cargoId: cargo!.id } })).json();
+    const [cargo] = await t.db
+      .select()
+      .from(schema.cargos)
+      .where(eq(schema.cargos.nome, 'Agente Administrativo'));
+    const s = (
+      await t.chamar('simuladoCriar', { cookie: b.cookie, corpo: { cargoId: cargo!.id } })
+    ).json();
     const qs: string[] = s.questoes.map((q: { questao: { id: string } }) => q.questao.id);
-    await t.db.insert(schema.questoesProvas).values(provasFau.slice(0, 2).map((p) => ({ questaoId: qs[0]!, provaOrigemId: p })));
+    await t.db
+      .insert(schema.questoesProvas)
+      .values(provasFau.slice(0, 2).map((p) => ({ questaoId: qs[0]!, provaOrigemId: p })));
     await recalcularIncidencia(t.db);
     const andamento = await t.chamar('simuladoObter', { cookie: b.cookie, params: { id: s.id } });
     expect(andamento.body).not.toContain('chance');
     const gab = await gabaritos(t, qs);
     for (const q of qs) {
-      const r = await t.chamar('simuladoResposta', { cookie: b.cookie, params: { id: s.id }, corpo: { questaoId: q, letra: gab.get(q) } });
+      const r = await t.chamar('simuladoResposta', {
+        cookie: b.cookie,
+        params: { id: s.id },
+        corpo: { questaoId: q, letra: gab.get(q) },
+      });
       expect(r.statusCode, r.body).toBe(200);
     }
-    const res = (await t.chamar('simuladoEntregar', { cookie: b.cookie, params: { id: s.id } })).json();
-    const corrigida = (id: string) => res.questoes.find((q: { questao: { id: string } }) => q.questao.id === id);
+    const res = (
+      await t.chamar('simuladoEntregar', { cookie: b.cookie, params: { id: s.id } })
+    ).json();
+    const corrigida = (id: string) =>
+      res.questoes.find((q: { questao: { id: string } }) => q.questao.id === id);
     expect(corrigida(qs[0]!).chance).toMatchObject({ provas: 2, ultimoAno: 2024 });
   });
 });

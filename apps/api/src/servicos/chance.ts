@@ -98,6 +98,10 @@ export async function chancesDasQuestoes(
   return mapa;
 }
 
-export async function chanceDaQuestao(db: Db, usuarioId: string, id: string): Promise<ChanceDeCair | null> {
+export async function chanceDaQuestao(
+  db: Db,
+  usuarioId: string,
+  id: string,
+): Promise<ChanceDeCair | null> {
   return (await chancesDasQuestoes(db, usuarioId, [id])).get(id) ?? null;
 }

@@ -30,7 +30,12 @@ const LIGACOES = sql`
 export async function recalcularIncidencia(db: BancoDados | Transacao): Promise<ResumoIncidencia> {
   // Retirada não conta; quarentena conta (é histórico real, D78).
   const provas = await db
-    .select({ id: provasOrigem.id, banca: provasOrigem.banca, cargo: provasOrigem.cargo, ano: provasOrigem.ano })
+    .select({
+      id: provasOrigem.id,
+      banca: provasOrigem.banca,
+      cargo: provasOrigem.cargo,
+      ano: provasOrigem.ano,
+    })
     .from(provasOrigem)
     .where(ne(provasOrigem.status, 'retirada'));
   return db.transaction(async (tx) => {
@@ -82,9 +87,17 @@ export async function recalcularIncidencia(db: BancoDados | Transacao): Promise<
       select banca, assunto_id, area, aparicoes, provas,
              cume_dist() over (partition by banca, disciplina_id, area order by aparicoes desc)
         from contagem`);
-    const [q] = await tx.execute<{ n: number }>(sql`select count(*)::int as n from incidencia_questao`).then(linhas);
-    const [a] = await tx.execute<{ n: number }>(sql`select count(*)::int as n from incidencia_assunto`).then(linhas);
-    return { provas: provas.length, questoes: Number(q?.n ?? 0), assuntos: Number(a?.n ?? 0) };
+    const total = async (tabela: string) =>
+      Number(
+        linhas<{ n: number }>(
+          await tx.execute(sql.raw(`select count(*)::int as n from ${tabela}`)),
+        )[0]?.n ?? 0,
+      );
+    return {
+      provas: provas.length,
+      questoes: await total('incidencia_questao'),
+      assuntos: await total('incidencia_assunto'),
+    };
   });
 }
 
