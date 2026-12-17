@@ -351,6 +351,15 @@ describe('Quest, várias provas e repetidas (D77)', () => {
     expect(erros).toMatch(/outra prova quest:\/\/nao-existe/);
   });
 
+  it('questão da Quest publicada pode vir sem dica, explicação e dica de bolso (plano §8)', () => {
+    const sem = { dica: null, explicacao: null, dicaBolso: null };
+    const p = base();
+    p.questoes = [qq(URL_Q1, 1, sem)];
+    expect(validarPacote(p)).toEqual([]);
+    p.provas[0]!.fonte = 'fau';
+    expect(validarPacote(p).join('\n')).toMatch(/publicada sem dica, explicação ou dica de bolso/);
+  });
+
   it('prova da Quest entra em quarentena, com fonte, município e UF', async () => {
     const r = await aplicarPacote(banco.db, base());
     expect(r.repetidas).toBe(0);

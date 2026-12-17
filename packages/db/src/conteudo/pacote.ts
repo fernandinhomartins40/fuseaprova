@@ -156,6 +156,7 @@ export function validarPacote(p: unknown): string[] {
     if (p.uf !== undefined && !/^[A-Z]{2}$/.test(p.uf)) erros.push(`prova ${p.url}: UF inválida`);
   }
   const urls = new Set(x.provas.map((p) => p.url));
+  const daQuest = new Set(x.provas.filter((p) => p.fonte === 'quest').map((p) => p.url));
   const vistas = new Set<string>();
   for (const q of x.questoes) {
     const ref = `${q.prova} #${q.numero}`;
@@ -180,9 +181,11 @@ export function validarPacote(p: unknown): string[] {
     if (q.disciplina === 'especificos' && !q.areas?.length)
       erros.push(`${ref}: específica sem área`);
     if (![1, 2, 3].includes(q.dificuldade)) erros.push(`${ref}: dificuldade inválida`);
-    // PRD 7.4: nada é publicado sem dica, explicação (e revisão).
+    // PRD 7.4: nada é publicado sem dica, explicação (e revisão). D77 (plano §8): a questão da
+    // Quest pode entrar sem eles; o aluno vê o gabarito oficial e a dica do assunto.
     if (
       q.status === 'publicada' &&
+      !daQuest.has(q.prova) &&
       !(q.dica?.trim() && q.explicacao?.trim() && q.dicaBolso?.trim())
     )
       erros.push(`${ref}: publicada sem dica, explicação ou dica de bolso`);

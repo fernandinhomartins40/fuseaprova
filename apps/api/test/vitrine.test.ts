@@ -250,3 +250,25 @@ describe('/super: transferir a compra para outro concurso (D77)', () => {
     expect(tarde.json().erro).toMatch(/7 dias/);
   });
 });
+
+describe('questão da Quest sem explicação (D77, plano §8)', () => {
+  it('o aluno vê o gabarito oficial e a dica do assunto', async () => {
+    const { carregarQuestoes } = await import('../src/servicos/questoes.js');
+    const [q] = await t.db
+      .select({ id: schema.questoes.id, assuntoId: schema.questoes.assuntoId })
+      .from(schema.questoes)
+      .where(eq(schema.questoes.status, 'publicada'))
+      .limit(1);
+    await t.db
+      .update(schema.questoes)
+      .set({ explicacao: null, dica: null, dicaBolso: null, gabarito: 'B' })
+      .where(eq(schema.questoes.id, q!.id));
+    await t.db
+      .update(schema.assuntos)
+      .set({ dicaTexto: 'Dica do assunto D77.' })
+      .where(eq(schema.assuntos.id, q!.assuntoId));
+    const c = (await carregarQuestoes(t.db, [q!.id])).get(q!.id)!;
+    expect(c.explicacao).toBe('Gabarito oficial: B. Dica do assunto D77.');
+    expect(c.dica).toBe('Dica do assunto D77.');
+  });
+});
