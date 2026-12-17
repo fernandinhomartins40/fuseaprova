@@ -386,8 +386,17 @@ describe('backup e agendamento', () => {
       'email-volta': '0 10 * * *',
       alertas: '*/15 * * * *',
       radar: '0 4 * * 1',
+      incidencia: '45 4 * * *',
     });
     expect(jobs.map((j) => j.nome)).toEqual(JOBS_WORKER.map((j) => j.nome));
+  });
+
+  it('D78: o job incidencia recalcula a chance de cair e fica registrado', async () => {
+    const jobs = definirJobs({ db: b.db, push: null, log: logMudo });
+    const r = (await jobs.find((j) => j.nome === 'incidencia')!.executar()) as { provas: number };
+    expect(r.provas).toBeGreaterThanOrEqual(0);
+    const [ex] = await b.db.select().from(schema.jobsExecucoes).where(eq(schema.jobsExecucoes.job, 'incidencia'));
+    expect(ex).toMatchObject({ ok: true });
   });
 });
 
