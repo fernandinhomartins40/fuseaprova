@@ -195,8 +195,6 @@ export const DesempenhoResposta = z.object({
     /** D78: questões de chance alta do cargo que o aluno ainda não acertou (atalho "Mais cobradas"). */
     maisCobradas: z.number().int().optional(),
   }),
-  /** D78: nome da banca do concurso (destaque "Assunto que mais cai na <banca>"). */
-  banca: z.string().nullable().optional(),
   proximoPasso: z.enum(['revisao', 'trilha', 'treino']),
   disciplinas: z.array(
     z.object({

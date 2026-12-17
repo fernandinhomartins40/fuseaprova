@@ -55,21 +55,22 @@ export interface DadosFraseChance {
   provas: number;
   provasDoCargo: number;
   ultimoAno: number | null;
-  /** Nome da banca para o aluno ("FURB"); null = "dessa banca". */
-  banca: string | null;
   assuntoMaisCai: boolean;
 }
 
-/** "Já caiu em 7 provas da FURB, 3 delas para o seu cargo; a última em 2025." */
+/**
+ * "Já caiu em 7 provas da banca do seu concurso, 3 delas para o seu cargo; a última em 2025."
+ * Sem o nome da banca: as telas não citam banca (D27, política da Play Store).
+ */
 export function fraseChance(d: DadosFraseChance): string {
-  const da = d.banca ? `da ${d.banca}` : 'dessa banca';
+  const da = 'da banca do seu concurso';
   let f =
     d.provas === 1 ? `Caiu em 1 prova ${da}` : `Já caiu em ${d.provas} provas ${da}`;
   if (d.provasDoCargo > 0)
     f += d.provas === 1 ? ', para o seu cargo' : `, ${d.provasDoCargo} delas para o seu cargo`;
   if (d.ultimoAno) f += d.provas === 1 ? `, em ${d.ultimoAno}` : `; a última em ${d.ultimoAno}`;
   f += '.';
-  if (d.assuntoMaisCai) f += ' O assunto está entre os que mais caem nessa banca.';
+  if (d.assuntoMaisCai) f += ' O assunto está entre os que mais caem nela.';
   return f;
 }
 

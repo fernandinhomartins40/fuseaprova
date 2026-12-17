@@ -28,15 +28,15 @@ describe('chance de cair (D78)', () => {
 
   it('frase explicativa', () => {
     expect(
-      fraseChance({ provas: 7, provasDoCargo: 3, ultimoAno: 2025, banca: 'FURB', assuntoMaisCai: false }),
-    ).toBe('Já caiu em 7 provas da FURB, 3 delas para o seu cargo; a última em 2025.');
+      fraseChance({ provas: 7, provasDoCargo: 3, ultimoAno: 2025, assuntoMaisCai: false }),
+    ).toBe('Já caiu em 7 provas da banca do seu concurso, 3 delas para o seu cargo; a última em 2025.');
     expect(
-      fraseChance({ provas: 1, provasDoCargo: 1, ultimoAno: 2024, banca: null, assuntoMaisCai: true }),
+      fraseChance({ provas: 1, provasDoCargo: 1, ultimoAno: 2024, assuntoMaisCai: true }),
     ).toBe(
-      'Caiu em 1 prova dessa banca, para o seu cargo, em 2024. O assunto está entre os que mais caem nessa banca.',
+      'Caiu em 1 prova da banca do seu concurso, para o seu cargo, em 2024. O assunto está entre os que mais caem nela.',
     );
     expect(
-      fraseChance({ provas: 2, provasDoCargo: 0, ultimoAno: null, banca: 'FAU', assuntoMaisCai: false }),
-    ).toBe('Já caiu em 2 provas da FAU.');
+      fraseChance({ provas: 2, provasDoCargo: 0, ultimoAno: null, assuntoMaisCai: false }),
+    ).toBe('Já caiu em 2 provas da banca do seu concurso.');
   });
 });

@@ -325,8 +325,6 @@ export const ChanceDeCair = z.object({
   provas: z.number().int().min(0),
   provasDoCargo: z.number().int().min(0),
   ultimoAno: z.number().int().nullable(),
-  /** Nome da banca do concurso, para a frase ("FURB"). */
-  banca: z.string().nullable(),
   /** O assunto está entre os 20% que mais caem na banca. */
   assuntoMaisCai: z.boolean(),
 });
