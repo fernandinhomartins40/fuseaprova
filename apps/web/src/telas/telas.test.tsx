@@ -208,6 +208,7 @@ describe('telas do aluno contra a API simulada', () => {
     expect(continuar).toBeDisabled();
     const cargo = await screen.findByRole('combobox', { name: 'Cargo' });
     await userEvent.selectOptions(cargo, within(cargo).getAllByRole('option')[1]!);
+    expect(screen.getByText(/no concurso da Prefeitura de Vila Modelo – PR/)).toBeInTheDocument();
     await userEvent.click(continuar);
     // Pix do concurso adicional
     await waitFor(() => expect(local).toBe('/pagamento'));
@@ -224,7 +225,15 @@ describe('telas do aluno contra a API simulada', () => {
     await waitFor(() => expect(local).toBe('/aprender'), { timeout: 6000 });
     abrir('/meus-concursos');
     await userEvent.click(await screen.findByRole('button', { name: 'Estudar este concurso' }));
+    // D77: trocar de concurso pede confirmação.
+    expect(await screen.findByText('Trocar de concurso?')).toBeInTheDocument();
+    expect(screen.getAllByText(/sem vínculo com a prefeitura ou com a banca/).length).toBeGreaterThan(0);
+    await userEvent.click(screen.getByRole('button', { name: 'TROCAR DE CONCURSO' }));
     await waitFor(() => expect(local).toBe('/aprender'), { timeout: 6000 });
+    // D77: com 2 concursos, a trilha mostra a faixa do concurso ativo com o Trocar.
+    const faixa = await screen.findByRole('region', { name: 'Concurso que você está estudando' });
+    expect(within(faixa).getByText(/^Concurso da Prefeitura de /)).toBeInTheDocument();
+    expect(within(faixa).getByRole('button', { name: 'Trocar' })).toBeInTheDocument();
   }, 20000);
 
   it('lição completa por teclado: dica, 5 questões, folhas, fim e ofensiva', async () => {

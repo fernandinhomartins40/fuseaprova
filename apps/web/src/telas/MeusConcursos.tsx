@@ -2,7 +2,12 @@ import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { formatarReais } from '@fuse/shared';
-import type { ConcursoResumo, ConcursoSeguido, MeusConcursosResposta } from '@fuse/shared/api';
+import {
+  AVISO_INDEPENDENTE,
+  type ConcursoResumo,
+  type ConcursoSeguido,
+  type MeusConcursosResposta,
+} from '@fuse/shared/api';
 import { chamar, mensagemDeErro } from '../api/cliente';
 import { CHAVES, useMe, useMeusConcursos } from '../api/consultas';
 import { EH_APP } from '../nativo/plataforma';
@@ -13,6 +18,7 @@ import {
   CabecalhoVoltar,
   Carregando,
   Chip,
+  Confirmacao,
   ErroTela,
   Modal,
   Pagina,
@@ -49,6 +55,8 @@ export default function MeusConcursos() {
   const me = useMe();
   const lista = useMeusConcursos();
   const [adicionando, setAdicionando] = useState<ConcursoResumo | null>(null);
+  // D77: trocar de concurso pede confirmação (a trilha, a revisão e a liga mudam).
+  const [trocarPara, setTrocarPara] = useState<ConcursoSeguido | null>(null);
 
   const atualizar = (nova: MeusConcursosResposta) => qc.setQueryData(CHAVES.meusConcursos, nova);
 
@@ -133,7 +141,7 @@ export default function MeusConcursos() {
             <CartaoConcurso
               c={c}
               ocupado={ativar.isPending || deixar.isPending}
-              onAtivar={() => ativar.mutate(c.id)}
+              onAtivar={() => setTrocarPara(c)}
               onDeixar={() => deixar.mutate(c.id)}
             />
           </li>
@@ -151,9 +159,9 @@ export default function MeusConcursos() {
                     <Chip variante="claro">{c.sigla}</Chip>
                     <span className={s.status}>{c.statusTexto}</span>
                   </div>
-                  <h3 className={s.nome}>{c.orgao}</h3>
+                  <TituloConcurso c={c} />
                   <p className={s.meta}>
-                    {c.municipio} · {c.uf}
+                    Banca {c.banca}
                     {quando(c) ? ` · ${quando(c)}` : ''}
                   </p>
                   <p className={s.preco}>
@@ -180,6 +188,26 @@ export default function MeusConcursos() {
       <p className={s.rodape}>
         <Link to="/concurso">Ver detalhes do concurso ativo</Link>
       </p>
+      <p className={s.aviso}>{AVISO_INDEPENDENTE}</p>
+
+      <Confirmacao
+        aberto={trocarPara !== null}
+        titulo="Trocar de concurso?"
+        texto={
+          trocarPara
+            ? `Você vai estudar para ${trocarPara.titulo}${trocarPara.cargo ? ` (${trocarPara.cargo.nome})` : ''}. A trilha, a revisão e os simulados passam a ser deste concurso; o que você já fez continua guardado.`
+            : undefined
+        }
+        textoConfirmar="TROCAR DE CONCURSO"
+        textoCancelar="CANCELAR"
+        varianteConfirmar="primario"
+        carregando={ativar.isPending}
+        onConfirmar={() => {
+          if (trocarPara) ativar.mutate(trocarPara.id);
+          setTrocarPara(null);
+        }}
+        onCancelar={() => setTrocarPara(null)}
+      />
 
       <EscolherCargo
         concurso={adicionando}
@@ -191,6 +219,16 @@ export default function MeusConcursos() {
         }}
       />
     </Pagina>
+  );
+}
+
+/** D77: brasão do município (com o aviso de curso independente no rodapé da tela) e o título. */
+function TituloConcurso({ c }: { c: Pick<ConcursoResumo, 'titulo' | 'brasaoUrl'> }) {
+  return (
+    <div className={s.titulo}>
+      {c.brasaoUrl ? <img src={c.brasaoUrl} alt="" width={40} height={40} className={s.brasao} /> : null}
+      <h3 className={s.nome}>{c.titulo}</h3>
+    </div>
   );
 }
 
@@ -218,12 +256,17 @@ function CartaoConcurso({
           <span className={s.status}>{c.statusTexto}</span>
         )}
       </div>
-      <h3 className={s.nome}>{c.orgao}</h3>
+      <TituloConcurso c={c} />
       <p className={s.meta}>
-        {c.municipio} · {c.uf}
+        Banca {c.banca}
         {c.cargo ? ` · ${c.cargo.nome}` : ' · cargo a escolher'}
       </p>
       {quando(c) ? <p className={s.meta}>{quando(c)}</p> : null}
+      {c.acessoAte ? (
+        <p className={s.meta}>
+          Acesso até {new Date(c.acessoAte).toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' })}
+        </p>
+      ) : null}
       <div className={s.acoes}>
         {c.acesso && !c.ativo ? (
           <Botao3D bloco={false} carregando={ocupado} onClick={onAtivar}>
@@ -266,6 +309,7 @@ function EscolherCargo({
     queryFn: ({ signal }) => chamar('concursoPorId', { params: { id: concurso!.id }, signal }),
     enabled: concurso !== null,
   });
+  const nomeCargo = detalhe.data?.cargos.find((c) => c.id === cargoId)?.nome;
   const seguir = useMutation({
     mutationFn: () =>
       chamar('meuConcursoSeguir', {
@@ -313,6 +357,12 @@ function EscolherCargo({
               </option>
             ))}
           </select>
+          {nomeCargo && concurso ? (
+            <span className={s.confirmaCargo} role="status">
+              Você vai estudar para <strong>{nomeCargo}</strong> no{' '}
+              {concurso.titulo.charAt(0).toLowerCase() + concurso.titulo.slice(1)}.
+            </span>
+          ) : null}
         </label>
       )}
     </Modal>

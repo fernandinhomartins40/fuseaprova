@@ -24,6 +24,7 @@ import { formatarNumero, NOME_CURTO_DISCIPLINA, plural, saudacao } from './comum
 import { iconeDaLicao, iconeEspecial, temaDaUnidade, variaveisDoTema } from './temaTrilha';
 import { BannerAmostra } from './Amostra';
 import { BannerIntensivo } from './intensivao/BannerIntensivo';
+import { FaixaConcurso } from './FaixaConcurso';
 import s from './Aprender.module.css';
 
 /** Zigue-zague a partir do centro: 0, −56, −112, −56, 0, +56, +112, +56… */
@@ -83,6 +84,7 @@ export default function Aprender() {
         diasParaProva={concurso.data?.diasParaProva ?? null}
       />
 
+      <FaixaConcurso />
       <BannerIntensivo />
       <BannerAmostra />
       <p className={s.ola}>{saudacao(u.nome)}</p>
