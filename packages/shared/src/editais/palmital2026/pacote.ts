@@ -3,6 +3,7 @@ import type { PacoteEdital } from '../pacote.js';
 import { ASSUNTOS_AUTORAIS_PALMITAL } from './autorais.js';
 import { CARGOS_PALMITAL } from './cargos.js';
 import { AREA_DO_CARGO_PALMITAL, PROFISSOES_DO_CARGO_PALMITAL } from './cargosApp.js';
+import { EDITAL_PUBLICO_PALMITAL } from './editalPublico.js';
 import { TEMAS_DO_EDITAL_PALMITAL } from './trilhas.js';
 
 export const PACOTE_PALMITAL_2026: PacoteEdital = {
@@ -22,4 +23,5 @@ export const PACOTE_PALMITAL_2026: PacoteEdital = {
   temasDoEdital: TEMAS_DO_EDITAL_PALMITAL,
   // D58: só a FAU. Nada muda para Palmital.
   bancasDoConcurso: ['FAU-Unicentro'],
+  edital: EDITAL_PUBLICO_PALMITAL,
 };

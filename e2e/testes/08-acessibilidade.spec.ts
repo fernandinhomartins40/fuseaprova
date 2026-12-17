@@ -60,6 +60,8 @@ test.describe('Acessibilidade (axe)', () => {
     await page.goto('/pagamento');
     await auditar(page, '/pagamento (antes do Pix)');
     // D51: o Pix só é gerado no botão
+    // D77: confere o concurso antes do Pix.
+    await page.getByRole('checkbox', { name: /Conferi/ }).check();
     await page.getByRole('button', { name: 'PAGAR COM PIX' }).click();
     await expect(page.getByAltText(/QR Code do Pix/)).toBeVisible();
     await auditar(page, '/pagamento');

@@ -5,6 +5,7 @@
  * realmente libera conteúdo é o acesso do concurso ativo (exigirAcesso nas rotas de conteúdo).
  */
 import { z } from 'zod';
+import { VENDAS_CONCURSO } from '../dominio.js';
 import { Dia, Uuid, ZStatusConcurso } from './comum.js';
 
 /** Dados de um concurso para escolher na lista (sem os cargos; use GET /concursos/:id). */
@@ -26,6 +27,12 @@ export const ConcursoResumo = z.object({
   precoCentavos: z.number().int(),
   /** O preço tem o desconto de quem já tem outro concurso. */
   comDesconto: z.boolean(),
+  /** D77: "Concurso da Prefeitura de X – UF". */
+  titulo: z.string(),
+  /** D77: brasão do município (sempre com o aviso de curso independente). */
+  brasaoUrl: z.string().nullable(),
+  /** D77: situação de venda que vale agora. */
+  venda: z.enum(VENDAS_CONCURSO),
 });
 export type ConcursoResumo = z.infer<typeof ConcursoResumo>;
 
@@ -34,6 +41,8 @@ export const ConcursoSeguido = ConcursoResumo.extend({
   /** Concurso liberado (pago ou liberado pelo admin): dá para usar a trilha dele. */
   acesso: z.boolean(),
   ativo: z.boolean(),
+  /** D33/D77: até quando o acesso vale (ISO); null sem acesso. */
+  acessoAte: z.string().datetime({ offset: true }).nullable(),
 });
 export type ConcursoSeguido = z.infer<typeof ConcursoSeguido>;
 

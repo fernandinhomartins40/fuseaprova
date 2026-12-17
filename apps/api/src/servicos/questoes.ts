@@ -150,7 +150,10 @@ export async function carregarQuestoes(
       },
       gabarito: r.q.gabarito ?? r.q.alternativas[0]?.letra ?? 'A',
       gabaritoReal: r.q.gabarito,
-      explicacao: r.q.explicacao ?? '',
+      // D77: questão da Quest sem explicação mostra o gabarito oficial e a dica do assunto.
+      explicacao:
+        r.q.explicacao?.trim() ||
+        (r.q.gabarito ? `Gabarito oficial: ${r.q.gabarito}.${dica ? ` ${dica}` : ''}` : ''),
       dicaBolso: r.q.dicaBolso,
       dica,
       visivel: Boolean(r.visivel),

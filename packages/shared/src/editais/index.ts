@@ -9,6 +9,7 @@ import { PACOTE_PALMITAL_2026 } from './palmital2026/pacote.js';
 import { PACOTE_VARGEM_2026 } from './vargem2026/pacote.js';
 
 export * from './pacote.js';
+export * from './editalPublico.js';
 
 export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_PALMITAL_2026,

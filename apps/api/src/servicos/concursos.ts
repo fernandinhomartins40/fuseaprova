@@ -16,6 +16,7 @@ import {
   diaSP,
   diferencaDias,
   faseIntensivo,
+  fimDoAcesso,
   JANELA_INTENSIVO,
   somarDias,
   NOMES_AREA,
@@ -30,10 +31,12 @@ import type {
   IntensivoConcurso,
   MeusConcursosResposta,
 } from '@fuse/shared/api';
+import { vendaAberta, vendaEfetiva } from '@fuse/shared/editais';
 import type { Deps, Usuario } from '../contexto.js';
 import { falha } from '../http/erros.js';
 import type { Db } from '../util.js';
 import { lerPrecos, precoBase } from './precos.js';
+import { tituloDoConcurso, urlDoBrasao } from './vitrine.js';
 import { concursoDoUsuario, modoEdital, siglaConcurso, type Cargo, type Concurso } from './usuario.js';
 
 const { concursos, cargos, usuarios, usuariosConcursos, pedidos, unidades, secoes, licoes } = schema;
@@ -256,6 +259,9 @@ function resumo(c: Concurso, agora: Date, preco: { centavos: number; comDesconto
     diasParaProva: diasParaProva(c.dataProva, agora),
     precoCentavos: preco.centavos,
     comDesconto: preco.comDesconto,
+    titulo: tituloDoConcurso(c),
+    brasaoUrl: urlDoBrasao(c.brasao),
+    venda: vendaEfetiva(c, agora),
   };
 }
 
@@ -291,9 +297,14 @@ export async function montarMeusConcursos(deps: Deps, u: Usuario, agora: Date): 
       ...resumo(c, agora, l.acesso ? { centavos: 0, comDesconto: false } : precoPara(c.id)),
       cargo: l.cargoId && cargoNome ? { id: l.cargoId, nome: cargoNome } : null,
       acesso: l.acesso,
+      // D33/D77: validade do acesso, para "Meus concursos".
+      acessoAte: l.acesso && l.acessoEm ? fimDoAcesso(l.acessoEm, c.homologadoEm).toISOString() : null,
       ativo: c.id === ativo?.id,
     })),
-    disponiveis: abertos.filter((c) => !seguidosIds.has(c.id)).map((c) => resumo(c, agora, precoPara(c.id))),
+    // D77: só os que estão à venda agora.
+    disponiveis: abertos
+      .filter((c) => !seguidosIds.has(c.id) && vendaAberta(c, agora))
+      .map((c) => resumo(c, agora, precoPara(c.id))),
     precoCheioCentavos: precos.precoCentavos,
     precoAdicionalCentavos: precos.precoAdicionalCentavos,
   };

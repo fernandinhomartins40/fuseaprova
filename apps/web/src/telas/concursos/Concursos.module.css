@@ -1,0 +1,139 @@
+/* D77: vitrine pública, página do concurso e Descubra seu cargo genérico (só no site). */
+.pilha {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 32px;
+}
+.titulo {
+  font-family: var(--fa-font-display);
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--fa-petroleo);
+}
+.subtitulo {
+  font-size: 19px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+.texto {
+  font-size: 15.5px;
+  line-height: 1.5;
+}
+.ajuda {
+  font-size: 13.5px;
+  color: var(--fa-muted);
+  font-weight: 600;
+}
+.aviso {
+  font-size: 12.5px;
+  color: var(--fa-muted);
+}
+.topo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.brasao {
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.lista {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.cartaoLink {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+.meta {
+  font-size: 14px;
+  color: var(--fa-muted);
+  font-weight: 600;
+  margin-top: 4px;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+.resumo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 16px;
+}
+.resumo dt {
+  font-size: 12.5px;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--fa-muted);
+}
+.resumo dd {
+  font-weight: 700;
+}
+.linhaTempo {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-left: 3px solid var(--fa-line);
+  padding-left: 14px;
+}
+.data {
+  font-weight: 800;
+  color: var(--fa-petroleo);
+}
+.cargo summary {
+  cursor: pointer;
+  font-weight: 800;
+}
+.cargo + .cargo {
+  border-top: 1px solid var(--fa-line);
+  padding-top: 10px;
+  margin-top: 10px;
+}
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.5px;
+}
+.tabela th,
+.tabela td {
+  text-align: left;
+  padding: 6px 4px;
+  border-bottom: 1px solid var(--fa-line);
+}
+.opcao {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 15px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.opcao input {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  accent-color: var(--fa-petroleo);
+}
+.botaoCargo {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: 2px solid var(--fa-line);
+  border-radius: 14px;
+  padding: 12px 14px;
+  font: inherit;
+  cursor: pointer;
+}
+.botaoCargo:hover,
+.botaoCargo:focus-visible {
+  border-color: var(--fa-petroleo);
+}

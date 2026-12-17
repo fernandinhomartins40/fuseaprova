@@ -108,6 +108,11 @@ describe('telas do aluno contra a API simulada', () => {
     );
     // D51: o Pix só nasce quando a pessoa toca em pagar.
     expect(screen.queryByAltText(/QR Code do Pix/)).not.toBeInTheDocument();
+    // D77: o Pix só libera depois de conferir o concurso que está comprando.
+    expect(await screen.findByText('VOCÊ ESTÁ COMPRANDO')).toBeInTheDocument();
+    expect(screen.getByText('Concurso da Prefeitura de Cidade Exemplo – PR')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'PAGAR COM PIX' })).toBeDisabled();
+    await userEvent.click(screen.getByRole('checkbox', { name: /Conferi/ }));
     await userEvent.click(await screen.findByRole('button', { name: 'PAGAR COM PIX' }));
     expect(await screen.findByAltText(/QR Code do Pix/)).toBeInTheDocument();
     expect(screen.getByText('Pix copia e cola')).toBeInTheDocument();
@@ -180,6 +185,7 @@ describe('telas do aluno contra a API simulada', () => {
     });
     expect(opcao).toHaveTextContent('R$ 397,00');
     await userEvent.click(opcao);
+    await userEvent.click(await screen.findByRole('checkbox', { name: /Conferi/ }));
     await userEvent.click(await screen.findByRole('button', { name: 'PAGAR COM PIX' }));
     expect(await screen.findByAltText(/QR Code do Pix/)).toBeInTheDocument();
     expect(
@@ -202,9 +208,11 @@ describe('telas do aluno contra a API simulada', () => {
     expect(continuar).toBeDisabled();
     const cargo = await screen.findByRole('combobox', { name: 'Cargo' });
     await userEvent.selectOptions(cargo, within(cargo).getAllByRole('option')[1]!);
+    expect(screen.getByText(/no concurso da Prefeitura de Vila Modelo – PR/)).toBeInTheDocument();
     await userEvent.click(continuar);
     // Pix do concurso adicional
     await waitFor(() => expect(local).toBe('/pagamento'));
+    await userEvent.click(await screen.findByRole('checkbox', { name: /Conferi/ }));
     await userEvent.click(await screen.findByRole('button', { name: 'PAGAR COM PIX' }));
     expect(await screen.findByAltText(/QR Code do Pix/)).toBeInTheDocument();
     expect(screen.getAllByText('R$ 197').length).toBeGreaterThan(0);
@@ -217,7 +225,15 @@ describe('telas do aluno contra a API simulada', () => {
     await waitFor(() => expect(local).toBe('/aprender'), { timeout: 6000 });
     abrir('/meus-concursos');
     await userEvent.click(await screen.findByRole('button', { name: 'Estudar este concurso' }));
+    // D77: trocar de concurso pede confirmação.
+    expect(await screen.findByText('Trocar de concurso?')).toBeInTheDocument();
+    expect(screen.getAllByText(/sem vínculo com a prefeitura ou com a banca/).length).toBeGreaterThan(0);
+    await userEvent.click(screen.getByRole('button', { name: 'TROCAR DE CONCURSO' }));
     await waitFor(() => expect(local).toBe('/aprender'), { timeout: 6000 });
+    // D77: com 2 concursos, a trilha mostra a faixa do concurso ativo com o Trocar.
+    const faixa = await screen.findByRole('region', { name: 'Concurso que você está estudando' });
+    expect(within(faixa).getByText(/^Concurso da Prefeitura de /)).toBeInTheDocument();
+    expect(within(faixa).getByRole('button', { name: 'Trocar' })).toBeInTheDocument();
   }, 20000);
 
   it('lição completa por teclado: dica, 5 questões, folhas, fim e ofensiva', async () => {
@@ -474,5 +490,34 @@ ${paragrafo}`);
     await userEvent.click(await screen.findByRole('radio', { name: /Agente Administrativo/ }));
     await userEvent.click(screen.getByRole('button', { name: 'CONFIRMAR CARGO' }));
     await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());
+  });
+
+  it('D77: vitrine, página do concurso e Descubra seu cargo genérico levam ao Pix pelo cadastro', async () => {
+    const api = ligarApiSimulada();
+    await api.cenario('novo');
+    const v = abrir('/concursos');
+    expect(await screen.findByText('Concurso da Prefeitura de Vila Modelo – PR')).toBeInTheDocument();
+    expect(screen.getAllByText(/sem vínculo com a prefeitura ou com a banca/).length).toBeGreaterThan(0);
+    v.unmount();
+    abrir('/concursos/vila-modelo-pr-2026');
+    expect(await screen.findByRole('heading', { name: 'Linha do tempo' })).toBeInTheDocument();
+    await userEvent.type(screen.getByLabelText('Buscar cargo'), 'motor');
+    expect(screen.getByText('Motorista')).toBeInTheDocument();
+    expect(screen.queryByText('Enfermeiro')).not.toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: 'DESCUBRA SEU CARGO' }));
+    await userEvent.click(await screen.findByRole('button', { name: /Enfermeiro/ }));
+    expect(screen.getByText(/Falta: Graduação em Enfermagem/)).toBeInTheDocument();
+    await userEvent.click(screen.getByRole('checkbox', { name: 'Graduação em Enfermagem' }));
+    await userEvent.click(screen.getByRole('checkbox', { name: 'Registro no COREN' }));
+    expect(screen.getByText('Você atende')).toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: 'ESTUDAR PARA ESTE CARGO' }));
+    await waitFor(() => expect(local).toBe('/cadastro'));
+  });
+
+  it('D77: concurso fora da vitrine dá página não encontrada', async () => {
+    const api = ligarApiSimulada();
+    await api.cenario('novo');
+    abrir('/concursos/nao-existe');
+    expect(await screen.findByRole('heading', { name: 'Página não encontrada' })).toBeInTheDocument();
   });
 });

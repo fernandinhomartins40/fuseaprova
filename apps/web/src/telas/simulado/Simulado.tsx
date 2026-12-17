@@ -16,6 +16,7 @@ import {
   Pagina,
   TituloSecao,
 } from '../../ui';
+import { FaixaConcurso } from '../FaixaConcurso';
 import s from './Simulado.module.css';
 
 /** D48: treino (pausa fora da prova) ou prova real (4 h corridas). */
@@ -70,6 +71,7 @@ export default function Simulado() {
     <Pagina comNav rotulo="Simulados">
       <CabecalhoApp nome={me.data?.nome} id={me.data?.id} />
       <h1 className={s.titulo}>Simulados</h1>
+      <FaixaConcurso />
 
       <section className={s.heroi} aria-labelledby="sim-hero">
         <p className={s.heroiRotulo}>SIMULADO NO FORMATO DA PROVA</p>

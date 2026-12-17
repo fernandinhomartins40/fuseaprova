@@ -30,3 +30,9 @@ export function rotaDoProximo(p: ProximoPasso): string {
       return '/aprender';
   }
 }
+
+/** D77: `?voltar=` da vitrine (ex.: /pagamento?concurso=…), só caminho interno do site. */
+export function voltarSeguro(params: URLSearchParams): string | null {
+  const v = params.get('voltar');
+  return v && v.startsWith('/') && !v.startsWith('//') && !v.includes('\\') ? v : null;
+}

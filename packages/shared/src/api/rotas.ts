@@ -30,6 +30,7 @@ import * as ia from './ia.js';
 import * as rd from './radar.js';
 import * as so from './sorteio.js';
 import * as ints from './intensivo.js';
+import * as pub from './publico.js';
 
 export const PREFIXO_API = '/api';
 
@@ -109,6 +110,23 @@ export const ROTAS = {
     corpo: edi.EditalPerguntaEntrada,
     resposta: edi.EditalPerguntaResposta,
     limite: { max: 20, janelaMs: HORA, por: 'ip', balde: 'edital-ia' },
+  }),
+
+  /* ------------------------------------------- vitrine pública dos concursos (D77) */
+  publicoConcursos: rota({
+    metodo: 'GET',
+    caminho: '/publico/concursos',
+    guarda: 'nenhuma',
+    descricao: 'D77: concursos à venda ou em preparação, com o edital público (landing e /concursos).',
+    resposta: pub.VitrineResposta,
+  }),
+  publicoConcurso: rota({
+    metodo: 'GET',
+    caminho: '/publico/concursos/:slug',
+    guarda: 'nenhuma',
+    descricao: 'D77: um concurso da vitrine com o edital "mastigado" (página /concursos/:slug).',
+    params: pub.SlugParams,
+    resposta: pub.ConcursoPublicoResposta,
   }),
 
   /* --------------------------------------------------------------- auth */
@@ -1706,6 +1724,16 @@ export const ROTAS = {
     params: IdParams,
     corpo: sa.LiberarPedidoEntrada,
     resposta: sa.LiberarPedidoResposta,
+    limite: LIMITE_SENSIVEL,
+  }),
+  superPagamentoTransferir: rota({
+    metodo: 'POST',
+    caminho: '/super/pagamentos/:id/transferir',
+    guarda: 'superadmin',
+    descricao: 'D77: compra no concurso errado. Até 7 dias do pagamento, passa o pedido para outro concurso, sem estorno.',
+    params: IdParams,
+    corpo: sa.TransferirPedidoEntrada,
+    resposta: sa.TransferirPedidoResposta,
     limite: LIMITE_SENSIVEL,
   }),
   superPagamentoEstornar: rota({

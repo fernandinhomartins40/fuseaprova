@@ -3,4 +3,5 @@ export * from './cargos.js';
 export * from './cargosApp.js';
 export * from './autorais.js';
 export * from './pacote.js';
+export * from './editalPublico.js';
 export * from './trilhas.js';

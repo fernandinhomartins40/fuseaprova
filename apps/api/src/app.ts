@@ -50,6 +50,8 @@ import { rotasApostilas } from './rotas/apostilas.js';
 import { rotasApostilaOnline } from './rotas/apostila.js';
 import { rotasApostilaPainel } from './rotas/apostilaPainel.js';
 import { rotasEdital } from './rotas/edital.js';
+import { RE_BRASAO } from './servicos/vitrine.js';
+import { rotasPublico } from './rotas/publico.js';
 import { rotasRedacao } from './rotas/redacao.js';
 import { rotasLembretes } from './rotas/lembretes.js';
 import { rotasEstudo } from './rotas/estudo.js';
@@ -273,6 +275,26 @@ export async function criarApp(opcoes: OpcoesApp): Promise<FastifyInstance> {
     }
   });
 
+  // D77: brasão do município, público (vitrine, página do concurso e faixa do concurso).
+  app.get<{ Params: { nome: string } }>('/api/publico/brasoes/:nome', async (req, reply) => {
+    const nome = req.params.nome;
+    if (!RE_BRASAO.test(nome)) throw new ErroHttp('nao_encontrado');
+    try {
+      const dados = await readFile(join(config.arquivosDir, 'brasoes', nome));
+      const tipo = { png: 'image/png', jpg: 'image/jpeg', webp: 'image/webp', svg: 'image/svg+xml' }[
+        nome.split('.').pop()!
+      ]!;
+      return reply
+        .header('Cache-Control', 'public, max-age=86400')
+        // SVG aberto direto no navegador não roda script.
+        .header('Content-Security-Policy', "default-src 'none'; style-src 'unsafe-inline'; sandbox")
+        .type(tipo)
+        .send(dados);
+    } catch {
+      throw new ErroHttp('nao_encontrado');
+    }
+  });
+
   // D41: videoaulas dos temas, com a mesma guarda das imagens. Aceita Range: o <video> do navegador
   // pede o arquivo em pedaços para começar logo e para o aluno avançar ou voltar.
   app.get<{ Params: { slug: string } }>('/api/videoaulas/:slug', async (req, reply) => {
@@ -373,6 +395,7 @@ export async function criarApp(opcoes: OpcoesApp): Promise<FastifyInstance> {
   rotasApostilaOnline(r);
   rotasApostilaPainel(r);
   rotasEdital(r);
+  rotasPublico(r);
   rotasConteudo(r);
   rotasEstudo(r);
   rotasAnotacoes(r);

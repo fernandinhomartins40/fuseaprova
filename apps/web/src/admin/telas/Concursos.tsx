@@ -90,7 +90,17 @@ interface FormConcurso {
   homologadoEm: string;
   links: LinkForm[];
   ativo: boolean;
+  /** D77 (superadmin): venda, brasão e edital público (JSON). */
+  venda: ConcursoAdmin['venda'];
+  brasao: string;
+  edital: string;
 }
+
+const NOMES_VENDA: Record<ConcursoAdmin['venda'], string> = {
+  em_preparacao: 'Em preparação (não vende)',
+  vendendo: 'Vendendo (até o fim do dia da prova)',
+  vendas_encerradas: 'Vendas encerradas',
+};
 
 const CONCURSO_VAZIO: FormConcurso = {
   nome: '',
@@ -105,6 +115,9 @@ const CONCURSO_VAZIO: FormConcurso = {
   homologadoEm: '',
   links: [],
   ativo: true,
+  venda: 'em_preparacao',
+  brasao: '',
+  edital: '',
 };
 
 function AbaConcursos() {
@@ -337,6 +350,9 @@ function ModalConcurso({
           homologadoEm: concurso.homologadoEm ?? '',
           links: concurso.links.map((l) => ({ ...l })),
           ativo: concurso.ativo,
+          venda: concurso.venda,
+          brasao: concurso.brasao ?? '',
+          edital: concurso.edital ? JSON.stringify(concurso.edital, null, 2) : '',
         }
       : CONCURSO_VAZIO,
   );
@@ -355,8 +371,22 @@ function ModalConcurso({
   const set = <K extends keyof FormConcurso>(k: K, v: FormConcurso[K]) =>
     setF((a) => ({ ...a, [k]: v }));
 
+  const editalInicial = concurso?.edital ? JSON.stringify(concurso.edital, null, 2) : '';
+  const [erroEdital, setErroEdital] = useState<string | null>(null);
+
   function enviar(e: FormEvent) {
     e.preventDefault();
+    // O edital só vai quando mudou (o JSON é conferido de novo pelo schema no envio e na API).
+    let edital: ConcursoEntrada['edital'] | undefined;
+    if (f.edital.trim() !== editalInicial.trim()) {
+      try {
+        edital = f.edital.trim() ? (JSON.parse(f.edital) as ConcursoEntrada['edital']) : null;
+      } catch {
+        setErroEdital('JSON inválido.');
+        return;
+      }
+    }
+    setErroEdital(null);
     salvar.mutate({
       nome: f.nome,
       slug: f.slug,
@@ -370,6 +400,9 @@ function ModalConcurso({
       homologadoEm: f.homologadoEm || null,
       links: f.links.filter((l) => l.titulo.trim() || l.url.trim()),
       ativo: f.ativo,
+      venda: f.venda,
+      brasao: f.brasao.trim() || null,
+      ...(edital !== undefined ? { edital } : {}),
     });
   }
 
@@ -458,6 +491,32 @@ function ModalConcurso({
           rotulo="Concurso ativo"
           checked={f.ativo}
           onChange={(e) => set('ativo', e.target.checked)}
+        />
+        <div className={s.linha}>
+          <CampoSelecao
+            rotulo="Venda no site"
+            value={f.venda}
+            opcoes={Object.entries(NOMES_VENDA).map(([valor, rotulo]) => ({ valor, rotulo }))}
+            onChange={(e) => set('venda', e.target.value as FormConcurso['venda'])}
+            erro={erros.venda}
+            ajuda="Só o superadmin muda. Abra a venda depois da auditoria (concurso:auditar) e do OK do dono."
+          />
+          <CampoTexto
+            rotulo="Brasão (arquivo em brasoes/)"
+            value={f.brasao}
+            placeholder="palmital-pr.png"
+            onChange={(e) => set('brasao', e.target.value)}
+            erro={erros.brasao}
+            ajuda="Só o brasão do município, nunca a logo da gestão. Sempre aparece com o aviso de curso independente."
+          />
+        </div>
+        <CampoArea
+          rotulo="Edital público (JSON)"
+          rows={8}
+          value={f.edital}
+          onChange={(e) => set('edital', e.target.value)}
+          erro={erroEdital ?? erros.edital}
+          ajuda="O que a página /concursos/<slug> mostra. Vem do pacote do edital; corrija aqui só com a fonte oficial."
         />
         <div className={s.modalRodape}>
           <Botao data-fechar onClick={aoFechar}>

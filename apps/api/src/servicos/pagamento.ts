@@ -4,6 +4,7 @@
 import { and, desc, eq, isNotNull, isNull, ne } from 'drizzle-orm';
 import { schema } from '@fuse/db';
 import { centavosParaReais, diaSP, MS_HORA, ocultarCpf, somarDias } from '@fuse/shared';
+import { vendaAberta } from '@fuse/shared/editais';
 import {
   CONSULTA_ASAAS_APOS_MS,
   descricaoCobranca,
@@ -194,6 +195,10 @@ async function dadosDaCompra(
   if (!concurso) throw falha('nao_encontrado', 'Concurso não encontrado.');
   // D33: concurso homologado ou fora de venda não recebe Pix, nem de quem já estudava nele.
   if (!concurso.ativo) throw falha('nao_encontrado', 'Este concurso não está mais disponível para compra.');
+  // D77: só vende `vendendo`, e até o fim do dia da prova (São Paulo).
+  if (!vendaAberta(concurso, agora)) {
+    throw falha('nao_encontrado', 'As vendas deste concurso não estão abertas.');
+  }
   const [linha] = await db
     .select()
     .from(usuariosConcursos)

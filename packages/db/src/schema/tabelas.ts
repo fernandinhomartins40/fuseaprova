@@ -54,6 +54,7 @@ import {
   tipoReportEnum,
   tipoSessaoEstudoEnum,
   tipoXpEventoEnum,
+  vendaConcursoEnum,
 } from './enums.js';
 import type { ResultadoColetaRadar, StatusRadar, TipoFonteRadar } from '@fuse/shared';
 
@@ -163,6 +164,12 @@ export const concursos = pgTable('concursos', {
   versaoConteudo: integer('versao_conteudo').notNull().default(1),
   /** extra */
   editalPublicadoEm: ts('edital_publicado_em'),
+  /** D77: situação de venda no site (a vitrine e o Pix leem daqui; fecha no fim do dia da prova). */
+  venda: vendaConcursoEnum('venda').notNull().default('em_preparacao'),
+  /** D77: brasão do município (nome do arquivo em ARQUIVOS_DIR/brasoes), servido sem login. */
+  brasao: text('brasao'),
+  /** D77: edital público "mastigado" (`EditalPublico` do @fuse/shared). */
+  edital: jsonb('edital').$type<Record<string, unknown>>(),
   criadoEm: criadoEm(),
   atualizadoEm: atualizadoEm(),
 });
@@ -330,7 +337,10 @@ export const usuarios = pgTable(
      * extra D36: outras áreas que o aluno estuda junto com a do cargo, até o edital sair. A trilha
      * soma as unidades específicas delas; com o edital publicado, vale só o cargo.
      */
-    areasExtras: areaCargoEnum('areas_extras').array().notNull().default(sql`'{}'::area_cargo[]`),
+    areasExtras: areaCargoEnum('areas_extras')
+      .array()
+      .notNull()
+      .default(sql`'{}'::area_cargo[]`),
     metaDiaria: smallint('meta_diaria').notNull().default(1),
     /** 'HH:MM' em São Paulo. */
     lembreteHora: varchar('lembrete_hora', { length: 5 }),
@@ -471,10 +481,13 @@ export const questoes = pgTable(
     revisadoPor: uuid('revisado_por').references(() => usuarios.id, { onDelete: 'set null' }),
     publicadoEm: ts('publicado_em'),
     criadoEm: criadoEm(),
+    /** extra (D77): impressão digital do texto (`hashTexto` do @fuse/shared), para achar repetidas. */
+    hashTexto: text('hash_texto'),
     /** extra */
     atualizadoEm: atualizadoEm(),
   },
   (t) => [
+    index('questoes_hash_texto_idx').on(t.hashTexto),
     index('questoes_status_assunto_idx').on(t.status, t.assuntoId),
     index('questoes_areas_gin_idx').using('gin', t.areas),
     uniqueIndex('questoes_prova_numero_uq').on(t.provaOrigemId, t.numeroOrigem),
@@ -484,6 +497,27 @@ export const questoes = pgTable(
       'questoes_origem_prova_ck',
       sql`(${t.origem} = 'autoral' and ${t.provaOrigemId} is null) or (${t.origem} = 'fau_real' and ${t.provaOrigemId} is not null)`,
     ),
+  ],
+);
+
+/**
+ * D77: todas as provas em que a questão caiu (a mesma questão sai em provas de vários cargos).
+ * A prova principal continua em `questoes.prova_origem_id`; o foco do cargo (D46) olha as duas.
+ */
+export const questoesProvas = pgTable(
+  'questoes_provas',
+  {
+    questaoId: uuid('questao_id')
+      .notNull()
+      .references(() => questoes.id, { onDelete: 'cascade' }),
+    provaOrigemId: uuid('prova_origem_id')
+      .notNull()
+      .references(() => provasOrigem.id),
+    numero: integer('numero'),
+  },
+  (t) => [
+    primaryKey({ columns: [t.questaoId, t.provaOrigemId] }),
+    index('questoes_provas_prova_idx').on(t.provaOrigemId),
   ],
 );
 
@@ -1222,7 +1256,10 @@ export const registrosAcesso = pgTable(
     userAgent: text('user_agent'),
     criadoEm: criadoEm(),
   },
-  (t) => [index('registros_acesso_criado_idx').on(t.criadoEm), index('registros_acesso_usuario_idx').on(t.usuarioId, t.criadoEm)],
+  (t) => [
+    index('registros_acesso_criado_idx').on(t.criadoEm),
+    index('registros_acesso_usuario_idx').on(t.usuarioId, t.criadoEm),
+  ],
 );
 
 /**
@@ -1272,7 +1309,11 @@ export const anotacoes = pgTable(
   },
   (t) => [
     primaryKey({ columns: [t.usuarioId, t.concursoId, t.questaoId] }),
-    index('anotacoes_usuario_concurso_atualizado_idx').on(t.usuarioId, t.concursoId, t.atualizadoEm),
+    index('anotacoes_usuario_concurso_atualizado_idx').on(
+      t.usuarioId,
+      t.concursoId,
+      t.atualizadoEm,
+    ),
     check('anotacoes_texto_ck', sql`char_length(${t.texto}) between 1 and 2000`),
   ],
 );
@@ -1292,7 +1333,10 @@ export const redacoes = pgTable(
     temaId: text('tema_id').notNull(),
     texto: text('texto').notNull().default(''),
     /** rascunho → corrigindo (IA em andamento) → corrigida. */
-    status: text('status').$type<'rascunho' | 'corrigindo' | 'corrigida'>().notNull().default('rascunho'),
+    status: text('status')
+      .$type<'rascunho' | 'corrigindo' | 'corrigida'>()
+      .notNull()
+      .default('rascunho'),
     linhas: integer('linhas').notNull().default(0),
     nota: integer('nota'),
     correcao: jsonb('correcao').$type<Record<string, unknown>>(),
@@ -1363,7 +1407,10 @@ export const radarFontes = pgTable(
     atualizadoEm: atualizadoEm(),
   },
   (t) => [
-    check('radar_fontes_tipo_ck', sql`${t.tipo} in ('agregador', 'banca', 'pncp', 'diario_oficial')`),
+    check(
+      'radar_fontes_tipo_ck',
+      sql`${t.tipo} in ('agregador', 'banca', 'pncp', 'diario_oficial')`,
+    ),
     check(
       'radar_fontes_resultado_ck',
       sql`${t.ultimoResultado} is null or ${t.ultimoResultado} in ('ok', 'erro', 'bloqueada')`,
@@ -1396,7 +1443,10 @@ export const radarConcursos = pgTable(
     inscricoesAte: dia('inscricoes_ate'),
     dataProva: dia('data_prova'),
     /** Disciplinas do edital, como estão escritas nele. */
-    disciplinas: text('disciplinas').array().notNull().default(sql`'{}'::text[]`),
+    disciplinas: text('disciplinas')
+      .array()
+      .notNull()
+      .default(sql`'{}'::text[]`),
     /** Fatia das disciplinas do edital que o banco já cobre (0 a 100). */
     cobertura: smallint('cobertura'),
     nota: smallint('nota'),
@@ -1414,9 +1464,15 @@ export const radarConcursos = pgTable(
   (t) => [
     index('radar_concursos_semana_nota_idx').on(t.semana, t.nota),
     index('radar_concursos_status_idx').on(t.status),
-    check('radar_concursos_status_ck', sql`${t.status} in ('novo', 'na_fila', 'aberto_no_app', 'descartado')`),
+    check(
+      'radar_concursos_status_ck',
+      sql`${t.status} in ('novo', 'na_fila', 'aberto_no_app', 'descartado')`,
+    ),
     check('radar_concursos_nota_ck', sql`${t.nota} is null or ${t.nota} between 0 and 100`),
-    check('radar_concursos_cobertura_ck', sql`${t.cobertura} is null or ${t.cobertura} between 0 and 100`),
+    check(
+      'radar_concursos_cobertura_ck',
+      sql`${t.cobertura} is null or ${t.cobertura} between 0 and 100`,
+    ),
   ],
 );
 

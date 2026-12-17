@@ -29,6 +29,7 @@ import {
   aprovarPagamentoManual,
   aprovarPedidoManual,
   liberarPedido,
+  transferirPedido,
   resumoPedido,
   type AuditarNaTransacao,
 } from '../../servicos/pagamentoManual.js';
@@ -487,6 +488,24 @@ export function rotasSuperPagamentos(r: Registrador): void {
     return {
       alterado: r.alterado,
       mensagem: r.alterado ? 'Acesso liberado: o concurso deste pedido está liberado para o aluno.' : 'O concurso deste pedido já estava liberado: nada mudou.',
+      pagamento: await pagamentoPorId(deps.db, params.id, agora),
+    };
+  });
+
+  // D77: compra no concurso errado, até 7 dias.
+  r.rota('superPagamentoTransferir', async (ctx) => {
+    const { deps, params, corpo, usuario, agora } = ctx;
+    await reconfirmar(deps, usuario, corpo.confirmacao, agora);
+    const r = await transferirPedido(
+      deps,
+      usuario.id,
+      params.id,
+      corpo.concursoId,
+      agora,
+      auditarNa(ctx, 'pedido.transferir', corpo.motivo),
+    );
+    return {
+      mensagem: `Compra transferida para ${r.destinoNome}. O concurso anterior foi revogado, sem estorno.`,
       pagamento: await pagamentoPorId(deps.db, params.id, agora),
     };
   });

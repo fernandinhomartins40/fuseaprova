@@ -148,15 +148,13 @@ async function concluirAte(a: Aluno, licaoId: string, semFoco = false) {
   await t.db
     .insert(schema.progressoLicoes)
     .values(
-      tr.ordem
-        .slice(0, i)
-        .map((id) => ({
-          usuarioId: a.id,
-          licaoId: id,
-          vezes: 1,
-          concluidaEm: agora,
-          atualizadoEm: agora,
-        })),
+      tr.ordem.slice(0, i).map((id) => ({
+        usuarioId: a.id,
+        licaoId: id,
+        vezes: 1,
+        concluidaEm: agora,
+        atualizadoEm: agora,
+      })),
     )
     .onConflictDoNothing();
 }
@@ -392,7 +390,9 @@ describe('foco no cargo (D46)', () => {
       const id =
         a?.id ??
         (await t.db.select().from(schema.assuntos).where(eq(schema.assuntos.slug, slug)))[0]!.id;
-      await t.db.insert(schema.secoes).values({ unidadeId, ordem: 90, titulo: slug, assuntoId: id });
+      await t.db
+        .insert(schema.secoes)
+        .values({ unidadeId, ordem: 90, titulo: slug, assuntoId: id });
       return id;
     };
     const [derma, sus, etica] = [
@@ -419,6 +419,33 @@ describe('foco no cargo (D46)', () => {
     expect((await ids(derma)).sort()).toEqual(doDermato.sort());
     expect(await ids(sus)).toHaveLength(6);
     expect(await ids(etica)).toEqual([]);
+  });
+
+  it('D77: a questão vale para o cargo também pelas outras provas em que caiu (questoes_provas)', async () => {
+    const a = await t.alunoPago({}, 'Médico');
+    const foco = (await focoAtualDoAluno(t.db, await usuario(t, a.id)))!;
+    const ids = async () =>
+      (await candidatasDoAssunto(t.db, a.id, assunto['SUS']!, 'saude_superior', foco)).map(
+        (q) => q.id,
+      );
+    const daVet = questoesDa.vet[0]!;
+    expect(await ids()).not.toContain(daVet);
+    // A mesma questão da prova de veterinário caiu também na prova de médico.
+    const [provaMedico] = await t.db
+      .select()
+      .from(schema.provasOrigem)
+      .where(eq(schema.provasOrigem.cargo, 'Médico Clínico Geral'));
+    await t.db
+      .insert(schema.questoesProvas)
+      .values({ questaoId: daVet, provaOrigemId: provaMedico!.id, numero: 99 });
+    try {
+      expect(await ids()).toContain(daVet);
+      // e o simulado também pode sorteá-la (mas nunca outra de veterinário)
+      const doSimulado = await especificasDoSimulado(await t.alunoPago({}, 'Médico'), 'Médico');
+      for (const id of doSimulado) expect([...questoesDa.medico, daVet]).toContain(id);
+    } finally {
+      await t.db.delete(schema.questoesProvas).where(eq(schema.questoesProvas.questaoId, daVet));
+    }
   });
 });
 

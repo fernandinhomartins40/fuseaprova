@@ -52,6 +52,64 @@ Trabalha no PC, em `C:\FuseDev\quest-privado\`, fora do Git.
 5. **Aplicação**, sempre com o coordenador: backup, `--simular`, hash de Palmital, OK do dono e aplicação em `quarentena`. Ordem: FURB e FAU, depois as bancas dos concursos com prova mais próxima.
 6. Ao fim de cada banca, relatório: quantas entraram, quantas repetidas saíram e quantas foram para revisão.
 
+## Impressão digital: exemplos
+
+A Frente A gravou a regra em `packages/shared/src/hashTexto.ts` (`hashTexto`, teste em `hashTexto.test.ts`). A Frente B usa **esta** referência em Python, que dá os mesmos hashes. Não use `html.unescape`: ele decodifica mais entidades que o app e muda o hash de algumas questões.
+
+1. `<br>`, `</p>`, `</div>` e `</li>` viram espaço; as outras tags saem.
+2. Entidades: as numéricas (`&#233;`, `&#xE9;`) e as nomeadas da tabela (`amp`, `lt`, `gt`, `quot`, `apos`, `nbsp` e as letras acentuadas do Latin-1). Nomeada fora da tabela vira espaço.
+3. NFD sem as marcas combinantes, minúsculas, tudo fora de `[a-z0-9]` vira espaço, espaços colapsados e trim.
+4. `sha256` hex (UTF-8) de `normalizar(enunciado)` + `"\n"` + as alternativas em ordem de letra, cada uma normalizada, unidas por `"\n"`. O texto de apoio não entra.
+
+```python
+import hashlib, re, unicodedata
+
+ENTIDADES = {
+    'amp': '&', 'lt': '<', 'gt': '>', 'quot': '"', 'apos': "'", 'nbsp': ' ',
+}
+for base, letras in {'A': 'grave acute circ tilde uml ring', 'E': 'grave acute circ uml',
+                     'I': 'grave acute circ uml', 'O': 'grave acute circ tilde uml',
+                     'U': 'grave acute circ uml'}.items():
+    for suf in letras.split():
+        for b in (base, base.lower()):
+            nome = b + suf
+            ENTIDADES[nome] = unicodedata.lookup(
+                ('LATIN CAPITAL LETTER ' if b.isupper() else 'LATIN SMALL LETTER ') + base + ' WITH ' +
+                {'grave': 'GRAVE', 'acute': 'ACUTE', 'circ': 'CIRCUMFLEX', 'tilde': 'TILDE',
+                 'uml': 'DIAERESIS', 'ring': 'RING ABOVE'}[suf])
+ENTIDADES.update({'Ccedil': 'Ç', 'ccedil': 'ç', 'Ntilde': 'Ñ', 'ntilde': 'ñ',
+                  'Yacute': 'Ý', 'yacute': 'ý', 'yuml': 'ÿ'})
+
+def _ent(m):
+    e = m.group(1)
+    if e[0] != '#':
+        return ENTIDADES.get(e, ' ')
+    n = int(e[2:], 16) if e[1] in 'xX' else int(e[1:])
+    return chr(n) if 0 < n <= 0x10FFFF else ' '
+
+def normalizar(t):
+    t = re.sub(r'<\s*(br\b[^>]*|/\s*(p|div|li)\s*)>', ' ', t, flags=re.I)
+    t = re.sub(r'<[^>]*>', '', t)
+    t = re.sub(r'&(#[0-9]+|#[xX][0-9a-fA-F]+|[a-zA-Z][a-zA-Z0-9]*);', _ent, t)
+    t = unicodedata.normalize('NFD', t)
+    t = re.sub('[\u0300-\u036f]', '', t)
+    t = t.lower()
+    t = re.sub(r'[^a-z0-9]+', ' ', t)
+    return t.strip()
+
+def hash_texto(enunciado, alternativas):  # alternativas: [(letra, texto)]
+    alts = [normalizar(tx) for _, tx in sorted(alternativas)]
+    return hashlib.sha256('\n'.join([normalizar(enunciado)] + alts).encode('utf-8')).hexdigest()
+```
+
+| # | Enunciado | Alternativas | Normalizado | Hash |
+|---|---|---|---|---|
+| 1 | `<p>Qual é a capital do Paraná?</p>` | A `Curitiba`, B `Londrina`, C `Maringá`, D `Cascavel`, E `Ponta Grossa` | `qual e a capital do parana` | `7205a5cc06ace5aed85115c2b9e391e08ade1c6d39a2cbaa33473bf85b1195ad` |
+| 2 | `Assinale a alternativa <b>CORRETA</b> sobre a crase:<br/>&quot;Vou &agrave; escola&quot;.` | A `A crase &eacute; obrigat&oacute;ria.`, B `A crase &eacute; facultativa.`, C `N&atilde;o h&aacute; crase.`, D `Há&nbsp;erro.`, E `Nenhuma&#46;` | `assinale a alternativa correta sobre a crase vou a escola` | `8b345f47f68a45a2424bd8f6189f32b67b506f7a510d22fbc7b5e4c0ccd3db4a` |
+| 3 | `Calcule 2&#x2B;2 &times; 3 = ?` | A `8`, B `12`, C `10`, D `6` | `calcule 2 2 3` | `b5c3aed173ed0b93cdb5b8f5c4bee051548f3b309f73746dda976fb7dda4da19` |
+
+**Pacote (`fuse-aprova/conteudo@1`, extensões retrocompatíveis):** `provas[].fonte` (`quest` entra sempre em `quarentena`, salvo `--status-prova`), `provas[].municipio`, `provas[].uf` (duas letras maiúsculas) e `questoes[].outrasProvas: [{ prova: <url de outra prova do pacote>, numero }]`. O aplicador grava `hash_texto` e `questoes_provas`; a questão com o mesmo texto de uma publicada da mesma banca não é criada de novo, só ganha a prova, e conta em `repetidas` no resumo.
+
 ## Frente C: um concurso de cada vez (agente 1 ou 2, depois das frentes A e B)
 
 Para cada concurso da fila de `docs/CONTROLE-CONCURSOS.md`, na ordem do plano:

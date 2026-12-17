@@ -955,6 +955,13 @@ const H: Partial<Record<NomeRota, Handler>> = {
     geradoEm: new Date().toISOString(),
   }),
   meusConcursos: () => meusConcursos(),
+  // D77: vitrine pública (o concurso 2 tem edital público e está à venda).
+  publicoConcursos: () => ({ concursos: [vitrineMock()] }),
+  publicoConcurso: ({ params }) => {
+    if ((params as { slug: string }).slug !== 'vila-modelo-pr-2026')
+      throw new Falha(404, 'nao_encontrado', 'Concurso não encontrado.');
+    return { ...vitrineMock(), edital: EDITAL_MOCK };
+  },
   meuConcursoSeguir: ({ corpo }) => {
     const c = corpo as { concursoId: string };
     if (!CONCURSOS_MOCK.some((x) => x.id === c.concursoId)) throw new Falha(404, 'nao_encontrado');
@@ -1904,6 +1911,49 @@ const CONCURSOS_MOCK = [
   },
 ];
 
+const EDITAL_MOCK = {
+  orgao: 'Prefeitura Municipal de Vila Modelo',
+  numero: 'Concurso Público nº 01/2026',
+  banca: 'Banca Exemplo',
+  links: [{ titulo: 'Edital de abertura', url: 'https://exemplo.invalid/edital.pdf' }],
+  cronograma: [{ inicio: '2026-11-29', texto: 'Prova objetiva' }],
+  cargos: [
+    {
+      nome: 'Enfermeiro',
+      nivel: 'superior' as const,
+      vagas: '02',
+      salario: 'R$ 5.000,00',
+      requisitos: ['Graduação em Enfermagem', 'Registro no COREN'],
+      fases: [],
+    },
+    { nome: 'Motorista', nivel: 'fundamental' as const, vagas: 'CR', salario: 'R$ 2.400,00', requisitos: ['CNH categoria D'], fases: [] },
+  ],
+  provas: [{ nivel: 'superior' as const, materias: [{ nome: 'Português', questoes: 10, valor: 2, total: 20 }] }],
+  retificacoes: [],
+};
+
+function vitrineMock() {
+  const c = CONCURSOS_MOCK[1]!;
+  return {
+    id: c.id,
+    slug: 'vila-modelo-pr-2026',
+    titulo: `Concurso da Prefeitura de ${c.municipio} – ${c.uf}`,
+    nome: c.nome,
+    orgao: c.orgao,
+    banca: 'Banca Exemplo',
+    municipio: c.municipio,
+    uf: c.uf,
+    dataProva: c.dataProva,
+    diasParaProva: 33,
+    venda: 'vendendo' as const,
+    brasaoUrl: null,
+    inscricoes: null,
+    cargos: 2,
+    vagas: 2,
+    maiorSalario: 'R$ 5.000,00',
+  };
+}
+
 function meusConcursos() {
   const jaPagou = estado.seguidos.some((x) => x.acesso);
   const resumo = (c: (typeof CONCURSOS_MOCK)[number], preco: number, comDesconto: boolean) => ({
@@ -1914,6 +1964,9 @@ function meusConcursos() {
     diasParaProva: c.dataProva ? 33 : null,
     precoCentavos: preco,
     comDesconto,
+    titulo: `Concurso da Prefeitura de ${c.municipio} – ${c.uf}`,
+    brasaoUrl: null,
+    venda: 'vendendo' as const,
   });
   return {
     ativoId: estado.ativoId,
@@ -1924,6 +1977,7 @@ function meusConcursos() {
         cargo: null,
         acesso: x.acesso,
         ativo: x.id === estado.ativoId,
+        acessoAte: x.acesso ? '2027-11-30T02:59:59.999Z' : null,
       };
     }),
     disponiveis: CONCURSOS_MOCK.filter((c) => !estado.seguidos.some((x) => x.id === c.id)).map(

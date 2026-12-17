@@ -45,7 +45,12 @@ import {
   verificarConquistas,
 } from './progresso.js';
 import { pacoteDoConcurso, primeiraQueBasta, temasDoEditalNo } from '@fuse/shared/editais';
-import { assuntosForaDoCargo, focoDoCargo, provasDoCargo } from './foco.js';
+import {
+  assuntosForaDoCargo,
+  focoDoCargo,
+  provasDoCargo,
+  questoesNasOutrasProvas,
+} from './foco.js';
 import { carregarQuestoes, emOrdem, questaoVisivel } from './questoes.js';
 import { concursoDoUsuario, modoEdital } from './usuario.js';
 
@@ -105,12 +110,15 @@ function tempoGastoDe(s: Simulado): number {
   return Math.max(0, Math.min(fim.getTime(), s.terminaEm.getTime()) - s.iniciadoEm.getTime());
 }
 
-/** Assuntos que saem do simulado no modo edital (só aparecem em seções "Fora do edital"). */
 /** D72: cada lista de candidatas vem antes sem as questões a evitar; a original fica de reserva. */
-export function preferirSem(evitar: ReadonlySet<string> | undefined, listas: string[][]): string[][] {
+export function preferirSem(
+  evitar: ReadonlySet<string> | undefined,
+  listas: string[][],
+): string[][] {
   return evitar?.size ? listas.flatMap((l) => [l.filter((id) => !evitar.has(id)), l]) : listas;
 }
 
+/** Assuntos que saem do simulado no modo edital (só aparecem em seções "Fora do edital"). */
 async function assuntosForaDoEdital(db: Db, concursoId: string): Promise<string[]> {
   const rows = await db
     .select({
@@ -122,6 +130,99 @@ async function assuntosForaDoEdital(db: Db, concursoId: string): Promise<string[
     .where(eq(unidades.concursoId, concursoId))
     .groupBy(secoes.assuntoId);
   return rows.filter((r) => !r.dentro).map((r) => r.assuntoId);
+}
+
+/**
+ * O que o simulado do cargo usa: as candidatas, de onde elas vêm e a lista de cada bloco, na ordem de
+ * preferência. Separado de `criarSimulado` para a auditoria do concurso (D77) montar sem gravar.
+ */
+export async function planoDoSimulado(
+  db: Db,
+  cargo: typeof cargos.$inferSelect,
+  concurso: Awaited<ReturnType<typeof concursoDoUsuario>>,
+  edital: boolean,
+  evitar?: ReadonlySet<string>,
+) {
+  const fora = [
+    ...(edital && concurso ? await assuntosForaDoEdital(db, concurso.id) : []),
+    // D52: lei de outra cidade e autoral de outro cargo.
+    ...(await assuntosForaDoCargo(db, cargo.concursoId, cargo.nome)),
+  ];
+  const dist = edital
+    ? cargo.distribuicao
+    : {
+        ...DISTRIBUICAO_PADRAO,
+        ...(cargo.distribuicao.pesos ? { pesos: cargo.distribuicao.pesos } : {}),
+      };
+
+  const cands = await db
+    .select({
+      id: questoes.id,
+      slug: disciplinas.slug,
+      prova: questoes.provaOrigemId,
+      assunto: assuntos.slug,
+      assuntoId: questoes.assuntoId,
+    })
+    .from(questoes)
+    .innerJoin(disciplinas, eq(disciplinas.id, questoes.disciplinaId))
+    .innerJoin(assuntos, eq(assuntos.id, questoes.assuntoId))
+    .where(
+      and(
+        // D58: só as bancas do concurso do cargo.
+        questaoVisivel({ concursoId: cargo.concursoId }),
+        fora.length
+          ? sql`${questoes.assuntoId} <> all(${sql.raw(`'{${fora.join(',')}}'`)}::uuid[])`
+          : undefined,
+        sql`(${disciplinas.slug} <> 'especificos' or ${questoes.areas} @> array[${cargo.area}]::text[])`,
+      ),
+    )
+    // Ordem estável: o sorteio depende só do rng, não da ordem física das linhas.
+    .orderBy(asc(questoes.id));
+  // D46: as específicas saem das provas da profissão do cargo. D64: se não bastarem, entram as que o
+  // foco empresta (outros médicos, temas comuns) e só então, sem alternativa, a área inteira.
+  // Não depende do foco da trilha: cargo com as questões num tema só (ex.: Fonoaudiólogo) também usa.
+  // D52: a autoral (sem prova) já passou pelo filtro do assunto e conta como do cargo.
+  // D77: a questão vale pela prova principal e pelas outras provas em que caiu.
+  const listaProvas = await provasDoCargo(db, cargo.concursoId, cargo.nome);
+  const provas = new Set(listaProvas);
+  const daProfissaoPorLista = await questoesNasOutrasProvas(db, listaProvas);
+  const daProfissao = (c: (typeof cands)[number]) =>
+    c.prova === null || provas.has(c.prova) || daProfissaoPorLista.has(c.id);
+  const foco = await focoDoCargo(db, cargo, edital);
+  const [familia, daFamilia, comuns] = [
+    new Set(foco?.familia),
+    new Set(foco?.temasDaFamilia),
+    new Set(foco?.temasComuns),
+  ];
+  const familiaPorLista = await questoesNasOutrasProvas(db, foco?.familia ?? []);
+  const doFoco = (c: (typeof cands)[number]) =>
+    daProfissao(c) ||
+    comuns.has(c.assuntoId) ||
+    (daFamilia.has(c.assuntoId) && (familia.has(c.prova!) || familiaPorLista.has(c.id)));
+  // D54: cada bloco sorteia dos temas que o edital pede do cargo quando eles bastam.
+  const temas = temasDoEditalNo(pacoteDoConcurso(concurso?.slug), cargo.nome);
+  const porBloco: Partial<Record<SlugDisciplina, readonly string[]>> = {};
+  for (const b of ORDEM_BLOCOS) {
+    const doBloco = cands.filter((c) => c.slug === b);
+    const lista = new Set(temas?.[b] ?? []);
+    const doEdital = doBloco.filter((c) => lista.has(c.assunto));
+    const ids = (l: typeof cands) => l.map((c) => c.id);
+    porBloco[b] = primeiraQueBasta(
+      preferirSem(
+        evitar,
+        b === 'especificos'
+          ? [
+              ids(doEdital.filter(daProfissao)),
+              ids(doEdital.filter(doFoco)),
+              ids(doBloco.filter(doFoco)),
+              ids(doBloco),
+            ]
+          : [ids(doEdital), ids(doBloco)],
+      ),
+      dist[b],
+    );
+  }
+  return { porBloco, dist, cands, daProfissao, doFoco, foco };
 }
 
 export async function criarSimulado(
@@ -166,77 +267,7 @@ export async function criarSimulado(
         cargoId: 'Escolha um cargo do edital.',
       });
     }
-    const fora = [
-      ...(edital && concurso ? await assuntosForaDoEdital(db, concurso.id) : []),
-      // D52: lei de outra cidade e autoral de outro cargo.
-      ...(await assuntosForaDoCargo(db, cargo.concursoId, cargo.nome)),
-    ];
-    const dist = edital
-      ? cargo.distribuicao
-      : {
-          ...DISTRIBUICAO_PADRAO,
-          ...(cargo.distribuicao.pesos ? { pesos: cargo.distribuicao.pesos } : {}),
-        };
-
-    const cands = await db
-      .select({
-        id: questoes.id,
-        slug: disciplinas.slug,
-        prova: questoes.provaOrigemId,
-        assunto: assuntos.slug,
-        assuntoId: questoes.assuntoId,
-      })
-      .from(questoes)
-      .innerJoin(disciplinas, eq(disciplinas.id, questoes.disciplinaId))
-      .innerJoin(assuntos, eq(assuntos.id, questoes.assuntoId))
-      .where(
-        and(
-          // D58: só as bancas do concurso do cargo.
-          questaoVisivel({ concursoId: cargo.concursoId }),
-          fora.length
-            ? sql`${questoes.assuntoId} <> all(${sql.raw(`'{${fora.join(',')}}'`)}::uuid[])`
-            : undefined,
-          sql`(${disciplinas.slug} <> 'especificos' or ${questoes.areas} @> array[${cargo.area}]::text[])`,
-        ),
-      )
-      // Ordem estável: o sorteio depende só do rng, não da ordem física das linhas.
-      .orderBy(asc(questoes.id));
-    // D46: as específicas saem das provas da profissão do cargo. D64: se não bastarem, entram as que o
-    // foco empresta (outros médicos, temas comuns) e só então, sem alternativa, a área inteira.
-    // Não depende do foco da trilha: cargo com as questões num tema só (ex.: Fonoaudiólogo) também usa.
-    // D52: a autoral (sem prova) já passou pelo filtro do assunto e conta como do cargo.
-    const provas = new Set(await provasDoCargo(db, cargo.concursoId, cargo.nome));
-    const daProfissao = (c: (typeof cands)[number]) => c.prova === null || provas.has(c.prova);
-    const foco = await focoDoCargo(db, cargo, edital);
-    const [familia, daFamilia, comuns] = [
-      new Set(foco?.familia),
-      new Set(foco?.temasDaFamilia),
-      new Set(foco?.temasComuns),
-    ];
-    const doFoco = (c: (typeof cands)[number]) =>
-      daProfissao(c) ||
-      comuns.has(c.assuntoId) ||
-      (daFamilia.has(c.assuntoId) && familia.has(c.prova!));
-    // D54: cada bloco sorteia dos temas que o edital pede do cargo quando eles bastam.
-    const temas = temasDoEditalNo(pacoteDoConcurso(concurso?.slug), cargo.nome);
-    const porBloco: Partial<Record<SlugDisciplina, readonly string[]>> = {};
-    for (const b of ORDEM_BLOCOS) {
-      const doBloco = cands.filter((c) => c.slug === b);
-      const lista = new Set(temas?.[b] ?? []);
-      const doEdital = doBloco.filter((c) => lista.has(c.assunto));
-      const ids = (l: typeof cands) => l.map((c) => c.id);
-      porBloco[b] = primeiraQueBasta(
-        preferirSem(opcoes.evitar, b === 'especificos'
-          ? [
-              ids(doEdital.filter(daProfissao)),
-              ids(doEdital.filter(doFoco)),
-              ids(doBloco.filter(doFoco)),
-              ids(doBloco),
-            ]
-          : [ids(doEdital), ids(doBloco)]),
-        dist[b],
-      );
-    }
+    const { porBloco, dist } = await planoDoSimulado(db, cargo, concurso, edital, opcoes.evitar);
     const montagem = montarSimulado(porBloco, dist, deps.rng);
     if (!montagem.ok) {
       const falta = montagem.faltando

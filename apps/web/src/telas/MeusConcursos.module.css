@@ -121,3 +121,19 @@
   border: 1.5px solid var(--fa-line-forte);
   background: var(--fa-surface);
 }
+
+/* D77: brasão, título e a frase de confirmação do cargo */
+.titulo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.brasao {
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.confirmaCargo {
+  font-size: 14.5px;
+  font-weight: 600;
+  margin-top: 10px;
+}

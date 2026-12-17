@@ -1,8 +1,14 @@
 /** Dados que o comando `concurso:montar` da API grava ao abrir um concurso (D74). */
 import type { AreaCargo, Escolaridade } from '../dominio.js';
 import type { Profissao } from '../profissoes.js';
+import type { EditalPublico } from './editalPublico.js';
 
-export type PorBloco = { portugues: number; matematica: number; gerais: number; especificos: number };
+export type PorBloco = {
+  portugues: number;
+  matematica: number;
+  gerais: number;
+  especificos: number;
+};
 
 export interface CargoDaMontagem {
   nome: string;
@@ -25,6 +31,8 @@ export interface MontagemConcurso {
   dataProva: string;
   links: { titulo: string; url: string }[];
   cargos: CargoDaMontagem[];
+  /** D77: o edital público (página do concurso); vai para `concursos.edital`. */
+  edital?: EditalPublico;
 }
 
 /** Um cargo do edital numa linha só (D75): código, dados do quadro e de onde vêm as questões. */
@@ -45,7 +53,9 @@ type Textos = Readonly<Record<string, string>>;
 /** Matéria que a prova não tem fica com 0 questão (o peso tem de ser positivo, mas não é usado). */
 export function montarCargo<P extends string>(
   c: Omit<CargoDoEdital<P>, 'codigo' | 'profissoes'>,
-  provas: Readonly<Record<P, Readonly<Partial<Record<keyof PorBloco, { questoes: number; peso: number }>>>>>,
+  provas: Readonly<
+    Record<P, Readonly<Partial<Record<keyof PorBloco, { questoes: number; peso: number }>>>>
+  >,
   comuns: Textos,
   especificos: string,
 ): CargoDaMontagem {

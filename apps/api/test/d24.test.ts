@@ -45,6 +45,8 @@ beforeAll(async () => {
   });
   expect(r.statusCode, r.body).toBe(200);
   siqueiraId = r.json().concurso.id;
+  // D77: só vende o concurso `vendendo` (decisão do superadmin).
+  await t.db.update(schema.concursos).set({ venda: 'vendendo' }).where(eq(schema.concursos.id, siqueiraId));
   expect((await t.chamar('adminConcursoAtualizar', { cookie: adm.cookie, params: { id: siqueiraId }, corpo: { ativo: true } })).statusCode).toBe(200);
 }, 120_000);
 afterAll(() => t.fechar());
