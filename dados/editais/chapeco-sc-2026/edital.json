@@ -1,0 +1,1078 @@
+{
+  "slug": "chapeco-sc-2026",
+  "pasta": "chapeco2026",
+  "constante": "CHAPECO",
+  "municipio": "Chapecó",
+  "uf": "SC",
+  "ano": 2026,
+  "camara": false,
+  "banca": "Objetiva",
+  "dataProva": "2027-02-14",
+  "cadastroReserva": true,
+  "orgao": "Município de Chapecó/SC",
+  "numero": "Concurso Público nº 003/2026, Edital nº 001/2026",
+  "publicacao": "2026-11-25",
+  "regime": "Estatutário, conforme item 2.2.",
+  "validade": "Até 2 anos da publicação da homologação final, prorrogável por mais 2 anos, conforme item 9.2.",
+  "links": [
+    {
+      "titulo": "Página do concurso no Instituto Objetiva",
+      "url": "https://concursos.objetivas.com.br/informacoes/2650/"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-11-25",
+      "texto": "Publicação do edital."
+    },
+    {
+      "inicio": "2026-11-25",
+      "fim": "2026-12-01",
+      "texto": "Impugnação do edital, das 10h do primeiro dia às 10h do último dia."
+    },
+    {
+      "inicio": "2026-12-07",
+      "texto": "Abertura das inscrições às 13h."
+    },
+    {
+      "inicio": "2026-12-07",
+      "fim": "2026-12-09",
+      "texto": "Inscrição e solicitação de isenção da taxa, das 13h do primeiro dia às 13h do último dia."
+    },
+    {
+      "inicio": "2026-12-18",
+      "texto": "Resultado preliminar das solicitações de isenção.",
+      "provavel": true
+    },
+    {
+      "inicio": "2026-12-21",
+      "fim": "2026-12-23",
+      "texto": "Recursos contra o resultado preliminar das solicitações de isenção, de 00h01 do primeiro dia às 23h59 do último dia.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-01-05",
+      "texto": "Resultado definitivo das solicitações de isenção após recursos.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-01-07",
+      "texto": "Encerramento das inscrições às 13h."
+    },
+    {
+      "inicio": "2027-01-07",
+      "texto": "Último dia para pagamento da taxa de inscrição, em horário bancário."
+    },
+    {
+      "inicio": "2027-01-19",
+      "texto": "Homologação preliminar das inscrições.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-01-20",
+      "fim": "2027-01-22",
+      "texto": "Recursos contra a homologação preliminar das inscrições, de 00h01 do primeiro dia às 23h59 do último dia.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-02-05",
+      "texto": "Homologação definitiva das inscrições e convocação para a prova objetiva, com data, local e horário.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-02-14",
+      "texto": "Aplicação da prova objetiva.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-02-15",
+      "texto": "Divulgação do gabarito preliminar a partir das 14h.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-02-16",
+      "fim": "2027-02-18",
+      "texto": "Recursos contra o gabarito preliminar e vista online da prova padrão, de 00h01 do primeiro dia às 23h59 do último dia.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-03-02",
+      "texto": "Divulgação do gabarito definitivo e do resultado preliminar da prova objetiva.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-03-03",
+      "fim": "2027-03-05",
+      "texto": "Recursos contra o resultado preliminar da prova objetiva e vista digitalizada do cartão de respostas, de 00h01 do primeiro dia às 23h59 do último dia.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-03-10",
+      "texto": "Resultado definitivo da prova objetiva e convocação para a prova prática. A partir desta data, divulgação das informações de eventual sorteio de desempate dos cargos sem segunda etapa; a classificação final poderá ser divulgada junto ao resultado definitivo quando dispensado o sorteio.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-03-28",
+      "texto": "Aplicação da prova prática.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-04-06",
+      "texto": "Resultado preliminar da prova prática.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-04-07",
+      "fim": "2027-04-09",
+      "texto": "Recursos contra o resultado preliminar da prova prática e vista online das provas, de 00h01 do primeiro dia às 23h59 do último dia.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-04-14",
+      "texto": "Data a partir da qual poderão ser divulgadas informações sobre eventual sorteio de desempate dos cargos com segunda etapa, conforme referência 4 do cronograma.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-04-16",
+      "texto": "Resultado definitivo da prova prática após recursos. Sorteios de desempate, classificações finais e homologação final têm datas a definir; a classificação poderá ser divulgada junto ao resultado definitivo quando dispensado o sorteio, e a homologação poderá acompanhar a classificação ou ocorrer posteriormente.",
+      "provavel": true
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-12-07",
+    "fim": "2027-01-07"
+  },
+  "provas": [
+    {
+      "nivel": "fundamental",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 6,
+          "valor": 0.3,
+          "total": 1.8
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 6,
+          "valor": 0.3,
+          "total": 1.8
+        },
+        {
+          "nome": "Legislação",
+          "questoes": 12,
+          "valor": 0.6,
+          "total": 7.2
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 16,
+          "valor": 1.2,
+          "total": 19.2
+        }
+      ]
+    },
+    {
+      "nivel": "demais",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 6,
+          "valor": 1,
+          "total": 6
+        },
+        {
+          "nome": "Raciocínio Lógico",
+          "questoes": 6,
+          "valor": 1,
+          "total": 6
+        },
+        {
+          "nome": "Legislação",
+          "questoes": 18,
+          "valor": 2,
+          "total": 36
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 20,
+          "valor": 2.6,
+          "total": 52
+        }
+      ]
+    }
+  ],
+  "notaMinima": "50% ou mais da nota final da prova objetiva, conforme item 6.2.2: 15 pontos para Operador de Máquinas e 50 pontos para os demais cargos.",
+  "retificacoes": [
+    {
+      "data": "2026-12-11",
+      "titulo": "Edital nº 001-A/2026 – Correção do Edital de Abertura das Inscrições",
+      "resumo": "Altera o valor inicial do cargo de Engenheiro de Segurança do Trabalho, no item 2.1, de R$ 8.569,58 para R$ 12.600,00. A data de assinatura foi corrigida para dezembro pela errata de 14/12/2026."
+    },
+    {
+      "data": "2026-12-14",
+      "titulo": "Errata ao Edital nº 001-A/2026",
+      "resumo": "Corrige o mês da data do Edital nº 001-A/2026: onde constava novembro, passa a constar dezembro."
+    }
+  ],
+  "cargos": [
+    {
+      "codigo": 101,
+      "nome": "Assistente Social",
+      "nivel": "superior",
+      "vagas": 3,
+      "vagasTexto": "03+CR",
+      "salario": "R$ 5.978,40",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Assistente Social"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "social_juridico",
+      "profissoes": [
+        "servico_social"
+      ],
+      "especificos": "1. Fundamentos do Serviço Social: Fundamentos históricos, teórico-metodológicos e ético-políticos do Serviço Social. Questão social, desigualdades, direitos e políticas sociais. Dimensões teórico-metodológica, ético-política e técnico-operativa da profissão. 2. Instrumentalidade e Atuação Profissional: Estudo social, entrevistas, visitas domiciliares, relatórios, laudos, pareceres e registros profissionais. Orientação, acompanhamento e encaminhamento de usuários e famílias. Instrumentos e técnicas de intervenção profissional. Família, território, interdisciplinaridade e intersetorialidade. 3. Serviço Social na Saúde: Sistema Único de Saúde (SUS). Atenção Primária à Saúde (APS) e Redes de Atenção à Saúde (RAS). Determinantes sociais da saúde e acesso a direitos. Parâmetros do CFESS para atuação na política de saúde. Saúde mental, violências e continuidade do cuidado. Trabalho multiprofissional, articulação intersetorial, participação comunitária e controle social. 4. Política de Assistência Social: Sistema Único de Assistência Social (SUAS). Proteção social básica e especial. CRAS, CREAS, PAIF, PAEFI e Serviços de Convivência e Fortalecimento de Vínculos. Benefícios socioassistenciais, Benefício de Prestação Continuada (BPC), Cadastro Único e programas de transferência de renda. Vigilância socioassistencial, diagnóstico socioterritorial, indicadores, monitoramento e avaliação. Controle social, financiamento e gestão da política de assistência social. 5. Serviço Social na Educação: Fundamentos, competências e atribuições do Serviço Social na educação. Política pública de educação e organização da educação básica. Acesso, permanência e inclusão escolar. Relação entre escola, família e comunidade. Infrequência e evasão escolar. Expressões da questão social no cotidiano escolar. Acompanhamento e orientação de estudantes e famílias. Mediação de conflitos, convivência escolar e fortalecimento de vínculos. Planejamento de projetos, trabalho multiprofissional e articulação com a rede de proteção social. Prevenção de violências e promoção de direitos no ambiente escolar. Subsídios CFESS 2026 para atuação na Educação Básica pública. 6. Direitos Sociais e Proteção Social: Direitos humanos e cidadania. Proteção social de crianças e adolescentes, pessoas idosas, pessoas com deficiência, mulheres e demais grupos em situação de vulnerabilidade social. Educação inclusiva e acessibilidade. Enfrentamento da violência, negligência, abandono, discriminação e exclusão social. Escuta especializada e proteção de crianças e adolescentes vítimas ou testemunhas de violência. Redes de proteção e garantia de direitos. 7. Políticas Públicas e Trabalho Intersetorial: Políticas públicas de saúde, assistência social, educação e habitação. Relação entre Estado, sociedade e políticas sociais. Família, comunidade e território. Trabalho em rede e articulação entre serviços públicos. Participação social, fortalecimento da cidadania e acesso a direitos. Atuação interdisciplinar e intersetorial. 8. Gestão, Planejamento e Pesquisa em Serviço Social: Planejamento, elaboração, execução, monitoramento e avaliação de programas e projetos sociais. Pesquisa social, diagnóstico socioterritorial e indicadores sociais. Estudos das condições de vida da população. Gestão de serviços e benefícios sociais. Supervisão de estágio em Serviço Social. Trabalho em equipes multiprofissionais. 9. Atendimento Social e Intervenção Profissional: Acolhimento, orientação e acompanhamento de indivíduos e famílias. Atendimento a pessoas em situação de vulnerabilidade e risco social. Encaminhamento à rede de serviços. Reabilitação e inclusão social. Ações socioeducativas e mobilização comunitária. 10. Código de Ética Profissional. 11. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 193 a 232). - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 10.741/2003 - Estatuto da Pessoa Idosa. - BRASIL. Lei nº 11.340/2006 - Lei Maria da Penha. - BRASIL. Lei nº 12.288/2010 - Estatuto da Igualdade Racial. - BRASIL. Lei nº 13.935/2019 - Prestação de Serviços de Psicologia e de Serviço Social nas Redes Públicas de Educação Básica. - BRASIL. Lei nº 9.394/1996 - Lei de Diretrizes e Bases da Educação Nacional. - BRASIL. Lei nº 13.431/2017 - Sistema de Garantia de Direitos da Criança e do Adolescente Vítima ou Testemunha de Violência. - BRASIL. Lei nº 8.662/1993 - Regulamentação da Profissão de Assistente Social. - BRASIL. Lei nº 8.742/1993 - Lei Orgânica da Assistência Social (LOAS). - BRASIL. Decreto nº 11.016/2022 - Cadastro Único para Programas Sociais do Governo Federal. - BRASIL. Decreto nº 6.307/2007 - Benefícios Eventuais. - BRASIL. Resolução CNAS nº 145/ 2004 - Política Nacional de Assistência Social (PNAS). - BRASIL. Resolução CNAS nº 33/2012 - Norma Operacional Básica do Sistema Único de Assistência Social (NOB/SUAS). - BRASIL. Resolução CNAS nº 109/2009 - Tipificação Nacional de Serviços Socioassistenciais."
+    },
+    {
+      "codigo": 201,
+      "nome": "Atendente de Consultório Dentário",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01+CR",
+      "salario": "R$ 3.587,82",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Ensino Médio completo, Curso específico e habilitação legal para o exercício da profissão de Auxiliar de Saúde Bucal, nos termos da Lei Federal nº 11.889/2008"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_medio",
+      "profissoes": [
+        "saude_bucal"
+      ],
+      "especificos": "1. Higiene Bucal e Prevenção: Técnicas de escovação dentária e uso do fio dental. Placa bacteriana e cálculo dental. Cárie dentária e doenças periodontais: causas e prevenção. Uso do flúor e métodos preventivos de saúde bucal. 2. Atendimento e Rotinas do Consultório: Recepção e preparação do paciente. Comunicação e atendimento ao público. Preenchimento de fichas clínicas e organização de prontuários. Controle de arquivos e registros de atendimento. Noções de controle financeiro do consultório. 3. Instrumentais Odontológicos: Identificação, classificação e finalidade dos principais instrumentos odontológicos. Instrumentos utilizados em exames clínicos, restaurações e procedimentos básicos. Organização de bandejas e técnicas de instrumentação. Isolamento relativo e absoluto do campo operatório. 4. Materiais Odontológicos: Identificação, classificação e utilização dos principais materiais odontológicos. Materiais restauradores, de moldagem e de uso preventivo. Noções básicas de manipulação, armazenamento e conservação dos materiais. 5. Radiologia e Moldagem Odontológica: Tipos de radiografias intraorais. Revelação, fixação e montagem de radiografias convencionais. Tipos e seleção de moldeiras odontológicas. Materiais de moldagem. Manipulação do gesso odontológico e confecção de modelos. 6. Biossegurança e Manutenção do Consultório: Limpeza, desinfecção e esterilização de instrumentos e superfícies. Uso de equipamentos de proteção individual (EPIs). Prevenção da contaminação cruzada. Descarte de resíduos odontológicos. Limpeza, conservação e manutenção básica de equipamentos e do ambiente de trabalho. 7. Saúde Bucal Coletiva: Ações de promoção e prevenção em saúde bucal. Educação em saúde bucal. Noções de organização do atendimento odontológico no SUS. Atuação do atendente em programas de saúde bucal e trabalho em equipe. 8. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde. - BRASIL. Resolução RDC nº 222/2018 - Boas Práticas de Gerenciamento dos Resíduos de Serviços de Saúde."
+    },
+    {
+      "codigo": 102,
+      "nome": "Cirurgião Dentista",
+      "nivel": "superior",
+      "vagas": 31,
+      "vagasTexto": "31+CR",
+      "salario": "R$ 5.258,17",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Cirurgião Dentista"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "odontologia"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Odontologia: 1. Saúde bucal coletiva e níveis de prevenção. 2. Biossegurança em Odontologia. 3. Radiologia: técnica radiológica; interpretação radiográfica; anatomia radiográfica. 4. Cariologia: etiopatogenia, prevenção, diagnóstico e tratamento da cárie dental. 5. Dentística: semiologia, diagnóstico e tratamento das doenças do complexo dentinorradicular; proteção do complexo frequência pulpar; materiais restauradores; técnicas de restauração. 6. Periodontia: anatomia do periodonto; tecidos periodontais; prevenção, semiologia, diagnóstico clínico; exames complementares aplicados ao diagnóstico das doenças periodontais; e tratamentos em periodontia; cirurgia periodontal; periodontia médica; epidemiologia. 7. Endodontia: alterações pulpares e periapicais, semiologia, diagnóstico e tratamento; tratamentos conservadores da polpa; traumatismo alvéolo‐ dentário. 8. Urgências em Odontologia: trauma dental; hemorragia; pericoronarite, abscessos dento‐alveolares; pulpite; alveolite. 9. Estomatologia: semiologia, semiotécnica, diagnóstico, tratamento e prevenção das afecções de tecidos moles e duros; lesões cancerizáveis; semiologia, semiotécnica, diagnóstico, prevenção e tratamento de neoplasias malignas e benignas da cabeça e pescoço; patologia oral; Atenção à saúde de pessoas com necessidades especiais. Atendimento de pacientes com doenças sistêmicas crônicas. Atendimento de pacientes com coagulopatias hereditárias. Atendimento de pacientes grávidas. 10. Prótese: diagnóstico, planejamento e tratamento. 11. Cirurgia: princípios cirúrgicos, planejamento e técnicas cirúrgicas, frequência e complicações. 12. Anestesiologia: técnicas anestésicas intrabucais; anatomia aplicada à anestesiologia; farmacologia dos anestésicos locais; acidentes e complicações em anestesia odontológica. 13. Prevenção: fluorterapia; toxologia do flúor; Fluorose: diagnóstico e tratamento. 14. Farmacologia Odontológica: Farmacologia e Terapêutica Medicamentosa. 15. Odontopediatria: práticas preventivas em odontopediatria; dentística voltada para a odontopediatria: semiologia, diagnóstico e tratamento; proteção do complexo dentinopulpar; materiais restauradores; técnica de restauração atraumática. 3. Código de Ética Profissional. 4. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 103,
+      "nome": "Contador",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01+CR",
+      "salario": "R$ 5.947,46",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Contador"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "administrativo",
+      "profissoes": [
+        "contabilidade"
+      ],
+      "especificos": "1. Contabilidade Pública: Conceituação, objeto, objetivos, regime contábil e campo de aplicação. Patrimônio Público: composição, ativo, passivo e saldo patrimonial. Variações Patrimoniais: qualitativas e quantitativas; receita e despesa sob o enfoque patrimonial; resultado patrimonial. Mensuração de ativos e passivos. Plano de Contas Aplicado ao Setor Público (PCASP) - vigente. Receita e despesa pública: conceito, classificação econômica, etapas e estágios. Receitas e despesas orçamentárias e extraorçamentárias. Demonstrações Contábeis Aplicadas ao Setor Público: Balanço Orçamentário, Balanço Financeiro, Balanço Patrimonial, Demonstração das Variações Patrimoniais e Notas Explicativas. Relatório Resumido da Execução Orçamentária (RREO) e Relatório de Gestão Fiscal (RGF). Execução orçamentária e financeira. Manual de Contabilidade Aplicada ao Setor Público (MCASP) - vigente. 2. Administração Financeira e Orçamentária: Orçamento público: conceito, tipos, técnicas e princípios orçamentários. Ciclo e processo orçamentário. Plano Plurianual (PPA), Lei de Diretrizes Orçamentárias (LDO) e Lei Orçamentária Anual (LOA). Elaboração, aprovação, execução e avaliação do orçamento público. Classificações orçamentárias: institucional, funcional e programática. Estrutura programática. Créditos ordinários e adicionais. Programação e execução orçamentária e financeira. Receita pública: conceito, classificações e estágios. Despesa pública: conceito, classificações e estágios. Restos a pagar e despesas de exercícios anteriores. Responsabilidade na gestão fiscal, limites de despesas, endividamento e transparência fiscal. 3. Auditoria e Controladoria: Conceitos e objetivos da auditoria. Auditoria interna, externa e fiscal: conceitos, objetivos, formas de atuação, responsabilidades e atribuições. Procedimentos e normas de auditoria. Planejamento e execução dos trabalhos de auditoria. Testes de auditoria. Estudo e avaliação do sistema contábil e de controles internos. Aplicação dos procedimentos de auditoria. Documentação e evidências de auditoria. Continuidade operacional da entidade. Relatórios e tipos de opinião do auditor. Fraudes e erros. Auditoria das contas de resultado: receitas, despesas e custos. Controle interno e externo no setor público. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 145 a 181). - BRASIL. Emenda constitucional 109/2021. - BRASIL. Lei Complementar nº 101/2000 - Lei de Responsabilidade Fiscal. - BRASIL. Lei nº 8.429/1992 - Improbidade Administrativa. - BRASIL. Lei nº 4.320/1964 - Normas Gerais de Direito Financeiro. - BRASIL. Lei nº 14.133/2021 - Lei de Licitações e Contratos Administrativos. - BRASIL. Lei Complementar nº 123/2006 - Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte. - CFC. NBC TSP - do Setor Público - Normas Brasileiras de Contabilidade Aplicadas ao Setor Público."
+    },
+    {
+      "codigo": 202,
+      "nome": "Cuidador Social",
+      "nivel": "medio",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 3.136,83",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Ensino Médio completo"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "social_juridico",
+      "profissoes": [
+        "educador_social"
+      ],
+      "especificos": "1. Assistência Social e Acolhimento Institucional: Sistema Único de Assistência Social (SUAS). Proteção Social Especial de Média e Alta Complexidade. Modalidades e funcionamento dos serviços de acolhimento. Rede socioassistencial e encaminhamento aos serviços de proteção social. 2. Cuidados Básicos e Higiene: Técnicas de higiene pessoal e bucal. Banho, troca de roupas e fraldas. Cuidados com alimentação, hidratação, sono e repouso. Auxílio na locomoção e nas atividades da vida diária. Organização e higienização dos ambientes. Cuidados com pessoas em situação de dependência. 3. Cuidados com Diferentes Públicos: Noções de desenvolvimento infantil e infantojuvenil. Cuidados com pessoas idosas e pessoas com deficiência. Prevenção de quedas e acidentes. Identificação de sinais de violência, negligência, abandono e maus-tratos. Acolhimento de mulheres em situação de violência. Respeito à diversidade, acessibilidade e autonomia dos usuários. 4. Atividades Socioeducativas e Convivência: Atividades lúdicas, recreativas e educativas. Jogos e brincadeiras adequados às diferentes faixas etárias. Estímulo à socialização, memória, coordenação motora e autonomia. Fortalecimento dos vínculos familiares e comunitários. Organização de atividades individuais e coletivas. 5. Atendimento e Rotinas de Trabalho: Técnicas de acolhimento, escuta e comunicação. Manejo de conflitos e situações de agitação. Organização da rotina diária dos usuários. Registros de atendimentos e ocorrências. Trabalho em equipe. Ética, sigilo e atendimento humanizado. 6. Biossegurança e Primeiros Socorros: Higienização das mãos. Limpeza e desinfecção de ambientes e materiais. Uso de equipamentos de proteção individual (EPIs). Prevenção de doenças transmissíveis. Noções de primeiros socorros em casos de quedas, ferimentos, queimaduras, engasgos, desmaios e convulsões. Acionamento dos serviços de emergência. 3. Normas Legais: - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 10.741/2003 - Estatuto da Pessoa Idosa. - BRASIL. Lei nº 13.431/2017 - Sistema de Garantia de Direitos da Criança e do Adolescente Vítima ou Testemunha de Violência. - BRASIL. Resolução CNAS nº 33/2012 - Norma Operacional Básica do Sistema Único de Assistência Social (NOB/SUAS). - BRASIL. Resolução CNAS nº 145/ 2004 - Política Nacional de Assistência Social (PNAS). - BRASIL. Resolução CNAS nº 109/2009 - Tipificação Nacional de Serviços Socioassistenciais. - BRASIL. Resolução Conjunta CNAS/CONANDA nº 1/2009 - Orientações Técnicas para Serviços de Acolhimento para Crianças e Adolescentes."
+    },
+    {
+      "codigo": 104,
+      "nome": "Enfermeiro",
+      "nivel": "superior",
+      "vagas": 5,
+      "vagasTexto": "05+CR",
+      "salario": "R$ 7.284,30",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Enfermeiro"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "enfermagem"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunologia e imunizações. Vacinas: tipos, calendários, conservação, armazenamento e administração. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Fundamentos e Procedimentos de Enfermagem: Procedimentos e técnicas de enfermagem: sondagens, curativos e cuidados gerais. Anamnese e exame físico. Administração de medicamentos: vias de administração, preparo, diluição e cálculo de doses. Sistematização da Assistência de Enfermagem (SAE). Processo de Enfermagem. Consulta de Enfermagem. Classificação Internacional para a Prática de Enfermagem (CIPE). Segurança do paciente. 3. Urgência e Emergência: Suporte Básico de Vida (SBV). Parada cardiorrespiratória (PCR). Reanimação cardiopulmonar (RCP). Assistência de enfermagem ao paciente crítico. 4. Saúde da Mulher e Enfermagem Gineco-Obstétrica: Exame preventivo do câncer do colo do útero: coleta de material citopatológico. Assistência de enfermagem em ginecologia e obstetrícia. Planejamento reprodutivo. Dispositivo intrauterino (DIU) e implante contraceptivo subdérmico (Implanon): indicações, contraindicações, procedimentos e cuidados de enfermagem. Pré-natal e assistência ao parto. 5. Assistência de Enfermagem nos Ciclos de Vida: Saúde da criança, do adolescente, da mulher, do homem e da pessoa idosa. Principais patologias e procedimentos. Necessidades biopsicossociais do indivíduo nas diferentes faixas etárias. Promoção, recuperação e reabilitação da saúde. Farmacologia. Doenças clínicas. 6. Enfermagem Clínica e Saúde Mental: Assistência de enfermagem nas infecções sexualmente transmissíveis (ISTs), HIV/AIDS, tuberculose, hanseníase, diabetes mellitus, hipertensão arterial e desnutrição infantil. Enfermagem em saúde mental. Prevenção e controle de infecções. 7. Gestão e Planejamento em Enfermagem: Gestão dos serviços de enfermagem. Planejamento e gestão em saúde. Organização, supervisão e avaliação da assistência de enfermagem. Dimensionamento de pessoal. 8. Código de Ética Profissional. 9. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. Lei nº 7.498/1986 - Regulamentação do exercício da enfermagem. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde. - BRASIL. Portaria nº 2.616/1998 - Diretrizes e normas para o controle de infecção hospitalar."
+    },
+    {
+      "codigo": 105,
+      "nome": "Engenheiro de Segurança do Trabalho",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01+CR",
+      "salario": "R$ 12.600,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Engenheiro de Segurança do Trabalho"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "administrativo",
+      "profissoes": [
+        "engenharia_civil"
+      ],
+      "especificos": "1. Segurança e Saúde no Trabalho: Fundamentos de segurança e saúde no trabalho. Gestão de Segurança, Saúde e Meio Ambiente. Higiene ocupacional. Toxicologia ocupacional. Fisiologia do trabalho. Ergonomia e Análise Ergonômica do Trabalho. Avaliação Ergonômica Preliminar. Organização dos Serviços Especializados em Segurança e em Medicina do Trabalho (SESMT). Comissão Interna de Prevenção de Acidentes e de Assédio (CIPA). Programas de prevenção, capacitação e treinamentos. 2. Gerenciamento de Riscos Ocupacionais: Gerenciamento de Riscos Ocupacionais (GRO). Programa de Gerenciamento de Riscos (PGR): inventário de riscos ocupacionais e plano de ação. Identificação de perigos, avaliação e classificação de riscos ocupacionais. Fatores de risco físicos, químicos, biológicos, ergonômicos, psicossociais relacionados ao trabalho e de acidentes. Hierarquia das medidas de prevenção. Técnicas de análise de riscos: Análise Preliminar de Riscos, Análise de Modos de Falha e Efeitos, HAZOP e Árvore de Falhas. Investigação e análise de acidentes e doenças relacionadas ao trabalho. Prevenção e controle de perdas. 3. Higiene Ocupacional e Medidas de Proteção: Avaliação qualitativa e quantitativa das exposições ocupacionais. Limites de tolerância e níveis de ação. Insalubridade e periculosidade. Medidas de proteção coletiva e individual. Equipamentos de Proteção Individual (EPI) e Equipamentos de Proteção Coletiva (EPC). Normas de Higiene Ocupacional (NHO) da Fundacentro. Controle da exposição a agentes nocivos. 4. Segurança em Instalações, Obras e Equipamentos: Segurança em máquinas e equipamentos. Instalações e serviços em eletricidade. Transporte, movimentação e armazenamento de materiais. Segurança em obras e canteiros de construção. Trabalho em altura e espaços confinados. Segurança no manuseio e armazenamento de produtos químicos e inflamáveis. Prevenção e proteção contra incêndios. Sistemas de combate a incêndio, sinalização de emergência e rotas de fuga. Plano de Prevenção e Proteção Contra Incêndio (PPCI). 5. Documentação Técnica, Projetos e Auditoria: Inspeções e auditorias de segurança. Elaboração de laudos, pareceres e relatórios técnicos. Laudo Técnico das Condições Ambientais do Trabalho (LTCAT). Perfil Profissiográfico Previdenciário (PPP). Projetos e sistemas de segurança do trabalho. Leitura e interpretação de projetos técnicos. Recomendações Técnicas de Procedimentos (RTP) aplicáveis. Avaliação de conformidade e medidas corretivas e preventivas. 6. Normas ABNT NBRs em suas versões vigentes, atualizadas ou corrigidas: NBR 9077:2025 (Projeto de saídas de emergência). NBR 12693:2021 (Sistemas de proteção por extintores de incêndio). NBR 16820:2022 (Sistemas de sinalização de emergência). NBR 13714:2000 (Sistemas de hidrantes e de mangotinhos para combate a incêndio). NBR 12235:1992 (Armazenamento de resíduos sólidos perigosos - Procedimento). NBR 11174:1990 (Armazenamento de resíduos classes II - não inertes e III - inertes - Procedimento). 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Normas Regulamentadoras vigentes (NR 01 a 38). - BRASIL. Decreto-Lei nº 5.452/1943 - Consolidação das Leis do Trabalho - Capítulo V - Da Segurança e da Medicina do Trabalho. - BRASIL. Lei nº 13.425/2017 - Diretrizes Gerais sobre Medidas de Prevenção e Combate a Incêndio e a Desastres em Estabelecimentos, Edificações e Áreas de Reunião de Público."
+    },
+    {
+      "codigo": 106,
+      "nome": "Farmacêutico",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02+CR",
+      "salario": "R$ 9.857,85",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Farmacêutico"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "farmacia"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Farmácia clínica e atenção farmacêutica: Conceitos. Assistência Farmacêutica no SUS. Assistência Farmacêutica na Atenção Básica. Ciclo da Assistência Farmacêutica. Medicamentos Estratégicos. Uso racional de medicamentos. Medicamentos de Dispensação Excepcional. Protocolos Clínicos e Diretrizes Terapêuticas Demandas Judiciais na Assistência Farmacêutica. Relação Nacional de Medicamentos (RENAME). Medicamentos e insumos. Serviços farmacêuticos na atenção básica à saúde. Acompanhamento farmacoterapêutico. Semiologia Farmacêutica. Consulta farmacêutica. A oferta de medicamentos. Adesão ao tratamento. Monitorizações da farmacoterapia. 3. Farmacotécnica de produtos não estéreis: Análise de formulações. Manipulação de fórmulas magistrais e oficinais. Estabilidade de formulações extemporâneas. Unitarização de medicamentos sólidos e líquidos. Controle de qualidade. 4. Farmacotécnica de produtos estéreis: reconstituição, diluição e estabilidade de medicamentos injetáveis. Unitarização e fracionamento para dispensação por dose unitária. Preparo de soluções para nutrição parenteral e outras formulações de grande volume. Controle microbiológico, controle de qualidade. Manipulação de quimioterápicos antineoplásicos. Validação de processos. 5. Farmacodinâmica: Vias de administração de medicamentos. Mecanismos de ação dos fármacos. Interação medicamentosa. Fatores que interferem na ação dos fármacos. Efeitos colaterais e reações adversas. Alergia, tolerância e intoxicação. Utilizações de medicamentos em populações especiais: neonatos, crianças, gestantes, idosos. Utilizações de medicamentos em condições especiais: insuficiência renal, hepática, cardiovascular e respiratória. 6. Farmacocinética: Conceitos gerais. Parâmetros farmacocinéticos. Metabolismos de medicamentos. Margens terapêuticas. Posologias. Fatores que alteram a farmacocinética. Monitorizações de fármacos na prática clínica. Metodologias de monitorização. 7. Farmacoepidemiologia: Farmacovigilância e estudos de utilização de medicamentos. 8. Farmacoeconomia: Conceitos gerais. Análise custo- benefício, custo-utilidade e customização. 9. Seleção de medicamentos: Conceitos. Padronização de medicamentos. 10. Gestão em farmácia: Gestão de estoque: aquisição, armazenamento e controle de produtos farmacêuticos. Sistemas informatizados de controle de estoque. Gestão da farmácia hospitalar. Sistema de distribuição de medicamentos: coletivo, individualizado e dose unitária. 11. Análises clínicas e laboratoriais: Princípios, técnicas e interpretação de exames hematológicos, bioquímicos, imunológicos, microbiológicos, parasitológicos e toxicológicos. 12. Biossegurança. 13. Código de Ética Profissional. 14. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde. - BRASIL. Resolução nº 338/2004 - Política Nacional de Assistência Farmacêutica – PNAF. - BRASIL. Portaria nº 3.916/1998 - Política Nacional de Medicamentos - PNM. - BRASIL. Anvisa. Portaria nº 344/1998 - Regulamento Técnico sobre substâncias e medicamentos sujeitos a controle especial. - BRASIL. Anvisa. Resolução-RDC nº 67/2007 - Boas Práticas de Manipulação de Preparações Magistrais e Oficinais para Uso Humano em Farmácias. - BRASIL. Anvisa. Resolução-RDC Nº 1.000/2025 - Requisitos de controle para Notificações de Receita, Receitas de Controle Especial e Receitas sujeitas à retenção emitidas em meio eletrônico."
+    },
+    {
+      "codigo": 107,
+      "nome": "Fisioterapeuta",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02+CR",
+      "salario": "R$ 5.978,40",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Fisioterapeuta"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "fisioterapia"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Fisioterapia: Anatomia e fisiologia dos sistemas cardiovascular, respiratório, neurológico, renal e endócrino. Neurofisiologia: contração muscular, receptores musculares e tendinosos, articulares e labirínticos; tônus e postura. Biomecânica e cinesiologia: análise de movimentos. Desenvolvimento neuropsicomotor normal e patológico. Fisioterapia em pneumologia, geriatria e cardiologia. Conhecimentos de clínica relacionadas às patologias cardiorrespiratórias, neurológicas, pediátricas, geriátricas e traumato-ortopédicas. Avaliação fisioterapêutica, raciocínio clínico e prescrição em fisioterapia nos diferentes níveis de atenção à saúde. Fisioterapia aplicada ao sistema musculoesquelético. Fisioterapia hospitalar. Fisioterapia em Saúde Coletiva. Métodos, técnicas e recursos terapêuticos utilizados na fisioterapia e aplicação a casos clínicos, em diferentes fases do ciclo vital. Atenção à saúde das pessoas com deficiências. Órteses e próteses, tecnologias assistivas. Níveis de atenção em saúde e a prática fisioterapêutica. Fisioterapia e a interdisciplinaridade. Classificação internacional de funcionalidade, incapacidade e saúde. 3. Código de Ética Profissional. 4. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 108,
+      "nome": "Fonoaudiólogo",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02+CR",
+      "salario": "R$ 2.989,20",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Fonoaudiólogo"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "fonoaudiologia"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Fonoaudiologia: 1. Desenvolvimento da comunicação, linguagem e fala. 2. Diagnóstico e intervenção fonoaudiológica junto aos recém-nascidos de risco para o desenvolvimento neuropsicomotor. 3. Avaliação audiológica do recém-nascido, da criança, do adolescente e do adulto. 4. Triagem auditiva. 5. Programas de conservação auditiva. 6. Deficiência auditiva: classificação, diagnóstico diferencial, indicação, adaptação de próteses auditivas e reabilitação. 7. Avaliação e tratamento de doença mental infantil, do sistema estomatognático e das fissuras labiopalatinas. 8. Alterações de fala e linguagem oral e/ou escrita, alterações da voz. 9. Alterações da fluência. 10. Atuação fonoaudiológica junto ao idoso. 11. Atuação fonoaudiológica nos diversos meios sociais: creche, escola, comunidade, entre outros. 12. Saúde vocal. 13. Inclusão social e escolar da pessoa com deficiência e/ou doença mental. 14. Desenvolvimento da linguagem oral e escrita. 15. Fisiologia da Fonação: processo de aquisição, percepção e produção dos sons da fala. 16. Fisiologia da audição: patologias, exames audiológicos, próteses auditivas e implantes cocleares. 17. Intervenção fonoaudiológica nos distúrbios da comunicação. 18. Trabalho em equipe multi e interdisciplinar. 19. Planejamento e programas preventivos. 20. Fonoaudiologia hospitalar. 21. Programas fonoaudiólogos de triagem. 22. Seleção e adaptação de próteses auditivas. 23. Avaliação clínica, exames complementares e intervenção fonoaudiológica. 24. Transtornos do neurodesenvolvimento e comunicação (TEA e TDAH, deficiência intelectual, transtornos do desenvolvimento da linguagem e da comunicação). 25. Comunicação Aumentativa e Alternativa (CAA). 26. Processamento Auditivo Central (PAC). 27. Disfagia e alterações da deglutição. 28 Fonoaudiologia neurológica e gerontológica. 3. Código de Ética Profissional. 4. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 10.741/2003 - Estatuto da Pessoa Idosa. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 109,
+      "nome": "Médico Cardiologista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 12.799,55",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Cardiologista"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Fundamentos de anatomia, fisiologia, fisiopatologia e semiologia cardiovascular; eletrocardiografia, eletrofisiologia e métodos diagnósticos invasivos e não invasivos em cardiologia; cardiopatias isquêmicas e síndromes coronarianas agudas; hipertensão arterial sistêmica e estratificação de risco cardiovascular; insuficiência cardíaca aguda e crônica, choque cardiogênico, arritmias cardíacas e distúrbios da condução; valvopatias e doença reumática; miocardiopatias, miocardites, endocardites e pericardiopatias; doenças da aorta e grandes vasos, incluindo aneurismas e dissecções; cardiopatias congênitas; hipertensão pulmonar, cor pulmonale e doenças do coração direito; manifestações cardiovasculares de doenças sistêmicas; dor torácica e emergências cardiovasculares; tumores e traumas cardíacos; farmacologia e terapêutica cardiovascular; hemodinâmica, cateterismo e cardiologia intervencionista; prevenção, reabilitação, epidemiologia cardiovascular. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 110,
+      "nome": "Médico Cirurgião Vascular",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 12.799,55",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Cirurgião Vascular"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Anatomia e fisiologia dos sistemas arterial, venoso e linfático; hemodinâmica e fisiopatologia das doenças vasculares; hemostasia, coagulação e trombofilias; semiologia e diagnóstico vascular; métodos diagnósticos invasivos e não invasivos, incluindo ultrassonografia Doppler, dúplex scan, angiografia, angiotomografia e angiorressonância; doenças arteriais, incluindo doença arterial obstrutiva periférica, isquemia aguda e crônica dos membros, aterosclerose, trombose e embolia arterial; aneurismas, pseudoaneurismas e dissecções arteriais; doenças das artérias carótidas, renais e viscerais; doenças venosas, incluindo insuficiência venosa crônica, varizes, trombose venosa profunda e superficial, tromboembolismo venoso e síndrome pós-trombótica; doenças linfáticas, linfedema, malformações e tumores vasculares; diagnóstico e tratamento clínico, cirúrgico e endovascular das doenças vasculares; cirurgia vascular convencional, incluindo acessos vasculares, suturas, anastomoses, enxertos e reconstruções vasculares; endarterectomias, trombectomias, embolectomias e derivações arteriais; tratamento cirúrgico de aneurismas e doenças venosas; cirurgia endovascular, incluindo angioplastias, implante de stents e endopróteses, trombólise, trombectomia e embolização terapêutica; acessos vasculares para hemodiálise, confecção e manutenção de fístulas arteriovenosas e cateteres vasculares; complicações dos acessos vasculares; urgências e emergências vasculares, incluindo trauma vascular, isquemia aguda de membros, hemorragias, rupturas arteriais e síndrome compartimental; feridas vasculares, úlceras arteriais, venosas e neuropáticas e pé diabético; desbridamentos, curativos, tratamento de infecções, amputações e reabilitação; avaliação pré-operatória, risco cirúrgico e cuidados perioperatórios; antiagregação plaquetária, anticoagulação, trombólise e terapia compressiva; prevenção de eventos tromboembólicos e manejo das complicações perioperatórias; proteção radiológica, uso de meios de contraste e segurança do paciente em cirurgia vascular. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 111,
+      "nome": "Médico Clínico Geral",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 25.599,11",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Clínica Médica: Epidemiologia clínica, medicina preventiva e social, medicina ambulatorial, anatomia e fisiologia humana, semiologia, propedêutica médica, abordagem geral do paciente, anamnese, exame físico, investigação diagnóstica, exames complementares, farmacologia, toxicologia e patologia clínica. Promoção da saúde, prevenção, rastreamento, cuidados paliativos e medicina ambulatorial; urgências e emergências clínicas, suporte avançado de vida, choque, sepse e terapia intensiva; doenças cardiovasculares, incluindo hipertensão arterial, insuficiência cardíaca, síndromes coronarianas agudas, arritmias, valvopatias e doenças vasculares; doenças respiratórias, incluindo insuficiência respiratória, asma, DPOC, pneumonias, tromboembolismo pulmonar e doenças pleurais; doenças gastroenterológicas e hepatológicas, incluindo hemorragia digestiva, hepatopatias, pancreatites e doenças intestinais; nefrologia, incluindo injúria renal aguda, doença renal crônica e distúrbios hidroeletrolíticos e ácido-base; endocrinologia e metabolismo, incluindo diabetes mellitus, doenças da tireoide, adrenal, hipófise e distúrbios metabólicos; hematologia, incluindo anemias, coagulopatias, doenças hemorrágicas e trombóticas; reumatologia, incluindo doenças autoimunes sistêmicas e vasculites; infectologia, incluindo infecções comunitárias e hospitalares, antibioticoterapia e infecções em imunossuprimidos; neurologia clínica, incluindo cefaleias, epilepsia, AVC, demências e doenças neuromusculares; geriatria, incluindo síndrome da fragilidade, quedas, delirium e multimorbidade; oncologia clínica, incluindo síndromes paraneoplásicas e complicações clínicas do câncer; dermatologia, toxicologia e manifestações sistêmicas de doenças multissistêmicas. 3. Código de Ética Profissional. 4. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 112,
+      "nome": "Médico Dermatologista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 12.799,55",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Dermatologista"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Anatomia, fisiologia e imunologia da pele e anexos; semiologia dermatológica; propedêutica e métodos diagnósticos em dermatologia, incluindo dermatoscopia, micologia, testes cutâneos, biópsia e dermatopatologia; dermatoses inflamatórias e imunológicas; dermatites e eczemas; urticária, farmacodermias e reações cutâneas adversas; doenças eritematodescamativas; doenças bolhosas; doenças do tecido conjuntivo e vasculites cutâneas; doenças infectoparasitárias da pele, incluindo infecções bacterianas, virais, fúngicas e sexualmente transmissíveis; hanseníase; acne, rosácea e doenças das glândulas sebáceas; tricologia e doenças dos cabelos; onicopatias; genodermatoses; dermatoses pediátricas e geriátricas; dermatoses ocupacionais; manifestações cutâneas de doenças sistêmicas; dermatoses em imunossuprimidos; tumores benignos e malignos da pele; câncer da pele e dermato-oncologia; nevos e melanoma; cirurgia dermatológica; criocirurgia, eletrocirurgia, laser e outros procedimentos dermatológicos; cosmiatria e dermatologia estética; fotobiologia, fototerapia e fotoproteção; terapêutica tópica, sistêmica e imunobiológica em dermatologia; urgências dermatológicas. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 113,
+      "nome": "Médico do Trabalho",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 25.599,11",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico do Trabalho"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Atenção integral à saúde dos trabalhadores em nível individual e coletivo; promoção, proteção, vigilância e recuperação da saúde do trabalhador; urgências e emergências médicas relacionadas ao trabalho; estudo do trabalho, processo de trabalho e seus impactos sobre saúde e ambiente; legislação trabalhista, previdenciária, securitária e normas regulamentadoras aplicadas à saúde do trabalhador; epidemiologia, bioestatística e indicadores de saúde ocupacional; políticas, organização e gestão em saúde e segurança do trabalhador; absenteísmo, presenteísmo e análise do perfil de saúde dos trabalhadores; higiene ocupacional; toxicologia ocupacional; ergonomia e organização do trabalho; saúde ambiental e suas inter- relações com a saúde do trabalhador; doenças relacionadas ao trabalho e doenças ocupacionais prevalentes; acidentes de trabalho, análise de acidentes e prevenção de agravos; perícia médica, nexo causal e capacidade laborativa; reabilitação, readaptação e retorno ao trabalho; saúde mental e psicodinâmica do trabalho; ciências sociais e sociologia do trabalho; promoção da saúde nos ambientes laborais; programas de prevenção e vigilância em saúde ocupacional; responsabilidade civil e criminal na prática da Medicina do Trabalho. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde. - BRASIL. Decreto-Lei nº 5.452/1943 - Consolidação das Leis do Trabalho. - BRASIL. Decreto nº 3.048/1999 - Regulamento da Previdência Social. - BRASIL. Normas Regulamentadoras de Segurança e Saúde no Trabalho - NRs."
+    },
+    {
+      "codigo": 114,
+      "nome": "Médico Endocrinologista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 12.799,55",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Endocrinologista"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Fisiologia, fisiopatologia e regulação hormonal; biologia molecular e genética aplicada à endocrinologia; semiologia endocrinológica; propedêutica laboratorial e métodos diagnósticos em endocrinologia; endocrinologia molecular e investigação hormonal; diabetes mellitus e suas complicações agudas e crônicas; obesidade, síndrome metabólica e dislipidemias; distúrbios do metabolismo ósseo e mineral, incluindo osteoporose; doenças da tireoide; doenças das paratireoides e distúrbios do cálcio e fósforo; doenças hipotálamo-hipofisárias; doenças das adrenais; endocrinologia gonadal, reprodução e diferenciação sexual; distúrbios do crescimento e desenvolvimento puberal; endocrinologia da gestação; endocrinologia do envelhecimento; neuroendocrinologia; tumores endócrinos e neoplasias endócrinas múltiplas; endocrinologia oncológica; emergências endócrino metabólicas; terapêutica clínica e farmacológica em endocrinologia; nutrição e metabolismo energético. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 115,
+      "nome": "Médico Endocrinologista Pediátrico",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 12.799,55",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Endocrinologista Pediátrico"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Anatomia, fisiologia e fisiopatologia das glândulas endócrinas; regulação hormonal e desenvolvimento do sistema endócrino na infância e adolescência; semiologia e diagnóstico endocrinológico pediátrico; avaliação antropométrica, crescimento e desenvolvimento puberal, curvas de crescimento, idade óssea e estágios de Tanner; exames laboratoriais, testes hormonais e métodos de imagem em endocrinologia pediátrica; distúrbios do crescimento, baixa e alta estatura, deficiência do hormônio de crescimento e alterações do crescimento associadas a doenças crônicas e síndromes genéticas; indicações e acompanhamento da terapia com hormônio de crescimento; distúrbios da puberdade, incluindo puberdade precoce e atrasada, telarca e adrenarca precoces, ginecomastia e hipogonadismo; distúrbios do desenvolvimento e diferenciação sexual, hirsutismo e síndrome dos ovários policísticos; diabetes mellitus tipos 1 e 2 na infância e adolescência, diagnóstico, tratamento, insulinoterapia, monitorização glicêmica e sistemas de infusão contínua de insulina; hipoglicemia, cetoacidose diabética e complicações do diabetes; doenças da tireoide, incluindo hipotireoidismo congênito e adquirido, hipertireoidismo, tireoidites, nódulos e neoplasias tireoidianas; doenças hipotalâmicas e hipofisárias, hipopituitarismo, deficiências hormonais, diabetes insípido central, síndrome da secreção inapropriada do hormônio antidiurético e tumores hipotalâmico-hipofisários; doenças das glândulas adrenais, incluindo hiperplasia adrenal congênita, insuficiência adrenal, síndrome de Cushing e distúrbios da produção de corticosteroides e mineralocorticoides; hipertensão arterial de origem endócrina e supressão adrenal relacionada à corticoterapia; obesidade infantil e adolescente, obesidade genética e sindrômica, resistência à insulina, síndrome metabólica e dislipidemias; distúrbios do metabolismo do cálcio, fósforo e vitamina D; doenças das paratireoides, raquitismo, osteoporose e doenças ósseas metabólicas, incluindo osteogênese imperfeita, hipofosfatasia e raquitismo hipofosfatêmico; alterações endócrinas associadas às síndromes de Turner, Noonan, Silver-Russell, McCune-Albright e Down; síndromes poliendócrinas autoimunes, neoplasias endócrinas múltiplas e doenças endócrinas hereditárias e raras; triagem neonatal de doenças endócrinas, incluindo hipotireoidismo congênito e hiperplasia adrenal congênita; emergências endócrinas pediátricas, incluindo crise adrenal, síndrome perdedora de sal, hipoglicemia grave, cetoacidose diabética, crise tireotóxica e coma mixedematoso; terapêutica hormonal e farmacológica das doenças endócrinas pediátricas; acompanhamento de doenças endócrinas crônicas. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 116,
+      "nome": "Médico ESF",
+      "nivel": "superior",
+      "vagas": 5,
+      "vagasTexto": "05+CR",
+      "salario": "R$ 25.599,11",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Princípios e atributos da Medicina de Família e Comunidade; Método Clínico Centrado na Pessoa (MCCP), relação médico-paciente, comunicação clínica e decisão compartilhada; abordagem familiar e comunitária; gestão da clínica, coordenação do cuidado, medicina baseada em evidências e prevenção quaternária; promoção da saúde, níveis de prevenção e hábitos de vida saudáveis; prevenção de fatores de risco cardiovascular; rastreamento populacional e diagnóstico precoce, incluindo cânceres do colo do útero, mama e colorretal, hipertensão arterial, diabetes mellitus e osteoporose; sobrediagnóstico e sobretratamento; Programa Nacional de Imunizações (PNI), calendário vacinal e imunização de grupos especiais; profilaxia pós-exposição e eventos adversos pós-vacinação; diagnóstico, prevenção e tratamento das doenças infecciosas prevalentes, incluindo tuberculose, hanseníase, HIV/AIDS, hepatites virais e infecções sexualmente transmissíveis; vigilância epidemiológica e notificação compulsória; saúde da mulher, atenção ginecológica e obstétrica, planejamento reprodutivo e contracepção; pré-natal de risco habitual, intermediário e alto risco, intercorrências gestacionais e cuidados no puerpério; climatério, menopausa, sangramento uterino anormal e rastreamento ginecológico; saúde da criança e do adolescente, puericultura, crescimento e desenvolvimento infantil, transtornos do neurodesenvolvimento, aleitamento materno e alimentação complementar; doenças prevalentes na infância, incluindo infecções respiratórias, otites, asma, diarreia e desidratação; prevenção de acidentes, violência e negligência infantil; diagnóstico, estratificação de risco e tratamento das doenças crônicas prevalentes, incluindo hipertensão arterial, diabetes mellitus, dislipidemias, obesidade, síndrome metabólica, asma, doença pulmonar obstrutiva crônica (DPOC), insuficiência cardíaca, hipotireoidismo e doença renal crônica; doenças gastrointestinais, dermatológicas, neurológicas, musculoesqueléticas e osteoarticulares prevalentes na APS; saúde mental, diagnóstico e manejo da depressão, ansiedade, transtorno bipolar e outros transtornos mentais; uso e dependência de álcool, tabaco e outras substâncias psicoativas, abstinência e desintoxicação; avaliação do risco de suicídio; atenção psicossocial, matriciamento e Rede de Atenção Psicossocial (RAPS), incluindo Centros de Atenção Psicossocial (CAPS) e Serviços Residenciais Terapêuticos; saúde da pessoa idosa, avaliação geriátrica ampla, fragilidade, quedas, demências, polifarmácia e iatrogenias; avaliação funcional, cuidados paliativos, controle da dor, atenção domiciliar e apoio aos cuidadores; urgências e emergências na APS, incluindo dor torácica, síndrome coronariana aguda, acidente vascular cerebral, anafilaxia, crise asmática, insuficiência respiratória, hipoglicemia, convulsões e parada cardiorrespiratória; suporte básico de vida, atendimento inicial ao trauma e emergências psiquiátricas e obstétricas; atenção à saúde de populações vulneráveis, incluindo pessoas em situação de rua, povos indígenas, migrantes, refugiados, apátridas e pessoas privadas de liberdade; equidade, determinantes sociais da saúde e abordagem das situações de violência; anamnese, exame físico e interpretação de exames laboratoriais, eletrocardiográficos e de imagem; procedimentos ambulatoriais de baixa complexidade, pequenas cirurgias, suturas, curativos, drenagens e retirada de corpos estranhos; coleta de citopatológico e inserção de dispositivo intrauterino; indicações, contraindicações e complicações dos procedimentos clínicos e cirúrgicos ambulatoriais. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 117,
+      "nome": "Médico Gastroenterologista",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02+CR",
+      "salario": "R$ 12.799,55",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Gastroenterologista"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Anatomia, fisiologia e fisiopatologia do aparelho digestivo; semiologia e propedêutica em gastroenterologia; métodos diagnósticos laboratoriais, funcionais, endoscópicos e de imagem em doenças do aparelho digestivo; doenças do esôfago, estômago e duodeno; doenças intestinais, incluindo intestino delgado, cólon, reto e canal anal; doenças funcionais e distúrbios da motilidade gastrointestinal; doenças inflamatórias intestinais; doenças infecciosas do trato gastrointestinal; hemorragia digestiva; doenças do fígado, vias biliares e pâncreas; hepatopatias agudas e crônicas; cirrose e suas complicações; hipertensão portal; insuficiência hepática; pancreatites aguda e crônica; doenças biliares; neoplasias do aparelho digestivo; manifestações gastrointestinais de doenças sistêmicas; nutrição em gastroenterologia; urgências e emergências gastroenterológicas; terapêutica clínica em gastroenterologia; prevenção e rastreamento em gastroenterologia; endoscopia digestiva. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 118,
+      "nome": "Médico Ginecologista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 12.799,55",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Ginecologista e Obstetra"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "ginecologia",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Atenção à saúde e cuidados com a gravidez e suas complicações no período pré-natal, intra-parto e puerperal, incluindo gestação de baixo e alto risco, avaliação fetal, aleitamento materno e banco de leite humano; cuidados perioperatórios; desordens do assoalho pélvico; massas pélvicas e tumores de ovário; dor pélvica aguda e crônica; contracepção, planejamento familiar e reprodução assistida; sangramento uterino anormal; infecções em ginecologia e obstetrícia; condições e patologias relacionadas à ginecologia endócrina; controle do câncer de colo uterino; patologias mamárias benignas e malignas; urgências e emergências em ginecologia e obstetrícia, incluindo doença trofoblástica gestacional e violência sexual; desordens não originárias do aparelho reprodutor; prevenção e rastreamento em ginecologia e obstetrícia. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 119,
+      "nome": "Médico Infectologista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 12.799,55",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Infectologista"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Microbiologia, imunologia, virologia, bacteriologia, micologia e parasitologia médica; epidemiologia, fisiopatologia, mecanismos de transmissão e resposta imunológica às doenças infecciosas e parasitárias; semiologia e diagnóstico clínico, sindrômico e etiológico das doenças infecciosas; métodos diagnósticos laboratoriais, microbiológicos, sorológicos, moleculares e de imagem; coleta e interpretação de exames microbiológicos e do líquido cefalorraquidiano; infecções bacterianas, incluindo tuberculose, hanseníase, meningites, pneumonias, endocardites e infecções urinárias, gastrointestinais, osteoarticulares, de pele e partes moles; infecções virais, incluindo HIV/AIDS, hepatites virais, arboviroses, influenza, COVID-19 e herpesvírus; infecções fúngicas superficiais, sistêmicas e oportunistas, incluindo candidíase, aspergilose e criptococose; doenças parasitárias, incluindo toxoplasmose, leishmaniose, doença de Chagas, malária e helmintíases; infecções sexualmente transmissíveis, diagnóstico, tratamento e prevenção; profilaxia pré e pós-exposição ao HIV; farmacologia e terapêutica antimicrobiana, incluindo antibacterianos, antivirais, antifúngicos e antiparasitários; resistência microbiana e uso racional de antimicrobianos; infecções oportunistas e doenças infecciosas em pacientes imunossuprimidos, transplantados e oncológicos; infecções relacionadas à assistência à saúde (IRAS), prevenção, diagnóstico e controle; biossegurança, precauções e isolamento; vigilância epidemiológica, sistemas de informação em saúde e notificação compulsória; investigação e controle de surtos, epidemias e emergências em saúde pública; Regulamento Sanitário Internacional e comunicação de risco; Programa Nacional de Imunizações (PNI), calendário vacinal e imunização de grupos especiais; profilaxia de doenças infecciosas e eventos adversos pós-vacinação; urgências e emergências em infectologia, incluindo sepse, choque séptico, meningites, encefalites, infecções graves e insuficiência respiratória de origem infecciosa. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 120,
+      "nome": "Médico Neurologista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 12.799,55",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Neurologista"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Neuroanatomia, neurofisiologia, neuroquímica, neurogenética, semiologia e propedêutica neurológica; métodos diagnósticos em neurologia, incluindo neuroimagem, neurofisiologia clínica, líquor e testes complementares; cefaleias e algias craniofaciais; doenças cerebrovasculares; epilepsias e estado de mal epiléptico; distúrbios do movimento; doenças desmielinizantes e neuroimunológicas; doenças neuromusculares e da junção neuromuscular; neuropatias periféricas; doenças infecciosas do sistema nervoso; doenças neurodegenerativas e demências; distúrbios cognitivos, comportamentais e neuropsiquiátricos; distúrbios do sono; doenças medulares; tumores do sistema nervoso; traumatismo cranioencefálico e raquimedular; urgências e emergências neurológicas; reabilitação neurológica; cuidados paliativos em neurologia; neurologia ambulatorial. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 121,
+      "nome": "Médico Neuropediatra",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 12.799,55",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Neuropediatra"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Neurodesenvolvimento normal e patológico; neuroanatomia, neurofisiologia, neurogenética e neurometabolismo aplicados à infância; semiologia e propedêutica neurológica neonatal, pediátrica e do adolescente; métodos diagnósticos em neurologia pediátrica, incluindo neuroimagem, eletroencefalografia, eletroneuromiografia, polissonografia, líquor, testes genéticos e metabólicos; atraso do desenvolvimento neuropsicomotor, deficiência intelectual e transtornos do neurodesenvolvimento; epilepsias e síndromes epilépticas, estado de mal epiléptico e eventos paroxísticos não epilépticos; cefaleias e síndromes dolorosas; doenças cerebrovasculares; doenças neuromusculares, neuropatias periféricas e doenças da junção neuromuscular; distúrbios do movimento; doenças desmielinizantes, inflamatórias e autoimunes do sistema nervoso; neuroinfecções; doenças neurodegenerativas, neurometabólicas e mitocondriais; malformações do sistema nervoso central; paralisia cerebral e encefalopatias crônicas não progressivas; traumatismo cranioencefálico e raquimedular; tumores do sistema nervoso; distúrbios do sono; alterações cognitivas, comportamentais e regressão do desenvolvimento; urgências e emergências em neurologia pediátrica; neurologia neonatal e fetal; reabilitação neurológica; cuidados paliativos; transição do cuidado para a vida adulta. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 122,
+      "nome": "Médico Ortopedista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 12.799,55",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Ortopedista"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Anatomia, biomecânica, fisiologia musculoesquelética, semiologia e propedêutica ortopédica; métodos diagnósticos clínicos, laboratoriais e de imagem em ortopedia e traumatologia; princípios de trauma, fraturas, luxações, lesões ligamentares, tendíneas, musculares e nervosas; traumatologia do adulto e da criança; ortopedia pediátrica; deformidades congênitas e adquiridas; infecções osteoarticulares; doenças metabólicas, inflamatórias, degenerativas e tumorais do sistema musculoesquelético; coluna vertebral; ombro e cotovelo; mão; quadril; joelho; perna, tornozelo e pé; medicina esportiva; amputações, órteses, próteses e reabilitação; princípios de tratamento conservador e cirúrgico, incluindo imobilizações E redução; urgências e emergências em ortopedia e traumatologia; complicações pós-traumáticas e pós-operatórias. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 123,
+      "nome": "Médico Otorrinolaringologista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 12.799,55",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Otorrinolaringologista"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Anatomia, fisiologia, semiologia e propedêutica em otorrinolaringologia; métodos diagnósticos clínicos, laboratoriais, endoscópicos, audiológicos, vestibulares e de imagem; doenças do ouvido externo, médio e interno, incluindo otites, perdas auditivas, zumbido, vertigem e paralisia facial; otoneurologia, audiologia e reabilitação auditiva; doenças do nariz, cavidades paranasais e base anterior do crânio, incluindo rinopatias, rinossinusites, epistaxe e trauma nasal; doenças da cavidade oral, faringe e laringe, incluindo disfagia, disfonia e distúrbios respiratórios obstrutivos do sono; doenças das glândulas salivares; doenças cervicais relacionadas à especialidade; otorrinolaringologia pediátrica; alergia em otorrinolaringologia; urgências e emergências em otorrinolaringologia; trauma em otorrinolaringologia; tumores benignos e malignos em cabeça e pescoço de manejo otorrinolaringológico; procedimentos ambulatoriais; reabilitação, seguimento pós-operatório. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 124,
+      "nome": "Médico Pediatra",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 12.799,55",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Pediatra"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "pediatria",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Crescimento e desenvolvimento da criança e do adolescente; neonatologia, incluindo assistência ao recém-nascido de baixo, médio e alto risco; aleitamento materno; promoção da saúde, prevenção de doenças e imunizações; atenção primária, secundária e terciária em pediatria; puericultura e orientação nutricional; doenças prevalentes na infância e adolescência; urgência, emergência e reanimação pediátrica e neonatal; cuidados ambulatoriais; interpretação de exames laboratoriais e de imagem; genética, biologia molecular e doenças complexas; saúde mental, distúrbios do comportamento e adolescência; violência, vitimização e uso de drogas; trauma pediátrico; cuidados pré e pós-operatórios; cuidados paliativos e terminalidade; procedimentos pediátricos não invasivos. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 125,
+      "nome": "Médico Pneumologista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 12.799,55",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Pneumologista"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Anatomia, fisiologia, fisiopatologia, semiologia e propedêutica respiratória; métodos diagnósticos em pneumologia, incluindo provas de função pulmonar, broncoscopia, gasometria, polissonografia e métodos de imagem; infecções respiratórias e tuberculose; doenças obstrutivas das vias aéreas, incluindo asma e DPOC; doenças intersticiais pulmonares; doenças pleurais; doenças da circulação pulmonar, incluindo tromboembolismo pulmonar e hipertensão pulmonar; insuficiência respiratória aguda e crônica; oxigenoterapia e reabilitação pulmonar; distúrbios respiratórios do sono; tabagismo; doenças ocupacionais e ambientais do aparelho respiratório; doenças pulmonares imunológicas e inflamatórias; neoplasias torácicas; bronquiectasias, fibrose cística e supurações pulmonares; urgências e emergências em pneumologia; acompanhamento do transplante pulmonar. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 126,
+      "nome": "Médico Pneumologista Infantil",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 12.799,55",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Pneumologista Infantil"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Anatomia, fisiologia, desenvolvimento e fisiopatologia do sistema respiratório na infância e adolescência; semiologia e propedêutica respiratória pediátrica; métodos diagnósticos em pneumologia pediátrica, incluindo provas de função pulmonar, espirometria, broncoscopia, gasometria, polissonografia e métodos de imagem; doenças respiratórias neonatais, prematuridade e displasia broncopulmonar; malformações congênitas das vias aéreas e dos pulmões; doenças respiratórias obstrutivas, incluindo asma, asma grave, sibilância recorrente e bronquiolite; infecções respiratórias pediátricas, pneumonias, tuberculose e outras micobacterioses; fibrose cística, bronquiectasias e discinesia ciliar primária; doenças pulmonares intersticiais e doenças respiratórias genéticas e raras; doenças pleurais, atelectasias e hemorragias pulmonares; doenças vasculares pulmonares e hipertensão pulmonar; aspiração de corpo estranho e síndromes aspirativas; manifestações respiratórias de doenças sistêmicas, oncológicas e imunodeficiências; distúrbios respiratórios do sono; insuficiência respiratória aguda e crônica; oxigenoterapia; suporte ventilatório domiciliar; farmacologia e terapêutica das doenças respiratórias pediátricas, incluindo inaloterapia, broncodilatadores, corticosteroides, antimicrobianos e imunobiológicos; avaliação funcional e testes de capacidade física; fisioterapia e reabilitação pulmonar; prevenção de doenças respiratórias, imunizações e controle de fatores ambientais; urgências e emergências respiratórias pediátricas; tratamento de doenças pulmonares avançadas e acompanhamento do transplante pulmonar. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 127,
+      "nome": "Médico Proctologista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 12.799,55",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Proctologista"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Anatomia, fisiologia e fisiopatologia do intestino delgado, cólon, reto, canal anal e assoalho pélvico; mecanismos da defecação e continência fecal; semiologia e diagnóstico das doenças anorretais e colorretais; exame proctológico, toque retal e avaliação funcional anorretal; métodos diagnósticos em coloproctologia, incluindo anuscopia, retossigmoidoscopia, colonoscopia, tomografia computadorizada, ressonância magnética, ultrassonografia anorretal, manometria anorretal e defecografia; procedimentos endoscópicos diagnósticos e terapêuticos, incluindo biópsias, polipectomias, dilatações e tratamento endoscópico de lesões colorretais; doenças anorretais benignas, incluindo doença hemorroidária, fissuras anais, fístulas anais, abscessos anorretais, estenoses anais, plicomas e doença pilonidal; infecções anorretais, condilomas e outras doenças sexualmente transmissíveis com manifestações anorretais; prolapso retal e mucoso; distúrbios funcionais intestinais, incluindo constipação intestinal, síndrome do intestino irritável, incontinência fecal e distúrbios da evacuação; disfunções do assoalho pélvico, incluindo retocele, intussuscepção retal e enterocele; doença inflamatória intestinal, incluindo doença de Crohn e retocolite ulcerativa, tratamento clínico e cirúrgico; doença diverticular dos cólons e suas complicações; megacólon chagásico e outras alterações da motilidade colônica; neoplasias benignas e malignas do cólon, reto e canal anal; pólipos colorretais, síndromes hereditárias e rastreamento do câncer colorretal; diagnóstico, estadiamento e tratamento do câncer colorretal e anal, incluindo cirurgia, quimioterapia e radioterapia; tumores e lesões da região pré-sacral; complicações das ostomias; urgências e emergências coloproctológicas, incluindo obstrução intestinal, perfuração colônica, hemorragia digestiva baixa, diverticulite complicada, megacólon tóxico, volvo de sigmoide e infecções anorretais graves; cuidados paliativos em doenças colorretais avançadas. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 128,
+      "nome": "Médico Psiquiatra",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 12.799,55",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Psiquiatra"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: História clínica, exame psíquico, psicopatologia, neurociências, genética, neuroimagem e métodos complementares aplicados à psiquiatria; relação médico- paciente-familiar, entrevista psiquiátrica, ética, deontologia e política de saúde mental; diagnóstico, diagnóstico diferencial, prevenção, promoção da saúde, reabilitação e tratamento das doenças ou transtornos mentais nas diferentes faixas etárias; psicofarmacologia e plano terapêutico; emergências psiquiátricas, incluindo comportamento suicida, agitação psicomotora, violência e toxicologia; interconsulta psiquiátrica e psiquiatria de ligação; psicoterapias, incluindo psicodinâmica, cognitivo-comportamental, interpessoal, de grupo, família, casal, ludoterapia, intervenções breves e entrevista motivacional; transtornos mentais da infância e adolescência; transtornos por uso de substâncias; psicogeriatria; transtornos alimentares; transtornos de personalidade, do desenvolvimento, relacionados à identidade de gênero, comportamento sexual e transtornos mentais orgânicos; transtornos do sono; psiquiatria da mulher e transtornos relacionados ao ciclo reprodutivo feminino; eletroconvulsoterapia e neuromodulação; novas tecnologias em psiquiatria. 3. Código de Ética Profissional. 4. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde. - BRASIL. Decreto nº 9.761/2019 - Política Nacional sobre Drogas."
+    },
+    {
+      "codigo": 129,
+      "nome": "Médico Reumatologista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 12.799,55",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Reumatologista"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Anatomia, fisiologia, bioquímica, histologia e biomecânica do sistema musculoesquelético; fundamentos de imunologia, genética e biologia molecular das doenças reumáticas e autoimunes sistêmicas; fisiopatologia da dor, inflamação e autoimunidade; epidemiologia das doenças reumatológicas; semiologia e diagnóstico das doenças do aparelho locomotor; exames laboratoriais, hematológicos, bioquímicos, imunológicos e histopatológicos em reumatologia; métodos diagnósticos por imagem, incluindo radiografia, ultrassonografia, tomografia computadorizada, ressonância magnética e medicina nuclear; densitometria óssea, eletroneuromiografia e capilaroscopia; análise do líquido sinovial e sinovianálise; artrocentese e infiltrações intra-articulares e periarticulares; doenças autoimunes sistêmicas, incluindo lúpus eritematoso sistêmico, esclerose sistêmica, doença mista do tecido conjuntivo, síndrome de Sjögren, doença de Behçet e síndrome dos anticorpos antifosfolípides; artrite reumatoide e outras artrites inflamatórias; espondiloartrites e doenças relacionadas; vasculites sistêmicas; miopatias inflamatórias; febre reumática; doenças articulares degenerativas, incluindo osteoartrite; artrites microcristalinas, incluindo gota e doença por deposição de cristais de pirofosfato de cálcio; artrites infecciosas; doenças reumáticas de partes moles e síndromes dolorosas musculoesqueléticas; fibromialgia e síndromes de dor crônica; doenças da coluna vertebral; doenças osteometabólicas, incluindo osteoporose, doença de Paget e osteonecrose; displasias ósseas e articulares; amiloidose, sarcoidose e doenças sistêmicas com manifestações musculoesqueléticas; neoplasias articulares e diagnóstico diferencial das lesões osteoarticulares; doenças reumáticas da infância e adolescência; terapêutica das doenças reumatológicas, incluindo anti-inflamatórios, corticosteroides, imunossupressores, medicamentos modificadores do curso da doença e imunobiológicos; indicações, contraindicações, monitorização e efeitos adversos dos tratamentos reumatológicos; urgências e emergências reumatológicas; prevenção de complicações, reabilitação e manejo das limitações funcionais do aparelho locomotor; abordagem multidisciplinar das doenças reumáticas; cuidados paliativos em doenças reumatológicas avançadas; assistência farmacêutica e acesso a medicamentos especializados. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 130,
+      "nome": "Médico Urologista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 12.799,55",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Urologista"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: Semiologia e propedêutica médica. Anamnese, exame físico e avaliação clínica. Métodos de investigação diagnóstica, indicação e interpretação de exames laboratoriais e complementares. Diagnóstico e diagnóstico diferencial das principais doenças e agravos. Farmacologia clínica e terapêutica medicamentosa. Manejo ambulatorial de condições agudas e crônicas. Monitoramento clínico, acompanhamento longitudinal e avaliação da resposta terapêutica. Prevenção de complicações, medidas de reabilitação e educação em saúde. Identificação de sinais de alerta, avaliação inicial de urgências e critérios de referência e contrarreferência para outros níveis de atenção. 3. Especialidade Médica: Anatomia, fisiologia, semiologia e propedêutica do trato geniturinário; métodos diagnósticos laboratoriais, endoscópicos, urodinâmicos e de imagem em urologia; afecções congênitas, adquiridas, obstrutivas, infecciosas, inflamatórias e traumáticas do aparelho urinário e genital masculino e feminino; litíase urinária e endourologia; disfunções miccionais, urodinâmica, incontinência urinária e bexiga neurogênica; andrologia, infertilidade masculina, disfunção erétil e distúrbios da ejaculação; hiperplasia prostática benigna e doenças da próstata; uro-oncologia, incluindo neoplasias de rim, vias urinárias, bexiga, próstata, testículo, pênis e adrenal; urologia pediátrica; acompanhamento do transplante renal e acessos cirúrgicos relacionados; urgências e emergências urológicas; procedimentos minimamente invasivos em urologia. 3. Código de Ética Profissional. 4. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 131,
+      "nome": "Médico Veterinário",
+      "nivel": "superior",
+      "vagas": 3,
+      "vagasTexto": "03+CR",
+      "salario": "R$ 11.997,41",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Veterinário"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "veterinaria"
+      ],
+      "especificos": "1. Veterinária: 1. Epidemiologia e Saúde. 2. Inspeção industrial e sanitária de produtos de origem animal. 3. Higiene, fiscalização, vigilância sanitária e segurança de alimentos. 4. Microbiologia de alimentos e toxinfecções. 5. Controle higiênico-sanitário de alimentos. 6. Conservação dos alimentos. 7. Ciência, higiene e tecnologia de carnes, pescados e produtos derivados. 8. Imunologia veterinária. 9. Clínica Veterinária, Patologias e Zoonoses. 10. Procedimentos veterinários, diagnóstico e tratamento. 11. Anestesiologia veterinária. 12. Farmacologia veterinária. 13. Terapêutica Veterinária. 14. Reprodução dos Animais e Inseminação Artificial. 15. Nutrição animal, alimentos e alimentação. 16. Anatomia e Fisiologia Veterinária. 17. Microbiologia Veterinária. 18. Parasitologia Veterinária. 19. Medicina Veterinária Preventiva. 20. Cirurgia Veterinária. 21. Produção e manejo animal. 22. Programas Nacionais de Saúde Animal: febre aftosa, brucelose e tuberculose animal, controle da raiva de herbívoros, sanidade avícola, sanidade apícola, sanidade dos equídeos, sanidade de caprinos e ovinos, sanidade de suídeos, sanidade dos animais aquáticos. 2. Código de Ética Profissional. 3. Normas Legais: - BRASIL. Lei nº 6.437/1977 - Infrações à Legislação Sanitária Federal. - BRASIL. Decreto nº 5.741/2006 - Sistema Unificado de Atenção à Sanidade Agropecuária. - BRASIL. Portaria SVS/MS nº 1.428/1993 - Regulamento Técnico para Inspeção Alimentos, BPP e PIQ’s. - BRASIL. Decreto nº 9.013/2017 - RIISPOA."
+    },
+    {
+      "codigo": 203,
+      "nome": "Monitor Social",
+      "nivel": "medio",
+      "vagas": 5,
+      "vagasTexto": "05+CR",
+      "salario": "R$ 3.959,67",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Ensino Médio completo"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "social_juridico",
+      "profissoes": [
+        "educador_social"
+      ],
+      "especificos": "1. Assistência Social e Proteção Social: Noções sobre o Sistema Único de Assistência Social (SUAS). Proteção Social Básica e Especial. CRAS, CREAS e serviços de acolhimento institucional. Rede socioassistencial. Encaminhamento de usuários aos serviços de proteção social. Direitos sociais e cidadania. 2. Atendimento e Acompanhamento Social: Acolhimento, escuta e orientação aos usuários. Noções de visitas domiciliares, escolares e institucionais. Identificação de situações de vulnerabilidade e risco social. Apoio ao acompanhamento de famílias e indivíduos. Abordagem social de pessoas em situação de rua. Encaminhamento aos profissionais responsáveis. Comunicação, ética e sigilo no atendimento. 3. Atividades Socioeducativas e Oficinas: Planejamento e execução de oficinas, atividades recreativas, educativas, culturais e comunitárias. Dinâmicas de grupo, jogos e brincadeiras. Conhecimento sobre técnicas de artesanato, reciclagem de papel, crochê, tricô, bordado, pinturas, culinária, costura, entre outras atividades manuais. Estímulo à criatividade, coordenação motora, socialização e autonomia. Organização de passeios, visitas, eventos e festividades. Fortalecimento dos vínculos familiares e comunitários. 4. Atendimento a Diferentes Públicos: Noções de desenvolvimento infantil. Acompanhamento de crianças e adolescentes em atividades socioeducativas. Atividades de convivência com idosos, mulheres e pessoas com deficiência. Inclusão social, acessibilidade e respeito à diversidade. Atendimento a famílias, povos indígenas e pessoas em situação de rua. Identificação de situações de violência, negligência, abandono e maus-tratos. Prevenção e mediação de conflitos. 5. Cuidados Básicos e Segurança: Noções de higiene pessoal, alimentação e cuidados básicos com crianças. Apoio à locomoção e ao transporte de pessoas com deficiência. Organização e conservação dos ambientes de atendimento e acolhimento. Prevenção de acidentes durante atividades e deslocamentos. Observação das condições de saúde e bem-estar dos usuários. Noções de primeiros socorros e acionamento dos serviços de emergência. 6. Atendimento e Rotinas de Trabalho: Técnicas de acolhimento, escuta e comunicação. Manejo de conflitos e situações de agitação. Organização da rotina diária dos usuários. Registros de atendimentos e ocorrências. Trabalho em equipe. Ética, sigilo e atendimento humanizado. 7. Biossegurança e Primeiros Socorros: Higienização das mãos. Limpeza e desinfecção de ambientes e materiais. Uso de equipamentos de proteção individual (EPIs). Prevenção de doenças transmissíveis. Noções de primeiros socorros em casos de quedas, ferimentos, queimaduras, engasgos, desmaios e convulsões. Acionamento dos serviços de emergência. 8. Normas Legais: - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 10.741/2003 - Estatuto da Pessoa Idosa. - BRASIL. Lei nº 13.431/2017 - Sistema de Garantia de Direitos da Criança e do Adolescente Vítima ou Testemunha de Violência. - BRASIL. Resolução CNAS nº 109/2009 - Tipificação Nacional de Serviços Socioassistenciais. - BRASIL. Resolução Conjunta CNAS/CONANDA nº 1/2009 - Orientações Técnicas para Serviços de Acolhimento para Crianças e Adolescentes."
+    },
+    {
+      "codigo": 132,
+      "nome": "Nutricionista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01+CR",
+      "salario": "R$ 5.978,40",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Nutricionista"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "nutricao"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva 1. Planejamento e Gestão em Saúde; Saúde pública e saúde coletiva; Políticas Nacionais de Saúde; Sistema Único de Saúde; Princípios, diretrizes, infraestrutura e funcionamento da Atenção Básica; Funções e responsabilidades na rede de atenção à saúde; Educação em saúde; Prevenção, Promoção, Proteção e Recuperação da Saúde; Vigilância e prioridades em saúde; Humanização da Assistência à Saúde; Ações e programas de saúde. 2. Saúde da criança, do escolar, do adolescente, da mulher, do homem e do idoso. 3. ISTs, AIDS, saúde mental, tuberculose, hanseníase, diabetes, hipertensão, desnutrição infantil. 4. Notificação Compulsória de doenças, agravos e eventos de saúde pública. 5. Imunizações, imunologia e vacinas. 6. Epidemiologia. 7. Prevenção e Combate a Doenças. 8. Direitos dos usuários da saúde. 9. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Nutrição: 1. Nutrição básica: nutrientes: conceito, classificação, funções, requerimentos, recomendações e fontes alimentares; aspectos clínicos da carência e do excesso; dietas não convencionais; aspectos antropométricos, clínico e bioquímico da avaliação nutricional; nutrição e fibras; utilização de tabelas de alimentos; alimentação nas diferentes fases e momentos biológicos. 2. Educação nutricional: conceito, importância, princípios e objetivos da educação nutricional; papel que desempenha a educação nutricional nos hábitos alimentares; aplicação de meios e técnicas do processo educativo; desenvolvimento e avaliação de atividades educativas em nutrição. 3. Avaliação nutricional: métodos diretos e indiretos de avaliação nutricional; técnicas de medição; avaliação do estado e situação nutricional da população. 4. Alimentos: conceito, classificação, características e grupos de alimentos, valor nutritivo, caracteres organoléticos; seleção e preparo planejamento, execução e avaliação de cardápios. 5. Higiene de alimentos: análise microbiológica e toxicológica; fontes de contaminação; fatores extrínsecos e intrínsecos que condicionam o desenvolvimento de micro- organismos no alimento; modificações físicas, químicas e biológicas dos alimentos; enfermidades transmitidas pelos alimentos. 6. Nutrição e dietética: recomendações nutricionais; função social dos alimentos; atividade física e alimentação; alimentação vegetariana e suas implicações nutricionais. 7. Tecnologia dos alimentos: operações unitárias; conservação e embalagem dos alimentos; processamento tecnológico de produtos de origem vegetal e animal; análise sensorial. 8. Controle Higiênico-Sanitário dos Alimentos: higiene pessoal, do ambiente, utensílios, superfície de trabalho e dos equipamentos; Doenças Transmitidas por Alimentos (DTAs) e os procedimentos para sua avaliação; deterioração dos alimentos; métodos de conservação dos alimentos; procedimentos operacionais padronizados (POP); boas práticas de fabricação de alimentos; análise de perigos e pontos críticos de controle (APPCC). 9. Nutrição em Saúde Pública: distúrbios nutricionais como problemas de Saúde Pública; Vigilância Sanitária de Alimentos; problemas nutricionais das populações de países em desenvolvimento. 10. Técnica Dietética: conceito, classificação e características dos alimentos; pré-preparo e preparo dos alimentos; operações, modificações e técnicas fundamentais no preparo de alimentos. 11. Dietoterapia: abordagem do paciente hospitalizado; generalidades, fisiopatologia e tratamento das diversas enfermidades; exames laboratoriais: importância e interpretação; suporte nutricional enteral e parenteral. 12. Bromatologia: aditivos alimentares; condimentos; pigmentos; estudo químico-bromatológico dos alimentos: proteínas, lipídios e carboidratos; vitaminas; minerais; bebidas. 13. Planejamento de cardápios para escolares. 14. Segurança Alimentar e Nutricional. 15. Programa Nacional de Alimentação Escolar (PNAE). 16. Planejamento de cardápios e ferramentas para as boas práticas na alimentação escolar 3. Código de Ética Profissional. 4. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde. - BRASIL. Lei nº 11.346/2006 - Sistema Nacional de Segurança Alimentar e Nutricional (SISAN). - BRASIL. Decreto nº 7.272/2010 - Política Nacional de Segurança Alimentar e Nutricional (PNSAN). - BRASIL. Lei nº 11.947/2009 - Atendimento da alimentação escolar e do Programa Dinheiro Direto na Escola aos alunos da educação básica. - BRASIL. Anvisa. Resolução-RDC nº 216/2004 - Regulamento técnico de boas práticas para serviços de alimentação."
+    },
+    {
+      "codigo": 301,
+      "nome": "Operador de Máquinas",
+      "nivel": "fundamental",
+      "vagas": 10,
+      "vagasTexto": "10+CR",
+      "salario": "R$ 3.840,90",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Alfabetizado e CNH categoria mínima “C”"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório/classificatório",
+          "detalhe": "Operação de retroescavadeira ou escavadeira hidráulica ou motoniveladora; até 70 pontos, mínimo de 40 pontos. Convocação dos 100 melhores aprovados na objetiva, sendo 95 da LAC e 5 da LPcD, incluídos os empatados no limite, conforme itens 6.3 a 6.3.2.1."
+        }
+      ],
+      "prova": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "operador_maquinas"
+      ],
+      "especificos": "1. Operação de Máquinas e Equipamentos: Conhecimentos básicos sobre funcionamento e operação de motoniveladora, retroescavadeira, minicarregadeira, trator de esteiras, trator agrícola, pá carregadeira, escavadeira hidráulica, rolo compactador e perfuratriz. Utilização adequada dos equipamentos. Noções de escavação, nivelamento, carregamento, movimentação de terra e compactação. 2. Manutenção e Conservação: Noções básicas de mecânica. Manutenção preventiva, limpeza, lavagem, abastecimento e lubrificação. Tipos de óleos lubrificantes. Sistemas hidráulico, elétrico, de arrefecimento, transmissão e freios. Inspeção dos equipamentos, identificação de avarias e pequenos reparos. Controle do consumo de combustível. 3. Segurança na Operação: Cuidados na utilização de máquinas e equipamentos. Prevenção de acidentes, tombamentos, colisões e atropelamentos. Sinalização das áreas de trabalho. Equipamentos de Proteção Individual (EPIs). Segurança no manuseio de ferramentas, combustíveis e energia elétrica. 4. Rotinas de Trabalho: Execução de serviços rodoviários, agrícolas e de terraplenagem. Organização e conservação dos equipamentos. Registro dos serviços executados, horários e ocorrências. Documentação das máquinas e habilitação exigida. 5. Higiene, Saúde e Segurança no Trabalho: Higiene pessoal, lavagem das mãos e asseio corporal. Alimentação saudável, atividades físicas, vacinação e exames preventivos. Prevenção de doenças e acidentes de trabalho. Cuidados no trânsito e no transporte coletivo. 6. Primeiros Socorros: Noções de atendimento inicial em casos de ferimentos, queimaduras, engasgos, choques elétricos, intoxicações, atropelamentos e acidentes com animais peçonhentos. Acionamento dos serviços de emergência. 7. Normas Legais: - BRASIL. Lei nº 9.503/1997 - Código de Trânsito Brasileiro. - BRASIL. Resoluções do Contran. Disponíveis em: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes- contran"
+    },
+    {
+      "codigo": 133,
+      "nome": "Procurador Municipal",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01+CR",
+      "salario": "R$ 10.571,70",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Advogado"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "social_juridico",
+      "profissoes": [
+        "direito"
+      ],
+      "especificos": "A avaliação engloba o conhecimento de normas, diplomas, doutrinas e posicionamentos jurisprudenciais que se relacionem com os conteúdos: 1. Direito Constitucional: História Constitucional do Brasil. Constitucionalismo, neoconstitucionalismo e pós-positivismo. Poder constituinte. Aplicabilidade das normas constitucionais: normas de eficácia plena, contida e limitada. Normas programáticas. Constituição da República Federativa do Brasil de 1988: Conceito, classificação e interpretação das normas constitucionais. Princípios fundamentais. Direitos e garantias fundamentais. Organização político-administrativa do Estado. O município na Federação. Autonomia municipal. Repartição das competências constitucionais. Competências municipais e interesse local. Administração pública. Poder Executivo. Poder Legislativo. Processo legislativo. Fiscalização contábil, financeira e orçamentária. Comissões parlamentares de inquérito. Poder Judiciário. Funções essenciais à justiça: Ministério público. Advocacia pública. Defensoria pública. Supremacia constitucional e controle de constitucionalidade das normas. Defesa do Estado e das instituições democráticas: Intervenção federal. Intervenção estadual nos municípios. Lei nº 11.417/2006 (Súmula vinculante). Sistema Tributário Nacional: Princípios gerais. Limitações do poder de tributar. Impostos da União, dos estados e dos municípios. Repartição das receitas tributárias. Finanças e orçamento público. Ordem econômica e financeira. Política urbana, agrícola e fundiária e reforma agrária. Sistema Financeiro Nacional: Finanças municipais. Tributos e outras receitas municipais. Orçamento municipal. Ordem social. Regime constitucional da propriedade: função social. Direito à saúde na ordem constitucional e legal. Sistema Único de Saúde. Procuradoria Geral do Município: representação judicial e extrajudicial do município; consultoria e assessoramento jurídico do Poder Executivo; organização e funcionamento. 2. Direito Administrativo: Estado, governo e administração pública: conceitos e elementos. Conceito, objeto e fontes do direito administrativo. Princípios expressos e implícitos da administração pública. Ato administrativo. Agentes públicos. Poderes da administração pública. Uso e abuso do poder. Regime jurídico-administrativo. Responsabilidade civil do Estado no direito brasileiro. Serviços públicos. Bens públicos. Organização administrativa. Controle da administração pública. Desestatização. Privatização. Delegação. Terceirização. Despolitização. Agentes e órgãos reguladores. Regulação normativa, executiva e judicante. Controle da atividade regulatória. Licitações e contratos administrativos: disposições constitucionais e doutrinárias aplicáveis. Lei nº 14.133/2021 (Lei de Licitações e Contratos Administrativos). Lei nº 12.232/2010 (Licitação para contratação de serviços de publicidade). Decreto nº 11.462/2023 (Sistema de Registro de Preços). Lei nº 12.462/2011 (Regime Diferenciado de Contratações Públicas). Lei Federal nº 13.019/2014 (Parcerias na administração pública). Lei nº 8.429/1992 (Improbidade administrativa). Lei nº 9.784/1999 (Processo administrativo). Lei nº 11.107/2005 (Convênios e Consórcios públicos). Lei nº 11.079/2004 (Licitação e Contratação de Parceria Público- Privada - PPP). A LINDB e o direito administrativo. Responsabilidade de agentes públicos na LINDB. 3. Direito Tributário: Sistema Tributário Nacional: Princípios Gerais. Titulares do Poder de Tributar. Lei complementar em matéria tributária. Limitações ao Poder de Tributar (Princípios Jurídicos da Tributação). Imunidades Genéricas e Específicas. Competência Tributária: Impostos da União, Estados, Distrito Federal e Municípios. Empréstimos Compulsórios. Contribuições sociais e outras contribuições. Repartição das Receitas Tributárias. Código Tributário Nacional: conceito e natureza jurídica do tributo. Impostos, taxas, contribuições de melhoria. Normas Gerais de Direito Tributário: legislação tributária, fontes principais e secundárias do Direito Tributário, vigência da legislação tributária, aplicação da legislação tributária; interpretação e integração da legislação tributária. Obrigação Tributária: tipos e objetos, fato gerador, sujeito ativo, sujeito passivo, solidariedade, capacidade tributária, domicílio tributário; Responsabilidade Tributária, responsabilidade dos sucessores, responsabilidade de terceiros, responsabilidade por infrações. Crédito Tributário: lançamento tributário, modalidades de lançamentos; suspensão da exigibilidade do crédito tributário – modalidades; extinção da exigibilidade do crédito tributário – modalidades; exclusão do crédito tributário – modalidades. Garantias e Privilégios do Crédito Tributário, preferências. Administração Tributária: Fiscalização; Dívida Ativa; Certidões negativas e positivas. Execução Fiscal. Medida Cautelar Fiscal. Ação Anulatória de Lançamento Tributário. Ação Declaratória de Inexistência de Relação Jurídico-tributária. Ação de Repetição de Indébito. Ação Consignatória em matéria tributária. Mandado de Segurança. Crimes contra a ordem tributária. Código Tributário do Município de Chapecó/SC. 4. Direito Civil: Lei de Introdução às Normas do Direito Brasileiro - LINDB. Vigência, aplicação, obrigatoriedade, interpretação e integração das leis. Conflito das leis no tempo. Eficácia das leis no espaço. Lei nº 10.406/2002 (Código Civil). Pessoas naturais e Pessoas jurídicas. Capacidade civil, direitos e responsabilidades inerentes à personalidade. Bens no Código Civil. Teorias e aplicação do fato, ato e negócio jurídico, inclusive elementos incidentais, defeitos e invalidade do negócio jurídico. Nulidade e anulabilidade do negócio jurídico. Atos jurídicos lícitos e ilícitos. Teorias sobre o dano moral, dano estético, dano coletivo e dano social. Prescrição e decadência. Prova: teoria geral e meios de prova. Direito das obrigações. Contratos: disposições gerais do Código Civil, extinção do contrato. Classificação dos contratos. Contratos preliminares e definitivos. Interpretação dos contratos. Contratos típicos dispostos no Código Civil: compra e venda, troca, contrato estimatório, doação, locação, comodato, prestação de serviços, empreitada, mandato, transporte, seguro, fiança, transação e compromisso. Institutos da supressio e do comportamento contraditório (venire contra factum proprium). Atos unilaterais. Responsabilidade civil de indenizar (extracontratual, précontratual, contratual e pós-contratual). Teoria da responsabilidade civil objetiva. Direito de empresa. Posse. Direitos reais: propriedade, superfície,servidões, usufruto, uso e habitação. Direito do promitente comprador. Direitos reais de garantia. Lei nº 6.766/1979 (Lei do Parcelamento do Solo Urbano). Lei nº 6.015/1973 (Registros Públicos). Noções gerais, registros, presunção de fé pública, prioridade, especialidade, legalidade, continuidade, transcrição, inscrição e averbação. Procedimento de dúvida. Disposições gerais, locação em geral, sublocações, aluguel, deveres do locador e do locatário, direito de preferência, benfeitorias, garantias locatícias, penalidades civis, nulidades, locação residencial, locação para temporada, locação não residencial. Lei nº 8.245/1991 (Locação de Imóveis Urbanos). 5. Direito Processual Civil: Princípios gerais do Processo Civil. Lei nº 13.105/2015 (Código de Processo Civil). Normas processuais civis. Função jurisdicional. Ação: conceito, natureza, elementos e características, condições e classificação da ação, pressupostos processuais. Preclusão. Sujeitos do processo. Litisconsórcio. Intervenção de terceiros. Poderes, deveres e responsabilidade do juiz. Ministério público. Advocacia pública. Defensoria pública. Atos processuais: forma dos atos; tempo e lugar; prazos; comunicação dos atos processuais; nulidades; distribuição e registro; valor da causa. Tutela provisória: Disposições gerais; Tutela de urgência. Formação, suspensão e extinção do processo. Processo de conhecimento e do cumprimento de sentença: Disposições gerais. Procedimento comum. Petição inicial. Improcedência liminar do pedido. Audiência de conciliação ou de mediação. Contestação, reconvenção e revelia. Audiência de instrução e julgamento. Providências preliminares e do saneamento. Julgamento conforme o estado do processo. Provas. Sentença e coisa julgada. Cumprimento da sentença: Disposições gerais, cumprimento e liquidação. Procedimentos especiais. Procedimentos de jurisdição voluntária. Processos de execução. Processos nos tribunais e meios de impugnação das decisões judiciais. Livro Complementar: Disposições finais e transitórias. Mandado de segurança. Ação popular. Ação civil pública. Ação de improbidade administrativa. Reclamação constitucional. 6. Direito do Trabalho: Princípios e fontes do direito do trabalho. Direitos constitucionais dos trabalhadores (Art. 7º da Constituição Federal de 1988). Relação de trabalho e relação de emprego. Vínculo empregatício como categoria jurídica. Sujeitos do vínculo empregatício. Empregador e capacidade jurídica. Responsabilidade solidária. Formação do vínculo empregatício. Contrato individual de trabalho. Alteração do vínculo empregatício. Vícios do consentimento em matéria trabalhista (dolo, erro, coação, simulação, fraude). Jornada de trabalho. Remuneração e salário. Salário mínimo. Aviso prévio. Férias. Décimo terceiro salário. FGTS. Equiparação salarial. Desvio de função. Suspensão, interrupção e rescisão do contrato de trabalho. Extinção do vínculo empregatício. Estabilidade e garantias provisórias de emprego. Segurança e medicina no trabalho. Terceirização: conceito, tipos e efeitos. Entes estatais e terceirização: prestação de serviços e locação de mão de obra. Administração Pública e tratamento derrogatório da norma trabalhista. Prescrição e decadência. Convenções e acordos coletivos de trabalho. Proteção ao trabalho do menor. Combate à exploração do trabalho na infância e juventude. Combate ao trabalho em condições análogas às de escravo. Teletrabalho. Direito de greve e serviços essenciais. O servidor público e a sindicalização. Decreto-Lei nº 5.452/1943 (Consolidação das Leis do Trabalho). 7. Direito Processual do Trabalho: Justiça do Trabalho: organização, estrutura, competência e Jurisdição. Os Juízes de Direito. Tribunais Regionais do Trabalho e Tribunal Superior do Trabalho: composição, funcionamento, jurisdição e competência. Ministério Público do Trabalho. Corregedoria. Reclamação Correicional e pedido de providências. Procedimentos nos Dissídios Individuais. Reclamação: inquérito, revelia, contestação, reconvenção, partes e procuradores. Substituição processual na Justiça do Trabalho. Audiência. Conciliação: instrução e julgamento. Provas no Processo do Trabalho: interrogatório e depoimento pessoal - confissão e consequências. Documentos: oportunidade de juntada, incidente de falsidade. Prova técnica: sistemática de realização das perícias. Testemunhas: compromissos, impedimentos e consequências. Justiça Gratuita. Execução: conceito e incidentes na fase executória. Sentença de Liquidação e Impugnação. Embargos de devedor e impugnação de credor. Procedimento nos dissídios coletivos: instauração de instância, conciliação e julgamento. Extensão das decisões e revisão. Ação de cumprimento. Sentença individual e sentença coletiva. Recursos no Processo do Trabalho: disposições gerais; efeitos suspensivo, devolutivo e regressivo; recursos no processo de cognição; recursos no processo de execução. Prescrição e decadência no processo do trabalho. 8. Direito Previdenciário:  Seguridade social na CFRB/88 (previdência, assistência social e saúde). Emendas Constitucionais relacionadas. Regras permanentes. Custeio da seguridade social: Receitas, contribuições sociais, salário de contribuição. Regime Geral de Previdência Social (RGPS). Regime Próprio de Previdência Social (RPPS). Previdência complementar no serviço público. Aposentadoria dos servidores públicos. Tempo de serviço público. Tempo de ingresso no serviço público. Contagem recíproca. Registro no Tribunal de Contas. Procedimento administrativo. Direito adquirido. Paridade do patrocínio da Administração Pública. Reforma Previdenciária de 2019. Regras de transição para servidores estaduais e municipais. Lei nº 9.717/98 (Regras Gerais para a Organização e o Funcionamento dos RPPS). Lei nº 10.887/2004 (Contribuição do Servidor Público). 9. Direito Ambiental/Urbanístico/Fundiário: Tutela constitucional do meio ambiente (Constituição Federal e Estadual). Princípios estruturantes do estado de direito ambiental. Competência constitucional, administrativa, legislativa e jurisdicional em matéria ambiental. Responsabilidade administrativa, civil e penal. Tutela processual. Licenciamento e fiscalização ambiental. Resolução CONAMA nº 237/1997. Avaliação Ambiental Integrada. Normas de cooperação para os entes federados em matéria ambiental. Lei Complementar Federal nº 140/2011. Lei nº 6.938/1981 (Política Nacional do Meio Ambiente). Lei nº 9.985/2000 (Sistema Nacional de Unidades de Conservação da Natureza - SNUC). Lei nº 10.257/2001 (Estatuto da Cidade). Lei nº 6.766/1979 (Lei do Parcelamento do Solo Urbano). Lei nº 11.445/2007 (Política Nacional do Saneamento Básico). Lei nº 12.651/2012 (Código Florestal). Lei nº 9.433/1997 (Política Nacional de Recursos Hídricos). Função social da propriedade urbana. Direito urbanístico: Conceito e princípios. Direito à cidade. Ordenação. Uso e ocupação solo urbano. Licenças urbanísticas. Concessão urbanística. Responsabilidade administrativa. Infrações e sanções administrativas. Responsabilidade civil e penal. Parcelamento do solo urbano. Regularização fundiária urbanística. Desapropriação. Proteção do patrimônio cultural. 10. Direito Financeiro: Direito financeiro: disposições constitucionais e doutrinárias aplicáveis. Orçamento público: Conceito, espécies, princípios e natureza jurídica. Leis orçamentárias: Espécies e tramitação legislativa. Lei nº 4.320/1964 (Normas Gerais de Direito Financeiro). Fiscalização financeira e orçamentária. Despesa pública: Conceito e classificação de despesa pública. Disciplina constitucional dos precatórios. Receita pública: Conceito, ingresso e receitas. Classificação das receitas públicas. Lei Complementar nº 101/2000 (Lei de Responsabilidade Fiscal). Crédito público: Conceito, classificação e natureza jurídica. Controle, fiscalização e prestação de contas. Empréstimos públicos: classificação, fases, condições, garantias, amortização e conversão. Dívida pública. 11. Legislação Complementar: Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente). Lei nº 8.078/1990 (Código de Defesa do Consumidor). Lei nº 8.906/1994 (Estatuto da Advocacia e a Ordem dos Advogados do Brasil). Lei nº 10.741/2003 (Estatuto do Idoso). Lei nº 12.288/2010 (Estatuto da Igualdade Racial). Lei nº 12.852/2013 (Estatuto da Juventude). Lei nº 13.146/2015 (Estatuto da Pessoa com Deficiência). Lei nº 13.460/2017 (Código de Defesa do Usuário do Serviço Público). Lei nº 13.874/2019 (Liberdade Econômica). Lei nº 13.726/2018 (Racionaliza atos e procedimentos administrativos). Lei Complementar nº 95/1998 (Elaboração, redação, alteração e consolidação das leis)."
+    },
+    {
+      "codigo": 134,
+      "nome": "Psicólogo",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02+CR",
+      "salario": "R$ 5.978,40",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Psicólogo"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "psicologia"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Psicologia: Desenvolvimento humano e ciclos de vida. Psicopatologia da infância, adolescência e vida adulta. Teorias da personalidade e abordagens psicológicas e psicoterápicas. Psicodiagnóstico e avaliação psicológica: fundamentos, instrumentos e normativas. Transtornos mentais e DSM-5. Psicologia clínica, social, institucional, comunitária, cultural, da saúde e do envelhecimento. Psicologia da família. Trabalho com grupos e equipes multiprofissionais. Métodos de pesquisa, prevenção e avaliação de intervenções. 3. Psicologia na Saúde e na Assistência Social: Políticas de saúde mental, Reforma Psiquiátrica, RAPS, CAPS e Projeto Terapêutico Singular (PTS). Cuidado territorial, situações de crise, violência e uso de álcool e outras drogas. Saúde do trabalhador e processos organizacionais. LOAS, PNAS, SUAS, NOB/SUAS e Tipificação Nacional de Serviços Socioassistenciais. Proteção Social Básica e Especial. CRAS, CREAS e trabalho social com famílias. Atuação psicossocial com indivíduos, grupos e comunidades. Intersetorialidade, registros e limites éticos no SUAS. 4. Psicologia Escolar e Educacional: Psicologia da aprendizagem e do desenvolvimento. Instituição escolar e projeto político-pedagógico. Dificuldades escolares em perspectiva multideterminada. Inclusão, educação especial, deficiência e acessibilidade. Evasão, repetência, conflitos, violência e bullying. Promoção da convivência e da saúde mental. Trabalho com estudantes, educadores, famílias e rede de proteção. 5. Direitos Humanos: Direitos humanos e proteção de públicos prioritários. Identificação e atendimento de situações de violência, negligência e violação de direitos. Escuta especializada e encaminhamento à rede de proteção. 6. Código de Ética Profissional. 7. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde. - BRASIL. Lei nº 13.935/2019 - Prestação de Serviços de Psicologia e de Serviço Social nas Redes Públicas de Educação Básica. - BRASIL. Lei nº 9.394/1996 - Lei de Diretrizes e Bases da Educação Nacional. - BRASIL. Decreto nº 9.761/2019 - Política Nacional sobre Drogas. - BRASIL. Lei nº 13.431/2017 - Sistema de Garantia de Direitos da Criança e do Adolescente Vítima ou Testemunha de Violência. - BRASIL. Lei nº 8.742/1993 - Lei Orgânica da Assistência Social (LOAS). - BRASIL. Resolução CNAS nº 145/ 2004 - Política Nacional de Assistência Social (PNAS). - BRASIL. Resolução CNAS nº 33/2012 - Norma Operacional Básica do Sistema Único de Assistência Social (NOB/SUAS). - BRASIL. Resolução CNAS nº 109/2009 - Tipificação Nacional de Serviços Socioassistenciais."
+    },
+    {
+      "codigo": 204,
+      "nome": "Técnico em Administração",
+      "nivel": "medio",
+      "vagas": 6,
+      "vagasTexto": "06+CR",
+      "salario": "R$ 5.170,07",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Ensino Médio completo"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "1. Direito Constitucional: Princípios constitucionais da administração pública. 2. Administração Pública: Conceitos, fundamentos e princípios da Administração Pública. Organização pública: conceito, tipos, estrutura e exemplos. Administração direta e indireta. Órgãos públicos, autarquias, fundações e empresas públicas. Elementos da administração. Funções administrativas: planejamento, organização, direção e controle. Níveis de administração e direção. Departamentos e suas funções. Tipos de controle administrativo. Eficiência, eficácia, efetividade e economicidade. 3. Direito Administrativo: Conceitos e princípios. Agentes públicos: cargos, empregos, funções, deveres e responsabilidades. Poderes administrativos. Atos administrativos: conceitos, características, espécies e validade. Serviços públicos. Controle da Administração Pública. 4. Comunicação Oficial e Redação Oficial: Princípios e características da redação oficial. Correspondências e atos oficiais. Elaboração de ofícios, memorandos, requerimentos, atas, relatórios, certidões, declarações e demais documentos administrativos. 5. Administração Geral. Aspectos gerais. Principais abordagens/teorias da administração. Reformas administrativas. 6. Normas Legais: - BRASIL. Lei nº 8.429/1992 - Improbidade Administrativa. - BRASIL. Lei nº 14.133/2021 - Lei de Licitações e Contratos Administrativos."
+    },
+    {
+      "codigo": 205,
+      "nome": "Técnico em Enfermagem",
+      "nivel": "tecnico",
+      "vagas": 5,
+      "vagasTexto": "05+CR",
+      "salario": "R$ 4.290,18",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Ensino Médio completo, Curso Técnico e habilitação legal para o exercício da profissão de Técnico em Enfermagem"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_medio",
+      "profissoes": [
+        "tecnico_enfermagem"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Política Nacional de Atenção Básica (PNAB). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Enfermagem: Procedimentos de enfermagem: curativos, injetáveis, oxigenoterapia, cuidados com drenos e traqueostomia, aspiração de vias aéreas, administração de dieta enteral e prevenção de lesões por pressão. Administração de Medicamento. Sinais vitais: conceitos, técnicas de mensuração e valores de referência. Assistência de enfermagem nas Urgências e Emergências. Suporte Básico de Vida (SBV). Parada cardiorrespiratória (PCR). Reanimação cardiopulmonar (RCP). Assistência humanizada de enfermagem. Cuidados básicos de enfermagem à criança, ao adolescente, à mulher, à gestante, à puérpera, ao adulto e à pessoa idosa. Doenças de notificação compulsória. Doenças infectocontagiosas: conceitos, tipos, formas de transmissão, precauções e cuidados de enfermagem. Epidemiologia, prevenção e controle de infecções. Conceitos de infecção, desinfecção, assepsia e antissepsia. Feridas: tipos, técnicas de curativos e prevenção. Imunização: Calendário Nacional de Vacinação, preparo de vacinas, vias de administração e reações imediatas e tardias. Doenças relacionadas ao trabalho. Assistência em saúde mental. Segurança e saúde do trabalhador em estabelecimentos de saúde. Urgências e emergências. Estratégia de saúde da família: conceito de acolhimento no ESF, conceito e ações de visitas domiciliares do ESF. 3. Código de Ética Profissional. 4. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. Lei nº 7.498/1986 - Regulamentação do exercício da enfermagem. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde. - BRASIL. Resolução RDC nº 222/2018 - Boas Práticas de Gerenciamento dos Resíduos de Serviços de Saúde. - BRASIL. Portaria nº 2.616/1998 - Diretrizes e normas para o controle de infecção hospitalar."
+    },
+    {
+      "codigo": 135,
+      "nome": "Terapeuta Ocupacional",
+      "nivel": "superior",
+      "vagas": 3,
+      "vagasTexto": "03+CR",
+      "salario": "R$ 5.978,40",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Terapeuta Ocupacional"
+      ],
+      "fases": [],
+      "prova": "demais",
+      "area": "saude_superior",
+      "profissoes": [
+        "terapia_ocupacional"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS. Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância sanitária, epidemiológica, ambiental e saúde do trabalhador: atribuições e competências. Investigação e notificação compulsória de doenças e agravos. Educação para a saúde. Política Nacional de Educação Permanente em Saúde. Doenças transmissíveis. Doenças crônicas não transmissíveis (DCNT). Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Indicadores de saúde e indicadores epidemiológicos. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Terapia Ocupacional: História, conceitos e fundamentos da Terapia Ocupacional, modelos e referenciais teóricos. Ocupação humana, desempenho ocupacional, análise de atividades, avaliação, planejamento e intervenção terapêutica. Atuação em neurologia, ortopedia, pediatria, gerontologia, saúde mental e atenção básica. Avaliação e intervenção nas alterações motoras, cognitivas, sensoriais e sociais. Reforma Psiquiátrica. Política Nacional de Saúde Mental, RAPS, reabilitação psicossocial, manejo de crises e oficinas terapêuticas. Política Nacional de Saúde da Pessoa com Deficiência. Avaliação funcional, reabilitação motora e cognitiva, intervenções neurológicas e ortopédicas, órteses, tecnologia assistiva, adaptações, prevenção de deformidades, treinamento de AVDs e AIVDs. Desenvolvimento neuropsicomotor, marcos do desenvolvimento, estimulação precoce, prematuridade, atrasos no desenvolvimento, TEA, DI, TDAH, desenvolvimento motor, cognitivo e sensorial, brincar terapêutico, AVDs e orientação familiar. Envelhecimento populacional, demências, doenças crônicas, prevenção de quedas, adaptações ambientais, autonomia, independência e qualidade de vida. Rede de Cuidados à Pessoa com Deficiência. 3. Código de Ética Profissional. 4. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 196 a 200). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.142/1990 - Participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 10.741/2003 - Estatuto da Pessoa Idosa. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    }
+  ],
+  "comuns": {
+    "fundamental": {
+      "Língua Portuguesa": "1. Textos: Leitura, compreensão e interpretação de textos. Identificação do assunto, da ideia principal e de informações explícitas. 2. Vocabulário e Semântica: Significado de palavras e expressões no contexto. Sinônimos e antônimos. Substituição de palavras por outras de sentido semelhante. Compreensão do sentido de palavras e expressões em frases simples. 3. Coesão e Coerência Textual: Sequência lógica das informações. Ordem dos acontecimentos. Relações simples de causa e consequência. Compreensão de palavras que ligam frases e ideias. 4. Morfossintaxe e Sintaxe: Reconhecimento de palavras que indicam nomes, características e ações. Identificação de ações no presente, passado e futuro. Compreensão de frases afirmativas, negativas e interrogativas. Uso e interpretação dos sinais básicos de pontuação.",
+      "Matemática": "1. Números e Conjuntos: Números naturais, inteiros, decimais e fracionários: propriedades, representação na reta numérica, leitura, escrita, comparação, equivalência, ordenação, operações fundamentais (adição, subtração, multiplicação, divisão). Expressões numéricas simples. Agrupamentos usuais (dúzia, centena, milhar etc.). Numerais multiplicativos. Porcentagens simples, descontos e aumentos em situações do cotidiano. 2. Matemática Financeira: Sistema monetário brasileiro. Operações com dinheiro: contagem, troco, compra e venda. Comparação de preços, compras à vista e parceladas. Promoções descontos e acréscimos. 3. Raciocínio Lógico e Resolução de Problemas: Estruturas lógicas: sequências, séries, padrões, analogias, relações e classificações. Identificação de padrões e regularidades. Resolução de problemas matemáticos em contextos diversos.",
+      "Legislação": "1. Normas Legais: - CHAPECÓ. Lei Municipal nº 130/2001. Estatuto do Servidor Público. - CHAPECÓ. Lei Complementar nº 617/2018. Regime disciplinar e a apuração de responsabilidades dos agentes públicos de Chapecó."
+    },
+    "demais": {
+      "Língua Portuguesa": "1. Textos: Leitura, compreensão, análise e interpretação de textos. Identificação do tema, da ideia principal e da finalidade textual. Informações explícitas e implícitas. Inferências e intenção comunicativa do autor. Distinção entre fatos e opiniões. Tipos e gêneros textuais. Interpretação de textos verbais, não verbais e multimodais. 2. Vocabulário e Semântica: Significado de palavras e expressões no contexto. Sinonímia, antonímia e polissemia. Substituição contextual de palavras e expressões. Denotação e conotação. Ambiguidade e figuras de linguagem mais comuns. 3. Coesão e Coerência Textual: Relações de sentido entre frases e parágrafos. Emprego de conectivos e elementos de referenciação. Relações de causa, consequência, oposição, condição e conclusão. Sequência lógica e progressão das ideias. 4. Morfossintaxe e Sintaxe: Emprego das classes de palavras na construção do sentido textual. Tempos e modos verbais. Concordância nominal e verbal. Relações entre termos da oração. Coordenação e subordinação. Reorganização de frases e períodos com manutenção do sentido. 5. Recursos Linguísticos e Expressivos: Emprego da pontuação e seus efeitos de sentido. Recursos gráficos e expressivos na organização textual. Variação linguística e adequação da linguagem ao contexto comunicativo. Reconhecimento de recursos argumentativos e da intenção do autor.",
+      "Raciocínio Lógico": "1. Raciocínio Lógico: Análise e resolução de problemas lógicos. Identificação de padrões, relações e regularidades. Interpretação de condições e conclusões. Raciocínio dedutivo e indutivo. 2. Sequências e Padrões Lógicos: Sequências numéricas, alfabéticas e figurativas. Identificação de regularidades e relações entre elementos. Resolução de problemas envolvendo padrões e sequências lógicas. 3. Lógica Proposicional: Proposições e valores lógicos. Conectivos lógicos: negação, conjunção, disjunção e condicional. Equivalências e negações de proposições simples. Análise de argumentos e conclusões lógicas. 4. Raciocínio Matemático: Resolução de situações-problema envolvendo operações fundamentais, razão, proporção e porcentagem. Relações entre grandezas e quantidades. Problemas de contagem e organização de possibilidades. 5. Análise e Interpretação de Informações: Interpretação de tabelas, gráficos e dados. Organização de informações e identificação de relações lógicas. Resolução de problemas envolvendo condições, possibilidades, ordenação e associação de elementos.",
+      "Legislação": "1. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. (Arts. 5º e 37 a 41). - BRASIL. Lei nº 12.527/2011. Lei de Acesso à Informação. - BRASIL. Lei nº 13.709/2018. Lei Geral de Proteção de Dados Pessoais (LGPD). - CHAPECÓ. Lei Orgânica do Município. - CHAPECÓ. Lei Municipal nº 130/2001. Estatuto do Servidor Público. - CHAPECÓ. Lei Complementar nº 617/2018. Regime disciplinar e a apuração de responsabilidades dos agentes públicos de Chapecó."
+    }
+  }
+}
