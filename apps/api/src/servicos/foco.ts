@@ -310,6 +310,8 @@ export async function focoDoCargo(
   db: Db,
   cargo: { nome: string; area: AreaCargo; concursoId: string },
   edital: boolean,
+  /** `assuntosForaDoCargo` do cargo, quando quem chama já calculou (o simulado). */
+  foraDoCargo?: ReadonlySet<string>,
 ): Promise<Foco | null> {
   const { pacote } = await concursoComPacote(db, cargo.concursoId);
   const profissoes = profissoesDoCargoNo(pacote, cargo.nome);
@@ -319,7 +321,7 @@ export async function focoDoCargo(
     ? await provasDasProfissoes(db, FAMILIA_MEDICA)
     : [];
   const doEdital = new Set(temasDoEditalNo(pacote, cargo.nome)?.especificos ?? []);
-  const fora = await assuntosForaDoCargo(db, cargo.concursoId, cargo.nome);
+  const fora = foraDoCargo ?? (await assuntosForaDoCargo(db, cargo.concursoId, cargo.nome));
 
   // Temas das seções da área neste concurso (no modo edital, sem as "Fora do edital").
   const temasDaArea = db
@@ -347,7 +349,9 @@ export async function focoDoCargo(
     .where(
       and(
         questaoVisivel({ concursoId: cargo.concursoId }),
-        sql`${questoes.areas} @> array[${cargo.area}]::text[]`,
+        // `= any` e não `@>`: com o `@>` o Postgres usava o índice GIN e lia o heap do disco (62 s
+        // num cargo); assim lê só questoes_assunto_cobertura_idx (1 s). Mesmo resultado.
+        sql`${cargo.area} = any(${questoes.areas})`,
         inArray(questoes.assuntoId, temasDaArea),
         // D52: sem lei de outra cidade nem autoral de outro cargo.
         fora.size ? notInArray(questoes.assuntoId, [...fora]) : undefined,
