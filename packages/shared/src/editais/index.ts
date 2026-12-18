@@ -28,6 +28,7 @@ import { PACOTE_COSTA_RICA_2026 } from './costaRica2026/pacote.js';
 import { PACOTE_VILA_FLORES_2026 } from './vilaFlores2026/pacote.js';
 import { PACOTE_TAPES_2026 } from './tapes2026/pacote.js';
 import { PACOTE_SANTANA_DA_BOA_VISTA_2026 } from './santanaDaBoaVista2026/pacote.js';
+import { PACOTE_BORBOREMA_2026 } from './borborema2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -58,6 +59,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_VILA_FLORES_2026,
   PACOTE_TAPES_2026,
   PACOTE_SANTANA_DA_BOA_VISTA_2026,
+  PACOTE_BORBOREMA_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */
