@@ -1,0 +1,485 @@
+{
+  "assunto": "autoral-edu-legislacao",
+  "nome": "Legislação educacional",
+  "cargos": [1, 6, 9, 10, 11, 12, 13, 14],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Segundo o art. 205 da Constituição Federal de 1988, a educação, direito de todos e dever do Estado e da família, será promovida e incentivada com a colaboração da sociedade, visando:",
+      "alternativas": [
+        "ao pleno desenvolvimento da pessoa, seu preparo para o exercício da cidadania e sua qualificação para o trabalho.",
+        "exclusivamente à formação de mão de obra para o mercado.",
+        "à preparação para o vestibular, prioritariamente.",
+        "à formação religiosa da pessoa.",
+        "ao desenvolvimento econômico do Estado, acima dos interesses individuais."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 205 da CF define a educação como direito de todos e dever do Estado e da família, promovida com a colaboração da sociedade, com três finalidades: pleno desenvolvimento da pessoa, preparo para a cidadania e qualificação para o trabalho. As demais alternativas reduzem a educação a um só fim.",
+      "aula": {
+        "titulo": "Art. 205: a educação na Constituição",
+        "texto": "A educação é **direito de todos** e **dever do Estado e da família**, com a **colaboração da sociedade**. Finalidades: **pleno desenvolvimento da pessoa**, **cidadania** e **qualificação para o trabalho**.",
+        "exemplos": ["A LDB (art. 2º) repete as três finalidades."],
+        "macete": "Pessoa, cidadão, trabalhador.",
+        "atencao": "Na CF a ordem é 'Estado e família'; na LDB, 'família e Estado'."
+      },
+      "dica": "Três finalidades: desenvolvimento, cidadania e trabalho.",
+      "dicaBolso": "Art. 205: direito de todos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 205 (planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2 (CF, arts. 205 a 214)."
+    },
+    {
+      "enunciado": "O art. 206 da Constituição Federal enumera os princípios com base nos quais o ensino será ministrado. Assinale a alternativa que NÃO corresponde a um desses princípios.",
+      "alternativas": [
+        "Igualdade de condições para o acesso e permanência na escola.",
+        "Pluralismo de ideias e de concepções pedagógicas, e coexistência de instituições públicas e privadas de ensino.",
+        "Gestão democrática do ensino público, na forma da lei.",
+        "Piso salarial profissional nacional para os profissionais da educação escolar pública, nos termos de lei federal.",
+        "Cobrança de taxa de matrícula nos estabelecimentos oficiais de ensino."
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 206, IV, da CF garante a gratuidade do ensino público em estabelecimentos oficiais, o que exclui cobrança de taxa de matrícula. As alternativas A, B, C e D correspondem aos incisos I, III, VI e VIII do art. 206.",
+      "aula": {
+        "titulo": "Princípios do ensino (CF, art. 206)",
+        "texto": "**I** igualdade de acesso e permanência; **II** liberdade de aprender, ensinar, pesquisar e divulgar; **III** pluralismo de ideias e concepções pedagógicas; **IV** **gratuidade** do ensino público em estabelecimentos oficiais; **V** valorização dos profissionais, com **concurso de provas e títulos** nas redes públicas; **VI** **gestão democrática**; **VII** padrão de qualidade; **VIII** **piso salarial nacional**; **IX** direito à educação e à aprendizagem **ao longo da vida**.",
+        "exemplos": ["A Súmula Vinculante 12 do STF proíbe taxa de matrícula nas universidades públicas."],
+        "macete": "Igualdade, liberdade, pluralismo, gratuidade, valorização, gestão, qualidade, piso, vida toda.",
+        "atencao": "O inciso IX foi incluído pela EC nº 108/2020."
+      },
+      "dica": "Ensino público oficial é gratuito: nada de taxa.",
+      "dicaBolso": "Art. 206: 9 princípios.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 206, I a IX (planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "Conforme o art. 208 da Constituição Federal, o dever do Estado com a educação será efetivado mediante a garantia de, entre outros:",
+      "alternativas": [
+        "educação infantil, em creche e pré-escola, às crianças até 5 anos de idade.",
+        "educação infantil, em creche e pré-escola, às crianças até 6 anos de idade.",
+        "ensino superior gratuito e obrigatório a todos.",
+        "atendimento educacional especializado exclusivamente em escolas especiais.",
+        "ensino noturno apenas para maiores de 21 anos."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 208, IV, da CF, com a redação da EC nº 53/2006, garante educação infantil, em creche e pré-escola, às crianças até 5 anos. O AEE é garantido preferencialmente na rede regular (III), o ensino noturno regular deve ser adequado às condições do educando (VI) e o ensino superior é acessado segundo a capacidade de cada um (V).",
+      "aula": {
+        "titulo": "Deveres do Estado (CF, art. 208)",
+        "texto": "**I** educação básica **obrigatória e gratuita dos 4 aos 17 anos**, inclusive para quem não teve acesso na idade própria; **II** universalização do ensino médio gratuito; **III** **AEE** preferencialmente na rede regular; **IV** **creche e pré-escola até 5 anos**; **V** acesso aos níveis mais elevados segundo a capacidade de cada um; **VI** ensino **noturno** regular; **VII** programas suplementares (material, transporte, alimentação e saúde).",
+        "exemplos": ["Merenda e transporte escolar: art. 208, VII."],
+        "macete": "Infantil até 5; obrigatório de 4 a 17.",
+        "atencao": "Antes da EC 53/2006 a educação infantil ia até 6 anos."
+      },
+      "dica": "Educação infantil: até 5 anos.",
+      "dicaBolso": "CF 208, IV: creche e pré até 5.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 208, I a VII (planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "De acordo com o art. 208, §§ 1º e 2º, da Constituição Federal, o acesso ao ensino obrigatório e gratuito é direito ____________, e o não oferecimento do ensino obrigatório pelo poder público, ou sua oferta irregular, importa ____________ da autoridade competente.\n\nAssinale a alternativa que preenche correta e respectivamente as lacunas.",
+      "alternativas": [
+        "difuso / isenção",
+        "público subjetivo / responsabilidade",
+        "privado / advertência",
+        "coletivo / promoção",
+        "facultativo / exoneração"
+      ],
+      "gabarito": "B",
+      "explicacao": "O §1º do art. 208 declara o acesso ao ensino obrigatório e gratuito direito público subjetivo, e o §2º diz que o não oferecimento ou a oferta irregular importa responsabilidade da autoridade competente. O §3º acrescenta que compete ao poder público recensear os educandos, fazer a chamada e zelar, junto aos pais, pela frequência.",
+      "aula": {
+        "titulo": "Direito exigível",
+        "texto": "**§1º** direito **público subjetivo**: pode ser cobrado do Estado. **§2º** oferta ausente ou irregular gera **responsabilidade da autoridade**. **§3º** poder público **recenseia**, faz a **chamada** e zela pela **frequência**, com os pais.",
+        "exemplos": ["Ação judicial para obter vaga em pré-escola."],
+        "macete": "Subjetivo = o sujeito cobra; faltou = autoridade responde.",
+        "atencao": "O ECA (art. 54, §§ 1º e 2º) repete as mesmas regras."
+      },
+      "dica": "Direito público subjetivo + responsabilidade da autoridade.",
+      "dicaBolso": "Ensino obrigatório é exigível.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 208, §§ 1º a 3º (planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "Sobre o ensino religioso, a Constituição Federal estabelece que:",
+      "alternativas": [
+        "é disciplina obrigatória para todos os alunos das escolas públicas e privadas.",
+        "é proibido nas escolas públicas.",
+        "de matrícula facultativa, constituirá disciplina dos horários normais das escolas públicas de ensino fundamental.",
+        "será ministrado apenas no ensino médio, em horário extraclasse.",
+        "será ministrado exclusivamente aos sábados, com matrícula obrigatória."
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 210, §1º, da CF diz que o ensino religioso, de matrícula facultativa, constituirá disciplina dos horários normais das escolas públicas de ensino fundamental. É oferta obrigatória para a escola, mas facultativa para o aluno.",
+      "aula": {
+        "titulo": "Art. 210: conteúdos mínimos e ensino religioso",
+        "texto": "O art. 210 manda fixar **conteúdos mínimos** para o ensino fundamental, assegurando **formação básica comum** e respeito aos **valores culturais e artísticos, nacionais e regionais**. **§1º** ensino religioso: **matrícula facultativa**, nos **horários normais** das escolas públicas de **ensino fundamental**. **§2º** ensino fundamental em **língua portuguesa**, com as **línguas maternas** asseguradas às comunidades indígenas.",
+        "exemplos": ["Aluno pode não se matricular no ensino religioso."],
+        "macete": "Escola oferece; aluno escolhe.",
+        "atencao": "A LDB (art. 33) veda qualquer forma de proselitismo no ensino religioso."
+      },
+      "dica": "Ensino religioso: facultativo para o aluno, no horário normal.",
+      "dicaBolso": "Ensino religioso: matrícula facultativa.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 210, caput e §§ 1º e 2º; Lei nº 9.394/1996, art. 33 (planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "Segundo o art. 211 da Constituição Federal, que trata da organização dos sistemas de ensino em regime de colaboração, os Municípios atuarão prioritariamente:",
+      "alternativas": [
+        "no ensino médio e no ensino superior.",
+        "no ensino fundamental e na educação infantil.",
+        "apenas no ensino superior.",
+        "no ensino médio e na educação profissional.",
+        "na educação de jovens e adultos, exclusivamente."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 211, §2º, da CF determina que os Municípios atuarão prioritariamente no ensino fundamental e na educação infantil. Os Estados e o Distrito Federal atuarão prioritariamente no ensino fundamental e médio (§3º), e a União organiza o sistema federal e exerce função redistributiva e supletiva (§1º).",
+      "aula": {
+        "titulo": "Quem cuida de cada etapa (CF, art. 211)",
+        "texto": "**União (§1º):** sistema federal, função **redistributiva e supletiva**, assistência técnica e financeira. **Municípios (§2º):** **ensino fundamental e educação infantil**. **Estados e DF (§3º):** **ensino fundamental e médio**. **§4º:** colaboração para assegurar a universalização, a qualidade e a equidade do ensino obrigatório.",
+        "exemplos": ["Creche municipal; escola estadual de ensino médio."],
+        "macete": "Município: os pequenos (infantil e fundamental).",
+        "atencao": "O ensino fundamental é responsabilidade partilhada entre municípios e estados."
+      },
+      "dica": "Município: infantil e fundamental.",
+      "dicaBolso": "Município: infantil + fundamental.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 211, §§ 1º a 4º (planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "Conforme o art. 212 da Constituição Federal, a União aplicará, anualmente, nunca menos de ____, e os Estados, o Distrito Federal e os Municípios, ____, no mínimo, da receita resultante de impostos, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino.\n\nAssinale a alternativa que preenche correta e respectivamente as lacunas.",
+      "alternativas": ["dezoito por cento / vinte e cinco por cento", "vinte e cinco por cento / dezoito por cento", "quinze por cento / vinte por cento", "dez por cento / quinze por cento", "vinte por cento / trinta por cento"],
+      "gabarito": "A",
+      "explicacao": "O art. 212 da CF obriga a União a aplicar anualmente no mínimo 18% e os Estados, o Distrito Federal e os Municípios no mínimo 25% da receita de impostos, incluídas as transferências, na manutenção e desenvolvimento do ensino.",
+      "aula": {
+        "titulo": "Vinculação de recursos (art. 212)",
+        "texto": "**União: 18%**; **Estados, DF e Municípios: 25%** da receita de impostos (com transferências) em **manutenção e desenvolvimento do ensino**. O **salário-educação** é fonte adicional de financiamento da educação básica pública (§5º). O **Fundeb** é permanente desde a EC nº 108/2020 (art. 212-A).",
+        "exemplos": ["Município que arrecada R$ 10 milhões em impostos e transferências deve aplicar ao menos R$ 2,5 milhões no ensino."],
+        "macete": "União 18, os outros 25: quem arrecada mais aplica percentual menor.",
+        "atencao": "Merenda e programas de saúde não entram no cálculo dos 25% (art. 212, §4º)."
+      },
+      "dica": "18% União; 25% Estados, DF e Municípios.",
+      "dicaBolso": "MDE: 18% e 25%.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, arts. 212, caput, §§ 4º e 5º, e 212-A (planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "O art. 214 da Constituição Federal prevê que a lei estabelecerá o plano nacional de educação, de duração ________, com o objetivo de articular o sistema nacional de educação em regime de colaboração.\n\nAssinale a alternativa que preenche corretamente a lacuna.",
+      "alternativas": ["quinquenal", "plurianual de quatro anos", "decenal", "anual", "indeterminada"],
+      "gabarito": "C",
+      "explicacao": "O art. 214 da CF, com a redação da EC nº 59/2009, estabelece que a lei instituirá o plano nacional de educação, de duração decenal (dez anos), para articular o sistema nacional de educação em regime de colaboração. Entre as metas estão erradicação do analfabetismo, universalização do atendimento escolar, melhoria da qualidade, formação para o trabalho e promoção humanística, científica e tecnológica.",
+      "aula": {
+        "titulo": "PNE: plano de dez anos",
+        "texto": "O **PNE** tem **duração decenal** (CF, art. 214). Deve conduzir a: **I** erradicação do **analfabetismo**; **II** **universalização** do atendimento escolar; **III** melhoria da **qualidade**; **IV** formação para o **trabalho**; **V** promoção **humanística, científica e tecnológica**; **VI** meta de aplicação de recursos públicos em educação como **proporção do PIB**.",
+        "exemplos": ["O PNE 2014–2024 foi a Lei nº 13.005/2014."],
+        "macete": "PNE = 10 anos.",
+        "atencao": "Não confunda com o PPA, que é de quatro anos."
+      },
+      "dica": "PNE: decenal.",
+      "dicaBolso": "PNE: 10 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 214, I a VI (redação da EC nº 59/2009) (planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "Segundo o art. 209 da Constituição Federal, o ensino é livre à iniciativa privada, atendidas as seguintes condições:",
+      "alternativas": [
+        "cumprimento das normas gerais da educação nacional e autorização e avaliação de qualidade pelo poder público.",
+        "dispensa de qualquer fiscalização estatal.",
+        "isenção do cumprimento das normas gerais da educação nacional.",
+        "funcionamento apenas em convênio com o município.",
+        "oferta exclusiva de ensino superior."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 209 da CF condiciona a liberdade de ensino da iniciativa privada a dois requisitos: cumprimento das normas gerais da educação nacional (I) e autorização e avaliação de qualidade pelo poder público (II).",
+      "aula": {
+        "titulo": "Ensino privado (art. 209)",
+        "texto": "O ensino é **livre à iniciativa privada**, desde que: **I** cumpra as **normas gerais** da educação nacional; **II** tenha **autorização e avaliação de qualidade** pelo poder público.",
+        "exemplos": ["Escola particular precisa de autorização do sistema de ensino para funcionar."],
+        "macete": "Livre, mas com normas e avaliação.",
+        "atencao": "A coexistência de escolas públicas e privadas é princípio do art. 206, III."
+      },
+      "dica": "Privado: normas gerais + autorização e avaliação.",
+      "dicaBolso": "Art. 209: livre com condições.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal de 1988, art. 209 (planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "De acordo com a Lei nº 13.185/2015, que institui o Programa de Combate à Intimidação Sistemática (Bullying), considera-se intimidação sistemática todo ato de violência física ou psicológica:",
+      "alternativas": [
+        "intencional e repetitivo que ocorre sem motivação evidente, praticado por indivíduo ou grupo, contra uma ou mais pessoas, com o objetivo de intimidá-la ou agredi-la, causando dor e angústia à vítima, em uma relação de desequilíbrio de poder entre as partes envolvidas.",
+        "isolado e acidental, praticado apenas entre adultos.",
+        "praticado exclusivamente por professores contra alunos.",
+        "que ocorra uma única vez, desde que cause lesão corporal grave.",
+        "praticado apenas dentro do ambiente escolar, durante as aulas."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 1º, §1º, da Lei nº 13.185/2015 define bullying como ato de violência física ou psicológica intencional e repetitivo, sem motivação evidente, praticado por indivíduo ou grupo, contra uma ou mais pessoas, para intimidar ou agredir, causando dor e angústia, em relação de desequilíbrio de poder. Atos isolados ou acidentais não se enquadram na definição.",
+      "aula": {
+        "titulo": "O que é bullying (Lei 13.185/2015)",
+        "texto": "Elementos da definição: **intencional**, **repetitivo**, **sem motivação evidente**, por **indivíduo ou grupo**, para **intimidar ou agredir**, causando **dor e angústia**, com **desequilíbrio de poder**.",
+        "exemplos": ["Apelidar um colega todos os dias, com a turma rindo, é bullying."],
+        "macete": "Intenção + repetição + desequilíbrio de poder.",
+        "atencao": "Uma briga isolada entre iguais não é, por si, bullying."
+      },
+      "dica": "Bullying exige repetição e desequilíbrio de poder.",
+      "dicaBolso": "Bullying: intencional e repetitivo.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.185/2015, art. 1º, §1º (planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2 (Lei nº 13.185/2015)."
+    },
+    {
+      "enunciado": "A Lei nº 13.185/2015 classifica a intimidação sistemática conforme as ações praticadas. Relacione as colunas.\n\n1. Verbal\n2. Moral\n3. Social\n4. Material\n\n( ) Ignorar, isolar e excluir.\n( ) Insultar, xingar e apelidar pejorativamente.\n( ) Furtar, roubar, destruir pertences de outrem.\n( ) Difamar, caluniar, disseminar rumores.\n\nA sequência correta, de cima para baixo, é:",
+      "alternativas": ["3, 1, 4, 2", "1, 3, 2, 4", "3, 2, 4, 1", "2, 1, 4, 3", "4, 1, 3, 2"],
+      "gabarito": "A",
+      "explicacao": "Pelo art. 3º da Lei nº 13.185/2015: social = ignorar, isolar e excluir (3); verbal = insultar, xingar e apelidar pejorativamente (1); material = furtar, roubar, destruir pertences (4); moral = difamar, caluniar, disseminar rumores (2). Sequência: 3, 1, 4, 2.",
+      "aula": {
+        "titulo": "Tipos de bullying (art. 3º)",
+        "texto": "**Verbal:** insultar, xingar, apelidar. **Moral:** difamar, caluniar, espalhar rumores. **Sexual:** assediar, induzir e/ou abusar. **Social:** ignorar, isolar, excluir. **Psicológica:** perseguir, amedrontar, aterrorizar, intimidar, dominar, manipular, chantagear, infernizar. **Físico:** socar, chutar, bater. **Material:** furtar, roubar, destruir pertences. **Virtual:** depreciar, enviar mensagens intrusivas, adulterar fotos e dados pessoais.",
+        "exemplos": ["Excluir um colega do grupo de propósito é bullying social."],
+        "macete": "Moral mexe com a reputação; social, com a convivência.",
+        "atencao": "São oito tipos no art. 3º."
+      },
+      "dica": "Rumor = moral; isolamento = social.",
+      "dicaBolso": "8 tipos de bullying.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.185/2015, art. 3º, I a VIII (planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "Segundo a Lei nº 13.185/2015, há intimidação sistemática na rede mundial de computadores (cyberbullying) quando se usarem os instrumentos que lhe são próprios para:",
+      "alternativas": [
+        "depreciar, incitar a violência, adulterar fotos e dados pessoais com o intuito de criar meios de constrangimento psicossocial.",
+        "realizar pesquisas escolares em sites de busca.",
+        "enviar trabalhos escolares ao professor por e-mail.",
+        "participar de aulas remotas com a câmera desligada.",
+        "publicar opiniões respeitosas em redes sociais."
+      ],
+      "gabarito": "A",
+      "explicacao": "O parágrafo único do art. 2º da Lei nº 13.185/2015 define cyberbullying como o uso dos instrumentos da internet para depreciar, incitar a violência, adulterar fotos e dados pessoais com o intuito de criar meios de constrangimento psicossocial. As demais alternativas descrevem usos legítimos da rede.",
+      "aula": {
+        "titulo": "Cyberbullying",
+        "texto": "Na internet, há bullying quando se usa a rede para **depreciar**, **incitar a violência** ou **adulterar fotos e dados pessoais** a fim de **constranger** (art. 2º, parágrafo único). O art. 3º, VIII, chama esse tipo de **virtual**.",
+        "exemplos": ["Montagem com a foto de um colega espalhada no grupo da turma."],
+        "macete": "Ciber = mesma crueldade, outro meio.",
+        "atencao": "A escola deve agir mesmo quando o ataque ocorre fora do horário de aula, se envolve a comunidade escolar."
+      },
+      "dica": "Cyberbullying: depreciar, incitar violência, adulterar fotos e dados.",
+      "dicaBolso": "Cyberbullying = bullying virtual.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.185/2015, arts. 2º, parágrafo único, e 3º, VIII (planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "Entre os objetivos do Programa de Combate à Intimidação Sistemática, previstos no art. 4º da Lei nº 13.185/2015, está:",
+      "alternativas": [
+        "punir severamente os agressores, com expulsão imediata da escola.",
+        "evitar, tanto quanto possível, a punição dos agressores, privilegiando mecanismos e instrumentos alternativos que promovam a efetiva responsabilização e a mudança de comportamento hostil.",
+        "transferir a responsabilidade pelo combate ao bullying exclusivamente às famílias.",
+        "proibir o uso de celulares por alunos em qualquer local.",
+        "dispensar a capacitação de docentes, por se tratar de tema policial."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 4º, VIII, da Lei nº 13.185/2015 prevê evitar, tanto quanto possível, a punição dos agressores, privilegiando mecanismos alternativos que promovam responsabilização e mudança de comportamento. A lei também prevê capacitar docentes e equipes pedagógicas (II) e dar assistência psicológica, social e jurídica às vítimas e aos agressores (V).",
+      "aula": {
+        "titulo": "Objetivos do programa (art. 4º)",
+        "texto": "Prevenir e combater o bullying; **capacitar docentes** e equipes pedagógicas; fazer **campanhas**; orientar **pais e responsáveis**; dar **assistência psicológica, social e jurídica a vítimas e agressores**; integrar a mídia às escolas; promover **cidadania, empatia e cultura de paz**; **evitar a punição**, preferindo a **responsabilização** e a **mudança de comportamento**.",
+        "exemplos": ["Círculo restaurativo entre agressor e vítima, com mediação."],
+        "macete": "A lei prefere educar o agressor a punir.",
+        "atencao": "A assistência é para vítimas E agressores."
+      },
+      "dica": "Responsabilizar e mudar comportamento, evitando punição.",
+      "dicaBolso": "Bullying: responsabilizar, não só punir.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.185/2015, art. 4º, I a IX (planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "Conforme a Lei nº 13.185/2015, é dever do estabelecimento de ensino, dos clubes e das agremiações recreativas assegurar medidas de:",
+      "alternativas": [
+        "conscientização, prevenção, diagnose e combate à violência e à intimidação sistemática (bullying).",
+        "seleção de alunos sem histórico de conflitos.",
+        "vigilância por câmeras em todos os banheiros.",
+        "expulsão automática de qualquer aluno envolvido em conflito.",
+        "divulgação pública dos nomes dos agressores."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 5º da Lei nº 13.185/2015 impõe às escolas, clubes e agremiações o dever de assegurar medidas de conscientização, prevenção, diagnose e combate à violência e ao bullying. Expor nomes de alunos ou instalar câmeras em banheiros violaria o direito ao respeito e à intimidade (ECA, art. 17).",
+      "aula": {
+        "titulo": "Dever da escola (art. 5º) e relatórios (art. 6º)",
+        "texto": "**Art. 5º:** escola, clube e agremiação devem garantir **conscientização, prevenção, diagnose e combate**. **Art. 6º:** **relatórios bimestrais** das ocorrências nos Estados e Municípios, para planejar as ações. A LDB (art. 12, IX) também manda a escola combater a violência, especialmente o bullying.",
+        "exemplos": ["Semana de prevenção ao bullying com rodas de conversa."],
+        "macete": "Art. 5º: CPDC — conscientizar, prevenir, diagnosticar, combater.",
+        "atencao": "Os relatórios são bimestrais."
+      },
+      "dica": "Art. 5º: conscientização, prevenção, diagnose e combate.",
+      "dicaBolso": "Relatórios de bullying: bimestrais.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.185/2015, arts. 5º e 6º; Lei nº 9.394/1996, art. 12, IX (planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "A Lei nº 13.185/2015 prevê a produção e publicação de relatórios das ocorrências de intimidação sistemática (bullying) nos Estados e Municípios para planejamento das ações, com periodicidade:",
+      "alternativas": ["mensal.", "bimestral.", "semestral.", "anual.", "quadrienal."],
+      "gabarito": "B",
+      "explicacao": "O art. 6º da Lei nº 13.185/2015 determina a produção e publicação de relatórios bimestrais das ocorrências de bullying nos Estados e Municípios, para o planejamento das ações.",
+      "aula": {
+        "titulo": "Relatórios bimestrais",
+        "texto": "O art. 6º manda produzir e publicar **relatórios bimestrais** das ocorrências de bullying nos **Estados e Municípios**. O art. 7º permite que os entes federados firmem **convênios e parcerias** para executar o programa.",
+        "exemplos": ["Secretaria de Educação consolida os registros das escolas a cada dois meses."],
+        "macete": "Bullying, bimestral: dois Bs.",
+        "atencao": "Não confunda com a Lei Lucas, cujo curso de primeiros socorros é anual."
+      },
+      "dica": "Relatórios de bullying: a cada dois meses.",
+      "dicaBolso": "Bullying: relatório bimestral.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.185/2015, arts. 6º e 7º (planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "A Lei nº 13.722/2018 (Lei Lucas) torna obrigatória a capacitação em noções básicas de primeiros socorros de professores e funcionários de estabelecimentos de ensino públicos e privados de educação básica e de estabelecimentos de recreação infantil. Segundo a lei, o curso deverá ser ofertado:",
+      "alternativas": ["a cada cinco anos.", "anualmente.", "apenas no ingresso do servidor.", "a cada dois anos.", "somente quando houver acidente na escola."],
+      "gabarito": "B",
+      "explicacao": "O art. 1º, §1º, da Lei nº 13.722/2018 diz que o curso deverá ser ofertado anualmente e destinar-se-á à capacitação e/ou reciclagem de parte dos professores e funcionários, sem prejuízo de suas atividades ordinárias.",
+      "aula": {
+        "titulo": "Lei Lucas: primeiros socorros na escola",
+        "texto": "Capacitação **anual** em **primeiros socorros** para **parte** dos professores e funcionários das escolas **públicas e privadas** de educação básica e de **recreação infantil**. A quantidade de capacitados é definida em **regulamento**, proporcional ao número de profissionais ou ao fluxo de crianças. Na rede pública, a responsabilidade é dos **sistemas ou redes de ensino**.",
+        "exemplos": ["Funcionária treinada aplica a manobra de desengasgo em uma criança."],
+        "macete": "Lucas = curso anual.",
+        "atencao": "A lei não exige que todos os funcionários façam o curso: parte da equipe, conforme regulamento."
+      },
+      "dica": "Curso anual, para parte da equipe.",
+      "dicaBolso": "Lei Lucas: curso anual.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.722/2018, art. 1º, §§ 1º a 3º (planalto.gov.br). Edital de Sete Barras-SP 2026 (Monitor e Professor Auxiliar: Lei Lucas)."
+    },
+    {
+      "enunciado": "Segundo a Lei nº 13.722/2018, os cursos de primeiros socorros serão ministrados por entidades municipais ou estaduais especializadas em práticas de auxílio imediato e emergencial à população, no caso dos estabelecimentos públicos, e por profissionais habilitados, no caso dos privados, e têm por objetivo:",
+      "alternativas": [
+        "formar médicos socorristas para atuar nas escolas.",
+        "capacitar os professores e funcionários para identificar e agir preventivamente em situações de emergência e urgência médicas, até que o suporte médico especializado, local ou remoto, se torne possível.",
+        "substituir o serviço de atendimento móvel de urgência.",
+        "autorizar a administração de medicamentos controlados pelos professores.",
+        "habilitar os funcionários a realizar procedimentos cirúrgicos simples."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 2º da Lei nº 13.722/2018 diz que os cursos visam capacitar professores e funcionários para identificar e agir preventivamente em situações de emergência e urgência médicas, até que o suporte médico especializado, local ou remoto, se torne possível. Não substituem o socorro profissional.",
+      "aula": {
+        "titulo": "Objetivo dos cursos e kits",
+        "texto": "Capacitar para **identificar e agir preventivamente** em **emergência e urgência**, **até a chegada do suporte especializado**. O conteúdo é **compatível com a faixa etária** do público (§1º), e as escolas devem ter **kits de primeiros socorros** (§2º).",
+        "exemplos": ["Afastar curiosos, avaliar a criança e ligar para o SAMU (192)."],
+        "macete": "Socorrista leigo: reconhece, age e chama ajuda.",
+        "atencao": "O curso não autoriza procedimentos privativos de profissionais de saúde."
+      },
+      "dica": "Agir até o suporte especializado chegar.",
+      "dicaBolso": "Lei Lucas: agir até o socorro chegar.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.722/2018, art. 2º e §§ 1º e 2º (planalto.gov.br). Edital de Sete Barras-SP 2026 (Lei Lucas)."
+    },
+    {
+      "enunciado": "Conforme a Lei nº 13.722/2018, os estabelecimentos de ensino deverão afixar em local visível:",
+      "alternativas": [
+        "a certificação que comprove a realização da capacitação e o nome dos profissionais capacitados.",
+        "a lista de alunos com doenças crônicas.",
+        "o telefone pessoal dos professores.",
+        "o boletim de notas dos alunos.",
+        "a relação de medicamentos disponíveis na escola."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 3º da Lei nº 13.722/2018 obriga os estabelecimentos a afixar em local visível a certificação que comprove a realização da capacitação e o nome dos profissionais capacitados. Expor dados de saúde ou notas de alunos violaria a privacidade.",
+      "aula": {
+        "titulo": "Certificado visível (art. 3º)",
+        "texto": "A escola deve afixar em **local visível** a **certificação** da capacitação e o **nome dos profissionais capacitados**. Assim, em uma emergência, qualquer pessoa sabe a quem recorrer.",
+        "exemplos": ["Quadro na secretaria com os nomes dos funcionários treinados."],
+        "macete": "Quem sabe socorrer tem o nome na parede.",
+        "atencao": "Informações de saúde dos alunos são sigilosas."
+      },
+      "dica": "Afixar certificado e nomes dos capacitados.",
+      "dicaBolso": "Lei Lucas: certificado visível.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.722/2018, art. 3º (planalto.gov.br). Edital de Sete Barras-SP 2026 (Lei Lucas)."
+    },
+    {
+      "enunciado": "O descumprimento das disposições da Lei nº 13.722/2018 sujeita o estabelecimento às seguintes penalidades, aplicadas pela autoridade administrativa, EXCETO:",
+      "alternativas": [
+        "notificação de descumprimento da lei.",
+        "multa, aplicada em dobro em caso de reincidência.",
+        "cassação do alvará de funcionamento ou da autorização concedida pelo órgão de educação, em caso de nova reincidência, quando se tratar de creche ou estabelecimento particular.",
+        "responsabilização patrimonial do agente público, em caso de nova reincidência, quando se tratar de creche ou estabelecimento público.",
+        "prisão em flagrante do diretor da escola na primeira ocorrência."
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 4º da Lei nº 13.722/2018 prevê notificação, multa (em dobro na reincidência) e, em nova reincidência, cassação do alvará ou da autorização (estabelecimentos particulares) ou responsabilização patrimonial do agente público (estabelecimentos públicos). Prisão do diretor não é penalidade da lei.",
+      "aula": {
+        "titulo": "Penalidades da Lei Lucas (art. 4º)",
+        "texto": "Escala: **I** **notificação**; **II** **multa** (dobra na reincidência); **III** em **nova reincidência**: **cassação do alvará** ou da autorização (particulares) ou **responsabilização patrimonial do agente público** (públicos).",
+        "exemplos": ["Creche particular reincidente duas vezes pode perder o alvará."],
+        "macete": "Avisa, multa, cassa.",
+        "atencao": "As penalidades são administrativas."
+      },
+      "dica": "Notificação → multa → cassação ou responsabilização.",
+      "dicaBolso": "Lei Lucas: notifica, multa, cassa.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.722/2018, art. 4º, I a III (planalto.gov.br). Edital de Sete Barras-SP 2026 (Lei Lucas)."
+    },
+    {
+      "enunciado": "Segundo a Lei nº 13.722/2018, os estabelecimentos de ensino e de recreação abrangidos pela lei deverão estar integrados:",
+      "alternativas": [
+        "à rede de atenção de urgência e emergência de sua região e estabelecer fluxo de encaminhamento para uma unidade de saúde de referência.",
+        "ao Conselho Tutelar, que realizará os atendimentos de urgência.",
+        "à polícia militar, para o transporte dos alunos feridos.",
+        "a clínicas particulares conveniadas, exclusivamente.",
+        "ao Conselho Municipal de Educação, que ministrará os cursos."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 5º da Lei nº 13.722/2018 determina que os estabelecimentos estejam integrados à rede de atenção de urgência e emergência de sua região e estabeleçam fluxo de encaminhamento para uma unidade de saúde de referência.",
+      "aula": {
+        "titulo": "Integração com a rede de urgência",
+        "texto": "Além de capacitar a equipe, a escola deve estar **integrada à rede de urgência e emergência** da região e ter um **fluxo de encaminhamento** para uma **unidade de saúde de referência** (art. 5º).",
+        "exemplos": ["A escola sabe para qual UPA levar o aluno e tem o número do SAMU visível."],
+        "macete": "Treinar a equipe e saber para onde levar.",
+        "atencao": "Conselho Tutelar não presta socorro médico."
+      },
+      "dica": "Rede de urgência + fluxo para unidade de referência.",
+      "dicaBolso": "Lei Lucas: fluxo para a saúde.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.722/2018, art. 5º (planalto.gov.br). Edital de Sete Barras-SP 2026 (Lei Lucas)."
+    },
+    {
+      "enunciado": "A Resolução CNE/CEB nº 4/2010, que define as Diretrizes Curriculares Nacionais Gerais para a Educação Básica, organiza a educação básica nas seguintes etapas:",
+      "alternativas": [
+        "educação infantil, ensino fundamental (obrigatório, com 9 anos de duração) e ensino médio.",
+        "creche, pré-escola e educação de jovens e adultos.",
+        "ensino fundamental, ensino médio e educação profissional.",
+        "educação infantil, educação especial e ensino superior.",
+        "alfabetização, ensino primário e ensino secundário."
+      ],
+      "gabarito": "A",
+      "explicacao": "A Resolução CNE/CEB nº 4/2010 (art. 21) organiza a educação básica em três etapas: educação infantil (creche e pré-escola), ensino fundamental obrigatório com 9 anos de duração e ensino médio. Educação especial, EJA e educação profissional são modalidades, não etapas.",
+      "aula": {
+        "titulo": "DCN Gerais (Resolução CNE/CEB 4/2010)",
+        "texto": "**Etapas:** **educação infantil** (creche até 3 anos e pré-escola 4 e 5); **ensino fundamental** de **9 anos**; **ensino médio**. **Modalidades:** **EJA**, **educação especial**, **educação profissional e tecnológica**, **educação do campo**, **escolar indígena**, **escolar quilombola** e **a distância**. O currículo tem **base nacional comum** e **parte diversificada**, que formam um todo integrado.",
+        "exemplos": ["Educação do campo é modalidade, não etapa."],
+        "macete": "Três etapas; várias modalidades que atravessam as etapas.",
+        "atencao": "As DCN Gerais orientam todas as outras diretrizes específicas."
+      },
+      "dica": "Etapas: infantil, fundamental e médio.",
+      "dicaBolso": "DCN 2010: três etapas.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução CNE/CEB nº 4, de 13 de julho de 2010 (DCN Gerais para a Educação Básica), arts. 14, 21 e 27 (portal.mec.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "Segundo as Diretrizes Curriculares Nacionais Gerais para a Educação Básica (Resolução CNE/CEB nº 4/2010), a base nacional comum e a parte diversificada do currículo:",
+      "alternativas": [
+        "não podem se constituir em dois blocos distintos, devendo formar um todo integrado.",
+        "devem ser trabalhadas em turnos separados.",
+        "são escolhidas livremente pelos alunos.",
+        "são definidas exclusivamente pelo Conselho Escolar.",
+        "devem ter carga horária idêntica, metade para cada parte."
+      ],
+      "gabarito": "A",
+      "explicacao": "As DCN Gerais (Resolução CNE/CEB nº 4/2010, arts. 14 e 15) estabelecem que a base nacional comum e a parte diversificada não podem se constituir em dois blocos distintos: devem formar um todo integrado, com a parte diversificada enriquecendo e complementando a base comum.",
+      "aula": {
+        "titulo": "Currículo integrado",
+        "texto": "A **base nacional comum** traz os conhecimentos que todos devem aprender; a **parte diversificada** enriquece e complementa, considerando as características regionais e locais. As duas formam um **todo integrado**, e não blocos separados.",
+        "exemplos": ["Na aula de Geografia, estudar o relevo do Vale do Ribeira integra a base comum e a realidade local."],
+        "macete": "Comum e diversificada: uma só costura.",
+        "atencao": "Não há divisão de carga horária meio a meio prevista."
+      },
+      "dica": "Base comum e parte diversificada: todo integrado.",
+      "dicaBolso": "Currículo: todo integrado.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução CNE/CEB nº 4/2010, arts. 14 e 15; Lei nº 9.394/1996, art. 26 (portal.mec.gov.br; planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "Leia a situação: uma escola percebe que um aluno é chamado diariamente por apelidos depreciativos e que fotos dele foram alteradas e espalhadas em um grupo de mensagens da turma. Com base na Lei nº 13.185/2015, assinale a alternativa que descreve corretamente a situação e a conduta esperada da escola.",
+      "alternativas": [
+        "Trata-se apenas de brincadeira entre colegas, e a escola não deve intervir.",
+        "Há intimidação sistemática verbal e virtual; a escola deve adotar medidas de prevenção, diagnose e combate, orientar as famílias e oferecer assistência à vítima e aos agressores.",
+        "Há crime de responsabilidade do diretor, que deve ser preso.",
+        "Por ocorrer fora da escola, o caso virtual não é de interesse da instituição.",
+        "A escola deve expulsar imediatamente todos os alunos do grupo de mensagens."
+      ],
+      "gabarito": "B",
+      "explicacao": "Apelidos pejorativos repetidos configuram bullying verbal (art. 3º, I) e a adulteração e divulgação de fotos configura cyberbullying ou bullying virtual (arts. 2º, parágrafo único, e 3º, VIII). A escola deve assegurar medidas de conscientização, prevenção, diagnose e combate (art. 5º), orientar pais (art. 4º, IV) e dar assistência a vítimas e agressores (art. 4º, V), evitando, tanto quanto possível, a punição pura e simples (art. 4º, VIII).",
+      "aula": {
+        "titulo": "Como a escola age diante do bullying",
+        "texto": "Passos coerentes com a lei: **identificar** (diagnose), **acolher a vítima**, **ouvir os envolvidos**, **envolver as famílias**, **responsabilizar** os agressores com medidas educativas e **acompanhar** a mudança de comportamento. A escola atua mesmo quando a agressão ocorre na internet, se envolve a comunidade escolar.",
+        "exemplos": ["Reunião com as famílias e trabalho de empatia com a turma."],
+        "macete": "Identificar, acolher, envolver, responsabilizar, acompanhar.",
+        "atencao": "Ignorar o caso contraria o dever do art. 5º."
+      },
+      "dica": "Apelidos = verbal; fotos adulteradas = virtual.",
+      "dicaBolso": "Bullying: escola sempre age.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.185/2015, arts. 2º, 3º, 4º e 5º (planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    }
+  ]
+}
