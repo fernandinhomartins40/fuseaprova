@@ -19,6 +19,7 @@ import { PACOTE_IMBUIA_2026 } from './imbuia2026/pacote.js';
 import { PACOTE_PIRAQUARA_2026 } from './piraquara2026/pacote.js';
 import { PACOTE_CAMARA_QUATRO_BARRAS_2026 } from './camaraQuatroBarras2026/pacote.js';
 import { PACOTE_PAICANDU_2026 } from './paicandu2026/pacote.js';
+import { PACOTE_ITAGUAJE_2026 } from './itaguaje2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -40,6 +41,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_PIRAQUARA_2026,
   PACOTE_CAMARA_QUATRO_BARRAS_2026,
   PACOTE_PAICANDU_2026,
+  PACOTE_ITAGUAJE_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */
