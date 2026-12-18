@@ -14,6 +14,7 @@ import { PACOTE_SAO_JORGE_DO_IVAI_2026 } from './saoJorgeDoIvai2026/pacote.js';
 import { PACOTE_RIQUEZA_2026 } from './riqueza2026/pacote.js';
 import { PACOTE_CAMARA_PARANAGUA_2026 } from './camaraParanagua2026/pacote.js';
 import { PACOTE_BROCHIER_2026 } from './brochier2026/pacote.js';
+import { PACOTE_VERA_CRUZ_2026 } from './veraCruz2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -30,6 +31,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_RIQUEZA_2026,
   PACOTE_CAMARA_PARANAGUA_2026,
   PACOTE_BROCHIER_2026,
+  PACOTE_VERA_CRUZ_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */

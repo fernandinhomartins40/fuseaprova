@@ -13,6 +13,7 @@ import { MONTAGEM_SAO_JORGE_DO_IVAI_2026 } from './saoJorgeDoIvai2026/montagem.j
 import { MONTAGEM_RIQUEZA_2026 } from './riqueza2026/montagem.js';
 import { MONTAGEM_CAMARA_PARANAGUA_2026 } from './camaraParanagua2026/montagem.js';
 import { MONTAGEM_BROCHIER_2026 } from './brochier2026/montagem.js';
+import { MONTAGEM_VERA_CRUZ_2026 } from './veraCruz2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -27,4 +28,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_RIQUEZA_2026,
   MONTAGEM_CAMARA_PARANAGUA_2026,
   MONTAGEM_BROCHIER_2026,
+  MONTAGEM_VERA_CRUZ_2026,
 ];
