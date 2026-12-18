@@ -1,0 +1,784 @@
+{
+  "slug": "pinhais-pr-2026",
+  "pasta": "pinhais2026",
+  "constante": "PINHAIS",
+  "municipio": "Pinhais",
+  "uf": "PR",
+  "ano": 2026,
+  "banca": "FAFIPA",
+  "dataProva": "2027-01-24",
+  "cadastroReserva": true,
+  "orgao": "Prefeitura Municipal de Pinhais",
+  "numero": "Concurso Público, Edital de Abertura n.º 01.002/2026, e Concurso para Emprego Público, Edital n.º 01.004/2026",
+  "publicacao": "2026-12-04",
+  "regime": "Estatutário no Edital 01.002 e CLT (emprego público) no Edital 01.004 (item 1.2).",
+  "validade": "02 (dois) anos, a contar da homologação do resultado final, prorrogável por igual período (item 1.3).",
+  "links": [
+    {
+      "titulo": "Página do Edital 01.002/2026 na Fundação FAFIPA",
+      "url": "https://fundacaofafipa.org.br/concurso/4241-concurso-publico-do-municipio-de-pinhais-pr"
+    },
+    {
+      "titulo": "Página do Edital 01.004/2026 (emprego público) na Fundação FAFIPA",
+      "url": "https://fundacaofafipa.org.br/concurso/4240-concurso-para-emprego-publico-do-municipio-de-pinhais-pr"
+    },
+    {
+      "titulo": "Edital de Abertura n.º 01.002/2026",
+      "url": "https://anexos-r2.selecao.net.br/uploads/281/concursos/4241/anexos/8268b432-a9e2-409f-ae8c-5d6a15a2e5b4.pdf"
+    },
+    {
+      "titulo": "Edital de Abertura n.º 01.004/2026 (emprego público)",
+      "url": "https://anexos-r2.selecao.net.br/uploads/281/concursos/4240/anexos/1e20bd62-b94e-453a-896a-7b80a863edaf.pdf"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-12-04",
+      "texto": "Prazo para protocolização de impugnação em face do edital de abertura",
+      "fim": "2026-12-08"
+    },
+    {
+      "inicio": "2027-01-12",
+      "texto": "Resultado da análise das impugnações – consulta disponibilizada na área de acompanhamento do candidato"
+    },
+    {
+      "inicio": "2026-12-07",
+      "texto": "Período para solicitação de isenção da taxa de inscrição",
+      "fim": "2026-12-11"
+    },
+    {
+      "inicio": "2026-12-16",
+      "texto": "Divulgação do deferimento das solicitações de isenção"
+    },
+    {
+      "inicio": "2026-12-17",
+      "texto": "Período para recurso contra o indeferimento das isenções",
+      "fim": "2026-12-18"
+    },
+    {
+      "inicio": "2026-12-22",
+      "texto": "Homologação das isenções"
+    },
+    {
+      "inicio": "2026-12-07",
+      "texto": "Período para solicitação de inscrição",
+      "fim": "2027-01-07"
+    },
+    {
+      "inicio": "2026-12-07",
+      "texto": "Período para juntada de laudo médico (PcD & Condição Especial) e autodeclaração (PP)",
+      "fim": "2027-01-07"
+    },
+    {
+      "inicio": "2027-01-08",
+      "texto": "Prazo final para pagamento da taxa de inscrição"
+    },
+    {
+      "inicio": "2027-01-12",
+      "texto": "Divulgação do deferimento da inscrição"
+    },
+    {
+      "inicio": "2027-01-13",
+      "texto": "Período para recurso contra o indeferimento da inscrição",
+      "fim": "2027-01-14"
+    },
+    {
+      "inicio": "2027-01-19",
+      "texto": "Homologação das inscrições"
+    },
+    {
+      "inicio": "2027-01-19",
+      "texto": "Divulgação do horário e local de aplicação da prova"
+    },
+    {
+      "inicio": "2027-01-24",
+      "texto": "Aplicação da prova objetiva"
+    },
+    {
+      "inicio": "2027-01-25",
+      "texto": "Divulgação do gabarito preliminar e do caderno de questões"
+    },
+    {
+      "inicio": "2027-01-26",
+      "texto": "Período para recurso contra o gabarito preliminar e caderno de questões",
+      "fim": "2027-01-27"
+    },
+    {
+      "inicio": "2027-03-03",
+      "texto": "Divulgação do parecer dos recursos deferidos contra o gabarito preliminar"
+    },
+    {
+      "inicio": "2027-03-03",
+      "texto": "Divulgação do resultado preliminar da prova objetiva"
+    },
+    {
+      "inicio": "2027-03-03",
+      "texto": "Divulgação das folhas de respostas da prova objetiva"
+    },
+    {
+      "inicio": "2027-03-04",
+      "texto": "Período para recurso contra resultado preliminar da prova objetiva",
+      "fim": "2027-03-05"
+    },
+    {
+      "inicio": "2027-03-10",
+      "texto": "Divulgação do resultado definitivo da prova objetiva"
+    },
+    {
+      "inicio": "2027-03-10",
+      "texto": "Convocação para o procedimento de heteroidentificação"
+    },
+    {
+      "inicio": "2027-03-14",
+      "texto": "Aplicação do procedimento de heteroidentificação on line"
+    },
+    {
+      "inicio": "2027-03-18",
+      "texto": "Divulgação do resultado provisório"
+    },
+    {
+      "inicio": "2027-03-19",
+      "texto": "Período para recurso contra o resultado preliminar",
+      "fim": "2027-03-22"
+    },
+    {
+      "inicio": "2027-03-30",
+      "texto": "Divulgação do resultado definitivo"
+    },
+    {
+      "inicio": "2027-03-10",
+      "texto": "Convocação para prova de títulos"
+    },
+    {
+      "inicio": "2027-03-11",
+      "texto": "Período para upload da titulação no formulário online",
+      "fim": "2027-03-15"
+    },
+    {
+      "inicio": "2027-04-07",
+      "texto": "Resultado preliminar da prova de títulos"
+    },
+    {
+      "inicio": "2027-04-08",
+      "texto": "Período para recurso contra o resultado preliminar",
+      "fim": "2027-04-09"
+    },
+    {
+      "inicio": "2027-04-14",
+      "texto": "Resultado definitivo da prova de títulos"
+    },
+    {
+      "inicio": "2027-04-14",
+      "texto": "Divulgação do resultado final e classificação"
+    },
+    {
+      "inicio": "2027-04-15",
+      "texto": "Período para recurso contra o resultado final e classificação",
+      "fim": "2027-04-16"
+    },
+    {
+      "inicio": "2027-04-20",
+      "texto": "Homologação do resultado final e classificação"
+    },
+    {
+      "inicio": "2027-03-02",
+      "texto": "Convocação para o teste de aptidão física (emprego público, ACS)"
+    },
+    {
+      "inicio": "2027-03-14",
+      "texto": "Aplicação do teste de aptidão física (emprego público, ACS)"
+    },
+    {
+      "inicio": "2027-03-25",
+      "texto": "Resultado preliminar do teste de aptidão (emprego público, ACS)"
+    },
+    {
+      "inicio": "2027-04-06",
+      "texto": "Resultado definitivo do teste de aptidão física (emprego público, ACS)"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-12-07",
+    "fim": "2027-01-07"
+  },
+  "provas": [
+    {
+      "nivel": "medio",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 1.5,
+          "total": 15.0
+        },
+        {
+          "nome": "Raciocínio Lógico",
+          "questoes": 10,
+          "valor": 1.5,
+          "total": 15.0
+        },
+        {
+          "nome": "Informática",
+          "questoes": 5,
+          "valor": 1.0,
+          "total": 5.0
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 5,
+          "valor": 1.0,
+          "total": 5.0
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 30,
+          "valor": 2.0,
+          "total": 60.0
+        }
+      ]
+    },
+    {
+      "nivel": "superior",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 1.5,
+          "total": 15.0
+        },
+        {
+          "nome": "Raciocínio Lógico",
+          "questoes": 10,
+          "valor": 1.5,
+          "total": 15.0
+        },
+        {
+          "nome": "Informática",
+          "questoes": 5,
+          "valor": 1.0,
+          "total": 5.0
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 5,
+          "valor": 1.0,
+          "total": 5.0
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 30,
+          "valor": 2.0,
+          "total": 60.0
+        }
+      ]
+    }
+  ],
+  "notaMinima": "Nota igual ou superior a 60 (sessenta) pontos, numa escala de 0 a 100, do total da prova objetiva, além de não ser eliminado por outros critérios do edital. Nível superior tem prova de títulos e experiência (até 30 pontos).",
+  "retificacoes": [],
+  "cargos": [
+    {
+      "codigo": 1,
+      "nome": "Auxiliar de Enfermagem",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01 (01 AC) + CR",
+      "salario": "R$ 2.916,87",
+      "carga": "40h",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Curso de Auxiliar de Enfermagem, podendo ser nas modalidades Integrado, Concomitante ou Subsequente ao Ensino Médio; Registro no Conselho Profissional competente."
+      ],
+      "especificos": "Lei Orgânica do Município. Lei 8080/90. Lei 8142/90; Lei 7498/86. Código de Ética dos Profissionais de Enfermagem; Noções básicas de anatomia, fisiologia humana e imunologia. Necessidades humanas básicas: oxigenação, nutrição, dietética, hidratação, eliminações, medidas de higiene e conforto. Conhecimentos sobre microbiologia, parasitologia e epidemiologia. Farmacologia aplicada à enfermagem: cálculo e administração de medicação e soluções. Assistência prestada pelo auxiliar de enfermagem na rede hospitalar em: clínica médica; urgências e emergências; clínica cirúrgica; pediatria pré-parto; parto; puerpério; atenção ao recém-nascido; saúde do homem; saúde do idoso; Recomendações para a assistência à gestante e puérpera com Covid-19; Assistência prestada pelo auxiliar de enfermagem em unidade básica de saúde nos diferentes ciclos da vida. Hipertensão e diabetes nos diferentes ciclos da vida; Doenças infecciosas, infectocontagiosas e parasitárias; Imunização: calendário vacinal, vias de administração, doses, e rede de frios. Acolhimento à demanda espontânea; Prevenção de acidentes e primeiros socorros. Saúde do trabalhador e da trabalhadora; Saúde do idoso. Saúde mental; Cuidados de enfermagem relacionados ao conforto e à segurança do paciente: preparo do leito, higiene, massagem de conforto, posições para exames, transporte do paciente, contenção do paciente e paciente terminal. Preparo do corpo pós morte; Verificação de sinais vitais e valores de referência ao longo do ciclo da vida; coleta de material para exames, técnicas de curativo, utilização de crioterapia e termoterapia, nebulização, oxigenoterapia e sondagens. Infecção hospitalar: conceito e controle; Limpeza, desinfecção, esterilização, assepsia, antissepsia: conceitos e utilizações. Central de material e esterilização (CME); Resíduos sólidos de saúde e legislação vigente; Prevenção do câncer de mama e do colo uterino; Biossegurança; Política Nacional de Humanização; Normas e Diretrizes da Estratégia Saúde da Família.",
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "tecnico_enfermagem"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 2,
+      "nome": "Agente Municipal de Obras e Posturas",
+      "nivel": "tecnico",
+      "vagas": 2,
+      "vagasTexto": "02 (02 AC) + CR",
+      "salario": "R$ 4.346,02",
+      "carga": "40h",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Curso Técnico em Edificações, podendo ser nas modalidades Integrado, Concomitante ou Subsequente ao Ensino Médio; Registro no Conselho Profissional competente."
+      ],
+      "especificos": "Lei Orgânica do Município. Fundamentos da fiscalização municipal; atribuições e competências do Fiscal de Obras e Posturas; poder de polícia administrativa; fiscalização preventiva e corretiva; vistorias, inspeções e diligências; identificação de irregularidades; notificações, autos de infração, embargos, interdições e demais medidas administrativas; processo administrativo e elaboração de relatórios e documentos fiscais; Código de Obras e Edificações; Código de Posturas; Plano Diretor; uso e ocupação do solo; parcelamento, loteamento, desmembramento e remembramento; licenciamento de obras e atividades; alvarás, licenças, autorizações e habite-se; regularização de obras; fiscalização de obras públicas e particulares; verificação da conformidade entre projetos aprovados e obras executadas; reformas, ampliações e demolições; direito de construir; fiscalização de calçadas, muros, terrenos, logradouros e espaços públicos; condições de higiene, segurança e salubridade; acessibilidade; segurança contra incêndio; conforto térmico, acústico e luminoso; impactos de vizinhança; leitura e interpretação de projetos arquitetônicos, estruturais e de instalações prediais; plantas, cortes, fachadas, detalhes, escalas e cotas; levantamento de áreas; topografia básica; materiais e técnicas de construção; fundações, estruturas, alvenaria, coberturas, revestimentos, impermeabilização e acabamentos; instalações hidráulicas, sanitárias e elétricas; patologias construtivas; canteiro de obras; medição e controle de serviços; levantamento quantitativo e orçamento – noções; controle de qualidade e fidelidade de execução; segurança do trabalho; EPI e EPC; atendimento e orientação ao cidadão; princípios da Administração Pública; ética, responsabilidade e imparcialidade na fiscalização; Constituição Federal; Estatuto da Cidade; Lei nº 6.766/1979; Lei Brasileira de Inclusão e legislação urbanística e municipal aplicável.",
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "fiscal_obras"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 3,
+      "nome": "Educador Social",
+      "nivel": "medio",
+      "vagas": 3,
+      "vagasTexto": "03 (02 AC + 01 PP) + CR",
+      "salario": "R$ 3.038,53",
+      "carga": "40h",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "especificos": "Lei Orgânica do Município. Democracia. Direitos Sociais. Seguridade Social. Cidadania. Proteção Social e Educação Social e Comunitária. Noções Básicas sobre as Relações Humanas. Educação em saúde: higiene, saúde e cuidado. Direitos Humanos. Ética. Articulação em Rede e Trabalho Intersetorial. Visita Domiciliar. Planejamento, execução e avaliação de projeto. Elaboração de relatório. Violência e suas formas. Violência de Gênero. Política Nacional de Assistência Social. Norma Operacional Básica do Sistema Único de Assistência Social (NOB/SUAS). Lei Orgânica da Assistência Social (LOAS). Tipificação Nacional dos Serviços Socioassistenciais. Plano Nacional de Convivência Familiar e Comunitária. Trabalho Social com Famílias no âmbito do PAIF e PAEFI (PAIF: Serviço de Proteção e Atendimento Integral à Família e PAEFI: Serviço de Proteção e Atendimento Especializado a Famílias e Indivíduos). Política Nacional para Pessoa em Situação de Rua. Sistema Nacional de Atendimento Socioeducativo (SINASE). Marco Legal da Primeira Infância (Lei nº 13.257/2016). Legislação Constituição Federal de 1988: Capítulo da Ordem Social; Direitos Sociais. Estatuto da Criança e do Adolescente (ECA) Lei 8609/90 e suas alterações. Lei Maria da Penha Lei nº 11.340. Estatuto do Idoso Lei nº 10.741. Estatuto da Pessoa com Deficiência Lei nº 13.146. Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista Lei nº 12764/2012.",
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "social_juridico",
+      "profissoes": [
+        "educador_social"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 4,
+      "nome": "Técnico em Edificações",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01 (01 AC) + CR",
+      "salario": "R$ 4.346,02",
+      "carga": "40h",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Curso Técnico em Edificações, podendo ser nas modalidades Integrado, Concomitante ou Subsequente ao Ensino Médio; Registro no Conselho Profissional competente."
+      ],
+      "especificos": "Lei Orgânica do Município. Introdução a Construção de Edifícios. Leitura e Interpretação de Projetos. Escalas. Projetos arquitetônicos. Projeto e execução de instalações prediais – instalações elétricas, hidráulicas, sanitárias, telefonia, gás, mecânicas, ar-condicionado. Estruturas – desenho de estruturas em concreto armado e metálicas (plantas de formas e armação). Vocabulário técnico – significado dos termos usados em arquitetura e construção. Tecnologia das construções. Materiais de construção. Topografia. Orçamento de obras: estimativo detalhado (levantamento de quantitativos, planilhas, composições de custos, cronograma físico-financeiro). Execução e fiscalização de obras noções de segurança do trabalho. Desenho em AUTOCAD 14: menus, comandos, aplicações. Fundamentos de Mecânica dos Solos. Fundamentos de Topografia. Gestão de Pessoas. Processos Construtivos. Materiais e Ensaios Tecnológicos. Orçamento de Obra. Planejamento e Gestão da Produção. Projeto de Pesquisa e Inovação.",
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "engenharia_civil",
+        "fiscal_obras"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 5,
+      "nome": "Técnico em Informática",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01 (01 AC) + CR",
+      "salario": "R$ 5.025,48",
+      "carga": "40h",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Curso Técnico em Informática, podendo ser nas modalidades Integrado, Concomitante ou Subsequente ao Ensino Médio; Carteira Nacional de Habilitação Categoria Mínima B."
+      ],
+      "especificos": "Lei Orgânica do Município. Gerência de projetos. Segurança da informação. Conceitos básicos. Políticas de segurança. Classificação de informações. Análise de vulnerabilidade. Arquitetura de computadores: conceitos de arquitetura de computadores. Engenharia de software. Ciclo de vida do software. Metodologias de desenvolvimento de software. Métricas e estimativas de software. Linguagens de programação. Padrões de projeto. Ferramentas de gerenciador de conteúdo (CMS). Arquitetura e tecnologias de sistemas de informação. Workflow e gerenciamento eletrônico de documentos. Arquitetura cliente-servidor. Arquitetura orientada a serviço. Arquitetura distribuída. Business Intelligence. Navegadores de internet (Internet Explorer, Microsoft Edge, Firefox, Chrome); Rede de Computadores: tipos de rede (LAN, MAN, WAN, PAN); arquiteturas de rede; topologias; modelos OSI da ISO; implementação, administração e manutenção de rede de computadores; Serviços de transferência de arquivos (HTTP, HTTPS, FTP); serviços de nomes (DNS); serviço de configuração (DHCP); equipamentos de conexão e transmissão (Gateways, switches, roteadores); meios de transmissão (par trançado, fibra ótica e link de rádio); cabeamento estruturado; Softwares maliciosos (virus, spywares, rootkit e outros); Segurança (antivirus, anti-spam, antispyware e firewall). Criptografia, protocolos criptográficos, sistemas de criptografia e aplicações.",
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "ti"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 6,
+      "nome": "Técnico em Segurança do Trabalho",
+      "nivel": "tecnico",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 4.346,02",
+      "carga": "40h",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Curso Técnico em Segurança do Trabalho, podendo ser nas modalidades Integrado, concomitante ou Subsequente ao Ensino Médio; Registro no Conselho Profissional Competente."
+      ],
+      "especificos": "Lei Orgânica do Município. Normas e instruções de procedimentos em segurança do trabalho. Equipamentos de proteção individual e coletiva. Doenças profissionais e doenças do trabalho: conceitos, causas, classificação. Medidas de controle: EPIs e EPCs. Legislação sobre higiene e segurança do trabalho; Segurança no trânsito; CIPA – Comissão Interna de Prevenção de Acidentes; Campanhas e SIPATs; Riscos ambientais: agentes químicos, físicos, biológicos, ergonômicos e mecânicos; organização do trabalho. PGR – Programa de Gerenciamento de Riscos. GRO – Gerenciamento de Riscos Ocupacionais. Plano de Ação. Inventário de Risco. Identificação de Perigos. Avaliação de Riscos. Controle de Riscos. Normas Regulamentadoras: NR-01 NR-4, NR-5, NR-6, NR-7, NR-8, NR-9, NR-10, NR – 11, NR-12, NR-15, NR-16, NR-17, NR-18, NR-20 NR-23, NR-24, NR- 25, NR-26, NR-28, NR-31, NR32, NR-33, NR-35 e NR-36, NR – 38. Normas técnicas brasileiras relacionadas às edificações. Ética e Responsabilidade.",
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 7,
+      "nome": "Bibliotecário",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 6.285,82",
+      "carga": "40h",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Graduação em Biblioteconomia e Registro no Conselho Profissional Competente."
+      ],
+      "especificos": "Lei Orgânica do Município. Fundamentos da Biblioteconomia; bibliotecas: tipos, funções, organização e administração; planejamento, organização, direção, avaliação e gestão de serviços bibliotecários; desenvolvimento e gestão de coleções; seleção, aquisição, avaliação, descarte e desbaste; preservação e conservação de acervos físicos e digitais; catalogação descritiva, pontos de acesso, entradas e cabeçalhos; AACR2 e noções de RDA; catalogação de diferentes tipos de materiais e suportes; Classificação Decimal Universal (CDU), estrutura, classes e tabelas auxiliares; indexação, análise de assunto, linguagens documentárias, descritores e vocabulários controlados; resumos e índices; catálogos e suas funções; bibliografias e fontes de informação; serviço de referência, atendimento e orientação ao usuário; Disseminação Seletiva da Informação (DSI), serviços de alerta e notificação corrente; fontes jurídicas de informação; DOU e DJ; bases de dados e sistemas de informação nacionais e internacionais; automação de bibliotecas, catálogos eletrônicos, sistemas de gerenciamento e bibliotecas digitais; normalização bibliográfica; ABNT – NBR vigentes; ética e legislação profissional; direitos autorais; acesso à informação; LGPD; Conselho Federal e Conselhos Regionais de Biblioteconomia.",
+      "prova": "superior",
+      "comuns": "superior",
+      "fases": [
+        {
+          "nome": "Prova de títulos e experiência profissional",
+          "carater": "classificatório",
+          "detalhe": "Até 30 pontos (item 13)."
+        }
+      ],
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ]
+    },
+    {
+      "codigo": 8,
+      "nome": "Designer Gráfico",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 AC) + CR",
+      "salario": "R$ 5.273,76",
+      "carga": "40h",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Graduação em Designer Gráfico/Produto ou Publicidade e Propaganda; Conhecimento em Informática."
+      ],
+      "especificos": "Lei Orgânica do Município. Fundamentos do design gráfico e da comunicação visual. Elementos e princípios da linguagem visual: cores, formas, contraste, equilíbrio, proporção e hierarquia visual. Teoria das cores e tipografia. Composição gráfica, diagramação e organização de elementos visuais. Identidade visual: criação de logotipos, marcas, símbolos e materiais institucionais. Design editorial: criação e diagramação de jornais, revistas, livros, cartilhas, folders e panfletos. Design publicitário: criação de anúncios, cartazes, banners, outdoors e materiais de divulgação. Produção gráfica: processos de impressão, formatos, resolução, sistemas de cores RGB e CMYK, fechamento e preparação de arquivos. Tratamento, edição e manipulação de imagens digitais. Imagens vetoriais e rasterizadas. Softwares de edição de imagens, ilustração vetorial e diagramação. Criação de peças gráficas e produção de conteúdo para internet e mídias sociais. Noções de edição de vídeos, animação gráfica e produção de vinhetas. Comunicação institucional e publicidade pública. Planejamento e criação de campanhas institucionais, educativas e informativas. Elaboração e desenvolvimento de briefings. Noções de marketing digital e planejamento de conteúdo para mídias sociais. Monitoramento e análise de métricas digitais: alcance, engajamento e interações. Acessibilidade na comunicação visual. Direitos autorais e utilização de imagens e recursos gráficos. Organização e gerenciamento de arquivos digitais. Ética e responsabilidade profissional.",
+      "prova": "superior",
+      "comuns": "superior",
+      "fases": [
+        {
+          "nome": "Prova de títulos e experiência profissional",
+          "carater": "classificatório",
+          "detalhe": "Até 30 pontos (item 13)."
+        }
+      ],
+      "area": "administrativo",
+      "profissoes": [
+        "jornalismo"
+      ]
+    },
+    {
+      "codigo": 9,
+      "nome": "Engenheiro Ambiental",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 7.297,94",
+      "carga": "40h",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Graduação em Engenharia Ambiental e Registro no Conselho Profissional competente."
+      ],
+      "especificos": "Lei Orgânica do Município. Engenharia ambiental. Biologia ambiental. Expressão gráfica. Microbiologia ambiental. Físico-química ambiental. Estatística aplicada à engenharia ambiental. Métodos topográficos, geodésicos e cartográficos. Desenvolvimento sustentável. Ecologia e meio ambiente. Conservação da biodiversidade. Unidades de conservação. Termodinâmica. Sociologia e meio ambiente. Gestão e tratamento de resíduos sólidos. Gerenciamento e tratamento de água e saneamento. Qualidade do solo e águas subterrâneas. Climatologia. Análise ambiental. Vistoria e elaboração de laudos e pareceres. Política Nacional de Meio Ambiente: sistemas de meio ambiente e instrumentos de gestão ambiental. Legislação ambiental. Desenvolvimento Sustentável. Recursos energéticos e energias renováveis. Conservação, manejo e uso dos recursos naturais. Auditoria e licenciamento ambiental. Impactos ambientais das políticas públicas. Zoneamento ecológico-econômico. Ecossistemas. Infrações ambientais: Lei Federal N° 9.605/98 e Decreto Federal N° 6.514/2008. Licenciamento e Fiscalização Ambiental: Lei N° 6.938/1981, Lei Estadual Nº 7.109/1979, Lei Geral do Licenciamento Ambiental (Lei Federal nº 15.190/2025), Resolução CONAMA N° 001/1986, Resolução CONAMA Nº 009/1987, Lei Estadual Nº 10.233/1992, Lei Federal N° 9.985/2000, Lei Estadual Nº 12.726/1999, Lei Federal N° 12.305/2010.",
+      "prova": "superior",
+      "comuns": "superior",
+      "fases": [
+        {
+          "nome": "Prova de títulos e experiência profissional",
+          "carater": "classificatório",
+          "detalhe": "Até 30 pontos (item 13)."
+        }
+      ],
+      "area": "administrativo",
+      "profissoes": [
+        "meio_ambiente"
+      ]
+    },
+    {
+      "codigo": 10,
+      "nome": "Fisioterapeuta",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 AC) + CR",
+      "salario": "R$ 5.273,76",
+      "carga": "20h",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Graduação em Fisioterapia e Registro no Conselho Profissional competente."
+      ],
+      "especificos": "Lei Orgânica do Município. Anatomia humana com ênfase no aparelho locomotor, sistema cardiorrespiratório e sistema nervoso; Fisiologia geral e Fisiologia do Exercício; Cinesiologia e Biomecânica aplicadas à prática fisioterapêutica; Avaliação funcional e propedêutica fisioterapêutica; Provas de função muscular, goniometria, dinamometria, testes ortopédicos e neurológicos; Análise da marcha e da postura; Exercícios terapêuticos, treinamento funcional e reeducação postural; Fisioterapia em Ortopedia e Traumatologia: avaliação, condutas, reabilitação pós-operatória e tratamento conservador; Fisioterapia Desportiva: prevenção de lesões, reabilitação esportiva, retorno seguro à atividade física; Fisioterapia Cardiovascular e Respiratória: avaliação, técnicas manuais e instrumentais, reabilitação pulmonar e cardíaca, assistência ventilatória, atuação em UTI e enfermaria; Fisioterapia Neurológica: condutas em lesões encefálicas e medulares, doenças neuromusculares e neuropediatria; Fisioterapia Pediátrica e Neonatal: avaliação, manejo de recém-nascidos prematuros, síndromes genéticas, distúrbios respiratórios e neurológicos; Fisioterapia em Geriatria e Gerontologia: avaliação funcional do idoso, prevenção de quedas, sarcopenia, osteoporose e síndromes geriátricas. Indicações, contraindicações, técnicas e efeitos fisiológicos da hidroterapia, mecanoterapia, eletroterapia, crioterapia, termoterapia superficial e profunda, fototerapia e terapia por ondas de choque; Massoterapia e terapias manuais: mobilizações, manipulações e liberação miofascial; Recursos terapêuticos complementares e integrativos reconhecidos pelo SUS; Utilização de Órteses e Próteses: avaliação, adaptação e acompanhamento funcional; Saúde coletiva: princípios do SUS, vigilância em saúde, promoção da saúde e prevenção de doenças; Saúde do Trabalhador: fisioterapia do trabalho, ergonomia, análise ergonômica do trabalho, prevenção de LER/DORT e readaptação funcional; Atenção domiciliar: critérios de inclusão, plano terapêutico, manejo de pacientes crônicos e paliativos; Conhecimento e procedimentos de prevenção, habilitação e reabilitação de pessoas com deficiência ou limitações funcionais; Avaliação e diagnóstico fisioterapêutico; Prática baseada em evidências; Interdisciplinaridade, humanização do cuidado e segurança do paciente. Código de Ética e Deontologia da Fisioterapia (Resolução COFFITO nº 424/2013 e atualizações pela Resolução nº 547/2022); Política Nacional de Atenção Básica (PNAB); Redes de Atenção à Saúde (RAS); Conhecimentos sobre saúde digital e telessaúde.",
+      "prova": "superior",
+      "comuns": "superior",
+      "fases": [
+        {
+          "nome": "Prova de títulos e experiência profissional",
+          "carater": "classificatório",
+          "detalhe": "Até 30 pontos (item 13)."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "fisioterapia"
+      ]
+    },
+    {
+      "codigo": 11,
+      "nome": "Fonoaudiólogo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 AC) + CR",
+      "salario": "R$ 5.273,76",
+      "carga": "20h",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Graduação em Fonoaudiologia; Registro no Conselho Profissional competente."
+      ],
+      "especificos": "Lei Orgânica do Município. Audiologia Clínica e Ocupacional: avaliação audiológica comportamental e instrumental, audiometria tonal liminar, vocal e imitanciometria, avaliação da função coclear e do processamento auditivo central, triagem auditiva neonatal, audiologia educacional e medidas de proteção à saúde auditiva no trabalho; Terapia fonoaudiológica no Transtorno do Espectro Autista (TEA): estratégias de intervenção baseadas em evidências, comunicação alternativa e aumentativa, integração sensorial e desenvolvimento da linguagem; Desenvolvimento do sistema auditivo e neurossensorial; Desenvolvimento neuropsicomotor, da linguagem oral e escrita, e aquisição da fala; Anatomia e fisiologia dos órgãos da fala, da voz, da audição e dos sistemas relacionados à linguagem e comunicação; Motricidade Orofacial: avaliação, diagnóstico e intervenção nos distúrbios miofuncionais orofaciais; Sistemas e processos de comunicação. Fonética e Fonologia. Patologias fonoaudiológicas: definição, etiologia, diagnóstico clínico e terapêutico de alterações da comunicação oral e escrita, linguagem, fala, voz, audição e motricidade orofacial; Alterações da linguagem de origem neurológica e déficits sensoriais ou cognitivos; Gagueira na criança e no adulto. Reabilitação fonoaudiológica. Psicomotricidade: fundamentos teóricos, etapas do desenvolvimento psicomotor, alterações psicomotoras e técnicas de intervenção em terapia fonoaudiológica; Voz: avaliação clínica e instrumental, classificação vocal, diagnóstico e intervenção nos distúrbios da voz, orientação vocal, cuidados com a saúde vocal, reabilitação vocal e técnicas de impostação; Saúde Pública. Código de Ética da Fonoaudiologia. Lei nº 6.965/1981 (regulamentação da profissão de Fonoaudiólogo) e suas atualizações; Lei nº 8.080/1990 e Lei nº 8.142/1990. Política Nacional de Saúde da Pessoa com Deficiência, Política Nacional de Atenção Básica (PNAB), Redes de Atenção à Saúde, atuação do fonoaudiólogo no SUS e nas diferentes linhas de cuidado; Humanização no atendimento, segurança do paciente, comunicação eficaz, atenção domiciliar e telessaúde.",
+      "prova": "superior",
+      "comuns": "superior",
+      "fases": [
+        {
+          "nome": "Prova de títulos e experiência profissional",
+          "carater": "classificatório",
+          "detalhe": "Até 30 pontos (item 13)."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "fonoaudiologia"
+      ]
+    },
+    {
+      "codigo": 12,
+      "nome": "Médico Infectologista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 9.862,30",
+      "carga": "20h",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Graduação em Medicina; Registro no Conselho Profissional competente; Registro de Qualificação de Especialista - RQE em Infectologia."
+      ],
+      "especificos": "Lei Orgânica do Município. Febre. Septicemia. Infecções em pacientes granulocitopênicos. Infecções causadas por microorganismos anaeróbicos. Tétano. Meningite por vírus e bactérias. Abscesso cerebral. Sinusites. Difteria. Tuberculose. Pneumonias bacterianas; viróticas e outras. Empiema pleural. Derrames pleurais. Toxoplasmose. Leptospirose. Hantaviroses. Actinomicose e Nocardias e infecções fúngicas. Endocardite. Pericardite. Gastroenterocolites infecciosas e virais. Hepatite por vírus. Leishmaniose cutânea e visceral. Febre tifóide. Dengue. Varicela. Sarampo. Rubéola. Escarlatina. Caxumba. Coqueluche. Herpes simples e zoster. Esquistossomose; filariose; parasitoses por helmintos e protozoários. Imunizações. Doenças sexualmente transmissíveis. Controle de infecções hospitalares. Síndrome da imunodeficiência adquirida. Cólera. Raiva. Malária. Antibióticos e antivirais. Sistema de agravos notificáveis e sistema de mortalidade. RENAME. Código de Ética Médica. Urgência e Emergência. Conhecimentos básicos em anatomia, fisiologia, bioquímica, histologia e embriologia.",
+      "prova": "superior",
+      "comuns": "superior",
+      "fases": [
+        {
+          "nome": "Prova de títulos e experiência profissional",
+          "carater": "classificatório",
+          "detalhe": "Até 30 pontos (item 13)."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade"
+      ]
+    },
+    {
+      "codigo": 13,
+      "nome": "Médico Psiquiatra",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 AC) + CR",
+      "salario": "R$ 9.862,30",
+      "carga": "20h",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Graduação em Medicina; Registro no Conselho Profissional competente; Registro de Qualificação de Especialista - RQE em Psiquiatria."
+      ],
+      "especificos": "Lei Orgânica do Município. Saúde Mental Comunitária: definição, diferenciação em relação à psiquiatria convencional. Saúde Mental no Brasil. Saúde Mental no SUS. Psicopatologia. Conhecimentos gerais dos transtornos psiquiátricos: Delirium, Demência, Transtornos Amnésticos e outros Transtornos Cognitivos; Transtornos Mentais devido a uma condição médica geral; Transtornos relacionados a substâncias; Esquizofrenia e outros Transtornos Psicóticos; Transtornos do Humor; Transtornos de Ansiedade; Transtornos Somatoformes; Transtorno Factício e Simulação; Transtornos Dissociativos; Transtornos da Adaptação; Transtornos da Personalidade; Transtornos Alimentares; Transtornos do Sono; Transtornos geralmente diagnosticados pela primeira vez na infância ou na adolescência. Transtornos Mentais causados por uma condição médica geral. Psiquiatria em populações especiais: crianças e adolescentes, idosos e mulheres. Tratamentos psiquiátricos: Psicoterapias, Psicofarmacologia, Eletroconvulsoterapia e outras terapias biológicas. Emergências Psiquiátricas. Suicídio. Ética em Psiquiatria. Psiquiatria Forense. Diagnóstico Sindrômico e Diagnóstico Nosológico.",
+      "prova": "superior",
+      "comuns": "superior",
+      "fases": [
+        {
+          "nome": "Prova de títulos e experiência profissional",
+          "carater": "classificatório",
+          "detalhe": "Até 30 pontos (item 13)."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade"
+      ]
+    },
+    {
+      "codigo": 14,
+      "nome": "Nutricionista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 AC) + CR",
+      "salario": "R$ 6.285,82",
+      "carga": "40h",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Graduação em Nutrição e Registro no Conselho Profissional competente."
+      ],
+      "especificos": "Lei Orgânica do Município. PNAN (Política Nacional de Alimentação e Nutrição), PNAE (Alimentação Escolar), e Estratégia Amamenta e Alimenta Brasil. Código de Ética do Nutricionista (Resolução CFN nº 599/2018). Lei nº 8.234/91 (Regulamenta a profissão de Nutricionista e determina outras providências). Rotulagem nutricional e legislação sanitária aplicada aos alimentos. Nutrição básica: nutrientes: conceito, classificação, funções, requerimentos, recomendações e fontes alimentares. Aspectos clínicos da carência e do excesso. Dietas não convencionais. Aspectos antropométricos, clínico e bioquímico da avaliação nutricional. Avaliação nutricional: métodos diretos e indiretos de avaliação nutricional. Técnicas de medição. Avaliação do estado e situação nutricional da população. Nutrição no Ciclo da Vida – da Gestação ao Envelhecimento. Modificações físicas, químicas e biológicas dos alimentos. Enfermidades transmitidas pelos alimentos. Técnica Dietética; Tecnologia de Alimentos; Produção de Alimentos; Microbiologia dos Alimentos; Toxicologia de Alimentos; Contaminações de Alimentos; Doenças Transmitidas por Alimentos; Controle de Qualidade; Higiene de Alimentos. Sistema de segurança alimentar e nutricional.",
+      "prova": "superior",
+      "comuns": "superior",
+      "fases": [
+        {
+          "nome": "Prova de títulos e experiência profissional",
+          "carater": "classificatório",
+          "detalhe": "Até 30 pontos (item 13)."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "nutricao"
+      ]
+    },
+    {
+      "codigo": 15,
+      "nome": "Técnico Operador de Audiovisual",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 AC) + CR",
+      "salario": "R$ 4.346,02",
+      "carga": "40h",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Graduação em Produção de Audiovisual; Conhecimentos de Informática."
+      ],
+      "especificos": "Lei Orgânica do Município. Fundamentos de audiovisual e linguagem audiovisual. Equipamentos de captação e reprodução de imagens: câmeras de vídeo, filmadoras, lentes, tripés, suportes, monitores, televisores, telas, projetores multimídia e painéis de LED. Noções de enquadramento, foco, exposição, balanço de branco, resolução, proporção de imagem, taxa de quadros e formatos de vídeo. Sistemas de conexão e transmissão de sinais de áudio e vídeo, incluindo HDMI, SDI, USB, VGA e interfaces de rede aplicáveis. Operação, configuração e integração de equipamentos audiovisuais. Preparação e operação de apresentações multimídia, projeções, gravações, videoconferências e transmissões ao vivo. Noções de captura, armazenamento, organização, conversão e edição básica de arquivos de áudio e vídeo. Fundamentos de iluminação cênica e audiovisual. Equipamentos de iluminação: refletores, luminárias, moving heads, painéis e fitas de LED, dimmers, controladoras, mesas de iluminação e acessórios. Temperatura de cor, intensidade luminosa, direção da luz, cores, focos e efeitos de iluminação. Operação, montagem, posicionamento, endereçamento, programação e controle de sistemas de iluminação. Protocolo DMX512 e noções de integração entre equipamentos e controladoras de iluminação. Noções de informática aplicada ao audiovisual, operação de softwares de apresentação e reprodução de mídia, gerenciamento de arquivos e mídias digitais, compatibilidade de formatos e resolução de problemas técnicos. Identificação e correção de falhas em equipamentos, conexões, sinais e sistemas audiovisuais. Conservação, limpeza, manutenção preventiva, armazenamento, transporte, inventário e controle de equipamentos e acessórios. Normas de segurança do trabalho aplicáveis às atividades audiovisuais, prevenção de acidentes, análise de riscos, sinalização e isolamento de áreas de trabalho, organização de cabos para prevenção de quedas, segurança em instalações elétricas, trabalho em altura, prevenção e combate a incêndio e procedimentos de emergência.",
+      "prova": "superior",
+      "comuns": "superior",
+      "fases": [
+        {
+          "nome": "Prova de títulos e experiência profissional",
+          "carater": "classificatório",
+          "detalhe": "Até 30 pontos (item 13)."
+        }
+      ],
+      "area": "administrativo",
+      "profissoes": [
+        "jornalismo"
+      ]
+    },
+    {
+      "codigo": 16,
+      "nome": "Terapeuta Ocupacional",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 5.273,76",
+      "carga": "30h",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Graduação em Terapia Ocupacional e Registro no Conselho Profissional competente."
+      ],
+      "especificos": "Lei Orgânica do Município. Fundamentos, princípios, evolução histórica e campos de atuação da Terapia Ocupacional; ocupação, atividade, cotidiano, participação e desempenho ocupacional; modelos teóricos e abordagens da Terapia Ocupacional; processo terapêutico-ocupacional: avaliação, análise de atividade, planejamento, intervenção, acompanhamento e reavaliação; avaliação funcional, cognitiva, motora, sensorial, perceptiva e psicossocial; atividades e recursos terapêuticos, artes, artesanato, jogos, atividades expressivas e produtivas; corpo, movimento e consciência corporal; desenvolvimento humano da infância ao envelhecimento; fisiologia e fisiopatologia aplicadas à Terapia Ocupacional; Terapia Ocupacional em Neurologia, traumatismo cranioencefálico e raquimedular, AVC, amputações, ortopedia, traumatologia, reumatologia, gerontologia, oncologia, hematologia, cardiologia, cuidados paliativos e saúde mental; atuação em ambiente hospitalar, unidades de internação e terapia intensiva; reabilitação psicossocial e funcional; Atividades de Vida Diária (AVD) e Atividades Instrumentais de Vida Diária (AIVD); autonomia, independência e participação social; Tecnologia Assistiva, órteses, adaptações e acessibilidade; inclusão escolar, social e profissional; ergonomia, trabalho e reabilitação profissional; equipe interdisciplinar e multiprofissional; orientação a familiares e cuidadores; bioética, pesquisa, bioestatística, documentação e registros profissionais; Políticas Públicas de Saúde; SUS; Atenção Primária; Rede de Atenção à Saúde; Saúde Mental e RAPS; Políticas Públicas de Assistência Social e SUAS; atenção à pessoa com deficiência; humanização; Código de Ética Profissional vigente e legislação aplicável à Terapia Ocupacional. A N E X O I I I - D O C R O N O G R A M A D E E X E C U Ç Ã O O cronograma apresentado trata-se de uma projeção para execução das atividades inerentes ao Concurso Público do Município de Pinhais, Estado do Paraná, podendo as datas sofrerem alterações segundo as necessidades da banca examinadora e do ente público promovente.",
+      "prova": "superior",
+      "comuns": "superior",
+      "fases": [
+        {
+          "nome": "Prova de títulos e experiência profissional",
+          "carater": "classificatório",
+          "detalhe": "Até 30 pontos (item 13)."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "terapia_ocupacional"
+      ]
+    },
+    {
+      "codigo": 17,
+      "nome": "Agente Comunitário de Saúde – UBS Perneta (emprego público)",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01 (01 AC) + CR",
+      "salario": "R$ 3.378,81",
+      "carga": "40h/s",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "1. Ensino médio completo; 2. Comprovar que reside na área da comunidade em que for atuar, desde a data da publicação deste edital; 3. Ter concluído, com aproveitamento, curso de formação inicial, com carga horária mínima de 40h."
+      ],
+      "especificos": "Lei Orgânica do Município. Legislação do SUS: Lei 8080/90; Lei 8142/90. Política Nacional de Atenção Básica. Regulamentação da profissão de Agente Comunitário de Saúde: Decreto nº 3.189/1999, Lei nº 13.595/2018; Lei 14.536/2023. O trabalho do agente comunitário de saúde: competências e habilidades; conceito de territorialização, área e microárea de abrangência. Acolhimento. Visita domiciliar: técnicas de levantamento das condições de vida e de saúde/doença da população; identificar situações de risco existentes na residência, entornos e entre os moradores. Cadastramento familiar e territorial. Estratégia de avaliação em saúde: conceitos, tipos, instrumentos e técnicas; Mapeamento da área e interpretação demográfica: identificação de situações de risco. Indicadores epidemiológicos, socioeconômicos e culturais. Educação em saúde. Atuação intersetorial. Planejamento de ações; Ferramentas de trabalho. Conhecimentos básicos e específicos sobre: problemas clínicos prevalentes na atenção primária à saúde; tuberculose; hanseníase; dengue; chicungunya; zica vírus; hipertensão arterial; diabetes mellitus; diarreia; desidratação; programa nacional de melhoria do acesso e da qualidade na atenção básica; infecções sexualmente transmissíveis, doenças infecciosas e infectocontagiosas, doenças parasitárias, COVID-19, nutrição ao longo da vida; principais grupos de alimentos; processo saúde-doença e seus determinantes/condicionantes; saúde da criança; saúde integral de adolescentes e jovens; saúde da mulher; saúde da gestante e aleitamento materno; doenças crônicas não transmissíveis, saúde do homem; saúde da pessoa idosa; saúde mental; saúde ambiental. Programas e Políticas Públicas de Saúde: programa nacional de imunização e esquema vacinal; política nacional de promoção da saúde: conceitos e estratégias; programa bolsa família; política nacional de educação popular em saúde. Cultura popular e sua relação com os processos educativos. Noções de ética e cidadania. Violência doméstica em suas diferentes vertentes.",
+      "prova": "medio",
+      "comuns": "acs",
+      "area": "saude_medio",
+      "profissoes": [
+        "acs"
+      ],
+      "fases": [
+        {
+          "nome": "Teste de aptidão física",
+          "carater": "eliminatório",
+          "detalhe": "Apto ou inapto (Edital 01.004, item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 18,
+      "nome": "Médico da Família (20h) (emprego público)",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 AC) + CR",
+      "salario": "R$ 10.707,63",
+      "carga": "20h/s",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Graduação em Medicina e registro no CRM"
+      ],
+      "especificos": "Lei Orgânica do Município. A atuação do médico dentro da estratégia saúde da família nos seguintes aspectos: Ética Médica; Antibioticoterapia; Anemias; Hipertensão arterial; Diabetes; Parasitoses intestinais; Esquistossomose; Cefaléias; Febre de origem indeterminada; Diarréias; Úlcera péptica; Hepatite; Hipertireoidismo; Hipotireoidismo; Insuficiência cardíaca; Doenças sexualmente transmissíveis; Cardiopatia isquêmica; Arritmias cardíacas; Doença pulmonar obstrutiva crônica; Dor torácica; Dor lombar; Ansiedade; Asma brônquica; Pneumonias; Tuberculose; Hanseníase; Leishmaniose; AIDS; Infecção Urinária; Enfermidades bucais; Epilepsia; Febre reumática; Artrites; Acidentes por animais peçonhentos; Micoses superficiais; Obesidade; Dislipidemias. Sistema Único de Saúde (SUS): conceitos básicos; primeiro atendimento em emergências médicas; saúde mental (alcoolismo, abstinência alcoólica, surtos psicóticos, pânico, depressão, transtorno bipolar, esquizofrenia); automutilação e tentativa de suicídio. Relação de Medicamentos Essenciais - RENAME. Código de Ética Médica. Urgência e Emergência. Conhecimentos básicos em anatomia, fisiologia, bioquímica, histologia e embriologia. A N E X O I I I - D O C R O N O G R A M A D E E X E C U Ç Ã O O cronograma apresentado trata-se de uma projeção para execução das atividades inerentes ao Concurso para Emprego Público do Município de Pinhais, Estado do Paraná, podendo as datas sofrerem alterações segundo as necessidades da banca examinadora e do ente público promovente.",
+      "prova": "superior",
+      "comuns": "medico",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos e experiência profissional",
+          "carater": "classificatório",
+          "detalhe": "Até 30 pontos (item 13)."
+        }
+      ]
+    },
+    {
+      "codigo": 19,
+      "nome": "Médico da Família (40h) (emprego público)",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 AC) + CR",
+      "salario": "R$ 21.415,26",
+      "carga": "40h/s",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Graduação em Medicina e registro no CRM"
+      ],
+      "especificos": "Lei Orgânica do Município. A atuação do médico dentro da estratégia saúde da família nos seguintes aspectos: Ética Médica; Antibioticoterapia; Anemias; Hipertensão arterial; Diabetes; Parasitoses intestinais; Esquistossomose; Cefaléias; Febre de origem indeterminada; Diarréias; Úlcera péptica; Hepatite; Hipertireoidismo; Hipotireoidismo; Insuficiência cardíaca; Doenças sexualmente transmissíveis; Cardiopatia isquêmica; Arritmias cardíacas; Doença pulmonar obstrutiva crônica; Dor torácica; Dor lombar; Ansiedade; Asma brônquica; Pneumonias; Tuberculose; Hanseníase; Leishmaniose; AIDS; Infecção Urinária; Enfermidades bucais; Epilepsia; Febre reumática; Artrites; Acidentes por animais peçonhentos; Micoses superficiais; Obesidade; Dislipidemias. Sistema Único de Saúde (SUS): conceitos básicos; primeiro atendimento em emergências médicas; saúde mental (alcoolismo, abstinência alcoólica, surtos psicóticos, pânico, depressão, transtorno bipolar, esquizofrenia); automutilação e tentativa de suicídio. Relação de Medicamentos Essenciais - RENAME. Código de Ética Médica. Urgência e Emergência. Conhecimentos básicos em anatomia, fisiologia, bioquímica, histologia e embriologia. A N E X O I I I - D O C R O N O G R A M A D E E X E C U Ç Ã O O cronograma apresentado trata-se de uma projeção para execução das atividades inerentes ao Concurso para Emprego Público do Município de Pinhais, Estado do Paraná, podendo as datas sofrerem alterações segundo as necessidades da banca examinadora e do ente público promovente.",
+      "prova": "superior",
+      "comuns": "medico",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos e experiência profissional",
+          "carater": "classificatório",
+          "detalhe": "Até 30 pontos (item 13)."
+        }
+      ]
+    }
+  ],
+  "comuns": {
+    "medio": {
+      "Língua Portuguesa": "Análise e interpretação de texto (compreensão global; ponto de vista do autor; ideias centrais desenvolvidas em cada parágrafo, inferências); Comunicação, linguagem e variações linguísticas; Gêneros e Tipologias textuais; Elementos de coesão e coerência textual; Ortografia Oficial (acentuação gráfica, letra e fonema, sílaba, encontros vocálicos e consonantais, dígrafos); Emprego das classes de palavras; Semântica (sinônimos e antônimos, significação das palavras, sentido conotativo e denotativo); Funções sintáticas; Concordâncias nominal e verbal; Pontuação; Uso dos porquês; Literatura Brasileira: prosa e poesia, autores e obras, figuras de linguagem.",
+      "Raciocínio Lógico": "As quatro operações fundamentais; Comparações, arredondamentos, aproximações e estimativas; Cálculo algébrico; equações: de 1º e 2° graus com uma ou duas incógnitas, sistemas de equações de 1° grau; cálculos envolvendo monômios, polinômios e produtos notáveis; Conjuntos numéricos: números naturais, inteiros, racionais, irracionais e reais; Múltiplos e divisores de um número natural, MMC e MDC; Intervalos numéricos; Potenciação, radiciação e fatoração; Operações entre conjuntos: união, interseção, diferença e complementar; Funções - constantes, afim, crescentes e decrescentes; Gráficos de funções; Unidades de medida: comprimento, capacidade, massa, tempo e volume; Conversão de moedas e medidas; Geometria plana - Ângulos opostos pelo vértice, formados por retas paralelas e uma transversal, complementares e suplementares, bissetriz; Perpendicularidade, concorrência e paralelismo entre retas; Teoremas de Tales; Comprimento da circunferência; Cálculo de área: triângulos, retângulos e círculos; medidas de superfícies; Geometria espacial - Sólidos geométricos; Cálculo de volume: prismas reto-retangulares, cilindro; Geometria Analítica - Plano cartesiano, coordenadas no plano cartesiano, simetria no plano cartesiano, orientação no plano, no espaço e no tempo, Noções de direção: norte, sul, leste e oeste, esquerda e direita, para cima e para baixo; Estatística – média, moda e mediana; Dados, tabelas, gráficos e suas interpretações; Sequência de números, figuras e letras; Sequências lógicas; Probabilidade - certeza e impossibilidade, fenômenos aleatórios, espaço amostral e evento; Eventos dependentes e independentes; Probabilidades da união e interseção; Grandezas direta e inversamente proporcionais; Razão e proporção; Regra de três simples e composta; Matemática financeira - Sistema monetário brasileiro; Porcentagem; Juros simples; Resolução de problemas.",
+      "Informática": "Conceitos de informática. Hardware de entrada e saída. Software. Atalhos de Teclado. Gerenciamento de Arquivos. Segurança de Dados. Ambientes Operacionais: Windows 10 e 11; Google Workspace (Docs e Sheets). Conhecimentos básicos em Pacote Office (Word e Excel). Navegadores de Internet. Armazenamento externo e ferramentas de gerenciamento e compartilhamento de arquivos em nuvem (Google Drive); Emails: outlook, gmail, Webmail (Zimbra), busca e pesquisa na Web. Inteligência artificial e ferramentas generativas de texto (ChatGPT, Copilot, Gemini).",
+      "Conhecimentos Gerais": "Aspectos culturais, sociais, históricos e geográficos do Brasil, do município de Pinhais e do Estado de Paraná. Atualidades. Cenários políticos. Ciência, Tecnologia e Inovação. Constituição Federal: Título I – Dos Princípios Fundamentais (Art. 1º ao 4º), Título II – Dos Direitos e Garantias Fundamentais (Art. 5º ao 17), Título III – Da Organização do Estado (Art. 18 e 19; Art. 29 e 30; Art. 37 ao 41), Título IV - Da Organização dos poderes (Art. 44 ao 75). Lei n.º 8.429/1992 e Lei nº 14.230/21 - Lei de Improbidade Administrativa. Lei n.º 12.527/2011 – Lei de Acesso à Informações. Lei n.º 10.048/2000 - Da prioridade de atendimento às pessoas; Lei n.º 8.069/1990 – Estatuto da Criança e do Adolescente – ECA (Disposições Preliminares e Direitos Fundamentais; Lei n.º 4.657/1942 – Lei de Introdução às normas do Direito Brasileiro – LINDB (Art. 20 ao 30); Lei n.º 13.709/2018 – Lei Geral de Proteção de Dados Pessoais – LGPD (Capítulo IV)."
+    },
+    "superior": {
+      "Língua Portuguesa": "Análise e interpretação de texto (compreensão global; ponto de vista do autor; ideias centrais desenvolvidas em cada parágrafo, inferências); Comunicação, linguagem e variações linguísticas; Gêneros e Tipologias textuais; Elementos de coesão e coerência textual; Ortografia Oficial (acentuação gráfica, letra e fonema, sílaba, encontros vocálicos e consonantais, dígrafos); Emprego das classes de palavras; Semântica (sinônimos e antônimos, significação das palavras, sentido conotativo e denotativo); Funções sintáticas; Concordâncias nominal e verbal; Pontuação; Uso dos porquês; Literatura Brasileira: prosa e poesia, autores e obras, figuras de linguagem.",
+      "Raciocínio Lógico-matemático": "As quatro operações fundamentais; Comparações, arredondamentos, aproximações e estimativas; Conjuntos; operações entre conjuntos: união, interseção, diferença e complementar; Resolução de problemas envolvendo operações entre conjuntos; Proposições lógicas simples e compostas; Valor lógico; Falácias, analogias e silogismos; Princípios de identidade, de não Contradição e do terceiro excluído; Conectivos Lógicos; Condições necessárias e suficientes; Negação, contra positiva e recíproca; Equivalências lógicas; Princípio da casa dos pombos; Relações; Funções - afim e quadrática; Números reais; Múltiplos e divisores de um número natural, MMC e MDC; Intervalos reais; Sistemas lineares; Sequência de números, figuras e letras; Geometria plana - triângulo Retângulo: relações e teorema de Pitágoras; Ângulos: opostos pelo vértice, formados por retas paralelas e uma transversal, complementares e suplementares, bissetriz; Perpendicularidade, paralelismo; Teorema de Tales; Comprimento da circunferência; Medidas de área; Cálculo de área: triângulos, quadriláteros e círculos; medidas de superfícies; Geometria espacial - Sólidos geométricos; Cálculo de volume: prismas e cilindros; Medidas de volume; Geometria analítica - Plano cartesiano: coordenadas no plano cartesiano; simetria no plano cartesiano; Estatística – média, moda e mediana; Dados, tabelas, gráficos e suas interpretações; Matemática financeira juros simples e compostos, porcentagem, sistema monetário brasileiro, conversões de moedas; Razão e proporção - Regra de três simples e composta, Grandezas diretamente e inversamente proporcionais.",
+      "Informática": "Conceitos de informática. Hardware de entrada e saída. Software. Atalhos de Teclado. Gerenciamento de Arquivos. Segurança de Dados. Ambientes Operacionais: Windows 10 e 11; Google Workspace (Docs e Sheets). Conhecimentos básicos em Pacote Office (Word e Excel). Navegadores de Internet. Armazenamento externo e ferramentas de gerenciamento e compartilhamento de arquivos em nuvem (Google Drive); Emails: outlook, gmail, Webmail (Zimbra), busca e pesquisa na Web. Inteligência artificial e ferramentas generativas de texto (ChatGPT, Copilot, Gemini).",
+      "Conhecimentos Gerais": "Aspectos culturais, sociais, históricos e geográficos do Brasil, do município de Pinhais e do Estado de Paraná. Atualidades. Cenários políticos. Ciência, Tecnologia e Inovação. Constituição Federal: Título I – Dos Princípios Fundamentais (Art. 1º ao 4º), Título II – Dos Direitos e Garantias Fundamentais (Art. 5º ao 17), Título III – Da Organização do Estado (Art. 18 e 19; Art. 29 e 30; Art. 37 ao 41), Título IV - Da Organização dos poderes (Art. 44 ao 75). Lei n.º 8.429/1992 e Lei nº 14.230/21 - Lei de Improbidade Administrativa. Lei n.º 12.527/2011 – Lei de Acesso à Informações. Lei n.º 10.048/2000 - Da prioridade de atendimento às pessoas; Lei n.º 8.069/1990 – Estatuto da Criança e do Adolescente – ECA (Disposições Preliminares e Direitos Fundamentais; Lei n.º 4.657/1942 – Lei de Introdução às normas do Direito Brasileiro – LINDB (Art. 20 ao 30); Lei n.º 13.709/2018 – Lei Geral de Proteção de Dados Pessoais – LGPD (Capítulo IV)."
+    },
+    "acs": {
+      "Língua Portuguesa": "Análise e interpretação de texto (compreensão global; ponto de vista do autor; ideias centrais desenvolvidas em cada parágrafo, inferências); Comunicação, linguagem e variações linguísticas; Gêneros e Tipologias textuais; Elementos de coesão e coerência textual; Ortografia Oficial (acentuação gráfica, letra e fonema, sílaba, encontros vocálicos e consonantais, dígrafos); Emprego das classes de palavras; Semântica (sinônimos e antônimos, significação das palavras, sentido conotativo e denotativo); Funções sintáticas; Concordâncias nominal e verbal; Pontuação; Uso dos porquês; Literatura Brasileira: prosa e poesia, autores e obras, figuras de linguagem.",
+      "Raciocínio Lógico": "As quatro operações fundamentais; Comparações, arredondamentos, aproximações e estimativas; Cálculo algébrico; equações: de 1º e 2° graus com uma ou duas incógnitas, sistemas de equações de 1° grau; cálculos envolvendo monômios, polinômios e produtos notáveis; Conjuntos numéricos: números naturais, inteiros, racionais, irracionais e reais; Múltiplos e divisores de um número natural, MMC e MDC; Intervalos numéricos; Potenciação, radiciação e fatoração; Operações entre conjuntos: união, interseção, diferença e complementar; Funções - constantes, afim, crescentes e decrescentes; Gráficos de funções; Unidades de medida: comprimento, capacidade, massa, tempo e volume; Conversão de moedas e medidas; Geometria plana - Ângulos opostos pelo vértice, formados por retas paralelas e uma transversal, complementares e suplementares, bissetriz; Perpendicularidade, concorrência e paralelismo entre retas; Teoremas de Tales; Comprimento da circunferência; Cálculo de área: triângulos, retângulos e círculos; medidas de superfícies; Geometria espacial - Sólidos geométricos; Cálculo de volume: prismas reto-retangulares, cilindro; Geometria Analítica - Plano cartesiano, coordenadas no plano cartesiano, simetria no plano cartesiano, orientação no plano, no espaço e no tempo, Noções de direção: norte, sul, leste e oeste, esquerda e direita, para cima e para baixo; Estatística – média, moda e mediana; Dados, tabelas, gráficos e suas interpretações; Sequência de números, figuras e letras; Sequências lógicas; Probabilidade - certeza e impossibilidade, fenômenos aleatórios, espaço amostral e evento; Eventos dependentes e independentes; Probabilidades da união e interseção; Grandezas direta e inversamente proporcionais; Razão e proporção; Regra de três simples e composta; Matemática financeira - Sistema monetário brasileiro; Porcentagem; Juros simples; Resolução de problemas.",
+      "Informática": "Conceitos de informática. Hardware de entrada e saída. Software. Atalhos de Teclado. Gerenciamento de Arquivos. Segurança de Dados. Ambientes Operacionais: Windows 10 e 11; Google Workspace (Docs e Sheets). Conhecimentos básicos em Pacote Office (Word e Excel). Navegadores de Internet. Armazenamento externo e ferramentas de gerenciamento e compartilhamento de arquivos em nuvem (Google Drive); Emails: outlook, gmail, Webmail (Zimbra), busca e pesquisa na Web. Inteligência artificial e ferramentas generativas de texto (ChatGPT, Copilot, Gemini).",
+      "Conhecimentos Gerais": "Aspectos culturais, sociais, históricos e geográficos do Brasil, do município de Pinhais e do Estado de Paraná. Atualidades. Cenários políticos. Ciência, Tecnologia e Inovação. Constituição Federal: Título I – Dos Princípios Fundamentais (Art. 1º ao 4º), Título II – Dos Direitos e Garantias Fundamentais (Art. 5º ao 17), Título III – Da Organização do Estado (Art. 18 e 19; Art. 29 e 30; Art. 37 ao 41), Título IV - Da Organização dos poderes (Art. 44 ao 75). Lei n.º 8.429/1992 e Lei nº 14.230/21 - Lei de Improbidade Administrativa. Lei n.º 12.527/2011 – Lei de Acesso à Informações. Lei n.º 10.048/2000 - Da prioridade de atendimento às pessoas; Lei n.º 8.069/1990 – Estatuto da Criança e do Adolescente – ECA (Disposições Preliminares e Direitos Fundamentais; Lei n.º 4.657/1942 – Lei de Introdução às normas do Direito Brasileiro – LINDB (Art. 20 ao 30); Lei n.º 13.709/2018 – Lei Geral de Proteção de Dados Pessoais – LGPD (Capítulo IV)."
+    },
+    "medico": {
+      "Língua Portuguesa": "Análise e interpretação de texto (compreensão global; ponto de vista do autor, ideias centrais desenvolvidas em cada parágrafo, inferências); Comunicação, linguagem e variações linguísticas; Funções da linguagem; Gêneros e Tipologias textuais; Elementos de coesão e coerência textual; Ortografia Oficial (acentuação gráfica, letra e fonema, sílaba, encontros vocálicos e consonantais, dígrafos); Emprego das classes de palavras; Semântica (sinônimos e antônimos, significação das palavras, sentido conotativo e denotativo); Funções sintáticas; Sintaxe (coordenação e subordinação); Concordâncias nominal e verbal; Regências Verbal e Nominal; Emprego de sinal indicativo de crase; Pontuação; Emprego do que e do se; Uso dos porquês; Literatura Brasileira: prosa e poesia, autores e obras, figuras de linguagem.",
+      "Raciocínio Lógico": "As quatro operações fundamentais; Comparações, arredondamentos, aproximações e estimativas; Conjuntos; operações entre conjuntos: união, interseção, diferença e complementar; Resolução de problemas envolvendo operações entre conjuntos; Proposições lógicas simples e compostas; Valor lógico; Falácias, analogias e silogismos; Princípios de identidade, de não Contradição e do terceiro excluído; Conectivos Lógicos; Condições necessárias e suficientes; Negação, contra positiva e recíproca; Equivalências lógicas; Princípio da casa dos pombos; Relações; Funções afim e quadrática; Números reais; Múltiplos e divisores de um número natural, MMC e MDC; Intervalos reais; Sistemas lineares; Sequência de números, figuras e letras; Geometria plana - triângulo Retângulo: relações e teorema de Pitágoras; Ângulos: opostos pelo vértice, formados por retas paralelas e uma transversal, complementares e suplementares, bissetriz; Perpendicularidade, paralelismo; Teorema de Tales; Comprimento da circunferência; Medidas de área; Cálculo de área: triângulos, quadriláteros e círculos; medidas de superfícies; Geometria espacial - Sólidos geométricos; Cálculo de volume: prismas e cilindros; Medidas de volume; Geometria analítica - Plano cartesiano: coordenadas no plano cartesiano; simetria no plano cartesiano; Estatística – média, moda e mediana; Dados, tabelas, gráficos e suas interpretações; Matemática financeira - juros simples e compostos, porcentagem, sistema monetário brasileiro, conversões de moedas; Razão e proporção - Regra de três simples e composta, Grandezas diretamente e inversamente proporcionais.",
+      "Informática": "Conceitos de informática. Hardware de entrada e saída. Software. Atalhos de Teclado. Gerenciamento de Arquivos. Segurança de Dados. Ambientes Operacionais: Windows 10 e 11; Google Workspace (Docs e Sheets). Conhecimentos básicos em Pacote Office (Word e Excel). Navegadores de Internet. Armazenamento externo e ferramentas de gerenciamento e compartilhamento de arquivos em nuvem (Google Drive); Emails: outlook, gmail, Webmail (Zimbra), busca e pesquisa na Web. Inteligência artificial e ferramentas generativas de texto (ChatGPT, Copilot, Gemini).",
+      "Conhecimentos Gerais": "Aspectos culturais, sociais, históricos e geográficos do Brasil, do município de Pinhais e do Estado de Paraná. Atualidades. Cenários políticos. Ciência, Tecnologia e Inovação. Constituição Federal: Título I – Dos Princípios Fundamentais (Art. 1º ao 4º), Título II – Dos Direitos e Garantias Fundamentais (Art. 5º ao 17), Título III – Da Organização do Estado (Art. 18 e 19; Art. 29 e 30; Art. 37 ao 41), Título IV - Da Organização dos poderes (Art. 44 ao 75). Lei n.º 8.429/1992 e Lei nº 14.230/21 - Lei de Improbidade Administrativa. Lei n.º 12.527/2011 – Lei de Acesso à Informações. Lei n.º 10.048/2000 - Da prioridade de atendimento às pessoas; Lei n.º 8.069/1990 – Estatuto da Criança e do Adolescente – ECA (Disposições Preliminares e Direitos Fundamentais; Lei n.º 4.657/1942 – Lei de Introdução às normas do Direito Brasileiro – LINDB (Art. 20 ao 30); Lei n.º 13.709/2018 – Lei Geral de Proteção de Dados Pessoais – LGPD (Capítulo IV)."
+    }
+  }
+}
