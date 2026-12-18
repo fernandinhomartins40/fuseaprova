@@ -21,6 +21,7 @@ import { PACOTE_CAMARA_QUATRO_BARRAS_2026 } from './camaraQuatroBarras2026/pacot
 import { PACOTE_PAICANDU_2026 } from './paicandu2026/pacote.js';
 import { PACOTE_ITAGUAJE_2026 } from './itaguaje2026/pacote.js';
 import { PACOTE_CORREIA_PINTO_2026 } from './correiaPinto2026/pacote.js';
+import { PACOTE_CURITIBANOS_2026 } from './curitibanos2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -44,6 +45,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_PAICANDU_2026,
   PACOTE_ITAGUAJE_2026,
   PACOTE_CORREIA_PINTO_2026,
+  PACOTE_CURITIBANOS_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */
