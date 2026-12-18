@@ -1,0 +1,1348 @@
+{
+  "slug": "paicandu-pr-2026",
+  "pasta": "paicandu2026",
+  "constante": "PAICANDU",
+  "municipio": "Paiçandu",
+  "uf": "PR",
+  "ano": 2026,
+  "banca": "Instituto Unicampo",
+  "dataProva": "2027-01-24",
+  "cadastroReserva": true,
+  "orgao": "Prefeitura Municipal de Paiçandu",
+  "numero": "Concurso Público, Edital nº 001/2026",
+  "publicacao": "2026-12-14",
+  "regime": "Estatutário, instituído pela Lei Municipal nº 583/1991; vinculação ao RGPS (item 3.4).",
+  "validade": "2 anos da publicação da homologação do resultado final, prorrogável uma única vez por igual período (item 20.2).",
+  "links": [
+    {
+      "titulo": "Página do concurso no Instituto Unicampo",
+      "url": "https://institutounicampo.com.br/concurso/processo-de-selecao-de-pessoal-psp-concurso-publico-do-municipio-de-paicandu-pr"
+    },
+    {
+      "titulo": "Edital nº 001/2026 completo com anexos",
+      "url": "https://institutounicampo.com.br/concurso/processo-de-selecao-de-pessoal-psp-concurso-publico-do-municipio-de-paicandu-pr/edital-n-001-2026-psp-edital-de-abertura-paicandu-completo-com-anexos"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-12-14",
+      "texto": "Publicação do Edital nº 001/2026, completo com anexos."
+    },
+    {
+      "inicio": "2026-12-15",
+      "fim": "2026-12-21",
+      "texto": "Solicitação de esclarecimentos e impugnação do edital de abertura."
+    },
+    {
+      "inicio": "2026-12-22",
+      "texto": "Divulgação das decisões relativas às impugnações e eventuais retificações do edital."
+    },
+    {
+      "inicio": "2026-12-23",
+      "fim": "2027-01-08",
+      "texto": "Inscrições."
+    },
+    {
+      "inicio": "2026-12-29",
+      "texto": "Prazo final para solicitação de isenção do pagamento da inscrição."
+    },
+    {
+      "inicio": "2026-12-30",
+      "texto": "Divulgação do resultado preliminar dos pedidos de isenção."
+    },
+    {
+      "inicio": "2027-01-04",
+      "fim": "2027-01-05",
+      "texto": "Recursos contra o resultado preliminar dos pedidos de isenção."
+    },
+    {
+      "inicio": "2027-01-06",
+      "texto": "Divulgação do resultado definitivo dos pedidos de isenção."
+    },
+    {
+      "inicio": "2027-01-08",
+      "texto": "Prazo final para solicitação de condições especiais, inclusive lactantes, e envio da documentação dos candidatos inscritos nas vagas reservadas a PcD e candidatos negros."
+    },
+    {
+      "inicio": "2027-01-11",
+      "texto": "Último dia para pagamento da inscrição."
+    },
+    {
+      "inicio": "2027-01-13",
+      "texto": "Divulgação da relação preliminar das inscrições, dos pedidos de condições especiais e das modalidades de reserva de vagas."
+    },
+    {
+      "inicio": "2027-01-14",
+      "fim": "2027-01-15",
+      "texto": "Recursos contra a relação preliminar das inscrições e os pedidos relacionados no item 1.8."
+    },
+    {
+      "inicio": "2027-01-18",
+      "texto": "Divulgação da relação definitiva e homologação das inscrições."
+    },
+    {
+      "inicio": "2027-01-19",
+      "texto": "Divulgação dos locais de prova e ensalamento."
+    },
+    {
+      "inicio": "2027-01-24",
+      "texto": "Aplicação das provas objetivas."
+    },
+    {
+      "inicio": "2027-01-26",
+      "texto": "Divulgação dos gabaritos preliminares."
+    },
+    {
+      "inicio": "2027-01-27",
+      "fim": "2027-01-28",
+      "texto": "Recursos contra os gabaritos preliminares."
+    },
+    {
+      "inicio": "2027-02-03",
+      "texto": "Divulgação dos gabaritos definitivos e do resultado preliminar das provas objetivas."
+    },
+    {
+      "inicio": "2027-02-04",
+      "fim": "2027-02-05",
+      "texto": "Recursos contra os resultados preliminares das provas objetivas."
+    },
+    {
+      "inicio": "2027-02-12",
+      "texto": "Divulgação do resultado definitivo das provas objetivas."
+    },
+    {
+      "inicio": "2027-02-12",
+      "texto": "Convocação para apresentação de títulos, provas práticas e prova prática-dissertativa, observados os critérios específicos de Terapeuta Ocupacional."
+    },
+    {
+      "inicio": "2027-02-15",
+      "fim": "2027-02-18",
+      "texto": "Apresentação de títulos, observadas as disposições específicas de Terapeuta Ocupacional."
+    },
+    {
+      "inicio": "2027-02-28",
+      "texto": "Provas práticas de Motorista, Operador de Máquinas Pesadas, Borracheiro e Eletricista e prova prática-dissertativa de Advogado."
+    },
+    {
+      "inicio": "2027-03-02",
+      "texto": "Divulgação do resultado preliminar da prova de títulos e das provas práticas."
+    },
+    {
+      "inicio": "2027-03-03",
+      "fim": "2027-03-04",
+      "texto": "Recursos contra os resultados preliminares da prova de títulos e das provas práticas."
+    },
+    {
+      "inicio": "2027-03-09",
+      "texto": "Divulgação dos resultados definitivos da prova de títulos e das provas práticas e do resultado preliminar da prova prática-dissertativa de Advogado, inclusive espelho de correção."
+    },
+    {
+      "inicio": "2027-03-10",
+      "fim": "2027-03-11",
+      "texto": "Recursos contra o resultado preliminar da prova prática-dissertativa de Advogado."
+    },
+    {
+      "inicio": "2027-03-15",
+      "texto": "Divulgação do resultado definitivo da prova prática-dissertativa e da classificação preliminar por cargo."
+    },
+    {
+      "inicio": "2027-03-16",
+      "fim": "2027-03-17",
+      "texto": "Recursos contra o resultado e a classificação preliminar."
+    },
+    {
+      "inicio": "2027-03-22",
+      "texto": "Divulgação do resultado final e preparação para homologação."
+    },
+    {
+      "inicio": "2027-03-23",
+      "texto": "Data prevista para homologação do concurso público."
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-12-23",
+    "fim": "2027-01-08"
+  },
+  "provas": [
+    {
+      "nivel": "fundamental",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Conhecimentos Gerais / Legislação",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Informática",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 15,
+          "valor": 4,
+          "total": 60
+        }
+      ]
+    },
+    {
+      "nivel": "medio",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Conhecimentos Gerais / Legislação",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Informática",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 15,
+          "valor": 4,
+          "total": 60
+        }
+      ]
+    },
+    {
+      "nivel": "tecnico",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Conhecimentos Gerais / Legislação",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Informática",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 15,
+          "valor": 4,
+          "total": 60
+        }
+      ]
+    },
+    {
+      "nivel": "superior",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 5,
+          "valor": 1.5,
+          "total": 7.5
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 5,
+          "valor": 1.5,
+          "total": 7.5
+        },
+        {
+          "nome": "Conhecimentos Gerais / Legislação",
+          "questoes": 5,
+          "valor": 1.5,
+          "total": 7.5
+        },
+        {
+          "nome": "Informática",
+          "questoes": 5,
+          "valor": 1.5,
+          "total": 7.5
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 15,
+          "valor": 4,
+          "total": 60
+        }
+      ]
+    }
+  ],
+  "notaMinima": "Regra geral: pontuação igual ou superior a 50% da pontuação máxima da objetiva do cargo: 50 pontos nas provas de 100 e 45 pontos nas provas de 90 (itens 12.1, alínea e, e 16.1.1, alínea a). Educador Social: mínimo de 60% de acertos no conjunto das questões de Conhecimentos Gerais e Conhecimentos Específicos, correspondentes a 21 questões, independentemente dos pesos (itens 12.2.2 e 12.2.3). Terapeuta Ocupacional: cumulativamente, mínimo de 60% de acertos em Conhecimentos Gerais, correspondentes a 12 questões, e 60% em Conhecimentos Específicos, correspondentes a 9 questões; somente os classificados dentro do limite de convocação à segunda etapa permanecem no concurso (itens 12.3.3 a 12.3.10).",
+  "retificacoes": [],
+  "cargos": [
+    {
+      "codigo": 1,
+      "nome": "Advogado",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 7.643,58",
+      "carga": "20 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior de Direito e registro no conselho de classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova Prática-Dissertativa",
+          "carater": "Eliminatório e classificatório",
+          "detalhe": "Elaboração de 1 peça processual, até 100 pontos, duração de 3 horas e limite máximo de 120 linhas; aprovação com nota igual ou superior a 50 pontos. Convocados todos os aprovados na objetiva (itens 13.2, 13.29 a 13.33, 13.38 e 13.44.1)."
+        },
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos; apresentação facultativa, sem pontuação mínima (itens 14.1 e 14.4)."
+        }
+      ],
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Conhecimentos Gerais / Legislação",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Informática",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 20,
+          "valor": 3.5,
+          "total": 70
+        }
+      ],
+      "area": "social_juridico",
+      "profissoes": [
+        "direito"
+      ],
+      "especificos": "Direito Administrativo: Princípios constitucionais e infraconstitucionais do Direito Administrativo. Administração Pública: conceito, estrutura, poderes e deveres do administrador público. Administração Pública direta e indireta. Agências Reguladoras. Controle da Administração Pública. Ato administrativo: conceito, requisitos, atributos, classificação e espécies; discricionariedade e vinculação; extinção dos atos administrativos: invalidação e revogação; controle jurisdicional. Poderes da administração: Poder vinculado, discricionário, hierárquico, disciplinar e regulamentar. Poder de polícia. Bens públicos: regime jurídico e classificação; formas de utilização, concessão, permissão e autorização de uso; desafetação e alienação. Desapropriação: conceito. Desapropriação por utilidade pública, necessidade pública, interesse social. Indenização. Desapropriação indireta. Limitações administrativas. Função social da propriedade. Processo Administrativo. Serviços públicos: conceito, classificação, regulamentação, formas e competência de prestação; concessão e autorização dos serviços públicos; parcerias público-privadas (Lei n.º 11.079/2004). Agentes públicos. Servidores públicos: conceito, categorias, direitos e deveres; regime jurídico. Cargo, emprego e função: normas constitucionais, provimento, vacância. Responsabilidades dos agentes públicos: civil, administrativa e criminal. Processo administrativo disciplinar. Regime previdenciário do servidor público. Concurso público. Licitações e contratos na administração pública. Responsabilidade Extracontratual do Estado. Responsabilidade pelos atos danosos praticados pelos agentes públicos. Responsabilidade pela omissão ou deficiência de serviço. Excludentes de responsabilidade. Responsabilidade civil pessoal dos agentes públicos. Improbidade administrativa. Direito Constitucional: Princípios fundamentais. Poder constituinte originário e derivado. Supremacia da Constituição. Controle da constitucionalidade das leis e atos normativos: difuso e concentrado. Ação de inconstitucionalidade. Inconstitucionalidade por omissão. Inconstitucionalidade face à Constituição Estadual. Interpretação das normas constitucionais. Eficácia e aplicabilidade. Organização dos Poderes. Mecanismo de freios e contrapesos. Estado Democrático de Direito. O federalismo no Brasil. Soberania e autonomia no Estado Federal. A intervenção federal nos Estados. Poder Legislativo Federal. Estrutura e organização. Funcionamento e atribuições. Estatuto dos Congressistas: prerrogativas, direitos e incompatibilidades. Processo Legislativo. Iniciativa. Emendas. Votação, sanção, veto, promulgação e publicação da lei. Medida Provisória. Sistema orçamentário. Princípios constitucionais orçamentários. Lei orçamentária. Fiscalização financeira e orçamentária. Sistemas de controle da execução orçamentária: interno e externo. Tribunal de Contas. Poder Executivo Federal. Eleição do Presidente da República. Substituição e sucessão. Atribuições, crimes, processo, julgamento, perda do mandato, prerrogativas e direitos. Poder Judiciário. Organização. Órgãos da Justiça Federal e Estadual. Garantias constitucionais do Poder Judiciário. Competência do Supremo Tribunal Federal, do Superior Tribunal de Justiça, dos Tribunais Federais, dos Tribunais e Juízes do Trabalho e dos demais Tribunais. Súmula Vinculante. Repercussão Geral no Recurso Extraordinário. Poder Legislativo. Estrutura e organização. Funcionamento e atribuições. Prerrogativas, direitos e incompatibilidades dos parlamentares. Processo Legislativo. Iniciativa. Emendas. Votação, sanção, veto, promulgação e publicação da lei. Medida provisória. Fiscalização contábil, financeira e orçamentária. Tribunal de Contas. Poder Executivo. Eleição. Substituição e sucessão. Atribuições, crimes, processo julgamento, perda do mandato, prerrogativas e direitos. Ministros e Secretários de Estado. Atribuições, processo e julgamento. Posição do Município na Federação Brasileira. Criação e organização. Intervenção nos Municípios. Regiões metropolitanas. Fundamentos constitucionais das instituições administrativas. Princípios constitucionais do regime jurídico dos servidores públicos civis e militares. Acessibilidade aos cargos, estabilidade, equiparações e vinculações, aposentadoria, contratação temporária, exercício de mandato eletivo, demissão e reintegração. Das funções essenciais à Justiça. Procurador de Estado e Ministério Público. Os direitos e garantias fundamentais. Direitos individuais e coletivos. Direitos sociais. Das garantias constitucionais, princípio da igualdade, legalidade, direito adquirido, ato jurídico perfeito, a coisa julgada, a proteção jurisdicional e as garantias de ordem criminal. Os remédios constitucionais: habeas corpus, mandado de segurança, ação popular, direito de petição, habeas data, mandado de injunção, ação civil pública. Competência tributária da União, Estados e Municípios. Limitações constitucionais ao poder de tributar, imunidades e privilégios. Princípios constitucionais tributários. Capacidade contributiva, custo/benefício, legalidade, anterioridade e anualidade. Direito de propriedade. Limitações e condições de seu exercício. Desapropriação. Política urbana, agrícola, fundiária e da reforma agrária. Direito constitucional intertemporal. Eficácia de normas infraconstitucionais dos sistemas constitucionais anteriores. Princípio da recepção. Disposições constitucionais gerais e disposições transitórias. Jurisprudência do Supremo Tribunal Federal e do Superior Tribunal de Justiça sobre os pontos acima elencados. Direito Processual Civil: Princípios constitucionais do processo. Das normas fundamentais e da aplicação das normas do Processo Civil. Da competência. Das partes e dos procuradores. Da intervenção de terceiros: da assistência, do litisconsórcio, da denunciação da lide, do chamamento ao processo, do incidente de desconsideração da personalidade jurídica, do Amicus Curiae. Do Juiz e dos Auxiliares da Justiça. Dos Atos Processuais: da forma, do tempo e do lugar dos atos processuais: da forma dos atos processuais; do tempo e do lugar dos atos processuais; dos prazos. Da comunicação dos Atos Processuais: citação e intimação. Da tutela provisória: tutela de urgência e tutela de evidência. Da formação, da suspensão e da extinção do processo. Parte Especial: Do procedimento comum: da petição inicial; da improcedência liminar do pedido; da audiência de conciliação ou de mediação; da contestação; da reconvenção; da revelia; do julgamento conforme o estado do processo; da audiência de instrução e julgamento; das provas; da sentença e da coisa julgada; da liquidação de sentença. Do cumprimento da sentença: disposições gerais; do cumprimento de sentença que reconheça a exigibilidade de obrigação de pagar quantia certa pela fazenda pública. Dos procedimentos especiais: das ações possessórias; dos embargos de terceiro; da ação monitória. Dos procedimentos de jurisdição voluntária: das disposições gerais; da notificação e da interpelação. Do processo de execução: da execução em geral. Das diversas espécies de execução: disposições gerais; da execução das obrigações de fazer e não fazer; da execução por quantia certa; da execução contra a fazenda pública. Dos embargos à execução. Da ordem dos processos e dos processos de competência originária dos tribunais: disposições gerais; do conflito de competências; da ação rescisória; do incidente de resolução de demandas repetitivas; da reclamação. Dos recursos. Direito Tributário: Sistema constitucional tributário. Princípios constitucionais tributários. Repartição constitucional de receitas tributárias. Conceito de tributo. Espécies de tributos. Natureza jurídica específica dos tributos. Competência tributária. Imunidades. Fontes do direito tributário. Obrigação tributária: disposições gerais; fato gerador; capacidade tributária ativa e passiva; sujeição passiva tributária: contribuinte; responsável tributário; substituição tributária; responsabilidade tributária: pessoal, dos sucessores e de terceiros. Denúncia espontânea. Crédito tributário: lançamento e suas modalidades; revisão do lançamento; suspensão, extinção e exclusão; garantias e privilégios; preferências. Administração tributária: fiscalização, dívida ativa, certidões. Processo administrativo tributário. Processo judicial tributário: execução fiscal; ação anulatória de débito fiscal; ação de repetição de indébito; ação de consignação em pagamento; ação declaratória; medida cautelar fiscal; mandado de segurança. Tributos de competência municipal. Direito Financeiro: Princípios do direito financeiro. O orçamento público: princípios orçamentários; Leis orçamentárias; fiscalização orçamentária; Lei de Responsabilidade Fiscal. Receita Pública: conceito; classificação das receitas públicas; aplicação da Lei de Responsabilidade Fiscal. Despesa Pública: conceito; classificação; aplicação da Lei de Responsabilidade Fiscal. Direito do Trabalho: Dos princípios e fontes do Direito do Trabalho. Dos direitos constitucionais dos trabalhadores (art. 7º da CF/88). Da relação de trabalho e da relação de emprego: requisitos e distinção. Dos sujeitos do contrato de trabalho stricto sensu: do empregado e do empregador; conceito e caracterização; dos poderes do empregador no contrato de trabalho. Responsabilidade solidária e subsidiária de empresas; sucessão de empresas; terceirização. Do contrato individual de trabalho: conceito, classificação e características. Da alteração do contrato de trabalho: alteração unilateral e bilateral; o jus variandi. Da suspensão e interrupção do contrato de trabalho: caracterização e distinção. Da rescisão do contrato de trabalho: das justas causas; da despedida indireta; da dispensa arbitrária; da culpa recíproca; da indenização. Do aviso prévio. Da estabilidade e garantias provisórias de emprego: das formas de estabilidade; da despedida e da reintegração de empregado estável. Da duração do trabalho: da jornada de trabalho; dos períodos de descanso; do intervalo para repouso e alimentação; do descanso semanal remunerado; do trabalho noturno e do trabalho extraordinário; do sistema de compensação de horas. Do salário-mínimo: irredutibilidade e garantia. Das férias: do direito a férias e da sua duração; da concessão e da época das férias; da remuneração e do abono de férias. Do salário e da remuneração: conceito e distinções; composição do salário; modalidades de salário; formas e meios de pagamento do salário; 13º salário. Da equiparação salarial; do princípio da igualdade de salário; do desvio de função. Do FGTS. Da prescrição e decadência. Segurança e Higiene do Trabalho. Periculosidade e Insalubridade. Acidente do Trabalho e Moléstia Profissional. Da proteção ao trabalho do menor. Da proteção ao trabalho da mulher: da estabilidade da gestante; da licença-maternidade. Do direito coletivo do trabalho: da liberdade sindical; da organização sindical: conceito de categoria; categoria diferenciada; das convenções e acordos coletivos de trabalho. Do direito de greve; dos serviços essenciais. Das Comissões de Conciliação Prévia. Direito Processual do Trabalho: Da Justiça do Trabalho: organização e competência. Das Varas do Trabalho, dos Tribunais Regionais do Trabalho e do Tribunal Superior do Trabalho: jurisdição e competência. Do processo judiciário do trabalho: princípios gerais do processo trabalhista (aplicação subsidiária do CPC). Dos atos, termos e prazos processuais. Das partes e Procurador Municipal; do juspostulandi; da substituição e representação processuais; da assistência judiciária; dos honorários de advogado. Das nulidades. Das exceções. Das audiências: de conciliação, de instrução e de julgamento; da notificação das partes; do arquivamento do processo; da revelia e confissão. Das provas. Dos dissídios individuais: da forma de reclamação e notificação; da reclamação escrita e verbal; da legitimidade para ajuizar. Do procedimento ordinário e sumaríssimo. Dos procedimentos especiais: inquérito para apuração de falta grave, ação rescisória e mandado de segurança. Da sentença e da coisa julgada; da liquidação da sentença: por cálculo, por artigos e por arbitramento. Dos dissídios coletivos: extensão, cumprimento e revisão da sentença normativa. Da execução: execução provisória; execução por prestações sucessivas; execução contra a Fazenda Pública; execução contra a massa falida. Da citação; do depósito da condenação e da nomeação de bens; do mandado e penhora; dos bens penhoráveis e impenhoráveis; da impenhorabilidade do bem de família (Lei n.º 8.009/90). Dos embargos à execução; da impugnação à sentença; dos embargos de terceiro. Direito Civil: Lei de Introdução às Normas do Direito Brasileiro: vigência, aplicação da lei no tempo e no espaço, integração e interpretação. Das pessoas naturais e jurídicas: Personalidade, Capacidade. Pessoas jurídicas de direito público e privado. Do domicílio. Dos bens: classificação. Fatos jurídicos. Do negócio jurídico: classificação, elementos, validade e defeitos. Do ato jurídico lícito e ilícito. Da prescrição e da decadência. Das obrigações e suas modalidades. Adimplemento e extinção das obrigações. Inadimplemento das obrigações. Dos contratos: dos contratos em geral. Das espécies de contratos: compra e venda; troca ou permuta; empréstimo; locação. Da responsabilidade civil. Posse: conceito, classificação, aquisição, perda, efeitos e proteção. Propriedade: função social da propriedade, espécies, aquisição e perda. Usucapião. Lei de Registros Públicos. Direito Empresarial: Teoria Geral do Direito Empresarial e seus elementos, abordando aspectos históricos, econômicos, sociais e jurídicos. Nova estrutura do Direito Empresarial, destacando a Empresa, o Estabelecimento e os Empresários; e os tipos societários do Código Civil. Direito do Consumidor: Noções gerais: Defesa e proteção ao consumidor; Breve histórico do \"movimento consumerista\"; Tratamento constitucional da matéria. O Código de Defesa do Consumidor: fontes e princípios inspiradores. Conceitos: Consumidor (suas diversas acepções); Fornecedor; Objetos dos interesses (produtos e serviços). Direitos do consumidor e instrumentos de defesa: Direitos básicos; Livre concorrência e consumidor; Qualidade, produtividade, competitividade e consumidor; Tutelas preconizadas: âmbitos administrativo, civil e penal. Direito Urbanístico e Ambiental: Bioética ambiental: direito e ética. Bioética e meio ambiente. Fundamentos constitucionais do direito ambiental: história do direito constitucional ambiental. Direito fundamental ao meio ambiente. Princípios do direito ambiental. Normatividade dos princípios. Bens ambientais. Fundamentos Constitucionais do direito ambiental: distribuição de competências na área ambiental. Ordem econômica, meio ambiente e sustentabilidade. Política constitucional urbana. Responsabilidade civil por dano ambiental: o dano ao meio ambiente. Funções da responsabilidade civil por dano ambiental. Espécies de responsabilidade civil por dano ambiental. Interesses coletivos e difusos. Ação civil pública. Instrumentos de proteção e resolução de controvérsias. Política e sistema nacional do meio ambiente: política nacional do meio ambiente. Poder de polícia. Sistema nacional do meio ambiente. Sanções administrativas. Gestão municipal do meio ambiente. Licenciamento ambiental e avaliação de risco: licenciamento ambiental. Risco, prevenção e precaução. Estudo de impacto ambiental. Política urbana, cultura e sociedade: sociedade de risco. Políticas urbanas. Plano diretor. Cultura e patrimônio imaterial. Direito urbanístico i: princípios e diretrizes. Função social da propriedade urbana. Instrumentos de intervenção urbana. Usucapião especial de imóvel urbano. Direito urbanístico ii: instrumentos de regularização fundiária. Parcelamento do solo urbano. Gestão democrática da cidade. Direito penal ambiental: princípios e fundamentos do direito penal ambiental. Dogmática penal ambiental. Delitos ambientais. Competência para legislar e fiscalizar. Reserva legal. Mineração em áreas submetidas a regimes jurídicos especiais. Consentimento para lavra. Responsabilidade. Gestão de resíduos. Novo quadro regulatório: mudanças e tendências."
+    },
+    {
+      "codigo": 2,
+      "nome": "Agrônomo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 3.808,57",
+      "carga": "35 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior de Agronomia e registro no conselho de classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos; apresentação facultativa, sem pontuação mínima (itens 14.1 e 14.4)."
+        }
+      ],
+      "area": "administrativo",
+      "profissoes": [
+        "agronomia"
+      ],
+      "especificos": "Legislação profissional: Lei nº 5.194/1966 (regulamentação da profissão de Engenheiro Agrônomo), resoluções do CONFEA/CREA (ex.: Resolução nº 1.073/2016 e nº 218/1973) sobre atribuições e competências. Ética profissional e responsabilidades do engenheiro agrônomo no serviço público municipal. Noções de administração pública aplicada à agronomia: princípios da administração pública (legalidade, impessoalidade, moralidade, publicidade e eficiência) e sua aplicação em políticas agrícolas municipais. Solos, Manejo e Conservação: Formação, classificação e propriedades físicas, químicas e biológicas dos solos; Manejo e conservação do solo: erosão, práticas conservacionistas, cobertura morta, adubação verde e orgânica; Nutrição mineral de plantas: diagnose foliar, corretivos e fertilizantes, macronutrientes e micronutrientes; Microbiologia do solo: rizosfera, fixação biológica de nitrogênio e transformações bioquímicas. Fitotecnia e Produção Vegetal: Produção de mudas, sementes e propagação vegetal; Manejo e produção de culturas agrícolas: milho, feijão, soja, café, cana-de-açúcar, frutíferas, olerícolas, floricultura e horticultura; Fisiologia vegetal: fotossíntese, respiração, transpiração e hormônios vegetais; Tecnologia de sementes: produção, armazenamento, beneficiamento e legislação (Lei nº 10.711/2003) e Pós-colheita: colheita, armazenamento, transporte e conservação de produtos agrícolas. Fitossanidade e Manejo Integrado: Fitopatologia: identificação, epidemiologia e controle de doenças em plantas cultivadas; Entomologia agrícola: pragas agrícolas, ciclo de vida, monitoramento e controle biológico; Manejo integrado de pragas (MIP), doenças e plantas daninhas: uso de defensivos agrícolas, herbicidas, receituário agronômico e alternativas sustentáveis; Legislação fitossanitária: Lei nº 9.784/1999 (processo administrativo) e normas sobre agrotóxicos (Lei nº 7.802/1989). Irrigação, Drenagem e Mecanização Agrícola: Irrigação e drenagem: sistemas de irrigação, necessidade hídrica das culturas e manejo de recursos hídricos; Mecanização agrícola: tratores, implementos, colhedoras, preparo do solo e logística rural; Climatologia e agroclimatologia: influência do clima nas culturas, zoneamento agroclimático e meteorologia aplicada. Agroecologia, Meio Ambiente e Sustentabilidade: Agroecologia: princípios, sistemas agroflorestais e agricultura orgânica; Impactos ambientais da agropecuária: poluição rural, conservação de recursos naturais e saneamento básico rural; Legislação ambiental: Código Florestal (Lei nº 12.651/2012), Lei de Crimes Ambientais (Lei nº 9.605/1998), licenciamento ambiental municipal, áreas de preservação permanente (APP) e unidades de conservação e Desenvolvimento sustentável rural: influência da agropecuária no meio ambiente e estratégias de mitigação. Extensão Rural e Desenvolvimento Rural: Extensão rural: metodologias de assistência técnica, difusão de tecnologias e orientação a produtores rurais; Planejamento agropecuário municipal: políticas de desenvolvimento rural, agricultura familiar e programas de fomento; Economia rural: crédito rural, seguro agrícola, comercialização e marketing de produtos agropecuários; Gestão do agronegócio: análise econômica, custos de produção e viabilidade de projetos agrícolas. Fiscalização, Avaliação e Perícias Agrícolas: Fiscalização ambiental e agrícola: licenciamento de atividades rurais, controle de desmatamento e uso de agrotóxicos; Avaliação e perícias: vistorias em propriedades rurais, laudos técnicos e relatórios para fins municipais; Noções de bioquímica e microbiologia de alimentos: processamento, conservação e tecnologia de produtos agropecuários (leite, derivados, frutas)."
+    },
+    {
+      "codigo": 3,
+      "nome": "Assistente Administrativo",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 2.967,39",
+      "carga": "35 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino médio completo, curso básico de qualificação de até 200 horas e 2 anos de experiência profissional."
+      ],
+      "fases": [],
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "Técnicas de comunicação verbal e não verbal. Atendimento telefônico. Procedimentos para recepção de clientes e visitantes. Técnicas de elaboração de relatórios simples. Redação de documentos administrativos. Procedimentos de Protocolo. Correspondência oficiais. Utilização de ferramentas do pacote Office (Word, Excel, PowerPoint). Navegação na Internet. Utilização de e-mail. Digitação e formatação de textos. Criação e gerenciamento de planilhas eletrônicas. Sistemas de arquivamento. Organização de documentos e processos. Controle de materiais de expediente. Gestão de documentos digitais. Conceitos básicos de administração. Organização de eventos e promoções. Gestão de tempo e prioridades. Trabalho em equipe."
+    },
+    {
+      "codigo": 4,
+      "nome": "Assistente Social",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 3.808,57",
+      "carga": "30 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior de Serviço Social e registro no conselho de classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos; apresentação facultativa, sem pontuação mínima (itens 14.1 e 14.4)."
+        }
+      ],
+      "area": "social_juridico",
+      "profissoes": [
+        "servico_social"
+      ],
+      "especificos": "Fundamentos históricos, teóricos e metodológicos do serviço social; Movimento de reconceituação na América Latina e no Brasil; Movimentos Sociais; Política social; Sistema de Seguridade social; Serviço social na contemporaneidade; Serviço Social e família: diversidade e multiplicidade dos arranjos familiares e direitos geracionais; Serviço Social no Processo de produção e reprodução de Relações Sociais; Questão social e Serviço social; Planejamento em serviço social; Formulação de programas, projetos e planos; Processo de trabalho do Assistente Social; Instrumentalidade do Serviço Social; Pesquisa em Serviço Social; Elaboração de laudos, pareceres e relatórios sociais e Trabalho em rede e Interdisciplinaridade. Seguridade Social: Saúde, Previdência e Assistência Social; Assistência Social: Lei Orgânica da Assistência Social - (LOAS - Lei 8,742/1993): Política Nacional de Assistência Social (PNAS) e o Sistema Único de Assistência Social (SUAS); Saúde (SUS): Lei nº 8.080/1990 e a atuação do assistente social na área da saúde pública; Direitos de Grupos Específicos: Estatuto da Criança e do Adolescente (ECA – Lei 8.069/1990) e o Estatuto da Pessoa Idosa (EPI – Lei 10.741/2003)"
+    },
+    {
+      "codigo": 5,
+      "nome": "Auxiliar Administrativo",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 2.259,11",
+      "carga": "35 horas",
+      "taxa": "R$ 60,00",
+      "requisitos": [
+        "Ensino fundamental completo."
+      ],
+      "fases": [],
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "Técnicas de comunicação verbal e não verbal. Atendimento telefônico. Procedimentos para recepção de clientes e visitantes. Técnicas de elaboração de relatórios simples. Redação de documentos administrativos. Procedimentos de Protocolo. Correspondência oficiais. Utilização de ferramentas do pacote Office (Word, Excel, PowerPoint). Navegação na Internet. Utilização de e-mail. Digitação e formatação de textos. Criação e gerenciamento de planilhas eletrônicas. Sistemas de arquivamento. Organização de documentos e processos. Controle de materiais de expediente. Gestão de documentos digitais. Conceitos básicos de administração. Organização de eventos e promoções. Gestão de tempo e prioridades. Trabalho em equipe."
+    },
+    {
+      "codigo": 6,
+      "nome": "Auxiliar de Serviços Gerais",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 1.525,42",
+      "carga": "40 horas",
+      "taxa": "R$ 60,00",
+      "requisitos": [
+        "Ensino fundamental incompleto."
+      ],
+      "fases": [],
+      "area": "servicos_gerais",
+      "profissoes": [
+        "servicos_gerais"
+      ],
+      "especificos": "Técnicas de limpeza e conservação de diferentes tipos de superfícies (pisos, paredes, vidros, etc.). Utilização correta de produtos de limpeza e equipamentos de higienização. Procedimentos para a limpeza de banheiros, cozinhas e áreas comuns. Coleta, acondicionamento e destinação correta de resíduos sólidos. Higiene pessoal e manipulação de alimentos. Identificação e correção de pequenos problemas em equipamentos de limpeza. Manutenção de materiais de limpeza e higiene. Organização e armazenamento de materiais de trabalho. Noções básicas sobre conservação de móveis e equipamentos. Uso correto de equipamentos de proteção individual (EPIs). Normas de segurança em ambientes de trabalho. Trabalho em equipe. Respeito às diferenças individuais. Noções de cidadania e ética."
+    },
+    {
+      "codigo": 7,
+      "nome": "Borracheiro",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 1.525,42",
+      "carga": "40 horas",
+      "taxa": "R$ 60,00",
+      "requisitos": [
+        "Ensino fundamental incompleto e curso básico de qualificação profissional em torno de 200 horas."
+      ],
+      "fases": [
+        {
+          "nome": "Prova Prática",
+          "carater": "Eliminatório e classificatório",
+          "detalhe": "Até 100 pontos, aprovação com 50 pontos ou mais; duração máxima de 30 minutos. Avaliação de segurança, ferramentas e materiais, execução técnica, organização e acabamento; convocados todos os aprovados na objetiva (itens 13.2, 13.6, 13.7, 13.24 e 13.27)."
+        }
+      ],
+      "area": "operacional",
+      "profissoes": [
+        "mecanico"
+      ],
+      "especificos": "Consertos e Reparos: Tipos de furos e danos; aplicação de manchões, \"macarrão\" e vulcanização a frio e a quente; reparos em câmaras de ar e pneus sem câmara (tubeless); Calibragem e Pressão: Tabelas de pressão recomendadas por tipo de veículo e carga; uso de calibradores manuais e eletrônicos; importância da calibragem para a vida útil do pneu; Rodízio e Alinhamento: Noções básicas sobre a importância do rodízio periódico de pneus; identificação visual de desgaste irregular (causado por falta de alinhamento ou balanceamento) e Ferramental de Borracharia: Conhecimento e manutenção de macacos (hidráulicos e jacaré), chaves de roda, compressores de ar, manômetros e lixadeiras. Uso de EPIs Específicos: Importância e uso obrigatório de luvas, óculos de proteção, protetor auricular, botas com biqueira de aço e aventais; Riscos na Inflagem de Pneus: Procedimentos de segurança para encher pneus (uso de gaiolas de segurança para evitar explosões de aros e talões); Ergonomia e Movimentação de Carga: Técnicas corretas para levantar e transportar pneus pesados, evitando lesões na coluna e articulações; Sinalização e Isolamento: Procedimentos de segurança ao realizar socorro mecânico em vias públicas (uso de cones, triângulos e coletes refletivos) e Primeiros Socorros e Incêndios: Noções básicas de atendimento em caso de pequenos cortes ou esmagamentos; uso de extintores de incêndio em ambientes com borracha e óleos. Controle de Estoque e Materiais: Organização de pneus novos, usados e para recauchutagem; armazenamento correto para evitar deformações e acúmulo de água; Descarte de Resíduos: Normas para o descarte correto de pneus inservíveis, câmaras velhas e embalagens de cola/solvente (prevenção à proliferação de mosquitos e poluição); Ética e Atendimento ao Público: Comportamento profissional no serviço público; zelo pelo patrimônio (veículos da prefeitura) e cordialidade com colegas e motoristas; Higiene e Organização do Local: Manutenção da limpeza da borracharia; organização das ferramentas após o uso; prevenção de quedas por óleo ou detritos no piso e Noções de Mecânica Básica: Identificação de problemas em rodas, aros e parafusos que possam comprometer a segurança do pneu ou do veículo."
+    },
+    {
+      "codigo": 8,
+      "nome": "Contador",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 5.069,50",
+      "carga": "35 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior de Contabilidade e registro no conselho de classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos; apresentação facultativa, sem pontuação mínima (itens 14.1 e 14.4)."
+        }
+      ],
+      "area": "administrativo",
+      "profissoes": [
+        "contabilidade"
+      ],
+      "especificos": "Princípios Contábeis Fundamentais; Patrimônio: Componentes Patrimoniais: Ativo, Passivo e Situação Líquida (ou Patrimônio Líquido); Sistemas de Contas. Plano de Contas; Provisões em Geral; Escrituração: Conceito e Métodos – Lançamento Contábil: Rotina e Fórmulas. Processo de Escrituração. Escrituração de Operações Financeiras; Introdução à Contabilidade Pública; Decreto-Lei nº 200/1967; Resolução CFC nº 1.268/09; Lei de Responsabilidade Fiscal (LRF).; Relatórios Fiscais; Processo Orçamentário; Demonstrativos Contábeis Obrigatórios Aplicados ao Setor Público – Conceitos, Estruturas e Análises Diversas Possíveis; Despesa Orçamentária - Conceitos e Estágios; Restos a Pagar Processados e Não Processados – Inscrição e Execução; Ativo Imobilizado – Reconhecimento, Mensuração, Depreciação e Redução ao Valor Recuperável; Ética no Serviço Público; Procedimentos e Processos Administrativos; Licitações e contratos na Administração Pública; Improbidade Administrativa; Dos crimes contra a Administração Pública; Constituição Federal de 1988 e suas atualizações (seção II - dos orçamentos)."
+    },
+    {
+      "codigo": 9,
+      "nome": "Dentista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 3.808,57",
+      "carga": "20 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior de Odontologia e registro no conselho de classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos; apresentação facultativa, sem pontuação mínima (itens 14.1 e 14.4)."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "odontologia"
+      ],
+      "especificos": "Ética em Odontologia: Princípios éticos na prática odontológica; Código de Ética Odontológica; Direitos e deveres dos profissionais de odontologia; Sigilo profissional e relação com o paciente; Questões éticas em pesquisa odontológica. Biossegurança: Princípios e normas de biossegurança em odontologia; Medidas de prevenção de infecções cruzadas; Uso correto de Equipamentos de Proteção Individual (EPIs); Desinfecção e esterilização de instrumentos e superfícies; Gerenciamento de resíduos odontológicos. Epidemiologia das Doenças Bucais no Brasil: Prevalência e incidência de cáries, doenças periodontais e outras condições bucais; Fatores de risco e determinantes sociais da saúde bucal; Estratégias de prevenção e controle de doenças bucais; Impacto das doenças bucais na qualidade de vida. Índices Epidemiológicos Específicos em Saúde Bucal: Índice CPO-D (Dentes Cariados, Perdidos e Obturados); Indice de Placa e Índice de Sangramento Gengival; Índice Periodontal Comunitário (CPI); Índice de Higiene Oral Simplificado (IHOS). Saúde Pública: Organização dos Serviços de Saúde no Brasil – SUS; Legislação e princípios do Sistema Único de Saúde (SUS); Diretrizes e estrutura organizacional do SUS; Políticas públicas de saúde bucal; Programas de saúde bucal no SUS. Indicadores de Saúde, Sistema de Notificação e de Vigilância Epidemiológica e Sanitária: Indicadores de saúde bucal e sua importância; Sistemas de notificação de doenças e agravos; Vigilância epidemiológica e sanitária em odontologia; Análise e interpretação de dados epidemiológicos. Biogênese das Dentições: Desenvolvimento dos dentes decíduos e permanentes; Fases da odontogênese: lâmina dental, botão, capuz, campânula, coroa e raiz; Interação entre epitélio e ectomesênquima; Anomalias de desenvolvimento dentário. Diagnóstico e Plano de Tratamento: Anamnese e exame físico detalhado; Índices de higiene bucal e sua aplicação clínica; Radiologia odontológica: técnicas e interpretação de imagens; Semiologia bucal e exames complementares; Elaboração de planos de tratamento individualizados. Materiais Restauradores: Propriedades e indicações do amálgama dental; Resinas compostas: tipos, técnicas de aplicação e polimerização; Sistemas adesivos: princípios e técnicas de adesão; Cimentos de ionômero de vidro: propriedades e usos clínicos. Materiais Protetores do Complexo Dentino-Pulpar: Tipos de materiais protetores:; forros, bases e selantes cavitários; Indicações e técnicas de aplicação; Importância da proteção do complexo dentino-pulpar. Métodos Preventivos em Odontologia: Educação em saúde bucal: estratégias e abordagens; Tratamento Restaurador Atraumático (ART); Adequação do meio bucal: controle de dieta e hábitos; Uso de selantes e restaurações preventivas; Aplicação de fluoretos: técnicas e benefícios. Cariologia: Características clínicas das lesões de cárie; Prevenção e tratamento da cárie dental; Prevalência e incidência de cáries; Microrganismos cariogênicos e seu papel na cariogênese; Diagnóstico da atividade de cárie; Inter-relação entre dentística e periodontia. Controle Químico e Mecânico do Biofilme Dentário: Técnicas de escovação e uso do fio dental; Produtos químicos para controle do biofilme: enxaguatórios, dentifrícios; Importância do controle do biofilme na prevenção de doenças bucais. Periodontia: Diagnóstico e classificação da gengivite e periodontite; Prevenção e tratamento não cirúrgico das doenças periodontais; Técnicas de raspagem e alisamento radicular; Manutenção periodontal e controle de recidivas; Materiais e instrumentais. Prótese Dentária: Tipos de próteses e classificação: fixas, removíveis e sobre implantes; Planejamento e execução de próteses. Materiais Dentários: Propriedades Físicas e Mecânicas; Classificação dos Materiais Dentários; Inovações Tecnológicas; Desempenho Clínico; Tipos de materiais e suas aplicações. Cirurgia Oral Menor: Procedimentos de exodontia (extração dentária); Técnicas de ulectomia e ulotomia; Frenectomia: indicações e técnicas cirúrgicas; Manejo de complicações pós-operatórias; Materiais e instrumentais. Odontopediatria: Promoção de saúde bucal em bebês e crianças; Educação em saúde para pais e cuidadores; Cariologia em odontopediatria: prevenção e tratamento; Uso de fluoretos e outros métodos preventivos (selantes, ART); Materiais dentários específicos para odontopediatria; Radiologia em odontopediatria: técnicas e interpretação. Urgências em Odontologia: Manejo de traumatismos dentários na dentição decídua e permanente; Urgências endodônticas: diagnóstico, tratamento, instrumentais e materiais endodônticos; Urgências periodontais: diagnóstico e manejo. Atendimento de Pacientes com Necessidades Especiais: Adaptações no atendimento odontológico; Considerações específicas para diferentes condições de saúde; Técnicas de manejo comportamental e farmacológico. Farmacologia e Terapêutica em Odontologia: Analgésicos: uso clínico e precauções, tipos, indicações e efeitos colaterais; Anti-inflamatórios: uso clínico e precauções, tipos, indicações e efeitos colaterais; Antimicrobianos: uso clínico e precauções, tipos, indicações e efeitos colaterais, resistência bacteriana Sedativos: uso em odontologia e considerações de segurança; Interações medicamentosas e suas implicações clínicas. Anestesiologia em Odontologia: Indicações e contraindicações dos anestésicos locais: Conheça as situações em que os anestésicos locais são recomendados e os casos em que seu uso deve ser evitado. Técnicas de anestesia: Estude as diferentes técnicas de administração de anestésicos locais, como bloqueio do nervo alveolar inferior, infiltração e técnicas de anestesia tópica. Doses: Aprenda sobre as doses seguras e eficazes dos anestésicos locais, considerando fatores como idade, peso e condição de saúde do paciente."
+    },
+    {
+      "codigo": 10,
+      "nome": "Educador Social",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 2.180,78",
+      "carga": "40 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino médio completo."
+      ],
+      "fases": [],
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Noções Básicas de Informática",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Noções Básicas de Direito Constitucional",
+          "questoes": 4,
+          "valor": 2,
+          "total": 8
+        },
+        {
+          "nome": "Noções Básicas de Direito Administrativo",
+          "questoes": 3,
+          "valor": 2,
+          "total": 6
+        },
+        {
+          "nome": "Noções Básicas de Administração Pública",
+          "questoes": 3,
+          "valor": 2,
+          "total": 6
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 15,
+          "valor": 4,
+          "total": 60
+        }
+      ],
+      "area": "social_juridico",
+      "profissoes": [
+        "educador_social"
+      ],
+      "especificos": "Análise de situações de exclusão social; Sistema de Seguridade social; Democracia; Direitos Sociais; Cidadania; Proteção Social e Educação Social e Comunitária; Noções Básicas sobre as Relações Humanas; Educação em saúde: higiene, saúde e cuidado; Direitos Humanos; Articulação em Rede e Trabalho Intersetorial; Violência e suas formas. Violência de Gênero; Trabalho Social com Famílias no âmbito do PAIF e PAEFI (PAIF:Serviço de Proteção e Atendimento Integral à Família e PAEFI: Serviço de Proteção e Atendimento Especializado a Famílias e Indivíduos). Lei Municipal nº 2.729/2019, que regulamenta o cargo de Educador Social no Município de Paiçandu."
+    },
+    {
+      "codigo": 11,
+      "nome": "Eletricista",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 1.525,42",
+      "carga": "40 horas",
+      "taxa": "R$ 60,00",
+      "requisitos": [
+        "Ensino fundamental completo, 200 horas de qualificação básica ou 2 anos de experiência."
+      ],
+      "fases": [
+        {
+          "nome": "Prova Prática",
+          "carater": "Eliminatório e classificatório",
+          "detalhe": "Até 100 pontos, aprovação com 50 pontos ou mais; duração máxima de 30 minutos. Avaliação de segurança, ferramentas e materiais, execução técnica, organização e acabamento; convocados todos os aprovados na objetiva (itens 13.2, 13.6, 13.7, 13.24 e 13.26)."
+        }
+      ],
+      "area": "operacional",
+      "profissoes": [
+        "eletricista"
+      ],
+      "especificos": "a) Fundamentos de eletricidade e grandezas elétricas Conceitos básicos e grandezas elétricas • Tensão elétrica (U ou V): diferença de potencial que impulsiona os elétrons, medida em volts (V); Corrente elétrica (I): fluxo ordenado de elétrons, medida em ampères (A); Resistência elétrica (R): oposição à passagem da corrente elétrica, medida em ohms (Ω); Potência elétrica (P): trabalho realizado por unidade de tempo, medida em watts (W). Corrente contínua, corrente alternada e sistemas de fornecimento • Corrente contínua (CC ou DC); Corrente alternada (CA ou AC): Os sistemas Monofásico; Bifásico e Trifásico. Conceitos complementares • Fator de potência: Associação de resistores; Eletromagnetismo básico; Queda de tensão; Continuidade de circuito. b) Materiais, componentes, proteção e ferramentas Condutores elétricos: fios, cabos e conexões • As bitolas de uso mais frequente, conforme a NBR 5410; • Cores dos condutores: Condutor neutro; Condutor de proteção (terra); Condutores fase; Condutor de retorno de interruptor. Componentes de manobra, proteção e aterramento • Os componentes de manobra e comando compreendem: Interruptor simples, paralelo (three-way) e intermediário; Tomada de uso geral e tomada de uso específico; Contator e chave magnética; Relé térmico de sobrecarga; Fusível; Ferramentas, equipamentos de medição e segurança do trabalho • As ferramentas manuais de uso corrente; Multímetro; Alicate amperímetro; Megômetro; Terrômetro; Detector de tensão. • Quanto à segurança do trabalho: conhecimento detalhado principalmente da NR-10, NR-35. c) Constatação, manutenção e execução de serviços Estudo e execução de instalações elétricas Testes, diagnóstico de defeitos e manutenção Serviços em prédios públicos, orçamento e organização do trabalho Referências normativas e legais • Abnt nbr 5410:2004 – instalações elétricas de baixa tensão; • Abnt nbr 5419 – proteção de estruturas contra descargas atmosféricas; • Abnt nbr 16280 – reforma em edificações – sistema de gestão de reformas; • Nr-10 – segurança em instalações e serviços em eletricidade, do ministério do trabalho e emprego; • Nr-35 – trabalho em altura; • Resolução normativa aneel nº 1.000, de 7 de dezembro de 2021; • Resolução normativa aneel nº 1.000/2021, anexo, e demais resoluções aplicáveis à iluminação pública."
+    },
+    {
+      "codigo": 12,
+      "nome": "Enfermeiro",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 3.808,57",
+      "carga": "30 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior de Enfermagem e registro no conselho de classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos; apresentação facultativa, sem pontuação mínima (itens 14.1 e 14.4)."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "enfermagem"
+      ],
+      "especificos": "História da enfermagem; Princípios e teorias de enfermagem; Estrutura e função dos sistemas do corpo humano; Inter-relações entre os sistemas corporais; Homeostase e respostas fisiológicas; Técnicas e Cuidados inerentes do enfermeiro; Técnicas básicas de cuidados de enfermagem; Planejamento e organização de serviços de enfermagem; Supervisão e liderança; Sistemas de informação em enfermagem; Avaliação e controle de qualidade; Gestão de recursos humanos e materiais; Conceitos, Princípios e diretrizes do SUS; Lei Orgânica da Saúde; Políticas públicas de saúde; Programas de saúde (ESF, PNI, PSE, etc.); Código de Ética dos Profissionais de Enfermagem, Lei no 7.498, de 25 de junho de 1986. 3. Decreto no 94.406, de 8 de junho de 1987; Direitos e deveres dos profissionais e pacientes; Legislação e regulamentação da prática profissional; Conceitos e características da atenção básica; Estratégia de Saúde da Família (ESF); Protocolos e procedimentos da atenção primária; Promoção da saúde e prevenção de doenças em geral; Organização e funcionamento das redes de atenção à saúde; Assistência de enfermagem à criança sadia: crescimento, desenvolvimento, aleitamento materno, alimentação; Cuidado nas doenças prevalentes na infância (diarreicas e respiratórias); Programa Nacional de Imunização; Assistência integral à saúde da criança e do adolescente; Pré-natal, parto e puerpério; Planejamento familiar; Métodos anticoncepcionais: classificação, indicações e contraindicações; Prevenção e tratamento de doenças prevalentes na mulher; Assistência de enfermagem à saúde da mulher; Doenças crônicas não transmissíveis (hipertensão, diabetes, etc.); Cuidados de enfermagem em condições agudas e crônicas; Assistência integral à saúde do idoso; Prevenção de quedas e acidentes; Atendimento integral das necessidades de saúde de indivíduos, famílias e comunidade em todas as faixas etárias no âmbito ambulatorial e domiciliar; Assistência de Enfermagem em Urgência/Emergência; Acolhimento e Classificação de Risco; Enfermagem no programa de assistência domiciliar; Princípios e diretrizes da assistência em saúde mental; Manejo de transtornos mentais comuns na atenção primária; Promoção da saúde mental e prevenção de transtornos; Princípios de Administração de medicamentos; Farmacologia (Farmacocinética e farmacodinâmica); Cuidados de Enfermagem relacionados à terapêutica medicamentosa; Técnicas de curativos; Coleta de material para exames; Primeiros socorros; Métodos e técnicas de educação em saúde; Mobilização e participação social; Desenvolvimento e implementação de programas educativos; Ações educativas em escolas e outras instituições; Conceitos e métodos de Vigilância epidemiológica; Principais indicadores de saúde (mortalidade, morbidade, incidência, prevalência); Doenças Transmissíveis e Não Transmissíveis; Principais doenças transmissíveis no contexto da saúde coletiva; Doenças crônicas não transmissíveis (DCNT) e sua gestão; Vigilância sanitária; Saneamento básico e controle de zoonoses; Gestão de resíduos sólidos de serviços de saúde; Sistemas de informação em Saúde; Princípios de assepsia e antissepsia; Técnicas de esterilização e desinfecção e Assistência de enfermagem a pacientes com alterações da função cardiovascular e circulatória: digestiva e gastrointestinal; metabólica e endócrina; renal e do trato urinário; reprodutiva; tegumentar; neurológica; músculo esquelético; Plano de Segurança do Paciente e Indicadores de Saúde Nacional e Estadual."
+    },
+    {
+      "codigo": 13,
+      "nome": "Engenheiro Civil",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 3.808,57",
+      "carga": "28 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior de Engenharia Civil e registro no conselho de classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos; apresentação facultativa, sem pontuação mínima (itens 14.1 e 14.4)."
+        }
+      ],
+      "area": "administrativo",
+      "profissoes": [
+        "engenharia_civil"
+      ],
+      "especificos": "Projeto e Execução de Obras Civis: locação de obra; sondagens; instalações provisórias; canteiro de obras; depósito e armazenamento de materiais; fundações profundas; fundações superficiais; escavações; escoramento; elementos estruturais; estruturas em concreto armado; controle tecnológico do concreto; argamassas; formas; armação; instalações prediais; alvenarias; paredes; esquadrias; revestimentos; coberturas; pisos; impermeabilização; equipamentos e ferramentas; segurança e higiene no trabalho; engenharia de custos. Materiais de Construção Civil: aglomerantes; agregados; argamassa; concreto; aço; madeira; materiais cerâmicos; vidros; tintas e vernizes. Mecânica dos Solos: índices físicos; caracterização de solos; propriedades dos solos arenosos e argilosos; prospecção geotécnica; compactação dos solos; compressibilidade dos solos; adensamento no solo. Resistência dos Materiais: análise de tensões; tensões principais; tração e compressão; flexão simples; flexão composta; torção; cisalhamento e flambagem. Análise Estrutural: esforços seccionais - esforço normal, esforço cortante e momento fletor; relação entre esforços; apoios e vínculos; diagramas de esforços. Dimensionamento do Concreto Armado: características mecânicas e reológicas do concreto; tipos de aços para concreto armado; características mecânicas do aço; aderência; ancoragem e emendas em barras de armação; detalhamento de armação em concreto armado. Instalações Prediais: instalações elétricas; instalações hidráulicas; instalações de esgoto e águas pluviais; instalações de telefonia; instalações de prevenção e combate a incêndio; instalações especiais. Estruturas: estruturas de aço; estruturas de madeira. Elaboração de Projetos: projeto arquitetônico; estrutural; instalações elétricas; instalações hidráulico-sanitárias-pluviais; projeto de infraestrutura urbana, pavimentação, prevenção e combate a incêndio. Orçamentos de Obras e Serviços de Engenharia: levantamento e quantificação de serviços; qualificação de serviços; composição de preços; cronograma físico-financeiro; curva ABC; critérios de quantificação; tabelas referenciais. Fiscalização de Obras e Serviços de Engenharia: levantamento de serviços executados; medições; critérios de medições; critérios de fiscalização; procedimentos e rotinas de fiscalização; recebimento de objetos contratados (obras e serviços de engenharia). Legislação Aplicável: Nova Lei de Licitação Federal 14.133/21; Normas Técnicas da ABNT aplicáveis à construção civil e arquitetura; Normas de Segurança e Saúde no Trabalho; Regulamentos Ambientais aplicáveis às Obras; Códigos de Obras Municipais e Estaduais. Manuais e Cadernos Orientadores: Manual de Orientação para Contratação e Fiscalização de Obras e Serviços de Engenharia do Tribunal de Contas do Estado do Paraná; Cadernos Orientadores da Paraná Edificações do Estado do Paraná. Conhecimentos de Informática: softwares AutoCAD e Revit"
+    },
+    {
+      "codigo": 14,
+      "nome": "Farmacêutico",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 3.385,40",
+      "carga": "30 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior de Farmácia e registro no conselho de classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos; apresentação facultativa, sem pontuação mínima (itens 14.1 e 14.4)."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "farmacia"
+      ],
+      "especificos": "Conceitos em farmacocinética, bioequivalência e biodisponibilidade. Farmacodinâmica: Interação medicamentosa, mecanismo de ação das drogas e relação entre concentração da droga e efeito. Conservação dos medicamentos e Taxa de rotatividade do estoque. Estratégia PEPS/PVPS. Diluições; Extração, Formas farmacêuticas: Líquidas (Soluções, xaropes, colírios etc.). Formas farmacêuticas sólidas (pós, cápsulas, pílulas, grânulos, bolos, pastilhas, granulados, comprimidos, drágeas), Semissólidos (pomadas, cremes, loções). Formas Farmacêuticas gasosas (aerossóis, spray). Fatores que influenciam na estabilidade das formas farmacêuticas. Farmacotécnica e formas farmacêuticas sólidas, líquidas, semissólidas, gasosa. Vias de administração dos medicamentos (bucal, capilar, dermatológica, inalatória, nasal, oftálmica, otológica, etc.). Política de Medicamentos e de Assistência Farmacêutica no SUS: Medicamentos disponibilizados, programas aos quais se destinam – Saúde Mental, Excepcionais, Hipertensão e Diabetes, Estratégicos, AIDS. Relação Nacional de Medicamentos Essenciais - RENAME e suas atualizações. Noções sobre Atenção Farmacêutica. Boas práticas de dispensação de medicamentos. Uso racional de medicamentos. Reação Adversa à Medicamento (RAM). Medicamentos genéricos, éticos e similares. Medicamentos sujeitos a controle especial. Sistema de distribuição e estoque de medicamentos. Farmacovigilância. Farmacoepidemiologia. Farmacoeconomia. Biossegurança e gestão ambiental de resíduos nos Serviços de Saúde (Resolução n° 222, de 28 de março de 2018). Estabilidade de medicamentos e determinação do prazo de validade. Cálculos relacionados ao preparo de formas farmacêuticas. Resolução do CFF no 596 de 21 de fevereiro de 2014. Portaria n.º 344, de 12 de maio de 1998. Lei Federal no 5.991, de 17 de dezembro de 1973; Lei Federal no 6360, de 23 de setembro de 1976. Legislação: Lei n° 8.080, de 19/09/1990 e suas alterações, Lei n° 8.142, de 28/12/1990 e Constituição Federal nos Artigos 196 a 200 sobre o Sistema Único de Saúde (SUS); Resolução N° 417 - De 29 de setembro de 2004; Resolução N° 227 de 17 de dezembro de 1991, revogada pela Resolução no 290/96; Portaria no. 3.916, de 30 de outubro de 1998; RDC Anvisa no 80/2006; RDC Anvisa no 20/2011; Resolução-RDC nº44, de 17 de agosto de 2009; Resolução CFF no 357/2001; Resolução CFF n. 711/2021, dispõe sobre o Código de Ética Farmacêutica, o Código de Processo Ético e estabelece as inflações e as regras de aplicação das sanções disciplinares. Resolução CFF no 746, de 27.04.2023."
+    },
+    {
+      "codigo": 15,
+      "nome": "Fiscal de Tributos",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 1.808,12",
+      "carga": "35 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior em Administração, Ciências Contábeis, Ciências Econômicas ou Direito, com registro profissional no órgão competente da categoria."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos; apresentação facultativa, sem pontuação mínima (itens 14.1 e 14.4)."
+        }
+      ],
+      "area": "administrativo",
+      "profissoes": [
+        "fiscal_tributos"
+      ],
+      "especificos": "Fundamentos do Direito Tributário e Sistema Tributário Nacional: Conceito e fontes do Direito Tributário, STN (CF/88), competência tributária, limitações ao poder de tributar (princípios e imunidades), conceito e espécies de tributos, obrigação tributária (fato gerador, sujeitos, responsabilidade), crédito tributário (lançamento, suspensão, extinção, exclusão). Legislação Tributária Municipal e Impostos Locais: Código Tributário Municipal, IPTU, ITBI, ISSQN (fato gerador, base de cálculo, alíquotas, contribuintes, isenções), Taxas Municipais, Contribuição de Melhoria, COSIP/CIP, legislação específica de fiscalização e processo administrativo fiscal municipal. Processo Administrativo Fiscal, Auditoria e Fiscalização: Administração Tributária (fiscalização, dívida ativa, execução fiscal), Processo Administrativo Fiscal (PAF), técnicas e procedimentos de auditoria fiscal, planejamento e execução de ações fiscais, análise de documentos fiscais e contábeis, identificação de ilícitos tributários, elaboração de autos de infração e relatórios fiscais. Direito Administrativo, Ética e Contabilidade para Fiscalização: Princípios da Administração Pública, Poder de Polícia Administrativa, Atos Administrativos (geral), Servidores Públicos (deveres, responsabilidades), Ética e conduta profissional do fiscal, Noções de Contabilidade Geral (princípios, demonstrações contábeis, análise de balanços para fins fiscais)."
+    },
+    {
+      "codigo": 16,
+      "nome": "Fisioterapeuta",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 3.808,57",
+      "carga": "30 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior de Fisioterapia e registro no conselho de classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos; apresentação facultativa, sem pontuação mínima (itens 14.1 e 14.4)."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "fisioterapia"
+      ],
+      "especificos": "Decreto-Lei 938/69 e suas alterações; Resoluções e normativas do Conselho Federal de Fisioterapia e Terapia Ocupacional (Coffito); Código de Ética Profissional de Fisioterapia e Terapia Ocupacional; Responsabilidades e competências do fisioterapeuta; Documentação e laudos: elaboração e emissão. Administração de serviços de fisioterapia; Planejamento e organização do trabalho; Aspectos financeiros e administrativos. Anatomia e fisiologia do aparelho locomotor; principais lesões traumato ortopédicas e doenças reumatológicas e seu tratamento fisioterápico; testes especiais; amputações; órteses; próteses. Anatomia e fisiologia do sistema nervoso central e periférico; paralisia cerebral; acidente vascular cerebral; doença de Parkinson; esclerose múltipla; lesão medular; traumatismo cranioencefálico; escalas neurologicas; avaliação, e tratamento fisioterapêutico. Distúrbios cognitivos; alterações de postura, marcha e quedas; fragilidade; sarcopenia; avaliação multidimensional do idoso; programas de exercícios e atividades. Anatomia e fisiologia do sistema cardiopulmonar; hipertensão; oxigenioterapia; ventilação mecânica invasiva e não invasiva; extubação; traqueostomia; avaliação e tratamento fisioterápico nas doenças cardiovasculares e respiratórias. Resenvolvimento neuropsicomotor; espinha bífida; distrofias musculares; síndrome de down; paralisia braquial perinatal; torcicolo muscular congênito; pé torto congênito; fibrose cística; asma; avaliação e tratamento fisioterapêutico. Anatomia e fisiologia do aparelho geniturinário; gestação; fisiologia do parto; amamentação; puerpério; síndrome da bexiga hiperativa; prolapsos; urogenitais; incontinência urinária; incontinência fecal; avaliação e tratamento fisioterapêutico. Atuação fisioterapêutica nos níveis de atenção à saúde; promoção da saúde; vigilância epidemiológica e sanitária; SUS. Atuação fisioterapêutica na saúde do trabalhador; doenças profissionais; ergonomia. Lei 8080/90 – Lei Orgânica da Saúde; Lei nº 8.142/1990 – Controle Social; Norma Operacional Básica – NOB SUS 01/96; Norma Operacional da Assistência à Saúde NOAS SUS 2002; Pacto pela Saúde 2006 – Consolidação do SUS e suas Diretrizes Operacionais"
+    },
+    {
+      "codigo": 17,
+      "nome": "Fonoaudiólogo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 2.962,22",
+      "carga": "30 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior de Fonoaudiologia e registro no conselho de classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos; apresentação facultativa, sem pontuação mínima (itens 14.1 e 14.4)."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "fonoaudiologia"
+      ],
+      "especificos": "Audiologia: Anatomia e Fisiologia da Audição. Avaliação audiológica completa. Processamento Auditivo Central. Audiologia Educacional. Reabilitação na Deficiência Auditiva. Programa de Triagem Auditiva Neonatal (Lei n.o12.303/2010). Audiologia ocupacional. Protocolo Perda Auditiva Induzida por Ruído (PAIR) Brasília: Ministério da Saúde, 2006. Resolução CFFa 553/2019 (“Dispõe sobre a calibração e ajuste de equipamentos de avaliação audiológica e dá outras providências.”). Motricidade Orofacial: Anatomia e Fisiologia do Sistema Estomatognático e dos Órgãos Fonoarticulatórios. Fissuras labiopalatinas, doenças neuromusculares, neoplasias e síndromes com repercussões fonoaudiológicas. Alterações de respiração, mastigação e deglutição – Disfagia. Atuação Fonoaudiológica em Neonatologia e Aleitamento Materno. Linguagem: Aquisição e Desenvolvimento da Linguagem. Alterações do desenvolvimento da Linguagem – Etiologia, Avaliação, Classificação, Diagnóstico, Abordagens Terapêuticas. Contribuições das principais teorias psicolinguísticas: Comportamental (Skiner); Construtivista (Piaget); Inatista (Chomsky) e Sociointeracionista (Vygotsky). Etapas de aquisição da linguagem; Fonética e Fonologia. Alterações da linguagem de origem neurológica - Afasia, displasia, disfemia, disartria, dislalias. Distúrbios de Aprendizagem: dislexia, disortografia, disgrafias, discalculias. Gagueira: Disfluências gagas e não gagas; gagueira na criança e no adulto. Voz: Anatomia e Fisiologia da laringe; produção vocal; Alterações Vocais. Orientação e Higiene Vocal. Fonoaudiologia Educacional e Resoluções: CFFa nº 387/2010 e 605/2021 - Fonoaudiologia Educacional."
+    },
+    {
+      "codigo": 18,
+      "nome": "Lavador",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 1.525,42",
+      "carga": "40 horas",
+      "taxa": "R$ 60,00",
+      "requisitos": [
+        "Ensino fundamental incompleto."
+      ],
+      "fases": [],
+      "area": "servicos_gerais",
+      "profissoes": [
+        "servicos_gerais"
+      ],
+      "especificos": "Procedimentos e Técnicas de Lavagem e Conservação de Veículos • Etapas da lavagem veicular interna e externa: higienização de lataria, vidros, estofados, painéis, carpetes e caixas de rodas. • Uso racional e econômico da água: operação e manuseio correto de mangueiras, lavadoras de alta pressão e bicos pulverizadores. • Produtos saneantes e de limpeza automotiva: identificação, diluição adequada e aplicação segura de sabões, detergentes neutros, desengraxantes e ceras. • Técnicas específicas de lavagem e desengorduramento de vidros, espelhos retrovisores e faróis sem causar riscos ou manchas. • Noções de manobra, estacionamento seguro e guarda de veículos em pátios, garagens e baias de serviço municipais. Manuseio de Ferramentas, Organização e Meio Ambiente • Seleção, limpeza, conservação e guarda de utensílios de apoio (esponjas, panos de microfibra, baldes, escovas e aspiradores de pó). • Manutenção, limpeza e desobstrução das baias de lavagem, ralos, grelhas e canaletas de escoamento de água. • Cuidados ambientais no descarte de efluentes e resíduos oleosos e químicos decorrentes da lavagem automotiva. • Noções de zelo pelo patrimônio público: identificação e relato imediato de avarias, vazamentos ou danos aparentes nos veículos da frota municipal. • Armazenamento e rotulagem correta de produtos químicos de limpeza para evitar misturas perigosas e contaminações. Segurança no Trabalho, EPIs e Postura no Serviço Público • Equipamentos de Proteção Individual (EPIs): uso obrigatório, guarda e conservação de botas de borracha antiderrapantes, luvas impermeáveis, aventais e óculos de proteção. • Prevenção de acidentes em áreas molhadas: riscos de quedas, escorregões e cuidados com eletricidade em contato com umidade. • Ergonomia básica e postura correta no levantamento de materiais, uso contínuo de mangueiras e movimentos repetitivos. • Conduta ética e disciplina no serviço público: assiduidade, pontualidade, respeito à hierarquia e cumprimento de ordens de serviço. • Trabalho em equipe, relacionamento interpessoal harmonioso e urbanidade no trato com colegas e condutores da frota municipal."
+    },
+    {
+      "codigo": 19,
+      "nome": "Merendeira(o)",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 1.525,42",
+      "carga": "40 horas",
+      "taxa": "R$ 60,00",
+      "requisitos": [
+        "Ensino fundamental incompleto."
+      ],
+      "fases": [],
+      "area": "servicos_gerais",
+      "profissoes": [
+        "merenda"
+      ],
+      "especificos": "Noções básicas de nutrição e dietética. Noções básicas de Higiene pessoal, do ambiente de trabalho, equipamentos e utensílios; boas práticas de manipulação, preparação e conservação de alimentos; cuidados na distribuição das refeições; como tratar as sobras; saúde e segurança no trabalho; rotina de limpeza; gerenciamento do lixo; fatores que contribuem para surtos de doença de origem alimentar; alimentação de baixo custo; noções de alimentação equilibrada; preparo de receitas; Ética profissional ."
+    },
+    {
+      "codigo": 20,
+      "nome": "Motorista",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 1.692,70",
+      "carga": "40 horas",
+      "taxa": "R$ 60,00",
+      "requisitos": [
+        "Ensino fundamental completo, curso básico de qualificação profissional de até 200 horas-aula e Carteira Nacional de Habilitação (CNH) categoria D ou superior."
+      ],
+      "fases": [
+        {
+          "nome": "Prova Prática",
+          "carater": "Eliminatório e classificatório",
+          "detalhe": "Até 100 pontos, aprovação com 50 pontos ou mais; duração máxima de 20 minutos. Procedimentos prévios e direção em via urbana aberta; apresentação de CNH válida e compatível com o veículo; convocados todos os aprovados na objetiva (itens 13.2, 13.6, 13.7 e 13.13 a 13.16)."
+        }
+      ],
+      "area": "operacional",
+      "profissoes": [
+        "motorista"
+      ],
+      "especificos": "Código de Trânsito Brasileiro (Lei nº 9.503/1997): disposições gerais, definições e conceitos fundamentais; Sinalização de trânsito: verticais, horizontais, dispositivos auxiliares e gestos dos agentes; Infrações, penalidades e medidas administrativas: classificação, pontuação e valores de multas; Direção defensiva e preventiva: técnicas, distanciamento seguro, condições adversas de tempo e via; Primeiros socorros no trânsito e conduta em situações de emergência. Verificação diária e checklist de partida: sistemas elétrico, iluminação, faróis, sinaleiras e buzina; Pneus: calibragem, desgaste, profundidade dos sulcos, rodízio e prazos de substituição; Bateria: verificação do grau de densidade, nível da água, limpeza dos terminais e conexões; Lubrificação, abastecimento de combustível, água e óleo: especificações, níveis e periodicidade; Pequenos reparos de emergência, identificação de defeitos mecânicos e comunicação de falhas. Normas do CTB para transporte de passageiros e cargas: classificação dos veículos e exigências; Limites de peso, dimensões e capacidade de carga: peso bruto total, distribuição e amarração; Documentação do veículo, do condutor e da carga: porte obrigatório, prazos de validade, CRLV e CNH; Responsabilidades do condutor: conservação, guarda, recolhimento do veículo e comunicação de defeitos; Procedimentos de entrega: recebimento, conferência, percurso, protocolo e zelo com carga e correspondência"
+    },
+    {
+      "codigo": 21,
+      "nome": "Nutricionista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 2.327,47",
+      "carga": "20 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior de Nutrição e registro no conselho de classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos; apresentação facultativa, sem pontuação mínima (itens 14.1 e 14.4)."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "nutricao"
+      ],
+      "especificos": "Nutrição básica: nutrientes: conceito, classificação, funções, recomendações e fontes alimentares. Alimentos: conceito, classificação, características, grupos de alimentos, valor nutritivos características organoléticas; Modificações físicas, químicas e biológicas dos alimentos; Aspectos antropométricos, clínico e bioquímico da avaliação nutricional. Métodos diretos e indiretos de avaliação nutricional; Educação nutricional: Conceito, importância, princípios e objetivos da educação nutricional; Papel que desempenha a educação nutricional nos hábitos alimentares. Desenvolvimento e avaliação de atividades educativas em nutrição; Lei de Segurança Alimentar e Nutricional (LOSAN); Programa Nacional de Alimentação Escolar (PNAE). Seleção e preparo dos alimentos: Higiene de alimentos; Análise microbiológica, toxicológica dos alimentos; Fontes de contaminação; Fatores extrínsecos e intrínsecos que condicionam o desenvolvimento de microrganismos no alimento; Principais doenças transmitidas através dos alimentos; Planejamento, execução e avaliação de cardápios; Elaboração de cardápios em nível institucional; Técnica Dietética: Conceitos e objetivos; fator de correção e fator de cocção; pré preparo e preparo de alimentos/métodos e técnicas de cocção; Nutrição e dietética: Recomendações nutricionais. Função social dos alimentos. Ética Profissional; Definição das áreas de atuação do nutricionista e suas atribuições. Tecnologia de alimentos: Conservação de alimentos. Embalagem em alimentos; Processamento tecnológico de produtos de origem vegetal e animal; Análise sensorial; Aditivos alimentares; Estudo químico bromatológico dos alimentos: proteínas, lipídios e carboidratos; Vitaminas; Minerais; Nutrição em saúde pública: Análise dos distúrbios nutricionais como problemas de saúde pública; Problemas nutricionais em populações em desenvolvimento. Unidades de Alimentação e Nutrição: planejamento e organização das Unidades de Alimentação e Nutrição; características da estrutura física, equipamentos e utensílios das Unidades de Alimentação e Nutrição; fluxo de produção; Gestão das Unidades de Alimentação e Nutrição: logística de abastecimento, custos e produtividade, recursos humanos e produção. Controle das matérias-primas (do recebimento até a distribuição), controle integrado de vetores e pragas do serviço de alimentação; Análise de Perigos e Pontos Críticos de Controle (APPCC). Boas Práticas de Manipulação (BPM) e Guia Alimentar para a População Brasileira; Guia Alimentar para Crianças menores de 2 anos."
+    },
+    {
+      "codigo": 22,
+      "nome": "Operador de Máquinas Pesadas",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 1.904,28",
+      "carga": "40 horas",
+      "taxa": "R$ 60,00",
+      "requisitos": [
+        "Ensino fundamental completo, Carteira Nacional de Habilitação (CNH) categoria D ou superior e experiência mínima de 2 anos."
+      ],
+      "fases": [
+        {
+          "nome": "Prova Prática",
+          "carater": "Eliminatório e classificatório",
+          "detalhe": "Até 100 pontos, aprovação com 50 pontos ou mais; duração máxima de 30 minutos. Procedimentos prévios, deslocamento do equipamento e execução de tarefas; CNH válida de categoria D ou E, compatível com as exigências legais do equipamento; convocados todos os aprovados na objetiva (itens 13.2, 13.6, 13.7 e 13.17 a 13.21)."
+        }
+      ],
+      "area": "operacional",
+      "profissoes": [
+        "operador_maquinas"
+      ],
+      "especificos": "Trator de esteira: funcionamento, comandos, aplicações em terraplanagem e nivelamento; Retroescavadeira: operação, escavação, carregamento e manobras em espaços reduzidos; Rolo compactador: tipos (liso, pé-de-carneiro, pneumático), operação e aplicações na compactação de solo e asfalto; Pá carregadeira: carregamento, transporte de materiais, manobras e capacidade de carga; Operação de máquinas em escavação, transporte, cortes de terreno inclinado e abertura de valetas. Terraplanagem: serviços de corte, aterro, nivelamento e abaulamento de ruas e estradas; Compactação de solo: técnicas, camadas, umidade ideal e controle de qualidade; Pavimentação: preparação de base, aplicação de revestimento asfáltico e compressão com rolo compactador; Drenagem e abertura de valetas: escoamento de águas pluviais e preparação de terreno; Preparo de terra para plantio: lavração, discagem e gradagem do solo. Manutenção preventiva e corretiva: lubrificação, filtros, fluidos e sistemas hidráulicos; Conservação e limpeza das máquinas: zelo pelo bom funcionamento e inspeção diária; Pequenos reparos e auxílio no conserto de máquinas: identificação de falhas e procedimentos básicos; Segurança na operação de máquinas pesadas: EPIs, sinalização, procedimentos de partida e desligamento. Legislação de trânsito aplicada: CNH \"C\", direção defensiva, transporte de máquinas e normas de circulação"
+    },
+    {
+      "codigo": 23,
+      "nome": "Operário",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 1.525,42",
+      "carga": "40 horas",
+      "taxa": "R$ 60,00",
+      "requisitos": [
+        "Ensino fundamental incompleto."
+      ],
+      "fases": [],
+      "area": "servicos_gerais",
+      "profissoes": [
+        "servicos_gerais"
+      ],
+      "especificos": "Serviços Operacionais e Manutenção de Espaços Públicos • Execução de serviços braçais na conservação de vias públicas, praças e calçadas: varrição, capina manual, roçada e raspagem de terra. • Limpeza, higienização e conservação básica de ambientes internos e externos de prédios e repartições públicas municipais. • Apoio operacional em pequenos reparos e manutenção civil: auxílio no preparo de massas, tintas, desentupimentos simples e limpeza de canaletas e calhas. • Coleta, ensacamento, transporte e destinação correta de entulhos de obras, lixo comum e sobras de podas e capinas. • Cuidados elementares com a preservação de áreas verdes, mudas, canteiros públicos e respeito ao meio ambiente urbano. Movimentação de Cargas, Ferramentas e Patrimônio Público • Procedimentos adequados para movimentação, carga, descarga e empilhamento manual de materiais de construção, insumos e equipamentos. • Identificação, uso e manuseio correto de ferramentas manuais de trabalho (pás, enxadas, picaretas, carrinhos de mão, alavancas e marretas). • Limpeza, conservação, acondicionamento e conferência diária de ferramentas e materiais operacionais após o expediente. • Noções de guarda, zelo e combate ao desperdício de materiais públicos em obras, reformas e manutenções municipais. • Cumprimento de ordens de serviço e comunicação imediata de defeitos, perdas ou danos em ferramentas e instalações sob sua guarda. Normas de Segurança, Saúde do Trabalhador e Convivência Funcional • Normas de segurança do trabalho e uso obrigatório de EPIs adequados: botas de segurança, luvas de raspa ou látex, capacetes, protetor auricular e colete refletivo. • Postura e ergonomia no esforço físico: técnicas corretas de levantamento e transporte de cargas pesadas para proteção da coluna vertebral. • Noções de segurança em vias públicas: sinalização básica de áreas de trabalho com cones e fitas para prevenção de atropelamentos e acidentes. • Cuidados especiais com riscos biológicos, materiais perfurocortantes, animais peçonhentos e exposição ao sol e intempéries. • Ética profissional, respeito às normas da administração municipal, compromisso com a comunidade e cooperação no trabalho em equipe."
+    },
+    {
+      "codigo": 24,
+      "nome": "Pintor",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 1.525,42",
+      "carga": "40 horas",
+      "taxa": "R$ 60,00",
+      "requisitos": [
+        "Ensino fundamental completo e curso básico de qualificação de até 200 horas-aula ou 2 anos de experiência."
+      ],
+      "fases": [],
+      "area": "operacional",
+      "profissoes": [
+        "pedreiro"
+      ],
+      "especificos": "Tipos de Tintas e Vernizes: Conhecimento sobre tintas látex (PVA), acrílicas, esmaltes sintéticos, vernizes e stains; indicações de uso para ambientes internos e externos; Diluição e Mistura: Proporções adequadas de diluentes (água, aguarrás, thiner); mistura de pigmentos para obtenção de cores; preparação de massas corrida e acrílica; Ferramentas e Equipamentos: Uso e conservação de pincéis, trinchas, rolos (lã, espuma, textura), espátulas, desempenadeiras e pistolas de pintura (ar-comprimido) e Patologias da Pintura: Identificação e correção de problemas comuns como bolhas, descascamento, eflorescência (manchas brancas), saponificação e calcinação. Trabalho em Altura (NR-35): Noções básicas de segurança para uso de escadas, andaimes e plataformas; uso obrigatório do cinto de segurança tipo paraquedista e talabartes; Uso de EPIs e EPCs: Utilização de máscaras respiratórias (contra vapores e poeira), óculos de proteção, luvas de borracha/nitrílicas e botas; isolamento da área com fitas e cones; Segurança na Construção Civil (NR-18): Condições e meio ambiente de trabalho na indústria da construção aplicados à pintura; organização e limpeza do canteiro; Manuseio de Produtos Químicos: Riscos de intoxicação e inflamabilidade de solventes e tintas; ventilação adequada em ambientes fechados; armazenamento seguro de inflamáveis e Prevenção de Acidentes e Primeiros Socorros: Procedimentos em caso de quedas, contato de produtos químicos com os olhos ou pele, e noções de combate a princípios de incêndio. Pintura Predial e de Mobiliário: Técnicas de aplicação em paredes, tetos, portas, janelas, portões de ferro e guias/meio-fio; sequência correta da pintura em um ambiente; Pintura de Sinalização Viária: Noções básicas de pintura de faixas de pedestres, lombadas e demarcações de asfalto utilizando tintas específicas de alta resistência; Cálculo de Materiais e Rendimento: Estimativa de consumo de tinta por metro quadrado; leitura de rótulos e fichas técnicas; evitar o desperdício de materiais públicos; Ética e Comportamento Profissional: Atendimento ao público e servidores; postura ética no serviço público; cuidado com móveis e pisos durante a execução (proteção com lonas/jornais) e Meio Ambiente e Descarte: Descarte correto de restos de tinta, solventes e embalagens; limpeza de pincéis e rolos sem poluir a rede de esgoto ou solo."
+    },
+    {
+      "codigo": 25,
+      "nome": "Professor – 20 Horas",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 1.921,28",
+      "carga": "20 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Formação em Magistério (nível médio), curso de Pedagogia ou curso Normal Superior."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos; apresentação facultativa, sem pontuação mínima; considerados títulos relacionados à Educação, à área de formação profissional ou às atribuições do cargo (itens 14.1, 14.4 e 14.7.6)."
+        }
+      ],
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 5,
+          "valor": 1.5,
+          "total": 7.5
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 5,
+          "valor": 1.5,
+          "total": 7.5
+        },
+        {
+          "nome": "Conhecimentos Gerais / Legislação",
+          "questoes": 5,
+          "valor": 1.5,
+          "total": 7.5
+        },
+        {
+          "nome": "Informática",
+          "questoes": 5,
+          "valor": 1.5,
+          "total": 7.5
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 15,
+          "valor": 4,
+          "total": 60
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "Os temas especificamente vinculados ao Ensino Fundamental, inclusive recuperação, aprovação, reprovação, evasão escolar, livro didático, grêmios estudantis e preparação profissional, aplicam-se exclusivamente ao cargo 25 – Professor – 20 horas. Os demais temas comuns serão considerados conforme as especificidades de cada etapa educacional. Estrutura, competências gerais e específicas, áreas do conhecimento e componentes curriculares; Direitos de aprendizagem e objetivos de desenvolvimento; Principais correntes pedagógicas (tradicional, renovada, tecnicista, crítica) e seus reflexos na prática docente; Teorias do desenvolvimento e da aprendizagem (Piaget, Vygotsky, Wallon, Freire) e suas contribuições para o Ensino Fundamental; Conceito, princípios e etapas de elaboração e avaliação do PPP como documento norteador da escola; Estrutura e importância do Regimento Escolar no funcionamento da unidade. Planejamento, Currículo e Metodologias de Ensino Elaboração de planos de aula e projetos didáticos alinhados à BNCC e aos fundamentos legais e teóricos da educação. Lei de Diretrizes e Bases da Educação Nacional (LDB - Lei nº 9.394/96 e suas alterações), com foco no Ensino Fundamental; Estatuto da Criança e do Adolescente (ECA - Lei nº 8.069/90): direitos e deveres da criança e do adolescente; Plano Nacional de Educação (PNE – Lei Federal nº 15.388/2026) e Plano Municipal de Educação de Paiçandu (Lei Municipal nº 2.452/2015 e Lei Municipal nº 3.423/2025); PPP da escola; Metodologias de ensino que promovam a autonomia, a criatividade, o pensamento crítico e a pesquisa nos alunos; Construção e operacionalização do currículo enquanto processo interdisciplinar; Integração das diferentes áreas do conhecimento e componentes curriculares do Ensino Fundamental; Promoção do gosto pela leitura e pesquisa, e o desenvolvimento da autoestima do aluno; Utilização de recursos tecnológicos, material didático (incluindo o livro didático), atividades extraclasse (bibliotecas, museus, laboratórios); Desenvolvimento de atividades de recuperação para alunos com menor rendimento; Tipos, funções e instrumentos de avaliação (formativa, somativa, diagnóstica, observação, registros); Análise de dados referentes a recuperação, aprovação, reprovação e evasão escolar; Elaboração de relatórios de acompanhamento do rendimento e frequência dos alunos. Educação Inclusiva, Diversidade e Cidadania Conceitos, legislação (Lei Brasileira de Inclusão da Pessoa com Deficiência - Lei nº 13.146/2015); Estratégias para promover a inclusão de alunos com necessidades educacionais especiais no ensino regular; Participação no encaminhamento, preparação profissional e orientação desses alunos; Desenvolvimento do educando para o exercício pleno da cidadania, compreendendo co-participação e co-responsabilidade social; Incentivo à participação em atividades cívicas, sociais, culturais, esportivas, concursos, feiras e grêmios estudantis; Estratégias pedagógicas que valorizem a diversidade cultural, étnico-racial, de gênero, social e religiosa; Combate a preconceitos e discriminações no ambiente escolar; Estratégias de articulação e integração com a família e a comunidade; Promoção de reuniões, palestras e eventos que fortaleçam esse vínculo e apoiem o processo educativo. Gestão Escolar, Ética e Desenvolvimento Profissional Princípios éticos que regem a conduta do professor e do servidor público; Zelo pela integridade física e moral do aluno; Manutenção de registros atualizados (aula, frequência, aproveitamento); Zelo pela manutenção e conservação do patrimônio escolar; Participação em reuniões pedagógicas, conselho de classe e técnico-administrativas; Contribuição na elaboração, execução e avaliação do PPP, políticas de ensino e propostas curriculares; Articulação com órgãos gestores de educação e intercâmbio com outras instituições de ensino; Importância da atualização e aperfeiçoamento constante, participando de palestras, seminários, congressos e cursos; Pesquisa de campo, estudos e discussões sobre o currículo e métodos de ensino; Acompanhamento e orientação de estagiários; Estimular e acompanhar o uso de recursos tecnológicos no processo de ensino-aprendizagem; Apresentar propostas que visem à melhoria da qualidade do ensino e à aquisição de equipamentos para a escola; Assessoria aos professores na busca de soluções para problemas de reprovação e evasão escolar. Base Nacional Comum Curricular – BNCC aplicada ao Ensino Fundamental; alfabetização e letramento; metodologias de ensino nos anos iniciais do Ensino Fundamental; componentes curriculares e áreas do conhecimento; avaliação da aprendizagem; recuperação da aprendizagem; planejamento pedagógico; educação inclusiva; desenvolvimento e aprendizagem dos educandos."
+    },
+    {
+      "codigo": 26,
+      "nome": "Professor de Arte – 20 Horas",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 2.593,73",
+      "carga": "20 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Formação em Arte – licenciatura plena."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos; apresentação facultativa, sem pontuação mínima; considerados títulos relacionados à Educação, à área de formação profissional ou às atribuições do cargo (itens 14.1, 14.4 e 14.7.6)."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "História da Arte no Brasil: Do período colonial ao Modernismo (Semana de 22); a arte indígena, afro-brasileira e as manifestações populares como constituintes da identidade nacional. Elementos da Linguagem Visual: Estudo formal do ponto, linha, forma, cor (teoria das cores), valor, espaço e textura na composição artística. Estética e Apreciação Artística: Conceitos de belo, gosto e juízo estético; a função social da arte e o papel do espectador na interpretação da obra. Patrimônio Cultural e Museologia: Conceitos de patrimônio material e imaterial; a importância da preservação histórica e o papel dos museus como espaços de educação não formal. A Arte na BNCC (Ensino Fundamental I): As seis dimensões do conhecimento (Criação, Crítica, Estesia, Expressão, Fruição e Reflexão) e as competências específicas da área. Abordagem Triangular de Ana Mae Barbosa: Estudo da metodologia que integra o fazer artístico, a apreciação e a contextualização histórica. LDB e o Ensino de Arte: O Artigo 26 da Lei de Diretrizes e Bases da Educação Nacional (Lei nº 9.394/1996) e a obrigatoriedade do ensino de arte no currículo escolar. Avaliação em Arte: Critérios de avaliação no Fundamental I; como avaliar o processo criativo e o desenvolvimento do aluno sem cair no subjetivismo do \"bonito ou feio\". Inclusão e Diversidade no Ensino de Artes: Estratégias pedagógicas para o ensino de arte a alunos com deficiência (AEE) e a promoção da Lei 10.639/03 (História e Cultura Afro-Brasileira). Artes Visuais no Contexto Escolar: Práticas de desenho, pintura, escultura, colagem e gravura adaptadas para crianças de 1º ao 5º ano. Música e Musicalização: Elementos constitutivos (ritmo, melodia, harmonia, timbre) e o uso de instrumentos convencionais e não convencionais em sala de aula. Teatro e Expressão corporal: Jogos teatrais, improvisação, dramatização e o uso de bonecos e máscaras como ferramentas de desenvolvimento da autoconfiança e socialização. Dança e Movimento: O corpo como suporte artístico; exploração do espaço, tempo e peso; a dança como expressão cultural e folclórica. Artes Integradas e Novas Tecnologias: O uso de mídias digitais, fotografia, vídeo e artes híbridas no ensino fundamental; a relação entre arte e tecnologia na contemporaneidade."
+    },
+    {
+      "codigo": 27,
+      "nome": "Professor de Educação Física – 20 Horas",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 2.593,73",
+      "carga": "20 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Licenciatura em Educação Física e registro no conselho de classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos; apresentação facultativa, sem pontuação mínima; considerados títulos relacionados à Educação, à área de formação profissional ou às atribuições do cargo (itens 14.1, 14.4 e 14.7.6)."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "educacao_fisica"
+      ],
+      "especificos": "Fundamentos Legais e Curriculares da Educação Física Escolar Lei de Diretrizes e Bases da Educação Nacional (LDB - Lei nº 9.394/96 e suas alterações), com foco na área de Educação Física; Estatuto da Criança e do Adolescente (ECA - Lei nº 8.069/90) e o direito à educação e ao lazer; As competências gerais e específicas da Educação Física, unidades temáticas (Brincadeiras e Jogos, Esportes, Ginásticas, Danças, Lutas, Práticas Corporais de Aventura); Conhecimentos, habilidades e atitudes a serem desenvolvidos em cada etapa do Ensino Fundamental; Histórico e tendências pedagógicas da Educação Física no Brasil (Higiênista, Militarista, Esportivista, Desenvolvimentista, Crítico-Superadora, entre outras); O papel da Educação Física no desenvolvimento das dimensões afetivas, cognitivas, corporais e socioculturais dos alunos; O papel da Educação Física na elaboração e execução do PPP da unidade escolar; Compreensão e cumprimento do Regimento Escolar e das demais normas da Rede Municipal de Ensino. Planejamento, Metodologias e Avaliação em Educação Física Elaboração de planos de aula, sequências didáticas e projetos específicos para a Educação Física, alinhados à BNCC e ao Referencial Curricular; Organização de atividades que promovam o aperfeiçoamento técnico, científico e cultural dos alunos; Utilização de jogos, brincadeiras, esportes, ginásticas, danças, lutas e práticas corporais de aventura como ferramentas pedagógicas; Promoção do conhecimento sobre o corpo, do desenvolvimento da confiança e da inserção social através das práticas corporais; Seleção e uso adequado de materiais e equipamentos específicos para a prática da Educação Física; Segurança na utilização de espaços (quadras, pátios, salas e ambientes externos) e prevenção de acidentes; Mecanismos de avaliação que considerem as diferenças individuais e os múltiplos aspectos do desenvolvimento dos alunos na Educação Física; Registros e acompanhamento do rendimento dos alunos, e a comunicação aos pais e responsáveis. Saúde, Inclusão e Diversidade na Educação Física Conceitos de saúde, aptidão física e qualidade de vida; Promoção de hábitos saudáveis, higiene e postura corporal; A Educação Física como ferramenta para o combate ao sedentarismo e à obesidade; Estratégias para promover a inclusão e adaptação das atividades para alunos com deficiência, transtornos globais do desenvolvimento e altas habilidades/superdotação; Zelo pela integridade física e moral dos alunos, com atenção às suas especificidades; Valorização das diferentes manifestações da cultura corporal (locais, regionais, nacionais e mundiais); Trabalho com a diversidade cultural, étnico-racial, de gênero e social nas aulas de Educação Física; A Educação Física como meio para o desenvolvimento da cooperação, respeito, solidariedade e responsabilidade; Estímulo à participação em atividades cívicas, culturais e esportivas. Gestão Escolar, Ética e Desenvolvimento Profissional Princípios éticos que regem a conduta do professor e do servidor público; Zelo pela integridade física e moral do aluno; Cumprimento da jornada de trabalho, dias letivos e horários estabelecidos; Participação em reuniões pedagógicas e técnico-administrativas, conselho de classe e planejamento global da escola; Contribuição na elaboração, execução e avaliação do Projeto Pedagógico (PPP) e de políticas de ensino; A importância da atualização e aperfeiçoamento constante através de palestras, seminários, congressos e cursos na área de Educação Física e educação em geral; Participação em estudos e pesquisas, e a busca pela modernização de métodos e técnicas; Colaboração com as atividades de articulação da escola com as famílias e a comunidade; Estabelecimento de parcerias para o desenvolvimento de projetos e intercâmbio com outras instituições; Cooperação com os setores de supervisão e orientação escolar."
+    },
+    {
+      "codigo": 28,
+      "nome": "Professor de Educação Infantil – 40 Horas",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 3.842,56",
+      "carga": "40 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Formação em Magistério (nível médio), curso de Pedagogia ou curso Normal Superior."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos; apresentação facultativa, sem pontuação mínima; considerados títulos relacionados à Educação, à área de formação profissional ou às atribuições do cargo (itens 14.1, 14.4 e 14.7.6)."
+        }
+      ],
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 5,
+          "valor": 1.5,
+          "total": 7.5
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 5,
+          "valor": 1.5,
+          "total": 7.5
+        },
+        {
+          "nome": "Conhecimentos Gerais / Legislação",
+          "questoes": 5,
+          "valor": 1.5,
+          "total": 7.5
+        },
+        {
+          "nome": "Informática",
+          "questoes": 5,
+          "valor": 1.5,
+          "total": 7.5
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 15,
+          "valor": 4,
+          "total": 60
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "Os temas especificamente vinculados ao Ensino Fundamental, inclusive recuperação, aprovação, reprovação, evasão escolar, livro didático, grêmios estudantis e preparação profissional, aplicam-se exclusivamente ao cargo 25 – Professor – 20 horas. Os demais temas comuns serão considerados conforme as especificidades de cada etapa educacional. Estrutura, competências gerais e específicas, áreas do conhecimento e componentes curriculares; Direitos de aprendizagem e objetivos de desenvolvimento; Principais correntes pedagógicas (tradicional, renovada, tecnicista, crítica) e seus reflexos na prática docente; Teorias do desenvolvimento e da aprendizagem (Piaget, Vygotsky, Wallon, Freire) e suas contribuições para o Ensino Fundamental; Conceito, princípios e etapas de elaboração e avaliação do PPP como documento norteador da escola; Estrutura e importância do Regimento Escolar no funcionamento da unidade. Planejamento, Currículo e Metodologias de Ensino Elaboração de planos de aula e projetos didáticos alinhados à BNCC e aos fundamentos legais e teóricos da educação. Lei de Diretrizes e Bases da Educação Nacional (LDB - Lei nº 9.394/96 e suas alterações), com foco no Ensino Fundamental; Estatuto da Criança e do Adolescente (ECA - Lei nº 8.069/90): direitos e deveres da criança e do adolescente; Plano Nacional de Educação (PNE – Lei Federal nº 15.388/2026) e Plano Municipal de Educação de Paiçandu (Lei Municipal nº 2.452/2015 e Lei Municipal nº 3.423/2025); PPP da escola; Metodologias de ensino que promovam a autonomia, a criatividade, o pensamento crítico e a pesquisa nos alunos; Construção e operacionalização do currículo enquanto processo interdisciplinar; Integração das diferentes áreas do conhecimento e componentes curriculares do Ensino Fundamental; Promoção do gosto pela leitura e pesquisa, e o desenvolvimento da autoestima do aluno; Utilização de recursos tecnológicos, material didático (incluindo o livro didático), atividades extraclasse (bibliotecas, museus, laboratórios); Desenvolvimento de atividades de recuperação para alunos com menor rendimento; Tipos, funções e instrumentos de avaliação (formativa, somativa, diagnóstica, observação, registros); Análise de dados referentes a recuperação, aprovação, reprovação e evasão escolar; Elaboração de relatórios de acompanhamento do rendimento e frequência dos alunos. Educação Inclusiva, Diversidade e Cidadania Conceitos, legislação (Lei Brasileira de Inclusão da Pessoa com Deficiência - Lei nº 13.146/2015); Estratégias para promover a inclusão de alunos com necessidades educacionais especiais no ensino regular; Participação no encaminhamento, preparação profissional e orientação desses alunos; Desenvolvimento do educando para o exercício pleno da cidadania, compreendendo co-participação e co-responsabilidade social; Incentivo à participação em atividades cívicas, sociais, culturais, esportivas, concursos, feiras e grêmios estudantis; Estratégias pedagógicas que valorizem a diversidade cultural, étnico-racial, de gênero, social e religiosa; Combate a preconceitos e discriminações no ambiente escolar; Estratégias de articulação e integração com a família e a comunidade; Promoção de reuniões, palestras e eventos que fortaleçam esse vínculo e apoiem o processo educativo. Gestão Escolar, Ética e Desenvolvimento Profissional Princípios éticos que regem a conduta do professor e do servidor público; Zelo pela integridade física e moral do aluno; Manutenção de registros atualizados (aula, frequência, aproveitamento); Zelo pela manutenção e conservação do patrimônio escolar; Participação em reuniões pedagógicas, conselho de classe e técnico-administrativas; Contribuição na elaboração, execução e avaliação do PPP, políticas de ensino e propostas curriculares; Articulação com órgãos gestores de educação e intercâmbio com outras instituições de ensino; Importância da atualização e aperfeiçoamento constante, participando de palestras, seminários, congressos e cursos; Pesquisa de campo, estudos e discussões sobre o currículo e métodos de ensino; Acompanhamento e orientação de estagiários; Estimular e acompanhar o uso de recursos tecnológicos no processo de ensino-aprendizagem; Apresentar propostas que visem à melhoria da qualidade do ensino e à aquisição de equipamentos para a escola; Assessoria aos professores na busca de soluções para problemas de reprovação e evasão escolar. Diretrizes Curriculares Nacionais para a Educação Infantil; Base Nacional Comum Curricular – BNCC aplicada à Educação Infantil; direitos de aprendizagem e desenvolvimento; campos de experiências; desenvolvimento integral da criança; interações e brincadeiras como eixos estruturantes da prática pedagógica; indissociabilidade entre cuidar e educar; planejamento e organização dos tempos, espaços e materiais pedagógicos; observação, acompanhamento, registro e avaliação do desenvolvimento infantil, sem finalidade de promoção; educação inclusiva na primeira infância."
+    },
+    {
+      "codigo": 29,
+      "nome": "Psicólogo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 3.808,57",
+      "carga": "20 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior de Psicologia e registro no conselho de classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos; apresentação facultativa, sem pontuação mínima (itens 14.1 e 14.4)."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "psicologia"
+      ],
+      "especificos": "Políticas Públicas do SUS; Lei no 8080/90; Lei no 10216/01; Portaria no 224/92; Portaria no 336/02. Política de Saúde Mental: Aspectos históricos no Brasil; Reforma psiquiátrica; Interdisciplinaridade; Reabilitação psicossocial; Direitos adquiridos dos portadores de sofrimento psíquico; Criação e implantação dos Centros de Atenção Psicossocial – CAPS; Residências Terapêuticas, Acolhimento; Matriciamento; Clínica Ampliada; Projeto Terapêutico Singular. Atuação e Desafios do Psicólogo no SUS. Atribuições do psicólogo no CRAS e nas equipes multiprofissionais na Atenção Primária à Saúde (eMulti). Psicologia na Saúde do Trabalhador: Álcool; Tabagismo; Crack e outras drogas; Intervenção e Redução de danos. Psicologia de Grupo: Teorias e Práticas Grupais; Psicologia do Desenvolvimento Humano: teóricos e fundamentos. Psicopatologia: teóricos; fundamentação; Classificação de acordo com DSM-5. Teorias da Personalidade: história, fundamentação; teóricos; tipos e características. Teorias e Técnicas Psicoterápicas: Modelos psicoterápicos; Principais bases teóricas e características; Metodologia. Terapia Infantil: Métodos utilizados; fundamentação teórica; principais demandas. Psicodiagnóstico. Psicologia da Educação/Escolar: Atuação do psicólogo escolar; Necessidades educativas especiais; Educação inclusiva; Processo de avaliação; Transtornos do Neurodesenvolvimento (DSM-5). Estatuto da Criança e do Adolescente – ECA. Orientação familiar. Estatuto do Idoso. Envelhecimento: características comuns; perdas e ganhos; assistência. Código de Ética Profissional. Regras e elaboração de documentos usados pelo profissional da psicologia; Registro de documentos decorrentes da prestação de serviços psicológicos."
+    },
+    {
+      "codigo": 30,
+      "nome": "Terapeuta Ocupacional",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 3.644,89",
+      "carga": "30 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior de Terapia Ocupacional e registro no conselho de classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos, sem pontuação mínima. Até 10 convocados: 8 pela lista geral, 1 PcD e 1 candidato negro; vagas remanescentes das listas específicas destinadas à lista geral. Eliminados os candidatos fora do limite de convocação (itens 12.3.4 a 12.3.11 e 14.1)."
+        }
+      ],
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 5,
+          "valor": 1.5,
+          "total": 7.5
+        },
+        {
+          "nome": "Noções Básicas de Informática",
+          "questoes": 5,
+          "valor": 1.5,
+          "total": 7.5
+        },
+        {
+          "nome": "Legislação do SUS",
+          "questoes": 10,
+          "valor": 1.5,
+          "total": 15
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 15,
+          "valor": 4,
+          "total": 60
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "terapia_ocupacional"
+      ],
+      "especificos": "Terapia Ocupacional: conceito, recursos e objetivos. Reabilitação: conceito, objetivos técnicos e sociais. Trabalho Interdisciplinar em Saúde. Bases anatômicas, fisiológicas e cinesiológicas aplicadas a Terapia Ocupacional. Ergoterapia e a assistência asilar. Conceitos básicos da terapia ocupacional e socioterápica. Conceitos e ideias básicas dos modelos de terapia ocupacional que se fundamentam nas linhas psicológicas, terapia ocupacional psicodinâmica e junguiana. Conceitos e ideias que fundamentam a terapia ocupacional das críticas ao sistema segregativo e asilar, isto é, das práticas de transformação institucional. A ideia do trabalho como recurso de terapia ocupacional. Os modelos de terapia ocupacional referentes ao atendimento às pessoas com deficiência física e/ou sensorial (modelo neurológico e cinesiológico), bem como as abordagens corporais e globalizantes (Gerda Alexander Noshe Faldenkrais, Pheto Sandor). A orientação à pacientes, familiares, cuidadores e responsáveis. Atendimento individual, abordagem coletiva e oficinas terapêuticas. O papel das unidades extra-hospitalares (UBS), centro de convivência hospitais-dia e centros de referência diante da questão da não internação do paciente psiquiátrico e da não institucionalização da pessoa com deficiência física, sensorial e/ou mental. Terapia Ocupacional aplicada à neurologia, traumato-ortopedia, reumatologia, geriatria, gerontologia, saúde mental, materno-infantil. Terapia Ocupacional na Atenção Básica. A atividade humana como recurso terapêutico em seus aspectos bio-psico-sócio-cultural, através de procedimentos que envolvam as atividades construtivas, expressivas e laborativas. Fundamentos de psicopatologia e psicofarmacologia. Avaliação em Terapia Ocupacional nas diversas áreas de intervenção. Análise de atividades: indicações e aplicação no tratamento ocupacional. Análise da atividade laboral exercida, identificando o nexo causal das demandas ocupacional/laborativas intercorrentes através de entrevista e orientar a adaptação do ferramental e organização do trabalho para manutenção da saúde e prevenção de adoecimento. Órteses e adaptações: prescrição e aplicação. Reabilitação psicossocial. Adequação postural para usuários de cadeira de rodas. A atuação do terapeuta ocupacional no atendimento ao bebê de alto risco e a crianças que apresentam retardo no desenvolvimento neuropsicomotor. Outras questões versando sobre as atividades e atribuições específicas do cargo."
+    },
+    {
+      "codigo": 31,
+      "nome": "Técnico Desportivo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 2.039,30",
+      "carga": "35 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Formação em Educação Física com registro no órgão de classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos; apresentação facultativa, sem pontuação mínima (itens 14.1 e 14.4)."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "educacao_fisica"
+      ],
+      "especificos": "Fundamentos Históricos e Conceituais da Educação Física: História e evolução da Educação Física no Brasil e no mundo. Conceitos e definições de Educação Física. A Educação Física enquanto linguagem. Legislação e Ética Profissional em Educação Física: Código de Ética dos Profissionais de Educação Física. Lei nº 9.696/1998 e Lei nº 14.386. Resolução CONFEF nº 046/2002. Processos de Ensino e Prática Profissional da Educação Física: O processo ensino-aprendizagem na Educação Física. Educação Física e lazer: cultura; políticas públicas; formação, características e competências do profissional de educação física. Metodologia do ensino: esportes, jogos, danças, lutas, ginásticas, capoeira, artes marciais, musculação, atividades recreativas, alongamento, treinamento funcional e condicionamento físico. Ciências do Movimento e do Treinamento Físico: Fisiologia do Exercício: (Respostas e adaptações fisiológicas ao exercício físico. Sistemas energéticos e sua aplicação nas atividades físicas). Biomecânica: (Análise dos movimentos humanos. Princípios mecânicos aplicados à prática desportiva). Cinesiologia: (Estudo dos movimentos corporais. Anatomia funcional aplicada ao movimento). Treinamento Desportivo: (Princípios do treinamento físico e Planejamento, periodização e avaliação do treinamento desportivo). Princípios da Atividade e Aptidão Física: Individualidade biológica, sobrecarga crescente, especificidade, continuidade e reversibilidade. Conceitos de atividade e aptidão física. Avaliação da aptidão física. Prescrição e supervisão de exercícios físicos voltados para a qualidade de vida. Atividades Físicas para Populações Especiais: Prescrição de exercícios para idosos, gestantes e pessoas com deficiência. Adaptações de atividades físicas para grupos específicos. Primeiros Socorros no Esporte: Técnicas básicas de primeiros socorros aplicadas no contexto esportivo; procedimentos de emergência em situações de prática esportiva. Lei Geral do Esporte: LEI Nº 14.597, DE 14 DE JUNHO DE 2023"
+    },
+    {
+      "codigo": 32,
+      "nome": "Técnico de Enfermagem",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 2.073,55",
+      "carga": "35 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Curso técnico de Enfermagem e registro no conselho de classe."
+      ],
+      "fases": [],
+      "area": "saude_medio",
+      "profissoes": [
+        "tecnico_enfermagem"
+      ],
+      "especificos": "Princípios básicos de cuidados de enfermagem. Higiene e conforto do paciente. Técnicas de mobilização e posicionamento. Noções básicas sobre a estrutura e função dos sistemas do corpo humano. Conhecimento dos principais órgãos e suas funções. Ética e legislação profissional (Código de Ética em Enfermagem; Lei nº 7.498/1986; Decreto nº 94.406/1987). Princípios gerais de segurança no trabalho. Técnicas básicas de enfermagem. Higiene, conforto, preparo e desinfecção do leito, Nebulização, hidratação, ataduras, aplicações quentes e frias, Coleta de material para exames. Administração de medicamentos (cálculo de dosagens, vias de administração e eventos adversos) Oxigenoterapia, aerossolterapia. Assistência durante procedimentos como cateterismo vesical, sondagem nasogástrica. Assistência ao paciente cirúrgico. Cuidado nos períodos pré-operatório, trans-operatório e pós-operatório. Materiais e equipamentos básicos das salas de cirurgia. Rotinas de limpeza da sala de cirurgia. Manuseio de equipamentos: autoclaves, seladora térmica e lavadora automática ultrassônica. Central de material esterilizado: objetivos, métodos e procedimentos específicos de preparo, desinfecção e esterilização de materiais. Controle de infecção hospitalar. Biossegurança. Noções de precaução padrão. Uso correto de Equipamentos de Proteção Individual (EPIs). Técnicas de aferição de temperatura, pulso, respiração e pressão arterial. Interpretação básica dos resultados. Tipos de feridas e processos de cicatrização. Técnicas de curativos. Prevenção de úlceras por pressão. Mudança de decúbito e cuidados com a pele. Técnicas básicas de primeiros socorros. Atendimento inicial em situações de emergência (hemorragias, queimaduras, fraturas). Atendimento pré-hospitalar. Manejo de situações de emergência. Atuação do técnico de enfermagem em situações de choque, parada cardiorespiratória, politrauma, afogamento, queimadura, intoxicação, envenenamento e picada de animais peçonhentos. Programas de saúde pública. Programa Nacional de Imunização, esquema básico de vacinação, vias de administração, rede de frio. Vigilância epidemiológica. Vigilância sanitária. Políticas públicas de saúde. Princípios e diretrizes do SUS. Lei Orgânica da Saúde (Lei nº 8.080/1990; Lei nº 8.142/1990). Ações em saúde pública (prevenção e controle de doenças transmissíveis e não transmissíveis). Política Nacional da Atenção Básica - legislação em vigor. Crescimento e desenvolvimento infantil. Assistência ao parto. Cuidados com o recém-nascido. Saúde da mulher, incluindo pré-natal e prevenção do câncer uterino. Assistência ao idoso, incluindo promoção da autonomia e qualidade de vida. Programas de atenção à saúde da mulher, criança, adolescente e idoso. Prevenção, controle e tratamento de doenças crônico-degenerativas, infectocontagiosas, doenças sexualmente transmissíveis. Estratégia de Saúde da Família. Assistência de enfermagem a pacientes com doenças crônicas: diabetes, hipertensão arterial, doenças renais, doenças respiratórias, doenças mentais, hanseníase, tuberculose, dengue e doenças de notificações compulsórias. Aleitamento materno. Assistência em saúde mental. Manejo de pacientes com transtornos mentais. Princípios da bioética. Código de ética dos profissionais de enfermagem. Conduta ética dos profissionais de saúde. Política Nacional de Humanização."
+    },
+    {
+      "codigo": 33,
+      "nome": "Técnico em Raio X",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 2.589,18",
+      "carga": "24 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Curso técnico em Radiologia (com diploma ou certificado de conclusão emitido por escola de nível técnico devidamente credenciada, acompanhado de histórico escolar) e registro profissional ativo no órgão de classe competente."
+      ],
+      "fases": [],
+      "area": "saude_medio",
+      "profissoes": [
+        "radiologia"
+      ],
+      "especificos": "a) Física das radiações, anatomia e técnica radiológica Produção dos raios X e interação com a matéria Estrutura atômica, radiação eletromagnética e espectro; Produção dos raios X no tubo: cátodo com filamento, ânodo de tungstênio, alta tensão e corrente de elétrons, gerando radiação de freamento e radiação característica; Propriedades dos raios X: penetração, ionização, fluorescência e efeito fotográfico; Interação com a matéria: efeito fotoelétrico, efeito Compton e espalhamento coerente; atenuação exponencial e camada semirredutora; Grandezas e unidades: kV, mA, mAs, dose absorvida em gray (mGy) e dose efetiva em sievert (mSv); Lei do inverso do quadrado da distância, aplicada à proteção e à técnica. Anatomia radiológica e posicionamento do paciente Termos e planos anatômicos: medial, lateral, proximal, distal, decúbito, plano sagital e coronal; Incidências fundamentais: anteroposterior (AP), póstero-anterior (PA), perfil, oblíquas e axial; Posicionamento das principais regiões: tórax, crânio, coluna, abdome, membros superiores e inferiores; Critérios de qualidade da imagem: inclusão das estruturas de interesse, simetria, ausência de rotação e de artefatos por movimento; Identificação obrigatória do paciente, marcadores de direita e esquerda e lateralidade. Técnica radiológica e fatores de exposição Efeito do kVp sobre penetração e contraste, e do mAs sobre a quantidade de fótons e o enegrecimento da imagem; Distância foco-filme, tamanho do ponto focal, ampliação e distorção; Colimação do campo, uso de grade antidifusora e espessura da região examinada; Princípio ALARA aplicado à escolha da técnica; Equipamentos: gerador, tubo, colimador, Bucky, mesa e sistema de aquisição; calibração e verificação periódica. b) Modalidades de aquisição de imagem, contraste e processamento Radiologia convencional, odontológica, mamografia e densitometria Radiologia convencional e sistemas digitais CR (placa de fósforo) e DR (detector), com diferenças de aquisição e de dose; Radiologia odontológica: técnicas periapical, interproximal, oclusal e panorâmica; Mamografia: compressão adequada, incidências craniopodálica (CC) e médio-lateral oblíqua (MLO), controle de qualidade específico e cuidado com a dose na mama; Densitometria óssea por DXA: aquisição em coluna lombar e fêmur, calibração do aparelho e noções de interpretação do resultado. Tomografia computadorizada e ressonância magnética Tomografia computadorizada: princípio de aquisição, gantry, tubo, detectores, aquisição helicoidal, pitch, reconstruções multiplanares e tridimensionais; Unidade Hounsfield e ajuste de janela e nível; Fases de contraste arterial, portal e tardia, e protocolos por região; Ressonância magnética: campo magnético, bobinas, sequências ponderadas em T1 e T2, tempos de aquisição e protocolos; Segurança em ressonância magnética: triagem obrigatória do paciente, contraindicações como marca-passo, implantes metálicos e clipes vasculares, efeito de projétil, zona controlada e acesso restrito à sala do magneto. Meios de contraste e processamento de imagens Contrastes iodados hidrossolúveis, iônicos e não iônicos, gadolínio e sulfato de bário; vias de administração e preparo do paciente; Reações adversas leves, moderadas e graves, incluindo anafilaxia: fatores de risco, prevenção, conduta imediata e avaliação da função renal; Processamento de películas: químico manual, com revelador, fixador, tempo e temperatura; automático, a laser e a seco; Processamento digital e pós-processamento: janela, nível, realce, subtração e reconstruções; Critérios de rejeição de imagens e conduta para evitar repetição desnecessária. c) Radioproteção, ética, biossegurança e gestão Radioproteção e efeitos biológicos Princípios da proteção radiológica: justificação, otimização e limitação de dose; Limites de dose ocupacional e de público, conforme as diretrizes básicas de proteção radiológica da CNEN; Efeitos biológicos determinísticos, com limiar de dose, e estocásticos, sem limiar; Proteção da gestante e do feto; Blindagens: avental plumbífero com no mínimo 0,25 mm de chumbo, protetor de tireoide, óculos plumbíferos e biombo; Dosímetro individual, monitoração, áreas controlada e supervisionada, sinalização e restrição de acesso; Tempo, distância e blindagem como fatores de redução de exposição. Ética profissional, biossegurança e atendimento ao paciente Lei nº 7.394/1985 e seu regulamento: exercício profissional, jornada de 24 horas semanais e adicional de insalubridade; Código de Ética dos Profissionais das Técnicas Radiológicas: sigilo, responsabilidade, respeito e limites de competência; Biossegurança: higienização das mãos, precauções padrão, uso de Equipamentos de Proteção Individual, descarte de perfurocortantes e gerenciamento de resíduos de serviço de saúde; Atendimento humanizado: acolhimento, comunicação clara, preparo e orientação do paciente; Primeiros socorros: avaliação inicial, suporte básico de vida, reanimação cardiopulmonar, uso do desfibrilador, controle de hemorragia, imobilização de fratura, queimaduras, reação ao contraste e transporte seguro até a chegada do socorro médico; Trabalho em equipe multiprofissional e relações interpessoais. Gestão, controle de qualidade e rejeitos Sistema Único de Saúde pela Lei nº 8.080/1990: princípios de universalidade, integralidade e equidade, e níveis de atenção; Controle de qualidade em radiodiagnóstico: testes de constância, calibração, auditoria de imagens e indicadores de rejeição; Gerenciamento do serviço: escala, prontuário, documentação, responsabilidade técnica e licenciamento; Rejeitos químicos do processamento: revelador e fixador, recuperação da prata, neutralização de pH, coleta e destinação por empresa licenciada, vedado o descarte na rede de esgoto; Rejeitos radioativos de medicina nuclear: segregação, decaimento, armazenamento, registro e observância das normas da CNEN sobre gerência de rejeitos."
+    },
+    {
+      "codigo": 34,
+      "nome": "Técnico em Saúde Bucal",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 1.692,70",
+      "carga": "30 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Formação técnica específica em higiene dental, em nível médio, com registro no órgão competente."
+      ],
+      "fases": [],
+      "area": "saude_medio",
+      "profissoes": [
+        "saude_bucal"
+      ],
+      "especificos": "Conhecimentos Básicos e Legislação: Legislação e Ética Profissional; Código de Ética da profissão; Leis e normativas relacionadas à prática de Higiene Dental; Direitos e deveres do paciente e do profissional Anatomia e Fisiologia oral: Anatomia da Cavidade Bucal; Estruturas dentárias (dentes, gengivas, língua, mucosas); Sistemas de apoio ao dente e periodonto; Fisiologia da Mastigação e Deglutição e Função dos dentes e articulação temporomandibular Saúde Bucal e Prevenção: Causas e Prevenção de Doenças Bucais; Cárie dentária e doenças periodontais; Placa bacteriana e sua remoção; Técnicas de Higiene Bucal; Escovação, uso do fio dental e enxaguantes bucais e Orientações sobre higiene bucal para diferentes faixas etárias Atuação do Técnico em Higiene Dental: Funções e Responsabilidades; Assistência na aplicação de flúor; Educação em saúde: palestras e orientações; Atendimento ao Paciente; Comunicação e abordagem ao paciente e Registro e histórico clínico Instrumentação e Materiais,propriedades, manipulação e armazenamento de materiais utilizados em procedimentos odontológicos: Instrumentos; Utilizados em Consultórios Dentários; Limpeza e esterilização de instrumentos; Uso correto de materiais odontológicos (anestésicos, fluor, etc.); Tratamentos Comuns; Preenchimentos simples, aplicação de selantes e profilaxia Práticas de Biossegurança: Protocolos de Segurança em Consultórios; Desinfecção e esterilização de materiais; Controle de infecção e medidas de segurança no atendimento Gestão em Saúde Bucal: Organização do Fluxo de Trabalho; Agendamento de consultas e recepção de pacientes; Controle de estoque de materiais e equipamentos; Importância da Educação Continuada; Participação em cursos e atualizações na área de saúde bucal Ergonomia e Saúde Ocupacional: Princípios de ergonomia aplicados ao ambiente odontológico e prevenção de doenças ocupacionais"
+    },
+    {
+      "codigo": 35,
+      "nome": "Técnico de Segurança no Trabalho",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 2.073,55",
+      "carga": "35 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Curso técnico em Segurança do Trabalho e registro profissional no órgão competente, nos termos da legislação aplicável."
+      ],
+      "fases": [],
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "Consolidação das Leis do Trabalho (CLT) – Título II (Art. 154 a 201); Principais NRs e seus objetivos (foco em NR-01, NR-04, NR-05, NR-06, NR-07, NR-09, NR-10, NR-12, NR-17, NR-23, NR-35); Conceitos de acidente de trabalho, doença ocupacional e Comunicação de Acidente de Trabalho (CAT); Programa de Gerenciamento de Riscos (PGR) – elaboração e implementação; Programa de Controle Médico de Saúde Ocupacional (PCMSO); Avaliação de riscos ambientais: agentes físicos, químicos, biológicos, ergonômicos e de acidentes; Hierarquia das medidas de controle (eliminação, substituição, engenharia, administrativas, EPI); Equipamento de Proteção Individual (EPI): seleção, uso, conservação e treinamento; Equipamento de Proteção Coletiva (EPC): tipos e aplicações. Prevenção de Acidentes, Doenças e Ações de Emergência Técnicas de análise e investigação de acidentes e incidentes (causas diretas e indiretas); Estatísticas de acidentes e doenças do trabalho (índices de frequência e gravidade); Prevenção de doenças ocupacionais e controle da saúde do trabalhador; Classes de incêndio, agentes extintores e equipamentos (extintores, hidrantes); Elaboração e implementação do Plano de Brigada de Incêndio e rotas de fuga; Elaboração e execução de planos de emergência para diversas situações (vazamentos, evacuação, acidentes); Noções básicas de primeiros socorros e atendimento pré-hospitalar. Atuação Profissional, Treinamento e Sustentabilidade da Segurança Papel na fiscalização do cumprimento das normas, orientação e conscientização; Elaboração de laudos, pareceres e relatórios técnicos; Especializados em Engenharia de Segurança e em Medicina do Trabalho (SESMT); Planejamento e aplicação de treinamentos (integração, específicos por função, reciclagens); Técnicas de comunicação e conscientização para o fomento da cultura de segurança; Integração da segurança na gestão de contratos e com empresas terceirizadas; Noções de higiene ocupacional, ergonomia e gestão ambiental relacionadas à segurança do trabalho."
+    },
+    {
+      "codigo": 36,
+      "nome": "Veterinário",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 3.808,57",
+      "carga": "20 horas",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Curso superior de Veterinária e registro no conselho de classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de Títulos",
+          "carater": "Exclusivamente classificatório",
+          "detalhe": "De 0 a 10 pontos; apresentação facultativa, sem pontuação mínima (itens 14.1 e 14.4)."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "veterinaria"
+      ],
+      "especificos": "Planejar e executar programas de defesa sanitária, relativos à área veterinária e zootécnica; - Formular e desenvolver políticas públicas destinadas à saúde, à proteção, à defesa e ao bem-estar dos animais; - Prestar assistência técnica a produtores municipais; - Emitir a Guia de Transporte Animal - GTA; - Planejar e desenvolver campanhas de serviços de vigilância sanitária e defesa sanitária; - Atuar em questões legais de higiene dos alimentos e no combate às doenças transmissíveis dos animais; - Exercer defesa sanitária animal; - Praticar clínica médica veterinária e cirurgia em todas as suas modalidades; - Realizar, coletar materiais e dar diagnósticos para todos os tipos de exames; - Fazer a vacinação e orientar a profilaxia de enfermidades em animais; - Orientar e responsabilizar-se por equipes auxiliares necessárias à execução das atividades próprias do cargo; - Realizar inspeção e a fiscalização sanitária de produtos de origem animal e vegetal; - Fiscalizar estabelecimentos comerciais, prestadores de serviços e industriais, visando garantir condições higiênico-sanitárias e ambientais; - Auxiliar na implementação e execução do SIM (Sistema de Inspeção Municipal); - Elaboração de relatórios na área de atuação; - Promover palestras e treinamentos na área de atuação do cargo; - Receber e apurar denúncias ou solicitações de inspeção. - Conduzir veículos automotores para execução das atribuições do cargo; - Lavrar autos de infração; - Executar o Programa de Inseminação Artificial; - Promover a vistoria e análise para a emissão de alvarás de funcionamento; - Exercer todas as competências privativas previstas na Lei Federal nº. 5.517, 23 de outubro de 1968; - Executar demais atividades correlatas no âmbito das atribuições e competências do cargo."
+    },
+    {
+      "codigo": 37,
+      "nome": "Vigia",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "1 + CR",
+      "salario": "R$ 1.525,42",
+      "carga": "40 horas",
+      "taxa": "R$ 60,00",
+      "requisitos": [
+        "Ensino fundamental completo."
+      ],
+      "fases": [],
+      "area": "servicos_gerais",
+      "profissoes": [
+        "vigia"
+      ],
+      "especificos": "Definição de segurança, vigilância, patrimônio público e suas finalidades; Planejamento e execução de rondas diurnas e noturnas; Pontos críticos de inspeção (portas, janelas, portões, vias de acesso); Identificação de sinais de arrombamento, vandalismo ou outras irregularidades; Estratégias para evitar roubos, furtos, danos e destruição do patrimônio (imóveis, veículos, equipamentos). Fiscalização da entrada e saída de pessoas nas dependências sob sua guarda; Ações em caso de suspeita de invasão, furto ou vandalismo; Comunicação e acionamento de autoridades competentes (polícia, superiores) e Noções básicas de primeiros socorros e prevenção de incêndios. Procedimentos para identificação e registro de visitantes; Uso de telefone, interfone e outros meios para encaminhamento de pessoas procuradas; Regras de conduta para recepção e atendimento ao público; Registro de entrada e saída de veículos; Fiscalização de estacionamento e movimentação interna; Procedimentos para recebimento, registro e encaminhamento de materiais e encomendas de pequeno porte; Prevenção de extravios e desvios de materiais e Importância dos registros pertinentes. Conhecimento dos princípios que regem a conduta do servidor; Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência (LIMPE); A importância de zelar pelos bens municipais; Conceitos básicos sobre bens públicos, atos administrativos e a hierarquia das normas; Compreensão e aplicação das regras de conduta predeterminadas e normas de segurança específicas da instituição. Verificação das condições de higiene das dependências; Noções sobre supervisão de trabalhos de limpeza, remoção ou incineração de resíduos e Importância da limpeza para o bem-estar e saúde dos ocupantes."
+    }
+  ],
+  "comuns": {
+    "fundamental": {
+      "Língua Portuguesa": "Ortografia (escrita correta das palavras); divisão silábica; pontuação; acentuação gráfica; flexão do substantivo (gênero – masculino e feminino; número – singular e plural) e Interpretação de Texto.",
+      "Matemática": "Operações com números inteiros, fracionários e decimais; sistema legal de unidades de medidas brasileira; perímetro e área das principais figuras geométricas planas; regra de três simples; porcentagem e juros simples.",
+      "Informática": "Noções Básicas de Computador: Conceitos de hardware (parte física) e software (programas); Principais componentes do computador: monitor, teclado, mouse, gabinete e impressora; Dispositivos de armazenamento: pen drive, HD e cartão de memória; Ligar, desligar e reiniciar o computador corretamente. Sistema Operacional Windows: Área de trabalho, ícones, barra de tarefas e menu Iniciar; Janelas: abrir, fechar, minimizar e maximizar; Pastas e arquivos: criar, renomear, copiar, mover e excluir; Lixeira. Editor de Texto e Planilhas: Noções de digitação e formatação básica de texto (fonte, tamanho, negrito, itálico e sublinhado); Salvar, abrir e imprimir documentos (Microsoft Word e LibreOffice Writer); Noções de planilhas: células, linhas e colunas (Microsoft Excel e LibreOffice Calc). Internet e Correio Eletrônico: Navegadores de internet; Sites e endereços eletrônicos; Pesquisas na internet; Envio e recebimento de e-mails e anexos. Celular e Segurança: Noções de uso de smartphones e aplicativos de mensagens; Cuidados com senhas; Golpes comuns pela internet e pelo celular; Vírus e antivírus.",
+      "Conhecimentos Gerais / Legislação": "Aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Brasil, do Estado e do Município; símbolos nacionais, estaduais e municipais; atualidades em assuntos relacionados com o Município, Estado e com o Brasil. Legislação: Lei Orgânica do Município de Paiçandu – Paraná; Lei Municipal nº 583/1991, que dispõe sobre o Regime Jurídico dos Servidores Públicos Municipais, e suas alterações; princípios constitucionais da Administração Pública, previstos no art. 37 da Constituição Federal."
+    },
+    "medio": {
+      "Língua Portuguesa": "Compreensão e interpretação de texto; A organização textual dos vários modos e discursiva; Coerência e coesão; Ortografia; Classe, estrutura, formação e significação de vocábulos; Derivação e composição; A oração e seus termos; A estruturação do período; Classes de palavras: aspectos morfológicos, sintáticos e estilísticos; Linguagem figurada; Pontuação; Discurso direto, indireto e indireto livre.",
+      "Matemática": "Conjunto R: operações e problemas. Razões e proporções. Regras de três simples. Divisão em partes proporcionais. Porcentagem. Juros simples e composto. Sistema legal de medidas. Equações de 1º e 2º graus: resolução e problemas. Funções: análise de gráficos. Funções do 1º grau. Áreas e volumes, progressões: aritmética e geométrica. Análise combinatória simples. Probabilidade: problemas simples e probabilidades finitas.",
+      "Informática": "Hardware e Software: Componentes do computador: processador, memória RAM e ROM, dispositivos de armazenamento; Periféricos de entrada, saída e entrada/saída; Unidades de medida (bit, byte, KB, MB, GB e TB); Tipos de software: sistemas operacionais, aplicativos e utilitários; Software livre e software proprietário. Sistema Operacional Windows 10 e 11: Área de trabalho, barra de tarefas e menu Iniciar; Explorador de Arquivos: gerenciamento de pastas e arquivos, extensões e compactação; Configurações do sistema e Painel de Controle; Principais atalhos de teclado. Pacote de Escritório (Microsoft Office e LibreOffice): Editor de texto (Word/Writer): formatação de texto, parágrafos e páginas, tabelas, cabeçalho e rodapé, impressão e exportação para PDF; Planilhas (Excel/Calc): fórmulas e funções básicas (SOMA, MÉDIA, MÁXIMO, MÍNIMO e SE), referências relativas e absolutas, gráficos, classificação e filtros; Apresentações (PowerPoint/Impress): criação de slides, layouts e transições. Internet e Correio Eletrônico: Conceitos de internet e intranet; Navegadores (Google Chrome, Microsoft Edge e Mozilla Firefox): favoritos, histórico, downloads e navegação anônima; Sites de busca; Correio eletrônico: envio, recebimento, anexos, Cc e Cco; Noções de redes cabeadas e sem fio (Wi-Fi). Segurança da Informação e Nuvem: Vírus, malware, phishing e engenharia social; Antivírus e firewall; Senhas seguras e autenticação em dois fatores; Cópias de segurança (backup); Armazenamento em nuvem (Google Drive e OneDrive); Noções da Lei Geral de Proteção de Dados (LGPD – Lei nº 13.709/2018).",
+      "Conhecimentos Gerais / Legislação": "Aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Brasil, do Estado e do Município; símbolos nacionais, estaduais e municipais; atualidades nos assuntos relacionados com economia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, religião, esportes, inovações tecnológicas e científicas, do Município, do Estado, do Brasil e do mundo. Legislação: Lei Orgânica do Município de Paiçandu – Paraná; Lei Municipal nº 583/1991, que dispõe sobre o Regime Jurídico dos Servidores Públicos Municipais, e suas alterações; princípios constitucionais da Administração Pública, previstos no art. 37 da Constituição Federal.",
+      "Noções Básicas de Direito Constitucional": "Princípios fundamentais da Constituição Federal; direitos e garantias fundamentais; direitos individuais e coletivos; direitos sociais; cidadania; princípios constitucionais da Administração Pública; seguridade social; assistência social; proteção constitucional à família, à criança, ao adolescente e à pessoa idosa.",
+      "Noções Básicas de Direito Administrativo": "Conceito e princípios do Direito Administrativo; Administração Pública direta e indireta; atos administrativos; poderes administrativos; agentes públicos; direitos, deveres e responsabilidades dos servidores públicos; serviços públicos; responsabilidade da Administração Pública.",
+      "Noções Básicas de Administração Pública": "Organização da Administração Pública; princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência; ética no serviço público; atendimento ao cidadão; planejamento e organização administrativa; políticas públicas; controle e transparência dos atos administrativos."
+    },
+    "tecnico": {
+      "Língua Portuguesa": "Compreensão e interpretação de texto; A organização textual dos vários modos e discursiva; Coerência e coesão; Ortografia; Classe, estrutura, formação e significação de vocábulos; Derivação e composição; A oração e seus termos; A estruturação do período; Classes de palavras: aspectos morfológicos, sintáticos e estilísticos; Linguagem figurada; Pontuação; Discurso direto, indireto e indireto livre.",
+      "Matemática": "Conjunto R: operações e problemas. Razões e proporções. Regras de três simples. Divisão em partes proporcionais. Porcentagem. Juros simples e composto. Sistema legal de medidas. Equações de 1º e 2º graus: resolução e problemas. Funções: análise de gráficos. Funções do 1º grau. Áreas e volumes, progressões: aritmética e geométrica. Análise combinatória simples. Probabilidade: problemas simples e probabilidades finitas.",
+      "Informática": "Hardware e Software: Componentes do computador: processador, memória RAM e ROM, dispositivos de armazenamento; Periféricos de entrada, saída e entrada/saída; Unidades de medida (bit, byte, KB, MB, GB e TB); Tipos de software: sistemas operacionais, aplicativos e utilitários; Software livre e software proprietário. Sistema Operacional Windows 10 e 11: Área de trabalho, barra de tarefas e menu Iniciar; Explorador de Arquivos: gerenciamento de pastas e arquivos, extensões e compactação; Configurações do sistema e Painel de Controle; Principais atalhos de teclado. Pacote de Escritório (Microsoft Office e LibreOffice): Editor de texto (Word/Writer): formatação de texto, parágrafos e páginas, tabelas, cabeçalho e rodapé, impressão e exportação para PDF; Planilhas (Excel/Calc): fórmulas e funções básicas (SOMA, MÉDIA, MÁXIMO, MÍNIMO e SE), referências relativas e absolutas, gráficos, classificação e filtros; Apresentações (PowerPoint/Impress): criação de slides, layouts e transições. Internet e Correio Eletrônico: Conceitos de internet e intranet; Navegadores (Google Chrome, Microsoft Edge e Mozilla Firefox): favoritos, histórico, downloads e navegação anônima; Sites de busca; Correio eletrônico: envio, recebimento, anexos, Cc e Cco; Noções de redes cabeadas e sem fio (Wi-Fi). Segurança da Informação e Nuvem: Vírus, malware, phishing e engenharia social; Antivírus e firewall; Senhas seguras e autenticação em dois fatores; Cópias de segurança (backup); Armazenamento em nuvem (Google Drive e OneDrive); Noções da Lei Geral de Proteção de Dados (LGPD – Lei nº 13.709/2018).",
+      "Conhecimentos Gerais / Legislação": "Aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Brasil, do Estado e do Município; símbolos nacionais, estaduais e municipais; atualidades nos assuntos relacionados com economia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, religião, esportes, inovações tecnológicas e científicas, do Município, do Estado, do Brasil e do mundo. Legislação: Lei Orgânica do Município de Paiçandu – Paraná; Lei Municipal nº 583/1991, que dispõe sobre o Regime Jurídico dos Servidores Públicos Municipais, e suas alterações; princípios constitucionais da Administração Pública, previstos no art. 37 da Constituição Federal."
+    },
+    "superior": {
+      "Língua Portuguesa": "Compreensão e interpretação de texto(s); Coesão e coerência textuais; Ortografia oficial; Acentuação gráfica; Flexão nominal e verbal; Pronomes: emprego, forma de tratamento e colocação; Emprego de tempos e modos verbais; Vozes do verbo; Concordância nominal e verbal; Emprego da crase; Pontuação; Classes gramaticais variáveis: substantivo, adjetivo, artigo, numeral, pronome, verbo; Termos integrantes da oração: objeto direto e indireto, agente da passiva e complemento nominal; Redação Oficial: formas de tratamento, tipos de discursos, introdução a assuntos preestabelecidos, correspondência oficial.",
+      "Matemática": "Operações com números inteiros, fracionários e decimais; Conjuntos e Conjuntos Numéricos; Potenciação; Múltiplos e Divisores (MMC e MDC); Polinômios e operações com polinômios; Frações, decimais, dízimas e operações; Perímetro, área e volume das principais figuras geométricas; Regra de três simples e composta; Porcentagem; Juros simples; Expressões Numéricas; Equação de 1º e 2º graus; Sistema de equações; Sistema Métrico Decimal; Razão; Proporção; Divisão Proporcional; Números Primos.",
+      "Informática": "Componentes de Hardware Avançados: Diferenças entre HDD e SSD; Placa-mãe e suas funções. Sistemas Operacionais: Gerenciamento de memória e processos; Tipos de sistemas operacionais: monousuário e multiusuário. Redes de Computadores: Conceitos de LAN, WAN e MAN; Protocolo IP e endereçamento (IPv4 e IPv6); Noções sobre DNS e HTTP/HTTPS. Segurança da Informação: Noções de confidencialidade, integridade e disponibilidade; Ameaças comuns: vírus, phishing e malware. Computação em Nuvem: Conceito básico e tipos de serviço (IaaS, PaaS, SaaS); Vantagens e desvantagens da nuvem.",
+      "Conhecimentos Gerais / Legislação": "Aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Brasil, do Estado e do Município; símbolos nacionais, estaduais e municipais; atualidades nos assuntos relacionados com economia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, religião, esportes, inovações tecnológicas e científicas, do Município, do Estado, do Brasil e do mundo. Legislação: Lei Orgânica do Município de Paiçandu – Paraná; Lei Municipal nº 583/1991, que dispõe sobre o Regime Jurídico dos Servidores Públicos Municipais, e suas alterações; princípios constitucionais da Administração Pública, previstos no art. 37 da Constituição Federal.",
+      "Legislação do SUS": "Constituição Federal de 1988, arts. 196 a 200; Lei Federal nº 8.080/1990 e suas alterações; Lei Federal nº 8.142/1990 e suas alterações; Decreto Federal nº 7.508/2011; princípios, diretrizes, organização e funcionamento do Sistema Único de Saúde – SUS; participação e controle social; Política Nacional de Atenção Básica; Política Nacional de Humanização; Estratégia Saúde da Família (ESF), equipes de saúde da família (eSF) e de saúde bucal (eSB); Redes de Atenção à Saúde; equipes multiprofissionais na Atenção Primária à Saúde (eMulti); financiamento e cofinanciamento federal da Atenção Primária à Saúde, observada a regulamentação vigente; e-SUS; políticas de saúde no Brasil."
+    }
+  }
+}
