@@ -1,0 +1,272 @@
+{
+  "slug": "piraquara-pr-2026",
+  "pasta": "piraquara2026",
+  "constante": "PIRAQUARA",
+  "municipio": "Piraquara",
+  "uf": "PR",
+  "ano": 2026,
+  "banca": "Instituto Univida",
+  "dataProva": "2027-01-31",
+  "cadastroReserva": true,
+  "orgao": "Prefeitura Municipal de Piraquara",
+  "numero": "Concurso Público, Edital nº 126/2026",
+  "publicacao": "2026-11-19",
+  "regime": "Estatutário, com nomeação em caráter efetivo (item 10.1).",
+  "validade": "02 anos contados da publicação da homologação do resultado, prorrogáveis uma vez por igual período (item 20.2).",
+  "links": [
+    {
+      "titulo": "Página do concurso no Instituto Univida",
+      "url": "https://www.institutounivida.org.br/concurso/piraquara2026"
+    },
+    {
+      "titulo": "Edital de Abertura nº 126/2026",
+      "url": "https://www.institutounivida.org.br/sistemauploads/Edital_de_Abertura_126-20261.pdf"
+    },
+    {
+      "titulo": "Anexos do Edital de Abertura",
+      "url": "https://www.institutounivida.org.br/sistemauploads/Edital_de_Abertura_-_126-2026_Anexos_1.pdf"
+    },
+    {
+      "titulo": "Primeira Retificação (cronograma)",
+      "url": "https://www.institutounivida.org.br/sistemauploads/Primeira_Retificacao_Edital_de_Abertura_Piraquara_Cronograma.pdf"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-11-19",
+      "texto": "Publicação do edital"
+    },
+    {
+      "inicio": "2026-11-27",
+      "fim": "2026-12-28",
+      "texto": "Inscrições"
+    },
+    {
+      "inicio": "2026-11-27",
+      "fim": "2026-12-02",
+      "texto": "Solicitação de isenção da taxa de inscrição"
+    },
+    {
+      "inicio": "2026-12-09",
+      "texto": "Divulgação do deferimento das solicitações de isenção"
+    },
+    {
+      "inicio": "2026-12-10",
+      "fim": "2026-12-11",
+      "texto": "Recursos contra o indeferimento da isenção"
+    },
+    {
+      "inicio": "2026-12-16",
+      "texto": "Respostas aos recursos contra o indeferimento da isenção"
+    },
+    {
+      "inicio": "2026-12-28",
+      "texto": "Prazo final para entrega de laudo médico, solicitação de condições especiais, inclusive para lactantes, e inscrição como afrodescendente ou pessoa com deficiência"
+    },
+    {
+      "inicio": "2026-12-29",
+      "texto": "Último dia para pagamento da taxa de inscrição"
+    },
+    {
+      "inicio": "2027-01-06",
+      "texto": "Divulgação do deferimento das inscrições de pessoas com deficiência e das solicitações de condições especiais"
+    },
+    {
+      "inicio": "2027-01-06",
+      "texto": "Divulgação do deferimento das inscrições como afrodescendente"
+    },
+    {
+      "inicio": "2027-01-06",
+      "texto": "Divulgação do deferimento das inscrições"
+    },
+    {
+      "inicio": "2027-01-07",
+      "fim": "2027-01-08",
+      "texto": "Recursos contra o indeferimento de inscrição como pessoa com deficiência e de condições especiais"
+    },
+    {
+      "inicio": "2027-01-07",
+      "fim": "2027-01-08",
+      "texto": "Recursos contra o indeferimento de inscrição como afrodescendente"
+    },
+    {
+      "inicio": "2027-01-07",
+      "fim": "2027-01-08",
+      "texto": "Recursos contra o indeferimento das inscrições"
+    },
+    {
+      "inicio": "2027-01-13",
+      "texto": "Respostas aos recursos contra o indeferimento das inscrições"
+    },
+    {
+      "inicio": "2027-01-27",
+      "texto": "Divulgação dos locais de prova e ensalamento"
+    },
+    {
+      "inicio": "2027-01-31",
+      "texto": "Aplicação das provas objetiva e discursiva"
+    },
+    {
+      "inicio": "2027-02-01",
+      "texto": "Divulgação dos gabaritos preliminares"
+    },
+    {
+      "inicio": "2027-02-02",
+      "fim": "2027-02-03",
+      "texto": "Recursos contra os gabaritos preliminares e as questões da prova objetiva"
+    },
+    {
+      "inicio": "2027-02-15",
+      "texto": "Divulgação dos gabaritos definitivos"
+    },
+    {
+      "inicio": "2027-02-15",
+      "texto": "Respostas aos recursos contra os gabaritos preliminares"
+    },
+    {
+      "inicio": "2027-02-16",
+      "texto": "Divulgação do resultado das provas objetivas"
+    },
+    {
+      "inicio": "2027-02-17",
+      "fim": "2027-02-18",
+      "texto": "Recursos contra o resultado das provas objetivas"
+    },
+    {
+      "inicio": "2027-02-22",
+      "texto": "Respostas aos recursos contra o resultado das provas objetivas"
+    },
+    {
+      "inicio": "2027-03-01",
+      "texto": "Divulgação do resultado das provas discursivas e convocação para a prova de títulos"
+    },
+    {
+      "inicio": "2027-03-02",
+      "fim": "2027-03-03",
+      "texto": "Recursos contra o resultado das provas discursivas"
+    },
+    {
+      "inicio": "2027-03-08",
+      "texto": "Respostas aos recursos contra o resultado das provas discursivas e complementação da convocação para entrega dos títulos, caso necessário"
+    },
+    {
+      "inicio": "2027-03-10",
+      "fim": "2027-03-11",
+      "texto": "Avaliação de títulos on-line"
+    },
+    {
+      "inicio": "2027-03-13",
+      "fim": "2027-03-14",
+      "texto": "Avaliação pela Comissão de Verificação do Pertencimento Étnico-Racial"
+    },
+    {
+      "inicio": "2027-03-16",
+      "texto": "Divulgação do resultado da avaliação de títulos e classificação final"
+    },
+    {
+      "inicio": "2027-03-17",
+      "fim": "2027-03-18",
+      "texto": "Recursos contra o resultado da avaliação de títulos e classificação final"
+    },
+    {
+      "inicio": "2027-03-22",
+      "texto": "Respostas aos recursos contra o resultado da avaliação de títulos e classificação final"
+    },
+    {
+      "inicio": "2027-03-23",
+      "texto": "Homologação final"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-11-27",
+    "fim": "2026-12-28"
+  },
+  "provas": [
+    {
+      "nivel": "medio",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 1.0,
+          "total": 10.0
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 5,
+          "valor": 1.0,
+          "total": 5.0
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 5,
+          "valor": 1.0,
+          "total": 5.0
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 20,
+          "valor": 2.5,
+          "total": 50.0
+        }
+      ]
+    }
+  ],
+  "notaMinima": "Atingir 50% da nota máxima possível na prova objetiva, equivalente a 35 dos 70 pontos (itens 13.1.1 e 13.1.3); candidatos não aprovados serão eliminados (item 13.1.4).",
+  "retificacoes": [
+    {
+      "data": "2026-12-01",
+      "titulo": "Primeira Retificação do Edital de Abertura do Concurso Público nº 126/2026",
+      "resumo": "Substitui o cronograma do item 1, preenchendo as datas dos eventos, e renumera a cláusula sobre possíveis alterações do cronograma para 1.34. Mantém os demais itens inalterados."
+    }
+  ],
+  "cargos": [
+    {
+      "codigo": 1.01,
+      "nome": "Professor",
+      "nivel": "medio",
+      "vagas": 50,
+      "vagasTexto": "50 + CR",
+      "salario": "R$ 2.565,32",
+      "carga": "20 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Nível Médio na Modalidade Normal (Magistério/Formação de Docentes) ou Curso Superior Completo em Pedagogia"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "Eliminatório e classificatório",
+          "detalhe": "Aplicada juntamente com a objetiva. Uma questão extraída do conteúdo específico, com texto dissertativo de no mínimo 15 e no máximo 20 linhas, valendo de 0 a 20 pontos; aprovação com nota igual ou superior a 10 pontos. Correção para aprovados na objetiva até a 400ª classificação e empatados na ampla concorrência e até a 50ª classificação e empatados para PCD e Afrodescendentes (itens 12.1, 13.2, 13.2.1, 13.2.3, 13.2.5 e 13.2.9)."
+        },
+        {
+          "nome": "Prova de títulos",
+          "carater": "Classificatório",
+          "detalhe": "Para aprovados nas provas objetiva e discursiva, com envio digital facultativo. Pontuação de 0 a 10 pontos: doutorado na área específica do cargo, 5,0 pontos, máximo 5,0; mestrado na área específica do cargo, 3,0 pontos, máximo 3,0; especialização na área específica do cargo, com mínimo de 360 horas e que não seja pré-requisito para investidura, 1,0 ponto por título, máximo 2,0 (itens 14.3, 14.4, 15.1 e 15.2)."
+        },
+        {
+          "nome": "Avaliação médica admissional",
+          "carater": "Eliminatório",
+          "detalhe": "Para candidatos convocados para nomeação, destinada a verificar a aptidão física e mental para as atribuições essenciais do cargo, com parecer APTO ou INAPTO; a inaptidão implica eliminação (Anexo IV, itens 1.1, 3.1 e 4.1)."
+        },
+        {
+          "nome": "Avaliação psicológica",
+          "carater": "Eliminatório",
+          "detalhe": "Integra o processo admissional, com métodos e instrumentos científicos validados pelo SATEPSI e/ou entrevista psicológica individual, conduzida por profissional inscrito no CRP; parecer APTO ou INAPTO (Anexo IV, itens 1.3, 3.2, 3.5.6 e 4.1)."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "A educação na Constituição Federal de 1988 e no Estatuto da Criança e do Adolescente (ECA), considerando o direito à educação como fundamento das diretrizes educacionais; leis federais, Lei de Diretrizes e Bases da Educação Nacional (LDBEN), resoluções e pareceres dos órgãos do Ministério da Educação; Plano Nacional, Estadual e Municipal de Educação; documentos oficiais que norteiam a Educação Básica: Ensino Fundamental e Educação Infantil no Brasil; concepção, princípios e finalidades da educação; currículo escolar, contemplando a Base Nacional Comum Curricular (BNCC), a parte diversificada, os direitos de aprendizagem e desenvolvimento e a organização curricular; área de Linguagens e seus componentes curriculares; Ciências da Natureza e conhecimento matemático; didática e práticas pedagógicas no Ensino Fundamental; avaliação da aprendizagem no Ensino Fundamental e da Educação Infantil.; aspectos éticos, filosóficos e sociológicos da educação; BNCC computação, Psicologia da Educação e desenvolvimento humano, considerando as teorias psicogenéticas e as contribuições de Piaget e Vygotsky; concepção e princípios da Educação Infantil; cuidar e educar como ações indissociáveis; organização dos espaços, tempos e materiais; práticas pedagógicas e proposta pedagógica na Educação Infantil e no Ensino Fundamental; fundamentos legais da Educação Especial e Inclusiva e o papel do professor; políticas e diretrizes nacionais para a Educação Especial na perspectiva da Educação Inclusiva; garantia do direito à educação de qualidade na perspectiva inclusiva, contemplando pessoas com deficiência, Transtornos Globais do Desenvolvimento, incluindo o Transtorno do Espectro Autista (TEA), e altas habilidades/superdotação; Projeto Político-Pedagógico da escola, considerando sua concepção, princípios, eixos norteadores e construção coletiva; Regimento Escolar, sua concepção e elaboração coletiva, bem como sua articulação com a Proposta Pedagógica; gestão democrática, funcionamento e importância das instâncias colegiadas, incluindo Conselho Escolar, Associação de Pais, Professores e Funcionários (APPF) e Conselho de Classe."
+    }
+  ],
+  "comuns": {
+    "medio": {
+      "Língua Portuguesa": "Comunicação, linguagem e variações linguísticas; funções da linguagem; ampliação vocabular; análise, compreensão e interpretação de textos, contemplando a compreensão global, a identificação das ideias centrais desenvolvidas em cada parágrafo, a apreensão das ideias do texto lido e/ou ouvido, o ponto de vista do autor e a realização de inferências; gêneros e tipologias textuais; elementos da apresentação e estrutura dos gêneros textuais; unidade temática e unidade estrutural; sequência lógica e expansão de ideias; elementos de coesão e coerência textual; paragrafação; legibilidade; relação entre fonema e grafema; sílaba; encontros vocálicos e consonantais; dígrafos; segmentação das palavras; ortografia oficial; uso de letras maiúsculas; acentuação gráfica; sinais de pontuação e demais sinais gráficos; fluência, ritmo e entonação na leitura; concordância nominal e verbal; funções sintáticas; sintaxe: coordenação e subordinação; regência verbal e nominal; emprego do sinal indicativo de crase; emprego dos pronomes e das partículas que e se; uso dos porquês; semântica, envolvendo sinônimos, antônimos, significação das palavras e sentidos conotativo e denotativo; discurso direto e indireto; figuras de linguagem.",
+      "Matemática": "Regularidades e características do sistema de numeração decimal. Leitura e escrita de números naturais e racionais (fracionários e decimais). Operações com números naturais e racionais (ideias e cálculos). Medidas de comprimento, massa, capacidade, tempo (horas, minutos e segundos), perímetro, área e volume. Porcentagem. Figuras espaciais: corpos redondos e poliedros (prismas e pirâmides). Figuras planas (triângulos e quadriláteros). Leitura e interpretação de tabelas e gráficos. Noções de combinatória.",
+      "Conhecimentos Gerais": "Aspectos culturais, sociais, históricos, políticos, econômicos e geográficos do Município de Piraquara, do Estado do Paraná e do Brasil. História, evolução, cultura, turismo, características geográficas, subdivisões territoriais, limites e fronteiras do município, do Estado e do País. Desenvolvimento urbano brasileiro. Noções gerais sobre a vida econômica, social, política, tecnológica, segurança pública e ecologia, considerando suas relações históricas e geográficas em âmbito municipal, estadual, nacional e mundial. Cenários políticos e atualidades. Movimentos sociais, trabalho, Previdência Social e demais questões sociais contemporâneas. Descobertas e inovações científicas, Ciência, Tecnologia e Inovação na atualidade, bem como seus respectivos impactos na sociedade contemporânea em nível mundial. Meio Ambiente, sustentabilidade, ecologia, aquecimento global e mudanças climáticas. Desastres naturais e humanos e suas consequências sociais, ambientais e econômicas. Cultura e sociedade brasileira: artes, cinema, jornais, revistas, televisão, música, teatro, manifestações culturais, sociedade e comportamento. Acontecimentos históricos e contemporâneos de relevância municipal, estadual, nacional e mundial. Guerras, conflitos internacionais, terrorismo e questões geopolíticas contemporâneas."
+    }
+  }
+}
