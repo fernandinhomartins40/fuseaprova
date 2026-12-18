@@ -1,0 +1,359 @@
+{
+  "slug": "furb-sc-2026",
+  "pasta": "furb2026",
+  "constante": "FURB",
+  "municipio": "Blumenau",
+  "uf": "SC",
+  "ano": 2026,
+  "banca": "FURB",
+  "dataProva": "2027-01-31",
+  "cadastroReserva": true,
+  "nomeConcurso": "Processo Seletivo da FURB (Universidade Regional de Blumenau) 2026/27",
+  "orgaoCurto": "FURB (Blumenau-SC)",
+  "orgao": "Fundação Universidade Regional de Blumenau (FURB)",
+  "numero": "Processos Seletivos Públicos Simplificados, Editais PSPS TA nº 007/2026 e 008/2026",
+  "publicacao": "2026-12-08",
+  "regime": "Contratação temporária pela CLT (Lei Municipal nº 7.564/2010; item 1.2).",
+  "validade": "2 (dois) anos, contados da homologação (item 1.3).",
+  "links": [
+    {
+      "titulo": "Página do PSPS 007/2026 na FURB",
+      "url": "https://concursos.furb.br/concurso/593-furb-psps-edital-no-0072026"
+    },
+    {
+      "titulo": "Página do PSPS 008/2026 na FURB",
+      "url": "https://concursos.furb.br/concurso/594-furb-psps-edital-no-0082026"
+    },
+    {
+      "titulo": "Edital PSPS TA nº 007/2026",
+      "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/593/anexos/6ba78ce9-8c07-4c4b-9cf8-4aedb5f05172.pdf"
+    },
+    {
+      "titulo": "Edital PSPS TA nº 008/2026 com errata",
+      "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/594/anexos/940e1885-c363-4819-9116-0138f1ac9db6.pdf"
+    },
+    {
+      "titulo": "Errata nº 01 do Edital 008/2026",
+      "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/594/anexos/a4ff2716-165f-4dc4-bb0f-5649c3a40513.pdf"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-12-08",
+      "texto": "Publicação do Edital (Edital 007, Instrutor de Idiomas)"
+    },
+    {
+      "inicio": "2026-12-09",
+      "texto": "Período para impugnação do Edital (Edital 007, Instrutor de Idiomas)",
+      "fim": "2026-12-10"
+    },
+    {
+      "inicio": "2026-12-18",
+      "texto": "Publicação da resposta às impugnações do Edital (Edital 007, Instrutor de Idiomas)"
+    },
+    {
+      "inicio": "2026-12-23",
+      "texto": "Período de Inscrições (Edital 007, Instrutor de Idiomas)",
+      "fim": "2027-01-11"
+    },
+    {
+      "inicio": "2026-12-23",
+      "texto": "Período de solicitação de vagas reservadas para PcD",
+      "fim": "2027-01-11"
+    },
+    {
+      "inicio": "2026-12-23",
+      "texto": "Período de solicitação de condições especiais",
+      "fim": "2027-01-11"
+    },
+    {
+      "inicio": "2026-12-23",
+      "texto": "Período de solicitação de isenção da taxa de inscrição",
+      "fim": "2026-12-25"
+    },
+    {
+      "inicio": "2027-01-06",
+      "texto": "Publicação do resultado das solicitações de isenção da taxa de inscrição"
+    },
+    {
+      "inicio": "2027-01-07",
+      "texto": "Período de recursos contra o indeferimento da isenção da taxa de inscrição",
+      "fim": "2027-01-08"
+    },
+    {
+      "inicio": "2027-01-11",
+      "texto": "Publicação das respostas aos recursos sobre isenção da taxa de inscrição"
+    },
+    {
+      "inicio": "2027-01-12",
+      "texto": "Último dia para pagamento da taxa de inscrição"
+    },
+    {
+      "inicio": "2027-01-14",
+      "texto": "Publicação das inscrições deferidas"
+    },
+    {
+      "inicio": "2027-01-14",
+      "texto": "Publicação do resultado das solicitações de vagas reservadas para PcD"
+    },
+    {
+      "inicio": "2027-01-14",
+      "texto": "Publicação do resultado das solicitações para condições especiais"
+    },
+    {
+      "inicio": "2027-01-15",
+      "texto": "Período de recursos contra as inscrições indeferidas",
+      "fim": "2027-01-16"
+    },
+    {
+      "inicio": "2027-01-15",
+      "texto": "Período de recursos contra o indeferimento de vagas reservadas para PcD",
+      "fim": "2027-01-16"
+    },
+    {
+      "inicio": "2027-01-15",
+      "texto": "Período de recursos contra o indeferimento de condições especiais",
+      "fim": "2027-01-16"
+    },
+    {
+      "inicio": "2027-01-20",
+      "texto": "Publicação das respostas aos recursos das inscrições indeferidas"
+    },
+    {
+      "inicio": "2027-01-20",
+      "texto": "Publicação das respostas aos recursos sobre vagas reservadas para PcD"
+    },
+    {
+      "inicio": "2027-01-20",
+      "texto": "Publicação das respostas aos recursos sobre condições especiais"
+    },
+    {
+      "inicio": "2027-01-21",
+      "texto": "Publicação da homologação das inscrições"
+    },
+    {
+      "inicio": "2027-01-21",
+      "texto": "Publicação dos locais e salas da prova objetiva"
+    },
+    {
+      "inicio": "2027-01-31",
+      "texto": "Prova Objetiva"
+    },
+    {
+      "inicio": "2027-02-01",
+      "texto": "Publicação do gabarito preliminar e dos cadernos de prova"
+    },
+    {
+      "inicio": "2027-02-02",
+      "texto": "Período de recursos contra o gabarito preliminar da prova objetiva (Edital 007, Instrutor de Idiomas)",
+      "fim": "2027-02-03"
+    },
+    {
+      "inicio": "2027-02-15",
+      "texto": "Publicação das respostas aos recursos contra o gabarito preliminar prova objetiva (Edital 007, Instrutor de Idiomas)"
+    },
+    {
+      "inicio": "2027-02-15",
+      "texto": "Publicação do resultado da prova objetiva e do gabarito oficial (Edital 007, Instrutor de Idiomas)"
+    },
+    {
+      "inicio": "2027-02-15",
+      "texto": "Publicação da relação dos candidatos classificados para prova prática (Edital 007, Instrutor de Idiomas)"
+    },
+    {
+      "inicio": "2027-02-15",
+      "texto": "Publicação do local e horário da prova prática (Edital 007, Instrutor de Idiomas)"
+    },
+    {
+      "inicio": "2027-02-21",
+      "texto": "Prova Prática (Edital 007, Instrutor de Idiomas)"
+    },
+    {
+      "inicio": "2027-02-22",
+      "texto": "Publicação do resultado preliminar da prova prática (Edital 007, Instrutor de Idiomas)"
+    },
+    {
+      "inicio": "2027-02-23",
+      "texto": "Período de recursos contra o resultado preliminar da prova prática (Edital 007, Instrutor de Idiomas)",
+      "fim": "2027-02-24"
+    },
+    {
+      "inicio": "2027-03-01",
+      "texto": "Publicação das respostas aos recursos contra o resultado preliminar da prova prática (Edital 007, Instrutor de Idiomas)"
+    },
+    {
+      "inicio": "2027-03-01",
+      "texto": "Publicação do resultado da prova prática (Edital 007, Instrutor de Idiomas)"
+    },
+    {
+      "inicio": "2027-03-01",
+      "texto": "Publicação do resultado preliminar do processo seletivo (Edital 007, Instrutor de Idiomas)"
+    },
+    {
+      "inicio": "2027-03-02",
+      "texto": "Período de recursos contra o resultado preliminar do processo seletivo (Edital 007, Instrutor de Idiomas)",
+      "fim": "2027-03-03"
+    },
+    {
+      "inicio": "2027-03-05",
+      "texto": "Publicação das respostas aos recursos contra o resultado preliminar do processo seletivo (Edital 007, Instrutor de Idiomas)"
+    },
+    {
+      "inicio": "2027-03-05",
+      "texto": "Publicação do resultado final do Processo Seletivo (Edital 007, Instrutor de Idiomas)"
+    },
+    {
+      "inicio": "2026-12-11",
+      "texto": "Publicação do Edital (Edital 008, Contador)"
+    },
+    {
+      "inicio": "2026-12-26",
+      "texto": "Período de Inscrições (Edital 008, Contador)",
+      "fim": "2027-01-11"
+    },
+    {
+      "inicio": "2027-02-02",
+      "texto": "Período de recursos contra o gabarito preliminar da prova objetiva (Edital 008, Contador)",
+      "fim": "2027-02-03"
+    },
+    {
+      "inicio": "2027-02-12",
+      "texto": "Publicação das respostas aos recursos contra o gabarito preliminar prova objetiva (Edital 008, Contador)"
+    },
+    {
+      "inicio": "2027-02-12",
+      "texto": "Publicação do resultado da prova objetiva e do gabarito oficial (Edital 008, Contador)"
+    },
+    {
+      "inicio": "2027-02-15",
+      "texto": "Publicação do resultado preliminar do processo seletivo (Edital 008, Contador)"
+    },
+    {
+      "inicio": "2027-02-16",
+      "texto": "Período de recursos contra o resultado preliminar do processo seletivo (Edital 008, Contador)",
+      "fim": "2027-02-17"
+    },
+    {
+      "inicio": "2027-02-19",
+      "texto": "Publicação das respostas aos recursos do resultado preliminar (Edital 008, Contador)"
+    },
+    {
+      "inicio": "2027-02-19",
+      "texto": "Publicação do resultado final do Processo Seletivo (Edital 008, Contador)"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-12-23",
+    "fim": "2027-01-11"
+  },
+  "provas": [
+    {
+      "nivel": "superior",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 5,
+          "valor": 0.5,
+          "total": 2.5
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 15,
+          "valor": 0.5,
+          "total": 7.5
+        }
+      ]
+    }
+  ],
+  "notaMinima": "Nota igual ou superior a 5,00 na prova objetiva, numa escala de 0 a 10 (item 7.3.1). Questões com 5 alternativas.",
+  "retificacoes": [
+    {
+      "data": "2026-12-14",
+      "titulo": "Errata nº 01 do Edital 008/2026 (Contador)",
+      "resumo": "A prova objetiva de 31/01/2027 passa do período da manhã para a tarde (abertura dos portões às 14h30, início às 15h15).",
+      "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/594/anexos/a4ff2716-165f-4dc4-bb0f-5649c3a40513.pdf"
+    }
+  ],
+  "cargos": [
+    {
+      "codigo": 1,
+      "nome": "Instrutor de Idiomas – Inglês",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 2.433,49",
+      "carga": "10h",
+      "taxa": "R$ 230,34",
+      "requisitos": [
+        "Diploma de nível superior na área ou graduação em outra área com certificado de proficiência na língua pretendida."
+      ],
+      "especificos": "Ensino de língua inglesa como língua estrangeira: abordagens, métodos, planejamento de aulas, seleção de materiais, avaliação da aprendizagem e uso de recursos didáticos e tecnológicos. Desenvolvimento das quatro habilidades linguísticas: compreensão oral, produção oral, leitura e escrita, com suas sub-habilidades. Fonologia da língua inglesa: pronúncia, acentuação, ritmo, entonação e inteligibilidade. Morfologia, sintaxe, semântica, pragmática, vocabulário, colocações, expressões idiomáticas e uso da gramática em contexto. Gêneros textuais, estratégias de leitura, produção textual, interação oral, conversação e comunicação intercultural. Ensino de inglês para diferentes níveis, faixas etárias e objetivos, incluindo inglês geral, acadêmico, profissional e para fins específicos. Cultura, literatura, variedades da língua inglesa, aspectos socioculturais e usos contemporâneos do idioma. Atividades lúdicas, projetos, práticas comunicativas, recursos digitais, ambientes virtuais e estratégias de motivação para adolescentes e adultos. Atividades pedagógico-administrativas, organização de cursos, seminários e ações de qualificação profissional. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público.",
+      "comuns": "idiomas",
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Aula a partir de plano de aula (Anexo III); convocados 9 da ampla concorrência e 1 PcD por cargo; prevista para 21/02/2027."
+        }
+      ]
+    },
+    {
+      "codigo": 2,
+      "nome": "Instrutor de Idiomas – Italiano",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 2.433,49",
+      "carga": "10h",
+      "taxa": "R$ 230,34",
+      "requisitos": [
+        "Diploma de nível superior na área ou graduação em outra área com certificado de proficiência na língua pretendida."
+      ],
+      "especificos": "Ensino de língua italiana como língua estrangeira: abordagens, métodos, planejamento de aulas, seleção de materiais, avaliação da aprendizagem e uso de recursos didáticos e tecnológicos. Desenvolvimento das quatro habilidades linguísticas: compreensão oral, produção oral, leitura e escrita, com suas sub-habilidades. Fonologia da língua italiana: pronúncia, acentuação, ritmo, entonação, ortografia e inteligibilidade. Morfologia, sintaxe, semântica, pragmática, vocabulário, expressões idiomáticas, estruturas gramaticais e uso da gramática em contexto. Artigos, substantivos, adjetivos, pronomes, preposições, tempos e modos verbais, concordância, conectores e organização do discurso. Gêneros textuais, estratégias de leitura, produção textual, interação oral, conversação e comunicação intercultural. Ensino de italiano para diferentes níveis, faixas etárias e objetivos, incluindo italiano geral, acadêmico, profissional, cultural e para fins específicos. Cultura italiana, literatura, música, cinema, história, sociedade, imigração italiana, variedades linguísticas e aspectos socioculturais do idioma. Atividades lúdicas, projetos, práticas comunicativas, recursos digitais, ambientes virtuais e estratégias de motivação para adolescentes e adultos. Pesquisa em linguística, literatura e ensino de línguas; atividades pedagógico-administrativas, organização de cursos, seminários e ações de qualificação profissional. Conhecimentos pertinentes à área de atuação. Relações humanas no trabalho e ética profissional no serviço público.",
+      "comuns": "idiomas",
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Aula a partir de plano de aula (Anexo III); convocados 9 da ampla concorrência e 1 PcD por cargo; prevista para 21/02/2027."
+        }
+      ]
+    },
+    {
+      "codigo": 3,
+      "nome": "Contador",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 7.761,60",
+      "carga": "40h",
+      "taxa": "R$ 230,34",
+      "requisitos": [
+        "Diploma de nível superior em ciências contábeis e inscrição no órgão de classe."
+      ],
+      "especificos": "Legislações e declarações tributárias municipais: ISS – retenção, apuração e recolhimento; obrigações acessórias municipais; NFS-e e legislação municipal; responsabilidade tributária; reforma tributária – IBS. Legislações e declarações tributárias federais: IRRF e retenções federais; PASEP – órgão público; EFD-Reinf e DCTFWeb; obrigações acessórias da Receita Federal; imunidade tributária; reforma tributária – CBS. Legis lações da área previdenciária: INSS – contribuições patronais e dos segurados; retenções previdenciárias sobre notas fiscais de serviços; eSocial e EFD-Reinf; obrigações previdenciárias dos órgãos públicos. Contabilidade pública: Lei nº 4.320/1964 e Lei de Responsabilidade Fiscal; MCASP, PCASP e NBC TSP; PPA, LDO e LOA; receita e despesa pública; execução orçamentária, financeira e patrimonial; empenho, liquidação e pagamento; restos a pagar e créditos adicionais; patrimônio público: ativo, passivo e variações patrimoniais; demonstrações contábeis aplicadas ao setor público (DCASP); encerramento do exercício e prestação de contas; e-Sfinge (TCE/SC); apuração, classificação e controle das fontes de recursos; destinação de recursos e vinculação das receitas às despesas; controle de saldos por fonte de recursos. Relações humanas no trabalho e ética profissional no serviço público. .",
+      "comuns": "contador",
+      "area": "administrativo",
+      "profissoes": [
+        "contabilidade"
+      ],
+      "fases": []
+    }
+  ],
+  "comuns": {
+    "idiomas": {
+      "Língua Portuguesa": "Compreensão, análise e interpretação de textos. Tipos e gêneros textuais. Funções da linguagem. Figuras de linguagem. Coesão textual e os sentidos construídos no texto. Fonética. Ortografia. Pontuação. Acentuação gráfica. Estrutura e formação de palavras. Derivação e composição. Classes gramaticais: substantivo, artigo, adjetivo, pronome, numeral, verbo, advérbio, preposição, conjunção e interjeição. Colocação pronominal. Regência nominal e verbal. Emprego do acento grave (crase). Concordância nominal e verbal. Aspectos sintáticos e semânticos. Sentido conotativo e denotativo. Análise sintática do período simples e composto. Sentido dos vocábulos no texto. Significação das palavras. Sinônimos, antônimos, hipônimos e hiperônimos. Uso dos porquês. Processos de coordenação e subordinação (valores semânticos). CONHECIMENTOS ESPECÍFICOS (conforme o cargo pretendido)"
+    },
+    "contador": {
+      "Língua Portuguesa": "Compreensão, análise e interpretação de textos. Tipos e gêneros textuais. Funções da linguagem. Figuras de linguagem. Coesão textual e os sentidos construídos no texto. Fonética. Ortografia. Pontuação. Acentuação gráfica. Estrutura e formação de palavras. Derivação e composição. Classes gramaticais: substantivo, artigo, adjetivo, pronome, numeral, verbo, advérbio, preposição, conjunção e interjeição. Colocação pronominal. Regência nominal e verbal. Emprego do acento grave (crase). Concordância nominal e verbal. Aspectos sintáticos e semânticos. Sentido conotativo e denotativo. Análise sintática do período simples e composto. Sentido dos vocábulos no texto. Significação das palavras. Sinônimos, antônimos, hipônimos e hiperônimos. Uso dos porquês. Processos de coordenação e subordinação (valores semânticos). CONHECIMENTOS ESPECÍFICOS (conforme o cargo pretendido)"
+    }
+  }
+}

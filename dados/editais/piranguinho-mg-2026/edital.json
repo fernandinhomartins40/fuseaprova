@@ -1,0 +1,214 @@
+{
+  "slug": "piranguinho-mg-2026",
+  "pasta": "piranguinho2026",
+  "constante": "PIRANGUINHO",
+  "municipio": "Piranguinho",
+  "uf": "MG",
+  "ano": 2026,
+  "banca": "Gama",
+  "dataProva": "2027-03-14",
+  "cadastroReserva": true,
+  "orgao": "Prefeitura Municipal de Piranguinho",
+  "numero": "Processo Seletivo Público nº 001/2026, Edital de Abertura nº 002/2026",
+  "publicacao": "2026-07-21",
+  "regime": "Estatutário (Lei Complementar Municipal nº 27/2019 e Lei Municipal nº 1.408/2017), conforme a retificação.",
+  "validade": "2 (dois) anos, prorrogável uma única vez por igual período (item 17.7).",
+  "links": [
+    {
+      "titulo": "Página do processo seletivo na Gama Consultoria",
+      "url": "https://gama.selecao.net.br/informacoes/42/"
+    },
+    {
+      "titulo": "Edital nº 002/2026 consolidado com a retificação",
+      "url": "https://anexos-r2.selecao.net.br/uploads/602/concursos/42/anexos/597de351-88a8-4f26-9722-a58876ab43d1.pdf"
+    },
+    {
+      "titulo": "Edital nº 002/2026 republicado",
+      "url": "https://anexos-r2.selecao.net.br/uploads/602/concursos/42/anexos/e221ae71-f706-422e-bff9-1ae38f6071b6.pdf"
+    },
+    {
+      "titulo": "Edital nº 003/2026 (suspensão)",
+      "url": "https://anexos-r2.selecao.net.br/uploads/602/concursos/42/anexos/91bb3ac5-fe2b-44b2-9073-13db2e82c544.pdf"
+    },
+    {
+      "titulo": "Edital nº 004/2026 (retificação)",
+      "url": "https://anexos-r2.selecao.net.br/uploads/602/concursos/42/anexos/3010b2f5-6817-42c3-bd79-8a9f2ce8b0da.pdf"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-07-21",
+      "texto": "Publicação do Edital de Abertura nº 002/2026"
+    },
+    {
+      "inicio": "2026-09-22",
+      "texto": "Inscrições originais",
+      "fim": "2026-10-23"
+    },
+    {
+      "inicio": "2026-10-23",
+      "texto": "Edital nº 003/2026: suspensão temporária"
+    },
+    {
+      "inicio": "2026-11-05",
+      "texto": "Publicação da retificação"
+    },
+    {
+      "inicio": "2026-11-09",
+      "texto": "Impugnações às alterações",
+      "fim": "2026-11-15"
+    },
+    {
+      "inicio": "2026-11-20",
+      "texto": "Respostas às impugnações"
+    },
+    {
+      "inicio": "2027-01-18",
+      "texto": "Reabertura das inscrições e entrega de títulos",
+      "fim": "2027-02-19"
+    },
+    {
+      "inicio": "2027-01-18",
+      "texto": "Período de solicitação de isenção da taxa de inscrição",
+      "fim": "2027-01-22"
+    },
+    {
+      "inicio": "2027-01-26",
+      "texto": "Resultado das isenções"
+    },
+    {
+      "inicio": "2027-01-27",
+      "texto": "Recurso contra o indeferimento da isenção",
+      "fim": "2027-01-29"
+    },
+    {
+      "inicio": "2027-02-02",
+      "texto": "Resposta dos recursos das isenções"
+    },
+    {
+      "inicio": "2027-02-24",
+      "texto": "Divulgação preliminar das inscrições, condição especial e PcD"
+    },
+    {
+      "inicio": "2027-02-25",
+      "texto": "Recursos contra o resultado preliminar das inscrições",
+      "fim": "2027-03-01"
+    },
+    {
+      "inicio": "2027-03-03",
+      "texto": "Respostas aos recursos das inscrições"
+    },
+    {
+      "inicio": "2027-03-04",
+      "texto": "Homologação das inscrições"
+    },
+    {
+      "inicio": "2027-03-05",
+      "texto": "Divulgação dos locais da prova objetiva"
+    },
+    {
+      "inicio": "2027-03-14",
+      "texto": "Realização da prova objetiva"
+    },
+    {
+      "inicio": "2027-03-15",
+      "texto": "Gabarito preliminar da prova objetiva"
+    },
+    {
+      "inicio": "2027-03-16",
+      "texto": "Recursos contra o gabarito preliminar",
+      "fim": "2027-03-18"
+    },
+    {
+      "inicio": "2027-03-23",
+      "texto": "Gabarito oficial e resultados preliminares da objetiva e dos títulos"
+    },
+    {
+      "inicio": "2027-03-29",
+      "texto": "Recursos contra os resultados preliminares",
+      "fim": "2027-03-31"
+    },
+    {
+      "inicio": "2027-04-05",
+      "texto": "Respostas aos recursos, resultado final e homologação"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2027-01-18",
+    "fim": "2027-02-19"
+  },
+  "provas": [
+    {
+      "nivel": "medio",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 4.0,
+          "total": 40.0
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 10,
+          "valor": 3.0,
+          "total": 30.0
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 10,
+          "valor": 3.0,
+          "total": 30.0
+        }
+      ]
+    }
+  ],
+  "notaMinima": "Mínimo de 30% da pontuação total da prova objetiva (100 pontos).",
+  "retificacoes": [
+    {
+      "data": "2026-10-23",
+      "titulo": "Edital nº 003/2026 (suspensão)",
+      "resumo": "Suspende o processo por 10 dias, após apontamentos do TCE-MG sobre regime jurídico, atribuições e isenção da taxa.",
+      "url": "https://anexos-r2.selecao.net.br/uploads/602/concursos/42/anexos/91bb3ac5-fe2b-44b2-9073-13db2e82c544.pdf"
+    },
+    {
+      "data": "2026-11-03",
+      "titulo": "Edital nº 004/2026 (retificação)",
+      "resumo": "Cargo passa a se chamar Agente Epidemiológico (era Agente de Combate às Endemias), regime estatutário, nova regra de isenção pelo CadÚnico, novas atribuições e cronograma: inscrições reabertas de 18/01 a 19/02/2027 e prova em 14/03/2027. Inscrições já feitas continuam válidas.",
+      "url": "https://anexos-r2.selecao.net.br/uploads/602/concursos/42/anexos/3010b2f5-6817-42c3-bd79-8a9f2ce8b0da.pdf"
+    }
+  ],
+  "cargos": [
+    {
+      "codigo": 1,
+      "nome": "Agente Epidemiológico",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01 + CR",
+      "salario": "R$ 3.242,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 50,00",
+      "requisitos": [
+        "Ensino Médio"
+      ],
+      "especificos": "Sem Conhecimentos Específicos: a prova tem só Língua Portuguesa, Conhecimentos Gerais e Matemática.",
+      "area": "saude_medio",
+      "profissoes": [
+        "endemias"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos: cursos na área da saúde, introdutório e experiência como ACS ou ACE (item 8.4)."
+        }
+      ]
+    }
+  ],
+  "comuns": {
+    "medio": {
+      "Língua Portuguesa": "Verbos: tempo, modo, cargo - substantivos: classificação e cargo - flexão de gênero, número e grau, formação e análise - artigo - adjetivo: conceito, classificação correspondência e locuções adjetivas, flexões - advérbios: classificação, flexão, grau - numeral pronomes: conceito, classificação - preposição conjunções, interjeições - Sintaxe: frase, oração, período - pontuação - tipos de frases - complementos verbais e nominais - vozes verbais - orações subordinadas - orações coordenadas - concordância verbal e nominal - regência verbal e nominal - Problemas gerais da língua culta: grafia de palavras e expressões - crase - Derivação prefixai e sufixal - Recursos fonológicos, morfológicos, sintáticos, semânticos - figuras de linguagem - figuras de palavra - figuras de pensamento significação das palavras - vícios de linguagem. Leitura e interpretação de texto. Noções gerais de gramática. Fonologia - ortografia - acentuação gráficaestrutura e formação de palavras.",
+      "Matemática": "Conjunto dos números naturais: a numeração decimal; operações e resoluções de problemas. Múltiplos e divisores de um número natural: divisibilidade; máximo divisor comum; mínimo múltiplo comum. Números fracionários: operações com números fracionários; resoluções de problemas. Frações e números decimais: Operações com números decimais. Sistema Métrico Decimal: Perímetro de figuras planas. Áreas de figuras planas (triângulos, quadriláteros, círculos e polígonos regulares). Conjunto dos números inteiros relativos: Operações e resoluções de problemas. Conjunto dos números racionais: Resolução de equações do 1º grau. Resolução de problemas. Razão e proporção. Propriedades das proporções. Divisão proporcional. Média aritmética simples e ponderada. Regra de três simples. Regra de três, composta. Porcentagem, juros simples e montante. Conjunto dos números reais: Operações com polinômios. Produtos notáveis. Fatoração. Sistemas de equações do 1º grau com duas incógnitas. Equações do 2º grau. Resolução de problemas. Relações métricas e trigonométricas nos triângulos retângulos: aplicação do teorema de Pitágoras. Funções: Função do 1º grau. Função quadrática. Função exponencial. Função logarítmica. Análise Combinatória Simples. Geometria sólida: prismas e pirâmides, cilindros e cones, esfera, áreas e volumes. Bibliografia sugerida: Livros didáticos que abrangem o programa proposto",
+      "Conhecimentos Gerais": "História e Geografia do Brasil; Atualidades Nacionais e Internacionais; Meio Ambiente; Cidadania; Direitos Sociais Individuais e Coletivos; Ciências Físicas e Biológicas Ciência Hoje. FONTES: Imprensa escrita, falada, televisiva e internet; Almanaque Editora Abril última; Livros diversos sobre História, Geografia, Estudos Sociais e Meio Ambiente. Aspectos históricos, geográficos, econômicos, culturais e sociais do estado. Alguns tópicos que podem ser abordados incluem a história do Estado de Minas Gerais, sua formação geológica, principais cidades e regiões, indicadores econômicos, manifestações culturais tradicionais, personalidades importantes da história Mineira. Cultura Geral (Nacional e Internacional."
+    }
+  }
+}

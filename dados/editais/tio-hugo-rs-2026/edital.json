@@ -1,0 +1,172 @@
+{
+  "slug": "tio-hugo-rs-2026",
+  "pasta": "tioHugo2026",
+  "constante": "TIO_HUGO",
+  "municipio": "Tio Hugo",
+  "uf": "RS",
+  "ano": 2026,
+  "banca": "Objetiva",
+  "dataProva": "2027-01-24",
+  "cadastroReserva": true,
+  "orgao": "Prefeitura Municipal de Tio Hugo",
+  "numero": "Concurso Público nº 02/2026, Edital nº 01/2026 (Tesoureiro)",
+  "publicacao": "2026-11-19",
+  "regime": "Estatutário (preâmbulo).",
+  "validade": "Até 02 anos da publicação da homologação final, prorrogável uma vez por igual prazo (item 9.2).",
+  "links": [
+    {
+      "titulo": "Página do concurso no Instituto Objetiva",
+      "url": "https://objetivas.selecao.net.br/informacoes/2649/"
+    },
+    {
+      "titulo": "Edital nº 01/2026 - Edital de Abertura das Inscrições",
+      "url": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2649/anexos/ab8aaf59-f8d1-4a8c-a52b-1b9369492d2d.pdf"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-11-19",
+      "texto": "Publicação do extrato e do edital"
+    },
+    {
+      "inicio": "2026-11-19",
+      "texto": "Período para impugnação do edital – Das 11h do primeiro dia até às 11h do último dia",
+      "fim": "2026-11-25"
+    },
+    {
+      "inicio": "2026-11-30",
+      "texto": "Abertura do período para solicitação de inscrição – Às 13h"
+    },
+    {
+      "inicio": "2026-11-30",
+      "texto": "Período para os interessados em obter o benefício, realizarem sua inscrição e solicitarem isenção – Das 13h do primeiro dia até às 13h do último dia",
+      "fim": "2026-12-02"
+    },
+    {
+      "inicio": "2026-12-10",
+      "texto": "Resultado preliminar das solicitações de isenção e demais disposições"
+    },
+    {
+      "inicio": "2026-12-11",
+      "texto": "Interposição de recursos – De 00h01min do primeiro dia até às 23h59min do último dia",
+      "fim": "2026-12-15"
+    },
+    {
+      "inicio": "2026-12-18",
+      "texto": "Resultado definitivo das solicitações de isenção, após fase recursal, e demais disposições"
+    },
+    {
+      "inicio": "2026-12-22",
+      "texto": "Encerramento do período para solicitação de inscrição – Às 13h"
+    },
+    {
+      "inicio": "2026-12-22",
+      "texto": "Último dia para pagamento do boleto bancário da taxa de inscrição (pagar em horário bancário)"
+    },
+    {
+      "inicio": "2027-01-07",
+      "texto": "Homologação preliminar das inscrições e demais disposições"
+    },
+    {
+      "inicio": "2027-01-08",
+      "texto": "Interposição de recursos – De 00h01min do primeiro dia até às 23h59min do último dia",
+      "fim": "2027-01-12"
+    },
+    {
+      "inicio": "2027-01-15",
+      "texto": "Homologação definitiva das inscrições, após fase recursal, convocação para a prova objetiva, com data, local e horário, e demais disposições"
+    },
+    {
+      "inicio": "2027-01-24",
+      "texto": "Aplicação da prova objetiva"
+    },
+    {
+      "inicio": "2027-01-25",
+      "texto": "Divulgação do gabarito preliminar – A partir das 14h, no Painel de Publicações da Prefeitura Municipal e nos sites https://tiohugo.rs.gov.br e www.objetivas.com.br"
+    },
+    {
+      "inicio": "2027-01-26",
+      "texto": "Interposição de recursos e vista online da prova padrão – De 00h01min do primeiro dia até às 23h59min do último dia",
+      "fim": "2027-01-28"
+    },
+    {
+      "inicio": "2027-02-12",
+      "texto": "Divulgação do gabarito definitivo, após a fase recursal, resultado preliminar da prova objetiva e demais disposições"
+    },
+    {
+      "inicio": "2027-02-15",
+      "texto": "Interposição de recursos e vista digitalizada do cartão de respostas – De 00h01min do primeiro dia até às 23h59min do último dia",
+      "fim": "2027-02-17"
+    },
+    {
+      "inicio": "2027-02-23",
+      "texto": "Resultado definitivo da prova objetiva, após a fase recursal, e demais disposições"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-11-30",
+    "fim": "2026-12-22"
+  },
+  "provas": [
+    {
+      "nivel": "superior",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 2.5,
+          "total": 25.0
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 8,
+          "valor": 1.0,
+          "total": 8.0
+        },
+        {
+          "nome": "Legislação",
+          "questoes": 10,
+          "valor": 2.5,
+          "total": 25.0
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 12,
+          "valor": 3.5,
+          "total": 42.0
+        }
+      ]
+    }
+  ],
+  "notaMinima": "50% ou mais na nota final da prova objetiva, sem zerar nenhuma disciplina (item 6.2.2).",
+  "retificacoes": [],
+  "cargos": [
+    {
+      "codigo": 1,
+      "nome": "Tesoureiro",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 + CR",
+      "salario": "R$ 5.573,07",
+      "carga": "40h",
+      "taxa": "R$ 180,00",
+      "requisitos": [
+        "Ensino Superior completo em uma das seguintes áreas: Tecnologia em Gestão Pública, Administração, Contabilidade ou Economia."
+      ],
+      "especificos": "1. Direito Constitucional: Princípios constitucionais da administração pública. 2. Administração Pública: Aspectos Conceituais. Estrutura e Organização. Poderes da Administração Pública. Princípios da Administração Pública. 3. Direito Administrativo: Fundamentos: Conceito, fontes e princípios. Agentes públicos: espécies, poderes, deveres e prerrogativas; cargo, emprego e função públicos; responsabilidade civil, criminal e administrativa. Poderes administrativos: poder hierárquico; poder disciplinar; poder regulamentar; poder de polícia; uso e abuso do poder. Ato administrativo: conceitos, classificação, espécies e formas; vícios, validade, eficácia; atributos; extinção, desfazimento e sanatória; mérito, vinculação e discricionariedade. Serviços Públicos: conceito, classificação, regulamentação e controle; delegação: concessão, permissão, autorização. Controle e responsabilização da administração: controle administrativo; controle judicial; controle legislativo; responsabilidade civil do Estado. 4. Licitações e Contratos Administrativos: Pág. 20 de 20 Licitações: conceito, natureza jurídica, objeto e finalidade; princípios básicos e correlatos; modalidades; obrigatoriedade, dispensa e inexigibilidade; procedimento licitatório; anulação, revogação e recursos administrativos; sanções e procedimento sancionatório; crimes em licitações e contratos administrativos. Contrato Administrativo: Conceito, principais características e espécies; formalização, execução e inexecução; duração, prorrogação, renovação e extinção; revisão e rescisão. 5. Comunicação Oficial e Redação Oficial: Princípios, características, qualidades, linguagem, Padrão Ofício, uso de expressões e vocábulos latinos. Documentos oficiais e expedientes administrativos: conceitos, tipos, apresentação e estrutura. 6. Relações Humanas no Trabalho: Comunicação, relacionamento interpessoal, comportamento individual e em grupo, normas de conduta no ambiente de trabalho, trabalho em equipe e atendimento ao público. 7. Arquivologia: Conceitos fundamentais, gerenciamento da informação, gestão de documentos, arquivos correntes, intermediários e permanentes, protocolos, avaliação de documentos, tipos de documentos e suportes físicos. 8. Técnicas e Rotinas da Tesouraria: fontes de recurso, fluxos de pagamentos, receita pública, previsão da receita pública, estágios/etapas da receita pública, despesa pública, estágios/etapas da despesa pública, princípios para geração da despesa pública, conciliação bancária (razão x extrato bancário), grupos de contas, transferências, aplicações, resgates, tarifas bancárias, aplicações financeiras, valores restituíveis, obrigações financeiras, ativo circulante, passivo circulante, fundo de reserva, restos a pagar, execução financeira dos contratos, regularidade INSS e FGTS, recolhimentos, retenções, tributação de notas fiscais, execução de pagamentos (financeiro e contábil), adiantamentos, demonstrativo de saldos financeiros, fluxo de caixa, regime de caixa e regime de competência, transferências intergovernamentais, operações de crédito, equilíbrio fiscal. 9. Leis Orçamentárias: Plano Plurianual (PPA), Lei de Diretrizes Orçamentárias (LDO) e Lei Orçamentária Anual (LOA). 10. Noções de Contabilidade Aplicada ao Setor Público. 11. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 145 a 169). - BRASIL. Lei Complementar nº 101/2000 - Lei de Responsabilidade Fiscal. - BRASIL. Lei nº 8.429/1992 - Improbidade Administrativa. - BRASIL. Lei nº 14.133/2021 - Lei de Licitações e Contratos Administrativos. - BRASIL. Lei nº 4.320/1964 - Normas Gerais de Direito Financeiro. - BRASIL. Lei nº 12.527/2011 - Lei de Acesso à Informação.",
+      "area": "administrativo",
+      "profissoes": [
+        "contabilidade",
+        "administracao"
+      ],
+      "fases": []
+    }
+  ],
+  "comuns": {
+    "superior": {
+      "Língua Portuguesa": "1. Textos: Leitura, compreensão e interpretação de textos. Vocabulário: significado e substituição contextual. Reorganização da estrutura de orações e períodos do texto. Mecanismos de coesão e coerência textual. Tipos e gêneros textuais. 2. Fono-ortografia: Relações entre fonemas e grafemas no português. Estrutura, divisão e classificação silábica. Processos fonológicos. 3. Morfossintaxe: Classes de palavras: classificação e uso. Processos de formação de palavras. Flexão nominal: gênero, número e grau. Flexão verbal: pessoas, tempos, número, modos, vozes e aspectos. Concordância nominal e verbal. Regência nominal e verbal. Relação entre classes de palavras e funções sintáticas. 4. Sintaxe: Funções sintáticas: sujeito, predicado, objeto, complementos, modificadores. Período simples e composto: relações de coordenação e subordinação. Análise sintática completa. Correlação entre concordância, regência e retomada. Organização sintática canônica e variações estilísticas. Emprego do sinal indicativo de crase. Colocação pronominal. 5. Semântica: Sinonímia, antonímia, polissemia. Homônimos e parônimos. Denotação e conotação. Figuras de linguagem (metáfora, comparação, metonímia, ironia, eufemismo, hipérbole, personificação etc.). Efeitos de sentido em textos argumentativos, literários e multimodais. 6. Variação Linguística: Variedades regionais, sociais, históricas e situacionais da língua portuguesa. Norma-padrão e usos sociais da língua. 7. Elementos Notacionais da Escrita: Ortografia oficial. Acentuação gráfica. Sinais de pontuação. Recursos gráficos e estilísticos: aspas, parênteses, travessão, negrito, itálico. Regularidades e irregularidades ortográficas na produção textual.",
+      "Conhecimentos Gerais": "1. Tópicos relevantes e/ou atuais, suas inter-relações e vinculações históricas, nas áreas de: Segurança, transportes, política, economia, sociedade, educação, saúde, cultura, tecnologia, energia, relações internacionais, meio ambiente, desenvolvimento sustentável e ecologia. 2. Serviço Público: Relações Humanas no Trabalho - Princípios básicos. Comunicação e relacionamento interpessoal. Comportamento individual e em grupo. Normas de conduta socialmente adequadas no ambiente de trabalho. Trabalho em equipe. Trato social: regras de convivência. Ética e serviço público. Atendimento ao público. Segurança do trabalho, higiene e organização. 3. Informática Básica: Conceitos fundamentais de Tecnologia da Informação (TI). Hardware e software: conceitos e características. Internet e redes: funcionamento básico de redes de computadores; navegadores e mecanismos de busca; protocolos de acesso; downloads, uploads e serviços online; noções de armazenamento em nuvem. Segurança da informação: noções de privacidade, confidencialidade e integridade de dados; ameaças digitais: vírus, malwares, phishing, engenharia social, links suspeitos, downloads e páginas falsas; boas práticas de segurança: senhas seguras, backups, atualização de softwares; proteção: senhas seguras, criptografia, antivírus, firewalls e boas práticas de uso. Correio eletrônico (e-mail): conceitos e funcionalidades; envio e recebimento de mensagens; anexos; organização de caixas postais; filtros e regras de mensagens; etiqueta digital e uso institucional do e-mail. Recursos digitais no ambiente de trabalho: digitalização e conversão de documentos, assinaturas digitais, utilização de plataformas virtuais em ambientes de trabalho (ex: Google Meet, Zoom, Microsoft Teams). Inteligência artificial aplicada ao cotidiano profissional. Características, funcionalidades, operação e configuração: Sistema operacional Windows 10 ou superior; Word, Excel e Outlook 2016 ou superior, inclusive Microsoft 365. 4. Raciocínio Lógico e Quantitativo: Operações com conjuntos, divisão proporcional, razão e proporção, regras de três, porcentagem. Relação entre grandezas: tabelas e gráficos. Princípio Fundamental da Contagem. Noções de probabilidade e estatística. Pensamento indutivo e dedutivo. Equivalência lógica e negação de proposições. Lógica da argumentação. Implicação lógica. Associação lógica. Pensamento crítico e a lógica analítica.",
+      "Legislação": "1. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. (Art. 1º a 69; Art. 76 a 92; Art. 101 e 102; Art. 127 a 129). - TIO HUGO. Lei Orgânica do Município. - TIO HUGO. Lei Municipal nº 132/2002. Regime Jurídico dos Servidores Públicos do Município."
+    }
+  }
+}

@@ -30,6 +30,30 @@ import { MONTAGEM_SANTANA_DA_BOA_VISTA_2026 } from './santanaDaBoaVista2026/mont
 import { MONTAGEM_BORBOREMA_2026 } from './borborema2026/montagem.js';
 import { MONTAGEM_TIJUCAS_2026 } from './tijucas2026/montagem.js';
 import { MONTAGEM_BARRA_DO_GARCAS_2026 } from './barraDoGarcas2026/montagem.js';
+import { MONTAGEM_SETE_BARRAS_2026 } from './seteBarras2026/montagem.js';
+import { MONTAGEM_IRAPUA_2026 } from './irapua2026/montagem.js';
+import { MONTAGEM_BAIA_DA_TRAICAO_2026 } from './baiaDaTraicao2026/montagem.js';
+import { MONTAGEM_PORTO_BELO_PS_2026 } from './portoBeloPs2026/montagem.js';
+import { MONTAGEM_LAJEADO_GRANDE_PS_2026 } from './lajeadoGrandePs2026/montagem.js';
+import { MONTAGEM_NOVA_ALIANCA_DO_IVAI_2026 } from './novaAliancaDoIvai2026/montagem.js';
+import { MONTAGEM_PINHAIS_2026 } from './pinhais2026/montagem.js';
+import { MONTAGEM_ANCHIETA_2026 } from './anchieta2026/montagem.js';
+import { MONTAGEM_PRINCESA_2026 } from './princesa2026/montagem.js';
+import { MONTAGEM_TIO_HUGO_2026 } from './tioHugo2026/montagem.js';
+import { MONTAGEM_CIM_AMFRI_2026 } from './cimAmfri2026/montagem.js';
+import { MONTAGEM_DIVINOLANDIA_2026 } from './divinolandia2026/montagem.js';
+import { MONTAGEM_CONISCA_2026 } from './conisca2026/montagem.js';
+import { MONTAGEM_SALTO_DO_LONTRA_2026 } from './saltoDoLontra2026/montagem.js';
+import { MONTAGEM_LAJEADO_GRANDE_2026 } from './lajeadoGrande2026/montagem.js';
+import { MONTAGEM_RIQUEZA_PS_2026 } from './riquezaPs2026/montagem.js';
+import { MONTAGEM_PINHAIS_003_2026 } from './pinhaisEdital0032026/montagem.js';
+import { MONTAGEM_PARECI_NOVO_PS_2026 } from './pareciNovoPs2026/montagem.js';
+import { MONTAGEM_SANTANA_DO_ACARAU_2026 } from './santanaDoAcarau2026/montagem.js';
+import { MONTAGEM_GURJAO_2026 } from './gurjao2026/montagem.js';
+import { MONTAGEM_PIRATINI_2026 } from './piratini2026/montagem.js';
+import { MONTAGEM_FURB_2026 } from './furb2026/montagem.js';
+import { MONTAGEM_IMA_SC_2026 } from './imaSc2026/montagem.js';
+import { MONTAGEM_CAMARA_CACHOEIRO_2026 } from './camaraCachoeiro2026/montagem.js';
 import { MONTAGEM_LUCAS_DO_RIO_VERDE_2026 } from './lucasDoRioVerde2026/montagem.js';
 import { MONTAGEM_GUIRATINGA_2026 } from './guiratinga2026/montagem.js';
 import { MONTAGEM_CHAPECO_2026 } from './chapeco2026/montagem.js';
@@ -49,6 +73,12 @@ import { MONTAGEM_SAO_JOSE_DOS_PINHAIS_2026 } from './saoJoseDosPinhais2026/mont
 import { MONTAGEM_CLAUDIO_2026 } from './claudio2026/montagem.js';
 import { MONTAGEM_LAGOA_SANTA_2026 } from './lagoaSanta2026/montagem.js';
 import { MONTAGEM_EXTREMA_2026 } from './extrema2026/montagem.js';
+import { MONTAGEM_SANTA_TERESA_2026 } from './santaTeresa2026/montagem.js';
+import { MONTAGEM_BIRIGUI_2026 } from './birigui2026/montagem.js';
+import { MONTAGEM_MESOPOLIS_2026 } from './mesopolis2026/montagem.js';
+import { MONTAGEM_DEFENSORIA_DF_2026 } from './defensoriaDf2026/montagem.js';
+import { MONTAGEM_PIRANGUINHO_2026 } from './piranguinho2026/montagem.js';
+import { MONTAGEM_SAO_GONCALO_2026 } from './saoGoncalo2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -80,6 +110,30 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_BORBOREMA_2026,
   MONTAGEM_TIJUCAS_2026,
   MONTAGEM_BARRA_DO_GARCAS_2026,
+  MONTAGEM_SETE_BARRAS_2026,
+  MONTAGEM_IRAPUA_2026,
+  MONTAGEM_BAIA_DA_TRAICAO_2026,
+  MONTAGEM_PORTO_BELO_PS_2026,
+  MONTAGEM_LAJEADO_GRANDE_PS_2026,
+  MONTAGEM_NOVA_ALIANCA_DO_IVAI_2026,
+  MONTAGEM_PINHAIS_2026,
+  MONTAGEM_ANCHIETA_2026,
+  MONTAGEM_PRINCESA_2026,
+  MONTAGEM_TIO_HUGO_2026,
+  MONTAGEM_CIM_AMFRI_2026,
+  MONTAGEM_DIVINOLANDIA_2026,
+  MONTAGEM_CONISCA_2026,
+  MONTAGEM_SALTO_DO_LONTRA_2026,
+  MONTAGEM_LAJEADO_GRANDE_2026,
+  MONTAGEM_RIQUEZA_PS_2026,
+  MONTAGEM_PINHAIS_003_2026,
+  MONTAGEM_PARECI_NOVO_PS_2026,
+  MONTAGEM_SANTANA_DO_ACARAU_2026,
+  MONTAGEM_GURJAO_2026,
+  MONTAGEM_PIRATINI_2026,
+  MONTAGEM_FURB_2026,
+  MONTAGEM_IMA_SC_2026,
+  MONTAGEM_CAMARA_CACHOEIRO_2026,
   MONTAGEM_LUCAS_DO_RIO_VERDE_2026,
   MONTAGEM_GUIRATINGA_2026,
   MONTAGEM_CHAPECO_2026,
@@ -99,4 +153,10 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_CLAUDIO_2026,
   MONTAGEM_LAGOA_SANTA_2026,
   MONTAGEM_EXTREMA_2026,
+  MONTAGEM_SANTA_TERESA_2026,
+  MONTAGEM_BIRIGUI_2026,
+  MONTAGEM_MESOPOLIS_2026,
+  MONTAGEM_DEFENSORIA_DF_2026,
+  MONTAGEM_PIRANGUINHO_2026,
+  MONTAGEM_SAO_GONCALO_2026,
 ];

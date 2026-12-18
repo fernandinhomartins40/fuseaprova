@@ -31,6 +31,30 @@ import { PACOTE_SANTANA_DA_BOA_VISTA_2026 } from './santanaDaBoaVista2026/pacote
 import { PACOTE_BORBOREMA_2026 } from './borborema2026/pacote.js';
 import { PACOTE_TIJUCAS_2026 } from './tijucas2026/pacote.js';
 import { PACOTE_BARRA_DO_GARCAS_2026 } from './barraDoGarcas2026/pacote.js';
+import { PACOTE_SETE_BARRAS_2026 } from './seteBarras2026/pacote.js';
+import { PACOTE_IRAPUA_2026 } from './irapua2026/pacote.js';
+import { PACOTE_BAIA_DA_TRAICAO_2026 } from './baiaDaTraicao2026/pacote.js';
+import { PACOTE_PORTO_BELO_PS_2026 } from './portoBeloPs2026/pacote.js';
+import { PACOTE_LAJEADO_GRANDE_PS_2026 } from './lajeadoGrandePs2026/pacote.js';
+import { PACOTE_NOVA_ALIANCA_DO_IVAI_2026 } from './novaAliancaDoIvai2026/pacote.js';
+import { PACOTE_PINHAIS_2026 } from './pinhais2026/pacote.js';
+import { PACOTE_ANCHIETA_2026 } from './anchieta2026/pacote.js';
+import { PACOTE_PRINCESA_2026 } from './princesa2026/pacote.js';
+import { PACOTE_TIO_HUGO_2026 } from './tioHugo2026/pacote.js';
+import { PACOTE_CIM_AMFRI_2026 } from './cimAmfri2026/pacote.js';
+import { PACOTE_DIVINOLANDIA_2026 } from './divinolandia2026/pacote.js';
+import { PACOTE_CONISCA_2026 } from './conisca2026/pacote.js';
+import { PACOTE_SALTO_DO_LONTRA_2026 } from './saltoDoLontra2026/pacote.js';
+import { PACOTE_LAJEADO_GRANDE_2026 } from './lajeadoGrande2026/pacote.js';
+import { PACOTE_RIQUEZA_PS_2026 } from './riquezaPs2026/pacote.js';
+import { PACOTE_PINHAIS_003_2026 } from './pinhaisEdital0032026/pacote.js';
+import { PACOTE_PARECI_NOVO_PS_2026 } from './pareciNovoPs2026/pacote.js';
+import { PACOTE_SANTANA_DO_ACARAU_2026 } from './santanaDoAcarau2026/pacote.js';
+import { PACOTE_GURJAO_2026 } from './gurjao2026/pacote.js';
+import { PACOTE_PIRATINI_2026 } from './piratini2026/pacote.js';
+import { PACOTE_FURB_2026 } from './furb2026/pacote.js';
+import { PACOTE_IMA_SC_2026 } from './imaSc2026/pacote.js';
+import { PACOTE_CAMARA_CACHOEIRO_2026 } from './camaraCachoeiro2026/pacote.js';
 import { PACOTE_LUCAS_DO_RIO_VERDE_2026 } from './lucasDoRioVerde2026/pacote.js';
 import { PACOTE_GUIRATINGA_2026 } from './guiratinga2026/pacote.js';
 import { PACOTE_CHAPECO_2026 } from './chapeco2026/pacote.js';
@@ -50,6 +74,12 @@ import { PACOTE_SAO_JOSE_DOS_PINHAIS_2026 } from './saoJoseDosPinhais2026/pacote
 import { PACOTE_CLAUDIO_2026 } from './claudio2026/pacote.js';
 import { PACOTE_LAGOA_SANTA_2026 } from './lagoaSanta2026/pacote.js';
 import { PACOTE_EXTREMA_2026 } from './extrema2026/pacote.js';
+import { PACOTE_SANTA_TERESA_2026 } from './santaTeresa2026/pacote.js';
+import { PACOTE_BIRIGUI_2026 } from './birigui2026/pacote.js';
+import { PACOTE_MESOPOLIS_2026 } from './mesopolis2026/pacote.js';
+import { PACOTE_DEFENSORIA_DF_2026 } from './defensoriaDf2026/pacote.js';
+import { PACOTE_PIRANGUINHO_2026 } from './piranguinho2026/pacote.js';
+import { PACOTE_SAO_GONCALO_2026 } from './saoGoncalo2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -83,6 +113,30 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_BORBOREMA_2026,
   PACOTE_TIJUCAS_2026,
   PACOTE_BARRA_DO_GARCAS_2026,
+  PACOTE_SETE_BARRAS_2026,
+  PACOTE_IRAPUA_2026,
+  PACOTE_BAIA_DA_TRAICAO_2026,
+  PACOTE_PORTO_BELO_PS_2026,
+  PACOTE_LAJEADO_GRANDE_PS_2026,
+  PACOTE_NOVA_ALIANCA_DO_IVAI_2026,
+  PACOTE_PINHAIS_2026,
+  PACOTE_ANCHIETA_2026,
+  PACOTE_PRINCESA_2026,
+  PACOTE_TIO_HUGO_2026,
+  PACOTE_CIM_AMFRI_2026,
+  PACOTE_DIVINOLANDIA_2026,
+  PACOTE_CONISCA_2026,
+  PACOTE_SALTO_DO_LONTRA_2026,
+  PACOTE_LAJEADO_GRANDE_2026,
+  PACOTE_RIQUEZA_PS_2026,
+  PACOTE_PINHAIS_003_2026,
+  PACOTE_PARECI_NOVO_PS_2026,
+  PACOTE_SANTANA_DO_ACARAU_2026,
+  PACOTE_GURJAO_2026,
+  PACOTE_PIRATINI_2026,
+  PACOTE_FURB_2026,
+  PACOTE_IMA_SC_2026,
+  PACOTE_CAMARA_CACHOEIRO_2026,
   PACOTE_LUCAS_DO_RIO_VERDE_2026,
   PACOTE_GUIRATINGA_2026,
   PACOTE_CHAPECO_2026,
@@ -102,6 +156,12 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_CLAUDIO_2026,
   PACOTE_LAGOA_SANTA_2026,
   PACOTE_EXTREMA_2026,
+  PACOTE_SANTA_TERESA_2026,
+  PACOTE_BIRIGUI_2026,
+  PACOTE_MESOPOLIS_2026,
+  PACOTE_DEFENSORIA_DF_2026,
+  PACOTE_PIRANGUINHO_2026,
+  PACOTE_SAO_GONCALO_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */
