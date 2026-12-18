@@ -93,6 +93,10 @@ import * as v86 from './v86';
 import * as v87 from './v87';
 import * as v88 from './v88';
 import * as v89 from './v89';
+import * as v90 from './v90';
+import * as v91 from './v91';
+import * as v92 from './v92';
+import * as v93 from './v93';
 import * as v70 from './v70';
 import * as aula1 from './aula1';
 import * as aula2 from './aula2';
@@ -189,6 +193,10 @@ const videos = [
   { id: 'v87', ...v87 },
   { id: 'v88', ...v88 },
   { id: 'v89', ...v89 },
+  { id: 'v90', ...v90 },
+  { id: 'v91', ...v91 },
+  { id: 'v92', ...v92 },
+  { id: 'v93', ...v93 },
   { id: 'v70', ...v70 },
   { id: 'aula1', ...aula1 },
   { id: 'aula2', ...aula2 },

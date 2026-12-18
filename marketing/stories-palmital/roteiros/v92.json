@@ -1,0 +1,41 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Ano Novo 1: Contagem regressiva",
+  "dia": "fim-de-ano",
+  "falas": {
+    "gancho": [
+      "Dez, nove, oito... Antes do ano virar, pensa numa coisa: onde você quer estar daqui a um ano?"
+    ],
+    "escolha": [
+      "Dá pra repetir as mesmas promessas. Ou dá pra começar o ano já estudando, com um curso preparatório pra você passar no concurso da Prefeitura de Palmital."
+    ],
+    "app": [
+      "No aplicativo do Fuse Aprova, é um pouco por dia, pelo celular: lições curtas, questões da banca FAU explicadas e simulados no formato da prova."
+    ],
+    "oferta": [
+      "Tudo isso por cento e noventa e sete reais, em até seis vezes sem juros no cartão."
+    ],
+    "fecho": [
+      "Acesse: Fuse Aprova, ponto com, ponto bê érre."
+    ]
+  }
+}
