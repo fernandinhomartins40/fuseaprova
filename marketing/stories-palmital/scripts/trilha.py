@@ -247,6 +247,10 @@ ESTILOS['v86'] = ESTILOS['v5']  # app nativo: alegre e clara sob a voz do Paulo
 ESTILOS['v87'] = ESTILOS['v19']  # impulsionar: tensa e comercial
 ESTILOS['v88'] = ESTILOS['v22']  # impulsionar: quente
 ESTILOS['v89'] = ESTILOS['v5']  # impulsionar: leve
+ESTILOS['v90'] = ESTILOS['v22']  # natal: quente
+ESTILOS['v91'] = ESTILOS['v5']  # natal: leve
+ESTILOS['v92'] = ESTILOS['v19']  # ano novo: contagem
+ESTILOS['v93'] = ESTILOS['v22']  # ano novo: quente
 
 
 def usa_estilo(nome: str) -> None:

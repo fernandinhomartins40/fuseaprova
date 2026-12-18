@@ -1,0 +1,41 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva",
+    "FAU": "Fáu"
+  },
+  "titulo": "Natal 1: O presente que dura",
+  "dia": "fim-de-ano",
+  "falas": {
+    "gancho": [
+      "Esse Natal, que tal um presente que não acaba em janeiro?"
+    ],
+    "presente": [
+      "Roupa nova passa. Perfume acaba. Mas uma vaga na Prefeitura é estabilidade e salário em dia por muitos e muitos anos."
+    ],
+    "app": [
+      "No aplicativo do Fuse Aprova, você estuda pelo celular só o que cai na prova do seu cargo, com questões da banca FAU explicadas e simulados no formato da prova."
+    ],
+    "oferta": [
+      "O curso preparatório pra você passar no concurso da Prefeitura de Palmital sai por cento e noventa e sete reais, em até seis vezes sem juros no cartão."
+    ],
+    "fecho": [
+      "Acesse: Fuse Aprova, ponto com, ponto bê érre."
+    ]
+  }
+}

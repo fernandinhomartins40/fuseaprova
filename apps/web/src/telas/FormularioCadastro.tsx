@@ -9,6 +9,7 @@ import {
 } from '@fuse/shared/api';
 import { camposDoErro, chamar, ErroApi, mensagemDeErro } from '../api/cliente';
 import { CHAVES } from '../api/consultas';
+import { lerOrigemAnuncio } from '../app/origemAnuncio';
 import { Botao3D, Campo, CamposNovaSenha, IconeTraco } from '../ui';
 import { errosPorCampo } from './formulario';
 import s from './Auth.module.css';
@@ -47,7 +48,12 @@ export function FormularioCadastro({
     e.preventDefault();
     setErroGeral(null);
     setContaExiste(false);
-    const corpo = { ...v, aceiteTermos: aceite as true, versaoTermos: VERSAO_TERMOS_ATUAL };
+    const corpo = {
+      ...v,
+      aceiteTermos: aceite as true,
+      versaoTermos: VERSAO_TERMOS_ATUAL,
+      origem: lerOrigemAnuncio(),
+    };
     const r = CadastroEntrada.safeParse(corpo);
     const novos = r.success ? {} : errosPorCampo(r.error);
     // A confirmação é só do formulário (a API recebe uma senha): confere antes de enviar.

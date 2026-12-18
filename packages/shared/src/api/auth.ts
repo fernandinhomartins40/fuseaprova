@@ -64,6 +64,10 @@ export const CadastroEntrada = z.object({
     errorMap: () => ({ message: MENSAGENS_CADASTRO.aceite }),
   }),
   versaoTermos: z.string().min(1).default(VERSAO_TERMOS_ATUAL),
+  /** D84: anúncio de origem (fbclid em formato fbc e utm_campaign), para a central de vendas. */
+  origem: z
+    .object({ fbc: z.string().max(300).optional(), campanha: z.string().max(60).optional() })
+    .optional(),
 });
 export type CadastroEntrada = z.input<typeof CadastroEntrada>;
 export type CadastroDados = z.output<typeof CadastroEntrada>;

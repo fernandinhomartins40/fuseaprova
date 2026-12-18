@@ -28,6 +28,7 @@ import { cupomValido, descricaoCupom, garantirReservaCupom, precoComCupom, type 
 import { encerrarSessoesDoUsuario } from './sessoes.js';
 import { concursoDoUsuario } from './usuario.js';
 import { iso, isoOuNull, type Db } from '../util.js';
+import { avisarVenda } from './vendasPainel.js';
 
 const { pedidos, usuarios, usuariosConcursos } = schema;
 export type Pedido = typeof schema.pedidos.$inferSelect;
@@ -523,6 +524,18 @@ export async function confirmarPagamento(
   });
   if (!resultado) return false;
   enviarEmailConfirmacao(deps, resultado.pedido, resultado.usuario);
+  // D84: só a marca Fuse Aprova vai para o pixel do Fuse Aprova (a Apostila Certa fica fora).
+  if (resultado.usuario.marca === 'fuse') {
+    void avisarVenda(deps.config.campanhas, deps.log, {
+      evento: 'compra',
+      event_id: `compra-${resultado.pedido.id}`,
+      cliente_id: resultado.usuario.id,
+      email: resultado.usuario.email,
+      telefone: resultado.usuario.celular,
+      valor: resultado.pedido.valorCentavos / 100,
+      url: `${deps.config.appUrl}/pagamento`,
+    });
+  }
   await cancelarOutrasCobrancas(deps, resultado.pedido);
   return true;
 }

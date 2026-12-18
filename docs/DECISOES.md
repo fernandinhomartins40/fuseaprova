@@ -867,3 +867,14 @@ As provas da Quest entram em quarentena (D77). O dono decidiu liberá-las **por 
 ## D81: auditoria sem a lista de temas do edital vira aviso (18/12/2026)
 
 Os pacotes dos concursos novos ainda não trazem `temasDoEdital` por cargo. Sem essa lista não há o que medir, e a regra dos 70% de temas cobertos reprovaria todos os cargos. Enquanto a lista não existir, a falta dela é um **aviso** na saída do `concurso:auditar`, e não reprova o cargo. Continuam reprovando: menos de 200 questões da profissão, questão de outra profissão, questão de outra banca e simulado que não monta. Quando um pacote listar os temas, a regra dos 70% volta a valer para ele. Pendente: gerar `temasDoEdital` dos concursos novos a partir do conteúdo programático.
+
+## D82: autorais no estilo da banca para cargo sem volume, em todo concurso (18/12/2026)
+
+Regra do dono para todas as bancas: quando um cargo não alcança 200 questões da profissão só com provas da banca do concurso (D58), ele é completado com **questões autorais do Fuse Aprova**, escritas no estilo da banca e baseadas em fontes reais (legislação, conteúdo programático do edital, doutrina), como nas lacunas de Palmital. A autoral nunca é atribuída à banca nem a uma prova real; fica marcada como própria. Primeiro caso previsto: Cascavel-PR (FAFIPA), quando sair o edital.
+
+## D84: vendas avisadas ao Meta pela central do painel (18/12/2026, decisão do dono)
+- **Problema:** em 30 dias, R$ 570 em "turbinar post" com objetivo de cliques e nenhuma compra registrada no Meta. Sem saber quem compra, o Meta entrega para quem clica.
+- **Como fica:** no cadastro e no pagamento confirmado (só a marca Fuse Aprova), a API avisa a central de vendas do painel de campanhas (`POST /campanhas/api/vendas/evento`) com a chave do MCP do painel (`CAMPANHAS_MCP_CHAVE`). É o painel que repassa ao Meta pela API de Conversões, com e-mail, celular e id criptografados (SHA-256). Nada roda no navegador do aluno: não há pixel no site.
+- **Atribuição:** o site guarda o `fbclid` (formato fbc) e o `utm_campaign` do link do anúncio por 28 dias (`apps/web/src/app/origemAnuncio.ts`), e o cadastro leva os dois. A compra herda a campanha do cadastro do mesmo aluno, no painel.
+- **Falhas:** o aviso sai sem esperar. Faz 3 tentativas e depois vai para o log; nunca atrasa nem derruba o cadastro ou o pagamento. O mesmo `event_id` (`cadastro-<usuário>`, `compra-<pedido>`) não conta duas vezes.
+- **Campanhas:** são criadas pelo painel sempre pausadas, com teto de R$ 50/dia, e só são ativadas com o ok do dono. Otimizam para cadastro até haver 10 a 15 compras por semana; depois, para compra.

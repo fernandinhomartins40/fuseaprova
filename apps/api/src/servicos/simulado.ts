@@ -144,10 +144,11 @@ export async function planoDoSimulado(
   edital: boolean,
   evitar?: ReadonlySet<string>,
 ) {
+  // D52: lei de outra cidade e autoral de outro cargo (o foco usa o mesmo conjunto).
+  const foraDoCargo = await assuntosForaDoCargo(db, cargo.concursoId, cargo.nome);
   const fora = [
     ...(edital && concurso ? await assuntosForaDoEdital(db, concurso.id) : []),
-    // D52: lei de outra cidade e autoral de outro cargo.
-    ...(await assuntosForaDoCargo(db, cargo.concursoId, cargo.nome)),
+    ...foraDoCargo,
   ];
   const dist = edital
     ? cargo.distribuicao
@@ -189,7 +190,7 @@ export async function planoDoSimulado(
   const daProfissaoPorLista = await questoesNasOutrasProvas(db, listaProvas);
   const daProfissao = (c: (typeof cands)[number]) =>
     c.prova === null || provas.has(c.prova) || daProfissaoPorLista.has(c.id);
-  const foco = await focoDoCargo(db, cargo, edital);
+  const foco = await focoDoCargo(db, cargo, edital, foraDoCargo);
   const [familia, daFamilia, comuns] = [
     new Set(foco?.familia),
     new Set(foco?.temasDaFamilia),
