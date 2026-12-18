@@ -53,6 +53,7 @@ import { PACOTE_SANTANA_DO_ACARAU_2026 } from './santanaDoAcarau2026/pacote.js';
 import { PACOTE_GURJAO_2026 } from './gurjao2026/pacote.js';
 import { PACOTE_PIRATINI_2026 } from './piratini2026/pacote.js';
 import { PACOTE_FURB_2026 } from './furb2026/pacote.js';
+import { PACOTE_IMA_SC_2026 } from './imaSc2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -108,6 +109,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_GURJAO_2026,
   PACOTE_PIRATINI_2026,
   PACOTE_FURB_2026,
+  PACOTE_IMA_SC_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */
