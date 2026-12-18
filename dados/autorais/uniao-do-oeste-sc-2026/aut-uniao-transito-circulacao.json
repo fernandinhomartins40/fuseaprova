@@ -1,0 +1,1648 @@
+{
+  "assunto": "aut-uniao-transito-circulacao",
+  "nome": "Trânsito: Sistema Nacional de Trânsito, sinalização e normas de circulação",
+  "cargos": [
+    7,
+    12,
+    13,
+    14
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro (Lei nº 9.503/1997), o órgão máximo normativo e coordenador do Sistema Nacional de Trânsito é o:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Departamento Estadual de Trânsito (Detran)."
+        },
+        {
+          "letra": "B",
+          "texto": "Conselho Nacional de Trânsito (Contran)."
+        },
+        {
+          "letra": "C",
+          "texto": "Conselho Estadual de Trânsito (Cetran)."
+        },
+        {
+          "letra": "D",
+          "texto": "Junta Administrativa de Recursos de Infrações (Jari)."
+        },
+        {
+          "letra": "E",
+          "texto": "Departamento Nacional de Infraestrutura de Transportes (DNIT)."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 7º, I, do CTB coloca o Contran como coordenador do Sistema Nacional de Trânsito e órgão máximo normativo. Os Cetrans e o Contrandife são normativos, consultivos e coordenadores nos Estados e no DF; as Jaris julgam recursos contra penalidades.",
+      "aula": {
+        "titulo": "Sistema Nacional de Trânsito (art. 7º)",
+        "texto": "O SNT é formado por: **Contran** (máximo normativo e coordenador), **Cetran** e **Contrandife** (estaduais e do DF), **órgãos executivos de trânsito** (Senatran, Detrans, órgãos municipais), **órgãos executivos rodoviários** (DNIT, DERs), **PRF**, **Polícias Militares** e **Jaris**.",
+        "exemplos": [],
+        "macete": "Contran manda nas normas; Jari julga recursos.",
+        "atencao": "O Detran é órgão executivo estadual, e não normativo."
+      },
+      "dica": "É um conselho nacional.",
+      "dicaBolso": "Contran: órgão máximo normativo do SNT.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 7º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, junto a cada órgão ou entidade executivos de trânsito ou rodoviário funcionarão as Juntas Administrativas de Recursos de Infrações (Jari), órgãos colegiados responsáveis por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "emitir a Carteira Nacional de Habilitação."
+        },
+        {
+          "letra": "B",
+          "texto": "julgar os recursos interpostos contra penalidades por eles impostas."
+        },
+        {
+          "letra": "C",
+          "texto": "elaborar o Código de Trânsito."
+        },
+        {
+          "letra": "D",
+          "texto": "realizar o policiamento ostensivo de trânsito."
+        },
+        {
+          "letra": "E",
+          "texto": "registrar e licenciar veículos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 16 do CTB diz que junto a cada órgão executivo de trânsito ou rodoviário funcionarão Jaris, órgãos colegiados responsáveis pelo julgamento dos recursos interpostos contra penalidades por eles impostas.",
+      "aula": {
+        "titulo": "Jari (art. 16)",
+        "texto": "A **Jari** julga, em **primeira instância administrativa**, os **recursos contra penalidades** aplicadas pelo órgão junto ao qual funciona. Da decisão da Jari cabe recurso ao **Cetran** (ou Contrandife) nas infrações de competência estadual e municipal.",
+        "exemplos": [],
+        "macete": "Jari = Julga Recurso de Infração.",
+        "atencao": "A Jari não emite documentos nem fiscaliza."
+      },
+      "dica": "O nome do órgão já diz sua função.",
+      "dicaBolso": "Jari: julga recursos contra penalidades.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 14, V, e 16 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, os sinais de trânsito classificam-se em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas verticais e horizontais."
+        },
+        {
+          "letra": "B",
+          "texto": "verticais, horizontais, dispositivos de sinalização auxiliar, luminosos, sonoros e gestos do agente de trânsito e do condutor."
+        },
+        {
+          "letra": "C",
+          "texto": "somente luminosos e sonoros."
+        },
+        {
+          "letra": "D",
+          "texto": "placas, buzinas e faróis, exclusivamente."
+        },
+        {
+          "letra": "E",
+          "texto": "oficiais e particulares."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 87 do CTB classifica os sinais de trânsito em verticais, horizontais, dispositivos de sinalização auxiliar, luminosos, sonoros e gestos do agente de trânsito e do condutor.",
+      "aula": {
+        "titulo": "Tipos de sinalização (art. 87)",
+        "texto": "São **seis** grupos: **verticais** (placas), **horizontais** (pintura no pavimento), **dispositivos auxiliares** (cones, tachões), **luminosos** (semáforos), **sonoros** (apitos) e **gestos** do agente e do condutor.",
+        "exemplos": [],
+        "macete": "VHALSG: Vertical, Horizontal, Auxiliar, Luminoso, Sonoro, Gesto.",
+        "atencao": "O gesto do condutor também é sinal de trânsito."
+      },
+      "dica": "A lista é ampla e inclui gestos.",
+      "dicaBolso": "Sinais: verticais, horizontais, auxiliares, luminosos, sonoros e gestos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 87 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na sinalização vertical, as placas de regulamentação têm, em regra, a forma circular, com fundo branco e orla vermelha. Constituem exceções a essa forma as placas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "\"Proibido estacionar\" e \"Proibido parar\"."
+        },
+        {
+          "letra": "B",
+          "texto": "\"Parada obrigatória\" (octogonal) e \"Dê a preferência\" (triangular)."
+        },
+        {
+          "letra": "C",
+          "texto": "\"Velocidade máxima\" e \"Sentido proibido\"."
+        },
+        {
+          "letra": "D",
+          "texto": "\"Proibido ultrapassar\" e \"Proibido virar à esquerda\"."
+        },
+        {
+          "letra": "E",
+          "texto": "todas as placas de regulamentação são circulares, sem exceção."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Pelo Manual Brasileiro de Sinalização de Trânsito (Volume I, Contran), as placas de regulamentação são circulares, exceto a R-1 (Parada obrigatória), octogonal vermelha, e a R-2 (Dê a preferência), triangular com vértice para baixo. As de advertência são, em regra, quadradas com diagonal vertical (losango), amarelas.",
+      "aula": {
+        "titulo": "Formas das placas",
+        "texto": "**Regulamentação**: **círculo** branco com borda vermelha (exceções: **PARE octogonal** e **Dê a preferência triangular**). **Advertência**: **losango amarelo**. **Indicação**: **retangular**, com cores variadas.",
+        "exemplos": [],
+        "macete": "Círculo manda, losango avisa, retângulo informa.",
+        "atencao": "Desobedecer placa de regulamentação é infração; a de advertência alerta para perigo."
+      },
+      "dica": "São as duas placas mais conhecidas do cruzamento.",
+      "dicaBolso": "Exceções circulares: PARE (octógono) e Dê a preferência (triângulo).",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual Brasileiro de Sinalização de Trânsito, Volume I (Contran); CTB, Anexo II (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "As placas de advertência têm por finalidade alertar os usuários da via para condições potencialmente perigosas. Em regra, essas placas têm:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "forma circular, fundo branco e orla vermelha."
+        },
+        {
+          "letra": "B",
+          "texto": "forma quadrada, posicionada com uma das diagonais na vertical (losango), com fundo amarelo e símbolos pretos."
+        },
+        {
+          "letra": "C",
+          "texto": "forma retangular, fundo azul."
+        },
+        {
+          "letra": "D",
+          "texto": "forma octogonal, fundo vermelho."
+        },
+        {
+          "letra": "E",
+          "texto": "forma triangular, fundo verde."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Segundo o Manual Brasileiro de Sinalização de Trânsito (Volume II, Contran), as placas de advertência têm, em regra, forma quadrada com uma diagonal na vertical, fundo amarelo, orla e símbolos pretos. Exemplos: curva acentuada, pista escorregadia, área escolar.",
+      "aula": {
+        "titulo": "Placas de advertência",
+        "texto": "**Advertência**: losango (quadrado com diagonal vertical), **fundo amarelo**, símbolo **preto**. **Avisam perigo** à frente (curva, lombada, animais, escola). As de **obras** usam fundo **laranja**.",
+        "exemplos": [],
+        "macete": "Amarelo é atenção.",
+        "atencao": "A placa de advertência não proíbe; ela alerta."
+      },
+      "dica": "Pense na cor que significa atenção.",
+      "dicaBolso": "Advertência: losango amarelo com símbolo preto.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual Brasileiro de Sinalização de Trânsito, Volume II (Contran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a sinalização horizontal regulamentada pelo Contran, as linhas que separam fluxos de sentidos opostos são da cor:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "branca."
+        },
+        {
+          "letra": "B",
+          "texto": "amarela."
+        },
+        {
+          "letra": "C",
+          "texto": "azul."
+        },
+        {
+          "letra": "D",
+          "texto": "vermelha."
+        },
+        {
+          "letra": "E",
+          "texto": "verde."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Pelo Manual Brasileiro de Sinalização de Trânsito (Volume IV), as linhas amarelas separam fluxos de sentidos opostos; as brancas separam fluxos de mesmo sentido e delimitam bordos e faixas de pedestres. A linha contínua proíbe a ultrapassagem e a transposição; a seccionada (tracejada) permite, quando seguro.",
+      "aula": {
+        "titulo": "Linhas no pavimento",
+        "texto": "**Amarela**: separa **sentidos opostos**. **Branca**: separa faixas do **mesmo sentido**. **Contínua**: **proíbe** ultrapassar ou transpor. **Tracejada**: **permite**, com segurança.",
+        "exemplos": [],
+        "macete": "Amarela = contramão do outro lado.",
+        "atencao": "Linha dupla contínua amarela: ninguém ultrapassa, nos dois sentidos."
+      },
+      "dica": "Pense no meio de uma rodovia de mão dupla.",
+      "dicaBolso": "Linha amarela separa sentidos opostos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual Brasileiro de Sinalização de Trânsito, Volume IV (Contran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, a ordem de prevalência da sinalização é a seguinte:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "placas, semáforo, agente de trânsito."
+        },
+        {
+          "letra": "B",
+          "texto": "ordens do agente de trânsito sobre as normas de circulação e outros sinais; indicações do semáforo sobre os demais sinais; indicações dos sinais sobre as demais normas de trânsito."
+        },
+        {
+          "letra": "C",
+          "texto": "semáforo, agente de trânsito, placas."
+        },
+        {
+          "letra": "D",
+          "texto": "normas gerais de circulação sobre todos os sinais."
+        },
+        {
+          "letra": "E",
+          "texto": "as placas sempre prevalecem sobre o agente."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 89 do CTB fixa a prevalência: ordens do agente de trânsito sobre as normas de circulação e outros sinais; indicações do semáforo sobre os demais sinais; indicações dos sinais sobre as demais normas de trânsito.",
+      "aula": {
+        "titulo": "Prevalência dos sinais (art. 89)",
+        "texto": "**1º** ordens do **agente**; **2º** **semáforo**; **3º** demais **sinais**; **4º** **normas gerais** de circulação.",
+        "exemplos": [],
+        "macete": "Gente > luz > placa > regra.",
+        "atencao": "O agente prevalece até sobre o semáforo."
+      },
+      "dica": "Quem está presente no local decide.",
+      "dicaBolso": "Agente > semáforo > sinais > normas.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 89 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Pelos gestos de agentes de autoridade de trânsito previstos no Anexo II do CTB, o braço levantado verticalmente, com a palma da mão para a frente, significa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "siga em frente."
+        },
+        {
+          "letra": "B",
+          "texto": "ordem de parada obrigatória para todos os veículos."
+        },
+        {
+          "letra": "C",
+          "texto": "diminua a marcha."
+        },
+        {
+          "letra": "D",
+          "texto": "vire à esquerda."
+        },
+        {
+          "letra": "E",
+          "texto": "estacione no acostamento."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Pelo Anexo II do CTB, o braço levantado verticalmente, com a palma da mão para a frente, é ordem de parada obrigatória para todos os veículos. Quando executada em interseções, os veículos que já se encontrem nela não são obrigados a parar.",
+      "aula": {
+        "titulo": "Gestos do agente de trânsito",
+        "texto": "**Braço levantado verticalmente**: **pare** (todos). **Braços estendidos horizontalmente**: pare quem vem das direções que cortam os braços. **Braço estendido com movimento de cima para baixo**: **diminua a velocidade**.",
+        "exemplos": [],
+        "macete": "Mão para cima = parede: pare.",
+        "atencao": "Os gestos do agente prevalecem sobre o semáforo."
+      },
+      "dica": "A palma da mão voltada para você sugere parada.",
+      "dicaBolso": "Braço erguido do agente: parada obrigatória.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), Anexo II, gestos do agente (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Os sinais sonoros emitidos pelo agente de trânsito com apito, conforme o Anexo II do CTB, têm os seguintes significados:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "um silvo breve: siga; dois silvos breves: pare; um silvo longo: diminua a marcha."
+        },
+        {
+          "letra": "B",
+          "texto": "um silvo breve: pare; dois silvos breves: siga; um silvo longo: acelere."
+        },
+        {
+          "letra": "C",
+          "texto": "um silvo longo: siga; dois silvos longos: estacione."
+        },
+        {
+          "letra": "D",
+          "texto": "qualquer silvo significa pare."
+        },
+        {
+          "letra": "E",
+          "texto": "apito não é sinal de trânsito."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Pelo Anexo II do CTB: um silvo breve significa \"siga\"; dois silvos breves, \"pare\"; um silvo longo, \"diminua a marcha\". Os sinais sonoros só devem ser usados em conjunto com os gestos dos agentes.",
+      "aula": {
+        "titulo": "Sinais sonoros (apito)",
+        "texto": "**1 silvo breve**: **siga**. **2 silvos breves**: **pare**. **1 silvo longo**: **diminua a marcha**. O apito acompanha os gestos do agente.",
+        "exemplos": [],
+        "macete": "Um curto, vai; dois curtos, para; um longo, devagar.",
+        "atencao": "O apito é sinal sonoro previsto no CTB."
+      },
+      "dica": "O número de silvos muda o comando.",
+      "dicaBolso": "Um silvo breve: siga; dois breves: pare; longo: diminua.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), Anexo II, sinais sonoros (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo os gestos de condutores previstos no Anexo II do CTB, o braço esquerdo do condutor estendido horizontalmente, para fora do veículo, indica que ele vai:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dobrar à direita."
+        },
+        {
+          "letra": "B",
+          "texto": "dobrar à esquerda."
+        },
+        {
+          "letra": "C",
+          "texto": "parar imediatamente."
+        },
+        {
+          "letra": "D",
+          "texto": "acelerar."
+        },
+        {
+          "letra": "E",
+          "texto": "estacionar do lado esquerdo."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Pelo Anexo II do CTB: braço esquerdo estendido horizontalmente indica dobrar à esquerda; braço esquerdo dobrado para cima indica dobrar à direita; braço esquerdo estendido para baixo, com movimentos verticais, indica diminuir a marcha ou parar.",
+      "aula": {
+        "titulo": "Gestos do condutor",
+        "texto": "**Braço esquerdo esticado na horizontal**: **à esquerda**. **Braço esquerdo dobrado para cima**: **à direita**. **Braço esquerdo para baixo, subindo e descendo**: **diminuir a marcha ou parar**.",
+        "exemplos": [],
+        "macete": "Aponta para onde vai; para cima é o outro lado.",
+        "atencao": "O gesto é feito com o braço esquerdo, para fora da janela do motorista."
+      },
+      "dica": "O braço aponta para a direção da manobra.",
+      "dicaBolso": "Braço esquerdo esticado: vai virar à esquerda.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), Anexo II, gestos do condutor (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, a circulação far-se-á, em regra:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pelo lado esquerdo da via, admitindo-se exceções devidamente sinalizadas."
+        },
+        {
+          "letra": "B",
+          "texto": "pelo lado direito da via, admitindo-se as exceções devidamente sinalizadas."
+        },
+        {
+          "letra": "C",
+          "texto": "pelo centro da via, sempre."
+        },
+        {
+          "letra": "D",
+          "texto": "pelo acostamento, em rodovias."
+        },
+        {
+          "letra": "E",
+          "texto": "livremente, sem lado definido."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 29, I, do CTB diz que a circulação far-se-á pelo lado direito da via, admitindo-se as exceções devidamente sinalizadas.",
+      "aula": {
+        "titulo": "Mão de direção (art. 29, I)",
+        "texto": "No Brasil, circula-se **pelo lado direito** da via. Exceções só com **sinalização**. A **ultrapassagem** é feita, em regra, **pela esquerda**.",
+        "exemplos": [],
+        "macete": "Anda pela direita, ultrapassa pela esquerda.",
+        "atencao": "O acostamento não é faixa de circulação."
+      },
+      "dica": "É a mão de direção do Brasil.",
+      "dicaBolso": "Circulação pela direita; ultrapassagem pela esquerda.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 29, I e IX (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, o condutor deverá guardar distância de segurança lateral e frontal entre o seu e os demais veículos, bem como em relação ao bordo da pista, considerando-se, no momento:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas a cor do veículo."
+        },
+        {
+          "letra": "B",
+          "texto": "a velocidade e as condições do local, da circulação, do veículo e as condições climáticas."
+        },
+        {
+          "letra": "C",
+          "texto": "somente o horário."
+        },
+        {
+          "letra": "D",
+          "texto": "a marca do veículo da frente."
+        },
+        {
+          "letra": "E",
+          "texto": "o número de passageiros."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 29, II, do CTB exige distância de segurança lateral e frontal, considerando a velocidade e as condições do local, da circulação, do veículo e as condições climáticas.",
+      "aula": {
+        "titulo": "Distância de segurança (art. 29, II)",
+        "texto": "A distância de segurança **não é fixa**: depende da **velocidade**, do **local**, da **circulação**, do **veículo** e do **clima**. Deixar de guardá-la é infração grave (art. 192).",
+        "exemplos": [],
+        "macete": "Mais rápido ou mais molhado: mais distância.",
+        "atencao": "Em chuva, a distância deve aumentar."
+      },
+      "dica": "A lei lista vários fatores.",
+      "dicaBolso": "Distância segura conforme velocidade, local, veículo e clima.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 29, II, e 192 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, em local não sinalizado, tem preferência de passagem, no caso de rotatória:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o veículo que vier pela direita."
+        },
+        {
+          "letra": "B",
+          "texto": "aquele que estiver circulando por ela."
+        },
+        {
+          "letra": "C",
+          "texto": "o veículo maior."
+        },
+        {
+          "letra": "D",
+          "texto": "o que estiver entrando na rotatória."
+        },
+        {
+          "letra": "E",
+          "texto": "o veículo de transporte de carga."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 29, III, b, do CTB dá preferência, no caso de rotatória, a quem estiver circulando por ela. Nos demais casos sem sinalização, vale a preferência de quem vem pela direita.",
+      "aula": {
+        "titulo": "Preferência na rotatória",
+        "texto": "Na **rotatória sem sinalização**, a preferência é de **quem já está circulando nela**. Quem vai **entrar**, **espera**.",
+        "exemplos": [],
+        "macete": "Já está girando, tem preferência.",
+        "atencao": "Não aplique a regra da direita na rotatória."
+      },
+      "dica": "Quem está dentro tem preferência.",
+      "dicaBolso": "Rotatória: preferência de quem já circula nela.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 29, III, b (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, quando uma pista de rolamento comportar várias faixas de circulação no mesmo sentido, são as da direita destinadas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "à ultrapassagem e ao deslocamento dos veículos de maior velocidade."
+        },
+        {
+          "letra": "B",
+          "texto": "ao deslocamento dos veículos mais lentos e de maior porte, quando não houver faixa especial a eles destinada."
+        },
+        {
+          "letra": "C",
+          "texto": "exclusivamente às motocicletas."
+        },
+        {
+          "letra": "D",
+          "texto": "ao estacionamento permanente."
+        },
+        {
+          "letra": "E",
+          "texto": "aos veículos oficiais, apenas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 29, IV, do CTB diz que, nas pistas com várias faixas no mesmo sentido, as da direita são destinadas ao deslocamento dos veículos mais lentos e de maior porte, quando não houver faixa especial, e as da esquerda, à ultrapassagem e ao deslocamento dos veículos de maior velocidade.",
+      "aula": {
+        "titulo": "Uso das faixas (art. 29, IV)",
+        "texto": "**Direita**: veículos **mais lentos e maiores** (caminhões, máquinas). **Esquerda**: **ultrapassagem** e veículos **mais rápidos**.",
+        "exemplos": [],
+        "macete": "Lento à direita, rápido à esquerda.",
+        "atencao": "Máquinas agrícolas e de obras, quando autorizadas a circular, ficam à direita."
+      },
+      "dica": "Pense onde o caminhão carregado deve trafegar.",
+      "dicaBolso": "Faixa da direita: veículos lentos e de maior porte.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 29, IV (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, antes de iniciar qualquer manobra que implique um deslocamento lateral, o condutor deverá:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "buzinar longamente."
+        },
+        {
+          "letra": "B",
+          "texto": "indicar seu propósito de forma clara e com a devida antecedência, por meio da luz indicadora de direção de seu veículo ou fazendo gesto convencional de braço."
+        },
+        {
+          "letra": "C",
+          "texto": "acender o farol alto."
+        },
+        {
+          "letra": "D",
+          "texto": "parar o veículo na pista."
+        },
+        {
+          "letra": "E",
+          "texto": "ligar o pisca-alerta."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 35 do CTB determina que, antes de iniciar manobra que implique deslocamento lateral, o condutor indique seu propósito de forma clara e com antecedência, pela luz indicadora de direção (seta) ou por gesto convencional de braço.",
+      "aula": {
+        "titulo": "Sinalizar a manobra (art. 35)",
+        "texto": "Antes de **mudar de faixa, converter ou sair da via**, o condutor **sinaliza com antecedência**: **seta** ou **gesto de braço**. Deixar de sinalizar é **infração grave** (art. 196).",
+        "exemplos": [],
+        "macete": "Vai mudar de lado? Seta antes.",
+        "atencao": "O pisca-alerta não substitui a seta na manobra."
+      },
+      "dica": "O sinal deve vir antes da manobra.",
+      "dicaBolso": "Manobra lateral: seta ou gesto com antecedência.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 35 e 196 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, ao sair da via pelo lado direito (conversão à direita), o condutor deverá:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aproximar-se o máximo possível do eixo central da via."
+        },
+        {
+          "letra": "B",
+          "texto": "aproximar-se o máximo possível do bordo direito da pista e executar sua manobra no menor espaço possível."
+        },
+        {
+          "letra": "C",
+          "texto": "invadir a faixa da esquerda para ganhar espaço."
+        },
+        {
+          "letra": "D",
+          "texto": "parar no meio da via."
+        },
+        {
+          "letra": "E",
+          "texto": "buzinar antes de virar."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 38, I, do CTB determina que, ao sair da via pelo lado direito, o condutor se aproxime o máximo possível do bordo direito da pista e execute a manobra no menor espaço possível. Para sair pela esquerda, ele se aproxima do eixo ou da linha divisória da pista (vias de mão dupla) ou do bordo esquerdo (mão única).",
+      "aula": {
+        "titulo": "Conversões (art. 38)",
+        "texto": "**À direita**: encoste no **bordo direito** e faça a curva no **menor espaço**. **À esquerda**: aproxime-se do **eixo** (mão dupla) ou do **bordo esquerdo** (mão única). Durante a manobra, **dê preferência a pedestres e ciclistas**.",
+        "exemplos": [],
+        "macete": "Vai para a direita? Encoste na direita antes.",
+        "atencao": "O condutor que converte deve ceder passagem a pedestres e ciclistas."
+      },
+      "dica": "O carro deve estar do lado para onde vai virar.",
+      "dicaBolso": "Conversão à direita: encostar no bordo direito.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 38 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, o condutor manterá acesos os faróis do veículo, utilizando luz baixa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas em dias de sol."
+        },
+        {
+          "letra": "B",
+          "texto": "durante a noite e durante o dia nos túneis providos de iluminação pública e nas rodovias de pista simples situadas fora dos perímetros urbanos, quando o veículo não dispuser de luzes de rodagem diurna."
+        },
+        {
+          "letra": "C",
+          "texto": "somente em estradas de terra."
+        },
+        {
+          "letra": "D",
+          "texto": "nunca, pois a luz baixa é proibida."
+        },
+        {
+          "letra": "E",
+          "texto": "apenas em caso de neblina."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 40, I, do CTB, com a redação da Lei 14.071/2020, exige luz baixa à noite e, de dia, nos túneis com iluminação pública e nas rodovias de pista simples fora do perímetro urbano, quando o veículo não tiver luzes de rodagem diurna (DRL).",
+      "aula": {
+        "titulo": "Uso da luz baixa (art. 40, I)",
+        "texto": "**Luz baixa**: **à noite**; **de dia** em **túneis iluminados** e em **rodovias de pista simples** fora da cidade, se o veículo **não tiver luz de rodagem diurna (DRL)**.",
+        "exemplos": [],
+        "macete": "Pista simples na estrada, de dia: farol baixo ou DRL.",
+        "atencao": "A regra da rodovia vale só para pista simples, fora do perímetro urbano."
+      },
+      "dica": "A Lei 14.071/2020 limitou a regra às pistas simples.",
+      "dicaBolso": "Luz baixa de dia: túnel e rodovia de pista simples (sem DRL).",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 40, I (Lei nº 14.071/2020) (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, o uso de luz alta (farol alto) é proibido:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "em vias não iluminadas, sem outros veículos."
+        },
+        {
+          "letra": "B",
+          "texto": "em vias providas de iluminação pública e ao cruzar ou seguir outro veículo."
+        },
+        {
+          "letra": "C",
+          "texto": "em rodovias à noite, em qualquer situação."
+        },
+        {
+          "letra": "D",
+          "texto": "em dias de chuva."
+        },
+        {
+          "letra": "E",
+          "texto": "em nenhuma situação."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 40, II, do CTB proíbe a luz alta nas vias com iluminação pública e ao cruzar ou seguir outro veículo, para não ofuscar os demais condutores. A troca rápida entre luz baixa e alta, por curto período, serve para indicar a intenção de ultrapassar ou alertar para risco (art. 40, III).",
+      "aula": {
+        "titulo": "Luz alta (art. 40, II)",
+        "texto": "**Luz alta** só em via **sem iluminação** e **sem** outro veículo à frente ou vindo em sentido contrário. É **proibida** em via **iluminada** e ao **cruzar** ou **seguir** outro veículo.",
+        "exemplos": [],
+        "macete": "Viu carro? Baixa o farol.",
+        "atencao": "O ofuscamento é uma das causas de acidentes à noite."
+      },
+      "dica": "A luz alta ofusca os outros motoristas.",
+      "dicaBolso": "Farol alto proibido em via iluminada e perto de outros veículos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 40, II e III (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, o condutor de veículo só poderá fazer uso de buzina, desde que em toque breve, nas seguintes situações:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "para cumprimentar amigos."
+        },
+        {
+          "letra": "B",
+          "texto": "para fazer as advertências necessárias a fim de evitar acidentes e, fora das áreas urbanas, quando for conveniente advertir a um condutor que se tem o propósito de ultrapassá-lo."
+        },
+        {
+          "letra": "C",
+          "texto": "a qualquer hora, sem restrição."
+        },
+        {
+          "letra": "D",
+          "texto": "para apressar o veículo da frente no semáforo."
+        },
+        {
+          "letra": "E",
+          "texto": "somente entre 22h e 6h."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 41 do CTB permite a buzina, em toque breve, para advertências que evitem acidentes e, fora das áreas urbanas, para avisar que se pretende ultrapassar. Usar buzina entre as 22h e as 6h é infração leve (art. 227, IV).",
+      "aula": {
+        "titulo": "Uso da buzina (art. 41)",
+        "texto": "Buzina: **toque breve**, para **evitar acidente** ou, **fora da cidade**, avisar a **ultrapassagem**. Proibida de forma prolongada, entre **22h e 6h** e em locais e horários proibidos pela sinalização.",
+        "exemplos": [],
+        "macete": "Buzina é aviso de perigo, não cumprimento.",
+        "atencao": "Buzinar entre 22h e 6h é infração."
+      },
+      "dica": "O uso é restrito à segurança.",
+      "dicaBolso": "Buzina: toque breve, só para evitar acidente ou avisar ultrapassagem.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 41 e 227 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, onde não existir sinalização regulamentadora, a velocidade máxima permitida nas vias rurais do tipo rodovia de pista dupla, para automóveis, camionetas e motocicletas, é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "80 km/h."
+        },
+        {
+          "letra": "B",
+          "texto": "90 km/h."
+        },
+        {
+          "letra": "C",
+          "texto": "100 km/h."
+        },
+        {
+          "letra": "D",
+          "texto": "110 km/h."
+        },
+        {
+          "letra": "E",
+          "texto": "120 km/h."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 61, § 1º, II, do CTB (redação da Lei 13.281/2016) fixa, nas rodovias de pista dupla, 110 km/h para automóveis, camionetas e motocicletas e 90 km/h para os demais veículos; nas de pista simples, 100 km/h e 90 km/h; nas estradas (rurais não pavimentadas), 60 km/h.",
+      "aula": {
+        "titulo": "Velocidades em vias rurais (art. 61)",
+        "texto": "**Rodovia pista dupla**: **110** (carro, camioneta, moto) e **90** (demais). **Rodovia pista simples**: **100** e **90**. **Estrada** (não pavimentada): **60** km/h.",
+        "exemplos": [],
+        "macete": "Dupla 110, simples 100, estrada 60; pesados 90.",
+        "atencao": "Caminhões e ônibus têm 90 km/h nas duas rodovias."
+      },
+      "dica": "Pista dupla tem o maior limite.",
+      "dicaBolso": "Rodovia de pista dupla: 110 km/h para carros.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 61, § 1º, II (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, nas vias rurais não pavimentadas (estradas), onde não houver sinalização, a velocidade máxima é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "30 km/h."
+        },
+        {
+          "letra": "B",
+          "texto": "40 km/h."
+        },
+        {
+          "letra": "C",
+          "texto": "60 km/h."
+        },
+        {
+          "letra": "D",
+          "texto": "80 km/h."
+        },
+        {
+          "letra": "E",
+          "texto": "90 km/h."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 61, § 1º, II, c, do CTB fixa 60 km/h nas estradas (vias rurais não pavimentadas), quando não houver sinalização regulamentadora.",
+      "aula": {
+        "titulo": "Velocidade nas estradas de terra",
+        "texto": "Na **estrada** (via rural **não pavimentada**), sem placa, o limite é **60 km/h**. A velocidade deve ser ainda menor quando as condições da via exigirem.",
+        "exemplos": [],
+        "macete": "Estrada de terra: 60.",
+        "atencao": "Estrada é diferente de rodovia: rodovia é pavimentada."
+      },
+      "dica": "É o limite da via rural mais simples.",
+      "dicaBolso": "Estrada não pavimentada: 60 km/h.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 60, II, b, e art. 61, § 1º, II, c (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, as vias abertas à circulação, de acordo com sua utilização, classificam-se em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "urbanas (de trânsito rápido, arterial, coletora e local) e rurais (rodovias e estradas)."
+        },
+        {
+          "letra": "B",
+          "texto": "federais e estaduais, apenas."
+        },
+        {
+          "letra": "C",
+          "texto": "públicas e privadas."
+        },
+        {
+          "letra": "D",
+          "texto": "pavimentadas e de terra, exclusivamente."
+        },
+        {
+          "letra": "E",
+          "texto": "largas e estreitas."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 60 do CTB classifica as vias abertas à circulação em urbanas (de trânsito rápido, arterial, coletora e local) e rurais (rodovias e estradas).",
+      "aula": {
+        "titulo": "Classificação das vias (art. 60)",
+        "texto": "**Urbanas**: **trânsito rápido** (sem semáforo nem acesso direto a lotes), **arterial** (com semáforos, liga regiões), **coletora** (distribui o trânsito) e **local** (acesso a áreas restritas). **Rurais**: **rodovias** (pavimentadas) e **estradas** (não pavimentadas).",
+        "exemplos": [],
+        "macete": "Urbana: rápida, arterial, coletora, local. Rural: rodovia e estrada.",
+        "atencao": "Rodovia é pavimentada; estrada não."
+      },
+      "dica": "Primeiro separe urbano e rural.",
+      "dicaBolso": "Vias urbanas (4 tipos) e rurais (rodovias e estradas).",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 60 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, o trânsito de veículos sobre passeios, calçadas e nos acostamentos só poderá ocorrer:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sempre que houver congestionamento."
+        },
+        {
+          "letra": "B",
+          "texto": "para que se adentre ou se saia dos imóveis ou áreas especiais de estacionamento."
+        },
+        {
+          "letra": "C",
+          "texto": "em horários noturnos."
+        },
+        {
+          "letra": "D",
+          "texto": "para ultrapassar veículos lentos."
+        },
+        {
+          "letra": "E",
+          "texto": "livremente, para motocicletas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 29, V, do CTB permite o trânsito de veículos sobre passeios, calçadas e acostamentos só para entrar ou sair dos imóveis ou de áreas especiais de estacionamento.",
+      "aula": {
+        "titulo": "Calçada e acostamento (art. 29, V)",
+        "texto": "Veículo **não circula** na **calçada** nem no **acostamento**, **salvo** para **entrar ou sair de imóveis** ou de áreas de estacionamento.",
+        "exemplos": [],
+        "macete": "Calçada é do pedestre; acostamento é para emergência.",
+        "atencao": "Usar o acostamento para ultrapassar é infração."
+      },
+      "dica": "O uso é excepcional e curto.",
+      "dicaBolso": "Calçada e acostamento: só para entrar ou sair de imóvel.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 29, V (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, nas interseções e suas proximidades, o condutor não poderá efetuar ultrapassagem. Também é proibido ultrapassar, entre outros casos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "em vias com duplo sentido de direção e pista única, nos trechos em curvas e em aclives sem visibilidade suficiente, nas passagens de nível, nas pontes e viadutos e nas travessias de pedestres, exceto quando houver sinalização permitindo."
+        },
+        {
+          "letra": "B",
+          "texto": "em retas com boa visibilidade e linha tracejada."
+        },
+        {
+          "letra": "C",
+          "texto": "em rodovias de pista dupla, sempre."
+        },
+        {
+          "letra": "D",
+          "texto": "de veículos lentos em subidas com faixa adicional."
+        },
+        {
+          "letra": "E",
+          "texto": "de bicicletas, em qualquer situação."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 32 proíbe ultrapassar nas interseções e proximidades, e o art. 33 proíbe, nas vias de duplo sentido e pista única, ultrapassar nas curvas e aclives sem visibilidade, nas passagens de nível, nas pontes e viadutos e nas travessias de pedestres, salvo sinalização que permita.",
+      "aula": {
+        "titulo": "Onde não ultrapassar (arts. 32 e 33)",
+        "texto": "É proibido ultrapassar: em **interseções**, em **curvas e aclives sem visibilidade**, em **passagens de nível**, em **pontes e viadutos** e em **travessias de pedestres** (salvo sinalização permitindo).",
+        "exemplos": [],
+        "macete": "Sem visão, sem ultrapassagem.",
+        "atencao": "Ultrapassar pela contramão em local proibido é infração gravíssima."
+      },
+      "dica": "Pense em locais sem visibilidade ou estreitos.",
+      "dicaBolso": "Proibido ultrapassar em curvas, pontes, cruzamentos e faixas de pedestres.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 32 e 33 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, o condutor que for ultrapassado deverá:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "acelerar para impedir a ultrapassagem."
+        },
+        {
+          "letra": "B",
+          "texto": "deslocar-se, se estiver circulando pela faixa da esquerda, para a faixa da direita, sem acelerar a marcha."
+        },
+        {
+          "letra": "C",
+          "texto": "frear bruscamente."
+        },
+        {
+          "letra": "D",
+          "texto": "acender o farol alto."
+        },
+        {
+          "letra": "E",
+          "texto": "buzinar continuamente."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 30 do CTB determina que todo condutor, ao perceber que outro que o segue tem o propósito de ultrapassá-lo, deverá, se estiver na faixa da esquerda, deslocar-se para a da direita, sem acelerar a marcha; e, nas vias de faixa única, manter-se do lado direito, sem acelerar.",
+      "aula": {
+        "titulo": "Quem é ultrapassado (art. 30)",
+        "texto": "Quem está sendo **ultrapassado** **não acelera** e, se estiver na esquerda, **vai para a direita**. Em faixa única, **mantém-se à direita**.",
+        "exemplos": [],
+        "macete": "Está sendo ultrapassado? Não acelere.",
+        "atencao": "Acelerar durante a ultrapassagem de outro veículo é infração."
+      },
+      "dica": "A lei quer facilitar a ultrapassagem segura.",
+      "dicaBolso": "Sendo ultrapassado: não acelerar e ficar à direita.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 30 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, a velocidade mínima de circulação em uma via é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "igual a 30 km/h em qualquer via."
+        },
+        {
+          "letra": "B",
+          "texto": "a metade da velocidade máxima estabelecida, respeitadas as condições operacionais de trânsito e da via."
+        },
+        {
+          "letra": "C",
+          "texto": "igual à velocidade máxima menos 10 km/h."
+        },
+        {
+          "letra": "D",
+          "texto": "inexistente, pois o CTB não prevê velocidade mínima."
+        },
+        {
+          "letra": "E",
+          "texto": "60 km/h em todas as vias."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 62 do CTB diz que a velocidade mínima não poderá ser inferior à metade da velocidade máxima estabelecida, respeitadas as condições operacionais de trânsito e da via. Transitar abaixo dela é infração média (art. 219).",
+      "aula": {
+        "titulo": "Velocidade mínima (art. 62)",
+        "texto": "A **velocidade mínima** é a **metade da máxima** da via, respeitadas as condições do trânsito e da via. Andar abaixo dela, sem motivo, é **infração média** (art. 219).",
+        "exemplos": [],
+        "macete": "Mínima = máxima ÷ 2.",
+        "atencao": "Em congestionamento ou mau tempo, andar devagar não é infração."
+      },
+      "dica": "Faça a conta com a máxima da via.",
+      "dicaBolso": "Velocidade mínima: metade da máxima.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 62 e 219 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, os veículos que se deslocam sobre trilhos terão preferência de passagem sobre os demais, respeitadas as normas de circulação. Já o pedestre, nas faixas a ele destinadas, terá:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "nenhuma prioridade."
+        },
+        {
+          "letra": "B",
+          "texto": "prioridade de passagem, exceto nos locais com sinalização semafórica, onde deverão ser respeitadas as disposições do CTB."
+        },
+        {
+          "letra": "C",
+          "texto": "prioridade apenas à noite."
+        },
+        {
+          "letra": "D",
+          "texto": "prioridade somente se for idoso."
+        },
+        {
+          "letra": "E",
+          "texto": "obrigação de aguardar todos os veículos passarem."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 70 do CTB diz que os pedestres que estiverem atravessando a via sobre as faixas delimitadas terão prioridade de passagem, exceto nos locais com sinalização semafórica, onde deverão ser respeitadas as disposições do Código. Deixar de dar preferência ao pedestre na faixa é infração gravíssima (art. 214).",
+      "aula": {
+        "titulo": "Prioridade do pedestre (art. 70)",
+        "texto": "Na **faixa de pedestres sem semáforo**, o pedestre tem **prioridade**. Onde há **semáforo**, valem as indicações dele. Não dar preferência ao pedestre na faixa é **gravíssima**.",
+        "exemplos": [],
+        "macete": "Faixa sem semáforo: pedestre primeiro.",
+        "atencao": "Os veículos sobre trilhos têm preferência sobre os demais veículos (art. 29, XII)."
+      },
+      "dica": "O CTB protege o mais vulnerável.",
+      "dicaBolso": "Pedestre na faixa sem semáforo tem prioridade.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 29, XII, 70 e 214 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, o uso do cinto de segurança é obrigatório:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas para o condutor, nas rodovias."
+        },
+        {
+          "letra": "B",
+          "texto": "para condutor e passageiros em todas as vias do território nacional, salvo em situações regulamentadas pelo Contran."
+        },
+        {
+          "letra": "C",
+          "texto": "somente nas vias urbanas."
+        },
+        {
+          "letra": "D",
+          "texto": "apenas para passageiros do banco da frente."
+        },
+        {
+          "letra": "E",
+          "texto": "somente em viagens com mais de 100 km."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 65 do CTB torna obrigatório o uso do cinto de segurança para condutor e passageiros em todas as vias do território nacional, salvo em situações regulamentadas pelo Contran. Deixar de usar o cinto é infração grave (art. 167).",
+      "aula": {
+        "titulo": "Cinto de segurança (art. 65)",
+        "texto": "Cinto **obrigatório** para **condutor e todos os passageiros**, em **todas as vias**. Infração: **grave**, com **retenção do veículo** até que o cinto seja colocado.",
+        "exemplos": [],
+        "macete": "Entrou no carro, colocou o cinto.",
+        "atencao": "A obrigação vale também para o banco de trás."
+      },
+      "dica": "A regra vale para todos os ocupantes.",
+      "dicaBolso": "Cinto: obrigatório para todos, em todas as vias.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 65 e 167 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, com a redação da Lei nº 14.071/2020, as crianças com idade inferior a 10 (dez) anos que não tenham atingido 1,45 m (um metro e quarenta e cinco centímetros) de altura devem ser transportadas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "no colo de um adulto, no banco da frente."
+        },
+        {
+          "letra": "B",
+          "texto": "nos bancos traseiros, em dispositivo de retenção adequado para cada idade, peso e altura, salvo exceções regulamentadas pelo Contran."
+        },
+        {
+          "letra": "C",
+          "texto": "no banco da frente, sem cinto."
+        },
+        {
+          "letra": "D",
+          "texto": "em qualquer banco, sem dispositivo."
+        },
+        {
+          "letra": "E",
+          "texto": "somente em veículos de transporte escolar."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 64 do CTB, com a redação da Lei 14.071/2020, exige que crianças com menos de 10 anos que não tenham atingido 1,45 m sejam transportadas nos bancos traseiros, em dispositivo de retenção adequado para idade, peso e altura, salvo exceções do Contran. Descumprir é infração gravíssima (art. 168).",
+      "aula": {
+        "titulo": "Transporte de crianças (art. 64)",
+        "texto": "Criança **menor de 10 anos** e **abaixo de 1,45 m**: **banco traseiro** e **dispositivo de retenção** (bebê-conforto, cadeirinha, assento de elevação). Descumprir: **gravíssima**.",
+        "exemplos": [],
+        "macete": "10 anos e 1,45 m: atrás e na cadeirinha.",
+        "atencao": "Os dois critérios contam: idade e altura."
+      },
+      "dica": "A lei usa idade e altura.",
+      "dicaBolso": "Menor de 10 anos e de 1,45 m: banco traseiro com cadeirinha.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 64 e 168 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, transitar em declive com o veículo desligado ou desengrenado (em \"ponto morto\") constitui:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "conduta recomendada para economizar combustível."
+        },
+        {
+          "letra": "B",
+          "texto": "infração de trânsito."
+        },
+        {
+          "letra": "C",
+          "texto": "conduta permitida em estradas de terra."
+        },
+        {
+          "letra": "D",
+          "texto": "obrigação em descidas longas."
+        },
+        {
+          "letra": "E",
+          "texto": "conduta indiferente para o CTB."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 231, IX, do CTB tipifica como infração média transitar com o veículo desligado ou desengrenado, em declive. Na descida, o veículo deve estar engrenado para usar o freio-motor e manter o controle.",
+      "aula": {
+        "titulo": "Ponto morto na descida",
+        "texto": "Descer **desligado** ou **em ponto morto** é **infração média** (art. 231, IX). O certo é descer **engrenado**, usando o **freio-motor**, para não superaquecer os freios.",
+        "exemplos": [],
+        "macete": "Desceu, engatou.",
+        "atencao": "Sem o freio-motor, os freios aquecem e podem falhar."
+      },
+      "dica": "O CTB proíbe essa \"economia\".",
+      "dicaBolso": "Descer em ponto morto: infração.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 231, IX (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, o condutor, ao aproximar-se de qualquer tipo de cruzamento, deverá:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentar a velocidade para passar logo."
+        },
+        {
+          "letra": "B",
+          "texto": "demonstrar prudência especial, transitando em velocidade moderada, de forma que possa deter seu veículo com segurança para dar passagem a pedestre e a veículos que tenham o direito de preferência."
+        },
+        {
+          "letra": "C",
+          "texto": "buzinar continuamente."
+        },
+        {
+          "letra": "D",
+          "texto": "acender o farol alto."
+        },
+        {
+          "letra": "E",
+          "texto": "parar sempre, mesmo com preferência."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 44 do CTB determina que, ao aproximar-se de qualquer tipo de cruzamento, o condutor demonstre prudência especial, em velocidade moderada, de forma que possa deter o veículo com segurança para dar passagem a pedestres e a veículos com preferência.",
+      "aula": {
+        "titulo": "Cruzamentos (art. 44)",
+        "texto": "No **cruzamento**: **prudência especial** e **velocidade moderada**, para poder **parar** e dar passagem a **pedestres** e a quem tem **preferência**.",
+        "exemplos": [],
+        "macete": "Cruzamento: tire o pé.",
+        "atencao": "Mesmo com preferência, o condutor deve ser prudente."
+      },
+      "dica": "O cruzamento é ponto de risco.",
+      "dicaBolso": "Cruzamento: velocidade moderada e prudência.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 44 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, mesmo que a indicação luminosa do semáforo lhe seja favorável, nenhum condutor pode entrar em uma interseção:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "se houver pedestres na calçada."
+        },
+        {
+          "letra": "B",
+          "texto": "se houver possibilidade de ser obrigado a imobilizar o veículo na área do cruzamento, obstruindo ou impedindo a passagem do trânsito transversal."
+        },
+        {
+          "letra": "C",
+          "texto": "durante o dia."
+        },
+        {
+          "letra": "D",
+          "texto": "se o veículo da frente for maior."
+        },
+        {
+          "letra": "E",
+          "texto": "sem buzinar antes."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 45 do CTB diz que, mesmo com o semáforo favorável, nenhum condutor pode entrar em interseção se houver possibilidade de ser obrigado a parar na área do cruzamento, obstruindo a passagem do trânsito transversal.",
+      "aula": {
+        "titulo": "Não bloqueie o cruzamento (art. 45)",
+        "texto": "Mesmo com **sinal verde**, **não entre** no cruzamento se o trânsito à frente estiver parado e você puder **ficar parado sobre ele**, bloqueando quem cruza.",
+        "exemplos": [],
+        "macete": "Verde não é licença para trancar o cruzamento.",
+        "atencao": "Parar o veículo sobre a faixa de pedestres na mudança de sinal é infração."
+      },
+      "dica": "Pense no congestionamento depois do cruzamento.",
+      "dicaBolso": "Não entrar no cruzamento se for ficar parado nele.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 45 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sobre a sinalização semafórica de regulamentação para veículos, analise as afirmativas e assinale a alternativa correta.\nI. A luz vermelha indica obrigatoriedade de parar.\nII. A luz amarela indica \"atenção\", devendo o condutor parar o veículo, salvo se isso resultar em situação de perigo.\nIII. A luz verde indica permissão de prosseguir na marcha, podendo o condutor efetuar as operações indicadas pelo sinal luminoso, respeitadas as normas gerais de circulação.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Apenas I está correta."
+        },
+        {
+          "letra": "B",
+          "texto": "Apenas I e II estão corretas."
+        },
+        {
+          "letra": "C",
+          "texto": "Apenas II e III estão corretas."
+        },
+        {
+          "letra": "D",
+          "texto": "I, II e III estão corretas."
+        },
+        {
+          "letra": "E",
+          "texto": "Nenhuma está correta."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "Pelo Anexo II do CTB e pelo Manual de Sinalização Semafórica do Contran, o vermelho obriga a parar; o amarelo indica atenção e o condutor deve parar, salvo se isso gerar perigo; o verde permite prosseguir, respeitadas as normas de circulação.",
+      "aula": {
+        "titulo": "Cores do semáforo",
+        "texto": "**Vermelho**: **pare**. **Amarelo**: **atenção**, pare se puder com segurança. **Verde**: **siga**, respeitando as normas. Avançar o vermelho é **gravíssima** (art. 208).",
+        "exemplos": [],
+        "macete": "Amarelo não é para acelerar.",
+        "atencao": "Mesmo no verde, o pedestre que já atravessa tem prioridade."
+      },
+      "dica": "Todas descrevem o semáforo corretamente.",
+      "dicaBolso": "Vermelho pare, amarelo atenção, verde siga.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), Anexo II, e art. 208; Manual Brasileiro de Sinalização de Trânsito, Volume V (Contran) (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, o condutor, antes de colocar o veículo em circulação nas vias públicas, deverá:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "verificar apenas o nível de combustível."
+        },
+        {
+          "letra": "B",
+          "texto": "verificar a existência e as boas condições de funcionamento dos equipamentos de uso obrigatório, bem como assegurar-se da existência de combustível suficiente para chegar ao local de destino."
+        },
+        {
+          "letra": "C",
+          "texto": "lavar o veículo."
+        },
+        {
+          "letra": "D",
+          "texto": "avisar o Detran."
+        },
+        {
+          "letra": "E",
+          "texto": "buzinar para avisar a saída."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 27 do CTB determina que, antes de colocar o veículo em circulação, o condutor verifique a existência e as boas condições dos equipamentos de uso obrigatório e se há combustível suficiente para chegar ao destino.",
+      "aula": {
+        "titulo": "Verificação antes de sair (art. 27)",
+        "texto": "Antes de sair: **equipamentos obrigatórios** funcionando (cinto, faróis, setas, pneus, espelhos, extintor quando exigido) e **combustível suficiente** até o destino.",
+        "exemplos": [],
+        "macete": "Equipamentos e combustível: checagem antes de sair.",
+        "atencao": "Ficar sem combustível na via é infração (art. 180)."
+      },
+      "dica": "O artigo cita equipamentos e combustível.",
+      "dicaBolso": "Antes de sair: equipamentos em ordem e combustível suficiente.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 27 e 180 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, o condutor deverá, a todo momento, ter domínio de seu veículo, dirigindo-o com:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "velocidade máxima permitida, sempre."
+        },
+        {
+          "letra": "B",
+          "texto": "atenção e cuidados indispensáveis à segurança do trânsito."
+        },
+        {
+          "letra": "C",
+          "texto": "uma das mãos fora do volante."
+        },
+        {
+          "letra": "D",
+          "texto": "o rádio em volume alto."
+        },
+        {
+          "letra": "E",
+          "texto": "o farol alto ligado."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 28 do CTB diz que o condutor deverá, a todo momento, ter domínio de seu veículo, dirigindo-o com atenção e cuidados indispensáveis à segurança do trânsito.",
+      "aula": {
+        "titulo": "Domínio do veículo (art. 28)",
+        "texto": "O condutor deve ter **domínio do veículo** o tempo todo, com **atenção** e **cuidados indispensáveis** à segurança. Dirigir com apenas uma das mãos, salvo para sinalizar ou operar equipamentos, é infração (art. 252).",
+        "exemplos": [],
+        "macete": "Atenção total ao volante.",
+        "atencao": "Segurar ou manusear o celular ao dirigir é infração gravíssima."
+      },
+      "dica": "É o dever geral de atenção.",
+      "dicaBolso": "Dirigir com atenção e domínio do veículo.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 28 e 252 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, compete aos órgãos e entidades executivos de trânsito dos Municípios, no âmbito de sua circunscrição, entre outras atribuições:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "expedir a Carteira Nacional de Habilitação."
+        },
+        {
+          "letra": "B",
+          "texto": "implantar, manter e operar o sistema de sinalização, os dispositivos e os equipamentos de controle viário."
+        },
+        {
+          "letra": "C",
+          "texto": "realizar o registro e o licenciamento de veículos."
+        },
+        {
+          "letra": "D",
+          "texto": "aplicar exames de direção para habilitação."
+        },
+        {
+          "letra": "E",
+          "texto": "julgar recursos contra decisões das Jaris."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 24, III, do CTB atribui aos órgãos executivos de trânsito dos Municípios implantar, manter e operar a sinalização e os equipamentos de controle viário. Habilitação, exames e registro e licenciamento de veículos cabem aos órgãos estaduais (Detrans, art. 22); o julgamento de recursos contra decisões das Jaris cabe aos Cetrans.",
+      "aula": {
+        "titulo": "Município x Estado no trânsito",
+        "texto": "**Município**: **sinalização**, **engenharia** de tráfego, **fiscalização** de circulação, estacionamento e parada, **estacionamento rotativo**. **Detran (Estado)**: **CNH**, **exames**, **registro e licenciamento** de veículos.",
+        "exemplos": [],
+        "macete": "Rua e placa: Município. CNH e documento do carro: Detran.",
+        "atencao": "Para exercer essas competências, o Município deve integrar-se ao SNT (art. 24, § 2º)."
+      },
+      "dica": "Pense em quem pinta faixas e instala placas na cidade.",
+      "dicaBolso": "Município cuida da sinalização viária urbana.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 22 e 24 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, a educação para o trânsito é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "facultativa e depende do interesse de cada Município."
+        },
+        {
+          "letra": "B",
+          "texto": "direito de todos e constitui dever prioritário para os componentes do Sistema Nacional de Trânsito."
+        },
+        {
+          "letra": "C",
+          "texto": "tarefa exclusiva das autoescolas."
+        },
+        {
+          "letra": "D",
+          "texto": "obrigação apenas dos pais."
+        },
+        {
+          "letra": "E",
+          "texto": "dispensável para condutores habilitados."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 74 do CTB diz que a educação para o trânsito é direito de todos e constitui dever prioritário para os componentes do Sistema Nacional de Trânsito.",
+      "aula": {
+        "titulo": "Educação para o trânsito (art. 74)",
+        "texto": "A **educação para o trânsito** é **direito de todos** e **dever prioritário** dos órgãos do **SNT**. Inclui campanhas permanentes e ações nas escolas, desde a pré-escola.",
+        "exemplos": [],
+        "macete": "Educar no trânsito é prioridade do SNT.",
+        "atencao": "A Semana Nacional de Trânsito ocorre de 18 a 25 de setembro (art. 326)."
+      },
+      "dica": "É direito de todos.",
+      "dicaBolso": "Educação para o trânsito: direito de todos, dever do SNT.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 74 e 326 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, a Semana Nacional de Trânsito será comemorada anualmente no período compreendido entre:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1º e 7 de maio."
+        },
+        {
+          "letra": "B",
+          "texto": "18 e 25 de setembro."
+        },
+        {
+          "letra": "C",
+          "texto": "1º e 7 de janeiro."
+        },
+        {
+          "letra": "D",
+          "texto": "10 e 17 de outubro."
+        },
+        {
+          "letra": "E",
+          "texto": "20 e 27 de dezembro."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 326 do CTB determina que a Semana Nacional de Trânsito seja comemorada anualmente no período entre 18 e 25 de setembro.",
+      "aula": {
+        "titulo": "Semana Nacional de Trânsito (art. 326)",
+        "texto": "A **Semana Nacional de Trânsito** ocorre de **18 a 25 de setembro**, todos os anos. O **Maio Amarelo** é um movimento de conscientização em maio, mas a semana prevista no CTB é a de setembro.",
+        "exemplos": [],
+        "macete": "Setembro: semana do trânsito.",
+        "atencao": "Não confunda com o Maio Amarelo."
+      },
+      "dica": "É no mês em que começa a primavera.",
+      "dicaBolso": "Semana Nacional de Trânsito: 18 a 25 de setembro.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 326 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, os veículos de transporte de carga e os coletivos de passageiros, quando trafegando em vias de mão dupla e pista única, devem:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "circular sempre pela faixa da esquerda."
+        },
+        {
+          "letra": "B",
+          "texto": "manter-se na faixa da direita, salvo para ultrapassar, e guardar distância adequada entre si para permitir que outros veículos os ultrapassem com segurança."
+        },
+        {
+          "letra": "C",
+          "texto": "andar lado a lado para dar segurança."
+        },
+        {
+          "letra": "D",
+          "texto": "transitar pelo acostamento."
+        },
+        {
+          "letra": "E",
+          "texto": "andar na velocidade máxima, sempre."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 29 do CTB exige circulação pela direita (inciso I), uso da faixa da direita pelos mais lentos e de maior porte (IV) e distância de segurança (II). Veículos de grande porte devem deixar espaço para que os demais os ultrapassem com segurança.",
+      "aula": {
+        "titulo": "Veículos pesados na pista simples",
+        "texto": "Veículos **pesados** e **lentos** ficam **à direita**, guardam **distância** entre si e **facilitam a ultrapassagem** pelos demais. Formar \"comboio\" colado impede ultrapassagens seguras.",
+        "exemplos": [],
+        "macete": "Pesado: direita e espaço para ultrapassar.",
+        "atencao": "Transitar em velocidade muito baixa, atrapalhando o fluxo, é infração."
+      },
+      "dica": "Pense em como facilitar a ultrapassagem segura.",
+      "dicaBolso": "Veículo pesado: à direita e com espaço entre eles.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 29, I, II e IV (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, o pisca-alerta (luz intermitente de advertência) deverá ser utilizado:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "para estacionar em fila dupla."
+        },
+        {
+          "letra": "B",
+          "texto": "em imobilizações ou situações de emergência, ou quando a regulamentação da via assim determinar."
+        },
+        {
+          "letra": "C",
+          "texto": "sempre que chover, com o veículo em movimento."
+        },
+        {
+          "letra": "D",
+          "texto": "para avisar que vai ultrapassar."
+        },
+        {
+          "letra": "E",
+          "texto": "em qualquer manobra de conversão."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 40, V, do CTB (redação da Lei 14.071/2020) determina o uso do pisca-alerta em imobilizações ou situações de emergência, ou quando a regulamentação da via assim determinar.",
+      "aula": {
+        "titulo": "Pisca-alerta (art. 40, V)",
+        "texto": "**Pisca-alerta**: **veículo imobilizado**, **emergência** ou quando a **sinalização da via** determinar. Não autoriza parar em local proibido.",
+        "exemplos": [],
+        "macete": "Alerta = emergência.",
+        "atencao": "Pisca-alerta não legaliza fila dupla."
+      },
+      "dica": "É sinal de emergência.",
+      "dicaBolso": "Pisca-alerta: imobilização, emergência ou determinação da via.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 40, V (Lei nº 14.071/2020) (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, os veículos de tração animal, os de propulsão humana e os ciclos, nas vias, devem:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "circular pelo centro da pista."
+        },
+        {
+          "letra": "B",
+          "texto": "circular, em regra, pelo bordo da pista de rolamento, quando não houver ciclovia, ciclofaixa ou acostamento, no mesmo sentido dos veículos, com preferência sobre os automotores."
+        },
+        {
+          "letra": "C",
+          "texto": "circular na contramão, para ver os carros."
+        },
+        {
+          "letra": "D",
+          "texto": "circular sempre pela calçada."
+        },
+        {
+          "letra": "E",
+          "texto": "ser proibidos em vias urbanas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 58 do CTB diz que, nas vias urbanas e nas rurais de pista dupla, a circulação de bicicletas deverá ocorrer, quando não houver ciclovia, ciclofaixa ou acostamento, ou quando não for possível utilizá-los, nos bordos da pista, no mesmo sentido de circulação regulamentado para a via, com preferência sobre os veículos automotores.",
+      "aula": {
+        "titulo": "Bicicletas na via (art. 58)",
+        "texto": "Sem **ciclovia, ciclofaixa ou acostamento**, a bicicleta circula **no bordo da pista**, **no mesmo sentido** dos veículos, e tem **preferência** sobre os automotores.",
+        "exemplos": [],
+        "macete": "Bicicleta: no canto, no mesmo sentido.",
+        "atencao": "Ao ultrapassar bicicleta, o motorista deve guardar distância lateral de 1,50 m (art. 201)."
+      },
+      "dica": "A bicicleta segue o mesmo sentido do trânsito.",
+      "dicaBolso": "Bicicleta: bordo da pista, mesmo sentido, preferência sobre motorizados.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 58 e 201 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, deixar de guardar a distância lateral de um metro e cinquenta centímetros ao passar ou ultrapassar bicicleta constitui infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve."
+        },
+        {
+          "letra": "B",
+          "texto": "média."
+        },
+        {
+          "letra": "C",
+          "texto": "grave."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima."
+        },
+        {
+          "letra": "E",
+          "texto": "não é infração."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 201 do CTB tipifica como infração média deixar de guardar a distância lateral de 1,50 m ao passar ou ultrapassar bicicleta.",
+      "aula": {
+        "titulo": "Distância da bicicleta (art. 201)",
+        "texto": "Ao passar ou ultrapassar **bicicleta**, guarde **1,50 m** de distância **lateral**. Descumprir: **infração média**.",
+        "exemplos": [],
+        "macete": "Bicicleta: um metro e meio de espaço.",
+        "atencao": "A medida é lateral, e não frontal."
+      },
+      "dica": "É infração de gravidade intermediária.",
+      "dicaBolso": "Ultrapassar bicicleta: 1,50 m de distância lateral.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 201 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, o condutor que deixar de dar passagem aos veículos precedidos de batedores, de socorro de incêndio e salvamento, de polícia, de operação e fiscalização de trânsito e às ambulâncias, quando em serviço de urgência e devidamente identificados por dispositivos regulamentados de alarme sonoro e iluminação intermitente, comete infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve."
+        },
+        {
+          "letra": "B",
+          "texto": "média."
+        },
+        {
+          "letra": "C",
+          "texto": "grave."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima."
+        },
+        {
+          "letra": "E",
+          "texto": "nenhuma."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 189 do CTB classifica como gravíssima a conduta de deixar de dar passagem a veículos de emergência em serviço de urgência, identificados por alarme sonoro e iluminação intermitente.",
+      "aula": {
+        "titulo": "Passagem a veículos de emergência (art. 189)",
+        "texto": "Não dar passagem a **ambulância, bombeiros, polícia** ou **fiscalização de trânsito** em **serviço de urgência** (sirene e luz ligadas): **gravíssima**. **Seguir** esses veículos para aproveitar a passagem é **infração grave** (art. 190).",
+        "exemplos": [],
+        "macete": "Sirene ligada: abra caminho pela direita.",
+        "atencao": "Seguir a ambulância para furar o trânsito também é infração."
+      },
+      "dica": "É uma das infrações mais graves.",
+      "dicaBolso": "Não dar passagem a veículo de emergência: gravíssima.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 29, VII, 189 e 190 (planalto.gov.br).",
+      "dificuldade": 2
+    }
+  ]
+}

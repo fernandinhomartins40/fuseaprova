@@ -1,0 +1,1457 @@
+{
+  "assunto": "aut-paraiso-direcao-defensiva",
+  "nome": "Direção defensiva",
+  "cargos": [
+    5,
+    16,
+    17
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Segundo o Manual de Direção Defensiva do Denatran, direção defensiva é a forma de dirigir que permite:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "chegar mais rápido ao destino, mesmo com riscos."
+        },
+        {
+          "letra": "B",
+          "texto": "reconhecer antecipadamente as situações de perigo e prever o que pode acontecer, para evitar acidentes, apesar das ações incorretas dos outros e das condições adversas."
+        },
+        {
+          "letra": "C",
+          "texto": "reagir com agressividade aos erros dos outros condutores."
+        },
+        {
+          "letra": "D",
+          "texto": "dirigir sempre no limite máximo de velocidade."
+        },
+        {
+          "letra": "E",
+          "texto": "ignorar as condições do tempo e da via."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O Manual de Direção Defensiva do Denatran define direção defensiva, ou direção segura, como a melhor maneira de dirigir e de se comportar no trânsito, porque ajuda a preservar a vida, a saúde e o meio ambiente; é dirigir de modo a evitar acidentes, apesar das ações incorretas dos outros e das condições adversas.",
+      "aula": {
+        "titulo": "O que é direção defensiva",
+        "texto": "Dirigir **defensivamente** é **prever** e **evitar** acidentes, mesmo quando **os outros erram** e quando há **condições adversas** (chuva, noite, via ruim).",
+        "exemplos": [],
+        "macete": "Defensivo = antecipar o erro do outro.",
+        "atencao": "Direção defensiva não é dirigir devagar demais: é dirigir com prevenção."
+      },
+      "dica": "A ideia central é a prevenção.",
+      "dicaBolso": "Direção defensiva: evitar acidentes apesar dos erros alheios.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran, atual Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "São considerados elementos da direção defensiva, segundo os manuais de trânsito:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "velocidade, potência e coragem."
+        },
+        {
+          "letra": "B",
+          "texto": "conhecimento, atenção, previsão, decisão e habilidade."
+        },
+        {
+          "letra": "C",
+          "texto": "buzina, farol e pisca-alerta."
+        },
+        {
+          "letra": "D",
+          "texto": "sorte, rapidez e força."
+        },
+        {
+          "letra": "E",
+          "texto": "experiência, idade e categoria da CNH."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Os manuais de direção defensiva apontam como elementos: conhecimento (das leis e do veículo), atenção (permanente), previsão (antecipar riscos), decisão (escolher a ação mais segura) e habilidade (operar bem o veículo).",
+      "aula": {
+        "titulo": "Elementos da direção defensiva",
+        "texto": "**Conhecimento** das regras e do veículo; **atenção** constante; **previsão** do que pode acontecer; **decisão** rápida e segura; **habilidade** para executar a manobra.",
+        "exemplos": [],
+        "macete": "CAPDH: Conhecimento, Atenção, Previsão, Decisão, Habilidade.",
+        "atencao": "A habilidade sozinha não garante segurança sem atenção e previsão."
+      },
+      "dica": "Use o macete CAPDH.",
+      "dicaBolso": "Elementos: conhecimento, atenção, previsão, decisão e habilidade.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em direção defensiva, a distância de parada de um veículo corresponde à soma:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "da distância de reação com a distância de frenagem."
+        },
+        {
+          "letra": "B",
+          "texto": "da largura da pista com o comprimento do veículo."
+        },
+        {
+          "letra": "C",
+          "texto": "da velocidade com o peso do veículo."
+        },
+        {
+          "letra": "D",
+          "texto": "da distância percorrida em marcha à ré."
+        },
+        {
+          "letra": "E",
+          "texto": "do tempo de viagem com o consumo de combustível."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A distância de parada é a soma da distância de reação (percorrida entre perceber o perigo e começar a frear) com a distância de frenagem (percorrida desde o acionamento do freio até a parada total).",
+      "aula": {
+        "titulo": "Distância de parada",
+        "texto": "**Distância de parada = distância de reação + distância de frenagem**. A **reação** depende do condutor (atenção, cansaço, álcool). A **frenagem** depende da **velocidade**, dos **pneus**, dos **freios** e da **pista**.",
+        "exemplos": [],
+        "macete": "Parar = reagir + frear.",
+        "atencao": "Pista molhada e pneus gastos aumentam a distância de frenagem."
+      },
+      "dica": "Pense no que acontece entre ver o perigo e o carro parar.",
+      "dicaBolso": "Distância de parada: reação + frenagem.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre os efeitos do álcool na condução de veículos, assinale a alternativa correta.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O álcool melhora os reflexos do condutor."
+        },
+        {
+          "letra": "B",
+          "texto": "O álcool aumenta o tempo de reação, diminui a coordenação motora e prejudica a visão e a avaliação de distâncias."
+        },
+        {
+          "letra": "C",
+          "texto": "Café forte elimina imediatamente o efeito do álcool."
+        },
+        {
+          "letra": "D",
+          "texto": "Pequenas doses de álcool não alteram a capacidade de dirigir."
+        },
+        {
+          "letra": "E",
+          "texto": "O álcool só afeta quem não está acostumado a beber."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O álcool é depressor do sistema nervoso central: aumenta o tempo de reação, reduz a coordenação, prejudica a visão (inclusive a visão periférica) e a avaliação de distâncias, e gera falsa sensação de segurança. Café, banho frio ou dormir pouco não eliminam o álcool do sangue.",
+      "aula": {
+        "titulo": "Álcool e direção",
+        "texto": "O **álcool** **retarda os reflexos**, **piora a coordenação**, **reduz a visão periférica** e dá **falsa confiança**. Só o **tempo** elimina o álcool do organismo. O CTB tem **tolerância zero** na esfera administrativa.",
+        "exemplos": [],
+        "macete": "Se beber, não dirija: café não resolve.",
+        "atencao": "Qualquer concentração de álcool no sangue já caracteriza a infração do art. 165."
+      },
+      "dica": "Procure a alternativa que mostra o prejuízo do álcool.",
+      "dicaBolso": "Álcool: reflexos lentos e visão prejudicada.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran); Lei nº 9.503/1997 (CTB), art. 165 (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Quando o condutor é ofuscado à noite pelos faróis de um veículo que vem em sentido contrário, a atitude recomendada pela direção defensiva é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "olhar fixamente para os faróis do outro veículo."
+        },
+        {
+          "letra": "B",
+          "texto": "desviar o olhar para o bordo direito da pista, reduzir a velocidade e manter a trajetória."
+        },
+        {
+          "letra": "C",
+          "texto": "acender o farol alto para revidar."
+        },
+        {
+          "letra": "D",
+          "texto": "frear bruscamente no meio da pista."
+        },
+        {
+          "letra": "E",
+          "texto": "fechar os olhos por alguns segundos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Os manuais de direção defensiva orientam, em caso de ofuscamento, a desviar o olhar para a linha de bordo direita da pista, reduzir a velocidade e manter a trajetória. Revidar com luz alta aumenta o risco para os dois condutores.",
+      "aula": {
+        "titulo": "Ofuscamento",
+        "texto": "Ofuscado pelo farol de outro veículo: **olhe para o bordo direito da pista**, **reduza a velocidade** e **mantenha a trajetória**. Nunca revide com farol alto.",
+        "exemplos": [],
+        "macete": "Farol na cara? Olhe para a faixa da direita.",
+        "atencao": "A luz alta ao cruzar com outro veículo é proibida (CTB, art. 40, II)."
+      },
+      "dica": "O olhar deve buscar uma referência segura.",
+      "dicaBolso": "Ofuscado: olhe para o bordo direito e reduza a velocidade.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran); Lei nº 9.503/1997 (CTB), art. 40 (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao dirigir sob neblina, o condutor defensivo deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "usar farol alto para enxergar melhor."
+        },
+        {
+          "letra": "B",
+          "texto": "usar luz baixa, reduzir a velocidade, aumentar a distância do veículo da frente e, se a visibilidade ficar muito ruim, parar em local seguro, fora da pista."
+        },
+        {
+          "letra": "C",
+          "texto": "parar no meio da pista com o pisca-alerta ligado."
+        },
+        {
+          "letra": "D",
+          "texto": "aumentar a velocidade para sair logo da neblina."
+        },
+        {
+          "letra": "E",
+          "texto": "seguir colado no veículo da frente para se orientar pelas lanternas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Na neblina, a luz alta reflete nas gotículas e piora a visão. O recomendado é luz baixa (e farol de neblina, se houver), velocidade reduzida, maior distância e, se a visibilidade for crítica, parar em local seguro, fora da pista, sinalizando o veículo.",
+      "aula": {
+        "titulo": "Neblina",
+        "texto": "Neblina: **luz baixa** (e farol de neblina), **velocidade menor**, **mais distância** e, se não der para ver, **pare fora da pista**, em local seguro.",
+        "exemplos": [],
+        "macete": "Neblina: baixa a luz e a velocidade.",
+        "atencao": "Nunca pare na pista de rolamento: o risco de colisão traseira é alto."
+      },
+      "dica": "A luz alta reflete na neblina.",
+      "dicaBolso": "Neblina: luz baixa e velocidade reduzida.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em uma descida longa e íngreme, especialmente com veículo pesado, a técnica correta de direção defensiva é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "descer em ponto morto para economizar combustível."
+        },
+        {
+          "letra": "B",
+          "texto": "manter uma marcha reduzida engatada, usando o freio-motor, e acionar os freios de forma moderada, evitando superaquecê-los."
+        },
+        {
+          "letra": "C",
+          "texto": "pisar no freio continuamente até o fim da descida."
+        },
+        {
+          "letra": "D",
+          "texto": "desligar o motor."
+        },
+        {
+          "letra": "E",
+          "texto": "aumentar a velocidade e frear só no final."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Em descidas longas, deve-se usar marcha reduzida (freio-motor) e frear de forma moderada e intercalada. O uso contínuo do freio superaquece as lonas e pastilhas, podendo causar a perda de eficiência (fading). Descer desengrenado é infração média (CTB, art. 231, IX).",
+      "aula": {
+        "titulo": "Descidas e freio-motor",
+        "texto": "Na **descida**: **marcha reduzida engatada** (freio-motor) e **freio moderado e intercalado**. Freio usado o tempo todo **superaquece** e perde eficiência.",
+        "exemplos": [],
+        "macete": "Desce na mesma marcha que subiria.",
+        "atencao": "Descer em ponto morto é perigoso e é infração."
+      },
+      "dica": "O motor também ajuda a segurar o veículo.",
+      "dicaBolso": "Descida: marcha reduzida e freio-motor.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran); Lei nº 9.503/1997 (CTB), art. 231, IX (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre as curvas, a orientação de direção defensiva correta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "frear forte no meio da curva."
+        },
+        {
+          "letra": "B",
+          "texto": "reduzir a velocidade antes de entrar na curva e manter o veículo em sua faixa durante o percurso."
+        },
+        {
+          "letra": "C",
+          "texto": "entrar na curva acelerando forte."
+        },
+        {
+          "letra": "D",
+          "texto": "cortar a curva pela contramão para ganhar tempo."
+        },
+        {
+          "letra": "E",
+          "texto": "desligar os faróis na curva."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Os manuais orientam a reduzir a velocidade antes da curva, porque frear dentro dela pode desestabilizar o veículo, e a manter-se na própria faixa, sem invadir a contramão.",
+      "aula": {
+        "titulo": "Curvas",
+        "texto": "**Reduza antes** da curva, **mantenha-se na faixa** e acelere suavemente na saída. **Frear forte dentro da curva** pode fazer o veículo derrapar ou tombar.",
+        "exemplos": [],
+        "macete": "Freia na reta, faz a curva, acelera na saída.",
+        "atencao": "Veículos altos e carregados tombam com mais facilidade nas curvas."
+      },
+      "dica": "O momento de reduzir é antes.",
+      "dicaBolso": "Curva: reduza antes de entrar.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao perceber que está com sono durante uma viagem, o condutor deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "abrir a janela e aumentar o volume do rádio para continuar."
+        },
+        {
+          "letra": "B",
+          "texto": "parar em local seguro e descansar, pois o sono reduz a atenção e o tempo de reação."
+        },
+        {
+          "letra": "C",
+          "texto": "acelerar para chegar mais rápido."
+        },
+        {
+          "letra": "D",
+          "texto": "tomar bebida alcoólica para relaxar."
+        },
+        {
+          "letra": "E",
+          "texto": "dirigir com o farol alto."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A fadiga e o sono reduzem a atenção, aumentam o tempo de reação e podem causar cochilos ao volante. A orientação é parar em local seguro e descansar. Os manuais recomendam pausas regulares em viagens longas.",
+      "aula": {
+        "titulo": "Sono e fadiga",
+        "texto": "**Sono** ao volante: **pare em local seguro e descanse**. Janela aberta e rádio alto não resolvem. Em viagens longas, faça **pausas regulares**.",
+        "exemplos": [],
+        "macete": "Bocejou? Pare e descanse.",
+        "atencao": "Motoristas profissionais têm limites de jornada e descanso previstos em lei (Lei 13.103/2015)."
+      },
+      "dica": "Só o descanso resolve o sono.",
+      "dicaBolso": "Sono: parar e descansar.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo os manuais de direção defensiva, a ultrapassagem segura exige que o condutor:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ultrapasse em curvas, se estiver com pressa."
+        },
+        {
+          "letra": "B",
+          "texto": "certifique-se de que a faixa de trânsito que vai tomar esteja livre numa extensão suficiente, sinalize a intenção e retorne à sua faixa com segurança, sem obrigar o veículo ultrapassado a frear."
+        },
+        {
+          "letra": "C",
+          "texto": "ultrapasse pela direita, sempre."
+        },
+        {
+          "letra": "D",
+          "texto": "buzine longamente durante toda a ultrapassagem."
+        },
+        {
+          "letra": "E",
+          "texto": "ultrapasse vários veículos de uma vez em pista com linha contínua."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 29, X, do CTB exige, para ultrapassar, que o condutor se certifique de que ninguém o está ultrapassando, de que quem vai à frente não indicou a mesma manobra e de que a faixa a ser tomada está livre numa extensão suficiente. A ultrapassagem é feita pela esquerda, com sinalização, retornando com segurança.",
+      "aula": {
+        "titulo": "Ultrapassagem segura",
+        "texto": "Antes de ultrapassar: **faixa livre** em **extensão suficiente**, **ninguém** ultrapassando você, **sinalize**, ultrapasse **pela esquerda** e **volte com segurança**, sem \"fechar\" o ultrapassado.",
+        "exemplos": [],
+        "macete": "Viu, sinalizou, passou, voltou com espaço.",
+        "atencao": "Linha contínua amarela proíbe a ultrapassagem."
+      },
+      "dica": "Procure a alternativa com todos os cuidados.",
+      "dicaBolso": "Ultrapassar: faixa livre, sinalizar e retornar com segurança.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 29, X e XI; Manual de Direção Defensiva (Denatran/Senatran) (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na direção defensiva, \"ponto cego\" é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a parte do para-brisa que fica embaçada."
+        },
+        {
+          "letra": "B",
+          "texto": "a área ao redor do veículo que o condutor não consegue ver pelos espelhos retrovisores nem pela visão direta."
+        },
+        {
+          "letra": "C",
+          "texto": "o local onde não há sinalização."
+        },
+        {
+          "letra": "D",
+          "texto": "o farol queimado."
+        },
+        {
+          "letra": "E",
+          "texto": "a área iluminada pelo farol alto."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Ponto cego é a área ao redor do veículo que não aparece nos retrovisores nem na visão direta do condutor. Em veículos grandes, como caminhões e máquinas, esses pontos são maiores; por isso, antes de mudar de faixa ou manobrar, é preciso conferir girando a cabeça ou contando com auxílio.",
+      "aula": {
+        "titulo": "Ponto cego",
+        "texto": "**Ponto cego**: área que o condutor **não vê** pelos **espelhos** nem diretamente. Em **caminhões e máquinas**, é **maior**. Antes de mudar de faixa ou manobrar, **confira com cuidado**.",
+        "exemplos": [],
+        "macete": "Não apareceu no espelho? Pode estar no ponto cego.",
+        "atencao": "Motos e bicicletas somem com facilidade no ponto cego."
+      },
+      "dica": "É uma área sem visão.",
+      "dicaBolso": "Ponto cego: área que os espelhos não mostram.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao dirigir na chuva, o condutor defensivo deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "manter a mesma velocidade do tempo seco."
+        },
+        {
+          "letra": "B",
+          "texto": "reduzir a velocidade, aumentar a distância do veículo da frente, acender a luz baixa e manter os limpadores e pneus em bom estado."
+        },
+        {
+          "letra": "C",
+          "texto": "frear bruscamente nas poças."
+        },
+        {
+          "letra": "D",
+          "texto": "desligar os faróis para economizar bateria."
+        },
+        {
+          "letra": "E",
+          "texto": "usar o pisca-alerta com o veículo em movimento."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Na chuva, a aderência dos pneus diminui e a visibilidade piora. O condutor deve reduzir a velocidade, aumentar a distância de seguimento, usar luz baixa e manter limpadores e pneus em boas condições, evitando frenagens bruscas.",
+      "aula": {
+        "titulo": "Chuva",
+        "texto": "Chuva: **menos velocidade**, **mais distância**, **luz baixa**, **limpadores** e **pneus** em ordem, **sem frenagens bruscas**.",
+        "exemplos": [],
+        "macete": "Pista molhada: dobre a distância.",
+        "atencao": "O início da chuva é o momento mais escorregadio, pela mistura de água com óleo e poeira."
+      },
+      "dica": "A pista molhada reduz a aderência.",
+      "dicaBolso": "Chuva: reduza a velocidade e aumente a distância.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo os manuais de direção defensiva, os pneus devem ter sulcos com profundidade mínima de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,5 mm."
+        },
+        {
+          "letra": "B",
+          "texto": "1,6 mm."
+        },
+        {
+          "letra": "C",
+          "texto": "3,0 mm."
+        },
+        {
+          "letra": "D",
+          "texto": "5,0 mm."
+        },
+        {
+          "letra": "E",
+          "texto": "não há profundidade mínima."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A Resolução Contran nº 558/1980 proíbe a circulação de veículo com pneu cuja banda de rodagem tenha profundidade remanescente dos sulcos inferior a 1,6 mm. O indicador TWI, no próprio pneu, mostra esse limite.",
+      "aula": {
+        "titulo": "Pneus",
+        "texto": "Profundidade mínima dos sulcos: **1,6 mm** (indicador **TWI**). Calibre os pneus **frios**, conforme o fabricante. Pneu careca aumenta o risco de **aquaplanagem**.",
+        "exemplos": [],
+        "macete": "1,6 mm: limite do pneu.",
+        "atencao": "Pneus mal calibrados desgastam mais e pioram a frenagem."
+      },
+      "dica": "É pouco mais de um milímetro e meio.",
+      "dicaBolso": "Pneu: sulco mínimo de 1,6 mm.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução Contran nº 558/1980; Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A calibragem correta dos pneus, segundo as orientações de direção defensiva e dos fabricantes, deve ser feita:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "com os pneus quentes, após longa viagem."
+        },
+        {
+          "letra": "B",
+          "texto": "com os pneus frios, seguindo a pressão recomendada pelo fabricante do veículo."
+        },
+        {
+          "letra": "C",
+          "texto": "uma vez por ano, apenas."
+        },
+        {
+          "letra": "D",
+          "texto": "sempre com pressão máxima para economizar combustível."
+        },
+        {
+          "letra": "E",
+          "texto": "só quando o pneu furar."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A pressão deve ser verificada com os pneus frios (sem ter rodado longas distâncias), seguindo a pressão indicada pelo fabricante, que pode variar conforme a carga. Pneu quente dá leitura maior que a real.",
+      "aula": {
+        "titulo": "Calibragem",
+        "texto": "Calibre com os **pneus frios**, na pressão do **fabricante** (manual ou etiqueta do veículo), ajustando para **carga**. Inclua o **estepe**.",
+        "exemplos": [],
+        "macete": "Pneu frio, pressão do manual.",
+        "atencao": "Com o pneu quente, a leitura sai acima da real."
+      },
+      "dica": "O calor altera a pressão do ar.",
+      "dicaBolso": "Calibrar pneus frios, na pressão do fabricante.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em direção defensiva, o acidente considerado \"evitável\" é aquele em que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o condutor não fez tudo o que razoavelmente poderia ter feito para evitá-lo."
+        },
+        {
+          "letra": "B",
+          "texto": "a culpa foi do outro condutor, sempre."
+        },
+        {
+          "letra": "C",
+          "texto": "houve falha mecânica imprevisível."
+        },
+        {
+          "letra": "D",
+          "texto": "ocorreu por causa da chuva, sem qualquer responsabilidade."
+        },
+        {
+          "letra": "E",
+          "texto": "não houve vítimas."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Para a direção defensiva, o acidente é evitável quando o condutor deixou de fazer tudo o que razoavelmente poderia ter feito para evitá-lo. Mesmo sem culpa legal, um condutor atento muitas vezes pode impedir o acidente.",
+      "aula": {
+        "titulo": "Acidente evitável",
+        "texto": "**Acidente evitável**: o condutor **não fez tudo o que razoavelmente podia** para evitá-lo. A maioria dos acidentes tem **falha humana** e poderia ser evitada com atenção e prevenção.",
+        "exemplos": [],
+        "macete": "Se dava para evitar, era evitável.",
+        "atencao": "Ter razão legal não basta: o defensivo evita o acidente."
+      },
+      "dica": "O foco é o que o condutor poderia ter feito.",
+      "dicaBolso": "Evitável: o condutor podia ter feito algo e não fez.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Para evitar a colisão com o veículo da frente, a principal recomendação da direção defensiva é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "manter distância de seguimento segura, como a regra dos dois segundos, aumentando-a em condições adversas."
+        },
+        {
+          "letra": "B",
+          "texto": "andar colado para impedir que outros entrem na frente."
+        },
+        {
+          "letra": "C",
+          "texto": "piscar o farol para que o veículo da frente acelere."
+        },
+        {
+          "letra": "D",
+          "texto": "frear só quando o veículo da frente parar totalmente."
+        },
+        {
+          "letra": "E",
+          "texto": "dirigir com o pé apoiado no freio o tempo todo."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A colisão com o veículo da frente costuma ocorrer por falta de distância e de atenção. A regra prática dos dois segundos, contados a partir de um ponto fixo, ajuda a manter a distância segura; em chuva, à noite ou com veículo pesado, o tempo deve aumentar.",
+      "aula": {
+        "titulo": "Colisão com o veículo da frente",
+        "texto": "Use a **regra dos 2 segundos**: escolha um **ponto fixo**, espere o veículo da frente passar por ele e conte. Se você chegar antes de \"dois\", está **perto demais**. Em condições adversas, **aumente**.",
+        "exemplos": [],
+        "macete": "\"Cinquenta e um, cinquenta e dois\".",
+        "atencao": "Veículos pesados precisam de mais espaço para frear."
+      },
+      "dica": "A medida é de tempo.",
+      "dicaBolso": "Colisão traseira se evita com distância: 2 segundos ou mais.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran); Lei nº 9.503/1997 (CTB), art. 29, II (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao perceber que um veículo vem em sentido contrário invadindo a sua faixa, numa pista simples, a atitude mais segura é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "manter a faixa e acelerar."
+        },
+        {
+          "letra": "B",
+          "texto": "reduzir a velocidade e desviar para a direita, para o acostamento se necessário, evitando a colisão frontal."
+        },
+        {
+          "letra": "C",
+          "texto": "desviar para a esquerda, invadindo a contramão."
+        },
+        {
+          "letra": "D",
+          "texto": "parar no meio da pista."
+        },
+        {
+          "letra": "E",
+          "texto": "acender o farol alto e manter a velocidade."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Os manuais de direção defensiva orientam, diante de risco de colisão frontal, a reduzir a velocidade e desviar para a direita (inclusive para o acostamento), pois a colisão frontal é a mais grave. Desviar para a esquerda pode resultar em colisão se o outro condutor corrigir sua trajetória.",
+      "aula": {
+        "titulo": "Colisão frontal",
+        "texto": "Veículo vindo na sua faixa: **reduza** e **desvie para a direita**, até para o **acostamento**. Nunca desvie para a esquerda.",
+        "exemplos": [],
+        "macete": "Perigo de frente: vá para a direita.",
+        "atencao": "A colisão frontal soma as velocidades dos dois veículos."
+      },
+      "dica": "O lado seguro é o seu.",
+      "dicaBolso": "Risco de colisão frontal: reduza e desvie para a direita.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em direção defensiva, a \"aquaplanagem\" ocorre quando:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o veículo atravessa uma ponte."
+        },
+        {
+          "letra": "B",
+          "texto": "uma lâmina de água se forma entre o pneu e o pavimento, fazendo o veículo perder a aderência."
+        },
+        {
+          "letra": "C",
+          "texto": "o motor superaquece."
+        },
+        {
+          "letra": "D",
+          "texto": "o veículo trafega em estrada de terra seca."
+        },
+        {
+          "letra": "E",
+          "texto": "o condutor usa o freio-motor."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A aquaplanagem (ou hidroplanagem) acontece quando o pneu não consegue escoar a água e uma lâmina se forma entre ele e o pavimento, fazendo o veículo \"flutuar\" e perder a aderência e o controle.",
+      "aula": {
+        "titulo": "Aquaplanagem",
+        "texto": "**Aquaplanagem**: **lâmina de água** entre o **pneu** e o **asfalto**. O veículo **perde a aderência**. Causas: **velocidade alta**, **pneu gasto** e **acúmulo de água**. Reação: tire o pé do acelerador e segure o volante, sem frear bruscamente.",
+        "exemplos": [],
+        "macete": "Água entre pneu e pista = carro boiando.",
+        "atencao": "Pneus com sulcos rasos aumentam muito o risco."
+      },
+      "dica": "O nome lembra \"planar\" sobre a água.",
+      "dicaBolso": "Aquaplanagem: água entre pneu e pista, perda de aderência.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "São consideradas condições adversas no trânsito, segundo os manuais de direção defensiva:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "luz, tempo, vias, trânsito, veículo e condutor."
+        },
+        {
+          "letra": "B",
+          "texto": "apenas a chuva."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas o cansaço do condutor."
+        },
+        {
+          "letra": "D",
+          "texto": "a cor e o modelo do veículo."
+        },
+        {
+          "letra": "E",
+          "texto": "o preço do combustível."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Os manuais de direção defensiva listam seis condições adversas: de luz, de tempo (clima), de vias, de trânsito, do veículo e do próprio condutor.",
+      "aula": {
+        "titulo": "Condições adversas",
+        "texto": "São **seis**: **luz** (noite, ofuscamento), **tempo** (chuva, neblina, vento), **vias** (buracos, curvas, obras), **trânsito** (congestionamento), **veículo** (manutenção) e **condutor** (sono, álcool, emoção, doença).",
+        "exemplos": [],
+        "macete": "LuTe ViTra VeCo.",
+        "atencao": "O estado físico e emocional do condutor também é condição adversa."
+      },
+      "dica": "A lista inclui o próprio motorista.",
+      "dicaBolso": "Condições adversas: luz, tempo, via, trânsito, veículo e condutor.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao sentir que o veículo derrapa na traseira em uma curva com pista escorregadia, o condutor deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "frear bruscamente e girar o volante para o lado oposto ao da derrapagem."
+        },
+        {
+          "letra": "B",
+          "texto": "tirar o pé do acelerador, não frear bruscamente e virar o volante suavemente para o mesmo lado para onde a traseira está deslizando, buscando recuperar o controle."
+        },
+        {
+          "letra": "C",
+          "texto": "puxar o freio de mão."
+        },
+        {
+          "letra": "D",
+          "texto": "acelerar forte."
+        },
+        {
+          "letra": "E",
+          "texto": "desligar o motor."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Na derrapagem traseira, a orientação dos manuais é tirar o pé do acelerador, não frear bruscamente e esterçar suavemente para o mesmo lado da derrapagem da traseira, até o veículo voltar à trajetória.",
+      "aula": {
+        "titulo": "Derrapagem",
+        "texto": "Traseira escapando: **solte o acelerador**, **não freie bruscamente** e **vire o volante suavemente para o lado em que a traseira desliza**, até recuperar a trajetória.",
+        "exemplos": [],
+        "macete": "Volante para o lado da derrapagem, com calma.",
+        "atencao": "Movimentos bruscos e frenagem forte pioram a derrapagem."
+      },
+      "dica": "A correção é suave.",
+      "dicaBolso": "Derrapagem: solte o acelerador e corrija suavemente.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Os freios com sistema ABS (antitravamento), presentes nos veículos novos, têm como principal vantagem:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dispensar a manutenção dos freios."
+        },
+        {
+          "letra": "B",
+          "texto": "evitar o travamento das rodas em frenagens fortes, permitindo ao condutor manter o controle da direção."
+        },
+        {
+          "letra": "C",
+          "texto": "reduzir o consumo de combustível."
+        },
+        {
+          "letra": "D",
+          "texto": "aumentar a velocidade máxima."
+        },
+        {
+          "letra": "E",
+          "texto": "dispensar a distância de segurança."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O ABS impede o travamento das rodas em frenagens fortes, o que permite ao condutor continuar desviando enquanto freia. Ele não elimina a necessidade de distância de segurança nem de manutenção. Desde 2014, o ABS é obrigatório nos veículos novos fabricados no Brasil (Resolução Contran 380/2011).",
+      "aula": {
+        "titulo": "Freio ABS",
+        "texto": "O **ABS** **evita o travamento das rodas** na frenagem forte. Assim, o condutor **mantém o controle da direção**. Em emergência, **pise firme** e mantenha o pedal pressionado.",
+        "exemplos": [],
+        "macete": "ABS: freia sem travar a roda.",
+        "atencao": "O ABS não reduz por milagre a distância de frenagem em qualquer pista."
+      },
+      "dica": "O nome \"antitravamento\" já diz a função.",
+      "dicaBolso": "ABS: impede o travamento das rodas.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução Contran nº 380/2011; Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em relação ao uso do celular e de outras distrações ao volante, a direção defensiva orienta que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é seguro digitar mensagens com o veículo em baixa velocidade."
+        },
+        {
+          "letra": "B",
+          "texto": "o condutor deve evitar qualquer distração, pois desviar o olhar da via por poucos segundos faz o veículo percorrer muitos metros sem controle visual."
+        },
+        {
+          "letra": "C",
+          "texto": "falar ao celular segurando o aparelho é permitido em vias rurais."
+        },
+        {
+          "letra": "D",
+          "texto": "assistir vídeos no painel é permitido."
+        },
+        {
+          "letra": "E",
+          "texto": "distrações só são perigosas à noite."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A cada segundo de distração, o veículo percorre muitos metros sem que o condutor veja a via (a 60 km/h, cerca de 16,7 m por segundo). Segurar ou manusear o celular dirigindo é infração gravíssima (CTB, art. 252, parágrafo único).",
+      "aula": {
+        "titulo": "Distrações",
+        "texto": "A **60 km/h**, o veículo anda cerca de **17 metros por segundo**. Olhar o celular por **3 segundos** é percorrer **50 metros às cegas**. **Celular na mão** dirigindo: **gravíssima**.",
+        "exemplos": [],
+        "macete": "Olho na via, mão no volante.",
+        "atencao": "Mesmo parado no congestionamento, mexer no celular é infração."
+      },
+      "dica": "Pense na distância percorrida sem olhar a via.",
+      "dicaBolso": "Distração: segundos sem olhar = dezenas de metros às cegas.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran); Lei nº 9.503/1997 (CTB), art. 252 (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao transitar próximo a escolas, a atitude defensiva adequada é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "manter a velocidade da via, pois as crianças devem esperar."
+        },
+        {
+          "letra": "B",
+          "texto": "reduzir a velocidade e redobrar a atenção, prevendo que crianças podem atravessar de forma inesperada."
+        },
+        {
+          "letra": "C",
+          "texto": "buzinar para avisar as crianças."
+        },
+        {
+          "letra": "D",
+          "texto": "ultrapassar os ônibus escolares parados."
+        },
+        {
+          "letra": "E",
+          "texto": "acelerar para passar rapidamente."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Crianças podem agir de forma imprevisível e têm dificuldade de avaliar a velocidade dos veículos. Perto de escolas, o condutor deve reduzir a velocidade e redobrar a atenção. Trafegar em velocidade incompatível perto de escolas, gerando perigo, é crime (CTB, art. 311).",
+      "aula": {
+        "titulo": "Áreas escolares",
+        "texto": "Perto de **escolas**: **reduza** e **redobre a atenção**. Crianças são **imprevisíveis**. Velocidade perigosa nesses locais pode ser **crime** (art. 311).",
+        "exemplos": [],
+        "macete": "Placa de escola: pé no freio.",
+        "atencao": "A placa de advertência \"área escolar\" é amarela."
+      },
+      "dica": "As crianças são o grupo mais vulnerável.",
+      "dicaBolso": "Escola: velocidade reduzida e atenção redobrada.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran); Lei nº 9.503/1997 (CTB), art. 311 (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em uma rodovia, ao avistar animais na pista ou próximos a ela, o condutor defensivo deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "buzinar e acelerar para assustá-los."
+        },
+        {
+          "letra": "B",
+          "texto": "reduzir a velocidade, sem frear bruscamente, e estar preparado para parar, pois o comportamento dos animais é imprevisível."
+        },
+        {
+          "letra": "C",
+          "texto": "desviar bruscamente para a contramão."
+        },
+        {
+          "letra": "D",
+          "texto": "acender o farol alto para cegá-los."
+        },
+        {
+          "letra": "E",
+          "texto": "manter a velocidade, pois os animais sempre saem da pista."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Os animais têm comportamento imprevisível. O condutor deve reduzir a velocidade com antecedência, sem frenagens ou desvios bruscos que façam perder o controle ou invadir a contramão, e estar preparado para parar.",
+      "aula": {
+        "titulo": "Animais na pista",
+        "texto": "Viu **animal** na pista ou na margem: **reduza com antecedência**, **sem manobras bruscas**, e esteja **pronto para parar**. Animais podem mudar de direção de repente.",
+        "exemplos": [],
+        "macete": "Animal à vista: tire o pé com antecedência.",
+        "atencao": "Desvio brusco pode causar capotamento ou colisão frontal."
+      },
+      "dica": "A palavra-chave é imprevisibilidade.",
+      "dicaBolso": "Animal na pista: reduza sem manobra brusca.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em vias com cascalho, terra ou areia, a orientação de direção defensiva é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "frear e acelerar bruscamente."
+        },
+        {
+          "letra": "B",
+          "texto": "reduzir a velocidade, evitar frenagens e manobras bruscas e aumentar a distância dos outros veículos."
+        },
+        {
+          "letra": "C",
+          "texto": "trafegar no centro da via em alta velocidade."
+        },
+        {
+          "letra": "D",
+          "texto": "usar o freio de mão nas curvas."
+        },
+        {
+          "letra": "E",
+          "texto": "dirigir com o vidro aberto para ouvir melhor."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Em pisos soltos (cascalho, terra, areia), a aderência é menor. Recomenda-se velocidade reduzida, ausência de manobras bruscas e maior distância, também por causa da poeira e das pedras lançadas.",
+      "aula": {
+        "titulo": "Pisos de baixa aderência",
+        "texto": "**Terra, cascalho ou areia**: **menos velocidade**, **sem manobras bruscas**, **mais distância** (poeira e pedras). A estrada não pavimentada tem limite geral de **60 km/h**.",
+        "exemplos": [],
+        "macete": "Chão solto: tudo devagar.",
+        "atencao": "Poeira reduz a visibilidade; acenda a luz baixa."
+      },
+      "dica": "O piso solto escorrega.",
+      "dicaBolso": "Terra e cascalho: devagar e sem movimentos bruscos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran); Lei nº 9.503/1997 (CTB), art. 61 (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre ventos fortes laterais em rodovias, especialmente para veículos altos e de carga, a direção defensiva recomenda:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentar a velocidade para atravessar logo a região."
+        },
+        {
+          "letra": "B",
+          "texto": "reduzir a velocidade e segurar firmemente o volante, com atenção redobrada em pontes, saídas de túneis e ao cruzar com veículos grandes."
+        },
+        {
+          "letra": "C",
+          "texto": "soltar o volante para o veículo se ajustar."
+        },
+        {
+          "letra": "D",
+          "texto": "abrir as portas para equilibrar a pressão."
+        },
+        {
+          "letra": "E",
+          "texto": "frear bruscamente a cada rajada."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Ventos laterais podem deslocar o veículo, principalmente os altos e vazios. Recomenda-se reduzir a velocidade e segurar firme o volante, com atenção em pontes, saídas de túneis e cruzamentos com veículos grandes.",
+      "aula": {
+        "titulo": "Ventos laterais",
+        "texto": "Vento forte: **reduza** e **segure firme o volante**. Cuidado em **pontes**, **saídas de túneis** e ao cruzar **caminhões e ônibus**.",
+        "exemplos": [],
+        "macete": "Vento forte: mão firme e menos velocidade.",
+        "atencao": "Caminhão vazio e baú alto sofrem mais com o vento."
+      },
+      "dica": "Pense no controle do veículo.",
+      "dicaBolso": "Vento lateral: reduza e segure firme o volante.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em relação ao uso de medicamentos e à condução de veículos, é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "nenhum medicamento interfere na direção."
+        },
+        {
+          "letra": "B",
+          "texto": "alguns medicamentos (como calmantes, antialérgicos e relaxantes) podem causar sonolência e diminuir os reflexos, devendo o condutor ler a bula e seguir a orientação médica."
+        },
+        {
+          "letra": "C",
+          "texto": "medicamentos só afetam idosos."
+        },
+        {
+          "letra": "D",
+          "texto": "misturar medicamentos com álcool reduz os efeitos de ambos."
+        },
+        {
+          "letra": "E",
+          "texto": "o condutor pode dirigir em qualquer caso, se tomar café."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Vários medicamentos (calmantes, antialérgicos, relaxantes musculares, alguns analgésicos) causam sonolência e reduzem a atenção e os reflexos. A mistura com álcool potencializa os efeitos. Dirigir sob efeito de substância psicoativa que determine dependência é infração (CTB, art. 165).",
+      "aula": {
+        "titulo": "Medicamentos e direção",
+        "texto": "**Calmantes, antialérgicos e relaxantes** podem dar **sono** e **lentidão**. Leia a **bula** e siga o **médico**. **Remédio + álcool** é ainda pior.",
+        "exemplos": [],
+        "macete": "Remédio que dá sono não combina com volante.",
+        "atencao": "O efeito pode durar horas depois de tomar o remédio."
+      },
+      "dica": "Leia a bula antes de dirigir.",
+      "dicaBolso": "Remédios podem dar sono: leia a bula.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao parar o veículo em uma rodovia por pane, o condutor deve sinalizar o local. Segundo a orientação dos manuais de direção defensiva, o triângulo de sinalização deve ser colocado:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "encostado no para-choque traseiro."
+        },
+        {
+          "letra": "B",
+          "texto": "a uma distância, em passos longos, aproximadamente igual à velocidade máxima da via (por exemplo, 80 passos em via de 80 km/h), aumentando-a em curvas, chuva ou neblina."
+        },
+        {
+          "letra": "C",
+          "texto": "em cima do teto do veículo."
+        },
+        {
+          "letra": "D",
+          "texto": "a 2 metros do veículo, sempre."
+        },
+        {
+          "letra": "E",
+          "texto": "não é necessário sinalizar em rodovias."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Os manuais de direção defensiva orientam ligar o pisca-alerta e colocar o triângulo a uma distância que permita aos demais condutores perceber o veículo e reduzir a velocidade com segurança. A referência prática é contar, em passos longos, um número igual à velocidade máxima da via, aumentando a distância em curvas, chuva, neblina ou à noite.",
+      "aula": {
+        "titulo": "Sinalização do veículo parado",
+        "texto": "Veículo parado na via: **pisca-alerta** e **triângulo**. Referência: **passos longos = velocidade máxima** da via (80 km/h, 80 passos). **Aumente** em curvas, chuva, neblina e à noite.",
+        "exemplos": [],
+        "macete": "Velocidade da via = número de passos.",
+        "atencao": "Deixar de sinalizar o veículo imobilizado é infração (art. 225)."
+      },
+      "dica": "A distância cresce com a velocidade da via.",
+      "dicaBolso": "Triângulo: passos longos iguais à velocidade da via.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran); Lei nº 9.503/1997 (CTB), art. 225 (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em uma situação de \"colisão com o veículo de trás\", a atitude defensiva para evitar ser atingido é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "frear bruscamente sem motivo."
+        },
+        {
+          "letra": "B",
+          "texto": "sinalizar com antecedência as manobras, frear de forma gradual quando possível e manter distância do veículo da frente, para não precisar de frenagens bruscas."
+        },
+        {
+          "letra": "C",
+          "texto": "dirigir sempre muito abaixo da velocidade mínima."
+        },
+        {
+          "letra": "D",
+          "texto": "desligar as luzes de freio."
+        },
+        {
+          "letra": "E",
+          "texto": "andar em zigue-zague."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Para não ser atingido por trás, o condutor deve sinalizar as manobras com antecedência, frear de forma progressiva e manter boa distância do veículo à frente, evitando frenagens bruscas que surpreendam quem vem atrás.",
+      "aula": {
+        "titulo": "Colisão com o veículo de trás",
+        "texto": "Para **não ser atingido por trás**: **sinalize cedo**, **freie progressivamente** e mantenha **distância à frente**. Lanternas e luzes de freio devem funcionar.",
+        "exemplos": [],
+        "macete": "Quem freia suave protege a própria traseira.",
+        "atencao": "Luz de freio queimada aumenta o risco de colisão traseira."
+      },
+      "dica": "Pense no condutor que vem atrás de você.",
+      "dicaBolso": "Evite ser atingido por trás: sinalize e freie com antecedência.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre a direção de veículos de grande porte, como caminhões e máquinas, assinale a alternativa correta.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Veículos pesados param em distância menor que automóveis."
+        },
+        {
+          "letra": "B",
+          "texto": "Veículos pesados precisam de maior distância de frenagem, têm pontos cegos maiores e exigem mais espaço em curvas e conversões."
+        },
+        {
+          "letra": "C",
+          "texto": "Veículos pesados podem ultrapassar em qualquer local."
+        },
+        {
+          "letra": "D",
+          "texto": "O peso da carga não influencia a frenagem."
+        },
+        {
+          "letra": "E",
+          "texto": "Caminhões vazios são sempre mais estáveis com vento lateral."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Pela massa maior, veículos pesados precisam de mais espaço para frear, têm pontos cegos maiores e fazem curvas mais abertas (o \"arrasto\" das rodas traseiras). A carga e sua distribuição influenciam a estabilidade e a frenagem.",
+      "aula": {
+        "titulo": "Veículos de grande porte",
+        "texto": "Veículo pesado: **frenagem mais longa**, **pontos cegos maiores**, **curvas mais abertas** e **estabilidade** que depende da **carga**. Planeje as manobras com antecedência.",
+        "exemplos": [],
+        "macete": "Mais peso, mais espaço para tudo.",
+        "atencao": "Carga mal distribuída ou solta pode provocar tombamento."
+      },
+      "dica": "A massa maior muda o comportamento do veículo.",
+      "dicaBolso": "Veículo pesado: frenagem longa e pontos cegos maiores.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, o trator de esteira e o equipamento automotor destinado à execução de trabalho de terraplenagem, de construção ou de pavimentação, como a motoniveladora, só podem ser conduzidos na via pública por condutor habilitado nas categorias:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A ou B."
+        },
+        {
+          "letra": "B",
+          "texto": "C, D ou E."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas ACC."
+        },
+        {
+          "letra": "D",
+          "texto": "qualquer categoria ou mesmo sem habilitação."
+        },
+        {
+          "letra": "E",
+          "texto": "somente B."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 144 do CTB diz que o trator de roda, o trator de esteira, o trator misto ou o equipamento automotor destinado à movimentação de cargas ou execução de trabalho agrícola, de terraplenagem, de construção ou de pavimentação só podem ser conduzidos na via pública por condutor habilitado nas categorias C, D ou E. O parágrafo único admite também a categoria B para o trator de roda e os equipamentos de trabalho agrícola.",
+      "aula": {
+        "titulo": "Habilitação para máquinas (art. 144)",
+        "texto": "Para conduzir **trator de esteira** e **máquina de obra** (motoniveladora, pá carregadeira) **na via pública**: categoria **C, D ou E**. Exceção (parágrafo único): **trator de roda** e **equipamento agrícola** também com categoria **B**.",
+        "exemplos": [],
+        "macete": "Máquina na via pública: C, D ou E.",
+        "atencao": "A exceção da categoria B vale só para trator de roda e equipamento agrícola."
+      },
+      "dica": "São as categorias de veículos pesados.",
+      "dicaBolso": "Trator e máquina na via pública: categoria C, D ou E.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 144 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sobre a sinalização de veículos lentos e de máquinas em deslocamento, a orientação de segurança é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "circular sem luzes durante o dia."
+        },
+        {
+          "letra": "B",
+          "texto": "manter luzes e sinalização em funcionamento e circular junto ao bordo direito, facilitando a ultrapassagem pelos demais veículos."
+        },
+        {
+          "letra": "C",
+          "texto": "circular no centro da pista para ser visto."
+        },
+        {
+          "letra": "D",
+          "texto": "circular na contramão para ver os veículos."
+        },
+        {
+          "letra": "E",
+          "texto": "parar a cada cruzamento, mesmo com preferência."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Veículos lentos e máquinas devem manter luzes e sinalização em funcionamento e circular pela faixa da direita (CTB, art. 29, IV), junto ao bordo, facilitando a ultrapassagem e reduzindo o risco de colisão traseira.",
+      "aula": {
+        "titulo": "Veículos lentos",
+        "texto": "Máquina e veículo lento: **luzes ligadas**, **sinalização** em ordem e **pela direita**, junto ao bordo, **facilitando a ultrapassagem**.",
+        "exemplos": [],
+        "macete": "Lento: à direita e bem sinalizado.",
+        "atencao": "A diferença de velocidade aumenta o risco de colisão traseira."
+      },
+      "dica": "O veículo lento deve ser visto e ultrapassável.",
+      "dicaBolso": "Máquina lenta: luzes ligadas e pela direita.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 29, IV; Manual de Direção Defensiva (Denatran/Senatran) (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao conduzir à noite, a orientação de direção defensiva inclui:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reduzir a velocidade, pois a visibilidade é menor, manter faróis regulados e limpos e evitar olhar diretamente para os faróis de quem vem em sentido contrário."
+        },
+        {
+          "letra": "B",
+          "texto": "aumentar a velocidade, pois há menos trânsito."
+        },
+        {
+          "letra": "C",
+          "texto": "usar sempre o farol alto, mesmo com veículos à frente."
+        },
+        {
+          "letra": "D",
+          "texto": "desligar as lanternas para economizar."
+        },
+        {
+          "letra": "E",
+          "texto": "dirigir com a luz interna acesa."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "À noite, a visibilidade é menor e o cansaço aumenta. Os manuais orientam reduzir a velocidade, manter faróis limpos e regulados, usar a luz alta só quando permitido e não olhar diretamente para os faróis de quem vem em sentido contrário.",
+      "aula": {
+        "titulo": "Direção noturna",
+        "texto": "À **noite**: **menos velocidade**, **faróis limpos e regulados**, **luz alta só quando permitido** e **olhar para o bordo direito** se for ofuscado. Atenção ao **cansaço**.",
+        "exemplos": [],
+        "macete": "Noite: vê-se menos, anda-se menos.",
+        "atencao": "A luz interna acesa reflete no para-brisa e atrapalha a visão."
+      },
+      "dica": "A visibilidade à noite é menor.",
+      "dicaBolso": "À noite: reduza a velocidade e cuide dos faróis.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran); Lei nº 9.503/1997 (CTB), art. 40 (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre o estado emocional do condutor, a direção defensiva orienta que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a raiva ajuda a manter a atenção."
+        },
+        {
+          "letra": "B",
+          "texto": "estresse, raiva e pressa aumentam o risco de acidentes, e o condutor deve evitar dirigir alterado e não reagir a provocações."
+        },
+        {
+          "letra": "C",
+          "texto": "discutir no trânsito é uma forma de educar os outros."
+        },
+        {
+          "letra": "D",
+          "texto": "o estado emocional não influencia a direção."
+        },
+        {
+          "letra": "E",
+          "texto": "dirigir rápido acalma o condutor."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O estado emocional é uma condição adversa do condutor. Estresse, raiva e pressa reduzem a atenção e aumentam a agressividade e as decisões arriscadas. O condutor defensivo não reage a provocações e evita dirigir quando está muito alterado.",
+      "aula": {
+        "titulo": "Emoções no volante",
+        "texto": "**Raiva, estresse e pressa** são **condições adversas** do condutor. Não **revide** provocações e evite dirigir **muito alterado**.",
+        "exemplos": [],
+        "macete": "Cabeça fria no volante.",
+        "atencao": "Discussões de trânsito podem terminar em violência."
+      },
+      "dica": "O condutor também é uma condição adversa.",
+      "dicaBolso": "Emoção alterada aumenta o risco: não revide.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Assinale a alternativa que apresenta a correta relação entre a velocidade e a gravidade dos acidentes.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A velocidade não influencia a gravidade dos acidentes."
+        },
+        {
+          "letra": "B",
+          "texto": "Quanto maior a velocidade, maior a distância de parada e maior a energia do impacto, aumentando a gravidade das lesões."
+        },
+        {
+          "letra": "C",
+          "texto": "A velocidade só importa em rodovias."
+        },
+        {
+          "letra": "D",
+          "texto": "Veículos pesados não são afetados pela velocidade."
+        },
+        {
+          "letra": "E",
+          "texto": "Em velocidade alta, o tempo de reação diminui."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Com mais velocidade, a distância de reação e a de frenagem aumentam, e a energia do impacto cresce de forma muito mais rápida que a velocidade (proporcional ao quadrado dela). Por isso, a velocidade é fator decisivo na gravidade dos acidentes.",
+      "aula": {
+        "titulo": "Velocidade e gravidade",
+        "texto": "Mais **velocidade** = **maior distância de parada** e **impacto muito mais forte** (a energia cresce com o **quadrado** da velocidade). Dobrar a velocidade quadruplica a energia do impacto.",
+        "exemplos": [],
+        "macete": "Velocidade dobrada, impacto quadruplicado.",
+        "atencao": "O tempo de reação do condutor não muda com a velocidade; a distância percorrida nele é que aumenta."
+      },
+      "dica": "Pense na energia de um impacto.",
+      "dicaBolso": "Mais velocidade: parada mais longa e impacto mais grave.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "No trânsito, os pedestres, ciclistas e motociclistas são considerados usuários vulneráveis. Em relação a eles, o condutor defensivo deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "buzinar para que saiam da frente."
+        },
+        {
+          "letra": "B",
+          "texto": "redobrar a atenção, guardar distância lateral adequada e respeitar a preferência que a lei lhes assegura."
+        },
+        {
+          "letra": "C",
+          "texto": "ignorar, pois devem cuidar de si mesmos."
+        },
+        {
+          "letra": "D",
+          "texto": "ultrapassar a bicicleta bem próximo para ganhar tempo."
+        },
+        {
+          "letra": "E",
+          "texto": "parar sobre a faixa de pedestres."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Pedestres, ciclistas e motociclistas têm menos proteção física e sofrem lesões mais graves. O CTB determina que os veículos de maior porte são responsáveis pela segurança dos menores, os motorizados pelos não motorizados e todos juntos pela incolumidade dos pedestres (art. 29, § 2º).",
+      "aula": {
+        "titulo": "Usuários vulneráveis",
+        "texto": "Pelo **art. 29, § 2º**, o **maior** protege o **menor**, o **motorizado** protege o **não motorizado** e **todos** protegem o **pedestre**. Distância lateral de **1,50 m** da bicicleta.",
+        "exemplos": [],
+        "macete": "O maior cuida do menor.",
+        "atencao": "Em caso de acidente, o mais vulnerável sofre as lesões mais graves."
+      },
+      "dica": "Lembre da escala de responsabilidade do CTB.",
+      "dicaBolso": "O maior é responsável pela segurança do menor.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 29, § 2º, e 201 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A manutenção preventiva do veículo é parte da direção defensiva porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "só serve para valorizar o veículo na venda."
+        },
+        {
+          "letra": "B",
+          "texto": "reduz o risco de falhas mecânicas que podem causar acidentes, como problemas nos freios, pneus, direção, suspensão e iluminação."
+        },
+        {
+          "letra": "C",
+          "texto": "dispensa o uso do cinto de segurança."
+        },
+        {
+          "letra": "D",
+          "texto": "substitui a atenção do condutor."
+        },
+        {
+          "letra": "E",
+          "texto": "é exigida apenas para veículos com mais de 20 anos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Falhas em freios, pneus, direção, suspensão e iluminação podem provocar acidentes. A manutenção preventiva, feita conforme o manual do fabricante, reduz esses riscos. Conduzir veículo em mau estado de conservação, comprometendo a segurança, é infração grave (CTB, art. 230, XVIII).",
+      "aula": {
+        "titulo": "Manutenção preventiva",
+        "texto": "Revise **freios, pneus, direção, suspensão, iluminação e limpadores**, conforme o **manual do fabricante**. Veículo em **mau estado** que comprometa a segurança: **infração grave** (art. 230, XVIII).",
+        "exemplos": [],
+        "macete": "Veículo bem cuidado não falha na hora errada.",
+        "atencao": "Luzes queimadas também são falha de manutenção."
+      },
+      "dica": "O veículo é uma das condições adversas.",
+      "dicaBolso": "Manutenção preventiva evita falhas e acidentes.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran); Lei nº 9.503/1997 (CTB), art. 230, XVIII (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre o transporte de carga, assinale a alternativa correta.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A carga pode ultrapassar as laterais do veículo sem sinalização."
+        },
+        {
+          "letra": "B",
+          "texto": "A carga deve estar bem acondicionada e amarrada, sem exceder o peso e as dimensões permitidas, para não comprometer a estabilidade, a frenagem e a segurança dos demais usuários."
+        },
+        {
+          "letra": "C",
+          "texto": "O excesso de peso melhora a estabilidade."
+        },
+        {
+          "letra": "D",
+          "texto": "É permitido transportar pessoas sobre a carga, em qualquer situação."
+        },
+        {
+          "letra": "E",
+          "texto": "Carga solta não oferece risco."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A carga mal acondicionada ou com excesso de peso compromete a estabilidade e a frenagem, pode cair na via e causar acidentes. O CTB pune transitar com carga mal acondicionada ou com excesso de peso e dimensões (arts. 231 e 235), e proíbe conduzir pessoas nas partes externas do veículo.",
+      "aula": {
+        "titulo": "Carga segura",
+        "texto": "Carga **amarrada**, **bem distribuída** e **dentro do peso e das dimensões** permitidos. Carga mal acondicionada ou com **excesso** compromete a **frenagem** e a **estabilidade**.",
+        "exemplos": [],
+        "macete": "Carga amarrada, peso respeitado.",
+        "atencao": "Transportar pessoas nas partes externas do veículo é infração (art. 235)."
+      },
+      "dica": "Pense na estabilidade do veículo.",
+      "dicaBolso": "Carga bem amarrada e dentro do peso permitido.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 231 e 235; Manual de Direção Defensiva (Denatran/Senatran) (planalto.gov.br).",
+      "dificuldade": 1
+    }
+  ]
+}

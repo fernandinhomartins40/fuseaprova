@@ -1,0 +1,581 @@
+{
+  "assunto": "aut-paraiso-gcm-estatuto-desarmamento",
+  "nome": "Estatuto do Desarmamento (Lei 10.826/2003): porte e crimes",
+  "cargos": [
+    13
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "De acordo com a Lei nº 10.826/2003 (Estatuto do Desarmamento), possuir ou manter sob sua guarda arma de fogo de uso permitido, em desacordo com determinação legal ou regulamentar, no interior de sua residência ou no seu local de trabalho, desde que seja o titular ou o responsável legal do estabelecimento, configura o crime de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "porte ilegal de arma de fogo de uso permitido."
+        },
+        {
+          "letra": "B",
+          "texto": "posse irregular de arma de fogo de uso permitido."
+        },
+        {
+          "letra": "C",
+          "texto": "omissão de cautela."
+        },
+        {
+          "letra": "D",
+          "texto": "disparo de arma de fogo."
+        },
+        {
+          "letra": "E",
+          "texto": "comércio ilegal de arma de fogo."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 12 do Estatuto tipifica a posse irregular de arma de fogo de uso permitido: manter a arma na residência ou no local de trabalho (sendo titular ou responsável pelo estabelecimento), em desacordo com a lei. A pena é de detenção, de 1 a 3 anos, e multa. Fora desses locais, a conduta é porte (art. 14).",
+      "aula": {
+        "titulo": "Posse x porte",
+        "texto": "**Posse** (art. 12): arma **dentro de casa** ou no **local de trabalho** (sendo titular ou responsável). Pena: **detenção de 1 a 3 anos** e multa. **Porte** (art. 14): arma **fora** desses locais. Pena: **reclusão de 2 a 4 anos** e multa.",
+        "exemplos": [],
+        "macete": "Posse = em casa; porte = na rua.",
+        "atencao": "A posse é o único dos crimes de arma com pena de detenção, junto com a omissão de cautela."
+      },
+      "dica": "Observe onde a arma estava.",
+      "dicaBolso": "Arma irregular em casa: posse (art. 12).",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.826/2003, arts. 12 e 14 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Estatuto do Desarmamento, a pena prevista para o crime de porte ilegal de arma de fogo de uso permitido (art. 14) é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "detenção, de 1 (um) a 3 (três) anos, e multa."
+        },
+        {
+          "letra": "B",
+          "texto": "reclusão, de 2 (dois) a 4 (quatro) anos, e multa."
+        },
+        {
+          "letra": "C",
+          "texto": "reclusão, de 3 (três) a 6 (seis) anos, e multa."
+        },
+        {
+          "letra": "D",
+          "texto": "reclusão, de 6 (seis) a 12 (doze) anos, e multa."
+        },
+        {
+          "letra": "E",
+          "texto": "detenção, de 1 (um) a 2 (dois) anos, e multa."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 14 prevê reclusão, de 2 a 4 anos, e multa, para quem porta, detém, adquire, fornece, recebe, tem em depósito, transporta, cede, empresta, remete, emprega, mantém sob guarda ou oculta arma de fogo, acessório ou munição de uso permitido, sem autorização e em desacordo com a lei.",
+      "aula": {
+        "titulo": "Penas do Estatuto",
+        "texto": "**Art. 12** posse: detenção 1 a 3. **Art. 13** omissão de cautela: detenção 1 a 2. **Art. 14** porte permitido: reclusão 2 a 4. **Art. 15** disparo: reclusão 2 a 4. **Art. 16** uso restrito: reclusão 3 a 6. **Art. 17** comércio ilegal: reclusão 6 a 12. **Art. 18** tráfico internacional: reclusão 8 a 16.",
+        "exemplos": [],
+        "macete": "1-3, 1-2, 2-4, 2-4, 3-6, 6-12, 8-16.",
+        "atencao": "Porte e disparo têm a mesma pena."
+      },
+      "dica": "O porte de uso permitido tem pena igual à do disparo.",
+      "dicaBolso": "Porte de uso permitido: reclusão de 2 a 4 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.826/2003, art. 14 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Carlos, proprietário de uma arma de fogo registrada, deixou-a carregada sobre a mesa da sala. Seu filho de 12 anos pegou a arma e a levou para a escola. Conforme o Estatuto do Desarmamento, a conduta de Carlos configura, em tese, o crime de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "omissão de cautela."
+        },
+        {
+          "letra": "B",
+          "texto": "posse irregular de arma de fogo."
+        },
+        {
+          "letra": "C",
+          "texto": "disparo de arma de fogo."
+        },
+        {
+          "letra": "D",
+          "texto": "porte ilegal de arma de fogo de uso restrito."
+        },
+        {
+          "letra": "E",
+          "texto": "comércio ilegal de arma de fogo."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 13 tipifica deixar de observar as cautelas necessárias para impedir que menor de 18 anos ou pessoa com deficiência mental se apodere de arma de fogo que esteja sob sua posse ou que seja de sua propriedade. A pena é de detenção, de 1 a 2 anos, e multa.",
+      "aula": {
+        "titulo": "Omissão de cautela (art. 13)",
+        "texto": "Crime de quem **não toma cuidado** e deixa **menor de 18 anos** ou **pessoa com deficiência mental** se apoderar da arma. Pena: **detenção de 1 a 2 anos** e multa.",
+        "exemplos": [],
+        "macete": "Descuido + menor ou deficiente mental = omissão de cautela.",
+        "atencao": "O parágrafo único pune o dono ou diretor de empresa de segurança que não registra ocorrência nem comunica à Polícia Federal, em 24 horas, a perda, furto ou roubo de arma."
+      },
+      "dica": "O crime é de quem não guardou a arma direito.",
+      "dicaBolso": "Deixar menor pegar a arma: omissão de cautela.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.826/2003, art. 13 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com a Lei nº 10.826/2003, disparar arma de fogo ou acionar munição em lugar habitado ou em suas adjacências, em via pública ou em direção a ela, desde que essa conduta não tenha como finalidade a prática de outro crime, configura:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "contravenção penal punida com multa."
+        },
+        {
+          "letra": "B",
+          "texto": "crime de disparo de arma de fogo, com pena de reclusão, de 2 (dois) a 4 (quatro) anos, e multa."
+        },
+        {
+          "letra": "C",
+          "texto": "crime de omissão de cautela."
+        },
+        {
+          "letra": "D",
+          "texto": "infração administrativa sem pena criminal."
+        },
+        {
+          "letra": "E",
+          "texto": "crime de posse irregular, com pena de detenção de 1 a 3 anos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 15 tipifica o disparo de arma de fogo em lugar habitado ou adjacências, em via pública ou em direção a ela, desde que a conduta não tenha como finalidade a prática de outro crime. A pena é de reclusão, de 2 a 4 anos, e multa.",
+      "aula": {
+        "titulo": "Disparo de arma de fogo (art. 15)",
+        "texto": "Disparar arma ou acionar munição em **lugar habitado**, **adjacências**, **via pública** ou **em direção a ela**. O crime é **subsidiário**: só vale se o disparo **não** tiver como finalidade outro crime. Pena: **reclusão de 2 a 4 anos** e multa.",
+        "exemplos": [],
+        "macete": "Tiro para o alto na cidade é crime do art. 15.",
+        "atencao": "Se o tiro foi para matar alguém, responde-se pelo crime mais grave."
+      },
+      "dica": "O crime existe mesmo sem ferir ninguém.",
+      "dicaBolso": "Disparo em lugar habitado: reclusão de 2 a 4 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.826/2003, art. 15 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o Estatuto do Desarmamento, se a conduta de posse ou porte ilegal envolver arma de fogo de uso proibido, a pena será de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "detenção, de 1 a 3 anos."
+        },
+        {
+          "letra": "B",
+          "texto": "reclusão, de 2 a 4 anos."
+        },
+        {
+          "letra": "C",
+          "texto": "reclusão, de 3 a 6 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "reclusão, de 4 a 12 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "reclusão, de 8 a 16 anos."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 16, caput, pune a posse ou porte de arma de uso restrito com reclusão de 3 a 6 anos e multa. O § 2º, incluído pela Lei 13.964/2019, prevê reclusão de 4 a 12 anos se as condutas envolverem arma de fogo de uso proibido.",
+      "aula": {
+        "titulo": "Uso restrito x uso proibido (art. 16)",
+        "texto": "Arma de **uso restrito**: **reclusão de 3 a 6 anos** e multa. Arma de **uso proibido**: **reclusão de 4 a 12 anos** (§ 2º, Pacote Anticrime).",
+        "exemplos": [],
+        "macete": "Restrito 3-6; proibido 4-12.",
+        "atencao": "Raspar a numeração da arma tem a mesma pena do caput do art. 16 (§ 1º, IV)."
+      },
+      "dica": "A arma proibida tem pena maior que a restrita.",
+      "dicaBolso": "Arma de uso proibido: reclusão de 4 a 12 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.826/2003, art. 16, caput e § 2º (planalto.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Segundo a Lei nº 10.826/2003, incorre nas mesmas penas do crime de posse ou porte ilegal de arma de fogo de uso restrito quem:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "suprimir ou alterar marca, numeração ou qualquer sinal de identificação de arma de fogo ou artefato."
+        },
+        {
+          "letra": "B",
+          "texto": "deixar de renovar o registro de arma de uso permitido no prazo."
+        },
+        {
+          "letra": "C",
+          "texto": "transportar arma registrada desmuniciada com guia de tráfego."
+        },
+        {
+          "letra": "D",
+          "texto": "entregar espontaneamente a arma à Polícia Federal."
+        },
+        {
+          "letra": "E",
+          "texto": "guardar arma registrada em cofre na própria residência."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 16, § 1º, I, pune com as mesmas penas do caput (reclusão de 3 a 6 anos e multa) quem suprimir ou alterar marca, numeração ou sinal de identificação de arma de fogo ou artefato. Entregar a arma espontaneamente é estimulado pela própria lei (campanha do desarmamento).",
+      "aula": {
+        "titulo": "Condutas equiparadas ao uso restrito",
+        "texto": "Recebem a pena do art. 16: **raspar ou alterar numeração**, **modificar a arma** para torná-la de uso restrito, **portar arma com numeração raspada**, vender arma a **criança ou adolescente**, entre outras.",
+        "exemplos": [],
+        "macete": "Numeração raspada = pena de uso restrito.",
+        "atencao": "Mesmo uma arma originalmente de uso permitido, se raspada, gera a pena do art. 16."
+      },
+      "dica": "Procure a conduta que dificulta o rastreio da arma.",
+      "dicaBolso": "Raspar numeração: mesma pena do uso restrito.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.826/2003, art. 16, § 1º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Estatuto do Desarmamento, a pena do crime de comércio ilegal de arma de fogo (art. 17), com a redação dada pela Lei nº 13.964/2019, é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reclusão, de 2 a 4 anos, e multa."
+        },
+        {
+          "letra": "B",
+          "texto": "reclusão, de 4 a 8 anos, e multa."
+        },
+        {
+          "letra": "C",
+          "texto": "reclusão, de 6 a 12 anos, e multa."
+        },
+        {
+          "letra": "D",
+          "texto": "reclusão, de 8 a 16 anos, e multa."
+        },
+        {
+          "letra": "E",
+          "texto": "detenção, de 1 a 3 anos, e multa."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Após o Pacote Anticrime (Lei 13.964/2019), o art. 17 passou a prever reclusão de 6 a 12 anos e multa. A pena antiga era de 4 a 8 anos. O tráfico internacional (art. 18) passou a ter reclusão de 8 a 16 anos.",
+      "aula": {
+        "titulo": "Comércio ilegal e tráfico internacional",
+        "texto": "**Comércio ilegal** (art. 17): **reclusão de 6 a 12 anos** e multa. **Tráfico internacional** (art. 18): **reclusão de 8 a 16 anos** e multa. Nos dois, a pena aumenta da **metade** se a arma for de **uso proibido ou restrito** (art. 19).",
+        "exemplos": [],
+        "macete": "Comércio 6-12; tráfico internacional 8-16.",
+        "atencao": "A pena de 4 a 8 anos é a redação antiga, já revogada."
+      },
+      "dica": "Lembre que o Pacote Anticrime aumentou essas penas.",
+      "dicaBolso": "Comércio ilegal de arma: reclusão de 6 a 12 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.826/2003, arts. 17, 18 e 19 (planalto.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Conforme a Lei nº 10.826/2003, a pena dos crimes previstos nos arts. 14, 15, 16, 17 e 18 é aumentada da metade se forem praticados:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "durante o período noturno."
+        },
+        {
+          "letra": "B",
+          "texto": "por integrante dos órgãos e empresas referidas nos arts. 6º, 7º e 8º da Lei, ou se o agente for reincidente específico em crimes dessa natureza."
+        },
+        {
+          "letra": "C",
+          "texto": "em dia de feriado nacional."
+        },
+        {
+          "letra": "D",
+          "texto": "por pessoa maior de 70 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "em zona rural."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 20 aumenta da metade a pena dos crimes dos arts. 14 a 18 se forem praticados por integrante dos órgãos e empresas dos arts. 6º, 7º e 8º (que têm porte por lei, como guardas municipais e policiais) ou por reincidente específico.",
+      "aula": {
+        "titulo": "Aumento para quem tem porte funcional (art. 20)",
+        "texto": "A pena dos arts. **14 a 18** aumenta **da metade** se o autor for **integrante dos órgãos e empresas com porte legal** (arts. 6º, 7º e 8º) ou **reincidente específico**.",
+        "exemplos": [],
+        "macete": "Quem deveria dar exemplo paga mais: metade a mais.",
+        "atencao": "Os guardas municipais estão no art. 6º; o aumento pode alcançá-los."
+      },
+      "dica": "A lei pune com mais rigor quem tem porte por causa da função.",
+      "dicaBolso": "Integrante de órgão com porte: pena aumentada da metade.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.826/2003, art. 20 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Estatuto do Desarmamento, a autorização de porte de arma de fogo de uso permitido perderá automaticamente sua eficácia caso o portador:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "mude de endereço dentro do mesmo Município."
+        },
+        {
+          "letra": "B",
+          "texto": "seja detido ou abordado em estado de embriaguez ou sob efeito de substâncias químicas ou alucinógenas."
+        },
+        {
+          "letra": "C",
+          "texto": "complete 50 anos de idade."
+        },
+        {
+          "letra": "D",
+          "texto": "viaje para outro Estado."
+        },
+        {
+          "letra": "E",
+          "texto": "troque de emprego."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 10, § 2º, diz que a autorização de porte perderá automaticamente sua eficácia caso o portador seja detido ou abordado em estado de embriaguez ou sob efeito de substâncias químicas ou alucinógenas.",
+      "aula": {
+        "titulo": "Perda automática do porte (art. 10, § 2º)",
+        "texto": "O porte de uso permitido **perde a eficácia automaticamente** se o portador for **detido ou abordado embriagado** ou **sob efeito de substâncias químicas ou alucinógenas**.",
+        "exemplos": [],
+        "macete": "Arma e álcool não combinam: perde o porte na hora.",
+        "atencao": "A perda é automática; não depende de processo."
+      },
+      "dica": "Pense no risco de arma com álcool ou drogas.",
+      "dicaBolso": "Abordado embriagado: porte perde a eficácia.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.826/2003, art. 10, § 2º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com a Lei nº 10.826/2003, a autorização para o porte de arma de fogo de uso permitido, em todo o território nacional, é de competência:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "da Polícia Militar do Estado de residência."
+        },
+        {
+          "letra": "B",
+          "texto": "da Polícia Federal, e somente será concedida após autorização do Sinarm."
+        },
+        {
+          "letra": "C",
+          "texto": "do Prefeito do Município de residência."
+        },
+        {
+          "letra": "D",
+          "texto": "do Exército, exclusivamente, sem consulta à Polícia Federal."
+        },
+        {
+          "letra": "E",
+          "texto": "do juiz da comarca."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 10 diz que a autorização para o porte de arma de fogo de uso permitido, em todo o território nacional, é de competência da Polícia Federal e somente será concedida após autorização do Sinarm (Sistema Nacional de Armas).",
+      "aula": {
+        "titulo": "Quem autoriza o porte (art. 10)",
+        "texto": "O porte de arma de **uso permitido** para o cidadão é concedido pela **Polícia Federal**, após **autorização do Sinarm**. O interessado deve demonstrar **efetiva necessidade** por atividade de risco ou ameaça.",
+        "exemplos": [],
+        "macete": "Porte civil: PF + Sinarm.",
+        "atencao": "O porte é a regra proibida (art. 6º); a autorização é exceção."
+      },
+      "dica": "Sinarm é sistema federal.",
+      "dicaBolso": "Porte de uso permitido: Polícia Federal, após o Sinarm.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.826/2003, art. 10 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o Estatuto do Desarmamento, é proibido o porte de arma de fogo em todo o território nacional, salvo para os casos previstos em legislação própria e para os integrantes listados no art. 6º, entre os quais:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "os integrantes das guardas municipais, nas condições da Lei e do regulamento."
+        },
+        {
+          "letra": "B",
+          "texto": "os vereadores, em razão do mandato."
+        },
+        {
+          "letra": "C",
+          "texto": "os professores da rede pública."
+        },
+        {
+          "letra": "D",
+          "texto": "os agentes comunitários de saúde."
+        },
+        {
+          "letra": "E",
+          "texto": "os conselheiros tutelares."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 6º proíbe o porte de arma em todo o território nacional, salvo os casos previstos em legislação própria e os integrantes que lista, como as Forças Armadas, as polícias e as guardas municipais (incisos III e IV). O STF, nas ADIs 5538 e 5948, afastou as limitações por número de habitantes previstas para as guardas.",
+      "aula": {
+        "titulo": "Porte funcional (art. 6º)",
+        "texto": "A regra é a **proibição do porte**. As exceções do art. 6º incluem **Forças Armadas**, **polícias**, **guardas municipais**, **agentes penitenciários**, **guardas portuários**, entre outros. Para as guardas, o **STF** derrubou os limites por população do Município (ADIs 5538 e 5948).",
+        "exemplos": [],
+        "macete": "Porte é proibido; o art. 6º traz as exceções.",
+        "atencao": "Vereador, professor e conselheiro tutelar não têm porte por função."
+      },
+      "dica": "Procure a categoria ligada à segurança pública.",
+      "dicaBolso": "Guardas municipais estão entre as exceções do art. 6º.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.826/2003, art. 6º, III e IV; STF, ADIs 5538 e 5948 (planalto.gov.br; stf.jus.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sobre o crime de posse ou porte ilegal de arma de fogo de uso restrito, previsto no art. 16 da Lei nº 10.826/2003, a pena prevista no caput é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "detenção, de 6 meses a 2 anos, e multa."
+        },
+        {
+          "letra": "B",
+          "texto": "reclusão, de 2 a 4 anos, e multa."
+        },
+        {
+          "letra": "C",
+          "texto": "reclusão, de 3 a 6 anos, e multa."
+        },
+        {
+          "letra": "D",
+          "texto": "reclusão, de 6 a 12 anos, e multa."
+        },
+        {
+          "letra": "E",
+          "texto": "reclusão, de 8 a 16 anos, e multa."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 16, caput, prevê reclusão, de 3 a 6 anos, e multa, para quem possuir, detiver, portar, adquirir, fornecer, receber, ter em depósito, transportar, ceder, emprestar, remeter, empregar, manter sob guarda ou ocultar arma de fogo, acessório ou munição de uso restrito, sem autorização.",
+      "aula": {
+        "titulo": "Uso restrito (art. 16, caput)",
+        "texto": "No art. 16, **posse e porte** de arma de **uso restrito** têm a **mesma pena**: **reclusão de 3 a 6 anos** e multa.",
+        "exemplos": [],
+        "macete": "Restrito: 3 a 6, posse ou porte.",
+        "atencao": "No uso restrito, a lei não diferencia posse de porte."
+      },
+      "dica": "É a pena intermediária da lista.",
+      "dicaBolso": "Uso restrito: reclusão de 3 a 6 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.826/2003, art. 16, caput (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme a Lei nº 10.826/2003, vender, entregar ou fornecer, ainda que gratuitamente, arma de fogo, acessório, munição ou explosivo a criança ou adolescente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "não é crime, mas infração administrativa."
+        },
+        {
+          "letra": "B",
+          "texto": "é crime punido com as mesmas penas do caput do art. 16 (reclusão de 3 a 6 anos e multa)."
+        },
+        {
+          "letra": "C",
+          "texto": "é crime de menor potencial ofensivo."
+        },
+        {
+          "letra": "D",
+          "texto": "é punido apenas com multa."
+        },
+        {
+          "letra": "E",
+          "texto": "é crime de omissão de cautela."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 16, § 1º, V, pune com as penas do caput (reclusão de 3 a 6 anos e multa) quem vender, entregar ou fornecer, ainda que gratuitamente, arma de fogo, acessório, munição ou explosivo a criança ou adolescente.",
+      "aula": {
+        "titulo": "Arma para criança ou adolescente",
+        "texto": "Fornecer **arma, acessório, munição ou explosivo** a **criança ou adolescente**, mesmo **de graça**, é crime com a pena do **art. 16** (reclusão de 3 a 6 anos).",
+        "exemplos": [],
+        "macete": "Arma para menor: pena de uso restrito.",
+        "atencao": "Não confunda com a omissão de cautela (art. 13), que é um descuido."
+      },
+      "dica": "Aqui há fornecimento intencional, não descuido.",
+      "dicaBolso": "Arma a criança ou adolescente: pena do art. 16.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.826/2003, art. 16, § 1º, V (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Estatuto do Desarmamento, os crimes de posse irregular (art. 12), porte ilegal de uso permitido (art. 14) e posse ou porte de uso restrito (art. 16) têm a pena aumentada de 2/3 (dois terços) quando:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "praticados por maior de 60 anos."
+        },
+        {
+          "letra": "B",
+          "texto": "praticados em concurso com crimes previstos na Lei nº 11.343/2006 ou vinculados ao comércio ilícito de entorpecentes."
+        },
+        {
+          "letra": "C",
+          "texto": "praticados durante o repouso noturno."
+        },
+        {
+          "letra": "D",
+          "texto": "a arma estiver desmuniciada."
+        },
+        {
+          "letra": "E",
+          "texto": "o agente for primário."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 21-A, incluído no Estatuto pela Lei 15.358/2026, aumenta em 2/3 as penas dos arts. 12, 14 e 16 quando praticados em concurso com crimes da Lei de Drogas (Lei 11.343/2006) ou vinculados ao comércio ilícito de entorpecentes.",
+      "aula": {
+        "titulo": "Arma e tráfico de drogas (art. 21-A)",
+        "texto": "Desde a **Lei 15.358/2026**, a pena dos arts. **12, 14 e 16** aumenta **2/3** quando o crime ocorre **junto com crime da Lei de Drogas** ou ligado ao **tráfico**.",
+        "exemplos": [],
+        "macete": "Arma + droga = mais 2/3.",
+        "atencao": "É regra recente; confira sempre a redação atualizada da lei."
+      },
+      "dica": "A causa de aumento liga armas e entorpecentes.",
+      "dicaBolso": "Arma ligada ao tráfico: pena aumentada de 2/3.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.826/2003, art. 21-A, incluído pela Lei nº 15.358/2026 (planalto.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Conforme a Lei nº 10.826/2003, a pena dos crimes de comércio ilegal (art. 17) e de tráfico internacional de arma de fogo (art. 18) é aumentada da metade se:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a arma de fogo, acessório ou munição forem de uso proibido ou restrito."
+        },
+        {
+          "letra": "B",
+          "texto": "o crime for cometido por pessoa primária."
+        },
+        {
+          "letra": "C",
+          "texto": "a arma estiver registrada."
+        },
+        {
+          "letra": "D",
+          "texto": "o crime ocorrer em área rural."
+        },
+        {
+          "letra": "E",
+          "texto": "o agente confessar."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 19 diz que, nos crimes dos arts. 17 e 18, a pena é aumentada da metade se a arma de fogo, acessório ou munição forem de uso proibido ou restrito.",
+      "aula": {
+        "titulo": "Aumento do art. 19",
+        "texto": "No **comércio ilegal** e no **tráfico internacional**, a pena sobe **metade** se o objeto for de **uso proibido ou restrito**.",
+        "exemplos": [],
+        "macete": "Art. 19: 17 e 18 + restrito ou proibido = metade a mais.",
+        "atencao": "O art. 20 é outro aumento: para integrantes de órgãos com porte ou reincidentes."
+      },
+      "dica": "O aumento depende do tipo de arma.",
+      "dicaBolso": "Comércio ou tráfico de arma restrita: pena + metade.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.826/2003, art. 19 (planalto.gov.br).",
+      "dificuldade": 3
+    }
+  ]
+}
