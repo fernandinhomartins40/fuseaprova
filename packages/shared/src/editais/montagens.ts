@@ -32,6 +32,7 @@ import { MONTAGEM_TIJUCAS_2026 } from './tijucas2026/montagem.js';
 import { MONTAGEM_BARRA_DO_GARCAS_2026 } from './barraDoGarcas2026/montagem.js';
 import { MONTAGEM_SETE_BARRAS_2026 } from './seteBarras2026/montagem.js';
 import { MONTAGEM_IRAPUA_2026 } from './irapua2026/montagem.js';
+import { MONTAGEM_BAIA_DA_TRAICAO_2026 } from './baiaDaTraicao2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -65,4 +66,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_BARRA_DO_GARCAS_2026,
   MONTAGEM_SETE_BARRAS_2026,
   MONTAGEM_IRAPUA_2026,
+  MONTAGEM_BAIA_DA_TRAICAO_2026,
 ];
