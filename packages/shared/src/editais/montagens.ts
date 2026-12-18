@@ -41,6 +41,7 @@ import { MONTAGEM_ANCHIETA_2026 } from './anchieta2026/montagem.js';
 import { MONTAGEM_PRINCESA_2026 } from './princesa2026/montagem.js';
 import { MONTAGEM_TIO_HUGO_2026 } from './tioHugo2026/montagem.js';
 import { MONTAGEM_CIM_AMFRI_2026 } from './cimAmfri2026/montagem.js';
+import { MONTAGEM_DIVINOLANDIA_2026 } from './divinolandia2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -83,4 +84,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_PRINCESA_2026,
   MONTAGEM_TIO_HUGO_2026,
   MONTAGEM_CIM_AMFRI_2026,
+  MONTAGEM_DIVINOLANDIA_2026,
 ];

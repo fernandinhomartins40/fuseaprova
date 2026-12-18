@@ -19,3 +19,4 @@ No servidor, cada arquivo vai para `ARQUIVOS_DIR/brasoes/` com o mesmo nome. O n
 | princesa-sc.png | Princesa-SC | Wikimedia Commons, "Brasão do município de Princesa (SC).png" (autor: Prefeitura Municipal de Princesa), PNG de 614 px | Domínio público |
 | tio-hugo-rs.png | Tio Hugo-RS | Wikimedia Commons, "Tio Hugorsbrasoes.jpg" (autor: Prefeitura de Tio Hugo), convertido para PNG (baixa resolução, cerca de 200 px) | Domínio público |
 | santa-catarina.png | Estado de Santa Catarina (órgãos estaduais e consórcios de SC) | Wikimedia Commons, "Brasão de Santa Catarina.svg", PNG de 960 px | Domínio público |
+| divinolandia-sp.png | Divinolândia-SP | Wikimedia Commons, "BrasãoDivinolândia.jpg" (categoria Coats of arms of São Paulo; autor: Prefeitura de Divinolândia), convertido para PNG de 960 px | Domínio público |
