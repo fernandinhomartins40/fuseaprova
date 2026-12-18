@@ -15,7 +15,7 @@ describe('edital de Prefeitura de São José dos Pinhais-PR (Instituto AOCP)', (
     expect(CARGOS_SAO_JOSE_DOS_PINHAIS).toHaveLength(34);
     expect(totalDeVagas(e)).toBe(83);
     expect(CARGOS_SAO_JOSE_DOS_PINHAIS.reduce((s, c) => s + (c.vagas ?? 0), 0)).toBe(83);
-    expect(p.bancasDoConcurso).toEqual(['Instituto AOCP']);
+    expect(p.bancasDoConcurso).toEqual(['AOCP']);
   });
 
   it('todo cargo tem área, profissões válidas sem repetir, prova e conteúdo', () => {

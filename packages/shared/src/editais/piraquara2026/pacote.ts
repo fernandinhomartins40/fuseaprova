@@ -18,6 +18,6 @@ export const PACOTE_PIRAQUARA_2026: PacoteEdital = {
     ordem: 19,
   },
   temasDoEdital: {},
-  bancasDoConcurso: ['Instituto Univida'],
+  bancasDoConcurso: ['Univida'],
   edital: EDITAL_PUBLICO_PIRAQUARA,
 };

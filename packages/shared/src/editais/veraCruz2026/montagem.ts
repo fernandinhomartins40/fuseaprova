@@ -7,7 +7,7 @@ import { COMUNS_VERA_CRUZ, ESPECIFICOS_VERA_CRUZ } from './textos.gerado.js';
 export const MONTAGEM_VERA_CRUZ_2026: MontagemConcurso = {
   slug: 'vera-cruz-rs-2026',
   nome: 'Concurso da Prefeitura de Vera Cruz-RS 2026/27',
-  banca: 'Instituto Legalle',
+  banca: 'Legalle',
   orgao: "Município de Vera Cruz",
   municipio: "Vera Cruz",
   uf: 'RS',

@@ -7,7 +7,7 @@ import { COMUNS_SANTA_LUZIA_PB, ESPECIFICOS_SANTA_LUZIA_PB } from './textos.gera
 export const MONTAGEM_SANTA_LUZIA_PB_2026: MontagemConcurso = {
   slug: 'santa-luzia-pb-2026',
   nome: 'Concurso da Prefeitura de Santa Luzia-PB 2026/27',
-  banca: 'EDUCA-PB',
+  banca: 'EDUCA',
   orgao: "Prefeitura Municipal de Santa Luzia",
   municipio: "Santa Luzia",
   uf: 'PB',

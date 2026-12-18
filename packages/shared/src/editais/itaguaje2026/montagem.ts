@@ -7,7 +7,7 @@ import { COMUNS_ITAGUAJE, ESPECIFICOS_ITAGUAJE } from './textos.gerado.js';
 export const MONTAGEM_ITAGUAJE_2026: MontagemConcurso = {
   slug: 'itaguaje-pr-2026',
   nome: 'Concurso da Prefeitura de Itaguajé-PR 2026/27',
-  banca: 'Instituto Unicampo',
+  banca: 'Unicampo',
   orgao: "Prefeitura Municipal de Itaguajé",
   municipio: "Itaguajé",
   uf: 'PR',

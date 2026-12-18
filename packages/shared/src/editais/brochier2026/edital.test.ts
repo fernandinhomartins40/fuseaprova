@@ -15,7 +15,7 @@ describe('edital de Prefeitura de Brochier-RS (Legalle Concursos)', () => {
     expect(CARGOS_BROCHIER).toHaveLength(8);
     expect(totalDeVagas(e)).toBe(14);
     expect(CARGOS_BROCHIER.reduce((s, c) => s + (c.vagas ?? 0), 0)).toBe(14);
-    expect(p.bancasDoConcurso).toEqual(['Legalle Concursos']);
+    expect(p.bancasDoConcurso).toEqual(['Legalle']);
   });
 
   it('todo cargo tem área, profissões válidas sem repetir, prova e conteúdo', () => {

@@ -7,7 +7,7 @@ import { COMUNS_PARECI_NOVO, ESPECIFICOS_PARECI_NOVO } from './textos.gerado.js'
 export const MONTAGEM_PARECI_NOVO_2026: MontagemConcurso = {
   slug: 'pareci-novo-rs-2026',
   nome: 'Concurso da Prefeitura de Pareci Novo-RS 2026/27',
-  banca: 'Instituto Objetiva',
+  banca: 'Objetiva',
   orgao: "Município de Pareci Novo",
   municipio: "Pareci Novo",
   uf: 'RS',

@@ -15,7 +15,7 @@ describe('edital de Prefeitura de Santa Luzia-PB (EDUCA-PB)', () => {
     expect(CARGOS_SANTA_LUZIA_PB).toHaveLength(32);
     expect(totalDeVagas(e)).toBe(168);
     expect(CARGOS_SANTA_LUZIA_PB.reduce((s, c) => s + (c.vagas ?? 0), 0)).toBe(168);
-    expect(p.bancasDoConcurso).toEqual(['EDUCA-PB']);
+    expect(p.bancasDoConcurso).toEqual(['EDUCA']);
   });
 
   it('todo cargo tem área, profissões válidas sem repetir, prova e conteúdo', () => {

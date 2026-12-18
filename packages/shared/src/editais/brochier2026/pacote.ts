@@ -18,6 +18,6 @@ export const PACOTE_BROCHIER_2026: PacoteEdital = {
     ordem: 19,
   },
   temasDoEdital: {},
-  bancasDoConcurso: ['Legalle Concursos'],
+  bancasDoConcurso: ['Legalle'],
   edital: EDITAL_PUBLICO_BROCHIER,
 };

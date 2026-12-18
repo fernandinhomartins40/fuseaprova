@@ -15,7 +15,7 @@ describe('edital de Prefeitura de Pareci Novo-RS (Instituto Objetiva)', () => {
     expect(CARGOS_PARECI_NOVO).toHaveLength(20);
     expect(totalDeVagas(e)).toBe(45);
     expect(CARGOS_PARECI_NOVO.reduce((s, c) => s + (c.vagas ?? 0), 0)).toBe(45);
-    expect(p.bancasDoConcurso).toEqual(['Instituto Objetiva']);
+    expect(p.bancasDoConcurso).toEqual(['Objetiva']);
   });
 
   it('todo cargo tem área, profissões válidas sem repetir, prova e conteúdo', () => {

@@ -18,6 +18,6 @@ export const PACOTE_VERA_CRUZ_2026: PacoteEdital = {
     ordem: 19,
   },
   temasDoEdital: {},
-  bancasDoConcurso: ['Instituto Legalle'],
+  bancasDoConcurso: ['Legalle'],
   edital: EDITAL_PUBLICO_VERA_CRUZ,
 };

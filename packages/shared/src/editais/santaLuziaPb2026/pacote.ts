@@ -18,6 +18,6 @@ export const PACOTE_SANTA_LUZIA_PB_2026: PacoteEdital = {
     ordem: 19,
   },
   temasDoEdital: {},
-  bancasDoConcurso: ['EDUCA-PB'],
+  bancasDoConcurso: ['EDUCA'],
   edital: EDITAL_PUBLICO_SANTA_LUZIA_PB,
 };

@@ -15,7 +15,7 @@ describe('edital de Prefeitura de Paiçandu-PR (Instituto Unicampo)', () => {
     expect(CARGOS_PAICANDU).toHaveLength(37);
     expect(totalDeVagas(e)).toBe(37);
     expect(CARGOS_PAICANDU.reduce((s, c) => s + (c.vagas ?? 0), 0)).toBe(37);
-    expect(p.bancasDoConcurso).toEqual(['Instituto Unicampo']);
+    expect(p.bancasDoConcurso).toEqual(['Unicampo']);
   });
 
   it('todo cargo tem área, profissões válidas sem repetir, prova e conteúdo', () => {

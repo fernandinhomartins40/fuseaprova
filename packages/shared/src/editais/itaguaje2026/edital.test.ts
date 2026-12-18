@@ -15,7 +15,7 @@ describe('edital de Prefeitura de Itaguajé-PR (Instituto Unicampo)', () => {
     expect(CARGOS_ITAGUAJE).toHaveLength(10);
     expect(totalDeVagas(e)).toBe(10);
     expect(CARGOS_ITAGUAJE.reduce((s, c) => s + (c.vagas ?? 0), 0)).toBe(10);
-    expect(p.bancasDoConcurso).toEqual(['Instituto Unicampo']);
+    expect(p.bancasDoConcurso).toEqual(['Unicampo']);
   });
 
   it('todo cargo tem área, profissões válidas sem repetir, prova e conteúdo', () => {

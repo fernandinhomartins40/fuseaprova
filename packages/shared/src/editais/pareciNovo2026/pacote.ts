@@ -18,6 +18,6 @@ export const PACOTE_PARECI_NOVO_2026: PacoteEdital = {
     ordem: 19,
   },
   temasDoEdital: {},
-  bancasDoConcurso: ['Instituto Objetiva'],
+  bancasDoConcurso: ['Objetiva'],
   edital: EDITAL_PUBLICO_PARECI_NOVO,
 };

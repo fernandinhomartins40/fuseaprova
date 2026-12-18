@@ -18,6 +18,6 @@ export const PACOTE_PAICANDU_2026: PacoteEdital = {
     ordem: 19,
   },
   temasDoEdital: {},
-  bancasDoConcurso: ['Instituto Unicampo'],
+  bancasDoConcurso: ['Unicampo'],
   edital: EDITAL_PUBLICO_PAICANDU,
 };

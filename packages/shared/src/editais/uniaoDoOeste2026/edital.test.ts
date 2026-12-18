@@ -15,7 +15,7 @@ describe('edital de Prefeitura de União do Oeste-SC (Instituto Fucap)', () => {
     expect(CARGOS_UNIAO_DO_OESTE).toHaveLength(14);
     expect(totalDeVagas(e)).toBe(10);
     expect(CARGOS_UNIAO_DO_OESTE.reduce((s, c) => s + (c.vagas ?? 0), 0)).toBe(10);
-    expect(p.bancasDoConcurso).toEqual(['Instituto Fucap']);
+    expect(p.bancasDoConcurso).toEqual(['Fucap']);
   });
 
   it('todo cargo tem área, profissões válidas sem repetir, prova e conteúdo', () => {

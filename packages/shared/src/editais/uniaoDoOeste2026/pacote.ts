@@ -18,6 +18,6 @@ export const PACOTE_UNIAO_DO_OESTE_2026: PacoteEdital = {
     ordem: 19,
   },
   temasDoEdital: {},
-  bancasDoConcurso: ['Instituto Fucap'],
+  bancasDoConcurso: ['Fucap'],
   edital: EDITAL_PUBLICO_UNIAO_DO_OESTE,
 };

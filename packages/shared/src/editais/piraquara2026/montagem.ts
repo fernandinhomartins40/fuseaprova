@@ -7,7 +7,7 @@ import { COMUNS_PIRAQUARA, ESPECIFICOS_PIRAQUARA } from './textos.gerado.js';
 export const MONTAGEM_PIRAQUARA_2026: MontagemConcurso = {
   slug: 'piraquara-pr-2026',
   nome: 'Concurso da Prefeitura de Piraquara-PR 2026/27',
-  banca: 'Instituto Univida',
+  banca: 'Univida',
   orgao: "Prefeitura Municipal de Piraquara",
   municipio: "Piraquara",
   uf: 'PR',

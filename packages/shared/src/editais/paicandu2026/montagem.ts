@@ -7,7 +7,7 @@ import { COMUNS_PAICANDU, ESPECIFICOS_PAICANDU } from './textos.gerado.js';
 export const MONTAGEM_PAICANDU_2026: MontagemConcurso = {
   slug: 'paicandu-pr-2026',
   nome: 'Concurso da Prefeitura de Paiçandu-PR 2026/27',
-  banca: 'Instituto Unicampo',
+  banca: 'Unicampo',
   orgao: "Prefeitura Municipal de Paiçandu",
   municipio: "Paiçandu",
   uf: 'PR',

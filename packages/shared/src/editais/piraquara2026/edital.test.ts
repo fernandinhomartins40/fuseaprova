@@ -15,7 +15,7 @@ describe('edital de Prefeitura de Piraquara-PR (Instituto Univida)', () => {
     expect(CARGOS_PIRAQUARA).toHaveLength(1);
     expect(totalDeVagas(e)).toBe(50);
     expect(CARGOS_PIRAQUARA.reduce((s, c) => s + (c.vagas ?? 0), 0)).toBe(50);
-    expect(p.bancasDoConcurso).toEqual(['Instituto Univida']);
+    expect(p.bancasDoConcurso).toEqual(['Univida']);
   });
 
   it('todo cargo tem área, profissões válidas sem repetir, prova e conteúdo', () => {

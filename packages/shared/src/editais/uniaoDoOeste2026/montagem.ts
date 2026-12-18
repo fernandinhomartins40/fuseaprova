@@ -7,7 +7,7 @@ import { COMUNS_UNIAO_DO_OESTE, ESPECIFICOS_UNIAO_DO_OESTE } from './textos.gera
 export const MONTAGEM_UNIAO_DO_OESTE_2026: MontagemConcurso = {
   slug: 'uniao-do-oeste-sc-2026',
   nome: 'Concurso da Prefeitura de União do Oeste-SC 2026/27',
-  banca: 'Instituto Fucap',
+  banca: 'Fucap',
   orgao: "Prefeitura Municipal de União do Oeste",
   municipio: "União do Oeste",
   uf: 'SC',

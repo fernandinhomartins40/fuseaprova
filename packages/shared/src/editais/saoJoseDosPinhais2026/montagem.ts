@@ -7,7 +7,7 @@ import { COMUNS_SAO_JOSE_DOS_PINHAIS, ESPECIFICOS_SAO_JOSE_DOS_PINHAIS } from '.
 export const MONTAGEM_SAO_JOSE_DOS_PINHAIS_2026: MontagemConcurso = {
   slug: 'sao-jose-dos-pinhais-pr-2026',
   nome: 'Concurso da Prefeitura de São José dos Pinhais-PR 2026/27',
-  banca: 'Instituto AOCP',
+  banca: 'AOCP',
   orgao: "Prefeitura Municipal de São José dos Pinhais",
   municipio: "São José dos Pinhais",
   uf: 'PR',

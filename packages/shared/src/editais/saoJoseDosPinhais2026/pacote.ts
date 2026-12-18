@@ -18,6 +18,6 @@ export const PACOTE_SAO_JOSE_DOS_PINHAIS_2026: PacoteEdital = {
     ordem: 19,
   },
   temasDoEdital: {},
-  bancasDoConcurso: ['Instituto AOCP'],
+  bancasDoConcurso: ['AOCP'],
   edital: EDITAL_PUBLICO_SAO_JOSE_DOS_PINHAIS,
 };

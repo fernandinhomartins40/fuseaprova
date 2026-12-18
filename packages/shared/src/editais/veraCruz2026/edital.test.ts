@@ -15,7 +15,7 @@ describe('edital de Prefeitura de Vera Cruz-RS (Instituto Legalle)', () => {
     expect(CARGOS_VERA_CRUZ).toHaveLength(20);
     expect(totalDeVagas(e)).toBe(30);
     expect(CARGOS_VERA_CRUZ.reduce((s, c) => s + (c.vagas ?? 0), 0)).toBe(30);
-    expect(p.bancasDoConcurso).toEqual(['Instituto Legalle']);
+    expect(p.bancasDoConcurso).toEqual(['Legalle']);
   });
 
   it('todo cargo tem área, profissões válidas sem repetir, prova e conteúdo', () => {

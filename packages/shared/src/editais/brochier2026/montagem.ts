@@ -7,7 +7,7 @@ import { COMUNS_BROCHIER, ESPECIFICOS_BROCHIER } from './textos.gerado.js';
 export const MONTAGEM_BROCHIER_2026: MontagemConcurso = {
   slug: 'brochier-rs-2026',
   nome: 'Concurso da Prefeitura de Brochier-RS 2026/27',
-  banca: 'Legalle Concursos',
+  banca: 'Legalle',
   orgao: "Prefeitura Municipal de Brochier",
   municipio: "Brochier",
   uf: 'RS',
