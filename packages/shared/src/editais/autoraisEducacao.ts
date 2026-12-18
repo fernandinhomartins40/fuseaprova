@@ -1,9 +1,10 @@
 /**
- * D82: autorais de educação (legislação e pedagogia) que vários concursos usam. As chaves são as
- * mesmas em todos os pacotes, e o id da questão vem da chave e do enunciado: importar a mesma pasta
- * (`dados/autorais/sete-barras-sp-2026/`) com outro `--concurso` só cria a seção na trilha daquele
- * concurso, sem duplicar questão. Todas reaproveitam assuntos que já existem no banco, então valem
- * para a área de educação de qualquer concurso (D53).
+ * D82: autorais de educação (legislação e pedagogia) e de assistência social (SUAS) que vários
+ * concursos usam. As chaves são as mesmas em todos os pacotes, e o id da questão vem da chave e do
+ * enunciado: importar a mesma pasta com outro `--concurso` só cria a seção na trilha daquele
+ * concurso, sem duplicar questão. Pastas: `dados/autorais/sete-barras-sp-2026/educacao/` e
+ * `.../suas/` (importe só a pasta cujas chaves o pacote do concurso tem). Todas reaproveitam
+ * assuntos que já existem no banco, então valem para a área de qualquer concurso (D53).
  */
 import type { AssuntoAutoral } from './pacote.js';
 
@@ -25,6 +26,10 @@ const ASSUNTOS = {
   },
   'autoral-edu-infantil': { slug: 'educacao-infantil', nome: 'Educação infantil' },
   'autoral-edu-bncc': { slug: 'bncc', nome: 'BNCC (Base Nacional Comum Curricular)' },
+  'autoral-social-suas': {
+    slug: 'politica-de-assistencia-suas',
+    nome: 'Política de assistência social e SUAS',
+  },
 } as const;
 
 export type ChaveAutoralEducacao = keyof typeof ASSUNTOS;

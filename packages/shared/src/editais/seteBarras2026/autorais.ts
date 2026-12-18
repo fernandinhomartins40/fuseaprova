@@ -15,4 +15,6 @@ export const ASSUNTOS_AUTORAIS_SETE_BARRAS = assuntosAutoraisEducacao({
   'autoral-edu-desenvolvimento': [6, 7, 8, ...PEB],
   'autoral-edu-bncc': PEB,
   'autoral-edu-infantil': [6, 9],
+  // Assistente social e equipe do CRAS: LOAS, PNAS, Tipificação e serviços do SUAS.
+  'autoral-social-suas': [3],
 });
