@@ -3,6 +3,7 @@ import { porCodigo } from '../montagem.js';
 import type { PacoteEdital } from '../pacote.js';
 import { CARGOS_IMBUIA } from './cargos.js';
 import { EDITAL_PUBLICO_IMBUIA } from './editalPublico.js';
+import { TEMAS_DO_EDITAL_IMBUIA } from './temas.js';
 
 export const PACOTE_IMBUIA_2026: PacoteEdital = {
   slug: 'imbuia-sc-2026',
@@ -17,7 +18,7 @@ export const PACOTE_IMBUIA_2026: PacoteEdital = {
     area: 'administrativo',
     ordem: 19,
   },
-  temasDoEdital: {},
+  temasDoEdital: TEMAS_DO_EDITAL_IMBUIA,
   bancasDoConcurso: ['SC Treinamentos'],
   edital: EDITAL_PUBLICO_IMBUIA,
 };
