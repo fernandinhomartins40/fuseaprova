@@ -1,0 +1,718 @@
+{
+  "slug": "pareci-novo-rs-2026",
+  "pasta": "pareciNovo2026",
+  "constante": "PARECI_NOVO",
+  "municipio": "Pareci Novo",
+  "uf": "RS",
+  "ano": 2026,
+  "banca": "Instituto Objetiva",
+  "dataProva": "2027-01-31",
+  "cadastroReserva": true,
+  "orgao": "Município de Pareci Novo",
+  "numero": "Concurso Público nº 01/2026, Edital nº 01/2026",
+  "publicacao": "2026-11-26",
+  "regime": "Estatutário, conforme item 2.2 e Lei Complementar Municipal nº 380/1997.",
+  "validade": "Até 02 anos da publicação da homologação final, prorrogável uma vez por igual prazo, conforme item 9.2.",
+  "links": [
+    {
+      "titulo": "Página do concurso no Instituto Objetiva",
+      "url": "https://concursos.objetivas.com.br/informacoes/2634/"
+    },
+    {
+      "titulo": "Edital nº 01/2026 de abertura",
+      "url": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2634/anexos/3f6f193f-bb78-4a0a-af39-58f4a4f7cf3c.pdf"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-11-26",
+      "texto": "Publicação do extrato e do edital"
+    },
+    {
+      "inicio": "2026-11-26",
+      "fim": "2026-11-30",
+      "texto": "Impugnação do edital, das 11h do primeiro dia até às 11 do último dia"
+    },
+    {
+      "inicio": "2026-12-02",
+      "texto": "Abertura das inscrições às 13h"
+    },
+    {
+      "inicio": "2026-12-22",
+      "texto": "Encerramento das inscrições às 13h"
+    },
+    {
+      "inicio": "2026-12-22",
+      "texto": "Último dia para pagamento da taxa de inscrição, em horário bancário"
+    },
+    {
+      "inicio": "2027-01-08",
+      "texto": "Homologação preliminar das inscrições e demais disposições"
+    },
+    {
+      "inicio": "2027-01-11",
+      "fim": "2027-01-13",
+      "texto": "Recursos contra a homologação preliminar das inscrições, de 00h01min do primeiro dia até às 23h59min do último dia"
+    },
+    {
+      "inicio": "2027-01-22",
+      "texto": "Homologação definitiva das inscrições e convocação para a prova objetiva, com data, local e horário"
+    },
+    {
+      "inicio": "2027-01-31",
+      "texto": "Aplicação da prova objetiva"
+    },
+    {
+      "inicio": "2027-02-01",
+      "texto": "Divulgação do gabarito preliminar a partir das 14h"
+    },
+    {
+      "inicio": "2027-02-02",
+      "fim": "2027-02-04",
+      "texto": "Recursos contra o gabarito preliminar e vista online da prova padrão, de 00h01min do primeiro dia até às 23h59min do último dia"
+    },
+    {
+      "inicio": "2027-02-22",
+      "texto": "Divulgação do gabarito definitivo e do resultado preliminar da prova objetiva"
+    },
+    {
+      "inicio": "2027-02-23",
+      "fim": "2027-02-25",
+      "texto": "Recursos contra o resultado preliminar da prova objetiva e vista digitalizada do cartão de respostas, de 00h01min do primeiro dia até às 23h59min do último dia"
+    },
+    {
+      "inicio": "2027-03-04",
+      "texto": "Resultado definitivo da prova objetiva e convocação para as provas prática e de títulos"
+    },
+    {
+      "inicio": "2027-03-05",
+      "fim": "2027-03-09",
+      "texto": "Apresentação de títulos"
+    },
+    {
+      "inicio": "2027-03-14",
+      "texto": "Aplicação da prova prática"
+    },
+    {
+      "inicio": "2027-03-17",
+      "texto": "Resultado preliminar das provas prática e de títulos"
+    },
+    {
+      "inicio": "2027-03-18",
+      "fim": "2027-03-22",
+      "texto": "Recursos e vista online das provas prática e de títulos, de 00h01min do primeiro dia até às 23h59min do último dia"
+    },
+    {
+      "inicio": "2027-03-25",
+      "texto": "Resultado definitivo das provas prática e de títulos"
+    },
+    {
+      "inicio": "2027-03-25",
+      "texto": "Divulgação da realização do sorteio de desempate, se necessário"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-12-02",
+    "fim": "2026-12-22"
+  },
+  "provas": [
+    {
+      "nivel": "fundamental",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 2.0,
+          "total": 20.0
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 8,
+          "valor": 2.0,
+          "total": 16.0
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 6,
+          "valor": 2.0,
+          "total": 12.0
+        },
+        {
+          "nome": "Legislação",
+          "questoes": 6,
+          "valor": 2.0,
+          "total": 12.0
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 10,
+          "valor": 4.0,
+          "total": 40.0
+        }
+      ]
+    },
+    {
+      "nivel": "medio",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 2.0,
+          "total": 20.0
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 8,
+          "valor": 2.0,
+          "total": 16.0
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 6,
+          "valor": 2.0,
+          "total": 12.0
+        },
+        {
+          "nome": "Legislação",
+          "questoes": 6,
+          "valor": 2.0,
+          "total": 12.0
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 10,
+          "valor": 4.0,
+          "total": 40.0
+        }
+      ]
+    },
+    {
+      "nivel": "superior",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 2.0,
+          "total": 20.0
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 8,
+          "valor": 1.5,
+          "total": 12.0
+        },
+        {
+          "nome": "Legislação",
+          "questoes": 6,
+          "valor": 2.0,
+          "total": 12.0
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 16,
+          "valor": 3.5,
+          "total": 56.0
+        }
+      ]
+    }
+  ],
+  "notaMinima": "Obter 60% ou mais na nota final da prova objetiva, desde que não tenha zerado nenhuma das disciplinas, conforme item 6.2.2.",
+  "retificacoes": [],
+  "cargos": [
+    {
+      "codigo": 1,
+      "nome": "Agente Administrativo",
+      "nivel": "medio",
+      "vagas": 2,
+      "vagasTexto": "02+CR",
+      "salario": "R$ 2.971,88",
+      "carga": "40 horas",
+      "taxa": "R$ 109,51",
+      "requisitos": [
+        "Ensino Médio completo"
+      ],
+      "fases": [],
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "1. Direito Constitucional: Princípios constitucionais da administração pública. 2. Administração Pública: Aspectos Conceituais. Estrutura e Organização. Poderes da Administração Pública. Princípios da Administração Pública. 3. Direito Administrativo: Fundamentos: Conceito, fontes e princípios. Agentes públicos: espécies, poderes, deveres e prerrogativas; cargo, emprego e função públicos; responsabilidade civil, criminal e administrativa. Poderes administrativos: poder hierárquico; poder disciplinar; poder regulamentar; poder de polícia; uso e abuso do poder. Ato administrativo: conceitos, classificação, espécies e formas; vícios, validade, eficácia; atributos; extinção, desfazimento e sanatória; mérito, vinculação e discricionariedade. Serviços Públicos: conceito, classificação, regulamentação e controle; delegação: concessão, permissão, autorização. Controle e responsabilização da administração: controle administrativo; controle judicial; controle legislativo; responsabilidade civil do Estado. 4. Licitações e Contratos Administrativos: Licitações: conceito, natureza jurídica, objeto e finalidade; princípios básicos e correlatos; modalidades; obrigatoriedade, dispensa e inexigibilidade; procedimento licitatório; anulação, revogação e recursos administrativos; sanções e procedimento sancionatório; crimes em licitações e contratos administrativos. Contrato Administrativo: Conceito, principais características e espécies; formalização, execução e inexecução; duração, prorrogação, renovação e extinção; revisão e rescisão. 5. Comunicação Oficial e Redação Oficial: Princípios, características, qualidades, linguagem, Padrão Ofício, uso de expressões e vocábulos latinos. Documentos oficiais e expedientes administrativos: conceitos, tipos, apresentação e estrutura. 6. Relações Humanas no Trabalho: Comunicação, relacionamento interpessoal, comportamento individual e em grupo, normas de conduta no ambiente de trabalho, trabalho em equipe e atendimento ao público. 7. Arquivologia: Conceitos fundamentais, gerenciamento da informação, gestão de documentos, arquivos correntes, intermediários e permanentes, protocolos, avaliação de documentos, tipos de documentos e suportes físicos. 8. Administração de Recursos Materiais: Classificação de materiais, gestão de estoque, compras (modalidades, cadastro de fornecedores, entrada e conferência), armazenagem (critérios e técnicas), controle de bens, inventário e baixa de bens. 9. Normas Legais: - BRASIL. Lei nº 8.429/1992 - Improbidade Administrativa. - BRASIL. Lei nº 14.133/2021 - Lei de Licitações e Contratos Administrativos. - BRASIL. Lei nº 12.527/2011 - Lei de Acesso à Informação."
+    },
+    {
+      "codigo": 2,
+      "nome": "Atendente de Creche",
+      "nivel": "medio",
+      "vagas": 21,
+      "vagasTexto": "21+CR",
+      "salario": "R$ 2.377,50",
+      "carga": "30 horas",
+      "taxa": "R$ 109,51",
+      "requisitos": [
+        "Curso Normal, de Nível Médio (Magistério) completo e/ou Licenciatura Plena completa em Pedagogia"
+      ],
+      "fases": [],
+      "area": "educacao",
+      "profissoes": [
+        "apoio_escolar"
+      ],
+      "especificos": "1. Temas educacionais e pedagógicos: Psicologia da educação, do desenvolvimento e da aprendizagem infantil. Educação inclusiva e estratégias para a inclusão. Parceria entre escola e família: comunicação eficaz e construção de vínculos de confiança. Promoção da aprendizagem, autonomia, cooperação e desenvolvimento da criança. Práticas pedagógicas: atividades lúdicas, contação de histórias, jogos educativos, música, dança, artes visuais. Espaços, materiais, objetos e brinquedos como ferramentas pedagógicas. Convívio social, regras e resolução de conflitos. Comunicação, interação, afetividade e promoção de um ambiente de confiança. Saúde e bem-estar: alimentação, higiene e sono. Obesidade infantil: prevenção e manejo. Rotinas diárias: acolhida, alimentação, higiene, descanso, sono, atividades lúdicas, educativas e culturais, segurança e cuidados. Importância do brincar no desenvolvimento infantil. O brincar como ferramenta pedagógica: tipos de brincadeiras e suas funções. Comportamento infantil: manejo de agressividade, ansiedade, medo, choro, socialização, inclusão de crianças com necessidades especiais. Observação e avaliação do comportamento infantil: identificação de necessidades e intervenção adequada. Relações entre pares e facilitação de interações positivas. Funções executivas: desenvolvimento de autocontrole, memória de trabalho e flexibilidade cognitiva. Observação e escuta atenta às necessidades das crianças. TDAH, TEA, ansiedade, distúrbios e transtornos da fala e linguagem: características, estratégias de apoio e inclusão. Transição escolar: apoio e adaptação. Doenças comuns na infância: sinais, sintomas, prevenção e controle. Imunização e calendários de vacinação. Maus-tratos e negligência infantil: identificação, conduta e prevenção. Prevenção de acidentes e primeiros socorros. 2. Relações Humanas no Trabalho: Comunicação, relacionamento interpessoal, comportamento individual e em grupo, normas de conduta no ambiente de trabalho, trabalho em equipe e atendimento ao público. 3. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 193 a 232). - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 9.394/1996 - Lei de Diretrizes e Bases da Educação Nacional. - BRASIL. Lei nº 12.288/2010 - Estatuto da Igualdade Racial. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência."
+    },
+    {
+      "codigo": 3,
+      "nome": "Enfermeiro Padrão",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 5.869,46",
+      "carga": "40 horas",
+      "taxa": "R$ 136,89",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Enfermeiro"
+      ],
+      "fases": [],
+      "area": "saude_superior",
+      "profissoes": [
+        "enfermagem"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância em saúde. Educação para a saúde. Doenças transmissíveis. Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Epidemiologia. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Enfermagem: Fundamentos de enfermagem. Administração em enfermagem. Processo de enfermagem. Anatomia humana. Sinais vitais. Bases fisiológicas para a prática de enfermagem. Avaliação de saúde, anamnese e exame físico. Necessidades biopsicossociais do indivíduo nas diferentes faixas etárias. Diagnóstico e cuidado de enfermagem. Nutrição e dietética. Administração de medicamentos. Biossegurança. Prevenção e controle de infecções. Promoção, recuperação e reabilitação da saúde. Segurança do paciente. Assistência de enfermagem à criança, ao adulto e ao idoso. Enfermagem clínica. Enfermagem materno-infantil. Enfermagem médico-cirúrgica. Enfermagem e saúde mental. Assistência de enfermagem ao paciente crítico. Enfermagem de emergências. 3. Código de Ética Profissional. 4. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 193 a 232). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 10.741/2003 - Estatuto da Pessoa Idosa. - BRASIL. Lei nº 11.340/2006 - Lei Maria da Penha. - BRASIL. Lei nº 12.288/2010 - Estatuto da Igualdade Racial. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde. - BRASIL. Portaria nº 2.616/1998 - Diretrizes e normas para o controle de infecção hospitalar."
+    },
+    {
+      "codigo": 4,
+      "nome": "Especialista em Educação - Orientador Escolar",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 2.899,07",
+      "carga": "20 horas",
+      "taxa": "R$ 109,51",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Orientador Escolar"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Classificatório",
+          "detalhe": "Somente para aprovados na prova objetiva. Máximo de 01 título de formação acadêmica, com pontuação não cumulativa: doutorado 10,0; mestrado 6,0; especialização/MBA/residência 3,0. Máximo de 10,00 pontos. Itens 6.4 a 6.4.9.1."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "gestao_escolar"
+      ],
+      "especificos": "1. Temas Educacionais e Pedagógicos: Psicologia da educação, da aprendizagem e do desenvolvimento, incluindo neurociência. Planejamento e organização do trabalho pedagógico. Gestão democrática na escola. Teoria e prática de currículo, incluindo o projeto político-pedagógico. Interação entre escola, família e comunidade. Relações entre educação, sociedade e prática escolar. Educação em Direitos Humanos. Educação ambiental. Educação Socioemocional. Educação integral. Educação Especial/Inclusiva. Educação a distância. Uso de tecnologias da informação e comunicação na educação. Práticas pedagógicas e construção do conhecimento. Didática e prática histórico-cultural. Tendências pedagógicas na prática escolar. Concepções didático-pedagógicas e prática educativa. Metodologias de ensino. Processos de ensino e de aprendizagem. Relação professor/aluno. Compromisso social e ético do professor. Prática docente e gestão escolar. Organização do trabalho pedagógico em sala de aula. Componentes do processo de ensino: objetivos, conteúdos, métodos, estratégias e meios. Competências gerais da Educação Básica. Avaliação e suas implicações pedagógicas. Organização do ensino na Educação Básica. Temáticas relevantes no contexto escolar brasileiro: evasão e abandono escolar, comportamento e indisciplina, defasagem da aprendizagem, sucesso e fracasso escolar, violência e drogas, entre outros. Transtornos e Condições do Neurodesenvolvimento e Aprendizagem. Base Nacional Comum Curricular: introdução e estrutura. 2. Orientação Educacional: Trajetória da orientação, proposições teóricas e suas aplicações. Gestão de sala de aula. Professor, aluno e práticas pedagógicas. O cotidiano da sala de aula e o universo afetivo e sociocultural da criança. Motivação da aprendizagem. Orientação profissional e vocacional. O orientador como mediador das relações escola, família e comunidade. Os processos que constituem o cotidiano escolar e suas influências na escolarização. A orientação educacional como mediadora do sucesso na aprendizagem e permanência do aluno na escola. Orientação educacional no processo de avaliação. Instrumentos de medida e avaliação como subsídios no trabalho de orientação educacional: observação, análise de cenário, entrevistas, questionário, testes sociométricos, testes vocacionais. A orientação educacional e a construção de processos solidários e engajamento normativo. Conselho escolar e grêmio estudantil. Alunos e pais representantes de turma, conselho de classe. Convivência escolar e mediação de conflitos no contexto escolar. 3. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. Da Ordem Social - Art. 193 a 232. - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 9.394/1996 - Lei de Diretrizes e Bases da Educação Nacional. - BRASIL. Lei nº 12.288/2010 - Estatuto da Igualdade Racial. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 15.388/2026 - Plano Nacional de Educação - PNE. - BRASIL. Lei nº 14.113/2020 - Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb). - BRASIL. Resolução CNE/CP nº 2/2017 - Institui e orienta a implantação da Base Nacional Comum Curricular. - BRASIL. Resolução CNE/CEB nº 4/2010 - Diretrizes Curriculares Nacionais Gerais para a Educação Básica. - BRASIL. Resolução nº 7/2010 - Diretrizes Curriculares Nacionais para o Ensino Fundamental de 9 (nove) anos. - BRASIL. Parecer CNE/CP nº 3/2004 - Diretrizes Curriculares Nacionais para a Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana."
+    },
+    {
+      "codigo": 5,
+      "nome": "Especialista em Educação - Supervisor Escolar",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01+CR",
+      "salario": "R$ 2.899,07",
+      "carga": "20 horas",
+      "taxa": "R$ 109,51",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Supervisor Escolar"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Classificatório",
+          "detalhe": "Somente para aprovados na prova objetiva. Máximo de 01 título de formação acadêmica, com pontuação não cumulativa: doutorado 10,0; mestrado 6,0; especialização/MBA/residência 3,0. Máximo de 10,00 pontos. Itens 6.4 a 6.4.9.1."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "gestao_escolar"
+      ],
+      "especificos": "1. Temas Educacionais e Pedagógicos: Psicologia da educação, da aprendizagem e do desenvolvimento, incluindo neurociência. Planejamento e organização do trabalho pedagógico. Gestão democrática na escola. Teoria e prática de currículo, incluindo o projeto político-pedagógico. Interação entre escola, família e comunidade. Relações entre educação, sociedade e prática escolar. Educação em Direitos Humanos. Educação ambiental. Educação Socioemocional. Educação integral. Educação Especial/Inclusiva. Educação a distância. Uso de tecnologias da informação e comunicação na educação. Práticas pedagógicas e construção do conhecimento. Didática e prática histórico-cultural. Tendências pedagógicas na prática escolar. Concepções didático-pedagógicas e prática educativa. Metodologias de ensino. Processos de ensino e de aprendizagem. Relação professor/aluno. Compromisso social e ético do professor. Prática docente e gestão escolar. Organização do trabalho pedagógico em sala de aula. Componentes do processo de ensino: objetivos, conteúdos, métodos, estratégias e meios. Competências gerais da Educação Básica. Avaliação e suas implicações pedagógicas. Organização do ensino na Educação Básica. Temáticas relevantes no contexto escolar brasileiro: evasão e abandono escolar, comportamento e indisciplina, defasagem da aprendizagem, sucesso e fracasso escolar, violência e drogas, entre outros. Transtornos e Condições do Neurodesenvolvimento e Aprendizagem. Base Nacional Comum Curricular: introdução e estrutura. 2. Supervisão Educacional: Gestão e administração escolar. Gestão da proposta pedagógica. Processos democráticos e participativos na escola. Projeto Político-Pedagógico. Currículo e gestão escolar. Gestão do processo de ensino e aprendizagem. Planejamento e Prática em Supervisão Escolar. Liderança, Gerenciamento e Gestão de Pessoas. Fatores que interferem no processo ensino-aprendizagem e alternativas de superação das dificuldades encontradas. Indicadores educacionais e sociais. Construção de ações de melhoria da aprendizagem. Avaliação em todos os processos escolares. Construção de projetos pedagógicos da escola. Gestão do processo pedagógico. Formação de professores. Professor, aluno e práticas pedagógicas. Orientação de recursos humanos para alcance de resultados pedagógicos. O cotidiano da sala de aula e o universo afetivo e sociocultural da criança. Motivação da aprendizagem. Os processos que constituem o cotidiano escolar e suas influências na escolarização. Convivência escolar e mediação de conflitos no contexto escolar. A supervisão e a questão do fracasso e da inclusão escolar. Saúde docente: questões do adoecimento. 3. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. Da Ordem Social - Art. 193 a 232. - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 9.394/1996 - Lei de Diretrizes e Bases da Educação Nacional. - BRASIL. Lei nº 12.288/2010 - Estatuto da Igualdade Racial. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 15.388/2026 - Plano Nacional de Educação - PNE. - BRASIL. Lei nº 14.113/2020 - Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb). - BRASIL. Resolução CNE/CP nº 2/2017 - Institui e orienta a implantação da Base Nacional Comum Curricular. - BRASIL. Resolução CNE/CEB nº 4/2010 - Diretrizes Curriculares Nacionais Gerais para a Educação Básica. - BRASIL. Resolução nº 7/2010 - Diretrizes Curriculares Nacionais para o Ensino Fundamental de 9 (nove) anos. - BRASIL. Parecer CNE/CP nº 3/2004 - Diretrizes Curriculares Nacionais para a Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana."
+    },
+    {
+      "codigo": 6,
+      "nome": "Fiscal de Obras e Tributos Municipais",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01+CR",
+      "salario": "R$ 3.863,44",
+      "carga": "40 horas",
+      "taxa": "R$ 136,89",
+      "requisitos": [
+        "Ensino Superior completo em Administração, Ciências Contábeis, Direito ou Economia"
+      ],
+      "fases": [],
+      "area": "administrativo",
+      "profissoes": [
+        "fiscal_obras",
+        "fiscal_tributos"
+      ],
+      "especificos": "1. Direito Constitucional: Princípios constitucionais da administração pública. 2. Administração Pública: Aspectos Conceituais. Estrutura e Organização. Poderes da Administração Pública. Princípios da Administração Pública. Poder de polícia administrativa. Atos administrativos: conceito, requisitos, atributos, espécies, anulação e revogação. Processo administrativo, fiscalização e aplicação de sanções. Responsabilidade dos agentes públicos. 3. Fiscalização Tributária: Documentos contábeis e fiscais. Noções de contabilidade geral e escrituração fiscal. Tributos, multas, juros e atualização monetária. Cadastro imobiliário e mobiliário municipal. Noções de avaliação imobiliária. 4. Fiscalização de Obras e Urbanismo: Noções de planejamento urbano, topografia e cartografia. Leitura e interpretação básica de plantas, mapas, croquis e projetos arquitetônicos. Cálculo de áreas e medidas. Noções de materiais de construção e sistemas construtivos. Etapas de execução de obras. 5. Relações Humanas no Trabalho: Comunicação, relacionamento interpessoal, comportamento individual e em grupo, normas de conduta no ambiente de trabalho, trabalho em equipe e atendimento ao público. 6. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 182 e 183). - BRASIL. Decreto-Lei nº 2.848/1940 - Código Penal (Art. 312 a 337). - BRASIL. Lei nº 10.406/2002 - Código Civil (Art. 1277 a 1313). - BRASIL. Lei nº 8.429/1992 - Improbidade Administrativa. - BRASIL. Lei nº 10.257/2001 - Estatuto da Cidade. - BRASIL. Lei nº 6.766/1979 - Lei do Parcelamento do Solo Urbano. - BRASIL. Lei nº 5.172/1966 - Código Tributário Nacional. - BRASIL. Lei nº 5.172/1966 - Código Tributário Nacional. - BRASIL. Lei nº 8.137/1990 - Crimes contra a ordem tributária, econômica e contra as relações de consumo. - BRASIL. Lei Complementar nº 123/2006 - Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte. - BRASIL. Lei Complementar nº 116/2003 - Imposto Sobre Serviços de Qualquer Natureza. - PARECI NOVO. Lei Municipal nº 545/2000 - Código de Posturas do Município. - PARECI NOVO. Lei Municipal nº 1.141/2005 - Código Municipal do Meio Ambiente. - PARECI NOVO. Lei Municipal nº 1.248/2005 - Código Tributário Municipal."
+    },
+    {
+      "codigo": 7,
+      "nome": "Médico",
+      "nivel": "superior",
+      "vagas": 4,
+      "vagasTexto": "04+CR",
+      "salario": "R$ 9.658,61",
+      "carga": "20 horas",
+      "taxa": "R$ 164,27",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico"
+      ],
+      "fases": [],
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância em saúde. Educação para a saúde. Doenças transmissíveis. Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Epidemiologia. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: 1. Epidemiologia Clínica. 2. Medicina Preventiva e Social. 3. Medicina Ambulatorial. 4. Semiologia e Propedêutica Médica. 5. Abordagem geral do paciente: anamnese, exame físico, sintomas, investigação e testes diagnósticos. 6. Farmacologia e Toxicologia. 7. Patologia Clínica. 8. Tratamento de Acidentes por Animais Peçonhentos. 9. Doenças Alérgicas. 10. Doenças Dermatológicas. 11. Doenças do Aparelho Cardiovascular. 12. Doenças do Aparelho Digestivo. 13. Doenças do Aparelho Respiratório. 14. Doenças do Fígado, da Vesícula, dos Ductos Biliares e do Pâncreas. 15. Doenças do Nariz, Ouvido e Garganta. 16. Doenças do Tecido Conjuntivo e Musculoesqueléticas. 17. Doenças Endócrinas e do Metabolismo. 18. Doenças Hematológicas e Oncológicas. 19. Doenças Infecciosas e Parasitárias. 20. Doenças Neurológicas. 21. Doenças Nutricionais. 22. Doenças Oculares. 23. Doenças Ocupacionais e Relacionadas ao Trabalho. 24. Doenças Ósseas. 25. Doenças Psiquiátricas. 26. Doenças Renais e do Trato Urinário. 27. Doenças Reumatológicas. 28. Doenças hepáticas. 29. Doenças por bactérias, vírus, protozoários, tuberculose, esquistossomose, septicemia, SIDA e ISTs. 30. Manifestações cutâneas das doenças sistêmicas. 31. Doenças infecciosas e terapia antibiótica. 32. Doenças degenerativas e infecciosas do SNC. 33. Controle de infecções hospitalares. 34. Exames complementares invasivos e não invasivos de uso corriqueiro na prática clínica diária. 35. Emergências clínicas. 36. Ginecologia e Obstetrícia Clínica. 37. Pediatria Clínica. 38. Geriatria Clínica. 3. Código de Ética Profissional. 4. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. Da Ordem Social - Art. 193 a 232. - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 10.741/2003 - Estatuto da Pessoa Idosa. - BRASIL. Lei nº 11.340/2006 - Lei Maria da Penha. - BRASIL. Lei nº 12.288/2010 - Estatuto da Igualdade Racial. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde."
+    },
+    {
+      "codigo": 8,
+      "nome": "Médico ESF",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01+CR",
+      "salario": "R$ 12.066,62",
+      "carga": "40 horas",
+      "taxa": "R$ 164,27",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico"
+      ],
+      "fases": [],
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância em saúde. Educação para a saúde. Doenças transmissíveis. Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Epidemiologia. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral: 1. Epidemiologia Clínica. 2. Medicina Preventiva e Social. 3. Medicina Ambulatorial. 4. Semiologia e Propedêutica Médica. 5. Abordagem geral do paciente: anamnese, exame físico, sintomas, investigação e testes diagnósticos. 6. Farmacologia e Toxicologia. 7. Patologia Clínica. 8. Tratamento de Acidentes por Animais Peçonhentos. 9. Doenças Alérgicas. 10. Doenças Dermatológicas. 11. Doenças do Aparelho Cardiovascular. 12. Doenças do Aparelho Digestivo. 13. Doenças do Aparelho Respiratório. 14. Doenças do Fígado, da Vesícula, dos Ductos Biliares e do Pâncreas. 15. Doenças do Nariz, Ouvido e Garganta. 16. Doenças do Tecido Conjuntivo e Musculoesqueléticas. 17. Doenças Endócrinas e do Metabolismo. 18. Doenças Hematológicas e Oncológicas. 19. Doenças Infecciosas e Parasitárias. 20. Doenças Neurológicas. 21. Doenças Nutricionais. 22. Doenças Oculares. 23. Doenças Ocupacionais e Relacionadas ao Trabalho. 24. Doenças Ósseas. 25. Doenças Psiquiátricas. 26. Doenças Renais e do Trato Urinário. 27. Doenças Reumatológicas. 28. Doenças hepáticas. 29. Doenças por bactérias, vírus, protozoários, tuberculose, esquistossomose, septicemia, SIDA e ISTs. 30. Manifestações cutâneas das doenças sistêmicas. 31. Doenças infecciosas e terapia antibiótica. 32. Doenças degenerativas e infecciosas do SNC. 33. Controle de infecções hospitalares. 34. Exames complementares invasivos e não invasivos de uso corriqueiro na prática clínica diária. 35. Emergências clínicas. 36. Ginecologia e Obstetrícia Clínica. 37. Pediatria Clínica. 38. Geriatria Clínica. 3. Estratégia Saúde da Família (ESF): princípios, diretrizes, organização, funcionamento, profissionais, programas e ações. 4. Código de Ética Profissional. 5. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. Da Ordem Social - Art. 193 a 232. - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 10.741/2003 - Estatuto da Pessoa Idosa. - BRASIL. Lei nº 11.340/2006 - Lei Maria da Penha. - BRASIL. Lei nº 12.288/2010 - Estatuto da Igualdade Racial. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde"
+    },
+    {
+      "codigo": 9,
+      "nome": "Médico Ginecologista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01+CR",
+      "salario": "R$ 9.658,61",
+      "carga": "20 horas",
+      "taxa": "R$ 164,27",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Ginecologista"
+      ],
+      "fases": [],
+      "area": "saude_superior",
+      "profissoes": [
+        "ginecologia"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância em saúde. Educação para a saúde. Doenças transmissíveis. Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Epidemiologia. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral e Especialidade: 1. Epidemiologia Clínica. 2. Medicina Preventiva e Social. 3. Medicina Ambulatorial. 4. Semiologia e Propedêutica Médica. 5. Abordagem geral do paciente: anamnese, exame físico, sintomas, investigação e testes diagnósticos. 6. Farmacologia e Toxicologia. 7. Patologia Clínica. 8. Tratamento de Acidentes por Animais Peçonhentos. 9. Doenças Alérgicas. 10. Doenças Dermatológicas. 11. Doenças do Aparelho Cardiovascular. 12. Doenças do Aparelho Digestivo. 13. Doenças do Aparelho Respiratório. 14. Doenças do Fígado, da Vesícula, dos Ductos Biliares e do Pâncreas. 15. Doenças do Nariz, Ouvido e Garganta. 16. Doenças do Tecido Conjuntivo e Musculoesqueléticas. 17. Doenças Endócrinas e do Metabolismo. 18. Doenças Hematológicas e Oncológicas. 19. Doenças Infecciosas e Parasitárias. 20. Doenças Neurológicas. 21. Doenças Nutricionais. 22. Doenças Oculares. 23. Doenças Ocupacionais e Relacionadas ao Trabalho. 24. Doenças Ósseas. 25. Doenças Psiquiátricas. 26. Doenças Renais e do Trato Urinário. 27. Doenças Reumatológicas. 28. Doenças hepáticas. 29. Doenças por bactérias, vírus, protozoários, tuberculose, esquistossomose, septicemia, SIDA e ISTs. 30. Manifestações cutâneas das doenças sistêmicas. 31. Doenças infecciosas e terapia antibiótica. 32. Doenças degenerativas e infecciosas do SNC. 33. Controle de infecções hospitalares. 34. Exames complementares invasivos e não invasivos de uso corriqueiro na prática clínica diária. 35. Emergências clínicas. 36. Ginecologia e Obstetrícia Clínica. 37. Pediatria Clínica. 38. Geriatria Clínica. Ginecologia: 1. Embriologia e anatomia do aparelho genital feminino. 2. Consulta ginecológica. 3. Desenvolvimento puberal normal e anormal. 4. Ginecologia infanto-puberal. 5. Dismenorreia. 6. Síndrome pré-menstrual. 7. Dor pélvica aguda e crônica. 8. Sangramento uterino anormal. 9. Miomatose uterina. 10. Endometriose. 11. Doenças sexualmente transmissíveis. 12. Doença inflamatória pélvica. 13. Vulvovaginites. 14. Anormalidades da estática pélvica. 15. Incontinência urinária. 16. Urgências em ginecologia. 17. Sexualidade humana. 18. Violência sexual contra a mulher. 19. Anticoncepção. 20. Ciclo menstrual. 21. Amenorreias. 22. Anovulação crônica. 23. Hiperprolactinemia. 24. Hiperandrogenismo. 25. Infertilidade. 26. Reprodução humana. 27. Climatério. 28. Osteoporose. 29. Neoplasias da vulva e vagina. 30. Neoplasias de colo uterino. 31. Neoplasias de ovário. 32. Neoplasias de corpo uterino. 33. Patologia mamária benigna e maligna. 34. Anomalias da diferenciação sexual, do útero e da vagina. 35. Diagnóstico por imagem em ginecologia. Obstetrícia: 1. Diagnóstico de gestação. 2. Modificações fisiológicas na gestação. 3. Semiologia obstétrica. 4. Assistência pré-natal. 5. Medicina fetal. 6. Morte fetal. 7. Abortamento. 8. Prematuridade e nascimento pré-termo. 9. Gestação pós-termo. 10. Ruptura prematura de membranas. 11. Doença hemolítica perinatal. 12. Restrição de crescimento fetal. 13. Gemelaridade. 14. Avaliação da vitalidade fetal. 15. Infecções pré-natais. 16. Infecção intra-amniótica. 17. Assistência ao trabalho de parto e ao parto. 18. Parto disfuncional. 19. Indução do parto. 20. Fórcipe e cesariana. 21. Puerpério. 22. Infecção puerperal. 23. Amamentação. 24. Doença hipertensiva na gravidez. 25. Pré-eclâmpsia e Eclâmpsia. 26. Síndrome de HELLP. 27. Eventos tromboembólicos na gestação. 28. Doença trofoblástica gestacional. 29. Diabete e gestação. 30. HIV e doenças sexualmente transmissíveis na gestação. 31. Sangramento do terceiro trimestre. 32. Hemorragia pós-parto. 33. Gestação ectópica. 34. Intercorrências clínico-cirúrgicas na gestação. 35. Drogas na gestação e amamentação. 3. Código de Ética Profissional. 4. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. Da Ordem Social - Art. 193 a 232. - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 10.741/2003 - Estatuto da Pessoa Idosa. - BRASIL. Lei nº 11.340/2006 - Lei Maria da Penha. - BRASIL. Lei nº 12.288/2010 - Estatuto da Igualdade Racial. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde"
+    },
+    {
+      "codigo": 10,
+      "nome": "Médico Pediatra",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01+CR",
+      "salario": "R$ 9.658,61",
+      "carga": "20 horas",
+      "taxa": "R$ 164,27",
+      "requisitos": [
+        "Ensino Superior completo e habilitação legal para o exercício da profissão de Médico Pediatra"
+      ],
+      "fases": [],
+      "area": "saude_superior",
+      "profissoes": [
+        "pediatria"
+      ],
+      "especificos": "1. Saúde Pública e Coletiva: Políticas públicas da saúde no Brasil. Sistema Único de saúde (SUS). Atenção primária à saúde no Brasil. Processo saúde-doença. Promoção da saúde e prevenção de doenças e agravos. Risco, vulnerabilidade e fatores de risco em saúde. Vigilância em saúde. Educação para a saúde. Doenças transmissíveis. Imunizações, imunologia e vacinas. Humanização das práticas no cuidado e no trabalho de saúde. Epidemiologia. Segurança e Saúde no Trabalho em Serviços de Saúde. 2. Medicina Geral e Especialidade: 1. Epidemiologia Clínica. 2. Medicina Preventiva e Social. 3. Medicina Ambulatorial. 4. Semiologia e Propedêutica Médica. 5. Abordagem geral do paciente: anamnese, exame físico, sintomas, investigação e testes diagnósticos. 6. Farmacologia e Toxicologia. 7. Patologia Clínica. 8. Tratamento de Acidentes por Animais Peçonhentos. 9. Doenças Alérgicas. 10. Doenças Dermatológicas. 11. Doenças do Aparelho Cardiovascular. 12. Doenças do Aparelho Digestivo. 13. Doenças do Aparelho Respiratório. 14. Doenças do Fígado, da Vesícula, dos Ductos Biliares e do Pâncreas. 15. Doenças do Nariz, Ouvido e Garganta. 16. Doenças do Tecido Conjuntivo e Musculoesqueléticas. 17. Doenças Endócrinas e do Metabolismo. 18. Doenças Hematológicas e Oncológicas. 19. Doenças Infecciosas e Parasitárias. 20. Doenças Neurológicas. 21. Doenças Nutricionais. 22. Doenças Oculares. 23. Doenças Ocupacionais e Relacionadas ao Trabalho. 24. Doenças Ósseas. 25. Doenças Psiquiátricas. 26. Doenças Renais e do Trato Urinário. 27. Doenças Reumatológicas. 28. Doenças hepáticas. 29. Doenças por bactérias, vírus, protozoários, tuberculose, esquistossomose, septicemia, SIDA e ISTs. 30. Manifestações cutâneas das doenças sistêmicas. 31. Doenças infecciosas e terapia antibiótica. 32. Doenças degenerativas e infecciosas do SNC. 33. Controle de infecções hospitalares. 34. Exames complementares invasivos e não invasivos de uso corriqueiro na prática clínica diária. 35. Emergências clínicas. 36. Ginecologia e Obstetrícia Clínica. 37. Pediatria Clínica. 38. Geriatria Clínica. 39. Adolescência: desenvolvimento e crescimento normal. 40. Ginecologia e distúrbios menstruais. 41. Doenças infecciosas na infância: Prevenção. 42. Doenças bacterianas. 43. Doenças virais. 44. Infecções micóticas ou por protozoários. 45. Helmintíases. 46. Erros inatos do metabolismo. 47. Feto e o recém-nascido: Desenvolvimento fetal normal e patológico. 48. O recém-nascido a termo, normal e patológico. 49. O recém-nascido prematuro e o pós-maturo. 50. Doenças infecciosas do recém-nascido. 51. Fisiopatologia dos líquidos corporais: Terapia da hidratação oral e parenteral. 52. Equilíbrio hidroeletrolítico e ácido básico e suas desordens. 53. Genética: Princípios básicos, dismorfismos, aconselhamento genético. 54. Neoplasmas e lesões neoplasmas símiles. 55. Leucoses. 56. Linfomas. 57. Retinoblastomas. 58. Neoplasias do sistema nervoso, rins e ossos. 59. Sarcoma de tecidos moles. 60. Nutrição e distúrbios nutricionais: Necessidades nutricionais na infância. 61. Alimentação do lactente normal. 62. Distúrbio da nutrição na criança e no adolescente: desnutrição e obesidade. 63. Crescimento e desenvolvimento normais e patológicos; Distúrbios da aprendizagem; Retardo mental. 64. Pediatria preventiva: Atenção primária. 65. Prevenção secundária e terciária. 66. Epidemiologia pediátrica. 67. Cuidados de saúde em países em desenvolvimento. 68. Pele e anexos: Semiologia; Eczemas; Lesões cutâneas transitórias do recém-nascido; Vasculites; Infecções cutâneas. 69. Emergências pediátricas. 70. Insuficiências de órgãos. 71. Parada cardiorrespiratória. 72. Ressuscitação cardiopulmonar. 73. Insuficiência respiratória aguda. 74. Abdome agudo. 75. Acidentes: afogamento, queimaduras, envenenamentos. 76. Sistema circulatório: Desenvolvimento normal, estrutura e função. 77. Doenças do sistema circulatório no recém-nascido, na infância e adolescência; Procedimentos especiais, métodos diagnósticos. 78. Exames de imagem em pediatria. 79. Sistema digestivo: Desenvolvimento normal, estrutura e função. 80. Doenças do sistema digestivo no recém-nascido, na infância e adolescência. 81. Procedimentos especiais, métodos diagnósticos. 82. Sistema endócrino, distúrbios metabólicos: Desenvolvimento normal, estrutura e função. 83. Diabetes mellitus; Disfunções da hipófise, tireoide, suprarrenal e gônadas no recém-nascido, na infância e adolescência. 84. Sistema hematológico: Desenvolvimento. 85. Anemias. 86. Doenças hemorrágicas. 87. Sistema imunológico: Desordens alérgicas. 88. Imunodeficiências. 89. Doenças reumáticas e do tecido conjuntivo. 90. Sistema nervoso: Desenvolvimento normal, estrutura e função. 91. Convulsões. 92. Doenças degenerativas do sistema nervoso. 93. Doenças neuromusculares. 94. Sistema osteomuscular: Displasias esqueléticas. 95. Doenças ósseas metabólicas. 96. Sistema respiratório: Desenvolvimento normal, estrutura e função. 97. Doenças do sistema respiratório no recém-nascido, na infância e adolescência. 98. Sistema urinário: Desenvolvimento normal, estrutura e função. 99. Doenças do sistema geniturinários do recém-nascido, na infância e adolescência. 3. Código de Ética Profissional. 4. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. Da Ordem Social - Art. 193 a 232. - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 10.741/2003 - Estatuto da Pessoa Idosa. - BRASIL. Lei nº 11.340/2006 - Lei Maria da Penha. - BRASIL. Lei nº 12.288/2010 - Estatuto da Igualdade Racial. - BRASIL. NR 32 - Segurança e Saúde no Trabalho em Serviços de Saúde"
+    },
+    {
+      "codigo": 11,
+      "nome": "Merendeiro",
+      "nivel": "fundamental",
+      "vagas": 5,
+      "vagasTexto": "05+CR",
+      "salario": "R$ 1.931,72",
+      "carga": "40 horas",
+      "taxa": "R$ 109,51",
+      "requisitos": [
+        "Ensino Fundamental completo"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "Eliminatório/classificatório",
+          "detalhe": "De 0 a 100,00 pontos, com mínimo de 60,00 pontos para aprovação. Convocação dos 15 primeiros pré-classificados por cargo e todos os empatados nessa posição. Atividades de estoque/despensa, pré-preparo de alimentos, limpeza e higienização, destinação de resíduos e preparo de café. Duração de até 15 minutos. Itens 6.3, 6.3.1.1 e 6.3.2.1."
+        }
+      ],
+      "area": "servicos_gerais",
+      "profissoes": [
+        "merenda"
+      ],
+      "especificos": "1. Alimentação e Higiene: Noções sobre alimentação e nutrição: micronutrientes (vitaminas e minerais), macronutrientes (carboidratos, proteínas e gorduras), alimentos construtores, alimentos energéticos, alimentos reguladores. Guia Alimentar da População Brasileira. Cardápio escolar. Boas Práticas na Alimentação Escolar. Alimentação equilibrada e saudável. Dieta vegetariana e necessidades alimentares especiais. Controle de Estoque. Controle de qualidade de alimentos e bebidas: escolha, recebimento, armazenamento e conservação de produtos. Pré-preparo e preparo seguros de alimentos e bebidas. Métodos de cocção. Aspectos dos alimentos quanto a aparência, cheiro, cor e sabor. Perigos que afetam os alimentos. Produtos impróprios para consumo. Doenças de Transmissão Hídrica e Alimentar (DTHA). Higiene e preservação da saúde - higiene pessoal, dos alimentos, do ambiente, dos equipamentos e dos utensílios. Sanitização da cozinha, despensa e refeitório: desratização, desinsetização, limpeza da caixa d’água e elementos filtrantes. Operação, limpeza e higienização de equipamentos e utensílios de cozinha. Máquinas e ferramentas de trabalho. Produtos, materiais e equipamentos de trabalho. 2. Segurança no Trabalho: prevenção de acidentes e aspectos gerais da segurança individual e coletivas. 3. Ambiente de trabalho: Organização. Destinação e descarte de resíduos. 4. Relações Humanas no Trabalho: Comunicação, relacionamento interpessoal, comportamento individual e em grupo, normas de conduta no ambiente de trabalho, trabalho em equipe e atendimento ao público."
+    },
+    {
+      "codigo": 12,
+      "nome": "Motorista",
+      "nivel": "fundamental",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 3.269,07",
+      "carga": "42 horas e 30 minutos",
+      "taxa": "R$ 109,51",
+      "requisitos": [
+        "Ter concluído o 5º Ano do Ensino Fundamental e possuir CNH, no mínimo, na categoria “D” (7)"
+      ],
+      "fases": [],
+      "area": "operacional",
+      "profissoes": [
+        "motorista"
+      ],
+      "especificos": "1. Noções de primeiros socorros no trânsito. 2. Direção defensiva e segurança viária. 3. Mecânica e Manutenção: Sistema de alimentação de ar e combustível. Sistema de lubrificação. Sistema de arrefecimento. Controles e instrumentos (painel, pedais, assento, alavancas e direção). Sistema elétrico. Funcionamento de motor. Caixa de câmbio. Sistema de transmissão. Sistema hidráulico. Sistema de bloqueio do diferencial. Conjunto de embreagem. Freios. Pneus. Tipos de manutenção. 4. Transporte e Carga: Conhecimento sobre transporte e manuseio de cargas, carregamento e descarregamento, distribuição de peso. 5. Produtos, materiais, ferramentas e equipamentos de trabalho. 6. Segurança no Trabalho: prevenção de acidentes e aspectos gerais da segurança individual e coletivas. 7. Ambiente de trabalho: Organização. Destinação e descarte de resíduos. 8. Relações Humanas no Trabalho: Comunicação, relacionamento interpessoal, comportamento individual e em grupo, normas de conduta no ambiente de trabalho, trabalho em equipe e atendimento ao público. 9. Normas Legais: - BRASIL. Lei nº 9.503/1997 - Código de Trânsito Brasileiro. - BRASIL. Resoluções do Contran. Disponíveis em: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+    },
+    {
+      "codigo": 13,
+      "nome": "Operador de Equipamento Rodoviário",
+      "nivel": "fundamental",
+      "vagas": 2,
+      "vagasTexto": "02+CR",
+      "salario": "R$ 3.417,66",
+      "carga": "42 horas e 30 minutos",
+      "taxa": "R$ 136,89",
+      "requisitos": [
+        "Ensino Fundamental incompleto e possuir CNH, no mínimo, na categoria “C” (7)"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "Eliminatório/classificatório",
+          "detalhe": "Exame de operação de retroescavadeira e/ou motoniveladora, com duração de até 15 minutos. De 0 a 100,00 pontos, com mínimo de 60,00 pontos para aprovação. Se aplicado em mais de um equipamento, média aritmética e mínimo de 30,00 pontos em qualquer equipamento. Convocação dos 15 primeiros pré-classificados por cargo e todos os empatados nessa posição. Exigida CNH válida e compatível com os equipamentos. Itens 6.3, 6.3.1.2, 6.3.1.2.2, 6.3.2.1 e 6.3.2.3.1."
+        }
+      ],
+      "area": "operacional",
+      "profissoes": [
+        "operador_maquinas"
+      ],
+      "especificos": "1. Noções de primeiros socorros no trânsito. 2. Direção defensiva e segurança viária. 3. Mecânica e Manutenção: Sistema de alimentação de ar e combustível. Sistema de lubrificação. Sistema de arrefecimento. Controles e instrumentos (painel, pedais, assento, alavancas e direção). Sistema elétrico. Funcionamento de motor. Caixa de câmbio. Sistema de transmissão. Sistema hidráulico. Sistema de bloqueio do diferencial. Conjunto de embreagem. Freios. Pneus. Borracharia. Tipos de manutenção. 4. Máquinas: Tipos de máquinas pesadas, suas características e funcionalidades. Manuseio e operação de máquinas. Manutenção preventiva e corretiva. Operações executadas com máquinas pesadas. Mecânica básica de máquinas pesadas. 5. Produtos, materiais, ferramentas e equipamentos de trabalho. 6. Segurança no Trabalho: prevenção de acidentes e aspectos gerais da segurança individual e coletivas. 7. Ambiente de trabalho: Organização. Destinação e descarte de resíduos. 8. Relações Humanas no Trabalho: Comunicação, relacionamento interpessoal, comportamento individual e em grupo, normas de conduta no ambiente de trabalho, trabalho em equipe e atendimento ao público. 9. Normas Legais: - BRASIL. Lei nº 9.503/1997 - Código de Trânsito Brasileiro. - BRASIL. Resoluções do Contran. Disponíveis em: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+    },
+    {
+      "codigo": 14,
+      "nome": "Professor - Área I: Séries Iniciais",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01+CR",
+      "salario": "R$ 2.581,08",
+      "carga": "20 horas",
+      "taxa": "R$ 109,51",
+      "requisitos": [
+        "Curso Normal, de Nível Médio (antigo Magistério) completo; ou Licenciatura Plena completa com habilitação em Séries Iniciais (Pedagogia ou Normal Superior)"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Classificatório",
+          "detalhe": "Somente para aprovados na prova objetiva. Máximo de 01 título de formação acadêmica, com pontuação não cumulativa: doutorado 10,0; mestrado 6,0; especialização/MBA/residência 3,0. Máximo de 10,00 pontos. Itens 6.4 a 6.4.9.1."
+        }
+      ],
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 2.0,
+          "total": 20.0
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 8,
+          "valor": 1.5,
+          "total": 12.0
+        },
+        {
+          "nome": "Legislação",
+          "questoes": 6,
+          "valor": 2.0,
+          "total": 12.0
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 16,
+          "valor": 3.5,
+          "total": 56.0
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "1. Temas Educacionais e Pedagógicos: Psicologia da educação, da aprendizagem e do desenvolvimento, incluindo neurociência. Planejamento e organização do trabalho pedagógico. Gestão democrática na escola. Teoria e prática de currículo, incluindo o projeto político-pedagógico. Interação entre escola, família e comunidade. Relações entre educação, sociedade e prática escolar. Educação em Direitos Humanos. Educação ambiental. Educação Socioemocional. Educação integral. Educação Especial/Inclusiva. Educação a distância. Uso de tecnologias da informação e comunicação na educação. Práticas pedagógicas e construção do conhecimento. Didática e prática histórico-cultural. Tendências pedagógicas na prática escolar. Concepções didático-pedagógicas e prática educativa. Metodologias de ensino. Processos de ensino e de aprendizagem. Relação professor/aluno. Compromisso social e ético do professor. Prática docente e gestão escolar. Organização do trabalho pedagógico em sala de aula. Componentes do processo de ensino: objetivos, conteúdos, métodos, estratégias e meios. Competências gerais da Educação Básica. Avaliação e suas implicações pedagógicas. Organização do ensino na Educação Básica. Temáticas relevantes no contexto escolar brasileiro: evasão e abandono escolar, comportamento e indisciplina, defasagem da aprendizagem, sucesso e fracasso escolar, violência e drogas, entre outros. Transtornos e Condições do Neurodesenvolvimento e Aprendizagem. Base Nacional Comum Curricular: introdução e estrutura. 2. Anos Iniciais: Fundamentos, concepções, finalidades e princípios da educação dos Anos Iniciais. Desenvolvimento integral das crianças. Teorias do desenvolvimento e aprendizagem. Abordagens pedagógicas e metodologia de ensino. Ludicidade nos Anos Iniciais. Interações, jogos, brincadeiras e atividades lúdicas nos Anos Iniciais. Currículo e planejamento pedagógico nos Anos Iniciais. Aprendizagens essenciais nos Anos Iniciais: comportamentos, habilidades, conhecimentos e vivências. Práticas pedagógicas nos Anos Iniciais. Ambiente educativo: organização, espaço físico, tempo e materiais pedagógicos nos Anos Iniciais. Mediação e intervenção pedagógica nos Anos Iniciais. Documentação pedagógica e práticas de registro nos Anos Iniciais. Planejamento, gestão e rotina do trabalho pedagógico nos Anos Iniciais. Avaliação nos Anos Iniciais. Tecnologias educacionais nos Anos Iniciais. Educação inclusiva e diversidade nos Anos Iniciais. Relação escola e família. Educação Integral e Formação Humana. Educação nos Anos Iniciais e educação ambiental. Integração entre as áreas do conhecimento: interdisciplinaridade e transversalidade. Saúde, alimentação, higiene e cuidados essenciais para crianças. Processos de aquisição e desenvolvimento da linguagem oral e escrita nos Anos Iniciais. Alfabetização e letramento: Língua Portuguesa e Matemática. Língua Portuguesa, Matemática, Ciências, História, Geografia, Educação Física e Artes nos Anos Iniciais: conteúdos e habilidades. Base Nacional Comum Curricular: etapa do ensino fundamental. 3. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. Da Ordem Social - Art. 193 a 232. - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 9.394/1996 - Lei de Diretrizes e Bases da Educação Nacional. - BRASIL. Lei nº 12.288/2010 - Estatuto da Igualdade Racial. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 15.388/2026 - Plano Nacional de Educação - PNE. - BRASIL. Lei nº 14.113/2020 - Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb). - BRASIL. Resolução CNE/CP nº 2/2017 - Institui e orienta a implantação da Base Nacional Comum Curricular. - BRASIL. Resolução CNE/CEB nº 4/2010 - Diretrizes Curriculares Nacionais Gerais para a Educação Básica. - BRASIL. Resolução nº 7/2010 - Diretrizes Curriculares Nacionais para o Ensino Fundamental de 9 (nove) anos. - BRASIL. Parecer CNE/CP nº 3/2004 - Diretrizes Curriculares Nacionais para a Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana."
+    },
+    {
+      "codigo": 15,
+      "nome": "Professor - Área II: Ciências",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01+CR",
+      "salario": "R$ 2.735,62",
+      "carga": "20 horas",
+      "taxa": "R$ 136,89",
+      "requisitos": [
+        "Licenciatura Plena específica e completa para a disciplina"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Classificatório",
+          "detalhe": "Somente para aprovados na prova objetiva. Máximo de 01 título de formação acadêmica, com pontuação não cumulativa: doutorado 10,0; mestrado 6,0; especialização/MBA/residência 3,0. Máximo de 10,00 pontos. Itens 6.4 a 6.4.9.1."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "1. Temas Educacionais e Pedagógicos: Psicologia da educação, da aprendizagem e do desenvolvimento, incluindo neurociência. Planejamento e organização do trabalho pedagógico. Gestão democrática na escola. Teoria e prática de currículo, incluindo o projeto político-pedagógico. Interação entre escola, família e comunidade. Relações entre educação, sociedade e prática escolar. Educação em Direitos Humanos. Educação ambiental. Educação Socioemocional. Educação integral. Educação Especial/Inclusiva. Educação a distância. Uso de tecnologias da informação e comunicação na educação. Práticas pedagógicas e construção do conhecimento. Didática e prática histórico-cultural. Tendências pedagógicas na prática escolar. Concepções didático-pedagógicas e prática educativa. Metodologias de ensino. Processos de ensino e de aprendizagem. Relação professor/aluno. Compromisso social e ético do professor. Prática docente e gestão escolar. Organização do trabalho pedagógico em sala de aula. Componentes do processo de ensino: objetivos, conteúdos, métodos, estratégias e meios. Competências gerais da Educação Básica. Avaliação e suas implicações pedagógicas. Organização do ensino na Educação Básica. Temáticas relevantes no contexto escolar brasileiro: evasão e abandono escolar, comportamento e indisciplina, defasagem da aprendizagem, sucesso e fracasso escolar, violência e drogas, entre outros. Transtornos e Condições do Neurodesenvolvimento e Aprendizagem. Base Nacional Comum Curricular: introdução e estrutura. 2. Ciências: 1. Ambiente e recursos naturais: Fatores Abióticos do ambiente - Ar, Água, Rochas e Solo; Os Recursos Naturais e sua Utilização pelo Homem e demais Seres vivos; Noções de Ecologia; Problemas ambientais; Características dos ecossistemas brasileiros. 2. Seres vivos: Propriedades, Nomenclaturas e Classificação dos Seres Vivos; Níveis de Organização dos Seres Vivos; Anatomia, Morfologia e Fisiologia dos Seres Vivos; Noções de Evolução. 3. Corpo Humano: Anatomia, Morfologia e Fisiologia dos Sistemas: Digestivo, Respiratório, Circulatório, Excretor, Locomotor, Sensorial, Nervoso, Endócrino e Reprodutor; Noções de Embriologia e Hereditariedade; Doenças humanas virais, bacterianas e parasitárias; Relação entre Hábitos Alimentares e Comportamentais do Homem e sua saúde; Adolescência e sexualidade. 4. Química e Física: Fenômenos da natureza: físicos e químicos; Estrutura e Propriedades da Matéria; Estados Físicos da Matéria; Transformações da matéria; Elementos Químicos, Substâncias e Misturas; Funções e Reações Químicas; Força e movimento; Fontes, formas e transformação de energia; Calor e temperatura; Produção, propagação e efeitos do calor; As ondas e o som; A luz, magnetismo, eletricidade. 5. Noções de astronomia. 6. Fenômenos naturais (físicos, químicos e biológicos), seus princípios, teorias e fundamentos nas áreas clássicas e contemporâneas. 7. Ensino-aprendizagem de Ciências: teorias, metodologias, práticas pedagógicas e ensino-aprendizagem. 9. Base Nacional Comum Curricular: Ciências. 3. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. Da Ordem Social - Art. 193 a 232. - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 9.394/1996 - Lei de Diretrizes e Bases da Educação Nacional. - BRASIL. Lei nº 12.288/2010 - Estatuto da Igualdade Racial. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 15.388/2026 - Plano Nacional de Educação - PNE. - BRASIL. Lei nº 14.113/2020 - Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb). - BRASIL. Resolução CNE/CP nº 2/2017 - Institui e orienta a implantação da Base Nacional Comum Curricular. - BRASIL. Resolução CNE/CEB nº 4/2010 - Diretrizes Curriculares Nacionais Gerais para a Educação Básica. - BRASIL. Resolução nº 7/2010 - Diretrizes Curriculares Nacionais para o Ensino Fundamental de 9 (nove) anos. - BRASIL. Parecer CNE/CP nº 3/2004 - Diretrizes Curriculares Nacionais para a Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana."
+    },
+    {
+      "codigo": 16,
+      "nome": "Professor - Área II: Educação Artística",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 2.735,62",
+      "carga": "20 horas",
+      "taxa": "R$ 136,89",
+      "requisitos": [
+        "Licenciatura Plena específica e completa para a disciplina"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Classificatório",
+          "detalhe": "Somente para aprovados na prova objetiva. Máximo de 01 título de formação acadêmica, com pontuação não cumulativa: doutorado 10,0; mestrado 6,0; especialização/MBA/residência 3,0. Máximo de 10,00 pontos. Itens 6.4 a 6.4.9.1."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "1. Temas Educacionais e Pedagógicos: Psicologia da educação, da aprendizagem e do desenvolvimento, incluindo neurociência. Planejamento e organização do trabalho pedagógico. Gestão democrática na escola. Teoria e prática de currículo, incluindo o projeto político-pedagógico. Interação entre escola, família e comunidade. Relações entre educação, sociedade e prática escolar. Educação em Direitos Humanos. Educação ambiental. Educação Socioemocional. Educação integral. Educação Especial/Inclusiva. Educação a distância. Uso de tecnologias da informação e comunicação na educação. Práticas pedagógicas e construção do conhecimento. Didática e prática histórico-cultural. Tendências pedagógicas na prática escolar. Concepções didático-pedagógicas e prática educativa. Metodologias de ensino. Processos de ensino e de aprendizagem. Relação professor/aluno. Compromisso social e ético do professor. Prática docente e gestão escolar. Organização do trabalho pedagógico em sala de aula. Componentes do processo de ensino: objetivos, conteúdos, métodos, estratégias e meios. Competências gerais da Educação Básica. Avaliação e suas implicações pedagógicas. Organização do ensino na Educação Básica. Temáticas relevantes no contexto escolar brasileiro: evasão e abandono escolar, comportamento e indisciplina, defasagem da aprendizagem, sucesso e fracasso escolar, violência e drogas, entre outros. Transtornos e Condições do Neurodesenvolvimento e Aprendizagem. Base Nacional Comum Curricular: introdução e estrutura. 2. Arte: 1. Artes visuais: Artes visuais tradicionais e contemporâneas; Obras de artistas brasileiros e estrangeiros de diferentes épocas e em diferentes matrizes estéticas e culturais; Elementos constitutivos das artes visuais (ponto, linha, forma, direção, cor, tom, escala, dimensão, espaço, movimento etc.); Matrizes estéticas e culturais; Expressão artística (desenho, pintura, colagem, quadrinhos, dobradura, escultura, modelagem, instalação, vídeo, fotografia, performance etc.); Processos de criação em artes visuais; Categorias do sistema das artes visuais (museus, galerias, instituições, artistas, artesãos, curadores etc.). 2. Dança: Diferentes formas de expressão, representação e encenação da dança; Composições de dança de artistas e grupos brasileiros e estrangeiros de diferentes épocas; Elementos constitutivos do movimento cotidiano e do movimento dançado; Fatores de movimento (tempo, peso, fluência e espaço), ações corporais e movimento dançado; Procedimentos de improvisação e criação do movimento como; Brincadeiras, jogos, danças coletivas e outras práticas de dança de diferentes matrizes estéticas e culturais como referência para a criação e a composição de danças autorais, individualmente e em grupo; Elementos (figurino, iluminação, cenário, trilha sonora etc.) e espaços (convencionais e não convencionais) para composição cênica e apresentação coreográfica; Estereótipos e preconceitos. 3. Música: Apreciação musical, usos e funções da música em seus contextos de produção e circulação; Meios e equipamentos culturais de circulação da música e do conhecimento musical. Músicos e grupos de música brasileiros e estrangeiros que contribuíram para o desenvolvimento de formas e gêneros musicais; Estilos musicais; Elementos constitutivos da música (altura, intensidade, timbre, melodia, ritmo etc.), jogos, canções e práticas diversas de composição/criação, execução e apreciação musicais; Fontes e materiais sonoros em práticas de composição/criação, execução e apreciação musical; Timbres e características de instrumentos musicais diversos; Formas de registro musical (notação musical tradicional, partituras criativas e procedimentos da música contemporânea), procedimentos e técnicas de registro em áudio e audiovisual; Improvisações, composições, arranjos, jingles, trilhas sonoras, entre outros, utilizando vozes, sons corporais e/ou instrumentos acústicos ou eletrônicos, convencionais ou não convencionais. 4. Teatro: Artistas e grupos de teatro brasileiros e estrangeiros de diferentes épocas; Modos de criação, produção, divulgação, circulação e organização da atuação profissional em teatro; Estilos cênicos; Elementos envolvidos na composição dos acontecimentos cênicos (figurinos, adereços, cenário, iluminação e sonoplastia) e seus vocabulários; Formas de dramaturgias e espaços cênicos; Funções teatrais; Gestualidade e construções corporais e vocais na improvisação teatral e no jogo cênico; Improvisações e acontecimentos cênicos. 5. Artes integradas: Práticas artísticas e suas relações com as dimensões da vida social, cultural, política, histórica, econômica, estética e ética; Projetos temáticos; Aspectos históricos, sociais e políticos da produção artística; Patrimônio cultural, material e imaterial, de culturas diversas, em especial a brasileira, incluindo suas matrizes indígenas, africanas e europeias, de diferentes épocas; Vocabulário e repertório relativos às diferentes linguagens artísticas; Tecnologias e recursos digitais. 6. Ensino-aprendizagem de Artes: teorias, metodologias, práticas pedagógicas e ensino-aprendizagem. 7. BNCC: Base Nacional Comum Curricular: Arte. 3. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. Da Ordem Social - Art. 193 a 232. - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 9.394/1996 - Lei de Diretrizes e Bases da Educação Nacional. - BRASIL. Lei nº 12.288/2010 - Estatuto da Igualdade Racial. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 15.388/2026 - Plano Nacional de Educação - PNE. - BRASIL. Lei nº 14.113/2020 - Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb). - BRASIL. Resolução CNE/CP nº 2/2017 - Institui e orienta a implantação da Base Nacional Comum Curricular. - BRASIL. Resolução CNE/CEB nº 4/2010 - Diretrizes Curriculares Nacionais Gerais para a Educação Básica. - BRASIL. Resolução nº 7/2010 - Diretrizes Curriculares Nacionais para o Ensino Fundamental de 9 (nove) anos. - BRASIL. Parecer CNE/CP nº 3/2004 - Diretrizes Curriculares Nacionais para a Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana."
+    },
+    {
+      "codigo": 17,
+      "nome": "Professor - Área II: Educação Física",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01+CR",
+      "salario": "R$ 2.735,62",
+      "carga": "20 horas",
+      "taxa": "R$ 136,89",
+      "requisitos": [
+        "Licenciatura Plena específica e completa para a disciplina e Registro no CREF/RS, conforme a Lei Federal nº 9.696/1998"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Classificatório",
+          "detalhe": "Somente para aprovados na prova objetiva. Máximo de 01 título de formação acadêmica, com pontuação não cumulativa: doutorado 10,0; mestrado 6,0; especialização/MBA/residência 3,0. Máximo de 10,00 pontos. Itens 6.4 a 6.4.9.1."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "educacao_fisica"
+      ],
+      "especificos": "1. Temas Educacionais e Pedagógicos: Psicologia da educação, da aprendizagem e do desenvolvimento, incluindo neurociência. Planejamento e organização do trabalho pedagógico. Gestão democrática na escola. Teoria e prática de currículo, incluindo o projeto político-pedagógico. Interação entre escola, família e comunidade. Relações entre educação, sociedade e prática escolar. Educação em Direitos Humanos. Educação ambiental. Educação Socioemocional. Educação integral. Educação Especial/Inclusiva. Educação a distância. Uso de tecnologias da informação e comunicação na educação. Práticas pedagógicas e construção do conhecimento. Didática e prática histórico-cultural. Tendências pedagógicas na prática escolar. Concepções didático-pedagógicas e prática educativa. Metodologias de ensino. Processos de ensino e de aprendizagem. Relação professor/aluno. Compromisso social e ético do professor. Prática docente e gestão escolar. Organização do trabalho pedagógico em sala de aula. Componentes do processo de ensino: objetivos, conteúdos, métodos, estratégias e meios. Competências gerais da Educação Básica. Avaliação e suas implicações pedagógicas. Organização do ensino na Educação Básica. Temáticas relevantes no contexto escolar brasileiro: evasão e abandono escolar, comportamento e indisciplina, defasagem da aprendizagem, sucesso e fracasso escolar, violência e drogas, entre outros. Transtornos e Condições do Neurodesenvolvimento e Aprendizagem. Base Nacional Comum Curricular: introdução e estrutura. 2. Educação Física: 1. Movimentos, Esportes e Jogos na Infância; A transformação didática do esporte; fundamentos pedagógicos para o trato do conhecimento esporte; práticas didáticas para um conhecimento de si de crianças e jovens na educação física. Cognição; motricidade. 2. Lazer e Cultura; Conteúdos físico-esportivos e as vivências de lazer; vivência lúdica no lazer: humanização pelos jogos; brinquedos e brincadeiras. 3. Exercício físico e cultura esportiva; Esporte e mídia: do jogo ao telespetáculo; o discurso midiático sobre exercício físico, saúde e estética - implicações na educação física escolar; a televisão e a mediação tecnológica do esporte; Concepção crítico emancipatória da educação física. 4. O esporte, a criança e o adolescente. Esportes, jogos e atividades rítmicas e expressivas; Jogo cooperativo; Perspectivas educacionais por meio da ludicidade; Regulamentos e regras do esporte institucionalizado. 5. O treinamento esportivo precoce; o talento esportivo na escola; o fenômeno esportivo enquanto realidade educacional; as diferentes interpretações do movimento humano; o interesse pedagógico-educacional no movimento humano; os interesses da educação física no ensino do movimento; o interesse na análise do movimento na dança, na aprendizagem motora, nas atividades lúdicas (brinquedo e jogo) nos esportes. 6. Educação física no currículo escolar; metodologia e mudança metodológica do ensino de educação física; visão pedagógica do movimento; o conteúdo esportivo na aula de educação física; avaliação do processo ensino-aprendizagem nas aulas de educação física. 7. Educação física e esporte; o lugar e o papel do esporte na escola; gênese esportiva e seus laços com a educação física escolar. 8. Atividade física, exercício físico, saúde e qualidade de vida. 9. Atividade Física e Exercício Físico: definições e funções na vida do homem atual. 10. Aspectos fisiológicos da atividade física e do exercício físico na formação humana. 11. Benefícios do exercício físico para a saúde de escolares. 12. Educação Física e Saúde na formação de indivíduos na sociedade atual. 13. Exercício físico: riscos e benefícios à saúde na formação de crianças, jovens e adultos. 14. Aspectos biológicos do crescimento físico e suas implicações no desenvolvimento motor. 15. Anatomia humana, aspectos biomecânicos do movimento humano; Cinesiologia; Motricidade Humana; Testes, medidas e avaliações físico-corporais. 16. Primeiros socorros para as aulas de educação física; acidentes e primeiros socorros nas aulas de educação física; acidentes mais comuns em aulas de educação física. 17. Base Nacional Comum Curricular: Educação Física. 3. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. Da Ordem Social - Art. 193 a 232. - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 9.394/1996 - Lei de Diretrizes e Bases da Educação Nacional. - BRASIL. Lei nº 12.288/2010 - Estatuto da Igualdade Racial. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 15.388/2026 - Plano Nacional de Educação - PNE. - BRASIL. Lei nº 14.113/2020 - Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb). - BRASIL. Resolução CNE/CP nº 2/2017 - Institui e orienta a implantação da Base Nacional Comum Curricular. - BRASIL. Resolução CNE/CEB nº 4/2010 - Diretrizes Curriculares Nacionais Gerais para a Educação Básica. - BRASIL. Resolução nº 7/2010 - Diretrizes Curriculares Nacionais para o Ensino Fundamental de 9 (nove) anos. - BRASIL. Parecer CNE/CP nº 3/2004 - Diretrizes Curriculares Nacionais para a Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana."
+    },
+    {
+      "codigo": 18,
+      "nome": "Professor - Área II: Geografia",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 2.735,62",
+      "carga": "20 horas",
+      "taxa": "R$ 136,89",
+      "requisitos": [
+        "Licenciatura Plena específica e completa para a disciplina"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Classificatório",
+          "detalhe": "Somente para aprovados na prova objetiva. Máximo de 01 título de formação acadêmica, com pontuação não cumulativa: doutorado 10,0; mestrado 6,0; especialização/MBA/residência 3,0. Máximo de 10,00 pontos. Itens 6.4 a 6.4.9.1."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "1. Temas Educacionais e Pedagógicos: Psicologia da educação, da aprendizagem e do desenvolvimento, incluindo neurociência. Planejamento e organização do trabalho pedagógico. Gestão democrática na escola. Teoria e prática de currículo, incluindo o projeto político-pedagógico. Interação entre escola, família e comunidade. Relações entre educação, sociedade e prática escolar. Educação em Direitos Humanos. Educação ambiental. Educação Socioemocional. Educação integral. Educação Especial/Inclusiva. Educação a distância. Uso de tecnologias da informação e comunicação na educação. Práticas pedagógicas e construção do conhecimento. Didática e prática histórico-cultural. Tendências pedagógicas na prática escolar. Concepções didático-pedagógicas e prática educativa. Metodologias de ensino. Processos de ensino e de aprendizagem. Relação professor/aluno. Compromisso social e ético do professor. Prática docente e gestão escolar. Organização do trabalho pedagógico em sala de aula. Componentes do processo de ensino: objetivos, conteúdos, métodos, estratégias e meios. Competências gerais da Educação Básica. Avaliação e suas implicações pedagógicas. Organização do ensino na Educação Básica. Temáticas relevantes no contexto escolar brasileiro: evasão e abandono escolar, comportamento e indisciplina, defasagem da aprendizagem, sucesso e fracasso escolar, violência e drogas, entre outros. Transtornos e Condições do Neurodesenvolvimento e Aprendizagem. Base Nacional Comum Curricular: introdução e estrutura. 2. Geografia: 1. História do Pensamento Geográfico. 2. Climatologia. 3. Geologia. 4. Cartografia. 5. Geomorfologia. 6. Pedologia. 7. Biogeografia. 8. Geografia Ambiental. 9. Hidrografia. 10. Geografia da População. 11. Geografia Urbana. 12. Geografia Cultural. 13. Geografia Agrária. 14. Geopolítica. 15. Geografia Regional - Brasil e Mundo. 16. Geoeconomia. 17. Geotecnologias. 18. Ensino-aprendizagem de Geografia: teorias, metodologias, práticas pedagógicas e ensino-aprendizagem. 19. Base Nacional Comum Curricular: Geografia. 3. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. Da Ordem Social - Art. 193 a 232. - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 9.394/1996 - Lei de Diretrizes e Bases da Educação Nacional. - BRASIL. Lei nº 12.288/2010 - Estatuto da Igualdade Racial. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 15.388/2026 - Plano Nacional de Educação - PNE. - BRASIL. Lei nº 14.113/2020 - Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb). - BRASIL. Resolução CNE/CP nº 2/2017 - Institui e orienta a implantação da Base Nacional Comum Curricular. - BRASIL. Resolução CNE/CEB nº 4/2010 - Diretrizes Curriculares Nacionais Gerais para a Educação Básica. - BRASIL. Resolução nº 7/2010 - Diretrizes Curriculares Nacionais para o Ensino Fundamental de 9 (nove) anos. - BRASIL. Parecer CNE/CP nº 3/2004 - Diretrizes Curriculares Nacionais para a Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana."
+    },
+    {
+      "codigo": 19,
+      "nome": "Professor - Área II: Língua Inglesa",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01+CR",
+      "salario": "R$ 2.735,62",
+      "carga": "20 horas",
+      "taxa": "R$ 136,89",
+      "requisitos": [
+        "Licenciatura Plena específica e completa para a disciplina"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Classificatório",
+          "detalhe": "Somente para aprovados na prova objetiva. Máximo de 01 título de formação acadêmica, com pontuação não cumulativa: doutorado 10,0; mestrado 6,0; especialização/MBA/residência 3,0. Máximo de 10,00 pontos. Itens 6.4 a 6.4.9.1."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "1. Temas Educacionais e Pedagógicos: Psicologia da educação, da aprendizagem e do desenvolvimento, incluindo neurociência. Planejamento e organização do trabalho pedagógico. Gestão democrática na escola. Teoria e prática de currículo, incluindo o projeto político-pedagógico. Interação entre escola, família e comunidade. Relações entre educação, sociedade e prática escolar. Educação em Direitos Humanos. Educação ambiental. Educação Socioemocional. Educação integral. Educação Especial/Inclusiva. Educação a distância. Uso de tecnologias da informação e comunicação na educação. Práticas pedagógicas e construção do conhecimento. Didática e prática histórico-cultural. Tendências pedagógicas na prática escolar. Concepções didático-pedagógicas e prática educativa. Metodologias de ensino. Processos de ensino e de aprendizagem. Relação professor/aluno. Compromisso social e ético do professor. Prática docente e gestão escolar. Organização do trabalho pedagógico em sala de aula. Componentes do processo de ensino: objetivos, conteúdos, métodos, estratégias e meios. Competências gerais da Educação Básica. Avaliação e suas implicações pedagógicas. Organização do ensino na Educação Básica. Temáticas relevantes no contexto escolar brasileiro: evasão e abandono escolar, comportamento e indisciplina, defasagem da aprendizagem, sucesso e fracasso escolar, violência e drogas, entre outros. Transtornos e Condições do Neurodesenvolvimento e Aprendizagem. Base Nacional Comum Curricular: introdução e estrutura. 2. Língua Estrangeira: 1. Leitura, tradução e compreensão/interpretação de textos Língua Inglesa/Portuguesa. 2. Linguística Língua Inglesa/Portuguesa: Semântica, Morfossintaxe, Sintaxe, Morfologia, Fonética e Fonologia, Lexicologia, Etimologia, Estilística, Pragmática. 3. Vocabulário Língua Inglesa/Portuguesa. 4. Literatura de Língua Inglesa. 5. Teoria e Prática de Tradução Língua Inglesa/Portuguesa. 6. Ensino-aprendizagem de língua estrangeira: teorias, metodologias, práticas pedagógicas e ensino-aprendizagem. 7 Base Nacional Comum Curricular: Língua Inglesa. 3. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. Da Ordem Social - Art. 193 a 232. - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 9.394/1996 - Lei de Diretrizes e Bases da Educação Nacional. - BRASIL. Lei nº 12.288/2010 - Estatuto da Igualdade Racial. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 15.388/2026 - Plano Nacional de Educação - PNE. - BRASIL. Lei nº 14.113/2020 - Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb). - BRASIL. Resolução CNE/CP nº 2/2017 - Institui e orienta a implantação da Base Nacional Comum Curricular. - BRASIL. Resolução CNE/CEB nº 4/2010 - Diretrizes Curriculares Nacionais Gerais para a Educação Básica. - BRASIL. Resolução nº 7/2010 - Diretrizes Curriculares Nacionais para o Ensino Fundamental de 9 (nove) anos. - BRASIL. Parecer CNE/CP nº 3/2004 - Diretrizes Curriculares Nacionais para a Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana."
+    },
+    {
+      "codigo": 20,
+      "nome": "Professor de Atendimento Educacional Especializado (AEE)",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02+CR",
+      "salario": "R$ 2.899,07",
+      "carga": "20 horas",
+      "taxa": "R$ 136,89",
+      "requisitos": [
+        "Licenciatura Plena completa em Pedagogia e Especialização em Educação Especial Inclusiva, com carga horária de, no mínimo, 360h"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Classificatório",
+          "detalhe": "Somente para aprovados na prova objetiva. Máximo de 01 título de formação acadêmica, com pontuação não cumulativa: doutorado 10,0; mestrado 6,0; especialização/MBA/residência 3,0. Máximo de 10,00 pontos. Itens 6.4 a 6.4.9.1."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "1. Temas Educacionais e Pedagógicos: Psicologia da educação, da aprendizagem e do desenvolvimento, incluindo neurociência. Planejamento e organização do trabalho pedagógico. Gestão democrática na escola. Teoria e prática de currículo, incluindo o projeto político-pedagógico. Interação entre escola, família e comunidade. Relações entre educação, sociedade e prática escolar. Educação em Direitos Humanos. Educação ambiental. Educação Socioemocional. Educação integral. Educação Especial/Inclusiva. Educação a distância. Uso de tecnologias da informação e comunicação na educação. Práticas pedagógicas e construção do conhecimento. Didática e prática histórico-cultural. Tendências pedagógicas na prática escolar. Concepções didático-pedagógicas e prática educativa. Metodologias de ensino. Processos de ensino e de aprendizagem. Relação professor/aluno. Compromisso social e ético do professor. Prática docente e gestão escolar. Organização do trabalho pedagógico em sala de aula. Componentes do processo de ensino: objetivos, conteúdos, métodos, estratégias e meios. Competências gerais da Educação Básica. Avaliação e suas implicações pedagógicas. Organização do ensino na Educação Básica. Temáticas relevantes no contexto escolar brasileiro: evasão e abandono escolar, comportamento e indisciplina, defasagem da aprendizagem, sucesso e fracasso escolar, violência e drogas, entre outros. Transtornos e Condições do Neurodesenvolvimento e Aprendizagem. Base Nacional Comum Curricular: introdução e estrutura. 2. Educação Especial: 1. Fundamentos históricos e filosóficos da educação especial e dos processos de inclusão. 2. Papel social da Escola. 3. Educação, Diversidade e Inclusão Social. 4. Teorias da Aprendizagem e Processos cognitivos. 5. Desenvolvimento e Aprendizagem na deficiência intelectual, nos transtornos do desenvolvimento e nas Altas Habilidades. 6. Desenvolvimento e Aprendizagem na deficiência física, visual e auditiva. 7. Desenvolvimento e Aprendizagem de alunos com Condutas Típicas. 8. Estratégias Educativas em Educação Inclusiva: AEE, Tecnologias Assistivas e Sistemas de Comunicação Alternativa. 9. Atendimento Educacional Especializado (AEE): Conceito, objetivos, princípios e organização do AEE. Funções do professor de AEE. Articulação entre AEE, sala comum, família e equipe multiprofissional. Identificação de barreiras à participação e aprendizagem. Elaboração, execução e acompanhamento do plano de AEE. 10. Sala de Recursos Multifuncionais: Organização, funcionamento e finalidade da sala de recursos multifuncionais. Recursos pedagógicos especializados. Atendimento complementar e suplementar. Seleção e adaptação de materiais didáticos. 11. Currículo, Avaliação e Planejamento em Educação Inclusiva. 12. Intervenção pedagógica na educação inclusiva. 13. Neurociência e aprendizagem. 14. Relações escola, família e comunidade. 15. Atendimento Educacional Especializado. 16. Desenvolvimento global da criança e do adolescente. 17. Avaliação do Aluno com NEE. 18. Políticas públicas de Inclusão. 19. Princípios, políticas e práticas em educação especial. 20. Diretrizes Nacionais para a Educação Especial na educação básica. 3. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. Da Ordem Social - Art. 193 a 232. - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 9.394/1996 - Lei de Diretrizes e Bases da Educação Nacional. - BRASIL. Lei nº 12.288/2010 - Estatuto da Igualdade Racial. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 15.388/2026 - Plano Nacional de Educação - PNE. - BRASIL. Lei nº 14.113/2020 - Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb). - BRASIL. Resolução CNE/CP nº 2/2017 - Institui e orienta a implantação da Base Nacional Comum Curricular. - BRASIL. Resolução CNE/CEB nº 4/2010 - Diretrizes Curriculares Nacionais Gerais para a Educação Básica. - BRASIL. Resolução nº 7/2010 - Diretrizes Curriculares Nacionais para o Ensino Fundamental de 9 (nove) anos. - BRASIL. Parecer CNE/CP nº 3/2004 - Diretrizes Curriculares Nacionais para a Educação das Relações Étnico-Raciais e para o Ensino de História e Cultura Afro-Brasileira e Africana. - BRASIL. Decreto nº 12.686/2025. Institui a Política Nacional de Educação Especial Inclusiva e a Rede Nacional de Educação Especial Inclusiva. - BRASIL. Resolução CNE/CEB nº 02/2001 - Diretrizes Nacionais para a Educação Especial na Educação Básica."
+    }
+  ],
+  "comuns": {
+    "fundamental": {
+      "Língua Portuguesa": "1. Textos: Leitura, compreensão e interpretação de textos. Vocabulário: significado e substituição contextual. Mecanismos básicos de coesão e coerência textual: uso de conectores e recursos de referenciação. Tipos e gêneros textuais mais frequentes no cotidiano. 2. Fono-ortografia: Relação entre letras e sons (fonema x grafema) no português. Estrutura, divisão e classificação silábica. Processos fonológicos básicos (encontros vocálicos, encontros consonantais, dígrafos). 3. Morfossintaxe: Reconhecimento e uso básico de classes de palavras: substantivos, adjetivos, verbos, artigos e pronomes pessoais. Formação de palavras: prefixos e sufixos. Singular e plural. Masculino e feminino. Aumentativo e diminutivo. Flexão verbal: pessoas, número e tempos verbais (presente, pretérito e futuro do indicativo; imperativo). 4. Sintaxe: Construção de frases simples (sujeito e predicado). Identificação do sujeito e do verbo em frases. Uso básico da pontuação: ponto final, ponto de interrogação e ponto de exclamação. Uso da vírgula em enumerações simples. Sinalização de diálogos (travessão e verbos de dizer). 5. Semântica: Sinonímia e antonímia. Denotação e conotação em exemplos do cotidiano. Figuras de linguagem introdutórias: comparação, metáfora simples, personificação, onomatopeia, ironia. 6. Elementos Notacionais da Escrita: Ortografia oficial básica. Acentuação gráfica. Uso correto dos espaços em branco entre palavras. Escrita de frases respeitando a segmentação das palavras.",
+      "Língua Portuguesa (Merendeiro)": "1. Textos: Leitura, compreensão e interpretação de textos. Vocabulário: significado e substituição contextual. Reorganização da estrutura de orações e períodos em textos. Mecanismos de coesão e coerência textual. Tipos e gêneros textuais. 2. Fono-ortografia: Relações entre fonemas e grafemas no português. Estrutura, divisão e classificação silábica. Processos fonológicos básicos (encontros vocálicos, encontros consonantais, dígrafos). 3. Morfossintaxe: Classes de palavras: classificação e uso. Processos de formação de palavras: derivação e composição. Flexão nominal: gênero, número e grau. Flexão verbal: pessoas, tempos, número, modos, vozes e aspectos. Concordância nominal e verbal. Regência nominal e verbal. Relação entre classes de palavras e funções sintáticas. 4. Sintaxe: Funções sintáticas: sujeito, predicado, objeto, complementos e modificadores. Período simples e composto: relações de coordenação e subordinação. Análise sintática das orações. Organização sintática canônica. Emprego do sinal indicativo de crase: uso obrigatório e proibido. Colocação pronominal (ênclise, próclise, mesóclise). 5. Semântica: Sinonímia, antonímia, polissemia. Homônimos e parônimos. Denotação e conotação. Figuras de linguagem mais recorrentes: metáfora, comparação, personificação, hipérbole, eufemismo, ironia, metonímia. Efeitos de sentido em textos literários, jornalísticos e multimodais. 6. Variação Linguística: Variedades regionais, sociais, históricas e situacionais da língua portuguesa. Norma-padrão e usos sociais da língua. 7. Elementos Notacionais da Escrita: Ortografia oficial. Acentuação gráfica. Sinais de pontuação. Recursos gráficos e estilísticos: aspas, parênteses, travessão, negrito, itálico. Regularidades e irregularidades ortográficas na produção textual.",
+      "Matemática": "1. Números e Conjuntos: Sistema de numeração decimal. Números ordinais e romanos. Números naturais, inteiros, decimais e fracionários: propriedades, representação na reta numérica, leitura, escrita, comparação, equivalência, ordenação, operações fundamentais (adição, subtração, multiplicação, divisão). Expressões numéricas simples. Agrupamentos usuais (dúzia, centena, milhar etc.). Numerais multiplicativos. Porcentagens simples, descontos e aumentos em situações do cotidiano. 2. Geometria e Medidas: Formas planas: quadrado, retângulo, triângulo, círculo. Sólidos: cubo, paralelepípedo, esfera, cilindro. Perímetro e área de figuras planas. Reconhecimento de formas e padrões. Medidas: comprimento, área, massa, tempo, capacidade, temperatura. Conversão de unidades e uso de sistemas de medida. Uso de instrumentos: régua, relógio, calendário, balança, termômetro. 3. Matemática Financeira: Sistema monetário brasileiro. Operações com dinheiro: contagem, troco, compra e venda. Comparação de preços, compras à vista e parceladas. Promoções descontos e acréscimos. Educação financeira básica. 4. Probabilidade e Estatística: Leitura e interpretação de dados em tabelas e gráficos. Média aritmética simples. Noções de acaso, certeza e probabilidade simples. 5. Raciocínio Lógico e Resolução de Problemas: Estruturas lógicas: sequências, séries, padrões, analogias, relações e classificações. Identificação de padrões e regularidades. Resolução de problemas matemáticos em contextos diversos.",
+      "Matemática (Merendeiro)": "1. Números e Conjuntos: Fundamentos da Teoria dos conjuntos. Sistema de numeração decimal. Números ordinais e romanos. Conjuntos numéricos: naturais, inteiros, racionais e reais: propriedades e operações fundamentais (adição, subtração, multiplicação, divisão, potenciação e radiciação). Expressões numéricas. Divisibilidade, múltiplos, divisores, MDC e MMC. Fatoração e produtos notáveis. Agrupamentos usuais (dúzia, centena, milhar etc.). Numerais multiplicativos. Frações e decimais: leitura, escrita, equivalência, comparação e operações. Porcentagem. Razões, proporções e regra de três. Arredondamentos, aproximações e notação científica. Sequências numéricas simples. Introdução ao princípio fundamental da contagem. 2. Álgebra e Funções: Expressões algébricas e polinômios simples. Equações do 1º grau. Inequações do 1º grau. Noções de equações do 2º grau. Função do 1º grau: representação gráfica e interpretação. Introdução à função quadrática. Plano cartesiano. 3. Geometria e Medidas: Polígonos, circunferência e círculo; perímetro, área e ângulos. Relações métricas no triângulo retângulo. Teorema de Pitágoras. Escalas e proporcionalidade em figuras planas. Geometria Espacial: prismas, pirâmides, cilindros, cones e esferas; áreas, volumes e planificações. Simetrias, translação e rotação. Unidades de medida: comprimento, área, volume, massa, tempo, temperatura, capacidade, informática. Conversões. 4. Matemática Financeira: Sistema monetário brasileiro. Operações de compra e venda. Porcentagens em juros simples, descontos, lucro e perda. Educação Financeira. 5. Probabilidade e Estatística: Representação e análise de dados. Medidas de tendência central: média, moda, mediana. Noções de probabilidade em experimentos simples. 6. Raciocínio Lógico e Resolução de Problemas: Estruturas lógicas: sequências, séries, padrões, analogias, relações e classificações. Identificação de padrões e regularidades. Resolução de problemas matemáticos em contextos diversos.",
+      "Conhecimentos Gerais": "1. Tópicos relevantes e/ou atuais, suas inter-relações e vinculações históricas, nas áreas de: Segurança, transportes, política, economia, sociedade, educação, saúde, cultura, tecnologia, energia, relações internacionais, meio ambiente, desenvolvimento sustentável e ecologia. 2. Serviço Público: Ética e serviço público. Segurança do trabalho, higiene e organização.",
+      "Legislação": "1. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. (Art. 1º a 69; Art. 76 a 92; Art. 101 e 102; Art. 127 a 129). - PARECI NOVO. Lei Orgânica do Município. - PARECI NOVO. Lei Complementar Municipal nº 380/1997. Regime Jurídico dos Servidores Públicos do Município."
+    },
+    "medio": {
+      "Língua Portuguesa": "1. Textos: Leitura, compreensão e interpretação de textos. Vocabulário: significado e substituição contextual. Reorganização da estrutura de orações e períodos do texto. Mecanismos de coesão e coerência textual. Tipos e gêneros textuais. 2. Fono-ortografia: Relações entre fonemas e grafemas no português. Estrutura, divisão e classificação silábica. Processos fonológicos. 3. Morfossintaxe: Classes de palavras: classificação e uso. Processos de formação de palavras. Flexão nominal: gênero, número e grau. Flexão verbal: pessoas, tempos, número, modos, vozes e aspectos. Concordância nominal e verbal. Regência nominal e verbal. Relação entre classes de palavras e funções sintáticas. 4. Sintaxe: Funções sintáticas: sujeito, predicado, objeto, complementos, modificadores. Período simples e composto: relações de coordenação e subordinação. Análise sintática completa. Correlação entre concordância, regência e retomada. Organização sintática canônica e variações estilísticas. Emprego do sinal indicativo de crase. Colocação pronominal. 5. Semântica: Sinonímia, antonímia, polissemia. Homônimos e parônimos. Denotação e conotação. Figuras de linguagem (metáfora, comparação, metonímia, ironia, eufemismo, hipérbole, personificação etc.). Efeitos de sentido em textos argumentativos, literários e multimodais. 6. Variação Linguística: Variedades regionais, sociais, históricas e situacionais da língua portuguesa. Norma-padrão e usos sociais da língua. 7. Elementos Notacionais da Escrita: Ortografia oficial. Acentuação gráfica. Sinais de pontuação. Recursos gráficos e estilísticos: aspas, parênteses, travessão, negrito, itálico. Regularidades e irregularidades ortográficas na produção textual.",
+      "Matemática": "1. Números e Conjuntos: Teoria dos conjuntos: operações, diagramas e subconjuntos. Sistemas de numeração. Conjuntos numéricos: naturais, inteiros, racionais, irracionais e reais: operações e propriedades. Expressões numéricas. Reta numérica, desigualdades e valor absoluto. Divisibilidade, múltiplos, divisores, MDC e MMC. Fatoração e produtos notáveis. Agrupamentos usuais (dúzia, centena, milhar etc.). Numerais multiplicativos. Notação científica e ordens de grandeza. Razões, proporções e regra de três. Porcentagem. Sequências, progressões (PA, PG) e séries. Análise combinatória. 2. Álgebra e Funções: Expressões algébricas, polinômios e frações algébricas. Equações e inequações do 1º e 2º graus. Equações polinomiais de grau superior. Sistemas lineares: métodos algébricos, matrizes e determinantes. Funções: afim, quadrática, polinomiais, racionais, exponenciais, logarítmicas e trigonométricas. Logaritmos: propriedades, equações e aplicações. Gráficos e transformações de funções. 3. Geometria e Medidas: Geometria Plana: polígonos, circunferência e círculo; perímetro, área e ângulos. Relações métricas em triângulos: semelhança, Teorema de Tales, Teorema de Pitágoras. Trigonometria básica: razões trigonométricas, ciclo trigonométrico. Escalas, ângulos e proporcionalidade. Geometria Espacial: prismas, pirâmides, cilindros, cones e esferas; áreas, volumes e planificações. Geometria analítica: plano cartesiano, ponto, distância, ponto médio, equação da reta, circunferência, parábola. Transformações geométricas: translação, rotação, reflexão. Unidades de medida e conversões. 4. Matemática Financeira: Sistema monetário brasileiro. Operações de compra e venda. Juros simples e compostos. Descontos, lucro, perda, taxas e equivalência de taxas. Inflação, amortizações, financiamentos e aplicações financeiras. 5. Probabilidade e Estatística: Representação e análise de dados. Variáveis estatísticas, distribuição de frequência e intervalos de classe. Medidas de tendência central (média, moda, mediana) e de dispersão (amplitude, variância, desvio padrão). Probabilidade simples, composta e condicional. Noções de distribuições binomial e normal. 6. Raciocínio Lógico e Resolução de Problemas: Fundamentos de lógica. Estruturas lógicas: sequências, séries, padrões, analogias, relações e classificações. Identificação de padrões e regularidades. Resolução de problemas matemáticos em contextos diversos.",
+      "Conhecimentos Gerais": "1. Tópicos relevantes e/ou atuais, suas inter-relações e vinculações históricas, nas áreas de: Segurança, transportes, política, economia, sociedade, educação, saúde, cultura, tecnologia, energia, relações internacionais, meio ambiente, desenvolvimento sustentável e ecologia. 2. Serviço Público: Ética e serviço público. Segurança do trabalho, higiene e organização. 3. Informática Básica: Conceitos fundamentais de Tecnologia da Informação (TI). Hardware e software: conceitos e características. Internet e redes: funcionamento básico de redes de computadores; navegadores e mecanismos de busca; protocolos de acesso; downloads, uploads e serviços online; noções de armazenamento em nuvem. Segurança da informação: noções de privacidade, confidencialidade e integridade de dados; ameaças digitais: vírus, malwares, phishing, engenharia social, links suspeitos, downloads e páginas falsas; boas práticas de segurança: senhas seguras, backups, atualização de softwares; proteção: senhas seguras, criptografia, antivírus, firewalls e boas práticas de uso. Correio eletrônico (e-mail): conceitos e funcionalidades; envio e recebimento de mensagens; anexos; organização de caixas postais; filtros e regras de mensagens; etiqueta digital e uso institucional do e-mail. Recursos digitais no ambiente de trabalho: digitalização e conversão de documentos, assinaturas digitais, utilização de plataformas virtuais em ambientes de trabalho (ex: Google Meet, Zoom, Microsoft Teams). Inteligência artificial aplicada ao cotidiano profissional. Características, funcionalidades, operação e configuração: Sistema operacional Windows 10 ou superior; Word, Excel e Outlook 2016 ou superior, inclusive Microsoft 365.",
+      "Conhecimentos Gerais (Professor - Área I: Séries Iniciais)": "1. Tópicos relevantes e/ou atuais, suas inter-relações e vinculações históricas, nas áreas de: Segurança, transportes, política, economia, sociedade, educação, saúde, cultura, tecnologia, energia, relações internacionais, meio ambiente, desenvolvimento sustentável e ecologia. 2. Serviço Público: Relações Humanas no Trabalho - Princípios básicos. Comunicação e relacionamento interpessoal. Comportamento individual e em grupo. Normas de conduta socialmente adequadas no ambiente de trabalho. Trabalho em equipe. Trato social: regras de convivência. Ética e serviço público. Atendimento ao público. Segurança do trabalho, higiene e organização. 3. Informática Básica: Conceitos fundamentais de Tecnologia da Informação (TI). Hardware e software: conceitos e características. Internet e redes: funcionamento básico de redes de computadores; navegadores e mecanismos de busca; protocolos de acesso; downloads, uploads e serviços online; noções de armazenamento em nuvem. Segurança da informação: noções de privacidade, confidencialidade e integridade de dados; ameaças digitais: vírus, malwares, phishing, engenharia social, links suspeitos, downloads e páginas falsas; boas práticas de segurança: senhas seguras, backups, atualização de softwares; proteção: senhas seguras, criptografia, antivírus, firewalls e boas práticas de uso. Correio eletrônico (e-mail): conceitos e funcionalidades; envio e recebimento de mensagens; anexos; organização de caixas postais; filtros e regras de mensagens; etiqueta digital e uso institucional do e-mail. Recursos digitais no ambiente de trabalho: digitalização e conversão de documentos, assinaturas digitais, utilização de plataformas virtuais em ambientes de trabalho (ex: Google Meet, Zoom, Microsoft Teams). Inteligência artificial aplicada ao cotidiano profissional. Características, funcionalidades, operação e configuração: Sistema operacional Windows 10 ou superior; Word, Excel e Outlook 2016 ou superior, inclusive Microsoft 365. 4. Raciocínio Lógico e Quantitativo: Operações com conjuntos, divisão proporcional, razão e proporção, regras de três, porcentagem. Relação entre grandezas: tabelas e gráficos. Princípio Fundamental da Contagem. Noções de probabilidade e estatística. Pensamento indutivo e dedutivo. Equivalência lógica e negação de proposições. Lógica da argumentação. Implicação lógica. Associação lógica. Pensamento crítico e a lógica analítica.",
+      "Legislação": "1. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. (Art. 1º a 69; Art. 76 a 92; Art. 101 e 102; Art. 127 a 129). - PARECI NOVO. Lei Orgânica do Município. - PARECI NOVO. Lei Complementar Municipal nº 380/1997. Regime Jurídico dos Servidores Públicos do Município."
+    },
+    "superior": {
+      "Língua Portuguesa": "1. Textos: Leitura, compreensão e interpretação de textos. Vocabulário: significado e substituição contextual. Reorganização da estrutura de orações e períodos do texto. Mecanismos de coesão e coerência textual. Tipos e gêneros textuais. 2. Fono-ortografia: Relações entre fonemas e grafemas no português. Estrutura, divisão e classificação silábica. Processos fonológicos. 3. Morfossintaxe: Classes de palavras: classificação e uso. Processos de formação de palavras. Flexão nominal: gênero, número e grau. Flexão verbal: pessoas, tempos, número, modos, vozes e aspectos. Concordância nominal e verbal. Regência nominal e verbal. Relação entre classes de palavras e funções sintáticas. 4. Sintaxe: Funções sintáticas: sujeito, predicado, objeto, complementos, modificadores. Período simples e composto: relações de coordenação e subordinação. Análise sintática completa. Correlação entre concordância, regência e retomada. Organização sintática canônica e variações estilísticas. Emprego do sinal indicativo de crase. Colocação pronominal. 5. Semântica: Sinonímia, antonímia, polissemia. Homônimos e parônimos. Denotação e conotação. Figuras de linguagem (metáfora, comparação, metonímia, ironia, eufemismo, hipérbole, personificação etc.). Efeitos de sentido em textos argumentativos, literários e multimodais. 6. Variação Linguística: Variedades regionais, sociais, históricas e situacionais da língua portuguesa. Norma-padrão e usos sociais da língua. 7. Elementos Notacionais da Escrita: Ortografia oficial. Acentuação gráfica. Sinais de pontuação. Recursos gráficos e estilísticos: aspas, parênteses, travessão, negrito, itálico. Regularidades e irregularidades ortográficas na produção textual.",
+      "Conhecimentos Gerais": "1. Tópicos relevantes e/ou atuais, suas inter-relações e vinculações históricas, nas áreas de: Segurança, transportes, política, economia, sociedade, educação, saúde, cultura, tecnologia, energia, relações internacionais, meio ambiente, desenvolvimento sustentável e ecologia. 2. Serviço Público: Relações Humanas no Trabalho - Princípios básicos. Comunicação e relacionamento interpessoal. Comportamento individual e em grupo. Normas de conduta socialmente adequadas no ambiente de trabalho. Trabalho em equipe. Trato social: regras de convivência. Ética e serviço público. Atendimento ao público. Segurança do trabalho, higiene e organização. 3. Informática Básica: Conceitos fundamentais de Tecnologia da Informação (TI). Hardware e software: conceitos e características. Internet e redes: funcionamento básico de redes de computadores; navegadores e mecanismos de busca; protocolos de acesso; downloads, uploads e serviços online; noções de armazenamento em nuvem. Segurança da informação: noções de privacidade, confidencialidade e integridade de dados; ameaças digitais: vírus, malwares, phishing, engenharia social, links suspeitos, downloads e páginas falsas; boas práticas de segurança: senhas seguras, backups, atualização de softwares; proteção: senhas seguras, criptografia, antivírus, firewalls e boas práticas de uso. Correio eletrônico (e-mail): conceitos e funcionalidades; envio e recebimento de mensagens; anexos; organização de caixas postais; filtros e regras de mensagens; etiqueta digital e uso institucional do e-mail. Recursos digitais no ambiente de trabalho: digitalização e conversão de documentos, assinaturas digitais, utilização de plataformas virtuais em ambientes de trabalho (ex: Google Meet, Zoom, Microsoft Teams). Inteligência artificial aplicada ao cotidiano profissional. Características, funcionalidades, operação e configuração: Sistema operacional Windows 10 ou superior; Word, Excel e Outlook 2016 ou superior, inclusive Microsoft 365. 4. Raciocínio Lógico e Quantitativo: Operações com conjuntos, divisão proporcional, razão e proporção, regras de três, porcentagem. Relação entre grandezas: tabelas e gráficos. Princípio Fundamental da Contagem. Noções de probabilidade e estatística. Pensamento indutivo e dedutivo. Equivalência lógica e negação de proposições. Lógica da argumentação. Implicação lógica. Associação lógica. Pensamento crítico e a lógica analítica.",
+      "Legislação": "1. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. (Art. 1º a 69; Art. 76 a 92; Art. 101 e 102; Art. 127 a 129). - PARECI NOVO. Lei Orgânica do Município. - PARECI NOVO. Lei Complementar Municipal nº 380/1997. Regime Jurídico dos Servidores Públicos do Município."
+    }
+  }
+}

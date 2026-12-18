@@ -9,6 +9,7 @@
 import { readFile } from 'node:fs/promises';
 import { STATUS_PROVA_ORIGEM, type StatusProvaOrigem } from '@fuse/shared';
 import { aplicarPacote, validarPacote, type PacoteConteudo } from '../conteudo/pacote.js';
+import { recalcularIncidencia } from '../conteudo/incidencia.js';
 import { conectar } from '../cliente.js';
 import { carregarEnv } from './ambiente.js';
 
@@ -56,6 +57,8 @@ try {
       });
       console.info(JSON.stringify(resumo, null, 2));
       if (simular) throw DESFAZER;
+      // D78: a chance de cair já considera as provas novas.
+      console.info('Chance de cair:', JSON.stringify(await recalcularIncidencia(tx)));
     })
     .catch((e: unknown) => {
       if (e !== DESFAZER) throw e;

@@ -1322,5 +1322,11 @@ export const JOBS_WORKER = [
     cron: '0 4 * * 1',
     descricao: 'Toda segunda: lê as fontes do radar, a IA lê os concursos novos e a nota de oportunidade é recalculada',
   },
+  {
+    nome: 'incidencia',
+    titulo: 'Chance de cair',
+    cron: '45 4 * * *',
+    descricao: 'Recalcula quantas provas da banca tiveram cada questão e cada assunto (D78)',
+  },
 ] as const;
 export type NomeJobWorker = (typeof JOBS_WORKER)[number]['nome'];

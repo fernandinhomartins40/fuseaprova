@@ -6,6 +6,30 @@ import { MONTAGEM_BELMONTE_2026 } from './belmonte2026/montagem.js';
 import { MONTAGEM_ITAPEMA_2026 } from './itapema2026/montagem.js';
 import type { MontagemConcurso } from './montagem.js';
 import { MONTAGEM_VARGEM_2026 } from './vargem2026/montagem.js';
+import { MONTAGEM_MAJOR_GERCINO_2026 } from './majorGercino2026/montagem.js';
+import { MONTAGEM_CANELINHA_2026 } from './canelinha2026/montagem.js';
+import { MONTAGEM_CAMARA_PINHAO_2026 } from './camaraPinhao2026/montagem.js';
+import { MONTAGEM_SENGES_2026 } from './senges2026/montagem.js';
+import { MONTAGEM_PARAISO_2026 } from './paraiso2026/montagem.js';
+import { MONTAGEM_PENAPOLIS_2026 } from './penapolis2026/montagem.js';
+import { MONTAGEM_BRACO_DO_TROMBUDO_2026 } from './bracoDoTrombudo2026/montagem.js';
+import { MONTAGEM_UNIAO_DO_OESTE_2026 } from './uniaoDoOeste2026/montagem.js';
+import { MONTAGEM_IMBUIA_2026 } from './imbuia2026/montagem.js';
+import { MONTAGEM_PIRAQUARA_2026 } from './piraquara2026/montagem.js';
+import { MONTAGEM_CAMARA_QUATRO_BARRAS_2026 } from './camaraQuatroBarras2026/montagem.js';
+import { MONTAGEM_PAICANDU_2026 } from './paicandu2026/montagem.js';
+import { MONTAGEM_ITAGUAJE_2026 } from './itaguaje2026/montagem.js';
+import { MONTAGEM_CORREIA_PINTO_2026 } from './correiaPinto2026/montagem.js';
+import { MONTAGEM_CURITIBANOS_2026 } from './curitibanos2026/montagem.js';
+import { MONTAGEM_CAMARA_AGUAS_FRIAS_2026 } from './camaraAguasFrias2026/montagem.js';
+import { MONTAGEM_PARECI_NOVO_2026 } from './pareciNovo2026/montagem.js';
+import { MONTAGEM_COSTA_RICA_2026 } from './costaRica2026/montagem.js';
+import { MONTAGEM_VILA_FLORES_2026 } from './vilaFlores2026/montagem.js';
+import { MONTAGEM_TAPES_2026 } from './tapes2026/montagem.js';
+import { MONTAGEM_SANTANA_DA_BOA_VISTA_2026 } from './santanaDaBoaVista2026/montagem.js';
+import { MONTAGEM_BORBOREMA_2026 } from './borborema2026/montagem.js';
+import { MONTAGEM_TIJUCAS_2026 } from './tijucas2026/montagem.js';
+import { MONTAGEM_BARRA_DO_GARCAS_2026 } from './barraDoGarcas2026/montagem.js';
 import { MONTAGEM_LUCAS_DO_RIO_VERDE_2026 } from './lucasDoRioVerde2026/montagem.js';
 import { MONTAGEM_GUIRATINGA_2026 } from './guiratinga2026/montagem.js';
 import { MONTAGEM_CHAPECO_2026 } from './chapeco2026/montagem.js';
@@ -32,6 +56,30 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_ITAPEMA_2026,
   MONTAGEM_BELMONTE_2026,
   MONTAGEM_VARGEM_2026,
+  MONTAGEM_MAJOR_GERCINO_2026,
+  MONTAGEM_CANELINHA_2026,
+  MONTAGEM_CAMARA_PINHAO_2026,
+  MONTAGEM_SENGES_2026,
+  MONTAGEM_PARAISO_2026,
+  MONTAGEM_PENAPOLIS_2026,
+  MONTAGEM_BRACO_DO_TROMBUDO_2026,
+  MONTAGEM_UNIAO_DO_OESTE_2026,
+  MONTAGEM_IMBUIA_2026,
+  MONTAGEM_PIRAQUARA_2026,
+  MONTAGEM_CAMARA_QUATRO_BARRAS_2026,
+  MONTAGEM_PAICANDU_2026,
+  MONTAGEM_ITAGUAJE_2026,
+  MONTAGEM_CORREIA_PINTO_2026,
+  MONTAGEM_CURITIBANOS_2026,
+  MONTAGEM_CAMARA_AGUAS_FRIAS_2026,
+  MONTAGEM_PARECI_NOVO_2026,
+  MONTAGEM_COSTA_RICA_2026,
+  MONTAGEM_VILA_FLORES_2026,
+  MONTAGEM_TAPES_2026,
+  MONTAGEM_SANTANA_DA_BOA_VISTA_2026,
+  MONTAGEM_BORBOREMA_2026,
+  MONTAGEM_TIJUCAS_2026,
+  MONTAGEM_BARRA_DO_GARCAS_2026,
   MONTAGEM_LUCAS_DO_RIO_VERDE_2026,
   MONTAGEM_GUIRATINGA_2026,
   MONTAGEM_CHAPECO_2026,

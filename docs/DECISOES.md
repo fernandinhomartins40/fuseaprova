@@ -838,7 +838,29 @@ O dono pediu o painel da apostila "idêntico à quantidade de funções" do supe
 - **Auditoria antes de abrir a venda:** `concurso:auditar --concurso <slug>` confere, por cargo, 200+ questões da profissão no específico, zero de outra profissão (na trilha sem foco e no simulado), 70%+ dos temas do edital com 5+ questões, o simulado montando inteiro e 100% da banca do concurso. Sai com erro se um cargo falhar. Depois, 20 questões sorteadas por cargo são conferidas à mão, e o dono decide abrir a venda.
 - **App nativo:** não tem vitrine, compra nem transferência; o `build:app` falha se o bundle levar esses textos (`scripts/conferir-app-nativo.mjs`).
 
-## D79. Profissão Guarda Municipal (18/12/2026, decisão do dono)
-- Nova profissão `guarda_municipal` em `packages/shared/src/profissoes.ts`, para os concursos de Guarda Municipal (Balneário Camboriú-SC e Sapucaia do Sul-RS no lote B; Sengés-PR no lote A já usa a mesma chave).
+## D78. Chance de cair de cada questão e de cada assunto (17/12/2026, pedido do dono)
+- **Objetivo:** usar o histórico de repetição (a mesma questão em várias provas e os assuntos que mais caem) para reforçar o estudo. Depois que o aluno responde, a folha mostra "Chance de cair: Alta/Média/Baixa", a frase explicativa e a nota "Com base nas provas anteriores, não é garantia."
+- **O que conta:** as provas da banca do concurso do aluno (D58, D74), a principal da questão e as de `questoes_provas`; questões com o mesmo `hash_texto` contam como uma só. Prova `retirada` não conta; `quarentena` conta (é histórico real), mas a questão continua aparecendo só se já aparecia. Questão `retirada` também não conta.
+- **Limiares (regra pura `nivelChance` em `packages/shared/src/chanceDeCair.ts`):**
+  - **Alta:** caiu em 3 ou mais provas da banca, ou em 2 ou mais da profissão do cargo do aluno (D46), ou o assunto está entre os 20% que mais caem na banca;
+  - **Média:** caiu em 2 provas, ou o assunto está entre os 50% que mais caem;
+  - **Baixa:** o resto.
+  - O percentil do assunto é a fração dos assuntos da mesma disciplina (e, no específico, da mesma área do cargo) que caem tanto quanto ele ou mais (`cume_dist`). Sem acesso aos dados da produção, os limiares ficaram os propostos; depois do primeiro cálculo na produção, vale olhar a distribuição (se "Alta" passar de uns 40% das questões, subir o corte do assunto para 10%).
+- **Sem histórico, sem selo:** questão autoral ou sem prova da banca vem com `chance: null`.
+- **Sem o nome da banca (conflito com o pedido):** o exemplo do pedido era "Já caiu em 7 provas da FURB", mas a D27 proíbe nome de banca nas telas (política da Play Store). A frase fica "Já caiu em 7 provas da banca do seu concurso, 3 delas para o seu cargo; a última em 2025." e o destaque, "Assunto que mais cai na banca". Se o dono quiser o nome, é só trocar `fraseChance` e o texto do selo.
+- **Tabelas materializadas (migração 0035):** `incidencia_questao` (questão × chave da banca: provas, provas por profissão em jsonb e último ano) e `incidencia_assunto` (banca × assunto × área: aparições, provas e percentil). `recalcularIncidencia` (`@fuse/db`) apaga e refaz as duas numa transação, em SQL; só as provas passam pela memória (profissão do cargo pela regra em JS e a chave da banca). Roda no job novo `incidencia` do worker (todo dia às 4h45, São Paulo) e no fim do `conteudo:aplicar`.
+- **API:** `chance: { nivel, provas, provasDoCargo, ultimoAno, assuntoMaisCai }` (Zod `ChanceDeCair`, opcional em `CorrecaoQuestao`) vai só na resposta de `POST /sessoes/:id/responder` (lição, revisão, reforço e intensivo) e no resultado do simulado entregue. Nunca na questão antes da resposta, no simulado em andamento nem no pacote offline. Na correção instantânea (D28), o selo chega quando a API confirma.
+- **Reforço:**
+  - a revisão espaçada põe primeiro, entre as vencidas, as de chance alta (todas as da fila são erros do aluno); depois, as mais atrasadas, como antes. As regras de etapa, vidas e XP não mudam;
+  - **"Mais cobradas"** (`POST /reforco/iniciar` com `maisCobradas: true`, botão MAIS COBRADAS em Meu desempenho, só quando há questões): até 10 questões de chance alta dos temas da trilha do aluno (com a área e o foco do cargo), que ele ainda não acertou. É uma sessão `reforco` (sem vidas, XP da revisão, erros vão para a revisão), para não criar regra nova;
+  - em Meu desempenho, o tema entre os 20% que mais caem ganha o chip "Assunto que mais cai na banca".
+- **Palmital:** muda só o selo e o reforço (ordem da revisão, botão e chip). O teste de não regressão passa sem mudança. O app nativo recebe o selo (não é venda).
+
+## D79: liberar as questões da Quest por concurso (18/12/2026)
+
+As provas da Quest entram em quarentena (D77). O dono decidiu liberá-las **por concurso**: o comando `concurso:liberar --concurso <slug> [--confirmar]` tira da quarentena só as provas `fonte = quest` das bancas do concurso (D58) e remonta a trilha **desse** concurso, que precisa estar inativo (remontar a trilha de um concurso aberto mexeria no progresso de quem já estuda). A banca da FAU nunca é liberada por esse comando, para Palmital continuar igual. Sem `--confirmar`, só simula. Depois: `concurso:auditar` e, se passar, abrir a venda (decisão do dono: abrir assim que passar).
+
+## D80. Profissão Guarda Municipal (18/12/2026, decisão do dono)
+- Profissão `guarda_municipal` em `packages/shared/src/profissoes.ts` (criada no edital de Sengés-PR, lote A), usada também nos concursos de Guarda Municipal do lote B: Balneário Camboriú-SC, Sapucaia do Sul-RS e a Guarda de Cláudio-MG.
 - Detecção pelo nome do cargo da prova antiga: "guarda municipal", "guarda civil municipal", "guarda civil", "GCM" e "agente de segurança municipal". Não casa com vigia/vigilante, e vigia continua só `vigia` (teste em `profissoes.test.ts`).
 - Motivo: a profissão escolhe as provas antigas da parte específica; usar `vigia` traria questões de vigilância patrimonial, que não são o conteúdo da guarda (Lei 13.022/2014, legislação de trânsito e direitos humanos).

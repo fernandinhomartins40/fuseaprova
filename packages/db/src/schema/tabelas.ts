@@ -14,6 +14,7 @@ import {
   numeric,
   pgTable,
   primaryKey,
+  real,
   smallint,
   text,
   timestamp,
@@ -519,6 +520,45 @@ export const questoesProvas = pgTable(
     primaryKey({ columns: [t.questaoId, t.provaOrigemId] }),
     index('questoes_provas_prova_idx').on(t.provaOrigemId),
   ],
+);
+
+/**
+ * D78: chance de cair. Quantas provas da banca (chave `chaveBanca`, sem as retiradas) tiveram a
+ * questão, contando as iguais por `hash_texto`. Recalculada inteira pelo job `incidencia`.
+ */
+export const incidenciaQuestao = pgTable(
+  'incidencia_questao',
+  {
+    questaoId: uuid('questao_id')
+      .notNull()
+      .references(() => questoes.id, { onDelete: 'cascade' }),
+    banca: text('banca').notNull(),
+    provas: integer('provas').notNull(),
+    /** Provas por profissão do cargo da prova (D46): `{ "enfermagem": 3 }`. */
+    porProfissao: jsonb('por_profissao').$type<Record<string, number>>().notNull().default({}),
+    ultimoAno: integer('ultimo_ano'),
+  },
+  (t) => [primaryKey({ columns: [t.questaoId, t.banca] })],
+);
+
+/**
+ * D78: quanto cada assunto cai na banca. `area` = '' para a disciplina inteira, ou a área do cargo
+ * no específico. `percentil`: fração dos assuntos da mesma disciplina e área que caem tanto ou mais.
+ */
+export const incidenciaAssunto = pgTable(
+  'incidencia_assunto',
+  {
+    banca: text('banca').notNull(),
+    assuntoId: uuid('assunto_id')
+      .notNull()
+      .references(() => assuntos.id, { onDelete: 'cascade' }),
+    area: text('area').notNull().default(''),
+    /** Questões (pares questão × prova) do assunto nas provas da banca. */
+    aparicoes: integer('aparicoes').notNull(),
+    provas: integer('provas').notNull(),
+    percentil: real('percentil').notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.banca, t.assuntoId, t.area] })],
 );
 
 /* ------------------------------------------------------------------ trilha */

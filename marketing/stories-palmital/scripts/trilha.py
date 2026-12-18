@@ -244,6 +244,9 @@ ESTILOS['v83'] = ESTILOS['v22']
 ESTILOS['v84'] = ESTILOS['v5']
 ESTILOS['v85'] = ESTILOS['v19']  # anúncios Douglas: cada mundo com a sua trilha (v83 quente, v84 clara, v85 tensa)
 ESTILOS['v86'] = ESTILOS['v5']  # app nativo: alegre e clara sob a voz do Paulo
+ESTILOS['v87'] = ESTILOS['v19']  # impulsionar: tensa e comercial
+ESTILOS['v88'] = ESTILOS['v22']  # impulsionar: quente
+ESTILOS['v89'] = ESTILOS['v5']  # impulsionar: leve
 
 
 def usa_estilo(nome: str) -> None:

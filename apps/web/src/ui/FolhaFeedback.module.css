@@ -239,6 +239,22 @@
   color: var(--fa-petroleo);
   margin-bottom: 2px;
 }
+.chance {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: var(--fa-r-lg);
+  background: var(--fa-surface);
+  border: 1.5px solid var(--fa-line);
+  font-size: 14px;
+  color: var(--fa-ink-2);
+}
+.chance p {
+  margin: 6px 0 0;
+}
+.chance .chanceNota {
+  font-size: 12.5px;
+  color: var(--fa-muted);
+}
 .linhaRevisao {
   display: flex;
   gap: 10px;

@@ -133,7 +133,7 @@ const CASOS: readonly (readonly [string, Profissao | null])[] = [
   ['Guarda Municipal - Masculino', 'guarda_municipal'],
   ['Agente da Guarda Civil', 'guarda_municipal'],
   ['Agente de Segurança Municipal', 'guarda_municipal'],
-  // guarda não vira vigia, e vigia não vira guarda (D79)
+  // guarda não vira vigia, e vigia não vira guarda (D80)
   ['Vigilante', 'vigia'],
   ['Vigia Municipal', 'vigia'],
   ['Técnico em Segurança do Trabalho', null],

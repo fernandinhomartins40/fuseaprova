@@ -51,6 +51,7 @@ import {
   provasDoCargo,
   questoesNasOutrasProvas,
 } from './foco.js';
+import { chancesDasQuestoes } from './chance.js';
 import { carregarQuestoes, emOrdem, questaoVisivel } from './questoes.js';
 import { concursoDoUsuario, modoEdital } from './usuario.js';
 
@@ -399,6 +400,8 @@ export async function resultado(db: Db, s: Simulado): Promise<SimuladoResultado>
     };
   }
   const mapa = await carregarQuestoes(db, s.questoes);
+  // D78: o simulado já foi entregue, então a chance de cair pode ir junto da correção.
+  const chances = await chancesDasQuestoes(db, s.usuarioId, s.questoes);
   const lista = emOrdem(s.questoes, mapa).map((q, i) => {
     const letra = s.respostas[q.aluno.id]?.letra ?? null;
     const anulada = q.status === 'anulada';
@@ -412,6 +415,7 @@ export async function resultado(db: Db, s: Simulado): Promise<SimuladoResultado>
       gabarito: q.gabarito,
       explicacao: q.explicacao,
       dicaBolso: q.dicaBolso,
+      chance: chances.get(q.aluno.id) ?? null,
     };
   });
   const acertosPorBloco = s.acertosPorBloco ?? contarPorBloco(lista);

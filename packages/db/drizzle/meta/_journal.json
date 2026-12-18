@@ -246,6 +246,13 @@
       "when": 1797535059567,
       "tag": "0034_multiconcursos",
       "breakpoints": true
+    },
+    {
+      "idx": 35,
+      "version": "7",
+      "when": 1797550207124,
+      "tag": "0035_chance_de_cair",
+      "breakpoints": true
     }
   ]
 }
