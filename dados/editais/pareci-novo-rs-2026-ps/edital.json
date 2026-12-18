@@ -1,0 +1,180 @@
+{
+  "slug": "pareci-novo-rs-2026-ps",
+  "pasta": "pareciNovoPs2026",
+  "constante": "PARECI_NOVO_PS",
+  "municipio": "Pareci Novo",
+  "uf": "RS",
+  "ano": 2026,
+  "banca": "Objetiva",
+  "dataProva": "2027-01-31",
+  "cadastroReserva": true,
+  "nomeConcurso": "Processo Seletivo da Prefeitura de Pareci Novo-RS 2026/27",
+  "orgao": "Prefeitura Municipal de Pareci Novo",
+  "numero": "Processo Seletivo Público nº 01/2026, Edital nº 01/2026",
+  "publicacao": "2026-11-26",
+  "regime": "Emprego público regido pela CLT (preâmbulo).",
+  "validade": "Até 02 anos da publicação da homologação final, prorrogável uma vez por igual prazo (item 9.2).",
+  "links": [
+    {
+      "titulo": "Página do processo seletivo no Instituto Objetiva",
+      "url": "https://objetivas.selecao.net.br/informacoes/2651/"
+    },
+    {
+      "titulo": "Edital nº 01/2026 - Edital de Abertura das Inscrições (PSP)",
+      "url": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2651/anexos/d0ca4536-3e5e-44ab-a690-2e0ab7f335e6.pdf"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-11-26",
+      "texto": "Publicação do extrato e do edital"
+    },
+    {
+      "inicio": "2026-11-26",
+      "texto": "Período para impugnação do edital – Das 11h do primeiro dia até às 11 do último dia",
+      "fim": "2026-11-30"
+    },
+    {
+      "inicio": "2026-12-02",
+      "texto": "Abertura do período para solicitação de inscrição – Às 13h"
+    },
+    {
+      "inicio": "2026-12-22",
+      "texto": "Encerramento do período para solicitação de inscrição – Às 13h"
+    },
+    {
+      "inicio": "2026-12-22",
+      "texto": "Último dia para pagamento do boleto bancário da taxa de inscrição (pagar em horário bancário)"
+    },
+    {
+      "inicio": "2027-01-08",
+      "texto": "Homologação preliminar das inscrições e demais disposições"
+    },
+    {
+      "inicio": "2027-01-11",
+      "texto": "Interposição de recursos – De 00h01min do primeiro dia até às 23h59min do último dia",
+      "fim": "2027-01-13"
+    },
+    {
+      "inicio": "2027-01-22",
+      "texto": "Homologação definitiva das inscrições, após fase recursal, convocação para a prova objetiva, com data, local e horário, e demais disposições"
+    },
+    {
+      "inicio": "2027-01-31",
+      "texto": "Aplicação da prova objetiva"
+    },
+    {
+      "inicio": "2027-02-01",
+      "texto": "Divulgação do gabarito preliminar – A partir das 14h, no Painel de Publicações do Poder Executivo de Pareci Novo/RS e nos sites www.parecinovo.rs.gov.br/site e www.objetivas.com.br"
+    },
+    {
+      "inicio": "2027-02-02",
+      "texto": "Interposição de recursos e vista online da prova padrão – De 00h01min do primeiro dia até às 23h59min do último dia",
+      "fim": "2027-02-04"
+    },
+    {
+      "inicio": "2027-02-22",
+      "texto": "Divulgação do gabarito definitivo, após a fase recursal, resultado preliminar da prova objetiva e demais disposições"
+    },
+    {
+      "inicio": "2027-02-23",
+      "texto": "Interposição de recursos e vista digitalizada do cartão de respostas – De 00h01min do primeiro dia até às 23h59min do último dia",
+      "fim": "2027-02-25"
+    },
+    {
+      "inicio": "2027-03-04",
+      "texto": "Resultado definitivo da prova objetiva, após a fase recursal, e demais disposições"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-12-02",
+    "fim": "2026-12-22"
+  },
+  "provas": [
+    {
+      "nivel": "medio",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 2.0,
+          "total": 20.0
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 8,
+          "valor": 2.0,
+          "total": 16.0
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 6,
+          "valor": 2.0,
+          "total": 12.0
+        },
+        {
+          "nome": "Legislação",
+          "questoes": 6,
+          "valor": 2.0,
+          "total": 12.0
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 10,
+          "valor": 4.0,
+          "total": 40.0
+        }
+      ]
+    }
+  ],
+  "notaMinima": "60% ou mais na nota final da prova objetiva, sem zerar nenhuma disciplina.",
+  "retificacoes": [],
+  "cargos": [
+    {
+      "codigo": 1,
+      "nome": "Agente Comunitário de Saúde – Área I: Centro",
+      "nivel": "medio",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 3.242,00",
+      "carga": "40h",
+      "taxa": "R$ 109,51",
+      "requisitos": [
+        "Ensino Médio completo, residir dentro da área da comunidade em que atuar desde a data da publicação deste edital, e concluir, com aproveitamento, curso de formação inicial, com carga horária mínima de 40h, o qual será ofertado pela Administração Municipal após a homologação final do certame."
+      ],
+      "especificos": "1. Noções de Saúde Pública: Princípios, políticas de saúde, Sistema Único de Saúde (SUS), estratégias de promoção da saúde. 2. Ética e Cidadania: Direitos do cidadão, ética profissional, sigilo e confidencialidade. 3. Noções de Epidemiologia: Conceitos básicos, indicadores de saúde, vigilância epidemiológica. 4. Promoção da Saúde: Educação em saúde, prevenção de doenças, cuidados com o meio ambiente. Imunizações, imunologia e vacinas. 5. Noções de Microbiologia: Microrganismos, transmissão de doenças, medidas de prevenção. 6. Primeiros Socorros: Procedimentos básicos em emergência. 7. Saúde da Família e Comunidade: Atuação do Agente Comunitário de Saúde (ACS), visitas domiciliares, trabalho em equipe. 8. Território de Atuação: Conhecimento sobre a área de atuação do ACS, incluindo geografia, características demográficas e epidemiológicas. 9. Doenças e Agravos Transmissíveis e Não Transmissíveis: Transmissão, agente, identificação, prevenção, controle, manejo, tratamento e notificação de casos. 10. Noções de Nutrição: Alimentação saudável, promoção da nutrição adequada, carências de micronutrientes. 11. Saúde da Criança e da Mulher: Cuidados com gestantes, aleitamento materno. 12. Saúde do Idoso: Cuidados com a população idosa, prevenção de doenças relacionadas à idade. 13. Saúde Mental: Noções básicas sobre saúde mental, identificação de situações de risco. 14. Noções de Farmacologia: Uso adequado de medicamentos, orientações sobre tratamentos médicos. 15. Registro de Dados: Coleta e registro de informações de saúde da comunidade. 16. Segurança no Trabalho: prevenção de acidentes e aspectos gerais da segurança individual e coletivas. 17. Relações Humanas no Trabalho: Comunicação, relacionamento interpessoal, comportamento individual e em grupo, normas de conduta no ambiente de trabalho, trabalho em equipe e atendimento ao público. 18. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 193 a 232). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente. - BRASIL. Lei nº 13.146/2015 - Estatuto da Pessoa com Deficiência. - BRASIL. Lei nº 10.741/2003 - Estatuto da Pessoa Idosa. - BRASIL. Lei nº 11.340/2006 - Lei Maria da Penha. - BRASIL. Decreto nº 9.761/2019 - Política Nacional sobre Drogas. - BRASIL. Lei nº 12.288/2010 - Estatuto da Igualdade Racial. - BRASIL. Resolução nº 588/2018 - Política Nacional de Vigilância em Saúde.",
+      "area": "saude_medio",
+      "profissoes": [
+        "acs"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 2,
+      "nome": "Agente de Combate às Endemias",
+      "nivel": "medio",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 3.242,00",
+      "carga": "40h",
+      "taxa": "R$ 109,51",
+      "requisitos": [
+        "Ensino Médio completo e concluir, com aproveitamento, curso de formação inicial, com carga horária mínima de 40h, o qual será ofertado pela Administração Municipal após a homologação final do certame."
+      ],
+      "especificos": "1. Noções de Saúde Pública: Princípios, políticas de saúde, Sistema Único de Saúde (SUS), estratégias de promoção da saúde. 2. Ética e Cidadania: Direitos do cidadão, ética profissional, sigilo e confidencialidade. 3. Noções de Epidemiologia: Conceitos básicos, indicadores de saúde, vigilância epidemiológica. 4. Promoção da Saúde: Educação em saúde, prevenção de doenças, cuidados com o meio ambiente. Imunizações, imunologia e vacinas. 5. Noções de Microbiologia: Microrganismos, transmissão de doenças, medidas de prevenção. 6. Primeiros Socorros: Procedimentos básicos em emergência. 7. Saúde Comunitária: Atuação do Agente de Combate a Endemias (ACE) na comunidade, visitas domiciliares, trabalho em equipe. 8. Doenças e Agravos Transmissíveis e Não Transmissíveis: Transmissão, agente, identificação, prevenção, controle, manejo, tratamento e notificação de casos. 9. Vetores e Reservatórios: Proliferação, manejo e conhecimento dos principais vetores e reservatórios de doenças endêmicas. 10. Medidas de Controle: Métodos de prevenção e controle de endemias, incluindo o uso de inseticidas, medidas de saneamento básico e educação em saúde. 11. Vigilância Entomológica: Monitoramento, identificação de vetores, manejo. 12. Reservatórios animais de doenças, vetores, animais peçonhentos e artrópodes de importância sanitária: Proliferação, identificação, hábitos, ocorrência, Pág. 20 de 20 prevenção, controle, manejo. 13. Registro de Dados: Coleta e registro de informações epidemiológicas e ambientais. 14. Segurança no Trabalho: prevenção de acidentes e aspectos gerais da segurança individual e coletivas. 15. Relações Humanas no Trabalho: Comunicação, relacionamento interpessoal, comportamento individual e em grupo, normas de conduta no ambiente de trabalho, trabalho em equipe e atendimento ao público. 16. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil (Art. 193 a 232). - BRASIL. Portaria de Consolidação nº 2/2017 - Consolidação das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde. - BRASIL. Decreto nº 7.508/2011 - Regulamenta a Lei nº 8.080/1990. - BRASIL. Lei nº 8.080/1990 - Lei Orgânica da Saúde. - BRASIL. Resolução nº 588/2018 - Política Nacional de Vigilância em Saúde. ANEXO III CRONOGRAMA DE EXECUÇÃO (1) DATA EVENTOS (2) (3) 26/11/2026 Publicação do extrato e do edital 26 a 30/11/2026 Período para impugnação do edital – Das 11h do primeiro dia até às 11 do último dia 02/12/2026 Abertura do período para solicitação de inscrição – Às 13h 22/12/2026 Encerramento do período para solicitação de inscrição – Às 13h 22/12/2026 Último dia para pagamento do boleto bancário da taxa de inscrição (pagar em horário bancário) 08/01/2027 Homologação preliminar das inscrições e demais disposições 11 a 13/01/2027 Interposição de recursos – De 00h01min do primeiro dia até às 23h59min do último dia 22/01/2027 Homologação definitiva das inscrições, após fase recursal, convocação para a prova objetiva, com data, local e horário, e demais disposições 31/01/2027 Aplicação da prova objetiva 01/02/2027 Divulgação do gabarito preliminar – A partir das 14h, no Painel de Publicações do Poder Executivo de Pareci Novo/RS e nos sites www.parecinovo.rs.gov.br/site e www.objetivas.com.br 02 a 04/02/2027 Interposição de recursos e vista online da prova padrão – De 00h01min do primeiro dia até às 23h59min do último dia 22/02/2027 Divulgação do gabarito definitivo, após a fase recursal, resultado preliminar da prova objetiva e demais disposições 23 a 25/02/2027 Interposição de recursos e vista digitalizada do cartão de respostas – De 00h01min do primeiro dia até às 23h59min do último dia 04/03/2027 Resultado definitivo da prova objetiva, após a fase recursal, e demais disposições A definir Divulga a realização do sorteio de desempate, se necessário (4) A definir Realização do ato público de sorteio de desempate (4) A definir Classificação final (4) A definir Homologação final (5) Referências: Este cronograma tem caráter orientador, podendo ser alterado por motivo de força maior e/ou necessidade de ajustes operacionais, garantida a publicidade nos meios oficiais de publicidade definidos no Capítulo I deste edital. Todos os horários mencionados neste edital e na publicidade oficial do certame referem-se ao Horário de Brasília (DF). As publicações oficiais serão realizadas, preferencialmente, entre 10h e 18h. Caso sejam necessárias publicações adicionais, essas poderão ocorrer fora desses horários, assim como em dia não útil. Ainda que o cronograma traga menção aos horários dos eventos, quando utilizado o posto presencial, é responsabilidade do candidato, ou de seu representante, observar e respeitar o horário de funcionamento do posto para as respectivas atividades. Caso não haja empates, ou, havendo, sejam resolvidos pelas demais regras deste edital, sem a necessidade de sorteio de desempate, a classificação poderá ser antecipada. Havendo a necessidade de realizar sorteio, as informações respectivas serão divulgadas via ato oficial. A homologação final poderá ser divulgada junto com a classificação final ou posteriormente.",
+      "area": "saude_medio",
+      "profissoes": [
+        "endemias"
+      ],
+      "fases": []
+    }
+  ],
+  "comuns": {
+    "medio": {
+      "Língua Portuguesa": "1. Textos: Leitura, compreensão e interpretação de textos. Vocabulário: significado e substituição contextual. Reorganização da estrutura de orações e períodos do texto. Mecanismos de coesão e coerência textual. Tipos e gêneros textuais. 2. Fonoortografia: Relações entre fonemas e grafemas no português. Estrutura, divisão e classificação silábica. Processos fonológicos. 3. Morfossintaxe: Classes de palavras: classificação e uso. Processos de formação de palavras. Flexão nominal: gênero, número e grau. Flexão verbal: pessoas, tempos, número, modos, vozes e aspectos. Concordância nominal e verbal. Regência nominal e verbal. Relação entre classes de palavras e funções sintáticas. 4. Sintaxe: Funções sintáticas: sujeito, predicado, objeto, complementos, modificadores. Período simples e composto: relações de coordenação e subordinação. Análise sintática completa. Correlação entre concordância, regência e retomada. Organização sintática canônica e variações estilísticas. Emprego do sinal indicativo de crase. Colocação pronominal. 5. Semântica: Sinonímia, antonímia, polissemia. Homônimos e parônimos. Denotação e conotação. Figuras de linguagem (metáfora, comparação, metonímia, ironia, eufemismo, hipérbole, personificação etc.). Efeitos de sentido em textos argumentativos, literários e multimodais. 6. Variação Linguística: Variedades regionais, sociais, históricas e situacionais da língua portuguesa. Norma-padrão e usos sociais da língua. 7. Elementos Notacionais da Escrita: Ortografia oficial. Acentuação gráfica. Sinais de pontuação. Recursos gráficos e estilísticos: aspas, parênteses, travessão, negrito, itálico. Regularidades e irregularidades ortográficas na produção textual.",
+      "Matemática": "1. Números e Conjuntos: Teoria dos conjuntos: operações, diagramas e subconjuntos. Sistemas de numeração. Conjuntos numéricos: naturais, inteiros, racionais, irracionais e reais: operações e propriedades. Expressões numéricas. Reta numérica, desigualdades e valor absoluto. Divisibilidade, múltiplos, divisores, MDC e MMC. Fatoração e produtos notáveis. Agrupamentos usuais (dúzia, centena, milhar etc.). Numerais multiplicativos. Notação científica e ordens de grandeza. Razões, proporções e regra de três. Porcentagem. Sequências, progressões (PA, PG) e séries. Análise combinatória. 2. Álgebra e Funções: Expressões algébricas, polinômios e frações algébricas. Equações e inequações do 1º e 2º graus. Equações polinomiais de grau superior. Sistemas lineares: métodos algébricos, matrizes e determinantes. Funções: afim, quadrática, polinomiais, racionais, exponenciais, logarítmicas e trigonométricas. Logaritmos: propriedades, equações e aplicações. Gráficos e transformações de funções. 3. Geometria e Medidas: Geometria Plana: polígonos, circunferência e círculo; perímetro, área e ângulos. Relações métricas em triângulos: semelhança, Teorema de Tales, Teorema de Pitágoras. Trigonometria básica: razões trigonométricas, ciclo trigonométrico. Escalas, ângulos e proporcionalidade. Geometria Espacial: prismas, pirâmides, cilindros, cones e esferas; áreas, volumes e planificações. Geometria analítica: plano cartesiano, ponto, distância, ponto médio, equação da reta, circunferência, parábola. Transformações geométricas: translação, rotação, reflexão. Unidades de medida e conversões. 4. Matemática Financeira: Sistema monetário brasileiro. Operações de compra e venda. Juros simples e compostos. Descontos, lucro, perda, taxas e equivalência de taxas. Inflação, amortizações, financiamentos e aplicações financeiras. 5. Probabilidade e Estatística: Representação e análise de dados. Variáveis estatísticas, distribuição de frequência e intervalos de classe. Medidas de tendência central (média, moda, mediana) e de dispersão (amplitude, variância, desvio padrão). Probabilidade simples, composta e condicional. Noções de distribuições binomial e normal. 6. Raciocínio Lógico e Resolução de Problemas: Fundamentos de lógica. Estruturas lógicas: sequências, séries, padrões, analogias, relações e classificações. Identificação de padrões e regularidades. Resolução de problemas matemáticos em contextos diversos.",
+      "Conhecimentos Gerais": "1. Tópicos relevantes e/ou atuais, suas inter-relações e vinculações históricas, nas áreas de: Segurança, transportes, política, economia, sociedade, educação, saúde, cultura, tecnologia, energia, relações internacionais, meio ambiente, desenvolvimento sustentável e ecologia. 2. Serviço Público: Ética e serviço público. Segurança do trabalho, higiene e organização. 3. Informática Básica: Conceitos fundamentais de Tecnologia da Informação (TI). Hardware e software: conceitos e características. Internet e redes: funcionamento básico de Pág. 19 de 20 redes de computadores; navegadores e mecanismos de busca; protocolos de acesso; downloads, uploads e serviços online; noções de armazenamento em nuvem. Segurança da informação: noções de privacidade, confidencialidade e integridade de dados; ameaças digitais: vírus, malwares, phishing, engenharia social, links suspeitos, downloads e páginas falsas; boas práticas de segurança: senhas seguras, backups, atualização de softwares; proteção: senhas seguras, criptografia, antivírus, firewalls e boas práticas de uso. Correio eletrônico (e-mail): conceitos e funcionalidades; envio e recebimento de mensagens; anexos; organização de caixas postais; filtros e regras de mensagens; etiqueta digital e uso institucional do e-mail. Recursos digitais no ambiente de trabalho: digitalização e conversão de documentos, assinaturas digitais, utilização de plataformas virtuais em ambientes de trabalho (ex: Google Meet, Zoom, Microsoft Teams). Inteligência artificial aplicada ao cotidiano profissional. Características, funcionalidades, operação e configuração: Sistema operacional Windows 10 ou superior; Word, Excel e Outlook 2016 ou superior, inclusive Microsoft 365.",
+      "Legislação": "1. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. (Art. 1º a 69; Art. 76 a 92; Art. 101 e 102; Art. 127 a 129). - PARECI NOVO. Lei Orgânica do Município. CONHECIMENTOS ESPECÍFICOS"
+    }
+  }
+}
