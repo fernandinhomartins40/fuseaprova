@@ -1,0 +1,486 @@
+{
+  "slug": "camara-cachoeiro-de-itapemirim-es-2026",
+  "pasta": "camaraCachoeiro2026",
+  "constante": "CAMARA_CACHOEIRO",
+  "municipio": "Cachoeiro de Itapemirim",
+  "uf": "ES",
+  "ano": 2026,
+  "camara": true,
+  "banca": "Access",
+  "dataProva": "2027-02-28",
+  "cadastroReserva": true,
+  "orgao": "Câmara Municipal de Cachoeiro de Itapemirim",
+  "numero": "Concurso Público, Edital nº 001/2026",
+  "publicacao": "2026-11-04",
+  "regime": "Estatutário (Lei nº 4.009/1994; item 1.6).",
+  "validade": "2 (dois) anos, prorrogável uma única vez por igual período (item 1.5).",
+  "links": [
+    {
+      "titulo": "Página do concurso no Instituto Access",
+      "url": "https://concursos.access.org.br/informacoes/184/"
+    },
+    {
+      "titulo": "Edital de Abertura consolidado",
+      "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/184/anexos/0f6ae6b1-abdf-449b-bdbf-61e2b70590b6.pdf"
+    },
+    {
+      "titulo": "Retificação I",
+      "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/184/anexos/cc3e0ea4-bd5d-4283-bc5a-97c790e0a031.pdf"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-11-04",
+      "texto": "Publicação do Edital de Abertura"
+    },
+    {
+      "inicio": "2026-11-04",
+      "texto": "Período de impugnação ao Edital de Abertura",
+      "fim": "2026-11-06"
+    },
+    {
+      "inicio": "2026-11-09",
+      "texto": "Respostas às impugnações ao Edital de Abertura"
+    },
+    {
+      "inicio": "2026-11-10",
+      "texto": "Período das inscrições",
+      "fim": "2026-12-17"
+    },
+    {
+      "inicio": "2026-11-10",
+      "texto": "Período para solicitação de isenção da taxa de inscrição",
+      "fim": "2026-11-11"
+    },
+    {
+      "inicio": "2026-11-20",
+      "texto": "Divulgação da análise preliminar dos pedidos de isenção"
+    },
+    {
+      "inicio": "2026-11-23",
+      "texto": "Prazo para interposição de recursos acerca da análise preliminar dos pedidos de isenção",
+      "fim": "2026-11-24"
+    },
+    {
+      "inicio": "2026-11-27",
+      "texto": "Divulgação da análise definitiva dos pedidos de isenção"
+    },
+    {
+      "inicio": "2026-12-18",
+      "texto": "Último dia para reimpressão do boleto e pagamento da taxa de inscrição"
+    },
+    {
+      "inicio": "2026-12-21",
+      "texto": "Divulgação do deferimento preliminar das inscrições (ampla concorrência + PcD + PPP + IND + QUI + HIPO + atendimento especial)"
+    },
+    {
+      "inicio": "2026-12-22",
+      "texto": "Prazo para interposição de recursos acerca do deferimento das inscrições (ampla concorrência + PcD + PPP + IND + QUI + HIPO + atendimento especial)",
+      "fim": "2026-12-23"
+    },
+    {
+      "inicio": "2026-12-29",
+      "texto": "Divulgação do deferimento definitivo das inscrições (ampla concorrência + PcD + PPP + IND + QUI + HIPO + atendimento especial)"
+    },
+    {
+      "inicio": "2027-02-22",
+      "texto": "Divulgação dos locais de realização das provas"
+    },
+    {
+      "inicio": "2027-02-28",
+      "texto": "Realização das provas objetiva e discursiva"
+    },
+    {
+      "inicio": "2027-03-01",
+      "texto": "Divulgação do gabarito preliminar e do padrão de resposta da prova discursiva"
+    },
+    {
+      "inicio": "2027-03-02",
+      "texto": "Prazo para interposição de recursos acerca do gabarito preliminar da prova objetiva e do padrão de resposta da prova discursiva",
+      "fim": "2027-03-03"
+    },
+    {
+      "inicio": "2027-03-10",
+      "texto": "Decisão dos recursos - gabarito preliminar da prova objetiva e padrão de resposta da prova discursiva"
+    },
+    {
+      "inicio": "2027-03-10",
+      "texto": "Divulgação do resultado preliminar da prova objetiva"
+    },
+    {
+      "inicio": "2027-03-11",
+      "texto": "Prazo para interposição de recursos acerca do resultado preliminar da prova objetiva e dos critérios de desempate",
+      "fim": "2027-03-12"
+    },
+    {
+      "inicio": "2027-03-23",
+      "texto": "Divulgação do resultado definitivo da prova objetiva e resultado preliminar da prova discursiva"
+    },
+    {
+      "inicio": "2027-03-24",
+      "texto": "Prazo para interposição de recursos acerca do resultado preliminar da prova discursiva",
+      "fim": "2027-03-25"
+    },
+    {
+      "inicio": "2027-04-06",
+      "texto": "Divulgação do resultado definitivo da prova discursiva"
+    },
+    {
+      "inicio": "2027-04-06",
+      "texto": "Convocação para a avaliação de títulos"
+    },
+    {
+      "inicio": "2027-04-06",
+      "texto": "Convocação para a avaliação da caracterização da deficiência (se houver), da confirmação complementar das pessoas negras/pretas ou pardas e indígenas"
+    },
+    {
+      "inicio": "2027-04-07",
+      "texto": "Prazo para o envio dos títulos e da documentação da confirmação complementar das pessoas negras/pretas ou pardas e indígenas",
+      "fim": "2027-04-09"
+    },
+    {
+      "inicio": "2027-04-10",
+      "texto": "Realização da avaliação da caracterização da deficiência e da confirmação complementar das pessoas negras/pretas ou pardas e indígenas",
+      "fim": "2027-04-11"
+    },
+    {
+      "inicio": "2027-04-14",
+      "texto": "Resultado preliminar da caracterização da deficiência e da confirmação complementar das pessoas negras/pretas ou pardas e indígenas"
+    },
+    {
+      "inicio": "2027-04-15",
+      "texto": "Prazo para interposição de recursos acerca do resultado preliminar caracterização da deficiência e da confirmação complementar das pessoas negras/pretas ou pardas e indígenas",
+      "fim": "2027-04-16"
+    },
+    {
+      "inicio": "2027-04-22",
+      "texto": "Divulgação do resultado definitivo da caracterização da deficiência e da confirmação complementar das pessoas negras/pretas ou pardas e indígenas"
+    },
+    {
+      "inicio": "2027-04-27",
+      "texto": "Divulgação do resultado preliminar da avaliação de títulos"
+    },
+    {
+      "inicio": "2027-04-28",
+      "texto": "Prazo para interposição de recursos acerca do resultado preliminar da avaliação de títulos",
+      "fim": "2027-04-29"
+    },
+    {
+      "inicio": "2027-05-06",
+      "texto": "Divulgação do resultado definitivo da avaliação de títulos"
+    },
+    {
+      "inicio": "2027-05-06",
+      "texto": "Divulgação do resultado definitivo do Concurso Público"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-11-10",
+    "fim": "2026-12-17"
+  },
+  "provas": [
+    {
+      "nivel": "superior",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 8,
+          "valor": 1.0,
+          "total": 8.0
+        },
+        {
+          "nome": "Legislação e Noções de Administração Pública",
+          "questoes": 6,
+          "valor": 1.0,
+          "total": 6.0
+        },
+        {
+          "nome": "Raciocínio Lógico e Matemático",
+          "questoes": 4,
+          "valor": 1.0,
+          "total": 4.0
+        },
+        {
+          "nome": "Conhecimentos de Informática",
+          "questoes": 4,
+          "valor": 1.0,
+          "total": 4.0
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 3,
+          "valor": 1.0,
+          "total": 3.0
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 25,
+          "valor": 1.0,
+          "total": 25.0
+        }
+      ]
+    }
+  ],
+  "notaMinima": "Na objetiva (50 pontos), no mínimo 50% da pontuação e ao menos 1 acerto em cada disciplina; na discursiva, no mínimo 50% (itens 9 e 10.10).",
+  "retificacoes": [
+    {
+      "data": "2026-11-10",
+      "titulo": "Retificação I ao Edital nº 001/2026",
+      "resumo": "Republica o quadro do item 2.2 para cumprir a Lei Municipal nº 7.996/2022, com a coluna de vagas para hipossuficientes (HIPO): Analista Legislativo – Geral fica com 2 AC + 1 PcD + 1 PNP + 1 HIPO.",
+      "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/184/anexos/cc3e0ea4-bd5d-4283-bc5a-97c790e0a031.pdf"
+    }
+  ],
+  "cargos": [
+    {
+      "codigo": 1,
+      "nome": "Procurador Legislativo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 7.046,62",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Direito, com diploma expedido por instituição de ensino reconhecida pelo Ministério da Educação (MEC) com respectiva inscrição na Ordem dos Advogados do Brasil (OAB)"
+      ],
+      "especificos": "1. Direito Constitucional. 1.1. Constituição: conceito, classificação, supremacia, interpretação e aplicabilidade das normas constitucionais. 1.2. Processo legislativo constitucional. Espécies normativas. Iniciativa legislativa. Sanção, veto, promulgação e publicação. 1.3. Funções essenciais à Justiça. Advocacia Pública. 1.4. Controle de constitucionalidade: modalidades, instrumentos e efeitos das decisões. Controle de constitucionalidade de leis e atos normativos municipais. 1.5. Remédios constitucionais. Jurisprudência e súmulas vinculantes do Supremo Tribunal Federal. 2. Direito Administrativo. 2.1. Conceito, fontes, princípios e regime jurídico-administrativo. 2.2. Processo administrativo: princípios, fases, motivação e recursos. 2.3. Serviços públicos. Bens públicos. Responsabilidade civil do Estado. 3. Direito Municipal e Processo Legislativo. 3.1. Processo legislativo municipal. Espécies normativas. Iniciativa legislativa. 3.2. Emendas parlamentares. Sanção, veto, promulgação e publicação. Controle preventivo de constitucionalidade e legalidade. 3.3. Técnica legislativa. Lei Federal nº 95/1998 e alterações. 3.4. Lei Municipal nº 8.101/2023 e Lei Municipal nº 8.160/2025, no que se refere à estrutura administrativa, à organização e às competências dos órgãos da Câmara Municipal, observadas as alterações e revogações posteriores. 4. Direito Processual Civil. 4.1. Lei Federal nº 13.105/2015 (Código de Processo Civil) e alterações. Normas fundamentais. Jurisdição e competência. 4.2. Sujeitos do processo. Partes e procuradores. Representação processual. Advocacia Pública e prerrogativas processuais da Fazenda Pública. 4.3. Atos processuais. Prazos. Comunicações processuais. 4.4. Tutela provisória. Formação, suspensão e extinção do processo. 4.5. Procedimento comum. Petição inicial, contestação, provas, sentença e coisa julgada. 4.6. Cumprimento de sentença e processo de execução. Execução contra a Fazenda Pública. Precatórios e requisições de pequeno valor. 4.7. Processos nos tribunais. Recursos. Precedentes judiciais. 4.8. Mandado de segurança. Ação civil pública. Ação popular. Ação rescisória e reclamação. 4.9. Processo judicial eletrônico e métodos consensuais de solução de conflitos. 5. Direito Civil. 5.1. Pessoas naturais e jurídicas. Pessoas jurídicas de direito público. 5.2. Bens. Fatos e negócios jurídicos. Validade, eficácia e invalidade. 5.3. Atos ilícitos. Prescrição e decadência. 5.4. Direito das obrigações. Adimplemento e inadimplemento. 5.5. Responsabilidade civil contratual e extracontratual. 5.6. Contratos: princípios, formação, interpretação, efeitos e extinção. Aplicação subsidiária das normas civis aos contratos administrativos. 6. Direito Financeiro e Orçamentário. 6.1. Conceito, fontes e princípios do Direito Financeiro. Orçamento público e princípios orçamentários. 6.2. Plano Plurianual (PPA), Lei de Diretrizes Orçamentárias (LDO) e Lei Orçamentária Anual (LOA). Processo legislativo orçamentário. 6.3. Receita e despesa públicas. Classificação e estágios. Créditos adicionais. Restos a pagar. 6.4. Lei Federal nº 4.320/1964 e alterações. 6.5. Orçamento e gestão financeira do Poder Legislativo Municipal. Duodécimos e repasses financeiros. Limites constitucionais de despesas das Câmaras Municipais. 7. Licitações e Contratos Administrativos. 7.1. Planejamento das contratações. Estudo técnico preliminar. Termo de referência. Pesquisa de preços. 7.2. Edital. Habilitação. Impugnações e recursos administrativos. 7.3. Convênios, acordos de cooperação e instrumentos congêneres. 7.4. Controle prévio de legalidade. Elaboração e análise jurídica de editais, contratos, convênios e termos aditivos. 7.5. Regulamentação municipal e normas internas vigentes aplicáveis às licitações e contratações da Câmara Municipal de Cachoeiro de Itapemirim-ES. 8. Controle Externo e Tribunais de Contas. 8.1. Tribunais de Contas: natureza jurídica, organização, competências e atribuições. 8.2. Tribunal de Contas do Estado do Espírito Santo: organização, jurisdição e competências. 8.3. Lei Complementar Estadual nº 621/2012 (Lei Orgânica do Tribunal de Contas do Estado do Espírito Santo) e alterações. 8.4. Resolução TC nº 261/2013 (Regimento Interno do Tribunal de Contas do Estado do Espírito Santo) e alterações. 8.5. Prestação de contas anual. Contas de governo e contas de gestão. Tomada de contas e tomada de contas especial. 8.6. Processos de controle externo. Auditorias, inspeções, medidas cautelares, recursos e sanções. 8.7. Responsabilidade dos gestores e agentes públicos. Representação e defesa institucional da Câmara Municipal perante o Tribunal de Contas do Estado do Espírito Santo. 8.8. Normas do Tribunal de Contas do Estado do Espírito Santo relativas à prestação de contas e à fiscalização das Câmaras Municipais. 9. Assessoria Jurídica, Técnica Legislativa e Gestão Documental. 9.1. Hermenêutica jurídica. Interpretação e aplicação das normas. Jurisprudência, súmulas e precedentes judiciais. 9.2. Elaboração de pareceres jurídicos, notas técnicas, manifestações e despachos. Consultoria e assessoramento jurídico preventivo. 9.3. Controle de legalidade e constitucionalidade de atos administrativos e proposições legislativas. 9.4. Análise jurídica de projetos de lei, resoluções, decretos legislativos e demais proposições. 9.5. Elaboração de minutas de atos administrativos, contratos e convênios. 9.6. Assessoramento jurídico à Presidência, à Mesa Diretora e às comissões parlamentares. Competências da Procuradoria Legislativa previstas na legislação municipal vigente.",
+      "area": "social_juridico",
+      "profissoes": [
+        "direito"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva (peça processual)",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Até 50 pontos; mínimo de 50% (item 10)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 2,
+      "nome": "Auditor Interno Público",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 3.675,00",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 60,00",
+      "requisitos": [
+        "Ensino Superior Completo em Ciências Contábeis, com diploma expedido por instituição de ensino reconhecida pelo Ministério da Educação (MEC) com respectiva inscrição do Conselho Regional de Contabilidade (CRC)"
+      ],
+      "especificos": "1. Auditoria Governamental. 1.1. Auditoria governamental: conceitos, objetivos, tipos e etapas. Auditorias de conformidade, financeira e operacional. 1.2. Normas Brasileiras de Auditoria do Setor Público (NBASP): princípios e procedimentos aplicáveis à atividade de auditoria. 1.3. Planejamento de auditoria: definição de objeto, escopo, objetivos, critérios e procedimentos. 1.4. Materialidade, relevância, avaliação de riscos e amostragem em auditoria. 1.5. Técnicas de auditoria: inspeção, observação, indagação, confirmação, recálculo e procedimentos analíticos. 1.6. Evidências e achados de auditoria: critérios, condições, causas e efeitos. 1.7. Papéis de trabalho, documentação, relatórios, recomendações e monitoramento das providências corretivas. 2. Controle Interno, Gestão de Riscos e Integridade. 2.1. Sistema de Controle Interno: organização, objetivos, atribuições e procedimentos de atuação no Poder Legislativo Municipal. 2.2. Avaliação da adequação e efetividade dos controles internos administrativos. 2.3. Gestão de riscos: identificação, análise, avaliação, tratamento e monitoramento. 2.4. Ambiente de controle, segregação de funções, controles preventivos e detectivos. 2.5. Mapeamento de processos, identificação de vulnerabilidades e elaboração de matrizes de riscos e controles. 2.6. Integridade institucional, prevenção de fraudes e irregularidades e acompanhamento de planos de ação. 2.7. Lei Municipal nº 6.775/2013 e Resolução CMCI nº 297/2013, relativas ao Sistema de Controle Interno, observada a confirmação de vigência e aplicabilidade. 3. Contabilidade Aplicada ao Setor Público e Execução Orçamentária. 3.1. Fundamentos da Contabilidade Aplicada ao Setor Público. Regimes e natureza das informações contábeis. 3.2. Normas Brasileiras de Contabilidade Aplicadas ao Setor Público (NBC TSP), no que se refere à avaliação e à fiscalização das informações contábeis. 3.3. Manual de Contabilidade Aplicada ao Setor Público (MCASP) e Plano de Contas Aplicado ao Setor Público (PCASP). 3.4. Demonstrações Contábeis Aplicadas ao Setor Público: balanços orçamentário, financeiro e patrimonial; demonstração das variações patrimoniais e fluxos de caixa. 3.5. Lei Federal nº 4.320/1964: classificação de receitas e despesas, créditos adicionais, empenho, liquidação, pagamento e restos a pagar. 3.6. Verificação da regularidade dos registros contábeis, da execução orçamentária e das conciliações financeiras. 3.7. Controle de disponibilidades, obrigações financeiras e encerramento do exercício. 4. Responsabilidade Fiscal e Prestação de Contas. 4.1. Lei Complementar Federal nº 101/2000 (Lei de Responsabilidade Fiscal): aplicação dos limites e exigências fiscais ao Poder Legislativo Municipal. 4.2. Despesa com pessoal: composição, apuração, limites e medidas corretivas. 4.3. Disponibilidade de caixa, obrigações financeiras e restos a pagar. 4.4. Relatório de Gestão Fiscal (RGF): estrutura, informações e procedimentos de análise. 4.5. Prestação de contas anual, documentação comprobatória e responsabilidade dos gestores. 4.6. Análise de demonstrativos fiscais e identificação de inconsistências e irregularidades. 5. Auditoria de Contratações, Pessoal e Patrimônio. 5.1. Fiscalização do planejamento, da instrução e da execução de contratações públicas. 5.2. Lei Federal nº 14.133/2021: aspectos relacionados à gestão de riscos, fiscalização contratual, recebimento de objetos, pagamentos e responsabilização. 5.3. Auditoria de despesas com pessoal: admissões, folha de pagamento, vantagens, benefícios, frequência e registros funcionais. 5.4. Auditoria patrimonial: inventários, registros, tombamento, movimentação, conservação e baixa de bens. 5.5. Procedimentos de conferência documental, testes de conformidade e análise de legalidade das despesas. 5.6. Leis Municipais nº 6.718/2012, nº 7.735/2019, nº 8.160/2025 e nº 8.296/2026, quanto aos aspectos sujeitos à fiscalização de pessoal e da estrutura administrativa. 6. Controle Externo e Normas do TCE-ES. 6.1. Tribunal de Contas do Estado do Espírito Santo: competências relacionadas à fiscalização da gestão municipal. 6.2. Lei Complementar Estadual nº 621/2012 e alterações: procedimentos de fiscalização, prestação de contas e responsabilização. 6.3. Resolução TCE-ES nº 261/2013 e alterações: processos de controle externo, diligências e recursos. 6.4. Prestação de contas anual, tomada de contas e tomada de contas especial. 6.5. Organização, conferência e remessa de informações ao TCE-ES. 6.6. Elaboração de manifestações, relatórios de controle interno e respostas a diligências. 6.7. Acompanhamento do cumprimento de determinações e recomendações dos órgãos de controle.",
+      "area": "administrativo",
+      "profissoes": [
+        "controle_interno",
+        "contabilidade"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva (estudo de caso)",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Até 50 pontos; mínimo de 50% (item 10)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 3,
+      "nome": "Analista Legislativo – Especialista Contabilidade",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 3.675,00",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 60,00",
+      "requisitos": [
+        "Ensino Superior Completo em Ciências Contábeis, com diploma expedido por instituição de ensino reconhecida pelo Ministério da Educação (MEC) com respectiva inscrição do Conselho Regional de Contabilidade (CRC)"
+      ],
+      "especificos": "1. Contabilidade Geral. 1.1. Patrimônio: conceitos, composição, ativos, passivos e patrimônio líquido. 1.2. Contas contábeis, plano de contas e método das partidas dobradas. 1.3. Escrituração contábil, lançamentos, livros e balancetes de verificação. 1.4. Regimes de competência e de caixa. Reconhecimento de receitas e despesas. 1.5. Ajustes, provisões, depreciação, amortização e perdas patrimoniais. 1.6. Conciliações contábeis e identificação de inconsistências. 1.7. Demonstrações contábeis e análise básica de informações patrimoniais e financeiras. 2. Contabilidade Aplicada ao Setor Público. 2.1. Conceito, objeto e campo de aplicação da Contabilidade Aplicada ao Setor Público. 2.2. Normas Brasileiras de Contabilidade Aplicadas ao Setor Público (NBC TSP). 2.3. Manual de Contabilidade Aplicada ao Setor Público (MCASP): estrutura e procedimentos contábeis. 2.4. Plano de Contas Aplicado ao Setor Público (PCASP): estrutura, classes de contas e natureza das informações. 2.5. Registros de natureza orçamentária, patrimonial e de controle. 2.6. Reconhecimento, mensuração e evidenciação de ativos, passivos e variações patrimoniais. 2.7. Registros de créditos, obrigações, provisões e ajustes patrimoniais. 2.8. Encerramento do exercício e procedimentos de consistência dos registros contábeis. 3. Demonstrações Contábeis do Setor Público. 3.1. Demonstrações Contábeis Aplicadas ao Setor Público (DCASP): finalidade, estrutura e elaboração. 3.2. Balanço Orçamentário e Balanço Financeiro. 3.3. Balanço Patrimonial e Demonstração das Variações Patrimoniais. 3.4. Demonstração dos Fluxos de Caixa e notas explicativas. 3.5. Análise e interpretação das informações contábeis, financeiras e patrimoniais. 3.6. Conciliação e consistência entre registros, demonstrativos e sistemas de informação. 4. Orçamento Público e Execução Orçamentária e Financeira. 4.1. Planejamento orçamentário: PPA, LDO e LOA, com ênfase na execução orçamentária. 4.2. Lei Federal nº 4.320/1964: classificação da receita e da despesa pública. 4.3. Créditos orçamentários e adicionais. Alterações e controle de dotações. 4.4. Estágios da despesa pública: empenho, liquidação e pagamento. 4.5. Restos a pagar, despesas de exercícios anteriores e suprimento de fundos. 4.6. Registros contábeis da execução orçamentária e financeira. 4.7. Conciliação bancária, disponibilidades financeiras e encerramento do exercício. 5. Gestão Fiscal e Prestação de Contas. 5.1. Lei Complementar Federal nº 101/2000: disposições relativas à execução orçamentária, despesa com pessoal e gestão fiscal. 5.2. Apuração e acompanhamento dos limites de despesa com pessoal do Poder Legislativo. 5.3. Relatório de Gestão Fiscal (RGF): elaboração, conferência e análise. 5.4. Disponibilidade de caixa e obrigações financeiras. 5.5. Prestação de contas contábil, financeira e orçamentária. 5.6. Normas do TCE-ES relativas à remessa de informações contábeis e fiscais. 5.7. Lei Complementar Estadual nº 621/2012 e Resolução TCE-ES nº 261/2013, quanto à prestação de contas e à fiscalização contábil. 6. Contabilidade Patrimonial, de Pessoal e Contratos. 6.1. Registro, mensuração, inventário, depreciação, amortização e baixa de bens públicos. 6.2. Registros contábeis da folha de pagamento, encargos, retenções e provisões. 6.3. Registros e controles de benefícios e vantagens funcionais. 6.4. Leis Municipais nº 6.718/2012 e nº 7.735/2019, quanto aos reflexos contábeis da remuneração e dos benefícios. 6.5. Registros contábeis de contratos administrativos: empenho, liquidação, retenções e pagamentos. 6.6. Lei Federal nº 14.133/2021: disposições relativas à execução financeira das contratações. 6.7. Integração entre sistemas contábeis, financeiros, patrimoniais e de folha de pagamento.",
+      "area": "administrativo",
+      "profissoes": [
+        "contabilidade"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva (estudo de caso)",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Até 50 pontos; mínimo de 50% (item 10)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 4,
+      "nome": "Analista Legislativo – Especialista Financeiro",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 3.412,50",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 60,00",
+      "requisitos": [
+        "Ensino Superior Completo em Ciências Contábeis ou Administração ou Economia ou Engenharia, com diploma expedido por instituição de ensino reconhecida pelo Ministério da Educação (MEC)"
+      ],
+      "especificos": "1. Administração Financeira e Tesouraria. 1.1. Administração financeira: conceitos, objetivos, funções e instrumentos de planejamento e controle. 1.2. Gestão de tesouraria no setor público. Controle de disponibilidades, saldos e movimentações financeiras. 1.3. Fluxo de caixa: elaboração, acompanhamento e projeção de entradas e saídas de recursos. 1.4. Programação de pagamentos e cronograma de desembolso. 1.5. Controle de contas bancárias, depósitos, transferências, aplicações financeiras e resgates. 1.6. Conciliação bancária: procedimentos, identificação de divergências e regularização de inconsistências. 1.7. Conferência de documentos financeiros, autorizações, ordens de pagamento e comprovantes. 1.8. Elaboração de demonstrativos, planilhas e relatórios gerenciais de tesouraria. 2. Orçamento Público e Execução Orçamentária e Financeira. 2.1. Planejamento orçamentário: Plano Plurianual (PPA), Lei de Diretrizes Orçamentárias (LDO) e Lei Orçamentária Anual (LOA), com ênfase na programação financeira. 2.2. Lei Federal nº 4.320/1964: classificação de receitas e despesas, dotações e créditos adicionais. 2.3. Estágios da despesa pública: empenho, liquidação e pagamento. 2.4. Restos a pagar, despesas de exercícios anteriores e suprimento de fundos. 2.5. Controle de dotações, saldos orçamentários, empenhos, liquidações e pagamentos. 2.6. Programação financeira e acompanhamento da execução orçamentária. 2.7. Procedimentos de encerramento do exercício financeiro e apuração de obrigações pendentes. 3. Responsabilidade Fiscal e Gestão Financeira. 3.1. Lei Complementar Federal nº 101/2000 (Lei de Responsabilidade Fiscal): aplicação à gestão financeira do Poder Legislativo Municipal. 3.2. Limites de despesa com pessoal: acompanhamento, apuração e controle. 3.3. Disponibilidade de caixa e obrigações financeiras. 3.4. Relatório de Gestão Fiscal (RGF): informações, elaboração e análise. 3.5. Autonomia financeira do Poder Legislativo Municipal. Duodécimos e repasses financeiros. 3.6. Constituição Federal de 1988, art. 29-A: limites de despesas do Poder Legislativo Municipal. 3.7. Acompanhamento de indicadores fiscais e elaboração de demonstrativos de gestão financeira. 4. Contabilidade Pública Aplicada à Gestão Financeira. 4.1. Fundamentos da Contabilidade Aplicada ao Setor Público relacionados à execução financeira. 4.2. Manual de Contabilidade Aplicada ao Setor Público (MCASP): procedimentos orçamentários e financeiros. 4.3. Plano de Contas Aplicado ao Setor Público (PCASP): registros de disponibilidades, obrigações e movimentações financeiras. 4.4. Balanço Orçamentário e Balanço Financeiro: estrutura e interpretação. 4.5. Demonstração dos Fluxos de Caixa: conceitos e análise. 4.6. Conciliação entre registros financeiros, contábeis e bancários. 4.7. Integração das informações de tesouraria, contabilidade, contratos e folha de pagamento. 5. Matemática Financeira e Análise de Custos. 5.1. Razões, proporções, porcentagens e variações percentuais aplicadas à gestão financeira. 5.2. Juros simples e compostos. Taxas nominais, efetivas e equivalentes. 5.3. Descontos simples e compostos. 5.4. Valor presente, valor futuro e equivalência de capitais. 5.5. Atualização monetária, índices de preços e correção de valores. 5.6. Análise de custos, comparação de alternativas e avaliação de variações financeiras. 5.7. Elaboração e interpretação de planilhas de cálculos financeiros. 6. Planejamento Financeiro das Contratações. 6.1. Estimativa de custos e avaliação da disponibilidade orçamentária e financeira das contratações. 6.2. Pesquisa de preços: fontes de consulta, coleta de dados, mapas comparativos e formação do valor estimado. 6.3. Documento de Formalização de Demanda, Estudo Técnico Preliminar e Termo de Referência, quanto aos aspectos financeiros. 6.4. Lei Federal nº 14.133/2021: procedimentos de execução financeira e pagamento de contratos administrativos. 6.5. Conferência de medições, notas fiscais, documentos de cobrança e retenções. 6.6. Acompanhamento de saldos contratuais, reajustes e alterações com repercussão financeira. 6.7. Controle de prazos e obrigações financeiras decorrentes das contratações. 7. Sistemas Financeiros e Organização Administrativa. 7.1. Sistemas informatizados de execução orçamentária e administração financeira. 7.2. Planilhas eletrônicas: fórmulas, funções financeiras, tabelas, gráficos e relatórios. 7.3. Controle da integridade, consistência e rastreabilidade dos registros financeiros. 7.4. Elaboração de relatórios gerenciais e indicadores de acompanhamento financeiro. 7.5. Organização e conferência de documentos para prestação de contas e atendimento aos órgãos de controle.",
+      "area": "administrativo",
+      "profissoes": [
+        "contabilidade",
+        "administracao"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva (estudo de caso)",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Até 50 pontos; mínimo de 50% (item 10)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 5,
+      "nome": "Analista Legislativo – Especialista Recursos Humanos",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 3.412,50",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 60,00",
+      "requisitos": [
+        "Ensino Superior Completo em Ciências Contábeis ou Administração ou Gestão de Recursos Humanos Tecnólogo, com diploma expedido por instituição de ensino reconhecida pelo Ministério da Educação (MEC)"
+      ],
+      "especificos": "1. Gestão Estratégica de Pessoas. 1.1. Gestão de pessoas: conceitos, objetivos, processos e evolução dos modelos de gestão. 1.2. Planejamento estratégico de recursos humanos e dimensionamento da força de trabalho. 1.3. Gestão por competências: conceitos, identificação, mapeamento e avaliação de competências. 1.4. Recrutamento, seleção, integração e ambientação de servidores. 1.5. Gestão do desempenho: métodos de avaliação, acompanhamento e feedback. 1.6. Indicadores de gestão de pessoas: absenteísmo, rotatividade, capacitação e desempenho. 1.7. Políticas de valorização, reconhecimento e desenvolvimento profissional. 2. Administração de Pessoal e Gestão Funcional. 2.1. Rotinas administrativas de admissão, posse, exercício, movimentação e desligamento de servidores. 2.2. Organização, manutenção e atualização de cadastros, assentamentos e registros funcionais. 2.3. Elaboração e conferência de portarias, termos de posse, termos de exercício e demais atos de pessoal. 2.4. Controle de frequência, jornada de trabalho, ponto eletrônico, compensações e banco de horas. 2.5. Planejamento, programação e controle de férias, licenças e afastamentos. 2.6. Procedimentos de acompanhamento do estágio probatório e da avaliação de desempenho funcional. 2.7. Lei Municipal nº 6.718/2012 e alterações: Plano de Cargos, Vencimentos e Carreira dos servidores efetivos da Câmara Municipal, com ênfase na evolução funcional. 2.8. Lei Municipal nº 8.160/2025, alterada pela Lei Municipal nº 8.296/2026: estrutura administrativa, cargos, requisitos e atribuições. 3. Folha de Pagamento, Encargos e Benefícios. 3.1. Estrutura e composição da folha de pagamento. Vencimentos, remuneração, vantagens, gratificações, adicionais e descontos. 3.2. Cálculo e conferência de férias, décimo terceiro salário e demais parcelas remuneratórias. 3.3. Encargos previdenciários e tributários incidentes sobre a folha de pagamento, exclusivamente quanto aos procedimentos de cálculo, retenção e recolhimento. 3.4. Consignações, descontos autorizados e controle de obrigações decorrentes da folha. 3.5. Lei Municipal nº 7.735/2019 e alterações: auxílio-alimentação da Câmara Municipal; concessão, manutenção e controle administrativo. 4. Comportamento e Desenvolvimento Organizacional. 4.1. Comportamento organizacional: aspectos individuais, grupais e institucionais. 4.2. Motivação, satisfação, comprometimento e engajamento no trabalho. 4.3. Cultura e clima organizacional: conceitos, diagnóstico e instrumentos de avaliação. 4.4. Liderança e estilos de gestão. Relações entre liderança, desempenho e clima organizacional. 4.5. Comunicação interpessoal e organizacional. Escuta ativa, feedback e relacionamento profissional. 4.6. Gestão de conflitos, negociação e mediação no ambiente de trabalho. 4.7. Trabalho em equipe, cooperação e desenvolvimento de equipes. 4.8. Gestão de mudanças organizacionais e estratégias de adaptação. 5. Qualidade de Vida no Trabalho. 5.1. Qualidade de Vida no Trabalho (QVT): conceitos, fundamentos, dimensões e modelos de avaliação. 5.2. Diagnóstico, planejamento, implantação e avaliação de programas de Qualidade de Vida no Trabalho. 5.3. Saúde e bem-estar organizacional. 5.4. Fatores psicossociais relacionados ao trabalho, estresse ocupacional e medidas organizacionais de prevenção. 5.5. Prevenção do assédio moral, do assédio sexual e da discriminação no ambiente de trabalho. 5.6. Ergonomia aplicada às atividades administrativas e organização do ambiente de trabalho. 5.7. Equilíbrio entre vida pessoal e profissional, satisfação e engajamento dos servidores. 5.8. Indicadores e instrumentos de avaliação dos programas de bem-estar e qualidade de vida. 6. Trilhas de Desenvolvimento e Gestão de Talentos. 6.1. Educação corporativa e aprendizagem organizacional: conceitos e objetivos. 6.2. Trilhas de aprendizagem e desenvolvimento profissional: estruturação, modalidades e aplicação por competências. 6.3. Identificação de lacunas de competências e levantamento de necessidades de capacitação. 6.4. Plano de Desenvolvimento Individual (PDI): elaboração, acompanhamento e avaliação. 6.5. Métodos de desenvolvimento: capacitação presencial e a distância, aprendizagem em serviço, mentoria e aprendizagem colaborativa. 6.6. Gestão de talentos: identificação, valorização, desenvolvimento e retenção de competências estratégicas. 6.7. Desenvolvimento de lideranças e preparação de servidores para novas responsabilidades. 6.8. Gestão do conhecimento, compartilhamento de boas práticas e aprendizagem contínua. 6.9. Avaliação da efetividade das ações de capacitação e desenvolvimento. 7. Sistemas de Informação e Controle de Recursos Humanos. 7.1. Sistemas informatizados de gestão de pessoas: cadastro funcional, folha de pagamento, frequência e benefícios. 7.2. Planilhas eletrônicas aplicadas à administração de pessoal. Cálculos, conferências e relatórios. 7.3. Elaboração e análise de indicadores de recursos humanos. 7.4. Gestão documental de pessoal. Organização, guarda e controle de acesso aos registros funcionais. 7.5. Proteção de dados pessoais e dados pessoais sensíveis nas rotinas de recursos humanos. 7.6. Resolução CMCI nº 365/2018 e Portaria CMCI nº 570/2023: normas de controle de frequência.",
+      "area": "administrativo",
+      "profissoes": [
+        "administracao"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva (estudo de caso)",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Até 50 pontos; mínimo de 50% (item 10)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 6,
+      "nome": "Analista Legislativo – Especialista Comunicação",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 3.412,50",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 60,00",
+      "requisitos": [
+        "Ensino Superior Completo em Jornalismo, Publicidade e Propaganda, Marketing ou Relações Públicas, com diploma expedido por instituição de ensino reconhecida pelo Ministério da Educação (MEC)"
+      ],
+      "especificos": "1. Comunicação Pública e Institucional. 1.1. Fundamentos da comunicação. Elementos, modelos e processos comunicacionais. 1.2. Comunicação pública, institucional, organizacional e governamental: conceitos, características e finalidades. 1.3. Comunicação do Poder Legislativo Municipal: informação institucional, divulgação da atividade parlamentar e relacionamento com a sociedade. 1.4. Planejamento da comunicação institucional: diagnóstico, objetivos, públicos, estratégias e avaliação de resultados. 1.5. Opinião pública, identidade, imagem e reputação institucional. 1.6. Comunicação interna e externa. Relacionamento com cidadãos, servidores, imprensa e instituições. 1.7. Comunicação de crise: prevenção, planejamento, gerenciamento e avaliação. 1.8. Linguagem simples, acessibilidade comunicacional e adequação das mensagens aos diferentes públicos. 2. Jornalismo e Assessoria de Imprensa. 2.1. Fundamentos do jornalismo. Notícia, reportagem, entrevista e critérios de noticiabilidade. 2.2. Apuração, seleção, verificação e organização de informações jornalísticas. 2.3. Técnicas de redação jornalística: título, subtítulo, lide, estrutura da notícia e edição de textos. 2.4. Gêneros e formatos jornalísticos: notícia, reportagem, entrevista, nota e comunicado. 2.5. Assessoria de imprensa: atribuições, rotinas e instrumentos de trabalho. 2.6. Elaboração de releases, sugestões de pauta, notas à imprensa e comunicados institucionais. 2.7. Relacionamento com veículos de comunicação, jornalistas, fontes e porta-vozes institucionais. 2.8. Monitoramento de mídia, clipping e análise da repercussão das informações divulgadas. 2.9. Jornalismo legislativo: cobertura de sessões plenárias, reuniões de comissões, audiências públicas e eventos oficiais. 3. Publicidade, Propaganda e Marketing Institucional. 3.1. Fundamentos de publicidade, propaganda e marketing institucional. 3.2. Planejamento de campanhas institucionais: objetivos, públicos, mensagens, canais e avaliação. 3.3. Marketing público e institucional. Posicionamento, identidade e imagem organizacional. 3.4. Criação publicitária: conceito criativo, linguagem, mensagem e adequação ao público. 3.5. Identidade visual institucional: marca, símbolos, tipografia, cores e padronização. 3.6. Produção de materiais gráficos e digitais: cartazes, banners, folders, informativos e peças para redes sociais. 3.7. Campanhas educativas, informativas e de utilidade pública. 3.8. Indicadores de desempenho e avaliação dos resultados das campanhas de comunicação. 4. Comunicação Digital e Redes Sociais. 4.1. Comunicação digital: características, linguagens, plataformas e formatos. 4.2. Planejamento e gestão de conteúdo para sites institucionais, portais e redes sociais. 4.3. Calendário editorial: definição de pautas, periodicidade, formatos e públicos. 4.4. Produção e adaptação de textos, imagens e vídeos para diferentes plataformas digitais. 4.5. Redação para ambientes digitais: hipertexto, linguagem objetiva e acessibilidade. 4.6. Monitoramento de redes sociais: alcance, impressões, engajamento e interação. 4.7. Gestão de comunidades digitais e relacionamento com usuários dos canais institucionais. 4.8. Verificação de informações, confiabilidade das fontes e prevenção da divulgação de conteúdos incorretos. 5. Fotografia, Produção Audiovisual e Multimídia. 5.1. Fundamentos da linguagem audiovisual: planos, enquadramentos, composição e movimentos de câmera. 5.2. Fotografia institucional e jornalística: técnicas de captação, iluminação e composição. 5.3. Captação de áudio: equipamentos, microfones, qualidade sonora e controle de ruídos. 5.4. Produção de vídeos: planejamento, roteiro, gravação, edição e finalização. 5.5. Tratamento e edição de imagens, áudios e vídeos. Formatos, resolução e exportação de arquivos. 5.6. Transmissões ao vivo: planejamento, equipamentos, operação e acompanhamento das transmissões. 5.7. Produção de conteúdos multimídia para sites, redes sociais e eventos institucionais. 5.8. Recursos de acessibilidade audiovisual: legendagem e audiodescrição. 5.9. Organização, catalogação, armazenamento e preservação de acervos fotográficos e audiovisuais. 6. Relações Públicas, Cerimonial e Eventos. 6.1. Relações públicas: conceitos, objetivos e instrumentos de relacionamento institucional. 6.2. Planejamento e organização de eventos institucionais, sessões solenes, homenagens e audiências públicas. 6.3. Cerimonial público e protocolo. 6.4. Precedência, composição de mesas, recepção de autoridades e organização de solenidades. 6.5. Elaboração de convites, roteiros, discursos e materiais de apoio a eventos. 6.6. Comunicação interna e ações de relacionamento com públicos institucionais. 6.7. Avaliação de eventos e ações de relacionamento institucional. 7. Ética e Legislação Aplicada à Comunicação. 7.1. Ética profissional na comunicação, no jornalismo, na publicidade e nas relações públicas. 7.2. Liberdade de expressão, liberdade de imprensa, direito de resposta e responsabilidade pela divulgação de informações. 7.3. Lei Federal nº 9.610/1998 (Lei de Direitos Autorais): utilização de textos, imagens, fotografias, áudios e vídeos. 7.4. Direito à imagem, à honra, à intimidade e à privacidade na produção de conteúdos institucionais. 7.5. Constituição Federal de 1988, art. 37, § 1º: caráter educativo, informativo ou de orientação social da publicidade institucional e vedação à promoção pessoal. 7.6. Lei Federal nº 9.504/1997: disposições relativas à publicidade institucional e às condutas vedadas aos agentes públicos em período eleitoral. 7.7. Aplicação prática da proteção de dados pessoais à divulgação de imagens e informações institucionais. 7.8. Lei Municipal nº 8.160/2025, alterada pela Lei Municipal nº 8.296/2026: estrutura administrativa da Câmara Municipal e competências das unidades relacionadas à comunicação institucional.",
+      "area": "administrativo",
+      "profissoes": [
+        "jornalismo"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva (estudo de caso)",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Até 50 pontos; mínimo de 50% (item 10)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 7,
+      "nome": "Analista Legislativo – Especialista Direito",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 3.412,50",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 60,00",
+      "requisitos": [
+        "Ensino Superior Completo em Direito, com diploma expedido por instituição de ensino reconhecida pelo Ministério da Educação (MEC)"
+      ],
+      "especificos": "1. Direito Constitucional Aplicado ao Poder Legislativo. 1.1. Interpretação e aplicação das normas constitucionais. Supremacia constitucional. 1.2. Repartição constitucional de competências legislativas. Competência municipal para assuntos de interesse local e suplementação da legislação federal e estadual. 1.3. Processo legislativo constitucional: iniciativa, emendas, deliberação, sanção, veto, promulgação e publicação. 1.4. Reserva de iniciativa legislativa. Vícios formais e materiais de constitucionalidade. 1.5. Controle de constitucionalidade de leis e atos normativos municipais. 1.6. Jurisprudência constitucional sobre organização administrativa, servidores públicos e processo legislativo municipal. 1.7. Fiscalização parlamentar e competências constitucionais do Poder Legislativo Municipal. 2. Direito Administrativo e Processo Administrativo. 2.1. Regime jurídico-administrativo e aplicação dos princípios administrativos à análise de atos e processos. 2.2. Atos administrativos: validade, eficácia, motivação, invalidação, convalidação e revisão. 2.3. Processo administrativo: instauração, instrução, produção de provas, decisões e recursos. 2.4. Devido processo legal administrativo. Contraditório, ampla defesa, razoabilidade e proporcionalidade. 2.5. Responsabilidade civil do Estado e responsabilidade dos agentes públicos. 2.6. Sindicância e processo administrativo disciplinar: procedimentos e garantias. 2.7. Prescrição e decadência administrativas. Autotutela e segurança jurídica. 2.8. Controle judicial dos atos administrativos. 3. Direito Municipal e Técnica Legislativa. 3.1. Autonomia municipal e exercício das competências legislativas locais. 3.2. Análise técnico-jurídica de projetos de lei, projetos de resolução, decretos legislativos e demais proposições. 3.3. Controle preventivo de constitucionalidade e legalidade das proposições legislativas. 3.4. Lei Complementar Federal nº 95/1998: elaboração, redação, alteração e consolidação de atos normativos. 3.5. Elaboração e revisão de emendas, substitutivos e minutas de atos normativos. 3.6. Elaboração de pareceres técnicos sobre proposições legislativas. 3.7. Procedimentos de sanção, veto, promulgação e publicação de atos normativos. 3.8. Pesquisa de legislação, jurisprudência e precedentes aplicáveis ao processo legislativo municipal. 4. Direito Civil e Direito Processual Civil. 4.1. Lei Federal nº 10.406/2002 (Código Civil): pessoas naturais e jurídicas, bens e fatos jurídicos. 4.2. Negócios jurídicos: requisitos de validade, eficácia e invalidade. 4.3. Prescrição, decadência, atos ilícitos e responsabilidade civil. 4.4. Obrigações: modalidades, cumprimento, inadimplemento e extinção. 4.5. Contratos: formação, interpretação, execução e extinção. 4.6. Lei Federal nº 13.105/2015 (Código de Processo Civil): normas fundamentais, jurisdição e competência. 4.7. Sujeitos do processo, atos processuais, prazos e provas. 4.8. Tutelas provisórias, sentença, coisa julgada e recursos. 4.9. Fazenda Pública em juízo: prerrogativas processuais e noções de execução contra a Fazenda Pública. 5. Licitações e Contratos. 5.1. Lei Federal nº 14.133/2021: análise jurídica das contratações públicas. 5.2. Exame da fase preparatória: Estudo Técnico Preliminar, Termo de Referência, Projeto Básico, edital e minutas contratuais. 5.3. Controle prévio de legalidade. Pareceres e manifestações jurídicas em processos de contratação. 5.4. Habilitação, impugnações, pedidos de esclarecimento e recursos administrativos. 5.5. Contratos administrativos: formalização, cláusulas, garantias e prerrogativas da Administração. 5.6. Alterações contratuais, reajuste, repactuação, revisão de preços e equilíbrio econômico- financeiro. 5.7. Inexecução contratual, responsabilização, sanções e extinção dos contratos. 5.8. Convênios, acordos de cooperação e instrumentos congêneres. 6. Direito Financeiro e Controle Externo. 6.1. Lei Federal nº 4.320/1964: aspectos jurídicos da elaboração e execução orçamentária. 6.2. Plano Plurianual, Lei de Diretrizes Orçamentárias e Lei Orçamentária Anual: aspectos jurídicos e processo legislativo orçamentário. 6.3. Créditos adicionais, despesa pública, restos a pagar e responsabilidade dos ordenadores de despesas. 6.4. Lei Complementar Federal nº 101/2000: limites fiscais, despesas com pessoal e responsabilidade na gestão. 6.5. Regime constitucional das finanças do Poder Legislativo Municipal. Duodécimos e limites de despesas. 6.6. Lei Complementar Estadual nº 621/2012 e Resolução TCE-ES nº 261/2013: processos de fiscalização, prestação de contas e responsabilização. 6.7. Jurisprudência dos tribunais superiores e dos Tribunais de Contas sobre responsabilidade fiscal e gestão legislativa municipal. 7. Legislação Municipal de Organização e Pessoal. 7.1. Lei Municipal nº 6.718/2012 e alterações: Plano de Cargos, Vencimentos e Carreira dos servidores efetivos da Câmara Municipal. 7.2. Organização das carreiras, evolução funcional e estrutura remuneratória, conforme a legislação municipal aplicável. 7.3. Lei Municipal nº 8.160/2025, alterada pela Lei Municipal nº 8.296/2026: estrutura administrativa, cargos, requisitos, atribuições e competências dos órgãos da Câmara Municipal. 8. Assessoria Técnica e Elaboração de Manifestações Jurídicas. 8.1. Hermenêutica jurídica. Métodos de interpretação e integração do Direito. 8.2. Pesquisa jurídica: legislação, jurisprudência, súmulas e precedentes. 8.3. Elaboração de pareceres, notas técnicas, informações, manifestações e despachos. 8.4. Estrutura de manifestações jurídicas: identificação da questão, fundamentação e conclusão. 8.5. Análise de legalidade de atos administrativos, procedimentos de pessoal e proposições legislativas. 8.6. Elaboração e revisão de minutas de atos administrativos e documentos jurídicos.",
+      "area": "social_juridico",
+      "profissoes": [
+        "direito"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva (estudo de caso)",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Até 50 pontos; mínimo de 50% (item 10)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 8,
+      "nome": "Analista Legislativo – Geral",
+      "nivel": "superior",
+      "vagas": 5,
+      "vagasTexto": "05 (2 AC + 1 PcD + 1 PNP + 1 HIPO)",
+      "salario": "R$ 3.412,50",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 60,00",
+      "requisitos": [
+        "Ensino Superior Completo com diploma expedido por instituição de ensino reconhecida pelo Ministério da Educação (MEC)."
+      ],
+      "especificos": "1. Processo Legislativo e Rotinas de Apoio Parlamentar. 1.1. Rotinas de apoio administrativo às atividades da Mesa Diretora, da Presidência, dos vereadores e das comissões parlamentares. 1.2. Organização e acompanhamento de sessões plenárias, reuniões de comissões e audiências públicas. 1.3. Preparação de pautas, roteiros, expedientes, atas e documentos de apoio. 1.4. Recebimento, registro, instrução, tramitação e acompanhamento de proposições legislativas. 1.5. Elaboração e conferência de projetos de lei, resoluções, decretos legislativos, requerimentos, indicações e emendas, quanto aos procedimentos administrativos e documentais. 1.6. Preparação de autógrafos de leis e documentos relativos à sanção, ao veto, à promulgação e à publicação. 1.7. Lei Complementar Federal nº 95/1998: noções de técnica legislativa aplicadas à elaboração e revisão de documentos normativos. 1.8. Utilização de sistemas de apoio ao processo legislativo e acompanhamento de proposições. 2. Administração Geral e Gestão de Processos. 2.1. Estruturas organizacionais, organogramas, fluxogramas e distribuição de competências. 2.2. Planejamento e organização das atividades administrativas. Planos de trabalho, cronogramas e indicadores. 2.3. Gestão de processos: mapeamento, padronização, simplificação e melhoria de rotinas. 2.4. Instrução de processos administrativos: autuação, juntada, conferência, encaminhamento e controle de prazos. 2.5. Elaboração de minutas de despachos, relatórios e documentos de instrução processual. 2.6. Organização do trabalho, definição de prioridades e acompanhamento de tarefas. 2.7. Elaboração e utilização de planilhas, quadros demonstrativos e relatórios gerenciais. 2.8. Noções de gestão de riscos administrativos e controles preventivos. 3. Redação Oficial, Gestão Documental e Arquivologia. 3.1. Redação oficial: características, princípios e padrões. Manual de Redação da Presidência da República, 3ª edição (2018). 3.2. Elaboração e revisão de ofícios, despachos, atas, relatórios, requerimentos e comunicações oficiais. 3.3. Clareza, concisão, objetividade, impessoalidade e padronização de documentos administrativos. 3.4. Arquivologia: conceitos, princípios, funções e classificação dos arquivos. 3.5. Gestão documental: produção, recebimento, registro, classificação, tramitação, avaliação e destinação de documentos. 3.6. Protocolo, expedição, distribuição e controle de documentos e processos. 3.7. Arquivos correntes, intermediários e permanentes. Plano de classificação e tabela de temporalidade. 3.8. Digitalização, documentos eletrônicos, autenticidade, integridade e preservação digital. 3.9. Lei Federal nº 8.159/1991: disposições relacionadas à gestão e à preservação de documentos públicos. 4. Planejamento das Contratações e Gestão de Materiais. 4.1. Planejamento das aquisições e identificação das necessidades administrativas. 4.2. Elaboração e instrução de Documento de Formalização de Demanda, Estudo Técnico Preliminar e Termo de Referência. 4.3. Pesquisa de preços e elaboração de mapas comparativos. 4.4. Organização e acompanhamento de documentos relativos às contratações públicas. 4.5. Lei Federal nº 14.133/2021: procedimentos operacionais de execução e fiscalização contratual. 4.6. Recebimento e conferência de bens e serviços. Controle de notas fiscais e documentos de fornecimento. 4.7. Administração de materiais: requisição, armazenamento, distribuição e controle de estoques. 4.8. Almoxarifado: registros de entrada e saída, inventários e conservação de materiais. 4.9. Gestão patrimonial: registro, tombamento, movimentação, inventário e baixa de bens públicos. 5. Rotinas Financeiras e Administração de Pessoal. 5.1. Rotinas administrativas de execução orçamentária e financeira: controle de dotações, empenhos, liquidações e pagamentos. 5.2. Conferência de notas fiscais, ordens de pagamento, comprovantes e documentos de despesa. 5.3. Controle de saldos, registros financeiros e conciliações bancárias simples. 5.4. Organização de documentos financeiros para prestação de contas. 5.5. Administração de pessoal: cadastro funcional, assentamentos, registros e atualização de informações. 5.6. Controle de frequência, férias, licenças, afastamentos e benefícios. 5.7. Conferência de informações da folha de pagamento, remuneração e descontos. 5.8. Elaboração e conferência de portarias, termos de posse e demais documentos administrativos de pessoal. 6. Legislação Municipal e Organização Administrativa da Câmara. 6.1. Lei Municipal nº 6.718/2012 e alterações: Plano de Cargos, Vencimentos e Carreira dos servidores efetivos da Câmara Municipal, quanto à organização funcional e às rotinas administrativas. 6.2. Lei Municipal nº 8.160/2025, alterada pela Lei Municipal nº 8.296/2026: estrutura administrativa, organização e competências das unidades da Câmara Municipal. 6.3. Normas internas vigentes relativas à tramitação de processos, à gestão documental e à organização dos serviços administrativos. 6.4. Procedimentos de integração entre unidades administrativas e legislativas da Câmara Municipal.",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva (estudo de caso)",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Até 50 pontos; mínimo de 50% (item 10)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 12)."
+        }
+      ]
+    }
+  ],
+  "comuns": {
+    "superior": {
+      "Língua Portuguesa": "1. Compreensão e interpretação de textos. 2. Tipologia e gêneros textuais. 3. Ortografia oficial. 4. Acentuação gráfica. 5. Emprego das classes de palavras. 6. Concordância verbal e nominal. 7. Regência verbal e nominal. 8. Crase. 9. Colocação pronominal. 10. Pontuação. 11. Sintaxe da oração e do período. 12. Coesão e coerência textual. 13. Semântica: sinonímia, antonímia, polissemia e sentido das palavras no contexto. 14. Variação linguística e adequação da linguagem. 15. Reescrita e correção gramatical de frases e textos.",
+      "Legislação e Noções de Administração Pública": "1. Constituição da República Federativa do Brasil de 1988. 1.1. Princípios fundamentais (arts. 1º a 4º). 1.2. Direitos e garantias fundamentais (arts. 5º a 17). 1.3. Organização político-administrativa do Estado (arts. 18 e 19). 1.4. Municípios: organização e competências (arts. 29 a 31). 1.5. Administração Pública: disposições gerais e servidores públicos (arts. 37 a 41). 1.6. Poder Legislativo: disposições constitucionais pertinentes à organização, às atribuições e à fiscalização (arts. 44 a 75, no que couber à esfera municipal). 2. Noções de Administração Pública. 2.1. Conceito, características, organização e princípios da Administração Pública. 2.2. Administração direta e indireta. 2.3. Centralização, descentralização, concentração e desconcentração administrativa. 2.4. Órgãos e entidades públicas. 2.5. Poderes administrativos: hierárquico, disciplinar, regulamentar e de polícia. 2.6. Atos administrativos. 2.7. Agentes públicos: direitos, deveres e responsabilidades. 2.8. Lei Municipal nº 4.009/1994, quanto ao regime jurídico dos servidores públicos municipais. 3. Organização e gestão da Administração Pública. 3.1. Funções administrativas: planejamento, organização, direção e controle. 3.2. Gestão pública orientada para resultados. 3.3. Qualidade e melhoria contínua dos serviços públicos. 3.4. Atendimento ao cidadão. 3.5. Ética, integridade e responsabilidade no serviço público. 4. Controle da Administração Pública e responsabilização dos agentes públicos. 4.1. Controle interno e externo. 4.2. Controle administrativo, legislativo e judicial. 4.3. Fiscalização contábil, financeira, orçamentária, operacional e patrimonial. 4.4. Prestação de contas. 4.5. Responsabilidade dos agentes públicos. 4.6. Improbidade administrativa. 4.7. Lei Complementar Federal nº 101/2000 (Lei de Responsabilidade Fiscal). 4.8. Lei Federal nº 8.429/1992 (Lei de Improbidade Administrativa), com as alterações promovidas pela Lei Federal nº 14.230/2021. 5. Transparência, acesso à informação e proteção de dados pessoais. 5.1. Direito de acesso à informação pública - Lei Federal nº 12.527/2011 (Lei de Acesso à Informação). 5.2. Princípios e fundamentos do tratamento de dados pessoais - Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais). 6. Noções de licitações e contratos administrativos. 6.1. Princípios e objetivos das licitações. 6.2. Fases do processo licitatório. 6.3. Modalidades de licitação e critérios de julgamento. 6.4. Contratação direta: dispensa e inexigibilidade de licitação. 6.5. Contratos administrativos: formalização, execução, fiscalização e extinção. 6.6. Lei Federal nº 14.133/2021 (Lei de Licitações e Contratos Administrativos). 7. Lei Orgânica do Município de Cachoeiro de Itapemirim-ES. 7.1. Organização do Município. 7.2. Competências municipais. 7.3. Poderes Municipais. 7.4. Organização, composição, atribuições e funcionamento do Poder Legislativo Municipal. 7.5. Competências da Câmara Municipal e dos Vereadores. 7.6. Processo legislativo municipal. 7.7. Fiscalização contábil, financeira e orçamentária. 7.8. Administração Pública Municipal e servidores públicos municipais. 8. Regimento Interno da Câmara Municipal de Cachoeiro de Itapemirim-ES. 8.1. Organização e funcionamento da Câmara Municipal. 8.2. Mesa Diretora e Presidência. 8.3. Comissões permanentes e temporárias. 8.4. Sessões legislativas. 8.5. Proposições e procedimentos legislativos. 8.6. Discussão e votação de matérias. 8.7. Processo legislativo. 8.8. Fiscalização e controle parlamentar. 9. Estatuto dos Servidores Públicos Municipais. 9.1. Regime jurídico dos servidores públicos municipais. 9.2. Provimento e vacância de cargos públicos. 9.3. Posse e exercício. 9.4. Direitos e vantagens. 9.5. Licenças e afastamentos. 9.6. Deveres, proibições e responsabilidades. 9.7. Regime disciplinar. 9.8. Penalidades e processo administrativo disciplinar. 9.9. Lei Municipal nº 4.009/1994 (Estatuto dos Servidores Públicos Civis do Município de Cachoeiro de Itapemirim), com suas alterações vigentes.",
+      "Raciocínio Lógico e Matemático": "1. Equações de 1º e 2º grau. 2. Inequações de 1º e 2º grau. 3. Funções de 1º e 2° grau. 4. Geometria analítica. 5. Análise combinatória e probabilidade. 6. Princípio da Regressão ou Reversão. 7. Lógica dedutiva, argumentativa e quantitativa. 8. Lógica matemática qualitativa. 9. Regra de três simples e compostas. 10. Sequências lógicas envolvendo números, letras e figuras. 11. Conjuntos numéricos. 12. Matrizes determinantes e sistemas lineares. 13. Polinômios. 14. Razões especiais. 15. Progressões aritmética e geométrica. 16. Conjuntos: as relações de pertinência, inclusão e igualdade; operações entre conjuntos, união, interseção e diferença. 17. Geometria plana e espacial. 18. Trigonometria.",
+      "Conhecimentos de Informática": "1. Conceitos básicos de informática: hardware, software e periféricos. 2. Sistemas operacionais Windows e Linux: ambiente de trabalho, gerenciamento de arquivos e pastas e principais funcionalidades. 3. Pacote Microsoft Office e LibreOffice: edição de textos, planilhas eletrônicas e apresentações. 4. Internet, Intranet e ferramentas de navegação. 5. Correio eletrônico e comunicação digital. 6. Ferramentas de produtividade e colaboração (Google Workspace, Microsoft Teams, Zoom e WhatsApp Web). 7. Compartilhamento de arquivos e impressoras em rede. 8. Armazenamento de dados em nuvem (cloud storage). 9. Segurança da informação: procedimentos de segurança da informação digital e proteção de dados. 10. Noções de redes de computadores (compartilhamento de arquivos e impressoras; noções gerais de endereçamento IP; distinção entre Internet e Intranet).",
+      "Conhecimentos Gerais": "1. Temas relevantes e acontecimentos atuais de interesse municipal, regional, nacional e internacional relacionados à política, economia, sociedade, cidadania, educação, saúde, meio ambiente, desenvolvimento sustentável, ciência, tecnologia, inovação, segurança, cultura, artes e literatura. 2. Aspectos históricos, geográficos, sociais, econômicos, culturais e ambientais do Município de Cachoeiro de Itapemirim, do Estado do Espírito Santo e do Brasil."
+    }
+  }
+}

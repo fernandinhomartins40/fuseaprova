@@ -53,6 +53,7 @@ import { MONTAGEM_GURJAO_2026 } from './gurjao2026/montagem.js';
 import { MONTAGEM_PIRATINI_2026 } from './piratini2026/montagem.js';
 import { MONTAGEM_FURB_2026 } from './furb2026/montagem.js';
 import { MONTAGEM_IMA_SC_2026 } from './imaSc2026/montagem.js';
+import { MONTAGEM_CAMARA_CACHOEIRO_2026 } from './camaraCachoeiro2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -107,4 +108,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_PIRATINI_2026,
   MONTAGEM_FURB_2026,
   MONTAGEM_IMA_SC_2026,
+  MONTAGEM_CAMARA_CACHOEIRO_2026,
 ];
