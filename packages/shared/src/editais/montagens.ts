@@ -19,6 +19,7 @@ import { MONTAGEM_PIRAQUARA_2026 } from './piraquara2026/montagem.js';
 import { MONTAGEM_CAMARA_QUATRO_BARRAS_2026 } from './camaraQuatroBarras2026/montagem.js';
 import { MONTAGEM_PAICANDU_2026 } from './paicandu2026/montagem.js';
 import { MONTAGEM_ITAGUAJE_2026 } from './itaguaje2026/montagem.js';
+import { MONTAGEM_CORREIA_PINTO_2026 } from './correiaPinto2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -39,4 +40,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_CAMARA_QUATRO_BARRAS_2026,
   MONTAGEM_PAICANDU_2026,
   MONTAGEM_ITAGUAJE_2026,
+  MONTAGEM_CORREIA_PINTO_2026,
 ];
