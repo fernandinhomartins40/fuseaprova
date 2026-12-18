@@ -15,4 +15,6 @@ export const ASSUNTOS_AUTORAIS_IRAPUA = assuntosAutoraisEducacao({
   'autoral-edu-desenvolvimento': PEB,
   'autoral-edu-bncc': PEB,
   'autoral-edu-infantil': [4],
+  // Assistente social e equipe do CRAS: LOAS, PNAS, Tipificação e serviços do SUAS.
+  'autoral-social-suas': [2, 9],
 });
