@@ -23,6 +23,8 @@ name: Fuse Aprova
 on:
   push:
     branches: [main]
+    # Vídeos e textos não mudam o app: não reiniciam o banco nem fazem backup na VPS (18/12/2026).
+    paths-ignore: ['marketing/**', 'docs/**', '*.md']
   pull_request:
     branches: [main]
   workflow_dispatch:
