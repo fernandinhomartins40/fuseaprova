@@ -253,6 +253,13 @@
       "when": 1797550207124,
       "tag": "0035_chance_de_cair",
       "breakpoints": true
+    },
+    {
+      "idx": 36,
+      "version": "7",
+      "when": 1797550208124,
+      "tag": "0036_indice_questao_visivel",
+      "breakpoints": true
     }
   ]
 }
