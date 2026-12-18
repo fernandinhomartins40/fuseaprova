@@ -1,0 +1,2100 @@
+{
+  "slug": "extrema-mg-2026",
+  "pasta": "extrema2026",
+  "constante": "EXTREMA",
+  "municipio": "Extrema",
+  "uf": "MG",
+  "ano": 2026,
+  "camara": false,
+  "banca": "Consulplan",
+  "dataProva": "2027-04-18",
+  "cadastroReserva": false,
+  "orgao": "Prefeitura Municipal de Extrema",
+  "numero": "Concurso Público, Edital nº 1, de 8 de dezembro de 2026",
+  "publicacao": "2026-12-08",
+  "regime": "Estatutário (Lei Municipal nº 789/1990).",
+  "links": [
+    {
+      "titulo": "Página do concurso no Instituto Consulplan",
+      "url": "https://www.institutoconsulplan.org.br/pref-extrema2026"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-12-08",
+      "texto": "Publicação do edital"
+    },
+    {
+      "inicio": "2027-02-10",
+      "fim": "2027-03-11",
+      "texto": "Inscrições (das 16h de 10/2 às 16h de 11/3)"
+    },
+    {
+      "inicio": "2027-02-10",
+      "fim": "2027-03-15",
+      "texto": "Envio de títulos (nível superior)"
+    },
+    {
+      "inicio": "2027-02-10",
+      "fim": "2027-02-12",
+      "texto": "Pedido de isenção da taxa"
+    },
+    {
+      "inicio": "2027-04-09",
+      "texto": "Deferimento definitivo das inscrições"
+    },
+    {
+      "inicio": "2027-04-18",
+      "texto": "1º dia de provas objetivas e discursivas (cada cargo tem o seu dia; ver o item 6.1 do edital)"
+    },
+    {
+      "inicio": "2027-04-25",
+      "texto": "2º dia de provas objetivas e discursivas (cada cargo tem o seu dia; ver o item 6.1 do edital)"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2027-02-10",
+    "fim": "2027-03-11"
+  },
+  "provas": [
+    {
+      "nivel": "fundamental",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 1,
+          "total": 10
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 10,
+          "valor": 1,
+          "total": 10
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 10,
+          "valor": 1,
+          "total": 10
+        }
+      ]
+    },
+    {
+      "nivel": "medio",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 1,
+          "total": 10
+        },
+        {
+          "nome": "Raciocínio Lógico-Matemático",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Informática Básica",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Conhecimentos de Administração Pública e Legislação Correlata",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Legislação Municipal",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Conhecimentos Específicos (do Cargo)",
+          "questoes": 10,
+          "valor": 2,
+          "total": 20
+        }
+      ]
+    },
+    {
+      "nivel": "superior_saude",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Raciocínio Lógico-Matemático",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Informática Básica",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Conhecimentos de Administração Pública e Legislação Correlata",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Legislação Municipal",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Noções de Saúde Pública e Legislação Aplicada ao SUS",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Conhecimentos Específicos (do Cargo)",
+          "questoes": 10,
+          "valor": 2,
+          "total": 20
+        }
+      ]
+    },
+    {
+      "nivel": "superior",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Raciocínio Lógico-Matemático",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Informática Básica",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Conhecimentos de Administração Pública e Legislação Correlata",
+          "questoes": 10,
+          "valor": 1,
+          "total": 10
+        },
+        {
+          "nome": "Legislação Municipal",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Conhecimentos Específicos (do Cargo)",
+          "questoes": 10,
+          "valor": 2,
+          "total": 20
+        }
+      ]
+    }
+  ],
+  "notaMinima": "No mínimo 50% do total de pontos da prova objetiva (item 5.1.3).",
+  "retificacoes": [],
+  "cargos": [
+    {
+      "codigo": 101,
+      "nome": "Biomédico",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 ampla, - PcD)",
+      "salario": "R$ 6.768,47",
+      "carga": "12x36 ou 40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Biomedicina ou em Ciências Biológicas – Modalidade Médica e registro no respectivo Conselho de Classe"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Identificação laboratorial de bactérias de interesse clínico: estafilococos, estreptococos, bacilos álcool-ácido resistentes, bacilos gram-negativos não fermentadores, enterobactérias e bactérias anaeróbicas. Diagnóstico bacteriológico das infecções sexualmente transmissíveis (IST). biologia de fungos: taxonomia e morfologia. Aspectos epidemiológicos e laboratoriais das seguintes micoses: candidíase, criptococose, paracoccidioidomicose e dermatomicose. Imunologia clínica. Fundamentos e aplicações das reações de precipitação, aglutinação, fixação de complemento, imunofluorescência e enzima-imunoensaio. Fundamentos e diagnóstico imunológico de imunodeficiências (AIDS) e doença autoimune. Citologia Clínica: Urina: exame físico químico e microscópico; Liquor: noções de colheita, contagem celular, colorações; Esperma: caracteres físico-químico, contagem celular, exames microscópicos, testes de fertilidade. Secreção nasal e conjuntival: estudos citológicos e aplicação clínica. Hematologia clínica: Origem, desenvolvimento e funções dos elementos do sangue; Determinação qualitativa e quantitativa dos elementos sanguíneos; Interpretação dos resultados; Anemias: classificação etiológica e morfológica, diagnóstico laboratorial; Noções de imuno-hematologia; Hemostasia e coagulação. Parasitologia clínica: Parasitoses humanas por helmintos e protozoários: biologia, patogenia, sintomatologia, morfologia e diagnóstico. Bioquímica Clínica: Espectrofotometria; Diabetes. Substâncias nitrogenadas não protéicas, bilirrubinas, proteínas e lipídios. Importância em bioquímica clínica. Enzimologia clínica. Controle de qualidade: Exatidão e precisão dos resultados e suas avaliações; Sensibilidade do método e sua avaliação. Os limites confiáveis de um método; A especificidade e a interferência nos resultados."
+    },
+    {
+      "codigo": 102,
+      "nome": "Dentista",
+      "nivel": "superior",
+      "vagas": 10,
+      "vagasTexto": "10 (9 ampla, 1 PcD)",
+      "salario": "R$ 13.241,59",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Odontologia com registro no Conselho Regional de Odontologia - CRO"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "odontologia"
+      ],
+      "especificos": "Patologia e diagnóstico oral. Cirurgia bucomaxilofacial. Radiologia oral e anestesia. Odontologia preventiva e social. Odontologia Legal. Odontopediatria e ortodontia. Farmacologia e terapêutica aplicada à odontologia. Materiais dentários. Dentística operatória. Prótese dentária. Procedimentos clínicos integrados. Políticas públicas de saúde bucal: Política Nacional de Saúde Bucal (Lei nº 14.572/2023). Atenção primária à saúde bucal e atendimento à família. Odontologia preventiva em saúde coletiva. Promoção da saúde bucal. Código de Ética Odontológica (Resolução CFO nº 118/2012)."
+    },
+    {
+      "codigo": 103,
+      "nome": "Enfermeiro",
+      "nivel": "superior",
+      "vagas": 42,
+      "vagasTexto": "42 (37 ampla, 5 PcD)",
+      "salario": "R$ 6.768,47",
+      "carga": "12x36 ou 40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Enfermagem com registro no Conselho Regional de Enfermagem – COREN e experiência mínima de 6 (seis) meses na área de enfermagem."
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "enfermagem"
+      ],
+      "especificos": "Deontologia. Bioética. Noções de saúde coletiva e epidemiologia. Nutrição e dietética em saúde. Semiologia e semiotécnica em enfermagem. Processo de Enfermagem (Resolução Cofen nº 736/2024). Processo do cuidar em enfermagem. Clínica em todo o ciclo vital (recém-nascido, criança, adolescente, adulto, mulher e idoso). Processo do cuidar em enfermagem cirúrgica em todo o ciclo vital (recém-nascido, criança, adolescente, adulto, mulher e idoso). Processo do cuidar em enfermagem em doenças transmissíveis. Processo do cuidar em enfermagem em emergências e urgências. Processo do cuidar em enfermagem em saúde mental e psiquiatria. Administração e gerenciamento em saúde. Saúde da família e atendimento domiciliar. Biossegurança nas ações de enfermagem. Enfermagem em centro de material e esterilização. Programa Nacional de Imunização. Lei nº 7.498/1986 e Decreto nº 94.406/1987. Código de Ética dos Profissionais de Enfermagem (Resolução Cofen nº 564/2017). Segurança do paciente (Portaria GM/MS nº 529/2013 e RDC Anvisa nº 36/2013)."
+    },
+    {
+      "codigo": 104,
+      "nome": "Farmacêutico",
+      "nivel": "superior",
+      "vagas": 15,
+      "vagasTexto": "15 (13 ampla, 2 PcD)",
+      "salario": "R$ 4.304,32",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Farmácia com registro no Conselho Regional de Farmácia - CRF"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "farmacia"
+      ],
+      "especificos": "Farmácia: dispensação, receituário e manipulação de medicamentos alopáticos e fitoterápicos; Controle sanitário; Vigilância sanitária; E, legislação pertinente. Medicamento: princípios gerais de farmacologia; Formas farmacêuticas; E, alimentação parenteral. Genéricos; Incompatibilidades farmacêuticas; Indicações; Efeitos adversos; E, legislação pertinente. Medicamento: tratamento medicamentoso da inflamação. Medicamentos que afetam as funções: renal, cardiovascular e gastrintestinal. Quimioterapia das infecções parasitárias e microbianas. Controle de qualidade na manipulação de medicamentos alopáticos e fitoterápicos. Epidemiologia e saúde pública: indicadores de saúde. Desenhos de estudos epidemiológicos; Medidas de associação e de impacto potencial. Fontes de erros em estudos epidemiológicos. Vigilância epidemiológica: investigação de epidemias. Avaliação de programas de saúde pública; Avaliação de programas de rastreamento. Infecções Sexualmente Transmissíveis (IST). Doenças infectocontagiosas. Esquema de vacinação; Imunologia; E, profilaxia. Noções de saúde coletiva: legislação e organização do SUS; Políticas nacionais para a área de atuação do cargo; Atenção primária e promoção da saúde. Lei nº 13.021/2014. Política Nacional de Assistência Farmacêutica (Resolução CNS nº 338/2004). Medicamentos sujeitos a controle especial (Portaria SVS/MS nº 344/1998) e antimicrobianos (RDC Anvisa nº 471/2021). Boas práticas farmacêuticas (RDC Anvisa nº 44/2009). Código de Ética Farmacêutica (Resolução CFF nº 724/2022)."
+    },
+    {
+      "codigo": 105,
+      "nome": "Fisioterapeuta",
+      "nivel": "superior",
+      "vagas": 10,
+      "vagasTexto": "10 (9 ampla, 1 PcD)",
+      "salario": "R$ 4.304,32",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Fisioterapia acrescido de Curso de pós-graduação em Fisioterapia ou experiência mínima de 6 (seis) meses de atuação direta na área e registro no Conselho Regional de Fisioterapia - CREFITO"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "fisioterapia"
+      ],
+      "especificos": "Fundamentos de fisioterapia. Métodos e técnicas de avaliação, tratamento e procedimentos em fisioterapia. Análise da marcha; Técnicas de treinamento em locomoção; E, deambulação. Indicação, contraindicação, técnicas e efeitos fisiológicos de: mecanoterapia; Hidroterapia; Massoterapia; Eletroterapia; Termoterapia superficial e profunda; E, crioterapia. Prescrição e treinamento de órteses e próteses. Anatomia, fisiologia e fisiopatologia. Semiologia e procedimentos fisioterápicos. Provas de função muscular, cinesiologia e biomecânica. Teorias do desenvolvimento motor. Desenvolvimento neuromaturacional. Teoria dos sistemas dinâmicos. Sistemas sensitivos e suas particularidades. Sistema Somestésico e suas particularidades. Sistema auditivo: classificação das deficiências auditivas. Sistema vestibular e suas particularidades. Sistema visual: funções visuais; Definição e classificação de baixa visão. Neurofisiologia do controle motor. Noções básicas de psicomotricidade. Esquema corporal. Equilíbrio. Estruturação espaço temporal. Coordenação motora global. Coordenação motora fina. Lateralidade. Atividades de estímulo. Atenção ao ambiente. Acessibilidade. Noções de saúde coletiva: legislação e organização do SUS; Políticas nacionais para a área de atuação do cargo; Atenção primária e promoção da saúde. Código de Ética e Deontologia da Fisioterapia (Resolução COFFITO nº 424/2013)."
+    },
+    {
+      "codigo": 106,
+      "nome": "Fonoaudiólogo",
+      "nivel": "superior",
+      "vagas": 3,
+      "vagasTexto": "03 (3 ampla, - PcD)",
+      "salario": "R$ 4.304,32",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Fonoaudiologia com registro no Conselho Regional de Fonoaudiologia - CREFONO"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "fonoaudiologia"
+      ],
+      "especificos": "Motricidade orofacial: anatomia e fisiologia do sistema estomatognático; avaliação e tratamento dos distúrbios da motricidade orofacial. Distúrbios de fala; disartria; anomalias orofaciais; avaliação e tratamento dos distúrbios da deglutição na população pediátrica. Disfagia. Desenvolvimento da linguagem infantil. Aspectos teóricos, anatomofisiológicos e atrasos de linguagem em perspectiva pragmática. Atuação fonoaudiológica na área materno‐infantil. Enfoque fonoaudiológico na prática da amamentação. Prevenção dos distúrbios da comunicação oral e escrita; voz; e, audição. Neurofisiologia da linguagem: bases neurológicas dos distúrbios de linguagem; avaliação e tratamento dos distúrbios da linguagem oral e escrita. Afasia. Voz: anatomia e fisiologia laríngea; avaliação e tratamento das disfonias. Audiologia: desenvolvimento auditivo e perda auditiva em crianças. Etiologia da perda auditiva no recém-nascido e patologias otológicas na infância. Triagem auditiva neonatal universal. Avaliação audiológica infantil. Follow-up do recém-nascido. Estímulo da aprendizagem; linguagem; habilidades auditivas e/ou visuais. Elaboração de estratégias para lidar com especificidades no processo de construção da leitura e escrita. Avaliação, classificação e tratamento dos distúrbios da voz; fluência; audição; transtornos da motricidade oral e linguagem. Desenvolvimento de práticas que favoreçam ou interfiram no desenvolvimento e aquisição da oralidade e da linguagem escrita em suas diferentes interfaces - aquisição; processo de formação do sujeito leitor-escritor; aprimoramento da construção textual; erros na escrita; e, trocas. Código de Ética da Fonoaudiologia (Resolução CFFa nº 490/2016)."
+    },
+    {
+      "codigo": 107,
+      "nome": "Médico Auditor",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 13.241,59",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Medicina acrescido de formação específica em Auditoria em Saúde ou experiência comprovada de, no mínimo, 1 (um) ano em atividades de auditoria, controle, avaliação ou regulação de serviços de Saúde Pública. Experiência em atuação com SIA/SUS, SIH/SUS, CNES, faturamento, contratos, protocolos assistenciais, Tabela SUS e normas de controle e avaliação e registro profissional ativo no Conselho Regional de Medicina - CRM."
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Legislação em saúde com ênfase na regulação dos planos e seguros de saúde e do Sistema Único de Saúde (SUS). Agência Nacional de Saúde Suplementar (Lei nº 9.961/2000) e Lei nº 9.656/1998. Aspectos de interesse da auditoria médica na legislação brasileira: Constituição Federal; Códigos Civil e Penal; Código de Defesa do Consumidor; e, Estatuto da Criança e do Adolescente (ECA). Interface entre Código de Ética Médica e auditoria médica. Resoluções do Conselho Federal e Conselhos Estaduais de Medicina sobre auditoria médica. Noções sobre ética médica e bioética. Princípios fundamentais da bioética. Noções sobre gerenciamento humano; gestão de custos; e, auditoria contábil. Noções sobre medicina baseada em evidências e sua aplicação como referencial para as práticas médicas. Auditoria de avaliação: composição da conta médico-hospitalar; análise da cobrança de materiais, medicamentos e procedimentos de alta complexidade; análise de novos serviços de assistência como atendimento pré-hospitalar, internação domiciliar (home care) e Hospital-Dia. Auditoria de avaliação em especialidades; áreas de atuação; e, procedimentos de alta complexidade. Protocolos clínicos e Guidelines a partir de evidências científicas e consensos das sociedades científicas de especialidades. Auditoria médica no SUS e órgãos governamentais. Sistema Nacional de Auditoria do SUS (Lei nº 8.689/1993 e Decreto nº 1.651/1995). Auditoria médica no sistema de saúde suplementar: planos e seguros de saúde; cooperativas médicas; e, sistema de autogestão. Sistemas de informação do SUS: SIA/SUS, SIH/SUS, CNES e SIGTAP (Tabela SUS); faturamento e processamento da produção ambulatorial e hospitalar (BPA, APAC e AIH). Contratualização de serviços de saúde e parcerias com o terceiro setor (Lei nº 13.019/2014 e Lei nº 14.133/2021). Pesquisa em auditoria médica. Noções de estatística; epidemiologia; e, informática aplicadas à auditoria médica. Principais modelos de assistência à saúde no Brasil. Código de Ética Médica (Resolução CFM nº 2.217/2018 e alterações)."
+    },
+    {
+      "codigo": 108,
+      "nome": "Médico Cardiologista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 8.182,74",
+      "carga": "6 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Medicina, com residência médica e registro de Qualificação de Especialista – RQE em Cardiologia, e registro profissional ativo no Conselho Regional de Medicina - CRM."
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Anatomia do sistema cardiovascular. Semiologia do aparelho cardiovascular. Métodos propedêuticos de diagnóstico. Febre reumática. Hipertensão arterial. Insuficiência cardíaca. Arritmias cardíacas. Insuficiência coronariana. Miocardiopatias. Endocardites. Cardiopatias congênitas. Dislipidemia. Doenças valvulares. Doenças da aorta. Doenças do pericárdio. Eletrocardiograma. Noções de ecocardiografia. Teste ergométrico. Cuidados pré e pós-operatórios em pacientes de alto risco cardiovascular. Avaliação pré-operatória e noções sobre os principais escores; estratificação de risco cardiológico; seguimento pós-operatório. Código de Ética Médica (Resolução CFM nº 2.217/2018 e alterações)."
+    },
+    {
+      "codigo": 109,
+      "nome": "Médico Clínico",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 13.241,59",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Medicina, com especialização ou residência médica em Clínica Médica, e registro profissional ativo no Conselho Regional de Medicina - CRM."
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina"
+      ],
+      "especificos": "Epidemiologia; fisiopatologia; diagnóstico; clínica; tratamento; e, prevenção das doenças: Cardiovasculares: insuficiência cardíaca; insuficiência coronariana; arritmias cardíacas; doença reumática; aneurismas de aorta; insuficiência arterial periférica; tromboses venosas; hipertensão arterial; e, choque. Pulmonares: insuficiência respiratória aguda; bronquite aguda e crônica; pneumonia; tuberculose; tromboembolismo pulmonar; pneumopatia intersticial; neoplasias. Do sistema digestivo: gastrite e úlcera péptica; colecistopatias; diarreia aguda e crônica; pancreatites; hepatites; insuficiência hepática; parasitoses intestinais; doenças intestinais inflamatórias; doença diverticular do cólon; tumores do cólon. Renais: insuficiência renal aguda e crônica; glomerulonefrites; distúrbios hidroeletrolíticos e do sistema ácido-base; nefrolitíase; infecções urinárias. Metabólicas e do sistema endócrino: hipovitaminoses; desnutrição; Diabetes Mellitus; hipotireoidismo; doenças da hipófise e adrenal. Hematológicas: anemias hipocrômicas, macrocíticas e hemolíticas; anemia aplástica; leucopenia; púrpuras; distúrbios de coagulação; leucemias e linfomas; acidentes de transfusão. Reumatológicas: osteoartrose; doença reumatoide juvenil; gota; lúpus eritematoso sistêmico; artrite infecciosa; doenças do colágeno. Neurológicas: coma; cefaleias; epilepsia; acidente vascular cerebral; meningites; neuropatias periféricas; encefalopatias. Psiquiátricas: alcoolismo; abstinência alcoólica; surtos psicóticos; pânico; depressão. Infecciosas e transmissíveis: sarampo; varicela; rubéola; poliomielite; difteria; tétano; coqueluche; raiva; febre tifoide; hanseníase; Infecções Sexualmente Transmissíveis (IST); AIDS. Doenças epidemiológicas: dengue; procedimentos diante de situações epidemiológicas. Doença de Chagas; esquistossomose; leishmaniose; leptospirose; malária; tracoma; Estreptococcias; Estafilococcias; doença meningocócica; infecções por anaeróbios; toxoplasmose; viroses. Dermatológicas: escabiose; pediculose; dermatofitoses; eczema; dermatite de contato; onicomicoses; infecções bacterianas imunológicas; doença do soro; edema angioneurótico; urticária; anafilaxia. Ginecológicas: doença inflamatória pélvica; câncer ginecológico; leucorreias; câncer de mama; intercorrências no ciclo gravídico. Saúde pública. Situação de violência (identificação e procedimentos). Política Nacional de Atenção Básica (Anexo XXII da Portaria de Consolidação GM/MS nº 2/2017) e Estratégia Saúde da Família. Medicina social e preventiva. Código de Ética Médica (Resolução CFM nº 2.217/2018 e alterações)."
+    },
+    {
+      "codigo": 110,
+      "nome": "Médico da Família",
+      "nivel": "superior",
+      "vagas": 4,
+      "vagasTexto": "04 (4 ampla, - PcD)",
+      "salario": "R$ 32.414,75",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Medicina acrescido de residência médica e Registro de Qualificação de Especialista – RQE em Medicina de Família e Comunidade e registro profissional ativo no Conselho Regional de Medicina - CRM."
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina"
+      ],
+      "especificos": "Epidemiologia; fisiopatologia; diagnóstico; clínica; tratamento; e, prevenção das doenças: Cardiovasculares: insuficiência cardíaca; insuficiência coronariana; arritmias cardíacas; doença reumática; aneurismas de aorta; insuficiência arterial periférica; tromboses venosas; hipertensão arterial; e, choque. Pulmonares: insuficiência respiratória aguda; bronquite aguda e crônica; pneumonia; tuberculose; tromboembolismo pulmonar; pneumopatia intersticial; neoplasias. Do sistema digestivo: gastrite e úlcera péptica; colecistopatias; diarreia aguda e crônica; pancreatites; hepatites; insuficiência hepática; parasitoses intestinais; doenças intestinais inflamatórias; doença diverticular do cólon; tumores do cólon. Renais: insuficiência renal aguda e crônica; glomerulonefrites; distúrbios hidroeletrolíticos e do sistema ácido-base; nefrolitíase; infecções urinárias. Metabólicas e do sistema endócrino: hipovitaminoses; desnutrição; Diabetes Mellitus; hipotireoidismo; doenças da hipófise e adrenal. Hematológicas: anemias hipocrômicas, macrocíticas e hemolíticas; anemia aplástica; leucopenia; púrpuras; distúrbios de coagulação; leucemias e linfomas; acidentes de transfusão. Reumatológicas: osteoartrose; doença reumatoide juvenil; gota; lúpus eritematoso sistêmico; artrite infecciosa; doenças do colágeno. Neurológicas: coma; cefaleias; epilepsia; acidente vascular cerebral; meningites; neuropatias periféricas; encefalopatias. Psiquiátricas: alcoolismo; abstinência alcoólica; surtos psicóticos; pânico; depressão. Infecciosas e transmissíveis: sarampo; varicela; rubéola; poliomielite; difteria; tétano; coqueluche; raiva; febre tifoide; hanseníase; Infecções Sexualmente Transmissíveis (IST); AIDS. Doenças epidemiológicas: dengue; procedimentos diante de situações epidemiológicas. Doença de Chagas; esquistossomose; leishmaniose; leptospirose; malária; tracoma; Estreptococcias; Estafilococcias; doença meningocócica; infecções por anaeróbios; toxoplasmose; viroses. Dermatológicas: escabiose; pediculose; dermatofitoses; eczema; dermatite de contato; onicomicoses; infecções bacterianas imunológicas; doença do soro; edema angioneurótico; urticária; anafilaxia. Ginecológicas: doença inflamatória pélvica; câncer ginecológico; leucorreias; câncer de mama; intercorrências no ciclo gravídico. Saúde pública. Situação de violência (identificação e procedimentos). Política Nacional de Atenção Básica (Anexo XXII da Portaria de Consolidação GM/MS nº 2/2017) e Estratégia Saúde da Família. Financiamento da Atenção Primária à Saúde (Portaria GM/MS nº 3.493/2024). Atributos da Atenção Primária à Saúde e princípios da Medicina de Família e Comunidade: método clínico centrado na pessoa, abordagem familiar e comunitária, longitudinalidade, coordenação do cuidado e prevenção quaternária. Rastreamento e prevenção. Saúde da criança, do adolescente, da mulher (pré-natal de risco habitual, puerpério e planejamento reprodutivo), do homem e da pessoa idosa. Saúde mental na Atenção Primária. Atenção domiciliar e cuidados paliativos. Classificação Internacional de Atenção Primária (CIAP-2). Medicina social e preventiva. Código de Ética Médica (Resolução CFM nº 2.217/2018 e alterações)."
+    },
+    {
+      "codigo": 111,
+      "nome": "Médico Dermatologista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 8.182,74",
+      "carga": "6 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Medicina, com especialização ou residência médica em Dermatologia, e registro profissional ativo no Conselho Regional de Medicina - CRM."
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Fundamentos de dermatologia. Cuidado de pacientes imunossuprimidos. Fototerapia. Patologia cutânea. Alterações morfológicas cutâneas e epidermodérmicas. Afecções dos anexos cutâneos. Foliculares. Hidroses. Tricoses. Onicoses. Infecções e infestações: dermatoses por vírus; dermatoses por riquétsias; piodermites; e demais dermatoses por bactérias. Tuberculoses e micobaterioses atípicas; hanseníase; sífilis e demais infecções sexualmente transmissíveis (IST). Micoses superficiais e profundas. Leishmanioses e outras dermatoses parasitárias. Dermatozoonoses. Dermatoses por agentes químicos; físicos; e, mecânicos. Inflamações e granulomas não infecciosos. Inflamações não infecciosas. Granulomas não infecciosos. Dermatoses metabólicas. Afecções psicogênicas; psicossomáticas; e, neurogênicas. Dermatoses por imunodeficiência. Afecções congênitas e hereditárias. Cistos e neoplasias. Cistos. Nevos organoides. Tumores cutâneos benignos e malignos. Terapêutica. Terapêutica tópica Terapêutica sistêmica: principais medicamentos de uso sistêmico em dermatologia. Cirurgia dermatológica. Eletrocirurgia; eletrocoagulação; eletrólise; e, iontoforese. Quimiocirurgia. Actinoterapia; laserterapia; e, radioterapia. Código de Ética Médica (Resolução CFM nº 2.217/2018 e alterações)."
+    },
+    {
+      "codigo": 112,
+      "nome": "Médico Endocrinologista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 8.182,74",
+      "carga": "6 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Medicina, com residência médica e registro de Qualificação de Especialista – RQE em Endocrinologia, e registro profissional ativo no Conselho Regional de Medicina - CRM."
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Doenças metabólicas. Distúrbio dos carboidratos. Distúrbios do metabolismo lipídico. Doenças do armazenamento lipídico. Erros inatos do metabolismo dos aminoácidos. Distúrbios do metabolismo das purinas e pirimidinas. Porfiria. Acatalásia. Doença de Wilson. Hemocromatose. Deficiência de fósforo e hipofosfatemia. Distúrbios do metabolismo do magnésio. Distúrbios hereditários do tecido conjuntivo. Proteinose lipídica. Síndrome de Werner. Síndromes associadas ao hipogonadismo e anormalidades congênitas. Endorfinas e encefalinas. Prostaglandinas; Tromboxano A2 e Leucotrienos. Hipófise anterior. Hipófise posterior. Pineal. Tireoide. Córtex adrenal. Testículos. Ovários. Hirsutismo. Glândulas paratireoides. Distúrbios poliglandulares. Medula suprarrenal. Sistema nervoso simpático. Síndrome carcinoide. Código de Ética Médica (Resolução CFM nº 2.217/2018 e alterações)."
+    },
+    {
+      "codigo": 113,
+      "nome": "Médico Infectologista",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 ampla, - PcD)",
+      "salario": "R$ 8.182,74",
+      "carga": "6 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Medicina, residência médica em Infectologia, credenciada pela Comissão Nacional de Residência Médica – CNRM, ou título de especialista em Infectologia com o correspondente Registro de Qualificação de Especialista – RQE no Conselho Regional de Medicina e registro profissional ativo no Conselho Regional de Medicina – CRM."
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Febre. Septicemia. Infecções em pacientes granulocitopênicos. Infecções causadas por micro-organismos anaeróbicos. Tétano. Meningite por vírus e bactérias. Abscesso cerebral. Sinusites. Difteria. Tuberculose. Pneumonias bacterianas, viróticas, dentre outras. Empiema pleural. Derrames pleurais. Toxoplasmose. Leptospirose. Hantaviroses. Actinomicose. Nocardias e infecções fúngicas. Endocardite. Pericardite Gastroenterocolites infecciosas e virais. Hepatite por vírus. Leishmaniose cutânea e visceral. Febre tifoide. Dengue e demais arboviroses (chikungunya, Zika, febre amarela e febre do Oropouche). Mpox. COVID-19 e demais síndromes respiratórias agudas graves. Varicela. Sarampo. Rubéola. Escarlatina. Caxumba. Coqueluche. Herpes simples e zoster. Esquistossomose. Filariose. Parasitoses por helmintos e protozoários. Imunizações. Vigilância epidemiológica e doenças de notificação compulsória. Infecções Sexualmente Transmissíveis (IST). Controle de infecções hospitalares. Síndrome da Imunodeficiência Adquirida. Cólera. Raiva. Malária. Antibióticos e antivirais. Código de Ética Médica (Resolução CFM nº 2.217/2018 e alterações)."
+    },
+    {
+      "codigo": 114,
+      "nome": "Médico Nefrologista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 8.182,74",
+      "carga": "6 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Medicina, com residência médica e registro de Qualificação de Especialista – RQE em Nefrologia, e registro profissional ativo no Conselho Regional de Medicina - CRM."
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Embriologia; anatomia; e, fisiologia renal. Avaliação clínica e laboratorial da função renal. Urinálise. Métodos de imagem em nefrologia. Hematúria e proteinúria. Síndrome nefrítica. Síndrome nefrótica. Glomerulonefrites rapidamente progressivas. Fisiologia e fisiopatologia dos distúrbios hidroeletrolíticos e acido-básicos. Distúrbios da água e sódio. Distúrbios do metabolismo do potássio. Distúrbios do metabolismo do cálcio, fósforo e magnésio. Acidose metabólica. Acidose respiratória. Alcalose respiratória. Alcalose metabólica. Manifestações maiores das neuropatias (oligúria; anúria; poliúria; noctúria; disúria; frequência; hematúria e pigmentúria; cólica renal e dor no flanco; massa renal; edema; hipertensão arterial; e, uremia). Doenças glomerulares primárias (doença das lesões mínimas; glomeruloesclerose focal e segmentar; glomerulopatia membranosa; glomerulonefrite membranoproliferativa e crioglobulinemia; nefropatia por IgA; e, distúrbios correlatos). O rim nas doenças sistêmicas (insuficiência cardíaca congestiva; hepatopatias; lúpus eritematoso sistêmico; demais doenças reumatológicas; vasculites; nefropatia diabética; disproteinemias e amiloidoses. Síndrome hemolítico-urêmica. Púrpura trombocitopênica trombótica. Rim e HIV/AIDS. Rim nas doenças infecciosas: GNDA; malária; leptospirose; hepatites virais; e, esquistossomose. Analgésicos e rim. Insuficiência renal aguda. Insuficiência renal crônica (fisiopatologia e manejo da progressão; manifestações hematológicas das doenças renais; osteodistrofia renal; doença cardíaca e neurológica na IRC; hemodiálise; diálise peritoneal). Doenças renais heredofamiliares e congênitas (doenças renais policísticas; síndrome de Alport e distúrbios relacionados). Doenças císticas medulares; drepanocitose; doença de Fabry. Doenças tubulointersticiais. Necrose de papila renal. O rim na gravidez e no idoso. Uropatia obstrutiva. Refluxo vésicoureteral. Nefrolitíase. Infecções do trato urinário. Hipertensão artéria sistêmica (fisiopatologia; abordagem; propedêutica; formas secundárias; tratamento e emergências hipertensivas). Hemodiálise e hemoperfusão no tratamento das intoxicações. Biópsia renal. Plasmaférese em nefrologia. Hemodiálise (cinética; acessos vasculares; dialisadores; dialisato e membranas; amiloidose por beta 2 microglobulina; complicações). Diálise peritoneal (cinética; técnicas; indicações e contraindicações; CAPD; APD; e, DPI). Transplante renal (indicações; contraindicações; preparo do doador e receptor; imunossupressores; complicações). Código de Ética Médica (Resolução CFM nº 2.217/2018 e alterações)."
+    },
+    {
+      "codigo": 115,
+      "nome": "Médico Neuropediatra",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 ampla, - PcD)",
+      "salario": "R$ 8.182,74",
+      "carga": "6 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Medicina, com Residência Médica em Pediatria e Neurologia Infantil. Experiência mínima de 2 (dois) anos na área e registro profissional ativo no Conselho Regional de Medicina - CRM."
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Exame neurológico do recém-nascido ao adolescente. Infecções do sistema nervoso. Epilepsia e distúrbios paroxísticos de natureza não epiléptica. Distúrbios do desenvolvimento do sistema nervoso. Encefalopatias não progressivas e progressivas. Doenças neurocutâneas. Tumores do SNC. Hipertensão intracraniana. Distúrbios do sono. Distúrbios do comportamento. Dificuldades e distúrbios do aprendizado escolar. Cefaléias. Doenças neuromusculares. Doenças neurológicas heredodegenerativas. Ataxias agudas. Infecções congênitas. Afecções dos gânglios da base. Peroxissomopatias. Lisossomopatias. Doenças desmielinizantes. Comas. Traumatismo crâniencefálico. Acidentes vasculares celebrais na infância. Comprometimento neurológico em doenças sistêmicas. Transtorno de déficit de atenção e hiperatividade. Morte encefálica. Código de Ética Médica (Resolução CFM nº 2.217/2018 e alterações)."
+    },
+    {
+      "codigo": 116,
+      "nome": "Médico Otorrinolaringologista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 8.182,74",
+      "carga": "6 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Medicina, com residência médica e registro de Qualificação de Especialista – RQE em Otorrinolaringologia, e registro profissional ativo no Conselho Regional de Medicina – CRM."
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Anatomofisiologia clínica das fossas e seios paranasais; laringe; faringe; e, órgão da audição. Semiologia; sintomatologia; e, diagnósticos das principais afecções da laringe; glândulas salivares; órgão auditivo; e, seios paranasais. Testes básicos da avaliação auditiva: caracterização audiológica das principais patologias do ouvido. Câncer da laringe e hipofaringe: glândulas salivares e seios paranasais. Doenças úlcero granulomatosas em otorrinolaringologia. Deficiências auditivas. Anomalias congênitas da laringe. Neuroanatomofisiologia do sistema vestibular. Afecções e síndromes otoneurológicas. Paralisia facial periférica. Afecções benignas do pescoço. Código de Ética Médica (Resolução CFM nº 2.217/2018 e alterações)."
+    },
+    {
+      "codigo": 117,
+      "nome": "Médico Psiquiatra",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 ampla, - PcD)",
+      "salario": "R$ 8.182,74",
+      "carga": "6 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Medicina, com residência médica e registro de Qualificação de Especialista – RQE em Psiquiatria, e registro profissional ativo no Conselho Regional de Medicina - CRM."
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Saúde mental comunitária: definição; diferenciação em relação à psiquiatria convencional. Saúde mental no Brasil. Saúde mental no SUS. Psicopatologia. Conhecimentos gerais dos transtornos psiquiátricos: delirium; demência. Transtornos amnésticos e demais transtornos cognitivos. Transtornos mentais devido a uma condição médica geral. Transtornos relacionados a substâncias. Esquizofrenia e demais transtornos psicóticos. Transtornos do humor. Transtornos de ansiedade. Transtornos somatoformes. Transtorno factício e simulação. Transtornos dissociativos. Transtornos da adaptação. Transtornos da personalidade. Transtornos alimentares. Transtornos do sono. Transtornos geralmente diagnosticados pela primeira vez na infância ou na adolescência. Psiquiatria em populações especiais: crianças e adolescentes; idosos; e, mulheres. Tratamentos psiquiátricos: psicoterapias; psicofarmacologia. Eletroconvulsoterapia e demais terapias biológicas. Emergências psiquiátricas. Suicídio. Psiquiatria forense. Diagnóstico sindrômico e diagnóstico nosológico. Classificação em Psiquiatria: CID-10 / CID-11. Manual Diagnóstico e Estatístico de Transtornos Mentais DSM-5-TR (American Psychiatric Association, 2022). Código de Ética Médica (Resolução CFM nº 2.217/2018 e alterações)."
+    },
+    {
+      "codigo": 118,
+      "nome": "Médico Regulador",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 18.096,87",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Curso de Nível Superior completo em Medicina acrescido de formação complementar ou experiência profissional comprovada de 1 (um) ano em regulação do acesso à assistência, urgência e emergência, gestão em saúde, saúde pública ou áreas correlatas e Registro ativo no Conselho Regional de Medicina – CRM/MG."
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Regulação em saúde: regulação de sistemas, regulação da atenção e regulação do acesso. Política Nacional de Regulação do SUS (Portaria GM/MS nº 1.559/2008, consolidada na Portaria de Consolidação GM/MS nº 2/2017). Complexos reguladores; centrais de regulação ambulatorial, hospitalar e de urgência; sistemas informatizados de regulação (SISREG e SUSfácilMG). Protocolos de acesso e de regulação; classificação de risco e critérios de priorização clínica; gestão de filas e da demanda reprimida. Tratamento Fora de Domicílio – TFD (Portaria SAS/MS nº 55/1999). Redes de Atenção à Saúde, regionalização e Decreto nº 7.508/2011. Política Nacional de Atenção Especializada em Saúde. Telessaúde, teleconsultoria e matriciamento. Regulação médica das urgências e transferências inter-hospitalares (Portaria GM/MS nº 2.048/2002; Resolução CFM nº 2.110/2014). Noções de urgência e emergência para fins de regulação: reconhecimento de condições clínicas e traumáticas de risco, suporte básico e avançado de vida, transporte e transferência para tratamento definitivo. Controle, avaliação e auditoria: CNES, SIA/SUS, SIH/SUS e SIGTAP. Parâmetros assistenciais e de utilização de leitos. Indicadores hospitalares. Perfil de morbidade e mortalidade na população brasileira. Direitos do paciente. Estatuto da Pessoa Idosa. Código de Ética Médica (Resolução CFM nº 2.217/2018 e alterações)."
+    },
+    {
+      "codigo": 119,
+      "nome": "Médico Reumatologista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 8.182,74",
+      "carga": "6 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Medicina, com residência médica e registro de Qualificação de Especialista – RQE em Reumatologia, e registro profissional ativo no Conselho Regional de Medicina - CRM."
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Exame clínico do paciente reumático. Mecanismos etiopatogênicos da dor; da inflamação; e, da autoimunidade. Doenças difusas do tecido conjuntivo. Espondiloartropatias. Vasculites. Doenças reumáticas de partes moles. Fibromialgia. Enfermidades da coluna vertebral. Osteoartrose. Artrites microcristalinas. Doenças osteometabólicas. Artrites infecciosas. Neoplasias articulares. Doenças sistêmicas com manifestações articulares. Enfermidades reumáticas da criança e do adolescente. Código de Ética Médica (Resolução CFM nº 2.217/2018 e alterações)."
+    },
+    {
+      "codigo": 120,
+      "nome": "Médico Urologista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 8.182,74",
+      "carga": "6 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Medicina, com residência médica e registro de Qualificação de Especialista – RQE em Urologia, e registro profissional ativo no Conselho Regional de Medicina - CRM."
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Anatomia; embriologia; e, anomalias do sistema geniturinário. Propedêutica urológica. Litíase e infecções do trato geniturinário. Traumatismo do sistema geniturinário. Neoplasias benignas e malignas do sistema geniturinário. Prevenção e diagnóstico precoce dos tumores do aparelho genital masculino. Bexiga neurogênica. Doenças vasculares do aparelho geniturinário. Tuberculose do aparelho geniturinário. Doenças específicas dos testículos. Urgências do aparelho geniturinário. Infecções Sexualmente Transmissíveis (IST). Disfunção erétil. Infertilidade. Cirurgias do aparelho geniturinário. Cirurgias videolaparoscópicas. Transplante renal. Código de Ética Médica (Resolução CFM nº 2.217/2018 e alterações)."
+    },
+    {
+      "codigo": 121,
+      "nome": "Musicoterapeuta",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 6.768,47",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Musicoterapia"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "terapia_ocupacional"
+      ],
+      "especificos": "Fundamentos da Musicoterapia: história, conceitos, campo de atuação e bases teóricas. A música como fenômeno humano, social e cultural; identidade sonoro-musical; relação terapêutica. Modelos e abordagens em Musicoterapia: Nordoff-Robbins, Benenzon e o Princípio de ISO, Musicoterapia Analítica, Método Bonny (GIM), Musicoterapia Neurológica, Comportamental e Comunitária. Experiências musicais: improvisação, recriação, composição e audição. Teoria e percepção musical; ritmo, melodia, harmonia e timbre; prática vocal e instrumental aplicada. Noções de acústica e psicoacústica. Psicologia e neurociência da música. Desenvolvimento humano ao longo do ciclo de vida. Processo musicoterapêutico: acolhimento, ficha musicoterapêutica, avaliação, objetivos, plano de atendimento, registro das sessões, acompanhamento, reavaliação e alta. Instrumentos de avaliação em Musicoterapia. Atendimento individual, grupal, familiar e comunitário. Musicoterapia com crianças, adolescentes, adultos e idosos; Transtorno do Espectro Autista e demais transtornos do neurodesenvolvimento; deficiências; reabilitação neurológica; demências; saúde mental e atenção psicossocial; contextos hospitalares e cuidados paliativos. Musicoterapia na educação inclusiva e na assistência social. Sistema Único de Saúde (SUS): princípios, diretrizes e Redes de Atenção à Saúde; Atenção Primária e equipes multiprofissionais; Rede de Atenção Psicossocial e Rede de Cuidados à Pessoa com Deficiência. A Musicoterapia na Política Nacional de Práticas Integrativas e Complementares (PNPIC). Promoção da saúde, clínica ampliada e Projeto Terapêutico Singular. Trabalho multiprofissional, interdisciplinar e intersetorial. Elaboração de relatórios, registros e pareceres; ética profissional, sigilo e proteção de dados pessoais. Orientação a famílias, cuidadores e equipes. Elaboração e avaliação de programas e projetos. Pesquisa em Musicoterapia e ética em pesquisa. Conservação e higienização de instrumentos e materiais."
+    },
+    {
+      "codigo": 122,
+      "nome": "Nutricionista",
+      "nivel": "superior",
+      "vagas": 4,
+      "vagasTexto": "04 (4 ampla, - PcD)",
+      "salario": "R$ 4.304,32",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Nutrição e registro profissional ativo no Conselho Regional de Nutricionistas – CRN."
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "nutricao"
+      ],
+      "especificos": "Nutrição básica: nutrientes: conceito; Classificação; Funções; Requerimentos; Recomendações e fontes alimentares. Aspectos clínicos da carência e do excesso. Dietas não-convencionais. Aspectos antropométricos; Clínico; E, bioquímico da avaliação nutricional. Nutrição e fibra. Utilização de tabelas de alimentos. Alimentação nas diferentes fases e momentos biológicos. Educação nutricional: conceito; Importância; Princípios; E, objetivos da educação nutricional. Papel que desempenha a educação nutricional nos hábitos alimentares. Aplicação de meios e técnicas do processo educativo. Desenvolvimento e avaliação de atividades educativas em nutrição. Avaliação nutricional: métodos diretos e indiretos de avaliação nutricional. Técnicas de medição. Avaliação do estado e situação nutricional da população. Técnica dietética: alimentos: conceito; classificação; características; grupos de alimentos; valor nutritivo; caracteres organolépticos. Seleção e preparo dos alimentos. Planejamento; execução; e, avaliação de cardápios. Higiene de alimentos: análise microbiológica e toxicológica dos alimentos. Fontes de contaminação. Fatores extrínsecos e intrínsecos que condicionam o desenvolvimento de micro-organismos no alimento. Modificações físicas, químicas e biológicas dos alimentos. Enfermidades transmitidas pelos alimentos. Nutrição e dietética: recomendações nutricionais. Função social dos alimentos. Atividade física e alimentação. Alimentação vegetariana e suas implicações nutricionais. Tecnologia de alimentos: operações unitárias. Conservação de alimentos. Embalagem em alimentos. Processamento tecnológico de produtos de origem vegetal e animal. Análise sensorial. Nutrição em saúde pública: análise dos distúrbios nutricionais como problemas de saúde pública. Problemas nutricionais em populações em desenvolvimento. Dietoterapia: abordagem ao paciente hospitalizado. Generalidades; fisiopatologia; e, tratamento das diversas enfermidades. Exames laboratoriais: importância e interpretação. Suporte nutricional enteral e parenteral. Bromatologia: aditivos alimentares; condimentos; pigmentos. Estudo químico bromatológico dos alimentos: proteínas; lipídios; e, carboidratos. Vitaminas. Minerais. Bebidas. Saúde pública e legislação: Política Nacional de Alimentação e Nutrição; Guia Alimentar para a População Brasileira (Ministério da Saúde, 2014); Sistema de Vigilância Alimentar e Nutricional – SISVAN; Programa Nacional de Alimentação Escolar – PNAE (Lei nº 11.947/2009). Código de Ética e de Conduta do Nutricionista (Resolução CFN nº 599/2018)."
+    },
+    {
+      "codigo": 123,
+      "nome": "Psicólogo",
+      "nivel": "superior",
+      "vagas": 11,
+      "vagasTexto": "11 (9 ampla, 2 PcD)",
+      "salario": "R$ 4.304,32",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Psicologia e registro profissional ativo no Conselho Regional de Psicologia – CRP."
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "psicologia"
+      ],
+      "especificos": "Teorias e Técnicas Psicoterápicas. Psicoterapia breve. Entrevista Psicológica. Teorias da Personalidade. Psicopatologia. Avaliação Psicológica e Psicodiagnóstico. Psicologia da Saúde. Promoção da saúde mental. Atuação em equipes multiprofissionais no SUS. Intervenções Psicológicas em grupo. Intervenção Psicossocial com grupos. A Psicologia Social no Brasil. Psicologia Social Comunitária. Intervenções em contextos comunitários e políticas públicas. Psicologia Sócio-Histórica. Exclusão social: conceituação, determinantes e consequências. Família: O processo de socialização, o desenvolvimento de papéis, a construção da identidade e cidadania. Aspectos psicológicos da violência: violência urbana, violência doméstica, abuso físico, sexual e psicológico. Propostas de prevenção e intervenção. Padrão comportamental agressivo, delinquente e antissocial: conceituação, determinantes e estratégias de prevenção. Bullying: relações hostis na infância e adolescência. Psicologia Escolar e Educacional. Desenvolvimento e Aprendizagem. Educação inclusiva. Psicopedagogia. Psicologia Organizacional e do Trabalho. Gestão de pessoas no serviço público. Saúde do Trabalhador. Psicodinâmica do Trabalho. Reabilitação profissional. Legislação do Sistema Único de Saúde (SUS) e do Sistema Único de Assistência Social (SUAS). Política Nacional de Saúde Mental (Lei nº 10.216/2001) e Rede de Atenção Psicossocial – RAPS. Estatuto da Pessoa Idosa. Estatuto da Criança e do Adolescente. Estatuto da Pessoa com Deficiência. Elaboração de documentos psicológicos (Resolução CFP nº 06/2019). Código de Ética Profissional do Psicólogo (Resolução CFP nº 010/2005)."
+    },
+    {
+      "codigo": 124,
+      "nome": "Sanitarista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 6.768,47",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo com registro profissional ativo no Sistema de registro Profissional do Sanitarista do Ministério da Saúde – SIMT/MS ou sistema que venha a substituí-lo, conforme legislação vigente."
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "vigilancia_saude"
+      ],
+      "especificos": "Epidemiologia: Conceitos, indicadores de saúde e medidas de frequência; Estudos epidemiológicos; Noções de epidemiologia clínica; Saúde ocupacional. Epidemiologia: Conceitos, notificação e investigação de agravos à saúde; Epidemiologia das seguintes doenças transmissíveis: HIV/AIDS, dengue e demais arboviroses, difteria, infecções sexualmente transmissíveis (IST), hepatites, hanseníase, leishmaniose tegumentar americana, meningites, paralisia flácida aguda, sarampo, rubéola, tétano, tuberculose, raiva. Planejamento em Saúde: Conceitos; Instrumentos de planejamento do SUS – Plano de Saúde, Programação Anual de Saúde e Relatório Anual de Gestão (Lei Complementar nº 141/2012 e Portaria de Consolidação GM/MS nº 1/2017); Financiamento do SUS (Portaria de Consolidação GM/MS nº 6/2017); Sistemas de informação em saúde (SIM, SINASC, SINAN, SIA, SIH, CNES e e-SUS APS); Controle, avaliação, regulação e auditoria no SUS; Planejamento de ações de saúde; Indicadores de eficiência e eficácia; Serviços de saúde. Ética profissional. Noções básicas de administração pública e direitos e deveres do servidor público municipal de Extrema/MG. Lei nº 14.725/2023 (regula a profissão de sanitarista). Princípios e Diretrizes Básicas de Sistema Único de Saúde. Noções de Saúde Pública e Epidemiologia."
+    },
+    {
+      "codigo": 125,
+      "nome": "Terapeuta Ocupacional",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 ampla, - PcD)",
+      "salario": "R$ 4.304,32",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Terapia Ocupacional e registro profissional ativo no Conselho Regional de Fisioterapia e Terapia Ocupacional - CREFITO."
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "terapia_ocupacional"
+      ],
+      "especificos": "Fundamentos da terapia ocupacional. Prática da terapia ocupacional. Constituição do campo: tendências contemporâneas em terapia ocupacional. Conteúdos básicos das ciências biológicas: anatomia humana; bioquímica; citologia; histologia e embriologia. Atividades e recursos terapêuticos: atividade lúdica; recursos tecnológicos; próteses e órteses; psicomotricidade. Terapia ocupacional no campo social. Terapia ocupacional em saúde do trabalhador. Terapia ocupacional e deficiência intelectual. Terapia ocupacional e reabilitação física: abordagens terapêuticas neuromotoras e ortopédicas. Terapia ocupacional no contexto hospitalar. Terapia ocupacional aplicada. Terapia ocupacional na Atenção Primária, na Rede de Atenção Psicossocial e na Rede de Cuidados à Pessoa com Deficiência. Noções de saúde coletiva: legislação e organização do SUS. Código de Ética e Deontologia da Terapia Ocupacional (Resolução COFFITO nº 425/2013)."
+    },
+    {
+      "codigo": 126,
+      "nome": "Vigilante Sanitário",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 ampla, - PcD)",
+      "salario": "R$ 4.172,43",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Curso Superior Completo na área da Saúde e registro profissional ativo no respectivo Conselho de Classe"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior_saude",
+      "comuns": "superior_saude",
+      "area": "saude_superior",
+      "profissoes": [
+        "vigilancia_saude"
+      ],
+      "especificos": "Sistema Único de Saúde (legislação básica). Políticas e Programas de Saúde Pública no Brasil com ênfase nas áreas de vigilância sanitária. Vigilância em Saúde (conceito, estrutura, concepção e modelos de atuação com ênfase na vigilância sanitária). Sistemas de Informações em Saúde. Indicadores de Saúde. Planejamento e Gestão em Saúde. Conhecimentos em Epidemiologia e Estudos Epidemiológicos. Microbiologia dos alimentos, saúde pública e legislação. Alimentos dietéticos e alternativos. Produção: administração de serviços de alimentação. Saneamento e segurança na produção de alimentos e refeições. Controle higiênico-sanitário dos alimentos. Medicamentos, cosméticos, saneantes e outros de interesse da saúde. Serviços de saúde e de interesse à saúde. Boas práticas para serviços de alimentação (RDC Anvisa nº 216/2004); boas práticas de funcionamento de serviços de saúde (RDC Anvisa nº 63/2011); gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); controle e vigilância da qualidade da água para consumo humano (Portaria GM/MS nº 888/2021). Sistema Municipal de Vigilância Sanitária: competência, finalidade. Infrações e penalidades. Circunstâncias agravantes. Procedimento administrativo nas infrações sanitárias (apuração, notificação, auto da infração, recursos, papel e responsabilidades do fiscal sanitário no processo administrativo). Atribuições do Agente de Vigilância Sanitária. Código de Saúde do Estado de Minas Gerais (Lei Estadual nº 13.317/1999) e Resolução SES/MG nº 7.426/2021. Lei Federal nº 9.782/1999 e Lei Federal nº 6.437/1977. Ética profissional."
+    },
+    {
+      "codigo": 127,
+      "nome": "Analista Ambiental",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 8.301,13",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em área de formação relacionada ao Meio Ambiente (Engenharia Ambiental, Gestão Ambiental, Engenharia Florestal, Biologia, Ecologia, Geologia, Geografia, Ciências Ambientais e similares), com respectivo registro no conselho de classe, quando exigível."
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "meio_ambiente"
+      ],
+      "especificos": "Ecologia e ecossistemas brasileiros. Ciclos biogeoquímicos. Noções de Meteorologia e Climatologia. Noções de Hidrologia. Noções de Geologia e Solos. Aspectos, impactos e riscos ambientais. Qualidade do ar, poluição atmosférica e controle de emissões. Mudanças climáticas: efeito estufa, aquecimento global, mitigação e adaptação; Mecanismo de Desenvolvimento Limpo (MDL) e mecanismos de mercado de carbono do Acordo de Paris; inventário e compensação de emissões de gases de efeito estufa. Qualidade da água, poluição hídrica e tecnologias de tratamento de águas e efluentes para descarte e/ou reuso. Qualidade do solo e da água subterrânea. Gerenciamento e tratamento de resíduos sólidos. Caracterização e recuperação de áreas degradadas, em especial do solo e da água subterrânea; restauração florestal. Sistema Nacional do Meio Ambiente (SISNAMA). Regulamentação dos Estudos de Impacto Ambiental (EIA/RIMA). Processo de licenciamento ambiental. Noções de economia ambiental: benefícios da política ambiental; avaliação do uso de recursos naturais. Política ambiental e sustentabilidade. Sistemas de gestão ambiental. Avaliação de desempenho ambiental. Noções de gestão integrada de meio ambiente, saúde e segurança industrial. Planejamento ambiental, planejamento territorial, urbanismo, vocação e uso do solo. Meio ambiente e sociedade: noções de Sociologia e de Antropologia. Noções de valoração do dano ambiental. Família de normas ABNT NBR ISO 14000. Noções de geoprocessamento e desenho técnico: cartografia, GPS, Sistemas de Informação Geográfica (SIG) e AutoCAD. Fiscalização ambiental: poder de polícia, vistoria, auto de fiscalização, auto de infração e sanções administrativas. Auditoria ambiental. Monitoramento ambiental e acompanhamento de condicionantes e termos de compromisso. Conservação da biodiversidade e manejo de ecossistemas. Educação ambiental. Legislação ambiental federal, do Estado de Minas Gerais e do Município de Extrema."
+    },
+    {
+      "codigo": 128,
+      "nome": "Analista de Contabilidade Pública",
+      "nivel": "superior",
+      "vagas": 3,
+      "vagasTexto": "03 (3 ampla, - PcD)",
+      "salario": "R$ 8.301,13",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Ciências Contábeis, acrescido de pós-graduação em Contabilidade Aplicada ao Setor Público e registro profissional ativo no Conselho Regional de Contabilidade - CRC"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "contabilidade"
+      ],
+      "especificos": "1. Contabilidade Pública: Noções conceituais de Contabilidade Pública e princípios orçamentários. Orçamento Público. Instrumentos de Planejamento. Ingressos e dispêndios públicos. Fonte ou destinação de recursos. Aspectos normativos, orçamentários, patrimoniais e contábeis do Regime Próprio de Previdência Social. Patrimônio Público. Procedimentos contábeis orçamentários e patrimoniais. Alterações orçamentárias. Adiantamento. Demonstrações contábeis aplicadas ao setor público. Variações patrimoniais. Demonstrativos fiscais. Prestação de contas e Tomada de contas. Normas Brasileiras de Contabilidade Aplicadas ao Setor Público – NBC TSP. Sistema Único e Integrado de Execução Orçamentária, Administração Financeira e Controle – SIAFIC. Conceitos sobre controle interno. 2. Contabilidade tributária: Sistema Tributário Nacional; normas gerais do direito tributário; competência tributária; retenção de tributos e obrigações acessórias. 3. Contabilidade no RH: Incidência trabalhista, previdenciária e tributária sobre a folha de pagamento e faturamento. 4. Matemática financeira: Juros simples e juros compostos; Taxas de juros: nominal, efetiva, real, equivalente e aparente; Desconto: valor presente, valor futuro e montante. 5. Prestação de contas: Conceitos para elaboração e divulgação de informação. Matriz de Saldos Contábeis (MSC), SICONFI, SIOPE, SIOPS e CAUC. Prestações de contas ao Tribunal de Contas do Estado de Minas Gerais (SICOM): demonstrativos exigidos, preenchimento e prazos. 6. Artigos 163 a 169 da Constituição da República de 1988. 7. Lei Federal nº 4.320/1964. 8. Lei Complementar Federal nº 101/2000. 9. Manual de Contabilidade Aplicada ao Setor Público (MCASP edição mais atualizada). 10. Lei Federal nº 14.133/2021. 11. Lei Federal nº 8.429/1992. 12. Lei Federal nº 10.028/2000. 13. Decreto Federal nº 10.540/2020. 14. Lei Federal nº 9.755/1998. 15. Lei Federal nº 12.527/2011. 16. Decreto-Lei nº 201/1967. 17. Reforma Tributária do consumo: Emenda Constitucional nº 132/2023 e Lei Complementar nº 214/2025 – noções e impactos nas receitas municipais."
+    },
+    {
+      "codigo": 129,
+      "nome": "Assistente Administrativo",
+      "nivel": "superior",
+      "vagas": 3,
+      "vagasTexto": "03 (3 ampla, - PcD)",
+      "salario": "R$ 4.304,32",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Administração e registro profissional ativo no Conselho Regional de Administração - CRA"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "administracao"
+      ],
+      "especificos": "I - Conhecimentos de Direito Administrativo: 1 Estado, governo e Administração Pública: conceitos; elementos; poderes; organização; natureza; fins; e princípios. 2 Organização administrativa: administração direta e indireta. 3 Agentes públicos: espécies e classificação; poderes, deveres e prerrogativas; cargo, emprego e função pública. 4 Poderes administrativos: poder hierárquico; poder disciplinar; poder regulamentar; poder de polícia; uso e abuso do poder. 5 Serviços públicos: conceito, classificação, regulamentação e controle; forma, meios e requisitos; delegação (concessão, permissão e autorização). 6 Controle e responsabilização da Administração: controle administrativo; controle judicial; controle legislativo; responsabilidade civil do Estado. 7 Lei nº 14.133/2021: conceito; objeto; finalidades; princípios; obrigatoriedade; dispensa; inexigibilidade; vedação; modalidades; procedimentos; fases; revogação; invalidação; desistência; e controle. II - Conhecimentos de Administração Pública: 1 Características básicas das organizações formais modernas: tipos de estrutura organizacional; natureza; finalidades; e critérios de departamentalização. 2 Processo organizacional: planejamento; direção; comunicação; controle; e avaliação. 3 Gestão de processos. 4 Gestão da qualidade. 5 Gestão de projetos. III - Conhecimentos de gestão de pessoas. 1 Conceitos, importância, relação com os outros sistemas de organização. 2 A função do órgão de gestão de pessoas: atribuições básicas e objetivos, políticas e sistemas de informações gerenciais. 3 Comportamento organizacional: relações indivíduo/organização, motivação, liderança. IV - Conhecimentos de administração de recursos materiais. 1 Classificação de materiais. 2 Tipos de classificação. 3 Gestão de estoques. 4 Compras. 5 Modalidades de compra. 6 Cadastro de fornecedores. 7 Recebimento e armazenagem. 8 Entrada. 9 Conferência. 10 Critérios e técnicas de armazenagem. V - Noções de arquivologia. 1 Conceitos fundamentais de arquivologia; Lei nº 8.159/1991. 2 Gerenciamento da informação e a gestão de documentos. 3 Diagnósticos de arquivos. 4 Arquivos correntes e intermediários. 5 Protocolos. 6 Avaliação de documentos. 7 Arquivos permanentes. 8 Tipologias documentais e suportes físicos. 9 Microfilmagem. 10 Automação. 11 Preservação, conservação e restauração de documentos. VI - Atendimento ao público. 1 Qualidade no atendimento ao público: comunicabilidade; apresentação; atenção; cortesia; interesse; presteza; eficiência; tolerância; discrição; conduta; objetividade. 2 Trabalho em equipe: personalidade e relacionamento; eficácia no comportamento interpessoal; servidor e opinião pública; o órgão e a opinião pública; fatores positivos do relacionamento; comportamento receptivo e defensivo; empatia; compreensão mútua. 3 Postura profissional e relações interpessoais. 4 Comunicação interpessoal. VII - Redação Oficial (Manual de Redação da Presidência da República, 3ª edição): Características e normas da Correspondência Oficial (formas de cortesia, formas e expressões de tratamento, vocativos, emprego dos pronomes de tratamento e endereçamento); O Padrão Ofício; Características e definições dos Atos Oficiais (alvará, ata, certidão, circular, comunicado, decreto, edital, memorando, ofício, portaria e requerimento)."
+    },
+    {
+      "codigo": 130,
+      "nome": "Assistente de Almoxarifado",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 4.304,32",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Administração ou Logística e registro profissional ativo no respectivo Conselho de Classe"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "almoxarife"
+      ],
+      "especificos": "Almoxarifado e suas rotinas; Recepção e despacho de documentos; Atendimento ao público interno e externo; Cotação de mercado. Definição do nível de estoque. Informação e padronização sobre materiais. Inventário de materiais. Recebimento, estocagem e distribuição de materiais. Arquivo: controle de recebimento, distribuição, reprodução e organização de correspondências. Técnicas de arquivamento de documentos em geral e multimídia. Métodos e procedimentos de arquivamento. Organização e limpeza do arquivo. Gestão de materiais e logística: classificação, codificação e especificação de materiais; curva ABC; estoque mínimo, máximo e ponto de pedido; lote econômico; PEPS/PVPS; giro de estoque. Armazenagem: layout, endereçamento, condições ambientais (temperatura e umidade) e segurança. Gestão patrimonial: tombamento, movimentação, inventário, reavaliação, depreciação e baixa de bens. Compras públicas: Lei nº 14.133/2021 (planejamento das contratações, recebimento provisório e definitivo, fiscalização de contratos). Procedimento Operacional Padrão (POP). Noções básicas de relacionamento humano no trabalho e atendimento ao público. Ética Profissional."
+    },
+    {
+      "codigo": 131,
+      "nome": "Assistente de Contabilidade",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 ampla, - PcD)",
+      "salario": "R$ 4.304,32",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Ciências Contábeis e registro profissional ativo no Conselho Regional de Contabilidade - CRC"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "contabilidade"
+      ],
+      "especificos": "Contabilidade Geral: Fundamentos conceituais de contabilidade: conceito, objeto, finalidade, usuários e princípios contábeis; Patrimônio: conceito, elementos e equação patrimonial; fundamentos conceituais de ativo, passivo, receita e despesa; Procedimentos Contábeis Básicos: plano de contas, fatos contábeis, lançamentos e escrituração. Demonstrações Contábeis de que trata a Lei Federal nº 6.404/1976 e suas alterações posteriores: Balanço Patrimonial, Demonstração dos Lucros e Prejuízos Acumulados, Demonstração do Resultado do Exercício, Demonstração dos Fluxos de Caixa, Demonstração do Valor Adicionado. Contabilidade Pública: Fundamentos legais e técnicos de Contabilidade Pública: conceito, objetivos, princípios; Planejamento: Plano Plurianual – PPA, Lei de Diretrizes Orçamentárias – LDO e Lei Orçamentária Anual – LOA; Ciclo Orçamentário; Créditos Adicionais: classificação; Princípios Orçamentários; Sistemas Contábeis aplicados ao setor público e o plano de contas; Escrituração; Demonstrações Contábeis de que trata a Lei Federal nº 4.320/64 e suas alterações posteriores; Classificações Orçamentárias: classificação legal da receita e classificação legal da despesa – classificação institucional, funcional-programática e econômica; Receita e Despesa extra orçamentárias; Execução Orçamentária: fases da receita – previsão, lançamento, arrecadação e recolhimento, e fases da despesa – programação, licitação, empenho, liquidação e pagamento; Restos a pagar. LEGISLAÇÃO: Lei Complementar Federal nº 101/00 e suas alterações posteriores – Lei de Responsabilidade Fiscal; Lei Federal nº 14.133/2021 – Lei de Licitações e Contratos Administrativos. Manual de Contabilidade Aplicada ao Setor Público (MCASP – edição vigente) e NBC TSP. Retenções tributárias na execução da despesa (IRRF, contribuições previdenciárias e ISSQN). Folha de pagamento: empenho, liquidação e pagamento. Prestação de contas ao TCEMG (SICOM). Ética profissional."
+    },
+    {
+      "codigo": 132,
+      "nome": "Assistente de Controle Interno",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 6.147,58",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Ciências Contábeis ou Direito e registro profissional ativo no respectivo Conselho de Classe"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "controle_interno"
+      ],
+      "especificos": "1. As comunicações oficiais: aspectos gerais da redação oficial; a redação dos atos normativos e comunicações; aplicação de princípios da ortografia e de elementos da gramática à redação oficial. 2. Arquivologia: gestão, classificação e avaliação de documentos; organização, planejamento, sistemas e métodos de arquivamento; arquivística e informática; legislação arquivística. 3. Comportamento organizacional: as pessoas, os grupos e a dinâmica organizacional; comunicação; liderança e poder; conflito e negociação. 4. Ética geral e profissional: conceitos e fundamentos; relações de trabalho; a responsabilidade social das empresas; assédio. 5. Atendimento ao público: excelência e atendimento de qualidade na recepção e ao telefone. 6. Introdução à Administração: conceito de administração; habilidades, competências e papeis do administrador e os processos administrativos. 7. Redação empresarial: tipos de correspondências; estruturas e formas de tratamento. 8. Administração financeira: objetivos econômicos e financeiros; funções do gestor financeiro; a demonstração do resultado, fluxo de caixa e o balanço patrimonial. 9. Direito Administrativo – Administração Pública. Atos Administrativos. Domínio Público (Bens públicos). Responsabilidade Civil da Administração. Intervenção do Estado na propriedade e no domínio econômico. Controle da Administração Pública. Improbidade Administrativa. Processo Administrativo e Sindicância. 10. Contabilidade Geral: Fundamentos - conceituais de contabilidade: conceito, objeto, finalidade, usuários e princípios contábeis; Patrimônio: conceito, elementos e equação patrimonial; fundamentos conceituais de ativo, passivo, receita e despesa; Procedimentos Contábeis Básicos: plano de contas, fatos contábeis, lançamentos e escrituração. 11. Controle interno na Administração Pública: arts. 31 e 70 a 75 da Constituição Federal; arts. 75 a 82 da Lei nº 4.320/1964; Lei Complementar nº 101/2000; Lei nº 14.133/2021 (linhas de defesa e controle das contratações). 12. Gestão de riscos, integridade e governança: modelo das três linhas; COSO; Lei nº 12.846/2013 e Decreto nº 11.129/2022. 13. Auditoria governamental: Normas Brasileiras de Auditoria do Setor Público (NBASP). 14. Transparência, ouvidoria e proteção de dados: Lei nº 12.527/2011, Lei nº 13.460/2017 e Lei nº 13.709/2018. 15. Normas do TCEMG aplicáveis ao controle interno municipal."
+    },
+    {
+      "codigo": 133,
+      "nome": "Assistente de Recursos Humanos",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 ampla, - PcD)",
+      "salario": "R$ 4.304,32",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Administração, Ciências Contábeis ou Direito e registro profissional ativo no respectivo Conselho de Classe"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "administracao"
+      ],
+      "especificos": "1. Gestão de pessoas nas organizações. Sistemas modernos de gestão de recursos humanos. Novos conceitos. Ferramentas de gestão e estilos de liderança. A negociação no contexto organizacional. Gerenciamento da pluralidade nas empresas. Planejamento estratégico da gestão de pessoas. Competência interpessoal. Gerenciamento de conflitos. Clima e cultura organizacional. 2. Política de desenvolvimento organizacional. O novo conceito de treinamento e desenvolvimento para educação continuada. Organizações de aprendizagem. O desafio de aprender e os conceitos de talento. Competências múltiplas e múltiplas inteligências. Desenvolvimento de pessoas como estratégia de gestão e a interação desta atividade com as demais funções do processo de gestão de pessoas. Elaboração de projetos de desenvolvimento de pessoas. Fases, procedimentos, diagnóstico, planejamento, execução, acompanhamento e avaliação. 3. Avaliação e gestão de desempenho. Gestão do conhecimento e gestão por competências, abordagens e ferramentas. Distinção entre administração de pessoal, administração de recursos humanos e gestão social. Política de avaliação de desempenho individual e institucional. 4. Psicodinâmica do trabalho e prevenção de saúde do trabalhador. Atuação dos profissionais de recursos humanos junto às equipes multidisciplinares e interdisciplinares voltadas para a saúde do trabalhador dentro e fora do mundo do trabalho. 5. Planejamento de pessoal. Organograma, análise, desenho e descrição de cargo. Liderança e mudança organizacional. 6. Educação corporativa. Equipes, trabalho em equipe e motivação. Treinamento e capacitação. 7. Lei Complementar Federal nº 101/2000 (despesa com pessoal: arts. 18 a 23). 8. Regime jurídico dos servidores públicos: arts. 37 a 41 da Constituição Federal; Estatuto dos Servidores Públicos Civis do Município de Extrema/MG (Lei Municipal nº 789/1990). 9. Folha de pagamento no serviço público: proventos, descontos, consignações e encargos. 10. Regimes previdenciários (RGPS e RPPS) e regras de aposentadoria após a Emenda Constitucional nº 103/2019. 11. eSocial e obrigações acessórias. 12. Estágio de estudantes (Lei nº 11.788/2008). 13. Avaliação de desempenho e estágio probatório."
+    },
+    {
+      "codigo": 134,
+      "nome": "Assistente Social",
+      "nivel": "superior",
+      "vagas": 10,
+      "vagasTexto": "10 (9 ampla, 1 PcD)",
+      "salario": "R$ 6.455,92",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Serviço Social e registro profissional ativo no respectivo Conselho Regional de Serviço Social - CRESS"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "social_juridico",
+      "profissoes": [
+        "servico_social"
+      ],
+      "especificos": "Serviço social na América Latina. Formação profissional do assistente social na sociedade brasileira. Debate teórico‐metodológico; ético‐político; e, técnico‐operativo do serviço social e respostas profissionais aos desafios atuais. Condicionantes; conhecimentos; demandas; e, exigências para o trabalho do serviço social em instituições. Serviço social e saúde do trabalhador diante de mudanças na produção; organização; e, gestão do trabalho. História da política social: o mundo do trabalho na era da reestruturação produtiva e da mundialização do capital. A família e o serviço social. Administração e planejamento em serviço social: atuação do assistente social em equipes interprofissionais e interdisciplinares. Assessoria e consultoria. Saúde mental; transtornos mentais; e, cuidado na família. Gestão em saúde e segurança. Gestão de responsabilidade social. Conceitos; referenciais normativos; e, indicadores. História e constituição da categoria profissional. Questão social; políticas sociais; e, direitos sociais. Serviço social e o compromisso da implementação dos princípios previstos em lei. Política de Seguridade Social. Lei Orgânica da Assistência Social (LOAS). Leis orgânicas do Sistema Único de Saúde (SUS). Redes de atenção à saúde: fundamentos; conceitos; e, elementos constitutivos. Controle social na saúde. Estatuto da Criança e Adolescente (ECA). Estatuto da Pessoa com Deficiência. Lei Maria da Penha. Parâmetros de atuação do assistente social na saúde. Política Nacional de Humanização do SUS. Estatuto da Pessoa Idosa. Sistema Nacional de Atendimento Socioeducativo (SINASE). Sistema Nacional de Políticas Públicas sobre Drogas (SISNAD). Construção do sistema descentralizado e participativo de assistência social. Pesquisa social. Elaboração de projetos; métodos; e, técnicas qualitativas e quantitativas. Planejamento de planos; programas; e, projetos sociais. Avaliação de programas sociais. Lei nº 8.662/1993 (regulamentação da profissão). Código de Ética do/a Assistente Social (Resolução CFESS nº 273/1993). Tipificação Nacional de Serviços Socioassistenciais (Resolução CNAS nº 109/2009) e NOBSUAS/2012. Cadastro Único e Programa Bolsa Família (Lei nº 14.601/2023). Ética profissional."
+    },
+    {
+      "codigo": 135,
+      "nome": "Auditor Fiscal de Tributos Municipais",
+      "nivel": "superior",
+      "vagas": 4,
+      "vagasTexto": "04 (4 ampla, - PcD)",
+      "salario": "R$ 8.301,13",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Administração ou Ciências Contábeis acrescido de pós-graduação em Direito Tributário ou Ciências Contábeis, Carteira Nacional de Habilitação categoria “A” e “B” e registro profissional ativo no respectivo Conselho de Classe"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "fiscal_tributos"
+      ],
+      "especificos": "CONTABILIDADE GERAL E PÚBLICA – Conceitos Contábeis Básicos. Registros e Sistemas Contábeis. Análise de Questões Contábeis. Relatórios Contábeis. Aplicação dos Conhecimentos da Ciência e da Técnica Contábil Voltados à Estruturação de Balanços e do Conjunto dos Demonstrativos Contábeis. A Fazenda Pública. Aspectos Qualitativos e Quantitativos do Patrimônio. Principais relatórios emitidos pela contabilidade pública. Gestão Administrativa. Receita Pública: conceito, classificação e estágios; Despesa Pública: conceito, classificação e estágios; Lei de Responsabilidade Fiscal. Princípios e Elaboração Orçamentária. Objeto e Classificação dos Inventários. Sistema e Plano de Contas. Escrituração das Operações Econômico-Financeiras. Apuração dos Resultados Econômico-Financeiros. Planejamento governamental: PPA, LDO e LOA; Processo de elaboração orçamentária; Ciclo orçamentário; Proposta orçamentária e orçamento público; Exame da proposta orçamentária pelo poder legislativo; Recursos para Execução do Orçamento: crédito Orçamentário e crédito adicional; Créditos adicionais (suplementares, especiais e extraordinários); Resultado orçamentário (equilíbrio, déficit, superávit). DIREITO ADMINISTRATIVO - Administração Pública. Atos Administrativos. Licitação. Contratos Administrativos. Serviços públicos e Administração Indireta/Entidades Paraestatais. Domínio Público (Bens públicos). Responsabilidade Civil da Administração. Intervenção do Estado na propriedade e no domínio econômico. Controle da Administração Pública. Improbidade Administrativa. DIREITO CONSTITUCIONAL - Dos princípios fundamentais. Dos direitos e garantias fundamentais. Da organização do estado; Da organização político-administrativa; Dos Municípios; Da administração pública; Disposições gerais; Da tributação e do orçamento; Do sistema tributário nacional; Dos princípios gerais; Das limitações do poder de tributar; Dos impostos dos Municípios. Das finanças públicas; Normas gerais; Dos orçamentos. Da ordem econômica e financeira; dos princípios gerais da atividade econômica; Exploração de atividade econômica pelo Estado. Da ordem social; Da seguridade social. Lei de Responsabilidade Fiscal. DIREITO TRIBUTÁRIO - Receitas públicas. Sistema Tributário Nacional: atribuição e competência tributária, princípios constitucionais tributários, limitações ao poder de tributar. Lei complementar: funções e matérias reservadas. Tributos: conceito, natureza jurídica, classificação e espécies de tributos: impostos, taxas, contribuição de melhoria, empréstimos compulsórios, contribuições especiais. Tributos de competência dos Municípios. Repartição das receitas tributárias: receita da União aos Estados, ao Distrito Federal e aos Municípios. Receitas dos Estados distribuídas aos Municípios. Legislação tributária. Obrigação tributária: principal e acessória – conceito. Fato gerador: hipótese de incidência tributária, incidência e não incidência, isenção, imunidade, domicílio tributário, momento e local da ocorrência. Aspecto subjetivo: competência tributária, capacidade tributária. Sujeição ativa. Sujeição passiva: contribuinte e responsável; responsabilidade solidária, responsabilidade de terceiros, responsabilidade por infrações; substituição tributária. Elemento valorativo: base de cálculo, alíquota. Crédito tributário: lançamento: efeitos e modalidades. Suspensão, extinção e exclusão do crédito tributário. Sonegação fiscal. Administração tributária: fiscalização, regulamentação, competência, limites, procedimentos. Dívida ativa: certidão negativa e execução fiscal. Repetição de indébito. Informações e sigilo fiscal. Processo administrativo tributário. Processo tributário: princípios. Processo judicial tributário. ECONOMIA E FINANÇAS PÚBLICAS - 1. Os princípios teóricos de tributação. 2. Impostos, tarifas, contribuições fiscais e parafiscais: definições. 3.Tipos de impostos. Progressivos, Regressivos, Proporcionais. Diretos e Indiretos. 4. Impactos sobre o consumidor e a indústria e a prestação de serviços de cada tipo de imposto. 5. Carga Fiscal. Progressiva. Regressiva. Neutra. Carga Fiscal Ótima. 6. Efeitos da ausência ou do excesso de cobrança de impostos. A curva reversa. O efeito de curto, médio e longo prazos da inflação e do crescimento econômico sobre a distribuição da carga fiscal. 7. Lei de Responsabilidade Fiscal-LRF; os mecanismos de planejamento no contexto da LRF, controle do gasto e a LRF pessoal, terceirização e dívida. transparência e responsabilização. Crimes contra a administração pública. Ajuste Fiscal; Contas Públicas - Déficit Público; Resultado primário, nominal e operacional; Necessidades de financiamento do setor público. LEGISLAÇÃO TRIBUTÁRIA ESPECÍFICA - Código Tributário Nacional (Lei nº 5.172/1966). Lei Complementar nº 116/2003 (ISSQN), com as alterações da Lei Complementar nº 157/2016. Simples Nacional (Lei Complementar nº 123/2006) no que se refere ao ISSQN. IPTU, ITBI e taxas municipais: fato gerador, base de cálculo e lançamento; planta genérica de valores e avaliação de imóveis; cadastro imobiliário. Valor Adicionado Fiscal e cota-parte do ICMS (Lei Complementar nº 63/1990). Reforma Tributária do consumo: Emenda Constitucional nº 132/2023; Lei Complementar nº 214/2025 (IBS, CBS e Imposto Seletivo); Lei Complementar nº 227/2026 (Comitê Gestor do IBS e processo administrativo tributário do IBS); regras de transição do ISS para o IBS. Nota Fiscal de Serviço Eletrônica de padrão nacional. Crimes contra a ordem tributária (Lei nº 8.137/1990). Código Tributário do Município de Extrema/MG."
+    },
+    {
+      "codigo": 136,
+      "nome": "Bibliotecário",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 6.147,58",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Biblioteconomia e registro profissional ativo no Conselho Regional de Biblioteconomia - CRB"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "Biblioteca escolar: historicidade; funções; e, contexto das organizações. Biblioteca escolar e multiletramento na educação básica. Lei da Universalização das Bibliotecas Escolares: Lei nº 12.244/2010, com as alterações da Lei nº 14.837/2024 (Sistema Nacional de Bibliotecas Escolares). Políticas públicas e biblioteca escolar. Formação e desenvolvimento de acervos em biblioteca escolar. Bibliotecário escolar como mediador de leitura. Parâmetros para bibliotecas escolares brasileiras. Processo de busca e uso da informação na biblioteca escolar e orientação da pesquisa escolar. Colaboração do bibliotecário com a equipe pedagógica. Papel do bibliotecário no desenvolvimento de competência informacional. Fontes digitais na coleção da biblioteca escolar. Estudos de usuários e uso de biblioteca escolar. Ciência da informação e biblioteconomia: conceitos e produção do conhecimento. Sistemas e redes de informação. Funções gerenciais. Planejamento; organização; avaliação; formação; e, desenvolvimento de coleções. Sistemas documentários. Organização da informação: organização do conhecimento; bibliotecas tradicionais; bibliotecas digitais; e, sistemas de hipertextos. Controle bibliográfico. Desenvolvimento de coleções. Organização do acervo de livros; revistas; gibis; vídeos; DVDs; dentre outros. Cumprimento do regulamento de uso da biblioteca: organização e funcionamento. Auxílio na implementação de projetos de leitura previstos em proposta pedagógica curricular. Preservação; conservação; e, restauro de acervo. Distribuição e recolhimento de livros didáticos. Representação descritiva e temática de documentos: conceituação; objetivos; processos; instrumentos; e, produtos. Automação dos processos de organização. Metadados. Ontologias. Taxonomia. Tesauros. Web semântica. Serviços e produtos de bibliotecas. Serviços de referência: presencial e virtual. Marketing da informação. Recuperação e disseminação da informação. Indexação: princípios de indexação; serviços de indexação; prática da indexação; técnica de elaboração de descritores; cabeçalhos de assunto; vocabulário controlado e tesauros; e, elaboração de resumos. Circulação e reprodução de documentos. Gestão de informação e conhecimento. Qualidade em serviços de informação: controle; planejamento; e, gestão de qualidade. Normalização de documentos: conceitos; objetivos; e, normas brasileiras (ABNT NBR 6023:2018; ABNT NBR 10520:2023; ABNT NBR 6032:1989; e ABNT NBR 6028:2021). Busca e recuperação da Informação: fundamentos; estratégia de busca; e, busca em textos. Fontes de informação geral e especializada. Usos e usuários da Informação: estudo de usuários; métodos; técnicas; estudos de uso; e, educação de usuários. Classificação: catálogo de assunto; termos principais; relacionados; e, remissivas. Catalogação: AACR2 e RDA (Resource Description and Access); formato MARC 21. Serviços e produtos de acesso à informação: redes; sistemas; bancos e bases de dados. Atribuições decorrentes do regimento escolar e concernentes à especificidade de sua função. Lei nº 4.084/1962 (profissão de bibliotecário). Código de Ética e Deontologia do Bibliotecário (Resolução CFB nº 207/2018)."
+    },
+    {
+      "codigo": 137,
+      "nome": "Economista Público",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 8.301,13",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Ciências Econômicas acrescido de pós-graduação em Finanças Públicas ou Economia do Setor Público e registro profissional ativo no Conselho Regional de Economia - CORECON"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "administracao"
+      ],
+      "especificos": "1 Microeconomia. 1.1 Conceitos fundamentais. 1.1.1 Formas de organização da atividade econômica, o papel dos preços, custo de oportunidade, fator de produção e fronteiras das possibilidades de produção. 1.2 Determinação das curvas de procura. 1.2.1 Curvas de indiferença. 1.2.2 Equilíbrio do consumidor. 1.2.3 Efeitos preço, renda e substituição. 1.2.4 Elasticidade da procura. 1.2.5 Fatores de produção. 1.2.6 Produtividade média e marginal. 1.2.7 Lei dos rendimentos decrescentes e rendimentos de escala. 1.2.8 Custos de produção no curto e longo prazos. 1.2.9 Custos totais, médios e marginais, fixos e variáveis. 1.3 Teoria do consumidor, utilidades cardinal e ordinal, restrição orçamentária, equilíbrio do consumidor e funções demanda, curvas de Engel, demanda de mercado, teoria da produção, isoquantas e curvas de isocusto, funções de produção e suas propriedades, curvas de produto e produtividade, curvas de custo, equilíbrio da firma, equilíbrio de curto e de longo prazos. 1.3.1 Economia do bem-estar. 1.3.2 Ótimo de Pareto. 1.4 Estruturas de mercado. 1.4.1 Concorrência perfeita, concorrência imperfeita, monopólio, oligopólio. 1.4.2 Outras estruturas de mercado. 1.4.3 Dinâmica de determinação de preços e margem de lucro. 1.4.4 Padrão de concorrência. 1.4.5 Análise de competitividade. 1.4.6 Análise de indústrias e da concorrência. 1.4.7 Vantagens competitivas. 1.4.8 Cadeias e redes produtivas. 1.4.9 Competitividade e estratégia empresarial. 2 Macroeconomia. 2.1 Principais agregados macroeconômicos. 2.2 Identidades macroeconômicas básicas. 2.3 Sistema de contas nacionais. 2.4 Contas nacionais no Brasil. 2.5 Conceitos de déficit e dívida pública. 2.6 Balanço de pagamentos. 2.7 Papel do governo na economia. 2.7.1 Estabilização, crescimento e redistribuição. 2.8 A teoria keynesiana. 2.9 Oferta e demanda agregadas. 2.10 Agregados monetários. 2.10.1 As contas do sistema monetário. 2.11 Modelo IS-LM. 2.12 Políticas fiscal e monetária. 2.13 Relações entre inflação, juros e o resultado fiscal. 2.14 Relações entre o nível de atividade e o mercado de trabalho. 2.14.1 Salários, inflação e desemprego. 2.15 Comércio exterior. 2.15.1 Câmbio, tarifas, subsídios, cotas. 2.16 Blocos econômicos, acordos internacionais e retaliações. 2.17 Globalização e organismos multilaterais. 2.18 Fluxos financeiros internacionais e mercados de capitais. 3 Economia do setor público. 3.1 O Estado e as funções econômicas governamentais. 3.2 As necessidades públicas e as formas de atuação dos governos. 3.3 Estado regulador e produtor. 3.4 Políticas fiscal e monetária. 3.4.1 Outras políticas econômicas. 3.5 Evolução da participação do setor público na atividade econômica. 3.6 Contabilidade fiscal. 3.6.1 NFSP. 3.6.2 Resultados nominal, operacional e primário. 3.6.3 Dívida pública. 3.7 Sustentabilidade do endividamento público. 3.8 Financiamento do déficit público a partir dos anos 80 do século XX. 3.9 Inflação e crescimento. 4 Economia brasileira. 4.1 Aspectos gerais do comportamento recente da economia brasileira e das políticas econômicas adotadas pelos últimos governos. 4.2 Mudanças estruturais da economia brasileira a partir da aceleração dos processos de industrialização e urbanização. 4.3 Os planos de desenvolvimento mais importantes desde a segunda metade do século XX. 4.4 Principais características e os resultados dos planos de estabilização a partir da década de 80 do século XX. 4.5 Indicadores do desenvolvimento econômico e social brasileiro contemporâneo. 4.6 Desigualdades pessoais e espaciais de renda e de riqueza 4.7 Perfil demográfico brasileiro. 4.8 Estrutura tributária brasileira. 4.9 O mercado de trabalho e as condições de emprego e renda. 4.10 Estrutura orçamentária e a evolução do déficit e da dívida pública brasileira. 4.11 A previdência social e suas perspectivas. 4.12 Câmbio, reservas e relações comerciais e financeiras do Brasil com o resto do mundo. 4.13 Reforma Tributária do consumo (EC nº 132/2023 e LC nº 214/2025). 5 Finanças públicas municipais: Lei Complementar nº 101/2000 e Lei nº 4.320/1964; PPA, LDO e LOA; estimativa de impacto orçamentário-financeiro. 6 Elaboração e avaliação de projetos e políticas públicas: análise custo-benefício, valor presente líquido, taxa interna de retorno e payback; indicadores socioeconômicos."
+    },
+    {
+      "codigo": 138,
+      "nome": "Educador Físico",
+      "nivel": "superior",
+      "vagas": 6,
+      "vagasTexto": "06 (5 ampla, 1 PcD)",
+      "salario": "R$ 3.535,68",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Educação Física (Bacharelado ou Licenciatura Plena) com registro no Conselho Regional de Educação Física - CREF."
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "educacao",
+      "profissoes": [
+        "educacao_fisica"
+      ],
+      "especificos": "Educação física e lazer: cultura; políticas públicas; formação, características e competências do profissional de educação física. Aprendizagem motora: natureza da aprendizagem; diferenças individuais; conhecimento de resultados e motivação. Organização do ensino: planejamento, seleção de conteúdos, metodologia e avaliação. Educação física e os paradigmas da atividade física, aptidão física, saúde e qualidade de vida. A prática de exercícios nas perspectivas da saúde e do lazer: princípios básicos da orientação de exercícios. Princípios norteadores da prática de exercícios em condições ambientais especiais. Jogos, danças, lutas, ginásticas, capoeira, artes marciais, musculação, atividade laboral e exercícios compensatórios nas perspectivas da saúde, do lazer e da qualidade de vida: conhecimentos sobre a especificidade do conteúdo, regras, métodos, modalidades, apreciação, prescrição e avaliação. A intervenção do profissional de Educação Física sob o esporte de alto rendimento, o esporte para o lazer e o esporte para a saúde: Concepções, significados, possibilidades e limitações. Gestão em esportes: concepção, competências e habilidades necessárias ao gestor esportivo. A Educação Física e os temas transversais. Prescrição, supervisão e avaliação de exercícios, atividades físicas e de lazer para diferentes faixas etárias e grupos populacionais. Prescrição, supervisão e avaliação de exercícios e atividades físicas para diabéticos, hipertensos, obesos, idosos e cardíacos: conhecimentos anátomo-fisiológicos. Educação física e saúde coletiva: Guia de Atividade Física para a População Brasileira (Ministério da Saúde, 2021); Programa Academia da Saúde e atuação na Atenção Primária (eMulti). Lei Geral do Esporte (Lei nº 14.597/2023). Lei nº 9.696/1998 (regulamentação da profissão) e Código de Ética do Profissional de Educação Física."
+    },
+    {
+      "codigo": 139,
+      "nome": "Engenheiro Florestal",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 8.608,68",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior completo em Engenharia Florestal e registro profissional ativo no Conselho Regional de Engenharia e Agronomia - CREA"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "agronomia",
+        "meio_ambiente"
+      ],
+      "especificos": "Legislação ambiental: aplicação da legislação federal e estadual na área ambiental; evolução da legislação ambiental estadual e federal. Planejamento ambiental: o licenciamento ambiental como instrumento de políticas públicas. Licenciamento ambiental: legislação; eia/rima - estudo de impacto ambiental e relatório de impacto ambiental; relatório ambiental simplificado (RAS); avaliação ambiental estratégica; avaliação de impactos ambientais (aia); intervenção e manejo de vegetação nativa – legislação aplicada; fauna silvestre e manejo da fauna. Dendrometria e inventário florestal: planejamento; conceitos básicos; procedimentos e métodos; análise estatística. Silvicultura: zoneamento ambiental da atividade de silvicultura (zas); projeto florestal: infraestrutura, implantação, manutenção e exploração; manejo florestal; silvicultura de espécies exóticas; silvicultura de espécies nativas. Sistemas de informações geográficas: noções de aplicativos de geoprocessamento e sensoriamento remoto; noções de cartografia. Recuperação de áreas degradadas ou alteradas: técnicas de recuperação, restauração e monitoramento ambiental; sucessão ecológica e metodologias para recuperação florestal; avaliação econômica de danos ambientais. Gestão de recursos naturais e da biodiversidade: biomas Mata Atlântica e Cerrado; fisionomias vegetais e ecossistemas de MG; bacias hidrográficas; ecologia da paisagem; fragmentação de ecossistemas: causas, efeitos sobre a biodiversidade e políticas públicas. Solos: tipos, classes de capacidade de uso, conservação. Reserva legal e áreas de preservação permanente: legislação; responsabilidade (civil e ambiental); conservação; proteção; uso consolidado; regularização fundiária; avaliação de impactos ambientais (aia); unidades de conservação: legislação; objetivos; diretrizes; grupos; características; autorização. Conhecimentos sobre Autocad. Legislação específica: Lei nº 12.651/2012 (Código Florestal), CAR e PRA; Lei nº 11.428/2006 e Decreto nº 6.660/2008 (Mata Atlântica); Lei nº 9.985/2000 (SNUC); Lei nº 9.605/1998 e Decreto nº 6.514/2008; Lei Complementar nº 140/2011; Lei nº 14.119/2021 (Política Nacional de Pagamento por Serviços Ambientais); Lei Estadual nº 20.922/2013 (Política Florestal e de Proteção à Biodiversidade de MG); Lei Estadual nº 21.972/2016 e DN COPAM nº 217/2017. Legislação municipal: Plano Diretor Municipal (Lei Complementar Municipal nº 083/2013 e alterações); Projeto Conservador das Águas (Lei Municipal nº 2.100/2005). Arborização urbana. Ética profissional."
+    },
+    {
+      "codigo": 140,
+      "nome": "Médico Veterinário",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 ampla, - PcD)",
+      "salario": "R$ 4.304,32",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Medicina Veterinária e registro profissional ativo no Conselho Regional de Medicina Veterinária - CRMV."
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "veterinaria"
+      ],
+      "especificos": "Normas gerais de higiene de produtos de origem animal: água de abastecimento e consumo. Normas gerais de limpeza, detergência e sanitização; drenagem e tratamento de efluentes; higiene do pessoal; do ambiente e utensílios; do instrumental da maquinaria, equipamentos em geral e instalações; higiene do transporte de produtos alimentares de origem animal. Artrópodes e roedores na higiene dos estabelecimentos. Fraudes por: alteração; adulteração; e, falsificação. Infecções e intoxicações alimentares: Salmonella; Shigella; Yersinia enterocolítica; Streptococcus; Vibrio parahaemolyticus; Campylobacter; Clostridium; Bacillus; Staphylococcus. Fungos produtores de micotoxinas: toxinas e micotoxicose: Aspergillus; Penicillium; Fusarium; Claviceps. Viroses de origem alimentar: características gerais. Hepatite A. Poliomielite. Gastroenterites por rotavírus; gastroenterites por vírus Norwalk. Procedimentos em investigação epidemiológica: surtos de infecções e toxinfecções alimentares; prevenção. Pesquisa de micro-organismo: indicadores e patogênicos em alimentos. Fatores que interferem no metabolismo dos micro-organismos: intrínsecos e extrínsecos. Aditivos empregados na indústria de alimentos: riscos dos aditivos intencionais. Riscos dos aditivos acidentais ou incidentais; legislação. Inspeção ante e pós-morte: procedimentos e objetivos. Nódulos linfáticos: exploração obrigatória na rotina de inspeção e na reinspeção. Cortes de carnes de bovinos suínos e ovinos: obtenção; reconhecimento; técnicas de embalagem; transporte; e, legislação. Transformação do músculo em carne: Rigor mortis e maturação. Inspeção e julgamento de carcaças e vísceras de animais de açougue: portadores de doenças infecciosas, parasitárias transmissíveis ou não ao homem, pela ingestão e/ou manipulação de carnes. Frigorificação: conceito; carnes resfriadas; refrigeradas e congeladas; obtenção; características; armazenagem; alterações, descongelamento; e, transporte. Carnes curadas: fundamentos; métodos de cura; processo de defumação; produtos curados. Produtos de salsicharia: classificação; matérias-primas; envoltórios e protetores de envoltórios; emulsões; ligadores; processamento tecnológico de produtos de salsicharia. Carnes envasadas: conceito; classificação pela acidez ou valor do pH; fundamentos do tratamento térmico; fontes de contaminação; operações tecnológicas; apertização; embalagem; e, armazenamento. Irradiação de alimentos: conceito; processamento; aplicações; legislação. Alimentos transgênicos: biotecnologia; aplicações; avaliação da segurança; legislação. Higiene das diversas fases do preparo de carcaças e vísceras de aves: inspeção ante e pós-morte. Reinspeção no consumo: legislação. Refrigeração do pescado: embarcação; entreposto; e, distribuição. Inspeção organoléptica do pescado. Obtenção higiênica do leite: fatores que influenciam na qualidade higiênica do leite. Leite de consumo: beneficiamento: processamentos; envase; inspeção sanitária; e, critério de julgamento. Leite esterilizado e aromatizado: características e higiene de sua obtenção; inspeção; e, julgamento. Tipos de queijos: características e higiene de sua obtenção; alterações; e, defeitos. Mel de abelhas: características e fraudes. Epidemiologia: princípios epidemiológicos; informações epidemiológicas; sistemas de notificação e vigilância; estudos epidemiológicos; apresentação dos dados de saúde; e, classificação das medidas preventivas. Zoonoses: etiologia; grupos; classificação; patogenia; sintomatologia; diagnóstico; tratamento; e, profilaxia. Teníase cisticercose; tuberculose; leishmaniose; raiva; leptospirose; brucelose; toxoplasmose; carbúnculo; fasciolose; doença de Chagas; esquistossomose; dengue; febre amarela; fagicolose; anisaquíase; sarcocistose; hantavirose. Boas Práticas de Fabricação (BPF) e Procedimentos Operacionais Padrão (POPs) como pré-requisitos do sistema APPCC. Legislação de inspeção de produtos de origem animal: Lei nº 1.283/1950, Lei nº 7.889/1989 e Decreto nº 9.013/2017 (RIISPOA); Serviço de Inspeção Municipal – SIM (Lei Municipal nº 4.468/2021) e SISBI-POA. Vigilância e controle de zoonoses e de animais sinantrópicos; profilaxia da raiva; leishmaniose visceral. Manejo populacional de cães e gatos (Lei nº 13.426/2017). Bemestar animal e maus-tratos (art. 32 da Lei nº 9.605/1998, com redação da Lei nº 14.064/2020). Saúde Única. Código de Ética do Médico Veterinário (Resolução CFMV nº 1.138/2016)."
+    },
+    {
+      "codigo": 141,
+      "nome": "Médico Veterinário (Animais de Grande Porte)",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 10.623,69",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Medicina Veterinária acrescido de especialização lato sensu em animais de grande porte e registro profissional ativo no Conselho Regional de Medicina Veterinária – CRMV."
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "veterinaria"
+      ],
+      "especificos": "Fundamentos da medicina veterinária de grandes animais: Conceitos básicos; importância econômica e sanitária dos grandes animais; espécies de interesse zootécnico; bovinos, equinos, ovinos, caprinos e bubalinos; sistemas de produção; terminologia técnica; ética profissional; responsabilidade técnica. Anatomia e fisiologia de grandes animais: Anatomia aplicada de bovinos, equinos, ovinos, caprinos e bubalinos; sistemas locomotor, digestório, respiratório, cardiovascular, nervoso, urinário e reprodutor; fisiologia dos sistemas orgânicos; particularidades anatômicas e fisiológicas das espécies; correlação clínico-anatômica. Semiologia e clínica médica de grandes animais: Métodos de contenção física e química; exame clínico geral; exame físico; avaliação de sinais vitais; exame dos sistemas orgânicos; inspeção, palpação, percussão e auscultação; coleta de dados clínicos; interpretação de sinais clínicos; elaboração de diagnóstico e prognóstico. Doenças infecciosas de grandes animais: Etiologia; epidemiologia; patogenia; sinais clínicos; diagnóstico; tratamento; prevenção e controle; doenças bacterianas, virais e fúngicas; doenças respiratórias, digestivas, reprodutivas e sistêmicas; enfermidades de importância sanitária e econômica. Doenças parasitárias de grandes animais: Parasitos internos e externos; helmintos; protozoários; ectoparasitas; ciclo biológico; patogenia; diagnóstico; tratamento; controle parasitário; programas de controle estratégico; impacto na produção animal. Clínica cirúrgica de grandes animais: Princípios de cirurgia veterinária; técnicas cirúrgicas básicas; assepsia e antissepsia; instrumentação cirúrgica; suturas; cicatrização; procedimentos cirúrgicos em grandes animais; complicações cirúrgicas; cuidados pré e pós-operatórios. Anestesiologia e analgesia veterinária: Princípios da anestesia; anestesia local e geral; sedação; tranquilização; fármacos anestésicos; monitoramento anestésico; analgesia; controle da dor; riscos e complicações anestésicas; recuperação anestésica. Reprodução e obstetrícia veterinária: Anatomia e fisiologia do sistema reprodutor; ciclo estral; manejo reprodutivo; diagnóstico de gestação; inseminação artificial; parto normal e distócico; assistência ao parto; afecções reprodutivas; infertilidade; manejo reprodutivo em grandes animais. Patologia clínica veterinária: Coleta de amostras biológicas; sangue, urina, fezes e outros materiais; exames laboratoriais; hematologia; bioquímica clínica; urinálise; interpretação de resultados laboratoriais; diagnóstico laboratorial. Diagnóstico por imagem: Princípios da radiologia veterinária; ultrassonografia; indicações; técnicas de realização; interpretação de imagens; diagnóstico de afecções em grandes animais; segurança radiológica. Farmacologia veterinária: Princípios da farmacologia; farmacocinética e farmacodinâmica; classes de fármacos; antibióticos; anti-inflamatórios; antiparasitários; sedativos; anestésicos; administração de medicamentos; posologia; efeitos adversos; uso racional de medicamentos. Nutrição e alimentação de grandes animais: Princípios da nutrição animal; nutrientes; exigências nutricionais; alimentação de bovinos, equinos, ovinos, caprinos e bubalinos; manejo alimentar; distúrbios nutricionais; suplementação; conservação de alimentos; forragens e concentrados. Manejo sanitário de grandes animais: Programas sanitários; vacinação; controle de doenças; biossegurança; quarentena; controle de entrada e saída de animais; higiene e desinfecção; prevenção de enfermidades; manejo sanitário em sistemas de produção. Clínica de doenças metabólicas e carenciais. Distúrbios metabólicos; doenças nutricionais; acidose ruminal; cetose; hipocalcemia; deficiência de minerais e vitaminas; diagnóstico; tratamento; prevenção. Bem-estar animal: Princípios de bem-estar animal; manejo humanitário; contenção adequada; prevenção de estresse; condições adequadas de alojamento; transporte de animais; indicadores de bem-estar animal. Emergência e primeiros socorros em grandes animais: Atendimento emergencial; avaliação do paciente crítico; choque; hemorragias; traumatismos; cólicas; distúrbios respiratórios; estabilização do paciente; medidas de suporte. Zoonoses e saúde pública: Conceito de zoonoses; principais zoonoses de grandes animais; transmissão; prevenção; controle; importância em saúde pública; medidas sanitárias; vigilância epidemiológica. Epidemiologia veterinária: Conceitos epidemiológicos; cadeia epidemiológica; transmissão de doenças; fatores de risco; investigação epidemiológica; prevenção e controle de doenças; vigilância sanitária. Inspeção e defesa sanitária animal: Princípios de inspeção sanitária; controle de doenças; programas sanitários; legislação sanitária; notificação de doenças; certificação sanitária; medidas de controle e erradicação. Gestão e manejo de propriedades rurais: Sistemas de produção; manejo de rebanhos; registros zootécnicos; controle produtivo; planejamento sanitário; assistência técnica; orientação ao produtor. Biossegurança em medicina veterinária: Princípios de biossegurança; prevenção de riscos biológicos; uso de equipamentos de proteção individual; higiene e desinfecção; descarte de resíduos; prevenção de acidentes. Defesa sanitária animal: Instituto Mineiro de Agropecuária (IMA); Programa Nacional de Controle e Erradicação da Brucelose e da Tuberculose Animal (PNCEBT); controle da raiva dos herbívoros; trânsito animal e Guia de Trânsito Animal (GTA). Código de Ética do Médico Veterinário (Resolução CFMV nº 1.138/2016). TURSIMÓLOGO Fundamentos do turismo: conceitos, história, sistema turístico (SISTUR), oferta e demanda turística, segmentação do mercado, tipos e formas de turismo e impactos econômicos, sociais, culturais e ambientais da atividade. Turismo sustentável, turismo de base comunitária, Agenda 2030 e Objetivos de Desenvolvimento Sustentável aplicados ao turismo. Política e planejamento turístico: Política Nacional de Turismo (Lei nº 11.771/2008 e Decreto nº 7.381/2010), Plano Nacional de Turismo, Programa de Regionalização do Turismo, Mapa do Turismo Brasileiro e categorização dos municípios. Gestão municipal do turismo: Conselho e Fundo Municipal de Turismo, elaboração e execução de planos municipais de turismo e articulação entre o poder público, a iniciativa privada e as instâncias de governança regional. Inventário da oferta turística, levantamento, interpretação e divulgação de estatísticas e de estudos de demanda e oferta, além de indicadores de desempenho do setor. Áreas especiais e locais de interesse turístico (Lei nº 6.513/1977), ordenamento territorial e Estatuto da Cidade (Lei nº 10.257/2001), análise de empreendimentos turísticos e loteamentos, noções de desapropriação por utilidade pública e criação e gestão de parques municipais. Regulação e fiscalização: prestadores de serviços turísticos e Cadastur, meios de hospedagem e Sistema Brasileiro de Classificação (SBClass), agências de turismo, transportadoras turísticas, organizadoras de eventos, parques temáticos e acampamentos turísticos. Profissões turísticas: profissão de turismólogo (Lei nº 12.591/2012) e de guia de turismo (Lei nº 8.623/1993). Poder de polícia administrativa, processo administrativo e aplicação de sanções. Direitos do consumidor no turismo (Lei nº 8.078/1990) e tratamento de reclamações. Normas técnicas aplicáveis ao turismo, incluindo a ABNT NBR 15401 e as normas de acessibilidade em equipamentos turísticos (Lei nº 13.146/2015). Marketing turístico: imagem e marca de destino, promoção e comunicação, campanhas publicitárias, materiais de divulgação, relações com agências e operadoras, participação em feiras e exposições e centros e postos de atendimento ao turista. Planejamento, captação, organização e avaliação de eventos, cerimonial e protocolo, com organização do calendário turístico e de eventos do município. Patrimônio cultural material e imaterial, folclore, artesanato, gastronomia típica e identidade cultural como produto turístico, além da preservação da memória e do acervo histórico-bibliográfico local. Noções de orçamento público (PPA, LDO, LOA e Lei nº 4.320/1964), captação de recursos e convênios, noções de tributos municipais (taxas e impostos) e elaboração de projetos e de atos normativos (projetos de lei, decretos e portarias). Ética profissional e legislação correlata."
+    },
+    {
+      "codigo": 142,
+      "nome": "Turismólogo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 4.304,32",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Curso Superior Completo em Turismo"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Envio de 10/02 a 15/03/2027 (item 8)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": ""
+    },
+    {
+      "codigo": 201,
+      "nome": "Auxiliar Administrativo",
+      "nivel": "medio",
+      "vagas": 60,
+      "vagasTexto": "60 (54 ampla, 6 PcD)",
+      "salario": "R$ 2.583,04",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 85,00",
+      "requisitos": [
+        "Ensino Médio completo"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        }
+      ],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "Noções de administração: conceitos e funções administrativas (planejamento, organização, direção e controle). Atendimento ao público interno e externo: qualidade no atendimento, comunicação, postura profissional e atendimento telefônico. Redação oficial: Manual de Redação da Presidência da República (3ª edição); padrão ofício; formas e pronomes de tratamento; atos e comunicações oficiais (ofício, circular, requerimento, ata, certidão, declaração). Noções de arquivologia: protocolo, recebimento, registro, classificação, tramitação e arquivamento de documentos e processos; arquivos correntes, intermediários e permanentes; tabela de temporalidade; gestão de documentos em meio eletrônico (Lei nº 8.159/1991). Noções de administração de materiais e patrimônio. Preenchimento de formulários, guias, requisições, planilhas e relatórios. Noções de cálculos aplicados à rotina administrativa. Governo digital e atendimento eletrônico ao cidadão (Lei nº 14.129/2021). Relações humanas no trabalho. Ética no serviço público."
+    },
+    {
+      "codigo": 202,
+      "nome": "Auxiliar em Saúde - Laboratório",
+      "nivel": "medio",
+      "vagas": 2,
+      "vagasTexto": "02 (2 ampla, - PcD)",
+      "salario": "R$ 2.583,04",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 85,00",
+      "requisitos": [
+        "Ensino Médio completo acrescido de curso básico de laboratório e/ou coleta ou experiência profissional mínima de 6 (seis) meses na função"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        }
+      ],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "tecnico_enfermagem"
+      ],
+      "especificos": "Fundamentos: Vidraria e equipamentos de laboratório – Identificação, utilização e conservação, por exemplo, balanças, estufas, microscópio, vidraria, etc. Esterilização e desinfecção: Identificação dos métodos mais utilizados na esterilização e desinfecção em laboratório (autoclavação, esterilização em estufa, soluções desinfetantes); Técnicas de lavagem de material em laboratório de análises clínicas. Hematologia: Preparo do esfregaço sanguíneo, identificar uso dos diferentes anticoagulantes, série vermelha, série branca. Imunohematologia: Sistema ABO e RH dos grupos sanguíneos. Bioquímica: do sangue: fundamentos básicos, métodos de determinações bioquímicas (glicose, colesterol). Urinálise: coleta de urina, características físicas, análise do sedimento urinário. Parasitologia: métodos diagnósticos para helmintos e protozoários, pesquisa de sangue oculto. Microbiologia: características morfotintoriais; tipos de meio de cultura, métodos de coloração. Imunologia: Coleta e conservação de material, métodos de microscopia, reações sorológicas, reação antígeno/anticorpo. Organização e comportamento laboratorial: Métodos de prevenção e assistência a acidentes de trabalho. Ética em laboratório de análises clínicas. Biossegurança: cuidados com meio ambiente e saúde no trabalho, cuidados com descarte de material. Organização e comportamento laboratorial. EPI (Equipamento de Proteção Individual) e EPC (Equipamento de Proteção Coletiva)."
+    },
+    {
+      "codigo": 203,
+      "nome": "Auxiliar em Saúde - Saúde Bucal",
+      "nivel": "medio",
+      "vagas": 10,
+      "vagasTexto": "10 (9 ampla, 1 PcD)",
+      "salario": "R$ 2.583,04",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 85,00",
+      "requisitos": [
+        "Ensino Médio completo acrescido de Curso de Auxiliar em Saúde Bucal (ASB), experiência profissional mínima de 6 (seis) meses na função e registro profissional ativo no Conselho Regional de Odontologia - CRO"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        }
+      ],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "saude_bucal"
+      ],
+      "especificos": "Odontologia social. Histórico, legislação e papel do Auxiliar em Saúde Bucal – ASB (Lei nº 11.889/2008). Odontologia preventiva. Higiene dentária: Etiologia e controle de placa bacteriana. Cárie e doença periodontal. Prevenção de cárie e doença periodontal. Flúor: composição e aplicação. Cariostáticos e selantes oclusais. Processo saúde/doença. Levantamentos epidemiológicos: noções de vigilância e saúde. Materiais, equipamentos e instrumentais: manutenção e conservação. Materiais dentários: forradores e restauradores. Esterilização e desinfecção. Educação em Saúde. Noções de radiologia, odontopediatria, prótese, cirurgia, endodontia, dentística e anatomia bucal e dental (notação dentária). Política Nacional de Saúde Bucal (Lei nº 14.572/2023). Código de Ética Odontológica (Resolução CFO nº 118/2012)."
+    },
+    {
+      "codigo": 204,
+      "nome": "Auxiliar em Saúde - Farmácia",
+      "nivel": "medio",
+      "vagas": 12,
+      "vagasTexto": "12 (10 ampla, 2 PcD)",
+      "salario": "R$ 2.583,04",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 85,00",
+      "requisitos": [
+        "Ensino Médio completo acrescido de Curso de Auxiliar de Farmácia e experiência mínima de 6 (seis) meses na função"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        }
+      ],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "farmacia_tecnico"
+      ],
+      "especificos": "Organização dos serviços de saúde no Brasil: Sistema Único de Saúde – princípios e diretrizes. Política Nacional de Medicamentos e Política Nacional de Assistência Farmacêutica (Resolução CNS nº 338/2004). Ciclo da assistência farmacêutica: seleção, programação, aquisição, armazenamento, distribuição e dispensação. Relação Nacional de Medicamentos Essenciais (RENAME) e componentes básico, estratégico e especializado da assistência farmacêutica. Recebimento e conferência de medicamentos e correlatos (quantidade, validade, lote, integridade e documentação fiscal). Armazenamento: temperatura, umidade, luminosidade, cadeia de frio e organização de estoque (PEPS/PVPS). Controle de estoque, inventário e sistemas informatizados. Noções de farmacologia: formas farmacêuticas, vias de administração e nomenclatura de medicamentos (referência, genérico e similar – Lei nº 9.787/1999). Noções de dispensação e orientação ao usuário sob supervisão do farmacêutico. Medicamentos sujeitos a controle especial (Portaria SVS/MS nº 344/1998) e antimicrobianos (RDC Anvisa nº 471/2021): receituários, notificações de receita, retenção e arquivamento. Boas práticas farmacêuticas em farmácias e drogarias (RDC Anvisa nº 44/2009). Lei nº 5.991/1973 e Lei nº 13.021/2014. Gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018). Noções de cálculos e conversão de unidades. Atendimento humanizado e relacionamento com o público. Ética profissional."
+    },
+    {
+      "codigo": 205,
+      "nome": "Auxiliar Veterinário",
+      "nivel": "medio",
+      "vagas": 2,
+      "vagasTexto": "02 (2 ampla, - PcD)",
+      "salario": "R$ 2.583,04",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 85,00",
+      "requisitos": [
+        "Nível Médio Completo acrescido de curso de auxiliar de veterinário"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        }
+      ],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_superior",
+      "profissoes": [
+        "veterinaria"
+      ],
+      "especificos": "1. Noções das atividades de vigilância sanitária. 2. Noções de segurança do trabalho. 3. Noções básicas de zoonoses de interesse da saúde pública. 4. Noções básicas de atendimento ao público. 5. Conhecimentos básicos das raças dos animais. 6. Noções básicas de anatomia veterinária. 7. Noções básicas de contenção física e manejo de animais. 8. Conhecimentos básicos de fisiologia veterinária. 9. Noções de comportamento e bem-estar animal. 10. Cuidados e procedimentos com paciente: nutrição do internado, vias de aplicação de medicamentos, conceitos de vacinação e vermifugação; realização e troca de pensos e bandagens, tricotomia, higiene do paciente e antissepsia da pele; auxílio à coleta de material biológico e não biológico; auxílio à realização de imobilização de ossos e articulações; auxílio à realização de cateterismos e sondagens; auxílio à realização de biopsia e a de exames complementares: eletrocardiograma, imagem e exames laboratoriais; limpezas de conduto auditivo e ocular, escovação dentária e corte de unhas; apoio nas manobras de auxílio ao parto e cuidados neonatais; cuidados e procedimentos destinados a infraestrutura hospitalar: higienização e desinfecção dos ambientes e equipamentos, assepsia e esterilização de materiais de itens críticos - material cirúrgico, endoscópios; destinação de resíduos biológicos e não biológicos; noções de biossegurança e proteção pessoal."
+    },
+    {
+      "codigo": 206,
+      "nome": "Educador Social",
+      "nivel": "medio",
+      "vagas": 6,
+      "vagasTexto": "06 (5 ampla, 1 PcD)",
+      "salario": "R$ 3.069,19",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 85,00",
+      "requisitos": [
+        "Ensino Médio Completo e Carteira Nacional de Habilitação nas categorias “A” e “B”."
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        }
+      ],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "social_juridico",
+      "profissoes": [
+        "educador_social"
+      ],
+      "especificos": "Legislação: Lei Maria da Penha (Lei nº 11.340/2006). Sistema Único de Assistência Social – SUAS: Política Nacional de Assistência Social (PNAS/2004) e Norma Operacional Básica (NOB-SUAS/2012). Estatuto da Criança e do adolescente (Lei n.º 8.069/90); Lei Orgânica da Assistência Social (Lei nº. 8.742/93); Lei nº. 8.842/94 que fixa a Política Nacional do Idoso. Estatuto da Pessoa Idosa (Lei nº 10.741/2003). Tipificação Nacional de Serviços Socioassistenciais (Resolução CNAS nº 109/2009). Conhecimento e regras de hierarquias no serviço público municipal; Noções de ética e cidadania; Direitos humanos; A Rede de Proteção à Criança e ao Adolescente no Município; Principais Modalidades de Violência contra a criança: violência intrafamiliar; exploração do trabalho infanto-juvenil; abuso e exploração sexual comercial; Identificando crianças e adolescentes vítimas da violência: indicadores físicos, comportamentais e psicológicos; As atribuições da Vara da Infância e Juventude; A Escola e as crianças e os adolescentes vítimas de violência: identificação, abordagem, notificação e encaminhamentos; A Ética na abordagem desse problema; Lei nº 13.431/2017 e Decreto nº 9.603/2018 (sistema de garantia de direitos da criança e do adolescente vítima ou testemunha de violência). Uso de manuais de procedimentos. Conhecimentos sistemas informatizados. Noções de Comunicação: canais e finalidades. Atendimento ao público interno e externo."
+    },
+    {
+      "codigo": 207,
+      "nome": "Fiscal de Posturas",
+      "nivel": "medio",
+      "vagas": 3,
+      "vagasTexto": "03 (3 ampla, - PcD)",
+      "salario": "R$ 4.114,28",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 85,00",
+      "requisitos": [
+        "Ensino médio completo, Curso de Capacitação em Gestão e Fiscalização Municipal, ou similar que trate da matéria de fiscalização municipal e poder de polícia, com carga horária mínima de 180 horas. Carteira Nacional de Habilitação nas categorias “A” e “B”"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        }
+      ],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "fiscal_obras"
+      ],
+      "especificos": "Noções básicas de licitação: princípios e modalidades (Lei nº 14.133/2021). Conhecimento básico do Código Tributário Municipal, Lei Municipal nº 805/1990, que institui o Código de Posturas, Lei Complementar nº 83/2013, que institui o Plano Diretor do Município de Extrema/MG e dá outras providências. vigilância sanitária, noções identificação de áreas de riscos, noções básicas sobre projetos de edificações, sistemas estruturais, instalações prediais, legislação ambiental, legislação sobre patrimônio histórico, municipal federal e estadual. Lei Federal nº 6.766/1979 (parcelamento do solo urbano) e Lei Federal nº 10.257/2001 (Estatuto da Cidade). Lei Federal nº 13.874/2019 (Declaração de Direitos de Liberdade Econômica) e classificação de risco das atividades para fins de licenciamento. Processo administrativo de fiscalização: notificação, intimação, auto de infração, apreensão, embargo, interdição, prazos e recursos. Principais aplicativos comerciais para: edição de textos e planilhas, geração de material escrito, visual e sonoro e outros. Noções de sistemas de Windows. Noções do processador de texto MS-Word para Windows. Noções da planilha de cálculo MS-Excel. Principais navegadores para Internet. Correio eletrônico. AutoCAD. Regras de comportamento no ambiente de trabalho; regras básicas de comportamento profissional para o trato diário com o público interno e externo e com colegas de trabalho. Zelo pelo patrimônio público. Definições, políticas e cuidados éticos da profissão pública. Ética profissional."
+    },
+    {
+      "codigo": 208,
+      "nome": "Fiscal Sanitário",
+      "nivel": "medio",
+      "vagas": 3,
+      "vagasTexto": "03 (3 ampla, - PcD)",
+      "salario": "R$ 3.289,63",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 85,00",
+      "requisitos": [
+        "Ensino Médio Completo acrescido de Curso Técnico Profissionalizante relacionado à área da Saúde"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        }
+      ],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "vigilancia_saude"
+      ],
+      "especificos": "Fundamentos de Vigilância Sanitária: conceito, campo de atuação, risco sanitário e poder de polícia administrativa. Sistema Nacional de Vigilância Sanitária (Lei nº 9.782/1999). Lei Orgânica da Saúde (Lei nº 8.080/1990). Código de Saúde do Estado de Minas Gerais (Lei Estadual nº 13.317/1999) e Resolução SES/MG nº 7.426/2021. Infrações sanitárias e penalidades (Lei nº 6.437/1977); processo administrativo sanitário: termos de notificação e intimação, auto de infração, apreensão, inutilização, interdição, prazos e recursos. Código de Defesa do Consumidor (Lei nº 8.078/1990). Controle sanitário do comércio de drogas, medicamentos, insumos farmacêuticos e correlatos: Lei nº 5.991/1973; Lei nº 13.021/2014; Lei nº 6.360/1976 e Decreto nº 8.077/2013; boas práticas farmacêuticas em farmácias e drogarias (RDC Anvisa nº 44/2009); medicamentos sujeitos a controle especial (Portaria SVS/MS nº 344/1998 e Portaria SVS/MS nº 6/1999); Sistema Nacional de Gerenciamento de Produtos Controlados – SNGPC (RDC Anvisa nº 22/2014); antimicrobianos (RDC Anvisa nº 471/2021); boas práticas de manipulação (RDC Anvisa nº 67/2007 e alterações). Alimentos: boas práticas para serviços de alimentação (RDC Anvisa nº 216/2004) e procedimentos operacionais padronizados (RDC Anvisa nº 275/2002); doenças transmitidas por alimentos. Serviços de saúde e de interesse da saúde: boas práticas de funcionamento (RDC Anvisa nº 63/2011); projetos físicos de estabelecimentos assistenciais de saúde (RDC Anvisa nº 50/2002 e alterações); gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018 e Resolução CONAMA nº 358/2005). Saneamento: Lei nº 11.445/2007, com as alterações das Leis nº 13.312/2016 e nº 14.026/2020; controle e vigilância da qualidade da água para consumo humano (Anexo XX da Portaria de Consolidação GM/MS nº 5/2017, com redação da Portaria GM/MS nº 888/2021) e Decreto nº 5.440/2005. Noções de controle de vetores e zoonoses. Licenciamento e alvará sanitário. Educação em saúde e comunicação de risco. Ética profissional."
+    },
+    {
+      "codigo": 209,
+      "nome": "Instrumentador Cirúrgico",
+      "nivel": "tecnico",
+      "vagas": 3,
+      "vagasTexto": "03 (3 ampla, - PcD)",
+      "salario": "R$ 20,78",
+      "carga": "6 a 44 horas semanais",
+      "taxa": "R$ 85,00",
+      "requisitos": [
+        "Ensino Médio Completo e Certificado do Curso de Instrumentação Cirúrgica e registro profissional ativo no Conselho Regional de Enfermagem - COREN"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        }
+      ],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "tecnico_enfermagem"
+      ],
+      "especificos": "Aspectos ético-legais da atuação do instrumentador cirúrgico na equipe cirúrgica; Processo de trabalho do instrumentador; Princípios de assepsia, antissepsia, esterilização e desinfecção; Funcionamento e manuseio de materiais equipamentos cirúrgicos; Tempos cirúrgicos; Montagem de mesa cirúrgica; Tipos de instrumentais, agulhas e fios cirúrgicos; Instrumentação Cirúrgica; Lavagem, desinfecção e esterilização de materiais e equipamentos; Classificação das cirurgias quanto ao potencial de contaminação; Assistência ao paciente no pré, trans e pós-operatório; Terminologia Cirúrgica; Analgesia, anestesia e fármacos anestésicos; Linguagem simbólica utilizada no ato cirúrgico; Biossegurança; Equipe Multiprofissional do Centro Cirúrgico; Segurança do paciente e cirurgia segura (Portaria GM/MS nº 529/2013 e RDC Anvisa nº 36/2013); Processamento de produtos para saúde (RDC Anvisa nº 15/2012); Ética profissional."
+    },
+    {
+      "codigo": 210,
+      "nome": "Instrutor de Esportes",
+      "nivel": "medio",
+      "vagas": 7,
+      "vagasTexto": "07 (6 ampla, 1 PcD)",
+      "salario": "R$ 1.581,98",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 85,00",
+      "requisitos": [
+        "Ensino Médio Completo acompanhado de comprovação de técnica e domínio esportivo através de: 1. curso de qualificação profissional com certificado emitido por federações, confederações ou ligas de modalidade específica; ou, 2. graduação própria de modalidade esportiva (exemplo faixas de artes marciais), ou 3. histórico como atleta profissional; ou 4. experiência mínima de 3 (três) anos comprovada como instrutor esportivo."
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        },
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório",
+          "detalhe": "Item 7."
+        }
+      ],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "educacao",
+      "profissoes": [
+        "educacao_fisica"
+      ],
+      "especificos": "Esportes (atletismo, basquetebol, futebol, futsal, voleibol, handebol e natação): Técnicas e habilidades básicas, noções das regras, princípios didático-pedagógicos para o processo ensino aprendizagem. Planejamento do treinamento esportivo. Conceitos básicos do lazer, recreação e jogos com vistas à perspectiva contemporânea de ambiente escolar e comunitário. Conceitos e definições de acidentes. O ambiente e a segurança dos indivíduos. Liderança frente a situações assistenciais em primeiros socorros. Exame simplificado do acidentado, suas prioridades e tipos de transportes. Imobilizações, desobstrução das vias aéreas superiores, manobras de ressuscitação cardiorrespiratória e nas emergências específicas. A atividade física como fator de prevenção nos indivíduos com lesões progressivas de risco. Esporte educacional, de participação e inclusão social; atividades adaptadas para pessoas com deficiência e pessoas idosas. Lei Geral do Esporte (Lei nº 14.597/2023)."
+    },
+    {
+      "codigo": 211,
+      "nome": "Orientador Social",
+      "nivel": "medio",
+      "vagas": 6,
+      "vagasTexto": "06 (5 ampla, 1 PcD)",
+      "salario": "R$ 2.290,94",
+      "carga": "12x36 ou 40 horas semanais",
+      "taxa": "R$ 85,00",
+      "requisitos": [
+        "Ensino Médio Completo e Carteira Nacional de Habilitação nas categorias “A” e “B”."
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        }
+      ],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "social_juridico",
+      "profissoes": [
+        "educador_social"
+      ],
+      "especificos": "Política Nacional de Assistência Social (PNAS/2004) e Norma Operacional Básica do SUAS (NOB-SUAS/2012). Lei Orgânica da Assistência Social – LOAS (Lei nº 8.742/1993). Tipificação Nacional de Serviços Socioassistenciais (Resolução CNAS nº 109/2009): Serviço de Convivência e Fortalecimento de Vínculos (SCFV) e Serviço Especializado em Abordagem Social. Proteção social básica e especial; CRAS e CREAS. Estatuto da Criança e do Adolescente (Lei nº 8.069/1990). Sistema Nacional de Atendimento Socioeducativo – SINASE (Lei nº 12.594/2012). Estatuto da Pessoa Idosa (Lei nº 10.741/2003). Estatuto da Pessoa com Deficiência (Lei nº 13.146/2015). Lei Maria da Penha (Lei nº 11.340/2006). Lei nº 13.431/2017. Abordagem social, acolhimento, escuta qualificada e mediação de conflitos. Cadastros, registros e relatórios de atendimento. Trabalho em rede e articulação intersetorial. Noções de direitos humanos e cidadania. Ética profissional e sigilo das informações."
+    },
+    {
+      "codigo": 212,
+      "nome": "Técnico Ambiental",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 4.763,54",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 85,00",
+      "requisitos": [
+        "Ensino Médio completo e Curso Técnico na área ambiental"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        }
+      ],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "meio_ambiente"
+      ],
+      "especificos": "1. Geoprocessamento e sensoriamento remoto. Conceitos básicos de Sistemas de Informação Geográfica (SIG). Sistemas de coordenadas e georreferenciamento. Sistemas de imageamento. Principais sistemas sensores, conceitos de pixel, resolução espacial, temporal e radiométrica. Imagens de radar, multiespectrais e multitemporais. Aplicações de sensoriamento remoto no planejamento, monitoramento e controle dos recursos naturais e das atividades antrópicas. 2. Ecologia geral e aplicada. Aspectos gerais. Ecossistemas brasileiros. Cadeia alimentar. Sucessões ecológicas. 3. Recursos hídricos. Aspectos gerais. Noções de meteorologia e climatologia. Noções de hidrologia. Ciclo hidrológico, balanço hídrico, bacias hidrográficas, transporte de sedimentos. Noções de hidráulica. 4. Controle de poluição ambiental. Aspectos gerais. Qualidade da água. Poluição hídrica. Tecnologias de tratamento de água. Tecnologias de tratamento de efluentes sanitários. Poluentes atmosféricos. Tecnologias de tratamento de resíduos sólidos. 5. Saneamento ambiental. Aspectos gerais. Sistema de abastecimento de água. Rede de esgotamento sanitário. Gerenciamento de resíduos sólidos. Acondicionamento, coleta, transporte, tratamento e destinação final. Drenagem urbana (micro e macro). 6. Planejamento e gestão ambiental. Aspectos gerais. Degradação do Meio Ambiente. Avaliação de impactos ambientais. Riscos ambientais. Valoração de danos ambientais. Sistema Nacional de Unidades de Conservação (SNUC). 7. Meio ambiente e saúde. Noções de saúde pública. Noções de epidemiologia. Saúde ocupacional. 8. Planejamento territorial. Aspectos gerais. Instrumentos de controle do uso e ocupação do solo. 9. Defesa civil. Sistema Nacional de Proteção e Defesa Civil – SINPDEC. Gerenciamento de desastres, ameaças e riscos. 10. Meio Ambiente e Sustentabilidade. 11. Educação Ambiental. Aspectos gerais. Princípios, práticas e bases teóricas. 12. Economia e Meio Ambiente. Aspectos gerais. Desenvolvimento econômico e preservação do meio ambiente. Custos Ambientais. Desenvolvimento Sustentável. Economia Ambiental. Economia Ecológica. 13. Conferências ambientais. Principais acordos ambientais. 14. Normas ABNT NBRs em suas versões vigentes, atualizadas ou corrigidas: NBR ISO 14004:2018 (Sistemas de Gestão Ambiental). NBR ISO 19011:2018 - Errata 1:2019 (Diretrizes para Auditoria de Sistema de Gestão). NBR ISO 14001:2015 (Sistemas de Gestão Ambiental). 15. Processo de Licenciamento Ambiental (Lei nº 6.938/1981; Lei Complementar nº 140/2011; Resolução CONAMA nº 237/1997; Lei Estadual nº 21.972/2016 e Deliberação Normativa COPAM nº 217/2017): regulação, documentação, controle, fiscalização, competências dos licenciamentos, EIA/RIMA e RIA, licença prévia, licença de instalação, licença de operação, autos de infração e termo de ajustamento de conduta (TAC). 16. Legislação ambiental: Lei nº 9.605/1998 e Decreto nº 6.514/2008; Lei nº 12.651/2012 (Código Florestal); Lei nº 11.428/2006 (Mata Atlântica); Lei nº 9.985/2000 (SNUC); Lei nº 9.433/1997 (Política Nacional de Recursos Hídricos); Lei nº 12.305/2010 (Política Nacional de Resíduos Sólidos); Lei nº 11.445/2007 (saneamento básico). Projeto Conservador das Águas (Lei Municipal nº 2.100/2005)."
+    },
+    {
+      "codigo": 213,
+      "nome": "Técnico em Saúde - Enfermagem",
+      "nivel": "tecnico",
+      "vagas": 130,
+      "vagasTexto": "130 (117 ampla, 13 PcD)",
+      "salario": "R$ 3.289,63",
+      "carga": "12x36 ou 40 horas semanais",
+      "taxa": "R$ 85,00",
+      "requisitos": [
+        "Ensino Médio completo e Curso Técnico de Enfermagem e registro no Conselho Regional de Enfermagem – COREN."
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        }
+      ],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "tecnico_enfermagem"
+      ],
+      "especificos": "Técnicas Fundamentais em Enfermagem: Registro de Enfermagem, com evolução do paciente, sinais vitais (TPR/PA), peso, altura, mobilização, higiene corporal, controle hídrico, administração e preparo de medicamentos; Orientações pertinentes ao autocuidado, promoção do conforto físico, auxílio em exames e coleta de materiais para exames. Lei do exercício profissional (Lei nº 7.498/1986) e Decreto nº 94.406/1987, que a regulamenta; Código de Ética dos Profissionais de Enfermagem (Resolução Cofen nº 564/2017); Processo de Enfermagem (Resolução Cofen nº 736/2024); Legislação do Sistema Único de Saúde. Saúde Pública: Participar da vigilância epidemiológica, imunizações, programas de atenção à saúde do adulto, mulher, criança e adolescente; Conhecer doenças infectoparasitárias e demais patologias atendidas na rede básica; Atentar para a importância das ações educativas a respeito de higiene e saneamento básico e suas implicações com a saúde. Noções de Enfermagem Médico-cirúrgico: Assistência a pacientes portadores de doenças crônicas (hipertensão arterial, diabetes mellitus, asma, bronquite, pneumonia). Assistência ao paciente cirúrgico e possíveis complicações. Atuação no Centro Cirúrgico, circulando, e na recuperação anestésica, assim como atuar no processamento de artigos hospitalares, conhecendo as rotinas de esterilização, preparo de material e prevenção de infecção hospitalar. Noções de Enfermagem Materno-Infantil: Assistência ao pré-natal/pré-parto/puerpério; Cuidados imediatos com recém-nascido, e seu conforto, higiene, segurança e alimentação. Cuidados com recém-nascido filho de cliente com patologias de bases com diabetes mellitus e hipertensão arterial. Noções de Enfermagem em Pronto-Socorro: Reconhecer situações que envolvam pacientes em risco de vida, auxiliando-os com técnicas científicas. Segurança do paciente: Programa Nacional de Segurança do Paciente (Portaria GM/MS nº 529/2013 e RDC Anvisa nº 36/2013). Calendário Nacional de Vacinação e rede de frio."
+    },
+    {
+      "codigo": 214,
+      "nome": "Técnico em Saúde - Imobilização Ortopédica",
+      "nivel": "tecnico",
+      "vagas": 2,
+      "vagasTexto": "02 (2 ampla, - PcD)",
+      "salario": "R$ 3.289,63",
+      "carga": "12x36 ou 40 horas semanais",
+      "taxa": "R$ 85,00",
+      "requisitos": [
+        "Ensino Médio completo e Curso Técnico em Imobilização Ortopédica"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        }
+      ],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "tecnico_enfermagem"
+      ],
+      "especificos": "Noções de ortopedia e traumatologia. Organização da sala de Imobilizações. Preparo do paciente para o procedimento. Confecção de imobilizações: Aparelhos de imobilização com material sintético. Aparelhos gessados circulares. Goteiras gessadas; esparadrapagem; enfaixamento. Tração cutânea. Arranjo físico. Colar cervical. Uso da serra elétrica, cisalha e bisturi ortopédico. Modelagem de coto. Fender e frisar o aparelho gessado. Abertura de janelas no aparelho gessado. Anatomia e fisiologia humana. Ética profissional."
+    },
+    {
+      "codigo": 215,
+      "nome": "Técnico em Saúde - Laboratório",
+      "nivel": "tecnico",
+      "vagas": 4,
+      "vagasTexto": "04 (4 ampla, - PcD)",
+      "salario": "R$ 3.289,63",
+      "carga": "12x36 ou 40 horas semanais",
+      "taxa": "R$ 85,00",
+      "requisitos": [
+        "Ensino Médio completo e Curso de Técnico em Análises Clínicas, Patologia Clínica ou Biodiagnóstico e registro no respectivo conselho de classe"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        }
+      ],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "tecnico_enfermagem"
+      ],
+      "especificos": "Fase pré-analítica, analítica e pós-analítica. Coleta, recebimento, identificação, transporte, conservação e processamento de amostras biológicas (sangue venoso e capilar, urina, fezes e secreções); tubos, anticoagulantes e ordem de coleta; centrifugação e aliquotagem. Hematologia: hemograma, confecção e coloração de esfregaços sanguíneos, contagens celulares, VHS, provas de coagulação; imuno-hematologia (sistemas ABO e Rh). Bioquímica clínica: princípios de fotometria e espectrofotometria; dosagens de glicose, ureia, creatinina, lipídios, enzimas e eletrólitos. Urinálise: exame físico, químico e sedimentoscopia. Parasitologia: métodos de exame parasitológico de fezes. Microbiologia: meios de cultura, semeadura, colorações (Gram e Ziehl-Neelsen) e noções de antibiograma. Imunologia: reações antígeno-anticorpo, aglutinação, testes rápidos, ELISA e noções de biologia molecular (PCR). Equipamentos, vidrarias e automação laboratorial: uso, limpeza, manutenção e calibração. Controle de qualidade interno e externo. Matemática aplicada ao laboratório: diluições, soluções, concentrações e conversão de unidades. Sistema de Informação Laboratorial (LIS). Requisitos sanitários para o funcionamento de serviços que executam exames de análises clínicas (RDC Anvisa nº 978/2025). Biossegurança: EPI e EPC, níveis de biossegurança e descarte de resíduos (RDC Anvisa nº 222/2018). Ética profissional."
+    },
+    {
+      "codigo": 216,
+      "nome": "Técnico em Saúde - Saúde Bucal",
+      "nivel": "tecnico",
+      "vagas": 2,
+      "vagasTexto": "02 (2 ampla, - PcD)",
+      "salario": "R$ 3.289,63",
+      "carga": "12x36 ou 40 horas semanais",
+      "taxa": "R$ 85,00",
+      "requisitos": [
+        "Ensino Médio completo e Curso Técnico em Saúde Bucal e registro ativo no Conselho Regional de Odontologia"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        }
+      ],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "saude_bucal"
+      ],
+      "especificos": "Funções do Técnico em Saúde Bucal na Odontologia (Lei nº 11.889/2008). Primeiros Socorros em urgências odontológicas. Controle e prevenção de doenças bucais (cárie e doenças periodontais). Anatomia dental e do periodonto. Características dos materiais restauradores dentais, restaurações dentais (amálgama, ionômero de vidro e resina composta). Biossegurança em odontologia, dieta e cárie. A cavidade bucal (anatomia e funcionamento). Ergonomia em odontologia. Utilização de fluoretos e de selantes de fóssulas e fissuras. Fundamentos de radiologia. Oclusão dental. Relação entre a restauração e a periodontia. Manuseio dos equipamentos. Ações educativas. Política Nacional de Saúde Bucal (Lei nº 14.572/2023). Código de Ética Odontológica (Resolução CFO nº 118/2012)."
+    },
+    {
+      "codigo": 217,
+      "nome": "Técnico em Segurança do Trabalho",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 4.114,28",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 85,00",
+      "requisitos": [
+        "Ensino Médio Completo, Curso Técnico em Segurança do Trabalho e registro profissional ativo junto ao Ministério do Trabalho e Emprego ou órgão competente, conforme legislação vigente"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Dissertação de 20 pontos, no mesmo turno da objetiva (item 5.2)."
+        }
+      ],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "engenharia_civil"
+      ],
+      "especificos": "Determinantes e condicionantes do processo saúde - doença. Funções e responsabilidades dos membros da equipe de trabalho. Normas de biossegurança. Princípios e normas de higiene de saúde pessoal e ambiental. Segurança do Trabalho: vulnerabilidade de pessoas e instalações, legislação sobre segurança e medicina do trabalho (arts. 154 a 201 da CLT; Lei nº 7.410/1985 e Decreto nº 92.530/1986; Normas Regulamentadoras do MTE, em especial NR-01 – Gerenciamento de Riscos Ocupacionais, inclusive fatores de riscos psicossociais –, NR-04, NR-05, NR-06, NR-07, NR-09, NR-10, NR-12, NR-15, NR-16, NR-17, NR-23, NR-24, NR-26, NR-32, NR-33 e NR-35), análise de riscos no trabalho. Segurança e saúde no trabalho. Princípios ergonômicos na realização do trabalho. Riscos ao executar procedimentos técnicos. Rotinas, protocolos de trabalho, instalações e equipamentos e sua manutenção. Investigação e análise de acidentes do trabalho; Comunicação de Acidente de Trabalho (CAT); eventos de SST no eSocial. Primeiros socorros em situações de emergência. Dispositivos de segurança no combate a incêndios. Ética Profissional."
+    },
+    {
+      "codigo": 301,
+      "nome": "Eletricista",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "01 (1 ampla, - PcD)",
+      "salario": "R$ 3.069,19",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 65,00",
+      "requisitos": [
+        "Ensino Fundamental (4ª série, atual 5º ano), Carteira Nacional de Habilitação categoria “D”, certificação NR 10 e NR 35 e curso de Sistema Elétrico de Potência (SEP)"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório",
+          "detalhe": "Item 7."
+        }
+      ],
+      "prova": "fundamental",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "eletricista"
+      ],
+      "especificos": ""
+    },
+    {
+      "codigo": 302,
+      "nome": "Mecânico Generalista",
+      "nivel": "fundamental",
+      "vagas": 2,
+      "vagasTexto": "02 (2 ampla, - PcD)",
+      "salario": "R$ 6.385,74",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 65,00",
+      "requisitos": [
+        "Ensino Fundamental Completo com Carteira Nacional de Habilitação na categoria \"C\", acrescido dos seguintes cursos: - Curso profissionalizante em mecânica de manutenção de veículos automotores com carga horária superior a 400 horas/aula; - Curso básico de noções de eletricidade e eletrônica e veículos elétricos; - Curso(s) em mecânica de caminhões e máquinas, mecânica diesel eletrônica e convencional e frota elétrica; e experiência de 3 (três) anos comprovada na função."
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório",
+          "detalhe": "Item 7."
+        }
+      ],
+      "prova": "fundamental",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "mecanico"
+      ],
+      "especificos": ""
+    },
+    {
+      "codigo": 303,
+      "nome": "Motorista",
+      "nivel": "fundamental",
+      "vagas": 45,
+      "vagasTexto": "45 (40 ampla, 5 PcD)",
+      "salario": "R$ 3.561,69",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 65,00",
+      "requisitos": [
+        "Ensino Fundamental Completo acrescido de Curso especializado de transporte coletivo de passageiros; Curso especializado de transporte escolar; Curso especializado de transporte de emergência; e Carteira Nacional de Habilitação – CNH categoria \"D\"."
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório",
+          "detalhe": "Item 7."
+        }
+      ],
+      "prova": "fundamental",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "motorista"
+      ],
+      "especificos": ""
+    },
+    {
+      "codigo": 304,
+      "nome": "Operador de Máquinas",
+      "nivel": "fundamental",
+      "vagas": 5,
+      "vagasTexto": "05 (4 ampla, 1 PcD)",
+      "salario": "R$ 2.650,81",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 65,00",
+      "requisitos": [
+        "Ensino Fundamental (4ª série, atual 5º ano) e Carteira Nacional de Habilitação na categoria “D”."
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório",
+          "detalhe": "Item 7."
+        }
+      ],
+      "prova": "fundamental",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "operador_maquinas"
+      ],
+      "especificos": ""
+    },
+    {
+      "codigo": 305,
+      "nome": "Socorrista",
+      "nivel": "fundamental",
+      "vagas": 2,
+      "vagasTexto": "02 (2 ampla, - PcD)",
+      "salario": "R$ 2.825,21",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 65,00",
+      "requisitos": [
+        "Ensino Fundamental Completo acrescido de curso de primeiros socorros; curso de manuseio de Desfibrilador Externo Automático - DEA, comprovação de noções de manuseio e controle de concentrador de oxigênio e experiência mínima comprovada de 1 (um) ano na área."
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório",
+          "detalhe": "Item 7."
+        }
+      ],
+      "prova": "fundamental",
+      "comuns": "fundamental",
+      "area": "saude_medio",
+      "profissoes": [
+        "tecnico_enfermagem"
+      ],
+      "especificos": ""
+    },
+    {
+      "codigo": 306,
+      "nome": "Tratorista Agrícola",
+      "nivel": "fundamental",
+      "vagas": 2,
+      "vagasTexto": "02 (2 ampla, - PcD)",
+      "salario": "R$ 2.650,81",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 65,00",
+      "requisitos": [
+        "Ensino Fundamental Completo e Carteira Nacional de Habilitação, categoria “B”."
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório",
+          "detalhe": "Item 7."
+        }
+      ],
+      "prova": "fundamental",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "operador_maquinas"
+      ],
+      "especificos": ""
+    }
+  ],
+  "comuns": {
+    "fundamental": {
+      "Língua Portuguesa": "Leitura, interpretação e compreensão de textos. A significação das palavras no texto. Emprego das classes de palavras. Pontuação. Acentuação gráfica. Ortografia. Fonética e fonologia. Termos essenciais da oração. Classificação das palavras quanto ao número de sílabas e quanto à disposição da sílaba tônica. Tempos e modos verbais. Reescrita de frases.",
+      "Matemática": "Sequências lógicas envolvendo números, letras e figuras. Geometria básica. Conjuntos numéricos. Equações do 1º e 2º grau. Sistemas de equações. Criptografia. Conjuntos: as relações de pertinência, inclusão e igualdade; Operações entre conjuntos, união, interseção e diferença. Comparações. Numeração. Razão e proporção. Regra de três. Porcentagem. Probabilidade.",
+      "Conhecimentos Gerais": "Atualidades: domínio de tópicos relevantes de diversas áreas como: política, economia, sociedade, educação, tecnologia, energia, relações internacionais, desenvolvimento sustentável, meio ambiente, segurança, artes, cultura, literatura e suas vinculações históricas a nível nacional e internacional."
+    },
+    "medio": {
+      "Língua Portuguesa": "Fonologia: conceito; Encontros vocálicos; Dígrafos; Ortoépia; Divisão silábica; Prosódia; Acentuação; Ortografia. Morfologia: estrutura e formação das palavras; Classes de palavras. Sintaxe: termos da oração; Período composto; Conceito e classificação das orações; Concordância verbal e nominal; Regência verbal e nominal; Crase e pontuação. Semântica: a significação das palavras no texto. Interpretação de texto.",
+      "Raciocínio Lógico-Matemático": "Princípio da Regressão ou Reversão. Lógica dedutiva, argumentativa e quantitativa. Lógica matemática qualitativa. Sequências lógicas envolvendo números, letras e figuras. Regra de três simples e compostas. Razões especiais. Análise combinatória e probabilidade. Progressões aritmética e geométrica. Conjuntos: as relações de pertinência, inclusão e igualdade; Operações entre conjuntos, união, interseção e diferença. Geometria plana e espacial. Trigonometria. Conjuntos numéricos. Equações de 1º e 2º grau. Inequações de 1º e 2º grau. Funções de 1º e 2° grau. Geometria analítica. Matrizes determinantes e sistemas lineares. Polinômios.",
+      "Informática Básica": "Noções de sistema operacional (ambiente Windows). Edição de textos, planilhas e apresentações (ambiente Microsoft Office - Microsoft 365). Redes de computadores: conceitos básicos, ferramentas, aplicativos e procedimentos de Internet e intranet. Programas de navegação (Microsoft Edge, Mozilla Firefox, Google Chrome). Sítios de busca e pesquisa na Internet. Redes sociais. Conceitos de organização e de gerenciamento de informações, arquivos, pastas e programas. Segurança da informação: noções de malware; Aplicativos para segurança (antivírus, firewall, antispyware).",
+      "Conhecimentos de Administração Pública e Legislação Correlata": "1. Constituição Federal de 1988: 1.1. Dos Princípios Fundamentais. 1.2. Dos Direitos e Garantias Fundamentais. 1.3. Dos direitos sociais. 1.4. Da Organização do Estado. 1.5. Da Administração Pública. 2. Organização Administrativa: 2.1. Centralização e Descentralização. 2.2. Autarquia, Fundação, Empresa Pública e Sociedade de Economia Mista. 3. Lei de Improbidade Administrativa. 4. Licitações e Contratos Administrativos: Lei nº 14.133, de 1 de abril de 2021. 4.1. Dos Princípios. 4.2. Das Definições. 4.3. Das Modalidades, Limites e Dispensa. 4.4. Dos Contratos. 5. Processo Administrativo (Lei Federal nº 9.784/1999). 6. Lei nº 12.527, de 18 de novembro de 2011, Lei de Acesso à Informação. 7. Lei nº 13.709, de 14 de agosto de 2018: Lei Geral de Proteção de Dados.",
+      "Legislação Municipal": "1. Lei Orgânica do Município de Extrema/MG. 2. Estatuto dos Servidores Públicos Civis do Município de Extrema/MG - Lei Municipal n.º 789/90 e suas alterações."
+    },
+    "superior_saude": {
+      "Língua Portuguesa": "Compreensão e interpretação de textos; Denotação e conotação; Figuras; Coesão e coerência; Tipologia e gênero textual; Significação das palavras; Emprego das classes de palavras; Sintaxe da oração e do período; Pontuação; Concordância verbal e nominal; Regência verbal e nominal; Estudo da crase; Semântica e estilística.",
+      "Raciocínio Lógico-Matemático": "Princípio da Regressão ou Reversão. Lógica dedutiva, argumentativa e quantitativa. Lógica matemática qualitativa. Sequências lógicas envolvendo números, letras e figuras. Regra de três simples e compostas. Razões especiais. Análise combinatória e probabilidade. Progressões aritmética e geométrica. Conjuntos: as relações de pertinência, inclusão e igualdade; Operações entre conjuntos, união, interseção e diferença. Geometria plana e espacial. Trigonometria. Conjuntos numéricos. Equações de 1º e 2º grau. Inequações de 1º e 2º grau. Funções de 1º e 2° grau. Geometria analítica. Matrizes determinantes e sistemas lineares. Polinômios.",
+      "Informática Básica": "Noções de sistema operacional (ambiente Windows). Edição de textos, planilhas e apresentações (ambiente Microsoft Office - Microsoft 365). Redes de computadores: conceitos básicos, ferramentas, aplicativos e procedimentos de Internet e intranet. Programas de navegação (Microsoft Edge, Mozilla Firefox, Google Chrome). Sítios de busca e pesquisa na Internet. Redes sociais. Conceitos de organização e de gerenciamento de informações, arquivos, pastas e programas. Segurança da informação: noções de malware; Aplicativos para segurança (antivírus, firewall, anti spyware).",
+      "Conhecimentos de Administração Pública e Legislação Correlata": "1. Constituição Federal de 1988: 1.1. Dos Princípios Fundamentais. 1.2. Dos Direitos e Garantias Fundamentais. 1.3. Dos direitos sociais. 1.4. Da Organização do Estado. 1.5. Da Administração Pública. 2. Organização Administrativa: 2.1. Centralização e Descentralização. 2.2. Autarquia, Fundação, Empresa Pública e Sociedade de Economia Mista. 3. Lei de Improbidade Administrativa (Lei Federal nº 8.429/1992, com as alterações da Lei Federal nº 14.230/2021). 4. Licitações e Contratos Administrativos: Lei nº 14.133, de 1 de abril de 2021. 4.1. Dos Princípios. 4.2. Das Definições. 4.3. Das Modalidades, Limites e Dispensa. 4.4. Dos Contratos. 5. Processo Administrativo (Lei Federal nº 9.784/1999). 6. Lei nº 12.527, de 18 de novembro de 2011, Lei de Acesso à Informação. 7. Lei nº 13.709, de 14 de agosto de 2018: Lei Geral de Proteção de Dados.",
+      "Legislação Municipal": "1. Lei Orgânica do Município de Extrema/MG. 2. Estatuto dos Servidores Públicos Civis do Município de Extrema/MG - Lei Municipal n.º 789/90 e suas alterações.",
+      "Noções de Saúde Pública e Legislação Aplicada ao SUS": "Organização dos serviços de saúde no Brasil: Sistema Único de Saúde (SUS) - princípios e diretrizes. Controle social. Indicadores de saúde. Sistema de notificação e de vigilância epidemiológica e sanitária. Endemias-epidemias: situação atual, medidas de controle e tratamento. Planejamento e programação local de saúde. Distritos sanitários. Enfoque estratégico. A busca da integralidade no cuidado à saúde. Abordagem às doenças crônicas não transmissíveis prevalentes na população brasileira na Atenção Primária à Saúde. Educação popular. Atenção Primária à Saúde. Portarias e Leis do SUS. Políticas públicas de saúde. Política Nacional de Atenção Básica (Anexo XXII da Portaria de Consolidação GM/MS nº 2/2017). Financiamento da Atenção Primária à Saúde (Portaria GM/MS nº 3.493/2024). Lei Complementar nº 141/2012. Resolução nº 453/2012 - Conselho Nacional da Saúde. Lei Orgânica da Saúde - Lei nº 8.080/1990. Lei nº 8.142/1990. Decreto Presidencial nº 7.508/2011. Determinantes sociais da saúde. Sistemas de informação em saúde."
+    },
+    "superior": {
+      "Língua Portuguesa": "Compreensão e interpretação de textos; Denotação e conotação; Figuras; Coesão e coerência; Tipologia e gênero textual; Significação das palavras; Emprego das classes de palavras; Sintaxe da oração e do período; Pontuação; Concordância verbal e nominal; Regência verbal e nominal; Estudo da crase; Semântica e estilística.",
+      "Raciocínio Lógico-Matemático": "Princípio da Regressão ou Reversão. Lógica dedutiva, argumentativa e quantitativa. Lógica matemática qualitativa. Sequências lógicas envolvendo números, letras e figuras. Regra de três simples e compostas. Razões especiais. Análise combinatória e probabilidade. Progressões aritmética e geométrica. Conjuntos: as relações de pertinência, inclusão e igualdade; Operações entre conjuntos, união, interseção e diferença. Geometria plana e espacial. Trigonometria. Conjuntos numéricos. Equações de 1º e 2º grau. Inequações de 1º e 2º grau. Funções de 1º e 2° grau. Geometria analítica. Matrizes determinantes e sistemas lineares. Polinômios.",
+      "Informática Básica": "Noções de sistema operacional (ambiente Windows). Edição de textos, planilhas e apresentações (ambiente Microsoft Office - Microsoft 365). Redes de computadores: conceitos básicos, ferramentas, aplicativos e procedimentos de Internet e intranet. Programas de navegação (Microsoft Edge, Mozilla Firefox, Google Chrome). Sítios de busca e pesquisa na Internet. Redes sociais. Conceitos de organização e de gerenciamento de informações, arquivos, pastas e programas. Segurança da informação: noções de malware; Aplicativos para segurança (antivírus, firewall, anti spyware).",
+      "Conhecimentos de Administração Pública e Legislação Correlata": "1. Constituição Federal de 1988: 1.1. Dos Princípios Fundamentais. 1.2. Dos Direitos e Garantias Fundamentais. 1.3. Dos direitos sociais. 1.4. Da Organização do Estado. 1.5. Da Administração Pública. 2. Organização Administrativa: 2.1. Centralização e Descentralização. 2.2. Autarquia, Fundação, Empresa Pública e Sociedade de Economia Mista. 3. Lei de Improbidade Administrativa (Lei Federal nº 8.429/1992, com as alterações da Lei Federal nº 14.230/2021). 4. Licitações e Contratos Administrativos: Lei nº 14.133, de 1º de abril de 2021. 4.1. Dos Princípios. 4.2. Das Definições. 4.3. Das Modalidades, Limites e Dispensa. 4.4. Dos Contratos. 5. Processo Administrativo (Lei Federal nº 9.784/1999). 6. Lei nº 12.527, de 18 de novembro de 2011, Lei de Acesso à Informação. 7. Lei nº 13.709, de 14 de agosto de 2018: Lei Geral de Proteção de Dados.",
+      "Legislação Municipal": "1. Lei Orgânica do Município de Extrema/MG. 2. Estatuto dos Servidores Públicos Civis do Município de Extrema/MG (Lei Municipal nº 789/1990)."
+    }
+  }
+}

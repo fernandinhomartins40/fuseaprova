@@ -860,6 +860,10 @@ O dono pediu o painel da apostila "idêntico à quantidade de funções" do supe
 
 As provas da Quest entram em quarentena (D77). O dono decidiu liberá-las **por concurso**: o comando `concurso:liberar --concurso <slug> [--confirmar]` tira da quarentena só as provas `fonte = quest` das bancas do concurso (D58) e remonta a trilha **desse** concurso, que precisa estar inativo (remontar a trilha de um concurso aberto mexeria no progresso de quem já estuda). A banca da FAU nunca é liberada por esse comando, para Palmital continuar igual. Sem `--confirmar`, só simula. Depois: `concurso:auditar` e, se passar, abrir a venda (decisão do dono: abrir assim que passar).
 
+## D80. Profissão Guarda Municipal (18/12/2026, decisão do dono)
+- Profissão `guarda_municipal` em `packages/shared/src/profissoes.ts` (criada no edital de Sengés-PR, lote A), usada também nos concursos de Guarda Municipal do lote B: Balneário Camboriú-SC, Sapucaia do Sul-RS e a Guarda de Cláudio-MG.
+- Detecção pelo nome do cargo da prova antiga: "guarda municipal", "guarda civil municipal", "guarda civil", "GCM" e "agente de segurança municipal". Não casa com vigia/vigilante, e vigia continua só `vigia` (teste em `profissoes.test.ts`).
+- Motivo: a profissão escolhe as provas antigas da parte específica; usar `vigia` traria questões de vigilância patrimonial, que não são o conteúdo da guarda (Lei 13.022/2014, legislação de trânsito e direitos humanos).
 ## D81: auditoria sem a lista de temas do edital vira aviso (18/12/2026)
 
 Os pacotes dos concursos novos ainda não trazem `temasDoEdital` por cargo. Sem essa lista não há o que medir, e a regra dos 70% de temas cobertos reprovaria todos os cargos. Enquanto a lista não existir, a falta dela é um **aviso** na saída do `concurso:auditar`, e não reprova o cargo. Continuam reprovando: menos de 200 questões da profissão, questão de outra profissão, questão de outra banca e simulado que não monta. Quando um pacote listar os temas, a regra dos 70% volta a valer para ele. Pendente: gerar `temasDoEdital` dos concursos novos a partir do conteúdo programático.

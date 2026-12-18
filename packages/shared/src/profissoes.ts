@@ -145,7 +145,7 @@ const REGRAS: readonly (readonly [RegExp, Profissao | null])[] = [
     'operador_maquinas',
   ],
   [/pedreiro/, 'pedreiro'],
-  [/guarda (civil )?municipal|guarda civil|\bgcm\b/, 'guarda_municipal'],
+  [/guarda (civil )?municipal|guarda civil|\bgcm\b|agente de seguranca municipal/, 'guarda_municipal'],
   [/^vigia|vigilante/, 'vigia'],
   [/\bgari\b|coletor/, 'coletor'],
   [

@@ -1,0 +1,1378 @@
+{
+  "slug": "claudio-mg-2026",
+  "pasta": "claudio2026",
+  "constante": "CLAUDIO",
+  "municipio": "Cláudio",
+  "uf": "MG",
+  "ano": 2026,
+  "camara": false,
+  "banca": "IBGP",
+  "dataProva": "2027-04-04",
+  "cadastroReserva": true,
+  "orgao": "Município de Cláudio",
+  "numero": "Concursos Públicos, Editais nº 02/2026 (Administração Geral) e 03/2026 (Guarda Civil Municipal)",
+  "publicacao": "2026-12-01",
+  "regime": "Estatutário (item 3.5 do Edital 02 e item 3.3 do Edital 03).",
+  "validade": "2 anos a contar da homologação, prorrogável uma vez (item 1.6 do Edital 02).",
+  "links": [
+    {
+      "titulo": "Edital 02/2026 no IBGP",
+      "url": "https://www.ibgpconcursos.com.br/concurso.jsp?cod=814"
+    },
+    {
+      "titulo": "Edital 03/2026 (Guarda) no IBGP",
+      "url": "https://www.ibgpconcursos.com.br/concurso.jsp?cod=815"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-12-01",
+      "texto": "Publicação dos Editais 02/2026 e 03/2026"
+    },
+    {
+      "inicio": "2027-02-01",
+      "fim": "2027-03-02",
+      "texto": "Inscrições (das 9h de 1º/2 às 16h de 2/3); pagamento até 3/3"
+    },
+    {
+      "inicio": "2027-03-10",
+      "texto": "Inscrições deferidas"
+    },
+    {
+      "inicio": "2027-04-04",
+      "texto": "Provas (data provável; Guarda à tarde, às 14h15)",
+      "provavel": true
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2027-02-01",
+    "fim": "2027-03-02"
+  },
+  "provas": [
+    {
+      "nivel": "fundamental_incompleto",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 6,
+          "total": 60
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 5,
+          "valor": 4,
+          "total": 20
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Legislação",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        }
+      ]
+    },
+    {
+      "nivel": "fundamental",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 6,
+          "total": 60
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 5,
+          "valor": 4,
+          "total": 20
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Legislação",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        }
+      ]
+    },
+    {
+      "nivel": "medio",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 5,
+          "total": 50
+        },
+        {
+          "nome": "Raciocínio Lógico",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Noções de Informática",
+          "questoes": 5,
+          "valor": 3,
+          "total": 15
+        },
+        {
+          "nome": "Legislação",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 5,
+          "valor": 5,
+          "total": 25
+        }
+      ]
+    },
+    {
+      "nivel": "superior",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 4,
+          "total": 40
+        },
+        {
+          "nome": "Raciocínio Lógico",
+          "questoes": 10,
+          "valor": 1,
+          "total": 10
+        },
+        {
+          "nome": "Noções de Informática",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Legislação",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 10,
+          "valor": 4,
+          "total": 40
+        }
+      ]
+    },
+    {
+      "nivel": "guarda",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 5,
+          "valor": 4,
+          "total": 20
+        },
+        {
+          "nome": "Raciocínio Lógico Matemático",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Noções de Informática",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Legislação",
+          "questoes": 5,
+          "valor": 4,
+          "total": 20
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 10,
+          "valor": 4,
+          "total": 40
+        }
+      ]
+    }
+  ],
+  "notaMinima": "No mínimo 60% dos pontos da prova objetiva (item 10.1 do Edital 02); na Guarda, 60% na objetiva e 60% na redação.",
+  "retificacoes": [],
+  "cargos": [
+    {
+      "codigo": 101,
+      "nome": "Motorista",
+      "nivel": "fundamental",
+      "vagas": 10,
+      "vagasTexto": "10 (09 ampla, 01 PcD)",
+      "salario": "R$ 2.235,99",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 65,00",
+      "requisitos": [
+        "Ensino Fundamental Incompleto. Carteira Nacional de Habilitação categoria \"D\"."
+      ],
+      "fases": [],
+      "prova": "fundamental_incompleto",
+      "comuns": "fundamental_incompleto",
+      "area": "operacional",
+      "profissoes": [
+        "motorista"
+      ],
+      "especificos": ""
+    },
+    {
+      "codigo": 201,
+      "nome": "Auxiliar de Odontologia",
+      "nivel": "fundamental",
+      "vagas": 4,
+      "vagasTexto": "04 (04 ampla, 00 PcD)",
+      "salario": "R$ 1.745,62",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 65,00",
+      "requisitos": [
+        "Ensino Fundamental Completo, curso de auxiliar de Odontologia e registro no respectivo Conselho de Classe"
+      ],
+      "fases": [],
+      "prova": "fundamental",
+      "comuns": "fundamental",
+      "area": "saude_medio",
+      "profissoes": [
+        "saude_bucal"
+      ],
+      "especificos": ""
+    },
+    {
+      "codigo": 301,
+      "nome": "Agente Comunitário de Saúde - ESF I - Conego Manuel da Cruz Libânio",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 3.242,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo, residir na área da comunidade em que atuar desde a data da publicação do edital e ter concluído, com aproveitamento, curso de formação inicial, com carga horária mínima de 40 horas."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "acs"
+      ],
+      "especificos": "Constituição da República Federativa do Brasil (com as Emendas Constitucionais): Art.196 a 200. Legislações Federais de Saúde Pública: Lei Federal nº 8.080/1990. Portaria Federal nº 2.436/2017. Lei Federal nº 8.142/1990. Lei Federal nº 11.350/2006. Lei Federal nº 13.708/2018. Lei Federal nº 13.595/2018. Sistema Único de Saúde SUS: princípios fundamentais, diretrizes, atribuições e competências das esferas governamentais do SUS. Organização da Atenção Básica no SUS. Atendimento individual e coletivo em relação à saúde pública e qualidade de vida. Prevenção de doenças: salubridade, vacinação, saneamento básico. Guia de Vigilância Epidemiológica - Covid-19. Ética e cidadania. Política Nacional de Atenção Básica: Programa Bolsa Família e Cadastro Único. Atribuições e Competências do Agente Comunitário de Saúde. Ferramentas de trabalho do Agente Comunitário de Saúde. O trabalho do Agente Comunitário de Saúde: visitas domiciliares; atualização de cadastro da família e de domicílio; conhecimento de território; noções de ética e cidadania; ações de educação em saúde na Estratégia de Saúde da Família; participação do Agente Comunitário de Saúde em atividades coletivas."
+    },
+    {
+      "codigo": 302,
+      "nome": "Agente Comunitário de Saúde - ESF II - Dr. Lincoln Barbosa",
+      "nivel": "medio",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 3.242,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo, residir na área da comunidade em que atuar desde a data da publicação do edital e ter concluído, com aproveitamento, curso de formação inicial, com carga horária mínima de 40 horas."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "acs"
+      ],
+      "especificos": "Constituição da República Federativa do Brasil (com as Emendas Constitucionais): Art.196 a 200. Legislações Federais de Saúde Pública: Lei Federal nº 8.080/1990. Portaria Federal nº 2.436/2017. Lei Federal nº 8.142/1990. Lei Federal nº 11.350/2006. Lei Federal nº 13.708/2018. Lei Federal nº 13.595/2018. Sistema Único de Saúde SUS: princípios fundamentais, diretrizes, atribuições e competências das esferas governamentais do SUS. Organização da Atenção Básica no SUS. Atendimento individual e coletivo em relação à saúde pública e qualidade de vida. Prevenção de doenças: salubridade, vacinação, saneamento básico. Guia de Vigilância Epidemiológica - Covid-19. Ética e cidadania. Política Nacional de Atenção Básica: Programa Bolsa Família e Cadastro Único. Atribuições e Competências do Agente Comunitário de Saúde. Ferramentas de trabalho do Agente Comunitário de Saúde. O trabalho do Agente Comunitário de Saúde: visitas domiciliares; atualização de cadastro da família e de domicílio; conhecimento de território; noções de ética e cidadania; ações de educação em saúde na Estratégia de Saúde da Família; participação do Agente Comunitário de Saúde em atividades coletivas."
+    },
+    {
+      "codigo": 303,
+      "nome": "Agente Comunitário de Saúde - ESF III - Dr. Antônio Starling Renna",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 3.242,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo, residir na área da comunidade em que atuar desde a data da publicação do edital e ter concluído, com aproveitamento, curso de formação inicial, com carga horária mínima de 40 horas."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "acs"
+      ],
+      "especificos": "Constituição da República Federativa do Brasil (com as Emendas Constitucionais): Art.196 a 200. Legislações Federais de Saúde Pública: Lei Federal nº 8.080/1990. Portaria Federal nº 2.436/2017. Lei Federal nº 8.142/1990. Lei Federal nº 11.350/2006. Lei Federal nº 13.708/2018. Lei Federal nº 13.595/2018. Sistema Único de Saúde SUS: princípios fundamentais, diretrizes, atribuições e competências das esferas governamentais do SUS. Organização da Atenção Básica no SUS. Atendimento individual e coletivo em relação à saúde pública e qualidade de vida. Prevenção de doenças: salubridade, vacinação, saneamento básico. Guia de Vigilância Epidemiológica - Covid-19. Ética e cidadania. Política Nacional de Atenção Básica: Programa Bolsa Família e Cadastro Único. Atribuições e Competências do Agente Comunitário de Saúde. Ferramentas de trabalho do Agente Comunitário de Saúde. O trabalho do Agente Comunitário de Saúde: visitas domiciliares; atualização de cadastro da família e de domicílio; conhecimento de território; noções de ética e cidadania; ações de educação em saúde na Estratégia de Saúde da Família; participação do Agente Comunitário de Saúde em atividades coletivas."
+    },
+    {
+      "codigo": 304,
+      "nome": "Agente Comunitário de Saúde - ESF IV - Maria Salomé de Oliveira",
+      "nivel": "medio",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 3.242,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo, residir na área da comunidade em que atuar desde a data da publicação do edital e ter concluído, com aproveitamento, curso de formação inicial, com carga horária mínima de 40 horas."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "acs"
+      ],
+      "especificos": "Constituição da República Federativa do Brasil (com as Emendas Constitucionais): Art.196 a 200. Legislações Federais de Saúde Pública: Lei Federal nº 8.080/1990. Portaria Federal nº 2.436/2017. Lei Federal nº 8.142/1990. Lei Federal nº 11.350/2006. Lei Federal nº 13.708/2018. Lei Federal nº 13.595/2018. Sistema Único de Saúde SUS: princípios fundamentais, diretrizes, atribuições e competências das esferas governamentais do SUS. Organização da Atenção Básica no SUS. Atendimento individual e coletivo em relação à saúde pública e qualidade de vida. Prevenção de doenças: salubridade, vacinação, saneamento básico. Guia de Vigilância Epidemiológica - Covid-19. Ética e cidadania. Política Nacional de Atenção Básica: Programa Bolsa Família e Cadastro Único. Atribuições e Competências do Agente Comunitário de Saúde. Ferramentas de trabalho do Agente Comunitário de Saúde. O trabalho do Agente Comunitário de Saúde: visitas domiciliares; atualização de cadastro da família e de domicílio; conhecimento de território; noções de ética e cidadania; ações de educação em saúde na Estratégia de Saúde da Família; participação do Agente Comunitário de Saúde em atividades coletivas."
+    },
+    {
+      "codigo": 305,
+      "nome": "Agente Comunitário de Saúde - ESF V - Santa Cruz",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 3.242,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo, residir na área da comunidade em que atuar desde a data da publicação do edital e ter concluído, com aproveitamento, curso de formação inicial, com carga horária mínima de 40 horas."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "acs"
+      ],
+      "especificos": "Constituição da República Federativa do Brasil (com as Emendas Constitucionais): Art.196 a 200. Legislações Federais de Saúde Pública: Lei Federal nº 8.080/1990. Portaria Federal nº 2.436/2017. Lei Federal nº 8.142/1990. Lei Federal nº 11.350/2006. Lei Federal nº 13.708/2018. Lei Federal nº 13.595/2018. Sistema Único de Saúde SUS: princípios fundamentais, diretrizes, atribuições e competências das esferas governamentais do SUS. Organização da Atenção Básica no SUS. Atendimento individual e coletivo em relação à saúde pública e qualidade de vida. Prevenção de doenças: salubridade, vacinação, saneamento básico. Guia de Vigilância Epidemiológica - Covid-19. Ética e cidadania. Política Nacional de Atenção Básica: Programa Bolsa Família e Cadastro Único. Atribuições e Competências do Agente Comunitário de Saúde. Ferramentas de trabalho do Agente Comunitário de Saúde. O trabalho do Agente Comunitário de Saúde: visitas domiciliares; atualização de cadastro da família e de domicílio; conhecimento de território; noções de ética e cidadania; ações de educação em saúde na Estratégia de Saúde da Família; participação do Agente Comunitário de Saúde em atividades coletivas."
+    },
+    {
+      "codigo": 306,
+      "nome": "Agente Comunitário de Saúde - ESF VI - Monsenhor João Alexandre",
+      "nivel": "medio",
+      "vagas": 2,
+      "vagasTexto": "02 (02 ampla, 00 PcD)",
+      "salario": "R$ 3.242,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo, residir na área da comunidade em que atuar desde a data da publicação do edital e ter concluído, com aproveitamento, curso de formação inicial, com carga horária mínima de 40 horas."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "acs"
+      ],
+      "especificos": "Constituição da República Federativa do Brasil (com as Emendas Constitucionais): Art.196 a 200. Legislações Federais de Saúde Pública: Lei Federal nº 8.080/1990. Portaria Federal nº 2.436/2017. Lei Federal nº 8.142/1990. Lei Federal nº 11.350/2006. Lei Federal nº 13.708/2018. Lei Federal nº 13.595/2018. Sistema Único de Saúde SUS: princípios fundamentais, diretrizes, atribuições e competências das esferas governamentais do SUS. Organização da Atenção Básica no SUS. Atendimento individual e coletivo em relação à saúde pública e qualidade de vida. Prevenção de doenças: salubridade, vacinação, saneamento básico. Guia de Vigilância Epidemiológica - Covid-19. Ética e cidadania. Política Nacional de Atenção Básica: Programa Bolsa Família e Cadastro Único. Atribuições e Competências do Agente Comunitário de Saúde. Ferramentas de trabalho do Agente Comunitário de Saúde. O trabalho do Agente Comunitário de Saúde: visitas domiciliares; atualização de cadastro da família e de domicílio; conhecimento de território; noções de ética e cidadania; ações de educação em saúde na Estratégia de Saúde da Família; participação do Agente Comunitário de Saúde em atividades coletivas."
+    },
+    {
+      "codigo": 307,
+      "nome": "Agente Comunitário de Saúde - ESF VII - Eolo Torre",
+      "nivel": "medio",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 3.242,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo, residir na área da comunidade em que atuar desde a data da publicação do edital e ter concluído, com aproveitamento, curso de formação inicial, com carga horária mínima de 40 horas."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "acs"
+      ],
+      "especificos": "Constituição da República Federativa do Brasil (com as Emendas Constitucionais): Art.196 a 200. Legislações Federais de Saúde Pública: Lei Federal nº 8.080/1990. Portaria Federal nº 2.436/2017. Lei Federal nº 8.142/1990. Lei Federal nº 11.350/2006. Lei Federal nº 13.708/2018. Lei Federal nº 13.595/2018. Sistema Único de Saúde SUS: princípios fundamentais, diretrizes, atribuições e competências das esferas governamentais do SUS. Organização da Atenção Básica no SUS. Atendimento individual e coletivo em relação à saúde pública e qualidade de vida. Prevenção de doenças: salubridade, vacinação, saneamento básico. Guia de Vigilância Epidemiológica - Covid-19. Ética e cidadania. Política Nacional de Atenção Básica: Programa Bolsa Família e Cadastro Único. Atribuições e Competências do Agente Comunitário de Saúde. Ferramentas de trabalho do Agente Comunitário de Saúde. O trabalho do Agente Comunitário de Saúde: visitas domiciliares; atualização de cadastro da família e de domicílio; conhecimento de território; noções de ética e cidadania; ações de educação em saúde na Estratégia de Saúde da Família; participação do Agente Comunitário de Saúde em atividades coletivas."
+    },
+    {
+      "codigo": 308,
+      "nome": "Agente Comunitário de Saúde - ESF VIII - Maria Auxiliadora Vilaça Alves",
+      "nivel": "medio",
+      "vagas": 3,
+      "vagasTexto": "03 (03 ampla, 00 PcD)",
+      "salario": "R$ 3.242,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo, residir na área da comunidade em que atuar desde a data da publicação do edital e ter concluído, com aproveitamento, curso de formação inicial, com carga horária mínima de 40 horas."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "acs"
+      ],
+      "especificos": "Constituição da República Federativa do Brasil (com as Emendas Constitucionais): Art.196 a 200. Legislações Federais de Saúde Pública: Lei Federal nº 8.080/1990. Portaria Federal nº 2.436/2017. Lei Federal nº 8.142/1990. Lei Federal nº 11.350/2006. Lei Federal nº 13.708/2018. Lei Federal nº 13.595/2018. Sistema Único de Saúde SUS: princípios fundamentais, diretrizes, atribuições e competências das esferas governamentais do SUS. Organização da Atenção Básica no SUS. Atendimento individual e coletivo em relação à saúde pública e qualidade de vida. Prevenção de doenças: salubridade, vacinação, saneamento básico. Guia de Vigilância Epidemiológica - Covid-19. Ética e cidadania. Política Nacional de Atenção Básica: Programa Bolsa Família e Cadastro Único. Atribuições e Competências do Agente Comunitário de Saúde. Ferramentas de trabalho do Agente Comunitário de Saúde. O trabalho do Agente Comunitário de Saúde: visitas domiciliares; atualização de cadastro da família e de domicílio; conhecimento de território; noções de ética e cidadania; ações de educação em saúde na Estratégia de Saúde da Família; participação do Agente Comunitário de Saúde em atividades coletivas."
+    },
+    {
+      "codigo": 309,
+      "nome": "Agente Comunitário de Saúde - ESF IX - Cecília Rezende de Oliveira",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 3.242,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo, residir na área da comunidade em que atuar desde a data da publicação do edital e ter concluído, com aproveitamento, curso de formação inicial, com carga horária mínima de 40 horas."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "acs"
+      ],
+      "especificos": "Constituição da República Federativa do Brasil (com as Emendas Constitucionais): Art.196 a 200. Legislações Federais de Saúde Pública: Lei Federal nº 8.080/1990. Portaria Federal nº 2.436/2017. Lei Federal nº 8.142/1990. Lei Federal nº 11.350/2006. Lei Federal nº 13.708/2018. Lei Federal nº 13.595/2018. Sistema Único de Saúde SUS: princípios fundamentais, diretrizes, atribuições e competências das esferas governamentais do SUS. Organização da Atenção Básica no SUS. Atendimento individual e coletivo em relação à saúde pública e qualidade de vida. Prevenção de doenças: salubridade, vacinação, saneamento básico. Guia de Vigilância Epidemiológica - Covid-19. Ética e cidadania. Política Nacional de Atenção Básica: Programa Bolsa Família e Cadastro Único. Atribuições e Competências do Agente Comunitário de Saúde. Ferramentas de trabalho do Agente Comunitário de Saúde. O trabalho do Agente Comunitário de Saúde: visitas domiciliares; atualização de cadastro da família e de domicílio; conhecimento de território; noções de ética e cidadania; ações de educação em saúde na Estratégia de Saúde da Família; participação do Agente Comunitário de Saúde em atividades coletivas."
+    },
+    {
+      "codigo": 310,
+      "nome": "Agente Comunitário de Saúde - ESF X - João Evangelista de França",
+      "nivel": "medio",
+      "vagas": 3,
+      "vagasTexto": "03 (03 ampla, 00 PcD)",
+      "salario": "R$ 3.242,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo, residir na área da comunidade em que atuar desde a data da publicação do edital e ter concluído, com aproveitamento, curso de formação inicial, com carga horária mínima de 40 horas."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "acs"
+      ],
+      "especificos": "Constituição da República Federativa do Brasil (com as Emendas Constitucionais): Art.196 a 200. Legislações Federais de Saúde Pública: Lei Federal nº 8.080/1990. Portaria Federal nº 2.436/2017. Lei Federal nº 8.142/1990. Lei Federal nº 11.350/2006. Lei Federal nº 13.708/2018. Lei Federal nº 13.595/2018. Sistema Único de Saúde SUS: princípios fundamentais, diretrizes, atribuições e competências das esferas governamentais do SUS. Organização da Atenção Básica no SUS. Atendimento individual e coletivo em relação à saúde pública e qualidade de vida. Prevenção de doenças: salubridade, vacinação, saneamento básico. Guia de Vigilância Epidemiológica - Covid-19. Ética e cidadania. Política Nacional de Atenção Básica: Programa Bolsa Família e Cadastro Único. Atribuições e Competências do Agente Comunitário de Saúde. Ferramentas de trabalho do Agente Comunitário de Saúde. O trabalho do Agente Comunitário de Saúde: visitas domiciliares; atualização de cadastro da família e de domicílio; conhecimento de território; noções de ética e cidadania; ações de educação em saúde na Estratégia de Saúde da Família; participação do Agente Comunitário de Saúde em atividades coletivas."
+    },
+    {
+      "codigo": 311,
+      "nome": "Agente de Vigilância Epidemiológica",
+      "nivel": "medio",
+      "vagas": 7,
+      "vagasTexto": "07 (06 ampla, 01 PcD)",
+      "salario": "R$ 3.242,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo. Ter concluído, com aproveitamento, curso de formação inicial, com carga horária mínima de 40 horas. Carteira Nacional de Habilitação categoria \"A\" ou \"B\" ou \"AB\"."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "endemias",
+        "vigilancia_saude"
+      ],
+      "especificos": "Constituição da República Federativa do Brasil (com as Emendas Constitucionais): Art.196 a 200. Legislações Federais de Saúde Pública: Lei Federal nº 8.080/1990. Portaria Federal nº 2.436/2017. Lei Federal nº 8.142/1990. Lei Federal nº 11.350/2006. Lei Federal nº 13.708/2018. Lei Federal nº 13.595/2018. Sistema Único de Saúde SUS: princípios fundamentais, diretrizes, atribuições e competências das esferas governamentais do SUS. Promoção e proteção da saúde. Política Nacional de Atenção Básica. História e Evolução da Profissão de ACE. Atribuições do Agente de Combate a Endemias. Vigilância em Saúde. Conhecimentos Básicos: Raiva, Esquistossomose, Doença de Chagas, Dengue, Febre Amarela, Febre Maculosa, Influenza, Chikungunya, Zika Vírus, Leptospirose, Leishmaniose: Tegumentar e Visceral e Malária, COVID-19. Doenças contagiosas: agente etiológico, reservatório, hospedeiro, de modo de transmissão, sintomas e medidas de controle."
+    },
+    {
+      "codigo": 312,
+      "nome": "Atendente de ESF",
+      "nivel": "medio",
+      "vagas": 2,
+      "vagasTexto": "02 (02 ampla, 00 PcD)",
+      "salario": "R$ 1.745,62",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo e conhecimentos básicos de informática."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "Atendimento ao público, atendimento telefônico, identificação e classificação de correspondência, atitudes e comportamentos adequados, práticas de relacionamento interpessoal, elaboração de correspondências e ofícios, práticas e comportamentos higiênicos, de conduta, apresentação pessoal e etiqueta. Redações oficiais. Organização do local de trabalho. Controle de agenda e protocolos."
+    },
+    {
+      "codigo": 313,
+      "nome": "Auxiliar Administrativo",
+      "nivel": "medio",
+      "vagas": 10,
+      "vagasTexto": "10 (09 ampla, 01 PcD)",
+      "salario": "R$ 1.745,62",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo e conhecimentos básicos de informática."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "Conhecimentos gerais de Administração Pública: Constituição da República Federativa do Brasil: Título III - Da Organização do Estado, Capítulo VII - Da Administração Pública, especialmente os arts. 37 a 41, e atualizações posteriores. Lei de Licitações e Contratos Administrativos - Lei Federal nº 14.133/2021, e atualizações. Noções de arquivo. Departamentalização e Descentralização. Habilidades interpessoais. Atendimento do cidadão. Diversidade. Atitudes no trabalho. Satisfação no trabalho. Trabalho em grupo. Trabalho em equipe. Comunicação interpessoal e organizacional. Conflito. Negociação. Estrutura Organizacional. Formulários. Análise e distribuição do trabalho. Manuais de organização. Redação de documentos oficiais e textos empresariais. Administração Pública. Almoxarifado e gestão de estoques."
+    },
+    {
+      "codigo": 314,
+      "nome": "Fiscal Municipal de Obras",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 2.660,88",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo e conhecimentos básicos de informática."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "fiscal_obras"
+      ],
+      "especificos": "Fiscalização de Obras Públicas. Canteiro de Obras Noções de Segurança e Higiene do Trabalho. Equipamentos de Proteção Individual - (EPI). Equipamentos de Proteção Coletiva - (EPC). Noções de arquitetura, urbanismo e topografia. Leitura e interpretação de projetos de arquitetura. Materiais de construção e sua aplicação. Orçamento e cálculo de materiais. Processos Construtivos. Instalações hidrossanitárias. Instalações elétricas. Obras de infraestrutura. Conceito de Desenvolvimento Sustentável. Planejamento urbano. Ocupação do uso do solo e zoneamento. Controle e verificação de obras, loteamentos, calçamentos e logradouros públicos quanto ao cumprimento das normas urbanísticas ou de proteção ao patrimônio público, aplicando as sanções fiscais previstas na legislação vigentes. Fiscalização de forma preventiva e corretiva verificando a regularidade quanto aos parâmetros urbanísticos e de licenciamento. Licenciamento de obras públicas e particulares. Levantamento e avaliação de impactos ambientais. Conceitos de georreferenciamento e registro imobiliário. Vistoria e elaboração de relatórios e pareceres. Normas de proteção, conservação e melhoria do meio ambiente aplicáveis à Administração Municipal: Política Nacional do Meio Ambiente - Lei Federal nº 6.938, de 31 de agosto de 1981, e atualizações; Lei Federal nº 9.605, de 12 de fevereiro de 1998, e atualizações. Legislações Municipais: Plano Diretor - Lei Municipal nº 102/2017, e atualizações. Parcelamento do Solo Urbano - Lei Municipal nº 923/2000, e atualizações; Código de Obras - Lei Municipal nº 175/2023, e atualizações; Código de Posturas - Lei Municipal nº 834/1998, e atualizações; Lei de Regularização de Edificações - Lei Municipal nº 1.812/2023, e atualizações; Política Municipal do Meio Ambiente - Lei Municipal nº 1.403/2014, e atualizações."
+    },
+    {
+      "codigo": 315,
+      "nome": "Fiscal Municipal de Posturas",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 2.660,88",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo e conhecimentos básicos de informática."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "fiscal_obras"
+      ],
+      "especificos": "Legislação urbanística e ambiental aplicável à Administração Pública Municipal: Estatuto da Cidade - Lei Federal nº 10.257, de 10 de julho de 2001, e atualizações; Lei Federal nº 6.766, de 19 de dezembro de 1979, e atualizações; Política Nacional do Meio Ambiente - Lei Federal nº 6.938, de 31 de agosto de 1981, e atualizações; Lei Federal nº 9.605, de 12 de fevereiro de 1998, e atualizações. Desenvolvimento sustentável e planejamento urbano. Noções de ocupação e uso do solo e zoneamento. Noções de licenciamento de obras e atividades. Procedimentos administrativos relacionados a obras, loteamentos, calçamentos e logradouros públicos. Atendimento e orientação ao cidadão em demandas relacionadas à legislação urbana. Recebimento, conferência, organização e tramitação de documentos e requerimentos administrativos. Noções de fiscalização e controle administrativo. Vistorias e diligências: finalidade e procedimentos administrativos. Elaboração de relatórios, informações, registros e expedientes administrativos. Noções de georreferenciamento e registro imobiliário aplicadas às rotinas administrativas. Normas de proteção, conservação e melhoria do meio ambiente aplicáveis à Administração Municipal. Legislações Municipais: Plano Diretor - Lei Municipal nº 102/2017, e atualizações. Parcelamento do Solo Urbano - Lei Municipal nº 923/2000, e atualizações; Código de Obras - Lei Municipal nº 175/2023, e atualizações; Código de Posturas - Lei Municipal nº 834/1998, e atualizações; Lei de Regularização de Edificações - Lei Municipal nº 1.812/2023, e atualizações; Política Municipal do Meio Ambiente - Lei Municipal nº 1.403/2014, e atualizações."
+    },
+    {
+      "codigo": 316,
+      "nome": "Fiscal Municipal de Tributação",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 2.660,88",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo e conhecimentos básicos de informática."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "fiscal_tributos"
+      ],
+      "especificos": "Noções de Contabilidade Pública: Conceito, objeto, finalidade e campo de aplicação. Estágios da receita e da despesa pública. NBC TSP - Estrutura Conceitual. Tributos de competência do Município. Finanças Municipais: atividade financeira estatal, receita, rendas municipais e preços públicos. A estrutura tributária municipal: impostos, taxas, contribuição de melhoria. Código Tributário Nacional. Impostos e taxas. ISSQN, IPTU, ITBI, Contribuição para Custeio de Iluminação Pública. Fator Gerador. Cadastro Imobiliário. Imunidade e Isenção tributária. Noções básicas de licitações e contratos administrativos (Lei Federal nº 14.133/2021, e atualizações). Ética profissional. Lei Orgânica do Município. Código Tributário do Município - Lei Municipal nº 924/2000, e atualizações."
+    },
+    {
+      "codigo": 317,
+      "nome": "Orientador Social",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 3.015,51",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "social_juridico",
+      "profissoes": [
+        "educador_social"
+      ],
+      "especificos": "Cidadania. Direito Social. Seguridade Social. Democracia. Participação social. Proteção Social. Trabalho Social com Famílias. Fortalecimento de Vínculos. Rede Socioassistencial. Socioeducativo. Direitos Sociais. Lei Orgânica da Assistência Social - LOAS. Política Nacional de Assistência Social - PNAS /SUAS, e resolução CNAS nº 9 de 15/04/2014. Estatuto da Criança e do Adolescente - ECA (Lei Federal nº 8.069/1990, e atualizações). Programa Nacional de Inclusão de Jovens - Pro Jovem. Política Nacional da Pessoa Idosa - PNI. Estatuto da Pessoa Idosa (Lei Federal nº 10.741/2003, e atualizações). Política Nacional de Saúde da Pessoa com Deficiência. Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei Federal nº 13.146/2015, e atualizações). Política Nacional de Saúde/SUS. Política Nacional para a População em Situação de Rua. Lei Maria da Penha. Apropriação teórica e prática do projeto ético-político-profissional da Assistência Social."
+    },
+    {
+      "codigo": 318,
+      "nome": "Técnico Desportivo",
+      "nivel": "medio",
+      "vagas": 2,
+      "vagasTexto": "02 (02 ampla, 00 PcD)",
+      "salario": "R$ 1.745,62",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo e conhecimentos básicos de informática."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "educacao",
+      "profissoes": [
+        "educacao_fisica"
+      ],
+      "especificos": "Benefícios da prática de esportes. Contextualização sóciocultural da prática desportiva. Desenvolvimento motor e aprendizagem motora. Corporeidade e motricidade; Atividade física, saúde e qualidade de vida. Políticas Públicas (lazer e esporte). Atividades de recreação e lazer. Esportes coletivos e individuais; Atividades rítmicas e expressivas; Metodologia do treinamento desportivo. Compreensão do desenvolvimento motor. Legislação esportiva. Lesões esportivas. Segurança Esportiva. Treinamento desportivo. Primeiros. Conhecimento sobre Aptidão Física. Influência das Atividades Físicas e Recreativas na Melhoria da Qualidade de Vida. Esportes (regras oficiais), Atividade motora adaptada; Cinesiologia; Fisiologia do exercício; Cineantropometria; Atividades físicas para grupos especiais; Treinamento físico e desportivo; Socorros e urgências em esportes e lazer; Planejamento e prescrição da atividade física; Benefícios da prática de esportes; Contextualização sóciocultural da prática desportiva; Políticas Públicas (lazer e esporte)."
+    },
+    {
+      "codigo": 401,
+      "nome": "Projetista",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 3.771,02",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo e curso Técnico em projetos relacionados à Engenharia Civil, tais como Técnico em Edificações, Técnico Desenhista e Técnico Projetista, e conhecimentos básicos de informática."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "engenharia_civil"
+      ],
+      "especificos": "Desenho Técnico: Normas fundamentais do desenho técnico. Leitura e interpretação de desenhos técnicos. Escalas gráficas e numéricas. Cotagem e dimensionamento. Formatos de papel e padronização de desenhos. Simbologia técnica. Representação gráfica de elementos construtivos. Cortes, fachadas, plantas e detalhes construtivos. Perspectivas e projeções ortogonais. Normas técnicas da Associação Brasileira de Normas Técnicas (ABNT) aplicáveis ao desenho técnico. Desenho Arquitetônico: Leitura e interpretação de projetos arquitetônicos. Plantas baixas. Cortes e fachadas. Implantação e locação de edificações. Detalhamento arquitetônico. Especificações técnicas. Compatibilização de projetos. Representação gráfica conforme normas técnicas. Desenho de Engenharia Civil: Projetos de infraestrutura urbana. Projetos de drenagem. Projetos de pavimentação. Projetos de saneamento básico. Projetos estruturais. Interpretação de memoriais descritivos. Especificações e detalhamentos técnicos. Topografia Aplicada: Conceitos básicos de topografia. Levantamentos topográficos. Levantamentos planimétricos e altimétricos. Levantamentos planialtimétricos. Curvas de nível. Coordenadas e sistemas de referência. Cálculo de áreas e volumes. Leitura e interpretação de mapas e plantas topográficas. Geometria Aplicada ao Desenho Técnico: Geometria plana. Geometria espacial. Ângulos e escalas. Áreas e volumes. Razões e proporções. Cálculos aplicados à elaboração de projetos. Informática Aplicada ao Projeto: Sistemas operacionais Windows. Organização e gerenciamento de arquivos digitais. Internet e correio eletrônico. Pacote Microsoft Office e LibreOffice. Utilização de planilhas eletrônicas para cálculos e levantamentos técnicos. Segurança da informação. AutoCAD e Ferramentas CAD: Conceitos e ambiente de trabalho. Configuração de desenhos. Sistemas de coordenadas. Criação e edição de desenhos. Camadas (Layers). Blocos e bibliotecas. Cotagem. Impressão e plotagem. Configuração de escalas. Model Space e Paper Space. Referências externas. Padronização de projetos. Aplicações do AutoCAD em projetos arquitetônicos e de engenharia. Softwares de Modelagem e Projetos: Conceitos de modelagem digital. Noções de BIM (Building Information Modeling). Compatibilização de projetos. Utilização de softwares gráficos aplicados à engenharia e arquitetura. Integração de projetos multidisciplinares. Materiais de Construção: Características e propriedades dos materiais de construção. Concreto, aço, madeira, cerâmica e materiais de acabamento. Aplicações e especificações técnicas. Leitura de catálogos e fichas técnicas. Noções de Construção Civil: Etapas de execução de obras. Serviços preliminares. Fundações. Estruturas. Alvenaria. Coberturas. Instalações prediais. Acabamentos. Fiscalização básica de obras. Normas Técnicas Aplicadas a Projetos: Normas da ABNT aplicáveis ao desenho técnico, arquitetura, engenharia e acessibilidade. Padronização de documentos técnicos. Elaboração e interpretação de memoriais descritivos. Controle de qualidade em projetos. Acessibilidade: Conceitos de acessibilidade. Normas técnicas de acessibilidade. Acessibilidade em edificações e espaços públicos. Desenho universal. Dimensionamento de elementos acessíveis. Meio Ambiente e Sustentabilidade: Sustentabilidade na construção civil. Gestão de resíduos da construção. Licenciamento ambiental. Conservação dos recursos naturais. Eficiência energética em edificações. Administração Pública: Princípios constitucionais da Administração Pública. Organização administrativa municipal. Poderes e deveres do servidor público. Responsabilidade do agente público. Atendimento ao cidadão. Ética no Serviço Público: Ética profissional. Conduta funcional. Deveres e responsabilidades do servidor. Sigilo profissional. Relacionamento interpessoal no ambiente de trabalho. Segurança do Trabalho Aplicada à Construção Civil: Conceitos básicos de segurança do trabalho. Prevenção de acidentes. Equipamentos de Proteção Individual (EPIs). Equipamentos de Proteção Coletiva (EPCs). Noções das Normas Regulamentadoras aplicáveis à construção civil. Legislações Municipais: Plano Diretor - Lei Municipal nº 102/2017, e atualizações. Parcelamento do Solo Urbano - Lei Municipal nº 923/2000, e atualizações; Código de Obras - Lei Municipal nº 175/2023, e atualizações; Código de Posturas - Lei Municipal nº 834/1998, e atualizações; Lei de Regularização de Edificações - Lei Municipal nº 1.812/2023, e atualizações. Demais normas municipais relacionadas à elaboração e aprovação de projetos."
+    },
+    {
+      "codigo": 402,
+      "nome": "Técnico de Enfermagem",
+      "nivel": "tecnico",
+      "vagas": 7,
+      "vagasTexto": "07 (06 ampla, 01 PcD)",
+      "salario": "R$ 2.261,57",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo, curso de Técnico em Enfermagem e registro no respectivo Conselho de Classe."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "tecnico_enfermagem"
+      ],
+      "especificos": "Legislação profissional: Código de Ética e Exercício da Profissão. Lei do exercício profissional. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) - princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde. Cuidados de Enfermagem: Sinais vitais. Semiologia e Semiotécnica de Enfermagem. Preparo, administração e cálculos de medicamentos. Vacinação e calendário vacinal. Cuidados com feridas, suturas, primeiros socorros: dados vitais, oxigenoterapia, sondagem gástrica, vesical, lavagem intestinal, gástrica, aplicações quentes e frias, massagens, observações de sinais e sintomas. Cuidados com o recém-nascido e prematuro, patologias do recém-nascido, noções de crescimento e desenvolvimento, assistência de enfermagem nas FVAS e nas IRAS, terapia de reintegração oral, assistência à criança desidratada e à criança desnutrida, parasitoses, doenças transmissíveis comuns na infância. Cuidados com o adulto, patologias crónicas, hipertensão arterial sistémica, diabetes, noções sobre oncologia, assistência à saúde do trabalhador (principalmente doenças profissionais). Biossegurança. Segurança do Paciente."
+    },
+    {
+      "codigo": 403,
+      "nome": "Técnico em Informática",
+      "nivel": "tecnico",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 1.999,46",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo e curso de Técnico em Informática."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "ti"
+      ],
+      "especificos": "Conhecimentos Fundamentais em Computação: Hardware: noções básicas sobre partes de um computador, incluindo noções básicas sobre processador, memórias e periféricos, bem como uma visão geral sobre os tipos de periféricos existentes. Algoritmos e lógica de programação: introdução ao pseudocódigo e à álgebra booleana, juntamente com as noções básicas sobre estruturas de dados, como arranjos (arrays), listas, filas, pilhas, árvores e grafos, além de abordar algoritmos de busca. Organização e manutenção de computadores: noções básicas sobre instalação e configuração de periféricos, bem como compartilhamento em rede de periféricos. Banco de dados: introdução aos bancos de dados relacionais e operações em banco de dados através de SQL, acompanhado de noções básicas de modelagem usando diagramas ER. Sistemas operacionais: discussão sobre particionamento de discos rígidos, instalação de múltiplos sistemas em uma máquina, criação e atualização de contas de usuários, gerenciamento de permissões e comandos básicos de administração em sistemas Linux. Redes de computadores: noções básicas sobre protocolos de comunicação, detalhes sobre a pilha TCP/IP (incluindo IPV4 e IPV6), abordagem de redes locais, redes sem fio, redes virtuais (VLAN), servidor de nomes de domínio (DNS) e introdução aos conceitos fundamentais de firewall. Legislação em Segurança da Informação: explanação sobre a Lei Geral de Proteção de Dados (LGPD) e o Marco Civil da Internet (Lei Federal nº 12.965/2014) e seus aspectos básicos."
+    },
+    {
+      "codigo": 404,
+      "nome": "Técnico em Meio Ambiente",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 3.015,66",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio Completo e curso de Técnico em Meio Ambiente com diploma ou certificado expedido de acordo com a legislação e registrado pelo órgão competente; conhecimentos básicos de informática."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "meio_ambiente"
+      ],
+      "especificos": "Geoprocessamento e sensoriamento remoto: Noções de Sistemas de Informação Geográfica (SIG), cartografia, sistemas de coordenadas, escalas, projeções e georreferenciamento. Sistemas sensores, imagens de radar, multiespectrais e multitemporais. Conceitos de pixel e resoluções espacial, espectral, temporal e radiométrica. Interpretação de imagens e produtos cartográficos e aplicações no planejamento territorial, monitoramento ambiental, uso e ocupação do solo e identificação de alterações na cobertura vegetal e nos recursos naturais. Ecologia geral e aplicada: Conceitos de ecologia, ecossistemas, biomas brasileiros, biodiversidade, habitats e nichos ecológicos. Cadeias e teias alimentares, níveis tróficos, fluxo de energia, ciclos biogeoquímicos, sucessão ecológica, dinâmica de populações e relações ecológicas. Conservação da biodiversidade, espécies ameaçadas e exóticas invasoras, fragmentação de habitats, serviços ecossistêmicos e recuperação de áreas degradadas. Energias renováveis (solar, eólica, hídrica, geotérmica e bioenergia) e seus aspectos ambientais. Recursos hídricos, meteorologia e climatologia: Ciclo hidrológico, balanço hídrico, precipitação, evaporação, evapotranspiração, infiltração e escoamento superficial. Bacias hidrográficas, águas superficiais e subterrâneas, aquíferos, nascentes, vazão, erosão, transporte de sedimentos e noções de hidráulica. Fundamentos de meteorologia e climatologia, variabilidade e mudanças climáticas e eventos extremos. Usos múltiplos da água, conservação de mananciais, enquadramento dos corpos d’água, outorga e instrumentos de gestão dos recursos hídricos. Controle da poluição e monitoramento ambiental: Conceitos, fontes, tipos e efeitos da poluição hídrica, atmosférica e do solo. Parâmetros físicos, químicos e biológicos de qualidade da água e de efluentes. Noções de amostragem, coleta, preservação e análise de amostras ambientais. Emissões atmosféricas, material particulado, gases, odores e ruído ambiental. Prevenção e controle da poluição, tratamento de água, esgotos sanitários e efluentes líquidos, controle da contaminação do solo e das águas subterrâneas e medidas preventivas, corretivas e mitigadoras. Saneamento ambiental: Componentes do saneamento básico. Sistemas de abastecimento de água: captação, tratamento, reservação e distribuição. Sistemas de esgotamento sanitário: coleta, transporte, tratamento e disposição final. Manejo de águas pluviais, micro drenagem, macrodrenagem, alagamentos e inundações. Limpeza urbana e manejo de resíduos sólidos. Relações entre saneamento, saúde pública e qualidade ambiental. Vigilância da qualidade da água para consumo humano. Resíduos sólidos: Classificação e caracterização dos resíduos. Prevenção e redução da geração, reutilização, reciclagem, tratamento e disposição final ambientalmente adequada dos rejeitos. Segregação, acondicionamento, coleta, transporte, armazenamento, destinação e disposição final. Coleta seletiva, logística reversa, responsabilidade compartilhada e economia circular. Plano de Gerenciamento de Resíduos Sólidos (PGRS). Resíduos perigosos, da construção civil, de serviços de saúde e sujeitos a sistemas específicos de gerenciamento. Áreas contaminadas e passivos ambientais decorrentes da disposição inadequada. Planejamento e gestão ambiental: Política Nacional do Meio Ambiente: princípios, objetivos e instrumentos. Sistema Nacional do Meio Ambiente (Sisnama) e competências dos órgãos ambientais. Planejamento ambiental, zoneamento e ordenamento territorial. Aspectos e impactos ambientais, avaliação de impactos, estudos ambientais, medidas preventivas, mitigadoras e compensatórias e programas de monitoramento. Auditoria ambiental, indicadores, gestão de riscos, prevenção de danos, recuperação de áreas degradadas, valoração e reparação de danos ambientais. Sistema Nacional de Unidades de Conservação da Natureza (SNUC), categorias, zonas de amortecimento e planos de manejo. Licenciamento e fiscalização ambiental: Conceitos, objetivos, etapas e procedimentos do licenciamento ambiental. Competências administrativas dos entes federativos. Lei Federal nº 15.190/2025 (Lei Geral do Licenciamento Ambiental), em sua redação vigente, e Lei Complementar Federal nº 140/2011. Licenças, autorizações, estudos e documentos ambientais. Avaliação de Impacto Ambiental, Estudo de Impacto Ambiental (EIA), Relatório de Impacto Ambiental (RIMA) e demais estudos ambientais. Condicionantes e monitoramento das licenças. Fiscalização ambiental, infrações administrativas, autos de infração, sanções, medidas preventivas e corretivas, responsabilidade e reparação de danos ambientais. Termo de Ajustamento de Conduta (TAC), participação pública e transparência. Conservação e recuperação ambiental: Proteção de nascentes, matas ciliares, áreas de preservação permanente e demais áreas protegidas. Conservação do solo e da água, processos erosivos, assoreamento e desertificação. Recuperação de áreas degradadas, revegetação, restauração ecológica e controle de espécies exóticas invasoras. Prevenção e controle de queimadas e incêndios florestais. Proteção da fauna, da flora e da biodiversidade. Defesa civil, riscos e desastres ambientais: Conceitos de ameaça, exposição, vulnerabilidade, risco e desastre. Prevenção, mitigação, preparação, resposta e recuperação. Inundações, enxurradas, alagamentos, movimentos de massa, secas, incêndios florestais e outros eventos adversos. Monitoramento de áreas de risco, sistemas de alerta, medidas preventivas e atuação integrada com os órgãos competentes. Política Nacional de Proteção e Defesa Civil (Lei Federal nº 12.608/2012) e atualizações. Educação ambiental: Princípios, objetivos, fundamentos e práticas. Política Nacional de Educação Ambiental (Lei Federal nº 9.795/1999) e regulamentação aplicável. Educação ambiental formal e não formal, sensibilização, mobilização e participação social. Elaboração e execução de ações, campanhas e projetos. Consumo consciente, redução de resíduos, conservação da água, proteção da biodiversidade e cidadania ambiental. Meio ambiente, sustentabilidade e economia ambiental: Desenvolvimento sustentável e dimensões ambiental, social e econômica da sustentabilidade. Objetivos de Desenvolvimento Sustentável (ODS). Economia ambiental e ecológica, externalidades, custos e danos ambientais, instrumentos econômicos de política ambiental, pagamento por serviços ambientais e economia circular. Mudanças climáticas, mitigação e adaptação, eficiência energética, energias renováveis e padrões sustentáveis de produção e consumo. Conferências ambientais internacionais, acordos multilaterais e compromissos relativos à biodiversidade, ao clima e ao desenvolvimento sustentável. Sistemas de gestão ambiental e normas técnicas: Fundamentos e elementos dos Sistemas de Gestão Ambiental (SGA). Política ambiental, identificação de aspectos e avaliação de impactos, obrigações de conformidade, objetivos, metas, controles operacionais, monitoramento, auditoria e melhoria contínua. Gestão de riscos e desempenho ambiental. Noções das normas ABNT NBR ISO 14001 (requisitos para sistemas de gestão ambiental), ABNT NBR ISO 14004 (diretrizes para implementação de sistemas de gestão ambiental) e ABNT NBR ISO 19011 (diretrizes para auditoria de sistemas de gestão), consideradas as versões vigentes. Legislação Ambiental: Âmbito Federal: Constituição Federal de 1988, especialmente o art. 225. Política Nacional do Meio Ambiente (Lei Federal nº 6.938/1981 e atualizações). Política Nacional de Recursos Hídricos (Lei Federal nº 9.433/1997 e atualizações). Lei de Crimes Ambientais (Lei Federal nº 9.605/1998 e regulamentação aplicável). Sistema Nacional de Unidades de Conservação da Natureza (Lei Federal nº 9.985/2000 e atualizações). Código Florestal (Lei Federal nº 12.651/2012 e atualizações), especialmente áreas de preservação permanente, reserva legal e proteção da vegetação nativa. Política Nacional de Resíduos Sólidos (Lei Federal nº 12.305/2010 e atualizações). Política Nacional de Educação Ambiental (Lei Federal nº 9.795/1999 e atualizações). Lei Complementar Federal nº 140/2011 e atualizações. Legislação sobre proteção da vegetação nativa, biodiversidade, recursos hídricos e prevenção e controle da poluição, observadas as alterações e normas regulamentares aplicáveis. Âmbito Estadual: Lei Estadual nº 21.972/2016 e atualizações; Decreto Estadual nº 47.383/2018 e atualizações; Deliberação Normativa COPAM nº 217/2017 e atualizações. Âmbito Municipal: Política Municipal do Meio Ambiente (Lei Municipal nº 1.403/2014 e atualizações); Plano Diretor (Lei Municipal nº 102/2017 e atualizações)."
+    },
+    {
+      "codigo": 501,
+      "nome": "Arquiteto e Urbanista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 6.419,22",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Arquitetura, registro no respectivo Conselho de Classe e Carteira Nacional de Habilitação categoria \"B\"."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "arquitetura"
+      ],
+      "especificos": "História da arquitetura e do urbanismo. Patrimônio histórico e artístico. Projeto de Arquitetura: Teoria e prática do projeto arquitetônico, metodologia de projeto, partido arquitetônico e suas condicionantes, implantação e análise do terreno e do entorno, estudo de acessos, fluxos e circulações. Etapas do projeto. Desenvolvimento e detalhamento de projeto arquitetônico, elaboração de memorial descritivo e especificações técnicas. Conforto ambiental, Iluminação e ventilação natural, insolação, luminotécnica, conforto acústico e térmico. Projeto paisagístico. Acessibilidade em edifícios. Eficiência energética, conservação de energia e sustentabilidade. Norma de desempenho. Planejamento e Urbanismo: Legislação ambiental e urbanística. Teoria da urbanização. Histórico do planejamento urbano. Planejamento físico e urbano com elaboração de planos diretores e recomendações de ocupação, manutenção e uso. Parcelamento de solo urbano. Projeto de implantação de infraestrutura de arruamento, equipamentos urbanos e sinalização viária. Terraplenagem. Sistema cartográfico e geoprocessamento. Requalificação Urbana. Desenvolvimento Sustentável. Coordenação e Gestão de Projetos: Processo de projeto e sua gestão. Coordenação, gerenciamento e compatibilização de projetos arquitetônicos e complementares. Análise e verificação de projetos submetidos à aprovação, incluindo a emissão de pareceres técnicos. Licitação de Obras Públicas: Normas. Elaboração do Termo de Referência e Projeto Básico. Gestão e Fiscalização de Contratos. Responsabilidade fiscal de contrato. Rescisão contratual. Gerenciamento, Planejamento e Controle de Obras: Planejamento, orçamento e composição de preços. Planilha orçamentária. Cronograma físico-financeiro. Curva “ABC”. Histograma de materiais. Histograma de pessoal. Acompanhamento de obras e medição de serviços. Análise e gerenciamento de contratos, projetos e obras. Técnicas Construtivas e Materiais de Construção: Serviços preliminares. Canteiro de obras. Características técnicas de materiais, especificações técnicas, aplicação, dimensionamento e detalhamento dos diversos processos e sistemas construtivos empregados na construção civil brasileira, incluindo fabricação, transporte e montagem e/ou execução in loco. Instalações Prediais: Instalações elétricas prediais. Instalações prediais hidrossanitárias e de prevenção e combate a incêndio e pânico. Instalações especiais. Planejamento e Urbanismo: Legislação urbanística e ambiental: Constituição Federal, arts. 182, 183 e 225; Estatuto da Cidade - Lei Federal nº 10.257, de 10 de julho de 2001, e atualizações; Lei Federal nº 6.766, de 19 de dezembro de 1979, e atualizações; Lei Federal nº 13.146, de 6 de julho de 2015, e atualizações, e NBR 9050 (acessibilidade); Política Nacional do Meio Ambiente - Lei Federal nº 6.938, de 31 de agosto de 1981, e atualizações; Lei Complementar nº 140, de 8 de dezembro de 2011, e atualizações; Lei Federal nº 15.190, de 8 de agosto de 2025 (licenciamento ambiental) e atualizações; Parcelamento do solo urbano - Lei Federal nº 6.766, de 19 de dezembro de 1979 e atualizações. Legislações Municipais: Plano Diretor - Lei Municipal nº 102/2017, e atualizações. Parcelamento do Solo Urbano - Lei Municipal nº 923/2000, e atualizações; Código de Obras - Lei Municipal nº 175/2023, e atualizações; Código de Posturas - Lei Municipal nº 834/1998, e atualizações; Lei de Regularização de Edificações - Lei Municipal nº 1.812/2023, e atualizações; Política Municipal do Meio Ambiente - Lei Municipal nº 1.403/2014, e atualizações."
+    },
+    {
+      "codigo": 502,
+      "nome": "Assistente Social (Assistência)",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 4.850,97",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Serviço Social, e registro no respectivo Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "social_juridico",
+      "profissoes": [
+        "servico_social"
+      ],
+      "especificos": "Planejamento Social. Código de Ética Profissional e Serviço Social (fundamentos). Serviço Social na Previdência. Regulamentação da Profissão de Assistente Social. Legislação da Saúde ligadas a Assistência e da Assistência Social. Política para Crianças e do Adolescentes. Política para Pessoas Idosas. Política para Pessoas com Necessidades Especiais. Instrumentalidade. Direitos Humanos. Sistema Nacional de Atendimento Socioeducativo. Norma Operacional Básica do SUAS - NOB/SUAS. Desafios da Gestão do SUAS nos Municípios. Vigilância Socioassistencial: Garantia do Caráter Público da Política de Assistência Social. Fundamentos ético-políticos e rumos teórico-metodológicos para fortalecer o Trabalho Social com Famílias na Política Nacional de Assistência Social. Serviço de Proteção e Atendimento Integral à Família e Serviço de Convivência e Fortalecimento de Vínculos. Serviço social e reforma sanitária. Serviço Social na Contemporaneidade: trabalho e formação profissional. Saúde mental e Serviço Social. Estatuto da Criança e do Adolescente - ECA (Lei Federal nº 8.069/1990, e atualizações). Política Nacional de Saúde da Pessoa com Deficiência. Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei Federal nº 13.146/2015, e atualizações). Estatuto da Pessoa Idosa (Lei Federal nº 10.741/2003, e atualizações). Política Nacional para a População em Situação de Rua. Lei Maria da Penha. Apropriação teórica e prática do projeto ético-políticoprofissional da Assistência Social."
+    },
+    {
+      "codigo": 503,
+      "nome": "Assistente Social (Saúde)",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 4.850,97",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Serviço Social, registro no respectivo Conselho de Classe e Carteira Nacional de Habilitação categoria \"A\" ou \"B\" ou \"AB\"."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "social_juridico",
+      "profissoes": [
+        "servico_social"
+      ],
+      "especificos": "Código de Ética profissional. Atuação profissional contemporânea. Política de saúde. SUS. Atuação do assistente social na política de saúde. Direitos das crianças, adolescentes e pessoas idosas. Conhecimento e atuação do Programa Saúde da Família. Estratégia Saúde da Família. Conhecimento e atuação na política de saúde mental. Intersetorialidade e interdisciplinaridade. Técnicas de educação e mobilização em saúde. Programa bolsa família, analise e recomendação de oxigenoterapia. Realizar estratégias para identificar e abordar problemas vinculados à violência, ao abuso de álcool e a outras drogas. Estatuto da Criança e do Adolescente - ECA (Lei Federal nº 8.069/1990, e atualizações). Política Nacional de Saúde da Pessoa com Deficiência. Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei Federal nº 13.146/2015, e atualizações). Estatuto da Pessoa Idosa (Lei Federal nº 10.741/2003, e atualizações). Política Nacional para a População em Situação de Rua. Lei Maria da Penha"
+    },
+    {
+      "codigo": 504,
+      "nome": "Enfermeiro",
+      "nivel": "superior",
+      "vagas": 4,
+      "vagasTexto": "04 (04 ampla, 00 PcD)",
+      "salario": "R$ 4.850,97",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Enfermagem, registro no respectivo Conselho de Classe e Carteira Nacional de Habilitação categoria \"A\" ou \"B\" ou \"AB\"."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "enfermagem"
+      ],
+      "especificos": "Legislação do SUS e legislação profissional de Enfermagem: Constituição Federal de 1988, Título VIII, especialmente os arts. 194 a 200. Lei Federal nº 8.080/1990 e atualizações. Lei Federal nº 8.142/1990 e atualizações. Decreto Federal nº 7.508/2011 e atualizações. Lei Complementar Federal nº 141/2012. Lei Federal nº 7.498/1986 e Decreto Federal nº 94.406/1987, relativos ao exercício profissional da Enfermagem. Código de Ética dos Profissionais de Enfermagem, aprovado pela Resolução Cofen nº 564/2017. Resolução Cofen nº 736/2024, relativa à implementação do Processo de Enfermagem. Política Nacional de Humanização (PNH). Política Nacional de Atenção Básica (PNAB), aprovada pela Portaria GM/MS nº 2.436/2017 e consolidada na Portaria de Consolidação GM/MS nº 2/2017, observadas as alterações posteriores. Direitos, deveres, competências e responsabilidades legais e éticas do enfermeiro. Sistema Único de Saúde (SUS): Evolução histórica das políticas de saúde no Brasil e construção do SUS. Princípios e diretrizes: universalidade, integralidade, equidade, descentralização, regionalização, hierarquização e participação social. Estrutura, organização, competências e responsabilidades dos entes federativos. Redes de Atenção à Saúde, níveis de atenção, referência e contrarreferência e regulação assistencial. Estrutura e funcionamento dos serviços e das instituições de saúde. Políticas públicas de saúde e programas do SUS. Planejamento, financiamento, gestão de recursos humanos, físicos, materiais e financeiros. Direitos dos usuários, participação e controle social. Ciência, tecnologia e inovação em saúde. Sistemas de informação, indicadores, avaliação e monitoramento das ações e dos serviços de saúde. Epidemiologia e vigilância em saúde: Conceitos fundamentais de epidemiologia. Transição demográfica e epidemiológica. Determinantes sociais da saúde. Indicadores de morbidade, mortalidade, incidência, prevalência e letalidade. Vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador. Doenças transmissíveis e doenças crônicas não transmissíveis. Notificação compulsória, investigação epidemiológica, identificação de surtos e epidemias, busca ativa e medidas de prevenção e controle. Sistemas de informação em saúde, incluindo SINAN, SIM, SINASC, SI-PNI e sistemas de informação da Atenção Primária à Saúde, observadas as denominações e funcionalidades vigentes. Análise e utilização de dados epidemiológicos para o planejamento e a avaliação das ações de saúde. Fundamentos e Processo de Enfermagem: Teorias e modelos de Enfermagem. Processo de Enfermagem: avaliação, diagnóstico, planejamento, implementação e evolução. Sistematização da Assistência de Enfermagem (SAE). Consulta de Enfermagem, anamnese, exame físico, semiologia, semiotécnica, raciocínio clínico e julgamento profissional. Identificação das necessidades de cuidado, planejamento das intervenções e avaliação dos resultados. Sinais vitais, avaliação da dor, nível de consciência, hidratação e estado geral. Registros de Enfermagem, prontuário físico e eletrônico, comunicação entre profissionais, continuidade assistencial e documentação das ações realizadas. Administração de medicamentos e procedimentos de Enfermagem: Princípios de farmacologia aplicados à Enfermagem. Preparo, diluição, reconstituição, cálculo de doses e velocidades de infusão. Vias de administração, compatibilidade, interações, contraindicações, reações adversas e prevenção de erros de medicação. Administração segura de medicamentos e soluções. Acesso venoso, coleta de amostras, oxigenoterapia, nebulização, aspiração de vias aéreas, sondagens gástrica, enteral e vesical, conforme indicação e competência profissional. Cuidados com cateteres, drenos e dispositivos. Lavagem intestinal, enemas e outros procedimentos, conforme indicação clínica, protocolos e normas aplicáveis. Aplicação de calor e frio, posicionamento, transporte e mobilização de pacientes. Primeiros socorros e atendimento inicial a situações agudas. Assistência de Enfermagem à saúde da criança e do adolescente: Crescimento e desenvolvimento infantil. Assistência ao recém-nascido, incluindo prematuro, e cuidados imediatos e continuados. Avaliação clínica, sinais de alerta e identificação de situações de risco. Aleitamento materno, alimentação complementar, avaliação nutricional, prevenção e identificação da desnutrição. Doenças prevalentes na infância, infecções respiratórias, doenças diarreicas, desidratação, febre, convulsões, parasitoses e doenças transmissíveis. Terapia de reidratação oral, assistência à criança desidratada e cuidados nas alterações nutricionais. Imunização, acompanhamento do desenvolvimento e prevenção de acidentes. Saúde do adolescente, saúde sexual e reprodutiva, saúde mental, prevenção de violências e identificação de situações de vulnerabilidade. Assistência de Enfermagem à saúde da mulher: Atenção integral à saúde da mulher. Planejamento reprodutivo e métodos contraceptivos. Assistência pré-natal, identificação de sinais de alerta na gestação, acompanhamento do puerpério e aleitamento materno. Cuidados à gestante, à puérpera e ao recém-nascido. Prevenção e rastreamento dos cânceres do colo do útero e de mama, conforme diretrizes vigentes. Climatério, menopausa, infecções sexualmente transmissíveis e prevenção de agravos. Reconhecimento de urgências e intercorrências obstétricas e ginecológicas. Acolhimento e assistência às mulheres em situação de violência, conforme os fluxos de atendimento e a legislação aplicável. Assistência de Enfermagem à saúde do adulto e da pessoa idosa: Avaliação integral e cuidados de Enfermagem nas diferentes fases da vida adulta e no envelhecimento. Doenças crônicas não transmissíveis, incluindo hipertensão arterial sistêmica, diabetes mellitus, doenças cardiovasculares, doenças respiratórias crônicas, doença renal crônica e obesidade. Prevenção de complicações, acompanhamento clínico, adesão ao tratamento e educação em saúde. Cuidados à pessoa com câncer e noções de oncologia. Avaliação funcional da pessoa idosa, prevenção de quedas, fragilidade, alterações cognitivas e riscos associados à polifarmácia. Assistência a pessoas com dependência funcional, condições crônicas complexas e necessidades de cuidados domiciliares. Doenças transmissíveis e infecto parasitárias: Epidemiologia, manifestações clínicas, prevenção, identificação, notificação e controle das doenças transmissíveis e infecto parasitárias. Tuberculose, hanseníase, hepatites virais, HIV/aids, sífilis e outras infecções sexualmente transmissíveis. Arboviroses, doenças imunopreveníveis, doenças de transmissão hídrica e alimentar, zoonoses, parasitoses e infecções respiratórias. Covid-19, influenza e outros vírus respiratórios de importância em saúde pública. Precauções, isolamento quando indicado, medidas de prevenção e controle, acompanhamento dos casos e investigação epidemiológica, conforme as normas vigentes. Imunização e Programa Nacional de Imunizações (PNI): Princípios, organização e funcionamento do PNI. Calendário Nacional de Vacinação, esquemas, indicações, contraindicações, precauções, doses, vias e intervalos de administração, conforme as normas vigentes. Rede de frio, armazenamento, conservação, transporte e controle de temperatura dos imunobiológicos. Administração segura de vacinas, registro das doses, busca ativa de faltosos e monitoramento da cobertura vacinal. Eventos Supostamente Atribuíveis à Vacinação ou Imunização (ESAVI), notificação e investigação. Vacinação de rotina, campanhas e estratégias especiais de imunização. Assistência de Enfermagem nas urgências e emergências: Avaliação inicial, identificação de sinais de gravidade, priorização do atendimento e estabilização inicial. Primeiros socorros, parada cardiorrespiratória, ressuscitação cardiopulmonar e suporte básico de vida. Emergências cardiovasculares, respiratórias, neurológicas e metabólicas. Choque, sepse, anafilaxia, convulsões, intoxicações, envenenamentos, traumas, queimaduras, hemorragias e acidentes com animais peçonhentos. Oxigenoterapia, monitoramento clínico, cuidados com vias aéreas, administração de medicamentos e encaminhamento conforme protocolos assistenciais. Preparação de materiais e equipamentos para atendimento emergencial. Feridas, curativos e integridade da pele: Anatomia e fisiologia da pele. Processo de cicatrização. Avaliação e classificação de feridas agudas e crônicas, feridas cirúrgicas, traumáticas, queimaduras e lesões por pressão. Técnicas de limpeza, curativos, coberturas e cuidados com a pele. Identificação de sinais de infecção, prevenção de complicações, avaliação da evolução e registro da assistência. Noções de suturas e assistência nos procedimentos de reparação de feridas, respeitadas as competências legais e os protocolos aplicáveis. Biossegurança e prevenção e controle de infecções: Precauções padrão e específicas, higiene das mãos, uso de equipamentos de proteção individual e coletiva e prevenção de acidentes com material biológico. Condutas após exposição ocupacional. Limpeza, desinfecção e esterilização de produtos para saúde. Processamento de materiais, gerenciamento de resíduos de serviços de saúde e prevenção de infecções relacionadas à assistência à saúde. Segurança na realização de procedimentos invasivos, administração de medicamentos e manipulação de materiais perfurocortantes. Segurança do paciente e gestão da qualidade: Princípios e práticas de segurança do paciente. Identificação correta, comunicação efetiva, segurança na prescrição, no uso e na administração de medicamentos. Prevenção de quedas, lesões por pressão, erros de medicação e outros incidentes. Gerenciamento de riscos, identificação, registro e notificação de incidentes e eventos adversos. Protocolos de segurança, indicadores de qualidade, auditoria, avaliação dos resultados e melhoria contínua da assistência. Humanização, ética e direitos dos usuários: Princípios e diretrizes da Política Nacional de Humanização. Acolhimento, escuta qualificada, comunicação terapêutica, vínculo e cuidado centrado na pessoa. Direitos dos usuários do SUS, respeito à autonomia, à dignidade, à privacidade e à diversidade. Sigilo profissional, confidencialidade, consentimento e registro das informações pertinentes. Ética nas decisões assistenciais, responsabilidade profissional, prevenção de discriminação e violência e atuação em equipe multiprofissional. Administração e gerenciamento em Enfermagem: Planejamento, organização, coordenação, supervisão e avaliação dos serviços e da assistência de Enfermagem. Liderança, comunicação, trabalho em equipe, gestão de conflitos e educação permanente. Organização do trabalho, distribuição de atividades e dimensionamento de pessoal conforme a legislação e as normas profissionais aplicáveis. Gestão de materiais, equipamentos, medicamentos e recursos assistenciais. Elaboração e acompanhamento de protocolos, rotinas, indicadores e relatórios. Gestão de riscos, auditoria, qualidade assistencial e melhoria contínua. Saúde do trabalhador. Relações entre trabalho e saúde: Riscos ocupacionais físicos, químicos, biológicos, ergonômicos e de acidentes. Doenças relacionadas ao trabalho e doenças profissionais. Prevenção de acidentes, exposição a agentes biológicos e agravos ocupacionais. Uso de equipamentos de proteção individual e coletiva, imunização dos trabalhadores da saúde e condutas após exposição ocupacional. Noções de saúde e segurança no trabalho, observadas as normas regulamentadoras aplicáveis. Cuidados paliativos e assistência integral: Princípios dos cuidados paliativos, controle da dor e de outros sintomas, conforto, dignidade e qualidade de vida. Avaliação das necessidades físicas, emocionais, sociais e familiares. Comunicação com pacientes e familiares, apoio aos cuidadores e planejamento compartilhado do cuidado. Assistência a pessoas com doenças ameaçadoras da vida, acompanhamento no fim da vida e suporte à família, respeitadas as preferências do paciente e os limites legais da atuação profissional."
+    },
+    {
+      "codigo": 505,
+      "nome": "Enfermeiro de ESF",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 9.699,35",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Enfermagem, registro no respectivo Conselho de Classe e Carteira Nacional de Habilitação categoria \"A\" ou \"B\" ou \"AB\"."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "enfermagem"
+      ],
+      "especificos": "Legislação do Sistema Único de Saúde (SUS) e legislação profissional de Enfermagem: Constituição Federal de 1988, Título VIII, Capítulo II, Seção II - Da Saúde, arts. 196 a 200, e disposições relativas à Seguridade Social. Lei Federal nº 8.080/1990 e atualizações. Lei Federal nº 8.142/1990 e atualizações. Decreto Federal nº 7.508/2011 e atualizações. Lei Complementar Federal nº 141/2012. Política Nacional de Atenção Básica (PNAB), aprovada pela Portaria GM/MS nº 2.436/2017 e consolidada na Portaria de Consolidação GM/MS nº 2/2017, consideradas as alterações posteriores. Lei Federal nº 7.498/1986 e Decreto Federal nº 94.406/1987, relativos ao exercício profissional da Enfermagem. Código de Ética dos Profissionais de Enfermagem, aprovado pela Resolução Cofen nº 564/2017. Resolução Cofen nº 736/2024, relativa à implementação do Processo de Enfermagem. Responsabilidades, competências, direitos, deveres e limites de atuação do enfermeiro. Legislação profissional complementar aplicável ao exercício da Enfermagem. Sistema Único de Saúde (SUS): Evolução histórica das políticas de saúde no Brasil e processo de construção do SUS. Princípios doutrinários e diretrizes organizativas do SUS: universalidade, integralidade, equidade, descentralização, regionalização, hierarquização e participação social. Organização, estrutura, competências e responsabilidades dos entes federativos. Redes de Atenção à Saúde (RAS), regiões de saúde, portas de entrada, referência e contrarreferência, continuidade e coordenação do cuidado. Organização e funcionamento dos serviços públicos de saúde. Política Nacional de Humanização (PNH). Direitos e deveres dos usuários do SUS. Participação e controle social, conselhos e conferências de saúde. Planejamento, financiamento, avaliação e monitoramento das ações e dos serviços de saúde. Gestão de recursos humanos, físicos, materiais e financeiros. Sistemas de informação e transformação digital em saúde. Atenção Primária à Saúde e Estratégia Saúde da Família: Fundamentos, atributos essenciais e derivados da Atenção Primária à Saúde. Organização, princípios, diretrizes, funcionamento e processo de trabalho da ESF. Territorialização, cadastramento, diagnóstico situacional, adscrição da população, identificação de vulnerabilidades e definição de prioridades. Planejamento local, programação das ações, acompanhamento de indicadores e avaliação dos resultados. Trabalho em equipe multiprofissional e interdisciplinar. Atribuições do enfermeiro na APS. Consulta de Enfermagem, acolhimento, escuta qualificada, classificação de necessidades, estratificação de risco, atendimento à demanda espontânea e acompanhamento programado. Visitas domiciliares, atendimento individual e coletivo, ações comunitárias, busca ativa e acompanhamento de usuários e famílias. Coordenação do cuidado, ordenação da rede, encaminhamento responsável e continuidade assistencial. Trabalho intersetorial, participação comunitária e educação permanente em saúde. Integração entre assistência, vigilância em saúde e promoção da saúde. Processo de Enfermagem, consulta e fundamentos da assistência: Teorias e fundamentos científicos da Enfermagem. Processo de Enfermagem: avaliação, diagnóstico, planejamento, implementação e evolução de Enfermagem. Coleta de dados, entrevista, exame físico, julgamento clínico, identificação de necessidades, planejamento e avaliação dos cuidados. Diagnósticos, resultados esperados, intervenções e registros de Enfermagem. Consulta de Enfermagem na Atenção Primária à Saúde. Prescrição de Enfermagem e responsabilidades privativas do enfermeiro, conforme a legislação profissional. Sistematização da Assistência de Enfermagem (SAE) e organização do trabalho profissional. Prontuário físico e eletrônico, documentação clínica, registros, sigilo profissional, confidencialidade e proteção dos dados dos usuários. Raciocínio clínico, protocolos assistenciais, segurança, qualidade e continuidade do cuidado. Assistência integral à saúde da criança e do adolescente: Crescimento e desenvolvimento infantil. Consulta de puericultura, avaliação do desenvolvimento neuropsicomotor, alimentação e nutrição, aleitamento materno, alimentação complementar e prevenção de agravos. Imunização e acompanhamento da situação vacinal. Triagem neonatal e acompanhamento de condições identificadas. Prevenção e manejo inicial de doenças prevalentes na infância, doenças diarreicas, infecções respiratórias, desidratação e problemas nutricionais. Acompanhamento de crianças com condições crônicas e necessidades especiais. Vigilância do desenvolvimento e identificação de sinais de alerta. Saúde do adolescente, puberdade, saúde sexual e reprodutiva, prevenção de infecções sexualmente transmissíveis, gravidez na adolescência, saúde mental, prevenção de violências e promoção de hábitos saudáveis. Saúde da mulher e atenção à saúde sexual e reprodutiva: Planejamento reprodutivo, métodos contraceptivos e aconselhamento. Assistência pré-natal de risco habitual, acompanhamento da gestação, identificação de sinais de alerta, encaminhamento oportuno e articulação com a rede de atenção materna e infantil. Puerpério, aleitamento materno e cuidados com a puérpera e o recém-nascido. Prevenção, rastreamento e acompanhamento dos cânceres do colo do útero e de mama, conforme as diretrizes vigentes. Climatério e menopausa. Prevenção e abordagem das infecções sexualmente transmissíveis. Atenção à violência contra a mulher, acolhimento, identificação de situações de risco e encaminhamento à rede de proteção. Direitos sexuais e reprodutivos e atenção integral à saúde da mulher. Saúde do adulto e da pessoa idosa: Avaliação integral, prevenção de agravos e acompanhamento longitudinal. Promoção de hábitos saudáveis e prevenção de fatores de risco. Envelhecimento saudável, avaliação funcional, prevenção de quedas, fragilidade, polifarmácia e identificação de vulnerabilidades. Atenção à saúde mental e às necessidades psicossociais. Prevenção, identificação e acompanhamento de doenças crônicas não transmissíveis, especialmente hipertensão arterial sistêmica, diabetes mellitus, doenças cardiovasculares, obesidade, doenças respiratórias crônicas e doença renal crônica. Adesão ao tratamento, acompanhamento clínico, autocuidado apoiado, educação em saúde e prevenção de complicações. Cuidados domiciliares, atenção às pessoas com dependência funcional, cuidados paliativos e articulação com os serviços da rede assistencial. Doenças transmissíveis e condições de interesse epidemiológico: Epidemiologia, cadeia de transmissão, prevenção, identificação, notificação, investigação e acompanhamento de doenças transmissíveis. Tuberculose, hanseníase, hepatites virais, HIV/aids, sífilis e outras infecções sexualmente transmissíveis. Arboviroses, incluindo dengue, chikungunya e Zika; doenças imunopreveníveis; infecções respiratórias; doenças de transmissão hídrica e alimentar; zoonoses e outras doenças de relevância epidemiológica. Busca ativa, identificação de contatos, adesão ao tratamento, acompanhamento de casos e medidas de prevenção e controle. Precauções, medidas de controle de infecções e orientação à comunidade. Notificação compulsória e atuação integrada com a vigilância epidemiológica. Vigilância em saúde e epidemiologia: Conceitos, objetivos e componentes da vigilância em saúde: vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador. Epidemiologia descritiva e analítica, indicadores de saúde, incidência, prevalência, mortalidade, letalidade e fatores de risco. Transição demográfica e epidemiológica. Determinantes sociais da saúde, distribuição dos agravos e identificação de populações vulneráveis. Investigação de surtos, epidemias e eventos de interesse em saúde pública. Notificação compulsória, investigação de casos, busca ativa, análise de dados e adoção de medidas de prevenção e controle. Sistemas de informação em saúde, incluindo SINAN, SIM, SINASC, SI-PNI e sistemas de informação da Atenção Primária à Saúde, como e-SUS APS e SISAB, observadas as denominações, funcionalidades e regras vigentes. Monitoramento de indicadores, planejamento e avaliação das ações de saúde. Programa Nacional de Imunizações (PNI): Princípios, objetivos, organização e funcionamento do PNI. Calendário Nacional de Vacinação, esquemas vacinais, indicações, contraindicações, precauções, intervalos, doses, vias de administração e grupos especiais, conforme as normas vigentes. Organização da sala de vacinação, rede de frio, conservação, armazenamento, transporte e controle de temperatura dos imunobiológicos. Administração segura de vacinas, registro das doses, aprazamento, busca ativa de faltosos e monitoramento da cobertura vacinal. Eventos Supostamente Atribuíveis à Vacinação ou Imunização (ESAVI), notificação, investigação e condutas pertinentes. Estratégias de vacinação, campanhas, vacinação extramuros e vacinação em situações especiais. Normas e procedimentos de imunização do Ministério da Saúde, consideradas suas atualizações. Urgência, emergência e cuidados críticos na Atenção Primária: Avaliação inicial, identificação de sinais de gravidade, priorização do atendimento e estabilização inicial. Suporte básico de vida, parada cardiorrespiratória, reconhecimento de emergências cardiovasculares, respiratórias e neurológicas, crises convulsivas, anafilaxia, hipoglicemia, hiperglicemia, intoxicações, traumas e outras situações agudas. Aferição e monitoramento de sinais vitais, avaliação clínica e identificação de deterioração. Administração segura de medicamentos e execução de procedimentos de Enfermagem compatíveis com as competências legais e os protocolos vigentes. Acionamento dos serviços de urgência, transferência responsável e continuidade do cuidado após a alta. Promoção da saúde, prevenção de doenças e educação em saúde: Promoção da saúde, prevenção de agravos, redução de riscos e incentivo ao autocuidado. Educação popular em saúde, comunicação efetiva, aconselhamento, grupos educativos e ações coletivas. Alimentação adequada e saudável, atividade física, prevenção do tabagismo e do uso prejudicial de álcool e outras drogas. Saúde mental, prevenção do suicídio e identificação de situações de sofrimento psíquico. Saúde ambiental, prevenção de acidentes, saúde sexual e reprodutiva e prevenção de violências. Elaboração, execução e avaliação de atividades educativas conforme as necessidades do território. Participação social, autonomia dos usuários e fortalecimento do vínculo entre equipe, famílias e comunidade. Biossegurança, prevenção de infecções e segurança do paciente: Precauções padrão e específicas, higiene das mãos, uso de equipamentos de proteção individual e coletiva, prevenção de acidentes com material biológico e condutas pós-exposição. Limpeza, desinfecção, esterilização e processamento de produtos para saúde, conforme a natureza da atividade e as normas aplicáveis. Gerenciamento de resíduos de serviços de saúde. Segurança na administração de medicamentos, identificação do paciente, prevenção de quedas, comunicação efetiva e registro de incidentes e eventos adversos. Gestão de riscos, cultura de segurança, qualidade assistencial e medidas de prevenção e controle de infecções relacionadas à assistência. Administração e gerenciamento em Enfermagem: Planejamento, organização, coordenação, supervisão e avaliação do trabalho da equipe de Enfermagem. Dimensionamento, distribuição e acompanhamento das atividades, conforme a legislação e as normas profissionais aplicáveis. Liderança, comunicação, trabalho em equipe, gestão de conflitos, educação permanente e avaliação de desempenho. Gestão de materiais, equipamentos, insumos, medicamentos e recursos disponíveis. Elaboração e acompanhamento de planos de ação, protocolos, rotinas, indicadores e relatórios. Gestão da qualidade, auditoria, melhoria contínua, monitoramento de metas e avaliação dos resultados assistenciais. Ética, responsabilidade técnica, registros profissionais e atuação conforme os limites legais de competência. Redes de Atenção à Saúde e linhas de cuidado: Organização e integração dos pontos de atenção. Atenção Primária como coordenadora do cuidado e ordenadora da rede. Referência e contrarreferência, regulação assistencial, acesso a consultas, exames e procedimentos especializados. Articulação com a atenção ambulatorial especializada, hospitalar, urgência e emergência, atenção domiciliar e serviços de reabilitação. Linhas de cuidado para condições crônicas, saúde materno-infantil, saúde mental, doenças transmissíveis e outras necessidades prioritárias. Continuidade do cuidado, transição entre serviços, comunicação interprofissional e acompanhamento dos usuários após encaminhamentos e internações. Humanização, equidade e cuidado centrado na pessoa: Princípios e diretrizes da Política Nacional de Humanização. Acolhimento, escuta qualificada, vínculo, responsabilização, autonomia e participação dos usuários. Integralidade do cuidado e respeito à dignidade, à diversidade e às diferenças socioculturais. Equidade no acesso aos serviços e atenção às populações em situação de vulnerabilidade. Comunicação acessível, confidencialidade, sigilo profissional e direitos dos usuários. Atendimento livre de discriminação, prevenção de violências e articulação com redes de proteção social. Cuidados paliativos e atenção domiciliar: Princípios dos cuidados paliativos, avaliação das necessidades físicas, emocionais, sociais e espirituais da pessoa e de sua família. Controle e alívio de sintomas, comunicação de notícias difíceis no âmbito das competências profissionais, planejamento compartilhado do cuidado e respeito às preferências do usuário. Apoio aos cuidadores, prevenção de complicações, cuidados no fim da vida e suporte à família durante o luto. Atenção domiciliar, avaliação do ambiente, planejamento das visitas, continuidade assistencial e articulação com os serviços da rede de atenção. Saúde do trabalhador e responsabilidade profissional: Riscos ocupacionais, prevenção de acidentes, exposição a agentes biológicos, químicos e físicos e medidas de proteção. Imunização dos trabalhadores da saúde e condutas diante de acidentes ocupacionais. Ética, sigilo, responsabilidade civil, ética e administrativa, exercício profissional dentro dos limites legais e registro adequado das ações de Enfermagem. Comunicação de incidentes, prevenção de danos e observância dos protocolos institucionais e das normas de saúde e segurança aplicáveis."
+    },
+    {
+      "codigo": 506,
+      "nome": "Engenheiro Ambiental",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 6.419,22",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Engenharia Ambiental, registro no respectivo Conselho de Classe e Carteira Nacional de Habilitação categoria \"B\"."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "meio_ambiente"
+      ],
+      "especificos": "Fundamentos de tecnologia ambiental. Noções gerais de ecologia. Conceito de Desenvolvimento Sustentável. Aspectos e impactos ambientais. Fluxos e balanços de massa e energia. Química ambiental. Poluição das águas. Parâmetros de qualidade das águas e de efluentes líquidos. Dispersão de poluentes no meio aquático. Tratamentos físicos, físico-químicos e biológicos. Gerenciamento de efluentes industriais e domésticos Poluição do ar. Parâmetros de qualidade do ar e de emissões atmosféricas. Dispersão de poluentes no ar. Remoção de material particulado, de gases e vapores. Poluição do solo. Caracterização e uso do solo. Caracterização dos resíduos sólidos. Gerenciamento de resíduos sólidos. Conservação de ecossistemas aquáticos e terrestres. Manejo e proteção de biomas. Gestão de florestas públicas. Unidades de conservação. Licenciamento ambiental. Definições e fases do licenciamento. Regulação, documentação, controle, fiscalização, competências dos licenciamentos, EIA/RIMA e RIA, licença prévia, licença de instalação, licença de operação, autos de infração e termo de ajustamento de conduta (TAC). Levantamento e avaliação de impactos ambientais. Ferramentas de gestão ambiental. Proteção e controle da qualidade ambiental. Inspeção e monitoramento ambiental. Compras públicas sustentáveis. Legislação ambiental. Normas. Políticas públicas afetas à regulação, gestão e ordenamento do uso e acesso aos recursos ambientais e melhoria da qualidade ambiental e uso sustentável dos recursos naturais. Economia Ambiental. Geoprocessamento e sensoriamento remoto. Conceitos básicos de Sistemas de Informação Geográfica (SIG). Sistemas de coordenadas e georreferenciamento. Sistemas de imageamento. Principais sistemas sensores, conceitos de pixel, resolução espacial, temporal e radiométrica. Imagens de radar, multiespectrais e multitemporais. Aplicações de sensoriamento remoto no planejamento, monitoramento e controle dos recursos naturais e das atividades antrópicas. Legislação ambiental: Âmbito federal: Constituição Federal, art. 225; Política Nacional do Meio Ambiente - Lei Federal nº 6.938, de 31 de agosto de 1981 e atualizações; Lei Complementar nº 140, de 8 de dezembro de 2011 e atualizações; Lei Geral do Licenciamento Ambiental - Lei Federal nº 15.190, de 8 de agosto de 2025 e atualizações; Lei Federal nº 9.605, de 12 de fevereiro de 1998 e atualizações, e Decreto nº 6.514, de 22 de julho de 2008 e atualizações; Código Florestal - Lei Federal nº 12.651, de 25 de maio de 2012 e atualizações; SNUC - Lei Federal nº 9.985, de 18 de julho de 2000 e atualizações; Política Nacional de Recursos Hídricos - Lei Federal nº 9.433, de 8 de janeiro de 1997 e atualizações; Política Nacional de Resíduos Sólidos - Lei Federal nº 12.305, de 2 de agosto de 2010 e atualizações; Lei Federal nº 11.445, de 5 de janeiro de 2007 e atualizações, com as alterações da Lei Federal nº 14.026, de 15 de julho de 2020 e atualizações; Lei Federal nº 9.795, de 27 de abril de 1999 e atualizações; Resoluções CONAMA nº 001, de 1986, e nº 237, de 1997 e atualizações. Âmbito estadual: Lei Estadual nº 21.972, de 21 de janeiro de 2016 e atualizações; Decreto Estadual nº 47.383, de 2 de março de 2018 e atualizações; Deliberação Normativa COPAM nº 217, de 6 de dezembro de 2017 e atualizações. Âmbito municipal: Âmbito municipal: Política Municipal do Meio Ambiente - Lei Municipal nº 1.403/2014, e atualizações; Plano Diretor - Lei Municipal nº 102/2017, e atualizações."
+    },
+    {
+      "codigo": 507,
+      "nome": "Engenheiro Civil",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 6.419,22",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Engenharia Civil, registro no respectivo Conselho de Classe e Carteira Nacional de Habilitação categoria \"B\"."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "engenharia_civil"
+      ],
+      "especificos": "Materiais e Estruturas: Resistência dos materiais. Mecânica dos sólidos. Análise estrutural. Dimensionamento, detalhamento e verificação de estruturas de concreto armado e protendido, estruturas metálicas e estruturas de madeira. Fundações superficiais e profundas. Contenções. Patologia das construções. Recuperação, reforço e manutenção de estruturas. Construção Civil: Tecnologia das construções. Materiais de construção civil. Sistemas construtivos. Controle tecnológico de materiais. Planejamento, gerenciamento, fiscalização, execução, acompanhamento e controle de obras. Segurança na construção civil. Controle de qualidade. Cronograma físicofinanceiro. Composição de custos. Curva ABC. Benefícios e Despesas Indiretas (BDI). Orçamento de obras. Sistemas oficiais de composição de custos, inclusive SINAPI e SICRO. Projetos de Engenharia: Elaboração, compatibilização, interpretação, análise e fiscalização de projetos arquitetônicos, estruturais, hidrossanitários, elétricos, preventivos contra incêndio, drenagem urbana, pavimentação, terraplenagem, infraestrutura urbana e obras de arte especiais. Instalações Prediais: Instalações hidráulicas, sanitárias, águas pluviais, combate a incêndio, instalações elétricas de baixa tensão e sistemas prediais. Topografia e Geoprocessamento: Levantamentos planimétricos e planialtimétricos. Locação de obras. Georreferenciamento. Sistemas de coordenadas. GNSS/GPS. Estação total. Desenho técnico e interpretação de projetos. Infraestrutura Urbana: Sistemas viários. Projeto geométrico de vias urbanas. Terraplenagem. Pavimentação. Drenagem urbana. Micro e macrodrenagem. Sistemas de abastecimento de água. Sistemas de esgotamento sanitário. Manejo de águas pluviais. Urbanismo: Parcelamento do solo urbano. Loteamentos. Desmembramentos. Planejamento urbano. Estatuto da Cidade. Mobilidade urbana. Regularização fundiária. Perícias e Avaliações: Perícias de engenharia. Inspeções prediais. Vistorias. Auditorias técnicas. Elaboração de laudos, pareceres e relatórios técnicos. Avaliação de imóveis urbanos e rurais. Desapropriações. Gestão Ambiental: Licenciamento ambiental. Estudos de impacto ambiental. Gestão de resíduos da construção civil. Sustentabilidade. Eficiência energética. Controle ambiental aplicado às obras civis. Legislação Aplicada: Lei Federal nº 14.133/2021 (Lei de Licitações e Contratos Administrativos) e atualizações. Lei Federal nº 6.766/1979 (Parcelamento do Solo Urbano) e atualizações. Lei Federal nº 10.257/2001 (Estatuto da Cidade) e atualizações. Lei Federal nº 11.445/2007 (Política Nacional de Saneamento Básico), com as alterações promovidas pela Lei Federal nº 14.026/2020, e atualizações. Lei Federal nº 12.305/2010 (Política Nacional de Resíduos Sólidos) e atualizações. Lei Federal nº 6.938/1981 (Política Nacional do Meio Ambiente) e atualizações. Lei Federal nº 12.608/2012 (Política Nacional de Proteção e Defesa Civil) e atualizações. Normas Técnicas: Normas Técnicas da ABNT, em suas versões vigentes, aplicáveis à Engenharia Civil, incluindo estruturas, fundações, acessibilidade, desempenho das edificações, instalações prediais, pavimentação, drenagem, saneamento, avaliações, perícias e segurança das edificações. Legislações Municipais: Plano Diretor - Lei Municipal nº 102/2017, e atualizações Parcelamento do Solo Urbano - Lei Municipal nº 923/2000, e atualizações; Código de Obras - Lei Complementar nº 175/2023, e atualizações; Código de Posturas - Lei Municipal nº 834/1998, e atualizações; Lei de Regularização de Edificações - Lei Complementar nº 1.812/2023, e atualizações."
+    },
+    {
+      "codigo": 508,
+      "nome": "Farmacêutico",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 4.554,79",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Farmácia e registro no respectivo Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "farmacia"
+      ],
+      "especificos": "Exercício e ética profissional no âmbito das atividades farmacêuticas. Assistência Farmacêutica. Serviços farmacêuticos: conceitos. Rastreamento em saúde. Educação em saúde. Revisão da farmacoterapia. Conciliação medicamentosa. Gestão de condição de saúde. Acompanhamento farmacoterapêutico. Consulta farmacêutica. Prescrição farmacêutica. Uso racional de medicamentos. Farmacocinética. Interações medicamentosas. Farmacoepidemiologia. Farmacovigilância. Reações adversas a medicamentos. Segurança do paciente e erros de medicação. Fisiopatologia, prevenção e tratamento de: doenças infectocontagiosas, diabetes, doenças cardiovasculares, distúrbios oncológicos, distúrbios ginecológicos e obstétricos, distúrbios articulares e ósseos. Atenção farmacêutica: filosofia, método de cuidado e aspectos de gestão. Classificação, prevenção e resolução de problemas relacionados ao uso de medicamentos. Documentação e registro do processo de cuidado farmacêutico. Biosegurança. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) - princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde. Regulamentação de Medicamentos Sujeitos a Controle Especial (Portaria SVS/MS nº 344/1998) e Boas Práticas de Armazenamento e Distribuição na Central de Abastecimento Farmacêutico (CAF/POP)."
+    },
+    {
+      "codigo": 509,
+      "nome": "Fiscal Municipal de Meio Ambiente",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (02 ampla, 00 PcD)",
+      "salario": "R$ 6.419,22",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Engenharia Sanitária e/ou Ambiental, Engenharia Florestal, Gestão Ambiental, com respectivo registro no órgão de classe, e CNH - Categoria \"B\"."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "meio_ambiente"
+      ],
+      "especificos": "Noções de Ecologia: conceitos fundamentais, ecossistemas, cadeias e teias alimentares, relações ecológicas, ciclos biogeoquímicos, biodiversidade, equilíbrio ecológico e conservação dos recursos naturais. Poluição ambiental: conceitos, fontes, tipos, causas, consequências e medidas de prevenção e controle da poluição do ar, da água e do solo. Gestão de resíduos sólidos: conceitos, classificação, caracterização, geração, segregação, acondicionamento, coleta, transporte, tratamento, reciclagem, reutilização, recuperação e disposição final ambientalmente adequada; impactos ambientais e sanitários; planos de gerenciamento de resíduos sólidos; responsabilidade compartilhada pelo ciclo de vida dos produtos; logística reversa; áreas contaminadas e disposição irregular de resíduos. Saneamento ambiental: conceitos, princípios e interfaces com a saúde pública e o meio ambiente. Sistemas de esgotamento sanitário: características dos esgotos domésticos, coleta, tratamento, lançamento e disposição final de efluentes e lodos; noções de sistemas e processos de tratamento; controle da poluição hídrica. Sistemas de abastecimento de água: mananciais superficiais e subterrâneos, características físicas, químicas e biológicas da água, etapas do tratamento de água para consumo humano, controle e vigilância da qualidade da água e padrões de potabilidade, conforme legislação vigente. Avaliação e controle de efluentes industriais. Recursos hídricos: águas superficiais e subterrâneas, bacias hidrográficas, usos múltiplos da água, enquadramento dos corpos d’água, outorga de direito de uso e instrumentos de gestão dos recursos hídricos. Poluição hídrica, preservação de nascentes e proteção de cursos d’água. Educação ambiental: fundamentos, princípios e objetivos; Política Nacional de Educação Ambiental; educação ambiental formal e não formal; sensibilização e participação da comunidade; consumo consciente, cidadania ambiental e desenvolvimento sustentável. Gestão e fiscalização ambiental: princípios e instrumentos da Política Nacional do Meio Ambiente; Sistema Nacional do Meio Ambiente (SISNAMA); competências administrativas ambientais; poder de polícia ambiental; fiscalização de atividades potencialmente poluidoras; inspeção e vistoria ambiental; identificação e registro de irregularidades; elaboração de relatórios, notificações e autos de infração; medidas administrativas, sanções e providências cabíveis; recuperação e reparação de danos ambientais; termos de ajustamento de conduta, conforme legislação aplicável. Avaliação de impactos ambientais: conceitos, identificação e classificação de impactos, medidas preventivas, mitigadoras e compensatórias; estudos ambientais; Estudo de Impacto Ambiental e Relatório de Impacto Ambiental (EIA/RIMA). Licenciamento ambiental: conceitos, etapas, modalidades, competências dos entes federativos, licenças e autorizações ambientais, condicionantes, acompanhamento e fiscalização do cumprimento das obrigações ambientais, conforme legislação vigente. Conservação da natureza: biodiversidade, áreas protegidas, unidades de conservação, categorias e objetivos; Sistema Nacional de Unidades de Conservação da Natureza; conservação e recuperação de ecossistemas; proteção da fauna e da flora; prevenção de queimadas e desmatamento; áreas de preservação permanente e reserva legal, conforme legislação aplicável. Mudanças climáticas: conceitos básicos, causas e efeitos, emissões de gases de efeito estufa, medidas de mitigação e adaptação e relação com a gestão ambiental municipal. Legislação ambiental: Âmbito Federal: Constituição Federal de 1988, especialmente o art. 225 e os dispositivos relativos à proteção ambiental e às competências dos entes federativos. Lei Federal nº 6.938/1981, e atualizações - Política Nacional do Meio Ambiente. Lei Federal nº 9.605/1998, e atualizações - Sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente. Lei Federal nº 9.433/1997, e atualizações - Política Nacional de Recursos Hídricos. Lei Federal nº 9.795/1999, e atualizações - Política Nacional de Educação Ambiental. Lei Federal nº 9.985/2000, e atualizações - Sistema Nacional de Unidades de Conservação da Natureza. Lei Federal nº 11.445/2007, com as alterações da Lei Federal nº 14.026/2020, e atualizações - Diretrizes nacionais para o saneamento básico. Lei Federal nº 12.305/2010, e atualizações - Política Nacional de Resíduos Sólidos. Lei Complementar Federal nº 140/2011, e atualizações - Cooperação entre a União, os Estados, o Distrito Federal e os Municípios nas ações administrativas decorrentes do exercício da competência comum relativas à proteção do meio ambiente. Lei Federal nº 12.651/2012, e atualizações - Proteção da vegetação nativa. Lei Federal nº 15.190/2025, e atualizações - Lei Geral do Licenciamento Ambiental, observada a legislação vigente e aplicável. Decreto Federal nº 6.514/2008, e atualizações - Infrações e sanções administrativas ao meio ambiente e processo administrativo federal para apuração dessas infrações. Resoluções do Conselho Nacional do Meio Ambiente (CONAMA), pertinentes aos temas do conteúdo programático, especialmente as Resoluções nº 237/1997, nº 274/2000, nº 307/2002, e atualizações, nº 357/2005, e atualizações, nº 358/2005, nº 362/2005, nº 382/2006, e atualizações, nº 420/2009, e atualizações, nº 430/2011, nº 431/2011, nº 448/2012, nº 469/2015 e nº 506/2024, e atualizações. Normas vigentes sobre o controle e a vigilância da qualidade da água para consumo humano, especialmente o Anexo XX da Portaria de Consolidação GM/MS nº 5/2017, e atualizações. Âmbito estadual: Lei Estadual nº 21.972, de 21 de janeiro de 2016, e atualizações; Decreto Estadual nº 47.383, de 2 de março de 2018, e atualizações; Deliberação Normativa COPAM nº 217, de 6 de dezembro de 2017, e atualizações. Âmbito municipal: Política Municipal do Meio Ambiente - Lei Municipal nº 1.403/2014, e atualizações; Plano Diretor - Lei Municipal nº 102/2017, e atualizações."
+    },
+    {
+      "codigo": 510,
+      "nome": "Fisioterapeuta",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (02 ampla, 00 PcD)",
+      "salario": "R$ 3.638,21",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Fisioterapia e registro no respectivo Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "fisioterapia"
+      ],
+      "especificos": "Função e disfunção dos tecidos, órgãos, sistemas e aparelhos. Anatomia funcional e palpatória. Semiologia. Fisiologia e Fisiopatologia: respiratória, cardiovascular, neurofisiologia, fisiologia articular e do envelhecimento. Cinesiologia e cinesioterapia. Epidemiologia, bioética e processo saúdedoença. Ciências sociais e humanas. Princípios epidêmicos da saúde pública e saúde coletiva. Recursos terapêuticos, no âmbito ambulatorial. Suporte básico de vida. Avaliação e conduta fisioterapêutica nas diversas patologias (métodos e técnicas): pulmonares, cardiovasculares, reumatológicas, geriátricas, traumatoortopédicas, neurológicas, pediátricas, dermatológicas, ginecológica e obstetrícia. Fisioterapia preventiva. Oxigenoterapia. Prótese, órtese e tecnologia assistiva. Indicação e tipos de auxílio à locomoção. Atenção do pé diabético. Código de Ética e deontologia profissional."
+    },
+    {
+      "codigo": 511,
+      "nome": "Fonoaudiólogo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 4.554,79",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Fonoaudiologia e registro no respectivo Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "fonoaudiologia"
+      ],
+      "especificos": "Código de ética Profissional. Avaliação e intervenção fonoaudiológica na motricidade orofacial: desenvolvimento das funções estomatognáticas, respiração, fala, mastigação, paralisia facial, distúrbios articulatórios e da articulação têmporo-mandibular. Fisiologia da produção vocal; classificação, avaliação e tratamento fonoaudiológico das disfonias. Atuação fonoaudiológica nas disfagias orofaríngeas neurogênicas e mecânicas. Atuação fonoaudiológica com o paciente pessoa idosa: linguagem, disfagia e audição. Anatomofisiologia, desenvolvimento e alterações do sistema auditivo; Avaliações auditivas. Linguagem infantil: aquisição, desenvolvimento e distúrbios. Fonoaudiologia Hospitalar: atuação fonoaudiológica em UTI e leito adulto e infantil, na unidade de cuidados intermediários neonatal e alojamento conjunto. Classificação Internacional de Funcionalidade, Incapacidade e Saúde (CIF). Fonoaudiologia na Atenção Primária à Saúde. Atuação Fonoaudiológica no Núcleo de Atenção à Saúde da Família."
+    },
+    {
+      "codigo": 512,
+      "nome": "Médico de ESF",
+      "nivel": "superior",
+      "vagas": 6,
+      "vagasTexto": "06 (05 ampla, 01 PcD)",
+      "salario": "R$ 20.743,06",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Medicina e registro no respectivo Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina"
+      ],
+      "especificos": "Programa Nacional de Atenção Básica. Princípios da Atenção Primária. Registros em Atenção Primária. Atenção Domiciliar. Acolhimento. Humanização. Abordagem Familiar. Método Clínico Centrado na Pessoa. Epidemiologia clínica. Medicina Baseada em Evidências. Educação em Saúde. Saúde da criança. Saúde do homem. Saúde da mulher. Saúde da pessoa idosa. Medicina Preventiva (ênfase em álcool, tabaco, atividades físicas). Promoção e prevenção da Saúde. Lei Orgânica de Saúde - Lei Federal nº 8.080/1990, e atualizações; e Lei Federal nº 8.142/1990, e atualizações: princípios e diretrizes do SUS. Código de Ética Médica."
+    },
+    {
+      "codigo": 513,
+      "nome": "Nutricionista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 4.337,91",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Nutrição e registro no respectivo Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "nutricao"
+      ],
+      "especificos": "Código de Ética da profissão e atividades privativas. Triagem e avaliação nutricional. Indicadores antropométricos, dietéticos e laboratoriais nas diferentes faixas etárias. Ingestão, digestão, absorção, excreção, metabolismo e fontes alimentares dos nutrientes. Necessidades e recomendações de nutrientes e energia nas diferentes faixas etárias. Terapia nutricional nas diversas comorbidades. Tipos de dietas e classificação de acordo com a consistência. Dietas enterais. Suplementos nutricionais. Alimentos: composição, classificação, seleção, conservação, higienização e armazenamento. Modificações físicas, químicas e biológicas dos alimentos. Doenças transmitidas por alimentos. Técnicas de pré-preparo, preparo e cocção. Fator de correção e índice de conversão dos alimentos. Planejamento, elaboração, custo e avaliação de cardápios. Ficha técnica. Distribuição das refeições, recebimento dos gêneros alimentícios, estocagem de alimentos e combate a insetos e roedores. Aconselhamento nutricional. Educação nutricional: conceitos, objetivos, metodologias e aspectos sociais, econômicos e culturais, planejamento, organização, implementação e avaliação de programas de educação nutricional. Política Nacional de Alimentação e Nutrição. Inquéritos Populacionais e chamadas nutricionais. Política Nacional de Promoção da Saúde. Programa de Alimentação do Trabalhador. Política Nacional de Atenção Básica."
+    },
+    {
+      "codigo": 514,
+      "nome": "Odontólogo de ESF",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (02 ampla, 00 PcD)",
+      "salario": "R$ 9.699,35",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Odontologia e registro no respectivo Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "odontologia"
+      ],
+      "especificos": "SB Brasil 2010. Epidemiologia das doenças bucais: cárie, doenças periodontais e câncer bucal: conceito, etiologia, evolução, medidas de controle, diagnóstico, tratamento, prognóstico e prevenção. Uso do flúor na prevenção e tratamento da cárie dentária; Métodos de Uso Coletivo do Flúor; Fluorose Dentária - Aspectos clínicos e Epidemiológicos. Prática odontológica baseada na promoção de saúde. Educação em Saúde: ações coletivas voltadas à promoção da saúde e à prevenção de doenças bucais. Biossegurança, ergonomia e controle de infecção em odontologia. Procedimentos cirúrgicos de pequeno e médio porte, extração simples, sem odontosecção e com odontosecção, extração com alveoloplastia, biópsias, suturas, drenagem de manifestações agudas e crônicas. Dentística: preparo de cavidades, materiais de proteção do complexo pulpodentário, materiais restauradores. Estomatologia: patologias intra e extraósseas da cavidade bucal - características clínicas, diagnóstico e tratamento. Manifestações bucais de doenças sistêmicas. Farmacologia e terapêutica: bases farmacológicas da terapêutica medicamentosa em odontologia; prevenção e controle da dor; uso clínico de medicamentos; mecanismos de ação e efeitos tóxicos dos fármacos, receituário. Lei Federal nº 8.080/1990. Portaria Federal nº 2.436/2017. Lei Federal nº 8.142/1990. Código de Ética Profissional."
+    },
+    {
+      "codigo": 515,
+      "nome": "Profissional de Educação Física da Saúde",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 4.337,91",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Educação Física (bacharelado) e registro no respectivo Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "educacao_fisica"
+      ],
+      "especificos": "Organização e administração de eventos esportivos e de promoção da saúde. Atividade física, saúde e qualidade de vida. Lazer, recreação e jogos. Atividade motora adaptada. Avaliação física. Fisiologia do exercício e bioenergética. Aprendizagem motora. Cinesiologia e Biomecânica. Pedagogia do esporte. Treinamento físico e esportivo. Primeiros socorros. Periodização. Grupos especiais. Educação Física na Atenção Primária à Saúde."
+    },
+    {
+      "codigo": 516,
+      "nome": "Profissional de Educação Física de Esportes",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 4.337,91",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Educação Física (bacharelado) e registro no respectivo Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "educacao",
+      "profissoes": [
+        "educacao_fisica"
+      ],
+      "especificos": "Organização e administração de eventos esportivos e de promoção da saúde. Atividade física, saúde e qualidade de vida. Lazer, recreação e jogos. Atividade motora adaptada. Avaliação física. Fisiologia do exercício e bioenergética. Aprendizagem motora. Cinesiologia e Biomecânica. Pedagogia do esporte. Treinamento físico e esportivo. Primeiros socorros. Periodização. Grupos especiais. Exercício Físico no envelhecimento. Posicionamento sobre Avaliação Cardiológica Pré-Participação após Doenças: orientações para o retorno seguro à prática de exercícios físicos e esportes após quadros de adoecimento. Atualização da Diretriz em Cardiologia do Esporte e do Exercício da Sociedade Brasileira de Cardiologia e da Sociedade Brasileira de Medicina do Exercício e Esporte. Treinamento Desportivo e Preparação Física."
+    },
+    {
+      "codigo": 517,
+      "nome": "Psicólogo (Assistência)",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 4.850,97",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Psicologia e registro no respectivo Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "psicologia"
+      ],
+      "especificos": "Noções sobre as características, a natureza e a finalidade da prática dos psicólogos nas instituições. Código de ética do psicólogo e ética profissional. Desenvolvimento psicológico na infância e adolescência. Estudo dos testes psicológicos. Entrevistas psicológicas e complementares. Avaliação psicológica: questões técnicas e éticas e estabelecimento de diagnóstico. Principais teorias e perspectivas atuais da psicologia. A terapia no contexto educacional e profissional. Desafios da aprendizagem no ambiente escolar. Conceitos e técnicas sobre orientação vocacional e profissional. Escuta psicoterapêutica e acolhimento individual e grupal. Noções de dinâmicas em grupo e equipes. Psicoterapia sistêmica na escuta e condução do trabalho com famílias. Estatuto da Criança e do Adolescente - ECA (Lei Federal nº 8.069/1990, e atualizações). Política Nacional de Saúde da Pessoa com Deficiência. Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei Federal nº 13.146/2015, e atualizações). Estatuto da Pessoa Idosa (Lei Federal nº 10.741/2003, e atualizações). Política Nacional para a População em Situação de Rua. Lei Maria da Penha."
+    },
+    {
+      "codigo": 518,
+      "nome": "Psicólogo (Saúde)",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 4.850,97",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Psicologia e registro no respectivo Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "psicologia"
+      ],
+      "especificos": "O conceito de saúde como fenômeno multideterminado. O processo de avaliação psicológica como base para a intervenção profissional do Psicólogo. Desenvolvimento psicológico (infância e adolescência). Influências sociais e ambientais sobre a saúde. Processo grupal. Psicologia e Teorias da Personalidade. Principais teorias e perspectivas atuais da psicologia. Psicopatologia: conceituação, doenças de natureza psíquica (alcoolismo, depressão, esquizofrenia, ansiedade). Estudo dos testes psicológicos. Entrevistas Psicológicas e complementares. Avaliação psicológica: questões técnicas e éticas e estabelecimento de diagnóstico. Psicologia e Saúde: prevenção, promoção e aconselhamento em Infecções Sexualmente Transmissíveis. Código de Ética do Psicólogo."
+    },
+    {
+      "codigo": 519,
+      "nome": "Psicólogo da Educação",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 4.850,97",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Psicologia e registro no respectivo Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "psicologia"
+      ],
+      "especificos": "Psicologia na educação, vocacionalidade, entrevistas, avaliações, aplicação de testes, desenvolvimento psíquico motor das crianças e adolescentes. Grupo social e familiar: influência da família e da sociedade no desenvolvimento da personalidade. A violência na criança e adolescente na família. Desenvolvimento humano: fases e influências. Estatuto da Criança e do Adolescente. Principais teorias e perspectivas atuais da psicologia com foco no papel do psicólogo em organizações. Psicologia e Teorias da Personalidade. O papel do psicólogo nas escolas. Psicologia da aprendizagem. A terapia no contexto educacional e organizacional. Desafios da aprendizagem no ambiente escolar. Processo grupal na escola. O estado da arte da psicologia do trabalho e organizacional. Código de Ética do Psicólogo."
+    },
+    {
+      "codigo": 520,
+      "nome": "Terapeuta Ocupacional",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 3.638,21",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Terapia Ocupacional e registro no respectivo Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "terapia_ocupacional"
+      ],
+      "especificos": "Código de Ética e Deontologia Profissional da Terapia Ocupacional. Sistema Único de Saúde (SUS). Classificação Internacional de Funcionalidade, Incapacidade e Saúde (CIF). Terapia Ocupacional na Atenção à Saúde da Criança. Terapia Ocupacional na Atenção à Saúde do Adulto. Terapia Ocupacional na Atenção à Saúde da Pessoa Idosa. Terapia Ocupacional em Programas de Saúde Mental. Terapia Ocupacional em Programas de Saúde Coletiva. Terapia Ocupacional em Programas de Saúde Pública. Terapia Ocupacional em Programas de Contextos Hospitalares. Terapia Ocupacional em Programas de Assistência Social. Ocupação e Saúde. Processo Terapêutico Ocupacional. Comunicação em Terapia Ocupacional. Modelos, Métodos e Práticas da Terapia Ocupacional. Prática da Terapia Ocupacional em Cuidado Individual. Prática da Terapia Ocupacional em Cuidado Coletivo. Prática da Terapia Ocupacional em Cuidado ao Usuário SUS. Prática da Terapia Ocupacional em Cuidado dos Familiares e Cuidadores. Prática da Terapia Ocupacional em Diferentes Equipamentos de Saúde. Prática da Terapia Ocupacional em Cuidado em Domicílios. Prática da Terapia Ocupacional em Diferentes Modalidades, Cenários e Contextos. Avaliação e Tratamento em Terapia Ocupacional com Diferentes Condições de Saúde. Avaliação e Tratamento em Terapia Ocupacional das Funções e Estruturas do Corpo. Avaliação e Tratamento em Terapia Ocupacional dos Fatores Ambientais. Avaliação e Tratamento em Terapia Ocupacional dos Fatores Pessoais. Avaliação e Tratamento em Terapia Ocupacional das Atividades e da Participação no Autocuidado, Trabalho e Lazer. Órteses, Adaptações e Tecnologia Assistiva. Prática Baseada em Evidência em Terapia Ocupacional. Raciocínio Clínico ou Profissional em Terapia Ocupacional. História da terapia ocupacional no Brasil e na saúde mental. Reforma psiquiátrica. Políticas Públicas de Saúde Mental. Reabilitação psicossocial. Atenção aos usuários de álcool e outras drogas. Ações em saúde mental. Psicopatologia. Projeto Terapêutico Singular. Desempenho Ocupacional e Saúde Mental."
+    },
+    {
+      "codigo": 521,
+      "nome": "Veterinário",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 4.850,97",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em Medicina Veterinária, registro no respectivo Conselho de Classe e Carteira Nacional de Habilitação categoria \"A\" ou \"B\" ou \"AB\"."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos, para o nível superior (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "veterinaria"
+      ],
+      "especificos": "Controle de Zoonoses - aspectos epidemiológicos, clínicos e normativos: Cisticercose, Tuberculose, Raiva, Leishmaniose, Leptospirose, Doença de Chagas, Dengue, Febre Maculosa, Esquistossomose, Febre Amarela, Toxoplasmose, Brucelose e demais zoonoses de interesse em saúde pública. Procedimentos em vigilância sanitária, infrações e sanções relacionadas à legislação sanitária no âmbito federal e estadual. Inspeção industrial e sanitária dos produtos de origem animal. Condições Higiênico-Sanitárias e de Boas Práticas de Fabricação para Estabelecimentos Elaboradores/Industrializadores de Alimentos. Sistema de Análise de Perigos e Pontos Críticos de Controle - APPCC. Programas brasileiros de controle e erradicação de zoonoses. Controle e combate de vetores e animais peçonhentos. Elaboração e realização de Campanha da Raiva e Educação para saúde pública ligada às zoonoses. Doenças transmitidas por alimentos de origem animal. Métodos de insensibilização para o abate humanitário de animais de açougue. Condições higiênico-sanitárias e Boas Práticas de Funcionamento para os estabelecimentos que exercem atividades veterinárias. Código de Ética Profissional."
+    },
+    {
+      "codigo": 1301,
+      "nome": "Guarda Civil Municipal",
+      "nivel": "medio",
+      "vagas": 10,
+      "vagasTexto": "10 (08 ampla, 01 PcD, 01 gênero feminino)",
+      "salario": "R$ 2.072,81 mais Adicional de Periculosidade",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Possuir Ensino Médio Completo de escolaridade",
+        "Possuir Carteira Nacional de Habilitação (CNH), no mínimo nas categorias “A” e “B”",
+        "Possuir estatura mínima, descalço e descoberto, de 1,60m (um metro e sessenta centímetros) para o sexo masculino, e 1,55m (um metro e cinquenta e cinco centímetros) para o sexo feminino"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva (redação)",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Corrigida até 8 vezes o número de vagas; mínimo de 60%."
+        },
+        {
+          "nome": "Prova de capacidade física e avaliação de altura",
+          "carater": "Eliminatório",
+          "detalhe": "3ª etapa."
+        },
+        {
+          "nome": "Avaliação psicológica",
+          "carater": "Eliminatório",
+          "detalhe": "4ª etapa."
+        },
+        {
+          "nome": "Avaliação médica",
+          "carater": "Eliminatório",
+          "detalhe": "5ª etapa."
+        },
+        {
+          "nome": "Sindicância social",
+          "carater": "Eliminatório",
+          "detalhe": "6ª etapa."
+        },
+        {
+          "nome": "Curso de formação",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Fase II, para os 30 primeiros habilitados."
+        }
+      ],
+      "prova": "guarda",
+      "comuns": "guarda",
+      "area": "social_juridico",
+      "profissoes": [
+        "guarda_municipal"
+      ],
+      "especificos": "Âmbito Federal - Constituição Federal Brasileira de 1988: Título I – Dos Princípios Fundamentais. Título II – Dos Direitos e Garantias. Fundamentais, do Capítulo I – Dos Direitos e Deveres Individuais e Coletivos; Título III, Capítulo IV – Dos Municípios; Capítulo VII – Da Administração Pública; Título V, Capítulo III, Da Segurança Pública; Noções Gerais de Direito Administrativo: Princípios do Direito Administrativo; Administração Pública; Servidores Públicos; Atos Administrativos; Bens Públicos; Serviços Públicos. Lei de Improbidade administrativa (Lei Federal nº 8.429, de 02 de junho 1992); Estatuto do Desarmamento (Lei Federal nº 10.826, 22 de dezembro de 2003), Tortura (Lei Federal nº 9.455, de 07 de abril de 1977). Estatuto Geral das Guardas Municipais (Lei Federal nº 13.022, de 08 de agosto de 2014 e Decreto Federal nº 11.841, de 21 de dezembro de 2023); Código de Trânsito Brasileiro, dos Crimes de Trânsito, Direção Defensiva e Primeiros Socorros (Lei Federal nº 9.503, de 23 de setembro de 1997 e suas alterações; Estatuto da Criança e do Adolescente (Lei Federal nº 8.069, de 13 de julho de 1990) e suas alterações; Estatuto do Idoso (Lei Federal nº 10.741, de 1 de outubro de 2003) e suas alterações; Uso legal e progressivo da força e emprego de equipamentos letais e não letais (Código Penal de 1940 art. 20, §1º; arts. 21, 22, 23, 24, 25, 26, 27, 28 e arts 312 a 329; Código de Processo Penal de 1941, arts. 283 a 303); Código Penal 1940, arts. 13 a 31; 121 a 129; 133 a 151; 155 a 163; 171; 180; 213 a 218; 286 a 291; 297 a 305; 312 a 313; 316 a 320; 328 a 331. Lei das Contravenções Penais: Decreto-Lei n° 3.688, de 03 de outubro de 1941. Decreto Federal nº 8.727, de 28 de abril de 2016, e atualizações - Dispõe sobre o uso do nome social e o reconhecimento da identidade de gênero de pessoas travestis e transexuais no âmbito da administração pública federal direta, autárquica e fundacional. Lei Federal 7.716, de 5 de janeiro de 1989, e atualizações - Define os crimes resultantes de preconceito de raça ou de cor. Lei Federal nº 13.675, de 11 de junho de 2018, e atualizações - Disciplina a organização e o funcionamento dos órgãos responsáveis pela segurança pública, nos termos do § 7º do art. 144 da Constituição Federal; cria a Política Nacional de Segurança Pública e Defesa Social (PNSPDS); institui o Sistema Único de Segurança Pública (SUSP). Âmbito Municipal - Lei Orgânica do Município. Lei Municipal nº 102/2017 - Plano Diretor do Município, e atualizações. Lei Municipal nº 866/1999 - Estatuto dos Servidores Públicos do Município, e atualizações. Decreto Municipal nº 53/2025 - Institui a Central de comunicações da Guarda Municipal de Cláudio, e atualizações. Decreto Municipal nº 54/2025 - Regulamenta o uso de instrumentos de menor potencial ofensivo pelos Guardas Civis Municipais de Cláudio, e atualizações. Decreto Municipal nº 230/2025 - Regulamenta o uso de Arma de Fogo da Guarda Municipal de Cláudio, e atualizações. Decreto Municipal nº 231/2025 - Regulamenta as atividades, competências, rotinas operacionais e procedimentos administrativos da Intendência da Guarda Municipal de Cláudio/MG, e atualizações. Âmbito Internacional - Direitos Humanos – conceito e evolução histórica. Estado Democrático de Direito; Direitos Humanos e Cidadania; Pacto Internacional dos Direitos Civis e Políticos; Convenção Americana de Direitos Humanos (\"Pacto de San José da Costa Rica\")."
+    }
+  ],
+  "comuns": {
+    "fundamental_incompleto": {
+      "Língua Portuguesa": "Ortografia: uso de S e Z. Emprego de SS, C, Ç, X, CH, EX, J e G. Divisão silábica: separação e partição de sílabas. Classificação das palavras quanto ao número de sílabas. Acentuação gráfica: princípios básicos (regras), classificação das palavras quanto à posição da sílaba tônica. Classe de palavras (classes gramaticais). Flexões: gênero, número e grau do substantivo e adjetivo. Sinônimos e antônimos. Interpretação de texto [informativo ou literário].",
+      "Matemática": "Operações fundamentais: adição, subtração, multiplicação e divisão. Operações com números naturais. Problemas. Regra de três. Números primos. Transformação em dias, horas, minutos e segundos. Sistema Monetário Brasileiro. Raciocínio lógico: Sequências Lógicas envolvendo números, letras e figuras.",
+      "Conhecimentos Gerais": "Cultura Geral: Fatos Políticos econômicos e sociais do Município, do Estado, do Brasil e do mundo ocorridos nos últimos 05 (cinco) anos, divulgados na mídia nacional e internacional. Humanidades: movimentos artísticos, culturais e sociais do Município, do Estado, do Brasil e do mundo. Conhecimentos Gerais e Atualidades: aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Município, do Estado, do Brasil e do mundo. Noções de cidadania. Símbolos nacionais, estaduais e municipais. Atualidades nos assuntos relacionados com economia, ecologia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, educação, religião, qualidade de vida, esportes, turismo, georreferenciamento, inovações tecnológicas e científicas do Município, do Estado, do Brasil e do mundo. Questões da realidade, econômica, cultural, história, geográfica e socioambiental do Município, do Estado, do Brasil e do mundo. Notícias em Geral: Site da Prefeitura de Cláudio/MG.",
+      "Legislação": "Legislação de Trânsito: Código de Trânsito Brasileiro (Lei Federal nº 9.503/1997, e atualizações). Exercício da profissão de motorista (Lei Federal nº 12.619, de 30 de abril de 2012, e atualizações; Lei Federal nº 13.103, de 02 de março de 2015, e atualizações). Resoluções do CONTRAN pertinentes à condução de veículos, sinalização de trânsito, noções de primeiros socorros no trânsito e direção defensiva."
+    },
+    "fundamental": {
+      "Língua Portuguesa": "Compreensão e interpretação de textos. Tipologia e gêneros textuais. Coerência e coesão textual. Formação e significação de palavras. Sinônimos e antônimos. Ordem alfabética. Sílaba: separação e classificação. Ortografia e acentuação. Tipos de frase. Pontuação. Morfologia: emprego e classificação das classes de palavras. Sintaxe: estrutura da oração e do período e termos essenciais e acessórios da oração.",
+      "Matemática": "Operações básicas: adição, subtração, multiplicação e divisão. Potenciação e Radiciação. Operações com números naturais. Expressões Numéricas. Problemas. Regra de três. Números primos. Múltiplos, Divisores, MDC e MMC. Operações Básicas com Polinômios. Equações do 1º grau, Sistemas de Equação do 1º grau. Leitura e identificação de dados apresentados em gráficos de colunas e Tabelas. Frações, Decimais e Dízimas. Regra de três. Transformação em dias, horas, minutos e segundos. Sistema de Medidas. Porcentagem. Sistema de Conjuntos. Sistema Monetário Brasileiro. Raciocínio lógico: Sequências Lógicas envolvendo números, letras e figuras.",
+      "Conhecimentos Gerais": "Cultura Geral: Fatos Políticos econômicos e sociais do Brasil e do Mundo ocorridos nos últimos 05 (cinco) anos, divulgados na mídia nacional e internacional. Humanidades: movimentos artísticos, culturais e sociais do Município, do Estado, do Brasil e do mundo. Conhecimentos Gerais e Atualidades: aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Município, do Estado, do Brasil e do mundo. Noções de cidadania. Símbolos nacionais, estaduais e municipais. Atualidades nos assuntos relacionados com economia, ecologia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, educação, religião, qualidade de vida, esportes, turismo, georreferenciamento, inovações tecnológicas e científicas, do Município, do Estado, do Brasil e do mundo. Questões da realidade, econômica, cultural, história, geográfica e socioambiental do Município, do Estado, do Brasil e do mundo. Notícias em Geral: Site e Instagram da Prefeitura de Cláudio/MG.",
+      "Legislação": "Lei Orgânica do Município de Cláudio/MG. Estatuto dos Servidores Públicos do Município de Cláudio/MG (Lei Municipal nº 866/1999, e atualizações). Constituição da República Federativa do Brasil - Noções de Direito Constitucional: Constituição Brasileira: Título I - Dos Princípios Fundamentais. Título II - Dos Direitos e Garantias Fundamentais: do art. 5º."
+    },
+    "medio": {
+      "Língua Portuguesa": "Compreensão e interpretação de textos. Gêneros e tipos de texto. Significação das palavras. Figuras de Sintaxe. Figuras de Linguagem. Articulação textual: operadores sequenciais, expressões referenciais. Coesão e coerência textual. Identificação, definição, classificação, flexão e emprego das classes de palavras; formação de palavras. Verbos: flexão, conjugação, vozes, correlação entre tempos e modos verbais. Concordância verbal e nominal. Regência verbal e nominal. Crase. Colocação pronominal. Estrutura da oração e do período: aspectos sintáticos e semânticos. Acentuação gráfica. Ortografia. Pontuação. Variação linguística.",
+      "Raciocínio Lógico": "Conjuntos numéricos: naturais, inteiros, racionais e reais. Operações de adição, subtração, multiplicação, divisão, potenciação e radiciação; números decimais; valor absoluto; propriedades no conjunto dos números naturais; decomposição de um número natural em fatores primos; múltiplos e divisores; máximo divisor comum e mínimo múltiplo comum. Razões e proporções: grandezas direta e inversamente proporcionais; regra de três simples e composta. Porcentagem. Grandezas e medidas: quantidade, tempo, comprimento, capacidade e massa. Equações do 1º grau, sistemas de equações do 1º grau e função do 1º grau: resolução de problemas. Média aritmética simples e ponderada. Noções de lógica matemática: proposições simples e compostas; conectivos lógicos; tabelas-verdade; negação de proposições; equivalências e implicações lógicas; quantificadores. Argumentação lógica: premissas e conclusões; inferências; análise e validade de argumentos. Diagramas lógicos. Linguagem dos conjuntos: notação e representação; elementos e relação de pertinência; igualdade de conjuntos; relação de inclusão e subconjuntos; conjunto unitário, conjunto vazio, conjunto universo e conjunto das partes; conjuntos finitos e infinitos; operações com conjuntos - união, interseção, diferença e complementar. Sequências lógicas com números, letras, palavras e figuras. Problemas de associação lógica e de verdades e mentiras. Análise combinatória: princípio fundamental da contagem, arranjos, permutações e combinações. Probabilidade: conceitos básicos e cálculo de probabilidades em espaços amostrais finitos. Resolução de problemas envolvendo raciocínio lógico e sequencial.",
+      "Noções de Informática": "Sistema operacional Microsoft Windows (versões 10 e 11): conceitos básicos; uso de janelas, menus, barra de tarefas e área de trabalho; Explorador de Arquivos; gerenciamento de arquivos e pastas - localização, criação, cópia, movimentação, renomeação e exclusão; área de transferência e compartilhamento de arquivos; configurações essenciais - resolução de tela, cores, fontes e impressoras. Ambientes Microsoft 365 e Google Workspace: elaboração, edição e formatação de documentos, planilhas e apresentações; organização de conteúdos; integração entre aplicativos; recursos de colaboração e comunicação em equipe. Noções de hardware e software: fundamentos de computação; organização e arquitetura de computadores; componentes de um computador; periféricos e dispositivos de armazenamento. Noções de redes de computadores: conceitos de internet e intranet; tecnologias, protocolos, serviços, ferramentas, aplicativos e procedimentos associados à internet e à intranet; navegadores; recursos de pesquisa e busca; computação em nuvem e armazenamento de dados na nuvem. Noções de banco de dados: conceitos básicos. Segurança da informação: procedimentos e boas práticas; proteção de dados pessoais; noções de vírus, worms, malwares e demais pragas virtuais; golpes digitais e engenharia social; aplicativos de segurança - antivírus, firewall e antispyware; boas práticas para criação e guarda de senhas e de informações sensíveis; segurança em ambientes de nuvem; ética digital; Certificados Digitais (conhecimentos básicos). Noções de sistemas de backup: tipos de backup; procedimentos e políticas de backup e de recuperação de dados; meios de armazenamento; planos de contingência. Inteligência artificial: conceitos básicos; aplicações no ambiente de trabalho; assistentes virtuais e automação de tarefas; ferramentas de IA generativa; recursos inteligentes integrados a softwares de produtividade; limitações, uso responsável e boas práticas.",
+      "Legislação": "Lei Orgânica do Município de Cláudio/MG. Estatuto dos Servidores Públicos do Município de Cláudio/MG (Lei Municipal nº 866/1999, e atualizações). Planos de Cargos, Carreira e Salários do Município de Cláudio/MG (Lei Municipal nº 09/2008, e atualizações; Lei Municipal nº 40/2012, e atualizações; Lei Municipal nº 41/2012, e atualizações; Lei Municipal nº 107/2017, e atualizações). Conhecimento da Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência). Constituição da República Federativa do Brasil - Noções de Direito Constitucional: Constituição Brasileira: Título I - Dos Princípios Fundamentais. Título II - Dos Direitos e Garantias Fundamentais: do art. 5º ao art. 13. Título III - Da Organização do Estado: Capítulo IV Dos Municípios - art. 29, 29-A, 30, 31 e Capítulo VII - Da Administração Pública - art. 37, 38 e 39. Lei de Licitações e Contratos Administrativos - Lei Federal nº 14.133/2021, e atualizações. Legislações de Acesso à Informação (Decreto Estadual nº 45.969/2012, e atualizações; Lei Federal nº 12.527/2011, e atualizações)."
+    },
+    "superior": {
+      "Língua Portuguesa": "Compreensão e interpretação de textos. Gêneros e tipos de textos. Variação linguística: diversidade de usos da língua. Discursos direto, indireto e indireto livre. Coerência e coesão textuais. Estratégias argumentativas. Processos de formação de palavras. Classes de palavras: identificação, flexão e emprego de substantivos, adjetivos, pronomes, verbos, advérbios, preposições e conjunções. Verbo: flexão, conjugação, correlação dos modos e tempos verbais, vozes. Estrutura da oração e do período: aspectos sintáticos e semânticos. Concordância verbal e nominal. Regência verbal e nominal. Uso dos pronomes relativos. Colocação dos pronomes pessoais oblíquos átonos. Emprego do sinal indicativo da crase. Usos da pontuação. Ortografia oficial. Acentuação gráfica.",
+      "Raciocínio Lógico": "Conjuntos numéricos: naturais, inteiros, racionais e reais. Operações de adição, subtração, multiplicação, divisão, potenciação e radiciação; números decimais; valor absoluto; propriedades no conjunto dos números naturais; decomposição de um número natural em fatores primos; múltiplos e divisores; máximo divisor comum e mínimo múltiplo comum. Razões e proporções: grandezas direta e inversamente proporcionais; regra de três simples e composta. Porcentagem. Grandezas e medidas: quantidade, tempo, comprimento, capacidade e massa. Equações do 1º grau, sistemas de equações do 1º grau e função do 1º grau: resolução de problemas. Média aritmética simples e ponderada. Noções de lógica matemática: proposições simples e compostas; conectivos lógicos; tabelas-verdade; negação de proposições; equivalências e implicações lógicas; quantificadores. Argumentação lógica: premissas e conclusões; inferências; análise e validade de argumentos. Diagramas lógicos. Linguagem dos conjuntos: notação e representação; elementos e relação de pertinência; igualdade de conjuntos; relação de inclusão e subconjuntos; conjunto unitário, conjunto vazio, conjunto universo e conjunto das partes; conjuntos finitos e infinitos; operações com conjuntos - união, interseção, diferença e complementar. Sequências lógicas com números, letras, palavras e figuras. Problemas de associação lógica e de verdades e mentiras. Análise combinatória: princípio fundamental da contagem, arranjos, permutações e combinações. Probabilidade: conceitos básicos e cálculo de probabilidades em espaços amostrais finitos. Resolução de problemas envolvendo raciocínio lógico e sequencial.",
+      "Noções de Informática": "Sistema operacional Microsoft Windows (versões 10 e 11): conceitos básicos; uso de janelas, menus, barra de tarefas e área de trabalho; Explorador de Arquivos; gerenciamento de arquivos e pastas - localização, criação, cópia, movimentação, renomeação e exclusão; área de transferência e compartilhamento de arquivos; configurações essenciais - resolução de tela, cores, fontes e impressoras. Ambientes Microsoft 365 e Google Workspace: elaboração, edição e formatação de documentos, planilhas e apresentações; organização de conteúdos; integração entre aplicativos; recursos de colaboração e comunicação em equipe. Noções de hardware e software: fundamentos de computação; organização e arquitetura de computadores; componentes de um computador; periféricos e dispositivos de armazenamento. Noções de redes de computadores: conceitos de internet e intranet; tecnologias, protocolos, serviços, ferramentas, aplicativos e procedimentos associados à internet e à intranet; navegadores; recursos de pesquisa e busca; computação em nuvem e armazenamento de dados na nuvem. Noções de banco de dados: conceitos básicos. Segurança da informação: procedimentos e boas práticas; proteção de dados pessoais; noções de vírus, worms, malwares e demais pragas virtuais; golpes digitais e engenharia social; aplicativos de segurança - antivírus, firewall e antispyware; boas práticas para criação e guarda de senhas e de informações sensíveis; segurança em ambientes de nuvem; ética digital; Certificados Digitais (conhecimentos básicos). Noções de sistemas de backup: tipos de backup; procedimentos e políticas de backup e de recuperação de dados; meios de armazenamento; planos de contingência. Inteligência artificial: conceitos básicos; aplicações no ambiente de trabalho; assistentes virtuais e automação de tarefas; ferramentas de IA generativa; recursos inteligentes integrados a softwares de produtividade; limitações, uso responsável e boas práticas.",
+      "Legislação": "Lei Orgânica do Município de Cláudio/MG. Estatuto dos Servidores Públicos do Município de Cláudio/MG (Lei Municipal nº 866/1999, e atualizações). Planos de Cargos, Carreira e Salários do Município de Cláudio/MG (Lei Municipal nº 09/2008, e atualizações; Lei Municipal nº 40/2012, e atualizações; Lei Municipal nº 41/2012, e atualizações; Lei Municipal nº 107/2017, e atualizações). Conhecimento da Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência). Constituição da República Federativa do Brasil - Noções de Direito Constitucional: Constituição Brasileira: Título I - Dos Princípios Fundamentais. Título II - Dos Direitos e Garantias Fundamentais: do art. 5º ao art. 13. Título III - Da Organização do Estado: Capítulo IV Dos Municípios - art. 29, 29-A, 30, 31 e Capítulo VII - Da Administração Pública - art. 37, 38 e 39. Lei de Licitações e Contratos Administrativos - Lei Federal nº 14.133/2021, e atualizações. Legislações de Acesso à Informação (Decreto Estadual nº 45.969/2012, e atualizações; Lei Federal nº 12.527/2011, e atualizações)."
+    },
+    "guarda": {
+      "Língua Portuguesa": "Compreensão e interpretação de textos. Gêneros e tipos de texto. Articulação textual: operadores sequenciais, expressões referenciais. Coesão e coerência textual. Identificação, definição, classificação, flexão e emprego das classes de palavras; formação de palavras. Verbos: flexão, conjugação, vozes, correlação entre tempos e modos verbais. Concordância verbal e nominal. Regência verbal e nominal. Crase. Colocação pronominal. Estrutura da oração e do período: aspectos sintáticos e semânticos. Acentuação gráfica. Ortografia. Pontuação. Variação linguística. Redação oficial de cartas, ofícios, requerimentos, telegramas e certidões.",
+      "Raciocínio Lógico Matemático": "Noções básicas da lógica matemática: proposições, conectivos, equivalência e implicação lógica, argumentos válidos, problemas com tabelas e argumentação. Linguagem dos conjuntos: Notação e representação de conjuntos; Elementos de um conjunto e relação de pertinência; Igualdade de conjuntos; Relação de inclusão; Subconjuntos; Conjunto unitário; Conjunto vazio; Conjuntos das partes; Formas e representações de conjuntos; Conjunto finito e infinito; Conjunto universo; Operações com conjuntos; União. Operações de adição, subtração, multiplicação, divisão, potenciação e radiciação. Números decimais. Valor absoluto. Propriedades no conjunto dos números naturais. Decomposição de um número natural em fatores primos. Múltiplos e divisores, máximo divisor comum e mínimo múltiplo comum de dois números naturais. Verdades e Mentiras: resolução de problemas. Sequências (com números, com figuras, de palavras). Análise combinatória e probabilidade. Problemas envolvendo raciocínio lógico.",
+      "Noções de Informática": "Sistema operacional Microsoft Windows (versões 10 e 11): conceitos básicos; uso de janelas, menus, barra de tarefas e área de trabalho; Explorador de Arquivos; gerenciamento de arquivos e pastas - localização, criação, cópia, movimentação, renomeação e exclusão; área de transferência e compartilhamento de arquivos; configurações essenciais - resolução de tela, cores, fontes e impressoras. Ambientes Microsoft 365 e Google Workspace: elaboração, edição e formatação de documentos, planilhas e apresentações; organização de conteúdos; integração entre aplicativos; recursos de colaboração e comunicação em equipe. Noções de hardware e software: fundamentos de computação; organização e arquitetura de computadores; componentes de um computador; periféricos e dispositivos de armazenamento. Noções de redes de computadores: conceitos de internet e intranet; tecnologias, protocolos, serviços, ferramentas, aplicativos e procedimentos associados à internet e à intranet; navegadores; recursos de pesquisa e busca; computação em nuvem e armazenamento de dados na nuvem. Noções de banco de dados: conceitos básicos. Segurança da informação: procedimentos e boas práticas; proteção de dados pessoais; noções de vírus, worms, malwares e demais pragas virtuais; golpes digitais e engenharia social; aplicativos de segurança - antivírus, firewall e antispyware; boas práticas para criação e guarda de senhas e de informações sensíveis; segurança em ambientes de nuvem; ética digital; Certificados Digitais (conhecimentos básicos). Noções de sistemas de backup: tipos de backup; procedimentos e políticas de backup e de recuperação de dados; meios de armazenamento; planos de contingência. Inteligência artificial: conceitos básicos; aplicações no ambiente de trabalho; assistentes virtuais e automação de tarefas; ferramentas de IA generativa; recursos inteligentes integrados a softwares de produtividade; limitações, uso responsável e boas práticas.",
+      "Legislação": "Direito Administrativo: Conceito de Direito Administrativo; Administração Pública Direta e Indireta; Princípios do Direito Administrativo; Poderes da Administração Pública; Atos Administrativos; Controle dos Atos Administrativos. Agentes Públicos. Serviços Público, Responsabilidade Civil do Estado. Direito Constitucional: Constituição da República Federativa do Brasil de 1988: Dos Princípios Fundamentais (Art. 1º a 4º). Dos Direitos e Garantias Fundamentais - Dos Direitos e Deveres Individuais e Coletivos (Art. 5º). Os Municípios (Arts. 29 a 30). Do Poder Judiciário (Art. 92). Segurança Pública (Art. 144). Diretos Humanos: Teoria Geral dos Direitos Humanos. Conceito e Terminologia; Classificação dos Direitos Humanos. Fundamentos dos Direitos Humanos. Mitos e Verdades sobre os direitos Humanos. Direitos Negados e Subtraídos. Afirmação Histórica dos Direitos Humanos. Afirmação do Conceito de Pessoa na História. Grandes Etapas Históricas na Afirmação dos Direitos Humanos – Declaração Universal dos Direitos Humanos, Revolução Americana, Revolução Francesa, Organização das Nações Unidas e sua Comissão de Direitos Humanos. Direitos Humanos no Brasil – Constituição de 1934 e de 1988. Regras de Beijing. Proteção de Grupos Vulneráveis. Diversidade Étnico-Racial - Racismo: causas, tipos, racismo estrutural e ocorrências no Brasil e sexual. Direito Penal e Legislações Especiais: Lei Orgânica do Município. Lei Municipal nº 102/2017 Plano Diretor do Município, e atualizações. Lei Municipal nº 866/1999 - Estatuto dos Servidores Públicos do Município, e atualizações. Decreto Municipal nº 53/2025 - Institui a Central de comunicações da Guarda Municipal de Cláudio, e atualizações. Decreto Municipal nº 54/2025 Regulamenta o uso de instrumentos de menor potencial ofensivo pelos Guardas Civis Municipais de Cláudio, e atualizações. Decreto Municipal nº 230/2025 - Regulamenta o uso de Arma de Fogo da Guarda Municipal de Cláudio, e atualizações. Decreto Municipal nº 231/2025 - Regulamenta as atividades, competências, rotinas operacionais e procedimentos administrativos da Intendência da Guarda Municipal de Cláudio/MG, e atualizações. Código Penal: Decreto-Lei nº 2.848, de 7 de dezembro de 1940, e atualizações: Da Aplicação da Lei Penal - Anterioridade da Lei (Art. 1º); Lei Penal no Tempo (Art. 2º); Lei Excepcional ou Temporária (Art. 3º); Tempo do Crime (Art. 4º); Territorialidade (Art. 5º); Lugar do Crime (Art. 6º); Do Crime - (Art. 13 a 25); Das Penas - Das Espécies de Pena (Art. 32); Crimes contra a Administração Pública (Art. 312 a 327). Código Processo Penal: Prisões e medidas cautelares (Art. 282 a 320); Registro, posse e comercialização de armas de fogo e munição – Estatuto do desarmamento (Art. 12 a 21); Sistema Nacional de Políticas Públicas sobre Drogas - (Art. 28 a 47); Crimes de abuso de autoridade - (Art. 9 a 38)."
+    }
+  }
+}
