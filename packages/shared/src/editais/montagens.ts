@@ -26,6 +26,7 @@ import { MONTAGEM_PARECI_NOVO_2026 } from './pareciNovo2026/montagem.js';
 import { MONTAGEM_COSTA_RICA_2026 } from './costaRica2026/montagem.js';
 import { MONTAGEM_VILA_FLORES_2026 } from './vilaFlores2026/montagem.js';
 import { MONTAGEM_TAPES_2026 } from './tapes2026/montagem.js';
+import { MONTAGEM_SANTANA_DA_BOA_VISTA_2026 } from './santanaDaBoaVista2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -53,4 +54,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_COSTA_RICA_2026,
   MONTAGEM_VILA_FLORES_2026,
   MONTAGEM_TAPES_2026,
+  MONTAGEM_SANTANA_DA_BOA_VISTA_2026,
 ];
