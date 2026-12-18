@@ -15,3 +15,4 @@ No servidor, cada arquivo vai para `ARQUIVOS_DIR/brasoes/` com o mesmo nome. O n
 | lajeado-grande-sc.png | Lajeado Grande-SC | Wikimedia Commons, "Brasão do município de Lajeado Grande (SC).png" (autor: Prefeitura Municipal de Lajeado Grande), PNG de 423 px | Domínio público |
 | nova-alianca-do-ivai-pr.png | Nova Aliança do Ivaí-PR | Wikimedia Commons, "Brasão Nova Aliança do Ivaí.png" (autor: HugoHenriqueCAP), PNG de 250 px (baixa resolução) | CC BY-SA 4.0 (citar o autor) |
 | pinhais-pr.png | Pinhais-PR | Wikimedia Commons, "Pinhais-PR brasão.png" (autor: Douglas Macarthur de Oliveira Boechat), PNG de 700 px | CC0 |
+| anchieta-sc.png | Anchieta-SC | Wikimedia Commons, "Brasao anchieta.jpg" (categoria Anchieta (Santa Catarina); autor: Prefeitura Municipal), convertido para PNG de 960 px | Domínio público (PD Brazil Government) |

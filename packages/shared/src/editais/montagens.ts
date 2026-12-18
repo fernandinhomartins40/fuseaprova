@@ -37,6 +37,7 @@ import { MONTAGEM_PORTO_BELO_PS_2026 } from './portoBeloPs2026/montagem.js';
 import { MONTAGEM_LAJEADO_GRANDE_PS_2026 } from './lajeadoGrandePs2026/montagem.js';
 import { MONTAGEM_NOVA_ALIANCA_DO_IVAI_2026 } from './novaAliancaDoIvai2026/montagem.js';
 import { MONTAGEM_PINHAIS_2026 } from './pinhais2026/montagem.js';
+import { MONTAGEM_ANCHIETA_2026 } from './anchieta2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -75,4 +76,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_LAJEADO_GRANDE_PS_2026,
   MONTAGEM_NOVA_ALIANCA_DO_IVAI_2026,
   MONTAGEM_PINHAIS_2026,
+  MONTAGEM_ANCHIETA_2026,
 ];

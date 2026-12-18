@@ -38,6 +38,7 @@ import { PACOTE_PORTO_BELO_PS_2026 } from './portoBeloPs2026/pacote.js';
 import { PACOTE_LAJEADO_GRANDE_PS_2026 } from './lajeadoGrandePs2026/pacote.js';
 import { PACOTE_NOVA_ALIANCA_DO_IVAI_2026 } from './novaAliancaDoIvai2026/pacote.js';
 import { PACOTE_PINHAIS_2026 } from './pinhais2026/pacote.js';
+import { PACOTE_ANCHIETA_2026 } from './anchieta2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -78,6 +79,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_LAJEADO_GRANDE_PS_2026,
   PACOTE_NOVA_ALIANCA_DO_IVAI_2026,
   PACOTE_PINHAIS_2026,
+  PACOTE_ANCHIETA_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */
