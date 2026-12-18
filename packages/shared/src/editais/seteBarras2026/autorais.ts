@@ -13,5 +13,6 @@ export const ASSUNTOS_AUTORAIS_SETE_BARRAS = assuntosAutoraisEducacao({
   'autoral-edu-inclusao': [1, 6, 7, 8, ...PEB],
   'autoral-edu-didatica': PEB,
   'autoral-edu-desenvolvimento': [6, 7, 8, ...PEB],
+  'autoral-edu-bncc': PEB,
   'autoral-edu-infantil': [6, 9],
 });

@@ -24,6 +24,7 @@ const ASSUNTOS = {
     nome: 'Desenvolvimento e aprendizagem',
   },
   'autoral-edu-infantil': { slug: 'educacao-infantil', nome: 'Educação infantil' },
+  'autoral-edu-bncc': { slug: 'bncc', nome: 'BNCC (Base Nacional Comum Curricular)' },
 } as const;
 
 export type ChaveAutoralEducacao = keyof typeof ASSUNTOS;

@@ -1,0 +1,485 @@
+{
+  "assunto": "autoral-edu-infantil",
+  "nome": "Educação infantil",
+  "cargos": [6, 9],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Segundo as Diretrizes Curriculares Nacionais para a Educação Infantil (Resolução CNE/CEB nº 5/2009), as práticas pedagógicas que compõem a proposta curricular da educação infantil devem ter como eixos norteadores:",
+      "alternativas": ["a alfabetização e o cálculo.", "as interações e a brincadeira.", "a disciplina e a obediência.", "a avaliação e a promoção.", "os conteúdos e as provas."],
+      "gabarito": "B",
+      "explicacao": "O art. 9º da Resolução CNE/CEB nº 5/2009 define as interações e a brincadeira como eixos norteadores das práticas pedagógicas da educação infantil. A BNCC retoma esses eixos. Alfabetização formal, provas e promoção não orientam a etapa.",
+      "aula": {
+        "titulo": "Eixos: interações e brincadeira",
+        "texto": "As **DCNEI** (art. 9º) e a **BNCC** colocam **interações** e **brincadeira** como **eixos estruturantes** da educação infantil: é por meio delas que a criança aprende e se desenvolve. As experiências devem garantir, entre outras, o conhecimento de si e do mundo, a imersão nas diferentes linguagens e o contato com a natureza.",
+        "exemplos": ["Brincadeira de faz de conta no cantinho da casinha."],
+        "macete": "Educação infantil: interagir e brincar.",
+        "atencao": "Antecipar a escolarização do ensino fundamental contraria as DCNEI."
+      },
+      "dica": "Eixos: interações e brincadeira.",
+      "dicaBolso": "DCNEI: interações e brincadeira.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução CNE/CEB nº 5, de 17 de dezembro de 2009 (DCNEI), art. 9º; BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018 (portal.mec.gov.br). Edital de Sete Barras-SP 2026 (PEB I, Parte 2: Resolução CNE/CEB nº 5/2009)."
+    },
+    {
+      "enunciado": "As DCNEI (Resolução CNE/CEB nº 5/2009) definem a criança como:",
+      "alternativas": [
+        "um adulto em miniatura, que deve ser preparado para o futuro.",
+        "sujeito histórico e de direitos que, nas interações, relações e práticas cotidianas que vivencia, constrói sua identidade pessoal e coletiva, brinca, imagina, fantasia, deseja, aprende, observa, experimenta, narra, questiona e constrói sentidos sobre a natureza e a sociedade, produzindo cultura.",
+        "ser passivo, que recebe a cultura pronta dos adultos.",
+        "aluno que deve ser avaliado para fins de promoção.",
+        "objeto de cuidados exclusivamente da família."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 4º das DCNEI define a criança como sujeito histórico e de direitos, que constrói sua identidade nas interações e práticas cotidianas, brinca, imagina, aprende, experimenta e produz cultura. As demais alternativas trazem visões que as diretrizes superam.",
+      "aula": {
+        "titulo": "Concepção de criança nas DCNEI",
+        "texto": "A criança é **sujeito histórico e de direitos**, **ativa**, que **produz cultura**. As propostas pedagógicas devem considerá-la em sua **integralidade**, respeitando seus tempos, interesses e linguagens.",
+        "exemplos": ["Valorizar as perguntas e hipóteses das crianças nas rodas de conversa."],
+        "macete": "Criança produz cultura, não só recebe.",
+        "atencao": "A visão de 'adulto em miniatura' é a que Ariès descreve na Idade Média."
+      },
+      "dica": "Criança: sujeito histórico e de direitos.",
+      "dicaBolso": "DCNEI art. 4º: sujeito de direitos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução CNE/CEB nº 5/2009 (DCNEI), art. 4º (portal.mec.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Segundo as DCNEI, as propostas pedagógicas de educação infantil devem respeitar princípios éticos, políticos e estéticos. São princípios estéticos:",
+      "alternativas": [
+        "da autonomia, da responsabilidade e da solidariedade.",
+        "dos direitos de cidadania, do exercício da criticidade e do respeito à ordem democrática.",
+        "da sensibilidade, da criatividade, da ludicidade e da liberdade de expressão nas diferentes manifestações artísticas e culturais.",
+        "da obediência, da disciplina e da ordem.",
+        "da competitividade, da eficiência e da produtividade."
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 6º das DCNEI define: princípios éticos (autonomia, responsabilidade, solidariedade, respeito ao bem comum, ao meio ambiente e às diferentes culturas, identidades e singularidades); políticos (direitos de cidadania, criticidade e respeito à ordem democrática); e estéticos (sensibilidade, criatividade, ludicidade e liberdade de expressão).",
+      "aula": {
+        "titulo": "Princípios das DCNEI (art. 6º)",
+        "texto": "**Éticos:** autonomia, responsabilidade, solidariedade, respeito ao bem comum, ao meio ambiente e às diferenças. **Políticos:** direitos de cidadania, criticidade, ordem democrática. **Estéticos:** sensibilidade, criatividade, ludicidade, liberdade de expressão.",
+        "exemplos": ["Ateliê de pintura livre valoriza os princípios estéticos."],
+        "macete": "Estético = arte e sensibilidade; político = cidadania; ético = convivência.",
+        "atencao": "Autonomia é princípio ético, não estético."
+      },
+      "dica": "Estéticos: sensibilidade, criatividade, ludicidade.",
+      "dicaBolso": "DCNEI: éticos, políticos, estéticos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução CNE/CEB nº 5/2009 (DCNEI), art. 6º (portal.mec.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "De acordo com as DCNEI, é obrigatória a matrícula na educação infantil de crianças que completam 4 ou 5 anos até:",
+      "alternativas": ["31 de dezembro do ano da matrícula.", "31 de março do ano em que ocorrer a matrícula.", "30 de junho do ano da matrícula.", "1º de fevereiro do ano da matrícula.", "31 de julho do ano anterior."],
+      "gabarito": "B",
+      "explicacao": "O art. 5º, §2º, das DCNEI torna obrigatória a matrícula na educação infantil de crianças que completam 4 ou 5 anos até o dia 31 de março do ano em que ocorrer a matrícula. As que completam 6 anos após essa data devem ser matriculadas na educação infantil (§3º).",
+      "aula": {
+        "titulo": "Data de corte: 31 de março",
+        "texto": "**§2º:** obrigatória a matrícula de quem completa **4 ou 5 anos até 31 de março**. **§3º:** quem completa **6 anos depois de 31 de março** continua na **educação infantil**. O mesmo marco vale para o ingresso no 1º ano do ensino fundamental (6 anos completos até 31 de março).",
+        "exemplos": ["Criança que faz 6 anos em maio fica mais um ano na pré-escola."],
+        "macete": "Corte etário: 31/3.",
+        "atencao": "O STF validou a data de corte de 31 de março (ADC 17 e ADPF 292, 2018)."
+      },
+      "dica": "Data de corte: 31 de março.",
+      "dicaBolso": "Corte: 31 de março.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução CNE/CEB nº 5/2009 (DCNEI), art. 5º, §§ 2º e 3º (portal.mec.gov.br); STF, ADC 17 e ADPF 292. Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Segundo o art. 10 das DCNEI, as instituições de educação infantil devem criar procedimentos para acompanhamento do trabalho pedagógico e para avaliação do desenvolvimento das crianças. Esses procedimentos ocorrem:",
+      "alternativas": [
+        "com objetivo de seleção, promoção ou classificação das crianças.",
+        "sem objetivo de seleção, promoção ou classificação, por meio da observação crítica e criativa das atividades, brincadeiras e interações e da utilização de múltiplos registros.",
+        "por meio de provas escritas bimestrais.",
+        "apenas no final do ano, para decidir a retenção.",
+        "por notas de zero a dez em cada campo de experiência."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 10 das DCNEI determina que a avaliação na educação infantil ocorra sem objetivo de seleção, promoção ou classificação, com observação crítica e criativa e múltiplos registros (relatórios, fotografias, desenhos, álbuns), garantindo continuidade nas transições e a não retenção das crianças.",
+      "aula": {
+        "titulo": "Avaliação na educação infantil",
+        "texto": "**Sem seleção, promoção ou classificação.** Instrumentos: **observação** e **múltiplos registros** (relatórios, fotos, desenhos, álbuns, portfólios). Garantir **continuidade** nas **transições** (casa/instituição, creche/pré-escola, pré-escola/fundamental), **documentação** para as famílias e **não retenção**.",
+        "exemplos": ["Portfólio com fotos e falas da criança ao longo do semestre."],
+        "macete": "Observar e registrar, nunca reprovar.",
+        "atencao": "A LDB (art. 31, I) diz o mesmo: acompanhamento e registro, sem promoção."
+      },
+      "dica": "Avaliação: observação e registros, sem classificar.",
+      "dicaBolso": "Ed. infantil: não retém.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução CNE/CEB nº 5/2009 (DCNEI), art. 10; Lei nº 9.394/1996, art. 31, I (portal.mec.gov.br; planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "A BNCC estabelece seis direitos de aprendizagem e desenvolvimento na educação infantil. Assinale a alternativa que os apresenta corretamente.",
+      "alternativas": [
+        "Ler, escrever, contar, desenhar, cantar e dançar.",
+        "Conviver, brincar, participar, explorar, expressar e conhecer-se.",
+        "Obedecer, copiar, repetir, memorizar, calcular e recitar.",
+        "Competir, vencer, liderar, produzir, avaliar e classificar.",
+        "Observar, registrar, avaliar, promover, reter e certificar."
+      ],
+      "gabarito": "B",
+      "explicacao": "A BNCC define seis direitos de aprendizagem e desenvolvimento na educação infantil: conviver, brincar, participar, explorar, expressar e conhecer-se. Eles se articulam aos eixos interações e brincadeira e aos cinco campos de experiências.",
+      "aula": {
+        "titulo": "Seis direitos de aprendizagem",
+        "texto": "**Conviver** com outras crianças e adultos; **brincar** de diversas formas; **participar** ativamente das atividades e decisões; **explorar** movimentos, sons, formas, texturas, cores, palavras; **expressar** necessidades, emoções, dúvidas, hipóteses; **conhecer-se** e construir identidade pessoal, social e cultural.",
+        "exemplos": ["Crianças escolhem o nome do projeto da turma: direito de participar."],
+        "macete": "CBPEEC: Conviver, Brincar, Participar, Explorar, Expressar, Conhecer-se.",
+        "atencao": "São direitos da criança, não 'conteúdos' a cumprir."
+      },
+      "dica": "Seis verbos: conviver, brincar, participar, explorar, expressar, conhecer-se.",
+      "dicaBolso": "BNCC EI: 6 direitos.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, capítulo A etapa da Educação Infantil (basenacionalcomum.mec.gov.br). Edital de Sete Barras-SP 2026 (A Educação Infantil na perspectiva da BNCC)."
+    },
+    {
+      "enunciado": "Na BNCC, a organização curricular da educação infantil está estruturada em cinco campos de experiências. NÃO é um campo de experiências:",
+      "alternativas": [
+        "O eu, o outro e o nós.",
+        "Corpo, gestos e movimentos.",
+        "Traços, sons, cores e formas.",
+        "Escuta, fala, pensamento e imaginação.",
+        "Língua portuguesa, matemática e ciências."
+      ],
+      "gabarito": "E",
+      "explicacao": "Os cinco campos de experiências da BNCC são: O eu, o outro e o nós; Corpo, gestos e movimentos; Traços, sons, cores e formas; Escuta, fala, pensamento e imaginação; e Espaços, tempos, quantidades, relações e transformações. Componentes curriculares como língua portuguesa e matemática organizam o ensino fundamental, não a educação infantil.",
+      "aula": {
+        "titulo": "Cinco campos de experiências",
+        "texto": "**1)** O eu, o outro e o nós; **2)** Corpo, gestos e movimentos; **3)** Traços, sons, cores e formas; **4)** Escuta, fala, pensamento e imaginação; **5)** Espaços, tempos, quantidades, relações e transformações. Em cada campo há **objetivos de aprendizagem e desenvolvimento** por grupo etário.",
+        "exemplos": ["Contar os colegas presentes na roda: Espaços, tempos, quantidades, relações e transformações."],
+        "macete": "Eu-outro, corpo, arte, linguagem, mundo.",
+        "atencao": "Na educação infantil não há disciplinas."
+      },
+      "dica": "Cinco campos, nenhuma disciplina.",
+      "dicaBolso": "BNCC EI: 5 campos.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, capítulo A etapa da Educação Infantil (basenacionalcomum.mec.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Na BNCC, os objetivos de aprendizagem e desenvolvimento da educação infantil são organizados em três grupos por faixa etária. As crianças de 1 ano e 7 meses a 3 anos e 11 meses compõem o grupo das:",
+      "alternativas": ["bebês.", "crianças bem pequenas.", "crianças pequenas.", "crianças em idade pré-escolar.", "crianças da primeira infância tardia."],
+      "gabarito": "B",
+      "explicacao": "A BNCC organiza três grupos: bebês (zero a 1 ano e 6 meses), crianças bem pequenas (1 ano e 7 meses a 3 anos e 11 meses) e crianças pequenas (4 anos a 5 anos e 11 meses).",
+      "aula": {
+        "titulo": "Grupos etários na BNCC",
+        "texto": "**Bebês:** 0 a **1a6m**. **Crianças bem pequenas:** **1a7m a 3a11m**. **Crianças pequenas:** **4a a 5a11m**. Os grupos não devem ser vistos de forma rígida: há diferenças de ritmo entre as crianças.",
+        "exemplos": ["Código EI02EO01: educação infantil, grupo 02 (crianças bem pequenas), campo 'O eu, o outro e o nós', objetivo 01."],
+        "macete": "Bebê, bem pequena, pequena.",
+        "atencao": "No código, 01 = bebês, 02 = bem pequenas, 03 = pequenas."
+      },
+      "dica": "1a7m a 3a11m: crianças bem pequenas.",
+      "dicaBolso": "Grupos: bebês, bem pequenas, pequenas.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, capítulo A etapa da Educação Infantil. Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Na BNCC, o campo de experiências 'Escuta, fala, pensamento e imaginação' valoriza, entre outras, as experiências em que as crianças:",
+      "alternativas": [
+        "participam de situações de comunicação oral, ouvem e contam histórias, e se aproximam da cultura escrita, inclusive com escritas espontâneas, sem a exigência de alfabetização formal.",
+        "são alfabetizadas por meio de cartilhas e cópia diária.",
+        "realizam exclusivamente atividades de coordenação motora em folhas xerocadas.",
+        "permanecem em silêncio para aprender a disciplina.",
+        "fazem provas de leitura para ingressar no ensino fundamental."
+      ],
+      "gabarito": "A",
+      "explicacao": "O campo 'Escuta, fala, pensamento e imaginação' valoriza a oralidade, a escuta de histórias, a participação em conversas e a aproximação com a cultura escrita (inclusive por escritas espontâneas e hipóteses sobre a escrita), sem antecipar a alfabetização formal do ensino fundamental.",
+      "aula": {
+        "titulo": "Linguagem oral e escrita na educação infantil",
+        "texto": "Na educação infantil, a criança **fala, escuta, conta e reconta histórias**, convive com **livros** e **textos** e levanta **hipóteses** sobre a escrita (**escrita espontânea**). O foco é a **imersão na cultura escrita**, e não a alfabetização sistemática, que é ação pedagógica dos dois primeiros anos do ensino fundamental.",
+        "exemplos": ["A criança 'escreve' a lista de compras do faz de conta do seu jeito."],
+        "macete": "Ler para elas, com elas e deixar que escrevam do seu jeito.",
+        "atencao": "Escrita espontânea é aceita e valorizada como hipótese."
+      },
+      "dica": "Cultura escrita sim; alfabetização formal não.",
+      "dicaBolso": "Escuta, fala, pensamento e imaginação.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, capítulo A etapa da Educação Infantil. Edital de Sete Barras-SP 2026 (A escrita e a leitura na Educação Infantil)."
+    },
+    {
+      "enunciado": "Uma educadora de creche organiza a rotina de modo que as crianças lavem as mãos antes das refeições, sejam incentivadas a se servir e a comer sozinhas e tenham o momento da troca de fraldas como oportunidade de interação, com conversa e respeito à privacidade. Essa prática está de acordo com o princípio da educação infantil de:",
+      "alternativas": [
+        "separar cuidar e educar em momentos distintos e profissionais diferentes.",
+        "indissociabilidade entre cuidar e educar.",
+        "priorizar o conteúdo escolar sobre os cuidados.",
+        "terceirizar os cuidados pessoais às famílias.",
+        "acelerar a autonomia por meio de punições."
+      ],
+      "gabarito": "B",
+      "explicacao": "As DCNEI e a BNCC afirmam que cuidar e educar são indissociáveis: os momentos de alimentação, higiene e sono são também educativos, promovem a autonomia e devem respeitar a dignidade e a privacidade da criança. Separá-los ou usá-los com punições contraria esse princípio.",
+      "aula": {
+        "titulo": "Educar e cuidar",
+        "texto": "**Cuidar e educar** são **indissociáveis** na educação infantil. Rotinas de **alimentação**, **higiene** (lavar as mãos, troca de fraldas, uso do banheiro) e **sono** são momentos de **vínculo**, **linguagem** e **autonomia**, com respeito à **privacidade** e ao ritmo de cada criança.",
+        "exemplos": ["Narrar para o bebê o que está fazendo durante a troca."],
+        "macete": "Toda hora de cuidado é hora de aprender.",
+        "atencao": "Lavar as mãos antes das refeições e após usar o banheiro é medida básica de prevenção de doenças."
+      },
+      "dica": "Cuidar e educar não se separam.",
+      "dicaBolso": "Cuidar = educar.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução CNE/CEB nº 5/2009 (DCNEI), art. 8º; BRASIL. MEC. Base Nacional Comum Curricular, 2018, capítulo A etapa da Educação Infantil; BRASIL. MEC. Parâmetros Nacionais de Qualidade da Educação Infantil. Brasília, 2018. Edital de Sete Barras-SP 2026 (Sono, alimentação, higiene e segurança; Monitor: cuidados e promoção da autonomia)."
+    },
+    {
+      "enunciado": "Segundo as DCNEI, considera-se educação infantil em tempo parcial a jornada de, no mínimo, ______ horas diárias e, em tempo integral, a jornada com duração igual ou superior a ______ horas diárias, compreendendo o tempo total que a criança permanece na instituição.\n\nAssinale a alternativa que preenche correta e respectivamente as lacunas.",
+      "alternativas": ["três / seis", "quatro / sete", "cinco / oito", "quatro / oito", "seis / dez"],
+      "gabarito": "B",
+      "explicacao": "O art. 5º, §6º, das DCNEI considera tempo parcial a jornada de no mínimo quatro horas diárias e tempo integral a jornada igual ou superior a sete horas diárias. A LDB (art. 31, III) adota os mesmos parâmetros.",
+      "aula": {
+        "titulo": "Jornada na educação infantil",
+        "texto": "**Parcial:** mínimo de **4 horas** por dia. **Integral:** **7 horas ou mais** por dia. Oferta **diurna**, em **espaços institucionais não domésticos**, públicos ou privados, que **educam e cuidam** de crianças de 0 a 5 anos (DCNEI, art. 5º).",
+        "exemplos": ["Creche das 7h às 17h: jornada integral."],
+        "macete": "4 parcial, 7 integral.",
+        "atencao": "As DCNEI exigem que a oferta seja no período diurno."
+      },
+      "dica": "Parcial ≥ 4 h; integral ≥ 7 h.",
+      "dicaBolso": "4 h e 7 h.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução CNE/CEB nº 5/2009 (DCNEI), art. 5º, caput e §6º; Lei nº 9.394/1996, art. 31, III. Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Ao tratar da transição da educação infantil para o ensino fundamental, a BNCC recomenda que:",
+      "alternativas": [
+        "a pré-escola antecipe os conteúdos do 1º ano, com cadernos e provas.",
+        "haja equilíbrio entre as mudanças introduzidas, garantindo integração e continuidade dos processos de aprendizagem, com registros que informem o percurso da criança.",
+        "a criança seja submetida a teste de prontidão para ingressar no 1º ano.",
+        "o ensino fundamental ignore as experiências vividas na educação infantil.",
+        "as crianças sejam retidas na pré-escola até lerem fluentemente."
+      ],
+      "gabarito": "B",
+      "explicacao": "A BNCC orienta que a transição seja cuidadosa, com equilíbrio entre mudanças e continuidade, respeitando as singularidades das crianças, e que relatórios, portfólios e registros informem os professores do ensino fundamental sobre os processos vividos. Antecipar escolarização, testes de prontidão ou retenção contrariam as DCNEI e a BNCC.",
+      "aula": {
+        "titulo": "Transição para o ensino fundamental",
+        "texto": "A transição exige **continuidade**: o 1º ano acolhe e **dá sequência** às experiências da educação infantil. **Registros** e **portfólios** levam a história da criança. A BNCC apresenta uma **síntese das aprendizagens** esperadas em cada campo, como **referência**, e **não como condição** para a passagem.",
+        "exemplos": ["Visita das crianças da pré-escola à escola de ensino fundamental antes da mudança."],
+        "macete": "Transição é ponte, não prova.",
+        "atencao": "Não existe teste de prontidão como condição de matrícula."
+      },
+      "dica": "Continuidade e registros, sem retenção.",
+      "dicaBolso": "Transição: continuidade.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, capítulo A etapa da Educação Infantil; Resolução CNE/CEB nº 5/2009, art. 10 e 11. Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Segundo as DCNEI, a proposta pedagógica das instituições de educação infantil deve garantir que elas cumpram plenamente sua função sociopolítica e pedagógica. Faz parte dessa função:",
+      "alternativas": [
+        "oferecer condições e recursos para que as crianças usufruam seus direitos civis, humanos e sociais e assumir a responsabilidade de compartilhar e complementar a educação e o cuidado das crianças com as famílias.",
+        "substituir integralmente a família na educação das crianças.",
+        "preparar as crianças exclusivamente para a alfabetização.",
+        "selecionar as crianças mais aptas para o ensino fundamental.",
+        "manter as crianças em silêncio para garantir a ordem."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 7º das DCNEI diz que a proposta pedagógica deve garantir que as instituições ofereçam condições para que as crianças usufruam seus direitos, assumam a responsabilidade de compartilhar e complementar a educação e o cuidado com as famílias, possibilitem a convivência entre crianças e adultos, promovam a igualdade de oportunidades e construam novas formas de sociabilidade e subjetividade comprometidas com a ludicidade, a democracia e a sustentabilidade.",
+      "aula": {
+        "titulo": "Função sociopolítica e pedagógica (art. 7º)",
+        "texto": "A instituição: garante **direitos**; **compartilha e complementa** a educação e o cuidado com as **famílias**; possibilita a **convivência** entre crianças e adultos; promove **igualdade de oportunidades**; constrói sociabilidades comprometidas com a **ludicidade**, a **democracia**, a **sustentabilidade** e o rompimento de relações de dominação (etária, socioeconômica, étnico-racial, de gênero, regional, linguística e religiosa).",
+        "exemplos": ["Reunião para planejar com as famílias a adaptação do bebê."],
+        "macete": "Complementa a família, não a substitui.",
+        "atencao": "A LDB (art. 29) também fala em complementar a ação da família e da comunidade."
+      },
+      "dica": "Compartilhar e complementar com a família.",
+      "dicaBolso": "DCNEI art. 7º: complementar a família.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução CNE/CEB nº 5/2009 (DCNEI), art. 7º; Lei nº 9.394/1996, art. 29. Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Zilma de Moraes Ramos de Oliveira, ao discutir a organização do ambiente na educação infantil, destaca que:",
+      "alternativas": [
+        "o espaço físico é neutro e não interfere nas aprendizagens.",
+        "o ambiente, com a organização dos espaços, materiais e tempos, é um elemento do currículo e deve favorecer interações, escolhas, autonomia e diferentes formas de brincar.",
+        "as salas devem ter carteiras enfileiradas, como no ensino fundamental.",
+        "os materiais devem ficar fora do alcance das crianças, sob controle do adulto.",
+        "a rotina deve ser rígida e igual para todas as idades."
+      ],
+      "gabarito": "B",
+      "explicacao": "Na literatura de referência (Oliveira; Parâmetros de Qualidade do MEC), o ambiente é parte do currículo: a organização de espaços, materiais e tempos deve favorecer interações, escolhas, autonomia e o brincar, com materiais acessíveis e rotinas flexíveis adequadas às idades.",
+      "aula": {
+        "titulo": "Espaço e tempo como currículo",
+        "texto": "Espaços organizados em **cantos ou ambientes** (casinha, leitura, construção, artes), **materiais ao alcance** das crianças, **áreas externas** e **rotinas** que alternam atividades **coletivas, em pequenos grupos e individuais**, **dirigidas e livres**, **agitadas e calmas**. O espaço é o 'terceiro educador'.",
+        "exemplos": ["Prateleiras baixas com livros que as crianças podem pegar sozinhas."],
+        "macete": "Ambiente também ensina.",
+        "atencao": "Rotina é estável, mas flexível; não é rígida."
+      },
+      "dica": "Ambiente é elemento do currículo.",
+      "dicaBolso": "Espaço educa.",
+      "fonte": "Autoral (Fuse Aprova). Base: OLIVEIRA, Zilma de Moraes Ramos de. Educação Infantil: fundamentos e métodos. São Paulo: Cortez; BRASIL. MEC. Parâmetros Nacionais de Qualidade da Educação Infantil. Brasília, 2018. Edital de Sete Barras-SP 2026 (bibliografia)."
+    },
+    {
+      "enunciado": "Segundo a BNCC, no campo de experiências 'Espaços, tempos, quantidades, relações e transformações', as crianças:",
+      "alternativas": [
+        "devem memorizar a tabuada até o 5.",
+        "vivem em espaços e tempos de diferentes dimensões e demonstram curiosidade sobre o mundo físico e sociocultural, e, nas experiências, contam, comparam, classificam, medem e observam fenômenos naturais e sociais.",
+        "aprendem exclusivamente a escrever numerais em fichas de cópia.",
+        "não devem lidar com quantidades antes do ensino fundamental.",
+        "estudam frações e decimais."
+      ],
+      "gabarito": "B",
+      "explicacao": "Esse campo da BNCC valoriza a curiosidade das crianças sobre o mundo físico e sociocultural e as experiências em que observam, manipulam objetos, contam, comparam, classificam, ordenam, medem e investigam fenômenos e transformações. Não propõe memorização de tabuada nem cópia mecânica.",
+      "aula": {
+        "titulo": "Matemática na educação infantil",
+        "texto": "A criança constrói noções de **número**, **espaço**, **tempo**, **medida** e **relações** em situações **significativas**: contar os colegas, dividir materiais, comparar alturas, marcar o calendário, cozinhar seguindo receita. Kamii lembra que o número é **construído** pela criança, não apenas memorizado.",
+        "exemplos": ["Votar o nome da boneca da turma e contar os votos."],
+        "macete": "Contar, comparar, classificar, medir: brincando.",
+        "atencao": "Recitar números não é o mesmo que compreender quantidades."
+      },
+      "dica": "Matemática na EI: situações significativas.",
+      "dicaBolso": "Campo ETQRT: contar, comparar, medir.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, capítulo A etapa da Educação Infantil; KAMII, Constance. A criança e o número. Campinas: Papirus, 2003. Edital de Sete Barras-SP 2026 (A matemática na Educação Infantil)."
+    },
+    {
+      "enunciado": "Quanto à segurança das crianças na educação infantil, é prática adequada:",
+      "alternativas": [
+        "deixar produtos de limpeza em prateleiras baixas, para facilitar o uso.",
+        "colocar bebês para dormir de barriga para cima (posição supina), em berço sem travesseiros, almofadas ou objetos soltos, como forma de reduzir o risco de morte súbita.",
+        "permitir que crianças pequenas brinquem com objetos muito pequenos, como contas e moedas, sem supervisão.",
+        "oferecer alimentos inteiros e duros, como uvas inteiras, a bebês de 1 ano sem supervisão.",
+        "deixar portões e janelas abertos para ventilação, sem proteção."
+      ],
+      "gabarito": "B",
+      "explicacao": "A recomendação do Ministério da Saúde e da Sociedade Brasileira de Pediatria é colocar o bebê para dormir de barriga para cima, em superfície firme, sem travesseiros, almofadas, protetores ou objetos soltos, para reduzir o risco de síndrome da morte súbita do lactente. As demais alternativas aumentam riscos de intoxicação, engasgo e quedas.",
+      "aula": {
+        "titulo": "Prevenção de acidentes na creche",
+        "texto": "**Sono seguro:** bebê de **barriga para cima**, berço firme, **sem objetos soltos**. **Engasgo:** evitar objetos pequenos e alimentos duros e arredondados inteiros; supervisionar as refeições. **Intoxicação:** produtos de limpeza e medicamentos **trancados e fora do alcance**. **Quedas:** proteção em janelas, escadas e trocadores; **nunca deixar a criança sozinha no trocador**.",
+        "exemplos": ["Cortar a uva em quatro partes para crianças pequenas."],
+        "macete": "Barriga para cima para dormir.",
+        "atencao": "A Lei Lucas exige capacitação anual em primeiros socorros para parte da equipe."
+      },
+      "dica": "Sono seguro: de barriga para cima.",
+      "dicaBolso": "Bebê dorme de barriga para cima.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. Ministério da Saúde. Caderneta da Criança. 2. ed. Brasília: MS, 2020 (sono seguro e prevenção de acidentes); SOCIEDADE BRASILEIRA DE PEDIATRIA. Manual de orientação: prevenção de acidentes; Lei nº 13.722/2018. Edital de Sete Barras-SP 2026 (Sono, alimentação, higiene e segurança; Monitor: prevenção de acidentes)."
+    },
+    {
+      "enunciado": "Leia a situação: na roda de conversa, a professora de pré-escola pergunta às crianças por que as folhas da árvore do pátio estão caindo. As crianças levantam hipóteses, observam as folhas, comparam cores e depois registram as descobertas em desenhos. Essa atividade contempla, principalmente, o direito de aprendizagem de:",
+      "alternativas": ["explorar.", "obedecer.", "memorizar.", "copiar.", "competir."],
+      "gabarito": "A",
+      "explicacao": "O direito de explorar, na BNCC, envolve explorar movimentos, gestos, sons, formas, texturas, cores, elementos da natureza, ampliando saberes sobre a cultura e a natureza. A atividade também contempla expressar e participar, mas obedecer, memorizar, copiar e competir não são direitos de aprendizagem da BNCC.",
+      "aula": {
+        "titulo": "Direito de explorar",
+        "texto": "**Explorar** movimentos, gestos, sons, formas, texturas, cores, palavras, emoções, transformações, relacionamentos, histórias, objetos e **elementos da natureza**, na escola e fora dela, ampliando seus saberes sobre a cultura, em suas diversas modalidades: as artes, a escrita, a ciência e a tecnologia.",
+        "exemplos": ["Investigar o que flutua e o que afunda na bacia de água."],
+        "macete": "Explorar = investigar o mundo com os sentidos.",
+        "atencao": "Uma mesma atividade pode contemplar vários direitos ao mesmo tempo."
+      },
+      "dica": "Observar e investigar a natureza = explorar.",
+      "dicaBolso": "Explorar: investigar o mundo.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, capítulo A etapa da Educação Infantil. Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Segundo a BNCC, a intencionalidade educativa na educação infantil consiste em:",
+      "alternativas": [
+        "deixar as crianças brincarem livremente, sem qualquer planejamento do educador.",
+        "organizar e propor experiências que permitam às crianças conhecer a si e ao outro e conhecer e compreender as relações com a natureza, com a cultura e com a produção científica, refletindo, selecionando, organizando, planejando, mediando e monitorando o conjunto das práticas e interações.",
+        "aplicar exercícios de prontidão para a alfabetização.",
+        "controlar o comportamento das crianças por meio de recompensas.",
+        "seguir rigidamente a apostila escolhida pela rede."
+      ],
+      "gabarito": "B",
+      "explicacao": "A BNCC afirma que a intencionalidade educativa consiste na organização e proposição, pelo educador, de experiências que permitam às crianças conhecer a si e ao outro e compreender as relações com a natureza, a cultura e a ciência, o que exige refletir, selecionar, organizar, planejar, mediar e monitorar as práticas e interações, além de acompanhar e registrar.",
+      "aula": {
+        "titulo": "Intencionalidade educativa",
+        "texto": "O educador **planeja, organiza, medeia, monitora, observa e registra**. Brincar não significa ausência de planejamento: o educador escolhe **materiais, espaços e tempos** e acompanha as aprendizagens. Os registros (relatórios, portfólios, fotos, desenhos) evidenciam o percurso.",
+        "exemplos": ["Escolher materiais não estruturados para estimular construções criativas."],
+        "macete": "Brincar livre com professor atento e intencional.",
+        "atencao": "Intencionalidade não é dirigismo."
+      },
+      "dica": "Intencionalidade: planejar, mediar e acompanhar.",
+      "dicaBolso": "EI: intencionalidade educativa.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, capítulo A etapa da Educação Infantil. Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "O campo de experiências 'O eu, o outro e o nós', na BNCC, enfatiza:",
+      "alternativas": [
+        "as interações com pares e adultos, a construção da identidade e da autonomia, o reconhecimento e o respeito às diferenças.",
+        "exclusivamente atividades motoras de equilíbrio.",
+        "o domínio do traçado das letras.",
+        "o cálculo de operações simples.",
+        "a memorização de datas comemorativas."
+      ],
+      "gabarito": "A",
+      "explicacao": "O campo 'O eu, o outro e o nós' trata das interações e da construção da identidade, da autonomia, do sentimento de pertencimento, do respeito às diferenças e da convivência. Atividades motoras pertencem principalmente a 'Corpo, gestos e movimentos'; noções de quantidade, a 'Espaços, tempos, quantidades, relações e transformações'.",
+      "aula": {
+        "titulo": "O eu, o outro e o nós",
+        "texto": "Na interação com **pares e adultos**, a criança constrói **identidade**, **autonomia**, **senso de autocuidado**, **reciprocidade**, **pertencimento** e aprende a **respeitar as diferenças** (culturais, étnico-raciais, de gênero, de capacidade).",
+        "exemplos": ["Roda em que cada criança conta sobre sua família e as diferentes formas de família são valorizadas."],
+        "macete": "Eu (identidade), outro (diferença), nós (convivência).",
+        "atencao": "Esse campo dialoga com os princípios éticos das DCNEI."
+      },
+      "dica": "Identidade, autonomia e respeito às diferenças.",
+      "dicaBolso": "O eu, o outro e o nós: convivência.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, capítulo A etapa da Educação Infantil. Edital de Sete Barras-SP 2026 (Diversidade e Pluralidade cultural)."
+    },
+    {
+      "enunciado": "Sobre o campo de experiências 'Corpo, gestos e movimentos' da BNCC, é correto afirmar que:",
+      "alternativas": [
+        "o corpo deve ser disciplinado e contido para que a criança aprenda.",
+        "com o corpo, por meio dos sentidos, gestos e movimentos, as crianças exploram o mundo, o espaço e os objetos do seu entorno, estabelecem relações, expressam-se, brincam e produzem conhecimentos sobre si, sobre o outro e sobre o universo social e cultural.",
+        "o movimento é restrito ao horário de educação física.",
+        "esse campo trata apenas de esportes coletivos.",
+        "as crianças devem ficar sentadas a maior parte do tempo."
+      ],
+      "gabarito": "B",
+      "explicacao": "A BNCC afirma que, com o corpo, pelos sentidos, gestos e movimentos, as crianças exploram o mundo e se expressam, e que a instituição deve promover oportunidades ricas de explorar e vivenciar um amplo repertório de movimentos, sem restringi-los a um horário ou a esportes.",
+      "aula": {
+        "titulo": "Corpo, gestos e movimentos",
+        "texto": "O corpo é **linguagem** e **forma de conhecer**. A escola deve garantir **espaços amplos**, **brincadeiras de movimento**, **dança**, **música**, **jogos** e o **cuidado com o corpo**. Dialoga com a **psicomotricidade** (Fonseca) e com a importância do movimento em **Wallon**.",
+        "exemplos": ["Circuito com túnel, cordas e cones no pátio."],
+        "macete": "Criança aprende com o corpo inteiro.",
+        "atencao": "Conter o movimento o tempo todo contraria a BNCC."
+      },
+      "dica": "O corpo é meio de explorar e se expressar.",
+      "dicaBolso": "Corpo, gestos e movimentos.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, capítulo A etapa da Educação Infantil. Edital de Sete Barras-SP 2026 (Psicomotricidade; Movimento, arte e musicalidade)."
+    },
+    {
+      "enunciado": "O campo de experiências 'Traços, sons, cores e formas', da BNCC, propõe que a educação infantil:",
+      "alternativas": [
+        "promova a participação das crianças em tempos e espaços para a produção, manifestação e apreciação artística, favorecendo o desenvolvimento da sensibilidade, da criatividade e da expressão pessoal.",
+        "ensine técnicas de desenho realista para formar artistas.",
+        "ofereça desenhos prontos para colorir sem sair da linha.",
+        "restrinja a música às datas comemorativas.",
+        "dispense o contato com obras de arte e manifestações culturais."
+      ],
+      "gabarito": "A",
+      "explicacao": "A BNCC propõe que a criança vivencie diversas formas de expressão e linguagens (artes visuais, música, teatro, dança, audiovisual), com produção, manifestação e apreciação artística, desenvolvendo sensibilidade, criatividade e expressão pessoal. Desenhos prontos para colorir e música só em datas comemorativas limitam essa proposta.",
+      "aula": {
+        "titulo": "Traços, sons, cores e formas",
+        "texto": "Convivência com **manifestações artísticas e culturais** locais e universais; **produção** (pintar, modelar, cantar, dramatizar), **apreciação** e **expressão pessoal**. Relaciona-se aos princípios **estéticos** das DCNEI (sensibilidade, criatividade, ludicidade).",
+        "exemplos": ["Explorar instrumentos feitos com sucata e criar sons."],
+        "macete": "Produzir, apreciar, expressar.",
+        "atencao": "Folha mimeografada para colorir não é experiência artística rica."
+      },
+      "dica": "Produção, apreciação e expressão artística.",
+      "dicaBolso": "Traços, sons, cores e formas: arte.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, capítulo A etapa da Educação Infantil. Edital de Sete Barras-SP 2026 (Movimento, arte e musicalidade)."
+    },
+    {
+      "enunciado": "De acordo com as DCNEI, as propostas pedagógicas das instituições de educação infantil que atendem crianças indígenas e crianças do campo devem:",
+      "alternativas": [
+        "adotar o mesmo calendário e as mesmas práticas das escolas urbanas, sem adaptações.",
+        "reconhecer os modos próprios de vida, valorizar as culturas e os saberes das comunidades e flexibilizar, quando necessário, calendário, rotinas e atividades, respeitando as especificidades.",
+        "proibir o uso das línguas maternas indígenas.",
+        "dispensar a participação das famílias e comunidades.",
+        "oferecer apenas atendimento em período noturno."
+      ],
+      "gabarito": "B",
+      "explicacao": "Os arts. 8º, §§ 2º e 3º, das DCNEI tratam das crianças indígenas e das crianças filhas de agricultores familiares, extrativistas, pescadores artesanais, ribeirinhos, assentados, acampados, quilombolas e povos da floresta: as propostas devem reconhecer os modos de vida, valorizar culturas e saberes, flexibilizar calendário e rotinas quando necessário e garantir autonomia dos povos indígenas na escolha dos modos de educação.",
+      "aula": {
+        "titulo": "Diversidade nas DCNEI",
+        "texto": "Para as **crianças indígenas**: proposta com autonomia dos povos, dar continuidade à educação tradicional, preservar a **língua** e as práticas. Para as **crianças do campo**: reconhecer os **modos de vida**, valorizar **saberes** e a **cultura** do campo, **flexibilizar calendário e rotinas** conforme as atividades econômicas e prever oferta **próxima** à comunidade.",
+        "exemplos": ["Calendário da creche rural que considera a época da colheita."],
+        "macete": "Respeitar o modo de vida da comunidade.",
+        "atencao": "O transporte longo de crianças pequenas deve ser evitado."
+      },
+      "dica": "Valorizar culturas e flexibilizar rotinas.",
+      "dicaBolso": "DCNEI: campo e indígenas.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução CNE/CEB nº 5/2009 (DCNEI), art. 8º, §§ 2º e 3º (portal.mec.gov.br). Edital de Sete Barras-SP 2026 (Diversidade e Pluralidade cultural)."
+    },
+    {
+      "enunciado": "Na educação infantil, segundo a BNCC, o educador deve acompanhar as aprendizagens das crianças por meio de:",
+      "alternativas": [
+        "provas escritas e notas.",
+        "diversos registros, feitos em diferentes momentos, tanto pelos professores quanto pelas crianças, como relatórios, portfólios, fotografias, desenhos e textos.",
+        "fichas de comportamento com punições.",
+        "testes de QI aplicados pelo professor.",
+        "comparação entre as crianças da turma para formar um ranking."
+      ],
+      "gabarito": "B",
+      "explicacao": "A BNCC orienta que o acompanhamento na educação infantil ocorra por meio de diversos registros, feitos por professores e crianças em diferentes momentos (relatórios, portfólios, fotografias, desenhos e textos), que evidenciem a progressão das aprendizagens, sem intenção de seleção, promoção ou classificação.",
+      "aula": {
+        "titulo": "Documentação pedagógica",
+        "texto": "**Registros** (relatórios descritivos, **portfólios**, fotos, vídeos, desenhos, falas transcritas) mostram o **percurso** de cada criança e ajudam a **replanejar**. São compartilhados com as **famílias** e acompanham a criança na transição para o ensino fundamental.",
+        "exemplos": ["Mural com fotos e falas das crianças sobre o projeto da horta."],
+        "macete": "Documentar é tornar visível a aprendizagem.",
+        "atencao": "Nada de ranking nem nota na educação infantil."
+      },
+      "dica": "Registros diversos, sem classificar.",
+      "dicaBolso": "Portfólio e relatório.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, capítulo A etapa da Educação Infantil; Resolução CNE/CEB nº 5/2009, art. 10. Edital de Sete Barras-SP 2026."
+    }
+  ]
+}

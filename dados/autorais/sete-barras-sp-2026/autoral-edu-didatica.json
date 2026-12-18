@@ -1,0 +1,457 @@
+{
+  "assunto": "autoral-edu-didatica",
+  "nome": "Didática e avaliação",
+  "cargos": [9, 10, 11, 12, 13, 14],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Libâneo classifica as tendências pedagógicas em liberais e progressistas. Assinale a alternativa que apresenta apenas tendências do grupo progressista.",
+      "alternativas": [
+        "Tradicional, renovada progressivista e tecnicista.",
+        "Libertadora, libertária e crítico-social dos conteúdos.",
+        "Tecnicista, renovada não diretiva e libertadora.",
+        "Tradicional, libertária e tecnicista.",
+        "Renovada progressivista, renovada não diretiva e tradicional."
+      ],
+      "gabarito": "B",
+      "explicacao": "Na classificação de Libâneo, as tendências liberais são a tradicional, a renovada progressivista, a renovada não diretiva e a tecnicista; as progressistas são a libertadora, a libertária e a crítico-social dos conteúdos. Só a alternativa B traz apenas progressistas.",
+      "aula": {
+        "titulo": "Tendências pedagógicas (Libâneo)",
+        "texto": "**Liberais:** **tradicional** (professor transmite, aluno recebe); **renovada progressivista** (Dewey, aprender fazendo); **renovada não diretiva** (Rogers, foco no aluno e no afeto); **tecnicista** (eficiência, objetivos instrucionais). **Progressistas:** **libertadora** (Paulo Freire, temas geradores); **libertária** (autogestão, antiautoritarismo); **crítico-social dos conteúdos** (conteúdos vivos ligados à realidade social).",
+        "exemplos": ["Instrução programada e manuais: tecnicista."],
+        "macete": "Progressistas começam com 'Li' e 'Crí': libertadora, libertária, crítico-social.",
+        "atencao": "'Renovada progressivista' é LIBERAL, apesar do nome."
+      },
+      "dica": "Cuidado: progressivista é liberal.",
+      "dicaBolso": "Progressistas: libertadora, libertária, crítico-social.",
+      "fonte": "Autoral (Fuse Aprova). Base: LIBÂNEO, José Carlos. Democratização da escola pública: a pedagogia crítico-social dos conteúdos. São Paulo: Loyola, 1985 (cap. 1); LIBÂNEO, José Carlos. Didática. 2. ed. São Paulo: Cortez, 2013. Edital de Sete Barras-SP 2026 (teorias e tendências pedagógicas; bibliografia)."
+    },
+    {
+      "enunciado": "Na tendência pedagógica tecnicista, conforme a análise de Libâneo, a escola:",
+      "alternativas": [
+        "organiza o processo de aquisição de habilidades, atitudes e conhecimentos específicos, úteis e necessários para que os indivíduos se integrem na máquina do sistema social global, com ênfase em técnicas e objetivos instrucionais.",
+        "parte dos temas geradores extraídos da prática de vida dos educandos.",
+        "valoriza a autogestão e a recusa de qualquer autoridade.",
+        "centra-se nas relações interpessoais e no crescimento pessoal do aluno.",
+        "difunde conteúdos vivos, concretos e indissociáveis das realidades sociais."
+      ],
+      "gabarito": "A",
+      "explicacao": "Para Libâneo, a tendência tecnicista subordina a educação à sociedade e ao sistema produtivo: a escola modela o comportamento humano por técnicas específicas e objetivos instrucionais, com ênfase na eficiência. B descreve a libertadora; C, a libertária; D, a renovada não diretiva; E, a crítico-social dos conteúdos.",
+      "aula": {
+        "titulo": "Tecnicismo",
+        "texto": "Base na **psicologia comportamental** (Skinner). Escola como **modeladora do comportamento**; ênfase em **objetivos operacionais**, **instrução programada**, **módulos** e **manuais**. Professor é **técnico** que aplica o método; aluno, **receptor**. Forte no Brasil nos anos 1960–70 (Lei nº 5.692/1971).",
+        "exemplos": ["Apostila com objetivos 'ao final da aula o aluno será capaz de...' e exercícios de fixação em sequência."],
+        "macete": "Técnica, eficiência, produtividade.",
+        "atencao": "Tradicional foca o conteúdo e o professor; tecnicista foca a técnica e o controle."
+      },
+      "dica": "Tecnicista: objetivos instrucionais e eficiência.",
+      "dicaBolso": "Tecnicismo = técnica e produtividade.",
+      "fonte": "Autoral (Fuse Aprova). Base: LIBÂNEO, José Carlos. Democratização da escola pública. São Paulo: Loyola, 1985; SAVIANI, Dermeval. História das ideias pedagógicas no Brasil. 4. ed. Campinas: Autores Associados, 2013. Edital de Sete Barras-SP 2026 (bibliografia)."
+    },
+    {
+      "enunciado": "Paulo Freire, em Pedagogia do Oprimido, critica a concepção 'bancária' da educação. Nessa concepção:",
+      "alternativas": [
+        "educador e educando aprendem juntos, mediatizados pelo mundo.",
+        "o educador é o que sabe e os educandos, os que não sabem; a educação se torna um ato de depositar, em que os educandos são os depositários.",
+        "o diálogo é o centro do processo educativo.",
+        "a problematização da realidade orienta o currículo.",
+        "o educando é sujeito da própria aprendizagem e da transformação social."
+      ],
+      "gabarito": "B",
+      "explicacao": "Na educação bancária descrita por Freire, o educador deposita conteúdos nos educandos, que apenas os recebem, memorizam e repetem; o educador é o que sabe e os educandos, os que não sabem. As demais alternativas descrevem a educação problematizadora e dialógica, que Freire defende.",
+      "aula": {
+        "titulo": "Educação bancária x problematizadora",
+        "texto": "**Bancária:** professor **deposita**, aluno **recebe e arquiva**; não há diálogo; serve à adaptação e à opressão. **Problematizadora (libertadora):** **diálogo**, **temas geradores**, leitura crítica do mundo; 'ninguém educa ninguém, ninguém educa a si mesmo, os homens se educam entre si, mediatizados pelo mundo'.",
+        "exemplos": ["Alfabetizar adultos a partir da palavra 'tijolo', do universo vocabular do grupo."],
+        "macete": "Bancária = depósito; libertadora = diálogo.",
+        "atencao": "Freire é a referência da tendência progressista libertadora."
+      },
+      "dica": "Bancária: depositar conteúdos sem diálogo.",
+      "dicaBolso": "Freire: contra a educação bancária.",
+      "fonte": "Autoral (Fuse Aprova). Base: FREIRE, Paulo. Pedagogia do Oprimido. Rio de Janeiro: Paz e Terra, 1987 (cap. 2); GADOTTI, Moacir. História das ideias pedagógicas. São Paulo: Ática, 2003. Edital de Sete Barras-SP 2026 (pensadores da educação; bibliografia)."
+    },
+    {
+      "enunciado": "A pedagogia histórico-crítica, formulada por Dermeval Saviani, propõe um método de ensino que tem como ponto de partida e de chegada:",
+      "alternativas": ["o interesse espontâneo do aluno.", "a prática social.", "o conteúdo do livro didático.", "a avaliação classificatória.", "o desenvolvimento biológico da criança."],
+      "gabarito": "B",
+      "explicacao": "No método da pedagogia histórico-crítica, o ponto de partida e o de chegada é a prática social, comum a professor e alunos. Entre eles estão a problematização, a instrumentalização e a catarse. No ponto de chegada, a prática social é compreendida de forma mais elaborada (síntese).",
+      "aula": {
+        "titulo": "Os cinco momentos de Saviani",
+        "texto": "**1) Prática social inicial** (visão sincrética); **2) Problematização** (que questões a prática coloca?); **3) Instrumentalização** (apropriação dos conhecimentos científicos); **4) Catarse** (incorporação, nova forma de entender); **5) Prática social final** (visão sintética).",
+        "exemplos": ["Partir da falta d'água no bairro, estudar o ciclo da água e voltar ao problema com nova compreensão."],
+        "macete": "PPICP: Prática, Problematização, Instrumentalização, Catarse, Prática.",
+        "atencao": "Catarse é a síntese do aluno, não descarga emocional."
+      },
+      "dica": "Começa e termina na prática social.",
+      "dicaBolso": "Saviani: prática social → prática social.",
+      "fonte": "Autoral (Fuse Aprova). Base: SAVIANI, Dermeval. Escola e democracia. Campinas: Autores Associados, 2008; SAVIANI, Dermeval. História das ideias pedagógicas no Brasil. 4. ed. Campinas: Autores Associados, 2013. Edital de Sete Barras-SP 2026 (bibliografia)."
+    },
+    {
+      "enunciado": "Para Libâneo, o planejamento escolar ocorre em diferentes níveis. Assinale a alternativa que relaciona corretamente os planos, do mais amplo ao mais específico.",
+      "alternativas": [
+        "Plano de aula, plano de ensino e plano da escola.",
+        "Plano da escola, plano de ensino e plano de aula.",
+        "Plano de ensino, plano de aula e plano da escola.",
+        "Plano de aula, plano da escola e plano de ensino.",
+        "Plano de ensino, plano da escola e plano de aula."
+      ],
+      "gabarito": "B",
+      "explicacao": "Libâneo distingue três modalidades de planejamento articuladas: o plano da escola (documento global, político-pedagógico), o plano de ensino (previsão dos objetivos e tarefas do trabalho docente para um ano ou semestre, por disciplina) e o plano de aula (detalhamento do plano de ensino para cada aula ou conjunto de aulas).",
+      "aula": {
+        "titulo": "Níveis de planejamento",
+        "texto": "**Plano da escola:** global, expressa a orientação **político-pedagógica** (ligado ao PPP). **Plano de ensino:** ano ou semestre, por disciplina; justificativa, objetivos, conteúdos, métodos, avaliação. **Plano de aula:** detalhamento para **cada aula**. O planejamento é **processo contínuo**, flexível e de racionalização, organização e coordenação da ação docente.",
+        "exemplos": ["O plano de aula da semana sai do plano de ensino do bimestre."],
+        "macete": "Escola → ensino → aula: do todo para a parte.",
+        "atencao": "Planejar não é preencher formulário: é decidir com base na realidade."
+      },
+      "dica": "Do mais amplo: escola, ensino, aula.",
+      "dicaBolso": "Plano: escola > ensino > aula.",
+      "fonte": "Autoral (Fuse Aprova). Base: LIBÂNEO, José Carlos. Didática. 2. ed. São Paulo: Cortez, 2013 (cap. 10: O planejamento escolar). Edital de Sete Barras-SP 2026 (planejamento e avaliação; bibliografia)."
+    },
+    {
+      "enunciado": "Cipriano Carlos Luckesi distingue o ato de examinar do ato de avaliar. Segundo o autor, a avaliação da aprendizagem:",
+      "alternativas": [
+        "é classificatória e seletiva, voltada para aprovar ou reprovar.",
+        "é diagnóstica e inclusiva, voltada para subsidiar decisões que levem à melhoria da aprendizagem.",
+        "deve ocorrer apenas no fim do ano letivo.",
+        "tem como objetivo principal a disciplina dos alunos.",
+        "dispensa a coleta de dados sobre o desempenho do aluno."
+      ],
+      "gabarito": "B",
+      "explicacao": "Para Luckesi, o exame é pontual, classificatório e seletivo; a avaliação é diagnóstica, processual e inclusiva: diagnostica a qualidade da aprendizagem para subsidiar decisões e intervenções que a melhorem. A alternativa A descreve o exame, que o autor critica.",
+      "aula": {
+        "titulo": "Examinar x avaliar (Luckesi)",
+        "texto": "**Exame:** foco no **passado** e no **resultado**, **pontual**, **classificatório**, **seletivo** (excludente). **Avaliação:** foco no **futuro** e no **processo**, **diagnóstica**, **inclusiva**, orienta a **intervenção**. Luckesi chama a avaliação de **ato amoroso**, porque acolhe o aluno como está para ajudá-lo a avançar.",
+        "exemplos": ["Ver os erros da prova e replanejar a aula é avaliar; só registrar a nota é examinar."],
+        "macete": "Avaliar é diagnosticar para intervir.",
+        "atencao": "O instrumento pode ser o mesmo (prova); muda o uso do resultado."
+      },
+      "dica": "Luckesi: avaliação diagnóstica e inclusiva.",
+      "dicaBolso": "Avaliar ≠ examinar.",
+      "fonte": "Autoral (Fuse Aprova). Base: LUCKESI, Cipriano Carlos. Avaliação da aprendizagem escolar: estudos e proposições. 22. ed. São Paulo: Cortez, 2011. Edital de Sete Barras-SP 2026 (bibliografia)."
+    },
+    {
+      "enunciado": "A avaliação realizada no início de um processo de ensino, com o objetivo de verificar os conhecimentos prévios dos alunos e identificar dificuldades para orientar o planejamento, é chamada de avaliação:",
+      "alternativas": ["somativa.", "classificatória.", "diagnóstica.", "comparativa.", "normativa."],
+      "gabarito": "C",
+      "explicacao": "A avaliação diagnóstica verifica conhecimentos prévios e dificuldades, geralmente no início de uma unidade ou período, para orientar o planejamento. A formativa acompanha o processo e regula o ensino; a somativa faz o balanço ao final, normalmente para atribuir resultado.",
+      "aula": {
+        "titulo": "Funções da avaliação",
+        "texto": "**Diagnóstica:** antes, para conhecer o ponto de partida. **Formativa:** durante, para **regular** o ensino e a aprendizagem com **feedback**. **Somativa:** ao final, para fazer o **balanço** e certificar. Na LDB (art. 24, V, a), a avaliação é **contínua e cumulativa**, com prevalência dos aspectos **qualitativos sobre os quantitativos**.",
+        "exemplos": ["Sondagem de escrita no início do ano: diagnóstica.", "Retorno escrito no caderno durante a unidade: formativa."],
+        "macete": "Antes: diagnóstica; durante: formativa; depois: somativa.",
+        "atencao": "Qualquer instrumento pode cumprir qualquer função; depende do uso."
+      },
+      "dica": "Conhecimentos prévios = diagnóstica.",
+      "dicaBolso": "Diagnóstica, formativa, somativa.",
+      "fonte": "Autoral (Fuse Aprova). Base: LUCKESI, Cipriano Carlos. Avaliação da aprendizagem escolar. 22. ed. São Paulo: Cortez, 2011; LIBÂNEO, José Carlos. Didática. 2. ed. São Paulo: Cortez, 2013 (cap. 9); Lei nº 9.394/1996, art. 24, V, a. Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Segundo a LDB, a verificação do rendimento escolar no ensino fundamental e médio observará, entre outros critérios:",
+      "alternativas": [
+        "avaliação contínua e cumulativa do desempenho do aluno, com prevalência dos aspectos qualitativos sobre os quantitativos e dos resultados ao longo do período sobre os de eventuais provas finais.",
+        "prevalência dos aspectos quantitativos sobre os qualitativos.",
+        "prova final única como critério exclusivo de aprovação.",
+        "proibição de estudos de recuperação.",
+        "impossibilidade de aceleração de estudos para alunos com atraso escolar."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 24, V, da LDB prevê avaliação contínua e cumulativa, com prevalência dos aspectos qualitativos sobre os quantitativos e dos resultados ao longo do período sobre os de provas finais (a); possibilidade de aceleração para alunos com atraso escolar (b); avanço mediante verificação do aprendizado (c); aproveitamento de estudos (d); e obrigatoriedade de estudos de recuperação, de preferência paralelos ao período letivo (e).",
+      "aula": {
+        "titulo": "Avaliação na LDB (art. 24, V)",
+        "texto": "**a)** contínua e cumulativa, **qualitativo > quantitativo**, **processo > prova final**; **b)** **aceleração** para alunos com atraso escolar; **c)** **avanço** mediante verificação do aprendizado; **d)** **aproveitamento** de estudos concluídos com êxito; **e)** **recuperação obrigatória**, de preferência **paralela** ao período letivo.",
+        "exemplos": ["Recuperação paralela durante o bimestre, e não só no fim do ano."],
+        "macete": "Contínua, cumulativa, qualitativa, com recuperação.",
+        "atencao": "A recuperação é obrigatória, e o ideal é que seja paralela."
+      },
+      "dica": "Qualitativo prevalece sobre quantitativo.",
+      "dicaBolso": "LDB: avaliação contínua e cumulativa.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 24, V, a a e (planalto.gov.br). Edital de Sete Barras-SP 2026 (planejamento e avaliação)."
+    },
+    {
+      "enunciado": "Sobre o Projeto Político-Pedagógico (PPP), assinale a alternativa correta.",
+      "alternativas": [
+        "É documento elaborado apenas pelo diretor e entregue pronto à equipe.",
+        "É construído coletivamente pela comunidade escolar, expressa a identidade e as intenções da escola e orienta suas ações, sendo político por seu compromisso com a formação do cidadão e pedagógico por definir as ações educativas.",
+        "É um documento burocrático, exigido apenas para fins de fiscalização.",
+        "É idêntico em todas as escolas de uma mesma rede.",
+        "Deve ser revisto somente a cada dez anos."
+      ],
+      "gabarito": "B",
+      "explicacao": "O PPP é construído coletivamente (LDB, arts. 12, I, 13, I, e 14, I) e expressa a identidade e o projeto da escola. É político porque se compromete com a formação do cidadão para um tipo de sociedade, e pedagógico porque define as ações educativas. Não é documento burocrático nem padronizado, e deve ser avaliado e revisto continuamente.",
+      "aula": {
+        "titulo": "Projeto Político-Pedagógico",
+        "texto": "**Coletivo:** professores (LDB, art. 13, I), profissionais (art. 14, I) e comunidade (conselho escolar). **Político:** compromisso com a formação do cidadão. **Pedagógico:** define as ações educativas. É **processo permanente** de reflexão, com **diagnóstico**, **concepções**, **metas** e **avaliação**. A escola elabora e executa sua proposta pedagógica (art. 12, I).",
+        "exemplos": ["Assembleia com famílias para revisar as metas do PPP."],
+        "macete": "PPP: feito por todos, para todos, sempre revisto.",
+        "atencao": "Veiga descreve o PPP como instrumento de autonomia e de gestão democrática."
+      },
+      "dica": "PPP é coletivo e dinâmico.",
+      "dicaBolso": "PPP: identidade da escola.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996, arts. 12, I, 13, I, e 14, I (planalto.gov.br); VEIGA, Ilma Passos Alencastro (org.). Projeto político-pedagógico da escola: uma construção possível. Campinas: Papirus, 1995. Edital de Sete Barras-SP 2026 (Projeto Político Pedagógico)."
+    },
+    {
+      "enunciado": "Em uma proposta de ensino, professores de Ciências, Geografia e Língua Portuguesa planejam juntos um projeto sobre a qualidade da água do rio da cidade, em que cada disciplina contribui com seus conceitos e métodos para compreender um mesmo problema, havendo troca e integração entre elas. Essa abordagem caracteriza a:",
+      "alternativas": ["multidisciplinaridade.", "interdisciplinaridade.", "disciplinaridade.", "pluridisciplinaridade sem integração.", "transdisciplinaridade como eliminação das disciplinas."],
+      "gabarito": "B",
+      "explicacao": "Na interdisciplinaridade há interação e integração entre as disciplinas em torno de um problema comum, com troca de conceitos e métodos. Na multidisciplinaridade, as disciplinas tratam um tema lado a lado, sem integração. A transdisciplinaridade vai além das fronteiras disciplinares, mas não significa extinguir as disciplinas.",
+      "aula": {
+        "titulo": "Multi, inter e transdisciplinaridade",
+        "texto": "**Multidisciplinar:** várias disciplinas, **sem diálogo** (cada uma no seu canto). **Interdisciplinar:** **integração** e troca em torno de um **problema comum**. **Transdisciplinar:** conhecimento que **atravessa** e **ultrapassa** as disciplinas, articulando saberes num todo. Os **Temas Contemporâneos Transversais** da BNCC (meio ambiente, cidadania, saúde...) favorecem essas abordagens.",
+        "exemplos": ["Projeto sobre o rio com medições, mapas e textos argumentativos: interdisciplinar."],
+        "macete": "Multi = soma; inter = troca; trans = atravessa.",
+        "atencao": "Trabalho com projetos é um caminho comum para a interdisciplinaridade."
+      },
+      "dica": "Integração em torno de um problema = inter.",
+      "dicaBolso": "Inter = troca entre disciplinas.",
+      "fonte": "Autoral (Fuse Aprova). Base: FAZENDA, Ivani. Interdisciplinaridade: história, teoria e pesquisa. Campinas: Papirus, 1994; BRASIL. MEC. Temas Contemporâneos Transversais na BNCC: contexto histórico e pressupostos pedagógicos. Brasília, 2019 (basenacionalcomum.mec.gov.br). Edital de Sete Barras-SP 2026 (transversalidade, transdisciplinaridade e interdisciplinaridade)."
+    },
+    {
+      "enunciado": "Segundo o documento do MEC sobre os Temas Contemporâneos Transversais (TCTs) na BNCC (2019), os temas estão distribuídos em seis macroáreas temáticas. Assinale a alternativa que NÃO corresponde a uma dessas macroáreas.",
+      "alternativas": ["Meio Ambiente.", "Economia.", "Saúde.", "Cidadania e Civismo.", "Religião e Espiritualidade."],
+      "gabarito": "E",
+      "explicacao": "O documento do MEC de 2019 organiza os 15 Temas Contemporâneos Transversais em seis macroáreas: Meio Ambiente, Economia, Saúde, Cidadania e Civismo, Multiculturalismo e Ciência e Tecnologia. Religião e Espiritualidade não é macroárea dos TCTs.",
+      "aula": {
+        "titulo": "Temas Contemporâneos Transversais",
+        "texto": "**Seis macroáreas:** **Meio Ambiente** (educação ambiental, educação para o consumo); **Economia** (trabalho, educação financeira, educação fiscal); **Saúde** (saúde, educação alimentar e nutricional); **Cidadania e Civismo** (vida familiar e social, educação para o trânsito, direitos humanos, direitos da criança e do adolescente, processo de envelhecimento); **Multiculturalismo** (diversidade cultural, matrizes históricas e culturais brasileiras); **Ciência e Tecnologia**.",
+        "exemplos": ["Educação financeira está na macroárea Economia."],
+        "macete": "MESCMC: Meio ambiente, Economia, Saúde, Cidadania, Multiculturalismo, Ciência.",
+        "atencao": "São 15 temas em 6 macroáreas."
+      },
+      "dica": "Seis macroáreas, 15 temas.",
+      "dicaBolso": "TCTs: 6 macroáreas.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Temas Contemporâneos Transversais na BNCC: contexto histórico e pressupostos pedagógicos. Brasília: MEC, 2019 (basenacionalcomum.mec.gov.br). Edital de Sete Barras-SP 2026 (Temas Contemporâneos Transversais)."
+    },
+    {
+      "enunciado": "Na metodologia ativa conhecida como sala de aula invertida (flipped classroom):",
+      "alternativas": [
+        "o professor expõe todo o conteúdo em sala e os alunos fazem exercícios em casa, sem acesso prévio ao tema.",
+        "os alunos estudam previamente o conteúdo básico, por vídeos, textos ou outros materiais, e o tempo em sala é usado para atividades de aplicação, discussão e resolução de problemas com a mediação do professor.",
+        "as aulas são substituídas integralmente por ensino a distância.",
+        "o professor deixa de planejar as atividades.",
+        "a avaliação passa a ser feita apenas pelos próprios alunos."
+      ],
+      "gabarito": "B",
+      "explicacao": "Na sala de aula invertida, o contato inicial com o conteúdo ocorre antes da aula, e o encontro presencial é dedicado a atividades ativas (aplicação, debate, problemas) com mediação docente. Não elimina o planejamento nem substitui o ensino presencial.",
+      "aula": {
+        "titulo": "Metodologias ativas",
+        "texto": "Põem o **aluno como protagonista**, com o professor como **mediador**. Exemplos: **sala de aula invertida**, **aprendizagem baseada em problemas (ABP/PBL)**, **aprendizagem baseada em projetos**, **gamificação**, **ensino híbrido** e **rotação por estações**.",
+        "exemplos": ["Alunos assistem a um vídeo sobre frações em casa e, na aula, resolvem desafios em grupo."],
+        "macete": "Invertida: teoria antes, prática na aula.",
+        "atencao": "Metodologia ativa exige mais planejamento do professor, não menos."
+      },
+      "dica": "Invertida: estuda antes, aplica em sala.",
+      "dicaBolso": "Sala invertida: teoria em casa.",
+      "fonte": "Autoral (Fuse Aprova). Base: CAMARGO, Fausto; DAROS, Thuinie. A sala de aula inovadora: estratégias pedagógicas para fomentar o aprendizado ativo. Porto Alegre: Penso, 2018; BACICH, Lilian; MORAN, José (org.). Metodologias ativas para uma educação inovadora. Porto Alegre: Penso, 2018. Edital de Sete Barras-SP 2026 (Metodologia Ativa e Tecnologia; bibliografia)."
+    },
+    {
+      "enunciado": "Libâneo aponta como componentes do processo didático, que se articulam na aula:",
+      "alternativas": [
+        "objetivos, conteúdos, métodos, meios e avaliação, além da relação entre professor e alunos.",
+        "apenas o conteúdo do livro didático e a prova bimestral.",
+        "somente a disciplina e o controle da turma.",
+        "matrícula, frequência e transferência.",
+        "o calendário escolar e o regimento interno, exclusivamente."
+      ],
+      "gabarito": "A",
+      "explicacao": "Para Libâneo, a didática estuda o processo de ensino em seus componentes: objetivos, conteúdos, métodos, meios (recursos) e formas de organização, avaliação, mediados pela relação professor-aluno. As demais alternativas trazem aspectos administrativos ou reduzem o processo a um só elemento.",
+      "aula": {
+        "titulo": "Componentes do processo didático",
+        "texto": "Os componentes (Libâneo) formam um sistema: **objetivos** (para que ensinar), **conteúdos** (o que ensinar), **métodos** (como ensinar), **meios e recursos** (com o que), **avaliação** (como verificar e replanejar) e a **relação professor-aluno**. Os objetivos orientam os demais.",
+        "exemplos": ["Escolher o método depois de definir o objetivo da aula."],
+        "macete": "Para quê, o quê, como, com quê e como avaliar.",
+        "atencao": "Na didática crítica, o professor é mediador entre o aluno e o conhecimento."
+      },
+      "dica": "Objetivos, conteúdos, métodos, meios e avaliação.",
+      "dicaBolso": "Didática: OCMMA.",
+      "fonte": "Autoral (Fuse Aprova). Base: LIBÂNEO, José Carlos. Didática. 2. ed. São Paulo: Cortez, 2013 (caps. 3 e 6). Edital de Sete Barras-SP 2026 (Didática; bibliografia)."
+    },
+    {
+      "enunciado": "Na tendência pedagógica liberal tradicional, segundo a caracterização clássica de Libâneo:",
+      "alternativas": [
+        "os conteúdos são extraídos da problematização da prática de vida dos educandos.",
+        "o professor transmite o conteúdo na forma de verdade a ser absorvida, com exposição verbal e exercícios de repetição, e o aluno é receptivo.",
+        "a autogestão pedagógica é o principal objetivo.",
+        "o aluno descobre o conhecimento pela experiência, aprendendo a aprender.",
+        "o professor é facilitador do crescimento pessoal, sem transmitir conteúdos."
+      ],
+      "gabarito": "B",
+      "explicacao": "Na tendência tradicional, o professor é a autoridade que transmite conteúdos tidos como verdades, pela exposição verbal e pela repetição, e o aluno recebe passivamente. A descreve a libertadora; C, a libertária; D, a renovada progressivista; E, a renovada não diretiva.",
+      "aula": {
+        "titulo": "Pedagogia tradicional",
+        "texto": "**Professor:** centro do processo, autoridade. **Aluno:** receptivo. **Conteúdos:** saberes acumulados, separados da experiência do aluno. **Método:** **exposição verbal**, **demonstração**, **exercícios de repetição e memorização**. **Avaliação:** provas, arguições, classificação.",
+        "exemplos": ["Aula expositiva seguida de questionário para decorar."],
+        "macete": "Tradicional: o professor fala, o aluno copia.",
+        "atencao": "A crítico-social também valoriza conteúdos, mas os liga à realidade social e ao aluno ativo."
+      },
+      "dica": "Tradicional: transmissão e repetição.",
+      "dicaBolso": "Tradicional = exposição + memorização.",
+      "fonte": "Autoral (Fuse Aprova). Base: LIBÂNEO, José Carlos. Democratização da escola pública. São Paulo: Loyola, 1985; GAUTHIER, Clermont; TARDIF, Maurice. A Pedagogia: teorias e práticas da Antiguidade aos nossos dias. 3. ed. Petrópolis: Vozes, 2014. Edital de Sete Barras-SP 2026 (bibliografia)."
+    },
+    {
+      "enunciado": "A Escola Nova, movimento que teve John Dewey como um de seus principais teóricos e que influenciou o Manifesto dos Pioneiros da Educação Nova (1932) no Brasil, defendia:",
+      "alternativas": [
+        "a centralidade do professor e a memorização dos conteúdos clássicos.",
+        "a aprendizagem pela experiência, a atividade do aluno e a escola pública, laica, gratuita e obrigatória.",
+        "o ensino tecnicista baseado em instrução programada.",
+        "a extinção da escola como instituição.",
+        "o ensino religioso obrigatório em todas as escolas públicas."
+      ],
+      "gabarito": "B",
+      "explicacao": "A Escola Nova valorizava o aluno ativo e a aprendizagem pela experiência ('aprender fazendo', em Dewey). No Brasil, o Manifesto de 1932, assinado por Fernando de Azevedo, Anísio Teixeira e outros, defendeu a escola pública, laica, gratuita e obrigatória e a renovação dos métodos.",
+      "aula": {
+        "titulo": "Escola Nova e o Manifesto de 1932",
+        "texto": "**Dewey:** educação como **reconstrução da experiência**; aprender fazendo; escola como comunidade democrática. **Manifesto dos Pioneiros (1932):** escola **pública, laica, gratuita, obrigatória** e **coeducação**; autores como **Fernando de Azevedo**, **Anísio Teixeira** e **Lourenço Filho**. Na classificação de Libâneo, corresponde à **renovada progressivista**.",
+        "exemplos": ["Projeto em que os alunos criam uma horta para aprender ciências."],
+        "macete": "Escola Nova = aluno ativo + escola pública laica.",
+        "atencao": "Saviani critica a Escola Nova por deslocar o eixo do conteúdo para o método."
+      },
+      "dica": "Dewey: aprender pela experiência.",
+      "dicaBolso": "1932: escola pública e laica.",
+      "fonte": "Autoral (Fuse Aprova). Base: SAVIANI, Dermeval. História das ideias pedagógicas no Brasil. 4. ed. Campinas: Autores Associados, 2013; GADOTTI, Moacir. História das ideias pedagógicas. São Paulo: Ática, 2003. Edital de Sete Barras-SP 2026 (História da Educação no Brasil; bibliografia)."
+    },
+    {
+      "enunciado": "Leia as afirmativas sobre a relação entre escola e família, à luz da legislação e da literatura indicada no edital.\n\nI. A LDB atribui às escolas a incumbência de articular-se com as famílias e a comunidade, criando processos de integração da sociedade com a escola.\nII. Aos docentes cabe colaborar com as atividades de articulação da escola com as famílias e a comunidade.\nIII. A participação das famílias deve restringir-se à entrega de boletins, sem envolvimento nas propostas educacionais.\n\nEstá correto o que se afirma em:",
+      "alternativas": ["I, apenas.", "I e II, apenas.", "II e III, apenas.", "III, apenas.", "I, II e III."],
+      "gabarito": "B",
+      "explicacao": "I corresponde ao art. 12, VI, da LDB, e II ao art. 13, VI. A III está errada: o ECA (art. 53, parágrafo único) garante aos pais ciência do processo pedagógico e participação na definição das propostas educacionais, e a literatura (Castro e Regattieri, UNESCO/MEC) defende a interação escola-família como parte do projeto pedagógico.",
+      "aula": {
+        "titulo": "Escola e família",
+        "texto": "**Escola** articula-se com as famílias (LDB, art. 12, VI) e informa pai e mãe (art. 12, VII). **Professor** colabora na articulação (art. 13, VI). **Pais** conhecem o processo pedagógico e participam das propostas (ECA, art. 53, parágrafo único). A interação escola-família deve ser planejada, intencional e respeitar a diversidade das famílias.",
+        "exemplos": ["Reuniões com horário alternativo para os pais que trabalham."],
+        "macete": "Família participa, não só assina boletim.",
+        "atencao": "Respeitar diferentes configurações familiares é parte da proposta inclusiva."
+      },
+      "dica": "Família tem direito de participar das propostas.",
+      "dicaBolso": "Escola-família: articulação obrigatória.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996, arts. 12, VI e VII, e 13, VI; Lei nº 8.069/1990, art. 53, parágrafo único (planalto.gov.br); CASTRO, Jane Margareth; REGATTIERI, Marilza (org.). Interação escola-família: subsídios para práticas escolares. Brasília: UNESCO/MEC, 2010. Edital de Sete Barras-SP 2026 (relação aluno/professor/escola/família/comunidade)."
+    },
+    {
+      "enunciado": "Sobre o currículo, analise as afirmativas.\n\nI. O currículo oculto refere-se às aprendizagens que ocorrem na escola sem estar explicitamente previstas nos planos, como valores, atitudes e normas transmitidos pelas relações e rotinas.\nII. O currículo formal é o que está prescrito nos documentos oficiais e na proposta da escola.\nIII. O currículo real é o que efetivamente acontece em sala de aula, resultado da interpretação do currículo formal pelo professor e pelos alunos.\n\nEstá correto o que se afirma em:",
+      "alternativas": ["I, apenas.", "II, apenas.", "I e II, apenas.", "II e III, apenas.", "I, II e III."],
+      "gabarito": "E",
+      "explicacao": "As três afirmativas estão corretas e correspondem à distinção usual na literatura curricular (Libâneo, Sacristán): currículo formal (prescrito), currículo real (o que acontece de fato na sala) e currículo oculto (aprendizagens não explicitadas, como valores e atitudes transmitidos pelas práticas).",
+      "aula": {
+        "titulo": "Formal, real e oculto",
+        "texto": "**Formal (prescrito):** documentos oficiais e proposta da escola (BNCC, PPP, planos). **Real (em ação):** o que efetivamente acontece em sala. **Oculto:** o que se aprende sem estar escrito — **valores, atitudes, normas** transmitidos por rotinas, regras e relações.",
+        "exemplos": ["Fila separada de meninos e meninas ensina algo, mesmo sem estar no plano: currículo oculto."],
+        "macete": "Formal no papel, real na sala, oculto nas entrelinhas.",
+        "atencao": "O currículo oculto pode reforçar ou combater preconceitos."
+      },
+      "dica": "Oculto = aprendizagens não declaradas.",
+      "dicaBolso": "Currículo: formal, real, oculto.",
+      "fonte": "Autoral (Fuse Aprova). Base: LIBÂNEO, José Carlos; OLIVEIRA, João Ferreira de; TOSCHI, Mirza Seabra. Educação escolar: políticas, estrutura e organização. São Paulo: Cortez, 2012; SACRISTÁN, J. Gimeno. O currículo: uma reflexão sobre a prática. Porto Alegre: Artmed, 2000. Edital de Sete Barras-SP 2026 (Currículo)."
+    },
+    {
+      "enunciado": "Segundo Luckesi, para que a avaliação cumpra sua função de subsidiar decisões a favor da aprendizagem, os instrumentos de coleta de dados devem, entre outras características:",
+      "alternativas": [
+        "ser elaborados com 'pegadinhas', para testar a atenção dos alunos.",
+        "ser adequados aos conteúdos efetivamente ensinados e aos objetivos, com linguagem clara e compatível com o que se pretende verificar.",
+        "conter apenas questões de memorização.",
+        "ser aplicados sem aviso, como forma de controle disciplinar.",
+        "medir comportamentos não relacionados ao conteúdo, como silêncio e obediência."
+      ],
+      "gabarito": "B",
+      "explicacao": "Luckesi defende que os instrumentos sejam sistemáticos, coerentes com os conteúdos e objetivos efetivamente trabalhados, com linguagem clara e compreensível, e que meçam o que se propõem a medir. 'Pegadinhas', uso disciplinar e avaliação de comportamento como nota distorcem a avaliação.",
+      "aula": {
+        "titulo": "Bons instrumentos de avaliação",
+        "texto": "Instrumentos devem: **cobrir o que foi ensinado**; ser **coerentes com os objetivos**; usar **linguagem clara**; ser **compatíveis em dificuldade** com o que foi praticado; e **não ser usados para punir**. O resultado serve para **reorientar** a aprendizagem.",
+        "exemplos": ["Se a aula trabalhou interpretação de gráficos, a prova pede interpretação de gráficos."],
+        "macete": "Mede o que foi ensinado, como foi ensinado.",
+        "atencao": "Avaliação com fim disciplinar é distorção criticada por Luckesi."
+      },
+      "dica": "Instrumento coerente com o ensinado.",
+      "dicaBolso": "Sem pegadinha, sem punição.",
+      "fonte": "Autoral (Fuse Aprova). Base: LUCKESI, Cipriano Carlos. Avaliação da aprendizagem escolar: estudos e proposições. 22. ed. São Paulo: Cortez, 2011. Edital de Sete Barras-SP 2026 (bibliografia)."
+    },
+    {
+      "enunciado": "Candau, ao discutir diferenças culturais e educação, defende uma perspectiva de interculturalidade crítica, que:",
+      "alternativas": [
+        "busca assimilar todos os grupos a uma cultura considerada padrão.",
+        "promove a inter-relação entre diferentes grupos culturais, reconhece as diferenças e questiona as desigualdades e as relações de poder entre eles.",
+        "defende que cada grupo cultural permaneça isolado dos demais.",
+        "considera as diferenças culturais um obstáculo a ser eliminado pela escola.",
+        "restringe a diversidade às datas comemorativas do calendário escolar."
+      ],
+      "gabarito": "B",
+      "explicacao": "Para Vera Candau, a interculturalidade crítica promove a inter-relação entre grupos culturais, reconhece as diferenças e enfrenta as desigualdades e assimetrias de poder, articulando-se à educação em direitos humanos. A assimilação (A) e o isolamento (C) são perspectivas que ela critica; reduzir a diversidade a datas (E) é folclorização.",
+      "aula": {
+        "titulo": "Multiculturalismo e interculturalidade",
+        "texto": "**Assimilacionista:** integra todos a uma cultura padrão. **Diferencialista:** reconhece as diferenças, mas mantém grupos separados. **Interculturalidade crítica (Candau):** **diálogo e inter-relação** entre culturas, **reconhecimento** das diferenças e **enfrentamento das desigualdades**, ligada aos **direitos humanos**.",
+        "exemplos": ["Projeto em que famílias de diferentes origens contam suas histórias e a turma discute o preconceito."],
+        "macete": "Intercultural = conviver, dialogar e enfrentar desigualdades.",
+        "atencao": "Folclorizar a diversidade em datas isoladas não é educação intercultural."
+      },
+      "dica": "Interculturalidade crítica: diálogo + combate à desigualdade.",
+      "dicaBolso": "Candau: interculturalidade crítica.",
+      "fonte": "Autoral (Fuse Aprova). Base: CANDAU, Vera Maria. Diferenças culturais, interculturalidade e educação em direitos humanos. Educação & Sociedade, v. 33, n. 118, p. 235-250, 2012. Edital de Sete Barras-SP 2026 (Diversidade, Multiculturalismo e Interculturalidade; bibliografia)."
+    },
+    {
+      "enunciado": "No trabalho com projetos (pedagogia de projetos), é característica esperada:",
+      "alternativas": [
+        "o professor definir sozinho todas as etapas, sem participação dos alunos.",
+        "partir de uma questão ou problema significativo, com participação dos alunos no planejamento, investigação, produção e socialização dos resultados, articulando diferentes áreas do conhecimento.",
+        "dispensar a sistematização dos conteúdos.",
+        "trabalhar um tema por apenas uma aula, sem continuidade.",
+        "eliminar a avaliação do processo."
+      ],
+      "gabarito": "B",
+      "explicacao": "A pedagogia de projetos parte de uma questão significativa, envolve os alunos no planejamento, na pesquisa, na produção e na socialização, e integra áreas do conhecimento. O professor medeia e sistematiza os conteúdos, e o processo é avaliado. As demais alternativas contrariam essas características.",
+      "aula": {
+        "titulo": "Pedagogia de projetos",
+        "texto": "Etapas comuns: **problematização** (pergunta motivadora), **planejamento** com os alunos, **investigação**, **produção**, **socialização** e **avaliação**. O professor é **mediador** e garante a **sistematização** dos conteúdos. Favorece a **interdisciplinaridade** e o **protagonismo**.",
+        "exemplos": ["Projeto 'De onde vem o lixo da escola?' com pesquisa, gráficos e campanha."],
+        "macete": "Pergunta, plano, pesquisa, produto, partilha.",
+        "atencao": "Projeto não é atividade solta: tem intencionalidade e avaliação."
+      },
+      "dica": "Projeto parte de problema significativo e envolve os alunos.",
+      "dicaBolso": "Projetos: aluno protagonista.",
+      "fonte": "Autoral (Fuse Aprova). Base: HERNÁNDEZ, Fernando; VENTURA, Montserrat. A organização do currículo por projetos de trabalho. 5. ed. Porto Alegre: Artmed, 1998; CAMARGO, Fausto; DAROS, Thuinie. A sala de aula inovadora. Porto Alegre: Penso, 2018. Edital de Sete Barras-SP 2026 (Trabalho com projetos)."
+    },
+    {
+      "enunciado": "A cartilha 'Bullying: Justiça nas Escolas' (CNJ, 2010), indicada na bibliografia do edital, orienta que, diante de casos de bullying, a escola deve:",
+      "alternativas": [
+        "tratar o caso como brincadeira natural da idade.",
+        "agir de forma preventiva e interventiva, envolvendo alunos, professores, funcionários e famílias, acolhendo a vítima e orientando o agressor.",
+        "transferir imediatamente o aluno vítima para outra escola.",
+        "resolver apenas por meio de boletim de ocorrência policial.",
+        "esperar que os próprios alunos resolvam o conflito."
+      ],
+      "gabarito": "B",
+      "explicacao": "A cartilha do CNJ orienta a escola a reconhecer o bullying como violência, agir de forma preventiva e interventiva, envolver toda a comunidade escolar e as famílias, acolher a vítima e orientar o agressor. Tratar como brincadeira, transferir a vítima ou se omitir são condutas inadequadas.",
+      "aula": {
+        "titulo": "Escola diante do bullying",
+        "texto": "Prevenção: **regras de convivência**, **campanhas**, **formação** da equipe, **canais de escuta**. Intervenção: **acolher a vítima**, **ouvir os envolvidos**, **envolver as famílias**, **responsabilizar** o agressor com medidas educativas e **acompanhar**. A Lei nº 13.185/2015 traz o dever legal (art. 5º).",
+        "exemplos": ["Caixa de sugestões anônima para relatos de bullying."],
+        "macete": "Prevenir, acolher, envolver, responsabilizar.",
+        "atencao": "Transferir a vítima transfere o problema e a pune."
+      },
+      "dica": "Bullying exige ação preventiva e interventiva.",
+      "dicaBolso": "CNJ: escola age, não ignora.",
+      "fonte": "Autoral (Fuse Aprova). Base: CONSELHO NACIONAL DE JUSTIÇA. Bullying: cartilha 2010 – Justiça nas Escolas. Brasília: CNJ, 2010; Lei nº 13.185/2015, art. 5º (planalto.gov.br). Edital de Sete Barras-SP 2026 (Bullying e Violência no espaço escolar; bibliografia)."
+    },
+    {
+      "enunciado": "Ao planejar uma sequência didática, a professora define primeiro o que os alunos devem aprender, depois seleciona conteúdos e atividades e, por fim, decide como verificará a aprendizagem. Essa ordem é coerente com a didática porque:",
+      "alternativas": [
+        "os objetivos orientam a escolha dos conteúdos, dos métodos e da avaliação.",
+        "a avaliação deve ser definida sem relação com os objetivos.",
+        "os recursos disponíveis determinam sozinhos o que será ensinado.",
+        "o livro didático substitui o planejamento.",
+        "os conteúdos são independentes dos objetivos."
+      ],
+      "gabarito": "A",
+      "explicacao": "Na didática, os objetivos expressam as aprendizagens pretendidas e orientam a seleção de conteúdos, métodos, recursos e a forma de avaliar. A coerência entre objetivos e avaliação é condição para que a avaliação seja válida. As demais alternativas rompem essa articulação.",
+      "aula": {
+        "titulo": "Objetivos orientam o planejamento",
+        "texto": "**Objetivos gerais** (amplos, do curso ou da escola) e **específicos** (da unidade ou aula) dão a direção. A partir deles: **conteúdos**, **métodos**, **recursos** e **avaliação**. A avaliação verifica se os **objetivos** foram alcançados.",
+        "exemplos": ["Objetivo: comparar frações. Avaliação: problemas que exigem comparar frações."],
+        "macete": "Primeiro o destino, depois o caminho.",
+        "atencao": "A BNCC organiza os objetivos em habilidades com códigos alfanuméricos."
+      },
+      "dica": "Objetivos primeiro; avaliação coerente com eles.",
+      "dicaBolso": "Objetivo orienta tudo.",
+      "fonte": "Autoral (Fuse Aprova). Base: LIBÂNEO, José Carlos. Didática. 2. ed. São Paulo: Cortez, 2013 (cap. 6: Os objetivos e conteúdos de ensino); GESSER, Verônica. O planejamento educacional. Curitiba: CRV, 2011. Edital de Sete Barras-SP 2026 (Planejamento; bibliografia)."
+    }
+  ]
+}

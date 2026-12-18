@@ -1,0 +1,339 @@
+{
+  "assunto": "autoral-edu-bncc",
+  "nome": "BNCC (Base Nacional Comum Curricular)",
+  "cargos": [9, 10, 11, 12, 13, 14],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Na Base Nacional Comum Curricular (BNCC), competência é definida como:",
+      "alternativas": [
+        "a memorização de conteúdos conceituais previstos para cada ano.",
+        "a mobilização de conhecimentos (conceitos e procedimentos), habilidades (práticas, cognitivas e socioemocionais), atitudes e valores para resolver demandas complexas da vida cotidiana, do pleno exercício da cidadania e do mundo do trabalho.",
+        "a nota mínima exigida para aprovação no ensino fundamental.",
+        "um conjunto de conteúdos definidos por cada professor.",
+        "a capacidade inata do aluno, que não pode ser desenvolvida pela escola."
+      ],
+      "gabarito": "B",
+      "explicacao": "A BNCC define competência como a mobilização de conhecimentos, habilidades, atitudes e valores para resolver demandas complexas da vida cotidiana, da cidadania e do trabalho. Não se resume a memorizar conteúdos nem é capacidade inata.",
+      "aula": {
+        "titulo": "Competência na BNCC",
+        "texto": "Competência = **conhecimentos** (conceitos e procedimentos) + **habilidades** (práticas, cognitivas e socioemocionais) + **atitudes e valores**, **mobilizados** para resolver **demandas complexas** da vida, da cidadania e do trabalho. A BNCC assume compromisso com a **educação integral**.",
+        "exemplos": ["Usar porcentagem para comparar preços e decidir a melhor compra."],
+        "macete": "Saber + saber fazer + querer fazer, na vida real.",
+        "atencao": "Habilidades são as aprendizagens específicas, com códigos, dentro dos componentes."
+      },
+      "dica": "Competência = mobilizar para resolver demandas complexas.",
+      "dicaBolso": "BNCC: competência = mobilização.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, Introdução (basenacionalcomum.mec.gov.br). Edital de Sete Barras-SP 2026 (O ensino na perspectiva da BNCC)."
+    },
+    {
+      "enunciado": "A BNCC estabelece dez competências gerais da educação básica. Assinale a alternativa que NÃO corresponde a uma dessas competências.",
+      "alternativas": [
+        "Exercitar a curiosidade intelectual e recorrer à abordagem própria das ciências (pensamento científico, crítico e criativo).",
+        "Compreender, utilizar e criar tecnologias digitais de forma crítica, significativa, reflexiva e ética (cultura digital).",
+        "Exercitar a empatia, o diálogo, a resolução de conflitos e a cooperação (empatia e cooperação).",
+        "Argumentar com base em fatos, dados e informações confiáveis (argumentação).",
+        "Memorizar os conteúdos de cada componente curricular para os exames nacionais (memorização)."
+      ],
+      "gabarito": "E",
+      "explicacao": "As dez competências gerais da BNCC são: conhecimento; pensamento científico, crítico e criativo; repertório cultural; comunicação; cultura digital; trabalho e projeto de vida; argumentação; autoconhecimento e autocuidado; empatia e cooperação; responsabilidade e cidadania. Memorização para exames não é competência geral.",
+      "aula": {
+        "titulo": "As dez competências gerais",
+        "texto": "**1** Conhecimento; **2** Pensamento científico, crítico e criativo; **3** Repertório cultural; **4** Comunicação; **5** Cultura digital; **6** Trabalho e projeto de vida; **7** Argumentação; **8** Autoconhecimento e autocuidado; **9** Empatia e cooperação; **10** Responsabilidade e cidadania.",
+        "exemplos": ["Debate regrado sobre o uso do celular: argumentação e empatia."],
+        "macete": "Conhecer, pensar, cultura, comunicar, digital, projeto, argumentar, cuidar-se, cooperar, agir.",
+        "atencao": "As competências gerais atravessam todas as etapas e áreas."
+      },
+      "dica": "Memorizar não está entre as 10 competências gerais.",
+      "dicaBolso": "BNCC: 10 competências gerais.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, Competências gerais da Educação Básica. Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "No ensino fundamental, a BNCC organiza-se em cinco áreas do conhecimento. Assinale a alternativa que as apresenta corretamente.",
+      "alternativas": [
+        "Linguagens, Matemática, Ciências da Natureza, Ciências Humanas e Ensino Religioso.",
+        "Português, Matemática, Ciências, História e Geografia.",
+        "Linguagens, Exatas, Biológicas, Humanas e Artes.",
+        "Comunicação, Lógica, Natureza, Sociedade e Valores.",
+        "Linguagens, Matemática, Ciências, Educação Física e Arte."
+      ],
+      "gabarito": "A",
+      "explicacao": "A BNCC do ensino fundamental tem cinco áreas: Linguagens (Língua Portuguesa, Arte, Educação Física e, nos anos finais, Língua Inglesa), Matemática, Ciências da Natureza, Ciências Humanas (Geografia e História) e Ensino Religioso.",
+      "aula": {
+        "titulo": "Áreas e componentes do ensino fundamental",
+        "texto": "**Linguagens:** Língua Portuguesa, Arte, Educação Física, **Língua Inglesa** (anos finais). **Matemática.** **Ciências da Natureza:** Ciências. **Ciências Humanas:** Geografia e História. **Ensino Religioso.** Cada componente tem **unidades temáticas**, **objetos de conhecimento** e **habilidades**.",
+        "exemplos": ["Arte está na área de Linguagens."],
+        "macete": "Cinco áreas: L, M, CN, CH, ER.",
+        "atencao": "Língua Inglesa é obrigatória a partir do 6º ano."
+      },
+      "dica": "Ensino Religioso é uma área própria.",
+      "dicaBolso": "EF: 5 áreas.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, A etapa do Ensino Fundamental. Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Na BNCC, cada habilidade é identificada por um código alfanumérico. No código EF67EF01, o primeiro par de letras, o par de números e o segundo par de letras indicam, respectivamente:",
+      "alternativas": [
+        "a etapa (Ensino Fundamental), os anos a que a habilidade se refere (6º e 7º anos) e o componente curricular (Educação Física).",
+        "a escola, a turma e o professor.",
+        "a área, a quantidade de aulas e a unidade temática.",
+        "o estado, o município e a rede de ensino.",
+        "o eixo, o bimestre e o tipo de avaliação."
+      ],
+      "gabarito": "A",
+      "explicacao": "Na BNCC, o código EF67EF01 indica: EF = Ensino Fundamental; 67 = 6º e 7º anos; EF = Educação Física (componente); 01 = posição da habilidade na numeração sequencial do ano ou do bloco de anos.",
+      "aula": {
+        "titulo": "Como ler o código da BNCC",
+        "texto": "**EF** 67 **EF** 01: **etapa** (EF = Ensino Fundamental) + **ano(s)** (67 = 6º e 7º; 15 = 1º ao 5º) + **componente** (LP, MA, CI, GE, HI, AR, EF, LI, ER) + **número** da habilidade. Na educação infantil, o código traz o **grupo etário** e o **campo de experiências** (EI03TS02).",
+        "exemplos": ["EF05MA08: 5º ano, Matemática, habilidade 8."],
+        "macete": "Etapa, ano, componente, número.",
+        "atencao": "A numeração não indica ordem obrigatória de ensino."
+      },
+      "dica": "EF + anos + componente + número.",
+      "dicaBolso": "Código BNCC: etapa-ano-componente-nº.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, A etapa do Ensino Fundamental (estrutura e códigos). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Segundo a BNCC, nos dois primeiros anos do ensino fundamental, a ação pedagógica deve ter como foco:",
+      "alternativas": [
+        "a alfabetização, a fim de garantir amplas oportunidades para que os alunos se apropriem do sistema de escrita alfabética.",
+        "a preparação para avaliações externas de matemática, exclusivamente.",
+        "o ensino de língua estrangeira.",
+        "a introdução de álgebra formal.",
+        "a memorização de regras gramaticais."
+      ],
+      "gabarito": "A",
+      "explicacao": "A BNCC define que, nos dois primeiros anos do ensino fundamental, a ação pedagógica deve ter como foco a alfabetização, garantindo amplas oportunidades para a apropriação do sistema de escrita alfabética de modo articulado ao desenvolvimento de outras habilidades de leitura e escrita e ao envolvimento em práticas diversificadas de letramento.",
+      "aula": {
+        "titulo": "Alfabetização nos dois primeiros anos",
+        "texto": "**1º e 2º anos:** foco na **alfabetização**, com apropriação do **sistema de escrita alfabética** articulada ao **letramento**. Os anos seguintes consolidam e ampliam a leitura e a produção de textos. A transição da educação infantil deve preservar o **lúdico**.",
+        "exemplos": ["Jogos com rimas e sílabas articulados à leitura de parlendas."],
+        "macete": "BNCC: alfabetizar até o fim do 2º ano.",
+        "atencao": "Alfabetização e letramento caminham juntos."
+      },
+      "dica": "1º e 2º anos: foco na alfabetização.",
+      "dicaBolso": "Alfabetização: 1º e 2º anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, A etapa do Ensino Fundamental. Edital de Sete Barras-SP 2026 (Alfabetização/Letramento)."
+    },
+    {
+      "enunciado": "A BNCC organiza o componente Ciências, no ensino fundamental, em três unidades temáticas que se repetem ao longo dos anos. São elas:",
+      "alternativas": [
+        "Matéria e energia; Vida e evolução; Terra e Universo.",
+        "Química; Física; Biologia.",
+        "Corpo humano; Plantas; Animais.",
+        "Meio ambiente; Saúde; Tecnologia.",
+        "Átomos; Células; Planetas."
+      ],
+      "gabarito": "A",
+      "explicacao": "As unidades temáticas de Ciências na BNCC são Matéria e energia, Vida e evolução, e Terra e Universo, que se repetem do 1º ao 9º ano com complexidade crescente.",
+      "aula": {
+        "titulo": "Unidades temáticas de Ciências",
+        "texto": "**Matéria e energia** (materiais, transformações, fontes de energia); **Vida e evolução** (seres vivos, corpo humano, ecossistemas, evolução); **Terra e Universo** (Terra, Sol, Lua, clima, astronomia). A área valoriza o **letramento científico** e os processos de **investigação**.",
+        "exemplos": ["Fases da Lua: Terra e Universo."],
+        "macete": "Matéria, Vida, Terra.",
+        "atencao": "As unidades se repetem em todos os anos, em espiral."
+      },
+      "dica": "Ciências: Matéria e energia, Vida e evolução, Terra e Universo.",
+      "dicaBolso": "Ciências: 3 unidades.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, Área de Ciências da Natureza. Edital de Sete Barras-SP 2026 (PEB III Ciências: A área de Ciências da natureza na BNCC)."
+    },
+    {
+      "enunciado": "Na BNCC, o componente Matemática do ensino fundamental está organizado nas seguintes unidades temáticas:",
+      "alternativas": [
+        "Números, Álgebra, Geometria, Grandezas e medidas, e Probabilidade e estatística.",
+        "Aritmética, Trigonometria, Cálculo e Lógica.",
+        "Contagem, Tabuada, Frações e Problemas.",
+        "Números, Operações, Funções e Matrizes.",
+        "Geometria plana, Geometria espacial e Financeira."
+      ],
+      "gabarito": "A",
+      "explicacao": "A BNCC organiza a Matemática do ensino fundamental em cinco unidades temáticas: Números, Álgebra, Geometria, Grandezas e medidas, e Probabilidade e estatística, presentes desde os anos iniciais.",
+      "aula": {
+        "titulo": "Unidades temáticas de Matemática",
+        "texto": "**Números**, **Álgebra**, **Geometria**, **Grandezas e medidas** e **Probabilidade e estatística**. A **Álgebra** e a **Probabilidade** aparecem já nos anos iniciais, com ideias de regularidade, padrões e noções de acaso. A BNCC valoriza o **letramento matemático** e a resolução de problemas.",
+        "exemplos": ["Identificar o padrão de uma sequência de figuras no 2º ano: Álgebra."],
+        "macete": "N-A-G-G-P.",
+        "atencao": "Álgebra nos anos iniciais é pensamento algébrico, não equações formais."
+      },
+      "dica": "Cinco unidades, inclusive Álgebra e Probabilidade desde os anos iniciais.",
+      "dicaBolso": "Matemática: 5 unidades.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, Área de Matemática. Edital de Sete Barras-SP 2026 (PEB II: ensino e aprendizagem de Matemática)."
+    },
+    {
+      "enunciado": "Segundo a BNCC, o componente curricular Arte, no ensino fundamental, está centrado nas seguintes linguagens:",
+      "alternativas": [
+        "artes visuais, dança, música e teatro.",
+        "desenho, pintura, escultura e gravura, exclusivamente.",
+        "música e canto coral.",
+        "cinema, fotografia e literatura.",
+        "artesanato e trabalhos manuais."
+      ],
+      "gabarito": "A",
+      "explicacao": "A BNCC organiza o componente Arte em quatro linguagens: artes visuais, dança, música e teatro, além das artes integradas, que exploram as relações entre elas. A LDB (art. 26, §6º) também cita essas quatro linguagens.",
+      "aula": {
+        "titulo": "Arte na BNCC",
+        "texto": "Quatro linguagens: **artes visuais**, **dança**, **música** e **teatro**, mais a unidade **artes integradas**. Seis dimensões do conhecimento: **criação**, **crítica**, **estesia**, **expressão**, **fruição** e **reflexão**.",
+        "exemplos": ["Montar uma peça com trilha sonora e cenário: artes integradas."],
+        "macete": "Visuais, dança, música, teatro: VDMT.",
+        "atencao": "As dimensões não são etapas sequenciais."
+      },
+      "dica": "Arte: 4 linguagens + artes integradas.",
+      "dicaBolso": "Arte: visuais, dança, música, teatro.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, Área de Linguagens (Arte); Lei nº 9.394/1996, art. 26, §6º. Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Na BNCC, o componente Educação Física tematiza as práticas corporais em seis unidades temáticas. Assinale a alternativa correta.",
+      "alternativas": [
+        "Brincadeiras e jogos, Esportes, Ginásticas, Danças, Lutas e Práticas corporais de aventura.",
+        "Futebol, Vôlei, Basquete, Handebol, Atletismo e Natação.",
+        "Aquecimento, Alongamento, Força, Resistência, Velocidade e Flexibilidade.",
+        "Recreação, Competição, Treinamento, Saúde, Higiene e Nutrição.",
+        "Psicomotricidade, Lateralidade, Equilíbrio, Ritmo, Coordenação e Tônus."
+      ],
+      "gabarito": "A",
+      "explicacao": "A BNCC organiza a Educação Física em seis unidades temáticas: Brincadeiras e jogos, Esportes, Ginásticas, Danças, Lutas e Práticas corporais de aventura (estas a partir dos anos finais), tratando as práticas corporais como produções culturais.",
+      "aula": {
+        "titulo": "Educação Física na BNCC",
+        "texto": "Unidades: **Brincadeiras e jogos**, **Esportes**, **Ginásticas**, **Danças**, **Lutas** e **Práticas corporais de aventura**. As práticas corporais são **manifestações culturais**; oito dimensões do conhecimento, como experimentação, uso e apropriação, fruição, reflexão sobre a ação e protagonismo comunitário.",
+        "exemplos": ["Skate e parkour: práticas corporais de aventura urbanas."],
+        "macete": "Brincar, esportes, ginástica, dança, luta, aventura.",
+        "atencao": "Educação Física não se resume a esporte."
+      },
+      "dica": "Seis unidades, das brincadeiras à aventura.",
+      "dicaBolso": "Ed. Física: 6 unidades.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, Área de Linguagens (Educação Física). Edital de Irapuã-SP 2026 e Sete Barras-SP 2026 (o ensino na perspectiva da BNCC)."
+    },
+    {
+      "enunciado": "Segundo a BNCC, o componente Língua Portuguesa no ensino fundamental organiza-se em práticas de linguagem. Assinale a alternativa que as apresenta.",
+      "alternativas": [
+        "Oralidade, Leitura/escuta, Produção (escrita e multissemiótica) e Análise linguística/semiótica.",
+        "Gramática, Ortografia, Redação e Literatura.",
+        "Fonética, Morfologia, Sintaxe e Semântica.",
+        "Caligrafia, Cópia, Ditado e Leitura em voz alta.",
+        "Interpretação, Concordância, Regência e Crase."
+      ],
+      "gabarito": "A",
+      "explicacao": "A BNCC organiza Língua Portuguesa em quatro práticas de linguagem (eixos): oralidade, leitura/escuta, produção (escrita e multissemiótica) e análise linguística/semiótica, articuladas a campos de atuação (vida cotidiana, artístico-literário, práticas de estudo e pesquisa, vida pública).",
+      "aula": {
+        "titulo": "Língua Portuguesa na BNCC",
+        "texto": "Práticas de linguagem: **Oralidade**, **Leitura/escuta**, **Produção de textos** (escrita e multissemiótica) e **Análise linguística/semiótica**. Campos de atuação nos anos iniciais: **vida cotidiana**, **artístico-literário**, **práticas de estudo e pesquisa** e **vida pública**. Perspectiva **enunciativo-discursiva**, com o **texto** como centro.",
+        "exemplos": ["Produzir um podcast sobre o bairro: produção multissemiótica."],
+        "macete": "Falar, ler/ouvir, produzir, analisar.",
+        "atencao": "A gramática aparece na análise linguística, a serviço do texto."
+      },
+      "dica": "Quatro práticas de linguagem.",
+      "dicaBolso": "LP: oralidade, leitura, produção, análise.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, Área de Linguagens (Língua Portuguesa). Edital de Sete Barras-SP 2026 (PEB III Língua Portuguesa)."
+    },
+    {
+      "enunciado": "A BNCC, homologada para a educação infantil e o ensino fundamental em dezembro de 2017, foi instituída e orientada pela Resolução CNE/CP nº 2/2017. Sobre seu caráter, é correto afirmar que a BNCC:",
+      "alternativas": [
+        "é o currículo pronto de todas as escolas, dispensando os currículos das redes.",
+        "é documento de caráter normativo que define o conjunto orgânico e progressivo de aprendizagens essenciais, a ser referência para a elaboração dos currículos dos sistemas e redes de ensino e das propostas pedagógicas das escolas.",
+        "é apenas uma sugestão, sem caráter obrigatório.",
+        "aplica-se somente às escolas privadas.",
+        "substitui a LDB."
+      ],
+      "gabarito": "B",
+      "explicacao": "A BNCC é documento normativo que define as aprendizagens essenciais que todos os alunos devem desenvolver ao longo da educação básica. Ela não é currículo: é referência obrigatória para a elaboração dos currículos das redes e das propostas pedagógicas das escolas, que a complementam com a parte diversificada.",
+      "aula": {
+        "titulo": "BNCC não é currículo",
+        "texto": "A BNCC é **normativa** e define **aprendizagens essenciais**. **Currículo** é o que cada **rede** e cada **escola** constrói a partir dela, considerando a realidade local (parte **diversificada**). BNCC e currículos se complementam. Base legal: CF art. 210, LDB art. 26, PNE.",
+        "exemplos": ["O Currículo Paulista foi elaborado a partir da BNCC."],
+        "macete": "BNCC = o quê; currículo = como e onde.",
+        "atencao": "Ensino médio: BNCC homologada em 2018."
+      },
+      "dica": "BNCC é referência normativa, não currículo pronto.",
+      "dicaBolso": "BNCC ≠ currículo.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, Introdução; Resolução CNE/CP nº 2, de 22 de dezembro de 2017 (portal.mec.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Na BNCC, o componente Geografia do ensino fundamental organiza-se em cinco unidades temáticas comuns aos anos iniciais e finais. Assinale a alternativa que NÃO corresponde a uma delas.",
+      "alternativas": [
+        "O sujeito e seu lugar no mundo.",
+        "Conexões e escalas.",
+        "Mundo do trabalho.",
+        "Formas de representação e pensamento espacial.",
+        "Geopolítica das grandes potências."
+      ],
+      "gabarito": "E",
+      "explicacao": "As unidades temáticas de Geografia na BNCC são: O sujeito e seu lugar no mundo; Conexões e escalas; Mundo do trabalho; Formas de representação e pensamento espacial; e Natureza, ambientes e qualidade de vida. 'Geopolítica das grandes potências' não é unidade temática.",
+      "aula": {
+        "titulo": "Geografia na BNCC",
+        "texto": "Unidades: **O sujeito e seu lugar no mundo**; **Conexões e escalas**; **Mundo do trabalho**; **Formas de representação e pensamento espacial**; **Natureza, ambientes e qualidade de vida**. Conceito central: **pensamento espacial** e **raciocínio geográfico** (localização, conexão, escala, analogia, diferenciação, distribuição, extensão, ordem).",
+        "exemplos": ["Fazer o mapa do trajeto casa-escola: representação e pensamento espacial."],
+        "macete": "Sujeito, conexões, trabalho, representação, natureza.",
+        "atencao": "Geopolítica aparece como objeto de conhecimento, não como unidade."
+      },
+      "dica": "Cinco unidades de Geografia.",
+      "dicaBolso": "Geografia: 5 unidades.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, Área de Ciências Humanas (Geografia). Edital de Sete Barras-SP 2026 (PEB III Geografia: o ensino da geografia na perspectiva da BNCC)."
+    },
+    {
+      "enunciado": "Ao tratar da educação integral, a BNCC afirma que:",
+      "alternativas": [
+        "educação integral significa apenas ampliar a jornada escolar para tempo integral.",
+        "a educação básica deve visar à formação e ao desenvolvimento humano global, o que implica compreender a complexidade e a não linearidade desse desenvolvimento, rompendo com visões reducionistas que privilegiam a dimensão intelectual ou a afetiva.",
+        "a escola deve priorizar exclusivamente a dimensão cognitiva.",
+        "as dimensões socioemocionais são responsabilidade apenas da família.",
+        "a educação integral é restrita à educação infantil."
+      ],
+      "gabarito": "B",
+      "explicacao": "A BNCC assume o compromisso com a educação integral, entendida como formação e desenvolvimento humano global, independentemente da duração da jornada escolar, rompendo com visões reducionistas que privilegiam só a dimensão intelectual ou só a afetiva.",
+      "aula": {
+        "titulo": "Educação integral na BNCC",
+        "texto": "Educação **integral** ≠ **tempo integral**. É o desenvolvimento **global** do aluno — **intelectual, físico, afetivo, social, ético, moral e simbólico** — independentemente da duração da jornada, reconhecendo os alunos como sujeitos de aprendizagem com singularidades e diversidades.",
+        "exemplos": ["Projeto de vida no 9º ano articula dimensões cognitivas e socioemocionais."],
+        "macete": "Integral = pessoa inteira, não dia inteiro.",
+        "atencao": "Questões costumam confundir educação integral com tempo integral."
+      },
+      "dica": "Educação integral independe da jornada.",
+      "dicaBolso": "Integral = desenvolvimento global.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, Introdução (O compromisso com a educação integral). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Na BNCC, o componente História do ensino fundamental propõe que os alunos desenvolvam procedimentos próprios do conhecimento histórico. Entre esses procedimentos estão:",
+      "alternativas": [
+        "a identificação, a comparação, a contextualização, a interpretação e a análise de fontes e de processos históricos.",
+        "a memorização de datas e nomes de heróis nacionais, exclusivamente.",
+        "a cópia de resumos do livro didático.",
+        "o estudo apenas da história europeia.",
+        "a exclusão das fontes orais e visuais."
+      ],
+      "gabarito": "A",
+      "explicacao": "A BNCC de História valoriza a atitude historiadora: identificação, comparação, contextualização, interpretação e análise de fontes e processos, incluindo documentos escritos, orais, visuais e materiais, e propõe o estudo das histórias da África, dos povos indígenas e das Américas, não só da Europa.",
+      "aula": {
+        "titulo": "História na BNCC",
+        "texto": "Procedimentos: **identificação**, **comparação**, **contextualização**, **interpretação** e **análise**. Uso de **fontes diversas** (escritas, orais, iconográficas, materiais). Atenção às histórias **indígenas** e **afro-brasileiras** (LDB, art. 26-A) e à formação do aluno como sujeito **crítico**.",
+        "exemplos": ["Entrevistar avós sobre a história do bairro: fonte oral."],
+        "macete": "Atitude historiadora: investigar fontes.",
+        "atencao": "Memorizar datas isoladas não é o foco da BNCC."
+      },
+      "dica": "Procedimentos: identificar, comparar, contextualizar, interpretar, analisar.",
+      "dicaBolso": "História: atitude historiadora.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC. Base Nacional Comum Curricular. Brasília, 2018, Área de Ciências Humanas (História); Lei nº 9.394/1996, art. 26-A. Edital de Sete Barras-SP 2026 (PEB III História: o ensino de história na perspectiva da BNCC)."
+    },
+    {
+      "enunciado": "A BNCC estabelece que a Língua Inglesa é componente curricular obrigatório:",
+      "alternativas": [
+        "desde o 1º ano do ensino fundamental.",
+        "a partir do 6º ano do ensino fundamental.",
+        "apenas no ensino médio.",
+        "somente nas escolas privadas.",
+        "a critério de cada família."
+      ],
+      "gabarito": "B",
+      "explicacao": "Com a Lei nº 13.415/2017, que alterou o art. 26, §5º, da LDB, a língua inglesa passou a ser obrigatória a partir do 6º ano do ensino fundamental, e a BNCC a inclui na área de Linguagens nos anos finais, com a perspectiva do inglês como língua franca.",
+      "aula": {
+        "titulo": "Inglês na BNCC",
+        "texto": "**Obrigatório a partir do 6º ano** (LDB, art. 26, §5º). Perspectiva do **inglês como língua franca**, com eixos **oralidade**, **leitura**, **escrita**, **conhecimentos linguísticos** e **dimensão intercultural**. Nos anos iniciais, a oferta é opcional, a critério das redes.",
+        "exemplos": ["Turma do 6º ano lê cartazes em inglês de diferentes países."],
+        "macete": "Inglês: 6º ano em diante.",
+        "atencao": "A BNCC não usa a ideia de inglês 'americano' ou 'britânico' como modelo."
+      },
+      "dica": "Inglês obrigatório a partir do 6º ano.",
+      "dicaBolso": "Inglês: do 6º ano.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996, art. 26, §5º (redação da Lei nº 13.415/2017) (planalto.gov.br); BRASIL. MEC. Base Nacional Comum Curricular, 2018, Área de Linguagens (Língua Inglesa). Edital de Sete Barras-SP 2026."
+    }
+  ]
+}
