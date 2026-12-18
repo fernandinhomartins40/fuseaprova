@@ -60,6 +60,7 @@ export const PROFISSOES = [
   'eletricista',
   'pedreiro',
   'vigia',
+  'guarda_municipal', // guarda civil municipal (Lei 13.022/2014)
   'coletor',
   'servicos_gerais',
   'merenda',
@@ -144,6 +145,7 @@ const REGRAS: readonly (readonly [RegExp, Profissao | null])[] = [
     'operador_maquinas',
   ],
   [/pedreiro/, 'pedreiro'],
+  [/guarda (civil )?municipal|guarda civil|\bgcm\b/, 'guarda_municipal'],
   [/^vigia|vigilante/, 'vigia'],
   [/\bgari\b|coletor/, 'coletor'],
   [

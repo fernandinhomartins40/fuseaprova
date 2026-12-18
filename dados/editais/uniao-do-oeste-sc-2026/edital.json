@@ -1,0 +1,564 @@
+{
+  "slug": "uniao-do-oeste-sc-2026",
+  "pasta": "uniaoDoOeste2026",
+  "constante": "UNIAO_DO_OESTE",
+  "municipio": "União do Oeste",
+  "uf": "SC",
+  "ano": 2026,
+  "banca": "Instituto Fucap",
+  "dataProva": "2027-01-17",
+  "cadastroReserva": true,
+  "orgao": "Prefeitura Municipal de União do Oeste",
+  "numero": "Concurso Público, Edital nº 001/2026",
+  "publicacao": "2026-12-07",
+  "regime": "Regime Geral de Previdência Social – RGPS (item 4.5); regime jurídico não explicitado.",
+  "validade": "2 anos a partir da publicação da homologação do resultado definitivo, prorrogável uma única vez por igual período (item 1.11).",
+  "links": [
+    {
+      "titulo": "Página do concurso no Instituto Fucap",
+      "url": "https://institutofucap.selecao.net.br/concurso/212-concurso-publico-0012026-municipio-de-uniao-do-oeste"
+    },
+    {
+      "titulo": "Edital do Concurso Público nº 001/2026",
+      "url": "https://anexos-r2.selecao.net.br/uploads/728/concursos/212/anexos/c1b12203-6dd0-43f2-8f99-466bb1faa865.pdf"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-12-07",
+      "texto": "Publicação do edital na Imprensa Oficial."
+    },
+    {
+      "inicio": "2026-12-07",
+      "fim": "2026-12-09",
+      "texto": "Impugnação das disposições do edital na área do candidato."
+    },
+    {
+      "inicio": "2026-12-08",
+      "fim": "2026-12-20",
+      "texto": "Inscrição e solicitação de isenção da taxa, com encaminhamento da documentação comprobatória."
+    },
+    {
+      "inicio": "2026-12-21",
+      "texto": "Divulgação dos pedidos de isenção deferidos e indeferidos."
+    },
+    {
+      "inicio": "2026-12-22",
+      "texto": "Recursos contra o indeferimento da isenção da taxa."
+    },
+    {
+      "inicio": "2026-12-23",
+      "texto": "Divulgação dos resultados dos pedidos de isenção após os recursos."
+    },
+    {
+      "inicio": "2026-12-08",
+      "fim": "2027-01-07",
+      "texto": "Inscrições pela internet, emissão e remissão de boleto, envio de requerimentos e documentos de pessoas com deficiência e protocolo de documentos para avaliação de títulos."
+    },
+    {
+      "inicio": "2027-01-08",
+      "texto": "Data limite para pagamento da taxa de inscrição."
+    },
+    {
+      "inicio": "2027-01-11",
+      "texto": "Publicação das relações preliminares de inscrições deferidas e indeferidas, candidatos às vagas reservadas para pessoas com deficiência e candidatos com atendimento especial."
+    },
+    {
+      "inicio": "2027-01-12",
+      "texto": "Recursos relativos às inscrições indeferidas, vagas reservadas e atendimento especial."
+    },
+    {
+      "inicio": "2027-01-14",
+      "texto": "Publicação do resultado dos recursos, homologação das inscrições e divulgação do horário e local da prova objetiva."
+    },
+    {
+      "inicio": "2027-01-17",
+      "texto": "Aplicação da avaliação escrita objetiva no período matutino."
+    },
+    {
+      "inicio": "2027-01-17",
+      "texto": "Aplicação da avaliação de aptidão prática no período vespertino."
+    },
+    {
+      "inicio": "2027-12-18",
+      "texto": "Divulgação do gabarito preliminar e dos cadernos da avaliação escrita objetiva na área do candidato; data literal do cronograma, aparentemente inconsistente."
+    },
+    {
+      "inicio": "2027-12-19",
+      "texto": "Recursos sobre as questões e o gabarito preliminar da prova objetiva; data literal do cronograma, aparentemente inconsistente."
+    },
+    {
+      "inicio": "2027-02-02",
+      "texto": "Publicação do resultado dos recursos e dos resultados preliminares das avaliações objetiva, de títulos e prática."
+    },
+    {
+      "inicio": "2027-02-03",
+      "texto": "Recursos contra os resultados preliminares das avaliações objetiva e de títulos."
+    },
+    {
+      "inicio": "2027-02-03",
+      "texto": "Recursos contra o resultado preliminar da avaliação de aptidão prática."
+    },
+    {
+      "inicio": "2027-02-04",
+      "texto": "Publicação dos resultados dos recursos, do resultado definitivo e da homologação do concurso."
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-12-08",
+    "fim": "2027-01-07"
+  },
+  "provas": [
+    {
+      "nivel": "fundamental",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 0.2,
+          "total": 2
+        },
+        {
+          "nome": "Legislação, Ética e Postura no Serviço Público",
+          "questoes": 5,
+          "valor": 0.2,
+          "total": 1
+        },
+        {
+          "nome": "Higiene, Segurança e Ética no Trabalho",
+          "questoes": 5,
+          "valor": 0.2,
+          "total": 1
+        },
+        {
+          "nome": "Conhecimentos Específicos dos Cargos",
+          "questoes": 20,
+          "valor": 0.3,
+          "total": 6
+        }
+      ]
+    },
+    {
+      "nivel": "medio",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 0.2,
+          "total": 2
+        },
+        {
+          "nome": "Legislação, Ética e Postura no Serviço Público",
+          "questoes": 5,
+          "valor": 0.2,
+          "total": 1
+        },
+        {
+          "nome": "Informática",
+          "questoes": 5,
+          "valor": 0.2,
+          "total": 1
+        },
+        {
+          "nome": "Conhecimentos Específicos dos Cargos",
+          "questoes": 20,
+          "valor": 0.3,
+          "total": 6
+        }
+      ]
+    },
+    {
+      "nivel": "tecnico",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 0.2,
+          "total": 2
+        },
+        {
+          "nome": "Legislação, Ética e Postura no Serviço Público",
+          "questoes": 5,
+          "valor": 0.2,
+          "total": 1
+        },
+        {
+          "nome": "Informática",
+          "questoes": 5,
+          "valor": 0.2,
+          "total": 1
+        },
+        {
+          "nome": "Conhecimentos Específicos dos Cargos",
+          "questoes": 20,
+          "valor": 0.3,
+          "total": 6
+        }
+      ]
+    },
+    {
+      "nivel": "superior",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 0.2,
+          "total": 2
+        },
+        {
+          "nome": "Legislação, Ética e Postura no Serviço Público",
+          "questoes": 5,
+          "valor": 0.2,
+          "total": 1
+        },
+        {
+          "nome": "Informática",
+          "questoes": 5,
+          "valor": 0.2,
+          "total": 1
+        },
+        {
+          "nome": "Conhecimentos Específicos dos Cargos",
+          "questoes": 20,
+          "valor": 0.3,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "notaMinima": "5,00 (cinco) pontos na avaliação escrita objetiva para todos os cargos, independentemente do componente curricular; quem não atingir será eliminado (item 7.5).",
+  "retificacoes": [],
+  "cargos": [
+    {
+      "codigo": 1,
+      "nome": "Assistente Social para Educação Básica",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 2.127,64",
+      "carga": "10 horas",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Portador de Diploma de Assistente Social, com registro no respectivo órgão fiscalizador da profissão."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Classificatório",
+          "detalhe": "Para cargos de nível superior (item 3.1.2). Máximo de 5 pontos; avaliação não cumulativa, limitada a um título de pós-graduação: doutorado, 5 pontos; mestrado, 3 pontos; especialização, 2 pontos, na área de atuação em que se inscreveu ou na área de Gestão Pública (itens 8.10 e 8.12)."
+        }
+      ],
+      "area": "social_juridico",
+      "profissoes": [
+        "servico_social"
+      ],
+      "especificos": "O processo de trabalho do Serviço Social: aspectos teórico-metodológicos e ético políticos; instrumentalidade; estratégias de ação do Serviço Social; dimensões da competência profissional - planejamento, execução, pesquisa; a legislação profissional; a atuação do assistente social na esfera estatal; ética e direitos humanos. As políticas sociais e o Serviço Social: organização e operacionalização das políticas sociais; o trabalho do assistente social com os diferentes segmentos da população em situação de vulnerabilidade social e de pobreza no campo das políticas sociais setoriais e por segmentos; interdisciplinaridade e os novos sujeitos sociais: conselhos de direitos e a rede social. Política Nacional de Assistência Social; SUAS - Sistema Único da Assistência Social; Lei 8.742/93, Lei Orgânica da Assistência Social (LOAS); Família, Rede, Laços e Políticas Públicas; Violência Doméstica; Estatuto do Idoso, Estatuto da Criança e do Adolescente; Código de Ética Profissional do Assistente Social; Programas Governamentais de Transferência de Renda."
+    },
+    {
+      "codigo": 2,
+      "nome": "Professor de Educação Especial",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 5.516,11",
+      "carga": "40 horas",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Licenciatura Plena em Educação Especial e/ou Licenciatura Plena em Pedagogia com habilitação em Educação Especial"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Classificatório",
+          "detalhe": "Para cargos de nível superior (item 3.1.2). Máximo de 5 pontos; avaliação não cumulativa, limitada a um título de pós-graduação: doutorado, 5 pontos; mestrado, 3 pontos; especialização, 2 pontos, na área de atuação em que se inscreveu ou na área de Gestão Pública (itens 8.10 e 8.12)."
+        }
+      ],
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "Fundamentos e princípios da Educação Inclusiva. Marcos legais, políticos e educacionais da educação inclusiva e da educação especial. A Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva. Língua Brasileira de Sinais. Convenção Internacional sobre os Direitos das pessoas com deficiência; conceito de educação especial na perspectiva da educação inclusiva; atendimento educacional especializado – AEE e seus serviços, recursos e estratégias de acessibilidade; tecnologia assistiva, suas modalidades e o AEE; público da educação especial, conteúdo do AEE. Fundamento da Educação dos surdos: Mitos da língua de Sinais; Histórico da língua de Sinais no mundo e no Brasil; Identidade e Cultura Surda; Bilinguismo e surdez: a evolução dos conceitos no domínio da linguagem. Aspectos gramaticais da língua de Sinais: O léxico na língua de sinais; Parâmetros da Língua de Sinais (Fonologia); Vocabulário básico; Sistema Pronominal; Tipos de Frases; Tipos de Verbos; Adjetivos. Língua Portuguesa X Língua de Sinais Brasileira; Variações linguísticas; Iconicidade e Arbitrariedade; Estrutura Sintática."
+    },
+    {
+      "codigo": 3,
+      "nome": "Psicólogo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 5.214,47",
+      "carga": "20 horas",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Portador do Diploma de Psicólogo, com registro no respectivo órgão fiscalizador da profissão."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Classificatório",
+          "detalhe": "Para cargos de nível superior (item 3.1.2). Máximo de 5 pontos; avaliação não cumulativa, limitada a um título de pós-graduação: doutorado, 5 pontos; mestrado, 3 pontos; especialização, 2 pontos, na área de atuação em que se inscreveu ou na área de Gestão Pública (itens 8.10 e 8.12)."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "psicologia"
+      ],
+      "especificos": "Legislação: Constituição Federal art. 196 a 200, Leis Orgânicas da Saúde: Lei Federal nº 8.080/1990, Lei Federal nº 8142/1990; Portaria 2.436/2017; Portaria nº 2.446/2014 - Redefine a Política Nacional de Promoção da Saúde (PNPS). Aprova a Política Nacional de Atenção Básica, estabelecendo a revisão de diretrizes para a organização da Atenção Básica, no âmbito do Sistema Único de Saúde (SUS). Atenção primária e Atenção em Saúde Mental. Saúde Mental na atenção básica, saúde da mulher, do idoso, da criança e do adolescente. Infância. Adolescência. As inter‐relações familiares: casamento, conflito conjugal, separação, guarda dos filhos. A criança e a separação dos pais. A criança e o adolescente vitimizados. O problema de crianças e adolescentes em conflito com a Lei. Os direitos fundamentais da criança e o do adolescente. O trabalho do psicólogo em equipe multiprofissional. Psicodiagnóstico – técnicas utilizadas. A entrevista psicológica. Teoria da Personalidade, Teorias e Técnicas Psicoterápicas. Diferenças individuais e de classes. Noções de cidadania, cultura e personalidade: “status”, papel e o indivíduo. Fatores sociais da anormalidade."
+    },
+    {
+      "codigo": 4,
+      "nome": "Psicólogo para Educação Básica",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 4.255,30",
+      "carga": "20 horas",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Portador do Diploma de Psicólogo, com registro no respectivo órgão fiscalizador da profissão."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "Classificatório",
+          "detalhe": "Para cargos de nível superior (item 3.1.2). Máximo de 5 pontos; avaliação não cumulativa, limitada a um título de pós-graduação: doutorado, 5 pontos; mestrado, 3 pontos; especialização, 2 pontos, na área de atuação em que se inscreveu ou na área de Gestão Pública (itens 8.10 e 8.12)."
+        }
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "psicologia"
+      ],
+      "especificos": "Legislação: Constituição Federal art. 196 a 200, Leis Orgânicas da Saúde: Lei Federal nº 8.080/1990, Lei Federal nº 8142/1990; Portaria 2.436/2017; Portaria nº 2.446/2014 - Redefine a Política Nacional de Promoção da Saúde (PNPS). Aprova a Política Nacional de Atenção Básica, estabelecendo a revisão de diretrizes para a organização da Atenção Básica, no âmbito do Sistema Único de Saúde (SUS). Atenção primária e Atenção em Saúde Mental. Saúde Mental na atenção básica, saúde da mulher, do idoso, da criança e do adolescente. Infância. Adolescência. As inter‐relações familiares: casamento, conflito conjugal, separação, guarda dos filhos. A criança e a separação dos pais. A criança e o adolescente vitimizados. O problema de crianças e adolescentes em conflito com a Lei. Os direitos fundamentais da criança e o do adolescente. O trabalho do psicólogo em equipe multiprofissional. Psicodiagnóstico – técnicas utilizadas. A entrevista psicológica. Teoria da Personalidade, Teorias e Técnicas Psicoterápicas. Diferenças individuais e de classes. Noções de cidadania, cultura e personalidade: “status”, papel e o indivíduo. Fatores sociais da anormalidade."
+    },
+    {
+      "codigo": 5,
+      "nome": "Agente Comunitário de Saúde",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 3.436,67",
+      "carga": "40 horas",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Médio Completo;",
+        "Residir no Município de União do Oeste desde a publicação do edital."
+      ],
+      "fases": [],
+      "area": "saude_medio",
+      "profissoes": [
+        "acs"
+      ],
+      "especificos": "Conceito de Agente Comunitário de Saúde; Atribuições dos Agentes Comunitários de Saúde: Quem é o ACS, Cadastramento e acompanhamento dos dados coletados; diagnóstico do Meio Ambiente; Microárea e Microárea de risco; Mapeamento; Funções. Higiene, profilaxia e imunidade. Organização da atenção à saúde e intersetorialidade; Geoprocessamento em Saúde, Cadastramento e Territorialização; Atuação em Equipe Multiprofissional e Intersetorialidade; Planejamento e Organização do Processo de Trabalho; Educação e Comunicação em Saúde; Cuidado e Promoção da Saúde; Saúde Digital, Sistemas de Informação em Saúde, Uso de Prontuário Eletrônico e Ferramentas de Apoio ao Registro de Ações dos Agentes de Saúde; Imunização; Conhecendo e Construindo a Saúde Pelo Ambiente; Noções Básicas de Anatomia, Fisiologia Humana e Noções de Primeiros Socorros; Ação Educativa do ACS na Prevenção e Controle das Doenças e Agravos com Enfoque nas Doenças Transmissíveis; Ação Educativa do ACS na prevenção e controle das doenças e agravos com enfoque nas doenças não transmissíveis; A Política Nacional de Atenção Integral à Saúde da Criança (PNAISC); Diretrizes Nacionais para a Atenção Integral à Saúde de Adolescentes e Jovens na Promoção, Proteção e Recuperação da Saúde; Cuidados com o recém-nascido, aleitamento materno e alimentação complementar saudável; Promoção e acompanhamento do crescimento e do desenvolvimento saudável na infância, na adolescência e juventude; Atenção à criança e adolescente com agravos prevalentes na infância, com doenças crônicas e portadoras de deficiência; O papel do ACS nas ações de promoção da saúde do recém-nascido, criança, adolescente e jovem; Ações de atenção à criança e adolescente em situação de violências (negligência, abuso físico/sexual/moral/psicológica), prevenção de acidentes e promoção da cultura de paz; Prevenção ao uso de drogas lícitas e ilícitas Política Nacional de Atenção Integral à Saúde do homem (PNAISH); O processo de saúde e doença do homem; Saúde mental dos homens, uso de substâncias lícitas e ilícitas; Prevenção ao Câncer de próstata, saúde sexual e reprodutiva; Homens com deficiência e mobilidade reduzida; Violências no território, morbimortalidade por causas externas; O papel do ACS nas ações de promoção da saúde do homem e prevenção de agravo. Política Nacional de Atenção à Saúde da Pessoa Idosa (PNASPI); O processo de saúde e doença do idoso e da idosa; Prevenção de quedas e acidentes domésticos; Violências patrimonial/física/moral, negligência; Demência em Saúde do Idoso e aspectos do autocuidado Sexualidade e prevenção de IST. O papel do ACS nas ações de promoção da saúde do idoso e da idosa na Atenção Primária. Ações de Cuidado para a Ampliação do Escopo de Práticas dos ACS na Prevenção e Controle das Doenças e Agravos; Lei Federal nº 11.350/2006 e alterações, Lei Federal nº 8.080/1990, que dispõe sobre as condições para a promoção, proteção e recuperação da saúde, a organização e o funcionamento dos serviços correspondentes e dá outras providências, e suas atualizações, PNAB 2017 e Lei nº 8.142, de 1990 e suas atualizações."
+    },
+    {
+      "codigo": 6,
+      "nome": "Agente de Combate a Endemias",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 3.436,67",
+      "carga": "40 horas",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Médio Completo."
+      ],
+      "fases": [],
+      "area": "saude_medio",
+      "profissoes": [
+        "endemias"
+      ],
+      "especificos": "Lei Federal nº 8.080/1990, que dispõe sobre as condições para a promoção, proteção e recuperação da saúde, a organização e o funcionamento dos serviços correspondentes e dá outras providências, e suas atualizações. Lei Federal nº 11.350/2006, que regulamenta o § 5º do art. 198 da Constituição, dispõe sobre o aproveitamento de pessoal, amparado pelo parágrafo único do art. 2º da Emenda Constitucional no 51/2006, e dá outras providências, e suas atualizações. Ministério do Trabalho: Norma Regulamentadora nº 32 – Segurança e Saúde no Trabalho em Serviços de Saúde. Norma Regulamentadora nº 6 – Equipamento de Proteção Individual – EPI. Visita domiciliar. Entrevista. Controle e prevenção de doenças. Noções básicas sobre meio ambiente e saneamento ambiental. Avaliação de áreas de risco ambiental e sanitário. Conhecimentos básicos sobre metodologias de coleta de animais sinantrópicos. Noções básicas de epidemiologia. Conhecimentos sobre segurança do trabalhador em atividades de campo. Conhecimentos sobre segurança do trabalhador e da população quanto à manipulação produtos para agentes biológicos ou produtos químicos domissanitários. Conhecimentos básicos sobre sintomas, ciclo biológico e medidas de prevenção e controle de: dengue, chikungunya, zika, febre amarela, leptospirose, raiva, leishmaniose cutaneomucosa, leishmaniose visceral, esquistossomose e febre maculosa. Orientações sobre Medidas de Prevenção e Controle de Achatina fulica (caramujo africano), escorpiões, aranhas, roedores, baratas e carrapatos. Ações integradas de educação em saúde. Manual de Vigilância, Prevenção e Controle de Zoonoses – MS e Diretrizes Nacionais para a Prevenção e Controle de Epidemias de Dengue – MS."
+    },
+    {
+      "codigo": 7,
+      "nome": "Agente de Defesa Civil, Patrimonial e Almoxarife",
+      "nivel": "medio",
+      "vagas": null,
+      "vagasTexto": "CR*",
+      "salario": "R$ 3.775,68",
+      "carga": "40 horas",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Médio Completo."
+      ],
+      "fases": [],
+      "area": "administrativo",
+      "profissoes": [
+        "almoxarife"
+      ],
+      "especificos": "Armazenamento, separação de itens, inventários rotativos e contábeis. Codificações de materiais. Inventário rotativo e anual. Fluxo e lay out de almoxarifado. Organização de almoxarifado. Recebimento e separação de materiais. Noções de procedimentos administrativos e processos administrativos. Técnicas de atendimento ao público Noções de Arquivo. Legislação de Trânsito. Código de Trânsito Brasileiro e demais legislações referentes à condução de veículos. Sistema Nacional de Trânsito. Normas Gerais de Circulação. Sinalização. Veículos, licenciamento, habilitação. Regras de circulação. Deveres e proibições, infrações e penalidades. Medidas e processos administrativos. Direção defensiva. Primeiros socorros. Preservação do meio ambiente. Direitos Humanos e Cidadania no trânsito. Noções sobre funcionamento do veículo. Transporte de urgência e emergência."
+    },
+    {
+      "codigo": 8,
+      "nome": "Assistente Administrativo",
+      "nivel": "medio",
+      "vagas": null,
+      "vagasTexto": "CR*",
+      "salario": "R$ 3.775,68",
+      "carga": "40 horas",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Médio completo."
+      ],
+      "fases": [],
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "Atendimento e orientação ao público. Relacionamento interpessoal e Comunicação. Tipos de redação oficial e técnica: atestado, ata, circular, edital, ofício, relatório, requerimento e declaração. Arquivo: organização, transferência, sistemas e métodos de arquivamento. Gestão de Tempo. Ética e postura profissional. Organização administrativa dos serviços da Prefeitura: finalidades dos órgãos; Qualidade no atendimento ao público; A imagem da instituição, a imagem profissional, sigilo e postura; Noções Básicas de Administração Pública: serviços administrativos, atos administrativos, poderes administrativos e princípios da Administração Pública; Competências dos poderes legislativo, executivo e judiciário; Organização e racionalidade; Estruturas administrativas e organizacionais: organograma, fluxograma; Constituição Federal, artigos 1 ao 19,29,30,31,37,38. Lei Federal nº 14.133, de 1º de abril de 2021, estabelece normas gerais de Licitação e contratação para as Administrações. Lei federal complementar nº 101/2000, Lei de responsabilidade fiscal. lei Federal nº 14.063, de 23 de setembro de 2020, lei da assinatura."
+    },
+    {
+      "codigo": 9,
+      "nome": "Auxiliar em Saúde Bucal",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 2.039,97",
+      "carga": "20 horas",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Médio completo e Curso Técnico de Auxiliar em Saúde Bucal ou Curso Técnico em Saúde Bucal."
+      ],
+      "fases": [],
+      "area": "saude_medio",
+      "profissoes": [
+        "saude_bucal"
+      ],
+      "especificos": "Processos radiográficos em Odontologia. Radioproteção. Etiologia e comportamento da cárie dental. Métodos e ação do Flúor. Os diversos materiais de uso odontológico e suas propriedades gerais (físico-químicas, biológicas, manipulatórias, estéticas e aplicações clínicas). Biossegurança. Classificação dos procedimentos e instrumentais odontológicos. Princípios de controle das infecções. Proteção pessoal, equipe, paciente e meio ambiente. Montagem, limpeza e desinfecção do consultório odontológico. Preparo do material, monitorização e meios de esterilização. Armazenamento do material estéril. Desinfetantes e antissépticos: uso e efeitos. Descarte dos resíduos produzidos no consultório odontológico."
+    },
+    {
+      "codigo": 10,
+      "nome": "Monitor Escolar Feminino",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 2.604,65",
+      "carga": "40 horas",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Médio completo."
+      ],
+      "fases": [],
+      "area": "educacao",
+      "profissoes": [
+        "apoio_escolar"
+      ],
+      "especificos": "Noções gerais sobre objetivos e funcionamento dos Núcleos de Educação Infantil e Escolas Infantis; Noções sobre higiene e saúde infantil; Noções sobre Primeiros Socorros; Noções sobre desenvolvimento geral da criança: motor, social, emocional e intelectual; Noções gerais sobre brincadeiras de roda, conto para criança, pintura, desenho, uso de: sucata, colagem, teatro, dança e outras atividades recreativas; Técnica de contar história; Noções de relacionamento com o público em especial pais e servidores; Colaboração em todo trabalho educativo sob a coordenação de Diretor ou Coordenador. Lei Federal Nº 8069 DE 13/07/90 - “Estatuto da Criança e do Adolescente”."
+    },
+    {
+      "codigo": 11,
+      "nome": "Auxiliar de Serviços Gerais Feminino",
+      "nivel": "fundamental",
+      "vagas": null,
+      "vagasTexto": "CR*",
+      "salario": "R$ 2.555,08",
+      "carga": "40 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Alfabetizado."
+      ],
+      "fases": [],
+      "area": "servicos_gerais",
+      "profissoes": [
+        "servicos_gerais"
+      ],
+      "especificos": "Limpeza e higiene em geral. Limpeza e conservação dos objetos de uso, de equipamentos e do local de trabalho. Conhecimentos básicos para a realização de serviços de higienização e limpeza em locais como: copa, cozinha e banheiro. Controle de estoque dos materiais de limpeza. Remoção de lixo e detritos, destino e seleção do lixo. Segurança e higiene do trabalho. Acidente de trabalho e prevenção de acidentes de trabalho. Noções sobre primeiros socorros. Uso de equipamentos de proteção individual - EPIs. Noções de combate a incêndios. Cuidados com o manuseio de energia elétrica."
+    },
+    {
+      "codigo": 12,
+      "nome": "Motorista",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "1+CR*",
+      "salario": "R$ 3.384,60",
+      "carga": "40 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Alfabetizado e portador da carteira nacional de habilitação Profissional na categoria “D”."
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "Eliminatório conforme seção 9 e Anexo III; classificatório conforme item 3.1.3.",
+          "detalhe": "Prova em 17.01.2027, no período vespertino. Exige CNH válida na categoria do cargo. Estacionamento em vaga delimitada por balizas, com até três tentativas em cinco minutos, e condução em via pública, urbana ou rural. Inapto quem cometer falta eliminatória ou ultrapassar 3 pontos negativos (Anexo III, item 2.8)."
+        }
+      ],
+      "area": "operacional",
+      "profissoes": [
+        "motorista"
+      ],
+      "especificos": "Legislação de Trânsito. Código de Trânsito Brasileiro e demais legislações referentes à condução de veículos. Sistema Nacional de Trânsito. Normas Gerais de Circulação. Sinalização. Veículos, licenciamento, habilitação. Regras de circulação. Deveres e proibições, infrações e penalidades. Medidas e processos administrativos. Direção defensiva. Primeiros socorros. Preservação do meio ambiente. Direitos Humanos e Cidadania no trânsito. Noções sobre funcionamento do veículo. Transporte de urgência e emergência."
+    },
+    {
+      "codigo": 13,
+      "nome": "Operador de Motoniveladora",
+      "nivel": "fundamental",
+      "vagas": null,
+      "vagasTexto": "CR*",
+      "salario": "R$ 4.526,76",
+      "carga": "40 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Alfabetizado e portador de carteira Nacional de Habilitação Profissional na categoria “C”."
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "Eliminatório conforme seção 9 e Anexo III; classificatório conforme item 3.1.3.",
+          "detalhe": "Prova em 17.01.2027, no período vespertino. Exige CNH válida na categoria do cargo. O Anexo III prevê dirigir e operar RETROESCAVADEIRA e operação com motoniveladora, com avaliação conforme os critérios de Motorista. Tempo máximo de 30 minutos; inapto quem não executar as tarefas no prazo (itens 4.7.1 a 4.7.2)."
+        }
+      ],
+      "area": "operacional",
+      "profissoes": [
+        "operador_maquinas"
+      ],
+      "especificos": "Legislação de Trânsito. Código de Trânsito Brasileiro e demais legislações referentes à condução de veículos. Sistema Nacional de Trânsito. Normas Gerais de Circulação. Sinalização. Veículos, licenciamento, habilitação. Regras de circulação. Deveres e proibições, infrações e penalidades. Medidas e processos administrativos. Direção defensiva. Primeiros socorros. Preservação do meio ambiente. Direitos Humanos e Cidadania no trânsito. Noções sobre funcionamento do veículo. Transporte de urgência e emergência."
+    },
+    {
+      "codigo": 14,
+      "nome": "Operador de Trator de Esteira",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 4.526,76",
+      "carga": "40 horas",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Alfabetizado e portador de carteira Nacional de Habilitação Profissional na categoria “C”."
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "Eliminatório conforme seção 9 e Anexo III; classificatório conforme item 3.1.3.",
+          "detalhe": "Prova em 17.01.2027, no período vespertino. Exige CNH válida na categoria do cargo. Dirigir e operar trator de esteira em via urbana, rural ou pátio privado, conforme orientação técnica e critérios de Motorista. Tempo máximo de 20 minutos; inapto quem não executar as tarefas no prazo (Anexo III, itens 5.7.1 a 5.7.2)."
+        }
+      ],
+      "area": "operacional",
+      "profissoes": [
+        "operador_maquinas"
+      ],
+      "especificos": "Legislação de Trânsito. Código de Trânsito Brasileiro e demais legislações referentes à condução de veículos. Sistema Nacional de Trânsito. Normas Gerais de Circulação. Sinalização. Veículos, licenciamento, habilitação. Regras de circulação. Deveres e proibições, infrações e penalidades. Medidas e processos administrativos. Direção defensiva. Primeiros socorros. Preservação do meio ambiente. Direitos Humanos e Cidadania no trânsito. Noções sobre funcionamento do veículo. Transporte de urgência e emergência."
+    }
+  ],
+  "comuns": {
+    "fundamental": {
+      "Língua Portuguesa": "Leitura, compreensão e interpretação de textos. Ortografia. Nova Ortografia. Acentuação gráfica. Prosódia. Crase. Classes de palavras: classificação, empregos e flexões. Conjugação verbal. Concordância nominal e verbal. Sinais de pontuação. Semântica: sinônimos, antônimos, homônimos e parônimos. Níveis de linguagem (ou níveis de fala).",
+      "Higiene, Segurança e Ética no Trabalho": "Acidente de trabalho e prevenção de acidentes de trabalho. Noções sobre primeiros socorros. Uso de equipamentos de proteção individual - EPIs. Noções de combate a incêndios. Cuidados com o manuseio de energia elétrica Cuidados no trânsito (pedestre) e no transporte coletivo. O que fazer no caso de um acidente: engasgos, queimaduras, choque elétrico, atropelamento. Ética Profissional: valores, normas, condutas, comportamento profissional, respeito, credibilidade. Comportamentos éticos no trabalho: Comprometimento; Integridade; Honestidade; Humildade; Empatia; Respeito; Solidariedade; Lealdade.",
+      "Legislação, Ética e Postura no Serviço Público": "Ética Profissional: valores, normas, condutas, comportamento profissional, respeito, credibilidade. Comportamentos éticos no trabalho: Comprometimento; Integridade; Honestidade; Humildade; Empatia; Respeito; Solidariedade; Lealdade. Constituição Federal, artigos 1 ao 19,29,30,31,37 e 38, Lei federal complementar nº 101/2000 - Lei de responsabilidade fiscal, Lei federal nº 13.709, de 14 de agosto de 2018 - Lei Geral de Proteção de Dados Pessoais (LGPD). Lei Complementar nº 101 de 04 de maio de 2000 – lei da Responsabilidade Fiscal. Lei complementar nº 93, de 21 de setembro de 2015. dispõe sobre o estatuto dos servidores públicos municipais de União do Oeste, disponível em: https://leismunicipais.com.br"
+    },
+    "medio": {
+      "Língua Portuguesa": "Análise e interpretação de texto. Vocabulário. Ortografia. Nova ortografia. Usos dos porquês. Pontuação. Acentuação gráfica. Prosódia. Estrutura e formação de palavras. Classes gramaticais: classificação, empregos e flexões. Adjetivos eruditos. Adjetivos pátrios. Conjugação verbal. Semântica: sinônimos, antônimos, homônimos e parônimos. Regência verbal e nominal. Crase. Concordância verbal e nominal. Colocação pronominal. Emprego dos pronomes. Pronomes e formas de tratamento. Níveis de linguagem (ou níveis de fala). Funções da Linguagem. Vícios de linguagem. Termos essenciais da oração; Termos integrantes da oração; Termos acessórios da oração. Orações coordenadas. Orações subordinadas. Estilística: figuras de linguagem. Literatura Brasileira.",
+      "Informática": "Conceitos Básicos de Informática: Definição de informática, hardware e software; Tipos de software: sistemas operacionais, aplicativos e utilitários. Sistema Operacional: Funções do sistema operacional: gerenciamento de recursos e arquivos. Exemplos: Windows, Linux e macOS. Hardware e Componentes de Hardware: CPU, memória RAM, HD/SSD, placas e periféricos; Armazenamento e Backup: Dispositivos de armazenamento: HD, SSD, Pen Drive. Softwares Aplicativos: Pacotes de escritório: Microsoft Office 365 (Word, Excel, PowerPoint); Navegadores: Google Chrome, Mozilla Firefox. Inteligência Artificial (IA): Conceitos básicos de IA: aprendizado de máquina, redes neurais, algoritmos inteligentes; Exemplos de IA no cotidiano: assistentes virtuais (Siri, Alexa). Internet e Navegação: Funcionalidades da web: motores de busca, URLs, navegação segura. Redes Socais e Mídias Sociais: Conceito; Segurança e Privacidade nas Redes Sociais: Proteção de dados pessoais: configurações de privacidade; Identificação de golpes e fraudes em redes sociais. Internet e Navegação Funcionalidades da web: motores de busca, URLs, navegação segura. E-mail e Correio Eletrônico: Conceitos de E-mail; Provedores de e-mail; Envio e Recebimento de E-mails; Redação e envio de mensagens: anexos, formato de texto (HTML/Texto simples); Gerenciamento de pastas: Caixa de entrada, enviadas, spam.",
+      "Legislação, Ética e Postura no Serviço Público": "Ética Profissional: valores, normas, condutas, comportamento profissional, respeito, credibilidade. Comportamentos éticos no trabalho: Comprometimento; Integridade; Honestidade; Humildade; Empatia; Respeito; Solidariedade; Lealdade. Constituição Federal, artigos 1 ao 19,29,30,31,37 e 38, Lei federal complementar nº 101/2000 - Lei de responsabilidade fiscal, Lei federal nº 13.709, de 14 de agosto de 2018 - Lei Geral de Proteção de Dados Pessoais (LGPD). Lei Complementar nº 101 de 04 de maio de 2000 – lei da Responsabilidade Fiscal. Lei complementar nº 93, de 21 de setembro de 2015. dispõe sobre o estatuto dos servidores públicos municipais de União do Oeste, disponível em: https://leismunicipais.com.br"
+    },
+    "tecnico": {
+      "Língua Portuguesa": "Análise e interpretação de texto. Vocabulário. Ortografia. Nova ortografia. Usos dos porquês. Pontuação. Acentuação gráfica. Prosódia. Estrutura e formação de palavras. Classes gramaticais: classificação, empregos e flexões. Adjetivos eruditos. Adjetivos pátrios. Conjugação verbal. Semântica: sinônimos, antônimos, homônimos e parônimos. Regência verbal e nominal. Crase. Concordância verbal e nominal. Colocação pronominal. Emprego dos pronomes. Pronomes e formas de tratamento. Níveis de linguagem (ou níveis de fala). Funções da Linguagem. Vícios de linguagem. Termos essenciais da oração; Termos integrantes da oração; Termos acessórios da oração. Orações coordenadas. Orações subordinadas. Estilística: figuras de linguagem. Literatura Brasileira.",
+      "Informática": "Conceitos Básicos de Informática: Definição de informática, hardware e software; Tipos de software: sistemas operacionais, aplicativos e utilitários. Sistema Operacional: Funções do sistema operacional: gerenciamento de recursos e arquivos. Exemplos: Windows, Linux e macOS. Hardware e Componentes de Hardware: CPU, memória RAM, HD/SSD, placas e periféricos; Armazenamento e Backup: Dispositivos de armazenamento: HD, SSD, Pen Drive. Softwares Aplicativos: Pacotes de escritório: Microsoft Office 365 (Word, Excel, PowerPoint); Navegadores: Google Chrome, Mozilla Firefox. Inteligência Artificial (IA): Conceitos básicos de IA: aprendizado de máquina, redes neurais, algoritmos inteligentes; Exemplos de IA no cotidiano: assistentes virtuais (Siri, Alexa). Internet e Navegação: Funcionalidades da web: motores de busca, URLs, navegação segura. Redes Socais e Mídias Sociais: Conceito; Segurança e Privacidade nas Redes Sociais: Proteção de dados pessoais: configurações de privacidade; Identificação de golpes e fraudes em redes sociais. Internet e Navegação Funcionalidades da web: motores de busca, URLs, navegação segura. E-mail e Correio Eletrônico: Conceitos de E-mail; Provedores de e-mail; Envio e Recebimento de E-mails; Redação e envio de mensagens: anexos, formato de texto (HTML/Texto simples); Gerenciamento de pastas: Caixa de entrada, enviadas, spam.",
+      "Legislação, Ética e Postura no Serviço Público": "Ética Profissional: valores, normas, condutas, comportamento profissional, respeito, credibilidade. Comportamentos éticos no trabalho: Comprometimento; Integridade; Honestidade; Humildade; Empatia; Respeito; Solidariedade; Lealdade. Constituição Federal, artigos 1 ao 19,29,30,31,37 e 38, Lei federal complementar nº 101/2000 - Lei de responsabilidade fiscal, Lei federal nº 13.709, de 14 de agosto de 2018 - Lei Geral de Proteção de Dados Pessoais (LGPD). Lei Complementar nº 101 de 04 de maio de 2000 – lei da Responsabilidade Fiscal. Lei complementar nº 93, de 21 de setembro de 2015. dispõe sobre o estatuto dos servidores públicos municipais de União do Oeste, disponível em: https://leismunicipais.com.br"
+    },
+    "superior": {
+      "Língua Portuguesa": "Análise e interpretação de texto. Vocabulário. Ortografia. Nova ortografia. Usos dos porquês. Pontuação. Acentuação gráfica. Prosódia. Estrutura e formação de palavras. Classes gramaticais: classificação, empregos e flexões. Adjetivos eruditos. Adjetivos pátrios. Conjugação verbal. Semântica: sinônimos, antônimos, homônimos e parônimos. Regência verbal e nominal. Crase. Concordância verbal e nominal. Colocação pronominal. Emprego dos pronomes. Pronomes e formas de tratamento. Níveis de linguagem (ou níveis de fala). Funções da Linguagem. Vícios de linguagem. Termos essenciais da oração; Termos integrantes da oração; Termos acessórios da oração. Orações coordenadas. Orações subordinadas. Estilística: figuras de linguagem. Literatura Brasileira.",
+      "Informática": "Conceitos Básicos de Informática: Definição de informática, hardware e software; Tipos de software: sistemas operacionais, aplicativos e utilitários. Sistema Operacional: Funções do sistema operacional: gerenciamento de recursos e arquivos. Exemplos: Windows, Linux e macOS. Hardware e Componentes de Hardware: CPU, memória RAM, HD/SSD, placas e periféricos; Armazenamento e Backup: Dispositivos de armazenamento: HD, SSD, Pen Drive. Softwares Aplicativos: Pacotes de escritório: Microsoft Office 365 (Word, Excel, PowerPoint); Navegadores: Google Chrome, Mozilla Firefox. Inteligência Artificial (IA): Conceitos básicos de IA: aprendizado de máquina, redes neurais, algoritmos inteligentes; Exemplos de IA no cotidiano: assistentes virtuais (Siri, Alexa). Internet e Navegação: Funcionalidades da web: motores de busca, URLs, navegação segura. Redes Socais e Mídias Sociais: Conceito; Segurança e Privacidade nas Redes Sociais: Proteção de dados pessoais: configurações de privacidade; Identificação de golpes e fraudes em redes sociais. Internet e Navegação Funcionalidades da web: motores de busca, URLs, navegação segura. E-mail e Correio Eletrônico: Conceitos de E-mail; Provedores de e-mail; Envio e Recebimento de E-mails; Redação e envio de mensagens: anexos, formato de texto (HTML/Texto simples); Gerenciamento de pastas: Caixa de entrada, enviadas, spam.",
+      "Legislação, Ética e Postura no Serviço Público": "Ética Profissional: valores, normas, condutas, comportamento profissional, respeito, credibilidade. Comportamentos éticos no trabalho: Comprometimento; Integridade; Honestidade; Humildade; Empatia; Respeito; Solidariedade; Lealdade. Constituição Federal, artigos 1 ao 19,29,30,31,37 e 38, Lei federal complementar nº 101/2000 - Lei de responsabilidade fiscal, Lei federal nº 13.709, de 14 de agosto de 2018 - Lei Geral de Proteção de Dados Pessoais (LGPD). Lei Complementar nº 101 de 04 de maio de 2000 – lei da Responsabilidade Fiscal. Lei complementar nº 93, de 21 de setembro de 2015. dispõe sobre o estatuto dos servidores públicos municipais de União do Oeste, disponível em: https://leismunicipais.com.br"
+    }
+  }
+}

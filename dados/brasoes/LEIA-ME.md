@@ -7,3 +7,4 @@ No servidor, cada arquivo vai para `ARQUIVOS_DIR/brasoes/` com o mesmo nome. O n
 | Arquivo | Município | Fonte | Licença |
 |---|---|---|---|
 | itapema-sc.png | Itapema-SC | Wikimedia Commons, "Brasão do município de Itapema (SC).svg" (origem: itapema.sc.gov.br), PNG de 960 px | Domínio público |
+| major-gercino-sc.png | Major Gercino-SC | Wikimedia Commons, "Brasão do município de Major Gercino (SC).png", PNG de 960 px | Domínio público |
