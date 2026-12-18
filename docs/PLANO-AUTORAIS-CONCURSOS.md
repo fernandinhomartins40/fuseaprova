@@ -16,3 +16,11 @@ Decisão do dono em 18/12/2026: cargo que não alcança 200 questões da profiss
 5. **Arquivos**: `dados/autorais/<slug>/<assunto>.json` no formato de `dados/autorais/comuns/*.json` (enunciado, alternativas, gabarito, explicação, aula, dica, dicaBolso, fonte, `origem: autoral`, `status: rascunho`), com `cargos` = códigos dos cargos do edital; `assuntosAutorais` no pacote do concurso.
 6. **Conferência**: um só gabarito certo, alternativas plausíveis, fonte conferida, tema dentro do edital; testes do shared.
 7. **Produção** (coordenador): `autorais:importar dados/autorais/<slug> --concurso <slug> --confirmar`, revisão por amostra, publicar, `concurso:auditar` e abrir a venda dos cargos que passarem.
+
+## Lote 1 (18/12): o que foi feito e como importar
+- `temasDoEdital` dos 4 concursos do grupo 1 sai de `dados/editais/gerar_temas.py` (palavra-chave → slug, filtrado pela área do cargo) e fica em `packages/shared/src/editais/<pasta>/temas.ts`; os geradores de pacote importam `temas.ts` e `autorais.ts` quando existem.
+- As autorais reaproveitam assuntos que já existem (LDB, ECA, BNCC, SUAS...), com chaves iguais em todos os pacotes (`packages/shared/src/editais/autoraisEducacao.ts`). Importar a mesma pasta com outro `--concurso` só cria a seção na trilha daquele concurso, sem duplicar questão.
+- Importação (rascunho, revisar e publicar):
+  - `dados/autorais/sete-barras-sp-2026` (educacao + suas): `--concurso sete-barras-sp-2026` e `--concurso irapua-sp-2026`
+  - `dados/autorais/sete-barras-sp-2026/educacao`: `--concurso braco-do-trombudo-sc-2026`
+  - `dados/autorais/sete-barras-sp-2026/suas`: `--concurso imbuia-sc-2026`

@@ -1,0 +1,433 @@
+{
+  "assunto": "autoral-edu-desenvolvimento",
+  "nome": "Desenvolvimento e aprendizagem",
+  "cargos": [6, 7, 8, 9, 10, 11, 12, 13, 14],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Na teoria de Jean Piaget, o processo pelo qual o sujeito incorpora um novo objeto ou situação aos seus esquemas já existentes é denominado:",
+      "alternativas": ["acomodação.", "assimilação.", "equilibração.", "mediação.", "internalização."],
+      "gabarito": "B",
+      "explicacao": "Para Piaget, assimilação é a incorporação de elementos novos aos esquemas que o sujeito já possui. Acomodação é a modificação dos esquemas para dar conta do novo. Equilibração é o processo autorregulador que coordena ambas. Mediação e internalização são conceitos centrais de Vygotsky.",
+      "aula": {
+        "titulo": "Assimilação, acomodação e equilibração",
+        "texto": "**Assimilação:** encaixar o novo no esquema que já existe. **Acomodação:** mudar o esquema para dar conta do novo. **Equilibração:** busca de equilíbrio entre as duas, motor do desenvolvimento. **Esquema:** estrutura de ação ou pensamento que se generaliza.",
+        "exemplos": ["Criança chama a vaca de 'au-au' (assimilação ao esquema de cachorro); depois cria o esquema 'vaca' (acomodação)."],
+        "macete": "Assimilar = encaixar; acomodar = ajustar.",
+        "atencao": "Mediação e ZDP são de Vygotsky, não de Piaget."
+      },
+      "dica": "Encaixar o novo no velho = assimilação.",
+      "dicaBolso": "Piaget: assimilação + acomodação.",
+      "fonte": "Autoral (Fuse Aprova). Base: LA TAILLE, Yves de; OLIVEIRA, Marta Kohl de; DANTAS, Heloysa. Piaget, Vigotski, Wallon: teorias psicogenéticas em discussão. São Paulo: Summus, 2019; PALANGANA, Isilda Campaner. Desenvolvimento e aprendizagem em Piaget e Vigotski. São Paulo: Summus, 2015. Edital de Sete Barras-SP 2026 (bibliografia)."
+    },
+    {
+      "enunciado": "Segundo Piaget, o estágio de desenvolvimento cognitivo em que a criança, aproximadamente entre 7 e 11 ou 12 anos, já realiza operações mentais reversíveis, como a conservação de quantidade, mas ainda dependentes de objetos concretos, é o:",
+      "alternativas": ["sensório-motor.", "pré-operatório.", "operatório concreto.", "operatório formal.", "simbólico."],
+      "gabarito": "C",
+      "explicacao": "No estágio operatório concreto (cerca de 7 a 11/12 anos), a criança realiza operações reversíveis, conserva quantidades, classifica e seria, mas o raciocínio depende de situações concretas. No pré-operatório predominam o egocentrismo e a ausência de conservação; no operatório formal surge o pensamento hipotético-dedutivo.",
+      "aula": {
+        "titulo": "Os quatro estágios de Piaget",
+        "texto": "**Sensório-motor** (0–2 anos): ação e percepção; **permanência do objeto**. **Pré-operatório** (2–7): **função simbólica**, linguagem, jogo simbólico, **egocentrismo**, **irreversibilidade**. **Operatório concreto** (7–11/12): **reversibilidade**, **conservação**, classificação e seriação com apoio concreto. **Operatório formal** (12+): **hipóteses**, raciocínio **abstrato** e **hipotético-dedutivo**.",
+        "exemplos": ["Criança de 8 anos sabe que a massinha esticada tem a mesma quantidade: conservação."],
+        "macete": "Sente, simboliza, opera no concreto, opera no abstrato.",
+        "atencao": "As idades são aproximadas; a ordem dos estágios é fixa."
+      },
+      "dica": "Conservação e reversibilidade: operatório concreto.",
+      "dicaBolso": "7–11: operatório concreto.",
+      "fonte": "Autoral (Fuse Aprova). Base: PIAGET, Jean; INHELDER, Bärbel. A psicologia da criança. Rio de Janeiro: Difel; MONTOYA, Adrián Oscar Dongo (org.). Jean Piaget no século XXI. São Paulo: Cultura Acadêmica; Marília: Oficina Universitária, 2011. Edital de Sete Barras-SP 2026 (bibliografia)."
+    },
+    {
+      "enunciado": "Uma criança de 4 anos, ao ver a mesma quantidade de água passada de um copo largo para um copo alto e fino, afirma que agora há 'mais água'. Segundo Piaget, esse comportamento é típico do estágio:",
+      "alternativas": ["operatório formal, pela capacidade de levantar hipóteses.", "pré-operatório, pela ausência de conservação e pelo pensamento centrado na aparência.", "operatório concreto, pela reversibilidade.", "sensório-motor, pela falta de linguagem.", "pós-formal, pela relativização do pensamento."],
+      "gabarito": "B",
+      "explicacao": "No estágio pré-operatório, a criança ainda não conserva quantidades: centra-se em um aspecto perceptivo (a altura da água) e não realiza a operação reversível de imaginar o líquido voltando ao copo original. A conservação aparece no operatório concreto.",
+      "aula": {
+        "titulo": "Provas de conservação",
+        "texto": "Na **prova de conservação de líquido**, a criança **pré-operatória** se guia pela **aparência** (centração) e não pela **reversibilidade**. A **operatória concreta** justifica: 'é a mesma água, só mudou o copo' (identidade), 'dá para voltar' (reversibilidade) ou 'é mais alto, mas é mais fino' (compensação).",
+        "exemplos": ["Fileira de moedas espaçada parece ter 'mais moedas' para a criança pré-operatória."],
+        "macete": "Pré-operatório: o olho engana.",
+        "atencao": "A conservação de quantidades discretas costuma vir antes da de volume."
+      },
+      "dica": "Sem conservação = pré-operatório.",
+      "dicaBolso": "Copo alto = 'mais água': pré-operatório.",
+      "fonte": "Autoral (Fuse Aprova). Base: PIAGET, Jean; INHELDER, Bärbel. A psicologia da criança; KAMII, Constance. A criança e o número. 30. ed. Campinas: Papirus, 2003. Edital de Sete Barras-SP 2026 (A construção do raciocínio matemático; bibliografia)."
+    },
+    {
+      "enunciado": "Para Vygotsky, a distância entre o nível de desenvolvimento real, determinado pela capacidade de resolver problemas de forma independente, e o nível de desenvolvimento potencial, determinado pela resolução de problemas sob a orientação de um adulto ou em colaboração com companheiros mais capazes, é denominada:",
+      "alternativas": ["zona de desenvolvimento proximal.", "equilibração majorante.", "estágio operatório.", "período sensível.", "campo de experiência."],
+      "gabarito": "A",
+      "explicacao": "A zona de desenvolvimento proximal (ZDP), conceito de Vygotsky, é a distância entre o que a criança faz sozinha (nível real) e o que faz com ajuda (nível potencial). O bom ensino, para Vygotsky, atua na ZDP e adianta-se ao desenvolvimento.",
+      "aula": {
+        "titulo": "Zona de desenvolvimento proximal",
+        "texto": "**Nível real:** o que a criança faz **sozinha** (funções já amadurecidas). **Nível potencial:** o que faz **com ajuda**. **ZDP:** o espaço entre os dois, onde o **ensino** deve atuar. Para Vygotsky, **aprendizagem impulsiona o desenvolvimento**, e a **interação social** e a **mediação** são essenciais.",
+        "exemplos": ["Aluno que lê palavras sozinho, mas lê frases com a ajuda do colega: a leitura de frases está na ZDP."],
+        "macete": "ZDP: o que hoje faz com ajuda, amanhã fará sozinho.",
+        "atencao": "Equilibração é de Piaget; campo de experiência é da BNCC."
+      },
+      "dica": "Real (sozinho) x potencial (com ajuda) = ZDP.",
+      "dicaBolso": "Vygotsky: ZDP.",
+      "fonte": "Autoral (Fuse Aprova). Base: OLIVEIRA, Marta Kohl de. Vygotsky: aprendizado e desenvolvimento: um processo sócio-histórico. São Paulo: Scipione, 2011; VIGOTSKI, L. S. A formação social da mente. São Paulo: Martins Fontes. Edital de Sete Barras-SP 2026 (bibliografia)."
+    },
+    {
+      "enunciado": "Na perspectiva histórico-cultural de Vygotsky, a relação do homem com o mundo não é direta, mas mediada. Os dois tipos de elementos mediadores descritos pelo autor são:",
+      "alternativas": ["os reflexos e os instintos.", "os instrumentos e os signos.", "a assimilação e a acomodação.", "o estímulo e a resposta.", "a maturação e o treino."],
+      "gabarito": "B",
+      "explicacao": "Vygotsky distingue dois mediadores: os instrumentos, que regulam a ação sobre os objetos (orientados para fora), e os signos, que regulam a ação sobre o psiquismo (orientados para dentro), sendo a linguagem o principal sistema de signos. Assimilação e acomodação são de Piaget; estímulo e resposta, do behaviorismo.",
+      "aula": {
+        "titulo": "Mediação: instrumentos e signos",
+        "texto": "**Instrumento:** ferramenta externa que transforma a natureza (a enxada, a tesoura). **Signo:** 'instrumento psicológico' que age sobre o próprio pensamento (a palavra, o número, um nó no lenço para lembrar). A **linguagem** é o sistema de signos mais importante e permite as **funções psicológicas superiores** (memória voluntária, atenção, pensamento abstrato).",
+        "exemplos": ["Contar nos dedos é usar signos para apoiar o raciocínio."],
+        "macete": "Instrumento age fora; signo age dentro.",
+        "atencao": "Internalização: o que é social (entre pessoas) torna-se individual (dentro da pessoa)."
+      },
+      "dica": "Mediadores: instrumentos e signos.",
+      "dicaBolso": "Vygotsky: instrumento e signo.",
+      "fonte": "Autoral (Fuse Aprova). Base: OLIVEIRA, Marta Kohl de. Vygotsky: aprendizado e desenvolvimento: um processo sócio-histórico. São Paulo: Scipione, 2011 (cap. 2). Edital de Sete Barras-SP 2026 (bibliografia)."
+    },
+    {
+      "enunciado": "Sobre a relação entre aprendizagem e desenvolvimento, assinale a alternativa que expressa a posição de Vygotsky.",
+      "alternativas": [
+        "O desenvolvimento precisa estar completo para que a aprendizagem ocorra.",
+        "A aprendizagem e o desenvolvimento são processos idênticos.",
+        "A aprendizagem adequadamente organizada resulta em desenvolvimento mental e põe em movimento processos de desenvolvimento que, sem ela, seriam impossíveis.",
+        "A aprendizagem não interfere no desenvolvimento, que é apenas biológico.",
+        "O desenvolvimento depende exclusivamente da maturação do sistema nervoso."
+      ],
+      "gabarito": "C",
+      "explicacao": "Para Vygotsky, a aprendizagem organizada desperta processos internos de desenvolvimento que só ocorrem na interação com outras pessoas; por isso o ensino deve adiantar-se ao desenvolvimento, atuando na zona de desenvolvimento proximal. As alternativas A, D e E subordinam a aprendizagem à maturação; a B identifica os dois processos.",
+      "aula": {
+        "titulo": "Aprendizagem puxa o desenvolvimento",
+        "texto": "Em Vygotsky, **aprendizagem e desenvolvimento** são processos **distintos e interligados**: a aprendizagem **precede e impulsiona** o desenvolvimento. O 'bom ensino' é o que **se adianta** ao desenvolvimento e trabalha na **ZDP**. Em Piaget, ao contrário, a aprendizagem depende do nível de desenvolvimento alcançado.",
+        "exemplos": ["Ensinar a escrita antes de a criança 'estar pronta', com mediação adequada."],
+        "macete": "Vygotsky: aprender para desenvolver.",
+        "atencao": "Não é ensinar qualquer coisa: é ensinar o que está na ZDP."
+      },
+      "dica": "Para Vygotsky, a aprendizagem impulsiona o desenvolvimento.",
+      "dicaBolso": "Aprendizagem → desenvolvimento.",
+      "fonte": "Autoral (Fuse Aprova). Base: OLIVEIRA, Marta Kohl de. Vygotsky: aprendizado e desenvolvimento. São Paulo: Scipione, 2011; PALANGANA, Isilda Campaner. Desenvolvimento e aprendizagem em Piaget e Vigotski: a relevância do social. São Paulo: Summus, 2015. Edital de Sete Barras-SP 2026 (bibliografia)."
+    },
+    {
+      "enunciado": "Henri Wallon atribui papel central à afetividade no desenvolvimento. Para ele, o desenvolvimento da pessoa se dá por estágios em que há alternância entre predomínio afetivo e predomínio cognitivo. Assinale a alternativa que apresenta corretamente a sequência dos estágios descritos por Wallon.",
+      "alternativas": [
+        "Sensório-motor, pré-operatório, operatório concreto e operatório formal.",
+        "Impulsivo-emocional, sensório-motor e projetivo, personalismo, categorial, puberdade e adolescência.",
+        "Oral, anal, fálico, latência e genital.",
+        "Confiança, autonomia, iniciativa, produtividade e identidade.",
+        "Pré-silábico, silábico, silábico-alfabético e alfabético."
+      ],
+      "gabarito": "B",
+      "explicacao": "Os estágios de Wallon são impulsivo-emocional, sensório-motor e projetivo, personalismo, categorial, e puberdade e adolescência, com alternância entre predomínio afetivo e cognitivo. A alternativa A traz os estágios de Piaget; C, as fases psicossexuais de Freud; D, estágios de Erikson; E, as hipóteses de escrita de Emilia Ferreiro.",
+      "aula": {
+        "titulo": "Estágios de Wallon",
+        "texto": "**Impulsivo-emocional** (0–1 ano): emoção como comunicação (afetivo). **Sensório-motor e projetivo** (1–3): explorar o mundo, marcha e fala (cognitivo). **Personalismo** (3–6): formação do 'eu', oposição e sedução (afetivo). **Categorial** (6–11): pensamento categorial, atenção (cognitivo). **Puberdade e adolescência** (11+): nova crise afetiva. Wallon integra **afetividade, cognição e motricidade**.",
+        "exemplos": ["A crise de oposição ('não!') aos 3 anos marca o personalismo."],
+        "macete": "Wallon alterna: afeto, cognição, afeto, cognição, afeto.",
+        "atencao": "Wallon dá grande importância à emoção e ao movimento."
+      },
+      "dica": "Personalismo e categorial: só Wallon.",
+      "dicaBolso": "Wallon: afetividade.",
+      "fonte": "Autoral (Fuse Aprova). Base: LA TAILLE, Yves de; OLIVEIRA, Marta Kohl de; DANTAS, Heloysa. Piaget, Vigotski, Wallon: teorias psicogenéticas em discussão. São Paulo: Summus, 2019 (capítulos de Heloysa Dantas). Edital de Sete Barras-SP 2026 (bibliografia)."
+    },
+    {
+      "enunciado": "Constance Kamii, com base na teoria de Piaget, distingue três tipos de conhecimento. O conhecimento que consiste em relações criadas mentalmente pela criança, como a noção de que duas fichas são 'diferentes' ou de que há 'duas' fichas, é o conhecimento:",
+      "alternativas": ["físico.", "social (convencional).", "lógico-matemático.", "empírico.", "linguístico."],
+      "gabarito": "C",
+      "explicacao": "Para Kamii, o conhecimento lógico-matemático consiste em relações construídas mentalmente pelo sujeito (diferença, semelhança, número), e não está nos objetos. O conhecimento físico refere-se às propriedades observáveis dos objetos (cor, peso), e o social, às convenções criadas pelas pessoas (nomes dos números, feriados).",
+      "aula": {
+        "titulo": "Três tipos de conhecimento (Kamii)",
+        "texto": "**Físico:** propriedades dos objetos, conhecidas pela observação (a ficha é vermelha, pesada). **Lógico-matemático:** **relações** criadas pela mente (diferente, igual, mais, dois). **Social (convencional):** acordos entre pessoas (o nome 'dois', o símbolo '2'). O **número** é construído pela criança, combinando **ordem** e **inclusão hierárquica**.",
+        "exemplos": ["A criança que recita até 20 tem conhecimento social; contar com correspondência exige o lógico-matemático."],
+        "macete": "Físico está no objeto; lógico está na cabeça; social está na cultura.",
+        "atencao": "Ensinar a recitar números não garante a construção do conceito de número."
+      },
+      "dica": "Relação criada na mente = lógico-matemático.",
+      "dicaBolso": "Kamii: físico, lógico-matemático, social.",
+      "fonte": "Autoral (Fuse Aprova). Base: KAMII, Constance. A criança e o número: implicações educacionais da teoria de Piaget. 30. ed. Campinas: Papirus, 2003. Edital de Sete Barras-SP 2026 (A construção do raciocínio matemático; bibliografia)."
+    },
+    {
+      "enunciado": "Segundo a psicogênese da língua escrita, de Emilia Ferreiro e Ana Teberosky, a criança que estabelece correspondência entre letras e sons, usando geralmente uma letra para cada sílaba falada, encontra-se na hipótese:",
+      "alternativas": ["pré-silábica.", "silábica.", "silábico-alfabética.", "alfabética.", "ortográfica."],
+      "gabarito": "B",
+      "explicacao": "Na hipótese silábica, a criança passa a relacionar escrita e fala, atribuindo uma letra (com ou sem valor sonoro convencional) a cada sílaba. Na pré-silábica, ainda não há relação com o som; na silábico-alfabética, ora escreve uma letra por sílaba, ora representa os fonemas; na alfabética, compreende que cada letra representa, em geral, um fonema.",
+      "aula": {
+        "titulo": "Hipóteses de escrita",
+        "texto": "**Pré-silábica:** sem relação com a fala (rabiscos, letras aleatórias, quantidade mínima). **Silábica:** **uma letra por sílaba** (ex.: 'AO' para GATO). **Silábico-alfabética:** transição ('GAO' para GATO). **Alfabética:** compreende o sistema ('GATO'), ainda com erros ortográficos.",
+        "exemplos": ["Escrever 'PTA' para PATETA, uma letra por sílaba: silábica."],
+        "macete": "Silábica: uma sílaba, uma letra.",
+        "atencao": "Ortografia correta não é critério da hipótese alfabética."
+      },
+      "dica": "Uma letra por sílaba = silábica.",
+      "dicaBolso": "Ferreiro: 4 hipóteses.",
+      "fonte": "Autoral (Fuse Aprova). Base: FERREIRO, Emilia; TEBEROSKY, Ana. Psicogênese da língua escrita. Porto Alegre: Artes Médicas, 1985. Edital de Sete Barras-SP 2026 (Pensamento e Linguagem; Alfabetização e letramento)."
+    },
+    {
+      "enunciado": "Sobre psicomotricidade e aprendizagem, segundo Vitor da Fonseca, é correto afirmar que:",
+      "alternativas": [
+        "o desenvolvimento motor é independente do desenvolvimento cognitivo e afetivo.",
+        "a motricidade e o psiquismo são indissociáveis, e a organização psicomotora (tonicidade, equilíbrio, lateralidade, noção do corpo, estruturação espaço-temporal e praxias) dá suporte às aprendizagens escolares.",
+        "a psicomotricidade só interessa à educação física.",
+        "as dificuldades psicomotoras não têm relação com a leitura e a escrita.",
+        "a lateralidade é definida exclusivamente pela escolha da escola."
+      ],
+      "gabarito": "B",
+      "explicacao": "Fonseca entende o desenvolvimento psicomotor como base das aprendizagens: motricidade e psiquismo formam uma unidade, e os fatores psicomotores (tonicidade, equilibração, lateralização, noção do corpo, estruturação espaço-temporal, praxia global e fina) sustentam aprendizagens como leitura, escrita e cálculo.",
+      "aula": {
+        "titulo": "Fatores psicomotores (Fonseca)",
+        "texto": "Sete fatores: **tonicidade**, **equilibração**, **lateralização**, **noção do corpo**, **estruturação espaço-temporal**, **praxia global** e **praxia fina**. Eles se integram e dão base às aprendizagens **simbólicas** (ler, escrever, calcular). Na educação infantil, brincadeiras de movimento favorecem esses fatores.",
+        "exemplos": ["Recortar, enfiar contas e desenhar desenvolvem a praxia fina, útil para a escrita."],
+        "macete": "Corpo organizado, aprendizagem apoiada.",
+        "atencao": "Movimento não é só recreação: é parte do desenvolvimento integral."
+      },
+      "dica": "Psicomotricidade sustenta a aprendizagem escolar.",
+      "dicaBolso": "Fonseca: 7 fatores psicomotores.",
+      "fonte": "Autoral (Fuse Aprova). Base: FONSECA, Vitor da. Desenvolvimento psicomotor e aprendizagem. Porto Alegre: Artmed, 2008. Edital de Sete Barras-SP 2026 (Psicomotricidade; bibliografia)."
+    },
+    {
+      "enunciado": "Analise as afirmativas sobre as teorias de Piaget e Vygotsky.\n\nI. Para Piaget, o desenvolvimento cognitivo decorre da interação do sujeito com o meio, por meio de assimilação, acomodação e equilibração.\nII. Para Vygotsky, as funções psicológicas superiores têm origem nas relações sociais e são internalizadas.\nIII. Ambos negam qualquer papel da ação do sujeito na construção do conhecimento.\n\nEstá correto o que se afirma em:",
+      "alternativas": ["I, apenas.", "II, apenas.", "I e II, apenas.", "II e III, apenas.", "I, II e III."],
+      "gabarito": "C",
+      "explicacao": "I e II descrevem corretamente as teorias: Piaget é interacionista-construtivista (assimilação, acomodação, equilibração) e Vygotsky é sociointeracionista (funções superiores nascem nas relações sociais e são internalizadas). A III está errada: ambos atribuem papel ativo ao sujeito na construção do conhecimento.",
+      "aula": {
+        "titulo": "Piaget e Vygotsky: pontos comuns e diferenças",
+        "texto": "**Comum:** sujeito **ativo**, conhecimento **construído** na interação. **Piaget:** ênfase no **sujeito epistêmico** e nos **mecanismos internos** (equilibração); estágios universais. **Vygotsky:** ênfase na **cultura**, na **linguagem** e na **mediação social**; ZDP.",
+        "exemplos": ["Trabalho em grupo: Piaget veria o conflito cognitivo; Vygotsky, a mediação do colega mais experiente."],
+        "macete": "Piaget: de dentro para fora; Vygotsky: de fora (social) para dentro.",
+        "atencao": "Nenhum dos dois é behaviorista."
+      },
+      "dica": "Ambos veem o sujeito como ativo.",
+      "dicaBolso": "Piaget e Vygotsky: sujeito ativo.",
+      "fonte": "Autoral (Fuse Aprova). Base: PALANGANA, Isilda Campaner. Desenvolvimento e aprendizagem em Piaget e Vigotski: a relevância do social. São Paulo: Summus, 2015; LA TAILLE, Y.; OLIVEIRA, M. K.; DANTAS, H. Piaget, Vigotski, Wallon. São Paulo: Summus, 2019. Edital de Sete Barras-SP 2026 (bibliografia)."
+    },
+    {
+      "enunciado": "No pensamento de Vygotsky sobre pensamento e linguagem, a fala que a criança dirige a si mesma enquanto realiza uma tarefa, e que mais tarde se transforma em linguagem interior, é chamada de:",
+      "alternativas": ["fala egocêntrica, com função de planejamento e organização da ação.", "fala social, sem relação com o pensamento.", "ecolalia patológica.", "linguagem formal.", "fala telegráfica."],
+      "gabarito": "A",
+      "explicacao": "Para Vygotsky, a fala egocêntrica tem função de orientar, planejar e organizar a ação; ela não desaparece, mas se interioriza, tornando-se linguagem interior (pensamento verbal). Piaget a via como expressão do egocentrismo, que tende a desaparecer com a socialização.",
+      "aula": {
+        "titulo": "Fala egocêntrica e linguagem interior",
+        "texto": "**Vygotsky:** fala **social** → fala **egocêntrica** (a criança fala sozinha para se orientar) → **linguagem interior** (pensamento verbal). A fala egocêntrica **planeja e regula** a ação. **Piaget:** a fala egocêntrica reflete o egocentrismo e diminui com a socialização.",
+        "exemplos": ["Criança montando quebra-cabeça: 'agora a peça azul... não, esta não'."],
+        "macete": "Falar sozinho é pensar em voz alta.",
+        "atencao": "A divergência entre Piaget e Vygotsky sobre a fala egocêntrica é tema clássico de prova."
+      },
+      "dica": "Vygotsky: fala egocêntrica vira linguagem interior.",
+      "dicaBolso": "Fala egocêntrica planeja a ação.",
+      "fonte": "Autoral (Fuse Aprova). Base: VIGOTSKI, L. S. Pensamento e linguagem. São Paulo: Martins Fontes; OLIVEIRA, Marta Kohl de. Vygotsky: aprendizado e desenvolvimento. São Paulo: Scipione, 2011 (cap. 3). Edital de Sete Barras-SP 2026 (Pensamento e Linguagem)."
+    },
+    {
+      "enunciado": "Philippe Ariès, em 'História social da criança e da família', sustenta que, na sociedade medieval europeia:",
+      "alternativas": [
+        "a infância era reconhecida como fase específica, com escolas próprias para cada idade.",
+        "não existia um sentimento de infância como o conhecemos: logo que podia viver sem a solicitude constante da mãe, a criança ingressava no mundo dos adultos, misturada a eles.",
+        "as crianças eram educadas exclusivamente em creches públicas.",
+        "a infância era prolongada até os 21 anos.",
+        "havia legislação específica de proteção integral à criança."
+      ],
+      "gabarito": "B",
+      "explicacao": "Ariès argumenta que o 'sentimento de infância' (a consciência da particularidade infantil) não existia na sociedade medieval: as crianças, passada a primeira infância, conviviam e trabalhavam misturadas aos adultos. Esse sentimento se construiu a partir da modernidade, com a família nuclear e a escola.",
+      "aula": {
+        "titulo": "Infância como construção histórica",
+        "texto": "Para **Ariès**, a infância é **construção social e histórica**. Na Idade Média, a criança era vista como **adulto em miniatura** depois dos primeiros anos. A partir dos séculos XVI–XVII surgem o **sentimento de infância**, a **paparicação** e a preocupação moral e educativa, com o papel crescente da **escola** e da **família**.",
+        "exemplos": ["Pinturas medievais retratam crianças com roupas e proporções de adultos."],
+        "macete": "Ariès: infância foi 'inventada' na modernidade.",
+        "atencao": "Hoje a criança é sujeito de direitos (ECA, art. 15)."
+      },
+      "dica": "Sem sentimento de infância na Idade Média.",
+      "dicaBolso": "Ariès: infância é histórica.",
+      "fonte": "Autoral (Fuse Aprova). Base: ARIÈS, Philippe. História social da criança e da família. 2. ed. Rio de Janeiro: LTC, 2014. Edital de Sete Barras-SP 2026 (História social da infância; bibliografia)."
+    },
+    {
+      "enunciado": "Para Kishimoto, ao discutir jogo, brinquedo e brincadeira na educação infantil, o brinquedo:",
+      "alternativas": [
+        "é um objeto suporte da brincadeira, que supõe uma relação íntima com a criança e ausência de um sistema de regras que organize sua utilização.",
+        "é sempre um jogo com regras rígidas definidas pelo adulto.",
+        "deve ser evitado na escola por distrair os alunos.",
+        "tem valor apenas recreativo, sem relação com o desenvolvimento.",
+        "é sinônimo de material didático estruturado."
+      ],
+      "gabarito": "A",
+      "explicacao": "Kishimoto distingue: o brinquedo é objeto suporte da brincadeira, com relação íntima com a criança e indeterminação quanto ao uso (sem sistema de regras); a brincadeira é a ação que a criança desempenha ao concretizar as regras do jogo; o jogo envolve regras. O brincar tem papel importante no desenvolvimento.",
+      "aula": {
+        "titulo": "Jogo, brinquedo e brincadeira (Kishimoto)",
+        "texto": "**Brinquedo:** objeto **suporte** da brincadeira, sem regras que fixem seu uso; estimula a **representação**. **Brincadeira:** a **ação** de brincar, o lúdico em ação. **Jogo:** atividade com **regras**, inserida num contexto cultural. O **jogo educativo** une a função **lúdica** e a **educativa**.",
+        "exemplos": ["Um cabo de vassoura vira cavalo: o brinquedo permite a representação."],
+        "macete": "Brinquedo = objeto; brincadeira = ação; jogo = regras.",
+        "atencao": "Na BNCC, brincar é um dos seis direitos de aprendizagem da educação infantil."
+      },
+      "dica": "Brinquedo é objeto suporte, sem regras fixas.",
+      "dicaBolso": "Kishimoto: brinquedo, brincadeira, jogo.",
+      "fonte": "Autoral (Fuse Aprova). Base: KISHIMOTO, Tizuko M. (org.). Jogo, brinquedo, brincadeira e a educação. São Paulo: Cortez, 2017. Edital de Sete Barras-SP 2026 (O brincar e a imaginação; Ludicidade; bibliografia)."
+    },
+    {
+      "enunciado": "Ao estudar o papel do brinquedo no desenvolvimento, Vygotsky afirma que, na brincadeira de faz de conta:",
+      "alternativas": [
+        "a criança age apenas pelo prazer, sem qualquer regra.",
+        "a criança cria uma situação imaginária, que contém regras de comportamento, e comporta-se além do comportamento habitual de sua idade, criando uma zona de desenvolvimento proximal.",
+        "não há relação entre imaginação e desenvolvimento.",
+        "a criança apenas imita mecanicamente os adultos.",
+        "o desenvolvimento cognitivo é interrompido."
+      ],
+      "gabarito": "B",
+      "explicacao": "Para Vygotsky, toda situação imaginária contém regras (a criança que brinca de mãe segue regras do comportamento materno) e, no brinquedo, a criança se comporta além do habitual para sua idade: o brinquedo cria uma zona de desenvolvimento proximal.",
+      "aula": {
+        "titulo": "Faz de conta em Vygotsky",
+        "texto": "No **faz de conta**, a criança cria uma **situação imaginária** com **regras implícitas** (quem brinca de professor age como professor). Ela separa o **significado** do **objeto** (o cabo de vassoura vira cavalo) e age **acima da idade**: o brinquedo cria **ZDP**.",
+        "exemplos": ["Brincando de mercado, a criança conta, troca e negocia além do que faria em outra situação."],
+        "macete": "Faz de conta tem regra e puxa o desenvolvimento.",
+        "atencao": "Brincar não é perda de tempo pedagógico."
+      },
+      "dica": "Situação imaginária com regras = ZDP.",
+      "dicaBolso": "Brincar cria ZDP.",
+      "fonte": "Autoral (Fuse Aprova). Base: VIGOTSKI, L. S. A formação social da mente. São Paulo: Martins Fontes (cap. 7: O papel do brinquedo no desenvolvimento); OLIVEIRA, Marta Kohl de. Vygotsky. São Paulo: Scipione, 2011. Edital de Sete Barras-SP 2026 (O brincar e a imaginação)."
+    },
+    {
+      "enunciado": "Os transtornos específicos de aprendizagem, como a dislexia, caracterizam-se, segundo a literatura de referência:",
+      "alternativas": [
+        "por falta de interesse do aluno e ausência de estímulo da família.",
+        "por dificuldades persistentes em habilidades acadêmicas específicas (como leitura, escrita ou matemática), de origem neurobiológica, que não são explicadas por deficiência intelectual, deficiência sensorial ou ensino inadequado.",
+        "por baixa inteligência geral, sempre.",
+        "por surgirem apenas na vida adulta.",
+        "por desaparecerem sozinhos, sem necessidade de intervenção."
+      ],
+      "gabarito": "B",
+      "explicacao": "Os transtornos específicos de aprendizagem (DSM-5) são de origem neurobiológica e se manifestam por dificuldades persistentes em habilidades acadêmicas específicas, não explicadas por deficiência intelectual, problemas sensoriais, adversidade psicossocial ou instrução inadequada. Não se confundem com desinteresse e pedem intervenção pedagógica e, quando necessário, apoio especializado.",
+      "aula": {
+        "titulo": "Dificuldade x transtorno de aprendizagem",
+        "texto": "**Dificuldade de aprendizagem:** termo amplo, pode ter causas pedagógicas, emocionais ou sociais e costuma ser passageira. **Transtorno específico:** origem **neurobiológica**, **persistente**, em área **específica**: **dislexia** (leitura), **disortografia** (escrita), **discalculia** (matemática). A **Lei nº 14.254/2021** garante acompanhamento integral a estudantes com dislexia, TDAH ou outro transtorno de aprendizagem.",
+        "exemplos": ["Aluno inteligente, com bom vocabulário oral, mas que lê com muito esforço e troca letras persistentemente."],
+        "macete": "Transtorno: neurobiológico, persistente e específico.",
+        "atencao": "Transtornos funcionais não são público-alvo do AEE, mas exigem apoio pedagógico."
+      },
+      "dica": "Transtorno específico não é preguiça nem baixa inteligência.",
+      "dicaBolso": "Dislexia: origem neurobiológica.",
+      "fonte": "Autoral (Fuse Aprova). Base: AMERICAN PSYCHIATRIC ASSOCIATION. DSM-5: Manual diagnóstico e estatístico de transtornos mentais. Porto Alegre: Artmed, 2014; Lei nº 14.254/2021 (planalto.gov.br). Edital de Sete Barras-SP 2026 (Aprendizagem: desenvolvimento, dificuldades e transtornos)."
+    },
+    {
+      "enunciado": "A Lei nº 14.254/2021 dispõe sobre o acompanhamento integral para educandos com dislexia, Transtorno do Déficit de Atenção com Hiperatividade (TDAH) ou outro transtorno de aprendizagem. Segundo essa lei, o poder público deve:",
+      "alternativas": [
+        "desenvolver e manter programa de acompanhamento integral para esses educandos, com identificação precoce, encaminhamento para diagnóstico, apoio educacional na rede de ensino e apoio terapêutico especializado na rede de saúde.",
+        "matricular esses alunos exclusivamente em classes especiais.",
+        "dispensar esses alunos da avaliação escolar.",
+        "proibir que professores recebam formação sobre o tema.",
+        "transferir para a família toda a responsabilidade pelo diagnóstico."
+      ],
+      "gabarito": "A",
+      "explicacao": "A Lei nº 14.254/2021 obriga o poder público a manter programa de acompanhamento integral para educandos com dislexia, TDAH ou outro transtorno de aprendizagem, abrangendo identificação precoce, encaminhamento para diagnóstico, apoio educacional e apoio terapêutico na rede de saúde, além de formação continuada dos professores.",
+      "aula": {
+        "titulo": "Lei 14.254/2021",
+        "texto": "Programa de **acompanhamento integral**: **identificação precoce**, **encaminhamento** para diagnóstico, **apoio educacional** na escola e **apoio terapêutico** na saúde, com **ação intersetorial** (educação e saúde) e **formação continuada** de professores para identificar sinais.",
+        "exemplos": ["Professor que observa sinais de dislexia comunica a equipe pedagógica para encaminhamento."],
+        "macete": "Identificar cedo, encaminhar, apoiar na escola e na saúde.",
+        "atencao": "O aluno continua na classe comum."
+      },
+      "dica": "Acompanhamento integral: educação + saúde.",
+      "dicaBolso": "Lei 14.254: dislexia e TDAH.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 14.254, de 30 de novembro de 2021, arts. 1º a 4º (planalto.gov.br). Edital de Sete Barras-SP 2026 (dificuldades e transtornos de aprendizagem)."
+    },
+    {
+      "enunciado": "Segundo Helen Bee e Denise Boyd, ao tratar do desenvolvimento da criança, o apego é:",
+      "alternativas": [
+        "um vínculo afetivo duradouro que a criança estabelece com uma ou mais figuras de cuidado e que lhe oferece segurança para explorar o ambiente.",
+        "um comportamento patológico que deve ser evitado na creche.",
+        "uma fase que só ocorre na adolescência.",
+        "uma resposta exclusivamente biológica à fome.",
+        "a dependência excessiva que impede a socialização."
+      ],
+      "gabarito": "A",
+      "explicacao": "Na literatura do desenvolvimento (Bowlby, Ainsworth), apresentada por Bee e Boyd, o apego é um vínculo afetivo duradouro com figuras de cuidado; o apego seguro funciona como 'base segura' para a exploração. Por isso a adaptação na creche deve ser gradual e acolhedora.",
+      "aula": {
+        "titulo": "Apego e adaptação",
+        "texto": "**Apego** (Bowlby): vínculo afetivo **duradouro** com quem cuida. **Ainsworth** descreveu padrões de apego (seguro, inseguro-evitativo, inseguro-ambivalente e, depois, desorganizado). O **apego seguro** dá à criança uma **base segura** para explorar. Na creche, a **adaptação gradual**, com a presença da família no início e um educador de referência, respeita esse vínculo.",
+        "exemplos": ["Bebê que chora quando a mãe sai e se acalma com a educadora de referência."],
+        "macete": "Apego seguro = base para explorar.",
+        "atencao": "Chorar na separação é esperado e não indica problema."
+      },
+      "dica": "Apego: vínculo duradouro que dá segurança.",
+      "dicaBolso": "Apego = base segura.",
+      "fonte": "Autoral (Fuse Aprova). Base: BEE, Helen; BOYD, Denise. A criança em desenvolvimento. 12. ed. Porto Alegre: Artmed, 2011 (cap. sobre desenvolvimento social e apego). Edital de Sete Barras-SP 2026 (Desenvolvimento Infantil; bibliografia)."
+    },
+    {
+      "enunciado": "Na perspectiva de Piaget sobre o desenvolvimento moral, a criança pequena tende a considerar as regras como sagradas e imutáveis, impostas pelos adultos, avaliando os atos pelas consequências materiais e não pela intenção. Essa fase é denominada:",
+      "alternativas": ["autonomia moral.", "heteronomia moral.", "anomia completa.", "moral pós-convencional.", "moral do cuidado."],
+      "gabarito": "B",
+      "explicacao": "Para Piaget, a heteronomia moral caracteriza a criança que vê as regras como impostas pela autoridade adulta, sagradas e imutáveis, julgando pelos resultados materiais (responsabilidade objetiva). Com a cooperação entre iguais, desenvolve-se a autonomia, em que as regras são vistas como acordos e se considera a intenção.",
+      "aula": {
+        "titulo": "Juízo moral em Piaget",
+        "texto": "**Anomia** (bebês): ainda não há regras. **Heteronomia:** regra vem de **fora** (do adulto), é **sagrada**; julgamento pela **consequência** (quebrar 15 xícaras sem querer é 'pior' que 1 de propósito). **Autonomia:** regra como **acordo** entre iguais, julgamento pela **intenção**; nasce da **cooperação** e do **respeito mútuo**.",
+        "exemplos": ["Turma que combina as regras do jogo favorece a autonomia."],
+        "macete": "Hetero = outro manda; auto = eu e o grupo decidimos.",
+        "atencao": "Moral pós-convencional é de Kohlberg."
+      },
+      "dica": "Regra sagrada vinda do adulto = heteronomia.",
+      "dicaBolso": "Piaget: heteronomia → autonomia.",
+      "fonte": "Autoral (Fuse Aprova). Base: PIAGET, Jean. O juízo moral na criança. São Paulo: Summus, 1994; LA TAILLE, Yves de. In: LA TAILLE, Y.; OLIVEIRA, M. K.; DANTAS, H. Piaget, Vigotski, Wallon. São Paulo: Summus, 2019. Edital de Sete Barras-SP 2026 (desenvolvimento moral; bibliografia)."
+    },
+    {
+      "enunciado": "Leia a situação: em uma turma de 2º ano, a professora organiza duplas em que um aluno que já lê com fluência ajuda um colega que ainda lê palavra por palavra, enquanto ela circula orientando. Essa estratégia é coerente com a teoria:",
+      "alternativas": [
+        "behaviorista, pois se baseia em reforço e punição.",
+        "histórico-cultural de Vygotsky, pois valoriza a interação e a mediação de parceiros mais experientes na zona de desenvolvimento proximal.",
+        "inatista, pois considera que a leitura é inata.",
+        "tecnicista, pois usa instrução programada.",
+        "maturacionista, pois espera que a criança amadureça sozinha."
+      ],
+      "gabarito": "B",
+      "explicacao": "A estratégia de duplas com um parceiro mais experiente, mediada pela professora, aplica a ideia de Vygotsky de que a aprendizagem ocorre na interação social e na zona de desenvolvimento proximal. Não há reforço e punição (behaviorismo), nem espera pela maturação.",
+      "aula": {
+        "titulo": "Mediação entre pares",
+        "texto": "Em Vygotsky, o **parceiro mais capaz** (professor ou colega) ajuda a criança a fazer **com ajuda** o que ainda não faz **sozinha**. Agrupamentos **produtivos** (heterogêneos, com saberes próximos) favorecem a mediação.",
+        "exemplos": ["Alfabetização: dupla com hipóteses de escrita próximas, como silábica e silábico-alfabética."],
+        "macete": "Colega mais experiente = mediador.",
+        "atencao": "Agrupar diferenças muito grandes pode não gerar interação produtiva."
+      },
+      "dica": "Interação + parceiro mais capaz = Vygotsky.",
+      "dicaBolso": "Duplas produtivas: ZDP.",
+      "fonte": "Autoral (Fuse Aprova). Base: OLIVEIRA, Marta Kohl de. Vygotsky: aprendizado e desenvolvimento. São Paulo: Scipione, 2011. Edital de Sete Barras-SP 2026 (Pensadores e teorias da aprendizagem; bibliografia)."
+    },
+    {
+      "enunciado": "Sobre a teoria das inteligências múltiplas, de Howard Gardner, assinale a alternativa correta.",
+      "alternativas": [
+        "A inteligência é única e medida exclusivamente pelo QI.",
+        "O ser humano possui diferentes inteligências relativamente autônomas, como a linguística, a lógico-matemática, a espacial, a musical, a corporal-cinestésica, a interpessoal, a intrapessoal e a naturalista.",
+        "A inteligência musical não é considerada pelo autor.",
+        "Gardner propõe que a escola trabalhe apenas a inteligência linguística.",
+        "As inteligências são fixas e não podem ser desenvolvidas."
+      ],
+      "gabarito": "B",
+      "explicacao": "Gardner propõe múltiplas inteligências relativamente autônomas: linguística, lógico-matemática, espacial, musical, corporal-cinestésica, interpessoal, intrapessoal e, depois, naturalista. A teoria critica a visão de inteligência única medida pelo QI e sugere diversificar as estratégias de ensino.",
+      "aula": {
+        "titulo": "Inteligências múltiplas",
+        "texto": "**Linguística**, **lógico-matemática**, **espacial**, **musical**, **corporal-cinestésica**, **interpessoal**, **intrapessoal** e **naturalista** (acrescentada depois). Implicação: **diversificar** atividades e formas de expressão e avaliação.",
+        "exemplos": ["Aluno que aprende melhor montando maquetes mobiliza a inteligência espacial."],
+        "macete": "Oito inteligências, não um QI.",
+        "atencao": "A existencial foi discutida por Gardner como possível nona."
+      },
+      "dica": "Gardner: várias inteligências relativamente autônomas.",
+      "dicaBolso": "Gardner: 8 inteligências.",
+      "fonte": "Autoral (Fuse Aprova). Base: GARDNER, Howard. Inteligências múltiplas: a teoria na prática. Porto Alegre: Artmed, 1995. Edital de Sete Barras-SP 2026 (Pensadores e teorias da educação e da aprendizagem)."
+    },
+    {
+      "enunciado": "Segundo David Ausubel, a aprendizagem significativa ocorre quando:",
+      "alternativas": [
+        "a nova informação se relaciona de modo não arbitrário e substantivo com aspectos relevantes da estrutura cognitiva do aprendiz (subsunçores).",
+        "o aluno memoriza literalmente o conteúdo, sem relacioná-lo a nada.",
+        "o professor repete o conteúdo até que seja decorado.",
+        "não há conhecimentos prévios envolvidos.",
+        "o conteúdo é apresentado sem organização."
+      ],
+      "gabarito": "A",
+      "explicacao": "Para Ausubel, a aprendizagem significativa acontece quando o novo conhecimento se ancora, de forma não arbitrária e substantiva, em conhecimentos prévios relevantes (subsunçores). O oposto é a aprendizagem mecânica, memorística e arbitrária. Os organizadores prévios ajudam a ativar esses conhecimentos.",
+      "aula": {
+        "titulo": "Aprendizagem significativa (Ausubel)",
+        "texto": "**Subsunçor:** conhecimento prévio relevante em que o novo se **ancora**. **Significativa:** relação **não arbitrária** e **substantiva** com o que o aluno já sabe. **Mecânica:** decoreba, sem relação. **Organizadores prévios:** materiais introdutórios que fazem a ponte entre o que o aluno sabe e o que vai aprender. Condições: **material potencialmente significativo** e **disposição para aprender**.",
+        "exemplos": ["Partir da experiência com troco no mercado para ensinar números decimais."],
+        "macete": "Novo se ancora no velho.",
+        "atencao": "O fator isolado mais importante é o que o aluno já sabe."
+      },
+      "dica": "Ausubel: subsunçores e conhecimentos prévios.",
+      "dicaBolso": "Significativa x mecânica.",
+      "fonte": "Autoral (Fuse Aprova). Base: MOREIRA, Marco Antonio. Aprendizagem significativa: a teoria de David Ausubel. São Paulo: Centauro, 2001. Edital de Sete Barras-SP 2026 (Pensadores e teorias da aprendizagem)."
+    }
+  ]
+}
