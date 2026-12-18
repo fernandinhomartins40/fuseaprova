@@ -13,3 +13,4 @@ No servidor, cada arquivo vai para `ARQUIVOS_DIR/brasoes/` com o mesmo nome. O n
 | baia-da-traicao-pb.png | Baía da Traição-PB | Wikimedia Commons, "Brasaobaiadatraicao.png" (autor: Prefeitura Municipal de Baía da Traição), PNG de 960 px | Domínio público |
 | porto-belo-sc.png | Porto Belo-SC | Wikimedia Commons, "Brasao PortoBelo SantaCatarina Brasil.jpg" (autor: Prefeitura Municipal de Porto Belo), PNG de 960 px | Domínio público |
 | lajeado-grande-sc.png | Lajeado Grande-SC | Wikimedia Commons, "Brasão do município de Lajeado Grande (SC).png" (autor: Prefeitura Municipal de Lajeado Grande), PNG de 423 px | Domínio público |
+| nova-alianca-do-ivai-pr.png | Nova Aliança do Ivaí-PR | Wikimedia Commons, "Brasão Nova Aliança do Ivaí.png" (autor: HugoHenriqueCAP), PNG de 250 px (baixa resolução) | CC BY-SA 4.0 (citar o autor) |
