@@ -9,7 +9,7 @@ import { CenaMarcaSite, type PropsCena } from '../comum';
 import { Efeito } from '../componentes';
 import { fonte } from '../tema';
 import { chicote, luzQuente, quando } from './kit';
-import { AvisoMarca, BotaoSite, Celular, Etiqueta, FundoMarca, type Ambiente, type Nome3D, Titulo } from './marca';
+import { AvisoMarca, BotaoSite, Celular, FundoMarca, type Ambiente, type Nome3D, Titulo } from './marca';
 
 const CLAMP = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 const mola = (f: number, fps: number, em: number, c: { damping?: number; stiffness?: number; mass?: number } = {}) =>
@@ -25,6 +25,8 @@ const OURO = '#E2B04A';
 const OURO_ESC = '#9C6A16';
 const VINHO = '#5C0A16';
 const DOURADO_TEXTO: React.CSSProperties = { background: 'linear-gradient(180deg, #FFF3C9 0%, #F3D27A 35%, #C99432 55%, #8F5E12 62%, #E9BD5A 85%, #FFF0BE 100%)', WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent' };
+// Letra dourada com volume: degradê de ouro + "extrusão" em camadas de sombra (o degradê some com text-shadow).
+const OURO_3D: React.CSSProperties = { ...DOURADO_TEXTO, filter: 'drop-shadow(0 2px 0 #B07A1E) drop-shadow(0 2px 0 #8F5E12) drop-shadow(0 2px 0 #6E460C) drop-shadow(0 14px 18px rgba(80,50,8,0.35))' };
 const OFERTA = 'Curso preparatório / pra você passar no concurso / da *Prefeitura de Palmital.*';
 const MAO = '"Segoe Print", "Bradley Hand", cursive';
 
@@ -181,6 +183,55 @@ const Presente: React.FC<{ em: number; abre: number; x: number; y: number; taman
   );
 };
 
+/** Etiqueta 3D: placa perolada (ou dourada) de render, com ícone 3D da marca e texto; pode ser riscada e apagar. */
+const Tag3D: React.FC<{ icone?: Nome3D; texto: string; em: number; x: number; y: number; largura?: number; letra?: number; de?: 'esquerda' | 'direita'; dourada?: boolean; risca?: number }> = ({ icone, texto, em, x, y, largura = 460, letra = 36, de = 'direita', dourada, risca }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  if (f < em - 1) return null;
+  const m = mola(f, fps, em, { damping: 14, stiffness: 130 });
+  const r = risca === undefined ? 0 : interpolate(f, [risca - 10, risca], [0, 1], CLAMP);
+  const s = risca === undefined ? 0 : interpolate(f, [risca, risca + 14], [0, 1], CLAMP);
+  const h = largura / 3.45;
+  const brilho = interpolate(f, [em + 6, em + 30], [-40, 140], CLAMP);
+  return (
+    <div style={{ position: 'absolute', left: x, top: y, width: largura, height: h, opacity: Math.min(1, m * 1.6) * (1 - s * 0.65), transform: `translateX(${(1 - m) * (de === 'direita' ? 220 : -220)}px) rotate(${(1 - m) * (de === 'direita' ? 6 : -6)}deg) scale(${(0.8 + 0.2 * m) * (1 - s * 0.05)})`, filter: s > 0 ? `blur(${s * 3}px) grayscale(${s})` : undefined }}>
+      <Img src={staticFile(`img/festas/${dourada ? 'tag_dourada' : 'tag_perola'}.png`)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'fill', filter: 'drop-shadow(0 18px 22px rgba(60,40,5,0.3))' }} />
+      <div style={{ position: 'absolute', inset: '14% 7%', overflow: 'hidden', borderRadius: h }}>
+        <div style={{ position: 'absolute', top: 0, bottom: 0, left: `${brilho}%`, width: '18%', background: 'linear-gradient(90deg, transparent, rgba(255,255,255,0.7), transparent)', transform: 'skewX(-20deg)' }} />
+      </div>
+      <div style={{ position: 'absolute', inset: `0 ${h * 0.35}px 0 ${h * 0.22}px`, display: 'flex', alignItems: 'center', justifyContent: icone ? 'flex-start' : 'center', gap: h * 0.12 }}>
+        {icone ? <Img src={staticFile(`img/marca3d/${icone}.png`)} style={{ width: h * 0.72, height: h * 0.72, objectFit: 'contain', transform: `rotate(${(1 - m) * -30}deg) scale(${0.5 + 0.5 * m})`, filter: 'drop-shadow(0 6px 8px rgba(0,0,0,0.25))' }} /> : null}
+        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: letra, lineHeight: 1.05, color: dourada ? '#3F2A05' : '#4A3410', textShadow: dourada ? '0 1px 0 rgba(255,240,200,0.7)' : '0 1px 0 #fff' }}>{texto}</div>
+      </div>
+      {r > 0 ? <div style={{ position: 'absolute', left: '10%', right: '10%', top: '48%', height: h * 0.06, borderRadius: 6, background: '#B3122E', transform: `scaleX(${r})`, transformOrigin: 'left', boxShadow: '0 3px 6px rgba(0,0,0,0.25)' }} /> : null}
+    </div>
+  );
+};
+
+/** Moeda 3D de ouro (render) com texto em relevo; `apagada` deixa a moeda cinza e transparente. */
+const Moeda: React.FC<{ tamanho: number; texto?: React.ReactNode; apagada?: boolean; style?: React.CSSProperties }> = ({ tamanho, texto, apagada, style }) => (
+  <div style={{ position: 'relative', width: tamanho, height: tamanho, ...style }}>
+    <Img src={staticFile('img/festas/moeda_dourada.png')} style={{ position: 'absolute', inset: 0, width: tamanho, height: tamanho, objectFit: 'contain', filter: apagada ? 'grayscale(1) brightness(1.25) opacity(0.35)' : 'drop-shadow(0 12px 16px rgba(110,70,10,0.35))' }} />
+    {texto != null ? <div style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: tamanho * 0.34, color: '#5A3A06', textShadow: '0 2px 0 rgba(255,236,180,0.9), 0 -1px 0 rgba(90,55,5,0.5)' }}>{texto}</div> : null}
+  </div>
+);
+
+/** Número 3D de ouro (render) que entra em mola, com clarão, e sai desfocando quando chega o próximo. */
+const Numero3D: React.FC<{ src: string; em: number; ate: number; y?: number; tamanho?: number }> = ({ src, em, ate, y = 980, tamanho = 900 }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  if (f < em - 1 || f > ate + 8) return null;
+  const m = mola(f, fps, em, { damping: 11, stiffness: 150 });
+  const s = interpolate(f, [ate, ate + 8], [0, 1], CLAMP);
+  const clarao = interpolate(f, [em, em + 3, em + 14], [0, 0.9, 0], CLAMP);
+  return (
+    <div style={{ position: 'absolute', left: 540 - tamanho / 2, top: y - tamanho / 2, width: tamanho, height: tamanho }}>
+      <div style={{ position: 'absolute', inset: '10%', borderRadius: '50%', background: 'radial-gradient(circle, rgba(255,230,160,0.9), transparent 65%)', opacity: clarao }} />
+      <Img src={staticFile(`img/festas/${src}.png`)} style={{ position: 'absolute', inset: 0, width: tamanho, height: tamanho, objectFit: 'contain', opacity: Math.min(1, m * 2) * (1 - s), transform: `scale(${(1.6 - 0.6 * m) * (1 + s * 0.4)}) rotate(${(1 - m) * -8}deg)`, filter: `blur(${(1 - m) * 12 + s * 14}px) drop-shadow(0 30px 40px rgba(120,80,10,0.35))` }} />
+    </div>
+  );
+};
+
 /** Cartão de preço premium (creme ou preto, com filete dourado). */
 const CartaoPreco: React.FC<{ seis: number; escuro?: boolean }> = ({ seis, escuro }) => {
   const f = useCurrentFrame();
@@ -189,7 +240,7 @@ const CartaoPreco: React.FC<{ seis: number; escuro?: boolean }> = ({ seis, escur
   return (
     <div style={{ width: 600, padding: '40px 30px 44px', borderRadius: 40, background: escuro ? 'linear-gradient(160deg, #2B2416, #16120A)' : 'linear-gradient(160deg, #FFFDF6, #F6EBD3)', border: `5px solid ${OURO}`, boxShadow: '0 40px 80px rgba(0,0,0,0.35), inset 0 0 0 10px rgba(226,176,74,0.18)', textAlign: 'center', fontFamily: fonte.display, fontWeight: 800 }}>
       <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 28, letterSpacing: '0.18em', color: escuro ? OURO : '#8E1226' }}>CURSO PREPARATÓRIO</div>
-      <div style={{ fontSize: 200, lineHeight: 1.05, ...DOURADO_TEXTO, filter: 'drop-shadow(0 6px 0 rgba(120,70,10,0.35))' }}>
+      <div style={{ fontSize: 200, lineHeight: 1.05, ...OURO_3D }}>
         <span style={{ fontSize: 84, verticalAlign: 'top' }}>R$</span>197
       </div>
       <div style={{ fontSize: 52, color: escuro ? '#FFF4DA' : VINHO, opacity: p, transform: `translateY(${(1 - p) * 20}px)` }}>em até 6x sem juros</div>
@@ -258,8 +309,8 @@ const Presente90: React.FC<PropsCena> = ({ falas }) => {
       <Desfaz em={quando(a, 'roupa')} some={quando(a, 'passa')} x={300} y={1050} texto="Roupa nova" />
       <Desfaz em={quando(a, 'perfume')} some={quando(a, 'acaba')} x={780} y={1050} texto="Perfume" />
       <Peca src="capi_gorro" x={540} y={1150} tamanho={640} em={vaga + 2} de="baixo" brilho="rgba(255,210,130,0.5)" />
-      <Etiqueta icone="icone_cadeado" texto="Estabilidade" letra={40} em={quando(a, 'estabilidade')} x={80} y={1500} largura={440} de="esquerda" />
-      <Etiqueta icone="icone_calendario" texto="Salário em dia" letra={40} em={quando(a, 'salario')} x={560} y={1500} largura={440} />
+      <Tag3D icone="icone_cadeado" texto="Estabilidade" letra={40} em={quando(a, 'estabilidade')} x={80} y={1500} largura={440} de="esquerda" />
+      <Tag3D icone="icone_calendario" texto="Salário em dia" letra={40} em={quando(a, 'salario')} x={560} y={1500} largura={440} />
       <Poeira n={30} />
       <Efeito nome="pop" em={quando(a, 'roupa')} volume={0.3} />
       <Efeito nome="pop" em={quando(a, 'perfume')} volume={0.3} />
@@ -298,7 +349,7 @@ const App90: React.FC<PropsCena> = ({ falas }) => {
         ]}
       />
       {itens.map((it, i) => (
-        <Etiqueta key={it.texto} {...it} x={590} y={880 + i * 160} largura={440} letra={34} />
+        <Tag3D key={it.texto} {...it} x={580} y={870 + i * 165} largura={470} letra={32} />
       ))}
       <Peca src="sino_dourado" x={900} y={1630} tamanho={260} em={a.ini + 10} de="baixo" giro={-8} />
       <Peca src="ramo_pinheiro" x={90} y={760} tamanho={300} em={a.ini} de="esquerda" giro={40} desfoque={4} flutua={0.4} />
@@ -442,7 +493,7 @@ const Virada91: React.FC<PropsCena> = ({ falas }) => {
   return (
     <FundoMarca a={NATAL_CLARO}>
       <Bokeh />
-      <TituloNatal texto="Essa vaga não vem / *no saco do Papai Noel.*" em={a.ini - 4} sai={ela - 8} tamanho={88} />
+      <TituloNatal texto="Essa vaga não é / *presente de Papai Noel.*" em={a.ini - 4} sai={ela - 8} tamanho={88} />
       <TituloNatal texto="Ela vem / *do estudo.*" em={ela} tamanho={140} />
       <Carta em={a.ini - 40} sai={ela - 6} giro={2} linhas={[{ em: 0, t: 'Querido Papai Noel,' }, { em: 0, t: 'passar no concurso!', d: true }]} />
       <Raios em={ela + 2} x={540} y={1200} />
@@ -551,18 +602,11 @@ const Gancho92: React.FC<PropsCena> = ({ falas }) => {
   ].map((n) => ({ ...n, em: quando(a, n.k) }));
   const antes = quando(a, 'antes');
   const ano = quando(a, 'ano', 1);
-  const atual = [...nums].reverse().find((n) => f >= n.em);
-  const someNum = interpolate(f, [antes - 6, antes + 4], [1, 0], CLAMP);
   return (
     <FundoMarca a={ANO}>
       <Bokeh cor="226,176,74" forca={0.9} />
       <Peca src="ampulheta_dourada" x={860} y={1560} tamanho={340} em={a.ini} de="baixo" giro={8} desfoque={1} />
-      {atual && someNum > 0
-        ? (() => {
-            const m = mola(f, fps, atual.em, { damping: 11, stiffness: 160 });
-            return <div key={atual.k} style={{ position: 'absolute', left: 0, right: 0, top: 560, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 640, lineHeight: 1, ...DOURADO_TEXTO, filter: `drop-shadow(0 20px 30px rgba(140,95,20,0.35)) blur(${(1 - m) * 10 + (1 - someNum) * 12}px)`, transform: `scale(${(1.5 - 0.5 * m) * (1 + (1 - someNum) * 0.3)})`, opacity: Math.min(1, m * 2) * someNum }}>{atual.t}</div>;
-          })()
-        : null}
+      {nums.map((n, i) => <Numero3D key={n.k} src={`numero_${n.t}`} em={n.em} ate={i < nums.length - 1 ? nums[i + 1].em : antes - 6} y={1000} tamanho={860} />)}
       <TituloAno texto="Onde você quer estar / *daqui a um ano?*" em={antes} tamanho={90} />
       <Peca src="relogio_dourado" x={540} y={1140} tamanho={560} em={antes + 2} sai={ano - 6} de="zoom" />
       <Raios em={ano - 2} x={540} y={1150} cor="226,176,74" />
@@ -584,25 +628,14 @@ const Escolha92: React.FC<PropsCena> = ({ falas }) => {
   const { fps } = useVideoConfig();
   const ou = quando(a, 'ou');
   const curso = quando(a, 'curso');
-  const cartao = (em: number, ativo: boolean, y: number, texto: string, apaga?: number) => {
-    if (f < em - 1) return null;
-    const m = mola(f, fps, em, { damping: 14, stiffness: 100 });
-    const s = apaga === undefined ? 0 : interpolate(f, [apaga, apaga + 14], [0, 1], CLAMP);
-    const r = apaga === undefined ? 0 : interpolate(f, [apaga - 10, apaga], [0, 1], CLAMP);
-    return (
-      <div style={{ position: 'absolute', left: 120, right: 120, top: y, height: 200, borderRadius: 36, background: ativo ? 'linear-gradient(135deg, #FFF3CF, #E9BD5A 55%, #C99432)' : '#FFFFFF', border: ativo ? 'none' : '3px solid #E8DCC0', boxShadow: ativo ? '0 30px 60px rgba(160,110,20,0.35), 0 0 60px rgba(255,210,120,0.5)' : '0 20px 40px rgba(120,90,40,0.12)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 60, color: ativo ? '#4A3208' : '#9A9080', opacity: Math.min(1, m * 2) * (1 - s * 0.7), transform: `translateX(${(1 - m) * (ativo ? 900 : -900)}px) scale(${1 - s * 0.06})`, filter: s > 0 ? `blur(${s * 4}px)` : undefined }}>
-        {texto}
-        {r > 0 ? <div style={{ position: 'absolute', left: 60, right: 60, top: '50%', height: 8, borderRadius: 4, background: '#B3122E', transform: `scaleX(${r})`, transformOrigin: 'left' }} /> : null}
-      </div>
-    );
-  };
+
   return (
     <FundoMarca a={ANO}>
       <Bokeh cor="226,176,74" forca={0.8} />
       <TituloAno texto="Qual vai ser / *o seu 2027?*" em={a.ini - 4} sai={curso - 8} tamanho={110} />
       <TituloAno texto="Um curso preparatório / pra você passar no concurso / da *Prefeitura de Palmital.*" em={curso} tamanho={74} />
-      {cartao(quando(a, 'repetir'), false, 800, 'As mesmas promessas', ou + 4)}
-      {cartao(quando(a, 'comecar'), true, 1040, 'Começar o ano estudando')}
+      <Tag3D texto="As mesmas promessas" em={quando(a, 'repetir')} x={140} y={780} largura={800} letra={60} de="esquerda" risca={ou + 4} />
+      <Tag3D texto="Começar o ano estudando" em={quando(a, 'comecar')} x={140} y={1030} largura={800} letra={60} dourada />
       <Peca src="capi_festa" x={540} y={1550} tamanho={420} em={curso + 4} de="baixo" brilho="rgba(255,220,140,0.55)" />
       <Peca src="brilho_dourado" x={920} y={1020} tamanho={140} em={quando(a, 'comecar') + 6} de="zoom" sombra={false} />
       <Poeira n={30} />
@@ -644,7 +677,7 @@ const App92: React.FC<PropsCena> = ({ falas }) => {
         />
       </AbsoluteFill>
       {itens.map((it, i) => (
-        <Etiqueta key={it.texto} {...it} x={590} y={950 + i * 170} largura={440} letra={34} claro />
+        <Tag3D key={it.texto} {...it} x={580} y={940 + i * 175} largura={470} letra={32} />
       ))}
       <Peca src="brilho_dourado" x={940} y={800} tamanho={150} em={t.lic} de="zoom" sombra={false} />
       <Poeira n={30} />
@@ -727,27 +760,27 @@ const Pagina: React.FC<{ em: number; metas: { em: number; t: string }[]; grande:
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const m = mola(f, fps, em, { damping: 15, stiffness: 80 });
-  const g = interpolate(f, [grande, grande + 16], [0, 100], CLAMP);
+  const g = mola(f, fps, grande, { damping: 12, stiffness: 120 });
   return (
-    <div style={{ position: 'absolute', left: 150, top: 660, width: 800, height: 840, perspective: 1800, transform: `translateY(${(1 - m) * 1200}px) rotate(${-2 + (1 - m) * 8}deg)` }}>
-      <div style={{ position: 'absolute', inset: 0, transform: `rotateY(${(1 - m) * -50}deg)`, transformOrigin: '0 50%' }}>
-        <div style={{ position: 'absolute', inset: 0, borderRadius: '10px 30px 30px 10px', background: 'linear-gradient(160deg, #FFFFFF, #F7F1E4)', boxShadow: '0 50px 90px rgba(120,85,25,0.3)' }} />
-        <div style={{ position: 'absolute', left: 0, top: 0, bottom: 0, width: 34, borderRadius: '10px 0 0 10px', background: 'linear-gradient(90deg, #C99432, #F3D27A, #C99432)' }} />
-        <div style={{ position: 'absolute', left: 80, top: 70, fontFamily: fonte.display, fontWeight: 800, fontSize: 64, ...DOURADO_TEXTO }}>Metas 2027</div>
+    <div style={{ position: 'absolute', left: 160, top: 600, width: 760, height: 967, perspective: 1800, transform: `translateY(${(1 - m) * 1200}px) rotate(${-2 + (1 - m) * 8}deg)` }}>
+      <div style={{ position: 'absolute', inset: 0, transform: `rotateX(${(1 - m) * 40}deg)`, transformOrigin: '50% 0' }}>
+        <Img src={staticFile('img/festas/pagina_metas.png')} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'fill', filter: 'drop-shadow(0 50px 60px rgba(120,85,25,0.35))' }} />
+        <div style={{ position: 'absolute', left: 0, right: 0, top: 100, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 84, ...OURO_3D }}>Metas 2027</div>
         {metas.map((mt, i) => {
           const w = interpolate(f, [mt.em, mt.em + 12], [0, 100], CLAMP);
+          const k = mola(f, fps, mt.em, { damping: 11, stiffness: 170 });
           return (
-            <div key={mt.t} style={{ position: 'absolute', left: 80, top: 190 + i * 108, height: 100, display: 'flex', alignItems: 'center', gap: 24, fontFamily: MAO, fontWeight: 700, fontSize: 52, color: '#8C8270', clipPath: `inset(-10px ${100 - w}% -10px 0)`, opacity: f >= grande ? 0.45 : 1, borderBottom: '2px solid rgba(201,151,46,0.22)', right: 50 }}>
-              <div style={{ width: 46, height: 46, borderRadius: 12, border: '4px solid #D9CBA8' }} />
-              {mt.t}
+            <div key={mt.t} style={{ position: 'absolute', left: 70, right: 50, top: 250 + i * 118, height: 100, display: 'flex', alignItems: 'center', gap: 22, opacity: f >= grande ? 0.55 : 1 }}>
+              <Img src={staticFile('img/festas/caixa_vazia.png')} style={{ width: 70, height: 70, transform: `scale(${k})`, filter: 'drop-shadow(0 6px 8px rgba(110,70,10,0.3))' }} />
+              <div style={{ fontFamily: MAO, fontWeight: 700, fontSize: 54, color: '#3E3322', clipPath: `inset(-10px ${100 - w}% -10px 0)` }}>{mt.t}</div>
             </div>
           );
         })}
         {f >= grande - 1 ? (
-          <div style={{ position: 'absolute', left: 56, right: 40, top: 190 + metas.length * 108 + 40, height: 120 }}>
-            <div style={{ position: 'absolute', left: 0, top: 18, bottom: 18, width: `${g}%`, background: 'linear-gradient(90deg, rgba(243,210,122,0.85), rgba(226,176,74,0.85))', borderRadius: 14 }} />
-            <div style={{ position: 'relative', height: '100%', display: 'flex', alignItems: 'center', gap: 20, paddingLeft: 24, fontFamily: MAO, fontWeight: 700, fontSize: 54, color: '#3B2A08', whiteSpace: 'nowrap', clipPath: `inset(-10px ${100 - g}% -10px 0)` }}>
-              <svg width={56} height={56} viewBox="0 0 50 50"><path d="M8 26 L21 38 L43 12" fill="none" stroke="#7A0C1F" strokeWidth={7} strokeLinecap="round" strokeLinejoin="round" /></svg>
+          <div style={{ position: 'absolute', left: 20, right: 20, top: 250 + metas.length * 118 + 30, height: 190, opacity: Math.min(1, g * 2), transform: `scale(${0.7 + 0.3 * g})` }}>
+            <Img src={staticFile('img/festas/tag_dourada.png')} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'fill', filter: 'drop-shadow(0 18px 24px rgba(110,70,10,0.4))' }} />
+            <div style={{ position: 'relative', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 18, fontFamily: fonte.display, fontWeight: 800, fontSize: 52, color: '#3F2A05', textShadow: '0 2px 0 rgba(255,240,200,0.8)' }}>
+              <Img src={staticFile('img/festas/check_dourado.png')} style={{ width: 96, height: 96, transform: `rotate(${(1 - g) * -40}deg) scale(${g})`, filter: 'drop-shadow(0 6px 8px rgba(80,50,5,0.45))' }} />
               A meta que muda a vida
             </div>
           </div>
@@ -798,7 +831,7 @@ const Meta93: React.FC<PropsCena> = ({ falas }) => {
         <Img src={staticFile('img/marca3d/icone_alvo.png')} style={{ width: 230, height: 230, objectFit: 'contain' }} />
       </div>
       {itens.map((it, i) => (
-        <Etiqueta key={it.texto} {...it} x={190} y={1290 + i * 150} largura={700} letra={42} de={i % 2 ? 'direita' : 'esquerda'} claro />
+        <Tag3D key={it.texto} {...it} x={170} y={1270 + i * 160} largura={740} letra={44} de={i % 2 ? 'direita' : 'esquerda'} />
       ))}
       <Poeira n={30} />
       <Efeito nome="ding" em={a.ini + 2} volume={0.4} />
@@ -831,9 +864,7 @@ const Plano93: React.FC<PropsCena> = ({ falas }) => {
         const k = mola(f, fps, plano + 4 + i * passo, { damping: 11, stiffness: 170 });
         return (
           <div key={d} style={{ position: 'absolute', left: x - 56, top: 994, width: 112, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 20 }}>
-            <div style={{ width: 112, height: 112, borderRadius: 56, background: k > 0.5 ? 'radial-gradient(circle at 35% 30%, #FFF6D6, #E9BD5A 50%, #A87420)' : '#F3ECDC', boxShadow: k > 0.5 ? '0 14px 30px rgba(140,95,20,0.35), 0 0 30px rgba(255,210,120,0.6)' : 'inset 0 0 0 3px #E3D6B6', display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${0.7 + 0.3 * k})` }}>
-              {k > 0.5 ? <svg width={54} height={54} viewBox="0 0 50 50"><path d="M8 26 L21 38 L43 12" fill="none" stroke="#fff" strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" /></svg> : null}
-            </div>
+            <Moeda tamanho={112} apagada={k <= 0.5} style={{ transform: `scale(${0.7 + 0.3 * k}) rotateY(${(1 - k) * 180}deg)` }} texto={k > 0.5 ? <Img src={staticFile('img/festas/check_dourado.png')} style={{ width: 64, height: 64, filter: 'brightness(0.75) drop-shadow(0 2px 0 rgba(255,240,200,0.8))' }} /> : null} />
             <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 36, color: '#5A4210' }}>{d}</div>
           </div>
         );
@@ -875,7 +906,7 @@ const App93: React.FC<PropsCena> = ({ falas }) => {
         ]}
       />
       {itens.map((it, i) => (
-        <Etiqueta key={it.texto} {...it} x={40} y={880 + i * 160} largura={460} letra={34} de="esquerda" claro />
+        <Tag3D key={it.texto} {...it} x={30} y={870 + i * 165} largura={480} letra={32} de="esquerda" />
       ))}
       <Peca src="agenda_2027" x={180} y={1620} tamanho={300} em={a.ini + 8} de="baixo" giro={-12} desfoque={1} />
       <Poeira n={24} />
@@ -894,7 +925,7 @@ const Medalhas: React.FC<{ em: number }> = ({ em }) => {
       {Array.from({ length: 6 }, (_, i) => {
         const k = mola(f, fps, em + i * 4, { damping: 10, stiffness: 180 });
         return (
-          <div key={i} style={{ width: 130, height: 130, borderRadius: 65, background: 'radial-gradient(circle at 35% 30%, #FFF6D6, #E9BD5A 50%, #A87420)', boxShadow: '0 16px 30px rgba(140,95,20,0.35), inset 0 -6px 12px rgba(0,0,0,0.18)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 48, color: '#4A3208', opacity: Math.min(1, k * 2), transform: `translateY(${(1 - k) * -300}px) rotate(${(1 - k) * 90}deg)` }}>{i + 1}x</div>
+          <Moeda key={i} tamanho={140} texto={`${i + 1}x`} style={{ opacity: Math.min(1, k * 2), transform: `translateY(${(1 - k) * -300}px) rotate(${(1 - k) * 90}deg)` }} />
         );
       })}
     </div>
@@ -947,7 +978,169 @@ const Fecho93: React.FC<PropsCena> = ({ falas }) => {
   );
 };
 
+/* ================================================================================================
+   v94 · Mega da Virada (Ano Novo, branco e dourado): sorte de 1 em 50 milhões × estudo
+   ================================================================================================ */
+/** Texto grande em ouro 3D que entra em mola com clarão. */
+const Ouro: React.FC<{ texto: React.ReactNode; em: number; y: number; tam: number; sai?: number }> = ({ texto, em, y, tam, sai }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  if (f < em - 1) return null;
+  const m = mola(f, fps, em, { damping: 11, stiffness: 140 });
+  const s = sai === undefined ? 0 : interpolate(f, [sai, sai + 10], [0, 1], CLAMP);
+  return (
+    <div style={{ position: 'absolute', left: 0, right: 0, top: y, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: tam, lineHeight: 1, whiteSpace: 'nowrap', opacity: Math.min(1, m * 2) * (1 - s), transform: `scale(${(1.5 - 0.5 * m) * (1 + s * 0.2)})`, filter: m < 1 || s > 0 ? `blur(${(1 - m) * 10 + s * 12}px)` : undefined }}>
+      <span style={OURO_3D}>{texto}</span>
+    </div>
+  );
+};
+
+const Gancho94: React.FC<PropsCena> = ({ falas }) => {
+  const [a] = falas;
+  const bilhao = quando(a, 'bilhao');
+  const bolas = [
+    { src: 'bola_branca', x: 190, y: 760, t: 170 },
+    { src: 'bola_ouro', x: 900, y: 700, t: 190 },
+    { src: 'bola_branca', x: 880, y: 1330, t: 150 },
+    { src: 'bola_branca', x: 170, y: 1280, t: 130 },
+    { src: 'bola_ouro', x: 300, y: 1520, t: 120 },
+  ];
+  return (
+    <FundoMarca a={ANO}>
+      <Bokeh cor="226,176,74" forca={0.9} />
+      <TituloAno texto="A Mega da Virada / *vai pagar...*" em={a.ini - 4} tamanho={104} />
+      <Raios em={a.ini + 4} x={540} y={1050} cor="226,176,74" />
+      <Peca src="globo_sorteio" x={540} y={1060} tamanho={820} em={a.ini} sai={bilhao + 2} de="zoom" brilho="rgba(255,226,150,0.55)" />
+      {bolas.map((b, i) => <Peca key={i} src={b.src} x={b.x} y={b.y} tamanho={b.t} em={a.ini + 8 + i * 4} sai={bilhao + 2} de="zoom" desfoque={i % 2 ? 0 : 1.5} />)}
+      <Peca src="confetes_dourados" x={540} y={1250} tamanho={1100} em={bilhao + 2} de="zoom" sombra={false} flutua={0.4} style={{ opacity: 0.85 }} />
+      <Peca src="pilha_dinheiro" x={540} y={1330} tamanho={900} em={bilhao - 4} de="baixo" brilho="rgba(255,226,150,0.5)" />
+      <Ouro texto={<><span style={{ fontSize: 110 }}>R$ </span>1 bilhão</>} em={bilhao} y={700} tam={190} />
+      <Explosao em={bilhao} x={540} y={800} n={40} raio={560} />
+      <Poeira n={40} />
+      <Efeito nome="whoosh" em={a.ini} volume={0.4} />
+      <Efeito nome="ding" em={bilhao} volume={0.55} />
+      <AvisoMarca claro />
+    </FundoMarca>
+  );
+};
+
+/** Mar de bolinhas: a câmera recua e mostra que a sua é só uma entre milhões. */
+const MarDeBolas: React.FC<{ em: number }> = ({ em }) => {
+  const f = useCurrentFrame();
+  if (f < em - 1) return null;
+  const t = interpolate(f, [em, em + 70], [0, 1], { ...CLAMP, easing: suave });
+  const esc = 3.2 - 2.5 * t;
+  const COL = 21;
+  const LIN = 27;
+  const passo = 120;
+  const meio = { c: 10, l: 13 };
+  const anel = interpolate(f, [em + 40, em + 60], [0, 1], CLAMP);
+  return (
+    <AbsoluteFill style={{ overflow: 'hidden' }}>
+      <div style={{ position: 'absolute', left: 540, top: 1080, transform: `scale(${esc})` }}>
+        {Array.from({ length: COL * LIN }, (_, i) => {
+          const c = i % COL;
+          const l = Math.floor(i / COL);
+          const ouro = c === meio.c && l === meio.l;
+          const x = (c - meio.c) * passo + (l % 2 ? passo / 2 : 0);
+          const y = (l - meio.l) * passo * 0.9;
+          return <Img key={i} src={staticFile(`img/festas/${ouro ? 'bola_ouro' : 'bola_branca'}.png`)} style={{ position: 'absolute', left: x - 55, top: y - 55, width: 110, height: 110, opacity: ouro ? 1 : 0.9 }} />;
+        })}
+      </div>
+      <AbsoluteFill style={{ background: 'radial-gradient(ellipse at 50% 56%, transparent 30%, rgba(255,250,240,0.85) 78%)' }} />
+      <div style={{ position: 'absolute', left: 540 - 130, top: 1080 - 130, width: 260, height: 260, borderRadius: 130, background: 'radial-gradient(circle, rgba(255,214,120,0.95) 0%, rgba(255,200,90,0.45) 40%, transparent 70%)', opacity: anel * (0.85 + 0.15 * Math.sin(f / 5)) }} />
+      <Img src={staticFile('img/festas/bola_ouro.png')} style={{ position: 'absolute', left: 540 - 60, top: 1080 - 60, width: 120, height: 120, opacity: anel, transform: `scale(${0.6 + 0.4 * anel})` }} />
+      <div style={{ position: 'absolute', left: 540 - 95, top: 1080 - 95, width: 190, height: 190, borderRadius: 95, border: '7px solid #C9972E', boxShadow: '0 0 30px rgba(255,200,90,0.9)', opacity: anel, transform: `scale(${1 + (1 - anel) * 0.8})` }} />
+    </AbsoluteFill>
+  );
+};
+
+const Chance94: React.FC<PropsCena> = ({ falas }) => {
+  const [a] = falas;
+  const f = useCurrentFrame();
+  const aposta = quando(a, 'aposta');
+  const uma = quando(a, 'uma', 1);
+  const cinq = quando(a, 'cinquenta');
+  const nota = interpolate(f, [cinq + 10, cinq + 22], [0, 1], CLAMP);
+  return (
+    <FundoMarca a={ANO}>
+      <Bokeh cor="226,176,74" forca={0.6} />
+      <Peca src="volante_aposta" x={540} y={1100} tamanho={760} em={a.ini} sai={uma - 6} de="direita" giro={-6} />
+      <Peca src="trevo_quebrado" x={860} y={1500} tamanho={300} em={aposta} sai={uma - 6} de="zoom" />
+      <MarDeBolas em={uma - 4} />
+      <TituloAno texto="Mas a chance / *de ganhar...*" em={a.ini - 4} sai={cinq - 6} tamanho={104} />
+      <Ouro texto="1 em 50 milhões" em={cinq} y={300} tam={130} />
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 1660, textAlign: 'center', fontFamily: fonte.corpo, fontWeight: 800, fontSize: 34, color: '#5A4210', opacity: nota }}>1 em 50.063.860 · aposta simples de 6 números</div>
+      <Efeito nome="whoosh" em={a.ini} volume={0.35} />
+      <Efeito nome="whoosh" em={uma - 4} volume={0.4} />
+      <Efeito nome="ding" em={cinq} volume={0.4} />
+      <AvisoMarca claro />
+    </FundoMarca>
+  );
+};
+
+const Virada94: React.FC<PropsCena> = ({ falas }) => {
+  const [a] = falas;
+  const sorteio = quando(a, 'sorteio');
+  const quem = quando(a, 'quem');
+  const passar = quando(a, 'passar');
+  const mudar = quando(a, 'mudar');
+  return (
+    <FundoMarca a={CHAMPANHE}>
+      <Bokeh cor="255,255,255" forca={1.1} />
+      <TituloAno texto="Concurso público / *não é sorteio.*" em={a.ini - 4} sai={quem - 8} tamanho={104} />
+      <Peca src="globo_sorteio" x={540} y={1080} tamanho={640} em={a.ini} sai={sorteio + 2} de="zoom" />
+      <Peca src="trevo_quebrado" x={540} y={1100} tamanho={520} em={sorteio - 2} sai={quem - 6} de="zoom" brilho="rgba(255,255,255,0.6)" />
+      <TituloAno texto="Quem estuda / *tem muito mais chance.*" em={quem} tamanho={96} />
+      <Raios em={quem + 2} x={540} y={1100} cor="255,255,255" />
+      <Peca src="livros_estudo" x={540} y={1120} tamanho={700} em={quem + 2} de="baixo" brilho="rgba(255,255,255,0.7)" />
+      <Tag3D icone="icone_acerto" texto="Passar" em={passar} x={130} y={1420} largura={400} letra={44} de="esquerda" />
+      <Tag3D icone="icone_xp" texto="Mudar de vida" em={mudar} x={500} y={1540} largura={480} letra={40} dourada />
+      <Explosao em={mudar} x={740} y={1610} n={26} raio={380} />
+      <Poeira n={30} />
+      <Efeito nome="whoosh" em={quem} volume={0.4} />
+      <Efeito nome="pop" em={passar} volume={0.35} />
+      <Efeito nome="ding" em={mudar} volume={0.45} />
+      <AvisoMarca claro />
+    </FundoMarca>
+  );
+};
+
+const Vida94: React.FC<PropsCena> = ({ falas }) => {
+  const [a] = falas;
+  const f = useCurrentFrame();
+  const t = { sal: quando(a, 'salario'), est: quando(a, 'estabilidade'), perto: quando(a, 'perto'), existe: quando(a, 'existe'), palmital: quando(a, 'palmital') };
+  const someTags = interpolate(f, [t.existe - 10, t.existe], [1, 0], CLAMP);
+  return (
+    <FundoMarca a={ANO}>
+      <Bokeh cor="226,176,74" forca={0.9} />
+      <TituloAno texto="Mudar de vida / *perto de quem você ama.*" em={a.ini - 4} sai={t.existe - 8} tamanho={92} />
+      <Peca src="casa_familia" x={540} y={880} tamanho={640} em={a.ini} sai={t.existe - 6} de="zoom" brilho="rgba(255,214,140,0.6)" />
+      <div style={{ opacity: someTags }}>
+        {someTags > 0 ? (
+          <>
+            <Tag3D icone="icone_pagamento_pix" texto="Salário todo mês" em={t.sal} x={150} y={1180} largura={640} letra={44} />
+            <Tag3D icone="icone_cadeado" texto="Estabilidade" em={t.est} x={290} y={1355} largura={640} letra={44} de="esquerda" />
+            <Tag3D icone="icone_localizacao" texto="Perto de quem você ama" em={t.perto} x={150} y={1530} largura={640} letra={40} dourada />
+          </>
+        ) : null}
+      </div>
+      <TituloAno texto={OFERTA} em={t.existe} tamanho={74} />
+      <Raios em={t.existe + 2} x={540} y={1140} cor="226,176,74" />
+      <Peca src="cracha_servidor" x={450} y={1130} tamanho={900} em={t.existe - 4} de="baixo" giro={-5} brilho="rgba(255,226,150,0.55)" />
+      <Peca src="capi_festa" x={830} y={1430} tamanho={440} em={t.palmital - 6} de="direita" />
+      <Explosao em={t.palmital} x={540} y={1150} n={30} />
+      <Poeira n={36} />
+      {[t.sal, t.est, t.perto].map((e) => <Efeito key={e} nome="pop" em={e} volume={0.3} />)}
+      <Efeito nome="whoosh" em={t.existe} volume={0.4} />
+      <Efeito nome="ding" em={t.palmital} volume={0.45} />
+      <AvisoMarca claro />
+    </FundoMarca>
+  );
+};
+
 export const V90 = { cenas: { gancho: Gancho90, presente: Presente90, app: App90, oferta: Oferta90, fecho: Fecho90, marca: CenaMarcaSite }, transicoes: [luzQuente()] };
 export const V91 = { cenas: { gancho: Gancho91, pedido: Pedido91, virada: Virada91, app: App91, oferta: Oferta91, fecho: Fecho91, marca: CenaMarcaSite }, transicoes: [luzQuente()] };
 export const V92 = { cenas: { gancho: Gancho92, escolha: Escolha92, app: App92, oferta: Oferta92, fecho: Fecho92, marca: CenaMarcaSite }, transicoes: [luzQuente(), chicote()] };
 export const V93 = { cenas: { gancho: Gancho93, meta: Meta93, plano: Plano93, app: App93, oferta: Oferta93, fecho: Fecho93, marca: CenaMarcaSite }, transicoes: [luzQuente()] };
+export const V94 = { cenas: { gancho: Gancho94, chance: Chance94, virada: Virada94, vida: Vida94, app: App92, oferta: Oferta92, fecho: Fecho92, marca: CenaMarcaSite }, transicoes: [luzQuente(), chicote()] };

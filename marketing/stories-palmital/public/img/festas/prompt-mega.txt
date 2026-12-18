@@ -1,0 +1,13 @@
+Gere com a ferramenta de imagem (imagegen) e salve como PNG com FUNDO TRANSPARENTE de verdade (RGBA, sem fundo xadrez desenhado, sem sombra no chão), nesta pasta, com exatamente estes nomes. Estilo: render 3D premium, comercial, limpo e muito bem acabado, igual às referências ref-estilo.png e ref-relogio.png (ouro polido, branco perolado, reflexos suaves, luz de estúdio). Nada infantil, nada de desenho. NUNCA escreva texto, letras, logotipos ou marcas (nada de "Caixa", nada de "Mega-Sena"). Objeto inteiro centralizado, com margem.
+
+1. globo_sorteio.png (1400x1400): globo de sorteio de loteria em 3D, esfera de acrílico transparente com aros e base de ouro polido, cheio de bolinhas brancas peroladas lisas (sem números), visto levemente de cima.
+2. bola_branca.png (600x600): uma única bolinha de sorteio branca perolada, brilhante, lisa, sem número.
+3. bola_ouro.png (600x600): uma única bolinha de sorteio de ouro polido, brilhante, lisa, sem número.
+4. volante_aposta.png (1000x1300): um bilhete de aposta genérico de loteria em 3D, papel branco levemente curvado, com uma grade de 60 quadradinhos vazios em dourado claro, alguns marcados com X dourado; SEM nenhum texto e SEM logotipo.
+5. pilha_dinheiro.png (1300x1100): pilhas altas de cédulas genéricas verdes e douradas (sem rosto, sem texto, sem marca de nenhum país) com moedas de ouro, render 3D premium.
+6. cracha_servidor.png (900x1300): crachá funcional 3D com cordão dourado, cartão branco perolado com borda de ouro, área de foto vazia (silhueta neutra) e linhas vazias; SEM texto.
+7. casa_familia.png (1300x1100): casinha 3D aconchegante e elegante, paredes claras, telhado terracota, janelas acesas com luz quente dourada, pequeno jardim; estilo maquete premium, sem pessoas.
+8. livros_estudo.png (1100x1100): pilha de 4 livros 3D com capas creme, vinho e dourado, um caderno aberto e uma caneta dourada por cima; SEM texto nas capas.
+9. trevo_quebrado.png (900x900): um trevo de quatro folhas 3D em vidro verde translúcido, rachado e partindo ao meio, elegante.
+
+Depois de salvar, confira que cada PNG é RGBA com cantos 100% transparentes.

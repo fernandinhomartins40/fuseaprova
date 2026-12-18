@@ -1,0 +1,31 @@
+Use a skill de imagegen para criar um PACOTE DE OBJETOS 3D para vídeos de Natal e Ano Novo da marca Fuse Aprova.
+Referências anexadas: ref/catalogo.jpg (catálogo oficial: estilo 3D da marca, acabamento, iluminação) e ref/capi.png (a mascote Capi, capivara com lenço turquesa).
+
+Regras para TODAS as imagens:
+- render 3D premium, nível de comercial de TV/marca grande: materiais realistas (cetim, metal dourado escovado, vidro, verniz), luz de estúdio suave com reflexos bonitos, sombras de contato suaves embutidas no objeto não, sem chão, sem cenário.
+- objeto ISOLADO, centralizado, inteiro (nada cortado), vista 3/4 levemente de cima, sem texto (exceto o 2027), sem marca d'água.
+- FUNDO TRANSPARENTE de verdade (PNG RGBA). Se o gerador não fizer transparência, gere sobre fundo verde chroma #00FF00 liso e remova com Pillow (chroma key + remoção de franja verde/despill), e confira que as bordas ficam limpas.
+- 1536x1536 ou maior. Salve cada uma nesta pasta com o nome indicado.
+- Paleta: Natal = vermelho profundo (#B3122E, #7A0C1F) com dourado (#D4A64A, #F3D27A); Ano Novo = branco perolado e dourado (prosperidade). Detalhes turquesa #008A92 só como toque da marca quando fizer sentido.
+
+Arquivos:
+1. presente_fechado.png: caixa de presente quadrada luxuosa, papel vermelho profundo acetinado, fita larga de cetim dourado cruzada e laço dourado grande e volumoso por cima.
+2. presente_aberto.png: A MESMA caixa, mesmo ângulo e mesma escala, SEM a tampa, aberta e vazia (vê-se o interior com papel de seda dourado amassado).
+3. presente_tampa.png: SÓ a tampa da mesma caixa, com a fita e o laço, mesmo ângulo e escala da caixa (como se tivesse sido levantada).
+4. bola_vermelha.png: bola de Natal de vidro vermelho brilhante com tampa dourada e gancho.
+5. bola_dourada.png: bola de Natal dourada com textura sutil.
+6. estrela_dourada.png: estrela de Natal dourada metálica, volumosa, com brilho.
+7. ramo_pinheiro.png: ramo de pinheiro realista com frutinhas vermelhas e uma pinha.
+8. sino_dourado.png: dois sinos dourados com laço vermelho de veludo.
+9. envelope_natal.png: envelope fechado cor creme premium com selo de cera vermelho e um raminho de azevinho.
+10. capi_gorro.png: a Capi IDÊNTICA à referência (mesmo rosto, cores, lenço turquesa, proporções, estilo 3D), em pose de comemoração, usando um gorro de Papai Noel vermelho com pompom branco. Não mude o personagem.
+11. relogio_dourado.png: relógio de mesa elegante branco perolado e dourado, ponteiros quase na meia-noite.
+12. numero_2027.png: o número "2027" em 3D, metal dourado polido com reflexos, espesso, legível.
+13. confetes_dourados.png: explosão leve de confetes e serpentinas dourados e brancos (composição solta, com espaço vazio no meio).
+14. brilho_dourado.png: estrela de brilho (sparkle de 4 pontas) dourada com glow.
+15. taças_brinde.png: duas taças de cristal com espumante dourado brindando, com pequenas gotas.
+16. capi_festa.png: a Capi IDÊNTICA à referência, comemorando o Ano Novo com um chapéu de festa dourado e um pequeno apito/língua de sogra dourado. Não mude o personagem.
+17. agenda_2027.png: agenda/planner fechada premium, capa branca perolada com cantos e elástico dourados, sem texto.
+18. ampulheta_dourada.png: ampulheta de vidro com estrutura dourada e areia dourada.
+
+Ao final, liste os arquivos com tamanho e confirme que cada um tem canal alfa com fundo realmente transparente.

@@ -1,0 +1,12 @@
+Gere imagens com a ferramenta de imagem (imagegen) e salve cada uma como PNG com FUNDO TRANSPARENTE (RGBA, alpha real, sem xadrez falso, sem sombra no chão, sem texto extra), 1254x1254 salvo indicação, nesta pasta, com exatamente estes nomes. Estilo: render 3D premium, comercial, limpo, igual às referências ref/estilo-2027.png (ouro polido com reflexo suave) e ref/estilo-relogio.png (branco perolado com filete dourado). Nada infantil, nada de cartoon. Iluminação de estúdio suave, leve ângulo de 3/4 mas legível de frente.
+
+1. numero_10.png: o número "10" em ouro polido 3D, grosso, bordas arredondadas e chanfradas, igual ao "2027" da referência. Centralizado, ocupando ~80% da altura.
+2. numero_9.png: o número "9", mesmo estilo e mesma escala do 10.
+3. numero_8.png: o número "8", mesmo estilo e mesma escala.
+4. numero_7.png: o número "7", mesmo estilo.
+5. tag_perola.png (1600x500): uma placa/etiqueta 3D em formato de pílula horizontal, VAZIA (sem texto, sem ícone), branco perolado com borda/filete de ouro polido, levemente abaulada, vista de frente (sem perspectiva forte, para receber texto por cima). Ocupa toda a largura com pequena margem.
+6. tag_dourada.png (1600x500): a mesma pílula, mas inteira em ouro polido acetinado (para destaque), vazia, vista de frente.
+7. moeda_dourada.png: uma moeda/medalhão 3D de ouro polido, de frente, com borda em relevo e centro liso VAZIO (sem número, sem desenho), para receber texto por cima.
+8. tag_vermelha.png (1600x500): a mesma pílula, em vermelho natalino profundo laqueado com filete de ouro, vazia, vista de frente.
+
+Confira cada arquivo: precisa ter alpha transparente de verdade e nenhum texto escrito (exceto os números 1–4). Se algum sair com fundo, refaça.

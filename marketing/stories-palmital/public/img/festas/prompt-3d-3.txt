@@ -1,0 +1,7 @@
+Gere com a ferramenta de imagem (imagegen) e salve como PNG com FUNDO TRANSPARENTE de verdade (RGBA), nesta pasta, com exatamente estes nomes. Estilo: render 3D premium, comercial e limpo, igual à referência ref/estilo-agenda.png e ref/estilo-2027.png (branco perolado, couro claro e ouro polido). Nada infantil. Sem nenhum texto escrito.
+
+1. pagina_metas.png (1100x1400): uma página de agenda/planner premium aberta, vista de FRENTE (sem perspectiva forte, para receber texto por cima), papel branco perolado levemente texturizado, encadernação em espiral de ouro polido no topo, filete dourado fino nas bordas, linhas horizontais douradas bem suaves e espaçadas (umas 7 linhas), cantos arredondados, sombra suave só no próprio objeto. Página VAZIA, sem escrita.
+2. check_dourado.png (800x800): um sinal de "check" (visto) 3D em ouro polido, grosso, chanfrado, brilhante, de frente.
+3. caixa_vazia.png (800x800): uma caixinha de seleção quadrada 3D de cantos arredondados, branco perolado com borda de ouro, vazia, de frente.
+
+Confira o alpha de cada arquivo; se vier fundo, refaça.
