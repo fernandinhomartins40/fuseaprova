@@ -17,3 +17,4 @@ No servidor, cada arquivo vai para `ARQUIVOS_DIR/brasoes/` com o mesmo nome. O n
 | pinhais-pr.png | Pinhais-PR | Wikimedia Commons, "Pinhais-PR brasão.png" (autor: Douglas Macarthur de Oliveira Boechat), PNG de 700 px | CC0 |
 | anchieta-sc.png | Anchieta-SC | Wikimedia Commons, "Brasao anchieta.jpg" (categoria Anchieta (Santa Catarina); autor: Prefeitura Municipal), convertido para PNG de 960 px | Domínio público (PD Brazil Government) |
 | princesa-sc.png | Princesa-SC | Wikimedia Commons, "Brasão do município de Princesa (SC).png" (autor: Prefeitura Municipal de Princesa), PNG de 614 px | Domínio público |
+| tio-hugo-rs.png | Tio Hugo-RS | Wikimedia Commons, "Tio Hugorsbrasoes.jpg" (autor: Prefeitura de Tio Hugo), convertido para PNG (baixa resolução, cerca de 200 px) | Domínio público |

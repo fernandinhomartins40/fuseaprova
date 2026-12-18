@@ -40,6 +40,7 @@ import { PACOTE_NOVA_ALIANCA_DO_IVAI_2026 } from './novaAliancaDoIvai2026/pacote
 import { PACOTE_PINHAIS_2026 } from './pinhais2026/pacote.js';
 import { PACOTE_ANCHIETA_2026 } from './anchieta2026/pacote.js';
 import { PACOTE_PRINCESA_2026 } from './princesa2026/pacote.js';
+import { PACOTE_TIO_HUGO_2026 } from './tioHugo2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -82,6 +83,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_PINHAIS_2026,
   PACOTE_ANCHIETA_2026,
   PACOTE_PRINCESA_2026,
+  PACOTE_TIO_HUGO_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */
