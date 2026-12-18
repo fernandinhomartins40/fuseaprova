@@ -29,6 +29,7 @@ import { MONTAGEM_TAPES_2026 } from './tapes2026/montagem.js';
 import { MONTAGEM_SANTANA_DA_BOA_VISTA_2026 } from './santanaDaBoaVista2026/montagem.js';
 import { MONTAGEM_BORBOREMA_2026 } from './borborema2026/montagem.js';
 import { MONTAGEM_TIJUCAS_2026 } from './tijucas2026/montagem.js';
+import { MONTAGEM_BARRA_DO_GARCAS_2026 } from './barraDoGarcas2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -59,4 +60,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_SANTANA_DA_BOA_VISTA_2026,
   MONTAGEM_BORBOREMA_2026,
   MONTAGEM_TIJUCAS_2026,
+  MONTAGEM_BARRA_DO_GARCAS_2026,
 ];
