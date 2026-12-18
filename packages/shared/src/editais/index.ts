@@ -21,6 +21,7 @@ import { PACOTE_BALNEARIO_CAMBORIU_2026 } from './balnearioCamboriu2026/pacote.j
 import { PACOTE_CAMARA_SIMOES_FILHO_2026 } from './camaraSimoesFilho2026/pacote.js';
 import { PACOTE_VITORIA_DAS_MISSOES_2026 } from './vitoriaDasMissoes2026/pacote.js';
 import { PACOTE_SANTA_LUZIA_MG_2026 } from './santaLuziaMg2026/pacote.js';
+import { PACOTE_ITU_2026 } from './itu2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -44,6 +45,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_CAMARA_SIMOES_FILHO_2026,
   PACOTE_VITORIA_DAS_MISSOES_2026,
   PACOTE_SANTA_LUZIA_MG_2026,
+  PACOTE_ITU_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */

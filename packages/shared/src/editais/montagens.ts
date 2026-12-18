@@ -20,6 +20,7 @@ import { MONTAGEM_BALNEARIO_CAMBORIU_2026 } from './balnearioCamboriu2026/montag
 import { MONTAGEM_CAMARA_SIMOES_FILHO_2026 } from './camaraSimoesFilho2026/montagem.js';
 import { MONTAGEM_VITORIA_DAS_MISSOES_2026 } from './vitoriaDasMissoes2026/montagem.js';
 import { MONTAGEM_SANTA_LUZIA_MG_2026 } from './santaLuziaMg2026/montagem.js';
+import { MONTAGEM_ITU_2026 } from './itu2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -41,4 +42,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_CAMARA_SIMOES_FILHO_2026,
   MONTAGEM_VITORIA_DAS_MISSOES_2026,
   MONTAGEM_SANTA_LUZIA_MG_2026,
+  MONTAGEM_ITU_2026,
 ];
