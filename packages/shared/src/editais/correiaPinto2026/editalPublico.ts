@@ -209,7 +209,7 @@ export const EDITAL_PUBLICO_CORREIA_PINTO: EditalPublico = {
       "requisitos": [
         "Habilitação em Pedagogia, obtida em curso de nível superior em Licenciatura Plena, devidamente registrado no MEC."
       ],
-      "vagas": "AC: 1 + CR; PcD: CR",
+      "vagas": "1 + CR (AC: 1 + CR; PcD: CR)",
       "fases": [
         {
           "nome": "Prova de títulos",
@@ -228,7 +228,7 @@ export const EDITAL_PUBLICO_CORREIA_PINTO: EditalPublico = {
       "requisitos": [
         "Diploma de conclusão do Ensino Médio e estar cursando, no mínimo, o 2º semestre das licenciaturas em geral."
       ],
-      "vagas": "AC: 4 + CR; PcD: 1 + CR",
+      "vagas": "5 + CR (AC: 4 + CR; PcD: 1 + CR)",
       "fases": []
     },
     {
@@ -241,7 +241,7 @@ export const EDITAL_PUBLICO_CORREIA_PINTO: EditalPublico = {
       "requisitos": [
         "Diploma de conclusão de Licenciatura em Arte Educação, Artes Visuais ou Música."
       ],
-      "vagas": "AC: 1 + CR; PcD: CR",
+      "vagas": "1 + CR (AC: 1 + CR; PcD: CR)",
       "fases": [
         {
           "nome": "Prova de títulos",
@@ -279,7 +279,7 @@ export const EDITAL_PUBLICO_CORREIA_PINTO: EditalPublico = {
       "requisitos": [
         "Diploma de conclusão de Licenciatura em Ciências Biológicas ou Biologia."
       ],
-      "vagas": "AC: 1 + CR; PcD: CR",
+      "vagas": "1 + CR (AC: 1 + CR; PcD: CR)",
       "fases": [
         {
           "nome": "Prova de títulos",
@@ -298,7 +298,7 @@ export const EDITAL_PUBLICO_CORREIA_PINTO: EditalPublico = {
       "requisitos": [
         "Diploma de conclusão de Licenciatura em Educação Física e Registro no CREF."
       ],
-      "vagas": "AC: 1 + CR; PcD: CR",
+      "vagas": "1 + CR (AC: 1 + CR; PcD: CR)",
       "fases": [
         {
           "nome": "Prova de títulos",
@@ -317,7 +317,7 @@ export const EDITAL_PUBLICO_CORREIA_PINTO: EditalPublico = {
       "requisitos": [
         "Diploma de conclusão de graduação em Pedagogia ou Normal Superior com habilitação em Educação Infantil, ou Pedagogia com diploma expedido a partir da Resolução CNE/CP nº 01, de 15 de maio de 2006."
       ],
-      "vagas": "AC: 4 + CR; PcD: 1 + CR",
+      "vagas": "5 + CR (AC: 4 + CR; PcD: 1 + CR)",
       "fases": [
         {
           "nome": "Prova de títulos",
@@ -336,7 +336,7 @@ export const EDITAL_PUBLICO_CORREIA_PINTO: EditalPublico = {
       "requisitos": [
         "Diploma de conclusão de Licenciatura em Ciências da Religião."
       ],
-      "vagas": "AC: 1 + CR; PcD: CR",
+      "vagas": "1 + CR (AC: 1 + CR; PcD: CR)",
       "fases": [
         {
           "nome": "Prova de títulos",
@@ -355,7 +355,7 @@ export const EDITAL_PUBLICO_CORREIA_PINTO: EditalPublico = {
       "requisitos": [
         "Diploma de Licenciatura em Geografia, Ciências Sociais ou Estudos Sociais."
       ],
-      "vagas": "AC: 1 + CR; PcD: CR",
+      "vagas": "1 + CR (AC: 1 + CR; PcD: CR)",
       "fases": [
         {
           "nome": "Prova de títulos",
@@ -374,7 +374,7 @@ export const EDITAL_PUBLICO_CORREIA_PINTO: EditalPublico = {
       "requisitos": [
         "Diploma de Licenciatura em História, Ciências Sociais ou Estudos Sociais."
       ],
-      "vagas": "AC: 1 + CR; PcD: CR",
+      "vagas": "1 + CR (AC: 1 + CR; PcD: CR)",
       "fases": [
         {
           "nome": "Prova de títulos",
@@ -431,7 +431,7 @@ export const EDITAL_PUBLICO_CORREIA_PINTO: EditalPublico = {
       "requisitos": [
         "Diploma de conclusão de Licenciatura em Letras."
       ],
-      "vagas": "AC: 1 + CR; PcD: CR",
+      "vagas": "1 + CR (AC: 1 + CR; PcD: CR)",
       "fases": [
         {
           "nome": "Prova de títulos",
@@ -469,7 +469,7 @@ export const EDITAL_PUBLICO_CORREIA_PINTO: EditalPublico = {
       "requisitos": [
         "Diploma ou certificado de conclusão de curso de graduação em Pedagogia ou Normal Superior com habilitação em Séries/Anos Iniciais, ou Pedagogia com diploma expedido a partir da Resolução CNE/CP nº 01, de 15 de maio de 2006."
       ],
-      "vagas": "AC: 1 + CR; PcD: CR",
+      "vagas": "1 + CR (AC: 1 + CR; PcD: CR)",
       "fases": [
         {
           "nome": "Prova de Desempenho Didático",
@@ -525,7 +525,7 @@ export const EDITAL_PUBLICO_CORREIA_PINTO: EditalPublico = {
       "requisitos": [
         "Diploma ou certificado de conclusão de curso de graduação em Pedagogia ou Normal Superior com habilitação em Séries/Anos Iniciais, ou Pedagogia com diploma expedido a partir da Resolução CNE/CP nº 01, de 15 de maio de 2006."
       ],
-      "vagas": "AC: 4 + CR; PcD: CR",
+      "vagas": "4 + CR (AC: 4 + CR; PcD: CR)",
       "fases": [
         {
           "nome": "Prova de títulos",
@@ -544,7 +544,7 @@ export const EDITAL_PUBLICO_CORREIA_PINTO: EditalPublico = {
       "requisitos": [
         "Diploma de graduação que habilite para a docência e formação específica em Educação Especial."
       ],
-      "vagas": "AC: 2 + CR; PcD: CR",
+      "vagas": "2 + CR (AC: 2 + CR; PcD: CR)",
       "fases": [
         {
           "nome": "Prova de títulos",
@@ -563,7 +563,7 @@ export const EDITAL_PUBLICO_CORREIA_PINTO: EditalPublico = {
       "requisitos": [
         "Diploma de graduação que habilite para a docência e formação específica em Educação Especial."
       ],
-      "vagas": "AC: 3 + CR; PcD: CR",
+      "vagas": "3 + CR (AC: 3 + CR; PcD: CR)",
       "fases": [
         {
           "nome": "Prova de títulos",

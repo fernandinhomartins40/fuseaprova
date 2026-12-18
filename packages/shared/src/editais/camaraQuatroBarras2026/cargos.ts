@@ -4,15 +4,31 @@ import type { CargoDoEdital } from '../montagem.js';
 /** Prova de cada grupo de cargos nos 4 blocos do app (questões e pontos por questão). */
 export const PROVAS_CAMARA_QUATRO_BARRAS = {
   "superior": {
+    "portugues": {
+      "questoes": 10,
+      "peso": 0.25
+    },
+    "matematica": {
+      "questoes": 10,
+      "peso": 0.25
+    },
     "especificos": {
       "questoes": 20,
-      "peso": 0.5
+      "peso": 0.25
     }
   },
   "medio": {
+    "portugues": {
+      "questoes": 10,
+      "peso": 0.25
+    },
+    "matematica": {
+      "questoes": 10,
+      "peso": 0.25
+    },
     "especificos": {
       "questoes": 20,
-      "peso": 0.5
+      "peso": 0.25
     }
   }
 } as const;

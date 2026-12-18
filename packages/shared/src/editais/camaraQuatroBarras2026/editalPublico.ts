@@ -198,7 +198,7 @@ export const EDITAL_PUBLICO_CAMARA_QUATRO_BARRAS: EditalPublico = {
       "requisitos": [
         "Ensino Superior completo em Direito, em Instituição de Ensino reconhecida pelo Ministério da Educação (MEC), e Registro na Ordem dos Advogados do Brasil (OAB)."
       ],
-      "vagas": "VI: 2; CR: 6; TOTAL VI + CR: 8",
+      "vagas": "2 + CR (VI: 2; CR: 6; TOTAL VI + CR: 8)",
       "fases": [
         {
           "nome": "Prova de títulos",
@@ -217,7 +217,7 @@ export const EDITAL_PUBLICO_CAMARA_QUATRO_BARRAS: EditalPublico = {
       "requisitos": [
         "Ensino Superior completo em Ciências Contábeis ou Administração, em Instituição de Ensino reconhecida pelo Ministério da Educação (MEC), e Registro no Conselho Regional respectivo, caso a área possua."
       ],
-      "vagas": "VI: 2; CR: 6; TOTAL VI + CR: 8",
+      "vagas": "2 + CR (VI: 2; CR: 6; TOTAL VI + CR: 8)",
       "fases": [
         {
           "nome": "Prova de títulos",
@@ -236,7 +236,7 @@ export const EDITAL_PUBLICO_CAMARA_QUATRO_BARRAS: EditalPublico = {
       "requisitos": [
         "Ensino Médio completo em Instituição de Ensino reconhecida pelo Ministério da Educação (MEC)."
       ],
-      "vagas": "VI: 1; CR: 3; TOTAL VI + CR: 4",
+      "vagas": "1 + CR (VI: 1; CR: 3; TOTAL VI + CR: 4)",
       "fases": []
     },
     {
@@ -249,7 +249,7 @@ export const EDITAL_PUBLICO_CAMARA_QUATRO_BARRAS: EditalPublico = {
       "requisitos": [
         "Ensino Médio completo em Instituição de Ensino reconhecida pelo Ministério da Educação (MEC)."
       ],
-      "vagas": "VI: 6; CR: 18; TOTAL VI + CR: 24",
+      "vagas": "6 + CR (VI: 6; CR: 18; TOTAL VI + CR: 24)",
       "fases": []
     },
     {
@@ -262,7 +262,7 @@ export const EDITAL_PUBLICO_CAMARA_QUATRO_BARRAS: EditalPublico = {
       "requisitos": [
         "Ensino Superior completo em Ciências Contábeis, em Instituição de Ensino reconhecida pelo Ministério da Educação (MEC), e Registro no Conselho Regional respectivo, caso a área possua."
       ],
-      "vagas": "VI: 1; CR: 3; TOTAL VI + CR: 4",
+      "vagas": "1 + CR (VI: 1; CR: 3; TOTAL VI + CR: 4)",
       "fases": [
         {
           "nome": "Prova de títulos",
@@ -281,7 +281,7 @@ export const EDITAL_PUBLICO_CAMARA_QUATRO_BARRAS: EditalPublico = {
       "requisitos": [
         "Ensino Superior completo em qualquer área de formação, em Instituição de Ensino reconhecida pelo Ministério da Educação (MEC)."
       ],
-      "vagas": "VI: 5; CR: 15; TOTAL VI + CR: 20",
+      "vagas": "5 + CR (VI: 5; CR: 15; TOTAL VI + CR: 20)",
       "fases": []
     }
   ],
@@ -291,27 +291,15 @@ export const EDITAL_PUBLICO_CAMARA_QUATRO_BARRAS: EditalPublico = {
       "materias": [
         {
           "nome": "Língua Portuguesa",
-          "questoes": null,
+          "questoes": 10,
           "valor": 2.5,
-          "total": null
+          "total": 25
         },
         {
-          "nome": "Matemática e Raciocínio Lógico",
-          "questoes": null,
+          "nome": "Matemática e Raciocínio Lógico, Noções de Informática e Noções de Direito Administrativo e Constitucional",
+          "questoes": 10,
           "valor": 2.5,
-          "total": null
-        },
-        {
-          "nome": "Noções de Informática",
-          "questoes": null,
-          "valor": 2.5,
-          "total": null
-        },
-        {
-          "nome": "Noções de Direito Administrativo e Constitucional",
-          "questoes": null,
-          "valor": 2.5,
-          "total": null
+          "total": 25
         },
         {
           "nome": "Conhecimentos específicos ao cargo",
@@ -326,27 +314,15 @@ export const EDITAL_PUBLICO_CAMARA_QUATRO_BARRAS: EditalPublico = {
       "materias": [
         {
           "nome": "Língua Portuguesa",
-          "questoes": null,
+          "questoes": 10,
           "valor": 2.5,
-          "total": null
+          "total": 25
         },
         {
-          "nome": "Matemática e Raciocínio Lógico",
-          "questoes": null,
+          "nome": "Matemática e Raciocínio Lógico, Noções de Informática e Noções de Direito Administrativo e Constitucional",
+          "questoes": 10,
           "valor": 2.5,
-          "total": null
-        },
-        {
-          "nome": "Noções de Informática",
-          "questoes": null,
-          "valor": 2.5,
-          "total": null
-        },
-        {
-          "nome": "Noções de Direito Administrativo e Constitucional",
-          "questoes": null,
-          "valor": 2.5,
-          "total": null
+          "total": 25
         },
         {
           "nome": "Conhecimentos específicos ao cargo",

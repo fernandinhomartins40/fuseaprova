@@ -29,3 +29,5 @@ Conferido em 18/12/2026 nas fontes oficiais abaixo (município e UF conferidos n
 
 ## Observações
 17 vagas imediatas e 51 de cadastro de reserva, em 6 cargos. Inscrições reabertas e prorrogadas até 21/12/2026 (aditivos e cronograma retificado). Prova objetiva em 31/01/2027.
+
+No quadro do item 13.3, Matemática e Raciocínio Lógico, Noções de Informática e Noções de Direito Administrativo e Constitucional dividem uma única célula de 10 questões. No app viram uma só matéria de 10 questões, e Língua Portuguesa fica com as outras 10. `edital.json` foi ajustado à mão: rodar o `fazer.py` de novo desfaz esse ajuste.
