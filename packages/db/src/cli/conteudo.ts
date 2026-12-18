@@ -1,6 +1,6 @@
 /**
  * pnpm --filter @fuse/db conteudo:aplicar <pacote.json> [--simular] [--concurso <slug>]
- *   [--status-prova ativa|quarentena|retirada]
+ *   [--status-prova ativa|quarentena|retirada] [--sem-incidencia]
  * Aplica um pacote de conteúdo oficial (D15). --simular só valida e mostra o resumo,
  * desfazendo tudo no fim. --concurso: o slug do concurso da trilha (D53; padrão: Palmital).
  * --status-prova: status das provas novas (D57). Sem ele, a prova da FAU entra `ativa` e a
@@ -19,6 +19,8 @@ const USO =
 
 const args = process.argv.slice(2);
 const simular = args.includes('--simular');
+// Carga em partes: recalcular a chance de cair (D78) uma vez só no fim, e não a cada parte.
+const semIncidencia = args.includes('--sem-incidencia');
 const COM_VALOR = ['--concurso', '--status-prova'];
 const valor = (nome: string) => {
   const i = args.indexOf(nome);
@@ -58,7 +60,8 @@ try {
       console.info(JSON.stringify(resumo, null, 2));
       if (simular) throw DESFAZER;
       // D78: a chance de cair já considera as provas novas.
-      console.info('Chance de cair:', JSON.stringify(await recalcularIncidencia(tx)));
+      if (!semIncidencia)
+        console.info('Chance de cair:', JSON.stringify(await recalcularIncidencia(tx)));
     })
     .catch((e: unknown) => {
       if (e !== DESFAZER) throw e;
