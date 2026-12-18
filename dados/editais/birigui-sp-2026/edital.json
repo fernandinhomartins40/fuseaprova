@@ -1,0 +1,2098 @@
+{
+  "slug": "birigui-sp-2026",
+  "pasta": "birigui2026",
+  "constante": "BIRIGUI",
+  "municipio": "Birigui",
+  "uf": "SP",
+  "ano": 2026,
+  "banca": "Access",
+  "dataProva": "2027-02-14",
+  "cadastroReserva": true,
+  "orgao": "Prefeitura Municipal de Birigui",
+  "numero": "Concurso Público nº 02/2026, Edital nº 220/2026",
+  "publicacao": "2026-10-20",
+  "regime": "Estatutário (Lei Municipal nº 3.040/1993).",
+  "validade": "2 (dois) anos, prorrogável uma única vez por igual período (item 2.4).",
+  "links": [
+    {
+      "titulo": "Página do concurso no Instituto Access",
+      "url": "https://concursos.access.org.br/informacoes/191/"
+    },
+    {
+      "titulo": "Edital de Abertura consolidado",
+      "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/191/anexos/8f20eda7-df3a-463a-a66d-803dfbcaeefa.pdf"
+    },
+    {
+      "titulo": "Retificação I",
+      "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/191/anexos/051d7b09-239a-4eba-b1da-97661bd58f19.pdf"
+    },
+    {
+      "titulo": "Retificação II",
+      "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/191/anexos/dbd10ede-1105-4f0f-b10f-07da0443c60a.pdf"
+    },
+    {
+      "titulo": "Retificação III",
+      "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/191/anexos/a7a89107-b7b3-4b59-b96e-246b7fd97d77.pdf"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-10-21",
+      "texto": "Publicação do Edital de Abertura"
+    },
+    {
+      "inicio": "2026-10-21",
+      "texto": "Prazo para apresentação de impugnações ao Edital de Abertura",
+      "fim": "2026-10-23"
+    },
+    {
+      "inicio": "2026-10-26",
+      "texto": "Divulgação das respostas às impugnações"
+    },
+    {
+      "inicio": "2026-10-22",
+      "texto": "Período das inscrições",
+      "fim": "2027-01-07"
+    },
+    {
+      "inicio": "2026-10-22",
+      "texto": "Período para solicitação de isenção da taxa de inscrição",
+      "fim": "2026-10-23"
+    },
+    {
+      "inicio": "2026-10-28",
+      "texto": "Divulgação da análise preliminar dos pedidos de isenção"
+    },
+    {
+      "inicio": "2026-10-29",
+      "texto": "Prazo para interposição de recursos contra a análise preliminar dos pedidos de isenção",
+      "fim": "2026-10-30"
+    },
+    {
+      "inicio": "2026-11-11",
+      "texto": "Divulgação da análise definitiva dos pedidos de isenção"
+    },
+    {
+      "inicio": "2027-01-08",
+      "texto": "Reimpressão do boleto ou pagamento via Pix (último dia para pagamento)"
+    },
+    {
+      "inicio": "2027-01-13",
+      "texto": "Divulgação do deferimento preliminar de inscrições (ampla concorrência + PcD + atendimento especial)"
+    },
+    {
+      "inicio": "2027-01-14",
+      "texto": "Prazo para interposição de recursos acerca do deferimento de inscrições (ampla concorrência + PcD + atendimento especial)",
+      "fim": "2027-01-15"
+    },
+    {
+      "inicio": "2027-01-20",
+      "texto": "Divulgação do deferimento definitivo de inscrições (ampla concorrência + PcD + atendimento especial)"
+    },
+    {
+      "inicio": "2027-02-05",
+      "texto": "Divulgação dos locais de prova (CCI)"
+    },
+    {
+      "inicio": "2027-02-14",
+      "texto": "Realização das provas objetivas e discursivas"
+    },
+    {
+      "inicio": "2027-02-15",
+      "texto": "Divulgação dos gabaritos preliminares e do padrão de respostas das provas discursivas"
+    },
+    {
+      "inicio": "2027-02-16",
+      "texto": "Prazo para interposição de recursos aos gabaritos das provas objetivas e ao padrão de respostas das provas discursivas",
+      "fim": "2027-02-17"
+    },
+    {
+      "inicio": "2027-03-02",
+      "texto": "Decisão dos recursos aos gabaritos das provas objetivas e ao padrão de respostas das provas discursivas"
+    },
+    {
+      "inicio": "2027-03-02",
+      "texto": "Resultado preliminar das provas objetivas"
+    },
+    {
+      "inicio": "2027-03-03",
+      "texto": "Prazo para interposição de recursos ao resultado preliminar das provas objetivas",
+      "fim": "2027-03-04"
+    },
+    {
+      "inicio": "2027-03-16",
+      "texto": "Resultado definitivo das provas objetivas"
+    },
+    {
+      "inicio": "2027-03-16",
+      "texto": "Convocação para o TAF e para as provas práticas"
+    },
+    {
+      "inicio": "2027-03-17",
+      "texto": "Resultado preliminar das provas discursivas"
+    },
+    {
+      "inicio": "2027-03-18",
+      "texto": "Prazo para interposição de recursos ao resultado preliminar das provas discursivas",
+      "fim": "2027-03-19"
+    },
+    {
+      "inicio": "2027-03-20",
+      "texto": "Realização do TAF e das provas práticas",
+      "fim": "2027-03-21"
+    },
+    {
+      "inicio": "2027-03-29",
+      "texto": "Resultado preliminar do TAF e das provas práticas"
+    },
+    {
+      "inicio": "2027-03-30",
+      "texto": "Prazo para interposição de recursos ao resultado preliminar do TAF e das provas práticas",
+      "fim": "2027-03-31"
+    },
+    {
+      "inicio": "2027-04-02",
+      "texto": "Resultado definitivo das provas discursivas"
+    },
+    {
+      "inicio": "2027-04-05",
+      "texto": "Resultado definitivo do TAF e das provas práticas"
+    },
+    {
+      "inicio": "2027-04-06",
+      "texto": "Resultado geral preliminar do Concurso Público"
+    },
+    {
+      "inicio": "2027-04-07",
+      "texto": "Prazo para interposição de recursos ao resultado geral preliminar e os critérios de desempate",
+      "fim": "2027-04-08"
+    },
+    {
+      "inicio": "2027-04-13",
+      "texto": "Resultado definitivo do Concurso Público"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-10-22",
+    "fim": "2027-01-07"
+  },
+  "provas": [
+    {
+      "nivel": "pratica",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 1.0,
+          "total": 10.0
+        },
+        {
+          "nome": "Raciocínio Lógico e Matemático",
+          "questoes": 10,
+          "valor": 1.0,
+          "total": 10.0
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 10,
+          "valor": 1.0,
+          "total": 10.0
+        }
+      ]
+    },
+    {
+      "nivel": "geral",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 1.0,
+          "total": 10.0
+        },
+        {
+          "nome": "Raciocínio Lógico e Matemático",
+          "questoes": 10,
+          "valor": 1.0,
+          "total": 10.0
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 10,
+          "valor": 1.0,
+          "total": 10.0
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 10,
+          "valor": 1.0,
+          "total": 10.0
+        }
+      ]
+    }
+  ],
+  "notaMinima": "Mínimo de 50% da pontuação da prova objetiva e ao menos 1 acerto em cada disciplina (item 9.4). Questões com 4 alternativas.",
+  "retificacoes": [
+    {
+      "data": "2026-10-22",
+      "titulo": "Retificação I",
+      "resumo": "Nova distribuição dos cargos entre os turnos da manhã e da tarde (item 11.2).",
+      "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/191/anexos/051d7b09-239a-4eba-b1da-97661bd58f19.pdf"
+    },
+    {
+      "data": "2026-10-29",
+      "titulo": "Retificação II",
+      "resumo": "Inclui no Anexo II o conteúdo de Conhecimentos Específicos de Engenheiro Elétrico.",
+      "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/191/anexos/dbd10ede-1105-4f0f-b10f-07da0443c60a.pdf"
+    },
+    {
+      "data": "2026-12-11",
+      "titulo": "Retificação III",
+      "resumo": "Inscrições prorrogadas até 07/01/2027 (pagamento até 08/01) e datas do deferimento das inscrições ajustadas.",
+      "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/191/anexos/a7a89107-b7b3-4b59-b96e-246b7fd97d77.pdf"
+    }
+  ],
+  "cargos": [
+    {
+      "codigo": 1,
+      "nome": "Apreensor de Animais",
+      "nivel": "fundamental",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 1.621,05",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Incompleto"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 9.3.1).",
+      "prova": "pratica",
+      "comuns": "fundamental",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "servicos_gerais"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 20 e 21/03/2027 (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 2,
+      "nome": "Aferidor de Hidrômetro",
+      "nivel": "fundamental",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 2.066,72",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "1. Noções de abastecimento de água. 1.1. Captação, tratamento, reservação e distribuição de água: noções básicas. 1.2. Redes e ramais de abastecimento. 1.3. Noções de pressão, vazão e consumo. 1.4. Unidades de medida aplicáveis ao consumo de água. 1.5. Noções de perdas de água e consumo. 1.6. Unidades de medida de volume, vazão e pressão. 2. Hidrômetros. 2.1. Conceito e finalidade. 2.2. Princípios básicos de funcionamento. 2.3. Principais componentes. 2.4. Instalação e posicionamento: noções básicas. 2.5. Leitura e registro do consumo. 2.6. Capacidade e características básicas dos hidrômetros. 2.7. Irregularidades e problemas técnicos relacionados ao funcionamento e à medição. 2.8. Noções de ligação, retirada e substituição de hidrômetros. 3. Aferição e testes. 3.1. Noções de aferição de hidrômetros. 3.2. Procedimentos básicos de teste. 3.3. Identificação de falhas e defeitos. 3.4. Verificação das condições de funcionamento. 3.5. Registro dos resultados dos testes. 4. Manutenção de hidrômetros. 4.1. Montagem e desmontagem. 4.2. Limpeza e lavagem. 4.3. Secagem e lubrificação. 4.4. Substituição de peças. 4.5. Manutenção preventiva e corretiva. 4.6. Testes após a manutenção. 5. Ferramentas, materiais e registros. 5.1. Ferramentas utilizadas nos serviços. 5.2. Uso e conservação de ferramentas e equipamentos. 5.3. Organização do ambiente de trabalho. 5.4. Relatório de movimentação de hidrômetros. 5.5. Registros de manutenção e aferição. 5.6. Técnicas básicas de coleta e registro de dados de medição. 6. Segurança no trabalho. 6.1. Prevenção de acidentes. 6.2. Equipamentos de proteção individual - EPIs. 6.3. Cuidados no manuseio de ferramentas e equipamentos.",
+      "prova": "geral",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "encanador"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 3,
+      "nome": "Auxiliar de Serviços Gerais - Feminino",
+      "nivel": "fundamental",
+      "vagas": 30,
+      "vagasTexto": "30 (28 AC + 2 PcD)",
+      "salario": "R$ 1.621,05",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "1. Limpeza e conservação. 1.1. Técnicas básicas de limpeza e higienização. 1.2. Limpeza de pisos, paredes, vidros, móveis, instalações e equipamentos. 1.3. Limpeza e conservação de prédios e dependências públicas. 1.4. Limpeza de áreas internas e externas. 1.5. Limpeza e conservação de dependências escolares. 1.6. Limpeza e conservação de cemitérios. 1.7. Métodos de limpeza: limpeza seca, úmida e molhada. 1.8. Sequência e procedimentos básicos de limpeza de ambientes. 2. Materiais, produtos e equipamentos de limpeza. 2.1. Tipos e finalidades. 2.2. Diluição e utilização de produtos de limpeza. 2.3. Cuidados no manuseio. 2.4. Armazenamento e conservação. 2.5. Utensílios e equipamentos de limpeza. 2.6. Noções de dosagem e incompatibilidade entre produtos de limpeza. 3. Coleta e manejo de resíduos. 3.1. Coleta de lixo. 3.2. Acondicionamento e transporte. 3.3. Limpeza de recipientes e locais de armazenamento. 3.4. Noções de separação e destinação de resíduos. 3.5. Higiene e prevenção de contaminações. 4. Conservação de áreas públicas. 4.1. Varrição de vias e logradouros. 4.2. Capina e roçada. 4.3. Limpeza de terrenos, ralos, galerias, esgotos e canais. 4.4. Remoção de entulhos. 4.5. Noções básicas de plantio, adubação e poda. 5. Serviços auxiliares. 5.1. Transporte, carga e descarga de móveis, materiais e equipamentos. 5.2. Apoio em serviços manuais e braçais. 5.3. Noções básicas de preparo de argamassa e concreto. 5.4. Apoio em serviços simples de manutenção e conservação. 5.5. Serviços de copa: preparo e distribuição de café, chá e água. 6. Segurança, higiene e organização do trabalho. 6.1. Higiene pessoal e do ambiente. 6.2. Prevenção de acidentes. 6.3. Equipamentos de proteção individual - EPIs. 6.4. Ergonomia e levantamento e transporte de cargas. 6.5. Organização do ambiente de trabalho. 6.6. Noções de primeiros socorros relacionadas a acidentes no ambiente de trabalho.",
+      "prova": "geral",
+      "comuns": "fundamental",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "servicos_gerais"
+      ],
+      "fases": [
+        {
+          "nome": "Teste de aptidão física",
+          "carater": "eliminatório",
+          "detalhe": "Item 13."
+        }
+      ]
+    },
+    {
+      "codigo": 4,
+      "nome": "Auxiliar de Serviços Gerais - Masculino",
+      "nivel": "fundamental",
+      "vagas": 30,
+      "vagasTexto": "30 (28 AC + 2 PcD)",
+      "salario": "R$ 1.621,05",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "1. Limpeza e conservação. 1.1. Técnicas básicas de limpeza e higienização. 1.2. Limpeza de pisos, paredes, vidros, móveis, instalações e equipamentos. 1.3. Limpeza e conservação de prédios e dependências públicas. 1.4. Limpeza de áreas internas e externas. 1.5. Limpeza e conservação de dependências escolares. 1.6. Limpeza e conservação de cemitérios. 1.7. Métodos de limpeza: limpeza seca, úmida e molhada. 1.8. Sequência e procedimentos básicos de limpeza de ambientes. 2. Materiais, produtos e equipamentos de limpeza. 2.1. Tipos e finalidades. 2.2. Diluição e utilização de produtos de limpeza. 2.3. Cuidados no manuseio. 2.4. Armazenamento e conservação. 2.5. Utensílios e equipamentos de limpeza. 2.6. Noções de dosagem e incompatibilidade entre produtos de limpeza. 3. Coleta e manejo de resíduos. 3.1. Coleta de lixo. 3.2. Acondicionamento e transporte. 3.3. Limpeza de recipientes e locais de armazenamento. 3.4. Noções de separação e destinação de resíduos. 3.5. Higiene e prevenção de contaminações. 4. Conservação de áreas públicas. 4.1. Varrição de vias e logradouros. 4.2. Capina e roçada. 4.3. Limpeza de terrenos, ralos, galerias, esgotos e canais. 4.4. Remoção de entulhos. 4.5. Noções básicas de plantio, adubação e poda. 5. Serviços auxiliares. 5.1. Transporte, carga e descarga de móveis, materiais e equipamentos. 5.2. Apoio em serviços manuais e braçais. 5.3. Noções básicas de preparo de argamassa e concreto. 5.4. Apoio em serviços simples de manutenção e conservação. 5.5. Serviços de copa: preparo e distribuição de café, chá e água. 6. Segurança, higiene e organização do trabalho. 6.1. Higiene pessoal e do ambiente. 6.2. Prevenção de acidentes. 6.3. Equipamentos de proteção individual - EPIs. 6.4. Ergonomia e levantamento e transporte de cargas. 6.5. Organização do ambiente de trabalho. 6.6. Noções de primeiros socorros relacionadas a acidentes no ambiente de trabalho.",
+      "prova": "geral",
+      "comuns": "fundamental",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "servicos_gerais"
+      ],
+      "fases": [
+        {
+          "nome": "Teste de aptidão física",
+          "carater": "eliminatório",
+          "detalhe": "Item 13."
+        }
+      ]
+    },
+    {
+      "codigo": 5,
+      "nome": "Auxiliar de Topografia e Agrimensura",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 1.621,05",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "1. Fundamentos de topografia e agrimensura. 1.1. Conceitos e finalidades. 1.2. Levantamento topográfico. 1.3. Pontos e referências topográficas. 1.4. Distâncias, direções, alinhamentos e desníveis. 1.5. Declividade e diferença de nível. 1.6. Rumos e azimutes: noções básicas. 2. Planimetria e altimetria. 2.1. Noções básicas de planimetria. 2.2. Noções básicas de altimetria. 2.3. Medição de distâncias. 2.4. Medição de ângulos. 2.5. Nivelamento. 2.6. Noções de curvas de nível. 3. Instrumentos e equipamentos topográficos. 3.1. Identificação e finalidade dos principais instrumentos. 3.2. Balizas, trenas, miras e níveis. 3.3. Noções de equipamentos eletrônicos utilizados em levantamentos. 3.4. Transporte e acondicionamento. 3.5. Limpeza, conservação e cuidados. 3.6. Noções de estação total e receptores GNSS/GPS utilizados em levantamentos topográficos. 4. Trabalhos de campo. 4.1. Preparação do terreno. 4.2. Demarcação de áreas. 4.3. Implantação de pontos e alinhamentos. 4.4. Piqueteamento e sinalização. 4.5. Anotações e registros de campo. 4.6. Noções de locação de pontos e obras. 5. Representação e leitura. 5.1. Noções de escala. 5.2. Unidades de medida. 5.3. Leitura básica de plantas, mapas e croquis. 5.4. Interpretação básica de informações topográficas. 5.5. Convenções topográficas básicas. 5.6. Noções de coordenadas cartesianas e geográficas. 6. Georreferenciamento e posicionamento. 6.1. Conceito e finalidade do georreferenciamento. 6.2. Noções básicas de coordenadas e posicionamento. 6.3. Auxílio em levantamentos georreferenciados. 6.4. Noções de GPS/GNSS e sua aplicação em levantamentos. 7. Segurança no trabalho de campo. 7.1. Prevenção de acidentes. 7.2. Sinalização da área de trabalho. 7.3. Equipamentos de proteção individual - EPIs. 7.4. Conservação de instrumentos e equipamentos.",
+      "prova": "geral",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "engenharia_civil"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 6,
+      "nome": "Auxiliar em Saúde Bucal",
+      "nivel": "fundamental",
+      "vagas": 3,
+      "vagasTexto": "03 (2 AC + 1 PcD)",
+      "salario": "R$ 1.708,04",
+      "carga": "30 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo, Curso de Auxiliar de Consultório Dentário e registro no"
+      ],
+      "especificos": "1. Sistema Único de Saúde - SUS. 1.1. Princípios e diretrizes do SUS. 1.2. Organização e funcionamento do SUS. 1.3. Atenção Primária à Saúde. 1.4. Estratégia Saúde da Família. 1.5. Promoção, prevenção e educação em saúde. 2. Saúde bucal na Atenção Primária. 2.1. Promoção e prevenção em saúde bucal. 2.2. Educação em saúde bucal. 2.3. Ações individuais e coletivas. 2.4. Levantamento de necessidades em saúde bucal. 2.5. Trabalho da equipe de saúde bucal. 3. Atuação do Auxiliar em Saúde Bucal. 3.1. Atribuições e limites de atuação. 3.2. Organização da agenda clínica. 3.3. Preparação e acolhimento do paciente. 3.4. Preparação e organização do ambiente de atendimento. 3.5. Auxílio e instrumentação do Cirurgião-Dentista e do Técnico em Saúde Bucal. 3.6. Registro de dados e controle administrativo relacionado à saúde bucal. 4. Instrumentais, equipamentos e materiais odontológicos. 4.1. Identificação e finalidade. 4.2. Preparação e organização. 4.3. Manipulação de materiais odontológicos. 4.4. Seleção de moldeiras. 4.5. Preparação de modelos em gesso. 4.6. Conservação dos equipamentos odontológicos. 5. Biossegurança e controle de infecção. 5.1. Conceitos e princípios de biossegurança. 5.2. Higienização das mãos. 5.3. Equipamentos de proteção individual - EPIs. 5.4. Limpeza, assepsia, desinfecção e esterilização. 5.5. Controle de infecção no ambiente odontológico. 5.6. Armazenamento, transporte, manuseio e descarte de produtos e resíduos odontológicos. 6. Processamento de materiais. 6.1. Limpeza e preparo dos instrumentos. 6.2. Métodos de desinfecção e esterilização. 6.3. Acondicionamento de materiais. 6.4. Armazenamento de materiais esterilizados. 6.5. Cuidados com instrumental e equipamentos. 7. Radiologia odontológica - noções básicas. 7.1. Processamento de filme radiográfico. 7.2. Cuidados com materiais e soluções utilizados no processamento. 7.3. Organização e identificação dos registros radiográficos. 7.4. Noções de proteção e segurança relacionadas às atividades auxiliares. 8. Noções básicas de anatomia e saúde bucal. 8.1. Anatomia básica da cavidade bucal. 8.2. Dentes e estruturas de suporte. 8.3. Dentição decídua e permanente. 8.4. Placa bacteriana e cálculo dental. 8.5. Cárie dentária: noções básicas e prevenção. 8.6. Doença periodontal: noções básicas e prevenção. 8.7. Higiene bucal e técnicas de escovação. 8.8. Uso do flúor na prevenção das doenças bucais. 9. Ergonomia e organização do trabalho odontológico. 9.1. Princípios básicos de ergonomia aplicada à odontologia. 9.2. Posicionamento do paciente e da equipe odontológica. 9.3. Trabalho em dupla. 9.4. Organização da mesa e da bandeja clínica. 9.5. Prevenção de riscos ocupacionais no ambiente odontológico. 10. Legislação aplicada. 10.1. Lei Federal nº 8.080/1990 - princípios, diretrizes, organização e funcionamento do Sistema Único de Saúde pertinentes à atuação do cargo. 10.2. Lei Federal nº 11.889/2008 - regulamentação do exercício das profissões de Técnico em Saúde Bucal e Auxiliar em Saúde Bucal, especialmente atribuições, supervisão, responsabilidades e vedações do Auxiliar em Saúde Bucal.",
+      "prova": "geral",
+      "comuns": "fundamental",
+      "area": "saude_medio",
+      "profissoes": [
+        "saude_bucal"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 7,
+      "nome": "Borracheiro",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 1.708,04",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 9.3.1).",
+      "prova": "pratica",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "mecanico"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 20 e 21/03/2027 (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 8,
+      "nome": "Carpinteiro",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 2.273,41",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 9.3.1).",
+      "prova": "pratica",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "pedreiro"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 20 e 21/03/2027 (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 9,
+      "nome": "Coletor de Lixo",
+      "nivel": "fundamental",
+      "vagas": 10,
+      "vagasTexto": "10 (9 AC + 1 PcD)",
+      "salario": "R$ 1.621,05",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "1. Limpeza urbana e coleta de resíduos. 1.1. Conceitos básicos. 1.2. Resíduos domiciliares e outros resíduos encontrados na atividade. 1.3. Coleta manual. 1.4. Acondicionamento. 1.5. Transporte e disposição dos resíduos no veículo coletor. 2. Procedimentos de coleta. 2.1. Organização do trabalho e cumprimento de itinerários. 2.2. Recolhimento de recipientes e sacos. 2.3. Colocação dos resíduos no veículo. 2.4. Cuidados durante o deslocamento e acompanhamento do caminhão coletor. 2.5. Recolhimento de materiais abandonados em vias e logradouros. 3. Veículos e equipamentos de coleta. 3.1. Noções básicas sobre o caminhão coletor. 3.2. Sistema de compactação: finalidade e riscos. 3.3. Cuidados de segurança nas proximidades do sistema hidráulico e de compactação. 3.4. Comunicação e sinalização entre a equipe durante a coleta. 4. Higiene e saúde ocupacional. 4.1. Higiene pessoal. 4.2. Higienização após contato com resíduos. 4.3. Riscos biológicos, físicos e químicos encontrados na coleta. 4.4. Prevenção de contaminações. 4.5. Cuidados diante de materiais cortantes ou perfurantes encontrados indevidamente no lixo. 5. Segurança no trabalho. 5.1. Riscos da coleta em vias públicas. 5.2. Atenção ao trânsito. 5.3. Técnicas seguras para levantamento e transporte manual de cargas. 5.4. Equipamentos de proteção individual - EPIs e de proteção coletiva - EPCs. 5.5. Prevenção de acidentes. 6. Conservação dos espaços públicos e meio ambiente. 6.1. Limpeza de vias e logradouros. 6.2. Conservação das áreas de coleta. 6.3. Noções de separação e destinação adequada dos resíduos. 6.4. Preservação ambiental relacionada à limpeza urbana.",
+      "prova": "geral",
+      "comuns": "fundamental",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "coletor"
+      ],
+      "fases": [
+        {
+          "nome": "Teste de aptidão física",
+          "carater": "eliminatório",
+          "detalhe": "Item 13."
+        }
+      ]
+    },
+    {
+      "codigo": 10,
+      "nome": "Coveiro",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 1.621,05",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "1. Organização e conservação de cemitérios. 1.1. Limpeza e conservação. 1.2. Organização das áreas de sepultamento. 1.3. Identificação e preservação das sepulturas. 1.4. Conservação de ferramentas, máquinas, materiais e equipamentos. 1.5. Cuidados com o meio ambiente no âmbito dos serviços cemiteriais. 2. Preparação de sepulturas. 2.1. Escavação. 2.2. Dimensões e preparação da abertura. 2.3. Escoramento: noções básicas. 2.4. Abertura de sepulturas existentes. 2.5. Preparação para o sepultamento. 2.6. Fechamento da sepultura. 3. Sepultamento. 3.1. Procedimentos básicos. 3.2. Auxílio na movimentação e colocação do caixão. 3.3. Utilização segura dos meios auxiliares de movimentação. 3.4. Fechamento com terra, laje ou outros elementos previstos. 3.5. Organização do local após o serviço. 4. Serviços básicos de construção. 4.1. Noções elementares de alvenaria. 4.2. Aglomerantes e agregados. 4.3. Cimento, areia, pedra, argamassa e concreto. 4.4. Formas, armaduras e fundações: noções básicas. 4.5. Lajes pré-moldadas: noções básicas. 4.6. Uso de nível e prumo. 4.7. Acabamento e impermeabilização: noções básicas. 4.8. Pequenos reparos em sepulturas. 5. Exumação e traslado - noções funcionais. 5.1. Conceitos básicos. 5.2. Cuidados de higiene e segurança. 5.3. Organização do local de trabalho. 5.4. Respeito aos procedimentos administrativos e sanitários aplicáveis. 6. Higiene, respeito e segurança. 6.1. Higiene pessoal e do ambiente. 6.2. Riscos ocupacionais. 6.3. Equipamentos de proteção individual - EPIs e de proteção coletiva - EPCs. 6.4. Prevenção de acidentes.",
+      "prova": "geral",
+      "comuns": "fundamental",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "servicos_gerais"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 11,
+      "nome": "Cozinheiro",
+      "nivel": "fundamental",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 1.708,04",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 9.3.1).",
+      "prova": "pratica",
+      "comuns": "fundamental",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "merenda"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 20 e 21/03/2027 (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 12,
+      "nome": "Eletricista",
+      "nivel": "fundamental",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 2.273,41",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo e Curso na Área"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 9.3.1).",
+      "prova": "pratica",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "eletricista"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 20 e 21/03/2027 (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 13,
+      "nome": "Encanador",
+      "nivel": "fundamental",
+      "vagas": 4,
+      "vagasTexto": "04 (3 AC + 1 PcD)",
+      "salario": "R$ 2.273,41",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 9.3.1).",
+      "prova": "pratica",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "encanador"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 20 e 21/03/2027 (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 14,
+      "nome": "Ferreiro Armador",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 2.066,72",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental completo"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 9.3.1).",
+      "prova": "pratica",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "pedreiro"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 20 e 21/03/2027 (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 15,
+      "nome": "Frentista",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 1.708,04",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "1. Combustíveis automotivos - noções gerais. 1.1. Tipos usuais e identificação. 1.2. Características gerais relacionadas à atividade. 1.3. Riscos associados a combustíveis e vapores. 1.4. Prevenção de contaminação ambiental e derramamentos. 2. Abastecimento de veículos - segurança operacional. 2.1. Finalidade e identificação dos equipamentos de abastecimento. 2.2. Cuidados gerais de segurança antes, durante e após o abastecimento. 2.3. Prevenção de derramamentos e exposição indevida. 2.4. Comunicação de irregularidades e situações de risco. 3. Verificações básicas em veículos. 3.1. Nível de óleo. 3.2. Nível de água e demais verificações previstas nas atribuições. 3.3. Calibragem de pneus. 3.4. Pressão dos pneus. 3.5. Limpeza de para-brisas e vidros. 4. Equipamentos e instrumentos. 4.1. Bombas de abastecimento: identificação e conservação. 4.2. Equipamentos de calibragem. 4.3. Instrumentos básicos de verificação. 4.4. Conservação e limpeza. 5. Segurança e prevenção de emergências. 5.1. Riscos de incêndio e explosão. 5.2. Cuidados com fontes de ignição. 5.3. Sinalização e isolamento de situações de risco. 5.4. Equipamentos de proteção individual - EPIs e de proteção coletiva - EPCs. 5.5. Noções da NR-20 aplicáveis à segurança e saúde no trabalho com inflamáveis e combustíveis.",
+      "prova": "geral",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "motorista"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 16,
+      "nome": "Instrutor de Corte e Costura",
+      "nivel": "fundamental",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 1.708,04",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo e Curso na Área de Corte e Costura"
+      ],
+      "especificos": "1. Materiais de corte e costura. 1.1. Tecidos: tipos e características básicas. 1.2. Linhas, agulhas e aviamentos. 1.3. Seleção de materiais conforme o trabalho. 1.4. Conservação e armazenamento. 2. Instrumentos e equipamentos. 2.1. Tesouras, réguas, fitas métricas e instrumentos de marcação. 2.2. Máquinas de costura: tipos básicos. 2.3. Componentes e funcionamento básico. 2.4. Regulagem e preparação. 2.5. Limpeza e conservação. 3. Medidas e modelagem básica. 3.1. Unidades de medida. 3.2. Obtenção de medidas. 3.3. Marcação. 3.4. Moldes: noções básicas. 3.5. Aproveitamento e posicionamento do tecido. 4. Corte. 4.1. Preparação do tecido. 4.2. Posicionamento de moldes. 4.3. Marcação. 4.4. Técnicas básicas de corte. 4.5. Cuidados para evitar desperdício. 5. Costura. 5.1. Costura manual. 5.2. Costura à máquina. 5.3. Pontos básicos. 5.4. União de peças. 5.5. Bainhas e acabamentos. 5.6. Reparos básicos em peças de vestuário. 6. Ensino das técnicas de corte e costura. 6.1. Demonstração prática das atividades. 6.2. Organização sequencial das tarefas. 6.3. Orientação sobre utilização de máquinas, instrumentos e materiais. 6.4. Acompanhamento e correção da execução. 6.5. Organização do ambiente de aprendizagem. 7. Segurança. 7.1. Cuidados com agulhas, tesouras e instrumentos cortantes. 7.2. Segurança na operação das máquinas. 7.3. Ergonomia. 7.4. Organização do local de trabalho.",
+      "prova": "geral",
+      "comuns": "fundamental",
+      "area": "social_juridico",
+      "profissoes": [
+        "educador_social"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 17,
+      "nome": "Leiturista",
+      "nivel": "fundamental",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 1.708,04",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "1. Abastecimento e medição de água. 1.1. Noções básicas do sistema de abastecimento. 1.2. Consumo de água. 1.3. Hidrômetros: finalidade e funcionamento básico. 1.4. Unidades utilizadas na medição do consumo. 2. Leitura de hidrômetros. 2.1. Identificação do equipamento. 2.2. Procedimentos de leitura. 2.3. Registro do consumo. 2.4. Identificação de leituras anormais. 2.5. Ocorrências que podem impedir ou dificultar a leitura. 3. Coleta e registro de dados. 3.1. Utilização básica de coletor de dados. 3.2. Registro das leituras. 3.3. Registro de ocorrências. 3.4. Conferência das informações. 3.5. Cuidados com equipamentos eletrônicos utilizados no serviço. 4. Atividades de campo. 4.1. Organização de rotas. 4.2. Identificação de imóveis e unidades consumidoras. 4.3. Levantamentos cadastrais. 4.4. Atualização e lançamento de dados cadastrais. 4.5. Entrega de faturas e correspondências relacionadas ao serviço. 5. Fornecimento de água. 5.1. Noções básicas sobre ligação e ramal. 5.2. Suspensão do fornecimento: noções dos procedimentos operacionais pertinentes ao cargo. 5.3. Religação: noções dos procedimentos operacionais pertinentes ao cargo. 5.4. Cuidados com hidrômetros e instalações. 6. Atendimento e segurança. 6.1. Segurança no trabalho externo. 6.2. Riscos em vias públicas. 6.3. Equipamentos de proteção individual - EPIs.",
+      "prova": "geral",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "encanador"
+      ],
+      "fases": [
+        {
+          "nome": "Teste de aptidão física",
+          "carater": "eliminatório",
+          "detalhe": "Item 13."
+        }
+      ]
+    },
+    {
+      "codigo": 18,
+      "nome": "Mecânico",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 2.500,74",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo e Curso na Área"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 9.3.1).",
+      "prova": "pratica",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "mecanico"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 20 e 21/03/2027 (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 19,
+      "nome": "Mecânico de Manutenção",
+      "nivel": "fundamental",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 4.027,49",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo e Curso na Área"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 9.3.1).",
+      "prova": "pratica",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "mecanico"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 20 e 21/03/2027 (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 20,
+      "nome": "Motorista de Veículos Leves",
+      "nivel": "fundamental",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 2.273,41",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo e CNH Categoria “B” ou superior"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 9.3.1).",
+      "prova": "pratica",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "motorista"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 20 e 21/03/2027 (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 21,
+      "nome": "Motorista de Veículos Pesados",
+      "nivel": "fundamental",
+      "vagas": 5,
+      "vagasTexto": "05 (4 AC + 1 PcD)",
+      "salario": "R$ 2.500,74",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo e CNH Categoria “D” ou superior"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 9.3.1).",
+      "prova": "pratica",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "motorista"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 20 e 21/03/2027 (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 22,
+      "nome": "Operador da Vaca Mecânica",
+      "nivel": "fundamental",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 2.750,80",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "1. Funcionamento da vaca mecânica. 1.1. Finalidade do equipamento. 1.2. Componentes básicos. 1.3. Princípios gerais de funcionamento. 1.4. Controles e indicadores: identificação e finalidade. 1.5. Observância do manual e dos procedimentos institucionais de operação. 2. Matérias-primas. 2.1. Seleção de grãos e produtos. 2.2. Recebimento e armazenamento. 2.3. Inspeção das condições da matéria-prima. 2.4. Higienização. 3. Processamento - noções gerais. 3.1. Etapas de seleção, lavagem e trituração. 3.2. Sequência geral de transformação dos grãos. 3.3. Controle e registro das etapas do processo. 3.4. Identificação e comunicação de anormalidades. 4. Higiene e segurança dos alimentos. 4.1. Higiene pessoal. 4.2. Higienização de equipamentos e utensílios. 4.3. Prevenção da contaminação. 4.4. Boas práticas de manipulação. 4.5. Conservação do produto. 5. Limpeza e conservação do equipamento. 5.1. Limpeza antes e após a utilização. 5.2. Conservação. 5.3. Identificação de anormalidades. 5.4. Comunicação de falhas. 6. Segurança no trabalho. 6.1. Riscos mecânicos e térmicos relacionados ao equipamento. 6.2. Prevenção de acidentes. 6.3. Equipamentos de proteção individual - EPIs. 6.4. Organização do local de trabalho.",
+      "prova": "geral",
+      "comuns": "fundamental",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "merenda"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 23,
+      "nome": "Operador de Bombas",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 1.621,05",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "1. Sistemas de bombeamento de água. 1.1. Finalidade. 1.2. Princípios básicos. 1.3. Bombas e conjuntos motobomba. 1.4. Tubulações, válvulas e registros. 1.5. Reservatórios. 2. Operação e controle - noções funcionais. 2.1. Comandos, válvulas e indicadores: identificação e finalidade. 2.2. Sequência institucional de acionamento e desligamento. 2.3. Acompanhamento do funcionamento. 2.4. Comunicação de anormalidades. 3. Controle operacional. 3.1. Indicadores e instrumentos. 3.2. Leitura e interpretação básica das indicações. 3.3. Controle do nível dos reservatórios. 3.4. Quantidades bombeadas. 3.5. Registro de dados operacionais. 4. Manutenção básica. 4.1. Inspeção dos equipamentos. 4.2. Identificação de ruídos, vibrações, vazamentos e aquecimento anormal. 4.3. Limpeza e conservação. 4.4. Comunicação de falhas. 5. Noções de tratamento da água relacionadas ao cargo. 5.1. Finalidade da desinfecção. 5.2. Cloração: conceitos e finalidade. 5.3. Riscos e medidas de segurança relacionados aos produtos utilizados no tratamento. 5.4. Registros e comunicação de ocorrências. 6. Segurança. 6.1. Riscos elétricos e mecânicos. 6.2. Prevenção de acidentes. 6.3. Equipamentos de proteção individual - EPIs e de proteção coletiva - EPCs. 6.4. Organização e sinalização da área.",
+      "prova": "geral",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "saneamento"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 24,
+      "nome": "Operador de Máquinas",
+      "nivel": "fundamental",
+      "vagas": 3,
+      "vagasTexto": "03 (2 AC + 1 PcD)",
+      "salario": "R$ 3.025,91",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo e CNH Categoria “D” ou superior"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 9.3.1).",
+      "prova": "pratica",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "operador_maquinas"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 20 e 21/03/2027 (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 25,
+      "nome": "Padeiro",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 1.708,04",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 9.3.1).",
+      "prova": "pratica",
+      "comuns": "fundamental",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "merenda"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 20 e 21/03/2027 (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 26,
+      "nome": "Pedreiro",
+      "nivel": "fundamental",
+      "vagas": 5,
+      "vagasTexto": "05 (4 AC + 1 PcD)",
+      "salario": "R$ 2.500,74",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 9.3.1).",
+      "prova": "pratica",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "pedreiro"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 20 e 21/03/2027 (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 27,
+      "nome": "Pintor",
+      "nivel": "fundamental",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 2.273,41",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 9.3.1).",
+      "prova": "pratica",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "pedreiro"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 20 e 21/03/2027 (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 28,
+      "nome": "Soldador",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 2.273,41",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo e Curso na Área"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 9.3.1).",
+      "prova": "pratica",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "mecanico"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 20 e 21/03/2027 (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 29,
+      "nome": "Telefonista",
+      "nivel": "fundamental",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 1.878,83",
+      "carga": "30 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "1. Atendimento e comunicação telefônica. 1.1. Técnicas de atendimento telefônico. 1.2. Identificação da demanda e do interlocutor. 1.3. Recebimento, transferência e encaminhamento de chamadas. 1.4. Atendimento de chamadas internas e externas. 1.5. Atendimento de chamadas simultâneas. 1.6. Comunicação clara e objetiva. 2. Rotinas e procedimentos de telefonista. 2.1. Localização de servidores, setores, unidades e serviços. 2.2. Consulta e atualização de listas telefônicas, ramais, agendas e diretórios. 2.3. Recebimento, registro e transmissão de recados. 2.4. Encaminhamento de solicitações e informações. 2.5. Procedimentos diante de servidores ausentes ou indisponíveis. 3. Comunicação institucional. 3.1. Fluxo de informações entre setores e unidades. 3.2. Identificação das competências dos setores. 3.3. Encaminhamento de solicitações aos setores responsáveis. 3.4. Utilização dos canais institucionais de comunicação. 3.5. Transmissão de informações administrativas. 4. Redação oficial aplicada à atividade. 4.1. Princípios básicos da comunicação oficial. 4.2. Clareza, objetividade, concisão e impessoalidade. 4.3. Elaboração e transmissão de recados e comunicações administrativas. 4.4. Pronomes de tratamento. 4.5. Formas de endereçamento. 5. Informática aplicada à atividade. 5.1. Sistemas operacionais. 5.2. Organização de arquivos e pastas. 5.3. Editores de texto e planilhas eletrônicas. 5.4. Correio eletrônico e internet. 5.5. Sistemas e plataformas institucionais. 5.6. Impressão, digitalização, salvamento e compartilhamento de documentos. 5.7. Segurança da informação e proteção de dados. 6. Segurança e proteção das informações. 6.1. Fornecimento de informações por telefone. 6.2. Informações de acesso restrito. 6.3. Identificação de solicitações suspeitas. 6.4. Proteção das informações obtidas durante o atendimento. 6.5. Proteção de dados pessoais aplicada às atividades do cargo. 7. Equipamentos e recursos utilizados na atividade. 7.1. Aparelhos telefônicos e recursos de atendimento. 7.2. Computadores e ferramentas digitais. 7.3. Agendas, diretórios e cadastros institucionais. 7.4. Procedimentos diante de falhas de equipamentos ou comunicação. 8. Situações práticas de atendimento. 8.1. Chamadas urgentes. 8.2. Chamadas equivocadas ou interrompidas. 8.3. Chamadas destinadas a servidores ausentes ou indisponíveis. 8.4. Atendimento de chamadas simultâneas. 8.5. Falhas nos canais de comunicação.",
+      "prova": "geral",
+      "comuns": "fundamental",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 30,
+      "nome": "Tratorista",
+      "nivel": "fundamental",
+      "vagas": 3,
+      "vagasTexto": "03 (2 AC + 1 PcD)",
+      "salario": "R$ 1.878,83",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo e CNH Categoria “B” ou superior"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 9.3.1).",
+      "prova": "pratica",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "operador_maquinas"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 20 e 21/03/2027 (item 12)."
+        }
+      ]
+    },
+    {
+      "codigo": 31,
+      "nome": "Vigia",
+      "nivel": "fundamental",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 1.621,05",
+      "carga": "40 h/s",
+      "taxa": "R$ 54,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "1. Vigilância e proteção do patrimônio. 1.1. Noções de vigilância de prédios, instalações, equipamentos e bens públicos. 1.2. Rondas. 1.3. Pontos vulneráveis. 1.4. Prevenção de danos, furtos e outras ocorrências. 1.5. Preservação do patrimônio público. 2. Controle de acesso. 2.1. Entrada e saída de pessoas. 2.2. Identificação e orientação de visitantes. 2.3. Entrada e saída de veículos, materiais e bens. 2.4. Cumprimento das regras de acesso estabelecidas pela Administração. 3. Rondas e inspeções. 3.1. Verificação de portas, janelas, portões e acessos. 3.2. Iluminação e instalações. 3.3. Identificação de situações anormais. 3.4. Registro e comunicação das ocorrências. 4. Prevenção de ocorrências. 4.1. Princípios básicos de prevenção de incêndios. 4.2. Identificação de situações de risco. 4.3. Acionamento dos responsáveis e serviços de emergência. 4.4. Preservação do local de ocorrência. 5. Atendimento e comunicação. 5.1. Comunicação clara e objetiva. 5.2. Comunicação de fatos e irregularidades à chefia. 6. Noções de primeiros socorros. 6.1. Avaliação inicial da situação e proteção do local. 6.2. Acionamento do atendimento especializado. 6.3. Condutas básicas de segurança até a chegada do socorro, sem realização de procedimentos para os quais não haja capacitação. 7. Ética e postura profissional. 7.1. Responsabilidade. 7.2. Urbanidade.",
+      "prova": "geral",
+      "comuns": "fundamental",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "vigia"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 32,
+      "nome": "Agente Comunitário de Saúde",
+      "nivel": "medio",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 3.568,39",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Completo, Curso Introdutório de Formação Inicial e Continuada e residência na área de abrangência da UBS que for atuar desde a data da publicação do Edital"
+      ],
+      "especificos": "1. Sistema Único de Saúde e Atenção Primária à Saúde. 1.1. Princípios e diretrizes do SUS. 1.2. Atenção Primária à Saúde e Estratégia Saúde da Família. 1.3. Territorialização, população adscrita, vínculo e trabalho em equipe. 2. Atuação do Agente Comunitário de Saúde. 2.1. Atribuições e limites de atuação. 2.2. Cadastramento e atualização das informações. 2.3. Visita domiciliar. 2.4. Identificação de situações de risco e vulnerabilidade. 2.5. Orientação sobre acesso aos serviços de saúde. 3. Promoção, prevenção e educação em saúde. 3.1. Ações educativas individuais e coletivas. 3.2. Saúde nos diferentes ciclos de vida. 3.3. Imunização. 3.4. Condições crônicas prioritárias. 4. Vigilância em Saúde. 4.1. Vigilância epidemiológica e ambiental. 4.2. Busca ativa e notificação. 4.3. Doenças transmissíveis, arboviroses e zoonoses de interesse da Atenção Primária. 5. Registros e informações em saúde. 5.1. Registros das ações e visitas. 5.2. Sistemas de informação e indicadores básicos. 5.3. Sigilo e qualidade das informações. 6. Legislação e normas aplicáveis. 6.1. Lei Federal nº 8.080/1990. 6.2. Lei Federal nº 8.142/1990. 6.3. Lei Federal nº 11.350/2006 e alterações. 6.4. Política Nacional de Atenção Básica – PNAB, nos aspectos pertinentes às atribuições do Agente Comunitário de Saúde.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "acs"
+      ],
+      "fases": [
+        {
+          "nome": "Teste de aptidão física",
+          "carater": "eliminatório",
+          "detalhe": "Item 13."
+        }
+      ]
+    },
+    {
+      "codigo": 33,
+      "nome": "Agente de Combate a Endemias",
+      "nivel": "medio",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 3.568,39",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Completo e Curso Introdutório de Formação Inicial e Continuada"
+      ],
+      "especificos": "1. Sistema Único de Saúde e Vigilância em Saúde. 1.1. Princípios e diretrizes do SUS. 1.2. Vigilância epidemiológica e ambiental. 1.3. Integração entre Vigilância em Saúde e Atenção Primária. 2. Atuação do Agente de Combate a Endemias. 2.1. Atribuições e limites de atuação. 2.2. Territorialização. 2.3. Visitas e inspeções de imóveis. 2.4. Identificação e registro de situações de risco. 3. Endemias, vetores e zoonoses. 3.1. Endemia, epidemia e surto. 3.2. Vetores e animais sinantrópicos. 3.3. Arboviroses e outras doenças de interesse para a vigilância municipal. 3.4. Princípios de prevenção e controle. 4. Educação e mobilização em saúde. 4.1. Orientação da população. 4.2. Participação comunitária. 4.3. Integração entre Agentes de Combate a Endemias e Agentes Comunitários de Saúde. 5. Segurança no trabalho. 5.1. Riscos ocupacionais. 5.2. Equipamentos de proteção individual. 5.3. Prevenção de acidentes nas atividades de campo. 6. Legislação e normas aplicáveis. 6.1. Lei Federal nº 8.080/1990. 6.2. Lei Federal nº 11.350/2006 e alterações. 6.3. Política Nacional de Atenção Básica – PNAB, nos aspectos pertinentes às atribuições do Agente de Combate a Endemias.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "endemias"
+      ],
+      "fases": [
+        {
+          "nome": "Teste de aptidão física",
+          "carater": "eliminatório",
+          "detalhe": "Item 13."
+        }
+      ]
+    },
+    {
+      "codigo": 34,
+      "nome": "Almoxarife",
+      "nivel": "medio",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 2.500,74",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Completo"
+      ],
+      "especificos": "1. Administração de materiais. 1.1. Classificação, especificação, codificação e padronização de materiais. 1.2. Identificação e controle dos materiais. 2. Recebimento de materiais. 2.1. Conferência quantitativa, qualitativa e documental. 2.2. Aceitação, registro e encaminhamento de materiais. 3. Armazenagem. 3.1. Organização e endereçamento. 3.2. Acondicionamento e conservação. 3.3. Segurança e aproveitamento do espaço. 4. Gestão de estoques. 4.1. Entradas e saídas. 4.2. Níveis de estoque e reposição. 4.3. Controle de validade. 4.4. Movimentação e registros. 5. Inventário. 5.1. Contagem física. 5.2. Conciliação entre estoque físico e registros. 5.3. Identificação e tratamento de divergências. 6. Distribuição e controle. 6.1. Requisições, separação, entrega e devolução de materiais. 6.2. Sistemas de controle. 6.3. Noções de patrimônio público.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "almoxarife"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 35,
+      "nome": "Auxiliar de Veterinário",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 1.878,83",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Completo e Curso na Área"
+      ],
+      "especificos": "1. Noções de saúde e bem-estar animal. 1.1. Noções básicas de anatomia e fisiologia animal. 1.2. Comportamento e bem-estar de cães e gatos. 1.3. Identificação de alterações aparentes no estado geral dos animais. 2. Manejo de animais. 2.1. Princípios de aproximação, manejo, contenção e transporte seguro. 2.2. Prevenção de acidentes envolvendo animais. 3. Apoio ao atendimento veterinário. 3.1. Organização de materiais e equipamentos. 3.2. Assistência ao médico-veterinário dentro das atribuições do cargo. 3.3. Cuidados básicos e registros. 4. Biossegurança. 4.1. Higiene, limpeza e desinfecção. 4.2. Esterilização: princípios. 4.3. Equipamentos de proteção individual. 4.4. Resíduos relacionados aos serviços veterinários. 5. Saúde Pública Veterinária. 5.1. Zoonoses. 5.2. Vacinação e prevenção de doenças. 5.3. Controle populacional. 5.4. Guarda responsável e educação da população. 6. Vigilância sanitária – noções. 6.1. Higiene e condições sanitárias de estabelecimentos relacionados a animais. 6.2. Noções sobre produtos de origem animal, nos limites das atribuições auxiliares do cargo.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "vigilancia_saude"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 36,
+      "nome": "Cuidador Social - Feminino",
+      "nivel": "medio",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 1.878,83",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Completo e Curso de Cuidador"
+      ],
+      "especificos": "1. Sistema Único de Assistência Social – SUAS. 1.1. Organização da Assistência Social. 1.2. Proteção Social Básica e Especial. 1.3. Serviços de acolhimento e serviços destinados a pessoas em situação de dependência. 1.4. Rede socioassistencial. 2. Atuação do Cuidador Social. 2.1. Acolhida e cuidado. 2.2. Atividades da vida diária. 2.3. Alimentação, higiene, organização, lazer e cuidados básicos. 2.4. Promoção da autonomia e participação social. 3. Convivência e proteção. 3.1. Fortalecimento dos vínculos familiares e comunitários. 3.2. Prevenção de violência, negligência e discriminação. 3.3. Atendimento humanizado e respeito à diversidade. 4. Públicos atendidos. 4.1. Crianças e adolescentes. 4.2. Pessoas idosas. 4.3. Pessoas com deficiência. 4.4. Pessoas em situação de rua e demais situações de vulnerabilidade social. 5. Rotina profissional. 5.1. Registros. 5.2. Comunicação de alterações e situações de risco. 6. Legislação e normas aplicáveis. 6.1. Lei Federal nº 8.742/1993 – Lei Orgânica da Assistência Social – LOAS. 6.2. Lei Federal nº 8.069/1990 – Estatuto da Criança e do Adolescente – ECA. 6.3. Lei Federal nº 10.741/2003 – Estatuto da Pessoa Idosa. 6.4. Lei Federal nº 13.146/2015 – Lei Brasileira de Inclusão da Pessoa com Deficiência. 6.5. Resolução CNAS nº 109/2009 – Tipificação Nacional dos Serviços Socioassistenciais, nos aspectos pertinentes ao cargo.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "social_juridico",
+      "profissoes": [
+        "educador_social"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 37,
+      "nome": "Cuidador Social - Masculino",
+      "nivel": "medio",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 1.878,83",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Completo e Curso de Cuidador"
+      ],
+      "especificos": "1. Sistema Único de Assistência Social – SUAS. 1.1. Organização da Assistência Social. 1.2. Proteção Social Básica e Especial. 1.3. Serviços de acolhimento e serviços destinados a pessoas em situação de dependência. 1.4. Rede socioassistencial. 2. Atuação do Cuidador Social. 2.1. Acolhida e cuidado. 2.2. Atividades da vida diária. 2.3. Alimentação, higiene, organização, lazer e cuidados básicos. 2.4. Promoção da autonomia e participação social. 3. Convivência e proteção. 3.1. Fortalecimento dos vínculos familiares e comunitários. 3.2. Prevenção de violência, negligência e discriminação. 3.3. Atendimento humanizado e respeito à diversidade. 4. Públicos atendidos. 4.1. Crianças e adolescentes. 4.2. Pessoas idosas. 4.3. Pessoas com deficiência. 4.4. Pessoas em situação de rua e demais situações de vulnerabilidade social. 5. Rotina profissional. 5.1. Registros. 5.2. Comunicação de alterações e situações de risco. 6. Legislação e normas aplicáveis. 6.1. Lei Federal nº 8.742/1993 – Lei Orgânica da Assistência Social – LOAS. 6.2. Lei Federal nº 8.069/1990 – Estatuto da Criança e do Adolescente – ECA. 6.3. Lei Federal nº 10.741/2003 – Estatuto da Pessoa Idosa. 6.4. Lei Federal nº 13.146/2015 – Lei Brasileira de Inclusão da Pessoa com Deficiência. 6.5. Resolução CNAS nº 109/2009 – Tipificação Nacional dos Serviços Socioassistenciais, nos aspectos pertinentes ao cargo.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "social_juridico",
+      "profissoes": [
+        "educador_social"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 38,
+      "nome": "Desenhista",
+      "nivel": "medio",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 3.328,50",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Completo e Curso de Desenhista"
+      ],
+      "especificos": "1. Desenho técnico. 1.1. Normas e convenções. 1.2. Tipos de linhas. 1.3. Cotagem. 1.4. Escalas e unidades. 2. Desenho arquitetônico. 2.1. Plantas. 2.2. Cortes e fachadas. 2.3. Implantação. 2.4. Cobertura. 2.5. Detalhes. 3. Representação gráfica. 3.1. Projeções. 3.2. Perspectivas. 3.3. Croquis. 3.4. Redução e ampliação de desenhos. 4. Topografia aplicada ao desenho. 4.1. Coordenadas. 4.2. Curvas de nível. 4.3. Perfis. 4.4. Alinhamentos. 4.5. Plantas topográficas. 5. Projetos complementares e urbanos – noções. 5.1. Simbologia básica de instalações. 5.2. Representação de vias, lotes e elementos de urbanização e paisagismo. 6. Desenho assistido por computador – CAD. 6.1. Coordenadas e unidades. 6.2. Camadas. 6.3. Comandos de desenho e edição. 6.4. Cotas, textos e hachuras. 6.5. Configuração e impressão em escala.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "arquitetura"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 39,
+      "nome": "Fiscal de Obras e Posturas",
+      "nivel": "medio",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 2.750,80",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Completo"
+      ],
+      "especificos": "1. Fiscalização municipal. 1.1. Poder de polícia administrativa. 1.2. Fiscalização e vistoria. 1.3. Notificação. 1.4. Auto de infração. 1.5. Multas e demais medidas administrativas. 2. Obras e edificações. 2.1. Licenciamento. 2.2. Projeto aprovado. 2.3. Construção, reforma e demolição. 2.4. Regularidade e conclusão das edificações. 2.5. Segurança e acessibilidade. 3. Leitura básica de projetos. 3.1. Plantas, cortes e fachadas. 3.2. Implantação. 3.3. Escalas e cotas. 3.4. Áreas e dimensões. 4. Uso, ocupação e parcelamento do solo. 4.1. Zoneamento. 4.2. Parâmetros urbanísticos. 4.3. Loteamento e desmembramento. 4.4. Fiscalização do uso e ocupação do solo. 5. Posturas municipais. 5.1. Imóveis e terrenos. 5.2. Passeios e logradouros públicos. 5.3. Publicidade. 5.4. Higiene e conservação. 5.5. Uso dos espaços públicos. 6. Legislação aplicável. 6.1. Lei Federal nº 10.257/2001 – Estatuto da Cidade. 6.2. Lei Federal nº 6.766/1979 – Parcelamento do Solo Urbano. 6.3. Lei Complementar Municipal nº 30/2009, de Birigui/SP – Código de Posturas. 6.4. Lei Complementar Municipal nº 31/2010, de Birigui/SP – Código de Obras e Edificações. 6.5. Lei Complementar Municipal nº 26/2007, de Birigui/SP e alterações – Uso do Solo Urbano. 6.6. Lei Complementar Municipal nº 37/2011, de Birigui/SP e alterações – Parcelamento do Solo Urbano. 6.7. Lei Municipal nº 7.668/2026, de Birigui/SP – Plano Diretor Participativo, nos aspectos pertinentes à fiscalização de obras, posturas, uso, ocupação e parcelamento do solo.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "fiscal_obras"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 40,
+      "nome": "Fiscal de Tributos",
+      "nivel": "medio",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 2.750,80",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Completo"
+      ],
+      "especificos": "1. Sistema Tributário Nacional. 1.1. Conceito e espécies de tributos. 1.2. Competência tributária municipal. 1.3. Princípios tributários. 1.4. Imunidades. 2. Obrigação tributária. 2.1. Fato gerador. 2.2. Sujeitos ativo e passivo. 2.3. Responsabilidade tributária. 2.4. Obrigações principal e acessórias. 3. Crédito tributário. 3.1. Constituição e lançamento. 3.2. Modalidades de lançamento. 3.3. Suspensão, extinção e exclusão do crédito tributário. 4. Administração tributária. 4.1. Fiscalização. 4.2. Sigilo fiscal. 4.3. Cadastro fiscal. 4.4. Dívida ativa. 4.5. Certidões. 5. Tributos municipais. 5.1. Imposto sobre a Propriedade Predial e Territorial Urbana – IPTU. 5.2. Imposto Sobre Serviços de Qualquer Natureza – ISSQN. 5.3. Imposto sobre Transmissão de Bens Imóveis – ITBI. 5.4. Taxas municipais. 6. Fiscalização e procedimento fiscal municipal. 6.1. Vistorias. 6.2. Notificações. 6.3. Obrigações e declarações fiscais. 6.4. Autos de infração. 6.5. Penalidades. 7. Legislação aplicável. 7.1. Constituição Federal de 1988, dispositivos relativos ao Sistema Tributário Nacional e aos tributos municipais. 7.2. Lei Federal nº 5.172/1966 – Código Tributário Nacional – CTN. 7.3. Lei Complementar Federal nº 116/2003 e alterações – Imposto Sobre Serviços de Qualquer Natureza – ISSQN. 7.4. Lei Municipal nº 2.040/1981, de Birigui/SP e alterações – Código Tributário do Município de Birigui.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "fiscal_tributos"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 41,
+      "nome": "Oficial Administrativo",
+      "nivel": "medio",
+      "vagas": 4,
+      "vagasTexto": "04 (3 AC + 1 PcD)",
+      "salario": "R$ 3.328,50",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Completo"
+      ],
+      "especificos": "1. Administração Pública. 1.1. Princípios da Administração Pública. 1.2. Organização administrativa básica. 1.3. Serviço público e atuação administrativa. 2. Rotinas administrativas. 2.1. Organização e fluxo de documentos. 2.2. Controles administrativos. 2.3. Tramitação e acompanhamento de demandas. 2.4. Reuniões e apoio às atividades institucionais. 3. Redação e comunicação oficial. 3.1. Documentos administrativos. 3.2. Correspondência oficial. 3.3. Clareza, concisão, objetividade e impessoalidade. 4. Protocolo e arquivo. 4.1. Recebimento, registro, classificação, distribuição e tramitação. 4.2. Arquivamento e conservação. 4.3. Localização e recuperação de documentos. 5. Informática aplicada. 5.1. Editores de texto. 5.2. Planilhas eletrônicas. 5.3. Correio eletrônico. 5.4. Arquivos e documentos digitais. 5.5. Segurança básica da informação. 6. Legislação aplicável. 6.1. Lei Federal nº 12.527/2011 – Lei de Acesso à Informação – LAI, nos aspectos pertinentes às rotinas administrativas. 6.2. Lei Federal nº 13.709/2018 – Lei Geral de Proteção de Dados Pessoais – LGPD, nos aspectos pertinentes à Administração Pública e ao tratamento de informações.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 42,
+      "nome": "Operador de Estação de Tratamento de Água",
+      "nivel": "tecnico",
+      "vagas": 3,
+      "vagasTexto": "03 (2 AC + 1 PcD)",
+      "salario": "R$ 3.328,50",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Técnico em Química e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Sistema de abastecimento de água. 1.1. Captação. 1.2. Adução. 1.3. Tratamento. 1.4. Reservação. 1.5. Distribuição. 2. Características e qualidade da água. 2.1. Características físicas, químicas e microbiológicas básicas. 2.2. Turbidez, cor e pH. 2.3. Parâmetros básicos relacionados à potabilidade. 3. Tratamento convencional da água. 3.1. Coagulação. 3.2. Floculação. 3.3. Decantação. 3.4. Filtração. 3.5. Desinfecção. 3.6. Correções pertinentes ao processo de tratamento. 4. Operação da Estação de Tratamento de Água. 4.1. Unidades de tratamento. 4.2. Vazão, pressão e nível. 4.3. Bombas e válvulas. 4.4. Instrumentos de medição e controle. 4.5. Registros operacionais. 4.6. Identificação de anormalidades. 5. Controle da qualidade da água. 5.1. Amostragem: princípios. 5.2. Monitoramento. 5.3. Padrão de potabilidade. 5.4. Registros e controle dos resultados. 6. Segurança e conservação. 6.1. Riscos químicos, biológicos, elétricos e mecânicos. 6.2. Equipamentos de proteção individual e coletiva. 6.3. Conservação de equipamentos e instalações. 7. Legislação e normas aplicáveis. 7.1. Lei Federal nº 11.445/2007 e alterações – Diretrizes Nacionais para o Saneamento Básico, nos aspectos relativos ao abastecimento de água. 7.2. Portaria GM/MS nº 888/2021 e alterações – controle e vigilância da qualidade da água para consumo humano e padrão de potabilidade.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "saneamento"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 43,
+      "nome": "Orientador Social",
+      "nivel": "medio",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 2.500,74",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Completo"
+      ],
+      "especificos": "1. Assistência Social e SUAS. 1.1. Organização da Assistência Social. 1.2. Proteção Social Básica e Especial. 1.3. Rede socioassistencial. 2. Serviço de Convivência e Fortalecimento de Vínculos. 2.1. Objetivos e organização. 2.2. Trabalho com grupos. 2.3. Ciclos de vida. 2.4. Autonomia, convivência e participação social. 3. Atuação do Orientador Social. 3.1. Acolhida. 3.2. Acompanhamento e orientação dos usuários. 3.3. Atividades socioeducativas e oficinas. 3.4. Abordagem social e busca ativa. 4. Família, território e vulnerabilidade. 4.1. Vulnerabilidade e risco social. 4.2. Fortalecimento de vínculos familiares e comunitários. 4.3. Articulação com a rede de serviços. 5. Direitos dos usuários. 5.1. Crianças e adolescentes. 5.2. Pessoas idosas. 5.3. Pessoas com deficiência. 5.4. Demais públicos atendidos pela Assistência Social. 6. Rotina profissional. 6.1. Registros. 7. Legislação e normas aplicáveis. 7.1. Lei Federal nº 8.742/1993 – Lei Orgânica da Assistência Social – LOAS. 7.2. Lei Federal nº 8.069/1990 – Estatuto da Criança e do Adolescente – ECA. 7.3. Lei Federal nº 10.741/2003 – Estatuto da Pessoa Idosa. 7.4. Lei Federal nº 13.146/2015 – Lei Brasileira de Inclusão da Pessoa com Deficiência. 7.5. Resolução CNAS nº 109/2009 – Tipificação Nacional dos Serviços Socioassistenciais, nos aspectos pertinentes ao cargo.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "social_juridico",
+      "profissoes": [
+        "educador_social"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 44,
+      "nome": "Recepcionista",
+      "nivel": "medio",
+      "vagas": 4,
+      "vagasTexto": "04 (3 AC + 1 PcD)",
+      "salario": "R$ 2.500,74",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Completo"
+      ],
+      "especificos": "1. Atendimento ao público. 1.1. Atendimento presencial, telefônico e eletrônico. 1.2. Recepção, identificação, orientação e encaminhamento de usuários, visitantes e demandas. 1.3. Identificação das necessidades do usuário. 1.4. Fornecimento de informações institucionais. 1.5. Encaminhamento aos setores e serviços competentes. 1.6. Atendimento de demandas simultâneas e situações de espera. 2. Comunicação e relações no atendimento. 2.1. Comunicação verbal e escrita. 2.2. Escuta e compreensão das solicitações. 2.3. Comunicação clara, objetiva e adequada ao público. 2.4. Atendimento a pessoas com deficiência e atendimento inclusivo. 2.5. Situações de conflito e reclamações. 2.6. Comunicação por meios eletrônicos e institucionais. 3. Rotinas administrativas. 3.1. Organização de agendas e compromissos. 3.2. Recebimento, registro e transmissão de recados. 3.3. Organização de cadastros e informações. 3.4. Recebimento, controle e distribuição de correspondências e encomendas. 3.5. Apoio às atividades administrativas e institucionais. 3.6. Controle e atualização de informações de contato. 4. Protocolo, documentos e arquivo. 4.1. Recebimento, conferência, registro e encaminhamento de documentos. 4.2. Protocolo e controle de documentos. 4.3. Organização e arquivamento de documentos físicos e digitais. 4.4. Classificação e localização de documentos. 4.5. Tramitação e acompanhamento de documentos. 4.6. Conservação e organização dos documentos. 5. Informática aplicada às atividades do cargo. 5.1. Editores de texto. 5.2. Planilhas eletrônicas. 5.3. Correio eletrônico. 5.4. Internet e ferramentas de comunicação. 5.5. Organização de arquivos e pastas. 5.6. Sistemas e plataformas institucionais. 5.7. Impressão, digitalização, salvamento e compartilhamento de documentos. 6. Segurança, sigilo e proteção das informações. 6.1. Identificação e controle de acesso de usuários e visitantes. 6.2. Fornecimento de informações ao público. 6.3. Informações de acesso restrito. 6.4. Proteção das informações obtidas no exercício da função. 6.5. Lei Federal nº 13.460/2017 – direitos do usuário dos serviços públicos, nos aspectos pertinentes ao atendimento. 6.6. Lei Federal nº 13.709/2018 – Lei Geral de Proteção de Dados Pessoais (LGPD), nos aspectos pertinentes ao atendimento, cadastro e tratamento de dados. 6.7. Identificação de solicitações suspeitas e procedimentos de segurança no atendimento.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 45,
+      "nome": "Salva-Vidas",
+      "nivel": "medio",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 1.708,04",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Completo e Curso na Área"
+      ],
+      "especificos": "1. Segurança em piscinas e ambientes aquáticos. 1.1. Identificação de riscos. 1.2. Prevenção de acidentes. 1.3. Sinalização e orientação dos usuários. 2. Vigilância. 2.1. Observação dos ambientes aquáticos. 2.2. Identificação de situações de risco. 2.3. Prevenção de afogamentos e outros acidentes. 3. Afogamento e emergências aquáticas. 3.1. Conceitos gerais. 3.2. Reconhecimento de situações de emergência. 3.3. Prioridades gerais de resposta. 3.4. Acionamento dos serviços de emergência. 4. Salvamento aquático. 4.1. Princípios de salvamento aquático. 4.2. Segurança do profissional e da vítima. 4.3. Finalidades e utilização segura dos equipamentos de salvamento, conforme protocolos profissionais. 5. Primeiros socorros. 5.1. Avaliação inicial: princípios. 5.2. Reconhecimento de situações de emergência. 5.3. Princípios de suporte básico de vida. 5.4. Acionamento e apoio aos serviços especializados. 6. Organização do serviço. 6.1. Inspeção e conservação dos equipamentos. 6.2. Comunicação de ocorrências. 6.3. Registros.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "servicos_gerais"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 46,
+      "nome": "Técnico Agrícola",
+      "nivel": "tecnico",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 3.328,50",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Técnico na Área e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Agricultura. 1.1. Solos, fertilidade e conservação. 1.2. Planejamento e implantação de culturas. 1.3. Sementes e mudas. 1.4. Tratos culturais e manejo. 1.5. Agricultura sustentável. 2. Fitossanidade. 2.1. Pragas, doenças e plantas daninhas. 2.2. Identificação de sinais e danos. 2.3. Manejo integrado. 2.4. Prevenção e controle sob a perspectiva técnica, ambiental e de segurança. 3. Produção animal. 3.1. Sistemas de criação. 3.2. Alimentação e pastagens. 3.3. Instalações rurais. 3.4. Sanidade e bem-estar animal. 4. Mecanização, irrigação e recursos hídricos. 4.1. Máquinas, equipamentos e implementos agrícolas: fundamentos. 4.2. Manutenção preventiva e segurança. 4.3. Irrigação e drenagem: princípios. 4.4. Conservação de água e solo. 5. Agroindústria e pós-colheita. 5.1. Armazenamento e conservação de produtos agropecuários. 5.2. Qualidade e higiene. 5.3. Perdas pós-colheita. 5.4. Noções de agroindústria. 6. Extensão e desenvolvimento rural. 6.1. Assistência técnica e extensão rural. 6.2. Agricultura familiar. 6.3. Associativismo e cooperativismo. 6.4. Desenvolvimento rural sustentável. 6.5. Fomento à produção agropecuária. 7. Legislação profissional. 7.1. Lei Federal nº 5.524/1968, nos aspectos pertinentes ao exercício profissional. 7.2. Decreto Federal nº 90.922/1985 e alterações, nos aspectos pertinentes às atribuições do Técnico Agrícola.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "operacional",
+      "profissoes": [
+        "tecnico_agricola"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 47,
+      "nome": "Técnico em Agrimensura",
+      "nivel": "tecnico",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 3.328,50",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Técnico em Agrimensura e registro no"
+      ],
+      "especificos": "1. Topografia. 1.1. Levantamentos topográficos. 1.2. Distâncias e ângulos. 1.3. Rumos e azimutes. 1.4. Coordenadas. 2. Planimetria e altimetria. 2.1. Cálculo de áreas. 2.2. Nivelamento. 2.3. Cotas e desníveis. 2.4. Perfis. 2.5. Declividades. 2.6. Curvas de nível. 3. Levantamentos e locações. 3.1. Levantamentos planimétricos, altimétricos e planialtimétricos. 3.2. Locação de pontos e alinhamentos. 3.3. Demarcação de áreas. 3.4. Levantamentos cadastrais. 4. Instrumentos e equipamentos. 4.1. Níveis, teodolitos e estação total. 4.2. Receptores GNSS. 4.3. Conservação e verificação dos equipamentos. 5. Georreferenciamento e cartografia – fundamentos. 5.1. Sistemas de coordenadas. 5.2. Sistema UTM. 5.3. SIRGAS2000. 5.4. Escalas e representação cartográfica. 6. Desenho e documentação topográfica. 6.1. Croquis e plantas. 6.2. Desenho topográfico e CAD. 6.3. Registros de campo. 6.4. Conferência de levantamentos e desenhos. 7. Parcelamento, cadastro e legislação. 7.1. Lotes, quadras, glebas, divisas e confrontações. 7.2. Lei Federal nº 6.766/1979 – Parcelamento do Solo Urbano, nos aspectos pertinentes. 7.3. Lei Federal nº 5.524/1968 e Decreto Federal nº 90.922/1985 e alterações, nos aspectos pertinentes ao exercício profissional.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "engenharia_civil"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 48,
+      "nome": "Técnico em Contabilidade",
+      "nivel": "tecnico",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 3.328,50",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Técnico em Contabilidade e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Contabilidade Aplicada ao Setor Público. 1.1. Patrimônio público. 1.2. Atos e fatos contábeis. 1.3. Registros. 1.4. Variações patrimoniais. 2. Orçamento público. 2.1. Princípios orçamentários. 2.2. Plano Plurianual – PPA. 2.3. Lei de Diretrizes Orçamentárias – LDO. 2.4. Lei Orçamentária Anual – LOA. 2.5. Créditos adicionais. 2.6. Execução orçamentária. 3. Receita e despesa públicas. 3.1. Conceitos e classificações. 3.2. Estágios da receita e da despesa. 3.3. Empenho, liquidação e pagamento. 3.4. Restos a pagar. 4. Plano de Contas Aplicado ao Setor Público – PCASP. 4.1. Estrutura e finalidade. 4.2. Registros orçamentários, patrimoniais e de controle. 5. Demonstrações contábeis aplicadas ao setor público. 5.1. Balanço Orçamentário. 5.2. Balanço Financeiro. 5.3. Balanço Patrimonial. 5.4. Demonstração das Variações Patrimoniais. 6. Execução e controle financeiro. 6.1. Conciliação bancária. 6.2. Controle de recursos. 6.3. Prestação de contas. 6.4. Controle interno e responsabilidade fiscal. 7. Legislação e normas aplicáveis. 7.1. Lei Federal nº 4.320/1964. 7.2. Lei Complementar Federal nº 101/2000 – Lei de Responsabilidade Fiscal. 7.3. Manual de Contabilidade Aplicada ao Setor Público – MCASP vigente. 7.4. Plano de Contas Aplicado ao Setor Público – PCASP vigente.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "contabilidade"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 49,
+      "nome": "Técnico em Edificações",
+      "nivel": "tecnico",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 3.328,50",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Técnico em Edificações e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Desenho técnico e arquitetônico. 1.1. Escalas e cotas. 1.2. Plantas, cortes e fachadas. 1.3. Implantação e detalhes construtivos. 2. Materiais e tecnologia das construções. 2.1. Materiais de construção e suas aplicações. 2.2. Fundações e estruturas: noções. 2.3. Alvenarias, coberturas, revestimentos e acabamentos. 3. Instalações prediais – noções. 3.1. Instalações hidráulicas. 3.2. Instalações sanitárias. 3.3. Instalações elétricas. 3.4. Compatibilização básica de projetos. 4. Orçamento e planejamento de obras. 4.1. Levantamento de quantitativos. 4.2. Custos e planilhas orçamentárias. 4.3. Cronograma físico-financeiro: noções. 5. Execução e fiscalização. 5.1. Projetos e especificações. 5.2. Acompanhamento da execução. 5.3. Medições. 5.4. Controle de qualidade. 5.5. Registros e identificação de desconformidades. 6. Topografia, acessibilidade e CAD. 6.1. Cotas, níveis, declividades e locação: fundamentos. 6.2. Princípios de acessibilidade em edificações e espaços urbanos. 6.3. Desenho assistido por computador aplicado a edificações. 7. Segurança, legislação e normas. 7.1. NR-18 – Segurança e Saúde no Trabalho na Indústria da Construção, nos aspectos pertinentes. 7.2. Lei Federal nº 5.524/1968. 7.3. Decreto Federal nº 90.922/1985 e alterações. 7.4. Lei Federal nº 13.146/2015 – Lei Brasileira de Inclusão da Pessoa com Deficiência, nos aspectos relativos à acessibilidade. 7.5. Lei Complementar Municipal nº 31/2010, de Birigui/SP e alterações – Código de Obras e Edificações, nos aspectos pertinentes ao cargo.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "engenharia_civil",
+        "fiscal_obras"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 50,
+      "nome": "Técnico em Enfermagem",
+      "nivel": "tecnico",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 3.328,50",
+      "carga": "30 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Técnico em Enfermagem e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Sistema Único de Saúde – SUS. 1.1. Princípios e diretrizes. 1.2. Organização, funcionamento e níveis de atenção. 1.3. Políticas de humanização. 1.4. Redes de Atenção à Saúde. 1.5. Participação e controle social. 1.6. Ações de promoção, prevenção e recuperação da saúde. 2. Fundamentos de enfermagem. 2.1. Cuidados básicos de enfermagem. 2.2. Higiene, conforto e segurança do paciente. 2.3. Sinais vitais. 2.4. Avaliação e observação do paciente. 2.5. Registros e anotações de enfermagem. 2.6. Posições e mobilização do paciente. 2.7. Prevenção de lesões e cuidados com a pele. 3. Assistência de enfermagem. 3.1. Assistência nos diferentes ciclos de vida. 3.2. Saúde da criança, do adolescente, da mulher, do adulto e da pessoa idosa. 3.3. Cuidados de enfermagem nas condições de saúde mais frequentes. 3.4. Cuidados no período pré e pós-operatório. 3.5. Cuidados com pacientes em diferentes níveis de dependência. 3.6. Promoção da saúde e prevenção de agravos. 4. Medicamentos, imunização e processamento de materiais. 4.1. Princípios de segurança na administração de medicamentos. 4.2. Vias e técnicas de administração. 4.3. Cálculo, diluição e conservação de medicamentos. 4.4. Segurança no preparo e administração de medicamentos. 4.5. Imunização, calendário vacinal e conservação de imunobiológicos. 4.6. Sala de vacinação e procedimentos básicos de imunização. 4.7. Limpeza, desinfecção e esterilização de materiais. 4.8. Processamento, acondicionamento e armazenamento de materiais. 5. Biossegurança e segurança do paciente. 5.1. Higienização das mãos. 5.2. Precauções padrão e específicas. 5.3. Equipamentos de proteção individual e coletiva. 5.4. Prevenção e controle de infecções relacionadas à assistência à saúde. 5.5. Gerenciamento e descarte de resíduos dos serviços de saúde. 5.6. Segurança do paciente e prevenção de eventos adversos. 5.7. Identificação e comunicação de riscos assistenciais. 6. Vigilância em Saúde. 6.1. Doenças transmissíveis. 6.2. Prevenção e controle de doenças e agravos. 6.3. Vigilância epidemiológica. 6.4. Notificação compulsória. 6.5. Medidas de prevenção e controle de surtos e doenças transmissíveis. 7. Urgência e emergência. 7.1. Reconhecimento das situações de urgência e emergência. 7.2. Avaliação inicial e identificação de sinais de gravidade. 7.3. Princípios de suporte básico de vida. 7.4. Atendimento inicial nas principais situações de emergência. 7.5. Primeiros cuidados em traumas, hemorragias, queimaduras, intoxicações e alterações clínicas agudas. 7.6. Atuação do Técnico em Enfermagem dentro de suas competências profissionais. 8. Legislação e ética profissional. 8.1. Lei Federal nº 7.498/1986 – regulamentação do exercício da Enfermagem. 8.2. Decreto Federal nº 94.406/1987. 8.3. Código de Ética dos Profissionais de Enfermagem. 8.4. Atribuições e responsabilidades do Técnico em Enfermagem. 8.5. Direitos, deveres, proibições e responsabilidades profissionais. 8.6. Sigilo profissional e proteção das informações do paciente.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "tecnico_enfermagem"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 51,
+      "nome": "Técnico em Enfermagem ESF",
+      "nivel": "tecnico",
+      "vagas": 11,
+      "vagasTexto": "11 (10 AC + 1 PcD)",
+      "salario": "R$ 4.430,24",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Técnico em Enfermagem e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. SUS, Atenção Primária e Estratégia Saúde da Família. 1.1. Princípios e diretrizes do SUS. 1.2. Atenção Primária à Saúde. 1.3. Política Nacional de Atenção Básica – PNAB. 1.4. Estratégia Saúde da Família. 1.5. Atributos e organização da Atenção Primária. 1.6. Redes de Atenção à Saúde. 2. Território e processo de trabalho. 2.1. Territorialização e população adscrita. 2.2. Cadastramento e atualização de informações. 2.3. Planejamento e organização das ações. 2.4. Trabalho em equipe multiprofissional. 2.5. Acompanhamento da população do território. 2.6. Integração entre os profissionais da equipe de saúde. 3. Assistência de enfermagem na Atenção Primária. 3.1. Assistência nos diferentes ciclos de vida. 3.2. Acompanhamento de crianças, adolescentes, mulheres, adultos e pessoas idosas. 3.3. Condições crônicas prioritárias. 3.4. Acompanhamento de grupos prioritários. 3.5. Procedimentos e cuidados de enfermagem no âmbito da Atenção Primária. 3.6. Atuação do Técnico em Enfermagem dentro de suas competências profissionais e sob supervisão do enfermeiro. 4. Promoção da saúde, prevenção e imunização. 4.1. Educação em saúde. 4.2. Promoção de hábitos saudáveis. 4.3. Prevenção de doenças e agravos. 4.4. imunização e calendário vacinal. 4.5. conservação e manejo de imunobiológicos. 4.6. ações de prevenção e controle de doenças transmissíveis. 5. Vigilância em Saúde. 5.1. Vigilância epidemiológica. 5.2. Busca ativa. 5.3. Doenças e agravos de notificação compulsória. 5.4. Investigação e acompanhamento de situações de risco. 5.5. Integração entre Atenção Primária e Vigilância em Saúde. 6. Atenção domiciliar e humanização. 6.1. Visita e atenção domiciliar. 6.2. Avaliação das necessidades de saúde no domicílio. 6.3. acolhimento e escuta qualificada. 6.4. vínculo e responsabilização pelo cuidado. 6.5. continuidade e coordenação do cuidado. 6.6. Orientação de usuários, familiares e cuidadores. 7. Informação e organização da assistência. 7.1. Registros e prontuários. 7.2. Sistemas de informação da Atenção Primária. 7.3. Indicadores de saúde. 7.4. Organização dos fluxos assistenciais. 7.5. Referência e contrarreferência. 7.6. Organização da assistência no âmbito da Rede de Atenção à Saúde. 8. Biossegurança, ética e legislação profissional. 8.1. Segurança do paciente e prevenção de infecções. 8.2. Medidas de biossegurança. 8.3. Lei Federal nº 8.080/1990. 8.4. Lei Federal nº 8.142/1990. 8.5. Lei Federal nº 7.498/1986. 8.6. Decreto Federal nº 94.406/1987. 8.7. Resolução Cofen nº 564/2017 – Código de Ética dos Profissionais de Enfermagem.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "tecnico_enfermagem"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 52,
+      "nome": "Técnico em Farmácia",
+      "nivel": "tecnico",
+      "vagas": 4,
+      "vagasTexto": "04 (3 AC + 1 PcD)",
+      "salario": "R$ 3.328,50",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Técnico em Farmácia e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Assistência farmacêutica. 1.1. Conceitos e ciclo da assistência farmacêutica. 1.2. Uso racional de medicamentos. 1.3. Atuação do Técnico em Farmácia sob supervisão do farmacêutico. 2. Recebimento e armazenamento. 2.1. Conferência. 2.2. Acondicionamento. 2.3. Conservação. 2.4. Controle de validade. 2.5. Organização do estoque. 3. Gestão de estoques. 3.1. Entradas e saídas. 3.2. Reposição. 3.3. Inventário. 3.4. Rastreabilidade. 3.5. Registros e sistemas de controle. 4. Prescrição e dispensação – atividades auxiliares. 4.1. Elementos básicos da prescrição. 4.2. Conferência dentro das atribuições do cargo. 4.3. Identificação de inconsistências e encaminhamento ao farmacêutico. 4.4. Dispensação sob supervisão profissional. 5. Medicamentos. 5.1. Formas farmacêuticas. 5.2. Medicamentos de referência, genéricos e similares. 5.3. Individualização, acondicionamento e identificação. 5.4. Prevenção de erros relacionados a medicamentos. 6. Medicamentos sujeitos a controle especial – noções. 6.1. Controle documental. 6.2. Guarda e registros conforme legislação. 6.3. Responsabilidade e supervisão farmacêutica. 7. SUS e legislação aplicável. 7.1. Assistência farmacêutica no SUS. 7.2. Lei Federal nº 8.080/1990, nos aspectos pertinentes à assistência farmacêutica. 7.3. Lei Federal nº 13.021/2014, nos aspectos pertinentes ao funcionamento dos estabelecimentos farmacêuticos e à responsabilidade técnica. 7.4. Legislação sanitária federal aplicável às atividades do cargo.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "farmacia_tecnico"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 53,
+      "nome": "Técnico em Informática",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 3.328,50",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Técnico em Informática"
+      ],
+      "especificos": "1. Hardware e periféricos. 1.1. Componentes de computadores. 1.2. Periféricos de entrada e saída. 1.3. Dispositivos de armazenamento. 1.4. Instalação e configuração de equipamentos. 1.5. Identificação e diagnóstico de falhas. 1.6. Manutenção preventiva e corretiva. 2. Sistemas operacionais. 2.1. Windows e Linux. fundamentos. 2.2. Arquivos, pastas e diretórios. 2.3. Instalação e configuração de aplicativos. 2.4. Usuários e permissões. 2.5. Configurações básicas do sistema. 2.6. Atualização e manutenção do sistema operacional. 3. Redes de computadores. 3.1. Conceitos básicos de redes. 3.2. Redes locais e sem fio. 3.3. Conexão de computadores e dispositivos à rede. 3.4. Noções de endereçamento IP. 3.5. Equipamentos de rede, como switches, roteadores e pontos de acesso. 3.6. Compartilhamento de recursos. 3.7. Identificação e solução de problemas básicos de conectividade. 4. Segurança da informação. 4.1. Princípios básicos de segurança da informação. 4.2. Controle de acesso e senhas. 4.3. Vírus, malware e outras ameaças. 4.4. Mecanismos básicos de proteção. 4.5. Atualizações de segurança. 4.6. Cópia de segurança e recuperação de dados. 4.7. Cuidados no uso de computadores, redes e dispositivos. 5. Suporte técnico ao usuário. 5.1. Atendimento e registro de solicitações. 5.2. Identificação e diagnóstico de problemas. 5.3. Instalação e configuração de equipamentos e aplicativos. 5.4. Solução e encaminhamento de problemas técnicos. 5.5. Orientação aos usuários quanto ao uso dos recursos tecnológicos. 5.6. Documentação de procedimentos e soluções. 5.7. Manutenção e suporte aos equipamentos de informática. 6. Aplicativos e ferramentas de informática. 6.1. Editores de texto. 6.2. Planilhas eletrônicas. 6.3. Apresentações. 6.4. Correio eletrônico. 6.5. Internet e navegadores. 6.6. Organização, armazenamento e compartilhamento de arquivos. 6.7. Ferramentas de comunicação e colaboração. 7. Sistemas e recursos tecnológicos. 7.1. Sistemas e plataformas institucionais. 7.2. Instalação, configuração e atualização de programas. 7.3. Impressão e digitalização de documentos. 7.4. Compartilhamento de arquivos e recursos. 7.5. Identificação de falhas em sistemas e equipamentos. 7.6. Procedimentos básicos para manutenção e continuidade dos serviços de informática. 8. Legislação e proteção de dados. 8.1. Lei Federal nº 13.709/2018 – Lei Geral de Proteção de Dados Pessoais (LGPD), nos aspectos pertinentes às atividades do cargo. 8.2. Lei Federal nº 12.965/2014 – Marco Civil da Internet, nos aspectos pertinentes às atividades do cargo.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "ti"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 54,
+      "nome": "Técnico em Nutrição",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 3.328,50",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Técnico em Nutrição e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Fundamentos de alimentação e nutrição. 1.1. Nutrientes e suas funções. 1.2. Grupos alimentares. 1.3. Alimentação adequada e saudável. 1.4. Necessidades nutricionais nos diferentes ciclos de vida: noções. 2. Técnica dietética. 2.1. Características dos alimentos. 2.2. Pré-preparo e preparo. 2.3. Porcionamento. 2.4. Per capita. 2.5. Ficha técnica de preparação: conceitos. 3. Planejamento de cardápios. 3.1. Variedade e adequação. 3.2. Hábitos alimentares e sazonalidade. 3.3. Planejamento e análise de cardápios sob supervisão do nutricionista. 4. Alimentação escolar. 4.1. Programa Nacional de Alimentação Escolar – PNAE. 4.2. Alimentação adequada e saudável no ambiente escolar. 4.3. Educação alimentar e nutricional. 5. Boas práticas e segurança dos alimentos. 5.1. Higiene pessoal, ambiental, dos equipamentos e utensílios. 5.2. Contaminação dos alimentos. 5.3. Conservação. 5.4. Prevenção de doenças transmitidas por alimentos. 6. Recebimento, armazenamento e produção. 6.1. Conferência de gêneros alimentícios. 6.2. Organização e controle do estoque. 6.3. Organização das unidades de alimentação. 6.4. Supervisão das condições de higiene e das atividades relacionadas à produção e distribuição das refeições. 7. Legislação e normas aplicáveis. 7.1. Lei Federal nº 11.947/2009, nos aspectos relativos à alimentação escolar. 7.2. Resolução CD/FNDE nº 6/2020 e alterações – Programa Nacional de Alimentação Escolar – PNAE. 7.3. Normas sanitárias aplicáveis às boas práticas nos serviços de alimentação, nos aspectos pertinentes ao cargo.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "nutricao"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 55,
+      "nome": "Técnico em Segurança do Trabalho",
+      "nivel": "tecnico",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 3.328,50",
+      "carga": "40 h/s",
+      "taxa": "R$ 56,00",
+      "requisitos": [
+        "Ensino Médio Técnico em Segurança do Trabalho e registro no MTE"
+      ],
+      "especificos": "1. Gerenciamento de riscos ocupacionais. 1.1. Perigo e risco. 1.2. Agentes físicos, químicos e biológicos. 1.3. Riscos ergonômicos e de acidentes. 1.4. Gerenciamento de Riscos Ocupacionais – GRO e Programa de Gerenciamento de Riscos – PGR. 1.5. Hierarquia das medidas de prevenção. 2. Acidentes e doenças relacionadas ao trabalho. 2.1. Conceitos e fatores causais. 2.2. Investigação e análise de acidentes. 2.3. Medidas preventivas e corretivas. 2.4. Comunicação de Acidente de Trabalho – CAT. 2.5. Indicadores e estatísticas: noções. 3. Proteção e prevenção. 3.1. Equipamentos de Proteção Individual – EPI e Equipamentos de Proteção Coletiva – EPC. 3.2. Comissão Interna de Prevenção de Acidentes e de Assédio – CIPA. 3.3. Programa de Controle Médico de Saúde Ocupacional – PCMSO. 3.4. Ergonomia. 3.5. Sinalização e prevenção de incêndios. 3.6. Princípios de resposta a emergências. 4. Segurança nos ambientes municipais. 4.1. Máquinas e equipamentos. 4.2. Instalações e serviços em eletricidade. 4.3. Construção civil. 4.4. Serviços de saúde. 4.5. Espaços confinados. 4.6. Trabalho em altura. 4.7. Limpeza urbana e manejo de resíduos, quanto aos princípios de prevenção. 5. Gestão de Segurança e Saúde no Trabalho. 5.1. Inspeções de segurança. 5.2. Treinamentos e ações educativas. 5.3. Documentação, registros e relatórios. 5.4. Segurança nas atividades de empresas contratadas. 5.5. Gestão de resíduos e interface com a proteção ambiental. 6. Legislação e Normas Regulamentadoras. 6.1. Legislação federal de Segurança e Saúde no Trabalho, nos aspectos pertinentes às atribuições do cargo. 6.2. NR-1 – Disposições Gerais e Gerenciamento de Riscos Ocupacionais. 6.3. NR-4 – Serviços Especializados em Segurança e Medicina do Trabalho. 6.4. NR-5 – Comissão Interna de Prevenção de Acidentes e de Assédio. 6.5. NR-6 – Equipamento de Proteção Individual. 6.6. NR-7 – Programa de Controle Médico de Saúde Ocupacional. 6.7. NR-9 – Avaliação e Controle das Exposições Ocupacionais a Agentes Físicos, Químicos e Biológicos. 6.8. NR-10 – Segurança em Instalações e Serviços em Eletricidade. 6.9. NR-12 – Segurança no Trabalho em Máquinas e Equipamentos. 6.10. NR-15 – Atividades e Operações Insalubres. 6.11. NR-16 – Atividades e Operações Perigosas. 6.12. NR-17 – Ergonomia. 6.13. NR-18 – Segurança e Saúde no Trabalho na Indústria da Construção. 6.14. NR-23 – Proteção contra Incêndios. 6.15. NR-24 – Condições Sanitárias e de Conforto nos Locais de Trabalho. 6.16. NR-26 – Sinalização de Segurança. 6.17. NR-32 – Segurança e Saúde no Trabalho em Serviços de Saúde. 6.18. NR-33 – Segurança e Saúde nos Trabalhos em Espaços Confinados. 6.19. NR-35 – Trabalho em Altura. 6.20. NR-38 – Segurança e Saúde no Trabalho nas Atividades de Limpeza Urbana e Manejo de Resíduos Sólidos.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 56,
+      "nome": "Acupunturista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 4.873,26",
+      "carga": "30 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior na Área de Saúde, com Certificado de Especialista em Acupuntura, reconhecido pelos respectivos conselhos"
+      ],
+      "especificos": "1. Fundamentos da Medicina Tradicional Chinesa – MTC. 1.1. Princípios e bases conceituais da MTC. 1.2. Yin e Yang. Cinco Movimentos. Substâncias fundamentais. Zang-Fu. 1.3. Meridianos e colaterais. Pontos de acupuntura e suas classificações. 1.4. Etiologia e padrões de desequilíbrio segundo a MTC. 2. Avaliação em acupuntura. 2.1. Anamnese e avaliação do paciente. 2.2. Métodos tradicionais de avaliação e identificação de padrões energéticos. 2.3. Relações entre sinais, sintomas e sistemas funcionais na MTC. 2.4. Indicações, contraindicações, precauções e encaminhamento multiprofissional. 3. Princípios terapêuticos da acupuntura. 3.1. Critérios de seleção e combinação de pontos. 3.2. Princípios de tonificação, sedação, harmonização e regularização energética. 3.3. Microssistemas e recursos complementares da MTC. 3.4. Técnicas corporais associadas e seus fundamentos. 4. Bases biomédicas aplicadas. 4.1. Anatomia e fisiologia relacionadas à prática profissional. 4.2. Sistemas musculoesquelético, neurológico, cardiovascular, respiratório e digestório. 4.3. Dor. Inflamação. Biomecânica e alterações funcionais. 5. Biossegurança e segurança do paciente. 5.1. Prevenção e controle de infecções. Assepsia e higiene. 5.2. Gerenciamento seguro de materiais utilizados na assistência. 5.3. Eventos adversos, prevenção de riscos e segurança do paciente. 6. Acupuntura no SUS e atuação profissional. 6.1. Práticas Integrativas e Complementares em Saúde. 6.2. Política Nacional de Práticas Integrativas e Complementares – PNPIC. 6.3. Acupuntura na atenção à saúde e integração multiprofissional. 6.4. Ética, prontuário, sigilo e responsabilidade profissional. 6.5. Lei Federal nº 8.080/1990. Portaria GM/MS nº 971/2006 e consolidação normativa pertinente.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "fisioterapia"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 57,
+      "nome": "Analista de Tecnologia da Informação",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 4.873,26",
+      "carga": "40 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior na área de Informática ou Tecnologia"
+      ],
+      "especificos": "1. Governança e gestão de Tecnologia da Informação. 1.1. Governança e gestão de TI. Planejamento estratégico de TI. 1.2. Plano Diretor de Tecnologia da Informação – PDTI. 1.3. Gestão de serviços de TI. Incidentes, problemas, mudanças e níveis de serviço. 1.4. Gestão de projetos e métodos ágeis. Scrum e Kanban. 2. Infraestrutura e sistemas operacionais. 2.1. Arquitetura de computadores. Servidores físicos e virtuais. 2.2. Virtualização e computação em nuvem. 2.3. Sistemas operacionais Windows e Linux. Administração e serviços essenciais. 2.4. Armazenamento, disponibilidade, desempenho, backup e recuperação de dados. 3. Redes de computadores. 3.1. Modelos OSI e TCP/IP. 3.2. IPv4 e IPv6. Sub-redes. Roteamento. 3.3. LAN, WLAN e WAN. 3.4. DNS, DHCP, HTTP/HTTPS e serviços fundamentais de rede. 3.5. Equipamentos e monitoramento de redes. 4. Desenvolvimento de sistemas e bancos de dados. 4.1. Engenharia de software. Levantamento e análise de requisitos. 4.2. Ciclo de vida, modelagem, testes, implantação, manutenção e documentação. 4.3. Programação orientada a objetos. APIs e integração entre sistemas. 4.4. Bancos de dados relacionais. Modelagem. SQL. Transações, integridade e índices. 5. Segurança da informação. 5.1. Confidencialidade, integridade, disponibilidade, autenticidade e não repúdio. 5.2. Gestão de identidades e controle de acesso. 5.3. Criptografia, certificados digitais e autenticação. 5.4. Vulnerabilidades, ameaças, códigos maliciosos e incidentes de segurança. 5.5. Firewall, proteção de endpoints, logs, monitoramento, continuidade e recuperação. 6. Contratações e gestão de TI na Administração Pública. 6.1. Planejamento das contratações de tecnologia. 6.2. Estudo Técnico Preliminar, Termo de Referência e especificação técnica. 6.3. Gestão e fiscalização de contratos de TI. 6.4. Lei Federal nº 14.133/2021, nos aspectos aplicáveis às contratações de tecnologia. 7. Proteção de dados e governo digital. 7.1. Lei Federal nº 13.709/2018 – LGPD. 7.2. Tratamento de dados pessoais pelo Poder Público. Segurança e governança de dados. 7.3. Lei Federal nº 12.527/2011 – Lei de Acesso à Informação. 7.4. Lei Federal nº 14.129/2021 – Governo Digital, nos aspectos pertinentes.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "ti"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 58,
+      "nome": "Arquiteto",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 4.873,26",
+      "carga": "30 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Arquitetura e Urbanismo e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Projeto de arquitetura. 1.1. Metodologia e etapas do projeto arquitetônico. Programa de necessidades. Estudos preliminares, anteprojeto, projeto legal e executivo. 1.2. Representação gráfica. Plantas, cortes, fachadas, detalhes, escalas, cotagem e convenções. 1.3. Conforto ambiental. Iluminação, ventilação, insolação, acústica e eficiência energética. 2. Tecnologia das edificações. 2.1. Sistemas e técnicas construtivas. 2.2. Materiais de construção e especificações. 2.3. Sistemas estruturais e instalações prediais: fundamentos e compatibilização. 2.4. Manutenção, conservação e reformas. 3. Planejamento, orçamento e fiscalização de obras. 3.1. Levantamento quantitativo e especificações técnicas. 3.2. Orçamento, composição de custos, cronograma e planejamento. 3.3. Fiscalização, medição, recebimento e acompanhamento. 3.4. Vistorias, perícias, laudos e pareceres técnicos. 4. Urbanismo e planejamento urbano. 4.1. Parcelamento, uso e ocupação do solo. 4.2. Planejamento urbano e desenvolvimento municipal. 4.3. Mobilidade, infraestrutura e equipamentos urbanos. 4.4. Estatuto da Cidade e instrumentos da política urbana. 5. Paisagismo, ambiente e patrimônio. 5.1. Princípios de paisagismo e espaços livres urbanos. 5.2. Áreas verdes, vegetação e integração entre paisagem e ambiente construído. 5.3. Sustentabilidade aplicada à arquitetura e ao urbanismo. 5.4. Noções de preservação do patrimônio cultural. 6. Acessibilidade e segurança das edificações. 6.1. Desenho universal e acessibilidade. 6.2. ABNT NBR 9050 vigente e legislação de acessibilidade. 6.3. Noções de segurança contra incêndio e pânico aplicáveis aos projetos. 7. Legislação profissional e urbanística. 7.1. Lei Federal nº 10.257/2001 – Estatuto da Cidade. 7.2. Lei Federal nº 6.766/1979 – Parcelamento do Solo Urbano. 7.3. Lei Federal nº 12.378/2010. 7.4. Plano Diretor, legislação de uso e ocupação do solo e Código de Obras vigentes do Município de Birigui.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "arquitetura"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 59,
+      "nome": "Assistente Social",
+      "nivel": "superior",
+      "vagas": 4,
+      "vagasTexto": "04 (3 AC + 1 PcD)",
+      "salario": "R$ 4.873,26",
+      "carga": "30 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Serviço Social e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Serviço Social: fundamentos e exercício profissional. 1.1. Fundamentos históricos, teórico-metodológicos, éticopolíticos e técnico-operativos. 1.2. Questão social e políticas sociais. 1.3. Instrumentalidade e dimensões do trabalho profissional. 1.4. Projeto ético-político do Serviço Social. 2. Trabalho profissional do Assistente Social. 2.1. Estudo social e socioeconômico. Entrevista e visita domiciliar. 2.2. Relatório, laudo, parecer e registros técnicos. 2.3. Acolhida, escuta qualificada, orientação e encaminhamento. 2.4. Trabalho com indivíduos, famílias, grupos e comunidades. Trabalho interdisciplinar e intersetorial. 3. Política de Assistência Social e SUAS. 3.1. Lei Orgânica da Assistência Social – LOAS. 3.2. Sistema Único de Assistência Social – SUAS. 3.3. Proteção Social Básica e Proteção Social Especial. 3.4. CRAS, CREAS, serviços, programas, projetos e benefícios. 3.5. Vigilância socioassistencial, território, vulnerabilidade e risco social. 3.6. Tipificação Nacional dos Serviços Socioassistenciais. 4. Planejamento e gestão social. 4.1. Planejamento, elaboração, execução, monitoramento e avaliação de planos, programas e projetos. 4.2. Diagnóstico e indicadores sociais. 4.3. PIA e PAF. Registros, prontuários e sistemas de informação. 5. Direitos sociais e proteção de públicos específicos. 5.1. Direitos da criança e do adolescente. 5.2. Direitos da pessoa idosa. 5.3. Direitos da pessoa com deficiência. 5.4. Violência, negligência, abandono e outras violações de direitos. Rede de proteção. 6. Ética e legislação profissional. 6.1. Lei Federal nº 8.662/1993. 6.2. Código de Ética Profissional do Assistente Social vigente. 6.3. Sigilo profissional, autonomia, responsabilidades e relações institucionais. 7. Legislação socioassistencial essencial. 7.1. Constituição Federal de 1988: Seguridade Social e Assistência Social. 7.2. Lei Federal nº 8.742/1993 – LOAS. 7.3. Lei Federal nº 8.069/1990 – ECA. 7.4. Lei Federal nº 10.741/2003 – Estatuto da Pessoa Idosa. 7.5. Lei Federal nº 13.146/2015 – LBI. 7.6. Resolução CNAS nº 109/2009.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "social_juridico",
+      "profissoes": [
+        "servico_social"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 60,
+      "nome": "Assistente Social Educacional",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 4.873,26",
+      "carga": "30 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Serviço Social e registro no"
+      ],
+      "especificos": "1. Serviço Social e Educação. 1.1. Inserção do Serviço Social na política educacional. 1.2. Educação como direito social. Acesso, permanência, participação e aprendizagem. 1.3. Questão social e suas expressões no cotidiano escolar. 1.4. Atribuições e especificidades do Assistente Social na educação básica. 2. Atuação profissional no contexto escolar. 2.1. Acolhida, escuta qualificada, orientação e acompanhamento de estudantes e famílias. 2.2. Estudo social, entrevista, visita domiciliar e institucional. 2.3. Relatórios, pareceres, registros técnicos e planos de acompanhamento. 2.4. Participação no Projeto Político-Pedagógico e espaços coletivos da escola. 3. Família, escola, território e rede de proteção. 3.1. Relação escola-família-comunidade. 3.2. Trabalho interdisciplinar e intersetorial. 3.3. Articulação entre Educação, Assistência Social, Saúde, Direitos Humanos e Sistema de Garantia de Direitos. 3.4. Conselho Tutelar, CRAS, CREAS e demais serviços da rede. 4. Inclusão, vulnerabilidade e proteção social na escola. 4.1. Inclusão escolar e acessibilidade. 4.2. Vulnerabilidade, risco social e violações de direitos. 4.3. Violência, negligência e discriminação no contexto escolar. 4.4. Busca ativa, prevenção da evasão e fortalecimento de vínculos escolares. 5. Política educacional e proteção integral. 5.1. Constituição Federal: direito à educação. 5.2. Lei Federal nº 9.394/1996 – LDB. 5.3. Lei Federal nº 8.069/1990 – ECA. 5.4. Educação inclusiva e direitos das pessoas com deficiência. 6. Serviço Social, SUAS e interface com a Educação. 6.1. LOAS e organização básica do SUAS. 6.2. Proteção Social Básica e Especial. 6.3. Trabalho social com famílias. 6.4. Encaminhamento e acompanhamento pela rede socioassistencial. 7. Legislação e ética profissional. 7.1. Lei Federal nº 8.662/1993. 7.2. Código de Ética Profissional do Assistente Social vigente. 7.3. Lei Federal nº 13.935/2019. 7.4. Lei Federal nº 13.146/2015 – LBI.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "social_juridico",
+      "profissoes": [
+        "servico_social"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 61,
+      "nome": "Cirurgião-Dentista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 4.873,26",
+      "carga": "20 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Odontologia e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Saúde bucal e diagnóstico odontológico. 1.1. Anatomia, fisiologia e patologia aplicadas à Odontologia. 1.2. Anamnese, exame clínico, diagnóstico e planejamento. 1.3. Exames complementares e radiologia odontológica. 1.4. Principais alterações e doenças da cavidade bucal. 2. Prevenção e promoção da saúde bucal. 2.1. Epidemiologia das doenças bucais. 2.2. Cárie e doença periodontal: fatores de risco, prevenção e controle. 2.3. Educação em saúde e higiene bucal. 2.4. Promoção da saúde bucal individual e coletiva. 3. Clínica odontológica. 3.1. Dentística restauradora. 3.2. Periodontia. 3.3. Endodontia: fundamentos. 3.4. Cirurgia odontológica ambulatorial: princípios. 3.5. Urgências odontológicas. 3.6. Odontologia nos ciclos de vida e pessoas com necessidades específicas. 4. Farmacologia e terapêutica odontológica. 4.1. Princípios de farmacologia aplicados à Odontologia. 4.2. Classes terapêuticas de uso odontológico: indicações, contraindicações e precauções. 4.3. Interações medicamentosas e segurança na prescrição. 5. Biossegurança e segurança do paciente. 5.1. Prevenção e controle de infecções. 5.2. Limpeza, desinfecção e esterilização. 5.3. Equipamentos de proteção e gerenciamento de resíduos. 5.4. Prevenção de acidentes e eventos adversos. 6. Saúde Bucal no SUS. 6.1. Princípios e diretrizes do SUS. 6.2. Atenção Primária e Estratégia Saúde da Família. 6.3. Organização da atenção à saúde bucal. 6.4. Territorialização, vigilância, referência e contrarreferência. 7. Ética e legislação profissional. 7.1. Lei Federal nº 5.081/1966. 7.2. Código de Ética Odontológica vigente. 7.3. Prontuário, sigilo, responsabilidade profissional e relações com equipe e paciente.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "odontologia"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 62,
+      "nome": "Contador",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 4.873,26",
+      "carga": "40 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Ciências Contábeis e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Contabilidade Aplicada ao Setor Público. 1.1. Objeto, objetivos e campo de aplicação. 1.2. Patrimônio público. Ativos, passivos e patrimônio líquido. 1.3. Variações patrimoniais. 1.4. Regimes orçamentário e patrimonial. 1.5. Mensuração, reconhecimento e evidenciação. 2. Orçamento público. 2.1. Princípios e ciclo orçamentário. 2.2. PPA, LDO e LOA. 2.3. Classificações orçamentárias. 2.4. Créditos adicionais. 2.5. Programação e execução orçamentária. 3. Receita e despesa públicas. 3.1. Conceito, classificação e estágios da receita. 3.2. Conceito, classificação e estágios da despesa. 3.3. Empenho, liquidação e pagamento. 3.4. Restos a pagar. Despesas de exercícios anteriores. Suprimento de fundos. 3.5. Dívida pública e operações de crédito: noções. 4. Plano de Contas e registros contábeis. 4.1. PCASP. 4.2. Natureza da informação orçamentária, patrimonial e de controle. 4.3. Escrituração e lançamentos no setor público. 4.4. Procedimentos contábeis patrimoniais. 5. Demonstrações Contábeis Aplicadas ao Setor Público. 5.1. Balanço Orçamentário. 5.2. Balanço Financeiro. 5.3. Balanço Patrimonial. 5.4. Demonstração das Variações Patrimoniais. 5.5. Demonstração dos Fluxos de Caixa e demais demonstrações exigíveis. 5.6. Notas explicativas, consolidação e análise. 6. Responsabilidade fiscal e controle. 6.1. Receita Corrente Líquida. 6.2. Despesa com pessoal. 6.3. Dívida e endividamento. 6.4. Renúncia de receita e geração de despesas. 6.5. Metas e riscos fiscais. 6.6. RREO e RGF. 6.7. Transparência, controle e prestação de contas. 7. Legislação e normas aplicáveis. 7.1. Lei Federal nº 4.320/1964. 7.2. Lei Complementar Federal nº 101/2000 – LRF. 7.3. MCASP e PCASP vigentes. 7.4. NBC TSP vigentes, nos aspectos pertinentes.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "contabilidade"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 63,
+      "nome": "Controlador Interno",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 4.873,26",
+      "carga": "40 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior Administração, Ciências Contábeis ou Direito"
+      ],
+      "especificos": "1. Administração Pública e controle. 1.1. Princípios da Administração Pública. 1.2. Administração direta e indireta. 1.3. Atos administrativos: conceitos, elementos, atributos, espécies, anulação e revogação. 1.4. Poderes e deveres administrativos. 1.5. Responsabilidade e prestação de contas. 2. Controle da Administração Pública. 2.1. Controle interno, externo e social. 2.2. Finalidades, competências e organização do sistema de controle interno. 2.3. Controle contábil, financeiro, orçamentário, operacional e patrimonial. 2.4. Constituição Federal: arts. 31 e 70 a 75. 2.5. Controle exercido pelos Tribunais de Contas. 3. Auditoria governamental. 3.1. Conceitos, objetivos e tipos de auditoria. 3.2. Planejamento, execução, evidências, achados e documentação. 3.3. Relatórios, recomendações e monitoramento. 3.4. Risco, materialidade e relevância. 3.5. Controles preventivos, detectivos e corretivos. 4. Orçamento e finanças públicas. 4.1. PPA, LDO e LOA. 4.2. Receita e despesa públicas. 4.3. Créditos adicionais. 4.4. Empenho, liquidação e pagamento. 4.5. Restos a pagar. 4.6. Fiscalização da execução orçamentária e financeira. 5. Responsabilidade fiscal. 5.1. Planejamento e transparência fiscal. 5.2. Receita Corrente Líquida. 5.3. Despesas com pessoal. 5.4. Dívida pública e operações de crédito. 5.5. Renúncia de receita e criação de despesas. 5.6. RREO e RGF. 5.7. Limites, controles e responsabilização. 6. Licitações, contratos e patrimônio. 6.1. Princípios e planejamento das contratações públicas. 6.2. Licitação, contratação direta e execução contratual. 6.3. Gestão e fiscalização dos contratos. 6.4. Controle dos bens e patrimônio público. 6.5. Controle interno aplicado às contratações. 7. Integridade, transparência e responsabilização. 7.1. Governança, gestão de riscos e controles internos. 7.2. Transparência e acesso à informação. 7.3. Improbidade administrativa. 7.4. Responsabilização de pessoas jurídicas por atos contra a Administração Pública. 8. Legislação essencial. 8.1. Constituição Federal, especialmente arts. 31, 37 e 70 a 75. 8.2. Lei Federal nº 4.320/1964. 8.3. Lei Complementar Federal nº 101/2000. 8.4. Lei Federal nº 14.133/2021. 8.5. Lei Federal nº 8.429/1992 e alterações. 8.6. Lei Federal nº 12.527/2011. 8.7. Lei Federal nº 12.846/2013.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "controle_interno"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 64,
+      "nome": "Enfermeiro",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 4.873,26",
+      "carga": "30 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Enfermagem e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. SUS e organização da atenção à saúde. 1.1. Princípios e diretrizes do SUS. 1.2. Organização, regionalização e Redes de Atenção à Saúde. 1.3. Atenção Primária, especializada e hospitalar. 1.4. Humanização e integralidade. 2. Processo e sistematização da assistência de enfermagem. 2.1. Processo de Enfermagem. 2.2. Coleta de dados, diagnóstico, planejamento, implementação e avaliação. 2.3. Registros e documentação. 2.4. Consulta de enfermagem. 3. Assistência de enfermagem nos ciclos de vida. 3.1. Saúde da criança e do adolescente. 3.2. Saúde da mulher, pré-natal e puerpério. 3.3. Saúde do adulto. 3.4. Saúde da pessoa idosa. 3.5. Condições agudas e crônicas prevalentes. 4. Vigilância e saúde coletiva. 4.1. Vigilância epidemiológica. 4.2. Doenças transmissíveis e agravos de interesse em saúde pública. 4.3. Notificação compulsória. 4.4. Imunização e rede de frio: princípios. 4.5. Promoção da saúde e prevenção. 5. Urgência, emergência e cuidados de maior complexidade. 5.1. Avaliação e reconhecimento de situações de urgência e emergência. 5.2. Princípios do suporte à vida no âmbito das competências profissionais. 5.3. Assistência ao paciente crítico. 5.4. Organização e prioridades do cuidado emergencial. 6. Segurança do paciente e controle de infecções. 6.1. Segurança do paciente e gerenciamento de riscos. 6.2. Prevenção e controle das infecções relacionadas à assistência. 6.3. Precauções e biossegurança. 6.4. Processamento de produtos para saúde: princípios. 7. Gestão em enfermagem. 7.1. Planejamento e organização do serviço. 7.2. Dimensionamento e supervisão da equipe: fundamentos. 7.3. Educação permanente. 7.4. Indicadores, qualidade e gerenciamento da assistência. 8. Ética e legislação profissional. 8.1. Lei Federal nº 7.498/1986. 8.2. Decreto Federal nº 94.406/1987. 8.3. Código de Ética dos Profissionais de Enfermagem vigente. 8.4. Responsabilidade, sigilo, registros e relações profissionais.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "enfermagem"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 65,
+      "nome": "Enfermeiro ESF",
+      "nivel": "superior",
+      "vagas": 11,
+      "vagasTexto": "11 (10 AC + 1 PcD)",
+      "salario": "R$ 6.486,36",
+      "carga": "40 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Enfermagem e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. SUS, Atenção Primária e Estratégia Saúde da Família. 1.1. Princípios e diretrizes do SUS. 1.2. Atenção Primária à Saúde – APS. 1.3. Estratégia Saúde da Família – ESF. 1.4. Política Nacional de Atenção Básica – PNAB. 1.5. Redes de Atenção à Saúde. 2. Territorialização e processo de trabalho na ESF. 2.1. Território, população adscrita e diagnóstico das necessidades. 2.2. Cadastro, estratificação de risco e planejamento. 2.3. Trabalho multiprofissional. 2.4. Acolhimento, vínculo, longitudinalidade e coordenação do cuidado. 3. Consulta e assistência de enfermagem na APS. 3.1. Processo e consulta de enfermagem. 3.2. Saúde da criança e do adolescente. 3.3. Saúde da mulher. Prénatal e puerpério. 3.4. Saúde do adulto e da pessoa idosa. 3.5. Hipertensão, diabetes e condições crônicas prioritárias. 3.6. Assistência conforme protocolos e competências. 4. Promoção da saúde e prevenção de agravos. 4.1. Educação em saúde. 4.2. Imunização. 4.3. Rastreamento e prevenção de doenças. 4.4. Promoção de hábitos saudáveis. 4.5. Ações coletivas e participação comunitária. 5. Vigilância em Saúde na Atenção Primária. 5.1. Vigilância epidemiológica. 5.2. Busca ativa. 5.3. Notificação compulsória. 5.4. Doenças transmissíveis e agravos prioritários. 5.5. Integração entre APS e Vigilância em Saúde. 6. Atenção domiciliar e coordenação do cuidado. 6.1. Visita e assistência domiciliar. 6.2. Avaliação das necessidades do usuário e da família. 6.3. Referência e contrarreferência. 6.4. Articulação da Rede de Atenção à Saúde. 6.5. Continuidade e integralidade. 7. Gestão e informação na ESF. 7.1. Planejamento e avaliação das ações. 7.2. Supervisão da equipe de enfermagem. 7.3. Registros, prontuários e sistemas de informação da APS. 7.4. Indicadores, metas e resultados. 7.5. Educação permanente. 8. Segurança, ética e legislação. 8.1. Segurança do paciente, biossegurança e prevenção de infecções. 8.2. Lei Federal nº 8.080/1990. 8.3. Lei Federal nº 8.142/1990. 8.4. Lei Federal nº 7.498/1986. 8.5. Decreto Federal nº 94.406/1987. 8.6. Código de Ética vigente. 8.7. PNAB, nos aspectos pertinentes.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "enfermagem"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 66,
+      "nome": "Engenheiro Ambiental",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 5.360,63",
+      "carga": "30 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Engenharia Ambiental e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Gestão e planejamento ambiental. 1.1. Desenvolvimento sustentável e gestão ambiental. 1.2. Diagnóstico, planejamento, programas, projetos e indicadores ambientais. 1.3. Sistemas de gestão ambiental. Avaliação de desempenho e controle. 1.4. Educação ambiental e participação social. 2. Licenciamento e avaliação de impactos ambientais. 2.1. Licenciamento ambiental: conceitos, competências e etapas. 2.2. Avaliação de impactos ambientais. 2.3. Estudos ambientais, medidas preventivas, mitigadoras e compensatórias. 2.4. Monitoramento, fiscalização e auditoria ambiental. 3. Recursos hídricos e saneamento ambiental. 3.1. Ciclo hidrológico, bacias e recursos hídricos. 3.2. Qualidade, disponibilidade e usos da água. 3.3. Abastecimento de água e esgotamento sanitário: fundamentos. 3.4. Drenagem urbana e águas pluviais. 3.5. Gestão integrada de recursos hídricos. 4. Resíduos sólidos e efluentes. 4.1. Classificação, caracterização e gerenciamento de resíduos. 4.2. Redução, reutilização, reciclagem, tratamento e disposição final. 4.3. Resíduos sólidos urbanos e gestão municipal. 4.4. Caracterização e tratamento de efluentes: fundamentos. 5. Controle da poluição e recuperação ambiental. 5.1. Poluição da água, solo e ar. 5.2. Fontes, efeitos, monitoramento e medidas de controle. 5.3. Áreas contaminadas e degradadas: avaliação e recuperação. 5.4. Conservação dos recursos naturais e biodiversidade. 6. Projetos e atuação profissional. 6.1. Estudos de viabilidade técnica e ambiental. 6.2. Projetos, especificações, orçamento e fiscalização. 6.3. Vistorias, perícias, avaliações, laudos e pareceres. 6.4. Responsabilidade técnica. 7. Legislação ambiental. 7.1. Constituição Federal, art. 225. 7.2. Lei Federal nº 6.938/1981. 7.3. Lei Federal nº 9.433/1997. 7.4. Lei Federal nº 9.605/1998, nos aspectos pertinentes. 7.5. Lei Federal nº 12.305/2010. 7.6. Lei Federal nº 11.445/2007 e alterações. 7.7. Lei Federal nº 12.651/2012, nos aspectos pertinentes. 7.8. Normas do CONAMA pertinentes.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "meio_ambiente"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 67,
+      "nome": "Engenheiro Civil",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 5.360,63",
+      "carga": "30 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Engenharia Civil e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Materiais, tecnologia e sistemas construtivos. 1.1. Materiais de construção e propriedades. 1.2. Concreto, aço, madeira, alvenaria, revestimentos e impermeabilização. 1.3. Processos e técnicas construtivas. 1.4. Controle tecnológico e qualidade. 2. Estruturas e fundações. 2.1. Estática e resistência dos materiais: fundamentos. 2.2. Estruturas de concreto armado, aço e madeira: princípios. 2.3. Mecânica dos solos. 2.4. Fundações, contenções e estabilidade: fundamentos. 3. Instalações, hidráulica e saneamento. 3.1. Instalações prediais hidráulicas e sanitárias. 3.2. Hidráulica aplicada. 3.3. Abastecimento de água e esgotamento sanitário. 3.4. Drenagem urbana e águas pluviais. 4. Infraestrutura urbana e viária. 4.1. Terraplenagem. 4.2. Pavimentação e conservação de vias. 4.3. Sistemas viários e infraestrutura urbana. 4.4. Topografia aplicada. 5. Planejamento, orçamento e fiscalização de obras. 5.1. Quantitativos e composição de custos. 5.2. Orçamento, BDI e cronograma físico-financeiro. 5.3. Planejamento e acompanhamento. 5.4. Medição, fiscalização, recebimento e qualidade. 5.5. Vistorias, perícias, laudos e pareceres. 6. Projetos, urbanismo e acessibilidade. 6.1. Leitura, análise e compatibilização de projetos. 6.2. Uso, ocupação e parcelamento do solo. 6.3. Planejamento urbano e infraestrutura municipal. 6.4. Acessibilidade. 6.5. Segurança e desempenho das edificações: fundamentos. 7. Legislação e normas aplicáveis. 7.1. Lei Federal nº 14.133/2021, nos aspectos de obras e serviços de engenharia. 7.2. Lei Federal nº 6.766/1979. 7.3. Lei Federal nº 10.257/2001. 7.4. Lei Federal nº 13.146/2015, nos aspectos de acessibilidade. 7.5. Lei Complementar Municipal nº 31/2010, de Birigui/SP e alterações – Código de Obras e Edificações. 7.6. Normas técnicas da ABNT pertinentes.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "engenharia_civil"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 68,
+      "nome": "Engenheiro Elétrico",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 5.360,63",
+      "carga": "30 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Engenharia Elétrica e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Fundamentos de eletricidade e circuitos elétricos. 1.1. Grandezas elétricas e unidades de medida. 1.2. Leis e teoremas fundamentais de circuitos elétricos. 1.3. Circuitos em corrente contínua e alternada. 1.4. Potência, energia elétrica e fator de potência. 1.5. Sistemas monofásicos e trifásicos. 2. Máquinas elétricas e sistemas de potência. 2.1. Transformadores, motores e geradores elétricos. 2.2. Sistemas de geração, transmissão e distribuição de energia elétrica. 2.3. Subestações e equipamentos elétricos. 2.4. Proteção de sistemas elétricos: fundamentos. 2.5. Qualidade e eficiência da energia elétrica. 3. Instalações elétricas e iluminação. 3.1. Instalações elétricas prediais, comerciais e industriais. 3.2. Dimensionamento de condutores, circuitos e dispositivos de proteção. 3.3. Aterramento e proteção contra descargas atmosféricas. 3.4. Sistemas de iluminação interna, externa e pública. 3.5. Eficiência energética e conservação de energia. 4. Automação, controle e instrumentação. 4.1. Fundamentos de sistemas de controle. 4.2. Instrumentação e medição de grandezas elétricas. 4.3. Comandos elétricos e acionamentos. 4.4. Controladores lógicos programáveis: fundamentos. 4.5. Sistemas de automação e supervisão. 5. Projetos, planejamento e fiscalização de serviços de engenharia elétrica. 5.1. Elaboração, leitura, análise e compatibilização de projetos elétricos. 5.2. Dimensionamento e especificação de materiais e equipamentos. 5.3. Quantitativos, composição de custos e orçamentos. 5.4. Planejamento e cronograma físico-financeiro. 5.5. Acompanhamento, medição, fiscalização e recebimento de obras e serviços. 5.6. Vistorias, perícias, laudos e pareceres técnicos. 6. Manutenção, segurança e sustentabilidade. 6.1. Manutenção preventiva, preditiva e corretiva de instalações e equipamentos elétricos. 6.2. Ensaios, testes e inspeções elétricas. 6.3. Segurança em instalações e serviços com eletricidade. 6.4. Fontes renováveis de energia e geração distribuída. 6.5. Gestão energética e sustentabilidade. 7. Legislação e normas aplicáveis. 7.1. Lei Federal nº 14.133/2021, nos aspectos de obras e serviços de engenharia. 7.2. Lei Federal nº 5.194/1966, nos aspectos pertinentes. 7.3. Normas do sistema CONFEA/CREA pertinentes. 7.4. Norma Regulamentadora NR-10 – Segurança em Instalações e Serviços em Eletricidade. 7.5. Normas técnicas da ABNT pertinentes, especialmente ABNT NBR 5410, ABNT NBR 14039 e ABNT NBR 5419. 7.6. Normas e regulamentações da Agência Nacional de Energia Elétrica (ANEEL) pertinentes.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "engenharia_civil"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 69,
+      "nome": "Engenheiro Químico",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 5.360,63",
+      "carga": "30 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Engenharia Química e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Balanços e fundamentos dos processos químicos. 1.1. Balanços de massa e energia. 1.2. Termodinâmica aplicada. 1.3. Equilíbrios físico-químicos. 1.4. Cinética e fundamentos de reatores químicos. 2. Fenômenos de transporte e operações unitárias. 2.1. Transferência de quantidade de movimento, calor e massa. 2.2. Mecânica dos fluidos. 2.3. Transferência de calor. 2.4. Separações sólido-fluido e fluido-fluido. 2.5. Operações unitárias aplicadas a processos industriais e ambientais. 3. Processos, instrumentação e controle. 3.1. Processos químicos, físicos e biológicos. 3.2. Variáveis e parâmetros de processo. 3.3. Instrumentação, medição e controle. 3.4. Fluxogramas e representação de processos. 3.5. Eficiência, qualidade e otimização: fundamentos. 4. Química analítica e controle de qualidade. 4.1. Métodos analíticos qualitativos e quantitativos. 4.2. Métodos instrumentais: fundamentos. 4.3. Amostragem, calibração, validação e controle da qualidade analítica. 4.4. Tratamento, interpretação e confiabilidade de resultados. 5. Saneamento e processos ambientais. 5.1. Caracterização da água e efluentes. 5.2. Princípios dos processos físicos, químicos e biológicos de tratamento. 5.3. Resíduos e emissões: caracterização, prevenção e controle. 5.4. Gestão ambiental aplicada. 6. Projetos, equipamentos e segurança de processos. 6.1. Equipamentos e instalações de processos químicos. 6.2. Estudos e projetos de processamento. 6.3. Viabilidade técnica e econômica. 6.4. Manutenção, confiabilidade e integridade: fundamentos. 6.5. Identificação e gerenciamento de riscos sob perspectiva preventiva. 7. Atuação e legislação profissional. 7.1. Responsabilidade técnica. 7.2. Vistoria, perícia, avaliação, laudo e parecer. 7.3. Lei Federal nº 5.194/1966, nos aspectos pertinentes. 7.4. Normas do sistema CONFEA/CREA pertinentes.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "meio_ambiente"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 70,
+      "nome": "Farmacêutico",
+      "nivel": "superior",
+      "vagas": 6,
+      "vagasTexto": "06 (5 AC + 1 PcD)",
+      "salario": "R$ 4.873,26",
+      "carga": "30 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Farmácia ou Farmácia- Bioquímica e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Assistência farmacêutica no SUS. 1.1. Política e organização da assistência farmacêutica. 1.2. Seleção, programação, aquisição, armazenamento, distribuição e dispensação. 1.3. Relações de medicamentos e protocolos terapêuticos. 1.4. Acesso e uso racional de medicamentos. 2. Farmácia clínica e cuidado farmacêutico. 2.1. Serviços farmacêuticos e acompanhamento farmacoterapêutico. 2.2. Adesão ao tratamento. 2.3. Problemas relacionados a medicamentos. 2.4. Segurança do paciente e conciliação medicamentosa. 2.5. Educação em saúde e atuação multiprofissional. 3. Farmacologia e farmacoterapia. 3.1. Farmacocinética e farmacodinâmica. 3.2. Interações medicamentosas, reações adversas e contraindicações. 3.3. Principais classes farmacológicas e utilização terapêutica. 3.4. Farmacoterapia das condições prevalentes na assistência pública. 4. Gestão e logística de medicamentos. 4.1. Armazenamento e conservação. 4.2. Controle de estoque, validade e rastreabilidade. 4.3. Indicadores e programação. 4.4. Controle e escrituração de medicamentos sujeitos a controle especial. 5. Farmacovigilância e segurança sanitária. 5.1. Farmacovigilância. 5.2. Eventos adversos e erros de medicação. 5.3. Queixas técnicas e qualidade de medicamentos. 5.4. Boas práticas e gerenciamento de resíduos. 6. SUS e políticas de medicamentos. 6.1. Princípios e diretrizes do SUS. 6.2. Política Nacional de Medicamentos. 6.3. Política Nacional de Assistência Farmacêutica. 6.4. Componentes da Assistência Farmacêutica e Rede de Atenção. 7. Legislação e ética profissional. 7.1. Lei Federal nº 8.080/1990. 7.2. Lei Federal nº 5.991/1973 e alterações, nos aspectos pertinentes. 7.3. Lei Federal nº 13.021/2014. 7.4. Legislação sanitária federal sobre medicamentos sujeitos a controle especial, nos aspectos pertinentes. 7.5. Código de Ética Farmacêutica e normas profissionais vigentes.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "farmacia"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 71,
+      "nome": "Fisioterapeuta",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 4.873,26",
+      "carga": "30 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Fisioterapia e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Avaliação e fundamentos fisioterapêuticos. 1.1. Anatomia, fisiologia, cinesiologia e biomecânica aplicadas. 1.2. Avaliação físico-funcional. 1.3. Exame musculoesquelético, neurológico e cardiorrespiratório: fundamentos. 1.4. Diagnóstico cinético-funcional, objetivos e planejamento. 2. Fisioterapia traumato-ortopédica e reumatológica. 2.1. Disfunções musculoesqueléticas prevalentes. 2.2. Alterações articulares, musculares e posturais. 2.3. Princípios de prevenção e reabilitação funcional. 2.4. Reabilitação em condições reumatológicas frequentes. 3. Fisioterapia neurológica e neuropediátrica. 3.1. Avaliação e alterações do movimento em disfunções neurológicas. 3.2. Controle motor, equilíbrio, marcha e funcionalidade. 3.3. Princípios da reabilitação neurológica. 3.4. Desenvolvimento neuropsicomotor e fundamentos da fisioterapia neuropediátrica. 4. Fisioterapia cardiorrespiratória. 4.1. Avaliação funcional cardiovascular e respiratória. 4.2. Alterações cardiorrespiratórias prevalentes. 4.3. Princípios da reabilitação cardiovascular e pulmonar. 4.4. Prevenção de complicações e promoção da capacidade funcional. 5. Recursos e métodos fisioterapêuticos. 5.1. Cinesioterapia e exercício terapêutico. 5.2. Recursos físicos e terapêuticos: fundamentos, indicações, contraindicações e precauções. 5.3. Treino funcional, postura, equilíbrio e marcha. 5.4. Órteses, próteses e tecnologias assistivas: noções. 6. Fisioterapia em saúde coletiva. 6.1. Promoção da saúde e prevenção de incapacidades. 6.2. Reabilitação e funcionalidade nos ciclos de vida. 6.3. Atenção à pessoa com deficiência. 6.4. Trabalho multiprofissional, atenção domiciliar e Rede de Atenção à Saúde. 7. SUS, ética e legislação profissional. 7.1. Lei Federal nº 8.080/1990 e Lei Federal nº 8.142/1990. 7.2. Decreto-Lei Federal nº 938/1969. 7.3. Código de Ética e Deontologia da Fisioterapia vigente. 7.4. Prontuário, sigilo, responsabilidade e autonomia.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "fisioterapia"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 72,
+      "nome": "Fonoaudiólogo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 4.873,26",
+      "carga": "30 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Fonoaudiologia e registro"
+      ],
+      "especificos": "1. Fundamentos e avaliação fonoaudiológica. 1.1. Anatomofisiologia aplicada à comunicação humana. 1.2. Desenvolvimento da comunicação e linguagem. 1.3. Avaliação, diagnóstico e planejamento terapêutico. 1.4. Anamnese, registros, relatórios e pareceres. 2. Linguagem oral e escrita. 2.1. Aquisição e desenvolvimento da linguagem. 2.2. Alterações da linguagem oral. 2.3. Linguagem escrita, leitura e escrita: desenvolvimento e alterações. 2.4. Avaliação, prevenção e intervenção nos transtornos da linguagem. 3. Fala, motricidade orofacial e deglutição. 3.1. Produção da fala e sistema fonético-fonológico. 3.2. Alterações da fala e articulação. 3.3. Funções e alterações do sistema estomatognático. 3.4. Mastigação, respiração e deglutição: avaliação e atuação. 4. Voz. 4.1. Anatomofisiologia da produção vocal. 4.2. Avaliação e classificação das alterações vocais. 4.3. Promoção da saúde vocal. 4.4. Princípios da intervenção em voz. 5. Audiologia. 5.1. Anatomofisiologia da audição. 5.2. Avaliação audiológica: fundamentos e interpretação. 5.3. Alterações auditivas e repercussões na comunicação. 5.4. Prevenção, habilitação e reabilitação auditiva: princípios. 6. Fonoaudiologia em saúde coletiva. 6.1. Promoção, prevenção e reabilitação dos distúrbios da comunicação. 6.2. Atuação nos ciclos de vida. 6.3. Trabalho interdisciplinar, orientação familiar e atuação em rede. 6.4. Fonoaudiologia no SUS e APS. 7. Ética e legislação profissional. 7.1. Lei Federal nº 6.965/1981. 7.2. Código de Ética da Fonoaudiologia vigente. 7.3. Sigilo, prontuário, responsabilidade e autonomia.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "fonoaudiologia"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 73,
+      "nome": "Médico Veterinário",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 5.360,63",
+      "carga": "20 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Medicina Veterinária e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Clínica e sanidade animal. 1.1. Anatomia, fisiologia e patologia animal: fundamentos. 1.2. Semiologia, diagnóstico clínico e exames complementares. 1.3. Principais enfermidades dos animais domésticos. 1.4. Prevenção, controle e profilaxia das doenças animais. 2. Epidemiologia veterinária e zoonoses. 2.1. Epidemiologia aplicada à saúde animal e pública. 2.2. Cadeia epidemiológica, transmissão, prevenção e controle. 2.3. Principais zoonoses de interesse em saúde pública. 2.4. Vigilância, investigação e controle de zoonoses. 2.5. Educação sanitária. 3. Saúde pública veterinária. 3.1. Medicina Veterinária e Saúde Única. 3.2. Vigilância em Saúde e integração entre saúde humana, animal e ambiental. 3.3. Programas de prevenção e controle de doenças. 3.4. Vigilância e controle populacional de animais. 4. Inspeção e segurança dos alimentos de origem animal. 4.1. Higiene e inspeção sanitária. 4.2. Doenças transmitidas por alimentos. 4.3. Qualidade higiênico-sanitária e conservação. 4.4. Vigilância sanitária e responsabilidade técnica: fundamentos. 5. Bem-estar, manejo e proteção animal. 5.1. Comportamento e bemestar animal. 5.2. Guarda responsável e prevenção de maus-tratos. 5.3. Princípios de manejo, contenção e transporte seguro. 5.4. Programas municipais de proteção e controle populacional. 6. Nutrição, reprodução e prevenção em saúde animal. 6.1. Fundamentos de nutrição e alimentação. 6.2. Reprodução animal: fundamentos. 6.3. Imunização e programas sanitários. 6.4. Biossegurança e prevenção de riscos biológicos. 7. Ética e legislação profissional e sanitária. 7.1. Lei Federal nº 5.517/1968. 7.2. Código de Ética do Médico-Veterinário vigente. 7.3. Legislação sanitária sobre defesa sanitária animal, zoonoses e produtos de origem animal, nos aspectos pertinentes à atuação municipal. 7.4. Responsabilidade técnica, laudos, pareceres, registros e sigilo.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "veterinaria"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 74,
+      "nome": "Museólogo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 4.873,26",
+      "carga": "40 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Museologia e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Museologia: fundamentos e teoria. 1.1. Conceitos de museu, Museologia e patrimônio. 1.2. História e funções sociais dos museus. 1.3. Musealização e processos museológicos. 1.4. Memória, identidade, patrimônio e diversidade cultural. 2. Gestão e planejamento museológico. 2.1. Planejamento e administração de museus. 2.2. Plano Museológico: fundamentos, elaboração, implantação e avaliação. 2.3. Políticas de acervo e gestão de coleções. 2.4. Programas, projetos e avaliação das ações. 3. Documentação museológica. 3.1. Aquisição e incorporação de acervos. 3.2. Identificação, classificação, catalogação e registro. 3.3. Inventário e sistemas de documentação. 3.4. Pesquisa, informação e documentação de bens culturais. 4. Preservação e conservação de acervos. 4.1. Conservação preventiva. 4.2. Agentes de deterioração e gerenciamento de riscos. 4.3. Acondicionamento, armazenamento, manuseio e movimentação. 4.4. Segurança e preservação do patrimônio museológico. 5. Museografia e exposições. 5.1. Planejamento e organização de exposições. 5.2. Expografia, comunicação visual e interpretação. 5.3. Espaços museológicos, circulação e acessibilidade. 5.4. Exposições educativas e culturais. 6. Educação museal, patrimônio e sociedade. 6.1. Ação educativa e cultural. 6.2. Mediação cultural e relação museu-comunidade. 6.3. Patrimônio material e imaterial. 6.4. Tombamento, proteção e valorização dos bens culturais. 7. Legislação e exercício profissional. 7.1. Lei Federal nº 7.287/1984. 7.2. Lei Federal nº 11.904/2009 – Estatuto de Museus. 7.3. Lei Federal nº 11.906/2009, nos aspectos pertinentes. 7.4. Decreto-Lei Federal nº 25/1937, nos aspectos pertinentes. 7.5. Ética, responsabilidade técnica, perícia, laudos e proteção dos acervos.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 75,
+      "nome": "Nutricionista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 4.873,26",
+      "carga": "30 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Nutrição e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Avaliação nutricional. 1.1. Avaliação do estado nutricional de indivíduos e coletividades. 1.2. Indicadores antropométricos, clínicos, dietéticos e bioquímicos: fundamentos e interpretação. 1.3. Necessidades e recomendações nos ciclos de vida. 1.4. Diagnóstico nutricional e planejamento. 2. Nutrição clínica e dietoterapia. 2.1. Planejamento dietético. 2.2. Dietas normais e modificadas. 2.3. Terapia nutricional nas principais condições clínicas prevalentes. 2.4. Acompanhamento e educação nutricional. 3. Alimentação coletiva e UAN. 3.1. Planejamento, organização e supervisão de UAN. 3.2. Planejamento de cardápios. 3.3. Ficha técnica, per capita, rendimento e custos. 3.4. Recebimento, armazenamento, produção e distribuição. 3.5. Gestão de pessoal e controle da qualidade. 4. Higiene e segurança dos alimentos. 4.1. Boas práticas nos serviços de alimentação. 4.2. Contaminação e doenças transmitidas por alimentos. 4.3. Controle higiênico-sanitário dos alimentos e ambientes. 4.4. Prevenção e controle de riscos sanitários. 5. Nutrição em saúde coletiva. 5.1. Alimentação e nutrição no SUS. 5.2. Vigilância alimentar e nutricional. 5.3. Promoção da alimentação adequada e saudável. 5.4. Educação Alimentar e Nutricional. 5.5. Programas e políticas públicas. 6. Alimentação escolar. 6.1. Programa Nacional de Alimentação Escolar – PNAE. 6.2. Planejamento de cardápios e necessidades nutricionais no ambiente escolar. 6.3. Educação alimentar e nutricional na escola. 6.4. Controle de qualidade e acompanhamento. 7. Legislação e ética profissional. 7.1. Lei Federal nº 8.234/1991. 7.2. Lei Federal nº 11.947/2009, nos aspectos de alimentação escolar. 7.3. Resolução CD/FNDE nº 6/2020 e alterações. 7.4. Código de Ética e de Conduta do Nutricionista vigente. 7.5. Normas sanitárias aplicáveis às boas práticas.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "nutricao"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 76,
+      "nome": "Preparador Físico",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 4.873,26",
+      "carga": "40 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Educação Física - Resolução CNE/CES 07/04) e/ou antiga licenciatura plena (Resolução CFE 03/87 – Licenciado/Bacharel) e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Fundamentos da atividade física e do exercício. 1.1. Anatomia e fisiologia aplicadas. 1.2. Cinesiologia e biomecânica: fundamentos. 1.3. Capacidades físicas e respostas do organismo ao exercício. 1.4. Princípios gerais do treinamento e prescrição. 2. Avaliação física e planejamento. 2.1. Anamnese e avaliação das condições para participação em atividades físicas. 2.2. Avaliação antropométrica e funcional: fundamentos. 2.3. Planejamento, acompanhamento e avaliação de programas. 2.4. Individualização, progressão e segurança. 3. Atividade física nos ciclos de vida. 3.1. Crianças e adolescentes. 3.2. Adultos. 3.3. Pessoas idosas. 3.4. Adaptação das atividades às características e necessidades de cada grupo. 4. Atividade física, saúde e prevenção. 4.1. Atividade física e promoção da saúde. 4.2. Sedentarismo e fatores de risco. 4.3. Atividade física na prevenção e controle de condições crônicas prevalentes. 4.4. Autocuidado e estilos de vida saudáveis. 5. Práticas corporais, inclusão e comunidade. 5.1. Práticas corporais e atividade física comunitária. 5.2. Inclusão social e participação comunitária. 5.3. Atividade física para pessoas com deficiência: inclusão e adaptação. 5.4. Organização de grupos, projetos e ações comunitárias. 6. Atuação no SUS e trabalho multiprofissional. 6.1. Princípios e diretrizes do SUS. 6.2. Promoção da saúde e APS. 6.3. Práticas corporais e atividade física em saúde coletiva. 6.4. Trabalho multiprofissional e interdisciplinar. 6.5. Educação em saúde e ações no território. 7. Ética e legislação profissional. 7.1. Lei Federal nº 9.696/1998 e alterações. 7.2. Código de Ética dos Profissionais de Educação Física vigente. 7.3. Responsabilidade profissional, segurança, inclusão e respeito à diversidade.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "educacao",
+      "profissoes": [
+        "educacao_fisica"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 77,
+      "nome": "Procurador Jurídico",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 13.881,85",
+      "carga": "30 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Direito e registro na Ordem dos Advogados do Brasil – OAB"
+      ],
+      "especificos": "1. Direito Constitucional. 1.1. Constituição: conceito, classificações, princípios fundamentais, supremacia, eficácia e interpretação das normas constitucionais. 1.2. Poder constituinte. Reforma e mutação constitucional. 1.3. Direitos e garantias fundamentais. Direitos sociais. Nacionalidade e direitos políticos. Remédios constitucionais. 1.4. Organização político-administrativa. Federação. Município: autonomia, competências e interesse local. 1.5. Administração Pública na Constituição. Servidores públicos. Cargos, empregos e funções. Concurso, acumulação, estabilidade e previdência. 1.6. Organização dos Poderes. Funções essenciais à Justiça. 1.7. Processo legislativo. Espécies normativas. Iniciativa, emendas, sanção, veto, promulgação e publicação. 1.8. Fiscalização contábil, financeira, orçamentária, operacional e patrimonial. Tribunais de Contas. 1.9. Controle de constitucionalidade difuso e concentrado. Controle de leis e atos normativos municipais. 1.10. Ordem econômica e social. Saúde, educação, meio ambiente e política urbana. 2. Direito Administrativo. 2.1. Administração direta e indireta. Centralização, descentralização, concentração e desconcentração. Princípios administrativos. 2.2. Órgãos e agentes públicos. Poderes administrativos. Poder de polícia. Abuso de poder. 2.3. Atos administrativos: requisitos, atributos, espécies, anulação, revogação, convalidação e extinção. Autotutela. 2.4. Processo administrativo: princípios, competência, motivação, instrução, decisão, recursos e revisão. 2.5. Serviços públicos. Concessão, permissão e autorização. 2.6. Bens públicos: classificação, regime, uso, aquisição, alienação, afetação e desafetação. 2.7. Intervenção na propriedade. Limitações, servidão, ocupação, requisição, tombamento e desapropriação. 2.8. Responsabilidade civil do Estado. 2.9. Agentes públicos: provimento, vacância, direitos, deveres e responsabilidades. Sindicância e processo disciplinar. 2.10. Lei Federal nº 8.429/1992 e alterações – Improbidade Administrativa. Lei Federal nº 12.846/2013 – Lei Anticorrupção. 2.11. Lei Federal nº 12.527/2011 – LAI. Lei Federal nº 13.709/2018 – LGPD, especialmente tratamento pelo Poder Público. 3. Licitações e Contratos Administrativos. 3.1. Lei Federal nº 14.133/2021: princípios, objetivos, âmbito de aplicação e agentes públicos. 3.2. Planejamento da contratação. ETP, Termo de Referência, projetos e matriz de riscos. 3.3. Modalidades, critérios de julgamento, procedimentos auxiliares e fases da licitação. 3.4. Edital, habilitação, julgamento, recursos e homologação. 3.5. Contratação direta: inexigibilidade e dispensa. 3.6. Contratos administrativos: formalização, cláusulas, garantias, prerrogativas, alterações e equilíbrio econômico-financeiro. 3.7. Duração, prorrogação, execução e extinção. Gestão e fiscalização. 3.8. Infrações e sanções. Nulidades. Controle das contratações. Atuação da assessoria jurídica. 3.9. Convênios, acordos, ajustes e instrumentos congêneres: fundamentos. 4. Direito Financeiro e Orçamentário. 4.1. Atividade financeira do Estado. Princípios orçamentários. 4.2. PPA, LDO e LOA. Processo legislativo orçamentário. 4.3. Receita e despesa públicas. Classificação e estágios. Empenho, liquidação e pagamento. 4.4. Créditos adicionais. Restos a pagar e despesas de exercícios anteriores. 4.5. Lei Federal nº 4.320/1964. 4.6. Lei Complementar Federal nº 101/2000 – LRF: RCL, pessoal, dívida, operações de crédito, garantias, renúncia de receita e geração de despesas. 4.7. Transparência, controle e fiscalização da gestão fiscal. Controle interno e externo. 5. Direito Tributário. 5.1. Sistema Tributário Nacional. Princípios e limitações ao poder de tributar. 5.2. Competência tributária e competência municipal. Espécies tributárias. 5.3. Legislação tributária: vigência, aplicação, interpretação e integração. 5.4. Obrigação tributária. Fato gerador. Sujeitos. Responsabilidade tributária. 5.5. Crédito tributário. Lançamento. Suspensão, extinção e exclusão. Garantias e privilégios. 5.6. Administração tributária. Fiscalização. Dívida ativa e certidões. 5.7. IPTU, ITBI, ISSQN, taxas e contribuição de melhoria. Imunidades. Repartição de receitas. 5.8. Lei Federal nº 5.172/1966 – CTN. Lei Complementar Federal nº 116/2003 – ISSQN. 5.9. Código Tributário do Município de Birigui e alterações vigentes. 6. Execução Fiscal e Dívida Ativa. 6.1. Dívida ativa tributária e não tributária. Inscrição e Certidão de Dívida Ativa. 6.2. Lei Federal nº 6.830/1980 – Lei de Execução Fiscal. 6.3. Legitimidade, competência, petição inicial, citação e garantia da execução. 6.4. Penhora. Defesa do executado. Embargos. Exceção de pré-executividade. 6.5. Responsabilidade tributária e redirecionamento. 6.6. Prescrição, decadência e prescrição intercorrente. 6.7. Suspensão e extinção. Aplicação subsidiária do CPC. 7. Direito Processual Civil. 7.1. Lei Federal nº 13.105/2015 – CPC. Normas fundamentais. Jurisdição e ação. Competência. 7.2. Sujeitos do processo. Partes, procuradores, Advocacia Pública, litisconsórcio e intervenção de terceiros. 7.3. Atos processuais, prazos, comunicações e nulidades. Tutela provisória. 7.4. Formação, suspensão e extinção. Procedimento comum. Petição inicial, contestação, reconvenção e revelia. 7.5. Saneamento e provas. Sentença e coisa julgada. 7.6. Cumprimento de sentença. Cumprimento contra a Fazenda Pública. Processo de execução. 7.7. Precatórios e requisições de pequeno valor. 7.8. Recursos: teoria geral, apelação, agravos, embargos de declaração e recursos aos Tribunais Superiores. Remessa necessária. 7.9. Ação rescisória. Precedentes, súmulas, casos repetitivos e IRDR. 7.10. Negócios processuais e métodos consensuais, nos aspectos pertinentes à Fazenda Pública. 8. Fazenda Pública em Juízo e Tutela Coletiva. 8.1. Regime e prerrogativas processuais da Fazenda Pública. Prazos, intimação e honorários. 8.2. Tutelas provisórias contra o Poder Público. 8.3. Lei Federal nº 12.016/2009 – Mandado de Segurança. 8.4. Lei Federal nº 4.717/1965 – Ação Popular. 8.5. Lei Federal nº 7.347/1985 – Ação Civil Pública. 8.6. Tutela de direitos difusos, coletivos e individuais homogêneos. Termo de ajustamento de conduta. 8.7. Controle judicial das políticas públicas e dos atos administrativos. 9. Direito Civil. 9.1. Decreto-Lei Federal nº 4.657/1942 – LINDB e alterações. 9.2. Pessoas naturais e jurídicas. Domicílio. Bens. 9.3. Fatos, atos e negócios jurídicos. Prescrição e decadência. 9.4. Obrigações. Adimplemento e inadimplemento. 9.5. Contratos: princípios, formação, interpretação, revisão e extinção. 9.6. Responsabilidade civil. 9.7. Posse, propriedade, usucapião e direitos reais pertinentes à atuação municipal. 10. Direito Urbanístico, Fundiário e Ambiental. 10.1. Direito urbanístico. Competências. Função social da cidade e da propriedade. 10.2. Lei Federal nº 10.257/2001 – Estatuto da Cidade. Plano Diretor e instrumentos da política urbana. 10.3. Parcelamento, edificação ou utilização compulsórios. IPTU progressivo. Desapropriação-sanção. 10.4. Direito de preempção, outorga onerosa, transferência do direito de construir e operações urbanas. 10.5. Lei Federal nº 13.465/2017, nos aspectos de regularização fundiária urbana. 10.6. Lei Federal nº 6.766/1979 – Parcelamento do Solo Urbano. 10.7. Bens imóveis municipais: aquisição, alienação, uso e regularização. 10.8. Direito Ambiental constitucional. Lei Federal nº 6.938/1981. Responsabilidade ambiental e licenciamento: fundamentos. 10.9. Legislação urbanística municipal vigente: Plano Diretor, uso e ocupação do solo, parcelamento e Código de Obras. 11. Direito do Trabalho e Processo do Trabalho. 11.1. Princípios e fontes. Relação de trabalho e emprego. Empregado e empregador. 11.2. Contrato de trabalho. Alteração, suspensão, interrupção e extinção. 11.3. Jornada, remuneração, férias e direitos fundamentais. 11.4. Administração Pública e relações trabalhistas. Terceirização e responsabilidade da Administração. 11.5. Organização e competência da Justiça do Trabalho. Processo do Trabalho: partes, atos, prazos, procedimento, recursos e execução. 11.6. Fazenda Pública no processo trabalhista. 12. Direito Previdenciário. 12.1. Seguridade Social na Constituição. 12.2. Regime Geral: princípios, segurados, dependentes, custeio e benefícios: noções gerais. 12.3. Regimes Próprios de Previdência Social: fundamentos constitucionais. 12.4. Aposentadoria e pensão dos servidores públicos. Regras permanentes e de transição pertinentes. 13. Direito do Consumidor. 13.1. Constituição Federal e defesa do consumidor. 13.2. Lei Federal nº 8.078/1990 – CDC. Direitos básicos. Política Nacional das Relações de Consumo. 13.3. Fornecedor, consumidor, produto e serviço. 13.4. Responsabilidade por fato e vício. Práticas comerciais e proteção contratual. 13.5. Sanções administrativas. Tutela coletiva. Sistema Nacional de Defesa do Consumidor e atuação municipal. 14. Legislação Municipal de Birigui. 14.1. Lei Orgânica do Município de Birigui/SP. 14.2. Regime jurídico dos servidores públicos municipais de Birigui/SP, legislação vigente e alterações. 14.3. Estrutura administrativa e competências dos órgãos municipais, nos aspectos pertinentes. 14.4. Código Tributário do Município de Birigui/SP e alterações. 14.5. Plano Diretor Participativo vigente e alterações. 14.6. Legislação municipal vigente sobre uso e ocupação do solo e parcelamento do solo urbano. 14.7. Código de Obras e Edificações e Código de Posturas do Município de Birigui/SP e alterações. 15. Processo Legislativo e Técnica Jurídica Municipal. 15.1. Processo legislativo constitucional e municipal. Competência legislativa municipal. 15.2. Iniciativa comum, privativa e reservada. Emendas parlamentares. 15.3. Sanção, veto, promulgação e publicação. Leis ordinárias e complementares. Decretos e regulamentos. 15.4. Controle preventivo de constitucionalidade e legalidade. 15.5. Lei Complementar Federal nº 95/1998 e alterações. Técnica legislativa. 15.6. Elaboração de pareceres, informações, manifestações, minutas e documentos jurídicos da Administração. 16. Controle da Administração e Tribunal de Contas. 16.1. Controle administrativo, legislativo e judicial. Controle interno e externo. 16.2. Fiscalização contábil, financeira, orçamentária, operacional e patrimonial. 16.3. Tribunais de Contas: natureza, competências e funções. 16.4. Tribunal de Contas do Estado de São Paulo – TCE-SP: competências pertinentes à fiscalização municipal. 16.5. Contas de governo e contas de gestão. Licitações, contratos, pessoal e gestão fiscal. 16.6. Prestação e tomada de contas. Responsabilidade dos agentes públicos. 17. Jurisprudência. 17.1. Súmulas vinculantes do STF relacionadas às matérias do conteúdo. 17.2. Súmulas e jurisprudência dominante do STF e STJ relacionadas às matérias do conteúdo. 17.3. Teses de controle concentrado, repercussão geral e recursos repetitivos relacionadas ao programa. 17.4. Jurisprudência sobre Fazenda Pública, Administração Municipal, servidores, licitações, responsabilidade fiscal, tributação municipal, execução fiscal, desapropriação e Direito Urbanístico. 17.5. Súmulas, jurisprudência e orientações do TCE-SP relacionadas às matérias expressamente previstas.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "social_juridico",
+      "profissoes": [
+        "direito"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva (peça processual)",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Até 40 pontos (item 10)."
+        }
+      ]
+    },
+    {
+      "codigo": 78,
+      "nome": "Psicólogo",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 4.873,26",
+      "carga": "30 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Psicologia e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Fundamentos da Psicologia e desenvolvimento humano. 1.1. Principais abordagens e teorias psicológicas. 1.2. Desenvolvimento humano nos ciclos de vida. 1.3. Processos cognitivos, afetivos e sociais. 1.4. Personalidade, relações interpessoais e processos grupais. 2. Avaliação psicológica. 2.1. Fundamentos e etapas. 2.2. Entrevista, observação e fontes de informação. 2.3. Psicodiagnóstico e formulação de hipóteses. 2.4. Documentos psicológicos: registros, relatórios, laudos e pareceres. 2.5. Aspectos éticos e técnicos. 3. Psicologia clínica e saúde mental. 3.1. Psicopatologia: conceitos fundamentais. 3.2. Saúde mental e sofrimento psíquico. 3.3. Atendimento individual e grupal. 3.4. Intervenção, acolhimento e encaminhamento. 3.5. Atenção psicossocial e trabalho em rede. 4. Psicologia social e intervenções psicossociais. 4.1. Psicologia social e comunitária. 4.2. Família, grupos, comunidade e território. 4.3. Vulnerabilidade e risco social. 4.4. Violência, negligência, discriminação e violações de direitos. 4.5. Planejamento e avaliação de intervenções. 5. Psicologia no SUAS. 5.1. SUAS. 5.2. Proteção Social Básica e Especial. 5.3. Acolhida, escuta e acompanhamento de indivíduos e famílias. 5.4. PIA e PAF. 5.5. Visita domiciliar e institucional. Articulação intersetorial. 5.6. Trabalho interdisciplinar e rede socioassistencial. 6. Direitos e políticas de proteção social. 6.1. Proteção integral à criança e adolescente. 6.2. Direitos da pessoa idosa. 6.3. Direitos da pessoa com deficiência. 6.4. Sistema de Garantia de Direitos e atuação em rede. 6.5. Políticas públicas e atuação junto a indivíduos, famílias e comunidades. 7. Ética e legislação. 7.1. Lei Federal nº 4.119/1962. 7.2. Código de Ética Profissional do Psicólogo vigente. 7.3. Normas do CFP sobre avaliação psicológica e documentos escritos. 7.4. Lei Federal nº 8.742/1993. 7.5. Lei Federal nº 8.069/1990. 7.6. Lei Federal nº 10.741/2003. 7.7. Lei Federal nº 13.146/2015.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "psicologia"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 79,
+      "nome": "Psicólogo Educacional",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 4.873,26",
+      "carga": "30 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Psicologia e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Psicologia da Educação e aprendizagem. 1.1. Psicologia da Educação e Psicologia Escolar: fundamentos e campos. 1.2. Desenvolvimento humano e aprendizagem. 1.3. Principais teorias do desenvolvimento e aprendizagem e implicações educacionais. 1.4. Aspectos cognitivos, afetivos, sociais e culturais. 2. Psicologia Escolar e processos de escolarização. 2.1. Escola como instituição social. 2.2. Processos de ensino e aprendizagem. 2.3. Dificuldades de escolarização e fatores individuais, institucionais, sociais e pedagógicos. 2.4. Fracasso, evasão e exclusão escolar: análise crítica e enfrentamento. 2.5. Relações interpessoais e institucionais. 3. Avaliação e intervenção no contexto educacional. 3.1. Avaliação psicológica relacionada às demandas educativas. 3.2. Entrevista, observação e análise institucional. 3.3. Intervenções individuais, coletivas e institucionais. 3.4. Orientação a estudantes, famílias, professores e gestores. 3.5. Registros, relatórios, pareceres e documentos psicológicos. 4. Educação inclusiva e diversidade. 4.1. Educação inclusiva e direito à escolarização. 4.2. Público-alvo da Educação Especial. 4.3. Barreiras à participação e aprendizagem. 4.4. Acessibilidade e inclusão. 4.5. Preconceito, discriminação, estigma e diversidade. 5. Família, escola e rede de proteção. 5.1. Relação família-escola-comunidade. 5.2. Violência no contexto escolar e violações de direitos. 5.3. Sistema de Garantia de Direitos. 5.4. Articulação entre Educação, Saúde, Assistência Social, Direitos Humanos e Justiça. 5.5. Trabalho interdisciplinar e intersetorial. 6. Atuação institucional e políticas educacionais. 6.1. Projeto Político-Pedagógico – PPP. 6.2. Projetos, programas e estratégias educacionais. 6.3. Formação continuada de profissionais da Educação. 6.4. Orientação profissional e projetos de vida. 6.5. Promoção de ambientes inclusivos e democráticos. 7. Legislação educacional e profissional. 7.1. Constituição Federal: direito à educação. 7.2. Lei Federal nº 9.394/1996 – LDB. 7.3. Lei Federal nº 8.069/1990 – ECA. 7.4. Lei Federal nº 13.146/2015 – LBI. 7.5. Lei Federal nº 13.935/2019. 7.6. Lei Federal nº 4.119/1962 e Código de Ética vigente. 7.7. Normas do CFP pertinentes.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "psicologia"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 80,
+      "nome": "Terapeuta Ocupacional",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 4.873,26",
+      "carga": "30 h/s",
+      "taxa": "R$ 58,00",
+      "requisitos": [
+        "Ensino Superior em Terapia Ocupacional e registro no respectivo conselho de classe"
+      ],
+      "especificos": "1. Fundamentos da Terapia Ocupacional. 1.1. História, fundamentos e campos de atuação. 1.2. Atividade, ocupação, desempenho ocupacional e participação. 1.3. Relação entre pessoa, ambiente, atividade e contexto. 1.4. Raciocínio terapêutico ocupacional e atuação centrada no usuário. 2. Avaliação em Terapia Ocupacional. 2.1. Avaliação físico- funcional e ocupacional. 2.2. Funcionalidade, autonomia e independência. 2.3. AVD e AIVD. 2.4. Necessidades, potencialidades, limitações e objetivos terapêuticos. 2.5. Planejamento, registro e avaliação da evolução. 3. Análise e uso terapêutico da atividade. 3.1. Análise da atividade e ocupação. 3.2. Seleção, adaptação e graduação das atividades. 3.3. Atividade como recurso de autonomia, funcionalidade e participação. 3.4. Ambientes, rotinas e contextos ocupacionais. 4. Reabilitação físico-funcional. 4.1. Fundamentos nas alterações neurológicas e musculoesqueléticas. 4.2. Desempenho funcional, mobilidade e independência. 4.3. Prevenção de incapacidades e promoção da funcionalidade. 4.4. Orientação ao usuário, familiares e cuidadores. 5. Tecnologia assistiva e adaptações. 5.1. Conceitos e aplicações. 5.2. Órteses, dispositivos auxiliares e equipamentos de reabilitação: fundamentos. 5.3. Adaptações de atividades e ambientes. 5.4. Acessibilidade, autonomia e participação social. 6. Terapia Ocupacional em saúde coletiva e reabilitação. 6.1. Promoção, prevenção e reabilitação. 6.2. Atuação nos ciclos de vida. 6.3. Atenção à pessoa com deficiência e funcionalidade. 6.4. Trabalho interdisciplinar e orientação familiar. 6.5. Rede de Atenção à Saúde e cuidado integral. 7. SUS, ética e legislação profissional. 7.1. Princípios e diretrizes do SUS. 7.2. Lei Federal nº 8.080/1990 e Lei Federal nº 8.142/1990. 7.3. Decreto-Lei Federal nº 938/1969. 7.4. Código de Ética e Deontologia da Terapia Ocupacional vigente. 7.5. Prontuário, sigilo, responsabilidade, autonomia e trabalho multiprofissional.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "terapia_ocupacional"
+      ],
+      "fases": []
+    }
+  ],
+  "comuns": {
+    "fundamental": {
+      "Língua Portuguesa": "1. Conhecimento da língua: ortografia; acentuação gráfica; pontuação; masculino e feminino; antônimo e sinônimo; diminutivo e aumentativo. 2. Leitura e compreensão de textos, informações de pequenos textos. Estabelecer relações entre sequência de fatos ilustrados. 3. Significação das palavras.",
+      "Raciocínio Lógico e Matemático": "1. Operações fundamentais: adição, subtração, multiplicação e divisão. 2. Sistema monetário brasileiro. 3. Noções de posição, forma e tamanho. 4. Sistema de numeração romano. 5. Sistema de medidas de: comprimento, massa, capacidade e tempo. 6. Noções sobre figuras geométricas planas. 7. Teoria elementar de conjuntos. 8. Sistema de numeração decimal.",
+      "Conhecimentos Gerais": "1. Domínio de tópicos relevantes de diversas áreas, tais como: política, economia, sociedade, educação, desenvolvimento sustentável, segurança, vinculações históricas a nível municipal e regional."
+    },
+    "medio": {
+      "Língua Portuguesa": "Interpretação de texto. Sintaxe: termos da oração; período composto; conceito e classificação das orações; concordância verbal e nominal; regência verbal e nominal; crase e pontuação. Fonologia: conceito; encontros vocálicos; dígrafos; ortoépia; divisão silábica; prosódia; acentuação; ortografia. Morfologia: estrutura e formação das palavras; classes de palavras. Semântica: a significação das palavras no texto.",
+      "Raciocínio Lógico e Matemático": "1. Análise combinatória e probabilidade. 2. Progressões aritmética e geométrica. 3. Conjuntos: as relações de pertinência, inclusão e igualdade; operações entre conjuntos, união, interseção e diferença. Geometria plana e espacial. 4. Trigonometria. 5. Tabela verdade. 6. Conjuntos numéricos. 7. Equações de 1º e 2º grau. 8. Inequações de 1º e 2º grau. 9. Funções de 1º e 2° grau. 10. Geometria analítica. 11. Matrizes determinantes e sistemas lineares. 12. Polinômios. 13. Princípio da Regressão ou Reversão. 14. Lógica dedutiva, argumentativa e quantitativa. 15. Lógica matemática qualitativa. 16. Sequências lógicas envolvendo números, letras e figuras. 17. Regra de três simples e compostas. 18. Razões especiais.",
+      "Conhecimentos Gerais": "1. Domínio de tópicos relevantes de diversas áreas, tais como: política, economia, sociedade, educação, tecnologia, energia, relações internacionais, desenvolvimento sustentável, segurança, artes e literatura e suas vinculações históricas a nível municipal, regional e nacional."
+    },
+    "superior": {
+      "Língua Portuguesa": "1. Regência verbal e nominal; estudo da crase; semântica e estilística; compreensão e interpretação de textos; denotação e conotação; figuras; coesão e coerência; tipologia e gênero textual; significação das palavras; emprego das classes de palavras; sintaxe da oração e do período; pontuação; concordância verbal e nominal. 2. Ortografia oficial. 3. Acentuação gráfica.",
+      "Raciocínio Lógico e Matemático": "1. Equações de 1º e 2º grau. 2. Inequações de 1º e 2º grau. 3. Funções de 1º e 2° grau. 4. Geometria analítica. 5. Análise combinatória e probabilidade. 6. Princípio da Regressão ou Reversão. 7. Lógica dedutiva, argumentativa e quantitativa. 8. Lógica matemática qualitativa. 9. Regra de três simples e compostas. 10. Sequências lógicas envolvendo números, letras e figuras. 11. Conjuntos numéricos. 12. Matrizes determinantes e sistemas lineares. 13. Polinômios. 14. Razões especiais. 15. Progressões aritmética e geométrica. 16. Conjuntos: as relações de pertinência, inclusão e igualdade; operações entre conjuntos, união, interseção e diferença. 17. Geometria plana e espacial. 18. Trigonometria.",
+      "Conhecimentos Gerais": "1. Domínio de tópicos relevantes de diversas áreas, tais como: política, economia, sociedade, educação, tecnologia, energia, relações internacionais, desenvolvimento sustentável, segurança, artes e literatura e suas vinculações históricas a nível municipal, regional e nacional."
+    }
+  }
+}

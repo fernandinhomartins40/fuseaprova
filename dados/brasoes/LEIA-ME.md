@@ -47,3 +47,5 @@ No servidor, cada arquivo vai para `ARQUIVOS_DIR/brasoes/` com o mesmo nome. O n
 | vitoria-das-missoes-rs.png | Vitória das Missões-RS | Wikimedia Commons, "Vitória das Missõesrsbrasoes.jpg" (original de 493 px, convertido para PNG) | Domínio público |
 
 Sem brasão no Commons (18/12/2026), só bandeira ou mapa: Guiratinga-MT e São Jorge do Ivaí-PR. Esses dois concursos ficam sem brasão até alguém achar um arquivo de licença livre.
+| birigui-sp.png | Birigui-SP | Wikimedia Commons, "Brasao-birigui.svg" (autor: Município de Birigüi), PNG de 960 px | Domínio público |
+| mesopolis-sp.png | Mesópolis-SP | Wikimedia Commons, "Brasão de Mesópolis, SP.jpg" (autor: Prefeitura de Mesópolis), convertido para PNG (baixa resolução, 128 px) | Domínio público |
