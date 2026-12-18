@@ -12,6 +12,7 @@ import { PACOTE_GUIRATINGA_2026 } from './guiratinga2026/pacote.js';
 import { PACOTE_CHAPECO_2026 } from './chapeco2026/pacote.js';
 import { PACOTE_SAO_JORGE_DO_IVAI_2026 } from './saoJorgeDoIvai2026/pacote.js';
 import { PACOTE_RIQUEZA_2026 } from './riqueza2026/pacote.js';
+import { PACOTE_CAMARA_PARANAGUA_2026 } from './camaraParanagua2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -26,6 +27,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_CHAPECO_2026,
   PACOTE_SAO_JORGE_DO_IVAI_2026,
   PACOTE_RIQUEZA_2026,
+  PACOTE_CAMARA_PARANAGUA_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */

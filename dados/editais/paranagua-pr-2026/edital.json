@@ -1,0 +1,650 @@
+{
+  "slug": "paranagua-pr-2026",
+  "pasta": "camaraParanagua2026",
+  "constante": "CAMARA_PARANAGUA",
+  "municipio": "Paranaguá",
+  "uf": "PR",
+  "ano": 2026,
+  "camara": true,
+  "banca": "FAFIPA",
+  "dataProva": "2027-02-14",
+  "cadastroReserva": true,
+  "orgao": "Câmara Municipal de Paranaguá",
+  "numero": "Concurso Público n.º 001/2026, Edital de Abertura n.º 01.001/2026",
+  "publicacao": "2026-12-01",
+  "regime": "Estatutário (item 1.2).",
+  "validade": "02 anos a contar da homologação do resultado final, podendo ser prorrogado por igual período (item 1.3).",
+  "links": [
+    {
+      "titulo": "Página do concurso na Fundação FAFIPA",
+      "url": "https://www.fundacaofafipa.org.br/concurso/4237-concurso-publico-da-camara-municipal-de-paranagua-pr"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-12-01",
+      "fim": "2026-12-05",
+      "texto": "Prazo para impugnação do edital de abertura"
+    },
+    {
+      "inicio": "2026-12-06",
+      "fim": "2026-12-12",
+      "texto": "Solicitação de isenção da taxa de inscrição"
+    },
+    {
+      "inicio": "2026-12-06",
+      "fim": "2027-01-06",
+      "texto": "Inscrições"
+    },
+    {
+      "inicio": "2026-12-06",
+      "fim": "2027-01-06",
+      "texto": "Envio de laudo médico para PcD e condição especial e de autodeclaração para AFIN e HIP"
+    },
+    {
+      "inicio": "2026-12-17",
+      "texto": "Divulgação do deferimento das solicitações de isenção"
+    },
+    {
+      "inicio": "2026-12-18",
+      "fim": "2026-12-21",
+      "texto": "Recursos contra o indeferimento das isenções"
+    },
+    {
+      "inicio": "2027-01-04",
+      "texto": "Homologação das isenções"
+    },
+    {
+      "inicio": "2027-01-07",
+      "texto": "Prazo final para divulgação do resultado da análise das impugnações na área do candidato"
+    },
+    {
+      "inicio": "2027-01-07",
+      "texto": "Prazo final para pagamento da taxa de inscrição"
+    },
+    {
+      "inicio": "2027-01-13",
+      "texto": "Divulgação do deferimento das inscrições"
+    },
+    {
+      "inicio": "2027-01-14",
+      "fim": "2027-01-15",
+      "texto": "Recursos contra o indeferimento das inscrições"
+    },
+    {
+      "inicio": "2027-01-20",
+      "texto": "Homologação das inscrições"
+    },
+    {
+      "inicio": "2027-01-26",
+      "texto": "Divulgação do horário e local de aplicação das provas"
+    },
+    {
+      "inicio": "2027-02-14",
+      "texto": "Aplicação das provas objetiva e discursiva",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-02-15",
+      "texto": "Divulgação do gabarito preliminar e do caderno de questões"
+    },
+    {
+      "inicio": "2027-02-16",
+      "fim": "2027-02-17",
+      "texto": "Recursos contra o gabarito preliminar e o caderno de questões"
+    },
+    {
+      "inicio": "2027-03-04",
+      "texto": "Divulgação do parecer dos recursos deferidos contra o gabarito preliminar"
+    },
+    {
+      "inicio": "2027-03-04",
+      "texto": "Divulgação do resultado preliminar da prova objetiva"
+    },
+    {
+      "inicio": "2027-03-04",
+      "texto": "Divulgação das folhas de respostas da prova objetiva"
+    },
+    {
+      "inicio": "2027-03-05",
+      "fim": "2027-03-08",
+      "texto": "Recursos contra o resultado preliminar da prova objetiva"
+    },
+    {
+      "inicio": "2027-03-16",
+      "texto": "Divulgação do resultado definitivo da prova objetiva"
+    },
+    {
+      "inicio": "2027-03-16",
+      "texto": "Convocação para o procedimento de heteroidentificação"
+    },
+    {
+      "inicio": "2027-03-21",
+      "texto": "Aplicação do procedimento de heteroidentificação"
+    },
+    {
+      "inicio": "2027-03-24",
+      "texto": "Resultado preliminar do procedimento de heteroidentificação"
+    },
+    {
+      "inicio": "2027-03-25",
+      "fim": "2027-03-29",
+      "texto": "Recursos contra o resultado preliminar do procedimento de heteroidentificação"
+    },
+    {
+      "inicio": "2027-04-01",
+      "texto": "Resultado definitivo do procedimento de heteroidentificação"
+    },
+    {
+      "inicio": "2027-04-01",
+      "texto": "Divulgação dos candidatos habilitados à correção da prova discursiva"
+    },
+    {
+      "inicio": "2027-04-08",
+      "texto": "Divulgação do espelho de correção da prova discursiva"
+    },
+    {
+      "inicio": "2027-04-08",
+      "texto": "Divulgação do resultado preliminar da prova discursiva"
+    },
+    {
+      "inicio": "2027-04-09",
+      "fim": "2027-04-12",
+      "texto": "Recursos contra o resultado preliminar da prova discursiva"
+    },
+    {
+      "inicio": "2027-04-20",
+      "texto": "Divulgação do resultado definitivo da prova discursiva"
+    },
+    {
+      "inicio": "2027-04-20",
+      "texto": "Divulgação do resultado final e classificação"
+    },
+    {
+      "inicio": "2027-04-22",
+      "fim": "2027-04-23",
+      "texto": "Recursos contra o resultado final e classificação"
+    },
+    {
+      "inicio": "2027-04-28",
+      "texto": "Homologação do resultado final e classificação"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-12-06",
+    "fim": "2027-01-06"
+  },
+  "provas": [
+    {
+      "nivel": "medio",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Informática",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Legislação",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 30,
+          "valor": 2,
+          "total": 60
+        }
+      ]
+    },
+    {
+      "nivel": "superior",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 5,
+          "valor": 1.4,
+          "total": 7
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 5,
+          "valor": 1.4,
+          "total": 7
+        },
+        {
+          "nome": "Informática",
+          "questoes": 5,
+          "valor": 1.4,
+          "total": 7
+        },
+        {
+          "nome": "Legislação",
+          "questoes": 7,
+          "valor": 2,
+          "total": 14
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 26,
+          "valor": 2.5,
+          "total": 65
+        }
+      ]
+    }
+  ],
+  "notaMinima": "Nota igual ou superior a 60 pontos, numa escala de 0 a 100 pontos, no total das áreas de conhecimento da prova objetiva, além de não ser eliminado por outros critérios do edital (item 12.25). Para os cargos de nível superior, a correção da discursiva exige também classificação na linha de corte da tabela 14.1: 20 candidatos da ampla concorrência e todos os candidatos aprovados nas reservas PcD, AFIN e HIP, incluindo os empatados na última colocação; os demais são desclassificados (itens 14.2 a 14.2.2).",
+  "retificacoes": [
+    {
+      "data": "2026-12-02",
+      "titulo": "Retificação nº 01",
+      "resumo": "Adia a aplicação das provas objetiva e discursiva de 31/01/2027 para 14/02/2027, para cumprimento do intervalo previsto no art. 90 da Lei Orgânica Municipal. Altera os eventos posteriores do cronograma, incluindo resultados, recursos, heteroidentificação, correção da discursiva e homologação final, que passa para 28/04/2027."
+    }
+  ],
+  "cargos": [
+    {
+      "codigo": 201,
+      "nome": "Auxiliar Administrativo",
+      "nivel": "medio",
+      "vagas": 4,
+      "vagasTexto": "04 + CR",
+      "salario": "R$ 3.808,38",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino médio completo."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "Regimento Interno da Câmara. Funções da Administração: Planejamento, organização, direção e controle. Tomada de decisão e resolução de problemas. Aplicações práticas na administração pública. Processo de Comunicação Organizacional: Comunicação verbal e não verbal. Comunicação formal e informal. Barreiras à comunicação. Redação oficial e administrativa. Técnicas de atendimento ao público. Administração de Pessoas: Recrutamento e seleção. Treinamento e desenvolvimento. Avaliação de desempenho. Motivação e clima organizacional. Liderança e delegação. Estrutura de cargos, salários e benefícios. Relações interpessoais no ambiente de trabalho. Ética e conduta no serviço público. Gestão da Qualidade: Princípios da qualidade. Melhoria contínua. Qualidade no atendimento ao cidadão. Indicadores de desempenho e produtividade no setor público. Arquivologia e Gestão de Documentos: Conceitos básicos de arquivologia. Tipos de arquivos (corrente, intermediário e permanente). Métodos de arquivamento. Classificação, organização, conservação e destinação de documentos. Protocolo e tramitação de processos. Digitalização e gestão de documentos eletrônicos. Correspondência Oficial e Redação Administrativa: Formatos de documentos oficiais: ofício, memorando, requerimento, ata, despacho, portaria. Normas da redação oficial conforme o Manual de Redação da Presidência da República. Padrões de linguagem e objetividade. Administração Geral: Princípios da administração. Estrutura organizacional. Níveis organizacionais: estratégico, tático e operacional. Departamentalização e organogramas. Rotinas administrativas em órgãos públicos. Noções básicas de Administração Financeira e Orçamentária: Conceitos básicos de orçamento público. Receitas e despesas. Execução orçamentária. Noções de finanças públicas. Prestação de contas, controle interno e externo."
+    },
+    {
+      "codigo": 202,
+      "nome": "Editor de Vídeo",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 5.058,28",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino médio completo - Curso técnico em edição de vídeo e operação de softwares específicos de edição e tratamento audiovisual ou área correlata."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "jornalismo"
+      ],
+      "especificos": "Regimento Interno da Câmara. Fundamentos da linguagem audiovisual e da comunicação visual. História e evolução do vídeo e do cinema. Elementos da narrativa audiovisual: roteiro, cenas, sequências, planos, enquadramentos, movimentos de câmera, ângulos e continuidade visual. Princípios de montagem e edição de vídeo: cortes, transições, ritmo, composição, continuidade, ordenação de cenas e construção narrativa. Etapas da produção audiovisual: pré-produção, produção e pós-produção. Softwares de edição de vídeo: funcionalidades, ferramentas, interfaces, configuração de projetos e utilização de recursos de edição. Edição não linear e organização de linhas do tempo (timelines). Importação, seleção, corte, organização, sincronização, montagem e edição de clipes de vídeo. Edição multicâmera e sincronização de áudio e vídeo. Criação e aplicação de transições, títulos, créditos, legendas, máscaras, efeitos visuais e gráficos. Utilização de recursos de animação, keyframes, composição e efeitos de movimento (motion graphics). Aplicação de técnicas de chroma key e remoção de fundos. Fundamentos de imagem digital: resolução, proporção de tela, taxa de quadros (frames per second), pixels, formatos de imagem e vídeo, profundidade de cor, espaços de cor e compressão. Formatos de arquivos, contêineres e codecs de vídeo e áudio. Conversão, importação, exportação e compatibilidade de mídias. Configuração de projetos e parâmetros de renderização e exportação de vídeos para diferentes plataformas e dispositivos. Tratamento e correção de imagem: exposição, brilho, contraste, saturação, balanço de branco, temperatura de cor, matiz, tonalidade e correção de cores. Colorimetria e gradação de cores (color grading). Tratamento, edição e sincronização de áudio: cortes, mixagem, equalização, normalização de volume, redução de ruídos, aplicação de efeitos sonoros, trilhas musicais e ajustes de níveis de áudio. Produção de vídeos institucionais, informativos, educativos, jornalísticos, publicitários e para mídias digitais. Adaptação de conteúdo audiovisual para diferentes formatos, proporções e plataformas de publicação. Edição de vídeos para redes sociais, sites, apresentações, transmissões e campanhas institucionais. Técnicas de legendagem, inserção de caracteres, identificação de pessoas e informações na tela. Acessibilidade audiovisual: legendas descritivas, audiodescrição e recursos de acessibilidade na produção de vídeos. Gerenciamento e organização de arquivos e projetos audiovisuais. Catalogação, identificação, armazenamento, transferência e cópias de segurança (backup) de arquivos de mídia. Gerenciamento de mídias, arquivos temporários, proxies e renderização. Otimização do fluxo de trabalho (workflow), desempenho dos sistemas e resolução de problemas técnicos relacionados à edição. Noções de informática aplicada à edição de vídeo e requisitos de hardware para processamento audiovisual. Direitos autorais e propriedade intelectual aplicados à produção audiovisual. Direitos de uso de imagens, músicas, vídeos, fontes e demais elementos utilizados na edição. Direito de imagem e voz, autorização de uso de conteúdo e proteção de dados pessoais, conforme a Lei Geral de Proteção de Dados Pessoais (Lei Federal nº 13.709/2018). Ética profissional, responsabilidade na edição e integridade das informações em conteúdos audiovisuais."
+    },
+    {
+      "codigo": 203,
+      "nome": "Operador de Equipamentos Audiovisuais",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 5.058,28",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino médio completo - Curso técnico na área de atuação."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "jornalismo"
+      ],
+      "especificos": "Regimento Interno da Câmara. Fundamentos de Audiovisual: Conceitos básicos de audiovisual e linguagem audiovisual. Noções de captação, reprodução e transmissão de áudio e vídeo. Sistemas de conexão e transmissão de sinais, incluindo HDMI, SDI, USB, VGA e interfaces de rede aplicáveis. Sonorização e Operação de Equipamentos de Áudio: Fundamentos de acústica e propagação do som. Características e funcionamento de equipamentos de sonorização: microfones, mesas de som, amplificadores, caixas acústicas, monitores de áudio, processadores de sinal e acessórios. Tipos de microfones e suas aplicações. Mesas de som analógicas e digitais: canais, entradas e saídas, controles de ganho, equalização, volume, auxiliares e roteamento de sinais. Operação, regulagem e configuração de sistemas de sonorização. Conexões e cabeamento de áudio. Tipos de sinais e conectores. Ajuste de níveis de áudio, equalização, controle de volume e prevenção de microfonia e distorções. Montagem, instalação, passagem de cabos, teste e operação de sistemas de áudio em eventos e atividades institucionais. Equipamentos de Captação e Reprodução de Imagens: Noções de utilização de câmeras de vídeo, filmadoras, lentes, tripés, suportes, monitores, televisores, telas, projetores multimídia e painéis de LED. Noções de enquadramento, foco, exposição, balanço de branco, resolução, proporção de imagem, taxa de quadros e formatos de vídeo. Operação básica de equipamentos de projeção e exibição de imagens. Iluminação Cênica e Audiovisual: Fundamentos de iluminação. Tipos de equipamentos: refletores, luminárias, moving heads, painéis e fitas de LED, dimmers e controladoras. Noções de temperatura de cor, intensidade, direção da luz e efeitos de iluminação. Montagem, posicionamento e operação básica de sistemas de iluminação. Arquivos e Recursos Audiovisuais: Noções de captura, armazenamento, organização, conversão e edição básica de arquivos de áudio e vídeo. Formatos e mídias digitais. Organização e gerenciamento de arquivos audiovisuais. Manutenção e Conservação de Equipamentos: Conservação, limpeza, manutenção preventiva, armazenamento, transporte, inventário e controle de equipamentos e acessórios audiovisuais. Segurança do Trabalho: Normas de segurança aplicáveis às atividades audiovisuais. Prevenção de acidentes, análise de riscos, sinalização e isolamento de áreas de trabalho. Organização de cabos para prevenção de quedas. Segurança em instalações elétricas, trabalho em altura, prevenção e combate a incêndio e procedimentos de emergência."
+    },
+    {
+      "codigo": 204,
+      "nome": "Técnico Administrativo",
+      "nivel": "tecnico",
+      "vagas": 2,
+      "vagasTexto": "02 + CR",
+      "salario": "R$ 5.058,28",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino médio completo - Curso técnico reconhecido pelo órgão competente, em Administração, Secretariado, Gestão Pública, Recursos Humanos ou área correlata à atuação administrativa."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "Regimento Interno da Câmara. Noções de Administração: Organizações: conceitos, natureza, estrutura e funcionamento. Funções administrativas: planejamento, organização, direção e controle. Noções de planejamento nos níveis estratégico, tático e operacional. Ambiente organizacional. Comunicação nas organizações. Trabalho em equipe. Gestão da qualidade e melhoria das rotinas de trabalho. Rotinas Administrativas: Organização do ambiente de trabalho. Execução e acompanhamento de procedimentos administrativos. Recebimento, conferência, registro, encaminhamento e expedição de documentos. Organização e atualização de cadastros e registros administrativos. Tramitação e acompanhamento de processos e expedientes. Atendimento ao público interno e externo. Noções de gestão de pessoas: recrutamento, seleção, treinamento, desenvolvimento e avaliação de pessoal. Rotinas de apoio à administração de pessoal: organização de documentos funcionais, registros de frequência, controle de férias, licenças e afastamentos. Noções de Administração Pública: Conceitos e princípios fundamentais da Administração Pública. Organização da Administração Pública. Poderes e deveres do administrador público. Servidores públicos: noções de regime jurídico, direitos, deveres e responsabilidades. Atos administrativos: conceitos, requisitos, atributos, classificação e espécies. Noções de anulação e revogação dos atos administrativos. Responsabilidade civil da Administração Pública. Controle da Administração Pública: noções de controle interno, externo e social. Noções de licitações e contratos administrativos. Noções de Administração Financeira e Orçamentária: Conceitos básicos de orçamento público. Princípios orçamentários. Instrumentos de planejamento e orçamento: Plano Plurianual (PPA), Lei de Diretrizes Orçamentárias (LDO) e Lei Orçamentária Anual (LOA). Noções de receitas e despesas públicas: conceitos, classificações e estágios de execução. Noções de execução orçamentária e financeira. Exercício financeiro. Créditos adicionais. Noções da Lei nº 4.320/1964 e da Lei Complementar nº 101/2000 (Lei de Responsabilidade Fiscal). Redação Oficial: Características e normas da correspondência oficial: formas de cortesia, formas e expressões de tratamento, vocativos, emprego dos pronomes de tratamento e endereçamento. Padrão Ofício. Clareza, concisão, formalidade, impessoalidade e padronização da redação oficial. Características e definições dos atos oficiais: alvará, ata, certidão, circular, comunicado, decreto, edital, memorando, ofício, portaria e requerimento. Arquivologia: Definição e função dos arquivos. Princípios de Arquivologia. Ciclo vital dos documentos. Organização e administração de arquivos. Gestão de documentos: produção, tramitação, uso, avaliação e arquivamento. Classificação e ordenação de documentos. Métodos de arquivamento. Tabelas de temporalidade e destinação de documentos. Preservação, conservação e acesso aos documentos. Protocolo: recebimento, registro, classificação, distribuição e expedição de documentos."
+    },
+    {
+      "codigo": 205,
+      "nome": "Técnico em Contabilidade",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01 + CR",
+      "salario": "R$ 5.058,28",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino médio completo - Curso técnico em Contabilidade reconhecido pelo órgão competente."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "contabilidade"
+      ],
+      "especificos": "Regimento Interno da Câmara. Contabilidade Geral e de Custos: Estrutura Conceitual para Relatório Financeiro do Conselho Federal de Contabilidade. Princípios de Contabilidade. Equação Fundamental do Patrimônio. Ativo, Passivo, Patrimônio Líquido, Receitas e Despesas: conceitos e classificação. Demonstrações Contábeis Obrigatórias. Lei 6.404/1976 e alterações posteriores. Fatos Contábeis e Escrituração. Operações com Mercadorias e seus impactos tributários: sistematização e contabilização. Critérios de Avaliação e Mensuração de Ativos e Passivos. Depreciação, Exaustão e Amortização. Balancete de verificação. Plano de Contas: contas de resultado e contas patrimoniais. Receitas e Despesas: classificação e apuração de resultados. Terminologia básica, classificação e conceitos de Contabilidade de Custos. Critérios de Avaliação dos Estoques. Métodos de Custeio. Contabilidade Aplicada ao Setor Público: Conceito, objeto, objetivos, princípios, regimes, campos de aplicação. Receitas e Despesas públicas: conceitos, classificações oficiais e doutrinárias, regime de apuração, estágios de execução, variações patrimoniais, regime de adiantamento, restos a pagar. Normas Brasileiras de Contabilidade Aplicadas ao Setor Público (NBC TSP), editadas pelo Conselho Federal de Contabilidade. Manual de Contabilidade Aplicada ao Setor Público (MCASP) - 11ª Edição. Plano de Contas Aplicado ao Setor Público (PCASP) e Escrituração contábil de operações típicas do setor público. Demonstrações Contábeis Aplicadas ao Setor Público. Administração Financeira e Orçamentária: Orçamento Público: Conceitos, tipos, técnicas ou modelos de elaboração. Princípios Orçamentários. Instrumentos de Planejamento previstos na CF/1988: PPA, LDO e LOA. Ciclo orçamentário: etapas de desenvolvimento da Lei Orçamentária Anual e vedações gerais ao ciclo orçamentário. Créditos adicionais: tipos, fontes e condições para abertura. Exercício Financeiro e Restos a Pagar. Normas gerais de direito financeiro: Lei nº 4.320, de 17 de março de 1964. Lei Complementar nº 101, de 04 de maio de 2000."
+    },
+    {
+      "codigo": 206,
+      "nome": "Técnico em Informática",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01 + CR",
+      "salario": "R$ 5.058,28",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino médio completo - Curso técnico reconhecido na área de Informática ou áreas correlatas."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "ti"
+      ],
+      "especificos": "Regimento Interno da Câmara. Gerenciamento de Projetos: Conceitos básicos, planejamento, execução e acompanhamento de projetos. Arquitetura e Montagem de Computadores: Conceitos de arquitetura de computadores. Componentes de hardware: processadores, placas-mãe, memórias, dispositivos de armazenamento, fontes de alimentação e placas de expansão. Montagem, desmontagem, instalação, configuração e manutenção de computadores. Diagnóstico e solução de problemas de hardware. Identificação e substituição de componentes. Manutenção preventiva e corretiva. Sistemas Operacionais: Conceitos, funções e características dos sistemas operacionais. Instalação, configuração, atualização e manutenção de sistemas operacionais. Sistemas Windows e Linux: conceitos básicos, gerenciamento de arquivos e diretórios, usuários e permissões, instalação e configuração de programas, gerenciamento de dispositivos e drivers. Ferramentas e comandos básicos de administração e diagnóstico. Backup e recuperação de dados. Impressoras e Periféricos: Tipos, características e funcionamento de impressoras e dispositivos periféricos. Instalação, configuração e manutenção de impressoras locais e de rede. Instalação e atualização de drivers. Diagnóstico e solução de problemas de impressão. Configuração e manutenção de scanners, monitores, teclados, mouses e demais periféricos. Segurança da Informação: Conceitos básicos. Políticas de segurança. Classificação de informações. Análise de vulnerabilidades. Ameaças e riscos à segurança da informação. Softwares maliciosos (vírus, spywares, rootkits e outros). Ferramentas e mecanismos de segurança (antivírus, antispam, antispyware e firewall). Criptografia, protocolos criptográficos, sistemas de criptografia e aplicações. Arquitetura e Tecnologias de Sistemas de Informação: Workflow e gerenciamento eletrônico de documentos. Arquitetura cliente- servidor. Arquitetura distribuída. Ferramentas de gerenciamento de conteúdo (CMS). Noções de linguagens de programação. Redes de Computadores: Tipos de rede (LAN, MAN, WAN, PAN). Arquiteturas de rede. Topologias. Modelo OSI da ISO. Implementação, administração, configuração e manutenção de redes de computadores. Serviços de transferência de arquivos (HTTP, HTTPS, FTP). Serviços de nomes (DNS). Serviço de configuração (DHCP). Equipamentos de conexão e transmissão (gateways, switches e roteadores). Meios de transmissão (par trançado, fibra óptica e link de rádio). Cabeamento estruturado. Configuração e compartilhamento de recursos em redes. Navegadores de Internet: Conceitos, funcionalidades, configurações e utilização dos navegadores Microsoft Edge, Mozilla Firefox e Google Chrome."
+    },
+    {
+      "codigo": 207,
+      "nome": "Técnico em Produção Audiovisual/Transmissão",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 5.058,28",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino médio completo - Curso técnico em Produção Audiovisual, Rádio e TV, Multimídia ou área correlata."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "jornalismo"
+      ],
+      "especificos": "Regimento Interno da Câmara. Fundamentos de Audiovisual: Fundamentos de audiovisual e linguagem audiovisual. Equipamentos de captação e reprodução de imagens: câmeras de vídeo, filmadoras, lentes, tripés, suportes, monitores, televisores, telas, projetores multimídia e painéis de LED. Noções de enquadramento, foco, exposição, balanço de branco, resolução, proporção de imagem, taxa de quadros e formatos de vídeo. Sistemas de conexão e transmissão de sinais de áudio e vídeo, incluindo HDMI, SDI, USB, VGA e interfaces de rede aplicáveis. Operação, configuração e integração de equipamentos audiovisuais. Produção e Transmissão Audiovisual: Preparação e operação de apresentações multimídia, projeções, gravações, videoconferências e transmissões ao vivo. Operação de switchers de vídeo (mesas de corte): entradas e saídas de sinais, seleção e comutação de fontes, pré-visualização, transmissão de programa, transições, inserção de caracteres, imagens e efeitos. Configuração e operação de encoders de áudio e vídeo, por hardware e software. Codificação e compressão de áudio e vídeo, codecs, resolução, taxa de quadros, bitrate e controle de qualidade da transmissão. Protocolos e tecnologias de transmissão e distribuição de conteúdo audiovisual pela internet, incluindo RTMP, RTMPS, SRT, HLS, RTSP e WebRTC. Configuração, monitoramento e diagnóstico de transmissões ao vivo. Noções de infraestrutura de rede aplicada ao streaming: largura de banda, latência, estabilidade da conexão e perda de pacotes. Integração de equipamentos de captação, corte, codificação e transmissão. Sonorização e Operação de Equipamentos de Áudio: Fundamentos de acústica e propagação do som. Equipamentos de sonorização: microfones, mesas de som analógicas e digitais, amplificadores, caixas acústicas, monitores de áudio, processadores de sinal e acessórios. Tipos de microfones e suas aplicações. Operação e configuração de mesas de som: canais, entradas e saídas, ganho, equalização, volume, auxiliares e roteamento de sinais. Conexões e cabeamento de áudio. Ajuste de níveis, prevenção de microfonia e distorções. Captação, mixagem e monitoramento de áudio em gravações e transmissões ao vivo. Integração entre sistemas de áudio e vídeo, sincronização e monitoramento dos sinais. Iluminação Cênica e Audiovisual: Fundamentos de iluminação cênica e audiovisual. Equipamentos de iluminação: refletores, luminárias, moving heads, painéis e fitas de LED, dimmers, controladoras, mesas de iluminação e acessórios. Temperatura de cor, intensidade luminosa, direção da luz, cores, focos e efeitos de iluminação. Operação, montagem, posicionamento, endereçamento, programação e controle de sistemas de iluminação. Protocolo DMX512 e noções de integração entre equipamentos e controladoras de iluminação. Informática Aplicada ao Audiovisual: Operação de softwares de apresentação e reprodução de mídia. Gerenciamento de arquivos e mídias digitais. Compatibilidade de formatos e resolução de problemas técnicos. Noções de captura, armazenamento, organização, conversão e edição básica de arquivos de áudio e vídeo. Manutenção e Conservação de Equipamentos: Identificação e correção de falhas em equipamentos, conexões, sinais e sistemas audiovisuais. Conservação, limpeza, manutenção preventiva, armazenamento, transporte, inventário e controle de equipamentos e acessórios. Segurança do Trabalho: Normas de segurança do trabalho aplicáveis às atividades audiovisuais. Prevenção de acidentes, análise de riscos, sinalização e isolamento de áreas de trabalho, organização de cabos para prevenção de quedas, segurança em instalações elétricas, trabalho em altura, prevenção e combate a incêndio e procedimentos de emergência."
+    },
+    {
+      "codigo": 101,
+      "nome": "Advogado",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 + CR",
+      "salario": "R$ 10.055,18",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Ensino superior completo - Curso de Graduação em Direito c/c inscrição regular na Ordem dos Advogados do Brasil (OAB)."
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "02 questões técnicas de conhecimentos específicos, aplicadas com a objetiva; até 30 linhas por questão, total de 100 pontos e mínimo de 60 pontos. Correção conforme a linha de corte da tabela 14.1 (item 14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "social_juridico",
+      "profissoes": [
+        "direito"
+      ],
+      "especificos": "Direito Constitucional: Regimento Interno da Câmara. Princípios fundamentais. Direitos e garantias fundamentais. Poder constituinte originário e derivado. Normas constitucionais e hierarquia de leis. Interpretação das normas constitucionais. Controle de constitucionalidade. Controle concreto e abstrato de constitucionalidade. Habeas corpus, mandados de segurança, mandado de injunção e habeas data. Organização do Estado: Poderes e funções; repartição de competências. União, os Estados e os Municípios: atribuições; competência. Intervenção Estatal. Organização dos Poderes. Sistema de freios e contrapesos. Poder Legislativo: organização, funcionamento e atribuições. Processo legislativo. Orçamento e fiscalização orçamentária e financeira. Tribunal de Contas do Estado. Poder Executivo: organização e funcionamento. Poder Judiciário: organização, funcionamento e competências. Funções essenciais à Justiça. Tributação e orçamento. Ordem econômica e financeira. Intervenção do estado no domínio econômico. Tratamento constitucional dos servidores públicos. Seguridade Social. Lei Orgânica do Município. Direito Administrativo: Princípios constitucionais e infraconstitucionais do Direito Administrativo. Fontes do Direito Administrativo. Administração Pública: conceito, estrutura, poderes e deveres do administrador público. Administração Pública direta e indireta. Agências Reguladoras. Controle da Administração Pública. Ato administrativo. Poderes da administração. Bens públicos. Desapropriação. Processo Administrativo. Serviços públicos: conceito, classificação, regulamentação, formas e competência de prestação. Concessão e autorização dos serviços públicos. Convênios e consórcios administrativos. Parcerias público-privadas (Lei nº 11.079/2004). Organização do serviço público. Agentes públicos. Responsabilidades dos agentes públicos: civil, administrativa e criminal. Processo administrativo disciplinar. Regime previdenciário do servidor público. Concurso público. Licitações e contratos na administração pública. Responsabilidade Civil do Estado. Responsabilização administrativa e jurisdicional. Improbidade administrativa. Lei de acesso à informação (Lei nº 12.527/2011). Direito Civil: Lei de Introdução às Normas do Direito Brasileiro. Das pessoas naturais e jurídicas. Domicílio. Dos bens. Fatos jurídicos. Do negócio jurídico. Do ato jurídico lícito e ilícito. Da prescrição e da decadência. Das obrigações e suas modalidades. Adimplemento e extinção das obrigações. Inadimplemento das obrigações. Dos contratos: dos contratos em geral. Das espécies de contratos. Da responsabilidade civil. Posse e propriedade. Usucapião. Lei de Registros Públicos. Direito Processual Civil: Princípios Gerais do Processo Civil. Das normas fundamentais e da aplicação das normas do Processo Civil. Competência. Partes e procuradores. Intervenção de terceiros. Desconsideração da personalidade jurídica. Do Juiz e dos Auxiliares da Justiça. Atos Processuais. Comunicação dos Atos Processuais. Tutela provisória: tutela de urgência e tutela de evidência. Formação, da suspensão e da extinção do processo. Parte Especial do Código de Processo Civil: Do procedimento comum. Do cumprimento da sentença. Dos procedimentos especiais: das ações possessórias; dos embargos de terceiro; da ação monitória. Dos procedimentos de jurisdição voluntária. Do processo de execução. Dos embargos à execução. Da ordem dos processos e dos processos de competência originária dos tribunais: disposições gerais; do conflito de competências; da ação rescisória; do incidente de resolução de demandas repetitivas; da reclamação. Dos recursos. Ação de Improbidade Administrativa. Juizados Especiais (Lei nº 9.099/95 e 10.259/01). Juizado Especial da Fazenda Pública (Lei Federal 12.153/2009). Execução Fiscal (Lei nº 6830/90). Direito Urbanístico: Teoria Geral e Fundamentos: Conceito, objeto, autonomia e princípios do Direito Urbanístico. Função social da cidade e da propriedade urbana. Direito à cidade e direito à moradia. Ordem Urbanística Constitucional, Estatuto da Metrópole e Estatuto da Cidade: Estatuto da Metrópole (Lei Federal nº 13.089/2015). Estatuto da Cidade (Lei Federal nº 10.257/2001): diretrizes gerais, gestão democrática, Plano Diretor e instrumentos de política urbana (outorga onerosa, transferência do direito de construir, Parcelamento, Edificação ou Utilização Compulsórios (PEUC), IPTU progressivo no tempo, desapropriação-sanção, consórcio imobiliário e direito de preempção). Parcelamento e Ordenamento do Solo Urbano: Loteamento, desmembramento e arruamento. Lei Federal nº 6.766/1979 e alterações legislativas posteriores. Regularização Fundiária Urbana (REURB): Legislação federal (Lei nº 13.465/2017) e instrumentos de REURB-S e REURB-E aplicados ao contexto municipal. Usucapião especial urbana. Proteção e Tutela da Ordem Urbanística: Poder de polícia urbanístico, licenciamento, fiscalização e sanções. Controle jurisdicional e extrajudicial (Ação Civil Pública, Ação Popular e Termos de Ajustamento de Conduta). Direito Ambiental: Fundamentos e Princípios: Princípios constitucionais e gerais do Direito Ambiental (prevenção, precaução, poluidor-pagador, usuário- pagador, cooperação, informação e participação). Conceito jurídico de meio ambiente e seus aspectos (natural, artificial, cultural e do trabalho). Política Nacional do Meio Ambiente (PNMA) e SISNAMA: Lei Federal nº 6.938/1981 e Regulamentação. Instrumentos de proteção ambiental. Licenciamento ambiental e avaliação de impacto ambiental (EIA/RIMA). Resoluções CONAMA nº 01/1986, nº 237/1997 e nº 378/2006. Repartição de competências materiais e legislativas ambientais (Lei Complementar nº 140/2011). Legislação Ambiental Específica: Código Florestal (Lei Federal nº 12.651/2012), Áreas de Preservação Permanente (APP) e Reserva Legal urbana e rural; Sistema Nacional de Unidades de Conservação - SNUC (Lei Federal nº 9.985/2000); Recursos Hídricos (Lei Federal nº 9.433/1997) e saneamento básico (Lei Federal nº 11.445/2007 e Lei Federal nº 14.026/2020); Política Nacional de Resíduos Sólidos (Lei Federal nº 12.305/2010). Responsabilidade e Tutela Ambiental: Responsabilidade administrativa, civil (objetiva, solidária e propter rem) e penal por danos ambientais. Crimes ambientais e sanções (Lei Federal nº 9.605/1998 e Decreto nº 6.514/2008). Função do Município na fiscalização e aplicação de penalidades. Direito Tributário e Direito Financeiro: Sistema Tributário Nacional e Competências: Conceito de tributo e espécies tributárias. Princípios constitucionais tributários e limitações ao poder de tributar. Imunidades, isenções, não incidência e diferimento. Competência tributária municipal e conflitos de competência. O novo modelo de tributação sobre o consumo decorrente da Reforma Tributária (Emenda Constitucional nº 132/2023): Imposto sobre Bens e Serviços (IBS), princípio do destino, não cumulatividade plena, atuação do Comitê Gestor do IBS e período de transição entre a legislação do ISSQN e do IBS. Obrigação e Crédito Tributário: Fato gerador, hipótese de incidência e regra-matriz de incidência. Sujeição ativa e passiva, solidariedade e domicílio tributário. Responsabilidade tributária (sucessores, terceiros e infrações). Denúncia espontânea. Lançamento tributário e modalidades. Suspensão, extinção e exclusão do crédito tributário. Tributos Municipais em Espécie (Legislação Federal e Local): IPTU: Regra-matriz, imunidades, isenções, progressividade e lançamento no Código Tributário Municipal. ISSQN: Lei Complementar Federal nº 116/2003. Local da prestação, alíquotas, sujeição passiva e retenção na fonte. ITBI: Regra-matriz, momento de ocorrência do fato gerador, base de cálculo e imunidades. Taxas e Contribuição de Melhoria: Taxas pelo exercício do poder de polícia e por serviços públicos. Contribuição de Melhoria. Precedentes e Súmulas dos Tribunais Superiores (STJ e STF)."
+    },
+    {
+      "codigo": 102,
+      "nome": "Analista Contábil",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 6.200,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Ensino superior completo – Curso de Graduação em Ciências Contábeis, Gestão Financeira, Ciências Econômicas ou áreas afins."
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "02 questões técnicas de conhecimentos específicos, aplicadas com a objetiva; até 30 linhas por questão, total de 100 pontos e mínimo de 60 pontos. Correção conforme a linha de corte da tabela 14.1 (item 14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "contabilidade",
+        "controle_interno"
+      ],
+      "especificos": "Regimento Interno da Câmara. Contabilidade Geral: Conceitos, objetivos e finalidade da Contabilidade. Patrimônio: conceitos, composição e representação. Ativo, Passivo e Patrimônio Líquido. Equação fundamental do patrimônio. Contas contábeis: conceito, classificação e funcionamento. Débito e crédito. Método das partidas dobradas. Fatos contábeis e variações patrimoniais. Escrituração contábil: procedimentos, lançamentos e livros contábeis (Diário e Razão). Plano de Contas. Documentação contábil e classificação de documentos. Balancete de verificação. Conciliação de contas. Apuração de resultados. Noções de demonstrações contábeis: finalidade, estrutura e interpretação básica do Balanço Patrimonial e da Demonstração do Resultado do Exercício. Contabilidade de Custos: Conceitos e terminologia básica. Classificação dos custos e despesas. Custos diretos e indiretos. Custos fixos e variáveis. Apropriação e rateio de custos. Centros de custos. Avaliação e controle de estoques. Noções de métodos de custeio. Contabilidade Aplicada ao Setor Público: Conceitos, objetivos, objeto e campo de aplicação. Patrimônio público: composição e variações patrimoniais. Receitas e despesas públicas: conceitos, classificações e estágios de execução. Receitas orçamentárias e extraorçamentárias. Despesas orçamentárias e extraorçamentárias. Procedimentos contábeis relacionados ao empenho, liquidação e pagamento da despesa pública. Regime orçamentário e regime patrimonial. Restos a pagar processados e não processados. Despesas de exercícios anteriores. Regime de adiantamento e suprimento de fundos. Plano de Contas Aplicado ao Setor Público (PCASP): estrutura e funcionamento. Noções de escrituração contábil de operações típicas do setor público. Normas Brasileiras de Contabilidade Aplicadas ao Setor Público (NBC TSP). Manual de Contabilidade Aplicada ao Setor Público (MCASP). Noções de Demonstrações Contábeis Aplicadas ao Setor Público: finalidade, estrutura e identificação das informações do Balanço Orçamentário, Balanço Financeiro, Balanço Patrimonial e Demonstração das Variações Patrimoniais. Administração Financeira e Orçamentária: Noções de orçamento público. Princípios orçamentários. Instrumentos de planejamento e orçamento previstos na Constituição Federal de 1988: Plano Plurianual (PPA), Lei de Diretrizes Orçamentárias (LDO) e Lei Orçamentária Anual (LOA). Classificação das receitas e despesas orçamentárias. Ciclo orçamentário. Execução orçamentária e financeira. Procedimentos de acompanhamento e controle da execução da receita e da despesa pública. Créditos adicionais: conceitos, tipos e condições para abertura. Exercício financeiro. Normas gerais de direito financeiro: Lei nº 4.320, de 17 de março de 1964. Lei Complementar nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal)."
+    },
+    {
+      "codigo": 103,
+      "nome": "Analista Jurídico",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 6.200,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Ensino superior completo - Curso de Graduação em Direito"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "02 questões técnicas de conhecimentos específicos, aplicadas com a objetiva; até 30 linhas por questão, total de 100 pontos e mínimo de 60 pontos. Correção conforme a linha de corte da tabela 14.1 (item 14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "social_juridico",
+      "profissoes": [
+        "direito",
+        "controle_interno"
+      ],
+      "especificos": "Direito Constitucional: Constituição. Regimento Interno da Câmara. Conceito, objeto, elementos e classificações. Supremacia da Constituição. Aplicabilidade das normas constitucionais. Interpretação das normas constitucionais. Poder constituinte. Características. Poder constituinte originário. Poder constituinte derivado. Princípios fundamentais. Direitos e garantias fundamentais. Direitos e deveres individuais e coletivos. Habeas corpus, mandado de segurança, mandado de injunção e habeas data. Direitos sociais. Nacionalidade. Direitos políticos. Partidos políticos. Organização do Estado. Organização político-administrativa. Estado federal brasileiro. A União. Estados federados. Municípios. O Distrito Federal. Territórios. Administração Pública. Disposições gerais. Servidores públicos. Militares dos estados, do Distrito Federal e dos territórios. Organização dos poderes no Estado. Mecanismos de freios e contrapesos. Poder Legislativo. Poder Executivo. Poder Judiciário. Controle da constitucionalidade. Sistemas gerais e sistema brasileiro. Controle incidental ou concreto. Controle abstrato de constitucionalidade. Exame in abstractu da constitucionalidade de proposições legislativas. Ação declaratória de constitucionalidade. Ação direta de inconstitucionalidade. Arguição de descumprimento de preceito fundamental. Ação direta de inconstitucionalidade por omissão. Ação direta de inconstitucionalidade interventiva. Defesa do Estado e das instituições democráticas. Sistema Tributário Nacional. Princípios gerais. Limitações do poder de tributar. Impostos da União, dos estados e dos municípios. Repartição das receitas tributárias. Finanças públicas. Normas gerais. Orçamentos. Ordem econômica e financeira. Princípios gerais da atividade econômica. Ordem social. Direito Administrativo: Introdução ao direito administrativo. Origem, natureza jurídica e objeto do direito administrativo. Os diferentes critérios adotados para a conceituação do direito administrativo. Fontes do direito administrativo. Administração Pública. Administração Pública em sentido amplo e em sentido estrito. Administração Pública em sentido objetivo e em sentido subjetivo. Regime jurídico administrativo. Conceito. Conteúdo: supremacia do interesse público sobre o privado e indisponibilidade, pela Administração, dos interesses públicos. Princípios expressos e implícitos da Administração Pública. Jurisprudência aplicada dos tribunais superiores. Organização administrativa. Centralização, descentralização, concentração e desconcentração. Administração direta. Administração indireta. Atos administrativos. Conceito. Fatos da administração, atos da administração e atos administrativos. Requisitos ou elementos. Atributos. Classificação. Atos administrativos em espécie. O silêncio no direito administrativo. Extinção dos atos administrativos: revogação, anulação e cassação. Convalidação. Vinculação e discricionariedade. Contratos administrativos. Controle da Administração Pública: conceito, tipos, forma - controle externo, controle interno, controle parlamentar, controle social, controle jurisdicional; Responsabilidade Civil da Administração. Legislação pertinente. Direito Civil: Lei de introdução às normas do direito brasileiro. Vigência, aplicação, obrigatoriedade, interpretação e integração das leis. Conflito das leis no tempo. Eficácia das leis no espaço. Pessoas naturais. Conceito. Início da pessoa natural. Personalidade. Capacidade. Direitos da personalidade. Nome civil. Estado civil. Domicílio. Ausência. Pessoas jurídicas. Disposições gerais. Conceito e elementos caracterizadores. Constituição. Extinção. Capacidade e direitos da personalidade. Domicílio. Sociedades de fato. Associações. Sociedades. Fundações. Grupos despersonalizados. Desconsideração da personalidade jurídica. Responsabilidade da pessoa jurídica e dos sócios. Bens. Diferentes classes. Bens corpóreos e incorpóreos. Bens no comércio e fora do comércio. Fato jurídico. Negócio jurídico. Disposições gerais. Classificação e interpretação. Elementos. Representação. Condição, termo e encargo. Defeitos do negócio jurídico. Existência, eficácia, validade, invalidade e nulidade do negócio jurídico. Simulação. Atos jurídicos lícitos e ilícitos. Prescrição e decadência. Prova do fato jurídico. Obrigações. Características. Elementos. Princípios. Boa-fé. Obrigação complexa. Obrigações de dar, de fazer e de não fazer. Obrigações alternativas e facultativas. Obrigações divisíveis e indivisíveis. Obrigações solidárias. Obrigações civis e naturais, de meio, de resultado e de garantia. Obrigações de execução instantânea, diferida e continuada. Obrigações puras e simples, condicionais, a termo e modais. Obrigações líquidas e ilíquidas. Obrigações principais e acessórias. Transmissão das obrigações. Adimplemento e extinção das obrigações. Inadimplemento das obrigações. Contratos. Princípios. Classificação. Contratos em geral. Disposições gerais. Interpretação. Extinção. Espécies de contratos regulados no Código Civil. Atos unilaterais. Direito Tributário: Sistema tributário nacional e federalismo fiscal. Código Tributário Nacional. Lei de Execução Fiscal (Lei nº 6.830/1980). Legislação Especial: Lei n.º 13.869/2019 - Dispõe sobre os crimes de abuso de autoridade. Lei n.º 14.133/2021 - Lei de Licitações e Contratos Administrativos. Lei n.º 12.846/2013 – Anticorrupção. Lei Orgânica do Município de Paranaguá – PR. Lei Complementar n.º 101/2000 – Lei de Responsabilidade Fiscal."
+    },
+    {
+      "codigo": 104,
+      "nome": "Analista Administrativo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 + CR",
+      "salario": "R$ 6.200,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Ensino superior completo – Curso de Graduação em Administração, Administração Pública, Gestão Pública ou áreas afins."
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "02 questões técnicas de conhecimentos específicos, aplicadas com a objetiva; até 30 linhas por questão, total de 100 pontos e mínimo de 60 pontos. Correção conforme a linha de corte da tabela 14.1 (item 14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "administracao"
+      ],
+      "especificos": "Regimento Interno da Câmara. Administração Geral e Gestão Organizacional: Organizações: natureza, desenvolvimento, cultura, estrutura e comportamento organizacional. Teorias da Administração. Funções administrativas: planejamento, organização, direção e controle. Planejamento estratégico, tático e operacional. Diagnóstico organizacional. Gestão por processos. Gestão da qualidade e melhoria contínua. Gestão de projetos: planejamento, execução, monitoramento e avaliação. Gestão de indicadores de desempenho. Tomada de decisão e resolução de problemas organizacionais. Gestão de resultados e avaliação de desempenho institucional. Gestão de Pessoas e Administração de Pessoal: Políticas e estratégias de gestão de pessoas na Administração Pública. Legislação e Regime Jurídico dos Servidores Públicos: Estatuto dos Servidores Públicos do Município e suas alterações. Constituição Federal de 1988: disposições relativas à Administração Pública e aos servidores públicos, especialmente os arts. 37 a 41. Acumulação de cargos, empregos e funções públicas. Regime Previdenciário dos Servidores Públicos: Regime Geral de Previdência Social (RGPS) e Regime Próprio de Previdência Social (RPPS). Organização e funcionamento dos regimes previdenciários. Vinculação previdenciária dos servidores públicos. Contribuições previdenciárias dos servidores e do ente público. Aposentadorias e pensões dos servidores públicos. Compensação previdenciária entre regimes. Obrigações e procedimentos relacionados à gestão previdenciária. Administração Pública e Direito Administrativo: Administração Pública: organização, estrutura e princípios expressos e reconhecidos. Poderes e deveres administrativos. Atos administrativos: conceito, elementos, requisitos, atributos, classificação e espécies. Anulação, revogação, invalidação e convalidação dos atos administrativos. Improbidade administrativa. Responsabilidade civil do Estado. Controle da Administração Pública: controle interno, externo, parlamentar, jurisdicional e social. Transparência, prestação de contas e responsabilização dos agentes públicos. Administração Financeira, Orçamentária e Responsabilidade Fiscal: Administração Financeira e Orçamentária: conceitos, objetivos e instrumentos de planejamento. Orçamento público: princípios, elaboração, execução e controle. Plano Plurianual (PPA), Lei de Diretrizes Orçamentárias (LDO) e Lei Orçamentária Anual (LOA). Ciclo orçamentário. Receitas e despesas públicas: classificação, estágios de execução e controle. Análise de investimentos e financiamento. Avaliação de projetos. Lei nº 4.320/1964. Lei Complementar nº 101/2000 (Lei de Responsabilidade Fiscal): despesa total com pessoal, limites de gastos com pessoal dos entes federativos e dos Poderes, limites de alerta e prudencial, vedações legais, medidas de controle e recondução aos limites estabelecidos. Relatório de Gestão Fiscal (RGF): demonstrativos e acompanhamento das despesas com pessoal. Licitações e Contratos Administrativos: Lei Federal nº 14.133/2021 e suas alterações. Princípios, objetivos e fases do processo licitatório. Planejamento das contratações públicas. Estudos técnicos preliminares, análise de riscos e elaboração de termos de referência. Modalidades e critérios de julgamento. Contratação direta: dispensa e inexigibilidade de licitação. Procedimentos licitatórios. Contratos administrativos: formalização, execução, fiscalização, alterações e extinção. Gestão e fiscalização contratual. Responsabilidades dos agentes públicos envolvidos nas contratações."
+    },
+    {
+      "codigo": 105,
+      "nome": "Analista Administrativo (RH)",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 6.200,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Ensino superior completo – Curso de Graduação em Administração, Administração Pública, Gestão de Recursos Humanos, Gestão de Pessoas ou áreas afins."
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "02 questões técnicas de conhecimentos específicos, aplicadas com a objetiva; até 30 linhas por questão, total de 100 pontos e mínimo de 60 pontos. Correção conforme a linha de corte da tabela 14.1 (item 14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "administracao"
+      ],
+      "especificos": "Regimento Interno da Câmara. Gestão de Pessoas: Recrutamento e seleção de pessoal: planejamento, técnicas e etapas. Admissão de pessoal: procedimentos e documentação. Remuneração e compensação de pessoal. Desligamento de pessoal. Políticas de Gestão de Recursos Humanos. Treinamento e desenvolvimento de pessoas. Desenvolvimento de Recursos Humanos e educação corporativa. Legislação e Administração de Pessoal no Serviço Público: Estatuto dos Servidores Públicos do Município e suas alterações: regime jurídico, provimento e vacância de cargos, direitos, deveres, vantagens, licenças, responsabilidades e regime disciplinar. Tratamento constitucional dos servidores públicos. Folha de pagamento: elaboração, processamento, cálculo de remunerações, vencimentos, vantagens, descontos e consignações. Encargos sociais, trabalhistas e previdenciários incidentes sobre a folha de pagamento. Regimes previdenciários aplicáveis aos servidores públicos: Regime Geral de Previdência Social (RGPS) e Regime Próprio de Previdência Social (RPPS), quando existente. Contribuições previdenciárias e obrigações relacionadas à gestão de pessoal. Gestão de Pessoas na Administração Pública e Responsabilidade Fiscal: Despesas com pessoal na Administração Pública. Lei Complementar nº 101/2000 (Lei de Responsabilidade Fiscal): definição de despesa total com pessoal, limites de despesa com pessoal para os entes federativos e Poderes, apuração dos limites, limites prudencial e de alerta, medidas de controle e recondução aos limites legais. Sistema de Informação de Recursos Humanos: Conceitos de sistema de informação de recursos humanos. Organização e controle de dados de pessoal. Cadastro e registros funcionais. Gestão e atualização de informações dos servidores. Comunicação corporativa e trabalho em equipe. Elementos da comunicação e suas técnicas. Comunicação corporativa e sua importância. Trabalho em equipe e suas características. Relações interpessoais no ambiente de trabalho. Noções de conflito organizacional e estratégias de prevenção e resolução."
+    },
+    {
+      "codigo": 106,
+      "nome": "Analista Legislativo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 + CR",
+      "salario": "R$ 6.200,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Ensino superior completo - Curso de Graduação em Direito."
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "02 questões técnicas de conhecimentos específicos, aplicadas com a objetiva; até 30 linhas por questão, total de 100 pontos e mínimo de 60 pontos. Correção conforme a linha de corte da tabela 14.1 (item 14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "direito",
+        "administrativo"
+      ],
+      "especificos": "Regimento Interno da Câmara. Organização do ambiente de trabalho. Processos administrativos: conceito, princípios, fases (planejamento, organização, direção e controle) e modalidades. Ética na Administração Pública. Sistema de Informações Organizacionais. Direito Administrativo: Atos Administrativos, Contratos Administrativos, Bens Públicos, Serviços Públicos, Licitação, Processo Administrativo Disciplinar e Responsabilidade do Agente Público. Administração de Recursos Humanos. Métodos e técnicas de pesquisa. Orçamentos. Direito Constitucional: Princípios fundamentais. Direitos e garantias fundamentais. Poder constituinte originário e derivado. Normas constitucionais e hierarquia de leis. Interpretação das normas constitucionais. Direito Legislativo e Processo Legislativo: Organização e funcionamento do Poder Legislativo Municipal. Competências e atribuições da Câmara Municipal. Processo legislativo: conceito, princípios, espécies normativas e fases de tramitação das proposições legislativas. Iniciativa legislativa. Apresentação, discussão, votação, aprovação, sanção, veto, promulgação e publicação das normas. Emendas e demais instrumentos de alteração das proposições legislativas. Competências legislativas do Município. Lei Orgânica do Município: organização político-administrativa, competências municipais, organização e atribuições dos Poderes Municipais, competências da Câmara Municipal e dos vereadores e disposições relativas ao processo legislativo. Técnica Legislativa e Elaboração de Proposições: Lei Complementar Federal nº 95/1998 e suas alterações. Elaboração, redação, alteração e consolidação dos atos normativos. Estrutura, articulação, linguagem e padronização dos textos legislativos. Elaboração de proposições legislativas: projetos de lei, projetos de resolução, projetos de decreto legislativo, propostas de emenda à Lei Orgânica, requerimentos, indicações e demais proposições; estruturação, ementa, justificativa e conteúdo normativo das proposições. Redação Oficial: Características e normas da Correspondência Oficial (formas de cortesia, formas e expressões de tratamento, vocativos, emprego dos pronomes de tratamento e endereçamento); O Padrão Ofício; Características e definições dos Atos Oficiais (alvará, ata, certidão, circular, comunicado, decreto, edital, memorando, ofício, portaria e requerimento). Fundamentos da Administração Pública."
+    },
+    {
+      "codigo": 107,
+      "nome": "Analista de Tecnologia da Informação",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 + CR",
+      "salario": "R$ 6.200,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Ensino superior completo - Curso de Graduação em Tecnologia da Informação, Ciência da Computação, Sistemas de Informação, Engenharia da Computação, Engenharia de Telecomunicações ou áreas afins."
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "02 questões técnicas de conhecimentos específicos, aplicadas com a objetiva; até 30 linhas por questão, total de 100 pontos e mínimo de 60 pontos. Correção conforme a linha de corte da tabela 14.1 (item 14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "ti"
+      ],
+      "especificos": "Regimento Interno da Câmara. Gerenciamento de Projetos: Conceitos, princípios, planejamento, execução, monitoramento e controle de projetos. Segurança da Informação: Conceitos básicos. Políticas de segurança. Classificação de informações. Análise de vulnerabilidades. Ameaças, riscos e vulnerabilidades em ambientes computacionais. Softwares maliciosos (vírus, spywares, rootkits e outros). Ferramentas e mecanismos de segurança (antivírus, antispam, antispyware e firewall). Criptografia, protocolos criptográficos, sistemas de criptografia e aplicações. Arquitetura de Computadores: Conceitos, componentes e funcionamento da arquitetura de computadores. Engenharia de Software: Ciclo de vida do software. Metodologias de desenvolvimento de software. Métricas e estimativas de software. Linguagens de programação. Padrões de projeto. Ferramentas de gerenciamento de conteúdo (CMS). Banco de Dados: Conceitos e fundamentos de bancos de dados. Sistemas gerenciadores de bancos de dados (SGBD). Modelagem de dados conceitual, lógica e física. Modelos de bancos de dados relacionais e não relacionais (NoSQL). Linguagem SQL: definição, manipulação e consulta de dados. Normalização de dados. Integridade e consistência dos dados. Transações e controle de concorrência. Índices. Administração, segurança, controle de acesso, cópias de segurança (backup) e recuperação de bancos de dados. Arquitetura e Tecnologias de Sistemas de Informação: Workflow e gerenciamento eletrônico de documentos. Arquitetura cliente-servidor. Arquitetura orientada a serviços (SOA). Arquitetura distribuída. Business Intelligence (BI). Redes de Computadores: Tipos de rede (LAN, MAN, WAN, PAN). Arquiteturas de rede. Topologias. Modelos OSI da ISO. Implementação, administração e manutenção de redes de computadores. Serviços de transferência de arquivos (HTTP, HTTPS, FTP). Serviços de nomes (DNS). Serviço de configuração (DHCP). Equipamentos de conexão e transmissão (gateways, switches e roteadores). Meios de transmissão (par trançado, fibra óptica e link de rádio). Cabeamento estruturado. Navegadores de internet: conceitos, funcionalidades e configurações (Microsoft Edge, Mozilla Firefox e Google Chrome). Proteção de Dados Pessoais: Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais – LGPD) e suas alterações. Conceitos, princípios e fundamentos da proteção de dados pessoais. Dados pessoais e dados pessoais sensíveis. Bases legais para o tratamento de dados pessoais. Direitos dos titulares. Agentes de tratamento (controlador, operador e encarregado). Tratamento de dados pessoais pelo Poder Público. Segurança e privacidade de dados. Compartilhamento, armazenamento, retenção e eliminação de dados pessoais. Medidas de segurança e prevenção de incidentes de segurança envolvendo dados pessoais. Governança de Tecnologia da Informação: Conceitos, princípios e objetivos da governança de TI. Alinhamento estratégico entre TI e objetivos institucionais. Planejamento estratégico de TI. Políticas e diretrizes de tecnologia da informação. Gestão de riscos, recursos e serviços de TI. Gestão de processos, indicadores de desempenho e controles de TI. Gestão de serviços de tecnologia da informação. Modelos e boas práticas de governança e gestão de serviços de TI, como COBIT e ITIL. Contratação de Soluções de Tecnologia da Informação: Lei Federal nº 14.133/2021 e suas alterações, no que se refere à contratação de bens e serviços de tecnologia da informação. Planejamento das contratações de soluções de TI. Identificação da necessidade e formalização da demanda. Estudos técnicos preliminares. Análise de riscos. Elaboração de termos de referência. Especificação de requisitos técnicos e funcionais. Pesquisa de mercado e avaliação de soluções. Contratação de equipamentos, softwares, licenças, serviços de tecnologia da informação e soluções em nuvem. Gestão e fiscalização de contratos de TI. Indicadores de níveis de serviço e acompanhamento da execução contratual."
+    },
+    {
+      "codigo": 108,
+      "nome": "Contador",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 + CR",
+      "salario": "R$ 10.055,18",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Ensino superior completo - Curso de Graduação em Ciências Contábeis. Registro regular e ativo no Conselho Regional de Contabilidade (CRC)."
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "02 questões técnicas de conhecimentos específicos, aplicadas com a objetiva; até 30 linhas por questão, total de 100 pontos e mínimo de 60 pontos. Correção conforme a linha de corte da tabela 14.1 (item 14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "contabilidade"
+      ],
+      "especificos": "Regimento Interno da Câmara. Contabilidade Geral e de Custos: Estrutura Conceitual para Relatório Financeiro do Conselho Federal de Contabilidade. Princípios de Contabilidade. Equação Fundamental do Patrimônio. Demonstrações Contábeis Obrigatórias. Lei 6.404/1976 e alterações posteriores. Normas Brasileiras de Contabilidade Técnicas - Geral (NBC TG). Fatos Contábeis e Escrituração. ITG 2000 (R1) – Escrituração Contábil. Operações com Mercadorias e seus impactos tributários: sistematização e contabilização. Critérios de Avaliação e Mensuração de Ativos e Passivos. Depreciação, Exaustão e Amortização. Redução ao Valor Recuperável de Ativos. Balancete de verificação. Plano de Contas: contas de resultado e contas patrimoniais. Receitas e Despesas: classificação e apuração de resultados. Análise Econômico-financeira de Demonstrações Contábeis. Determinação de índices e quocientes e sua interpretação. Índices de Liquidez, Endividamento, Lucratividade e Rentabilidade. Terminologia, classificação e conceitos de custos. Critérios de Avaliação dos Estoques. Métodos de Custeio. Custos para controle e tomada de decisão. Contabilidade Aplicada ao Setor Público: Conceito, objeto, objetivos, princípios, regimes, campos de aplicação. Receitas Públicas: Conceitos, classificações, receitas de competência dos municípios, estágios de execução, restituição e anulação de receitas, regime de contabilização e Dívida ativa. Despesas Públicas: Conceitos, classificações, adiantamento, estágios de execução, regime de contabilização e Restos a Pagar. Normas Brasileiras de Contabilidade Aplicadas ao Setor Público (NBC TSP), editadas pelo Conselho Federal de Contabilidade. Manual de Contabilidade Aplicada ao Setor Público (MCASP) - 11ª Edição. Plano de Contas Aplicado ao Setor Público (PCASP) e Escrituração contábil de operações típicas do setor público. Demonstrações Contábeis Aplicadas ao Setor Público. Relatório Resumido da Execução Orçamentária e Relatório de Gestão Fiscal: finalidades, conteúdos e prazos. Administração Financeira e Orçamentária: Orçamento Público: Conceitos, técnicas, modelos e tipos. Princípios Orçamentários. Instrumentos de Planejamento previstos na CF/1988: PPA, LDO e LOA. Ciclo orçamentário: etapas de desenvolvimento da Lei Orçamentária Anual e vedações gerais ao ciclo orçamentário. Créditos adicionais: tipos, fontes e condições para abertura. Exercício Financeiro e Restos a Pagar. Normas gerais de direito financeiro: Constituição da República Federativa do Brasil: Título VI - Da Tributação e do Orçamento, CAPÍTULO II – Das Finanças Públicas (Arts. 163 a 169). Lei Federal nº 4.320, de 17 de março de 1964. Lei Complementar Federal nº 101, de 04 de maio de 2000. Portaria MOG nº 42/1999 e atualizações. Portaria Interministerial STN/SOF nº 163/2001 e atualizações."
+    },
+    {
+      "codigo": 109,
+      "nome": "Jornalista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 10.055,18",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Ensino superior completo - Curso de Graduação em Jornalismo ou Comunicação Social com habilitação em Jornalismo. Registro profissional, quando exigido pela legislação vigente."
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "02 questões técnicas de conhecimentos específicos, aplicadas com a objetiva; até 30 linhas por questão, total de 100 pontos e mínimo de 60 pontos. Correção conforme a linha de corte da tabela 14.1 (item 14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "jornalismo"
+      ],
+      "especificos": "Regimento Interno da Câmara. Fundamentos da atividade jornalística: objetividade, imparcialidade, interesse público e ética jornalística. Técnicas de reportagem, entrevista e pesquisa jornalística aplicadas à comunicação institucional. Gêneros do texto jornalístico: notícia, reportagem, artigo, editorial, release e nota oficial. Técnicas de redação jornalística: LEAD, SUBLEAD, pirâmide invertida, critérios de seleção, redação e edição. Redação e revisão de conteúdo para veículos institucionais: boletins, sites, redes sociais e releases. Reportagem assistida por computador e jornalismo de dados: coleta, cruzamento e visualização de dados públicos. Planejamento, produção e pós-produção de reportagens e conteúdos diversos em mídia impressa, digital, sonora e audiovisual. Criação de conteúdo jornalístico e publicitário para redes sociais, com monitoramento de métricas (alcance, engajamento, impacto). Análise de públicos e stakeholders: comportamento, perfil e segmentação de audiência. Planejamento e execução de campanhas de comunicação institucional e educativa. Gestão de reputação corporativa e imagem pública da instituição. Comunicação em situações de crise: planejamento, resposta e prevenção. Ações de relações públicas voltadas ao público interno e externo. Organização de programas de visitas, reuniões sociais, eventos, exposições, concursos e ações cerimoniais. Assessoria de comunicação: relacionamento com a imprensa, media training e apoio a gestores e setores internos. Levantamento de pautas jornalísticas de interesse institucional e participação em eventos. Organização e manutenção de arquivos físicos e digitais de notícias, imagens, vídeos e outros conteúdos institucionais. Estruturação e produção de conteúdo para internet e mídias sociais. Legislação aplicada à comunicação pública: LGPD, Lei de Acesso à Informação, Marco Civil da Internet. Código de ética dos jornalistas e código brasileiro de autorregulamentação publicitária. História da mídia e sua relação com a sociedade. Ciências Políticas, Ciências Humanas e Sociais aplicadas à comunicação institucional."
+    }
+  ],
+  "comuns": {
+    "medio": {
+      "Língua Portuguesa": "Análise e interpretação de texto (compreensão global; ponto de vista do autor; ideias centrais desenvolvidas em cada parágrafo, inferências); Comunicação, linguagem e variações linguísticas; Gêneros e Tipologias textuais; Elementos de coesão e coerência textual; Ortografia Oficial (acentuação gráfica, letra e fonema, sílaba, encontros vocálicos e consonantais, dígrafos); Emprego das classes de palavras; Semântica (sinônimos e antônimos, significação das palavras, sentido conotativo e denotativo); Funções sintáticas; Concordâncias nominal e verbal; Pontuação; Uso dos porquês; Literatura Brasileira: prosa e poesia, autores e obras, figuras de linguagem.",
+      "Matemática": "As quatro operações fundamentais; Comparações, arredondamentos, aproximações e estimativas; Cálculo algébrico; equações: de 1º e 2° graus com uma ou duas incógnitas, sistemas de equações de 1° grau; cálculos envolvendo monômios, polinômios e produtos notáveis; Conjuntos numéricos: números naturais, inteiros, racionais, irracionais e reais; Múltiplos e divisores de um número natural, MMC e MDC; Intervalos numéricos; Potenciação, radiciação e fatoração; Operações entre conjuntos: união, interseção, diferença e complementar; Funções - constantes, afim, crescentes e decrescentes; Gráficos de funções; Unidades de medida: comprimento, capacidade, massa, tempo e volume; Conversão de moedas e medidas; Geometria plana - Ângulos opostos pelo vértice, formados por retas paralelas e uma transversal, complementares e suplementares, bissetriz; Perpendicularidade, concorrência e paralelismo entre retas; Teoremas de Tales; Comprimento da circunferência; Cálculo de área: triângulos, retângulos e círculos; medidas de superfícies; Geometria espacial - Sólidos geométricos; Cálculo de volume: prismas reto-retangulares, cilindro; Geometria Analítica - Plano cartesiano, coordenadas no plano cartesiano, simetria no plano cartesiano, orientação no plano, no espaço e no tempo, Noções de direção: norte, sul, leste e oeste, esquerda e direita, para cima e para baixo; Estatística – média, moda e mediana; Dados, tabelas, gráficos e suas interpretações; Sequência de números, figuras e letras; Sequências lógicas; Probabilidade - certeza e impossibilidade, fenômenos aleatórios, espaço amostral e evento; Eventos dependentes e independentes; Probabilidades da união e interseção; Grandezas direta e inversamente proporcionais; Razão e proporção; Regra de três simples e composta; Matemática financeira - Sistema monetário brasileiro; Porcentagem; Juros simples; Resolução de problemas.",
+      "Informática": "Conceitos de informática. Hardware de entrada e saída. Software. Atalhos de Teclado. Gerenciamento de Arquivos. Segurança de Dados. Ambientes Operacionais: Windows 10 e 11 e Linux Ubuntu; Processador de texto (Word 2016); Planilhas eletrônicas (Excel 2016); Navegadores de Internet. Armazenamento externo e ferramentas de gerenciamento e compartilhamento de arquivos em nuvem (Google Drive); E-mails: outlook, gmail, Webmail (Zimbra), busca e pesquisa na Web. Inteligência artificial e ferramentas generativas de texto (ChatGPT, Copilot, Gemini).",
+      "Legislação": "Constituição Federal: Título I – Dos Princípios Fundamentais (Art. 1º ao 4º), Título II – Dos Direitos e Garantias Fundamentais (Art. 5º ao 17), Título III – Da Organização do Estado (Art. 18 e 19; Art. 29 e 30; Art. 37 ao 41), Título IV - Da Organização dos poderes (Art. 44 ao 75). Lei n.º 8.429/1992 e Lei nº 14.230/21 - Lei de Improbidade Administrativa. Lei n.º 12.527/2011 – Lei de Acesso à Informações. Lei n.º 10.048/2000 - Da prioridade de atendimento às pessoas; Lei n.º 8.069/1990 – Estatuto da Criança e do Adolescente – ECA (Disposições Preliminares e Direitos Fundamentais; Lei n.º 4.657/1942 – Lei de Introdução às normas do Direito Brasileiro – LINDB (Art. 20 ao 30); Lei n.º 13.709/2018 – Lei Geral de Proteção de Dados Pessoais – LGPD (Capítulo IV)."
+    },
+    "superior": {
+      "Língua Portuguesa": "Análise e interpretação de texto (compreensão global; ponto de vista do autor, ideias centrais desenvolvidas em cada parágrafo, inferências); Comunicação, linguagem e variações linguísticas; Funções da linguagem; Gêneros e Tipologias textuais; Elementos de coesão e coerência textual; Ortografia Oficial (acentuação gráfica, letra e fonema, sílaba, encontros vocálicos e consonantais, dígrafos); Emprego das classes de palavras; Semântica (sinônimos e antônimos, significação das palavras, sentido conotativo e denotativo); Funções sintáticas; Sintaxe (coordenação e subordinação); Concordâncias nominal e verbal; Regências Verbal e Nominal; Emprego de sinal indicativo de crase; Pontuação; Emprego do que e do se; Uso dos porquês; Literatura Brasileira: prosa e poesia, autores e obras, figuras de linguagem.",
+      "Matemática": "As quatro operações fundamentais; Comparações, arredondamentos, aproximações e estimativas; Conjuntos; operações entre conjuntos: união, interseção, diferença e complementar; Resolução de problemas envolvendo operações entre conjuntos; Proposições lógicas simples e compostas; Valor lógico; Falácias, analogias e silogismos; Princípios de identidade, de não Contradição e do terceiro excluído; Conectivos Lógicos; Condições necessárias e suficientes; Negação, contra positiva e recíproca; Equivalências lógicas; Princípio da casa dos pombos; Relações; Funções - afim e quadrática; Números reais; Múltiplos e divisores de um número natural, MMC e MDC; Intervalos reais; Sistemas lineares; Sequência de números, figuras e letras; Geometria plana - triângulo Retângulo: relações e teorema de Pitágoras; Ângulos: opostos pelo vértice, formados por retas paralelas e uma transversal, complementares e suplementares, bissetriz; Perpendicularidade, paralelismo; Teorema de Tales; Comprimento da circunferência; Medidas de área; Cálculo de área: triângulos, quadriláteros e círculos; medidas de superfícies; Geometria espacial - Sólidos geométricos; Cálculo de volume: prismas e cilindros; Medidas de volume; Geometria analítica - Plano cartesiano: coordenadas no plano cartesiano; simetria no plano cartesiano; Estatística – média, moda e mediana; Dados, tabelas, gráficos e suas interpretações; Matemática financeira - juros simples e compostos, porcentagem, sistema monetário brasileiro, conversões de moedas; Razão e proporção - Regra de três simples e composta, Grandezas diretamente e inversamente proporcionais.",
+      "Informática": "Conceitos de informática. Hardware de entrada e saída. Software. Atalhos de Teclado. Gerenciamento de Arquivos. Segurança de Dados. Ambientes Operacionais: Windows 10 e 11 e Linux Ubuntu; Processador de texto (Word 2016); Planilhas eletrônicas (Excel 2016); Navegadores de Internet. Armazenamento externo e ferramentas de gerenciamento e compartilhamento de arquivos em nuvem (Google Drive); E-mails: outlook, gmail, Webmail (Zimbra), busca e pesquisa na Web. Inteligência artificial e ferramentas generativas de texto (ChatGPT, Copilot, Gemini).",
+      "Legislação": "Constituição Federal: Título I – Dos Princípios Fundamentais (Art. 1º ao 4º), Título II – Dos Direitos e Garantias Fundamentais (Art. 5º ao 17), Título III – Da Organização do Estado (Art. 18 e 19; Art. 29 e 30; Art. 37 ao 41), Título IV - Da Organização dos poderes (Art. 44 ao 75). Lei n.º 8.429/1992 e Lei nº 14.230/21 - Lei de Improbidade Administrativa. Lei n.º 12.527/2011 – Lei de Acesso à Informações. Lei n.º 10.048/2000 - Da prioridade de atendimento às pessoas; Lei n.º 8.069/1990 – Estatuto da Criança e do Adolescente – ECA (Disposições Preliminares e Direitos Fundamentais; Lei n.º 4.657/1942 – Lei de Introdução às normas do Direito Brasileiro – LINDB (Art. 20 ao 30); Lei n.º 13.709/2018 – Lei Geral de Proteção de Dados Pessoais – LGPD (Capítulo IV)."
+    }
+  }
+}
