@@ -129,6 +129,16 @@ export default function Desempenho() {
                 >
                   TREINO INTELIGENTE
                 </Botao3D>
+                {d.data.resumo.maisCobradas ? (
+                  <Botao3D
+                    variante="claro"
+                    bloco={false}
+                    onClick={() => navegar('/reforco/praticar?mais-cobradas=1')}
+                    aria-label={`Mais cobradas: ${plural(d.data.resumo.maisCobradas, 'questão', 'questões')} que mais caem na banca e você ainda não acertou`}
+                  >
+                    MAIS COBRADAS
+                  </Botao3D>
+                ) : null}
               </div>
             </div>
             <Imagem
@@ -241,6 +251,7 @@ export default function Desempenho() {
                           {NOME_CURTO_DISCIPLINA[t.disciplina]}
                         </Chip>
                       </div>
+                      {t.maisCai ? <SeloMaisCai /> : null}
                       <div className={s.temaRodape}>
                         <span className={s.temaQuestoes}>Ainda não estudado</span>
                         <Botao3D
@@ -265,6 +276,15 @@ export default function Desempenho() {
   );
 }
 
+/** D78: o assunto está entre os 20% que mais caem na banca (sem o nome da banca, D27). */
+function SeloMaisCai() {
+  return (
+    <div className={s.temaMaisCai}>
+      <Chip variante="laranja">Assunto que mais cai na banca</Chip>
+    </div>
+  );
+}
+
 function CartaoTema({ tema, onReforcar }: { tema: Tema; onReforcar: () => void }) {
   return (
     <article className={s.tema}>
@@ -274,6 +294,7 @@ function CartaoTema({ tema, onReforcar }: { tema: Tema; onReforcar: () => void }
           {NOME_CURTO_DISCIPLINA[tema.disciplina]}
         </Chip>
       </div>
+      {tema.maisCai ? <SeloMaisCai /> : null}
       <div className={s.temaDominio}>
         <BarraProgresso
           valor={tema.dominio ?? 0}

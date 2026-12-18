@@ -201,6 +201,31 @@ describe('FolhaFeedback', () => {
     expect(screen.getByText('Essa questão volta na sua revisão amanhã')).toBeInTheDocument();
   });
 
+  it('D78: mostra o selo da chance de cair com a frase e a nota; sem chance, nada', async () => {
+    localStorage.removeItem('fa:folha-detalhe-aberto');
+    const props = {
+      tipo: 'acerto' as const,
+      titulo: 'Mandou bem!',
+      explicacao: 'Porque sim.',
+      textoBotao: 'CONTINUAR',
+      onContinuar: vi.fn(),
+    };
+    const { rerender, container } = render(
+      <FolhaFeedback
+        {...props}
+        chance={{ nivel: 'alta', provas: 7, provasDoCargo: 3, ultimoAno: 2025, assuntoMaisCai: false }}
+      />,
+    );
+    expect(screen.getByText('Chance de cair: Alta')).toBeInTheDocument();
+    expect(
+      screen.getByText('Já caiu em 7 provas da banca do seu concurso, 3 delas para o seu cargo; a última em 2025.'),
+    ).toBeInTheDocument();
+    expect(screen.getByText('Com base nas provas anteriores, não é garantia.')).toBeInTheDocument();
+    expect(await violacoesSerias(container)).toEqual([]);
+    rerender(<FolhaFeedback {...props} chance={null} />);
+    expect(screen.queryByText(/Chance de cair/)).toBeNull();
+  });
+
   it('abre com a explicação, recolhe para ver a questão, vai para tela cheia e lembra a escolha', async () => {
     localStorage.removeItem('fa:folha-detalhe-aberto');
     const cont = vi.fn();

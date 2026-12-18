@@ -114,6 +114,15 @@ describe('montagem de lição (PRD 5.8)', () => {
     expect(r).toHaveLength(10);
     expect(r[0]).toBe('q11');
   });
+
+  it('D78: as de chance alta vêm antes das mais atrasadas', () => {
+    const r = montarRevisao([
+      { questaoId: 'velha', venceEm: new Date('2026-01-01') },
+      { questaoId: 'alta', venceEm: new Date('2026-06-01'), chanceAlta: true },
+      { questaoId: 'nova', venceEm: new Date('2026-03-01'), chanceAlta: false },
+    ]);
+    expect(r).toEqual(['alta', 'velha', 'nova']);
+  });
 });
 
 describe('estado da trilha', () => {
