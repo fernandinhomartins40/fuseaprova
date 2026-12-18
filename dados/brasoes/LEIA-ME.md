@@ -9,3 +9,4 @@ No servidor, cada arquivo vai para `ARQUIVOS_DIR/brasoes/` com o mesmo nome. O n
 | itapema-sc.png | Itapema-SC | Wikimedia Commons, "Brasão do município de Itapema (SC).svg" (origem: itapema.sc.gov.br), PNG de 960 px | Domínio público |
 | major-gercino-sc.png | Major Gercino-SC | Wikimedia Commons, "Brasão do município de Major Gercino (SC).png", PNG de 960 px | Domínio público |
 | sete-barras-sp.png | Sete Barras-SP | Wikimedia Commons, "Sete Barras blazono.png" (origem: setebarras.sp.gov.br), PNG de 596 px | Domínio público |
+| irapua-sp.png | Irapuã-SP | Wikimedia Commons, "Brasão de Irapuã, SP.jpg" (autor: Prefeitura Municipal de Irapuã), convertido para PNG de 400 px | Domínio público |

@@ -32,6 +32,7 @@ import { PACOTE_BORBOREMA_2026 } from './borborema2026/pacote.js';
 import { PACOTE_TIJUCAS_2026 } from './tijucas2026/pacote.js';
 import { PACOTE_BARRA_DO_GARCAS_2026 } from './barraDoGarcas2026/pacote.js';
 import { PACOTE_SETE_BARRAS_2026 } from './seteBarras2026/pacote.js';
+import { PACOTE_IRAPUA_2026 } from './irapua2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -66,6 +67,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_TIJUCAS_2026,
   PACOTE_BARRA_DO_GARCAS_2026,
   PACOTE_SETE_BARRAS_2026,
+  PACOTE_IRAPUA_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */
