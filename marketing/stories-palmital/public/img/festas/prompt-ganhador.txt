@@ -1,0 +1,5 @@
+Gere com a ferramenta de imagem (imagegen) e salve como PNG com FUNDO TRANSPARENTE de verdade (RGBA), nesta pasta, com exatamente estes nomes. Estilo: render 3D premium, comercial e limpo, no mesmo estilo de ref/estilo-marca.png (cores da marca: laranja vivo #FF6A1F, turquesa #22C3B5, petróleo #00545D e ouro polido). Nada infantil. NUNCA escreva texto, letras ou logotipos. Objeto inteiro, centralizado, com margem.
+1. trofeu_marca.png (1200x1200): troféu 3D de ouro polido com base em petróleo e detalhes laranja, uma estrela no topo, brilhos suaves.
+2. bilhete_premiado.png (1400x900): bilhete de sorteio 3D dourado premiado, levemente inclinado, com picote nas bordas e uma estrela em relevo no centro; SEM texto.
+3. caixa_sorteio.png (1200x1200): urna de sorteio 3D de acrílico transparente com tampa laranja e fenda, cheia de bilhetes dourados e turquesa dobrados.
+Depois confira que cada PNG é RGBA com cantos 100% transparentes.

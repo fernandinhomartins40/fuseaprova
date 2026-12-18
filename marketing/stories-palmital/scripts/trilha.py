@@ -252,6 +252,7 @@ ESTILOS['v91'] = ESTILOS['v5']  # natal: leve
 ESTILOS['v92'] = ESTILOS['v19']  # ano novo: contagem
 ESTILOS['v93'] = ESTILOS['v22']  # ano novo: quente
 ESTILOS['v94'] = ESTILOS['v19']  # ano novo: mega da virada
+ESTILOS['v95'] = ESTILOS['v22']  # ganhador do sorteio: quente
 
 
 def usa_estilo(nome: str) -> None:
