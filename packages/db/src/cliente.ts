@@ -64,7 +64,9 @@ export function conectar(url = process.env.DATABASE_URL, opcoes: OpcoesConexao =
     max: opcoes.max ?? 10,
     onnotice: () => {},
     // timestamps sempre em UTC na conexão; regras de dia usam America/Sao_Paulo no código.
-    connection: { TimeZone: 'UTC' },
+    // jit off: com as 590 mil questões, o custo estimado passa do limite do JIT e só compilar levava
+    // 0,5 a 2,5 s por consulta do foco e da auditoria, que rodam em 0,1 a 0,3 s sem ele.
+    connection: { TimeZone: 'UTC', jit: 'off' },
   });
   const db = drizzlePostgres(sql, { schema, logger: opcoes.log ?? false }) as unknown as BancoDados;
   return { tipo: 'postgres', db, sql, fechar: () => sql.end({ timeout: 5 }) };

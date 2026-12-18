@@ -55,6 +55,8 @@ export async function auditarConcurso(
     .sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
 
   const linhas: LinhaAuditoria[] = [];
+  // Português, Matemática e Gerais são as mesmas em todos os cargos: a banca de cada questão sai uma vez.
+  const bancaDaQuestao = new Map<string, string[]>();
   for (const cargo of lista) {
     const plano = await planoDoSimulado(db, cargo, concurso, edital);
     const especificos = plano.cands.filter((c) => c.slug === 'especificos');
@@ -81,9 +83,12 @@ export async function auditarConcurso(
       (c) =>
         (c.slug !== 'especificos' || plano.doFoco(c) || doSimulado.has(c.id)) && c.prova !== null,
     );
-    const bancaDaQuestao = await bancasDasQuestoes(
+    await bancasDasQuestoes(
       db,
-      recebidas.map((c) => ({ id: c.id, prova: c.prova! })),
+      recebidas
+        .filter((c) => !bancaDaQuestao.has(c.id))
+        .map((c) => ({ id: c.id, prova: c.prova! })),
+      bancaDaQuestao,
     );
     const daBanca = recebidas.filter((c) =>
       (bancaDaQuestao.get(c.id) ?? []).some((b) => bancas.has(chaveBanca(b))),
@@ -124,13 +129,13 @@ export async function auditarConcurso(
   return { concurso: concurso.nome, linhas };
 }
 
-/** Bancas de todas as provas de cada questão (a principal e as de `questoes_provas`). */
+/** Grava em `out` as bancas de todas as provas de cada questão (a principal e as de `questoes_provas`). */
 async function bancasDasQuestoes(
   db: Db,
   qs: readonly { id: string; prova: string }[],
-): Promise<Map<string, string[]>> {
-  const out = new Map<string, string[]>();
-  if (qs.length === 0) return out;
+  out: Map<string, string[]>,
+): Promise<void> {
+  if (qs.length === 0) return;
   const ids = [...new Set(qs.map((q) => q.prova))];
   const extras = [];
   // shortcut: lotes de 5 mil ids no IN; se um concurso passar de ~50 mil questões, trocar por join.
@@ -154,7 +159,6 @@ async function bancasDasQuestoes(
   }
   for (const q of qs) out.set(q.id, [banca.get(q.prova) ?? '']);
   for (const e of extras) out.get(e.id)?.push(banca.get(e.prova) ?? '');
-  return out;
 }
 
 export function descreverAuditoria(r: {
