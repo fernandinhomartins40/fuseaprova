@@ -50,3 +50,4 @@ Sem brasão no Commons (18/12/2026), só bandeira ou mapa: Guiratinga-MT e São 
 | birigui-sp.png | Birigui-SP | Wikimedia Commons, "Brasao-birigui.svg" (autor: Município de Birigüi), PNG de 960 px | Domínio público |
 | mesopolis-sp.png | Mesópolis-SP | Wikimedia Commons, "Brasão de Mesópolis, SP.jpg" (autor: Prefeitura de Mesópolis), convertido para PNG (baixa resolução, 128 px) | Domínio público |
 | distrito-federal.png | Distrito Federal (órgãos distritais) | Wikimedia Commons, "Brasão do Distrito Federal (Brasil).svg", PNG de 960 px | Domínio público |
+| piranguinho-mg.png | Piranguinho-MG | Wikimedia Commons, "Brasão de Piranguinho, MG.jpg", convertido para PNG | Domínio público |
