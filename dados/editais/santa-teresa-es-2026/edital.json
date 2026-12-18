@@ -1,0 +1,1739 @@
+{
+  "slug": "santa-teresa-es-2026",
+  "pasta": "santaTeresa2026",
+  "constante": "SANTA_TERESA",
+  "municipio": "Santa Teresa",
+  "uf": "ES",
+  "ano": 2026,
+  "banca": "Access",
+  "dataProva": "2027-02-14",
+  "cadastroReserva": true,
+  "orgao": "Prefeitura Municipal de Santa Teresa",
+  "numero": "Concurso Público, Edital de Abertura nº 001/2026",
+  "publicacao": "2026-12-03",
+  "regime": "Estatutário (Lei Municipal nº 1.800/2007).",
+  "validade": "2 (dois) anos, prorrogável uma única vez por igual período (item 2.4).",
+  "links": [
+    {
+      "titulo": "Página do concurso no Instituto Access",
+      "url": "https://concursos.access.org.br/informacoes/194/"
+    },
+    {
+      "titulo": "Edital de Abertura",
+      "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/194/anexos/6551624d-b637-43e3-938c-f004696b407d.pdf"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-12-03",
+      "texto": "Publicação do Edital de Abertura"
+    },
+    {
+      "inicio": "2026-12-03",
+      "texto": "Período de impugnação ao Edital de Abertura",
+      "fim": "2026-12-07"
+    },
+    {
+      "inicio": "2026-12-09",
+      "texto": "Respostas às impugnações ao Edital de Abertura"
+    },
+    {
+      "inicio": "2026-12-09",
+      "texto": "Período das inscrições",
+      "fim": "2027-01-14"
+    },
+    {
+      "inicio": "2026-12-09",
+      "texto": "Período para solicitação de isenção da taxa de inscrição",
+      "fim": "2026-12-10"
+    },
+    {
+      "inicio": "2026-12-21",
+      "texto": "Divulgação da análise preliminar dos pedidos de isenção"
+    },
+    {
+      "inicio": "2026-12-22",
+      "texto": "Prazo para interposição de recursos acerca da análise preliminar dos pedidos de isenção",
+      "fim": "2026-12-23"
+    },
+    {
+      "inicio": "2027-01-05",
+      "texto": "Divulgação da análise definitiva dos pedidos de isenção"
+    },
+    {
+      "inicio": "2027-01-15",
+      "texto": "Último dia para reimpressão do boleto e pagamento da taxa de inscrição"
+    },
+    {
+      "inicio": "2027-01-20",
+      "texto": "Divulgação do deferimento preliminar de inscrições (ampla concorrência + PcD + atendimento especial + Negros + IND)"
+    },
+    {
+      "inicio": "2027-01-21",
+      "texto": "Prazo para interposição de recursos acerca do deferimento de inscrições (ampla concorrência + PcD + atendimento especial + Negros + IND)",
+      "fim": "2027-01-22"
+    },
+    {
+      "inicio": "2027-02-05",
+      "texto": "Divulgação dos locais de prova"
+    },
+    {
+      "inicio": "2027-02-14",
+      "texto": "Realização das provas objetivas e discursiva"
+    },
+    {
+      "inicio": "2027-02-15",
+      "texto": "Divulgação dos gabaritos preliminares das provas objetivas e padrão de resposta da prova discursiva"
+    },
+    {
+      "inicio": "2027-02-16",
+      "texto": "Prazo para interposição de recursos acerca dos gabaritos das provas objetivas e padrão de resposta da prova discursiva",
+      "fim": "2027-02-17"
+    },
+    {
+      "inicio": "2027-03-09",
+      "texto": "Decisão dos recursos - gabaritos preliminares das provas objetivas e padrão de resposta da prova discursiva"
+    },
+    {
+      "inicio": "2027-03-09",
+      "texto": "Resultado preliminar das provas objetivas"
+    },
+    {
+      "inicio": "2027-03-10",
+      "texto": "Prazo para interposição de recursos acerca do resultado preliminar das provas objetivas e critérios de desempate",
+      "fim": "2027-03-11"
+    },
+    {
+      "inicio": "2027-03-24",
+      "texto": "Resultado definitivo das provas objetivas e resultado preliminar da prova discursiva"
+    },
+    {
+      "inicio": "2027-03-23",
+      "texto": "Prazo para interposição de recursos acerca do resultado preliminar da prova discursiva",
+      "fim": "2027-03-24"
+    },
+    {
+      "inicio": "2027-03-24",
+      "texto": "Convocação para as provas práticas"
+    },
+    {
+      "inicio": "2027-03-27",
+      "texto": "Realização das provas práticas",
+      "fim": "2027-03-28"
+    },
+    {
+      "inicio": "2027-03-31",
+      "texto": "Resultado preliminar das provas práticas"
+    },
+    {
+      "inicio": "2027-04-01",
+      "texto": "Prazo para interposição de recursos acerca do resultado preliminar das provas práticas",
+      "fim": "2027-04-02"
+    },
+    {
+      "inicio": "2027-04-13",
+      "texto": "Resultado definitivo das provas práticas"
+    },
+    {
+      "inicio": "2027-04-13",
+      "texto": "Resultado definitivo da prova discursiva"
+    },
+    {
+      "inicio": "2027-04-13",
+      "texto": "Convocação para a avaliação de títulos"
+    },
+    {
+      "inicio": "2027-04-13",
+      "texto": "Convocação para a avaliação da caracterização da deficiência e a confirmação complementar de negros"
+    },
+    {
+      "inicio": "2027-04-14",
+      "texto": "Prazo para envio dos títulos",
+      "fim": "2027-04-16"
+    },
+    {
+      "inicio": "2027-04-17",
+      "texto": "Realização da avaliação da caracterização da deficiência e a confirmação complementar de negros",
+      "fim": "2027-04-18"
+    },
+    {
+      "inicio": "2027-04-26",
+      "texto": "Resultado preliminar da avaliação da caracterização da deficiência e a confirmação complementar de negros"
+    },
+    {
+      "inicio": "2027-04-27",
+      "texto": "Prazo para interposição de recursos acerca do resultado preliminar da avaliação da caracterização da deficiência e a confirmação complementar de negros",
+      "fim": "2027-04-28"
+    },
+    {
+      "inicio": "2027-05-04",
+      "texto": "Resultado definitivo da avaliação da caracterização da deficiência e a confirmação complementar de negros"
+    },
+    {
+      "inicio": "2027-05-04",
+      "texto": "Resultado preliminar da avaliação de títulos"
+    },
+    {
+      "inicio": "2027-05-05",
+      "texto": "Prazo para interposição de recursos acerca do resultado preliminar da avaliação de títulos",
+      "fim": "2027-05-06"
+    },
+    {
+      "inicio": "2027-05-18",
+      "texto": "Resultado definitivo da avaliação de títulos"
+    },
+    {
+      "inicio": "2027-05-18",
+      "texto": "Resultado definitivo do Concurso Público"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-12-09",
+    "fim": "2027-01-14"
+  },
+  "provas": [
+    {
+      "nivel": "pratica",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 1.0,
+          "total": 10.0
+        },
+        {
+          "nome": "Raciocínio Lógico e Matemático",
+          "questoes": 10,
+          "valor": 1.0,
+          "total": 10.0
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 10,
+          "valor": 1.0,
+          "total": 10.0
+        }
+      ]
+    },
+    {
+      "nivel": "geral",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 1.0,
+          "total": 10.0
+        },
+        {
+          "nome": "Raciocínio Lógico e Matemático",
+          "questoes": 10,
+          "valor": 1.0,
+          "total": 10.0
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 10,
+          "valor": 1.0,
+          "total": 10.0
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 10,
+          "valor": 1.0,
+          "total": 10.0
+        }
+      ]
+    }
+  ],
+  "notaMinima": "Mínimo de 50% da pontuação da prova objetiva, sem zerar nenhuma disciplina (item 10.4). Questões com 4 alternativas.",
+  "retificacoes": [],
+  "cargos": [
+    {
+      "codigo": 1,
+      "nome": "Auxiliar de Serviços Gerais",
+      "nivel": "fundamental",
+      "vagas": 45,
+      "vagasTexto": "45 (32 AC + 2 PcD + 9 negros + 2 indígenas)",
+      "salario": "R$ 1.630,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 42,00",
+      "requisitos": [
+        "Nível Fundamental Incompleto - nível 5º ano, antiga 4ª série"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 10.3.1).",
+      "prova": "pratica",
+      "comuns": "fi",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "servicos_gerais"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 27 e 28/03/2027."
+        }
+      ]
+    },
+    {
+      "codigo": 2,
+      "nome": "Trabalhador Braçal",
+      "nivel": "fundamental",
+      "vagas": 50,
+      "vagasTexto": "50 (34 AC + 3 PcD + 10 negros + 3 indígenas)",
+      "salario": "R$ 1.621,00",
+      "carga": "40 h/s",
+      "taxa": "R$ 42,00",
+      "requisitos": [
+        "Nível Fundamental Incompleto - nível 5º ano, antiga 4ª série"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 10.3.1).",
+      "prova": "pratica",
+      "comuns": "fi",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "servicos_gerais"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 27 e 28/03/2027."
+        }
+      ]
+    },
+    {
+      "codigo": 3,
+      "nome": "Auxiliar de Mecânico",
+      "nivel": "fundamental",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 1.646,00",
+      "carga": "40 h/s",
+      "taxa": "R$ 42,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "Noções de mecânica de veículos leves e pesados e de máquinas: motores de combustão interna (ciclos Otto e Diesel) — componentes e funcionamento do motor de quatro tempos; sistemas de alimentação e injeção de combustível, lubrificação, arrefecimento e ignição; embreagem, caixa de câmbio, eixo cardã e diferencial; sistemas de freio (hidráulico e a ar), suspensão e direção (mecânica e hidráulica); pneus e rodas: calibragem, rodízio e conservação; noções do sistema elétrico (bateria, alternador e motor de partida). Lubrificantes, graxas e filtros: tipos, classificação de óleos (SAE e API) e periodicidade de troca. Manutenção preventiva e corretiva: inspeção, limpeza, lubrificação e substituição de peças; montagem e desmontagem de componentes. Ferramentas manuais e instrumentos de medição (paquímetro, torquímetro, calibrador de pneus): identificação, uso e conservação. Noções de operação e manutenção de máquinas pesadas e implementos agrícolas. Organização, limpeza e segurança da oficina; uso de EPI; prevenção de acidentes com máquinas e equipamentos; destinação de óleo lubrificante usado, filtros, baterias e pneus inservíveis. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "fc",
+      "area": "operacional",
+      "profissoes": [
+        "mecanico"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 4,
+      "nome": "Eletricista Predial",
+      "nivel": "fundamental",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 1.646,00",
+      "carga": "40 h/s",
+      "taxa": "R$ 42,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "Fundamentos de eletricidade: tensão, corrente, resistência, potência e energia; Lei de Ohm e Leis de Kirchhoff; circuitos série, paralelo e misto; corrente contínua e alternada; sistemas monofásico, bifásico e trifásico; fator de potência. Materiais e componentes elétricos: condutores, eletrodutos, caixas, interruptores, tomadas (padrão NBR 14136), disjuntores termomagnéticos, dispositivos diferenciais residuais (DR) e dispositivos de proteção contra surtos (DPS). Instalações elétricas de baixa tensão: divisão de circuitos, dimensionamento de condutores e de dispositivos de proteção, quadros de distribuição, aterramento e esquemas de aterramento. Leitura e interpretação de plantas, diagramas unifilares e multifilares e simbologia. Iluminação: tipos de lâmpadas e luminárias, tecnologia LED, reatores e drivers; noções de iluminação pública. Comandos elétricos: contatores, relés, botoeiras, temporizadores e partida de motores elétricos. Instrumentos de medição: multímetro, alicate amperímetro, terrômetro e megôhmetro. Manutenção preventiva e corretiva de instalações e equipamentos elétricos; identificação de falhas. Segurança em eletricidade: riscos de choque e arco elétrico, desenergização, bloqueio e sinalização, EPI e EPC; trabalho em altura; primeiros socorros em acidentes com eletricidade. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "fc",
+      "area": "operacional",
+      "profissoes": [
+        "eletricista"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 5,
+      "nome": "Pedreiro",
+      "nivel": "fundamental",
+      "vagas": 4,
+      "vagasTexto": "04 (3 AC + 1 negros)",
+      "salario": "R$ 1.646,00",
+      "carga": "40 h/s",
+      "taxa": "R$ 42,00",
+      "requisitos": [
+        "Ensino Fundamental Completo"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 10.3.1).",
+      "prova": "pratica",
+      "comuns": "fc",
+      "area": "operacional",
+      "profissoes": [
+        "pedreiro"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 27 e 28/03/2027."
+        }
+      ]
+    },
+    {
+      "codigo": 6,
+      "nome": "Agente de Apoio Educacional",
+      "nivel": "medio",
+      "vagas": 50,
+      "vagasTexto": "50 (34 AC + 3 PcD + 10 negros + 3 indígenas)",
+      "salario": "R$ 1.662,46",
+      "carga": "30 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Completo"
+      ],
+      "especificos": "Direitos da criança e do adolescente e proteção integral. Educação inclusiva: conceitos, público-alvo da educação especial (estudantes com deficiência, transtorno do espectro autista e altas habilidades ou superdotação), barreiras e acessibilidade, papel do profissional de apoio escolar, Plano de Atendimento Educacional Especializado e articulação com o Atendimento Educacional Especializado (AEE) e com a família. Desenvolvimento infantil: aspectos físicos, cognitivos, afetivos e sociais. Educação infantil: cuidar e educar como dimensões indissociáveis; rotina, brincadeiras e interações; campos de experiência da Base Nacional Comum Curricular (BNCC). Cuidados com higiene, alimentação, troca de fraldas e roupas, escovação, sono, locomoção e posicionamento de estudantes com deficiência física ou mobilidade reduzida; tecnologia assistiva. Recreação e atividades lúdicas. Prevenção de acidentes no ambiente escolar e noções de primeiros socorros. Transporte escolar: segurança no embarque, no deslocamento e no desembarque, uso de cinto e dispositivos de retenção, comportamento dos estudantes e comunicação de ocorrências. Prevenção e enfrentamento da violência, do bullying e da intimidação sistemática; sinais de alerta e encaminhamentos à rede de proteção (Conselho Tutelar). Relações interpessoais, comunicação com estudantes, famílias e equipe escolar; ética e sigilo. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "educacao",
+      "profissoes": [
+        "apoio_escolar"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 7,
+      "nome": "Agente de Defesa Civil",
+      "nivel": "medio",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 1.695,88",
+      "carga": "30 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Completo e CNH categoria “AB” ou superior"
+      ],
+      "especificos": "Conceitos de proteção e defesa civil: ameaça, suscetibilidade, vulnerabilidade, risco, desastre, situação de emergência e estado de calamidade pública. Gestão de riscos e de desastres: prevenção, mitigação, preparação, resposta e recuperação. Classificação e Codificação Brasileira de Desastres (Cobrade). Desastres de origem natural e tecnológica mais frequentes na região serrana capixaba: movimentos de massa, deslizamentos, quedas de blocos, inundações, enxurradas, alagamentos, vendavais, estiagem e incêndios florestais. Identificação, mapeamento e setorização de áreas de risco; vistorias técnicas preventivas em edificações, encostas e árvores; sinais de instabilidade; notificação e interdição preventiva. Monitoramento hidrometeorológico, pluviômetros e sistemas de alerta e alarme à população. Plano de contingência e Plano Municipal de Proteção e Defesa Civil. Sistema de Comando em Operações (SCO). Ações de socorro, assistência às vítimas e restabelecimento de serviços essenciais; abrigos temporários. Registro e reconhecimento federal de desastres: Formulário de Informações do Desastre (FIDE) e Sistema Integrado de Informações sobre Desastres (S2iD). Núcleos Comunitários de Proteção e Defesa Civil (Nupdec) e voluntariado. Percepção de risco e comunicação de risco. Marco de Sendai para Redução do Risco de Desastres. Noções de primeiros socorros. Elaboração de relatórios e formulários técnicos. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 8,
+      "nome": "Agente de Mobilidade Integrada",
+      "nivel": "medio",
+      "vagas": 6,
+      "vagasTexto": "06 (5 AC + 1 negros)",
+      "salario": "R$ 1.695,88",
+      "carga": "30 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Completo"
+      ],
+      "especificos": "Mobilidade urbana: conceitos, princípios, diretrizes e objetivos; modos de transporte motorizados e não motorizados; prioridade dos modos ativos e do transporte coletivo; mobilidade sustentável. Acessibilidade e desenho universal: rotas acessíveis, calçadas, travessias, rebaixamentos de meio-fio, piso tátil e vagas reservadas; pessoas com deficiência, mobilidade reduzida e pessoas idosas. Segurança viária: fatores de risco, comportamento de pedestres, ciclistas e condutores; direção defensiva; usuários vulneráveis. Educação para o trânsito: objetivos, campanhas, metodologias e públicos-alvo; ações educativas em escolas e comunidades; Maio Amarelo e Semana Nacional de Trânsito. Sinalização viária: noções de sinalização vertical, horizontal, semafórica e de obras. Convivência no espaço público e cidadania. Planejamento, execução e avaliação de campanhas e projetos educativos; levantamento e sistematização de dados; elaboração de relatórios. Comunicação, atendimento ao público e mediação de conflitos. Noções de primeiros socorros. Limites legais de atuação do cargo: ações educativas, informativas e preventivas, sem atribuições de fiscalização, autuação ou controle de trânsito. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 9,
+      "nome": "Almoxarife",
+      "nivel": "medio",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 1.712,83",
+      "carga": "30 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Completo"
+      ],
+      "especificos": "Administração de materiais: conceitos, objetivos e funções. Classificação, codificação, padronização e especificação de materiais. Recebimento de materiais: conferência quantitativa e qualitativa, nota fiscal eletrônica, divergências, recebimento provisório e definitivo. Armazenagem: layout do almoxarifado, endereçamento, técnicas de estocagem e empilhamento, equipamentos de movimentação, conservação, controle de validade, sistema PEPS (primeiro que entra, primeiro que sai); armazenamento de materiais de consumo, de higiene e limpeza, perecíveis, inflamáveis e médico-hospitalares. Controle de estoques: estoque mínimo, máximo e de segurança, ponto de pedido, tempo de reposição, giro e cobertura de estoque, curva ABC; previsão de consumo. Requisição e distribuição de materiais. Inventário físico e financeiro: tipos e procedimentos. Noções de gestão patrimonial: bens permanentes e de consumo, tombamento, transferência, baixa e depreciação. Noções de compras públicas e de execução contratual. Sistemas informatizados de controle de estoque; noções de planilhas eletrônicas. Segurança no almoxarifado e prevenção de incêndios. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "almoxarife"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 10,
+      "nome": "Assistente Administrativo",
+      "nivel": "medio",
+      "vagas": 45,
+      "vagasTexto": "45 (32 AC + 2 PcD + 9 negros + 2 indígenas)",
+      "salario": "R$ 1.712,83",
+      "carga": "30 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Completo"
+      ],
+      "especificos": "Noções de administração: planejamento, organização, direção e controle; estrutura organizacional; comunicação organizacional; trabalho em equipe. Atendimento ao público: qualidade no atendimento, comunicação e relacionamento interpessoal. Redação oficial: ofícios, memorandos, despachos, portarias, decretos, editais e atas; Manual de Redação da Presidência da República (3ª edição). Noções de arquivologia: gestão de documentos, protocolo, classificação, tabela de temporalidade, arquivo corrente, intermediário e permanente; documentos digitais. Noções de Direito Administrativo: princípios da Administração Pública, poderes administrativos, atos administrativos, agentes públicos, processo administrativo e controle da Administração. Noções de licitações e contratos. Noções de orçamento público: PPA, LDO, LOA, receita e despesa pública. Noções de gestão de pessoas: cadastro e vida funcional, férias, licenças, folha de pagamento, encargos sociais e eSocial. Noções de tributação municipal: tributos de competência municipal (IPTU, ISS, ITBI, taxas e contribuições), lançamento, arrecadação, cadastro imobiliário e econômico e dívida ativa; noções da reforma tributária do consumo (IBS e CBS). Informática: sistema operacional Windows; editores de texto e planilhas eletrônicas (Microsoft Office e LibreOffice); correio eletrônico; navegadores e internet; armazenamento em nuvem; noções de segurança da informação. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 11,
+      "nome": "Auxiliar de Farmácia",
+      "nivel": "medio",
+      "vagas": 4,
+      "vagasTexto": "04 (3 AC + 1 negros)",
+      "salario": "R$ 1.662,46",
+      "carga": "30 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Completo e curso na área"
+      ],
+      "especificos": "Noções de farmacologia: conceitos de fármaco, medicamento, remédio e correlato; formas farmacêuticas; vias de administração; nomenclatura de medicamentos (genérico, similar e de referência); principais classes terapêuticas. Assistência farmacêutica: ciclo (seleção, programação, aquisição, armazenamento, distribuição e dispensação); Relação Nacional e Relação Municipal de Medicamentos Essenciais (RENAME e REMUME); componentes básico, estratégico e especializado. Recebimento e conferência de medicamentos e correlatos (lote, validade, integridade e temperatura). Armazenamento: condições de temperatura, umidade e luminosidade; cadeia de frio e termolábeis; organização do estoque; PEPS e controle de validade. Controle de estoque, registros de entrada e saída, inventário e perdas. Medicamentos sujeitos a controle especial: listas, notificações e receitas. Prescrição e dispensação: requisitos da receita, interpretação básica e orientações ao usuário sob supervisão do farmacêutico. Cálculos básicos: unidades de medida, conversões e quantidades para dispensação. Uso racional de medicamentos. Atendimento humanizado. Biossegurança, limpeza e organização da farmácia; descarte de medicamentos vencidos e de resíduos. Saúde pública e SUS: Sistema Único de Saúde (SUS): princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990 e Lei nº 8.142/1990; Atenção Primária à Saúde e Estratégia Saúde da Família; Política Nacional de Atenção Básica vigente; Política Nacional de Humanização; noções de vigilância em saúde (epidemiológica, sanitária, ambiental e do trabalhador) e de notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e Norma Regulamentadora nº 32 (NR-32); gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); registro das ações em sistemas de informação do SUS (e- SUS APS e prontuário eletrônico); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "farmacia_tecnico"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 12,
+      "nome": "Auxiliar de Saúde Bucal",
+      "nivel": "medio",
+      "vagas": 5,
+      "vagasTexto": "05 (4 AC + 1 negros)",
+      "salario": "R$ 1.662,46",
+      "carga": "30 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Completo, curso na área e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Anatomia e fisiologia da cavidade bucal; dentição decídua e permanente; nomenclatura e notação dentária; odontograma. Cárie dentária, doença periodontal, má oclusão e câncer bucal: noções de etiologia e prevenção. Promoção e educação em saúde bucal: técnicas de escovação, uso do fio dental, dieta e uso de fluoretos; ações coletivas em escolas e na comunidade. Recepção e preparo do paciente; preenchimento de fichas clínicas e agendamento. Instrumental odontológico e materiais dentários: identificação, manipulação, proporção e conservação (resinas, ionômeros de vidro, amálgama, cimentos, materiais de moldagem). Equipamentos odontológicos: funcionamento e conservação. Trabalho a quatro mãos e ergonomia. Biossegurança em odontologia: precauções padrão, higienização das mãos, EPI, limpeza, desinfecção e esterilização de artigos (processamento, embalagem, autoclave e monitoramento), barreiras de proteção, acidentes com material biológico. Noções de radiologia e radioproteção em odontologia. Saúde bucal na Atenção Primária: equipe de saúde bucal na Estratégia Saúde da Família, Política Nacional de Saúde Bucal e registro no e-SUS APS. Saúde pública e SUS: Sistema Único de Saúde (SUS): princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990 e Lei nº 8.142/1990; Atenção Primária à Saúde e Estratégia Saúde da Família; Política Nacional de Atenção Básica vigente; Política Nacional de Humanização; noções de vigilância em saúde (epidemiológica, sanitária, ambiental e do trabalhador) e de notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e Norma Regulamentadora nº 32 (NR-32); gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); registro das ações em sistemas de informação do SUS (e-SUS APS e prontuário eletrônico); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "saude_bucal"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 13,
+      "nome": "Eletricista de Veículos",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 1.679,08",
+      "carga": "40 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Completo"
+      ],
+      "especificos": "Fundamentos de eletricidade e eletrônica aplicados a veículos: tensão, corrente, resistência, potência; Lei de Ohm; circuitos série e paralelo; semicondutores, diodos e transistores (noções). Sistema elétrico automotivo de veículos leves, pesados e máquinas: baterias (tipos, teste e manutenção), sistema de carga (alternador e regulador de tensão), sistema de partida (motor de arranque e solenoide), sistema de ignição, iluminação e sinalização, instrumentos do painel, limpadores, vidros e travas elétricas, ventilação e ar-condicionado (parte elétrica). Chicotes, conectores, fusíveis e relés; leitura e interpretação de diagramas elétricos. Injeção eletrônica: sensores, atuadores e unidade de comando; noções de redes de comunicação veicular (CAN). Diagnóstico de falhas com multímetro, caneta de polaridade e scanner automotivo. Equipamentos obrigatórios de iluminação e sinalização veicular. Instalação de acessórios elétricos. Manutenção preventiva e corretiva. Segurança no trabalho com eletricidade e em oficinas; uso de EPI; descarte de baterias e componentes eletrônicos. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "operacional",
+      "profissoes": [
+        "eletricista",
+        "mecanico"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 14,
+      "nome": "Lanterneiro",
+      "nivel": "medio",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 1.679,08",
+      "carga": "40 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Completo"
+      ],
+      "especificos": "Estrutura e carroceria de veículos: monobloco e chassi; tipos de chapas e materiais (aço, aço de alta resistência, alumínio e plásticos). Avaliação de danos e planejamento do reparo. Ferramentas e equipamentos de funilaria: martelos, tassos, repuxadores, martelete, spotter, lixadeiras, politrizes, prensas e esquadros; conservação e uso seguro. Técnicas de desamassamento, estiramento, alinhamento e recuperação de peças. Desmontagem, substituição, ajuste e montagem de para-lamas, portas, capôs, tampas e para-choques. Processos de corte e solda: MIG/MAG, oxiacetilênica, eletrodo revestido e solda a ponto; seleção, regulagem e cuidados. Preparação de superfícies: lixamento, aplicação de massa poliéster, primer e produtos anticorrosivos; tratamento de corrosão. Noções de pintura automotiva e de acabamento: tipos de tintas, diluição, cabine de pintura e polimento. Proteção e conservação da lataria. Organização e limpeza da oficina. Segurança no trabalho: riscos físicos e químicos (solventes, tintas e fumos de solda), ventilação, proteção respiratória, EPI e prevenção de incêndios; descarte de resíduos. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E- Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "operacional",
+      "profissoes": [
+        "mecanico"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 15,
+      "nome": "Mecânico",
+      "nivel": "medio",
+      "vagas": 3,
+      "vagasTexto": "03 (2 AC + 1 negros)",
+      "salario": "R$ 1.679,08",
+      "carga": "40 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Completo"
+      ],
+      "especificos": "Motores de combustão interna (ciclos Otto e Diesel): componentes, funcionamento, desmontagem, retífica, regulagem e montagem; diagnóstico de falhas. Sistemas de alimentação e injeção (mecânica e eletrônica, incluindo common rail), lubrificação, arrefecimento, admissão e escapamento; turbocompressores. Transmissões: embreagem, caixas de câmbio mecânicas e automáticas, conversor de torque, eixo cardã, diferencial e redutores. Sistemas de freios hidráulicos, a ar e ABS; suspensão; direção mecânica e hidráulica; alinhamento e balanceamento. Sistema elétrico: baterias, carga, partida, iluminação e sensores; noções de diagnóstico eletrônico com scanner. Máquinas pesadas e implementos: retroescavadeira, pá carregadeira, motoniveladora, escavadeira hidráulica, trator agrícola e implementos — sistemas hidráulicos (bombas, válvulas, cilindros e mangueiras), material rodante e transmissão. Lubrificantes, filtros e fluidos: especificações e planos de lubrificação. Manutenção preventiva, preditiva e corretiva; planos de manutenção, ordens de serviço e controle de frota. Especificação de peças para compra e conferência do material recebido. Ferramentas e instrumentos de medição: paquímetro, micrômetro, relógio comparador, torquímetro, manômetro e multímetro. Processos de soldagem e corte. Organização da oficina e distribuição de tarefas. Segurança no trabalho com máquinas, elevação de cargas e trabalho sob veículos; EPI; destinação de resíduos. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "operacional",
+      "profissoes": [
+        "mecanico"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 16,
+      "nome": "Motorista",
+      "nivel": "medio",
+      "vagas": 50,
+      "vagasTexto": "50 (34 AC + 3 PcD + 10 negros + 3 indígenas)",
+      "salario": "R$ 1.679,08",
+      "carga": "40 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Completo e CNH categoria “D” ou superior"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 10.3.1).",
+      "prova": "pratica",
+      "comuns": "medio",
+      "area": "operacional",
+      "profissoes": [
+        "motorista"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 27 e 28/03/2027."
+        }
+      ]
+    },
+    {
+      "codigo": 17,
+      "nome": "Operador de Máquina",
+      "nivel": "medio",
+      "vagas": 10,
+      "vagasTexto": "10 (6 AC + 1 PcD + 2 negros + 1 indígenas)",
+      "salario": "R$ 1.679,08",
+      "carga": "40 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Completo e CNH categoria “D” ou superior"
+      ],
+      "especificos": "Sem Conhecimentos Específicos na prova objetiva (cargo com prova prática, item 10.3.1).",
+      "prova": "pratica",
+      "comuns": "medio",
+      "area": "operacional",
+      "profissoes": [
+        "operador_maquinas"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Prevista para 27 e 28/03/2027."
+        }
+      ]
+    },
+    {
+      "codigo": 18,
+      "nome": "Secretário Escolar",
+      "nivel": "medio",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 1.695,88",
+      "carga": "30 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Completo"
+      ],
+      "especificos": "Organização e funcionamento da secretaria escolar: atribuições, rotinas e atendimento à comunidade escolar. Escrituração escolar: matrícula, rematrícula, transferência, aproveitamento de estudos, classificação e reclassificação, frequência, diários de classe, atas de resultados finais, fichas individuais, histórico escolar, declarações e certificados; autenticidade e regularidade da vida escolar. Arquivo escolar: organização, conservação, tabela de temporalidade e descarte; documentos digitais. Censo Escolar da Educação Básica (Educacenso): coleta, prazos e responsabilidades. Calendário escolar, carga horária e dias letivos. Organização da educação básica: etapas e modalidades; educação especial inclusiva e educação de jovens e adultos. Base Nacional Comum Curricular (BNCC): noções. Gestão democrática da escola: conselho escolar, projeto político-pedagógico e regimento escolar. Programas educacionais federais: Programa Dinheiro Direto na Escola (PDDE), Programa Nacional de Alimentação Escolar (PNAE), Programa Nacional de Apoio ao Transporte do Escolar (PNATE) e Programa Nacional do Livro e do Material Didático (PNLD): noções. Financiamento da educação e Fundeb: noções. Redação oficial e correspondências. Informática: editores de texto, planilhas eletrônicas, correio eletrônico e sistemas de gestão escolar. Proteção de dados pessoais de estudantes. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 19,
+      "nome": "Técnico Agrícola",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 1.730,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Técnico na área e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Solos: formação, propriedades físicas, químicas e biológicas; amostragem e interpretação de análise de solo; acidez e calagem; adubação mineral, orgânica e verde; manejo e conservação do solo e da água; práticas conservacionistas em áreas declivosas. Fitotecnia: propagação de plantas, produção de sementes e mudas, viveiros; implantação e condução das principais culturas da região serrana do Espírito Santo (café arábica e conilon, olericultura, fruticultura, floricultura e silvicultura). Irrigação e drenagem: métodos, manejo e uso racional da água. Fitossanidade: principais pragas, doenças e plantas espontâneas; manejo integrado de pragas e doenças; uso seguro de agrotóxicos, tecnologia de aplicação, EPI e destinação de embalagens vazias; defesa sanitária vegetal. Zootecnia: noções de criação de bovinos, aves, suínos, peixes e abelhas; pastagens e forrageiras; conservação de forragens. Mecanização agrícola: máquinas e implementos, regulagem e manutenção. Construções e instalações rurais. Colheita, pós-colheita, beneficiamento, armazenamento e agroindustrialização de produtos vegetais. Agroecologia, produção orgânica e sistemas agroflorestais. Extensão rural: metodologias de assistência técnica, associativismo e cooperativismo; políticas públicas para a agricultura familiar (Pronaf, Programa de Aquisição de Alimentos e PNAE). Cadastro Ambiental Rural (CAR) e regularização ambiental de imóveis rurais. Noções de topografia e georreferenciamento. Elaboração de relatórios técnicos. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "operacional",
+      "profissoes": [
+        "tecnico_agricola"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 20,
+      "nome": "Técnico de Enfermagem",
+      "nivel": "tecnico",
+      "vagas": 10,
+      "vagasTexto": "10 (6 AC + 1 PcD + 2 negros + 1 indígenas)",
+      "salario": "R$ 2.306,66",
+      "carga": "40 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Técnico em Enfermagem e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Fundamentos de enfermagem: sinais vitais, medidas antropométricas, higiene e conforto, mobilização e transporte do paciente, prevenção de lesão por pressão, alimentação e eliminações. Administração de medicamentos: vias, princípios de segurança, cálculos de dosagem, diluição e gotejamento. Curativos e cuidados com feridas. Coleta de material para exames. Processamento de artigos: limpeza, desinfecção e esterilização. Prevenção e controle de infecções relacionadas à assistência à saúde; precauções padrão e específicas. Imunização: calendário nacional de vacinação, técnicas de aplicação, conservação de imunobiológicos e rede de frio, eventos supostamente atribuíveis à vacinação. Assistência de enfermagem à saúde da mulher (pré-natal, parto e puerpério, prevenção do câncer do colo do útero e de mama), da criança (crescimento e desenvolvimento, aleitamento materno), do adolescente, do adulto e da pessoa idosa. Assistência a pessoas com doenças crônicas não transmissíveis (hipertensão e diabetes) e com doenças transmissíveis (arboviroses, tuberculose, hanseníase, infecções sexualmente transmissíveis e doenças imunopreveníveis). Saúde mental: noções e Rede de Atenção Psicossocial. Urgência e emergência: suporte básico de vida, atendimento inicial ao politraumatizado, parada cardiorrespiratória. Segurança do paciente: metas internacionais. Registros e anotações de enfermagem. Trabalho em equipe na Estratégia Saúde da Família e visita domiciliar. Ética e legislação profissional de enfermagem. Saúde pública e SUS: Sistema Único de Saúde (SUS): princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990 e Lei nº 8.142/1990; Atenção Primária à Saúde e Estratégia Saúde da Família; Política Nacional de Atenção Básica vigente; Política Nacional de Humanização; noções de vigilância em saúde (epidemiológica, sanitária, ambiental e do trabalhador) e de notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e Norma Regulamentadora nº 32 (NR-32); gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); registro das ações em sistemas de informação do SUS (e-SUS APS e prontuário eletrônico); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "tecnico_enfermagem"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 21,
+      "nome": "Técnico de Laboratório",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 1.730,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Técnico na área e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Organização e funcionamento do laboratório clínico; fases pré-analítica, analítica e pós-analítica. Vidrarias, equipamentos e instrumentos de laboratório: uso, calibração, limpeza e manutenção (centrífugas, microscópio, espectrofotômetro, estufas, autoclaves, banho-maria, pipetas automáticas). Preparo de soluções e reagentes: unidades de concentração, diluições e cálculos. Coleta, identificação, acondicionamento, transporte, conservação e processamento de amostras biológicas: sangue (punção venosa e capilar, anticoagulantes e ordem de coleta), urina, fezes, escarro, secreções e líquido cefalorraquidiano; critérios de rejeição de amostras. Noções de hematologia, bioquímica, uroanálise, parasitologia, microbiologia e imunologia (técnicas básicas e interpretação dos procedimentos). Microscopia e técnicas de coloração. Controle de qualidade interno e externo. Biossegurança: níveis de biossegurança, precauções padrão, EPI e EPC, cabine de segurança biológica, acidentes com material biológico e químico. Limpeza, desinfecção e esterilização de materiais e superfícies. Gerenciamento de resíduos. Registros, rastreabilidade e dados estatísticos. Ética profissional. Saúde pública e SUS: Sistema Único de Saúde (SUS): princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990 e Lei nº 8.142/1990; Atenção Primária à Saúde e Estratégia Saúde da Família; Política Nacional de Atenção Básica vigente; Política Nacional de Humanização; noções de vigilância em saúde (epidemiológica, sanitária, ambiental e do trabalhador) e de notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e Norma Regulamentadora nº 32 (NR-32); gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); registro das ações em sistemas de informação do SUS (e-SUS APS e prontuário eletrônico); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "farmacia_tecnico"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 22,
+      "nome": "Técnico em Informática",
+      "nivel": "tecnico",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 1.730,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Técnico na área de Informática"
+      ],
+      "especificos": "Hardware e periféricos. Componentes de computadores. Periféricos de entrada e saída. Dispositivos de armazenamento. Instalação e configuração de equipamentos. Identificação e diagnóstico de falhas. Manutenção preventiva e corretiva. Aplicativos de escritório (Microsoft Office e LibreOffice), navegadores e clientes de correio eletrônico. Sistemas operacionais. Windows e Linux: fundamentos. Arquivos, pastas e diretórios. Instalação e configuração de aplicativos. Usuários e permissões. Configurações básicas do sistema. Atualização e manutenção do sistema operacional. Redes de computadores. Conceitos básicos de redes. Redes locais e sem fio. Conexão de computadores e dispositivos à rede. Noções de endereçamento IP. Equipamentos de rede, como switches, roteadores e pontos de acesso. Compartilhamento de recursos. Identificação e solução de problemas básicos de conectividade. Segurança da informação. Princípios básicos de segurança da informação. Controle de acesso e senhas. Vírus, malware e outras ameaças. Mecanismos básicos de proteção. Atualizações de segurança. Cópia de segurança e recuperação de dados. Cuidados no uso de computadores, redes e dispositivos. Suporte técnico ao usuário. Atendimento e registro de solicitações. Identificação e diagnóstico de problemas. Instalação e configuração de equipamentos e aplicativos. Solução e encaminhamento de problemas técnicos. Orientação aos usuários quanto ao uso dos recursos tecnológicos. Documentação de procedimentos e soluções. Manutenção e suporte aos equipamentos de informática. Aplicativos e ferramentas de informática. Editores de texto. Planilhas eletrônicas. Apresentações. Correio eletrônico. Internet e navegadores. Organização, armazenamento e compartilhamento de arquivos. Ferramentas de comunicação e colaboração. Sistemas e recursos tecnológicos. Sistemas e plataformas institucionais. Instalação, configuração e atualização de programas. Impressão e digitalização de documentos. Compartilhamento de arquivos e recursos. Identificação de falhas em sistemas e equipamentos. Procedimentos básicos para manutenção e continuidade dos serviços de informática. Legislação e proteção de dados. Lei Federal nº 13.709/2018 – Lei Geral de Proteção de Dados Pessoais (LGPD), nos aspectos pertinentes às atividades do cargo. Lei Federal nº 12.965/2014 – Marco Civil da Internet, nos aspectos pertinentes às atividades do cargo. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "ti"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 23,
+      "nome": "Técnico em Meio Ambiente",
+      "nivel": "tecnico",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 1.730,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Técnico na área e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Ecologia: ecossistemas, cadeias alimentares, ciclos biogeoquímicos, biodiversidade e sucessão ecológica. Bioma Mata Atlântica: características, fragmentação, conservação e restauração ecológica; espécies da fauna e da flora ameaçadas. Recursos hídricos: bacias hidrográficas, qualidade da água, nascentes e matas ciliares; gestão de recursos hídricos. Poluição e degradação ambiental: poluição do ar, da água e do solo; erosão e assoreamento; queimadas. Saneamento ambiental: abastecimento de água, esgotamento sanitário, drenagem e manejo de resíduos sólidos; coleta seletiva, reciclagem, logística reversa e compostagem. Unidades de conservação, áreas de preservação permanente e reserva legal. Licenciamento ambiental: conceitos, tipos de licença, procedimentos e competência municipal; estudos ambientais. Fiscalização ambiental: noções de vistoria, autos e relatórios. Recuperação de áreas degradadas. Educação ambiental: princípios, objetivos e metodologias de projetos de conscientização. Mudanças climáticas e desenvolvimento sustentável. Noções de cartografia, GPS e geoprocessamento. Coleta de dados em campo, indicadores e elaboração de relatórios e pareceres técnicos. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "meio_ambiente"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 24,
+      "nome": "Técnico em Segurança do Trabalho",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 1.730,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Técnico em Segurança do Trabalho e registro no MTE"
+      ],
+      "especificos": "Introdução à segurança e saúde no trabalho: conceitos de perigo, risco, acidente e incidente; acidente do trabalho e doença ocupacional; comunicação de acidente do trabalho (CAT); análise e investigação de acidentes (árvore de causas); estatísticas e indicadores (taxas de frequência e gravidade). Gerenciamento de Riscos Ocupacionais (GRO) e Programa de Gerenciamento de Riscos (PGR): inventário de riscos e plano de ação, incluindo fatores de riscos psicossociais relacionados ao trabalho. Riscos físicos, químicos, biológicos, ergonômicos e de acidentes: reconhecimento, avaliação e controle; hierarquia das medidas de controle. Equipamentos de proteção individual e coletiva: seleção, certificado de aprovação, fornecimento, registro de entrega e fiscalização do uso. Comissão Interna de Prevenção de Acidentes e de Assédio (CIPA). Ergonomia. Insalubridade e periculosidade. Prevenção e combate a incêndios. Trabalho em altura, em espaços confinados, com eletricidade, em máquinas e na construção civil. Segurança em serviços de saúde. Primeiros socorros. Programa de Controle Médico de Saúde Ocupacional (PCMSO): interface com o PGR. Eventos de segurança e saúde no trabalho no eSocial. Treinamentos, campanhas e Semana Interna de Prevenção de Acidentes. Elaboração de relatórios, laudos e documentação técnica. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 25,
+      "nome": "Técnico em Turismo",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 1.730,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 46,00",
+      "requisitos": [
+        "Ensino Médio Técnico na área de Turismo, Hotelaria ou área correlata"
+      ],
+      "especificos": "Turismo: conceitos, evolução histórica, sistema turístico, oferta e demanda; impactos econômicos, sociais, culturais e ambientais. Segmentação turística: turismo rural, ecoturismo, turismo de aventura, cultural, gastronômico, religioso, de eventos e de natureza. Planejamento e gestão do turismo em âmbito municipal: inventário da oferta turística, diagnóstico, plano municipal de turismo, conselho e fundo municipal de turismo; indicadores e pesquisa de demanda. Programa de Regionalização do Turismo, Mapa do Turismo Brasileiro, categorização dos municípios e Cadastur. Roteiros e produtos turísticos; turismo de base comunitária. Organização e promoção de eventos. Atendimento e informação ao turista; hospitalidade e acessibilidade no turismo. Marketing e promoção turística; uso de mídias digitais. Patrimônio histórico, cultural e natural; museus e atrativos naturais. Turismo sustentável. Santa Teresa e o Espírito Santo: atrativos, manifestações culturais e influência da imigração italiana no turismo. Elaboração de levantamentos estatísticos e relatórios. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 26,
+      "nome": "Analista de Gestão",
+      "nivel": "superior",
+      "vagas": 6,
+      "vagasTexto": "06 (5 AC + 1 negros)",
+      "salario": "R$ 2.935,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Administração ou Gestão Pública e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Administração geral: evolução do pensamento administrativo; funções administrativas; estrutura e cultura organizacional; liderança, motivação, comunicação e gestão de conflitos. Administração pública: modelos patrimonialista, burocrático e gerencial; governança pública, accountability, transparência e integridade; gestão de riscos e controles internos. Planejamento estratégico e governamental: missão, visão, análise de ambientes (SWOT), objetivos, metas e indicadores de desempenho; Balanced Scorecard; gestão por resultados. Gestão de processos: mapeamento, modelagem (BPMN), análise e melhoria; gestão da qualidade e ferramentas (ciclo PDCA, 5W2H, diagrama de Ishikawa, Pareto). Gestão de projetos: ciclo de vida, escopo, prazo, custos, riscos e partes interessadas. Gestão de pessoas: recrutamento e seleção, capacitação e desenvolvimento, dimensionamento da força de trabalho, avaliação de desempenho, gestão por competências e clima organizacional. Orçamento público: princípios, ciclo orçamentário, Plano Plurianual (PPA), Lei de Diretrizes Orçamentárias (LDO) e Lei Orçamentária Anual (LOA); receita e despesa públicas; créditos adicionais; responsabilidade fiscal. Contratações públicas: planejamento da contratação, plano de contratações anual, estudo técnico preliminar, termo de referência, pesquisa de preços, modalidades e procedimentos, instrução processual, gestão e fiscalização de contratos. Direito administrativo: princípios, poderes, atos, processo administrativo e controle da Administração. Governo digital, transparência ativa e atendimento ao cidadão. Elaboração de pareceres, relatórios e informações técnicas. Planilhas eletrônicas aplicadas à gestão. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "administracao"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 27,
+      "nome": "Analista de Tecnologia da Informação",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 2.935,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Sistemas de Informação ou Ciência da Computação ou Engenharia da Computação ou Engenharia de Software ou Tecnologia da Informação ou Análise e Desenvolvimento de Sistemas ou Redes de Computadores ou Banco de Dados ou Segurança da Informação ou Gestão da Tecnologia da Informação ou outros cursos superiores correlatos à área de Tecnologia da Informação, com registro no respectivo conselho de classe, quando houver"
+      ],
+      "especificos": "Engenharia de software: ciclo de vida, processos e modelos de desenvolvimento; metodologias ágeis (Scrum, Kanban); engenharia de requisitos; análise e projeto orientados a objetos e UML; testes de software (unitário, integração, sistema, aceitação e desempenho) e homologação; qualidade de software; controle de versões (Git); integração e entrega contínuas e noções de DevOps. Programação: lógica, estruturas de dados e algoritmos; programação orientada a objetos; desenvolvimento web (HTML5, CSS3, JavaScript), linguagens de uso corrente (Java, Python, PHP); APIs e serviços web (REST, JSON e XML); interoperabilidade e integração de sistemas; acessibilidade digital e usabilidade. Banco de dados: modelagem conceitual, lógica e física; modelo relacional e normalização; SQL (DDL, DML e DCL); transações, índices e otimização; sistemas gerenciadores de banco de dados; noções de bancos NoSQL; administração, backup e recuperação. Business Intelligence: data warehouse, ETL, modelagem dimensional, painéis e indicadores. Infraestrutura: sistemas operacionais Windows Server e Linux; serviços de diretório; virtualização e contêineres; computação em nuvem (IaaS, PaaS e SaaS); armazenamento. Redes de computadores: modelos OSI e TCP/IP, endereçamento IPv4 e IPv6, roteamento e comutação, VLAN, redes sem fio, VPN, serviços DNS, DHCP, HTTP/HTTPS, SMTP e monitoramento de redes. Segurança da informação: princípios, gestão de riscos, controles de acesso e autenticação, criptografia e certificação digital, firewall, IDS/IPS, gestão de vulnerabilidades, resposta a incidentes, continuidade de negócios, política de backup e de segurança; normas ABNT NBR ISO/IEC 27001 e 27002. Governança e gestão de TI: planejamento estratégico de TI, plano diretor de TI, ITIL 4, COBIT 2019, gestão de projetos de TI e indicadores de serviços. Contratações de bens e serviços de TI: estudo técnico preliminar, termo de referência, pesquisa de preços, gestão e fiscalização de contratos de TI. Transformação digital no setor público. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "ti"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 28,
+      "nome": "Arquiteto Urbanista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 2.935,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Arquitetura e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Projeto de arquitetura: metodologia, programa de necessidades, estudo preliminar, anteprojeto, projeto legal, básico e executivo; representação gráfica; compatibilização de projetos; Modelagem da Informação da Construção (BIM). Conforto ambiental: térmico, acústico e lumínico; arquitetura bioclimática e eficiência energética. Sistemas construtivos, materiais e técnicas de construção; desempenho de edificações. Acessibilidade e desenho universal. Arquitetura paisagística e projeto de espaços livres públicos. Planejamento urbano e regional: teoria e história do urbanismo; plano diretor, parcelamento, uso e ocupação do solo; zoneamento; instrumentos de política urbana; regularização fundiária urbana (Reurb); mobilidade urbana; habitação de interesse social; áreas de risco. Patrimônio histórico e cultural: preservação, restauro, tombamento e cartas patrimoniais; patrimônio da imigração italiana em Santa Teresa. Análise e aprovação de projetos; licenciamento de obras e edificações; fiscalização. Orçamento de obras públicas, composição de custos e cronograma físico-financeiro; Sinapi. Contratação de projetos e obras públicas: projeto básico e executivo, anteprojeto, regimes de execução, fiscalização e recebimento. Legislação e ética profissional. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "arquitetura"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "No mesmo dia da objetiva (item 11)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 29,
+      "nome": "Assistente Social",
+      "nivel": "superior",
+      "vagas": 5,
+      "vagasTexto": "05 (4 AC + 1 negros)",
+      "salario": "R$ 2.935,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Serviço Social e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Fundamentos históricos, teórico-metodológicos, ético-políticos e técnico-operativos do Serviço Social. Questão social e suas expressões; políticas sociais e direitos sociais no Brasil. Projeto ético-político profissional. Instrumentalidade e dimensões do trabalho profissional. Instrumentos técnico-operativos: entrevista, visita domiciliar, estudo social e socioeconômico, relatório, laudo e parecer social. Trabalho com indivíduos, grupos, famílias e comunidades. Acolhida, escuta qualificada, orientação e encaminhamento. Planejamento, elaboração, execução, monitoramento e avaliação de políticas, programas, projetos e serviços sociais. Diagnóstico social e socioterritorial; indicadores sociais e vigilância socioassistencial. Sistema Único de Assistência Social (SUAS): organização, princípios e diretrizes; proteção social básica e especial de média e alta complexidade; CRAS e CREAS; Serviço de Proteção e Atendimento Integral à Família (PAIF) e Serviço de Proteção e Atendimento Especializado a Famílias e Indivíduos (PAEFI); benefícios eventuais e Benefício de Prestação Continuada (BPC); Cadastro Único e Programa Bolsa Família; gestão do trabalho no SUAS; controle social e conselhos de direitos. Tipificação Nacional dos Serviços Socioassistenciais. Intersetorialidade e trabalho em rede. Serviço Social na saúde, na educação e na habitação. Estudos e levantamentos socioeconômicos para planejamento de ações e políticas sociais. Rede de proteção à criança e ao adolescente, à mulher em situação de violência, à pessoa idosa e à pessoa com deficiência. Violência, negligência, abandono e outras violações de direitos. Ética e legislação profissional: Lei Federal nº 8.662/1993 e Código de Ética Profissional do Assistente Social vigente. Legislação socioassistencial: Constituição Federal de 1988 (Seguridade Social e Assistência Social); Lei Federal nº 8.742/1993 (LOAS); Lei Federal nº 8.069/1990 (ECA); Lei Federal nº 10.741/2003 (Estatuto da Pessoa Idosa); Lei Federal nº 13.146/2015 (Lei Brasileira de Inclusão); Resolução CNAS nº 109/2009. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "social_juridico",
+      "profissoes": [
+        "servico_social"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 30,
+      "nome": "Auditor Público Interno",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 3.228,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Administração ou Ciências Contábeis ou Ciências Econômicas ou Direito e registro no respectivo conselho de classe, quando exigível"
+      ],
+      "especificos": "Controle da Administração Pública: controle interno, externo e social; sistema de controle interno municipal; estrutura de governança e modelo das três linhas; integridade pública. Auditoria governamental: conceitos, tipos (conformidade, financeira e operacional), normas e princípios; planejamento baseado em riscos, programa de auditoria, procedimentos, técnicas, testes e amostragem; papéis de trabalho; evidências; achados, recomendações, relatório e monitoramento; Normas Brasileiras de Auditoria do Setor Público (NBASP) e Normas Globais de Auditoria Interna. Gestão de riscos e controles internos: COSO e ABNT NBR ISO 31000. Orçamento e contabilidade pública: princípios orçamentários, ciclo orçamentário, PPA, LDO e LOA, receita e despesa (estágios), restos a pagar, créditos adicionais; regime contábil; Plano de Contas Aplicado ao Setor Público; demonstrações contábeis aplicadas ao setor público. Responsabilidade fiscal: limites de despesa com pessoal e de endividamento, Relatório Resumido da Execução Orçamentária e Relatório de Gestão Fiscal; transparência da gestão fiscal; aplicação mínima em saúde e educação. Licitações e contratos: planejamento das contratações, modalidades, critérios de julgamento, contratação direta, sistema de registro de preços, gestão e fiscalização contratual, sanções e controle das contratações. Patrimônio, almoxarifado e folha de pagamento: rotinas de controle. Improbidade administrativa e responsabilização de pessoas jurídicas. Tomada de contas especial. Prestação de contas ao Tribunal de Contas do Estado do Espírito Santo. Ética profissional e independência do auditor. Legislação: Constituição Federal, arts. 31, 37 e 70 a 75. Lei nº 4.320/1964. Lei Complementar nº 101/2000 (Lei de Responsabilidade Fiscal). Lei Complementar nº 131/2009. Lei nº 14.133/2021. Lei nº 8.429/1992 (Improbidade Administrativa), com as alterações da Lei nº 14.230/2021. Lei nº 12.846/2013 (Lei Anticorrupção) e Decreto nº 11.129/2022. Lei nº 12.527/2011 (Lei de Acesso à Informação). Lei Complementar Estadual nº 621/2012 (Lei Orgânica do Tribunal de Contas do Estado do Espírito Santo). Manual de Contabilidade Aplicada ao Setor Público (MCASP), edição vigente. Lei Complementar Municipal nº 053/2026 (Plano de Cargos, Carreira e Vencimentos dos Servidores Públicos Municipais da Área Administrativa). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "controle_interno"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "No mesmo dia da objetiva (item 11)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 31,
+      "nome": "Bibliotecário",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 2.935,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Biblioteconomia e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Fundamentos da Biblioteconomia e da Ciência da Informação; tipos de bibliotecas e unidades de informação; bibliotecas públicas e escolares: missão, funções e serviços. Formação, desenvolvimento e avaliação de coleções: seleção, aquisição, doação, permuta, desbastamento e descarte. Representação descritiva: AACR2, RDA e formato MARC 21. Representação temática: indexação, resumos, linguagens documentárias, tesauros, Classificação Decimal de Dewey (CDD) e Classificação Decimal Universal (CDU); tabelas de notação de autor (Cutter-Sanborn). Normalização documentária: normas da ABNT para referências, citações, resumos e trabalhos acadêmicos. Serviço de referência e informação; estudo de usuários; competência em informação; mediação da leitura e ação cultural; programas de incentivo à leitura. Automação de bibliotecas, repositórios e bibliotecas digitais; catálogos online e sistemas de gerenciamento de acervos. Conservação preventiva e preservação de acervos; documentos raros e acervos de memória local. Gestão de unidades de informação: planejamento, marketing, indicadores e avaliação de serviços. Acessibilidade em bibliotecas. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 32,
+      "nome": "Biólogo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 2.935,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Ciências Biológicas e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Ecologia: populações, comunidades e ecossistemas; ciclos biogeoquímicos; sucessão ecológica; biodiversidade e conservação. Bioma Mata Atlântica: características, endemismos, fragmentação, corredores ecológicos e restauração; fauna e flora ameaçadas de extinção; espécies exóticas invasoras. Botânica, zoologia e taxonomia: noções aplicadas a inventários e levantamentos de fauna e flora. Unidades de conservação, áreas de preservação permanente e reserva legal. Avaliação de impactos ambientais; estudos, laudos e pareceres técnicos; licenciamento ambiental. Recuperação de áreas degradadas. Monitoramento ambiental e qualidade da água; bioindicadores. Saneamento e resíduos sólidos: noções. Saúde ambiental: zoonoses, vetores e animais peçonhentos; controle de vetores e endemias. Microbiologia, parasitologia e biossegurança: noções. Educação ambiental: planejamento e execução de projetos. Mudanças climáticas. Patrimônio genético e conhecimento tradicional associado: noções. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Legislação Ambiental. Direito agrário:· Estatuto da Terra, módulo rural, módulo fiscal, fração mínima de parcelamento Georreferenciamento. Topografia, GNSS, SIGEF, INCRA, CAR, CCIR, retificação de áreas. Licenciamento ambiental:· Lei 15.190/2025, LC 140/2011, EIA/RIMA, estudos e condicionantes. Proteção ambiental: Mata Atlântica, APP, Reserva Legal, unidades de conservação e recursos hídricos. Saneamento: Água, esgoto, drenagem, resíduos sólidos e saneamento rural. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "meio_ambiente"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 33,
+      "nome": "Biomédico",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 1.956,70",
+      "carga": "20 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Biomedicina e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Fases pré-analítica, analítica e pós-analítica dos exames laboratoriais; coleta, transporte, conservação e processamento de amostras biológicas; critérios de rejeição. Hematologia: hematopoese, hemograma, anemias, leucemias, coagulação e hemostasia. Bioquímica clínica: glicídios, lipídios, proteínas, enzimas, função renal e hepática, eletrólitos e gasometria. Imunologia e sorologia: princípios dos imunoensaios, testes rápidos, diagnóstico de doenças infecciosas (HIV, hepatites virais, sífilis, arboviroses) e autoimunes. Microbiologia: bacteriologia, micologia, virologia, culturas e testes de sensibilidade aos antimicrobianos; resistência antimicrobiana. Parasitologia: protozoários e helmintos de interesse médico, métodos diagnósticos. Uroanálise e líquidos corporais. Biologia molecular aplicada ao diagnóstico (PCR). Controle interno e externo da qualidade; validação e verificação de métodos; rastreabilidade e laudos. Gestão do laboratório: equipamentos, insumos, indicadores e supervisão de equipes. Biossegurança e gerenciamento de resíduos. Vigilância laboratorial, epidemiológica, sanitária e ambiental; monitoramento de dados epidemiológicos. Saúde pública e SUS: Sistema Único de Saúde (SUS): evolução histórica, princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990; Lei nº 8.142/1990; Decreto nº 7.508/2011; Lei Complementar nº 141/2012; Redes de Atenção à Saúde; Política Nacional de Atenção Básica vigente; Estratégia Saúde da Família e equipes multiprofissionais (eMulti); regulação, referência e contrarreferência; planejamento no SUS: Plano de Saúde, Programação Anual de Saúde e Relatório Anual de Gestão; controle social; Política Nacional de Humanização; epidemiologia e indicadores de saúde; vigilância em saúde e notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e NR- 32; gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); sistemas de informação em saúde (e-SUS APS, SINAN, SIM, SINASC, SIA e CNES); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "farmacia"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 34,
+      "nome": "Cirurgião Dentista",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 1.956,70",
+      "carga": "20 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Odontologia e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Anatomia, histologia e fisiologia do sistema estomatognático. Semiologia, exame clínico, diagnóstico e plano de tratamento; prontuário odontológico. Cariologia: etiologia, diagnóstico, risco e tratamento; uso de fluoretos e selantes. Periodontia: doenças periodontais, diagnóstico e tratamento. Dentística restauradora e materiais odontológicos. Endodontia: urgências e tratamento. Cirurgia oral menor; exodontias; anestesiologia local; urgências e emergências médicas no consultório. Estomatologia: lesões da mucosa bucal, câncer bucal (prevenção e diagnóstico precoce). Odontopediatria e atendimento ao bebê, à gestante, à pessoa idosa e a pacientes com necessidades especiais e com doenças sistêmicas. Prótese dentária: noções. Radiologia odontológica e radioproteção. Farmacologia e terapêutica medicamentosa em odontologia; prescrição. Odontologia legal: perícia, atestados e documentação. Saúde bucal coletiva: epidemiologia em saúde bucal, levantamentos epidemiológicos, índices (CPO-D, ceo-d), fluoretação das águas, ações coletivas e educação em saúde; Política Nacional de Saúde Bucal; equipes de saúde bucal na Estratégia Saúde da Família, Centros de Especialidades Odontológicas e Laboratórios Regionais de Prótese Dentária. Biossegurança em odontologia e processamento de artigos. Registro das atividades e planejamento das ações. Saúde pública e SUS: Sistema Único de Saúde (SUS): evolução histórica, princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990; Lei nº 8.142/1990; Decreto nº 7.508/2011; Lei Complementar nº 141/2012; Redes de Atenção à Saúde; Política Nacional de Atenção Básica vigente; Estratégia Saúde da Família e equipes multiprofissionais (eMulti); regulação, referência e contrarreferência; planejamento no SUS: Plano de Saúde, Programação Anual de Saúde e Relatório Anual de Gestão; controle social; Política Nacional de Humanização; epidemiologia e indicadores de saúde; vigilância em saúde e notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e NR- 32; gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); sistemas de informação em saúde (e-SUS APS, SINAN, SIM, SINASC, SIA e CNES); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "odontologia"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 35,
+      "nome": "Contador",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 2.935,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Ciências Contábeis e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Contabilidade geral: patrimônio, atos e fatos contábeis, plano de contas, escrituração, regimes contábeis, demonstrações contábeis e análise. Contabilidade Aplicada ao Setor Público: Estrutura Conceitual e Normas Brasileiras de Contabilidade Aplicadas ao Setor Público (NBC TSP); Manual de Contabilidade Aplicada ao Setor Público (MCASP), edição vigente: procedimentos contábeis orçamentários, patrimoniais e específicos; Plano de Contas Aplicado ao Setor Público (PCASP); Demonstrações Contábeis Aplicadas ao Setor Público (DCASP): balanço orçamentário, financeiro e patrimonial, demonstração das variações patrimoniais, dos fluxos de caixa e notas explicativas; ativo imobilizado, depreciação, reavaliação e redução ao valor recuperável; provisões e passivos contingentes; consolidação; fontes ou destinação de recursos. Orçamento público: princípios, ciclo, PPA, LDO e LOA; receita e despesa orçamentária (classificações e estágios); restos a pagar; despesas de exercícios anteriores; créditos adicionais; suprimento de fundos. Lei de Responsabilidade Fiscal: receita corrente líquida, despesa com pessoal, dívida, operações de crédito, metas fiscais, RREO e RGF; Manual de Demonstrativos Fiscais. Aplicação mínima em ações e serviços públicos de saúde e em manutenção e desenvolvimento do ensino; Fundeb. Siconfi, Matriz de Saldos Contábeis e prestação de contas ao Tribunal de Contas do Estado do Espírito Santo. Sistema Único e Integrado de Execução Orçamentária, Administração Financeira e Controle (Siafic). Retenções tributárias e obrigações acessórias. Reforma tributária do consumo: Imposto sobre Bens e Serviços (IBS), Contribuição Social sobre Bens e Serviços (CBS), regras de transição e impactos sobre as receitas municipais. Noções de auditoria e controle interno. Legislação: Constituição Federal, arts. 163 a 169. Lei nº 4.320/1964. Lei Complementar nº 101/2000. Lei Complementar nº 141/2012. Lei nº 14.113/2020 (Fundeb). Lei nº 14.133/2021: noções. Decreto nº 10.540/2020 (Siafic). Emenda Constitucional nº 132/2023, Lei Complementar nº 214/2025 e Lei Complementar nº 227/2026: noções. Lei nº 5.172/1966 (Código Tributário Nacional): noções. Decreto-Lei nº 9.295/1946 e Código de Ética Profissional do Contador (NBC PG 01). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "contabilidade"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "No mesmo dia da objetiva (item 11)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 36,
+      "nome": "Controlador Geral Interno",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 7.280,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Administração ou Ciências Contábeis ou Ciências Econômicas ou Direito e registro no respectivo conselho de classe, quando exigível, e experiência na área de, no mínimo, 2 (dois) anos"
+      ],
+      "especificos": "Sistema de Controle Interno do Poder Executivo Municipal: finalidades constitucionais, organização, competências, independência técnica e funcional; macrofunções de controladoria, auditoria governamental, ouvidoria, transparência e correição. Governança pública, gestão de riscos e controles internos: modelo das três linhas, COSO e ABNT NBR ISO 31000; programas de integridade e compliance no setor público. Auditoria governamental: normas (NBASP e Normas Globais de Auditoria Interna), planejamento baseado em riscos, técnicas, evidências, relatórios e monitoramento de recomendações. Orçamento e contabilidade pública: ciclo orçamentário, PPA, LDO e LOA; receitas e despesas; restos a pagar; créditos adicionais; demonstrações contábeis aplicadas ao setor público; MCASP; consolidação e Siconfi. Gestão fiscal: limites e condições da Lei de Responsabilidade Fiscal, despesa com pessoal, endividamento, RREO e RGF, transparência fiscal, aplicação mínima em saúde e educação. Licitações e contratos: governança das contratações, planejamento, contratação direta, gestão e fiscalização contratual, controle das contratações e linhas de defesa. Convênios, parcerias com organizações da sociedade civil e transferências voluntárias. Gestão de pessoal, previdência e folha de pagamento: pontos de controle. Patrimônio e almoxarifado. Prestação de contas anual do Prefeito e dos ordenadores de despesa ao Tribunal de Contas do Estado do Espírito Santo; parecer do controle interno; tomada de contas especial. Responsabilização: improbidade administrativa, crimes contra as finanças públicas e responsabilidade de pessoas jurídicas. Transparência, acesso à informação, ouvidoria e participação social. Noções de reforma tributária do consumo e seus impactos nas finanças municipais. Legislação: Constituição Federal, arts. 31, 37 e 70 a 75. Lei nº 4.320/1964. Lei Complementar nº 101/2000. Lei Complementar nº 131/2009. Lei Complementar nº 141/2012. Lei nº 14.133/2021. Lei nº 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil). Lei nº 8.429/1992, com as alterações da Lei nº 14.230/2021. Lei nº 12.846/2013 e Decreto nº 11.129/2022. Lei nº 12.527/2011. Lei nº 13.460/2017. Lei nº 13.709/2018. Decreto nº 10.540/2020 (Siafic). Lei Complementar Estadual nº 621/2012 (Lei Orgânica do Tribunal de Contas do Estado do Espírito Santo) e normas do TCE-ES sobre o sistema de controle interno e a prestação de contas. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E- Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "controle_interno"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "No mesmo dia da objetiva (item 11)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 37,
+      "nome": "Enfermeiro",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 1.956,70",
+      "carga": "20 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Enfermagem e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Processo de enfermagem e Sistematização da Assistência de Enfermagem: histórico, diagnóstico, planejamento, implementação e avaliação; taxonomias. Consulta de enfermagem e prescrição de enfermagem; solicitação de exames e prescrição de medicamentos conforme protocolos institucionais. Fundamentos e procedimentos de enfermagem de maior complexidade técnica. Enfermagem em saúde coletiva e na Atenção Primária: territorialização, visita domiciliar, grupos e educação em saúde. Saúde da mulher: planejamento reprodutivo, prénatal de risco habitual, parto, puerpério, assistência obstétrica em situações de emergência, prevenção e rastreamento dos cânceres do colo do útero e de mama; Rede Alyne. Saúde da criança e do adolescente: crescimento e desenvolvimento, aleitamento materno, imunização, doenças prevalentes na infância. Saúde do adulto e da pessoa idosa: hipertensão, diabetes, doenças crônicas, envelhecimento e cuidados paliativos. Doenças transmissíveis: arboviroses, tuberculose, hanseníase, infecções sexualmente transmissíveis, hepatites virais e doenças imunopreveníveis; vigilância epidemiológica. Imunização: calendário nacional, rede de frio, eventos supostamente atribuíveis à vacinação e gestão da sala de vacina. Saúde mental e Rede de Atenção Psicossocial. Urgência e emergência: suporte básico e avançado de vida, classificação de risco, atendimento ao politraumatizado. Feridas e curativos. Prevenção e controle de infecções relacionadas à assistência à saúde; processamento de produtos para saúde. Segurança do paciente. Gerenciamento dos serviços de enfermagem: planejamento, dimensionamento de pessoal, liderança, supervisão, educação permanente, indicadores e auditoria. Saúde do trabalhador de enfermagem. Tratamento de feridas e prevenção de lesões por pressão. Supervisão de equipes, dimensionamento e organização da UBS. Visitas domiciliares, cuidados paliativos e educação permanente. Ética e legislação profissional. Saúde pública e SUS: Sistema Único de Saúde (SUS): evolução histórica, princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990; Lei nº 8.142/1990; Decreto nº 7.508/2011; Lei Complementar nº 141/2012; Redes de Atenção à Saúde; Política Nacional de Atenção Básica vigente; Estratégia Saúde da Família e equipes multiprofissionais (eMulti); regulação, referência e contrarreferência; planejamento no SUS: Plano de Saúde, Programação Anual de Saúde e Relatório Anual de Gestão; controle social; Política Nacional de Humanização; epidemiologia e indicadores de saúde; vigilância em saúde e notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e NR-32; gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); sistemas de informação em saúde (e-SUS APS, SINAN, SIM, SINASC, SIA e CNES); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "enfermagem"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 38,
+      "nome": "Engenheiro Agrônomo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 2.935,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Engenharia Agronômica e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Ciência do solo: gênese, classificação, fertilidade, análise e interpretação, correção e adubação; manejo e conservação do solo e da água; microbacias hidrográficas. Fitotecnia: grandes culturas e culturas de importância regional (cafeicultura arábica e conilon, olericultura, fruticultura, floricultura e silvicultura); produção de sementes e mudas. Fitossanidade: entomologia, fitopatologia e plantas espontâneas; manejo integrado; receituário agronômico; tecnologia de aplicação e uso seguro de agrotóxicos; destinação de embalagens. Irrigação e drenagem. Mecanização agrícola. Zootecnia e forragicultura: noções. Agroecologia, produção orgânica, sistemas agroflorestais e agricultura de baixo carbono. Pós-colheita, armazenamento e agroindustrialização. Extensão rural e assistência técnica: metodologias, associativismo e cooperativismo. Desenvolvimento rural e políticas públicas para a agricultura familiar: Pronaf, Programa de Aquisição de Alimentos, Programa Nacional de Alimentação Escolar e crédito rural. Gestão e economia rural; elaboração e avaliação de projetos agropecuários. Regularização ambiental de imóveis rurais: Cadastro Ambiental Rural, áreas de preservação permanente, reserva legal e Programa de Regularização Ambiental. Geoprocessamento e georreferenciamento aplicados. Laudos, pareceres e Anotação de Responsabilidade Técnica. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "agronomia"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "No mesmo dia da objetiva (item 11)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 39,
+      "nome": "Engenheiro Ambiental",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 2.935,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Engenharia Ambiental e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Ecologia aplicada e ecossistemas; Mata Atlântica e conservação da biodiversidade. Recursos hídricos: hidrologia, bacias hidrográficas, qualidade da água, enquadramento, outorga e gestão. Saneamento ambiental: sistemas de abastecimento de água, esgotamento sanitário, drenagem urbana e manejo de águas pluviais; tratamento de água e de efluentes. Resíduos sólidos: classificação, gerenciamento, coleta seletiva, logística reversa, compostagem, disposição final ambientalmente adequada e plano municipal de gestão integrada de resíduos sólidos. Poluição atmosférica, sonora, do solo e das águas: fontes, controle e monitoramento; áreas contaminadas. Licenciamento ambiental: modalidades, tipos de licença, competência municipal, estudos ambientais (EIA/RIMA e estudos simplificados), condicionantes e prazos; avaliação de impactos ambientais. Fiscalização ambiental e processo administrativo sancionador. Recuperação de áreas degradadas e restauração florestal. Gestão de riscos ambientais e adaptação às mudanças climáticas. Sistemas de gestão ambiental (ABNT NBR ISO 14001). Geoprocessamento e sensoriamento remoto. Educação ambiental. Elaboração e análise de projetos, laudos, pareceres e relatórios técnicos. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Legislação Ambiental. Direito agrário:· Estatuto da Terra, módulo rural, módulo fiscal, fração mínima de parcelamento Georreferenciamento. Topografia, GNSS, SIGEF, INCRA, CAR, CCIR, retificação de áreas. Licenciamento ambiental:· Lei 15.190/2025, LC 140/2011, EIA/RIMA, estudos e condicionantes. Proteção ambiental: Mata Atlântica, APP, Reserva Legal, unidades de conservação e recursos hídricos. Saneamento: Água, esgoto, drenagem, resíduos sólidos e saneamento rural. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "meio_ambiente"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "No mesmo dia da objetiva (item 11)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 40,
+      "nome": "Engenheiro Civil",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 2.935,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Engenharia Civil e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Projetos de engenharia: estudos preliminares, anteprojeto, projeto básico e executivo; compatibilização; Modelagem da Informação da Construção (BIM). Materiais de construção civil: propriedades, ensaios e controle tecnológico. Mecânica dos solos e fundações; contenções e estabilidade de taludes. Estruturas: resistência dos materiais; estruturas de concreto armado, aço e madeira; patologia, recuperação e reforço de estruturas. Hidráulica e hidrologia; instalações hidrossanitárias prediais; sistemas de abastecimento de água e esgotamento sanitário; drenagem urbana. Estradas: projeto geométrico, terraplenagem, pavimentação, drenagem e conservação de estradas vicinais; pontes e bueiros. Topografia e georreferenciamento. Planejamento e controle de obras: orçamento, composição de custos, BDI, Sinapi e Sicro, cronograma físico-financeiro, medição; gestão da qualidade. Contratação e fiscalização de obras e serviços de engenharia pela Administração Pública: projeto básico, regimes de execução, diário de obras, aditivos, recebimento provisório e definitivo. Segurança do trabalho na indústria da construção. Acessibilidade e desempenho de edificações. Licenciamento, aprovação de projetos e fiscalização de obras particulares. Laudos, vistorias e perícias; Anotação de Responsabilidade Técnica. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Responsabilidade técnica e Código de Ética do Sistema CONFEA/CREA. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "engenharia_civil"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "No mesmo dia da objetiva (item 11)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 41,
+      "nome": "Engenheiro Eletricista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 2.935,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Engenharia Elétrica e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Circuitos elétricos em corrente contínua e alternada; análise de circuitos monofásicos e trifásicos; potência ativa, reativa e aparente; fator de potência e sua correção. Máquinas elétricas: transformadores, motores de indução e geradores. Eletrônica de potência: noções. Instalações elétricas de baixa e média tensão: projeto, dimensionamento de condutores e proteções, quadros, subestações, aterramento, seletividade e coordenação. Sistemas de proteção contra descargas atmosféricas (SPDA). Iluminação: luminotécnica, iluminação de interiores e iluminação pública, tecnologia LED e eficiência energética. Sistemas de distribuição de energia: noções; regras de acesso e de conexão às redes das distribuidoras. Geração distribuída e sistemas fotovoltaicos. Cabeamento estruturado, sistemas de telecomunicações, CFTV e automação predial: noções. Qualidade de energia e eficiência energética em prédios públicos; gestão de contratos de energia. Orçamento, especificação técnica, contratação e fiscalização de obras e serviços de engenharia elétrica. Manutenção preventiva e corretiva. Segurança em instalações e serviços em eletricidade. Laudos, pareceres e Anotação de Responsabilidade Técnica. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "engenharia_civil"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "No mesmo dia da objetiva (item 11)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 42,
+      "nome": "Farmacêutico",
+      "nivel": "superior",
+      "vagas": 3,
+      "vagasTexto": "03 (2 AC + 1 negros)",
+      "salario": "R$ 1.956,70",
+      "carga": "20 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Farmácia e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Assistência farmacêutica no SUS: ciclo da assistência farmacêutica (seleção, programação, aquisição, armazenamento, distribuição e dispensação); componentes básico, estratégico e especializado; Relação Nacional e Relação Municipal de Medicamentos Essenciais (RENAME e REMUME); Comissão de Farmácia e Terapêutica; gestão de estoques e indicadores. Farmacologia: farmacocinética e farmacodinâmica; principais classes terapêuticas; interações medicamentosas; reações adversas; medicamentos em gestantes, lactantes, crianças e idosos. Cuidado farmacêutico: dispensação, orientação, conciliação e revisão da farmacoterapia, acompanhamento farmacoterapêutico e adesão; serviços clínicos farmacêuticos na Atenção Primária. Farmacovigilância e tecnovigilância; erros de medicação; desvios de qualidade e queixas técnicas. Medicamentos sujeitos a controle especial: escrituração, notificações e receitas. Uso racional de medicamentos e de antimicrobianos. Farmácia magistral e controle de qualidade: noções. Boas práticas de armazenamento, transporte e rede de frio. Assistência farmacêutica em situações de emergência e desastres. Planejamento e gestão: instrumentos de planejamento do SUS, sistemas de informação da assistência farmacêutica e relatórios. Educação permanente e supervisão técnica de equipes. Vigilância sanitária de medicamentos. Saúde pública e SUS: Sistema Único de Saúde (SUS): evolução histórica, princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990; Lei nº 8.142/1990; Decreto nº 7.508/2011; Lei Complementar nº 141/2012; Redes de Atenção à Saúde; Política Nacional de Atenção Básica vigente; Estratégia Saúde da Família e equipes multiprofissionais (eMulti); regulação, referência e contrarreferência; planejamento no SUS: Plano de Saúde, Programação Anual de Saúde e Relatório Anual de Gestão; controle social; Política Nacional de Humanização; epidemiologia e indicadores de saúde; vigilância em saúde e notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e NR-32; gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); sistemas de informação em saúde (e-SUS APS, SINAN, SIM, SINASC, SIA e CNES); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "farmacia"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 43,
+      "nome": "Fisioterapeuta",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 1.956,70",
+      "carga": "20 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Fisioterapia e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Anatomia, fisiologia, cinesiologia e biomecânica aplicadas à fisioterapia. Avaliação fisioterapêutica e diagnóstico cinéticofuncional; Classificação Internacional de Funcionalidade, Incapacidade e Saúde (CIF). Recursos terapêuticos: cinesioterapia, mecanoterapia, eletrotermofototerapia, hidroterapia e terapia manual. Fisioterapia em traumatoortopedia e reumatologia; em neurologia (acidente vascular cerebral, lesão medular, traumatismo cranioencefálico, paralisia cerebral, doenças neurodegenerativas e sequelas de meningites e encefalites); cardiorrespiratória; em saúde da mulher, incluindo preparação para o parto e pós-parto; em pediatria; em geriatria e gerontologia; em saúde do trabalhador e ergonomia. Amputados: preparo do coto, órteses, próteses e treino de marcha. Reabilitação e tecnologia assistiva. Fisioterapia na Atenção Primária e nas equipes multiprofissionais (eMulti): promoção da saúde, prevenção de incapacidades, atividades coletivas e atenção domiciliar. Rede de Cuidados à Pessoa com Deficiência. Registros, boletins estatísticos e relatórios. Supervisão de pessoal auxiliar. Saúde pública e SUS: Sistema Único de Saúde (SUS): evolução histórica, princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990; Lei nº 8.142/1990; Decreto nº 7.508/2011; Lei Complementar nº 141/2012; Redes de Atenção à Saúde; Política Nacional de Atenção Básica vigente; Estratégia Saúde da Família e equipes multiprofissionais (eMulti); regulação, referência e contrarreferência; planejamento no SUS: Plano de Saúde, Programação Anual de Saúde e Relatório Anual de Gestão; controle social; Política Nacional de Humanização; epidemiologia e indicadores de saúde; vigilância em saúde e notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e NR-32; gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); sistemas de informação em saúde (e-SUS APS, SINAN, SIM, SINASC, SIA e CNES); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "fisioterapia"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 44,
+      "nome": "Médico Cardiologista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 5.600,00",
+      "carga": "20 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Medicina, Residência ou Registro de Qualificação de Especialista - RQE em Cardiologia e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Atenção integral à saúde e medicina baseada em evidências; anamnese, exame físico, raciocínio clínico e solicitação racional de exames complementares; prescrição segura de medicamentos; referência e contrarreferência; registro em prontuário e emissão de documentos médicos; notificação compulsória. Anatomia e fisiologia cardiovascular. Semiologia cardiovascular. Métodos diagnósticos: eletrocardiograma, monitorização ambulatorial da pressão arterial, Holter, teste ergométrico, ecocardiograma e noções de métodos de imagem e hemodinâmica. Estratificação de risco cardiovascular e prevenção primária e secundária. Hipertensão arterial sistêmica. Dislipidemias. Doença arterial coronariana: angina estável e síndromes coronarianas agudas. Insuficiência cardíaca. Arritmias cardíacas e distúrbios de condução; anticoagulação. Valvopatias. Miocardiopatias, miocardites e pericardites. Doença de Chagas. Endocardite infecciosa. Cardiopatias congênitas no adulto: noções. Doenças da aorta e doença arterial periférica. Tromboembolismo venoso e hipertensão pulmonar. Avaliação cardiovascular perioperatória. Cardiopatia na gestação. Emergências cardiovasculares; parada cardiorrespiratória e suporte avançado de vida. Diretrizes vigentes da Sociedade Brasileira de Cardiologia. Linha de cuidado das doenças cardiovasculares na Rede de Atenção à Saúde e articulação com a Atenção Primária. Saúde pública e SUS: Sistema Único de Saúde (SUS): evolução histórica, princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990; Lei nº 8.142/1990; Decreto nº 7.508/2011; Lei Complementar nº 141/2012; Redes de Atenção à Saúde; Política Nacional de Atenção Básica vigente; Estratégia Saúde da Família e equipes multiprofissionais (eMulti); regulação, referência e contrarreferência; planejamento no SUS: Plano de Saúde, Programação Anual de Saúde e Relatório Anual de Gestão; controle social; Política Nacional de Humanização; epidemiologia e indicadores de saúde; vigilância em saúde e notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e NR-32; gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); sistemas de informação em saúde (e-SUS APS, SINAN, SIM, SINASC, SIA e CNES); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 45,
+      "nome": "Médico do Trabalho",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 5.600,00",
+      "carga": "20 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Medicina, Residência ou Registro de Qualificação de Especialista - RQE em Medicina do Trabalho e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Atenção integral à saúde e medicina baseada em evidências; anamnese, exame físico, raciocínio clínico e solicitação racional de exames complementares; prescrição segura de medicamentos; referência e contrarreferência; registro em prontuário e emissão de documentos médicos; notificação compulsória. Saúde do trabalhador: conceitos, Política Nacional de Saúde do Trabalhador e da Trabalhadora, Rede Nacional de Atenção Integral à Saúde do Trabalhador (Renast) e Centros de Referência em Saúde do Trabalhador. Exames médicos ocupacionais: admissional, periódico, de retorno ao trabalho, de mudança de risco e demissional; Atestado de Saúde Ocupacional; avaliação de aptidão. Programa de Controle Médico de Saúde Ocupacional (PCMSO) e sua integração ao Gerenciamento de Riscos Ocupacionais e ao PGR, inclusive quanto aos fatores de riscos psicossociais. Toxicologia ocupacional e monitoramento biológico. Doenças relacionadas ao trabalho: osteomusculares, respiratórias, dermatoses, perda auditiva induzida por ruído, intoxicações, transtornos mentais e síndrome de burnout; estabelecimento de nexo causal e nexo técnico epidemiológico previdenciário. Ergonomia. Acidentes do trabalho e com material biológico; comunicação de acidente do trabalho. Higiene ocupacional: agentes físicos, químicos e biológicos. Absenteísmo, afastamentos, readaptação e reabilitação profissional; perícias e juntas médicas no serviço público; aposentadoria por incapacidade: noções. Promoção da saúde e programas de qualidade de vida no trabalho. Vigilância em saúde do trabalhador e indicadores. Eventos de saúde e segurança no trabalho no eSocial. Saúde pública e SUS: Sistema Único de Saúde (SUS): evolução histórica, princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990; Lei nº 8.142/1990; Decreto nº 7.508/2011; Lei Complementar nº 141/2012; Redes de Atenção à Saúde; Política Nacional de Atenção Básica vigente; Estratégia Saúde da Família e equipes multiprofissionais (eMulti); regulação, referência e contrarreferência; planejamento no SUS: Plano de Saúde, Programação Anual de Saúde e Relatório Anual de Gestão; controle social; Política Nacional de Humanização; epidemiologia e indicadores de saúde; vigilância em saúde e notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e NR-32; gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); sistemas de informação em saúde (e-SUS APS, SINAN, SIM, SINASC, SIA e CNES); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 46,
+      "nome": "Médico Endocrinologista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 5.600,00",
+      "carga": "20 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Medicina, Residência ou Registro de Qualificação de Especialista - RQE em Endocrinologia e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Atenção integral à saúde e medicina baseada em evidências; anamnese, exame físico, raciocínio clínico e solicitação racional de exames complementares; prescrição segura de medicamentos; referência e contrarreferência; registro em prontuário e emissão de documentos médicos; notificação compulsória. Fisiologia endócrina e metabólica; avaliação laboratorial e testes funcionais hormonais. Diabetes mellitus: classificação, diagnóstico, rastreamento, tratamento não farmacológico e farmacológico, insulinoterapia, complicações agudas e crônicas, pé diabético, diabetes na gestação e na infância. Obesidade e síndrome metabólica: avaliação e tratamento clínico; indicações e acompanhamento de tratamento cirúrgico. Dislipidemias. Doenças da tireoide: hipotireoidismo, hipertireoidismo, tireoidites, nódulos e câncer da tireoide; doenças tireoidianas na gestação. Doenças das paratireoides e do metabolismo do cálcio; osteoporose e doenças osteometabólicas. Doenças da hipófise e do hipotálamo. Doenças das adrenais. Hipertensão arterial de causa endócrina. Distúrbios do crescimento e da puberdade. Doenças das gônadas, hipogonadismo e síndrome dos ovários policísticos. Distúrbios hidroeletrolíticos. Emergências endocrinológicas. Diretrizes vigentes da Sociedade Brasileira de Diabetes e da Sociedade Brasileira de Endocrinologia e Metabologia. Linhas de cuidado de doenças crônicas e articulação com a Atenção Primária e as equipes multiprofissionais. Saúde pública e SUS: Sistema Único de Saúde (SUS): evolução histórica, princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990; Lei nº 8.142/1990; Decreto nº 7.508/2011; Lei Complementar nº 141/2012; Redes de Atenção à Saúde; Política Nacional de Atenção Básica vigente; Estratégia Saúde da Família e equipes multiprofissionais (eMulti); regulação, referência e contrarreferência; planejamento no SUS: Plano de Saúde, Programação Anual de Saúde e Relatório Anual de Gestão; controle social; Política Nacional de Humanização; epidemiologia e indicadores de saúde; vigilância em saúde e notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e NR- 32; gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); sistemas de informação em saúde (e-SUS APS, SINAN, SIM, SINASC, SIA e CNES); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 47,
+      "nome": "Médico Generalista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 5.600,00",
+      "carga": "20 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Medicina e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Atenção integral à saúde e medicina baseada em evidências; anamnese, exame físico, raciocínio clínico e solicitação racional de exames complementares; prescrição segura de medicamentos; referência e contrarreferência; registro em prontuário e emissão de documentos médicos; notificação compulsória. Atenção Primária à Saúde: atributos, abordagem centrada na pessoa, abordagem familiar e comunitária, rastreamento e prevenção quaternária. Promoção da saúde e prevenção de doenças; imunização do adulto, da criança e da gestante. Doenças cardiovasculares: hipertensão arterial, insuficiência cardíaca, doença arterial coronariana e arritmias. Diabetes mellitus, dislipidemias, obesidade e doenças da tireoide. Doenças respiratórias: asma, DPOC, pneumonias e tuberculose. Doenças gastrointestinais e hepáticas. Doenças renais e do trato urinário. Doenças infecciosas e parasitárias: arboviroses (dengue, chikungunya, zika e febre amarela), hanseníase, infecções sexualmente transmissíveis, HIV/aids, hepatites virais, leptospirose, raiva e acidentes por animais peçonhentos. Doenças hematológicas e anemias. Doenças reumatológicas e osteomusculares. Doenças neurológicas: cefaleias, epilepsia e acidente vascular cerebral. Saúde mental na Atenção Primária: depressão, ansiedade, uso de álcool e outras drogas e risco de suicídio. Saúde da mulher: pré-natal de risco habitual, planejamento reprodutivo, climatério, rastreamento dos cânceres do colo do útero e de mama. Saúde da criança e do adolescente. Saúde da pessoa idosa. Dermatologia básica. Urgências e emergências clínicas e traumáticas: atendimento inicial, estabilização e transferência. Cuidados paliativos. Procedimentos ambulatoriais. Protocolos Clínicos e Diretrizes Terapêuticas do Ministério da Saúde. Saúde pública e SUS: Sistema Único de Saúde (SUS): evolução histórica, princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990; Lei nº 8.142/1990; Decreto nº 7.508/2011; Lei Complementar nº 141/2012; Redes de Atenção à Saúde; Política Nacional de Atenção Básica vigente; Estratégia Saúde da Família e equipes multiprofissionais (eMulti); regulação, referência e contrarreferência; planejamento no SUS: Plano de Saúde, Programação Anual de Saúde e Relatório Anual de Gestão; controle social; Política Nacional de Humanização; epidemiologia e indicadores de saúde; vigilância em saúde e notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e NR-32; gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); sistemas de informação em saúde (e-SUS APS, SINAN, SIM, SINASC, SIA e CNES); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 48,
+      "nome": "Médico Generalista Plantonista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 5.600,00",
+      "carga": "20 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Medicina e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Atenção integral à saúde e medicina baseada em evidências; anamnese, exame físico, raciocínio clínico e solicitação racional de exames complementares; prescrição segura de medicamentos; referência e contrarreferência; registro em prontuário e emissão de documentos médicos; notificação compulsória. Organização da Rede de Atenção às Urgências e Emergências; acolhimento com classificação de risco; regulação médica e transferência interhospitalar; passagem de plantão. Suporte básico e avançado de vida em adultos e em pediatria: parada cardiorrespiratória, manejo de vias aéreas e intubação, ventilação mecânica básica. Choque: reconhecimento e manejo; sepse. Emergências cardiovasculares: síndromes coronarianas agudas, arritmias, crise hipertensiva, insuficiência cardíaca aguda, tromboembolismo pulmonar. Emergências respiratórias: asma e DPOC exacerbadas, pneumonias, insuficiência respiratória. Emergências neurológicas: AVC, crise convulsiva, rebaixamento do nível de consciência, cefaleia. Emergências metabólicas e endócrinas: cetoacidose, estado hiperosmolar, hipoglicemia e distúrbios hidroeletrolíticos e acidobásicos. Abdome agudo e hemorragias digestivas. Emergências renais e urológicas. Intoxicações exógenas e acidentes por animais peçonhentos. Trauma: atendimento inicial ao politraumatizado, trauma cranioencefálico, torácico, abdominal e raquimedular; queimaduras. Emergências obstétricas e pediátricas. Emergências psiquiátricas e contenção. Arboviroses e doenças infecciosas na emergência. Analgesia, sedação e uso racional de medicamentos na urgência. Procedimentos de urgência: acesso venoso, sutura, drenagens e imobilizações. Diretrizes vigentes de ressuscitação cardiopulmonar e de atendimento ao trauma. Saúde pública e SUS: Sistema Único de Saúde (SUS): evolução histórica, princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990; Lei nº 8.142/1990; Decreto nº 7.508/2011; Lei Complementar nº 141/2012; Redes de Atenção à Saúde; Política Nacional de Atenção Básica vigente; Estratégia Saúde da Família e equipes multiprofissionais (eMulti); regulação, referência e contrarreferência; planejamento no SUS: Plano de Saúde, Programação Anual de Saúde e Relatório Anual de Gestão; controle social; Política Nacional de Humanização; epidemiologia e indicadores de saúde; vigilância em saúde e notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e NR-32; gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); sistemas de informação em saúde (e-SUS APS, SINAN, SIM, SINASC, SIA e CNES); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 49,
+      "nome": "Médico Geriatra",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 5.600,00",
+      "carga": "20 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Medicina, Residência ou Registro de Qualificação de Especialista - RQE em Geriatria e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Atenção integral à saúde e medicina baseada em evidências; anamnese, exame físico, raciocínio clínico e solicitação racional de exames complementares; prescrição segura de medicamentos; referência e contrarreferência; registro em prontuário e emissão de documentos médicos; notificação compulsória. Envelhecimento: epidemiologia, aspectos biológicos, fisiológicos, psicológicos e sociais; envelhecimento ativo e saudável. Avaliação geriátrica ampla: capacidade funcional, cognição, humor, mobilidade, nutrição, suporte social e ambiente; escalas e instrumentos. Síndromes geriátricas: fragilidade, sarcopenia, quedas, instabilidade postural, imobilidade, incontinências, iatrogenia, delirium e insuficiência cognitiva. Demências e comprometimento cognitivo leve. Depressão e ansiedade na pessoa idosa. Doença de Parkinson e outros distúrbios do movimento. Doenças cardiovasculares, metabólicas, osteoarticulares e respiratórias na pessoa idosa; osteoporose. Multimorbidade e polifarmácia: farmacologia geriátrica, prescrição e desprescrição; critérios de medicamentos potencialmente inapropriados. Nutrição. Imunização da pessoa idosa. Cuidados paliativos e controle de sintomas; comunicação de más notícias e diretivas antecipadas de vontade. Atenção domiciliar, instituições de longa permanência e apoio a cuidadores. Violência contra a pessoa idosa: identificação e notificação. Linha de cuidado da pessoa idosa na Rede de Atenção à Saúde. Saúde pública e SUS: Sistema Único de Saúde (SUS): evolução histórica, princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990; Lei nº 8.142/1990; Decreto nº 7.508/2011; Lei Complementar nº 141/2012; Redes de Atenção à Saúde; Política Nacional de Atenção Básica vigente; Estratégia Saúde da Família e equipes multiprofissionais (eMulti); regulação, referência e contrarreferência; planejamento no SUS: Plano de Saúde, Programação Anual de Saúde e Relatório Anual de Gestão; controle social; Política Nacional de Humanização; epidemiologia e indicadores de saúde; vigilância em saúde e notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e NR-32; gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); sistemas de informação em saúde (e-SUS APS, SINAN, SIM, SINASC, SIA e CNES); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 50,
+      "nome": "Médico Ginecologista/Obstetra",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 5.600,00",
+      "carga": "20 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Medicina, Residência ou Registro de Qualificação de Especialista - RQE em Ginecologia e Obstetrícia e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Atenção integral à saúde e medicina baseada em evidências; anamnese, exame físico, raciocínio clínico e solicitação racional de exames complementares; prescrição segura de medicamentos; referência e contrarreferência; registro em prontuário e emissão de documentos médicos; notificação compulsória. Anatomia e fisiologia do sistema reprodutor feminino; ciclo menstrual. Propedêutica ginecológica e obstétrica. Planejamento reprodutivo e métodos contraceptivos. Infecções genitais e infecções sexualmente transmissíveis. Sangramento uterino anormal; amenorreias; síndrome dos ovários policísticos; endometriose; dor pélvica. Climatério e menopausa. Infertilidade: noções. Patologias benignas e malignas do colo uterino, do corpo uterino, dos ovários e da mama; rastreamento dos cânceres do colo do útero e de mama. Uroginecologia e distopias. Violência sexual: atendimento, profilaxias e notificação. Obstetrícia: diagnóstico de gravidez; modificações gravídicas; pré-natal de risco habitual e de alto risco; exames e imunização na gestação; assistência ao parto e ao puerpério; aleitamento materno. Intercorrências da gestação: abortamento, gravidez ectópica, doença trofoblástica, síndromes hipertensivas, diabetes gestacional, hemorragias, infecções congênitas (sífilis, toxoplasmose, HIV e hepatites), prematuridade, rotura prematura de membranas e restrição de crescimento fetal. Emergências obstétricas e hemorragia pós-parto. Vigilância do óbito materno e infantil. Rede Alyne e linha de cuidado materno-infantil. Saúde pública e SUS: Sistema Único de Saúde (SUS): evolução histórica, princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990; Lei nº 8.142/1990; Decreto nº 7.508/2011; Lei Complementar nº 141/2012; Redes de Atenção à Saúde; Política Nacional de Atenção Básica vigente; Estratégia Saúde da Família e equipes multiprofissionais (eMulti); regulação, referência e contrarreferência; planejamento no SUS: Plano de Saúde, Programação Anual de Saúde e Relatório Anual de Gestão; controle social; Política Nacional de Humanização; epidemiologia e indicadores de saúde; vigilância em saúde e notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e NR-32; gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); sistemas de informação em saúde (e-SUS APS, SINAN, SIM, SINASC, SIA e CNES); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "ginecologia"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 51,
+      "nome": "Médico Pediatra",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 5.600,00",
+      "carga": "20 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Medicina, Residência ou Registro de Qualificação de Especialista - RQE e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Atenção integral à saúde e medicina baseada em evidências; anamnese, exame físico, raciocínio clínico e solicitação racional de exames complementares; prescrição segura de medicamentos; referência e contrarreferência; registro em prontuário e emissão de documentos médicos; notificação compulsória. Puericultura: crescimento e desenvolvimento neuropsicomotor, avaliação antropométrica e curvas de crescimento; Caderneta da Criança. Aleitamento materno e alimentação complementar; distúrbios nutricionais. Imunização: calendário nacional de vacinação da criança e do adolescente. Neonatologia: atendimento ao recém-nascido, triagens neonatais, icterícia, infecções congênitas e acompanhamento do prematuro. Doenças prevalentes na infância: infecções respiratórias, diarreias e desidratação, parasitoses intestinais, doenças exantemáticas, arboviroses e infecções do trato urinário. Asma e doenças alérgicas. Anemias. Doenças cardiológicas, neurológicas, renais, endócrinas e reumatológicas na infância: noções. Transtornos do desenvolvimento e do comportamento: transtorno do espectro autista, TDAH e dificuldades de aprendizagem. Saúde do adolescente. Urgências e emergências pediátricas: suporte de vida, insuficiência respiratória, choque, convulsões, intoxicações e acidentes. Prevenção de acidentes e violência contra crianças e adolescentes: identificação e notificação. Política Nacional de Atenção Integral à Saúde da Criança. Programa Saúde na Escola. Saúde pública e SUS: Sistema Único de Saúde (SUS): evolução histórica, princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990; Lei nº 8.142/1990; Decreto nº 7.508/2011; Lei Complementar nº 141/2012; Redes de Atenção à Saúde; Política Nacional de Atenção Básica vigente; Estratégia Saúde da Família e equipes multiprofissionais (eMulti); regulação, referência e contrarreferência; planejamento no SUS: Plano de Saúde, Programação Anual de Saúde e Relatório Anual de Gestão; controle social; Política Nacional de Humanização; epidemiologia e indicadores de saúde; vigilância em saúde e notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e NR- 32; gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); sistemas de informação em saúde (e-SUS APS, SINAN, SIM, SINASC, SIA e CNES); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "pediatria"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 52,
+      "nome": "Médico Psiquiatra",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 5.600,00",
+      "carga": "20 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Medicina, Residência ou Registro de Qualificação de Especialista - RQE em Psiquiatria e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Atenção integral à saúde e medicina baseada em evidências; anamnese, exame físico, raciocínio clínico e solicitação racional de exames complementares; prescrição segura de medicamentos; referência e contrarreferência; registro em prontuário e emissão de documentos médicos; notificação compulsória. Psicopatologia e semiologia psiquiátrica; exame do estado mental. Classificações diagnósticas (CID-11 e DSM-5-TR). Transtornos de humor; transtornos de ansiedade; transtorno obsessivo-compulsivo; transtornos relacionados a trauma e estressores; esquizofrenia e outros transtornos psicóticos; transtornos de personalidade; transtornos alimentares; transtornos do sono; transtornos somatoformes; transtornos neurocognitivos; transtornos mentais na infância e adolescência (TEA e TDAH). Transtornos relacionados ao uso de álcool e outras substâncias: abordagem, redução de danos e manejo de abstinência. Comportamento suicida: avaliação de risco e manejo. Emergências psiquiátricas: agitação psicomotora, contenção e manejo da crise. Psicofarmacologia: antidepressivos, antipsicóticos, estabilizadores do humor, ansiolíticos e hipnóticos; efeitos adversos e interações. Psicoterapias: noções. Saúde mental na Atenção Primária e matriciamento. Reforma psiquiátrica e Rede de Atenção Psicossocial (RAPS): CAPS, leitos em hospital geral, residências terapêuticas e projeto terapêutico singular. Internações voluntária, involuntária e compulsória. Psiquiatria forense: noções. Saúde pública e SUS: Sistema Único de Saúde (SUS): evolução histórica, princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990; Lei nº 8.142/1990; Decreto nº 7.508/2011; Lei Complementar nº 141/2012; Redes de Atenção à Saúde; Política Nacional de Atenção Básica vigente; Estratégia Saúde da Família e equipes multiprofissionais (eMulti); regulação, referência e contrarreferência; planejamento no SUS: Plano de Saúde, Programação Anual de Saúde e Relatório Anual de Gestão; controle social; Política Nacional de Humanização; epidemiologia e indicadores de saúde; vigilância em saúde e notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e NR- 32; gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); sistemas de informação em saúde (e-SUS APS, SINAN, SIM, SINASC, SIA e CNES); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 53,
+      "nome": "Médico Veterinário",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 1.956,70",
+      "carga": "20 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Medicina Veterinária e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Saúde Única (One Health) e atuação do médico veterinário na saúde pública. Epidemiologia veterinária. Zoonoses de importância em saúde pública: raiva, leptospirose, leishmanioses, esporotricose, toxoplasmose, brucelose, tuberculose, febre amarela, febre maculosa e outras: etiologia, transmissão, diagnóstico, prevenção e controle. Vigilância e controle de zoonoses, vetores, reservatórios e animais sinantrópicos; animais peçonhentos. Bem-estar animal; controle populacional de cães e gatos (esterilização, identificação e posse responsável); maus-tratos. Clínica médica e cirúrgica de pequenos e grandes animais: noções; anestesiologia e eutanásia: aspectos técnicos e éticos. Sanidade animal e defesa sanitária animal: programas nacionais (febre aftosa, brucelose e tuberculose, raiva dos herbívoros, sanidade avícola e suídea). Inspeção e tecnologia de produtos de origem animal: carne, leite, ovos, mel e pescado; Serviço de Inspeção Municipal (SIM); boas práticas de fabricação; agroindústria familiar. Vigilância sanitária de alimentos; doenças transmitidas por alimentos. Produção animal e zootecnia: noções. Educação em saúde e posse responsável. Elaboração de laudos, pareceres e relatórios. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "veterinaria"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 54,
+      "nome": "Nutricionista",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 1.956,70",
+      "carga": "20 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Nutrição e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Nutrição e dietética: alimentos, nutrientes e suas funções; digestão, absorção e metabolismo; recomendações nutricionais. Avaliação nutricional de indivíduos e coletividades: métodos antropométricos, bioquímicos, clínicos e dietéticos; vigilância alimentar e nutricional (Sisvan). Nutrição nos ciclos de vida: gestação, lactação, infância, adolescência, idade adulta e envelhecimento. Aleitamento materno e alimentação complementar. Dietoterapia: obesidade, diabetes, hipertensão, dislipidemias, doenças renais, hepáticas e gastrointestinais, câncer, desnutrição, alergias e intolerâncias alimentares; terapia nutricional enteral. Guias alimentares para a população brasileira e para crianças menores de dois anos; classificação NOVA. Educação alimentar e nutricional. Programa Nacional de Alimentação Escolar: planejamento de cardápios, referências nutricionais, compra da agricultura familiar, controle de qualidade, teste de aceitabilidade e atuação do responsável técnico. Unidades de alimentação e nutrição: planejamento, organização, gestão de pessoas e de custos. Higiene e segurança dos alimentos: boas práticas, manual e procedimentos operacionais padronizados, doenças transmitidas por alimentos. Segurança alimentar e nutricional e direito humano à alimentação adequada. Nutrição na Atenção Primária e nas equipes multiprofissionais. Ética profissional. Saúde pública e SUS: Sistema Único de Saúde (SUS): evolução histórica, princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990; Lei nº 8.142/1990; Decreto nº 7.508/2011; Lei Complementar nº 141/2012; Redes de Atenção à Saúde; Política Nacional de Atenção Básica vigente; Estratégia Saúde da Família e equipes multiprofissionais (eMulti); regulação, referência e contrarreferência; planejamento no SUS: Plano de Saúde, Programação Anual de Saúde e Relatório Anual de Gestão; controle social; Política Nacional de Humanização; epidemiologia e indicadores de saúde; vigilância em saúde e notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e NR- 32; gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); sistemas de informação em saúde (e-SUS APS, SINAN, SIM, SINASC, SIA e CNES); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "nutricao"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 55,
+      "nome": "Procurador Jurídico Municipal",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (2 AC)",
+      "salario": "R$ 4.800,00",
+      "carga": "30 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Direito, registro na Ordem dos Advogados do Brasil - OAB e experiência na área de, no mínimo, 2 anos"
+      ],
+      "especificos": "Direito Constitucional: teoria da Constituição; controle de constitucionalidade (difuso e concentrado, inclusive no âmbito estadual); direitos e garantias fundamentais e remédios constitucionais; organização do Estado e repartição de competências; o Município na Federação: autonomia, competências e Lei Orgânica; Administração Pública; servidores públicos e regime próprio de previdência; Poder Legislativo municipal e processo legislativo; fiscalização contábil, financeira e orçamentária; ordem social. Direito Administrativo: princípios; organização administrativa; poderes administrativos; atos administrativos; processo administrativo; licitações e contratos administrativos; convênios, consórcios públicos e parcerias com organizações da sociedade civil; serviços públicos, concessões, permissões e parcerias público-privadas; agentes públicos e regime disciplinar; bens públicos; intervenção do Estado na propriedade (desapropriação, servidão, requisição, tombamento e limitações administrativas); responsabilidade civil do Estado; improbidade administrativa; controle da Administração; Lei de Introdução às Normas do Direito Brasileiro e segurança jurídica. Direito Urbanístico e Ambiental: política urbana, plano diretor, parcelamento do solo, regularização fundiária; competência ambiental municipal e licenciamento. Direito Tributário e Financeiro: sistema tributário nacional; competência tributária municipal; limitações ao poder de tributar; tributos municipais (IPTU, ISS, ITBI, taxas e contribuições); obrigação, crédito, lançamento, suspensão, extinção e exclusão do crédito; prescrição e decadência; dívida ativa, protesto e cobrança; execução fiscal; reforma tributária do consumo: IBS, Comitê Gestor e transição; orçamento público, responsabilidade fiscal e precatórios e requisições de pequeno valor. Direito Civil: LINDB; pessoas; bens; negócios jurídicos; prescrição e decadência; obrigações; contratos; responsabilidade civil; posse e propriedade. Direito Processual Civil: normas fundamentais; Fazenda Pública em juízo e prerrogativas; tutelas provisórias; procedimento comum; provas; sentença e coisa julgada; recursos e precedentes; cumprimento de sentença contra a Fazenda Pública; execução fiscal; mandado de segurança; ação civil pública; ação popular; ação de improbidade; Juizados Especiais da Fazenda Pública; meios consensuais de solução de conflitos na Administração. Direito do Trabalho e Previdenciário: noções aplicadas à Administração (contratação temporária, terceirização e responsabilidade subsidiária). Ética e prerrogativas da advocacia pública. Legislação: Constituição Federal e Constituição do Estado do Espírito Santo. Decreto-Lei nº 4.657/1942 (LINDB), com as alterações da Lei nº 13.655/2018. Lei nº 10.406/2002 (Código Civil). Lei nº 13.105/2015 (Código de Processo Civil). Lei nº 5.172/1966 (Código Tributário Nacional). Lei nº 6.830/1980 (Lei de Execução Fiscal). Lei Complementar nº 116/2003 (ISS). Emenda Constitucional nº 132/2023, Lei Complementar nº 214/2025 e Lei Complementar nº 227/2026. Lei nº 4.320/1964 e Lei Complementar nº 101/2000. Lei nº 14.133/2021. Lei nº 9.784/1999. Lei nº 8.429/1992, com as alterações da Lei nº 14.230/2021. Lei nº 12.846/2013. Lei nº 8.987/1995, Lei nº 11.079/2004, Lei nº 11.107/2005 e Lei nº 13.019/2014. Decreto-Lei nº 3.365/1941. Lei nº 12.016/2009, Lei nº 7.347/1985, Lei nº 4.717/1965 e Lei nº 12.153/2009. Lei nº 13.140/2015. Lei nº 10.257/2001, Lei nº 6.766/1979 e Lei nº 13.465/2017. Lei Complementar nº 140/2011. Lei nº 12.527/2011 e Lei nº 13.709/2018. Lei nº 8.906/1994 (Estatuto da Advocacia). Plano Diretor Municipal de Santa Teresa (Lei Complementar Municipal nº 031/2020). Jurisprudência do Supremo Tribunal Federal e do Superior Tribunal de Justiça, inclusive súmulas vinculantes e temas de repercussão geral e de recursos repetitivos relativos aos conteúdos. Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "social_juridico",
+      "profissoes": [
+        "direito"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "No mesmo dia da objetiva (item 11)."
+        },
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 56,
+      "nome": "Psicólogo",
+      "nivel": "superior",
+      "vagas": 4,
+      "vagasTexto": "04 (3 AC + 1 negros)",
+      "salario": "R$ 1.956,70",
+      "carga": "20 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Psicologia e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Psicologia do desenvolvimento ao longo do ciclo de vida. Teorias da personalidade e abordagens psicológicas (psicanálise, comportamental, cognitivo-comportamental, humanista e sistêmica). Psicopatologia e classificações diagnósticas (CID-11 e DSM-5-TR). Avaliação psicológica: entrevista, observação, testes psicológicos (Satepsi) e elaboração de documentos psicológicos. Psicoterapias breves e intervenção em crise; prevenção do suicídio e posvenção. Psicologia da saúde: atuação na Atenção Primária, nas equipes multiprofissionais e na atenção especializada; matriciamento; grupos terapêuticos e operativos; projeto terapêutico singular. Saúde mental, reforma psiquiátrica e Rede de Atenção Psicossocial; álcool e outras drogas e redução de danos. Psicologia social e comunitária; trabalho com famílias e territórios. Atuação do psicólogo nas políticas públicas de assistência social, educação e direitos humanos; violências e rede de proteção. Psicologia escolar e educacional. Psicologia organizacional e do trabalho: saúde mental do trabalhador e riscos psicossociais. Luto e cuidados paliativos. Ética profissional, sigilo e trabalho interdisciplinar. Saúde pública e SUS: Sistema Único de Saúde (SUS): evolução histórica, princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990; Lei nº 8.142/1990; Decreto nº 7.508/2011; Lei Complementar nº 141/2012; Redes de Atenção à Saúde; Política Nacional de Atenção Básica vigente; Estratégia Saúde da Família e equipes multiprofissionais (eMulti); regulação, referência e contrarreferência; planejamento no SUS: Plano de Saúde, Programação Anual de Saúde e Relatório Anual de Gestão; controle social; Política Nacional de Humanização; epidemiologia e indicadores de saúde; vigilância em saúde e notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e NR- 32; gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); sistemas de informação em saúde (e-SUS APS, SINAN, SIM, SINASC, SIA e CNES); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "psicologia"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    },
+    {
+      "codigo": 57,
+      "nome": "Terapeuta Ocupacional",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (1 AC)",
+      "salario": "R$ 1.956,70",
+      "carga": "20 h/s",
+      "taxa": "R$ 57,00",
+      "requisitos": [
+        "Ensino Superior em Terapia Ocupacional e registro no respectivo conselho de classe"
+      ],
+      "especificos": "Fundamentos históricos, teóricos e metodológicos da Terapia Ocupacional. Ocupação humana, atividades de vida diária e instrumentais; análise de atividades; Classificação Internacional de Funcionalidade, Incapacidade e Saúde (CIF). Avaliação terapêutica ocupacional: instrumentos e protocolos de avaliação. Terapia Ocupacional em disfunções físicas, neurológicas e ortopédicas; em saúde mental e na Rede de Atenção Psicossocial (RAPS); no desenvolvimento infantil, no transtorno do espectro autista (TEA) e na integração sensorial; em gerontologia e nas demências; em saúde do trabalhador e reabilitação profissional; em contextos sociais e comunitários. Tecnologia assistiva: órteses, adaptações, comunicação alternativa, adequação postural e acessibilidade ambiental. Reabilitação e Rede de Cuidados à Pessoa com Deficiência. Atuação na Atenção Primária à Saúde, nas equipes multiprofissionais e na atenção domiciliar; grupos e oficinas terapêuticas. Inclusão escolar e social. Registros e relatórios. Processo terapêutico-ocupacional: avaliação, diagnóstico terapêutico-ocupacional, planejamento, intervenção, reavaliação e alta. Ética e legislação profissional: Código de Ética e Deontologia da Terapia Ocupacional; Lei nº 6.316/1975; competências profissionais do terapeuta ocupacional; sistema COFFITO/CREFITOs. Prontuário, documentação e elaboração de pareceres, laudos e relatórios terapêutico-ocupacionais. Políticas públicas direcionadas à pessoa com deficiência, à pessoa idosa, à saúde mental e à inclusão social. Saúde pública e SUS: Sistema Único de Saúde (SUS): evolução histórica, princípios, diretrizes e organização; Constituição Federal, arts. 196 a 200; Lei nº 8.080/1990; Lei nº 8.142/1990; Decreto nº 7.508/2011; Lei Complementar nº 141/2012; Redes de Atenção à Saúde; Política Nacional de Atenção Básica vigente; Estratégia Saúde da Família e equipes multiprofissionais (eMulti); regulação, referência e contrarreferência; planejamento no SUS: Plano de Saúde, Programação Anual de Saúde e Relatório Anual de Gestão; controle social; Política Nacional de Humanização; epidemiologia e indicadores de saúde; vigilância em saúde e notificação compulsória; Programa Nacional de Imunizações; segurança do paciente; biossegurança e NR-32; gerenciamento de resíduos de serviços de saúde (RDC Anvisa nº 222/2018); sistemas de informação em saúde (e-SUS APS, SINAN, SIM, SINASC, SIA e CNES); proteção de dados pessoais sensíveis de saúde (Lei nº 13.709/2018). Sistema de Gestão de Documentos Arquivísticos Eletrônicos do Governo do Estado do Espírito Santo: E-Docs. Lei Orgânica do Município de Santa Teresa/ES, Estatuto dos Servidores Públicos do Município de Santa Teresa/ES, Plano de Carreira e Código de Ética.",
+      "prova": "geral",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "terapia_ocupacional"
+      ],
+      "fases": [
+        {
+          "nome": "Avaliação de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 4 pontos (item 14)."
+        }
+      ]
+    }
+  ],
+  "comuns": {
+    "fi": {
+      "Língua Portuguesa": "Leitura e compreensão de textos simples e de gêneros do cotidiano (avisos, bilhetes, recados, receitas, listas, notícias curtas, cartazes e tirinhas). Identificação do assunto principal e de informações explícitas do texto. Relação entre texto e imagem; sequência lógica de fatos apresentados em textos e em ilustrações. Alfabeto e ordem alfabética. Vogais e consoantes; sílaba: separação silábica e sílaba tônica. Ortografia; uso de letras maiúsculas e minúsculas. Acentuação gráfica. Sinais de pontuação: ponto final, vírgula, ponto de interrogação, ponto de exclamação, dois-pontos e travessão. Masculino e feminino; singular e plural; aumentativo e diminutivo. Sinônimos e antônimos. Significado das palavras de acordo com o contexto. Formação de palavras: noções básicas. Classes de palavras: reconhecimento de substantivos, adjetivos e verbos em frases simples.",
+      "Raciocínio Lógico e Matemático": "Números naturais: leitura, escrita, comparação e ordenação; sistema de numeração decimal; números ordinais; números romanos. Operações de adição, subtração, multiplicação e divisão e resolução de problemas envolvendo essas operações. Dobro, triplo, metade e terça parte. Números pares e ímpares. Noções de frações simples. Sistema monetário brasileiro: cédulas, moedas, troco e cálculo de valores. Medidas de comprimento, massa, capacidade e tempo (horas, minutos, dias, semanas, meses e anos); leitura de relógio e de calendário. Noções de posição, forma e tamanho. Figuras geométricas planas simples. Leitura e interpretação de tabelas e gráficos simples. Sequências lógicas simples de números, letras e figuras. Resolução de situações-problema envolvendo raciocínio lógico simples e operações matemáticas básicas do cotidiano.",
+      "Conhecimentos Gerais": "Município de Santa Teresa: História do município, com destaque para sua origem, a chegada dos primeiros imigrantes, a colonização italiana e a formação da cidade. Principais acontecimentos históricos, costumes, tradições e festas populares. Patrimônio histórico e cultural, pontos turísticos e símbolos municipais. Noções básicas sobre a localização geográfica, as comunidades, a economia e as principais atividades desenvolvidas no município. Estado do Espírito Santo: Noções básicas sobre a história, a localização geográfica, a capital e os principais aspectos culturais e econômicos. Atualidades: Fatos e acontecimentos importantes do município, do estado e do Brasil, relacionados à saúde, educação, meio ambiente, cultura e sociedade. Cidadania: Noções básicas de direitos e deveres do cidadão, respeito às pessoas, convivência em sociedade e preservação dos espaços públicos."
+    },
+    "fc": {
+      "Língua Portuguesa": "Compreensão e interpretação de textos verbais e não verbais. Tipos e gêneros textuais. Ideia principal, informações explícitas e implícitas. Ortografia oficial, conforme o Acordo Ortográfico vigente. Acentuação gráfica. Fonologia: letra e fonema, encontros vocálicos e consonantais, dígrafos e divisão silábica. Classes de palavras: substantivo, artigo, adjetivo, numeral, pronome, verbo, advérbio, preposição, conjunção e interjeição — emprego e flexões. Frase, oração e período. Termos essenciais da oração: sujeito e predicado. Concordância nominal e verbal (casos gerais). Pontuação. Sinônimos, antônimos, homônimos e parônimos. Sentido próprio e figurado das palavras.",
+      "Raciocínio Lógico e Matemático": "Números naturais, inteiros, racionais e reais: operações e propriedades; expressões numéricas. Múltiplos e divisores; critérios de divisibilidade; máximo divisor comum e mínimo múltiplo comum. Frações e números decimais. Situações básicas: Potenciação e radiciação, juros simples e sistemas de equações. Regra de três simples. Sistema métrico decimal e conversão de unidades de medida (comprimento, área, volume, capacidade, massa e tempo). Geometria plana: ângulos, perímetro e área de figuras planas. Volume de sólidos simples. Noções de estatística: média aritmética, leitura e interpretação de tabelas e gráficos. Sequências lógicas de números, letras e figuras. Resolução de problemas e raciocínio lógico aplicado a situações do cotidiano. Raciocínio verbal. Raciocínio espacial. Raciocínio temporal. Simetria.",
+      "Conhecimentos Gerais": "Município de Santa Teresa: História do município, com destaque para sua origem, a chegada dos primeiros imigrantes, a colonização italiana e a formação da cidade. Principais acontecimentos históricos, costumes, tradições e festas populares. Patrimônio histórico e cultural, pontos turísticos e símbolos municipais. Noções básicas sobre a localização geográfica, as comunidades, a economia e as principais atividades desenvolvidas no município. Estado do Espírito Santo: Noções básicas sobre a história, a localização geográfica, a capital e os principais aspectos culturais e econômicos. Atualidades: Fatos e acontecimentos importantes do município, do estado e do Brasil, relacionados à saúde, educação, meio ambiente, cultura e sociedade. Cidadania: Noções básicas de direitos e deveres do cidadão, respeito às pessoas, convivência em sociedade e preservação dos espaços públicos."
+    },
+    "medio": {
+      "Língua Portuguesa": "Compreensão e interpretação de textos de gêneros variados. Tipologia textual: narração, descrição, dissertação, exposição e injunção. Coesão e coerência textuais; mecanismos de referenciação; emprego de conectivos. Ortografia oficial, conforme o Acordo Ortográfico vigente. Acentuação gráfica. Fonologia: encontros vocálicos e consonantais, dígrafos e divisão silábica. Estrutura e formação de palavras. Classes de palavras: emprego e flexão. Emprego de tempos e modos verbais; vozes verbais. Emprego e colocação dos pronomes; pronomes relativos. Sintaxe da oração e do período: termos da oração; coordenação e subordinação. Concordância nominal e verbal. Regência nominal e verbal. Emprego do sinal indicativo de crase. Pontuação. Semântica: sinonímia, antonímia, homonímia, paronímia, polissemia, denotação e conotação. Reescrita de frases e parágrafos do texto. Fonologia: letra e fonema, encontros vocálicos e consonantais, dígrafos, divisão silábica e classificação das palavras quanto à tonicidade. Estrutura e formação de palavras: radical, prefixo, sufixo e desinências. Frase, oração e período. Figuras de linguagem. Noções de redação oficial, conforme o Manual de Redação da Presidência da República (3ª edição): aspectos gerais, pronomes de tratamento e padrão ofício.",
+      "Raciocínio Lógico e Matemático": "Conjuntos numéricos: naturais, inteiros, racionais e reais; operações e propriedades. Razão e proporção; grandezas proporcionais; divisão proporcional; regra de três simples e composta. Porcentagem; acréscimos e descontos sucessivos; juros simples e compostos. Equações e inequações do 1º e do 2º graus; sistemas lineares. Funções: afim, quadrática, exponencial e logarítmica. Progressões aritméticas e geométricas. Princípio fundamental da contagem, arranjos, permutações e combinações. Noções de probabilidade. Noções de estatística: média, moda, mediana, leitura e interpretação de tabelas e gráficos. Geometria plana e espacial: perímetros, áreas e volumes. Trigonometria no triângulo retângulo. Matrizes e determinantes. Noções de conjuntos: pertinência, inclusão, igualdade, união, interseção e diferença; diagramas. Lógica proposicional: proposições simples e compostas, conectivos, tabelas-verdade, tautologia, contradição e contingência; equivalências lógicas e negação de proposições (Leis de De Morgan); quantificadores. Argumentação lógica e diagramas lógicos. Sequências lógicas de números, letras, palavras e figuras. Princípio da regressão ou reversão. Problemas de raciocínio lógico. Geometria analítica. Polinômios. Lógica matemática qualitativa. Lógica dedutiva e quantitativa. Razões especiais.",
+      "Conhecimentos Gerais": "Município de Santa Teresa: História e formação do município, com destaque para a chegada dos imigrantes, a colonização italiana e a contribuição de outros grupos para a formação da população e da cultura local. Principais acontecimentos históricos, costumes, tradições, festas populares e patrimônio histórico e cultural. Aspectos geográficos e ambientais, com destaque para a Mata Atlântica, as áreas protegidas e os recursos hídricos. Principais atividades econômicas, agricultura, comércio e turismo. Pontos turísticos, símbolos municipais e organização político-administrativa do município. Estado do Espírito Santo: Noções de história, geografia, economia e cultura, com destaque para os aspectos relacionados ao município de Santa Teresa. Atualidades: Fatos e acontecimentos relevantes do município de Santa Teresa, do Estado do Espírito Santo, do Brasil e do mundo, divulgados nos meios de comunicação, relacionados à política, economia, sociedade, educação, saúde, tecnologia, meio ambiente, desenvolvimento sustentável, segurança, cultura, artes e esporte, com ênfase nos acontecimentos e nas questões que impactam a realidade local."
+    },
+    "superior": {
+      "Língua Portuguesa": "Compreensão e interpretação de textos de gêneros variados. Tipologia e gêneros textuais. Coesão e coerência; mecanismos de referenciação; articuladores e relações lógico-discursivas. Intertextualidade. Estrutura argumentativa: tese, argumentos e estratégias argumentativas. Funções da linguagem. Variação linguística. Figuras de linguagem. Significação das palavras: sinonímia, antonímia, homonímia, paronímia, polissemia, denotação e conotação. Ortografia oficial, conforme o Acordo Ortográfico vigente. Acentuação gráfica. Estrutura e formação de palavras. Classes de palavras: emprego e flexão; emprego de tempos e modos verbais; vozes verbais; emprego e colocação dos pronomes. Sintaxe da oração e do período: termos da oração, coordenação e subordinação; orações reduzidas. Concordância nominal e verbal. Regência nominal e verbal. Emprego do sinal indicativo de crase. Pontuação. Reescrita de frases e parágrafos: equivalência e transformação de estruturas, substituição de palavras e trechos. Frase, oração e período: estrutura e classificação. Relações semânticas e sintáticas entre termos, orações e períodos. Reorganização textual: reordenação de orações, períodos e parágrafos, com preservação da coerência e da coesão textual. Redação oficial, conforme o Manual de Redação da Presidência da República (3ª edição): aspectos gerais, pronomes de tratamento, padrão ofício e comunicações eletrônicas.",
+      "Raciocínio Lógico e Matemático": "Conjuntos numéricos e suas operações. Noções de conjuntos e diagramas. Razão e proporção; grandezas proporcionais; divisão proporcional; regra de três simples e composta. Porcentagem; acréscimos e descontos sucessivos; juros simples e compostos. Equações, inequações e funções do 1º e do 2º graus; funções exponenciais e logarítmicas. Sistemas lineares; matrizes e determinantes. Progressões aritméticas e geométricas. Análise combinatória e probabilidade. Estatística descritiva: média, moda, mediana, variância e desvio padrão; leitura e interpretação de tabelas e gráficos. Geometria plana e espacial; trigonometria. Polinômios: operações, fatoração e raízes. Geometria analítica: plano cartesiano, distância entre pontos, ponto médio, equações da reta e da circunferência. Lógica proposicional: proposições, conectivos, tabelas-verdade, tautologia, contradição e contingência; implicação e equivalência lógica; negação de proposições compostas; quantificadores e negação de proposições quantificadas. Lógica de argumentação: argumentos válidos, silogismos e falácias; diagramas lógicos. Associação lógica e problemas de verdades e mentiras. Sequências lógicas de números, letras, palavras e figuras. Princípio da regressão ou reversão. Raciocínio lógico-quantitativo e resolução de problemas.",
+      "Conhecimentos Gerais": "Município de Santa Teresa: História e formação do município, com destaque para a chegada dos imigrantes, a colonização italiana e a contribuição de outros grupos para a formação da população e da cultura local. Principais acontecimentos históricos, costumes, tradições, festas populares e patrimônio histórico e cultural. Aspectos geográficos e ambientais, com destaque para a Mata Atlântica, as áreas protegidas e os recursos hídricos. Principais atividades econômicas, agricultura, comércio e turismo. Pontos turísticos, símbolos municipais e organização político-administrativa do município. Estado do Espírito Santo: Noções de história, geografia, economia e cultura, com destaque para os aspectos relacionados ao município de Santa Teresa. Atualidades: Fatos e acontecimentos relevantes do município de Santa Teresa, do Estado do Espírito Santo, do Brasil e do mundo, divulgados nos meios de comunicação, relacionados à política, economia, sociedade, educação, saúde, tecnologia, meio ambiente, desenvolvimento sustentável, segurança, cultura, artes e esporte, com ênfase nos acontecimentos e nas questões que impactam a realidade local."
+    }
+  }
+}
