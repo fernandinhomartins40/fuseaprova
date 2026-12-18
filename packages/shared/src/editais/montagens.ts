@@ -51,6 +51,7 @@ import { MONTAGEM_PARECI_NOVO_PS_2026 } from './pareciNovoPs2026/montagem.js';
 import { MONTAGEM_SANTANA_DO_ACARAU_2026 } from './santanaDoAcarau2026/montagem.js';
 import { MONTAGEM_GURJAO_2026 } from './gurjao2026/montagem.js';
 import { MONTAGEM_PIRATINI_2026 } from './piratini2026/montagem.js';
+import { MONTAGEM_FURB_2026 } from './furb2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -103,4 +104,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_SANTANA_DO_ACARAU_2026,
   MONTAGEM_GURJAO_2026,
   MONTAGEM_PIRATINI_2026,
+  MONTAGEM_FURB_2026,
 ];

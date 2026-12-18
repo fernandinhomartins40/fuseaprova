@@ -26,3 +26,4 @@ No servidor, cada arquivo vai para `ARQUIVOS_DIR/brasoes/` com o mesmo nome. O n
 | santana-do-acarau-ce.png | Santana do Acaraú-CE | Wikimedia Commons, "Blazono de Santana do Acaraú.png" (origem: site da prefeitura), PNG de 400 px | Domínio público |
 | gurjao-pb.png | Gurjão-PB | Wikimedia Commons, "Brasão de Gurjão (PB).png", PNG de 960 px | Domínio público |
 | piratini-rs.png | Piratini-RS | Wikimedia Commons, "Piratini-Brasão.jpg" (autor: Prefeitura Municipal de Piratini), convertido para PNG de 960 px | Domínio público |
+| blumenau-sc.png | Blumenau-SC (usado para a FURB) | Wikimedia Commons, "Coat of arms of Blumenau.svg" (autor: Josedar), PNG de 960 px | CC BY-SA 4.0 (citar o autor) |
