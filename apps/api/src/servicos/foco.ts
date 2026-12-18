@@ -218,7 +218,19 @@ export async function assuntosForaDoCargo(
     })
     .from(questoes)
     .leftJoin(provasOrigem, eq(provasOrigem.id, questoes.provaOrigemId))
-    .where(questaoVisivel({ concursoId }))
+    .where(
+      and(
+        questaoVisivel({ concursoId }),
+        // Só os assuntos com regra: contar todas as questões do concurso ficava lento com a Quest.
+        inArray(
+          questoes.assuntoId,
+          db
+            .select({ id: assuntos.id })
+            .from(assuntos)
+            .where(inArray(assuntos.slug, slugsComRegra(EDITAIS))),
+        ),
+      ),
+    )
     .groupBy(questoes.assuntoId)
     .as('visiveis');
   const rows = await db
