@@ -24,6 +24,7 @@ import { MONTAGEM_ITU_2026 } from './itu2026/montagem.js';
 import { MONTAGEM_SAO_JOSE_DOS_PINHAIS_2026 } from './saoJoseDosPinhais2026/montagem.js';
 import { MONTAGEM_CLAUDIO_2026 } from './claudio2026/montagem.js';
 import { MONTAGEM_LAGOA_SANTA_2026 } from './lagoaSanta2026/montagem.js';
+import { MONTAGEM_EXTREMA_2026 } from './extrema2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -49,4 +50,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_SAO_JOSE_DOS_PINHAIS_2026,
   MONTAGEM_CLAUDIO_2026,
   MONTAGEM_LAGOA_SANTA_2026,
+  MONTAGEM_EXTREMA_2026,
 ];
