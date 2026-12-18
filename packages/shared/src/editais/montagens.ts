@@ -7,6 +7,7 @@ import { MONTAGEM_ITAPEMA_2026 } from './itapema2026/montagem.js';
 import type { MontagemConcurso } from './montagem.js';
 import { MONTAGEM_VARGEM_2026 } from './vargem2026/montagem.js';
 import { MONTAGEM_LUCAS_DO_RIO_VERDE_2026 } from './lucasDoRioVerde2026/montagem.js';
+import { MONTAGEM_GUIRATINGA_2026 } from './guiratinga2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -15,4 +16,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_BELMONTE_2026,
   MONTAGEM_VARGEM_2026,
   MONTAGEM_LUCAS_DO_RIO_VERDE_2026,
+  MONTAGEM_GUIRATINGA_2026,
 ];
