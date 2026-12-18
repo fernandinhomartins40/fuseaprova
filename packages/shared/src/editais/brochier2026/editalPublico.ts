@@ -174,7 +174,7 @@ export const EDITAL_PUBLICO_BROCHIER: EditalPublico = {
       "requisitos": [
         "Curso em Nível Médio - Modalidade Normal ou Curso de Graduação em Pedagogia."
       ],
-      "vagas": "09 AC + 01 PcD",
+      "vagas": "10 (09 AC + 01 PcD)",
       "fases": [
         {
           "nome": "Prova de títulos",
