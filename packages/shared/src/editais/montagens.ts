@@ -18,6 +18,7 @@ import { MONTAGEM_SANTA_LUZIA_PB_2026 } from './santaLuziaPb2026/montagem.js';
 import { MONTAGEM_SAPUCAIA_DO_SUL_2026 } from './sapucaiaDoSul2026/montagem.js';
 import { MONTAGEM_BALNEARIO_CAMBORIU_2026 } from './balnearioCamboriu2026/montagem.js';
 import { MONTAGEM_CAMARA_SIMOES_FILHO_2026 } from './camaraSimoesFilho2026/montagem.js';
+import { MONTAGEM_VITORIA_DAS_MISSOES_2026 } from './vitoriaDasMissoes2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -37,4 +38,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_SAPUCAIA_DO_SUL_2026,
   MONTAGEM_BALNEARIO_CAMBORIU_2026,
   MONTAGEM_CAMARA_SIMOES_FILHO_2026,
+  MONTAGEM_VITORIA_DAS_MISSOES_2026,
 ];
