@@ -13,5 +13,6 @@ export const ASSUNTOS_AUTORAIS_IRAPUA = assuntosAutoraisEducacao({
   'autoral-edu-inclusao': PEB,
   'autoral-edu-didatica': PEB,
   'autoral-edu-desenvolvimento': PEB,
+  'autoral-edu-bncc': PEB,
   'autoral-edu-infantil': [4],
 });
