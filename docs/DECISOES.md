@@ -855,3 +855,7 @@ O dono pediu o painel da apostila "idêntico à quantidade de funções" do supe
   - **"Mais cobradas"** (`POST /reforco/iniciar` com `maisCobradas: true`, botão MAIS COBRADAS em Meu desempenho, só quando há questões): até 10 questões de chance alta dos temas da trilha do aluno (com a área e o foco do cargo), que ele ainda não acertou. É uma sessão `reforco` (sem vidas, XP da revisão, erros vão para a revisão), para não criar regra nova;
   - em Meu desempenho, o tema entre os 20% que mais caem ganha o chip "Assunto que mais cai na banca".
 - **Palmital:** muda só o selo e o reforço (ordem da revisão, botão e chip). O teste de não regressão passa sem mudança. O app nativo recebe o selo (não é venda).
+
+## D79: liberar as questões da Quest por concurso (18/12/2026)
+
+As provas da Quest entram em quarentena (D77). O dono decidiu liberá-las **por concurso**: o comando `concurso:liberar --concurso <slug> [--confirmar]` tira da quarentena só as provas `fonte = quest` das bancas do concurso (D58) e remonta a trilha **desse** concurso, que precisa estar inativo (remontar a trilha de um concurso aberto mexeria no progresso de quem já estuda). A banca da FAU nunca é liberada por esse comando, para Palmital continuar igual. Sem `--confirmar`, só simula. Depois: `concurso:auditar` e, se passar, abrir a venda (decisão do dono: abrir assim que passar).

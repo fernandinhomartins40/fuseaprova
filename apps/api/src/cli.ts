@@ -36,6 +36,7 @@
  *
  * D77:
  *   pnpm --filter @fuse/api cli concurso:auditar --concurso <slug>
+ *   pnpm --filter @fuse/api cli concurso:liberar --concurso <slug> [--confirmar]   (D79: provas da Quest da banca)
  *     Por cargo: questões da profissão (200+), de outra profissão (zero), temas do edital com 5+
  *     questões (70%+), simulado montando e banca do concurso. Não grava; sai com erro se um cargo falhar.
  *
@@ -66,6 +67,7 @@ import {
   publicarEditalPalmital,
 } from './servicos/editalPalmital.js';
 import { montarConcurso } from './servicos/montarConcurso.js';
+import { liberarConcurso } from './servicos/liberarConcurso.js';
 import { auditarConcurso, descreverAuditoria } from './servicos/auditoriaConcurso.js';
 import {
   descreverLeiDeOutroMunicipio,
@@ -131,17 +133,24 @@ async function adminCriar(args: string[]): Promise<void> {
     const conf = await perguntarSenha('Repita a senha: ');
     if (senha !== conf) throw new Error('As senhas não conferem.');
   }
-  if (senha.length < SENHA_MINIMA) throw new Error(`A senha precisa ter pelo menos ${SENHA_MINIMA} caracteres.`);
+  if (senha.length < SENHA_MINIMA)
+    throw new Error(`A senha precisa ter pelo menos ${SENHA_MINIMA} caracteres.`);
 
   const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
   try {
     if (conexao.tipo === 'pglite') await migrar(conexao);
     const { usuarios, auditoria } = schema;
     const senhaHash = await gerarHashSenha(senha);
-    const [existente] = await conexao.db.select().from(usuarios).where(and(eq(usuarios.marca, 'fuse'), eq(usuarios.email, email)));
+    const [existente] = await conexao.db
+      .select()
+      .from(usuarios)
+      .where(and(eq(usuarios.marca, 'fuse'), eq(usuarios.email, email)));
     let id: string;
     if (existente) {
-      await conexao.db.update(usuarios).set({ papel: 'admin', senhaHash, nome }).where(eq(usuarios.id, existente.id));
+      await conexao.db
+        .update(usuarios)
+        .set({ papel: 'admin', senhaHash, nome })
+        .where(eq(usuarios.id, existente.id));
       id = existente.id;
       console.info(`Usuário ${email} promovido a admin.`);
     } else {
@@ -160,7 +169,9 @@ async function adminCriar(args: string[]): Promise<void> {
       id = u!.id;
       console.info(`Admin ${email} criado.`);
     }
-    await conexao.db.insert(auditoria).values({ adminId: id, acao: 'admin.criar', alvo: `usuario:${id}`, detalhes: { email } });
+    await conexao.db
+      .insert(auditoria)
+      .values({ adminId: id, acao: 'admin.criar', alvo: `usuario:${id}`, detalhes: { email } });
   } finally {
     await conexao.fechar();
   }
@@ -180,12 +191,16 @@ async function superadminCriar(args: string[]): Promise<void> {
       senha: values.senha ?? (process.env.ADMIN_SENHA || undefined),
     });
     if (r.promovido) {
-      console.info(`Usuário ${r.email} promovido a superadmin. A senha não mudou; as sessões abertas foram encerradas.`);
+      console.info(
+        `Usuário ${r.email} promovido a superadmin. A senha não mudou; as sessões abertas foram encerradas.`,
+      );
     } else {
       console.info(`Superadmin ${r.email} criado.`);
       if (r.senhaGerada) {
         console.info('');
-        console.info(`  Senha gerada (aparece só agora, guarde num gerenciador de senhas): ${r.senhaGerada}`);
+        console.info(
+          `  Senha gerada (aparece só agora, guarde num gerenciador de senhas): ${r.senhaGerada}`,
+        );
         console.info('');
       }
     }
@@ -196,19 +211,35 @@ async function superadminCriar(args: string[]): Promise<void> {
 }
 
 async function superadminResetar2fa(args: string[]): Promise<void> {
-  const { values } = parseArgs({ args, options: { email: { type: 'string' }, marca: { type: 'string' } } });
+  const { values } = parseArgs({
+    args,
+    options: { email: { type: 'string' }, marca: { type: 'string' } },
+  });
   const email = normalizarEmail(values.email ?? '');
   if (!validarEmail(email)) throw new Error('Informe um e-mail válido com --email.');
   const marca = values.marca === 'apostila' ? 'apostila' : 'fuse';
   const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
   try {
     const { usuarios, auditoria, sessoes, codigosRecuperacao } = schema;
-    const [u] = await conexao.db.select().from(usuarios).where(and(eq(usuarios.marca, marca), eq(usuarios.email, email)));
+    const [u] = await conexao.db
+      .select()
+      .from(usuarios)
+      .where(and(eq(usuarios.marca, marca), eq(usuarios.email, email)));
     if (!u) throw new Error(`Não existe conta com o e-mail ${email}.`);
-    await conexao.db.update(usuarios).set({ totpSegredo: null, totpAtivadoEm: null, totpUltimoPasso: null }).where(eq(usuarios.id, u.id));
+    await conexao.db
+      .update(usuarios)
+      .set({ totpSegredo: null, totpAtivadoEm: null, totpUltimoPasso: null })
+      .where(eq(usuarios.id, u.id));
     await conexao.db.delete(codigosRecuperacao).where(eq(codigosRecuperacao.usuarioId, u.id));
     await conexao.db.delete(sessoes).where(eq(sessoes.usuarioId, u.id));
-    await conexao.db.insert(auditoria).values({ adminId: u.id, acao: '2fa.resetar', alvo: `usuario:${u.id}`, motivo: 'CLI superadmin:resetar-2fa' });
+    await conexao.db
+      .insert(auditoria)
+      .values({
+        adminId: u.id,
+        acao: '2fa.resetar',
+        alvo: `usuario:${u.id}`,
+        motivo: 'CLI superadmin:resetar-2fa',
+      });
     console.info(`2FA de ${email} apagado. Configure de novo no próximo login.`);
   } finally {
     await conexao.fechar();
@@ -227,10 +258,13 @@ async function editalPalmital(args: string[]): Promise<void> {
     },
   });
   const modos = (['aplicar', 'publicar', 'desfazer'] as const).filter((m) => values[m]);
-  if (modos.length > 1) throw new Error('Use um modo por vez: --simular, --aplicar, --publicar ou --desfazer.');
+  if (modos.length > 1)
+    throw new Error('Use um modo por vez: --simular, --aplicar, --publicar ou --desfazer.');
   const modo = modos[0] ?? 'simular';
   if (modo !== 'simular' && !values.confirmar) {
-    throw new Error(`--${modo} grava no banco: rode antes sem ele para conferir e repita com --confirmar.`);
+    throw new Error(
+      `--${modo} grava no banco: rode antes sem ele para conferir e repita com --confirmar.`,
+    );
   }
   const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
   try {
@@ -243,13 +277,19 @@ async function editalPalmital(args: string[]): Promise<void> {
     } else if (modo === 'aplicar') {
       console.info(descreverPlano(await aplicarEditalPalmital(conexao.db, agora)));
       console.info('');
-      console.info('Cargos do edital gravados. Os alunos só veem depois de publicar (--publicar --confirmar ou o painel).');
+      console.info(
+        'Cargos do edital gravados. Os alunos só veem depois de publicar (--publicar --confirmar ou o painel).',
+      );
     } else if (modo === 'publicar') {
       const r = await publicarEditalPalmital(conexao.db, agora);
-      console.info(`Edital publicado. ${r.usuariosParaConfirmar} alunos vão ver "Confirme seu cargo".`);
+      console.info(
+        `Edital publicado. ${r.usuariosParaConfirmar} alunos vão ver "Confirme seu cargo".`,
+      );
     } else {
       const r = await desfazerEditalPalmital(conexao.db, agora);
-      console.info(`Desfeito: o concurso e ${r.restaurados} cargos voltaram ao estado de antes da importação de ${r.fotoDe}.`);
+      console.info(
+        `Desfeito: o concurso e ${r.restaurados} cargos voltaram ao estado de antes da importação de ${r.fotoDe}.`,
+      );
     }
   } finally {
     await conexao.fechar();
@@ -265,10 +305,13 @@ async function focoCargo(args: string[]): Promise<void> {
       confirmar: { type: 'boolean' },
     },
   });
-  if (values.revisoes && values.desfazer) throw new Error('Use um modo por vez: --revisoes ou --desfazer.');
+  if (values.revisoes && values.desfazer)
+    throw new Error('Use um modo por vez: --revisoes ou --desfazer.');
   const modo = values.revisoes ? 'revisoes' : values.desfazer ? 'desfazer' : 'relatorio';
   if (modo !== 'relatorio' && !values.confirmar) {
-    throw new Error(`--${modo} grava no banco: rode antes sem ele para conferir e repita com --confirmar.`);
+    throw new Error(
+      `--${modo} grava no banco: rode antes sem ele para conferir e repita com --confirmar.`,
+    );
   }
   const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
   try {
@@ -278,10 +321,14 @@ async function focoCargo(args: string[]): Promise<void> {
       console.info('');
       console.info(descreverLeiDeOutroMunicipio(await relatorioLeiDeOutroMunicipio(conexao.db)));
       console.info('');
-      console.info('RELATÓRIO: nada foi gravado. Para tirar da fila as revisões fora do foco: --revisoes --confirmar');
+      console.info(
+        'RELATÓRIO: nada foi gravado. Para tirar da fila as revisões fora do foco: --revisoes --confirmar',
+      );
     } else if (modo === 'revisoes') {
       const r = await retirarRevisoesForaDoFoco(conexao.db, new Date());
-      console.info(`${r.revisoes} revisões de ${r.alunos} alunos saíram da fila (nada foi apagado). Para devolver: --desfazer --confirmar`);
+      console.info(
+        `${r.revisoes} revisões de ${r.alunos} alunos saíram da fila (nada foi apagado). Para devolver: --desfazer --confirmar`,
+      );
     } else {
       const r = await devolverRevisoesDoFoco(conexao.db, new Date());
       console.info(`${r.revisoes} revisões voltaram para a fila.`);
@@ -298,11 +345,17 @@ async function autoraisImportar(args: string[]): Promise<void> {
     options: { confirmar: { type: 'boolean' }, concurso: { type: 'string' } },
   });
   const pasta = positionals[0];
-  if (!pasta) throw new Error('Uso: autorais:importar <pasta com os .json> [--concurso <slug>] [--confirmar]');
+  if (!pasta)
+    throw new Error(
+      'Uso: autorais:importar <pasta com os .json> [--concurso <slug>] [--confirmar]',
+    );
   const arquivos = (readdirSync(pasta, { recursive: true }) as string[])
     .filter((f) => f.endsWith('.json'))
     .sort()
-    .map((f) => ({ caminho: f.replace(/\\/g, '/'), conteudo: JSON.parse(readFileSync(join(pasta, f), 'utf8')) as unknown }));
+    .map((f) => ({
+      caminho: f.replace(/\\/g, '/'),
+      conteudo: JSON.parse(readFileSync(join(pasta, f), 'utf8')) as unknown,
+    }));
   if (arquivos.length === 0) throw new Error(`Nenhum .json em ${pasta}.`);
   const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
   try {
@@ -329,7 +382,9 @@ async function apostilaConvitePainel(args: string[]): Promise<void> {
   const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
   try {
     const r = await criarConvitePainel(conexao.db, values.site ?? 'https://apostilacerta.com');
-    console.info(`Link do convite (uso único, vale até ${r.expiraEm.toISOString()}):\n\n  ${r.link}\n`);
+    console.info(
+      `Link do convite (uso único, vale até ${r.expiraEm.toISOString()}):\n\n  ${r.link}\n`,
+    );
   } finally {
     await conexao.fechar();
   }
@@ -358,8 +413,35 @@ async function concursoMontar(args: string[]): Promise<void> {
   try {
     const r = await montarConcurso(conexao.db, values.concurso, new Date(), { gravar });
     console.info(`${r.nome} (${r.criado ? 'novo' : 'já existia: dados atualizados'})`);
-    console.info(`${r.cargosDoEdital.length} cargos do edital:\n  ${r.cargosDoEdital.join('\n  ')}`);
-    console.info(gravar ? 'Gravado. O concurso está INATIVO.' : 'SIMULAÇÃO: nada foi gravado. Para gravar: --confirmar');
+    console.info(
+      `${r.cargosDoEdital.length} cargos do edital:\n  ${r.cargosDoEdital.join('\n  ')}`,
+    );
+    console.info(
+      gravar
+        ? 'Gravado. O concurso está INATIVO.'
+        : 'SIMULAÇÃO: nada foi gravado. Para gravar: --confirmar',
+    );
+  } finally {
+    await conexao.fechar();
+  }
+}
+
+async function concursoLiberar(args: string[]): Promise<void> {
+  const { values } = parseArgs({
+    args,
+    options: { concurso: { type: 'string' }, confirmar: { type: 'boolean' } },
+  });
+  if (!values.concurso) throw new Error('Informe --concurso <slug>.');
+  const gravar = values.confirmar === true;
+  const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
+  try {
+    const r = await liberarConcurso(conexao.db, values.concurso, { gravar });
+    console.info(JSON.stringify(r));
+    console.info(
+      gravar
+        ? 'Gravado: provas liberadas e trilha remontada.'
+        : 'SIMULAÇÃO: nada foi gravado. Para gravar: --confirmar',
+    );
   } finally {
     await conexao.fechar();
   }
@@ -389,11 +471,12 @@ try {
   else if (comando === 'autorais:importar') await autoraisImportar(resto);
   else if (comando === 'concurso:montar') await concursoMontar(resto);
   else if (comando === 'concurso:auditar') await concursoAuditar(resto);
+  else if (comando === 'concurso:liberar') await concursoLiberar(resto);
   else if (comando === 'apostila:convite-painel') await apostilaConvitePainel(resto);
   else if (comando === 'apostila:aluno-teste') await apostilaAlunoTeste(resto);
   else {
     console.info(
-      'Comandos:\n  admin:criar --email <e-mail> --nome "<nome completo>" [--senha <senha>]\n  superadmin:criar --email <e-mail> [--nome "<nome completo>"] [--senha <senha>]\n  superadmin:resetar-2fa --email <e-mail> [--marca apostila]\n  edital:palmital [--simular | --aplicar | --publicar | --desfazer] [--confirmar]\n  foco:cargo [--revisoes | --desfazer] [--confirmar]\n  autorais:importar <pasta> [--concurso <slug>] [--confirmar]\n  concurso:montar --concurso <slug> [--confirmar]\n  concurso:auditar --concurso <slug>\n  apostila:convite-painel [--site https://apostilacerta.com]\n  apostila:aluno-teste --email <e-mail>',
+      'Comandos:\n  admin:criar --email <e-mail> --nome "<nome completo>" [--senha <senha>]\n  superadmin:criar --email <e-mail> [--nome "<nome completo>"] [--senha <senha>]\n  superadmin:resetar-2fa --email <e-mail> [--marca apostila]\n  edital:palmital [--simular | --aplicar | --publicar | --desfazer] [--confirmar]\n  foco:cargo [--revisoes | --desfazer] [--confirmar]\n  autorais:importar <pasta> [--concurso <slug>] [--confirmar]\n  concurso:montar --concurso <slug> [--confirmar]\n  concurso:auditar --concurso <slug>\n  concurso:liberar --concurso <slug> [--confirmar]\n  apostila:convite-painel [--site https://apostilacerta.com]\n  apostila:aluno-teste --email <e-mail>',
     );
     process.exitCode = comando ? 1 : 0;
   }
