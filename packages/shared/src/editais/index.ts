@@ -25,6 +25,7 @@ import { PACOTE_CURITIBANOS_2026 } from './curitibanos2026/pacote.js';
 import { PACOTE_CAMARA_AGUAS_FRIAS_2026 } from './camaraAguasFrias2026/pacote.js';
 import { PACOTE_PARECI_NOVO_2026 } from './pareciNovo2026/pacote.js';
 import { PACOTE_COSTA_RICA_2026 } from './costaRica2026/pacote.js';
+import { PACOTE_VILA_FLORES_2026 } from './vilaFlores2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -52,6 +53,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_CAMARA_AGUAS_FRIAS_2026,
   PACOTE_PARECI_NOVO_2026,
   PACOTE_COSTA_RICA_2026,
+  PACOTE_VILA_FLORES_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */

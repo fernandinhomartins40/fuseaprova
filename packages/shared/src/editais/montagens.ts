@@ -24,6 +24,7 @@ import { MONTAGEM_CURITIBANOS_2026 } from './curitibanos2026/montagem.js';
 import { MONTAGEM_CAMARA_AGUAS_FRIAS_2026 } from './camaraAguasFrias2026/montagem.js';
 import { MONTAGEM_PARECI_NOVO_2026 } from './pareciNovo2026/montagem.js';
 import { MONTAGEM_COSTA_RICA_2026 } from './costaRica2026/montagem.js';
+import { MONTAGEM_VILA_FLORES_2026 } from './vilaFlores2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -49,4 +50,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_CAMARA_AGUAS_FRIAS_2026,
   MONTAGEM_PARECI_NOVO_2026,
   MONTAGEM_COSTA_RICA_2026,
+  MONTAGEM_VILA_FLORES_2026,
 ];
