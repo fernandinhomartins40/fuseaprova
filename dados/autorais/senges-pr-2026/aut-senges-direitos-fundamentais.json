@@ -1,0 +1,769 @@
+{
+  "assunto": "aut-senges-direitos-fundamentais",
+  "nome": "Direitos e garantias fundamentais (CF, arts. 5º e 6º)",
+  "cargos": "todos",
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "De acordo com o art. 5º da Constituição Federal, a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "em qualquer horário, por determinação de autoridade policial."
+        },
+        {
+          "letra": "B",
+          "texto": "em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial."
+        },
+        {
+          "letra": "C",
+          "texto": "somente durante a noite, por ordem judicial."
+        },
+        {
+          "letra": "D",
+          "texto": "por ordem verbal do Prefeito, em caso de interesse público."
+        },
+        {
+          "letra": "E",
+          "texto": "em nenhuma hipótese, mesmo com ordem judicial."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º, XI, da CF permite o ingresso sem consentimento em caso de flagrante delito ou desastre, ou para prestar socorro (a qualquer hora), ou, durante o dia, por determinação judicial.",
+      "aula": {
+        "titulo": "Inviolabilidade do domicílio",
+        "texto": "Sem consentimento do morador, só se entra na casa: **flagrante delito**, **desastre**, **prestar socorro** (qualquer hora) ou **ordem judicial**, esta **só durante o dia**.",
+        "exemplos": [],
+        "macete": "Flagrante, desastre e socorro: qualquer hora. Ordem judicial: só de dia.",
+        "atencao": "Ordem de delegado não autoriza entrada em casa."
+      },
+      "dica": "Separe o que vale de dia e a qualquer hora.",
+      "dicaBolso": "Ordem judicial para entrar em casa: só durante o dia.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 5º, XI (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a Constituição Federal, art. 5º, ninguém será preso senão:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "por ordem escrita de qualquer autoridade administrativa."
+        },
+        {
+          "letra": "B",
+          "texto": "em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, definidos em lei."
+        },
+        {
+          "letra": "C",
+          "texto": "por determinação verbal do delegado de polícia."
+        },
+        {
+          "letra": "D",
+          "texto": "após o trânsito em julgado da sentença, sem exceção."
+        },
+        {
+          "letra": "E",
+          "texto": "por decisão do Ministério Público."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º, LXI, da CF diz que ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo transgressão militar ou crime propriamente militar.",
+      "aula": {
+        "titulo": "Hipóteses de prisão",
+        "texto": "Prisão só em **flagrante delito** ou por **ordem escrita e fundamentada do juiz**. Exceção: **transgressão militar** e **crime propriamente militar**.",
+        "exemplos": [],
+        "macete": "Flagrante ou juiz.",
+        "atencao": "Ordem de delegado ou do MP não basta para prender."
+      },
+      "dica": "Duas hipóteses gerais e uma exceção militar.",
+      "dicaBolso": "Prisão: flagrante ou ordem escrita do juiz.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 5º, LXI (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo a Constituição Federal, a prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ao Prefeito e à Câmara Municipal."
+        },
+        {
+          "letra": "B",
+          "texto": "ao juiz competente e à família do preso ou à pessoa por ele indicada."
+        },
+        {
+          "letra": "C",
+          "texto": "somente ao advogado do preso."
+        },
+        {
+          "letra": "D",
+          "texto": "ao Governador do Estado."
+        },
+        {
+          "letra": "E",
+          "texto": "à imprensa local."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º, LXII, da CF determina que a prisão e o local onde se encontre o preso serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada.",
+      "aula": {
+        "titulo": "Comunicação da prisão",
+        "texto": "A prisão e o local devem ser comunicados **imediatamente** ao **juiz** e à **família** do preso (ou pessoa que ele indicar). O preso também deve ser **informado de seus direitos**, entre eles o de **ficar calado**.",
+        "exemplos": [],
+        "macete": "Juiz e família, imediatamente.",
+        "atencao": "O preso tem direito à identificação dos responsáveis por sua prisão (LXIV)."
+      },
+      "dica": "Pense em quem controla a legalidade e em quem cuida do preso.",
+      "dicaBolso": "Prisão comunicada ao juiz e à família, imediatamente.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 5º, LXII a LXIV (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre os direitos do preso previstos no art. 5º da Constituição Federal, assinale a alternativa correta.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O preso não tem direito de permanecer calado durante o interrogatório policial."
+        },
+        {
+          "letra": "B",
+          "texto": "O preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado."
+        },
+        {
+          "letra": "C",
+          "texto": "O preso não tem direito de saber quem o prendeu."
+        },
+        {
+          "letra": "D",
+          "texto": "A prisão ilegal só pode ser relaxada após 30 dias."
+        },
+        {
+          "letra": "E",
+          "texto": "O preso deve sempre pagar fiança, mesmo quando a lei admite liberdade sem ela."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º, LXIII, assegura ao preso ser informado de seus direitos, entre os quais o de permanecer calado, com assistência da família e de advogado. O LXIV garante a identificação dos responsáveis pela prisão, e o LXV manda relaxar imediatamente a prisão ilegal.",
+      "aula": {
+        "titulo": "Direitos do preso",
+        "texto": "O preso tem direito a: **ser informado dos direitos**, **ficar calado**, **assistência da família e de advogado**, **saber quem o prendeu** e ter a **prisão ilegal relaxada imediatamente**.",
+        "exemplos": [],
+        "macete": "Calado, advogado, família e identificação de quem prendeu.",
+        "atencao": "Prisão ilegal é relaxada \"imediatamente\" pelo juiz."
+      },
+      "dica": "Procure o direito ao silêncio.",
+      "dicaBolso": "Preso: direito ao silêncio e a advogado.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 5º, LXIII a LXV (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o art. 5º da Constituição Federal, a prática do racismo constitui crime:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "afiançável e prescritível, sujeito à pena de detenção."
+        },
+        {
+          "letra": "B",
+          "texto": "inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei."
+        },
+        {
+          "letra": "C",
+          "texto": "inafiançável, mas suscetível de graça e anistia."
+        },
+        {
+          "letra": "D",
+          "texto": "de menor potencial ofensivo."
+        },
+        {
+          "letra": "E",
+          "texto": "apenas contravenção penal."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º, XLII, da CF diz que a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei.",
+      "aula": {
+        "titulo": "Racismo e ação de grupos armados",
+        "texto": "São **inafiançáveis e imprescritíveis**: **racismo** (XLII) e **ação de grupos armados** contra a ordem constitucional e o Estado Democrático (XLIV). O racismo tem pena de **reclusão**.",
+        "exemplos": [],
+        "macete": "Imprescritíveis: RAÇÃO (Racismo e Ação de grupos armados).",
+        "atencao": "Tortura, tráfico, terrorismo e hediondos são inafiançáveis, mas não imprescritíveis."
+      },
+      "dica": "Lembre do macete RAÇÃO.",
+      "dicaBolso": "Racismo: inafiançável, imprescritível e com reclusão.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 5º, XLII e XLIV (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com a Constituição Federal, art. 5º, XLIII, a lei considerará crimes inafiançáveis e insuscetíveis de graça ou anistia:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o racismo e a ação de grupos armados."
+        },
+        {
+          "letra": "B",
+          "texto": "a prática da tortura, o tráfico ilícito de entorpecentes e drogas afins, o terrorismo e os definidos como crimes hediondos."
+        },
+        {
+          "letra": "C",
+          "texto": "o furto simples e a apropriação indébita."
+        },
+        {
+          "letra": "D",
+          "texto": "todos os crimes contra a administração pública."
+        },
+        {
+          "letra": "E",
+          "texto": "as contravenções penais."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O inciso XLIII considera inafiançáveis e insuscetíveis de graça ou anistia a tortura, o tráfico ilícito de entorpecentes e drogas afins, o terrorismo e os crimes hediondos (3TH). Respondem os mandantes, os executores e os que, podendo evitá-los, se omitirem.",
+      "aula": {
+        "titulo": "Crimes inafiançáveis e sem graça ou anistia",
+        "texto": "**Tortura, Tráfico, Terrorismo e Hediondos** (3TH): **inafiançáveis** e **sem graça ou anistia**. Respondem mandantes, executores e quem podia evitar e se omitiu.",
+        "exemplos": [],
+        "macete": "3TH: Tortura, Tráfico, Terrorismo e Hediondos.",
+        "atencao": "Os 3TH não são imprescritíveis; imprescritíveis são racismo e grupos armados."
+      },
+      "dica": "Lembre do macete 3TH.",
+      "dicaBolso": "3TH: inafiançáveis e sem graça ou anistia.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 5º, XLIII (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre as penas, o art. 5º da Constituição Federal estabelece que não haverá penas, EXCETO:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "de morte, salvo em caso de guerra declarada."
+        },
+        {
+          "letra": "B",
+          "texto": "de caráter perpétuo."
+        },
+        {
+          "letra": "C",
+          "texto": "de trabalhos forçados."
+        },
+        {
+          "letra": "D",
+          "texto": "de banimento."
+        },
+        {
+          "letra": "E",
+          "texto": "de privação ou restrição da liberdade."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 5º, XLVII, proíbe penas de morte (salvo guerra declarada), de caráter perpétuo, de trabalhos forçados, de banimento e cruéis. Já a privação ou restrição da liberdade é pena admitida expressamente pelo inciso XLVI, a.",
+      "aula": {
+        "titulo": "Penas proibidas e admitidas",
+        "texto": "**Proibidas**: **morte** (salvo guerra declarada), **perpétua**, **trabalhos forçados**, **banimento** e **cruéis**. **Admitidas**: privação ou restrição da liberdade, perda de bens, multa, prestação social alternativa e suspensão ou interdição de direitos.",
+        "exemplos": [],
+        "macete": "Proibidas: MOR-PER-TRA-BA-CRU.",
+        "atencao": "A pena de morte é a única proibida com exceção (guerra declarada)."
+      },
+      "dica": "A questão pede a pena que a CF permite.",
+      "dicaBolso": "Prisão é pena admitida; perpétua é proibida.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 5º, XLVI e XLVII (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a Constituição Federal, o habeas corpus será concedido sempre que alguém:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "tiver seu direito líquido e certo violado por ato administrativo não relacionado à liberdade."
+        },
+        {
+          "letra": "B",
+          "texto": "sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder."
+        },
+        {
+          "letra": "C",
+          "texto": "quiser conhecer informações a seu respeito em bancos de dados públicos."
+        },
+        {
+          "letra": "D",
+          "texto": "precisar anular ato lesivo ao patrimônio público."
+        },
+        {
+          "letra": "E",
+          "texto": "necessitar de norma regulamentadora para exercer um direito."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º, LXVIII, diz que se concede habeas corpus sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder. Informações pessoais: habeas data; patrimônio público: ação popular; falta de norma: mandado de injunção.",
+      "aula": {
+        "titulo": "Remédios constitucionais",
+        "texto": "**Habeas corpus**: liberdade de **locomoção**. **Habeas data**: **informações** pessoais. **Mandado de segurança**: direito líquido e certo não amparado por HC ou HD. **Mandado de injunção**: falta de **norma regulamentadora**. **Ação popular**: anular ato **lesivo ao patrimônio público**.",
+        "exemplos": [],
+        "macete": "Corpus = corpo = ir e vir.",
+        "atencao": "O HC é gratuito, assim como o habeas data (LXXVII)."
+      },
+      "dica": "Pense no direito de ir e vir.",
+      "dicaBolso": "Habeas corpus protege a liberdade de locomoção.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 5º, LXVIII a LXXIII (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o art. 5º da Constituição Federal, é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é livre a manifestação do pensamento, sendo permitido o anonimato."
+        },
+        {
+          "letra": "B",
+          "texto": "é livre a manifestação do pensamento, sendo vedado o anonimato."
+        },
+        {
+          "letra": "C",
+          "texto": "a manifestação do pensamento depende de licença prévia do Poder Público."
+        },
+        {
+          "letra": "D",
+          "texto": "o direito de resposta é proibido."
+        },
+        {
+          "letra": "E",
+          "texto": "a censura prévia é admitida em casos de interesse público."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º, IV, diz que é livre a manifestação do pensamento, sendo vedado o anonimato. O inciso V assegura o direito de resposta, proporcional ao agravo, além da indenização por dano material, moral ou à imagem.",
+      "aula": {
+        "titulo": "Manifestação do pensamento",
+        "texto": "A manifestação do pensamento é **livre**, mas o **anonimato é vedado**. Quem se sentir ofendido tem **direito de resposta** proporcional ao agravo e **indenização**.",
+        "exemplos": [],
+        "macete": "Fala livre, mas com nome.",
+        "atencao": "Não há censura nem licença prévia para expressão (art. 5º, IX)."
+      },
+      "dica": "A liberdade vem com uma proibição.",
+      "dicaBolso": "Pensamento livre; anonimato vedado.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 5º, IV, V e IX (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo a Constituição Federal, todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, independentemente de autorização, desde que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "obtenham licença da Polícia Militar com 30 dias de antecedência."
+        },
+        {
+          "letra": "B",
+          "texto": "não frustrem outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido prévio aviso à autoridade competente."
+        },
+        {
+          "letra": "C",
+          "texto": "o número de participantes não ultrapasse 50 pessoas."
+        },
+        {
+          "letra": "D",
+          "texto": "a reunião seja realizada apenas aos domingos."
+        },
+        {
+          "letra": "E",
+          "texto": "haja autorização judicial."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º, XVI, garante a reunião pacífica, sem armas, em locais abertos ao público, independentemente de autorização, desde que não frustre outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido prévio aviso à autoridade competente.",
+      "aula": {
+        "titulo": "Direito de reunião",
+        "texto": "Reunião **pacífica**, **sem armas**, em local aberto ao público: **não precisa de autorização**, só de **aviso prévio** à autoridade, e não pode frustrar reunião já convocada para o mesmo local.",
+        "exemplos": [],
+        "macete": "Reunião: aviso sim, autorização não.",
+        "atencao": "Aviso prévio é diferente de pedir autorização."
+      },
+      "dica": "A CF dispensa autorização, mas pede uma comunicação.",
+      "dicaBolso": "Reunião pacífica: só aviso prévio.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 5º, XVI (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a Constituição Federal, art. 5º, é correto afirmar sobre as associações:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a criação de associações depende de autorização do Poder Público."
+        },
+        {
+          "letra": "B",
+          "texto": "as associações só poderão ser compulsoriamente dissolvidas ou ter suas atividades suspensas por decisão judicial, exigindo-se, no primeiro caso, o trânsito em julgado."
+        },
+        {
+          "letra": "C",
+          "texto": "é permitida a associação de caráter paramilitar."
+        },
+        {
+          "letra": "D",
+          "texto": "todos são obrigados a se associar a pelo menos uma entidade."
+        },
+        {
+          "letra": "E",
+          "texto": "as associações podem ser dissolvidas por decreto do Prefeito."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º, XIX, diz que as associações só podem ser compulsoriamente dissolvidas ou ter as atividades suspensas por decisão judicial, exigindo-se o trânsito em julgado para a dissolução. O XVII veda as de caráter paramilitar, o XVIII dispensa autorização e o XX diz que ninguém será obrigado a se associar.",
+      "aula": {
+        "titulo": "Liberdade de associação",
+        "texto": "Associação para **fins lícitos** é livre, **sem autorização** e sem interferência estatal. É **vedada** a **paramilitar**. **Suspender**: decisão judicial. **Dissolver**: decisão judicial **transitada em julgado**. Ninguém é obrigado a se associar.",
+        "exemplos": [],
+        "macete": "Suspender: juiz. Dissolver: juiz com trânsito em julgado.",
+        "atencao": "Associação paramilitar é sempre proibida."
+      },
+      "dica": "Diferencie suspender e dissolver.",
+      "dicaBolso": "Dissolução de associação: decisão judicial transitada em julgado.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 5º, XVII a XX (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o art. 5º da Constituição Federal, assinale a alternativa INCORRETA.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ninguém será submetido a tortura nem a tratamento desumano ou degradante."
+        },
+        {
+          "letra": "B",
+          "texto": "Ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei."
+        },
+        {
+          "letra": "C",
+          "texto": "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal."
+        },
+        {
+          "letra": "D",
+          "texto": "A lei penal retroagirá sempre, inclusive para prejudicar o réu."
+        },
+        {
+          "letra": "E",
+          "texto": "Ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 5º, XL, diz que a lei penal não retroagirá, salvo para beneficiar o réu. As demais alternativas reproduzem os incisos III, II, XXXIX e LVII.",
+      "aula": {
+        "titulo": "Garantias penais",
+        "texto": "**Legalidade**: não há crime sem lei anterior. **Irretroatividade**: a lei penal **só retroage para beneficiar** o réu. **Presunção de inocência**: ninguém é culpado antes do **trânsito em julgado**.",
+        "exemplos": [],
+        "macete": "Lei penal volta no tempo só para ajudar.",
+        "atencao": "Questões com \"sempre\" costumam esconder o erro."
+      },
+      "dica": "Procure a alternativa que prejudica o réu.",
+      "dicaBolso": "Lei penal só retroage para beneficiar o réu.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 5º, II, III, XXXIX, XL e LVII (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a Constituição Federal, o civilmente identificado:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "será sempre submetido à identificação criminal."
+        },
+        {
+          "letra": "B",
+          "texto": "não será submetido a identificação criminal, salvo nas hipóteses previstas em lei."
+        },
+        {
+          "letra": "C",
+          "texto": "nunca poderá ser identificado criminalmente, em hipótese alguma."
+        },
+        {
+          "letra": "D",
+          "texto": "só será identificado criminalmente por ordem do Prefeito."
+        },
+        {
+          "letra": "E",
+          "texto": "deve apresentar duas testemunhas para evitar a identificação criminal."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º, LVIII, diz que o civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei (atualmente, a Lei 12.037/2009).",
+      "aula": {
+        "titulo": "Identificação criminal",
+        "texto": "Quem tem **identificação civil** (como RG) **não** passa por identificação criminal, **salvo nas hipóteses previstas em lei**.",
+        "exemplos": [],
+        "macete": "Tem RG? Só identificação criminal se a lei mandar.",
+        "atencao": "A regra tem exceções legais; \"nunca\" está errado."
+      },
+      "dica": "A regra tem exceção prevista em lei.",
+      "dicaBolso": "Identificado civilmente: identificação criminal só nos casos da lei.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 5º, LVIII (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre a extradição, a Constituição Federal estabelece que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "nenhum brasileiro será extraditado, salvo o naturalizado, em caso de crime comum praticado antes da naturalização, ou de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei."
+        },
+        {
+          "letra": "B",
+          "texto": "o brasileiro nato pode ser extraditado por qualquer crime."
+        },
+        {
+          "letra": "C",
+          "texto": "o estrangeiro será extraditado por crime político ou de opinião."
+        },
+        {
+          "letra": "D",
+          "texto": "o brasileiro naturalizado nunca pode ser extraditado."
+        },
+        {
+          "letra": "E",
+          "texto": "a extradição depende apenas de pedido da polícia estrangeira."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 5º, LI, diz que nenhum brasileiro será extraditado, salvo o naturalizado, em caso de crime comum praticado antes da naturalização, ou de comprovado envolvimento em tráfico de drogas. O LII proíbe extraditar estrangeiro por crime político ou de opinião.",
+      "aula": {
+        "titulo": "Extradição",
+        "texto": "**Brasileiro nato**: **nunca** é extraditado. **Naturalizado**: pode ser, por **crime comum antes da naturalização** ou **tráfico de drogas** (a qualquer tempo). **Estrangeiro**: não é extraditado por **crime político ou de opinião**.",
+        "exemplos": [],
+        "macete": "Nato nunca; naturalizado em dois casos.",
+        "atencao": "Crime político ou de opinião nunca autoriza extradição de estrangeiro."
+      },
+      "dica": "A regra protege totalmente o nato.",
+      "dicaBolso": "Brasileiro nato nunca é extraditado.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 5º, LI e LII (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o art. 6º da Constituição Federal, são direitos sociais, EXCETO:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a educação e a saúde."
+        },
+        {
+          "letra": "B",
+          "texto": "a alimentação e o trabalho."
+        },
+        {
+          "letra": "C",
+          "texto": "a moradia, o transporte e o lazer."
+        },
+        {
+          "letra": "D",
+          "texto": "a segurança e a previdência social."
+        },
+        {
+          "letra": "E",
+          "texto": "a propriedade de bens de produção."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 6º lista como direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância e a assistência aos desamparados. A propriedade é direito individual (art. 5º), não está no rol do art. 6º.",
+      "aula": {
+        "titulo": "Direitos sociais (art. 6º)",
+        "texto": "Direitos sociais: **educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados**.",
+        "exemplos": [],
+        "macete": "EDUSAÚ ALI-TRA MO-TRANS-LA SE-PRE MATER-INF ASSIST.",
+        "atencao": "Transporte foi incluído pela EC 90/2015; alimentação, pela EC 64/2010."
+      },
+      "dica": "Procure o que é direito individual do art. 5º.",
+      "dicaBolso": "Art. 6º: educação, saúde, alimentação, trabalho, moradia, transporte...",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 6º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A Constituição Federal garante, no art. 6º, parágrafo único, que todo brasileiro em situação de vulnerabilidade social terá direito a uma renda básica familiar. Esse dispositivo foi incluído por emenda constitucional e prevê que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a renda é garantida pelo poder público em programa permanente de transferência de renda, cujas normas e requisitos serão fixados em lei, observada a legislação fiscal e orçamentária."
+        },
+        {
+          "letra": "B",
+          "texto": "a renda será paga apenas pelos Municípios, sem lei."
+        },
+        {
+          "letra": "C",
+          "texto": "a renda depende de contribuição prévia à previdência."
+        },
+        {
+          "letra": "D",
+          "texto": "a renda é igual ao salário mínimo para todos os brasileiros."
+        },
+        {
+          "letra": "E",
+          "texto": "a renda é paga somente a estrangeiros residentes."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O parágrafo único do art. 6º, incluído pela EC 114/2021, prevê que todo brasileiro em situação de vulnerabilidade social terá direito a uma renda básica familiar, garantida pelo poder público em programa permanente de transferência de renda, com normas e requisitos de acesso fixados em lei, observada a legislação fiscal e orçamentária.",
+      "aula": {
+        "titulo": "Renda básica familiar",
+        "texto": "Desde a **EC 114/2021**, o brasileiro em **vulnerabilidade social** tem direito a **renda básica familiar**, por **programa permanente de transferência de renda**, com regras em **lei**.",
+        "exemplos": [],
+        "macete": "Vulnerável + programa permanente + lei.",
+        "atencao": "Não depende de contribuição: é assistência, não previdência."
+      },
+      "dica": "Pense em um programa de transferência de renda.",
+      "dicaBolso": "Vulnerabilidade social: renda básica familiar, nos termos da lei.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 6º, parágrafo único (EC 114/2021) (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme a Constituição Federal, art. 5º, LXXVIII, a todos, no âmbito judicial e administrativo, são assegurados:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a razoável duração do processo e os meios que garantam a celeridade de sua tramitação."
+        },
+        {
+          "letra": "B",
+          "texto": "o julgamento em no máximo 30 dias."
+        },
+        {
+          "letra": "C",
+          "texto": "a dispensa de advogado em qualquer caso."
+        },
+        {
+          "letra": "D",
+          "texto": "a isenção de custas em todos os processos."
+        },
+        {
+          "letra": "E",
+          "texto": "o direito de escolher o juiz da causa."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O inciso LXXVIII, incluído pela EC 45/2004, assegura a razoável duração do processo e os meios que garantam a celeridade de sua tramitação, tanto no processo judicial quanto no administrativo.",
+      "aula": {
+        "titulo": "Razoável duração do processo",
+        "texto": "Todo processo, **judicial ou administrativo**, deve ter **razoável duração** e meios de **celeridade**. A CF não fixa prazo em dias.",
+        "exemplos": [],
+        "macete": "Processo rápido e razoável, sem prazo fixo.",
+        "atencao": "O juiz natural impede a escolha do juiz pela parte (art. 5º, XXXVII e LIII)."
+      },
+      "dica": "A CF não fala em número de dias.",
+      "dicaBolso": "Processo: razoável duração e celeridade.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 5º, LXXVIII (EC 45/2004) (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo a Constituição Federal, art. 5º, a lei não excluirá da apreciação do Poder Judiciário:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas os litígios de valor superior a 40 salários mínimos."
+        },
+        {
+          "letra": "B",
+          "texto": "lesão ou ameaça a direito."
+        },
+        {
+          "letra": "C",
+          "texto": "somente as lesões já consumadas."
+        },
+        {
+          "letra": "D",
+          "texto": "apenas os conflitos entre particulares."
+        },
+        {
+          "letra": "E",
+          "texto": "os atos da administração pública."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º, XXXV, consagra a inafastabilidade da jurisdição: a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito. A ameaça também pode ser levada ao juiz.",
+      "aula": {
+        "titulo": "Inafastabilidade da jurisdição",
+        "texto": "**Lesão ou ameaça** a direito pode sempre ser levada ao **Judiciário**. Nem a lei pode impedir.",
+        "exemplos": [],
+        "macete": "Lesão ou ameaça: sempre ao juiz.",
+        "atencao": "A simples ameaça já basta para buscar o Judiciário."
+      },
+      "dica": "A proteção vale antes e depois do dano.",
+      "dicaBolso": "Lesão ou ameaça a direito: acesso ao Judiciário.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 5º, XXXV (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com a Constituição Federal, art. 5º, XLV, nenhuma pena passará da pessoa do condenado, podendo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a pena de prisão ser cumprida pelos herdeiros."
+        },
+        {
+          "letra": "B",
+          "texto": "a obrigação de reparar o dano e a decretação do perdimento de bens ser, nos termos da lei, estendidas aos sucessores e contra eles executadas, até o limite do valor do patrimônio transferido."
+        },
+        {
+          "letra": "C",
+          "texto": "a multa penal ser cobrada dos filhos, sem limite."
+        },
+        {
+          "letra": "D",
+          "texto": "o cônjuge cumprir metade da pena."
+        },
+        {
+          "letra": "E",
+          "texto": "os vizinhos responderem solidariamente."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O inciso XLV traz o princípio da intranscendência: a pena não passa da pessoa do condenado. A obrigação de reparar o dano e o perdimento de bens podem ser estendidos aos sucessores, até o limite do patrimônio transferido.",
+      "aula": {
+        "titulo": "Intranscendência da pena",
+        "texto": "A **pena** não passa do condenado. Mas a **reparação do dano** e o **perdimento de bens** podem atingir os **sucessores**, **até o limite da herança**.",
+        "exemplos": [],
+        "macete": "Pena é pessoal; dívida do dano vai até o valor herdado.",
+        "atencao": "Herdeiro nunca cumpre pena de prisão."
+      },
+      "dica": "O limite é o patrimônio transferido.",
+      "dicaBolso": "Pena não passa do condenado; reparação, até o limite da herança.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 5º, XLV (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sobre a individualização da pena, a Constituição Federal estabelece que a pena será cumprida em estabelecimentos distintos, de acordo com:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a renda do condenado."
+        },
+        {
+          "letra": "B",
+          "texto": "a natureza do delito, a idade e o sexo do apenado."
+        },
+        {
+          "letra": "C",
+          "texto": "a religião do condenado."
+        },
+        {
+          "letra": "D",
+          "texto": "a vontade da vítima."
+        },
+        {
+          "letra": "E",
+          "texto": "o Município de nascimento do condenado."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º, XLVIII, diz que a pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado. O XLIX assegura aos presos o respeito à integridade física e moral, e o L garante às presidiárias condições para permanecer com os filhos durante a amamentação.",
+      "aula": {
+        "titulo": "Cumprimento da pena",
+        "texto": "Estabelecimentos distintos conforme **natureza do delito**, **idade** e **sexo**. O preso tem **integridade física e moral** respeitada. Presidiárias podem ficar com os filhos durante a **amamentação**.",
+        "exemplos": [],
+        "macete": "Natureza, idade e sexo.",
+        "atencao": "Renda e religião não são critérios constitucionais."
+      },
+      "dica": "São três critérios ligados ao crime e à pessoa.",
+      "dicaBolso": "Pena em estabelecimentos distintos: delito, idade e sexo.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 5º, XLVIII a L (planalto.gov.br).",
+      "dificuldade": 1
+    }
+  ]
+}

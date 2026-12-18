@@ -235,11 +235,11 @@ export function arquivoAutoralDo(p: PacoteEdital) {
       .string()
       .refine((s) => s in p.assuntosAutorais, `Assunto sem regra no pacote do edital ${p.slug}.`),
     nome: texto,
-    /** 'todos', ['todos'] ou os códigos do edital, em número ou texto ("305"). */
+    /** 'todos', ['todos'] ou os códigos do edital, em número ou texto ("305"; há editais com 1, 2...). */
     cargos: z.union([
       z.literal('todos'),
       z.tuple([z.literal('todos')]).transform(() => 'todos' as const),
-      z.array(z.coerce.number().int().min(100).max(999)).min(1),
+      z.array(z.coerce.number().int().min(1).max(999)).min(1),
     ]),
     questoes: z.array(QuestaoAutoralArquivo).min(1),
   });

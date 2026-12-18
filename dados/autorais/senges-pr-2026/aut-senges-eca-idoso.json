@@ -1,0 +1,769 @@
+{
+  "assunto": "aut-senges-eca-idoso",
+  "nome": "ECA e Estatuto da Pessoa Idosa: artigos do edital",
+  "cargos": "todos",
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "De acordo com o Estatuto da Criança e do Adolescente (Lei nº 8.069/1990), considera-se criança a pessoa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "até 12 (doze) anos de idade incompletos, e adolescente aquela entre 12 (doze) e 18 (dezoito) anos de idade."
+        },
+        {
+          "letra": "B",
+          "texto": "até 14 (catorze) anos completos, e adolescente aquela entre 14 e 21 anos."
+        },
+        {
+          "letra": "C",
+          "texto": "até 10 (dez) anos incompletos, e adolescente aquela entre 10 e 18 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "até 16 (dezesseis) anos, e adolescente aquela entre 16 e 18 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "até 18 (dezoito) anos, sem distinção para adolescente."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 2º do ECA considera criança a pessoa até 12 anos incompletos e adolescente aquela entre 12 e 18 anos. Excepcionalmente, nos casos previstos em lei, o ECA se aplica às pessoas entre 18 e 21 anos (parágrafo único).",
+      "aula": {
+        "titulo": "Criança e adolescente (art. 2º)",
+        "texto": "**Criança**: até **12 anos incompletos**. **Adolescente**: de **12 a 18 anos**. Excepcionalmente, o ECA se aplica de **18 a 21 anos**, nos casos previstos em lei.",
+        "exemplos": [],
+        "macete": "Fez 12, virou adolescente.",
+        "atencao": "No dia do 12º aniversário, já é adolescente."
+      },
+      "dica": "A idade-limite da criança é 12 anos.",
+      "dicaBolso": "Criança: até 12 incompletos; adolescente: 12 a 18.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), art. 2º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o art. 4º do ECA, a garantia de prioridade compreende, EXCETO:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "primazia de receber proteção e socorro em quaisquer circunstâncias."
+        },
+        {
+          "letra": "B",
+          "texto": "precedência de atendimento nos serviços públicos ou de relevância pública."
+        },
+        {
+          "letra": "C",
+          "texto": "preferência na formulação e na execução das políticas sociais públicas."
+        },
+        {
+          "letra": "D",
+          "texto": "destinação privilegiada de recursos públicos nas áreas relacionadas com a proteção à infância e à juventude."
+        },
+        {
+          "letra": "E",
+          "texto": "isenção de qualquer responsabilização por ato infracional."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 4º, parágrafo único, do ECA define a prioridade: primazia de proteção e socorro, precedência no atendimento, preferência nas políticas sociais e destinação privilegiada de recursos. O ECA prevê medidas socioeducativas para o adolescente autor de ato infracional, logo não há isenção de responsabilização.",
+      "aula": {
+        "titulo": "Prioridade absoluta (art. 4º)",
+        "texto": "A prioridade significa: **primazia** de proteção e socorro; **precedência** de atendimento; **preferência** nas políticas sociais; **destinação privilegiada** de recursos.",
+        "exemplos": [],
+        "macete": "Primazia, precedência, preferência e privilégio de recursos: os 4 P.",
+        "atencao": "Prioridade não significa impunidade: há medidas socioeducativas."
+      },
+      "dica": "Procure o que não é forma de prioridade.",
+      "dicaBolso": "Prioridade absoluta: primazia, precedência, preferência e recursos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), art. 4º, parágrafo único (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o ECA, considera-se ato infracional:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "qualquer desobediência aos pais."
+        },
+        {
+          "letra": "B",
+          "texto": "a conduta descrita como crime ou contravenção penal."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas a conduta descrita como crime hediondo."
+        },
+        {
+          "letra": "D",
+          "texto": "a falta escolar grave."
+        },
+        {
+          "letra": "E",
+          "texto": "o descumprimento de regras de trânsito por pedestre."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 103 do ECA define ato infracional como a conduta descrita como crime ou contravenção penal. O art. 104 diz que são penalmente inimputáveis os menores de 18 anos, sujeitos às medidas do ECA, considerando-se a idade do adolescente na data do fato.",
+      "aula": {
+        "titulo": "Ato infracional (arts. 103 e 104)",
+        "texto": "**Ato infracional** = conduta descrita como **crime ou contravenção penal**, praticada por criança ou adolescente. Menores de 18 anos são **inimputáveis**: recebem medidas do ECA, e vale a **idade na data do fato**.",
+        "exemplos": [],
+        "macete": "Crime ou contravenção de menor = ato infracional.",
+        "atencao": "Criança recebe medidas de proteção (art. 101); adolescente, medidas socioeducativas."
+      },
+      "dica": "O conceito copia o que é crime para os adultos.",
+      "dicaBolso": "Ato infracional: crime ou contravenção praticado por menor.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), arts. 103, 104 e 105 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o ECA, nenhum adolescente será privado de sua liberdade senão:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "por ordem verbal de qualquer autoridade."
+        },
+        {
+          "letra": "B",
+          "texto": "em flagrante de ato infracional ou por ordem escrita e fundamentada da autoridade judiciária competente."
+        },
+        {
+          "letra": "C",
+          "texto": "por decisão do Conselho Tutelar."
+        },
+        {
+          "letra": "D",
+          "texto": "a pedido dos pais."
+        },
+        {
+          "letra": "E",
+          "texto": "por determinação do diretor da escola."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 106 do ECA diz que nenhum adolescente será privado de liberdade senão em flagrante de ato infracional ou por ordem escrita e fundamentada da autoridade judiciária. O adolescente tem direito à identificação dos responsáveis pela apreensão e deve ser informado de seus direitos.",
+      "aula": {
+        "titulo": "Apreensão do adolescente (art. 106)",
+        "texto": "Adolescente só é privado da liberdade em **flagrante de ato infracional** ou por **ordem escrita e fundamentada do juiz**. Ele tem direito à **identificação de quem o apreendeu** e a ser **informado de seus direitos**.",
+        "exemplos": [],
+        "macete": "Igual ao adulto: flagrante ou juiz.",
+        "atencao": "O Conselho Tutelar não determina apreensão."
+      },
+      "dica": "A regra lembra o art. 5º, LXI, da CF.",
+      "dicaBolso": "Adolescente: apreensão só em flagrante ou por ordem judicial.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), art. 106 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o ECA, a apreensão de qualquer adolescente e o local onde se encontra recolhido serão incontinenti comunicados:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "à imprensa e à escola."
+        },
+        {
+          "letra": "B",
+          "texto": "à autoridade judiciária competente e à família do apreendido ou à pessoa por ele indicada."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas ao Conselho Tutelar, no prazo de 30 dias."
+        },
+        {
+          "letra": "D",
+          "texto": "somente ao Prefeito."
+        },
+        {
+          "letra": "E",
+          "texto": "ao empregador do adolescente."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 107 do ECA determina a comunicação incontinenti (imediata) à autoridade judiciária e à família ou pessoa indicada. O parágrafo único manda examinar, desde logo e sob pena de responsabilidade, a possibilidade de liberação imediata.",
+      "aula": {
+        "titulo": "Comunicação da apreensão (art. 107)",
+        "texto": "Apreensão e local comunicados **incontinenti** (imediatamente) ao **juiz** e à **família** (ou pessoa indicada). Deve-se examinar **desde logo** a possibilidade de **liberação imediata**.",
+        "exemplos": [],
+        "macete": "Juiz e família, na hora.",
+        "atencao": "Deixar de fazer a comunicação imediata é crime (art. 231)."
+      },
+      "dica": "Pense em quem controla a legalidade e em quem cuida do adolescente.",
+      "dicaBolso": "Apreensão de adolescente: comunicar juiz e família na hora.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), arts. 107 e 231 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o ECA, a internação, antes da sentença, pode ser determinada pelo prazo máximo de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15 (quinze) dias."
+        },
+        {
+          "letra": "B",
+          "texto": "30 (trinta) dias."
+        },
+        {
+          "letra": "C",
+          "texto": "45 (quarenta e cinco) dias."
+        },
+        {
+          "letra": "D",
+          "texto": "90 (noventa) dias."
+        },
+        {
+          "letra": "E",
+          "texto": "3 (três) anos."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 108 do ECA diz que a internação antes da sentença pode ser determinada pelo prazo máximo de 45 dias, em decisão fundamentada baseada em indícios suficientes de autoria e materialidade e na necessidade imperiosa da medida.",
+      "aula": {
+        "titulo": "Internação provisória (art. 108)",
+        "texto": "A **internação provisória** (antes da sentença) dura **no máximo 45 dias**, com decisão **fundamentada** em indícios de autoria e materialidade e **necessidade imperiosa**.",
+        "exemplos": [],
+        "macete": "45 dias: o prazo da internação provisória.",
+        "atencao": "A internação como medida socioeducativa não passa de 3 anos (art. 121)."
+      },
+      "dica": "O prazo está entre um mês e dois meses.",
+      "dicaBolso": "Internação antes da sentença: até 45 dias.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), art. 108 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o ECA, o Conselho Tutelar é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "órgão jurisdicional, vinculado ao Tribunal de Justiça."
+        },
+        {
+          "letra": "B",
+          "texto": "órgão permanente e autônomo, não jurisdicional, encarregado pela sociedade de zelar pelo cumprimento dos direitos da criança e do adolescente."
+        },
+        {
+          "letra": "C",
+          "texto": "órgão temporário, criado apenas em situação de emergência."
+        },
+        {
+          "letra": "D",
+          "texto": "órgão subordinado à Polícia Militar."
+        },
+        {
+          "letra": "E",
+          "texto": "entidade privada sem fins lucrativos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 131 do ECA define o Conselho Tutelar como órgão permanente e autônomo, não jurisdicional, encarregado pela sociedade de zelar pelo cumprimento dos direitos da criança e do adolescente.",
+      "aula": {
+        "titulo": "Conselho Tutelar (art. 131)",
+        "texto": "O Conselho Tutelar é **permanente**, **autônomo** e **não jurisdicional** (não julga). Zela pelos **direitos** da criança e do adolescente.",
+        "exemplos": [],
+        "macete": "PAN: Permanente, Autônomo, Não jurisdicional.",
+        "atencao": "As decisões do Conselho só podem ser revistas pelo juiz, a pedido de quem tenha legítimo interesse (art. 137)."
+      },
+      "dica": "Use o macete PAN.",
+      "dicaBolso": "Conselho Tutelar: permanente, autônomo e não jurisdicional.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), arts. 131 e 137 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o ECA, em cada Município haverá, no mínimo, 1 (um) Conselho Tutelar, composto de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3 membros, escolhidos pelo Prefeito, para mandato de 2 anos."
+        },
+        {
+          "letra": "B",
+          "texto": "5 membros, escolhidos pela população local para mandato de 4 anos, permitida recondução por novos processos de escolha."
+        },
+        {
+          "letra": "C",
+          "texto": "7 membros, nomeados pelo juiz, para mandato de 3 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "5 membros, indicados pela Câmara, para mandato de 4 anos, vedada a recondução."
+        },
+        {
+          "letra": "E",
+          "texto": "10 membros, eleitos pelos professores, para mandato de 1 ano."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 132 do ECA prevê no mínimo 1 Conselho Tutelar por Município, composto de 5 membros escolhidos pela população local para mandato de 4 anos, permitida recondução por novos processos de escolha (redação da Lei 13.824/2019). O art. 133 exige idoneidade moral, idade superior a 21 anos e residência no Município.",
+      "aula": {
+        "titulo": "Composição do Conselho Tutelar (arts. 132 e 133)",
+        "texto": "**5 membros**, **escolhidos pela população**, **mandato de 4 anos**, **recondução permitida** por novos processos de escolha. Requisitos: **idoneidade moral**, **mais de 21 anos** e **residir no Município**.",
+        "exemplos": [],
+        "macete": "5 conselheiros, 4 anos, mais de 21 anos.",
+        "atencao": "A escolha é feita pela população, e não pelo Prefeito."
+      },
+      "dica": "A comunidade escolhe os conselheiros.",
+      "dicaBolso": "Conselho Tutelar: 5 membros, mandato de 4 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), arts. 132 e 133 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o ECA, vender, fornecer, servir, ministrar ou entregar, ainda que gratuitamente, de qualquer forma, a criança ou a adolescente, bebida alcoólica, configura:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "infração administrativa sem pena criminal."
+        },
+        {
+          "letra": "B",
+          "texto": "crime, com pena de detenção de 2 (dois) a 4 (quatro) anos, e multa, se o fato não constitui crime mais grave."
+        },
+        {
+          "letra": "C",
+          "texto": "contravenção penal punida com multa."
+        },
+        {
+          "letra": "D",
+          "texto": "crime apenas se o adolescente ficar embriagado."
+        },
+        {
+          "letra": "E",
+          "texto": "conduta lícita se houver autorização verbal dos pais."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 243 do ECA pune vender, fornecer, servir, ministrar ou entregar, ainda que gratuitamente, bebida alcoólica ou produtos cujos componentes possam causar dependência física ou psíquica a criança ou adolescente, com detenção de 2 a 4 anos e multa, se o fato não constitui crime mais grave (redação da Lei 13.106/2015).",
+      "aula": {
+        "titulo": "Bebida alcoólica a menor (art. 243)",
+        "texto": "Fornecer **bebida alcoólica** (ou produto que cause dependência) a **criança ou adolescente**, mesmo **de graça**, é **crime**: **detenção de 2 a 4 anos** e multa.",
+        "exemplos": [],
+        "macete": "Álcool para menor: crime do art. 243.",
+        "atencao": "Desde 2015, a conduta deixou de ser contravenção e virou crime do ECA."
+      },
+      "dica": "A lei pune mesmo a entrega gratuita.",
+      "dicaBolso": "Bebida alcoólica a menor: detenção de 2 a 4 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), art. 243 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o art. 244-B do ECA, corromper ou facilitar a corrupção de menor de 18 (dezoito) anos, com ele praticando infração penal ou induzindo-o a praticá-la, configura crime punido com:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reclusão, de 1 (um) a 4 (quatro) anos."
+        },
+        {
+          "letra": "B",
+          "texto": "detenção, de 6 (seis) meses a 2 (dois) anos."
+        },
+        {
+          "letra": "C",
+          "texto": "reclusão, de 4 (quatro) a 10 (dez) anos."
+        },
+        {
+          "letra": "D",
+          "texto": "multa, apenas."
+        },
+        {
+          "letra": "E",
+          "texto": "reclusão, de 8 (oito) a 15 (quinze) anos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 244-B do ECA prevê reclusão de 1 a 4 anos para quem corrompe ou facilita a corrupção de menor de 18 anos, praticando com ele infração penal ou induzindo-o a praticá-la. A pena aumenta de 1/3 se a infração cometida ou induzida for hedionda (§ 2º).",
+      "aula": {
+        "titulo": "Corrupção de menores (art. 244-B)",
+        "texto": "Praticar infração penal **junto com menor de 18 anos** ou **induzi-lo** a praticá-la: **reclusão de 1 a 4 anos**. Inclui o uso de **meios eletrônicos**, como salas de bate-papo (§ 1º). Se a infração for **hedionda**, a pena aumenta **1/3**.",
+        "exemplos": [],
+        "macete": "Levou o menor para o crime: 244-B.",
+        "atencao": "Não confunda com o art. 218 do CP, que trata de corrupção de menores de natureza sexual."
+      },
+      "dica": "A pena é igual à do furto simples.",
+      "dicaBolso": "Corrupção de menores (ECA): reclusão de 1 a 4 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), art. 244-B (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o ECA, privar a criança ou o adolescente de sua liberdade, procedendo à sua apreensão sem estar em flagrante de ato infracional ou inexistindo ordem escrita da autoridade judiciária competente, configura:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "conduta lícita, se praticada por guarda municipal."
+        },
+        {
+          "letra": "B",
+          "texto": "crime, com pena de detenção de 6 (seis) meses a 2 (dois) anos."
+        },
+        {
+          "letra": "C",
+          "texto": "infração administrativa leve."
+        },
+        {
+          "letra": "D",
+          "texto": "crime de menor gravidade punido só com advertência."
+        },
+        {
+          "letra": "E",
+          "texto": "crime de tortura."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 230 do ECA pune com detenção de 6 meses a 2 anos quem priva a criança ou o adolescente de liberdade, apreendendo-o sem flagrante de ato infracional ou sem ordem escrita da autoridade judiciária. Incorre na mesma pena quem procede à apreensão sem observar as formalidades legais.",
+      "aula": {
+        "titulo": "Apreensão ilegal (art. 230)",
+        "texto": "Apreender criança ou adolescente **sem flagrante** e **sem ordem escrita do juiz** é **crime**: **detenção de 6 meses a 2 anos**. Também é crime apreender **sem as formalidades legais**.",
+        "exemplos": [],
+        "macete": "Sem flagrante e sem ordem judicial: crime do art. 230.",
+        "atencao": "O art. 231 pune a falta de comunicação imediata da apreensão ao juiz e à família."
+      },
+      "dica": "A apreensão sem base legal é crime.",
+      "dicaBolso": "Apreender menor sem flagrante ou ordem: detenção de 6 meses a 2 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), arts. 230 e 231 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o ECA, o adolescente civilmente identificado:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "será sempre submetido à identificação compulsória pelos órgãos policiais."
+        },
+        {
+          "letra": "B",
+          "texto": "não será submetido a identificação compulsória pelos órgãos policiais, de proteção e judiciais, salvo para efeito de confrontação, havendo dúvida fundada."
+        },
+        {
+          "letra": "C",
+          "texto": "deve ser fotografado e ter a imagem divulgada na imprensa."
+        },
+        {
+          "letra": "D",
+          "texto": "é obrigado a fornecer material genético em qualquer caso."
+        },
+        {
+          "letra": "E",
+          "texto": "perde o direito ao sigilo do processo."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 109 do ECA diz que o adolescente civilmente identificado não será submetido a identificação compulsória pelos órgãos policiais, de proteção e judiciais, salvo para efeito de confrontação, havendo dúvida fundada.",
+      "aula": {
+        "titulo": "Identificação do adolescente (art. 109)",
+        "texto": "O adolescente **com documento civil** **não** passa por identificação compulsória, **salvo** para **confrontação**, havendo **dúvida fundada**.",
+        "exemplos": [],
+        "macete": "Tem RG? Só se houver dúvida fundada.",
+        "atencao": "A imagem do adolescente autor de ato infracional não pode ser divulgada (art. 143)."
+      },
+      "dica": "A regra se parece com a da CF para adultos.",
+      "dicaBolso": "Adolescente com RG: identificação só com dúvida fundada.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), arts. 109 e 143 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o ECA, os crimes nele definidos são de ação pública:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "condicionada à representação dos pais."
+        },
+        {
+          "letra": "B",
+          "texto": "incondicionada."
+        },
+        {
+          "letra": "C",
+          "texto": "condicionada à requisição do juiz."
+        },
+        {
+          "letra": "D",
+          "texto": "privada."
+        },
+        {
+          "letra": "E",
+          "texto": "condicionada à manifestação do Conselho Tutelar."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 227 do ECA diz que os crimes definidos nessa lei são de ação pública incondicionada. O Ministério Público age independentemente de pedido da vítima ou de seus responsáveis.",
+      "aula": {
+        "titulo": "Ação penal nos crimes do ECA (art. 227)",
+        "texto": "Todos os **crimes do ECA** são de **ação pública incondicionada**: o **MP** age sem depender de representação.",
+        "exemplos": [],
+        "macete": "Crime contra criança: MP age sozinho.",
+        "atencao": "Os crimes podem ser por ação ou por omissão (art. 225)."
+      },
+      "dica": "A proteção da criança não depende da vontade dos pais.",
+      "dicaBolso": "Crimes do ECA: ação pública incondicionada.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), arts. 225 e 227 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Estatuto da Pessoa Idosa (Lei nº 10.741/2003), a lei regula os direitos assegurados às pessoas com idade:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "igual ou superior a 60 (sessenta) anos."
+        },
+        {
+          "letra": "B",
+          "texto": "igual ou superior a 65 (sessenta e cinco) anos."
+        },
+        {
+          "letra": "C",
+          "texto": "superior a 70 (setenta) anos."
+        },
+        {
+          "letra": "D",
+          "texto": "igual ou superior a 55 (cinquenta e cinco) anos."
+        },
+        {
+          "letra": "E",
+          "texto": "superior a 80 (oitenta) anos, exclusivamente."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 1º da Lei 10.741/2003 diz que o Estatuto regula os direitos assegurados às pessoas com idade igual ou superior a 60 anos. Entre as pessoas idosas, os maiores de 80 anos têm prioridade especial (art. 3º, § 2º).",
+      "aula": {
+        "titulo": "Quem é pessoa idosa (art. 1º)",
+        "texto": "Pessoa idosa: **60 anos ou mais**. Entre elas, quem tem **mais de 80 anos** tem **prioridade especial**, atendida antes das demais pessoas idosas.",
+        "exemplos": [],
+        "macete": "60 é idoso; 80 é superprioridade.",
+        "atencao": "Alguns benefícios usam 65 anos (como a gratuidade no transporte coletivo urbano), mas o conceito de pessoa idosa é 60."
+      },
+      "dica": "Lembre do número do conceito geral.",
+      "dicaBolso": "Pessoa idosa: 60 anos ou mais.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.741/2003, arts. 1º e 3º, § 2º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Estatuto da Pessoa Idosa, todo cidadão que tiver testemunhado ou tiver conhecimento de qualquer forma de violação à Lei tem:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a faculdade de comunicar à autoridade, sem qualquer dever."
+        },
+        {
+          "letra": "B",
+          "texto": "o dever de comunicar à autoridade competente."
+        },
+        {
+          "letra": "C",
+          "texto": "a proibição de comunicar, para proteger a privacidade da família."
+        },
+        {
+          "letra": "D",
+          "texto": "o dever de resolver pessoalmente a situação."
+        },
+        {
+          "letra": "E",
+          "texto": "o direito de exigir indenização da pessoa idosa."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 6º do Estatuto diz que todo cidadão tem o dever de comunicar à autoridade competente qualquer forma de violação a esta Lei que tenha testemunhado ou de que tenha conhecimento.",
+      "aula": {
+        "titulo": "Dever de comunicar (art. 6º)",
+        "texto": "**Todo cidadão** tem o **dever** de **comunicar à autoridade** qualquer violação ao Estatuto que tenha **testemunhado** ou de que tenha **conhecimento**.",
+        "exemplos": [],
+        "macete": "Viu violência contra idoso? Dever de comunicar.",
+        "atencao": "Nenhuma pessoa idosa será objeto de negligência, discriminação, violência, crueldade ou opressão (art. 4º)."
+      },
+      "dica": "É um dever, não uma faculdade.",
+      "dicaBolso": "Violação contra idoso: dever de comunicar.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.741/2003, arts. 4º e 6º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Estatuto da Pessoa Idosa, os crimes nele definidos são de ação penal:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "privada."
+        },
+        {
+          "letra": "B",
+          "texto": "pública condicionada à representação da pessoa idosa."
+        },
+        {
+          "letra": "C",
+          "texto": "pública incondicionada, não se lhes aplicando os arts. 181 e 182 do Código Penal."
+        },
+        {
+          "letra": "D",
+          "texto": "pública condicionada à requisição do Ministro da Justiça."
+        },
+        {
+          "letra": "E",
+          "texto": "privada subsidiária, exclusivamente."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 95 do Estatuto diz que os crimes nele definidos são de ação penal pública incondicionada, não se aplicando os arts. 181 e 182 do CP. Ou seja, as imunidades entre familiares nos crimes patrimoniais não valem quando a vítima é pessoa idosa.",
+      "aula": {
+        "titulo": "Ação penal no Estatuto da Pessoa Idosa (art. 95)",
+        "texto": "Crimes do Estatuto: **ação pública incondicionada**. **Não se aplicam** as imunidades dos **arts. 181 e 182 do CP** (o filho que furta o pai idoso responde pelo crime).",
+        "exemplos": [],
+        "macete": "Idoso vítima: MP age e parente não escapa.",
+        "atencao": "Aos crimes com pena máxima de até 4 anos aplica-se o procedimento da Lei 9.099/1995 (art. 94)."
+      },
+      "dica": "Pense na proteção contra abusos dentro da família.",
+      "dicaBolso": "Crimes contra idoso: ação pública incondicionada.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.741/2003, arts. 94 e 95 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Estatuto da Pessoa Idosa, abandonar a pessoa idosa em hospitais, casas de saúde, entidades de longa permanência, ou congêneres, ou não prover suas necessidades básicas, quando obrigado por lei ou mandado, configura crime com pena de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "detenção, de 6 (seis) meses a 3 (três) anos, e multa."
+        },
+        {
+          "letra": "B",
+          "texto": "reclusão, de 4 (quatro) a 12 (doze) anos."
+        },
+        {
+          "letra": "C",
+          "texto": "multa, apenas."
+        },
+        {
+          "letra": "D",
+          "texto": "detenção, de 15 dias a 1 mês."
+        },
+        {
+          "letra": "E",
+          "texto": "reclusão, de 8 (oito) a 15 (quinze) anos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 98 do Estatuto pune o abandono da pessoa idosa em hospitais, casas de saúde, entidades de longa permanência ou congêneres, ou o não provimento de suas necessidades básicas, quando obrigado por lei ou mandado, com detenção de 6 meses a 3 anos e multa.",
+      "aula": {
+        "titulo": "Abandono da pessoa idosa (art. 98)",
+        "texto": "**Abandonar** a pessoa idosa em **hospital** ou **instituição**, ou **não prover suas necessidades básicas** quando obrigado: **detenção de 6 meses a 3 anos** e multa.",
+        "exemplos": [],
+        "macete": "Abandonou o idoso no hospital: art. 98.",
+        "atencao": "Deixar de prestar assistência à pessoa idosa em situação de iminente perigo é o art. 97."
+      },
+      "dica": "É um crime de detenção.",
+      "dicaBolso": "Abandono de idoso: detenção de 6 meses a 3 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.741/2003, art. 98 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o Estatuto da Pessoa Idosa, apropriar-se de ou desviar bens, proventos, pensão ou qualquer outro rendimento da pessoa idosa, dando-lhes aplicação diversa da de sua finalidade, configura crime com pena de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reclusão, de 1 (um) a 4 (quatro) anos, e multa."
+        },
+        {
+          "letra": "B",
+          "texto": "detenção, de 1 (um) a 6 (seis) meses."
+        },
+        {
+          "letra": "C",
+          "texto": "multa, apenas."
+        },
+        {
+          "letra": "D",
+          "texto": "reclusão, de 8 (oito) a 16 (dezesseis) anos."
+        },
+        {
+          "letra": "E",
+          "texto": "advertência verbal."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 102 do Estatuto pune apropriar-se de ou desviar bens, proventos, pensão ou qualquer outro rendimento da pessoa idosa, dando-lhes aplicação diversa da finalidade, com reclusão de 1 a 4 anos e multa.",
+      "aula": {
+        "titulo": "Apropriação de bens da pessoa idosa (art. 102)",
+        "texto": "**Desviar** ou **apropriar-se** de **bens, aposentadoria, pensão ou rendimentos** da pessoa idosa: **reclusão de 1 a 4 anos** e multa.",
+        "exemplos": [],
+        "macete": "Mexeu na aposentadoria do idoso: art. 102.",
+        "atencao": "Reter o cartão magnético da pessoa idosa para garantir dívida é crime específico (art. 104)."
+      },
+      "dica": "A pena é igual à do furto simples.",
+      "dicaBolso": "Desviar pensão do idoso: reclusão de 1 a 4 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.741/2003, arts. 102 e 104 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Estatuto da Pessoa Idosa, a garantia de prioridade compreende, entre outros:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "atendimento preferencial imediato e individualizado junto aos órgãos públicos e privados prestadores de serviços à população."
+        },
+        {
+          "letra": "B",
+          "texto": "isenção total de impostos para qualquer pessoa idosa."
+        },
+        {
+          "letra": "C",
+          "texto": "dispensa do voto e do serviço do júri a partir dos 60 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "atendimento preferencial apenas em bancos privados."
+        },
+        {
+          "letra": "E",
+          "texto": "aposentadoria automática aos 60 anos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 3º, § 1º, I, do Estatuto inclui na garantia de prioridade o atendimento preferencial imediato e individualizado junto aos órgãos públicos e privados prestadores de serviços à população. O § 2º dá prioridade especial aos maiores de 80 anos.",
+      "aula": {
+        "titulo": "Prioridade da pessoa idosa (art. 3º)",
+        "texto": "A prioridade inclui **atendimento preferencial imediato e individualizado**, **preferência nas políticas sociais**, **destinação privilegiada de recursos**, entre outros. **Maiores de 80 anos** têm **prioridade especial**.",
+        "exemplos": [],
+        "macete": "Idoso na frente; acima de 80, mais na frente ainda.",
+        "atencao": "O voto só é facultativo para maiores de 70 anos (CF, art. 14)."
+      },
+      "dica": "Procure o direito de atendimento preferencial.",
+      "dicaBolso": "Pessoa idosa: atendimento preferencial imediato e individualizado.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.741/2003, art. 3º, §§ 1º e 2º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Estatuto da Pessoa Idosa, discriminar pessoa idosa, impedindo ou dificultando seu acesso a operações bancárias, aos meios de transporte, ao direito de contratar ou por qualquer outro meio ou instrumento necessário ao exercício da cidadania, por motivo de idade, configura crime com pena de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reclusão, de 6 (seis) meses a 1 (um) ano, e multa."
+        },
+        {
+          "letra": "B",
+          "texto": "reclusão, de 4 (quatro) a 10 (dez) anos."
+        },
+        {
+          "letra": "C",
+          "texto": "detenção, de 15 dias a 1 mês."
+        },
+        {
+          "letra": "D",
+          "texto": "apenas multa administrativa."
+        },
+        {
+          "letra": "E",
+          "texto": "reclusão, de 2 (dois) a 12 (doze) anos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 96 do Estatuto pune a discriminação da pessoa idosa, por motivo de idade, no acesso a operações bancárias, transportes, contratos ou outros meios necessários à cidadania, com reclusão de 6 meses a 1 ano e multa. Na mesma pena incorre quem desdenha, humilha ou menospreza a pessoa idosa por qualquer motivo (§ 1º).",
+      "aula": {
+        "titulo": "Discriminação da pessoa idosa (art. 96)",
+        "texto": "**Discriminar** a pessoa idosa por **idade** (banco, transporte, contratos) ou **humilhá-la** e **menosprezá-la**: **reclusão de 6 meses a 1 ano** e multa.",
+        "exemplos": [],
+        "macete": "Discriminou ou humilhou o idoso: art. 96.",
+        "atencao": "A pena aumenta de 1/3 se a vítima estiver sob os cuidados ou responsabilidade do agente (§ 2º)."
+      },
+      "dica": "É uma pena baixa, mas de reclusão.",
+      "dicaBolso": "Discriminar pessoa idosa: reclusão de 6 meses a 1 ano.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.741/2003, art. 96 (planalto.gov.br).",
+      "dificuldade": 2
+    }
+  ]
+}

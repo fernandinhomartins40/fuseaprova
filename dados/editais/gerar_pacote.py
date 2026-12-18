@@ -142,20 +142,24 @@ def gerar(slug: str) -> None:
         f"/** D77: edital público de {orgao_curto} ({d['banca']}), conferido nos PDFs de dados/editais/{slug}/. */\n"
         f"export const EDITAL_PUBLICO_{X}: EditalPublico = {ts(edital)};\n",
         encoding='utf-8', newline='\n')
+    # D82: autorais.ts (à mão) traz as autorais e os temas do edital, quando existe.
+    autorais = (pasta / 'autorais.ts').exists()
     (pasta / 'pacote.ts').write_text(
         cab + "import { porCodigo } from '../montagem.js';\n"
         "import type { PacoteEdital } from '../pacote.js';\n"
         f"import {{ CARGOS_{X} }} from './cargos.js';\n"
-        f"import {{ EDITAL_PUBLICO_{X} }} from './editalPublico.js';\n\n"
+        f"import {{ EDITAL_PUBLICO_{X} }} from './editalPublico.js';\n"
+        + (f"import {{ ASSUNTOS_AUTORAIS_{X}, TEMAS_DO_EDITAL_{X} }} from './autorais.js';\n" if autorais else '')
+        + "\n"
         f"export const PACOTE_{X}_{d['ano']}: PacoteEdital = {{\n"
         f"  slug: '{d['slug']}',\n"
         f"  cargos: CARGOS_{X},\n"
         f"  areaDoCargo: porCodigo(CARGOS_{X}, 'area'),\n"
         f"  profissoesDoCargo: porCodigo(CARGOS_{X}, 'profissoes'),\n"
-        f"  assuntosAutorais: {{}},\n"
+        f"  assuntosAutorais: {f'ASSUNTOS_AUTORAIS_{X}' if autorais else '{}'},\n"
         f"  unidadeLeisLocais: {{\n    prefixo: '{pref}-',\n    chave: 'trilha:leis-{pref}',\n"
         f"    titulo: 'Leis de {cidade}',\n    area: 'administrativo',\n    ordem: 19,\n  }},\n"
-        f"  temasDoEdital: {{}},\n"
+        f"  temasDoEdital: {f'TEMAS_DO_EDITAL_{X}' if autorais else '{}'},\n"
         f"  bancasDoConcurso: ['{d['banca']}'],\n"
         f"  edital: EDITAL_PUBLICO_{X},\n}};\n",
         encoding='utf-8', newline='\n')

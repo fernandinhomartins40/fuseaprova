@@ -1,0 +1,579 @@
+{
+  "assunto": "aut-senges-flagrante-abuso",
+  "nome": "Prisão em flagrante (CPP, arts. 301 a 310) e Lei de Abuso de Autoridade",
+  "cargos": "todos",
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "De acordo com o Código de Processo Penal, quanto à prisão em flagrante:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "qualquer do povo deverá e as autoridades policiais e seus agentes poderão prender quem quer que seja encontrado em flagrante delito."
+        },
+        {
+          "letra": "B",
+          "texto": "qualquer do povo poderá e as autoridades policiais e seus agentes deverão prender quem quer que seja encontrado em flagrante delito."
+        },
+        {
+          "letra": "C",
+          "texto": "somente o juiz pode prender em flagrante."
+        },
+        {
+          "letra": "D",
+          "texto": "apenas a polícia civil pode efetuar prisão em flagrante."
+        },
+        {
+          "letra": "E",
+          "texto": "o cidadão comum comete crime se prender alguém em flagrante."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 301 do CPP diz que qualquer do povo poderá e as autoridades policiais e seus agentes deverão prender quem quer que seja encontrado em flagrante delito. Para o particular é faculdade (flagrante facultativo); para a autoridade, dever (flagrante obrigatório).",
+      "aula": {
+        "titulo": "Quem pode prender em flagrante (art. 301)",
+        "texto": "**Qualquer do povo PODE** prender em flagrante (**facultativo**). **Autoridades policiais e seus agentes DEVEM** (**obrigatório**).",
+        "exemplos": [],
+        "macete": "Povo pode; polícia deve.",
+        "atencao": "As bancas trocam \"poderá\" e \"deverá\"; leia com atenção."
+      },
+      "dica": "Observe a troca entre poder e dever.",
+      "dicaBolso": "Povo pode; autoridade deve prender em flagrante.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código de Processo Penal (Decreto-Lei nº 3.689/1941), art. 301 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o art. 302 do Código de Processo Penal, considera-se em flagrante delito quem:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é encontrado, uma semana depois, em casa, sem qualquer objeto ligado ao crime."
+        },
+        {
+          "letra": "B",
+          "texto": "é perseguido, logo após, pela autoridade, pelo ofendido ou por qualquer pessoa, em situação que faça presumir ser autor da infração."
+        },
+        {
+          "letra": "C",
+          "texto": "confessa o crime um ano depois."
+        },
+        {
+          "letra": "D",
+          "texto": "é apontado por denúncia anônima, sem qualquer outro elemento."
+        },
+        {
+          "letra": "E",
+          "texto": "tem antecedentes criminais."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 302 considera em flagrante quem: I - está cometendo a infração; II - acaba de cometê-la; III - é perseguido, logo após, em situação que faça presumir ser autor (flagrante impróprio); IV - é encontrado, logo depois, com instrumentos, armas, objetos ou papéis que façam presumir ser ele o autor (flagrante presumido).",
+      "aula": {
+        "titulo": "Espécies de flagrante (art. 302)",
+        "texto": "**Próprio**: está cometendo ou **acaba de cometer**. **Impróprio**: **perseguido logo após**. **Presumido**: **encontrado logo depois** com objetos que façam presumir a autoria.",
+        "exemplos": [],
+        "macete": "Cometendo, acabou, perseguido, encontrado.",
+        "atencao": "Denúncia anônima sozinha não gera flagrante."
+      },
+      "dica": "A perseguição precisa começar logo após o crime.",
+      "dicaBolso": "Perseguido logo após o crime: flagrante impróprio.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código de Processo Penal, art. 302 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Código de Processo Penal, nas infrações permanentes, como o sequestro, entende-se o agente em flagrante delito:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas no primeiro dia da infração."
+        },
+        {
+          "letra": "B",
+          "texto": "enquanto não cessar a permanência."
+        },
+        {
+          "letra": "C",
+          "texto": "somente após a libertação da vítima."
+        },
+        {
+          "letra": "D",
+          "texto": "apenas se houver mandado judicial."
+        },
+        {
+          "letra": "E",
+          "texto": "nunca, pois o crime permanente não admite flagrante."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 303 do CPP diz que, nas infrações permanentes, entende-se o agente em flagrante delito enquanto não cessar a permanência. No sequestro, a prisão em flagrante é possível durante todo o tempo em que a vítima estiver privada da liberdade.",
+      "aula": {
+        "titulo": "Crime permanente (art. 303)",
+        "texto": "No **crime permanente** (sequestro, cárcere privado, ocultação de cadáver, depósito de droga), o flagrante dura **enquanto não cessar a permanência**.",
+        "exemplos": [],
+        "macete": "Enquanto durar o crime, dura o flagrante.",
+        "atencao": "Isso permite o ingresso em casa a qualquer hora enquanto o crime permanente acontece."
+      },
+      "dica": "O crime continua acontecendo.",
+      "dicaBolso": "Crime permanente: flagrante enquanto durar a permanência.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código de Processo Penal, art. 303 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Código de Processo Penal, dentro de 24 (vinte e quatro) horas após a realização da prisão, será entregue ao preso, mediante recibo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o mandado de prisão preventiva."
+        },
+        {
+          "letra": "B",
+          "texto": "a nota de culpa, assinada pela autoridade, com o motivo da prisão, o nome do condutor e os das testemunhas."
+        },
+        {
+          "letra": "C",
+          "texto": "a sentença condenatória."
+        },
+        {
+          "letra": "D",
+          "texto": "o boletim de ocorrência sem assinatura."
+        },
+        {
+          "letra": "E",
+          "texto": "a denúncia do Ministério Público."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 306, § 2º, do CPP determina que, no prazo de 24 horas, será entregue ao preso, mediante recibo, a nota de culpa, assinada pela autoridade, com o motivo da prisão, o nome do condutor e os das testemunhas. No mesmo prazo, o auto é encaminhado ao juiz (§ 1º).",
+      "aula": {
+        "titulo": "Comunicações da prisão em flagrante (art. 306)",
+        "texto": "A prisão e o local são comunicados **imediatamente** ao **juiz**, ao **Ministério Público** e à **família** do preso. Em até **24 horas**: o **auto** vai ao juiz (e à Defensoria, se não houver advogado) e o preso recebe a **nota de culpa**.",
+        "exemplos": [],
+        "macete": "Imediatamente: comunicar. Em 24 horas: auto ao juiz e nota de culpa ao preso.",
+        "atencao": "A nota de culpa traz motivo, condutor e testemunhas."
+      },
+      "dica": "O documento informa ao preso por que foi preso.",
+      "dicaBolso": "Nota de culpa ao preso: em até 24 horas.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código de Processo Penal, art. 306, §§ 1º e 2º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o art. 310 do Código de Processo Penal, após receber o auto de prisão em flagrante, no prazo máximo de até 24 horas após a realização da prisão, o juiz deverá promover audiência de custódia e, fundamentadamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas homologar a prisão, sem outra opção."
+        },
+        {
+          "letra": "B",
+          "texto": "relaxar a prisão ilegal; ou converter a prisão em flagrante em preventiva, quando presentes os requisitos e se revelarem inadequadas ou insuficientes as medidas cautelares diversas; ou conceder liberdade provisória, com ou sem fiança."
+        },
+        {
+          "letra": "C",
+          "texto": "condenar o preso imediatamente."
+        },
+        {
+          "letra": "D",
+          "texto": "encaminhar o preso à guarda municipal para custódia."
+        },
+        {
+          "letra": "E",
+          "texto": "aguardar 30 dias para decidir."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 310 do CPP determina que o juiz promova a audiência de custódia em até 24 horas, com a presença do acusado, de seu advogado ou defensor público e do Ministério Público, e decida: relaxar a prisão ilegal, converter em preventiva ou conceder liberdade provisória.",
+      "aula": {
+        "titulo": "Audiência de custódia (art. 310)",
+        "texto": "Em até **24 horas**, o juiz faz a **audiência de custódia** e: **relaxa** a prisão ilegal, **converte em preventiva** (se cabível e se outras cautelares forem insuficientes) ou concede **liberdade provisória**, com ou sem fiança.",
+        "exemplos": [],
+        "macete": "Relaxa, converte ou solta (liberdade provisória).",
+        "atencao": "Se o agente agiu em excludente de ilicitude, o juiz pode conceder liberdade provisória mediante termo de comparecimento (§ 1º)."
+      },
+      "dica": "São três decisões possíveis.",
+      "dicaBolso": "Custódia em 24 horas: relaxar, converter ou conceder liberdade.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código de Processo Penal, art. 310 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código de Processo Penal, quando o fato for praticado em presença da autoridade, ou contra esta, no exercício de suas funções:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "não poderá haver prisão em flagrante."
+        },
+        {
+          "letra": "B",
+          "texto": "constarão do auto a narração deste fato, a voz de prisão, as declarações que fizer o preso e os depoimentos das testemunhas, sendo tudo assinado pela autoridade, pelo preso e pelas testemunhas e remetido imediatamente ao juiz."
+        },
+        {
+          "letra": "C",
+          "texto": "o auto será lavrado somente pelo Ministério Público."
+        },
+        {
+          "letra": "D",
+          "texto": "a autoridade deve se declarar suspeita e liberar o preso."
+        },
+        {
+          "letra": "E",
+          "texto": "o preso deverá ser levado diretamente ao presídio, sem auto."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 307 do CPP prevê que, se o fato for praticado em presença da autoridade ou contra ela, constarão do auto a narração do fato, a voz de prisão, as declarações do preso e os depoimentos das testemunhas, tudo assinado e remetido imediatamente ao juiz.",
+      "aula": {
+        "titulo": "Crime na presença da autoridade (art. 307)",
+        "texto": "Se o crime ocorre **na presença da autoridade** ou **contra ela**, o auto narra o fato, a **voz de prisão**, as declarações do preso e os depoimentos, com assinaturas, e segue **imediatamente ao juiz**.",
+        "exemplos": [],
+        "macete": "Crime diante da autoridade: auto com voz de prisão.",
+        "atencao": "Na falta de autoridade no lugar, o preso vai à do lugar mais próximo (art. 308)."
+      },
+      "dica": "O auto registra também a voz de prisão.",
+      "dicaBolso": "Crime na presença da autoridade: auto com voz de prisão.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código de Processo Penal, arts. 307 e 308 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com a Lei nº 13.869/2019 (Lei de Abuso de Autoridade), as condutas descritas na lei constituem crime de abuso de autoridade quando praticadas pelo agente com a finalidade específica de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "cumprir estritamente a lei."
+        },
+        {
+          "letra": "B",
+          "texto": "prejudicar outrem ou beneficiar a si mesmo ou a terceiro, ou, ainda, por mero capricho ou satisfação pessoal."
+        },
+        {
+          "letra": "C",
+          "texto": "interpretar a lei de forma diferente de outro órgão."
+        },
+        {
+          "letra": "D",
+          "texto": "proteger a vítima de crime."
+        },
+        {
+          "letra": "E",
+          "texto": "obedecer ordem legal de superior."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 1º, § 1º, da Lei 13.869/2019 exige dolo específico: finalidade de prejudicar outrem ou beneficiar a si mesmo ou a terceiro, ou mero capricho ou satisfação pessoal. O § 2º diz que a divergência na interpretação de lei ou na avaliação de fatos e provas não configura abuso de autoridade.",
+      "aula": {
+        "titulo": "Dolo específico do abuso de autoridade",
+        "texto": "Só há abuso de autoridade com **finalidade específica**: **prejudicar** alguém, **beneficiar** a si ou a terceiro, ou agir por **capricho** ou **satisfação pessoal**. **Divergência de interpretação** da lei ou das provas **não** é abuso.",
+        "exemplos": [],
+        "macete": "Prejudicar, beneficiar, capricho ou satisfação pessoal.",
+        "atencao": "Não existe abuso de autoridade culposo."
+      },
+      "dica": "A lei exige uma intenção especial.",
+      "dicaBolso": "Abuso de autoridade exige finalidade específica.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.869/2019, art. 1º, §§ 1º e 2º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme a Lei nº 13.869/2019, é sujeito ativo do crime de abuso de autoridade:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "somente o servidor público efetivo."
+        },
+        {
+          "letra": "B",
+          "texto": "qualquer agente público, servidor ou não, da administração direta, indireta ou fundacional de qualquer dos Poderes da União, dos Estados, do Distrito Federal, dos Municípios e de Território."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas os membros do Poder Judiciário."
+        },
+        {
+          "letra": "D",
+          "texto": "somente policiais militares."
+        },
+        {
+          "letra": "E",
+          "texto": "apenas os agentes políticos eleitos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 2º da Lei 13.869/2019 diz que é sujeito ativo qualquer agente público, servidor ou não, da administração direta, indireta ou fundacional de qualquer dos Poderes de todos os entes, incluindo servidores públicos e militares, membros do Legislativo, do Executivo, do Judiciário, do MP e dos tribunais ou conselhos de contas.",
+      "aula": {
+        "titulo": "Quem comete abuso de autoridade (art. 2º)",
+        "texto": "**Qualquer agente público**, **servidor ou não**, de **qualquer Poder** e de **qualquer ente**. Inclui servidores, militares, parlamentares, juízes, membros do MP. O guarda municipal pode ser sujeito ativo.",
+        "exemplos": [],
+        "macete": "Agente público de qualquer Poder ou ente.",
+        "atencao": "Também é agente público quem exerce função pública transitoriamente ou sem remuneração (parágrafo único)."
+      },
+      "dica": "O conceito da lei é amplo.",
+      "dicaBolso": "Abuso de autoridade: qualquer agente público.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.869/2019, art. 2º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo a Lei nº 13.869/2019, os crimes de abuso de autoridade são de ação penal:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "privada, dependendo de queixa da vítima."
+        },
+        {
+          "letra": "B",
+          "texto": "pública condicionada à representação do ofendido."
+        },
+        {
+          "letra": "C",
+          "texto": "pública incondicionada, admitindo-se ação privada se a ação penal pública não for intentada no prazo legal."
+        },
+        {
+          "letra": "D",
+          "texto": "pública condicionada à requisição do Ministro da Justiça."
+        },
+        {
+          "letra": "E",
+          "texto": "privada personalíssima."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 3º da Lei 13.869/2019 diz que os crimes nela previstos são de ação penal pública incondicionada. Se a ação pública não for intentada no prazo legal, admite-se a ação privada subsidiária, com queixa em até 6 meses do esgotamento do prazo do MP.",
+      "aula": {
+        "titulo": "Ação penal no abuso de autoridade (art. 3º)",
+        "texto": "**Ação penal pública incondicionada**: o MP age sem depender de pedido da vítima. Se o MP **perder o prazo**, cabe **ação privada subsidiária da pública**.",
+        "exemplos": [],
+        "macete": "Incondicionada; se o MP dormir, a vítima pode agir.",
+        "atencao": "A ação subsidiária existe só se o MP ficar inerte."
+      },
+      "dica": "O MP não precisa de autorização da vítima.",
+      "dicaBolso": "Abuso de autoridade: ação pública incondicionada.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.869/2019, art. 3º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme a Lei nº 13.869/2019, os efeitos da condenação consistentes na inabilitação para o exercício de cargo, mandato ou função pública, pelo período de 1 a 5 anos, e na perda do cargo, do mandato ou da função pública:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "são automáticos em qualquer condenação."
+        },
+        {
+          "letra": "B",
+          "texto": "são condicionados à ocorrência de reincidência em crime de abuso de autoridade e não são automáticos, devendo ser declarados motivadamente na sentença."
+        },
+        {
+          "letra": "C",
+          "texto": "nunca podem ser aplicados."
+        },
+        {
+          "letra": "D",
+          "texto": "dependem apenas de decisão administrativa do chefe do órgão."
+        },
+        {
+          "letra": "E",
+          "texto": "aplicam-se somente aos militares."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 4º prevê como efeitos da condenação a obrigação de indenizar, a inabilitação por 1 a 5 anos e a perda do cargo. O parágrafo único diz que a inabilitação e a perda do cargo dependem de reincidência em crime de abuso de autoridade e não são automáticas, devendo ser declaradas motivadamente na sentença.",
+      "aula": {
+        "titulo": "Efeitos da condenação (art. 4º)",
+        "texto": "Efeitos: **indenizar** o dano; **inabilitação** de **1 a 5 anos**; **perda do cargo**. Os dois últimos exigem **reincidência** em abuso de autoridade e **declaração motivada** na sentença.",
+        "exemplos": [],
+        "macete": "Perder o cargo: só na reincidência e com motivação.",
+        "atencao": "A obrigação de indenizar não exige reincidência."
+      },
+      "dica": "A perda do cargo não é automática.",
+      "dicaBolso": "Perda do cargo por abuso: exige reincidência e motivação.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.869/2019, art. 4º (planalto.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "De acordo com a Lei nº 13.869/2019, constitui crime de abuso de autoridade constranger o preso ou o detento, mediante violência, grave ameaça ou redução de sua capacidade de resistência, a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "assinar o recibo da nota de culpa."
+        },
+        {
+          "letra": "B",
+          "texto": "exibir-se ou ter seu corpo ou parte dele exibido à curiosidade pública."
+        },
+        {
+          "letra": "C",
+          "texto": "informar seu nome completo."
+        },
+        {
+          "letra": "D",
+          "texto": "receber visita de advogado."
+        },
+        {
+          "letra": "E",
+          "texto": "passar por exame de corpo de delito previsto em lei."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 13, I, da Lei 13.869/2019 pune constranger o preso, mediante violência, grave ameaça ou redução da capacidade de resistência, a exibir-se ou ter seu corpo exibido à curiosidade pública. Também pune submetê-lo a situação vexatória não autorizada em lei e produzir prova contra si ou contra terceiro. Pena: detenção de 1 a 4 anos e multa.",
+      "aula": {
+        "titulo": "Exposição do preso (art. 13)",
+        "texto": "É crime constranger o preso a: **exibir-se à curiosidade pública**, sofrer **vexame ou constrangimento não autorizado em lei** ou **produzir prova contra si**. Pena: **detenção de 1 a 4 anos** e multa, sem prejuízo da pena da violência.",
+        "exemplos": [],
+        "macete": "Preso não é vitrine.",
+        "atencao": "Exame de corpo de delito previsto em lei não é constrangimento ilegal."
+      },
+      "dica": "Pense na exposição do preso à mídia ou ao público.",
+      "dicaBolso": "Expor preso à curiosidade pública: abuso de autoridade.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.869/2019, art. 13 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo a Lei nº 13.869/2019, deixar de identificar-se ou identificar-se falsamente ao preso por ocasião de sua captura, ou quando deva fazê-lo durante sua detenção ou prisão, configura crime de abuso de autoridade com pena de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "detenção, de 6 (seis) meses a 2 (dois) anos, e multa."
+        },
+        {
+          "letra": "B",
+          "texto": "reclusão, de 4 (quatro) a 8 (oito) anos."
+        },
+        {
+          "letra": "C",
+          "texto": "detenção, de 1 (um) a 4 (quatro) anos, e multa."
+        },
+        {
+          "letra": "D",
+          "texto": "reclusão, de 2 (dois) a 12 (doze) anos."
+        },
+        {
+          "letra": "E",
+          "texto": "apenas advertência."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 16 da Lei 13.869/2019 pune quem deixa de identificar-se ou se identifica falsamente ao preso na captura ou durante a detenção, com detenção de 6 meses a 2 anos e multa. O dispositivo concretiza o direito constitucional do preso de saber quem o prendeu (CF, art. 5º, LXIV).",
+      "aula": {
+        "titulo": "Identificação ao preso (art. 16)",
+        "texto": "O agente deve **se identificar ao preso**. Não se identificar ou **se identificar falsamente** é crime: **detenção de 6 meses a 2 anos** e multa. Base: **CF, art. 5º, LXIV**.",
+        "exemplos": [],
+        "macete": "Prendeu? Diga quem é.",
+        "atencao": "As penas da lei variam entre 6 meses a 2 anos e 1 a 4 anos, conforme o crime."
+      },
+      "dica": "É uma das penas menores da lei.",
+      "dicaBolso": "Não se identificar ao preso: detenção de 6 meses a 2 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.869/2019, art. 16; Constituição Federal, art. 5º, LXIV (planalto.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Conforme a Lei nº 13.869/2019, NÃO há crime de abuso de autoridade, no caso de invasão de imóvel alheio (art. 22), quando o ingresso for:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "realizado à noite, para cumprir mandado de busca."
+        },
+        {
+          "letra": "B",
+          "texto": "para prestar socorro, ou quando houver fundados indícios que indiquem a necessidade do ingresso em razão de situação de flagrante delito ou de desastre."
+        },
+        {
+          "letra": "C",
+          "texto": "motivado por simples curiosidade do agente."
+        },
+        {
+          "letra": "D",
+          "texto": "feito para intimidar o morador."
+        },
+        {
+          "letra": "E",
+          "texto": "realizado sem qualquer motivo."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 22 pune invadir ou adentrar imóvel alheio clandestina ou astuciosamente, ou à revelia da vontade do ocupante, sem determinação judicial ou fora das condições legais. O § 2º diz que não haverá crime se o ingresso for para prestar socorro, ou se houver fundados indícios de flagrante delito ou de desastre. O § 1º, III, pune cumprir mandado de busca domiciliar após as 21h ou antes das 5h.",
+      "aula": {
+        "titulo": "Invasão de domicílio por agente (art. 22)",
+        "texto": "É abuso **entrar em imóvel alheio** sem ordem judicial ou fora das condições legais. **Não há crime**: para **prestar socorro** ou com **fundados indícios** de **flagrante** ou **desastre**. Mandado de busca cumprido **após 21h ou antes das 5h** é crime.",
+        "exemplos": [],
+        "macete": "Mandado de busca: entre 5h e 21h.",
+        "atencao": "A lei usa horário fixo (21h e 5h) para o cumprimento do mandado."
+      },
+      "dica": "Compare com as exceções do art. 5º, XI, da CF.",
+      "dicaBolso": "Busca domiciliar só entre 5h e 21h.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.869/2019, art. 22, §§ 1º e 2º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com a Lei nº 13.869/2019, submeter o preso a interrogatório policial durante o período de repouso noturno é crime, salvo se:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o preso for reincidente."
+        },
+        {
+          "letra": "B",
+          "texto": "capturado em flagrante delito ou se ele, devidamente assistido, consentir em prestar declarações."
+        },
+        {
+          "letra": "C",
+          "texto": "o delegado estiver de plantão."
+        },
+        {
+          "letra": "D",
+          "texto": "o crime for de menor potencial ofensivo."
+        },
+        {
+          "letra": "E",
+          "texto": "o interrogatório durar menos de uma hora."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 18 pune submeter o preso a interrogatório policial durante o repouso noturno, salvo se capturado em flagrante delito ou se ele, devidamente assistido, consentir em prestar declarações. Pena: detenção de 1 a 4 anos e multa.",
+      "aula": {
+        "titulo": "Interrogatório noturno (art. 18)",
+        "texto": "Interrogar o preso **durante o repouso noturno** é abuso de autoridade, **salvo**: preso **em flagrante** ou que, **devidamente assistido**, **consentir** em falar.",
+        "exemplos": [],
+        "macete": "Noite é para descanso do preso, salvo flagrante ou consentimento assistido.",
+        "atencao": "O consentimento precisa ser com assistência (de advogado)."
+      },
+      "dica": "São duas exceções.",
+      "dicaBolso": "Interrogatório noturno: só em flagrante ou com consentimento assistido.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.869/2019, art. 18 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme a Lei nº 13.869/2019, antecipar o responsável pelas investigações, por meio de comunicação, inclusive rede social, atribuição de culpa, antes de concluídas as apurações e formalizada a acusação, configura:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "conduta lícita, protegida pela liberdade de expressão."
+        },
+        {
+          "letra": "B",
+          "texto": "crime de abuso de autoridade, com pena de detenção de 6 meses a 2 anos e multa."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas infração disciplinar leve."
+        },
+        {
+          "letra": "D",
+          "texto": "crime de calúnia, exclusivamente."
+        },
+        {
+          "letra": "E",
+          "texto": "crime de prevaricação."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 38 da Lei 13.869/2019 pune o responsável pelas investigações que antecipa, por meio de comunicação, inclusive rede social, atribuição de culpa antes de concluídas as apurações e formalizada a acusação. Pena: detenção de 6 meses a 2 anos e multa.",
+      "aula": {
+        "titulo": "Culpa antecipada nas redes (art. 38)",
+        "texto": "O **responsável pela investigação** não pode **atribuir culpa publicamente** (imprensa ou **rede social**) **antes de concluir a apuração** e formalizar a acusação. Pena: **detenção de 6 meses a 2 anos** e multa.",
+        "exemplos": [],
+        "macete": "Investigação aberta, boca fechada sobre culpa.",
+        "atencao": "O dispositivo protege a presunção de inocência."
+      },
+      "dica": "A conduta fere a presunção de inocência.",
+      "dicaBolso": "Antecipar culpa em rede social: abuso de autoridade.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.869/2019, art. 38 (planalto.gov.br).",
+      "dificuldade": 2
+    }
+  ]
+}
