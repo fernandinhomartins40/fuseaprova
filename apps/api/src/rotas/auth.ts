@@ -23,6 +23,7 @@ import { encerrarAcessosVencidos } from '../servicos/concursos.js';
 import { conferirSenha, gerarHashSenha } from '../servicos/senhas.js';
 import { abrirSessao, encerrarSessao, encerrarSessoesDoUsuario, gerarToken } from '../servicos/sessoes.js';
 import { concursoAtivo, hmacCpf } from '../servicos/usuario.js';
+import { avisarVenda } from '../servicos/vendasPainel.js';
 
 const { usuarios, redefinicoesSenha, usuariosConcursos, registrosAcesso } = schema;
 
@@ -142,6 +143,19 @@ export function rotasAuth(r: Registrador): void {
         .onConflictDoNothing();
     }
     await iniciarSessao(deps, req, reply, novo.id, agora, { evento: 'cadastro' });
+    // D84: a central de vendas do painel avisa o Meta (sem esperar: nunca atrasa o cadastro).
+    void avisarVenda(deps.config.campanhas, deps.log, {
+      evento: 'cadastro',
+      event_id: `cadastro-${novo.id}`,
+      cliente_id: novo.id,
+      email: novo.email,
+      telefone: novo.celular,
+      url: `${deps.config.appUrl}/cadastro`,
+      ip: req.ip,
+      navegador: req.headers['user-agent']?.slice(0, 300),
+      fbc: corpo.origem?.fbc,
+      campanha: corpo.origem?.campanha,
+    });
     reply.status(201);
     return respostaSessao(novo, agora);
   });
