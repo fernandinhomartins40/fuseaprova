@@ -20,4 +20,4 @@ Conferido em 18/12/2026 nas fontes oficiais abaixo (município e UF conferidos n
 - `edital-01-2026.pdf`: edital-01-2026
 
 ## Observações
-20 cargos, 44 vagas imediatas + cadastro de reserva (21 de Atendente de Creche). Inscrições até 22/12/2026; prova objetiva em 31/01/2027. O Processo Seletivo Público 01/2026, publicado junto, não entrou.
+20 cargos, 45 vagas imediatas + cadastro de reserva (21 de Atendente de Creche). Inscrições até 22/12/2026; prova objetiva em 31/01/2027. O Processo Seletivo Público 01/2026, publicado junto, não entrou.
