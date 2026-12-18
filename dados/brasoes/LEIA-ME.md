@@ -25,3 +25,4 @@ No servidor, cada arquivo vai para `ARQUIVOS_DIR/brasoes/` com o mesmo nome. O n
 | pareci-novo-rs.png | Pareci Novo-RS | Wikimedia Commons, "BrasaoPareci Novo.png" (autor: Município de Pareci Novo), PNG de 351 px | Domínio público |
 | santana-do-acarau-ce.png | Santana do Acaraú-CE | Wikimedia Commons, "Blazono de Santana do Acaraú.png" (origem: site da prefeitura), PNG de 400 px | Domínio público |
 | gurjao-pb.png | Gurjão-PB | Wikimedia Commons, "Brasão de Gurjão (PB).png", PNG de 960 px | Domínio público |
+| piratini-rs.png | Piratini-RS | Wikimedia Commons, "Piratini-Brasão.jpg" (autor: Prefeitura Municipal de Piratini), convertido para PNG de 960 px | Domínio público |

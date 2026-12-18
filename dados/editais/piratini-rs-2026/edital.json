@@ -1,0 +1,223 @@
+{
+  "slug": "piratini-rs-2026",
+  "pasta": "piratini2026",
+  "constante": "PIRATINI",
+  "municipio": "Piratini",
+  "uf": "RS",
+  "ano": 2026,
+  "banca": "Objetiva",
+  "dataProva": "2027-02-21",
+  "cadastroReserva": false,
+  "orgao": "Prefeitura Municipal de Piratini",
+  "numero": "Concurso Público nº 001/2026 (cargo de Mecânico, Edital nº 005/2026)",
+  "publicacao": "2026-11-09",
+  "regime": "Estatutário (preâmbulo).",
+  "validade": "Até 02 anos da publicação da homologação final, prorrogável uma vez por igual prazo (item 9.2).",
+  "links": [
+    {
+      "titulo": "Página do concurso no Instituto Objetiva",
+      "url": "https://objetivas.selecao.net.br/informacoes/2638/"
+    },
+    {
+      "titulo": "Edital nº 001/2026 - Edital de Abertura das Inscrições (atualizado)",
+      "url": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2638/anexos/a826dafb-2374-4f7e-be09-e350d68b7a6d.pdf"
+    },
+    {
+      "titulo": "Edital nº 005/2026 - alterações e novo cronograma para Mecânico",
+      "url": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2638/anexos/5b9cab34-9dd0-4799-9017-9d65fc1da66d.pdf"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-11-30",
+      "texto": "Divulgação dos ajustes do cargo"
+    },
+    {
+      "inicio": "2026-12-04",
+      "texto": "Período para solicitação de devolução da taxa de inscrição – Das 11h do primeiro dia até às 11h do último dia",
+      "fim": "2026-12-11"
+    },
+    {
+      "inicio": "2026-12-14",
+      "texto": "Abertura do novo período para solicitação de inscrição – Às 13h"
+    },
+    {
+      "inicio": "2026-12-14",
+      "texto": "Novo período para os interessados em obter o benefício, realizarem sua inscrição e solicitarem isenção – Das 13h do primeiro dia até às 13h do último dia",
+      "fim": "2026-12-16"
+    },
+    {
+      "inicio": "2026-12-18",
+      "texto": "Resultado preliminar das solicitações de isenção do novo período e demais disposições"
+    },
+    {
+      "inicio": "2026-12-21",
+      "texto": "Interposição de recursos – De 00h01min do primeiro dia até às 23h59min do último dia",
+      "fim": "2026-12-23"
+    },
+    {
+      "inicio": "2026-12-28",
+      "texto": "Resultado definitivo das solicitações de isenção do novo período, após fase recursal, e demais disposições"
+    },
+    {
+      "inicio": "2026-12-29",
+      "texto": "Encerramento do novo período para solicitação de inscrição – Às 13h"
+    },
+    {
+      "inicio": "2027-01-15",
+      "texto": "Homologação preliminar das inscrições e demais disposições"
+    },
+    {
+      "inicio": "2027-01-18",
+      "texto": "Interposição de recursos – De 00h01min do primeiro dia até às 23h59min do último dia",
+      "fim": "2027-01-20"
+    },
+    {
+      "inicio": "2027-01-29",
+      "texto": "Homologação definitiva das inscrições, após fase recursal, convocação para a prova objetiva, com data, local e horário, e demais disposições"
+    },
+    {
+      "inicio": "2027-02-21",
+      "texto": "Aplicação da prova objetiva"
+    },
+    {
+      "inicio": "2027-02-22",
+      "texto": "Divulgação do gabarito preliminar – A partir das 14h, no Painel de Publicações do Poder Executivo de Piratini/RS e nos sites www.prefeiturapiratini.rs.gov.br e www.objetivas.com.br"
+    },
+    {
+      "inicio": "2027-02-23",
+      "texto": "Interposição de recursos e vista online da prova padrão – De 00h01min do primeiro dia até às 23h59min do último dia",
+      "fim": "2027-02-25"
+    },
+    {
+      "inicio": "2027-03-05",
+      "texto": "Divulgação do gabarito definitivo, após a fase recursal, resultado preliminar da prova objetiva e demais disposições"
+    },
+    {
+      "inicio": "2027-03-08",
+      "texto": "Interposição de recursos e vista digitalizada do cartão de respostas – De 00h01min do primeiro dia até às 23h59min do último dia",
+      "fim": "2027-03-10"
+    },
+    {
+      "inicio": "2027-03-12",
+      "texto": "Resultado definitivo da prova objetiva, após a fase recursal, e convocação para a prova prática"
+    },
+    {
+      "inicio": "2027-03-21",
+      "texto": "Aplicação da prova prática"
+    },
+    {
+      "inicio": "2027-03-29",
+      "texto": "Resultado preliminar da prova prática"
+    },
+    {
+      "inicio": "2027-03-30",
+      "texto": "Interposição de recursos e vista online das provas – De 00h01min do primeiro dia até às 23h59min do último dia",
+      "fim": "2027-04-01"
+    },
+    {
+      "inicio": "2027-04-07",
+      "texto": "Resultado definitivo da prova prática, após a fase recursal, e demais disposições"
+    },
+    {
+      "inicio": "2027-04-07",
+      "texto": "Divulga a realização do sorteio de desempate"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-12-14",
+    "fim": "2026-12-29"
+  },
+  "provas": [
+    {
+      "nivel": "fundamental",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 8,
+          "valor": 3.0,
+          "total": 24.0
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 8,
+          "valor": 3.0,
+          "total": 24.0
+        },
+        {
+          "nome": "Legislação e Conhecimentos Gerais",
+          "questoes": 6,
+          "valor": 2.0,
+          "total": 12.0
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 8,
+          "valor": 5.0,
+          "total": 40.0
+        }
+      ]
+    }
+  ],
+  "notaMinima": "60% ou mais na nota final da prova objetiva, sem zerar nenhuma disciplina (item 6.2.2), mais a prova prática.",
+  "retificacoes": [
+    {
+      "data": "2026-11-10",
+      "titulo": "Edital nº 002/2026",
+      "resumo": "Turnos de aplicação da prova objetiva por cargo.",
+      "url": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2638/anexos/b7352c88-f9ad-481d-983a-70951daebb9e.pdf"
+    },
+    {
+      "data": "2026-11-17",
+      "titulo": "Edital nº 003/2026",
+      "resumo": "Resultado preliminar das isenções e distribuição das vagas sorteadas de Motorista e Professor de Educação Infantil.",
+      "url": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2638/anexos/f6d0b297-a31c-4781-8369-3dcc56a527cf.pdf"
+    },
+    {
+      "data": "2026-11-30",
+      "titulo": "Edital nº 005/2026",
+      "resumo": "Inclui prova prática para Mecânico, reabre inscrições do cargo (14 a 29/12/2026) e passa a prova objetiva dele para 21/02/2027.",
+      "url": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2638/anexos/5b9cab34-9dd0-4799-9017-9d65fc1da66d.pdf"
+    },
+    {
+      "data": "2026-12-11",
+      "titulo": "Edital nº 007/2026",
+      "resumo": "Convocação para a prova objetiva de 20/12/2026 (todos os cargos, exceto Mecânico).",
+      "url": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2638/anexos/046b7f57-7a08-40f7-90f5-e076ab5b7b81.pdf"
+    }
+  ],
+  "cargos": [
+    {
+      "codigo": 1,
+      "nome": "Mecânico",
+      "nivel": "fundamental",
+      "vagas": 2,
+      "vagasTexto": "02",
+      "salario": "R$ 3.479,49",
+      "carga": "44h",
+      "taxa": "R$ 116,05",
+      "requisitos": [
+        "Alfabetizado"
+      ],
+      "especificos": "1. Mecânica de veículos leves, pesados, máquinas e equipamentos: Funcionamento de motores a gasolina e diesel. Principais componentes dos motores e suas funções. Identificação de defeitos mecânicos e procedimentos básicos de manutenção e reparação. Desmontagem, montagem, Pág. 44 de 56 limpeza, ajuste e substituição de peças e componentes mecânicos. 2. Sistemas mecânicos de veículos e máquinas: Sistemas de alimentação de combustível, lubrificação, arrefecimento, transmissão, embreagem, direção, suspensão e freios. Funcionamento, inspeção, manutenção e reparos básicos. Caixas de câmbio, diferenciais, eixos, rolamentos, mancais, pistões, anéis e válvulas. 3. Noções básicas de sistemas elétricos de veículos e máquinas: Baterias, motores de partida, alternadores, geradores, distribuidores e sistemas de ignição. Identificação de falhas e procedimentos simples de manutenção. 4. Manutenção preventiva e corretiva de automóveis, caminhões, tratores, máquinas e equipamentos: Inspeção das condições de funcionamento. Verificação de níveis de óleo, água e demais fluidos. Troca de óleo, filtros, correias, mangueiras e componentes sujeitos a desgaste. Identificação de ruídos, vazamentos e falhas de funcionamento. 5. Ferramentas, equipamentos e materiais utilizados em oficinas mecânicas: Identificação, finalidade, utilização correta, limpeza, conservação e armazenamento. Utilização básica de chaves, alicates, macacos hidráulicos, equipamentos de elevação, esmerilhadeiras e instrumentos simples de medição. 6. Noções de soldagem: Reparação, adaptação e recuperação de peças e acessórios mecânicos. Procedimentos básicos de corte, ajuste, montagem e fixação de peças. 7. Manutenção de máquinas e equipamentos utilizados em serviços públicos: Tratores, compressores, bombas e equipamentos similares. Identificação de problemas de funcionamento e execução de reparos simples. 8. Procedimentos de atendimento a veículos com defeitos mecânicos: Identificação de falhas e realização de reparos emergenciais. Noções de remoção e guincho de veículos. Verificação e testes de funcionamento após a realização de consertos. 9. Segurança no Trabalho: prevenção de acidentes e aspectos gerais da segurança individual e coletivas. 10. Ambiente de trabalho: Organização. Destinação e descarte de resíduos. 11. Relações Humanas no Trabalho: Comunicação, relacionamento interpessoal, comportamento individual e em grupo, normas de conduta no ambiente de trabalho, trabalho em equipe e atendimento ao público.",
+      "area": "operacional",
+      "profissoes": [
+        "mecanico"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "Incluída pelo Edital nº 005/2026, prevista para 21/03/2027."
+        }
+      ]
+    }
+  ],
+  "comuns": {
+    "fundamental": {
+      "Língua Portuguesa": "1. Textos: Leitura, compreensão e interpretação de textos. Vocabulário: significado e substituição contextual. Mecanismos básicos de coesão e coerência textual: uso de conectores e recursos de referenciação. Tipos e gêneros textuais mais frequentes no cotidiano. 2. Fono-ortografia: Relação entre letras e sons (fonema x grafema) no português. Estrutura, divisão e classificação silábica. Processos fonológicos básicos (encontros vocálicos, encontros consonantais, dígrafos). 3. Morfossintaxe: Reconhecimento e uso básico de classes de palavras: substantivos, adjetivos, Pág. 37 de 56 verbos, artigos e pronomes pessoais. Formação de palavras: prefixos e sufixos. Singular e plural. Masculino e feminino. Aumentativo e diminutivo. Flexão verbal: pessoas, número e tempos verbais (presente, pretérito e futuro do indicativo; imperativo). 4. Sintaxe: Construção de frases simples (sujeito e predicado). Identificação do sujeito e do verbo em frases. Uso básico da pontuação: ponto final, ponto de interrogação e ponto de exclamação. Uso da vírgula em enumerações simples. Sinalização de diálogos (travessão e verbos de dizer). 5. Semântica: Sinonímia e antonímia. Denotação e conotação em exemplos do cotidiano. Figuras de linguagem introdutórias: comparação, metáfora simples, personificação, onomatopeia, ironia. 6. Elementos Notacionais da Escrita: Ortografia oficial básica. Acentuação gráfica. Uso correto dos espaços em branco entre palavras. Escrita de frases respeitando a segmentação das palavras. MATEMÁTICA",
+      "Matemática": "1. Números e Conjuntos: Sistema de numeração decimal. Números ordinais e romanos. Números naturais, inteiros, decimais e fracionários: propriedades, representação na reta numérica, leitura, escrita, comparação, equivalência, ordenação, operações fundamentais (adição, subtração, multiplicação, divisão). Expressões numéricas simples. Agrupamentos usuais (dúzia, centena, milhar etc.). Numerais multiplicativos. Porcentagens simples, descontos e aumentos em situações do cotidiano. 2. Geometria e Medidas: Formas planas: quadrado, retângulo, triângulo, círculo. Sólidos: cubo, paralelepípedo, esfera, cilindro. Perímetro e área de figuras planas. Reconhecimento de formas e padrões. Medidas: comprimento, área, massa, tempo, capacidade, temperatura. Conversão de unidades e uso de sistemas de medida. Uso de instrumentos: régua, relógio, calendário, balança, termômetro. 3. Matemática Financeira: Sistema monetário brasileiro. Operações com dinheiro: contagem, troco, compra e venda. Comparação de preços, compras à vista e parceladas. Promoções descontos e acréscimos. Educação financeira básica. 4. Probabilidade e Estatística: Leitura e interpretação de dados em tabelas e gráficos. Média aritmética simples. Noções de acaso, certeza e Pág. 38 de 56 probabilidade simples. 5. Raciocínio Lógico e Resolução de Problemas: Estruturas lógicas: sequências, séries, padrões, analogias, relações e classificações. Identificação de padrões e regularidades. Resolução de problemas matemáticos em contextos diversos. CONHECIMENTOS GERAIS PARA ASSISTENTE SOCIAL; CONTADOR; ENFERMEIRO; FARMACÊUTICO; FISCAL TRIBUTÁRIO; MÉDICO; MÉDICO VETERINÁRIO; ODONTÓLOGO;",
+      "Legislação e Conhecimentos Gerais": "1. Tópicos relevantes e/ou atuais, suas inter-relações e vinculações históricas, nas áreas de: Segurança, transportes, política, economia, Pág. 39 de 56 sociedade, educação, saúde, cultura, tecnologia, energia, relações internacionais, meio ambiente, desenvolvimento sustentável e ecologia. 2. Serviço Público: Ética e serviço público. Segurança do trabalho, higiene e organização. 3. Normas Legais: - BRASIL. Constituição da República Federativa do Brasil. (Art. 1º a 69; Art. 76 a 92; Art. 101 e 102; Art. 127 a 129). - PIRATINI. Lei Orgânica do Município. - PIRATINI. Lei Municipal nº 424/2002. Regime Jurídico dos Servidores Públicos do Município. - CONHECIMENTOS ESPECÍFICOS"
+    }
+  }
+}
