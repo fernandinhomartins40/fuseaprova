@@ -1,0 +1,615 @@
+{
+  "assunto": "autoral-edu-ldb",
+  "nome": "LDB (Lei 9.394/1996)",
+  "cargos": [6, 7, 9, 10, 11, 12, 13, 14],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "De acordo com a Lei nº 9.394/1996 (LDB), o dever do Estado com a educação escolar pública será efetivado mediante a garantia de educação básica obrigatória e gratuita:",
+      "alternativas": [
+        "dos 6 aos 14 anos de idade, organizada em ensino fundamental e ensino médio.",
+        "dos 4 aos 17 anos de idade, organizada em pré-escola, ensino fundamental e ensino médio.",
+        "do nascimento aos 17 anos de idade, organizada em creche, pré-escola e ensino fundamental.",
+        "dos 4 aos 14 anos de idade, organizada em pré-escola e ensino fundamental.",
+        "dos 6 aos 17 anos de idade, organizada apenas em ensino fundamental e ensino médio."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 4º, I, da LDB garante educação básica obrigatória e gratuita dos 4 aos 17 anos, organizada em pré-escola, ensino fundamental e ensino médio. A creche (até 3 anos) é direito da criança, mas não é etapa obrigatória; por isso as alternativas que começam no nascimento ou que deixam de fora a pré-escola ou o ensino médio estão erradas.",
+      "aula": {
+        "titulo": "Educação obrigatória: dos 4 aos 17 anos",
+        "texto": "A LDB (art. 4º, I) torna **obrigatória e gratuita** a educação básica dos **4 aos 17 anos**: **pré-escola**, **ensino fundamental** e **ensino médio**. A **creche** (0 a 3 anos) é oferta gratuita garantida (art. 4º, II), mas não obrigatória para a família.",
+        "exemplos": ["Criança de 4 anos: matrícula obrigatória na pré-escola (art. 6º).", "Jovem de 16 anos: ainda está na faixa obrigatória."],
+        "macete": "4 a 17: começa na pré-escola e termina no fim do ensino médio.",
+        "atencao": "Creche é direito, não obrigação da família."
+      },
+      "dica": "Lembre a faixa 4–17 e as três etapas: pré-escola, fundamental e médio.",
+      "dicaBolso": "Obrigatória: 4 a 17 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 4º, I e II (texto compilado, planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2 (LDB)."
+    },
+    {
+      "enunciado": "Segundo a LDB, é dever dos pais ou responsáveis efetuar a matrícula das crianças na educação básica a partir dos:",
+      "alternativas": ["3 anos de idade.", "5 anos de idade.", "4 anos de idade.", "6 anos de idade.", "7 anos de idade."],
+      "gabarito": "C",
+      "explicacao": "O art. 6º da LDB determina que é dever dos pais ou responsáveis matricular as crianças na educação básica a partir dos 4 anos de idade, idade em que começa a pré-escola obrigatória. Seis anos é a idade de ingresso no ensino fundamental (art. 32), não o início da obrigação de matrícula.",
+      "aula": {
+        "titulo": "Matrícula obrigatória aos 4 anos",
+        "texto": "O **art. 6º** da LDB diz que os pais ou responsáveis devem matricular a criança na educação básica **a partir dos 4 anos**. O ECA reforça o dever dos pais de matricular os filhos (art. 55).",
+        "exemplos": ["Família que não matricula a criança de 5 anos descumpre a LDB e o ECA."],
+        "macete": "Matrícula obrigatória = começo da pré-escola = 4 anos.",
+        "atencao": "6 anos é a idade de entrada no ensino fundamental, não a da matrícula obrigatória."
+      },
+      "dica": "Não confunda a matrícula obrigatória (4 anos) com o início do fundamental (6 anos).",
+      "dicaBolso": "Matrícula: a partir dos 4 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 6º; Lei nº 8.069/1990 (ECA), art. 55 (planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "Conforme o art. 5º da LDB, o acesso à educação básica obrigatória é:",
+      "alternativas": [
+        "direito público subjetivo, que pode ser exigido do poder público por qualquer cidadão, associação comunitária, entidade de classe ou pelo Ministério Público.",
+        "faculdade do poder público, condicionada à existência de vagas na rede municipal.",
+        "direito exclusivo da família, que só ela pode reclamar judicialmente.",
+        "obrigação da iniciativa privada, com apoio supletivo do Estado.",
+        "direito difuso, sem possibilidade de exigência individual."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 5º da LDB define o acesso à educação básica obrigatória como direito público subjetivo: qualquer cidadão, grupo de cidadãos, associação comunitária, organização sindical, entidade de classe ou outra legalmente constituída e o Ministério Público podem acionar o poder público para exigi-lo. Não depende de vaga nem cabe só à família.",
+      "aula": {
+        "titulo": "Direito público subjetivo",
+        "texto": "Direito **público subjetivo** é aquele que a pessoa pode **exigir do Estado**, inclusive na Justiça. A LDB (art. 5º) e a CF (art. 208, §1º) dão essa força ao acesso ao ensino obrigatório. Podem acionar o poder público: **qualquer cidadão**, grupos, associações, sindicatos, entidades de classe e o **Ministério Público**.",
+        "exemplos": ["Pai que não consegue vaga na pré-escola pode ir à Justiça.", "O Ministério Público pode cobrar do município a oferta de vagas."],
+        "macete": "Subjetivo = o sujeito pode cobrar.",
+        "atencao": "A autoridade que não oferece o ensino obrigatório pode ser responsabilizada (CF, art. 208, §2º)."
+      },
+      "dica": "Direito público subjetivo = exigível do Estado por qualquer cidadão ou pelo MP.",
+      "dicaBolso": "Ensino obrigatório: direito público subjetivo.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 5º; CF/1988, art. 208, §§ 1º e 2º (planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "Sobre a organização da educação infantil na LDB, analise as afirmativas.\n\nI. A educação infantil é a primeira etapa da educação básica e tem como finalidade o desenvolvimento integral da criança de até 5 anos.\nII. A creche atende crianças de até 3 anos, e a pré-escola, crianças de 4 e 5 anos.\nIII. Na educação infantil, a avaliação é feita por acompanhamento e registro do desenvolvimento, com objetivo de promoção para o ensino fundamental.\nIV. A educação infantil complementa a ação da família e da comunidade.\n\nEstá correto o que se afirma em:",
+      "alternativas": ["I, II e IV, apenas.", "I e III, apenas.", "II, III e IV, apenas.", "I, II, III e IV.", "III e IV, apenas."],
+      "gabarito": "A",
+      "explicacao": "I e IV estão no art. 29 (primeira etapa, desenvolvimento integral até 5 anos, complementando a ação da família e da comunidade). II está no art. 30. A III está errada: o art. 31, I, diz que a avaliação se faz por acompanhamento e registro do desenvolvimento, SEM o objetivo de promoção, inclusive para o acesso ao ensino fundamental.",
+      "aula": {
+        "titulo": "Educação infantil na LDB (arts. 29 a 31)",
+        "texto": "**Art. 29:** primeira etapa da educação básica; desenvolvimento integral da criança **até 5 anos** (físico, psicológico, intelectual e social), complementando a família e a comunidade. **Art. 30:** **creche** até 3 anos; **pré-escola** 4 e 5 anos. **Art. 31:** avaliação por **acompanhamento e registro**, **sem objetivo de promoção**; 800 horas em 200 dias; 4 h (parcial) ou 7 h (integral); frequência mínima de **60%**.",
+        "exemplos": ["Não existe reprovação na educação infantil."],
+        "macete": "Educação infantil não reprova: registra.",
+        "atencao": "A frequência mínima da educação infantil é 60%; no fundamental e no médio é 75%."
+      },
+      "dica": "Desconfie de qualquer alternativa que fale em promoção ou retenção na educação infantil.",
+      "dicaBolso": "Ed. infantil: registro, sem promoção.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), arts. 29, 30 e 31 (planalto.gov.br). Edital de Sete Barras-SP 2026 (Professor Auxiliar: LDB arts. 29 a 32; PEB: Parte 2)."
+    },
+    {
+      "enunciado": "De acordo com o art. 31 da LDB, a educação infantil será organizada, entre outras regras, com controle de frequência pela instituição, exigida a frequência mínima de:",
+      "alternativas": ["50% do total de horas.", "75% do total de horas.", "80% do total de horas.", "60% do total de horas.", "70% do total de horas."],
+      "gabarito": "D",
+      "explicacao": "O art. 31, IV, da LDB exige frequência mínima de 60% do total de horas na educação infantil. Os 75% valem para a aprovação no ensino fundamental e no médio (art. 24, VI). Os demais percentuais não constam da lei.",
+      "aula": {
+        "titulo": "Regras do art. 31 da LDB",
+        "texto": "Na educação infantil: **carga mínima de 800 horas** em **200 dias** de trabalho educacional; **4 horas** diárias no turno parcial e **7 horas** na jornada integral; **frequência mínima de 60%**; e expedição de **documentação** que ateste o desenvolvimento e a aprendizagem da criança.",
+        "exemplos": ["Pré-escola em período parcial: no mínimo 4 horas por dia."],
+        "macete": "Infantil 60%, fundamental e médio 75%.",
+        "atencao": "A frequência na educação infantil não serve para reprovar: é controle da instituição."
+      },
+      "dica": "Guarde os números do art. 31: 800 h, 200 dias, 4 h/7 h, 60%.",
+      "dicaBolso": "Frequência ed. infantil: 60%.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 31, II a IV; art. 24, VI (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Segundo a LDB, o ensino fundamental obrigatório, gratuito na escola pública, tem duração de ____ anos e inicia-se aos ____ anos de idade.\n\nAssinale a alternativa que preenche correta e respectivamente as lacunas.",
+      "alternativas": ["8 / 7", "9 / 6", "9 / 7", "10 / 6", "8 / 6"],
+      "gabarito": "B",
+      "explicacao": "O art. 32 da LDB estabelece que o ensino fundamental obrigatório tem duração de 9 anos, é gratuito na escola pública e se inicia aos 6 anos de idade. O modelo de 8 anos com ingresso aos 7 foi substituído pela Lei nº 11.274/2006.",
+      "aula": {
+        "titulo": "Ensino fundamental de 9 anos",
+        "texto": "**Art. 32:** o ensino fundamental tem **9 anos**, começa aos **6 anos**, é obrigatório e gratuito na escola pública e visa à **formação básica do cidadão**: domínio da leitura, da escrita e do cálculo; compreensão do ambiente natural e social; formação de atitudes e valores; e fortalecimento dos vínculos de família e da solidariedade.",
+        "exemplos": ["Anos iniciais: 1º ao 5º ano.", "Anos finais: 6º ao 9º ano."],
+        "macete": "6 anos de idade, 9 anos de duração.",
+        "atencao": "O ensino fundamental é presencial; a educação a distância só como complemento ou em situação emergencial (art. 32, §4º)."
+      },
+      "dica": "9 anos de duração, começando aos 6.",
+      "dicaBolso": "Fundamental: 9 anos, a partir dos 6.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 32 (redação da Lei nº 11.274/2006) (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Assinale a alternativa INCORRETA sobre o ensino fundamental, de acordo com o art. 32 da LDB.",
+      "alternativas": [
+        "É facultado aos sistemas de ensino desdobrar o ensino fundamental em ciclos.",
+        "Os estabelecimentos que utilizam progressão regular por série podem adotar o regime de progressão continuada, sem prejuízo da avaliação do processo de ensino-aprendizagem.",
+        "O ensino fundamental regular será ministrado em língua portuguesa, assegurada às comunidades indígenas a utilização de suas línguas maternas e processos próprios de aprendizagem.",
+        "O ensino fundamental será presencial, sendo o ensino a distância utilizado como complementação da aprendizagem ou em situações emergenciais.",
+        "O ensino fundamental poderá ser oferecido integralmente a distância, a critério de cada escola, desde que garantidas 800 horas anuais."
+      ],
+      "gabarito": "E",
+      "explicacao": "A alternativa E contraria o art. 32, §4º: o ensino fundamental é presencial, e a educação a distância serve apenas como complementação ou em situações emergenciais. As demais reproduzem os §§ 1º (ciclos), 2º (progressão continuada) e 3º (língua portuguesa e línguas indígenas) do art. 32.",
+      "aula": {
+        "titulo": "Parágrafos do art. 32",
+        "texto": "**§1º** ciclos (faculdade dos sistemas). **§2º** progressão continuada, sem prejuízo da avaliação. **§3º** ensino em **língua portuguesa**, com as **línguas maternas** asseguradas às comunidades indígenas. **§4º** ensino **presencial**; EaD só como complemento ou emergência. **§5º** conteúdo sobre direitos das crianças e adolescentes (ECA). **§6º** símbolos nacionais como tema transversal.",
+        "exemplos": ["Escola em área indígena pode alfabetizar também na língua da comunidade."],
+        "macete": "Fundamental é presencial; EaD é só socorro.",
+        "atencao": "Progressão continuada não elimina a avaliação."
+      },
+      "dica": "No fundamental, EaD só complementa ou atende emergência.",
+      "dicaBolso": "Fundamental: presencial.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 32, §§ 1º a 4º (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Conforme a LDB, a educação básica, nos níveis fundamental e médio, será organizada com carga horária mínima anual de 800 horas para o ensino fundamental e de 1.000 horas para o ensino médio, distribuídas por um mínimo de:",
+      "alternativas": [
+        "180 dias de efetivo trabalho escolar, incluído o tempo reservado aos exames finais.",
+        "200 dias de efetivo trabalho escolar, excluído o tempo reservado aos exames finais, quando houver.",
+        "220 dias letivos, incluídos os sábados.",
+        "190 dias de efetivo trabalho escolar.",
+        "200 dias corridos, contados do início do ano civil."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 24, I, da LDB fixa a carga mínima de 800 horas no ensino fundamental e 1.000 horas no ensino médio, distribuídas por no mínimo 200 dias de efetivo trabalho escolar, excluído o tempo reservado aos exames finais, quando houver. As demais alternativas trazem números ou critérios que a lei não usa.",
+      "aula": {
+        "titulo": "Carga horária e dias letivos",
+        "texto": "**Art. 24, I:** **800 h** no fundamental e **1.000 h** no médio, em **no mínimo 200 dias** de efetivo trabalho escolar, **excluídos os exames finais**. O §1º prevê ampliar progressivamente o ensino médio para **1.400 h**. **Art. 24, VI:** frequência mínima de **75%** do total de horas letivas para aprovação.",
+        "exemplos": ["Semana de provas finais não conta nos 200 dias."],
+        "macete": "200 dias sempre; horas: 800 (fundamental) e 1.000 (médio).",
+        "atencao": "Na educação infantil também são 800 horas e 200 dias, mas a frequência mínima é 60%."
+      },
+      "dica": "Os exames finais ficam fora dos 200 dias.",
+      "dicaBolso": "200 dias; 800 h EF; 1.000 h EM.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 24, I, VI e §1º (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Para a aprovação no ensino fundamental e no ensino médio, a LDB exige frequência mínima de:",
+      "alternativas": [
+        "60% do total de horas letivas.",
+        "70% do total de horas letivas.",
+        "75% do total de horas letivas.",
+        "80% do total de horas letivas.",
+        "85% do total de horas letivas."
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 24, VI, da LDB exige frequência mínima de 75% do total de horas letivas para aprovação, e o controle cabe à escola, conforme o regimento e as normas do sistema. Os 60% são a frequência mínima da educação infantil (art. 31, IV).",
+      "aula": {
+        "titulo": "Frequência mínima",
+        "texto": "O controle de frequência fica a cargo da **escola**, conforme seu **regimento** e as normas do sistema, e exige **75%** do total de horas letivas para aprovação (art. 24, VI). Faltas acima de **30% do percentual permitido** devem ser comunicadas ao **Conselho Tutelar** (art. 12, VIII).",
+        "exemplos": ["Aluno com 70% de frequência não atinge o mínimo da lei."],
+        "macete": "Três quartos das aulas: 75%.",
+        "atencao": "Educação infantil: 60%, sem efeito de reprovação."
+      },
+      "dica": "Aprovação no fundamental e no médio: 75% de frequência.",
+      "dicaBolso": "Frequência mínima: 75%.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 24, VI; art. 31, IV (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Entre as incumbências dos estabelecimentos de ensino previstas no art. 12 da LDB, está a de notificar ao Conselho Tutelar do Município a relação dos alunos que apresentem quantidade de faltas acima de:",
+      "alternativas": [
+        "10% do percentual permitido em lei.",
+        "20% do percentual permitido em lei.",
+        "25% do total de aulas do bimestre.",
+        "30% do percentual permitido em lei.",
+        "50% do total de aulas do semestre."
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 12, VIII, da LDB manda a escola notificar ao Conselho Tutelar a relação dos alunos com faltas acima de 30% do percentual permitido em lei, além de comunicar casos de violência envolvendo alunos, como automutilação e tentativa de suicídio. Os outros percentuais não constam do dispositivo.",
+      "aula": {
+        "titulo": "Escola e Conselho Tutelar",
+        "texto": "A escola deve **notificar o Conselho Tutelar** (art. 12, VIII) sobre: alunos com faltas acima de **30% do percentual permitido em lei**; e ocorrências de **violência** envolvendo alunos, como **automutilação** e **tentativa de suicídio**. O ECA (art. 56) também manda comunicar maus-tratos, faltas reiteradas e evasão, e elevados níveis de repetência.",
+        "exemplos": ["Aluno que passa a faltar sem justificativa por semanas: a escola esgota seus recursos e comunica o Conselho Tutelar."],
+        "macete": "Faltas acima de 30% do permitido: Conselho Tutelar.",
+        "atencao": "O percentual é sobre o limite de faltas permitido em lei, não sobre o total de aulas."
+      },
+      "dica": "Art. 12, VIII: 30% do percentual permitido.",
+      "dicaBolso": "Faltas > 30% do permitido: Conselho Tutelar.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 12, VIII; Lei nº 8.069/1990 (ECA), art. 56 (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Analise as afirmativas sobre as incumbências dos estabelecimentos de ensino, conforme o art. 12 da LDB.\n\nI. Elaborar e executar sua proposta pedagógica.\nII. Informar pai e mãe, conviventes ou não com seus filhos, sobre a frequência e o rendimento dos alunos e a execução da proposta pedagógica.\nIII. Promover medidas de conscientização, de prevenção e de combate a todos os tipos de violência, especialmente a intimidação sistemática (bullying).\nIV. Estabelecer ações destinadas a promover a cultura de paz nas escolas.\n\nEstá correto o que se afirma em:",
+      "alternativas": ["I e II, apenas.", "I, II e III, apenas.", "II, III e IV, apenas.", "I, III e IV, apenas.", "I, II, III e IV."],
+      "gabarito": "E",
+      "explicacao": "Todas as afirmativas reproduzem incisos do art. 12 da LDB: I (proposta pedagógica), VII (informar pai e mãe, conviventes ou não), IX (prevenção e combate à violência, especialmente o bullying) e X (cultura de paz).",
+      "aula": {
+        "titulo": "O que a escola deve fazer (art. 12)",
+        "texto": "Entre as incumbências da escola: elaborar e executar a **proposta pedagógica**; administrar pessoal e recursos; cumprir os **dias letivos e horas-aula**; zelar pelo plano de trabalho dos docentes; prover **recuperação** dos alunos de menor rendimento; articular-se com as **famílias**; informar **pai e mãe**, conviventes ou não; notificar o **Conselho Tutelar**; combater a **violência e o bullying**; promover a **cultura de paz**; e prevenir o uso de **drogas**.",
+        "exemplos": ["Pais separados: os dois têm direito de receber o boletim."],
+        "macete": "Escola: proposta, família, Conselho Tutelar, paz.",
+        "atencao": "O art. 13 trata das incumbências dos DOCENTES; o art. 12, das da ESCOLA."
+      },
+      "dica": "Pai e mãe têm direito à informação mesmo que não morem com o filho.",
+      "dicaBolso": "Art. 12: incumbências da escola.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 12, I, VII, IX e X (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "O art. 13 da LDB lista incumbências dos docentes. Assinale a alternativa que NÃO corresponde a uma incumbência do docente prevista nesse artigo.",
+      "alternativas": [
+        "Participar da elaboração da proposta pedagógica do estabelecimento de ensino.",
+        "Elaborar e cumprir plano de trabalho, segundo a proposta pedagógica do estabelecimento.",
+        "Zelar pela aprendizagem dos alunos.",
+        "Estabelecer estratégias de recuperação para os alunos de menor rendimento.",
+        "Definir as normas de gestão democrática do ensino público na educação básica."
+      ],
+      "gabarito": "E",
+      "explicacao": "Definir as normas de gestão democrática é tarefa dos sistemas de ensino (art. 14 da LDB), não do professor. As demais alternativas são incumbências do docente (art. 13): participar da proposta pedagógica, elaborar e cumprir plano de trabalho, zelar pela aprendizagem e estabelecer estratégias de recuperação, entre outras.",
+      "aula": {
+        "titulo": "Incumbências do professor (art. 13)",
+        "texto": "O docente: **participa** da elaboração da proposta pedagógica; **elabora e cumpre** plano de trabalho; **zela pela aprendizagem**; estabelece **estratégias de recuperação**; ministra os dias letivos e horas-aula; participa do **planejamento, da avaliação e do desenvolvimento profissional**; e colabora com a **articulação da escola com as famílias e a comunidade**.",
+        "exemplos": ["Professor que organiza reforço para os alunos com notas baixas cumpre o art. 13, IV."],
+        "macete": "Professor participa da proposta; a escola elabora e executa.",
+        "atencao": "As normas de gestão democrática são definidas pelos sistemas de ensino (art. 14)."
+      },
+      "dica": "Gestão democrática: sistemas de ensino (art. 14), não o professor.",
+      "dicaBolso": "Art. 13: o que o professor faz.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), arts. 13 e 14 (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Segundo o art. 14 da LDB, os sistemas de ensino definirão as normas da gestão democrática do ensino público na educação básica, de acordo com as suas peculiaridades, conforme, entre outros, o princípio da:",
+      "alternativas": [
+        "participação das comunidades escolar e local em conselhos escolares ou equivalentes.",
+        "escolha do diretor exclusivamente por indicação do chefe do Poder Executivo.",
+        "elaboração do projeto pedagógico apenas pela equipe gestora.",
+        "centralização das decisões pedagógicas na secretaria de educação.",
+        "participação dos alunos na definição dos salários dos professores."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 14 da LDB prevê, como princípios da gestão democrática, a participação dos profissionais da educação na elaboração do projeto pedagógico da escola e a participação das comunidades escolar e local em conselhos escolares ou equivalentes. As demais alternativas descrevem centralização ou exclusão, o oposto da gestão democrática.",
+      "aula": {
+        "titulo": "Gestão democrática (art. 14)",
+        "texto": "A gestão democrática do ensino público é princípio constitucional (CF, art. 206, VI). Na LDB (art. 14), os sistemas definem as normas, observando: **I** participação dos **profissionais da educação** na elaboração do **projeto pedagógico**; **II** participação das **comunidades escolar e local** em **conselhos escolares** ou equivalentes.",
+        "exemplos": ["Conselho escolar com pais, alunos, professores e funcionários."],
+        "macete": "Gestão democrática = projeto feito por todos + conselho escolar.",
+        "atencao": "O art. 15 assegura às escolas públicas progressivos graus de autonomia pedagógica, administrativa e de gestão financeira."
+      },
+      "dica": "Os dois pilares: profissionais no projeto pedagógico e comunidade no conselho escolar.",
+      "dicaBolso": "Gestão democrática: conselho escolar.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), arts. 14 e 15; CF/1988, art. 206, VI (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Nos termos da LDB, a educação escolar compõe-se de:",
+      "alternativas": [
+        "educação infantil, ensino fundamental e ensino superior.",
+        "educação básica, formada pela educação infantil, pelo ensino fundamental e pelo ensino médio, e educação superior.",
+        "educação básica, formada pelo ensino fundamental e pelo ensino médio, e educação profissional.",
+        "educação infantil, educação básica e educação superior.",
+        "educação básica, educação especial e educação de jovens e adultos."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 21 da LDB divide a educação escolar em dois níveis: I – educação básica (educação infantil, ensino fundamental e ensino médio); II – educação superior. Educação especial, EJA e educação profissional são modalidades, e a educação infantil é etapa da educação básica, não um nível separado.",
+      "aula": {
+        "titulo": "Níveis, etapas e modalidades",
+        "texto": "**Níveis** (art. 21): **educação básica** e **educação superior**. **Etapas** da educação básica: **educação infantil**, **ensino fundamental** e **ensino médio**. **Modalidades**: educação especial, EJA, educação profissional e tecnológica, educação do campo, escolar indígena, quilombola, a distância e educação bilíngue de surdos.",
+        "exemplos": ["EJA é modalidade; ensino médio é etapa."],
+        "macete": "Dois níveis, três etapas.",
+        "atencao": "A finalidade da educação básica (art. 22) é desenvolver o educando, assegurar a formação comum indispensável à cidadania e fornecer meios para progredir no trabalho e em estudos posteriores."
+      },
+      "dica": "Nível ≠ etapa ≠ modalidade.",
+      "dicaBolso": "Níveis: básica e superior.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), arts. 21 e 22 (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "De acordo com o art. 26 da LDB, os currículos da educação infantil, do ensino fundamental e do ensino médio devem ter:",
+      "alternativas": [
+        "apenas parte diversificada, definida livremente por cada escola.",
+        "base nacional comum, a ser complementada, em cada sistema de ensino e em cada estabelecimento escolar, por uma parte diversificada.",
+        "currículo único nacional, sem qualquer adaptação regional.",
+        "base estadual comum, complementada pela base municipal.",
+        "conteúdos definidos exclusivamente pelo Conselho Tutelar."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 26 da LDB determina que os currículos tenham base nacional comum, complementada em cada sistema de ensino e em cada escola por uma parte diversificada, exigida pelas características regionais e locais da sociedade, da cultura, da economia e dos educandos. A BNCC é o documento que detalha essa base.",
+      "aula": {
+        "titulo": "Base comum + parte diversificada",
+        "texto": "O **art. 26** combina uma **base nacional comum** (hoje detalhada na **BNCC**) com uma **parte diversificada** que respeita as características **regionais e locais**. Componentes obrigatórios citados na lei: língua portuguesa, matemática, conhecimento do mundo físico e natural e da realidade social e política, **arte** (§2º) e **educação física** (§3º), entre outros.",
+        "exemplos": ["Município litorâneo pode incluir conteúdos sobre pesca e preservação do mangue na parte diversificada."],
+        "macete": "Comum para o Brasil, diversificada para o lugar.",
+        "atencao": "O ensino da arte abrange artes visuais, dança, música e teatro (§6º)."
+      },
+      "dica": "Base nacional comum + parte diversificada.",
+      "dicaBolso": "Art. 26: base comum + diversificada.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 26, caput e §§ 2º, 3º e 6º (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Segundo o art. 26-A da LDB, nos estabelecimentos de ensino fundamental e de ensino médio, públicos e privados, torna-se obrigatório o estudo da:",
+      "alternativas": [
+        "história e cultura europeia e norte-americana.",
+        "história e cultura afro-brasileira e indígena.",
+        "língua espanhola em todos os anos.",
+        "história do município, exclusivamente.",
+        "educação religiosa confessional."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 26-A da LDB, com a redação da Lei nº 11.645/2008, torna obrigatório, no ensino fundamental e no ensino médio, públicos e privados, o estudo da história e cultura afro-brasileira e indígena, incluindo a história da África e dos africanos e a luta dos negros e dos povos indígenas no Brasil.",
+      "aula": {
+        "titulo": "História e cultura afro-brasileira e indígena",
+        "texto": "O **art. 26-A** (Leis nº 10.639/2003 e nº 11.645/2008) exige o estudo da **história e cultura afro-brasileira e indígena** no fundamental e no médio, **públicos e privados**. Os conteúdos serão ministrados no âmbito de **todo o currículo**, em especial nas áreas de **educação artística, literatura e história brasileiras** (§2º).",
+        "exemplos": ["Projeto sobre a contribuição dos povos indígenas para a língua portuguesa."],
+        "macete": "10.639 trouxe a cultura afro; 11.645 acrescentou a indígena.",
+        "atencao": "Vale para escolas públicas e privadas."
+      },
+      "dica": "Art. 26-A: afro-brasileira e indígena, em todo o currículo.",
+      "dicaBolso": "26-A: afro-brasileira e indígena.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 26-A, caput e §§ 1º e 2º (redação da Lei nº 11.645/2008) (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Conforme a LDB, a educação física, integrada à proposta pedagógica da escola, é componente curricular obrigatório da educação básica, sendo sua prática facultativa ao aluno, EXCETO no caso daquele que:",
+      "alternativas": [
+        "cumpra jornada de trabalho igual ou superior a seis horas.",
+        "seja maior de trinta anos de idade.",
+        "esteja prestando serviço militar inicial.",
+        "tenha prole.",
+        "esteja matriculado nos anos iniciais do ensino fundamental."
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 26, §3º, da LDB torna a prática da educação física facultativa ao aluno que trabalhe seis horas ou mais por dia, seja maior de 30 anos, preste serviço militar inicial (ou esteja obrigado à prática em situação similar), seja amparado pelo Decreto-Lei nº 1.044/1969 ou tenha prole. Estar nos anos iniciais não é hipótese de dispensa.",
+      "aula": {
+        "titulo": "Quando a educação física é facultativa",
+        "texto": "A educação física é **obrigatória** na educação básica (art. 26, §3º), mas a prática é **facultativa** para quem: **trabalha 6 h ou mais**; tem **mais de 30 anos**; presta **serviço militar inicial**; é amparado pelo **Decreto-Lei 1.044/1969** (condições de saúde); ou **tem prole**.",
+        "exemplos": ["Aluna da EJA, mãe de dois filhos, pode optar por não praticar."],
+        "macete": "Trabalho, 30+, quartel, saúde, filhos.",
+        "atencao": "A disciplina continua obrigatória no currículo; facultativa é só a prática para esses alunos."
+      },
+      "dica": "Decore as cinco hipóteses de prática facultativa.",
+      "dicaBolso": "Ed. física facultativa: 6 h, 30+, militar, saúde, prole.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 26, §3º (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Sobre a educação especial na LDB, assinale a alternativa correta.",
+      "alternativas": [
+        "É modalidade de educação escolar oferecida exclusivamente em escolas especiais.",
+        "É modalidade de educação escolar oferecida preferencialmente na rede regular de ensino, para educandos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação.",
+        "Destina-se apenas a educandos com deficiência física e intelectual.",
+        "É oferecida somente a partir do ensino fundamental.",
+        "Dispensa a existência de serviços de apoio especializado na escola regular."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 58 da LDB define a educação especial como modalidade oferecida preferencialmente na rede regular de ensino para educandos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação. Haverá serviços de apoio especializado na escola regular quando necessário (§1º), e a oferta começa na educação infantil e se estende ao longo da vida (§3º).",
+      "aula": {
+        "titulo": "Educação especial (art. 58)",
+        "texto": "Modalidade oferecida **preferencialmente na rede regular**. Público: **deficiência**, **transtornos globais do desenvolvimento** e **altas habilidades ou superdotação**. **§1º** serviços de apoio especializado na escola regular; **§2º** classes ou escolas especializadas só quando não for possível a integração nas classes comuns; **§3º** oferta **desde a educação infantil e ao longo da vida**.",
+        "exemplos": ["Aluno com TEA matriculado em classe comum, com apoio do AEE."],
+        "macete": "Preferencialmente na regular; do infantil à vida toda.",
+        "atencao": "'Preferencialmente' não é 'exclusivamente'."
+      },
+      "dica": "Público da educação especial: deficiência, TGD e altas habilidades.",
+      "dicaBolso": "Ed. especial: preferencialmente na rede regular.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 58, caput e §§ 1º a 3º (planalto.gov.br). Edital de Sete Barras-SP 2026 (Professor Auxiliar: LDB arts. 58 a 60)."
+    },
+    {
+      "enunciado": "De acordo com o art. 58, §3º, da LDB, a oferta de educação especial, nos termos do caput do artigo, tem início:",
+      "alternativas": [
+        "no ensino fundamental e termina no ensino médio.",
+        "na pré-escola e termina no 5º ano do ensino fundamental.",
+        "na educação infantil e estende-se ao longo da vida.",
+        "aos 6 anos e termina aos 17 anos de idade.",
+        "no ensino médio, para fins de profissionalização."
+      ],
+      "gabarito": "C",
+      "explicacao": "O §3º do art. 58 da LDB, com a redação da Lei nº 13.632/2018, diz que a oferta de educação especial tem início na educação infantil e estende-se ao longo da vida. Não se limita à faixa obrigatória nem a uma etapa.",
+      "aula": {
+        "titulo": "Educação especial ao longo da vida",
+        "texto": "A oferta de educação especial **começa na educação infantil** e **estende-se ao longo da vida** (art. 58, §3º). Isso dialoga com o art. 27 da Lei Brasileira de Inclusão, que garante sistema educacional inclusivo em **todos os níveis** e **aprendizado ao longo de toda a vida**.",
+        "exemplos": ["Adulto com deficiência na EJA também tem direito ao atendimento educacional especializado."],
+        "macete": "Do berço escolar à vida toda.",
+        "atencao": "Não confunda com a faixa obrigatória (4 a 17 anos)."
+      },
+      "dica": "Começa na educação infantil, não tem idade para acabar.",
+      "dicaBolso": "Ed. especial: da ed. infantil à vida toda.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 58, §3º (redação da Lei nº 13.632/2018); Lei nº 13.146/2015, art. 27 (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "O art. 59 da LDB determina que os sistemas de ensino assegurarão aos educandos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação, entre outros:\n\nI. currículos, métodos, técnicas, recursos educativos e organização específicos.\nII. terminalidade específica para aqueles que não puderem atingir o nível exigido para a conclusão do ensino fundamental, em virtude de suas deficiências.\nIII. aceleração para concluir em menor tempo o programa escolar para os superdotados.\nIV. professores com especialização adequada em nível médio ou superior, para atendimento especializado, bem como professores do ensino regular capacitados para a integração desses educandos nas classes comuns.\n\nEstá correto o que se afirma em:",
+      "alternativas": ["I e IV, apenas.", "I, II e III, apenas.", "II e III, apenas.", "I, II, III e IV.", "III e IV, apenas."],
+      "gabarito": "D",
+      "explicacao": "As quatro afirmativas estão no art. 59 da LDB: I (inciso I), II e III (inciso II: terminalidade específica e aceleração para superdotados) e IV (inciso III). O artigo prevê ainda a educação especial para o trabalho (IV) e o acesso igualitário aos programas sociais suplementares (V).",
+      "aula": {
+        "titulo": "O que os sistemas asseguram (art. 59)",
+        "texto": "**I** currículos, métodos, técnicas e recursos específicos; **II** **terminalidade específica** (para quem não atinge o nível do fundamental por causa da deficiência) e **aceleração** (para superdotados); **III** professores **especializados** e professores do ensino regular **capacitados**; **IV** **educação especial para o trabalho**; **V** acesso igualitário aos **programas sociais suplementares**.",
+        "exemplos": ["Aluno superdotado pode concluir o programa em menos tempo."],
+        "macete": "Terminalidade para quem precisa de mais tempo; aceleração para quem vai mais rápido.",
+        "atencao": "O art. 59-A manda criar cadastro nacional de alunos com altas habilidades ou superdotação."
+      },
+      "dica": "Terminalidade específica e aceleração estão no mesmo inciso II.",
+      "dicaBolso": "Art. 59: terminalidade e aceleração.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), arts. 59 e 59-A (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Segundo o parágrafo único do art. 60 da LDB, o poder público adotará, como alternativa preferencial, a ampliação do atendimento aos educandos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação:",
+      "alternativas": [
+        "em instituições privadas com fins lucrativos.",
+        "na própria rede pública regular de ensino, independentemente do apoio às instituições previstas no artigo.",
+        "exclusivamente em escolas especiais filantrópicas.",
+        "em classes hospitalares permanentes.",
+        "no domicílio dos alunos, por meio de professores itinerantes."
+      ],
+      "gabarito": "B",
+      "explicacao": "O parágrafo único do art. 60 da LDB diz que o poder público adotará, como alternativa preferencial, a ampliação do atendimento na própria rede pública regular de ensino, independentemente do apoio às instituições privadas sem fins lucrativos, especializadas e com atuação exclusiva em educação especial (caput).",
+      "aula": {
+        "titulo": "Art. 60: rede pública como preferência",
+        "texto": "O **caput** permite que os órgãos normativos fixem critérios para que **instituições privadas sem fins lucrativos**, com atuação exclusiva em educação especial, recebam **apoio técnico e financeiro** do poder público. O **parágrafo único** dá **preferência** à ampliação do atendimento **na própria rede pública regular**.",
+        "exemplos": ["Município amplia salas de recursos multifuncionais em suas escolas."],
+        "macete": "Pode apoiar a instituição, mas prefere a rede pública regular.",
+        "atencao": "As instituições do caput são privadas SEM fins lucrativos."
+      },
+      "dica": "Preferência: rede pública regular.",
+      "dicaBolso": "Art. 60: preferência pela rede regular.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 60 e parágrafo único (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Conforme o art. 62 da LDB, a formação de docentes para atuar na educação básica far-se-á em nível superior, em curso de licenciatura plena, admitida, como formação mínima para o exercício do magistério na educação infantil e nos cinco primeiros anos do ensino fundamental, a oferecida em:",
+      "alternativas": [
+        "nível médio, na modalidade normal.",
+        "curso livre de formação pedagógica, de 120 horas.",
+        "nível técnico em administração escolar.",
+        "nível fundamental completo, com estágio supervisionado.",
+        "bacharelado em qualquer área do conhecimento."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 62 da LDB exige licenciatura plena em nível superior, mas admite, como formação mínima para a educação infantil e os cinco primeiros anos do ensino fundamental, o nível médio na modalidade normal (o antigo magistério).",
+      "aula": {
+        "titulo": "Formação dos professores (art. 62)",
+        "texto": "Regra: **nível superior, licenciatura plena**. Exceção (formação mínima): **nível médio, modalidade normal**, para a **educação infantil** e os **cinco primeiros anos** do fundamental. A formação inicial dá **preferência ao ensino presencial** (§3º); a continuada pode usar EaD (§2º); os currículos dos cursos de formação têm a **BNCC** como referência (§8º).",
+        "exemplos": ["Professora formada no curso normal (magistério) pode atuar no 3º ano."],
+        "macete": "Normal de nível médio: só infantil e anos iniciais.",
+        "atencao": "Para os anos finais do fundamental e para o médio, exige-se licenciatura."
+      },
+      "dica": "A exceção do nível médio normal vale só até o 5º ano.",
+      "dicaBolso": "Mínimo: normal de nível médio (até o 5º ano).",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 62, caput e §§ 2º, 3º e 8º (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "O art. 67 da LDB determina que os sistemas de ensino promovam a valorização dos profissionais da educação, assegurando-lhes, inclusive nos termos dos estatutos e dos planos de carreira do magistério público:",
+      "alternativas": [
+        "ingresso por indicação da direção escolar, dispensado o concurso.",
+        "ingresso exclusivamente por concurso público de provas e títulos e período reservado a estudos, planejamento e avaliação, incluído na carga de trabalho.",
+        "ingresso por concurso de provas, vedada a avaliação de títulos.",
+        "progressão funcional apenas por tempo de serviço.",
+        "licença remunerada anual de seis meses para pesquisa."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 67 da LDB assegura, entre outros, ingresso exclusivamente por concurso público de provas e títulos (I), aperfeiçoamento profissional continuado (II), piso salarial profissional (III), progressão funcional baseada na titulação ou habilitação e na avaliação do desempenho (IV), período reservado a estudos, planejamento e avaliação incluído na carga de trabalho (V) e condições adequadas de trabalho (VI).",
+      "aula": {
+        "titulo": "Valorização do magistério (art. 67)",
+        "texto": "**I** concurso público de **provas e títulos**; **II** aperfeiçoamento continuado, com licenciamento periódico remunerado; **III** **piso salarial**; **IV** progressão por **titulação** e **avaliação de desempenho**; **V** **hora-atividade** (estudos, planejamento e avaliação dentro da carga); **VI** condições adequadas de trabalho. **§1º** a experiência docente é pré-requisito para outras funções de magistério.",
+        "exemplos": ["Hora-atividade: tempo pago para planejar aulas e corrigir provas."],
+        "macete": "Concurso, curso, piso, progressão, planejamento e condições.",
+        "atencao": "O concurso é de provas E títulos."
+      },
+      "dica": "Valorização: provas e títulos + hora-atividade + piso.",
+      "dicaBolso": "Art. 67: provas e títulos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 67, I a VI e §1º (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Segundo o art. 32 da LDB, o ensino fundamental terá por objetivo a formação básica do cidadão, mediante:\n\nI. o desenvolvimento da capacidade de aprender, tendo como meios básicos o pleno domínio da leitura, da escrita e do cálculo.\nII. a compreensão do ambiente natural e social, do sistema político, da tecnologia, das artes e dos valores em que se fundamenta a sociedade.\nIII. a preparação técnica para o exercício de profissões regulamentadas.\nIV. o fortalecimento dos vínculos de família, dos laços de solidariedade humana e de tolerância recíproca em que se assenta a vida social.\n\nEstá correto o que se afirma em:",
+      "alternativas": ["I, II e IV, apenas.", "I e III, apenas.", "II e III, apenas.", "I, II, III e IV.", "III e IV, apenas."],
+      "gabarito": "A",
+      "explicacao": "I, II e IV correspondem aos incisos I, II e IV do art. 32. A afirmativa III está errada: a preparação técnica para profissões não é objetivo do ensino fundamental; o inciso III do art. 32 trata do desenvolvimento da capacidade de aprendizagem, com a aquisição de conhecimentos e habilidades e a formação de atitudes e valores.",
+      "aula": {
+        "titulo": "Objetivos do ensino fundamental",
+        "texto": "Art. 32: **I** capacidade de aprender (leitura, escrita e cálculo); **II** compreensão do ambiente natural e social, da política, da tecnologia, das artes e dos valores; **III** aquisição de conhecimentos e habilidades e formação de **atitudes e valores**; **IV** **vínculos de família**, **solidariedade** e **tolerância**.",
+        "exemplos": ["Projeto de leitura com as famílias atende aos incisos I e IV."],
+        "macete": "Ler, escrever e calcular; entender o mundo; valores; família e solidariedade.",
+        "atencao": "Formação técnica e profissional é assunto do ensino médio e da educação profissional."
+      },
+      "dica": "Fundamental = formação básica do cidadão, não profissionalização.",
+      "dicaBolso": "Fundamental: ler, escrever e calcular.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 32, I a IV (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Nos termos da LDB, a jornada escolar no ensino fundamental incluirá pelo menos ______ horas de trabalho efetivo em sala de aula, sendo progressivamente ampliado o período de permanência na escola.\n\nAssinale a alternativa que preenche corretamente a lacuna.",
+      "alternativas": ["três", "quatro", "cinco", "seis", "sete"],
+      "gabarito": "B",
+      "explicacao": "O art. 34 da LDB fixa a jornada escolar do ensino fundamental em pelo menos quatro horas de trabalho efetivo em sala de aula, com ampliação progressiva do período de permanência na escola. O §2º prevê que o ensino fundamental será ministrado progressivamente em tempo integral, a critério dos sistemas de ensino.",
+      "aula": {
+        "titulo": "Jornada do ensino fundamental",
+        "texto": "**Art. 34:** no mínimo **4 horas** de trabalho efetivo em sala de aula por dia, com ampliação progressiva da permanência na escola. **§2º:** caminho para o **tempo integral**, a critério dos sistemas. Na educação infantil: **4 h** (parcial) e **7 h** (integral) (art. 31, III).",
+        "exemplos": ["Turno de 4 horas é o mínimo legal no fundamental."],
+        "macete": "Quatro horas no mínimo, integral como meta.",
+        "atencao": "Não confunda com a jornada integral da educação infantil (7 horas)."
+      },
+      "dica": "Fundamental: no mínimo 4 h diárias em sala de aula.",
+      "dicaBolso": "Jornada do fundamental: 4 h.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 34, caput e §2º; art. 31, III (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Assinale a alternativa correta quanto aos temas transversais previstos expressamente no art. 26 da LDB.",
+      "alternativas": [
+        "Conteúdos relativos aos direitos humanos e à prevenção de todas as formas de violência contra a criança, o adolescente e a mulher serão incluídos, como temas transversais, nos currículos.",
+        "O estudo de língua estrangeira moderna é tema transversal em toda a educação infantil.",
+        "A educação financeira é disciplina autônoma obrigatória em todos os anos do ensino fundamental.",
+        "O ensino religioso é tema transversal obrigatório nas escolas privadas.",
+        "A educação ambiental é proibida como tema transversal."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 26, §9º, da LDB manda incluir, como temas transversais, conteúdos sobre direitos humanos e prevenção de todas as formas de violência contra a criança, o adolescente e a mulher. O §9º-A inclui a educação alimentar e nutricional. As demais alternativas não correspondem ao texto legal.",
+      "aula": {
+        "titulo": "Temas transversais na LDB",
+        "texto": "O art. 26 prevê como **temas transversais**: **direitos humanos e prevenção da violência** contra criança, adolescente e mulher (§9º); **educação alimentar e nutricional** (§9º-A). O art. 32, §6º, inclui o estudo dos **símbolos nacionais** como tema transversal no fundamental.",
+        "exemplos": ["Projeto contra a violência doméstica na semana da mulher."],
+        "macete": "Transversal = atravessa todas as disciplinas.",
+        "atencao": "Tema transversal não é disciplina própria."
+      },
+      "dica": "§9º: direitos humanos e prevenção da violência contra criança, adolescente e mulher.",
+      "dicaBolso": "Transversal: direitos humanos e não violência.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 26, §§ 9º e 9º-A; art. 32, §6º (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Em relação ao dever do Estado previsto no art. 4º da LDB, analise as afirmativas.\n\nI. É garantido o atendimento educacional especializado gratuito aos educandos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação, transversal a todos os níveis, etapas e modalidades, preferencialmente na rede regular de ensino.\nII. É garantido o acesso público e gratuito aos ensinos fundamental e médio para todos os que não os concluíram na idade própria.\nIII. É garantida vaga na escola pública de educação infantil ou de ensino fundamental mais próxima de sua residência a toda criança a partir dos 4 anos de idade.\nIV. É garantida a educação infantil gratuita às crianças de até 5 anos de idade.\n\nEstá correto o que se afirma em:",
+      "alternativas": ["I e II, apenas.", "II e III, apenas.", "I, III e IV, apenas.", "II, III e IV, apenas.", "I, II, III e IV."],
+      "gabarito": "E",
+      "explicacao": "Todas estão no art. 4º da LDB: I (inciso III, atendimento educacional especializado), II (inciso IV, acesso para quem não concluiu na idade própria), III (inciso X, vaga na escola mais próxima a partir dos 4 anos) e IV (inciso II, educação infantil gratuita até 5 anos).",
+      "aula": {
+        "titulo": "Garantias do art. 4º",
+        "texto": "O Estado garante: educação básica obrigatória dos **4 aos 17** (I); **educação infantil gratuita até 5 anos** (II); **AEE gratuito**, preferencialmente na rede regular (III); acesso para quem **não concluiu na idade própria** (IV); ensino **noturno regular** adequado ao educando (VI); **EJA** (VII); programas suplementares de material, transporte, alimentação e saúde (VIII); **vaga na escola mais próxima** a partir dos 4 anos (X).",
+        "exemplos": ["Jovem de 20 anos que não terminou o fundamental pode estudar na EJA pública e gratuita."],
+        "macete": "Art. 4º: idade certa, quem ficou para trás, AEE e escola perto de casa.",
+        "atencao": "A creche é gratuita, mas não obrigatória para a família."
+      },
+      "dica": "No art. 4º, quase tudo que amplia o acesso está certo; confira só idades.",
+      "dicaBolso": "Art. 4º: garantias do Estado.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 4º, I a IV e X (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Conforme o art. 3º da LDB, NÃO constitui princípio com base no qual o ensino será ministrado:",
+      "alternativas": [
+        "igualdade de condições para o acesso e permanência na escola.",
+        "pluralismo de ideias e de concepções pedagógicas.",
+        "gratuidade do ensino público em estabelecimentos oficiais.",
+        "valorização da experiência extraescolar.",
+        "obrigatoriedade de uma única concepção pedagógica oficial em todas as escolas."
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 3º da LDB consagra o pluralismo de ideias e de concepções pedagógicas (III), o que é incompatível com uma concepção pedagógica única e obrigatória. Igualdade de condições (I), gratuidade do ensino público (VI) e valorização da experiência extraescolar (X) são princípios expressos.",
+      "aula": {
+        "titulo": "Princípios do ensino (art. 3º)",
+        "texto": "Entre os princípios: **igualdade** de condições de acesso e permanência; **liberdade** de aprender, ensinar, pesquisar e divulgar; **pluralismo** de ideias e concepções pedagógicas; **respeito à liberdade e apreço à tolerância**; **gratuidade** do ensino público; **gestão democrática**; **garantia de padrão de qualidade**; **valorização da experiência extraescolar**; vinculação entre educação escolar, **trabalho e práticas sociais**; consideração com a **diversidade étnico-racial**.",
+        "exemplos": ["Escola que usa a vivência do aluno no campo nas aulas valoriza a experiência extraescolar."],
+        "macete": "Pluralismo afasta qualquer 'pensamento único'.",
+        "atencao": "Muitos princípios do art. 3º repetem o art. 206 da Constituição."
+      },
+      "dica": "Desconfie de 'única', 'exclusiva' e 'obrigatória' em princípios do ensino.",
+      "dicaBolso": "Art. 3º: pluralismo de ideias.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 3º; CF/1988, art. 206 (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "De acordo com o art. 2º da LDB, a educação, dever da família e do Estado, inspirada nos princípios de liberdade e nos ideais de solidariedade humana, tem por finalidade:",
+      "alternativas": [
+        "o pleno desenvolvimento do educando, seu preparo para o exercício da cidadania e sua qualificação para o trabalho.",
+        "exclusivamente a preparação para o ingresso no ensino superior.",
+        "a formação religiosa e moral do educando.",
+        "a qualificação técnica para o mercado de trabalho, prioritariamente.",
+        "a transmissão de conteúdos definidos pela família."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 2º da LDB repete a tríplice finalidade da educação prevista no art. 205 da Constituição: pleno desenvolvimento do educando, preparo para o exercício da cidadania e qualificação para o trabalho. As demais alternativas reduzem a educação a apenas um objetivo.",
+      "aula": {
+        "titulo": "As três finalidades da educação",
+        "texto": "A educação é **dever da família e do Estado** (LDB, art. 2º) e visa: **1)** pleno desenvolvimento do educando; **2)** preparo para a **cidadania**; **3)** qualificação para o **trabalho**. Na Constituição (art. 205), a educação é **direito de todos e dever do Estado e da família**, promovida com a colaboração da sociedade.",
+        "exemplos": ["Cidadania, desenvolvimento pessoal e trabalho caminham juntos."],
+        "macete": "Pessoa, cidadão e trabalhador.",
+        "atencao": "Na LDB a ordem é 'família e Estado'; na CF, 'Estado e família'."
+      },
+      "dica": "Tríplice finalidade: desenvolvimento, cidadania e trabalho.",
+      "dicaBolso": "Pessoa, cidadão, trabalhador.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), art. 2º; CF/1988, art. 205 (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Segundo a LDB, a educação de jovens e adultos será destinada àqueles que:",
+      "alternativas": [
+        "desejam cursar apenas disciplinas isoladas do ensino superior.",
+        "não tiveram acesso ou continuidade de estudos nos ensinos fundamental e médio na idade própria, constituindo instrumento para a educação e a aprendizagem ao longo da vida.",
+        "tenham concluído o ensino médio e queiram nova certificação.",
+        "tenham mais de 30 anos de idade, exclusivamente.",
+        "estejam em situação de privação de liberdade, apenas."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 37 da LDB destina a EJA aos que não tiveram acesso ou continuidade de estudos nos ensinos fundamental e médio na idade própria, e a define como instrumento para a educação e a aprendizagem ao longo da vida. Não há limite de idade de 30 anos nem restrição a pessoas privadas de liberdade.",
+      "aula": {
+        "titulo": "EJA (arts. 37 e 38)",
+        "texto": "A **EJA** é para quem **não teve acesso ou não continuou** os estudos na idade própria e é instrumento de **aprendizagem ao longo da vida** (art. 37). Os exames supletivos ocorrem: no nível do **fundamental**, para **maiores de 15 anos**; no nível do **médio**, para **maiores de 18 anos** (art. 38, §1º).",
+        "exemplos": ["Trabalhador de 40 anos que parou no 6º ano pode concluir o fundamental na EJA."],
+        "macete": "Supletivo: 15+ para o fundamental, 18+ para o médio.",
+        "atencao": "A EJA deve articular-se, preferencialmente, com a educação profissional (art. 37, §3º)."
+      },
+      "dica": "EJA: quem não estudou na idade própria; aprendizagem ao longo da vida.",
+      "dicaBolso": "EJA: exames 15+ (EF) e 18+ (EM).",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.394/1996 (LDB), arts. 37 e 38 (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    }
+  ]
+}

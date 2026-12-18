@@ -1,0 +1,469 @@
+{
+  "assunto": "autoral-edu-eca",
+  "nome": "Estatuto da Criança e do Adolescente (ECA)",
+  "cargos": [1, 9, 10, 11, 12, 13, 14],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Para os efeitos do Estatuto da Criança e do Adolescente (Lei nº 8.069/1990), considera-se criança a pessoa:",
+      "alternativas": [
+        "até 10 anos de idade completos.",
+        "até 12 anos de idade incompletos.",
+        "até 12 anos de idade completos.",
+        "até 14 anos de idade incompletos.",
+        "até 6 anos de idade incompletos."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 2º do ECA considera criança a pessoa até 12 anos de idade incompletos, e adolescente aquela entre 12 e 18 anos. Nos casos expressos em lei, o Estatuto se aplica excepcionalmente às pessoas entre 18 e 21 anos.",
+      "aula": {
+        "titulo": "Criança e adolescente no ECA",
+        "texto": "**Criança:** até **12 anos incompletos** (até 11 anos e 364 dias). **Adolescente:** de **12 a 18 anos**. Excepcionalmente, nos casos expressos em lei, o ECA alcança pessoas de **18 a 21 anos** (art. 2º, parágrafo único).",
+        "exemplos": ["Aluno que fez 12 anos ontem já é adolescente para o ECA."],
+        "macete": "Fez 12, virou adolescente.",
+        "atencao": "Não confunda com as faixas da educação (creche até 3, pré-escola 4 e 5)."
+      },
+      "dica": "Criança: até 12 incompletos; adolescente: 12 a 18.",
+      "dicaBolso": "Criança < 12 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), art. 2º (planalto.gov.br). Edital de Sete Barras-SP 2026, Parte 2 (ECA)."
+    },
+    {
+      "enunciado": "O art. 4º do ECA estabelece que é dever da família, da comunidade, da sociedade em geral e do poder público assegurar, com absoluta prioridade, a efetivação dos direitos da criança e do adolescente. Segundo o parágrafo único desse artigo, a garantia de prioridade compreende, EXCETO:",
+      "alternativas": [
+        "primazia de receber proteção e socorro em quaisquer circunstâncias.",
+        "precedência de atendimento nos serviços públicos ou de relevância pública.",
+        "preferência na formulação e na execução das políticas sociais públicas.",
+        "destinação privilegiada de recursos públicos nas áreas relacionadas com a proteção à infância e à juventude.",
+        "isenção de qualquer responsabilização por atos infracionais praticados."
+      ],
+      "gabarito": "E",
+      "explicacao": "O parágrafo único do art. 4º lista quatro garantias: primazia de proteção e socorro, precedência de atendimento nos serviços públicos, preferência nas políticas sociais e destinação privilegiada de recursos. Isenção de responsabilidade por ato infracional não existe: o adolescente responde por meio de medidas socioeducativas, e a criança, por medidas de proteção.",
+      "aula": {
+        "titulo": "Prioridade absoluta",
+        "texto": "A **prioridade absoluta** (ECA, art. 4º; CF, art. 227) significa: **a)** primazia de proteção e socorro; **b)** precedência de atendimento nos serviços públicos; **c)** preferência nas políticas sociais; **d)** destinação privilegiada de recursos.",
+        "exemplos": ["Num acidente, a criança é socorrida primeiro."],
+        "macete": "Socorro, atendimento, políticas e recursos: a criança vem antes.",
+        "atencao": "Prioridade não é impunidade: o ECA prevê medidas socioeducativas para adolescentes."
+      },
+      "dica": "Decore as quatro alíneas: primazia, precedência, preferência, destinação.",
+      "dicaBolso": "Prioridade absoluta: 4 alíneas.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), art. 4º e parágrafo único; CF/1988, art. 227 (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Segundo o art. 15 do ECA, a criança e o adolescente têm direito:",
+      "alternativas": [
+        "à liberdade, ao respeito e à dignidade como pessoas humanas em processo de desenvolvimento e como sujeitos de direitos civis, humanos e sociais.",
+        "apenas à proteção da família, que decide sobre todos os seus direitos.",
+        "à liberdade plena, sem qualquer restrição legal.",
+        "ao respeito somente a partir dos 12 anos de idade.",
+        "à dignidade apenas quando estiverem matriculados na escola."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 15 do ECA garante à criança e ao adolescente o direito à liberdade, ao respeito e à dignidade como pessoas humanas em processo de desenvolvimento e como sujeitos de direitos civis, humanos e sociais garantidos na Constituição e nas leis. A liberdade tem restrições legais (art. 16, I), e o direito vale para toda criança, sem condição.",
+      "aula": {
+        "titulo": "Liberdade, respeito e dignidade (arts. 15 a 18)",
+        "texto": "**Art. 15:** liberdade, respeito e dignidade. **Art. 16:** o que a **liberdade** inclui. **Art. 17:** o **respeito** é a inviolabilidade da integridade **física, psíquica e moral** (imagem, identidade, autonomia, valores, ideias, crenças, espaços e objetos pessoais). **Art. 18:** todos devem pôr a criança a salvo de tratamento **desumano, violento, aterrorizante, vexatório ou constrangedor**.",
+        "exemplos": ["Expor a foto de um aluno para ridicularizá-lo viola o direito ao respeito."],
+        "macete": "15 anuncia; 16 liberdade; 17 respeito; 18 dignidade.",
+        "atencao": "A criança é sujeito de direitos, não objeto de tutela."
+      },
+      "dica": "Arts. 15 a 18: liberdade, respeito e dignidade.",
+      "dicaBolso": "Art. 15: liberdade, respeito, dignidade.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), arts. 15 a 18 (planalto.gov.br). Edital de Sete Barras-SP 2026 (Monitor: ECA arts. 15 a 18)."
+    },
+    {
+      "enunciado": "O direito à liberdade da criança e do adolescente, conforme o art. 16 do ECA, compreende os seguintes aspectos, EXCETO:",
+      "alternativas": [
+        "opinião e expressão.",
+        "crença e culto religioso.",
+        "brincar, praticar esportes e divertir-se.",
+        "buscar refúgio, auxílio e orientação.",
+        "escolher livremente não frequentar a escola durante o ensino obrigatório."
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 16 do ECA lista: ir, vir e estar nos logradouros públicos, ressalvadas as restrições legais; opinião e expressão; crença e culto religioso; brincar, praticar esportes e divertir-se; participar da vida familiar e comunitária; participar da vida política; e buscar refúgio, auxílio e orientação. Deixar de frequentar a escola no ensino obrigatório não é liberdade: os pais devem matricular (art. 55) e a frequência é acompanhada.",
+      "aula": {
+        "titulo": "O que é a liberdade no ECA (art. 16)",
+        "texto": "**I** ir, vir e estar (com restrições legais); **II** opinião e expressão; **III** crença e culto religioso; **IV** **brincar**, praticar esportes e divertir-se; **V** participar da vida familiar e comunitária, sem discriminação; **VI** participar da vida política, na forma da lei; **VII** buscar refúgio, auxílio e orientação.",
+        "exemplos": ["O recreio protege o direito de brincar."],
+        "macete": "Ir, falar, crer, brincar, conviver, participar e pedir ajuda.",
+        "atencao": "Matrícula e frequência no ensino obrigatório são deveres dos pais."
+      },
+      "dica": "Brincar é direito de liberdade (art. 16, IV).",
+      "dicaBolso": "Art. 16: sete liberdades.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), arts. 16 e 55 (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "De acordo com o art. 17 do ECA, o direito ao respeito consiste na inviolabilidade da integridade física, psíquica e moral da criança e do adolescente, abrangendo a preservação:",
+      "alternativas": [
+        "apenas da imagem e da identidade.",
+        "da imagem, da identidade, da autonomia, dos valores, ideias e crenças, dos espaços e objetos pessoais.",
+        "somente dos objetos pessoais de valor econômico.",
+        "da autonomia, exclusivamente após os 16 anos.",
+        "das crenças, desde que coincidam com as da escola."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 17 do ECA define o direito ao respeito como a inviolabilidade da integridade física, psíquica e moral, abrangendo a preservação da imagem, da identidade, da autonomia, dos valores, ideias e crenças, dos espaços e objetos pessoais. Não há limite de idade nem exigência de que as crenças coincidam com as da escola.",
+      "aula": {
+        "titulo": "Direito ao respeito (art. 17)",
+        "texto": "Respeito = integridade **física, psíquica e moral**. Preserva: **imagem**, **identidade**, **autonomia**, **valores, ideias e crenças** e **espaços e objetos pessoais**.",
+        "exemplos": ["Revistar a mochila de um aluno na frente da turma para humilhá-lo fere o art. 17."],
+        "macete": "Respeito protege o corpo, a mente e a honra.",
+        "atencao": "Ética profissional na escola inclui o sigilo das informações pessoais dos alunos."
+      },
+      "dica": "Respeito = integridade física, psíquica e moral.",
+      "dicaBolso": "Art. 17: imagem, identidade, autonomia.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), art. 17 (planalto.gov.br). Edital de Sete Barras-SP 2026 (Monitor: ECA arts. 15 a 18)."
+    },
+    {
+      "enunciado": "O art. 18-A do ECA assegura à criança e ao adolescente o direito de serem educados e cuidados sem o uso de castigo físico ou de tratamento cruel ou degradante. Para esse fim, considera-se castigo físico:",
+      "alternativas": [
+        "a advertência verbal feita em particular pelo professor.",
+        "a ação de natureza disciplinar ou punitiva aplicada com o uso da força física sobre a criança ou o adolescente que resulte em sofrimento físico ou lesão.",
+        "a retirada temporária de um brinquedo, sem contato físico.",
+        "o registro de ocorrência no livro da escola.",
+        "a comunicação da indisciplina aos pais ou responsáveis."
+      ],
+      "gabarito": "B",
+      "explicacao": "O parágrafo único do art. 18-A define castigo físico como a ação de natureza disciplinar ou punitiva aplicada com o uso da força física que resulte em sofrimento físico ou lesão. Tratamento cruel ou degradante é a conduta que humilhe, ameace gravemente ou ridicularize. Advertência, registro e comunicação aos pais não envolvem força física.",
+      "aula": {
+        "titulo": "Lei Menino Bernardo (art. 18-A e 18-B)",
+        "texto": "**Castigo físico:** ação disciplinar ou punitiva com **força física** que resulte em **sofrimento físico ou lesão**. **Tratamento cruel ou degradante:** conduta que **humilhe**, **ameace gravemente** ou **ridicularize**. O art. 18-B prevê medidas (encaminhamento a programa de proteção à família, tratamento psicológico, cursos de orientação, advertência), aplicadas pelo **Conselho Tutelar**.",
+        "exemplos": ["Puxar a orelha de um aluno como punição é castigo físico."],
+        "macete": "Força física + sofrimento = castigo físico; humilhação = tratamento degradante.",
+        "atencao": "Vale para pais, responsáveis, professores e qualquer pessoa encarregada de cuidar."
+      },
+      "dica": "Castigo físico exige força física com sofrimento ou lesão.",
+      "dicaBolso": "Art. 18-A: sem castigo físico.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), arts. 18-A e 18-B (incluídos pela Lei nº 13.010/2014) (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Segundo o art. 18-B do ECA, as medidas aplicáveis aos pais, integrantes da família ampliada, responsáveis, agentes públicos executores de medidas socioeducativas ou qualquer pessoa encarregada de cuidar de crianças e adolescentes que utilizarem castigo físico ou tratamento cruel ou degradante serão aplicadas:",
+      "alternativas": ["pelo diretor da escola.", "pelo Conselho Tutelar.", "pela Secretaria Municipal de Educação.", "pelo Conselho Municipal de Educação.", "pela polícia militar."],
+      "gabarito": "B",
+      "explicacao": "O parágrafo único do art. 18-B do ECA diz que as medidas (encaminhamento a programa de proteção à família, a tratamento psicológico ou psiquiátrico, a cursos ou programas de orientação, obrigação de encaminhar a criança a tratamento especializado e advertência) serão aplicadas pelo Conselho Tutelar, sem prejuízo de outras providências legais.",
+      "aula": {
+        "titulo": "Quem aplica as medidas do art. 18-B",
+        "texto": "O **Conselho Tutelar** aplica as medidas do art. 18-B, de acordo com a gravidade do caso: encaminhamento a **programa de proteção à família**; a **tratamento psicológico ou psiquiátrico**; a **cursos ou programas de orientação**; obrigação de encaminhar a criança a **tratamento especializado**; e **advertência**.",
+        "exemplos": ["Professor percebe marcas de agressão: comunica a direção, que comunica o Conselho Tutelar (art. 56, I)."],
+        "macete": "Castigo físico em casa ou na escola: Conselho Tutelar.",
+        "atencao": "As medidas não excluem a responsabilização civil e penal."
+      },
+      "dica": "Medidas do 18-B: Conselho Tutelar.",
+      "dicaBolso": "18-B: aplica o Conselho Tutelar.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), art. 18-B e parágrafo único (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "O art. 53 do ECA assegura à criança e ao adolescente o direito à educação. Analise as afirmativas.\n\nI. Igualdade de condições para o acesso e permanência na escola.\nII. Direito de ser respeitado por seus educadores.\nIII. Direito de contestar critérios avaliativos, podendo recorrer às instâncias escolares superiores.\nIV. Acesso à escola pública e gratuita, próxima de sua residência, garantindo-se vagas no mesmo estabelecimento a irmãos que frequentem a mesma etapa ou ciclo de ensino da educação básica.\n\nEstá correto o que se afirma em:",
+      "alternativas": ["I e II, apenas.", "I, II e III, apenas.", "II e IV, apenas.", "I, III e IV, apenas.", "I, II, III e IV."],
+      "gabarito": "E",
+      "explicacao": "As quatro afirmativas estão no art. 53 do ECA (incisos I, II, III e V). O inciso V, com a redação da Lei nº 13.845/2019, garante vaga no mesmo estabelecimento a irmãos que frequentem a mesma etapa ou ciclo. O inciso IV trata do direito de organização e participação em entidades estudantis.",
+      "aula": {
+        "titulo": "Direito à educação no ECA (art. 53)",
+        "texto": "Finalidade: **pleno desenvolvimento**, **cidadania** e **qualificação para o trabalho**. Garantias: **I** igualdade de acesso e permanência; **II** ser **respeitado pelos educadores**; **III** **contestar critérios avaliativos**; **IV** **entidades estudantis** (grêmio); **V** escola pública e gratuita **perto de casa**, com vaga para **irmãos** na mesma etapa. **Parágrafo único:** os pais têm direito de conhecer o **processo pedagógico** e participar das propostas educacionais.",
+        "exemplos": ["Aluno pode pedir revisão de prova à coordenação."],
+        "macete": "Acesso, respeito, recurso, grêmio e escola perto de casa.",
+        "atencao": "Contestar a avaliação é direito do aluno, não indisciplina."
+      },
+      "dica": "Art. 53 inclui o direito de contestar critérios avaliativos.",
+      "dicaBolso": "Art. 53: direitos do aluno.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), art. 53 (redação da Lei nº 13.845/2019) (planalto.gov.br). Edital de Sete Barras-SP 2026 (Monitor: ECA arts. 53 a 56)."
+    },
+    {
+      "enunciado": "Conforme o parágrafo único do art. 53 do ECA, é direito dos pais ou responsáveis:",
+      "alternativas": [
+        "escolher os professores dos filhos.",
+        "ter ciência do processo pedagógico, bem como participar da definição das propostas educacionais.",
+        "aprovar previamente todas as avaliações aplicadas pela escola.",
+        "alterar as notas atribuídas pelos professores.",
+        "definir sozinhos o calendário escolar."
+      ],
+      "gabarito": "B",
+      "explicacao": "O parágrafo único do art. 53 do ECA assegura aos pais ou responsáveis o direito de ter ciência do processo pedagógico e de participar da definição das propostas educacionais. Isso não lhes dá poder de escolher professores, alterar notas ou fixar o calendário, que seguem as normas da escola e do sistema de ensino.",
+      "aula": {
+        "titulo": "Família e processo pedagógico",
+        "texto": "Os pais têm direito a **ciência do processo pedagógico** e a **participar da definição das propostas educacionais** (ECA, art. 53, parágrafo único). A LDB reforça: a escola deve **articular-se com as famílias** e **informar pai e mãe** sobre frequência, rendimento e proposta pedagógica (art. 12, VI e VII).",
+        "exemplos": ["Reunião de pais para discutir o projeto político-pedagógico."],
+        "macete": "Família conhece e participa; não decide sozinha.",
+        "atencao": "Participar da definição não é o mesmo que aprovar cada avaliação."
+      },
+      "dica": "Pais: ciência do processo pedagógico + participação nas propostas.",
+      "dicaBolso": "Pais participam das propostas.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), art. 53, parágrafo único; Lei nº 9.394/1996, art. 12, VI e VII (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Nos termos do art. 56 do ECA, os dirigentes de estabelecimentos de educação básica comunicarão ao Conselho Tutelar os casos de:",
+      "alternativas": [
+        "maus-tratos envolvendo seus alunos; reiteração de faltas injustificadas e de evasão escolar, esgotados os recursos escolares; e elevados níveis de repetência.",
+        "qualquer nota abaixo da média em uma disciplina.",
+        "atraso no pagamento de mensalidades nas escolas particulares.",
+        "conflitos entre professores e a direção.",
+        "alunos que mudarem de endereço durante o ano letivo."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 56 do ECA obriga os dirigentes a comunicar ao Conselho Tutelar: I – maus-tratos envolvendo alunos; II – reiteração de faltas injustificadas e de evasão escolar, esgotados os recursos escolares; III – elevados níveis de repetência. Notas baixas isoladas, mensalidades e conflitos funcionais não são hipóteses do artigo.",
+      "aula": {
+        "titulo": "O que a escola comunica ao Conselho Tutelar",
+        "texto": "**ECA, art. 56:** **I** maus-tratos; **II** faltas injustificadas reiteradas e evasão, **esgotados os recursos escolares**; **III** elevados níveis de **repetência**. **LDB, art. 12, VIII:** faltas acima de **30% do percentual permitido** e casos de violência como **automutilação** e **tentativa de suicídio**.",
+        "exemplos": ["Antes de comunicar a evasão, a escola tenta contato com a família (recursos escolares)."],
+        "macete": "Maus-tratos, faltas e repetência: MFR.",
+        "atencao": "Na suspeita de maus-tratos não é preciso ter certeza: a comunicação é obrigatória."
+      },
+      "dica": "Art. 56: maus-tratos, faltas/evasão e repetência.",
+      "dicaBolso": "Art. 56: M-F-R ao Conselho Tutelar.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), art. 56; Lei nº 9.394/1996, art. 12, VIII (planalto.gov.br). Edital de Sete Barras-SP 2026 (Monitor: ECA arts. 53 a 56)."
+    },
+    {
+      "enunciado": "Segundo o ECA, os pais ou responsável têm a obrigação de:",
+      "alternativas": [
+        "matricular seus filhos ou pupilos na rede regular de ensino.",
+        "matricular os filhos em escola particular, quando houver.",
+        "matricular os filhos apenas a partir do ensino médio.",
+        "ministrar pessoalmente as aulas aos filhos.",
+        "escolher a escola mais distante de casa."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 55 do ECA diz que os pais ou responsável têm a obrigação de matricular seus filhos ou pupilos na rede regular de ensino. A LDB (art. 6º) fixa que a matrícula é devida a partir dos 4 anos de idade. Não há obrigação de escolher escola particular.",
+      "aula": {
+        "titulo": "Dever de matricular (art. 55)",
+        "texto": "**ECA, art. 55:** obrigação dos pais de **matricular** os filhos na **rede regular de ensino**. **ECA, art. 129, V:** entre as medidas aplicáveis aos pais está a obrigação de **matricular** o filho e **acompanhar sua frequência e aproveitamento escolar**. **LDB, art. 6º:** matrícula a partir dos **4 anos**.",
+        "exemplos": ["Pais que mantêm o filho de 8 anos fora da escola descumprem o ECA."],
+        "macete": "Matricular é dever, não favor.",
+        "atencao": "Rede regular pode ser pública ou privada."
+      },
+      "dica": "Art. 55: matrícula obrigatória pelos pais.",
+      "dicaBolso": "Pais: matricular os filhos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), arts. 55 e 129, V; Lei nº 9.394/1996, art. 6º (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "De acordo com o art. 54 do ECA, o acesso ao ensino obrigatório e gratuito é direito público subjetivo, e o seu não oferecimento pelo poder público, ou sua oferta irregular:",
+      "alternativas": [
+        "é tolerado em municípios de pequeno porte.",
+        "importa responsabilidade da autoridade competente.",
+        "deve ser compensado pela família.",
+        "só gera efeitos se houver reclamação escrita dos pais.",
+        "é resolvido exclusivamente pelo Conselho Escolar."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 54, §2º, do ECA diz que o não oferecimento do ensino obrigatório pelo poder público, ou sua oferta irregular, importa responsabilidade da autoridade competente. O §1º declara o acesso ao ensino obrigatório e gratuito direito público subjetivo, regra também presente na CF (art. 208, §§ 1º e 2º).",
+      "aula": {
+        "titulo": "Responsabilidade pela falta de vaga",
+        "texto": "**§1º:** ensino obrigatório e gratuito é **direito público subjetivo**. **§2º:** não oferecer ou oferecer de forma irregular **importa responsabilidade da autoridade competente**. **§3º:** o poder público deve **recensear** os educandos, fazer a **chamada** e zelar, com os pais, pela **frequência**.",
+        "exemplos": ["Prefeito e secretário podem ser responsabilizados pela falta de vagas."],
+        "macete": "Faltou vaga, alguém responde.",
+        "atencao": "A mesma regra está na CF, art. 208, §2º."
+      },
+      "dica": "Oferta irregular = responsabilidade da autoridade.",
+      "dicaBolso": "Sem vaga: autoridade responde.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), art. 54, §§ 1º a 3º; CF/1988, art. 208, §§ 1º e 2º (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Entre os deveres do Estado previstos no art. 54 do ECA, está assegurar à criança e ao adolescente:",
+      "alternativas": [
+        "atendimento em creche e pré-escola às crianças de zero a cinco anos de idade.",
+        "ensino superior gratuito a todos, independentemente de processo seletivo.",
+        "transporte particular individual para todos os alunos.",
+        "ensino noturno exclusivo para crianças de 6 a 10 anos.",
+        "atendimento educacional especializado somente em escolas especiais."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 54, IV, do ECA assegura atendimento em creche e pré-escola às crianças de zero a cinco anos. O inciso III garante atendimento educacional especializado aos portadores de deficiência, preferencialmente na rede regular; o VI prevê ensino noturno regular adequado ao adolescente trabalhador; o V, acesso aos níveis mais elevados de ensino segundo a capacidade de cada um.",
+      "aula": {
+        "titulo": "Deveres do Estado no art. 54",
+        "texto": "Entre outros: **III** AEE, **preferencialmente na rede regular**; **IV** **creche e pré-escola** de **0 a 5 anos**; **V** acesso aos níveis mais elevados do ensino, da pesquisa e da criação artística, **segundo a capacidade de cada um**; **VI** **ensino noturno** regular adequado ao **adolescente trabalhador**; **VII** programas suplementares de material didático, transporte, alimentação e saúde.",
+        "exemplos": ["Merenda e transporte escolar são programas suplementares."],
+        "macete": "Creche 0–5; noturno para o adolescente trabalhador.",
+        "atencao": "Ensino superior: segundo a capacidade de cada um, não acesso irrestrito."
+      },
+      "dica": "Art. 54, IV: creche e pré-escola de 0 a 5 anos.",
+      "dicaBolso": "Creche e pré: 0 a 5.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), art. 54, III a VII (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Sobre o Conselho Tutelar, nos termos do ECA, assinale a alternativa INCORRETA.",
+      "alternativas": [
+        "É órgão permanente e autônomo.",
+        "É órgão não jurisdicional.",
+        "É encarregado pela sociedade de zelar pelo cumprimento dos direitos da criança e do adolescente.",
+        "Em cada Município haverá, no mínimo, um Conselho Tutelar composto de cinco membros escolhidos pela população local.",
+        "É órgão do Poder Judiciário, subordinado ao juiz da infância e da juventude."
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 131 do ECA define o Conselho Tutelar como órgão permanente e autônomo, não jurisdicional, encarregado pela sociedade de zelar pelos direitos da criança e do adolescente. Ele não integra o Judiciário nem se subordina ao juiz. O art. 132 prevê ao menos um Conselho por Município, com cinco membros escolhidos pela população local, para mandato de quatro anos.",
+      "aula": {
+        "titulo": "Conselho Tutelar (arts. 131 a 136)",
+        "texto": "**Permanente** (não se extingue), **autônomo** (decide sem subordinação) e **não jurisdicional** (não julga). **5 membros** escolhidos pela **população local**, **mandato de 4 anos**, permitida recondução por novos processos de escolha. Requisitos (art. 133): **idoneidade moral**, **idade superior a 21 anos** e **residir no município**.",
+        "exemplos": ["O Conselho Tutelar pode requisitar serviços públicos de saúde e educação (art. 136, III)."],
+        "macete": "PAN: Permanente, Autônomo, Não jurisdicional.",
+        "atencao": "Suas decisões só podem ser revistas pela autoridade judiciária a pedido de quem tenha legítimo interesse (art. 137)."
+      },
+      "dica": "Conselho Tutelar não é Judiciário.",
+      "dicaBolso": "CT: permanente, autônomo, não jurisdicional.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), arts. 131 a 133 e 137 (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Para a candidatura a membro do Conselho Tutelar, o art. 133 do ECA exige os seguintes requisitos:",
+      "alternativas": [
+        "reconhecida idoneidade moral, idade superior a 21 anos e residir no município.",
+        "nível superior completo, idade superior a 18 anos e filiação partidária.",
+        "experiência de 10 anos na área da infância e residência no estado.",
+        "idade superior a 30 anos e formação em Direito.",
+        "ser servidor público efetivo do município."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 133 do ECA exige três requisitos: reconhecida idoneidade moral, idade superior a 21 anos e residência no município. A lei municipal pode criar outras exigências, mas as alternativas B a E não são requisitos do ECA.",
+      "aula": {
+        "titulo": "Requisitos para conselheiro tutelar",
+        "texto": "**I** reconhecida **idoneidade moral**; **II** idade **superior a 21 anos**; **III** **residir no município**. A escolha é feita pela população local, em processo conduzido sob a responsabilidade do Conselho Municipal dos Direitos da Criança e do Adolescente e fiscalizado pelo Ministério Público (art. 139).",
+        "exemplos": ["Morador do município com 25 anos e boa reputação pode se candidatar."],
+        "macete": "Idôneo, 21+ e morador.",
+        "atencao": "É 'superior a 21', não '18'."
+      },
+      "dica": "Três requisitos: idoneidade, 21+ e residência.",
+      "dicaBolso": "Conselheiro: idôneo, 21+, morador.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), arts. 133 e 139 (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Conforme o art. 98 do ECA, as medidas de proteção à criança e ao adolescente são aplicáveis sempre que os direitos reconhecidos na lei forem ameaçados ou violados:\n\nI. por ação ou omissão da sociedade ou do Estado.\nII. por falta, omissão ou abuso dos pais ou responsável.\nIII. em razão de sua conduta.\n\nEstá correto o que se afirma em:",
+      "alternativas": ["I, apenas.", "I e II, apenas.", "II e III, apenas.", "I e III, apenas.", "I, II e III."],
+      "gabarito": "E",
+      "explicacao": "O art. 98 do ECA prevê as três hipóteses: ação ou omissão da sociedade ou do Estado (I), falta, omissão ou abuso dos pais ou responsável (II) e a própria conduta da criança ou do adolescente (III). Nessas situações aplicam-se as medidas do art. 101, como matrícula e frequência obrigatórias em estabelecimento oficial de ensino.",
+      "aula": {
+        "titulo": "Quando cabem medidas de proteção (art. 98)",
+        "texto": "Situação de risco: direitos **ameaçados ou violados** por **I** sociedade ou Estado; **II** pais ou responsável; **III** a própria **conduta** da criança ou do adolescente. Medidas (art. 101): encaminhamento aos pais mediante termo de responsabilidade; orientação, apoio e acompanhamento temporários; **matrícula e frequência obrigatórias** em escola oficial; inclusão em programas comunitários; tratamento médico ou psicológico; acolhimento, entre outras.",
+        "exemplos": ["Criança fora da escola: medida de matrícula e frequência obrigatórias."],
+        "macete": "Estado, família ou a própria conduta.",
+        "atencao": "Para criança que pratica ato infracional, cabem só medidas de proteção (art. 105)."
+      },
+      "dica": "Art. 98: três fontes de risco.",
+      "dicaBolso": "Risco: Estado, família ou conduta.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), arts. 98, 101 e 105 (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Segundo o ECA, é proibido qualquer trabalho a menores de:",
+      "alternativas": [
+        "dezesseis anos de idade, sem exceção.",
+        "quatorze anos de idade, salvo na condição de aprendiz.",
+        "doze anos de idade, salvo em atividades familiares.",
+        "dezoito anos de idade, salvo com autorização judicial.",
+        "dez anos de idade, salvo em atividades artísticas."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 60 do ECA proíbe qualquer trabalho a menores de quatorze anos de idade, salvo na condição de aprendiz. A Constituição, após a EC nº 20/1998, fixou a proibição de trabalho a menores de 16 anos, salvo na condição de aprendiz a partir dos 14 (art. 7º, XXXIII), mas a alternativa B reproduz o texto do ECA.",
+      "aula": {
+        "titulo": "Trabalho infantil",
+        "texto": "**ECA, art. 60:** proibido trabalho a **menores de 14 anos**, salvo como **aprendiz**. **CF, art. 7º, XXXIII (EC 20/1998):** proibido trabalho noturno, perigoso ou insalubre a menores de 18 e **qualquer trabalho a menores de 16**, salvo como **aprendiz, a partir de 14**.",
+        "exemplos": ["Adolescente de 15 anos pode ser jovem aprendiz."],
+        "macete": "CF: 16 (aprendiz a partir de 14); ECA, texto: 14 salvo aprendiz.",
+        "atencao": "Leia se a questão pede 'segundo o ECA' ou 'segundo a Constituição'."
+      },
+      "dica": "Pergunta 'segundo o ECA': 14 anos, salvo aprendiz.",
+      "dicaBolso": "ECA art. 60: 14, salvo aprendiz.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), art. 60; CF/1988, art. 7º, XXXIII (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "No processo educacional, conforme o art. 58 do ECA, respeitar-se-ão os valores culturais, artísticos e históricos próprios do contexto social da criança e do adolescente, garantindo-se a estes:",
+      "alternativas": [
+        "a liberdade da criação e o acesso às fontes de cultura.",
+        "a dispensa das atividades que não sejam da sua cultura de origem.",
+        "a escolha livre do currículo escolar.",
+        "a obrigatoriedade de estudar apenas a cultura local.",
+        "a isenção de avaliações formais."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 58 do ECA garante, no processo educacional, o respeito aos valores culturais, artísticos e históricos do contexto social da criança e do adolescente, assegurando-lhes a liberdade de criação e o acesso às fontes de cultura. Não autoriza dispensa de atividades nem escolha livre do currículo.",
+      "aula": {
+        "titulo": "Cultura e educação no ECA (arts. 58 e 59)",
+        "texto": "**Art. 58:** respeito aos **valores culturais, artísticos e históricos** do contexto social do aluno, com **liberdade de criação** e **acesso às fontes de cultura**. **Art. 59:** os **municípios**, com apoio dos estados e da União, estimularão recursos e espaços para programações **culturais, esportivas e de lazer** voltadas à infância e à juventude.",
+        "exemplos": ["Escola rural que valoriza as festas e os saberes da comunidade."],
+        "macete": "Respeitar a cultura do aluno e abrir as portas para outras.",
+        "atencao": "O art. 59 cita o município como protagonista dos espaços de cultura e lazer."
+      },
+      "dica": "Art. 58: liberdade de criação e acesso às fontes de cultura.",
+      "dicaBolso": "Art. 58: cultura do aluno.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), arts. 58 e 59 (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Leia a situação: durante o recreio, uma monitora percebe que um aluno de 7 anos tem hematomas nos braços e relata, com medo, que \"apanha quando faz bagunça em casa\". De acordo com o ECA, a conduta adequada da escola é:",
+      "alternativas": [
+        "aguardar novas marcas para ter certeza antes de qualquer providência.",
+        "conversar apenas com os pais e pedir que não repitam o castigo.",
+        "comunicar o caso ao Conselho Tutelar, pois os casos de suspeita ou confirmação de maus-tratos devem ser obrigatoriamente comunicados.",
+        "registrar o fato no diário de classe e não tomar outras medidas.",
+        "aplicar advertência ao aluno pela bagunça relatada."
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 13 do ECA determina que os casos de suspeita ou confirmação de castigo físico, tratamento cruel ou degradante e maus-tratos contra criança ou adolescente serão obrigatoriamente comunicados ao Conselho Tutelar, sem prejuízo de outras providências legais; o art. 56, I, repete o dever para os dirigentes escolares. Esperar certeza ou resolver só com os pais descumpre a lei.",
+      "aula": {
+        "titulo": "Suspeita de maus-tratos na escola",
+        "texto": "Basta a **suspeita**: casos de suspeita ou confirmação de **castigo físico**, **tratamento cruel ou degradante** e **maus-tratos** devem ser **obrigatoriamente comunicados ao Conselho Tutelar** (ECA, art. 13). O dirigente escolar tem o mesmo dever (art. 56, I), e deixar de comunicar é infração administrativa (art. 245).",
+        "exemplos": ["A monitora relata à direção, que comunica o Conselho Tutelar no mesmo dia."],
+        "macete": "Suspeitou, comunicou.",
+        "atencao": "O profissional deve acolher a criança e preservar o sigilo, sem expô-la aos colegas."
+      },
+      "dica": "Suspeita já basta para comunicar o Conselho Tutelar.",
+      "dicaBolso": "Suspeita de maus-tratos: Conselho Tutelar.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), arts. 13, 56, I, e 245 (planalto.gov.br). Edital de Sete Barras-SP 2026 (Monitor: comunicação de ocorrências; ECA)."
+    },
+    {
+      "enunciado": "Segundo o art. 5º do ECA, nenhuma criança ou adolescente será objeto de qualquer forma de:",
+      "alternativas": [
+        "negligência, discriminação, exploração, violência, crueldade e opressão, punido na forma da lei qualquer atentado, por ação ou omissão, aos seus direitos fundamentais.",
+        "avaliação escolar, salvo com autorização dos pais.",
+        "orientação disciplinar por parte da escola.",
+        "registro de frequência escolar.",
+        "atividade física obrigatória."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 5º do ECA proíbe que a criança ou o adolescente seja objeto de negligência, discriminação, exploração, violência, crueldade e opressão, e determina a punição, na forma da lei, de qualquer atentado aos seus direitos fundamentais, por ação ou omissão. Avaliação, orientação disciplinar e registro de frequência são práticas escolares legítimas.",
+      "aula": {
+        "titulo": "Proteção integral (art. 5º)",
+        "texto": "O ECA adota a **doutrina da proteção integral**: criança e adolescente são **sujeitos de direitos**. O art. 5º proíbe **negligência, discriminação, exploração, violência, crueldade e opressão**, e pune o atentado aos direitos fundamentais **por ação ou omissão**.",
+        "exemplos": ["Deixar de oferecer socorro a um aluno ferido é omissão."],
+        "macete": "NDEVCO: negligência, discriminação, exploração, violência, crueldade, opressão.",
+        "atencao": "A omissão também é punida."
+      },
+      "dica": "Art. 5º: punição por ação OU omissão.",
+      "dicaBolso": "Art. 5º: nenhuma forma de violência.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), art. 5º (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "Analise as afirmativas sobre as atribuições do Conselho Tutelar previstas no art. 136 do ECA.\n\nI. Atender as crianças e adolescentes nas hipóteses dos arts. 98 e 105, aplicando medidas de proteção.\nII. Atender e aconselhar os pais ou responsável, aplicando as medidas previstas no art. 129, I a VII.\nIII. Requisitar serviços públicos nas áreas de saúde, educação, serviço social, previdência, trabalho e segurança.\nIV. Julgar e aplicar medidas socioeducativas de internação ao adolescente infrator.\n\nEstá correto o que se afirma em:",
+      "alternativas": ["I, II e III, apenas.", "I e IV, apenas.", "II e IV, apenas.", "III e IV, apenas.", "I, II, III e IV."],
+      "gabarito": "A",
+      "explicacao": "I, II e III são atribuições do art. 136 (incisos I, II e III, a). A IV está errada: o Conselho Tutelar é órgão não jurisdicional e não aplica medida socioeducativa; a internação e as demais medidas socioeducativas são aplicadas pela autoridade judiciária.",
+      "aula": {
+        "titulo": "O que o Conselho Tutelar faz",
+        "texto": "Atende crianças e adolescentes e **aplica medidas de proteção**; atende e aconselha os **pais**; **requisita serviços públicos** (saúde, educação, assistência social, previdência, trabalho e segurança); **representa** à Justiça no descumprimento injustificado de suas deliberações; **encaminha ao Ministério Público** notícia de infração administrativa ou penal; **encaminha à Justiça** os casos de sua competência.",
+        "exemplos": ["Requisitar vaga em creche para criança em situação de risco."],
+        "macete": "Conselho protege e requisita; juiz julga.",
+        "atencao": "Medida socioeducativa é sempre aplicada pelo juiz."
+      },
+      "dica": "Conselho Tutelar não julga nem interna.",
+      "dicaBolso": "CT requisita; juiz julga.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), arts. 131 e 136 (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    },
+    {
+      "enunciado": "O art. 53-A do ECA determina que é dever da instituição de ensino, de clubes e agremiações recreativas e de estabelecimentos congêneres assegurar medidas de:",
+      "alternativas": [
+        "conscientização, prevenção e enfrentamento ao uso ou dependência de drogas ilícitas.",
+        "cobrança de mensalidades escolares.",
+        "seleção de alunos por desempenho esportivo.",
+        "controle de acesso à internet nas residências dos alunos.",
+        "publicidade de bebidas alcoólicas em eventos escolares."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 53-A, incluído pela Lei nº 13.840/2019, impõe às instituições de ensino, clubes e agremiações recreativas o dever de assegurar medidas de conscientização, prevenção e enfrentamento ao uso ou dependência de drogas ilícitas. A LDB tem dever semelhante no art. 12, XI.",
+      "aula": {
+        "titulo": "Prevenção às drogas na escola",
+        "texto": "**ECA, art. 53-A:** escolas, clubes e agremiações devem assegurar **conscientização, prevenção e enfrentamento** ao uso ou dependência de **drogas ilícitas**. **LDB, art. 12, XI:** a escola promove ambiente escolar seguro, com estratégias de prevenção e enfrentamento ao uso de drogas.",
+        "exemplos": ["Roda de conversa com profissionais do CAPS sobre drogas."],
+        "macete": "53-A: drogas; 56: Conselho Tutelar.",
+        "atencao": "O dever vale também para clubes e agremiações recreativas."
+      },
+      "dica": "Art. 53-A: prevenção às drogas ilícitas.",
+      "dicaBolso": "53-A: drogas.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), art. 53-A (Lei nº 13.840/2019); Lei nº 9.394/1996, art. 12, XI (planalto.gov.br). Edital de Sete Barras-SP 2026."
+    }
+  ]
+}

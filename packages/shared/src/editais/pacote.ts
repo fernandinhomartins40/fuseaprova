@@ -235,7 +235,7 @@ export function arquivoAutoralDo(p: PacoteEdital) {
       .string()
       .refine((s) => s in p.assuntosAutorais, `Assunto sem regra no pacote do edital ${p.slug}.`),
     nome: texto,
-    /** 'todos', ['todos'] ou os códigos do edital, em número ou texto ("305"; há editais com 1, 2...). */
+    /** 'todos', ['todos'] ou os códigos do edital (Palmital: 101 a 999; concursos novos: 1, 2...), em número ou texto. */
     cargos: z.union([
       z.literal('todos'),
       z.tuple([z.literal('todos')]).transform(() => 'todos' as const),

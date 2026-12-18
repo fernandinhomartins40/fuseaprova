@@ -1,0 +1,529 @@
+{
+  "assunto": "autoral-social-suas",
+  "nome": "Política de assistência social e SUAS",
+  "cargos": [3],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Segundo o art. 1º da Lei nº 8.742/1993 (Lei Orgânica da Assistência Social – LOAS), a assistência social, direito do cidadão e dever do Estado, é:",
+      "alternativas": [
+        "Política de Seguridade Social contributiva, restrita a quem contribui para a previdência.",
+        "Política de Seguridade Social não contributiva, que provê os mínimos sociais, realizada através de um conjunto integrado de ações de iniciativa pública e da sociedade, para garantir o atendimento às necessidades básicas.",
+        "ação filantrópica de caráter voluntário, sem responsabilidade estatal.",
+        "programa temporário de governo, dependente de decisão do prefeito.",
+        "benefício exclusivo de pessoas com deficiência."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 1º da LOAS define a assistência social como direito do cidadão e dever do Estado, Política de Seguridade Social não contributiva, que provê os mínimos sociais por meio de ações integradas de iniciativa pública e da sociedade. Diferente da previdência, não exige contribuição.",
+      "aula": {
+        "titulo": "Assistência social: direito e dever",
+        "texto": "A seguridade social (CF, art. 194) tem três pilares: **saúde** (universal), **previdência** (**contributiva**) e **assistência social** (**não contributiva**, a quem dela necessitar — CF, art. 203). A LOAS regulamenta a assistência como **direito do cidadão e dever do Estado**.",
+        "exemplos": ["O BPC é pago sem que a pessoa tenha contribuído para o INSS."],
+        "macete": "Assistência: não contributiva.",
+        "atencao": "Assistência social não é caridade nem favor."
+      },
+      "dica": "Assistência social é seguridade não contributiva.",
+      "dicaBolso": "LOAS art. 1º: não contributiva.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.742/1993 (LOAS), art. 1º; CF/1988, arts. 194 e 203 (planalto.gov.br). Edital de Sete Barras-SP 2026 (Assistente Social: LOAS) e de Irapuã-SP 2026 (CRAS)."
+    },
+    {
+      "enunciado": "De acordo com a LOAS, a assistência social tem por objetivos a proteção social, a vigilância socioassistencial e a defesa de direitos. A vigilância socioassistencial visa:",
+      "alternativas": [
+        "fiscalizar a conduta dos beneficiários e aplicar punições.",
+        "analisar territorialmente a capacidade protetiva das famílias e nela a ocorrência de vulnerabilidades, de ameaças, de vitimizações e danos.",
+        "substituir a atuação do Conselho Tutelar.",
+        "controlar exclusivamente as contas do fundo municipal.",
+        "realizar o policiamento comunitário."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 2º, II, da LOAS define a vigilância socioassistencial como a análise territorial da capacidade protetiva das famílias e da ocorrência de vulnerabilidades, ameaças, vitimizações e danos. Não tem caráter punitivo nem policial.",
+      "aula": {
+        "titulo": "Os três objetivos da assistência social (art. 2º)",
+        "texto": "**I Proteção social:** garantia da vida, redução de danos e prevenção de riscos (família, maternidade, infância, adolescência, velhice; integração ao trabalho; habilitação e reabilitação de PcD; BPC). **II Vigilância socioassistencial:** **análise territorial** da capacidade protetiva das famílias. **III Defesa de direitos:** acesso pleno aos direitos no conjunto das provisões socioassistenciais.",
+        "exemplos": ["Mapear bairros com mais famílias em situação de trabalho infantil para planejar a oferta de serviços."],
+        "macete": "Proteger, vigiar o território, defender direitos.",
+        "atencao": "Vigilância aqui é diagnóstico, não fiscalização."
+      },
+      "dica": "Vigilância socioassistencial = diagnóstico territorial.",
+      "dicaBolso": "Objetivos: proteção, vigilância, defesa.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.742/1993 (LOAS), art. 2º, I a III (planalto.gov.br). Edital de Irapuã-SP 2026 (Técnico de Referência: vigilância socioassistencial)."
+    },
+    {
+      "enunciado": "Entre os princípios da assistência social previstos no art. 4º da LOAS, está o respeito à dignidade do cidadão, à sua autonomia e ao seu direito a benefícios e serviços de qualidade, bem como à convivência familiar e comunitária, vedando-se:",
+      "alternativas": [
+        "o atendimento a populações rurais.",
+        "qualquer comprovação vexatória de necessidade.",
+        "a divulgação dos benefícios.",
+        "a participação da população no controle das ações.",
+        "a universalização dos direitos sociais."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 4º, III, da LOAS veda qualquer comprovação vexatória de necessidade. Os demais princípios incluem a supremacia do atendimento às necessidades sociais sobre a rentabilidade econômica, a universalização dos direitos sociais, a igualdade de direitos entre populações urbanas e rurais e a divulgação ampla dos benefícios e serviços.",
+      "aula": {
+        "titulo": "Princípios da LOAS (art. 4º)",
+        "texto": "**I** supremacia das necessidades sociais sobre a **rentabilidade econômica**; **II** **universalização** dos direitos sociais; **III** respeito à **dignidade**, vedada a **comprovação vexatória** de necessidade; **IV** **igualdade** de acesso, com equivalência entre populações **urbanas e rurais**; **V** **divulgação ampla** dos benefícios, serviços, programas e projetos.",
+        "exemplos": ["Exigir que a família exponha sua pobreza em público para receber cesta básica viola a LOAS."],
+        "macete": "Dignidade sem humilhação.",
+        "atencao": "As diretrizes (art. 5º) são outra lista: descentralização, participação e primazia do Estado."
+      },
+      "dica": "Vedada a comprovação vexatória de necessidade.",
+      "dicaBolso": "LOAS: sem comprovação vexatória.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.742/1993 (LOAS), art. 4º, I a V (planalto.gov.br). Edital de Sete Barras-SP 2026 e de Irapuã-SP 2026."
+    },
+    {
+      "enunciado": "A organização da assistência social, segundo o art. 5º da LOAS, tem como diretrizes:",
+      "alternativas": [
+        "centralização na União, participação facultativa e primazia das entidades privadas.",
+        "descentralização político-administrativa, com comando único das ações em cada esfera de governo; participação da população, por meio de organizações representativas, na formulação das políticas e no controle das ações; e primazia da responsabilidade do Estado na condução da política de assistência social.",
+        "privatização dos serviços e cobrança de taxas dos usuários.",
+        "atuação exclusiva do município, sem cofinanciamento.",
+        "gestão pelos próprios beneficiários, sem participação estatal."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º da LOAS fixa três diretrizes: descentralização político-administrativa com comando único em cada esfera; participação da população na formulação e no controle; e primazia da responsabilidade do Estado na condução da política em cada esfera de governo.",
+      "aula": {
+        "titulo": "Diretrizes da LOAS (art. 5º)",
+        "texto": "**I** **descentralização** político-administrativa + **comando único** em cada esfera; **II** **participação popular** na formulação e no controle; **III** **primazia da responsabilidade do Estado**. A PNAS acrescenta a **centralidade na família** (matricialidade sociofamiliar).",
+        "exemplos": ["Conferência municipal de assistência social: participação popular."],
+        "macete": "Descentralizar, participar, Estado em primeiro.",
+        "atencao": "Entidades privadas complementam; a primazia é do Estado."
+      },
+      "dica": "Três diretrizes: descentralização, participação e primazia do Estado.",
+      "dicaBolso": "LOAS art. 5º: 3 diretrizes.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.742/1993 (LOAS), art. 5º (planalto.gov.br); BRASIL. MDS. Política Nacional de Assistência Social – PNAS/2004. Edital de Sete Barras-SP 2026 e de Irapuã-SP 2026."
+    },
+    {
+      "enunciado": "Segundo a LOAS, a proteção social básica tem como objetivo:",
+      "alternativas": [
+        "a reconstrução de vínculos familiares e comunitários de famílias e indivíduos em situação de violação de direitos.",
+        "prevenir situações de vulnerabilidade e risco social, por meio do desenvolvimento de potencialidades e aquisições e do fortalecimento de vínculos familiares e comunitários.",
+        "o acolhimento institucional de crianças afastadas do convívio familiar.",
+        "o atendimento hospitalar de urgência.",
+        "a aplicação de medidas socioeducativas."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 6º-A, I, da LOAS define a proteção social básica como o conjunto de serviços, programas, projetos e benefícios que visa prevenir situações de vulnerabilidade e risco social, desenvolvendo potencialidades e aquisições e fortalecendo vínculos. A reconstrução de vínculos em situação de violação de direitos é objetivo da proteção social especial (art. 6º-A, II).",
+      "aula": {
+        "titulo": "Proteção básica x especial",
+        "texto": "**Básica:** **prevenir** vulnerabilidade e risco; fortalecer vínculos. Unidade: **CRAS**. Serviços: **PAIF**, **SCFV**, **PSB no domicílio**. **Especial:** **direitos já violados** (violência, abandono, trabalho infantil, situação de rua). **Média complexidade** (vínculos não rompidos): **CREAS**, PAEFI. **Alta complexidade** (vínculos rompidos): **acolhimento**.",
+        "exemplos": ["Grupo de convivência de idosos no CRAS: básica.", "Acompanhamento de criança vítima de violência no CREAS: especial."],
+        "macete": "Básica previne; especial protege quem já teve direito violado.",
+        "atencao": "Alta complexidade = acolhimento (vínculos rompidos ou fragilizados ao extremo)."
+      },
+      "dica": "Básica = prevenção.",
+      "dicaBolso": "PSB previne; PSE protege.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.742/1993 (LOAS), art. 6º-A (planalto.gov.br); Resolução CNAS nº 109/2009 (Tipificação Nacional dos Serviços Socioassistenciais). Edital de Irapuã-SP 2026 (Proteção Social Básica e Especial)."
+    },
+    {
+      "enunciado": "Conforme o art. 6º-C da LOAS, o Centro de Referência de Assistência Social (CRAS) é:",
+      "alternativas": [
+        "unidade pública estadual destinada exclusivamente ao acolhimento institucional.",
+        "unidade pública municipal, de base territorial, localizada em áreas com maiores índices de vulnerabilidade e risco social, destinada à articulação dos serviços socioassistenciais no seu território de abrangência e à prestação de serviços, programas e projetos de proteção social básica às famílias.",
+        "entidade privada sem fins lucrativos que atende pessoas em situação de rua.",
+        "órgão do Poder Judiciário responsável por medidas protetivas.",
+        "unidade de saúde da atenção básica."
+      ],
+      "gabarito": "B",
+      "explicacao": "O §1º do art. 6º-C da LOAS define o CRAS como unidade pública municipal, de base territorial, localizada em áreas de maior vulnerabilidade e risco social, para articular os serviços no território e ofertar a proteção social básica. O CREAS (§2º) é a unidade da proteção social especial de média complexidade.",
+      "aula": {
+        "titulo": "CRAS e CREAS",
+        "texto": "**CRAS:** unidade **pública municipal**, **de base territorial**, em áreas de **maior vulnerabilidade**; oferta **PAIF** (exclusivo do CRAS) e organiza a rede de **proteção básica** no território. **CREAS:** unidade **pública** de abrangência **municipal, estadual ou regional**; oferta **PAEFI** e atende famílias e indivíduos com **direitos violados**.",
+        "exemplos": ["Família com dificuldades financeiras e vínculos fragilizados procura o CRAS."],
+        "macete": "CRAS = prevenção no território; CREAS = direitos violados.",
+        "atencao": "O PAIF só pode ser ofertado no CRAS."
+      },
+      "dica": "CRAS: pública, municipal, territorial, proteção básica.",
+      "dicaBolso": "CRAS = PSB + PAIF.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.742/1993 (LOAS), art. 6º-C, §§ 1º e 2º (planalto.gov.br). Edital de Irapuã-SP 2026 (CRAS: finalidade e atribuições)."
+    },
+    {
+      "enunciado": "Segundo a LOAS, o Serviço de Proteção e Atendimento Integral à Família (PAIF), integrante da proteção social básica, tem por finalidade:",
+      "alternativas": [
+        "prevenir o rompimento dos vínculos familiares e a violência no âmbito de suas relações, garantindo o direito à convivência familiar e comunitária.",
+        "acolher crianças afastadas da família por decisão judicial.",
+        "executar medidas socioeducativas de internação.",
+        "atender exclusivamente pessoas em situação de rua.",
+        "conceder aposentadoria a idosos."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 24-A da LOAS institui o PAIF, que integra a proteção social básica, é ofertado no CRAS e consiste no trabalho social com famílias para prevenir o rompimento dos vínculos familiares e a violência, garantindo o direito à convivência familiar e comunitária. O acompanhamento de famílias com direitos violados é do PAEFI (art. 24-B).",
+      "aula": {
+        "titulo": "PAIF",
+        "texto": "**PAIF:** trabalho social **continuado** com **famílias**, no **CRAS**, para **fortalecer a função protetiva**, **prevenir** a ruptura de vínculos e a violência, promover **acesso a direitos**. Ações: **acolhida**, **oficinas com famílias**, **ações comunitárias**, **ações particularizadas** e **encaminhamentos**.",
+        "exemplos": ["Oficina com mães sobre cuidados na primeira infância, no CRAS."],
+        "macete": "PAIF = família no CRAS, prevenção.",
+        "atencao": "PAEFI = família com direito violado, no CREAS."
+      },
+      "dica": "PAIF: prevenir rompimento de vínculos.",
+      "dicaBolso": "PAIF (CRAS) x PAEFI (CREAS).",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.742/1993 (LOAS), arts. 24-A e 24-B (planalto.gov.br); Resolução CNAS nº 109/2009. Edital de Irapuã-SP 2026 (PAIF)."
+    },
+    {
+      "enunciado": "A Tipificação Nacional de Serviços Socioassistenciais (Resolução CNAS nº 109/2009) organiza os serviços por níveis de complexidade. São serviços da proteção social básica:",
+      "alternativas": [
+        "PAIF; Serviço de Convivência e Fortalecimento de Vínculos; Serviço de Proteção Social Básica no Domicílio para Pessoas com Deficiência e Idosas.",
+        "PAEFI; Serviço Especializado em Abordagem Social; Serviço de Acolhimento Institucional.",
+        "Serviço de Acolhimento em Família Acolhedora; Serviço de Acolhimento em República.",
+        "Serviço de proteção a adolescentes em cumprimento de medida socioeducativa de Liberdade Assistida e de Prestação de Serviços à Comunidade.",
+        "Serviço Especializado para Pessoas em Situação de Rua; Serviço de Proteção em Situações de Calamidades."
+      ],
+      "gabarito": "A",
+      "explicacao": "Na Tipificação, a proteção social básica reúne três serviços: PAIF, SCFV e Serviço de Proteção Social Básica no Domicílio para Pessoas com Deficiência e Idosas. PAEFI, Abordagem Social, medidas socioeducativas em meio aberto e Pessoas em Situação de Rua são de média complexidade; acolhimentos e calamidades, de alta complexidade.",
+      "aula": {
+        "titulo": "Tipificação Nacional (Res. CNAS 109/2009)",
+        "texto": "**Básica (3):** PAIF; SCFV; PSB no Domicílio para PcD e idosas. **Especial de média (5):** PAEFI; Abordagem Social; medidas socioeducativas em meio aberto (LA e PSC); PSE para PcD, idosas e famílias; Pessoas em Situação de Rua. **Especial de alta (4):** Acolhimento Institucional; Acolhimento em República; Acolhimento em Família Acolhedora; Proteção em Situações de Calamidades Públicas e Emergências.",
+        "exemplos": ["Visita domiciliar a idoso com dependência para fortalecer o cuidado familiar: PSB no domicílio."],
+        "macete": "Básica 3, média 5, alta 4.",
+        "atencao": "LA e PSC são média complexidade (CREAS)."
+      },
+      "dica": "Básica: PAIF, SCFV e PSB no domicílio.",
+      "dicaBolso": "Tipificação: 3-5-4.",
+      "fonte": "Autoral (Fuse Aprova). Base: CONSELHO NACIONAL DE ASSISTÊNCIA SOCIAL. Resolução nº 109, de 11 de novembro de 2009 (Tipificação Nacional de Serviços Socioassistenciais). Edital de Irapuã-SP 2026 (Serviço de Proteção Social Básica no Domicílio)."
+    },
+    {
+      "enunciado": "O Serviço de Convivência e Fortalecimento de Vínculos (SCFV), conforme a Tipificação Nacional de Serviços Socioassistenciais, é:",
+      "alternativas": [
+        "serviço de alta complexidade, que acolhe pessoas com vínculos rompidos.",
+        "serviço realizado em grupos, organizado a partir de percursos, de modo a garantir aquisições progressivas aos seus usuários, de acordo com o seu ciclo de vida, a fim de complementar o trabalho social com famílias e prevenir a ocorrência de situações de risco social.",
+        "serviço exclusivo para adolescentes em conflito com a lei.",
+        "atendimento psicoterápico individual.",
+        "programa de transferência de renda."
+      ],
+      "gabarito": "B",
+      "explicacao": "A Tipificação define o SCFV como serviço da proteção social básica, realizado em grupos, organizado em percursos por ciclos de vida, para complementar o trabalho social com famílias (PAIF) e prevenir situações de risco. Não é psicoterapia, transferência de renda nem serviço de alta complexidade.",
+      "aula": {
+        "titulo": "SCFV",
+        "texto": "Serviço da **proteção básica**, **em grupos**, por **ciclos de vida** (crianças, adolescentes, jovens, adultos, idosos), **complementar ao PAIF**, com foco em **convivência**, **vínculos**, **participação** e **prevenção**. Referenciado ao **CRAS**.",
+        "exemplos": ["Grupo de adolescentes que discute projeto de vida e faz atividades culturais."],
+        "macete": "SCFV = grupos + vínculos + ciclo de vida.",
+        "atencao": "O SCFV é referenciado ao CRAS e articulado ao PAIF."
+      },
+      "dica": "SCFV: grupos por ciclo de vida, complementar ao PAIF.",
+      "dicaBolso": "SCFV: convivência em grupo.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução CNAS nº 109/2009 (Tipificação Nacional de Serviços Socioassistenciais), Serviço de Convivência e Fortalecimento de Vínculos. Edital de Irapuã-SP 2026 (SCFV)."
+    },
+    {
+      "enunciado": "Segundo a LOAS, o Benefício de Prestação Continuada (BPC) é a garantia de um salário-mínimo mensal à pessoa com deficiência e ao idoso com ______ anos ou mais que comprovem não possuir meios de prover a própria manutenção nem de tê-la provida por sua família.\n\nAssinale a alternativa que preenche corretamente a lacuna.",
+      "alternativas": ["60", "62", "65", "70", "67"],
+      "gabarito": "C",
+      "explicacao": "O art. 20 da LOAS garante o BPC ao idoso com 65 anos ou mais e à pessoa com deficiência que comprovem não possuir meios de prover a própria manutenção nem de tê-la provida pela família. O Estatuto da Pessoa Idosa considera idosa a pessoa com 60 anos ou mais, mas a idade do BPC é 65.",
+      "aula": {
+        "titulo": "BPC (art. 20 da LOAS)",
+        "texto": "**Valor:** 1 salário-mínimo mensal. **Público:** **idoso com 65 anos ou mais** e **pessoa com deficiência** (impedimento de longo prazo: **mínimo de 2 anos**). **Renda:** familiar per capita igual ou inferior a **1/4 do salário-mínimo** (o regulamento pode ampliar até 1/2, conforme a lei). **Revisão:** a cada **2 anos** (art. 21). É benefício **assistencial**, não aposentadoria.",
+        "exemplos": ["Idosa de 66 anos, sem renda e sem família que a sustente, pode requerer o BPC."],
+        "macete": "BPC: 65 anos, 1 salário, revisão a cada 2 anos.",
+        "atencao": "Idoso no Estatuto = 60+; idoso para o BPC = 65+."
+      },
+      "dica": "BPC: idoso com 65 anos ou mais.",
+      "dicaBolso": "BPC: 65+.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.742/1993 (LOAS), arts. 20, caput, §§ 2º, 3º e 10, e 21 (planalto.gov.br); Lei nº 10.741/2003, art. 1º. Edital de Sete Barras-SP 2026 e de Irapuã-SP 2026."
+    },
+    {
+      "enunciado": "Para efeito de concessão do BPC, a LOAS considera impedimento de longo prazo aquele que produza efeitos pelo prazo mínimo de:",
+      "alternativas": ["6 meses.", "1 ano.", "2 anos.", "5 anos.", "10 anos."],
+      "gabarito": "C",
+      "explicacao": "O art. 20, §10, da LOAS considera impedimento de longo prazo aquele que produza efeitos pelo prazo mínimo de 2 anos. A deficiência é avaliada pelo modelo biopsicossocial (impedimento em interação com barreiras).",
+      "aula": {
+        "titulo": "Impedimento de longo prazo",
+        "texto": "Para o BPC, a pessoa com deficiência tem **impedimento de longo prazo** (físico, mental, intelectual ou sensorial) que, com **barreiras**, obstrui sua participação. **Longo prazo = no mínimo 2 anos** (art. 20, §10). A avaliação é **médica e social**, feita pelo INSS.",
+        "exemplos": ["Lesão que limitará a pessoa por, no mínimo, dois anos pode caracterizar impedimento de longo prazo."],
+        "macete": "Longo prazo: 2 anos.",
+        "atencao": "Também é de 2 anos o prazo de revisão do BPC (art. 21)."
+      },
+      "dica": "Longo prazo = mínimo de 2 anos.",
+      "dicaBolso": "Impedimento longo: 2 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.742/1993 (LOAS), art. 20, §§ 2º e 10 (planalto.gov.br). Edital de Sete Barras-SP 2026 (LOAS)."
+    },
+    {
+      "enunciado": "Os benefícios eventuais, conforme o art. 22 da LOAS, são:",
+      "alternativas": [
+        "pagamentos mensais e vitalícios a idosos.",
+        "provisões suplementares e provisórias que integram organicamente as garantias do SUAS e são prestadas aos cidadãos e às famílias em virtude de nascimento, morte, situações de vulnerabilidade temporária e de calamidade pública.",
+        "aposentadorias especiais pagas pelo INSS.",
+        "bolsas de estudo para universitários.",
+        "indenizações por acidente de trabalho."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 22 da LOAS define os benefícios eventuais como provisões suplementares e provisórias, prestadas em virtude de nascimento, morte, vulnerabilidade temporária e calamidade pública. A concessão e o valor são definidos pelos Estados, DF e Municípios, com base em critérios e prazos dos respectivos conselhos de assistência social.",
+      "aula": {
+        "titulo": "Benefícios eventuais",
+        "texto": "**Provisórios e suplementares**, nas situações de **nascimento**, **morte** (auxílio-funeral), **vulnerabilidade temporária** e **calamidade pública**. Regulamentados e pagos pelos **municípios** (e Estados/DF), conforme critérios dos **conselhos de assistência social**.",
+        "exemplos": ["Auxílio-natalidade para família em vulnerabilidade.", "Auxílio após enchente."],
+        "macete": "Eventual = nasce, morre, aperta ou desaba.",
+        "atencao": "BPC é continuado; benefício eventual é provisório."
+      },
+      "dica": "Eventuais: nascimento, morte, vulnerabilidade temporária e calamidade.",
+      "dicaBolso": "Benefício eventual: provisório.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.742/1993 (LOAS), art. 22 (planalto.gov.br). Edital de Sete Barras-SP 2026 e de Irapuã-SP 2026."
+    },
+    {
+      "enunciado": "Segundo o art. 30 da LOAS, é condição para os repasses aos Municípios, aos Estados e ao Distrito Federal dos recursos de que trata a lei a efetiva instituição e funcionamento de:",
+      "alternativas": [
+        "Conselho de Assistência Social, de composição paritária entre governo e sociedade civil; Fundo de Assistência Social, com orientação e controle dos respectivos Conselhos; e Plano de Assistência Social.",
+        "Conselho Tutelar, Câmara de Vereadores e Secretaria de Saúde.",
+        "Plano Diretor, Lei Orgânica e Código de Posturas.",
+        "Fundo de Previdência, Plano de Cargos e Ouvidoria.",
+        "Conselho de Educação, Fundo da Educação e Plano Municipal de Educação."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 30 da LOAS condiciona os repasses à efetiva instituição e funcionamento do Conselho de Assistência Social (paritário), do Fundo de Assistência Social (controlado pelo conselho) e do Plano de Assistência Social. O parágrafo único exige ainda a comprovação orçamentária de recursos próprios destinados à assistência social.",
+      "aula": {
+        "titulo": "CPF da assistência social",
+        "texto": "Para receber recursos: **C**onselho (paritário), **P**lano e **F**undo de Assistência Social, e **recursos próprios** alocados no fundo (art. 30, parágrafo único). Os conselhos são **instâncias deliberativas permanentes** e **paritárias** (art. 16).",
+        "exemplos": ["Município sem conselho funcionando não recebe o cofinanciamento federal."],
+        "macete": "CPF: Conselho, Plano, Fundo.",
+        "atencao": "O CNAS tem 18 membros (9 do governo e 9 da sociedade civil), mandato de 2 anos e uma recondução."
+      },
+      "dica": "Conselho, Plano e Fundo: CPF.",
+      "dicaBolso": "Repasse: CPF.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.742/1993 (LOAS), arts. 16, 17 e 30 (planalto.gov.br). Edital de Irapuã-SP 2026 (gestão, financiamento e controle social)."
+    },
+    {
+      "enunciado": "Conforme a LOAS, o Conselho Nacional de Assistência Social (CNAS) é composto por:",
+      "alternativas": [
+        "9 membros, todos indicados pelo Presidente da República, com mandato de 4 anos.",
+        "18 membros e respectivos suplentes, sendo 9 representantes governamentais e 9 da sociedade civil, com mandato de 2 anos, permitida uma única recondução por igual período.",
+        "27 membros, um por unidade da Federação.",
+        "12 membros eleitos pelos usuários, com mandato vitalício.",
+        "5 membros escolhidos pela população local."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 17 da LOAS define o CNAS com 18 membros e suplentes, metade governamentais e metade da sociedade civil (representantes dos usuários, das entidades e dos trabalhadores do setor), com mandato de 2 anos e uma única recondução. Cinco membros escolhidos pela população é a composição do Conselho Tutelar (ECA).",
+      "aula": {
+        "titulo": "CNAS",
+        "texto": "**18 membros**: **9 do governo** e **9 da sociedade civil** (usuários, entidades e trabalhadores do setor). **Mandato de 2 anos**, **uma recondução**. Os conselhos de assistência social são **deliberativos**, **permanentes** e **paritários** (art. 16).",
+        "exemplos": ["O CNAS aprova a Política Nacional de Assistência Social e normas como a Tipificação."],
+        "macete": "CNAS: 9 + 9, dois anos.",
+        "atencao": "Conselho Tutelar: 5 membros, 4 anos."
+      },
+      "dica": "18 membros, paridade, 2 anos.",
+      "dicaBolso": "CNAS: 18 membros.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.742/1993 (LOAS), arts. 16 e 17 (planalto.gov.br). Edital de Irapuã-SP 2026 (controle social e participação popular)."
+    },
+    {
+      "enunciado": "A Política Nacional de Assistência Social (PNAS/2004) adota, entre seus eixos estruturantes, a matricialidade sociofamiliar, que significa:",
+      "alternativas": [
+        "a centralidade da família como núcleo de apoio e proteção, foco das ações da política de assistência social.",
+        "que o atendimento deve ser apenas individual, sem considerar a família.",
+        "que somente famílias nucleares tradicionais podem ser atendidas.",
+        "a obrigação da família de substituir o Estado na proteção social.",
+        "o cadastro de famílias por ordem alfabética."
+      ],
+      "gabarito": "A",
+      "explicacao": "A matricialidade sociofamiliar coloca a família no centro da política de assistência social, como núcleo de proteção que deve ser apoiado para exercer sua função protetiva. A PNAS reconhece diferentes arranjos familiares e não transfere à família a responsabilidade do Estado.",
+      "aula": {
+        "titulo": "Eixos estruturantes do SUAS",
+        "texto": "**Matricialidade sociofamiliar**; **descentralização político-administrativa e territorialização**; **novas bases para a relação Estado e sociedade civil**; **financiamento**; **controle social**; **participação popular**; **política de recursos humanos**; **informação, monitoramento e avaliação**. A família é entendida em seus **diversos arranjos**.",
+        "exemplos": ["Plano de acompanhamento elaborado com toda a família, e não só com a criança atendida."],
+        "macete": "Matricial = família no centro.",
+        "atencao": "Territorialização: os serviços ficam perto de onde as famílias vivem."
+      },
+      "dica": "Matricialidade = família no centro.",
+      "dicaBolso": "PNAS: centralidade da família.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MDS. Política Nacional de Assistência Social – PNAS/2004; aprovada pela Resolução CNAS nº 145/2004. Edital de Irapuã-SP 2026 (Matricialidade sociofamiliar e territorialização)."
+    },
+    {
+      "enunciado": "A NOB-SUAS (2012) define as seguranças afiançadas pelo SUAS. A segurança que se refere à provisão de condições de recepção, escuta profissional qualificada, informação, referência e concessão de benefícios, bem como à oferta de cuidados em ambientes adequados quando necessário, é a segurança de:",
+      "alternativas": ["renda.", "acolhida.", "convívio familiar e comunitário.", "desenvolvimento de autonomia.", "apoio e auxílio."],
+      "gabarito": "B",
+      "explicacao": "A segurança de acolhida envolve recepção, escuta qualificada, informação, referência e, quando necessário, acolhimento em ambiente adequado. A de renda trata de benefícios monetários; a de convívio, do fortalecimento de vínculos; a de autonomia, do desenvolvimento de capacidades; a de apoio e auxílio, de benefícios eventuais em situações de riscos circunstanciais.",
+      "aula": {
+        "titulo": "Seguranças socioassistenciais",
+        "texto": "**Acolhida** (recepção, escuta, informação, acolhimento quando preciso); **renda** (benefícios continuados e transferência de renda); **convívio ou vivência familiar, comunitária e social**; **desenvolvimento de autonomia**; **apoio e auxílio** (benefícios eventuais e apoio em situações circunstanciais).",
+        "exemplos": ["Primeiro atendimento da família no CRAS, com escuta e orientação: acolhida."],
+        "macete": "Acolher, garantir renda, conviver, ganhar autonomia, apoiar.",
+        "atencao": "A PNAS/2004 já citava acolhida, renda e convívio; a NOB/2012 detalhou."
+      },
+      "dica": "Recepção e escuta = segurança de acolhida.",
+      "dicaBolso": "Seguranças: acolhida, renda, convívio...",
+      "fonte": "Autoral (Fuse Aprova). Base: CONSELHO NACIONAL DE ASSISTÊNCIA SOCIAL. Resolução nº 33/2012 (NOB-SUAS), art. 4º; BRASIL. MDS. PNAS/2004. Edital de Irapuã-SP 2026 (Seguranças socioassistenciais)."
+    },
+    {
+      "enunciado": "De acordo com a Lei nº 13.257/2016 (Marco Legal da Primeira Infância), considera-se primeira infância o período que abrange:",
+      "alternativas": [
+        "os primeiros 3 anos completos ou 36 meses de vida da criança.",
+        "os primeiros 6 anos completos ou 72 meses de vida da criança.",
+        "do nascimento aos 12 anos incompletos.",
+        "os primeiros 5 anos completos ou 60 meses de vida.",
+        "a gestação e o primeiro ano de vida, apenas."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 2º da Lei nº 13.257/2016 considera primeira infância o período dos primeiros 6 anos completos ou 72 meses de vida da criança. Esse é o público prioritário das ações de visitas domiciliares com gestantes e crianças de 0 a 6 anos.",
+      "aula": {
+        "titulo": "Marco Legal da Primeira Infância",
+        "texto": "**Primeira infância:** primeiros **6 anos completos** (**72 meses**). A lei prioriza políticas **intersetoriais** (saúde, educação, assistência social, cultura), o **brincar**, o **fortalecimento das famílias** e as **visitas domiciliares**. Também alterou o ECA e a CLT (licença-paternidade ampliada no Programa Empresa Cidadã).",
+        "exemplos": ["Visitas domiciliares a gestantes e crianças pequenas para apoiar a parentalidade."],
+        "macete": "Primeira infância: até 6 anos (72 meses).",
+        "atencao": "Não confunda com o conceito de criança do ECA (até 12 anos incompletos)."
+      },
+      "dica": "6 anos ou 72 meses.",
+      "dicaBolso": "Primeira infância: 0 a 6.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.257/2016 (Marco Legal da Primeira Infância), art. 2º (planalto.gov.br). Edital de Irapuã-SP 2026 (Lei nº 13.257/2016)."
+    },
+    {
+      "enunciado": "Leia a situação: durante uma visita domiciliar, a educadora social percebe sinais de que uma criança de 2 anos pode estar sofrendo negligência grave. Segundo as orientações do SUAS e do ECA, a conduta adequada é:",
+      "alternativas": [
+        "registrar a situação, comunicar imediatamente a equipe técnica de referência e seguir os fluxos da rede de proteção, inclusive a comunicação ao Conselho Tutelar.",
+        "confrontar a família e ameaçar retirar a criança de casa.",
+        "não registrar nada, para não expor a família.",
+        "comentar o caso com os vizinhos para obter mais informações.",
+        "levar a criança para sua própria casa até a situação ser resolvida."
+      ],
+      "gabarito": "A",
+      "explicacao": "O educador social identifica situações de risco e as comunica à equipe técnica de referência, que conduz o caso com a rede de proteção. O ECA (art. 13) exige a comunicação ao Conselho Tutelar dos casos de suspeita ou confirmação de maus-tratos. Confrontar, expor a família a terceiros ou retirar a criança por conta própria viola o sigilo, a ética e a lei.",
+      "aula": {
+        "titulo": "Risco identificado na visita",
+        "texto": "Passos: **observar** e **registrar** com objetividade; **comunicar** de imediato a **equipe técnica de referência**; seguir os **fluxos da rede** (Conselho Tutelar, saúde, CREAS); manter o **sigilo** e o **respeito** à família. Afastar a criança do lar é decisão da **autoridade competente**.",
+        "exemplos": ["Relatório objetivo: 'criança sozinha em casa às 10h, sem alimento visível'."],
+        "macete": "Registrar, comunicar, encaminhar, guardar sigilo.",
+        "atencao": "Educador social não aplica medida de proteção: comunica e encaminha."
+      },
+      "dica": "Comunicar a equipe e a rede, com sigilo.",
+      "dicaBolso": "Risco: comunicar à equipe.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.069/1990 (ECA), arts. 13, 101 e 136 (planalto.gov.br); Resolução CNAS nº 109/2009. Edital de Irapuã-SP 2026 (Educador Social: comunicação de situações de risco)."
+    },
+    {
+      "enunciado": "O Cadastro Único para Programas Sociais do Governo Federal (CadÚnico) é:",
+      "alternativas": [
+        "um instrumento de identificação e caracterização socioeconômica das famílias de baixa renda, usado para seleção e inclusão em programas sociais.",
+        "um programa que paga um salário-mínimo a todas as famílias cadastradas.",
+        "o registro de antecedentes criminais dos usuários.",
+        "um cadastro exclusivo de pessoas com deficiência.",
+        "um banco de dados de empregadores."
+      ],
+      "gabarito": "A",
+      "explicacao": "O CadÚnico é o instrumento de identificação e caracterização socioeconômica das famílias de baixa renda, usado pelo governo federal, estados e municípios para seleção e inclusão em programas sociais, como o Bolsa Família e a Tarifa Social de Energia. Estar cadastrado não garante, por si, o recebimento de benefício.",
+      "aula": {
+        "titulo": "Cadastro Único",
+        "texto": "**Instrumento** de **identificação e caracterização socioeconômica** das famílias de **baixa renda**. Base para programas como **Bolsa Família**, **BPC** (inscrição exigida), **Tarifa Social de Energia Elétrica** e outros. O cadastro é feito pelo **município**, geralmente no **CRAS** ou em posto do CadÚnico, e deve ser **atualizado**.",
+        "exemplos": ["Família atualiza o cadastro após o nascimento de um filho."],
+        "macete": "CadÚnico é porta de entrada, não benefício.",
+        "atencao": "O cadastro deve ser atualizado sempre que a situação da família mudar."
+      },
+      "dica": "CadÚnico identifica; programas selecionam.",
+      "dicaBolso": "CadÚnico: porta de entrada.",
+      "fonte": "Autoral (Fuse Aprova). Base: Decreto nº 11.016/2022 (Cadastro Único), arts. 1º e 2º (planalto.gov.br). Edital de Irapuã-SP 2026 (Noções de Cadastro Único)."
+    },
+    {
+      "enunciado": "Na proteção social especial de alta complexidade, conforme a Tipificação Nacional de Serviços Socioassistenciais, estão os serviços de:",
+      "alternativas": [
+        "acolhimento institucional, acolhimento em república, acolhimento em família acolhedora e proteção em situações de calamidades públicas e de emergências.",
+        "PAIF e SCFV.",
+        "abordagem social e PAEFI.",
+        "medidas socioeducativas em meio aberto.",
+        "proteção social básica no domicílio."
+      ],
+      "gabarito": "A",
+      "explicacao": "A alta complexidade, na Tipificação, reúne os serviços que garantem proteção integral a quem precisa ser retirado do núcleo familiar ou comunitário: acolhimento institucional, em república, em família acolhedora e proteção em calamidades e emergências. PAIF e SCFV são da básica; abordagem social, PAEFI e medidas em meio aberto, da média complexidade.",
+      "aula": {
+        "titulo": "Alta complexidade",
+        "texto": "Para quem tem **vínculos rompidos** ou precisa de **proteção integral** (moradia, alimentação, higiene): **acolhimento institucional** (abrigo, casa-lar, casa de passagem, instituição de longa permanência para idosos), **república**, **família acolhedora** e **calamidades**. O ECA dá **preferência ao acolhimento familiar** sobre o institucional (art. 34, §1º).",
+        "exemplos": ["Criança afastada da família por decisão judicial vai para família acolhedora."],
+        "macete": "Alta = acolher.",
+        "atencao": "Acolhimento é medida excepcional e provisória (ECA, art. 101, §1º)."
+      },
+      "dica": "Alta complexidade = acolhimentos e calamidades.",
+      "dicaBolso": "Alta: acolhimento.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução CNAS nº 109/2009 (Tipificação), Proteção Social Especial de Alta Complexidade; Lei nº 8.069/1990, arts. 34 e 101, §1º (planalto.gov.br). Edital de Sete Barras-SP 2026 (Acolhimento) e de Irapuã-SP 2026."
+    },
+    {
+      "enunciado": "Segundo o Código de Ética do/a Assistente Social (Resolução CFESS nº 273/1993), é princípio fundamental:",
+      "alternativas": [
+        "o reconhecimento da liberdade como valor ético central e das demandas políticas a ela inerentes: autonomia, emancipação e plena expansão dos indivíduos sociais.",
+        "a neutralidade política absoluta diante das desigualdades.",
+        "a prevalência dos interesses da instituição empregadora sobre os direitos dos usuários.",
+        "a recusa ao pluralismo de ideias.",
+        "o atendimento seletivo conforme a crença religiosa do usuário."
+      ],
+      "gabarito": "A",
+      "explicacao": "O primeiro princípio fundamental do Código de Ética de 1993 é o reconhecimento da liberdade como valor ético central e das demandas a ela inerentes: autonomia, emancipação e plena expansão dos indivíduos sociais. O Código também defende os direitos humanos, a democracia, a equidade, o pluralismo e o exercício sem discriminação.",
+      "aula": {
+        "titulo": "Princípios do Código de Ética (CFESS, 1993)",
+        "texto": "Entre os 11 princípios: **liberdade** como valor ético central; **defesa intransigente dos direitos humanos**; ampliação da **cidadania**; defesa da **democracia**; **equidade e justiça social**; eliminação de todas as formas de **preconceito**; **pluralismo**; opção por um projeto profissional ligado a nova ordem societária **sem exploração**; articulação com movimentos de outras categorias; compromisso com a **qualidade dos serviços**; exercício **sem discriminação**.",
+        "exemplos": ["Recusar atender alguém por sua orientação sexual viola o Código."],
+        "macete": "Liberdade é o valor ético central.",
+        "atencao": "O sigilo profissional é direito e dever do assistente social (arts. 15 a 18)."
+      },
+      "dica": "Valor ético central: liberdade.",
+      "dicaBolso": "Código CFESS: liberdade.",
+      "fonte": "Autoral (Fuse Aprova). Base: CONSELHO FEDERAL DE SERVIÇO SOCIAL. Código de Ética do/a Assistente Social (Resolução CFESS nº 273/1993), Princípios Fundamentais (cfess.org.br). Edital de Sete Barras-SP 2026 (Código de ética profissional)."
+    },
+    {
+      "enunciado": "A Lei nº 8.662/1993, que regulamenta a profissão de assistente social, estabelece que constituem atribuições privativas do assistente social, entre outras:",
+      "alternativas": [
+        "realizar vistorias, perícias técnicas, laudos periciais, informações e pareceres sobre a matéria de Serviço Social.",
+        "prescrever medicamentos a usuários em situação de vulnerabilidade.",
+        "julgar processos de guarda de crianças.",
+        "aplicar medidas socioeducativas a adolescentes.",
+        "realizar diagnóstico psicológico."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 5º da Lei nº 8.662/1993 lista atribuições privativas, como realizar vistorias, perícias técnicas, laudos periciais, informações e pareceres sobre matéria de Serviço Social (IV), além de coordenar, elaborar e avaliar planos e projetos na área, supervisionar estagiários e dirigir unidades de Serviço Social. Prescrever medicamentos, julgar e diagnosticar psicologicamente são atos de outras profissões ou do Judiciário.",
+      "aula": {
+        "titulo": "Lei 8.662/1993",
+        "texto": "**Art. 4º:** **competências** (podem ser compartilhadas com outras profissões), como elaborar e executar políticas sociais e orientar indivíduos e grupos. **Art. 5º:** **atribuições privativas**, como **perícias, laudos e pareceres em matéria de Serviço Social**, **supervisão direta de estagiários** de Serviço Social, **direção de unidades de Serviço Social** e **ensino de disciplinas** de Serviço Social. Fiscalização: **CFESS** e **CRESS**.",
+        "exemplos": ["Parecer social em processo de BPC elaborado por assistente social."],
+        "macete": "Privativa = só o assistente social faz.",
+        "atencao": "Competências (art. 4º) ≠ atribuições privativas (art. 5º)."
+      },
+      "dica": "Laudo e parecer em matéria de Serviço Social: privativos.",
+      "dicaBolso": "Art. 5º: atribuições privativas.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.662/1993, arts. 4º e 5º (planalto.gov.br). Edital de Sete Barras-SP 2026 (Assistente Social)."
+    },
+    {
+      "enunciado": "A Lei nº 11.340/2006 (Lei Maria da Penha) define as formas de violência doméstica e familiar contra a mulher. A conduta que configure retenção, subtração, destruição parcial ou total de objetos, instrumentos de trabalho, documentos pessoais, bens, valores e direitos ou recursos econômicos da mulher é classificada como violência:",
+      "alternativas": ["física.", "psicológica.", "sexual.", "patrimonial.", "moral."],
+      "gabarito": "D",
+      "explicacao": "O art. 7º, IV, da Lei Maria da Penha define a violência patrimonial como qualquer conduta que configure retenção, subtração, destruição de objetos, instrumentos de trabalho, documentos, bens, valores e direitos ou recursos econômicos, inclusive os destinados a satisfazer suas necessidades. Calúnia, difamação e injúria são violência moral (V).",
+      "aula": {
+        "titulo": "Cinco formas de violência (art. 7º)",
+        "texto": "**Física:** ofende a integridade ou a saúde corporal. **Psicológica:** dano emocional, controle, humilhação, ameaça, perseguição. **Sexual:** constranger a presenciar, manter ou participar de relação sexual não desejada, impedir método contraceptivo etc. **Patrimonial:** reter, subtrair ou destruir bens, documentos e recursos. **Moral:** calúnia, difamação ou injúria.",
+        "exemplos": ["Companheiro que esconde os documentos da mulher para impedi-la de trabalhar: violência patrimonial."],
+        "macete": "Patrimonial mexe com bens; moral, com a honra.",
+        "atencao": "A lei vale independentemente de orientação sexual (art. 5º, parágrafo único)."
+      },
+      "dica": "Reter documentos e bens = patrimonial.",
+      "dicaBolso": "Maria da Penha: 5 formas.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 11.340/2006, arts. 5º e 7º (planalto.gov.br). Edital de Sete Barras-SP 2026 (Lei nº 11.340/06)."
+    },
+    {
+      "enunciado": "Segundo o Estatuto da Pessoa Idosa (Lei nº 10.741/2003), é assegurada a pessoa idosa a prioridade especial, dentre os idosos, aos maiores de:",
+      "alternativas": ["65 anos.", "70 anos.", "75 anos.", "80 anos.", "85 anos."],
+      "gabarito": "D",
+      "explicacao": "O art. 3º, §2º, do Estatuto da Pessoa Idosa (incluído pela Lei nº 13.466/2017) assegura prioridade especial aos maiores de 80 anos, atendendo-se suas necessidades sempre preferencialmente em relação às demais pessoas idosas. A lei considera idosa a pessoa com idade igual ou superior a 60 anos (art. 1º).",
+      "aula": {
+        "titulo": "Estatuto da Pessoa Idosa",
+        "texto": "**Idosa:** **60 anos ou mais** (art. 1º). **Prioridade especial:** **maiores de 80 anos** (art. 3º, §2º). **Transporte coletivo urbano gratuito:** **65 anos ou mais** (art. 39). **BPC:** 65 anos (LOAS). Violência contra a pessoa idosa deve ser **comunicada obrigatoriamente** a autoridade sanitária, polícia, Ministério Público ou conselhos (art. 19).",
+        "exemplos": ["Fila de atendimento: idoso de 82 anos tem preferência sobre idoso de 64."],
+        "macete": "60 é idoso; 80 tem prioridade especial.",
+        "atencao": "Lei nº 14.423/2022 trocou 'idoso' por 'pessoa idosa' no texto."
+      },
+      "dica": "Prioridade especial: maiores de 80.",
+      "dicaBolso": "Pessoa idosa: 60+; especial 80+.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.741/2003 (Estatuto da Pessoa Idosa), arts. 1º, 3º, §2º, 19 e 39 (planalto.gov.br). Edital de Sete Barras-SP 2026 (Estatuto do idoso)."
+    },
+    {
+      "enunciado": "Na Lei Orgânica da Assistência Social, o Programa de Erradicação do Trabalho Infantil (PETI), de caráter intersetorial, integra a Política Nacional de Assistência Social e compreende transferências de renda, trabalho social com famílias e oferta de serviços socioeducativos para crianças e adolescentes que se encontrem em situação de trabalho, com idade inferior a:",
+      "alternativas": [
+        "14 anos, sem exceção.",
+        "16 anos, ressalvada a condição de aprendiz, a partir de 14 anos.",
+        "18 anos, em qualquer atividade.",
+        "12 anos, ressalvado o trabalho doméstico.",
+        "10 anos, apenas."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 24-C da LOAS institui o PETI para retirar crianças e adolescentes com idade inferior a 16 anos da situação de trabalho, ressalvada a condição de aprendiz a partir de 14 anos, em consonância com o art. 7º, XXXIII, da Constituição.",
+      "aula": {
+        "titulo": "PETI (art. 24-C da LOAS)",
+        "texto": "Programa **intersetorial**: **transferência de renda**, **trabalho social com famílias** e **serviços socioeducativos** para crianças e adolescentes em trabalho, com **menos de 16 anos**, ressalvada a **aprendizagem a partir dos 14**. Segue a **CF, art. 7º, XXXIII**.",
+        "exemplos": ["Criança que vende balas no semáforo é identificada pela abordagem social e a família é acompanhada."],
+        "macete": "Trabalho: proibido abaixo de 16, salvo aprendiz a partir de 14.",
+        "atencao": "Trabalho noturno, perigoso ou insalubre é proibido abaixo de 18."
+      },
+      "dica": "PETI: menos de 16 anos, salvo aprendiz aos 14.",
+      "dicaBolso": "PETI: < 16 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 8.742/1993 (LOAS), art. 24-C; CF/1988, art. 7º, XXXIII (planalto.gov.br). Edital de Sete Barras-SP 2026 (Trabalho Infantil)."
+    }
+  ]
+}

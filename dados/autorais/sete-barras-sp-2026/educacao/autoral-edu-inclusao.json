@@ -1,0 +1,431 @@
+{
+  "assunto": "autoral-edu-inclusao",
+  "nome": "Educação especial inclusiva",
+  "cargos": [1, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Segundo a Lei nº 13.146/2015 (Lei Brasileira de Inclusão da Pessoa com Deficiência), considera-se pessoa com deficiência aquela que tem:",
+      "alternativas": [
+        "qualquer dificuldade de aprendizagem, ainda que temporária.",
+        "impedimento de longo prazo de natureza física, mental, intelectual ou sensorial, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas.",
+        "doença crônica diagnosticada por médico, exclusivamente.",
+        "limitação física permanente, apenas.",
+        "laudo de incapacidade para o trabalho emitido pelo INSS."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 2º da LBI adota o modelo social da deficiência: impedimento de longo prazo (físico, mental, intelectual ou sensorial) que, em interação com barreiras, pode obstruir a participação plena e efetiva em igualdade de condições. A deficiência não se resume ao diagnóstico médico nem à limitação física.",
+      "aula": {
+        "titulo": "Conceito de deficiência na LBI",
+        "texto": "A LBI usa o **modelo biopsicossocial**: deficiência = **impedimento de longo prazo** + **barreiras**. Natureza do impedimento: **física, mental, intelectual ou sensorial**. A avaliação, quando necessária, é **biopsicossocial**, feita por equipe multiprofissional e interdisciplinar (art. 2º, §1º).",
+        "exemplos": ["Um cadeirante numa escola com rampas e elevador participa plenamente: a barreira foi removida."],
+        "macete": "Impedimento + barreira = deficiência.",
+        "atencao": "Dificuldade de aprendizagem passageira não é deficiência."
+      },
+      "dica": "Longo prazo + barreiras + participação.",
+      "dicaBolso": "LBI: modelo social da deficiência.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.146/2015 (LBI), art. 2º (planalto.gov.br). Edital de Sete Barras-SP 2026 (Educação inclusiva; LBI)."
+    },
+    {
+      "enunciado": "A Lei Brasileira de Inclusão (Lei nº 13.146/2015) classifica as barreiras em diferentes tipos. Atitudes ou comportamentos que impeçam ou prejudiquem a participação social da pessoa com deficiência em igualdade de condições e oportunidades com as demais pessoas são denominados barreiras:",
+      "alternativas": ["urbanísticas.", "arquitetônicas.", "atitudinais.", "tecnológicas.", "nos transportes."],
+      "gabarito": "C",
+      "explicacao": "O art. 3º, IV, e, da LBI define barreiras atitudinais como atitudes ou comportamentos que impeçam ou prejudiquem a participação social da pessoa com deficiência. As urbanísticas estão nas vias e espaços públicos; as arquitetônicas, nos edifícios; as tecnológicas dificultam o acesso às tecnologias; as dos transportes, nos sistemas e meios de transporte.",
+      "aula": {
+        "titulo": "Os seis tipos de barreira (LBI, art. 3º, IV)",
+        "texto": "**a) urbanísticas** (vias e espaços públicos); **b) arquitetônicas** (edifícios públicos e privados); **c) nos transportes**; **d) nas comunicações e na informação**; **e) atitudinais** (atitudes e comportamentos); **f) tecnológicas**.",
+        "exemplos": ["Professor que diz que o aluno com deficiência 'não vai aprender' cria barreira atitudinal.", "Escada sem rampa na escola: barreira arquitetônica."],
+        "macete": "Atitudinal = atitude; arquitetônica = prédio; urbanística = rua.",
+        "atencao": "Site da escola sem leitura de tela gera barreira nas comunicações ou tecnológica."
+      },
+      "dica": "Preconceito e descrença são barreiras atitudinais.",
+      "dicaBolso": "Barreira atitudinal = comportamento.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.146/2015 (LBI), art. 3º, IV, a a f (planalto.gov.br). Edital de Sete Barras-SP 2026 (Monitor: barreiras à participação no ambiente escolar)."
+    },
+    {
+      "enunciado": "Segundo o art. 3º, XIII, da Lei nº 13.146/2015, o profissional de apoio escolar é a pessoa que:",
+      "alternativas": [
+        "substitui o professor regente na condução das aulas.",
+        "exerce atividades de alimentação, higiene e locomoção do estudante com deficiência e atua em todas as atividades escolares nas quais se fizer necessária, excluídas as técnicas ou os procedimentos identificados com profissões legalmente estabelecidas.",
+        "realiza exclusivamente o diagnóstico clínico do estudante.",
+        "aplica medicamentos e realiza procedimentos de enfermagem.",
+        "elabora sozinho o plano de atendimento educacional especializado."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 3º, XIII, da LBI define o profissional de apoio escolar como quem exerce atividades de alimentação, higiene e locomoção do estudante com deficiência e atua em todas as atividades escolares necessárias, em todos os níveis e modalidades, em instituições públicas e privadas, excluídas as técnicas ou procedimentos de profissões regulamentadas. Ele não substitui o professor nem o profissional de saúde.",
+      "aula": {
+        "titulo": "Profissional de apoio escolar",
+        "texto": "Funções: **alimentação**, **higiene** e **locomoção** do estudante com deficiência, em **todas as atividades escolares** em que for necessário. **Não** realiza procedimentos de **profissões regulamentadas** (enfermagem, fisioterapia...). A oferta desse profissional é incumbência do poder público (art. 28, XVII).",
+        "exemplos": ["Ajudar o aluno a se alimentar no refeitório.", "Acompanhar a locomoção do aluno cadeirante até o pátio."],
+        "macete": "Apoio escolar: comer, higiene e locomoção.",
+        "atencao": "Ele atua em articulação com o professor regente e o AEE, sem substituí-los."
+      },
+      "dica": "Alimentação, higiene e locomoção, sem procedimentos de saúde.",
+      "dicaBolso": "Apoio escolar: AHL.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.146/2015 (LBI), arts. 3º, XIII, e 28, XVII (planalto.gov.br). Edital de Sete Barras-SP 2026 (Monitor: LBI art. 3º, XIII)."
+    },
+    {
+      "enunciado": "De acordo com o art. 27 da Lei nº 13.146/2015, a educação constitui direito da pessoa com deficiência, assegurados:",
+      "alternativas": [
+        "sistema educacional inclusivo em todos os níveis e aprendizado ao longo de toda a vida, de forma a alcançar o máximo desenvolvimento possível de seus talentos e habilidades físicas, sensoriais, intelectuais e sociais.",
+        "atendimento exclusivo em escolas especiais até os 18 anos.",
+        "matrícula apenas no ensino fundamental.",
+        "dispensa de avaliação escolar em qualquer situação.",
+        "frequência facultativa em todas as etapas."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 27 da LBI assegura à pessoa com deficiência sistema educacional inclusivo em todos os níveis e aprendizado ao longo de toda a vida, para alcançar o máximo desenvolvimento possível de seus talentos e habilidades, segundo suas características, interesses e necessidades de aprendizagem. O parágrafo único atribui ao Estado, à família, à comunidade escolar e à sociedade o dever de assegurar educação de qualidade, protegendo o estudante de violência, negligência e discriminação.",
+      "aula": {
+        "titulo": "Art. 27 da LBI",
+        "texto": "Educação inclusiva em **todos os níveis** e **ao longo da vida**, para o **máximo desenvolvimento** de talentos e habilidades. **Parágrafo único:** **Estado, família, comunidade escolar e sociedade** asseguram educação de qualidade e protegem contra **violência, negligência e discriminação**.",
+        "exemplos": ["Escola que recusa matrícula por causa da deficiência viola a LBI."],
+        "macete": "Todos os níveis, a vida inteira.",
+        "atencao": "A recusa de matrícula por motivo de deficiência é crime (Lei nº 7.853/1989, art. 8º, I, com redação dada pela LBI)."
+      },
+      "dica": "Sistema inclusivo em todos os níveis e ao longo da vida.",
+      "dicaBolso": "LBI art. 27: inclusão em todos os níveis.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.146/2015 (LBI), art. 27 e parágrafo único; Lei nº 7.853/1989, art. 8º, I (planalto.gov.br). Edital de Sete Barras-SP 2026 (LBI arts. 27 e 28)."
+    },
+    {
+      "enunciado": "Entre as incumbências do poder público previstas no art. 28 da Lei nº 13.146/2015, NÃO está:",
+      "alternativas": [
+        "oferta de educação bilíngue, em Libras como primeira língua e na modalidade escrita da língua portuguesa como segunda língua, em escolas e classes bilíngues e em escolas inclusivas.",
+        "adoção de medidas individualizadas e coletivas em ambientes que maximizem o desenvolvimento acadêmico e social dos estudantes com deficiência.",
+        "oferta de ensino da Libras, do Sistema Braille e de uso de recursos de tecnologia assistiva.",
+        "oferta de profissionais de apoio escolar.",
+        "matrícula obrigatória dos estudantes com deficiência em classes especiais separadas das turmas comuns."
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 28 da LBI prevê, entre outras, educação bilíngue (IV), medidas individualizadas e coletivas (V), ensino de Libras, Braille e tecnologia assistiva (XII) e profissionais de apoio escolar (XVII). Matrícula obrigatória em classes separadas contraria o sistema educacional inclusivo (inciso I).",
+      "aula": {
+        "titulo": "Incumbências do poder público (art. 28)",
+        "texto": "Destaques: **I** sistema inclusivo em todos os níveis; **II** acesso, permanência, participação e aprendizagem; **III** projeto pedagógico com **AEE** e **adaptações razoáveis**; **IV** educação **bilíngue** (Libras L1, português escrito L2); **V** medidas individualizadas e coletivas; **VII** **estudo de caso** e **plano de AEE**; **XI** professores para o AEE, **tradutores e intérpretes de Libras**, guias-intérpretes e profissionais de apoio; **XII** Libras, **Braille** e tecnologia assistiva; **XVII** profissionais de apoio escolar.",
+        "exemplos": ["Aluno cego aprende Braille no AEE e estuda na classe comum."],
+        "macete": "Inclusão é na classe comum, com apoio.",
+        "atencao": "Para o surdo, a Libras é a primeira língua e o português escrito, a segunda."
+      },
+      "dica": "Classe separada obrigatória contraria a LBI.",
+      "dicaBolso": "LBI art. 28: inclusão com apoio.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.146/2015 (LBI), art. 28, I a XVIII (planalto.gov.br). Edital de Sete Barras-SP 2026 (LBI arts. 27 e 28)."
+    },
+    {
+      "enunciado": "Conforme o art. 28, §1º, da Lei nº 13.146/2015, às instituições privadas, de qualquer nível e modalidade de ensino, aplica-se obrigatoriamente o disposto em diversos incisos do artigo, sendo:",
+      "alternativas": [
+        "permitida a cobrança de taxa extra para o profissional de apoio.",
+        "vedada a cobrança de valores adicionais de qualquer natureza em suas mensalidades, anuidades e matrículas no cumprimento dessas determinações.",
+        "facultada a recusa de matrícula quando o aluno precisar de adaptações.",
+        "autorizado limitar o número de alunos com deficiência a um por escola.",
+        "permitido cobrar o dobro da mensalidade de alunos com deficiência."
+      ],
+      "gabarito": "B",
+      "explicacao": "O §1º do art. 28 da LBI estende às escolas privadas a maior parte das incumbências do artigo e veda a cobrança de valores adicionais de qualquer natureza em mensalidades, anuidades e matrículas para cumpri-las. O STF confirmou a validade da regra na ADI 5357.",
+      "aula": {
+        "titulo": "Escola particular e inclusão",
+        "texto": "A escola **particular** também deve cumprir a LBI e **não pode cobrar a mais** por isso (art. 28, §1º). Ficam de fora apenas os incisos **IV** (educação bilíngue) e **VI** (pesquisas). O STF julgou a regra constitucional na **ADI 5357** (2016).",
+        "exemplos": ["Escola que cobra 'taxa de inclusão' viola a LBI."],
+        "macete": "Inclusão não tem sobretaxa.",
+        "atencao": "Recusar matrícula por causa da deficiência também é proibido."
+      },
+      "dica": "Vedada cobrança adicional de qualquer natureza.",
+      "dicaBolso": "Escola privada: sem taxa extra.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.146/2015 (LBI), art. 28, §1º (planalto.gov.br); STF, ADI 5357. Edital de Sete Barras-SP 2026 (LBI arts. 27 e 28)."
+    },
+    {
+      "enunciado": "Segundo o art. 28, §2º, da Lei nº 13.146/2015, os tradutores e intérpretes da Libras atuantes na educação básica devem, no mínimo, possuir:",
+      "alternativas": [
+        "ensino fundamental completo.",
+        "ensino médio completo e certificado de proficiência na Libras.",
+        "graduação em Letras-Libras, obrigatoriamente.",
+        "mestrado em linguística.",
+        "apenas experiência comprovada de dois anos."
+      ],
+      "gabarito": "B",
+      "explicacao": "O §2º do art. 28 da LBI exige dos tradutores e intérpretes da Libras que atuam na educação básica, no mínimo, ensino médio completo e certificado de proficiência na Libras. Para graduação e pós-graduação exige-se nível superior, com habilitação, prioritariamente, em Tradução e Interpretação em Libras.",
+      "aula": {
+        "titulo": "Intérprete de Libras na escola",
+        "texto": "**Educação básica:** no mínimo **ensino médio completo** + **certificado de proficiência em Libras**. **Graduação e pós-graduação:** **nível superior**, prioritariamente com habilitação em **Tradução e Interpretação em Libras**.",
+        "exemplos": ["Intérprete com ensino médio e certificado Prolibras pode atuar no fundamental."],
+        "macete": "Básica: médio + proficiência; superior: superior.",
+        "atencao": "A Libras é reconhecida como meio legal de comunicação pela Lei nº 10.436/2002."
+      },
+      "dica": "Educação básica: ensino médio + proficiência.",
+      "dicaBolso": "Intérprete: médio + certificado.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.146/2015 (LBI), art. 28, §2º; Lei nº 10.436/2002 (planalto.gov.br). Edital de Sete Barras-SP 2026 (Professor Auxiliar Libras)."
+    },
+    {
+      "enunciado": "Segundo a Lei nº 13.146/2015, adaptações razoáveis são:",
+      "alternativas": [
+        "adaptações, modificações e ajustes necessários e adequados que não acarretem ônus desproporcional e indevido, quando requeridos em cada caso, a fim de assegurar que a pessoa com deficiência possa gozar ou exercer, em igualdade de condições e oportunidades com as demais pessoas, todos os direitos e liberdades fundamentais.",
+        "reduções do conteúdo curricular para todos os alunos da turma.",
+        "dispensas de frequência concedidas pelo diretor.",
+        "transferências do aluno para escola especial.",
+        "mudanças arquitetônicas feitas apenas em prédios novos."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 3º, VI, da LBI define adaptações razoáveis como ajustes necessários e adequados, sem ônus desproporcional e indevido, requeridos em cada caso, para garantir igualdade de condições no exercício de direitos. A recusa de adaptação razoável é forma de discriminação (art. 4º, §1º).",
+      "aula": {
+        "titulo": "Adaptação razoável x desenho universal",
+        "texto": "**Adaptação razoável** (art. 3º, VI): ajuste **caso a caso**, sem ônus desproporcional. **Desenho universal** (art. 3º, II): produtos e ambientes **para todos, sem necessidade de adaptação**. **Recusar adaptação razoável é discriminação** (art. 4º, §1º).",
+        "exemplos": ["Prova ampliada para aluno com baixa visão é adaptação razoável.", "Escola com rampas desde o projeto segue o desenho universal."],
+        "macete": "Razoável = sob medida; universal = para todos de saída.",
+        "atencao": "A adaptação não reduz o direito de aprender o currículo."
+      },
+      "dica": "Adaptação razoável: caso a caso, sem ônus desproporcional.",
+      "dicaBolso": "Recusar adaptação = discriminar.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.146/2015 (LBI), arts. 3º, II e VI, e 4º, §1º (planalto.gov.br). Edital de Sete Barras-SP 2026 (Educação inclusiva)."
+    },
+    {
+      "enunciado": "Produtos, equipamentos, dispositivos, recursos, metodologias, estratégias, práticas e serviços que objetivem promover a funcionalidade, relacionada à atividade e à participação da pessoa com deficiência ou com mobilidade reduzida, visando à sua autonomia, independência, qualidade de vida e inclusão social, são definidos pela Lei nº 13.146/2015 como:",
+      "alternativas": ["desenho universal.", "tecnologia assistiva ou ajuda técnica.", "comunicação alternativa.", "acessibilidade urbanística.", "atendimento domiciliar."],
+      "gabarito": "B",
+      "explicacao": "O art. 3º, III, da LBI define tecnologia assistiva ou ajuda técnica como produtos, recursos, metodologias, estratégias, práticas e serviços que promovem a funcionalidade da pessoa com deficiência ou mobilidade reduzida, visando à autonomia, independência, qualidade de vida e inclusão social.",
+      "aula": {
+        "titulo": "Tecnologia assistiva",
+        "texto": "**Tecnologia assistiva (ajuda técnica):** tudo o que promove **funcionalidade**, **autonomia** e **participação**: produtos, equipamentos, metodologias, estratégias, práticas e **serviços**. Pode ser de baixa tecnologia (engrossador de lápis) ou alta (leitor de tela).",
+        "exemplos": ["Prancha de comunicação alternativa.", "Lupa eletrônica, reglete e punção para Braille."],
+        "macete": "Assistiva = assiste a pessoa a fazer sozinha.",
+        "atencao": "Não é só equipamento eletrônico: metodologias e serviços também contam."
+      },
+      "dica": "Tecnologia assistiva inclui metodologias e serviços.",
+      "dicaBolso": "TA = ajuda técnica.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.146/2015 (LBI), art. 3º, III (planalto.gov.br). Edital de Sete Barras-SP 2026 (Professor Auxiliar: adaptação de materiais)."
+    },
+    {
+      "enunciado": "De acordo com a Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva (MEC, 2008), o atendimento educacional especializado (AEE):",
+      "alternativas": [
+        "substitui a escolarização em classe comum.",
+        "complementa e/ou suplementa a formação dos alunos com vistas à autonomia e independência na escola e fora dela, e não é substitutivo à escolarização.",
+        "é oferecido somente na educação superior.",
+        "deve ocorrer obrigatoriamente no mesmo horário das aulas da classe comum.",
+        "destina-se a todos os alunos com baixo rendimento escolar."
+      ],
+      "gabarito": "B",
+      "explicacao": "Segundo a Política de 2008, o AEE identifica, elabora e organiza recursos pedagógicos e de acessibilidade que eliminem barreiras; suas atividades diferenciam-se das realizadas na sala de aula comum, não são substitutivas à escolarização e complementam e/ou suplementam a formação dos alunos. É ofertado no turno inverso ao da classe comum, para o público-alvo da educação especial.",
+      "aula": {
+        "titulo": "AEE na Política de 2008",
+        "texto": "O **AEE** é **complementar** (para estudantes com deficiência e TGD) ou **suplementar** (para altas habilidades ou superdotação) e **não substitui** a classe comum. Ocorre preferencialmente na **sala de recursos multifuncionais**, no **turno inverso**. A educação especial é **transversal** a todos os níveis, etapas e modalidades.",
+        "exemplos": ["Aluno surdo estuda na classe comum pela manhã e frequenta o AEE à tarde."],
+        "macete": "AEE soma, não substitui.",
+        "atencao": "Baixo rendimento sem deficiência, TGD ou altas habilidades não é público do AEE."
+      },
+      "dica": "AEE: complementar ou suplementar, no contraturno.",
+      "dicaBolso": "AEE não substitui a classe comum.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC/SEESP. Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva, 2008; Resolução CNE/CEB nº 4/2009, arts. 2º e 5º (portal.mec.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "Segundo a Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva (2008), constitui público-alvo da educação especial:",
+      "alternativas": [
+        "alunos com deficiência, transtornos globais do desenvolvimento e altas habilidades/superdotação.",
+        "todos os alunos com dificuldades de aprendizagem.",
+        "apenas alunos com deficiência física.",
+        "alunos em defasagem idade-série, exclusivamente.",
+        "alunos com dislexia e TDAH, exclusivamente."
+      ],
+      "gabarito": "A",
+      "explicacao": "A Política de 2008 define como público-alvo da educação especial os alunos com deficiência, transtornos globais do desenvolvimento (TGD) e altas habilidades/superdotação. Esse é também o público citado no art. 58 da LDB. Dificuldades de aprendizagem e transtornos funcionais específicos são atendidos pela escola comum, em articulação com a educação especial.",
+      "aula": {
+        "titulo": "Público-alvo da educação especial",
+        "texto": "Três grupos: **deficiência** (física, intelectual, sensorial), **transtornos globais do desenvolvimento** (incluindo o **TEA**) e **altas habilidades/superdotação**. Transtornos funcionais específicos (dislexia, TDAH, discalculia) recebem atenção da escola comum, em articulação com a educação especial.",
+        "exemplos": ["Aluno superdotado tem direito ao AEE suplementar."],
+        "macete": "D-T-A: deficiência, TGD, altas habilidades.",
+        "atencao": "A Lei nº 12.764/2012 considera a pessoa com TEA pessoa com deficiência para todos os efeitos legais."
+      },
+      "dica": "Público-alvo: deficiência, TGD e altas habilidades.",
+      "dicaBolso": "Público da ed. especial: D-T-A.",
+      "fonte": "Autoral (Fuse Aprova). Base: MEC/SEESP. Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva, 2008; Lei nº 9.394/1996, art. 58; Lei nº 12.764/2012, art. 1º, §2º (planalto.gov.br; portal.mec.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "A Resolução CNE/CEB nº 4/2009, que institui as Diretrizes Operacionais para o Atendimento Educacional Especializado na Educação Básica, estabelece que o AEE é realizado, prioritariamente:",
+      "alternativas": [
+        "na sala de recursos multifuncionais da própria escola ou de outra escola de ensino regular, no turno inverso da escolarização, não sendo substitutivo às classes comuns.",
+        "no domicílio do aluno, no mesmo turno da classe comum.",
+        "em escolas especiais, substituindo a classe comum.",
+        "em hospitais, com acompanhamento médico.",
+        "na secretaria de educação, aos sábados."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 5º da Resolução CNE/CEB nº 4/2009 diz que o AEE é realizado prioritariamente na sala de recursos multifuncionais da própria escola ou de outra escola de ensino regular, no turno inverso da escolarização, não sendo substitutivo às classes comuns, podendo ser realizado também em centro de AEE da rede pública ou de instituições comunitárias, confessionais ou filantrópicas sem fins lucrativos.",
+      "aula": {
+        "titulo": "Onde e quando ocorre o AEE",
+        "texto": "**Onde:** prioritariamente na **sala de recursos multifuncionais** (da própria escola ou de outra), ou em **centro de AEE**. **Quando:** no **turno inverso**. **Matrícula:** o aluno conta **duas vezes** no Fundeb (classe comum + AEE), segundo o art. 8º da resolução. O **professor do AEE** elabora e executa o **plano de AEE**, em articulação com o professor da classe comum.",
+        "exemplos": ["Aluno com deficiência intelectual frequenta a sala de recursos duas tardes por semana."],
+        "macete": "AEE: SRM no contraturno.",
+        "atencao": "Classe hospitalar e atendimento domiciliar são situações específicas, não a regra."
+      },
+      "dica": "Sala de recursos multifuncionais, turno inverso.",
+      "dicaBolso": "AEE: SRM no contraturno.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução CNE/CEB nº 4, de 2 de outubro de 2009, arts. 5º, 8º e 9º (portal.mec.gov.br). Edital de Sete Barras-SP 2026 (Educação inclusiva; AEE)."
+    },
+    {
+      "enunciado": "Segundo a Lei nº 12.764/2012, que institui a Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista, em casos de comprovada necessidade, a pessoa com TEA incluída nas classes comuns de ensino regular terá direito a:",
+      "alternativas": [
+        "dispensa da frequência escolar.",
+        "acompanhante especializado.",
+        "matrícula exclusiva em escola especial.",
+        "redução da carga horária para duas horas diárias, obrigatoriamente.",
+        "aprovação automática em todas as séries."
+      ],
+      "gabarito": "B",
+      "explicacao": "O parágrafo único do art. 3º da Lei nº 12.764/2012 garante à pessoa com TEA incluída nas classes comuns, em casos de comprovada necessidade, o direito a acompanhante especializado. A lei também considera a pessoa com TEA pessoa com deficiência para todos os efeitos legais (art. 1º, §2º) e pune o gestor que recusar sua matrícula (art. 7º).",
+      "aula": {
+        "titulo": "TEA na escola (Lei Berenice Piana)",
+        "texto": "A pessoa com **TEA** é **pessoa com deficiência** para todos os efeitos legais. Na classe comum, havendo **comprovada necessidade**, tem direito a **acompanhante especializado**. O gestor escolar que **recusar a matrícula** de aluno com TEA ou outra deficiência fica sujeito a **multa de 3 a 20 salários mínimos** (art. 7º).",
+        "exemplos": ["Aluno com TEA que se desorganiza em transições pode ter acompanhante, se comprovada a necessidade."],
+        "macete": "TEA = deficiência; necessidade comprovada = acompanhante.",
+        "atencao": "O acompanhante não substitui o professor regente."
+      },
+      "dica": "Acompanhante especializado: em caso de comprovada necessidade.",
+      "dicaBolso": "TEA: acompanhante se necessário.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 12.764/2012, arts. 1º, §2º, 3º, parágrafo único, e 7º (planalto.gov.br). Edital de Sete Barras-SP 2026 (Monitor: noções sobre TEA)."
+    },
+    {
+      "enunciado": "Analise as afirmativas sobre a Língua Brasileira de Sinais (Libras), de acordo com a Lei nº 10.436/2002.\n\nI. É reconhecida como meio legal de comunicação e expressão.\nII. É um sistema linguístico de natureza visual-motora, com estrutura gramatical própria.\nIII. Poderá substituir a modalidade escrita da língua portuguesa.\n\nEstá correto o que se afirma em:",
+      "alternativas": ["I, apenas.", "I e II, apenas.", "II e III, apenas.", "I e III, apenas.", "I, II e III."],
+      "gabarito": "B",
+      "explicacao": "I e II estão no art. 1º da Lei nº 10.436/2002: a Libras é meio legal de comunicação e expressão, sistema linguístico de natureza visual-motora, com estrutura gramatical própria. A III está errada: o parágrafo único do art. 4º diz que a Libras não poderá substituir a modalidade escrita da língua portuguesa.",
+      "aula": {
+        "titulo": "Lei da Libras (10.436/2002)",
+        "texto": "A **Libras** é **meio legal de comunicação e expressão**, de natureza **visual-motora**, com **gramática própria** (art. 1º). Os sistemas de ensino devem incluir o ensino de Libras nos cursos de formação de **Educação Especial, Fonoaudiologia e Magistério** (art. 4º). A Libras **não substitui** o **português escrito** (art. 4º, parágrafo único).",
+        "exemplos": ["O aluno surdo lê e escreve em português como segunda língua."],
+        "macete": "Libras é língua, mas não substitui o português escrito.",
+        "atencao": "O Decreto nº 5.626/2005 regulamenta a lei."
+      },
+      "dica": "Libras não substitui o português escrito.",
+      "dicaBolso": "Libras: língua visual-motora.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 10.436/2002, arts. 1º e 4º; Decreto nº 5.626/2005 (planalto.gov.br). Edital de Sete Barras-SP 2026 (Professor Auxiliar Libras)."
+    },
+    {
+      "enunciado": "Segundo o Decreto nº 5.626/2005, que regulamenta a Lei nº 10.436/2002, a Libras deve ser inserida como disciplina curricular obrigatória:",
+      "alternativas": [
+        "apenas nos cursos de pós-graduação em educação.",
+        "nos cursos de formação de professores para o exercício do magistério, em nível médio e superior, e nos cursos de Fonoaudiologia.",
+        "em todos os anos do ensino fundamental, para todos os alunos.",
+        "somente nos cursos de Letras.",
+        "exclusivamente nos cursos técnicos de enfermagem."
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 3º do Decreto nº 5.626/2005 torna a Libras disciplina curricular obrigatória nos cursos de formação de professores para o magistério, em nível médio e superior, e nos cursos de Fonoaudiologia, em instituições públicas e privadas. Nos demais cursos superiores e na educação profissional, ela é disciplina optativa.",
+      "aula": {
+        "titulo": "Libras na formação de professores",
+        "texto": "**Obrigatória:** cursos de formação de professores (nível **médio e superior**, inclusive **Pedagogia** e licenciaturas) e **Fonoaudiologia**. **Optativa:** demais cursos superiores e educação profissional. O decreto também trata da formação do **professor e do instrutor de Libras** e do **tradutor e intérprete**.",
+        "exemplos": ["Licenciatura em História tem Libras como disciplina obrigatória."],
+        "macete": "Quem forma professor ou fonoaudiólogo ensina Libras.",
+        "atencao": "Não é disciplina obrigatória para todos os alunos da educação básica."
+      },
+      "dica": "Obrigatória em licenciaturas, magistério e Fonoaudiologia.",
+      "dicaBolso": "Libras: obrigatória nas licenciaturas.",
+      "fonte": "Autoral (Fuse Aprova). Base: Decreto nº 5.626/2005, art. 3º (planalto.gov.br). Edital de Sete Barras-SP 2026 (Professor Auxiliar Libras)."
+    },
+    {
+      "enunciado": "No Sistema Braille, cada caractere é formado a partir de uma cela composta por:",
+      "alternativas": [
+        "quatro pontos dispostos em duas colunas de dois.",
+        "seis pontos dispostos em duas colunas de três pontos.",
+        "oito pontos dispostos em uma única linha.",
+        "cinco pontos dispostos em cruz.",
+        "nove pontos dispostos em três colunas de três."
+      ],
+      "gabarito": "B",
+      "explicacao": "O Sistema Braille usa uma cela de seis pontos, dispostos em duas colunas de três pontos, numerados de 1 a 3 na coluna esquerda e de 4 a 6 na direita. As combinações permitem 63 sinais. Os demais formatos não correspondem ao sistema.",
+      "aula": {
+        "titulo": "A cela Braille",
+        "texto": "**Cela braille:** **6 pontos**, em **2 colunas de 3**. Numeração: **1, 2, 3** (coluna esquerda, de cima para baixo) e **4, 5, 6** (coluna direita). São **63 combinações**. Na escrita com **reglete e punção**, escreve-se da **direita para a esquerda**, em espelho, para que a leitura no verso seja da esquerda para a direita.",
+        "exemplos": ["A letra 'a' é o ponto 1.", "A letra 'b' são os pontos 1 e 2."],
+        "macete": "Seis pontos, como um dominó de 3 por 2.",
+        "atencao": "A Grafia Braille para a Língua Portuguesa é normatizada pelo MEC."
+      },
+      "dica": "Cela: 6 pontos em 2 colunas de 3.",
+      "dicaBolso": "Braille: cela de 6 pontos.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC/SECADI. Grafia Braille para a Língua Portuguesa. 3. ed. Brasília: MEC, 2018 (portal.mec.gov.br). Edital de Sete Barras-SP 2026 (Professor Auxiliar Braile)."
+    },
+    {
+      "enunciado": "Leia a situação: um aluno com deficiência física, com limitação motora nos membros inferiores, usa cadeira de rodas. Durante o recreio, a monitora observa que ele fica isolado porque as brincadeiras organizadas acontecem num gramado sem acesso. À luz da Lei Brasileira de Inclusão, a atitude mais adequada é:",
+      "alternativas": [
+        "deixar o aluno na sala durante o recreio, por segurança.",
+        "comunicar a situação à equipe pedagógica e à direção e apoiar a reorganização das brincadeiras em espaço acessível, incentivando a participação e a interação com os colegas.",
+        "dispensar o aluno do recreio e antecipar sua saída.",
+        "pedir à família que providencie um cuidador particular para o recreio.",
+        "esperar que o aluno peça ajuda, para não ferir sua autonomia."
+      ],
+      "gabarito": "B",
+      "explicacao": "A LBI garante acesso a jogos e atividades recreativas e de lazer no sistema escolar (art. 28, XV) e acessibilidade a ambientes e atividades (art. 28, XVI). O espaço sem acesso é uma barreira (art. 3º, IV); cabe comunicar a equipe e apoiar a participação. Isolar o aluno ou transferir o ônus à família contraria a lei.",
+      "aula": {
+        "titulo": "Remover barreiras no cotidiano",
+        "texto": "Inclusão é **participação**: a LBI garante acesso a **jogos e atividades recreativas** (art. 28, XV) e **acessibilidade** a ambientes e atividades (art. 28, XVI). O papel do apoio é **identificar a barreira**, **comunicar** a equipe e **favorecer a interação** com os colegas.",
+        "exemplos": ["Levar a brincadeira para a quadra coberta, que tem rampa."],
+        "macete": "O problema é a barreira, não o aluno.",
+        "atencao": "Proteger não é isolar."
+      },
+      "dica": "Remover a barreira e incluir na atividade.",
+      "dicaBolso": "Inclusão = participação.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.146/2015 (LBI), arts. 3º, IV, e 28, XV e XVI (planalto.gov.br). Edital de Sete Barras-SP 2026 (Monitor: deficiência física; apoio à interação)."
+    },
+    {
+      "enunciado": "A Resolução CNE/CEB nº 2/2001, que institui Diretrizes Nacionais para a Educação Especial na Educação Básica, determina que os sistemas de ensino devem matricular todos os alunos, cabendo às escolas:",
+      "alternativas": [
+        "organizar-se para o atendimento aos educandos com necessidades educacionais especiais, assegurando as condições necessárias para uma educação de qualidade para todos.",
+        "selecionar apenas os alunos que se adaptem à proposta pedagógica.",
+        "encaminhar todos os alunos com deficiência para escolas especiais.",
+        "exigir laudo médico como condição para a matrícula.",
+        "limitar a matrícula a um aluno com deficiência por turma."
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 2º da Resolução CNE/CEB nº 2/2001 diz que os sistemas de ensino devem matricular todos os alunos, cabendo às escolas organizar-se para o atendimento aos educandos com necessidades educacionais especiais, assegurando as condições necessárias para uma educação de qualidade para todos. Selecionar alunos ou exigir laudo para matricular contraria essa regra.",
+      "aula": {
+        "titulo": "Resolução CNE/CEB 2/2001",
+        "texto": "**Matrícula de todos** os alunos; a **escola se organiza** para atendê-los (art. 2º). A resolução usa a expressão 'necessidades educacionais especiais' e prevê serviços de apoio pedagógico especializado na classe comum e em salas de recursos. A Política de 2008 e a LBI atualizaram o enfoque para a perspectiva inclusiva.",
+        "exemplos": ["Escola adapta materiais em vez de recusar o aluno."],
+        "macete": "A escola se adapta ao aluno, não o contrário.",
+        "atencao": "O laudo médico não é exigência para o AEE (Nota Técnica MEC nº 4/2014)."
+      },
+      "dica": "Matricular todos; a escola se organiza.",
+      "dicaBolso": "Res. 2/2001: matrícula de todos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução CNE/CEB nº 2, de 11 de setembro de 2001, art. 2º; MEC, Nota Técnica nº 4/2014/MEC/SECADI/DPEE (portal.mec.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    },
+    {
+      "enunciado": "A deficiência intelectual caracteriza-se, segundo a literatura de referência adotada pelo MEC, por limitações significativas:",
+      "alternativas": [
+        "apenas na visão e na audição.",
+        "no funcionamento intelectual e no comportamento adaptativo, expressas nas habilidades conceituais, sociais e práticas, com início no período do desenvolvimento.",
+        "exclusivamente na coordenação motora fina.",
+        "na fala, sem relação com o funcionamento intelectual.",
+        "que surgem somente na idade adulta."
+      ],
+      "gabarito": "B",
+      "explicacao": "A deficiência intelectual caracteriza-se por limitações significativas no funcionamento intelectual e no comportamento adaptativo (habilidades conceituais, sociais e práticas), com origem no período do desenvolvimento. Não se confunde com deficiência sensorial ou motora.",
+      "aula": {
+        "titulo": "Deficiência intelectual na escola",
+        "texto": "Dois critérios: limitações no **funcionamento intelectual** e no **comportamento adaptativo** (habilidades **conceituais**, **sociais** e **práticas**), surgindo **no período do desenvolvimento**. Na escola, ajudam: **rotinas previsíveis**, **instruções curtas**, **materiais concretos**, **mediação** e **valorização das conquistas**.",
+        "exemplos": ["Usar imagens e objetos concretos para ensinar quantidades."],
+        "macete": "Intelecto + adaptação + infância.",
+        "atencao": "Deficiência intelectual não impede a aprendizagem: muda o caminho e o tempo."
+      },
+      "dica": "Funcionamento intelectual + comportamento adaptativo.",
+      "dicaBolso": "DI: intelecto e adaptação.",
+      "fonte": "Autoral (Fuse Aprova). Base: BRASIL. MEC/SEESP. A Educação Especial na Perspectiva da Inclusão Escolar: o atendimento educacional especializado para alunos com deficiência intelectual. Brasília, 2010 (portal.mec.gov.br); AAIDD. Intellectual Disability: Definition, Classification and Systems of Supports. 12. ed., 2021. Edital de Sete Barras-SP 2026 (Monitor: deficiência intelectual)."
+    },
+    {
+      "enunciado": "Segundo a Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva (2008), a educação especial é uma modalidade de ensino que:",
+      "alternativas": [
+        "perpassa todos os níveis, etapas e modalidades, realiza o atendimento educacional especializado, disponibiliza os serviços e recursos próprios desse atendimento e orienta os alunos e seus professores quanto à sua utilização nas turmas comuns do ensino regular.",
+        "restringe-se ao ensino fundamental.",
+        "funciona como sistema paralelo ao ensino regular.",
+        "dispensa a formação de professores do ensino comum.",
+        "é oferecida apenas a alunos com deficiência visual e auditiva."
+      ],
+      "gabarito": "A",
+      "explicacao": "A Política de 2008 define a educação especial como modalidade transversal, que perpassa todos os níveis, etapas e modalidades, realiza o AEE, disponibiliza serviços e recursos e orienta alunos e professores sobre seu uso nas turmas comuns. Ela deixa de ser um sistema paralelo e substitutivo.",
+      "aula": {
+        "titulo": "Transversalidade da educação especial",
+        "texto": "A educação especial é **transversal**: da **educação infantil ao ensino superior**, e também na EJA, na educação profissional, do campo, indígena e quilombola. Ela **não é paralela** ao ensino regular: **apoia** a escolarização na **classe comum** com o AEE, serviços e recursos.",
+        "exemplos": ["Universitário cego recebe recursos de acessibilidade pela educação especial."],
+        "macete": "Transversal: atravessa tudo.",
+        "atencao": "A Política de 2008 marca a mudança do modelo integrativo para o inclusivo."
+      },
+      "dica": "Educação especial é transversal e não substitutiva.",
+      "dicaBolso": "Ed. especial: transversal.",
+      "fonte": "Autoral (Fuse Aprova). Base: MEC/SEESP. Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva, 2008 (portal.mec.gov.br). Edital de Sete Barras-SP 2026, Parte 2."
+    }
+  ]
+}
