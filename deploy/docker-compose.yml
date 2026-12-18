@@ -43,14 +43,14 @@ services:
     image: postgres:16-bookworm
     container_name: fuseaprova-postgres
     restart: unless-stopped
-    mem_limit: 512m
+    mem_limit: 1536m
     # Postgres enxuto para uma VPS pequena e compartilhada.
     command:
       - postgres
       - -c
-      - shared_buffers=128MB
+      - shared_buffers=384MB
       - -c
-      - effective_cache_size=384MB
+      - effective_cache_size=1GB
       - -c
       - work_mem=4MB
       - -c
@@ -136,7 +136,7 @@ services:
     container_name: fuseaprova-api
     restart: unless-stopped
     init: true
-    mem_limit: 512m
+    mem_limit: 768m
     env_file: *env-file
     environment:
       TZ: America/Sao_Paulo
