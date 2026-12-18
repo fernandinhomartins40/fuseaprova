@@ -26,6 +26,7 @@ import unicodedata
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
+NIVEIS = ('fundamental', 'medio', 'tecnico', 'superior')  # NIVEIS_EDITAL do editalPublico.ts
 EDITAIS = RAIZ / 'packages/shared/src/editais'
 
 
@@ -106,6 +107,8 @@ def gerar(slug: str) -> None:
         for k in ('notaMinima', 'materias'):
             if c.get(k):
                 e[k] = c[k]
+        if prova not in NIVEIS and 'materias' not in e:
+            e['materias'] = niveis[prova]  # chave de prova fora dos 4 níveis do schema público: matérias vão no cargo
         cargos_edital.append(e)
         especificos[str(c['codigo'])] = c.get('especificos', '')
         assert cargos_app[-1]['comuns'] in d['comuns'], (c['nome'], cargos_app[-1]['comuns'])
@@ -113,7 +116,7 @@ def gerar(slug: str) -> None:
     edital = {k: d[k] for k in ('orgao', 'numero', 'banca', 'publicacao', 'regime', 'validade', 'links',
                                 'cronograma', 'inscricoes') if d.get(k)}
     edital['cargos'] = cargos_edital
-    edital['provas'] = d['provas']
+    edital['provas'] = [p for p in d['provas'] if p['nivel'] in NIVEIS]
     if d.get('notaMinima'):
         edital['notaMinima'] = d['notaMinima']
     edital['retificacoes'] = d.get('retificacoes', [])
