@@ -11,3 +11,4 @@ No servidor, cada arquivo vai para `ARQUIVOS_DIR/brasoes/` com o mesmo nome. O n
 | sete-barras-sp.png | Sete Barras-SP | Wikimedia Commons, "Sete Barras blazono.png" (origem: setebarras.sp.gov.br), PNG de 596 px | Domínio público |
 | irapua-sp.png | Irapuã-SP | Wikimedia Commons, "Brasão de Irapuã, SP.jpg" (autor: Prefeitura Municipal de Irapuã), convertido para PNG de 400 px | Domínio público |
 | baia-da-traicao-pb.png | Baía da Traição-PB | Wikimedia Commons, "Brasaobaiadatraicao.png" (autor: Prefeitura Municipal de Baía da Traição), PNG de 960 px | Domínio público |
+| porto-belo-sc.png | Porto Belo-SC | Wikimedia Commons, "Brasao PortoBelo SantaCatarina Brasil.jpg" (autor: Prefeitura Municipal de Porto Belo), PNG de 960 px | Domínio público |
