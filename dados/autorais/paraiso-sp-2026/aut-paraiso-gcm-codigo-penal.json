@@ -1,0 +1,999 @@
+{
+  "assunto": "aut-paraiso-gcm-codigo-penal",
+  "nome": "Código Penal: parte geral e crimes do edital",
+  "cargos": [
+    13
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "De acordo com o Código Penal, considera-se praticado o crime:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "no momento do resultado, ainda que outro seja o momento da ação."
+        },
+        {
+          "letra": "B",
+          "texto": "no momento da ação ou omissão, ainda que outro seja o momento do resultado."
+        },
+        {
+          "letra": "C",
+          "texto": "no momento em que a vítima registra a ocorrência."
+        },
+        {
+          "letra": "D",
+          "texto": "no momento da sentença condenatória."
+        },
+        {
+          "letra": "E",
+          "texto": "no momento da prisão do autor."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 4º do CP adota a teoria da atividade para o tempo do crime: considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado. Para o lugar do crime, o art. 6º adota a ubiquidade.",
+      "aula": {
+        "titulo": "Tempo e lugar do crime",
+        "texto": "**Tempo** (art. 4º): **atividade**, momento da **ação ou omissão**. **Lugar** (art. 6º): **ubiquidade**, onde ocorreu a ação ou omissão **ou** onde se produziu ou deveria produzir-se o resultado.",
+        "exemplos": [],
+        "macete": "LUTA: Lugar = Ubiquidade; Tempo = Atividade.",
+        "atencao": "Não confunda: tempo é atividade, lugar é ubiquidade."
+      },
+      "dica": "Use o macete LUTA.",
+      "dicaBolso": "Tempo do crime: momento da ação ou omissão.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal (Decreto-Lei nº 2.848/1940), arts. 4º e 6º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o art. 2º do Código Penal, ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas a pena de multa."
+        },
+        {
+          "letra": "B",
+          "texto": "a execução e os efeitos penais da sentença condenatória."
+        },
+        {
+          "letra": "C",
+          "texto": "somente os efeitos civis da condenação."
+        },
+        {
+          "letra": "D",
+          "texto": "nada, pois a condenação já transitou em julgado."
+        },
+        {
+          "letra": "E",
+          "texto": "apenas a prisão preventiva."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 2º do CP trata da abolitio criminis: lei posterior que deixa de considerar o fato crime faz cessar a execução e os efeitos penais da sentença condenatória, mesmo após o trânsito em julgado. Os efeitos civis (como indenizar) permanecem.",
+      "aula": {
+        "titulo": "Abolitio criminis e lei mais benéfica",
+        "texto": "Se a lei nova **deixa de considerar o fato crime**, cessam a **execução** e os **efeitos penais**, mesmo com trânsito em julgado. A lei posterior que **favorece** o agente aplica-se aos fatos anteriores (parágrafo único).",
+        "exemplos": [],
+        "macete": "Lei nova boa volta no tempo; lei nova ruim não.",
+        "atencao": "Os efeitos civis, como a obrigação de indenizar, continuam."
+      },
+      "dica": "A abolição do crime alcança até condenações definitivas.",
+      "dicaBolso": "Abolitio criminis: cessam a execução e os efeitos penais.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 2º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código Penal, o dever de agir, para fins de relevância da omissão, incumbe a quem:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "tenha por lei obrigação de cuidado, proteção ou vigilância; de outra forma, assumiu a responsabilidade de impedir o resultado; ou, com seu comportamento anterior, criou o risco da ocorrência do resultado."
+        },
+        {
+          "letra": "B",
+          "texto": "apenas seja parente da vítima até o terceiro grau."
+        },
+        {
+          "letra": "C",
+          "texto": "esteja presente no local, em qualquer situação."
+        },
+        {
+          "letra": "D",
+          "texto": "seja maior de 21 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "seja servidor público, exclusivamente."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 13, § 2º, do CP diz que a omissão é penalmente relevante quando o omitente devia e podia agir para evitar o resultado. O dever de agir incumbe a quem: a) tenha por lei obrigação de cuidado, proteção ou vigilância; b) de outra forma assumiu a responsabilidade de impedir o resultado; c) com seu comportamento anterior, criou o risco.",
+      "aula": {
+        "titulo": "Omissão relevante (garantidor)",
+        "texto": "O **garantidor** responde pelo resultado se **devia e podia agir**. São garantidores: quem tem **dever legal** (cuidado, proteção, vigilância), quem **assumiu a responsabilidade** e quem **criou o risco** com comportamento anterior.",
+        "exemplos": [],
+        "macete": "Lei, contrato (assumiu) e ingerência (criou o risco).",
+        "atencao": "Além do dever, é preciso que a pessoa pudesse agir."
+      },
+      "dica": "São três fontes do dever de agir.",
+      "dicaBolso": "Garantidor: dever legal, assumiu ou criou o risco.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 13, § 2º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código Penal, salvo disposição em contrário, pune-se a tentativa com a pena correspondente ao crime consumado:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentada de um terço."
+        },
+        {
+          "letra": "B",
+          "texto": "diminuída de um a dois terços."
+        },
+        {
+          "letra": "C",
+          "texto": "diminuída pela metade, sempre."
+        },
+        {
+          "letra": "D",
+          "texto": "sem qualquer redução."
+        },
+        {
+          "letra": "E",
+          "texto": "diminuída de um sexto."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 14, parágrafo único, do CP diz que, salvo disposição em contrário, pune-se a tentativa com a pena do crime consumado, diminuída de um a dois terços. Há tentativa quando, iniciada a execução, o crime não se consuma por circunstâncias alheias à vontade do agente.",
+      "aula": {
+        "titulo": "Crime tentado (art. 14)",
+        "texto": "**Tentativa**: começou a **execução**, mas o crime **não se consumou** por **circunstâncias alheias à vontade** do agente. Pena do consumado **diminuída de 1 a 2/3**.",
+        "exemplos": [],
+        "macete": "Tentou e não conseguiu por algo externo: menos 1 a 2/3.",
+        "atencao": "Se o agente para por vontade própria, é desistência voluntária, e não tentativa."
+      },
+      "dica": "A redução é variável.",
+      "dicaBolso": "Tentativa: pena reduzida de 1 a 2/3.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 14, II e parágrafo único (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Pedro, com intenção de matar, disparou contra Marcos, que caiu ferido. Arrependido, Pedro levou Marcos imediatamente ao hospital, e a vítima sobreviveu graças ao socorro. Conforme o Código Penal, Pedro:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "responde por tentativa de homicídio."
+        },
+        {
+          "letra": "B",
+          "texto": "responde apenas pelos atos já praticados (lesão corporal), por ter ocorrido arrependimento eficaz."
+        },
+        {
+          "letra": "C",
+          "texto": "não responde por crime algum."
+        },
+        {
+          "letra": "D",
+          "texto": "responde por homicídio consumado."
+        },
+        {
+          "letra": "E",
+          "texto": "tem a pena reduzida de um a dois terços por arrependimento posterior."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 15 do CP trata da desistência voluntária e do arrependimento eficaz: o agente que voluntariamente desiste da execução ou impede que o resultado se produza só responde pelos atos já praticados. Pedro impediu o resultado morte; responde pela lesão corporal.",
+      "aula": {
+        "titulo": "Desistência voluntária e arrependimento eficaz (art. 15)",
+        "texto": "**Desistência voluntária**: o agente **para a execução** por vontade própria. **Arrependimento eficaz**: a execução terminou, mas o agente **impede o resultado**. Nos dois casos, responde **só pelos atos já praticados**.",
+        "exemplos": [],
+        "macete": "Parou ou salvou a tempo: responde só pelo que fez.",
+        "atencao": "Arrependimento posterior (art. 16) é outra coisa: reparação do dano em crime sem violência."
+      },
+      "dica": "Pedro impediu que a morte acontecesse.",
+      "dicaBolso": "Arrependimento eficaz: responde só pelos atos já praticados.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 15 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código Penal, nos crimes cometidos sem violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa, até o recebimento da denúncia ou da queixa, por ato voluntário do agente, a pena será:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "extinta."
+        },
+        {
+          "letra": "B",
+          "texto": "reduzida de um a dois terços."
+        },
+        {
+          "letra": "C",
+          "texto": "aumentada de metade."
+        },
+        {
+          "letra": "D",
+          "texto": "substituída obrigatoriamente por multa."
+        },
+        {
+          "letra": "E",
+          "texto": "mantida sem alteração."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 16 do CP prevê o arrependimento posterior: nos crimes sem violência ou grave ameaça, reparado o dano ou restituída a coisa até o recebimento da denúncia ou queixa, por ato voluntário, a pena é reduzida de um a dois terços.",
+      "aula": {
+        "titulo": "Arrependimento posterior (art. 16)",
+        "texto": "Requisitos: crime **sem violência ou grave ameaça**, **reparação do dano** ou **restituição da coisa**, **ato voluntário**, **até o recebimento da denúncia ou queixa**. Efeito: pena **reduzida de 1 a 2/3**.",
+        "exemplos": [],
+        "macete": "Devolveu antes da denúncia: menos 1 a 2/3.",
+        "atencao": "Não extingue o crime; só reduz a pena."
+      },
+      "dica": "É causa de diminuição, não de extinção.",
+      "dicaBolso": "Arrependimento posterior: redução de 1 a 2/3.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 16 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código Penal, não se pune a tentativa quando, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime. Trata-se do instituto do(a):",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "crime impossível."
+        },
+        {
+          "letra": "B",
+          "texto": "arrependimento eficaz."
+        },
+        {
+          "letra": "C",
+          "texto": "estado de necessidade."
+        },
+        {
+          "letra": "D",
+          "texto": "erro de proibição."
+        },
+        {
+          "letra": "E",
+          "texto": "crime culposo."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 17 do CP define o crime impossível: não se pune a tentativa quando, por ineficácia absoluta do meio (como arma de brinquedo para matar) ou por absoluta impropriedade do objeto (como \"matar\" quem já estava morto), é impossível consumar-se o crime.",
+      "aula": {
+        "titulo": "Crime impossível (art. 17)",
+        "texto": "Não há punição quando o crime **jamais poderia se consumar**: **meio absolutamente ineficaz** ou **objeto absolutamente impróprio**.",
+        "exemplos": [],
+        "macete": "Absolutamente impossível = não punível.",
+        "atencao": "Se a ineficácia for relativa (arma que falhou), há tentativa punível."
+      },
+      "dica": "A palavra-chave é \"absoluta\".",
+      "dicaBolso": "Crime impossível: meio ou objeto absolutamente inadequados.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 17 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o art. 23 do Código Penal, não há crime quando o agente pratica o fato, EXCETO:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "em estado de necessidade."
+        },
+        {
+          "letra": "B",
+          "texto": "em legítima defesa."
+        },
+        {
+          "letra": "C",
+          "texto": "em estrito cumprimento de dever legal."
+        },
+        {
+          "letra": "D",
+          "texto": "no exercício regular de direito."
+        },
+        {
+          "letra": "E",
+          "texto": "sob forte emoção, sem injusta provocação da vítima."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 23 lista as excludentes de ilicitude: estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito. A emoção e a paixão não excluem a imputabilidade penal (art. 28, I).",
+      "aula": {
+        "titulo": "Excludentes de ilicitude (art. 23)",
+        "texto": "Não há crime em: **estado de necessidade**, **legítima defesa**, **estrito cumprimento de dever legal** e **exercício regular de direito**. Em qualquer delas, o agente responde pelo **excesso doloso ou culposo**.",
+        "exemplos": [],
+        "macete": "ELEE: Estado de necessidade, Legítima defesa, Estrito cumprimento, Exercício regular.",
+        "atencao": "Emoção e paixão não excluem o crime."
+      },
+      "dica": "Use o macete ELEE.",
+      "dicaBolso": "Excludentes: estado de necessidade, legítima defesa, dever legal, direito.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, arts. 23 e 28, I (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Código Penal, entende-se em legítima defesa quem:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem."
+        },
+        {
+          "letra": "B",
+          "texto": "reage a agressão já encerrada há vários dias."
+        },
+        {
+          "letra": "C",
+          "texto": "ataca primeiro para evitar uma agressão futura e incerta."
+        },
+        {
+          "letra": "D",
+          "texto": "usa qualquer meio, sem limite, para proteger bem patrimonial."
+        },
+        {
+          "letra": "E",
+          "texto": "pratica o fato para salvar de perigo atual que ele mesmo provocou intencionalmente."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 25 define a legítima defesa: usar moderadamente dos meios necessários para repelir injusta agressão, atual ou iminente, a direito seu ou de outrem. Agressão passada ou futura e incerta não autoriza a defesa.",
+      "aula": {
+        "titulo": "Legítima defesa (art. 25)",
+        "texto": "Requisitos: **injusta agressão**, **atual ou iminente**, a **direito próprio ou alheio**, repelida com **meios necessários**, usados **moderadamente**.",
+        "exemplos": [],
+        "macete": "Agressão injusta, agora ou já vindo, reação moderada.",
+        "atencao": "Agressão passada é vingança; agressão futura incerta não autoriza reação."
+      },
+      "dica": "Observe o tempo da agressão e a moderação da reação.",
+      "dicaBolso": "Legítima defesa: agressão injusta atual ou iminente, reação moderada.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 25 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O parágrafo único do art. 25 do Código Penal, incluído pela Lei nº 13.964/2019, estabelece que, observados os requisitos do caput, considera-se também em legítima defesa:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o particular que agride quem o ofendeu verbalmente no dia anterior."
+        },
+        {
+          "letra": "B",
+          "texto": "o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes."
+        },
+        {
+          "letra": "C",
+          "texto": "qualquer servidor público em serviço, em qualquer situação."
+        },
+        {
+          "letra": "D",
+          "texto": "o proprietário que atira em quem invadiu seu terreno há uma semana."
+        },
+        {
+          "letra": "E",
+          "texto": "o agente que provoca a agressão para depois reagir."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O parágrafo único do art. 25, incluído pelo Pacote Anticrime, diz que, observados os requisitos do caput, considera-se também em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+      "aula": {
+        "titulo": "Legítima defesa e vítima refém",
+        "texto": "O **agente de segurança pública** que repele **agressão ou risco de agressão** a **vítima mantida refém** durante crimes está em **legítima defesa**, desde que cumpridos os requisitos do caput (moderação e meios necessários).",
+        "exemplos": [],
+        "macete": "Refém em risco + agente de segurança = legítima defesa.",
+        "atencao": "Os requisitos do caput continuam valendo."
+      },
+      "dica": "A regra especial fala em refém.",
+      "dicaBolso": "Agente que protege refém: legítima defesa (art. 25, parágrafo único).",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 25, parágrafo único (Lei nº 13.964/2019) (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código Penal, considera-se em estado de necessidade quem pratica o fato para salvar de perigo atual, que não provocou por sua vontade, nem podia de outro modo evitar, direito próprio ou alheio, cujo sacrifício, nas circunstâncias, não era razoável exigir-se. Sobre o tema, é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o bombeiro pode alegar estado de necessidade para deixar de enfrentar o incêndio."
+        },
+        {
+          "letra": "B",
+          "texto": "não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo."
+        },
+        {
+          "letra": "C",
+          "texto": "o estado de necessidade exige agressão humana injusta."
+        },
+        {
+          "letra": "D",
+          "texto": "quem provocou o perigo dolosamente pode alegar estado de necessidade."
+        },
+        {
+          "letra": "E",
+          "texto": "o estado de necessidade só protege direito próprio."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 24, § 1º, do CP diz que não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo (como policiais e bombeiros, nos limites da função). O perigo pode vir de qualquer fonte, e o direito protegido pode ser próprio ou alheio.",
+      "aula": {
+        "titulo": "Estado de necessidade (art. 24)",
+        "texto": "Requisitos: **perigo atual**, **não provocado pela vontade** do agente, **inevitável** de outro modo, para salvar **direito próprio ou alheio**. **Quem tem dever legal de enfrentar o perigo** não pode alegar.",
+        "exemplos": [],
+        "macete": "Legítima defesa: contra agressão. Estado de necessidade: contra perigo.",
+        "atencao": "Se era razoável exigir o sacrifício do direito, a pena pode ser reduzida de 1 a 2/3 (§ 2º)."
+      },
+      "dica": "Pense em profissões que têm o dever de enfrentar o perigo.",
+      "dicaBolso": "Quem tem dever legal de enfrentar o perigo não alega estado de necessidade.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 24 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código Penal, a pena do homicídio simples (art. 121, caput) é de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reclusão, de 6 (seis) a 20 (vinte) anos."
+        },
+        {
+          "letra": "B",
+          "texto": "reclusão, de 12 (doze) a 30 (trinta) anos."
+        },
+        {
+          "letra": "C",
+          "texto": "detenção, de 1 (um) a 3 (três) anos."
+        },
+        {
+          "letra": "D",
+          "texto": "reclusão, de 4 (quatro) a 12 (doze) anos."
+        },
+        {
+          "letra": "E",
+          "texto": "reclusão, de 2 (dois) a 8 (oito) anos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O homicídio simples tem pena de reclusão de 6 a 20 anos (art. 121, caput). O qualificado (§ 2º) tem reclusão de 12 a 30 anos, e o culposo (§ 3º), detenção de 1 a 3 anos.",
+      "aula": {
+        "titulo": "Homicídio: penas",
+        "texto": "**Simples**: reclusão de **6 a 20** anos. **Qualificado**: reclusão de **12 a 30** anos. **Culposo**: detenção de **1 a 3** anos. No culposo, o juiz pode deixar de aplicar a pena se as consequências atingirem o próprio agente de forma grave (**perdão judicial**, § 5º).",
+        "exemplos": [],
+        "macete": "Simples 6-20; qualificado 12-30; culposo 1-3.",
+        "atencao": "Desde a Lei 14.994/2024, o feminicídio é crime autônomo (art. 121-A)."
+      },
+      "dica": "É a pena-base do crime contra a vida mais conhecido.",
+      "dicaBolso": "Homicídio simples: reclusão de 6 a 20 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 121 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código Penal, com a redação dada pela Lei nº 14.994/2024, o feminicídio, definido como matar mulher por razões da condição do sexo feminino:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "continua sendo uma qualificadora do homicídio, com pena de 12 a 30 anos."
+        },
+        {
+          "letra": "B",
+          "texto": "passou a ser crime autônomo (art. 121-A), com pena de reclusão de 20 (vinte) a 40 (quarenta) anos."
+        },
+        {
+          "letra": "C",
+          "texto": "é crime de menor potencial ofensivo."
+        },
+        {
+          "letra": "D",
+          "texto": "tem pena de detenção de 6 a 20 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "foi revogado do Código Penal."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A Lei 14.994/2024 (pacote antifeminicídio) criou o art. 121-A do CP, tornando o feminicídio crime autônomo, com pena de reclusão de 20 a 40 anos. Antes, era qualificadora do homicídio.",
+      "aula": {
+        "titulo": "Feminicídio como crime autônomo",
+        "texto": "Desde a **Lei 14.994/2024**, o **feminicídio** está no **art. 121-A** do CP, com pena de **reclusão de 20 a 40 anos**. Há razões da condição do sexo feminino quando o crime envolve **violência doméstica e familiar** ou **menosprezo ou discriminação à condição de mulher**.",
+        "exemplos": [],
+        "macete": "Feminicídio: 121-A, 20 a 40.",
+        "atencao": "Questões antigas tratam o feminicídio como qualificadora; a lei mudou."
+      },
+      "dica": "Lembre que a lei de 2024 aumentou bastante a pena.",
+      "dicaBolso": "Feminicídio: art. 121-A, reclusão de 20 a 40 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 121-A (Lei nº 14.994/2024) (planalto.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "De acordo com o Código Penal, a lesão corporal que resulta em incapacidade para as ocupações habituais por mais de 30 (trinta) dias é classificada como:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "lesão corporal leve."
+        },
+        {
+          "letra": "B",
+          "texto": "lesão corporal de natureza grave."
+        },
+        {
+          "letra": "C",
+          "texto": "lesão corporal gravíssima."
+        },
+        {
+          "letra": "D",
+          "texto": "lesão corporal seguida de morte."
+        },
+        {
+          "letra": "E",
+          "texto": "vias de fato."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 129, § 1º, I, classifica como lesão grave a que resulta em incapacidade para as ocupações habituais por mais de 30 dias, com pena de reclusão de 1 a 5 anos. Também são graves: perigo de vida, debilidade permanente de membro, sentido ou função, e aceleração de parto.",
+      "aula": {
+        "titulo": "Lesão corporal grave e gravíssima",
+        "texto": "**Grave** (§ 1º, reclusão 1 a 5): incapacidade **por mais de 30 dias**, **perigo de vida**, **debilidade permanente**, **aceleração de parto**. **Gravíssima** (§ 2º, reclusão 2 a 8): incapacidade **permanente** para o trabalho, enfermidade **incurável**, **perda ou inutilização** de membro, sentido ou função, **deformidade permanente**, **aborto**.",
+        "exemplos": [],
+        "macete": "Debilidade = grave; perda = gravíssima.",
+        "atencao": "A lesão leve tem pena de detenção de 3 meses a 1 ano."
+      },
+      "dica": "Mais de 30 dias de afastamento está no § 1º.",
+      "dicaBolso": "Incapacidade por mais de 30 dias: lesão grave.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 129, §§ 1º e 2º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código Penal, constranger alguém, mediante violência ou grave ameaça, ou depois de lhe haver reduzido, por qualquer outro meio, a capacidade de resistência, a não fazer o que a lei permite, ou a fazer o que ela não manda, configura o crime de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ameaça."
+        },
+        {
+          "letra": "B",
+          "texto": "constrangimento ilegal."
+        },
+        {
+          "letra": "C",
+          "texto": "sequestro e cárcere privado."
+        },
+        {
+          "letra": "D",
+          "texto": "extorsão."
+        },
+        {
+          "letra": "E",
+          "texto": "perseguição."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 146 do CP tipifica o constrangimento ilegal, com pena de detenção de 3 meses a 1 ano, ou multa. A ameaça (art. 147) é apenas prometer mal injusto e grave, sem obrigar a vítima a fazer ou deixar de fazer algo.",
+      "aula": {
+        "titulo": "Constrangimento ilegal x ameaça",
+        "texto": "**Constrangimento ilegal** (art. 146): **obrigar** alguém, com violência ou grave ameaça, a **fazer o que a lei não manda** ou **não fazer o que a lei permite**. **Ameaça** (art. 147): **prometer mal injusto e grave**.",
+        "exemplos": [],
+        "macete": "Constranger = obrigar; ameaçar = prometer o mal.",
+        "atencao": "Não é constrangimento ilegal a coação exercida para impedir suicídio (art. 146, § 3º)."
+      },
+      "dica": "A conduta obriga a vítima a agir ou a se omitir.",
+      "dicaBolso": "Obrigar alguém com violência: constrangimento ilegal.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, arts. 146 e 147 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código Penal, perseguir alguém, reiteradamente e por qualquer meio, ameaçando-lhe a integridade física ou psicológica, restringindo-lhe a capacidade de locomoção ou, de qualquer forma, invadindo ou perturbando sua esfera de liberdade ou privacidade, configura o crime de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ameaça."
+        },
+        {
+          "letra": "B",
+          "texto": "perseguição (art. 147-A)."
+        },
+        {
+          "letra": "C",
+          "texto": "constrangimento ilegal."
+        },
+        {
+          "letra": "D",
+          "texto": "violação de domicílio."
+        },
+        {
+          "letra": "E",
+          "texto": "sequestro."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 147-A, incluído pela Lei 14.132/2021, tipifica a perseguição (conhecida como stalking), com pena de reclusão de 6 meses a 2 anos e multa. A pena aumenta da metade se o crime for contra criança, adolescente, idoso ou mulher por razões da condição do sexo feminino, entre outros casos.",
+      "aula": {
+        "titulo": "Perseguição (stalking)",
+        "texto": "**Perseguição** (art. 147-A): perseguir alguém **reiteradamente**, por qualquer meio (inclusive internet), ameaçando, restringindo a locomoção ou invadindo a privacidade. Pena: **reclusão de 6 meses a 2 anos** e multa.",
+        "exemplos": [],
+        "macete": "Stalking = 147-A.",
+        "atencao": "A palavra-chave é \"reiteradamente\"."
+      },
+      "dica": "A conduta é repetida no tempo.",
+      "dicaBolso": "Perseguir reiteradamente: crime de perseguição (147-A).",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 147-A (Lei nº 14.132/2021) (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código Penal, não constitui crime de violação de domicílio a entrada ou permanência em casa alheia ou em suas dependências:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "durante a noite, para cumprir mandado de busca."
+        },
+        {
+          "letra": "B",
+          "texto": "durante o dia, com observância das formalidades legais, para efetuar prisão ou outra diligência, e a qualquer hora do dia ou da noite, quando algum crime está sendo ali praticado ou na iminência de o ser."
+        },
+        {
+          "letra": "C",
+          "texto": "a qualquer hora, por mera suspeita sem indícios."
+        },
+        {
+          "letra": "D",
+          "texto": "para cobrar dívida do morador."
+        },
+        {
+          "letra": "E",
+          "texto": "para verificar se o morador está em casa."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 150, § 3º, do CP diz que não constitui crime a entrada ou permanência em casa alheia: I - durante o dia, com observância das formalidades legais, para efetuar prisão ou outra diligência; II - a qualquer hora do dia ou da noite, quando algum crime está sendo ali praticado ou na iminência de o ser.",
+      "aula": {
+        "titulo": "Violação de domicílio (art. 150)",
+        "texto": "Entrar ou permanecer em casa alheia **contra a vontade** do morador é crime (detenção de 1 a 3 meses, ou multa). **Não é crime**: de **dia**, com formalidades legais, para **prisão ou diligência**; a **qualquer hora**, se há **crime sendo praticado ou prestes a ocorrer**.",
+        "exemplos": [],
+        "macete": "Diligência: de dia. Crime acontecendo: qualquer hora.",
+        "atencao": "\"Casa\" inclui o compartimento não aberto ao público onde alguém exerce profissão (§ 4º, III)."
+      },
+      "dica": "Compare com o art. 5º, XI, da Constituição.",
+      "dicaBolso": "Crime ocorrendo na casa: entrada lícita a qualquer hora.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 150, §§ 3º e 4º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código Penal, a pena do crime de furto aumenta-se de um terço se o crime é praticado:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "durante o repouso noturno."
+        },
+        {
+          "letra": "B",
+          "texto": "contra pessoa idosa, sempre."
+        },
+        {
+          "letra": "C",
+          "texto": "em dia útil."
+        },
+        {
+          "letra": "D",
+          "texto": "com o uso de bicicleta."
+        },
+        {
+          "letra": "E",
+          "texto": "por agente primário."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 155, § 1º, do CP aumenta a pena do furto de um terço se o crime é praticado durante o repouso noturno. O furto simples tem pena de reclusão de 1 a 4 anos e multa.",
+      "aula": {
+        "titulo": "Furto e suas causas",
+        "texto": "**Furto** (art. 155): subtrair coisa alheia móvel, **sem violência ou grave ameaça**. Pena: **reclusão de 1 a 4 anos** e multa. **Repouso noturno**: aumenta **1/3**. **Furto privilegiado** (§ 2º): réu primário e coisa de pequeno valor.",
+        "exemplos": [],
+        "macete": "Noite de sono da vítima = mais 1/3.",
+        "atencao": "Energia elétrica e qualquer outra com valor econômico equiparam-se a coisa móvel (§ 3º)."
+      },
+      "dica": "Pense no momento em que a vigilância da vítima é menor.",
+      "dicaBolso": "Furto durante o repouso noturno: pena + 1/3.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 155, caput e §§ 1º a 3º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Código Penal, é hipótese de furto qualificado (art. 155, § 4º), com pena de reclusão de 2 a 8 anos e multa, o furto cometido:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "com destruição ou rompimento de obstáculo à subtração da coisa."
+        },
+        {
+          "letra": "B",
+          "texto": "durante o dia."
+        },
+        {
+          "letra": "C",
+          "texto": "por réu primário."
+        },
+        {
+          "letra": "D",
+          "texto": "contra coisa de pequeno valor."
+        },
+        {
+          "letra": "E",
+          "texto": "sem qualquer circunstância especial."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 155, § 4º, qualifica o furto cometido: I - com destruição ou rompimento de obstáculo; II - com abuso de confiança, ou mediante fraude, escalada ou destreza; III - com emprego de chave falsa; IV - mediante concurso de duas ou mais pessoas. Pena: reclusão de 2 a 8 anos e multa.",
+      "aula": {
+        "titulo": "Furto qualificado (art. 155, § 4º)",
+        "texto": "Qualificam o furto: **rompimento de obstáculo**, **abuso de confiança**, **fraude**, **escalada**, **destreza**, **chave falsa** e **concurso de duas ou mais pessoas**. Pena: **reclusão de 2 a 8 anos** e multa.",
+        "exemplos": [],
+        "macete": "Quebrou, escalou, enganou, usou chave falsa ou estava em grupo: qualificado.",
+        "atencao": "Furto com emprego de explosivo tem pena ainda maior (§ 4º-A)."
+      },
+      "dica": "Arrombar uma porta é romper obstáculo.",
+      "dicaBolso": "Furto com rompimento de obstáculo: qualificado (2 a 8 anos).",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 155, § 4º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "João subtraiu uma bolsa e, logo depois, ao ser perseguido pela vítima, agrediu-a para assegurar a posse do objeto. Conforme o Código Penal, João praticou:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "furto simples."
+        },
+        {
+          "letra": "B",
+          "texto": "roubo impróprio."
+        },
+        {
+          "letra": "C",
+          "texto": "furto qualificado pela destreza."
+        },
+        {
+          "letra": "D",
+          "texto": "extorsão."
+        },
+        {
+          "letra": "E",
+          "texto": "apropriação indébita."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 157, § 1º, do CP prevê o roubo impróprio: quem, logo depois de subtraída a coisa, emprega violência contra pessoa ou grave ameaça, a fim de assegurar a impunidade do crime ou a detenção da coisa para si ou para terceiro, recebe a pena do roubo (reclusão de 4 a 10 anos e multa).",
+      "aula": {
+        "titulo": "Roubo próprio e impróprio",
+        "texto": "**Roubo próprio**: violência ou grave ameaça **antes ou durante** a subtração. **Roubo impróprio**: violência ou grave ameaça **logo depois** da subtração, para **garantir a coisa ou a impunidade**. Pena: **reclusão de 4 a 10 anos** e multa.",
+        "exemplos": [],
+        "macete": "Violência depois de pegar a coisa = roubo impróprio.",
+        "atencao": "Roubo com resultado morte (latrocínio) tem pena de reclusão de 20 a 30 anos."
+      },
+      "dica": "A violência veio depois da subtração.",
+      "dicaBolso": "Violência logo após subtrair: roubo impróprio.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 157, caput, § 1º e § 3º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código Penal, constranger alguém, mediante violência ou grave ameaça, e com o intuito de obter para si ou para outrem indevida vantagem econômica, a fazer, tolerar que se faça ou deixar de fazer alguma coisa, configura o crime de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "roubo."
+        },
+        {
+          "letra": "B",
+          "texto": "extorsão."
+        },
+        {
+          "letra": "C",
+          "texto": "furto."
+        },
+        {
+          "letra": "D",
+          "texto": "estelionato."
+        },
+        {
+          "letra": "E",
+          "texto": "dano."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 158 do CP tipifica a extorsão, com pena de reclusão de 4 a 10 anos e multa. Na extorsão, a colaboração da vítima é indispensável para obter a vantagem; no roubo, o agente subtrai diretamente.",
+      "aula": {
+        "titulo": "Extorsão (art. 158)",
+        "texto": "Na **extorsão**, a vítima é **constrangida a fazer, tolerar ou deixar de fazer algo** para que o agente obtenha **vantagem econômica**. Se há **restrição da liberdade** da vítima como condição para a vantagem (sequestro relâmpago), a pena é de **reclusão de 6 a 12 anos** (§ 3º).",
+        "exemplos": [],
+        "macete": "Roubo: o ladrão pega. Extorsão: a vítima entrega ou faz.",
+        "atencao": "Extorsão mediante sequestro (art. 159) é crime diferente, com resgate."
+      },
+      "dica": "Observe se a vítima precisa colaborar.",
+      "dicaBolso": "Obrigar a vítima a agir por vantagem: extorsão.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 158 e § 3º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o Código Penal, sequestrar pessoa com o fim de obter, para si ou para outrem, qualquer vantagem, como condição ou preço do resgate, é crime punido com:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reclusão, de 8 (oito) a 15 (quinze) anos."
+        },
+        {
+          "letra": "B",
+          "texto": "reclusão, de 1 (um) a 3 (três) anos."
+        },
+        {
+          "letra": "C",
+          "texto": "detenção, de 6 meses a 2 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "reclusão, de 4 (quatro) a 10 (dez) anos."
+        },
+        {
+          "letra": "E",
+          "texto": "reclusão, de 2 (dois) a 8 (oito) anos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 159 do CP (extorsão mediante sequestro) prevê reclusão de 8 a 15 anos. Se o sequestro dura mais de 24 horas, se a vítima é menor de 18 ou maior de 60 anos, ou se o crime é cometido por associação criminosa, a pena é de 12 a 20 anos (§ 1º).",
+      "aula": {
+        "titulo": "Extorsão mediante sequestro (art. 159)",
+        "texto": "Sequestrar para obter **resgate**: **reclusão de 8 a 15 anos**. Qualificadoras: **mais de 24 horas**, vítima **menor de 18 ou maior de 60**, **associação criminosa** (12 a 20). Com **morte**: 24 a 30 anos.",
+        "exemplos": [],
+        "macete": "Resgate: 8-15.",
+        "atencao": "O coautor que denuncia à autoridade, facilitando a libertação, tem a pena reduzida de 1 a 2/3 (§ 4º)."
+      },
+      "dica": "É uma das penas mais altas do Código.",
+      "dicaBolso": "Extorsão mediante sequestro: reclusão de 8 a 15 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 159 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código Penal, apropriar-se o funcionário público de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou desviá-lo, em proveito próprio ou alheio, configura:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "concussão."
+        },
+        {
+          "letra": "B",
+          "texto": "peculato."
+        },
+        {
+          "letra": "C",
+          "texto": "corrupção passiva."
+        },
+        {
+          "letra": "D",
+          "texto": "prevaricação."
+        },
+        {
+          "letra": "E",
+          "texto": "advocacia administrativa."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 312 do CP tipifica o peculato, com pena de reclusão de 2 a 12 anos e multa. Concussão é exigir vantagem (art. 316); corrupção passiva é solicitar ou receber (art. 317); prevaricação é retardar ou deixar de praticar ato de ofício por interesse pessoal (art. 319).",
+      "aula": {
+        "titulo": "Crimes funcionais: verbos",
+        "texto": "**Peculato**: **apropriar-se** ou **desviar** bem que tem em razão do cargo. **Concussão**: **exigir** vantagem indevida. **Corrupção passiva**: **solicitar, receber** ou aceitar promessa. **Prevaricação**: retardar ou deixar de praticar ato **para satisfazer interesse pessoal**.",
+        "exemplos": [],
+        "macete": "Peculato apropria; concussão exige; corrupção solicita; prevaricação retarda.",
+        "atencao": "No peculato culposo, a reparação do dano antes da sentença irrecorrível extingue a punibilidade (art. 312, § 3º)."
+      },
+      "dica": "O servidor ficou com bem que estava sob sua guarda.",
+      "dicaBolso": "Apropriar-se de bem do cargo: peculato.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, arts. 312, 316, 317 e 319 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Um servidor municipal exigiu de um comerciante certa quantia em dinheiro para não lavrar um auto de infração. Conforme o Código Penal, essa conduta configura:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "corrupção ativa."
+        },
+        {
+          "letra": "B",
+          "texto": "concussão."
+        },
+        {
+          "letra": "C",
+          "texto": "peculato culposo."
+        },
+        {
+          "letra": "D",
+          "texto": "condescendência criminosa."
+        },
+        {
+          "letra": "E",
+          "texto": "violação de sigilo funcional."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 316 do CP tipifica a concussão: exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida. A pena, após a Lei 13.964/2019, é de reclusão de 2 a 12 anos e multa.",
+      "aula": {
+        "titulo": "Concussão (art. 316)",
+        "texto": "**Concussão**: o servidor **exige** vantagem indevida em razão da função. A vítima cede por **medo** da autoridade. Pena: **reclusão de 2 a 12 anos** e multa.",
+        "exemplos": [],
+        "macete": "Exigir = concussão.",
+        "atencao": "Corrupção ativa (art. 333) é o crime do particular que oferece vantagem."
+      },
+      "dica": "O verbo do enunciado é \"exigir\".",
+      "dicaBolso": "Servidor exige vantagem: concussão.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 316 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o art. 327 do Código Penal, considera-se funcionário público, para os efeitos penais:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas o servidor efetivo, aprovado em concurso."
+        },
+        {
+          "letra": "B",
+          "texto": "quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública."
+        },
+        {
+          "letra": "C",
+          "texto": "somente quem recebe remuneração dos cofres públicos há mais de um ano."
+        },
+        {
+          "letra": "D",
+          "texto": "apenas os agentes políticos eleitos."
+        },
+        {
+          "letra": "E",
+          "texto": "somente os servidores estáveis."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 327 do CP adota conceito amplo: considera-se funcionário público quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública. O § 1º equipara quem trabalha em entidade paraestatal e em empresa contratada para atividade típica da Administração.",
+      "aula": {
+        "titulo": "Funcionário público para o Direito Penal",
+        "texto": "Para o CP, é funcionário público quem exerce **cargo, emprego ou função pública**, **mesmo transitoriamente ou sem remuneração** (ex.: mesário, jurado). A pena aumenta **1/3** para ocupantes de **cargo em comissão ou função de direção ou assessoramento** (§ 2º).",
+        "exemplos": [],
+        "macete": "Exerceu função pública, mesmo de graça e por pouco tempo: é funcionário.",
+        "atencao": "O conceito penal é mais amplo que o administrativo."
+      },
+      "dica": "Pense no mesário da eleição.",
+      "dicaBolso": "Funcionário público penal: mesmo transitório e sem remuneração.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 327 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Código Penal, retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal, configura o crime de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "prevaricação."
+        },
+        {
+          "letra": "B",
+          "texto": "corrupção passiva."
+        },
+        {
+          "letra": "C",
+          "texto": "concussão."
+        },
+        {
+          "letra": "D",
+          "texto": "abandono de função."
+        },
+        {
+          "letra": "E",
+          "texto": "excesso de exação."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 319 do CP tipifica a prevaricação, com pena de detenção de 3 meses a 1 ano e multa. O traço marcante é a finalidade de satisfazer interesse ou sentimento pessoal, sem recebimento de vantagem de terceiro.",
+      "aula": {
+        "titulo": "Prevaricação (art. 319)",
+        "texto": "**Prevaricação**: **retardar**, **deixar de praticar** ou praticar contra a lei um **ato de ofício**, para **satisfazer interesse ou sentimento pessoal**. Pena: **detenção de 3 meses a 1 ano** e multa.",
+        "exemplos": [],
+        "macete": "Prevaricação = preguiça ou sentimento pessoal.",
+        "atencao": "Se o servidor deixa de agir porque recebeu vantagem, é corrupção passiva."
+      },
+      "dica": "Não há pagamento de terceiro, só interesse pessoal.",
+      "dicaBolso": "Deixar de agir por sentimento pessoal: prevaricação.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 319 (planalto.gov.br).",
+      "dificuldade": 1
+    }
+  ]
+}

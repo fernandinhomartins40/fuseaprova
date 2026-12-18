@@ -1,0 +1,1379 @@
+{
+  "assunto": "aut-paraiso-gcm-constituicao-leis",
+  "nome": "Guarda Municipal: CF (arts. 1º a 4º e 37 a 41), Maria da Penha, PcD e atuação da guarda",
+  "cargos": [
+    13
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "De acordo com a Constituição Federal de 1988, são fundamentos da República Federativa do Brasil:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa e o pluralismo político."
+        },
+        {
+          "letra": "B",
+          "texto": "a independência nacional, a prevalência dos direitos humanos e a não intervenção."
+        },
+        {
+          "letra": "C",
+          "texto": "construir uma sociedade livre, justa e solidária e erradicar a pobreza."
+        },
+        {
+          "letra": "D",
+          "texto": "a defesa da paz e a solução pacífica dos conflitos."
+        },
+        {
+          "letra": "E",
+          "texto": "a garantia do desenvolvimento nacional e a redução das desigualdades."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 1º da CF traz os fundamentos: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político. As demais alternativas trazem objetivos (art. 3º) e princípios das relações internacionais (art. 4º).",
+      "aula": {
+        "titulo": "Fundamentos da República (art. 1º)",
+        "texto": "**Fundamentos**: **SO**berania, **CI**dadania, **DI**gnidade da pessoa humana, **VA**lores sociais do trabalho e da livre iniciativa, **PLU**ralismo político.",
+        "exemplos": [],
+        "macete": "SOCIDIVAPLU.",
+        "atencao": "\"Construir\", \"erradicar\", \"garantir\" e \"promover\" são verbos dos objetivos (art. 3º)."
+      },
+      "dica": "Use o macete SOCIDIVAPLU.",
+      "dicaBolso": "Fundamentos: soberania, cidadania, dignidade, valores sociais e pluralismo.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 1º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a Constituição Federal, constituem objetivos fundamentais da República Federativa do Brasil, EXCETO:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "construir uma sociedade livre, justa e solidária."
+        },
+        {
+          "letra": "B",
+          "texto": "garantir o desenvolvimento nacional."
+        },
+        {
+          "letra": "C",
+          "texto": "erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais."
+        },
+        {
+          "letra": "D",
+          "texto": "promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+        },
+        {
+          "letra": "E",
+          "texto": "o pluralismo político."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 3º lista os objetivos: construir sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e a marginalização e reduzir as desigualdades; promover o bem de todos, sem preconceitos. O pluralismo político é fundamento (art. 1º, V).",
+      "aula": {
+        "titulo": "Objetivos fundamentais (art. 3º)",
+        "texto": "Os **objetivos** começam com **verbos**: **construir**, **garantir**, **erradicar/reduzir** e **promover**.",
+        "exemplos": [],
+        "macete": "Objetivo tem verbo: CON-GA-ER-PRO.",
+        "atencao": "Pluralismo político é fundamento, e não objetivo."
+      },
+      "dica": "Procure a alternativa sem verbo de ação.",
+      "dicaBolso": "Objetivos: construir, garantir, erradicar e promover.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, arts. 1º e 3º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo a Constituição Federal, são Poderes da União, independentes e harmônicos entre si:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o Executivo, o Legislativo e o Judiciário."
+        },
+        {
+          "letra": "B",
+          "texto": "o Executivo, o Legislativo e o Ministério Público."
+        },
+        {
+          "letra": "C",
+          "texto": "o Judiciário, o Ministério Público e a Defensoria Pública."
+        },
+        {
+          "letra": "D",
+          "texto": "o Executivo, a Polícia Federal e o Judiciário."
+        },
+        {
+          "letra": "E",
+          "texto": "o Legislativo, o Tribunal de Contas e o Executivo."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 2º da CF diz que são Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário. O Ministério Público e o Tribunal de Contas são órgãos essenciais ou auxiliares, mas não Poderes.",
+      "aula": {
+        "titulo": "Separação dos Poderes (art. 2º)",
+        "texto": "Três Poderes **independentes e harmônicos**: **Legislativo**, **Executivo** e **Judiciário**. O **MP** é função essencial à Justiça; o **Tribunal de Contas** auxilia o Legislativo.",
+        "exemplos": [],
+        "macete": "Três Poderes: faz a lei, executa e julga.",
+        "atencao": "O Ministério Público não é um quarto Poder."
+      },
+      "dica": "Pense em quem faz, aplica e julga a lei.",
+      "dicaBolso": "Poderes: Legislativo, Executivo e Judiciário.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 2º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A República Federativa do Brasil rege-se, nas suas relações internacionais, por princípios previstos no art. 4º da Constituição Federal, entre os quais:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a prevalência dos direitos humanos e o repúdio ao terrorismo e ao racismo."
+        },
+        {
+          "letra": "B",
+          "texto": "a dignidade da pessoa humana e a soberania."
+        },
+        {
+          "letra": "C",
+          "texto": "a erradicação da pobreza."
+        },
+        {
+          "letra": "D",
+          "texto": "a livre iniciativa."
+        },
+        {
+          "letra": "E",
+          "texto": "a construção de uma sociedade livre."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 4º lista, entre outros, independência nacional, prevalência dos direitos humanos, autodeterminação dos povos, não intervenção, igualdade entre os Estados, defesa da paz, solução pacífica dos conflitos, repúdio ao terrorismo e ao racismo, cooperação entre os povos e concessão de asilo político.",
+      "aula": {
+        "titulo": "Relações internacionais (art. 4º)",
+        "texto": "Princípios das **relações internacionais**: **independência nacional**, **prevalência dos direitos humanos**, **autodeterminação**, **não intervenção**, **igualdade entre os Estados**, **defesa da paz**, **solução pacífica**, **repúdio ao terrorismo e ao racismo**, **cooperação** e **asilo político**.",
+        "exemplos": [],
+        "macete": "Art. 4º olha para fora do país.",
+        "atencao": "Dignidade e soberania são fundamentos (art. 1º)."
+      },
+      "dica": "Procure o princípio com foco internacional.",
+      "dicaBolso": "Art. 4º: prevalência dos direitos humanos e repúdio ao terrorismo.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 4º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o art. 37 da Constituição Federal, a administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "legalidade, impessoalidade, moralidade, publicidade e eficiência."
+        },
+        {
+          "letra": "B",
+          "texto": "legalidade, pessoalidade, moralidade, sigilo e economia."
+        },
+        {
+          "letra": "C",
+          "texto": "hierarquia, disciplina, obediência e lealdade."
+        },
+        {
+          "letra": "D",
+          "texto": "legalidade, imparcialidade, modernidade, publicidade e economicidade."
+        },
+        {
+          "letra": "E",
+          "texto": "supremacia do Executivo e sigilo dos atos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O caput do art. 37 da CF lista os princípios expressos da administração pública: legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+      "aula": {
+        "titulo": "Princípios da administração (art. 37)",
+        "texto": "**L**egalidade, **I**mpessoalidade, **M**oralidade, **P**ublicidade e **E**ficiência.",
+        "exemplos": [],
+        "macete": "LIMPE.",
+        "atencao": "A eficiência foi incluída pela EC 19/1998."
+      },
+      "dica": "Use o macete LIMPE.",
+      "dicaBolso": "Princípios: LIMPE.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 37, caput (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo a Constituição Federal, a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, ressalvadas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração."
+        },
+        {
+          "letra": "B",
+          "texto": "as indicações de vereadores."
+        },
+        {
+          "letra": "C",
+          "texto": "as contratações de parentes do Prefeito."
+        },
+        {
+          "letra": "D",
+          "texto": "todas as contratações municipais."
+        },
+        {
+          "letra": "E",
+          "texto": "as nomeações para cargos efetivos da guarda municipal."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 37, II, da CF exige concurso público para cargo ou emprego público, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração.",
+      "aula": {
+        "titulo": "Concurso público (art. 37, II)",
+        "texto": "Regra: **concurso público** (provas ou provas e títulos). Exceção: **cargo em comissão** declarado em lei de **livre nomeação e exoneração**.",
+        "exemplos": [],
+        "macete": "Efetivo: concurso. Comissão: livre nomeação.",
+        "atencao": "O nepotismo é vedado pela Súmula Vinculante 13 do STF."
+      },
+      "dica": "A exceção é o cargo de confiança.",
+      "dicaBolso": "Cargo público: concurso, salvo cargo em comissão.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 37, II; STF, Súmula Vinculante 13 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a Constituição Federal, o prazo de validade do concurso público será de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "até 2 (dois) anos, prorrogável uma vez, por igual período."
+        },
+        {
+          "letra": "B",
+          "texto": "5 anos, improrrogável."
+        },
+        {
+          "letra": "C",
+          "texto": "1 ano, prorrogável indefinidamente."
+        },
+        {
+          "letra": "D",
+          "texto": "6 meses, sem prorrogação."
+        },
+        {
+          "letra": "E",
+          "texto": "10 anos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 37, III, da CF diz que o prazo de validade do concurso público será de até dois anos, prorrogável uma vez, por igual período.",
+      "aula": {
+        "titulo": "Validade do concurso (art. 37, III)",
+        "texto": "Validade **até 2 anos**, **prorrogável uma vez**, **por igual período**. Durante a validade, o aprovado tem **prioridade** sobre novos concursados (art. 37, IV).",
+        "exemplos": [],
+        "macete": "Até 2 + mais 2 (uma vez).",
+        "atencao": "A prorrogação deve ser pelo mesmo período fixado no edital."
+      },
+      "dica": "O prazo máximo inicial é de dois anos.",
+      "dicaBolso": "Concurso: até 2 anos, prorrogável uma vez.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 37, III e IV (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com a Constituição Federal, é vedada a acumulação remunerada de cargos públicos, exceto, quando houver compatibilidade de horários:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a de dois cargos de professor; a de um cargo de professor com outro técnico ou científico; e a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas."
+        },
+        {
+          "letra": "B",
+          "texto": "a de dois cargos de guarda municipal."
+        },
+        {
+          "letra": "C",
+          "texto": "a de qualquer cargo com qualquer outro."
+        },
+        {
+          "letra": "D",
+          "texto": "a de três cargos de professor."
+        },
+        {
+          "letra": "E",
+          "texto": "a de cargo de vereador com cargo de juiz."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 37, XVI, da CF permite, havendo compatibilidade de horários: a) dois cargos de professor; b) um de professor com outro técnico ou científico; c) dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas. Em todos os casos, observa-se o teto remuneratório.",
+      "aula": {
+        "titulo": "Acumulação de cargos (art. 37, XVI)",
+        "texto": "Pode acumular, com **horários compatíveis**: **2 de professor**; **professor + técnico/científico**; **2 de saúde** (profissão regulamentada). Respeita-se o **teto**.",
+        "exemplos": [],
+        "macete": "Professor, professor+técnico e saúde+saúde.",
+        "atencao": "A proibição alcança também empregos e funções na administração indireta (XVII)."
+      },
+      "dica": "As exceções envolvem professores e profissionais de saúde.",
+      "dicaBolso": "Acumulação: só nos casos do art. 37, XVI, com horário compatível.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 37, XVI e XVII (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o art. 37, § 6º, da Constituição Federal, as pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "somente se houver culpa comprovada do Município."
+        },
+        {
+          "letra": "B",
+          "texto": "assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa."
+        },
+        {
+          "letra": "C",
+          "texto": "nunca, pois o agente responde sozinho."
+        },
+        {
+          "letra": "D",
+          "texto": "apenas se o dano ocorrer fora do horário de serviço."
+        },
+        {
+          "letra": "E",
+          "texto": "somente mediante autorização da Câmara."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 37, § 6º, consagra a responsabilidade objetiva do Estado: a pessoa jurídica responde pelos danos que seus agentes causarem a terceiros, independentemente de culpa, assegurado o direito de regresso contra o agente que agiu com dolo ou culpa.",
+      "aula": {
+        "titulo": "Responsabilidade do Estado (art. 37, § 6º)",
+        "texto": "O **Município** responde **objetivamente** (sem precisar provar culpa) pelos danos causados por seus agentes. Depois, pode cobrar do **agente** (**regresso**) se ele agiu com **dolo ou culpa**.",
+        "exemplos": [],
+        "macete": "Estado paga e cobra do agente culpado.",
+        "atencao": "A vítima aciona o ente público; o regresso é contra o agente."
+      },
+      "dica": "A responsabilidade do ente é objetiva.",
+      "dicaBolso": "Estado responde objetivamente, com regresso contra o agente culpado.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 37, § 6º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo a Constituição Federal, os atos de improbidade administrativa importarão:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas advertência verbal."
+        },
+        {
+          "letra": "B",
+          "texto": "a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível."
+        },
+        {
+          "letra": "C",
+          "texto": "somente multa."
+        },
+        {
+          "letra": "D",
+          "texto": "a cassação da nacionalidade."
+        },
+        {
+          "letra": "E",
+          "texto": "a pena de banimento."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 37, § 4º, da CF diz que os atos de improbidade importarão a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e gradação previstas em lei (Lei 8.429/1992), sem prejuízo da ação penal cabível.",
+      "aula": {
+        "titulo": "Improbidade (art. 37, § 4º)",
+        "texto": "Improbidade: **suspensão dos direitos políticos**, **perda da função**, **indisponibilidade dos bens** e **ressarcimento ao erário**, além da **ação penal**.",
+        "exemplos": [],
+        "macete": "SUPER-PER-IN-RE: Suspensão, Perda, Indisponibilidade, Ressarcimento.",
+        "atencao": "A Lei 8.429/1992 regula a gradação das sanções."
+      },
+      "dica": "São quatro consequências.",
+      "dicaBolso": "Improbidade: direitos políticos, função, bens e ressarcimento.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 37, § 4º; Lei nº 8.429/1992 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com a Constituição Federal, são estáveis após quanto tempo de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2 (dois) anos."
+        },
+        {
+          "letra": "B",
+          "texto": "3 (três) anos."
+        },
+        {
+          "letra": "C",
+          "texto": "5 (cinco) anos."
+        },
+        {
+          "letra": "D",
+          "texto": "1 (um) ano."
+        },
+        {
+          "letra": "E",
+          "texto": "10 (dez) anos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 41 da CF, com a redação da EC 19/1998, diz que são estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público. A aquisição da estabilidade exige avaliação especial de desempenho por comissão instituída para essa finalidade (§ 4º).",
+      "aula": {
+        "titulo": "Estabilidade (art. 41)",
+        "texto": "**Estabilidade**: **3 anos** de efetivo exercício + **avaliação especial de desempenho**. Só para cargo **efetivo** provido por **concurso**.",
+        "exemplos": [],
+        "macete": "Três anos para ficar estável.",
+        "atencao": "O prazo de 2 anos é o da validade do concurso, e não o da estabilidade."
+      },
+      "dica": "O prazo foi alterado pela EC 19/1998.",
+      "dicaBolso": "Estabilidade: 3 anos e avaliação especial.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 41, caput e § 4º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a Constituição Federal, o servidor público estável só perderá o cargo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "por decisão verbal do Prefeito."
+        },
+        {
+          "letra": "B",
+          "texto": "em virtude de sentença judicial transitada em julgado; mediante processo administrativo em que lhe seja assegurada ampla defesa; ou mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa."
+        },
+        {
+          "letra": "C",
+          "texto": "a qualquer tempo, sem processo."
+        },
+        {
+          "letra": "D",
+          "texto": "somente por aposentadoria."
+        },
+        {
+          "letra": "E",
+          "texto": "por mudança de partido do Prefeito."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 41, § 1º, da CF prevê três hipóteses de perda do cargo pelo servidor estável: sentença judicial transitada em julgado; processo administrativo com ampla defesa; e avaliação periódica de desempenho, na forma de lei complementar, com ampla defesa. Há ainda a hipótese do art. 169, § 4º (excesso de despesa com pessoal).",
+      "aula": {
+        "titulo": "Perda do cargo do estável (art. 41, § 1º)",
+        "texto": "O estável perde o cargo por: **sentença judicial transitada em julgado**, **processo administrativo** com ampla defesa ou **avaliação periódica de desempenho** (lei complementar), com ampla defesa.",
+        "exemplos": [],
+        "macete": "Juiz, processo ou avaliação: sempre com defesa.",
+        "atencao": "A estabilidade protege contra demissões arbitrárias."
+      },
+      "dica": "Todas as hipóteses garantem defesa.",
+      "dicaBolso": "Estável: perde o cargo só por sentença, processo ou avaliação.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 41, § 1º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo a Constituição Federal, ao servidor público da administração direta, autárquica e fundacional, no exercício de mandato eletivo de Prefeito:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "será obrigatório exercer o cargo e o mandato ao mesmo tempo."
+        },
+        {
+          "letra": "B",
+          "texto": "será afastado do cargo, emprego ou função, sendo-lhe facultado optar pela sua remuneração."
+        },
+        {
+          "letra": "C",
+          "texto": "perderá automaticamente o cargo efetivo."
+        },
+        {
+          "letra": "D",
+          "texto": "receberá as duas remunerações sem afastamento."
+        },
+        {
+          "letra": "E",
+          "texto": "não poderá concorrer à eleição."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 38, II, da CF diz que o servidor investido no mandato de Prefeito será afastado do cargo, emprego ou função, sendo-lhe facultado optar pela sua remuneração. No mandato de Vereador, havendo compatibilidade de horários, recebe as vantagens do cargo sem prejuízo da remuneração do mandato (inciso III).",
+      "aula": {
+        "titulo": "Servidor com mandato eletivo (art. 38)",
+        "texto": "**Federal, estadual ou distrital**: afastado. **Prefeito**: afastado, **pode optar** pela remuneração. **Vereador**: com **horário compatível**, acumula; sem compatibilidade, é afastado e pode optar.",
+        "exemplos": [],
+        "macete": "Prefeito escolhe o salário; vereador pode acumular se o horário permitir.",
+        "atencao": "O tempo de mandato conta para todos os efeitos legais, exceto promoção por merecimento."
+      },
+      "dica": "O Prefeito não exerce os dois ao mesmo tempo.",
+      "dicaBolso": "Servidor eleito Prefeito: afastado e opta pela remuneração.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 38 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com a Lei nº 11.340/2006 (Lei Maria da Penha), configura violência doméstica e familiar contra a mulher qualquer ação ou omissão baseada no gênero que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial, praticada:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas na residência do casal."
+        },
+        {
+          "letra": "B",
+          "texto": "no âmbito da unidade doméstica, no âmbito da família ou em qualquer relação íntima de afeto, independentemente de coabitação."
+        },
+        {
+          "letra": "C",
+          "texto": "somente por marido com quem a vítima more."
+        },
+        {
+          "letra": "D",
+          "texto": "apenas em local público."
+        },
+        {
+          "letra": "E",
+          "texto": "somente quando houver lesão corporal grave."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º da Lei 11.340/2006 abrange a violência no âmbito da unidade doméstica, no âmbito da família e em qualquer relação íntima de afeto em que o agressor conviva ou tenha convivido com a ofendida, independentemente de coabitação. O parágrafo único diz que as relações independem de orientação sexual.",
+      "aula": {
+        "titulo": "Âmbito da Lei Maria da Penha (art. 5º)",
+        "texto": "Vale para violência **na unidade doméstica**, **na família** ou em **relação íntima de afeto** (namoro, ex-companheiro), **mesmo sem morar junto**.",
+        "exemplos": [],
+        "macete": "Casa, família ou afeto: Maria da Penha.",
+        "atencao": "Não é preciso coabitação nem casamento."
+      },
+      "dica": "A lei protege também ex-namoradas.",
+      "dicaBolso": "Maria da Penha: casa, família ou relação de afeto, sem precisar morar junto.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 11.340/2006, art. 5º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo a Lei nº 11.340/2006, são formas de violência doméstica e familiar contra a mulher, entre outras:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas a violência física."
+        },
+        {
+          "letra": "B",
+          "texto": "a violência física, a psicológica, a sexual, a patrimonial e a moral."
+        },
+        {
+          "letra": "C",
+          "texto": "somente a violência física e a sexual."
+        },
+        {
+          "letra": "D",
+          "texto": "apenas a violência praticada com arma."
+        },
+        {
+          "letra": "E",
+          "texto": "somente as ofensas pela internet."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 7º da Lei Maria da Penha lista cinco formas: física, psicológica, sexual, patrimonial e moral.",
+      "aula": {
+        "titulo": "Formas de violência (art. 7º)",
+        "texto": "**Física** (ofende o corpo), **psicológica** (dano emocional, controle, humilhação), **sexual**, **patrimonial** (reter, destruir bens e documentos) e **moral** (calúnia, difamação, injúria).",
+        "exemplos": [],
+        "macete": "FIPSIPAMO: Física, Psicológica, Sexual, Patrimonial, Moral.",
+        "atencao": "Reter documentos e destruir objetos da mulher é violência patrimonial."
+      },
+      "dica": "São cinco formas.",
+      "dicaBolso": "Maria da Penha: física, psicológica, sexual, patrimonial e moral.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 11.340/2006, art. 7º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a Lei nº 11.340/2006, com as alterações da Lei nº 13.827/2019, verificada a existência de risco atual ou iminente à vida ou à integridade física ou psicológica da mulher, o agressor será imediatamente afastado do lar, domicílio ou local de convivência com a ofendida:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "somente pela autoridade judicial, em qualquer caso."
+        },
+        {
+          "letra": "B",
+          "texto": "pela autoridade judicial; pelo delegado de polícia, quando o Município não for sede de comarca; ou pelo policial, quando o Município não for sede de comarca e não houver delegado disponível no momento da denúncia."
+        },
+        {
+          "letra": "C",
+          "texto": "pelo Conselho Tutelar."
+        },
+        {
+          "letra": "D",
+          "texto": "pelo guarda municipal, em qualquer situação, sem comunicar o juiz."
+        },
+        {
+          "letra": "E",
+          "texto": "apenas após o trânsito em julgado da condenação."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 12-C da Lei Maria da Penha, incluído pela Lei 13.827/2019, permite o afastamento imediato do agressor pela autoridade judicial; pelo delegado, quando o Município não for sede de comarca; ou pelo policial, quando o Município não for sede de comarca e não houver delegado disponível. Nos dois últimos casos, o juiz é comunicado em 24 horas.",
+      "aula": {
+        "titulo": "Afastamento imediato do agressor (art. 12-C)",
+        "texto": "Risco atual ou iminente: afastamento do agressor por **juiz**; por **delegado** (Município sem comarca); por **policial** (sem comarca e sem delegado). O **juiz** é comunicado em **24 horas** e decide em igual prazo.",
+        "exemplos": [],
+        "macete": "Juiz; se não houver, delegado; se não houver, policial.",
+        "atencao": "A ordem é escalonada conforme a falta de autoridade no local."
+      },
+      "dica": "A lei prevê uma sequência de autoridades.",
+      "dicaBolso": "Afastamento do agressor: juiz, delegado ou policial, conforme o caso.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 11.340/2006, art. 12-C (Lei nº 13.827/2019) (planalto.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "De acordo com a Lei nº 11.340/2006, descumprir decisão judicial que defere medidas protetivas de urgência:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "não é crime, apenas desobediência civil."
+        },
+        {
+          "letra": "B",
+          "texto": "é crime previsto na própria Lei Maria da Penha (art. 24-A)."
+        },
+        {
+          "letra": "C",
+          "texto": "só gera multa."
+        },
+        {
+          "letra": "D",
+          "texto": "é contravenção penal."
+        },
+        {
+          "letra": "E",
+          "texto": "não tem consequência."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 24-A, incluído pela Lei 13.641/2018, tipifica como crime descumprir decisão judicial que defere medidas protetivas de urgência. A Lei 14.994/2024 elevou a pena para reclusão de 2 a 5 anos e multa. Na hipótese de prisão em flagrante, apenas a autoridade judicial pode conceder fiança.",
+      "aula": {
+        "titulo": "Descumprir medida protetiva (art. 24-A)",
+        "texto": "Descumprir **medida protetiva de urgência** é **crime** (art. 24-A). Pena atual: **reclusão de 2 a 5 anos** e multa. Em flagrante, **só o juiz** concede **fiança**.",
+        "exemplos": [],
+        "macete": "Medida protetiva descumprida: crime e flagrante.",
+        "atencao": "A guarda que flagra o descumprimento deve conduzir o agressor ao delegado."
+      },
+      "dica": "A lei criou um crime próprio.",
+      "dicaBolso": "Descumprir medida protetiva: crime do art. 24-A.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 11.340/2006, art. 24-A (Leis nº 13.641/2018 e 14.994/2024) (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme a Lei nº 11.340/2006, aos crimes praticados com violência doméstica e familiar contra a mulher, independentemente da pena prevista:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aplica-se a Lei nº 9.099/1995 (Juizados Especiais Criminais)."
+        },
+        {
+          "letra": "B",
+          "texto": "não se aplica a Lei nº 9.099/1995."
+        },
+        {
+          "letra": "C",
+          "texto": "aplica-se apenas multa."
+        },
+        {
+          "letra": "D",
+          "texto": "aplica-se a pena de cesta básica, obrigatoriamente."
+        },
+        {
+          "letra": "E",
+          "texto": "a ação é sempre privada."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 41 da Lei Maria da Penha diz que, aos crimes praticados com violência doméstica e familiar contra a mulher, independentemente da pena prevista, não se aplica a Lei 9.099/1995. O art. 17 veda penas de cesta básica, prestação pecuniária ou pagamento isolado de multa.",
+      "aula": {
+        "titulo": "Sem Juizado Especial (art. 41)",
+        "texto": "Na violência doméstica contra a mulher **não se aplica a Lei 9.099/1995** (sem transação penal nem termo circunstanciado comum). São **proibidas** penas de **cesta básica** e **multa isolada** (art. 17).",
+        "exemplos": [],
+        "macete": "Maria da Penha não vai para o JECrim.",
+        "atencao": "A lesão corporal leve contra a mulher no ambiente doméstico é de ação pública incondicionada (STF, ADI 4424)."
+      },
+      "dica": "A lei afasta os benefícios da Lei 9.099.",
+      "dicaBolso": "Violência doméstica: não se aplica a Lei 9.099/1995.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 11.340/2006, arts. 17 e 41; STF, ADI 4424 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo a Lei nº 13.146/2015 (Estatuto da Pessoa com Deficiência), considera-se pessoa com deficiência aquela que tem:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas deficiência física visível."
+        },
+        {
+          "letra": "B",
+          "texto": "impedimento de longo prazo de natureza física, mental, intelectual ou sensorial, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas."
+        },
+        {
+          "letra": "C",
+          "texto": "qualquer doença temporária."
+        },
+        {
+          "letra": "D",
+          "texto": "idade acima de 60 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "baixa renda."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 2º da Lei 13.146/2015 define pessoa com deficiência como aquela com impedimento de longo prazo de natureza física, mental, intelectual ou sensorial que, em interação com barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições.",
+      "aula": {
+        "titulo": "Conceito de pessoa com deficiência (art. 2º)",
+        "texto": "**Impedimento de longo prazo** (físico, mental, intelectual ou sensorial) que, **com as barreiras** do ambiente, **dificulta a participação** em igualdade de condições.",
+        "exemplos": [],
+        "macete": "Impedimento + barreira = deficiência.",
+        "atencao": "O conceito valoriza as barreiras sociais, e não só a condição médica."
+      },
+      "dica": "O conceito envolve as barreiras.",
+      "dicaBolso": "PcD: impedimento de longo prazo + barreiras.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.146/2015, art. 2º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a Lei nº 13.146/2015, a pessoa com deficiência tem direito a receber atendimento prioritário, sobretudo com a finalidade de, entre outros:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "proteção e socorro em quaisquer circunstâncias e atendimento em todas as instituições e serviços de atendimento ao público."
+        },
+        {
+          "letra": "B",
+          "texto": "dispensa de todas as obrigações legais."
+        },
+        {
+          "letra": "C",
+          "texto": "isenção de qualquer tributo."
+        },
+        {
+          "letra": "D",
+          "texto": "aposentadoria imediata."
+        },
+        {
+          "letra": "E",
+          "texto": "acesso a cargos públicos sem concurso."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 9º da Lei 13.146/2015 garante atendimento prioritário, entre outros, para proteção e socorro em quaisquer circunstâncias e atendimento em todas as instituições e serviços de atendimento ao público. O direito se estende ao acompanhante ou atendente pessoal, salvo em alguns casos.",
+      "aula": {
+        "titulo": "Atendimento prioritário (art. 9º)",
+        "texto": "Prioridade em **proteção e socorro**, **atendimento ao público**, **acessibilidade**, **tramitação processual**, entre outros. Vale também para o **acompanhante**, em regra.",
+        "exemplos": [],
+        "macete": "PcD: socorro e atendimento primeiro.",
+        "atencao": "O acesso a cargos públicos exige concurso, com reserva de vagas."
+      },
+      "dica": "Pense em socorro e atendimento.",
+      "dicaBolso": "PcD: prioridade em socorro e atendimento.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.146/2015, art. 9º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo a Lei nº 13.146/2015, praticar, induzir ou incitar discriminação de pessoa em razão de sua deficiência:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "não é crime."
+        },
+        {
+          "letra": "B",
+          "texto": "é crime, com pena de reclusão de 1 (um) a 3 (três) anos, e multa."
+        },
+        {
+          "letra": "C",
+          "texto": "é infração de trânsito."
+        },
+        {
+          "letra": "D",
+          "texto": "é punido só com advertência."
+        },
+        {
+          "letra": "E",
+          "texto": "é crime apenas se ocorrer em escola."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 88 da Lei 13.146/2015 tipifica praticar, induzir ou incitar discriminação de pessoa em razão de sua deficiência, com reclusão de 1 a 3 anos e multa. A pena aumenta de 1/3 se a vítima estiver sob cuidado e responsabilidade do agente.",
+      "aula": {
+        "titulo": "Discriminação da pessoa com deficiência (art. 88)",
+        "texto": "**Discriminar** pessoa com deficiência é **crime**: **reclusão de 1 a 3 anos** e multa. Pena maior se a vítima estiver **sob cuidado** do agente ou se o crime for cometido pelos **meios de comunicação**.",
+        "exemplos": [],
+        "macete": "Discriminou PcD: crime do art. 88.",
+        "atencao": "A pena aumenta quando a discriminação é feita pela internet ou outros meios de comunicação."
+      },
+      "dica": "O Estatuto prevê crimes próprios.",
+      "dicaBolso": "Discriminar PcD: reclusão de 1 a 3 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.146/2015, art. 88 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Decreto-Lei nº 3.914/1941 (Lei de Introdução ao Código Penal), a diferença entre crime e contravenção penal está:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "no local onde a infração ocorre."
+        },
+        {
+          "letra": "B",
+          "texto": "na pena: ao crime se comina pena de reclusão ou de detenção, isolada, alternativa ou cumulativamente com a de multa; à contravenção, pena de prisão simples ou de multa, ou ambas, alternativa ou cumulativamente."
+        },
+        {
+          "letra": "C",
+          "texto": "na idade do autor."
+        },
+        {
+          "letra": "D",
+          "texto": "no horário em que a infração ocorre."
+        },
+        {
+          "letra": "E",
+          "texto": "não há diferença legal."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 1º da Lei de Introdução ao Código Penal diz que crime é a infração com pena de reclusão ou detenção (com ou sem multa) e contravenção é a infração com pena de prisão simples ou multa, ou ambas.",
+      "aula": {
+        "titulo": "Crime x contravenção",
+        "texto": "**Crime**: **reclusão** ou **detenção** (com ou sem multa). **Contravenção**: **prisão simples** e/ou **multa**. As contravenções estão no **Decreto-Lei 3.688/1941**.",
+        "exemplos": [],
+        "macete": "Crime: reclusão/detenção. Contravenção: prisão simples.",
+        "atencao": "Na contravenção, a tentativa não é punível (LCP, art. 4º)."
+      },
+      "dica": "A diferença está na espécie de pena.",
+      "dicaBolso": "Crime: reclusão ou detenção; contravenção: prisão simples ou multa.",
+      "fonte": "Autoral (Fuse Aprova). Base: Decreto-Lei nº 3.914/1941, art. 1º; Decreto-Lei nº 3.688/1941 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Ao chegar a um local de crime, o guarda municipal deve preservar o local até a chegada da perícia. Segundo o Código de Processo Penal, logo que tiver conhecimento da prática da infração penal, a autoridade policial deverá:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "liberar o local imediatamente para o trânsito."
+        },
+        {
+          "letra": "B",
+          "texto": "dirigir-se ao local, providenciando para que não se alterem o estado e a conservação das coisas, até a chegada dos peritos criminais."
+        },
+        {
+          "letra": "C",
+          "texto": "recolher todos os objetos e levá-los para casa."
+        },
+        {
+          "letra": "D",
+          "texto": "permitir que curiosos fotografem e mexam nos objetos."
+        },
+        {
+          "letra": "E",
+          "texto": "lavar o local para evitar contaminação."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 6º, I, do CPP determina que a autoridade policial se dirija ao local e providencie para que não se alterem o estado e a conservação das coisas até a chegada dos peritos. A Lei 13.022/2014 (art. 5º, XIV) atribui à guarda municipal preservar o local do crime, quando possível e sempre que necessário.",
+      "aula": {
+        "titulo": "Preservação do local de crime",
+        "texto": "**Isolar** e **preservar** o local, **sem alterar** o estado das coisas, até a chegada da **perícia**. A guarda municipal **preserva o local** e **encaminha o autor** em flagrante ao delegado.",
+        "exemplos": [],
+        "macete": "Local de crime: isola, não mexe, aguarda a perícia.",
+        "atencao": "A cadeia de custódia (CPP, arts. 158-A a 158-F) começa com a preservação do local."
+      },
+      "dica": "Os vestígios não podem ser alterados.",
+      "dicaBolso": "Local de crime: isolar e preservar até a perícia.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código de Processo Penal, arts. 6º, I, e 158-A a 158-F; Lei nº 13.022/2014, art. 5º, XIV (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Código de Processo Penal, cadeia de custódia é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o local onde ficam os presos provisórios."
+        },
+        {
+          "letra": "B",
+          "texto": "o conjunto de todos os procedimentos utilizados para manter e documentar a história cronológica do vestígio coletado em locais ou em vítimas de crimes, para rastrear sua posse e manuseio a partir de seu reconhecimento até o descarte."
+        },
+        {
+          "letra": "C",
+          "texto": "a escala de serviço da guarda municipal."
+        },
+        {
+          "letra": "D",
+          "texto": "a lista de presos de uma cadeia pública."
+        },
+        {
+          "letra": "E",
+          "texto": "o mandado de prisão."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 158-A do CPP, incluído pela Lei 13.964/2019, define cadeia de custódia como o conjunto de procedimentos para manter e documentar a história cronológica do vestígio, rastreando sua posse e manuseio desde o reconhecimento até o descarte. O agente público que reconhece um elemento como de potencial interesse para a perícia fica responsável por sua preservação (§ 2º).",
+      "aula": {
+        "titulo": "Cadeia de custódia (art. 158-A)",
+        "texto": "**Cadeia de custódia**: registro de **todo o caminho do vestígio**, do **reconhecimento** ao **descarte**. Quem **reconhece** o vestígio fica **responsável por preservá-lo**.",
+        "exemplos": [],
+        "macete": "Vestígio com história documentada.",
+        "atencao": "Quebrar a cadeia de custódia pode comprometer a prova."
+      },
+      "dica": "Pense no rastreamento da prova.",
+      "dicaBolso": "Cadeia de custódia: história documentada do vestígio.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código de Processo Penal, art. 158-A (Lei nº 13.964/2019) (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sobre o uso diferenciado (progressivo) da força pelos agentes de segurança pública, a Lei nº 13.060/2014 determina que os órgãos de segurança pública deverão priorizar a utilização dos instrumentos de menor potencial ofensivo, desde que o seu uso não coloque em risco a integridade física ou psíquica dos policiais, e deverão obedecer aos princípios:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "da conveniência e da oportunidade."
+        },
+        {
+          "letra": "B",
+          "texto": "da legalidade, da necessidade, da razoabilidade e da proporcionalidade."
+        },
+        {
+          "letra": "C",
+          "texto": "da hierarquia e da disciplina militar."
+        },
+        {
+          "letra": "D",
+          "texto": "da força máxima disponível."
+        },
+        {
+          "letra": "E",
+          "texto": "da vingança e da intimidação."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 2º da Lei 13.060/2014 manda os órgãos de segurança pública priorizar instrumentos de menor potencial ofensivo e obedecer aos princípios da legalidade, necessidade, razoabilidade e proporcionalidade. O parágrafo único veda, em regra, o uso de arma de fogo contra pessoa em fuga desarmada ou contra veículo que desrespeite bloqueio policial, salvo risco imediato de morte ou lesão.",
+      "aula": {
+        "titulo": "Uso diferenciado da força (Lei 13.060/2014)",
+        "texto": "Prioridade aos **instrumentos de menor potencial ofensivo**. Princípios: **legalidade**, **necessidade**, **razoabilidade** e **proporcionalidade**. Em regra, **não se atira** em pessoa **desarmada em fuga** nem em **veículo** que fura bloqueio, salvo risco imediato.",
+        "exemplos": [],
+        "macete": "LNRP: Legalidade, Necessidade, Razoabilidade, Proporcionalidade.",
+        "atencao": "A Lei 13.022/2014 também prevê o uso progressivo da força como princípio da guarda."
+      },
+      "dica": "São quatro princípios ligados à moderação.",
+      "dicaBolso": "Uso da força: legalidade, necessidade, razoabilidade e proporcionalidade.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.060/2014, art. 2º; Lei nº 13.022/2014, art. 3º, V (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em relação à mediação de conflitos e ao policiamento comunitário, a atuação da guarda municipal deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "priorizar o confronto em qualquer conflito de vizinhança."
+        },
+        {
+          "letra": "B",
+          "texto": "buscar a resolução pacífica dos conflitos, a aproximação com a comunidade e a prevenção, conforme os princípios da Lei nº 13.022/2014 e da Lei nº 13.675/2018."
+        },
+        {
+          "letra": "C",
+          "texto": "evitar qualquer contato com a população."
+        },
+        {
+          "letra": "D",
+          "texto": "resolver conflitos com uso imediato de arma de fogo."
+        },
+        {
+          "letra": "E",
+          "texto": "atuar apenas após a ocorrência do crime."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A Lei 13.022/2014 prevê como competência da guarda contribuir para a pacificação de conflitos que seus integrantes presenciarem (art. 5º, V) e desenvolver ações de prevenção da violência com a comunidade. A Lei 13.675/2018 tem como princípio a resolução pacífica de conflitos e incentiva o policiamento comunitário.",
+      "aula": {
+        "titulo": "Mediação e policiamento comunitário",
+        "texto": "A guarda **pacifica conflitos** que presencia, atua com **prevenção** e **aproximação da comunidade**. A **resolução pacífica** é princípio da PNSPDS.",
+        "exemplos": [],
+        "macete": "Guarda próxima da comunidade previne mais.",
+        "atencao": "Mediação não é omissão: em flagrante, a guarda age conforme a lei."
+      },
+      "dica": "Procure a alternativa preventiva e pacífica.",
+      "dicaBolso": "Guarda: pacificação de conflitos e aproximação com a comunidade.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 5º, V e XV; Lei nº 13.675/2018, art. 4º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na vigilância patrimonial de prédios públicos, o controle de acesso realizado pela guarda municipal tem como objetivo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "impedir que qualquer cidadão entre em repartições públicas."
+        },
+        {
+          "letra": "B",
+          "texto": "identificar e registrar a entrada e a saída de pessoas, veículos e materiais, prevenindo furtos, danos e situações de risco, sem discriminação e com respeito ao cidadão."
+        },
+        {
+          "letra": "C",
+          "texto": "cobrar taxa de entrada."
+        },
+        {
+          "letra": "D",
+          "texto": "revistar todas as pessoas, sem critério."
+        },
+        {
+          "letra": "E",
+          "texto": "substituir os servidores no atendimento ao público."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O controle de acesso é medida preventiva de proteção dos bens, serviços e instalações municipais (Lei 13.022/2014, art. 5º, I a III): identificar e registrar a circulação de pessoas, veículos e materiais, com cortesia e sem discriminação, prevenindo delitos e riscos.",
+      "aula": {
+        "titulo": "Controle de acesso",
+        "texto": "O **controle de acesso** **identifica e registra** pessoas, veículos e materiais, **prevenindo** furtos e danos, com **cortesia** e **sem discriminação**.",
+        "exemplos": [],
+        "macete": "Controlar não é impedir: é registrar e prevenir.",
+        "atencao": "O serviço público continua aberto ao cidadão; a vigilância protege, não afasta."
+      },
+      "dica": "O objetivo é preventivo.",
+      "dicaBolso": "Controle de acesso: identificar, registrar e prevenir.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, arts. 4º e 5º, I a III (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Para a prevenção e o combate a princípios de incêndio, é fundamental conhecer as classes de fogo. O fogo em materiais sólidos comuns, como papel, madeira e tecido, que queimam em superfície e profundidade e deixam resíduos, é da classe:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A."
+        },
+        {
+          "letra": "B",
+          "texto": "B."
+        },
+        {
+          "letra": "C",
+          "texto": "C."
+        },
+        {
+          "letra": "D",
+          "texto": "D."
+        },
+        {
+          "letra": "E",
+          "texto": "K."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Pela classificação adotada nas normas de segurança contra incêndio e pelos Corpos de Bombeiros: classe A, sólidos comuns (papel, madeira, tecido); classe B, líquidos e gases inflamáveis; classe C, equipamentos elétricos energizados; classe D, metais combustíveis.",
+      "aula": {
+        "titulo": "Classes de incêndio",
+        "texto": "**A**: sólidos comuns (papel, madeira) - deixam **cinzas**. **B**: líquidos e gases **inflamáveis**. **C**: equipamentos **elétricos energizados**. **D**: **metais** combustíveis.",
+        "exemplos": [],
+        "macete": "A de \"Amadeira\", B de \"Botijão\", C de \"Corrente\", D de \"Duro\" (metal).",
+        "atencao": "Água não deve ser usada em fogo classe C (eletricidade) nem em classe B (líquidos)."
+      },
+      "dica": "É o fogo que deixa cinzas.",
+      "dicaBolso": "Classe A: sólidos comuns, como papel e madeira.",
+      "fonte": "Autoral (Fuse Aprova). Base: NR-23 (Ministério do Trabalho e Emprego); normas técnicas dos Corpos de Bombeiros (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O extintor de água pressurizada é indicado principalmente para incêndios da classe:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A (sólidos comuns)."
+        },
+        {
+          "letra": "B",
+          "texto": "B (líquidos inflamáveis)."
+        },
+        {
+          "letra": "C",
+          "texto": "C (equipamentos elétricos energizados)."
+        },
+        {
+          "letra": "D",
+          "texto": "D (metais combustíveis)."
+        },
+        {
+          "letra": "E",
+          "texto": "todas as classes, sem restrição."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O extintor de água age por resfriamento e é indicado para a classe A. Não deve ser usado em classe C (risco de choque) nem em classe B (pode espalhar o líquido em chamas). Para B e C, usam-se pó químico ou CO2.",
+      "aula": {
+        "titulo": "Extintores e classes",
+        "texto": "**Água**: classe **A**. **Pó químico (BC ou ABC)**: classes **B e C** (ABC também A). **CO2**: classes **B e C**.",
+        "exemplos": [],
+        "macete": "Água só no A.",
+        "atencao": "Água em equipamento elétrico energizado causa choque."
+      },
+      "dica": "A água age por resfriamento.",
+      "dicaBolso": "Extintor de água: classe A.",
+      "fonte": "Autoral (Fuse Aprova). Base: NR-23 (Ministério do Trabalho e Emprego); normas técnicas dos Corpos de Bombeiros (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sobre a elaboração de relatórios e registros de ocorrências pela guarda municipal, é correto afirmar que o registro deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "conter opiniões pessoais e adjetivos sobre os envolvidos."
+        },
+        {
+          "letra": "B",
+          "texto": "ser claro, objetivo e impessoal, informando fatos, data, hora, local, envolvidos, testemunhas e providências adotadas."
+        },
+        {
+          "letra": "C",
+          "texto": "omitir os nomes das testemunhas."
+        },
+        {
+          "letra": "D",
+          "texto": "ser feito apenas oralmente."
+        },
+        {
+          "letra": "E",
+          "texto": "ser escrito dias depois, de memória."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O registro de ocorrência é documento oficial e deve seguir os princípios da redação oficial (clareza, objetividade, impessoalidade), com os elementos essenciais: o quê, quem, quando, onde, como e as providências tomadas. Deve ser feito o quanto antes, para preservar a fidelidade dos fatos.",
+      "aula": {
+        "titulo": "Registro de ocorrência",
+        "texto": "Relatório **claro, objetivo e impessoal**: **o quê**, **quem**, **quando**, **onde**, **como** e **providências**. Sem **opiniões** ou **adjetivos**. Faça **logo após** o fato.",
+        "exemplos": [],
+        "macete": "Fato, sem opinião.",
+        "atencao": "O registro pode servir de prova em processo judicial ou administrativo."
+      },
+      "dica": "Pense na linguagem oficial.",
+      "dicaBolso": "Ocorrência: clara, objetiva, impessoal e completa.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Redação da Presidência da República; Lei nº 13.022/2014 (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre a ética no serviço público, aplicada à atuação do guarda municipal, é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o servidor pode receber presentes de quem é fiscalizado, desde que de pequeno valor e em troca de favores."
+        },
+        {
+          "letra": "B",
+          "texto": "o servidor deve agir com honestidade, imparcialidade, cortesia e respeito à dignidade das pessoas, zelando pelo patrimônio público e evitando o uso do cargo para obter vantagem."
+        },
+        {
+          "letra": "C",
+          "texto": "a hierarquia autoriza o cumprimento de ordens manifestamente ilegais."
+        },
+        {
+          "letra": "D",
+          "texto": "o servidor pode usar viatura oficial para fins particulares."
+        },
+        {
+          "letra": "E",
+          "texto": "o sigilo funcional não se aplica à guarda."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A ética no serviço público exige honestidade, imparcialidade, cortesia, respeito à dignidade e zelo pelo patrimônio público (CF, art. 37). Ordens manifestamente ilegais não devem ser cumpridas, e usar bens públicos para fins particulares pode configurar improbidade e crime.",
+      "aula": {
+        "titulo": "Ética do guarda municipal",
+        "texto": "**Honestidade**, **imparcialidade**, **cortesia**, **respeito à dignidade** e **zelo pelo patrimônio**. **Nunca** usar o cargo ou bens públicos para **vantagem própria**. Ordem **manifestamente ilegal** não se cumpre.",
+        "exemplos": [],
+        "macete": "Farda é serviço, não privilégio.",
+        "atencao": "Hierarquia e disciplina não justificam ilegalidade."
+      },
+      "dica": "Procure a alternativa com valores éticos.",
+      "dicaBolso": "Ética: honestidade, imparcialidade, cortesia e zelo pelo patrimônio.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 37; Lei nº 8.429/1992; Lei nº 13.022/2014, art. 3º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Código de Processo Penal, a busca pessoal independerá de mandado:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "em qualquer pessoa, a qualquer hora, sem motivo."
+        },
+        {
+          "letra": "B",
+          "texto": "no caso de prisão ou quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de delito, ou quando a medida for determinada no curso de busca domiciliar."
+        },
+        {
+          "letra": "C",
+          "texto": "somente com autorização do Prefeito."
+        },
+        {
+          "letra": "D",
+          "texto": "apenas em mulheres, quando feita por homens."
+        },
+        {
+          "letra": "E",
+          "texto": "em nenhuma hipótese."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 244 do CPP diz que a busca pessoal independerá de mandado no caso de prisão ou quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de delito, ou quando determinada no curso de busca domiciliar. O art. 249 diz que a busca em mulher será feita por outra mulher, se não importar retardamento ou prejuízo da diligência.",
+      "aula": {
+        "titulo": "Busca pessoal (arts. 244 e 249)",
+        "texto": "Busca pessoal **sem mandado**: em caso de **prisão**, de **fundada suspeita** (arma proibida, corpo de delito) ou **durante busca domiciliar**. Mulher é revistada por **outra mulher**, se não prejudicar a diligência.",
+        "exemplos": [],
+        "macete": "Sem mandado só com fundada suspeita.",
+        "atencao": "O STF e o STJ exigem que a fundada suspeita seja baseada em elementos concretos, e não em impressões subjetivas."
+      },
+      "dica": "A lei exige \"fundada\" suspeita.",
+      "dicaBolso": "Busca pessoal sem mandado: prisão ou fundada suspeita.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código de Processo Penal, arts. 244 e 249 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A Lei nº 13.022/2014 assegura aos Municípios que possuam guarda municipal:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o uso exclusivo do número telefônico 190."
+        },
+        {
+          "letra": "B",
+          "texto": "a destinação, pela Anatel, de linha telefônica de número 153 e de faixa exclusiva de frequência de rádio."
+        },
+        {
+          "letra": "C",
+          "texto": "o comando das polícias militares no Município."
+        },
+        {
+          "letra": "D",
+          "texto": "a isenção de impostos federais."
+        },
+        {
+          "letra": "E",
+          "texto": "o direito de cobrar pedágio."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 17 da Lei 13.022/2014 diz que a Agência Nacional de Telecomunicações (Anatel) destinará linha telefônica de número 153 e faixa exclusiva de frequência de rádio aos Municípios que possuam guarda municipal.",
+      "aula": {
+        "titulo": "Telefone 153 (art. 17)",
+        "texto": "Municípios com guarda municipal recebem da **Anatel** a linha **153** e **faixa exclusiva de rádio**.",
+        "exemplos": [],
+        "macete": "153: o número da guarda.",
+        "atencao": "O 190 é da Polícia Militar."
+      },
+      "dica": "Não é o número da Polícia Militar.",
+      "dicaBolso": "Guarda municipal: telefone 153.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 17 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo a Lei nº 13.022/2014, é reconhecida a representatividade das guardas municipais:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas na Câmara Municipal."
+        },
+        {
+          "letra": "B",
+          "texto": "no Conselho Nacional de Segurança Pública, no Conselho Nacional das Guardas Municipais e, no interesse dos Municípios, no Conselho Nacional de Secretários e Gestores Municipais de Segurança Pública."
+        },
+        {
+          "letra": "C",
+          "texto": "somente no Tribunal de Justiça."
+        },
+        {
+          "letra": "D",
+          "texto": "no Senado Federal, com assento próprio."
+        },
+        {
+          "letra": "E",
+          "texto": "em nenhum órgão colegiado."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 20 da Lei 13.022/2014 reconhece a representatividade das guardas no Conselho Nacional de Segurança Pública, no Conselho Nacional das Guardas Municipais e, no interesse dos Municípios, no Conselho Nacional de Secretários e Gestores Municipais de Segurança Pública.",
+      "aula": {
+        "titulo": "Representatividade (art. 20)",
+        "texto": "As guardas têm **representatividade** no **Conselho Nacional de Segurança Pública**, no **Conselho Nacional das Guardas Municipais** e, no interesse dos Municípios, no **Conselho Nacional de Secretários e Gestores Municipais de Segurança Pública**.",
+        "exemplos": [],
+        "macete": "Três conselhos nacionais.",
+        "atencao": "O edital de Paraíso cita expressamente \"prerrogativas e representatividade\"."
+      },
+      "dica": "São conselhos nacionais ligados à segurança pública.",
+      "dicaBolso": "Guardas: representadas em conselhos nacionais de segurança.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 20 (planalto.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Conforme o art. 37, I, da Constituição Federal, os cargos, empregos e funções públicas são acessíveis:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "somente aos brasileiros natos."
+        },
+        {
+          "letra": "B",
+          "texto": "aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na forma da lei."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas a quem tenha curso superior."
+        },
+        {
+          "letra": "D",
+          "texto": "somente a parentes de servidores."
+        },
+        {
+          "letra": "E",
+          "texto": "apenas aos maiores de 25 anos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 37, I, da CF diz que os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na forma da lei. Para a guarda municipal, a Lei 13.022/2014 exige nacionalidade brasileira (art. 10, I).",
+      "aula": {
+        "titulo": "Acesso aos cargos públicos (art. 37, I)",
+        "texto": "Cargos públicos: **brasileiros** que cumpram os **requisitos legais** e **estrangeiros**, **na forma da lei**. Cada carreira pode ter requisitos próprios em lei.",
+        "exemplos": [],
+        "macete": "Brasileiros e, na forma da lei, estrangeiros.",
+        "atencao": "Para ser guarda municipal, a lei exige ser brasileiro."
+      },
+      "dica": "A CF admite estrangeiros na forma da lei.",
+      "dicaBolso": "Cargos públicos: brasileiros e estrangeiros, na forma da lei.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 37, I; Lei nº 13.022/2014, art. 10, I (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Estatuto da Pessoa com Deficiência (Lei nº 13.146/2015), a acessibilidade é definida como a possibilidade e condição de alcance para utilização, com segurança e autonomia, de espaços, mobiliários, equipamentos urbanos, edificações, transportes, informação e comunicação, por pessoa com deficiência ou com mobilidade reduzida. Na atuação da guarda em prédios e eventos públicos, isso implica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "bloquear rampas e vagas reservadas com viaturas, quando conveniente."
+        },
+        {
+          "letra": "B",
+          "texto": "manter livres as rotas acessíveis, rampas e vagas reservadas e prestar atendimento prioritário à pessoa com deficiência."
+        },
+        {
+          "letra": "C",
+          "texto": "exigir laudo médico para atender a pessoa com deficiência."
+        },
+        {
+          "letra": "D",
+          "texto": "impedir o acesso de cães-guia."
+        },
+        {
+          "letra": "E",
+          "texto": "atender a pessoa com deficiência apenas depois dos demais."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 3º, I, da Lei 13.146/2015 define acessibilidade. A guarda, ao proteger bens e serviços municipais, deve manter livres as rotas acessíveis e vagas reservadas e garantir atendimento prioritário (art. 9º). A Lei 11.126/2005 assegura o ingresso de pessoa com deficiência visual acompanhada de cão-guia em locais públicos e privados de uso coletivo.",
+      "aula": {
+        "titulo": "Acessibilidade na prática",
+        "texto": "**Rotas acessíveis**, **rampas** e **vagas reservadas** livres; **atendimento prioritário**; **cão-guia** permitido em locais de uso coletivo (Lei 11.126/2005).",
+        "exemplos": [],
+        "macete": "Acessível = com segurança e autonomia.",
+        "atencao": "Estacionar viatura em vaga reservada sem necessidade de serviço é mau exemplo e pode ser infração."
+      },
+      "dica": "Procure a atitude que garante autonomia.",
+      "dicaBolso": "Acessibilidade: rotas livres e atendimento prioritário.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.146/2015, arts. 3º, I, e 9º; Lei nº 11.126/2005 (planalto.gov.br).",
+      "dificuldade": 1
+    }
+  ]
+}

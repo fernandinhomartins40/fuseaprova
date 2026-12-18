@@ -1,0 +1,1457 @@
+{
+  "assunto": "aut-paraiso-veiculo-ambiente-cidadania",
+  "nome": "Funcionamento do veículo, meio ambiente, cidadania e transporte de emergência",
+  "cargos": [
+    5,
+    16,
+    17
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Nos motores de combustão interna de quatro tempos, a sequência correta dos tempos do ciclo é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "compressão, admissão, escape e explosão."
+        },
+        {
+          "letra": "B",
+          "texto": "admissão, compressão, combustão (explosão/expansão) e escape."
+        },
+        {
+          "letra": "C",
+          "texto": "escape, admissão, combustão e compressão."
+        },
+        {
+          "letra": "D",
+          "texto": "explosão, escape, admissão e compressão."
+        },
+        {
+          "letra": "E",
+          "texto": "admissão, escape, compressão e combustão."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "No ciclo de quatro tempos: 1) admissão (entra a mistura ar e combustível, ou só ar, no diesel); 2) compressão; 3) combustão ou explosão, que gera a expansão e o trabalho; 4) escape (saem os gases queimados).",
+      "aula": {
+        "titulo": "Motor de quatro tempos",
+        "texto": "**1 Admissão** (entra), **2 Compressão** (aperta), **3 Combustão/explosão** (força), **4 Escape** (sai). No **diesel**, a combustão ocorre pela **compressão** do ar, sem vela.",
+        "exemplos": [],
+        "macete": "Entra, aperta, explode, sai.",
+        "atencao": "O motor a gasolina ou etanol usa vela de ignição; o diesel, não."
+      },
+      "dica": "Primeiro algo entra no cilindro.",
+      "dicaBolso": "Quatro tempos: admissão, compressão, combustão e escape.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva e conteúdo de mecânica básica do curso de formação de condutores (Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O sistema de arrefecimento do motor tem a função de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentar a temperatura do motor ao máximo."
+        },
+        {
+          "letra": "B",
+          "texto": "manter a temperatura do motor dentro da faixa ideal de funcionamento, evitando o superaquecimento."
+        },
+        {
+          "letra": "C",
+          "texto": "lubrificar as peças móveis."
+        },
+        {
+          "letra": "D",
+          "texto": "carregar a bateria."
+        },
+        {
+          "letra": "E",
+          "texto": "filtrar o combustível."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O sistema de arrefecimento (radiador, bomba d'água, válvula termostática, ventoinha e líquido de arrefecimento) mantém a temperatura do motor na faixa ideal. O superaquecimento pode causar danos graves, como a queima da junta do cabeçote.",
+      "aula": {
+        "titulo": "Arrefecimento",
+        "texto": "**Arrefecimento** = controle da **temperatura**. Componentes: **radiador**, **bomba d'água**, **válvula termostática**, **ventoinha** e **aditivo**. Luz ou ponteiro de temperatura alta: **pare** e desligue o motor.",
+        "exemplos": [],
+        "macete": "Arrefecer = esfriar.",
+        "atencao": "Nunca abra a tampa do radiador com o motor quente: há risco de queimadura."
+      },
+      "dica": "O nome indica a função.",
+      "dicaBolso": "Arrefecimento: evita o superaquecimento do motor.",
+      "fonte": "Autoral (Fuse Aprova). Base: Conteúdo de mecânica básica do curso de formação de condutores (Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre a verificação do nível de óleo do motor, a orientação correta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "verificar com o motor funcionando em alta rotação."
+        },
+        {
+          "letra": "B",
+          "texto": "verificar com o veículo em local plano, motor desligado (aguardando alguns minutos), usando a vareta e respeitando as marcas de mínimo e máximo."
+        },
+        {
+          "letra": "C",
+          "texto": "verificar apenas uma vez por ano."
+        },
+        {
+          "letra": "D",
+          "texto": "completar sempre acima da marca de máximo."
+        },
+        {
+          "letra": "E",
+          "texto": "verificar com o veículo inclinado."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O nível de óleo deve ser verificado com o veículo em local plano e o motor desligado há alguns minutos, para o óleo escorrer ao cárter, usando a vareta e mantendo o nível entre as marcas de mínimo e máximo, conforme o manual do fabricante.",
+      "aula": {
+        "titulo": "Óleo do motor",
+        "texto": "O **óleo lubrifica** as peças e reduz o atrito e o desgaste. Verifique em **local plano**, **motor desligado** há alguns minutos, pela **vareta**, entre **mínimo e máximo**. Luz do óleo acesa no painel: **pare**.",
+        "exemplos": [],
+        "macete": "Plano, desligado, vareta.",
+        "atencao": "Óleo acima do máximo também prejudica o motor."
+      },
+      "dica": "O óleo precisa descer ao cárter.",
+      "dicaBolso": "Óleo: local plano, motor desligado e vareta.",
+      "fonte": "Autoral (Fuse Aprova). Base: Conteúdo de mecânica básica do curso de formação de condutores (Senatran); manuais dos fabricantes (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No painel do veículo, uma luz de advertência na cor vermelha acesa com o veículo em movimento geralmente indica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "que tudo funciona normalmente."
+        },
+        {
+          "letra": "B",
+          "texto": "uma falha grave ou situação de risco, devendo o condutor parar em local seguro e verificar o problema."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas que o farol está ligado."
+        },
+        {
+          "letra": "D",
+          "texto": "que é hora de abastecer com urgência máxima, sempre."
+        },
+        {
+          "letra": "E",
+          "texto": "que o rádio está desligado."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Pela convenção usada pelos fabricantes, luzes vermelhas indicam falha grave ou risco (pressão do óleo, temperatura, freio, carga da bateria), exigindo parada segura; luzes amarelas indicam atenção ou falha a ser verificada; verdes e azuis indicam sistemas em funcionamento.",
+      "aula": {
+        "titulo": "Luzes do painel",
+        "texto": "**Vermelha**: **falha grave**, pare com segurança. **Amarela**: **atenção**, verifique logo. **Verde ou azul**: sistema **ligado** (setas, faróis).",
+        "exemplos": [],
+        "macete": "Cores do painel seguem o semáforo.",
+        "atencao": "Ignorar a luz do óleo ou da temperatura pode fundir o motor."
+      },
+      "dica": "Pense no significado do vermelho.",
+      "dicaBolso": "Luz vermelha no painel: pare e verifique.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manuais dos fabricantes; conteúdo de mecânica básica do curso de formação de condutores (Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No sistema elétrico do veículo, o componente responsável por gerar energia e recarregar a bateria com o motor em funcionamento é o:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "motor de arranque."
+        },
+        {
+          "letra": "B",
+          "texto": "alternador."
+        },
+        {
+          "letra": "C",
+          "texto": "radiador."
+        },
+        {
+          "letra": "D",
+          "texto": "carburador."
+        },
+        {
+          "letra": "E",
+          "texto": "amortecedor."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O alternador, acionado pelo motor por meio de correia, gera a energia elétrica que alimenta os sistemas do veículo e recarrega a bateria. O motor de arranque usa a energia da bateria para dar a partida.",
+      "aula": {
+        "titulo": "Sistema elétrico",
+        "texto": "**Bateria**: guarda energia para a **partida**. **Motor de arranque**: gira o motor na partida. **Alternador**: **gera energia** e **recarrega a bateria** com o motor ligado.",
+        "exemplos": [],
+        "macete": "Alternador alterna e recarrega.",
+        "atencao": "Luz da bateria acesa com o motor ligado pode indicar defeito no alternador ou na correia."
+      },
+      "dica": "É o \"gerador\" do veículo.",
+      "dicaBolso": "Alternador: gera energia e recarrega a bateria.",
+      "fonte": "Autoral (Fuse Aprova). Base: Conteúdo de mecânica básica do curso de formação de condutores (Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O fluido de freio deve ser trocado periodicamente porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "muda de cor para combinar com o veículo."
+        },
+        {
+          "letra": "B",
+          "texto": "absorve umidade com o tempo (é higroscópico), o que reduz seu ponto de ebulição e a eficiência dos freios."
+        },
+        {
+          "letra": "C",
+          "texto": "evapora completamente em uma semana."
+        },
+        {
+          "letra": "D",
+          "texto": "aumenta o consumo de combustível."
+        },
+        {
+          "letra": "E",
+          "texto": "só serve para lubrificar o motor."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O fluido de freio é higroscópico: absorve umidade do ar com o tempo, o que baixa seu ponto de ebulição e pode causar perda de eficiência dos freios em uso intenso. Por isso, deve ser trocado no prazo indicado pelo fabricante.",
+      "aula": {
+        "titulo": "Fluido de freio",
+        "texto": "O **fluido de freio** **absorve umidade** (higroscópico). Com o tempo, **ferve mais fácil** e o freio **perde eficiência**. Troque no prazo do **fabricante** e verifique o nível.",
+        "exemplos": [],
+        "macete": "Fluido velho, freio fraco.",
+        "atencao": "Pedal \"esponjoso\" ou baixo é sinal de alerta."
+      },
+      "dica": "O problema está na água absorvida.",
+      "dicaBolso": "Fluido de freio: trocar no prazo, pois absorve umidade.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manuais dos fabricantes; conteúdo de mecânica básica do curso de formação de condutores (Senatran) (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A função principal dos amortecedores no sistema de suspensão é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentar a potência do motor."
+        },
+        {
+          "letra": "B",
+          "texto": "controlar as oscilações das molas, mantendo os pneus em contato com o solo e garantindo estabilidade e segurança."
+        },
+        {
+          "letra": "C",
+          "texto": "resfriar os freios."
+        },
+        {
+          "letra": "D",
+          "texto": "carregar a bateria."
+        },
+        {
+          "letra": "E",
+          "texto": "filtrar o ar do motor."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Os amortecedores controlam as oscilações das molas, mantendo os pneus em contato com o pavimento. Amortecedores gastos aumentam a distância de frenagem, pioram a estabilidade em curvas e desgastam os pneus.",
+      "aula": {
+        "titulo": "Suspensão e amortecedores",
+        "texto": "**Amortecedores** seguram o **balanço das molas** e mantêm o **pneu no chão**. Gastos: **frenagem mais longa**, **instabilidade** e **desgaste dos pneus**.",
+        "exemplos": [],
+        "macete": "Amortecedor bom, pneu no chão.",
+        "atencao": "Veículo que \"balança\" muito após uma lombada pode estar com amortecedores gastos."
+      },
+      "dica": "Pense na estabilidade.",
+      "dicaBolso": "Amortecedor: controla as molas e mantém o pneu no chão.",
+      "fonte": "Autoral (Fuse Aprova). Base: Conteúdo de mecânica básica do curso de formação de condutores (Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre a embreagem em veículos com câmbio manual, é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deve ser mantida meio pressionada durante toda a viagem."
+        },
+        {
+          "letra": "B",
+          "texto": "serve para desacoplar o motor da transmissão nas trocas de marcha e nas paradas, e não se deve dirigir com o pé apoiado no pedal."
+        },
+        {
+          "letra": "C",
+          "texto": "substitui o freio."
+        },
+        {
+          "letra": "D",
+          "texto": "deve ser acionada apenas em descidas."
+        },
+        {
+          "letra": "E",
+          "texto": "só existe em veículos automáticos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A embreagem liga e desliga o motor da transmissão, permitindo trocar marchas e parar sem desligar o motor. Dirigir com o pé apoiado no pedal (\"meia embreagem\") causa desgaste prematuro do disco.",
+      "aula": {
+        "titulo": "Embreagem",
+        "texto": "A **embreagem** **desacopla** o motor da caixa de marchas para **trocar marchas** e **parar**. **Não** apoie o pé no pedal: isso **desgasta** o disco.",
+        "exemplos": [],
+        "macete": "Embreagem: pisa para trocar, solta para andar.",
+        "atencao": "Segurar o veículo na subida \"na embreagem\" também desgasta o disco."
+      },
+      "dica": "Ela liga e desliga motor e câmbio.",
+      "dicaBolso": "Embreagem: desacopla o motor para trocar marchas.",
+      "fonte": "Autoral (Fuse Aprova). Base: Conteúdo de mecânica básica do curso de formação de condutores (Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em motores a diesel, a combustão do combustível ocorre:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "por meio de faísca da vela de ignição."
+        },
+        {
+          "letra": "B",
+          "texto": "pela alta temperatura do ar comprimido no cilindro, no qual o diesel é injetado (ignição por compressão)."
+        },
+        {
+          "letra": "C",
+          "texto": "pelo calor do escapamento."
+        },
+        {
+          "letra": "D",
+          "texto": "por meio de chama externa."
+        },
+        {
+          "letra": "E",
+          "texto": "pelo atrito dos pneus."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "No motor diesel, o ar é fortemente comprimido no cilindro e se aquece; o diesel injetado entra em combustão espontânea por causa dessa alta temperatura. Por isso, o diesel não usa vela de ignição (as velas aquecedoras só auxiliam a partida a frio em alguns motores).",
+      "aula": {
+        "titulo": "Motor diesel",
+        "texto": "**Diesel**: **ignição por compressão**. O ar comprimido esquenta e o combustível injetado **queima sozinho**. Não há **vela de ignição** como nos motores a gasolina ou etanol.",
+        "exemplos": [],
+        "macete": "Diesel: aperta o ar e o combustível pega fogo.",
+        "atencao": "Velas aquecedoras do diesel só ajudam a partida a frio."
+      },
+      "dica": "A compressão gera o calor.",
+      "dicaBolso": "Diesel: combustão pela compressão do ar.",
+      "fonte": "Autoral (Fuse Aprova). Base: Conteúdo de mecânica básica do curso de formação de condutores (Senatran) (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A fumaça preta em excesso saindo do escapamento de veículo a diesel geralmente indica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "funcionamento perfeito do motor."
+        },
+        {
+          "letra": "B",
+          "texto": "queima incompleta do combustível, por problemas como bicos injetores desregulados ou filtro de ar sujo, o que aumenta a poluição."
+        },
+        {
+          "letra": "C",
+          "texto": "excesso de água no radiador."
+        },
+        {
+          "letra": "D",
+          "texto": "pneus murchos."
+        },
+        {
+          "letra": "E",
+          "texto": "bateria descarregada."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Fumaça preta excessiva indica queima incompleta, comum em bicos injetores ou bomba desregulados, filtro de ar obstruído ou excesso de carga. Além de desperdiçar combustível, aumenta a emissão de poluentes. O CTB pune o veículo com emissão acima dos limites (art. 231, III).",
+      "aula": {
+        "titulo": "Fumaça preta",
+        "texto": "**Fumaça preta**: **queima incompleta** (bicos injetores, bomba, filtro de ar). Mais **consumo** e mais **poluição**. A manutenção resolve.",
+        "exemplos": [],
+        "macete": "Fumaça preta: diesel mal queimado.",
+        "atencao": "Emitir poluentes acima dos limites é infração de trânsito."
+      },
+      "dica": "O combustível não está queimando todo.",
+      "dicaBolso": "Fumaça preta: queima incompleta e poluição.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 231, III; Proconve (Conama) (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sobre o filtro de ar do motor, é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "não precisa ser trocado."
+        },
+        {
+          "letra": "B",
+          "texto": "impede a entrada de poeira e impurezas no motor; quando sujo, reduz o desempenho e aumenta o consumo de combustível."
+        },
+        {
+          "letra": "C",
+          "texto": "filtra o óleo do motor."
+        },
+        {
+          "letra": "D",
+          "texto": "serve para aquecer o motor."
+        },
+        {
+          "letra": "E",
+          "texto": "deve ser lavado com gasolina."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O filtro de ar retém poeira e impurezas do ar admitido pelo motor. Sujo, ele dificulta a entrada de ar, prejudicando a combustão, o desempenho e o consumo. Em estradas de terra e obras, deve ser verificado com mais frequência.",
+      "aula": {
+        "titulo": "Filtro de ar",
+        "texto": "O **filtro de ar** **protege o motor da poeira**. **Sujo**: menos **potência** e mais **consumo**. Em **estradas de terra e obras**, verifique **mais vezes**.",
+        "exemplos": [],
+        "macete": "Poeira demais: confira o filtro de ar.",
+        "atencao": "Máquinas que trabalham na poeira exigem cuidado redobrado com o filtro."
+      },
+      "dica": "Pense na poeira que entraria no motor.",
+      "dicaBolso": "Filtro de ar sujo: menos potência e mais consumo.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manuais dos fabricantes; conteúdo de mecânica básica (Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em relação à condução econômica e ambientalmente responsável, é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "acelerações e frenagens bruscas reduzem o consumo."
+        },
+        {
+          "letra": "B",
+          "texto": "manter a manutenção em dia, os pneus calibrados, evitar acelerações bruscas e trocar as marchas na rotação adequada reduz o consumo de combustível e a emissão de poluentes."
+        },
+        {
+          "letra": "C",
+          "texto": "deixar o motor ligado parado por longos períodos economiza combustível."
+        },
+        {
+          "letra": "D",
+          "texto": "o peso transportado não influencia o consumo."
+        },
+        {
+          "letra": "E",
+          "texto": "pneus murchos economizam combustível."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A condução econômica inclui manutenção em dia, pneus calibrados, acelerações suaves, trocas de marcha na rotação adequada, evitar peso desnecessário e não deixar o motor ligado parado sem necessidade. Isso reduz consumo e emissões.",
+      "aula": {
+        "titulo": "Condução econômica",
+        "texto": "**Pneus calibrados**, **manutenção em dia**, **acelerações suaves**, **marcha certa**, **sem peso desnecessário** e **motor desligado** em paradas longas.",
+        "exemplos": [],
+        "macete": "Dirigir suave economiza e polui menos.",
+        "atencao": "Pneu murcho aumenta o atrito e o consumo."
+      },
+      "dica": "Procure a alternativa que reúne boas práticas.",
+      "dicaBolso": "Condução econômica: manutenção, pneus calibrados e direção suave.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Senatran); Programa Brasileiro de Etiquetagem Veicular (Inmetro) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O descarte de óleo lubrificante usado, após a troca, deve ser feito:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "no esgoto ou em rios."
+        },
+        {
+          "letra": "B",
+          "texto": "por meio de coleta para rerrefino, entregando-o ao estabelecimento que fez a troca ou a coletor autorizado, conforme as normas ambientais."
+        },
+        {
+          "letra": "C",
+          "texto": "no solo, em terreno baldio."
+        },
+        {
+          "letra": "D",
+          "texto": "queimando-o em fogueira."
+        },
+        {
+          "letra": "E",
+          "texto": "misturado ao lixo doméstico."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A Resolução Conama nº 362/2005 determina que todo óleo lubrificante usado ou contaminado seja recolhido, coletado e destinado ao rerrefino. Descartá-lo no solo, em cursos d'água ou no esgoto contamina o ambiente e pode configurar crime ambiental (Lei 9.605/1998).",
+      "aula": {
+        "titulo": "Óleo usado",
+        "texto": "**Óleo usado** vai para **rerrefino**: entregue ao **posto ou oficina** ou a **coletor autorizado**. **Nunca** no solo, rio, esgoto ou lixo comum.",
+        "exemplos": [],
+        "macete": "Óleo usado tem destino certo: rerrefino.",
+        "atencao": "Um litro de óleo pode contaminar grande quantidade de água."
+      },
+      "dica": "O óleo usado é recolhido e reaproveitado.",
+      "dicaBolso": "Óleo usado: entregar para rerrefino.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução Conama nº 362/2005; Lei nº 9.605/1998 (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Pneus inservíveis (que não servem mais para uso) devem ter destinação:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "queima a céu aberto."
+        },
+        {
+          "letra": "B",
+          "texto": "ambientalmente adequada, por meio dos pontos de coleta e do sistema de logística reversa dos fabricantes e importadores."
+        },
+        {
+          "letra": "C",
+          "texto": "abandono em terrenos e rios."
+        },
+        {
+          "letra": "D",
+          "texto": "uso como recipiente para água parada."
+        },
+        {
+          "letra": "E",
+          "texto": "enterro em qualquer local."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A Resolução Conama nº 416/2009 obriga fabricantes e importadores de pneus a dar destinação ambientalmente adequada aos inservíveis, com pontos de coleta. Pneus abandonados acumulam água e viram criadouros do mosquito da dengue; queimá-los gera poluição tóxica.",
+      "aula": {
+        "titulo": "Pneus velhos",
+        "texto": "**Pneu inservível**: entregue em **ponto de coleta** (logística reversa). **Não** queime nem abandone: acumula água e cria **mosquito da dengue**.",
+        "exemplos": [],
+        "macete": "Pneu velho: ponto de coleta.",
+        "atencao": "Pneu com água parada é criadouro do Aedes aegypti."
+      },
+      "dica": "Os fabricantes têm o dever de recolher.",
+      "dicaBolso": "Pneu velho: ponto de coleta, nunca abandonado.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução Conama nº 416/2009; Lei nº 12.305/2010 (Política Nacional de Resíduos Sólidos) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O catalisador instalado no sistema de escapamento dos veículos tem a função de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentar o barulho do motor."
+        },
+        {
+          "letra": "B",
+          "texto": "reduzir a emissão de gases poluentes, transformando-os em substâncias menos nocivas."
+        },
+        {
+          "letra": "C",
+          "texto": "aumentar a velocidade máxima."
+        },
+        {
+          "letra": "D",
+          "texto": "resfriar o motor."
+        },
+        {
+          "letra": "E",
+          "texto": "filtrar o óleo."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O catalisador converte gases nocivos do escapamento, como monóxido de carbono, hidrocarbonetos e óxidos de nitrogênio, em substâncias menos nocivas. É exigido para que os veículos atendam aos limites do Proconve.",
+      "aula": {
+        "titulo": "Catalisador",
+        "texto": "O **catalisador** **reduz os poluentes** do escapamento (monóxido de carbono, hidrocarbonetos e óxidos de nitrogênio). Retirá-lo aumenta a **poluição** e é **irregular**.",
+        "exemplos": [],
+        "macete": "Catalisador limpa o escapamento.",
+        "atencao": "Modificar o escapamento ou retirar o catalisador é infração."
+      },
+      "dica": "Pense na poluição do ar.",
+      "dicaBolso": "Catalisador: reduz a emissão de poluentes.",
+      "fonte": "Autoral (Fuse Aprova). Base: Proconve (Conama); Lei nº 8.723/1993 (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em relação à poluição sonora causada por veículos, é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o escapamento modificado para fazer mais barulho é permitido."
+        },
+        {
+          "letra": "B",
+          "texto": "o ruído excessivo prejudica a saúde e o bem-estar, e o CTB pune o uso de equipamentos que produzam som acima dos limites e o escapamento alterado."
+        },
+        {
+          "letra": "C",
+          "texto": "buzinar a qualquer hora é permitido."
+        },
+        {
+          "letra": "D",
+          "texto": "o barulho não afeta a saúde."
+        },
+        {
+          "letra": "E",
+          "texto": "som alto ajuda a manter a atenção do motorista."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O ruído excessivo causa estresse, perda auditiva e perturbação. O CTB pune som acima dos limites do Contran (art. 228, grave), o uso de alarme que perturbe o sossego (art. 229), a buzina fora das regras (art. 227) e o escapamento alterado ou sem silenciador (art. 230, XI).",
+      "aula": {
+        "titulo": "Poluição sonora",
+        "texto": "**Barulho excessivo** é **poluição**. O CTB pune **som alto** (grave), **alarme** que perturbe, **buzina** fora das regras e **escapamento** sem silenciador ou alterado.",
+        "exemplos": [],
+        "macete": "Barulho também polui.",
+        "atencao": "Buzinar entre 22h e 6h é infração."
+      },
+      "dica": "O CTB tem várias regras contra o ruído.",
+      "dicaBolso": "Ruído excessivo de veículo é infração.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 227, 228, 229 e 230, XI (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sobre a cidadania no trânsito, assinale a alternativa correta.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O trânsito seguro é responsabilidade apenas do governo."
+        },
+        {
+          "letra": "B",
+          "texto": "O trânsito em condições seguras é um direito de todos e dever dos órgãos e entidades do Sistema Nacional de Trânsito, e cada usuário deve agir com respeito e cooperação."
+        },
+        {
+          "letra": "C",
+          "texto": "O pedestre não tem direitos no trânsito."
+        },
+        {
+          "letra": "D",
+          "texto": "Respeitar as leis de trânsito é opcional."
+        },
+        {
+          "letra": "E",
+          "texto": "Somente motoristas profissionais têm deveres no trânsito."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 1º, § 2º, do CTB diz que o trânsito em condições seguras é direito de todos e dever dos órgãos do SNT. A cidadania no trânsito envolve respeito, cooperação, cumprimento das normas e proteção dos mais vulneráveis.",
+      "aula": {
+        "titulo": "Cidadania no trânsito",
+        "texto": "Trânsito seguro é **direito de todos** e **dever do SNT**. **Cada usuário** (condutor, pedestre, ciclista) tem **deveres**: respeitar as normas, cooperar e proteger os mais vulneráveis.",
+        "exemplos": [],
+        "macete": "Trânsito é espaço coletivo.",
+        "atencao": "O art. 26 do CTB manda os usuários se absterem de atos que constituam perigo ou obstáculo."
+      },
+      "dica": "Todos têm direitos e deveres.",
+      "dicaBolso": "Trânsito seguro: direito de todos e dever do SNT.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 1º, § 2º, e 26 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, os usuários das vias terrestres devem:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "abster-se de todo ato que possa constituir perigo ou obstáculo para o trânsito de veículos, de pessoas ou de animais, ou ainda causar danos a propriedades públicas ou privadas."
+        },
+        {
+          "letra": "B",
+          "texto": "buzinar sempre que quiserem."
+        },
+        {
+          "letra": "C",
+          "texto": "deixar objetos na via quando necessário."
+        },
+        {
+          "letra": "D",
+          "texto": "usar a via como estacionamento livre."
+        },
+        {
+          "letra": "E",
+          "texto": "competir em velocidade em vias com pouco movimento."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 26 do CTB diz que os usuários das vias devem abster-se de todo ato que possa constituir perigo ou obstáculo para o trânsito de veículos, pessoas ou animais, ou ainda causar danos a propriedades públicas ou privadas, e abster-se de obstruir o trânsito ou torná-lo perigoso, atirando, depositando ou abandonando na via objetos ou substâncias.",
+      "aula": {
+        "titulo": "Deveres dos usuários (art. 26)",
+        "texto": "Todo usuário deve **evitar atos que causem perigo ou obstáculo** ao trânsito e **danos** a bens públicos ou privados, e **não pode jogar ou abandonar objetos** na via.",
+        "exemplos": [],
+        "macete": "Não atrapalhe e não ponha ninguém em perigo.",
+        "atencao": "Obras e máquinas paradas na via precisam de sinalização."
+      },
+      "dica": "O dever é de não criar perigo.",
+      "dicaBolso": "Usuário da via: não criar perigo nem obstáculo.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 26 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Quanto à condução de veículos de urgência e emergência, como ambulâncias, é correto afirmar, conforme o Código de Trânsito Brasileiro, que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "podem trafegar em qualquer velocidade, sem cuidado algum."
+        },
+        {
+          "letra": "B",
+          "texto": "gozam de livre circulação, estacionamento e parada quando em serviço de urgência e identificados por alarme sonoro e iluminação intermitente, mas a prioridade de passagem na via e no cruzamento deve se dar com velocidade reduzida e com os devidos cuidados de segurança."
+        },
+        {
+          "letra": "C",
+          "texto": "têm prioridade mesmo sem sirene e sem luz ligadas."
+        },
+        {
+          "letra": "D",
+          "texto": "devem sempre respeitar o sinal vermelho, mesmo em urgência."
+        },
+        {
+          "letra": "E",
+          "texto": "só podem circular à noite."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 29, VII, do CTB dá aos veículos de emergência livre circulação, estacionamento e parada quando em serviço de urgência e identificados por alarme sonoro e iluminação intermitente; a alínea \"d\" exige que a prioridade de passagem na via e no cruzamento ocorra com velocidade reduzida e com os devidos cuidados de segurança, obedecidas as demais normas.",
+      "aula": {
+        "titulo": "Prioridade com segurança",
+        "texto": "O veículo de emergência **em serviço** e **identificado** (sirene e luz) tem **prioridade**, mas deve passar nos **cruzamentos** com **velocidade reduzida** e **cuidado**.",
+        "exemplos": [],
+        "macete": "Prioridade não é licença para o risco.",
+        "atencao": "Sem sirene e luz ligadas, o veículo de emergência segue as regras comuns."
+      },
+      "dica": "A prioridade tem condições.",
+      "dicaBolso": "Emergência: prioridade com velocidade reduzida nos cruzamentos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 29, VII, \"a\" a \"d\" (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, para conduzir veículo de emergência, o condutor deve, entre outros requisitos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ter idade mínima de 18 anos e qualquer categoria."
+        },
+        {
+          "letra": "B",
+          "texto": "ser maior de 21 anos, estar habilitado na categoria correspondente ao veículo e ser aprovado em curso especializado."
+        },
+        {
+          "letra": "C",
+          "texto": "ser médico ou enfermeiro."
+        },
+        {
+          "letra": "D",
+          "texto": "ter mais de 60 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "dispensar a habilitação, em caso de urgência."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 145 do CTB exige, para conduzir veículo de emergência, de transporte coletivo, escolar e de produto perigoso, entre outros requisitos: ser maior de 21 anos, estar habilitado na categoria exigida e ser aprovado em curso especializado, nos termos da regulamentação do Contran.",
+      "aula": {
+        "titulo": "Condutor de veículo de emergência",
+        "texto": "Para dirigir **ambulância** ou outro veículo de **emergência**: **mais de 21 anos**, **habilitação na categoria do veículo** e **curso especializado** (com atualização periódica).",
+        "exemplos": [],
+        "macete": "Emergência: 21 anos e curso especializado.",
+        "atencao": "O curso especializado tem reciclagem periódica, conforme o Contran."
+      },
+      "dica": "A idade mínima é maior que a da habilitação comum.",
+      "dicaBolso": "Veículo de emergência: mais de 21 anos e curso especializado.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 145; Resolução Contran sobre cursos especializados (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Durante o transporte de um paciente em ambulância, o condutor deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dirigir sempre na velocidade máxima, sem cuidados."
+        },
+        {
+          "letra": "B",
+          "texto": "dirigir de forma segura e suave, evitando frenagens e curvas bruscas, pois a segurança da equipe e do paciente depende da condução."
+        },
+        {
+          "letra": "C",
+          "texto": "desligar a sirene em todos os cruzamentos."
+        },
+        {
+          "letra": "D",
+          "texto": "transportar passageiros extras sem cinto."
+        },
+        {
+          "letra": "E",
+          "texto": "fazer ultrapassagens pela contramão em curvas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Na condução de veículo de urgência, a segurança vem antes da velocidade. Frenagens e curvas bruscas podem agravar o estado do paciente e ferir a equipe. A prioridade de passagem deve ocorrer com velocidade reduzida nos cruzamentos e com os cuidados de segurança (CTB, art. 29, VII, \"d\").",
+      "aula": {
+        "titulo": "Condução de ambulância",
+        "texto": "**Segurança antes da pressa**: condução **suave**, **sem freadas e curvas bruscas**, atenção redobrada nos **cruzamentos**. Uma ambulância acidentada não socorre ninguém.",
+        "exemplos": [],
+        "macete": "Chegar bem é mais importante que chegar rápido.",
+        "atencao": "A prioridade não autoriza manobras perigosas."
+      },
+      "dica": "Pense no paciente e na equipe dentro da ambulância.",
+      "dicaBolso": "Ambulância: condução segura e suave.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 29, VII; Ministério da Saúde, normas do SAMU (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Os direitos humanos no trânsito se relacionam, entre outros aspectos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas ao direito de dirigir em alta velocidade."
+        },
+        {
+          "letra": "B",
+          "texto": "ao direito à vida, à integridade física e à liberdade de locomoção, que exigem respeito às normas e aos usuários mais vulneráveis, como pedestres, idosos, crianças e pessoas com deficiência."
+        },
+        {
+          "letra": "C",
+          "texto": "ao direito de estacionar em qualquer vaga."
+        },
+        {
+          "letra": "D",
+          "texto": "somente aos motoristas profissionais."
+        },
+        {
+          "letra": "E",
+          "texto": "ao direito de não usar cinto de segurança."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A segurança no trânsito protege direitos fundamentais como a vida, a integridade física e a liberdade de locomoção (CF, art. 5º). Respeitar as normas e os mais vulneráveis (pedestres, idosos, crianças, pessoas com deficiência) é exercer a cidadania no trânsito.",
+      "aula": {
+        "titulo": "Direitos humanos no trânsito",
+        "texto": "O trânsito seguro protege a **vida**, a **integridade física** e a **liberdade de ir e vir**. O respeito aos **mais vulneráveis** (pedestres, idosos, crianças, pessoas com deficiência) é central.",
+        "exemplos": [],
+        "macete": "Trânsito seguro é direito humano.",
+        "atencao": "Vagas reservadas a idosos e a pessoas com deficiência são direito, e não favor."
+      },
+      "dica": "Pense nos direitos fundamentais.",
+      "dicaBolso": "Trânsito seguro protege a vida e o direito de ir e vir.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 5º; Lei nº 9.503/1997 (CTB), art. 1º, § 2º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre a segurança na operação de máquinas pesadas (como motoniveladoras e tratores de esteira), assinale a alternativa correta.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "É permitido transportar caronas na máquina, fora da cabine."
+        },
+        {
+          "letra": "B",
+          "texto": "Antes de operar, o operador deve inspecionar a máquina, usar os equipamentos de proteção, manter pessoas afastadas da área de manobra e nunca deixar a máquina ligada sem supervisão."
+        },
+        {
+          "letra": "C",
+          "texto": "O cinto de segurança é dispensável em máquinas."
+        },
+        {
+          "letra": "D",
+          "texto": "É seguro descer da máquina com ela em movimento."
+        },
+        {
+          "letra": "E",
+          "texto": "A lâmina pode ficar erguida com a máquina estacionada."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A NR-12 (segurança em máquinas) e as boas práticas de operação exigem inspeção antes do uso, uso dos EPIs e do cinto quando houver, proibição de transportar pessoas fora dos locais próprios, isolamento da área de manobra e, ao estacionar, abaixar implementos (lâmina, caçamba) até o solo, acionar o freio de estacionamento e desligar a máquina.",
+      "aula": {
+        "titulo": "Segurança com máquinas pesadas",
+        "texto": "**Inspeção** antes de operar, **EPI**, **cinto**, **área isolada**, **sem caronas**. Ao parar: **implementos no chão**, **freio de estacionamento** e **motor desligado**.",
+        "exemplos": [],
+        "macete": "Parou a máquina: lâmina no chão, freio puxado e chave na mão.",
+        "atencao": "Implemento erguido pode cair e esmagar alguém."
+      },
+      "dica": "Procure a alternativa com todos os cuidados.",
+      "dicaBolso": "Máquina pesada: inspeção, EPI e área isolada.",
+      "fonte": "Autoral (Fuse Aprova). Base: NR-12 (Segurança no Trabalho em Máquinas e Equipamentos) e NR-6 (EPI), Ministério do Trabalho e Emprego (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao estacionar uma máquina pesada, como uma motoniveladora, ao fim do serviço, o operador deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deixar a lâmina erguida e o motor ligado."
+        },
+        {
+          "letra": "B",
+          "texto": "estacionar em local plano e seguro, baixar os implementos até o solo, acionar o freio de estacionamento, desligar o motor e retirar a chave."
+        },
+        {
+          "letra": "C",
+          "texto": "deixar a máquina na pista, sem sinalização."
+        },
+        {
+          "letra": "D",
+          "texto": "estacionar em declive, sem freio."
+        },
+        {
+          "letra": "E",
+          "texto": "deixar a chave no contato para o próximo operador."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "As boas práticas e a NR-12 orientam estacionar em local plano e seguro, baixar os implementos ao solo, acionar o freio de estacionamento, desligar o motor e retirar a chave, para evitar movimentos acidentais e o uso por pessoas não autorizadas.",
+      "aula": {
+        "titulo": "Estacionar a máquina",
+        "texto": "**Local plano**, **implementos no chão**, **freio de estacionamento**, **motor desligado** e **chave retirada**. Se ficar perto da via, **sinalize**.",
+        "exemplos": [],
+        "macete": "Plano, baixa, freia, desliga, tira a chave.",
+        "atencao": "Chave no contato permite o uso por pessoa não habilitada."
+      },
+      "dica": "São cuidados contra movimentos acidentais.",
+      "dicaBolso": "Máquina parada: implementos no chão e chave retirada.",
+      "fonte": "Autoral (Fuse Aprova). Base: NR-12 (Ministério do Trabalho e Emprego); manuais dos fabricantes (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Os Equipamentos de Proteção Individual (EPI), segundo a NR-6, devem ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "comprados pelo próprio trabalhador."
+        },
+        {
+          "letra": "B",
+          "texto": "fornecidos gratuitamente pelo empregador, adequados ao risco e em perfeito estado de conservação e funcionamento."
+        },
+        {
+          "letra": "C",
+          "texto": "usados somente quando houver fiscalização."
+        },
+        {
+          "letra": "D",
+          "texto": "compartilhados entre vários trabalhadores, sem higienização."
+        },
+        {
+          "letra": "E",
+          "texto": "dispensados para operadores de máquinas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A NR-6 determina que o empregador forneça ao trabalhador, gratuitamente, EPI adequado ao risco, em perfeito estado de conservação e funcionamento, com Certificado de Aprovação (CA). Ao trabalhador cabe usá-lo apenas para a finalidade a que se destina e responsabilizar-se por sua guarda e conservação.",
+      "aula": {
+        "titulo": "EPI (NR-6)",
+        "texto": "**Empregador**: fornece **EPI gratuito**, adequado ao risco, com **CA**, e **treina** o trabalhador. **Trabalhador**: **usa**, **guarda** e **conserva** o EPI e comunica danos.",
+        "exemplos": [],
+        "macete": "Empresa dá, trabalhador usa e cuida.",
+        "atencao": "Recusar o uso do EPI sem justificativa pode gerar punição disciplinar."
+      },
+      "dica": "O fornecimento é gratuito.",
+      "dicaBolso": "EPI: fornecido gratuitamente pelo empregador.",
+      "fonte": "Autoral (Fuse Aprova). Base: NR-6 (Equipamento de Proteção Individual), Ministério do Trabalho e Emprego (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre o transporte de produtos perigosos, assinale a alternativa correta.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Qualquer condutor habilitado pode transportá-los, sem curso."
+        },
+        {
+          "letra": "B",
+          "texto": "O condutor deve ter curso especializado, e o veículo deve portar a sinalização (rótulos de risco e painéis de segurança) e os equipamentos exigidos pela regulamentação."
+        },
+        {
+          "letra": "C",
+          "texto": "Os produtos perigosos podem viajar sem identificação."
+        },
+        {
+          "letra": "D",
+          "texto": "É permitido transportar passageiros junto com a carga perigosa, sem restrição."
+        },
+        {
+          "letra": "E",
+          "texto": "O veículo não precisa de qualquer equipamento especial."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O CTB (art. 145) exige curso especializado para o condutor de produtos perigosos, e a regulamentação da ANTT exige sinalização do veículo (rótulos de risco e painéis de segurança laranjas com o número ONU) e equipamentos de emergência.",
+      "aula": {
+        "titulo": "Produtos perigosos",
+        "texto": "Condutor com **curso especializado (MOPP)**. Veículo com **rótulos de risco**, **painel laranja** (número de risco e número ONU) e **equipamentos de emergência**.",
+        "exemplos": [],
+        "macete": "Produto perigoso: MOPP e painel laranja.",
+        "atencao": "Em acidente com produto perigoso, mantenha distância e acione os Bombeiros."
+      },
+      "dica": "A carga perigosa exige preparo e identificação.",
+      "dicaBolso": "Produto perigoso: curso MOPP e sinalização do veículo.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 145; Regulamento do Transporte Rodoviário de Produtos Perigosos (ANTT) (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Ao encontrar um acidente envolvendo caminhão com placa laranja (produto perigoso) vazando carga, a conduta mais segura para o motorista que passa pelo local é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aproximar-se para ajudar a recolher o produto."
+        },
+        {
+          "letra": "B",
+          "texto": "manter distância, não se expor ao produto, sinalizar o local de longe e acionar os Bombeiros (193) e a polícia, informando, se possível, os números do painel laranja."
+        },
+        {
+          "letra": "C",
+          "texto": "acender um cigarro para ver melhor."
+        },
+        {
+          "letra": "D",
+          "texto": "passar por cima do produto derramado."
+        },
+        {
+          "letra": "E",
+          "texto": "lavar o produto com água."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Em acidentes com produtos perigosos, o leigo deve manter distância, preferencialmente com o vento pelas costas, não tocar no produto, sinalizar e acionar os Bombeiros e a polícia, informando os números do painel de segurança (número de risco e número ONU), que identificam o produto.",
+      "aula": {
+        "titulo": "Acidente com produto perigoso",
+        "texto": "**Distância** (vento pelas costas), **não toque** no produto, **sinalize de longe** e chame **193** e a **polícia**, informando os **números do painel laranja**.",
+        "exemplos": [],
+        "macete": "Placa laranja vazando: distância e 193.",
+        "atencao": "Muitos produtos são inflamáveis ou tóxicos pelo ar."
+      },
+      "dica": "O leigo não deve se expor.",
+      "dicaBolso": "Vazamento de produto perigoso: distância e 193.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Senatran); Regulamento do Transporte Rodoviário de Produtos Perigosos (ANTT) (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sobre o uso do extintor de incêndio em veículos, assinale a alternativa correta.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O extintor é obrigatório em todos os automóveis particulares."
+        },
+        {
+          "letra": "B",
+          "texto": "Pela regulamentação do Contran, o extintor deixou de ser obrigatório para automóveis, camionetas, caminhonetes e triciclos de uso particular, permanecendo exigido em veículos como caminhões, ônibus, micro-ônibus e veículos de transporte de produtos inflamáveis, entre outros."
+        },
+        {
+          "letra": "C",
+          "texto": "O extintor é proibido em caminhões."
+        },
+        {
+          "letra": "D",
+          "texto": "O extintor pode estar vencido, desde que cheio."
+        },
+        {
+          "letra": "E",
+          "texto": "O extintor substitui a chamada aos Bombeiros."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A Resolução Contran nº 556/2015 tornou facultativo o extintor nos automóveis, utilitários, camionetas, caminhonetes e triciclos de uso particular. Ele continua obrigatório em caminhões, caminhões-trator, ônibus, micro-ônibus, reboques e semirreboques acima de 6 toneladas, veículos de transporte de inflamáveis e outros previstos na norma.",
+      "aula": {
+        "titulo": "Extintor nos veículos",
+        "texto": "Desde **2015**, o extintor é **facultativo** para **automóveis particulares**. Continua **obrigatório** em **caminhões, ônibus, micro-ônibus**, transporte de **inflamáveis** e outros previstos.",
+        "exemplos": [],
+        "macete": "Carro particular: opcional. Caminhão e ônibus: obrigatório.",
+        "atencao": "Quem tem extintor deve mantê-lo na validade e saber usá-lo."
+      },
+      "dica": "A regra mudou para os carros particulares.",
+      "dicaBolso": "Extintor: obrigatório em caminhões e ônibus.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução Contran nº 556/2015 (gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Em um princípio de incêndio no motor do veículo, a conduta adequada é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "abrir totalmente o capô imediatamente."
+        },
+        {
+          "letra": "B",
+          "texto": "parar em local seguro, desligar a ignição, retirar os ocupantes, afastar-se e acionar os Bombeiros; se houver extintor e for seguro, usá-lo pela fresta do capô, sem abri-lo totalmente."
+        },
+        {
+          "letra": "C",
+          "texto": "jogar gasolina para apagar."
+        },
+        {
+          "letra": "D",
+          "texto": "continuar dirigindo até o destino."
+        },
+        {
+          "letra": "E",
+          "texto": "ficar dentro do veículo esperando."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "No princípio de incêndio, deve-se parar em local seguro, desligar a ignição, retirar os ocupantes, afastar-se e chamar os Bombeiros (193). Abrir totalmente o capô fornece oxigênio às chamas; se for seguro, o extintor pode ser usado pelas frestas.",
+      "aula": {
+        "titulo": "Fogo no veículo",
+        "texto": "**Pare**, **desligue a ignição**, **tire todos** do veículo, **afaste-se** e chame o **193**. Não abra o capô de uma vez: o **oxigênio** aumenta o fogo.",
+        "exemplos": [],
+        "macete": "Fogo no carro: pessoas primeiro, veículo depois.",
+        "atencao": "A vida vale mais que o veículo."
+      },
+      "dica": "O oxigênio alimenta o fogo.",
+      "dicaBolso": "Fogo no veículo: desligar, sair, afastar-se e chamar o 193.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Senatran); Corpo de Bombeiros (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre os resíduos gerados nas atividades de manutenção de veículos e máquinas (estopas sujas de óleo, filtros usados, embalagens de lubrificantes), é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "podem ser queimados no pátio."
+        },
+        {
+          "letra": "B",
+          "texto": "são resíduos que exigem coleta e destinação ambientalmente adequadas, não podendo ser descartados no lixo comum ou no ambiente."
+        },
+        {
+          "letra": "C",
+          "texto": "podem ser enterrados em qualquer lugar."
+        },
+        {
+          "letra": "D",
+          "texto": "devem ser lançados em rios."
+        },
+        {
+          "letra": "E",
+          "texto": "não causam impacto ambiental."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Resíduos contaminados com óleo são perigosos e exigem coleta e destinação ambientalmente adequadas, conforme a Política Nacional de Resíduos Sólidos (Lei 12.305/2010) e as normas do Conama. Embalagens de óleo lubrificante entram na logística reversa.",
+      "aula": {
+        "titulo": "Resíduos da manutenção",
+        "texto": "**Estopas sujas**, **filtros** e **embalagens de óleo** são resíduos **perigosos**: **coleta e destinação adequadas**, nunca lixo comum, fogo ou rios.",
+        "exemplos": [],
+        "macete": "Sujo de óleo: descarte especial.",
+        "atencao": "Queimar resíduos a céu aberto é proibido pela Política Nacional de Resíduos Sólidos."
+      },
+      "dica": "São resíduos contaminados.",
+      "dicaBolso": "Resíduo com óleo: coleta e destino adequados.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 12.305/2010 (Política Nacional de Resíduos Sólidos); Resolução Conama nº 362/2005 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A lavagem de veículos e máquinas com descarte da água suja com óleo diretamente em rios e córregos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é permitida, pois a água dilui o óleo."
+        },
+        {
+          "letra": "B",
+          "texto": "causa poluição hídrica e pode configurar infração e crime ambiental, devendo a água passar por sistema de separação de água e óleo antes do descarte."
+        },
+        {
+          "letra": "C",
+          "texto": "é recomendada para economizar água."
+        },
+        {
+          "letra": "D",
+          "texto": "não tem consequência legal."
+        },
+        {
+          "letra": "E",
+          "texto": "melhora a qualidade da água."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Lançar efluentes com óleo em corpos d'água causa poluição e pode configurar o crime de poluição do art. 54 da Lei 9.605/1998, além de infração administrativa. A água de lavagem deve passar por caixa separadora de água e óleo antes do descarte adequado.",
+      "aula": {
+        "titulo": "Lavagem de veículos e máquinas",
+        "texto": "Água suja de **óleo** não vai para **rios** nem **córregos**: passa pela **caixa separadora de água e óleo**. Poluir a água pode ser **crime ambiental** (Lei 9.605/1998, art. 54).",
+        "exemplos": [],
+        "macete": "Óleo e rio não se misturam.",
+        "atencao": "Uma pequena quantidade de óleo forma película e prejudica a vida aquática."
+      },
+      "dica": "Pense no impacto na água.",
+      "dicaBolso": "Água com óleo: separadora antes de descartar.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.605/1998, art. 54 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A manutenção da pressão correta dos pneus contribui para o meio ambiente porque:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumenta o barulho do veículo."
+        },
+        {
+          "letra": "B",
+          "texto": "reduz o consumo de combustível e, por consequência, a emissão de poluentes, além de aumentar a vida útil dos pneus."
+        },
+        {
+          "letra": "C",
+          "texto": "aumenta o desgaste dos pneus."
+        },
+        {
+          "letra": "D",
+          "texto": "aumenta a emissão de gases."
+        },
+        {
+          "letra": "E",
+          "texto": "não tem relação com o consumo."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Pneus com pressão baixa aumentam a resistência à rolagem, o consumo de combustível e as emissões, além de se desgastarem mais rápido. A calibragem correta economiza combustível, reduz poluentes e prolonga a vida útil dos pneus.",
+      "aula": {
+        "titulo": "Pneus e meio ambiente",
+        "texto": "**Pneu calibrado**: **menos consumo**, **menos poluição** e **mais durabilidade**. Pneu **murcho** aumenta o atrito com o solo.",
+        "exemplos": [],
+        "macete": "Pneu cheio na medida certa: economia e ambiente.",
+        "atencao": "Pneu murcho também piora a frenagem e a estabilidade."
+      },
+      "dica": "Pense na resistência ao rolamento.",
+      "dicaBolso": "Pneu calibrado: menos consumo e menos poluição.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Senatran); Programa Brasileiro de Etiquetagem Veicular (Inmetro) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "O sistema de direção hidráulica ou elétrica do veículo tem a função de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aumentar a velocidade máxima."
+        },
+        {
+          "letra": "B",
+          "texto": "reduzir o esforço do condutor para girar o volante, facilitando as manobras."
+        },
+        {
+          "letra": "C",
+          "texto": "frear o veículo."
+        },
+        {
+          "letra": "D",
+          "texto": "resfriar o motor."
+        },
+        {
+          "letra": "E",
+          "texto": "carregar a bateria."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A direção assistida (hidráulica ou elétrica) reduz o esforço do condutor para girar o volante, principalmente em manobras com o veículo parado ou em baixa velocidade. Ruídos ou volante duro podem indicar falta de fluido ou defeito.",
+      "aula": {
+        "titulo": "Direção assistida",
+        "texto": "A **direção hidráulica ou elétrica** **reduz o esforço** para virar o volante. **Volante duro** ou **ruídos** ao esterçar: verifique o **fluido** ou o sistema.",
+        "exemplos": [],
+        "macete": "Direção assistida: volante leve.",
+        "atencao": "Folga excessiva no volante é risco de perda de controle."
+      },
+      "dica": "Pense no esforço do motorista.",
+      "dicaBolso": "Direção assistida: menos esforço no volante.",
+      "fonte": "Autoral (Fuse Aprova). Base: Conteúdo de mecânica básica do curso de formação de condutores (Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Assinale a alternativa que apresenta corretamente a função do sistema de transmissão do veículo.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Gerar energia elétrica."
+        },
+        {
+          "letra": "B",
+          "texto": "Transmitir a força do motor às rodas, por meio da embreagem, da caixa de câmbio, do eixo e do diferencial."
+        },
+        {
+          "letra": "C",
+          "texto": "Filtrar o combustível."
+        },
+        {
+          "letra": "D",
+          "texto": "Resfriar o óleo do motor."
+        },
+        {
+          "letra": "E",
+          "texto": "Iluminar a via."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O sistema de transmissão leva a força (torque) do motor até as rodas, por meio da embreagem, da caixa de câmbio (marchas), do eixo cardã (em alguns veículos) e do diferencial, que permite às rodas girarem em velocidades diferentes nas curvas.",
+      "aula": {
+        "titulo": "Transmissão",
+        "texto": "**Transmissão** leva a força do **motor às rodas**: **embreagem**, **câmbio**, **eixo** e **diferencial** (que deixa as rodas girarem diferente nas curvas).",
+        "exemplos": [],
+        "macete": "Motor gera, transmissão entrega.",
+        "atencao": "Ruídos no câmbio ou dificuldade nas trocas indicam necessidade de revisão."
+      },
+      "dica": "O nome diz: transmitir.",
+      "dicaBolso": "Transmissão: leva a força do motor às rodas.",
+      "fonte": "Autoral (Fuse Aprova). Base: Conteúdo de mecânica básica do curso de formação de condutores (Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre a bateria do veículo, assinale a alternativa correta.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A bateria gera energia continuamente, sem precisar de recarga."
+        },
+        {
+          "letra": "B",
+          "texto": "A bateria armazena energia para a partida e para alimentar os sistemas elétricos com o motor desligado, sendo recarregada pelo alternador."
+        },
+        {
+          "letra": "C",
+          "texto": "A bateria resfria o motor."
+        },
+        {
+          "letra": "D",
+          "texto": "A bateria não tem relação com o sistema elétrico."
+        },
+        {
+          "letra": "E",
+          "texto": "A bateria deve ser descartada no lixo comum."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A bateria armazena energia química e a fornece na partida e com o motor desligado; com o motor funcionando, o alternador a recarrega. Baterias usadas contêm chumbo e ácido e devem ser devolvidas ao comerciante ou fabricante (logística reversa, Resolução Conama 401/2008).",
+      "aula": {
+        "titulo": "Bateria",
+        "texto": "A **bateria** **armazena energia** para a **partida** e para o veículo desligado; o **alternador recarrega**. Bateria usada: **devolva ao comerciante** (tem **chumbo e ácido**).",
+        "exemplos": [],
+        "macete": "Bateria guarda; alternador recarrega.",
+        "atencao": "Descartar bateria no lixo comum contamina o ambiente."
+      },
+      "dica": "Ela armazena, e não gera continuamente.",
+      "dicaBolso": "Bateria: armazena energia; o alternador recarrega.",
+      "fonte": "Autoral (Fuse Aprova). Base: Resolução Conama nº 401/2008; conteúdo de mecânica básica (Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Os pneus de um veículo apresentam desgaste maior nas bordas (laterais) da banda de rodagem. Essa situação normalmente indica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pressão acima da recomendada."
+        },
+        {
+          "letra": "B",
+          "texto": "pressão abaixo da recomendada (pneu murcho)."
+        },
+        {
+          "letra": "C",
+          "texto": "excesso de óleo no motor."
+        },
+        {
+          "letra": "D",
+          "texto": "bateria fraca."
+        },
+        {
+          "letra": "E",
+          "texto": "funcionamento perfeito."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Pneus com pressão baixa apoiam-se mais nas bordas, que se desgastam mais rápido. Pressão alta desgasta mais o centro da banda. Desgaste irregular também pode indicar problemas de alinhamento, balanceamento ou suspensão.",
+      "aula": {
+        "titulo": "Leitura do desgaste dos pneus",
+        "texto": "**Bordas gastas**: **pressão baixa**. **Centro gasto**: **pressão alta**. **Desgaste de um lado só**: **alinhamento**.",
+        "exemplos": [],
+        "macete": "Murcho gasta as bordas; cheio demais gasta o meio.",
+        "atencao": "Faça rodízio, alinhamento e balanceamento conforme o fabricante."
+      },
+      "dica": "Pense em como o pneu murcho apoia no chão.",
+      "dicaBolso": "Bordas gastas: pneu murcho.",
+      "fonte": "Autoral (Fuse Aprova). Base: Conteúdo de mecânica básica do curso de formação de condutores (Senatran); manuais dos fabricantes (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sobre o Plano Nacional de Redução de Mortes e Lesões no Trânsito (Pnatrans), instituído pela Lei nº 13.614/2018, é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "trata apenas de multas."
+        },
+        {
+          "letra": "B",
+          "texto": "tem como objetivo reduzir o número de mortes e lesões no trânsito, com metas por índice estabelecidas para os Estados e o Distrito Federal."
+        },
+        {
+          "letra": "C",
+          "texto": "proíbe a circulação de motocicletas."
+        },
+        {
+          "letra": "D",
+          "texto": "extingue o Código de Trânsito Brasileiro."
+        },
+        {
+          "letra": "E",
+          "texto": "trata apenas do transporte aéreo."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A Lei 13.614/2018 incluiu no CTB o art. 326-A, que criou o Plano Nacional de Redução de Mortes e Lesões no Trânsito (Pnatrans), com metas de redução de mortes e lesões estabelecidas para os Estados e o DF e acompanhamento anual dos resultados.",
+      "aula": {
+        "titulo": "Pnatrans",
+        "texto": "O **Pnatrans** (Lei 13.614/2018, CTB art. 326-A) busca **reduzir mortes e lesões** no trânsito, com **metas** para os **Estados e o DF** e avaliação **anual**.",
+        "exemplos": [],
+        "macete": "Pnatrans: plano para salvar vidas no trânsito.",
+        "atencao": "O plano não substitui o CTB: ele foi incluído nele."
+      },
+      "dica": "O nome do plano diz o objetivo.",
+      "dicaBolso": "Pnatrans: metas para reduzir mortes e lesões no trânsito.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.614/2018; Lei nº 9.503/1997 (CTB), art. 326-A (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O condutor, ao conduzir veículo em situação de desastre (como enchente), deve observar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é seguro atravessar qualquer trecho alagado em alta velocidade."
+        },
+        {
+          "letra": "B",
+          "texto": "não se deve atravessar trechos alagados de profundidade desconhecida ou com correnteza, pois o veículo pode ser arrastado ou o motor pode ser danificado."
+        },
+        {
+          "letra": "C",
+          "texto": "a água sempre é rasa nas ruas."
+        },
+        {
+          "letra": "D",
+          "texto": "deve-se desligar o motor no meio da água."
+        },
+        {
+          "letra": "E",
+          "texto": "veículos pesados nunca são arrastados pela água."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "As orientações de Defesa Civil recomendam não atravessar áreas alagadas de profundidade desconhecida ou com correnteza: pouca água em movimento já pode arrastar veículos, e a entrada de água no motor causa danos graves (calço hidráulico).",
+      "aula": {
+        "titulo": "Alagamentos",
+        "texto": "**Não atravesse** trecho **alagado** de profundidade **desconhecida** ou com **correnteza**. Pouca água em movimento já **arrasta veículos**. A água no motor causa **calço hidráulico**.",
+        "exemplos": [],
+        "macete": "Água de profundidade desconhecida: não entre.",
+        "atencao": "À noite, é ainda mais difícil avaliar a profundidade."
+      },
+      "dica": "O risco é ser arrastado ou danificar o motor.",
+      "dicaBolso": "Alagamento: não atravessar sem conhecer a profundidade.",
+      "fonte": "Autoral (Fuse Aprova). Base: Orientações da Defesa Civil Nacional (Ministério da Integração e do Desenvolvimento Regional) (gov.br).",
+      "dificuldade": 1
+    }
+  ]
+}

@@ -1,0 +1,771 @@
+{
+  "assunto": "aut-paraiso-gcm-transito",
+  "nome": "Legislação de trânsito (CTB) e direção defensiva para a guarda",
+  "cargos": [
+    13
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro (Lei nº 9.503/1997), considera-se trânsito:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas a circulação de veículos automotores em rodovias."
+        },
+        {
+          "letra": "B",
+          "texto": "a utilização das vias por pessoas, veículos e animais, isolados ou em grupos, conduzidos ou não, para fins de circulação, parada, estacionamento e operação de carga ou descarga."
+        },
+        {
+          "letra": "C",
+          "texto": "somente o deslocamento de pedestres em calçadas."
+        },
+        {
+          "letra": "D",
+          "texto": "a utilização das vias apenas por veículos registrados."
+        },
+        {
+          "letra": "E",
+          "texto": "o conjunto de placas e semáforos de uma cidade."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 1º, § 1º, do CTB define trânsito como a utilização das vias por pessoas, veículos e animais, isolados ou em grupos, conduzidos ou não, para fins de circulação, parada, estacionamento e operação de carga ou descarga. O § 2º diz que o trânsito em condições seguras é direito de todos e dever dos órgãos do Sistema Nacional de Trânsito.",
+      "aula": {
+        "titulo": "Conceito de trânsito (art. 1º)",
+        "texto": "**Trânsito**: uso das vias por **pessoas, veículos e animais**, para **circulação, parada, estacionamento e carga ou descarga**. Trânsito **seguro** é **direito de todos** e **dever** dos órgãos do SNT.",
+        "exemplos": [],
+        "macete": "Pessoas, veículos e animais: todos fazem o trânsito.",
+        "atencao": "Parar e estacionar também são trânsito."
+      },
+      "dica": "O conceito inclui pedestres e animais.",
+      "dicaBolso": "Trânsito: pessoas, veículos e animais nas vias.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 1º, §§ 1º e 2º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, quando uma via não possuir sinalização regulamentadora de velocidade, a velocidade máxima permitida em vias urbanas do tipo arterial será de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "30 km/h."
+        },
+        {
+          "letra": "B",
+          "texto": "40 km/h."
+        },
+        {
+          "letra": "C",
+          "texto": "60 km/h."
+        },
+        {
+          "letra": "D",
+          "texto": "80 km/h."
+        },
+        {
+          "letra": "E",
+          "texto": "110 km/h."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 61, § 1º, I, do CTB fixa, onde não houver sinalização, 80 km/h nas vias de trânsito rápido, 60 km/h nas arteriais, 40 km/h nas coletoras e 30 km/h nas locais.",
+      "aula": {
+        "titulo": "Velocidades em vias urbanas (art. 61)",
+        "texto": "Sem placa, nas vias urbanas: **trânsito rápido 80**, **arterial 60**, **coletora 40**, **local 30** km/h.",
+        "exemplos": [],
+        "macete": "80-60-40-30: da via mais rápida para a mais lenta.",
+        "atencao": "A placa de velocidade sempre prevalece sobre o limite geral."
+      },
+      "dica": "A arterial é a segunda da escala.",
+      "dicaBolso": "Via arterial sem placa: 60 km/h.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 61, § 1º, I (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, as ordens do agente de trânsito:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "prevalecem sobre as normas de circulação e outros sinais."
+        },
+        {
+          "letra": "B",
+          "texto": "valem menos que as indicações do semáforo."
+        },
+        {
+          "letra": "C",
+          "texto": "só valem se confirmadas por placa."
+        },
+        {
+          "letra": "D",
+          "texto": "valem apenas para pedestres."
+        },
+        {
+          "letra": "E",
+          "texto": "dependem de autorização do condutor para serem cumpridas."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 89 do CTB estabelece a prevalência: as ordens do agente de trânsito prevalecem sobre as normas de circulação e outros sinais; as indicações do semáforo, sobre os demais sinais; e as indicações dos sinais, sobre as demais normas de trânsito.",
+      "aula": {
+        "titulo": "Hierarquia da sinalização (art. 89)",
+        "texto": "Ordem de prevalência: **1º agente de trânsito**; **2º semáforo**; **3º demais sinais**; **4º normas gerais** de circulação.",
+        "exemplos": [],
+        "macete": "Agente > semáforo > placa > regra geral.",
+        "atencao": "Se o semáforo está verde e o agente manda parar, o condutor para."
+      },
+      "dica": "A pessoa que está no local tem a última palavra.",
+      "dicaBolso": "Ordem do agente prevalece sobre semáforo e placas.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 89 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, quando veículos transitando por fluxos que se cruzem se aproximarem de local não sinalizado, terá preferência de passagem, em regra (fora de rodovias e rotatórias):",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o veículo maior."
+        },
+        {
+          "letra": "B",
+          "texto": "o que vier pela direita do condutor."
+        },
+        {
+          "letra": "C",
+          "texto": "o que vier pela esquerda do condutor."
+        },
+        {
+          "letra": "D",
+          "texto": "o que tiver mais passageiros."
+        },
+        {
+          "letra": "E",
+          "texto": "o que buzinar primeiro."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 29, III, do CTB dá preferência, em local não sinalizado: a) no caso de apenas um fluxo ser proveniente de rodovia, a quem estiver circulando por ela; b) no caso de rotatória, a quem estiver circulando por ela; c) nos demais casos, ao que vier pela direita do condutor.",
+      "aula": {
+        "titulo": "Preferência em cruzamento sem sinalização (art. 29, III)",
+        "texto": "Sem sinalização: **rodovia** tem preferência; na **rotatória**, quem **já está nela**; nos demais casos, **quem vem pela direita**.",
+        "exemplos": [],
+        "macete": "Sem placa? Direita passa.",
+        "atencao": "Rotatória: preferência de quem já circula, e não de quem entra."
+      },
+      "dica": "A regra geral favorece um dos lados.",
+      "dicaBolso": "Cruzamento sem placa: preferência de quem vem pela direita.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 29, III (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, os veículos destinados a socorro de incêndio e salvamento, os de polícia, os de fiscalização e operação de trânsito e as ambulâncias gozam de livre circulação, estacionamento e parada, além de prioridade de trânsito, quando:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "estiverem em qualquer situação, mesmo sem urgência."
+        },
+        {
+          "letra": "B",
+          "texto": "em serviço de urgência, de policiamento ostensivo ou de preservação da ordem pública, e devidamente identificados por dispositivos regulamentares de alarme sonoro e iluminação intermitente."
+        },
+        {
+          "letra": "C",
+          "texto": "o motorista tiver mais de 10 anos de habilitação."
+        },
+        {
+          "letra": "D",
+          "texto": "estiverem com os vidros abertos."
+        },
+        {
+          "letra": "E",
+          "texto": "forem veículos novos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 29, VII, do CTB dá prioridade de trânsito a esses veículos quando em serviço de urgência, de policiamento ostensivo ou de preservação da ordem pública, e devidamente identificados por alarme sonoro e iluminação intermitente. Os demais condutores devem deixar livre a passagem pela faixa da esquerda.",
+      "aula": {
+        "titulo": "Veículos de emergência (art. 29, VII)",
+        "texto": "Prioridade e livre circulação **só em serviço** de **urgência**, **policiamento ostensivo** ou **preservação da ordem pública**, com **alarme sonoro e luz intermitente** ligados. Os outros condutores **liberam a faixa da esquerda**, indo para a direita.",
+        "exemplos": [],
+        "macete": "Sirene e giroflex ligados: abra caminho pela direita.",
+        "atencao": "Sem urgência e sem dispositivos ligados, não há prioridade."
+      },
+      "dica": "Os dispositivos precisam estar acionados.",
+      "dicaBolso": "Prioridade de emergência: em serviço, com sirene e luz ligadas.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 29, VII (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, dirigir sob a influência de álcool ou de qualquer outra substância psicoativa que determine dependência constitui infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve, com advertência por escrito."
+        },
+        {
+          "letra": "B",
+          "texto": "média, com multa simples."
+        },
+        {
+          "letra": "C",
+          "texto": "grave, com retenção do veículo."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima, com multa (dez vezes) e suspensão do direito de dirigir por 12 (doze) meses."
+        },
+        {
+          "letra": "E",
+          "texto": "gravíssima, com multa simples, sem suspensão."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 165 do CTB classifica a conduta como gravíssima, com multa multiplicada por dez e suspensão do direito de dirigir por 12 meses, além do recolhimento do documento de habilitação e retenção do veículo. A recusa ao teste do bafômetro tem as mesmas penalidades (art. 165-A).",
+      "aula": {
+        "titulo": "Álcool ao volante: infração (art. 165)",
+        "texto": "Dirigir sob **álcool ou substância psicoativa**: **gravíssima**, **multa x10**, **suspensão por 12 meses**. Medidas: **recolhimento da CNH** e **retenção do veículo**. **Recusar o bafômetro** gera as **mesmas penalidades** (165-A).",
+        "exemplos": [],
+        "macete": "Bebeu ou recusou: x10 e 12 meses.",
+        "atencao": "Na reincidência em 12 meses, a multa é aplicada em dobro."
+      },
+      "dica": "É uma das infrações mais severas do CTB.",
+      "dicaBolso": "Álcool ao volante: gravíssima x10 e suspensão de 12 meses.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 165 e 165-A (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, conduzir veículo automotor com capacidade psicomotora alterada em razão da influência de álcool ou de outra substância psicoativa que determine dependência constitui crime com pena de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "detenção, de 6 (seis) meses a 3 (três) anos, multa e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir veículo automotor."
+        },
+        {
+          "letra": "B",
+          "texto": "reclusão, de 5 (cinco) a 8 (oito) anos."
+        },
+        {
+          "letra": "C",
+          "texto": "multa, apenas."
+        },
+        {
+          "letra": "D",
+          "texto": "advertência por escrito."
+        },
+        {
+          "letra": "E",
+          "texto": "detenção, de 15 dias a 1 mês."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 306 do CTB tipifica a embriaguez ao volante, com detenção de 6 meses a 3 anos, multa e suspensão ou proibição de obter a permissão ou habilitação. A constatação pode ser feita por concentração de álcool igual ou superior a 6 decigramas por litro de sangue ou 0,3 mg por litro de ar alveolar, ou por sinais de alteração da capacidade psicomotora.",
+      "aula": {
+        "titulo": "Embriaguez ao volante: crime (art. 306)",
+        "texto": "Crime de **embriaguez ao volante**: **detenção de 6 meses a 3 anos**, **multa** e **suspensão ou proibição** da habilitação. Prova: **6 dg/L de sangue**, **0,3 mg/L de ar alveolar**, ou **sinais** de alteração psicomotora, vídeo, testemunha e outros meios.",
+        "exemplos": [],
+        "macete": "6 dg no sangue ou 0,3 no bafômetro: crime.",
+        "atencao": "A infração administrativa (art. 165) e o crime (art. 306) podem ocorrer juntos."
+      },
+      "dica": "A pena máxima é de 3 anos.",
+      "dicaBolso": "Embriaguez ao volante: detenção de 6 meses a 3 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 306 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, ao condutor de veículo, nos casos de acidentes de trânsito de que resulte vítima, que prestar pronto e integral socorro àquela:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "será sempre aplicada a prisão preventiva."
+        },
+        {
+          "letra": "B",
+          "texto": "não se imporá a prisão em flagrante, nem se exigirá fiança."
+        },
+        {
+          "letra": "C",
+          "texto": "será exigida fiança em dobro."
+        },
+        {
+          "letra": "D",
+          "texto": "será aplicada multa gravíssima."
+        },
+        {
+          "letra": "E",
+          "texto": "será cassada a habilitação automaticamente."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 301 do CTB diz que ao condutor que prestar pronto e integral socorro à vítima, nos acidentes de trânsito, não se imporá a prisão em flagrante, nem se exigirá fiança. A regra estimula o socorro.",
+      "aula": {
+        "titulo": "Socorro afasta o flagrante (art. 301)",
+        "texto": "Quem **presta pronto e integral socorro** à vítima **não é preso em flagrante** e **não paga fiança**. Deixar de prestar socorro é crime (art. 304) e infração gravíssima (art. 176).",
+        "exemplos": [],
+        "macete": "Socorreu: sem flagrante e sem fiança.",
+        "atencao": "O benefício não apaga o crime de homicídio ou lesão culposa; só afasta o flagrante e a fiança."
+      },
+      "dica": "A lei premia quem socorre a vítima.",
+      "dicaBolso": "Prestou socorro: sem prisão em flagrante e sem fiança.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 176, 301 e 304 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, praticar homicídio culposo na direção de veículo automotor é crime punido, no caso do caput do art. 302, com:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "detenção, de 2 (dois) a 4 (quatro) anos, e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir veículo automotor."
+        },
+        {
+          "letra": "B",
+          "texto": "reclusão, de 6 (seis) a 20 (vinte) anos."
+        },
+        {
+          "letra": "C",
+          "texto": "detenção, de 6 (seis) meses a 1 (um) ano."
+        },
+        {
+          "letra": "D",
+          "texto": "multa, apenas."
+        },
+        {
+          "letra": "E",
+          "texto": "reclusão, de 12 (doze) a 30 (trinta) anos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 302 do CTB prevê detenção de 2 a 4 anos e suspensão ou proibição de obter a permissão ou habilitação. Se o agente conduz sob influência de álcool ou substância psicoativa, a pena é de reclusão de 5 a 8 anos (§ 3º).",
+      "aula": {
+        "titulo": "Homicídio culposo no trânsito (art. 302)",
+        "texto": "**Homicídio culposo** na direção: **detenção de 2 a 4 anos** + suspensão ou proibição da habilitação. Com **álcool ou droga**: **reclusão de 5 a 8 anos**. **Lesão corporal culposa** (art. 303): **detenção de 6 meses a 2 anos**.",
+        "exemplos": [],
+        "macete": "Matou sem querer dirigindo: 2 a 4; com álcool: 5 a 8.",
+        "atencao": "A pena do CTB é maior que a do homicídio culposo do Código Penal (1 a 3 anos)."
+      },
+      "dica": "Compare com o Código Penal: o CTB pune mais.",
+      "dicaBolso": "Homicídio culposo no trânsito: detenção de 2 a 4 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 302 e 303 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, dirigir veículo automotor, em via pública, sem a devida Permissão para Dirigir ou Habilitação, gerando perigo de dano, configura:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas infração administrativa leve."
+        },
+        {
+          "letra": "B",
+          "texto": "crime, com pena de detenção de 6 (seis) meses a 1 (um) ano, ou multa."
+        },
+        {
+          "letra": "C",
+          "texto": "crime de homicídio culposo."
+        },
+        {
+          "letra": "D",
+          "texto": "conduta permitida em vias rurais."
+        },
+        {
+          "letra": "E",
+          "texto": "contravenção punida com advertência."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 309 do CTB tipifica dirigir sem permissão ou habilitação, gerando perigo de dano, com detenção de 6 meses a 1 ano, ou multa. Sem perigo de dano, há apenas a infração gravíssima do art. 162.",
+      "aula": {
+        "titulo": "Dirigir sem habilitação (arts. 162 e 309)",
+        "texto": "**Sem CNH e sem perigo**: **infração gravíssima** (multa x3 e retenção do veículo). **Sem CNH e com perigo de dano**: **crime** (detenção de 6 meses a 1 ano, ou multa).",
+        "exemplos": [],
+        "macete": "Sem CNH + perigo = crime; sem perigo = infração.",
+        "atencao": "Entregar a direção a pessoa não habilitada também é crime (art. 310)."
+      },
+      "dica": "O perigo de dano é o que torna a conduta crime.",
+      "dicaBolso": "Sem CNH gerando perigo: crime do art. 309.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 162, I, 309 e 310 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, são penalidades que podem ser impostas pela autoridade de trânsito, EXCETO:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "advertência por escrito."
+        },
+        {
+          "letra": "B",
+          "texto": "multa."
+        },
+        {
+          "letra": "C",
+          "texto": "suspensão do direito de dirigir."
+        },
+        {
+          "letra": "D",
+          "texto": "cassação do documento de habilitação."
+        },
+        {
+          "letra": "E",
+          "texto": "prisão administrativa do condutor."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 256 do CTB lista as penalidades: advertência por escrito; multa; suspensão do direito de dirigir; cassação da CNH; cassação da Permissão para Dirigir; e frequência obrigatória em curso de reciclagem. Não existe prisão administrativa como penalidade de trânsito.",
+      "aula": {
+        "titulo": "Penalidades x medidas administrativas",
+        "texto": "**Penalidades** (art. 256): **advertência**, **multa**, **suspensão** do direito de dirigir, **cassação** da CNH ou da Permissão e **curso de reciclagem**. **Medidas administrativas** (art. 269): **retenção** e **remoção** do veículo, **recolhimento** da CNH e do CRLV, teste de alcoolemia, entre outras.",
+        "exemplos": [],
+        "macete": "Penalidade pune; medida administrativa corrige na hora.",
+        "atencao": "A apreensão do veículo deixou de ser penalidade em 2016."
+      },
+      "dica": "Prisão só existe para crimes, nunca para infração administrativa.",
+      "dicaBolso": "Penalidades do CTB: advertência, multa, suspensão, cassação e reciclagem.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 256 e 269 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, as infrações classificam-se, de acordo com sua gravidade, em quatro categorias, às quais correspondem os seguintes pontos na CNH:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "gravíssima: 7 pontos; grave: 5 pontos; média: 4 pontos; leve: 3 pontos."
+        },
+        {
+          "letra": "B",
+          "texto": "gravíssima: 10 pontos; grave: 7 pontos; média: 5 pontos; leve: 2 pontos."
+        },
+        {
+          "letra": "C",
+          "texto": "gravíssima: 5 pontos; grave: 4 pontos; média: 3 pontos; leve: 1 ponto."
+        },
+        {
+          "letra": "D",
+          "texto": "todas valem 5 pontos."
+        },
+        {
+          "letra": "E",
+          "texto": "gravíssima: 20 pontos; grave: 10 pontos; média: 5 pontos; leve: 1 ponto."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 259 do CTB atribui 7 pontos à infração gravíssima, 5 à grave, 4 à média e 3 à leve.",
+      "aula": {
+        "titulo": "Pontuação das infrações (art. 259)",
+        "texto": "**Gravíssima 7**, **grave 5**, **média 4**, **leve 3** pontos. A suspensão por pontos ocorre, em 12 meses, com **20 pontos** (2 ou mais gravíssimas), **30** (1 gravíssima) ou **40** (nenhuma gravíssima).",
+        "exemplos": [],
+        "macete": "7-5-4-3.",
+        "atencao": "Os limites de 20, 30 e 40 pontos vieram com a Lei 14.071/2020."
+      },
+      "dica": "A gravíssima vale 7 pontos.",
+      "dicaBolso": "Pontos: gravíssima 7, grave 5, média 4, leve 3.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 259 e 261 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, o condutor que, envolvido em acidente com vítima, deixar de prestar ou providenciar socorro à vítima, podendo fazê-lo, comete infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve."
+        },
+        {
+          "letra": "B",
+          "texto": "média."
+        },
+        {
+          "letra": "C",
+          "texto": "grave."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima."
+        },
+        {
+          "letra": "E",
+          "texto": "nenhuma, pois o socorro é tarefa do SAMU."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 176, I, do CTB classifica como gravíssima a conduta de deixar o condutor envolvido em acidente com vítima de prestar ou providenciar socorro, podendo fazê-lo, com multa multiplicada por cinco e suspensão do direito de dirigir.",
+      "aula": {
+        "titulo": "Omissão de socorro no acidente (art. 176)",
+        "texto": "Deixar de **prestar ou providenciar socorro** à vítima, podendo fazê-lo: **gravíssima**, **multa x5** e **suspensão** do direito de dirigir. Também é **crime** (art. 304).",
+        "exemplos": [],
+        "macete": "Não socorreu: gravíssima x5.",
+        "atencao": "\"Providenciar socorro\" inclui chamar o atendimento de emergência."
+      },
+      "dica": "É uma das infrações mais graves.",
+      "dicaBolso": "Não socorrer vítima de acidente: gravíssima.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 176, I, e 304 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, o exame de aptidão física e mental do condutor será renovado a cada:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 (dez) anos, para condutores com menos de 50 (cinquenta) anos de idade; 5 (cinco) anos, para os com idade igual ou superior a 50 e inferior a 70 anos; e 3 (três) anos, para os com 70 anos ou mais."
+        },
+        {
+          "letra": "B",
+          "texto": "2 anos, para todos os condutores."
+        },
+        {
+          "letra": "C",
+          "texto": "5 anos, para todos os condutores."
+        },
+        {
+          "letra": "D",
+          "texto": "1 ano, para os maiores de 60 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "20 anos, para os menores de 50 anos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 147, § 2º, do CTB, com a redação da Lei 14.071/2020, prevê a renovação do exame de aptidão física e mental a cada 10 anos (menos de 50 anos), 5 anos (de 50 a menos de 70) e 3 anos (70 ou mais).",
+      "aula": {
+        "titulo": "Renovação do exame médico (art. 147)",
+        "texto": "Renovação do exame: **menos de 50 anos: 10 anos**; **50 a 69: 5 anos**; **70 ou mais: 3 anos**.",
+        "exemplos": [],
+        "macete": "10-5-3, conforme a idade aumenta.",
+        "atencao": "O médico pode reduzir o prazo se houver indício de deficiência física ou mental."
+      },
+      "dica": "Quanto mais velho, menor o prazo.",
+      "dicaBolso": "Exame médico: 10, 5 ou 3 anos, conforme a idade.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 147, § 2º (Lei nº 14.071/2020) (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, a categoria de habilitação exigida para condutor de veículo motorizado cujo peso bruto total não exceda 3.500 kg e cuja lotação não exceda 8 (oito) lugares, excluído o do motorista, é a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A."
+        },
+        {
+          "letra": "B",
+          "texto": "B."
+        },
+        {
+          "letra": "C",
+          "texto": "C."
+        },
+        {
+          "letra": "D",
+          "texto": "D."
+        },
+        {
+          "letra": "E",
+          "texto": "E."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 143 do CTB define: A - veículos de duas ou três rodas; B - até 3.500 kg e até 8 lugares, excluído o motorista; C - transporte de carga acima de 3.500 kg; D - transporte de passageiros com mais de 8 lugares; E - combinação de veículos com unidade acoplada de 6.000 kg ou mais, ou mais de 8 lugares, ou articulados.",
+      "aula": {
+        "titulo": "Categorias de habilitação (art. 143)",
+        "texto": "**A**: moto. **B**: carro (até 3.500 kg e 8 lugares + motorista). **C**: carga acima de 3.500 kg. **D**: passageiros acima de 8 lugares. **E**: combinação de veículos (reboque pesado, articulado).",
+        "exemplos": [],
+        "macete": "A-moto, B-carro, C-caminhão, D-ônibus, E-carreta.",
+        "atencao": "A viatura comum da guarda costuma exigir categoria B."
+      },
+      "dica": "É a categoria do carro de passeio.",
+      "dicaBolso": "Carro até 3.500 kg e 8 lugares: categoria B.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 143 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em direção defensiva, o condutor deve manter uma distância segura do veículo da frente. Uma referência prática difundida pelos órgãos de trânsito para condições normais de pista e tempo é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "manter pelo menos 2 (dois) segundos de distância do veículo da frente, contados a partir de um ponto fixo da via."
+        },
+        {
+          "letra": "B",
+          "texto": "encostar no veículo da frente para evitar que outros entrem na faixa."
+        },
+        {
+          "letra": "C",
+          "texto": "manter 1 metro de distância em qualquer velocidade."
+        },
+        {
+          "letra": "D",
+          "texto": "piscar os faróis para o veículo da frente acelerar."
+        },
+        {
+          "letra": "E",
+          "texto": "manter distância apenas à noite."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Os manuais de direção defensiva dos órgãos de trânsito recomendam a regra dos dois segundos: escolher um ponto fixo na via e contar dois segundos entre a passagem do veículo da frente e a do próprio veículo, aumentando esse tempo em chuva, neblina ou à noite. O CTB, no art. 29, II, exige guardar distância de segurança lateral e frontal.",
+      "aula": {
+        "titulo": "Distância de seguimento",
+        "texto": "Use a **regra dos 2 segundos**: escolha um **ponto fixo** e conte o tempo entre a passagem do veículo da frente e a sua. Em **chuva, neblina ou à noite**, **aumente** essa distância. O CTB exige **distância de segurança** (art. 29, II).",
+        "exemplos": [],
+        "macete": "\"Cinquenta e um, cinquenta e dois\": dois segundos.",
+        "atencao": "Em pista molhada, recomenda-se dobrar o tempo."
+      },
+      "dica": "A referência é de tempo, não de metros fixos.",
+      "dicaBolso": "Distância segura: pelo menos 2 segundos do veículo da frente.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran); Lei nº 9.503/1997 (CTB), art. 29, II (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em direção defensiva, quando o veículo entra em aquaplanagem (perda de aderência dos pneus em pista com lâmina de água), o condutor deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "frear bruscamente e girar o volante."
+        },
+        {
+          "letra": "B",
+          "texto": "acelerar forte para sair da água."
+        },
+        {
+          "letra": "C",
+          "texto": "tirar o pé do acelerador, segurar firme o volante, evitando movimentos bruscos, e não frear bruscamente."
+        },
+        {
+          "letra": "D",
+          "texto": "puxar o freio de mão."
+        },
+        {
+          "letra": "E",
+          "texto": "desligar o motor imediatamente."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "Os manuais de direção defensiva orientam, na aquaplanagem, a tirar o pé do acelerador, segurar firme o volante sem movimentos bruscos e não frear bruscamente, até os pneus recuperarem a aderência. A prevenção é reduzir a velocidade em pista molhada e manter pneus em bom estado.",
+      "aula": {
+        "titulo": "Aquaplanagem",
+        "texto": "Na **aquaplanagem**: **tire o pé do acelerador**, **segure firme o volante**, **sem movimentos bruscos**, e **não freie bruscamente**. Prevenção: **velocidade reduzida** e **pneus em bom estado**.",
+        "exemplos": [],
+        "macete": "Pé fora, mão firme, sem susto.",
+        "atencao": "Frear forte na aquaplanagem pode fazer o veículo rodar."
+      },
+      "dica": "Movimentos bruscos pioram a perda de controle.",
+      "dicaBolso": "Aquaplanagem: solte o acelerador e segure firme o volante.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo os manuais de direção defensiva dos órgãos de trânsito, são condições adversas que o condutor deve observar para evitar acidentes:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "luz, tempo, via, trânsito, veículo e condutor."
+        },
+        {
+          "letra": "B",
+          "texto": "apenas o estado do veículo."
+        },
+        {
+          "letra": "C",
+          "texto": "somente as condições do tempo."
+        },
+        {
+          "letra": "D",
+          "texto": "a marca e a cor do veículo."
+        },
+        {
+          "letra": "E",
+          "texto": "apenas a velocidade máxima da via."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "Os manuais de direção defensiva apontam seis condições adversas: de luz (ofuscamento, penumbra), de tempo (chuva, neblina), de via (buracos, curvas), de trânsito (congestionamento), do veículo (manutenção) e do condutor (sono, álcool, emoção).",
+      "aula": {
+        "titulo": "Condições adversas",
+        "texto": "São seis: **luz**, **tempo**, **via**, **trânsito**, **veículo** e **condutor**. O condutor defensivo **reconhece** essas condições e **adapta** a direção a elas.",
+        "exemplos": [],
+        "macete": "LuTe ViTra VeCo: Luz, Tempo, Via, Trânsito, Veículo, Condutor.",
+        "atencao": "O próprio condutor (cansaço, álcool, emoção) é uma condição adversa."
+      },
+      "dica": "A lista inclui o próprio motorista.",
+      "dicaBolso": "Condições adversas: luz, tempo, via, trânsito, veículo e condutor.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, compete aos órgãos e entidades executivos de trânsito dos Municípios, no âmbito de sua circunscrição:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "expedir a Carteira Nacional de Habilitação."
+        },
+        {
+          "letra": "B",
+          "texto": "executar a fiscalização de trânsito, autuar e aplicar as medidas administrativas cabíveis, por infrações de circulação, estacionamento e parada previstas no CTB, no exercício regular do poder de polícia de trânsito."
+        },
+        {
+          "letra": "C",
+          "texto": "registrar e licenciar veículos, exclusivamente."
+        },
+        {
+          "letra": "D",
+          "texto": "julgar os crimes de trânsito."
+        },
+        {
+          "letra": "E",
+          "texto": "legislar sobre trânsito e transporte."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 24, VI, do CTB atribui aos órgãos executivos de trânsito dos Municípios executar a fiscalização, autuar e aplicar medidas administrativas por infrações de circulação, estacionamento e parada. Expedir a CNH e registrar veículos são atribuições dos órgãos estaduais (Detrans); legislar sobre trânsito é competência privativa da União (CF, art. 22, XI).",
+      "aula": {
+        "titulo": "Competência do Município no trânsito (art. 24)",
+        "texto": "O **Município** (órgão executivo municipal de trânsito) **fiscaliza, autua e aplica medidas** por infrações de **circulação, estacionamento e parada**. **CNH e registro** de veículos: **Detran** (Estado). **Legislar** sobre trânsito: **União**.",
+        "exemplos": [],
+        "macete": "Município cuida da rua: circulação, estacionamento e parada.",
+        "atencao": "A guarda municipal pode atuar no trânsito nos termos do CTB ou por convênio (Lei 13.022/2014, art. 5º, VI)."
+      },
+      "dica": "Pense no que acontece nas ruas da cidade.",
+      "dicaBolso": "Município: fiscaliza circulação, estacionamento e parada.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 24, VI; Constituição Federal, art. 22, XI (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, deixar o condutor de prestar socorro à vítima de acidente de trânsito, quando o condutor estava envolvido no acidente e podia fazê-lo, configura o crime do art. 304, cuja pena é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "detenção, de 6 (seis) meses a 1 (um) ano, ou multa, se o fato não constituir elemento de crime mais grave."
+        },
+        {
+          "letra": "B",
+          "texto": "reclusão, de 4 (quatro) a 8 (oito) anos."
+        },
+        {
+          "letra": "C",
+          "texto": "detenção, de 2 (dois) a 4 (quatro) anos."
+        },
+        {
+          "letra": "D",
+          "texto": "multa, apenas."
+        },
+        {
+          "letra": "E",
+          "texto": "reclusão, de 5 (cinco) a 8 (oito) anos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 304 do CTB pune o condutor envolvido em acidente que deixa de prestar imediato socorro à vítima, ou, não podendo fazê-lo diretamente por justa causa, deixa de solicitar auxílio da autoridade pública, com detenção de 6 meses a 1 ano, ou multa, se o fato não constituir elemento de crime mais grave. Incorre nas mesmas penas mesmo que a omissão seja suprida por terceiros ou que se trate de vítima com morte instantânea ou ferimentos leves.",
+      "aula": {
+        "titulo": "Omissão de socorro no CTB (art. 304)",
+        "texto": "O condutor **envolvido** que **não socorre** a vítima, ou não **pede auxílio** à autoridade quando não pode socorrer: **detenção de 6 meses a 1 ano**, ou multa. Responde **mesmo que outra pessoa socorra** ou a vítima tenha morrido na hora.",
+        "exemplos": [],
+        "macete": "Envolvido e não socorreu: art. 304.",
+        "atencao": "Fugir do local do acidente para escapar da responsabilidade é outro crime (art. 305)."
+      },
+      "dica": "É crime de menor potencial ofensivo.",
+      "dicaBolso": "Omissão de socorro no trânsito: detenção de 6 meses a 1 ano.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 304 e 305 (planalto.gov.br).",
+      "dificuldade": 2
+    }
+  ]
+}

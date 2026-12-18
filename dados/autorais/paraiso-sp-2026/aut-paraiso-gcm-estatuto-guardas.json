@@ -1,0 +1,961 @@
+{
+  "assunto": "aut-paraiso-gcm-estatuto-guardas",
+  "nome": "Estatuto Geral das Guardas Municipais (Lei 13.022/2014) e CF, art. 144",
+  "cargos": [
+    13
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "De acordo com a Lei nº 13.022/2014 (Estatuto Geral das Guardas Municipais), as guardas municipais são definidas como instituições de caráter:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "militar, uniformizadas e armadas, subordinadas ao Comando da Polícia Militar do Estado."
+        },
+        {
+          "letra": "B",
+          "texto": "civil, uniformizadas e armadas, com a função de proteção municipal preventiva."
+        },
+        {
+          "letra": "C",
+          "texto": "civil, sem uniforme obrigatório, com a função exclusiva de fiscalizar posturas municipais."
+        },
+        {
+          "letra": "D",
+          "texto": "militar, desarmadas, com a função de polícia judiciária no Município."
+        },
+        {
+          "letra": "E",
+          "texto": "civil, uniformizadas e desarmadas, subordinadas ao Ministério Público."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 2º da Lei 13.022/2014 diz que incumbe às guardas municipais, instituições de caráter civil, uniformizadas e armadas conforme previsto em lei, a função de proteção municipal preventiva, ressalvadas as competências da União, dos Estados e do DF. Elas não são militares e não fazem polícia judiciária.",
+      "aula": {
+        "titulo": "Natureza da guarda municipal",
+        "texto": "A guarda municipal é **civil**, **uniformizada** e **armada** (conforme a lei). Sua função é a **proteção municipal preventiva**. Ela não é militar e não faz o trabalho da polícia civil (investigação).",
+        "exemplos": [],
+        "macete": "Guarda = Civil, Uniformizada, Armada, Preventiva.",
+        "atencao": "Cuidado com \"militar\": o art. 19 proíbe até postos e insígnias iguais aos militares."
+      },
+      "dica": "Lembre-se de que o Estatuto afasta a guarda do modelo militar.",
+      "dicaBolso": "Guarda: civil, uniformizada, armada e preventiva.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 2º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a Lei nº 13.022/2014, são princípios mínimos de atuação das guardas municipais, EXCETO:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "proteção dos direitos humanos fundamentais, do exercício da cidadania e das liberdades públicas."
+        },
+        {
+          "letra": "B",
+          "texto": "preservação da vida, redução do sofrimento e diminuição das perdas."
+        },
+        {
+          "letra": "C",
+          "texto": "patrulhamento preventivo."
+        },
+        {
+          "letra": "D",
+          "texto": "uso progressivo da força."
+        },
+        {
+          "letra": "E",
+          "texto": "uso imediato da força letal como primeira forma de contenção."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 3º lista como princípios mínimos: proteção dos direitos humanos fundamentais, da cidadania e das liberdades públicas; preservação da vida, redução do sofrimento e diminuição das perdas; patrulhamento preventivo; compromisso com a evolução social da comunidade; e uso progressivo da força. Força letal como primeira opção contraria o uso progressivo da força.",
+      "aula": {
+        "titulo": "Princípios mínimos (art. 3º)",
+        "texto": "São cinco: **direitos humanos e cidadania**, **preservação da vida**, **patrulhamento preventivo**, **compromisso com a evolução social da comunidade** e **uso progressivo da força**.",
+        "exemplos": [],
+        "macete": "VIDA, DIREITOS, PREVENÇÃO, COMUNIDADE e FORÇA PROGRESSIVA.",
+        "atencao": "\"Progressivo\" significa começar pelo menor nível de força necessário."
+      },
+      "dica": "Procure a alternativa que contradiz a ideia de força gradual.",
+      "dicaBolso": "Uso progressivo da força é princípio da guarda.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 3º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo a Lei nº 13.022/2014, é competência geral das guardas municipais a proteção de bens, serviços, logradouros públicos municipais e instalações do Município. Para esse fim, consideram-se bens municipais:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas os bens de uso especial, como prédios das secretarias."
+        },
+        {
+          "letra": "B",
+          "texto": "apenas os bens de uso comum do povo, como praças e ruas."
+        },
+        {
+          "letra": "C",
+          "texto": "os bens de uso comum, os de uso especial e os dominiais."
+        },
+        {
+          "letra": "D",
+          "texto": "somente os bens tombados pelo patrimônio histórico."
+        },
+        {
+          "letra": "E",
+          "texto": "os bens particulares localizados no perímetro urbano."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 4º, parágrafo único, diz que os bens mencionados no caput abrangem os de uso comum, os de uso especial e os dominiais. Bens particulares não são objeto dessa competência geral.",
+      "aula": {
+        "titulo": "Competência geral (art. 4º)",
+        "texto": "A guarda protege **bens, serviços, logradouros públicos e instalações do Município**. Os bens incluem as três espécies: **uso comum** (praça), **uso especial** (escola, posto de saúde) e **dominiais** (terreno do Município sem destinação).",
+        "exemplos": [],
+        "macete": "Comum, especial e dominial: os três entram.",
+        "atencao": "A lei não restringe a proteção a um só tipo de bem público."
+      },
+      "dica": "Pense nas três categorias de bens públicos do Direito Administrativo.",
+      "dicaBolso": "Bens municipais: uso comum, especial e dominiais.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 4º e parágrafo único (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o art. 5º da Lei nº 13.022/2014, é competência específica das guardas municipais, respeitadas as competências dos órgãos federais e estaduais:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "presidir inquérito policial para apurar crimes ocorridos em prédios municipais."
+        },
+        {
+          "letra": "B",
+          "texto": "exercer as competências de trânsito que lhes forem conferidas, nas vias e logradouros municipais, nos termos do Código de Trânsito Brasileiro, ou de forma concorrente, mediante convênio."
+        },
+        {
+          "letra": "C",
+          "texto": "expedir mandados de busca e apreensão em situações de urgência."
+        },
+        {
+          "letra": "D",
+          "texto": "julgar recursos de multas aplicadas pela Polícia Rodoviária Federal."
+        },
+        {
+          "letra": "E",
+          "texto": "substituir a Polícia Militar no policiamento ostensivo estadual, independentemente de convênio."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º, VI, prevê exercer as competências de trânsito conferidas nas vias e logradouros municipais, nos termos do CTB, ou de forma concorrente, mediante convênio com órgão de trânsito estadual ou municipal. Inquérito é atribuição da polícia judiciária; mandado é ato do juiz.",
+      "aula": {
+        "titulo": "Competências específicas: trânsito",
+        "texto": "A guarda pode atuar no **trânsito municipal**, nos termos do **CTB** ou por **convênio**. Ela **não** preside inquérito nem expede mandados.",
+        "exemplos": [],
+        "macete": "Trânsito sim (CTB ou convênio); inquérito não.",
+        "atencao": "Mandado de busca é sempre ordem judicial."
+      },
+      "dica": "Elimine as alternativas que são de delegado ou de juiz.",
+      "dicaBolso": "Guarda atua no trânsito municipal: CTB ou convênio.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 5º, VI (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Durante uma ronda, um guarda municipal flagra um indivíduo furtando fios de cobre de um prédio público municipal. De acordo com a Lei nº 13.022/2014, cabe à guarda municipal, nessa situação:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "encaminhar ao delegado de polícia, diante de flagrante delito, o autor da infração, preservando o local do crime, quando possível e sempre que necessário."
+        },
+        {
+          "letra": "B",
+          "texto": "liberar o autor após apreender o material, pois a guarda não pode efetuar prisão."
+        },
+        {
+          "letra": "C",
+          "texto": "lavrar o auto de prisão em flagrante e decidir sobre a fiança."
+        },
+        {
+          "letra": "D",
+          "texto": "conduzir o autor diretamente ao juiz para audiência de custódia, dispensando a autoridade policial."
+        },
+        {
+          "letra": "E",
+          "texto": "aplicar ao autor multa administrativa e encerrar a ocorrência."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 5º, XIV, dá à guarda a competência de encaminhar ao delegado de polícia, diante de flagrante delito, o autor da infração, preservando o local do crime, quando possível e sempre que necessário. Quem lavra o auto de flagrante é a autoridade policial.",
+      "aula": {
+        "titulo": "Flagrante e preservação do local",
+        "texto": "Diante de **flagrante**, a guarda **encaminha o autor ao delegado** e **preserva o local do crime** quando possível. A lavratura do auto e a fiança ficam com a autoridade policial.",
+        "exemplos": [],
+        "macete": "Prende, leva ao delegado e preserva o local.",
+        "atencao": "Pelo CPP, qualquer pessoa pode prender em flagrante; a guarda, como agente público, tem esse dever de agir."
+      },
+      "dica": "Pense em quem lavra o auto de prisão em flagrante.",
+      "dicaBolso": "Flagrante: autor ao delegado e local preservado.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 5º, XIV (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A Lei nº 13.022/2014 estabelece que a guarda municipal é subordinada:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ao Secretário de Segurança Pública do Estado."
+        },
+        {
+          "letra": "B",
+          "texto": "ao Comandante-Geral da Polícia Militar."
+        },
+        {
+          "letra": "C",
+          "texto": "ao chefe do Poder Executivo municipal."
+        },
+        {
+          "letra": "D",
+          "texto": "ao Presidente da Câmara Municipal."
+        },
+        {
+          "letra": "E",
+          "texto": "ao Juiz de Direito da comarca."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 6º, parágrafo único, diz que a guarda municipal é subordinada ao chefe do Poder Executivo municipal, ou seja, ao Prefeito. A criação depende de lei municipal (art. 6º, caput).",
+      "aula": {
+        "titulo": "Criação e subordinação (art. 6º)",
+        "texto": "O Município pode criar a guarda **por lei**. Ela fica **subordinada ao Prefeito** (chefe do Poder Executivo municipal).",
+        "exemplos": [],
+        "macete": "Guarda municipal responde ao Prefeito.",
+        "atencao": "A Câmara faz a lei de criação, mas a guarda não se subordina a ela."
+      },
+      "dica": "A guarda é órgão do Executivo do Município.",
+      "dicaBolso": "Guarda: criada por lei e subordinada ao Prefeito.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 6º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo a Lei nº 13.022/2014, o efetivo da guarda municipal em Municípios com até 50.000 (cinquenta mil) habitantes não pode exceder:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,2% (dois décimos por cento) da população."
+        },
+        {
+          "letra": "B",
+          "texto": "0,3% (três décimos por cento) da população."
+        },
+        {
+          "letra": "C",
+          "texto": "0,4% (quatro décimos por cento) da população."
+        },
+        {
+          "letra": "D",
+          "texto": "0,5% (cinco décimos por cento) da população."
+        },
+        {
+          "letra": "E",
+          "texto": "1% (um por cento) da população."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 7º, I, fixa o limite de 0,4% da população para Municípios com até 50.000 habitantes. O inciso II fixa 0,3% para os de mais de 50.000 e menos de 500.000, e o inciso III, 0,2% para os de mais de 500.000.",
+      "aula": {
+        "titulo": "Limite de efetivo (art. 7º)",
+        "texto": "Quanto **menor** o Município, **maior** o percentual: **0,4%** até 50 mil; **0,3%** de 50 mil a 500 mil; **0,2%** acima de 500 mil habitantes.",
+        "exemplos": [],
+        "macete": "4-3-2: pequeno, médio, grande.",
+        "atencao": "Se a população diminuir, o efetivo existente é preservado (art. 7º, parágrafo único)."
+      },
+      "dica": "O percentual diminui conforme a população cresce.",
+      "dicaBolso": "Até 50 mil habitantes: efetivo de até 0,4%.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 7º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sobre a investidura no cargo de guarda municipal, a Lei nº 13.022/2014 exige, entre outros requisitos básicos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "idade mínima de 21 anos e curso superior completo."
+        },
+        {
+          "letra": "B",
+          "texto": "nacionalidade brasileira, nível médio completo de escolaridade e idade mínima de 18 anos."
+        },
+        {
+          "letra": "C",
+          "texto": "carteira de habilitação na categoria D e idade mínima de 25 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "experiência prévia em força militar e nível fundamental completo."
+        },
+        {
+          "letra": "E",
+          "texto": "residência no Município há pelo menos 5 anos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 10 exige: nacionalidade brasileira; gozo dos direitos políticos; quitação com as obrigações militares e eleitorais; nível médio completo; idade mínima de 18 anos; aptidão física, mental e psicológica; e idoneidade moral comprovada por investigação social e certidões. Lei municipal pode criar outros requisitos.",
+      "aula": {
+        "titulo": "Requisitos de investidura (art. 10)",
+        "texto": "**Brasileiro**, **direitos políticos**, **quite com obrigações militares e eleitorais**, **ensino médio**, **18 anos**, **aptidão física, mental e psicológica** e **idoneidade moral**. A lei municipal pode acrescentar outros.",
+        "exemplos": [],
+        "macete": "Médio e 18 anos: os dois números do art. 10.",
+        "atencao": "Requisitos extras (como CNH) só valem se previstos em lei municipal e no edital."
+      },
+      "dica": "O Estatuto Geral pede escolaridade de nível médio.",
+      "dicaBolso": "Investidura: brasileiro, nível médio, 18 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 10 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com a Lei nº 13.022/2014, o controle interno das guardas municipais é exercido por corregedoria própria, obrigatória:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas nas guardas das capitais dos Estados."
+        },
+        {
+          "letra": "B",
+          "texto": "nas guardas com efetivo superior a 50 servidores e em todas as que utilizam arma de fogo."
+        },
+        {
+          "letra": "C",
+          "texto": "somente nas guardas com mais de 500 servidores."
+        },
+        {
+          "letra": "D",
+          "texto": "em nenhuma guarda, pois o controle é feito pela Polícia Militar."
+        },
+        {
+          "letra": "E",
+          "texto": "apenas quando o Ministério Público requisitar."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 13, I, prevê o controle interno por corregedoria própria, para as guardas com efetivo superior a 50 servidores e em todas as que utilizam arma de fogo. O inciso II prevê o controle externo por ouvidoria, independente da direção da guarda.",
+      "aula": {
+        "titulo": "Controle interno e externo (art. 13)",
+        "texto": "**Interno**: **corregedoria** própria, obrigatória se o efetivo passar de **50** ou se a guarda usar **arma de fogo**. **Externo**: **ouvidoria** independente, que recebe reclamações e sugestões.",
+        "exemplos": [],
+        "macete": "Corregedoria dentro; ouvidoria fora.",
+        "atencao": "Corregedor e ouvidor só perdem o cargo por decisão da maioria absoluta da Câmara, fundada em causas previstas em lei."
+      },
+      "dica": "Lembre do número 50 e da arma de fogo.",
+      "dicaBolso": "Corregedoria: efetivo acima de 50 ou uso de arma.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 13 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme a Lei nº 13.022/2014, o controle externo das guardas municipais será exercido por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ouvidoria, independente em relação à direção da respectiva guarda."
+        },
+        {
+          "letra": "B",
+          "texto": "corregedoria vinculada ao comandante da guarda."
+        },
+        {
+          "letra": "C",
+          "texto": "comissão formada por oficiais da Polícia Militar."
+        },
+        {
+          "letra": "D",
+          "texto": "Tribunal de Justiça do Estado."
+        },
+        {
+          "letra": "E",
+          "texto": "conselho de pais e mestres das escolas municipais."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 13, II, diz que o controle externo é feito por ouvidoria, independente em relação à direção da guarda, qualificada para receber, examinar e encaminhar reclamações, sugestões, elogios e denúncias, e propor medidas.",
+      "aula": {
+        "titulo": "Ouvidoria",
+        "texto": "A **ouvidoria** faz o **controle externo**. Ela é **independente da direção** da guarda e recebe **reclamações, sugestões, elogios e denúncias** da população.",
+        "exemplos": [],
+        "macete": "Ouvidoria ouve o cidadão.",
+        "atencao": "A corregedoria é o controle interno, não o externo."
+      },
+      "dica": "Qual órgão ouve a população?",
+      "dicaBolso": "Controle externo: ouvidoria independente.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 13, II (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre o regime disciplinar das guardas municipais, a Lei nº 13.022/2014 determina que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aplica-se o regulamento disciplinar do Exército."
+        },
+        {
+          "letra": "B",
+          "texto": "aplica-se o regulamento disciplinar da Polícia Militar do respectivo Estado."
+        },
+        {
+          "letra": "C",
+          "texto": "as guardas terão código de conduta próprio, conforme dispuser lei municipal, e não podem ficar sujeitas a regulamentos disciplinares de natureza militar."
+        },
+        {
+          "letra": "D",
+          "texto": "não há regime disciplinar, apenas avaliação de desempenho."
+        },
+        {
+          "letra": "E",
+          "texto": "o regime disciplinar será definido por decreto do Governador."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 14 diz que, para efeito do disposto no art. 13, as guardas terão código de conduta próprio, conforme dispuser lei municipal; o parágrafo único veda a sujeição a regulamentos disciplinares de natureza militar.",
+      "aula": {
+        "titulo": "Código de conduta (art. 14)",
+        "texto": "Cada guarda tem **código de conduta próprio**, criado por **lei municipal**. É **proibido** aplicar regulamento disciplinar **militar**.",
+        "exemplos": [],
+        "macete": "Conduta própria, nunca militar.",
+        "atencao": "O tema \"não militar\" aparece também nos postos e insígnias (art. 19)."
+      },
+      "dica": "Lembre que a guarda é instituição civil.",
+      "dicaBolso": "Disciplina da guarda: código próprio, nunca militar.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 14 e parágrafo único (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com a Lei nº 13.022/2014, os cargos em comissão das guardas municipais deverão ser providos por membros efetivos do quadro de carreira do órgão. Nos primeiros 4 (quatro) anos de funcionamento, porém, a guarda poderá ser dirigida por:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "qualquer servidor comissionado, sem exigência alguma."
+        },
+        {
+          "letra": "B",
+          "texto": "profissional estranho a seus quadros, preferencialmente com experiência ou formação na área de segurança ou defesa social."
+        },
+        {
+          "letra": "C",
+          "texto": "oficial da ativa das Forças Armadas, obrigatoriamente."
+        },
+        {
+          "letra": "D",
+          "texto": "vereador indicado pela Câmara Municipal."
+        },
+        {
+          "letra": "E",
+          "texto": "delegado de polícia cedido pelo Estado, obrigatoriamente."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 15, § 1º, admite, nos primeiros 4 anos de funcionamento, que a guarda seja dirigida por profissional estranho a seus quadros, preferencialmente com experiência ou formação na área de segurança ou defesa social. Depois, os cargos em comissão são de membros efetivos da carreira.",
+      "aula": {
+        "titulo": "Direção da guarda (art. 15)",
+        "texto": "Cargo em comissão da guarda: **membro efetivo da carreira**. Exceção: nos **primeiros 4 anos**, pode dirigir a guarda **alguém de fora**, de preferência com experiência em **segurança ou defesa social**.",
+        "exemplos": [],
+        "macete": "4 anos de exceção para direção externa.",
+        "atencao": "A lei também manda reservar percentual mínimo de vagas para mulheres (art. 15, § 2º)."
+      },
+      "dica": "A exceção é temporária e prefere quem entende de segurança.",
+      "dicaBolso": "Primeiros 4 anos: direção pode vir de fora.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 15, § 1º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme a Lei nº 13.022/2014, aos guardas municipais é autorizado o porte de arma de fogo, conforme previsto em lei. Esse direito será suspenso:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sempre que o guarda estiver de férias."
+        },
+        {
+          "letra": "B",
+          "texto": "em razão de restrição médica, decisão judicial ou justificativa da adoção da medida pelo respectivo dirigente."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas por decisão do Comandante da Polícia Militar."
+        },
+        {
+          "letra": "D",
+          "texto": "somente após condenação criminal transitada em julgado."
+        },
+        {
+          "letra": "E",
+          "texto": "automaticamente a cada mudança de prefeito."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 16, parágrafo único, diz que se suspende o direito ao porte de arma de fogo em razão de restrição médica, decisão judicial ou justificativa da adoção da medida pelo respectivo dirigente.",
+      "aula": {
+        "titulo": "Porte de arma e suspensão (art. 16)",
+        "texto": "O guarda pode ter **porte de arma** conforme a lei. O porte é **suspenso** por: **restrição médica**, **decisão judicial** ou **decisão justificada do dirigente** da guarda.",
+        "exemplos": [],
+        "macete": "Médico, juiz ou chefe: as três causas de suspensão.",
+        "atencao": "Não é preciso condenação definitiva para a suspensão."
+      },
+      "dica": "São três hipóteses, uma delas ligada à saúde.",
+      "dicaBolso": "Porte suspenso: restrição médica, juiz ou dirigente.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 16, parágrafo único (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A Lei nº 13.022/2014 assegura ao guarda municipal, quando sujeito à prisão antes de condenação definitiva:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o direito de responder ao processo sempre em liberdade."
+        },
+        {
+          "letra": "B",
+          "texto": "o recolhimento à cela, isoladamente dos demais presos."
+        },
+        {
+          "letra": "C",
+          "texto": "a prisão domiciliar obrigatória."
+        },
+        {
+          "letra": "D",
+          "texto": "a prisão em quartel do Exército."
+        },
+        {
+          "letra": "E",
+          "texto": "o afastamento do processo penal comum."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 18 assegura ao guarda municipal o recolhimento à cela, isoladamente dos demais presos, quando sujeito à prisão antes de condenação definitiva. É uma garantia de segurança do próprio servidor.",
+      "aula": {
+        "titulo": "Prisão do guarda antes da condenação (art. 18)",
+        "texto": "Antes da condenação definitiva, o guarda preso fica em **cela separada** dos demais presos. O motivo é a **segurança** de quem atua contra o crime.",
+        "exemplos": [],
+        "macete": "Guarda preso: cela isolada.",
+        "atencao": "Não é prisão domiciliar nem garantia de liberdade."
+      },
+      "dica": "A garantia protege o guarda dos outros presos.",
+      "dicaBolso": "Prisão provisória: cela isolada dos demais.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 18 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme a Lei nº 13.022/2014, a estrutura hierárquica da guarda municipal não pode utilizar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "denominação idêntica à das forças militares quanto aos postos e graduações, títulos, uniformes, distintivos e condecorações."
+        },
+        {
+          "letra": "B",
+          "texto": "uniforme de qualquer cor."
+        },
+        {
+          "letra": "C",
+          "texto": "distintivos com o brasão do Município."
+        },
+        {
+          "letra": "D",
+          "texto": "qualquer forma de hierarquia entre os servidores."
+        },
+        {
+          "letra": "E",
+          "texto": "viaturas com identificação da guarda."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 19 diz que a estrutura hierárquica da guarda não pode utilizar denominação idêntica à das forças militares quanto aos postos e graduações, títulos, uniformes, distintivos e condecorações. A guarda pode ter hierarquia, mas sem copiar a militar.",
+      "aula": {
+        "titulo": "Hierarquia sem padrão militar (art. 19)",
+        "texto": "A guarda pode ter **hierarquia**, mas **não** pode usar **postos, graduações, títulos, uniformes, distintivos e condecorações idênticos aos militares**.",
+        "exemplos": [],
+        "macete": "Hierarquia sim; patente militar não.",
+        "atencao": "A proibição é de denominação \"idêntica\"; ter hierarquia é permitido."
+      },
+      "dica": "A guarda é civil e não deve se confundir com militares.",
+      "dicaBolso": "Guarda não copia postos e insígnias militares.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 19 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sobre a possibilidade de Municípios vizinhos compartilharem a guarda municipal, a Lei nº 13.022/2014 prevê que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é proibido qualquer compartilhamento."
+        },
+        {
+          "letra": "B",
+          "texto": "os Municípios limítrofes podem, mediante consórcio público, utilizar reciprocamente os serviços da guarda municipal de maneira compartilhada."
+        },
+        {
+          "letra": "C",
+          "texto": "o compartilhamento depende de autorização do Senado Federal."
+        },
+        {
+          "letra": "D",
+          "texto": "o Estado pode requisitar a guarda municipal a qualquer tempo, sem acordo."
+        },
+        {
+          "letra": "E",
+          "texto": "somente capitais podem compartilhar suas guardas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 8º permite que Municípios limítrofes, mediante consórcio público, utilizem reciprocamente os serviços da guarda municipal de maneira compartilhada.",
+      "aula": {
+        "titulo": "Consórcio entre Municípios (art. 8º)",
+        "texto": "Municípios **vizinhos (limítrofes)** podem usar a guarda **de forma compartilhada**, por meio de **consórcio público**.",
+        "exemplos": [],
+        "macete": "Vizinho + consórcio = guarda compartilhada.",
+        "atencao": "O instrumento é o consórcio público, não uma simples requisição."
+      },
+      "dica": "Pense no instrumento de cooperação entre entes federados.",
+      "dicaBolso": "Municípios limítrofes: guarda compartilhada por consórcio.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 8º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Sobre a carreira de guarda municipal, a Lei nº 13.022/2014 estabelece que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o cargo é de livre nomeação e exoneração pelo Prefeito."
+        },
+        {
+          "letra": "B",
+          "texto": "o cargo de guarda municipal tem carreira única e plano de cargos e salários, conforme lei municipal, e é provido por concurso público."
+        },
+        {
+          "letra": "C",
+          "texto": "os guardas são contratados por empresa terceirizada."
+        },
+        {
+          "letra": "D",
+          "texto": "a carreira é regida pelo Estatuto dos Militares."
+        },
+        {
+          "letra": "E",
+          "texto": "o guarda é empregado público regido sempre pela CLT, sem concurso."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 9º diz que a guarda é formada por servidores públicos integrantes de carreira única e plano de cargos e salários, conforme lei municipal. Por ser cargo público efetivo, o ingresso exige concurso público (CF, art. 37, II).",
+      "aula": {
+        "titulo": "Carreira única (art. 9º)",
+        "texto": "Guardas são **servidores públicos** de **carreira única**, com **plano de cargos e salários** fixado em **lei municipal**. O ingresso é por **concurso público**.",
+        "exemplos": [],
+        "macete": "Carreira única, plano em lei municipal.",
+        "atencao": "Terceirização e livre nomeação não cabem para o cargo efetivo."
+      },
+      "dica": "Pense em como se entra num cargo efetivo.",
+      "dicaBolso": "Guarda: carreira única, plano em lei municipal.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 9º; Constituição Federal, art. 37, II (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo a Lei nº 13.022/2014, o exercício das atribuições dos cargos da guarda municipal requer capacitação específica. Sobre o tema, é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a capacitação é opcional e depende da vontade do servidor."
+        },
+        {
+          "letra": "B",
+          "texto": "a capacitação deve ter matriz curricular compatível com suas atividades, podendo ser adaptada a matriz curricular nacional da Secretaria Nacional de Segurança Pública (Senasp)."
+        },
+        {
+          "letra": "C",
+          "texto": "a formação deve ser feita obrigatoriamente na academia da Polícia Militar."
+        },
+        {
+          "letra": "D",
+          "texto": "a formação é feita apenas após 10 anos de serviço."
+        },
+        {
+          "letra": "E",
+          "texto": "a capacitação é proibida em órgãos de formação municipais."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 11 exige capacitação específica, com matriz curricular compatível com as atividades, e permite adaptar a matriz curricular nacional da Senasp. O art. 12 permite órgãos de formação próprios ou consorciados, e veda que o órgão estadual centralizado seja o mesmo destinado à formação de militares.",
+      "aula": {
+        "titulo": "Formação do guarda (arts. 11 e 12)",
+        "texto": "A **capacitação é obrigatória** e segue **matriz curricular** compatível com as atividades. Pode-se adaptar a **matriz nacional da Senasp**. O Município pode criar **órgão de formação próprio** ou em **consórcio**.",
+        "exemplos": [],
+        "macete": "Formação específica, inspirada na Senasp, nunca na escola militar.",
+        "atencao": "O órgão de formação não pode ser o mesmo usado para formar militares."
+      },
+      "dica": "A lei cita um órgão federal ligado à segurança pública.",
+      "dicaBolso": "Formação: matriz compatível, pode usar a da Senasp.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, arts. 11 e 12 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme a Lei nº 13.022/2014, é competência específica da guarda municipal, entre outras:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "atuar, preventiva e permanentemente, no território do Município, para a proteção sistêmica da população que utiliza os bens, serviços e instalações municipais."
+        },
+        {
+          "letra": "B",
+          "texto": "realizar a investigação de homicídios ocorridos no Município."
+        },
+        {
+          "letra": "C",
+          "texto": "julgar infrações disciplinares de servidores estaduais."
+        },
+        {
+          "letra": "D",
+          "texto": "executar penas privativas de liberdade em presídio municipal."
+        },
+        {
+          "letra": "E",
+          "texto": "realizar escutas telefônicas sem ordem judicial."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 5º, III, prevê atuar, preventiva e permanentemente, no território do Município, para a proteção sistêmica da população que utiliza os bens, serviços e instalações municipais. As demais alternativas tratam de atribuições de outros órgãos ou de condutas ilegais.",
+      "aula": {
+        "titulo": "Proteção sistêmica da população",
+        "texto": "A guarda atua de forma **preventiva e permanente** para proteger a **população que usa os bens, serviços e instalações do Município**. Investigação criminal e execução penal não são tarefas dela.",
+        "exemplos": [],
+        "macete": "Prevenção permanente no território municipal.",
+        "atencao": "Escuta telefônica sempre depende de ordem judicial."
+      },
+      "dica": "Escolha a atribuição preventiva e ligada ao patrimônio municipal.",
+      "dicaBolso": "Guarda: proteção preventiva e permanente da população.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 5º, III (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em um grande evento cultural promovido pela Prefeitura, a guarda municipal atua na segurança do público. Essa atuação está de acordo com a Lei nº 13.022/2014, que prevê como competência específica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "auxiliar na segurança de grandes eventos e na proteção de autoridades e dignatários."
+        },
+        {
+          "letra": "B",
+          "texto": "cobrar ingressos e fiscalizar bilheteria."
+        },
+        {
+          "letra": "C",
+          "texto": "realizar o policiamento ostensivo exclusivo, afastando a Polícia Militar."
+        },
+        {
+          "letra": "D",
+          "texto": "decidir pelo cancelamento do evento em caso de chuva."
+        },
+        {
+          "letra": "E",
+          "texto": "emitir alvará de funcionamento do evento."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 5º, XVI, prevê auxiliar na segurança de grandes eventos e na proteção de autoridades e dignatários. A atuação é de auxílio e não exclui os demais órgãos de segurança.",
+      "aula": {
+        "titulo": "Grandes eventos",
+        "texto": "A guarda **auxilia** na **segurança de grandes eventos** e na **proteção de autoridades e dignatários**. É apoio, sem afastar a Polícia Militar.",
+        "exemplos": [],
+        "macete": "Evento grande: guarda auxilia.",
+        "atencao": "O verbo da lei é \"auxiliar\"."
+      },
+      "dica": "Procure o verbo que indica apoio.",
+      "dicaBolso": "Guarda auxilia na segurança de grandes eventos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 5º, XVI (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a Lei nº 13.022/2014, no exercício de suas competências, a guarda municipal poderá colaborar ou atuar conjuntamente com órgãos de segurança pública da União, dos Estados e do Distrito Federal. Nos casos de ocorrências de emergência, ou quando atuar em flagrante delito, e chegarem ao local os órgãos policiais federais ou estaduais, a guarda deverá:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "abandonar imediatamente o local."
+        },
+        {
+          "letra": "B",
+          "texto": "prestar todo o apoio à continuidade do atendimento."
+        },
+        {
+          "letra": "C",
+          "texto": "assumir o comando da ocorrência."
+        },
+        {
+          "letra": "D",
+          "texto": "impedir a entrada dos policiais até a chegada do Prefeito."
+        },
+        {
+          "letra": "E",
+          "texto": "encerrar a ocorrência sem registro."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 5º, parágrafo único, diz que, no exercício de suas competências, a guarda pode atuar com outros órgãos e que, comparecendo ao local os órgãos de segurança pública federais ou estaduais, deverá prestar todo o apoio à continuidade do atendimento.",
+      "aula": {
+        "titulo": "Apoio aos outros órgãos",
+        "texto": "Se a **polícia federal ou estadual** chega à ocorrência atendida pela guarda, a guarda **presta todo o apoio à continuidade do atendimento**.",
+        "exemplos": [],
+        "macete": "Chegou a polícia: guarda apoia.",
+        "atencao": "A guarda não abandona a ocorrência nem disputa o comando."
+      },
+      "dica": "A lei prioriza a cooperação entre os órgãos.",
+      "dicaBolso": "Polícia chegou: guarda apoia a continuidade.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.022/2014, art. 5º, parágrafo único (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A Constituição Federal de 1988, no art. 144, § 8º, dispõe que os Municípios poderão constituir guardas municipais destinadas:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "à apuração de infrações penais, exceto as militares."
+        },
+        {
+          "letra": "B",
+          "texto": "à proteção de seus bens, serviços e instalações, conforme dispuser a lei."
+        },
+        {
+          "letra": "C",
+          "texto": "ao policiamento ostensivo das rodovias federais."
+        },
+        {
+          "letra": "D",
+          "texto": "à execução das atividades de defesa civil em todo o Estado."
+        },
+        {
+          "letra": "E",
+          "texto": "ao controle de fronteiras."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 144, § 8º, da CF diz que os Municípios poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei. A lei que regula o tema é a 13.022/2014. Apurar infrações penais é da polícia civil (§ 4º).",
+      "aula": {
+        "titulo": "Guarda municipal na Constituição",
+        "texto": "Pela **CF, art. 144, § 8º**, a guarda municipal é **facultativa** (\"poderão\") e protege **bens, serviços e instalações** do Município, conforme a lei.",
+        "exemplos": [],
+        "macete": "\"Poderão\": criar a guarda é opção do Município.",
+        "atencao": "Investigação criminal é da polícia civil, e não da guarda."
+      },
+      "dica": "Releia a ideia de proteção do patrimônio municipal.",
+      "dicaBolso": "CF, 144, § 8º: guarda protege bens, serviços e instalações.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 144, § 8º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o art. 144 da Constituição Federal, às polícias civis, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o policiamento ostensivo e a preservação da ordem pública."
+        },
+        {
+          "letra": "B",
+          "texto": "as funções de polícia judiciária e a apuração de infrações penais, exceto as militares."
+        },
+        {
+          "letra": "C",
+          "texto": "a execução de atividades de defesa civil."
+        },
+        {
+          "letra": "D",
+          "texto": "o patrulhamento ostensivo das rodovias federais."
+        },
+        {
+          "letra": "E",
+          "texto": "a proteção dos bens, serviços e instalações municipais."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 144, § 4º, da CF atribui às polícias civis, dirigidas por delegados de carreira, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares. Policiamento ostensivo e preservação da ordem pública são das polícias militares (§ 5º).",
+      "aula": {
+        "titulo": "Polícia civil e polícia militar",
+        "texto": "**Polícia civil**: **polícia judiciária** e **apuração de infrações penais** (menos as militares). **Polícia militar**: **policiamento ostensivo** e **preservação da ordem pública**. **Bombeiros militares**: **defesa civil**, além de outras atribuições.",
+        "exemplos": [],
+        "macete": "Civil investiga; militar patrulha.",
+        "atencao": "A guarda municipal não faz polícia judiciária."
+      },
+      "dica": "Quem é dirigido por delegados investiga.",
+      "dicaBolso": "Polícia civil: polícia judiciária e investigação.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 144, §§ 4º e 5º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com a Constituição Federal, art. 144, § 10, a segurança viária, exercida para a preservação da ordem pública e da incolumidade das pessoas e do seu patrimônio nas vias públicas, compreende:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas a fiscalização por radares."
+        },
+        {
+          "letra": "B",
+          "texto": "a educação, a engenharia e a fiscalização de trânsito, além de outras atividades previstas em lei."
+        },
+        {
+          "letra": "C",
+          "texto": "somente a aplicação de multas pela Polícia Rodoviária Federal."
+        },
+        {
+          "letra": "D",
+          "texto": "a construção de rodovias pela União, exclusivamente."
+        },
+        {
+          "letra": "E",
+          "texto": "o julgamento de crimes de trânsito."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O § 10 do art. 144, incluído pela EC 82/2014, diz que a segurança viária compreende a educação, a engenharia e a fiscalização de trânsito, além de outras atividades previstas em lei, e compete, no âmbito dos Estados, do DF e dos Municípios, aos respectivos órgãos ou entidades executivos e seus agentes de trânsito, estruturados em carreira.",
+      "aula": {
+        "titulo": "Segurança viária (CF, art. 144, § 10)",
+        "texto": "A **segurança viária** abrange **educação, engenharia e fiscalização de trânsito**. Nos Estados, DF e Municípios, cabe aos **órgãos executivos de trânsito** e seus **agentes de trânsito**, estruturados em carreira.",
+        "exemplos": [],
+        "macete": "Segurança viária = Educação + Engenharia + Fiscalização.",
+        "atencao": "Julgar crime de trânsito é tarefa do Judiciário."
+      },
+      "dica": "São três pilares, começando pela educação.",
+      "dicaBolso": "Segurança viária: educação, engenharia e fiscalização.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 144, § 10 (EC 82/2014) (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A Constituição Federal, no caput do art. 144, estabelece que a segurança pública é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dever exclusivo da União, sem participação da sociedade."
+        },
+        {
+          "letra": "B",
+          "texto": "dever do Estado, direito e responsabilidade de todos."
+        },
+        {
+          "letra": "C",
+          "texto": "atribuição exclusiva das Forças Armadas."
+        },
+        {
+          "letra": "D",
+          "texto": "dever apenas dos Municípios."
+        },
+        {
+          "letra": "E",
+          "texto": "direito somente dos cidadãos brasileiros natos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O caput do art. 144 da CF diz que a segurança pública é dever do Estado, direito e responsabilidade de todos. A redação foi ampliada pela EC 142/2026, que incluiu a cooperação federativa, mas manteve essa fórmula.",
+      "aula": {
+        "titulo": "Segurança pública: dever, direito e responsabilidade",
+        "texto": "A segurança pública é **dever do Estado**, **direito e responsabilidade de todos**. Os órgãos de segurança atuam para preservar a **ordem pública** e a **incolumidade das pessoas e do patrimônio**.",
+        "exemplos": [],
+        "macete": "Dever do Estado, direito e responsabilidade de todos.",
+        "atencao": "A sociedade também tem responsabilidade; não é tarefa só do governo."
+      },
+      "dica": "A frase do caput tem três palavras-chave: dever, direito e responsabilidade.",
+      "dicaBolso": "Segurança pública: dever do Estado, responsabilidade de todos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Constituição Federal, art. 144, caput, com redação da EC 142/2026 (planalto.gov.br).",
+      "dificuldade": 1
+    }
+  ]
+}

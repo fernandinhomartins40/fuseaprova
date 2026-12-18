@@ -1,0 +1,543 @@
+{
+  "assunto": "aut-paraiso-gcm-susp-direitos-humanos",
+  "nome": "SUSP (Lei 13.675/2018) e Declaração Universal dos Direitos Humanos",
+  "cargos": [
+    13
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "A Lei nº 13.675/2018 disciplina a organização e o funcionamento dos órgãos responsáveis pela segurança pública. Entre outras medidas, essa lei:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "cria a Política Nacional de Segurança Pública e Defesa Social (PNSPDS) e institui o Sistema Único de Segurança Pública (Susp)."
+        },
+        {
+          "letra": "B",
+          "texto": "institui o Estatuto Geral das Guardas Municipais."
+        },
+        {
+          "letra": "C",
+          "texto": "cria o Código de Trânsito Brasileiro."
+        },
+        {
+          "letra": "D",
+          "texto": "revoga o art. 144 da Constituição Federal."
+        },
+        {
+          "letra": "E",
+          "texto": "extingue as polícias civis."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 1º da Lei 13.675/2018 diz que ela institui o Sistema Único de Segurança Pública (Susp) e cria a Política Nacional de Segurança Pública e Defesa Social (PNSPDS), com a finalidade de preservar a ordem pública e a incolumidade das pessoas e do patrimônio, por meio de atuação conjunta, coordenada, sistêmica e integrada dos órgãos de segurança pública e defesa social.",
+      "aula": {
+        "titulo": "A lei do Susp",
+        "texto": "A **Lei 13.675/2018** cria a **PNSPDS** (Política Nacional de Segurança Pública e Defesa Social) e institui o **Susp** (Sistema Único de Segurança Pública). A ideia é a **atuação integrada** dos órgãos de segurança da União, dos Estados, do DF e dos Municípios.",
+        "exemplos": [],
+        "macete": "Susp é o \"SUS da segurança\": sistema único e integrado.",
+        "atencao": "O Estatuto das Guardas é a Lei 13.022/2014, e não a 13.675/2018."
+      },
+      "dica": "Lembre da sigla Susp.",
+      "dicaBolso": "Lei 13.675/2018: cria a PNSPDS e institui o Susp.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.675/2018, art. 1º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo a Lei nº 13.675/2018, a segurança pública é dever do Estado e responsabilidade de todos, compreendendo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas a União."
+        },
+        {
+          "letra": "B",
+          "texto": "a União, os Estados, o Distrito Federal e os Municípios, no âmbito das competências e atribuições legais de cada um."
+        },
+        {
+          "letra": "C",
+          "texto": "somente os Estados e o Distrito Federal."
+        },
+        {
+          "letra": "D",
+          "texto": "apenas as Forças Armadas."
+        },
+        {
+          "letra": "E",
+          "texto": "somente os Municípios com mais de 500 mil habitantes."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 2º da Lei 13.675/2018 diz que a segurança pública é dever do Estado e responsabilidade de todos, compreendendo a União, os Estados, o Distrito Federal e os Municípios, no âmbito das competências e atribuições legais de cada um.",
+      "aula": {
+        "titulo": "Todos os entes na segurança pública",
+        "texto": "Pela Lei do Susp, a segurança pública envolve **União, Estados, DF e Municípios**, cada um em sua competência. Os Municípios participam, por exemplo, com as **guardas municipais**.",
+        "exemplos": [],
+        "macete": "Os quatro entes da federação participam.",
+        "atencao": "O Município não é mero espectador na segurança pública."
+      },
+      "dica": "A lei inclui todos os entes federados.",
+      "dicaBolso": "Segurança pública: União, Estados, DF e Municípios.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.675/2018, art. 2º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com a Lei nº 13.675/2018, as guardas municipais:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "não integram o Sistema Único de Segurança Pública."
+        },
+        {
+          "letra": "B",
+          "texto": "integram o Susp como integrantes operacionais."
+        },
+        {
+          "letra": "C",
+          "texto": "são o órgão central do Susp."
+        },
+        {
+          "letra": "D",
+          "texto": "substituem as polícias militares no Susp."
+        },
+        {
+          "letra": "E",
+          "texto": "só integram o Susp nas capitais."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 9º da Lei 13.675/2018 lista as guardas municipais entre os integrantes operacionais do Susp, ao lado das polícias federal, rodoviária federal, civis e militares, dos corpos de bombeiros militares, dos órgãos do sistema penitenciário, dos agentes de trânsito, entre outros.",
+      "aula": {
+        "titulo": "Guardas no Susp",
+        "texto": "O Susp tem **integrantes estratégicos** (União, Estados, DF e Municípios, por seus Executivos, e os conselhos de segurança) e **integrantes operacionais** (polícias, bombeiros, **guardas municipais**, sistema penitenciário, agentes de trânsito, institutos de perícia, entre outros).",
+        "exemplos": [],
+        "macete": "Guarda municipal: operacional do Susp.",
+        "atencao": "O órgão central do Susp é federal (Ministério da Justiça e Segurança Pública)."
+      },
+      "dica": "A guarda atua na ponta, na operação.",
+      "dicaBolso": "Guardas municipais: integrantes operacionais do Susp.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.675/2018, art. 9º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "São princípios da Política Nacional de Segurança Pública e Defesa Social (PNSPDS), previstos na Lei nº 13.675/2018, entre outros:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "uso comedido e proporcional da força."
+        },
+        {
+          "letra": "B",
+          "texto": "sigilo absoluto de todas as ações, sem controle social."
+        },
+        {
+          "letra": "C",
+          "texto": "prioridade da repressão sobre a prevenção."
+        },
+        {
+          "letra": "D",
+          "texto": "atuação isolada de cada órgão."
+        },
+        {
+          "letra": "E",
+          "texto": "dispensa de capacitação dos profissionais."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 4º da Lei 13.675/2018 lista princípios como respeito aos direitos fundamentais, proteção dos direitos humanos, eficiência na prevenção e no controle das infrações, participação e controle social, resolução pacífica de conflitos, uso comedido e proporcional da força e proteção, valorização e reconhecimento dos profissionais de segurança pública.",
+      "aula": {
+        "titulo": "Princípios da PNSPDS",
+        "texto": "Entre os princípios: **direitos fundamentais e humanos**, **eficiência na prevenção**, **participação e controle social**, **resolução pacífica de conflitos**, **uso comedido e proporcional da força**, **valorização dos profissionais**.",
+        "exemplos": [],
+        "macete": "Força na medida certa, com controle social.",
+        "atencao": "A lei valoriza a integração e a transparência, não a atuação isolada."
+      },
+      "dica": "Procure o princípio ligado ao uso da força.",
+      "dicaBolso": "PNSPDS: uso comedido e proporcional da força.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.675/2018, art. 4º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A Lei nº 13.675/2018 instituiu um sistema nacional de informações para armazenar, tratar e integrar dados e informações para auxiliar na formulação, implementação, execução, acompanhamento e avaliação das políticas de segurança pública. Esse sistema é o:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Sinarm."
+        },
+        {
+          "letra": "B",
+          "texto": "Sinesp."
+        },
+        {
+          "letra": "C",
+          "texto": "Sisnad."
+        },
+        {
+          "letra": "D",
+          "texto": "Sisnama."
+        },
+        {
+          "letra": "E",
+          "texto": "Siafi."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A Lei 13.675/2018 trata do Sinesp (Sistema Nacional de Informações de Segurança Pública, Prisionais, de Rastreabilidade de Armas e Munições, de Material Genético, de Digitais e de Drogas). Sinarm é o sistema de armas (Lei 10.826/2003); Sisnad, o de drogas (Lei 11.343/2006); Sisnama, o do meio ambiente.",
+      "aula": {
+        "titulo": "Siglas dos sistemas",
+        "texto": "**Sinesp**: informações de segurança pública (Lei 13.675/2018). **Sinarm**: armas (Estatuto do Desarmamento). **Sisnad**: políticas sobre drogas (Lei 11.343/2006). **Sisnama**: meio ambiente (Lei 6.938/1981).",
+        "exemplos": [],
+        "macete": "SinESP = Segurança Pública.",
+        "atencao": "Não confunda Sinesp com Sinarm."
+      },
+      "dica": "A sigla tem \"SP\" de segurança pública.",
+      "dicaBolso": "Sinesp: sistema de informações de segurança pública.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 13.675/2018, arts. 35 e seguintes (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A Declaração Universal dos Direitos Humanos foi adotada e proclamada pela Assembleia Geral das Nações Unidas em:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 de dezembro de 1948."
+        },
+        {
+          "letra": "B",
+          "texto": "5 de outubro de 1988."
+        },
+        {
+          "letra": "C",
+          "texto": "7 de setembro de 1822."
+        },
+        {
+          "letra": "D",
+          "texto": "15 de novembro de 1889."
+        },
+        {
+          "letra": "E",
+          "texto": "1º de janeiro de 1950."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "A Declaração Universal dos Direitos Humanos foi adotada pela Assembleia Geral da ONU por meio da Resolução 217 A (III), em 10 de dezembro de 1948, em Paris. Por isso, 10 de dezembro é o Dia Internacional dos Direitos Humanos. A data de 5/10/1988 é a da Constituição Federal.",
+      "aula": {
+        "titulo": "A Declaração Universal de 1948",
+        "texto": "A **DUDH** foi adotada pela **Assembleia Geral da ONU** em **10 de dezembro de 1948**, em **Paris**, após a Segunda Guerra Mundial. Tem **30 artigos**.",
+        "exemplos": [],
+        "macete": "10/12/1948: dia dos Direitos Humanos.",
+        "atencao": "A DUDH é uma resolução da Assembleia Geral, não um tratado ratificado."
+      },
+      "dica": "Foi logo após a Segunda Guerra Mundial.",
+      "dicaBolso": "DUDH: 10 de dezembro de 1948, ONU.",
+      "fonte": "Autoral (Fuse Aprova). Base: Declaração Universal dos Direitos Humanos, Resolução 217 A (III) da Assembleia Geral da ONU, 1948 (unicef.org/brazil e ohchr.org).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o artigo 1 da Declaração Universal dos Direitos Humanos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "todos os seres humanos nascem livres e iguais em dignidade e em direitos, são dotados de razão e de consciência e devem agir uns para com os outros em espírito de fraternidade."
+        },
+        {
+          "letra": "B",
+          "texto": "os direitos humanos dependem da nacionalidade da pessoa."
+        },
+        {
+          "letra": "C",
+          "texto": "somente os cidadãos de países membros da ONU têm dignidade."
+        },
+        {
+          "letra": "D",
+          "texto": "a liberdade pode ser restringida por motivo de raça."
+        },
+        {
+          "letra": "E",
+          "texto": "os direitos humanos valem apenas em tempo de paz."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O artigo 1 da DUDH diz que todos os seres humanos nascem livres e iguais em dignidade e em direitos, dotados de razão e consciência, e devem agir uns com os outros em espírito de fraternidade. O artigo 2 proíbe distinções de raça, cor, sexo, língua, religião, opinião, origem, riqueza, nascimento ou outra condição.",
+      "aula": {
+        "titulo": "Liberdade, igualdade e fraternidade",
+        "texto": "**Artigo 1**: todos **nascem livres e iguais em dignidade e direitos** e devem agir com **fraternidade**. **Artigo 2**: os direitos valem **sem distinção** de raça, cor, sexo, língua, religião, opinião, origem ou outra condição.",
+        "exemplos": [],
+        "macete": "Livres, iguais e fraternos.",
+        "atencao": "Os direitos humanos são universais: não dependem de nacionalidade."
+      },
+      "dica": "O artigo 1 lembra o lema da Revolução Francesa.",
+      "dicaBolso": "DUDH, art. 1: todos nascem livres e iguais em dignidade e direitos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Declaração Universal dos Direitos Humanos, artigos 1 e 2 (ONU, 1948).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a Declaração Universal dos Direitos Humanos, ninguém será:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "submetido à tortura, nem a tratamento ou castigo cruel, desumano ou degradante."
+        },
+        {
+          "letra": "B",
+          "texto": "obrigado a respeitar as leis do seu país."
+        },
+        {
+          "letra": "C",
+          "texto": "julgado por tribunal independente."
+        },
+        {
+          "letra": "D",
+          "texto": "protegido pela lei contra a discriminação."
+        },
+        {
+          "letra": "E",
+          "texto": "autorizado a deixar o país de origem."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O artigo 5 da DUDH diz que ninguém será submetido à tortura, nem a tratamento ou castigo cruel, desumano ou degradante. A Constituição brasileira traz regra equivalente no art. 5º, III.",
+      "aula": {
+        "titulo": "Proibição da tortura (artigo 5)",
+        "texto": "A DUDH proíbe **tortura** e **tratamento ou castigo cruel, desumano ou degradante**. A CF repete a regra (art. 5º, III), e a Lei 9.455/1997 define os crimes de tortura.",
+        "exemplos": [],
+        "macete": "Tortura: proibida na DUDH, na CF e na lei penal.",
+        "atencao": "Não há exceção para a proibição da tortura."
+      },
+      "dica": "É uma proibição absoluta.",
+      "dicaBolso": "DUDH: ninguém será submetido à tortura.",
+      "fonte": "Autoral (Fuse Aprova). Base: Declaração Universal dos Direitos Humanos, artigo 5; Constituição Federal, art. 5º, III.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo a Declaração Universal dos Direitos Humanos, toda pessoa acusada de um ato delituoso tem o direito de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ser considerada culpada até provar a inocência."
+        },
+        {
+          "letra": "B",
+          "texto": "ser presumida inocente até que a sua culpabilidade fique legalmente provada no decurso de um processo público em que todas as garantias necessárias de defesa lhe sejam asseguradas."
+        },
+        {
+          "letra": "C",
+          "texto": "ser julgada sem direito a defesa."
+        },
+        {
+          "letra": "D",
+          "texto": "ser condenada por ato que não era crime quando foi praticado."
+        },
+        {
+          "letra": "E",
+          "texto": "ser julgada em segredo, sem publicidade."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O artigo 11 da DUDH garante a presunção de inocência até que a culpa seja legalmente provada em processo público com todas as garantias de defesa. O mesmo artigo proíbe a condenação por ação ou omissão que não constituía delito no momento em que foi cometida.",
+      "aula": {
+        "titulo": "Presunção de inocência (artigo 11)",
+        "texto": "A pessoa acusada é **presumida inocente** até a culpa ser **provada legalmente** em **processo público** com **garantias de defesa**. Ninguém é condenado por ato que **não era crime** quando praticado.",
+        "exemplos": [],
+        "macete": "Inocente até prova em contrário.",
+        "atencao": "A CF exige o trânsito em julgado para considerar alguém culpado (art. 5º, LVII)."
+      },
+      "dica": "O ônus da prova é da acusação.",
+      "dicaBolso": "DUDH, art. 11: presunção de inocência.",
+      "fonte": "Autoral (Fuse Aprova). Base: Declaração Universal dos Direitos Humanos, artigo 11 (ONU, 1948).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com a Declaração Universal dos Direitos Humanos, ninguém será arbitrariamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "preso, detido ou exilado."
+        },
+        {
+          "letra": "B",
+          "texto": "protegido pelos tribunais."
+        },
+        {
+          "letra": "C",
+          "texto": "consultado sobre sua religião."
+        },
+        {
+          "letra": "D",
+          "texto": "informado de seus direitos."
+        },
+        {
+          "letra": "E",
+          "texto": "admitido em cargo público."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O artigo 9 da DUDH diz que ninguém será arbitrariamente preso, detido ou exilado. A prisão só é legítima quando prevista em lei e feita conforme o devido processo.",
+      "aula": {
+        "titulo": "Contra a prisão arbitrária (artigo 9)",
+        "texto": "Ninguém será **arbitrariamente preso, detido ou exilado**. Toda prisão precisa de **base legal** e respeito às garantias.",
+        "exemplos": [],
+        "macete": "Prisão sem base legal é arbitrária.",
+        "atencao": "A palavra-chave é \"arbitrariamente\": a prisão legal é admitida."
+      },
+      "dica": "A DUDH proíbe a prisão sem fundamento legal.",
+      "dicaBolso": "DUDH: ninguém será preso arbitrariamente.",
+      "fonte": "Autoral (Fuse Aprova). Base: Declaração Universal dos Direitos Humanos, artigo 9 (ONU, 1948).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme a Declaração Universal dos Direitos Humanos, toda pessoa tem direito à liberdade de reunião e associação pacíficas. Sobre o tema, o documento acrescenta que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "todos são obrigados a se filiar a um partido político."
+        },
+        {
+          "letra": "B",
+          "texto": "ninguém pode ser obrigado a fazer parte de uma associação."
+        },
+        {
+          "letra": "C",
+          "texto": "as associações só podem ter fins religiosos."
+        },
+        {
+          "letra": "D",
+          "texto": "as reuniões dependem sempre de autorização do governo."
+        },
+        {
+          "letra": "E",
+          "texto": "a associação é permitida apenas a cidadãos natos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O artigo 20 da DUDH garante a liberdade de reunião e associação pacíficas e diz que ninguém pode ser obrigado a fazer parte de uma associação. A CF tem regra equivalente no art. 5º, XX.",
+      "aula": {
+        "titulo": "Reunião e associação (artigo 20)",
+        "texto": "Toda pessoa pode **reunir-se** e **associar-se pacificamente**. **Ninguém é obrigado** a fazer parte de uma associação.",
+        "exemplos": [],
+        "macete": "Associar-se é direito, não obrigação.",
+        "atencao": "A CF também diz que ninguém será compelido a associar-se ou a permanecer associado."
+      },
+      "dica": "A liberdade inclui o direito de não participar.",
+      "dicaBolso": "DUDH: ninguém é obrigado a fazer parte de associação.",
+      "fonte": "Autoral (Fuse Aprova). Base: Declaração Universal dos Direitos Humanos, artigo 20; Constituição Federal, art. 5º, XX.",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com a Declaração Universal dos Direitos Humanos, toda pessoa tem direito à vida, à liberdade e à segurança pessoal. Esse direito está previsto no:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "artigo 3."
+        },
+        {
+          "letra": "B",
+          "texto": "artigo 30."
+        },
+        {
+          "letra": "C",
+          "texto": "preâmbulo apenas, sem artigo próprio."
+        },
+        {
+          "letra": "D",
+          "texto": "artigo 25, sobre padrão de vida."
+        },
+        {
+          "letra": "E",
+          "texto": "artigo 26, sobre educação."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O artigo 3 da DUDH diz que toda pessoa tem direito à vida, à liberdade e à segurança pessoal. O artigo 25 trata do padrão de vida (saúde, alimentação, moradia) e o 26, da educação.",
+      "aula": {
+        "titulo": "Vida, liberdade e segurança (artigo 3)",
+        "texto": "**Artigo 3**: **vida, liberdade e segurança pessoal**. **Artigo 25**: **padrão de vida** adequado. **Artigo 26**: **educação**, gratuita ao menos nos graus elementares.",
+        "exemplos": [],
+        "macete": "Artigo 3: os três direitos básicos.",
+        "atencao": "A DUDH tem 30 artigos; o 30 proíbe interpretar a Declaração para destruir os próprios direitos."
+      },
+      "dica": "São três direitos no artigo de número três.",
+      "dicaBolso": "DUDH, art. 3: vida, liberdade e segurança pessoal.",
+      "fonte": "Autoral (Fuse Aprova). Base: Declaração Universal dos Direitos Humanos, artigos 3, 25 e 26 (ONU, 1948).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme a Declaração Universal dos Direitos Humanos, toda pessoa tem o direito de deixar qualquer país, inclusive o próprio, e a este regressar. Esse direito está ligado à liberdade de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "locomoção e residência."
+        },
+        {
+          "letra": "B",
+          "texto": "imprensa."
+        },
+        {
+          "letra": "C",
+          "texto": "culto."
+        },
+        {
+          "letra": "D",
+          "texto": "voto."
+        },
+        {
+          "letra": "E",
+          "texto": "associação sindical."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O artigo 13 da DUDH garante a liberdade de locomoção e residência dentro das fronteiras de cada Estado e o direito de deixar qualquer país, inclusive o próprio, e a ele regressar.",
+      "aula": {
+        "titulo": "Liberdade de locomoção (artigo 13)",
+        "texto": "Toda pessoa pode **circular e escolher residência** dentro do Estado e pode **deixar qualquer país**, inclusive o **próprio**, e **voltar** a ele.",
+        "exemplos": [],
+        "macete": "Ir, vir, sair e voltar.",
+        "atencao": "O direito de asilo, em caso de perseguição, está no artigo 14."
+      },
+      "dica": "O direito envolve sair e voltar.",
+      "dicaBolso": "DUDH, art. 13: locomoção, sair do país e regressar.",
+      "fonte": "Autoral (Fuse Aprova). Base: Declaração Universal dos Direitos Humanos, artigos 13 e 14 (ONU, 1948).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo a Declaração Universal dos Direitos Humanos, no exercício de seus direitos e liberdades, toda pessoa estará sujeita:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a nenhuma limitação, em hipótese alguma."
+        },
+        {
+          "letra": "B",
+          "texto": "apenas às limitações determinadas pela lei, exclusivamente com o fim de assegurar o devido reconhecimento e respeito dos direitos e liberdades de outrem e de satisfazer às justas exigências da moral, da ordem pública e do bem-estar de uma sociedade democrática."
+        },
+        {
+          "letra": "C",
+          "texto": "às limitações impostas livremente por qualquer autoridade."
+        },
+        {
+          "letra": "D",
+          "texto": "às limitações definidas por empresas privadas."
+        },
+        {
+          "letra": "E",
+          "texto": "às limitações impostas pela religião oficial do Estado."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O artigo 29 da DUDH diz que toda pessoa tem deveres para com a comunidade e que, no exercício de seus direitos, estará sujeita apenas às limitações determinadas por lei, para assegurar o respeito aos direitos dos outros e atender às justas exigências da moral, da ordem pública e do bem-estar numa sociedade democrática.",
+      "aula": {
+        "titulo": "Limites dos direitos (artigo 29)",
+        "texto": "Os direitos **não são absolutos**: podem ser limitados **por lei**, para **respeitar os direitos dos outros** e atender à **moral**, à **ordem pública** e ao **bem-estar** de uma sociedade democrática. Toda pessoa tem **deveres** para com a comunidade.",
+        "exemplos": [],
+        "macete": "Direitos com limites legais e deveres com a comunidade.",
+        "atencao": "A limitação exige lei; não pode ser arbitrária."
+      },
+      "dica": "A limitação precisa de base legal e finalidade democrática.",
+      "dicaBolso": "DUDH, art. 29: direitos limitados só por lei.",
+      "fonte": "Autoral (Fuse Aprova). Base: Declaração Universal dos Direitos Humanos, artigo 29 (ONU, 1948).",
+      "dificuldade": 2
+    }
+  ]
+}
