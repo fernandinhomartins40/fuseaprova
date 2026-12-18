@@ -1,0 +1,1062 @@
+{
+  "slug": "lagoa-santa-mg-2026",
+  "pasta": "lagoaSanta2026",
+  "constante": "LAGOA_SANTA",
+  "municipio": "Lagoa Santa",
+  "uf": "MG",
+  "ano": 2026,
+  "camara": false,
+  "banca": "IBGP",
+  "dataProva": "2027-02-21",
+  "cadastroReserva": true,
+  "orgao": "Município de Lagoa Santa",
+  "numero": "Concurso Público, Edital nº 01/2026",
+  "publicacao": "2026-10-02",
+  "regime": "Estatutário.",
+  "validade": "2 anos a contar da homologação, prorrogável uma vez (item 1.6).",
+  "links": [
+    {
+      "titulo": "Página do concurso no IBGP",
+      "url": "https://www.ibgpconcursos.com.br/concurso.jsp?cod=791"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-10-02",
+      "texto": "Publicação do edital"
+    },
+    {
+      "inicio": "2026-12-16",
+      "fim": "2027-01-18",
+      "texto": "Inscrições (das 9h de 16/12 às 16h de 18/1); pagamento até 19/1"
+    },
+    {
+      "inicio": "2027-02-21",
+      "texto": "Provas objetiva e de redação, em dois turnos (data provável)",
+      "provavel": true
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-12-16",
+    "fim": "2027-01-18"
+  },
+  "provas": [
+    {
+      "nivel": "fundamental",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 4,
+          "total": 40
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 5,
+          "valor": 4,
+          "total": 20
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 10,
+          "valor": 4,
+          "total": 40
+        }
+      ]
+    },
+    {
+      "nivel": "medio",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 3,
+          "total": 30
+        },
+        {
+          "nome": "Raciocínio Lógico",
+          "questoes": 5,
+          "valor": 3,
+          "total": 15
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 5,
+          "valor": 3,
+          "total": 15
+        },
+        {
+          "nome": "Legislação",
+          "questoes": 5,
+          "valor": 3,
+          "total": 15
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 5,
+          "valor": 5,
+          "total": 25
+        }
+      ]
+    },
+    {
+      "nivel": "superior",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 3,
+          "total": 30
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 10,
+          "valor": 2,
+          "total": 20
+        },
+        {
+          "nome": "Legislação",
+          "questoes": 10,
+          "valor": 2,
+          "total": 20
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 5,
+          "valor": 6,
+          "total": 30
+        }
+      ]
+    }
+  ],
+  "notaMinima": "No mínimo 60% do total de pontos da prova objetiva; na redação (professores), também 60% (Anexo III).",
+  "retificacoes": [],
+  "cargos": [
+    {
+      "codigo": 201,
+      "nome": "Operador de Máquinas",
+      "nivel": "fundamental",
+      "vagas": 2,
+      "vagasTexto": "02 (02 ampla, 00 PcD)",
+      "salario": "R$ 2.423,87",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 50,00",
+      "requisitos": [
+        "Ensino Fundamental Completo e Carteira Nacional de Habilitação Categoria E."
+      ],
+      "fases": [],
+      "prova": "fundamental",
+      "comuns": "fundamental",
+      "area": "operacional",
+      "profissoes": [
+        "operador_maquinas"
+      ],
+      "especificos": ""
+    },
+    {
+      "codigo": 301,
+      "nome": "Agente Administrativo",
+      "nivel": "medio",
+      "vagas": 29,
+      "vagasTexto": "29 (26 ampla, 03 PcD)",
+      "salario": "R$ 2.296,06",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 65,00",
+      "requisitos": [
+        "Ensino Médio Completo."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "Conhecimentos gerais de Administração Pública: Constituição da República Federativa do Brasil: Título III - Da Organização do Estado, Capítulo VII - Da Administração Pública, especialmente os arts. 37 a 41, e alterações posteriores. Lei de Licitações e Contratos Administrativos - Lei Federal nº 14.133/2021, e alterações. Noções de Arquivologia. Departamentalização e descentralização. Almoxarifado e gestão de estoques. Atendimento ao cidadão. Redação oficial e elaboração de documentos administrativos. Noções de Direito Público. Lei de Responsabilidade Fiscal - Lei Complementar Federal nº 101/2000, e alterações. Código Tributário Nacional - Lei Federal nº 5.172/1966, e alterações. Execução Fiscal e cobrança judicial da Dívida Ativa da Fazenda Pública - Lei Federal nº 6.830/1980, e alterações. Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte - Lei Complementar Federal nº 123/2006, e alterações. Imposto Sobre Serviços de Qualquer Natureza - ISSQN - Lei Complementar Federal nº 116/2003, e alterações. Código Tributário Municipal - Lei Municipal nº 3.080/2010, e alterações. Lei Municipal nº 03/1950, e alterações. Lei Municipal nº 2.958/2009 - Código de Posturas, e alterações. Lei Municipal nº 2.388/2004 - legislação municipal de meio ambiente, e alterações. Lei Municipal nº 2.863/2008, e alterações. Contabilidade Pública."
+    },
+    {
+      "codigo": 302,
+      "nome": "Agente de Proteção e Defesa Civil",
+      "nivel": "medio",
+      "vagas": 4,
+      "vagasTexto": "04 (04 ampla, 00 PcD)",
+      "salario": "R$ 2.423,87",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 65,00",
+      "requisitos": [
+        "Ensino Médio Completo e Carteira Nacional de Habilitação Categoria B."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "Noções de primeiros socorros, saúde e segurança do trabalho. Proteção e combate a incêndios. Relacionamento humano no ambiente de trabalho. Noções de atendimento ao público, comportamento, ética, qualidade e responsabilidade no serviço público. Interpretação básica de projetos: arquitetônico, estrutural, de instalações hidrossanitárias, elétricas e de proteção contra incêndio. Noções de topografia. Ciclo hidrológico. Definição e classificação dos Desastres Naturais. Conceitos básicos de risco e de áreas de risco. Áreas de proteção ambiental na zona urbana. Inundações, enchentes, enxurradas e alagamentos. Serviços de limpeza e recuperação. Noções sobre Análise e Mapeamento de Risco. Conhecimentos básicos sobre poluição ambiental aquática, terrestre e atmosférica. Ações de proteção e defesa civil no Estado (Lei Estadual nº 21.080/2013 e atualizações). Transferências de recursos da União aos órgãos e entidades dos Estados, Distrito Federal e Municípios para a execução de ações de prevenção em áreas de risco de desastres e de resposta e de recuperação em áreas atingidas por desastres e sobre o Fundo Nacional para Calamidades Públicas, Proteção e Defesa Civil (Lei Federal n° 12.340/2010 - Lei Federal n° 12.983/2014, e atualizações). Política Nacional de Proteção e Defesa Civil - PNPDEC (Lei Federal n° 12.608/2012 e atualizações). Noções de Direito. Noções de Direitos Humanos."
+    },
+    {
+      "codigo": 401,
+      "nome": "Técnico de Laboratório",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 2.220,57",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 65,00",
+      "requisitos": [
+        "Curso Técnico em Patologia Clínica e registro em Conselho Profissional."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "tecnico_enfermagem"
+      ],
+      "especificos": "Normas de biossegurança: boas práticas de laboratório, equipamentos de proteção individual e coletiva. Fundamentos laboratoriais: Preparo de soluções; Diluições; atividades padronizadas de laboratório - automatizadas ou técnicas clássicas necessárias ao diagnóstico. Coletas em laboratório: materiais e reagentes necessários, anticoagulante usado, etapa de obtenção da amostra, transporte e armazenamento da amostra biológica - causas e erros. Execução do exame de urina rotina: análise física, EDITAL Nº 01/2026 pesquisa de elementos anormais e sedimentoscopia. Hematologia: hemograma, hemácias, hemoglobina, hematócrito, índices hematimétricos, contagem global e diferencial de leucócitos, alterações morfológicas das células vermelhas e das células brancas; Hemostasia e coagulação - principais testes de coagulação; Técnica de coloração em hematologia e bacteriologia. Microbiologia: princípios e técnicas para isolamento e identificação de agentes infecciosos; microbiologia médica e atividades de agência transfusional. Parasitologia: identificação de agentes infecciosos em amostras biológicas (urina, fezes e sangue). Princípios de ética e cidadania. Atividades padronizadas de laboratório - automatizadas ou técnicas clássicas. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) - princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde. Controle Interno e Externo de Qualidade em Laboratório de Análises Clínicas e Gerenciamento de Resíduos de Serviços de Saúde (RDC ANVISA nº 222/2018)."
+    },
+    {
+      "codigo": 402,
+      "nome": "Técnico em Segurança do Trabalho",
+      "nivel": "tecnico",
+      "vagas": 2,
+      "vagasTexto": "02 (02 ampla, 00 PcD)",
+      "salario": "R$ 3.248,97",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 65,00",
+      "requisitos": [
+        "Curso Técnico em Segurança do Trabalho e registro em Entidade de Classe."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "comuns": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "engenharia_civil"
+      ],
+      "especificos": "Segurança do trabalho: legislação e normatização. Segurança Aplicada ao Trabalho: histórico da segurança do trabalho. Efeitos do acidente de trabalho: trabalhador, família e empresa. Causas do acidente de trabalho. Comunicação e registro de acidentes. Saneamento do Meio Ambiente: Aspectos legais. Esgotos. Efluentes líquidos industriais. Resíduos: composição, acondicionamento e coleta, destinação final. Primeiros Socorros e Doenças Ocupacionais: temperatura, pulso e respiração. Desmaios. Envenenamento. Queimadura. Fraturas. Hemorragias. Respiração artificial e massagem cardíaca. Doenças profissionais. Lesão por Esforço Repetitivo. Transporte de acidentados. Ergonomia. Fadiga. Iluminação, cores, clima. Prevenção e Controle de Perdas: Observação planejada do trabalho. Análise de riscos. Análise Preliminar de Riscos. Análise de Modos Falhas. Máquinas, Equipamentos e Materiais: equipamentos e dispositivos elétricos. Equipamentos de guindar e transportar. Ferramentas manuais e motorizadas. Vasos de pressão e caldeiras. Compressores e equipamentos pneumáticos. Fornos. Equipamentos de Proteção Individual (EPI e Coletivo). Tanques, silos e tubulações. Obras de construção, demolição e reforma. Tecnologia e Prevenção de Incêndios: Princípios básicos do fogo. Extintores de incêndio. Hidrantes. Equipamentos e sistemas de proteção contra incêndio. Higiene do Trabalho: Conceituação, classificação e riscos, agentes físicos, químicos e biológicos. Ruído e vibrações. Conforto térmico. Ventilação aplicada à Engenharia de Segurança do Trabalho. Radiações ionizantes e não ionizantes. Contaminantes químicos: sólidos, líquidos e gasosos. Iluminação."
+    },
+    {
+      "codigo": 501,
+      "nome": "Auditor de Controle Interno em Contabilidade",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 7.383,96",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Ciências Contábeis e Carteira Nacional de Habilitação Categoria B."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "controle_interno",
+        "contabilidade"
+      ],
+      "especificos": "Contabilidade Geral: Lei Federal n° 6.404/1976, alterações e legislação complementar. Lei Federal nº 10.973/2004. Lei Federal n° 11.638/2007, alterações e legislação complementar. Lei Federal n° 11.941/2009, alterações e legislação complementar. Lei Federal n° 13.243/2016. Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte (Lei Federal Complementar nº 123/2006, e atualizações). Código tributário Nacional (Lei Federal nº 5.172/1966, e alterações). Pronunciamentos do Comitê de Pronunciamentos Contábeis (CPC). Normas Brasileira de Contabilidade. Elaboração de demonstrações contábeis pela legislação societária, e pelos pronunciamentos contábeis do Comitê de Pronunciamentos Contábeis (CPC). Disponibilidades - caixa e equivalentes de caixa: conteúdo, classificação e critérios de avaliação. Contas a receber: conceito, conteúdo e critérios contábeis. Estoques: conceito e classificação. Instrumentos financeiros: reconhecimento, mensuração e evidenciação. Mensuração do valor justo. Contabilização de investimentos em coligadas e controladas. Ativo imobilizado: conceituação, classificação e conteúdo das contas. Ativos intangíveis: definição, reconhecimento e mensuração. Passivo exigível: conceitos gerais, avaliação e conteúdo do passivo. Fornecedores, obrigações fiscais e outras obrigações. Empréstimos e financiamentos, debêntures e outros títulos de dívida. Provisões, passivos contingentes e ativos contingentes. Patrimônio Líquido. Combinação de negócios, fusão, incorporação e cisão. Concessões: reconhecimento e mensuração. Receitas de vendas de produtos e serviços. Custo das mercadorias e dos produtos vendidos e dos serviços prestados. Despesas e outros resultados operacionais. Consolidação das demonstrações contábeis e demonstrações separadas. Correção integral das demonstrações contábeis. Análise econômico-financeira. ITG 2002 (R1) - Entidade sem finalidades de lucros. Contabilidade Pública: Sistema de Contabilidade Federal. Conceituação, objeto e campo de aplicação. Composição do Patrimônio Público. Variações Patrimoniais. Mensuração de ativos. Mensuração de passivos. Tratamento contábil aplicável aos impostos e contribuições. Sistema de custos. Plano de contas aplicado ao setor público. Demonstrações contábeis aplicadas ao setor público. Transações no setor público. Despesa pública: conceito, etapas, estágios e categorias econômicas. Receita pública: conceito, etapas, estágios e categorias econômicas. Execução orçamentária e financeira. Conta Única do Tesouro Nacional. Sistema Integrado de Administração Financeira: conceitos básicos, objetivos, características, instrumentos de segurança e principais documentos de entrada. Suprimento de Fundos. Manual de Demonstrativos Fiscais (MDF) - 13ª edição. Lei Complementar nº 101/2000 (Estabelece normas de finanças públicas voltadas para a responsabilidade na gestão fiscal e dá outras providências). Licitações e Contratos Administrativos: Lei Federal nº 14.133/2021, e atualizações. NBC TSP do Setor Público - Estrutura Conceitual - Estrutura Conceitual para Elaboração e Divulgação de Informação Contábil de Propósito Geral pelas Entidades do Setor Público e NBC TSP 1 a 34. Prestação de Contas ao Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro SICONFI. Prestação de contas ao Sistema de Informações sobre Orçamentos Públicos em Saúde - SIOPS. Direito Financeiro para elaboração e contrôle dos orçamentos e balanços da União, dos Estados, dos Municípios e do Distrito Federal (Lei Federal nº 4.320/1964, alterações e legislação complementar). Auditoria e Controle Interno: Aspectos gerais de auditoria: normas, objetivo e controle de qualidade; Ética Profissional e Responsabilidade Legal; Condução da auditoria em conformidade com as normas de auditoria; Auditoria Interna e Externa: conceito, objetivos, responsabilidades, funções e atribuições; Planejamento e desenvolvimento do plano de auditoria. Programas de auditoria. Papéis de trabalho. Relatório de auditoria; Estratégia de auditoria, sistema de informações e controle interno; Testes de auditoria: substantivos, de observância, revisão analítica; Procedimentos de Auditoria: inspeção, observação, investigação, confirmação, cálculo, procedimentos Analíticos; Tipos de auditoria: auditoria de conformidade; auditoria operacional; auditoria de demonstrações contábeis; auditoria de sistemas financeiros; atividades de estudo e consultoria; atividades de detecção de fraude; Metodologias e habilidades em auditoria governamental: mensuração de desempenho e avaliação de programas; Governança e análise de risco. O papel da auditoria na estrutura de governança. Estrutura conceitual de análise de risco (COSO). Elementos de risco e controle. Aplicação da estrutura conceitual de análise de risco. Governança no setor público; Amostragem estatística: tipo de amostragem, tamanho da amostra, risca de amostragem, seleção da amostra, avaliação do resultado do teste; Métodos quantitativos - estatística descritiva, uso de tabelas e gráficos em relatório de auditoria, medidas de tendência central (média, moda e mediana) e medidas de dispersão (desvio-padrão e coeficiente de variação), revisão analítica; Métodos EDITAL Nº 01/2026 qualitativos: entrevistas, questionários e grupo focal. Técnicas de coleta e análise de dados e pesquisas; Uso do trabalho de outros profissionais: Auditor Independente, Auditor Interno, Especialista de Outra Área. Direito Público: Conceito de constituição; Classificação das constituições; Elementos das constituições; Controle de Constitucionalidade; Ação Direta de Inconstitucionalidade; Ação Declaratória de Constitucionalidade; Arguição de Descumprimento de Preceito Fundamental; Constituição Federal de 1988: Preâmbulo, Dos Princípios Fundamentais, Dos Direitos e Garantias Fundamentais, Da Organização do Estado, Da Organização dos Poderes, do Processo Legislativo, da Defesa do Estado e das Instituições Democráticas, da Tributação e do Orçamento, da Ordem Econômica e Financeira, da Ordem Social. Conceito de Direito Administrativo; Fontes do Direito Administrativo; O sistema administrativo brasileiro; Conceito de Estado; Elementos do Estado; Poderes do Estado, governo, administração pública - direta e indireta; Agentes públicos: agentes políticos, agentes administrativos, agentes honoríficos, agentes delegados, agentes credenciados; Princípios básicos da administração; Poderes e deveres do administrador público; O uso e o abuso do poder, excesso de poder, desvio de finalidade; Omissão da Administração; Poder vinculado; Poder discricionário; Poder hierárquico; Poder disciplinar; Poder regulamentar; Poder de Polícia; Conceitos e requisitos do ato administrativo; Atributos do ato administrativo; Classificação dos atos administrativos; Espécie de atos administrativos; Motivação dos atos administrativos; Invalidação dos atos administrativos; Convênios e parcerias entre instituições públicas e privadas; Contratos administrativos; Licitação: conceito, finalidade, princípios e objeto; Dispensa de licitação; Inexigibilidade de licitação; Anulação da licitação; Revogação da licitação; Modalidades de licitação; Organização do Serviço Público; Normas Constitucionais pertinentes aos servidores públicos; Direito e Deveres do servidor público; Responsabilidades dos servidores públicos; Controle da Administração; Controle Administrativo; Processo Administrativo; Controle Legislativo; Controle Judiciário; Administração em Juízo; Organização Administrativa Brasileira; Órgãos de Assessoramento; Bens Públicos. Administração Pública: A construção dos Estados nacionais. Estado: conceito e evolução do Estado moderno. Estado, governo e aparelho do Estado. Estruturação do Estado no Brasil: a construção da república, da democracia, da federação, dos aparelhos do Estado e da administração pública. A burocracia e o Estado. Poder, racionalidade e tomada de decisões. Ética e Gestão Pública. Política, planejamento e governo. Relações entre política e administração; limites e possibilidades de atuação da esfera pública na produção e regulação de bens públicos; instituições não-governamentais e o exercício do poder público. Coordenação executiva: desafios da articulação versus a fragmentação de ações governamentais. Dimensões da coordenação: intragovernamental, intergovernamental e governo-sociedade. Democracia, descentralização, atores sociais, gestão local. Poder local e gestão municipal. Teorias e modelos de análise contemporâneos de políticas públicas. Federalismo e descentralização de políticas públicas no Brasil. Burocratas e discricionariedade no processo de elaboração de políticas públicas. Implementação de políticas públicas: problemas, dilemas e desafios. Avaliação de políticas públicas: principais componentes e impactos das políticas públicas. Mobilização, organização e participação social nos processos de gestão das instituições estatais: conselhos, conferências e outros fóruns. Mecanismos legais e institucionais de ampliação, diversificação e garantia de direitos individuais, coletivos e difusos. Administração Financeira e Orçamentária: Planejamento e Orçamento na Constituição de 1988: Lei de Diretrizes Orçamentárias (LDO), Lei Orçamentária Anual (LOA) e Plano Plurianual (PPA); Orçamento público: conceitos, princípios orçamentários, receitas e despesas orçamentárias, orçamento tradicional, orçamento-programa, objetivos da política orçamentária, integração entre planejamento e orçamento e ciclo orçamentário; Orçamento e Gestão das organizações do setor público: mensuração do desempenho e controle orçamentário; Conceituação e classificação da Receita Pública: Classificação da receita pública orçamentária por categoria econômica no Brasil. Classificação das Despesas Orçamentárias, segundo a finalidade, natureza e agente (classificação funcional, por estrutura programática, por natureza e institucional); Créditos orçamentários iniciais e adicionais; Dívida pública flutuante e fundada; Patrimônio público. Lei de Responsabilidade Fiscal (Lei Complementar Federal nº 101/2000). Lei Orgânica do Município. Tributos de Competência do Município. Código Tributário Municipal (Lei Municipal nº 3.080/2010, e atualizações)."
+    },
+    {
+      "codigo": 502,
+      "nome": "Auditor Fiscal da Receita Municipal",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 5.021,11",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Administração, Ciências Contábeis, Direito ou Economia, registro profissional em Conselho de Classe e Carteira Nacional de Habilitação Categoria B."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "fiscal_tributos"
+      ],
+      "especificos": "Direito Tributário: 1. Sistema tributário Nacional. Princípios gerais. Competência tributária. Limitações do Poder de Tributar. Arts. 145 e 152 da Constituição Federal de 1988; 2. Impostos de competência da União, dos Estados, do Distrito Federal e dos municípios. Arts. 153 a 156 da CF -1988; 3. Repartição das Receitas Tributárias. Arts. 157 a 162 da CF - 1988; 4. Código tributário Nacional (Lei Federal nº 5.172/1966, e alterações). 4.1 - Tributos: conceito e classificação. Impostos. Taxas. Contribuições de melhoria. Empréstimos compulsórios. Contribuições Especiais. 4.2 - Legislação Tributária. Vigência. Aplicação. Interpretação e Integração. 4.3 - Obrigação tributária. Fato Gerador. Sujeito ativo. Sujeito Passivo. Responsabilidade tributária. 4.4 - Crédito tributário. Constituição. Suspensão. Extinção. Exclusão. Garantias e Privilégios. 4.5 - Administração tributária. Fiscalização. Dívida ativa. Certidões Negativas. 5. Simples Nacional - Lei Complementar nº 123/2006 e alterações. 6. Cobrança judicial da Dívida Ativa EDITAL Nº 01/2026 (Lei Federal nº 6.830/1980 e alterações). 7. Tributação no regime falimentar; 8. Planejamento tributário. Abuso de formas; 9. Súmulas vinculantes do Supremo Tribunal Federal em matéria tributária. Legislação tributária: 1. Lei Complementar Federal nº 116/2003; 2. Código Tributário Municipal (Lei Municipal nº 3.080/2010, e atualizações) Direito Administrativo: 1. Conceito e fontes do Direito Administrativo; 2. Regime jurídico-administrativo; 3. A Administração Pública: Conceito. Poderes e deveres do administrador público. Uso e abuso do poder. Organização administrativa brasileira: princípios, espécies, formas e características. Centralização e descentralização da atividade administrativa do Estado. Concentração e Desconcentração. Administração Pública Direta e Indireta, Autarquias, Fundações Públicas, Empresas Públicas, Sociedades de economia mista. Entidades paraestatais. Organizações Sociais. Contratos de Gestão; 4. Poderes Administrativos: poder vinculado, poder discricionário, poder hierárquico, poder disciplinar, poder regulamentar e poder de polícia; 5. Atos administrativos: conceitos e requisitos, atributos, classificação, motivação, revogação e invalidação; 6. Lei de Licitações e Contratos Administrativos (Lei Federal nº 14.133/2021, e atualizações); 7. Serviços Públicos: conceitos: classificação, regulamentação, controle; permissão; concessão e autorização; 8. Servidores Públicos. Regramento constitucional, Regime estatutário. Direitos, deveres e responsabilidades; 9. Bens públicos: regime jurídico, classificação, administração, aquisição e alienação, utilização por terceiros: autorização de uso, permissão de uso, concessão de uso, concessão de direito real de uso e cessão de uso; 10. Responsabilidade civil do Estado. Conceito regramento jurídico. Ação de Indenização. Ação Regressiva; 11. Improbidade Administrativa. Lei Federal nº 8.429/1992 com as alterações da Lei nº 14.230/2021; 12. Controle da Administração Pública: conceito. Tipos e formas de controle. Controle Interno e Externo. Controle Prévio, concomitante e posterior. Controle Parlamentar. Controle pelos tribunais de contas. Controle jurisdicional. Meios de Controle jurisdicional; 13. Lei geral de Proteção de Dados Pessoais (Lei Federal nº 13.709/2018, com redação dada pela Lei nº 13.853/2019); 14. Lei Anticorrupção (Lei Federal nº 12.846/2013, e atualizações). Direito Constitucional: 1. Constituição: conceito. Classificação. Aplicabilidade e Interpretação das Normas Constitucionais; 2. Poder Constituinte: Conceito. Finalidade. Titularidade e Espécies. Reforma da Constituição. Limites do poder de reforma. Cláusulas Pétreas; 3. Autonomia dos municípios; 4. Supremacia da Constituição. Controle de constitucionalidade; 5. Constituição da República Federativa do Brasil: Dos princípios fundamentais. Dos direitos e garantias fundamentais. Da organização do Estado. Da Organização dos Poderes. Da Ordem Econômica e Financeira. Contabilidade e Auditoria: 1. Contabilidade: conceituação, objetivos, campo de atuação e usuários da informação contábil; 2. Normas Brasileiras de Contabilidade; 3. Método das partidas dobradas; 4. Escrituração de operações típicas; 5. Componentes do patrimônio: ativo, passivo e patrimônio líquido - conceitos, forma de avaliação e evidenciação; 6. Variação do patrimônio líquido: receita, despesa, ganhos e perdas. - Apuração dos resultados. - Conceitos, forma de avaliação e evidenciação; 7. Sistema de contas e plano de contas; 8. Escrituração contábil: método das partidas dobradas; contas patrimoniais e de resultado; lançamentos contábeis; estornos, livros contábeis (CPC) contábeis obrigatórios e documentação contábil; 9. Comitê de Pronunciamentos Contábeis; Pronunciamentos emitidos pelo CPC e aprovados pelo Conselho Federal de Contabilidade (CFC) e Resoluções do Conselho Federal de Contabilidade (NBC Tgs); 10. Estrutura conceitual para elaboração das demonstrações contábeis; 11. Legislação societária: Lei nº 6.404/1976 e atualizações e legislação complementar; 12. Balanço patrimonial. Estrutura, forma de evidenciação, critérios de elaboração e principais grupamentos; 13. Demonstração do resultado do exercício: conteúdo e forma de apresentação; 14. Apuração e procedimentos contábeis para a identificação do resultado do exercício; 15. Contabilidade de Custos; 16. Tratamento contábil e apuração dos resultados dos itens operacionais e não operacionais; 17. Resultado bruto, resultado líquido e resultado abrangente; 18. Demonstração do Resultado Abrangente; 19. Destinação e distribuição do resultado de exercício; 20. Demonstração das mutações do patrimônio líquido: conteúdo, itens evidenciáveis e forma de apresentação; 21. Notas explicativas: conteúdo, exigências legais de informações e forma de apresentação; 22. Consolidação das Demonstrações Contábeis: conceitos e objetivos da consolidação, critérios, obrigatoriedade, tratamento dos resultados não realizados e das participações dos minoritários, procedimentos contábeis para elaboração; 23. Demonstração do fluxo de caixa: conceitos, principais componentes, formas de apresentação, critérios e métodos de elaboração e interligação com o conjunto das demonstrações contábeis obrigatórias; Análise das Demonstrações Contábeis; 24. Normas Brasileiras de Contabilidade de Auditoria - NBC PG - Geral; NBC PA - do Auditor Independente; NBC TG - Geral; Normas Completas; Normas Simplificadas para PMEs; Normas Específicas; NBC TSP - do Setor Público NBC TA - de Auditoria Independente de Informação Contábil Histórica; NBC TASP - de Auditoria de Informação Contábil Histórica Aplicável ao Setor Público; NBC TR - de Revisão de Informação Contábil Histórica; NBC TO - de Asseguração de Informação Não Histórica; NBC TSC - de Serviço Correlato; NBC TI - de Auditoria Interna; 25. Manual de Contabilidade Aplicada ao Setor Público (MCASP) - 10ª Edição. 26. NBC TSP do Setor Público - Estrutura Conceitual - Estrutura Conceitual para Elaboração e Divulgação de informação Contábil de Propósito Geral pelas Entidades do Setor Público (TSP 1 a 34). EDITAL Nº 01/2026"
+    },
+    {
+      "codigo": 503,
+      "nome": "Biólogo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 3.692,02",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Biologia e registro profissional em Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "meio_ambiente"
+      ],
+      "especificos": "Diversidade Biológica: Sistemática, taxonomia, classificação, filogenia, evolução, organização biológica, biogeografia, etologia, fisiologia e estratégias adaptativas morfofuncionais dos seres vivos, com ênfase em vertebrados, criptógamos e fanerógamos. Biologia Celular e Bioquímica: Estrutura e funcionamento celular. Metabolismo energético. Bioquímica celular. Respiração celular, fermentação, fotossíntese e mecanismos de regulação dos processos metabólicos. Ecologia: Relações entre os seres vivos e destes com o ambiente ao longo do tempo geológico. Ecologia de populações, comunidades e ecossistemas. Fluxo de energia e ciclos biogeoquímicos. Conservação e manejo da fauna e da flora. Ecologia da paisagem. Sustentabilidade. Relações entre saúde, educação e meio ambiente. Biologia da Conservação: Conceitos, princípios, estratégias e instrumentos de conservação da biodiversidade. Conservação in situ e ex situ. Estratégias globais para a conservação da biodiversidade. Padrões de biodiversidade, fragmentação de habitats, causas da perda da biodiversidade, espécies invasoras, extinção de espécies e restauração ecológica. Áreas prioritárias para conservação e espécies ameaçadas de extinção no Estado de Minas Gerais. Legislação Ambiental: Convenção sobre Diversidade Biológica (CBD). Convenção sobre o Comércio Internacional das Espécies da Flora e da Fauna Selvagens em Perigo de Extinção (CITES). Lei Federal nº 9.985/2000 (Sistema Nacional de Unidades de Conservação da Natureza SNUC). Lei Federal nº 9.795/1999 (Política Nacional de Educação Ambiental). Lei Federal nº 9.605/1998 (Lei de Crimes Ambientais). Lei Complementar nº 140/2011. Legislação vigente referente à Lista Nacional Oficial de Espécies da Fauna Brasileira Ameaçadas de Extinção e demais normas correlatas. Licenciamento e Gestão Ambiental: Licenciamento ambiental. Avaliação de Impacto Ambiental (AIA). Metodologias, etapas e procedimentos do licenciamento ambiental. Audiências públicas. Perícia ambiental. Monitoramento ambiental. Gestão e recuperação de áreas degradadas. Impactos Socioambientais: Avaliação e valoração econômica de impactos ambientais. Poluição da água, do ar e do solo. Planejamento urbano e seus impactos sobre os recursos naturais. Recursos hídricos, minerais e energéticos. Desenvolvimento sustentável, mudanças climáticas e gestão ambiental. Vigilância Ambiental em Saúde (Sistemas VIGIAGUA, VIGISOLO, VIGIAR e VIGIDESASTRES); Controle de Vetores e Zoonoses; Potabilidade da Água para Consumo Humano (Portaria GM/MS nº 888/2021) e Epidemiologia Básica."
+    },
+    {
+      "codigo": 504,
+      "nome": "Contador",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 8.860,79",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Ciências Contábeis e registro profissional em Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "contabilidade"
+      ],
+      "especificos": "Contabilidade pública: conceito, objeto, objetivos, princípios, regimes, campos de aplicação. Receitas Públicas: Conceitos, receitas de competência dos municípios, classificação, estágios de execução, restituição e anulação de receitas, regime de contabilização e Dívida ativa. Despesas Públicas: Conceitos, classificação, licitação, regime de adiantamento. Estágios de execução e regime de contabilização. Orçamento público: Conceito e Princípios orçamentários. Exercício Financeiro. Créditos Adicionais. Antecipação de Receitas orçamentárias. Plano Plurianual, Lei de Diretrizes Orçamentárias e Lei Orçamentária Anual. Restos a pagar. Balancete: características, conteúdo e forma. Demonstrações Contábeis segundo o Manual de Contabilidade Aplicada ao Setor Público e as Normas Brasileiras de Contabilidade Aplicadas ao Setor Público. Plano de Contas Aplicado ao Setor Público (PCASP) - Federação 2020. Lei de Responsabilidade Fiscal (LRF): Despesas com Pessoal, Transferências Voluntárias, Destinação de recursos públicos para o setor privado, da Dívida e do endividamento, Operações de Crédito por Antecipação de Receita Orçamentária, Restos a pagar, Da Transparência, controle e Fiscalização: Relatório Resumido da Execução Orçamentária. Relatório de Gestão Fiscal. NBC TSP Estrutura Conceitual - estrutura conceitual para elaboração e divulgação de informação contábil de propósito geral pelas entidades do setor público. Relatório Contábil de Propósito Geral das Entidades do Setor Público (RCPG): objetivos e usuários; prestação de contas e responsabilização (accountability) e tomada de decisão; a continuidade das entidades do setor público; situação patrimonial, desempenho e fluxos de caixa; Regime de Competência e Regime de Caixa. Características qualitativas da informação: características qualitativas fundamentais; características qualitativas de melhoria. Características da entidade que reporta a informação contábil. Elementos das Demonstrações Contábeis: propósito e definições de ativos e passivos, receitas e despesas; superávit ou déficit do exercício. Reconhecimento e mensuração nas demonstrações contábeis: evidenciação, reconhecimento e desreconhecimento; bases de mensuração para ativos e passivo. Estrutura e apresentação das Demonstrações Contábeis do Setor Público. Definições, finalidade, componentes, estrutura e conteúdo das demonstrações: de acordo com a Lei Federal nº 4.320/1964; de acordo com a NBC TSP 11; de acordo com o MCASP. Tópicos selecionados da Lei de Responsabilidade Fiscal (Lei Complementar nº 101/2000, e atualizações). Conceitos de dívida pública e restos a pagar, escrituração e consolidação das contas. Relatório resumido da execução orçamentária: estrutura, composição. Relatório de gestão fiscal: estrutura, composição. Procedimentos Contábeis Orçamentários (Regime orçamentário e Regime Contábil ou patrimonial (MCASP). Procedimentos Contábeis Patrimoniais conforme MCASP. Restos a pagar, empenho, liquidação e pagamento (Lei Federal nº 4.320/1964 e MCASP). Apresentação de Informação Orçamentária nas Demonstrações Contábeis (NBC TSP 13). Subsistemas de Informações Contábeis: Subsistemas: orçamentário, patrimonial, custos e de compensação. Variações patrimoniais quantitativas e qualitativas. Exercício financeiro: definição. Regime de caixa e de competência. Controle da execução da receita orçamentária: estágios da receita orçamentária. Classificação da receita orçamentária. Receita extraorçamentária: definição. Controle da execução da despesa orçamentária, estágios de realização da despesa orçamentária. Classificação da despesa orçamentária. EDITAL Nº 01/2026 Despesa extraorçamentária. Código Tributário Nacional (Lei Federal nº 5.172/1966, e atualizações). Cobrança judicial da Dívida Ativa (Lei Federal nº 6.830/1980 e alterações). Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte (Lei Federal Complementar nº 123/2006, e atualizações). Imposto Sobre Serviços de Qualquer Natureza (Lei Federal Complementar nº 116/2003, e atualizações). Código Tributário Municipal (Lei Municipal nº 3.080/2010, e atualizações). Código de Posturas (Lei Municipal nº 03/1950 e Lei nº 2.958/2009, e atualizações). Meio Ambiente (Lei Municipal nº 2.388/2004, e atualizações)."
+    },
+    {
+      "codigo": 505,
+      "nome": "Enfermeiro",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 3.692,02",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Enfermagem e registro profissional em Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "enfermagem"
+      ],
+      "especificos": "Legislação profissional: Código de Ética e Exercício da Profissão. Lei do exercício profissional. Sistematização da Assistência de Enfermagem. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) - princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde. Atualizações da Política Nacional de Atenção Básica (PNAB - Portaria de Consolidação nº 2/2017). Cuidados de Enfermagem: Teorias de Enfermagem. Cuidados com feridas, Assistência de Enfermagem à saúde da criança, da mulher. Doenças Crônicas Não Transmissíveis e Doenças Infecto Parasitárias. Sinais vitais. Semiologia e Semiotécnica de Enfermagem. Preparo, administração e cálculos de medicamentos. Vacinação e calendário vacinal. Cuidados com feridas, suturas, primeiros socorros: dados vitais, oxigenoterapia, sondagem gástrica, vesical, lavagem intestinal, gástrica, aplicações quentes e frias, massagens, observações de sinais e sintomas. Cuidados com o recém-nascido e prematuro, patologias do recém-nascido, noções de crescimento e desenvolvimento, assistência de enfermagem nas FVAS e nas IRAS, terapia de reintegração oral, assistência à criança desidratada e à criança desnutrida, parasitoses, doenças transmissíveis comuns na infância. Cuidados com o adulto, patologias crónicas, hipertensão arterial sistémica, diabetes, noções sobre oncologia, assistência à saúde do trabalhador (principalmente doenças profissionais). Biossegurança. Segurança do Paciente. Guia de Vigilância Epidemiológica - Covid-19."
+    },
+    {
+      "codigo": 506,
+      "nome": "Engenheiro Civil",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (02 ampla, 00 PcD)",
+      "salario": "R$ 8.860,79",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Engenharia Civil e registro profissional em Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "engenharia_civil"
+      ],
+      "especificos": "Conceitos básicos de resistência dos materiais. Conceitos básicos de análise estrutural. Dimensionamento de estruturas de concreto armado, de aço e de madeira. Projetos de subdivisão e urbanização de terrenos. Topografia. Planejamento, orçamento e acompanhamento de obras. Projeto de instalações elétricas domiciliares. Projeto de instalações hidráulico-sanitárias e projeto estrutural. Projeto de vias urbanas, terraplenagem, pavimentação, captação e destino das águas pluviais. Perícias, relatórios, vistorias, avaliações de imóveis para desapropriações. Leitura e correção de desenhos de arquitetura, de instalações elétricas e hidráulicosanitárias. Orientação e supervisão de equipes de obras civis. Emissão de pareceres e relatórios sobre assuntos técnicos. Lei de Licitações e Contratos Administrativos (Lei Federal nº 14.133/2021, e atualizações). Parcelamento do Solo Urbano (Lei Federal nº 6.766/1979, e atualizações)."
+    },
+    {
+      "codigo": 507,
+      "nome": "Farmacêutico",
+      "nivel": "superior",
+      "vagas": 8,
+      "vagasTexto": "08 (07 ampla, 01 PcD)",
+      "salario": "R$ 3.692,02",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Farmácia e registro profissional em Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "farmacia"
+      ],
+      "especificos": "Exercício e ética profissional no âmbito das atividades farmacêuticas. Assistência Farmacêutica. Serviços farmacêuticos: conceitos. Rastreamento em saúde. Educação em saúde. Revisão da farmacoterapia. Conciliação medicamentosa. Gestão de condição de saúde. Acompanhamento farmacoterapêutico. Consulta farmacêutica. Prescrição farmacêutica. Uso racional de medicamentos. Farmacocinética. Interações medicamentosas. Farmacoepidemiologia. Farmacovigilância. Reações adversas a medicamentos. Segurança do paciente e erros de medicação. Fisiopatologia, prevenção e tratamento de: doenças infectocontagiosas, diabetes, doenças cardiovasculares, distúrbios oncológicos, distúrbios ginecológicos e obstétricos, distúrbios articulares e ósseos. Atenção farmacêutica: filosofia, método de cuidado e aspectos de gestão. Classificação, prevenção e resolução de problemas relacionados ao uso de medicamentos. Documentação e registro do processo de cuidado farmacêutico. Biosegurança. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) - princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde. Regulamentação de Medicamentos Sujeitos a EDITAL Nº 01/2026 Controle Especial (Portaria SVS/MS nº 344/1998) e Boas Práticas de Armazenamento e Distribuição na Central de Abastecimento Farmacêutico (CAF/POP)."
+    },
+    {
+      "codigo": 508,
+      "nome": "Fiscal de Vigilância Sanitária",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (02 ampla, 00 PcD)",
+      "salario": "R$ 3.196,99",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo e Carteira Nacional de Habilitação Categoria B."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "vigilancia_saude"
+      ],
+      "especificos": "Vigilância Sanitária: conceitos, funções, áreas de abrangência. Defesa sanitária animal, inspeção industrial e sanitária dos produtos de origem animal. Fiscalizar as condições higiênico-sanitárias e tecnológicas da produção, manipulação, beneficiamento, armazenamento e transporte de produtos de origem animal e suas matérias primas adicionadas ou não de vegetais. Normas para promoção e proteção da saúde. Saúde do trabalhador. Condições higiênico-sanitárias de estabelecimentos que possam causar agravo à saúde individual e/ou coletiva. Doenças transmitidas por alimentos. Investigação de surtos. Qualidade da água para consumo humano. Classe de água destinada ao abastecimento para consumo humano. Gestão de resíduos sólidos. Manuseio, manejo e tratamento dos resíduos. Saneamento. Processo Administrativo Sanitário, Infrações e Penalidades (Lei Federal nº 6.437/1977) e RDC ANVISA nº 216/2004 (Boas Práticas para Serviços de Alimentação)."
+    },
+    {
+      "codigo": 509,
+      "nome": "Fisioterapeuta",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (02 ampla, 00 PcD)",
+      "salario": "R$ 3.692,02",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Fisioterapia e registro profissional em Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "fisioterapia"
+      ],
+      "especificos": "Função e disfunção dos tecidos, órgãos, sistemas e aparelhos. Anatomia funcional e palpatória. Semiologia. Fisiologia e Fisiopatologia: respiratória, cardiovascular, neurofisiologia, fisiologia articular e do envelhecimento. Cinesiologia e cinesioterapia. Epidemiologia, bioética e processo saúde-doença. Ciências sociais e humanas. Princípios epidêmicos da saúde pública e saúde coletiva. Recursos terapêuticos, no âmbito ambulatorial. Suporte básico de vida. Avaliação e conduta fisioterapêutica nas diversas patologias (métodos e técnicas): pulmonares, cardiovasculares, reumatológicas, geriátricas, traumato-ortopédicas, neurológicas, pediátricas, dermatológicas, ginecológica e obstetrícia. Fisioterapia preventiva. Oxigenoterapia. Prótese, órtese e tecnologia assistiva. Indicação e tipos de auxílio à locomoção. Atenção do pé diabético. Código de Ética e deontologia profissional. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) - princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde."
+    },
+    {
+      "codigo": 510,
+      "nome": "Fonoaudiólogo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 3.692,02",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Fonoaudiologia e registro profissional em Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "fonoaudiologia"
+      ],
+      "especificos": "Código de ética Profissional. Avaliação e intervenção fonoaudiológica na motricidade orofacial: desenvolvimento das funções estomatognáticas, respiração, fala, mastigação, paralisia facial, distúrbios articulatórios e da articulação têmporo-mandibular. Fisiologia da produção vocal; classificação, avaliação e tratamento fonoaudiológico das disfonias. Atuação fonoaudiológica nas disfagias orofaríngeas neurogênicas e mecânicas. Atuação fonoaudiológica com o paciente pessoa idosa: linguagem, disfagia e audição. Anatomofisiologia, desenvolvimento e alterações do sistema auditivo; Avaliações auditivas. Linguagem infantil: aquisição, desenvolvimento e distúrbios. Fonoaudiologia Hospitalar: atuação fonoaudiológica em UTI e leito adulto e infantil, na unidade de cuidados intermediários neonatal e alojamento conjunto. Classificação Internacional de Funcionalidade, Incapacidade e Saúde (CIF). Fonoaudiologia na Atenção Primária à Saúde. Atuação Fonoaudiológica no Núcleo de Atenção à Saúde da Família. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) - princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde."
+    },
+    {
+      "codigo": 511,
+      "nome": "Nutricionista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 3.692,02",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Nutrição e registro profissional em Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "nutricao"
+      ],
+      "especificos": "Código de Ética da profissão e atividades privativas. Triagem e avaliação nutricional. Indicadores antropométricos, dietéticos e laboratoriais nas diferentes faixas etárias. Ingestão, digestão, absorção, excreção, metabolismo e fontes alimentares dos nutrientes. Necessidades e recomendações de nutrientes e energia nas diferentes faixas etárias. Terapia nutricional nas diversas comorbidades. Tipos de dietas e classificação de acordo com a consistência. Dietas enterais. Suplementos nutricionais. Alimentos: EDITAL Nº 01/2026 composição, classificação, seleção, conservação, higienização e armazenamento. Modificações físicas, químicas e biológicas dos alimentos. Doenças transmitidas por alimentos. Técnicas de pré-preparo, preparo e cocção. Fator de correção e índice de conversão dos alimentos. Planejamento, elaboração, custo e avaliação de cardápios. Ficha técnica. Distribuição das refeições, recebimento dos gêneros alimentícios, estocagem de alimentos e combate a insetos e roedores. Aconselhamento nutricional. Educação nutricional: conceitos, objetivos, metodologias e aspectos sociais, econômicos e culturais, planejamento, organização, implementação e avaliação de programas de educação nutricional. Política Nacional de Alimentação e Nutrição. Inquéritos Populacionais e chamadas nutricionais. Política Nacional de Promoção da Saúde. Programa de Alimentação do Trabalhador. Política Nacional de Atenção Básica."
+    },
+    {
+      "codigo": 512,
+      "nome": "Procurador Municipal",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 8.860,79",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Direito, registro em Conselho Profissional e Carteira Nacional de Habilitação."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "social_juridico",
+      "profissoes": [
+        "direito"
+      ],
+      "especificos": "Direito Administrativo: Administração Pública: conceito, poderes e organização do Estado. Princípios básicos da Administração: poderes e deveres do administrador público. Abuso de poder. Direito administrativo: conceito e objeto. Abrangência de aplicação. Fontes do Direito Administrativo. Organização administrativa. Noções gerais. Princípios da Administração Direta e Indireta. Entidades administrativas. Poderes específicos da Administração Pública. Entidades da administração indireta e fundacional. Tipologia, finalidades e características. Regimes jurídicos aplicáveis. Entes privados de cooperação. Ato administrativo. Noções gerais. Características. Validade. Vício. Nulidades. Desfazimento: anulação, revogação e convalidação. Espécies e classificação dos atos administrativos. Licitações. Princípios. Competência legislativa. Dispensa e Inexigibilidade. Modalidades. Tipos. Procedimento licitatório. Sanção administrativa e tutela judicial. Revogação. Contrato administrativo. Noções gerais. Elementos. Características. Formalização, alteração, execução e inexecução. Revisão, reajustamento e prorrogação. Desfazimento. Convênios e consórcios administrativos. Serviços públicos. Noções gerais. Princípios informativos específicos. Formas de execução. Terceirização de serviços. Hipóteses. Princípios aplicáveis. Vedações. Bens públicos. Noções gerais. Espécies. Afetação e desafetação. Regime jurídico dos bens públicos, móveis e imóveis. Gestão patrimonial. Venda, permuta, doação, aforamento, concessão de direito real de uso, concessão de uso, cessão e permissão de uso, dação em pagamento, usucapião, investidura. Normas de registro público. Intervenção do Estado na propriedade. Noções gerais. Modalidades. Sanções administrativas. Desapropriação. Noções gerais. Fundamentos e tipos constitucionais. Competências. Objeto. Retrocessão. Gestão financeira. Orçamento. Receita e despesa. Execução orçamentária. Endividamento público: limites e competência. Lei de Responsabilidade Fiscal. Controle e fiscalização orçamentária, contábil, financeira, operacional e patrimonial. Sistemas de controle externo e interno. Tribunais de Contas. Competência. Controle de legalidade e economicidade. Processos e procedimentos administrativos. Natureza e princípios constitucionais. Direito de informação e de certidão. Responsabilidade do Estado por atos da Administração. Responsabilidade dos agentes políticos e dos agentes públicos. Responsabilidade administrativa, civil e penal dos servidores públicos. Processo administrativo disciplinar. Sindicância e inquérito. Função Pública. Servidores públicos e empregados dos entes privados da Administração. Regimes jurídicos aplicáveis. Normas e institutos constitucionais e infraconstitucionais pertinentes. Aspectos e institutos específicos do regime jurídico do servidor público. Controle da atividade administrativa. Noções gerais. Meios específicos do controle jurisdicional. Garantias constitucionais e seus instrumentos de controle. Mandado de segurança, mandado de injunção, ação popular e ação civil pública. Direito de petição aos Poderes Públicos. Direito Administrativo Municipal. Competência Legislativa e Executiva. Organização e Autonomia municipais. Prescrição do ato administrativo. Improbidade Administrativa. Agências Reguladoras. Terceiro Setor. Direito Civil: Pessoas naturais e jurídicas. Domicílio Público. Bens: classificação. Bens públicos. Bens fora do comércio. Atos jurídicos: Conceito. Defeitos. Modalidades; formas dos atos jurídicos e sua prova; nulidades. Da posse: classificação, aquisição, efeitos, perda. Da propriedade: Domínio. Conceitos e tipos de propriedade. Aquisição e perda da propriedade (meios). Limitações ao direito de propriedade. Dos direitos reais sobre coisas alheias. Enfiteuse. Servidões prediais. Uso. Habitação. Dos contratos: Disposições gerais. Contratos bilaterais. Arras. Contratos aleatórios. Espécies de contratos. Compra e venda. Doação. Locação. Depósito. Mandato. Dação em pagamento. Compensação. Novação. Transação. Lei. Vigência. Aplicação da Lei no tempo e no espaço. Integração e Interpretação. Lei de Introdução ao Código Civil. Domicílio Civil. Fatos jurídicos. Atos ilícitos. Prazos de prescrição e decadência. Responsabilidade civil. Contrato comodato. Prestação de serviço e seguro. Direito Constitucional: Conceito e tipos de Constituição. Teoria da Constituição. Poder Constituinte: modalidades. Interpretação e integração da Constituição. Eficácia das normas constitucionais e infraconstitucionais. Disposições constitucionais transitórias. Princípios fundamentais. Partilha de competências. Constituições Estaduais. Definição e limites do Poder Constituinte dos Estados. Poderes do Município. Separação de Poderes. Delegação. Invasão de competência. Poder Legislativo. Composição e atribuições. Iniciativa das leis. Tipos normativos. Sanção e veto. Processo legislativo municipal. Finanças públicas. Orçamento. Fiscalização contábil, financeira, orçamentária, operacional e patrimonial. Tribunais de Contas. Poder Executivo. Atribuições e competências. Responsabilidade dos agentes políticos. Poder Judiciário. Tribunais Judiciários e respectivas competências. Poder Judiciário do Estado. Competências do Tribunal de Justiça. Direitos e garantias fundamentais. Habeas corpus. Mandado de segurança. Individual e coletivo. Mandado de injunção. Habeas data. Ação popular. Controle de constitucionalidade. Modalidades: difuso e EDITAL Nº 01/2026 concentrado. Ação de inconstitucionalidade. Inconstitucionalidade por omissão. Ação declaratória de constitucionalidade de lei ou ato normativo federal. Inconstitucionalidade face à Constituição Estadual. Bens da União, dos Estados e dos Municípios. Direito de propriedade. Limitações e condições de seu exercício. Desapropriação. A ordem social. Direitos sociais. Seguridade social. Saúde. Previdência social. Assistência social. Competências federativas. Administração pública. Princípios constitucionais. Regimes dos servidores públicos. Institutos constitucionais. Responsabilidade da Administração. Organização Administrativa. Licitação. Os Municípios na Constituição Federal e na Constituição Estadual. Princípios e preceitos. Princípios estaduais. Leis Orgânicas Municipais (Cartas Municipais). Competência municipal. O Município na Federação. Competências constitucionais e autonomia municipal. Supremacia da Constituição. Dos direitos e deveres individuais e coletivos. Do Sistema Tributário Nacional - Dos princípios gerais - Das limitações do poder de tributar. Dos impostos da União, dos Estados e dos Municípios. Da repartição das Receitas Tributárias. Crimes de Responsabilidades (Lei Federal nº 1.079/1950 e atualizações. Decreto-Lei nº 201/1967 e atualizações, Lei Federal nº 7.106/1983 e atualizações). Ordem Econômica na C.F. Intervenção no domínio econômico. Monopólio e concessão de serviço público. Direito Processual Civil: Direito Processual: conceito, objeto, divisões. A norma processual civil no tempo e no espaço. Função jurisdicional: caracterização. Jurisdição voluntária. Organização judiciária estadual. Ação: conceito. Condições do seu exercício. Classificações. Processo: noções gerais. Processo e procedimento. Objeto do processo. Mérito. Questão principal, questões preliminares e prejudiciais. A relação jurídica processual: caracteres, requisitos, pressupostos processuais, conteúdo. Poderes, direitos, faculdades, deveres e ônus processuais. Competência: conceito, classificações, critérios de determinação. Prorrogação e prevenção. Incidentes sobre competência. Conflitos de competência e de atribuições. Sujeitos do processo: o Juiz e as partes. Capacidade e legitimação. Representação, assistência, autorização. Substituição processual. Intervenção de terceiros. Fatos e atos processuais: classificação, forma, lugar e tempo. Vícios e seus efeitos. Nulidade. Inexistência, invalidade e ineficácia. Impulso processual. Prazos, preclusão. Inércia processual: contumácia e revelia. Processo de conhecimento. Etapas. Tutela antecipada. Sentença: conceito, classificações, estrutura, efeitos. Publicação, intimação, correção e integração da sentença. A coisa julgada. Recursos e ações autônomas. Ação rescisória. Noções gerais sobre recursos: classificação, requisitos da admissibilidade, efeitos, desistência, renúncia. Processo de execução. As diversas espécies de execução. Execução contra a Fazenda Pública. Execução Fiscal. Embargos do devedor. Controle jurisdicional da constitucionalidade das leis e atos do Poder Público. Ação de desapropriação. Ação popular. Ação civil pública. Mandado de segurança. O processo cautelar. Noções gerais. Medidas cautelares. Os procedimentos especiais de jurisdição contenciosa e de jurisdição voluntária. Direito do Trabalho e Direito Processual do Trabalho: Direito do Trabalho. Definição. Fontes. Responsabilidade solidária de empresas. Paralisação temporária ou definitiva do trabalho em decorrência do factum principis. Equiparação salarial. Estabilidade. Reintegração de empregado estável. Rescisão do contrato de trabalho. Culpa recíproca. Trabalho extraordinário. Sistema de compensação de horas. Segurança e higiene do trabalho. Periculosidade e Insalubridade. Acidente de Trabalho e Moléstia Profissional. Trabalho Proibido. Trabalho do Menor. Trabalho da Mulher, Estabilidade Gestante. Mediação e Arbitragem. Serviços Essenciais. Justiça do Trabalho. Organização e Competência. Ministério Público do Trabalho. Competência. Princípios Gerais que informam o processo trabalhista. Prescrição e Decadência. Substituição e representação processuais, assistência judiciária e honorários de advogado. Dissídios individuais e coletivos. Nulidades do Processo Trabalhista. Recursos no processo trabalhista. Execução no processo trabalhista. Embargos à execução no processo trabalhista. Processos Especiais e Ação Rescisória. Mandado de Segurança. Contrato de Trabalho: sujeitos, caracterização, modalidades; Duração do Trabalho: jornada do trabalho, dos períodos de descanso, do trabalho noturno; Das Férias Anuais; Das Atividades Insalubres e Perigosas; Da Remuneração e do Salário: salário por unidade de tempo, por unidade de obra, e forma mista (tarefa); Parcelas Integrativas do Salário; Gratificação Natalina; Salário Mínimo; Salário Maternidade; Da Alteração Contratual; Da Suspensão e Interrupção do Contrato; Causas de Dissolução do Contrato de Trabalho; Aviso Prévio, Garantia de Emprego; Fundo de Garantia por Tempo de Serviço; Convenção e Acordo Coletivo de Trabalho; Estabilidade Sindical; Greve. Direito Tributário e Financeiro: Tributo. Espécies tributárias. Sistema Constitucional Tributário. Competências tributárias. Imunidades Tributárias. Princípios Constitucionais tributários. Legislação tributária. Norma jurídica tributária. Relação jurídica tributária. Obrigação Tributária. Crédito Tributário. Fato gerador. Sujeito ativo. Sujeito passivo. Solidariedade. Capacidade tributária. Domicílio tributário. Responsabilidade tributária. Suspensão da exigibilidade do crédito tributário. Extinção do crédito tributário. Administração Tributária. Tributos Municipais. Direito financeiro. Conceito e objeto. Orçamento público. Princípios orçamentários. Leis orçamentárias. Fiscalização financeira e orçamentária. Despesa pública. Receita pública. Lei de responsabilidade fiscal. Direito Penal: Crimes contra a Administração Pública: crimes praticados por funcionário público contra a administração em geral; crimes praticados por particular contra a administração em geral; crimes contra a administração da Justiça. Imunidade penal do parlamentar. Abuso de autoridade (Lei Federal nº 13.869/2019 e atualizações). Enriquecimento ilícito no exercício do mandato, cargo, emprego ou função da administração pública (Lei Federal nº 8.429/1992 e atualizações). Crimes de Agentes Políticos (Decreto-Lei nº 201/1967 e atualizações). EDITAL Nº 01/2026"
+    },
+    {
+      "codigo": 513,
+      "nome": "Professor B - Séries Finais do Ensino Fundamental e Educação de Jovens e Adultos - Ciências",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 4.115,97",
+      "carga": "24 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em curso de Licenciatura em conteúdo específico."
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva (redação)",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "20 pontos, mínimo de 60% (Anexo III)."
+        },
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "Biologia e Princípios de Ecologia. Vida e composição química dos seres vivos. Vida e energia. Ecologia: conceitos fundamentais. Fluxo da matéria e energia. Ciclos biogeoquímicos, sucessão ecológica e desequilíbrios ambientais. Ecossistemas e população. Relações entre os seres vivos. Conquistas tecnológicas e qualidade de vida. Desenvolvimento sustentável. Origem da vida e biologia Celular. Origem da vida. Citologia. Embriologia e histologia animal. Embriologia animal. Histologia animal. Os seres vivos. Sistema de classificação. Os seres vivos e os vírus: Reino Monera. Reino Protista. Reino Fungos. Reino Plantae. Reino Animália. O ser humano: Evolução. Fisiologia. Saúde. Genética: Genética e a Primeira Lei de Mendel. Polialelia. A Segunda Lei de Mendel. Genética pós Mendel. Biologia Molecular: síntese de proteína e engenharia genética. Evolução: Conceitos e evidências. Teoria sintética da evolução e a genética de populações. Química: Estrutura da matéria. Classificação dos elementos químicos. Ligações e reações químicas. Funções químicas. Física: Movimento e força; (Mecânica); Trabalho e máquinas; Energia; Calor e som; Luz e sistemas ópticos; Eletricidade e magnetismo. Didática. Ensino de Ciências. Base Nacional Comum Curricular (BNCC). Currículo Referência de Minas Gerais (CRMG) - Educação Infantil e Ensino Fundamental. Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva. Conhecimento da legislação federal, estadual e municipal de ensino: Lei Federal n° 8.069/1990 - Estatuto da Criança e do Adolescente - ECA; Diretrizes Curriculares; Lei Federal nº 9.394/1996, e atualizações; Lei Federal nº 13.146/2015 - Inclusão de Pessoa com Deficiência; Base Nacional Comum; Plano Nacional de Educação; Lei Federal nº 11.738/2008 - Piso Educacional, e atualizações; Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (FUNDEB); Resolução CEE nº 481/2021 - Institui e orienta a implementação do Currículo Referência de Minas Gerais nas escolas de Educação Básica do Sistema de Ensino do Estado de Minas Gerais."
+    },
+    {
+      "codigo": 514,
+      "nome": "Professor B - Séries Finais do Ensino Fundamental e Educação de Jovens e Adultos - Geografia",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 4.115,97",
+      "carga": "24 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em curso de Licenciatura em conteúdo específico."
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva (redação)",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "20 pontos, mínimo de 60% (Anexo III)."
+        },
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "Mundo - O planeta Terra: O planeta no Sistema Solar. Distribuição de calor, zonas térmicas da Terra. Movimentos da Terra/consequências (terremotos, vulcanismo etc.). A estrutura geológica da Terra. As terras emersas/ áreas continentais. Geologia e recursos naturais. Relevo: agentes construtores (externos e internos); diferentes formas do relevo mundial; Classificações dos relevos terrestres e oceânicos; Processos erosivos e movimentos de massa; Solos: formação, desenvolvimento, uso e degradação; Tipos de intemperismo; Formas de degradação dos solos; Classificação dos solos; Clima: elementos do clima. Fatores do clima. Circulação geral da atmosfera. Tipos climáticos mundiais. Previsão do tempo. Fenômenos climáticos (ilha de calor, efeito estufa, inversão térmica, El Niño e La Niña). Hidrosfera: disponibilidade e qualidade dos recursos hídricos. Hidrologia e hidrografia (ciclo hidrológico, hidrogeologia/aquíferos, bacias hidrográficas mundiais, oceanos e mares, poluição das águas superficiais e subterrâneas). Domínios da natureza e patrimônio ambiental: paisagens e domínios naturais no mundo. Socio biodiversidade e biopirataria. Cartografia temática e suas aplicações; Cartografia Geral (orientação, coordenadas geográficas, diferentes formas de representação, projeções, escalas, elaboração/interpretação cartográfica). Os mapas e suas ideologias. Sensoriamento remoto, aerofotografias, Sistema de Informação Global; Geoprocessamento. Cartografia tátil; Cartografia social. População: indicadores demográficos. Distribuição espacial do crescimento da população. Teorias demográficas. Fluxos migratórios antigos e contemporâneos (refugiados, xenofobia, fuga de cérebros, imigração ilegal, refugiados ambientais). Urbanização e metropolização mundial (passado, presente e futuro). Classificações das cidades. Problemas socioambientais no contexto urbano. Movimentos sociais e a reprodução das cidades/metrópoles. Atividades econômicas: extração mineral, vegetal e seus impactos. Geografia agrária e agrícola mundial. Industrialização (passado, presente e futuro). Fontes de energia no mundo. Políticas energéticas mundiais. Impactos sociais e ambientais derivados dos usos das energias. Comércio e serviços/turismo. Transporte mundial. Regionalizações do espaço mundial. Cenário político e econômico mundial: formação de blocos econômicos e os diferentes tipos de associação. Organizações supranacionais. As grandes guerras e o reordenamento do mundo no século XX. A Guerra Fria. Globalização e seus efeitos socioeconômicos, culturais, geopolíticos e políticos no espaço mundial. Aspectos da geopolítica mundial (passado, presente e futuro). As principais potências do século XXI. Conflitos contemporâneos. Geopolíticas da Europa, Ásia, África e América Latina. Alterações no mundo do trabalho ao longo da história (modelos produtivos, tipologias de trabalho, mercados de trabalho). As lutas sociais no mundo: trabalhista, moradia, ecológica, de gênero, por reforma agrária, contra grandes empreendimentos etc. Brasil - A natureza do território: geologia; relevo (classificações do relevo brasileiro; agentes internos e externos); Processos erosivos e movimentos de massa no Brasil; Solos brasileiros: formação, desenvolvimento, uso e degradação; Tipos de intemperismo; Formas de degradação dos solos; Classificação dos solos brasileiros; climas brasileiros (tipos climáticos; vegetação; Hidrosfera brasileira: disponibilidade e qualidade dos recursos hídricos. Hidrologia e hidrografia do Brasil (ciclo hidrológico, hidrogeologia/aquíferos, bacias hidrográficas mundiais, oceanos e mares, poluição das águas superficiais e subterrâneas). Domínios morfoclimáticos, com suas apropriações e consequências. Socio biodiversidade e biopirataria no Brasil. Unidades de Conservação no Brasil. As políticas energéticas brasileiras e suas consequências. Fontes de energia e matriz energética brasileira. O Estado e a produção do espaço socioeconômico brasileiro. Ocupação do espaço brasileiro (grandes projetos agropecuários, minerais, industriais, urbanizadores etc. e suas consequências). As regionalizações brasileiras. Geografia agrária. e EDITAL Nº 01/2026 agrícola no Brasil. As lutas sociais no campo. Os processos industriais no Brasil em diferentes momentos da história. A espacialização da indústria brasileira no século XX e XXI. O processo de urbanização e metropolização no Brasil (passado, presente e futuro). As reformas urbanas no Brasil. As lutas sociais nas cidades brasileiras. Problemas socioambientais no urbano brasileiro. A população brasileira (teorias demográficas aplicadas ao contexto brasileiro; formação e distribuição territorial da população na história brasileira, fluxos migratórios na história, Estrutura étnica brasileira; comportamento demográfico, imigração no Brasil e distribuição espacial da população). As diferentes propostas de regionalização do Brasil ao longo de nossa formação territorial. O Brasil na América do Sul: relações diplomáticas, geopolíticas, culturais e comerciais. O Brasil e o Mercosul. Formação territorial da América do Sul: diferenças advindas do processo de colonização. Aspectos naturais do continente sul-americano. Regionalização da América do Sul: atuação de blocos econômicos e relações internacionais. A inserção do Brasil no mundo globalizado. Geopolítica brasileira (passado, presente, futuro). O ensino de geografia e a cartografia. Cartografia básica e temática. A BNCC e o ensino de geografia. Educação Ambiental, educação básica e geografia. Didática e avaliação na Educação Básica. Categorias geográficas (Espaço, território, fronteira, paisagem, lugar, região). Didática. Base Nacional Comum Curricular (BNCC). Currículo Referência de Minas Gerais (CRMG) - Educação Infantil e Ensino Fundamental. Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva. Conhecimento da legislação federal, estadual e municipal de ensino: Lei Federal n° 8.069/1990 - Estatuto da Criança e do Adolescente - ECA; Diretrizes Curriculares; Lei Federal nº 9.394/1996, e atualizações; Lei Federal nº 13.146/2015 - Inclusão de Pessoa com Deficiência; Base Nacional Comum; Plano Nacional de Educação; Lei Federal nº 11.738/2008 - Piso Educacional, e atualizações; Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (FUNDEB); Resolução CEE nº 481/2021 - Institui e orienta a implementação do Currículo Referência de Minas Gerais nas escolas de Educação Básica do Sistema de Ensino do Estado de Minas Gerais."
+    },
+    {
+      "codigo": 515,
+      "nome": "Terapeuta Ocupacional",
+      "nivel": "superior",
+      "vagas": 3,
+      "vagasTexto": "03 (03 ampla, 00 PcD)",
+      "salario": "R$ 3.692,02",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Terapia Ocupacional e registro profissional em Conselho de Classe."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "terapia_ocupacional"
+      ],
+      "especificos": "Código de Ética e Deontologia Profissional da Terapia Ocupacional. Sistema Único de Saúde (SUS). Classificação Internacional de Funcionalidade, Incapacidade e Saúde (CIF). Terapia Ocupacional na Atenção à Saúde da Criança. Terapia Ocupacional na Atenção à Saúde do Adulto. Terapia Ocupacional na Atenção à Saúde da Pessoa Idosa. Terapia Ocupacional em Programas de Saúde Mental. Terapia Ocupacional em Programas de Saúde Coletiva. Terapia Ocupacional em Programas de Saúde Pública. Terapia Ocupacional em Programas de Contextos Hospitalares. Terapia Ocupacional em Programas de Assistência Social. Ocupação e Saúde. Processo Terapêutico Ocupacional. Comunicação em Terapia Ocupacional. Modelos, Métodos e Práticas da Terapia Ocupacional. Prática da Terapia Ocupacional em Cuidado Individual. Prática da Terapia Ocupacional em Cuidado Coletivo. Prática da Terapia Ocupacional em Cuidado ao Usuário SUS. Prática da Terapia Ocupacional em Cuidado dos Familiares e Cuidadores. Prática da Terapia Ocupacional em Diferentes Equipamentos de Saúde. Prática da Terapia Ocupacional em Cuidado em Domicílios. Prática da Terapia Ocupacional em Diferentes Modalidades, Cenários e Contextos. Avaliação e Tratamento em Terapia Ocupacional com Diferentes Condições de Saúde. Avaliação e Tratamento em Terapia Ocupacional das Funções e Estruturas do Corpo. Avaliação e Tratamento em Terapia Ocupacional dos Fatores Ambientais. Avaliação e Tratamento em Terapia Ocupacional dos Fatores Pessoais. Avaliação e Tratamento em Terapia Ocupacional das Atividades e da Participação no Autocuidado, Trabalho e Lazer. Órteses, Adaptações e Tecnologia Assistiva. Prática Baseada em Evidência em Terapia Ocupacional. Raciocínio Clínico ou Profissional em Terapia Ocupacional. História da terapia ocupacional no Brasil e na saúde mental. Reforma psiquiátrica. Políticas Públicas de Saúde Mental. Reabilitação psicossocial. Atenção aos usuários de álcool e outras drogas. Ações em saúde mental. Psicopatologia. Projeto Terapêutico Singular. Desempenho Ocupacional e Saúde Mental. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) - princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde. Constituição da República Federativa do Brasil (Seguridade Social/Assistência Social). Lei Orgânica da Assistência Social (LOAS). Política Nacional de Assistência Social PNAS/2004: Assistência Social e as Proteções Afiançadas; Organização do Sistema Único de Assistência Social - SUAS. Sistema Único de Assistência Social no município de Lagoa Santa (Lei Municipal nº 4.438/2020 e atualizações). Política Nacional para a População em Situação de Rua."
+    },
+    {
+      "codigo": 601,
+      "nome": "Auditor de Controle Interno em Engenharia",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 7.383,96",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharelado em Engenharia ou em Arquitetura e especialização em auditoria e Carteira Nacional de Habilitação Categoria B."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "controle_interno",
+        "engenharia_civil"
+      ],
+      "especificos": "Construção Civil: Planialtimetria; infraestrutura territorial; sistemas, métodos e processos de construção civil; edificações; terraplenagem; estradas; tecnologia dos materiais de construção civil; resistência dos materiais de construção civil; patologia das construções; recuperação das construções; equipamentos, dispositivos e componentes (hidrossanitários, de gás, de prevenção e EDITAL Nº 01/2026 combate a incêndio); instalações. Sistemas estruturais: estabilidade das estruturas (concreto, metal, madeira, outros materiais, pré-moldados, pontes, grandes estruturas, estruturas especiais). Geotecnia. Transportes: infraestrutura viária (rodovias, ferrovias, metrovias e aerovias); terminais modais e multimodais; sistemas e métodos viários; operação; tráfego; serviço de transporte; técnica e economia dos transportes; trânsito; sinalização; logística. Hidrotecnia: hidráulica e hidrologia aplicadas; sistemas, métodos e processos de aproveitamento múltiplo de recursos hídricos. Saneamento básico: hidráulica e hidrologia aplicadas ao saneamento; sistemas, métodos e processos de abastecimento, tratamento, reservação e distribuição de águas; sistemas, métodos e processos de saneamento urbano e rural. Avaliação de imóveis urbanos. Fiscalização: acompanhamento da aplicação de recursos (medições, cálculos de reajustamento, mudança de data-base, emissão de fatura), análise e interpretação de documentação técnica (editais, contratos, aditivos contratuais, cadernos de encargos, projetos, diário de obras). Engenharia de custos: Levantamento de serviços e seus quantitativos. Orçamento analítico e sintético. Composição analítica de serviços. Cronograma físico-financeiro. Cálculo de benefício e despesas indiretas (BDI). Controle de material e de execução de obras e serviços. Legislação e engenharia legal. Licitações e contratos: legislação específica para obras de engenharia civil; Lei Federal nº 8.666/1993 e alterações. Perícia e elaboração de relatórios técnicos, pareceres e laudos periciais. Planejamento de projetos e obras: programação e controle. Viabilidade, planejamento e controle das construções: técnico, físico-financeiro e econômico. Princípios de planejamento e de orçamento público. Avaliação de custos unitários e elaboração de orçamentos. Noções de segurança do trabalho. Informática e programas computacionais de engenharia (AutoCAD e programas computacionais usuais para projetos de engenharia). Legislação profissional pertinente (Sistema CONFEA-CREA). Orientações Técnicas IBRAOP. Parcelamento do Solo Urbano (Lei Federal nº 6.766/1979, e atualizações). Gerenciamento de projetos aplicados às obras e serviços de engenharia. Política Nacional de Resíduos Sólidos. Índices de atualização de custos na construção civil. Cálculo de Benefício de Despesas Indiretas (BDI). Código de Obras Municipal. Cadastro Nacional de Obras (CNO). Auditoria e Controle Interno: Aspectos gerais de auditoria: normas, objetivo e controle de qualidade; Ética Profissional e Responsabilidade Legal; Condução da auditoria em conformidade com as normas de auditoria; Auditoria Interna e Externa: conceito, objetivos, responsabilidades, funções e atribuições; Planejamento e desenvolvimento do plano de auditoria. Programas de auditoria. Papéis de trabalho. Relatório de auditoria; Estratégia de auditoria, sistema de informações e controle interno; Testes de auditoria: substantivos, de observância, revisão analítica; Procedimentos de Auditoria: inspeção, observação, investigação, confirmação, cálculo, procedimentos Analíticos; Tipos de auditoria: auditoria de conformidade; auditoria operacional; auditoria de demonstrações contábeis; auditoria de sistemas financeiros; atividades de estudo e consultoria; atividades de detecção de fraude; Metodologias e habilidades em auditoria governamental: mensuração de desempenho e avaliação de programas; Governança e análise de risco. O papel da auditoria na estrutura de governança. Estrutura conceitual de análise de risco (COSO). Elementos de risco e controle. Aplicação da estrutura conceitual de análise de risco. Governança no setor público; Amostragem estatística: tipo de amostragem, tamanho da amostra, risca de amostragem, seleção da amostra, avaliação do resultado do teste; Métodos quantitativos - estatística descritiva, uso de tabelas e gráficos em relatório de auditoria, medidas de tendência central (média, moda e mediana) e medidas de dispersão (desvio-padrão e coeficiente de variação), revisão analítica; Métodos qualitativos: entrevistas, questionários e grupo focal. Técnicas de coleta e análise de dados e pesquisas; Uso do trabalho de outros profissionais: Auditor Independente, Auditor Interno, Especialista de Outra Área. Direito Público: Conceito de constituição; Classificação das constituições; Elementos das constituições; Controle de Constitucionalidade; Ação Direta de Inconstitucionalidade; Ação Declaratória de Constitucionalidade; Arguição de Descumprimento de Preceito Fundamental; Constituição Federal de 1988: Preâmbulo, Dos Princípios Fundamentais, Dos Direitos e Garantias Fundamentais, Da Organização do Estado, Da Organização dos Poderes, do Processo Legislativo, da Defesa do Estado e das Instituições Democráticas, da Tributação e do Orçamento, da Ordem Econômica e Financeira, da Ordem Social. Conceito de Direito Administrativo; Fontes do Direito Administrativo; O sistema administrativo brasileiro; Conceito de Estado; Elementos do Estado; Poderes do Estado, governo, administração pública - direta e indireta; Agentes públicos: agentes políticos, agentes administrativos, agentes honoríficos, agentes delegados, agentes credenciados; Princípios básicos da administração; Poderes e deveres do administrador público; O uso e o abuso do poder, excesso de poder, desvio de finalidade; Omissão da Administração; Poder vinculado; Poder discricionário; Poder hierárquico; Poder disciplinar; Poder regulamentar; Poder de Polícia; Conceitos e requisitos do ato administrativo; Atributos do ato administrativo; Classificação dos atos administrativos; Espécie de atos administrativos; Motivação dos atos administrativos; Invalidação dos atos administrativos; Convênios e parcerias entre instituições públicas e privadas; Lei de Licitações e Contratos Administrativos (Lei Federal nº 14.133/2021, e atualizações): Contratos administrativos; Licitação: conceito, finalidade, princípios e objeto; Dispensa de licitação; Inexigibilidade de licitação; Anulação da licitação; Revogação da licitação; Modalidades de licitação; Organização do Serviço Público; Normas Constitucionais pertinentes aos servidores públicos; Direito e Deveres do servidor público; Responsabilidades dos servidores públicos; Controle da Administração; Controle Administrativo; Processo Administrativo; Controle Legislativo; Controle Judiciário; Administração em Juízo; Organização Administrativa Brasileira; Órgãos de Assessoramento; Bens Públicos. Administração Pública: A construção dos Estados nacionais. Estado: conceito e evolução do Estado moderno. Estado, governo e aparelho do Estado. Estruturação do Estado no Brasil: a construção da república, da democracia, da federação, dos aparelhos do EDITAL Nº 01/2026 Estado e da administração pública. A burocracia e o Estado. Poder, racionalidade e tomada de decisões. Ética e Gestão Pública. Política, planejamento e governo. Relações entre política e administração; limites e possibilidades de atuação da esfera pública na produção e regulação de bens públicos; instituições não-governamentais e o exercício do poder público. Coordenação executiva: desafios da articulação versus a fragmentação de ações governamentais. Dimensões da coordenação: intragovernamental, intergovernamental e governo-sociedade. Democracia, descentralização, atores sociais, gestão local. Poder local e gestão municipal. Teorias e modelos de análise contemporâneos de políticas públicas. Federalismo e descentralização de políticas públicas no Brasil. Burocratas e discricionariedade no processo de elaboração de políticas públicas. Implementação de políticas públicas: problemas, dilemas e desafios. Avaliação de políticas públicas: principais componentes e impactos das políticas públicas. Mobilização, organização e participação social nos processos de gestão das instituições estatais: conselhos, conferências e outros fóruns. Mecanismos legais e institucionais de ampliação, diversificação e garantia de direitos individuais, coletivos e difusos. Administração Financeira e Orçamentária: Planejamento e Orçamento na Constituição de 1988: Lei de Diretrizes Orçamentárias (LDO), Lei Orçamentária Anual (LOA) e Plano Plurianual (PPA); Orçamento público: conceitos, princípios orçamentários, receitas e despesas orçamentárias, orçamento tradicional, orçamento-programa, objetivos da política orçamentária, integração entre planejamento e orçamento e ciclo orçamentário; Orçamento e Gestão das organizações do setor público: mensuração do desempenho e controle orçamentário; Conceituação e classificação da Receita Pública: Classificação da receita pública orçamentária por categoria econômica no Brasil. Classificação das Despesas Orçamentárias, segundo a finalidade, natureza e agente (classificação funcional, por estrutura programática, por natureza e institucional); Créditos orçamentários iniciais e adicionais; Dívida pública flutuante e fundada; Patrimônio público; Lei Orgânica do Município. Tributos de Competência do Município. Lei de Responsabilidade Fiscal (Lei Complementar Federal nº 101/2000). Imposto Sobre Serviços de Qualquer Natureza - ISSQN - Lei Complementar Federal nº 116/2003, e alterações. Lei Federal nº 8.137/1990 e alterações - Crimes contra a ordem tributária, econômica e contra as relações de consumo no Brasil. Lei Federal nº 9.613/1998 e alterações - Crimes de \"lavagem\" ou ocultação de bens, direitos e valores e cria o Conselho de Controle de Atividades Financeiras (COAF)."
+    },
+    {
+      "codigo": 602,
+      "nome": "Auditor de Controle Interno em Saúde",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 7.383,96",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Ensino Superior Completo em qualquer área de conhecimento com Especialização em Gestão em Saúde ou Gestão em Saúde Pública ou Auditoria em Serviços de Saúde e Carteira Nacional de Habilitação Categoria B."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "controle_interno"
+      ],
+      "especificos": "Agência Nacional de Saúde Suplementar (ANS). Agência Nacional de Vigilância Sanitária (ANVISA). Modelos públicos e privados de saúde. O Código do Consumidor. O novo Código Civil. A Lei dos Transplantes. Delitos contra a saúde pública. Papel do Estado na saúde pública. Administração Pública; Autarquias. Fiscalização dos Estabelecimentos de Saúde, Sindicâncias, Processo ÉticoDisciplinar. Noções de biossegurança. Controle de infecção hospitalar. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) - princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde. Auditoria e Controle Interno: Aspectos gerais de auditoria: normas, objetivo e controle de qualidade; Ética Profissional e Responsabilidade Legal; Condução da auditoria em conformidade com as normas de auditoria; Auditoria Interna e Externa: conceito, objetivos, responsabilidades, funções e atribuições; Planejamento e desenvolvimento do plano de auditoria. Programas de auditoria. Papéis de trabalho. Relatório de auditoria; Estratégia de auditoria, sistema de informações e controle interno; Testes de auditoria: substantivos, de observância, revisão analítica; Procedimentos de Auditoria: inspeção, observação, investigação, confirmação, cálculo, procedimentos Analíticos; Tipos de auditoria: auditoria de conformidade; auditoria operacional; auditoria de demonstrações contábeis; auditoria de sistemas financeiros; atividades de estudo e consultoria; atividades de detecção de fraude; Metodologias e habilidades em auditoria governamental: mensuração de desempenho e avaliação de programas; Governança e análise de risco. O papel da auditoria na estrutura de governança. Estrutura conceitual de análise de risco (COSO). Elementos de risco e controle. Aplicação da estrutura conceitual de análise de risco. Governança no setor público; Amostragem estatística: tipo de amostragem, tamanho da amostra, risca de amostragem, seleção da amostra, avaliação do resultado do teste; Métodos quantitativos - estatística descritiva, uso de tabelas e gráficos em relatório de auditoria, medidas de tendência central (média, moda e mediana) e medidas de dispersão (desvio-padrão e coeficiente de variação), revisão analítica; Métodos qualitativos: entrevistas, questionários e grupo focal. Técnicas de coleta e análise de dados e pesquisas; Uso do trabalho de outros profissionais: Auditor Independente, Auditor Interno, Especialista de Outra Área. Lei Federal nº 1.651-1995 (SNA - Sistema Nacional de Auditoria) - Estabelece as regras para fiscalizar, avaliar e auditar a execução e a qualidade dos serviços de saúde prestados no país e baseia-se em leis federais como a Lei nº 8.080/1990 e a Lei nº 8.689/1993, que tratam da organização e das condições para a promoção e recuperação da saúde. EDITAL Nº 01/2026"
+    },
+    {
+      "codigo": 603,
+      "nome": "Cirurgião Dentista - Atendimento Especial",
+      "nivel": "superior",
+      "vagas": 3,
+      "vagasTexto": "03 (03 ampla, 00 PcD)",
+      "salario": "R$ 3.839,68",
+      "carga": "12 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Odontologia, Especialização em atendimento de pacientes portadores de necessidades especiais, registro profissional e registro da especialização em Conselho de Classe (conforme art. 6, inc. VIII da Lei Municipal nº 3.242/2012)."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "odontologia"
+      ],
+      "especificos": "Abordagem e manejo do PNE, recomendações e formas de tratamentos específicas. Anemias e distúrbios de coagulação. Anestesia locoregional oral: técnicas, anestésicos, indicações e contraindicações, acidentes, medicação de urgência. Atendimento do paciente sistemicamente comprometido. Cariologia: etiologia, epidemiologia, progressão e controle da cárie dentária. Cimento ionômero de vidro de alta viscosidade: características e técnica de manipulação. Conceito e classificação dos Pacientes com Necessidades Especiais (PNE). Confecção de coroas provisórias em acrílico. Deficiência mental e principais síndromes com características de deficiência mental. Deficiência visual e auditiva. Deficiências neuromotoras. Dentística: restaurações com ionômero de vidro e resina composta. Diabetes. Diagnóstico, tratamento e controle dos principais problemas periodontais, técnicas de raspagem. Diretrizes assistenciais da saúde bucal do Município. Doença periodontal: etiologia, epidemiologia, diagnóstico e tratamento. Doenças convulsivas. Epidemiologia em saúde bucal. Estratégia de Saúde da Família. Farmacologia aplicada à odontologia, principais fármacos relacionados ao atendimento Pacientes com Necessidades Especiais (PNE). Fissuras lábio palatais. Flúor: uso racional, toxicologia. Fluorose dentária: diagnóstico e tratamento. Hepatopatias. Infecções bacterianas, virais e micóticas: diagnóstico e tratamento. Insuficiência Renal Crônica. Organização de modelos assistenciais em odontologia. Organização do Sistema de Saúde do Município. Pacientes Transplantados. Planejamento e organização de serviços assistenciais de odontologia. Políticas de saúde bucal no Brasil. Principais manifestações bucais de doenças sistêmicas: diagnóstico e tratamento. Princípios da radiografia odontológica: Indicações, técnicas e interpretação. Procedimentos cirúrgicos de pequeno e médio porte: exodontia simples e complexas. Promoção de Saúde. Tratamento conservador do complexo dentina/polpa. Tratamento Restaurador Atraumático: conceito, abordagem, materiais restauradores adesivos com abordagem de mínima intervenção. Traumatismos e imobilizações dentárias. Legislações Federais de Saúde Pública: Lei Federal nº 8.080/1990. Portaria Federal nº 2.436/2017. Lei Federal nº 8.142/1990. Lei Federal nº 13.146/2015 - Inclusão de Pessoa com Deficiência. Código de Ética Profissional."
+    },
+    {
+      "codigo": 604,
+      "nome": "Cirurgião Dentista - Endodontista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 3.839,68",
+      "carga": "12 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Odontologia, Especialização em Endodontia, registro profissional e registro da especialização em Conselho de Classe (conforme art. 6, inc. VIII da Lei Municipal nº 3.242/2012)."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "odontologia"
+      ],
+      "especificos": "Acidentes, Complicações e Iatrogenias em Endodontia. Analgésicos em Endodontia. Anatomia Dental e Anatomia do Sistema de Canais Radiculares. Anatomia Interna, Cavidade de Acesso e Localização dos Canais. Anestesia Local em Endodontia. Biossegurança e controle de infecção em odontologia. Complexo Dentino-pulpar. Diagnóstico das Patologias Pulpares e Periapicais. Diagnóstico e Tratamento do Insucesso Endodôntico. Fisiopatologia Pulpar: Componentes Estruturais da Polpa e Periodonto. Emergências Médicas em Odontologia. Endodontia em Odontopediatria: Tratamento Endodôntico dos Dentes Decíduos e Permanentes Jovens. Endodontia Geriátrica. Ética Profissional e Legislação. Fratura dos Instrumentos Endodônticos: Fundamentos Teóricos e Práticos. Instrumental e Equipamentos de Uso Endodôntico. Isolamento Absoluto do Campo Operatório. Materiais/instrumentais utilizados em Endodontia; Materiais Obturadores do Sistema de Canais Radiculares: Microbiologia e Tratamento das Infecções Endodônticas. Obturação do Sistema de Canais Radiculares. Patobiologia da Periodontite Apical. Política Nacional de Atenção Básica. Política Nacional de Saúde Bucal: Estratégia Saúde da Família. Prática odontológica baseada na promoção de saúde: epidemiologia das doenças bucais. Preparo Químico-Mecânico dos Canais Radiculares. Reabsorções Dentárias. Reações Pulpares à Cárie e Procedimentos Odontológicos. Remoção de retentores intra-radiculares. Restauração de Dentes Tratados Endodonticamente. Semiologia oral: Anamnese, métodos e técnicas de exame, diagnóstico e plano de tratamento. Substâncias Químicas Auxiliares e Medicação Intracanal utilizadas em Endodontia. Tratamentos endodônticos em dentes uni e multi radiculares. Urgências e emergências Odontológicas. Centro de Especialidades Odontológicas - CEO: Competências e atribuições. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) - princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde."
+    },
+    {
+      "codigo": 605,
+      "nome": "Cirurgião Dentista - Odontopediatra",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 (02 ampla, 00 PcD)",
+      "salario": "R$ 3.839,68",
+      "carga": "12 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Odontologia, Pós-graduação em Odontopediatria, registro profissional e registro da especialização em Conselho de Classe (conforme art. 6, inc. VIII da Lei Municipal nº 3.242/2012)."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "odontologia"
+      ],
+      "especificos": "Anestesia odontológica: técnicas, anestésicos, indicações e contraindicações, acidentes, medicação de urgência. Cariologia: etiologia, epidemiologia, progressão e controle da cárie dentária. Materiais Dentários. Confecção de coroas provisórias em acrílico. Dentística: restaurações com ionômero de vidro e resina composta, restaurações complexas com amálgama. Diagnóstico, EDITAL Nº 01/2026 tratamento e controle dos principais problemas periodontais, técnicas de raspagem. Doença periodontal: etiologia, epidemiologia, diagnóstico e tratamento. Epidemiologia em saúde bucal. Estratégia de Saúde da Família. Farmacologia aplicada à odontologia. Flúor: uso racional, toxicologia. Fluorose dentária: diagnóstico e tratamento. Infecções bacterianas, virais e micóticas: diagnóstico e tratamento. Políticas de saúde bucal no Brasil. Principais manifestações bucais de doenças sistêmicas: diagnóstico e tratamento. Princípios básicos de oclusão. Confecção e adaptação de prótese total e parcial removível. Princípios da radiologia odontológica: indicações, técnicas e interpretação. Procedimentos cirúrgicos de pequeno e médio porte: exodontia simples e complexas. Processos agudos na cavidade bucal: diagnóstico e tratamento; Tratamento conservador do complexo dentina/polpa. Tratamento Restaurador Atraumático: conceito, abordagem, materiais restauradores adesivos com abordagem de mínima intervenção. Traumatismos e imobilizações dentárias. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) - princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde."
+    },
+    {
+      "codigo": 606,
+      "nome": "Engenheiro de Segurança do Trabalho",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 8.860,79",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Arquitetura ou Engenharia, com Especialização em Segurança do Trabalho, registro profissional e registro da especialização em Conselho de Classe (conforme art. 6, inc. VIII da Lei Municipal nº 3.242/2012)."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "engenharia_civil"
+      ],
+      "especificos": "1. Normas Regulamentadoras do Trabalho (Atualizadas); 2. Legislação e Normas Técnicas: Política Nacional de Segurança e Saúde no Trabalho - PNSST (Decreto federal 7.602/2011). 3. Técnicas de Análise de Riscos: Análise Preliminar de Riscos, Análise de Modos de Falha e Efeitos, HAZOP, Análise de Árvore de Falhas, Técnica de Incidentes Críticos. 4. Gestão de Segurança, Meio Ambiente e Saúde: Organização e atribuições do SESMT e da CIPA. 5. Acidente do trabalho: Conceito técnico e legal; Causas e consequências dos acidentes; Taxas de frequência e taxa de gravidade; Comunicação e registro de acidentes; Investigação e análise de acidentes. 6. Ergonomia: Conforto ambiental; Organização do trabalho; Mobiliário e equipamentos dos postos de trabalho; Análise ergonômica do trabalho; Elementos da ergonomia cognitiva e organizacional. 7. Recomendações Técnicas de Procedimentos (RTPs); RTP 01 - Recomendações técnicas de procedimentos: medidas de proteção contra quedas de altura: NR-18 - condições e meio ambiente do trabalho na indústria da construção; RTP 02 - Recomendações técnicas de procedimentos: movimentação e transporte de materiais e pessoas: elevadores de obras (em desuso decorrente de sua desatualização em relação à NR-18, no tocante à proibição do uso de elevadores a cabo); RTP 04 - Recomendações técnicas de procedimentos: escadas, rampas e passarelas; RTP 05 - Recomendações técnicas de procedimentos: instalações elétricas temporárias em canteiros de obras. 8. Estatística aplicada à segurança do trabalho. 9. PPP - Perfil Profissiográfico Previdenciário.10. Segurança na construção civil. 11. Proteção contra incêndios e explosões; PPCI - Plano de Prevenção e Proteção Contra Incêndio; NBR 9077 - Saída de emergência em edifícios; NBR 13714 - Sistemas de hidrantes e de mangotinhos para combate a incêndio; Tecnologia e Prevenção de Incêndios: Princípios básicos do fogo. Extintores de incêndio. Hidrantes. Equipamentos e sistemas de proteção contra incêndio. 12. Normas de Higiene Ocupacional - NHO. 13. Riscos ambientais: agentes químicos, físicos, biológicos, ergonômicos e mecânicos; riscos em eletricidade; transporte e movimentação de materiais. 14. Elementos da auditoria; tipos de auditoria; noções de OHSAS 18.001; perícias de engenharia de segurança; investigação de acidentes do trabalho. 15. Laudo Técnico das Condições Ambientais de Trabalho (LTCAT). 16. Agentes biológicos que contaminam os ambientes ocupacionais, derivados de animais e vegetais. Atividades que expõem o homem a agentes biológicos. Lei Federal nº 13.425/2017."
+    },
+    {
+      "codigo": 607,
+      "nome": "Médico Dermatologista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 6.351,46",
+      "carga": "12 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Medicina e Especialização em Dermatologia, Registro Profissional no Conselho de Classe e Registro de Qualificação de Especialista (RQE) (conforme art. 6, inc. VIII da Lei Municipal nº 3.242/2012)."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Código de Ética Médica. Anatomia e fisiologia da pele. Patologia cutânea. Semiologia e métodos complementares. Alterações morfológicas cutâneas epidermodérmicas. Afecções dos anexos cutâneos. Alterações do colágeno, hipoderme, cartilagens e vasos. Infecções e infestações. Dermatoses por noxas químicas, físicas e mecânicas. Inflamações e granulomas não infecciosos. Dermatoses metabólicas. Dermatoses por imunodeficiências. Afecções congênitas e hereditárias. Cistos e neoplasias. Dermatoscopia. Terapêutica dermatológica. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) - princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde. EDITAL Nº 01/2026"
+    },
+    {
+      "codigo": 608,
+      "nome": "Médico Endocrinologista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 6.351,46",
+      "carga": "12 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Medicina e Especialização em Endocrinologia, Registro Profissional no Conselho de Classe e Registro de Qualificação de Especialista (RQE) (conforme art. 6, inc. VIII da Lei Municipal nº 3.242/2012)."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Código de Ética Médica. Hormônios e o sistema endócrino: composição, classes, mecanismos de ação, regulação e modulação. Relações entre sistemas endócrino e nervoso. Abordagem do paciente com distúrbio endócrino: avaliação clínica, rastreamento, indicações e interpretações de exames laboratoriais. Anatomia, fisiologia, lesões mais frequentes, apresentação clínica, avaliação laboratorial e tratamento das alterações/disfunções de: Hipotálamo e hipófise: hipopituitarismo, adenomas hipofisários, hiperprolactinemia, acromegalia e gigantismo, doença de Cushing, síndrome da sela vazia, diabetes insipidus, secreção inapropriada de hormônio antidiurético, disfunções hipotalâmicas. Tireoide: hipotireoidismo, hipertireoidismo, nódulos tireoidianos, tireoidites, câncer da tireoide. Suprarrenais: insuficiência adrenal, hirsutismo e virilismo, nódulos e massas adrenais casualmente detectados, síndrome de Cushing, tumores e disfunções da medula adrenal, corticoterapia, hipertensão arterial endócrina. Testículos e Ovários: Tumores testiculares e ovarianos, síndrome de Kleinefelter e Turner, disfunção erétil e amenorreias, síndrome dos ovários policísticos, anomalias da determinação e diferenciação sexual. Distúrbios do metabolismo lipídico: dislipidemias. Diabetes mellitus: diagnóstico, classificação, epidemiologia, patogênese e fisiopatologia, lesões micro e macrovasculares e neuropáticas, abordagem terapêutica comportamental, nutricional e farmacológica. Diabetes do tipo 1: diagnóstico, insulinoterapia, tratamento das complicações crônicas e agudas. Diabetes do tipo 2: diagnóstico, antidiabéticos orais, tratamento das complicações crônicas e agudas. Obesidade e síndrome metabólica. Doenças osteometabólicas com ênfase em osteoporose, hipoparatireoidismo e hiperparatireoidismo. Neoplasias endócrinas múltiplas. Síndromes endócrinas autoimunes. Sindromes endócrinas paraneoplásicas. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) - princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde."
+    },
+    {
+      "codigo": 609,
+      "nome": "Médico Ginecologista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 6.351,46",
+      "carga": "12 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Medicina e Especialização em Ginecologia, Registro Profissional no Conselho de Classe e Registro de Qualificação de Especialista (RQE) (conforme art. 6, inc. VIII da Lei Municipal nº 3.242/2012)."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "ginecologia",
+        "medicina"
+      ],
+      "especificos": "Código de Ética Médica. Ginecologia: Consultas para mulheres, gestantes, pré-natal de alto risco. Exame Gineco-obstétrico completo. Análise de exames complementares como: raio X, ultrassonografia, ressonância magnética, bioquímicos e hematológicos. Vacinação, Planejamento Familiar Doenças infecto contagiosas e sexualmente transmissíveis. Conhecimento e manejo clínico de: Anatomia da genitália interna e externa. Puberdade: Desenvolvimento puberal normal; Distúrbios do desenvolvimento puberal; Puberdade assincrônica; Puberdade precoce; Puberdade precoce verdadeira. Distopias Genitais: Prolapso vaginal: anterior e posterior. Prolapso uterino: estática uterina e classificação. Retroversão uterina; inversão crônica do útero. Prolapso de cúpula vaginal após histerectomias. Alongamento hipertrófico de colo. Etiopatogenia. Fatores predisponentes: constitucional (genético), traumáticos, hormonal, neurológico e pressão intra-abdominal aumentada. Diagnóstico clínico. Diagnóstico diferencial. Conduta cirúrgica. Tumores malignos do colo, vulva, vagina, útero, endométrio e ovários: Diagnóstico, classificação e tratamento. Fístulas: Conceito. Classificação. Etiologia. Diagnóstico: Tratamento cirúrgico. Anatomia e fisiologia das mamas: Alterações do desenvolvimento mamário. Malformações: mastites, lactação e ginecomastias. Tumores Benignos e Malignos da Mama: Revisão da anatomia, embriologia, fisiologia. Classificação. Fibroadenoma, adenoma, papiloma intracanalicular e lipoma. Definição, diagnóstico diferencial e tratamento. Alterações funcionais benignas das mamas: Definição. Sinonímia. Frequência. Relação com o câncer de mama. Etiopatogenia. Anatomia patológica e diagnóstico. Tratamento clínico e cirúrgico. Câncer de mama em homens: diagnóstico e tratamento. Situações especiais: Câncer na gravidez; Câncer na adolescente. Fisiologia da reprodução. Fisiologia do ciclo menstrual: Ciclo menstrual normal. Amenorreia primária: Conceito, diagnóstico e tratamento. Amenorreia secundária: Conceito, diagnóstico e tratamento. Endometriose: Etiologia, fatores genéticos e imunológicos, classificação, diagnóstico e tratamento. Doenças benignas do aparelho genital feminino: Corrimentos vaginais: diagnóstico e tratamento. Infecções sexualmente transmissíveis (IST): diagnóstico e tratamento. Infertilidade: conceito, diagnóstico e tratamento. Pré-natal habitual e de alto risco. Endocrinologia da gravidez: Líquido amniótico. Amniorrexe prematura: Conceito, incidência, diagnóstico, fatores predisponentes e determinantes. Diagnóstico diferencial, propedêutica laboratorial e fetal. Conduta Obstétrica. Distocias do Trajeto: trajeto duro; diâmetros reduzidos, vícios pélvicos e doenças sistêmicas. Trajeto mole: colo, vagina, vulva e tumores prévios. Gravidez Ectópica: Definição. Incidência. Etiologia. Quadro clínico e diagnóstico. Tratamento. Neoplasia Trofoblástica Gestacional: Conceito. Epidemiologia. Etiopatogenia. Formas Clínicas. Diagnóstico. Estadiamento de Lews. Diagnóstico Diferencial. Fatores Prognósticos ou de Risco. Conduta e seguimento. Climatério: Definição, alterações hormonais. Tratamento: esquemas de tratamento, TRH, riscos e vantagens. Menopausa. Fisiologia da EDITAL Nº 01/2026 Micção: Continência e incontinência urinárias; Conceito, sinonímia e aspectos anatômicos. Diagnóstico da incontinência urinária: Diagnóstico diferencial. Classificação. Tratamento: cirúrgico e farmacológico. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) - princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde."
+    },
+    {
+      "codigo": 610,
+      "nome": "Médico Infectologista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 6.351,46",
+      "carga": "12 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Medicina e Residência ou Especialização em Infectologia, Registro Profissional no Conselho de Classe e Registro de Qualificação de Especialista (RQE) (conforme art. 6, inc. VIII da Lei Municipal nº 3.242/2012)."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Doenças transmissíveis: conceitos básicos e gerais, agentes etiológicos e transmissão, mecanismos de defesa anti-infecciosa, patogênese e patologia, quadro clínico e terapêutico, diagnóstico diferencial, exames complementares inespecíficos e específicos, epidemiologia e vigilância epidemiológica, profilaxia. Quadros infeccioso específico e sindrômicos referentes à: vírus, bactérias, fungos, protozoários e helmintos, ectoparasitoses. Infecção hospitalar. Imunização ativa e passiva. Acidentes causados por animais peçonhentos. Destaques a: doenças transmissíveis no Brasil, doenças sexualmente transmissíveis (DST) HIV/AIDS (Síndrome da Imunodeficiência Adquirida), tuberculose, cólera, dengue, meningites, doenças exantemáticas, antimicrobianos. Protocolos clínicas e diretrizes terapêuticas do Ministério da Saúde. Gripe Suína e Aviária. COVID-19. Legislações Federais de Saúde Pública: Lei Federal nº 8.080/1990. Portaria Federal nº 2.436/2017. Lei Federal nº 8.142/1990. Código de Ética Médica. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde."
+    },
+    {
+      "codigo": 611,
+      "nome": "Médico Ortopedista",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 6.351,46",
+      "carga": "12 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Medicina e Residência ou Especialização em Ortopedia, Registro Profissional no Conselho de Classe e Registro de Qualificação de Especialista (RQE) (conforme art. 6, inc. VIII da Lei Municipal nº 3.242/2012)."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Semiologia e sintomatologia clínicas das doenças do locomotor. Alterações congênitas dos membros superiores, membros inferiores e coluna. Exames complementares básicos em ortopedia. Fisiopatologia e tratamento da osteoartrose dos membros e coluna. Osteomielite e artrite séptica dos membros e coluna. Tumores ósseos e de partes moles. Doenças osteometabólicas. Lesões tendinosas agudas e crônicas e lesões musculares. Fraturas e luxações dos membros inferiores e superiores e coluna na criança e adulto. Fraturas expostas. Lesões ligamentares dos membros superiores e inferiores. Lesões nervosas centrais e periféricas. Legislações Federais de Saúde Pública: Lei Federal nº 8.080/1990. Portaria Federal nº 2.436/2017. Lei Federal nº 8.142/1990. Código de Ética Médica. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) - princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde."
+    },
+    {
+      "codigo": 612,
+      "nome": "Médico Otorrinolaringologista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 6.351,46",
+      "carga": "12 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Medicina e Residência ou Especialização em Otorrinolaringologia, Registro Profissional no Conselho de Classe e Registro de Qualificação de Especialista (RQE) (conforme art. 6, inc. VIII da Lei Municipal nº 3.242/2012)."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Código de Ética Médica. Otologia: fisiologia da audição, fisiologia do equilíbrio, anatomia cirúrgica do osso temporal, semiologia dos órgãos da audição e do equilíbrio, audiometria tonal, imitância acústica, imitanciometria e logoaudiometria, emissões otoacústicas, afecções da orelha externa, otite média aguda, recorrente e com efusão, otites médias crônicas, complicações das otites médias, surdez hereditária, surdez neurossensorial de origem infecciosa, ototoxicidade e otoproteção, presbiacusia, surdez súbita, paralisia facial periférica, zumbido. Rinologia: anatomia da cavidade nasal e dos seios paranasais, semiologia do nariz e dos seios paranasais, diagnóstico por imagem da cavidade nasal e dos seios paranasais, obstrução nasal, rinossinusite aguda, rinossinusite crônica, rinossinusite fúngica, tumores benignos nasossinusais, epistaxe. Faringoestomatologia: anatomia da boca e da faringe, anel linfático de Waldeyer, faringotonsilites e hipertrofia das tonsilas, síndrome do respirador oral, EDITAL Nº 01/2026 adenotonsilectomias, doenças infecciosas da cavidade oral, doenças vesicobolhosas, afecções da língua, sialoadenites, mucosite oral. Laringologia e voz: anatomia, histologia e embriologia da laringe, fisiologia da laringe, controle neural da laringe, influência dos hormônios na laringe, semiologia laríngea, fisiologia e semiologia da deglutição, estridor laríngeo, doenças congênitas da laringe, papilomatose respiratória recorrente, laringites agudas e crônicas, repercussões laríngeas do refluxo gastroesofágico, paralisias laríngeas, distúrbios neurológicos da laringe, lesões pré-malignas da laringe, disfonia, alterações estruturais mínimas da laringe, lesões fonotraumáticas, voz profissional, disfagia orofaríngea, tratamento cirúrgico das disfagias. Cabeça e Pescoço: câncer de laringe e hipofaringe, neoplasias malignas da cavidade oral, neoplasias malignas da orofaringe, câncer de laringe, tumores malignos nasais e nasossinusais, tumores da nasofaringe, tumores das glândulas salivares, abordagem dos nódulos e do câncer diferenciado da tireoide, tratamento cirúrgico do hiperparatireoidismo, massas e metástases cervicais, abscessos cervicais. Medicina do sono: fisiopatologia da síndrome da apneia obstrutiva do sono, semiologia dos distúrbios do sono, polissonografia e monitorização do sono, tratamento clínico na síndrome da apneia do sono, tratamento cirúrgico para ronco e apneia. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) - princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde."
+    },
+    {
+      "codigo": 613,
+      "nome": "Médico Pediatra",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 6.351,46",
+      "carga": "12 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Medicina e Especialização em Pediatria, Registro Profissional no Conselho de Classe e Registro de Qualificação de Especialista (RQE) (conforme art. 6, inc. VIII da Lei Municipal nº 3.242/2012)."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "pediatria",
+        "medicina"
+      ],
+      "especificos": "Código de Ética Médica. História e exame físico em pediatria. Semiologia pediátrica. Assistência integral à saúde da criança. O papel educativo do pediatra. Exame Físico do Recém-Nascido Crescimento e desenvolvimento. Fatores do crescimento e desenvolvimento. Necessidades afetivas. Parâmetro de crescimento e desenvolvimento. Higiene Alimentar. Princípios gerais da alimentação da criança. Aleitamento materno. Alimentação do Pré-escolar e escolar. Principais distrofias carenciais primárias. Doença diarreica Terapia de reidratação oral. Higiene Anti-Infecciosa. Imunização: Vacinação e Calendário de Vacinação. Prevenção de Acidentes na Infância. Primeiros socorros em Pediatria. Pediatria Clínica. Nutrição e distúrbios nutricionais. Doenças Infecciosas e Parasitárias. Intoxicações em Pediatria. Sistema digestivo: Sinopse de fisiologia Malformações. Gastrenterites Alergias Alimentares Desidratação. Desequilíbrios Hidroeletrolíticos, Acidose, Alcaloses. Sistema Respiratório: Sinopse de fisiologia Malformações. IVAS: Rinofaringites, Amidalites, Otites, Rino-sinusopatias, Bronquite, Bronquiolite, Pneumonias, Asma, Afecções pulmonares Crônicas. Sistema Cardiovascular: Sinopse de fisiologia Malformações congênitas. Insuficiência cardíaca, Reanimação Neonatal. Infecções: Febre Reumática, Miocardites. Sistema Nervoso: Sinopse de fisiologia, Malformações. Neoplasias na infância. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) - princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde."
+    },
+    {
+      "codigo": 614,
+      "nome": "Médico Pneumologista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 (01 ampla, 00 PcD)",
+      "salario": "R$ 6.351,46",
+      "carga": "12 horas semanais",
+      "taxa": "R$ 100,00",
+      "requisitos": [
+        "Bacharel em Medicina e Residência ou Especialização em Pneumologia, Registro Profissional no Conselho de Classe e Registro de Qualificação de Especialista (RQE) (conforme art. 6, inc. VIII da Lei Municipal nº 3.242/2012)."
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos (Anexo III)."
+        }
+      ],
+      "prova": "superior",
+      "comuns": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Código de Ética Médica. Métodos Diagnósticos em Pneumologia. Gripe. Pneumonias. Supurações Broncopulmonares. Antibioticoterapia. Micoses Pulmonares. Patologias Restritivas e Obstrutivas. Asma Brônquica. DPOC. Pneumopatias Intersticiais Difusas. Tromboembolismo Pulmonar. Vasculites Pulmonares. Cor Pulmonale. Hipertensão Pulmonar Primária. Manifestações Pulmonares da SIDA, Tuberculose Pulmonar e Extrapulmonar. Injúria Pulmonar Aguda e SARA. Broncoaspiração. Trauma Torácico. Doenças Pleurais. Tabagismo. Pneumoconioses. Neoplasias Malignas de Pulmão, Parede Torácica e Mediastino. Neoplasias Benignas de Pulmão. Síndrome da Apneia Obstrutiva do Sono. Insuficiência Respiratória. Ventilação Mecânica. Modos de Suporte Ventilatório Invasivos e Não Invasivos. Broncoscopia. Avaliação de Risco Cirúrgico. Pré e Pós-Operatório. Procedimentos Cirúrgicos Pulmonares. Procedimentos Cirúrgicos Pleurais. Complicações em Cirurgia Torácica. Propedêutica Cirúrgica do Tórax. Pneumotórax. Empiema Pleural. Tumores da Parede Torácica. Sistema Único de Saúde (SUS): evolução histórica da organização do sistema de saúde no Brasil e a construção do Sistema Único de Saúde (SUS) - princípios, diretrizes, estrutura, organização e arcabouço legal. Cenário epidemiológico do Brasil: transição demográfica e epidemiológica das DCNT e Agravos da Saúde. Ciência e tecnologia em saúde. Estrutura e funcionamento das instituições e suas relações com os serviços de saúde. Níveis progressivos de assistência à saúde. Políticas públicas do SUS para gestão de recursos físicos, financeiros, materiais e humanos. Sistema de planejamento do SUS: Planejamento estratégico e normativo. Direitos dos usuários do SUS. Participação e controle social. Ações e programas do SUS. Estudos e avaliação de indicadores de saúde: sistemas nacionais de informação para doenças transmissíveis e não transmissíveis. Vigilância em saúde."
+    }
+  ],
+  "comuns": {
+    "fundamental": {
+      "Língua Portuguesa": "Compreensão e interpretação de textos. Tipologia e gêneros textuais. Coerência e coesão textual. Formação e significação de palavras. Sinônimos e antônimos. Ordem alfabética. Sílaba: separação e classificação. Ortografia e acentuação. Tipos de frase. Pontuação. Morfologia: emprego e classificação das classes de palavras. Sintaxe: estrutura da oração e do período e termos essenciais e acessórios da oração.",
+      "Matemática": "Operações básicas: adição, subtração, multiplicação e divisão. Potenciação e Radiciação. Operações com números naturais. Expressões Numéricas. Problemas. Regra de três. Números primos. Múltiplos, Divisores, MDC e MMC. Operações Básicas com Polinômios. Equações do 1º grau, Sistemas de Equação do 1º grau. Leitura e identificação de dados apresentados em gráficos de colunas e Tabelas. Frações, Decimais e Dízimas. Regra de três. Transformação em dias, horas, minutos e segundos. Sistema de Medidas. Porcentagem. Sistema de Conjuntos. Sistema Monetário Brasileiro. Raciocínio lógico: Sequências Lógicas envolvendo números, letras e figuras.",
+      "Conhecimentos Gerais": "Cultura Geral: Fatos Políticos econômicos e sociais do Município, do Estado, do Brasil e do mundo ocorridos nos últimos 05 (cinco) anos, divulgados na mídia nacional e internacional. Humanidades: movimentos artísticos, culturais e sociais do Município, do Estado, do Brasil e do mundo. Conhecimentos Gerais e Atualidades: aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Município, do Estado, do Brasil e do mundo. Noções de cidadania. Símbolos nacionais, estaduais e municipais. Atualidades nos assuntos relacionados com economia, ecologia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, educação, religião, qualidade de vida, esportes, turismo, georreferenciamento, inovações tecnológicas e científicas do Município, do Estado, do Brasil e do mundo. Questões da realidade, econômica, cultural, história, geográfica e socioambiental do Município, do Estado, do Brasil e do mundo. Notícias em Geral: Site da Prefeitura de Lagoa Santa."
+    },
+    "medio": {
+      "Língua Portuguesa": "Compreensão e interpretação de textos. Gêneros e tipos de texto. Significação das palavras. Figuras de Sintaxe. Figuras de Linguagem. Articulação textual: operadores sequenciais, expressões referenciais. Coesão e coerência textual. Identificação, definição, classificação, flexão e emprego das classes de palavras; formação de palavras. Verbos: flexão, conjugação, vozes, correlação entre tempos e modos verbais. Concordância verbal e nominal. Regência verbal e nominal. Crase. Colocação pronominal. Estrutura da oração e do período: aspectos sintáticos e semânticos. Acentuação gráfica. Ortografia. Pontuação. Variação linguística.",
+      "Raciocínio Lógico": "Conjuntos numéricos: naturais, inteiros, racionais e reais. Operações de adição, subtração, multiplicação, divisão, potenciação e radiciação; números decimais; valor absoluto; propriedades no conjunto dos números naturais; decomposição de um número natural em fatores primos; múltiplos e divisores; máximo divisor comum e mínimo múltiplo comum. Razões e proporções: grandezas direta e inversamente proporcionais; regra de três simples e composta. Porcentagem. Grandezas e medidas: quantidade, tempo, comprimento, capacidade e massa. Equações do 1º grau, sistemas de equações do 1º grau e função do 1º grau: resolução de problemas. Média aritmética simples e ponderada. Noções de lógica matemática: proposições simples e compostas; conectivos lógicos; tabelas-verdade; negação de proposições; equivalências e implicações lógicas; quantificadores. Argumentação lógica: premissas e conclusões; inferências; análise e validade de argumentos. Diagramas lógicos. Linguagem dos conjuntos: notação e representação; elementos e relação de pertinência; igualdade de conjuntos; relação de inclusão e subconjuntos; conjunto unitário, conjunto vazio, conjunto universo e conjunto das partes; conjuntos finitos e infinitos; operações com conjuntos - união, interseção, diferença e complementar. Sequências lógicas com números, letras, palavras e figuras. Problemas de associação lógica e de verdades e mentiras. Análise combinatória: princípio fundamental da contagem, arranjos, permutações e combinações. Probabilidade: conceitos básicos e cálculo de probabilidades em espaços amostrais finitos. Resolução de problemas envolvendo raciocínio lógico e sequencial. EDITAL Nº 01/2026",
+      "Conhecimentos Gerais": "Cultura Geral: Fatos Políticos econômicos e sociais do Município, do Estado, do Brasil e do mundo ocorridos nos últimos 05 (cinco) anos, divulgados na mídia nacional e internacional. Humanidades: movimentos artísticos, culturais e sociais do Município, do Estado, do Brasil e do mundo. Conhecimentos Gerais e Atualidades: aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Município, do Estado, do Brasil e do mundo. Noções de cidadania. Símbolos nacionais, estaduais e municipais. Atualidades nos assuntos relacionados com economia, ecologia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, educação, religião, qualidade de vida, esportes, turismo, georreferenciamento, inovações tecnológicas e científicas do Município, do Estado, do Brasil e do mundo. Questões da realidade, econômica, cultural, história, geográfica e socioambiental do Município, do Estado, do Brasil e do mundo. Notícias em Geral: Site da Prefeitura de Lagoa Santa.",
+      "Legislação": "Conhecimento da legislação municipal no que se refere ao Estatuto dos Servidores Públicos do Município de Lagoa Santa (Lei Municipal nº 3.242/2012), Lei Orgânica do Município de Lagoa Santa. Plano de cargos e vencimentos da Prefeitura Municipal de Lagoa Santa/MG (Lei Municipal nº 3.241/2012). Conhecimento da Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência). Constituição da República Federativa do Brasil - Noções de Direito Constitucional: Constituição Brasileira: Título I - Dos Princípios Fundamentais. Título II - Dos Direitos e Garantias Fundamentais: do art. 5º ao art. 13. Título III Da Organização do Estado: Capítulo IV - Dos Municípios - art. 29, 29-A, 30, 31 e Capítulo VII - Da Administração Pública - art. 37, 38 e 39. Lei de Licitações e Contratos Administrativos (Lei Federal nº 14.133/2021). Legislações de Acesso à Informação (Decreto Estadual nº 45.969/2012 e Lei Federal nº 12.527/2011)."
+    },
+    "superior": {
+      "Língua Portuguesa": "Compreensão e interpretação de textos. Gêneros e tipos de textos. Variação linguística: diversidade de usos da língua. Discursos direto, indireto e indireto livre. Coerência e coesão textuais. Estratégias argumentativas. Processos de formação de palavras. Classes de palavras: identificação, flexão e emprego de substantivos, adjetivos, pronomes, verbos, advérbios, preposições e conjunções. Verbo: flexão, conjugação, correlação dos modos e tempos verbais, vozes. Estrutura da oração e do período: aspectos sintáticos e semânticos. Concordância verbal e nominal. Regência verbal e nominal. Uso dos pronomes relativos. Colocação dos pronomes pessoais oblíquos átonos. Emprego do sinal indicativo da crase. Usos da pontuação. Ortografia oficial. Acentuação gráfica.",
+      "Conhecimentos Gerais": "Cultura Geral: Fatos Políticos econômicos e sociais do Município, do Estado, do Brasil e do mundo ocorridos nos últimos 05 (cinco) anos, divulgados na mídia nacional e internacional. Humanidades: movimentos artísticos, culturais e sociais do Município, do Estado, do Brasil e do mundo. Conhecimentos Gerais e Atualidades: aspectos geográficos, históricos, físicos, econômicos, sociais, políticos e estatísticos do Município, do Estado, do Brasil e do mundo. Noções de cidadania. Símbolos nacionais, estaduais e municipais. Atualidades nos assuntos relacionados com economia, ecologia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, educação, religião, qualidade de vida, esportes, turismo, georreferenciamento, inovações tecnológicas e científicas do Município, do Estado, do Brasil e do mundo. Questões da realidade, econômica, cultural, história, geográfica e socioambiental do Município, do Estado, do Brasil e do mundo. Notícias em Geral: Site da Prefeitura de Lagoa Santa. EDITAL Nº 01/2026",
+      "Legislação": "Conhecimento da legislação municipal no que se refere ao Estatuto dos Servidores Públicos do Município de Lagoa Santa (Lei Municipal nº 3.242/2012), Lei Orgânica do Município de Lagoa Santa. Plano de cargos e vencimentos da Prefeitura Municipal de Lagoa Santa/MG (Lei Municipal nº 3.241/2012). Conhecimento da Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência). Constituição da República Federativa do Brasil - Noções de Direito Constitucional: Constituição Brasileira: Título I - Dos Princípios Fundamentais. Título II - Dos Direitos e Garantias Fundamentais: do art. 5º ao art. 13. Título III Da Organização do Estado: Capítulo IV - Dos Municípios - art. 29, 29-A, 30, 31 e Capítulo VII - Da Administração Pública - art. 37, 38 e 39. Lei de Licitações e Contratos Administrativos (Lei Federal nº 14.133/2021). Legislações de Acesso à Informação (Decreto Estadual nº 45.969/2012 e Lei Federal nº 12.527/2011)."
+    }
+  }
+}

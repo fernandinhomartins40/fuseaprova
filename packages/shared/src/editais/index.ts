@@ -24,6 +24,7 @@ import { PACOTE_SANTA_LUZIA_MG_2026 } from './santaLuziaMg2026/pacote.js';
 import { PACOTE_ITU_2026 } from './itu2026/pacote.js';
 import { PACOTE_SAO_JOSE_DOS_PINHAIS_2026 } from './saoJoseDosPinhais2026/pacote.js';
 import { PACOTE_CLAUDIO_2026 } from './claudio2026/pacote.js';
+import { PACOTE_LAGOA_SANTA_2026 } from './lagoaSanta2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -50,6 +51,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_ITU_2026,
   PACOTE_SAO_JOSE_DOS_PINHAIS_2026,
   PACOTE_CLAUDIO_2026,
+  PACOTE_LAGOA_SANTA_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */
