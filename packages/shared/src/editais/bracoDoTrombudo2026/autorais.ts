@@ -11,7 +11,10 @@ export const ASSUNTOS_AUTORAIS_BRACO_DO_TROMBUDO = assuntosAutoraisEducacao({
   'autoral-edu-ldb': PROFESSORES,
   'autoral-edu-eca': PROFESSORES,
   'autoral-edu-legislacao': PROFESSORES,
+  // Educação especial está na LDB (arts. 58 a 60), que o edital pede.
+  'autoral-edu-inclusao': PROFESSORES,
   'autoral-edu-didatica': PROFESSORES,
   'autoral-edu-desenvolvimento': PROFESSORES,
+  'autoral-edu-bncc': PROFESSORES,
   'autoral-edu-infantil': [4],
 });
