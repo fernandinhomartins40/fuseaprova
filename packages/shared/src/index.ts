@@ -37,3 +37,4 @@ export * from './redacao.js';
 export * from './radar.js';
 export * from './intensivo.js';
 export * from './hashTexto.js';
+export * from './chanceDeCair.js';

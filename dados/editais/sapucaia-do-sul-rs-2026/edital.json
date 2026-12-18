@@ -1,0 +1,170 @@
+{
+  "slug": "sapucaia-do-sul-rs-2026",
+  "pasta": "sapucaiaDoSul2026",
+  "constante": "SAPUCAIA_DO_SUL",
+  "municipio": "Sapucaia do Sul",
+  "uf": "RS",
+  "ano": 2026,
+  "camara": false,
+  "banca": "INQC",
+  "dataProva": "2027-02-28",
+  "cadastroReserva": true,
+  "orgao": "Prefeitura Municipal de Sapucaia do Sul",
+  "numero": "Concurso Público, Edital nº 01/2026 (Guarda Municipal)",
+  "publicacao": "2026-12-09",
+  "regime": "Estatutário, conforme a Lei Municipal nº 2.669/2004 e a Lei Complementar Municipal nº 27/2025 (item 1.8).",
+  "validade": "2 anos a contar da homologação, prorrogável (item 1.3).",
+  "links": [
+    {
+      "titulo": "Página do concurso no INQC",
+      "url": "https://concursos.inqc.org.br/informacoes/12/"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-12-09",
+      "texto": "Publicação do edital"
+    },
+    {
+      "inicio": "2026-12-10",
+      "fim": "2026-12-12",
+      "texto": "Impugnações ao edital"
+    },
+    {
+      "inicio": "2026-12-15",
+      "fim": "2026-12-16",
+      "texto": "Pedido de isenção da taxa de inscrição"
+    },
+    {
+      "inicio": "2026-12-16",
+      "fim": "2027-01-17",
+      "texto": "Inscrições"
+    },
+    {
+      "inicio": "2027-01-18",
+      "texto": "Último dia para pagar o boleto e entregar laudo PcD e comprovante do Tribunal do Júri"
+    },
+    {
+      "inicio": "2027-02-03",
+      "texto": "Resultado final das inscrições homologadas"
+    },
+    {
+      "inicio": "2027-02-19",
+      "texto": "Cartão de Convocação de Etapa (CCE), com local e horário da prova"
+    },
+    {
+      "inicio": "2027-02-28",
+      "texto": "Prova objetiva, às 9h",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-02-28",
+      "texto": "Gabarito preliminar da prova objetiva",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-03-15",
+      "texto": "Resultado final da prova objetiva e convocação para o exame toxicológico",
+      "provavel": true
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-12-16",
+    "fim": "2027-01-17"
+  },
+  "provas": [
+    {
+      "nivel": "medio",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 15,
+          "valor": 1,
+          "total": 15
+        },
+        {
+          "nome": "Raciocínio Lógico e Matemática",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Noções de Legislação",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Informática",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 20,
+          "valor": 2,
+          "total": 40
+        }
+      ]
+    }
+  ],
+  "notaMinima": "No mínimo 50% dos pontos da prova objetiva (35 de 70) e não zerar nenhuma disciplina (item 8.9).",
+  "retificacoes": [],
+  "cargos": [
+    {
+      "codigo": 1,
+      "nome": "Guarda Municipal",
+      "nivel": "medio",
+      "vagas": 15,
+      "vagasTexto": "15 (14 AC + 1 PcD)",
+      "salario": "R$ 2.830,59",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 110,00",
+      "requisitos": [
+        "Ensino Médio Completo + CNH (Carteira Nacional de Habilitação cat. AB)"
+      ],
+      "fases": [
+        {
+          "nome": "Exame toxicológico",
+          "carater": "Eliminatório",
+          "detalhe": "2ª etapa, para os classificados dentro do corte da prova objetiva (item 10)."
+        },
+        {
+          "nome": "Teste de aptidão física (TAF)",
+          "carater": "Eliminatório",
+          "detalhe": "3ª etapa, para os aptos no exame toxicológico (item 11 e Anexo III)."
+        },
+        {
+          "nome": "Avaliação psicológica",
+          "carater": "Eliminatório",
+          "detalhe": "4ª etapa, para os aptos no TAF (item 12)."
+        },
+        {
+          "nome": "Investigação social",
+          "carater": "Eliminatório",
+          "detalhe": "5ª etapa, para os recomendados na avaliação psicológica (item 13)."
+        },
+        {
+          "nome": "Curso de formação",
+          "carater": "classificatório e eliminatório",
+          "detalhe": "6ª etapa (item 14)."
+        }
+      ],
+      "prova": "medio",
+      "area": "social_juridico",
+      "profissoes": [
+        "guarda_municipal"
+      ],
+      "especificos": "1. Noções de Direito Constitucional: 1.1 Aplicabilidade das normas constitucionais. 1.2 Princípios Fundamentais (arts. 1º ao 4º da CF/88). 1.3 Direitos e Garantias Fundamentais. 1.4. Segurança Pública na Constituição Federal. 2. Noções de Direito Administrativo: 2.1 Organização Administrativa. 2.2 Princípios que regem a Administração Pública (art. 37 da CF/88). 2.3 Poderes Administrativos. 2.4. Atos Administrativos. 2.5 Responsabilidade Civil da Administração Pública. 2.6 Improbidade administrativa (Lei nº 8.429, de 2 de junho de 1992) 3. Noções de Direito Penal: 3.1 Código Penal Brasileiro (Decreto-Lei nº 2.848/1940). 3.2 Conceito de crime e contravenção penal. 3.3 Tipicidade, ilicitude e culpabilidade. 3.4 Excludentes de ilicitude e de culpabilidade. 3.5 Crimes contra a pessoa. 3.6 Crimes contra o patrimônio. 3.7 Crimes contra a Administração Pública. 3.8 Abuso de autoridade (noções gerais). 3.9 Lei de Drogas: aspectos penais básicos. 4. Noções de Direito Processual Penal: 4.1 Código de Processo Penal (Decreto-Lei nº 3.689/1941). 4.2 Inquérito policial. 4.3 Prisão: espécies e requisitos legais. 4.4 Prisão em flagrante. 4.5 Autoridade policial e seus limites legais. 4.6 Cadeia de custódia da prova. 4.7 Provas no processo penal. 4.8 Noções gerais de procedimento penal. 4.9 Atuação do agente público na persecução penal. 5. Legislação Penal Especial: 5.1 Estatuto da Criança e do Adolescente – ECA (Lei nº 8.069/1990). 5.2 Estatuto da Pessoa Idosa (Lei nº 10.741/2003). 5.3 Lei Maria da Penha (Lei nº 11.340/2006). 5.4 Lei de Abuso de Autoridade (Lei nº 13.869/2019). 5.5 Lei das Contravenções Penais (Decreto-Lei nº 3.688/1941). 5.6 Lei Antidrogas (Lei nº 11.343/2006): noções gerais. 6. Legislação de Trânsito: 6.1 Código de Trânsito Brasileiro – CTB (Lei nº 9.503/1997). 6.2 Normas gerais de circulação e conduta. 6.3 Infrações, penalidades e medidas administrativas. 6.4 Sinalização de trânsito. 6.5 Crimes de trânsito. 6.6 Competências dos órgãos e entidades de trânsito. 6.7 Atuação da Guarda Municipal no trânsito. 7. Técnicas Operacionais e Procedimentos: 7.1 Abordagem de pessoas e veículos. 7.2 Patrulhamento preventivo. 7.3 Preservação do local de ocorrência. 7.4 Uso diferenciado da força. 7.5 Algemação: critérios legais. 7.6 Noções de armamento e tiro, conforme a legislação vigente. 7.7 Comunicação operacional. 8. Segurança Pública e Cidadania: 8.1 Conceito de segurança pública. 8.2 Mediação de conflitos. 8.3 Direitos humanos aplicados à segurança pública. 8.4 Ética profissional do agente público. 9. Noções de Primeiros Socorros: 9.1 Atendimento inicial à vítima. 9.2 Hemorragias. 9.3 Fraturas. 9.4 Queimaduras. 9.5 Parada cardiorrespiratória. 9.6 Transporte de acidentados. 10. Lei Complementar Municipal nº 27, de 22 de maio de 2025 e seu Anexo (Código de Conduta da Guarda Municipal de Sapucaia do Sul)."
+    }
+  ],
+  "comuns": {
+    "medio": {
+      "Língua Portuguesa": "1. Leitura, compreensão e interpretação de textos: 1.1 Leitura e compreensão de textos verbais e não verbais, considerando diferentes linguagens e suportes. 1.2 Interpretação de textos narrativos, descritivos, dissertativo-argumentativos, expositivos e injuntivos. 1.3 Análise de textos literários e não literários. 1.4 Leitura e interpretação de contos, fábulas, charges, tirinhas e textos multimodais. 2. Argumentação e estratégias argumentativas: 2.1 Técnicas de argumentação. 2.2 Indução e dedução. 2.3 Dialética. 2.4 Contra-argumentação. 3. Coesão e coerência textual: 3.1 Coesão referencial e sequencial. 3.2 Anáfora, catáfora e dêixis. 3.3 Substituição e elipse. 3.4 Emprego de conectivos. 3.5 Articulação entre as partes do texto. 3.6 Condições de coerência e interpretabilidade. 4. Relações semânticas e construção de sentidos. 5. Figuras de linguagem. 6. Tópicos Gramaticais: 6.1 Fonética e fonologia. 6.2 Ortografia e acentuação gráfica. 6.3 Classes gramaticais. 6.4 Sintaxe. 6.5 Concordância. 6.6 Regência. 6.7 Pontuação. 6.8 Uso correto dos sinais de pontuação: ponto final, vírgula, ponto e vírgula, dois pontos, ponto de interrogação, ponto de exclamação, reticências, travessão e aspas.",
+      "Raciocínio Lógico e Matemática": "1. Estrutura do Pensamento Lógico: 1.1 Princípios do raciocínio lógico. 1.2 Tipos de raciocínio: dedutivo, indutivo e abdutivo. 1.3 Identificação e análise de argumentos válidos e inválidos. 2. Lógica Proposicional: 2.1 Proposições simples e compostas. 2.2 Conectivos lógicos: negação, conjunção, disjunção, condicional e bicondicional. 2.3 Tabelas-verdade. 2.4 Negação de proposições compostas. 2.5 Equivalências lógicas. 2.6 Leis de De Morgan. 2.7 Implicações e relações lógicas entre proposições. 3. Lógica Argumentativa: 3.1 Estrutura dos argumentos lógicos. 3.2 Validade e invalidade de argumentos. 3.3 Inferências lógicas. 3.4 Identificação de falácias argumentativas. 4. Teoria dos Conjuntos: 4.1 Conceitos básicos de conjuntos. 4.2 Operações com conjuntos: união, interseção, diferença e complemento. 4.3 Diagramas de Venn. 4.4 Resolução de problemas envolvendo conjuntos. 5. Análise Combinatória: 5.1 Princípios fundamentais da contagem. 5.2 Permutações. 5.3 Arranjos. 5.4 Combinações. 6. Porcentagem. 7. Probabilidade. 8. Raciocínio Quantitativo e Sequencial: 8.1 Identificação de padrões e regularidades. 8.2 Sequências numéricas e lógicas 8.3 Identificação e determinação de elementos de sequências. 8.4 Relações entre números, quantidades e grandezas. 8.5 Resolução de problemas envolvendo raciocínio lógico e quantitativo. 8.6 Interpretação de tabelas, gráficos e informações quantitativas. 9. Lógica Situacional e Estratégica: 9.1 Interpretação de cenários com múltiplas variáveis. 9.2 Planejamento lógico e previsão de consequências. 9.3 Estratégias de otimização e priorização. 9.4 Tomada de decisão racional e fundamentada. 10. Raciocínio Verbal.",
+      "Noções de Legislação": "1. Constituição Federal, arts. 37 a 41. 2. Lei Federal nº 13.022/2014 (Estatuto Geral das Guardas Municipais). 3. Lei Orgânica do Município de Sapucaia do Sul. 4. Lei nº 2.028/1997 (Estatuto dos Servidores Públicos Municipais de Sapucaia do Sul).",
+      "Informática": "1. Microsoft Windows (versões 10 e 11): 1.1 Área de trabalho e seus componentes. 1.2 Ícones: tipos, funções e atalhos. 1.3 Janelas: abrir, fechar, minimizar, maximizar e alternar. 1.4 Menus, barras de tarefas e área de notificação. 1.5 Teclas de atalho e combinações mais utilizadas. 1.6 Arquivos: conceitos, extensões, criação, renomeação, cópia, exclusão e organização. 1.7 Pastas e subpastas: criação, organização e gerenciamento. 1.8 Programas e aplicativos: instalação, execução e encerramento. 1.9 Ferramentas básicas do sistema (Explorador de Arquivos, Configurações e Painel de Controle). 2. Microsoft Office (versão 2007 ou superior): 2.1 Microsoft Word. 2.2 Microsoft Excel. 3. Internet, Intranet e Correio Eletrônico (E-mail) 4. Segurança da Informação: 4.1 Conceitos básicos de segurança da informação. 4.2 Backup: conceito, tipos e importância. 4.3 Antivírus: finalidade e funcionamento. 4.4 Firewall: conceito e proteção de redes. 4.5 Antispyware e proteção contra softwares maliciosos. 4.6 Cuidados básicos no uso de computadores e da internet."
+    }
+  }
+}

@@ -18,7 +18,7 @@ const AZUL_IOS = '#0A84FF';
 const VERDE_PLAY = '#01875F';
 
 /* Logos oficiais em 3D: cópias escurecidas atrás dão a espessura; brilho recortado pela forma do logo ---- */
-const Logo3D: React.FC<{ src: string; x: number; y: number; tamanho: number; em: number; fase?: number; prof?: number; raio?: number }> = ({ src, x, y, tamanho, em, fase = 0, prof = 2.4, raio = 0 }) => {
+export const Logo3D: React.FC<{ src: string; x: number; y: number; tamanho: number; em: number; fase?: number; prof?: number; raio?: number }> = ({ src, x, y, tamanho, em, fase = 0, prof = 2.4, raio = 0 }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   if (f < em - 1) return null;
@@ -74,7 +74,7 @@ const Toque: React.FC<ToqueT> = ({ em, x, y, duplo }) => {
   return <>{[pulso(0), duplo ? pulso(7) : null]}</>;
 };
 
-const Aparelho: React.FC<{ tipo: Tipo; x: number; y: number; largura: number; em: number; de?: 'baixo' | 'esquerda' | 'direita'; giro?: number; telas: ItemTela[]; toques?: ToqueT[]; sai?: number }> = ({ tipo, x, y, largura, em, de = 'baixo', giro = 0, telas, toques = [], sai }) => {
+export const Aparelho: React.FC<{ tipo: Tipo; x: number; y: number; largura: number; em: number; de?: 'baixo' | 'esquerda' | 'direita'; giro?: number; telas: ItemTela[]; toques?: ToqueT[]; sai?: number }> = ({ tipo, x, y, largura, em, de = 'baixo', giro = 0, telas, toques = [], sai }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const ios = tipo === 'iphone';
@@ -582,7 +582,7 @@ const Quadro: React.FC<{ em: number[] }> = ({ em }) => {
 };
 
 /** Endereço do site em destaque: tarja de vidro com cadeado, digitada no tempo da fala, e brilho quando completa. */
-const SiteNaTela: React.FC<{ em: number; ate: number; y: number }> = ({ em, ate, y }) => {
+export const SiteNaTela: React.FC<{ em: number; ate: number; y: number }> = ({ em, ate, y }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   if (f < em - 6) return null;

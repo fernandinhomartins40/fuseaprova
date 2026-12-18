@@ -37,6 +37,8 @@ export interface LinhaAuditoria {
   comProva: number;
   passou: boolean;
   motivos: string[];
+  /** D81: o que não reprova o cargo, mas o dono precisa ver (ex.: pacote sem os temas do edital). */
+  avisos: string[];
 }
 
 export async function auditarConcurso(
@@ -88,10 +90,12 @@ export async function auditarConcurso(
     ).length;
 
     const motivos: string[] = [];
+    const avisos: string[] = [];
     if (profissao < MIN_QUESTOES_PROFISSAO)
       motivos.push(`${profissao} questões da profissão (mínimo ${MIN_QUESTOES_PROFISSAO})`);
     if (outras.size > 0) motivos.push(`${outras.size} questões de outra profissão`);
-    if (temas.length === 0) motivos.push('o pacote do edital não lista os temas do específico');
+    // D81: sem a lista de temas, não há o que medir: vira aviso e não trava a venda.
+    if (temas.length === 0) avisos.push('o pacote do edital não lista os temas do específico');
     else if (cobertos / temas.length < MIN_TEMAS_COBERTOS)
       motivos.push(
         `${cobertos} de ${temas.length} temas do edital com ${MIN_QUESTOES_TEMA_AUDITORIA}+ questões (mínimo 70%)`,
@@ -114,6 +118,7 @@ export async function auditarConcurso(
       comProva: recebidas.length,
       passou: motivos.length === 0,
       motivos,
+      avisos,
     });
   }
   return { concurso: concurso.nome, linhas };
@@ -176,6 +181,11 @@ export function descreverAuditoria(r: {
   saida.push(...linhas.map(fmt));
   for (const l of r.linhas.filter((x) => !x.passou))
     saida.push(`- ${l.cargo}: ${l.motivos.join('; ')}`);
+  const comAviso = r.linhas.filter((x) => x.avisos.length).length;
+  if (comAviso)
+    saida.push(
+      `Aviso em ${comAviso} cargos: ${r.linhas.find((x) => x.avisos.length)!.avisos.join('; ')}.`,
+    );
   const ok = r.linhas.filter((l) => l.passou).length;
   saida.push(`${ok} de ${r.linhas.length} cargos passaram.`);
   return saida.join('\n');

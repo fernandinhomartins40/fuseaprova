@@ -192,6 +192,8 @@ export const DesempenhoResposta = z.object({
     temasNaTrilha: z.number().int(),
     revisoesPendentes: z.number().int(),
     trilhaConcluida: z.boolean(),
+    /** D78: questões de chance alta do cargo que o aluno ainda não acertou (atalho "Mais cobradas"). */
+    maisCobradas: z.number().int().optional(),
   }),
   proximoPasso: z.enum(['revisao', 'trilha', 'treino']),
   disciplinas: z.array(
@@ -211,13 +213,21 @@ export const DesempenhoResposta = z.object({
       dominio: z.number().min(0).max(1).nullable(),
       tentativas: z.number().int(),
       ultimaEm: DataHora.nullable(),
+      /** D78: o assunto está entre os 20% que mais caem na banca. */
+      maisCai: z.boolean().optional(),
     }),
   ),
 });
 export type DesempenhoResposta = z.infer<typeof DesempenhoResposta>;
 
 /** POST /reforco/iniciar — sem assunto: treino inteligente; com assunto: reforço do tema. */
-export const IniciarReforcoEntrada = z.object({ assuntoId: Uuid.optional() }).default({});
+export const IniciarReforcoEntrada = z
+  .object({
+    assuntoId: Uuid.optional(),
+    /** D78: "Mais cobradas": questões de chance alta do cargo que o aluno ainda não acertou. */
+    maisCobradas: z.boolean().optional(),
+  })
+  .default({});
 export type IniciarReforcoEntrada = z.input<typeof IniciarReforcoEntrada>;
 
 /** PUT /questoes/:id/anotacao — anotação pessoal (D28). */

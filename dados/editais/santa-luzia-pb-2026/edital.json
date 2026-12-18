@@ -1,0 +1,1053 @@
+{
+  "slug": "santa-luzia-pb-2026",
+  "pasta": "santaLuziaPb2026",
+  "constante": "SANTA_LUZIA_PB",
+  "municipio": "Santa Luzia",
+  "uf": "PB",
+  "ano": 2026,
+  "camara": false,
+  "banca": "EDUCA-PB",
+  "dataProva": "2027-02-21",
+  "cadastroReserva": true,
+  "orgao": "Prefeitura Municipal de Santa Luzia",
+  "numero": "Concurso Público de Provas e Títulos, Edital Normativo nº 01/2026",
+  "publicacao": "2026-12-02",
+  "regime": "Estatutário, com estágio probatório de 3 anos (item 15.13 do Edital Normativo nº 02/2026).",
+  "validade": "1 ano a partir da homologação, prorrogável por igual período (item 17.1 do Edital Normativo nº 02/2026).",
+  "links": [
+    {
+      "titulo": "Página do concurso na EDUCA",
+      "url": "https://educapb.selecao.net.br/informacoes/9/"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-12-08",
+      "fim": "2026-12-16",
+      "texto": "Solicitação de isenção da taxa de inscrição.",
+      "provavel": true
+    },
+    {
+      "inicio": "2026-12-08",
+      "fim": "2027-01-10",
+      "texto": "Inscrições pela internet, das 8h do primeiro dia às 23h59 do último dia.",
+      "provavel": true
+    },
+    {
+      "inicio": "2026-12-31",
+      "texto": "Divulgação do resultado preliminar dos pedidos de isenção.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-01-06",
+      "texto": "Divulgação do resultado oficial dos pedidos de isenção.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-01-12",
+      "texto": "Divulgação da relação de inscrições homologadas.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-02-21",
+      "texto": "Provas objetivas dos níveis básico e médio/técnico, no turno da manhã. Data indicada no item 4.14 e no cronograma; o item 9.1 apresenta a data divergente de 14/02/2027.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-02-21",
+      "texto": "Provas objetivas de nível superior, no turno da tarde. Data indicada no item 4.14 e no cronograma; o item 9.1 apresenta a data divergente de 14/02/2027.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-02-24",
+      "texto": "Divulgação do gabarito preliminar.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-03-15",
+      "texto": "Divulgação do gabarito definitivo.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-03-15",
+      "texto": "Divulgação do resultado preliminar das provas objetivas.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-03-29",
+      "texto": "Divulgação do resultado final das provas objetivas.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-04-01",
+      "fim": "2027-04-02",
+      "texto": "Entrega dos documentos da prova de títulos.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-04-04",
+      "texto": "Realização das provas práticas.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-04-09",
+      "texto": "Divulgação do resultado preliminar das provas práticas.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-04-20",
+      "texto": "Divulgação do resultado preliminar das provas de títulos.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-04-20",
+      "texto": "Divulgação do resultado oficial das provas práticas.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-04-27",
+      "texto": "Divulgação do resultado oficial das provas de títulos.",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-05-04",
+      "texto": "Resultado final do concurso.",
+      "provavel": true
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-12-08",
+    "fim": "2027-01-10"
+  },
+  "provas": [
+    {
+      "nivel": "motorista",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 15,
+          "valor": 2,
+          "total": 30
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 10,
+          "valor": 1,
+          "total": 10
+        },
+        {
+          "nome": "Conhecimentos Específicos e Gerais",
+          "questoes": 15,
+          "valor": 4,
+          "total": 60
+        }
+      ]
+    },
+    {
+      "nivel": "fundamental",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 15,
+          "valor": 2,
+          "total": 30
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 10,
+          "valor": 1,
+          "total": 10
+        },
+        {
+          "nome": "Conhecimentos Específicos e Gerais",
+          "questoes": 15,
+          "valor": 4,
+          "total": 60
+        }
+      ]
+    },
+    {
+      "nivel": "medio",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 15,
+          "valor": 2,
+          "total": 30
+        },
+        {
+          "nome": "Informática",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 15,
+          "valor": 4,
+          "total": 60
+        }
+      ]
+    },
+    {
+      "nivel": "condutor_socorrista",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 15,
+          "valor": 2,
+          "total": 30
+        },
+        {
+          "nome": "Informática",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 15,
+          "valor": 4,
+          "total": 60
+        }
+      ]
+    },
+    {
+      "nivel": "superior",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 2,
+          "total": 20
+        },
+        {
+          "nome": "Noções de Informática",
+          "questoes": 10,
+          "valor": 1,
+          "total": 10
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 10,
+          "valor": 1,
+          "total": 10
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 20,
+          "valor": 3,
+          "total": 60
+        }
+      ]
+    }
+  ],
+  "notaMinima": "Pelo menos 50% dos pontos da prova objetiva, sem zerar qualquer disciplina (item 8.1, quadros A a E, e itens 12.7 e 12.8 do Edital Normativo nº 02/2026). Motorista D e Condutor Socorrista também devem obter conceito APTO na prova prática, com pelo menos 70 pontos (item 10.5).",
+  "retificacoes": [
+    {
+      "data": "2026-12-11",
+      "titulo": "Edital Normativo nº 02/2026 – Retificação",
+      "resumo": "Inclui cotas para pessoas pretas e pardas, redistribui as 168 vagas entre ampla concorrência, pessoas com deficiência e pessoas negras e estabelece o procedimento de confirmação da autodeclaração. Prorroga a solicitação de isenção até 16/12/2026, altera os resultados preliminar e oficial da isenção para 31/12/2026 e 06/01/2027 e corrige a nomenclatura de Enfermeiro ESF para Enfermeiro."
+    }
+  ],
+  "cargos": [
+    {
+      "codigo": 1,
+      "nome": "Auxiliar de Serviços Gerais",
+      "nivel": "fundamental",
+      "vagas": 25,
+      "vagasTexto": "25 (19 AC + 01 PcD + 05 PPP)",
+      "salario": "R$ 1.650,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 70,00",
+      "requisitos": [
+        "Ensino Fundamental Incompleto"
+      ],
+      "fases": [],
+      "prova": "fundamental",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "servicos_gerais"
+      ],
+      "especificos": "O Mundo, o Brasil e o Estado da Paraíba: política, economia, regiões brasileiras, sociedade, educação, segurança, artes e literatura e suas vinculações históricas. Escritores e Poetas famosos da Paraíba e do Brasil. História, Educação, Cultura e Geografia. Atualidades regionais, nacionais e internacionais veiculadas pela mídia nos últimos tempos. Sociedade e saúde: Aspectos gerais, históricos, econômicos, geográficos, social e cultural do Município de Santa Luzia - PB. Lei Orgânica do Município de Santa Luzia - PB.Doenças, surtos e epidemias divulgados pela mídia brasileira e internacional na atualidade, Mundo do trabalho: profissões e inovações tecnológicas, Sociedade, internet e fake News, Movimentos sociais. Trabalho, Previdência e outras questões sociais. Meio ambiente.Políticas de inclusão e combate à discriminação. Direitos das minorias: indígenas, quilombolas, LGBTQIA+, pessoas com deficiência. Globalização e economia mundial: Efeitos da globalização na economia brasileira. Comércio internacional e blocos econômicos (Mercosul, Nafta, União Europeia). Fluxo de capitais e investimentos estrangeiros. - Impactos das crises econômicas globais no Brasil. Políticas econômicas e seus impactos na sociedade: Política monetária: juros, inflação, câmbio. Política fiscal: impostos, gastos públicos, orçamento. Papel do Banco Central e do Tesouro Nacional. Programas sociais. Conceito de sustentabilidade e seus pilares: ambiental, econômico, social. Agenda 2030 e os Objetivos de Desenvolvimento Sustentável (ODS). Tecnologias limpas e economia circular.Uso da água em procedimentos de limpeza e higienização. Limpeza e computadores e equipamentos eletrônicos. Limpeza de área externa. Organização das rotinas de limpeza. Equipamentos, materiais e procedimentos utilizados em varrição, limpeza, higienização e organização de ambientes de trabalho. Limpeza e higienização de banheiros e cozinhas. Recolhimento e separação de resíduos sólidos. Atendimento ao público. Conhecimentos sobre as normas, leis e atribuições inerentes ao cargo. Normas de segurança e proteção; Noções sobre manuseio e utilização de equipamentos de proteção: acidentes e prevenção; Noções de Primeiros Socorros. Ética profissional. Limpeza e organização. Materiais corrosivos utilizados em limpeza e manutenção. Materiais de limpeza. Materiais recicláveis. Como reaproveitar e evitar o desperdício dos alimentos. Culinária sustentável. Noções de limpeza urbana. Noções de manutenção de prédios. Procedimentos, normas, técnicas e equipamentos utilizados em serviços de limpeza e higienização. Reciclagem e preservação ambiental. Saúde e segurança no ambiente de trabalho. Primeiros Socorros, Corpo de Bombeiros. Atribuições do Cargo."
+    },
+    {
+      "codigo": 4,
+      "nome": "Gari",
+      "nivel": "fundamental",
+      "vagas": 8,
+      "vagasTexto": "08 (06 AC + 01 PcD + 01 PPP)",
+      "salario": "R$ 1.650,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 70,00",
+      "requisitos": [
+        "Ensino Fundamental Incompleto"
+      ],
+      "fases": [],
+      "prova": "fundamental",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "coletor",
+        "servicos_gerais"
+      ],
+      "especificos": "O Mundo, o Brasil e o Estado da Paraíba: política, economia, regiões brasileiras, sociedade, educação, segurança, artes e literatura e suas vinculações históricas. Escritores e Poetas famosos da Paraíba e do Brasil. História, Educação, Cultura e Geografia. Atualidades regionais, nacionais e internacionais veiculadas pela mídia nos últimos tempos. Sociedade e saúde: Aspectos gerais, históricos, econômicos, geográficos, social e cultural do Município de Santa Luzia. Lei Orgânica do Município de Santa Luzia. Doenças, surtos e epidemias divulgados pela mídia brasileira e internacional na atualidade, Mundo do trabalho: profissões e inovações tecnológicas, Sociedade, internet e fake News, Movimentos sociais. Trabalho, Previdência e outras questões sociais. Meio ambiente. Políticas de inclusão e combate à discriminação. Direitos das minorias: indígenas, quilombolas, LGBTQIA+, pessoas com deficiência. Globalização e economia mundial: Efeitos da globalização na economia brasileira. Comércio internacional e blocos econômicos (Mercosul, Nafta, União Europeia). Fluxo de capitais e investimentos estrangeiros. - Impactos das crises econômicas globais no Brasil. Políticas econômicas e seus impactos na sociedade: Política monetária: juros, inflação, câmbio. Política fiscal: impostos, gastos públicos, orçamento. Papel do Banco Central e do Tesouro Nacional. Programas sociais. Conceito de sustentabilidade e seus pilares: ambiental, econômico, social. Agenda 2030 e os Objetivos de Desenvolvimento Sustentável (ODS). Tecnologias limpas e economia circular. Capinação. Roçagem. Limpeza de bocas-de-lobo ou bueiros. Limpeza de córregos. Pintura de guias. Remoção de entulho. Recolhimento de animais mortos. Limpeza de logradouros e vias públicas. Resíduos sólidos urbanos. Resíduos de residências, da limpeza pública urbana, dos comércios e de prestadores de serviços. Resíduos industriais. Resíduos hospitalares. Resíduos de construção civil. Aterros sanitários e lixões. Coleta seletiva. Procedimentos de varrição de ruas. Procedimentos, técnicas e normas de saneamento básico. Qualidade da água. Poluição do ar. Poluição ambiental e reciclagem. Limpeza e higienização. Atendimento ao público. Coleta de lixo e tipos de recipientes. Conhecimentos sobre as normas, leis e atribuições inerentes ao cargo. Equipamentos de segurança (E.P.I. e E.P.C.). Ética profissional. Ferramentas e equipamentos da área. Limpeza de equipamentos e conservação de materiais. Limpeza e organização. Noções básicas de higiene: corporal, da habitação, dos hábitos. Noções básicas de preservação da natureza. Noções básicas de trabalho de acordo com as atribuições do cargo. Organização do local de trabalho. Planejamento e organização das atividades de trabalho. Norma Regulamentadora Nº 38 - Atividades de Limpeza Urbana e Manejo de Resíduos Sólidos.Primeiros Socorros. Corpo de Bombeiros. Atribuições do Cargo."
+    },
+    {
+      "codigo": 7,
+      "nome": "Coveiro",
+      "nivel": "fundamental",
+      "vagas": 2,
+      "vagasTexto": "02",
+      "salario": "R$ 1.650,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 70,00",
+      "requisitos": [
+        "Ensino Fundamental Incompleto"
+      ],
+      "fases": [],
+      "prova": "fundamental",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "servicos_gerais"
+      ],
+      "especificos": "O Mundo, o Brasil e o Estado da Paraíba: política, economia, regiões brasileiras, sociedade, educação, segurança, artes e literatura e suas vinculações históricas. Escritores e Poetas famosos da Paraíba e do Brasil. História, Educação, Cultura e Geografia. Atualidades regionais, nacionais e internacionais veiculadas pela mídia nos últimos tempos. Sociedade e saúde: Aspectos gerais, históricos, econômicos, geográficos, social e cultural do Município de Santa Luzia - PB. Lei Orgânica do Município de Santa Luzia - PB. Doenças, surtos e epidemias divulgados pela mídia brasileira e internacional na atualidade, Mundo do trabalho: profissões e inovações tecnológicas, Sociedade, internet e fake News, Movimentos sociais. Trabalho, Previdência e outras questões sociais. Meio ambiente. Políticas de inclusão e combate à discriminação. Direitos das minorias: indígenas, quilombolas, LGBTQIA+, pessoas com deficiência. Globalização e economia mundial: Efeitos da globalização na economia brasileira. Comércio internacional e blocos econômicos (Mercosul, Nafta, União Europeia). Fluxo de capitais e investimentos estrangeiros. - Impactos das crises econômicas globais no Brasil. Políticas econômicas e seus impactos na sociedade: Política monetária: juros, inflação, câmbio. Política fiscal: impostos, gastos públicos, orçamento. Papel do Banco Central e do Tesouro Nacional. Programas sociais. Conceito de sustentabilidade e seus pilares: ambiental, econômico, social. Agenda 2030 e os Objetivos de Desenvolvimento Sustentável (ODS). Tecnologias limpas e economia circular. Organização do cemitério. Limpeza de covas e jazigos. Procedimentos utilizados para cavar e cobrir sepulturas. Carregamento de caixões. Preparação das covas e dos túmulos. Procedimentos, equipamentos e materiais utilizados em limpeza, organização, higienização e manutenção de cemitérios. Atendimento ao público em cemitérios. Conhecimentos sobre as normas, leis e atribuições inerentes ao cargo de Coveiro (a) .Equipamentos de segurança em serviços de limpeza em cemitérios. Ética profissional. Limpeza e organização em cemitérios. Manutenção de cemitérios. Materiais corrosivos utilizados em limpeza e manutenção de cemitérios. Materiais de limpeza utilizados em cemitérios. Materiais recicláveis descartados em cemitérios. Noções de instalações elétricas e hidráulicas em cemitérios. Noções de limpeza urbana. Norma regulamentadora 32 - NR 32 (segurança e saúde no trabalho em serviços de saúde). Planejamento e organização das atividades de trabalho no cemitério. Procedimentos de sepultamento, exumação e cremação. Reciclagem e preservação ambiental. Saúde e segurança no trabalho em cemitérios. Tipos de covas. Primeiros Socorros, Corpo de Bombeiros. Atribuições do Cargo."
+    },
+    {
+      "codigo": 8,
+      "nome": "Motorista D",
+      "nivel": "fundamental",
+      "vagas": 15,
+      "vagasTexto": "15 (12 AC + 01 PcD + 02 PPP)",
+      "salario": "R$ 1.650,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 70,00",
+      "requisitos": [
+        "Ensino Fundamental Incompleto + CNH Categoria D"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "classificatório e eliminatório",
+          "detalhe": "Condução de ônibus escolar; mínimo de 70 pontos. Convocação de até cinco vezes o número de vagas, respeitados os empates (itens 10.1, 10.5 e 10.8)."
+        }
+      ],
+      "prova": "motorista",
+      "area": "operacional",
+      "profissoes": [
+        "motorista"
+      ],
+      "especificos": "O Mundo, o Brasil e o Estado da Paraíba: política, economia, regiões brasileiras, sociedade, educação, segurança, artes e literatura e suas vinculações históricas. Escritores e Poetas famosos da Paraíba e do Brasil. História, Educação, Cultura e Geografia. Atualidades regionais, nacionais e internacionais veiculadas pela mídia nos últimos tempos. Sociedade e saúde: Aspectos gerais, históricos, econômicos, geográficos, social e cultural do Município de Santa Luzia - PB. Lei Orgânica do Município de Santa Luzia - PB. Doenças, surtos e epidemias divulgados pela mídia brasileira e internacional na atualidade, Mundo do trabalho: profissões e inovações tecnológicas, Sociedade, internet e fake News, Movimentos sociais. Trabalho, Previdência e outras questões sociais. Meio ambiente. Políticas de inclusão e combate à discriminação. Direitos das minorias: indígenas, quilombolas, LGBTQIA+, pessoas com deficiência. Globalização e economia mundial: Efeitos da globalização na economia brasileira. Comércio internacional e blocos econômicos (Mercosul, Nafta, União Europeia). Fluxo de capitais e investimentos estrangeiros. - Impactos das crises econômicas globais no Brasil. Políticas econômicas e seus impactos na sociedade: Política monetária: juros, inflação, câmbio. Política fiscal: impostos, gastos públicos, orçamento. Papel do Banco Central e do Tesouro Nacional. Programas sociais. Conceito de sustentabilidade e seus pilares: ambiental, econômico, social. Agenda 2030 e os Objetivos de Desenvolvimento Sustentável (ODS). Tecnologias limpas e economia circular. Código de Trânsito Brasileiro. Normas gerais de circulação e conduta: o trânsito, a via pública, passagem de nível, ciclovia e ciclo faixa, parar, estacionar, classificação das vias públicas, velocidades permitidas (máxima e mínima) para as vias públicas. Regras fundamentais de trânsito. Sinalização. Pedestre e condutores não motorizados: o cidadão, a educação para o trânsito, processo habilitação do condutor Categorias de habilitação. Inclusão e mudança das categorias de habilitação. O Veículo: equipamentos e acessórios, licenciamento, IPVA, DPVAT. Disposições gerais. Penalidades. Medidas Administrativas. Infrações. Crimes de trânsito. Direção defensiva: conceito. Direção preventiva e corretiva. Tipos de atenção, Causas de acidentes: imperícia, imprudência e negligência. Condições adversas. Elementos da prevenção de acidentes. Interação condutor veículo. Equipamentos de segurança, de informação, de comunicação. Inspeção do veículo. Ergonomia. Tipos de colisão. Manobras de marcha à ré. Distâncias de reação, frenagem, parada e segmento. Força centrifuga e força centrípeta. Aquaplanagem ou hidroplanagem. Mecânica (gasolina, etanol e diesel). Chassi. Motor. Tempo de funcionamento do motor. Órgãos e anexos: sistema de alimentação, sistema de distribuição, sistema de ignição, sistema de lubrificação e sistema de arrefecimento. Órgãos e anexos: sistema elétrico, sistema de transmissão, sistema de suspensão, sistema de direção, sistema de freios. Pneus e rodas. Acidente evitável e acidente inevitável. Tipos de Acidentes; Primeiros Socorros: Como socorrer; ABC da Reanimação; Hemorragias; Estado de Choque; Fraturas e Transporte de Acidentados, Tipos de Máquinas Pesadas. Atuação do Corpo de Bombeiros. Atribuições do Cargo"
+    },
+    {
+      "codigo": 11,
+      "nome": "Merendeira (o)",
+      "nivel": "fundamental",
+      "vagas": 6,
+      "vagasTexto": "06 (04 AC + 01 PcD + 01 PPP)",
+      "salario": "R$ 1.650,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 70,00",
+      "requisitos": [
+        "Ensino Fundamental Incompleto"
+      ],
+      "fases": [],
+      "prova": "fundamental",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "merenda"
+      ],
+      "especificos": "O Mundo, o Brasil e o Estado da Paraíba: política, economia, regiões brasileiras, sociedade, educação, segurança, artes e literatura e suas vinculações históricas. Escritores e Poetas famosos da Paraíba e do Brasil. História, Educação, Cultura e Geografia. Atualidades regionais, nacionais e internacionais veiculadas pela mídia nos últimos tempos. Sociedade e saúde: Aspectos gerais, históricos, econômicos, geográficos, social e cultural do Município de Santa Luzia - PB. Lei Orgânica do Município de Santa Luzia - PB. Doenças, surtos e epidemias divulgados pela mídia brasileira e internacional na atualidade, Mundo do trabalho: profissões e inovações tecnológicas, Sociedade, internet e fake News, Movimentos sociais. Trabalho, Previdência e outras questões sociais. Meio ambiente. Políticas de inclusão e combate à discriminação. Direitos das minorias: indígenas, quilombolas, LGBTQIA+, pessoas com deficiência. Globalização e economia mundial: Efeitos da globalização na economia brasileira. Comércio internacional e blocos econômicos (Mercosul, Nafta, União Europeia). Fluxo de capitais e investimentos estrangeiros. - Impactos das crises econômicas globais no Brasil. Políticas econômicas e seus impactos na sociedade: Política monetária: juros, inflação, câmbio. Política fiscal: impostos, gastos públicos, orçamento. Papel do Banco Central e do Tesouro Nacional. Programas sociais. Conceito de sustentabilidade e seus pilares: ambiental, econômico, social. Agenda 2030 e os Objetivos de Desenvolvimento Sustentável (ODS). Tecnologias limpas e economia circular. Programa Nacional de Alimentação Escolar – PNAE: objetivo e diretrizes. Alimentos e nutrientes: conceito e funções. Contaminantes dos alimentos: perigos biológicos, químicos e físicos. Cuidados com a água: manutenção dos reservatórios de água e filtros; cloração da água. Higienização de utensílios, equipamentos, áreas físicas e higiene pessoal: produtos e procedimentos adequados. Cuidados com o lixo: recolhimento e destinação. Segurança no trabalho: equipamentos de proteção individual. Noções de microbiologia dos alimentos. Reaproveitamento de água e alimentos. Culinária sustentável. Cozinha fria. Cozinha quente. Bases de cozinha. Métodos de cocção. Transferência de calor. Cortes e técnicas básicas de preparações gastronômicas. Terminologia clássica em procedimentos realizados na cozinha. Caldos e molhos básicos. Carnes utilizadas na culinária. Técnicas de preparação de diferentes tipos de carnes. Elaboração de pratos utilizando os diversos tipos de carnes. Preparações utilizando peixes, aves, carnes, legumes e frutas. Alimentos e nutrientes (conceito e funções). Atendimento ao público. Conservação de alimentos. Contaminantes dos alimentos (perigos biológicos, químicos e físicos). Decreto-lei nº 986, de 21 de outubro de 1969 (normas básicas sobre alimentos). Primeiros Socorros. Corpo de Bombeiros. Atribuições do Cargo."
+    },
+    {
+      "codigo": 14,
+      "nome": "Porteiro",
+      "nivel": "fundamental",
+      "vagas": 4,
+      "vagasTexto": "04 (03 AC + 01 PPP)",
+      "salario": "R$ 1.650,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 70,00",
+      "requisitos": [
+        "Ensino Fundamental Incompleto"
+      ],
+      "fases": [],
+      "prova": "fundamental",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "vigia"
+      ],
+      "especificos": "O Mundo, o Brasil e o Estado da Paraíba: política, economia, regiões brasileiras, sociedade, educação, segurança, artes e literatura e suas vinculações históricas. Escritores e Poetas famosos da Paraíba e do Brasil. História, Educação, Cultura e Geografia. Atualidades regionais, nacionais e internacionais veiculadas pela mídia nos últimos tempos. Sociedade e saúde: Aspectos gerais, históricos, econômicos, geográficos, social e cultural do Município de Santa Luzia. Lei Orgânica do Município de Santa Luzia. Doenças, surtos e epidemias divulgados pela mídia brasileira e internacional na atualidade, Mundo do trabalho: profissões e inovações tecnológicas, Sociedade, internet e fake News, Movimentos sociais. Trabalho, Previdência e outras questões sociais. Meio ambiente. Políticas de inclusão e combate à discriminação. Direitos das minorias: indígenas, quilombolas, LGBTQIA+, pessoas com deficiência. Globalização e economia mundial: Efeitos da globalização na economia brasileira. Comércio internacional e blocos econômicos (Mercosul, Nafta, União Europeia). Fluxo de capitais e investimentos estrangeiros. - Impactos das crises econômicas globais no Brasil. Políticas econômicas e seus impactos na sociedade: Política monetária: juros, inflação, câmbio. Política fiscal: impostos, gastos públicos, orçamento. Papel do Banco Central e do Tesouro Nacional. Programas sociais. Conceito de sustentabilidade e seus pilares: ambiental, econômico, social. Agenda 2030 e os Objetivos de Desenvolvimento Sustentável (ODS). Tecnologias limpas e economia circular.Constituição da República Federativa do Brasil de 1988 (artigos 1 ao 16). Patrimônio Público: Tipos, destinação e classificação de bens. Segurança no Trabalho: Impactos de acidentes e doenças; conceitos, causas, condições de trabalho. Uso de EPI – Equipamento de Proteção Individual e Equipamentos de Proteção Coletiva – EPC. Medidas e equipamentos de proteção coletiva e individual. Prevenção e combate a incêndios: Cuidados básicos com instalações, equipamentos e áreas de circulação. Manutenção de sistema de segurança. Classificação e causas de incêndios, procedimentos e métodos de combate e extinção de incêndios, agentes extintores. Atendimento ao público. Conceitos básicos sobre qualidade, clientes, modalidades e princípios, atendimento e tratamento. Comunicação: elementos, ruídos e barreiras. Noções de segurança eletrônica. Atendimento telefônico e presencial: procedimentos, regras, indicadores e requisitos. Estatuto do Idoso, Estatuto da Criança e do Adolescente. Primeiros Socorros. Atribuições do Cargo. Corpo de Bombeiros."
+    },
+    {
+      "codigo": 16,
+      "nome": "Podador",
+      "nivel": "fundamental",
+      "vagas": 2,
+      "vagasTexto": "02",
+      "salario": "R$ 1.650,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 70,00",
+      "requisitos": [
+        "Ensino Fundamental Incompleto"
+      ],
+      "fases": [],
+      "prova": "fundamental",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "servicos_gerais"
+      ],
+      "especificos": "O Mundo, o Brasil e o Estado da Paraíba: política, economia, regiões brasileiras, sociedade, educação, segurança, artes e literatura e suas vinculações históricas. Escritores e Poetas famosos da Paraíba e do Brasil. História, Educação, Cultura e Geografia. Atualidades regionais, nacionais e internacionais veiculadas pela mídia nos últimos tempos. Sociedade e saúde: Aspectos gerais, históricos, econômicos, geográficos, social e cultural do Município de Santa Luzia. Lei Orgânica do Município de Santa Luzia. Doenças, surtos e epidemias divulgados pela mídia brasileira e internacional na atualidade, Mundo do trabalho: profissões e inovações tecnológicas, Sociedade, internet e fake News, Movimentos sociais. Trabalho, Previdência e outras questões sociais. Meio ambiente. Políticas de inclusão e combate à discriminação. Direitos das minorias: indígenas, quilombolas, LGBTQIA+, pessoas com deficiência. Globalização e economia mundial: Efeitos da globalização na economia brasileira. Comércio internacional e blocos econômicos (Mercosul, Nafta, União Europeia). Fluxo de capitais e investimentos estrangeiros. - Impactos das crises econômicas globais no Brasil. Políticas econômicas e seus impactos na sociedade: Política monetária: juros, inflação, câmbio. Política fiscal: impostos, gastos públicos, orçamento. Papel do Banco Central e do Tesouro Nacional. Programas sociais. Conceito de sustentabilidade e seus pilares: ambiental, econômico, social. Agenda 2030 e os Objetivos de Desenvolvimento Sustentável (ODS). Tecnologias limpas e economia circular.Constituição da República Federativa do Brasil de 1988 (artigos 1 ao 16). Utilização de materiais e utensílios, armazenamento e manuseio de produtos, relacionamento interpessoal, armazenamento e manuseio de resíduos, atribuições pertinentes ao cargo, procedimentos adotados na limpeza de ambientes abertos; - Normas de segurança do trabalho e utilização de Equipamentos de Proteção Individual - EPI; Conhecimento básico: - Sobre ferramentas diversas para poda, plantio, manutenção de canteiros, roçada manual e limpeza. - Sobre cortadores de grama motorizado tipo giro zero, costal e podador e aparador de cerca viva e árvores. - Principais tipos de poda: poda de limpeza; poda de formação; poda de redução; poda de limpeza; poda de frutificação. - Técnicas e cuidados no corte: tipos de ferramentas e cortes. - Preparo de solo, adubos químicos e orgânicos diversos, construção de canteiros, plantio de mudas. - Sobre pragas, insetos diversos que atacam plantas em geral e seu controle. - Sobre defensivos químicos, sua utilização correta, suas características, aplicação e classificação. - Leis sobre proteção ambiental, árvores protegidas por lei, regulamentos e normas. - Plantas nativas e exóticas, suas características, como adubação, época de plantio e condução. - Tipos de sistemas de irrigação de plantas de jardim e gramados."
+    },
+    {
+      "codigo": 17,
+      "nome": "Vigia",
+      "nivel": "fundamental",
+      "vagas": 6,
+      "vagasTexto": "06 (04 AC + 01 PcD + 01 PPP)",
+      "salario": "R$ 1.650,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 70,00",
+      "requisitos": [
+        "Ensino Fundamental Incompleto"
+      ],
+      "fases": [],
+      "prova": "fundamental",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "vigia"
+      ],
+      "especificos": "O Mundo, o Brasil e o Estado da Paraíba: política, economia, regiões brasileiras, sociedade, educação, segurança, artes e literatura e suas vinculações históricas. Escritores e Poetas famosos da Paraíba e do Brasil. História, Educação, Cultura e Geografia. Atualidades regionais, nacionais e internacionais veiculadas pela mídia nos últimos tempos. Sociedade e saúde: Aspectos gerais, históricos, econômicos, geográficos, social e cultural do Município de Santa Luzia. Lei Orgânica do Município de Santa Luzia. Doenças, surtos e epidemias divulgados pela mídia brasileira e internacional na atualidade, Mundo do trabalho: profissões e inovações tecnológicas, Sociedade, internet e fake News, Movimentos sociais. Trabalho, Previdência e outras questões sociais. Meio ambiente. Políticas de inclusão e combate à discriminação. Direitos das minorias: indígenas, quilombolas, LGBTQIA+, pessoas com deficiência. Globalização e economia mundial: Efeitos da globalização na economia brasileira. Comércio internacional e blocos econômicos (Mercosul, Nafta, União Europeia). Fluxo de capitais e investimentos estrangeiros. - Impactos das crises econômicas globais no Brasil. Políticas econômicas e seus impactos na sociedade: Política monetária: juros, inflação, câmbio. Política fiscal: impostos, gastos públicos, orçamento. Papel do Banco Central e do Tesouro Nacional. Programas sociais. Conceito de sustentabilidade e seus pilares: ambiental, econômico, social. Agenda 2030 e os Objetivos de Desenvolvimento Sustentável (ODS). Tecnologias limpas e economia circular.Constituição da República Federativa do Brasil de 1988 (artigos 1 ao 16). Patrimônio Público: Tipos, destinação e classificação de bens. Segurança no Trabalho: Impactos de acidentes e doenças; conceitos, causas, condições de trabalho. Uso de EPI – Equipamento de Proteção Individual e Equipamentos de Proteção Coletiva – EPC. Medidas e equipamentos de proteção coletiva e individual. Prevenção e combate a incêndios: Cuidados básicos com instalações, equipamentos e áreas de circulação. Manutenção de sistema de segurança. Classificação e causas de incêndios, procedimentos e métodos de combate e extinção de incêndios, agentes extintores. Atendimento ao público. Conceitos básicos sobre qualidade, clientes, modalidades e princípios, atendimento e tratamento. Comunicação: elementos, ruídos e barreiras. Noções de segurança eletrônica. Atendimento telefônico e presencial: procedimentos, regras, indicadores e requisitos. Estatuto do Idoso, Estatuto da Criança e do Adolescente. Primeiros Socorros. Atribuições do Cargo. Corpo de Bombeiros."
+    },
+    {
+      "codigo": 20,
+      "nome": "Agente Administrativo",
+      "nivel": "medio",
+      "vagas": 16,
+      "vagasTexto": "16 (12 AC + 01 PcD + 03 PPP)",
+      "salario": "R$ 1.650,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 90,00",
+      "requisitos": [
+        "Ensino Médio Completo"
+      ],
+      "fases": [],
+      "prova": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "Constituição Fedral de 1988(arts: 1º ao 10 e do 37 a 41); Administração Pública: Conceitos básicos; tipos de organização; estruturas organizacionais; departamentalização; organogramas e fluxogramas. Noções de Funções administrativas: planejamento, organização, direção e controle. Noções de Relações Humanas e Relações interpessoais. Noções de Administração Financeira, Administração de Pessoas e Administração de Materiais. Ética e Responsabilidade Social. Controle da Administração Pública: Ministério Público, Controladoria Geral da União(CGU), Tribunal de Contas. Classificação e Conceitos dos Controles Quanto: a origem, ao momento, ao aspecto, à amplitude e aos órgãos. Noções de Procedimentos Administrativos e Manuais Administrativos. Noções de Organização e Métodos. Noções de atendimento a clientes e atendimento ao telefone. Serviço de protocolo e arquivo: tipos de arquivo; acessórios do arquivo; fases do arquivamento: técnicas, sistemas e métodos. Protocolo: recepção, classificação, registro e distribuição de documentos. Expedição de correspondência: registro e encaminhamento. Noções de Direito Administrativo: Estado, governo e administração pública: conceitos, elementos, poderes e organização; natureza, fins e princípios. Organização administrativa do Estado. Administração direta e indireta, centralizada e descentralizada. Agentes públicos: espécies e classificação, poderes, deveres e prerrogativas, cargo, emprego e função públicos. Poderes administrativos. Atos administrativos: conceitos, requisitos, atributos, classificação, espécies e invalidação. Controle e responsabilização da administração: controle administrativo, controle judicial, controle legislativo, responsabilidade civil do Estado. Servidor Público: investidura e exercício da função pública: direitos e deveres dos servidores públicos, Improbidade administrativa - Lei Federal 8429/1992. Serviços públicos: conceito, classificação, regulamentação, formas e competência de prestação. responsabilidade fiscal Lei 101/2000; Lei Federal 12527/2011 - acesso à Informação, Lei Federal 13460/2017 - do Usuário dos Serviços Públicos. Manual de Redação Oficial – 3ª edição, revista, atualizada e ampliada (Capítulos: I, II e III). Lei nº 14.133/21. Licitação: conceito, objetivo, princípios, dispensa de licitação, inexigibilidade, modalidades de licitação e pregão. Serviço Público: conceito, classificação, titularidade e princípios. Contratos Administrativos: conceito, características, espécies, duração, prorrogação, renovação, cláusulas e convênios administrativos. Atribuições do Cargo."
+    },
+    {
+      "codigo": 23,
+      "nome": "Assistente de Sala",
+      "nivel": "medio",
+      "vagas": 12,
+      "vagasTexto": "12 (10 AC + 01 PcD + 01 PPP)",
+      "salario": "R$ 1.650,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 90,00",
+      "requisitos": [
+        "Ensino Médio Completo"
+      ],
+      "fases": [],
+      "prova": "medio",
+      "area": "educacao",
+      "profissoes": [
+        "apoio_escolar"
+      ],
+      "especificos": "A criança e a educação infantil: história, concepções. Abordagem problematizadora da realidade e dialogal com os saberes prévios das crianças. Teorias de aprendizagem e desenvolvimento infantil. Planejamento na educação infantil: dinâmica e processos. Eixos do trabalho pedagógico na educação infantil: o cuidar e o educar. Projeto Político Pedagógico: princípios e finalidades. Projetos de trabalho: concepção e perspectiva. LOAS – Lei Orgânica da Assistência Social (Lei 8.742 de 07/12/1993); PNAS/2004 – Política Nacional de Assistência Social; NOB/SUAS – Norma Operacional Básica do Sistema Único de Assistência Social; Tipificação Nacional dos Serviços Socioassistenciais (Resolução nº 109 de 11 de novembro de 2009); SINASE – Sistema Nacional de Atendimento Socioeducativo. Lei nº 8.069/1990 – ECA – Estatuto da Criança e do Adolescente; Declaração Universal dos Direitos Humanos; Plano Nacional de Promoção, Proteção e Defesa do Direito de Crianças e Adolescentes à Convivência Familiar e Comunitária; Plano Nacional de Enfrentamento à Violência contra Crianças e Adolescentes; Plano Nacional de Prevenção e Erradicação ao Trabalho Infantil; Política Nacional para a Inclusão Social da População em Situação de Rua; Lei nº 11.340/2006 (Maria da Penha); Lei nº 10.741/2003 – Estatuto do Idoso; Decreto nº 3.298/1999 – Estatuto da Pessoa com Deficiência. Decreto nº 7.611/2011 - Dispõe sobre a educação especial, o atendimento educacional especializado e dá outras providências; Estatuto da Juventude. Lei nº 13.146/2015. Institui a Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência); 14. Decreto Federal n° 6949/2009 – Convenção sobre os direitos das pessoas com deficiência - “Promulga a Convenção Internacional sobre os direitos das pessoas com deficiência e seu protocolo facultativo, assinados em Nova York, em 30 de março de 2007”. Diretrizes Curriculares Nacionais para a Educação Básica. A BNCC no contexto da Educação Infantil. Primeiros Socorros. Atribuições do Cargo. Lei Nº 15.211, De 17 De Setembro De 2025 ( Dispõe sobre a proteção de crianças e adolescentes em ambientes digitais (Estatuto Digital da Criança e do Adolescente)."
+    },
+    {
+      "codigo": 26,
+      "nome": "Condutor Socorrista",
+      "nivel": "medio",
+      "vagas": 2,
+      "vagasTexto": "02",
+      "salario": "R$ 1.650,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 90,00",
+      "requisitos": [
+        "Ensino Médio Completo + Carteira Nacional de Habilitação D + Curso de Formação de APH Urgência e Emergência"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "classificatório e eliminatório",
+          "detalhe": "Condução de ambulância; mínimo de 70 pontos. Convocação de até cinco vezes o número de vagas, respeitados os empates (itens 10.1, 10.5 e 10.8)."
+        }
+      ],
+      "prova": "condutor_socorrista",
+      "area": "operacional",
+      "profissoes": [
+        "motorista"
+      ],
+      "especificos": "Código de Trânsito Brasileiro: Normas gerais de circulação e conduta: o trânsito, a via pública, passagem de nível, ciclovia e ciclo faixa, parar, estacionar, classificação das vias públicas, velocidades permitidas (máxima e mínima) para as vias públicas. Regras fundamentais de trânsito. Sinalização. Pedestre e condutores não motorizados: o cidadão, a educação para o trânsito, processo habilitação do condutor Categorias de habilitação. Inclusão e mudança das categorias de habilitação. O Veículo: equipamentos e acessórios, licenciamento, IPVA, DPVAT. Disposições gerais. Penalidades. Medidas Administrativas. Infrações. Crimes de trânsito. Direção defensiva: conceito. Direção preventiva e corretiva. Tipos de atenção, Causas de acidentes: imperícia, imprudência e negligência. Condições adversas. Elementos da prevenção de acidentes. Interação condutor veículo. Equipamentos de segurança, de informação, de comunicação. Inspeção do veículo. Ergonomia. Tipos de colisão. Manobras de marcha à ré. Distâncias de reação, frenagem, parada e segmento. Força centrifuga e força centrípeta. Aquaplanagem ou hidroplanagem. Mecânica (gasolina, etanol e diesel). Chassi. Motor. Tempo de funcionamento do motor. Órgãos e anexos: sistema de alimentação, sistema de distribuição, sistema de ignição, sistema de lubrificação e sistema de arrefecimento. Órgãos e anexos: sistema elétrico, sistema de transmissão, sistema de suspensão, sistema de direção, sistema de freios. Pneus e rodas. Acidente evitável e acidente inevitável. Tipos de Acidentes; Primeiros Socorros: Como socorrer; ABC da Reanimação; Hemorragias; Estado de Choque; Fraturas e Transporte de Acidentados, Atuação do Corpo de Bombeiros. Atribuições do Cargo."
+    },
+    {
+      "codigo": 27,
+      "nome": "Facilitador de Oficina",
+      "nivel": "medio",
+      "vagas": 2,
+      "vagasTexto": "02",
+      "salario": "R$ 1.650,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 90,00",
+      "requisitos": [
+        "Ensino Médio Completo"
+      ],
+      "fases": [],
+      "prova": "medio",
+      "area": "social_juridico",
+      "profissoes": [
+        "educador_social"
+      ],
+      "especificos": "A criança como sujeito de direitos. O adulto como mediador entre a criança e o mundo. A relação educativa como uma relação de cumplicidade. O desenvolvimento infantil: desenvolvimento socioafetivo, cognitivo e psicomotor. Linhas norteadoras da ação educativa com crianças: o sono, o choro, o bico, a higiene, a alimentação, a sexualidade, as atividades lúdicas. A organização do tempo e do espaço na escola/instituição de educação infantil. A literatura infantil, as artes plásticas, a música e o teatro na educação das crianças. A brincadeira e a construção do conhecimento. O brincar na construção da cidadania. Os brinquedos, os jogos, os materiais, os tempos e os espaços de brincar. O perfil e o papel de Monitor, enquanto educador. Procedimento, orientação e auxílio as crianças no que se refere à higiene pessoal. Fundamentos e princípios da Educação Inclusiva; O Atendimento Educacional Especializado; Tecnologia Assistiva e suas Modalidades; Desenho Universal Inclusão escolar de alunos com deficiência; atendimento educacional especializado; amparo legal, legislação vigente; fundamentos e princípios da educação inclusiva; política nacional de educação especial na perspectiva da educação inclusiva; legislação, políticas e programas de educação especial e inclusão escolar; Conceitos de deficiência. O conceito de necessidades educacionais especiais. A família e o indivíduo com necessidades educacionais especiais. A educação especial na perspectiva da educação inclusiva. Sistemas de apoio ao aluno com necessidades educacionais especiais no ensino regular. A criança como sujeito de direitos. O adulto como mediador entre a criança e o mundo. A relação educativa como uma relação de cumplicidade. O desenvolvimento infantil: desenvolvimento sócio- afetivo, cognitivo e psico-motor. Linhas norteadoras da ação educativa com crianças: o sono, o choro, o bico, a higiene, a alimentação, a sexualidade, as atividades lúdicas. A literatura infantil, as artes plásticas, a música e o teatro na educação das crianças. A brincadeira e a construção do conhecimento. O brincar na construção da cidadania. Cultura Popular: Histórico e Conceito. Oficinas de Arte. Objetivos e Práticas de Artesanato. Festas Populares. Brinquedos e Brincadeiras Populares. A profissão do artesão. Peças decorativas e utilitárias por meio de conhecimento de técnicas artesanais: Técnicas de caligrafia artística; Desenho Artístico; Arranjos Florais; Técnica de Vidro e Modelagem de Biscuit. Técnica de Decoração em MDF e Técnicas de Pintura em Tela. Produção de artes manuais, técnicas sobre materiais, ferramentas diversas e estilos. Recicláveis e Reaproveitáveis. A história, produções e características do Artesanato local, estadual, regional e nacional. Lei Nº 15.211, De 17 De Setembro De 2025 ( Dispõe sobre a proteção de crianças e adolescentes em ambientes digitais (Estatuto Digital da Criança e do Adolescente)."
+    },
+    {
+      "codigo": 28,
+      "nome": "Orientador Social",
+      "nivel": "medio",
+      "vagas": 2,
+      "vagasTexto": "02",
+      "salario": "R$ 1.650,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 90,00",
+      "requisitos": [
+        "Ensino Médio Completo"
+      ],
+      "fases": [],
+      "prova": "medio",
+      "area": "social_juridico",
+      "profissoes": [
+        "educador_social"
+      ],
+      "especificos": "A criança como sujeito de direitos. O adulto como mediador entre a criança e o mundo. A relação educativa como uma relação de cumplicidade. O desenvolvimento infantil: desenvolvimento socioafetivo, cognitivo e psicomotor. Linhas norteadoras da ação educativa com crianças: o sono, o choro, o bico, a higiene, a alimentação, a sexualidade, as atividades lúdicas. A organização do tempo e do espaço na escola/instituição de educação infantil. A literatura infantil, as artes plásticas, a música e o teatro na educação das crianças. A brincadeira e a construção do conhecimento. O brincar na construção da cidadania. Os brinquedos, os jogos, os materiais, os tempos e os espaços de brincar. O perfil e o papel de Monitor, enquanto educador. Procedimento, orientação e auxílio as crianças no que se refere à higiene pessoal. Fundamentos e princípios da Educação Inclusiva; O Atendimento Educacional Especializado; Tecnologia Assistiva e suas Modalidades; Desenho Universal Inclusão escolar de alunos com deficiência; atendimento educacional especializado; amparo legal, legislação vigente; fundamentos e princípios da educação inclusiva; política nacional de educação especial na perspectiva da educação inclusiva; legislação, políticas e programas de educação especial e inclusão escolar; Conceitos de deficiência. O conceito de necessidades educacionais especiais. A família e o indivíduo com necessidades educacionais especiais. A educação especial na perspectiva da educação inclusiva. Sistemas de apoio ao aluno com necessidades educacionais especiais no ensino regular. A criança como sujeito de direitos. O adulto como mediador entre a criança e o mundo. A relação educativa como uma relação de cumplicidade. O desenvolvimento infantil: desenvolvimento sócio- afetivo, cognitivo e psico-motor. Linhas norteadoras da ação educativa com crianças: o sono, o choro, o bico, a higiene, a alimentação, a sexualidade, as atividades lúdicas. A literatura infantil, as artes plásticas, a música e o teatro na educação das crianças. A brincadeira e a construção do conhecimento. O brincar na construção da cidadania. Lei nº 8.069/1990 –ECA –Estatuto da Criança e do Adolescente; Lei de Diretrizes e Bases da Educação Nacional –LDB nº 9394/96: Princípios, Fins e Organização da Educação Nacional; Níveis e Modalidades de Educação e Ensino. O Ensino Fundamental a partir da Lei nº 9394/96; As Diretrizes Curriculares Nacionais para o Ensino Fundamental. Lei 8.742/1993 – LOAS –Lei Orgânica da Assistência Social; Resolução 145/2004 do Conselho Nacional de Assistência Social (CNAS) -PNAS –Política Nacional de Assistência Social; Declaração Universal dos Direitos Humanos; Política Nacional para a Inclusão Social da População em Situação de Rua (Decreto Federal 7.053/09); Estatuto da Juventude. Lei nº 11.340/2006 (Maria da Penha); Lei nº 10.741/2003 –Estatuto do Idoso; Lei nº 13.146/2015 –Estatuto da Pessoa com Deficiência; Resolução 109/2009 –Conselho Nacional de Assistência Social (CNAS) -Tipificação Nacional de Serviços Sócio assistenciais. Lei Nº 15.211, De 17 De Setembro De 2025 ( Dispõe sobre a proteção de crianças e adolescentes em ambientes digitais (Estatuto Digital da Criança e do Adolescente). Atribuições do Cargo."
+    },
+    {
+      "codigo": 29,
+      "nome": "Técnico em Enfermagem",
+      "nivel": "tecnico",
+      "vagas": 4,
+      "vagasTexto": "04 (03 AC + 01 PPP)",
+      "salario": "R$ 1.650,00 + Complemento da Lei nº 14.434/2022(1.675,00)",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 90,00",
+      "requisitos": [
+        "Ensino Médio Técnico em Enfermagem"
+      ],
+      "fases": [],
+      "prova": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "tecnico_enfermagem"
+      ],
+      "especificos": "Fundamentos de Enfermagem. Lei do exercício profissional. Ética e legislação profissional. Princípios básicos de bioética. Noções de Farmacologia. Admissão, alta, óbito. Assistência de enfermagem ao exame físico. Enfermagem nos exames complementares. Assistência de enfermagem aos pacientes graves e agonizantes e preparo do corpo pós morte. Tratamento e assistência de enfermagem em: clínica médica, emergências, clínica médico-cirúrgica, pediatria, psiquiatria, ginecologia e obstetrícia, neonatologia. Dados vitais; Aferição PA; Dados antropométricos; Visita domiciliar; Aplicação de medicação; Punção venosa; Curativo de lesões; crônicas e recentes; Conceitos básicos em Imunobiologia; Programa Nacional de Imunização; Calendário Nacional de Vacinação: esquema, tipos de imunobiólogicos, contraindicações e eventos adversos pós-vacinação; Imunobiológicos usados em situações especiais; Rede de Frio; Realização de teste do pezinho; Acolhimento ao usuário;Doenças infecto parasitárias. P4. Técnicas Básicas de Enfermagem: TP, RPA, Peso, Altura, CA; Administrações de Medicamentos (Vias, Doses, Indicações e Contra Indicações), Curativos, Oxigenoterapia, Nebulização e Coleta de Amostra para Exames Laboratoriais, Assistência de Enfermagem ao Paciente com Doenças Neoplásicas (Considerações Gerais, Medidas Preventivas e Assistência em Radioterapia e Quimioterapia); Infecciosas: Aids, Sarampo, Tuberculose, Tétano, Poliomielite, Difteria, Coqueluche e Cólera; Sinais vitais: técnicas de aferição (temperatura, pulso, respiração, pressão arterial) e interpretação dos resultados. Administração de medicamentos: vias de administração (oral, intramuscular, subcutânea, intravenosa), cálculo de dosagem, cuidados na administração e efeitos colaterais. Coleta de materiais biológicos: técnicas de coleta de sangue, urina, fezes, secreções. Segurança do Paciente: Práticas seguras para prevenção de quedas e lesões. Protocolos de segurança em procedimentos invasivos. Identificação correta do paciente. Uso de Equipamentos de Proteção Individual (EPIs). Enfermagem Médico-Cirúrgica Assistência Pré e Pós-operatória: Avaliação e preparo pré-operatório do paciente. Cuidados pós-operatórios: monitoramento, controle de dor, prevenção de infecções, mobilização precoce. Cuidados com drenos, sondas e cateteres. Avaliação de feridas cirúrgicas e técnicas de curativos. Enfermagem em Situações de Emergência: Suporte básico de vida (BLS): técnicas de RCP, uso de desfibriladores externos automáticos (DEA). Suporte avançado de vida (ALS): medicamentos de emergência, intubação endotraqueal, acesso venoso. Atendimento inicial ao trauma: protocolo ABCDE, controle de hemorragias, imobilização. Tratamento de choques (hipovolêmico, cardiogênico, séptico, anafilático). Cuidado com Feridas e Curativos: Classificação das feridas: agudas, crônicas, infectadas. Técnicas de curativos: assepsia, tipos de curativos (oclusivos, semioclusivos, abertos), produtos utilizados. Tratamento de úlceras de pressão: prevenção, identificação, cuidados. Enfermagem Materno-Infantil. Saúde da Mulher: Assistência no pré-natal: avaliação inicial, exames complementares, acompanhamento gestacional. Assistência ao parto e nascimento: tipos de parto, cuidados durante o trabalho de parto, analgesia. Assistência no puerpério: monitoramento pós-parto, apoio à amamentação, prevenção de complicações. Doenças ginecológicas: diagnóstico, tratamento, prevenção (câncer de colo de útero, câncer de mama). Saúde da Criança e do Adolescente: Crescimento e desenvolvimento infantil: marcos do desenvolvimento, avaliação nutricional. Vacinação: calendário vacinal, técnicas de aplicação, manejo de reações adversas. Assistência ao recém-nascido: cuidados imediatos (APGAR, profilaxia ocular, vitamina K), aleitamento materno, triagem neonatal. Programas e políticas de saúde pública: controle de doenças transmissíveis, imunização, saúde da mulher, saúde da criança e do adolescente, saúde do idoso. Epidemiologia: Conceitos básicos de epidemiologia: incidência, prevalência, mortalidade, morbidade. Vigilância epidemiológica: notificação de doenças, investigação epidemiológica, medidas de controle. Programas de Saúde: Estratégia Saúde da Família (ESF): organização, atribuições da equipe, visitas domiciliares. Programas de controle de doenças transmissíveis: tuberculose, HIV/AIDS, hanseníase, hepatites virais. Saúde mental na comunidade: CAPS, estratégias de reabilitação psicossocial. Enfermagem Geriátrica. Cuidados ao Idoso: Envelhecimento saudável: conceitos, cuidados preventivos, promoção da saúde. Doenças crônicas e degenerativas comuns no idoso: diabetes, hipertensão, doenças cardiovasculares, demências. Cuidados paliativos: princípios, manejo de sintomas, suporte emocional e espiritual. Avaliação Geriátrica. Assistência em Saúde Mental: Transtornos mentais comuns: depressão, ansiedade, esquizofrenia, transtorno bipolar. Reabilitação Psicossocial: Estratégias de reintegração social: grupos terapêuticos, oficinas de trabalho, apoio à família. Programas de tratamento comunitário: Centros de Atenção Psicossocial (CAPS), serviços residenciais terapêuticos (SRTs). Enfermagem em Situações de Urgência e Emergência. Protocolo de Atendimento: Abordagem inicial do paciente crítico: avaliação primária e secundária, protocolo ABCDE. Triagem em situações de emergência: classificação de risco, manejo de fluxos de atendimento. Técnicas de imobilização e transporte de vítimas: uso de colar cervical, pranchas rígidas, dispositivos de tração. Atendimento Pré-hospitalar: Primeiros socorros: técnicas de ressuscitação cardiopulmonar (RCP), controle de hemorragias, manejo de fraturas. Suporte básico de vida (BLS): abordagem de parada cardiorrespiratória, desfibrilação precoce, ventilação assistida. Procedimentos Técnicos e Normatização. Normas e Regulamentações: Regulamentação da prática profissional (COFEN e COREN): competências, responsabilidades, legislação específica. Legislação sanitária aplicável à enfermagem: normas da ANVISA, vigilância sanitária. Documentação em Enfermagem: Registros e prontuários: importância, técnicas de preenchimento, sigilo e ética. Relatórios de enfermagem: tipos, estrutura, conteúdo. Protocolos assistenciais: elaboração, implementação, avaliação. 9. Humanização na Assistência de Enfermagem. Cuidado Centrado no Paciente: Comunicação terapêutica: técnicas de escuta ativa, empatia, apoio emocional. Respeito à dignidade e autonomia do paciente: consentimento informado, direitos do paciente. Práticas de Humanização: Acolhimento e vínculo com o paciente e familiares: estratégias de humanização, abordagem individualizada. Tecnologia e Inovação em Enfermagem. Equipamentos e Dispositivos Médicos: Utilização e manutenção de equipamentos comuns na prática de enfermagem: monitores multiparamétricos, bombas de infusão, ventiladores mecânicos. Inovações tecnológicas na assistência de enfermagem: telemedicina, dispositivos de monitoramento remoto, robótica. Sistemas de Informação em Saúde: Prontuário eletrônico do paciente (PEP): vantagens, desafios, segurança da informação."
+    },
+    {
+      "codigo": 31,
+      "nome": "Técnico em Laboratório",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 1.650,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 90,00",
+      "requisitos": [
+        "Ensino Médio Técnico em Laboratório e Registro no Conselho Competente"
+      ],
+      "fases": [],
+      "prova": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "tecnico_enfermagem"
+      ],
+      "especificos": "Parasitologia: Técnicas de exames em parasitologia médica; Identificação dos protozoários parasitas do homem; Identificação dos helmintos parasitas do homem; Técnicas para pesquisa de sangue oculto nas fezes; Anal Swab: técnica de coleta e realização do exame; Hematologia: Hematimetria – contagem de hemácias; Leucometria – contagem de leucócitos; Dosagem da hemoglobina; Índices Hematimétricos; Contagem das plaquetas; Contagem diferencial dos leucócitos; Técnicas de coloração de esfregaços em hematologia; Velocidade da hemossedimentação; Tipagem sanguínea: sistema ABO e Rh; Determinação do fator Du; Testes de Coombs, direto e indireto; Coagulação sanguínea: Tempo de Sangramento; Tempo de Coagulação; Tempo e atividade protrombínica; Tempo da tromboplastina parcial ativada; Retração do coágulo; Pesquisa de célula LÊ; Teste de falcização; Teste de Fragilidade osmótica – resistência globular; Urinálise: Urina Tipo I; Coleta de urina para o exame; Exame físico da urina; Exame químico da urina; Exame microscópico da urina; Bioquímica: Prova da função hepática; Transaminases; Bilirrubinas; Fosfatase Alcalina; Gama glutamil transpeptidase; Provas da função renal; Dosagem da uréia; Dosagem da creatinina; Clearance da uréia; Prova da Atividade reumática: Dosagem do ácido úrico; Proteína C Reativa; Antiestreptolisina O; Fator reumatoide – prova do látex; Dosagem das mucoproteinas; Dosagem da glicose sanguínea; Curva glicêmica clássica; Glicemia pós-prandial e pós-carga; Microbiologia: Urocultura; Coleta de material; Preparação de meios utilizados no exame; Semeadura; Identificação; Coprocultura: Coleta de material; Meios utilizados; Semeadura; Identificação; Bacterioscopia: Colorações; Técnicas de feitura de esfregaços; Microscopia; Biossegurança: Normas Gerais da biossegurança; Equipamentos de proteção individual; Descontaminação. Código de Ética Profissional. Identificação e usos das vidrarias e equipamentos comuns de laboratório. Biossegurança e boas práticas em laboratórios. Gerenciamento de reagentes químicos e resíduos de laboratório. Métodos de coleta, registro, fixação e preservação de plantas. Preparação e manutenção de coleções científicas. Técnicas histológicas vegetais. Gerenciamento de bases de coleções botânicas. Diversidade vegetal. Reprodução Vegetal. Morfologia vegetal. Fisiologia vegetal. Anatomia vegetal. Ecologia Vegetal. Coleções Biológicas: Técnicas de coleta, cultivo, montagem, registro, organização, manutenção e preservação das amostras e coleções de origem animal e vegetal; Fundamentos teóricos e práticos de microscopia. Fundamentos teóricos e práticos de microscopia; Incompatibilidade entre substâncias químicas. Manutenção e uso de instrumentos: Balanças (precisão, semi-analítica e analítica); Medidor de pH; Condutivímetro; Aparelho de ponto de fusão; Estufas; Muflas; Placas e mantas aquecedoras; Agitador magnético; Rotaevaporador; Viscosímetro. Noções básicas de tratamento de resíduos, manuseio e limpeza de vidraria. Preparação de materiais de origem animal e vegetal para aulas práticas. Técnicas de inclusão de materiais de origem animal e vegetal para microscopia. Preparo e acondicionamento de meios de cultura. Preparo, padronização e estocagem de soluções e reagentes. Técnicas de esterilização; Técnicas de pesagem; Técnicas de separação e identificação. Técnicas de separação e identificação: Destilação simples e fracionada, filtração simples e a vácuo, recristalização, partição líquido-líquido, evaporação, cromatografia, ponto de fusão e Titulação; Técnicas em laboratório de química e biologia. Normas de higiene e segurança, procedimento de descarte de rejeitos laboratoriais, primeiros socorros em laboratórios e atividades de campo; Utilização de equipamentos de proteção individual e coletiva. Utilização de equipamentos de proteção individual e coletiva."
+    },
+    {
+      "codigo": 32,
+      "nome": "Assistente Social",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02",
+      "salario": "R$ 1.650,00",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 110,00",
+      "requisitos": [
+        "Curso Superior em Serviço Social e Registro no Conselho Competente"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos; convocação de até cinco vezes o número de vagas, respeitados os empates (itens 11.3 e 11.14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "social_juridico",
+      "profissoes": [
+        "servico_social"
+      ],
+      "especificos": "Constituição Federal de 1988: direitos sociais, saúde, previdência e assistência social.Fundamentos do serviço social. Política social. Seguridade social. Reforma sanitária. Serviço social na contemporaneidade: dimensões históricas, teórico metodológicas e ético-políticas no contexto atual do Serviço Social. Indicadores Sociais e Avaliação de Programas: Uso de indicadores sociais na avaliação de programas e políticas. Pensadores e Contribuições Teóricas: Contribuições de Mary Richmond, Jane Addams, Paulo Freire, Karl Marx, Max Weber. Teorias contemporâneas aplicadas ao Serviço Social. Serviço Social e família: diversidade e multiplicidade dos arranjos familiares e direitos geracionais. O Serviço Social no Processo de reprodução de Relações Sociais. Assistência Social: CRAS, CREAS, abrigos, programas de transferência de renda. Justiça: sistema prisional, medidas socioeducativas, defensorias públicas. Questão social e Serviço social. Mecanismos de proteção e promoção dos direitos humanos. Direitos humanos e diversidade cultural. Cidadania e Participação Social: Conceito de cidadania e participação social. Planejamento em serviço social: alternativas metodológicas de processos de planejamento, monitoramento e avaliação – formulação de programas, projetos e planos; processo de trabalho do Assistente Social. Instrumentalidade do Serviço Social. Pesquisa em Serviço Social. Indicadores Sociais. Inovações em Políticas Sociais: Novas abordagens e práticas em políticas sociais. Projetos inovadores e boas práticas em Serviço Social. Impacto das tecnologias emergentes na intervenção social. Sustentabilidade e inovações sociais. Elaboração de laudos, pareceres e relatórios sociais. Trabalho em rede. Interdisciplinaridade. Papéis do Conselho Tutelar, Centros de Defesa e Delegacias; Adoção e a guarda: normas, processo jurídico e social, adoção brasileira e adoção internacional; Novas modalidades de família: estratégias de atendimento e acompanhamento; Alternativas para resolução de conflitos: conciliação e mediação; Balanço Social; Pesquisa em Serviço Social do Trabalho: metodologias aplicadas e técnicas de pesquisas; Política Social e Planejamento: a questão social e a conjuntura brasileira; Política Social e Planejamento: a questão social e a conjuntura brasileira. Atribuições do Assistente Social na Saúde. Gestão democrática na Saúde. Legislação: SUAS (Sistema Único de Assistência Social); LOAS (Lei Orgânica da Assistência Social); Código de Ética Profissional do Assistente Social; Lei de Regulamentação da Profissão de Assistente Social e o ECA (Estatuto da Criança e do Adolescente). Lei da Saúde - SUS. Lei Maria da Penha. Estatuto do Idoso. Diretrizes Curriculares do Curso de Serviço Social ABEPSS e MEC, Constituição Federal. Sistema Único de Saúde, Leis Orgânicas de Saúde (Lei 8080/90 e 8142/90), Decreto 7.508 de 28 de Junho 2011. Pacto do SUS. Conceitos da Atenção Primária em Saúde. Política Nacional de Humanização; Normas e Diretrizes da Estratégia Saúde da Família. Marco Regulatório das Organizações da Sociedade Civil (MROSC) - Lei nº 13.019/2014. Modelos Assistenciais. Portaria 2488 de 21 de Outubro de 2011 e a 154/2008 do Ministério da Saúde. Atribuições do Cargo."
+    },
+    {
+      "codigo": 33,
+      "nome": "Analista de Desenvolvimento de Sistema",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 1.650,00",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 110,00",
+      "requisitos": [
+        "Curso Superior em Análise de Desenvolvimento de Sistema e/ou Ciências da Computação"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos; convocação de até cinco vezes o número de vagas, respeitados os empates (itens 11.3 e 11.14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "ti"
+      ],
+      "especificos": "LÓGICA DE PROGRAMAÇÃO: Construção de algoritmos. Tipos de dados simples e estruturados. Variáveis e constantes. Comandos de atribuição, entrada e saída. Avaliação de expressões. Funções pré-definidas. Conceito de bloco de comandos. Estruturas de controle, seleção, repetição e desvio. Operadores e expressões. Passagem de parâmetros; recursividade; conceitos básicos de programação estruturada e orientada a objetos; métodos de ordenação, pesquisa e hashing. ARQUITETURA DE SOFTWARE: Arquitetura de software; Arquitetura de Aplicações; Microsserviço; Refatoração e Modernização de aplicações; Arquitetura Cloud Native; Técnicas de componentização de software; Barramento de Serviços Corporativos (ESB); API Gateway, ; Conteinerização de Aplicação; Gerência de configuração de software (GIT); Integração contínua;Gestão de Ativos. ENGENHARIA DE SOFTWARE: Conceitos e técnicas do projeto de software; Processo interativo e incremental; Desenvolvimento orientado por comportamento (BDD); Desenvolvimento guiado por testes (TDD); Desenvolvimento guiado por testes de aceitação (ATDD); Storytelling; Testes de software (unitário, integração, funcional, aceitação, desempenho, carga, vulnerabilidade); Ferramentas para automatização de testes; análise por pontos de função (IFPUG e NESMA). LINGUAGENS E TECNOLOGIAS DE PROGRAMAÇÃO: Características estruturais das linguagens de programação; JavaScript; Ionic; Robot Process Automation (RPA); Low/No Code; BANCOS DE DADOS: Arquitetura de dados; Modelagem de dados (conceitual, lógica e física); Criação e alteração dos modelos lógico e físico de dados; Abordagem relacional; Normalização das estruturas de dados; Integridade referencial; Metadados; Modelagem dimensional; Avaliação de modelos de dados; Técnicas de engenharia reversa para criação e atualização de modelos de dados; Linguagem de consulta estruturada (SQL); Linguagem de definição de dados (DDL); Linguagem de manipulação de dados (DML); Sistema Gerenciador de Banco de Dados (SGBD); Propriedades de banco de dados: atomicidade, consistência, isolamento e durabilidade; Independência de dados; Transações de bancos de dados; Melhoria de performance de banco de dados ); Qualidade de dados e gestão de dados mestres e de referência; Construção de relatórios e dashboards interativos em ferramentas de BI; self BI; governança de dados; Governança de dados utilizando metodologia do DAMA-DMBoK (Data Management Body of Knowledge); Noções de administração de SGBD: IBM DB2 e MS SQL Server e PostgreSQL. COMPUTAÇÃO EM NUVEM: Infrastructure as Code (IaC); Automação."
+    },
+    {
+      "codigo": 34,
+      "nome": "Bioquímico",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02",
+      "salario": "R$ 1.650,00",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 110,00",
+      "requisitos": [
+        "Curso Superior em Bioquímica e Registro no Conselho Competente"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos; convocação de até cinco vezes o número de vagas, respeitados os empates (itens 11.3 e 11.14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "farmacia"
+      ],
+      "especificos": "MICROBIOLOGIA E MICOLOGIA - Bacteriologia Clínica; Biossegurança em laboratório de microbiologia, Estocagem de microrganismos, Rotinas Básicas para identificação: ( Gram positivo , Gram Negativo ) Meios de cultura utilizados na rotina Bacteriológica, Bactérias anaeróbias :Identificação, Microbiologia Oral. Urinocultura: Rotinas Básicas: Coprocultura, Hemocultura, Cultura de Secreções e Espermocultura: Teste de Sensibilidade à Antibióticos. Diagnostico Laboratorial Tuberculose ( Baciloscopia e métodos cultura). Métodos utilizados para identificação dos fungos de interesse médico. Metodologias Auxiliares de Diagnóstico de fungos Dermatofitoses, Criptococose, Blastomicose. BIOQUÍMICA CLÍNICA. Exames Relacionados a: Avaliação da Função Renal e Fígado. Eletrólitos e Balanço Ácido-Básico, Avaliação dos gases sanguíneos Lipídios e Dislipoproteínemia, Proteínas Específicas, Enzimologia Clínica, Marcadores Bioquímicos no enfarto Cardíaco Avaliação da Função Endócrina, Monitorização de Droga terapêutica e Tóxica, Automação em Laboratório e Controle de Qualidade Bioquímica de Fluidos Biológicos, CITOLOGIA E HEMATOLOGIA CLÍNICA. Exame básico de sangue (Hb, Ht, Plaq. VHS, Específica e Diferencial, Hemograma Completo, Colheita Alterações e Interpretação Clínica) Anticoagulantes, corantes e métodos de coloração Eletroforese de Hemoglobinas ,(Alterações e Interpretação Clínica) Doença dos eritrócitos (Anemia e Policitemia), Doenças Leucocitárias (Doenças Neoplásicas e Não Neoplásicas), Coagulação sanguínea. Células L.E. Citologia urinária (Função e Doença dos Rins, Exame Físico/Químico e Microscópico, Alterações e Interpretação Clínica). Citologia de líquor (Colheita, Exame Físico/Químico e Microscópico, Alterações e Interpretação Clínica). Citologia Vaginal (Colheita, Alterações e Interpretação Clínica). Diagnóstico das Hemoglobinopatias (Estrutura e Função das hemoglobinas, Hemoglobinas anormais, Hemoglobinas S, Talassemias, Genéticas das hemoglobinas). Sistemas automatizados em hematologia. PARASITOLOGIA CLÍNICA. Diagnóstico parasitológico pelo exame de fezes (Métodos e Colorações). Diagnóstico parasitológico pelo exame de sangue - direto a fresco e após coloração e outros materiais biológicos. 5Protozoários Intestinais e Urogenitais, Controle Qualidade em Parasitologia. Noções Básicas de Biossegurança aplicadas ao Laboratório Clinico, Noções Básicas De Biologia Molecular. Atribuições do Cargo."
+    },
+    {
+      "codigo": 35,
+      "nome": "Biomédico",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 1.650,00",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 110,00",
+      "requisitos": [
+        "Curso Superior em Biomedicina e Registro no Conselho Competente"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos; convocação de até cinco vezes o número de vagas, respeitados os empates (itens 11.3 e 11.14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "farmacia"
+      ],
+      "especificos": "MICROBIOLOGIA E MICOLOGIA - Bacteriologia Clínica; Biossegurança em laboratório de microbiologia, Estocagem de microrganismos, Rotinas Básicas para identificação: ( Gram positivo , Gram Negativo ) Meios de cultura utilizados na rotina Bacteriológica, Bactérias anaeróbias :Identificação, Microbiologia Oral. Urinocultura: Rotinas Básicas: Coprocultura, Hemocultura, Cultura de Secreções e Espermocultura: Teste de Sensibilidade à Antibióticos. Diagnostico Laboratorial Tuberculose ( Baciloscopia e métodos cultura). Métodos utilizados para identificação dos fungos de interesse médico. Metodologias Auxiliares de Diagnóstico de fungos Dermatofitoses, Criptococose, Blastomicose. BIOQUÍMICA CLÍNICA. Exames Relacionados a: Avaliação da Função Renal e Fígado. Eletrólitos e Balanço Ácido-Básico, Avaliação dos gases sanguíneos Lipídios e Dislipoproteínemia, Proteínas Específicas, Enzimologia Clínica, Marcadores Bioquímicos no enfarto Cardíaco Avaliação da Função Endócrina, Monitorização de Droga terapêutica e Tóxica, Automação em Laboratório e Controle de Qualidade Bioquímica de Fluidos Biológicos, CITOLOGIA E HEMATOLOGIA CLÍNICA. Exame básico de sangue (Hb, Ht, Plaq. VHS, Específica e Diferencial, Hemograma Completo, Colheita Alterações e Interpretação Clínica) Anticoagulantes, corantes e métodos de coloração Eletroforese de Hemoglobinas ,(Alterações e Interpretação Clínica) Doença dos eritrócitos (Anemia e Policitemia), Doenças Leucocitárias (Doenças Neoplásicas e Não Neoplásicas), Coagulação sanguínea. Células L.E. Citologia urinária (Função e Doença dos Rins, Exame Físico/Químico e Microscópico, Alterações e Interpretação Clínica). Citologia de líquor (Colheita, Exame Físico/Químico e Microscópico, Alterações e Interpretação Clínica). Citologia Vaginal (Colheita, Alterações e Interpretação Clínica). Diagnóstico das Hemoglobinopatias (Estrutura e Função das hemoglobinas, Hemoglobinas anormais, Hemoglobinas S, Talassemias, Genéticas das hemoglobinas). Sistemas automatizados em hematologia. PARASITOLOGIA CLÍNICA. Diagnóstico parasitológico pelo exame de fezes (Métodos e Colorações). Diagnóstico parasitológico pelo exame de sangue - direto a fresco e após coloração e outros materiais biológicos. 5Protozoários Intestinais e Urogenitais, Controle Qualidade em Parasitologia. Noções Básicas de Biossegurança aplicadas ao Laboratório Clinico, Noções Básicas De Biologia Molecular. Atribuições do Cargo."
+    },
+    {
+      "codigo": 36,
+      "nome": "Enfermeiro",
+      "nivel": "superior",
+      "vagas": 9,
+      "vagasTexto": "09 (07 AC + 01 PcD + 01 PPP)",
+      "salario": "R$ 2.000,00 + Complemento da Lei nº 14.434/2022 (2.750,00)",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 110,00",
+      "requisitos": [
+        "Curso Superior em Enfermagem e Registro no Conselho Competente"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos; convocação de até cinco vezes o número de vagas, respeitados os empates (itens 11.3 e 11.14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "enfermagem"
+      ],
+      "especificos": "Fundamentos de Enfermagem. Lei do exercício profissional. Ética e legislação profissional. Princípios básicos de bioética. Noções de Farmacologia. Admissão, alta, óbito. Assistência de enfermagem ao exame físico. Enfermagem nos exames complementares. Assistência de enfermagem aos pacientes graves e agonizantes e preparo do corpo pós morte. Tratamento e assistência de enfermagem em: clínica médica, emergências, clínica médico-cirúrgica, pediatria, psiquiatria, ginecologia e obstetrícia, neonatologia. Dados vitais; Aferição PA; Dados antropométricos; Visita domiciliar; Aplicação de medicação; Punção venosa; Curativo de lesões; crônicas e recentes; Conceitos básicos em Imunobiologia; Programa Nacional de Imunização; Calendário Nacional de Vacinação: esquema, tipos de imunobiólogicos, contraindicações e eventos adversos pós-vacinação; Imunobiológicos usados em situações especiais; Rede de Frio; Realização de teste do pezinho; Acolhimento ao usuário;Doenças infecto parasitárias. P4. Técnicas Básicas de Enfermagem: TP, RPA, Peso, Altura, CA; Administrações de Medicamentos (Vias, Doses, Indicações e Contra Indicações), Curativos, Oxigenoterapia, Nebulização e Coleta de Amostra para Exames Laboratoriais, Assistência de Enfermagem ao Paciente com Doenças Neoplásicas (Considerações Gerais, Medidas Preventivas e Assistência em Radioterapia e Quimioterapia); Infecciosas: Aids, Sarampo, Tuberculose, Tétano, Poliomielite, Difteria, Coqueluche e Cólera; Sinais vitais: técnicas de aferição (temperatura, pulso, respiração, pressão arterial) e interpretação dos resultados. Administração de medicamentos: vias de administração (oral, intramuscular, subcutânea, intravenosa), cálculo de dosagem, cuidados na administração e efeitos colaterais. Coleta de materiais biológicos: técnicas de coleta de sangue, urina, fezes, secreções. Segurança do Paciente: Práticas seguras para prevenção de quedas e lesões. Protocolos de segurança em procedimentos invasivos. Identificação correta do paciente. Uso de Equipamentos de Proteção Individual (EPIs). Enfermagem Médico-Cirúrgica Assistência Pré e Pós-operatória: Avaliação e preparo pré-operatório do paciente. Cuidados pós-operatórios: monitoramento, controle de dor, prevenção de infecções, mobilização precoce. Cuidados com drenos, sondas e cateteres. Avaliação de feridas cirúrgicas e técnicas de curativos. Enfermagem em Situações de Emergência: Suporte básico de vida (BLS): técnicas de RCP, uso de desfibriladores externos automáticos (DEA). Suporte avançado de vida (ALS): medicamentos de emergência, intubação endotraqueal, acesso venoso. Atendimento inicial ao trauma: protocolo ABCDE, controle de hemorragias, imobilização. Tratamento de choques (hipovolêmico, cardiogênico, séptico, anafilático). Cuidado com Feridas e Curativos: Classificação das feridas: agudas, crônicas, infectadas. Técnicas de curativos: assepsia, tipos de curativos (oclusivos, semioclusivos, abertos), produtos utilizados. Tratamento de úlceras de pressão: prevenção, identificação, cuidados. Enfermagem Materno-Infantil. Saúde da Mulher: Assistência no pré-natal: avaliação inicial, exames complementares, acompanhamento gestacional. Assistência ao parto e nascimento: tipos de parto, cuidados durante o trabalho de parto, analgesia. Assistência no puerpério: monitoramento pós-parto, apoio à amamentação, prevenção de complicações. Doenças ginecológicas: diagnóstico, tratamento, prevenção (câncer de colo de útero, câncer de mama). Saúde da Criança e do Adolescente: Crescimento e desenvolvimento infantil: marcos do desenvolvimento, avaliação nutricional. Vacinação: calendário vacinal, técnicas de aplicação, manejo de reações adversas. Assistência ao recém-nascido: cuidados imediatos (APGAR, profilaxia ocular, vitamina K), aleitamento materno, triagem neonatal. Programas e políticas de saúde pública: controle de doenças transmissíveis, imunização, saúde da mulher, saúde da criança e do adolescente, saúde do idoso. Epidemiologia: Conceitos básicos de epidemiologia: incidência, prevalência, mortalidade, morbidade. Vigilância epidemiológica: notificação de doenças, investigação epidemiológica, medidas de controle. Programas de Saúde: Estratégia Saúde da Família (ESF): organização, atribuições da equipe, visitas domiciliares. Programas de controle de doenças transmissíveis: tuberculose, HIV/AIDS, hanseníase, hepatites virais. Saúde mental na comunidade: CAPS, estratégias de reabilitação psicossocial. Enfermagem Geriátrica. Cuidados ao Idoso: Envelhecimento saudável: conceitos, cuidados preventivos, promoção da saúde. Doenças crônicas e degenerativas comuns no idoso: diabetes, hipertensão, doenças cardiovasculares, demências. Cuidados paliativos: princípios, manejo de sintomas, suporte emocional e espiritual. Avaliação Geriátrica. Assistência em Saúde Mental: Transtornos mentais comuns: depressão, ansiedade, esquizofrenia, transtorno bipolar. Reabilitação Psicossocial: Estratégias de reintegração social: grupos terapêuticos, oficinas de trabalho, apoio à família. Programas de tratamento comunitário: Centros de Atenção Psicossocial (CAPS), serviços residenciais terapêuticos (SRTs). Enfermagem em Situações de Urgência e Emergência. Protocolo de Atendimento: Abordagem inicial do paciente crítico: avaliação primária e secundária, protocolo ABCDE. Triagem em situações de emergência: classificação de risco, manejo de fluxos de atendimento. Técnicas de imobilização e transporte de vítimas: uso de colar cervical, pranchas rígidas, dispositivos de tração. Atendimento Pré-hospitalar: Primeiros socorros: técnicas de ressuscitação cardiopulmonar (RCP), controle de hemorragias, manejo de fraturas. Suporte básico de vida (BLS): abordagem de parada cardiorrespiratória, desfibrilação precoce, ventilação assistida. Procedimentos Técnicos e Normatização. Normas e Regulamentações: Regulamentação da prática profissional (COFEN e COREN): competências, responsabilidades, legislação específica. Legislação sanitária aplicável à enfermagem: normas da ANVISA, vigilância sanitária. Documentação em Enfermagem: Registros e prontuários: importância, técnicas de preenchimento, sigilo e ética. Relatórios de enfermagem: tipos, estrutura, conteúdo. Protocolos assistenciais: elaboração, implementação, avaliação. 9. Humanização na Assistência de Enfermagem. Cuidado Centrado no Paciente: Comunicação terapêutica: técnicas de escuta ativa, empatia, apoio emocional. Respeito à dignidade e autonomia do paciente: consentimento informado, direitos do paciente. Práticas de Humanização: Acolhimento e vínculo com o paciente e familiares: estratégias de humanização, abordagem individualizada. Tecnologia e Inovação em Enfermagem. Equipamentos e Dispositivos Médicos: Utilização e manutenção de equipamentos comuns na prática de enfermagem: monitores multiparamétricos, bombas de infusão, ventiladores mecânicos. Inovações tecnológicas na assistência de enfermagem: telemedicina, dispositivos de monitoramento remoto, robótica. Sistemas de Informação em Saúde: Prontuário eletrônico do paciente (PEP): vantagens, desafios, segurança da informação."
+    },
+    {
+      "codigo": 39,
+      "nome": "Farmacêutico",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 1.650,00",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 110,00",
+      "requisitos": [
+        "Curso Superior em Farmácia e Registro no Conselho Competente"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos; convocação de até cinco vezes o número de vagas, respeitados os empates (itens 11.3 e 11.14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "farmacia"
+      ],
+      "especificos": "Conceitos em farmacocinética, bioequivalência e biodisponibilidade. Farmacodinâmica: Interação medicamentosa, efeitos adversos e mecanismo de ação das drogas. Farmacologia da dor e da inflamação. Farmacologia do sistema respiratório. Farmacologia do sistema digestivo. Farmacologia do sistema nervoso central, periférico e autônomo. Farmacologia do sistema cardiovascular. Farmacologia dos processos infecciosos/antimicrobianos/antiparasitários. Farmacotécnica e formas farmacêuticas sólidas, líquidas, semi sólidas. Legislação Farmacêutica. Política Nacional de Medicamentos e de Assistência Farmacêutica no SUS: Medicamentos disponibilizados, programas aos quais se destinam. Protocolos clínicos e diretrizes terapêuticas. Relação Nacional de Medicamentos Essenciais (Rename) e suas atualizações. Vigilância Sanitária. Legislação Sanitária. Noções sobre Atenção Farmacêutica. Código de ética da profissão farmacêutica. Boas práticas de dispensação de medicamentos. Medicamentos genéricos. Medicamentos sujeitos a controle especial. Uso racional de medicamentos. Cuidados farmacêuticos na atenção à saúde. Atenção primária à saúde e à farmácia básica. Farmácia Hospitalar: Conceitos, objetivos, estrutura física e organizacional da farmácia hospitalar. Gerenciamento de medicamentos e de produtos farmacêuticos de uso hospitalar. Sistema de distribuição e estoque de medicamentos. Ciclo da Assistência Farmacêutica. Estabilidade de medicamentos. Cálculos relacionados ao preparo de formas farmacêuticas. Legislação pertinente ao exercício profissional Farmacêutico; Consulta farmacêutica. Prescrição farmacêutica. Dimensionamento e controle de estoques. Padronização de medicamentos. Classificação e codificação de materiais. Boas práticas de estocagem de medicamentos: Estocagem de medicamentos Termolábeis; Estocagem de medicamentos imunosorológicos; Estocagem de medicamentos de controle especial; Sistemas de distribuição de medicamentos: Importância, Aspectos econômicos e financeiros. Garantia da qualidade e manuais de políticas e procedimentos operacionais padrão. Epidemiologia dos erros na medicação e estratégia de prevenção: A prescrição médica; Esquemas de manutenção de soro; Diluição de medicamentos; Estabilidade dos medicamentos. Preparação de misturas parenterais: Terapia Nutricional Parenteral e Enteral; Terapia Antineoplásica-Quimioterapia; Farmácias Satélites: Serviços especializados em dispensação de materiais e medicamentos; Diluição de Germicidas e Correlatos A importância do controle microbiano; Desinfecção e esterilização; Detergentes; Desinfetantes; Uso racional de antibióticos. Comissão de Controle de Infecções; A farmácia e o controle de infecções; Resolução RDC n° 67 de 08 de outubro de 2007. Regulamento que institui as boas práticas de manipulação em farmácia – BPMF. Manipulação de sólidos; Manipulação de líquidos e semi-sólidos; Princípios Gerais da Farmacologia. Quimioterapia das Doenças Microbianas/ Neoplásicas e Parasitárias Classe Terapêutica dos Medicamentos. Vias de administração de Formas Farmacêuticas. Farmacocinética e biodisponibilidade. Farmacoepidemiologia. Farmacovigilância. Reações Adversas a Medicamentos. Interações e Incompatibilidades Medicamentosas. Farmacognosia: Plantas Medicinais e Fitoterápicos: Classificação de plantas medicinais: princípios ativos, partes utilizadas, indicações terapêuticas. Métodos de extração de princípios ativos: infusão, decoção, maceração, percolação. Controle de qualidade em fitoterápicos: identificação botânica, análise fitoquímica, padronização de extratos. Produtos Naturais Bioativos: Alcaloides, flavonoides, terpenos, glicosídeos: fontes, propriedades farmacológicas, aplicações terapêuticas. Toxicidade de produtos naturais: segurança no uso de plantas medicinais, interações com medicamentos sintéticos. Legislação Farmacêutica: Legislação Sanitária: Lei nº 5.991/1973 (Dispõe sobre o controle sanitário do comércio de drogas, medicamentos, insumos farmacêuticos e correlatos). Lei nº 6.360/1976 (Vigilância sanitária a que ficam sujeitos os medicamentos, as drogas, os insumos farmacêuticos e correlatos). RDCs da ANVISA: regulamentação de medicamentos, boas práticas de fabricação (BPF), registro e comercialização de medicamentos. Ética e Deontologia Farmacêutica: Código de Ética Farmacêutica: princípios éticos, responsabilidade profissional, relacionamento com outros profissionais de saúde e pacientes. Responsabilidade civil e penal do farmacêutico: dispensação de medicamentos, erros de medicação, atuação em indústrias e farmácias. Práticas seguras de dispensação: interpretação de prescrições, orientação ao paciente, uso seguro e racional de medicamentos. Farmácia Hospitalar e Clínica: Farmácia Hospitalar: Organização e funções da farmácia hospitalar: aquisição, armazenamento, controle de estoque, dispensação de medicamentos. Terapia intravenosa: preparo e administração de medicamentos parenterais, compatibilidade físico-química, farmacotécnica estéril. Protocolos de segurança no ambiente hospitalar: prevenção de erros de medicação, reconciliação medicamentosa, seguimento farmacoterapêutico. Farmácia Clínica: Intervenções farmacêuticas: ajuste de terapia, prevenção de interações medicamentosas, manejo de efeitos adversos."
+    },
+    {
+      "codigo": 40,
+      "nome": "Nutricionista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 1.650,00",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 110,00",
+      "requisitos": [
+        "Curso Superior em Nutrição e Registro no Conselho Competente"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos; convocação de até cinco vezes o número de vagas, respeitados os empates (itens 11.3 e 11.14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "nutricao"
+      ],
+      "especificos": "Princípios Éticos e Legais: Código de Ética do Nutricionista. Legislação e regulamentação da profissão de nutricionista (Lei nº 8.234/1991). Direitos e deveres dos nutricionistas. Bioética aplicada à nutrição. Nutrição básica. Nutrientes: conceito, classificação, funções, requerimentos, recomendações e fontes alimentares. Aspectos clínicos da carência e do excesso. Dietas não convencionais. Aspectos antropométricos, clínico e bioquímico da avaliação nutricional. Nutrição e fibras. Utilização de tabelas de alimentos. Alimentação nas diferentes fases e momentos biológicos. Educação nutricional. Conceito, importância, princípios e objetivos da educação nutricional. Papel que desempenha a educação nutricional nos hábitos alimentares. Aplicação de meios e técnicas do processo educativo. Desenvolvimento e avaliação de atividades educativas em nutrição. Avaliação nutricional. Métodos diretos e indiretos de avaliação nutricional. Técnicas de medição. Avaliação do estado e situação nutricional da população. Técnica dietética. Alimentos: conceito, classificação, características, grupos de alimentos, valor nutritivo, caracteres organoléticos. Seleção e preparo dos alimentos. Planejamento, execução e avaliação de cardápios. Higiene de alimentos. Análise microbiológica, toxicológica dos alimentos. Fontes de contaminação. Fatores extrínsecos e intrínsecos que condicionam o desenvolvimento de microrganismos no alimento. Modificações físicas, químicas e biológicas dos alimentos. Anatomia e Fisiologia Humana Anatomia dos Sistemas Corporais: Sistema digestório: estruturas anatômicas e suas funções. Sistema cardiovascular: coração, vasos sanguíneos, circulação. Sistema endócrino: glândulas e hormônios. Sistema nervoso: central e periférico. Sistema renal e urinário. Fisiologia dos Sistemas Corporais: Digestão, absorção e metabolismo de nutrientes. Regulação hormonal e homeostase. Fisiologia do exercício e adaptação ao esforço físico. Fisiologia do crescimento e desenvolvimento. Bioquímica e Metabolismo. Bioquímica dos Nutrientes: Carboidratos: estrutura, funções, metabolismo. Proteínas: estrutura, funções, metabolismo. Lipídios: estrutura, funções, metabolismo. Vitaminas e minerais: funções, metabolismo, fontes alimentares. Metabolismo Energético: Ciclo de Krebs, glicólise, beta-oxidação. Metabolismo basal e gasto energético total. Fatores que influenciam o metabolismo. Nutrição Clínica. Avaliação Nutricional: Antropometria: peso, altura, IMC, circunferências, dobras cutâneas. Avaliação bioquímica: exames laboratoriais. Avaliação dietética: recordatório 24 horas, diário alimentar, frequência alimentar. Avaliação clínica: sinais e sintomas de deficiências e excessos nutricionais. Dietoterapia: Planejamento dietético para doenças crônicas não transmissíveis: diabetes, hipertensão, dislipidemias. Nutrição em doenças gastrointestinais: síndrome do intestino irritável, doença de Crohn, colite ulcerativa. Nutrição em doenças renais: nefropatias, diálise. Nutrição em doenças hepáticas: hepatites, cirrose. Suporte nutricional enteral e parenteral. Nutrição em Condições Especiais: Nutrição no pré e pós-operatório. Nutrição em terapia intensiva. Nutrição em oncologia. Nutrição Materno-Infantil. Nutrição na Gestação e Lactação: Necessidades nutricionais na gestação. Suplementação e manejo de complicações nutricionais. Nutrição na lactação: composição do leite materno, manejo da amamentação. Nutrição na Infância e Adolescência: Crescimento e desenvolvimento infantil. Alimentação complementar: introdução de alimentos sólidos. Nutrição no pré-escolar, escolar e adolescente. Distúrbios Nutricionais. Enfermidades transmitidas pelos alimentos. Nutrição e dietética. Recomendações nutricionais. Função social dos alimentos. Atividade física e alimentação. Alimentação vegetariana e suas implicações nutricionais. Tecnologia de alimentos. Operações unitárias. Conservação de alimentos. Embalagem em alimentos. Processamento tecnológico de produtos de origem vegetal e animal. Análise sensorial. Nutrição em saúde pública. Análise dos distúrbios nutricionais como problemas de saúde pública. Problemas nutricionais em populações em desenvolvimento. Dietoterapia. Abordagem ao paciente hospitalizado. Generalidades, fisiopatologia e tratamento das diversas enfermidades. Exames laboratoriais: importância e interpretação. Suporte nutricional enteral e parenteral. Bromatologia. Aditivos alimentares. Condimentos. Pigmentos. Estudo químicobromatológico dos alimentos: proteínas, lipídios e carboidratos. Vitaminas. Minerais. Bebidas."
+    },
+    {
+      "codigo": 41,
+      "nome": "Médico Psiquiatra",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 5.000,00",
+      "carga": "20 horas semanais",
+      "taxa": "R$ 110,00",
+      "requisitos": [
+        "Curso Superior em Medicina, Especialidade em Psiquiatria e Registro no Conselho Competente"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos; convocação de até cinco vezes o número de vagas, respeitados os empates (itens 11.3 e 11.14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Código de Ética Médica. O Conselho de Saúde. Primeiros Socorros. Princípios e Diretrizes. Política Nacional de Humanização do SUS. Programa de Saúde da Família. Noções sobre Políticas de Saúde no Brasil. Código de Ética Médica. Concepção de saúde e doença. Promoção de saúde, epidemiologia, prevenção de doenças e medicalização em saúde. Identificação de situações de risco individual/familiar/coletivo. Uso racional de medicamentos. Atenção primária em saúde: abordagem familiar, abordagem comunitária e atendimento ambulatorial. Preenchimento da Declaração de óbito. Protocolo de morte encefálica (Resolução do CFM 1480/1997). Doenças de Notificação Compulsória. Anamnese do paciente. Princípios de medicina social e preventiva. O Ministério da Saúde. Ações e Programas do Ministério da Saúde. Principais exames radiológicos e hematológicos. Anatomia. Imunizações. Farmacologia: medicamentos e interações medicamentosas. Vias de administração de medicamentos e indicações. Vigilância epidemiológica. Vigilância em saúde do trabalhador. Vigilância sanitária. Vigilância em saúde ambiental. Classificação Estatística Internacional de Doenças e Problemas Relacionados com a Saúde – CID-10. Manual Diagnóstico e Estatístico de Transtornos Mentais – DSM-5. Psicologia médica. Psiquiatria social e comunitária. Interconsulta e psiquiatria de hospital geral. Epidemiologia psiquiátrica. Transtornos mentais orgânicos. Demências, delirium e outros transtornos cognitivos. Transtornos mentais decorrentes do uso de álcool e outras drogas. Esquizofrenia e outros transtornos psicóticos. Transtornos do humor. Transtornos dissociativos. Transtornos maníacos. Transtornos neuróticos. Transtornos ansiosos. Transtornos alimentares. Transtornos do sono. Sexualidade humana e disfunções sexuais. Transtornos da identidade de gênero e parafilias. Transtornos da personalidade. Transtornos mentais da infância e adolescência. Suicídio e manejo de pacientes suicidas. Pacientes especiais: crianças e adolescentes, idosos e mulheres. Urgências psiquiátricas. Psicofarmacologia. Eletroconvulsoterapia. Noções psicodinâmicas de funcionamento mental. Noções de técnica psicanalítica e psicoterápicas. Noções de psicanálise e modalidades psicoterápicas psicodinâmicas. Desenvolvimento psíquico. Teorias da personalidade e psicopatologia. Adolescência e conflito emocional. Equipe multidisciplinar e manejo psicodinâmico de pacientes internados e ambulatoriais. Exame e diagnóstico do paciente psiquiátrico. Manejo em urgências psiquiatras. Ética em psiquiatria. Epidemiologia dos Transtornos Mentais. Descrições Clínicas e Diretrizes Diagnósticas: transtornos mentais orgânicos, incluindo sintomáticos; transtornos mentais e de comportamento decorrentes do uso de substâncias psicoativas; esquizofrenias, transtornos esquizotípicos e delirantes; transtornos do humor (afetivos); transtornos neuróticos, relacionados ao estresse e somatoformes; síndromes comportamentais associadas a perturbações fisiológicas e fatores físicos; transtornos de personalidade e de comportamento em adultos; retardo mental; transtornos do desenvolvimento psicológico; transtornos emocionais e de comportamento com início usualmente ocorrendo na infância e adolescência; transtorno mental não especificado. Psicofarmacologia. Psicoterapias: individuais / Grupal/ Familiar. Psiquiatria Social e Prevenção. Reforma Psiquiátrica no Brasil. Organização da atenção em saúde mental."
+    },
+    {
+      "codigo": 42,
+      "nome": "Médico Intensivista",
+      "nivel": "superior",
+      "vagas": 4,
+      "vagasTexto": "04 (03 AC + 01 PPP)",
+      "salario": "R$ 1.700 (semana) e 2.000 (final de semana)",
+      "carga": "24 horas",
+      "taxa": "R$ 110,00",
+      "requisitos": [
+        "Curso Superior em Medicina, Especialidade em Intensivista e Registro no Conselho Competente"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos; convocação de até cinco vezes o número de vagas, respeitados os empates (itens 11.3 e 11.14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina_especialidade",
+        "medicina"
+      ],
+      "especificos": "Código de Ética Médica. O Conselho de Saúde. Primeiros Socorros. Princípios e Diretrizes. Política Nacional de Humanização do SUS. Programa de Saúde da Família. Noções sobre Políticas de Saúde no Brasil. Código de Ética Médica. Concepção de saúde e doença. Promoção de saúde, epidemiologia, prevenção de doenças e medicalização em saúde. Identificação de situações de risco individual/familiar/coletivo. Uso racional de medicamentos. Atenção primária em saúde: abordagem familiar, abordagem comunitária e atendimento ambulatorial. Preenchimento da Declaração de óbito. Protocolo de morte encefálica (Resolução do CFM 1480/1997). Doenças de Notificação Compulsória. Cuidados gerais com o paciente em medicina intensiva; Hipertensão arterial, cardiopatia isquêmica, insuficiência cardíaca, miocardiopatias e valvulopatias, arritmias cardíacas; Asma brônquica e doença pulmonar obstrutiva crônica; embolia pulmonar; pneumonias e abscessos pulmonares; doença pulmonar intersticial; hipertensão pulmonar; Úlcera péptica, doenças intestinais inflamatórias e parasitárias, diarreia, colelitíase e colecistite, pancreatite, hepatites virais e hepatopatias tóxicas, insuficiência hepática crônica; Insuficiência renal aguda e crônica, glomerulonefrites, síndrome nefrótica, litíase renal; Diabetes mellitus, hipotireoidismo e hipertireoidismo, tireoidite, distúrbios das glândulas suprarrenais, distúrbios das glândulas paratireoides; Infecções e Sepse: profilaxia, diagnóstico e tratamento; Síndrome da respost Inflamatória sistêmica; Antibioticoterapia em Medicina Intensiva; Distúrbios hidroeletrolíticos e acidobásicos; Coagulação intravascular disseminada e fibrinólise; Coagulopatia de consumo; Trombólise e anticoagulação; Uso de hemoderivados e hemocomponentes; Politraumatismo; Trauma raquimedular; Grande queimado; Procedimentos Invasivos de Diagnóstico e Tratamento; Indicações e Complicações; Intubação traqueal, traqueostomia, cricotireoidostomia, Cateterização arterial; Dissecção venosa; Marcapasso; Cateterização venosa central e de artéria pulmonar; Pericardiocentese e drenagem pleural; Raquicentese; Iatrogenia em medicina intensiva; Emergências clínicas; Cuidados pré e pós-operatórios em medicina intensiva; Morte Encefálica; Legislações Federais de Saúde Pública: Lei Federal nº 8.080/1990; Portaria Federal nº 2.436/2017; Lei Federal nº 8.142/1990; Código de Ética Médica."
+    },
+    {
+      "codigo": 44,
+      "nome": "Psicólogo (a)",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02",
+      "salario": "R$ 1.650,00",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 110,00",
+      "requisitos": [
+        "Curso Superior em Psicologia e Registro no Conselho Competente"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos; convocação de até cinco vezes o número de vagas, respeitados os empates (itens 11.3 e 11.14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "psicologia"
+      ],
+      "especificos": "Psicologia geral: Psicoterapia individual. Psicoterapia de grupo. Ludoterapia. Psicologia experimental. Metodologia. Ética. Noções de estatística. Relações inter e intragrupais. Desenvolvimento de equipes de trabalho. Desenvolvimento de lideranças. Psicologia do Desenvolvimento. Teorias da Personalidade: Teorias psicodinâmicas: modelo estrutural de Freud, desenvolvimento psicosexual, mecanismos de defesa. Teorias humanistas: autoatualização de Maslow, abordagem centrada na pessoa de Rogers. Teorias cognitivas e comportamentais: teoria do aprendizado social de Bandura, terapia cognitiva de Beck. Psicologia do Desenvolvimento: Teorias do Desenvolvimento Humano: Teoria psicossocial de Erikson: estágios do desenvolvimento, crise psicossocial em cada fase da vida. Desenvolvimento cognitivo de Piaget: estágios do desenvolvimento cognitivo, principais características de cada estágio. Desenvolvimento moral de Kohlberg: estágios de desenvolvimento moral, relação com o desenvolvimento cognitivo. Aspectos do Desenvolvimento Infantil e Adolescente: Desenvolvimento emocional e social na infância: apego, desenvolvimento da identidade, papel dos pais e cuidadores. Desenvolvimento na adolescência: mudanças físicas, cognitivas e emocionais, identidade, papel dos pares. Distúrbios do desenvolvimento: autismo, TDAH, dificuldades de aprendizagem, intervenções precoces. Psicologia da Saúde: Promoção da Saúde e Prevenção de Doenças: Psicologia da saúde: conceitos e práticas na promoção do bemestar. Intervenções para mudança de comportamento: teorias de comportamento de saúde, técnicas de motivação e suporte. Manejo de doenças crônicas: diabetes, hipertensão, intervenções psicológicas para melhorar a adesão ao tratamento. Psicologia Hospitalar: Intervenções em contextos hospitalares: apoio psicológico a pacientes e famílias, manejo de crises. Psicossomática: impacto do estresse e das emoções na saúde física, abordagens psicoterapêuticas. Cuidados paliativos: manejo de dor, suporte em fim de vida, luto e apoio aos enlutados. Psicologia Educacional: Desenvolvimento e Aprendizagem: Teorias do aprendizado: behaviorismo, cognitivismo, construtivismo. Avaliação psicológica em contextos educacionais: testes de inteligência, testes de personalidade, avaliação de dificuldades de aprendizagem. Intervenções para estudantes com necessidades especiais: adaptação de currículo, suporte emocional e acadêmico. Orientação Educacional e Vocacional: Orientação vocacional: teorias de escolha de carreira, aplicação de testes de interesse, apoio na tomada de decisão. Intervenção em crises escolares: Psicopatologia: Noções de psicopatologia geral. Noções de nosologia psiquiátrica: transtornos psiquiátricos e suas manifestações sintomáticas. Reforma Psiquiátrica. Legislação em saúde mental (Lei Federal nº 10.216/01, Portaria nº 336/02, Portaria nº 3.088/11) e conteúdo e repercussão na prática assistencial. Modalidades de tratamentos biológicos e psicológicos atuais: indicações, limitações, antagonismos, sinergismos. A psicologia nas diversas modalidades de atendimento: oficina abrigada, centros de convivência, programas comunitários: métodos, objetivos, indicações e limitações. Estatuto do Idoso (Lei Federal nº 10.741, de 1º de outubro de 2003). Estatuto da Criança e do Adolescente (ECA). Lei Orgânica da Assistência Social - Lei nº 8.742/1993, alterada pela Lei n.º 12.435/2011. A Psicologia Social no Brasil. Psicologia Social. Psicologia Comunitária e Institucional e seus métodos de trabalho. Trabalho socioeducativo. Interdisciplinaridade do psicólogo na assistência social. Política Nacional de Assistência Social (PNAS) 2004. Sistema Único de Assistência Social (SUAS)- Lei Federal nº 12.435 de 06 de julho de 2011. Norma Operacional Básica do SUAS – NOB/SUAS, 2012. Psicólogo nas políticas de proteção social. Orientações Técnicas: Centro de Referência de Assistência Social – CRAS, 2009. Orientações técnicas sobre o PAIF, volume I, 2012. Orientações técnicas sobre o PAIF, volume II, 2012. Orientações Técnicas: Centro de Referência Especializado de Assistência Social – CREAS, 2011. Atuação do psicólogo no CRAS e no CREAS. Política nacional para inclusão social da população em situação de rua. Lei Maria da Penha (Lei Federal nº 11.340/06)."
+    },
+    {
+      "codigo": 45,
+      "nome": "Psicólogo Educacional",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 1.650,00",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 110,00",
+      "requisitos": [
+        "Curso Superior em Psicologia e Registro no Conselho Competente"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos; convocação de até cinco vezes o número de vagas, respeitados os empates (itens 11.3 e 11.14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "saude_superior",
+      "profissoes": [
+        "psicologia"
+      ],
+      "especificos": "Psicologia geral: Psicoterapia individual. Psicoterapia de grupo. Ludoterapia. Psicologia experimental. Metodologia. Ética. Noções de estatística. Relações inter e intragrupais. Desenvolvimento de equipes de trabalho. Desenvolvimento de lideranças. Psicologia do Desenvolvimento. Teorias da Personalidade: Teorias psicodinâmicas: modelo estrutural de Freud, desenvolvimento psicosexual, mecanismos de defesa. Teorias humanistas: autoatualização de Maslow, abordagem centrada na pessoa de Rogers. Teorias cognitivas e comportamentais: teoria do aprendizado social de Bandura, terapia cognitiva de Beck. Psicologia do Desenvolvimento: Teorias do Desenvolvimento Humano: Teoria psicossocial de Erikson: estágios do desenvolvimento, crise psicossocial em cada fase da vida. Desenvolvimento cognitivo de Piaget: estágios do desenvolvimento cognitivo, principais características de cada estágio. Desenvolvimento moral de Kohlberg: estágios de desenvolvimento moral, relação com o desenvolvimento cognitivo. Aspectos do Desenvolvimento Infantil e Adolescente: Desenvolvimento emocional e social na infância: apego, desenvolvimento da identidade, papel dos pais e cuidadores. Desenvolvimento na adolescência: mudanças físicas, cognitivas e emocionais, identidade, papel dos pares. Distúrbios do desenvolvimento: autismo, TDAH, dificuldades de aprendizagem, intervenções precoces. Psicologia da Saúde: Promoção da Saúde e Prevenção de Doenças: Psicologia da saúde: conceitos e práticas na promoção do bemestar. Intervenções para mudança de comportamento: teorias de comportamento de saúde, técnicas de motivação e suporte. Manejo de doenças crônicas: diabetes, hipertensão, intervenções psicológicas para melhorar a adesão ao tratamento. Psicologia Hospitalar: Intervenções em contextos hospitalares: apoio psicológico a pacientes e famílias, manejo de crises. Psicossomática: impacto do estresse e das emoções na saúde física, abordagens psicoterapêuticas. Cuidados paliativos: manejo de dor, suporte em fim de vida, luto e apoio aos enlutados. Psicologia Educacional: Desenvolvimento e Aprendizagem: Teorias do aprendizado: behaviorismo, cognitivismo, construtivismo. Avaliação psicológica em contextos educacionais: testes de inteligência, testes de personalidade, avaliação de dificuldades de aprendizagem. Intervenções para estudantes com necessidades especiais: adaptação de currículo, suporte emocional e acadêmico. Orientação Educacional e Vocacional: Orientação vocacional: teorias de escolha de carreira, aplicação de testes de interesse, apoio na tomada de decisão. Intervenção em crises escolares: Psicopatologia: Noções de psicopatologia geral. Noções de nosologia psiquiátrica: transtornos psiquiátricos e suas manifestações sintomáticas. Reforma Psiquiátrica. Legislação em saúde mental (Lei Federal nº 10.216/01, Portaria nº 336/02, Portaria nº 3.088/11) e conteúdo e repercussão na prática assistencial. Modalidades de tratamentos biológicos e psicológicos atuais: indicações, limitações, antagonismos, sinergismos. A psicologia nas diversas modalidades de atendimento: oficina abrigada, centros de convivência, programas comunitários: métodos, objetivos, indicações e limitações. Estatuto do Idoso (Lei Federal nº 10.741, de 1º de outubro de 2003). Estatuto da Criança e do Adolescente (ECA). Lei Orgânica da Assistência Social - Lei nº 8.742/1993, alterada pela Lei n.º 12.435/2011. A Psicologia Social no Brasil. Psicologia Social. Psicologia Comunitária e Institucional e seus métodos de trabalho. Trabalho socioeducativo. Interdisciplinaridade do psicólogo na assistência social. Política Nacional de Assistência Social (PNAS) 2004. Sistema Único de Assistência Social (SUAS)- Lei Federal nº 12.435 de 06 de julho de 2011. Norma Operacional Básica do SUAS – NOB/SUAS, 2012. Psicólogo nas políticas de proteção social. Orientações Técnicas: Centro de Referência de Assistência Social – CRAS, 2009. Orientações técnicas sobre o PAIF, volume I, 2012. Orientações técnicas sobre o PAIF, volume II, 2012. Orientações Técnicas: Centro de Referência Especializado de Assistência Social – CREAS, 2011. Atuação do psicólogo no CRAS e no CREAS. Política nacional para inclusão social da população em situação de rua. Lei Maria da Penha (Lei Federal nº 11.340/06)."
+    },
+    {
+      "codigo": 46,
+      "nome": "Professor de Educação Infantil e Ensino Fundamental I",
+      "nivel": "superior",
+      "vagas": 30,
+      "vagasTexto": "30 (25 AC + 01 PcD + 04 PPP)",
+      "salario": "R$ 4.290,00",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 110,00",
+      "requisitos": [
+        "Licenciatura Plena em Pedagogia"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos; convocação de até cinco vezes o número de vagas, respeitados os empates (itens 11.3 e 11.14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "Processos de desenvolvimento e aprendizagem nos primeiros anos de vida. As interações na Educação Infantil. A importância do Brincar: Concepções sobre brincar, brincadeira e jogos. A importância da organização do trabalho escolar na Educação Infantil: tempos, espaços e materiais. Neurociência e Educação: Princípios básicos da neurociência aplicados à educação. Processos neurobiológicos da aprendizagem. Estratégias didáticas baseadas no funcionamento do cérebro. Estratégias Pedagógicas de inclusão. Cuidar e Educar: funções indissociáveis na Educação Infantil. O currículo na Educação Infantil. A criança e o desenvolvimento da linguagem oral e escrita na Educação Infantil. Práticas de Linguagem. Gêneros textuais orais; Produção de textos nas séries iniciais: gêneros da ordem narrar, relatar, argumentar, expor, prescrever. A construção do sentido do texto: coesão e coerência. Práticas de leitura de textos orais e escritos: Leitura: processos cognitivos e estratégias de leitura. Psicologia da Educação segundo Piaget e Vygotsky; A prática pedagógica: gestão democrática; elaboração, acompanhamento e desenvolvimento da proposta pedagógica e do plano de trabalho; estabelecimento de estratégias de desenvolvimento para crianças portadoras de necessidades especiais, articulação escola – comunidade, acompanhamento, e registro; psicologia dodesenvolvimentoe da aprendizagem. Educação Inclusiva: Desafios e Paradigmas. Neurociência e Educação: Princípios básicos da neurociência aplicados à educação. Processos neurobiológicos da aprendizagem. Estratégias didáticas baseadas no funcionamento do cérebro.Estratégias Pedagógicas de inclusão. Avaliação escolar e institucional: concepções e desdobramentos pedagógicos. Avaliação no processo de Ensino e Aprendizagem: tipos e metodologia. Educação Inclusiva: Desafios e Paradigmas. Estratégias Pedagógicas de inclusão. Metodologias Ativas. Língua Portuguesa: Práticas de Linguagem. Gêneros textuais orais; Produção de textos nas séries iniciais: gêneros da ordem narrar, relatar, argumentar, expor, prescrever. A construção do sentido do texto: coesão e coerência. Práticas de leitura de textos orais e escritos: Leitura: processos cognitivos e estratégias de leitura. Prática de análise linguística e BNCC - Língua Portuguesa. Matemática: Localização, espaço e formas; Números naturais: operações, propriedades e problemas. Múltiplos, divisores e divisibilidade: conceito, cálculo e propriedades. Sistema de numeração decimal. Frações: conceito, propriedades e operações. Principais unidades de medidas e sua utilização no contexto social. Sistema monetário. Noções de Estatística: médias, distribuição de frequências e gráficos. Metodologia do ensino da Matemática. BNCC – Matemática. História: Conhecimento histórico: características e importância social. Expansionismo europeu e colonização americana. Organização social do Brasil. Processo político brasileiro. Trajetória econômica brasileira. Formação cultural e identidade nacional brasileira. Metodologia do ensino da História. BNCC – História. Geografia: A cartografia como meio de representação e leitura do espaço geográfico. A paisagem e seus elementos: análise e formas de representar, as diferentes paisagens e sua transformação, a paisagem e sua relação com a atividade econômica, paisagens urbanas e rurais brasileiras. O trabalho humano e o espaço geográfico: interferências nos elementos naturais. A população e a cultura brasileira. O espaço geográfico brasileiro: localização, situação político administrativa, geologia, solo, relevo, hidrografia, clima, vegetação, transporte e meios de comunicação e atividades produtivas. Metodologia do ensino de Geografia. BNCC – Geografia. Ciências: Planeta Terra. Sistema Solar. Dia e noite. Estações do Ano. Litosfera. Rochas. Fósseis. Hidrosfera e Atmosfera. Solo. Ar. Luz. Água. Ciclo da água. Energia. Lixo. Resíduos. Coleta Seletiva. Sustentabilidade. Biodiversidade. Educação Ambiental. Poluição. Saneamento Básico. Alimentação. Cadeias e Teias Alimentares. Fotossíntese. Biomas Brasileiros. Relações entre os seres vivos. Classificação dos seres vivos. Características dos principais grupos de plantas, invertebrados e vertebrados. Evolução. Sistemas do Corpo Humano. Estados Físicos da Matéria. Substâncias. Misturas. Força. Velocidade. Relação Ciência- Tecnologia-Sociedade (CTS) como auxiliar da compreensão da Ciência como parte da nossa cultura. BNCC – Ciências. Indicadores do IDEB do Município, BNCC:( Educação Infantil e Anos Iniciais e Finais do Ensino Fundamental)."
+    },
+    {
+      "codigo": 49,
+      "nome": "Professor do Ensino Fundamental II – Língua Portuguesa",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 4.290,00",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 110,00",
+      "requisitos": [
+        "Licenciatura Plena em Letras e Habilitação em Língua Portuguesa e/ou Licenciatura Plena em Língua Portuguesa"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos; convocação de até cinco vezes o número de vagas, respeitados os empates (itens 11.3 e 11.14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "Linguagem, interlocução e dialogismo. Língua e linguagem: função simbólica (representação de mundo) e função comunicativa (interação social, ação linguística); dimensões da linguagem (semântica, gramatical e pragmática); discurso e texto; texto e elementos constitutivos do contexto de produção; gêneros do discurso: estrutura, sequências discursivas predominantes e marcas linguísticas recorrentes, dialogia e intertextualidade. Variação linguística, norma e ensino da língua. Modalidades, variedades, registros; concepções de gramática: normativa ou prescritiva, descritiva, internalizada; diferenças entre padrões do oral e do escrito; norma culta; conexão entre orações e períodos: parataxe, coordenação e subordinação. Práticas de leitura e de produção de texto. Ato de escrever como uma potencialidade humana; a palavra; o período; o parágrafo (importância, estrutura, tópicofrasal); discurso (direto, indireto, livre); A construção dos períodos; Descrição, narração e dissertação. Gramática:Ortografia, acentuação gráfica, pontuação, crase estrutura e formação de palavras. Morfossintaxe: classe de palavras; substantivo (tipos, gênero, número e grau); adjetivo (tipo, gênero, número e grau); artigo; numeral; pronome; verbo (flexões, regulares, irregulares, auxiliares); termos integrantes da oração (complementos verbais, complementos nominais, agentes da passiva); termos acessórios da oração (adjunto adnominal, adjunto adverbial e aposto); vocativo; período composto por coordenação e período composto por subordinação; sintaxe deconcordância (nominal e verbal); sintaxe de regência (nominal e verbal). O texto como unidade de sentido: mecanismos de coesão e fatores de coerência; texto e Leitor: procedimentos de Leitura; tipos de atividades de escrita (transcrição, reprodução, paráfrase, resumo, decalque, criação). Literatura. A dimensão estética da linguagem; instâncias de produção e de legitimação da produção literária; pactos de Leitura: Leitor e obra; a literatura e sua história: paradigmas estéticos e movimentos literários em língua portuguesa; teatro e gênero dramático; romance, novela, conto e gêneros narrativos; poema e gêneros líricos; intertextualidade e literatura. Literatura Brasileira: Noções sobre o classicismo, o barroco, o neoclassicismo, o romantismo: filosofia, características – autores: José de Alencar e Castro Alves. Realismo e Naturalismo: filosofia, características – autores: Machado de Assis e Aluísio de Azevedo,Parnasianismo: filosofia, características – autor: Olavo Bilac, Simbolismo: filosofia, características – autor: Cruz e Souza, Modernismo: A semana da arte moderna. 1ª geração: Manuel Bandeira; 2ª geração Carlos Drummond deAndrade e Graciliano Ramos; 3ª geração: João Cabral de Melo Neto. Autores contemporâneos brasileiros: João Ubaldo Ribeiro, Luís Fernando Veríssimo, Daltro Trevisan, Marcelo Paiva, Zélia Gattai.Indicadores do IDEB no Município, BNCC:( Ensino Fundamental: Língua Portuguesa nos Anos Iniciais e Finais)."
+    },
+    {
+      "codigo": 50,
+      "nome": "Professor do Ensino Fundamental II – Artes",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 4.290,00",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 110,00",
+      "requisitos": [
+        "Licenciatura Plena em Artes, e/ou equivalente"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos; convocação de até cinco vezes o número de vagas, respeitados os empates (itens 11.3 e 11.14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "Conhecimentos Específicos: História do ensino das artes visuais no Brasil; Principais correntes das artes visuais no Brasil; Educação, multiculturalismo e interdisciplinaridade nas artes visuais; Ensino não formal nas artes visuais; Abordagens metodológicas do ensino das artes visuais; Artista-professor e professor-artista; Processos artísticos do professor e sua prática educativa; Expressões plásticas e ordenações visuais e perceptivas nos espaços bi e tri dimensionais; Fundamentos de Arte Educação; Arte e o desenvolvimento da criatividade; A metodologia do ensino de arte nas diferentes áreas e sua relação com o desenvolvimento biológico, afetivo, cognitivo e sociocultural. Ensino de Artes Visuais: A Academia Imperial de Belas Artes e os conflitos da instalação do ensino académico no Brasil; A experimentação psicológica e o ensino de arte como expressão; Propostas metodológicas para o ensino de Artes Visuais; Ideias básicas das práticas educativas em artes plásticas e/ou visuais e experiências de ensino de arte na Europa, Estados Unidos e no Brasil; As tendências no ensino de arte; Articulações de ideias do liberalismo e do positivismo e as influências norteamericanas. O ensino do desenho como técnica; O movimento escola nova e as escolinhas de arte do Brasil; O ensino de arte como atividade e a LDB nº 5692/71; O ensino de arte como conhecimento e a LDB 9.394/96; Arte como conhecimento humano sensível-cognitivo. Pintura: Estudo de teorias cromáticas; Composição em pintura; Observação em pintura; Experimentações com materiais diversos de pintura; Suportes pictóricos; Técnica da pintura a óleo; Técnica da pintura a guache; Técnica da pintura acrílica; Anatomia humana; Arte e percepção visual. Metodologias Ativas. Indicadores do IDEB do Município, BNCC:( Educação Infantil e Anos Iniciais e Finais do Ensino Fundamental). Atribuições do Cargo."
+    },
+    {
+      "codigo": 51,
+      "nome": "Professor do Ensino Fundamental II – Matemática",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02",
+      "salario": "R$ 4.290,00",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 110,00",
+      "requisitos": [
+        "Licenciatura Plena em Matemática e/ou e/ou equivalente"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos; convocação de até cinco vezes o número de vagas, respeitados os empates (itens 11.3 e 11.14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "Conjuntos. Conjuntos numéricos. Funções: linear, quadrática, modular, exponencial e logarítmica. Funções definidas por várias sentenças. Equações e inequações. Matemática financeira: porcentagem, juros simples e compostos, regra de três simples e composta. Progressões aritméticas e geométricas. Trigonometria. Resolução de triângulos e suas aplicações. Matrizes. Determinantes. Sistemas lineares. Binômio de Newton. Probabilidade. Noções de estatística. Geometria plana: área e perímetro de figuras planas. Medodologias Ativas, Estudo da circunferência. Geometria espacial: poliedros, paralelepípedos, cubo, cilindro, cone, pirâmide, e esfera. Geometria analítica: reta e circunferência. Polinômios e equações polinomiais. Análise Combinatória: Princípio fundamental da contagem; Arranjos; combinações; permutações simples e com repetição. Probabilidade: Conceito e cálculo; adição e multiplicação de probabilidades; dependência de eventos. Situações, problemas e envolvendo todos os conteúdos. Gráficos e tabelas BNCC:( Ensino Fundamental: Matemática nos Anos Finais). Indicadores do IDEB no Município, BNCC:( Matemática nos Ensino Fundamental: Matemática nos Anos Iniciais e Finais)."
+    },
+    {
+      "codigo": 52,
+      "nome": "Professor do Ensino Fundamental II – Ciências",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 4.290,00",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 110,00",
+      "requisitos": [
+        "Licenciatura Plena em Ciências Biológicas e/ou Equivalente"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos; convocação de até cinco vezes o número de vagas, respeitados os empates (itens 11.3 e 11.14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "educacao",
+      "profissoes": [
+        "professor"
+      ],
+      "especificos": "Fundamentos que estruturam o ensino e aprendizagem de Ciências e a aplicação didática e metodológica desses conhecimentos nas práticas de sala de aula. Matéria e suas propriedades; a evolução da química: Da alquimia a química dos nossos dias: classificação dos elementos e misturas – substâncias e reações químicas – As funções e as leis químicas – A utilização dos elementos químicos ede seus compostos pelos seres vivos; A química no progresso de ciências e da tecnologia-bioquímica; energia: formas, transformação da energia e a qualidade de vida humana, fontes alternativas; Noções de Física: Movimento,força inércia, massa e peso – máquinas – redução do espaço para a realização do trabalho –óptica; constituição doorganismo; os principais eventos históricos no estabelecimento da teoria celular; a evolução celular; Aspectosgerais na organização e funcionamento da célula; diferenciação entre células, tecidos e sistemas; estudo dos tecidos; Exigências nutritivas básicas e minerais; Aspectos básicos na organização e fisiologia dos aparelhos: digestório, circulatório, respiratório, excretor, nervoso, endócrino, reprodutor, locomotor, características anatômicas e fisiológicas das glândulas endócrinas; A descoberta do sexo – métodos contraceptivos, doenças sexualmente transmissíveis e prevenção da AIDS; Sexo na adolescência; Origem, evolução, classificação e características dos seres vivos –ecossistemas, populações e comunidade; Relação Produtor/ Consumidor/ decompositor; Evolução da Astronomia: estudo dos astros, instrumento para pesquisa do Universo; O homem e asviagens espaciais; o planeta terra: a importância para os seres vivos; Fósseis, solo: litosfera, uso, nutrientes do solo e seu aproveitamento; Água: ciclo atmosférico: as funções vitais e naturais, ar e saúde humana. Modelos da origem e evolução do Universo e da Terra. Sistema solar e movimentos da Terra, Sol e Lua. Origem, organização e evolução dos seres vivos. Biodiversidade no planeta. Transformações químicas no ambiente e nas práticas da vida diária; Propriedades da matéria e sua relação com os diferentes usos dos materiais. Transformações de energia no cotidiano: luz, calor, eletromagnetismo, som e movimento. Relações de consumo a degradação ambiental e a busca da sustentabilidade. Metodologias Ativas. A complexidade das questões ambientais nas suas dimensões global e local. Interferência do ser humano nos ciclos naturais e impactos ambientais. Promoção da saúde individual e coletiva e ações voltadas para melhoria da qualidade de vida. Funções vitais do organismo humano. Sexualidade humana, contracepção e prevenção às doenças sexualmente transmissíveis e AIDS. Conhecimento científico e tecnológico como construção histórica e social. A temática espacial na sala de aula. Neurociência e Educação: Princípios básicos da neurociência aplicados à educação. Processos neurobiológicos da aprendizagem. Estratégias didáticas baseadas no funcionamento do cérebro. Metodologias Ativas. Indicadores do IDEB do Município, BNCC:( Ciências nos Anos Iniciais e Finais do Ensino Fundamental)."
+    },
+    {
+      "codigo": 53,
+      "nome": "Psicopedagogo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 4.290,00",
+      "carga": "30 horas semanais",
+      "taxa": "R$ 110,00",
+      "requisitos": [
+        "Curso Superior em Pedagogia e Especialidade em Psicopedagogia e/ou Curso Superior em Psicopedagogia"
+      ],
+      "fases": [
+        {
+          "nome": "Prova de títulos",
+          "carater": "classificatório",
+          "detalhe": "Até 10 pontos; convocação de até cinco vezes o número de vagas, respeitados os empates (itens 11.3 e 11.14)."
+        }
+      ],
+      "prova": "superior",
+      "area": "educacao",
+      "profissoes": [
+        "gestao_escolar"
+      ],
+      "especificos": "Fundamentos da Psicopedagogia. História e Evolução da Psicopedagogia: Origens da psicopedagogia no Brasil e no mundo. Principais influências e pensadores na área. Evolução das práticas psicopedagógicas ao longo do tempo. Psicopedagogia no contexto atual: desafios e perspectivas. Princípios Éticos e Legais: Código de Ética do Psicopedagogo. Legislação e regulamentação da profissão (Lei nº 12.796/2013). Direitos e deveres dos psicopedagogos. Bioética aplicada à psicopedagogia. Sigilo profissional e questões éticas na prática psicopedagógica. Psicologia do Desenvolvimento. Teorias do Desenvolvimento: Piaget: estágios de desenvolvimento cognitivo, conceitos de assimilação, acomodação e equilíbrio. Vygotsky: zona de desenvolvimento proximal, mediação, papel da linguagem no desenvolvimento. Erikson: estágios psicossociais, crises de desenvolvimento. Freud: desenvolvimento psicosexual, id, ego e superego. Outras teorias contemporâneas: Bronfenbrenner, Gardner, Kohlberg. Aspectos do Desenvolvimento Humano: Desenvolvimento cognitivo: memória, pensamento, resolução de problemas. Desenvolvimento emocional: reconhecimento e regulação de emoções. Desenvolvimento social: interação com pares, formação de identidade. Desenvolvimento moral: juízos morais, desenvolvimento de valores. Desenvolvimento motor: habilidades motoras finas e grossas. Psicologia da Aprendizagem. Teorias da Aprendizagem: Comportamentalismo: condicionamento clássico (Pavlov), condicionamento operante (Skinner). Cognitivismo: teoria do processamento da informação, aprendizagem significativa (Ausubel). Sociointeracionismo: teoria da aprendizagem social (Bandura), mediação e zona de desenvolvimento proximal (Vygotsky). Humanismo: autoatualização (Maslow), aprendizagem experiencial (Rogers). Construtivismo: construção ativa do conhecimento (Piaget, Vygotsky). Processos de Aprendizagem: Mecanismos da memória: codificação, armazenamento, recuperação. Atenção e concentração: fatores que influenciam, técnicas para melhoria. Motivação: intrínseca e extrínseca, teorias motivacionais (Maslow, Deci e Ryan). Estratégias de ensino: métodos ativos, ensino problematizado, aprendizagem colaborativa. Avaliação da aprendizagem: diagnóstica, formativa e somativa. Diagnóstico Psicopedagógico. Avaliação Psicopedagógica: Anamnese e entrevista inicial: coleta de história clínica e escolar, identificação de queixas. Observação clínica e institucional: análise do comportamento em diferentes contextos. Aplicação e interpretação de testes psicopedagógicos: testes padronizados, inventários, escalas de desenvolvimento. Técnicas de avaliação qualitativa: estudos de caso, análise de produções escolares, entrevistas com professores e pais. Construção de hipóteses diagnósticas: identificação de fatores predisponentes, desencadeantes e mantenedores. Instrumentos e Ferramentas de Avaliação: Testes de inteligência: WISC, Raven, Bender. Testes de habilidades cognitivas: testes de memória, atenção, funções executivas. Testes de aptidão e interesse: avaliação de habilidades específicas, inventários vocacionais. Escalas de desenvolvimento: Vineland, Escala de Desenvolvimento Infantil de Denver. Questionários de comportamento: CBCL, SDQ. Intervenção Psicopedagógica. Abordagens e Métodos de Intervenção: Abordagem cognitivo-comportamental: técnicas de modificação de comportamento, treino de habilidades sociais. Abordagem construtivista: aprendizagem baseada em projetos, uso de jogos e atividades lúdicas. Abordagem sociointeracionista: ensino colaborativo, mediação pedagógica. Terapias expressivas e integrativas: arteterapia, musicoterapia, ludoterapia. Planejamento e Implementação de Intervenções: Elaboração de planos de intervenção individualizados: definição de objetivos, estratégias e métodos. Técnicas e estratégias de intervenção: reforço positivo, modelagem, resolução de problemas. Acompanhamento e reavaliação: monitoramento do progresso, ajustes no plano de intervenção. Intervenção em Contextos Diversificados: Intervenção em ambiente escolar: apoio pedagógico, desenvolvimento de habilidades acadêmicas, programas de inclusão. Intervenção em ambiente clínico: terapia individual e em grupo, apoio psicológico. Intervenção em ambiente familiar: orientação a pais, fortalecimento de vínculos familiares, estratégias de comunicação. Dificuldades e Transtornos de Aprendizagem. Identificação e Caracterização: Dislexia: características, avaliação, estratégias de intervenção. Discalculia: tipos, diagnóstico, técnicas de apoio. Disgrafia: causas, diagnóstico, abordagens terapêuticas. TDAH: sintomas, avaliação multidisciplinar, intervenção psicopedagógica. Transtornos do Espectro Autista (TEA): diagnóstico diferencial, estratégias de ensino e intervenção. Distúrbios emocionais e comportamentais: identificação, manejo, suporte psicopedagógico. Intervenção Psicopedagógica em Transtornos de Aprendizagem: Estratégias de intervenção específicas para cada transtorno. Técnicas de reforço positivo e motivação. Colaboração com profissionais de saúde (psicólogos, psiquiatras, terapeutas ocupacionais) e educação (professores, coordenadores pedagógicos). Psicopedagogia Institucional. Atuação em Contextos Educacionais: Papel do psicopedagogo na escola: suporte a alunos, orientação a professores, desenvolvimento de políticas inclusivas. Desenvolvimento de projetos educativos: planejamento, implementação, avaliação. Programas de prevenção e promoção da saúde mental escolar: identificação precoce de dificuldades, promoção de ambientes saudáveis. Consultoria e Assessoria Psicopedagógica: Apoio a professores e equipes pedagógicas: formação continuada, estratégias de ensino inclusivas. Orientação a pais e responsáveis: desenvolvimento de habilidades parentais, manejo de dificuldades escolares. Desenvolvimento de políticas e práticas inclusivas: criação de ambientes de aprendizagem acessíveis e equitativos. Gestão e Administração Escolar: Planejamento e organização de programas psicopedagógicos: definição de metas, alocação de recursos. Avaliação institucional: diagnóstico de necessidades, desenvolvimento de intervenções. Liderança e coordenação de equipes multidisciplinares: promoção de trabalho colaborativo, desenvolvimento de competências. Psicopedagogia e Tecnologia. Uso de Tecnologias na Psicopedagogia: Ferramentas digitais de avaliação e intervenção: plataformas de aprendizagem, software de avaliação. Plataformas de ensino a distância e aprendizado digital: desenvolvimento de conteúdos, metodologias de ensino online. Aplicativos e software de apoio psicopedagógico: monitoramento de progresso, comunicação com famílias e escolas. Inovação na Prática Psicopedagógica: Realidade virtual e aumentada na intervenção psicopedagógica: simulações de ambientes de aprendizagem, uso de tecnologias imersivas. Uso de jogos e recursos multimídia no processo de aprendizagem: gamificação, recursos interativos. Monitoramento e acompanhamento remoto de alunos: telessaúde, plataformas de comunicação online. Desenvolvimento Pessoal e Profissional. Habilidades de Comunicação: Comunicação eficaz com alunos, pais e equipe multidisciplinar: técnicas de escuta ativa, feedback construtivo. Técnicas de entrevista e aconselhamento: abordagem centrada no cliente, construção de rapport. Empatia e habilidades interpessoais: desenvolvimento de competências emocionais, resolução de conflitos. Educação Inclusiva: Desafios e Paradigmas. Estratégias Pedagógicas de inclusão. Indicadores do IDEB do Município, BNCC:( Educação Infantil e Anos Iniciais e Finais do Ensino Fundamental)."
+    }
+  ],
+  "comuns": {
+    "motorista": {
+      "Língua Portuguesa": "Leitura, compreensão e interpretação de texto. Sinônimos e antônimos. Ortografia oficial. Acentuação gráfica. Pontuação. Substantivo e adjetivo: flexão de gênero, número e grau. Verbos: regulares, irregulares e auxiliares. Divisão silábica, Emprego de pronomes. Preposições e conjunções. Problemas gerais da língua culta: uso do afim e a fim de, onde/aonde, mal/mau, demais/de mais, a/há, mas/mais, senão/ se não. Variação linguística, Acentuação tônica e acentuação gráfica. Encontros vocálicos, encontros consonantais e dígrafos. Classes de palavras.",
+      "Matemática": "Números naturais, inteiros e racionais (representação decimal e fracionária): comparação, propriedades e operações (adição, subtração, multiplicação e divisão); Sistema de numeração decimal; Sequências repetitivas e sequências recursivas; Frações: equivalência, comparação, cálculo da fração de um número natural; Cálculo de porcentagens e de acréscimos e decréscimos simples; Grandezas diretamente proporcionais e inversamente proporcionais; Regra de três simples; Medidas de comprimento, tempo, temperatura, área, capacidade, massa e volume; Sistema monetário brasileiro; Equação do 1º grau; Ângulos: Elementos e medidas; Paralelismo e perpendicularismo; Figuras geométricas planas (triângulo, paralelogramo, quadrado, retângulo, losango, trapézio e círculo): reconhecimento, características, perímetro e área; Figuras geométricas espaciais (cubo, bloco retangular, prisma, pirâmide, cone, cilindro): reconhecimento, características, planificações e elementos; Leitura e interpretação de tabelas e gráficos (de colunas, barras ou setores)."
+    },
+    "fundamental": {
+      "Língua Portuguesa": "Leitura, compreensão e interpretação de texto. Sinônimos e antônimos. Ortografia oficial. Acentuação gráfica. Pontuação. Substantivo e adjetivo: flexão de gênero, número e grau. Verbos: regulares, irregulares e auxiliares. Divisão silábica, Emprego de pronomes. Preposições e conjunções. Problemas gerais da língua culta: uso do afim e a fim de, onde/aonde, mal/mau, demais/de mais, a/há, mas/mais, senão/ se não. Variação linguística, Acentuação tônica e acentuação gráfica. Encontros vocálicos, encontros consonantais e dígrafos. Classes de palavras.",
+      "Matemática": "Números naturais, inteiros e racionais (representação decimal e fracionária): comparação, propriedades e operações (adição, subtração, multiplicação e divisão); Sistema de numeração decimal; Sequências repetitivas e sequências recursivas; Frações: equivalência, comparação, cálculo da fração de um número natural; Cálculo de porcentagens e de acréscimos e decréscimos simples; Grandezas diretamente proporcionais e inversamente proporcionais; Regra de três simples; Medidas de comprimento, tempo, temperatura, área, capacidade, massa e volume; Sistema monetário brasileiro; Equação do 1º grau; Ângulos: Elementos e medidas; Paralelismo e perpendicularismo; Figuras geométricas planas (triângulo, paralelogramo, quadrado, retângulo, losango, trapézio e círculo): reconhecimento, características, perímetro e área; Figuras geométricas espaciais (cubo, bloco retangular, prisma, pirâmide, cone, cilindro): reconhecimento, características, planificações e elementos; Leitura e interpretação de tabelas e gráficos (de colunas, barras ou setores)."
+    },
+    "medio": {
+      "Língua Portuguesa": "Análise e interpretação de texto (compreensão geral do texto; argumentação; elementos de coesão; inferências; estrutura e organização do texto e dos parágrafos). Tipologia e gêneros textuais. Adequação da linguagem ao tipo de documento. Adequação do formato do texto ao gênero. Emprego de elementos de referenciação, substituição e repetição, de conectores e outros elementos de sequenciação textual. Figuras de linguagem. Emprego dos pronomes demonstrativos. Relações semânticas estabelecidas entre orações, períodos ou parágrafos (oposição/contraste, conclusão, concessão, causalidade, adição, alternância etc.). Relações de sinonímia e de antonímia. Sintaxe da oração (período simples; termos fundamentais e acessórios da oração; tipos de predicado) e do período (período composto por coordenação e por subordinação). Funções do que e do se. Emprego do acento grave. Emprego dos sinais de pontuação e suas funções no texto. Ortografia. Concordâncias verbal e nominal. Regências verbal e nominal. Emprego de tempos e modos verbais. Formação de tempos compostos dos verbos. Reescritura de frases e parágrafos do texto. Substituição de palavras ou de trechos de texto. Retextualização de diferentes gêneros e níveis de formalidade. Acentuação tônica e acentuação gráfica. Ortoépia e prosódia. Homônimos e Parônimos. Classes de palavras. Estrutura e processo de formação de palavras. Colocação dos pronomes oblíquos átonos (próclise, mesóclise e ênclise.",
+      "Conhecimentos Gerais": "O Brasil e o Estado da Paraíba: política, economia, regiões brasileiras, sociedade, educação, segurança, artes e literatura e suas vinculações históricas. Escritores e Poetas famosos da Paraíba e do Brasil. História, Educação, Cultura e Geografia. Assuntos relacionados com economia, ecologia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, religião, qualidade de vida, esportes, turismo, georreferenciamento, inovações tecnológicas e científicas, do Município, do Estado, do Brasil e do mundo. Doenças, surtos e epidemias divulgados pela mídia brasileira e internacional na atualidade, Mundo do trabalho: profissões e inovações tecnológicas, Sociedade, internet e fake News, Movimentos sociais. Trabalho, Previdência e outras questões sociais. Globalização: conceitos, efeitos e implicações sociais, econômicas, políticas e culturais. Multiculturalidade, Pluralidade e Diversidade Cultural. Tecnologias de Informação e Comunicação: conceitos, efeitos e implicações sociais, econômicas, políticas e culturais.Lei Orgânica do Município de Santa Luzia - PB. Políticas Nacionais de inclusão e combate à discriminação. Direitos das minorias: indígenas, quilombolas, LGBTQIA+, pessoas com deficiência. Principais setores da economia brasileira: agropecuária, indústria, serviços: Agropecuária: Agricultura, Pecuária, Exportação de commodities. Indústria: Tipos de indústrias no Brasil, polo industrial de Manaus, setor automotivo, siderurgia. Serviços: Comércio, Turismo, Setor financeiro, Tecnologia da informação. Importância dos setores para o PIB e geração de empregos. Globalização e economia mundial: Efeitos da globalização na economia brasileira. Comércio internacional e blocos econômicos (Mercosul, Nafta, União Europeia). Fluxo de capitais e investimentos estrangeiros. - Impactos das crises econômicas globais no Brasil. Políticas econômicas e seus impactos na sociedade: Política monetária: juros, inflação, câmbio. Política fiscal: impostos, gastos públicos, orçamento. Papel do Banco Central e do Tesouro Nacional. Programas sociais. Conceito de sustentabilidade e seus pilares: ambiental, econômico, social. Agenda 2030 e os Objetivos de Desenvolvimento Sustentável (ODS). Tecnologias limpas e economia circular.Mudanças climáticas e suas consequências: Aquecimento global, derretimento das calotas polares, elevação do nível do mar. Desertificação e degradação dos solos. Políticas públicas de proteção ao meio ambiente: Legislação ambiental brasileira: Código Florestal, Lei da Mata Atlântica, Lei de Crimes Ambientais.",
+      "Informática": "Fundamentos de Informática; Hardware: Componentes internos do computador: processador (CPU), tipos de memória (RAM, ROM, cache), unidades de armazenamento (HD, SSD), placas-mãe, fontes de alimentação. Periféricos: dispositivos de entrada (teclado, mouse, scanner), dispositivos de saída (monitor, impressora), dispositivos de entrada/saída (pendrives, HDs externos). Software: Tipos de software: sistemas operacionais, aplicativos, utilitários, drivers. Diferença entre software de sistema e software de aplicação. Sistemas Operacionais: Funções principais do sistema operacional: gerenciamento de processos, gerenciamento de memória, gerenciamento de arquivos, interface com o usuário. Comparação entre diferentes sistemas operacionais (Windows, Linux, macOS): características, vantagens e desvantagens. Noções de Redes de Computadores: Arquitetura de Redes: Tipos de topologias de rede: estrela, barramento, anel, malha. Diferença entre redes com fio (Ethernet) e sem fio (Wi-Fi). Protocolos de Rede: Funcionamento do protocolo TCP/IP: modelo OSI vs. modelo TCP/IP, endereçamento IP, máscara de sub-rede. Protocolos de aplicação: HTTP/HTTPS (navegação web), FTP (transferência de arquivos), SMTP e POP3/IMAP (correio eletrônico). Segurança em Redes: Conceitos de firewall e antivírus: como funcionam, tipos (software e hardware). Noções de VPN (Virtual Private Network) e sua utilidade na segurança de dados. Pacote Office: Microsoft Word: Formatação de texto: tipos e tamanhos de fontes, parágrafos, cabeçalhos e rodapés, numeração de páginas. Ferramentas avançadas: revisão de texto (corretor ortográfico e gramatical), mala direta, inserção de índices, sumários e referências bibliográficas. Microsoft Excel: Operações básicas: criação de planilhas, inserção e formatação de células, aplicação de fórmulas básicas (soma, média, contagem). Ferramentas avançadas: uso de funções (PROCV, SOMASE, SE), criação de gráficos dinâmicos, tabelas dinâmicas, formatação condicional, validação de dados. Microsoft PowerPoint: Criação de slides: inserção de texto, imagens, formas, tabelas, gráficos. Animações e transições: como aplicar, ajustar a duração e o efeito. Modo de apresentação: configuração de apresentações automáticas, controle de slides durante a apresentação. Internet e Correio Eletrônico: Navegadores de Internet: Funcionalidades básicas: navegação por abas, favoritos, histórico, modo de navegação anônima. Configurações de segurança e privacidade: bloqueio de cookies, configuração de certificados de segurança, controle de pop-ups. Motores de Busca: Técnicas de pesquisa avançada: uso de operadores booleanos (AND, OR, NOT), filtros de pesquisa (data, idioma, tipo de arquivo). Avaliação de confiabilidade de sites e informações na internet. Correio Eletrônico: Configuração de contas de e- mail em diferentes clientes (Outlook, Thunderbird, Gmail). Regras de etiqueta na comunicação por e-mail: uso de cópia e cópia oculta (CC, CCO), formatação de e-mails, respostas automáticas. Segurança no e-mail: identificação de phishing, uso de criptografia para e-mails sensíveis. Segurança da Informação - Conceitos de Segurança Digital: Tipos de ameaças: malware, vírus, worms, trojans, ransomware. Técnicas de proteção: criação e gerenciamento de senhas seguras, autenticação em dois fatores (2FA), uso de software antivírus e antimalware. Privacidade e Proteção de Dados: Noções básicas sobre criptografia: como funciona, criptografia simétrica vs. assimétrica. Conceitos de anonimato e privacidade na internet: uso de VPN, navegação anônima, redes Tor. Práticas de Segurança: Medidas para evitar ataques cibernéticos: atualizações de software, backups regulares, cuidado ao clicar em links suspeitos. Proteção de dados pessoais em redes sociais: configuração de privacidade, revisão de permissões de aplicativos. Ferramentas e Aplicativos: Ferramentas de Colaboração e Produtividade: Utilização do Google Docs para edição colaborativa de documentos. Armazenamento e compartilhamento de arquivos no OneDrive e Google Drive. Uso de ferramentas de videoconferência (Zoom, Microsoft Teams): agendamento de reuniões, compartilhamento de tela, gravação de reuniões. Aplicativos Básicos de Edição de Imagem: Uso do Paint para edição simples: corte, redimensionamento, adição de texto. Conhecimento básico do GIMP: camadas, ferramentas de seleção, ajustes de cores. Banco de Dados: Noções básicas sobre banco de dados relacionais: tabelas, campos, registros, chaves primárias e estrangeiras. Uso do Microsoft Access: criação de tabelas, formulários, consultas e relatórios. Legislação Aplicada: Lei Geral de Proteção de Dados (LGPD): Princípios gerais da LGPD: finalidade, adequação, necessidade, livre acesso. Direitos dos titulares de dados: acesso, correção, anonimização, eliminação. Obrigações dos controladores de dados: transparência, segurança, comunicação de incidentes de segurança. Direitos Autorais e Uso Ético de Software: Noções básicas sobre direitos autorais: proteção de software, direitos do desenvolvedor, pirataria de software. Licenciamento de software: tipos de licenças (freeware, shareware, open-source, licenças comerciais), compliance com licenças de software. Licenciamento de Software: Diferença entre freeware, shareware e software comercial. Conceitos de software open-source: exemplos (Linux, GIMP, LibreOffice), vantagens e desvantagens.",
+      "Saúde Pública – Todos os Cargos da Saúde e Social": "Constituição da República Federativa do Brasil – Saúde. Evolução das políticas de saúde no Brasil 8080/90 e Lei nº 8142/90). Decreto Presidencial nº 7.508, de 28 de junho de 2011. Normas e Portarias atuais. Norma Operacional Básica (NOB/SUS/96). Epidemiologia, história natural e prevenção de doenças. Vigilância em Saúde. Indicadores de nível de saúde da população. Doenças de notificação compulsória (Portaria GM/MS nº. 104/2011). Lei nº 14.129/21( Dispõe sobre princípios, regras e instrumentos para o Governo Digital e para o aumento da eficiência pública).Portaria GM/MS nº 1.604, de 18 de outubro de 2023 Institui a Política Nacional de Atenção Especializada em Saúde (PNAES) no âmbito do Sistema Único de Saúde. Resolução CNS nº 553, de 9 de agosto de 2017, que dispõe sobre a carta dos direitos e deveres da pessoa usuária da saúde.Participação popular e controle social. A organização social e comunitária. Os Conselhos de Saúde. O Pacto pela Saúde. Sistema de informação em saúde. Lei nº 14.129/21 – ( Dispõe sobre os princípios, regras e instrumentos para o Governo Digital e para o aumento da ediciência pública). Lei Nº 13.709, De 14 de agosto de 2018(Lei Geral de Proteção de Dados Pessoais).Decreto nº 7.508/11.Processo de educação permanente em saúde. Noções de planejamento em Saúde e Diagnóstico situacional. Assistência à saúde; Indicadores de saúde; Sistema de notificação e de vigilância epidemiológica e sanitária; Endemias/epidemias: situação atual, medidas de controle e tratamento; Vigilância Epidemiológica das doenças transmissíveis. Vigilância Epidemiológica das Doenças Não Transmissíveis Vigilância Sanitária. Vigilância em saúde ambiental. Vigilância em saúde do trabalhador: Sistemas de Informações da Vigilância em Saúde. Epidemiologia: conceitos básicos, objetivos. Medidas da ocorrência de doenças. Tipos de estudos, avaliação de serviços de saúde. Sistemas de Informação em Saúde. COVID-19. Planejamento e programação local de saúde, Distritos Sanitários e enfoque estratégico; Portarias e Leis do SUS, Políticas Públicas de Saúde e Pacto pela Saúde. Sistemas de Informação em Saúde (SIM, SINAN, SI-PNI, CNES)."
+    },
+    "condutor_socorrista": {
+      "Língua Portuguesa": "Análise e interpretação de texto (compreensão geral do texto; argumentação; elementos de coesão; inferências; estrutura e organização do texto e dos parágrafos). Tipologia e gêneros textuais. Adequação da linguagem ao tipo de documento. Adequação do formato do texto ao gênero. Emprego de elementos de referenciação, substituição e repetição, de conectores e outros elementos de sequenciação textual. Figuras de linguagem. Emprego dos pronomes demonstrativos. Relações semânticas estabelecidas entre orações, períodos ou parágrafos (oposição/contraste, conclusão, concessão, causalidade, adição, alternância etc.). Relações de sinonímia e de antonímia. Sintaxe da oração (período simples; termos fundamentais e acessórios da oração; tipos de predicado) e do período (período composto por coordenação e por subordinação). Funções do que e do se. Emprego do acento grave. Emprego dos sinais de pontuação e suas funções no texto. Ortografia. Concordâncias verbal e nominal. Regências verbal e nominal. Emprego de tempos e modos verbais. Formação de tempos compostos dos verbos. Reescritura de frases e parágrafos do texto. Substituição de palavras ou de trechos de texto. Retextualização de diferentes gêneros e níveis de formalidade. Acentuação tônica e acentuação gráfica. Ortoépia e prosódia. Homônimos e Parônimos. Classes de palavras. Estrutura e processo de formação de palavras. Colocação dos pronomes oblíquos átonos (próclise, mesóclise e ênclise.",
+      "Conhecimentos Gerais": "O Brasil e o Estado da Paraíba: política, economia, regiões brasileiras, sociedade, educação, segurança, artes e literatura e suas vinculações históricas. Escritores e Poetas famosos da Paraíba e do Brasil. História, Educação, Cultura e Geografia. Assuntos relacionados com economia, ecologia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, religião, qualidade de vida, esportes, turismo, georreferenciamento, inovações tecnológicas e científicas, do Município, do Estado, do Brasil e do mundo. Doenças, surtos e epidemias divulgados pela mídia brasileira e internacional na atualidade, Mundo do trabalho: profissões e inovações tecnológicas, Sociedade, internet e fake News, Movimentos sociais. Trabalho, Previdência e outras questões sociais. Globalização: conceitos, efeitos e implicações sociais, econômicas, políticas e culturais. Multiculturalidade, Pluralidade e Diversidade Cultural. Tecnologias de Informação e Comunicação: conceitos, efeitos e implicações sociais, econômicas, políticas e culturais.Lei Orgânica do Município de Santa Luzia - PB. Políticas Nacionais de inclusão e combate à discriminação. Direitos das minorias: indígenas, quilombolas, LGBTQIA+, pessoas com deficiência. Principais setores da economia brasileira: agropecuária, indústria, serviços: Agropecuária: Agricultura, Pecuária, Exportação de commodities. Indústria: Tipos de indústrias no Brasil, polo industrial de Manaus, setor automotivo, siderurgia. Serviços: Comércio, Turismo, Setor financeiro, Tecnologia da informação. Importância dos setores para o PIB e geração de empregos. Globalização e economia mundial: Efeitos da globalização na economia brasileira. Comércio internacional e blocos econômicos (Mercosul, Nafta, União Europeia). Fluxo de capitais e investimentos estrangeiros. - Impactos das crises econômicas globais no Brasil. Políticas econômicas e seus impactos na sociedade: Política monetária: juros, inflação, câmbio. Política fiscal: impostos, gastos públicos, orçamento. Papel do Banco Central e do Tesouro Nacional. Programas sociais. Conceito de sustentabilidade e seus pilares: ambiental, econômico, social. Agenda 2030 e os Objetivos de Desenvolvimento Sustentável (ODS). Tecnologias limpas e economia circular.Mudanças climáticas e suas consequências: Aquecimento global, derretimento das calotas polares, elevação do nível do mar. Desertificação e degradação dos solos. Políticas públicas de proteção ao meio ambiente: Legislação ambiental brasileira: Código Florestal, Lei da Mata Atlântica, Lei de Crimes Ambientais.",
+      "Informática": "Fundamentos de Informática; Hardware: Componentes internos do computador: processador (CPU), tipos de memória (RAM, ROM, cache), unidades de armazenamento (HD, SSD), placas-mãe, fontes de alimentação. Periféricos: dispositivos de entrada (teclado, mouse, scanner), dispositivos de saída (monitor, impressora), dispositivos de entrada/saída (pendrives, HDs externos). Software: Tipos de software: sistemas operacionais, aplicativos, utilitários, drivers. Diferença entre software de sistema e software de aplicação. Sistemas Operacionais: Funções principais do sistema operacional: gerenciamento de processos, gerenciamento de memória, gerenciamento de arquivos, interface com o usuário. Comparação entre diferentes sistemas operacionais (Windows, Linux, macOS): características, vantagens e desvantagens. Noções de Redes de Computadores: Arquitetura de Redes: Tipos de topologias de rede: estrela, barramento, anel, malha. Diferença entre redes com fio (Ethernet) e sem fio (Wi-Fi). Protocolos de Rede: Funcionamento do protocolo TCP/IP: modelo OSI vs. modelo TCP/IP, endereçamento IP, máscara de sub-rede. Protocolos de aplicação: HTTP/HTTPS (navegação web), FTP (transferência de arquivos), SMTP e POP3/IMAP (correio eletrônico). Segurança em Redes: Conceitos de firewall e antivírus: como funcionam, tipos (software e hardware). Noções de VPN (Virtual Private Network) e sua utilidade na segurança de dados. Pacote Office: Microsoft Word: Formatação de texto: tipos e tamanhos de fontes, parágrafos, cabeçalhos e rodapés, numeração de páginas. Ferramentas avançadas: revisão de texto (corretor ortográfico e gramatical), mala direta, inserção de índices, sumários e referências bibliográficas. Microsoft Excel: Operações básicas: criação de planilhas, inserção e formatação de células, aplicação de fórmulas básicas (soma, média, contagem). Ferramentas avançadas: uso de funções (PROCV, SOMASE, SE), criação de gráficos dinâmicos, tabelas dinâmicas, formatação condicional, validação de dados. Microsoft PowerPoint: Criação de slides: inserção de texto, imagens, formas, tabelas, gráficos. Animações e transições: como aplicar, ajustar a duração e o efeito. Modo de apresentação: configuração de apresentações automáticas, controle de slides durante a apresentação. Internet e Correio Eletrônico: Navegadores de Internet: Funcionalidades básicas: navegação por abas, favoritos, histórico, modo de navegação anônima. Configurações de segurança e privacidade: bloqueio de cookies, configuração de certificados de segurança, controle de pop-ups. Motores de Busca: Técnicas de pesquisa avançada: uso de operadores booleanos (AND, OR, NOT), filtros de pesquisa (data, idioma, tipo de arquivo). Avaliação de confiabilidade de sites e informações na internet. Correio Eletrônico: Configuração de contas de e- mail em diferentes clientes (Outlook, Thunderbird, Gmail). Regras de etiqueta na comunicação por e-mail: uso de cópia e cópia oculta (CC, CCO), formatação de e-mails, respostas automáticas. Segurança no e-mail: identificação de phishing, uso de criptografia para e-mails sensíveis. Segurança da Informação - Conceitos de Segurança Digital: Tipos de ameaças: malware, vírus, worms, trojans, ransomware. Técnicas de proteção: criação e gerenciamento de senhas seguras, autenticação em dois fatores (2FA), uso de software antivírus e antimalware. Privacidade e Proteção de Dados: Noções básicas sobre criptografia: como funciona, criptografia simétrica vs. assimétrica. Conceitos de anonimato e privacidade na internet: uso de VPN, navegação anônima, redes Tor. Práticas de Segurança: Medidas para evitar ataques cibernéticos: atualizações de software, backups regulares, cuidado ao clicar em links suspeitos. Proteção de dados pessoais em redes sociais: configuração de privacidade, revisão de permissões de aplicativos. Ferramentas e Aplicativos: Ferramentas de Colaboração e Produtividade: Utilização do Google Docs para edição colaborativa de documentos. Armazenamento e compartilhamento de arquivos no OneDrive e Google Drive. Uso de ferramentas de videoconferência (Zoom, Microsoft Teams): agendamento de reuniões, compartilhamento de tela, gravação de reuniões. Aplicativos Básicos de Edição de Imagem: Uso do Paint para edição simples: corte, redimensionamento, adição de texto. Conhecimento básico do GIMP: camadas, ferramentas de seleção, ajustes de cores. Banco de Dados: Noções básicas sobre banco de dados relacionais: tabelas, campos, registros, chaves primárias e estrangeiras. Uso do Microsoft Access: criação de tabelas, formulários, consultas e relatórios. Legislação Aplicada: Lei Geral de Proteção de Dados (LGPD): Princípios gerais da LGPD: finalidade, adequação, necessidade, livre acesso. Direitos dos titulares de dados: acesso, correção, anonimização, eliminação. Obrigações dos controladores de dados: transparência, segurança, comunicação de incidentes de segurança. Direitos Autorais e Uso Ético de Software: Noções básicas sobre direitos autorais: proteção de software, direitos do desenvolvedor, pirataria de software. Licenciamento de software: tipos de licenças (freeware, shareware, open-source, licenças comerciais), compliance com licenças de software. Licenciamento de Software: Diferença entre freeware, shareware e software comercial. Conceitos de software open-source: exemplos (Linux, GIMP, LibreOffice), vantagens e desvantagens.",
+      "Saúde Pública – Todos os Cargos da Saúde e Social": "Constituição da República Federativa do Brasil – Saúde. Evolução das políticas de saúde no Brasil 8080/90 e Lei nº 8142/90). Decreto Presidencial nº 7.508, de 28 de junho de 2011. Normas e Portarias atuais. Norma Operacional Básica (NOB/SUS/96). Epidemiologia, história natural e prevenção de doenças. Vigilância em Saúde. Indicadores de nível de saúde da população. Doenças de notificação compulsória (Portaria GM/MS nº. 104/2011). Lei nº 14.129/21( Dispõe sobre princípios, regras e instrumentos para o Governo Digital e para o aumento da eficiência pública).Portaria GM/MS nº 1.604, de 18 de outubro de 2023 Institui a Política Nacional de Atenção Especializada em Saúde (PNAES) no âmbito do Sistema Único de Saúde. Resolução CNS nº 553, de 9 de agosto de 2017, que dispõe sobre a carta dos direitos e deveres da pessoa usuária da saúde.Participação popular e controle social. A organização social e comunitária. Os Conselhos de Saúde. O Pacto pela Saúde. Sistema de informação em saúde. Lei nº 14.129/21 – ( Dispõe sobre os princípios, regras e instrumentos para o Governo Digital e para o aumento da ediciência pública). Lei Nº 13.709, De 14 de agosto de 2018(Lei Geral de Proteção de Dados Pessoais).Decreto nº 7.508/11.Processo de educação permanente em saúde. Noções de planejamento em Saúde e Diagnóstico situacional. Assistência à saúde; Indicadores de saúde; Sistema de notificação e de vigilância epidemiológica e sanitária; Endemias/epidemias: situação atual, medidas de controle e tratamento; Vigilância Epidemiológica das doenças transmissíveis. Vigilância Epidemiológica das Doenças Não Transmissíveis Vigilância Sanitária. Vigilância em saúde ambiental. Vigilância em saúde do trabalhador: Sistemas de Informações da Vigilância em Saúde. Epidemiologia: conceitos básicos, objetivos. Medidas da ocorrência de doenças. Tipos de estudos, avaliação de serviços de saúde. Sistemas de Informação em Saúde. COVID-19. Planejamento e programação local de saúde, Distritos Sanitários e enfoque estratégico; Portarias e Leis do SUS, Políticas Públicas de Saúde e Pacto pela Saúde. Sistemas de Informação em Saúde (SIM, SINAN, SI-PNI, CNES)."
+    },
+    "superior": {
+      "Língua Portuguesa": "Análise e interpretação de texto (compreensão geral do texto; argumentação; elementos de coesão; inferências; estrutura e organização do texto e dos parágrafos). Tipologia e gêneros textuais. Adequação da linguagem ao tipo de documento. Adequação do formato do texto ao gênero. Emprego de elementos de referenciação, substituição e repetição, de conectores e outros elementos de sequenciação textual. Figuras de linguagem. Emprego dos pronomes demonstrativos. Relações semânticas estabelecidas entre orações, períodos ou parágrafos (oposição/contraste, conclusão, concessão, causalidade, adição, alternância etc.). Relações de sinonímia e de antonímia. Sintaxe da oração (período simples; termos fundamentais e acessórios da oração; tipos de predicado) e do período (período composto por coordenação e por subordinação). Funções do que e do se. Emprego do acento grave. Emprego dos sinais de pontuação e suas funções no texto. Ortografia. Concordâncias verbal e nominal. Regências verbal e nominal. Emprego de tempos e modos verbais. Formação de tempos compostos dos verbos. Reescritura de frases e parágrafos do texto. Substituição de palavras ou de trechos de texto. Retextualização de diferentes gêneros e níveis de formalidade. Acentuação tônica e acentuação gráfica. Ortoépia e prosódia. Homônimos e Parônimos. Classes de palavras. Estrutura e processo de formação de palavras. Colocação dos pronomes oblíquos átonos (próclise, mesóclise e ênclise. Literatura Brasileira.",
+      "Conhecimentos Gerais": "O Brasil e o Estado da Paraíba: política, economia, regiões brasileiras, sociedade, educação, segurança, artes e literatura e suas vinculações históricas. Escritores e Poetas famosos da Paraíba e do Brasil. História, Educação, Cultura e Geografia. Assuntos relacionados com economia, ecologia, história, política, meio ambiente, justiça, segurança pública, saúde, cultura, religião, qualidade de vida, esportes, turismo, georreferenciamento, inovações tecnológicas e científicas, do Município, do Estado, do Brasil e do mundo. Doenças, surtos e epidemias divulgados pela mídia brasileira e internacional na atualidade, Mundo do trabalho: profissões e inovações tecnológicas, Sociedade, internet e fake News, Movimentos sociais. Trabalho, Previdência e outras questões sociais. Globalização: conceitos, efeitos e implicações sociais, econômicas, políticas e culturais. Multiculturalidade, Pluralidade e Diversidade Cultural. Tecnologias de Informação e Comunicação: conceitos, efeitos e implicações sociais, econômicas, políticas e culturais. Lei Orgânica do Município de Santa Luzia - PB. Políticas Nacionais de inclusão e combate à discriminação. Direitos das minorias: indígenas, quilombolas, LGBTQIA+, pessoas com deficiência. Principais setores da economia brasileira: agropecuária, indústria, serviços: Agropecuária: Agricultura, Pecuária, Exportação de commodities. Indústria: Tipos de indústrias no Brasil, polo industrial de Manaus, setor automotivo, siderurgia. Serviços: Comércio, Turismo, Setor financeiro, Tecnologia da informação. Importância dos setores para o PIB e geração de empregos. Globalização e economia mundial: Efeitos da globalização na economia brasileira. Comércio internacional e blocos econômicos (Mercosul, Nafta, União Europeia). Fluxo de capitais e investimentos estrangeiros. - Impactos das crises econômicas globais no Brasil. Políticas econômicas e seus impactos na sociedade: Política monetária: juros, inflação, câmbio. Política fiscal: impostos, gastos públicos, orçamento. Papel do Banco Central e do Tesouro Nacional. Programas sociais. Conceito de sustentabilidade e seus pilares: ambiental, econômico, social. Agenda 2030 e os Objetivos de Desenvolvimento Sustentável (ODS). Tecnologias limpas e economia circular. Mudanças climáticas e suas consequências: Aquecimento global, derretimento das calotas polares, elevação do nível do mar. Desertificação e degradação dos solos. Políticas públicas de proteção ao meio ambiente: Legislação ambiental brasileira: Código Florestal, Lei da Mata Atlântica, Lei de Crimes Ambientais. Lei Nº 15.211, De 17 De Setembro De 2025 ( Dispõe sobre a proteção de crianças e adolescentes em ambientes digitais (Estatuto Digital da Criança e do Adolescente).",
+      "Noções de Informática": "Fundamentos de Informática; Hardware: Componentes internos do computador: processador (CPU), tipos de memória (RAM, ROM, cache), unidades de armazenamento (HD, SSD), placas-mãe, fontes de alimentação. Periféricos: dispositivos de entrada (teclado, mouse, scanner), dispositivos de saída (monitor, impressora), dispositivos de entrada/saída (pendrives, HDs externos). Software: Tipos de software: sistemas operacionais, aplicativos, utilitários, drivers. Diferença entre software de sistema e software de aplicação. Sistemas Operacionais: Funções principais do sistema operacional: gerenciamento de processos, gerenciamento de memória, gerenciamento de arquivos, interface com o usuário. Comparação entre diferentes sistemas operacionais (Windows, Linux, macOS): características, vantagens e desvantagens. Noções de Redes de Computadores: Arquitetura de Redes: Tipos de topologias de rede: estrela, barramento, anel, malha. Diferença entre redes com fio (Ethernet) e sem fio (Wi-Fi). Protocolos de Rede: Funcionamento do protocolo TCP/IP: modelo OSI vs. modelo TCP/IP, endereçamento IP, máscara de sub-rede. Protocolos de aplicação: HTTP/HTTPS (navegação web), FTP (transferência de arquivos), SMTP e POP3/IMAP (correio eletrônico). Segurança em Redes: Conceitos de firewall e antivírus: como funcionam, tipos (software e hardware). Noções de VPN (Virtual Private Network) e sua utilidade na segurança de dados. Pacote Office: Microsoft Word: Formatação de texto: tipos e tamanhos de fontes, parágrafos, cabeçalhos e rodapés, numeração de páginas. Ferramentas avançadas: revisão de texto (corretor ortográfico e gramatical), mala direta, inserção de índices, sumários e referências bibliográficas. Microsoft Excel: Operações básicas: criação de planilhas, inserção e formatação de células, aplicação de fórmulas básicas (soma, média, contagem). Ferramentas avançadas: uso de funções (PROCV, SOMASE, SE), criação de gráficos dinâmicos, tabelas dinâmicas, formatação condicional, validação de dados. Microsoft PowerPoint: Criação de slides: inserção de texto, imagens, formas, tabelas, gráficos. Animações e transições: como aplicar, ajustar a duração e o efeito. Modo de apresentação: configuração de apresentações automáticas, controle de slides durante a apresentação. Internet e Correio Eletrônico: Navegadores de Internet: Funcionalidades básicas: navegação por abas, favoritos, histórico, modo de navegação anônima. Configurações de segurança e privacidade: bloqueio de cookies, configuração de certificados de segurança, controle de pop-ups. Motores de Busca: Técnicas de pesquisa avançada: uso de operadores booleanos (AND, OR, NOT), filtros de pesquisa (data, idioma, tipo de arquivo). Avaliação de confiabilidade de sites e informações na internet. Correio Eletrônico: Configuração de contas de e- mail em diferentes clientes (Outlook, Thunderbird, Gmail). Regras de etiqueta na comunicação por e-mail: uso de cópia e cópia oculta (CC, CCO), formatação de e-mails, respostas automáticas. Segurança no e-mail: identificação de phishing, uso de criptografia para e-mails sensíveis. Segurança da Informação - Conceitos de Segurança Digital: Tipos de ameaças: malware, vírus, worms, trojans, ransomware. Técnicas de proteção: criação e gerenciamento de senhas seguras, autenticação em dois fatores (2FA), uso de software antivírus e antimalware. Privacidade e Proteção de Dados: Noções básicas sobre criptografia: como funciona, criptografia simétrica vs. assimétrica. Conceitos de anonimato e privacidade na internet: uso de VPN, navegação anônima, redes Tor. Práticas de Segurança: Medidas para evitar ataques cibernéticos: atualizações de software, backups regulares, cuidado ao clicar em links suspeitos. Proteção de dados pessoais em redes sociais: configuração de privacidade, revisão de permissões de aplicativos. Ferramentas e Aplicativos: Ferramentas de Colaboração e Produtividade: Utilização do Google Docs para edição colaborativa de documentos. Armazenamento e compartilhamento de arquivos no OneDrive e Google Drive. Uso de ferramentas de videoconferência (Zoom, Microsoft Teams): agendamento de reuniões, compartilhamento de tela, gravação de reuniões. Aplicativos Básicos de Edição de Imagem: Uso do Paint para edição simples: corte, redimensionamento, adição de texto. Conhecimento básico do GIMP: camadas, ferramentas de seleção, ajustes de cores. Banco de Dados: Noções básicas sobre banco de dados relacionais: tabelas, campos, registros, chaves primárias e estrangeiras. Uso do Microsoft Access: criação de tabelas, formulários, consultas e relatórios. Legislação Aplicada: Lei Geral de Proteção de Dados (LGPD): Princípios gerais da LGPD: finalidade, adequação, necessidade, livre acesso. Direitos dos titulares de dados: acesso, correção, anonimização, eliminação. Obrigações dos controladores de dados: transparência, segurança, comunicação de incidentes de segurança. Direitos Autorais e Uso Ético de Software: Noções básicas sobre direitos autorais: proteção de software, direitos do desenvolvedor, pirataria de software. Licenciamento de software: tipos de licenças (freeware, shareware, open-source, licenças comerciais), compliance com licenças de software. Licenciamento de Software: Diferença entre freeware, shareware e software comercial. Conceitos de software open-source: exemplos (Linux, GIMP, LibreOffice), vantagens e desvantagens.",
+      "Saúde Pública – Todos os Cargos da Saúde": "Constituição da República Federativa do Brasil – Saúde. Evolução das políticas de saúde no Brasil 8080/90 e Lei nº 8142/90). Normas e Portarias atuais. Norma Operacional Básica (NOB/SUS/96). Epidemiologia, história natural e prevenção de doenças. Vigilância em Saúde. Indicadores de nível de saúde da população. Doenças de notificação compulsória (Portaria GM/MS nº. 104/2011). Participação popular e controle social. A organização social e comunitária. Os Conselhos de Saúde. O Pacto pela Saúde. Sistema de informação em saúde. Processo de educação permanente em saúde. Noções de planejamento em Saúde e Diagnóstico situacional. Assistência à saúde; Indicadores de saúde; Sistema de notificação e de vigilância epidemiológica e sanitária; Endemias/epidemias: situação atual, medidas de controle e tratamento; Vigilância Epidemiológica das doenças transmissíveis. Vigilância Epidemiológica das Doenças Não Transmissíveis Vigilância Sanitária. Vigilância em saúde ambiental. Vigilância em saúde do trabalhador: Sistemas de Informações da Vigilância em Saúde. Epidemiologia: conceitos básicos, objetivos. Medidas da ocorrência de doenças. Tipos de estudos, avaliação de serviços de saúde. Sistemas de Informação em Saúde. COVID-19. Planejamento e programação local de saúde, Distritos Sanitários e enfoque estratégico; Portarias e Leis do SUS, Políticas Públicas de Saúde e Pacto pela Saúde. Declaração de Óbito. Sistemas de Informação em Saúde (SIM, SINAN, SI-PNI, CNES).",
+      "Didática – Todos os Cargos do Magistério": "Fundamentos da Didática. História e Evolução da Didática: Origens da didática: desenvolvimento histórico e principais pensadores. Princípios Éticos e Legais na Educação: Código de Ética do EducadorPrincípios de bioética na educação. Desenvolvimento curricular. Interdisciplinaridade e contextualização dos conteúdos. Aprendizagem baseada em problemas (PBL): definição, etapas e aplicação. Aprendizagem por projetos: conceitos, planejamento e execução. Ensino híbrido e sala de aula invertida: conceitos, benefícios e desafios. Gamificação na educação: princípios, técnicas e exemplos práticos. Aprendizagem baseada em competências: desenvolvimento e avaliação de competências. Tecnologias Educacionais: Uso de recursos digitais na educação: lousa digital, aplicativos educacionais, plataformas de ensino a distância. Avaliação da Aprendizagem. Concepções de Avaliação: Avaliação diagnóstica, formativa e somativa. Avaliação mediadora e participativa. Critérios e instrumentos de avaliação. Neurociência e Educação: Princípios básicos da neurociência aplicados à educação. Processos neurobiológicos da aprendizagem. Estratégias didáticas baseadas no funcionamento do cérebro. Design Thinking na Educação: Conceito e etapas do design thinking. Aplicação do design thinking no desenvolvimento de projetos educacionais. Inovação pedagógica e resolução de problemas. Inclusão e Diversidade na Educação. Educação Inclusiva: Conceitos e princípios da educação inclusiva. Políticas públicas e legislação sobre inclusão escolar. Práticas pedagógicas inclusivas: adaptação curricular, recursos de acessibilidade. Educação para a Diversidade: Educação étnico-racial. Gênero e sexualidade na educação. Educação para alunos com necessidades especiais e altas habilidades. Equidade na Educação: Estratégias para promover a equidade. Políticas de ações afirmativas. Desafios e soluções para uma educação equitativa. Psicopedagogia na Didática. Relação entre Psicopedagogia e Didática: Conceitos básicos de psicopedagogia. Aplicação de conhecimentos psicopedagógicos na prática docente. Intervenções psicopedagógicas no contexto escolar. Desenvolvimento Cognitivo e Aprendizagem: Teorias do desenvolvimento cognitivo (Piaget, Vygotsky). Funções executivas e seu impacto na aprendizagem. Estratégias para desenvolvimento de habilidades cognitivas. Tecnologias Educacionais: Uso de recursos digitais na educação: lousa digital, aplicativos educacionais, plataformas de ensino a distância. Educação a distância (EaD): modalidades, ferramentas e desafios. Realidade aumentada e virtual na educação. Inteligência artificial e aprendizado adaptativo.Lei Federal n.o 9.394/1996 e suas alterações (Lei de Diretrizes e Bases da Educação Nacional); Lei Federal n.o 8.069/1990 e suas alterações (Estatuto da Criança e do Adolescente); Constituição da República Federativa do Brasil (Art. 205 a 214); Lei Federal n.o 10.639/2003 (estabelece as diretrizes e bases da educação nacional, para incluir no currículo oficial da rede de ensino a obrigatoriedade da temática \"História e Cultura Afro-Brasileira); Lei Federal n.o 11.645 de 08/03/2008 (estabelece as diretrizes e bases da educação nacional, para incluir no currículo oficial da rede de ensino a obrigatoriedade da temática “História e Cultura Afro-Brasileira e Indígena.); Lei Federal n.o 9.795/1999 (institui a Política Nacional de Educação Ambiental); Plano Nacional de Educação. Lei Federal n.o 11.274/2006 (estabelece as diretrizes e bases da educação nacional, dispondo sobre a duração de 9 (nove) anos para o ensino fundamental, com matrícula obrigatória a partir dos 6 (seis) anos de idade.); Resolução n.o 4/CNE de 02/10/2009 – Institui as diretrizes para atendimento da Educação Especial; Resolução n.o 02/CNE, de 03/04/2002 Diretrizes Educacionais para Educação do Campo, Estatuto da Juventude. Lei Nº 15.211, De 17 De Setembro De 2025 ( Dispõe sobre a proteção de crianças e adolescentes em ambientes digitais (Estatuto Digital da Criança e do Adolescente)."
+    }
+  }
+}

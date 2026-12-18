@@ -4,7 +4,7 @@
  * a mesma lista que o painel /super/sistema mostra. Cada execução fica em `jobs_execucoes`.
  */
 import { lt } from 'drizzle-orm';
-import { resolverIaRadar, schema, sincronizarFontesRadar, type BancoDados } from '@fuse/db';
+import { recalcularIncidencia, resolverIaRadar, schema, sincronizarFontesRadar, type BancoDados } from '@fuse/db';
 import { JOBS_WORKER, LIMITES_SISTEMA, type NomeJobWorker } from '@fuse/shared/api';
 import {
   enviarComunicacoes,
@@ -156,5 +156,6 @@ export function definirJobs(d: DependenciasWorker): DefinicaoJob[] {
       );
       return { ...r, origemIa: ia.origem, arquivoFontes: fontes };
     }),
+    job('incidencia', () => recalcularIncidencia(d.db)),
   ];
 }

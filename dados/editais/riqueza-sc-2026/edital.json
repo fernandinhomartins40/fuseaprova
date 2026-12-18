@@ -1,0 +1,359 @@
+{
+  "slug": "riqueza-sc-2026",
+  "pasta": "riqueza2026",
+  "constante": "RIQUEZA",
+  "municipio": "Riqueza",
+  "uf": "SC",
+  "ano": 2026,
+  "camara": false,
+  "banca": "FAFIPA",
+  "dataProva": "2027-02-14",
+  "cadastroReserva": true,
+  "orgao": "Prefeitura do Município de Riqueza - SC",
+  "numero": "Concurso Público n.º 03/2026, Edital de Abertura n.º 01.03/2026",
+  "publicacao": "2026-12-09",
+  "regime": "Estatutário (item 1.2).",
+  "validade": "1 ano a contar da homologação do resultado final, prorrogável uma única vez por até igual período (item 1.3).",
+  "links": [
+    {
+      "titulo": "Página do concurso na Fundação FAFIPA",
+      "url": "https://www.fundacaofafipa.org.br/concurso/4243-concurso-publico-do-municipio-de-riqueza-sc"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-12-09",
+      "fim": "2026-12-13",
+      "texto": "Prazo para protocolar impugnação ao edital de abertura"
+    },
+    {
+      "inicio": "2026-12-14",
+      "fim": "2026-12-18",
+      "texto": "Solicitação de isenção da taxa de inscrição"
+    },
+    {
+      "inicio": "2026-12-14",
+      "fim": "2027-01-14",
+      "texto": "Inscrições"
+    },
+    {
+      "inicio": "2026-12-14",
+      "fim": "2027-01-14",
+      "texto": "Envio de laudo médico para pessoa com deficiência e solicitação de condição especial"
+    },
+    {
+      "inicio": "2026-12-21",
+      "texto": "Divulgação do deferimento das solicitações de isenção"
+    },
+    {
+      "inicio": "2026-12-22",
+      "fim": "2026-12-23",
+      "texto": "Recursos contra o indeferimento das isenções"
+    },
+    {
+      "inicio": "2026-12-29",
+      "texto": "Homologação das isenções"
+    },
+    {
+      "inicio": "2027-01-15",
+      "texto": "Prazo final para pagamento da taxa de inscrição"
+    },
+    {
+      "inicio": "2027-01-20",
+      "texto": "Divulgação do deferimento das inscrições"
+    },
+    {
+      "inicio": "2027-01-21",
+      "texto": "Data limite para disponibilização do resultado da análise das impugnações na área de acompanhamento do candidato"
+    },
+    {
+      "inicio": "2027-01-21",
+      "fim": "2027-01-22",
+      "texto": "Recursos contra o indeferimento das inscrições"
+    },
+    {
+      "inicio": "2027-02-04",
+      "texto": "Homologação das inscrições"
+    },
+    {
+      "inicio": "2027-02-10",
+      "texto": "Divulgação do horário e local de aplicação da prova"
+    },
+    {
+      "inicio": "2027-02-14",
+      "texto": "Aplicação da prova objetiva",
+      "provavel": true
+    },
+    {
+      "inicio": "2027-02-15",
+      "texto": "Divulgação do gabarito preliminar e do caderno de questões"
+    },
+    {
+      "inicio": "2027-02-16",
+      "fim": "2027-02-17",
+      "texto": "Recursos contra o gabarito preliminar e o caderno de questões"
+    },
+    {
+      "inicio": "2027-03-03",
+      "texto": "Divulgação do gabarito definitivo e do parecer dos recursos deferidos contra o gabarito preliminar"
+    },
+    {
+      "inicio": "2027-03-03",
+      "texto": "Divulgação do resultado preliminar da prova objetiva"
+    },
+    {
+      "inicio": "2027-03-03",
+      "texto": "Divulgação das folhas de respostas da prova objetiva"
+    },
+    {
+      "inicio": "2027-03-04",
+      "fim": "2027-03-05",
+      "texto": "Recursos contra o resultado preliminar da prova objetiva"
+    },
+    {
+      "inicio": "2027-03-10",
+      "texto": "Divulgação do resultado definitivo da prova objetiva"
+    },
+    {
+      "inicio": "2027-03-10",
+      "texto": "Divulgação do resultado final e classificação"
+    },
+    {
+      "inicio": "2027-03-11",
+      "fim": "2027-03-12",
+      "texto": "Recursos contra o resultado final e classificação"
+    },
+    {
+      "inicio": "2027-03-17",
+      "texto": "Homologação do resultado final e classificação"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-12-14",
+    "fim": "2027-01-14"
+  },
+  "provas": [
+    {
+      "nivel": "fundamental",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 4,
+          "total": 40
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 10,
+          "valor": 3,
+          "total": 30
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 10,
+          "valor": 3,
+          "total": 30
+        }
+      ]
+    },
+    {
+      "nivel": "medio",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 5,
+          "valor": 3,
+          "total": 15
+        },
+        {
+          "nome": "Matemática/Raciocínio Lógico",
+          "questoes": 5,
+          "valor": 3,
+          "total": 15
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 15,
+          "valor": 4,
+          "total": 60
+        }
+      ]
+    },
+    {
+      "nivel": "superior",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 5,
+          "valor": 3,
+          "total": 15
+        },
+        {
+          "nome": "Matemática/Raciocínio Lógico",
+          "questoes": 5,
+          "valor": 3,
+          "total": 15
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 15,
+          "valor": 4,
+          "total": 60
+        }
+      ]
+    }
+  ],
+  "notaMinima": "Obter nota igual ou superior a 50 pontos, numa escala de 0 a 100 pontos, no total das áreas de conhecimento da prova objetiva, além de não ser eliminado por outros critérios do edital (item 10.25).",
+  "retificacoes": [],
+  "cargos": [
+    {
+      "codigo": 301,
+      "nome": "Auxiliar de Serviços Gerais",
+      "nivel": "fundamental",
+      "vagas": 2,
+      "vagasTexto": "02 + CR",
+      "salario": "R$ 2.058,64",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 50,00",
+      "requisitos": [
+        "Ensino Fundamental (4ª série completa)."
+      ],
+      "fases": [],
+      "prova": "fundamental",
+      "area": "servicos_gerais",
+      "profissoes": [
+        "servicos_gerais"
+      ],
+      "especificos": ""
+    },
+    {
+      "codigo": 201,
+      "nome": "Fiscal de Postura",
+      "nivel": "medio",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 4.962,64",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio completo."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "fiscal_obras"
+      ],
+      "especificos": "Lei Orgânica do Município. Fundamentos da Fiscalização Municipal: Conceitos, princípios e objetivos da fiscalização municipal. Atribuições e competências do Fiscal de Obras e Posturas. Poder de polícia administrativa: conceito, fundamentos, características e limites. Princípios da Administração Pública aplicados à fiscalização. Fiscalização preventiva, orientativa e corretiva. Vistorias, inspeções, diligências e identificação de irregularidades. Notificações, autos de infração, multas, embargos, interdições e demais medidas administrativas. Processo administrativo fiscalizatório: etapas, prazos, defesa, recursos e aplicação de penalidades. Elaboração de relatórios, pareceres, registros fotográficos e documentos fiscais. Atendimento, orientação e relacionamento com o cidadão. Zoneamento urbano e parâmetros urbanísticos: recuos, alinhamentos, taxas de ocupação, coeficientes de aproveitamento, altura e índices construtivos. Direito de construir e função social da propriedade. Parcelamento do solo urbano: loteamento, desmembramento, remembramento e unificação de terrenos. Regularização de obras e edificações. Licenciamento de obras e atividades. Alvarás de construção, reforma e demolição, licenças, autorizações e habite-se. Estatuto da Cidade e instrumentos da política urbana. Estudo de Impacto de Vizinhança (EIV). Fiscalização de obras públicas e particulares: regularidades e irregularidades, análise documental, aprovação/reprovação de projetos. Compatibilidade entre projetos aprovados e obras executadas. Fiscalização de construções, reformas, ampliações, demolições e ocupações. Leitura e interpretação de projetos arquitetônicos, estruturais e de instalações prediais. Plantas, cortes, fachadas, detalhes construtivos, escalas, cotas e símbolos técnicos. Levantamento e cálculo de áreas e dimensões. Noções de topografia e representação de terrenos. Materiais e técnicas construtivas. Etapas e sistemas construtivos: fundações, estruturas, alvenaria, coberturas, revestimentos, impermeabilização e acabamentos. Noções de instalações hidráulicas, sanitárias e elétricas. Patologias construtivas e identificação de sinais aparentes de deterioração, trincas, fissuras, infiltrações e outros danos. Organização e condições de canteiros de obras. Medição e acompanhamento de serviços. Noções de levantamento quantitativo, orçamento e controle de qualidade dos serviços executados. Fiscalização de Posturas Municipais: Regras de utilização e conservação dos espaços públicos e privados. Fiscalização de calçadas, passeios, muros, terrenos baldios, praças, vias e logradouros públicos. Limpeza, conservação e manutenção de imóveis e terrenos. Ocupação de áreas públicas e instalação de mobiliário urbano. Fiscalização de publicidade, placas, letreiros, faixas e anúncios. Comércio ambulante, feiras, eventos e atividades em espaços públicos. Licenciamento e funcionamento de estabelecimentos comerciais, industriais e de prestação de serviços. Fiscalização de atividades que possam causar poluição sonora, visual e outros incômodos à população. Condições de higiene, segurança, salubridade e sossego público. Descarte irregular de resíduos e entulho. Identificação de situações que comprometam a segurança, a circulação e a utilização dos espaços coletivos. Acessibilidade e Segurança das Edificações: Normas e requisitos de acessibilidade em edificações, calçadas, passeios públicos e espaços de uso coletivo. Rampas, sinalização, circulação, sanitários e demais elementos de acessibilidade. Segurança das edificações e prevenção contra incêndios e pânico. Noções de conforto térmico, acústico e luminoso. Verificação das condições de segurança e habitabilidade das construções. Identificação de riscos estruturais aparentes e situações que possam comprometer a integridade dos usuários. Lei Federal nº 13.146/2015 (Lei Brasileira de Inclusão da Pessoa com Deficiência). Lei Federal nº 10.098/2000 (Lei de Acessibilidade). Normas técnicas de acessibilidade, especialmente ABNT NBR 9050. Segurança do Trabalho e Fiscalização em Obras. Constituição Federal de 1988 (arts. 5º, 30, 37, 182 e 183(. Lei Federal nº 10.257/2001 (Estatuto da Cidade). Lei Federal nº 6.766/1979 (Parcelamento do Solo Urbano). Lei Federal nº 13.465/2017 (Regularização Fundiária Rural e Urbana – REURB). Lei Federal nº 13.146/2015 (Lei Brasileira de Inclusão da Pessoa com Deficiência). Lei Federal nº 10.098/2000 (Lei de Acessibilidade). Legislação Municipal: Código de Obras e Edificações, Código de Posturas, Plano Diretor e normas de uso, ocupação e parcelamento do solo."
+    },
+    {
+      "codigo": 202,
+      "nome": "Instrutor",
+      "nivel": "medio",
+      "vagas": 2,
+      "vagasTexto": "02 + CR",
+      "salario": "R$ 2.662,92",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Ensino Médio completo."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "area": "educacao",
+      "profissoes": [
+        "apoio_escolar"
+      ],
+      "especificos": "Lei Orgânica do Município. Desenvolvimento infantil e adolescente: aspectos físicos, cognitivos, emocionais, sociais e motores. Psicologia do desenvolvimento e da aprendizagem. Características das diferentes faixas etárias. Formação de hábitos, autonomia e socialização. Fundamentos da educação e da convivência escolar. Organização da rotina e dos ambientes escolares. Apoio às atividades pedagógicas na Educação Infantil e no Ensino Fundamental. Planejamento e realização de oficinas pedagógicas e socioeducativas. Ludicidade, jogos, brincadeiras, música, arte, histórias e atividades recreativas como instrumentos de aprendizagem e desenvolvimento. Noções da Base Nacional Comum Curricular (BNCC), especialmente os direitos de aprendizagem e os campos de experiências da Educação Infantil. Educação inclusiva: princípios, direitos e práticas de inclusão escolar. Acessibilidade e respeito à diversidade. Atendimento e acompanhamento de estudantes com deficiência, Transtorno do Espectro Autista (TEA) e outras necessidades educacionais específicas. Atendimento Educacional Especializado (AEE). Plano Educacional Individualizado (PEI) e recursos pedagógicos adaptados. Tecnologias assistivas, comunicação alternativa e estratégias de estímulo à autonomia e participação dos estudantes. Convivência e proteção escolar: acolhimento, escuta, diálogo e relações interpessoais. Ética, responsabilidade e postura profissional. Limites, regras e mediação de conflitos. Bullying, cyberbullying, violência e discriminação no ambiente escolar. Prevenção e identificação de situações de violência, negligência e violação de direitos da criança e do adolescente. Segurança escolar e primeiros socorros. Lei Federal nº 13.722/2018 (Lei Lucas). Trabalho em equipe e ética profissional. Constituição Federal de 1988, especialmente arts. 205 a 208 e 227. Lei Federal nº 8.069/1990 (Estatuto da Criança e do Adolescente – ECA). Lei Federal nº 9.394/1996 (Lei de Diretrizes e Bases da Educação Nacional – LDB). Base Nacional Comum Curricular (BNCC). Lei Federal nº 13.146/2015 (Lei Brasileira de Inclusão da Pessoa com Deficiência). Lei Federal nº 12.764/2012 (Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista). Lei Federal nº 13.185/2015 (Programa de Combate à Intimidação Sistemática – Bullying). Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais – LGPD)."
+    },
+    {
+      "codigo": 203,
+      "nome": "Técnico em Saúde Bucal",
+      "nivel": "tecnico",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 3.020,62",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 80,00",
+      "requisitos": [
+        "Curso Técnico completo em Saúde Bucal e registro no Conselho Regional de Odontologia (CRO)."
+      ],
+      "fases": [],
+      "prova": "medio",
+      "area": "saude_medio",
+      "profissoes": [
+        "saude_bucal"
+      ],
+      "especificos": "Lei Orgânica do Município. Princípios e fundamentos da Saúde Bucal. Processo saúde-doença em Odontologia. Promoção, prevenção e educação em saúde bucal. Odontologia preventiva e Odontologia integral. Políticas de saúde bucal no Brasil e atuação da equipe de saúde bucal no SUS. Atribuições e competências do Técnico em Saúde Bucal. Trabalho em equipe e atuação integrada com cirurgião-dentista e demais profissionais. Anatomia e fisiologia da cavidade oral. Anatomia dental e estruturas do sistema estomatognático. Dentição decídua e permanente. Cronologia de erupção dentária. Oclusão dentária e noções de desenvolvimento da oclusão. Exame clínico e avaliação das estruturas da cavidade oral. Semiologia em Odontologia. Identificação e registro das condições de saúde bucal. Cárie dentária: etiologia, fatores de risco, prevenção, diagnóstico e controle. Cariologia. Cariostáticos e agentes preventivos. Flúor em Odontologia: composição, mecanismos de ação, indicações, formas de utilização e aplicação tópica. Fluorose dentária. Higiene bucal e controle do biofilme dental. Métodos de escovação e uso do fio dental. Orientação de higiene bucal individual e coletiva. Selantes de fóssulas e fissuras. Levantamentos epidemiológicos em saúde bucal. Índices epidemiológicos em Odontologia. Doenças periodontais: etiologia, prevenção, diagnóstico e tratamento. Gengivite e periodontite. Controle mecânico e químico do biofilme dental. Instrumentais, materiais e equipamentos odontológicos. Identificação, utilização, organização e conservação de instrumentais. Instrumentação odontológica e princípios de ergonomia. Posições de trabalho e técnicas de trabalho a quatro e seis mãos. Princípios de simplificação do trabalho e racionalização dos procedimentos odontológicos. Preparo e organização do ambiente odontológico. Materiais odontológicos: características, manipulação, indicação e utilização. Materiais restauradores e protetores do complexo dentino-pulpar. Cimentos odontológicos e materiais forradores. Amálgama, resinas compostas e materiais restauradores provisórios. Técnicas e procedimentos auxiliares em restaurações dentárias. Restaurações de cavidades Classe I, II, III, IV e V. Noções de cirurgia odontológica e procedimentos auxiliares. Noções de endodontia e procedimentos auxiliares. Noções de periodontia e procedimentos auxiliares. Noções de radiologia odontológica e proteção radiológica. Noções de terapêutica clínica odontológica. Principais lesões dos tecidos moles e duros da cavidade oral. Lesões potencialmente malignas e câncer bucal. Prevenção, identificação e encaminhamento de alterações da cavidade oral. Atendimento odontológico de pacientes de diferentes faixas etárias. Cuidados no atendimento odontológico infantil. Noções de atendimento a pacientes com necessidades especiais. Humanização e acolhimento no atendimento odontológico. Comunicação e relacionamento com o paciente. Comportamento e ética no serviço público. Relações interpessoais e trabalho em equipe. Biossegurança em Odontologia. Controle de infecção e prevenção da contaminação cruzada. Equipamentos de Proteção Individual (EPI) e Equipamentos de Proteção Coletiva (EPC). Limpeza, desinfecção, assepsia e antissepsia. Esterilização de instrumentais e materiais odontológicos. Preparo, acondicionamento, armazenamento e transporte de materiais esterilizados. Monitoramento e controle dos processos de esterilização. Gerenciamento de resíduos de serviços de saúde. Segurança do paciente e prevenção de acidentes. Organização, limpeza e manutenção dos equipamentos e do consultório odontológico. Registro e documentação dos procedimentos realizados. Ética profissional em Saúde Bucal. Legislação e normas aplicáveis ao Técnico em Saúde Bucal."
+    },
+    {
+      "codigo": 101,
+      "nome": "Auditor Fiscal",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 7.602,60",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Ensino Superior completo em Direito, Administração, Contabilidade ou Economia, com registro no respectivo órgão fiscalizador da profissão."
+      ],
+      "fases": [],
+      "prova": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "fiscal_tributos"
+      ],
+      "especificos": "Lei Orgânica do Município. Noções de Direito Constitucional: Os Poderes do Estado e suas funções; Formas de Estado; Formas e sistemas de governo; Teoria Geral da Constituição; Controle de constitucionalidade no Direito Brasileiro; Princípios fundamentais da Constituição da República Federativa do Brasil; Direitos e Garantias Fundamentais; Organização do Estado Brasileiro; Organização dos Poderes; Finanças Públicas; Ordem econômica e Financeira; Direitos das minorias e inclusão social. Noções de Direito Administrativo: Administração Pública: espécies, formas e características; Princípios da Administração Pública; Teoria geral da função pública; Espécies de regimes jurídicos, sua natureza e características; O servidor público e a Constituição Federal de 1988; Regime jurídico da licitação e dos contratos; Administração: análise da legislação; Obrigatoriedade, dispensa, inexigibilidade e vedação de licitação; Procedimentos, anulação e revogação; Modalidades de licitação; Teoria geral do Ato Administrativo: conceitos, classificação, espécies, elementos, requisitos e atributos do ato administrativo; Poderes administrativos; Controle da Administração Pública: espécie de controle e suas características; seus efeitos na prestação dos serviços públicos; Controle da Administração Pública: conceito, tipos, forma - controle externo, controle interno, controle parlamentar, controle social, controle jurisdicional; Responsabilidade Civil da Administração. Direito Tributário: Conceito de Direito Tributário; Princípios do Direito Tributário; Normas gerais tributárias; Obrigação tributária: elementos constitutivos e espécies; Fato gerador; Sujeitos ativos e passivos; Crédito tributário: natureza, lançamento, suspensão, extinção e exclusão; Sistema Tributário Nacional: Princípios constitucionais tributários; Repartição constitucional de competências tributárias; Fundos de Participação; Limitações ao poder de tributar e Renúncias de receitas; Impostos da União, dos Estados, do Distrito Federal e dos Municípios; Administração tributária; Processo tributário; Prescrição e decadência; Competência; Vigência; Solidariedade; Capacidade tributária; Domicílio; Responsabilidade; Dívida ativa. Noções de Direito Civil: A empresa, o empresário e o estabelecimento empresarial; Nome empresarial; Empresário individual; Sociedades empresárias e simples: conceito, ato constitutivo, personalidade jurídica, contrato social, classificação e tipos de sociedades, direitos, deveres e responsabilidades dos sócios, administração e gerência; Sociedade limitada; Sociedades por ações; Registro público de empresas; Contratos comerciais: compra."
+    },
+    {
+      "codigo": 102,
+      "nome": "Psicopedagogo",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01",
+      "salario": "R$ 5.286,92",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 120,00",
+      "requisitos": [
+        "Ensino Superior completo em Psicopedagogia."
+      ],
+      "fases": [],
+      "prova": "superior",
+      "area": "educacao",
+      "profissoes": [
+        "gestao_escolar"
+      ],
+      "especificos": "Lei Orgânica do Município. Fundamentos da Psicopedagogia: Conceitos, história, objeto de estudo, fundamentos teóricos e campos de atuação da Psicopedagogia. Psicopedagogia institucional e clínica: abordagens, métodos e práticas. Relações entre Psicologia, Pedagogia, Neurociência e aprendizagem. Processos de ensino e aprendizagem. Teorias da aprendizagem e suas aplicações no contexto educacional. Psicologia do desenvolvimento: aspectos cognitivos, afetivos, emocionais, sociais, psicossociais, psicomotores e linguísticos. Desenvolvimento humano e formação da personalidade. Influência da família, da escola e do meio social no processo de aprendizagem. Dificuldades e Transtornos de Aprendizagem: Conceitos, características e identificação de dificuldades e transtornos específicos da aprendizagem. Dislexia, discalculia, disgrafia, disortografia e Transtorno do Déficit de Atenção e Hiperatividade (TDAH). Transtorno do Espectro Autista (TEA) e suas implicações nos processos de aprendizagem. Aspectos neuropsicológicos e funções cognitivas: atenção, memória, percepção, linguagem, raciocínio e funções executivas. Fatores emocionais, sociais, familiares e pedagógicos que interferem na aprendizagem. Fracasso escolar, dificuldades de escolarização e defasagem de aprendizagem. Identificação de sinais de alerta e encaminhamento para avaliação interdisciplinar, respeitados os limites da atuação profissional. Avaliação, Diagnóstico e Intervenção Psicopedagógica. Psicopedagogia Institucional e Contexto Escolar: atuação do psicopedagogo nas instituições de ensino. Análise dos processos de ensino e aprendizagem e das relações institucionais. Prevenção das dificuldades de aprendizagem. Assessoria e orientação aos professores, gestores, estudantes e famílias. Planejamento de estratégias de intervenção no ambiente escolar. Relação professor-aluno, motivação, afetividade, linguagem, pensamento e aprendizagem. Organização do trabalho pedagógico e práticas de ensino. Relações interpessoais e mediação de conflitos. Orientação educacional e acompanhamento do desenvolvimento dos estudantes. Trabalho interdisciplinar e articulação com a equipe pedagógica e multiprofissional. Educação Inclusiva e Diversidade. Convivência e Proteção no Ambiente Escolar: Desenvolvimento socioemocional. Relações familiares e escolares. Bullying, cyberbullying, intimidação, violência e conflitos no ambiente educacional. Prevenção e enfrentamento da violência escolar. Estratégias de acolhimento, escuta e mediação de conflitos. Promoção da saúde emocional e do bem-estar dos estudantes. Parceria entre escola, família e comunidade. Tecnologia e Educação. Lei Federal nº 15.519/2026, que dispõe sobre o exercício da atividade de Psicopedagogia. Código de Ética do Psicopedagogo da Associação Brasileira de Psicopedagogia (ABPp). Sigilo profissional, responsabilidade ética, relações interprofissionais e limites da atuação psicopedagógica. Lei Geral de Proteção de Dados Pessoais (Lei Federal nº 13.709/2018. Constituição Federal de 1988, especialmente os dispositivos relativos ao direito à educação. Lei Federal nº 9.394/1996 (Lei de Diretrizes e Bases da Educação Nacional – LDB). Lei Federal nº 8.069/1990 (Estatuto da Criança e do Adolescente – ECA). Lei Federal nº 14.254/2021 (acompanhamento integral para educandos com dislexia, TDAH ou outros transtornos de aprendizagem). Lei Federal nº 13.146/2015 (Lei Brasileira de Inclusão da Pessoa com Deficiência). Lei Federal nº 12.764/2012 (Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista). Diretrizes Curriculares Nacionais para a Educação Básica. Base Nacional Comum Curricular (BNCC). Lei Federal nº 15.388/2026 (Plano Nacional de Educação – PNE 2026–2036). Plano Nacional de Educação em Direitos Humanos (PNEDH). Lei Federal nº 10.639/2003 e Lei Federal nº 11.645/2008, relativas ao ensino da história e cultura afro-brasileira, africana e indígena. Lei Federal nº 12.288/2010 (Estatuto da Igualdade Racial). Política Nacional de Equidade, Educação para as Relações Étnico-Raciais e Educação Escolar Quilombola (PNEERQ), instituída pela Portaria MEC nº 470/2024, com alterações da Portaria MEC nº 1.082/2024."
+    }
+  ],
+  "comuns": {
+    "fundamental": {
+      "Língua Portuguesa": "Análise e interpretação de texto (compreensão global; ponto de vista do autor; ideias centrais desenvolvidas em cada parágrafo, inferências); Elementos de coesão e coerência textual; Ortografia Oficial (acentuação gráfica, letra e fonema, sílaba, encontros vocálicos e consonantais, dígrafos); Emprego das classes de palavras; Semântica (sinônimos e antônimos, significação das palavras, sentido conotativo e denotativo).",
+      "Matemática": "As quatro operações fundamentais; Cálculos e situações-problema envolvendo as quatro operações fundamentais; Números pares, ímpares, primos; antecessor e sucessor; Ordens crescente e decrescente; Conjuntos numéricos: naturais, inteiros, racionais, irracionais e reais; Cálculos e situações- problema envolvendo números naturais, inteiros, racionais, irracionais e reais; Múltiplos e divisores de um número natural, MMC e MDC; Potenciação, radiciação e fatoração; Cálculos e situações-problema envolvendo potenciação, radiciação e fatoração; Comparações, arredondamentos e aproximações; Comparação de quantidades; Cálculo algébrico; equações: do 1º grau com uma incógnita, sistemas de equações de 1° grau com duas incógnitas; Figuras geométricas planas; Cálculo de áreas de quadriláteros; Teoremas de Pitágoras e de Tales; Unidades de medida: comprimento, capacidade, massa, tempo e volume; Sólidos geométricos; Cálculo de volume de prismas; Plano cartesiano: coordenadas no plano cartesiano; simetria no plano cartesiano; Orientação no plano, no espaço e no tempo; Noções de direção; Noções de acaso: certeza ou impossível; Razão e proporção; regra de três simples e compostas; Sistema monetário brasileiro; porcentagem e juros simples; Sequência de números, figuras e letras; Sequências lógicas; Relação de igualdade; Proposições lógicas simples e compostas; Equivalências lógicas; Dados, tabelas, gráficos e suas interpretações.",
+      "Conhecimentos Gerais": "Aspectos históricos, geográficos, econômicos, políticos, sociais e culturais do Brasil, do Estado de Santa Catarina e do Município de Riqueza. Atualidades. Democracia, cidadania, organização político-administrativa do Estado brasileiro e funcionamento das instituições públicas. Ciência, Tecnologia e Inovação. Meio ambiente, sustentabilidade, mudanças climáticas e desenvolvimento sustentável. Constituição Federal: Título I – Dos Princípios Fundamentais (arts. 1º ao 4º). Título II – Dos Direitos e Garantias Fundamentais (arts. 5º ao 17). Título III – Da Organização do Estado: organização político-administrativa (arts. 18 e 19); competências comuns dos entes federativos (art. 23); Municípios (arts. 29 ao 31); Administração Pública e servidores públicos (arts. 37 ao 41). Título IV – Da Organização dos Poderes: Capítulo I – Do Poder Legislativo (arts. 44 ao 75), incluindo organização, atribuições, fiscalização contábil, financeira e orçamentária e controle externo. Lei Federal nº 8.429/1992 (Lei de Improbidade Administrativa), com as alterações da Lei Federal nº 14.230/2021. Decreto-Lei nº 4.657/1942 (Lei de Introdução às Normas do Direito Brasileiro – LINDB). Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais – LGPD). Lei Federal nº 12.527/2011 (Lei de Acesso à Informação – LAI): transparência pública, acesso à informação, publicidade e hipóteses de sigilo."
+    },
+    "medio": {
+      "Língua Portuguesa": "Análise e interpretação de texto (compreensão global; ponto de vista do autor; ideias centrais desenvolvidas em cada parágrafo, inferências); Comunicação, linguagem e variações linguísticas; Gêneros e Tipologias textuais; Elementos de coesão e coerência textual; Ortografia Oficial (acentuação gráfica, letra e fonema, sílaba, encontros vocálicos e consonantais, dígrafos); Emprego das classes de palavras; Semântica (sinônimos e antônimos, significação das palavras, sentido conotativo e denotativo); Funções sintáticas; Concordâncias nominal e verbal; Pontuação; Uso dos porquês; Literatura Brasileira: prosa e poesia, autores e obras, figuras de linguagem.",
+      "Matemática/Raciocínio Lógico": "As quatro operações fundamentais; Comparações, arredondamentos, aproximações e estimativas; Conjuntos; operações entre conjuntos: união, interseção, diferença e complementar; Resolução de problemas envolvendo operações entre conjuntos; Proposições lógicas simples e compostas; Valor lógico; Falácias, analogias e silogismos; Princípios de identidade, de não Contradição e do terceiro excluído; Conectivos Lógicos; Condições necessárias e suficientes; Negação, contra positiva e recíproca; Equivalências lógicas; Princípio da casa dos pombos; Relações; Funções - afim e quadrática; Números reais; Múltiplos e divisores de um número natural, MMC e MDC; Intervalos reais; Sistemas lineares; Sequência de números, figuras e letras; Geometria plana - triângulo Retângulo: relações e teorema de Pitágoras; Ângulos: opostos pelo vértice, formados por retas paralelas e uma transversal, complementares e suplementares, bissetriz; Perpendicularidade, paralelismo; Teorema de Tales; Comprimento da circunferência; Medidas de área; Cálculo de área: triângulos, quadriláteros e círculos; medidas de superfícies; Geometria espacial - Sólidos geométricos; Cálculo de volume: prismas e cilindros; Medidas de volume; Geometria analítica - Plano cartesiano: coordenadas no plano cartesiano; simetria no plano cartesiano; Estatística – média, moda e mediana; Dados, tabelas, gráficos e suas interpretações; Matemática financeira - juros simples e compostos, porcentagem, sistema monetário brasileiro, conversões de moedas; Razão e proporção - Regra de três simples e composta, Grandezas diretamente e inversamente proporcionais.",
+      "Conhecimentos Gerais": "Aspectos históricos, geográficos, econômicos, políticos, sociais e culturais do Brasil, do Estado de Santa Catarina e do Município de Riqueza. Atualidades. Democracia, cidadania, organização político-administrativa do Estado brasileiro e funcionamento das instituições públicas. Ciência, Tecnologia e Inovação. Meio ambiente, sustentabilidade, mudanças climáticas e desenvolvimento sustentável. Constituição Federal: Título I – Dos Princípios Fundamentais (arts. 1º ao 4º). Título II – Dos Direitos e Garantias Fundamentais (arts. 5º ao 17). Título III – Da Organização do Estado: organização político-administrativa (arts. 18 e 19); competências comuns dos entes federativos (art. 23); Municípios (arts. 29 ao 31); Administração Pública e servidores públicos (arts. 37 ao 41). Título IV – Da Organização dos Poderes: Capítulo I – Do Poder Legislativo (arts. 44 ao 75), incluindo organização, atribuições, fiscalização contábil, financeira e orçamentária e controle externo. Lei Federal nº 8.429/1992 (Lei de Improbidade Administrativa), com as alterações da Lei Federal nº 14.230/2021. Decreto-Lei nº 4.657/1942 (Lei de Introdução às Normas do Direito Brasileiro – LINDB). Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais – LGPD). Lei Federal nº 12.527/2011 (Lei de Acesso à Informação – LAI): transparência pública, acesso à informação, publicidade e hipóteses de sigilo."
+    },
+    "superior": {
+      "Língua Portuguesa": "Análise e interpretação de texto (compreensão global; ponto de vista do autor, ideias centrais desenvolvidas em cada parágrafo, inferências); Comunicação, linguagem e variações linguísticas; Funções da linguagem; Gêneros e Tipologias textuais; Elementos de coesão e coerência textual; Ortografia Oficial (acentuação gráfica, letra e fonema, sílaba, encontros vocálicos e consonantais, dígrafos); Emprego das classes de palavras; Semântica (sinônimos e antônimos, significação das palavras, sentido conotativo e denotativo); Funções sintáticas; Sintaxe (coordenação e subordinação); Concordâncias nominal e verbal; Regências Verbal e Nominal; Emprego de sinal indicativo de crase; Pontuação; Emprego do que e do se; Uso dos porquês; Literatura Brasileira: prosa e poesia, autores e obras, figuras de linguagem.",
+      "Matemática/Raciocínio Lógico": "As quatro operações fundamentais; Comparações, arredondamentos, aproximações e estimativas; Conjuntos; operações entre conjuntos: união, interseção, diferença e complementar; Resolução de problemas envolvendo operações entre conjuntos; Proposições lógicas simples e compostas; Valor lógico; Falácias, analogias e silogismos; Princípios de identidade, de não Contradição e do terceiro excluído; Conectivos Lógicos; Condições necessárias e suficientes; Negação, contra positiva e recíproca; Equivalências lógicas; Princípio da casa dos pombos; Relações; Funções - afim e quadrática; Números reais; Múltiplos e divisores de um número natural, MMC e MDC; Intervalos reais; Sistemas lineares; Sequência de números, figuras e letras; Geometria plana - triângulo Retângulo: relações e teorema de Pitágoras; Ângulos: opostos pelo vértice, formados por retas paralelas e uma transversal, complementares e suplementares, bissetriz; Perpendicularidade, paralelismo; Teorema de Tales; Comprimento da circunferência; Medidas de área; Cálculo de área: triângulos, quadriláteros e círculos; medidas de superfícies; Geometria espacial - Sólidos geométricos; Cálculo de volume: prismas e cilindros; Medidas de volume; Geometria analítica - Plano cartesiano: coordenadas no plano cartesiano; simetria no plano cartesiano; Estatística – média, moda e mediana; Dados, tabelas, gráficos e suas interpretações; Matemática financeira - juros simples e compostos, porcentagem, sistema monetário brasileiro, conversões de moedas; Razão e proporção - Regra de três simples e composta, Grandezas diretamente e inversamente proporcionais.",
+      "Conhecimentos Gerais": "Aspectos históricos, geográficos, econômicos, políticos, sociais e culturais do Brasil, do Estado de Santa Catarina e do Município de Riqueza. Atualidades. Democracia, cidadania, organização político-administrativa do Estado brasileiro e funcionamento das instituições públicas. Ciência, Tecnologia e Inovação. Meio ambiente, sustentabilidade, mudanças climáticas e desenvolvimento sustentável. Constituição Federal: Título I – Dos Princípios Fundamentais (arts. 1º ao 4º). Título II – Dos Direitos e Garantias Fundamentais (arts. 5º ao 17). Título III – Da Organização do Estado: organização político-administrativa (arts. 18 e 19); competências comuns dos entes federativos (art. 23); Municípios (arts. 29 ao 31); Administração Pública e servidores públicos (arts. 37 ao 41). Título IV – Da Organização dos Poderes: Capítulo I – Do Poder Legislativo (arts. 44 ao 75), incluindo organização, atribuições, fiscalização contábil, financeira e orçamentária e controle externo. Lei Federal nº 8.429/1992 (Lei de Improbidade Administrativa), com as alterações da Lei Federal nº 14.230/2021. Decreto-Lei nº 4.657/1942 (Lei de Introdução às Normas do Direito Brasileiro – LINDB). Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais – LGPD). Lei Federal nº 12.527/2011 (Lei de Acesso à Informação – LAI): transparência pública, acesso à informação, publicidade e hipóteses de sigilo."
+    }
+  }
+}

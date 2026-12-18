@@ -45,6 +45,8 @@ export interface RespostaExibida {
   vidas: number | null;
   proximaVidaEm: string | null;
   voltaNaRevisao: boolean;
+  /** D78: chance de cair (vem da API; na correção local, só quando ela confirma). */
+  chance?: ResponderResposta['chance'];
   /** Correção local: o resultado da API, quando chegar (rejeita se a API recusar a resposta). */
   confirmacao?: Promise<RespostaExibida>;
 }
@@ -82,7 +84,7 @@ export type PedidoSessao =
   | { tipo: 'licao'; licaoId: string }
   | { tipo: 'revisao'; disciplina?: string; sessaoOrigemId?: string; antecipar?: boolean }
   /** D29: treino inteligente (sem assunto) ou reforço de um tema. Só online. */
-  | { tipo: 'reforco'; assuntoId?: string }
+  | { tipo: 'reforco'; assuntoId?: string; maisCobradas?: boolean }
   /** Intensivão: um bloco do plano do dia. Só online. */
   | { tipo: 'intensivo'; bloco: IntensivoIniciarEntrada['bloco'] };
 
@@ -106,6 +108,7 @@ function exibir(x: ResponderResposta): RespostaExibida {
     vidas: x.vidas,
     proximaVidaEm: x.proximaVidaEm,
     voltaNaRevisao: x.voltaNaRevisao,
+    chance: x.chance ?? null,
   };
 }
 
@@ -326,7 +329,11 @@ export async function iniciarSessao(
           ? await chamar('intensivoIniciar', { corpo: { bloco: pedido.bloco } })
           : pedido.tipo === 'reforco'
             ? await chamar('reforcoIniciar', {
-                corpo: pedido.assuntoId ? { assuntoId: pedido.assuntoId } : {},
+                corpo: pedido.maisCobradas
+                  ? { maisCobradas: true }
+                  : pedido.assuntoId
+                    ? { assuntoId: pedido.assuntoId }
+                    : {},
               })
             : await chamar('revisaoIniciar', {
                 corpo: {

@@ -50,6 +50,7 @@ import {
   travarUsuario,
   verificarConquistas,
 } from './progresso.js';
+import { chanceAltaSql, chanceDaQuestao, contextoChance } from './chance.js';
 import { focoNaArea, questaoDoFoco, revisaoNoFoco, type Foco } from './foco.js';
 import { marcarBloco } from './intensivo.js';
 import { carregarQuestoes, cifrarCorrecao, emOrdem, questaoVisivel } from './questoes.js';
@@ -126,8 +127,14 @@ export async function revisoesVencidas(
   agora: Date,
   disciplina?: SlugDisciplina,
 ) {
+  // D78: a chance alta de cair passa a questão na frente (montarRevisao).
+  const alta = chanceAltaSql(await contextoChance(db, usuarioId));
   return db
-    .select({ questaoId: revisoes.questaoId, venceEm: revisoes.venceEm })
+    .select({
+      questaoId: revisoes.questaoId,
+      venceEm: revisoes.venceEm,
+      chanceAlta: sql<boolean>`${alta}`.mapWith(Boolean),
+    })
     .from(revisoes)
     .innerJoin(questoes, eq(questoes.id, revisoes.questaoId))
     .innerJoin(disciplinas, eq(disciplinas.id, questoes.disciplinaId))
@@ -438,7 +445,7 @@ export async function responder(
   e: EntradaResposta,
   agora: Date,
 ): Promise<ResponderResposta> {
-  return deps.db.transaction(async (tx) => {
+  const r = await deps.db.transaction(async (tx) => {
     const s = await sessaoAberta(tx, usuario.id, sessaoId);
     if (!s.questoes.includes(e.questaoId))
       throw falha('validacao', 'Essa questão não é desta sessão.');
@@ -523,6 +530,8 @@ export async function responder(
       total: s.questoes.length,
     };
   });
+  // D78: só depois de responder (a resposta já foi gravada), nunca antes.
+  return { ...r, chance: await chanceDaQuestao(deps.db, usuario.id, e.questaoId) };
 }
 
 export async function usarDica(deps: Deps, usuario: Usuario, sessaoId: string, questaoId: string) {
