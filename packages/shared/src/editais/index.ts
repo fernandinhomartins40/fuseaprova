@@ -76,6 +76,7 @@ import { PACOTE_LAGOA_SANTA_2026 } from './lagoaSanta2026/pacote.js';
 import { PACOTE_EXTREMA_2026 } from './extrema2026/pacote.js';
 import { PACOTE_SANTA_TERESA_2026 } from './santaTeresa2026/pacote.js';
 import { PACOTE_BIRIGUI_2026 } from './birigui2026/pacote.js';
+import { PACOTE_MESOPOLIS_2026 } from './mesopolis2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -154,6 +155,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_EXTREMA_2026,
   PACOTE_SANTA_TERESA_2026,
   PACOTE_BIRIGUI_2026,
+  PACOTE_MESOPOLIS_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */

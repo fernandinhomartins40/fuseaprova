@@ -1,0 +1,873 @@
+/* Gerado por dados/editais/gerar_pacote_c.py a partir de dados/editais/mesopolis-sp-2026/edital.json. Não edite à mão. */
+import type { EditalPublico } from '../editalPublico.js';
+
+/** D77: edital público de Prefeitura de Mesópolis-SP (Gama), conferido nos PDFs de dados/editais/mesopolis-sp-2026/. */
+export const EDITAL_PUBLICO_MESOPOLIS: EditalPublico = {
+  orgao: 'Prefeitura Municipal de Mesópolis',
+  numero: 'Concurso Público nº 001/2026',
+  banca: 'Gama',
+  publicacao: '2026-11-23',
+  regime: 'Cargos efetivos do quadro permanente (preâmbulo).',
+  links: [
+    {
+      titulo: 'Página do concurso na Gama Consultoria',
+      url: 'https://gama.selecao.net.br/informacoes/44/',
+    },
+    {
+      titulo: 'Edital 001/2026 de Concurso Público',
+      url: 'https://anexos-r2.selecao.net.br/uploads/602/concursos/44/anexos/a2425b40-3efc-4b54-be4c-1633763ef53e.pdf',
+    },
+    {
+      titulo: 'Respostas aos pedidos de impugnação do edital',
+      url: 'https://anexos-r2.selecao.net.br/uploads/602/concursos/44/anexos/918d0696-9057-4123-a8d0-42d97240018a.pdf',
+    },
+  ],
+  cronograma: [
+    {
+      inicio: '2026-11-23',
+      texto: 'Publicação do Edital de Abertura',
+    },
+    {
+      inicio: '2026-11-24',
+      texto: 'Período para impugnação do edital',
+      fim: '2026-11-26',
+    },
+    {
+      inicio: '2026-11-30',
+      texto:
+        'Publicação do resultado dos pedidos de impugnação e de eventual retificação do edital',
+    },
+    {
+      inicio: '2026-12-02',
+      texto: 'Período de inscrições pela internet',
+      fim: '2027-01-08',
+    },
+    {
+      inicio: '2026-12-02',
+      texto: 'Período para solicitação de isenção da taxa de inscrição',
+      fim: '2026-12-07',
+    },
+    {
+      inicio: '2026-12-10',
+      texto: 'Divulgação do resultado preliminar dos pedidos de isenção',
+    },
+    {
+      inicio: '2026-12-11',
+      texto: 'Prazo para recurso contra o indeferimento da isenção',
+      fim: '2026-12-14',
+    },
+    {
+      inicio: '2026-12-17',
+      texto: 'Divulgação do resultado definitivo dos pedidos de isenção',
+    },
+    {
+      inicio: '2027-01-11',
+      texto: 'Último dia para pagamento da taxa de inscrição',
+    },
+    {
+      inicio: '2027-01-14',
+      texto:
+        'Divulgação do resultado preliminar das inscrições, dos pedidos de atendimento especializado e das inscrições de pessoas com deficiência (PcD)',
+    },
+    {
+      inicio: '2027-01-15',
+      texto:
+        'Prazo para recursos contra o resultado preliminar das inscrições, inclusive quanto ao atendimento especializado e à condição de PcD',
+      fim: '2027-01-18',
+    },
+    {
+      inicio: '2027-01-21',
+      texto: 'Divulgação do resultado dos recursos e homologação definitiva das inscrições',
+    },
+    {
+      inicio: '2027-01-28',
+      texto:
+        'Disponibilização do Cartão de Confirmação de Inscrição com local, data e horário da Prova Objetiva',
+    },
+    {
+      inicio: '2027-02-14',
+      texto: 'Aplicação da Prova Objetiva',
+    },
+    {
+      inicio: '2027-02-15',
+      texto: 'Divulgação do gabarito preliminar da Prova Objetiva',
+    },
+    {
+      inicio: '2027-02-16',
+      texto: 'Prazo para recursos contra o gabarito preliminar',
+      fim: '2027-02-17',
+    },
+    {
+      inicio: '2027-02-23',
+      texto: 'Divulgação do gabarito definitivo e do resultado preliminar da Prova Objetiva',
+    },
+    {
+      inicio: '2027-02-24',
+      texto: 'Prazo para recursos contra o resultado preliminar da Prova Objetiva',
+      fim: '2027-02-25',
+    },
+    {
+      inicio: '2027-03-02',
+      texto:
+        'Divulgação do resultado definitivo da Prova Objetiva e convocação para a Prova Prática',
+    },
+    {
+      inicio: '2027-03-14',
+      texto: 'Aplicação da Prova Prática',
+    },
+    {
+      inicio: '2027-03-16',
+      texto: 'Divulgação do resultado preliminar da Prova Prática',
+    },
+    {
+      inicio: '2027-03-17',
+      texto: 'Prazo para recursos contra o resultado preliminar da Prova Prática',
+      fim: '2027-03-18',
+    },
+    {
+      inicio: '2027-03-23',
+      texto: 'Divulgação do resultado definitivo da Prova Prática',
+    },
+  ],
+  inscricoes: {
+    inicio: '2026-12-02',
+    fim: '2027-01-08',
+  },
+  cargos: [
+    {
+      codigo: '1',
+      nome: 'Auxiliar de Serviços Gerais',
+      nivel: 'fundamental',
+      salario: 'R$ 1.702,13',
+      carga: '40h',
+      taxa: 'R$ 70,00',
+      requisitos: ['Ensino Fundamental incompleto – alfabetizado'],
+      vagas: '01 + CR',
+      fases: [],
+      materias: [
+        {
+          nome: 'Língua Portuguesa e Interpretação de Texto',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Gerais e Raciocínio Lógico',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Específicos',
+          questoes: 10,
+          valor: 2.5,
+          total: 25.0,
+        },
+      ],
+    },
+    {
+      codigo: '2',
+      nome: 'Braçal',
+      nivel: 'fundamental',
+      salario: 'R$ 1.842,44',
+      carga: '40h',
+      taxa: 'R$ 70,00',
+      requisitos: ['Ensino Fundamental incompleto – alfabetizado'],
+      vagas: '03 + CR',
+      fases: [],
+      materias: [
+        {
+          nome: 'Língua Portuguesa e Interpretação de Texto',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Gerais e Raciocínio Lógico',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Específicos',
+          questoes: 10,
+          valor: 2.5,
+          total: 25.0,
+        },
+      ],
+    },
+    {
+      codigo: '3',
+      nome: 'Coveiro',
+      nivel: 'fundamental',
+      salario: 'R$ 3.229,64',
+      carga: '40h',
+      taxa: 'R$ 70,00',
+      requisitos: ['Ensino Fundamental incompleto – alfabetizado'],
+      vagas: '01 + CR',
+      fases: [
+        {
+          nome: 'Prova prática',
+          carater: 'eliminatório e classificatório',
+          detalhe: 'Prevista para 14/03/2027.',
+        },
+      ],
+      materias: [
+        {
+          nome: 'Língua Portuguesa e Interpretação de Texto',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Gerais e Raciocínio Lógico',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Específicos',
+          questoes: 10,
+          valor: 2.5,
+          total: 25.0,
+        },
+      ],
+    },
+    {
+      codigo: '4',
+      nome: 'Encanador',
+      nivel: 'fundamental',
+      salario: 'R$ 2.407,74',
+      carga: '40h',
+      taxa: 'R$ 70,00',
+      requisitos: ['Ensino Fundamental incompleto – alfabetizado'],
+      vagas: '01 + CR',
+      fases: [
+        {
+          nome: 'Prova prática',
+          carater: 'eliminatório e classificatório',
+          detalhe: 'Prevista para 14/03/2027.',
+        },
+      ],
+      materias: [
+        {
+          nome: 'Língua Portuguesa e Interpretação de Texto',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Gerais e Raciocínio Lógico',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Específicos',
+          questoes: 10,
+          valor: 2.5,
+          total: 25.0,
+        },
+      ],
+    },
+    {
+      codigo: '5',
+      nome: 'Pedreiro',
+      nivel: 'fundamental',
+      salario: 'R$ 2.407,74',
+      carga: '40h',
+      taxa: 'R$ 70,00',
+      requisitos: ['Ensino Fundamental incompleto – alfabetizado'],
+      vagas: '01 + CR',
+      fases: [
+        {
+          nome: 'Prova prática',
+          carater: 'eliminatório e classificatório',
+          detalhe: 'Prevista para 14/03/2027.',
+        },
+      ],
+      materias: [
+        {
+          nome: 'Língua Portuguesa e Interpretação de Texto',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Gerais e Raciocínio Lógico',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Específicos',
+          questoes: 10,
+          valor: 2.5,
+          total: 25.0,
+        },
+      ],
+    },
+    {
+      codigo: '6',
+      nome: 'Agente de Combate às Endemias',
+      nivel: 'fundamental',
+      salario: 'R$ 3.242,00',
+      carga: '40h',
+      taxa: 'R$ 70,00',
+      requisitos: [
+        'Ensino Fundamental completo e curso introdutório de formação inicial e continuada, na forma da legislação específica',
+      ],
+      vagas: '01 + CR',
+      fases: [],
+      materias: [
+        {
+          nome: 'Língua Portuguesa e Interpretação de Texto',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Gerais e Raciocínio Lógico',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Específicos',
+          questoes: 10,
+          valor: 2.5,
+          total: 25.0,
+        },
+      ],
+    },
+    {
+      codigo: '7',
+      nome: 'Guarda Noturno',
+      nivel: 'fundamental',
+      salario: 'R$ 1.994,32',
+      carga: '40h',
+      taxa: 'R$ 70,00',
+      requisitos: ['Ensino Fundamental completo'],
+      vagas: '01 + CR',
+      fases: [],
+      materias: [
+        {
+          nome: 'Língua Portuguesa e Interpretação de Texto',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Gerais e Raciocínio Lógico',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Específicos',
+          questoes: 10,
+          valor: 2.5,
+          total: 25.0,
+        },
+      ],
+    },
+    {
+      codigo: '8',
+      nome: 'Inspetor de Alunos',
+      nivel: 'fundamental',
+      salario: 'R$ 1.916,87',
+      carga: '40h',
+      taxa: 'R$ 70,00',
+      requisitos: ['Ensino Fundamental completo'],
+      vagas: '02 + CR',
+      fases: [],
+      materias: [
+        {
+          nome: 'Língua Portuguesa e Interpretação de Texto',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Gerais e Raciocínio Lógico',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Específicos',
+          questoes: 10,
+          valor: 2.5,
+          total: 25.0,
+        },
+      ],
+    },
+    {
+      codigo: '9',
+      nome: 'Merendeira',
+      nivel: 'fundamental',
+      salario: 'R$ 1.916,87',
+      carga: '40h',
+      taxa: 'R$ 70,00',
+      requisitos: ['Ensino Fundamental completo'],
+      vagas: '03 + CR',
+      fases: [
+        {
+          nome: 'Prova prática',
+          carater: 'eliminatório e classificatório',
+          detalhe: 'Prevista para 14/03/2027.',
+        },
+      ],
+      materias: [
+        {
+          nome: 'Língua Portuguesa e Interpretação de Texto',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Gerais e Raciocínio Lógico',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Específicos',
+          questoes: 10,
+          valor: 2.5,
+          total: 25.0,
+        },
+      ],
+    },
+    {
+      codigo: '10',
+      nome: 'Monitor Educacional',
+      nivel: 'fundamental',
+      salario: 'R$ 1.806,31',
+      carga: '40h',
+      taxa: 'R$ 70,00',
+      requisitos: ['Ensino Fundamental completo'],
+      vagas: '05 + CR',
+      fases: [],
+      materias: [
+        {
+          nome: 'Língua Portuguesa e Interpretação de Texto',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Gerais e Raciocínio Lógico',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Específicos',
+          questoes: 10,
+          valor: 2.5,
+          total: 25.0,
+        },
+      ],
+    },
+    {
+      codigo: '11',
+      nome: 'Motorista',
+      nivel: 'fundamental',
+      salario: 'R$ 2.407,74',
+      carga: '40h',
+      taxa: 'R$ 70,00',
+      requisitos: [
+        'Ensino Fundamental completo, CNH categoria “D”, com especialização para transporte coletivo, escolar e de emergência',
+      ],
+      vagas: '08 + CR',
+      fases: [
+        {
+          nome: 'Prova prática',
+          carater: 'eliminatório e classificatório',
+          detalhe: 'Prevista para 14/03/2027.',
+        },
+      ],
+      materias: [
+        {
+          nome: 'Língua Portuguesa e Interpretação de Texto',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Gerais e Raciocínio Lógico',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Específicos',
+          questoes: 10,
+          valor: 2.5,
+          total: 25.0,
+        },
+      ],
+    },
+    {
+      codigo: '12',
+      nome: 'Operador de Máquinas Rodoviárias',
+      nivel: 'fundamental',
+      salario: 'R$ 2.928,19',
+      carga: '40h',
+      taxa: 'R$ 70,00',
+      requisitos: [
+        'Ensino Fundamental completo, CNH categoria “E”, com habilitação para dirigir cargas perigosas',
+      ],
+      vagas: '02 + CR',
+      fases: [
+        {
+          nome: 'Prova prática',
+          carater: 'eliminatório e classificatório',
+          detalhe: 'Prevista para 14/03/2027.',
+        },
+      ],
+      materias: [
+        {
+          nome: 'Língua Portuguesa e Interpretação de Texto',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Gerais e Raciocínio Lógico',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Específicos',
+          questoes: 10,
+          valor: 2.5,
+          total: 25.0,
+        },
+      ],
+    },
+    {
+      codigo: '13',
+      nome: 'Recepcionista',
+      nivel: 'fundamental',
+      salario: 'R$ 1.879,28',
+      carga: '40h',
+      taxa: 'R$ 70,00',
+      requisitos: ['Ensino Fundamental completo'],
+      vagas: '01 + CR',
+      fases: [],
+      materias: [
+        {
+          nome: 'Língua Portuguesa e Interpretação de Texto',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Gerais e Raciocínio Lógico',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Específicos',
+          questoes: 10,
+          valor: 2.5,
+          total: 25.0,
+        },
+      ],
+    },
+    {
+      codigo: '14',
+      nome: 'Tratorista',
+      nivel: 'fundamental',
+      salario: 'R$ 2.034,20',
+      carga: '40h',
+      taxa: 'R$ 70,00',
+      requisitos: ['Ensino Fundamental completo'],
+      vagas: '01 + CR',
+      fases: [
+        {
+          nome: 'Prova prática',
+          carater: 'eliminatório e classificatório',
+          detalhe: 'Prevista para 14/03/2027.',
+        },
+      ],
+      materias: [
+        {
+          nome: 'Língua Portuguesa e Interpretação de Texto',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Gerais e Raciocínio Lógico',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Específicos',
+          questoes: 10,
+          valor: 2.5,
+          total: 25.0,
+        },
+      ],
+    },
+    {
+      codigo: '15',
+      nome: 'Assistente de Administração',
+      nivel: 'medio',
+      salario: 'R$ 2.116,18',
+      carga: '40h',
+      taxa: 'R$ 100,00',
+      requisitos: ['Ensino Médio completo'],
+      vagas: '06 + CR',
+      fases: [],
+      materias: [
+        {
+          nome: 'Língua Portuguesa e Interpretação de Texto',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Gerais e Raciocínio Lógico',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Específicos',
+          questoes: 10,
+          valor: 2.5,
+          total: 25.0,
+        },
+      ],
+    },
+    {
+      codigo: '16',
+      nome: 'Eletricista',
+      nivel: 'medio',
+      salario: 'R$ 2.407,74',
+      carga: '40h',
+      taxa: 'R$ 100,00',
+      requisitos: ['Ensino Médio completo e conhecimentos na área'],
+      vagas: '01 + CR',
+      fases: [
+        {
+          nome: 'Prova prática',
+          carater: 'eliminatório e classificatório',
+          detalhe: 'Prevista para 14/03/2027.',
+        },
+      ],
+      materias: [
+        {
+          nome: 'Língua Portuguesa e Interpretação de Texto',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Gerais e Raciocínio Lógico',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Específicos',
+          questoes: 10,
+          valor: 2.5,
+          total: 25.0,
+        },
+      ],
+    },
+    {
+      codigo: '17',
+      nome: 'Técnico de Enfermagem',
+      nivel: 'tecnico',
+      salario: 'R$ 2.116,18',
+      carga: '40h',
+      taxa: 'R$ 100,00',
+      requisitos: [
+        'Ensino Médio completo, com formação específica e competente registro no órgão de classe',
+      ],
+      vagas: '04 + CR',
+      fases: [],
+      materias: [
+        {
+          nome: 'Língua Portuguesa e Interpretação de Texto',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Gerais e Raciocínio Lógico',
+          questoes: 15,
+          valor: 2.5,
+          total: 37.5,
+        },
+        {
+          nome: 'Conhecimentos Específicos',
+          questoes: 10,
+          valor: 2.5,
+          total: 25.0,
+        },
+      ],
+    },
+    {
+      codigo: '18',
+      nome: 'Assistente Social',
+      nivel: 'superior',
+      salario: 'R$ 3.229,64',
+      carga: '30h',
+      taxa: 'R$ 130,00',
+      requisitos: [
+        'Curso Superior completo em Serviço Social e competente registro no conselho de classe',
+      ],
+      vagas: '01 + CR',
+      fases: [],
+    },
+    {
+      codigo: '19',
+      nome: 'Cirurgião Dentista (20 horas)',
+      nivel: 'superior',
+      salario: 'R$ 2.928,19',
+      carga: '20h',
+      taxa: 'R$ 130,00',
+      requisitos: [
+        'Curso Superior completo em Odontologia e competente registro no conselho de classe',
+      ],
+      vagas: '01 + CR',
+      fases: [],
+    },
+    {
+      codigo: '20',
+      nome: 'Cirurgião Dentista II (40 horas)',
+      nivel: 'superior',
+      salario: 'R$ 4.306,21',
+      carga: '40h',
+      taxa: 'R$ 130,00',
+      requisitos: [
+        'Curso Superior completo em Odontologia e competente registro no conselho de classe',
+      ],
+      vagas: '01 + CR',
+      fases: [],
+    },
+    {
+      codigo: '21',
+      nome: 'Coordenador do Centro de Convivência do Idoso',
+      nivel: 'superior',
+      salario: 'R$ 4.090,88',
+      carga: '40h',
+      taxa: 'R$ 130,00',
+      requisitos: [
+        'Curso Superior completo em Administração, Psicologia, Assistência Social ou Sociologia',
+      ],
+      vagas: '01 + CR',
+      fases: [],
+    },
+    {
+      codigo: '22',
+      nome: 'Enfermeiro',
+      nivel: 'superior',
+      salario: 'R$ 4.306,21',
+      carga: '40h',
+      taxa: 'R$ 130,00',
+      requisitos: [
+        'Curso Superior completo em Enfermagem e competente registro no conselho de classe',
+      ],
+      vagas: '02 + CR',
+      fases: [],
+    },
+    {
+      codigo: '23',
+      nome: 'Farmacêutico',
+      nivel: 'superior',
+      salario: 'R$ 4.090,88',
+      carga: '20h',
+      taxa: 'R$ 130,00',
+      requisitos: [
+        'Curso Superior completo em Farmácia e competente registro no conselho de classe',
+      ],
+      vagas: '01 + CR',
+      fases: [],
+    },
+    {
+      codigo: '24',
+      nome: 'Fisioterapeuta',
+      nivel: 'superior',
+      salario: 'R$ 3.229,64',
+      carga: '20h',
+      taxa: 'R$ 130,00',
+      requisitos: [
+        'Curso Superior completo em Fisioterapia e competente registro no conselho de classe',
+      ],
+      vagas: '01 + CR',
+      fases: [],
+    },
+    {
+      codigo: '25',
+      nome: 'Médico Pediatra',
+      nivel: 'superior',
+      salario: 'R$ 5.167,48',
+      carga: '20h',
+      taxa: 'R$ 130,00',
+      requisitos: [
+        'Curso Superior completo em Medicina, especialização na área e competente registro no conselho de classe',
+      ],
+      vagas: '01 + CR',
+      fases: [],
+    },
+    {
+      codigo: '26',
+      nome: 'Orientador Social',
+      nivel: 'superior',
+      salario: 'R$ 3.229,64',
+      carga: '40h',
+      taxa: 'R$ 130,00',
+      requisitos: [
+        'Curso Superior completo em Psicologia, Serviço Social, Sociologia, Pedagogia ou Terapia Ocupacional',
+      ],
+      vagas: '01 + CR',
+      fases: [],
+    },
+  ],
+  provas: [
+    {
+      nivel: 'superior',
+      materias: [
+        {
+          nome: 'Língua Portuguesa e Interpretação de Texto',
+          questoes: 10,
+          valor: 2.0,
+          total: 20.0,
+        },
+        {
+          nome: 'Conhecimentos Gerais e Raciocínio Lógico',
+          questoes: 10,
+          valor: 2.0,
+          total: 20.0,
+        },
+        {
+          nome: 'Conhecimentos Específicos',
+          questoes: 20,
+          valor: 3.0,
+          total: 60.0,
+        },
+      ],
+    },
+  ],
+  notaMinima: 'Mínimo de 50% da pontuação total da prova objetiva (0 a 100 pontos).',
+  retificacoes: [
+    {
+      data: '2026-11-30',
+      titulo: 'Respostas aos pedidos de impugnação do edital',
+      resumo:
+        'Quatro pedidos: dois indeferidos e dois deferidos; o documento só traz a situação de cada pedido, sem republicar o edital.',
+      url: 'https://anexos-r2.selecao.net.br/uploads/602/concursos/44/anexos/918d0696-9057-4123-a8d0-42d97240018a.pdf',
+    },
+  ],
+};
