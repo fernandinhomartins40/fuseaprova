@@ -15,6 +15,7 @@ import { PACOTE_PARAISO_2026 } from './paraiso2026/pacote.js';
 import { PACOTE_PENAPOLIS_2026 } from './penapolis2026/pacote.js';
 import { PACOTE_BRACO_DO_TROMBUDO_2026 } from './bracoDoTrombudo2026/pacote.js';
 import { PACOTE_UNIAO_DO_OESTE_2026 } from './uniaoDoOeste2026/pacote.js';
+import { PACOTE_IMBUIA_2026 } from './imbuia2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -32,6 +33,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_PENAPOLIS_2026,
   PACOTE_BRACO_DO_TROMBUDO_2026,
   PACOTE_UNIAO_DO_OESTE_2026,
+  PACOTE_IMBUIA_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */

@@ -14,6 +14,7 @@ import { MONTAGEM_PARAISO_2026 } from './paraiso2026/montagem.js';
 import { MONTAGEM_PENAPOLIS_2026 } from './penapolis2026/montagem.js';
 import { MONTAGEM_BRACO_DO_TROMBUDO_2026 } from './bracoDoTrombudo2026/montagem.js';
 import { MONTAGEM_UNIAO_DO_OESTE_2026 } from './uniaoDoOeste2026/montagem.js';
+import { MONTAGEM_IMBUIA_2026 } from './imbuia2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -29,4 +30,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_PENAPOLIS_2026,
   MONTAGEM_BRACO_DO_TROMBUDO_2026,
   MONTAGEM_UNIAO_DO_OESTE_2026,
+  MONTAGEM_IMBUIA_2026,
 ];
