@@ -49,6 +49,7 @@ import { PACOTE_LAJEADO_GRANDE_2026 } from './lajeadoGrande2026/pacote.js';
 import { PACOTE_RIQUEZA_PS_2026 } from './riquezaPs2026/pacote.js';
 import { PACOTE_PINHAIS_003_2026 } from './pinhaisEdital0032026/pacote.js';
 import { PACOTE_PARECI_NOVO_PS_2026 } from './pareciNovoPs2026/pacote.js';
+import { PACOTE_SANTANA_DO_ACARAU_2026 } from './santanaDoAcarau2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -100,6 +101,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_RIQUEZA_PS_2026,
   PACOTE_PINHAIS_003_2026,
   PACOTE_PARECI_NOVO_PS_2026,
+  PACOTE_SANTANA_DO_ACARAU_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */

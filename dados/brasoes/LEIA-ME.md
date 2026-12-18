@@ -23,3 +23,4 @@ No servidor, cada arquivo vai para `ARQUIVOS_DIR/brasoes/` com o mesmo nome. O n
 | sao-paulo.png | Estado de São Paulo (órgãos estaduais e consórcios de SP) | Wikimedia Commons, "Brasão do estado de São Paulo.svg", PNG de 960 px | Domínio público |
 | salto-do-lontra-pr.png | Salto do Lontra-PR | Wikimedia Commons, "Brasão de Salto do Lontra.jpg" (autor: HugoHenriqueCAP), convertido para PNG de 330 px | CC BY-SA 4.0 (citar o autor) |
 | pareci-novo-rs.png | Pareci Novo-RS | Wikimedia Commons, "BrasaoPareci Novo.png" (autor: Município de Pareci Novo), PNG de 351 px | Domínio público |
+| santana-do-acarau-ce.png | Santana do Acaraú-CE | Wikimedia Commons, "Blazono de Santana do Acaraú.png" (origem: site da prefeitura), PNG de 400 px | Domínio público |
