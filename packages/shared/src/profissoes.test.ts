@@ -129,7 +129,9 @@ const CASOS: readonly (readonly [string, Profissao | null])[] = [
   // Sem cargo no edital de Palmital
   ['Advogado', 'direito'],
   ['Agente de Inspeção Municipal I', null],
-  ['Guarda Civil Municipal', null],
+  ['Guarda Civil Municipal', 'guarda_municipal'],
+  ['Guarda Municipal - Masculino', 'guarda_municipal'],
+  ['Agente da Guarda Civil', 'guarda_municipal'],
   ['Técnico em Segurança do Trabalho', null],
   ['Merendeira', 'merenda'],
     ['Auxiliar de Sala', 'apoio_escolar'],

@@ -10,6 +10,7 @@ import { PACOTE_VARGEM_2026 } from './vargem2026/pacote.js';
 import { PACOTE_MAJOR_GERCINO_2026 } from './majorGercino2026/pacote.js';
 import { PACOTE_CANELINHA_2026 } from './canelinha2026/pacote.js';
 import { PACOTE_CAMARA_PINHAO_2026 } from './camaraPinhao2026/pacote.js';
+import { PACOTE_SENGES_2026 } from './senges2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -22,6 +23,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_MAJOR_GERCINO_2026,
   PACOTE_CANELINHA_2026,
   PACOTE_CAMARA_PINHAO_2026,
+  PACOTE_SENGES_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */
