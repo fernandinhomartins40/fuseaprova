@@ -46,6 +46,7 @@ import { PACOTE_DIVINOLANDIA_2026 } from './divinolandia2026/pacote.js';
 import { PACOTE_CONISCA_2026 } from './conisca2026/pacote.js';
 import { PACOTE_SALTO_DO_LONTRA_2026 } from './saltoDoLontra2026/pacote.js';
 import { PACOTE_LAJEADO_GRANDE_2026 } from './lajeadoGrande2026/pacote.js';
+import { PACOTE_RIQUEZA_PS_2026 } from './riquezaPs2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -94,6 +95,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_CONISCA_2026,
   PACOTE_SALTO_DO_LONTRA_2026,
   PACOTE_LAJEADO_GRANDE_2026,
+  PACOTE_RIQUEZA_PS_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */

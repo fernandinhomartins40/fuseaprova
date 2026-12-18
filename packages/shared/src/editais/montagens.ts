@@ -45,6 +45,7 @@ import { MONTAGEM_DIVINOLANDIA_2026 } from './divinolandia2026/montagem.js';
 import { MONTAGEM_CONISCA_2026 } from './conisca2026/montagem.js';
 import { MONTAGEM_SALTO_DO_LONTRA_2026 } from './saltoDoLontra2026/montagem.js';
 import { MONTAGEM_LAJEADO_GRANDE_2026 } from './lajeadoGrande2026/montagem.js';
+import { MONTAGEM_RIQUEZA_PS_2026 } from './riquezaPs2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -91,4 +92,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_CONISCA_2026,
   MONTAGEM_SALTO_DO_LONTRA_2026,
   MONTAGEM_LAJEADO_GRANDE_2026,
+  MONTAGEM_RIQUEZA_PS_2026,
 ];
