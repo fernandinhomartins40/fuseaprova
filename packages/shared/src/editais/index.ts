@@ -78,6 +78,7 @@ import { PACOTE_SANTA_TERESA_2026 } from './santaTeresa2026/pacote.js';
 import { PACOTE_BIRIGUI_2026 } from './birigui2026/pacote.js';
 import { PACOTE_MESOPOLIS_2026 } from './mesopolis2026/pacote.js';
 import { PACOTE_DEFENSORIA_DF_2026 } from './defensoriaDf2026/pacote.js';
+import { PACOTE_PIRANGUINHO_2026 } from './piranguinho2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -158,6 +159,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_BIRIGUI_2026,
   PACOTE_MESOPOLIS_2026,
   PACOTE_DEFENSORIA_DF_2026,
+  PACOTE_PIRANGUINHO_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */

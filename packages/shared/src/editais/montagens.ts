@@ -77,6 +77,7 @@ import { MONTAGEM_SANTA_TERESA_2026 } from './santaTeresa2026/montagem.js';
 import { MONTAGEM_BIRIGUI_2026 } from './birigui2026/montagem.js';
 import { MONTAGEM_MESOPOLIS_2026 } from './mesopolis2026/montagem.js';
 import { MONTAGEM_DEFENSORIA_DF_2026 } from './defensoriaDf2026/montagem.js';
+import { MONTAGEM_PIRANGUINHO_2026 } from './piranguinho2026/montagem.js';
 
 export type { CargoDaMontagem, MontagemConcurso } from './montagem.js';
 
@@ -155,4 +156,5 @@ export const MONTAGENS: readonly MontagemConcurso[] = [
   MONTAGEM_BIRIGUI_2026,
   MONTAGEM_MESOPOLIS_2026,
   MONTAGEM_DEFENSORIA_DF_2026,
+  MONTAGEM_PIRANGUINHO_2026,
 ];
