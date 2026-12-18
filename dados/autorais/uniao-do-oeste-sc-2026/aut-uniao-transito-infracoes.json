@@ -1,0 +1,1572 @@
+{
+  "assunto": "aut-uniao-transito-infracoes",
+  "nome": "Trânsito: veículos, habilitação, infrações, penalidades e crimes",
+  "cargos": [
+    7,
+    12,
+    13,
+    14
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, são documentos de porte obrigatório do condutor, durante a condução do veículo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a certidão de nascimento e o título de eleitor."
+        },
+        {
+          "letra": "B",
+          "texto": "o documento de habilitação e o Certificado de Licenciamento Anual (CLA/CRLV), dispensado o porte quando for possível consultar o sistema informatizado no momento da fiscalização."
+        },
+        {
+          "letra": "C",
+          "texto": "a nota fiscal do veículo e o comprovante de residência."
+        },
+        {
+          "letra": "D",
+          "texto": "o comprovante de pagamento do seguro particular."
+        },
+        {
+          "letra": "E",
+          "texto": "a carteira de trabalho."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Pelo CTB, o documento de habilitação é de porte obrigatório (art. 159, § 1º) e o Certificado de Licenciamento Anual também (art. 133). Com a Lei 14.071/2020, o porte do licenciamento é dispensado quando o agente puder consultar o sistema informatizado no momento da fiscalização. As versões digitais oficiais têm o mesmo valor.",
+      "aula": {
+        "titulo": "Documentos de porte obrigatório",
+        "texto": "O condutor deve portar: **habilitação** (CNH, Permissão ou ACC) e **licenciamento do veículo** (CRLV). As **versões digitais** oficiais valem. O porte do CRLV é dispensado se o agente consultar o sistema na hora.",
+        "exemplos": [],
+        "macete": "CNH e CRLV: os dois documentos do volante.",
+        "atencao": "Conduzir sem os documentos de porte obrigatório é infração leve, com retenção do veículo até a apresentação (art. 232)."
+      },
+      "dica": "Um documento é do motorista e outro é do veículo.",
+      "dicaBolso": "Porte obrigatório: habilitação e licenciamento.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 133, 159 e 232 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, o candidato à habilitação deverá preencher os seguintes requisitos:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ser penalmente imputável, saber ler e escrever e possuir documento de identidade."
+        },
+        {
+          "letra": "B",
+          "texto": "ter curso superior completo."
+        },
+        {
+          "letra": "C",
+          "texto": "ter mais de 21 anos, sempre."
+        },
+        {
+          "letra": "D",
+          "texto": "possuir veículo próprio."
+        },
+        {
+          "letra": "E",
+          "texto": "ter residência fixa há 5 anos no Município."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 140 do CTB exige que o candidato seja penalmente imputável (18 anos ou mais), saiba ler e escrever e possua documento de identidade (e CPF). O processo inclui exames de aptidão física e mental, avaliação psicológica, legislação e direção.",
+      "aula": {
+        "titulo": "Requisitos para habilitar-se (art. 140)",
+        "texto": "Para tirar a habilitação: **penalmente imputável** (18 anos), **saber ler e escrever** e ter **documento de identidade**. Depois vêm os **exames** (médico, psicológico, legislação e direção).",
+        "exemplos": [],
+        "macete": "18 anos, alfabetizado e com documento.",
+        "atencao": "Ter carro próprio não é requisito."
+      },
+      "dica": "A idade mínima é a da imputabilidade penal.",
+      "dicaBolso": "Habilitação: imputável, alfabetizado e com identidade.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 140 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, ao candidato aprovado nos exames de habilitação será conferida Permissão para Dirigir, com validade de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6 meses."
+        },
+        {
+          "letra": "B",
+          "texto": "1 (um) ano."
+        },
+        {
+          "letra": "C",
+          "texto": "2 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "5 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "10 anos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 148, § 2º, do CTB diz que ao candidato aprovado será conferida Permissão para Dirigir, com validade de um ano. O § 3º prevê a CNH definitiva ao término desse ano se o condutor não tiver cometido infração grave ou gravíssima nem for reincidente em infração média.",
+      "aula": {
+        "titulo": "Permissão para Dirigir (art. 148)",
+        "texto": "O aprovado recebe a **Permissão para Dirigir**, válida por **1 ano**. Recebe a **CNH definitiva** se, nesse ano, **não** cometer infração **grave** ou **gravíssima** nem for **reincidente em média**.",
+        "exemplos": [],
+        "macete": "Um ano de \"estágio\" no volante.",
+        "atencao": "Uma única infração grave no período impede a CNH definitiva."
+      },
+      "dica": "É um período de prova curto.",
+      "dicaBolso": "Permissão para Dirigir: válida por 1 ano.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 148, §§ 2º e 3º (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, a categoria de habilitação exigida para o condutor de veículo motorizado utilizado em transporte de carga, cujo peso bruto total exceda a 3.500 kg, é a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A."
+        },
+        {
+          "letra": "B",
+          "texto": "B."
+        },
+        {
+          "letra": "C",
+          "texto": "C."
+        },
+        {
+          "letra": "D",
+          "texto": "D, exclusivamente."
+        },
+        {
+          "letra": "E",
+          "texto": "ACC."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 143, III, do CTB define a categoria C para veículo de transporte de carga com peso bruto total acima de 3.500 kg. A categoria B vai até 3.500 kg; a D é para passageiros com mais de 8 lugares; a E, para combinações de veículos.",
+      "aula": {
+        "titulo": "Categoria C",
+        "texto": "**C**: veículo de **carga** acima de **3.500 kg** (caminhão). Também habilita para veículos da categoria B. Para trator de roda ou máquina autopropelida em via pública, o CTB exige, em regra, as categorias C, D ou E conforme o caso.",
+        "exemplos": [],
+        "macete": "C de Caminhão.",
+        "atencao": "A habilitação em categoria superior abrange as inferiores, nos termos do CTB."
+      },
+      "dica": "Lembre do macete da letra.",
+      "dicaBolso": "Carga acima de 3.500 kg: categoria C.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 143, III (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, a categoria D é exigida do condutor de veículo motorizado utilizado no transporte de passageiros cuja lotação exceda:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4 lugares, excluído o do motorista."
+        },
+        {
+          "letra": "B",
+          "texto": "8 (oito) lugares, excluído o do motorista."
+        },
+        {
+          "letra": "C",
+          "texto": "12 lugares, incluído o do motorista."
+        },
+        {
+          "letra": "D",
+          "texto": "20 lugares."
+        },
+        {
+          "letra": "E",
+          "texto": "40 lugares."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 143, IV, do CTB define a categoria D para veículo de transporte de passageiros com lotação acima de 8 lugares, excluído o do motorista (vans maiores, micro-ônibus e ônibus).",
+      "aula": {
+        "titulo": "Categoria D",
+        "texto": "**D**: transporte de **passageiros** com **mais de 8 lugares**, **sem contar o motorista** (micro-ônibus, ônibus, vans grandes). Para transporte **escolar**, o condutor precisa ainda de **curso especializado** e de outros requisitos do art. 138.",
+        "exemplos": [],
+        "macete": "D de \"Dezenas\" de passageiros.",
+        "atencao": "Até 8 lugares mais o motorista, a categoria B basta."
+      },
+      "dica": "A categoria B vai até 8 lugares.",
+      "dicaBolso": "Passageiros acima de 8 lugares: categoria D.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 138 e 143, IV (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, a habilitação na categoria E é exigida para:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "motocicletas."
+        },
+        {
+          "letra": "B",
+          "texto": "combinação de veículos em que a unidade tratora se enquadre nas categorias B, C ou D e cuja unidade acoplada, reboque, semirreboque, trailer ou articulada tenha 6.000 kg ou mais de peso bruto total, ou cuja lotação exceda a 8 lugares."
+        },
+        {
+          "letra": "C",
+          "texto": "carros de passeio com até 5 lugares."
+        },
+        {
+          "letra": "D",
+          "texto": "bicicletas elétricas."
+        },
+        {
+          "letra": "E",
+          "texto": "veículos de tração animal."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 143, V, do CTB define a categoria E para combinação de veículos em que a unidade tratora se enquadre nas categorias B, C ou D e a unidade acoplada tenha 6.000 kg ou mais de PBT, ou lotação acima de 8 lugares.",
+      "aula": {
+        "titulo": "Categoria E",
+        "texto": "**E**: **combinação de veículos** (carreta, bitrem, reboque pesado) em que a unidade **acoplada** tem **6.000 kg ou mais**, ou mais de 8 lugares.",
+        "exemplos": [],
+        "macete": "E de \"Engatado\": carreta.",
+        "atencao": "O limite da unidade acoplada é 6.000 kg."
+      },
+      "dica": "Pense em caminhão com carreta.",
+      "dicaBolso": "Categoria E: combinação com acoplado de 6.000 kg ou mais.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 143, V (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, as infrações de trânsito classificam-se em gravíssima, grave, média e leve, computando-se, respectivamente, no prontuário do infrator:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7, 5, 4 e 3 pontos."
+        },
+        {
+          "letra": "B",
+          "texto": "10, 7, 5 e 2 pontos."
+        },
+        {
+          "letra": "C",
+          "texto": "5, 4, 3 e 1 pontos."
+        },
+        {
+          "letra": "D",
+          "texto": "20, 10, 5 e 1 pontos."
+        },
+        {
+          "letra": "E",
+          "texto": "7, 6, 5 e 4 pontos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 259 do CTB atribui 7 pontos à gravíssima, 5 à grave, 4 à média e 3 à leve.",
+      "aula": {
+        "titulo": "Pontos por infração (art. 259)",
+        "texto": "**Gravíssima: 7**. **Grave: 5**. **Média: 4**. **Leve: 3**.",
+        "exemplos": [],
+        "macete": "7-5-4-3.",
+        "atencao": "A suspensão por pontos considera um período de 12 meses."
+      },
+      "dica": "A gravíssima vale 7.",
+      "dicaBolso": "Pontos: 7, 5, 4 e 3.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 259 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, com a redação da Lei nº 14.071/2020, a penalidade de suspensão do direito de dirigir será imposta quando o infrator atingir, no período de 12 meses, a contagem de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20 pontos, sempre."
+        },
+        {
+          "letra": "B",
+          "texto": "20 pontos, se constarem duas ou mais infrações gravíssimas; 30 pontos, se constar uma infração gravíssima; e 40 pontos, se não constar nenhuma infração gravíssima."
+        },
+        {
+          "letra": "C",
+          "texto": "50 pontos, em qualquer caso."
+        },
+        {
+          "letra": "D",
+          "texto": "10 pontos, se houver infração gravíssima."
+        },
+        {
+          "letra": "E",
+          "texto": "40 pontos, sempre."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 261, I, do CTB, com a redação da Lei 14.071/2020, prevê a suspensão com 20 pontos (duas ou mais gravíssimas), 30 pontos (uma gravíssima) ou 40 pontos (nenhuma gravíssima), no período de 12 meses. Para o condutor que exerce atividade remunerada, vale o limite de 40 pontos, independentemente da natureza das infrações.",
+      "aula": {
+        "titulo": "Suspensão por pontos (art. 261)",
+        "texto": "Em **12 meses**: **20 pontos** com 2 ou mais gravíssimas; **30** com 1 gravíssima; **40** sem gravíssima. Motorista profissional (**EAR**): **40 pontos**, em qualquer caso.",
+        "exemplos": [],
+        "macete": "20-30-40: menos gravíssimas, mais pontos permitidos.",
+        "atencao": "Algumas infrações suspendem a CNH diretamente, sem depender de pontos (como dirigir sob efeito de álcool)."
+      },
+      "dica": "O limite depende do número de gravíssimas.",
+      "dicaBolso": "Suspensão: 20, 30 ou 40 pontos em 12 meses.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 261, I e § 5º (Lei nº 14.071/2020) (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, avançar o sinal vermelho do semáforo ou o de parada obrigatória constitui infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve."
+        },
+        {
+          "letra": "B",
+          "texto": "média."
+        },
+        {
+          "letra": "C",
+          "texto": "grave."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima."
+        },
+        {
+          "letra": "E",
+          "texto": "não é infração se não houver acidente."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 208 do CTB classifica como gravíssima a conduta de avançar o sinal vermelho do semáforo ou o de parada obrigatória, exceto onde houver sinalização que permita a livre conversão à direita prevista no art. 44-A.",
+      "aula": {
+        "titulo": "Avançar o sinal (art. 208)",
+        "texto": "**Avançar o vermelho** ou a **parada obrigatória (PARE)**: **gravíssima**. Exceção: a **conversão livre à direita**, quando a sinalização permite.",
+        "exemplos": [],
+        "macete": "Vermelho ou PARE: gravíssima.",
+        "atencao": "A placa PARE tem o mesmo peso do sinal vermelho."
+      },
+      "dica": "É infração das mais graves.",
+      "dicaBolso": "Avançar sinal vermelho ou PARE: gravíssima.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 44-A e 208 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, dirigir o veículo segurando ou manuseando telefone celular constitui infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve."
+        },
+        {
+          "letra": "B",
+          "texto": "média."
+        },
+        {
+          "letra": "C",
+          "texto": "grave."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima."
+        },
+        {
+          "letra": "E",
+          "texto": "não é infração se o veículo estiver devagar."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 252, parágrafo único, do CTB classifica como gravíssima dirigir segurando ou manuseando telefone celular. Usar o celular de outra forma (como fone de ouvido) é infração média (art. 252, VI).",
+      "aula": {
+        "titulo": "Celular ao volante (art. 252)",
+        "texto": "**Segurar ou manusear o celular** dirigindo: **gravíssima**. Dirigir **utilizando** fones ou celular sem segurar: **média**. A regra vale também com o veículo parado no semáforo, em movimento na via.",
+        "exemplos": [],
+        "macete": "Celular na mão: gravíssima.",
+        "atencao": "Mesmo parado no congestionamento, o condutor continua dirigindo."
+      },
+      "dica": "A Lei 13.281/2016 endureceu essa infração.",
+      "dicaBolso": "Segurar ou manusear celular dirigindo: gravíssima.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 252, VI e parágrafo único (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, transitar em velocidade superior à máxima permitida em mais de 50% (cinquenta por cento) constitui infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve."
+        },
+        {
+          "letra": "B",
+          "texto": "média."
+        },
+        {
+          "letra": "C",
+          "texto": "grave."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima, com multa (três vezes) e suspensão do direito de dirigir."
+        },
+        {
+          "letra": "E",
+          "texto": "média, sem multa."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 218 do CTB prevê: até 20% acima, infração média; mais de 20% até 50%, grave; mais de 50%, gravíssima, com multa multiplicada por três e suspensão do direito de dirigir.",
+      "aula": {
+        "titulo": "Excesso de velocidade (art. 218)",
+        "texto": "**Até 20%** acima: **média**. **De 20% a 50%**: **grave**. **Mais de 50%**: **gravíssima**, multa **x3** e **suspensão** da CNH.",
+        "exemplos": [],
+        "macete": "20 e 50: as fronteiras do excesso.",
+        "atencao": "Em via de 60 km/h, passar de 90 km/h já é mais de 50%."
+      },
+      "dica": "Quanto maior o excesso, maior a gravidade.",
+      "dicaBolso": "Mais de 50% acima do limite: gravíssima x3 e suspensão.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 218 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, deixar o condutor ou passageiro de usar o cinto de segurança constitui infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve, com advertência."
+        },
+        {
+          "letra": "B",
+          "texto": "média."
+        },
+        {
+          "letra": "C",
+          "texto": "grave, com retenção do veículo até colocação do cinto pelo infrator."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima, com suspensão."
+        },
+        {
+          "letra": "E",
+          "texto": "não é infração para passageiros."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 167 do CTB classifica como grave deixar o condutor ou passageiro de usar o cinto de segurança, com medida administrativa de retenção do veículo até a colocação do cinto pelo infrator.",
+      "aula": {
+        "titulo": "Infração do cinto (art. 167)",
+        "texto": "Sem **cinto** (condutor ou passageiro): **grave**, com **retenção** do veículo até o cinto ser colocado.",
+        "exemplos": [],
+        "macete": "Sem cinto: grave.",
+        "atencao": "A multa é aplicada ao condutor, mesmo que o passageiro esteja sem cinto."
+      },
+      "dica": "Não é gravíssima nem leve.",
+      "dicaBolso": "Sem cinto: infração grave.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 167 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, dirigir veículo sem possuir Carteira Nacional de Habilitação, Permissão para Dirigir ou Autorização para Conduzir Ciclomotor constitui infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve."
+        },
+        {
+          "letra": "B",
+          "texto": "média."
+        },
+        {
+          "letra": "C",
+          "texto": "grave."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima, com multa (três vezes) e retenção do veículo até a apresentação de condutor habilitado."
+        },
+        {
+          "letra": "E",
+          "texto": "não é infração."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 162, I, do CTB classifica como gravíssima dirigir sem habilitação, com multa multiplicada por três e retenção do veículo até a apresentação de condutor habilitado. Se gerar perigo de dano, também é crime (art. 309).",
+      "aula": {
+        "titulo": "Dirigir sem habilitação (art. 162)",
+        "texto": "**Sem habilitação**: **gravíssima**, multa **x3**, **retenção** até chegar um condutor habilitado. Com **perigo de dano**: também é **crime** (art. 309).",
+        "exemplos": [],
+        "macete": "Sem CNH: gravíssima x3.",
+        "atencao": "Quem entrega o veículo a pessoa não habilitada também comete infração (art. 163) e crime (art. 310)."
+      },
+      "dica": "É uma das infrações mais graves.",
+      "dicaBolso": "Dirigir sem habilitação: gravíssima x3.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 162, I, 163, 309 e 310 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, conduzir motocicleta sem usar capacete de segurança constitui infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve."
+        },
+        {
+          "letra": "B",
+          "texto": "média."
+        },
+        {
+          "letra": "C",
+          "texto": "grave."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima, com suspensão do direito de dirigir e recolhimento do documento de habilitação."
+        },
+        {
+          "letra": "E",
+          "texto": "não é infração em vias rurais."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 244, I, do CTB classifica como gravíssima conduzir motocicleta, motoneta ou ciclomotor sem usar capacete de segurança, com suspensão do direito de dirigir e recolhimento do documento de habilitação. A mesma regra vale para o passageiro sem capacete (art. 244, II).",
+      "aula": {
+        "titulo": "Capacete (art. 244)",
+        "texto": "Moto **sem capacete** (condutor ou **passageiro**): **gravíssima**, **suspensão** do direito de dirigir e **recolhimento da CNH**.",
+        "exemplos": [],
+        "macete": "Sem capacete: gravíssima e suspensão.",
+        "atencao": "O capacete deve estar afivelado e ser certificado."
+      },
+      "dica": "A infração gera suspensão direta.",
+      "dicaBolso": "Moto sem capacete: gravíssima com suspensão.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 244, I e II (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, deixar de dar preferência de passagem a pedestre e a veículo não motorizado que se encontre na faixa a ele destinada constitui infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve."
+        },
+        {
+          "letra": "B",
+          "texto": "média."
+        },
+        {
+          "letra": "C",
+          "texto": "grave."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima."
+        },
+        {
+          "letra": "E",
+          "texto": "não é infração."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 214, I, do CTB classifica como gravíssima deixar de dar preferência de passagem a pedestre e a veículo não motorizado que se encontre na faixa a ele destinada.",
+      "aula": {
+        "titulo": "Pedestre na faixa (art. 214)",
+        "texto": "Não dar preferência ao **pedestre** ou ao **ciclista** **na faixa**: **gravíssima**. Se o pedestre não terminou a travessia quando o sinal abriu, também é infração não aguardá-lo.",
+        "exemplos": [],
+        "macete": "Pedestre na faixa: gravíssima não parar.",
+        "atencao": "Pedestres com deficiência e crianças merecem atenção redobrada."
+      },
+      "dica": "O CTB protege fortemente o pedestre.",
+      "dicaBolso": "Não respeitar pedestre na faixa: gravíssima.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 214 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, transitar pela contramão de direção em vias com sinalização de regulamentação de sentido único de circulação constitui infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve."
+        },
+        {
+          "letra": "B",
+          "texto": "média."
+        },
+        {
+          "letra": "C",
+          "texto": "grave."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima."
+        },
+        {
+          "letra": "E",
+          "texto": "não é infração se for por pouco tempo."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 186 do CTB prevê: transitar pela contramão em vias com duplo sentido de circulação, exceto para ultrapassar e pelo tempo necessário, é infração grave (inciso I); em vias com sentido único sinalizado, é gravíssima (inciso II).",
+      "aula": {
+        "titulo": "Contramão (art. 186)",
+        "texto": "Contramão em via de **mão dupla** (fora da ultrapassagem): **grave**. Contramão em via de **mão única**: **gravíssima**.",
+        "exemplos": [],
+        "macete": "Mão única na contramão: gravíssima.",
+        "atencao": "Ultrapassar usando a contramão em local proibido é outra infração gravíssima."
+      },
+      "dica": "A via de mão única é a mais perigosa para a contramão.",
+      "dicaBolso": "Contramão em via de mão única: gravíssima.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 186 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, recusar-se a ser submetido a teste, exame clínico, perícia ou outro procedimento que permita certificar influência de álcool ou outra substância psicoativa constitui:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "direito do condutor, sem qualquer consequência."
+        },
+        {
+          "letra": "B",
+          "texto": "infração gravíssima, com as mesmas penalidades da infração de dirigir sob influência de álcool (multa dez vezes e suspensão do direito de dirigir por 12 meses)."
+        },
+        {
+          "letra": "C",
+          "texto": "infração leve."
+        },
+        {
+          "letra": "D",
+          "texto": "crime de desobediência, apenas."
+        },
+        {
+          "letra": "E",
+          "texto": "infração média, com advertência."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 165-A do CTB, incluído pela Lei 13.281/2016, pune a recusa ao teste com as mesmas penalidades do art. 165: gravíssima, multa multiplicada por dez e suspensão do direito de dirigir por 12 meses, com recolhimento do documento de habilitação e retenção do veículo.",
+      "aula": {
+        "titulo": "Recusa ao bafômetro (art. 165-A)",
+        "texto": "**Recusar o bafômetro** ou outro exame: **gravíssima**, multa **x10**, **suspensão por 12 meses**. As **mesmas penalidades** de dirigir alcoolizado.",
+        "exemplos": [],
+        "macete": "Recusou o teste: mesmas penas do álcool.",
+        "atencao": "A recusa não impede que o crime seja provado por outros meios (vídeo, testemunhas, sinais)."
+      },
+      "dica": "A lei equiparou a recusa à embriaguez, na esfera administrativa.",
+      "dicaBolso": "Recusar o bafômetro: gravíssima x10 e suspensão de 12 meses.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 165 e 165-A (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, conduzir o veículo que não esteja registrado e devidamente licenciado constitui infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve."
+        },
+        {
+          "letra": "B",
+          "texto": "média."
+        },
+        {
+          "letra": "C",
+          "texto": "grave."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima, com remoção do veículo."
+        },
+        {
+          "letra": "E",
+          "texto": "não é infração."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 230, V, do CTB classifica como gravíssima conduzir veículo que não esteja registrado e devidamente licenciado, com medida administrativa de remoção do veículo.",
+      "aula": {
+        "titulo": "Veículo não licenciado (art. 230, V)",
+        "texto": "Veículo **sem licenciamento** em dia: **gravíssima**, com **remoção** do veículo. O licenciamento é **anual** (art. 130).",
+        "exemplos": [],
+        "macete": "Licenciamento atrasado: gravíssima e guincho.",
+        "atencao": "Não confunda: estar sem o documento no bolso (licenciado em dia) é infração leve."
+      },
+      "dica": "O veículo pode ser removido.",
+      "dicaBolso": "Veículo não licenciado: gravíssima com remoção.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 130 e 230, V (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, são penalidades aplicáveis às infrações de trânsito:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "advertência por escrito; multa; suspensão do direito de dirigir; cassação do documento de habilitação; cassação da Permissão para Dirigir; frequência obrigatória em curso de reciclagem."
+        },
+        {
+          "letra": "B",
+          "texto": "prisão simples e detenção."
+        },
+        {
+          "letra": "C",
+          "texto": "retenção e remoção do veículo, apenas."
+        },
+        {
+          "letra": "D",
+          "texto": "apreensão da CNH por tempo indeterminado e multa."
+        },
+        {
+          "letra": "E",
+          "texto": "prestação de serviços à comunidade."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 256 do CTB lista as penalidades: advertência por escrito, multa, suspensão do direito de dirigir, cassação do documento de habilitação, cassação da Permissão para Dirigir e frequência obrigatória em curso de reciclagem. Retenção e remoção são medidas administrativas (art. 269).",
+      "aula": {
+        "titulo": "Penalidades (art. 256)",
+        "texto": "**Penalidades**: advertência, multa, suspensão, cassação da CNH, cassação da Permissão, curso de reciclagem. **Medidas administrativas** (art. 269): retenção, remoção, recolhimento de documentos, teste de alcoolemia e outras.",
+        "exemplos": [],
+        "macete": "Penalidade pune; medida administrativa resolve na hora.",
+        "atencao": "A apreensão do veículo foi revogada como penalidade pela Lei 13.281/2016."
+      },
+      "dica": "Procure a lista completa do art. 256.",
+      "dicaBolso": "Penalidades: advertência, multa, suspensão, cassações e reciclagem.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 256 e 269 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, são medidas administrativas que podem ser adotadas pela autoridade de trânsito e seus agentes, EXCETO:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "retenção do veículo."
+        },
+        {
+          "letra": "B",
+          "texto": "remoção do veículo."
+        },
+        {
+          "letra": "C",
+          "texto": "recolhimento do documento de habilitação."
+        },
+        {
+          "letra": "D",
+          "texto": "realização de teste de dosagem de alcoolemia."
+        },
+        {
+          "letra": "E",
+          "texto": "cassação da Carteira Nacional de Habilitação."
+        }
+      ],
+      "gabarito": "E",
+      "explicacao": "O art. 269 do CTB lista as medidas administrativas, como retenção, remoção, recolhimento do documento de habilitação e do licenciamento, transbordo do excesso de carga e realização de teste de alcoolemia. A cassação da CNH é penalidade (art. 256, V), aplicada após processo administrativo.",
+      "aula": {
+        "titulo": "Medidas administrativas (art. 269)",
+        "texto": "**Medidas administrativas**: **retenção**, **remoção**, **recolhimento** da CNH e do CRLV, **transbordo** do excesso de carga, **teste de alcoolemia**, entre outras. São **imediatas** e visam a **segurança**.",
+        "exemplos": [],
+        "macete": "Medida administrativa age na hora; penalidade vem depois.",
+        "atencao": "A cassação depende de processo administrativo com direito de defesa."
+      },
+      "dica": "Procure a que é penalidade.",
+      "dicaBolso": "Cassação da CNH é penalidade, não medida administrativa.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 256 e 269 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, o Certificado de Registro de Veículo (CRV) deverá ser expedido novamente quando, entre outras hipóteses:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o veículo for lavado."
+        },
+        {
+          "letra": "B",
+          "texto": "for transferida a propriedade do veículo, ou o proprietário mudar o Município de domicílio ou residência, ou for alterada qualquer característica do veículo, ou houver mudança de categoria."
+        },
+        {
+          "letra": "C",
+          "texto": "o veículo trocar de pneus."
+        },
+        {
+          "letra": "D",
+          "texto": "o proprietário trocar de emprego."
+        },
+        {
+          "letra": "E",
+          "texto": "o veículo fizer revisão."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 123 do CTB exige novo CRV quando: for transferida a propriedade; o proprietário mudar o Município de domicílio ou residência; for alterada qualquer característica do veículo; houver mudança de categoria. Na transferência de propriedade, o novo proprietário tem 30 dias para adotar as providências (§ 1º).",
+      "aula": {
+        "titulo": "Novo CRV (art. 123)",
+        "texto": "Novo **CRV** quando: **venda** (transferência), **mudança de Município**, **alteração de característica** e **mudança de categoria**. Na venda, o comprador tem **30 dias** para transferir.",
+        "exemplos": [],
+        "macete": "Vendeu, mudou de cidade, alterou ou mudou de categoria: novo CRV.",
+        "atencao": "Deixar de transferir no prazo é infração grave (art. 233)."
+      },
+      "dica": "São mudanças de dono, endereço ou do próprio veículo.",
+      "dicaBolso": "Novo CRV: transferência, mudança de Município, alteração ou categoria.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 123 e 233 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, praticar lesão corporal culposa na direção de veículo automotor é crime punido com:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "detenção, de 6 (seis) meses a 2 (dois) anos, e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir veículo automotor."
+        },
+        {
+          "letra": "B",
+          "texto": "reclusão, de 5 a 8 anos."
+        },
+        {
+          "letra": "C",
+          "texto": "multa, apenas."
+        },
+        {
+          "letra": "D",
+          "texto": "detenção, de 2 a 4 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "reclusão, de 1 a 5 anos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 303 do CTB pune a lesão corporal culposa na direção com detenção de 6 meses a 2 anos e suspensão ou proibição de obter a permissão ou habilitação. Se o condutor estava sob efeito de álcool e a lesão for grave ou gravíssima, a pena é de reclusão de 2 a 5 anos (§ 2º).",
+      "aula": {
+        "titulo": "Lesão culposa no trânsito (art. 303)",
+        "texto": "**Lesão corporal culposa** na direção: **detenção de 6 meses a 2 anos** + suspensão ou proibição da habilitação. Com **álcool** e lesão **grave ou gravíssima**: **reclusão de 2 a 5 anos**.",
+        "exemplos": [],
+        "macete": "Lesão culposa no trânsito: 6 meses a 2 anos.",
+        "atencao": "O homicídio culposo no trânsito tem pena de 2 a 4 anos."
+      },
+      "dica": "É menor que a do homicídio culposo.",
+      "dicaBolso": "Lesão culposa no trânsito: detenção de 6 meses a 2 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 303 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, participar, na direção de veículo automotor, em via pública, de corrida, disputa ou competição automobilística não autorizada pela autoridade competente, gerando situação de risco à incolumidade pública ou privada, constitui crime com pena de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "detenção, de 6 (seis) meses a 3 (três) anos, multa e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir veículo automotor."
+        },
+        {
+          "letra": "B",
+          "texto": "multa, apenas."
+        },
+        {
+          "letra": "C",
+          "texto": "reclusão, de 12 a 30 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "advertência por escrito."
+        },
+        {
+          "letra": "E",
+          "texto": "detenção, de 15 dias a 1 mês."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 308 do CTB tipifica o \"racha\": participar de corrida, disputa ou competição não autorizada, gerando risco, com detenção de 6 meses a 3 anos, multa e suspensão ou proibição da habilitação. Se resultar lesão grave, a pena é de reclusão de 3 a 6 anos; se resultar morte, reclusão de 5 a 10 anos.",
+      "aula": {
+        "titulo": "Racha (art. 308)",
+        "texto": "**Racha** em via pública com **risco**: **detenção de 6 meses a 3 anos**, multa e suspensão. Com **lesão grave**: **reclusão de 3 a 6 anos**. Com **morte**: **reclusão de 5 a 10 anos**.",
+        "exemplos": [],
+        "macete": "Racha: 6 meses a 3 anos; com morte, 5 a 10.",
+        "atencao": "Também é infração gravíssima, com multa x10 e suspensão (art. 173)."
+      },
+      "dica": "A pena-base é igual à da embriaguez ao volante.",
+      "dicaBolso": "Racha: detenção de 6 meses a 3 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 173 e 308 (planalto.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, afastar-se o condutor do veículo do local do acidente, para fugir à responsabilidade penal ou civil que lhe possa ser atribuída, constitui crime com pena de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "detenção, de 6 (seis) meses a 1 (um) ano, ou multa."
+        },
+        {
+          "letra": "B",
+          "texto": "reclusão, de 2 a 4 anos."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas multa administrativa."
+        },
+        {
+          "letra": "D",
+          "texto": "reclusão, de 5 a 8 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "não é crime."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 305 do CTB pune o condutor que se afasta do local do acidente para fugir à responsabilidade penal ou civil, com detenção de 6 meses a 1 ano, ou multa. O STF reconheceu a constitucionalidade desse crime (RE 971.959, Tema 907).",
+      "aula": {
+        "titulo": "Fuga do local do acidente (art. 305)",
+        "texto": "**Fugir** do local do acidente para **escapar da responsabilidade**: **detenção de 6 meses a 1 ano**, ou multa. O **STF** declarou o crime **constitucional**.",
+        "exemplos": [],
+        "macete": "Bateu e fugiu: art. 305.",
+        "atencao": "Deixar de prestar socorro é crime diferente (art. 304)."
+      },
+      "dica": "É crime de menor potencial ofensivo.",
+      "dicaBolso": "Fugir do local do acidente: detenção de 6 meses a 1 ano.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 305; STF, RE 971.959 (planalto.gov.br; stf.jus.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, permitir, confiar ou entregar a direção de veículo automotor a pessoa não habilitada, com habilitação cassada ou com o direito de dirigir suspenso, ou, ainda, a quem, por seu estado de saúde, física ou mental, ou por embriaguez, não esteja em condições de conduzi-lo com segurança, constitui:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "conduta permitida se o dono estiver no veículo."
+        },
+        {
+          "letra": "B",
+          "texto": "crime, com pena de detenção de 6 (seis) meses a 1 (um) ano, ou multa."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas infração leve."
+        },
+        {
+          "letra": "D",
+          "texto": "crime de homicídio culposo."
+        },
+        {
+          "letra": "E",
+          "texto": "crime com pena de reclusão de 4 a 8 anos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 310 do CTB tipifica essa conduta, com detenção de 6 meses a 1 ano, ou multa. Na esfera administrativa, entregar o veículo a pessoa não habilitada é infração gravíssima (art. 163).",
+      "aula": {
+        "titulo": "Entregar a direção (art. 310)",
+        "texto": "Entregar o volante a quem **não é habilitado**, está com a CNH **suspensa ou cassada**, ou **não tem condições** (doença, embriaguez): **crime**, com **detenção de 6 meses a 1 ano**, ou multa.",
+        "exemplos": [],
+        "macete": "Emprestou o carro a quem não pode dirigir: crime.",
+        "atencao": "O crime não exige que ocorra acidente."
+      },
+      "dica": "Quem entrega também responde.",
+      "dicaBolso": "Entregar a direção a quem não pode dirigir: crime (art. 310).",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 163 e 310 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, trafegar em velocidade incompatível com a segurança nas proximidades de escolas, hospitais, estações de embarque e desembarque de passageiros, logradouros estreitos, ou onde haja grande movimentação ou concentração de pessoas, gerando perigo de dano, constitui:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "crime, com pena de detenção de 6 (seis) meses a 1 (um) ano, ou multa."
+        },
+        {
+          "letra": "B",
+          "texto": "conduta lícita, se dentro do limite da placa."
+        },
+        {
+          "letra": "C",
+          "texto": "infração leve, sem crime."
+        },
+        {
+          "letra": "D",
+          "texto": "crime de homicídio doloso."
+        },
+        {
+          "letra": "E",
+          "texto": "crime com pena de reclusão de 8 a 15 anos."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 311 do CTB tipifica trafegar em velocidade incompatível com a segurança perto de escolas, hospitais, estações de embarque, logradouros estreitos ou locais com grande movimentação de pessoas, gerando perigo de dano, com detenção de 6 meses a 1 ano, ou multa.",
+      "aula": {
+        "titulo": "Velocidade perigosa perto de escolas (art. 311)",
+        "texto": "Velocidade **incompatível com a segurança** perto de **escolas, hospitais, terminais** ou **aglomerações**, **gerando perigo**: **crime**, detenção de **6 meses a 1 ano**, ou multa.",
+        "exemplos": [],
+        "macete": "Escola e hospital: devagar, ou é crime.",
+        "atencao": "Mesmo abaixo do limite da placa, a velocidade pode ser incompatível com o local."
+      },
+      "dica": "O crime depende do perigo gerado no local.",
+      "dicaBolso": "Velocidade perigosa perto de escola: crime (art. 311).",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 311 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, estacionar o veículo em vagas reservadas às pessoas com deficiência ou idosos, sem credencial que comprove tal condição, constitui infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve."
+        },
+        {
+          "letra": "B",
+          "texto": "média."
+        },
+        {
+          "letra": "C",
+          "texto": "grave."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima."
+        },
+        {
+          "letra": "E",
+          "texto": "não é infração."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 181, XX, do CTB, com a redação da Lei 13.281/2016, classifica como gravíssima estacionar em vagas reservadas às pessoas com deficiência ou idosos sem a credencial, com remoção do veículo.",
+      "aula": {
+        "titulo": "Vaga reservada (art. 181, XX)",
+        "texto": "Estacionar em **vaga de pessoa com deficiência ou idoso** **sem credencial**: **gravíssima**, com **remoção** do veículo.",
+        "exemplos": [],
+        "macete": "Vaga especial sem credencial: gravíssima.",
+        "atencao": "A credencial deve estar exposta no veículo."
+      },
+      "dica": "Desde 2016 a infração é gravíssima.",
+      "dicaBolso": "Vaga de idoso ou PcD sem credencial: gravíssima.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 181, XX (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, deixar de indicar com antecedência, mediante gesto regulamentar de braço ou luz indicadora de direção do veículo, o início da marcha, a realização da manobra de parar o veículo, a mudança de direção ou de faixa de circulação constitui infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve."
+        },
+        {
+          "letra": "B",
+          "texto": "média."
+        },
+        {
+          "letra": "C",
+          "texto": "grave."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima."
+        },
+        {
+          "letra": "E",
+          "texto": "não é infração."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 196 do CTB classifica como grave deixar de indicar com antecedência, por gesto de braço ou seta, o início da marcha, a parada, a mudança de direção ou de faixa.",
+      "aula": {
+        "titulo": "Não sinalizar a manobra (art. 196)",
+        "texto": "Não usar **seta** (ou gesto) para **sair, parar, virar ou mudar de faixa**: **grave**.",
+        "exemplos": [],
+        "macete": "Esqueceu a seta: grave.",
+        "atencao": "A seta deve ser ligada com antecedência, e não durante a manobra."
+      },
+      "dica": "Não é a mais leve.",
+      "dicaBolso": "Não sinalizar manobra: infração grave.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 196 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, o condutor que se envolver em acidente sem vítima, em que haja apenas danos materiais, deverá:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "manter o veículo no local até a chegada da perícia, em qualquer caso."
+        },
+        {
+          "letra": "B",
+          "texto": "adotar providências para remover o veículo do local, quando necessária tal medida para assegurar a segurança e a fluidez do trânsito."
+        },
+        {
+          "letra": "C",
+          "texto": "abandonar o veículo na via."
+        },
+        {
+          "letra": "D",
+          "texto": "discutir com o outro condutor até a chegada da polícia."
+        },
+        {
+          "letra": "E",
+          "texto": "lavar a pista."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 178 do CTB classifica como infração média deixar o condutor envolvido em acidente sem vítima de adotar providências para remover o veículo do local, quando necessária para assegurar a segurança e a fluidez do trânsito.",
+      "aula": {
+        "titulo": "Acidente sem vítima (art. 178)",
+        "texto": "Acidente **só com danos materiais**: **remova o veículo** se isso for necessário para a **segurança e a fluidez** do trânsito. Deixar de remover é **infração média**. Registre o acidente com fotos antes de retirar os veículos.",
+        "exemplos": [],
+        "macete": "Sem vítima? Tire o carro da pista.",
+        "atencao": "Havendo vítima, a regra é outra: prestar socorro e preservar o local."
+      },
+      "dica": "A lei quer evitar novos acidentes e congestionamento.",
+      "dicaBolso": "Acidente sem vítima: remover o veículo, se necessário.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 178 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, o exame de aptidão física e mental será preliminar e renovável a cada 10 (dez) anos para condutores com idade inferior a:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "40 anos."
+        },
+        {
+          "letra": "B",
+          "texto": "50 (cinquenta) anos."
+        },
+        {
+          "letra": "C",
+          "texto": "60 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "65 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "70 anos."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 147, § 2º, do CTB (Lei 14.071/2020) prevê renovação a cada 10 anos para condutores com menos de 50 anos, a cada 5 anos para os de 50 a 69 anos e a cada 3 anos para os de 70 anos ou mais.",
+      "aula": {
+        "titulo": "Renovação da CNH",
+        "texto": "Renovação do exame médico: **menos de 50 anos: 10 anos**; **50 a 69: 5 anos**; **70 ou mais: 3 anos**.",
+        "exemplos": [],
+        "macete": "10, 5 e 3 anos.",
+        "atencao": "O motorista profissional que exerce atividade remunerada faz também exame toxicológico periódico (art. 148-A), nas categorias C, D e E."
+      },
+      "dica": "O primeiro limite de idade é 50 anos.",
+      "dicaBolso": "Menos de 50 anos: renova a cada 10 anos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 147, § 2º (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, os condutores das categorias C, D e E deverão submeter-se a exames toxicológicos para a habilitação e a renovação da Carteira Nacional de Habilitação. Esses exames buscam detectar:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "consumo de álcool nas últimas 24 horas."
+        },
+        {
+          "letra": "B",
+          "texto": "consumo de substâncias psicoativas que comprometam a capacidade de direção, com janela de detecção mínima de 90 (noventa) dias."
+        },
+        {
+          "letra": "C",
+          "texto": "doenças infecciosas."
+        },
+        {
+          "letra": "D",
+          "texto": "problemas de visão."
+        },
+        {
+          "letra": "E",
+          "texto": "tipo sanguíneo."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 148-A do CTB exige dos condutores das categorias C, D e E exame toxicológico para a habilitação e a renovação, com janela de detecção mínima de 90 dias, para substâncias psicoativas que comprometam a capacidade de direção.",
+      "aula": {
+        "titulo": "Exame toxicológico (art. 148-A)",
+        "texto": "Categorias **C, D e E**: **exame toxicológico** na habilitação e na renovação, com **janela de 90 dias**. Os condutores com menos de 70 anos fazem também o exame periódico a cada 2 anos e 6 meses.",
+        "exemplos": [],
+        "macete": "Caminhão e ônibus: toxicológico de 90 dias.",
+        "atencao": "O exame não detecta o álcool consumido no dia, e sim drogas psicoativas em período longo."
+      },
+      "dica": "A janela é de três meses.",
+      "dicaBolso": "C, D e E: exame toxicológico com janela de 90 dias.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 148-A (planalto.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, parar o veículo sobre a faixa de pedestres na mudança de sinal luminoso constitui infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve."
+        },
+        {
+          "letra": "B",
+          "texto": "média."
+        },
+        {
+          "letra": "C",
+          "texto": "grave."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima."
+        },
+        {
+          "letra": "E",
+          "texto": "não é infração."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 183 do CTB classifica como média parar o veículo sobre a faixa de pedestres na mudança de sinal luminoso.",
+      "aula": {
+        "titulo": "Parar sobre a faixa (art. 183)",
+        "texto": "Parar **sobre a faixa de pedestres** quando o **sinal muda**: **infração média**. O condutor deve parar **antes** da faixa.",
+        "exemplos": [],
+        "macete": "A faixa é do pedestre, até no sinal vermelho.",
+        "atencao": "Não entre no cruzamento se for ficar parado nele."
+      },
+      "dica": "É uma infração intermediária.",
+      "dicaBolso": "Parar sobre a faixa na mudança de sinal: média.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 183 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, atirar do veículo ou abandonar na via objetos ou substâncias constitui infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve."
+        },
+        {
+          "letra": "B",
+          "texto": "média."
+        },
+        {
+          "letra": "C",
+          "texto": "grave."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima."
+        },
+        {
+          "letra": "E",
+          "texto": "não é infração."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 172 do CTB classifica como média atirar do veículo ou abandonar na via objetos ou substâncias.",
+      "aula": {
+        "titulo": "Lixo pela janela (art. 172)",
+        "texto": "**Jogar** objetos ou substâncias do veículo ou **abandoná-los** na via: **infração média**. Além de sujar, o objeto pode causar acidente.",
+        "exemplos": [],
+        "macete": "Lixo pela janela: média.",
+        "atencao": "Pode também configurar infração ambiental."
+      },
+      "dica": "É uma infração intermediária.",
+      "dicaBolso": "Jogar objeto do veículo na via: média.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 172 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, o condutor que violar a suspensão ou a proibição de se obter a permissão ou a habilitação para dirigir veículo automotor imposta com fundamento no Código comete:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apenas infração leve."
+        },
+        {
+          "letra": "B",
+          "texto": "crime, com pena de detenção de 6 (seis) meses a 1 (um) ano e multa, com nova imposição adicional de idêntico prazo de suspensão ou de proibição."
+        },
+        {
+          "letra": "C",
+          "texto": "nenhuma infração, se não houver acidente."
+        },
+        {
+          "letra": "D",
+          "texto": "crime com pena de reclusão de 12 a 30 anos."
+        },
+        {
+          "letra": "E",
+          "texto": "infração média com advertência."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 307 do CTB pune quem viola a suspensão ou a proibição de obter permissão ou habilitação, com detenção de 6 meses a 1 ano e multa, com nova imposição adicional de idêntico prazo de suspensão ou proibição.",
+      "aula": {
+        "titulo": "Violar a suspensão (art. 307)",
+        "texto": "Dirigir com a CNH **suspensa** ou com **proibição** judicial: **crime**, detenção de **6 meses a 1 ano** e multa, **mais** o mesmo prazo de suspensão.",
+        "exemplos": [],
+        "macete": "Suspenso e dirigindo: crime e mais suspensão.",
+        "atencao": "Dirigir com a CNH suspensa também leva à cassação da habilitação (art. 263, I)."
+      },
+      "dica": "A pena dobra o tempo de afastamento do volante.",
+      "dicaBolso": "Dirigir com suspensão: crime do art. 307.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 263, I, e 307 (planalto.gov.br).",
+      "dificuldade": 3
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, a cassação do documento de habilitação dar-se-á, entre outras hipóteses:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "quando, suspenso o direito de dirigir, o infrator conduzir qualquer veículo."
+        },
+        {
+          "letra": "B",
+          "texto": "quando o condutor cometer infração leve."
+        },
+        {
+          "letra": "C",
+          "texto": "quando o veículo estiver sujo."
+        },
+        {
+          "letra": "D",
+          "texto": "quando o condutor mudar de endereço."
+        },
+        {
+          "letra": "E",
+          "texto": "a cada renovação do exame médico."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 263 do CTB prevê a cassação: I - quando, suspenso o direito de dirigir, o infrator conduzir qualquer veículo; II - na reincidência, em 12 meses, de certas infrações (como as dos arts. 162, III, 163, 164, 165, 173, 174 e 175); III - quando condenado judicialmente por delito de trânsito. Decorridos 2 anos, o infrator pode requerer a reabilitação.",
+      "aula": {
+        "titulo": "Cassação da CNH (art. 263)",
+        "texto": "Cassação: **dirigir suspenso**; **reincidência** em 12 meses em infrações específicas (álcool, racha, entregar veículo a não habilitado...); **condenação por crime de trânsito**. Após **2 anos**, pode pedir a **reabilitação**, refazendo os exames.",
+        "exemplos": [],
+        "macete": "Suspenso e dirigindo: cassação.",
+        "atencao": "A reabilitação exige novos exames de habilitação."
+      },
+      "dica": "Pense na desobediência à suspensão.",
+      "dicaBolso": "Dirigir com CNH suspensa leva à cassação.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 263 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, transpor, sem autorização, bloqueio viário policial constitui infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve."
+        },
+        {
+          "letra": "B",
+          "texto": "média."
+        },
+        {
+          "letra": "C",
+          "texto": "grave."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima."
+        },
+        {
+          "letra": "E",
+          "texto": "não é infração."
+        }
+      ],
+      "gabarito": "D",
+      "explicacao": "O art. 210 do CTB classifica como gravíssima transpor, sem autorização, bloqueio viário policial, com suspensão do direito de dirigir e remoção do veículo.",
+      "aula": {
+        "titulo": "Bloqueio policial (art. 210)",
+        "texto": "**Furar bloqueio policial**: **gravíssima**, **suspensão** da CNH e **remoção** do veículo. Desobedecer às **ordens do agente** de trânsito é infração **grave** (art. 195).",
+        "exemplos": [],
+        "macete": "Furou bloqueio: gravíssima e suspensão.",
+        "atencao": "Não confunda com desobedecer a ordem do agente (grave)."
+      },
+      "dica": "É mais grave que desobedecer a um gesto do agente.",
+      "dicaBolso": "Furar bloqueio policial: gravíssima.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 195 e 210 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, ao condutor que, nos casos de acidentes de trânsito de que resulte vítima, prestar pronto e integral socorro àquela:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "será aplicada pena em dobro."
+        },
+        {
+          "letra": "B",
+          "texto": "não se imporá a prisão em flagrante, nem se exigirá fiança."
+        },
+        {
+          "letra": "C",
+          "texto": "será cassada a habilitação."
+        },
+        {
+          "letra": "D",
+          "texto": "será aplicada multa gravíssima."
+        },
+        {
+          "letra": "E",
+          "texto": "não se aplica qualquer benefício."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 301 do CTB diz que ao condutor que prestar pronto e integral socorro à vítima não se imporá a prisão em flagrante, nem se exigirá fiança.",
+      "aula": {
+        "titulo": "Socorro e flagrante (art. 301)",
+        "texto": "Quem **socorre** a vítima, de forma **pronta e integral**, **não é preso em flagrante** e **não paga fiança**. A regra estimula o socorro.",
+        "exemplos": [],
+        "macete": "Socorreu: sem flagrante.",
+        "atencao": "O condutor ainda responde ao processo pelo crime culposo, se houver."
+      },
+      "dica": "A lei premia quem socorre.",
+      "dicaBolso": "Socorro à vítima afasta flagrante e fiança.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 301 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Conforme o Código de Trânsito Brasileiro, conduzir veículo com o som em volume ou frequência que não sejam autorizados pelo Contran constitui infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve."
+        },
+        {
+          "letra": "B",
+          "texto": "média."
+        },
+        {
+          "letra": "C",
+          "texto": "grave."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima."
+        },
+        {
+          "letra": "E",
+          "texto": "não é infração."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 228 do CTB classifica como grave usar no veículo equipamento com som em volume ou frequência não autorizados pelo Contran, com retenção do veículo para regularização.",
+      "aula": {
+        "titulo": "Som alto (art. 228)",
+        "texto": "**Som** em volume ou frequência **acima do permitido** pelo Contran: **grave**, com **retenção** do veículo. O barulho é poluição sonora e atrapalha a percepção de sirenes e buzinas.",
+        "exemplos": [],
+        "macete": "Som alto no carro: grave.",
+        "atencao": "Usar alarme ou aparelho que perturbe o sossego público é infração média (art. 229)."
+      },
+      "dica": "É mais grave que buzinar à noite.",
+      "dicaBolso": "Som acima do permitido: infração grave.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 228 e 229 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, deixar de guardar distância de segurança lateral e frontal entre o seu veículo e os demais, bem como em relação ao bordo da pista, considerando-se, no momento, a velocidade, as condições climáticas do local da circulação e do veículo, constitui infração:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "leve."
+        },
+        {
+          "letra": "B",
+          "texto": "média."
+        },
+        {
+          "letra": "C",
+          "texto": "grave."
+        },
+        {
+          "letra": "D",
+          "texto": "gravíssima."
+        },
+        {
+          "letra": "E",
+          "texto": "não é infração."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "O art. 192 do CTB classifica como grave deixar de guardar distância de segurança lateral e frontal, considerando a velocidade, as condições climáticas do local da circulação e do veículo.",
+      "aula": {
+        "titulo": "Distância de segurança (art. 192)",
+        "texto": "Andar **colado** no veículo da frente ou ao lado: **infração grave**. A distância depende da velocidade, do clima, da via e do veículo.",
+        "exemplos": [],
+        "macete": "Colou na traseira: grave.",
+        "atencao": "A falta de distância é causa comum de colisão traseira."
+      },
+      "dica": "É infração grave.",
+      "dicaBolso": "Não guardar distância de segurança: grave.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 192 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "De acordo com o Código de Trânsito Brasileiro, o veículo de transporte de escolares somente poderá circular nas vias com autorização emitida pelo órgão ou entidade executivos de trânsito dos Estados e do Distrito Federal. Entre os requisitos para o condutor de veículo de transporte escolar está:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ter idade superior a 21 (vinte e um) anos."
+        },
+        {
+          "letra": "B",
+          "texto": "ter idade mínima de 18 anos e categoria B."
+        },
+        {
+          "letra": "C",
+          "texto": "ser proprietário do veículo."
+        },
+        {
+          "letra": "D",
+          "texto": "ter curso superior."
+        },
+        {
+          "letra": "E",
+          "texto": "residir no mesmo bairro da escola."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O art. 138 do CTB exige do condutor de transporte escolar, entre outros requisitos: idade superior a 21 anos; habilitação na categoria D; limite de infrações nos últimos 12 meses, conforme o próprio artigo; e aprovação em curso especializado.",
+      "aula": {
+        "titulo": "Condutor de escolares (art. 138)",
+        "texto": "Condutor de **transporte escolar**: **mais de 21 anos**, **categoria D**, **histórico de infrações** dentro do limite do art. 138 nos últimos **12 meses** e **curso especializado**.",
+        "exemplos": [],
+        "macete": "Escolar: 21 anos, categoria D e curso.",
+        "atencao": "O veículo também precisa de autorização do órgão estadual de trânsito e de vistoria."
+      },
+      "dica": "A idade mínima é maior que a da habilitação comum.",
+      "dicaBolso": "Transporte escolar: condutor com mais de 21 anos e categoria D.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), arts. 136 e 138 (planalto.gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Segundo o Código de Trânsito Brasileiro, a penalidade de advertência por escrito será imposta à infração de natureza leve ou média, passível de ser punida com multa, caso o infrator:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "seja reincidente na mesma infração."
+        },
+        {
+          "letra": "B",
+          "texto": "não tenha cometido nenhuma outra infração nos últimos 12 (doze) meses."
+        },
+        {
+          "letra": "C",
+          "texto": "tenha mais de 70 anos."
+        },
+        {
+          "letra": "D",
+          "texto": "seja motorista profissional, sempre."
+        },
+        {
+          "letra": "E",
+          "texto": "pague a multa em dobro."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 267 do CTB, com a redação da Lei 14.071/2020, determina a advertência por escrito à infração leve ou média, passível de multa, se o infrator não tiver cometido nenhuma outra infração nos últimos 12 meses.",
+      "aula": {
+        "titulo": "Advertência por escrito (art. 267)",
+        "texto": "Infração **leve ou média**, e **nenhuma outra infração** nos **últimos 12 meses**: aplica-se **advertência por escrito** no lugar da multa.",
+        "exemplos": [],
+        "macete": "Primeira escorregada leve ou média em 12 meses: advertência.",
+        "atencao": "A advertência não vale para infrações graves e gravíssimas."
+      },
+      "dica": "O condutor precisa estar \"limpo\" há 12 meses.",
+      "dicaBolso": "Advertência: infração leve ou média, sem outra infração em 12 meses.",
+      "fonte": "Autoral (Fuse Aprova). Base: Lei nº 9.503/1997 (CTB), art. 267 (Lei nº 14.071/2020) (planalto.gov.br).",
+      "dificuldade": 2
+    }
+  ]
+}

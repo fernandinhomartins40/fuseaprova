@@ -1,0 +1,1534 @@
+{
+  "assunto": "aut-uniao-primeiros-socorros",
+  "nome": "Primeiros socorros no trânsito e no trabalho",
+  "cargos": [
+    7,
+    12,
+    13,
+    14
+  ],
+  "status": "rascunho",
+  "origem": "autoral",
+  "questoes": [
+    {
+      "enunciado": "Ao chegar a um local de acidente de trânsito com vítimas, a primeira providência de quem vai prestar socorro deve ser:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "retirar imediatamente as vítimas dos veículos."
+        },
+        {
+          "letra": "B",
+          "texto": "garantir a própria segurança e a do local, sinalizando-o para evitar novos acidentes, e acionar o serviço de emergência."
+        },
+        {
+          "letra": "C",
+          "texto": "dar água às vítimas."
+        },
+        {
+          "letra": "D",
+          "texto": "fotografar o acidente para as redes sociais."
+        },
+        {
+          "letra": "E",
+          "texto": "remover os veículos da pista antes de qualquer outra providência."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Os manuais de primeiros socorros e de direção defensiva orientam: primeiro, garantir a segurança de quem socorre e do local (sinalização, pisca-alerta, triângulo); depois, acionar o socorro especializado (SAMU 192 ou Bombeiros 193) e só então avaliar e auxiliar as vítimas, sem movê-las sem necessidade.",
+      "aula": {
+        "titulo": "Sequência do socorro",
+        "texto": "**1º** **segurança** (sua e do local: sinalize). **2º** **acione o socorro** (192 SAMU, 193 Bombeiros). **3º** **avalie a vítima** e preste o auxílio possível, **sem removê-la** sem necessidade.",
+        "exemplos": [],
+        "macete": "Sinalize, chame, socorra.",
+        "atencao": "Socorrista ferido vira mais uma vítima."
+      },
+      "dica": "A segurança vem antes de tudo.",
+      "dicaBolso": "Acidente: sinalize o local e chame o socorro.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran); Manual de Primeiros Socorros (Fiocruz) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Os números de telefone de emergência do SAMU e do Corpo de Bombeiros são, respectivamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "190 e 191."
+        },
+        {
+          "letra": "B",
+          "texto": "192 e 193."
+        },
+        {
+          "letra": "C",
+          "texto": "193 e 192."
+        },
+        {
+          "letra": "D",
+          "texto": "199 e 190."
+        },
+        {
+          "letra": "E",
+          "texto": "181 e 197."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O SAMU (Serviço de Atendimento Móvel de Urgência) atende pelo 192; o Corpo de Bombeiros, pelo 193; a Polícia Militar, pelo 190; e a Polícia Rodoviária Federal, pelo 191. A Defesa Civil atende pelo 199.",
+      "aula": {
+        "titulo": "Telefones de emergência",
+        "texto": "**190** Polícia Militar. **191** Polícia Rodoviária Federal. **192** SAMU. **193** Bombeiros. **199** Defesa Civil.",
+        "exemplos": [],
+        "macete": "192 SAMU, 193 Bombeiros: os dois em sequência.",
+        "atencao": "As ligações para esses números são gratuitas."
+      },
+      "dica": "Os dois números são consecutivos.",
+      "dicaBolso": "SAMU 192; Bombeiros 193.",
+      "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde (SAMU 192); Corpo de Bombeiros (193) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em vítima de acidente de motocicleta, consciente e respirando, o socorrista leigo deve, em relação ao capacete:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "retirá-lo imediatamente para facilitar a respiração."
+        },
+        {
+          "letra": "B",
+          "texto": "não retirá-lo, aguardando o socorro especializado, salvo se houver obstrução da respiração e não houver outra forma de liberá-la."
+        },
+        {
+          "letra": "C",
+          "texto": "retirá-lo puxando com força pela parte de trás."
+        },
+        {
+          "letra": "D",
+          "texto": "girá-lo para os lados para verificar se o pescoço está bem."
+        },
+        {
+          "letra": "E",
+          "texto": "retirá-lo e jogar água na cabeça da vítima."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Os manuais de primeiros socorros orientam o leigo a não retirar o capacete do motociclista, pela possibilidade de lesão na coluna cervical. A retirada fica com o socorro especializado, salvo em situação extrema em que a vida dependa disso (como obstrução das vias aéreas).",
+      "aula": {
+        "titulo": "Capacete do motociclista",
+        "texto": "**Não retire o capacete** da vítima. Pode haver **lesão na coluna cervical**. Mantenha a vítima **imóvel** e acione o socorro.",
+        "exemplos": [],
+        "macete": "Capacete fica até o socorro chegar.",
+        "atencao": "Movimentar o pescoço pode agravar uma lesão na medula."
+      },
+      "dica": "Pense na coluna cervical.",
+      "dicaBolso": "Motociclista caído: não tire o capacete.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde); Manual de Direção Defensiva (Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em vítima de acidente com suspeita de lesão na coluna, o socorrista leigo deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sentar a vítima para que respire melhor."
+        },
+        {
+          "letra": "B",
+          "texto": "evitar movimentá-la, mantendo cabeça, pescoço e tronco alinhados, até a chegada do socorro especializado, salvo perigo iminente (fogo, explosão, afogamento)."
+        },
+        {
+          "letra": "C",
+          "texto": "carregá-la no colo até o carro mais próximo."
+        },
+        {
+          "letra": "D",
+          "texto": "levantá-la pelos braços."
+        },
+        {
+          "letra": "E",
+          "texto": "dobrar o pescoço para os lados para avaliar a dor."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Em suspeita de lesão de coluna (quedas, colisões, motociclistas), o leigo não deve movimentar a vítima, para não agravar a lesão na medula. A remoção só se justifica se houver perigo iminente no local, mantendo o alinhamento de cabeça, pescoço e tronco.",
+      "aula": {
+        "titulo": "Suspeita de lesão na coluna",
+        "texto": "**Não mova** a vítima. Mantenha **cabeça, pescoço e tronco alinhados**. Só remova se houver **perigo iminente** (fogo, explosão, risco de novo atropelamento).",
+        "exemplos": [],
+        "macete": "Coluna suspeita: não mexa.",
+        "atencao": "Um movimento errado pode causar paralisia."
+      },
+      "dica": "A coluna protege a medula.",
+      "dicaBolso": "Suspeita de lesão na coluna: não movimente a vítima.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em caso de hemorragia externa em um braço, a primeira medida de primeiros socorros recomendada é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "lavar o ferimento com álcool e deixar sangrar."
+        },
+        {
+          "letra": "B",
+          "texto": "fazer compressão direta sobre o ferimento com pano limpo ou gaze."
+        },
+        {
+          "letra": "C",
+          "texto": "aplicar pó de café."
+        },
+        {
+          "letra": "D",
+          "texto": "dar bebida alcoólica à vítima."
+        },
+        {
+          "letra": "E",
+          "texto": "remover objetos cravados no ferimento."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Na hemorragia externa, a primeira medida é a compressão direta sobre o ferimento, com pano limpo ou gaze, mantendo a pressão. Se o sangue encharcar o pano, coloca-se outro por cima, sem retirar o primeiro. Objetos cravados não devem ser retirados.",
+      "aula": {
+        "titulo": "Hemorragia externa",
+        "texto": "**Compressão direta** com **pano limpo** sobre o ferimento, mantendo a pressão. Pano encharcado: **coloque outro por cima**. **Não retire** objetos cravados.",
+        "exemplos": [],
+        "macete": "Sangrou? Aperte em cima.",
+        "atencao": "Pó de café, terra ou outros produtos causam infecção."
+      },
+      "dica": "A pressão estanca o sangramento.",
+      "dicaBolso": "Hemorragia: compressão direta com pano limpo.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em caso de queimadura térmica de pequena extensão na pele, o procedimento de primeiros socorros adequado é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aplicar manteiga, pasta de dente ou óleo."
+        },
+        {
+          "letra": "B",
+          "texto": "resfriar a área com água corrente em temperatura ambiente ou fria por alguns minutos e cobrir com pano limpo, sem estourar as bolhas."
+        },
+        {
+          "letra": "C",
+          "texto": "estourar as bolhas para aliviar a dor."
+        },
+        {
+          "letra": "D",
+          "texto": "aplicar gelo diretamente sobre a pele."
+        },
+        {
+          "letra": "E",
+          "texto": "arrancar a roupa grudada na pele."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Os manuais orientam resfriar a queimadura com água corrente (fria ou em temperatura ambiente), cobrir com pano limpo e não estourar bolhas, não aplicar produtos caseiros e não usar gelo diretamente. A roupa grudada não deve ser arrancada.",
+      "aula": {
+        "titulo": "Queimaduras",
+        "texto": "**Água corrente** fria por alguns minutos, **cubra com pano limpo**. **Não** estoure bolhas, **não** use manteiga, pasta de dente ou gelo, **não** arranque roupa grudada.",
+        "exemplos": [],
+        "macete": "Queimou: água corrente e pano limpo.",
+        "atencao": "Gelo direto na pele pode agravar a lesão."
+      },
+      "dica": "Elimine os \"remédios caseiros\".",
+      "dicaBolso": "Queimadura: água corrente e pano limpo, sem estourar bolhas.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em suspeita de fratura em perna de vítima de acidente, o socorrista leigo deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "tentar colocar o osso no lugar."
+        },
+        {
+          "letra": "B",
+          "texto": "imobilizar o membro na posição em que foi encontrado, com talas improvisadas, sem tentar corrigi-lo, e acionar o socorro."
+        },
+        {
+          "letra": "C",
+          "texto": "fazer a vítima andar para testar a fratura."
+        },
+        {
+          "letra": "D",
+          "texto": "massagear o local."
+        },
+        {
+          "letra": "E",
+          "texto": "aplicar calor no local."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Na suspeita de fratura, o leigo deve imobilizar o membro na posição encontrada, abrangendo as articulações acima e abaixo da lesão, sem tentar recolocar o osso, e acionar o socorro especializado. Em fratura exposta, cobre-se o ferimento com pano limpo.",
+      "aula": {
+        "titulo": "Fraturas",
+        "texto": "**Imobilize** na **posição encontrada**, incluindo as **articulações acima e abaixo**. **Não tente** colocar o osso no lugar. Fratura **exposta**: cubra com **pano limpo**.",
+        "exemplos": [],
+        "macete": "Fraturou: imobilize como está.",
+        "atencao": "Mexer no osso pode lesar vasos e nervos."
+      },
+      "dica": "O leigo não corrige a fratura.",
+      "dicaBolso": "Fratura: imobilizar na posição encontrada.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Na reanimação cardiopulmonar (RCP) em adultos, as diretrizes atuais recomendam compressões torácicas com frequência de:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "30 a 40 por minuto."
+        },
+        {
+          "letra": "B",
+          "texto": "60 a 80 por minuto."
+        },
+        {
+          "letra": "C",
+          "texto": "100 a 120 por minuto."
+        },
+        {
+          "letra": "D",
+          "texto": "150 a 180 por minuto."
+        },
+        {
+          "letra": "E",
+          "texto": "200 por minuto."
+        }
+      ],
+      "gabarito": "C",
+      "explicacao": "As diretrizes de ressuscitação (American Heart Association, adotadas no Brasil) recomendam, em adultos, compressões com frequência de 100 a 120 por minuto e profundidade de 5 a 6 cm, permitindo o retorno completo do tórax, com o mínimo de interrupções.",
+      "aula": {
+        "titulo": "RCP em adultos",
+        "texto": "Compressões **no centro do peito**, **100 a 120 por minuto**, profundidade de **5 a 6 cm**, deixando o **tórax voltar** completamente. Use o **DEA** (desfibrilador) assim que estiver disponível.",
+        "exemplos": [],
+        "macete": "Ritmo de 100 a 120: como a música \"Stayin' Alive\".",
+        "atencao": "O leigo não treinado pode fazer só as compressões, sem ventilação."
+      },
+      "dica": "É mais de uma compressão por segundo.",
+      "dicaBolso": "RCP: 100 a 120 compressões por minuto.",
+      "fonte": "Autoral (Fuse Aprova). Base: Diretrizes de RCP e ACE da American Heart Association; Manual de Primeiros Socorros (Ministério da Saúde) (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Uma vítima de mal súbito não responde aos chamados e não respira normalmente. Segundo as diretrizes de suporte básico de vida, o socorrista leigo deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "esperar alguns minutos para ver se ela acorda."
+        },
+        {
+          "letra": "B",
+          "texto": "acionar imediatamente o serviço de emergência (192) e iniciar as compressões torácicas, usando um desfibrilador externo automático (DEA) assim que disponível."
+        },
+        {
+          "letra": "C",
+          "texto": "dar água para a vítima."
+        },
+        {
+          "letra": "D",
+          "texto": "sacudi-la vigorosamente até acordar."
+        },
+        {
+          "letra": "E",
+          "texto": "colocá-la sentada."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Vítima que não responde e não respira normalmente deve ser considerada em parada cardiorrespiratória. O leigo deve acionar o serviço de emergência, iniciar compressões torácicas de alta qualidade e usar o DEA assim que possível.",
+      "aula": {
+        "titulo": "Parada cardiorrespiratória",
+        "texto": "**Não responde** e **não respira normalmente**: **chame o 192**, **comece as compressões** e use o **DEA** quando chegar. Cada minuto sem RCP reduz a chance de sobrevivência.",
+        "exemplos": [],
+        "macete": "Não responde, não respira: chame e comprima.",
+        "atencao": "Respiração ofegante e irregular (gasping) não é respiração normal."
+      },
+      "dica": "O tempo é decisivo.",
+      "dicaBolso": "Não responde e não respira: 192 e compressões.",
+      "fonte": "Autoral (Fuse Aprova). Base: Diretrizes da American Heart Association; Ministério da Saúde (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em caso de engasgo grave (obstrução total das vias aéreas) em adulto consciente, que não consegue falar nem tossir, a manobra indicada é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dar tapas nas costas com a pessoa deitada."
+        },
+        {
+          "letra": "B",
+          "texto": "a manobra de Heimlich, com compressões abdominais abaixo do osso esterno e acima do umbigo."
+        },
+        {
+          "letra": "C",
+          "texto": "oferecer água para empurrar o alimento."
+        },
+        {
+          "letra": "D",
+          "texto": "colocar o dedo na garganta às cegas."
+        },
+        {
+          "letra": "E",
+          "texto": "deitar a pessoa e elevar as pernas."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Na obstrução grave das vias aéreas em adulto consciente, a manobra indicada é a de Heimlich: o socorrista se posiciona atrás da vítima e faz compressões abdominais rápidas, para dentro e para cima, entre o umbigo e o esterno, até desobstruir ou a vítima perder a consciência.",
+      "aula": {
+        "titulo": "Engasgo (Heimlich)",
+        "texto": "Engasgo grave (não fala, não tosse): **manobra de Heimlich**. Por trás da vítima, punho fechado **entre o umbigo e o esterno**, compressões **para dentro e para cima**. Se ela desmaiar, chame o 192 e comece a RCP.",
+        "exemplos": [],
+        "macete": "Não fala, não tosse: Heimlich.",
+        "atencao": "Se a pessoa tosse com força, incentive a tosse e não faça a manobra."
+      },
+      "dica": "A manobra usa compressões no abdome.",
+      "dicaBolso": "Engasgo grave: manobra de Heimlich.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde); Diretrizes da American Heart Association (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Durante uma crise convulsiva, o socorrista deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "segurar a língua da vítima com os dedos."
+        },
+        {
+          "letra": "B",
+          "texto": "proteger a cabeça da vítima, afastar objetos que possam machucá-la e não colocar nada em sua boca, virando-a de lado após a crise."
+        },
+        {
+          "letra": "C",
+          "texto": "imobilizar fortemente os braços e as pernas."
+        },
+        {
+          "letra": "D",
+          "texto": "jogar água fria no rosto."
+        },
+        {
+          "letra": "E",
+          "texto": "dar remédio pela boca durante a crise."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Na convulsão, deve-se proteger a cabeça, afastar objetos, afrouxar roupas apertadas, não introduzir nada na boca e não conter os movimentos. Após a crise, a vítima deve ser colocada de lado (posição lateral de segurança). Se a crise durar mais de 5 minutos ou se repetir, acione o 192.",
+      "aula": {
+        "titulo": "Convulsão",
+        "texto": "**Proteja a cabeça**, **afaste objetos**, **não ponha nada na boca** e **não segure** os movimentos. Depois, **vire de lado**. Crise longa ou repetida: **192**.",
+        "exemplos": [],
+        "macete": "Proteja e espere; nada na boca.",
+        "atencao": "A vítima não \"engole a língua\"; colocar os dedos na boca causa ferimentos."
+      },
+      "dica": "Não tente conter a crise.",
+      "dicaBolso": "Convulsão: proteger a cabeça e nada na boca.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em caso de desmaio (síncope) sem sinais de trauma, a conduta adequada é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deitar a vítima de costas e elevar suas pernas, afrouxar roupas apertadas e manter o local arejado."
+        },
+        {
+          "letra": "B",
+          "texto": "colocar a vítima sentada com a cabeça para trás."
+        },
+        {
+          "letra": "C",
+          "texto": "dar bebida alcoólica."
+        },
+        {
+          "letra": "D",
+          "texto": "jogar a vítima na água fria."
+        },
+        {
+          "letra": "E",
+          "texto": "dar tapas fortes no rosto."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "No desmaio sem trauma, deita-se a vítima de costas, elevam-se as pernas (cerca de 20 a 30 cm) para favorecer o retorno do sangue ao cérebro, afrouxam-se roupas e mantém-se o local arejado. Se não recuperar a consciência rapidamente, acione o 192.",
+      "aula": {
+        "titulo": "Desmaio",
+        "texto": "**Deite** a vítima, **eleve as pernas**, **afrouxe roupas** e **areje** o local. Se não acordar logo ou se houver suspeita de trauma, **chame o 192**.",
+        "exemplos": [],
+        "macete": "Desmaiou: deita e levanta as pernas.",
+        "atencao": "Não dê nada para beber a quem está inconsciente."
+      },
+      "dica": "O objetivo é levar sangue à cabeça.",
+      "dicaBolso": "Desmaio: deitar e elevar as pernas.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A posição lateral de segurança é indicada para a vítima que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "está em parada cardiorrespiratória."
+        },
+        {
+          "letra": "B",
+          "texto": "está inconsciente, mas respira normalmente, sem suspeita de lesão na coluna."
+        },
+        {
+          "letra": "C",
+          "texto": "tem suspeita de fratura na coluna."
+        },
+        {
+          "letra": "D",
+          "texto": "está consciente e caminhando."
+        },
+        {
+          "letra": "E",
+          "texto": "está com hemorragia grave sem compressão."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A posição lateral de segurança é indicada para a vítima inconsciente que respira normalmente e não tem suspeita de trauma na coluna. Ela mantém as vias aéreas livres e evita a aspiração de vômito. Na parada cardiorrespiratória, inicia-se a RCP com a vítima de costas.",
+      "aula": {
+        "titulo": "Posição lateral de segurança",
+        "texto": "**Inconsciente** + **respirando** + **sem suspeita de lesão na coluna** = **posição lateral**. Mantém a **via aérea livre** e evita **engasgo com vômito**.",
+        "exemplos": [],
+        "macete": "Respira e não acorda: de lado.",
+        "atencao": "Se não respira, é RCP, e não posição lateral."
+      },
+      "dica": "A vítima precisa estar respirando.",
+      "dicaBolso": "Posição lateral: inconsciente que respira, sem lesão na coluna.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde) (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em caso de choque elétrico, antes de tocar na vítima, o socorrista deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "puxá-la imediatamente com as mãos."
+        },
+        {
+          "letra": "B",
+          "texto": "desligar a fonte de energia (chave geral ou disjuntor) ou afastar o fio com material isolante seco, como madeira, e só então prestar socorro."
+        },
+        {
+          "letra": "C",
+          "texto": "jogar água na vítima."
+        },
+        {
+          "letra": "D",
+          "texto": "segurá-la pelos pés descalço."
+        },
+        {
+          "letra": "E",
+          "texto": "esperar o fio esfriar."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "No choque elétrico, o socorrista deve primeiro interromper a corrente (desligar a chave geral ou o disjuntor) ou afastar a vítima da fonte com material isolante seco (madeira, plástico), para não se tornar outra vítima. Em alta tensão, deve-se manter distância e chamar a concessionária e os Bombeiros.",
+      "aula": {
+        "titulo": "Choque elétrico",
+        "texto": "**Desligue a energia** ou afaste o fio com **material isolante seco**. **Nunca** toque na vítima ligada à corrente. Alta tensão: **distância** e chame **193** e a **concessionária**.",
+        "exemplos": [],
+        "macete": "Primeiro a energia, depois a vítima.",
+        "atencao": "Água conduz eletricidade."
+      },
+      "dica": "O socorrista não pode virar vítima.",
+      "dicaBolso": "Choque elétrico: desligue a energia antes de tocar.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde); NR-10 (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre a omissão de socorro, o Código Penal estabelece que deixar de prestar assistência, quando possível fazê-lo sem risco pessoal, à pessoa ferida ou em grave e iminente perigo, ou não pedir, nesses casos, o socorro da autoridade pública, configura:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "conduta permitida, se a pessoa não for parente."
+        },
+        {
+          "letra": "B",
+          "texto": "crime de omissão de socorro (art. 135)."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas infração administrativa."
+        },
+        {
+          "letra": "D",
+          "texto": "crime de lesão corporal dolosa."
+        },
+        {
+          "letra": "E",
+          "texto": "conduta lícita, se houver outras pessoas no local."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O art. 135 do Código Penal pune com detenção de 1 a 6 meses, ou multa, quem deixa de prestar assistência, quando possível fazê-lo sem risco pessoal, a pessoa ferida ou em grave e iminente perigo, ou não pede o socorro da autoridade pública. A pena aumenta de metade se resulta lesão grave e é triplicada se resulta morte.",
+      "aula": {
+        "titulo": "Omissão de socorro (CP, art. 135)",
+        "texto": "Quem **pode ajudar sem risco pessoal** e **não ajuda**, nem **chama o socorro**, comete **omissão de socorro**. **Chamar o 192 ou o 193** já é uma forma de prestar assistência.",
+        "exemplos": [],
+        "macete": "Não pode ajudar? Ao menos chame o socorro.",
+        "atencao": "Para o condutor envolvido no acidente, há o crime específico do CTB (art. 304)."
+      },
+      "dica": "Pedir socorro à autoridade cumpre o dever.",
+      "dicaBolso": "Omissão de socorro: crime do art. 135 do CP.",
+      "fonte": "Autoral (Fuse Aprova). Base: Código Penal, art. 135; CTB, art. 304 (planalto.gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma vítima de acidente está pálida, com pele fria e úmida, pulso rápido e fraco e sonolenta. Esses sinais sugerem estado de choque. A conduta inicial do socorrista leigo é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dar comida e bebida à vítima."
+        },
+        {
+          "letra": "B",
+          "texto": "mantê-la deitada, aquecida e calma, controlar sangramentos visíveis e acionar o socorro especializado, elevando as pernas se não houver suspeita de fratura ou lesão na coluna."
+        },
+        {
+          "letra": "C",
+          "texto": "fazê-la caminhar."
+        },
+        {
+          "letra": "D",
+          "texto": "colocá-la sentada com a cabeça entre os joelhos."
+        },
+        {
+          "letra": "E",
+          "texto": "aplicar compressas de gelo no corpo todo."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "No estado de choque, o leigo deve manter a vítima deitada, aquecida e tranquila, controlar hemorragias visíveis, não oferecer líquidos ou alimentos e acionar o socorro. As pernas podem ser elevadas se não houver suspeita de lesão de coluna ou fraturas nos membros inferiores.",
+      "aula": {
+        "titulo": "Estado de choque",
+        "texto": "Sinais: **palidez**, **pele fria e úmida**, **pulso rápido e fraco**, **sonolência**. Conduta: **deitar**, **aquecer**, **controlar sangramento**, **nada pela boca** e **192**.",
+        "exemplos": [],
+        "macete": "Choque: deita, aquece e chama.",
+        "atencao": "Não dê água: a vítima pode precisar de cirurgia ou vomitar."
+      },
+      "dica": "A vítima precisa de calor e repouso.",
+      "dicaBolso": "Choque: deitar, aquecer e chamar o 192.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde) (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em relação à retirada de vítimas presas em veículos acidentados, o socorrista leigo deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "retirar todas as vítimas, sempre, o mais rápido possível."
+        },
+        {
+          "letra": "B",
+          "texto": "deixar a retirada para o socorro especializado, salvo em caso de perigo iminente, como incêndio ou risco de explosão."
+        },
+        {
+          "letra": "C",
+          "texto": "puxar as vítimas pelos braços."
+        },
+        {
+          "letra": "D",
+          "texto": "quebrar os vidros para ventilar e retirar todos."
+        },
+        {
+          "letra": "E",
+          "texto": "retirar apenas os passageiros do banco de trás."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A retirada inadequada pode agravar lesões, principalmente na coluna. O leigo deve deixá-la ao socorro especializado (Bombeiros, SAMU), salvo perigo iminente, como fogo, risco de explosão ou de novo impacto.",
+      "aula": {
+        "titulo": "Vítimas presas nas ferragens",
+        "texto": "**Não retire** a vítima presa: espere o **socorro especializado**. Exceção: **perigo iminente** (fogo, explosão). Enquanto isso, **desligue o motor**, se possível, e **converse** com a vítima.",
+        "exemplos": [],
+        "macete": "Preso no carro: espere os Bombeiros, salvo fogo.",
+        "atencao": "Desligar a ignição reduz o risco de incêndio."
+      },
+      "dica": "A retirada é tarefa do socorro especializado.",
+      "dicaBolso": "Vítima presa: só retirar se houver perigo iminente.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Senatran); Manual de Primeiros Socorros (Fiocruz) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Diante de uma vítima de acidente com o veículo fumegando, o condutor que presta socorro deve, antes de tudo:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "acender um cigarro para se acalmar."
+        },
+        {
+          "letra": "B",
+          "texto": "desligar a ignição do veículo acidentado, se possível, e manter as pessoas afastadas de fontes de fogo, sinalizando o local."
+        },
+        {
+          "letra": "C",
+          "texto": "jogar água no motor."
+        },
+        {
+          "letra": "D",
+          "texto": "abrir o capô imediatamente."
+        },
+        {
+          "letra": "E",
+          "texto": "empurrar o veículo para fora da pista com a vítima dentro."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Em veículo acidentado com risco de incêndio, deve-se desligar a ignição, se possível, impedir que pessoas fumem ou usem fontes de fogo perto, sinalizar o local e acionar os Bombeiros (193). O extintor deve ser usado com cuidado, de acordo com o tipo de fogo.",
+      "aula": {
+        "titulo": "Risco de incêndio no acidente",
+        "texto": "Desligue a **ignição**, **afaste** curiosos, **proíba fumar** perto, **sinalize** e chame o **193**. Abrir o capô com fogo pode alimentar as chamas.",
+        "exemplos": [],
+        "macete": "Fumaça no carro: ignição desligada e fogo longe.",
+        "atencao": "Combustível derramado pega fogo com facilidade."
+      },
+      "dica": "Elimine as fontes de ignição.",
+      "dicaBolso": "Veículo fumegando: desligar a ignição e afastar fontes de fogo.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Senatran); Manual de Primeiros Socorros (Fiocruz) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre a avaliação inicial da vítima, nas diretrizes atuais de suporte básico de vida para leigos, a sequência de prioridades no atendimento à parada cardiorrespiratória em adultos é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ABC (vias aéreas, respiração, circulação), com ventilação antes de tudo."
+        },
+        {
+          "letra": "B",
+          "texto": "CAB, com início pelas compressões torácicas (circulação), seguidas de abertura das vias aéreas e ventilação."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas ventilação boca a boca."
+        },
+        {
+          "letra": "D",
+          "texto": "dar água e esperar."
+        },
+        {
+          "letra": "E",
+          "texto": "transportar a vítima ao hospital no carro particular, sem manobras."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Desde 2010, as diretrizes da American Heart Association recomendam a sequência CAB para adultos: compressões (C), vias aéreas (A) e respiração (B), porque iniciar pelas compressões reduz o tempo sem circulação de sangue.",
+      "aula": {
+        "titulo": "Sequência CAB",
+        "texto": "**C**ompressões, **A** (vias aéreas), **B** (respiração). Começar pelas **compressões** garante circulação mais cedo. O leigo pode fazer **só compressões**.",
+        "exemplos": [],
+        "macete": "CAB: primeiro comprime.",
+        "atencao": "A antiga sequência ABC foi substituída."
+      },
+      "dica": "A circulação vem primeiro.",
+      "dicaBolso": "RCP em adulto: sequência CAB.",
+      "fonte": "Autoral (Fuse Aprova). Base: Diretrizes de RCP da American Heart Association (2010 e atualizações) (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O desfibrilador externo automático (DEA) é um equipamento que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "só pode ser usado por médicos."
+        },
+        {
+          "letra": "B",
+          "texto": "analisa o ritmo cardíaco e, se indicado, aplica um choque, podendo ser usado por leigos seguindo as instruções de voz do aparelho."
+        },
+        {
+          "letra": "C",
+          "texto": "mede a pressão arterial."
+        },
+        {
+          "letra": "D",
+          "texto": "substitui as compressões torácicas."
+        },
+        {
+          "letra": "E",
+          "texto": "deve ser usado em vítimas conscientes."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O DEA analisa automaticamente o ritmo cardíaco da vítima em parada e indica se o choque é necessário, guiando o usuário por comandos de voz. Pode ser usado por leigos e deve ser aplicado o quanto antes, sem interromper as compressões mais do que o necessário.",
+      "aula": {
+        "titulo": "DEA",
+        "texto": "O **DEA** **analisa o ritmo** e indica o **choque** se necessário, com **instruções de voz**. Pode ser usado por **leigos**. Ninguém deve tocar na vítima durante a análise e o choque.",
+        "exemplos": [],
+        "macete": "DEA: liga, cola as pás e segue a voz.",
+        "atencao": "Depois do choque, retome as compressões imediatamente."
+      },
+      "dica": "O aparelho guia o usuário.",
+      "dicaBolso": "DEA: pode ser usado por leigos, seguindo as instruções.",
+      "fonte": "Autoral (Fuse Aprova). Base: Diretrizes da American Heart Association; Ministério da Saúde (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em caso de corpo estranho (como um caco de vidro) cravado na pele de uma vítima, o socorrista leigo deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "retirar o objeto rapidamente."
+        },
+        {
+          "letra": "B",
+          "texto": "não retirar o objeto, fixá-lo com curativo volumoso ao redor e acionar o socorro."
+        },
+        {
+          "letra": "C",
+          "texto": "empurrar o objeto mais para dentro."
+        },
+        {
+          "letra": "D",
+          "texto": "lavar com álcool e retirar."
+        },
+        {
+          "letra": "E",
+          "texto": "aquecer o local."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Objetos cravados não devem ser retirados pelo leigo, pois podem estar contendo uma hemorragia. Deve-se fixá-los com curativo volumoso ao redor, sem pressionar o objeto, e acionar o socorro especializado.",
+      "aula": {
+        "titulo": "Objeto cravado",
+        "texto": "**Não retire** o objeto cravado. **Fixe-o** com curativo volumoso **ao redor**, sem apertar sobre ele, e chame o socorro.",
+        "exemplos": [],
+        "macete": "Cravou? Fica até o hospital.",
+        "atencao": "A retirada pode provocar sangramento intenso."
+      },
+      "dica": "O objeto pode estar tampando um vaso.",
+      "dicaBolso": "Objeto cravado: não retirar, apenas fixar.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre o sangramento nasal (epistaxe), a conduta de primeiros socorros adequada é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "inclinar a cabeça para trás."
+        },
+        {
+          "letra": "B",
+          "texto": "manter a pessoa sentada, com a cabeça levemente inclinada para a frente, e comprimir as narinas por alguns minutos."
+        },
+        {
+          "letra": "C",
+          "texto": "deitar a pessoa de costas."
+        },
+        {
+          "letra": "D",
+          "texto": "assoar o nariz com força."
+        },
+        {
+          "letra": "E",
+          "texto": "colocar algodão com álcool na narina."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "No sangramento nasal, a pessoa deve ficar sentada, com a cabeça levemente inclinada para a frente, comprimindo as narinas por cerca de 10 minutos. Inclinar a cabeça para trás faz o sangue escorrer para a garganta, podendo causar náuseas e engasgo.",
+      "aula": {
+        "titulo": "Sangramento nasal",
+        "texto": "**Sentado**, **cabeça para a frente**, **aperte as narinas** por cerca de **10 minutos**. **Não** incline a cabeça para trás.",
+        "exemplos": [],
+        "macete": "Nariz sangrando: cabeça para a frente.",
+        "atencao": "Se não parar ou houver trauma na cabeça, procure atendimento."
+      },
+      "dica": "O sangue não deve descer pela garganta.",
+      "dicaBolso": "Sangue no nariz: cabeça para a frente e narinas pressionadas.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em caso de contato de produto químico com os olhos, a primeira medida a ser tomada é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "esfregar os olhos."
+        },
+        {
+          "letra": "B",
+          "texto": "lavar os olhos com água corrente em abundância por vários minutos, mantendo as pálpebras abertas, e procurar atendimento médico."
+        },
+        {
+          "letra": "C",
+          "texto": "aplicar colírio qualquer."
+        },
+        {
+          "letra": "D",
+          "texto": "cobrir os olhos sem lavar."
+        },
+        {
+          "letra": "E",
+          "texto": "aplicar outro produto para neutralizar."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Em contato de produto químico com os olhos, deve-se lavar com água corrente abundante por vários minutos (os manuais citam cerca de 15 minutos), com as pálpebras abertas, e procurar atendimento médico, levando a embalagem ou a ficha do produto.",
+      "aula": {
+        "titulo": "Produto químico nos olhos",
+        "texto": "**Água corrente** abundante, **pálpebras abertas**, por **vários minutos** (cerca de 15). Procure o **médico** com a **embalagem** do produto.",
+        "exemplos": [],
+        "macete": "Químico no olho: água, água e água.",
+        "atencao": "Tentar \"neutralizar\" com outro produto pode agravar a lesão."
+      },
+      "dica": "A água dilui e remove o produto.",
+      "dicaBolso": "Químico nos olhos: lavar com água corrente por vários minutos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde); NR-6 e fichas de segurança dos produtos (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre picada de cobra, a conduta de primeiros socorros recomendada pelo Ministério da Saúde é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "fazer torniquete e cortar o local para sugar o veneno."
+        },
+        {
+          "letra": "B",
+          "texto": "manter a vítima calma e em repouso, lavar o local com água e sabão, manter o membro elevado (se possível) e levá-la rapidamente ao serviço de saúde para receber o soro, se indicado."
+        },
+        {
+          "letra": "C",
+          "texto": "aplicar querosene no local."
+        },
+        {
+          "letra": "D",
+          "texto": "dar bebida alcoólica à vítima."
+        },
+        {
+          "letra": "E",
+          "texto": "fazer a vítima correr até o hospital."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O Ministério da Saúde orienta, em acidentes com serpentes: manter a vítima em repouso, lavar o local com água e sabão, não fazer torniquete, não cortar nem sugar o local, não aplicar substâncias e levar a vítima rapidamente à unidade de saúde, onde se avalia o soro antiveneno.",
+      "aula": {
+        "titulo": "Acidente com cobra",
+        "texto": "**Repouso**, **lavar com água e sabão**, **hidratar** e levar **rápido** ao serviço de saúde (soro). **Não** faça torniquete, **não** corte e **não** sugue.",
+        "exemplos": [],
+        "macete": "Picada de cobra: calma e hospital, sem torniquete.",
+        "atencao": "O torniquete pode agravar a lesão local."
+      },
+      "dica": "O tratamento é o soro.",
+      "dicaBolso": "Picada de cobra: sem torniquete, direto ao serviço de saúde.",
+      "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Acidentes por animais peçonhentos (gov.br/saude).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em acidente de trabalho com máquina, em que o operador tem um dedo amputado, a conduta correta com a parte amputada é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "jogá-la fora."
+        },
+        {
+          "letra": "B",
+          "texto": "envolvê-la em gaze ou pano limpo, colocá-la em saco plástico fechado e mantê-la resfriada, sem contato direto com gelo, levando-a junto com a vítima."
+        },
+        {
+          "letra": "C",
+          "texto": "colocá-la diretamente no gelo."
+        },
+        {
+          "letra": "D",
+          "texto": "lavá-la com álcool."
+        },
+        {
+          "letra": "E",
+          "texto": "guardá-la no bolso da vítima."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A parte amputada deve ser envolta em gaze ou pano limpo e úmido, colocada em saco plástico fechado e mantida em recipiente com gelo e água, sem contato direto com o gelo, sendo levada junto com a vítima. Na vítima, controla-se a hemorragia por compressão.",
+      "aula": {
+        "titulo": "Amputação traumática",
+        "texto": "**Na vítima**: **compressão** para conter o sangue. **Na parte amputada**: pano limpo, **saco plástico fechado** e **gelo por fora**, **sem contato direto**. Leve tudo junto ao hospital.",
+        "exemplos": [],
+        "macete": "Parte amputada: limpa, ensacada e gelada por fora.",
+        "atencao": "Gelo direto queima o tecido e prejudica o reimplante."
+      },
+      "dica": "O objetivo é preservar a parte para um possível reimplante.",
+      "dicaBolso": "Parte amputada: saco plástico, gelo por fora.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde) (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "O torniquete, nos primeiros socorros atuais, é indicado:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "para qualquer sangramento, como primeira opção."
+        },
+        {
+          "letra": "B",
+          "texto": "em hemorragias graves de membros (braços e pernas) que não são controladas pela compressão direta, anotando-se o horário em que foi aplicado."
+        },
+        {
+          "letra": "C",
+          "texto": "em sangramentos nasais."
+        },
+        {
+          "letra": "D",
+          "texto": "em picadas de cobra."
+        },
+        {
+          "letra": "E",
+          "texto": "em queimaduras."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Os protocolos atuais de atendimento ao trauma indicam o torniquete para hemorragias graves de extremidades que não cessam com a compressão direta. Deve ser aplicado acima do ferimento, e o horário da aplicação deve ser anotado e informado ao socorro.",
+      "aula": {
+        "titulo": "Torniquete",
+        "texto": "**Torniquete**: só em **hemorragia grave de braço ou perna** que **não para** com a compressão. Aplique **acima do ferimento** e **anote o horário**.",
+        "exemplos": [],
+        "macete": "Torniquete é o último recurso no membro.",
+        "atencao": "Não se usa torniquete em picada de cobra."
+      },
+      "dica": "A primeira escolha continua sendo a compressão.",
+      "dicaBolso": "Torniquete: hemorragia grave de membro, se a compressão falhar.",
+      "fonte": "Autoral (Fuse Aprova). Base: Protocolos de atendimento pré-hospitalar ao trauma (Ministério da Saúde/SAMU) (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A remoção de uma vítima de acidente de trânsito em veículo particular, por pessoas não treinadas, é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sempre recomendada, para ganhar tempo."
+        },
+        {
+          "letra": "B",
+          "texto": "desaconselhada, pois pode agravar as lesões, devendo-se aguardar o socorro especializado, salvo situação excepcional."
+        },
+        {
+          "letra": "C",
+          "texto": "obrigatória pelo CTB."
+        },
+        {
+          "letra": "D",
+          "texto": "indiferente para a saúde da vítima."
+        },
+        {
+          "letra": "E",
+          "texto": "recomendada apenas à noite."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O transporte por leigos em veículo comum pode agravar lesões (principalmente na coluna) e não oferece suporte durante o trajeto. O recomendado é acionar o SAMU (192) ou os Bombeiros (193) e aguardar, salvo situação excepcional, como ausência de socorro e risco iminente de morte.",
+      "aula": {
+        "titulo": "Transporte da vítima",
+        "texto": "**Não transporte** a vítima em carro particular. **Chame o 192 ou o 193** e aguarde, mantendo a vítima calma e protegida.",
+        "exemplos": [],
+        "macete": "Socorro especializado transporta; leigo sinaliza e chama.",
+        "atencao": "A boa intenção pode causar paralisia em caso de lesão na coluna."
+      },
+      "dica": "O socorro especializado tem equipamento para o transporte.",
+      "dicaBolso": "Vítima de acidente: não transporte em carro particular.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Senatran); Manual de Primeiros Socorros (Fiocruz) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre a abordagem a vítima consciente de acidente de trânsito, enquanto se aguarda o socorro especializado, o socorrista leigo deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "oferecer água e comida."
+        },
+        {
+          "letra": "B",
+          "texto": "conversar com a vítima, mantê-la calma e imóvel, protegê-la do frio ou do sol e não lhe oferecer líquidos."
+        },
+        {
+          "letra": "C",
+          "texto": "pedir que ela se levante para ver se consegue andar."
+        },
+        {
+          "letra": "D",
+          "texto": "deixar a vítima sozinha para buscar ajuda distante, sem avisar ninguém."
+        },
+        {
+          "letra": "E",
+          "texto": "medicá-la com remédios para dor."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Enquanto o socorro não chega, o leigo deve tranquilizar a vítima, mantê-la imóvel, protegê-la de frio, chuva ou sol e não lhe dar líquidos, alimentos ou medicamentos, observando consciência e respiração.",
+      "aula": {
+        "titulo": "Enquanto o socorro não chega",
+        "texto": "**Converse**, **acalme**, mantenha **imóvel**, **proteja** do frio ou do sol e **não dê nada pela boca**. Observe **consciência** e **respiração**.",
+        "exemplos": [],
+        "macete": "Calma, imóvel e nada pela boca.",
+        "atencao": "A vítima pode precisar de cirurgia: líquido no estômago atrapalha."
+      },
+      "dica": "Procure a alternativa que protege a vítima sem movê-la.",
+      "dicaBolso": "Vítima consciente: calma, imóvel e sem líquidos.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Em caso de exposição prolongada ao sol e ao calor, um trabalhador apresenta pele quente e seca, confusão mental e temperatura corporal muito elevada. Trata-se de possível insolação. A conduta de primeiros socorros é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "colocá-lo para trabalhar na sombra."
+        },
+        {
+          "letra": "B",
+          "texto": "levá-lo para local fresco e arejado, resfriar o corpo com panos úmidos, oferecer água se estiver consciente e acionar o socorro."
+        },
+        {
+          "letra": "C",
+          "texto": "cobri-lo com cobertor."
+        },
+        {
+          "letra": "D",
+          "texto": "dar bebida alcoólica gelada."
+        },
+        {
+          "letra": "E",
+          "texto": "deixá-lo dormir ao sol."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Na insolação, o trabalhador deve ser levado para local fresco e arejado, ter as roupas afrouxadas, o corpo resfriado com compressas úmidas e, se consciente, receber água aos poucos. Confusão mental e temperatura muito alta indicam gravidade: acione o 192.",
+      "aula": {
+        "titulo": "Insolação",
+        "texto": "Sinais: **pele quente e seca**, **temperatura alta**, **confusão**. Conduta: **local fresco**, **afrouxar roupas**, **panos úmidos**, **água se consciente** e **192**.",
+        "exemplos": [],
+        "macete": "Calor demais: sombra, pano úmido e socorro.",
+        "atencao": "Bebida alcoólica piora a desidratação."
+      },
+      "dica": "É preciso baixar a temperatura do corpo.",
+      "dicaBolso": "Insolação: local fresco, resfriar o corpo e chamar o socorro.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Sobre a caixa de primeiros socorros em veículos e locais de trabalho, é correto afirmar que:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deve conter medicamentos de uso controlado."
+        },
+        {
+          "letra": "B",
+          "texto": "deve conter materiais básicos, como gaze, ataduras, luvas descartáveis, esparadrapo e tesoura sem ponta, e ser verificada periodicamente."
+        },
+        {
+          "letra": "C",
+          "texto": "é dispensável quando há celular."
+        },
+        {
+          "letra": "D",
+          "texto": "deve conter álcool para beber."
+        },
+        {
+          "letra": "E",
+          "texto": "deve ficar trancada sem chave disponível."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A caixa de primeiros socorros deve ter materiais básicos (gaze, ataduras, esparadrapo, luvas descartáveis, tesoura sem ponta, soro fisiológico) e ser conferida periodicamente quanto à validade e à reposição. A NR-7 exige, nos locais de trabalho, material necessário à prestação dos primeiros socorros, conforme os riscos da atividade.",
+      "aula": {
+        "titulo": "Material de primeiros socorros",
+        "texto": "Itens básicos: **gaze**, **ataduras**, **esparadrapo**, **luvas descartáveis**, **tesoura sem ponta**, **soro fisiológico**. **Confira a validade** e reponha. **Luvas** protegem o socorrista.",
+        "exemplos": [],
+        "macete": "Caixa de socorro: material de curativo e luvas.",
+        "atencao": "Medicamentos devem ser usados só com orientação de profissional de saúde."
+      },
+      "dica": "Pense em curativos e proteção.",
+      "dicaBolso": "Caixa de primeiros socorros: gaze, ataduras, luvas e tesoura.",
+      "fonte": "Autoral (Fuse Aprova). Base: NR-7 (Ministério do Trabalho e Emprego); Manual de Primeiros Socorros (Fiocruz) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao prestar primeiros socorros a uma vítima com sangramento, o socorrista deve, para sua própria proteção:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "usar luvas descartáveis ou, na falta delas, uma barreira improvisada (como saco plástico limpo), evitando o contato direto com sangue e secreções."
+        },
+        {
+          "letra": "B",
+          "texto": "tocar no sangue sem proteção, pois não há risco."
+        },
+        {
+          "letra": "C",
+          "texto": "lavar as mãos só no dia seguinte."
+        },
+        {
+          "letra": "D",
+          "texto": "usar a boca para limpar o ferimento."
+        },
+        {
+          "letra": "E",
+          "texto": "recusar qualquer ajuda à vítima."
+        }
+      ],
+      "gabarito": "A",
+      "explicacao": "O contato com sangue e secreções pode transmitir doenças. Os manuais de primeiros socorros orientam o uso de luvas descartáveis ou de barreira improvisada (saco plástico limpo) e a lavagem das mãos após o atendimento.",
+      "aula": {
+        "titulo": "Biossegurança no socorro",
+        "texto": "Use **luvas descartáveis** ou **barreira improvisada** (saco plástico limpo). **Evite contato** com sangue e secreções e **lave as mãos** depois.",
+        "exemplos": [],
+        "macete": "Socorre, mas se protege.",
+        "atencao": "Proteger-se não é motivo para deixar de chamar o socorro."
+      },
+      "dica": "O socorrista também corre riscos biológicos.",
+      "dicaBolso": "Socorro com sangue: use luvas ou barreira.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma pessoa sofreu uma entorse no tornozelo, sem deformidade aparente. A conduta inicial adequada é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "massagear com força e voltar a caminhar normalmente."
+        },
+        {
+          "letra": "B",
+          "texto": "manter o membro em repouso, aplicar compressa fria (sem gelo direto na pele), elevar o membro e procurar avaliação."
+        },
+        {
+          "letra": "C",
+          "texto": "aplicar compressa quente imediatamente."
+        },
+        {
+          "letra": "D",
+          "texto": "puxar o pé para \"recolocar\" a articulação."
+        },
+        {
+          "letra": "E",
+          "texto": "enfaixar bem apertado até a perna ficar roxa."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Nas entorses e contusões, a conduta inicial é repouso, compressa fria envolta em pano (nunca gelo direto na pele), elevação do membro e avaliação médica. Calor no início pode aumentar o inchaço.",
+      "aula": {
+        "titulo": "Entorse",
+        "texto": "**Repouso**, **frio** (gelo envolto em pano), **elevação** do membro e **avaliação**. Calor e massagem no início **pioram** o inchaço.",
+        "exemplos": [],
+        "macete": "Torceu: repouso, frio e perna para cima.",
+        "atencao": "Enfaixamento muito apertado prejudica a circulação."
+      },
+      "dica": "O frio reduz o inchaço.",
+      "dicaBolso": "Entorse: repouso, frio e elevação.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma criança engoliu acidentalmente um produto de limpeza. A conduta correta é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "provocar vômito imediatamente."
+        },
+        {
+          "letra": "B",
+          "texto": "não provocar vômito, ligar para o Centro de Informação e Assistência Toxicológica (CIATox) ou para o SAMU (192) e levar a embalagem do produto ao atendimento."
+        },
+        {
+          "letra": "C",
+          "texto": "dar leite em grande quantidade, sempre."
+        },
+        {
+          "letra": "D",
+          "texto": "dar vinagre para neutralizar."
+        },
+        {
+          "letra": "E",
+          "texto": "esperar os sintomas aparecerem."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Nas intoxicações por produtos de limpeza (muitos são corrosivos), não se deve provocar vômito, pois o produto pode queimar novamente o esôfago. A orientação é contatar o CIATox (Disque-Intoxicação 0800 722 6001) ou o SAMU e levar a embalagem.",
+      "aula": {
+        "titulo": "Intoxicação por produto de limpeza",
+        "texto": "**Não provoque vômito**. Ligue para o **CIATox** (0800 722 6001) ou **192** e leve a **embalagem** do produto.",
+        "exemplos": [],
+        "macete": "Engoliu produto: não vomitar, ligar e levar o rótulo.",
+        "atencao": "Misturas caseiras para \"neutralizar\" podem piorar a lesão."
+      },
+      "dica": "O produto pode ser corrosivo.",
+      "dicaBolso": "Engoliu produto de limpeza: não provocar vômito.",
+      "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde/Anvisa, Disque-Intoxicação 0800 722 6001 (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "A vítima de atropelamento está consciente, queixa-se de dor intensa na coxa, que está deformada. Enquanto aguarda o socorro, o leigo deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "fazer a vítima levantar para testar a perna."
+        },
+        {
+          "letra": "B",
+          "texto": "manter a vítima imóvel, não tentar corrigir a deformidade, protegê-la do frio e acompanhar sua consciência e respiração."
+        },
+        {
+          "letra": "C",
+          "texto": "puxar a perna para alinhar o osso."
+        },
+        {
+          "letra": "D",
+          "texto": "dar analgésico e água."
+        },
+        {
+          "letra": "E",
+          "texto": "transportar a vítima no colo até a calçada."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Deformidade na coxa sugere fratura do fêmur, que pode causar hemorragia interna grave. O leigo deve manter a vítima imóvel, não tentar corrigir a deformidade, protegê-la e acompanhar consciência e respiração até a chegada do socorro especializado.",
+      "aula": {
+        "titulo": "Fratura de fêmur",
+        "texto": "Coxa **deformada**: provável **fratura do fêmur**, com risco de **hemorragia interna**. **Não mova**, **não corrija**, **proteja do frio** e observe **consciência e respiração**.",
+        "exemplos": [],
+        "macete": "Osso grande quebrado: imóvel e socorro.",
+        "atencao": "Observe sinais de choque (palidez, pele fria, pulso rápido)."
+      },
+      "dica": "O leigo não corrige deformidades.",
+      "dicaBolso": "Coxa deformada: manter imóvel e aguardar o socorro.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde) (gov.br).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Em caso de mordida de cão, a primeira conduta recomendada pelo Ministério da Saúde é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "não lavar o ferimento."
+        },
+        {
+          "letra": "B",
+          "texto": "lavar imediatamente o ferimento com água corrente e sabão e procurar o serviço de saúde para avaliação da profilaxia da raiva."
+        },
+        {
+          "letra": "C",
+          "texto": "aplicar terra no local."
+        },
+        {
+          "letra": "D",
+          "texto": "costurar o ferimento em casa."
+        },
+        {
+          "letra": "E",
+          "texto": "esperar alguns dias para ver se infecciona."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "O Ministério da Saúde orienta lavar imediatamente o ferimento com água corrente e sabão e procurar o serviço de saúde, que avalia a necessidade de vacina e soro antirrábicos conforme o caso e o animal.",
+      "aula": {
+        "titulo": "Mordida de animal",
+        "texto": "**Lave** com **água corrente e sabão**, abundantemente, e procure o **serviço de saúde** para avaliar a **profilaxia da raiva** (vacina e, se indicado, soro).",
+        "exemplos": [],
+        "macete": "Mordeu: água, sabão e posto de saúde.",
+        "atencao": "Se possível, observe o animal por 10 dias (cão e gato), conforme orientação da saúde."
+      },
+      "dica": "A limpeza reduz o risco de infecção e raiva.",
+      "dicaBolso": "Mordida de cão: lavar com água e sabão e procurar o serviço de saúde.",
+      "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Profilaxia da raiva humana (gov.br/saude).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Ao sinalizar um acidente durante a noite, o condutor que vai prestar socorro deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "usar roupas escuras para não chamar atenção."
+        },
+        {
+          "letra": "B",
+          "texto": "tornar-se visível (usando lanterna ou colete refletivo, se houver), manter os veículos com pisca-alerta ligado e posicionar a sinalização a uma distância maior que a usada de dia."
+        },
+        {
+          "letra": "C",
+          "texto": "ficar parado no meio da pista."
+        },
+        {
+          "letra": "D",
+          "texto": "apagar os faróis de todos os veículos."
+        },
+        {
+          "letra": "E",
+          "texto": "sinalizar apenas com as mãos, sem luzes."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "À noite, a visibilidade é menor. Quem socorre deve se tornar visível (lanterna, colete refletivo), manter o pisca-alerta dos veículos ligado e colocar a sinalização mais distante, para que os demais condutores tenham tempo de reduzir a velocidade.",
+      "aula": {
+        "titulo": "Socorro à noite",
+        "texto": "À noite: **seja visível** (lanterna, refletivo), **pisca-alerta ligado** e **sinalização mais distante** do que de dia.",
+        "exemplos": [],
+        "macete": "Noite: mais luz e mais distância.",
+        "atencao": "Ficar no meio da pista expõe o socorrista a atropelamento."
+      },
+      "dica": "A visibilidade é menor.",
+      "dicaBolso": "Acidente à noite: seja visível e sinalize mais longe.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Direção Defensiva (Denatran/Senatran) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "Uma vítima de acidente apresenta respiração normal, mas está inconsciente e sem suspeita de lesão na coluna. Enquanto aguarda o socorro, o socorrista leigo deve:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deixá-la de barriga para cima com a cabeça inclinada para a frente."
+        },
+        {
+          "letra": "B",
+          "texto": "colocá-la na posição lateral de segurança e monitorar a respiração até a chegada do socorro."
+        },
+        {
+          "letra": "C",
+          "texto": "dar água para reanimá-la."
+        },
+        {
+          "letra": "D",
+          "texto": "sacudi-la vigorosamente."
+        },
+        {
+          "letra": "E",
+          "texto": "deixá-la sentada encostada no carro."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "A vítima inconsciente que respira normalmente, sem suspeita de lesão na coluna, deve ficar em posição lateral de segurança, que mantém as vias aéreas livres e permite a saída de secreções ou vômito, com monitoramento da respiração.",
+      "aula": {
+        "titulo": "Inconsciente que respira",
+        "texto": "**Inconsciente**, **respirando** e **sem suspeita de coluna**: **posição lateral de segurança** e **monitore a respiração**. Se parar de respirar: **192** e **RCP**.",
+        "exemplos": [],
+        "macete": "Respira e não acorda: de lado e observando.",
+        "atencao": "Com suspeita de trauma na coluna, mantenha o alinhamento e evite girar a vítima sem necessidade."
+      },
+      "dica": "A via aérea precisa ficar livre.",
+      "dicaBolso": "Inconsciente que respira: posição lateral de segurança.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "A hipotermia é uma condição em que a temperatura do corpo cai abaixo do normal, comum em vítimas expostas ao frio ou à chuva. A conduta inicial é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dar bebida alcoólica para aquecer."
+        },
+        {
+          "letra": "B",
+          "texto": "levar a vítima para local abrigado, retirar roupas molhadas e cobri-la com roupas secas ou cobertores, acionando o socorro se houver confusão ou sonolência."
+        },
+        {
+          "letra": "C",
+          "texto": "banho de água gelada."
+        },
+        {
+          "letra": "D",
+          "texto": "fazer a vítima correr para se aquecer, mesmo confusa."
+        },
+        {
+          "letra": "E",
+          "texto": "deixar a vítima ao vento para \"se acostumar\"."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Na hipotermia, deve-se abrigar a vítima, retirar roupas molhadas, aquecê-la com roupas secas e cobertores e, se consciente, oferecer líquidos mornos sem álcool. Confusão, sonolência ou tremores intensos indicam gravidade: acione o 192.",
+      "aula": {
+        "titulo": "Hipotermia",
+        "texto": "**Abrigue**, **tire roupas molhadas**, **aqueça** com cobertores e roupas secas. Bebida **morna sem álcool** se consciente. **Confusão ou sonolência**: **192**.",
+        "exemplos": [],
+        "macete": "Frio demais: abrigo, roupa seca e cobertor.",
+        "atencao": "O álcool dá falsa sensação de calor e piora a perda de temperatura."
+      },
+      "dica": "O objetivo é conservar e devolver o calor.",
+      "dicaBolso": "Hipotermia: abrigar, secar e aquecer.",
+      "fonte": "Autoral (Fuse Aprova). Base: Manual de Primeiros Socorros (Fiocruz/Ministério da Saúde) (gov.br).",
+      "dificuldade": 1
+    },
+    {
+      "enunciado": "No atendimento a uma vítima, o socorrista leigo percebe que ela está consciente, mas confusa e com fala arrastada e um lado do rosto \"caído\", sem relação com acidente. Esses sinais sugerem:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "cansaço comum, sem gravidade."
+        },
+        {
+          "letra": "B",
+          "texto": "possível acidente vascular cerebral (AVC), devendo-se acionar o SAMU (192) imediatamente e anotar o horário do início dos sintomas."
+        },
+        {
+          "letra": "C",
+          "texto": "fome, bastando oferecer comida."
+        },
+        {
+          "letra": "D",
+          "texto": "embriaguez, sem necessidade de atendimento."
+        },
+        {
+          "letra": "E",
+          "texto": "crise de ansiedade, bastando esperar."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Fraqueza ou desvio de um lado do rosto, alteração da fala e fraqueza em um braço são sinais de alerta de AVC. O Ministério da Saúde orienta acionar o SAMU imediatamente e informar o horário de início dos sintomas, porque o tratamento depende do tempo.",
+      "aula": {
+        "titulo": "Sinais de AVC",
+        "texto": "**Rosto caído** de um lado, **fala enrolada**, **braço fraco**: suspeita de **AVC**. **Chame o 192** já e **anote o horário** de início dos sintomas.",
+        "exemplos": [],
+        "macete": "Rosto, braço e fala: chame o 192.",
+        "atencao": "Não ofereça comida nem bebida: a vítima pode engasgar."
+      },
+      "dica": "São sinais neurológicos de surgimento súbito.",
+      "dicaBolso": "Suspeita de AVC: 192 imediatamente e anote o horário.",
+      "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, AVC: sinais de alerta (gov.br/saude).",
+      "dificuldade": 2
+    },
+    {
+      "enunciado": "Uma pessoa sofreu uma picada de abelha e apresenta inchaço intenso no rosto, falta de ar e chiado no peito. Essa situação indica:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reação local leve, sem necessidade de socorro."
+        },
+        {
+          "letra": "B",
+          "texto": "possível reação alérgica grave (anafilaxia), sendo necessário acionar imediatamente o SAMU (192)."
+        },
+        {
+          "letra": "C",
+          "texto": "apenas cansaço."
+        },
+        {
+          "letra": "D",
+          "texto": "necessidade de aplicar calor no local e esperar."
+        },
+        {
+          "letra": "E",
+          "texto": "indicação de dar bebida alcoólica."
+        }
+      ],
+      "gabarito": "B",
+      "explicacao": "Inchaço do rosto e da garganta, falta de ar e chiado após picada de inseto indicam possível anafilaxia, emergência com risco de vida. Deve-se acionar imediatamente o 192 e manter a vítima em observação; se ela parar de respirar, iniciar a RCP.",
+      "aula": {
+        "titulo": "Reação alérgica grave",
+        "texto": "Após **picada**, **inchaço no rosto**, **falta de ar** e **chiado**: possível **anafilaxia**. **Chame o 192 imediatamente**. O ferrão da abelha deve ser retirado raspando, sem apertar a bolsa de veneno.",
+        "exemplos": [],
+        "macete": "Picada + falta de ar = emergência.",
+        "atencao": "A reação pode piorar em minutos."
+      },
+      "dica": "A respiração está comprometida.",
+      "dicaBolso": "Picada com falta de ar: 192 imediatamente.",
+      "fonte": "Autoral (Fuse Aprova). Base: Ministério da Saúde, Acidentes por animais peçonhentos e anafilaxia (gov.br/saude).",
+      "dificuldade": 2
+    }
+  ]
+}
