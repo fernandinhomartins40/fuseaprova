@@ -1,0 +1,345 @@
+{
+  "slug": "conisca-sp-2026",
+  "pasta": "conisca2026",
+  "constante": "CONISCA",
+  "municipio": "Lindoia",
+  "uf": "SP",
+  "ano": 2026,
+  "banca": "INDEPAC",
+  "dataProva": "2027-02-28",
+  "cadastroReserva": true,
+  "nomeConcurso": "Seleção Pública do Consórcio CONISCA (Circuito das Águas-SP) 2026/27",
+  "orgaoCurto": "Consórcio CONISCA (Lindoia-SP)",
+  "orgao": "Consórcio Intermunicipal de Saúde do Circuito das Águas (CONISCA), sede em Lindoia-SP",
+  "numero": "Seleção Pública, Edital nº 01/2026",
+  "publicacao": "2026-12-15",
+  "regime": "Celetista (Deliberação CONISCA nº 01/2026; item 1.1).",
+  "validade": "2 (dois) anos, prorrogável por mais 2 (dois), a contar da homologação (item 1.1).",
+  "links": [
+    {
+      "titulo": "Página da seleção no INDEPAC",
+      "url": "https://indepac.selecao.net.br/informacoes/130/"
+    },
+    {
+      "titulo": "Edital de Abertura da Seleção Pública nº 01/2026",
+      "url": "https://anexos-r2.selecao.net.br/uploads/815/concursos/130/anexos/0fc9af29-a45d-4135-bdd3-75c3e7a05034.pdf"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-12-21",
+      "fim": "2027-02-03",
+      "texto": "Inscrições pela internet"
+    },
+    {
+      "inicio": "2027-02-04",
+      "texto": "Vencimento do boleto da taxa de inscrição"
+    },
+    {
+      "inicio": "2027-02-16",
+      "texto": "Consulta da situação da inscrição"
+    },
+    {
+      "inicio": "2027-02-22",
+      "texto": "Consulta do local e horário da prova"
+    },
+    {
+      "inicio": "2027-02-28",
+      "texto": "Prova objetiva, em Lindoia",
+      "provavel": true
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-12-21",
+    "fim": "2027-02-03"
+  },
+  "provas": [
+    {
+      "nivel": "fundamental",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 3.3333,
+          "total": 33.333
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 10,
+          "valor": 3.3333,
+          "total": 33.333
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 10,
+          "valor": 3.3333,
+          "total": 33.333
+        }
+      ]
+    },
+    {
+      "nivel": "medio",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 3.3333,
+          "total": 33.333
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 5,
+          "valor": 3.3333,
+          "total": 16.6665
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 15,
+          "valor": 3.3333,
+          "total": 49.9995
+        }
+      ]
+    },
+    {
+      "nivel": "superior",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 15,
+          "valor": 2.5,
+          "total": 37.5
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 5,
+          "valor": 2.5,
+          "total": 12.5
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 20,
+          "valor": 2.5,
+          "total": 50.0
+        }
+      ]
+    }
+  ],
+  "notaMinima": "Nota igual ou superior a 50 na prova objetiva, numa escala de 0 a 100 (item 7.3). Questões com 4 alternativas.",
+  "retificacoes": [],
+  "cargos": [
+    {
+      "codigo": 1,
+      "nome": "Auxiliar de Serviços Gerais",
+      "nivel": "fundamental",
+      "vagas": 2,
+      "vagasTexto": "02 + CR (Lindoia/SP: 1 + CR; Sede do CONISCA (Lindoia/SP): 1 + CR)",
+      "salario": "R$ 1.912,24",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 50,00",
+      "requisitos": [
+        "Ensino Fundamental Completo."
+      ],
+      "area": "servicos_gerais",
+      "profissoes": [
+        "servicos_gerais"
+      ],
+      "especificos": "Noções de limpeza, higienização e conservação de ambientes internos e externos. Técnicas de varrição, lavagem, aspiração, limpeza e desinfecção de pisos, paredes, tetos, vidros, móveis e acessórios. Limpeza, higienização e conservação de áreas clínicas e administrativas. Higienização de banheiros, sanitários, pias, cozinhas e utensílios. Reposição de materiais de higiene. Produtos de limpeza e desinfecção: identificação, finalidade, utilização, diluição, armazenamento, validade e cuidados no manuseio. Materiais, utensílios e equipamentos utilizados nos serviços de limpeza: utilização, conservação e armazenamento. Noções de higiene pessoal e coletiva. Higienização das mãos. Noções básicas de prevenção e controle de infecções em estabelecimentos de saúde. Coleta, separação, acondicionamento e descarte adequado de resíduos comuns e de serviços de saúde. Coleta seletiva e preservação do meio ambiente. Noções de pequenos reparos e manutenção predial: substituição de lâmpadas, limpeza de filtros, identificação e comunicação de avarias nas instalações. Controle de materiais de limpeza: organização, verificação de estoque, controle de validade e solicitação de reposição de produtos. Noções de segurança no trabalho e prevenção de acidentes. Utilização e conservação de Equipamentos de Proteção Individual (EPIs) e Equipamentos de Proteção Coletiva (EPCs). Sinalização de ambientes durante a execução dos serviços de limpeza. Organização do ambiente e da rotina de trabalho. Ética profissional, responsabilidade, zelo pelo patrimônio público, relacionamento interpessoal e trabalho em equipe.",
+      "comuns": "c1",
+      "fases": []
+    },
+    {
+      "codigo": 2,
+      "nome": "Auxiliar de Consultório Dentário",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01 + CR (Águas de Lindoia/SP: 1 + CR)",
+      "salario": "R$ 2.204,94",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 65,00",
+      "requisitos": [
+        "Ensino Médio, Curso de Auxiliar de Consultório Dentário e registro no CRO-SP."
+      ],
+      "area": "saude_medio",
+      "profissoes": [
+        "saude_bucal"
+      ],
+      "especificos": "Prontuário odontológico. Odontograma. Softwares odontológicos: conceitos, finalidade e aplicação. Organização do ambiente de trabalho odontológico. Equipamentos e instrumental odontológico: tipos e funcionalidade de acordo com a especialidade odontológica. Seleção de instrumental, material de consumo e equipamentos; disposição do instrumental. Manutenção, conservação, limpeza, desinfecção e assepsia de mobiliários, equipamentos e instalações. Biossegurança: assepsia, antissepsia, desinfecção, processamento do instrumental – conceitos, técnicas e fases (lavagem, secagem, empacotamento, esterilização e armazenagem). Doenças infectocontagiosas de relevância para o atendimento odontológico e infecção cruzada: definição e medidas preventivas. Contaminação direta e indireta: definição e medidas de prevenção - barreiras mecânicas nos equipamentos. Resíduos odontológicos: legislação; classificação, armazenamento e formas de descarte. Higiene e prevenção em saúde bucal. Segurança do trabalho aplicada à saúde bucal: conceito, obrigações legais, riscos ambientais (físicos, químicos e biológicos); mapa de riscos; prevenção de acidentes e medidas de controle, higienização das mãos, equipamentos de Proteção Individuais (EPIs) e Equipamentos Proteção Coletiva, (EPCs), NR32 (Segurança e Saúde no Trabalho em Serviços de Saúde). Ergonomia. Lei 11.889/2008. Política Nacional de Saúde Bucal; equipes de saúde bucal na estratégia Saúde da Família. Código de Ética Odontológica.",
+      "comuns": "medio",
+      "fases": []
+    },
+    {
+      "codigo": 3,
+      "nome": "Auxiliar de Escritório",
+      "nivel": "medio",
+      "vagas": 3,
+      "vagasTexto": "03 + CR (Sede do CONISCA (Lindoia/SP): 1 + CR; Serra Negra/SP: 1 + CR; Socorro/SP: 1 + CR)",
+      "salario": "R$ 2.204,94",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 65,00",
+      "requisitos": [
+        "Ensino Médio Completo e conhecimentos em informática."
+      ],
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "Rotinas administrativas e de escritório. Organização, execução e controle de serviços administrativos. Atendimento ao público, fornecedores e clientes: técnicas de comunicação, cordialidade, orientação e encaminhamento de demandas. Comunicação interna e externa. Atendimento telefônico e por meios eletrônicos. Recebimento, registro, distribuição e expedição de correspondências e documentos. Redação oficial e comercial: elaboração de comunicados, memorandos, ofícios, relatórios, declarações e correspondências. Noções de protocolo, tramitação, classificação, organização, arquivamento e conservação de documentos físicos e digitais. Gestão de arquivos: métodos de arquivamento, classificação, ordenação e localização de documentos. Noções de administração de materiais, controle de estoque, requisições e organização de almoxarifado. Noções de recursos humanos, controle de frequência, registros funcionais e rotinas administrativas de pessoal. Noções de administração financeira: organização de documentos, controles, registros e apoio às rotinas financeiras. Elaboração e preenchimento de formulários, planilhas e relatórios. Sigilo profissional, ética, responsabilidade e organização no ambiente de trabalho. Noções de proteção de dados pessoais, sigilo e segurança da informação, conforme a Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais – LGPD). Conhecimentos em informática: Microsoft Windows 10 ou versões mais recentes: área de trabalho, área de transferência, ícones, barra de tarefas e ferramentas, comandos e recursos; unidades de armazenamento; conceito de pastas, diretórios, arquivos e atalhos; visualização, exibição e manipulação de arquivos e pastas; uso dos menus, programas e aplicativos; painel de controle; interação com o conjunto de aplicativos MS-Office 2016 ou versões mais recentes. MS-Word 2016 ou versões mais recentes: barra de ferramentas, comandos, atalhos e recursos; editoração e processamento de textos; propriedades e estrutura básica dos documentos; distribuição de conteúdo na página; formatação; cabeçalho e rodapé; tabelas; impressão; inserção de objetos/imagens; campos predefinidos; envelopes, etiquetas, mala-direta; caixas de texto. MS-Excel 2016 ou versões mais recentes: barra de ferramentas, comandos, atalhos e recursos; funcionalidades e estrutura das planilhas; configuração de painéis e células; linhas, colunas, pastas, tabelas e gráficos; formatação; uso de fórmulas, funções e macros; impressão; inserção de objetos/imagens; campos predefinidos; controle de quebras e numeração de páginas; validação de dados e obtenção de dados externos; filtragens e classificação de dados. Correio Eletrônico: comandos, atalhos e recursos; uso do correio eletrônico; preparo e envio de mensagens; anexação de arquivos; modos de exibição; organização de e-mails, gerenciador de contatos. Internet: barra de ferramentas, comandos, atalhos e recursos dos principais navegadores; navegação e princípios de acesso à internet; downloads; conceitos de URL, links, sites, vírus, busca e impressão de páginas.",
+      "comuns": "medio",
+      "fases": []
+    },
+    {
+      "codigo": 4,
+      "nome": "Auxiliar de Serviços Diversos",
+      "nivel": "medio",
+      "vagas": 2,
+      "vagasTexto": "02 + CR (Águas de Lindoia/SP: 1 + CR; Serra Negra/SP: 1 + CR)",
+      "salario": "R$ 2.204,94",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 65,00",
+      "requisitos": [
+        "Ensino Médio Completo e conhecimentos em informática."
+      ],
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "Rotinas administrativas e operacionais. Organização e execução de atividades de apoio aos setores administrativos, recursos humanos, finanças e logística. Atendimento ao público, fornecedores e clientes: comunicação, orientação, recebimento e encaminhamento de demandas. Atendimento telefônico e por meios eletrônicos. Recebimento, registro, organização, distribuição e transporte de documentos e correspondências. Noções de protocolo, tramitação, classificação, arquivamento e conservação de documentos. Elaboração, preenchimento, conferência e emissão de documentos, formulários, controles e relatórios. Noções de redação administrativa. Controle de frequência de empregados: registros, conferência e organização de informações. Noções de gestão de materiais e patrimônio: identificação, registro, controle, conservação e movimentação de bens. Noções de compras e licitações: requisições, cotações, pesquisa de preços, organização de documentos e acompanhamento de processos de aquisição. Noções de controle de estoque, recebimento, armazenamento e distribuição de materiais. Organização e conservação do ambiente de trabalho. Noções de manutenção e pequenos reparos: identificação de necessidades, cuidados básicos e comunicação de ocorrências. Comunicação institucional e atendimento por aplicativos de mensagens, inclusive WhatsApp: recebimento e encaminhamento de informações, envio de documentos, organização de mensagens e registro de demandas. Ética profissional, responsabilidade, discrição, sigilo e trabalho em equipe. Noções de proteção de dados pessoais e segurança da informação, conforme a Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais – LGPD). Conhecimentos em informática: Microsoft Windows 10 ou versões mais recentes: área de trabalho, área de transferência, ícones, barra de tarefas e ferramentas, comandos e recursos; unidades de armazenamento; conceito de pastas, diretórios, arquivos e atalhos; visualização, exibição e manipulação de arquivos e pastas; uso dos menus, programas e aplicativos; painel de controle; interação com o conjunto de aplicativos MS-Office 2016 ou versões mais recentes. MS-Word 2016 ou versões mais recentes: barra de ferramentas, comandos, atalhos e recursos; editoração e processamento de textos; propriedades e estrutura básica dos documentos; distribuição de conteúdo na página; formatação; cabeçalho e rodapé; tabelas; impressão; inserção de objetos/imagens; campos predefinidos; envelopes, etiquetas, mala-direta; caixas de texto. MS-Excel 2016 ou versões mais recentes: barra de ferramentas, comandos, atalhos e recursos; funcionalidades e estrutura das planilhas; configuração de painéis e células; linhas, colunas, pastas, tabelas e gráficos; formatação; uso de fórmulas, funções e macros; impressão; inserção de objetos/imagens; campos predefinidos; controle de quebras e numeração de páginas; validação de dados e obtenção de dados externos; filtragens e classificação de dados. Correio Eletrônico: comandos, atalhos e recursos; uso do correio eletrônico; preparo e envio de mensagens; anexação de arquivos; modos de exibição; organização de e-mails, gerenciador de contatos. Internet: barra de ferramentas, comandos, atalhos e recursos dos principais navegadores; navegação e princípios de acesso à internet; downloads; conceitos de URL, links, sites, vírus, busca e impressão de páginas.",
+      "comuns": "medio",
+      "fases": []
+    },
+    {
+      "codigo": 5,
+      "nome": "Motorista (36h)",
+      "nivel": "medio",
+      "vagas": 4,
+      "vagasTexto": "04 + CR (Águas de Lindoia/SP: 1 + CR; Lindoia/SP: 1 + CR; Serra Negra/SP: 1 + CR; Socorro/SP: 1 + CR)",
+      "salario": "R$ 2.034,00",
+      "carga": "Escala de 12hx36h (36 horas semanais) (**)",
+      "taxa": "R$ 65,00",
+      "requisitos": [
+        "Ensino Médio Completo; Carteira Nacional de Habilitação – CNH válida, na categoria D ou E; curso especializado para condutores de veículos de emergência, devidamente concluído, nos termos da regulamentação do Conselho Nacional de Trânsito (CONTRAN), e estar legalmente habilitado para conduzir veículos de emergência."
+      ],
+      "area": "operacional",
+      "profissoes": [
+        "motorista"
+      ],
+      "especificos": "Código de Trânsito Brasileiro: Lei nº 9.503/97, com respectivos anexos e atualizações. Sistema viário. Traçado das vias. Sinalização de Trânsito. Normas gerais de circulação e conduta. Conhecimentos sobre condução, manutenção, limpeza e conservação de veículos. Noções de mecânica de autos. Inspeção do veículo. Troca de pneu. Postura. Direção defensiva. Proteção ao Meio Ambiente. Cidadania. Primeiros Socorros. Normas específicas de circulação e condução de veículos de emergência (art. 29, inciso VII, do Código de Trânsito Brasileiro, e Resolução CONTRAN nº 789/2020). Transporte seguro de pacientes e noções de biossegurança no transporte sanitário.",
+      "comuns": "medio",
+      "fases": []
+    },
+    {
+      "codigo": 6,
+      "nome": "Motorista (40h)",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "01 + CR (Serra Negra/SP: 1 + CR)",
+      "salario": "R$ 2.260,00",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 65,00",
+      "requisitos": [
+        "Ensino Médio Completo; Carteira Nacional de Habilitação – CNH válida, na categoria D ou E; curso especializado para condutores de veículos de emergência, devidamente concluído, nos termos da regulamentação do Conselho Nacional de Trânsito (CONTRAN), e estar legalmente habilitado para conduzir veículos de emergência."
+      ],
+      "area": "operacional",
+      "profissoes": [
+        "motorista"
+      ],
+      "especificos": "Código de Trânsito Brasileiro: Lei nº 9.503/97, com respectivos anexos e atualizações. Sistema viário. Traçado das vias. Sinalização de Trânsito. Normas gerais de circulação e conduta. Conhecimentos sobre condução, manutenção, limpeza e conservação de veículos. Noções de mecânica de autos. Inspeção do veículo. Troca de pneu. Postura. Direção defensiva. Proteção ao Meio Ambiente. Cidadania. Primeiros Socorros. Normas específicas de circulação e condução de veículos de emergência (art. 29, inciso VII, do Código de Trânsito Brasileiro, e Resolução CONTRAN nº 789/2020). Transporte seguro de pacientes e noções de biossegurança no transporte sanitário.",
+      "comuns": "medio",
+      "fases": []
+    },
+    {
+      "codigo": 7,
+      "nome": "Recepcionista",
+      "nivel": "medio",
+      "vagas": 5,
+      "vagasTexto": "05 + CR (Águas de Lindoia/SP: 1 + CR; Lindoia/SP: 1 + CR; Sede do CONISCA (Lindoia/SP): 1 + CR; Serra Negra/SP: 2 + CR)",
+      "salario": "R$ 1.912,24",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 65,00",
+      "requisitos": [
+        "Ensino Médio Completo e Conhecimentos em informática, especialmente em Word, Excel e navegação Web (internet)."
+      ],
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "Atendimento ao público presencial, telefônico e por meios eletrônicos. Técnicas de recepção, acolhimento, comunicação, cordialidade, postura profissional e relacionamento interpessoal. Identificação das necessidades dos usuários, prestação de informações, orientação e encaminhamento aos setores competentes. Atendimento humanizado, especialmente em estabelecimentos de saúde. Noções de acolhimento e fluxo de atendimento de pacientes e usuários dos serviços de saúde. Organização e controle da recepção. Registro de entrada e saída de pessoas, visitantes e usuários. Controle e atualização de registros de atendimento. Agendamento, confirmação, cancelamento e organização de horários e agendas. Atendimento telefônico: recebimento, realização e transferência de ligações, identificação de demandas, registro e transmissão de recados. Comunicação interna e externa. Recebimento, registro, distribuição e expedição de correspondências e documentos. Organização, classificação e arquivamento de documentos físicos e digitais. Noções de protocolo e controle de informações. Apoio administrativo: elaboração e digitação de documentos, preenchimento de formulários, organização de arquivos e controles. Comunicação por aplicativos de mensagens, inclusive WhatsApp: recebimento e envio de informações, encaminhamento de documentos, agendamentos e registro de solicitações. Ética profissional, discrição, sigilo, responsabilidade e preservação das informações institucionais. Noções de proteção de dados pessoais e sigilo das informações dos usuários, conforme a Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais – LGPD). Conhecimentos em informática: Microsoft Windows 10 ou versões mais recentes: área de trabalho, área de transferência, ícones, barra de tarefas e ferramentas, comandos e recursos; unidades de armazenamento; conceito de pastas, diretórios, arquivos e atalhos; visualização, exibição e manipulação de arquivos e pastas; uso dos menus, programas e aplicativos; painel de controle; interação com o conjunto de aplicativos MS-Office 2016 ou versões mais recentes. MS-Word 2016 ou versões mais recentes: barra de ferramentas, comandos, atalhos e recursos; editoração e processamento de textos; propriedades e estrutura básica dos documentos; distribuição de conteúdo na página; formatação; cabeçalho e rodapé; tabelas; impressão; inserção de objetos/imagens; campos predefinidos; envelopes, etiquetas, mala-direta; caixas de texto. MS-Excel 2016 ou versões mais recentes: barra de ferramentas, comandos, atalhos e recursos; funcionalidades e estrutura das planilhas; configuração de painéis e células; linhas, colunas, pastas, tabelas e gráficos; formatação; uso de fórmulas, funções e macros; impressão; inserção de objetos/imagens; campos predefinidos; controle de quebras e numeração de páginas; validação de dados e obtenção de dados externos; filtragens e classificação de dados. Correio Eletrônico: comandos, atalhos e recursos; uso do correio eletrônico; preparo e envio de mensagens; anexação de arquivos; modos de exibição; organização de e-mails, gerenciador de contatos. Internet: barra de ferramentas, comandos, atalhos e recursos dos principais navegadores; navegação e princípios de acesso à internet; downloads; conceitos de URL, links, sites, vírus, busca e impressão de páginas.",
+      "comuns": "medio",
+      "fases": []
+    },
+    {
+      "codigo": 8,
+      "nome": "Técnico de Enfermagem",
+      "nivel": "medio",
+      "vagas": 4,
+      "vagasTexto": "04 + CR (Águas de Lindoia/SP: 1 + CR; Lindoia/SP: 1 + CR; Serra Negra/SP: 1 + CR; Socorro/SP: 1 + CR)",
+      "salario": "R$ 3.022,72",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 65,00",
+      "requisitos": [
+        "Ensino Médio Completo, Curso Técnico em Enfermagem e registro no COREN-SP."
+      ],
+      "area": "saude_medio",
+      "profissoes": [
+        "tecnico_enfermagem"
+      ],
+      "especificos": "Sistema Único de Saúde (SUS). Programas de saúde pública: tipos, estrutura, princípios, funcionalidade e responsabilidades. Programa Nacional de Segurança do Paciente. Política de atenção integral a saúde da criança, adolescente, mulher, homem e idoso: conceito, princípio e diretrizes. Educação, prevenção e promoção em saúde. Programas e atividades de assistência integral à saúde individual e de grupos específicos, particularmente daqueles prioritários e de alto risco. Princípios de Microbiologia e Biossegurança. Noções de Anatomia e Fisiologia Humana. Assistência na enfermagem pediátrica, geriátrica, cirúrgica, pósoperatória, oncológica e de saúde mental. Assistência de enfermagem em urgência e emergência. Assistência de enfermagem em cuidados críticos e paliativos. Conforto, higiene e nutrição do paciente. Cálculo e administração de medicamentos, soluções e imunobiológicos. Medicamentos de alta vigilância e hemocomponentes. Materiais, equipamentos e instrumentos hospitalares. Infecção hospitalar. Atenção Primária. Humanização da assistência em saúde. Lei Federal nº 7.498, de 25 de junho de 1986, que dispõe sobre a regulamentação do exercício da Enfermagem. Decreto Federal nº 94.406, de 8 de junho de 1987, que regulamenta a Lei nº 7.498/1986. Resolução COFEN nº 564, de 6 de novembro de 2017 – Código de Ética dos Profissionais de Enfermagem. Lei Federal nº 8.080, de 19 de setembro de 1990 – Lei Orgânica da Saúde. Lei Federal nº 8.142, de 28 de dezembro de 1990 – participação da comunidade na gestão do SUS e transferências intergovernamentais de recursos financeiros na área da saúde. Decreto Federal nº 7.508, de 28 de junho de 2011 – regulamentação da Lei nº 8.080/1990. Portaria de Consolidação GM/MS nº 2, de 28 de setembro de 2017 – consolidação das normas sobre as políticas nacionais de saúde do SUS, e suas alterações. Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017, especialmente os artigos 157 a 162 – Programa Nacional de Segurança do Paciente, e suas alterações. Resolução da Diretoria Colegiada – RDC ANVISA nº 36, de 25 de julho de 2013 – ações para a segurança do paciente em serviços de saúde, e suas alterações. Norma Regulamentadora nº 32 (NR-32) – Segurança e Saúde no Trabalho em Serviços de Saúde, e suas atualizações.",
+      "comuns": "medio",
+      "fases": []
+    },
+    {
+      "codigo": 9,
+      "nome": "Enfermeiro",
+      "nivel": "superior",
+      "vagas": 2,
+      "vagasTexto": "02 + CR (Serra Negra/SP: 1 + CR; Socorro/SP: 1 + CR)",
+      "salario": "R$ 5.390,02",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 74,00",
+      "requisitos": [
+        "Ensino Superior Completo em Enfermagem e registro no COREN- SP."
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "enfermagem"
+      ],
+      "especificos": "Anatomia e Fisiologia Humana. Bioética. Vigilância em Saúde. Vigilância e Controle das Doenças Transmissíveis. Promoção da Saúde. Epidemiologia. Nutrição aplicada à Enfermagem. Microbiologia e Parasitologia Aplicada à Enfermagem. Imunologia. Farmacologia e farmacoterapia. Administração de medicamentos. Infecção hospitalar. Exame físico. Exames laboratoriais e de imagem: procedimento, coleta, punção, posicionamento e preparo. Procedimentos invasivos. Tratamento de feridas. Parâmetros vitais. Monitoramento Clínico. Oxigenoterapia e Nebulização. Mobilidade, transferência e segurança do paciente. Sistematização da Assistência de Enfermagem. Administração e gerenciamento em Enfermagem. Saúde Coletiva. Saúde do Trabalhador. Urgência e Emergência. Saúde do Idoso. Enfermagem Oncológica. Enfermagem na Saúde da Família. Enfermagem na Saúde da Mulher, na Saúde Materna e Neonatal. Enfermagem do Adulto, da Criança e do Adolescente. Enfermagem na Saúde Mental e Psiquiátrica. Enfermagem em Cuidados Intensivos. Enfermagem Perioperatória. Centro cirúrgico. Processos de Esterilização. Cuidados Paliativos. Políticas e Programas Públicos em Saúde. Atenção Primária. Humanização da assistência em saúde. Código de Ética dos Profissionais de Enfermagem: Resolução COFEN nº 564, de 6 de novembro de 2017, e suas alterações. Programa Nacional de Segurança do Paciente (PNSP): Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017, artigos 157 a 166, e suas alterações. Segurança do Paciente em Serviços de Saúde: Resolução RDC ANVISA nº 36, de 25 de julho de 2013, e suas alterações. Política Nacional de Atenção Básica (PNAB): princípios, diretrizes, organização e funcionamento da Atenção Básica no âmbito do Sistema Único de Saúde (SUS), conforme a Portaria de Consolidação GM/MS nº 2, de 28 de setembro de 2017, Anexo XXII, e suas alterações.",
+      "comuns": "superior",
+      "fases": []
+    },
+    {
+      "codigo": 10,
+      "nome": "Farmacêutico",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 + CR (Serra Negra/SP: 1 + CR)",
+      "salario": "R$ 4.193,81",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 74,00",
+      "requisitos": [
+        "Ensino Superior Completo em Farmácia e registro no CRF-SP."
+      ],
+      "area": "saude_superior",
+      "profissoes": [
+        "farmacia"
+      ],
+      "especificos": "Química farmacêutica e medicinal. Farmacologia. Farmacocinética. Farmacodinâmica. Farmacognosia. Farmacotécnica. Toxicologia. Farmácia hospitalar. Farmácia clínica. Interações medicamentosas. Reações adversas a medicamentos. Absorção, distribuição, metabolismo e eliminação de fármacos. Fracionamento e manipulação de medicamentos. Vias de administração de medicamentos. Fármacos que atuam nos principais sistemas orgânicos. Fármacos utilizados no tratamento de doenças infecciosas e neoplásicas. Psicofármacos. Antimicrobianos: classificação, mecanismos de ação, uso racional e resistência microbiana. Ciclo da Assistência Farmacêutica: seleção, programação, aquisição, armazenamento, distribuição e dispensação de medicamentos. Gestão de estoques e logística de abastecimento farmacêutico. Boas Práticas Farmacêuticas. Boas Práticas de Armazenamento e Distribuição de Medicamentos. Política Nacional de Medicamentos. Política Nacional de Assistência Farmacêutica. Componentes Básico, Estratégico e Especializado da Assistência Farmacêutica. Hórus – Sistema Nacional de Gestão da Assistência Farmacêutica. Farmacovigilância e tecnovigilância. Segurança do paciente e prevenção de erros de medicação. Parasitoses de interesse em Saúde Pública. Fitoterapia e medicamentos fitoterápicos no Sistema Único de Saúde (SUS). Atenção Farmacêutica e Cuidado Farmacêutico. Uso racional de medicamentos. Relação Nacional de Medicamentos Essenciais (RENAME) e suas atualizações. Medicamentos genéricos, similares e de referência. Medicamentos sujeitos a controle especial. Prescrição, dispensação e controle de medicamentos antimicrobianos. Plano de Ação Nacional de Prevenção e Controle da Resistência aos Antimicrobianos no Âmbito de Uma Só Saúde (PAN-BR 2026–2030). Política Nacional de Atenção Básica (PNAB): princípios, diretrizes, organização e funcionamento da Atenção Básica no âmbito do Sistema Único de Saúde (SUS), conforme a Portaria de Consolidação GM/MS nº 2, de 28 de setembro de 2017, Anexo XXII, e suas alterações. Vigilância Sanitária aplicada a medicamentos e estabelecimentos farmacêuticos. Legislação farmacêutica: Lei Federal nº 3.820/1960; Lei Federal nº 5.991/1973; Lei Federal nº 6.360/1976; Lei Federal nº 8.080/1990; Lei Federal nº 9.787/1999; Lei Federal nº 13.021/2014; Portaria SVS/MS nº 344/1998; Resolução RDC ANVISA nº 44/2009; Resolução RDC ANVISA nº 67/2007; Resolução RDC ANVISA nº 471/2021; e respectivas alterações. Código de Ética Farmacêutica: Resolução CFF nº 724/2022 e suas alterações.",
+      "comuns": "superior",
+      "fases": []
+    }
+  ],
+  "comuns": {
+    "c1": {
+      "Língua Portuguesa": "Interpretação de texto. Significação das palavras: sinônimos, antônimos, sentido próprio e figurado das palavras. Emprego das classes de palavras: substantivo, adjetivo, numeral e verbo. Ortografia. Reconhecimento de frases corretas e incorretas. Acentuação gráfica. Pontuação. Concordância verbal e nominal.",
+      "Matemática": "Conjuntos numéricos. Operações com números naturais e fracionários: adição, subtração, multiplicação e divisão. Sistema de Medidas Legais. Porcentagem. Sistema monetário nacional. Resolução de situações problema. Leitura e compreensão de tabelas e gráficos. Raciocínio lógico."
+    },
+    "medio": {
+      "Língua Portuguesa": "Interpretação de Texto. Significação das palavras: sinônimos, antônimos, sentido próprio e figurado das palavras. Ortografia Oficial. Pontuação. Acentuação. Emprego das classes de palavras: substantivo, adjetivo, numeral, pronome, verbo, advérbio, preposição, conjunção (classificação e sentido que imprime às relações entre as orações). Concordância verbal e nominal. Regência verbal e nominal. Crase. Sintaxe. Colocação pronominal.",
+      "Matemática": "Números inteiros e racionais: operações e propriedades. Grandezas proporcionais. Regra de três simples e composta. Porcentagem. Juros simples e compostos. Unidades de medida. Equação do 1º Grau. Resolução de situações-problema. Conceitos básicos de geometria: cálculo de área e cálculo de volume. Tabelas e gráficos. Raciocínio Lógico."
+    },
+    "superior": {
+      "Língua Portuguesa": "Interpretação de Texto. Significação das palavras: sinônimos, antônimos, sentido próprio e figurado das palavras. Ortografia Oficial. Pontuação. Acentuação. Emprego das classes de palavras: substantivo, adjetivo, numeral, pronome, verbo, advérbio, preposição, conjunção (classificação e sentido que imprime às relações entre as orações). Concordância verbal e nominal. Regência verbal e nominal. Crase. Sintaxe. Colocação pronominal.",
+      "Matemática": "Números inteiros e racionais: operações e propriedades. Grandezas proporcionais. Regra de três simples e composta. Porcentagem. Juros simples e compostos. Unidades de medida. Equação do 1º Grau. Resolução de situações-problema. Conceitos básicos de geometria: cálculo de área e cálculo de volume. Tabelas e gráficos. Raciocínio Lógico."
+    }
+  }
+}

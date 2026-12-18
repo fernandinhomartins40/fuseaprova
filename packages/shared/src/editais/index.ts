@@ -43,6 +43,7 @@ import { PACOTE_PRINCESA_2026 } from './princesa2026/pacote.js';
 import { PACOTE_TIO_HUGO_2026 } from './tioHugo2026/pacote.js';
 import { PACOTE_CIM_AMFRI_2026 } from './cimAmfri2026/pacote.js';
 import { PACOTE_DIVINOLANDIA_2026 } from './divinolandia2026/pacote.js';
+import { PACOTE_CONISCA_2026 } from './conisca2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -88,6 +89,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_TIO_HUGO_2026,
   PACOTE_CIM_AMFRI_2026,
   PACOTE_DIVINOLANDIA_2026,
+  PACOTE_CONISCA_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */
