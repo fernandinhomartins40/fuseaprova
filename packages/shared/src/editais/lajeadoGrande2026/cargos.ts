@@ -1,0 +1,227 @@
+/* Gerado por dados/editais/gerar_pacote_c.py a partir de dados/editais/lajeado-grande-sc-2026/edital.json. Não edite à mão. */
+import type { CargoDoEdital } from '../montagem.js';
+
+/** Prova de cada grupo de cargos nos 4 blocos do app (questões e pontos por questão). */
+export const PROVAS_LAJEADO_GRANDE = {
+  fundamental: {
+    portugues: {
+      questoes: 8,
+      peso: 0.25,
+    },
+    matematica: {
+      questoes: 6,
+      peso: 0.25,
+    },
+    gerais: {
+      questoes: 6,
+      peso: 0.25,
+    },
+    especificos: {
+      questoes: 20,
+      peso: 0.25,
+    },
+  },
+  medio: {
+    portugues: {
+      questoes: 8,
+      peso: 0.25,
+    },
+    matematica: {
+      questoes: 6,
+      peso: 0.25,
+    },
+    gerais: {
+      questoes: 6,
+      peso: 0.25,
+    },
+    especificos: {
+      questoes: 20,
+      peso: 0.25,
+    },
+  },
+  superior: {
+    portugues: {
+      questoes: 8,
+      peso: 0.25,
+    },
+    matematica: {
+      questoes: 6,
+      peso: 0.25,
+    },
+    gerais: {
+      questoes: 6,
+      peso: 0.25,
+    },
+    especificos: {
+      questoes: 20,
+      peso: 0.25,
+    },
+  },
+} as const;
+
+export const CARGOS_LAJEADO_GRANDE: readonly CargoDoEdital<keyof typeof PROVAS_LAJEADO_GRANDE>[] = [
+  {
+    codigo: 1,
+    nome: 'Auxiliar de Manutenção e Conservação - Feminino',
+    area: 'servicos_gerais',
+    profissoes: ['servicos_gerais'],
+    escolaridade: 'fundamental',
+    vagas: 4,
+    prova: 'fundamental',
+  },
+  {
+    codigo: 2,
+    nome: 'Auxiliar de Manutenção e Conservação - Masculino',
+    area: 'servicos_gerais',
+    profissoes: ['servicos_gerais'],
+    escolaridade: 'fundamental',
+    vagas: 1,
+    prova: 'fundamental',
+  },
+  {
+    codigo: 3,
+    nome: 'Eletricista',
+    area: 'operacional',
+    profissoes: ['eletricista'],
+    escolaridade: 'fundamental',
+    vagas: 1,
+    prova: 'fundamental',
+  },
+  {
+    codigo: 4,
+    nome: 'Merendeira',
+    area: 'servicos_gerais',
+    profissoes: ['merenda'],
+    escolaridade: 'fundamental',
+    vagas: 1,
+    prova: 'fundamental',
+  },
+  {
+    codigo: 5,
+    nome: 'Motorista',
+    area: 'operacional',
+    profissoes: ['motorista'],
+    escolaridade: 'fundamental',
+    vagas: null,
+    prova: 'fundamental',
+  },
+  {
+    codigo: 6,
+    nome: 'Motorista de Ônibus',
+    area: 'operacional',
+    profissoes: ['motorista'],
+    escolaridade: 'fundamental',
+    vagas: null,
+    prova: 'fundamental',
+  },
+  {
+    codigo: 7,
+    nome: 'Operador de Máquinas',
+    area: 'operacional',
+    profissoes: ['operador_maquinas'],
+    escolaridade: 'fundamental',
+    vagas: null,
+    prova: 'fundamental',
+  },
+  {
+    codigo: 8,
+    nome: 'Assistente de Educação Infantil',
+    area: 'educacao',
+    profissoes: ['apoio_escolar'],
+    escolaridade: 'medio',
+    vagas: 4,
+    prova: 'medio',
+  },
+  {
+    codigo: 9,
+    nome: 'Auxiliar de Saúde Bucal',
+    area: 'saude_medio',
+    profissoes: ['saude_bucal'],
+    escolaridade: 'medio',
+    vagas: 1,
+    prova: 'medio',
+  },
+  {
+    codigo: 10,
+    nome: 'Fonoaudiólogo',
+    area: 'saude_superior',
+    profissoes: ['fonoaudiologia'],
+    escolaridade: 'superior',
+    vagas: 1,
+    prova: 'superior',
+  },
+  {
+    codigo: 11,
+    nome: 'Nutricionista',
+    area: 'saude_superior',
+    profissoes: ['nutricao'],
+    escolaridade: 'superior',
+    vagas: null,
+    prova: 'superior',
+  },
+  {
+    codigo: 12,
+    nome: 'Odontólogo',
+    area: 'saude_superior',
+    profissoes: ['odontologia'],
+    escolaridade: 'superior',
+    vagas: 1,
+    prova: 'superior',
+  },
+  {
+    codigo: 13,
+    nome: 'Psicólogo',
+    area: 'saude_superior',
+    profissoes: ['psicologia'],
+    escolaridade: 'superior',
+    vagas: 1,
+    prova: 'superior',
+  },
+  {
+    codigo: 14,
+    nome: 'Professor de Educação Especial',
+    area: 'educacao',
+    profissoes: ['professor', 'apoio_escolar'],
+    escolaridade: 'superior',
+    vagas: null,
+    prova: 'superior',
+  },
+  {
+    codigo: 15,
+    nome: 'Professor de Educação Física',
+    area: 'educacao',
+    profissoes: ['educacao_fisica'],
+    escolaridade: 'superior',
+    vagas: 1,
+    prova: 'superior',
+  },
+  {
+    codigo: 16,
+    nome: 'Profissional de Educação Física',
+    area: 'educacao',
+    profissoes: ['educacao_fisica'],
+    escolaridade: 'superior',
+    vagas: 1,
+    prova: 'superior',
+  },
+];
+
+/** Conteúdo comum de cada cargo (chave em COMUNS_LAJEADO_GRANDE). */
+export const COMUNS_DO_CARGO_LAJEADO_GRANDE: Readonly<Record<number, string>> = {
+  '1': 'fundamental',
+  '2': 'fundamental',
+  '3': 'fundamental',
+  '4': 'fundamental',
+  '5': 'fundamental',
+  '6': 'fundamental',
+  '7': 'fundamental',
+  '8': 'medio',
+  '9': 'medio',
+  '10': 'superior',
+  '11': 'superior',
+  '12': 'superior',
+  '13': 'superior',
+  '14': 'superior',
+  '15': 'superior',
+  '16': 'superior',
+};
