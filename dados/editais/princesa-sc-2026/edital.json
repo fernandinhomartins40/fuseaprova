@@ -1,0 +1,331 @@
+{
+  "slug": "princesa-sc-2026",
+  "pasta": "princesa2026",
+  "constante": "PRINCESA",
+  "municipio": "Princesa",
+  "uf": "SC",
+  "ano": 2026,
+  "banca": "AMEOSC",
+  "dataProva": "2027-01-31",
+  "cadastroReserva": true,
+  "nomeConcurso": "Processo Seletivo da Prefeitura de Princesa-SC 2026/27",
+  "orgao": "Prefeitura Municipal de Princesa",
+  "numero": "Processo Seletivo, Edital nº 002/2026",
+  "publicacao": "2026-12-11",
+  "regime": "Contratação temporária por excepcional interesse público, vinculada ao Regime Estatutário e ao RGPS (preâmbulo).",
+  "validade": "01 (um) ano, contado da homologação, prorrogável uma única vez por igual período (item 1.8).",
+  "links": [
+    {
+      "titulo": "Página do processo seletivo na AMEOSC",
+      "url": "https://ameosc.selecao.net.br/informacoes/2570/"
+    },
+    {
+      "titulo": "Edital de Processo Seletivo 002/2026",
+      "url": "https://anexos-r2.selecao.net.br/uploads/98/concursos/2570/anexos/08add6cd-edfa-465e-b1c4-119894dd85d5.pdf"
+    },
+    {
+      "titulo": "Extrato do Edital 002/2026",
+      "url": "https://anexos-r2.selecao.net.br/uploads/98/concursos/2570/anexos/4f9d9b20-aa78-46d9-9e07-b7067eec7a74.pdf"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-12-11",
+      "texto": "Publicação do Edital"
+    },
+    {
+      "inicio": "2026-12-11",
+      "texto": "Prazo para realização de inscrição",
+      "fim": "2027-01-11"
+    },
+    {
+      "inicio": "2026-12-11",
+      "texto": "Solicitação de condições especiais para realização da prova objetiva",
+      "fim": "2027-01-11"
+    },
+    {
+      "inicio": "2026-12-11",
+      "texto": "Envio dos documentos para inscritos na condição de Pessoa com Deficiência (PcD)",
+      "fim": "2027-01-11"
+    },
+    {
+      "inicio": "2026-12-11",
+      "texto": "Pedido de isenção da taxa de inscrição",
+      "fim": "2026-12-18"
+    },
+    {
+      "inicio": "2026-12-21",
+      "texto": "Resultado Preliminar da relação de isenção da taxa de inscrição"
+    },
+    {
+      "inicio": "2026-12-22",
+      "texto": "Prazo para interposição de recurso em face do indeferimento do pedido de isenção de taxa de inscrição",
+      "fim": "2026-12-23"
+    },
+    {
+      "inicio": "2027-01-04",
+      "texto": "Parecer de recurso interposto em face do indeferimento do pedido de isenção de taxa de inscrição"
+    },
+    {
+      "inicio": "2027-01-04",
+      "texto": "Resultado Definitivo da relação de isenção da taxa de inscrição"
+    },
+    {
+      "inicio": "2027-01-04",
+      "texto": "Prazo para pagamento da taxa de inscrição para o candidato que teve pedido de isenção de taxa indeferida",
+      "fim": "2027-01-12"
+    },
+    {
+      "inicio": "2027-01-12",
+      "texto": "Último prazo para pagamento da taxa de inscrição"
+    },
+    {
+      "inicio": "2027-01-14",
+      "texto": "Relação Preliminar das inscrições homologadas"
+    },
+    {
+      "inicio": "2027-01-15",
+      "texto": "Prazo para interposição de recurso em face de inscrição indeferida",
+      "fim": "2027-01-17"
+    },
+    {
+      "inicio": "2027-01-19",
+      "texto": "Parecer de recurso interposto em face das inscrições indeferidas"
+    },
+    {
+      "inicio": "2027-01-19",
+      "texto": "Relação Definitiva das inscrições homologadas"
+    },
+    {
+      "inicio": "2027-01-21",
+      "texto": "Relação dos pedidos de condição especial para realização da prova objetiva"
+    },
+    {
+      "inicio": "2027-01-25",
+      "texto": "Resultado Preliminar da análise de inscrição na condição de Pessoa com Deficiência (PcD)"
+    },
+    {
+      "inicio": "2027-01-26",
+      "texto": "Prazo para interposição de recurso em face do indeferimento dos pedidos de Pessoa com Deficiência (PcD)",
+      "fim": "2027-01-27"
+    },
+    {
+      "inicio": "2027-01-26",
+      "texto": "Ensalamento"
+    },
+    {
+      "inicio": "2027-01-29",
+      "texto": "Documento que regulamenta a prova prática"
+    },
+    {
+      "inicio": "2027-01-29",
+      "texto": "Parecer de recurso interposto em face do indeferimento do pedido de Pessoa com Deficiência (PcD)"
+    },
+    {
+      "inicio": "2027-01-29",
+      "texto": "Resultado Definitivo da análise de inscrição na condição de Pessoa com Deficiência (PcD)"
+    },
+    {
+      "inicio": "2027-01-31",
+      "texto": "Prova Objetiva"
+    },
+    {
+      "inicio": "2027-01-31",
+      "texto": "Prova Prática"
+    },
+    {
+      "inicio": "2027-02-01",
+      "texto": "Gabarito Preliminar e Cadernos de Provas"
+    },
+    {
+      "inicio": "2026-02-01",
+      "texto": "Resultado Preliminar da prova prática"
+    },
+    {
+      "inicio": "2027-02-02",
+      "texto": "Prazo para interposição de recurso em face do resultado preliminar da prova prática",
+      "fim": "2027-02-03"
+    },
+    {
+      "inicio": "2027-02-02",
+      "texto": "Prazo para interposição de recurso em face das questões da prova objetiva e do gabarito preliminar",
+      "fim": "2027-02-03"
+    },
+    {
+      "inicio": "2027-02-11",
+      "texto": "Parecer de recurso interposto em face do resultado preliminar da prova prática"
+    },
+    {
+      "inicio": "2027-02-11",
+      "texto": "Resultado Definitivo da prova prática"
+    },
+    {
+      "inicio": "2027-02-15",
+      "texto": "Parecer de recurso interposto em face das questões da prova objetiva e do gabarito preliminar"
+    },
+    {
+      "inicio": "2027-02-15",
+      "texto": "Gabarito Definitivo"
+    },
+    {
+      "inicio": "2027-02-16",
+      "texto": "Sessão Pública"
+    },
+    {
+      "inicio": "2027-02-16",
+      "texto": "Resultado Preliminar Geral"
+    },
+    {
+      "inicio": "2027-02-17",
+      "texto": "Prazo para interposição de recurso em face do Resultado Preliminar Geral",
+      "fim": "2027-02-18"
+    },
+    {
+      "inicio": "2027-02-19",
+      "texto": "Parecer de recurso interposto em face do Resultado Preliminar Geral"
+    },
+    {
+      "inicio": "2027-02-19",
+      "texto": "Resultado Definitivo Geral"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-12-11",
+    "fim": "2027-01-11"
+  },
+  "provas": [
+    {
+      "nivel": "geral",
+      "materias": [
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 14,
+          "valor": 0.5,
+          "total": 7.0
+        },
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 3,
+          "valor": 0.5,
+          "total": 1.5
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 3,
+          "valor": 0.5,
+          "total": 1.5
+        }
+      ]
+    },
+    {
+      "nivel": "operacional",
+      "materias": [
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 14,
+          "valor": 0.15,
+          "total": 2.1
+        },
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 3,
+          "valor": 0.15,
+          "total": 0.45
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 3,
+          "valor": 0.15,
+          "total": 0.45
+        }
+      ]
+    }
+  ],
+  "notaMinima": "Fisioterapeuta e Auxiliar de Ensino: mínimo de 4,00 pontos na objetiva de 10,00 (item 9.9); Agente de Apoio Operacional: 1,00 de 3,00 na objetiva, mais a prova prática (itens 9.10 e 10).",
+  "retificacoes": [],
+  "cargos": [
+    {
+      "codigo": 1,
+      "nome": "Fisioterapeuta",
+      "nivel": "superior",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 3.100,16",
+      "carga": "20 horas",
+      "taxa": "R$ 110,00",
+      "requisitos": [
+        "Portador do Diploma ou Certificado de conclusão de Curso Superior em Fisioterapia com Registro no Conselho Regional de Fisioterapia – COFFITO."
+      ],
+      "especificos": "1) Políticas Públicas de Saúde, Legislação do SUS, Atenção Primária e Ética Profissional: 1.1 Princípios, diretrizes, organização, descentralização e financiamento do Sistema Único de Saúde (SUS - Leis Federais nº 8.080/1990 e nº 8.142/1990); 1.2 Política Nacional de Atenção Básica (PNAB) e atuação do fisioterapeuta na Estratégia Saúde da Família (ESF): apoio matricial, clínica ampliada, interdisciplinaridade e acolhimento com classificação de risco; 1.3 Política Nacional de Humanização (HumanizaSUS): diretrizes de acolhimento, ambiência e valorização do trabalho e do usuário; 1.4 Controle social no SUS: papel dos Conselhos Locais e Municipais de Saúde, monitoramento institucional e avaliação de impacto das ações de saúde por meio de indicadores epidemiológicos e operacionais; 1.5 Diretrizes da Educação Permanente em Saúde e articulação de redes intersetoriais de cuidado integral; 1.6 Regulamentação da profissão de Fisioterapeuta (Decreto-Lei nº 938/1969 e Lei Federal nº 6.316/1975) e Código de Ética e Deontologia da Fisioterapia (Resolução COFFITO nº 424/2013); 1.7 Registro documental em fisioterapia: prontuários clínicos, fichas de evolução, elaboração de relatórios técnicos e emissão de laudos e pareceres fisioterapêuticos. 2) Semiologia Cinético-Funcional, Recursos Terapêuticos e Métodos de Intervenção: 2.1 Semiologia e propedêutica fisioterapêutica: anamnese clínica, inspeção, palpação, goniometria, testes de força muscular, avaliação postural e testes provocativos específicos; 2.2 Diagnóstico e prognóstico cinéticofuncional em diferentes patologias e faixas etárias; 2.3 Cinesioterapia: princípios biofísicos dos exercícios passivos, ativo-assistidos, livres e resistidos, alongamentos, treinos proprioceptivos, facilitação neuromuscular proprioceptiva e coordenação motora; 2.4 Recursos manuais e mecânicos: técnicas de massoterapia, liberação miofascial, trações vertebrais/articulares e mobilização articular; 2.5 Eletrotermofototerapia: fundamentos, dosimetria, indicações e contraindicações de correntes terapêuticas (TENS, FES, corrente russa), ultrassom terapêutico, laserterapia e recursos térmicos (crioterapia e calor superficial/profundo); 2.6 Fisioterapia respiratória: manobras desobstrutivas de higiene brônquica, padrões ventilatórios reexpansivos, controle da respiração e aerossolterapia/nebulizações. 3) Fisioterapia nas Especialidades Clínicas e Cirúrgicas: 3.1 Traumato-Ortopedia: reabilitação de fraturas, luxações, entorses, lesões ligamentares, pós-operatório ortopédico imediato e tardio, e condutas fisioterapêuticas em pacientes com imobilizações e tratamentos com gesso; 3.2 Reumatologia: diagnóstico cinéticofuncional e manejo fisioterapêutico de osteoartrose, artrite reumatoide, fibromialgia, espondiloartropatias e dor crônica musculoesquelética; 3.3 Cardiologia e Pneumologia: avaliação e reabilitação cardiovascular e pulmonar em doenças obstrutivas e restritivas (asma, DPOC, bronquiectasias), hipertensão arterial sistêmica e insuficiência cardíaca; 3.4 Neurologia (adulto e pediatria): intervenção fisioterapêutica em sequelas de Acidente Vascular Encefálico (AVE), Traumatismo Cranioencefálico (TCE), lesão medular, neuropatias periféricas, Doença de Parkinson e demências; 3.5 Fisioterapia na Saúde da Mulher (Ginecologia e Obstetrícia): alterações posturais e biomecânicas da gestação, assistência fisioterapêutica preventiva e de alívio no pré-parto, parto humanizado e puerpério, e reabilitação de disfunções do assoalho pélvico; 3.6 Pediatria: marcos do desenvolvimento neuropsicomotor infantil (DNPM) típico e atípico, intervenção precoce, torcicolo congênito, afecções neuromotoras e deformidades posturais da infância. 4) Saúde Coletiva, Ergonomia, Promoção da Saúde e Grupos Terapêuticos: 4.1 Planejamento, dinâmica e coordenação de ações e programas coletivos de fisioterapia preventiva voltados à redução de processos incapacitantes e desenvolvimento da consciência corporal; 4.2 Abordagem e condução de grupos terapêuticos e educativos na atenção primária: atenção aos programas de Hipertensão e Diabetes (Hiperdia), gestantes, pessoas com obesidade e promoção de hábitos saudáveis; 4.3 Ergonomia e educação postural em ambientes institucionais (escolas e creches): orientações sobre mobiliário escolar, peso e transporte adequado de materiais didáticos, prevenção de desvios posturais e hábitos ergonômicos na infância e adolescência; 4.4 Saúde do trabalhador: prevenção e controle de Lesões por Esforços Repetitivos e Distúrbios Osteomusculares Relacionados ao Trabalho (LER/DORT); 4.5 Fisioterapia em Geriatria e Gerontologia: envelhecimento ativo, senescência e senilidade, avaliação funcional global do idoso, sarcopenia, treino de equilíbrio e prevenção de quedas. 5) Atenção Domiciliar, Reabilitação de Pacientes Crônicos e Inclusão Social: 5.1 Diretrizes e protocolos da Fisioterapia na Atenção Domiciliar (Home Care): planejamento e execução de visitas domiciliares, adaptações ambientais e eliminação de barreiras arquitetônicas no ambiente residencial; 5.2 Assistência fisioterapêutica a pacientes com enfermidades crônicas ou neurodegenerativas, acamados ou com mobilidade restrita: prevenção de deformidades articulares, contraturas, estase respiratória e lesões por pressão; 5.3 Capacitação, orientação e suporte ergonômico a cuidadores e familiares no manuseio, posicionamento leito-poltrona, transferências, mudanças de decúbito e auxílio nas Atividades de Vida Diária (AVD); 5.4 Treinamento e reeducação funcional para resgate e manutenção da autonomia e independência física de usuários com incapacidades funcionais; 5.5 Inclusão social e acessibilidade de pessoas com deficiência física e motora transitória ou permanente (Lei Brasileira de Inclusão da Pessoa com Deficiência - Lei Federal nº 13.146/2015); 5.6 Critérios técnicos para encaminhamento e contrarreferência a serviços especializados de média e alta complexidade. 6) Observação: Nas questões da prova objetiva poderão ser utilizados dispositivos legais que, ainda que não estejam expressamente listados acima, guardem relação com o cargo, suas atribuições e conteúdo programático previsto.",
+      "comuns": "superior",
+      "prova": "geral",
+      "area": "saude_superior",
+      "profissoes": [
+        "fisioterapia"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 2,
+      "nome": "Auxiliar de Ensino",
+      "nivel": "medio",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 3.120,00 (Ref. 40 horas)",
+      "carga": "20 ou 40 horas",
+      "taxa": "R$ 90,00",
+      "requisitos": [
+        "Portador do Diploma ou Certificado de conclusão de Ensino Médio."
+      ],
+      "especificos": "1) Legislação, Marcos Normativos e Fundamentos da Educação Especial Inclusiva: 1.1 Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência - Lei Federal nº 13.146/2015): princípios, conceitos de acessibilidade, barreiras, direito à educação e fundamentação legal do profissional de apoio escolar (Art. 3º, XIII); 1.2 Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista (Lei Federal nº 12.764/2012 e Lei Federal nº 13.977/2020) e diretrizes do acompanhante especializado; 1.3 Lei de Diretrizes e Bases da Educação Nacional (LDB - Lei Federal nº 9.394/1996 e suas alterações): princípios gerais da educação e dispositivos da modalidade de Educação Especial; 1.4 Estatuto da Criança e do Adolescente (ECA - Lei Federal nº 8.069/1990): direitos fundamentais, proteção integral, dignidade, integridade física, psíquica e moral; 1.5 Ética no serviço público, sigilo funcional, confidencialidade de prontuários, dados pessoais e informações institucionais; 1.6 Concepções sobre diversidade, educação inclusiva, combate ao capacitismo e enfrentamento de preconceitos na comunidade escolar. 2) Desenvolvimento Humano, Acessibilidade e Tecnologia Assistiva: 2.1 Fases do desenvolvimento infantil e na adolescência: aspectos físicos, motores, cognitivos, emocionais e sociais; 2.2 Características, especificidades e potencialidades do público-alvo da Educação Especial: deficiência física, intelectual, visual, auditiva, deficiência múltipla e Transtorno do Espectro Autista (TEA); 2.3 Tipologias de barreiras no contexto educacional: arquitetônicas, urbanísticas, de transporte, comunicacionais e atitudinais; 2.4 Fundamentos e modalidades de Tecnologia Assistiva (TA) voltados à mobilidade, acessibilidade pedagógica e vida prática; 2.5 Comunicação Aumentativa e Alternativa (CAA): conceitos, tipologias, recursos de baixa e alta tecnologia, pranchas de comunicação, símbolos gráficos e sistemas pictográficos; 2.6 Instrumentos de acompanhamento pedagógico: noções teóricas, estrutura e finalidades do Plano Educacional Individualizado (PEI) e do Plano de Atendimento Educacional Especializado (PAEE). 3) Atividades de Vida Diária (AVD), Ergonomia e Mobilidade Funcional: 3.1 Atividades de Vida Diária (AVDs) e Atividades Instrumentais de Vida Diária (AIVDs): conceitos, importância no desenvolvimento biopsicossocial e fomento da autonomia e independência funcional; 3.2 Higiene e asseio corporal na infância e adolescência: controle esfincteriano, etapas do desfralde, processos de troca de fraldas, lavagem das mãos, cuidados íntimos e biossegurança escolar; 3.3 Nutrição, alimentação escolar e hidratação: fases da deglutição, riscos de broncoaspiração, prevenção de engasgos, ergonomia no momento das refeições e adaptações de utensílios alimentares; 3.4 Biomecânica corporal e ergonomia no manuseio de pessoas com deficiência: postura, alinhamento corporal, técnicas de transferência segura (leito, cadeira de rodas, vaso sanitário, carteira escolar) e prevenção de quedas; 3.5 Dispositivos de auxílio à locomoção: manuseio, tipos, conservação e funcionamento de cadeiras de rodas manuais e motorizadas, andadores, bengalas, muletas e órteses. 4) Dinâmica Escolar, Rotinas, Convivência e Mediação Comportamental: 4.1 Estruturação de rotinas escolares e previsibilidade temporal/espacial para estudantes com necessidades educacionais específicas: pistas visuais, agendas estruturadas e transições entre ambientes e atividades; 4.2 Socialização, interação entre pares e convivência escolar em atividades recreativas, esportivas, culturais e extraclasses; 4.3 Fundamentos sobre autorregulação emocional e comportamental na infância e adolescência: estímulos sensoriais, hipossensibilidade, hipersensibilidade, noções de sobrecarga sensorial no TEA e intervenções não punitivas; 4.4 Diferenciação de papéis no ambiente escolar: distinção técnico-institucional entre as atribuições de apoio escolar às atividades de vida diária, à docência do professor regente, a atuação do segundo professor de turma e as funções do professor do AEE. 5) Segurança no Ambiente Escolar, Prevenção de Riscos e Primeiros Socorros: 5.1 Noções de prevenção de acidentes e segurança física em pátios, banheiros, salas de aula, escadas e parques infantis; 5.2 Legislação sobre combate à intimidação sistemática: Programa de Combate ao Bullying e ao Cyberbullying (Lei Federal nº 13.185/2015 e Lei Federal nº 14.811/2024); 5.3 Primeiros socorros em ambiente escolar conforme a Lei Lucas (Lei Federal nº 13.722/2018): condutas teóricas em casos de obstrução de vias aéreas por corpo estranho (manobras de desengasgo/Heimlich), crises convulsivas, desmaios, escoriações, traumatismos, sangramentos nasais e queimaduras; 5.4 Protocolos de comunicação institucional de incidentes, vigilância preventiva e fluxos de acionamento de serviços de emergência (SAMU e Corpo de Bombeiros). 6) Observação: Nas questões da prova objetiva poderão ser utilizados dispositivos legais que, ainda que não estejam expressamente listados acima, guardem relação com o cargo, suas atribuições e conteúdo programático previsto.",
+      "comuns": "medio",
+      "prova": "geral",
+      "area": "educacao",
+      "profissoes": [
+        "apoio_escolar"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 3,
+      "nome": "Agente de Apoio Operacional (CNH categoria D)",
+      "nivel": "fundamental",
+      "vagas": null,
+      "vagasTexto": "CR",
+      "salario": "R$ 2.949,54",
+      "carga": "40 horas",
+      "taxa": "R$ 70,00",
+      "requisitos": [
+        "Certificado de Conclusão da 4ª série do Ensino Fundamental ou equivalente e Carteira Nacional de Habilitação, categoria D."
+      ],
+      "especificos": "1) Legislação de Trânsito e Normas Gerais do CTB: 1.1 Código de Trânsito Brasileiro (CTB - Lei nº 9.503/1997 e alterações vigentes: conceitos, definições e normas gerais de circulação e conduta; 1.2 Categoria de Habilitação \"D\": requisitos, atribuições e normas para condutores profissionais; 1.3 Sinalização de trânsito: vertical, horizontal, luminosa, sonora, gestual e dispositivos auxiliares; 1.4 Infrações, penalidades, medidas administrativas e crimes de trânsito; 1.5 Legislação sobre transporte de passageiros (ônibus, micro-ônibus, ambulâncias) e transporte de cargas e materiais. 2) Direção Defensiva, Prevenção de Acidentes e Condução Veicular: 2.1 Conceitos, elementos básicos e tipos de direção defensiva (preventiva e corretiva); 2.2 Análise e enfrentamento de condições adversas (iluminação, tempo, via, trânsito, veículo, carga, passageiro e condutor); 2.3 Técnicas de condução segura de veículos leves, motocicletas e de grande porte (caminhões, ônibus, micro-ônibus, ambulâncias); 2.4 Cuidados de segurança no transporte coletivo de passageiros, veículos de emergência e acomodação/fixação de cargas; 2.5 Física da conduta veicular: aquaplanagem, força centrífuga, distância de reação, de travagem e de parada. 3) Operação e Técnicas de Manejo de Máquinas Pesadas e Agrícolas: 3.1 Princípios de funcionamento e painéis de controle de tratores agrícolas, rolo compactador vibratório, pá carregadeira, motoniveladora, trator de esteiras, retroescavadeira e escavadeira hidráulica; 3.2 Técnicas de operação e movimentação de terra, escavação, nivelamento, compactação e corte; 3.3 Procedimentos de segurança na partida, estabilização, operação, deslocamento e desligamento de máquinas pesadas; 3.4 Utilização de implementos, acoplamentos, sistemas hidráulicos e tomada de força (TDF). 4) Mecânica Veicular, Manutenção Preventiva, Corretiva e Conservação: 4.1 Funcionamento de motores a combustão interna (ciclos Otto e Diesel); 4.2 Sistemas mecânicos e elétricos veiculares: alimentação, lubrificação, arrefecimento, transmissão, suspensão, direção e freios (hidráulico e a ar); 4.3 Procedimentos de vistoria e checagem diária: verificação do nível de água, óleo do cárter, combustível, fluido de freio e teste do sistema elétrico e de iluminação; 4.4 Conservação, desgaste, calibração e substituição de pneus; 4.5 Lubrificação, limpeza, acondicionamento de peças, pequenos reparos e manutenção preventiva e corretiva de veículos, máquinas e implementos. 5) Rotinas Operacionais, Gestão de Frota e Documentação: 5.1 Preenchimento, controle e organização de diários de bordo, relatórios de rodagem e ordens de serviço; 5.2 Planejamento de itinerários, rotas, horários, número de viagens e cumprimento de cronogramas; 5.3 Procedimentos para recolhimento, estacionamento, abastecimento e guarda de veículos e máquinas em garagens e pátios oficiais; 5.4 Procedimentos operacionais em casos de avarias, falhas mecânicas, acidentes e anomalias durante o trajeto. 6) Segurança do Trabalho, Uso de EPIs e Primeiros Socorros: 6.1 Equipamentos de Proteção Individual (EPI) e Coletiva (EPC - NR-06): obrigatoriedade, conservação e uso adequado na operação de máquinas e veículos; 6.2 Segurança no trabalho com máquinas e equipamentos (NR-12) e ergonomia do condutor/operador; 6.3 Noções de primeiros socorros em acidentes de trânsito e de trabalho: sinalização do local, isolamento, avaliação primária de vítimas, suporte básico de vida e acionamento de resgate especializado; 6.4 Prevenção e combate a incêndios em veículos e máquinas: uso e manutenção de extintores de incêndio. 7) Observação: Nas questões da prova objetiva poderão ser utilizados dispositivos legais que, ainda que não estejam expressamente listados acima, guardem relação com o cargo, suas atribuições e conteúdo programático previsto.",
+      "comuns": "fundamental",
+      "prova": "operacional",
+      "area": "operacional",
+      "profissoes": [
+        "motorista"
+      ],
+      "fases": [
+        {
+          "nome": "Prova prática",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "A objetiva vale 3,00 pontos e a prática completa a nota (item 10)."
+        }
+      ]
+    }
+  ],
+  "comuns": {
+    "superior": {
+      "Língua Portuguesa": "1) Análise e Interpretação de Texto: Estratégias de leitura e compreensão textual. Identificação de ideias principais, secundárias e implícitas. Inferência de informações. Tipos textuais: narrativo, descritivo, argumentativo, expositivo e injuntivo. Coerência e coesão textual. 2) Acentuação Tônica e Gráfica: Regras de acentuação gráfica: oxítonas, paroxítonas e proparoxítonas. Acentuação diferencial. 3) Análise Sintática: Termos essenciais da oração: sujeito e predicado. Termos integrantes da oração: complementos verbais (objeto direto e indireto), complemento nominal, agente da passiva. Termos acessórios da oração: adjunto adnominal, adjunto adverbial, aposto e vocativo. Orações coordenadas e subordinadas: substantivas, adjetivas e adverbiais. 4) Concordância Verbal e Nominal: Regras gerais de concordância verbal. Concordância nominal: regras de acordo com o gênero e número. Casos especiais de concordância. 5) Regência Verbal e Nominal: Regência verbal: complementos exigidos pelos verbos. Regência nominal: relações entre nomes e seus complementos. 6) Predicação Verbal: Tipos de predicado: nominal, verbal e verbo-nominal. Predicativo do sujeito e do objeto. 7) Crase: Regras de uso do acento indicativo de crase. Casos obrigatórios e facultativos. 8) Colocação Pronominal: Próclise, mesóclise e ênclise. Regras de colocação dos pronomes oblíquos átonos. 9) Pontuação Gráfica: Uso correto dos sinais de pontuação: ponto final, vírgula, ponto e vírgula, dois pontos, ponto de exclamação e ponto de interrogação. Emprego do travessão e das aspas. 10) Vícios de Linguagem: Ambiguidade, cacofonia, eco, barbarismo, solecismo, estrangeirismo, pleonasmo, redundância, arcaísmo, neologismo, entre outros. 11) Ortografia (Novo Acordo Ortográfico da Língua Portuguesa).",
+      "Conhecimentos Gerais": "1) Fundamentos e aspectos socioeconômicos, culturais, artísticos, históricos, políticos e geográficos do mundo, do Brasil, do Estado de Santa Catarina e do Município. 2) Atualidades e acontecimentos relevantes no Brasil e no mundo, divulgados por diferentes meios de comunicação, relacionados às áreas de política, economia, sociedade, educação, ciência, tecnologia, cultura, esportes, meio ambiente, sustentabilidade, saúde, segurança pública, justiça, cidadania, direitos humanos e relações internacionais. 3) Aspectos históricos, geográficos, econômicos, culturais e sociais do Estado de Santa Catarina e do Município. 4) Lei Orgânica do Município de Princesa e suas atualizações (https://leismunicipais.com.br/a1/lei-organicaprincesa-sc)."
+    },
+    "medio": {
+      "Língua Portuguesa": "1) Análise e Interpretação de Texto: Estratégias de leitura e compreensão textual. Identificação de ideias principais, secundárias e implícitas. Inferência de informações. Tipos textuais: narrativo, descritivo, argumentativo, expositivo e injuntivo. Coerência e coesão textual. 2) Acentuação Tônica e Gráfica: Regras de acentuação gráfica: oxítonas, paroxítonas e proparoxítonas. Acentuação diferencial. 3) Análise Sintática: Termos essenciais da oração: sujeito e predicado. Termos integrantes da oração: complementos verbais (objeto direto e indireto), complemento nominal, agente da passiva. Termos acessórios da oração: adjunto adnominal, adjunto adverbial, aposto e vocativo. Orações coordenadas e subordinadas: substantivas, adjetivas e adverbiais. 4) Concordância Verbal e Nominal: Regras gerais de concordância verbal. Concordância nominal: regras de acordo com o gênero e número. Casos especiais de concordância. 5) Regência Verbal e Nominal: Regência verbal: complementos exigidos pelos verbos. Regência nominal: relações entre nomes e seus complementos. 6) Predicação Verbal: Tipos de predicado: nominal, verbal e verbo-nominal. Predicativo do sujeito e do objeto. 7) Crase: Regras de uso do acento indicativo de crase. Casos obrigatórios e facultativos. 8) Colocação Pronominal: Próclise, mesóclise e ênclise. Regras de colocação dos pronomes oblíquos átonos. 9) Pontuação Gráfica: Uso correto dos sinais de pontuação: ponto final, vírgula, ponto e vírgula, dois pontos, ponto de exclamação e ponto de interrogação. Emprego do travessão e das aspas. 10) Vícios de Linguagem: Ambiguidade, cacofonia, eco, barbarismo, solecismo, estrangeirismo, pleonasmo, redundância, arcaísmo, neologismo, entre outros. 11) Ortografia (Novo Acordo Ortográfico da Língua Portuguesa).",
+      "Conhecimentos Gerais": "1) Fundamentos e aspectos socioeconômicos, culturais, artísticos, históricos, políticos e geográficos do mundo, do Brasil, do Estado de Santa Catarina e do Município. 2) Atualidades e acontecimentos relevantes no Brasil e no mundo, divulgados por diferentes meios de comunicação, relacionados às áreas de política, economia, sociedade, educação, ciência, tecnologia, cultura, esportes, meio ambiente, sustentabilidade, saúde, segurança pública, justiça, cidadania, direitos humanos e relações internacionais. 3) Aspectos históricos, geográficos, econômicos, culturais e sociais do Estado de Santa Catarina e do Município. 4) Lei Orgânica do Município de Princesa e suas atualizações (https://leismunicipais.com.br/a1/lei-organicaprincesa-sc)."
+    },
+    "fundamental": {
+      "Língua Portuguesa": "1) Leitura e interpretação de textos: Compreensão de textos verbais e não verbais. Identificação da ideia principal e de informações explícitas e implícitas. Finalidade do texto. Sentido de palavras e expressões no contexto. 2) Ortografia oficial: Escrita correta de palavras. Uso de letras e dígrafos. Emprego de maiúsculas e minúsculas. 3) Acentuação gráfica: Regras de acentuação. Monossílabos tônicos. Oxítonas, paroxítonas e proparoxítonas. 4) Pontuação: Emprego de ponto final, exclamação, interrogação e vírgula em situações simples. 5) Classes de palavras: Substantivo, adjetivo, artigo, pronome e verbo (tempos presente, pretérito e futuro). 6) Concordância nominal e verbal: Concordância entre substantivo e adjetivo. Concordância entre sujeito e verbo. 7) Sinônimos e antônimos: Identificação e uso no contexto. 8) Divisão silábica: Separação de sílabas e classificação quanto ao número de sílabas.",
+      "Conhecimentos Gerais": "1) Fundamentos e aspectos socioeconômicos, culturais, artísticos, históricos, políticos e geográficos do mundo, do Brasil, do Estado de Santa Catarina e do Município. 2) Atualidades e acontecimentos relevantes no Brasil e no mundo, divulgados por diferentes meios de comunicação, relacionados às áreas de política, economia, sociedade, educação, ciência, tecnologia, cultura, esportes, meio ambiente, sustentabilidade, saúde, segurança pública, justiça, cidadania, direitos humanos e relações internacionais. 3) Aspectos históricos, geográficos, econômicos, culturais e sociais do Estado de Santa Catarina e do Município. 4) Lei Orgânica do Município de Princesa e suas atualizações (https://leismunicipais.com.br/a1/lei-organicaprincesa-sc)."
+    }
+  }
+}
