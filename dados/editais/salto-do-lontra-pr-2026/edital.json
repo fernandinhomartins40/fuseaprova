@@ -1,0 +1,257 @@
+{
+  "slug": "salto-do-lontra-pr-2026",
+  "pasta": "saltoDoLontra2026",
+  "constante": "SALTO_DO_LONTRA",
+  "municipio": "Salto do Lontra",
+  "uf": "PR",
+  "ano": 2026,
+  "banca": "FAFIPA",
+  "dataProva": "2027-01-31",
+  "cadastroReserva": true,
+  "orgao": "Prefeitura Municipal de Salto do Lontra",
+  "numero": "Concurso Público, Edital de Abertura n.º 01.001/2026",
+  "publicacao": "2026-11-23",
+  "regime": "Estatutário (item 1.2).",
+  "validade": "02 (dois) anos, a contar da homologação do resultado final, prorrogável por igual período (item 1.3).",
+  "links": [
+    {
+      "titulo": "Página do concurso na Fundação FAFIPA",
+      "url": "https://fundacaofafipa.org.br/concurso/4234-concurso-publico-do-municipio-de-salto-do-lontra-pr"
+    },
+    {
+      "titulo": "Edital de Abertura n.º 01.001/2026",
+      "url": "https://anexos-r2.selecao.net.br/uploads/281/concursos/4234/anexos/20f1e2b5-d897-4ab1-a528-45aecb6a51c0.pdf"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-11-26",
+      "texto": "Prazo para protocolização de impugnação em face do edital de abertura",
+      "fim": "2026-12-02"
+    },
+    {
+      "inicio": "2027-01-07",
+      "texto": "Resultado da análise das impugnações – consulta disponibilizada na área de acompanhamento do candidato"
+    },
+    {
+      "inicio": "2026-12-03",
+      "texto": "Período para solicitação de isenção da taxa de inscrição",
+      "fim": "2026-12-09"
+    },
+    {
+      "inicio": "2026-12-15",
+      "texto": "Divulgação do deferimento das solicitações de isenção"
+    },
+    {
+      "inicio": "2026-12-16",
+      "texto": "Período para recurso contra o indeferimento das isenções",
+      "fim": "2026-12-18"
+    },
+    {
+      "inicio": "2026-12-22",
+      "texto": "Homologação das isenções"
+    },
+    {
+      "inicio": "2026-12-03",
+      "texto": "Período para solicitação de inscrição",
+      "fim": "2026-12-28"
+    },
+    {
+      "inicio": "2026-12-03",
+      "texto": "Período para juntada de laudo médico (PcD & Condição Especial) e autodeclaração (AFRO)",
+      "fim": "2026-12-28"
+    },
+    {
+      "inicio": "2026-12-29",
+      "texto": "Prazo final para pagamento da taxa de inscrição"
+    },
+    {
+      "inicio": "2027-01-07",
+      "texto": "Divulgação do deferimento da inscrição"
+    },
+    {
+      "inicio": "2027-01-08",
+      "texto": "Período para recurso contra o indeferimento da inscrição",
+      "fim": "2027-01-12"
+    },
+    {
+      "inicio": "2027-01-19",
+      "texto": "Homologação das inscrições"
+    },
+    {
+      "inicio": "2027-01-26",
+      "texto": "Divulgação do horário e local de aplicação da prova"
+    },
+    {
+      "inicio": "2027-01-31",
+      "texto": "Aplicação da prova objetiva"
+    },
+    {
+      "inicio": "2027-02-01",
+      "texto": "Divulgação do gabarito preliminar e do caderno de questões"
+    },
+    {
+      "inicio": "2027-02-02",
+      "texto": "Período para recurso contra o gabarito preliminar e caderno de questões",
+      "fim": "2027-02-04"
+    },
+    {
+      "inicio": "2027-02-16",
+      "texto": "Divulgação do parecer dos recursos deferidos contra o gabarito preliminar"
+    },
+    {
+      "inicio": "2027-02-16",
+      "texto": "Divulgação do resultado preliminar da prova objetiva"
+    },
+    {
+      "inicio": "2027-02-16",
+      "texto": "Divulgação das folhas de respostas da prova objetiva"
+    },
+    {
+      "inicio": "2027-02-17",
+      "texto": "Período para recurso contra resultado preliminar da prova objetiva",
+      "fim": "2027-02-19"
+    },
+    {
+      "inicio": "2027-02-24",
+      "texto": "Divulgação do resultado definitivo da prova objetiva"
+    },
+    {
+      "inicio": "2027-02-24",
+      "texto": "Convocação para o procedimento de heteroidentificação"
+    },
+    {
+      "inicio": "2027-02-28",
+      "texto": "Aplicação do procedimento de heteroidentificação (online)"
+    },
+    {
+      "inicio": "2027-03-03",
+      "texto": "Resultado preliminar do procedimento de heteroidentificação"
+    },
+    {
+      "inicio": "2027-03-04",
+      "texto": "Período para recurso administrativo contra o resultado preliminar",
+      "fim": "2027-03-08"
+    },
+    {
+      "inicio": "2027-03-11",
+      "texto": "Resultado definitivo do procedimento de heteroidentificação"
+    },
+    {
+      "inicio": "2027-03-11",
+      "texto": "Divulgação do resultado final e classificação"
+    },
+    {
+      "inicio": "2027-03-12",
+      "texto": "Período para recurso contra o resultado final e classificação",
+      "fim": "2027-03-16"
+    },
+    {
+      "inicio": "2027-03-18",
+      "texto": "Homologação do resultado final e classificação"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-12-03",
+    "fim": "2026-12-28"
+  },
+  "provas": [
+    {
+      "nivel": "superior",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 5,
+          "valor": 3.0,
+          "total": 15.0
+        },
+        {
+          "nome": "Matemática",
+          "questoes": 5,
+          "valor": 3.0,
+          "total": 15.0
+        },
+        {
+          "nome": "Conhecimentos Gerais",
+          "questoes": 5,
+          "valor": 2.0,
+          "total": 10.0
+        },
+        {
+          "nome": "Conhecimentos Específicos",
+          "questoes": 15,
+          "valor": 4.0,
+          "total": 60.0
+        }
+      ]
+    }
+  ],
+  "notaMinima": "Nota igual ou superior a 60 (sessenta) pontos, numa escala de 0 a 100, do total da prova objetiva, além de não ser eliminado por outros critérios do edital.",
+  "retificacoes": [],
+  "cargos": [
+    {
+      "codigo": 1,
+      "nome": "Médico Clínico Geral",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 + CR",
+      "salario": "R$ 20.845,24",
+      "carga": "40h",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino superior completo – Curso de graduação em Medicina e registro no Conselho Regional de Medicina – CRM."
+      ],
+      "especificos": "Lei Orgânica do Município. Sistema único de Saúde (SUS); Prontuários e Laudos; Antibioticoterapia; Anemias; Hipertensão arterial; Diabetes; Parasitoses intestinais; Esquistossomose; Cefaléias; Febre de origem indeterminada; Diarréias; Úlcera péptica; Hepatite; Hipertireoidismo; Hipotireoidismo; Insuficiência cardíaca; Alcoolismo; Doenças sexualmente transmissíveis; Cardiopatia isquêmica; Arritmias cardíacas; Doença pulmonar obstrutiva crônica; Dor torácica; Dor lombar; Ansiedade; Asma brônquica; Pneumonias; Tuberculose; Hanseníase; Leishmaniose; AIDS; Infecção Urinária; Enfermidades bucais; Epilepsia; Febre reumática; Artrites; Acidentes por animais peçonhentos; Micoses superficiais; Obesidade; Dislipidemias. Parasitoses; Depressão; Relação de Medicamentos Essenciais - RENAME. Código de Ética Média. Urgência e Emergência. Conhecimentos básicos em anatomia, fisiologia, bioquímica, histologia e embriologia.",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 2,
+      "nome": "Médico Ginecologista/Obstetra",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 + CR",
+      "salario": "R$ 14.623,83",
+      "carga": "20h",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino superior completo – Curso de graduação em Medicina c/c especialidade médica em ginecologia e obstetrícia e registro no Conselho Regional de Medicina – CRM | RQE."
+      ],
+      "especificos": "Lei Orgânica do Município. Doença hipertensiva específica da gravidez: pré-eclâmpsia e eclampsia. Vulvovaginites. Endometriose, doença inflamatória pélvica. Infecção geniturinária. Oncologia ginecológica, neoplasias benignas e malignas, propedêutica e tratamento. Síndrome do climatério e menopausa. Doenças benignas e malignas da mama. Sangramento genital anormal, hemorragia uterina disfuncional. Síndrome de Imunodeficiência Adquirida. Abortamento. Gravidez ectópica. Placenta prévia e descolamento prematuro de placenta. Sexualidade humana, disfunção sexual e violência sexual. Endoscopia Ginecológica (Videoisteroscopia e Videolaparoscopia). Incontinência urinária e prolapsos e distúrbios do assoalho pélvico. Anatomia e embriologia. Planejamento familiar. Doenças sexualmente transmissíveis e infecções geniturinárias. Gravidez ectópica. Doenças benignas do trato reprodutivo. Cirurgias para patologias benignas e malignas. Incontinência urinária de esforço, uretrocele, cistocele e distopias do útero. Doença inflamatória pélvica. Endocrinologia, ginecologia (amenorreia, anovulação, hirsutíssimo, hemorragia uterina disfuncional, desenvolvimento sexual, puberdade e climatério). Infertilidade. Endoscopia ginecológica. Endometriose. Câncer de colo uterino. Propedêutica do colo uterino. Câncer de ovário. Câncer de vulva. Doença trofoblástica gestacional. Ginecologia infantopuberal. RENAME. Código de Ética Média. Urgência e Emergência. Conhecimentos básicos em anatomia, fisiologia, bioquímica, histologia e embriologia.",
+      "area": "saude_superior",
+      "profissoes": [
+        "ginecologia"
+      ],
+      "fases": []
+    },
+    {
+      "codigo": 3,
+      "nome": "Médico Plantonista",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "01 + CR",
+      "salario": "R$ 14.623,83",
+      "carga": "12h por 36h",
+      "taxa": "R$ 150,00",
+      "requisitos": [
+        "Ensino superior completo – Curso de graduação em Medicina c/c Curso de Capacitação em Urgência e Emergência e registro no Conselho Regional de Medicina – CRM."
+      ],
+      "especificos": "Lei Orgânica do Município. Sistema único de Saúde (SUS); Prontuários e Laudos; Antibioticoterapia; Anemias; Hipertensão arterial; Diabetes; Parasitoses intestinais; Esquistossomose; Cefaléias; Febre de origem indeterminada; Diarréias; Úlcera péptica; Hepatite; Hipertireoidismo; Hipotireoidismo; Insuficiência cardíaca; Alcoolismo; Doenças sexualmente transmissíveis; Cardiopatia isquêmica; Arritmias cardíacas; Doença pulmonar obstrutiva crônica; Dor torácica; Dor lombar; Ansiedade; Asma brônquica; Pneumonias; Tuberculose; Hanseníase; Leishmaniose; AIDS; Infecção Urinária; Enfermidades bucais; Epilepsia; Febre reumática; Artrites; Acidentes por animais peçonhentos; Micoses superficiais; Obesidade; Dislipidemias. Parasitoses; Depressão; Relação de Medicamentos Essenciais - RENAME. Código de Ética Média. Urgência e Emergência. Conhecimentos básicos em anatomia, fisiologia, bioquímica, histologia e embriologia. A N E X O I I I - D O C R O N O G R A M A D E E X E C U Ç Ã O O cronograma apresentado trata-se de uma projeção para execução das atividades inerentes ao Concurso Público do Município de Salto do Lontra, Estado do Paraná, podendo as datas sofrerem alterações segundo as necessidades da banca examinadora e do ente público promovente.",
+      "area": "saude_superior",
+      "profissoes": [
+        "medicina"
+      ],
+      "fases": []
+    }
+  ],
+  "comuns": {
+    "superior": {
+      "Língua Portuguesa": "Análise e interpretação de texto (compreensão global; ponto de vista do autor, ideias centrais desenvolvidas em cada parágrafo, inferências); Comunicação, linguagem e variações linguísticas; Funções da linguagem; Gêneros e Tipologias textuais; Elementos de coesão e coerência textual; Ortografia Oficial (acentuação gráfica, letra e fonema, sílaba, encontros vocálicos e consonantais, dígrafos); Emprego das classes de palavras; Semântica (sinônimos e antônimos, significação das palavras, sentido conotativo e denotativo); Funções sintáticas; Sintaxe (coordenação e subordinação); Concordâncias nominal e verbal; Regências Verbal e Nominal; Emprego de sinal indicativo de crase; Pontuação; Emprego do que e do se; Uso dos porquês; Literatura Brasileira: prosa e poesia, autores e obras, figuras de linguagem.",
+      "Matemática": "As quatro operações fundamentais; Comparações, arredondamentos, aproximações e estimativas; Conjuntos; operações entre conjuntos: união, interseção, diferença e complementar; Resolução de problemas envolvendo operações entre conjuntos; Proposições lógicas simples e compostas; Valor lógico; Falácias, analogias e silogismos; Princípios de identidade, de não Contradição e do terceiro excluído; Conectivos Lógicos; Condições necessárias e suficientes; Negação, contra positiva e recíproca; Equivalências lógicas; Princípio da casa dos pombos; Relações; Funções - afim e quadrática; Números reais; Múltiplos e divisores de um número natural, MMC e MDC; Intervalos reais; Sistemas lineares; Sequência de números, figuras e letras; Geometria plana - triângulo Retângulo: relações e teorema de Pitágoras; Ângulos: opostos pelo vértice, formados por retas paralelas e uma transversal, complementares e suplementares, bissetriz; Perpendicularidade, paralelismo; Teorema de Tales; Comprimento da circunferência; Medidas de área; Cálculo de área: triângulos, quadriláteros e círculos; medidas de superfícies; Geometria espacial - Sólidos geométricos; Cálculo de volume: prismas e cilindros; Medidas de volume; Geometria analítica - Plano cartesiano: coordenadas no plano cartesiano; simetria no plano cartesiano; Estatística – média, moda e mediana; Dados, tabelas, gráficos e suas interpretações; Matemática financeira - juros simples e compostos, porcentagem, sistema monetário brasileiro, conversões de moedas; Razão e proporção - Regra de três simples e composta, Grandezas diretamente e inversamente proporcionais.",
+      "Conhecimentos Gerais": "Constituição Federal: Título I – Dos Princípios Fundamentais (Art. 1º ao 4º), Título II – Dos Direitos e Garantias Fundamentais (Art. 5º ao 17), Título III – Da Organização do Estado (Art. 18 e 19; Art. 29 e 30; Art. 37 ao 41), Título IV - Da Organização dos poderes (Art. 44 ao 75). Lei n.º 8.429/1992 e Lei nº 14.230/21 - Lei de Improbidade Administrativa. Lei n.º 12.527/2011 – Lei de Acesso à Informações. Lei n.º 10.048/2000 - Da prioridade de atendimento às pessoas; Lei n.º 8.069/1990 – Estatuto da Criança e do Adolescente – ECA (Disposições Preliminares e Direitos Fundamentais; Lei n.º 4.657/1942 – Lei de Introdução às normas do Direito Brasileiro – LINDB (Art. 20 ao 30); Lei n.º 13.709/2018 – Lei Geral de Proteção de Dados Pessoais – LGPD (Capítulo IV)."
+    }
+  }
+}

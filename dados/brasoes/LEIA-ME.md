@@ -21,3 +21,4 @@ No servidor, cada arquivo vai para `ARQUIVOS_DIR/brasoes/` com o mesmo nome. O n
 | santa-catarina.png | Estado de Santa Catarina (órgãos estaduais e consórcios de SC) | Wikimedia Commons, "Brasão de Santa Catarina.svg", PNG de 960 px | Domínio público |
 | divinolandia-sp.png | Divinolândia-SP | Wikimedia Commons, "BrasãoDivinolândia.jpg" (categoria Coats of arms of São Paulo; autor: Prefeitura de Divinolândia), convertido para PNG de 960 px | Domínio público |
 | sao-paulo.png | Estado de São Paulo (órgãos estaduais e consórcios de SP) | Wikimedia Commons, "Brasão do estado de São Paulo.svg", PNG de 960 px | Domínio público |
+| salto-do-lontra-pr.png | Salto do Lontra-PR | Wikimedia Commons, "Brasão de Salto do Lontra.jpg" (autor: HugoHenriqueCAP), convertido para PNG de 330 px | CC BY-SA 4.0 (citar o autor) |
