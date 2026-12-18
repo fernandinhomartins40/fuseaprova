@@ -18,6 +18,7 @@ import { PACOTE_VERA_CRUZ_2026 } from './veraCruz2026/pacote.js';
 import { PACOTE_SANTA_LUZIA_PB_2026 } from './santaLuziaPb2026/pacote.js';
 import { PACOTE_SAPUCAIA_DO_SUL_2026 } from './sapucaiaDoSul2026/pacote.js';
 import { PACOTE_BALNEARIO_CAMBORIU_2026 } from './balnearioCamboriu2026/pacote.js';
+import { PACOTE_CAMARA_SIMOES_FILHO_2026 } from './camaraSimoesFilho2026/pacote.js';
 
 export * from './pacote.js';
 export * from './editalPublico.js';
@@ -38,6 +39,7 @@ export const EDITAIS: readonly PacoteEdital[] = [
   PACOTE_SANTA_LUZIA_PB_2026,
   PACOTE_SAPUCAIA_DO_SUL_2026,
   PACOTE_BALNEARIO_CAMBORIU_2026,
+  PACOTE_CAMARA_SIMOES_FILHO_2026,
 ];
 
 /** Pacote do concurso pelo `concursos.slug` (null = concurso ainda sem pacote). */

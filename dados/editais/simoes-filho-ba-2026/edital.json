@@ -1,0 +1,257 @@
+{
+  "slug": "simoes-filho-ba-2026",
+  "pasta": "camaraSimoesFilho2026",
+  "constante": "CAMARA_SIMOES_FILHO",
+  "municipio": "Simões Filho",
+  "uf": "BA",
+  "ano": 2026,
+  "camara": true,
+  "banca": "Consulplan",
+  "dataProva": "2027-02-28",
+  "cadastroReserva": true,
+  "orgao": "Câmara Municipal de Simões Filho",
+  "numero": "Concurso Público, Edital nº 01, de 2 de dezembro de 2026",
+  "publicacao": "2026-12-02",
+  "regime": "Estatutário, pelo Estatuto dos Servidores Públicos do Município de Simões Filho (Lei nº 601/2001), nos termos da Lei Municipal nº 1.362/2026 (item 1.4).",
+  "validade": "2 anos a contar da homologação, prorrogável uma vez por igual período (item 10.7).",
+  "links": [
+    {
+      "titulo": "Página do concurso no Instituto Consulplan",
+      "url": "https://www.institutoconsulplan.org.br/cmsf2026"
+    }
+  ],
+  "cronograma": [
+    {
+      "inicio": "2026-12-02",
+      "texto": "Publicação do edital"
+    },
+    {
+      "inicio": "2026-12-09",
+      "fim": "2027-01-14",
+      "texto": "Inscrições (das 16h de 9/12 às 16h de 14/1)"
+    },
+    {
+      "inicio": "2026-12-09",
+      "fim": "2026-12-11",
+      "texto": "Pedido de isenção da taxa de inscrição"
+    },
+    {
+      "inicio": "2026-12-28",
+      "texto": "Análise preliminar dos pedidos de isenção"
+    },
+    {
+      "inicio": "2027-01-13",
+      "texto": "Análise definitiva dos pedidos de isenção"
+    },
+    {
+      "inicio": "2027-01-15",
+      "texto": "Último dia para enviar documentos de reserva de vagas e atendimento especial e para pagar o boleto"
+    },
+    {
+      "inicio": "2027-02-01",
+      "texto": "Deferimento preliminar das inscrições"
+    },
+    {
+      "inicio": "2027-02-19",
+      "texto": "Deferimento definitivo das inscrições"
+    },
+    {
+      "inicio": "2027-02-22",
+      "texto": "Locais de prova (CCI)"
+    },
+    {
+      "inicio": "2027-02-28",
+      "texto": "Provas objetivas e discursivas"
+    },
+    {
+      "inicio": "2027-03-01",
+      "texto": "Gabaritos preliminares"
+    },
+    {
+      "inicio": "2027-03-02",
+      "fim": "2027-03-03",
+      "texto": "Recursos contra os gabaritos preliminares"
+    }
+  ],
+  "inscricoes": {
+    "inicio": "2026-12-09",
+    "fim": "2027-01-14"
+  },
+  "provas": [
+    {
+      "nivel": "medio",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 1,
+          "total": 10
+        },
+        {
+          "nome": "Informática Básica",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Raciocínio Lógico Matemático",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Legislação Específica",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Conhecimentos de Direito Administrativo e Constitucional",
+          "questoes": 5,
+          "valor": 2,
+          "total": 10
+        },
+        {
+          "nome": "Conhecimentos Específicos (do Cargo)",
+          "questoes": 10,
+          "valor": 2,
+          "total": 20
+        }
+      ]
+    },
+    {
+      "nivel": "superior",
+      "materias": [
+        {
+          "nome": "Língua Portuguesa",
+          "questoes": 10,
+          "valor": 1,
+          "total": 10
+        },
+        {
+          "nome": "Informática Básica",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Raciocínio Lógico Matemático",
+          "questoes": 5,
+          "valor": 1,
+          "total": 5
+        },
+        {
+          "nome": "Legislação Específica",
+          "questoes": 10,
+          "valor": 1,
+          "total": 10
+        },
+        {
+          "nome": "Conhecimentos de Direito Administrativo e Constitucional",
+          "questoes": 10,
+          "valor": 1,
+          "total": 10
+        },
+        {
+          "nome": "Conhecimentos Específicos (do Cargo)",
+          "questoes": 10,
+          "valor": 2,
+          "total": 20
+        }
+      ]
+    }
+  ],
+  "notaMinima": "Não zerar nenhuma disciplina e obter no mínimo 50% dos pontos em cada parte da prova objetiva, conhecimentos básicos e específicos (item 5.1.4). A discursiva do nível superior também exige 50%.",
+  "retificacoes": [],
+  "cargos": [
+    {
+      "codigo": 101,
+      "nome": "Analista Legislativo – Área Compras e Licitação",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + 10 CR",
+      "salario": "R$ 3.101,89",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 96,00",
+      "requisitos": [
+        "Ensino superior completo em Direito, Administração, Ciências Contábeis ou Economia, com diploma reconhecido pelo MEC e registro no Conselho Regional quando exigido em legislação federal"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "1 dissertação sobre tema de conhecimento geral, valendo 20 pontos, no mesmo turno da objetiva; corrigida só até a 20ª posição na ampla concorrência (item 5.2)."
+        }
+      ],
+      "prova": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "licitacao"
+      ],
+      "especificos": "1. Licitações e Contratos Administrativos (Lei nº 14.133/2021 e alterações). 1.1 Âmbito de aplicação, princípios e definições. 1.2 Agentes públicos: agente de contratação, pregoeiro, comissão de contratação, fiscal e gestor de contrato; segregação de funções. 1.3 Fase preparatória: Documento de Formalização da Demanda, Estudo Técnico Preliminar, Termo de Referência, Anteprojeto, Projeto Básico e Projeto Executivo, matriz de riscos e análise de riscos. 1.4 Pesquisa de preços e estimativa do valor da contratação. 1.5 Edital: elementos obrigatórios, publicidade e Portal Nacional de Contratações Públicas (PNCP). 1.6 Modalidades: pregão, concorrência, concurso, leilão e diálogo competitivo. 1.7 Critérios de julgamento. 1.8 Modos de disputa (aberto e fechado). 1.9 Apresentação de propostas e lances, julgamento, habilitação (jurídica, técnica, fiscal, social, trabalhista e econômico-financeira), recursos, encerramento, adjudicação e homologação. 1.10 Contratação direta: inexigibilidade e dispensa de licitação; instrução do processo; dispensa eletrônica. 1.11 Procedimentos auxiliares: credenciamento, pré-qualificação, procedimento de manifestação de interesse, sistema de registro de preços e registro cadastral. 1.12 Plano de Contratações Anual. 1.13 Contratos: formalização, garantias, alocação de riscos, prerrogativas da Administração, duração, execução, alteração, reajuste, repactuação e reequilíbrio econômico-financeiro, recebimento, pagamento, extinção, nulidades e meios alternativos de resolução de controvérsias. 1.14 Fiscalização e gestão contratual. 1.15 Infrações e sanções administrativas. 1.16 Controle das contratações e linhas de defesa. 1.17 Crimes em licitações e contratos (Código Penal, arts. 337-E a 337-P). 2. Normas complementares. 2.1 Tratamento diferenciado às microempresas e empresas de pequeno porte nas contratações públicas (Lei Complementar nº 123/2006, arts. 42 a 49). 2.2 Valores de referência da Lei nº 14.133/2021 atualizados por decreto federal (vigentes na data de publicação do edital). 2.3 Lei Anticorrupção (Lei nº 12.846/2013): responsabilização de pessoas jurídicas e programa de integridade. 3. Orçamento e execução da despesa pública. 3.1 Instrumentos de planejamento: PPA, LDO e LOA (CF/1988, arts. 165 a 169). 3.2 Lei nº 4.320/1964: classificação da despesa; créditos adicionais. 3.3 Estágios da despesa: empenho (ordinário, estimativo e global), liquidação e pagamento; nota de empenho, nota fiscal e documentos de liquidação; restos a pagar. 3.4 Lei de Responsabilidade Fiscal (LC nº 101/2000): geração de despesa, despesas obrigatórias de caráter continuado e limites da despesa com pessoal do Poder Legislativo. 3.5 Limites de despesa das Câmaras Municipais (CF/1988, art. 29-A). 4. Administração de materiais e logística pública. 4.1 Cadastro de materiais, catalogação, especificação e padronização. 4.2 Cadastro e avaliação de fornecedores. 4.3 Planejamento de compras e dimensionamento de estoques. 4.4 Recebimento, armazenagem, distribuição e controle de materiais. 4.5 Gestão patrimonial: tombamento, inventário, movimentação, desfazimento e alienação de bens. 4.6 Contratações sustentáveis. 5. Direito Administrativo aplicado. 5.1 Princípios da Administração Pública (CF/1988, art. 37). 5.2 Atos administrativos. 5.3 Processo administrativo. 5.4 Improbidade administrativa (Lei nº 8.429/1992, com redação da Lei nº 14.230/2021). 5.5 Controle externo e interno (CF/1988, arts. 70 a 75). 5.6 Lei de Acesso à Informação (Lei nº 12.527/2011) e transparência nas contratações. 5.7 LGPD (Lei nº 13.709/2018) aplicada ao setor público."
+    },
+    {
+      "codigo": 102,
+      "nome": "Auditor de Controle Interno",
+      "nivel": "superior",
+      "vagas": 1,
+      "vagasTexto": "1 + 10 CR",
+      "salario": "R$ 3.844,79",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 96,00",
+      "requisitos": [
+        "Ensino superior completo em Administração, Ciências Contábeis, Economia, Estatística ou Matemática, com diploma reconhecido pelo MEC e registro no Conselho Regional quando exigido em legislação federal"
+      ],
+      "fases": [
+        {
+          "nome": "Prova discursiva",
+          "carater": "eliminatório e classificatório",
+          "detalhe": "1 dissertação sobre tema de conhecimento geral, valendo 20 pontos, no mesmo turno da objetiva; corrigida só até a 20ª posição na ampla concorrência (item 5.2)."
+        }
+      ],
+      "prova": "superior",
+      "area": "administrativo",
+      "profissoes": [
+        "controle_interno",
+        "contabilidade"
+      ],
+      "especificos": "1. Controle da Administração Pública. 1.1 Fiscalização contábil, financeira, orçamentária, operacional e patrimonial (CF/1988, arts. 70 a 75). 1.2 Sistema de controle interno: finalidades, competências e integração; responsabilidade solidária do controlador (CF/1988, art. 74). 1.3 Controle externo exercido pela Câmara Municipal com auxílio do Tribunal de Contas (CF/1988, art. 31). 1.4 Normas TCM/BA: Resolução nº 1120/05, Resolução nº 1121/05, Resolução nº 1502/25, Resolução nº 1426/21, todas com suas eventuais atualizações. 2. Auditoria governamental. 2.1 Conceitos, objetivos e tipos de auditoria: conformidade, financeira (contábil) e operacional. 2.2 Normas Brasileiras de Auditoria do Setor Público (NBASP) e normas internacionais de auditoria interna (IIA). 2.3 Planejamento de auditoria: materialidade, risco de auditoria e auditoria baseada em riscos. 2.4 Procedimentos e técnicas de auditoria: exame documental, inspeção física, conferência de cálculos, circularização, entrevista, observação, amostragem. 2.5 Evidências e papéis de trabalho. 2.6 Achados de auditoria, matriz de planejamento e matriz de achados. 2.7 Relatório, parecer, recomendações e monitoramento. 2.8 Inspeções, correições e tomada de contas especial. 2.9 Ética e independência do auditor. 3. Controle interno e gestão de riscos. 3.1 Estrutura COSO (Controle Interno – Estrutura Integrada) e COSO ERM. 3.2 Modelo das Três Linhas (IIA). 3.3 Gestão de riscos e integridade no setor público. 3.4 Programas de integridade e prevenção à fraude e à corrupção. 3.5 Mapeamento de processos e boas práticas de governança. 4. Contabilidade Aplicada ao Setor Público. 4.1 NBC TSP (Estrutura Conceitual e normas aplicáveis). 4.2 Manual de Contabilidade Aplicada ao Setor Público (MCASP, edição vigente). 4.3 Plano de Contas Aplicado ao Setor Público (PCASP). 4.4 Regimes contábil e orçamentário; natureza orçamentária, patrimonial e de controle das informações. 4.5 Demonstrações contábeis aplicadas ao setor público (Lei nº 4.320/1964 e MCASP). 4.6 Patrimônio público: ativo, passivo, depreciação, amortização, reavaliação e redução ao valor recuperável. 4.7 Inventário e controle de estoques e bens patrimoniais; métodos de mensuração de estoques. 5. Orçamento público e finanças públicas. 5.1 PPA, LDO e LOA. 5.2 Lei nº 4.320/1964: receita e despesa orçamentária, créditos adicionais, estágios da despesa, restos a pagar, despesas de exercícios anteriores, suprimento de fundos (regime de adiantamento). 5.3 Limites constitucionais da Câmara Municipal (CF/1988, art. 29-A). 6. Lei de Responsabilidade Fiscal (LC nº 101/2000). 6.1 Planejamento e transparência da gestão fiscal. 6.2 Despesa com pessoal: limites, verificação e medidas de correção. 6.3 Relatório Resumido da Execução Orçamentária (RREO) e Relatório de Gestão Fiscal (RGF): conteúdo, prazos e publicação. 6.4 Fiscalização da gestão fiscal (art. 59). 6.5 Restrições em final de mandato. 6.6 Manual de Demonstrativos Fiscais (MDF, edição vigente). 6.7 Crimes contra as finanças públicas (Código Penal, arts. 359-A a 359-H). 7. Licitações e contratos (Lei nº 14.133/2021 e alterações). 7.1 Princípios, agentes e fase preparatória. 7.2 Modalidades, critérios de julgamento, contratação direta. 7.3 Pesquisa de preços e sobrepreço/superfaturamento. 7.4 Execução, fiscalização, alteração e extinção de contratos. 7.5 Controle das contratações e linhas de defesa (arts. 169 a 173). 7.6 Sanções administrativas. 7.7 Convênios e instrumentos congêneres. 8. Gestão de pessoal e atos sujeitos a registro. 8.1 Regime jurídico dos servidores (CF/1988, arts. 37 a 41) e Estatuto dos Servidores Públicos do Município de Simões Filho/BA (Lei nº 601/2001). 8.2 Admissão de pessoal: concurso público, contratação temporária e cargos em comissão. 8.3 Aposentadoria, pensão, reforma e revisão de proventos; regras do Regime Próprio de Previdência Social após a EC nº 103/2019. 8.4 Remuneração, subsídio e teto remuneratório; subsídio dos vereadores (CF/1988, art. 29, VI e VII). 9. Responsabilização, transparência e integridade. 9.1 Improbidade administrativa (Lei nº 8.429/1992, com redação da Lei nº 14.230/2021). 9.2 Lei Anticorrupção (Lei nº 12.846/2013). 9.3 Lei de Acesso à Informação (Lei nº 12.527/2011) e Portal da Transparência. 9.4 LINDB (Decreto-Lei nº 4.657/1942, arts. 20 a 30). 9.5 LGPD (Lei nº 13.709/2018) aplicada ao setor público. 10. Noções de Direito Tributário. 10.1 Sistema Tributário Nacional, tributos e competências. 10.2 Retenções tributárias na fonte em pagamentos da Administração (IR, ISS e contribuições previdenciárias). 10.3 Noções da Reforma Tributária sobre o consumo (EC nº 132/2023 e LC nº 214/2025)."
+    },
+    {
+      "codigo": 201,
+      "nome": "Assistente Legislativo – Área Administrativa",
+      "nivel": "medio",
+      "vagas": 1,
+      "vagasTexto": "1 + 10 CR",
+      "salario": "R$ 2.016,23",
+      "carga": "40 horas semanais",
+      "taxa": "R$ 76,00",
+      "requisitos": [
+        "Ensino médio completo"
+      ],
+      "fases": [],
+      "prova": "medio",
+      "area": "administrativo",
+      "profissoes": [
+        "administrativo"
+      ],
+      "especificos": "1. Conhecimentos de Direito Administrativo: Noções de organização administrativa. Administração direta e indireta, centralizada e descentralizada. Desconcentração. Princípios expressos e implícitos da administração pública. Órgãos públicos. Agentes públicos. Processo Administrativo. Poderes administrativos. Ato administrativo. Controle e responsabilização da administração: controle administrativo; controle judicial; controle legislativo. Improbidade Administrativa. Responsabilidade civil do Estado. Licitações e contratos conforme a Lei Federal nº 14.133/2021. 2. Conhecimentos de Direito Constitucional: Constituição: conceito, classificações, princípios fundamentais. Direitos e garantias fundamentais: direitos e deveres individuais e coletivos, direitos sociais, nacionalidade, cidadania, direitos políticos e partidos políticos. Organização político-administrativa: União, Estados, Distrito Federal, Municípios e Territórios. Administração pública: disposições gerais, servidores públicos. Da Organização dos Poderes Legislativo e Executivo (arts. 44 a 91). 3. Conhecimentos de Administração: Funções da administração: planejar, organizar, dirigir e controlar. Conceitos de eficiência, eficácia e efetividade. Processo administrativo: pensamento sistêmico e visão estratégica. Novas tecnologias na gestão. Caracterização das organizações: tipos de estruturas organizacionais. Aspectos comportamentais: liderança, motivação, clima e cultura organizacional. Gestão de Pessoas: relacionamento interpessoal, gestão por Competências; gerenciamento de conflitos. Gestão da qualidade: conceitos, ferramentas da qualidade, qualidade no atendimento. Processo decisório: tipos de decisões. Noções de Administração de material e logística: Conceitos, Classificação dos materiais, Funções da administração de materiais, Logística. 4. Conhecimentos de Administração pública: Modelos de Administração Pública e sua evolução. Administração patrimonialista. Administração burocrática. Administração pública gerencial. Gestão pública, Governabilidade, Governança e Accountability. Gestão pública empreendedora. Inovação no setor público. 5. Rotinas administrativas: Técnicas de arquivo e protocolo. Processos de comunicação. Organização de Reuniões. Atendimento com qualidade. Conceitos de organização de arquivos e métodos de acesso. Atendimento ao Público. Atendimento telefônico. 6. Redação Oficial: princípios, características e qualidades, linguagem, normas e recomendações, formas e pronomes de tratamento, fechos, identificação do signatário, conceitos e definições, generalidades, tipos, partes, apresentação, forma e estrutura, padronização, diagramação. Padrão ofício, correio eletrônico, atas, pareceres, memorandos, contratos, alvará, requerimento, certidão, atestado, declaração, despacho, portaria, relatório, ordem de serviço, exposição de motivos, entre outros. Ética Profissional."
+    }
+  ],
+  "comuns": {
+    "medio": {
+      "Língua Portuguesa": "Fonologia: conceito; Encontros vocálicos; Dígrafos; Ortoépia; Divisão silábica; Prosódia; Acentuação; Ortografia. Morfologia: estrutura e formação das palavras; Classes de palavras. Sintaxe: termos da oração; Período composto; Conceito e classificação das orações; Concordância verbal e nominal; Regência verbal e nominal; Crase e pontuação. Semântica: a significação das palavras no texto. Interpretação de texto.",
+      "Informática Básica": "Noções de sistema operacional (ambiente Windows). Edição de textos, planilhas e apresentações (ambiente Microsoft Office - Microsoft 365). Redes de computadores: conceitos básicos, ferramentas, aplicativos e procedimentos de Internet e intranet. Programas de navegação (Microsoft Edge, Mozilla Firefox, Google Chrome). Sítios de busca e pesquisa na Internet. Redes sociais. Conceitos de organização e de gerenciamento de informações, arquivos, pastas e programas. Segurança da informação: noções de malware; aplicativos para segurança (antivírus, firewall, antispyware).",
+      "Raciocínio Lógico Matemático": "Princípio da Regressão ou Reversão. Lógica dedutiva, argumentativa e quantitativa. Lógica matemática qualitativa. Sequências lógicas envolvendo números, letras e figuras. Regra de três simples e compostas. Razões especiais. Análise combinatória e probabilidade. Progressões aritmética e geométrica. Conjuntos: as relações de pertinência, inclusão e igualdade; Operações entre conjuntos, união, interseção e diferença. Geometria plana e espacial. Trigonometria. Conjuntos numéricos. Equações de 1º e 2º grau. Inequações de 1º e 2º grau. Funções de 1º e 2° grau. Geometria analítica. Matrizes determinantes e sistemas lineares. Polinômios.",
+      "Legislação Específica": "1. Lei Orgânica do Município de Simões Filho/BA. 2. Estatuto dos Servidores Públicos Civis do Município de Simões Filho. 3. Regimento Interno da Câmara Municipal de Simões Filho.",
+      "Conhecimentos de Direito Administrativo e Constitucional": "DIREITO CONSTITUCIONAL - Constituição Federal de 1988: Dos Princípios Fundamentais; Dos Direitos e Garantias Fundamentais; Dos direitos sociais; Da Organização do Estado; Da Administração Pública; Da Organização dos Poderes; Da Ordem Social. DIREITO ADMINISTRATIVO Organização Administrativa; Centralização e Descentralização; Autarquia, Fundação, Empresa Pública e Sociedade de Economia Mista. Lei de Improbidade Administrativa (Lei nº 8.429/1992). Licitações e Contratos Administrativos (Lei nº 14.133, de 1º de abril de 2021): Dos Princípios, Das Definições, Das Modalidades, Limites e Dispensa, Dos Contratos. Processo Administrativo na Administração Federal (Lei nº 9.784/99). LEGISLAÇÃO: Lei nº 12.527, de 18 de novembro de 2011, Lei de Acesso à Informação; Lei nº 13.709, de 14 de agosto de 2018: Lei Geral de Proteção de Dados."
+    },
+    "superior": {
+      "Língua Portuguesa": "Compreensão e interpretação de textos; Denotação e conotação; Figuras; Coesão e coerência; Tipologia e gênero textual; Significação das palavras; Emprego das classes de palavras; Sintaxe da oração e do período; Pontuação; Concordância verbal e nominal; Regência verbal e nominal; Estudo da crase; Semântica e estilística.",
+      "Informática Básica": "Noções de sistema operacional (ambiente Windows). Edição de textos, planilhas e apresentações (ambiente Microsoft Office - Microsoft 365). Redes de computadores: conceitos básicos, ferramentas, aplicativos e procedimentos de Internet e intranet. Programas de navegação (Microsoft Edge, Mozilla Firefox, Google Chrome). Sítios de busca e pesquisa na Internet. Redes sociais. Conceitos de organização e de gerenciamento de informações, arquivos, pastas e programas. Segurança da informação: noções de malware; aplicativos para segurança (antivírus, firewall, anti spyware).",
+      "Raciocínio Lógico Matemático": "Princípio da Regressão ou Reversão. Lógica dedutiva, argumentativa e quantitativa. Lógica matemática qualitativa. Sequências lógicas envolvendo números, letras e figuras. Regra de três simples e compostas. Razões especiais. Análise combinatória e probabilidade. Progressões aritmética e geométrica. Conjuntos: as relações de pertinência, inclusão e igualdade; Operações entre conjuntos, união, interseção e diferença. Geometria plana e espacial. Trigonometria. Conjuntos numéricos. Equações de 1º e 2º grau. Inequações de 1º e 2º grau. Funções de 1º e 2° grau. Geometria analítica. Matrizes determinantes e sistemas lineares. Polinômios.",
+      "Legislação Específica": "1. Lei Orgânica do Município de Simões Filho/BA. 2. Estatuto dos Servidores Públicos Civis do Município de Simões Filho. 3. Regimento Interno da Câmara Municipal de Simões Filho.",
+      "Conhecimentos de Direito Administrativo e Constitucional": "DIREITO CONSTITUCIONAL - Constituição Federal de 1988: Dos Princípios Fundamentais; Dos Direitos e Garantias Fundamentais; Dos direitos sociais; Da Organização do Estado; Da Administração Pública; Da Organização dos Poderes; Da Ordem Social. DIREITO ADMINISTRATIVO Organização Administrativa; Centralização e Descentralização; Autarquia, Fundação, Empresa Pública e Sociedade de Economia Mista. Lei de Improbidade Administrativa (Lei nº 8.429/1992). Licitações e Contratos Administrativos (Lei nº 14.133, de 1º de abril de 2021): Dos Princípios, Das Definições, Das Modalidades, Limites e Dispensa, Dos Contratos. Processo Administrativo na Administração Federal (Lei nº 9.784/99). LEGISLAÇÃO: Lei nº 12.527, de 18 de novembro de 2011, Lei de Acesso à Informação; Lei nº 13.709, de 14 de agosto de 2018: Lei Geral de Proteção de Dados."
+    }
+  }
+}
