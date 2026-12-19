@@ -374,7 +374,7 @@ export async function aprovarPagamentoManual(
       return { jaAprovado: true as const, aluno, depois: jaPago };
     }
     // D21: o preço daquele concurso para este aluno (cheio ou adicional), o vigente (D23).
-    const preco = await precoDoConcurso(deps, tx, aluno.id, d.concursoId);
+    const preco = await precoDoConcurso(deps, tx, aluno.id, d.concursoId, agora);
     const [depois] = (await tx
       .insert(pedidos)
       .values({

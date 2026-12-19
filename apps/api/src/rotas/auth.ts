@@ -7,6 +7,7 @@ import { and, eq, gt, isNull, or } from 'drizzle-orm';
 import type { FastifyRequest } from 'fastify';
 import { schema } from '@fuse/db';
 import { AREA_DO_PAPEL, temAcessoAoEstudo, type AreaConta, type Papel } from '@fuse/shared';
+import { vendaAberta } from '@fuse/shared/editais';
 import {
   MENSAGEM_RECUPERAR,
   MENSAGENS_CADASTRO,
@@ -108,7 +109,12 @@ export function rotasAuth(r: Registrador): void {
       return falha('conta_existente', msg, { email: msg, cpf: msg });
     };
     if (existente.length) throw contaExistente();
-    const concurso = await concursoAtivo(db);
+    // D85: o concurso do anúncio (?concurso=<slug>), se estiver à venda; senão, o padrão.
+    const [doAnuncio] = corpo.concurso
+      ? await db.select().from(schema.concursos).where(and(eq(schema.concursos.slug, corpo.concurso), eq(schema.concursos.ativo, true)))
+      : [];
+    const concursoDoAnuncio = !!doAnuncio && vendaAberta(doAnuncio, agora);
+    const concurso = concursoDoAnuncio ? doAnuncio : await concursoAtivo(db);
     // D66: CPF de conta excluída volta com a amostra grátis que já tinha usado.
     const [herdada] = await db
       .select({ questoes: schema.amostrasCpf.questoes })
@@ -157,7 +163,7 @@ export function rotasAuth(r: Registrador): void {
       campanha: corpo.origem?.campanha,
     });
     reply.status(201);
-    return respostaSessao(novo, agora);
+    return { ...respostaSessao(novo, agora), ...(corpo.concurso ? { concursoDoAnuncio } : {}) };
   });
 
   /**

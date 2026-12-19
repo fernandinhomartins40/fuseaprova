@@ -22,6 +22,8 @@ import {
   NOMES_AREA,
   NOMES_STATUS_CONCURSO,
   type Dia,
+  precoParaAluno,
+  precoVigenteConcurso,
 } from '@fuse/shared';
 import type {
   ConcursoClonarEntrada,
@@ -69,9 +71,10 @@ export async function precoDoConcurso(
   db: Db,
   usuarioId: string,
   concursoId: string,
+  agora: Date,
 ): Promise<{ centavos: number; comDesconto: boolean }> {
-  // D23: os valores são os vigentes (painel do superadmin ou, sem nada salvo, o .env).
-  return precoBase(deps, db, usuarioId, concursoId);
+  // D23/D85: os valores são os vigentes (do concurso ou, sem preço próprio, os globais).
+  return precoBase(deps, db, usuarioId, concursoId, agora);
 }
 
 /* --------------------------------------------------------- acesso por concurso */
@@ -243,7 +246,9 @@ export async function guardarCargoNoConcurso(
 
 /* ----------------------------------------------------------- listas e ações */
 
-function resumo(c: Concurso, agora: Date, preco: { centavos: number; comDesconto: boolean }): ConcursoResumo {
+type PrecoResumo = { centavos: number; comDesconto: boolean; deCentavos: number | null; promoAte: string | null };
+
+function resumo(c: Concurso, agora: Date, preco: PrecoResumo): ConcursoResumo {
   return {
     id: c.id,
     nome: c.nome,
@@ -259,6 +264,8 @@ function resumo(c: Concurso, agora: Date, preco: { centavos: number; comDesconto
     diasParaProva: diasParaProva(c.dataProva, agora),
     precoCentavos: preco.centavos,
     comDesconto: preco.comDesconto,
+    precoDeCentavos: preco.deCentavos,
+    promoAte: preco.promoAte,
     titulo: tituloDoConcurso(c),
     brasaoUrl: urlDoBrasao(c.brasao),
     venda: vendaEfetiva(c, agora),
@@ -284,17 +291,17 @@ export async function montarMeusConcursos(deps: Deps, u: Usuario, agora: Date): 
       .where(and(eq(pedidos.usuarioId, u.id), eq(pedidos.status, 'pago'), eq(pedidos.produto, 'concurso'))),
   ]);
   const pagosIds = new Set(pagos.map((p) => p.concursoId).filter((x): x is string => x !== null));
-  const precoPara = (concursoId: string) => {
-    const desconto = [...pagosIds].some((id) => id !== concursoId);
-    return desconto
-      ? { centavos: precos.precoAdicionalCentavos, comDesconto: true }
-      : { centavos: precos.precoCentavos, comDesconto: false };
+  // D85: o preço vigente de cada concurso; quem já pagou outro paga o menor entre ele e o adicional.
+  const precoPara = (c: Concurso): PrecoResumo => {
+    const vigente = precoVigenteConcurso({ global: precos, concurso: c, agora });
+    const p = precoParaAluno(vigente, precos.precoAdicionalCentavos, [...pagosIds].some((id) => id !== c.id));
+    return p.comDesconto ? { ...p, deCentavos: null, promoAte: null } : { ...p, deCentavos: vigente.deCentavos, promoAte: vigente.promoAte };
   };
   const seguidosIds = new Set(linhas.map((x) => x.l.concursoId));
   return {
     ativoId: ativo?.id ?? null,
     seguidos: linhas.map(({ l, c, cargoNome }) => ({
-      ...resumo(c, agora, l.acesso ? { centavos: 0, comDesconto: false } : precoPara(c.id)),
+      ...resumo(c, agora, l.acesso ? { centavos: 0, comDesconto: false, deCentavos: null, promoAte: null } : precoPara(c)),
       cargo: l.cargoId && cargoNome ? { id: l.cargoId, nome: cargoNome } : null,
       acesso: l.acesso,
       // D33/D77: validade do acesso, para "Meus concursos".
@@ -304,7 +311,7 @@ export async function montarMeusConcursos(deps: Deps, u: Usuario, agora: Date): 
     // D77: só os que estão à venda agora.
     disponiveis: abertos
       .filter((c) => !seguidosIds.has(c.id) && vendaAberta(c, agora))
-      .map((c) => resumo(c, agora, precoPara(c.id))),
+      .map((c) => resumo(c, agora, precoPara(c))),
     precoCheioCentavos: precos.precoCentavos,
     precoAdicionalCentavos: precos.precoAdicionalCentavos,
   };

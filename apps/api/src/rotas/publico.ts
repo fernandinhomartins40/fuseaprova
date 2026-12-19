@@ -8,12 +8,12 @@ const CACHE = 'public, max-age=300';
 export function rotasPublico(r: Registrador): void {
   r.rota('publicoConcursos', async ({ deps, agora, reply }) => {
     reply.header('Cache-Control', CACHE);
-    return { concursos: await vitrine(deps.db, agora) };
+    return { concursos: await vitrine(deps.db, deps.config, agora) };
   });
 
   r.rota('publicoConcurso', async ({ params, deps, agora, reply }) => {
     const c = existe(
-      await concursoPublico(deps.db, params.slug, agora),
+      await concursoPublico(deps.db, deps.config, params.slug, agora),
       'Concurso não encontrado.',
     );
     reply.header('Cache-Control', CACHE);

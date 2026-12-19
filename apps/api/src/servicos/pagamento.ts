@@ -210,7 +210,7 @@ async function dadosDaCompra(
   }
   // D23: cupom conferido aqui (inválido = 400 com campos.cupom); o valor sai só do servidor.
   const cupom = cupomCodigo ? await cupomValido(db, cupomCodigo, concurso.id, agora, u.id, forma) : null;
-  const preco = precoComCupom(await precoDoConcurso(deps, db, u.id, concurso.id), cupom, forma);
+  const preco = precoComCupom(await precoDoConcurso(deps, db, u.id, concurso.id, agora), cupom, forma);
   return { u, concurso, cupom, preco };
 }
 
@@ -349,7 +349,7 @@ export async function consultarCupom(
   const concurso = concursoIdPedido ? await concursoAbertoPorId(db, concursoIdPedido) : await concursoDoUsuario(db, usuario);
   if (!concurso) throw falha('nao_encontrado', 'Concurso não encontrado.');
   const cupom = await cupomValido(db, codigo, concurso.id, agora, usuario.id);
-  const base = await precoDoConcurso(deps, db, usuario.id, concurso.id);
+  const base = await precoDoConcurso(deps, db, usuario.id, concurso.id, agora);
   const pix = cupom.valePix ? precoComCupom(base, cupom, 'pix').centavos : base.centavos;
   const cartao = cupom.valeCartao ? precoComCupom(base, cupom, 'cartao').centavos : base.centavos;
   return {

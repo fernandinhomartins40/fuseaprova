@@ -14,8 +14,17 @@ import {
   type EditalPublico,
 } from '@fuse/shared/editais';
 import type { ConcursoPublicoResposta, ConcursoVitrine } from '@fuse/shared/api';
-import { diaSP, diferencaDias } from '@fuse/shared';
+import { diaSP, diferencaDias, precoVigenteConcurso } from '@fuse/shared';
+import { RE_GRUPO_WHATSAPP } from '@fuse/shared/api';
+import type { Config } from '../config.js';
+import { lerPrecos } from './precos.js';
 import type { Db } from '../util.js';
+
+type Global = { precoCentavos: number; precoDeCentavos: number | null };
+
+/** D85: o grupo de estudos é o link de `concursos.links` com convite do WhatsApp. */
+export const grupoDoConcurso = (links: Concurso['links']): string | null =>
+  links.find((l) => RE_GRUPO_WHATSAPP.test(l.url))?.url ?? null;
 
 const diasParaProva = (d: string | null, agora: Date) =>
   d ? Math.max(0, diferencaDias(d, diaSP(agora))) : null;
@@ -44,7 +53,8 @@ export function editalDoConcurso(c: Pick<Concurso, 'slug' | 'edital'>): EditalPu
   return pacoteDoConcurso(c.slug)?.edital ?? null;
 }
 
-function itemDaVitrine(c: Concurso, e: EditalPublico, agora: Date): ConcursoVitrine {
+function itemDaVitrine(c: Concurso, e: EditalPublico, global: Global, agora: Date): ConcursoVitrine {
+  const preco = precoVigenteConcurso({ global, concurso: c, agora });
   return {
     id: c.id,
     slug: c.slug,
@@ -62,6 +72,10 @@ function itemDaVitrine(c: Concurso, e: EditalPublico, agora: Date): ConcursoVitr
     cargos: e.cargos.length,
     vagas: totalDeVagas(e),
     maiorSalario: maiorSalario(e)?.texto ?? null,
+    precoCentavos: preco.centavos,
+    precoDeCentavos: preco.deCentavos,
+    promoAte: preco.promoAte,
+    grupoUrl: grupoDoConcurso(c.links),
   };
 }
 
@@ -78,9 +92,10 @@ async function naVitrine(db: Db, agora: Date) {
     );
 }
 
-export async function vitrine(db: Db, agora: Date): Promise<ConcursoVitrine[]> {
+export async function vitrine(db: Db, config: Config, agora: Date): Promise<ConcursoVitrine[]> {
+  const { valores } = await lerPrecos(db, config);
   return (await naVitrine(db, agora))
-    .map(({ c, e }) => itemDaVitrine(c, e, agora))
+    .map(({ c, e }) => itemDaVitrine(c, e, valores, agora))
     .sort(
       (a, b) =>
         Number(b.venda === 'vendendo') - Number(a.venda === 'vendendo') ||
@@ -90,9 +105,10 @@ export async function vitrine(db: Db, agora: Date): Promise<ConcursoVitrine[]> {
 
 export async function concursoPublico(
   db: Db,
+  config: Config,
   slug: string,
   agora: Date,
 ): Promise<ConcursoPublicoResposta | null> {
   const x = (await naVitrine(db, agora)).find(({ c }) => c.slug === slug);
-  return x ? { ...itemDaVitrine(x.c, x.e, agora), edital: x.e } : null;
+  return x ? { ...itemDaVitrine(x.c, x.e, (await lerPrecos(db, config)).valores, agora), edital: x.e } : null;
 }

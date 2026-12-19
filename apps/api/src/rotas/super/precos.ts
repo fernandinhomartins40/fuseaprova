@@ -5,12 +5,14 @@
  */
 import { and, asc, count, desc, eq, inArray, ne } from 'drizzle-orm';
 import { schema } from '@fuse/db';
-import type { CupomItem, CupomSalvarEntrada, PrecosResposta } from '@fuse/shared/api';
+import { diaSP, precoVigenteConcurso } from '@fuse/shared';
+import { RE_GRUPO_WHATSAPP, type CupomItem, type CupomSalvarEntrada, type PrecoConcursoItem, type PrecosResposta } from '@fuse/shared/api';
 import type { Config } from '../../config.js';
-import { falha } from '../../http/erros.js';
+import { existe, falha } from '../../http/erros.js';
 import type { Registrador } from '../../http/registrar.js';
 import { reconfirmar } from '../../servicos/doisfatores.js';
 import { lerPrecos, precosPadrao, salvarPrecos, sincronizarPixPendentes, usosDosCupons, type Cupom } from '../../servicos/precos.js';
+import { grupoDoConcurso } from '../../servicos/vitrine.js';
 import { iso, isoOuNull, type Db } from '../../util.js';
 import { auditarSuper } from './comum.js';
 
@@ -32,6 +34,46 @@ async function respostaPrecos(db: Db, config: Config): Promise<PrecosResposta> {
     pixPendentes: Number(pend?.n ?? 0),
   };
 }
+
+/* ------------------------------------------- preço próprio por concurso (D85) */
+
+type Concurso = typeof concursos.$inferSelect;
+
+async function itensPrecoConcurso(db: Db, config: Config, lista: Concurso[], agora: Date): Promise<PrecoConcursoItem[]> {
+  const { valores } = await lerPrecos(db, config, { semCache: true });
+  const ids = lista.map((c) => c.id);
+  const pend = ids.length
+    ? await db
+        .select({ id: pedidos.concursoId, n: count() })
+        .from(pedidos)
+        .where(and(eq(pedidos.status, 'pendente'), eq(pedidos.metodo, 'asaas'), eq(pedidos.produto, 'concurso'), inArray(pedidos.concursoId, ids)))
+        .groupBy(pedidos.concursoId)
+    : [];
+  return lista.map((c) => ({
+    id: c.id,
+    slug: c.slug,
+    nome: c.nome,
+    venda: c.venda,
+    precoCentavos: c.precoCentavos,
+    precoDeCentavos: c.precoDeCentavos,
+    promoCentavos: c.promoCentavos,
+    promoAte: c.promoAte,
+    vigente: precoVigenteConcurso({ global: valores, concurso: c, agora }),
+    grupoUrl: grupoDoConcurso(c.links),
+    pixPendentes: Number(pend.find((p) => p.id === c.id)?.n ?? 0),
+  }));
+}
+
+async function concursoPorSlug(db: Db, slug: string): Promise<Concurso> {
+  const [c] = await db.select().from(concursos).where(eq(concursos.slug, slug));
+  return existe(c, 'Concurso não encontrado.');
+}
+
+async function itemPorSlug(db: Db, config: Config, slug: string, agora: Date): Promise<PrecoConcursoItem> {
+  return (await itensPrecoConcurso(db, config, [await concursoPorSlug(db, slug)], agora))[0]!;
+}
+
+const TITULO_GRUPO = 'Grupo de estudos (WhatsApp)';
 
 async function itensCupons(db: Db, appUrl: string, agora: Date, onde?: ReturnType<typeof eq>): Promise<CupomItem[]> {
   const linhas = await db
@@ -162,6 +204,52 @@ export function rotasSuperPrecos(r: Registrador): void {
       detalhes: { cobrancasCanceladas },
     });
     return { ...(await respostaPrecos(deps.db, deps.config)), cobrancasCanceladas };
+  });
+
+  r.rota('superConcursosPrecos', async ({ deps, agora }) => {
+    const lista = await deps.db
+      .select()
+      .from(concursos)
+      .where(inArray(concursos.venda, ['vendendo', 'em_preparacao']))
+      .orderBy(desc(concursos.venda), asc(concursos.nome));
+    return { itens: await itensPrecoConcurso(deps.db, deps.config, lista, agora) };
+  });
+
+  r.rota('superConcursoPreco', async ({ deps, params, agora }) => itemPorSlug(deps.db, deps.config, params.slug, agora));
+
+  r.rota('superConcursoPrecoSalvar', async (ctx) => {
+    const { deps, corpo, params, usuario, agora } = ctx;
+    await reconfirmar(deps, usuario, corpo.confirmacao, agora);
+    const { motivo, confirmacao: _c, ...valores } = corpo;
+    if (valores.promoAte !== null && valores.promoAte < diaSP(agora)) {
+      throw falha('validacao', 'O último dia da promoção já passou.', { promoAte: 'O último dia da promoção já passou.' });
+    }
+    const c = await concursoPorSlug(deps.db, params.slug);
+    await deps.db.update(concursos).set({ ...valores, atualizadoEm: agora }).where(eq(concursos.id, c.id));
+    const cobrancasCanceladas = await sincronizarPixPendentes(deps, agora, { concursoId: c.id });
+    await auditarSuper(ctx, 'concurso.preco', `concurso:${c.id}`, {
+      motivo,
+      antes: { precoCentavos: c.precoCentavos, precoDeCentavos: c.precoDeCentavos, promoCentavos: c.promoCentavos, promoAte: c.promoAte },
+      depois: { ...valores },
+      detalhes: { slug: c.slug, cobrancasCanceladas },
+    });
+    return { item: await itemPorSlug(deps.db, deps.config, c.slug, agora), cobrancasCanceladas };
+  });
+
+  r.rota('superConcursoGrupoSalvar', async (ctx) => {
+    const { deps, corpo, params, agora } = ctx;
+    const c = await concursoPorSlug(deps.db, params.slug);
+    const antes = grupoDoConcurso(c.links);
+    const links = c.links.filter((l) => !RE_GRUPO_WHATSAPP.test(l.url));
+    if (corpo.url) links.push({ titulo: TITULO_GRUPO, url: corpo.url });
+    await deps.db.update(concursos).set({ links, atualizadoEm: agora }).where(eq(concursos.id, c.id));
+    await auditarSuper(ctx, 'concurso.grupo', `concurso:${c.id}`, {
+      motivo: corpo.motivo,
+      antes: { grupoUrl: antes },
+      depois: { grupoUrl: corpo.url },
+      detalhes: { slug: c.slug },
+    });
+    return itemPorSlug(deps.db, deps.config, c.slug, agora);
   });
 
   r.rota('superCupons', async ({ deps, agora }) => ({ itens: await itensCupons(deps.db, deps.config.appUrl, agora) }));

@@ -11,7 +11,7 @@
  */
 import { and, count, eq, inArray, isNotNull, sql } from 'drizzle-orm';
 import { schema } from '@fuse/db';
-import { aplicarCupom, descreverCupom, formatarReais, normalizarCodigoCupom } from '@fuse/shared';
+import { aplicarCupom, descreverCupom, formatarReais, normalizarCodigoCupom, precoParaAluno, precoVigenteConcurso } from '@fuse/shared';
 import { PrecosProduto } from '@fuse/shared/api';
 import type { Config } from '../config.js';
 import type { Deps } from '../contexto.js';
@@ -19,7 +19,7 @@ import { falha } from '../http/erros.js';
 import { ErroAsaas, removerCobrancaAsaas } from '../integracoes/asaas.js';
 import { dataSql, type Db } from '../util.js';
 
-const { configuracoes, cupons, pedidos, usuarios } = schema;
+const { concursos, configuracoes, cupons, pedidos, usuarios } = schema;
 export const CHAVE_PRECOS = 'precos';
 const CACHE_MS = 10_000;
 
@@ -260,14 +260,31 @@ export interface PrecoPedido {
   cupom: Cupom | null;
 }
 
-/** Preço base (sem cupom): cheio no 1º concurso, adicional para quem já pagou outro. */
+/** Sem preço próprio (D85): vale o global. */
+export const SEM_PRECO_PROPRIO = { precoCentavos: null, precoDeCentavos: null, promoCentavos: null, promoAte: null };
+
+/**
+ * Preço base (sem cupom). D85: o vigente do concurso (próprio, com a promoção, ou o global) no
+ * 1º concurso; quem já pagou outro paga o menor entre o adicional e o vigente.
+ */
 export async function precoBase(
   deps: Pick<Deps, 'config'>,
   db: Db,
   usuarioId: string,
   concursoId: string,
+  agora: Date,
 ): Promise<{ centavos: number; comDesconto: boolean }> {
   const { valores } = await lerPrecos(db, deps.config);
+  const [c] = await db
+    .select({
+      precoCentavos: concursos.precoCentavos,
+      precoDeCentavos: concursos.precoDeCentavos,
+      promoCentavos: concursos.promoCentavos,
+      promoAte: concursos.promoAte,
+    })
+    .from(concursos)
+    .where(eq(concursos.id, concursoId));
+  const vigente = precoVigenteConcurso({ global: valores, concurso: c ?? SEM_PRECO_PROPRIO, agora });
   const [outro] = await db
     .select({ id: pedidos.id })
     .from(pedidos)
@@ -281,9 +298,7 @@ export async function precoBase(
       ),
     )
     .limit(1);
-  return outro
-    ? { centavos: valores.precoAdicionalCentavos, comDesconto: true }
-    : { centavos: valores.precoCentavos, comDesconto: false };
+  return precoParaAluno(vigente, valores.precoAdicionalCentavos, !!outro);
 }
 
 export function precoComCupom(base: { centavos: number; comDesconto: boolean }, cupom: Cupom | null, forma: FormaCupom = 'pix'): PrecoPedido {
@@ -301,11 +316,12 @@ export function descricaoCupom(cupom: Cupom): string {
 
 /**
  * Cancela no Asaas os Pix pendentes cujo valor não é mais o certo (preço ou cupom mudou) e os
- * marca vencidos. Com `cupomId`, olha só os Pix daquele cupom. Devolve quantos cancelou.
+ * marca vencidos. Com `cupomId`, olha só os Pix daquele cupom; com `concursoId` (D85), só os
+ * daquele concurso. Devolve quantos cancelou.
  * Se o Asaas recusar o cancelamento, o pedido continua pendente (para não liberar um Pix que
  * ainda pode ser pago sem registro aqui) e entra no log.
  */
-export async function sincronizarPixPendentes(deps: Deps, agora: Date, filtro: { cupomId?: string } = {}): Promise<number> {
+export async function sincronizarPixPendentes(deps: Deps, agora: Date, filtro: { cupomId?: string; concursoId?: string } = {}): Promise<number> {
   const { db } = deps;
   const pendentes = await db
     .select()
@@ -318,12 +334,13 @@ export async function sincronizarPixPendentes(deps: Deps, agora: Date, filtro: {
         isNotNull(pedidos.asaasPaymentId),
         isNotNull(pedidos.concursoId),
         filtro.cupomId ? eq(pedidos.cupomId, filtro.cupomId) : undefined,
+        filtro.concursoId ? eq(pedidos.concursoId, filtro.concursoId) : undefined,
       ),
     );
   let cancelados = 0;
   for (const p of pendentes) {
     const forma: FormaCupom = p.parcelas !== null ? 'cartao' : 'pix';
-    const base = await precoBase(deps, db, p.usuarioId, p.concursoId!);
+    const base = await precoBase(deps, db, p.usuarioId, p.concursoId!, agora);
     let cupom: Cupom | null = null;
     let cupomOk = true;
     if (p.cupomId) {
