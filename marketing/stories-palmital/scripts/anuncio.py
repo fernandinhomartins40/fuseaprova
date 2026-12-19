@@ -291,7 +291,7 @@ def render(d: dict, tipo: str, previa: bool) -> pathlib.Path:
     bruto = RAIZ / 'tmp' / 'anuncio' / f"{d['slug']}-{tipo}.bruto.mp4"
     bruto.parent.mkdir(parents=True, exist_ok=True)
     rel = bruto.relative_to(RAIZ).as_posix()
-    sh(f'npx remotion render {b} anuncio {rel} --props={p} --codec=h264 --crf={18 if tipo == "mega" else 21} --log=error --gl=angle')
+    sh(f'npx remotion render {b} anuncio {rel} --props={p} --codec=h264 --crf={18 if tipo == "mega" else 23} --log=error --gl=angle')
     py('scripts/master.py', rel)
     final = pasta(d) / f'{ARQUIVO[tipo]}.mp4'
     final.parent.mkdir(parents=True, exist_ok=True)
