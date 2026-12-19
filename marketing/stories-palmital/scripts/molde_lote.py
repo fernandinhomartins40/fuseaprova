@@ -2,6 +2,7 @@
 
     python scripts/molde_lote.py            # pula o que já tem .mp4 final; para antes de estourar a cota
     python scripts/molde_lote.py --so-render  # só renderiza o que já tem voz (sem gastar cota)
+    python scripts/molde_lote.py --so-voz     # só gera as vozes, à frente de um lote que renderiza
 
 Registra o andamento em out/concursos/ANDAMENTO.md (para retomar se a sessão cair).
 """
@@ -52,6 +53,7 @@ def andamento(dados: list[dict], nota: str) -> None:
 
 if __name__ == '__main__':
     so_render = '--so-render' in sys.argv
+    so_voz = '--so-voz' in sys.argv
     dados = sorted(json.loads(molde.DADOS.read_text(encoding='utf-8')), key=lambda d: (d['prova'], d['slug']))
     parou = ''
     for d in dados:
@@ -68,12 +70,13 @@ if __name__ == '__main__':
                 molde.roteiro(d, n)
                 molde.voz(d, n)
         for n in d['videos']:
-            if tem_voz(d, n) and not tem_video(d, n):
+            if not so_voz and tem_voz(d, n) and not tem_video(d, n):
                 print(f"== render {d['slug']} {n}", flush=True)
                 try:
                     molde.render(d, n, False)
                 except subprocess.CalledProcessError as e:
                     print(f'!! falhou {d["slug"]} {n}: {e}', flush=True)
-        andamento(dados, parou or 'Em andamento.')
+        if not so_voz:
+            andamento(dados, parou or 'Em andamento.')
     andamento(dados, parou or 'Lote completo.')
     print(parou or 'lote completo')

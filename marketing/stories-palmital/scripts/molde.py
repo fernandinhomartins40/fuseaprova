@@ -83,8 +83,8 @@ def falas(d: dict, n: int) -> dict[str, list[str]]:
     curso = f'curso preparatório pra você passar no {alvo}'
     data = lambda iso: f'{{{{{dm(iso)}|{dia(iso)}}}}}'  # noqa: E731
     if n == 1:
-        qtd = (f"São {num(d['vagas'], 'vaga', 'vagas', True)} em {num(d['cargos'], 'cargo', 'cargos')}." if d['vagas']
-               else f"São {num(d['cargos'], 'cargo', 'cargos')}, com cadastro reserva.")
+        qtd = (f"{'É' if d['vagas'] == 1 else 'São'} {num(d['vagas'], 'vaga', 'vagas', True)} em {num(d['cargos'], 'cargo', 'cargos')}." if d['vagas']
+               else f"{'É' if d['cargos'] == 1 else 'São'} {num(d['cargos'], 'cargo', 'cargos')}, com cadastro reserva.")
         gancho = f'Saiu o edital do {alvo}! {qtd}' if d['fala_inscricoes'] else f"A prova do {alvo} é no dia {data(d['prova'])}. {qtd}"
         datas = (f"As inscrições vão até {data(d['inscricoes']['fim'])}, e a prova é no dia {data(d['prova'])}. Dá tempo, mas tem que começar agora."
                  if d['fala_inscricoes'] else 'Quem se inscreveu tem poucas semanas pra estudar, e cada dia conta.')
@@ -98,10 +98,10 @@ def falas(d: dict, n: int) -> dict[str, list[str]]:
         cargos = [f"{cargo_falado(c['nome'])}: {salario(c['salario'])}." for c in d['destaques'] if c['salario']]
         niv = [x.replace('Ensino ', '') for x in d['niveis']]
         nivel = (f'todos de ensino {niv[0]}' if len(niv) == 1 else f'do ensino {niv[0]} ao {niv[-1]}') if niv else ''
-        total = f"No total, são {num(d['cargos'], 'cargo', 'cargos')}{', ' + nivel if nivel else ''}."
+        total = f"No total, {'é' if d['cargos'] == 1 else 'são'} {num(d['cargos'], 'cargo', 'cargos')}{', ' + nivel if nivel else ''}."
         return {
             'gancho': [f"Vai fazer o {alvo}? Veja quanto pagam {'alguns dos cargos' if len(cargos) > 1 else 'o cargo'}."],
-            'cargos': cargos or [f"São {num(d['cargos'], 'cargo', 'cargos')} no edital."],
+            'cargos': cargos or [f"{'É' if d['cargos'] == 1 else 'São'} {num(d['cargos'], 'cargo', 'cargos')} no edital."],
             'total': [total],
             'oferta': [f"No {curso}, você estuda o conteúdo do seu cargo, com questões da banca explicadas. São {R197} até {data(ate)}."],
             'fecho': [FECHO],
