@@ -3,11 +3,11 @@
  * POST /pagamento/cupom). O valor do Pix sai sempre do servidor; o preço nunca vem do cliente.
  */
 import { z } from 'zod';
-import { TIPOS_CUPOM } from '../dominio.js';
+import { TIPOS_CUPOM, VENDAS_CONCURSO } from '../dominio.js';
 import { formatarReais } from '../formatacao.js';
 import { DESCONTO_MAXIMO_PERCENTUAL, normalizarCodigoCupom, PRECO_MAXIMO_CENTAVOS, PRECO_MINIMO_CENTAVOS } from '../precos.js';
 import { CampoEmail } from './auth.js';
-import { DataHora, Uuid } from './comum.js';
+import { DataHora, Dia, Uuid } from './comum.js';
 import { MotivoObrigatorio, Reconfirmacao } from './superadmin.js';
 
 export const ZTipoCupom = z.enum(TIPOS_CUPOM);
@@ -62,6 +62,73 @@ export const PrecosSalvarResposta = PrecosResposta.extend({
   cobrancasCanceladas: z.number().int(),
 });
 export type PrecosSalvarResposta = z.infer<typeof PrecosSalvarResposta>;
+
+/* ------------------------------------------- preço próprio por concurso (D85) */
+
+const PrecoConcursoBase = z.object({
+  /** Preço cheio do concurso. null = vale o preço global do 1º concurso. */
+  precoCentavos: Centavos.nullable(),
+  /** Preço riscado. null = nenhum (na promoção, o riscado é o preço cheio). */
+  precoDeCentavos: Centavos.nullable(),
+  /** Preço da promoção; precisa de `promoAte`. */
+  promoCentavos: Centavos.nullable(),
+  /** AAAA-MM-DD: a promoção vale até 23:59 desse dia (São Paulo) e depois volta sozinha ao cheio. */
+  promoAte: Dia.nullable(),
+});
+
+function regraPrecoConcurso(
+  v: { precoCentavos: number | null; precoDeCentavos: number | null; promoCentavos: number | null; promoAte: string | null },
+  ctx: z.RefinementCtx,
+): void {
+  if ((v.promoCentavos === null) !== (v.promoAte === null)) {
+    ctx.addIssue({ code: 'custom', path: [v.promoCentavos === null ? 'promoCentavos' : 'promoAte'], message: 'Informe o preço e o último dia da promoção.' });
+  }
+  if (v.promoCentavos !== null && v.precoCentavos !== null && v.promoCentavos >= v.precoCentavos) {
+    ctx.addIssue({ code: 'custom', path: ['promoCentavos'], message: 'A promoção precisa ser menor que o preço cheio.' });
+  }
+  const menor = Math.min(v.precoCentavos ?? Infinity, v.promoCentavos ?? Infinity);
+  if (v.precoDeCentavos !== null && v.precoDeCentavos <= menor) {
+    ctx.addIssue({ code: 'custom', path: ['precoDeCentavos'], message: 'O preço "de" precisa ser maior que o preço cheio e a promoção.' });
+  }
+}
+
+/** PUT /super/concursos/:slug/preco (reconfirmação; pela chave da IA, dispensada). */
+export const PrecoConcursoSalvarEntrada = PrecoConcursoBase.extend({
+  motivo: MotivoObrigatorio,
+  confirmacao: Reconfirmacao,
+}).superRefine(regraPrecoConcurso);
+export type PrecoConcursoSalvarEntrada = z.input<typeof PrecoConcursoSalvarEntrada>;
+
+export const PrecoConcursoItem = PrecoConcursoBase.extend({
+  id: Uuid,
+  slug: z.string(),
+  nome: z.string(),
+  venda: z.enum(VENDAS_CONCURSO),
+  /** O que o 1º concurso paga agora (com a promoção, se valer). */
+  vigente: z.object({ centavos: z.number().int(), deCentavos: z.number().int().nullable(), promoAte: Dia.nullable() }),
+  /** Link do grupo de estudos do WhatsApp (o link de `concursos.links` em chat.whatsapp.com). */
+  grupoUrl: z.string().nullable(),
+  /** Pix ainda não pagos deste concurso (refeitos se o valor deles mudar). */
+  pixPendentes: z.number().int(),
+});
+export type PrecoConcursoItem = z.infer<typeof PrecoConcursoItem>;
+
+/** GET /super/concursos/precos: concursos vendendo e em preparação. */
+export const PrecosConcursosResposta = z.object({ itens: z.array(PrecoConcursoItem) });
+export type PrecosConcursosResposta = z.infer<typeof PrecosConcursosResposta>;
+
+export const PrecoConcursoSalvarResposta = z.object({ item: PrecoConcursoItem, cobrancasCanceladas: z.number().int() });
+export type PrecoConcursoSalvarResposta = z.infer<typeof PrecoConcursoSalvarResposta>;
+
+/** Link de convite de grupo do WhatsApp. */
+export const RE_GRUPO_WHATSAPP = /^https:\/\/chat\.whatsapp\.com\/[A-Za-z0-9]{10,40}$/;
+
+/** PUT /super/concursos/:slug/grupo. null tira o link. */
+export const GrupoConcursoSalvarEntrada = z.object({
+  url: z.string().trim().regex(RE_GRUPO_WHATSAPP, 'Use o link de convite do grupo (https://chat.whatsapp.com/...).').nullable(),
+  motivo: MotivoObrigatorio,
+});
+export type GrupoConcursoSalvarEntrada = z.input<typeof GrupoConcursoSalvarEntrada>;
 
 /* ------------------------------------------------------------------ cupons */
 

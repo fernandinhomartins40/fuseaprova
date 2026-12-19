@@ -32,6 +32,14 @@ export const ConcursoVitrine = z.object({
   cargos: z.number().int(),
   vagas: z.number().int(),
   maiorSalario: z.string().nullable(),
+  /** D85: preço de agora do 1º concurso (com a promoção, se valer). */
+  precoCentavos: z.number().int(),
+  /** D85: preço riscado ou null. */
+  precoDeCentavos: z.number().int().nullable(),
+  /** D85: último dia da promoção ("R$ X até DD/MM") ou null. */
+  promoAte: Dia.nullable(),
+  /** D85: link do grupo de estudos do WhatsApp (grátis) ou null. */
+  grupoUrl: z.string().nullable(),
 });
 export type ConcursoVitrine = z.infer<typeof ConcursoVitrine>;
 

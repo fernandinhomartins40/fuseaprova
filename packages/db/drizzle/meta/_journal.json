@@ -267,6 +267,13 @@
       "when": 1797550209124,
       "tag": "0037_indices_assunto_e_prova",
       "breakpoints": true
+    },
+    {
+      "idx": 38,
+      "version": "7",
+      "when": 1797656031267,
+      "tag": "0038_preco_por_concurso",
+      "breakpoints": true
     }
   ]
 }

@@ -171,6 +171,13 @@ export const concursos = pgTable('concursos', {
   brasao: text('brasao'),
   /** D77: edital público "mastigado" (`EditalPublico` do @fuse/shared). */
   edital: jsonb('edital').$type<Record<string, unknown>>(),
+  /** D85: preço cheio próprio (null = o preço global, D23). */
+  precoCentavos: integer('preco_centavos'),
+  /** D85: preço riscado (null = nenhum; na promoção, o cheio). */
+  precoDeCentavos: integer('preco_de_centavos'),
+  /** D85: preço da promoção, que vale até o fim de `promo_ate` (São Paulo) e volta sozinha ao cheio. */
+  promoCentavos: integer('promo_centavos'),
+  promoAte: dia('promo_ate'),
   criadoEm: criadoEm(),
   atualizadoEm: atualizadoEm(),
 });

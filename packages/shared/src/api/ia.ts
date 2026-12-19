@@ -25,6 +25,8 @@ const ESCRITA_IA: Record<string, GrupoIa> = {
   superCupomCriar: 'cupons',
   superCupomAtualizar: 'cupons',
   superPrecosSalvar: 'precos',
+  superConcursoPrecoSalvar: 'precos',
+  superConcursoGrupoSalvar: 'precos',
   superComunicacaoPrevia: 'comunicacao',
   superComunicacaoCriar: 'comunicacao',
   superComunicacaoCancelar: 'comunicacao',

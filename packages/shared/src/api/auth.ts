@@ -68,6 +68,8 @@ export const CadastroEntrada = z.object({
   origem: z
     .object({ fbc: z.string().max(300).optional(), campanha: z.string().max(60).optional() })
     .optional(),
+  /** D85: slug do concurso do anúncio (/cadastro?concurso=<slug>): vira o concurso do aluno se estiver à venda. */
+  concurso: z.string().max(80).regex(/^[a-z0-9]+(-[a-z0-9]+)*$/).optional(),
 });
 export type CadastroEntrada = z.input<typeof CadastroEntrada>;
 export type CadastroDados = z.output<typeof CadastroEntrada>;
@@ -118,6 +120,8 @@ export const SessaoResposta = z.object({
   proximo: ProximoPasso,
   /** D24: `aluno` (/entrar), `conteudo` (/admin/entrar) ou `super` (/super/entrar). */
   area: ZAreaConta,
+  /** D85: o cadastro honrou o `concurso` do anúncio (estava à venda): o aluno vai direto pagar por ele. */
+  concursoDoAnuncio: z.boolean().optional(),
 });
 export type SessaoResposta = z.infer<typeof SessaoResposta>;
 

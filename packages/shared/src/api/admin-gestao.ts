@@ -183,5 +183,8 @@ export const ACOES_AUDITORIA = [
   // Painel da Apostila Certa (onda 1, 16/12/2026)
   'apostila.cortesia',
   'apostila.liberar_cargo',
+  // D85: preço próprio e grupo de estudos de cada concurso
+  'concurso.preco',
+  'concurso.grupo',
 ] as const;
 export type AcaoAuditoria = (typeof ACOES_AUDITORIA)[number];

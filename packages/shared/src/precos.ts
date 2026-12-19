@@ -2,6 +2,7 @@
  * D23: preços editáveis pelo superadmin e cupons de desconto. O servidor calcula o valor de
  * cada Pix com estas regras; o cliente só exibe.
  */
+import { diaSP } from './datas.js';
 import type { TipoCupom } from './dominio.js';
 
 /** Menor valor de uma cobrança Pix: nenhum cupom deixa o Pix abaixo disso (nem de graça). */
@@ -35,4 +36,53 @@ export function normalizarCodigoCupom(codigo: string): string {
 /** "20% de desconto" ou "R$ 50,00 de desconto". */
 export function descreverCupom(cupom: RegraCupom, formatar: (centavos: number) => string): string {
   return cupom.tipo === 'percentual' ? `${cupom.valor}% de desconto` : `${formatar(cupom.valor)} de desconto`;
+}
+
+/* -------------------------------------------- preço próprio por concurso (D85) */
+
+/** Colunas de preço de `concursos`. Tudo null = vale o preço global (D23), como sempre foi. */
+export interface PrecoProprioConcurso {
+  /** Preço cheio do concurso. null = o preço global do 1º concurso. */
+  precoCentavos: number | null;
+  /** Preço riscado. null = o riscado global (sem preço próprio) ou o cheio (na promoção). */
+  precoDeCentavos: number | null;
+  promoCentavos: number | null;
+  /** AAAA-MM-DD: a promoção vale até o fim desse dia em São Paulo e depois volta sozinha ao cheio. */
+  promoAte: string | null;
+}
+
+export interface PrecoVigente {
+  centavos: number;
+  /** Preço riscado (sempre maior que `centavos`) ou null. */
+  deCentavos: number | null;
+  /** Último dia da promoção que vale agora; null sem promoção. */
+  promoAte: string | null;
+}
+
+/** Preço que um concurso cobra agora de quem compra o 1º concurso. */
+export function precoVigenteConcurso(o: {
+  global: { precoCentavos: number; precoDeCentavos: number | null };
+  concurso: PrecoProprioConcurso;
+  agora: Date;
+}): PrecoVigente {
+  const { global, concurso: c } = o;
+  const cheio = c.precoCentavos ?? global.precoCentavos;
+  const naPromo = c.promoCentavos !== null && c.promoAte !== null && diaSP(o.agora) <= c.promoAte;
+  const centavos = naPromo ? (c.promoCentavos ?? cheio) : cheio;
+  const de = c.precoDeCentavos ?? (naPromo ? cheio : c.precoCentavos === null ? global.precoDeCentavos : null);
+  return { centavos, deCentavos: de !== null && de > centavos ? de : null, promoAte: naPromo ? c.promoAte : null };
+}
+
+/**
+ * Quanto o aluno paga pelo concurso: quem já pagou outro concurso paga o MENOR entre o preço
+ * adicional (global) e o vigente do concurso; o cupom vem por cima, depois.
+ */
+export function precoParaAluno(
+  vigente: Pick<PrecoVigente, 'centavos'>,
+  adicionalCentavos: number,
+  jaPagouOutro: boolean,
+): { centavos: number; comDesconto: boolean } {
+  return jaPagouOutro && adicionalCentavos <= vigente.centavos
+    ? { centavos: adicionalCentavos, comDesconto: true }
+    : { centavos: vigente.centavos, comDesconto: false };
 }

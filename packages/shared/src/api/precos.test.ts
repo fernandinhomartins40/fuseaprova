@@ -1,5 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { CupomConsultaEntrada, CupomSalvarEntrada, PrecosProduto, PrecosSalvarEntrada } from './index.js';
+import {
+  CupomConsultaEntrada,
+  CupomSalvarEntrada,
+  GrupoConcursoSalvarEntrada,
+  PrecoConcursoSalvarEntrada,
+  PrecosProduto,
+  PrecosSalvarEntrada,
+} from './index.js';
 
 const confirmacao = { senha: 'x' };
 
@@ -33,5 +40,32 @@ describe('contratos de cupom (D23)', () => {
   it('o aluno digita o cupom de qualquer jeito', () => {
     expect(CupomConsultaEntrada.parse({ codigo: 'semana 20' })).toEqual({ codigo: 'SEMANA20' });
     expect(CupomConsultaEntrada.safeParse({ codigo: 'a!' }).success).toBe(false);
+  });
+});
+
+describe('preço próprio por concurso (D85)', () => {
+  const base = { precoCentavos: 29700, precoDeCentavos: null, promoCentavos: null, promoAte: null, motivo: 'Calendário', confirmacao };
+  const erro = (v: object) => PrecoConcursoSalvarEntrada.safeParse({ ...base, ...v }).error?.issues[0]?.path;
+
+  it('aceita tudo nulo (vale o global) e o preço com promoção', () => {
+    expect(erro({ precoCentavos: null })).toBeUndefined();
+    expect(erro({ promoCentavos: 19700, promoAte: '2026-12-21', precoDeCentavos: 39700 })).toBeUndefined();
+  });
+
+  it('promoção precisa de preço e data, menor que o cheio', () => {
+    expect(erro({ promoCentavos: 19700 })).toEqual(['promoAte']);
+    expect(erro({ promoAte: '2026-12-21' })).toEqual(['promoCentavos']);
+    expect(erro({ promoCentavos: 29700, promoAte: '2026-12-21' })).toEqual(['promoCentavos']);
+  });
+
+  it('o riscado precisa ser maior que o cheio e a promoção', () => {
+    expect(erro({ precoDeCentavos: 29700 })).toEqual(['precoDeCentavos']);
+    expect(erro({ precoCentavos: null, promoCentavos: 19700, promoAte: '2026-12-21', precoDeCentavos: 19700 })).toEqual(['precoDeCentavos']);
+  });
+
+  it('grupo só com link de convite do WhatsApp', () => {
+    expect(GrupoConcursoSalvarEntrada.safeParse({ url: 'https://chat.whatsapp.com/AbCdEf1234567890', motivo: 'Grupo' }).success).toBe(true);
+    expect(GrupoConcursoSalvarEntrada.safeParse({ url: null, motivo: 'Tirar' }).success).toBe(true);
+    expect(GrupoConcursoSalvarEntrada.safeParse({ url: 'https://exemplo.com/x', motivo: 'Grupo' }).success).toBe(false);
   });
 });

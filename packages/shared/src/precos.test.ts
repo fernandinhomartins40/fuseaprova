@@ -1,6 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import { formatarReais, reaisParaCentavos } from './formatacao.js';
-import { aplicarCupom, descreverCupom, normalizarCodigoCupom, PRECO_MINIMO_CENTAVOS } from './precos.js';
+import {
+  aplicarCupom,
+  descreverCupom,
+  normalizarCodigoCupom,
+  PRECO_MINIMO_CENTAVOS,
+  precoParaAluno,
+  precoVigenteConcurso,
+} from './precos.js';
 
 describe('aplicarCupom (D23)', () => {
   it('percentual arredonda para o centavo', () => {
@@ -46,5 +53,46 @@ describe('reaisParaCentavos', () => {
 
   it('texto que não é valor vira null', () => {
     for (const t of ['', 'abc', '1,234', '12.34', '1.2345,00']) expect(reaisParaCentavos(t)).toBeNull();
+  });
+});
+
+describe('precoVigenteConcurso (D85)', () => {
+  const global = { precoCentavos: 19700, precoDeCentavos: 39700 };
+  const nulo = { precoCentavos: null, precoDeCentavos: null, promoCentavos: null, promoAte: null };
+  // 19/12/2026 23:30 em São Paulo = 20/12 02:30 UTC.
+  const noite19 = new Date('2026-12-20T02:30:00Z');
+  const madrugada20 = new Date('2026-12-20T03:00:00Z');
+
+  it('sem nada próprio vale o global, com o riscado global (Palmital igual)', () => {
+    expect(precoVigenteConcurso({ global, concurso: nulo, agora: noite19 })).toEqual({ centavos: 19700, deCentavos: 39700, promoAte: null });
+    expect(precoVigenteConcurso({ global: { precoCentavos: 19700, precoDeCentavos: null }, concurso: nulo, agora: noite19 }).deCentavos).toBeNull();
+  });
+
+  it('preço próprio sem riscado não herda o riscado global', () => {
+    expect(precoVigenteConcurso({ global, concurso: { ...nulo, precoCentavos: 29700 }, agora: noite19 })).toEqual({ centavos: 29700, deCentavos: null, promoAte: null });
+    expect(precoVigenteConcurso({ global, concurso: { ...nulo, precoCentavos: 29700, precoDeCentavos: 49700 }, agora: noite19 }).deCentavos).toBe(49700);
+  });
+
+  it('promoção vale até o fim do dia em São Paulo e volta sozinha ao cheio', () => {
+    const c = { ...nulo, precoCentavos: 29700, promoCentavos: 19700, promoAte: '2026-12-19' };
+    expect(precoVigenteConcurso({ global, concurso: c, agora: noite19 })).toEqual({ centavos: 19700, deCentavos: 29700, promoAte: '2026-12-19' });
+    expect(precoVigenteConcurso({ global, concurso: c, agora: madrugada20 })).toEqual({ centavos: 29700, deCentavos: null, promoAte: null });
+    expect(precoVigenteConcurso({ global, concurso: { ...c, precoDeCentavos: 39700 }, agora: noite19 }).deCentavos).toBe(39700);
+  });
+
+  it('promoção sem data não vale; riscado que não é maior some', () => {
+    expect(precoVigenteConcurso({ global, concurso: { ...nulo, promoCentavos: 9700 }, agora: noite19 }).centavos).toBe(19700);
+    expect(precoVigenteConcurso({ global, concurso: { ...nulo, precoCentavos: 29700, precoDeCentavos: 29700 }, agora: noite19 }).deCentavos).toBeNull();
+  });
+});
+
+describe('precoParaAluno (D85)', () => {
+  it('1º concurso paga o vigente', () => {
+    expect(precoParaAluno({ centavos: 29700 }, 19700, false)).toEqual({ centavos: 29700, comDesconto: false });
+  });
+  it('adicional paga o menor entre o adicional e o vigente', () => {
+    expect(precoParaAluno({ centavos: 29700 }, 19700, true)).toEqual({ centavos: 19700, comDesconto: true });
+    expect(precoParaAluno({ centavos: 19700 }, 19700, true)).toEqual({ centavos: 19700, comDesconto: true });
+    expect(precoParaAluno({ centavos: 9700 }, 19700, true)).toEqual({ centavos: 9700, comDesconto: false });
   });
 });
