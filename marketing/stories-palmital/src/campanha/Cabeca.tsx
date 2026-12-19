@@ -18,6 +18,7 @@ export const SeloPalmital: React.FC<{ em: number; claro?: boolean }> = ({ em: t0
   const p = interpolate(frame, [t0, t0 + 14], [0, 1], { ...limita, easing: (t) => 1 - (1 - t) ** 3 });
   const brilho = interpolate(frame, [t0 + 8, t0 + 34], [-30, 130], limita);
   const selo = React.useContext(TextoSelo);
+  if (!selo) return null; // anúncios dos concursos: o logo do Fuse Aprova fica no topo no lugar do selo
   return (
     <div
       style={{

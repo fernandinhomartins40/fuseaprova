@@ -1,0 +1,55 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/_comum/p-total-unifil/voz-fala-1.wav",
+      "segundos": 3.898,
+      "texto": "São mais de nove mil questões da Unifíl no Fuse Aprova.",
+      "palavras": [
+        [
+          "sao",
+          0.1
+        ],
+        [
+          "mais",
+          0.3
+        ],
+        [
+          "de",
+          0.54
+        ],
+        [
+          "nove",
+          0.82
+        ],
+        [
+          "mil",
+          1.28
+        ],
+        [
+          "questoes",
+          1.5
+        ],
+        [
+          "da",
+          2.02
+        ],
+        [
+          "unifil",
+          2.14
+        ],
+        [
+          "no",
+          2.74
+        ],
+        [
+          "fuzi",
+          3.0
+        ],
+        [
+          "aprova",
+          3.3
+        ]
+      ]
+    }
+  ]
+}

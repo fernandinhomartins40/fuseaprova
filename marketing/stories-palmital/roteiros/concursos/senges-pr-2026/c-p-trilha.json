@@ -1,0 +1,77 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "concursos/senges-pr-2026/c-p-trilha",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "fala": [
+      "No Fuse Aprova, você estuda pela trilha de Guarda Civil Municipal."
+    ]
+  },
+  "legendas": {
+    "fala": [
+      [
+        [
+          "No",
+          0
+        ],
+        [
+          "Fuse",
+          1
+        ],
+        [
+          "Aprova,",
+          2
+        ],
+        [
+          "você",
+          3
+        ],
+        [
+          "estuda",
+          4
+        ],
+        [
+          "pela",
+          5
+        ],
+        [
+          "trilha",
+          6
+        ],
+        [
+          "de",
+          7
+        ],
+        [
+          "Guarda",
+          8
+        ],
+        [
+          "Civil",
+          9
+        ],
+        [
+          "Municipal.",
+          10
+        ]
+      ]
+    ]
+  }
+}

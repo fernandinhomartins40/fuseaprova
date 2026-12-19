@@ -1,0 +1,55 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/senges-pr-2026/c-p-trilha/voz-fala-1.wav",
+      "segundos": 4.16,
+      "texto": "No Fuse Aprova, você estuda pela trilha de Guarda Civil Municipal.",
+      "palavras": [
+        [
+          "no",
+          0.08
+        ],
+        [
+          "fuzi",
+          0.28
+        ],
+        [
+          "aprova",
+          0.56
+        ],
+        [
+          "voce",
+          1.28
+        ],
+        [
+          "estuda",
+          1.52
+        ],
+        [
+          "pela",
+          1.94
+        ],
+        [
+          "trilha",
+          2.24
+        ],
+        [
+          "de",
+          2.58
+        ],
+        [
+          "guarda",
+          2.76
+        ],
+        [
+          "civil",
+          3.16
+        ],
+        [
+          "municipal",
+          3.52
+        ]
+      ]
+    }
+  ]
+}

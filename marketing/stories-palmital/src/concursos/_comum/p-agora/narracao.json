@@ -1,0 +1,51 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/_comum/p-agora/voz-fala-1.wav",
+      "segundos": 3.502,
+      "texto": "Dá tempo, se você começar hoje, com o Fuse Aprova.",
+      "palavras": [
+        [
+          "da",
+          0.08
+        ],
+        [
+          "tempo",
+          0.28
+        ],
+        [
+          "se",
+          0.9
+        ],
+        [
+          "voce",
+          1.0
+        ],
+        [
+          "comecar",
+          1.24
+        ],
+        [
+          "hoje",
+          1.68
+        ],
+        [
+          "com",
+          2.24
+        ],
+        [
+          "o",
+          2.38
+        ],
+        [
+          "fuzi",
+          2.62
+        ],
+        [
+          "aprova",
+          2.9
+        ]
+      ]
+    }
+  ]
+}

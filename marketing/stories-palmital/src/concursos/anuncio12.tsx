@@ -30,6 +30,56 @@ export const Camera: React.FC<{ children: React.ReactNode; de?: number }> = ({ c
   return <AbsoluteFill style={{ transform: `scale(${s})` }}>{children}</AbsoluteFill>;
 };
 
+/** Logo do Fuse Aprova no topo o vídeo inteiro (no lugar do selo do concurso); some quando entra a assinatura. */
+export const BarraMarca: React.FC<{ ate: number }> = ({ ate }) => {
+  const f = useCurrentFrame();
+  const o = interpolate(f, [ate - 6, ate + 4], [1, 0], CLAMP);
+  if (o <= 0) return null;
+  return (
+    <div style={{ position: 'absolute', top: 56, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: o }}>
+      <div style={{ padding: '14px 34px', borderRadius: 999, background: 'rgba(255,255,255,0.96)', boxShadow: '0 12px 30px rgba(0,0,0,0.22)' }}>
+        <Img src={staticFile('img/logo-completa.webp')} style={{ height: 92, display: 'block' }} />
+      </div>
+    </div>
+  );
+};
+
+/** Assinatura de ~2 s no fim: logo grande, "Curso preparatório para concursos" e o site. */
+export const Assinatura: React.FC<PropsCena> = () => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const m = mola(f, fps, 2, { damping: 12, stiffness: 150 });
+  const t = mola(f, fps, 10, { damping: 15, stiffness: 140 });
+  const brilho = interpolate(f, [8, 36], [-40, 140], CLAMP);
+  return (
+    <FundoMarca a={AMB.marfim}>
+      <Bokeh cor="255,170,90" forca={0.5} />
+      <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center', paddingBottom: 140 }}>
+        <div style={{ position: 'relative', overflow: 'hidden', padding: '30px 50px', borderRadius: 48, background: '#fff', boxShadow: '0 34px 70px rgba(0,40,45,0.22)', transform: `scale(${0.7 + 0.3 * m})`, opacity: Math.min(1, m * 2) }}>
+          <Img src={staticFile('img/logo-completa.webp')} style={{ width: 760, display: 'block' }} />
+          <div style={{ position: 'absolute', top: -20, bottom: -20, left: `${brilho}%`, width: 90, background: 'linear-gradient(90deg, transparent, rgba(255,255,255,0.7), transparent)', transform: 'skewX(-20deg)' }} />
+        </div>
+        <div style={{ height: 44 }} />
+        <div style={{ fontFamily: fonte.display, fontWeight: 800, fontSize: 62, color: M.petroleo, textAlign: 'center', opacity: t, transform: `translateY(${(1 - t) * 30}px)` }}>Curso preparatório para concursos</div>
+        <div style={{ height: 36 }} />
+        <div style={{ padding: '18px 48px', borderRadius: 999, background: M.laranjaVivo, color: '#fff', fontFamily: fonte.display, fontWeight: 800, fontSize: 56, opacity: t, boxShadow: '0 8px 0 #A8380B' }}>fuseaprova.com.br</div>
+      </AbsoluteFill>
+      <Efeito nome="ding" em={4} volume={0.3} />
+      <Aviso claro />
+    </FundoMarca>
+  );
+};
+
+/** Chamada gigante do 1º quadro: "Concurso da Prefeitura / de Sengés" (o nome do concurso sempre explícito). */
+const Chamada: React.FC<{ em?: number; claro?: boolean; tamanho?: number }> = ({ em = JA, claro, tamanho }) => {
+  const d = useD();
+  const t = `${d.alvo[0].toUpperCase()}${d.alvo.slice(1)}`;
+  const corte = t.lastIndexOf(' de ') > 0 ? t.lastIndexOf(' de ') : t.lastIndexOf(' ');
+  const linhas = t.slice(0, corte).split(' ').reduce<string[]>((ls, w) => (ls.length && (ls[ls.length - 1] + ' ' + w).length <= 12 ? [...ls.slice(0, -1), `${ls[ls.length - 1]} ${w}`] : [...ls, w]), []);
+  const texto = `${linhas.join(' / ')} / *${t.slice(corte + 1)}*`;
+  return <Titulo texto={texto} em={em} tamanho={tamanho ?? cabe(texto, 118)} claro={claro} />;
+};
+
 /** Selo do preço (aparece antes de 8 s nos vídeos 1 a 3). */
 const ChipPreco: React.FC<{ em: number; y: number; claro?: boolean }> = ({ em, y, claro }) => {
   const d = useD();
@@ -73,17 +123,18 @@ const Gancho1: React.FC<PropsCena> = ({ falas }) => {
   return (
     <FundoMarca a={AMB.petroleo}>
       <Bokeh cor="255,200,110" forca={1} />
+      <Chamada />
       <Camera>
-        <Raios em={JA} x={540} y={760} cor="255,214,140" />
-        <Ouro texto={e ? <><span style={{ fontSize: 130 }}>R$ </span>{reais(e.valor)}</> : 'Salário em dia'} em={JA} y={540} tam={e ? 250 : 150} />
-        <Ouro texto="por mês" em={JA} y={810} tam={110} />
-        <Peca3D src="pilha_dinheiro" x={620} y={1360} tamanho={700} em={JA} brilho="rgba(255,214,140,0.45)" />
-        <Peca3D src="moeda_dourada" x={170} y={1100} tamanho={190} em={JA} desfoque={1.5} />
-        <Peca3D src="moeda_dourada" x={940} y={1040} tamanho={140} em={JA} desfoque={2.5} />
-        <Obj nome="mascote_celebrando" x={230} y={1450} tamanho={400} em={JA} />
+        <Raios em={JA} x={540} y={1000} cor="255,214,140" />
+        {e ? <Tag3D icone="icone_especificos_cargo" texto={e.nome} em={JA} x={90} y={680} largura={900} letra={Math.min(54, Math.floor(1150 / e.nome.length))} /> : null}
+        <Ouro texto={e ? <><span style={{ fontSize: 120 }}>R$ </span>{reais(e.valor)}</> : 'Salário em dia'} em={JA} y={870} tam={e ? 230 : 150} />
+        <Ouro texto="por mês" em={JA} y={1110} tam={100} />
+        <Peca3D src="pilha_dinheiro" x={660} y={1440} tamanho={560} em={JA} brilho="rgba(255,214,140,0.45)" />
+        <Peca3D src="moeda_dourada" x={150} y={1230} tamanho={170} em={JA} desfoque={1.5} />
+        <Peca3D src="moeda_dourada" x={950} y={1220} tamanho={130} em={JA} desfoque={2.5} />
+        <Obj nome="mascote_celebrando" x={250} y={1480} tamanho={360} em={JA} />
       </Camera>
-      {e ? <Tag3D icone="icone_especificos_cargo" texto={`com ${nivelCurto(e.nivel)}`} em={a.ini + 6} x={130} y={990} largura={820} letra={Math.min(56, Math.floor(1000 / (5 + nivelCurto(e.nivel).length)))} dourada /> : null}
-      <Explosao em={a.ini + 2} x={540} y={680} n={30} raio={520} />
+      <Explosao em={a.ini + 2} x={540} y={940} n={30} raio={520} />
       <Poeira n={36} />
       <Efeito nome="ding" em={a.ini + 2} volume={0.5} />
       <Efeito nome="pop" em={a.ini + 6} volume={0.3} />
@@ -92,22 +143,25 @@ const Gancho1: React.FC<PropsCena> = ({ falas }) => {
   );
 };
 
-const Cargo1: React.FC<PropsCena> = ({ falas }) => {
+/** Vagas, escolaridade e a data da prova, cada uma acendendo quando é dita. */
+const Vagas1: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   const e = useE();
   const d = useD();
-  const nome = e ? e.nome : d.orgao;
-  const na = q(a, ['na', 'no'], 0.5);
+  const so = q(a, ['so', 'ensino'], 0.35);
+  const prova = q(a, 'prova', 0.65);
   return (
     <FundoMarca a={AMB.turquesa}>
       <Bokeh cor="255,214,140" forca={0.8} />
-      <Titulo texto={`*${nome}*`} em={a.ini - 8} tamanho={cabe(nome, 110)} />
-      <Raios em={a.ini} x={540} y={1150} cor="255,214,140" />
-      <Peca3D src="cracha_servidor" x={540} y={1130} tamanho={880} em={a.ini - 6} de="baixo" giro={-4} brilho="rgba(255,226,150,0.45)" />
-      <Tag3D icone="icone_localizacao" texto={d.orgao} em={na} x={70} y={1400} largura={940} letra={Math.min(52, Math.floor(1500 / d.orgao.length))} />
+      <Raios em={a.ini} x={540} y={600} cor="255,214,140" />
+      {d.vagas ? <NumeroConta valor={d.vagas} rotulo={d.vagas === 1 ? 'vaga' : 'vagas'} em={a.ini - 4} y={300} /> : <Ouro texto="Cadastro reserva" em={a.ini - 4} y={340} tam={120} />}
+      {e ? <Tag3D icone="icone_especificos_cargo" texto={`só ${nivelCurto(e.nivel)}`} em={so} x={140} y={620} largura={800} letra={56} /> : null}
+      <Tag3D icone="icone_calendario" texto={`Prova em ${dm(d.prova)}`} em={prova} x={140} y={820} largura={800} letra={56} dourada />
+      <Peca3D src="cracha_servidor" x={540} y={1290} tamanho={620} em={a.ini - 6} de="baixo" giro={-4} brilho="rgba(255,226,150,0.45)" />
       <Poeira n={26} />
-      <Efeito nome="whoosh" em={a.ini - 6} volume={0.35} />
-      <Efeito nome="pop" em={na} volume={0.3} />
+      <Efeito nome="ding" em={a.ini} volume={0.35} />
+      <Efeito nome="pop" em={so} volume={0.3} />
+      <Efeito nome="pop" em={prova} volume={0.3} />
       <Aviso />
     </FundoMarca>
   );
@@ -116,12 +170,14 @@ const Cargo1: React.FC<PropsCena> = ({ falas }) => {
 /** Pullback do celular com a trilha real e o preço antes dos 8 s. */
 const App1: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
+  const e = useE();
   const f = useCurrentFrame();
   const recua = interpolate(f, [a.ini - 8, a.ini + 30], [0, 1], { ...CLAMP, easing: (t) => 1 - (1 - t) ** 3 });
+  const titulo = e ? `Trilha de / *${e.nome}*` : 'A trilha / *do seu cargo.*';
   return (
     <FundoMarca a={AMB.marfim}>
       <Bokeh cor="255,170,90" forca={0.5} />
-      <Titulo texto="A trilha / *do seu cargo.*" em={a.ini - 8} tamanho={118} claro />
+      <Titulo texto={titulo} em={a.ini - 8} tamanho={cabe(titulo, 112)} claro />
       <AbsoluteFill style={{ transform: `scale(${2.2 - 1.2 * recua})`, transformOrigin: '540px 1150px', filter: recua < 1 ? `blur(${(1 - recua) * 3}px)` : undefined }}>
         <Celular modelo="cel-frente" x={540} y={1150} largura={480} em={a.ini - 30} flutua={false} telas={[tl('telas/real-trilha.png', 0)]} />
       </AbsoluteFill>
@@ -137,7 +193,8 @@ const App1: React.FC<PropsCena> = ({ falas }) => {
 
 /* ---- 2 · Questão da banca ------------------------------------------------------------------------ */
 /** Cartão da questão real: enunciado já no 1º quadro, alternativas entram, a certa acende e as outras apagam. */
-const CartaoQuestao: React.FC<{ alt: number; certa: number; y?: number }> = ({ alt, certa, y = 580 }) => {
+const CARTAO_Y = 700;
+const CartaoQuestao: React.FC<{ alt: number; certa: number; y?: number }> = ({ alt, certa, y = CARTAO_Y }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const qq = useQ();
@@ -179,7 +236,7 @@ const Contagem: React.FC<{ em: number; x?: number; y: number }> = ({ em, x = 540
 };
 
 /** Altura que o cartão ocupa (para a contagem e a explicação não baterem nele). */
-const fimCartao = (qq: Questao) => 580 + 76 + Math.ceil(qq.enunciado.length / (qq.enunciado.length > 110 ? 33 : 30)) * (qq.enunciado.length > 110 ? 64 : 71) + qq.alternativas.length * 106 + 20;
+const fimCartao = (qq: Questao) => CARTAO_Y + 76 + Math.ceil(qq.enunciado.length / (qq.enunciado.length > 110 ? 33 : 30)) * (qq.enunciado.length > 110 ? 64 : 71) + qq.alternativas.length * 106 + 20;
 
 const Gancho2: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
@@ -187,12 +244,12 @@ const Gancho2: React.FC<PropsCena> = ({ falas }) => {
   const d = useD();
   const alt = a.ini + 6;
   const conta = Math.max(a.fim + 2, alt + qq.alternativas.length * 5 + 10);
-  const titulo = `Você acertaria esta / *questão da ${qq.banca}?*`;
   return (
     <FundoMarca a={AMB.agua}>
       <Bokeh cor="255,255,255" forca={1} />
-      <Titulo texto={titulo} em={JA} tamanho={cabe(titulo, 92)} claro />
-      <div style={{ position: 'absolute', left: 0, right: 0, top: 505, textAlign: 'center', fontFamily: fonte.corpo, fontWeight: 800, fontSize: 30, color: 'rgba(0,69,76,0.85)' }}>a banca da prova de {d.cidade} · questão real ({qq.prova})</div>
+      <Chamada claro tamanho={86} />
+      <div style={{ position: 'absolute', left: 40, right: 40, top: 545, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 50, lineHeight: 1.1, color: M.petroleo }}>Questão da {qq.banca}, a banca do concurso. <span style={{ color: M.laranjaVivo }}>Você acerta?</span></div>
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 660, textAlign: 'center', fontFamily: fonte.corpo, fontWeight: 800, fontSize: 26, color: 'rgba(0,69,76,0.75)' }}>questão real da {qq.banca} · prova de {qq.prova} · {d.cidade}: prova em {dm(d.prova)}</div>
       <CartaoQuestao alt={alt} certa={99999} />
       <Contagem em={conta} y={1730} />
       <Efeito nome="pop" em={conta} volume={0.35} />
@@ -214,7 +271,7 @@ const Resposta2: React.FC<PropsCena> = ({ falas }) => {
       <Bokeh cor="255,255,255" forca={1} />
       <Titulo texto={`Resposta: / *letra ${qq.gabarito}*`} em={a.ini - 8} tamanho={110} claro />
       <CartaoQuestao alt={-999} certa={certa} />
-      <Obj nome="icone_acerto" x={940} y={590} tamanho={170} em={certa} />
+      <Obj nome="icone_acerto" x={940} y={CARTAO_Y + 10} tamanho={170} em={certa} />
       <div style={{ position: 'absolute', left: 60, right: 60, top: yExp, padding: '22px 30px', borderRadius: 30, background: M.petroleo, color: '#fff', textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: qq.explicacao.length > 44 ? 42 : 48, lineHeight: 1.15, boxShadow: '0 20px 40px rgba(0,40,45,0.3)', opacity: interpolate(f, [certa + 8, certa + 18], [0, 1], CLAMP), transform: `translateY(${interpolate(f, [certa + 8, certa + 18], [40, 0], CLAMP)}px)` }}>{qq.explicacao}</div>
       <Explosao em={certa} x={540} y={900} n={24} raio={420} />
       <Efeito nome="ding" em={certa} volume={0.5} />
@@ -239,12 +296,13 @@ const Oferta2: React.FC<PropsCena> = ({ falas }) => {
       {mil >= 1 ? (
         <>
           <Ouro texto={`+${mil} mil`} em={a.ini - 2} y={640} tam={220} />
-          <Ouro texto={`questões da ${qq.banca}`} em={a.ini + 6} y={890} tam={cabe(`questões da ${qq.banca}`, 92)} />
+          <Ouro texto={`questões da ${qq.banca}`} em={a.ini + 6} y={870} tam={cabe(`questões da ${qq.banca}`, 92)} />
         </>
       ) : (
         <Ouro texto="Questões da banca" em={a.ini - 2} y={720} tam={110} />
       )}
-      <ChipPreco em={a.ini + 12} y={1030} />
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 990, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 60, color: '#FFE7B0' }}>no Fuse Aprova</div>
+      <ChipPreco em={a.ini + 12} y={1090} />
       <Peca3D src="livros_estudo" x={540} y={1450} tamanho={420} em={a.ini + 2} de="baixo" sai={fim - 6} />
       <BotaoSite em={fim} y={1360} />
       <Peca3D src="confetes_dourados" x={540} y={1330} tamanho={1000} em={fim} de="zoom" sombra={false} flutua={0.3} style={{ opacity: 0.8 }} />
@@ -260,23 +318,19 @@ const Oferta2: React.FC<PropsCena> = ({ falas }) => {
 const Gancho3: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   const d = useD() as DadosAnuncio;
-  const insc = d.fala_inscricoes;
-  const dias = Math.round((Date.parse(d.prova) - Date.parse((d.anuncios ?? [d.prova])[0])) / 864e5);
-  const per = q(a, ['voce', 'ja'], 0.6);
   return (
     <FundoMarca a={AMB.noite}>
       <Bokeh cor="255,200,110" forca={1} />
+      <Chamada />
       <Camera>
-        <Titulo texto={insc ? 'Inscrições / *até*' : '*Faltam*'} em={JA} tamanho={120} />
-        <Raios em={JA} x={540} y={880} cor="255,214,140" />
-        <Ouro texto={insc ? dm(d.inscricoes.fim) : `${dias} dias`} em={JA} y={680} tam={insc ? 300 : 250} />
-        {!insc ? <Ouro texto="pra prova" em={JA} y={960} tam={110} /> : null}
-        <Peca3D src={insc ? 'agenda_2027' : 'ampulheta_dourada'} x={760} y={1320} tamanho={540} em={JA} giro={8} brilho="rgba(255,214,140,0.4)" />
-        <Peca3D src="relogio_dourado" x={260} y={1300} tamanho={360} em={JA} desfoque={1} />
+        <Raios em={JA} x={540} y={1000} cor="255,214,140" />
+        <Ouro texto="prova em" em={JA} y={690} tam={100} />
+        <Ouro texto={dm(d.prova)} em={JA} y={810} tam={290} />
+        <Peca3D src="agenda_2027" x={760} y={1400} tamanho={480} em={JA} giro={8} brilho="rgba(255,214,140,0.4)" />
+        <Peca3D src="relogio_dourado" x={280} y={1390} tamanho={340} em={JA} desfoque={1} />
       </Camera>
-      <Tag3D icone="icone_calendario" texto={insc ? 'Você já se inscreveu?' : 'Já está estudando?'} em={per} x={90} y={1520} largura={900} letra={46} dourada />
       <Poeira n={36} />
-      <Efeito nome="pop" em={per} volume={0.35} />
+      <Efeito nome="ding" em={a.ini + 2} volume={0.35} />
       <Aviso />
     </FundoMarca>
   );
@@ -291,14 +345,15 @@ const NumeroConta: React.FC<{ valor: number; rotulo: string; em: number; y: numb
 const Vagas3: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
   const d = useD();
-  const em2 = q(a, 'em', 0.5);
+  const e = useE();
+  const em2 = q(a, ['de', 'em'], 0.5);
   return (
     <FundoMarca a={AMB.petroleo}>
       <Bokeh cor="255,200,110" forca={0.9} />
       <Raios em={a.ini} x={540} y={850} cor="255,214,140" />
-      {d.vagas ? <NumeroConta valor={d.vagas} rotulo={d.vagas === 1 ? 'vaga' : 'vagas'} em={a.ini - 4} y={520} /> : <Ouro texto="Cadastro reserva" em={a.ini - 4} y={560} tam={120} />}
-      <NumeroConta valor={d.cargos} rotulo={d.cargos === 1 ? 'cargo' : 'cargos'} em={d.vagas ? em2 : a.ini} y={820} tam={d.vagas ? 180 : 230} />
-      <Peca3D src="cracha_servidor" x={540} y={1300} tamanho={620} em={a.ini} de="baixo" giro={-6} />
+      {d.vagas ? <NumeroConta valor={d.vagas} rotulo={d.vagas === 1 ? 'vaga' : 'vagas'} em={a.ini - 4} y={420} /> : <Ouro texto="Cadastro reserva" em={a.ini - 4} y={460} tam={120} />}
+      {d.cargos === 1 && e ? <Ouro texto={`de ${e.nome}`} em={em2} y={720} tam={cabe(`de ${e.nome}`, 96)} /> : <NumeroConta valor={d.cargos} rotulo={d.cargos === 1 ? 'cargo' : 'cargos'} em={d.vagas ? em2 : a.ini} y={720} tam={d.vagas ? 180 : 230} />}
+      <Peca3D src="cracha_servidor" x={540} y={1180} tamanho={760} em={a.ini} de="baixo" giro={-6} brilho="rgba(255,226,150,0.45)" />
       <ChipPreco em={em2 + 10} y={1540} />
       <Poeira n={30} />
       <Efeito nome="ding" em={a.ini} volume={0.4} />
@@ -310,11 +365,11 @@ const Vagas3: React.FC<PropsCena> = ({ falas }) => {
 
 const Agora3: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
-  const pronto = q(a, 'pronto', 0.75);
+  const pronto = q(a, 'hoje', 0.5);
   return (
     <FundoMarca a={AMB.marfim}>
       <Bokeh cor="255,170,90" forca={0.5} />
-      <Titulo texto="Quem começa agora / *chega pronto.*" em={a.ini - 8} tamanho={104} claro />
+      <Titulo texto="Dá tempo / *se começar hoje*" em={a.ini - 8} tamanho={110} claro />
       <Celular modelo="cel-esquerda" x={700} y={1200} largura={440} em={a.ini - 8} de="direita" telas={[tl('telas/real-trilha.png', 0)]} />
       <Peca3D src="livros_estudo" x={270} y={1300} tamanho={460} em={a.ini} de="baixo" />
       <Peca3D src="check_dourado" x={300} y={980} tamanho={220} em={pronto} />
@@ -327,20 +382,22 @@ const Agora3: React.FC<PropsCena> = ({ falas }) => {
 
 /* ---- 4 · Oferta ------------------------------------------------------------------------------------ */
 const Gancho4: React.FC<PropsCena> = ({ falas }) => {
-  const [a] = falas;
+  const b = falas[falas.length - 1];
   const d = useD();
   const f = useCurrentFrame();
-  const depois = q(a, 'depois', 0.65);
+  const frase = fraseOferta(d);
+  const depois = b.fim + 4;
   return (
     <FundoMarca a={AMB.brasa}>
       <Bokeh cor="255,214,140" forca={1} />
+      <Titulo texto={frase} em={JA} tamanho={cabe(frase, 80)} />
       <Camera>
-        <Raios em={JA} x={540} y={760} cor="255,214,140" />
-        <Placar texto="R$ 197" em={-120} y={520} tam={190} />
-        <Ouro texto={`só até ${dm(d.r197_ate)}`} em={JA} y={820} tam={130} />
-        <Peca3D src="relogio_dourado" x={540} y={1340} tamanho={580} em={JA} brilho="rgba(255,214,140,0.45)" />
+        <Raios em={JA} x={540} y={900} cor="255,214,140" />
+        <Placar texto="R$ 197" em={-120} y={700} tam={180} />
+        <Ouro texto={`só até ${dm(d.r197_ate)}`} em={JA} y={960} tam={120} />
+        <Peca3D src="relogio_dourado" x={540} y={1430} tamanho={440} em={JA} brilho="rgba(255,214,140,0.45)" />
       </Camera>
-      <div style={{ position: 'absolute', left: 0, right: 0, top: 1010, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 84, color: '#FFE7B0', textShadow: '0 4px 0 rgba(0,0,0,0.25)', opacity: interpolate(f, [depois, depois + 8], [0, 1], CLAMP), transform: `scale(${interpolate(f, [depois, depois + 8], [1.3, 1], CLAMP)})` }}>Depois, R$ 297</div>
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 1110, textAlign: 'center', fontFamily: fonte.display, fontWeight: 800, fontSize: 84, color: '#FFE7B0', textShadow: '0 4px 0 rgba(0,0,0,0.25)', opacity: interpolate(f, [depois, depois + 8], [0, 1], CLAMP), transform: `scale(${interpolate(f, [depois, depois + 8], [1.3, 1], CLAMP)})` }}>Depois, R$ 297</div>
       <Poeira n={36} />
       <Efeito nome="pop" em={depois} volume={0.35} />
       <Aviso />
@@ -348,36 +405,22 @@ const Gancho4: React.FC<PropsCena> = ({ falas }) => {
   );
 };
 
-const Curso4: React.FC<PropsCena> = ({ falas }) => {
-  const [a] = falas;
-  const d = useD();
-  const frase = fraseOferta(d);
-  return (
-    <FundoMarca a={AMB.petroleo}>
-      <Bokeh cor="255,200,110" forca={0.9} />
-      <Titulo texto={frase} em={a.ini - 8} tamanho={cabe(frase, 84)} />
-      <Raios em={a.ini} x={540} y={1200} cor="255,214,140" />
-      <Celular modelo="cel-frente" x={540} y={1260} largura={460} em={a.ini - 8} de="baixo" telas={[tl('telas/real-inicio.png', 0)]} />
-      <Obj nome="mascote_incentivando" x={870} y={1500} tamanho={330} em={a.ini + 8} de="baixo" />
-      <Efeito nome="whoosh" em={a.ini - 8} volume={0.35} />
-      <Aviso />
-    </FundoMarca>
-  );
-};
-
 const Inclui4: React.FC<PropsCena> = ({ falas }) => {
   const [a] = falas;
+  const d = useD();
+  const e = useE();
   const itens = [
-    { icone: 'icone_acerto' as const, texto: 'Questões da banca', k: 'questoes' },
+    { icone: 'icone_acerto' as const, texto: `Questões da ${d.banca}`, k: 'questoes' },
     { icone: 'icone_simulados' as const, texto: 'Simulado', k: 'simulado' },
-    { icone: 'icone_especificos_cargo' as const, texto: 'Trilha do cargo', k: 'trilha' },
-  ].map((it, i) => ({ ...it, em: Math.min(q(a, it.k, 0.15 + i * 0.3), a.ini + 4 + i * 10) }));
+    { icone: 'icone_especificos_cargo' as const, texto: e ? `Trilha de ${e.nome}` : 'Trilha do cargo', k: 'trilha' },
+  ].map((it, i) => ({ ...it, em: Math.min(q(a, it.k, 0.25 + i * 0.25), a.ini + 4 + i * 10) }));
   return (
     <FundoMarca a={AMB.marfim}>
       <Bokeh cor="255,170,90" forca={0.5} />
-      <Titulo texto="O que vem / *no curso*" em={a.ini - 8} tamanho={120} claro />
-      {itens.map((it, i) => <Tag3D key={it.k} icone={it.icone} texto={it.texto} em={it.em} x={140} y={720 + i * 270} largura={800} letra={60} de={i % 2 ? 'esquerda' : 'direita'} dourada={i === 2} />)}
+      <Titulo texto="Tudo no / *Fuse Aprova*" em={a.ini - 8} tamanho={120} claro />
+      {itens.map((it, i) => <Tag3D key={it.k} icone={it.icone} texto={it.texto} em={it.em} x={70} y={680 + i * 250} largura={940} letra={Math.min(58, Math.floor(1500 / it.texto.length))} de={i % 2 ? 'esquerda' : 'direita'} dourada={i === 2} />)}
       {itens.map((it) => <Efeito key={it.k} nome="pop" em={it.em} volume={0.3} />)}
+      <Obj nome="mascote_incentivando" x={540} y={1640} tamanho={300} em={a.ini + 10} de="baixo" />
       <Aviso claro />
     </FundoMarca>
   );
@@ -426,8 +469,8 @@ const TelaGrupo: React.FC<{ em: number }> = ({ em }) => {
           <Img src={staticFile('img/marca3d/icone_livro_portugues.png')} style={{ width: 30, height: 30 }} />
         </div>
         <div style={{ color: '#fff' }}>
-          <div style={{ fontWeight: 800, fontSize: 15 }}>Estudos · {d.cidade}</div>
-          <div style={{ fontSize: 11, opacity: 0.85 }}>grupo de estudos do {d.tipo}</div>
+          <div style={{ fontWeight: 800, fontSize: 15 }}>Fuse Aprova · {d.cidade}</div>
+          <div style={{ fontSize: 11, opacity: 0.85 }}>grupo de estudos do {d.alvo}</div>
         </div>
       </div>
       <div style={{ margin: '14px auto 0', width: 150, padding: '5px 10px', borderRadius: 8, background: '#FFF3C4', fontSize: 11, color: '#5B4B12', textAlign: 'center' }}>Questão do dia · 8h</div>
@@ -463,12 +506,10 @@ const BotaoGrupo: React.FC<{ em: number; y: number }> = ({ em, y }) => {
   );
 };
 
-const GanchoG: React.FC<PropsCena> = ({ falas }) => {
-  const [a] = falas;
+const GanchoG: React.FC<PropsCena> = () => {
   const d = useD();
-  const lugar = d.orgao.endsWith(d.cidade) ? `de ${d.cidade}` : d.orgao.startsWith('Instituto') ? 'do IMA' : 'da FURB';
-  const titulo = `Uma questão por dia / *pra prova ${lugar}*`;
-  const gratis = q(a, 'gratis', 0.7);
+  const resto = d.alvo.replace(/^concurso /, '');
+  const titulo = `Vai fazer o / concurso ${resto.split(' ')[0]} / *${resto.split(' ').slice(1).join(' ')}?*`;
   return (
     <FundoMarca a={AMB.agua}>
       <Bokeh cor="255,255,255" forca={1} />
@@ -476,8 +517,6 @@ const GanchoG: React.FC<PropsCena> = ({ falas }) => {
       <Camera>
         <Celular modelo="cel-direita" x={560} y={1130} largura={560} em={JA} telas={[{ em: 0, conteudo: <TelaGrupo em={JA} /> }]} />
       </Camera>
-      <Tag3D icone="icone_xp" texto="Grátis no WhatsApp" em={gratis} x={110} y={1560} largura={860} letra={50} dourada />
-      <Efeito nome="pop" em={gratis} volume={0.35} />
       <Aviso claro />
     </FundoMarca>
   );
@@ -488,7 +527,7 @@ const EnqueteG: React.FC<PropsCena> = ({ falas }) => {
   return (
     <FundoMarca a={AMB.agua}>
       <Bokeh cor="255,255,255" forca={1} />
-      <Titulo texto="A questão chega / *em enquete*" em={a.ini - 8} tamanho={110} claro />
+      <Titulo texto="Grupo grátis / *do Fuse Aprova*" em={a.ini - 8} tamanho={110} claro />
       <Celular modelo="cel-frente" x={540} y={1170} largura={580} em={a.ini - 10} de="zoom" telas={[{ em: 0, conteudo: <TelaGrupo em={a.ini} /> }]} />
       <Obj nome="mascote_explicando" x={890} y={1500} tamanho={300} em={a.ini + 8} de="baixo" />
       <Aviso claro />
@@ -532,9 +571,9 @@ const BotaoG: React.FC<PropsCena> = ({ falas }) => {
 const OfertaPadrao: React.FC<PropsCena> = (p) => <Oferta12 {...p} />;
 
 export const CENAS12 = {
-  '1': { ordem: ['gancho', 'cargo', 'app', 'oferta'], cenas: { gancho: Gancho1, cargo: Cargo1, app: App1, oferta: OfertaPadrao }, sobra: { gancho: -8, cargo: -8, app: -6, oferta: 6 }, trilha: 'audio/concursos/_trilha/1.wav' },
-  '2': { ordem: ['gancho', 'resposta', 'oferta'], cenas: { gancho: Gancho2, resposta: Resposta2, oferta: Oferta2 }, sobra: { gancho: 46, resposta: 4, oferta: 4 }, trilha: 'audio/concursos/_trilha/3.wav' },
-  '3': { ordem: ['gancho', 'vagas', 'agora', 'oferta'], cenas: { gancho: Gancho3, vagas: Vagas3, agora: Agora3, oferta: OfertaPadrao }, sobra: { gancho: -10, vagas: -8, agora: -8, oferta: 6 }, trilha: 'audio/concursos/_trilha/5.wav' },
-  '4': { ordem: ['gancho', 'curso', 'parcelas'], cenas: { gancho: Gancho4, curso: Curso4, inclui: Inclui4, parcelas: Parcelas4 }, sobra: { gancho: -10, curso: -8, inclui: -10, parcelas: 14 }, trilha: 'audio/concursos/_trilha/4.wav' },
-  grupo: { ordem: ['gancho', 'enquete', 'horarios', 'botao'], cenas: { gancho: GanchoG, enquete: EnqueteG, horarios: HorariosG, botao: BotaoG }, sobra: { gancho: -8, enquete: -10, horarios: -8, botao: 14 }, trilha: 'audio/concursos/_trilha/2.wav' },
+  '1': { ordem: ['gancho', 'vagas', 'oferta'], cenas: { gancho: Gancho1, vagas: Vagas1, oferta: OfertaPadrao }, sobra: { gancho: -6, vagas: -6, oferta: 0 }, trilha: 'audio/concursos/_trilha/1.wav' },
+  '2': { ordem: ['gancho', 'resposta', 'oferta'], cenas: { gancho: Gancho2, resposta: Resposta2, oferta: Oferta2 }, sobra: { gancho: 46, resposta: 4, oferta: 0 }, trilha: 'audio/concursos/_trilha/3.wav' },
+  '3': { ordem: ['gancho', 'vagas', 'agora', 'oferta'], cenas: { gancho: Gancho3, vagas: Vagas3, agora: Agora3, oferta: OfertaPadrao }, sobra: { gancho: -6, vagas: -8, agora: -8, oferta: 0 }, trilha: 'audio/concursos/_trilha/5.wav' },
+  '4': { ordem: ['gancho', 'inclui', 'parcelas'], cenas: { gancho: Gancho4, inclui: Inclui4, parcelas: Parcelas4 }, sobra: { gancho: -6, inclui: -6, parcelas: 0 }, trilha: 'audio/concursos/_trilha/4.wav' },
+  grupo: { ordem: ['gancho', 'enquete', 'horarios', 'botao'], cenas: { gancho: GanchoG, enquete: EnqueteG, horarios: HorariosG, botao: BotaoG }, sobra: { gancho: -4, enquete: -8, horarios: -8, botao: 6 }, trilha: 'audio/concursos/_trilha/2.wav' },
 };

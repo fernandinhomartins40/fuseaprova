@@ -40,6 +40,8 @@ def curto(d: dict) -> str:
 
 
 def pasta(d: dict) -> pathlib.Path:
+    if os.environ.get('PILOTO'):  # ex.: PILOTO="PILOTO Sengés" entrega numa pasta à parte
+        return ENTREGA / os.environ['PILOTO']
     return ENTREGA / f'Onda {onda(d)}' / f"{d['cidade']}-{d['uf']} ({curto(d)})"
 
 
@@ -113,44 +115,42 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
     comum = lambda k, t: (f'concursos/_comum/{k}', 'fala', t)  # noqa: E731
     ate = d['r197_ate']
     oferta = comum(f'oferta-{ate}', f'{R197}, só até {data(ate)}.')
+    # Formato do piloto de Sengés (27/12): toda fala diz de qual concurso é e o Fuse Aprova aparece na voz.
+    e = escolhido(d)
+    alvo = d['alvo'][0].upper() + d['alvo'][1:]  # "Concurso da Prefeitura de Sengés"
+    b = d['banca']
+    bf = f"{{{{{b}|{BANCA_FALADA.get(b, b)}}}}}"
+    curso = (f'concursos/{s}/mega', 'oferta', None)  # "Curso preparatório pra você passar no <alvo>." (já gravado)
+    cargo = e['nome'] if e else None
+    vagas = (('É uma vaga' if d['vagas'] == 1 else f"São {molde.num(d['vagas'], 'vaga', 'vagas', True)}") if d['vagas']
+             else 'Tem cadastro reserva')
     if tipo == '1':
-        e = escolhido(d)
-        gancho = (f"{reais_falado(e['valor'])[:-2].replace('|mais de', '|Mais de').replace('|', '|', 1)}}}}} por mês, com {nivel_falado(e['nivel'])}." if e
-                  else 'Salário todo mês, com estabilidade.')
-        cargo = f"{e['nome']}, na {d['orgao']}." if e else f"No {d['alvo']}."
-        return {'gancho': [meu('salario', gancho)], 'cargo': [meu('cargo', cargo)],
-                'app': [comum('trilha-cargo', 'E o app já monta a trilha do seu cargo.')], 'oferta': [oferta]}
+        gancho = f"{alvo}: {cargo}, {reais_falado(e['valor'])} por mês." if e else f'{alvo}: salário todo mês, com estabilidade.'
+        nivel = f", só com {nivel_falado(e['nivel'])}" if e else ''
+        return {'gancho': [meu('p-salario', gancho)],
+                'vagas': [meu('p-vagas1', f"{vagas}{nivel}.")],  # a data da prova fica na tela (cabe em ~17 s)
+                'oferta': [meu('p-trilha', f"No Fuse Aprova, você estuda pela trilha de {cargo}." if e else 'No Fuse Aprova, você estuda pela trilha do seu cargo.')]}
     if tipo == '2':
         q = questao(d)
-        b = q['banca']
         total = q['questoes_banca']
-        mais = (comum(f"total-{chave(b)}", f"São {{{{mais de {total // 1000} mil|mais de {molde.por_extenso(total // 1000)} mil}}}} questões da {{{{{b}|{BANCA_FALADA[b]}}}}} no app.")
-                if total >= 1000 else comum('total-poucas', 'Questões da banca e simulados, no app.'))
-        return {'gancho': [comum(f"pergunta-{chave(b)}", f"Você acertaria esta questão da {{{{{b}|{BANCA_FALADA[b]}}}}}?")],
+        mais = (comum(f"p-total-{chave(b)}", f"São {{{{mais de {total // 1000} mil|mais de {molde.por_extenso(total // 1000)} mil}}}} questões da {bf} no Fuse Aprova.")
+                if total >= 1000 else comum('p-total-poucas', 'Questões da banca e simulados, no Fuse Aprova.'))
+        return {'gancho': [meu('p-pergunta', f"Essa questão é da {bf}, a banca do concurso de {d['cidade']}. Você acerta?")],
                 'resposta': [comum(f"letra-{q['gabarito']}", f"Resposta certa: letra {q['gabarito']}.")], 'oferta': [mais]}
     if tipo == '3':
-        if d['fala_inscricoes']:
-            fim = d['inscricoes']['fim']
-            gancho = comum(f'inscricoes-{fim}', f'Inscrições até {data(fim)}. Você já se inscreveu?')
-        else:
-            n = dias_ate_prova(d)
-            gancho = comum(f'faltam-{n}', f"Faltam {{{{{n} dias|{molde.por_extenso(n)} dias}}}} pra prova. Já está estudando?")
-        vagas = (f"São {molde.num(d['vagas'], 'vaga', 'vagas', True)} em {molde.num(d['cargos'], 'cargo', 'cargos')}." if d['vagas']
-                 else f"São {molde.num(d['cargos'], 'cargo', 'cargos')}, com cadastro reserva.")
-        if d['vagas'] == 1 or (not d['vagas'] and d['cargos'] == 1):
-            vagas = 'É' + vagas[3:]
-        return {'gancho': [gancho], 'vagas': [meu('vagas', vagas)], 'agora': [comum('comeca-agora', 'Quem começa agora chega pronto.')],
+        de = f"de {cargo}" if e and d['cargos'] == 1 else f"em {molde.num(d['cargos'], 'cargo', 'cargos')}"
+        return {'gancho': [meu('p-prova', f"{alvo}: a prova é em {data(d['prova'])}.")],
+                'vagas': [meu('p-vagas3', f"{vagas} {de}." if d['vagas'] else f"{vagas}, {de}.")],
+                'agora': [comum('p-agora', 'Dá tempo, se você começar hoje, com o Fuse Aprova.')],
                 'oferta': [oferta]}
     if tipo == '4':
-        return {'gancho': [comum(f'preco-{ate}', f"{R197} só até {data(ate)}. Depois, {{{{R$ 297|duzentos e noventa e sete}}}}.")],
-                'curso': [(f'concursos/{s}/mega', 'oferta', None)],
+        return {'gancho': [curso, oferta],
+                'inclui': [meu('p-inclui', f"No Fuse Aprova: questões da {bf}, simulado e a trilha de {cargo}." if e
+                               else f"No Fuse Aprova: questões da {bf}, simulado e a trilha do seu cargo.")],
                 'parcelas': [comum('parcelas-curto', 'Em até {{6x|seis vezes}} no cartão.')]}
     if tipo == 'grupo':
-        o = d['orgao']
-        onde = d['cidade'] if o.endswith(d['cidade']) else ('do IMA' if o.startswith('Instituto') else 'da FURB')
-        prova = f'pra prova de {onde}' if not onde.startswith('d') else f'pra prova {onde}'
-        return {'gancho': [meu('grupo', f'Uma questão por dia {prova}, grátis no WhatsApp.')],
-                'enquete': [comum('grupo-enquete', 'No grupo de estudos, a questão chega em enquete.')],
+        return {'gancho': [meu('p-grupo', f"Vai fazer o {d['alvo']}?")],
+                'enquete': [comum(f"p-grupo-{chave(b)}", f"Entre no grupo grátis do Fuse Aprova no WhatsApp: uma questão da {bf} por dia.")],
                 'horarios': [comum('grupo-horarios', 'Todo dia {{às 8h|às oito}}, a questão. {{Às 20h|Às vinte}}, a resposta comentada.')],
                 'botao': [comum('grupo-botao', 'Toque no botão e entre no grupo.')]}
     raise ValueError(tipo)
@@ -262,12 +262,9 @@ def bundle12() -> None:
 
 
 def render(d: dict, tipo: str, previa: bool) -> pathlib.Path:
-    if tipo != 'mega':
-        molde.BUNDLE = BUNDLE12
-        if not BUNDLE12.exists():
-            bundle12()
-    if not molde.BUNDLE.exists():
-        molde.bundle()
+    molde.BUNDLE = BUNDLE12  # a Mega também (o bundle-molde foi apagado depois do lote da Mega)
+    if not BUNDLE12.exists():
+        bundle12()
     if tipo == 'mega':
         liga(vid(d, tipo))
         liga('concursos/_mega/base')
@@ -313,22 +310,28 @@ def legendas_txt(d: dict) -> None:
     fim = ['', f'Garanta o seu acesso: {link(d)}', '', 'Curso preparatório independente, sem vínculo com o órgão nem com a banca.']
     e = escolhido(d)
     sal = f"R$ {e['valor']:,.2f}".replace(',', 'X').replace('.', ',').replace('X', '.') if e else ''
-    prazo = (f"Inscrições do {d['alvo']} até {dm(d['inscricoes']['fim'])}. Você já se inscreveu?" if d['fala_inscricoes']
-             else f"Faltam {dias_ate_prova(d)} dias para a prova do {d['alvo']} ({dm(d['prova'])}). Já está estudando?")
+    A = d['alvo'][0].upper() + d['alvo'][1:]
+    cargo = e['nome'] if e else 'seu cargo'
+    vagas = (f"{d['vagas']} {'vaga' if d['vagas'] == 1 else 'vagas'}" + (f" de {e['nome']}" if e and d['cargos'] == 1 else f" em {d['cargos']} cargos")
+             if d['vagas'] else 'Cadastro reserva')
+    mil = questao(d)['questoes_banca'] // 1000
+    banco = f"mais de {mil} mil questões da {d['banca']}" if mil else f"questões da {d['banca']}"
     blocos = {
-        '1-salario': [f"{sal} por mês: {e['nome']} no {d['alvo']}." if e else f"Salário todo mês no {d['alvo']}.", '', f'{curso}.', preco],
-        '2-questao': [f"Você acertaria esta questão da {d['banca']}, a banca da prova de {d['cidade']}?", '',
-                      (f"{curso}: mais de {questao(d)['questoes_banca'] // 1000} mil questões da {d['banca']}, simulados e a trilha do seu cargo."
-                       if questao(d)['questoes_banca'] >= 1000 else f'{curso}: questões da banca, simulados e a trilha do seu cargo.'), preco],
-        '3-prazo': [prazo, f"{d['vagas']} vagas em {d['cargos']} cargos." if d['vagas'] else f"{d['cargos']} cargos, com cadastro reserva.", '',
-                    f'{curso}. Quem começa agora chega pronto.', preco],
-        '4-oferta': [f"R$ 197 só até {dm(d['r197_ate'])}. Depois, R$ 297.", '', f'{curso}: questões da banca, simulado e trilha do cargo.',
-                     'Em até 6x de R$ 32,83 no cartão ou à vista no Pix.'],
+        '1-salario': [f"{A}: {cargo}, {sal} por mês." if e else f"{A}: salário todo mês.",
+                      f"{vagas}{', ensino ' + nivel_falado(e['nivel']).split(' ', 1)[1] if e else ''}. Prova em {dm(d['prova'])}.", '',
+                      f"No Fuse Aprova você estuda pela trilha de {cargo}. {curso}.", preco],
+        '2-questao': [f"Essa questão é da {d['banca']}, a banca do {d['alvo']}. Você acerta? Responda nos comentários.", '',
+                      f"{curso}: {banco} no Fuse Aprova, simulados e a trilha de {cargo}.", preco],
+        '3-prazo': [f"{A}: a prova é em {dm(d['prova'])}.", f"{vagas}.", '',
+                    f"Dá tempo, se você começar hoje, com o Fuse Aprova. {curso}.", preco],
+        '4-oferta': [f"{curso}: R$ 197 só até {dm(d['r197_ate'])}. Depois, R$ 297.", '',
+                     f"No Fuse Aprova: {banco}, simulado e a trilha de {cargo}.", 'Em até 6x de R$ 32,83 no cartão ou à vista no Pix.'],
         '5-mega': ['A Mega da Virada paga mais de R$ 1 bilhão, mas a chance é de 1 em 50 milhões. Concurso não é sorteio.', '',
-                   (f"{e['nome']}: {sal} por mês, perto de quem você ama." if e else 'Salário todo mês, perto de quem você ama.'),
-                   f'{curso}.', preco],
-        '6-grupo': [f"Uma questão por dia pra prova de {d['cidade']}, grátis no WhatsApp.", '',
-                    'Todo dia às 8h a questão da banca, às 20h a resposta comentada.', f"Grupo de estudos do {d['alvo']}.", '',
+                   (f"{e['nome']} no {d['alvo']}: {sal} por mês, perto de quem você ama." if e else 'Salário todo mês, perto de quem você ama.'),
+                   f'{curso}, no Fuse Aprova.', preco],
+        '6-grupo': [f"Vai fazer o {d['alvo']}?", '',
+                    f"Entre no grupo grátis do Fuse Aprova no WhatsApp: uma questão da {d['banca']} por dia.",
+                    'Às 8h a questão, às 20h a resposta comentada.', '',
                     'Entre no grupo: <LINK DO GRUPO>'],
     }
     linhas = [f"LEGENDAS · {d['selo']}", f"Prova: {dm(d['prova'])} · anúncios de {dm(d['anuncios'][0])} a {dm(d['anuncios'][1])} · "

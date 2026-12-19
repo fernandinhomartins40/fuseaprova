@@ -1,0 +1,77 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "concursos/senges-pr-2026/c-p-salario",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "fala": [
+      "Concurso da Prefeitura de Sengés: Guarda Civil Municipal, mais de dois mil e oitocentos reais por mês."
+    ]
+  },
+  "legendas": {
+    "fala": [
+      [
+        [
+          "Concurso",
+          0
+        ],
+        [
+          "da",
+          1
+        ],
+        [
+          "Prefeitura",
+          2
+        ],
+        [
+          "de",
+          3
+        ],
+        [
+          "Sengés:",
+          4
+        ],
+        [
+          "Guarda",
+          5
+        ],
+        [
+          "Civil",
+          6
+        ],
+        [
+          "Municipal,",
+          7
+        ],
+        [
+          "R$ 2.832,09",
+          8
+        ],
+        [
+          "por",
+          15
+        ],
+        [
+          "mês.",
+          16
+        ]
+      ]
+    ]
+  }
+}

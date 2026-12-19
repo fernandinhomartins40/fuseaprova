@@ -1,0 +1,43 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/senges-pr-2026/c-p-grupo/voz-fala-1.wav",
+      "segundos": 2.527,
+      "texto": "Vai fazer o concurso da Prefeitura de Sengés?",
+      "palavras": [
+        [
+          "vai",
+          0.08
+        ],
+        [
+          "fazer",
+          0.26
+        ],
+        [
+          "o",
+          0.5
+        ],
+        [
+          "concurso",
+          0.6
+        ],
+        [
+          "da",
+          1.1
+        ],
+        [
+          "prefeitura",
+          1.22
+        ],
+        [
+          "de",
+          1.78
+        ],
+        [
+          "senges",
+          1.9
+        ]
+      ]
+    }
+  ]
+}

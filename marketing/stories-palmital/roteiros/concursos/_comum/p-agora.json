@@ -1,0 +1,73 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "concursos/_comum/p-agora",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "fala": [
+      "Dá tempo, se você começar hoje, com o Fuse Aprova."
+    ]
+  },
+  "legendas": {
+    "fala": [
+      [
+        [
+          "Dá",
+          0
+        ],
+        [
+          "tempo,",
+          1
+        ],
+        [
+          "se",
+          2
+        ],
+        [
+          "você",
+          3
+        ],
+        [
+          "começar",
+          4
+        ],
+        [
+          "hoje,",
+          5
+        ],
+        [
+          "com",
+          6
+        ],
+        [
+          "o",
+          7
+        ],
+        [
+          "Fuse",
+          8
+        ],
+        [
+          "Aprova.",
+          9
+        ]
+      ]
+    ]
+  }
+}

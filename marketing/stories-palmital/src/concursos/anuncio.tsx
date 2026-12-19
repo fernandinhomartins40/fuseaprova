@@ -12,7 +12,7 @@ import { fonte } from '../tema';
 import { criarVideo } from '../Video';
 import { ANO, Bokeh, CHAMPANHE, Explosao, MarDeBolas, Ouro, Peca3D, Placar, Poeira, Raios, Tag3D, TituloAno } from '../mundos/fimdeano';
 import { chicote, glitch, luzQuente } from '../mundos/kit';
-import { Camera, CENAS12, JA, reais, useE, type DadosAnuncio } from './anuncio12';
+import { Assinatura, BarraMarca, Camera, CENAS12, JA, reais, useE, type DadosAnuncio } from './anuncio12';
 import { BotaoSite, FundoMarca } from '../mundos/marca';
 import { Aviso, cabe, DadosCtx, dm, fraseOferta, Legenda, q, useD, type Legendas } from './molde';
 
@@ -161,7 +161,7 @@ export const ANUNCIOS: Record<string, Tipo> = {
     ordem: ['gancho', 'chance', 'virada', 'vida', 'oferta'],
     cenas: { gancho: GanchoMega, chance: ChanceMega, virada: ViradaMega, vida: VidaMega, oferta: OfertaMega },
     transicoes: [luzQuente(), chicote()],
-    sobra: { gancho: -8, chance: -6, virada: -6, vida: -4, oferta: 18 },
+    sobra: { gancho: -8, chance: -6, virada: -6, vida: -4, oferta: 4 },
     trilha: 'audio/concursos/_trilha/mega.wav',
   },
   '1': { ...CENAS12['1'], transicoes: [chicote(), luzQuente()] },
@@ -171,17 +171,30 @@ export const ANUNCIOS: Record<string, Tipo> = {
   grupo: { ...CENAS12.grupo, transicoes: [chicote(), luzQuente()] },
 };
 
-export const linhaAnuncio = (p: PropsAnuncio): Linha => montarLinha(p.narracao, ANUNCIOS[p.tipo].ordem, {}, false, ANUNCIOS[p.tipo].sobra);
+// Formato do piloto de Sengés (27/12): logo do Fuse Aprova no topo o vídeo todo e a assinatura de ~2 s no fim ('marca').
+export const linhaAnuncio = (p: PropsAnuncio): Linha => montarLinha(p.narracao, ANUNCIOS[p.tipo].ordem, {}, true, ANUNCIOS[p.tipo].sobra);
 
 export const VideoAnuncio: React.FC<PropsAnuncio> = (p) => {
   const V = React.useMemo(() => {
     const linha = linhaAnuncio(p);
     const t = ANUNCIOS[p.tipo];
-    return criarVideo({ linha, componentes: t.cenas, transicoes: t.transicoes, trilha: t.trilha, sobreposicao: () => <Legenda linha={linha} legendas={p.legendas} max={16} tam={66} y={1715} pula={p.tipo === '2' ? ['gancho', 'resposta', 'oferta'] : ['oferta', 'parcelas', 'botao']} /> });
+    const marca = linha.cenas.find((c) => c.nome === 'marca')?.inicio ?? linha.duracao;
+    return criarVideo({
+      linha,
+      componentes: { ...t.cenas, marca: Assinatura },
+      transicoes: t.transicoes,
+      trilha: t.trilha,
+      sobreposicao: () => (
+        <>
+          <BarraMarca ate={marca} />
+          <Legenda linha={linha} legendas={p.legendas} tam={64} y={1800} frases pula={p.tipo === '2' ? ['gancho', 'resposta', 'oferta'] : ['oferta', 'parcelas', 'botao']} />
+        </>
+      ),
+    });
   }, [p]);
   return (
     <DadosCtx.Provider value={p.dados}>
-      <TextoSelo.Provider value={p.dados.selo}>
+      <TextoSelo.Provider value="">
         <V />
       </TextoSelo.Provider>
     </DadosCtx.Provider>

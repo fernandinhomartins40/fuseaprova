@@ -1,0 +1,67 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/senges-pr-2026/c-p-vagas/voz-fala-1.wav",
+      "segundos": 4.974,
+      "texto": "São treze vagas, só com ensino médio. A prova é em dezessete de janeiro.",
+      "palavras": [
+        [
+          "sao",
+          0.1
+        ],
+        [
+          "treze",
+          0.34
+        ],
+        [
+          "vagas",
+          0.76
+        ],
+        [
+          "so",
+          1.58
+        ],
+        [
+          "com",
+          1.78
+        ],
+        [
+          "ensino",
+          1.92
+        ],
+        [
+          "medio",
+          2.3
+        ],
+        [
+          "a",
+          2.86
+        ],
+        [
+          "prova",
+          3.0
+        ],
+        [
+          "e",
+          3.5
+        ],
+        [
+          "em",
+          3.58
+        ],
+        [
+          "dezessete",
+          3.7
+        ],
+        [
+          "de",
+          4.36
+        ],
+        [
+          "janeiro",
+          4.48
+        ]
+      ]
+    }
+  ]
+}

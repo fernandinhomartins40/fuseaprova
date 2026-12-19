@@ -1,0 +1,39 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/senges-pr-2026/c-p-vagas3/voz-fala-1.wav",
+      "segundos": 2.805,
+      "texto": "São treze vagas de Guarda Civil Municipal.",
+      "palavras": [
+        [
+          "sao",
+          0.1
+        ],
+        [
+          "treze",
+          0.4
+        ],
+        [
+          "vagas",
+          0.84
+        ],
+        [
+          "de",
+          1.26
+        ],
+        [
+          "guarda",
+          1.4
+        ],
+        [
+          "civil",
+          1.78
+        ],
+        [
+          "municipal",
+          2.14
+        ]
+      ]
+    }
+  ]
+}

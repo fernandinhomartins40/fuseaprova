@@ -1,0 +1,39 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/senges-pr-2026/c-p-vagas1/voz-fala-1.wav",
+      "segundos": 2.849,
+      "texto": "São treze vagas, só com ensino médio.",
+      "palavras": [
+        [
+          "sao",
+          0.12
+        ],
+        [
+          "treze",
+          0.38
+        ],
+        [
+          "vagas",
+          0.84
+        ],
+        [
+          "so",
+          1.76
+        ],
+        [
+          "com",
+          1.98
+        ],
+        [
+          "ensino",
+          2.1
+        ],
+        [
+          "medio",
+          2.46
+        ]
+      ]
+    }
+  ]
+}

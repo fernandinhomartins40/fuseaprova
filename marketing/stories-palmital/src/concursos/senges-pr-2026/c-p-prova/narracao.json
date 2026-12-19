@@ -1,0 +1,59 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/senges-pr-2026/c-p-prova/voz-fala-1.wav",
+      "segundos": 4.492,
+      "texto": "Concurso da Prefeitura de Sengés: a prova é em dezessete de janeiro.",
+      "palavras": [
+        [
+          "concurso",
+          0.06
+        ],
+        [
+          "da",
+          0.62
+        ],
+        [
+          "prefeitura",
+          0.74
+        ],
+        [
+          "de",
+          1.3
+        ],
+        [
+          "senges",
+          1.46
+        ],
+        [
+          "a",
+          2.38
+        ],
+        [
+          "prova",
+          2.52
+        ],
+        [
+          "e",
+          3.04
+        ],
+        [
+          "em",
+          3.1
+        ],
+        [
+          "dezessete",
+          3.24
+        ],
+        [
+          "de",
+          3.92
+        ],
+        [
+          "janeiro",
+          4.04
+        ]
+      ]
+    }
+  ]
+}

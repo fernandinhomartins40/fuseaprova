@@ -1,0 +1,89 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "concursos/senges-pr-2026/c-p-inclui",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "fala": [
+      "No Fuse Aprova: questões da Unifíl, simulado e a trilha de Guarda Civil Municipal."
+    ]
+  },
+  "legendas": {
+    "fala": [
+      [
+        [
+          "No",
+          0
+        ],
+        [
+          "Fuse",
+          1
+        ],
+        [
+          "Aprova:",
+          2
+        ],
+        [
+          "questões",
+          3
+        ],
+        [
+          "da",
+          4
+        ],
+        [
+          "UniFil,",
+          5
+        ],
+        [
+          "simulado",
+          6
+        ],
+        [
+          "e",
+          7
+        ],
+        [
+          "a",
+          8
+        ],
+        [
+          "trilha",
+          9
+        ],
+        [
+          "de",
+          10
+        ],
+        [
+          "Guarda",
+          11
+        ],
+        [
+          "Civil",
+          12
+        ],
+        [
+          "Municipal.",
+          13
+        ]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "fala": [
+    {
+      "arquivo": "audio/concursos/senges-pr-2026/c-p-salario/voz-fala-1.wav",
+      "segundos": 7.085,
+      "texto": "Concurso da Prefeitura de Sengés: Guarda Civil Municipal, mais de dois mil e oitocentos reais por mês.",
+      "palavras": [
+        [
+          "concurso",
+          0.06
+        ],
+        [
+          "da",
+          0.6
+        ],
+        [
+          "prefeitura",
+          0.72
+        ],
+        [
+          "de",
+          1.28
+        ],
+        [
+          "senges",
+          1.44
+        ],
+        [
+          "guarda",
+          2.4
+        ],
+        [
+          "civil",
+          2.8
+        ],
+        [
+          "municipal",
+          3.16
+        ],
+        [
+          "mais",
+          4.12
+        ],
+        [
+          "de",
+          4.38
+        ],
+        [
+          "dois",
+          4.58
+        ],
+        [
+          "mil",
+          5.04
+        ],
+        [
+          "e",
+          5.26
+        ],
+        [
+          "oitocentos",
+          5.36
+        ],
+        [
+          "reais",
+          6.08
+        ],
+        [
+          "por",
+          6.44
+        ],
+        [
+          "mes",
+          6.64
+        ]
+      ]
+    }
+  ]
+}
