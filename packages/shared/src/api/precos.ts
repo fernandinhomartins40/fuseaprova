@@ -92,6 +92,10 @@ function regraPrecoConcurso(
   }
 }
 
+/** Um item do `concurso:precos` da CLI: o mesmo preço do PUT, pelo slug. */
+export const PrecoConcursoLoteItem = PrecoConcursoBase.extend({ slug: z.string().min(1) }).superRefine(regraPrecoConcurso);
+export type PrecoConcursoLoteItem = z.infer<typeof PrecoConcursoLoteItem>;
+
 /** PUT /super/concursos/:slug/preco (reconfirmação; pela chave da IA, dispensada). */
 export const PrecoConcursoSalvarEntrada = PrecoConcursoBase.extend({
   motivo: MotivoObrigatorio,

@@ -51,6 +51,11 @@
  *     Cria o concurso INATIVO, com os cargos do edital (@fuse/shared/montagens) e sem trilha: quem a
  *     monta é o `conteudo:aplicar --concurso <slug>`, só com as questões da banca.
  *     Sem --confirmar só mostra o que faria. Rodar de novo atualiza; concurso ativo é recusado.
+ *
+ * D85:
+ *   pnpm --filter @fuse/api cli concurso:precos <arquivo.json> --motivo "..." [--confirmar]
+ *     Aplica o preço de vários concursos: [{ slug, precoCentavos, precoDeCentavos, promoCentavos, promoAte }].
+ *     Mesma validação e auditoria do /super. Concurso com Pix pendente é pulado (mude pelo /super).
  */
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -68,6 +73,7 @@ import {
 } from './servicos/editalPalmital.js';
 import { montarConcurso } from './servicos/montarConcurso.js';
 import { liberarConcurso } from './servicos/liberarConcurso.js';
+import { aplicarPrecosConcursos } from './servicos/precosCli.js';
 import { auditarConcurso, descreverAuditoria } from './servicos/auditoriaConcurso.js';
 import {
   descreverLeiDeOutroMunicipio,
@@ -461,6 +467,28 @@ async function concursoAuditar(args: string[]): Promise<void> {
   }
 }
 
+async function concursoPrecos(args: string[]): Promise<void> {
+  const { values, positionals } = parseArgs({
+    args,
+    allowPositionals: true,
+    options: { motivo: { type: 'string' }, confirmar: { type: 'boolean' } },
+  });
+  const arquivo = positionals[0];
+  if (!arquivo || !existsSync(arquivo)) throw new Error('Informe o arquivo JSON com a lista de preços.');
+  const itens: unknown = JSON.parse(readFileSync(arquivo, 'utf8'));
+  if (!Array.isArray(itens)) throw new Error('O arquivo precisa ser uma lista.');
+  const gravar = values.confirmar === true;
+  const conexao = conectar(process.env.DATABASE_URL, { max: 1 });
+  try {
+    const linhas = await aplicarPrecosConcursos(conexao.db, itens, { motivo: values.motivo ?? '', gravar, agora: new Date() });
+    for (const l of linhas) console.info(`${l.situacao.padEnd(9)} ${l.slug}${l.motivo ? ` (${l.motivo})` : ''}`);
+    if (!gravar) console.info('SIMULAÇÃO: nada foi gravado. Para gravar: --confirmar');
+    if (linhas.some((l) => l.situacao === 'pulado')) process.exitCode = 1;
+  } finally {
+    await conexao.fechar();
+  }
+}
+
 const [comando, ...resto] = process.argv.slice(2);
 try {
   if (comando === 'admin:criar') await adminCriar(resto);
@@ -472,6 +500,7 @@ try {
   else if (comando === 'concurso:montar') await concursoMontar(resto);
   else if (comando === 'concurso:auditar') await concursoAuditar(resto);
   else if (comando === 'concurso:liberar') await concursoLiberar(resto);
+  else if (comando === 'concurso:precos') await concursoPrecos(resto);
   else if (comando === 'apostila:convite-painel') await apostilaConvitePainel(resto);
   else if (comando === 'apostila:aluno-teste') await apostilaAlunoTeste(resto);
   else {
