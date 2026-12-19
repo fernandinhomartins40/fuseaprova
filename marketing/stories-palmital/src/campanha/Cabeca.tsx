@@ -17,6 +17,7 @@ export const SeloPalmital: React.FC<{ em: number; claro?: boolean }> = ({ em: t0
   const frame = useCurrentFrame();
   const p = interpolate(frame, [t0, t0 + 14], [0, 1], { ...limita, easing: (t) => 1 - (1 - t) ** 3 });
   const brilho = interpolate(frame, [t0 + 8, t0 + 34], [-30, 130], limita);
+  const selo = React.useContext(TextoSelo);
   return (
     <div
       style={{
@@ -37,7 +38,8 @@ export const SeloPalmital: React.FC<{ em: number; claro?: boolean }> = ({ em: t0
       }}
     >
       <Img src={staticFile('img/icone-localizacao.webp')} style={{ width: 54, height: 54 }} />
-      <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: 37, letterSpacing: 1, color: claro ? cor.tinta : cor.branco, whiteSpace: 'nowrap' }}>{React.useContext(TextoSelo)}</div>
+      {/* selo longo (molde dos concursos, ex.: "Concurso da Prefeitura de Santana da Boa Vista-RS") encolhe para caber */}
+      <div style={{ fontFamily: fonte.corpo, fontWeight: 900, fontSize: Math.min(37, 1480 / selo.length), letterSpacing: 1, color: claro ? cor.tinta : cor.branco, whiteSpace: 'nowrap' }}>{selo}</div>
       <div style={{ position: 'absolute', top: 0, bottom: 0, left: `${brilho}%`, width: 80, background: 'linear-gradient(90deg, transparent, rgba(255,255,255,0.45), transparent)', transform: 'skewX(-20deg)' }} />
     </div>
   );

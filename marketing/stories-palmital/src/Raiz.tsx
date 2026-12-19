@@ -105,6 +105,8 @@ import * as aula2 from './aula2';
 import * as videoaula1 from './videoaula1';
 import * as videoaula2 from './videoaula2';
 import { videoaulas } from './videoaula/registro.gerado';
+import amostra from './concursos/amostra.gerado.json';
+import { linhaMolde, PropsMolde, VideoMolde } from './concursos/molde';
 
 const videos = [
   { id: 'v1', ...v1 },
@@ -213,6 +215,20 @@ export const Raiz: React.FC = () => (
   <>
     {videos.map((v) => (
       <Composition key={v.id} id={v.id} component={v.Video} durationInFrames={v.linha.duracao} fps={FPS} width={LARGURA} height={ALTURA} />
+    ))}
+    {/* molde dos concursos: scripts/molde.py renderiza com --props (dados + narração); a amostra é só para o Studio */}
+    {[1, 2, 3, 4, 5].map((n) => (
+      <Composition
+        key={`molde-${n}`}
+        id={`molde-${n}`}
+        component={VideoMolde}
+        defaultProps={((amostra as Record<string, unknown>)[n] ?? { n, dados: null, narracao: {}, legendas: {} }) as PropsMolde}
+        calculateMetadata={({ props }) => ({ durationInFrames: props.dados ? linhaMolde(props).duracao : 30 })}
+        durationInFrames={30}
+        fps={FPS}
+        width={LARGURA}
+        height={ALTURA}
+      />
     ))}
     <Composition id="respdia" component={RespostaDia} calculateMetadata={metaResposta} defaultProps={{ n: 0 }} durationInFrames={900} fps={FPS} width={LARGURA} height={ALTURA} />
     <Composition id="resultado-sorteio" component={ResultadoSorteio} durationInFrames={DURACAO_RESULTADO} fps={FPS} width={LARGURA} height={ALTURA} />
