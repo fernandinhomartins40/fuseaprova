@@ -1,0 +1,61 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "concursos/_comum/q-grupo1",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "fala": [
+      "Uma questão por dia, grátis no WhatsApp."
+    ]
+  },
+  "legendas": {
+    "fala": [
+      [
+        [
+          "Uma",
+          0
+        ],
+        [
+          "questão",
+          1
+        ],
+        [
+          "por",
+          2
+        ],
+        [
+          "dia,",
+          3
+        ],
+        [
+          "grátis",
+          4
+        ],
+        [
+          "no",
+          5
+        ],
+        [
+          "WhatsApp.",
+          6
+        ]
+      ]
+    ]
+  }
+}

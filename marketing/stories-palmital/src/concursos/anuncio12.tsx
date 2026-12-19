@@ -15,7 +15,7 @@ export const JA = -40; // "já na tela no 1º quadro": a mola terminou antes do 
 
 export type Escolhido = { nome: string; valor: number; nivel: string } | null;
 export type Questao = { banca: string; prova: string; enunciado: string; alternativas: [string, string][]; gabarito: string; explicacao: string; questoes_banca: number };
-export type DadosAnuncio = Dados & { escolhido: Escolhido; questao?: Questao; anuncios?: string[] };
+export type DadosAnuncio = Dados & { escolhido: Escolhido; questao?: Questao; anuncios?: string[]; apresentador?: { video: string; texto: string } };
 export const useE = () => (useD() as DadosAnuncio).escolhido;
 const useQ = () => (useD() as DadosAnuncio).questao as Questao;
 export const reais = (v: number) => Math.floor(v).toLocaleString('pt-BR');
@@ -31,9 +31,10 @@ export const Camera: React.FC<{ children: React.ReactNode; de?: number }> = ({ c
 };
 
 /** Logo do Fuse Aprova no topo o vídeo inteiro (no lugar do selo do concurso); some quando entra a assinatura. */
-export const BarraMarca: React.FC<{ ate: number }> = ({ ate }) => {
+export const BarraMarca: React.FC<{ ate: number; fora?: [number, number] }> = ({ ate, fora }) => {
   const f = useCurrentFrame();
-  const o = interpolate(f, [ate - 6, ate + 4], [1, 0], CLAMP);
+  // `fora`: some enquanto a marca grande está na tela (não duplica o logo)
+  const o = interpolate(f, [ate - 6, ate + 4], [1, 0], CLAMP) * (fora ? 1 - interpolate(f, [fora[0] - 4, fora[0] + 4], [0, 1], CLAMP) + interpolate(f, [fora[1] - 4, fora[1] + 4], [0, 1], CLAMP) : 1);
   if (o <= 0) return null;
   return (
     <div style={{ position: 'absolute', top: 56, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: o }}>
@@ -577,3 +578,5 @@ export const CENAS12 = {
   '4': { ordem: ['gancho', 'inclui', 'parcelas'], cenas: { gancho: Gancho4, inclui: Inclui4, parcelas: Parcelas4 }, sobra: { gancho: -6, inclui: -6, parcelas: 0 }, trilha: 'audio/concursos/_trilha/4.wav' },
   grupo: { ordem: ['gancho', 'enquete', 'horarios', 'botao'], cenas: { gancho: GanchoG, enquete: EnqueteG, horarios: HorariosG, botao: BotaoG }, sobra: { gancho: -4, enquete: -8, horarios: -8, botao: 6 }, trilha: 'audio/concursos/_trilha/2.wav' },
 };
+
+export { BotaoGrupo, TelaGrupo };

@@ -1,0 +1,69 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "concursos/_comum/q-app2b-unifil",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "fala": [
+      "No Fuse Aprova são mais de nove mil da Unifíl, com simulados."
+    ]
+  },
+  "legendas": {
+    "fala": [
+      [
+        [
+          "No",
+          0
+        ],
+        [
+          "Fuse",
+          1
+        ],
+        [
+          "Aprova",
+          2
+        ],
+        [
+          "são",
+          3
+        ],
+        [
+          "mais de 9 mil",
+          4
+        ],
+        [
+          "da",
+          8
+        ],
+        [
+          "UniFil,",
+          9
+        ],
+        [
+          "com",
+          10
+        ],
+        [
+          "simulados.",
+          11
+        ]
+      ]
+    ]
+  }
+}

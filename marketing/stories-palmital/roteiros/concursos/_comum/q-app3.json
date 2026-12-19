@@ -1,0 +1,85 @@
+{
+  "voz": "Qrdut83w0Cr152Yb4Xn3",
+  "nomeVoz": "Paulo",
+  "modelo": "eleven_v4",
+  "semente": 1414,
+  "ajustes": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "use_speaker_boost": true,
+    "speed": 1.2
+  },
+  "nomeOrigem": {
+    "wav": "audio/nome-paulo.wav",
+    "texto": "o aplicativo do Fúzi Apróva."
+  },
+  "titulo": "concursos/_comum/q-app3",
+  "pronuncia": {
+    "Fuse": "Fúzi",
+    "Aprova": "Apróva"
+  },
+  "falas": {
+    "fala": [
+      "No app: a trilha do cargo, uma lição curta por dia e simulados."
+    ]
+  },
+  "legendas": {
+    "fala": [
+      [
+        [
+          "No",
+          0
+        ],
+        [
+          "app:",
+          1
+        ],
+        [
+          "a",
+          2
+        ],
+        [
+          "trilha",
+          3
+        ],
+        [
+          "do",
+          4
+        ],
+        [
+          "cargo,",
+          5
+        ],
+        [
+          "uma",
+          6
+        ],
+        [
+          "lição",
+          7
+        ],
+        [
+          "curta",
+          8
+        ],
+        [
+          "por",
+          9
+        ],
+        [
+          "dia",
+          10
+        ],
+        [
+          "e",
+          11
+        ],
+        [
+          "simulados.",
+          12
+        ]
+      ]
+    ]
+  }
+}

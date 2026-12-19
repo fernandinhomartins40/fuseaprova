@@ -667,3 +667,6 @@ const Fecho89: React.FC<PropsCena> = ({ falas }) => {
 export const V87 = { cenas: { gancho: Gancho87, erro: Erro87, app: App87, oferta: Oferta87, fecho: Fecho87, marca: CenaMarcaSite }, transicoes: [glitch(), luzQuente()] };
 export const V88 = { cenas: { gancho: Gancho88, vaga: Vaga88, app: App88, oferta: Oferta88, fecho: Fecho88, marca: CenaMarcaSite }, transicoes: [luzQuente()] };
 export const V89 = { cenas: { gancho: Gancho89, certo: Certo89, app: App89, oferta: Oferta89, fecho: Fecho89, marca: CenaMarcaSite }, transicoes: [chicote()] };
+
+// Reaproveitado no piloto dos anúncios dos concursos (src/concursos/piloto.tsx).
+export { Carne, Pilula, Revela };

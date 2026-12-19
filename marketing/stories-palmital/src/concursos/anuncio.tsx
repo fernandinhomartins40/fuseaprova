@@ -12,7 +12,8 @@ import { fonte } from '../tema';
 import { criarVideo } from '../Video';
 import { ANO, Bokeh, CHAMPANHE, Explosao, MarDeBolas, Ouro, Peca3D, Placar, Poeira, Raios, Tag3D, TituloAno } from '../mundos/fimdeano';
 import { chicote, glitch, luzQuente } from '../mundos/kit';
-import { Assinatura, BarraMarca, Camera, CENAS12, JA, reais, useE, type DadosAnuncio } from './anuncio12';
+import { PILOTO } from './piloto';
+import { Assinatura, BarraMarca, Camera, JA, reais, useE, type DadosAnuncio } from './anuncio12';
 import { BotaoSite, FundoMarca } from '../mundos/marca';
 import { Aviso, cabe, DadosCtx, dm, fraseOferta, Legenda, q, useD, type Legendas } from './molde';
 
@@ -164,21 +165,24 @@ export const ANUNCIOS: Record<string, Tipo> = {
     sobra: { gancho: -8, chance: -6, virada: -6, vida: -4, oferta: 4 },
     trilha: 'audio/concursos/_trilha/mega.wav',
   },
-  '1': { ...CENAS12['1'], transicoes: [chicote(), luzQuente()] },
-  '2': { ...CENAS12['2'], transicoes: [luzQuente(), chicote()] },
-  '3': { ...CENAS12['3'], transicoes: [glitch(), luzQuente()] },
-  '4': { ...CENAS12['4'], transicoes: [glitch(), chicote()] },
-  grupo: { ...CENAS12.grupo, transicoes: [chicote(), luzQuente()] },
+  // identidade Fuse Aprova do piloto de Sengés (src/concursos/piloto.tsx); o CENAS12 antigo fica só de referência
+  '1': { ...PILOTO['1'], transicoes: [chicote(), luzQuente()] },
+  '2': { ...PILOTO['2'], transicoes: [luzQuente(), chicote()] },
+  '3': { ...PILOTO['3'], transicoes: [glitch(), luzQuente()] },
+  '4': { ...PILOTO['4'], transicoes: [glitch(), chicote()] },
+  grupo: { ...PILOTO.grupo, transicoes: [chicote(), luzQuente()] },
+  apresentador: { ...PILOTO.apresentador, transicoes: [chicote(), luzQuente(), chicote(), glitch(), luzQuente()] },
 };
 
 // Formato do piloto de Sengés (27/12): logo do Fuse Aprova no topo o vídeo todo e a assinatura de ~2 s no fim ('marca').
-export const linhaAnuncio = (p: PropsAnuncio): Linha => montarLinha(p.narracao, ANUNCIOS[p.tipo].ordem, {}, true, ANUNCIOS[p.tipo].sobra);
+export const linhaAnuncio = (p: PropsAnuncio): Linha => montarLinha(p.narracao, ANUNCIOS[p.tipo].ordem, {}, p.tipo === 'mega', ANUNCIOS[p.tipo].sobra);
 
 export const VideoAnuncio: React.FC<PropsAnuncio> = (p) => {
   const V = React.useMemo(() => {
     const linha = linhaAnuncio(p);
     const t = ANUNCIOS[p.tipo];
     const marca = linha.cenas.find((c) => c.nome === 'marca')?.inicio ?? linha.duracao;
+    const logo = linha.cenas.find((c) => c.nome === 'logo');
     return criarVideo({
       linha,
       componentes: { ...t.cenas, marca: Assinatura },
@@ -186,8 +190,8 @@ export const VideoAnuncio: React.FC<PropsAnuncio> = (p) => {
       trilha: t.trilha,
       sobreposicao: () => (
         <>
-          <BarraMarca ate={marca} />
-          <Legenda linha={linha} legendas={p.legendas} tam={64} y={1800} frases pula={p.tipo === '2' ? ['gancho', 'resposta', 'oferta'] : ['oferta', 'parcelas', 'botao']} />
+          <BarraMarca ate={marca} fora={logo ? [logo.inicio, logo.inicio + logo.duracao - 12] : undefined} />
+          <Legenda linha={linha} legendas={p.legendas} tam={64} y={1800} frases pula={['fecho', 'parcelas', 'botao', 'oferta', ...(p.tipo === 'apresentador' ? ['gancho'] : [])]} />
         </>
       ),
     });

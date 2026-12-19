@@ -11,7 +11,9 @@ import datetime
 import json
 import os
 import pathlib
+import re
 import shutil
+import subprocess
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -80,7 +82,10 @@ def falas(d: dict, tipo: str) -> dict[str, list[str]]:
 
 
 # ---- anúncios de 12 s: cada fala é um clipe; o que é igual entre concursos é gravado uma vez (economia de cota) --------
-ARQUIVO.update({'1': '1-salario', '2': '2-questao', '3': '3-prazo', '4': '4-oferta', 'grupo': '6-grupo'})
+ARQUIVO.update({'1': '1-salario', '2': '2-questao', '3': '3-prazo', '4': '4-oferta', 'grupo': '6-grupo', 'apresentador': '7-apresentador'})
+# 7-apresentador: abre com um clipe de apresentador gerado por IA (aprovado pelo dono), que entra como dado do concurso:
+# {"<slug>": {"video": "<mp4 de origem, 9:16>", "texto": "<o que ele fala, palavra por palavra>"}}
+APRESENTADORES = RAIZ / 'dados' / 'apresentadores.json'
 QUESTOES = RAIZ / 'dados' / 'questoes-anuncio.json'
 BANCA_FALADA = {'FAFIPA': 'Fafípa', 'FURB': 'Fúrbi', 'AMEOSC': 'Ameósqui', 'Legalle': 'Legále', 'Selecon': 'Selecón', 'EDUCA': 'Edúca',
                 'Actio': 'Áctio', 'GL Consultoria': 'gê éle Consultoria', 'UniFil': 'Unifíl', 'Consesp': 'Consésp', 'Univali': 'Univáli',
@@ -124,36 +129,81 @@ def clipes(d: dict, tipo: str) -> dict[str, list[tuple[str, str, str | None]]]:
     cargo = e['nome'] if e else None
     vagas = (('É uma vaga' if d['vagas'] == 1 else f"São {molde.num(d['vagas'], 'vaga', 'vagas', True)}") if d['vagas']
              else 'Tem cadastro reserva')
+    # Gancho primeiro (cargo e salário, a questão, a data, o preço), depois de qual concurso é e o Fuse Aprova;
+    # todo vídeo termina em app → preço → fecho (pedido do dono em 27/12). UniFil e outras bancas sem explicação no
+    # banco: nunca dizer "explicadas" para elas.
+    num_vagas = molde.num(d['vagas'], 'vaga', 'vagas', True) if d['vagas'] else 'cadastro reserva'
+    mil = questao(d)['questoes_banca'] // 1000
     if tipo == '1':
-        gancho = f"{alvo}: {cargo}, {reais_falado(e['valor'])} por mês." if e else f'{alvo}: salário todo mês, com estabilidade.'
-        nivel = f", só com {nivel_falado(e['nivel'])}" if e else ''
-        return {'gancho': [meu('p-salario', gancho)],
-                'vagas': [meu('p-vagas1', f"{vagas}{nivel}.")],  # a data da prova fica na tela (cabe em ~17 s)
-                'oferta': [meu('p-trilha', f"No Fuse Aprova, você estuda pela trilha de {cargo}." if e else 'No Fuse Aprova, você estuda pela trilha do seu cargo.')]}
+        return {'gancho': [meu('q-salario2', f"{cargo} ganha {reais_falado(e['valor']).replace(' reais', '')} por mês." if e else 'Salário todo mês, com estabilidade.')],
+                'concurso': [meu('q-concurso1b', f"Vaga do {d['alvo']}, prova em {data(d['prova'])}.")],
+                'prep': [comum('q-prep2', 'E tem preparatório: o Fuse Aprova.')],
+                'app': [comum(f"q-app1b-{chave(b)}", f"No app: trilha do cargo, questões da {bf} e simulados.")],
+                'fecho': [oferta]}
     if tipo == '2':
         q = questao(d)
-        total = q['questoes_banca']
-        mais = (comum(f"p-total-{chave(b)}", f"São {{{{mais de {total // 1000} mil|mais de {molde.por_extenso(total // 1000)} mil}}}} questões da {bf} no Fuse Aprova.")
-                if total >= 1000 else comum('p-total-poucas', 'Questões da banca e simulados, no Fuse Aprova.'))
-        return {'gancho': [meu('p-pergunta', f"Essa questão é da {bf}, a banca do concurso de {d['cidade']}. Você acerta?")],
-                'resposta': [comum(f"letra-{q['gabarito']}", f"Resposta certa: letra {q['gabarito']}.")], 'oferta': [mais]}
+        app = (f"No Fuse Aprova são {{{{mais de {mil} mil|mais de {molde.por_extenso(mil)} mil}}}} da {bf}, com simulados."
+               if mil else f"No Fuse Aprova tem questões da {bf} e simulados.")
+        return {'gancho': [comum('q-acerta', 'Você acerta esta questão?')],
+                'banca': [meu('q-banca2', f"Ela é da {bf}, banca do concurso de {d['cidade']}.")],
+                'resposta': [comum(f"letra-{q['gabarito']}", f"Resposta certa: letra {q['gabarito']}.")],
+                'app': [comum(f"q-app2b-{chave(b)}", app)], 'fecho': [oferta]}
     if tipo == '3':
-        de = f"de {cargo}" if e and d['cargos'] == 1 else f"em {molde.num(d['cargos'], 'cargo', 'cargos')}"
-        return {'gancho': [meu('p-prova', f"{alvo}: a prova é em {data(d['prova'])}.")],
-                'vagas': [meu('p-vagas3', f"{vagas} {de}." if d['vagas'] else f"{vagas}, {de}.")],
-                'agora': [comum('p-agora', 'Dá tempo, se você começar hoje, com o Fuse Aprova.')],
-                'oferta': [oferta]}
+        return {'gancho': [meu('q-prova', f"Prova em {data(d['prova'])}.")],
+                'concurso': [meu('q-concurso3b', f"É o {d['alvo']}: {num_vagas}.")],
+                'agora': [comum('q-agora', 'Dá tempo, se começar hoje com o Fuse Aprova.')],
+                'app': [comum('q-app3b', 'No app: trilha do cargo, lição curta por dia e simulados.')],
+                'fecho': [oferta]}
     if tipo == '4':
-        return {'gancho': [curso, oferta],
-                'inclui': [meu('p-inclui', f"No Fuse Aprova: questões da {bf}, simulado e a trilha de {cargo}." if e
-                               else f"No Fuse Aprova: questões da {bf}, simulado e a trilha do seu cargo.")],
-                'parcelas': [comum('parcelas-curto', 'Em até {{6x|seis vezes}} no cartão.')]}
+        return {'gancho': [oferta], 'curso': [curso],
+                'app': [comum(f"q-app4b-{chave(b)}", f"No app: trilha do cargo, questões da {bf}, simulados e revisão.")],
+                'parcelas': [comum('q-parcelas2', 'Depois, {{R$ 297|duzentos e noventa e sete}}. Em até {{6x|seis vezes}} no cartão.')]}
+    if tipo == 'apresentador':
+        # ~23 s: a fala dele (5 s), a marca, o salário, o app, a frase da oferta e o preço no fecho (reaproveita clipes)
+        dado = f"{cargo}: {reais_falado(e['valor']).replace(' reais', '')} por mês." if e else 'Salário todo mês, com estabilidade.'
+        return {'gancho': [(f'concursos/{s}/c-apresentador', 'fala', None)],  # o clipe dele (apresentador())
+                'logo': [comum('ap-marca', 'Esse é o Fuse Aprova.')],
+                'dado': [meu('ap-dado2', dado)],
+                'app': [comum(f"q-app1b-{chave(b)}", f"No app: trilha do cargo, questões da {bf} e simulados.")],
+                'oferta': [curso],
+                'fecho': [oferta]}
     if tipo == 'grupo':
-        return {'gancho': [meu('p-grupo', f"Vai fazer o {d['alvo']}?")],
-                'enquete': [comum(f"p-grupo-{chave(b)}", f"Entre no grupo grátis do Fuse Aprova no WhatsApp: uma questão da {bf} por dia.")],
+        return {'gancho': [comum('q-grupo1', 'Uma questão por dia, grátis no WhatsApp.')],
+                'grupo': [meu('q-grupo2', f"É o grupo do Fuse Aprova pro {d['alvo']}.")],
                 'horarios': [comum('grupo-horarios', 'Todo dia {{às 8h|às oito}}, a questão. {{Às 20h|Às vinte}}, a resposta comentada.')],
+                'app': [comum('q-app6', 'E no app: a trilha completa e simulados.')],
                 'botao': [comum('grupo-botao', 'Toque no botão e entre no grupo.')]}
     raise ValueError(tipo)
+
+
+def apresentador(d: dict) -> dict:
+    """Prepara o clipe do apresentador: 1080x1920 com leve nitidez (sem cortar), o áudio dele como uma fala e o tempo de
+    cada palavra pelo alinhamento forçado (não gasta cota de voz). Devolve o que vai nos dados do vídeo."""
+    from alinha import alinhar_wav
+    from palavras import palavras
+    a = json.loads(APRESENTADORES.read_text(encoding='utf-8'))[d['slug']]
+    rel = f"video/apresentador/{d['slug']}.mp4"
+    mp4 = RAIZ / 'public' / rel
+    cid = f"concursos/{d['slug']}/c-apresentador"
+    wav = RAIZ / 'public' / 'audio' / cid / 'voz-fala-1.wav'
+    if not mp4.exists():
+        mp4.parent.mkdir(parents=True, exist_ok=True)
+        sh(f'ffmpeg -loglevel error -y -i "{a["video"]}" -vf "scale=1080:1920:flags=lanczos,unsharp=5:5:0.7:5:5:0" -an -c:v libx264 -crf 16 -pix_fmt yuv420p {mp4.relative_to(RAIZ).as_posix()}')
+    if not wav.exists():
+        wav.parent.mkdir(parents=True, exist_ok=True)
+        # sem os 8 primeiros quadros: a fala entra 8 quadros depois do início da cena (linhaDoTempo), e o vídeo começa no 0
+        sh(f'ffmpeg -loglevel error -y -ss {8 / 30:.4f} -i "{a["video"]}" -vn -ac 1 -ar 44100 {wav.relative_to(RAIZ).as_posix()}')
+    src = RAIZ / 'src' / cid
+    if not (src / 'legendas.json').exists():
+        ini = alinhar_wav(wav, a['texto'])
+        arq = f'audio/{cid}/voz-fala-1.wav'
+        seg = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(wav)], capture_output=True, text=True, check=True).stdout)
+        src.mkdir(parents=True, exist_ok=True)
+        nar = {'fala': [{'arquivo': arq, 'segundos': round(seg, 3), 'texto': a['texto'], 'palavras': palavras(a['texto'], ini)}]}
+        (src / 'narracao.json').write_text(json.dumps(nar, ensure_ascii=False, indent=2), encoding='utf-8')
+        leg = {arq: [[m.group(), round(ini[m.start()], 3)] for m in re.finditer(r'\S+', a['texto'])]}
+        (src / 'legendas.json').write_text(json.dumps(leg, ensure_ascii=False, indent=1), encoding='utf-8')
+    return {'video': rel, 'texto': a['texto']}
 
 
 def tem_clipe(cid: str) -> bool:
@@ -163,6 +213,8 @@ def tem_clipe(cid: str) -> bool:
 def voz_clipes(d: dict, tipo: str) -> int:
     """Grava os clipes que faltam; devolve os caracteres gastos (aprox.)."""
     gasto = 0
+    if tipo == 'apresentador':
+        apresentador(d)
     for cena in clipes(d, tipo).values():
         for cid, nome, texto in cena:
             if texto is None or tem_clipe(cid):
@@ -187,6 +239,8 @@ def props_clipes(d: dict, tipo: str) -> dict:
             nar[cena] += n[nome]
             leg.update({k: v for k, v in l.items() if any(f['arquivo'] == k for f in n[nome])})
     extra = {'questao': questao(d)} if tipo in ('2', 'grupo') else {}
+    if tipo == 'apresentador':
+        extra = {'apresentador': apresentador(d), 'questao': questao(d)}
     return {'tipo': tipo, 'dados': {**d, 'escolhido': escolhido(d), **extra}, 'narracao': nar, 'legendas': leg}
 
 
@@ -272,6 +326,12 @@ def render(d: dict, tipo: str, previa: bool) -> pathlib.Path:
         for c in clipes(d, tipo).values():
             for cid, _, _ in c:
                 liga(cid)
+    if tipo == 'apresentador':
+        rel = apresentador(d)['video']
+        dst = molde.BUNDLE / 'public' / rel
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        dst.unlink(missing_ok=True)
+        os.link(RAIZ / 'public' / rel, dst)
     trilha = molde.BUNDLE / 'public' / 'audio' / 'concursos' / '_trilha' / 'mega.wav'
     if tipo == 'mega' and not trilha.exists():
         os.link(RAIZ / 'public' / 'audio' / 'concursos' / '_trilha' / 'mega.wav', trilha)
@@ -295,7 +355,8 @@ def render(d: dict, tipo: str, previa: bool) -> pathlib.Path:
     shutil.move(str(bruto.with_name(bruto.name.replace('.bruto.mp4', '.bruto-final.mp4'))), final)
     bruto.unlink()
     legendas_txt(d)
-    andamento(json.loads(molde.DADOS.read_text(encoding='utf-8')))
+    if not os.environ.get("PILOTO"):  # piloto entrega à parte: não mexe no andamento dos 47
+        andamento(json.loads(molde.DADOS.read_text(encoding="utf-8")))
     return final
 
 
@@ -317,23 +378,31 @@ def legendas_txt(d: dict) -> None:
     mil = questao(d)['questoes_banca'] // 1000
     banco = f"mais de {mil} mil questões da {d['banca']}" if mil else f"questões da {d['banca']}"
     blocos = {
-        '1-salario': [f"{A}: {cargo}, {sal} por mês." if e else f"{A}: salário todo mês.",
-                      f"{vagas}{', ensino ' + nivel_falado(e['nivel']).split(' ', 1)[1] if e else ''}. Prova em {dm(d['prova'])}.", '',
-                      f"No Fuse Aprova você estuda pela trilha de {cargo}. {curso}.", preco],
-        '2-questao': [f"Essa questão é da {d['banca']}, a banca do {d['alvo']}. Você acerta? Responda nos comentários.", '',
-                      f"{curso}: {banco} no Fuse Aprova, simulados e a trilha de {cargo}.", preco],
-        '3-prazo': [f"{A}: a prova é em {dm(d['prova'])}.", f"{vagas}.", '',
-                    f"Dá tempo, se você começar hoje, com o Fuse Aprova. {curso}.", preco],
-        '4-oferta': [f"{curso}: R$ 197 só até {dm(d['r197_ate'])}. Depois, R$ 297.", '',
-                     f"No Fuse Aprova: {banco}, simulado e a trilha de {cargo}.", 'Em até 6x de R$ 32,83 no cartão ou à vista no Pix.'],
+        '1-salario': [f"{cargo}: {sal} por mês." if e else 'Salário todo mês, com estabilidade.',
+                      f"É vaga do {d['alvo']}: {vagas}. Prova em {dm(d['prova'])}.", '',
+                      f"E tem curso preparatório pra você passar: o Fuse Aprova. No app, a trilha de {cargo}, {banco}, simulados e revisão do que errou.",
+                      preco],
+        '2-questao': [f"Você acerta esta questão? Ela é da {d['banca']}, a banca do {d['alvo']}. Responda nos comentários.", '',
+                      f"No Fuse Aprova: {banco}, simulados e revisão do que errou. {curso}.", preco],
+        '3-prazo': [f"Prova em {dm(d['prova'])}: é o {d['alvo']}, {vagas}.", '',
+                    f"Dá tempo, se começar hoje com o Fuse Aprova: a trilha de {cargo}, uma lição curta por dia e simulados. {curso}.", preco],
+        '4-oferta': [f"R$ 197, só até {dm(d['r197_ate'])}. {curso}.", '',
+                     f"No app do Fuse Aprova: trilha de {cargo}, {banco}, simulados e revisão do que errou.",
+                     'Depois, R$ 297. Em até 6x de R$ 32,83 no cartão ou à vista no Pix.'],
         '5-mega': ['A Mega da Virada paga mais de R$ 1 bilhão, mas a chance é de 1 em 50 milhões. Concurso não é sorteio.', '',
                    (f"{e['nome']} no {d['alvo']}: {sal} por mês, perto de quem você ama." if e else 'Salário todo mês, perto de quem você ama.'),
                    f'{curso}, no Fuse Aprova.', preco],
-        '6-grupo': [f"Vai fazer o {d['alvo']}?", '',
-                    f"Entre no grupo grátis do Fuse Aprova no WhatsApp: uma questão da {d['banca']} por dia.",
-                    'Às 8h a questão, às 20h a resposta comentada.', '',
+        '6-grupo': ['Uma questão por dia, grátis no WhatsApp.', '',
+                    f"É o grupo do Fuse Aprova pro {d['alvo']}: às 8h a questão da {d['banca']}, às 20h a resposta comentada.",
+                    'E no app do Fuse Aprova, a trilha completa e simulados.', '',
                     'Entre no grupo: <LINK DO GRUPO>'],
+        '7-apresentador': [f"Vai fazer o {d['alvo']}? Olha isso!", '',
+                           f"{cargo}: {sal} por mês. {vagas}, prova em {dm(d['prova'])}." if e else f"{vagas}, prova em {dm(d['prova'])}.",
+                           f"No app do Fuse Aprova: a trilha de {cargo}, {banco}, simulados e revisão do que errou.",
+                           f"{curso}. {preco}"],
     }
+    if not (APRESENTADORES.exists() and d['slug'] in json.loads(APRESENTADORES.read_text(encoding='utf-8'))):
+        del blocos['7-apresentador']
     linhas = [f"LEGENDAS · {d['selo']}", f"Prova: {dm(d['prova'])} · anúncios de {dm(d['anuncios'][0])} a {dm(d['anuncios'][1])} · "
               f"R$ 197 até {dm(d['r197_ate'])}", f"Link do anúncio: {link(d)}", '']
     for nome, corpo in blocos.items():
